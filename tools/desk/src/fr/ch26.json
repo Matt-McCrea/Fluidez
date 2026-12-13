@@ -1,0 +1,953 @@
+{
+  "id": "a2-14",
+  "band": "A2",
+  "n": 14,
+  "title": "Starting, stopping, deciding",
+  "goal": "Use verbs with à and de before an infinitive, give reasons and results, agree and disagree, and talk about computers, the internet and saving energy at home.",
+  "canDo": [
+    "say he decided to tell, she forgot to call, I'm starting to understand",
+    "give a reason with parce que, à cause de and grâce à, and a result with donc and c'est pour ça que",
+    "say what something is for with pour + infinitive",
+    "agree and disagree and give your opinion",
+    "talk about your computer, the internet and saving energy"
+  ],
+  "lessons": [
+    {
+      "id": "a2-14-l1",
+      "title": "Start to, stop doing: à and de before an infinitive",
+      "canDo": "say he decided to tell, she forgot to call, I'm starting to understand",
+      "intro": "Many verbs need à or de before an infinitive (réparer, ouvrir), and some need nothing. Learn each verb with its word: commencer à, arrêter de, vouloir.",
+      "words": [
+        { "x": "décider de (+ inf)", "en": "to decide to" },
+        { "x": "refuser de (+ inf)", "en": "to refuse to" },
+        { "x": "accepter de (+ inf)", "en": "to agree to" },
+        { "x": "hésiter à (+ inf)", "en": "to hesitate to" },
+        { "x": "continuer à (+ inf)", "en": "to go on (doing)" },
+        { "x": "s'occuper de", "en": "to look after, deal with" },
+        { "x": "empêcher de (+ inf)", "en": "to stop (someone) from" },
+        { "x": "avoir besoin de", "en": "to need" },
+        { "x": "avoir envie de", "en": "to feel like, want" },
+        { "x": "avoir le temps de", "en": "to have time to" },
+        { "x": "avoir le droit de", "en": "to be allowed to" },
+        { "x": "abandonner", "en": "to give up, abandon" },
+        { "x": "agir", "en": "to act" },
+        { "x": "réaliser", "en": "to carry out (a plan), make (a film)" },
+        { "x": "craindre", "en": "to fear" },
+        { "x": "une décision", "en": "a decision" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Verbs with à" },
+        { "t": "table", "head": ["Verb", "Example", "In English"], "rows": [
+          ["commencer à", "Il a commencé à pleuvoir.", "It started to rain."],
+          ["continuer à", "Elle continue à chercher.", "She keeps on looking."],
+          ["réussir à", "J'ai réussi à ouvrir la montre.", "I managed to open the watch."],
+          ["apprendre à", "Théo apprend à réparer les montres.", "Théo is learning to repair watches."],
+          ["hésiter à", "N'hésitez pas à m'appeler.", "Don't hesitate to call me."],
+          ["aider quelqu'un à", "Je l'ai aidé à porter le carton.", "I helped him carry the box."],
+          ["penser à", "Pense à fermer la porte.", "Remember to shut the door."]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Verbs with de" },
+        { "t": "table", "head": ["Verb", "Example", "In English"], "rows": [
+          ["arrêter de", "J'ai arrêté de fumer.", "I've stopped smoking."],
+          ["essayer de", "Essaie d'ouvrir la fenêtre.", "Try to open the window."],
+          ["oublier de", "Elle a oublié de me téléphoner.", "She forgot to phone me."],
+          ["refuser de", "Il refuse de parler.", "He refuses to talk."],
+          ["accepter de", "Elle a accepté de venir.", "She agreed to come."],
+          ["décider de", "Nous avons décidé de partir.", "We decided to leave."],
+          ["finir de", "Je finis de manger.", "I'm finishing eating."],
+          ["choisir de", "Il a choisi de rester.", "He chose to stay."],
+          ["rêver de", "Elle rêve de voir la mer.", "She dreams of seeing the sea."],
+          ["craindre de", "Je crains de ne pas trouver les mots.", "I'm afraid of not finding the words."],
+          ["empêcher quelqu'un de", "Le bruit m'empêche de dormir.", "The noise stops me sleeping."],
+          ["s'occuper de", "Je m'occupe de réserver la table.", "I'll deal with booking the table."]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "avoir + a noun + de" },
+        { "t": "p", "html": "These take <i>de</i> before an infinitive or a noun: <i>J'ai besoin de dormir. J'ai besoin d'un ordinateur.</i>" },
+        { "t": "list", "items": [
+          "<i>avoir besoin de</i>: to need",
+          "<i>avoir envie de</i>: to feel like, to want",
+          "<i>avoir peur de</i>: to be afraid of",
+          "<i>avoir le temps de</i>: to have time to",
+          "<i>avoir le droit de</i>: to be allowed to"
+        ] },
+        { "t": "h", "text": "Verbs with nothing" },
+        { "t": "p", "html": "<i>aimer, adorer, détester, préférer, vouloir, pouvoir, devoir, savoir, espérer, aller, venir</i> and <i>il faut</i> take the infinitive straight after: <i>Je veux partir. Il faut essayer. J'espère venir.</i>" },
+        { "t": "h", "text": "Pronouns, ne pas and d'" },
+        { "t": "list", "items": [
+          "A pronoun goes before the infinitive: <i>J'ai oublié de lui téléphoner.</i> (I forgot to phone him.)",
+          "<i>Ne pas</i> goes together before the infinitive: <i>Il a décidé de ne pas venir.</i> (He decided not to come.)",
+          "<i>De</i> becomes <i>d'</i> before a vowel: <i>essayer d'ouvrir</i>.",
+          "<i>À le</i> and <i>de les</i> stay as they are when <i>le, les</i> mean it or them: <i>J'ai commencé à le réparer.</i> (I started to repair it.)"
+        ] },
+        { "t": "p", "html": "<i>Agir</i> goes like <i>finir</i>: <i>j'agis, nous agissons, j'ai agi</i>. <i>Réaliser</i> means to carry out or make: <i>réaliser un rêve, un projet, un film</i>. For I realised, don't use <i>réaliser</i>: say <i>j'ai compris que</i> (I understood) or <i>j'ai remarqué que</i> (I noticed)." },
+        { "t": "ex", "items": [
+          { "x": "Théo n'abandonne jamais : il continue à chercher la pièce.", "en": "Théo never gives up: he keeps on looking for the piece." },
+          { "x": "Samia s'occupe de sa grand-mère le dimanche.", "en": "Samia looks after her grandmother on Sundays." },
+          { "x": "Je n'ai pas le temps de lire tous ces mails.", "en": "I don't have time to read all these emails." },
+          { "x": "Lucien a refusé de répondre à ma question.", "en": "Lucien refused to answer my question." },
+          { "x": "Il faut agir maintenant, avant l'hiver.", "en": "We have to act now, before the winter." },
+          { "x": "Elle a réalisé son rêve : elle a ouvert une boutique.", "en": "She made her dream come true: she opened a shop." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'ai décidé à partir</i> is wrong: <i>J'ai décidé de partir.</i><br><i>J'ai besoin un ordinateur</i> is wrong: <i>J'ai besoin d'un ordinateur.</i><br><i>Il a décidé de pas venir</i> is wrong in writing: <i>Il a décidé de ne pas venir.</i>" }
+      ],
+      "rules": [
+        "à: commencer à, continuer à, réussir à, apprendre à, hésiter à, penser à",
+        "de: arrêter de, essayer de, oublier de, refuser de, décider de, rêver de",
+        "avoir besoin de, avoir envie de, avoir peur de, avoir le temps de",
+        "Nothing: vouloir, pouvoir, devoir, aimer, préférer, aller + infinitive",
+        "Not: il a décidé de ne pas venir. Pronoun: j'ai oublié de lui écrire"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Il a commencé ___ neiger.", "options": ["de", "à", "pour"], "answer": 1, "why": "Commencer à." },
+            { "q": "J'ai oublié ___ fermer la fenêtre.", "options": ["de", "à", "pour"], "answer": 0, "why": "Oublier de." },
+            { "q": "I want to leave before noon.", "options": ["Je veux de partir avant midi.", "Je veux à partir avant midi.", "Je veux partir avant midi."], "answer": 2, "why": "Vouloir takes the infinitive straight after." },
+            { "q": "Elle a décidé ___ venir.", "options": ["de pas", "ne pas de", "de ne pas"], "answer": 2, "why": "De, then ne pas together before the infinitive." },
+            { "q": "What is true?", "x": "Il a refusé de m'aider.", "options": ["He helped me.", "He said no when I asked for help.", "He forgot to help me."], "answer": 1, "why": "Refuser de = to refuse to." },
+            { "q": "Does Karim want to go out?", "x": "Je n'ai pas envie de sortir ce soir, dit Karim.", "options": ["Yes, tonight", "No, not tonight", "Yes, but later"], "answer": 1, "why": "Avoir envie de = to feel like." },
+            { "q": "Why can't she sleep?", "x": "Le bruit de la rue l'empêche de dormir.", "options": ["She is ill.", "She is working late.", "The street is noisy."], "answer": 2, "why": "Empêcher de = to stop someone from." },
+            { "q": "You want to say you've stopped taking the car. What do you say?", "options": ["J'ai arrêté de prendre la voiture.", "J'ai arrêté prendre la voiture.", "J'ai arrêté à prendre la voiture."], "answer": 0, "why": "Arrêter de." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "à, de or d'",
+          "help": "Write à, de or d'.",
+          "items": [
+            { "q": "Théo a réussi ___ ouvrir la montre.", "x": "à", "en": "Théo managed to open the watch.", "why": "Réussir à." },
+            { "q": "Essaie ___ dormir un peu.", "x": "de", "en": "Try to sleep a little.", "why": "Essayer de." },
+            { "q": "Elle a accepté ___ venir avec nous.", "x": "de", "en": "She agreed to come with us.", "why": "Accepter de." },
+            { "q": "N'hésite pas ___ me poser des questions.", "x": "à", "en": "Don't hesitate to ask me questions.", "why": "Hésiter à." },
+            { "q": "J'ai besoin ___ un nouveau téléphone.", "x": "d'", "en": "I need a new phone.", "why": "Avoir besoin de, d' before a vowel." },
+            { "q": "Nous continuons ___ chercher.", "x": "à", "en": "We're carrying on looking.", "why": "Continuer à." },
+            { "q": "Il rêve ___ partir en Suisse.", "x": "de", "en": "He dreams of going to Switzerland.", "why": "Rêver de." },
+            { "q": "Tu as le temps ___ passer chez moi ?", "x": "de", "en": "Have you got time to drop in at my place?", "why": "Avoir le temps de." },
+            { "q": "J'ai oublié ___ éteindre mon ordinateur.", "x": "d'", "en": "I forgot to switch off my computer.", "why": "Oublier de, d' before a vowel." },
+            { "q": "Lucien aide Théo ___ ouvrir une horloge.", "x": "à", "en": "Lucien is helping Théo to open a clock.", "why": "Aider quelqu'un à." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "He decided to tell everything.", "x": "Il a décidé de tout dire.", "alts": ["Il a décidé de tout raconter."], "why": "Décider de. Tout goes before the infinitive." },
+            { "en": "I've started to understand.", "x": "J'ai commencé à comprendre.", "alts": ["Je commence à comprendre."], "why": "Commencer à." },
+            { "en": "She forgot to call me.", "x": "Elle a oublié de m'appeler.", "alts": ["Elle a oublié de me téléphoner."], "why": "Oublier de, and me before the infinitive." },
+            { "en": "We need a computer.", "x": "Nous avons besoin d'un ordinateur.", "alts": ["On a besoin d'un ordinateur."], "why": "Avoir besoin de, d' before a vowel." },
+            { "en": "He refuses to give up.", "x": "Il refuse d'abandonner.", "why": "Refuser de, d' before a vowel." },
+            { "en": "I decided not to go.", "x": "J'ai décidé de ne pas y aller.", "alts": ["J'ai décidé de ne pas partir."], "why": "Ne pas together before the infinitive." },
+            { "en": "I don't have time to eat.", "x": "Je n'ai pas le temps de manger.", "why": "Avoir le temps de." },
+            { "en": "Who is looking after the children?", "x": "Qui s'occupe des enfants ?", "why": "S'occuper de: de + les = des." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "He decided not to come.", "x": "Il a décidé de ne pas venir.", "chips": ["il", "a", "décidé", "de", "ne", "pas", "venir"] },
+            { "en": "I forgot to say hello to her.", "x": "J'ai oublié de lui dire bonjour.", "chips": ["j'ai", "oublié", "de", "lui", "dire", "bonjour"] },
+            { "en": "We started to repair it.", "x": "Nous avons commencé à la réparer.", "chips": ["nous", "avons", "commencé", "à", "la", "réparer"] },
+            { "en": "Are you allowed to go out tonight? (to a friend)", "x": "Tu as le droit de sortir ce soir ?", "chips": ["tu", "as", "le", "droit", "de", "sortir", "ce", "soir"] },
+            { "en": "The rain stopped us going out.", "x": "La pluie nous a empêchés de sortir.", "chips": ["la", "pluie", "nous", "a", "empêchés", "de", "sortir"] },
+            { "en": "Don't hesitate to call me. (formal)", "x": "N'hésitez pas à m'appeler.", "chips": ["n'hésitez", "pas", "à", "m'appeler"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What have you decided to do this year? Say one thing you've started to do, one thing you've stopped doing and one thing you feel like doing.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "A verb with à or de before an infinitive", "type": "regex", "pattern": "\\b(commenc[ée]|continu[ée]|r[ée]ussi|appris|d[ée]cid[ée]|arr[êe]t[ée]|essay[ée]|oubli[ée]|refus[ée]|envie|besoin|commence|continue|d[ée]cide|arr[êe]te|essaie)\\s+(à|de|d['’])", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Cette année, j'ai décidé d'apprendre le français. J'ai commencé à lire un journal en français le dimanche. J'ai arrêté de regarder mon portable au lit. Et j'ai envie de passer une semaine à Besançon en été."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-14-l2",
+      "title": "Because of, thanks to, so; agreeing and disagreeing",
+      "canDo": "give reasons and results, say what something is for, agree and disagree",
+      "intro": "Words for why (parce que, à cause de, grâce à), for so (donc, c'est pour ça que) and for what for (pour). Then phrases for agreeing and disagreeing, and words for the computer.",
+      "words": [
+        { "x": "un ordinateur", "en": "a computer" },
+        { "x": "un clavier", "en": "a keyboard" },
+        { "x": "une souris", "en": "a mouse" },
+        { "x": "un fichier", "en": "a file" },
+        { "x": "un dossier", "en": "a folder, a file (papers)" },
+        { "x": "un site", "en": "a website" },
+        { "x": "un lien", "en": "a link" },
+        { "x": "un mot de passe", "en": "a password" },
+        { "x": "un réseau", "en": "a network" },
+        { "x": "une imprimante", "en": "a printer" },
+        { "x": "imprimer", "en": "to print" },
+        { "x": "télécharger", "en": "to download" },
+        { "x": "enregistrer", "en": "to save, to record" },
+        { "x": "cliquer", "en": "to click" },
+        { "x": "en ligne", "en": "online" },
+        { "x": "une recherche", "en": "a search, research" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Why" },
+        { "t": "table", "head": ["Word", "Then", "Example", "In English"], "rows": [
+          ["parce que", "a sentence", "Il n'est pas venu parce qu'il était malade.", "He didn't come because he was ill."],
+          ["à cause de", "a noun, a bad cause", "Le train est en retard à cause de la neige.", "The train is late because of the snow."],
+          ["grâce à", "a noun, a good cause", "J'ai trouvé la pièce grâce à Internet.", "I found the part thanks to the internet."]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "<i>De + le</i> makes <i>du</i> and <i>à + le</i> makes <i>au</i>: <i>à cause du bruit, grâce au train</i>. With a person: <i>à cause de lui, grâce à toi</i>." },
+        { "t": "h", "text": "So" },
+        { "t": "list", "items": [
+          "<i>Il pleuvait, donc on est restés à la maison.</i>: It was raining, so we stayed at home.",
+          "<i>Il était tard, alors je suis rentré.</i>: It was late, so I went home.",
+          "<i>Il n'a pas trouvé la pièce, c'est pour ça qu'il est triste.</i>: He hasn't found the part, that's why he's sad."
+        ] },
+        { "t": "h", "text": "What for" },
+        { "t": "p", "html": "<i>Pour</i> + infinitive, when it's the same person: <i>J'utilise l'ordinateur pour chercher des pièces.</i> (I use the computer to look for parts.) <i>Pour</i> + noun: <i>C'est pour le travail.</i> (It's for work.)" },
+        { "t": "h", "text": "Opinions" },
+        { "t": "list", "items": [
+          "<i>À mon avis, ...</i>: In my opinion, ...",
+          "<i>Pour moi, ...</i>: For me, ...",
+          "<i>Je pense que, je trouve que, je crois que</i> + a normal verb: I think that"
+        ] },
+        { "t": "p", "html": "For I don't think that ..., say <i>je pense que ce n'est pas ...</i>: <i>je ne pense pas que</i> + a sentence takes another verb form, the subjunctive. As a short answer, <i>Je ne pense pas.</i> is fine." },
+        { "t": "h", "text": "Agreeing and disagreeing" },
+        { "t": "table", "head": ["Agreeing", "In English", "Disagreeing", "In English"], "rows": [
+          ["Je suis d'accord avec toi.", "I agree with you.", "Je ne suis pas d'accord.", "I don't agree."],
+          ["Tu as raison.", "You're right.", "Tu as tort.", "You're wrong."],
+          ["C'est vrai.", "That's true.", "Ce n'est pas vrai.", "That's not true."],
+          ["Moi aussi.", "Me too.", "Pas du tout.", "Not at all."],
+          ["Moi non plus.", "Me neither (after a negative).", "Oui, mais ...", "Yes, but ..."]
+        ], "targetCols": [0, 2] },
+        { "t": "h", "text": "On the computer" },
+        { "t": "list", "items": [
+          "<i>allumer l'ordinateur</i>: to switch on the computer",
+          "<i>taper son mot de passe</i>: to type your password",
+          "<i>cliquer sur un lien</i>: to click on a link",
+          "<i>télécharger un fichier</i>: to download a file",
+          "<i>enregistrer un document</i>: to save a document",
+          "<i>chercher sur Internet</i>: to look on the internet",
+          "<i>acheter en ligne</i>: to buy online"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Je ne trouve pas le fichier, c'est pour ça que je t'appelle.", "en": "I can't find the file, that's why I'm calling you." },
+          { "x": "Grâce à ce site, j'ai trouvé un vieux catalogue.", "en": "Thanks to this website, I found an old catalogue." },
+          { "x": "À cause du réseau, je n'ai pas pu envoyer le mail.", "en": "Because of the network, I couldn't send the email." },
+          { "x": "Il faut un mot de passe pour imprimer.", "en": "You need a password to print." },
+          { "x": "Je n'aime pas acheter en ligne. Moi non plus.", "en": "I don't like buying online. Me neither." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>À cause de il pleut</i> is wrong: <i>à cause de</i> takes a noun. <i>Parce qu'il pleut</i> or <i>à cause de la pluie.</i><br><i>Je suis tort</i> is wrong: <i>J'ai tort.</i> Raison and tort go with avoir.<br><i>Moi aussi</i> after a negative is wrong: <i>Je n'aime pas ça. Moi non plus.</i>" }
+      ],
+      "rules": [
+        "parce que + sentence; à cause de + noun (bad); grâce à + noun (good)",
+        "donc, alors, c'est pour ça que: so, that's why",
+        "pour + infinitive: J'utilise l'ordinateur pour travailler",
+        "avoir raison, avoir tort. Moi aussi; after a negative, moi non plus"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Le match est annulé ___ la pluie.", "options": ["grâce à", "à cause de", "parce que"], "answer": 1, "why": "A bad cause, before a noun: à cause de." },
+            { "q": "J'ai trouvé un travail ___ mon professeur.", "options": ["grâce à", "à cause de", "parce que"], "answer": 0, "why": "A good cause, before a noun: grâce à." },
+            { "q": "Je suis fatigué ___ j'ai mal dormi.", "options": ["à cause de", "grâce à", "parce que"], "answer": 2, "why": "A whole sentence follows: parce que." },
+            { "q": "Your friend says « Je n'ai pas faim. » You aren't hungry either. What do you say?", "options": ["Moi aussi.", "Moi non plus.", "Pas du tout."], "answer": 1, "why": "After a negative: moi non plus." },
+            { "q": "What does Samia think?", "x": "Tu as tort, Théo. À mon avis, il faut demander à Lucien.", "options": ["Théo must ask Lucien.", "Théo is right.", "Lucien is wrong."], "answer": 0, "why": "Tu as tort = you're wrong. Il faut demander = he must ask." },
+            { "q": "Why is the email late?", "x": "Le mail est arrivé en retard à cause du réseau.", "options": ["The computer was off.", "There was a problem with the network.", "He forgot to send it."], "answer": 1, "why": "À cause du réseau = because of the network." },
+            { "q": "What does he use the computer for?", "x": "J'ai un ordinateur pour mes photos, pas pour le travail.", "options": ["For work", "For his photos", "For games"], "answer": 1, "why": "Pour + noun = for." },
+            { "q": "A friend says Besançon is a beautiful town. You agree. What do you say?", "options": ["Je suis d'accord avec toi.", "Je suis d'accord avec.", "J'ai d'accord avec toi."], "answer": 0, "why": "Être d'accord avec quelqu'un." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The missing word",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "Il est resté chez lui à ___ du froid.", "x": "cause", "en": "He stayed at home because of the cold.", "why": "À cause de + du froid." },
+            { "q": "Grâce ___ train, je suis arrivé à l'heure.", "x": "au", "en": "Thanks to the train, I arrived on time.", "why": "À + le = au." },
+            { "q": "Elle a manqué le bus, c'est pour ___ qu'elle est en retard.", "x": "ça", "alts": ["cela"], "en": "She missed the bus, that's why she's late.", "why": "C'est pour ça que = that's why." },
+            { "q": "Tu as ___ : ce site est très utile.", "x": "raison", "en": "You're right: this website is very useful.", "why": "Avoir raison = to be right." },
+            { "q": "Clique sur ce ___ pour télécharger le fichier.", "x": "lien", "en": "Click on this link to download the file.", "why": "Un lien = a link." },
+            { "q": "J'ai besoin de mon mot de ___ pour imprimer.", "x": "passe", "en": "I need my password to print.", "why": "Un mot de passe = a password." },
+            { "q": "Il pleut, ___ je prends le tram.", "x": "donc", "alts": ["alors"], "en": "It's raining, so I'm taking the tram.", "why": "Donc or alors = so." },
+            { "q": "N'oublie pas d'___ ton document !", "x": "enregistrer", "en": "Don't forget to save your document!", "why": "Enregistrer = to save." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The train is late because of the snow.", "x": "Le train est en retard à cause de la neige.", "why": "À cause de + noun." },
+            { "en": "Thanks to you, I found the file.", "x": "Grâce à toi, j'ai trouvé le fichier.", "alts": ["J'ai trouvé le fichier grâce à toi.", "Grâce à vous, j'ai trouvé le fichier.", "J'ai trouvé le fichier grâce à vous."], "why": "Grâce à + a good cause." },
+            { "en": "I agree with you. (to a friend)", "x": "Je suis d'accord avec toi.", "why": "Être d'accord avec." },
+            { "en": "You're wrong. (to a friend)", "x": "Tu as tort.", "why": "Avoir tort." },
+            { "en": "I'm saving the file to print it.", "x": "J'enregistre le fichier pour l'imprimer.", "why": "Pour + infinitive, and l' before imprimer." },
+            { "en": "I didn't come because I was ill.", "x": "Je ne suis pas venu parce que j'étais malade.", "alts": ["Je ne suis pas venue parce que j'étais malade."], "why": "Parce que + a sentence." },
+            { "en": "In my opinion, it's too expensive.", "x": "À mon avis, c'est trop cher.", "alts": ["Pour moi, c'est trop cher."], "why": "À mon avis = in my opinion." },
+            { "en": "He's tired, that's why he's staying at home.", "x": "Il est fatigué, c'est pour ça qu'il reste à la maison.", "alts": ["Il est fatigué, c'est pour ça qu'il reste chez lui.", "Il est fatigué, donc il reste à la maison.", "Il est fatigué, alors il reste à la maison."], "why": "C'est pour ça que = that's why." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "un clavier", "en": "a keyboard" },
+            { "x": "une souris", "en": "a mouse" },
+            { "x": "une imprimante", "en": "a printer" },
+            { "x": "télécharger", "en": "to download" },
+            { "x": "un réseau", "en": "a network" },
+            { "x": "en ligne", "en": "online" },
+            { "x": "Pas du tout.", "en": "Not at all." },
+            { "x": "Moi non plus.", "en": "Me neither." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What do you use the internet for? Say one thing that is good about it and one thing that is bad, with a reason.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "pour + infinitive", "type": "regex", "pattern": "\\bpour\\s+\\p{L}+(er|ir|re)\\b", "flags": "iu" },
+                { "label": "parce que, à cause de or grâce à", "type": "regex", "pattern": "parce qu|[àa] cause d|gr[âa]ce [àa]u?x?", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "J'utilise Internet pour lire les nouvelles et pour parler avec ma famille. Grâce à Internet, je vois mes petits-enfants tous les dimanches. Mais à cause de mon portable, je dors mal : je le regarde trop le soir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-14-l3",
+      "title": "Saving energy at home: craindre, éteindre",
+      "canDo": "use craindre and éteindre, and talk about saving energy at home",
+      "intro": "Craindre (to fear) and éteindre (to switch off) are irregular: they take gn in the plural. Then the words and phrases for saving energy at home.",
+      "words": [
+        { "x": "éteindre", "en": "to switch off, put out" },
+        { "x": "trier", "en": "to sort" },
+        { "x": "recycler", "en": "to recycle" },
+        { "x": "économiser", "en": "to save (money, energy)" },
+        { "x": "gaspiller", "en": "to waste" },
+        { "x": "une poubelle", "en": "a bin" },
+        { "x": "les déchets (m)", "en": "rubbish, waste" },
+        { "x": "l'énergie (f)", "en": "energy" },
+        { "x": "l'électricité (f)", "en": "electricity" },
+        { "x": "une facture", "en": "a bill" },
+        { "x": "la planète", "en": "the planet" },
+        { "x": "la pollution", "en": "pollution" },
+        { "x": "polluer", "en": "to pollute" },
+        { "x": "le climat", "en": "the climate" },
+        { "x": "l'environnement (m)", "en": "the environment" },
+        { "x": "un geste", "en": "a gesture, an act" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "craindre and éteindre" },
+        { "t": "table", "head": ["Person", "craindre", "éteindre"], "rows": [
+          ["je, j'", "crains", "éteins"],
+          ["tu", "crains", "éteins"],
+          ["il, elle, on", "craint", "éteint"],
+          ["nous", "craignons", "éteignons"],
+          ["vous", "craignez", "éteignez"],
+          ["ils, elles", "craignent", "éteignent"],
+          ["perfect", "j'ai craint", "j'ai éteint"],
+          ["future", "je craindrai", "j'éteindrai"],
+          ["command", "", "Éteins ! Éteignez !"]
+        ], "targetCols": [1, 2] },
+        { "t": "p", "html": "The singular drops the d: <i>je crains, il éteint</i>. The plural has gn: <i>nous éteignons, ils craignent</i>. <i>Peindre</i> (to paint) goes the same way: <i>je peins, nous peignons, j'ai peint</i>." },
+        { "t": "p", "html": "<i>Craindre</i> is more formal than <i>avoir peur</i>: <i>Je crains de ne pas trouver les mots.</i> The opposite of <i>éteindre</i> is <i>allumer</i>: <i>allume la lumière, éteins la lumière</i>." },
+        { "t": "h", "text": "At home" },
+        { "t": "list", "items": [
+          "<i>éteindre la lumière, les appareils</i>: to switch off the light, the appliances",
+          "<i>baisser le chauffage</i>: to turn the heating down",
+          "<i>économiser l'eau et l'électricité</i>: to save water and electricity",
+          "<i>faire des économies</i>: to save money",
+          "<i>trier les déchets</i>: to sort the rubbish",
+          "<i>la poubelle jaune</i>: the recycling bin (in many towns)",
+          "<i>un sac en tissu, une bouteille en verre</i>: a cloth bag, a glass bottle",
+          "<i>un petit geste</i>: a small thing you do"
+        ] },
+        { "t": "h", "text": "Giving advice" },
+        { "t": "p", "html": "A command, often with <i>pour</i> + infinitive in front: <i>Pour économiser l'énergie, éteignez les lumières.</i> (To save energy, switch off the lights.) <i>Pensez à trier vos déchets.</i> (Remember to sort your rubbish.)" },
+        { "t": "ex", "items": [
+          { "x": "Nous éteignons toujours le chauffage la nuit.", "en": "We always switch the heating off at night." },
+          { "x": "Ils craignent de recevoir une grosse facture.", "en": "They're afraid of getting a big bill." },
+          { "x": "Ne gaspillez pas l'eau : c'est bon pour la planète.", "en": "Don't waste water: it's good for the planet." },
+          { "x": "Dans notre immeuble, tout le monde trie ses déchets.", "en": "In our building everyone sorts their rubbish." },
+          { "x": "Les voitures polluent, c'est pour ça que je prends le tram.", "en": "Cars pollute, that's why I take the tram." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ferme la lumière</i> is wrong: <i>Éteins la lumière.</i><br><i>Nous éteindons</i> is wrong: <i>Nous éteignons.</i><br><i>Sauver de l'argent</i> is wrong: <i>économiser de l'argent</i> or <i>faire des économies</i>. <i>Sauver</i> is to rescue: <i>sauver la planète</i>." }
+      ],
+      "rules": [
+        "éteindre: j'éteins, nous éteignons, ils éteignent, j'ai éteint",
+        "craindre: je crains, nous craignons, ils craignent, j'ai craint",
+        "Switch off the light: éteindre la lumière, never fermer",
+        "Save money, energy: économiser. Rescue: sauver"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Le soir, nous ___ toutes les lumières.", "options": ["éteindons", "éteignons", "éteinons"], "answer": 1, "why": "Nous éteignons: gn in the plural." },
+            { "q": "Ils ___ le froid.", "options": ["craignent", "craindent", "crainent"], "answer": 0, "why": "Ils craignent." },
+            { "q": "Tu as ___ la télé ?", "options": ["éteindu", "éteigné", "éteint"], "answer": 2, "why": "The past participle is éteint." },
+            { "q": "You're leaving the room and the light is on. What does your friend say?", "options": ["Ferme la lumière !", "Éteins la lumière !", "Arrête la lumière !"], "answer": 1, "why": "Éteindre la lumière." },
+            { "q": "What does Karim do?", "x": "Karim trie ses déchets et il a un sac en tissu pour le marché.", "options": ["He wastes a lot.", "He sorts his rubbish.", "He buys plastic bags."], "answer": 1, "why": "Trier les déchets = to sort the rubbish." },
+            { "q": "Why are they happy?", "x": "Grâce au nouveau chauffage, notre facture a baissé.", "options": ["The bill is lower.", "The heating is free.", "The house is warmer."], "answer": 0, "why": "La facture a baissé = the bill has gone down." },
+            { "q": "What is she afraid of?", "x": "Elle craint de gaspiller de l'argent.", "options": ["Losing her purse", "Wasting money", "A big bill"], "answer": 1, "why": "Gaspiller = to waste." },
+            { "q": "You want to save money. Which is right?", "options": ["Je veux sauver de l'argent.", "Je veux économiser de l'argent.", "Je veux garder des économies d'argent."], "answer": 1, "why": "Économiser de l'argent. Sauver is to rescue." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Verb forms",
+          "help": "Write the verb in brackets in the right form.",
+          "items": [
+            { "q": "J'___ mon ordinateur à minuit. (éteindre, present)", "x": "éteins", "en": "I switch off my computer at midnight.", "why": "J'éteins." },
+            { "q": "Vous ___ la radio, s'il vous plaît ? (éteindre, present)", "x": "éteignez", "en": "Will you switch the radio off, please?", "why": "Vous éteignez." },
+            { "q": "Il ___ la pluie. (craindre, present)", "x": "craint", "en": "He's afraid of the rain.", "why": "Il craint." },
+            { "q": "Nous ___ d'arriver en retard. (craindre, present)", "x": "craignons", "en": "We're afraid of arriving late.", "why": "Nous craignons." },
+            { "q": "Elle a ___ le chauffage avant de partir. (éteindre)", "x": "éteint", "en": "She switched off the heating before leaving.", "why": "J'ai éteint, elle a éteint." },
+            { "q": "___ la lumière, s'il te plaît ! (éteindre, command, tu)", "x": "Éteins", "alts": ["éteins"], "en": "Switch off the light, please!", "why": "Éteins, like tu éteins with no tu." },
+            { "q": "Les voitures ___ la ville. (polluer, present)", "x": "polluent", "en": "Cars pollute the town.", "why": "Ils polluent." },
+            { "q": "Quand tu partiras, tu ___ la lumière ? (éteindre, future)", "x": "éteindras", "en": "When you leave, will you switch off the light?", "why": "Future: j'éteindrai, tu éteindras." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Switch off the light! (to a friend)", "x": "Éteins la lumière !", "why": "Éteindre la lumière, command with tu." },
+            { "en": "We sort our rubbish.", "x": "Nous trions nos déchets.", "alts": ["On trie nos déchets.", "Nous trions les déchets.", "On trie les déchets."], "why": "Trier, nous trions." },
+            { "en": "To save energy, turn the heating down. (formal)", "x": "Pour économiser l'énergie, baissez le chauffage.", "alts": ["Baissez le chauffage pour économiser l'énergie."], "why": "Pour + infinitive, then a command." },
+            { "en": "They switch off their computers at night.", "x": "Ils éteignent leurs ordinateurs la nuit.", "alts": ["Elles éteignent leurs ordinateurs la nuit."], "why": "Ils éteignent." },
+            { "en": "I'm afraid of missing the train.", "x": "Je crains de manquer le train.", "alts": ["J'ai peur de manquer le train.", "Je crains de rater le train.", "J'ai peur de rater le train."], "why": "Craindre de + infinitive; craindre is more formal than avoir peur." },
+            { "en": "Don't waste water. (to a friend)", "x": "Ne gaspille pas l'eau.", "alts": ["Ne gaspille pas d'eau."], "why": "Gaspiller, command with tu: no s." },
+            { "en": "Electricity is expensive.", "x": "L'électricité coûte cher.", "alts": ["L'électricité est chère."], "why": "Coûter cher: cher does not change here." },
+            { "en": "Have you switched off the oven? (to a friend)", "x": "Tu as éteint le four ?", "alts": ["Est-ce que tu as éteint le four ?", "As-tu éteint le four ?"], "why": "Participle: éteint." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "One word in each gap. These come from earlier units.",
+          "items": [
+            { "q": "Il a enfin réussi ___ ouvrir la boîte.", "x": "à", "en": "He finally managed to open the box.", "why": "Réussir à." },
+            { "q": "N'oublie pas ___ appeler ta grand-mère.", "x": "d'", "en": "Don't forget to call your grandmother.", "why": "Oublier de, d' before a vowel." },
+            { "q": "Je cherche ___ clés depuis ce matin.", "x": "mes", "en": "I've been looking for my keys since this morning.", "why": "Chercher has no preposition: je cherche mes clés." },
+            { "q": "Nous attendons ___ bus depuis vingt minutes.", "x": "le", "en": "We've been waiting for the bus for twenty minutes.", "why": "Attendre has no preposition: attendre le bus." },
+            { "q": "Elle écoute ___ radio dans la cuisine.", "x": "la", "en": "She's listening to the radio in the kitchen.", "why": "Écouter has no preposition: écouter la radio." },
+            { "q": "Je regarde ___ photos de vacances.", "x": "les", "alts": ["mes", "des", "ces", "tes", "ses", "nos", "vos", "leurs"], "en": "I'm looking at the holiday photos.", "why": "Regarder has no preposition." },
+            { "q": "Il est allé à la poste ___ envoyer un colis.", "x": "pour", "en": "He went to the post office to send a parcel.", "why": "Pour + infinitive = to, in order to." },
+            { "q": "Quand tu ___ à Morteau, appelle-moi. (arriver)", "x": "arriveras", "en": "When you get to Morteau, call me.", "why": "Quand + future for the future." },
+            { "q": "Je te téléphonerai dès que j'___ le résultat. (avoir)", "x": "aurai", "en": "I'll phone you as soon as I have the result.", "why": "Dès que + future: j'aurai." },
+            { "q": "Il a ___ compris la question. (well)", "x": "bien", "en": "He understood the question well.", "why": "Short adverbs go between the helper and the participle." },
+            { "q": "Nous avons ___ mangé chez Leïla. (a lot)", "x": "beaucoup", "en": "We ate a lot at Leïla's.", "why": "Beaucoup between the helper and the participle." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What do you do at home to save energy or money? Say two things you do and one thing you don't do yet.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "éteindre, trier, économiser or baisser", "type": "regex", "pattern": "[ée]tein|[ée]teign|\\btri|[ée]conomis|baiss", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Chez moi, j'éteins toujours les lumières quand je quitte une pièce. Nous trions nos déchets, et j'ai un sac en tissu pour les courses. Mais je ne baisse pas encore le chauffage la nuit : j'ai trop froid !"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-14-story",
+      "title": "Le petit paquet",
+      "band": "A2",
+      "recap": "On 20 August Théo, Claire and Nina went to the watchmaking school at Morteau. Monsieur Vuillemin asked Théo to open Rachid's watch. Inside the back were the letters R. H. et L. M., Palente, 12.6.73, and one tiny piece was missing: nobody has made it for fifty years. Leïla has let Théo repair the watch on one condition: Lucien must not touch it.",
+      "cast": [
+        ["Théo", "Claire's son, 15, wants to be a watchmaker"],
+        ["Jeanne", "a watchmaker, Lucien's old partner"],
+        ["Lucien", "a watchmaker, 74, Rachid's friend in 1973"],
+        ["Nina", "from Leeds, a guide at the musée du Temps this summer"],
+        ["Leïla", "Samia's grandmother, Rachid's widow"]
+      ],
+      "paras": [
+        [
+          { "x": "En septembre, Théo passe tous ses soirs devant l'ordinateur.", "en": "In September Théo spends every evening in front of the computer." },
+          { "x": "Il cherche la petite pièce de la montre de Rachid sur les sites des collectionneurs et sur les forums.", "en": "He looks for the little piece of Rachid's watch on collectors' websites and on forums." },
+          { "x": "Il a envoyé cent mails, en français et en anglais.", "en": "He has sent a hundred emails, in French and in English." },
+          { "x": "Les réponses sont toujours les mêmes : personne ne fait plus cette pièce depuis cinquante ans.", "en": "The answers are always the same: nobody has made this piece for fifty years." }
+        ],
+        [
+          { "x": "Un soir, Jeanne le trouve dans l'atelier, les yeux rouges de fatigue.", "en": "One evening Jeanne finds him in the workshop, his eyes red with tiredness." },
+          { "x": "Pourquoi tu ne demandes pas à Lucien ? Il connaît ces montres par cœur.", "en": "Why don't you ask Lucien? He knows these watches by heart.", "s": "Jeanne" },
+          { "x": "Je ne peux pas. Leïla a accepté de me prêter la montre, mais Lucien ne doit pas la toucher.", "en": "I can't. Leïla agreed to lend me the watch, but Lucien mustn't touch it.", "s": "Théo" },
+          { "x": "Et si je lui demande la pièce, il va vouloir réparer la montre lui-même.", "en": "And if I ask him for the piece, he'll want to repair the watch himself.", "s": "Théo" },
+          { "x": "Tu as tort, et tu as raison. Moi aussi, j'ai toujours refusé de demander de l'aide.", "en": "You're wrong, and you're right. I've always refused to ask for help too.", "s": "Jeanne" }
+        ],
+        [
+          { "x": "Nina, elle, essaie de convaincre Lucien.", "en": "Nina, for her part, tries to persuade Lucien." },
+          { "x": "Parle à Leïla avant la réouverture. Elle a le droit de savoir.", "en": "Talk to Leïla before the reopening. She has the right to know.", "s": "Nina" },
+          { "x": "Je sais. Mais je crains de ne pas trouver les mots.", "en": "I know. But I'm afraid I won't find the words.", "s": "Lucien" },
+          { "x": "Ça fait cinquante ans que je les cherche.", "en": "I've been looking for them for fifty years.", "s": "Lucien" }
+        ],
+        [
+          { "x": "Le vendredi soir, à la boutique, Lucien a éteint la lampe de son établi et il s'est assis à côté de Jeanne.", "en": "On Friday evening at the shop, Lucien switched off the lamp on his bench and sat down next to Jeanne." },
+          { "x": "J'ai pris une décision. Le jour de la réouverture, je vais tout raconter, devant tout le monde.", "en": "I've made a decision. On the day of the reopening I'm going to tell everything, in front of everyone.", "s": "Lucien" },
+          { "x": "Et après, Leïla décidera.", "en": "And then Leïla will decide.", "s": "Lucien" },
+          { "x": "Jeanne n'a rien dit. Puis elle lui a pris la main.", "en": "Jeanne said nothing. Then she took his hand." }
+        ],
+        [
+          { "x": "Le matin, quand Théo est arrivé à l'atelier, il y avait un petit paquet de papier sur son établi.", "en": "In the morning, when Théo arrived at the workshop, there was a small paper packet on his bench." },
+          { "x": "Dedans, il a trouvé une toute petite pièce d'acier et un mot, dans la belle écriture de Lucien.", "en": "Inside he found a tiny piece of steel and a note, in Lucien's beautiful handwriting." },
+          { "x": "« Ne lui dis pas que c'est moi. »", "en": "\"Don't tell her it was me.\"" }
+        ]
+      ],
+      "gloss": [
+        { "x": "un collectionneur", "en": "a collector" },
+        { "x": "un forum", "en": "an internet forum" },
+        { "x": "les mêmes", "en": "the same" },
+        { "x": "la fatigue", "en": "tiredness" },
+        { "x": "par cœur", "en": "by heart" },
+        { "x": "lui-même", "en": "himself" },
+        { "x": "convaincre", "en": "to persuade" },
+        { "x": "la réouverture", "en": "the reopening" },
+        { "x": "un mot", "en": "a note, a word" },
+        { "x": "l'écriture (f)", "en": "handwriting" },
+        { "x": "dedans", "en": "inside" }
+      ],
+      "questions": [
+        { "q": "What does Théo do every evening?", "options": ["He looks for the missing piece online.", "He repairs clocks with Lucien.", "He writes to the school at Morteau."], "answer": 0 },
+        { "q": "Why won't Théo ask Lucien?", "options": ["Lucien is too busy with the shop.", "Leïla said Lucien mustn't touch the watch.", "Jeanne told him not to."], "answer": 1 },
+        { "q": "What does Jeanne tell Théo?", "options": ["He must ask Lucien at once.", "He must give up.", "He is wrong and he is right."], "answer": 2 },
+        { "q": "What is Lucien afraid of?", "options": ["Not finding the words", "Losing the shop", "Leïla's anger"], "answer": 0 },
+        { "q": "What does Lucien decide?", "options": ["To write to Leïla", "To tell everything on the day of the reopening", "To repair the watch himself"], "answer": 1 },
+        { "q": "What is in the packet?", "options": ["A watch and a photo", "A letter from Leïla", "A tiny steel piece and a note"], "answer": 2 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-14-t1",
+      "title": "Forum des montres anciennes",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Sujet : Pièce introuvable pour une LIP de 1973", "en": "Topic: Part impossible to find for a 1973 LIP" }
+        ],
+        [
+          { "x": "theo_besancon : Bonjour à tous ! J'essaie de réparer une montre LIP de 1973 pour mon entrée à l'école d'horlogerie.", "en": "theo_besancon: Hello everyone! I'm trying to repair a 1973 LIP watch for my entrance to the watchmaking school." },
+          { "x": "Il manque une toute petite pièce, et sans elle, la montre ne peut pas marcher.", "en": "A tiny part is missing, and without it the watch can't work." },
+          { "x": "Je l'ai cherchée sur tous les sites, mais je n'ai rien trouvé. Quelqu'un peut m'aider ? Merci d'avance !", "en": "I've looked for it on every website, but I haven't found anything. Can anyone help me? Thanks in advance!" }
+        ],
+        [
+          { "x": "Marc_71 : J'ai eu le même problème l'année dernière.", "en": "Marc_71: I had the same problem last year." },
+          { "x": "J'ai réussi à trouver la pièce grâce à un vieil horloger du Haut-Doubs. Envoie-moi une photo, et je vais lui demander.", "en": "I managed to find the part thanks to an old watchmaker in the Haut-Doubs. Send me a photo, and I'll ask him." }
+        ],
+        [
+          { "x": "Collection_Dupuis : J'ai une LIP de 1974 en panne mais complète. Je la vends 150 €. Vous pouvez prendre la pièce dedans.", "en": "Collection_Dupuis: I have a 1974 LIP that doesn't work but is complete. I'm selling it for 150 euros. You can take the part out of it." }
+        ],
+        [
+          { "x": "Gérard25 : À mon avis, c'est impossible. Cette pièce n'existe plus depuis cinquante ans.", "en": "Gérard25: In my opinion it's impossible. This part hasn't existed for fifty years." },
+          { "x": "N'essaie pas, tu vas perdre ton temps. Achète une autre montre.", "en": "Don't try, you'll waste your time. Buy another watch." }
+        ],
+        [
+          { "x": "Mimi_horlogère : Je ne suis pas d'accord avec Gérard. N'abandonne pas !", "en": "Mimi_horlogère: I don't agree with Gérard. Don't give up!" },
+          { "x": "Dans ta ville, il y a sûrement un vieil horloger. N'hésite pas à lui demander : les vieux horlogers gardent tout dans leurs tiroirs.", "en": "There's surely an old watchmaker in your town. Don't hesitate to ask him: old watchmakers keep everything in their drawers." }
+        ]
+      ],
+      "gloss": [
+        { "x": "un sujet", "en": "a topic" },
+        { "x": "introuvable", "en": "impossible to find" },
+        { "x": "une entrée", "en": "an entrance" },
+        { "x": "il manque", "en": "there is ... missing" },
+        { "x": "merci d'avance", "en": "thanks in advance" },
+        { "x": "en panne", "en": "not working, broken down" },
+        { "x": "complet / complète", "en": "complete, whole" },
+        { "x": "dedans", "en": "inside it" },
+        { "x": "exister", "en": "to exist" },
+        { "x": "perdre son temps", "en": "to waste your time" },
+        { "x": "sûrement", "en": "surely, certainly" }
+      ],
+      "questions": [
+        { "q": "Why is Théo repairing the watch?", "options": ["To sell it", "For his entrance to the watchmaking school", "For a collector"], "answer": 1 },
+        { "q": "How did Marc find the same part?", "options": ["Thanks to an old watchmaker", "On a website", "In a shop in Switzerland"], "answer": 0 },
+        { "q": "What is Collection_Dupuis offering?", "options": ["To repair the watch", "The part alone for 150 euros", "A whole 1974 watch that doesn't work"], "answer": 2 },
+        { "q": "What does Gérard think?", "options": ["Théo must ask a watchmaker.", "It's impossible, and Théo should buy another watch.", "The part costs too much."], "answer": 1 },
+        { "q": "Who disagrees with Gérard?", "options": ["Marc", "Mimi", "Collection_Dupuis"], "answer": 1 },
+        { "q": "Where, according to Mimi, can Théo find the part?", "options": ["In an old watchmaker's drawers", "On a forum", "At the school"], "answer": 0 },
+        { "q": "How long has the part not existed, according to Gérard? Answer in French.", "accept": ["cinquante ans", "50 ans", "depuis cinquante ans", "depuis 50 ans", "Depuis cinquante ans.", "Cinquante ans."] }
+      ]
+    },
+    {
+      "id": "a2-14-t2",
+      "title": "Dix petits gestes pour économiser l'énergie",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "L'hiver arrive, et les factures aussi. Voici dix petits gestes pour économiser l'énergie, et de l'argent.", "en": "Winter is coming, and so are the bills. Here are ten small things you can do to save energy, and money." }
+        ],
+        [
+          { "x": "1. Éteignez la lumière quand vous quittez une pièce.", "en": "1. Switch off the light when you leave a room." },
+          { "x": "2. N'oubliez pas d'éteindre la télévision et l'ordinateur : ils consomment aussi la nuit.", "en": "2. Don't forget to switch off the television and the computer: they use power at night too." },
+          { "x": "3. Baissez le chauffage : 19 degrés suffisent dans le salon.", "en": "3. Turn the heating down: 19 degrees is enough in the living room." },
+          { "x": "4. Fermez les volets le soir.", "en": "4. Close the shutters in the evening." },
+          { "x": "5. Prenez une douche, pas un bain.", "en": "5. Have a shower, not a bath." },
+          { "x": "6. Lavez votre linge à 30 degrés.", "en": "6. Wash your clothes at 30 degrees." },
+          { "x": "7. Ne laissez pas la porte du frigo ouverte.", "en": "7. Don't leave the fridge door open." },
+          { "x": "8. Mettez un couvercle sur la casserole.", "en": "8. Put a lid on the saucepan." },
+          { "x": "9. Triez vos déchets : le verre, le papier, le plastique.", "en": "9. Sort your rubbish: glass, paper, plastic." },
+          { "x": "10. Débranchez le chargeur de votre téléphone.", "en": "10. Unplug your phone charger." }
+        ],
+        [
+          { "x": "Vos avis", "en": "Your opinions" },
+          { "x": "Paul, 34 ans : Je suis d'accord. Grâce à ces gestes, notre facture d'électricité a baissé cet hiver.", "en": "Paul, 34: I agree. Thanks to these things, our electricity bill went down this winter." },
+          { "x": "Aïcha, 52 ans : Moi aussi, je fais tout ça depuis des années. C'est bon pour la planète, et pour le porte-monnaie !", "en": "Aïcha, 52: I've been doing all that for years too. It's good for the planet, and for your purse!" },
+          { "x": "Robert, 70 ans : Je ne suis pas d'accord. À mon âge, j'ai froid à 19 degrés, donc je ne baisse pas le chauffage !", "en": "Robert, 70: I don't agree. At my age I'm cold at 19 degrees, so I don't turn the heating down!" }
+        ]
+      ],
+      "gloss": [
+        { "x": "consommer", "en": "to use (power), consume" },
+        { "x": "suffire", "en": "to be enough" },
+        { "x": "les volets (m)", "en": "the shutters" },
+        { "x": "une douche, un bain", "en": "a shower, a bath" },
+        { "x": "le linge", "en": "washing, laundry" },
+        { "x": "un couvercle", "en": "a lid" },
+        { "x": "débrancher", "en": "to unplug" },
+        { "x": "un chargeur", "en": "a charger" },
+        { "x": "un avis", "en": "an opinion" },
+        { "x": "baisser", "en": "to go down, turn down" }
+      ],
+      "questions": [
+        { "q": "Why is the article useful now?", "options": ["Winter and the bills are coming.", "Electricity is cheaper.", "There is a new law."], "answer": 0 },
+        { "q": "Why switch off the television and the computer?", "options": ["They are dangerous.", "They use power at night too.", "They get too hot."], "answer": 1 },
+        { "q": "What temperature does the article give for the living room?", "options": ["30 degrees", "15 degrees", "19 degrees"], "answer": 2 },
+        { "q": "What should you do with your phone charger?", "options": ["Unplug it", "Put it in the recycling", "Switch it on at night"], "answer": 0 },
+        { "q": "What happened to Paul's electricity bill?", "options": ["It went up.", "It went down.", "It stayed the same."], "answer": 1 },
+        { "q": "Why doesn't Robert agree?", "options": ["He has no heating.", "He doesn't sort his rubbish.", "He is cold at 19 degrees."], "answer": 2 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-14-h1",
+      "title": "Demander à Lucien ?",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Nina, Théo and Jeanne in the workshop at rue du Cadran.",
+      "paras": [
+        [
+          { "x": "Théo, ça fait trois semaines que tu cherches cette pièce. Demande à Lucien !", "en": "Théo, you've been looking for this piece for three weeks. Ask Lucien!", "s": "Nina" },
+          { "x": "Non. Je ne veux pas, à cause de la condition de Leïla.", "en": "No. I don't want to, because of Leïla's condition.", "s": "Théo" },
+          { "x": "Il a raison, Nina. Une promesse, c'est une promesse.", "en": "He's right, Nina. A promise is a promise.", "s": "Jeanne" },
+          { "x": "Je ne suis pas d'accord. Leïla a dit : Lucien ne doit pas toucher la montre. Elle n'a pas dit : ne lui parle pas.", "en": "I don't agree. Leïla said: Lucien mustn't touch the watch. She didn't say: don't talk to him.", "s": "Nina" },
+          { "x": "C'est vrai. Mais s'il voit la montre, il va vouloir la réparer.", "en": "That's true. But if he sees the watch, he'll want to repair it.", "s": "Théo" },
+          { "x": "Ça, c'est sûr. Je le connais depuis cinquante ans.", "en": "That's for sure. I've known him for fifty years.", "s": "Jeanne" }
+        ],
+        [
+          { "x": "Mais grâce à lui, tu peux trouver la pièce en deux jours !", "en": "But thanks to him, you could find the piece in two days!", "s": "Nina" },
+          { "x": "Et si Lucien la répare, ce n'est plus mon travail. Non, je continue à chercher seul.", "en": "And if Lucien repairs it, it isn't my work any more. No, I'm carrying on looking on my own.", "s": "Théo" },
+          { "x": "Bon. Tu veux un café, Théo ?", "en": "Right. Do you want a coffee, Théo?", "s": "Jeanne" },
+          { "x": "Non merci, Jeanne, je n'ai pas le temps. J'ai encore quarante mails à lire.", "en": "No thank you, Jeanne, I don't have time. I've still got forty emails to read.", "s": "Théo" },
+          { "x": "Moi, je pense toujours que tu as tort.", "en": "I still think you're wrong.", "s": "Nina" },
+          { "x": "Et moi, je pense que vous avez raison tous les deux.", "en": "And I think you're both right.", "s": "Jeanne" }
+        ]
+      ],
+      "gloss": [
+        { "x": "une condition", "en": "a condition" },
+        { "x": "une promesse", "en": "a promise" },
+        { "x": "seul", "en": "alone, on my own" },
+        { "x": "tous les deux", "en": "both of you" }
+      ],
+      "questions": [
+        { "q": "How long has Théo been looking for the piece?", "options": ["Three days", "Three weeks", "Three months"], "answer": 1 },
+        { "q": "Who agrees with Théo at first?", "options": ["Jeanne", "Nina", "Nobody"], "answer": 0 },
+        { "q": "What does Nina say Leïla didn't forbid?", "options": ["Touching the watch", "Talking to Lucien", "Selling the watch"], "answer": 1 },
+        { "q": "What is Théo afraid Lucien will do?", "options": ["Tell Leïla", "Sell the watch", "Want to repair it himself"], "answer": 2 },
+        { "q": "How long has Jeanne known Lucien?", "options": ["Fifty years", "Fifteen years", "Five years"], "answer": 0 },
+        { "q": "Why doesn't Théo want a coffee?", "options": ["He doesn't like coffee.", "He has forty emails to read.", "He's going out with Nina."], "answer": 1 },
+        { "q": "What does Jeanne think at the end?", "options": ["Nina is wrong.", "Théo is wrong.", "They're both right."], "answer": 2 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-14-d1",
+      "title": "Deciding and stopping",
+      "lines": [
+        { "x": "Il a décidé de tout dire à Leïla.", "en": "He decided to tell Leïla everything." },
+        { "x": "J'ai commencé à réparer la vieille montre.", "en": "I've started to repair the old watch." },
+        { "x": "Elle a oublié d'éteindre la lumière de la cuisine.", "en": "She forgot to switch off the kitchen light." },
+        { "x": "Ils ont décidé de ne pas venir samedi.", "en": "They decided not to come on Saturday." },
+        { "x": "Nous éteignons le chauffage quand nous partons.", "en": "We switch off the heating when we leave." },
+        { "x": "Ils craignent de ne pas trouver la pièce.", "en": "They're afraid they won't find the piece." },
+        { "x": "Le bus est en retard à cause du vent.", "en": "The bus is late because of the wind." },
+        { "x": "J'ai trouvé un bon site grâce au forum.", "en": "I found a good website thanks to the forum." },
+        { "x": "Il pleuvait, c'est pour ça que nous sommes restés ici.", "en": "It was raining, that's why we stayed here." },
+        { "x": "Essaie d'ouvrir le fichier avant midi.", "en": "Try to open the file before noon." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-14-tr1",
+      "title": "Théo writes to a collector",
+      "intro": "Théo writes to a collector he doesn't know, so he says vous. A part, a piece: une pièce.",
+      "lines": [
+        { "en": "Hello, my name is Théo and I'm fifteen.", "x": "Bonjour, je m'appelle Théo et j'ai quinze ans.", "alts": ["Bonjour, je m'appelle Théo, j'ai quinze ans.", "Bonjour, je m'appelle Théo et j'ai 15 ans.", "Bonjour monsieur, je m'appelle Théo et j'ai quinze ans.", "Bonjour madame, je m'appelle Théo et j'ai quinze ans."] },
+        { "en": "I'm trying to repair a LIP watch from 1973.", "x": "J'essaie de réparer une montre LIP de 1973.", "alts": ["J'essaye de réparer une montre LIP de 1973."] },
+        { "en": "A tiny part is missing, so the watch doesn't work.", "x": "Il manque une toute petite pièce, donc la montre ne marche pas.", "alts": ["Il manque une toute petite pièce, alors la montre ne marche pas.", "Il manque une très petite pièce, donc la montre ne marche pas.", "Il manque une toute petite pièce, c'est pour ça que la montre ne marche pas.", "Une toute petite pièce manque, donc la montre ne marche pas."] },
+        { "en": "I've looked for it on lots of websites, but I haven't found anything.", "x": "Je l'ai cherchée sur beaucoup de sites, mais je n'ai rien trouvé.", "alts": ["Je l'ai cherché sur beaucoup de sites, mais je n'ai rien trouvé.", "Je l'ai cherchée sur beaucoup de sites mais je n'ai rien trouvé.", "Je l'ai cherchée sur de nombreux sites, mais je n'ai rien trouvé."] },
+        { "en": "I need it for my entrance to the watchmaking school.", "x": "J'en ai besoin pour mon entrée à l'école d'horlogerie.", "alts": ["J'ai besoin de cette pièce pour mon entrée à l'école d'horlogerie.", "J'en ai besoin pour entrer à l'école d'horlogerie."] },
+        { "en": "I've decided not to give up.", "x": "J'ai décidé de ne pas abandonner.", "alts": ["Mais j'ai décidé de ne pas abandonner."] },
+        { "en": "Can you help me? Thank you in advance.", "x": "Vous pouvez m'aider ? Merci d'avance.", "alts": ["Est-ce que vous pouvez m'aider ? Merci d'avance.", "Pouvez-vous m'aider ? Merci d'avance.", "Vous pouvez m'aider ? Je vous remercie par avance.", "Pourriez-vous m'aider ? Merci d'avance.", "Vous pourriez m'aider ? Merci d'avance."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-14-b1",
+      "title": "Without the car",
+      "sents": [
+        { "x": "L'année dernière, j'ai décidé d'arrêter de prendre la voiture pour aller au travail.", "en": "Last year I decided to stop taking the car to go to work." },
+        { "x": "J'ai hésité longtemps à cause de la pluie et du froid.", "en": "I hesitated for a long time because of the rain and the cold." },
+        { "x": "Mais j'avais envie de faire du sport, et j'avais besoin de faire des économies.", "en": "But I wanted to do some exercise, and I needed to save money." },
+        { "x": "Maintenant, je vais au bureau à vélo.", "en": "Now I go to the office by bike." },
+        { "x": "Grâce au vélo, je dors mieux.", "en": "Thanks to the bike, I sleep better." },
+        { "x": "Ma femme pense que j'ai raison, mais elle continue à prendre la voiture.", "en": "My wife thinks I'm right, but she carries on taking the car." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-14-s1",
+      "title": "At the computer repair shop",
+      "brief": "Your laptop (un ordinateur portable) won't switch on. You take it to a repair shop. Say vous. Explain the problem, answer the man's questions, ask when it will be ready and thank him.",
+      "turns": [
+        {
+          "npc": "Bonjour. Je peux vous aider ?",
+          "npcEn": "Hello. Can I help you?",
+          "intent": "Say hello, and say your laptop won't switch on.",
+          "accept": ["Bonjour, mon ordinateur portable ne s'allume pas.", "Bonjour monsieur. Mon ordinateur ne marche pas : il ne s'allume pas.", "Bonjour, j'ai un problème : mon ordinateur portable ne s'allume plus."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:ordinateur|portable|pc)(?![\\p{L}\\d])", "flags": "iu", "label": "say what: your laptop" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:allume|marche|fonctionne|d[eé]marre)(?![\\p{L}\\d])", "flags": "iu", "label": "say it won't switch on" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Ah. Depuis quand ?",
+          "npcEn": "Oh. Since when?",
+          "intent": "Say since Monday.",
+          "accept": ["Depuis lundi.", "Il ne s'allume pas depuis lundi.", "Depuis lundi matin."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])lundi(?![\\p{L}\\d])", "flags": "iu", "label": "say Monday" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Qu'est-ce que vous avez essayé de faire ?",
+          "npcEn": "What have you tried to do?",
+          "intent": "Say you tried to switch it on three times and you changed the plug socket.",
+          "accept": ["J'ai essayé de l'allumer trois fois, et j'ai changé de prise.", "J'ai essayé trois fois de l'allumer. J'ai aussi changé de prise.", "J'ai essayé de l'allumer trois fois et j'ai essayé une autre prise."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])essay[eé](?![\\p{L}\\d])", "flags": "iu", "label": "say you tried: j'ai essayé de" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:trois|3)(?![\\p{L}\\d])", "flags": "iu", "label": "three times" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])prises?(?![\\p{L}\\d])", "flags": "iu", "label": "the socket: une prise" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "J'ai besoin de votre mot de passe. Et vous avez une copie de vos fichiers ?",
+          "npcEn": "I need your password. And do you have a copy of your files?",
+          "intent": "Give your password: soleil25. Say no, you haven't got a copy, and you're afraid of losing your photos.",
+          "accept": ["Mon mot de passe, c'est soleil25. Non, je n'ai pas de copie. J'ai peur de perdre mes photos.", "C'est soleil25. Non, je n'ai pas de copie, et je crains de perdre mes photos.", "Le mot de passe est soleil25. Je n'ai pas de copie, j'ai peur de perdre mes photos."],
+          "require": [
+            { "type": "regex", "pattern": "soleil\\s*25", "flags": "iu", "label": "the password: soleil25" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:non|pas|aucune)(?![\\p{L}\\d])", "flags": "iu", "label": "say you have no copy" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:peur|crains|craint)(?![\\p{L}\\d])", "flags": "iu", "label": "say you're afraid: j'ai peur de, je crains de" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])photos?(?![\\p{L}\\d])", "flags": "iu", "label": "your photos" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Ne vous inquiétez pas. La réparation prend trois ou quatre jours.",
+          "npcEn": "Don't worry. The repair takes three or four days.",
+          "intent": "Ask if it can be ready before Friday, because you need it for work.",
+          "accept": ["Il peut être prêt avant vendredi ? J'en ai besoin pour le travail.", "Est-ce qu'il peut être prêt avant vendredi ? J'en ai besoin pour mon travail.", "C'est possible avant vendredi ? J'ai besoin de mon ordinateur pour travailler."],
+          "require": [
+            { "type": "question", "label": "ask a question" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])vendredi(?![\\p{L}\\d])", "flags": "iu", "label": "before Friday" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:besoin|travail|travailler|boulot)(?![\\p{L}\\d])", "flags": "iu", "label": "say you need it for work" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Je vais essayer. Je vous téléphone jeudi soir.",
+          "npcEn": "I'll try. I'll phone you on Thursday evening.",
+          "intent": "Say that's fine, thank him and say goodbye.",
+          "accept": ["D'accord, merci beaucoup. Au revoir, monsieur.", "Très bien. Merci, et bonne journée !", "Parfait, merci beaucoup. Au revoir !"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "thank him" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:au[^\\p{L}\\d]+revoir|bonne[^\\p{L}\\d]+(?:journ[eé]e|soir[eé]e))(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-14-k1",
+      "title": "Decisions, the internet and the environment",
+      "brief": "Answer about yourself. Give a reason each time, with parce que, à cause de or grâce à.",
+      "prompts": [
+        {
+          "x": "Tu utilises Internet pour quoi ?",
+          "en": "What do you use the internet for?",
+          "s": "Karim",
+          "hints": ["J'utilise Internet pour ...", "Grâce à Internet, ..."],
+          "model": [
+            { "x": "J'utilise Internet pour lire les nouvelles et pour acheter des livres.", "en": "I use the internet to read the news and to buy books." },
+            { "x": "Grâce à Internet, je parle avec ma sœur en Australie.", "en": "Thanks to the internet, I talk to my sister in Australia." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que tu as décidé de changer dans ta vie cette année ?",
+          "en": "What did you decide to change in your life this year?",
+          "s": "Samia",
+          "hints": ["J'ai décidé de ...", "J'ai arrêté de ..."],
+          "model": [
+            { "x": "J'ai décidé d'arrêter de manger de la viande tous les jours.", "en": "I decided to stop eating meat every day." },
+            { "x": "C'est bon pour moi, et c'est bon pour la planète.", "en": "It's good for me, and it's good for the planet." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que tu fais chez toi pour économiser l'énergie ? Parle pendant deux minutes.",
+          "en": "What do you do at home to save energy? Speak for two minutes.",
+          "s": "Nina",
+          "hints": ["J'éteins ...", "Je baisse ...", "Pour économiser, ...", "c'est pour ça que"],
+          "model": [
+            { "x": "Chez moi, nous faisons beaucoup de petits gestes.", "en": "At home we do lots of small things." },
+            { "x": "D'abord, j'éteins toujours la lumière quand je quitte une pièce.", "en": "First, I always switch the light off when I leave a room." },
+            { "x": "Le soir, nous éteignons la télévision et l'ordinateur.", "en": "In the evening we switch off the television and the computer." },
+            { "x": "En hiver, nous baissons le chauffage la nuit, parce que l'électricité coûte cher.", "en": "In winter we turn the heating down at night, because electricity is expensive." },
+            { "x": "Nous trions nos déchets, et j'ai un sac en tissu pour les courses.", "en": "We sort our rubbish, and I have a cloth bag for the shopping." },
+            { "x": "Je prends une douche, pas un bain, pour économiser l'eau.", "en": "I have a shower, not a bath, to save water." },
+            { "x": "Grâce à ces gestes, notre facture a baissé l'année dernière.", "en": "Thanks to these things, our bill went down last year." }
+          ]
+        },
+        {
+          "x": "De quoi est-ce que tu as besoin, et de quoi est-ce que tu as envie ?",
+          "en": "What do you need, and what do you feel like having?",
+          "s": "Karim",
+          "hints": ["J'ai besoin de ...", "J'ai envie de ..."],
+          "model": [
+            { "x": "J'ai besoin d'un nouveau téléphone, parce que le mien est cassé.", "en": "I need a new phone, because mine is broken." },
+            { "x": "Mais j'ai surtout envie de partir en vacances !", "en": "But most of all I feel like going on holiday!" }
+          ]
+        },
+        {
+          "x": "Les enfants utilisent trop leur portable. Tu es d'accord ?",
+          "en": "Children use their phones too much. Do you agree?",
+          "s": "Samia",
+          "hints": ["Je suis d'accord, parce que ...", "Je ne suis pas d'accord.", "À mon avis, ..."],
+          "model": [
+            { "x": "Oui, je suis d'accord. À mon avis, le portable les empêche de dormir.", "en": "Yes, I agree. In my opinion the phone stops them sleeping." },
+            { "x": "Mais grâce au portable, ils peuvent appeler leurs parents.", "en": "But thanks to the phone, they can call their parents." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que tu as commencé à apprendre depuis septembre ?",
+          "en": "What have you started to learn since September?",
+          "s": "Nina",
+          "hints": ["J'ai commencé à ...", "J'apprends à ..."],
+          "model": [
+            { "x": "J'ai commencé à apprendre la guitare en octobre.", "en": "I started to learn the guitar in October." },
+            { "x": "C'est difficile, mais je continue à jouer tous les soirs.", "en": "It's hard, but I keep on playing every evening." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-14-w1",
+      "title": "No more car on weekdays",
+      "prompt": "Write to a friend (tu). You've decided to stop using your car on weekdays. Say why, what it stops you doing and what it helps you do. 60 to 80 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["A greeting and your news: what you've decided.", "Why: parce que, à cause de.", "What it stops you doing.", "What it helps you do: grâce à.", "A question and a friendly ending."],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "décidé de or arrêté de", "type": "regex", "pattern": "d[ée]cid[ée]\\s+d|arr[êe]t[ée]\\s+d", "flags": "i" },
+        { "label": "A reason: parce que or à cause de", "type": "regex", "pattern": "parce qu|[àa] cause d", "flags": "i" },
+        { "label": "grâce à", "type": "regex", "pattern": "gr[âa]ce [àa]|gr[âa]ce au", "flags": "i" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t", "flags": "i" }
+      ],
+      "model": "Salut Julie ! J'ai une nouvelle : j'ai décidé d'arrêter de prendre la voiture pendant la semaine. Je l'utilise seulement le samedi et le dimanche. Pourquoi ? Parce que la voiture coûte trop cher, et à cause de la pollution. Ça m'empêche de dormir tard le matin : je pars à sept heures ! Mais grâce au vélo, je fais du sport tous les jours et je fais des économies. Et toi, tu vas au travail comment ? Bises, Anna"
+    },
+    {
+      "id": "a2-14-w2",
+      "title": "Repair it or buy a new one?",
+      "prompt": "A friend asks you: should she buy a new computer or repair her old one? Write her an email (tu) with your opinion, two reasons and a result. 80 to 100 words.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["A greeting, and thanks for her message.", "Your opinion: à mon avis, je pense que.", "Two reasons: parce que, grâce à, à cause de.", "So: donc, c'est pour ça que.", "An offer of help and a friendly ending."],
+      "checks": [
+        { "label": "At least 80 words", "type": "minWords", "n": 80 },
+        { "label": "Your opinion", "type": "regex", "pattern": "[àa] mon avis|je pense que|je trouve que|je crois que|pour moi", "flags": "i" },
+        { "label": "A reason", "type": "regex", "pattern": "parce qu|[àa] cause d|gr[âa]ce [àa]|gr[âa]ce au", "flags": "i" },
+        { "label": "A result: donc or c'est pour ça que", "type": "regex", "pattern": "\\bdonc\\b|c['’]est pour [çc]a qu|\\balors\\b", "flags": "i" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t", "flags": "i" }
+      ],
+      "model": "Salut Claire, merci pour ton message ! À mon avis, tu ne dois pas acheter un nouvel ordinateur. Ton ordinateur a seulement quatre ans, et le problème, c'est l'écran. Un nouvel écran coûte environ cent euros, mais un nouvel ordinateur coûte huit cents euros ! En plus, la réparation, c'est bon pour la planète. C'est pour ça que je pense qu'il faut le réparer. Il y a un bon magasin près de la gare : grâce à lui, mon vieil ordinateur marche toujours. Je peux venir avec toi samedi, si tu veux. Bises, Marc"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Il a arrêté ___ travailler à soixante ans.", "options": ["à", "de", "pour"], "answer": 1, "why": "Arrêter de.", "lesson": "a2-14-l1" },
+    { "kind": "choose", "q": "Elle continue ___ apprendre le piano.", "options": ["d'", "à", "pour"], "answer": 1, "why": "Continuer à.", "lesson": "a2-14-l1" },
+    { "kind": "choose", "q": "What did Leïla do?", "x": "Leïla a accepté de prêter la montre à Théo.", "options": ["She lent Théo the watch.", "She refused to lend it.", "She sold it to Théo."], "answer": 0, "why": "Accepter de = to agree to.", "lesson": "a2-14-l1" },
+    { "kind": "gap", "q": "Tu as le droit ___ entrer ici ?", "x": "d'", "en": "Are you allowed to come in here?", "why": "Avoir le droit de.", "lesson": "a2-14-l1" },
+    { "kind": "type", "en": "She refused to answer.", "x": "Elle a refusé de répondre.", "why": "Refuser de.", "lesson": "a2-14-l1" },
+    { "kind": "type", "en": "I've decided not to buy a car.", "x": "J'ai décidé de ne pas acheter de voiture.", "alts": ["J'ai décidé de ne pas acheter une voiture."], "why": "Ne pas together before the infinitive.", "lesson": "a2-14-l1" },
+    { "kind": "fix", "bad": "J'ai besoin un nouveau clavier.", "x": "J'ai besoin d'un nouveau clavier.", "en": "I need a new keyboard.", "why": "Avoir besoin de.", "lesson": "a2-14-l1" },
+    { "kind": "choose", "q": "Il est en retard ___ la neige.", "options": ["grâce à", "parce que", "à cause de"], "answer": 2, "why": "A bad cause, with a noun: à cause de.", "lesson": "a2-14-l2" },
+    { "kind": "choose", "q": "J'ai réussi mon examen ___ toi !", "options": ["grâce à", "à cause de", "parce que"], "answer": 0, "why": "A good cause, with a noun: grâce à.", "lesson": "a2-14-l2" },
+    { "kind": "choose", "q": "Who thinks the shop is too expensive?", "x": "Pour moi, ce magasin est trop cher. Je suis d'accord avec toi, dit Paul.", "options": ["Only the first speaker", "Paul and the first speaker", "Nobody"], "answer": 1, "why": "Je suis d'accord avec toi = I agree with you.", "lesson": "a2-14-l2" },
+    { "kind": "gap", "q": "Il ne vient pas ___ qu'il est malade.", "x": "parce", "en": "He isn't coming because he's ill.", "why": "Parce que + a sentence.", "lesson": "a2-14-l2" },
+    { "kind": "type", "en": "I agree with Karim.", "x": "Je suis d'accord avec Karim.", "why": "Être d'accord avec quelqu'un.", "lesson": "a2-14-l2" },
+    { "kind": "type", "en": "I'm downloading the file to read it tonight.", "x": "Je télécharge le fichier pour le lire ce soir.", "why": "Pour + infinitive, le before lire.", "lesson": "a2-14-l2" },
+    { "kind": "fix", "bad": "Tu es tort, Karim.", "x": "Tu as tort, Karim.", "en": "You're wrong, Karim.", "why": "Avoir tort.", "lesson": "a2-14-l2" },
+    { "kind": "order", "en": "It was cold, that's why we stayed at home.", "x": "Il faisait froid, c'est pour ça que nous sommes restés à la maison.", "chips": ["il", "faisait", "froid,", "c'est", "pour", "ça", "que", "nous", "sommes", "restés", "à", "la", "maison"], "lesson": "a2-14-l2" },
+    { "kind": "choose", "q": "Elles ___ toujours la télé à dix heures.", "options": ["éteignent", "éteindent", "éteinent"], "answer": 0, "why": "Ils, elles éteignent.", "lesson": "a2-14-l3" },
+    { "kind": "choose", "q": "What does the sign ask?", "x": "Merci d'éteindre la lumière avant de sortir.", "options": ["To close the door", "To switch the light off", "To turn the heating down"], "answer": 1, "why": "Éteindre la lumière = to switch the light off.", "lesson": "a2-14-l3" },
+    { "kind": "gap", "q": "Nous ___ de manquer le dernier tram. (craindre, present)", "x": "craignons", "en": "We're afraid of missing the last tram.", "why": "Nous craignons.", "lesson": "a2-14-l3" },
+    { "kind": "type", "en": "Don't waste electricity. (formal)", "x": "Ne gaspillez pas l'électricité.", "alts": ["Ne gaspillez pas d'électricité."], "why": "Gaspiller, command with vous.", "lesson": "a2-14-l3" },
+    { "kind": "fix", "bad": "Ferme la lumière de la cuisine, s'il te plaît.", "x": "Éteins la lumière de la cuisine, s'il te plaît.", "en": "Switch off the kitchen light, please.", "why": "Éteindre la lumière, never fermer.", "lesson": "a2-14-l3" }
+  ]
+}

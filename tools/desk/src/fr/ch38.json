@@ -1,0 +1,1164 @@
+{
+  "id": "b1-10",
+  "band": "B1",
+  "n": 10,
+  "title": "What has to happen",
+  "goal": "Make the present subjunctive of any verb, use it after il faut que, il vaut mieux que, vouloir que and aimer que, keep the infinitive when there is one subject, and talk about rules at home, at school and at work.",
+  "canDo": [
+    "make the present subjunctive of regular verbs from the ils form, and nous and vous from the nous form",
+    "make the subjunctive of être, avoir, aller, faire, pouvoir, savoir, vouloir, falloir, valoir",
+    "say what must happen: il faut que tu viennes, il vaut mieux qu'on parte",
+    "say what you want others to do: je veux que, j'aimerais que, je préfère que",
+    "keep the infinitive with one subject: je veux partir, il faut partir"
+  ],
+  "lessons": [
+    {
+      "id": "b1-10-l1",
+      "title": "That you finish, that we leave: the regular subjunctive",
+      "canDo": "make the present subjunctive of regular verbs and of verbs with two stems",
+      "intro": "The present subjunctive (subjonctif présent) follows que after il faut que, je veux que and some other phrases. For almost every verb: the ils form of the present, minus -ent, + -e, -es, -e, -ions, -iez, -ent.",
+      "words": [
+        { "x": "un règlement", "en": "rules, regulations" },
+        { "x": "une interdiction", "en": "a ban" },
+        { "x": "une obligation", "en": "an obligation" },
+        { "x": "autorisé / autorisée", "en": "allowed" },
+        { "x": "une permission", "en": "permission" },
+        { "x": "exiger", "en": "to demand, to require" },
+        { "x": "imposer", "en": "to impose" },
+        { "x": "une sanction", "en": "a penalty, a sanction" },
+        { "x": "punir", "en": "to punish" },
+        { "x": "une punition", "en": "a punishment" },
+        { "x": "respecter", "en": "to respect, to keep to" },
+        { "x": "le respect", "en": "respect" },
+        { "x": "surveiller", "en": "to watch, to supervise" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Form" },
+        { "t": "table", "head": ["Person", "parler (ils parlent)", "finir (ils finissent)", "attendre (ils attendent)"], "rows": [
+          ["que je, que j'", "que je parle", "que je finisse", "que j'attende"],
+          ["que tu", "que tu parles", "que tu finisses", "que tu attendes"],
+          ["qu'il, qu'elle, qu'on", "qu'il parle", "qu'il finisse", "qu'il attende"],
+          ["que nous", "que nous parlions", "que nous finissions", "que nous attendions"],
+          ["que vous", "que vous parliez", "que vous finissiez", "que vous attendiez"],
+          ["qu'ils, qu'elles", "qu'ils parlent", "qu'ils finissent", "qu'ils attendent"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "For <i>-er</i> verbs, <i>je, tu, il</i> and <i>ils</i> look and sound like the present: only <i>nous</i> and <i>vous</i> differ. Most other verbs are made the same way, from the <i>ils</i> form:" },
+        { "t": "list", "items": [
+          "<i>partir</i> (ils partent): <i>que je parte</i>",
+          "<i>dire</i> (ils disent): <i>que je dise</i>",
+          "<i>écrire</i> (ils écrivent): <i>que j'écrive</i>",
+          "<i>lire</i> (ils lisent): <i>que je lise</i>",
+          "<i>mettre</i> (ils mettent): <i>que je mette</i>",
+          "<i>connaître</i> (ils connaissent): <i>que je connaisse</i>",
+          "<i>suivre</i> (ils suivent): <i>que je suive</i>"
+        ] },
+        { "t": "h", "text": "Two stems" },
+        { "t": "p", "html": "When the <i>nous</i> form of the present has another stem, <i>nous</i> and <i>vous</i> keep it. They are the same as the imperfect: <i>que nous venions</i>, like <i>nous venions</i>." },
+        { "t": "table", "head": ["Verb", "que je", "que nous"], "rows": [
+          ["venir", "que je vienne", "que nous venions"],
+          ["prendre", "que je prenne", "que nous prenions"],
+          ["boire", "que je boive", "que nous buvions"],
+          ["devoir", "que je doive", "que nous devions"],
+          ["recevoir", "que je reçoive", "que nous recevions"],
+          ["voir", "que je voie", "que nous voyions"],
+          ["croire", "que je croie", "que nous croyions"],
+          ["tenir", "que je tienne", "que nous tenions"],
+          ["acheter", "que j'achète", "que nous achetions"],
+          ["appeler", "que j'appelle", "que nous appelions"],
+          ["payer", "que je paie", "que nous payions"],
+          ["envoyer", "que j'envoie", "que nous envoyions"],
+          ["mourir", "que je meure", "que nous mourions"]
+        ], "targetCols": [1, 2] },
+        { "t": "p", "html": "Verbs in <i>-ier</i> and <i>rire</i> write two <i>i</i>: <i>que nous étudiions, que vous riiez, que nous criions</i>." },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Subjunctive"], "rows": [
+          ["respecter (to respect)", "ils respectent", "que je respecte, que nous respections"],
+          ["surveiller (to watch)", "ils surveillent", "que je surveille, que nous surveillions"],
+          ["étudier (to study)", "ils étudient", "que j'étudie, que nous étudiions"],
+          ["contrôler (to check)", "ils contrôlent", "que je contrôle, que nous contrôlions"],
+          ["s'habiller (to get dressed)", "ils s'habillent", "que je m'habille, que nous nous habillions"]
+        ], "targetCols": [1, 2] },
+        { "t": "ex", "items": [
+          { "x": "Il faut que tu partes avant six heures.", "en": "You must leave before six." },
+          { "x": "Il faut que nous respections le règlement.", "en": "We must keep to the rules." },
+          { "x": "Il faut que vous preniez le train de 8 h.", "en": "You have to take the 8 o'clock train." },
+          { "x": "Il faut qu'elle écrive à ses parents.", "en": "She must write to her parents." },
+          { "x": "Il faut que nous étudiions ce chapitre ce soir.", "en": "We must study this chapter tonight." },
+          { "x": "Il faut que tu t'habilles chaudement.", "en": "You must dress warmly." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Il faut que tu pars</i> is wrong: <i>Il faut que tu partes.</i><br><i>Il faut que je prende</i> is wrong: <i>que je prenne.</i><br><i>Il faut que nous étudions</i> is wrong: <i>que nous étudiions.</i>" }
+      ],
+      "rules": [
+        "Subjunctive: the ils form minus -ent + -e, -es, -e, -ions, -iez, -ent",
+        "nous and vous take the nous stem: que je vienne, que nous venions",
+        "nous and vous look like the imperfect: que nous parlions",
+        "Two i: que nous étudiions, que vous riiez"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Il faut que tu ___ tes devoirs.", "options": ["finis", "finisses", "finissais"], "answer": 1, "why": "After il faut que: the subjunctive, que tu finisses." },
+            { "q": "Il faut que nous ___ le loyer avant le 5.", "options": ["payons", "payions", "paierons"], "answer": 1, "why": "Nous in the subjunctive: payions, like the imperfect." },
+            { "q": "What does she say?", "x": "Il faut que tu partes à sept heures.", "options": ["You must leave at seven.", "You left at seven.", "You can leave at seven if you like."], "answer": 0, "why": "Il faut que tu partes = you must leave." },
+            { "q": "How must they travel?", "x": "Il faut que vous preniez le bus de 8 h.", "options": ["By the 8 o'clock bus", "By car at 8", "On foot"], "answer": 0, "why": "Que vous preniez le bus = that you take the bus." },
+            { "q": "What do the pupils have to do?", "x": "Il faut que les élèves respectent le règlement.", "options": ["Keep to the rules", "Write the rules", "Change the rules"], "answer": 0, "why": "Respecter le règlement = to keep to the rules." },
+            { "q": "Il faut que je ___ cette lettre ce soir.", "options": ["lis", "lise", "lirai"], "answer": 1, "why": "Ils lisent: que je lise." },
+            { "q": "Il faut que nous ___ ensemble.", "options": ["étudions", "étudiions", "étudierions"], "answer": 1, "why": "Nous in the subjunctive of étudier: two i." },
+            { "q": "Your friend has to call her mother tonight. What do you tell her?", "options": ["Il faut que tu appelles ta mère ce soir.", "Il faut que tu appeles ta mère ce soir.", "Il faut que tu appelais ta mère ce soir."], "answer": 0, "why": "Ils appellent: que tu appelles, with ll." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The subjunctive",
+          "help": "Write the verb in brackets in the subjunctive.",
+          "items": [
+            { "q": "Il faut que tu ___ avant six heures. (partir)", "x": "partes", "en": "You must leave before six.", "why": "Ils partent: que tu partes." },
+            { "q": "Il faut que nous ___ le règlement. (respecter)", "x": "respections", "en": "We must keep to the rules.", "why": "Nous: respections, like the imperfect." },
+            { "q": "Il faut que vous ___ ce formulaire. (remplir)", "x": "remplissiez", "en": "You must fill in this form.", "why": "Ils remplissent: que vous remplissiez." },
+            { "q": "Il faut que j'___ à mes parents. (écrire)", "x": "écrive", "en": "I must write to my parents.", "why": "Ils écrivent: que j'écrive." },
+            { "q": "Il faut qu'elle ___ le train de 8 h. (prendre)", "x": "prenne", "en": "She must take the 8 o'clock train.", "why": "Ils prennent: qu'elle prenne." },
+            { "q": "Il faut que nous ___ ce soir. (venir)", "x": "venions", "en": "We must come tonight.", "why": "Nous keeps the nous stem: venions." },
+            { "q": "Il faut que vous ___ davantage. (étudier)", "x": "étudiiez", "en": "You must study more.", "why": "Vous: étudiiez, with two i." },
+            { "q": "Il faut qu'ils ___ la réponse. (attendre)", "x": "attendent", "en": "They must wait for the answer.", "why": "Ils attendent: qu'ils attendent." },
+            { "q": "Il faut que tu ___ ce film. (voir)", "x": "voies", "en": "You must see this film.", "why": "Ils voient: que tu voies." },
+            { "q": "Il faut que je ___ les élèves pendant la pause. (surveiller)", "x": "surveille", "en": "I have to supervise the pupils during the break.", "why": "Ils surveillent: que je surveille." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "You must leave. (to a friend)", "x": "Il faut que tu partes.", "why": "Il faut que + subjunctive." },
+            { "en": "We must wait.", "x": "Il faut que nous attendions.", "alts": ["Il faut qu'on attende."], "why": "Nous: attendions." },
+            { "en": "She must write to her brother.", "x": "Il faut qu'elle écrive à son frère.", "why": "Ils écrivent: qu'elle écrive." },
+            { "en": "You must take the train. (formal)", "x": "Il faut que vous preniez le train.", "why": "Vous keeps the nous stem: preniez." },
+            { "en": "They must keep to the rules.", "x": "Il faut qu'ils respectent les règles.", "alts": ["Il faut qu'elles respectent les règles.", "Il faut qu'ils respectent le règlement.", "Il faut qu'elles respectent le règlement."], "why": "Ils respectent: qu'ils respectent." },
+            { "en": "I must study tonight.", "x": "Il faut que j'étudie ce soir.", "why": "Ils étudient: que j'étudie." },
+            { "en": "We must study more.", "x": "Il faut que nous étudiions plus.", "alts": ["Il faut que nous étudiions davantage.", "Il faut qu'on étudie plus.", "Il faut qu'on étudie davantage."], "why": "Nous: étudiions, with two i." },
+            { "en": "He must come tomorrow.", "x": "Il faut qu'il vienne demain.", "alts": ["Demain, il faut qu'il vienne."], "why": "Ils viennent: qu'il vienne." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write four things that must happen this week, at home or at work, each with il faut que and a different person.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "il faut que twice", "type": "regex", "pattern": "faut qu[\\s\\S]*faut qu", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Cette semaine, il faut que je finisse un rapport pour mon chef. Il faut que mon fils écrive à sa grand-mère pour son anniversaire. Il faut que nous achetions un cadeau pour nos voisins. Et il faut que mon mari prenne rendez-vous chez le dentiste !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-10-l2",
+      "title": "That you be, that he go: the irregular subjunctive",
+      "canDo": "make the subjunctive of être, avoir, aller, faire, pouvoir, savoir, vouloir, falloir and valoir",
+      "intro": "Nine verbs have their own subjunctive: être, avoir, aller, faire, pouvoir, savoir, vouloir, falloir and valoir. Learn them as tables.",
+      "words": [
+        { "x": "l'éducation (f)", "en": "upbringing, education" },
+        { "x": "élever", "en": "to bring up, to raise" },
+        { "x": "un adolescent / une adolescente", "en": "a teenager" },
+        { "x": "l'adolescence (f)", "en": "adolescence, teenage years" },
+        { "x": "l'autorité (f)", "en": "authority" },
+        { "x": "autoritaire", "en": "strict, authoritarian" },
+        { "x": "laxiste", "en": "lax, too soft" },
+        { "x": "l'indépendance (f)", "en": "independence" },
+        { "x": "autonome", "en": "independent, self-reliant" },
+        { "x": "majeur / majeure", "en": "of age (18), major" },
+        { "x": "mineur / mineure", "en": "under age, minor" },
+        { "x": "une crise", "en": "a crisis, a fit" },
+        { "x": "un compromis", "en": "a compromise" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "être, avoir, aller, faire" },
+        { "t": "table", "head": ["Person", "être", "avoir", "aller", "faire"], "rows": [
+          ["je, j'", "que je sois", "que j'aie", "que j'aille", "que je fasse"],
+          ["tu", "que tu sois", "que tu aies", "que tu ailles", "que tu fasses"],
+          ["il, elle, on", "qu'il soit", "qu'il ait", "qu'il aille", "qu'il fasse"],
+          ["nous", "que nous soyons", "que nous ayons", "que nous allions", "que nous fassions"],
+          ["vous", "que vous soyez", "que vous ayez", "que vous alliez", "que vous fassiez"],
+          ["ils, elles", "qu'ils soient", "qu'ils aient", "qu'ils aillent", "qu'ils fassent"]
+        ], "targetCols": [1, 2, 3, 4] },
+        { "t": "h", "text": "pouvoir, savoir, vouloir" },
+        { "t": "table", "head": ["Person", "pouvoir", "savoir", "vouloir"], "rows": [
+          ["je", "que je puisse", "que je sache", "que je veuille"],
+          ["tu", "que tu puisses", "que tu saches", "que tu veuilles"],
+          ["il, elle, on", "qu'il puisse", "qu'il sache", "qu'il veuille"],
+          ["nous", "que nous puissions", "que nous sachions", "que nous voulions"],
+          ["vous", "que vous puissiez", "que vous sachiez", "que vous vouliez"],
+          ["ils, elles", "qu'ils puissent", "qu'ils sachent", "qu'ils veuillent"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "list", "items": [
+          "<i>falloir</i>: <i>qu'il faille</i>",
+          "<i>valoir</i>: <i>que je vaille, qu'il vaille, que nous valions, qu'ils vaillent</i>"
+        ] },
+        { "t": "p", "html": "<i>Que j'aie</i> sounds like <i>j'ai</i>, and <i>que tu aies, qu'il ait, qu'ils aient</i> all sound the same. <i>Soyons, soyez, ayons, ayez</i> have no <i>i</i> after the <i>y</i>. The commands <i>sois, aie, sache</i> are these forms." },
+        { "t": "h", "text": "Growing up" },
+        { "t": "list", "items": [
+          "<i>élever un enfant</i>: to bring up a child (<i>j'élève, nous élevons</i>)",
+          "<i>l'éducation</i>: upbringing, not only school",
+          "<i>un ado, une ado</i>: a teenager (spoken)",
+          "<i>des parents autoritaires, laxistes</i>: strict parents, parents who are too soft",
+          "<i>être majeur, être mineur</i>: to be over 18, under 18",
+          "<i>faire une crise</i>: to throw a fit"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Il faut que tu sois à la maison avant minuit.", "en": "You must be home before midnight." },
+          { "x": "Il faut que nous ayons une discussion.", "en": "We need to have a talk." },
+          { "x": "Il faut qu'il aille chez le médecin.", "en": "He must go to the doctor's." },
+          { "x": "Il faut que vous fassiez un compromis.", "en": "You must find a compromise." },
+          { "x": "Il faut qu'elle puisse dormir.", "en": "She must be able to sleep." },
+          { "x": "Il faut que les ados sachent dire non.", "en": "Teenagers must know how to say no." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Il faut que tu es là</i> is wrong: <i>que tu sois là.</i><br><i>Il faut que nous soyions</i> is wrong: <i>que nous soyons.</i><br><i>Il faut qu'il va</i> is wrong: <i>qu'il aille.</i>" }
+      ],
+      "rules": [
+        "être: que je sois, que nous soyons; avoir: que j'aie, que nous ayons",
+        "aller: que j'aille, que nous allions; faire: que je fasse",
+        "pouvoir: que je puisse; savoir: que je sache; vouloir: que je veuille, que nous voulions",
+        "No i after y: soyons, ayons"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Il faut que tu ___ patient.", "options": ["es", "sois", "soit"], "answer": 1, "why": "Être: que tu sois." },
+            { "q": "Il faut que j'___ mon permis avant l'été.", "options": ["ai", "aie", "aies"], "answer": 1, "why": "Avoir: que j'aie." },
+            { "q": "Il faut qu'il ___ chez le médecin.", "options": ["va", "aille", "alle"], "answer": 1, "why": "Aller: qu'il aille." },
+            { "q": "What do they need to do?", "x": "Il faut que vous fassiez un compromis.", "options": ["Find a compromise", "Have a row", "Stop talking"], "answer": 0, "why": "Faire un compromis = to find a compromise." },
+            { "q": "What are his parents like?", "x": "Ses parents sont très autoritaires.", "options": ["Very strict", "Very soft", "Never at home"], "answer": 0, "why": "Autoritaire = strict." },
+            { "q": "What happens at eighteen?", "x": "À dix-huit ans, on est majeur.", "options": ["You come of age.", "You leave school.", "You stop growing."], "answer": 0, "why": "Majeur = of age." },
+            { "q": "Il faut que nous ___ à l'heure.", "options": ["soyons", "soyions", "sommes"], "answer": 0, "why": "Être: que nous soyons, no i." },
+            { "q": "Your son has to know how to swim. What do you say?", "options": ["Il faut qu'il sait nager.", "Il faut qu'il sache nager.", "Il faut qu'il savait nager."], "answer": 1, "why": "Savoir: qu'il sache." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Nine verbs of their own",
+          "help": "Write the verb in brackets in the subjunctive.",
+          "items": [
+            { "q": "Il faut que tu ___ là à huit heures. (être)", "x": "sois", "en": "You must be there at eight.", "why": "Être: que tu sois." },
+            { "q": "Il faut que nous ___ de la patience. (avoir)", "x": "ayons", "en": "We must be patient.", "why": "Avoir: que nous ayons." },
+            { "q": "Il faut qu'ils ___ à la réunion. (aller)", "x": "aillent", "en": "They must go to the meeting.", "why": "Aller: qu'ils aillent." },
+            { "q": "Il faut que vous ___ attention. (faire)", "x": "fassiez", "en": "You must pay attention.", "why": "Faire: que vous fassiez." },
+            { "q": "Il faut qu'elle ___ venir. (pouvoir)", "x": "puisse", "en": "She must be able to come.", "why": "Pouvoir: qu'elle puisse." },
+            { "q": "Il faut que tu ___ la vérité. (savoir)", "x": "saches", "en": "You must know the truth.", "why": "Savoir: que tu saches." },
+            { "q": "Il faut que j'___ à la poste. (aller)", "x": "aille", "en": "I must go to the post office.", "why": "Aller: que j'aille." },
+            { "q": "Il faut que vous ___ autonomes. (être)", "x": "soyez", "en": "You must be independent.", "why": "Être: que vous soyez." },
+            { "q": "Il faut qu'il ___ son bac. (avoir)", "x": "ait", "en": "He must pass his baccalauréat.", "why": "Avoir: qu'il ait." },
+            { "q": "Il faut que nous ___ un effort. (faire)", "x": "fassions", "en": "We must make an effort.", "why": "Faire: que nous fassions." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Put it right",
+          "help": "One mistake in each line.",
+          "items": [
+            { "bad": "Il faut que tu es là à midi.", "x": "Il faut que tu sois là à midi.", "en": "You must be there at noon.", "why": "Être: que tu sois." },
+            { "bad": "Il faut que nous soyions prêts.", "x": "Il faut que nous soyons prêts.", "alts": ["Il faut que nous soyons prêtes."], "en": "We must be ready.", "why": "No i after y: soyons." },
+            { "bad": "Il faut que j'ai mon passeport.", "x": "Il faut que j'aie mon passeport.", "en": "I must have my passport.", "why": "Avoir: que j'aie." },
+            { "bad": "Il faut qu'il va chez le dentiste.", "x": "Il faut qu'il aille chez le dentiste.", "en": "He must go to the dentist's.", "why": "Aller: qu'il aille." },
+            { "bad": "Il faut qu'elle fait ses valises.", "x": "Il faut qu'elle fasse ses valises.", "en": "She must pack her cases.", "why": "Faire: qu'elle fasse." },
+            { "bad": "Il faut qu'ils peuvent dormir.", "x": "Il faut qu'ils puissent dormir.", "alts": ["Il faut qu'elles puissent dormir."], "en": "They must be able to sleep.", "why": "Pouvoir: qu'ils puissent." },
+            { "bad": "Il faut que vous savez la réponse.", "x": "Il faut que vous sachiez la réponse.", "en": "You must know the answer.", "why": "Savoir: que vous sachiez." },
+            { "bad": "Il faut que nous ayions le temps.", "x": "Il faut que nous ayons le temps.", "en": "We must have time.", "why": "No i after y: ayons." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "You must be patient. (to a friend)", "x": "Il faut que tu sois patient.", "alts": ["Il faut que tu sois patiente."], "why": "Être: que tu sois." },
+            { "en": "We must go to the bank.", "x": "Il faut que nous allions à la banque.", "alts": ["Il faut qu'on aille à la banque."], "why": "Aller: que nous allions." },
+            { "en": "He must have his keys.", "x": "Il faut qu'il ait ses clés.", "alts": ["Il faut qu'il ait ses clefs."], "why": "Avoir: qu'il ait." },
+            { "en": "You must do your homework. (to a child)", "x": "Il faut que tu fasses tes devoirs.", "why": "Faire: que tu fasses." },
+            { "en": "She must be able to come.", "x": "Il faut qu'elle puisse venir.", "why": "Pouvoir: qu'elle puisse." },
+            { "en": "They must know the truth.", "x": "Il faut qu'ils sachent la vérité.", "alts": ["Il faut qu'elles sachent la vérité."], "why": "Savoir: qu'ils sachent." },
+            { "en": "I must go.", "x": "Il faut que j'y aille.", "alts": ["Il faut que je parte.", "Il faut que je m'en aille."], "why": "Il faut que j'y aille is the usual way to say I must go." },
+            { "en": "We need to find a compromise.", "x": "Il faut que nous trouvions un compromis.", "alts": ["Il faut qu'on trouve un compromis.", "Il faut trouver un compromis."], "why": "Il faut que + subjunctive, or il faut + infinitive for everyone." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What must a sixteen-year-old be, have, know or be able to do? Write four sentences with il faut qu'un ado ... and être, avoir, savoir, pouvoir, faire or aller.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "An irregular subjunctive: soit, ait, sache, puisse, fasse, aille", "type": "regex", "pattern": "(?<!\\p{L})(?:sois|soit|soyons|soyez|soient|aie|aies|ait|ayons|ayez|aient|aille|ailles|aillent|fasse|fasses|fassions|fassiez|fassent|puisse|puisses|puissions|puissiez|puissent|sache|saches|sachions|sachiez|sachent)(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "À seize ans, il faut qu'un ado soit un peu autonome. Il faut qu'il sache faire la cuisine et laver ses vêtements. Il faut aussi qu'il puisse sortir avec ses amis le samedi. Mais il faut qu'il ait le temps de dormir !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-10-l3",
+      "title": "I want you to come: il faut que, vouloir que",
+      "canDo": "say what must happen and what you want others to do, and keep the infinitive with one subject",
+      "intro": "After il faut que, vouloir que, préférer que and the others below, the verb is in the subjunctive when the second half has another person. With one person, use the infinitive.",
+      "words": [
+        { "x": "étudier", "en": "to study" },
+        { "x": "contrôler", "en": "to check, to control" },
+        { "x": "un contrôle", "en": "a test, a check" },
+        { "x": "un surveillant / une surveillante", "en": "a supervisor (at school)" },
+        { "x": "un proviseur / une proviseure", "en": "a head teacher (lycée)" },
+        { "x": "un bulletin", "en": "a school report" },
+        { "x": "une moyenne", "en": "an average (mark)" },
+        { "x": "un trimestre", "en": "a term (three months)" },
+        { "x": "une heure de colle", "en": "a detention" },
+        { "x": "un dortoir", "en": "a dormitory" },
+        { "x": "l'orientation (f)", "en": "careers advice, choice of course" },
+        { "x": "réviser", "en": "to revise" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "que + subjunctive after these" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Il faut que tu viennes.", "You must come."],
+          ["Il ne faut pas que tu partes.", "You mustn't leave."],
+          ["Il vaut mieux que vous réserviez.", "You'd better book."],
+          ["Il est important que tu dormes.", "It's important for you to sleep."],
+          ["Je veux que tu restes.", "I want you to stay."],
+          ["Je veux bien que tu viennes.", "I'm happy for you to come."],
+          ["J'aimerais que tu m'écrives.", "I'd like you to write to me."],
+          ["Je préfère qu'on parte tôt.", "I'd rather we left early."],
+          ["Le proviseur exige que les élèves soient à l'heure.", "The head requires pupils to be on time."],
+          ["Il refuse que son fils sorte le soir.", "He won't let his son go out in the evening."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "Also: <i>il vaudrait mieux que, il est nécessaire que, aimer que, aimer mieux que, demander que, accepter que</i>." },
+        { "t": "h", "text": "One person: the infinitive" },
+        { "t": "table", "head": ["One person", "Two people"], "rows": [
+          ["Je veux venir. (I want to come.)", "Je veux que tu viennes. (I want you to come.)"],
+          ["J'aimerais partir. (I'd like to leave.)", "J'aimerais que tu partes. (I'd like you to leave.)"],
+          ["Il faut partir. (We must go, everyone must.)", "Il faut que tu partes. (You must go.)"],
+          ["Il est important de dormir.", "Il est important que tu dormes."]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Must not or don't have to" },
+        { "t": "list", "items": [
+          "<i>Il ne faut pas fumer ici.</i>: You mustn't smoke here. (It's forbidden.)",
+          "<i>Tu n'es pas obligé de venir.</i>: You don't have to come.",
+          "<i>Ce n'est pas la peine de venir.</i>: There's no need to come."
+        ] },
+        { "t": "h", "text": "Other ways to say must" },
+        { "t": "list", "items": [
+          "<i>devoir</i> + infinitive: <i>Tu dois venir.</i>",
+          "<i>être obligé de</i> + infinitive: <i>Je suis obligé de partir.</i>",
+          "<i>avoir à</i> + infinitive: <i>J'ai à faire.</i> (I've got things to do.)",
+          "<i>Il faut que j'y aille.</i>: I must go. (very common in speech)"
+        ] },
+        { "t": "p", "html": "<i>Espérer que, je pense que, je crois que, parce que, quand</i> and <i>après que</i> take the indicative: <i>J'espère que tu viendras.</i>" },
+        { "t": "ex", "items": [
+          { "x": "Ma mère veut que je révise tous les soirs.", "en": "My mother wants me to revise every evening." },
+          { "x": "Le surveillant exige que le dortoir soit calme à dix heures.", "en": "The supervisor requires the dormitory to be quiet at ten." },
+          { "x": "J'aimerais que tu me montres ton bulletin.", "en": "I'd like you to show me your report." },
+          { "x": "Il vaut mieux que les internes rentrent le vendredi.", "en": "It's better for the boarders to go home on Fridays." },
+          { "x": "Je veux réviser avant le contrôle.", "en": "I want to revise before the test." },
+          { "x": "Tu n'es pas obligé d'avoir seize de moyenne.", "en": "You don't have to have an average of sixteen." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Je veux que je parte</i> is wrong: <i>Je veux partir.</i><br><i>Je veux tu viens</i> is wrong: <i>Je veux que tu viennes.</i>" }
+      ],
+      "rules": [
+        "il faut que, il vaut mieux que, vouloir que, aimer que, préférer que, exiger que + subjunctive",
+        "One person: the infinitive: je veux partir, j'aimerais venir",
+        "il ne faut pas = must not; tu n'es pas obligé de = you don't have to",
+        "espérer que, penser que, parce que, quand + indicative"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Je veux que tu ___ avec nous.", "options": ["viens", "viennes", "venir"], "answer": 1, "why": "Two people: que + subjunctive." },
+            { "q": "Je veux ___ avec vous.", "options": ["venir", "que je vienne", "que je viens"], "answer": 0, "why": "One person: the infinitive." },
+            { "q": "What does she mean?", "x": "Tu n'es pas obligé de venir.", "options": ["You mustn't come.", "You don't have to come.", "You have to come."], "answer": 1, "why": "Ne pas être obligé de = not to have to." },
+            { "q": "What does the sign mean?", "x": "Il ne faut pas fumer ici.", "options": ["Smoking is forbidden here.", "You don't have to smoke here.", "Smoking is allowed here."], "answer": 0, "why": "Il ne faut pas = must not." },
+            { "q": "What does she want?", "x": "J'aimerais que tu m'écrives plus souvent.", "options": ["She wants to write more.", "She wants you to write to her more often.", "She wants you to stop writing."], "answer": 1, "why": "J'aimerais que tu m'écrives = I'd like you to write to me." },
+            { "q": "What's the advice?", "x": "Il vaut mieux que vous réserviez.", "options": ["It's better to book.", "You can't book.", "Booking is free."], "answer": 0, "why": "Il vaut mieux que = it's better that." },
+            { "q": "J'espère que tu ___ demain.", "options": ["viennes", "viendras", "venir"], "answer": 1, "why": "Espérer que + indicative: viendras." },
+            { "q": "You'd rather your friends came early. What do you say?", "options": ["Je préfère que vous venez tôt.", "Je préfère que vous veniez tôt.", "Je préfère vous venir tôt."], "answer": 1, "why": "Préférer que + subjunctive: veniez." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Subjunctive or infinitive?",
+          "help": "Write the verb in brackets in the subjunctive or the infinitive.",
+          "items": [
+            { "q": "Je veux que tu ___ la vérité. (dire)", "x": "dises", "en": "I want you to tell the truth.", "why": "Two people: que tu dises." },
+            { "q": "Je veux ___ la vérité. (dire)", "x": "dire", "en": "I want to tell the truth.", "why": "One person: the infinitive." },
+            { "q": "Il vaut mieux que nous ___ maintenant. (partir)", "x": "partions", "en": "We'd better leave now.", "why": "Il vaut mieux que + subjunctive." },
+            { "q": "J'aimerais que vous ___ plus tôt. (venir)", "x": "veniez", "en": "I'd like you to come earlier.", "why": "Vous: veniez." },
+            { "q": "Ma mère préfère que je ___ à l'internat. (dormir)", "x": "dorme", "en": "My mother would rather I slept at the boarding house.", "why": "Préférer que + subjunctive: que je dorme." },
+            { "q": "Il est important de ___ avant un contrôle. (réviser)", "x": "réviser", "en": "It's important to revise before a test.", "why": "A general statement: de + infinitive." },
+            { "q": "Le proviseur exige que les élèves ___ à l'heure. (être)", "x": "soient", "en": "The head requires pupils to be on time.", "why": "Exiger que + subjunctive: soient." },
+            { "q": "Il ne faut pas que tu ___ ton bulletin. (perdre)", "x": "perdes", "en": "You mustn't lose your report.", "why": "Il ne faut pas que + subjunctive." },
+            { "q": "Je voudrais que tu ___ tes devoirs avant de sortir. (finir)", "x": "finisses", "en": "I'd like you to finish your homework before you go out.", "why": "Two people: que tu finisses." },
+            { "q": "Je veux bien que vous ___ mon ordinateur. (prendre)", "x": "preniez", "en": "I'm happy for you to take my computer.", "why": "Vouloir bien que + subjunctive: preniez." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I want you to stay. (to a friend)", "x": "Je veux que tu restes.", "why": "Vouloir que + subjunctive." },
+            { "en": "I'd like you to write to me. (to a friend)", "x": "J'aimerais que tu m'écrives.", "alts": ["Je voudrais que tu m'écrives."], "why": "J'aimerais que + subjunctive." },
+            { "en": "You don't have to come. (to a friend)", "x": "Tu n'es pas obligé de venir.", "alts": ["Tu n'es pas obligée de venir.", "Ce n'est pas la peine de venir."], "why": "Not il ne faut pas, which means must not." },
+            { "en": "You'd better book. (formal)", "x": "Il vaut mieux que vous réserviez.", "alts": ["Il vaudrait mieux que vous réserviez."], "why": "Il vaut mieux que + subjunctive." },
+            { "en": "I want to leave early.", "x": "Je veux partir tôt.", "why": "One person: the infinitive." },
+            { "en": "We'd rather you came by train. (to a friend)", "x": "Nous préférons que tu viennes en train.", "alts": ["On préfère que tu viennes en train."], "why": "Préférer que + subjunctive." },
+            { "en": "You mustn't tell him. (to a friend)", "x": "Il ne faut pas que tu le lui dises.", "alts": ["Tu ne dois pas le lui dire."], "why": "Il ne faut pas que + subjunctive; le before lui." },
+            { "en": "I hope you'll come. (to a friend)", "x": "J'espère que tu viendras.", "why": "Espérer que + indicative." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Put it right",
+          "help": "One mistake in each line.",
+          "items": [
+            { "bad": "Je veux que je parte demain.", "x": "Je veux partir demain.", "en": "I want to leave tomorrow.", "why": "One person: the infinitive." },
+            { "bad": "Je veux tu viennes.", "x": "Je veux que tu viennes.", "en": "I want you to come.", "why": "Que is never left out." },
+            { "bad": "Je veux que tu viens ce soir.", "x": "Je veux que tu viennes ce soir.", "en": "I want you to come tonight.", "why": "Vouloir que + subjunctive: viennes." },
+            { "bad": "J'espère que tu viennes demain.", "x": "J'espère que tu viendras demain.", "en": "I hope you'll come tomorrow.", "why": "Espérer que + indicative." },
+            { "bad": "Je voudrais que tu me dis la vérité.", "x": "Je voudrais que tu me dises la vérité.", "en": "I'd like you to tell me the truth.", "why": "Vouloir que + subjunctive: dises." },
+            { "bad": "Il est important que tu dors bien.", "x": "Il est important que tu dormes bien.", "en": "It's important that you sleep well.", "why": "Il est important que + subjunctive: dormes." },
+            { "bad": "Ma mère veut que je rentre à minuit et que je fais mes devoirs.", "x": "Ma mère veut que je rentre à minuit et que je fasse mes devoirs.", "en": "My mother wants me to be home at midnight and to do my homework.", "why": "Both halves take the subjunctive: fasse." },
+            { "bad": "Il ne faut pas venir demain : c'est facultatif.", "x": "Tu n'es pas obligé de venir demain : c'est facultatif.", "alts": ["Tu n'es pas obligée de venir demain : c'est facultatif.", "Vous n'êtes pas obligé de venir demain : c'est facultatif.", "Ce n'est pas la peine de venir demain : c'est facultatif."], "en": "You don't have to come tomorrow: it's optional.", "why": "Il ne faut pas means must not." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What do you want the people around you to do, and what do you want to do yourself? Write four sentences: two with que + subjunctive, two with the infinitive.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "que + subjunctive: je veux que, j'aimerais que", "type": "regex", "pattern": "(?:veux|voudrais|aimerais|pr[ée]f[èe]re|faut|mieux)\\s+qu", "flags": "iu" },
+                { "label": "The infinitive with one person: je veux partir", "type": "regex", "pattern": "(?:veux|voudrais|aimerais|pr[ée]f[èe]re)\\s+(?:\\p{L}+\\s+)?\\p{L}+(?:er|ir|re)(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "J'aimerais que mes enfants lisent plus et qu'ils jouent moins sur leur téléphone. Je veux que mon frère vienne nous voir cet été. Moi, je voudrais apprendre à nager. Et je veux partir en Bretagne en juillet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-10-l4",
+      "title": "Rules at home, at school, at work",
+      "canDo": "talk about rules, give a point of view on a short document, and answer questions in French on a text",
+      "intro": "The words for what is compulsory, forbidden, allowed and tolerated, a plan for giving your view on a short document, and how to answer questions in French on a text.",
+      "words": [
+        { "x": "tolérer", "en": "to tolerate, to put up with" },
+        { "x": "une autorisation", "en": "permission, an authorisation" },
+        { "x": "injuste", "en": "unfair" },
+        { "x": "logique", "en": "logical" },
+        { "x": "un horaire de sortie", "en": "a time you may go out" },
+        { "x": "le couvre-feu", "en": "the curfew" },
+        { "x": "confisquer", "en": "to confiscate" },
+        { "x": "négocier", "en": "to negotiate" },
+        { "x": "une tenue", "en": "an outfit, dress" },
+        { "x": "un casier", "en": "a locker" },
+        { "x": "un éducateur / une éducatrice", "en": "a youth worker, a teacher" },
+        { "x": "le harcèlement", "en": "bullying, harassment" },
+        { "x": "la vie scolaire", "en": "the school office for discipline and absence" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Rules" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Il est obligatoire de porter un casque.", "It's compulsory to wear a helmet."],
+          ["Il est interdit d'avoir son portable en classe.", "Phones are not allowed in class."],
+          ["Les élèves ont le droit de sortir le mercredi.", "Pupils may go out on Wednesdays."],
+          ["Il faut l'autorisation des parents.", "Parents' permission is needed."],
+          ["Il faut que les internes soient dans leur chambre à 22 h.", "Boarders must be in their rooms at 10 pm."],
+          ["On tolère les écouteurs dans la cour.", "Earphones are tolerated in the yard."],
+          ["Une tenue correcte est exigée.", "Proper dress is required."],
+          ["Les portables sont confisqués.", "Phones are confiscated."]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "What you think of a rule" },
+        { "t": "list", "items": [
+          "<i>Je trouve ça normal, logique.</i>: I think that's normal, logical.",
+          "<i>Je trouve cette règle injuste, trop stricte.</i>: I think this rule is unfair, too strict.",
+          "<i>À mon avis, il faudrait que ...</i>: In my opinion, ... ought to ..."
+        ] },
+        { "t": "h", "text": "A point of view on a document" },
+        { "t": "list", "items": [
+          "Say what the document is about: <i>Ce document parle de ... La question est de savoir si ...</i>",
+          "Give your view: <i>Je pense que ... À mon avis, ...</i>",
+          "Give two reasons with examples: <i>d'abord, ensuite, de plus, par exemple</i>",
+          "Say what should change: <i>Il faudrait que ...</i>",
+          "Conclude: <i>Pour conclure, ...</i>"
+        ] },
+        { "t": "h", "text": "Questions in French on a text" },
+        { "t": "list", "items": [
+          "<i>Qu'est-ce que Claire demande ?</i>: What does Claire ask?",
+          "<i>Pourquoi est-ce que Théo n'est pas content ?</i>: Why isn't Théo happy?",
+          "<i>Qui ... ? Quand ... ? Où ... ? Combien ... ?</i>",
+          "<i>Vrai ou faux ? Justifiez.</i>: True or false? Copy the words of the text that show it.",
+          "<i>Selon le texte, ...</i>: According to the text, ..."
+        ] },
+        { "t": "p", "html": "Answer with a few words or a short sentence, often taken from the text: <i>Pourquoi Théo n'est-il pas content ? Parce que sa mère veut qu'il rentre à minuit.</i>" },
+        { "t": "ex", "items": [
+          { "x": "Au lycée, il est interdit de porter une casquette en classe.", "en": "At the lycée, wearing a cap in class isn't allowed." },
+          { "x": "Les internes ont un horaire de sortie : le mercredi, de 13 h à 18 h.", "en": "Boarders have set times for going out: Wednesdays from 1 to 6 pm." },
+          { "x": "Il faut passer à la vie scolaire quand on est en retard.", "en": "You have to go to the school office when you're late." },
+          { "x": "Mes parents et moi, nous avons négocié l'heure du couvre-feu.", "en": "My parents and I negotiated the time of the curfew." },
+          { "x": "L'école a un éducateur pour les élèves qui ont des problèmes.", "en": "The school has a youth worker for pupils with problems." },
+          { "x": "Le harcèlement n'est jamais toléré.", "en": "Bullying is never tolerated." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Il est interdit à fumer</i> is wrong: <i>Il est interdit de fumer.</i><br><i>Ils ont le droit sortir</i> is wrong: <i>Ils ont le droit de sortir.</i><br><i>Ce document parle à propos de</i> is wrong: <i>Ce document parle de.</i>" }
+      ],
+      "rules": [
+        "il est interdit de, il est obligatoire de, avoir le droit de + infinitive",
+        "Ce document parle de ... La question est de savoir si ...",
+        "View, two reasons, what should change (il faudrait que), conclusion",
+        "Vrai ou faux ? Justifiez: copy the words that show it"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What does the rule say?", "x": "Il est interdit d'utiliser son portable en classe.", "options": ["Phones aren't allowed in class.", "Phones must be used in class.", "Phones are allowed in class."], "answer": 0, "why": "Il est interdit de = it is forbidden to." },
+            { "q": "When may boarders go out?", "x": "Les internes ont le droit de sortir le mercredi après-midi.", "options": ["On Wednesday afternoons", "Every evening", "Never"], "answer": 0, "why": "Avoir le droit de = to be allowed to." },
+            { "q": "What does the sign mean?", "x": "Une tenue correcte est exigée.", "options": ["Proper dress is required.", "Uniform is forbidden.", "Wear what you like."], "answer": 0, "why": "Exigé = required." },
+            { "q": "What happens to the phone?", "x": "Si un portable sonne en classe, il est confisqué jusqu'au soir.", "options": ["It's taken away until the evening.", "It's thrown away.", "It's given back at once."], "answer": 0, "why": "Confisquer = to take away." },
+            { "q": "Il est interdit ___ fumer dans le lycée.", "options": ["à", "de", "pour"], "answer": 1, "why": "Il est interdit de + infinitive." },
+            { "q": "Les élèves ont le droit ___ sortir.", "options": ["à", "de", "pour"], "answer": 1, "why": "Avoir le droit de + infinitive." },
+            { "q": "You want to say what the document is about.", "options": ["Ce document parle de l'internat.", "Ce document parle à propos de l'internat.", "Ce document dit sur l'internat."], "answer": 0, "why": "Parler de." },
+            { "q": "You think a rule is unfair. What do you say?", "options": ["Je trouve cette règle logique.", "Je trouve cette règle injuste.", "Je trouve cette règle normale."], "answer": 1, "why": "Injuste = unfair." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Rules",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "Il est interdit ___ courir dans les couloirs.", "x": "de", "en": "Running in the corridors is forbidden.", "why": "Il est interdit de + infinitive." },
+            { "q": "Les élèves ont le ___ de sortir s'ils ont une autorisation.", "x": "droit", "en": "Pupils may go out if they have permission.", "why": "Avoir le droit de = to be allowed to." },
+            { "q": "Les portables sont ___ pendant les cours. (confisquer)", "x": "confisqués", "en": "Phones are confiscated during lessons.", "why": "The passive: confisqués agrees with les portables." },
+            { "q": "Après dix heures, c'est le ___ : tout le monde dans sa chambre.", "x": "couvre-feu", "en": "After ten it's the curfew: everyone in their room.", "why": "Le couvre-feu = the curfew." },
+            { "q": "Ce ___ parle des règles à l'internat.", "x": "document", "en": "This document is about the rules at the boarding house.", "why": "Ce document parle de." },
+            { "q": "La ___ est de savoir si les règles sont utiles.", "x": "question", "en": "The question is whether the rules are useful.", "why": "La question est de savoir si = the question is whether." },
+            { "q": "À mon avis, il ___ que les élèves aient plus de liberté.", "x": "faudrait", "en": "In my opinion, pupils ought to have more freedom.", "why": "Il faudrait que = ought to, should." },
+            { "q": "Mets tes affaires dans ton ___ avant d'entrer en classe.", "x": "casier", "en": "Put your things in your locker before you go into class.", "why": "Un casier = a locker." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Smoking is forbidden here.", "x": "Il est interdit de fumer ici.", "why": "Il est interdit de + infinitive." },
+            { "en": "Pupils are allowed to go out on Wednesdays.", "x": "Les élèves ont le droit de sortir le mercredi.", "why": "Avoir le droit de; le mercredi = on Wednesdays." },
+            { "en": "This document is about school rules.", "x": "Ce document parle des règles de l'école.", "alts": ["Ce document parle du règlement de l'école.", "Ce document parle des règles à l'école.", "Ce document parle du règlement scolaire."], "why": "Parler de, with de + les = des." },
+            { "en": "I find this rule unfair.", "x": "Je trouve cette règle injuste.", "why": "Trouver + noun + adjective." },
+            { "en": "In my opinion, the rules ought to change.", "x": "À mon avis, il faudrait que les règles changent.", "alts": ["À mon avis, les règles devraient changer."], "why": "Il faudrait que + subjunctive." },
+            { "en": "Phones are confiscated.", "x": "Les portables sont confisqués.", "alts": ["Les téléphones sont confisqués."], "why": "The passive: sont confisqués." },
+            { "en": "You need permission to go out.", "x": "Il faut une autorisation pour sortir.", "alts": ["Il faut avoir une autorisation pour sortir.", "On a besoin d'une autorisation pour sortir.", "Il faut la permission pour sortir."], "why": "Il faut + noun = you need." },
+            { "en": "The question is whether the rules help.", "x": "La question est de savoir si les règles aident.", "alts": ["La question est de savoir si les règles sont utiles."], "why": "La question est de savoir si." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "le couvre-feu", "en": "the curfew" },
+            { "x": "confisquer", "en": "to confiscate" },
+            { "x": "négocier", "en": "to negotiate" },
+            { "x": "une tenue", "en": "an outfit" },
+            { "x": "un casier", "en": "a locker" },
+            { "x": "tolérer", "en": "to tolerate" },
+            { "x": "injuste", "en": "unfair" },
+            { "x": "le harcèlement", "en": "bullying" }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line. These points come from earlier units.",
+          "items": [
+            { "bad": "Les lettres ont été envoyé lundi.", "x": "Les lettres ont été envoyées lundi.", "en": "The letters were sent on Monday.", "why": "The passive agrees with the subject: envoyées." },
+            { "bad": "La façade sera repeint au printemps.", "x": "La façade sera repeinte au printemps.", "en": "The front will be repainted in the spring.", "why": "La façade, feminine: repeinte." },
+            { "bad": "Ma veste ? Je l'ai faite nettoyer.", "x": "Ma veste ? Je l'ai fait nettoyer.", "alts": ["Ma veste? Je l'ai fait nettoyer."], "en": "My jacket? I had it cleaned.", "why": "Fait + infinitive never agrees." },
+            { "bad": "Ma sœur s'est faite opérer du genou.", "x": "Ma sœur s'est fait opérer du genou.", "en": "My sister had a knee operation.", "why": "Se faire + infinitive: fait does not agree." },
+            { "bad": "C'est le livre que j'ai besoin.", "x": "C'est le livre dont j'ai besoin.", "en": "It's the book I need.", "why": "Avoir besoin de: dont." },
+            { "bad": "Ce que j'ai envie, c'est de dormir.", "x": "Ce dont j'ai envie, c'est de dormir.", "en": "What I feel like is sleeping.", "why": "Avoir envie de: ce dont." },
+            { "bad": "Théo a dit qu'il rentrera le lendemain.", "x": "Théo a dit qu'il rentrerait le lendemain.", "en": "Théo said he would come home the next day.", "why": "Reported in the past: the conditional." },
+            { "bad": "Il m'a expliqué qu'il a perdu ses clés la veille.", "x": "Il m'a expliqué qu'il avait perdu ses clés la veille.", "en": "He explained that he had lost his keys the day before.", "why": "Reported in the past: the pluperfect." },
+            { "bad": "Si j'aurais le temps, je viendrais.", "x": "Si j'avais le temps, je viendrais.", "en": "If I had time, I'd come.", "why": "Si never takes the conditional: si j'avais." },
+            { "bad": "Je lui le donne demain.", "x": "Je le lui donne demain.", "en": "I'm giving it to him tomorrow.", "why": "Le comes before lui." },
+            { "bad": "Je dors que six heures par nuit.", "x": "Je ne dors que six heures par nuit.", "en": "I only sleep six hours a night.", "why": "In writing: ne ... que." },
+            { "bad": "Je n'ai aucuns problèmes avec mes parents.", "x": "Je n'ai aucun problème avec mes parents.", "en": "I have no problems with my parents.", "why": "Aucun stays singular." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write the rules of your home, school or workplace: what is compulsory, what is forbidden, what you are allowed to do, and one rule you would change.",
+              "checks": [
+                { "label": "At least four sentences", "type": "minSentences", "n": 4 },
+                { "label": "Forbidden: il est interdit de", "type": "regex", "pattern": "interdit", "flags": "iu" },
+                { "label": "Allowed or compulsory: avoir le droit de, il est obligatoire de, il faut", "type": "regex", "pattern": "droit de|droit d['’]|obligatoire|il faut", "flags": "iu" },
+                { "label": "A change: il faudrait que", "type": "regex", "pattern": "faudrait", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Dans mon bureau, il est obligatoire de porter un badge. Il est interdit de manger devant l'ordinateur. Nous avons le droit de travailler à la maison le vendredi. Mais il faut que nous soyons au bureau le lundi pour la réunion. À mon avis, il faudrait que la réunion soit plus courte !"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-10-story",
+      "title": "La photo sur le comptoir",
+      "band": "B1",
+      "recap": "In Lyon, Henri Brun would not give the author's name. But at the door he gave Nina a photo: a young woman with short hair on a step, and on the back, « Arles, juillet 1981 ».",
+      "cast": [
+        ["Claire", "owns the bookshop « Le Temps de lire »"],
+        ["Théo", "Claire's son, 15, a boarder at Morteau, home for the holidays"],
+        ["Lucien", "the old watchmaker of rue du Cadran"],
+        ["Madame Perrin", "Claire's adviser at the bank"],
+        ["Nina", "works in the bookshop"],
+        ["Karim", "a history teacher, Nina's friend"],
+        ["Bruno", "the postman"]
+      ],
+      "paras": [
+        [
+          { "x": "La semaine avant Noël est toujours la plus chargée de l'année, mais cette année, la librairie était pleine du matin au soir.", "en": "The week before Christmas is always the busiest of the year, but this year the bookshop was full from morning to night." },
+          { "x": "Les gens venaient acheter un livre, et souvent une part aussi.", "en": "People came to buy a book, and often a share as well." },
+          { "x": "Une vieille dame a acheté trois parts, une pour chaque petit-enfant.", "en": "An old lady bought three shares, one for each grandchild." },
+          { "x": "Claire, qui déteste demander, a dû apprendre à dire merci quarante fois par jour.", "en": "Claire, who hates asking, had to learn to say thank you forty times a day." }
+        ],
+        [
+          { "x": "Théo était rentré de Morteau pour les vacances, et il voulait aider à la librairie.", "en": "Théo had come home from Morteau for the holidays, and he wanted to help in the bookshop." },
+          { "x": "Claire, elle, voulait qu'il se repose, qu'il révise pour ses contrôles de janvier et qu'il voie ses amis.", "en": "Claire wanted him to rest, to revise for his January tests and to see his friends." },
+          { "x": "Et je veux que tu rentres avant minuit. C'est tout.", "en": "And I want you home before midnight. That's all.", "s": "Claire" },
+          { "x": "Maman, j'ai quinze ans ! J'aimerais que tu arrêtes de me traiter comme un enfant.", "en": "Mum, I'm fifteen! I'd like you to stop treating me like a child.", "s": "Théo" },
+          { "x": "Et moi, j'aimerais que tu répondes quand je t'appelle.", "en": "And I'd like you to answer when I call you.", "s": "Claire" },
+          { "x": "Ils se sont disputés comme dans toutes les familles.", "en": "They argued as every family does." },
+          { "x": "Lucien, qui passait chercher son journal, a seulement dit qu'à Morteau, on faisait lever les internes à six heures, et que Théo ne s'était jamais plaint.", "en": "Lucien, who had come by for his paper, only said that at Morteau they got the boarders up at six, and that Théo had never complained." },
+          { "x": "Théo n'a rien répondu. Mais ce soir-là, il est rentré à onze heures et demie.", "en": "Théo said nothing. But that evening he came home at half past eleven." }
+        ],
+        [
+          { "x": "Le lendemain, une lettre de Madame Perrin est arrivée.", "en": "The next day a letter came from Madame Perrin." },
+          { "x": "« La banque demande que vous nous envoyiez un budget complet avant le 15 janvier, écrivait-elle. Il faut aussi que l'autre moitié de la somme soit sur un compte avant la signature du prêt. »", "en": "\"The bank asks you to send us a full budget before 15 January,\" she wrote. \"The other half of the sum must also be in an account before the loan is signed.\"" },
+          { "x": "Claire a refait ses calculs.", "en": "Claire did her sums again." },
+          { "x": "Avec ses économies et les parts déjà vendues, elle avait dix-neuf mille euros. Il en fallait soixante mille.", "en": "With her savings and the shares already sold, she had nineteen thousand euros. She needed sixty thousand." },
+          { "x": "Il vaut mieux que je ne fasse pas les calculs le soir. Je ne dors plus.", "en": "I'd better not do the sums in the evening. I can't sleep any more.", "s": "Claire" }
+        ],
+        [
+          { "x": "Nina ne savait pas quoi faire de la photo d'Arles.", "en": "Nina didn't know what to do with the photo from Arles." },
+          { "x": "Alors elle l'a posée sur le comptoir, contre la caisse.", "en": "So she put it on the counter, against the till." },
+          { "x": "Tous ceux qui entraient la regardaient : une jeune femme aux cheveux courts, assise sur une marche au soleil, un cahier sur les genoux.", "en": "Everyone who came in looked at it: a young woman with short hair, sitting on a step in the sun, a notebook on her knees." },
+          { "x": "Quelqu'un à Besançon la connaît forcément. Il faut juste que la bonne personne entre dans la boutique.", "en": "Someone in Besançon is bound to know her. The right person just has to walk into the shop.", "s": "Karim" }
+        ],
+        [
+          { "x": "Le 24 décembre au matin, Bruno est arrivé avec le courrier.", "en": "On the morning of 24 December, Bruno arrived with the post." },
+          { "x": "Il portait un bonnet rouge pour Noël, et il racontait des blagues sur les rennes.", "en": "He was wearing a red hat for Christmas, and he was telling jokes about reindeer." },
+          { "x": "Il a posé les lettres sur le comptoir, il a vu la photo, et il s'est arrêté de parler.", "en": "He put the letters on the counter, saw the photo, and stopped talking." },
+          { "x": "Il l'a prise dans ses mains. Personne ne l'avait jamais vu comme ça.", "en": "He picked it up. Nobody had ever seen him like that." },
+          { "x": "Où avez-vous trouvé ma mère ?", "en": "Where did you find my mother?", "s": "Bruno" }
+        ]
+      ],
+      "gloss": [
+        { "x": "chargé / chargée", "en": "busy" },
+        { "x": "une part", "en": "a share" },
+        { "x": "un petit-enfant", "en": "a grandchild" },
+        { "x": "traiter comme", "en": "to treat like" },
+        { "x": "faire lever", "en": "to get (someone) up" },
+        { "x": "se plaindre (il s'est plaint)", "en": "to complain" },
+        { "x": "écrivait-elle", "en": "she wrote" },
+        { "x": "il en fallait", "en": "she needed (that many)" },
+        { "x": "forcément", "en": "certainly, bound to" },
+        { "x": "un renne", "en": "a reindeer" }
+      ],
+      "questions": [
+        { "q": "Qu'est-ce que les gens achètent à la librairie ?", "en": "What do people buy at the bookshop?", "options": ["des livres et des parts", "seulement des cartes", "des billets de train"], "optionsEn": ["books and shares", "only cards", "train tickets"], "answer": 0 },
+        { "q": "Qu'est-ce que Claire a dû apprendre ?", "en": "What did Claire have to learn?", "options": ["à faire un budget", "à dire merci", "à vendre des parts"], "optionsEn": ["to do a budget", "to say thank you", "to sell shares"], "answer": 1 },
+        { "q": "Qu'est-ce que Claire veut pour Théo ?", "en": "What does Claire want for Théo?", "options": ["qu'il travaille à la librairie", "qu'il rentre à Morteau", "qu'il se repose et qu'il révise"], "optionsEn": ["that he works in the bookshop", "that he goes back to Morteau", "that he rests and revises"], "answer": 2 },
+        { "q": "Avant quelle heure est-ce que Théo doit rentrer ?", "en": "Before what time must Théo be home?", "options": ["avant minuit", "avant dix heures", "avant onze heures et demie"], "optionsEn": ["before midnight", "before ten", "before half past eleven"], "answer": 0 },
+        { "q": "À Morteau, à quelle heure est-ce que les internes se lèvent ?", "en": "At Morteau, what time do the boarders get up?", "options": ["à huit heures", "à six heures", "à minuit"], "optionsEn": ["at eight", "at six", "at midnight"], "answer": 1 },
+        { "q": "Qu'est-ce que la banque demande à Claire ?", "en": "What does the bank ask Claire for?", "options": ["un budget complet avant le 15 janvier", "toutes ses économies", "de fermer la librairie"], "optionsEn": ["a full budget before 15 January", "all her savings", "to close the bookshop"], "answer": 0 },
+        { "q": "Vrai ou faux ? Claire a déjà trouvé tout l'argent.", "en": "True or false? Claire has already found all the money.", "options": ["vrai", "faux"], "optionsEn": ["true", "false"], "answer": 1 },
+        { "q": "Pourquoi est-ce que Bruno s'arrête de parler ?", "en": "Why does Bruno stop talking?", "options": ["Il reconnaît sa mère sur la photo.", "Il a perdu une lettre.", "Claire lui demande de partir."], "optionsEn": ["He recognises his mother in the photo.", "He has lost a letter.", "Claire asks him to leave."], "answer": 0 },
+        { "q": "Qu'est-ce que Bruno porte pour Noël ?", "en": "What is Bruno wearing for Christmas?", "accept": ["un bonnet rouge", "Un bonnet rouge.", "Il porte un bonnet rouge.", "un bonnet", "son bonnet rouge"] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-10-t1",
+      "title": "Règlement de l'internat",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Lycée des Combes : règlement de l'internat", "en": "Lycée des Combes: boarding house rules" },
+          { "x": "Ce règlement est signé en septembre par chaque interne et par ses parents.", "en": "These rules are signed in September by every boarder and by their parents." }
+        ],
+        [
+          { "x": "Horaires", "en": "Times" },
+          { "x": "Le lever est à 6 h 45. Il faut que les internes soient au petit déjeuner avant 7 h 30.", "en": "Getting up is at 6.45. Boarders must be at breakfast before 7.30." },
+          { "x": "L'étude a lieu de 18 h à 19 h 30, en silence. Un surveillant passe dans les chambres.", "en": "Study time is from 6 to 7.30 pm, in silence. A supervisor goes round the rooms." },
+          { "x": "À 22 h, tous les internes sont dans leur chambre, et les lumières sont éteintes à 22 h 30.", "en": "At 10 pm all boarders are in their rooms, and the lights are put out at 10.30." }
+        ],
+        [
+          { "x": "Téléphones", "en": "Phones" },
+          { "x": "Les portables sont autorisés dans les chambres jusqu'à 22 h. Après, ils sont rangés dans les casiers du couloir.", "en": "Mobiles are allowed in the rooms until 10 pm. After that, they are put away in the lockers in the corridor." },
+          { "x": "Un portable trouvé pendant la nuit est confisqué jusqu'au vendredi.", "en": "A phone found during the night is confiscated until Friday." }
+        ],
+        [
+          { "x": "Sorties et visites", "en": "Going out and visits" },
+          { "x": "Les internes ont le droit de sortir le mercredi de 13 h à 18 h, avec une autorisation écrite des parents.", "en": "Boarders may go out on Wednesdays from 1 to 6 pm, with written permission from their parents." },
+          { "x": "Les internes majeurs n'ont pas besoin d'autorisation, mais il faut qu'ils préviennent la vie scolaire.", "en": "Boarders over 18 don't need permission, but they must tell the school office." },
+          { "x": "Les familles peuvent rendre visite aux internes le mercredi, au foyer. Les visiteurs ne sont pas autorisés dans les chambres.", "en": "Families may visit boarders on Wednesdays, in the common room. Visitors are not allowed in the rooms." }
+        ],
+        [
+          { "x": "Ce qui est interdit, ce qui est toléré", "en": "What is forbidden, what is tolerated" },
+          { "x": "Il est interdit de fumer, d'apporter de l'alcool et de cuisiner dans les chambres.", "en": "Smoking, bringing alcohol and cooking in the rooms are forbidden." },
+          { "x": "On tolère une bouilloire par chambre, et la musique jusqu'à 21 h, avec des écouteurs.", "en": "One kettle per room is tolerated, and music until 9 pm, with earphones." }
+        ],
+        [
+          { "x": "Sanctions", "en": "Penalties" },
+          { "x": "Un interne qui ne respecte pas le règlement reçoit d'abord un avertissement, puis une heure de colle.", "en": "A boarder who doesn't keep to the rules first gets a warning, then a detention." },
+          { "x": "Si le problème est grave, les parents sont convoqués par le proviseur.", "en": "If the problem is serious, the parents are called in by the head." }
+        ]
+      ],
+      "gloss": [
+        { "x": "le lever", "en": "getting up" },
+        { "x": "l'étude (f)", "en": "study time (at school)" },
+        { "x": "avoir lieu", "en": "to take place" },
+        { "x": "éteint / éteinte", "en": "switched off, out" },
+        { "x": "rendre visite à", "en": "to visit (someone)" },
+        { "x": "le foyer", "en": "the common room" },
+        { "x": "une bouilloire", "en": "a kettle" },
+        { "x": "un avertissement", "en": "a warning" },
+        { "x": "grave", "en": "serious" },
+        { "x": "convoquer", "en": "to call in" }
+      ],
+      "questions": [
+        { "q": "Avant quelle heure est-ce que les internes doivent être au petit déjeuner ?", "en": "Before what time must the boarders be at breakfast?", "options": ["6 h 45", "7 h 30", "8 h"], "optionsEn": ["6.45", "7.30", "8.00"], "answer": 1 },
+        { "q": "Où sont les portables après 22 h ?", "en": "Where are the phones after 10 pm?", "options": ["dans les casiers du couloir", "dans les chambres", "chez le proviseur"], "optionsEn": ["in the lockers in the corridor", "in the rooms", "with the head"], "answer": 0 },
+        { "q": "Qu'est-ce qu'il faut pour sortir le mercredi, quand on est mineur ?", "en": "What do you need to go out on Wednesdays if you're under 18?", "options": ["une autorisation écrite des parents", "rien", "un avertissement"], "optionsEn": ["written permission from your parents", "nothing", "a warning"], "answer": 0 },
+        { "q": "Où est-ce que les familles peuvent voir les internes ?", "en": "Where can families see the boarders?", "options": ["dans les chambres", "au foyer", "dans la cour"], "optionsEn": ["in the rooms", "in the common room", "in the yard"], "answer": 1 },
+        { "q": "Qu'est-ce qui est toléré ?", "en": "What is tolerated?", "options": ["une bouilloire par chambre", "cuisiner dans les chambres", "fumer dans la cour"], "optionsEn": ["one kettle per room", "cooking in the rooms", "smoking in the yard"], "answer": 0 },
+        { "q": "Vrai ou faux ? Un portable trouvé la nuit est rendu le lendemain matin.", "en": "True or false? A phone found at night is given back the next morning.", "options": ["vrai", "faux"], "optionsEn": ["true", "false"], "answer": 1 },
+        { "q": "Qu'est-ce qu'un interne reçoit d'abord s'il ne respecte pas le règlement ?", "en": "What does a boarder get first if he doesn't keep to the rules?", "accept": ["un avertissement", "Un avertissement.", "Il reçoit un avertissement.", "d'abord un avertissement"] }
+      ]
+    },
+    {
+      "id": "b1-10-t2",
+      "title": "Faut-il être strict avec les ados ?",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Couvre-feu, portable, sorties : à la maison, les règles sont souvent un sujet de dispute.", "en": "Curfew, phone, going out: at home, rules are often something people argue about." },
+          { "x": "Nous avons posé la question à une psychologue et à deux parents.", "en": "We put the question to a psychologist and two parents." }
+        ],
+        [
+          { "x": "Anne Lemaire, psychologue : « Un adolescent a besoin de règles claires. Mais il faut qu'on les lui explique, et il vaut mieux qu'il puisse les discuter. »", "en": "Anne Lemaire, psychologist: \"A teenager needs clear rules. But they have to be explained to him, and it's better if he can discuss them.\"" },
+          { "x": "Ce qu'un ado ne supporte pas, dit-elle, c'est une règle qui change tous les jours.", "en": "What a teenager can't stand, she says, is a rule that changes every day." },
+          { "x": "Elle conseille aux parents de choisir trois ou quatre règles importantes et de négocier le reste.", "en": "She advises parents to choose three or four important rules and to negotiate the rest." }
+        ],
+        [
+          { "x": "Marc, père de Léa, 16 ans : « Je veux que ma fille rentre avant 23 h le samedi, et je veux savoir où elle est. Pour le reste, elle est autonome. »", "en": "Marc, father of Léa, 16: \"I want my daughter home before 11 pm on Saturdays, and I want to know where she is. For the rest, she's independent.\"" },
+          { "x": "Il dit qu'il a été trop laxiste avec son fils aîné, et qu'il ne veut pas refaire la même erreur.", "en": "He says he was too soft with his elder son, and that he doesn't want to make the same mistake again." }
+        ],
+        [
+          { "x": "Sabine, mère de deux garçons de 14 et 17 ans : « Chez nous, il n'y a pas de couvre-feu. Je préfère qu'ils m'appellent s'ils sont en retard. »", "en": "Sabine, mother of two boys aged 14 and 17: \"At our house there's no curfew. I'd rather they called me if they're late.\"" },
+          { "x": "Mais elle exige que les portables restent dans la cuisine pendant les repas.", "en": "But she insists that phones stay in the kitchen during meals." },
+          { "x": "« Si je ne disais rien, on ne se parlerait plus du tout ! »", "en": "\"If I said nothing, we wouldn't talk to each other at all!\"" }
+        ],
+        [
+          { "x": "Pour Anne Lemaire, il n'y a pas de bonne réponse pour toutes les familles.", "en": "For Anne Lemaire, there's no right answer for every family." },
+          { "x": "« L'important, c'est que les deux parents disent la même chose. Un ado trouve toujours la faille. »", "en": "\"What matters is that both parents say the same thing. A teenager always finds the loophole.\"" }
+        ]
+      ],
+      "gloss": [
+        { "x": "un sujet de dispute", "en": "something people argue about" },
+        { "x": "un / une psychologue", "en": "a psychologist" },
+        { "x": "clair / claire", "en": "clear" },
+        { "x": "le reste", "en": "the rest" },
+        { "x": "aîné / aînée", "en": "elder, eldest" },
+        { "x": "refaire la même erreur", "en": "to make the same mistake again" },
+        { "x": "l'important, c'est que", "en": "what matters is that" },
+        { "x": "une faille", "en": "a loophole, a weak point" }
+      ],
+      "questions": [
+        { "q": "Selon Anne Lemaire, de quoi un adolescent a-t-il besoin ?", "en": "According to Anne Lemaire, what does a teenager need?", "options": ["de règles claires", "d'aucune règle", "d'un couvre-feu strict"], "optionsEn": ["clear rules", "no rules", "a strict curfew"], "answer": 0 },
+        { "q": "Qu'est-ce qu'un ado ne supporte pas ?", "en": "What can't a teenager stand?", "options": ["une règle qui change tous les jours", "les discussions", "les parents laxistes"], "optionsEn": ["a rule that changes every day", "discussions", "soft parents"], "answer": 0 },
+        { "q": "Combien de règles importantes la psychologue conseille-t-elle de choisir ?", "en": "How many important rules does the psychologist advise choosing?", "options": ["une ou deux", "trois ou quatre", "dix"], "optionsEn": ["one or two", "three or four", "ten"], "answer": 1 },
+        { "q": "Qu'est-ce que Marc veut savoir ?", "en": "What does Marc want to know?", "options": ["où est sa fille", "ce que sa fille lit", "combien sa fille dépense"], "optionsEn": ["where his daughter is", "what his daughter reads", "how much his daughter spends"], "answer": 0 },
+        { "q": "Pourquoi Marc est-il plus strict avec Léa ?", "en": "Why is Marc stricter with Léa?", "options": ["Il a été trop laxiste avec son fils.", "Léa rentre toujours tard.", "Sa femme le lui demande."], "optionsEn": ["He was too soft with his son.", "Léa always comes home late.", "His wife asks him to be."], "answer": 0 },
+        { "q": "Vrai ou faux ? Chez Sabine, il y a un couvre-feu.", "en": "True or false? At Sabine's house there's a curfew.", "options": ["vrai", "faux"], "optionsEn": ["true", "false"], "answer": 1 },
+        { "q": "Où est-ce que les portables doivent rester pendant les repas, chez Sabine ?", "en": "Where must the phones stay during meals at Sabine's?", "accept": ["dans la cuisine", "Dans la cuisine.", "à la cuisine", "Ils doivent rester dans la cuisine."] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-10-h1",
+      "title": "Jeudi soir, au téléphone",
+      "band": "B1",
+      "kind": "conversation",
+      "speakersNote": "Claire phones Théo at the boarding house in Morteau on a Thursday evening.",
+      "paras": [
+        [
+          { "x": "Allô, mon chéri ? Tu as cinq minutes ?", "en": "Hello, darling? Have you got five minutes?", "s": "Claire" },
+          { "x": "Ouais, mais vite. Il faut que je sois à l'étude à sept heures et demie.", "en": "Yeah, but quickly. I have to be at study time at half past seven.", "s": "Théo" },
+          { "x": "Alors, ton contrôle de maths ?", "en": "So, your maths test?", "s": "Claire" },
+          { "x": "Treize. Et seize en atelier.", "en": "Thirteen. And sixteen in the workshop.", "s": "Théo" },
+          { "x": "Bravo ! Et les profs, ils sont contents ?", "en": "Well done! And are the teachers pleased?", "s": "Claire" },
+          { "x": "Ça va. Le prof de français veut juste que je parle plus en classe.", "en": "It's OK. The French teacher just wants me to speak more in class.", "s": "Théo" }
+        ],
+        [
+          { "x": "Et à l'internat ? Tu dors assez ?", "en": "And at the boarding house? Are you getting enough sleep?", "s": "Claire" },
+          { "x": "Pas vraiment. Ils ont changé le règlement : maintenant, il faut qu'on donne nos portables au surveillant à dix heures.", "en": "Not really. They've changed the rules: now we have to give our phones to the supervisor at ten.", "s": "Théo" },
+          { "x": "Moi, je trouve ça très bien.", "en": "Me, I think that's very good.", "s": "Claire" },
+          { "x": "Évidemment. Toi, tu voudrais qu'on se couche à neuf heures.", "en": "Obviously. You'd want us in bed at nine.", "s": "Théo" }
+        ],
+        [
+          { "x": "Bon. Pour ce week-end, j'aimerais que tu prennes le train de cinq heures, vendredi, pas celui de sept heures.", "en": "Right. For this weekend, I'd like you to take the five o'clock train on Friday, not the seven o'clock one.", "s": "Claire" },
+          { "x": "Pourquoi ? Je voulais rester avec Lucas pour finir notre montre.", "en": "Why? I wanted to stay with Lucas to finish our watch.", "s": "Théo" },
+          { "x": "Parce que samedi matin, il faut que tu m'aides à la librairie. C'est la dernière semaine avant Noël.", "en": "Because on Saturday morning you have to help me in the bookshop. It's the last week before Christmas.", "s": "Claire" },
+          { "x": "Je croyais que tu voulais que je me repose !", "en": "I thought you wanted me to rest!", "s": "Théo" },
+          { "x": "Tu te reposeras dimanche. Et tu n'es pas obligé de venir au marché de Noël avec Samia, si tu n'as pas envie.", "en": "You'll rest on Sunday. And you don't have to come to the Christmas market with Samia if you don't feel like it.", "s": "Claire" },
+          { "x": "Si, si, je viens ! Elle m'a promis une gaufre.", "en": "Yes, yes, I'm coming! She promised me a waffle.", "s": "Théo" }
+        ],
+        [
+          { "x": "Maman ? En janvier, il y a la réunion des parents. J'aimerais que tu viennes. Monsieur Vuillemin veut te rencontrer.", "en": "Mum? In January there's the parents' meeting. I'd like you to come. Monsieur Vuillemin wants to meet you.", "s": "Théo" },
+          { "x": "Bien sûr que je viendrai. Je sais que c'est important pour toi.", "en": "Of course I'll come. I know it's important to you.", "s": "Claire" },
+          { "x": "Mais il ne faut pas que tu parles de la librairie pendant deux heures, d'accord ?", "en": "But you mustn't talk about the bookshop for two hours, OK?", "s": "Théo" },
+          { "x": "Promis. Allez, file à l'étude.", "en": "Promise. Go on, off to study time.", "s": "Claire" }
+        ]
+      ],
+      "gloss": [
+        { "x": "ouais", "en": "yeah (spoken)" },
+        { "x": "l'étude (f)", "en": "study time (at school)" },
+        { "x": "un contrôle", "en": "a test" },
+        { "x": "l'atelier (m)", "en": "here, the workshop lessons" },
+        { "x": "un marché de Noël", "en": "a Christmas market" },
+        { "x": "une gaufre", "en": "a waffle" },
+        { "x": "une réunion des parents", "en": "a parents' meeting" },
+        { "x": "filer", "en": "to dash off" }
+      ],
+      "questions": [
+        { "q": "Combien est-ce que Théo a eu en maths ?", "en": "What mark did Théo get in maths?", "options": ["treize", "seize", "dix"], "optionsEn": ["thirteen", "sixteen", "ten"], "answer": 0 },
+        { "q": "Qu'est-ce que le prof de français veut ?", "en": "What does the French teacher want?", "options": ["que Théo travaille plus", "que Théo parle plus en classe", "que Théo dorme plus"], "optionsEn": ["Théo to work harder", "Théo to speak more in class", "Théo to sleep more"], "answer": 1 },
+        { "q": "Qu'est-ce que les internes doivent faire à dix heures ?", "en": "What must the boarders do at ten?", "options": ["donner leur portable au surveillant", "éteindre la lumière", "appeler leurs parents"], "optionsEn": ["give their phone to the supervisor", "put the light out", "call their parents"], "answer": 0 },
+        { "q": "Qu'est-ce que Claire pense de la nouvelle règle ?", "en": "What does Claire think of the new rule?", "options": ["Elle la trouve injuste.", "Elle ne la connaît pas.", "Elle la trouve très bien."], "optionsEn": ["She thinks it's unfair.", "She doesn't know about it.", "She thinks it's very good."], "answer": 2 },
+        { "q": "Quel train Claire veut-elle que Théo prenne vendredi ?", "en": "Which train does Claire want Théo to take on Friday?", "options": ["celui de cinq heures", "celui de sept heures", "celui de samedi matin"], "optionsEn": ["the five o'clock one", "the seven o'clock one", "the Saturday morning one"], "answer": 0 },
+        { "q": "Pourquoi est-ce que Théo doit rentrer plus tôt ?", "en": "Why does Théo have to come home earlier?", "options": ["pour aider sa mère samedi matin", "pour voir Samia", "pour réviser"], "optionsEn": ["to help his mother on Saturday morning", "to see Samia", "to revise"], "answer": 0 },
+        { "q": "Est-ce que Théo doit aller au marché de Noël ?", "en": "Does Théo have to go to the Christmas market?", "options": ["Oui, c'est obligatoire.", "Non, mais il veut y aller.", "Non, sa mère le lui interdit."], "optionsEn": ["Yes, he has to.", "No, but he wants to go.", "No, his mother forbids it."], "answer": 1 },
+        { "q": "Qui veut rencontrer Claire en janvier ?", "en": "Who wants to meet Claire in January?", "options": ["le prof de français", "Monsieur Vuillemin", "le surveillant"], "optionsEn": ["the French teacher", "Monsieur Vuillemin", "the supervisor"], "answer": 1 },
+        { "q": "À la réunion, qu'est-ce que Claire ne doit pas faire ?", "en": "At the meeting, what mustn't Claire do?", "accept": ["parler de la librairie", "parler de la librairie pendant deux heures", "Elle ne doit pas parler de la librairie.", "ne pas parler de la librairie", "Parler de la librairie pendant deux heures."] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-10-d1",
+      "title": "The house rules at Christmas",
+      "lines": [
+        { "x": "Pendant les vacances, il faut que tout le monde aide à la maison.", "en": "During the holidays, everyone has to help at home." },
+        { "x": "Il faut que tu rentres avant minuit, même le samedi.", "en": "You must be home before midnight, even on Saturdays." },
+        { "x": "Je veux que tu sois poli avec les clients.", "en": "I want you to be polite to the customers." },
+        { "x": "Il faut que nous ayons assez de chaises pour le réveillon.", "en": "We must have enough chairs for Christmas Eve dinner." },
+        { "x": "Il faut que Théo aille chercher le pain le matin.", "en": "Théo has to go and get the bread in the mornings." },
+        { "x": "Je préfère que vous fassiez la vaisselle tout de suite.", "en": "I'd rather you did the washing up straight away." },
+        { "x": "Il ne faut pas que vous laissiez la porte ouverte.", "en": "You mustn't leave the door open." },
+        { "x": "Il vaut mieux que nous étudiions le matin, quand c'est calme.", "en": "It's better if we study in the mornings, when it's quiet." },
+        { "x": "Il faut que vous preniez vos clés quand vous sortez.", "en": "You must take your keys when you go out." },
+        { "x": "Je veux dormir jusqu'à dix heures le dimanche !", "en": "I want to sleep until ten on Sundays!" },
+        { "x": "Tu n'es pas obligé de venir au marché de Noël.", "en": "You don't have to come to the Christmas market." },
+        { "x": "J'aimerais que tu m'écrives un message si tu es en retard.", "en": "I'd like you to send me a message if you're late." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-10-tr1",
+      "title": "A note on the fridge",
+      "intro": "Claire leaves a note on the fridge for Théo. Write tu. The washing: le linge. Video games: les jeux vidéo.",
+      "lines": [
+        { "en": "Théo, I'm at the bookshop until 7 pm.", "x": "Théo, je suis à la librairie jusqu'à 19 h.", "alts": ["Théo, je suis à la librairie jusqu'à 19 heures.", "Théo, je suis à la librairie jusqu'à sept heures.", "Théo, je suis à la librairie jusqu'à dix-neuf heures."] },
+        { "en": "Before seven, you must tidy your room.", "x": "Avant 19 h, il faut que tu ranges ta chambre.", "alts": ["Avant sept heures, il faut que tu ranges ta chambre.", "Avant 19 heures, il faut que tu ranges ta chambre.", "Il faut que tu ranges ta chambre avant 19 h.", "Il faut que tu ranges ta chambre avant sept heures.", "Avant 19 h, tu dois ranger ta chambre."] },
+        { "en": "You must also take the washing out of the machine.", "x": "Il faut aussi que tu sortes le linge de la machine.", "alts": ["Il faut aussi que tu sortes le linge de la machine à laver.", "Tu dois aussi sortir le linge de la machine.", "Il faut que tu sortes aussi le linge de la machine."] },
+        { "en": "I'd like you to revise your maths for an hour.", "x": "J'aimerais que tu révises tes maths pendant une heure.", "alts": ["Je voudrais que tu révises tes maths pendant une heure.", "J'aimerais que tu révises tes maths une heure.", "Je voudrais que tu révises tes maths une heure.", "J'aimerais que tu révises les maths pendant une heure."] },
+        { "en": "You mustn't play video games all afternoon.", "x": "Il ne faut pas que tu joues aux jeux vidéo tout l'après-midi.", "alts": ["Tu ne dois pas jouer aux jeux vidéo tout l'après-midi."] },
+        { "en": "You don't have to make dinner: we're eating at Lucien's.", "x": "Tu n'es pas obligé de préparer le dîner : on mange chez Lucien.", "alts": ["Tu n'es pas obligé de faire le dîner : on mange chez Lucien.", "Tu n'es pas obligé de préparer le dîner : nous mangeons chez Lucien.", "Tu n'es pas obligé de faire le dîner : nous mangeons chez Lucien.", "Ce n'est pas la peine de préparer le dîner : on mange chez Lucien.", "Tu n'es pas obligé de préparer le dîner, on mange chez Lucien.", "Tu n'es pas obligé de préparer le dîner : on dîne chez Lucien."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-10-b1",
+      "title": "House rules for a young visitor",
+      "sents": [
+        { "x": "Bienvenue chez nous ! Voici les règles de la maison.", "en": "Welcome to our home! Here are the house rules." },
+        { "x": "Le petit déjeuner est servi à huit heures.", "en": "Breakfast is served at eight." },
+        { "x": "Il est important que tu nous dises quand tu sors.", "en": "It's important that you tell us when you go out." },
+        { "x": "Nous aimerions que tu manges avec nous le soir.", "en": "We'd like you to eat with us in the evenings.", "alts": ["On aimerait que tu manges avec nous le soir."] },
+        { "x": "Il ne faut pas que tu fumes dans la maison.", "en": "You mustn't smoke in the house." },
+        { "x": "Tu n'es pas obligé de faire ton lit.", "en": "You don't have to make your bed.", "alts": ["Tu n'es pas obligée de faire ton lit."] },
+        { "x": "Si tu as une question, demande-nous !", "en": "If you have a question, ask us!" }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-10-s1",
+      "title": "The rules of the house",
+      "brief": "You've just moved into a room in a family's house in Besançon. Your landlady shows you your room. Say vous.",
+      "turns": [
+        {
+          "npc": "Voilà votre chambre. Vous avez des questions ?",
+          "npcEn": "Here's your room. Do you have any questions?",
+          "intent": "Say thank you, the room is lovely, and ask what the house rules are.",
+          "accept": ["Merci, elle est très jolie. Quelles sont les règles de la maison ?", "Merci beaucoup, la chambre est très belle. Est-ce qu'il y a des règles dans la maison ?", "Merci ! Elle est magnifique. Vous pouvez m'expliquer les règles de la maison ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "say thank you" },
+            { "type": "regex", "pattern": "r[èe]gle|r[èe]glement", "flags": "iu", "label": "ask about the rules: les règles" },
+            { "type": "question", "label": "ask a question" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Pour les repas, je préfère qu'on dîne tous ensemble à sept heures et demie. Le petit déjeuner, vous le prenez quand vous voulez.",
+          "npcEn": "For meals, I'd rather we all had dinner together at half past seven. Breakfast you can have when you like.",
+          "intent": "Say that's fine, and ask whether you can have a key.",
+          "accept": ["D'accord, pas de problème. Est-ce que je peux avoir une clé ?", "Très bien. Je pourrais avoir une clé de la maison ?", "Ça me va. Et pour la clé, comment on fait ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:cl[ée]s?|clefs?)(?![\\p{L}\\d])", "flags": "iu", "label": "ask for a key: une clé" },
+            { "type": "question", "label": "ask a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bien sûr, en voilà une. Mais il faut que vous fermiez toujours la porte à clé, même dans la journée.",
+          "npcEn": "Of course, here's one. But you must always lock the door, even during the day.",
+          "intent": "Say of course, and ask whether you can invite friends.",
+          "accept": ["Bien sûr. Est-ce que je peux inviter des amis ?", "D'accord, je le ferai. Et j'ai le droit d'inviter des amis ?", "Entendu. Je pourrais inviter une amie de temps en temps ?"],
+          "require": [
+            { "type": "regex", "pattern": "invit|(?<![\\p{L}\\d])(?:amis?|amies?|copains?|copines?)(?![\\p{L}\\d])", "flags": "iu", "label": "ask about inviting friends" },
+            { "type": "question", "label": "ask a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Le week-end, oui. Mais je préfère que vos amis partent avant onze heures, parce que mes enfants dorment.",
+          "npcEn": "At weekends, yes. But I'd rather your friends left before eleven, because my children are asleep.",
+          "intent": "Ask whether you can play music in your room in the evening.",
+          "accept": ["Je comprends. Et est-ce que je peux écouter de la musique le soir dans ma chambre ?", "D'accord. J'ai le droit de jouer de la guitare le soir ?", "Bien sûr. Et la musique, le soir, c'est possible ?"],
+          "require": [
+            { "type": "regex", "pattern": "musique|guitare|piano|chanter|bruit", "flags": "iu", "label": "ask about music" },
+            { "type": "regex", "pattern": "soir", "flags": "iu", "label": "in the evening: le soir" },
+            { "type": "question", "label": "ask a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Avec des écouteurs, oui. Sans écouteurs, il ne faut pas que vous fassiez de bruit après neuf heures.",
+          "npcEn": "With earphones, yes. Without earphones, you mustn't make any noise after nine.",
+          "intent": "Ask for one change: you work late on Thursdays, so you'd like to eat at half past eight that day.",
+          "accept": ["Entendu. Une question : le jeudi, je travaille tard. Est-ce que je pourrais dîner à huit heures et demie ce jour-là ?", "D'accord. Le jeudi, je finis tard : ce serait possible de manger à 20 h 30 ?", "Pas de problème. Mais le jeudi, je rentre tard du travail. J'aimerais dîner à huit heures et demie, si c'est possible."],
+          "require": [
+            { "type": "regex", "pattern": "jeudi", "flags": "iu", "label": "which day: le jeudi" },
+            { "type": "regex", "pattern": "huit heures|20\\s*h|vingt heures|plus tard", "flags": "iu", "label": "what time: huit heures et demie" },
+            { "type": "regex", "pattern": "pourrais|pourrait|possible|aimerais|voudrais|pr[ée]f[èe]re", "flags": "iu", "label": "ask politely: est-ce que je pourrais" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Huit heures et demie le jeudi... Bon, je vous garderai une assiette au chaud. Ça vous va ?",
+          "npcEn": "Half past eight on Thursdays... All right, I'll keep a plate warm for you. Does that suit you?",
+          "intent": "Say that's perfect, thank her, and say you'll keep to the rules.",
+          "accept": ["C'est parfait, merci beaucoup. Je respecterai les règles, promis.", "Ça me va très bien, merci ! Je vais respecter le règlement.", "Parfait, merci. Et ne vous inquiétez pas : je respecterai les règles de la maison."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "say thank you" },
+            { "type": "regex", "pattern": "respect", "flags": "iu", "label": "you'll keep to the rules: respecter" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Parfait. Alors, bienvenue chez nous !",
+          "npcEn": "Perfect. Well then, welcome to our home!",
+          "intent": "Thank her again and say you're happy to be here.",
+          "accept": ["Merci encore. Je suis très content d'être ici.", "Merci beaucoup, madame. Je suis vraiment heureuse d'être chez vous.", "Merci ! Je suis ravi d'être ici."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "say thank you" },
+            { "type": "regex", "pattern": "content|contente|heureux|heureuse|ravi|ravie|plaisir", "flags": "iu", "label": "say you're happy to be here" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-10-k1",
+      "title": "Rules and growing up",
+      "brief": "The DELF B1 interview about rules and growing up, a two minute talk, and a point of view on a short document. Say two or three sentences each time, six to eight for the two minute talk, and ten to twelve for the document.",
+      "prompts": [
+        {
+          "x": "Qui vous a élevé, et quelles étaient les règles à la maison ?",
+          "en": "Who brought you up, and what were the rules at home?",
+          "s": "Karim",
+          "hints": ["J'ai été élevé par ...", "Il fallait que je ...", "J'avais le droit de ..."],
+          "model": [
+            { "x": "J'ai été élevée par ma mère et ma grand-mère, à Liverpool.", "en": "I was brought up by my mother and my grandmother, in Liverpool." },
+            { "x": "Il fallait que je fasse mes devoirs avant de regarder la télé.", "en": "I had to do my homework before watching TV." },
+            { "x": "Mais le samedi, j'avais le droit de rentrer à dix heures.", "en": "But on Saturdays I was allowed to come home at ten." }
+          ]
+        },
+        {
+          "x": "À l'école ou au travail, quelles règles sont utiles, et quelles règles sont inutiles ?",
+          "en": "At school or at work, which rules are useful, and which are useless?",
+          "s": "Claire",
+          "hints": ["Je trouve utile que ...", "Il est important que ...", "Mais la règle sur ... est inutile."],
+          "model": [
+            { "x": "Au travail, il faut qu'on arrive à neuf heures, et je trouve ça logique.", "en": "At work we have to arrive at nine, and I think that's logical." },
+            { "x": "Mais il est interdit de boire un café à son bureau.", "en": "But you're not allowed to drink coffee at your desk." },
+            { "x": "Cette règle-là, je la trouve inutile.", "en": "That rule I think is pointless." }
+          ]
+        },
+        {
+          "x": "Racontez une règle que vous n'avez pas respectée, ou une règle qui vous a aidé. Qu'est-ce qui s'est passé ? Parlez pendant deux minutes.",
+          "en": "Tell about a rule you broke, or a rule that helped you. What happened? Speak for two minutes.",
+          "s": "Karim",
+          "hints": ["Quand j'avais ... ans, ...", "Il fallait que ...", "Un soir, ...", "Depuis, ..."],
+          "model": [
+            { "x": "Quand j'avais seize ans, mes parents voulaient que je rentre avant onze heures.", "en": "When I was sixteen, my parents wanted me home before eleven." },
+            { "x": "Un samedi, il y avait un concert en ville, et j'ai décidé de rester.", "en": "One Saturday there was a concert in town, and I decided to stay." },
+            { "x": "Je suis rentrée à deux heures du matin, très doucement.", "en": "I came home at two in the morning, very quietly." },
+            { "x": "Mais mon père m'attendait dans la cuisine, avec un thé.", "en": "But my father was waiting for me in the kitchen, with a cup of tea." },
+            { "x": "Il ne m'a pas crié dessus. Il m'a seulement dit qu'il avait eu peur.", "en": "He didn't shout at me. He only told me he had been frightened." },
+            { "x": "C'était pire qu'une punition !", "en": "It was worse than a punishment!" },
+            { "x": "Depuis ce jour-là, je préviens toujours quand je suis en retard.", "en": "Since that day I always let people know when I'm late." }
+          ]
+        },
+        {
+          "x": "Lisez ce document et donnez votre point de vue. « Collèges : les portables interdits toute la journée. Depuis la rentrée, les élèves doivent laisser leur téléphone dans un casier. Les parents sont partagés. »",
+          "en": "Read this document and give your point of view. \"Secondary schools: mobile phones banned all day. Since the start of the school year, pupils have had to leave their phone in a locker. Parents are divided.\"",
+          "s": "Claire",
+          "hints": ["Ce document parle de ...", "La question est de savoir si ...", "D'abord, ...", "Ensuite, ...", "Il faudrait que ...", "Pour conclure, ..."],
+          "model": [
+            { "x": "Ce document parle des téléphones portables au collège.", "en": "This document is about mobile phones at secondary school." },
+            { "x": "Depuis la rentrée, les élèves n'ont plus le droit de les garder pendant la journée.", "en": "Since the start of the year, pupils are no longer allowed to keep them during the day." },
+            { "x": "La question est de savoir si cette règle est utile ou injuste.", "en": "The question is whether this rule is useful or unfair." },
+            { "x": "À mon avis, c'est une bonne règle.", "en": "In my opinion, it's a good rule." },
+            { "x": "D'abord, il faut que les élèves puissent se concentrer en classe.", "en": "First, pupils have to be able to concentrate in class." },
+            { "x": "Avec un portable dans la poche, c'est très difficile.", "en": "With a phone in your pocket, it's very hard." },
+            { "x": "Ensuite, à la récréation, je préfère que les enfants se parlent et qu'ils jouent ensemble.", "en": "Next, at break time, I'd rather children talked to each other and played together." },
+            { "x": "Par exemple, dans l'école de mon fils, les élèves jouent de nouveau au football depuis l'interdiction.", "en": "For example, at my son's school, the pupils have been playing football again since the ban." },
+            { "x": "Je comprends les parents qui ont peur de ne pas pouvoir appeler leurs enfants.", "en": "I understand the parents who are afraid of not being able to call their children." },
+            { "x": "Mais il faudrait que les écoles aient un téléphone pour les urgences.", "en": "But schools ought to have a phone for emergencies." },
+            { "x": "Pour conclure, je pense que cette règle est bonne, si on l'explique bien aux élèves.", "en": "To conclude, I think this rule is good, if it's explained properly to the pupils." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que vous aimeriez que vos parents, ou vos enfants, comprennent ?",
+          "en": "What would you like your parents, or your children, to understand?",
+          "s": "Karim",
+          "hints": ["J'aimerais que mes parents comprennent que ...", "Je voudrais que mes enfants sachent que ..."],
+          "model": [
+            { "x": "J'aimerais que mes enfants comprennent que les règles ne sont pas contre eux.", "en": "I'd like my children to understand that the rules aren't against them." },
+            { "x": "Je voudrais aussi qu'ils sachent qu'ils peuvent toujours m'appeler, même à trois heures du matin.", "en": "I'd also like them to know they can always call me, even at three in the morning." }
+          ]
+        },
+        {
+          "x": "Selon vous, qu'est-ce qu'un bon professeur doit faire ?",
+          "en": "In your view, what must a good teacher do?",
+          "s": "Claire",
+          "hints": ["Il faut qu'un bon professeur ...", "Il vaut mieux qu'il ...", "Il ne faut pas qu'il ..."],
+          "model": [
+            { "x": "Il faut qu'un bon professeur aime sa matière et qu'il sache l'expliquer simplement.", "en": "A good teacher must love their subject and know how to explain it simply." },
+            { "x": "Il faut aussi qu'il connaisse le nom de chaque élève.", "en": "They must also know every pupil's name." },
+            { "x": "Et il ne faut pas qu'il ait peur de dire « je ne sais pas ».", "en": "And they mustn't be afraid to say \"I don't know\"." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-10-w1",
+      "title": "Do teenagers have too much freedom?",
+      "prompt": "Write a post for a French forum: « Les ados ont-ils trop de liberté ? » Give your view with two arguments and examples, say what parents should do (il faudrait que), and conclude. 180 to 220 words.",
+      "minWords": 180,
+      "maxWords": 230,
+      "plan": ["Say what the question is, and your view in one sentence.", "First argument, with an example from your life or your country.", "Second argument, with an example.", "What parents should do: il faudrait que, il vaut mieux que.", "What you would like teenagers to understand: j'aimerais que.", "A conclusion: pour conclure."],
+      "checks": [
+        { "label": "At least 180 words", "type": "minWords", "n": 180 },
+        { "label": "Your view: je pense que, à mon avis", "type": "regex", "pattern": "je pense que|je crois que|[àa] mon avis|selon moi", "flags": "iu" },
+        { "label": "il faudrait que or il vaut mieux que", "type": "regex", "pattern": "faudrait qu|vaut mieux qu|vaudrait mieux qu", "flags": "iu" },
+        { "label": "Plan words: d'abord, ensuite, de plus", "type": "regex", "pattern": "d['’]abord|ensuite|de plus|par exemple", "flags": "iu" },
+        { "label": "A conclusion: pour conclure, enfin", "type": "regex", "pattern": "pour conclure|en conclusion|enfin|pour finir", "flags": "iu" }
+      ],
+      "model": "On entend souvent dire que les adolescents d'aujourd'hui ont trop de liberté. À mon avis, ce n'est pas la liberté qui pose problème, mais le manque de règles claires. D'abord, un ado a besoin de liberté pour devenir autonome. Par exemple, à quinze ans, j'allais seul au collège en bus, et j'ai appris à me débrouiller. Grâce à cette liberté, je suis parti étudier à l'étranger quelques années plus tard. Ensuite, beaucoup de parents ne savent pas ce que leurs enfants font sur leur téléphone. Ce n'est pas trop de liberté, c'est de la solitude. Mon neveu passe ses soirées seul dans sa chambre, et personne ne lui demande ce qu'il regarde. À mon avis, il faudrait que les parents choisissent quelques règles importantes, qu'ils les expliquent et qu'ils les respectent eux-mêmes. Il vaut mieux qu'un ado ait trois règles claires que vingt règles que personne ne suit. J'aimerais aussi que les jeunes comprennent qu'une règle n'est pas une punition. Pour conclure, je pense que les ados n'ont pas trop de liberté : ils ont surtout besoin d'adultes qui les écoutent et qui leur parlent."
+    },
+    {
+      "id": "b1-10-w2",
+      "title": "An email to a host family",
+      "prompt": "Your son or daughter is going to stay with a French family. Write to the family (vous): present your child, say what you would like the family to know, what you want your child to do, and one rule you would prefer them to keep. 160 to 200 words.",
+      "minWords": 160,
+      "maxWords": 220,
+      "plan": ["A greeting, and thanks for having your child.", "Present your child: age, character, what he or she likes.", "What you'd like the family to know: j'aimerais que vous sachiez que ...", "What you want your child to do: je veux qu'il ...", "One rule you'd prefer them to keep: je préfère que ...", "A polite close."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "A greeting: Madame, Monsieur, Chère famille", "type": "regex", "pattern": "(?<!\\p{L})(?:madame|monsieur|ch[èe]re|cher|bonjour)(?!\\p{L})", "flags": "iu" },
+        { "label": "que + subjunctive: je veux que, j'aimerais que, je préfère que", "type": "regex", "pattern": "(?:veux|voudrais|aimerais|aimerions|pr[ée]f[èe]re|pr[ée]f[ée]rons|faut|mieux)\\s+qu", "flags": "iu" },
+        { "label": "Say vous to the family", "type": "regex", "pattern": "(?<!\\p{L})vous(?!\\p{L})", "flags": "iu" },
+        { "label": "A polite close", "type": "regex", "pattern": "cordialement|salutations|amiti[ée]s|bien [àa] vous|remercie|merci", "flags": "iu" }
+      ],
+      "model": "Chère famille Duval, merci beaucoup d'accueillir notre fille Emma cet été. Elle a quinze ans, elle est curieuse et plutôt timide au début, mais elle parle beaucoup quand elle se sent à l'aise. Elle adore la natation, les chats et les gâteaux au chocolat. Elle apprend le français depuis trois ans, et elle a un peu peur de ne pas comprendre. J'aimerais que vous sachiez qu'elle est allergique aux noix : il faut qu'elle fasse très attention aux gâteaux et aux sauces. Elle a toujours ses médicaments dans son sac. Nous voulons qu'elle participe à la vie de la maison : elle sait mettre la table et faire la vaisselle, et il faut qu'elle aide comme vos enfants. Nous aimerions aussi qu'elle parle français le plus possible, même si c'est difficile au début. N'hésitez pas à la corriger ! Enfin, nous préférons qu'elle ne sorte pas seule le soir après dix heures. Si elle veut aller quelque part, il vaut mieux qu'un de vos enfants l'accompagne. Si vous avez des questions, vous pouvez nous écrire à tout moment. Merci encore, et à bientôt. Bien cordialement, Sarah et Tom Clarke"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Il faut que vous ___ ce soir.", "options": ["sortez", "sortiez", "sortirez"], "answer": 1, "why": "Vous in the subjunctive: sortiez.", "lesson": "b1-10-l1" },
+    { "kind": "choose", "q": "What must he do?", "x": "Il faut qu'il prenne ses médicaments.", "options": ["Take his medicine", "Buy his medicine", "Stop his medicine"], "answer": 0, "why": "Qu'il prenne = that he take.", "lesson": "b1-10-l1" },
+    { "kind": "gap", "q": "Il faut que nous ___ à nos grands-parents. (écrire)", "x": "écrivions", "en": "We must write to our grandparents.", "why": "Nous: écrivions.", "lesson": "b1-10-l1" },
+    { "kind": "gap", "q": "Il faut que tu ___ ce livre. (lire)", "x": "lises", "en": "You must read this book.", "why": "Ils lisent: que tu lises.", "lesson": "b1-10-l1" },
+    { "kind": "type", "en": "You must answer. (formal)", "x": "Il faut que vous répondiez.", "why": "Vous: répondiez.", "lesson": "b1-10-l1" },
+    { "kind": "fix", "bad": "Il faut que tu boives de l'eau et que tu mets un pull.", "x": "Il faut que tu boives de l'eau et que tu mettes un pull.", "en": "You must drink some water and put on a jumper.", "why": "Ils mettent: que tu mettes.", "lesson": "b1-10-l1" },
+    { "kind": "choose", "q": "Il faut que vous ___ prudents.", "options": ["êtes", "soyez", "soyiez"], "answer": 1, "why": "Être: que vous soyez.", "lesson": "b1-10-l2" },
+    { "kind": "choose", "q": "What is true about her parents?", "x": "Ses parents sont trop laxistes.", "options": ["They are too soft.", "They are too strict.", "They are often away."], "answer": 0, "why": "Laxiste = too soft.", "lesson": "b1-10-l2" },
+    { "kind": "gap", "q": "Il faut qu'ils ___ à la mairie demain. (aller)", "x": "aillent", "en": "They must go to the town hall tomorrow.", "why": "Aller: qu'ils aillent.", "lesson": "b1-10-l2" },
+    { "kind": "type", "en": "You must know how to cook. (to a friend)", "x": "Il faut que tu saches faire la cuisine.", "alts": ["Il faut que tu saches cuisiner."], "why": "Know how to: savoir + infinitive, que tu saches.", "lesson": "b1-10-l2" },
+    { "kind": "fix", "bad": "Il faut que vous faites vos valises ce soir.", "x": "Il faut que vous fassiez vos valises ce soir.", "en": "You must pack your cases tonight.", "why": "Faire: que vous fassiez.", "lesson": "b1-10-l2" },
+    { "kind": "choose", "q": "Je préfère ___ en train.", "options": ["voyager", "que je voyage", "que je voyager"], "answer": 0, "why": "One person: the infinitive.", "lesson": "b1-10-l3" },
+    { "kind": "choose", "q": "What does he mean?", "x": "Ce n'est pas la peine de réserver.", "options": ["There's no need to book.", "Booking is forbidden.", "You must book."], "answer": 0, "why": "Ce n'est pas la peine de = there's no need to.", "lesson": "b1-10-l3" },
+    { "kind": "gap", "q": "Mes parents veulent que je ___ à l'internat. (rester)", "x": "reste", "en": "My parents want me to stay at the boarding house.", "why": "Vouloir que + subjunctive: que je reste.", "lesson": "b1-10-l3" },
+    { "kind": "gap", "q": "J'espère que vous ___ beau temps. (avoir, future)", "x": "aurez", "en": "I hope you'll have good weather.", "why": "Espérer que + indicative.", "lesson": "b1-10-l3" },
+    { "kind": "type", "en": "I'd like you to call me tonight. (formal)", "x": "J'aimerais que vous m'appeliez ce soir.", "alts": ["Je voudrais que vous m'appeliez ce soir."], "why": "J'aimerais que + subjunctive: appeliez.", "lesson": "b1-10-l3" },
+    { "kind": "order", "en": "I want you to tell me the truth.", "x": "Je veux que tu me dises la vérité.", "chips": ["je", "veux", "que", "tu", "me", "dises", "la", "vérité"], "lesson": "b1-10-l3" },
+    { "kind": "choose", "q": "What is not allowed?", "x": "Il est interdit de manger dans la bibliothèque.", "options": ["Eating in the library", "Reading in the library", "Talking in the library"], "answer": 0, "why": "Il est interdit de = it is forbidden to.", "lesson": "b1-10-l4" },
+    { "kind": "gap", "q": "Les élèves n'ont pas le ___ de sortir sans autorisation.", "x": "droit", "en": "Pupils aren't allowed to go out without permission.", "why": "Avoir le droit de = to be allowed to.", "lesson": "b1-10-l4" },
+    { "kind": "type", "en": "It is forbidden to eat in class.", "x": "Il est interdit de manger en classe.", "why": "Il est interdit de + infinitive.", "lesson": "b1-10-l4" },
+    { "kind": "fix", "bad": "Ce document parle à propos des internats.", "x": "Ce document parle des internats.", "en": "This document is about boarding schools.", "why": "Parler de.", "lesson": "b1-10-l4" },
+    { "kind": "choose", "q": "You want to say schools ought to change the rule.", "options": ["Il faudrait que les écoles changent la règle.", "Il faudrait que les écoles changeront la règle.", "Il faudrait les écoles changent la règle."], "answer": 0, "why": "Il faudrait que + subjunctive.", "lesson": "b1-10-l4" }
+  ]
+}

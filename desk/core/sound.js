@@ -90,7 +90,9 @@
   var css = document.createElement('style');
   css.textContent = '[data-snd]::after{content:attr(data-snd);display:block;direction:ltr;unicode-bidi:isolate;text-align:start;color:var(--muted);font:400 var(--t2)/1.45 var(--body);white-space:normal}.reading[dir=rtl] [data-snd]::after,.reading p [data-snd]::after{text-align:inherit}.accentbar .acc[data-snd]{height:auto!important;padding:3px 6px 2px;line-height:1.15}.accentbar .acc[data-snd]::after{text-align:center;line-height:1.1}.reading .sent>[data-snd]{display:block;margin-bottom:6px}html[data-latin=off] .tr{display:none}';
   document.head.appendChild(css);
-  D.sound = { on: on, of: of, scan: all, typeNote: L.typeNote || '',
+  D.sound = { on: on, of: of, scan: all,
+    /* the note under a box that takes Latin letters; Arabic from A2 asks for the script (docs/arabic/PLAN.md) */
+    get typeNote() { var c = D.currentChapter && D.currentChapter(); return c && L.typeNoteScript && c.band && c.band !== 'A1' ? L.typeNoteScript : L.typeNote || ''; },
     settings: function (parent, radios, save) { radios(parent, 'Show Latin letters under the ' + L.name, [['auto', 'In A1 units 1 to 4'], ['all', 'Everywhere'], ['off', 'Never']], mode(), function (v) { save('latin', v); all(); }); } };
   if (window.MutationObserver) {
     var todo = [], due = false;

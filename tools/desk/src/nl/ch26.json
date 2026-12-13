@@ -1,0 +1,1015 @@
+{
+  "id": "a2-14",
+  "band": "A2",
+  "n": 14,
+  "title": "Asking for information: the bank, the post and the town hall",
+  "goal": "Ask for information politely with indirect questions, use er with a subject and with numbers, and deal with the bank, the post, the phone and the town hall.",
+  "canDo": [
+    "Ask politely with Weet u of ...? Kunt u me zeggen hoe laat ...?",
+    "Say there is someone at the door, there is a parcel for you: er with a subject",
+    "Say I bought three, I have none left: er with a number",
+    "Open a bank account, send a parcel and ask at the town hall desk",
+    "Fill in a form"
+  ],
+  "lessons": [
+    {
+      "id": "a2-14-l1",
+      "title": "Do you know if ...: indirect questions",
+      "canDo": "Ask politely with Weet u of ...? and Kunt u me zeggen hoe laat ...?",
+      "intro": "A question inside a sentence (een indirecte vraag) is a subclause, so the verb goes to the end. A yes or no question takes of (whether, if). A question with a question word keeps it.",
+      "words": [
+        { "x": "zich afvragen (vroeg af, afgevraagd)", "en": "to wonder" },
+        { "x": "de informatie", "en": "information" },
+        { "x": "informeren", "en": "to inform, to enquire" },
+        { "x": "de vraag (vragen)", "en": "question" },
+        { "x": "het antwoord", "en": "answer" },
+        { "x": "de openingstijden", "en": "opening hours" },
+        { "x": "gesloten", "en": "closed" },
+        { "x": "de balie", "en": "desk, counter" },
+        { "x": "het loket", "en": "counter, window" },
+        { "x": "de inwoner", "en": "inhabitant, resident" },
+        { "x": "het gemeentehuis", "en": "town hall" },
+        { "x": "het identiteitsbewijs", "en": "proof of identity, ID" },
+        { "x": "de aanvraag (aanvragen)", "en": "application" },
+        { "x": "aanvragen (vroeg aan, aangevraagd)", "en": "to apply for" },
+        { "x": "het document", "en": "document" },
+        { "x": "geldig", "en": "valid" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Yes or no questions: of" },
+        { "t": "p", "html": "Start with <i>Weet u</i>, <i>Kunt u me zeggen</i> or another opener, then <b>of</b> + subject + the rest + the verb at the end." },
+        { "t": "table", "head": ["Question", "Inside a sentence", "English"], "rows": [
+          ["Is de bank open?", "Weet u of de bank open is?", "Do you know if the bank is open?"],
+          ["Komt de post vandaag?", "Weet u of de post vandaag komt?", "Do you know if the post is coming today?"],
+          ["Mag ik hier parkeren?", "Weet u of ik hier mag parkeren?", "Do you know if I can park here?"],
+          ["Is het loket nog open?", "Ik vraag me af of het loket nog open is.", "I wonder if the counter is still open."]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Questions with a question word" },
+        { "t": "p", "html": "The question word stays at the front and the verb goes to the end. This works with <i>wie, wat, waar, wanneer, waarom, hoe, hoe laat, hoeveel</i> and <i>welke</i>." },
+        { "t": "table", "head": ["Question", "Inside a sentence", "English"], "rows": [
+          ["Hoe laat sluit het loket?", "Kunt u me zeggen hoe laat het loket sluit?", "Can you tell me what time the counter closes?"],
+          ["Waar is de balie?", "Weet u waar de balie is?", "Do you know where the desk is?"],
+          ["Hoeveel kost een identiteitskaart?", "Kunt u me vertellen hoeveel een identiteitskaart kost?", "Could you tell me how much an identity card costs?"],
+          ["Welke documenten heb ik nodig?", "Weet u welke documenten ik nodig heb?", "Do you know which documents I need?"],
+          ["Wie helpt hier de inwoners?", "Ik wil graag weten wie hier de inwoners helpt.", "I'd like to know who helps residents here."]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Verbs at the end" },
+        { "t": "p", "html": "A separable verb is whole at the end. Two verbs stay together, the modal or auxiliary first." },
+        { "t": "ex", "items": [
+          { "x": "Weet u wanneer de postbode langskomt?", "en": "Do you know when the postman comes round?" },
+          { "x": "Ik weet niet waarom de brief niet is aangekomen.", "en": "I don't know why the letter hasn't arrived." },
+          { "x": "Ik vraag me af of ze nog komt.", "en": "I wonder if she's still coming." },
+          { "x": "Kunt u me zeggen hoe ik bij het gemeentehuis kom?", "en": "Can you tell me how to get to the town hall?" },
+          { "x": "Ga hier rechtdoor en bij het stoplicht linksaf. Het is aan de overkant.", "en": "Go straight on here and turn left at the traffic lights. It's across the road." }
+        ] },
+        { "t": "h", "text": "Openers" },
+        { "t": "list", "items": [
+          "<i>Weet u ...?</i>: Do you know ...?",
+          "<i>Kunt u me zeggen ...?</i>: Can you tell me ...?",
+          "<i>Kunt u me vertellen ...?</i>: Could you tell me ...?",
+          "<i>Ik wil graag weten ...</i>: I'd like to know ...",
+          "<i>Ik vraag me af ...</i>: I wonder ...",
+          "<i>Ik weet niet ...</i>: I don't know ..."
+        ] },
+        { "t": "p", "html": "Use a question mark only when the whole sentence is a question: <i>Weet u of het open is?</i> but <i>Ik vraag me af of het open is.</i> There is no comma before <i>of</i> or the question word." },
+        { "t": "h", "text": "At the town hall" },
+        { "t": "list", "items": [
+          "<i>Ik heb een afspraak om tien uur.</i>: I have an appointment at ten.",
+          "<i>Moet ik een nummertje trekken?</i>: Do I have to take a number?",
+          "<i>Ik wil een nieuw paspoort aanvragen.</i>: I'd like to apply for a new passport.",
+          "<i>een geldig identiteitsbewijs: een paspoort of een identiteitskaart</i>: valid ID: a passport or an identity card",
+          "<i>maandag tot en met vrijdag</i>: Monday to Friday (Friday included)",
+          "<i>alleen op afspraak</i>: by appointment only",
+          "<i>vragen naar, informeren naar</i>: to ask about, to enquire about: <i>Ik informeer naar de openingstijden.</i>"
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Weet u hoe laat is het?</i> is wrong. The verb goes to the end: <i>Weet u hoe laat het is?</i><br><i>Weet u als de bank open is?</i> is wrong. Whether is <i>of</i>: <i>Weet u of de bank open is?</i>" }
+      ],
+      "rules": [
+        "A question inside a sentence is a subclause: the verb goes to the end.",
+        "Yes or no: of. Weet u of de bank open is?",
+        "A question word stays: Kunt u me zeggen hoe laat het loket sluit?",
+        "A separable verb is whole at the end: wanneer de postbode langskomt",
+        "Ik vraag me af of ... ends with a full stop; no comma before of."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What does she want to know?", "x": "Weet u of het gemeentehuis vandaag open is?", "options": ["where the town hall is", "if the town hall is open today", "when the town hall closes"], "answer": 1, "why": "Of = whether, if." },
+            { "q": "\"Do you know where the desk is?\": which one?", "options": ["Weet u waar is de balie?", "Weet u of waar de balie is?", "Weet u waar de balie is?"], "answer": 2, "why": "The verb goes to the end: waar de balie is." },
+            { "q": "What is the man wondering?", "x": "Ik vraag me af waarom mijn brief niet is aangekomen.", "options": ["why his letter hasn't arrived", "when his letter will arrive", "who sent him a letter"], "answer": 0, "why": "Waarom ... niet is aangekomen = why ... hasn't arrived." },
+            { "q": "When can you go to the counter?", "x": "Het loket is alleen op afspraak open, maandag tot en met vrijdag.", "options": ["every day, without an appointment", "only on Friday", "on weekdays, with an appointment"], "answer": 2, "why": "Alleen op afspraak = by appointment only." },
+            { "q": "You want to know what time the counter closes. What do you ask?", "options": ["Kunt u me zeggen hoe laat het loket sluit?", "Kunt u me zeggen hoe laat sluit het loket?", "Kunt u me zeggen het loket hoe laat sluit?"], "answer": 0, "why": "Question word, subject, then the verb at the end." },
+            { "q": "What does Clare need to bring?", "x": "U heeft een geldig identiteitsbewijs nodig: een paspoort of een identiteitskaart.", "options": ["a letter from the bank", "valid ID", "a passport photo"], "answer": 1, "why": "Een geldig identiteitsbewijs = valid ID." },
+            { "q": "Does the woman know when the bus comes?", "x": "Ik weet niet wanneer de bus komt. Vraag het even bij de balie.", "options": ["Yes, it's coming soon.", "Yes, it has just gone.", "No, she sends you to the desk."], "answer": 2, "why": "Ik weet niet wanneer = I don't know when." },
+            { "q": "\"I'd like to apply for a new passport\": which one?", "options": ["Ik wil een nieuw paspoort vragen aan.", "Ik wil een nieuw paspoort aanvragen.", "Ik wil aanvragen een nieuw paspoort."], "answer": 1, "why": "After a modal the separable verb is whole at the end." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Inside a sentence",
+          "help": "Finish the question with the words in brackets. The verb goes to the end.",
+          "items": [
+            { "q": "Weet u of ___? (de bank, zaterdag, open zijn)", "x": "de bank zaterdag open is", "alts": ["de bank op zaterdag open is"], "en": "Do you know if the bank is open on Saturday?", "why": "Of, the subject, and is at the end." },
+            { "q": "Kunt u me zeggen hoe laat ___? (het loket, sluiten)", "x": "het loket sluit", "en": "Can you tell me what time the counter closes?", "why": "Hoe laat, the subject, then the verb." },
+            { "q": "Ik vraag me af waarom ___. (de bus, zo laat, zijn)", "x": "de bus zo laat is", "en": "I wonder why the bus is so late.", "why": "Waarom, the subject, then is at the end." },
+            { "q": "Weet u wanneer ___? (de postbode, langskomen)", "x": "de postbode langskomt", "en": "Do you know when the postman comes round?", "why": "A separable verb is whole at the end." },
+            { "q": "Weet u waar ___? (ik, een nummertje, kunnen trekken)", "x": "ik een nummertje kan trekken", "alts": ["ik een nummertje trekken kan"], "en": "Do you know where I can take a number?", "why": "The modal first, then the infinitive." },
+            { "q": "Ik wil graag weten hoeveel ___. (een identiteitskaart, kosten)", "x": "een identiteitskaart kost", "en": "I'd like to know how much an identity card costs.", "why": "Hoeveel, the subject, then the verb." },
+            { "q": "Kunt u me vertellen welke documenten ___? (ik, nodig hebben)", "x": "ik nodig heb", "en": "Could you tell me which documents I need?", "why": "Nodig hebben: heb goes to the end." },
+            { "q": "Weet u of ___? (ik, hier, mogen parkeren)", "x": "ik hier mag parkeren", "alts": ["ik hier parkeren mag"], "en": "Do you know if I can park here?", "why": "Of, then mag parkeren at the end." },
+            { "q": "Ik weet niet of ___. (Noor, vandaag, thuis zijn)", "x": "Noor vandaag thuis is", "en": "I don't know if Noor is at home today.", "why": "Of, the subject, then is at the end." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "Do you know if the town hall is open?", "x": "Weet u of het gemeentehuis open is?", "chips": ["weet", "u", "of", "het", "gemeentehuis", "open", "is"] },
+            { "en": "Can you tell me where the desk is?", "x": "Kunt u me zeggen waar de balie is?", "chips": ["kunt", "u", "me", "zeggen", "waar", "de", "balie", "is"] },
+            { "en": "I wonder if she's still coming.", "x": "Ik vraag me af of ze nog komt.", "chips": ["ik", "vraag", "me", "af", "of", "ze", "nog", "komt"] },
+            { "en": "I don't know when the post comes.", "x": "Ik weet niet wanneer de post komt.", "chips": ["ik", "weet", "niet", "wanneer", "de", "post", "komt"] },
+            { "en": "Do you know how I get to the station?", "x": "Weet u hoe ik bij het station kom?", "chips": ["weet", "u", "hoe", "ik", "bij", "het", "station", "kom"] },
+            { "en": "I'd like to know how much it costs.", "x": "Ik wil graag weten hoeveel het kost.", "chips": ["ik", "wil", "graag", "weten", "hoeveel", "het", "kost"] }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "Do you know if the bank is open today? (formal)", "x": "Weet u of de bank vandaag open is?", "alts": ["Weet u of de bank open is vandaag?"], "why": "Of, then is at the end." },
+            { "en": "Can you tell me what time the counter closes? (formal)", "x": "Kunt u me zeggen hoe laat het loket sluit?", "alts": ["Kunt u mij zeggen hoe laat het loket sluit?", "Kunt u me vertellen hoe laat het loket sluit?", "Kunt u mij vertellen hoe laat het loket sluit?", "Kan u me zeggen hoe laat het loket sluit?", "Kan u mij zeggen hoe laat het loket sluit?", "Kan u me vertellen hoe laat het loket sluit?", "Kan u mij vertellen hoe laat het loket sluit?"], "why": "Hoe laat, the subject, then the verb." },
+            { "en": "I wonder why he isn't coming.", "x": "Ik vraag me af waarom hij niet komt.", "alts": ["Ik vraag mij af waarom hij niet komt."], "why": "Zich afvragen, then the verb at the end." },
+            { "en": "Do you know where the town hall is? (formal)", "x": "Weet u waar het gemeentehuis is?", "why": "Waar, the subject, then is." },
+            { "en": "I'd like to apply for a new passport.", "x": "Ik wil graag een nieuw paspoort aanvragen.", "alts": ["Ik wil een nieuw paspoort aanvragen.", "Ik zou graag een nieuw paspoort willen aanvragen.", "Ik zou graag een nieuw paspoort aanvragen."], "why": "Aanvragen is whole after the modal." },
+            { "en": "Which documents do I have to bring?", "x": "Welke documenten moet ik meenemen?", "why": "Meenemen is whole after moet." },
+            { "en": "I don't know if she has an appointment.", "x": "Ik weet niet of ze een afspraak heeft.", "alts": ["Ik weet niet of zij een afspraak heeft."], "why": "Of, then heeft at the end." },
+            { "en": "Is the counter open by appointment only?", "x": "Is het loket alleen op afspraak open?", "alts": ["Is het loket alleen open op afspraak?"], "why": "Alleen op afspraak = by appointment only." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "You ring the town hall of your town. Write three polite questions: one with of, two with a question word such as hoe laat, waar, welke or hoeveel.",
+              "checks": [
+                { "label": "A polite opener: Weet u, Kunt u me zeggen", "type": "regex", "pattern": "weet u|kunt u (me|mij)|ik wil graag weten|ik vraag me af" },
+                { "label": "A question with of", "type": "regex", "pattern": "\\bof\\b" },
+                { "label": "A question word: hoe laat, waar, welke", "type": "regex", "pattern": "\\b(hoe|waar|welke|hoeveel|wanneer|wie|wat|waarom)\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Goedemorgen. Weet u of het gemeentehuis op zaterdag open is? Kunt u me zeggen hoe laat het loket op vrijdag sluit? En weet u welke documenten ik moet meenemen voor een nieuw paspoort?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-14-l2",
+      "title": "There is a parcel for you: er with a subject and with numbers",
+      "canDo": "Say there is someone at the door and I bought three: er with a new subject and with a number.",
+      "intro": "When the subject is new to the listener (een, geen, a number, iemand, iets), Dutch puts er in front of it. With a number on its own, er stands for the noun you leave out.",
+      "words": [
+        { "x": "het pakket", "en": "parcel" },
+        { "x": "de postzegel", "en": "stamp" },
+        { "x": "aangetekend", "en": "registered (post)" },
+        { "x": "de afzender", "en": "sender" },
+        { "x": "de ontvanger", "en": "recipient" },
+        { "x": "bezorgen", "en": "to deliver" },
+        { "x": "de bezorger", "en": "delivery person" },
+        { "x": "de postbode", "en": "postman, postwoman" },
+        { "x": "de mobiel", "en": "mobile phone" },
+        { "x": "de oplader", "en": "charger" },
+        { "x": "het scherm", "en": "screen" },
+        { "x": "de app (apps)", "en": "app" },
+        { "x": "het wachtwoord", "en": "password" },
+        { "x": "het probleem (problemen)", "en": "problem" },
+        { "x": "de klantenservice", "en": "customer service" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Er with a new subject" },
+        { "t": "p", "html": "Use <b>er</b> when the subject is indefinite: <i>een, geen</i>, a number, <i>iemand, iets, niemand, niets</i>, or a plural without <i>de</i>. The verb is often <i>zijn, staan, liggen, zitten, hangen</i> or <i>komen</i>." },
+        { "t": "table", "head": ["Dutch", "English"], "rows": [
+          ["Er staat iemand voor de deur.", "There's someone at the door."],
+          ["Er ligt een pakket bij de buren.", "There's a parcel at the neighbours'."],
+          ["Er is een probleem met mijn mobiel.", "There's a problem with my mobile."],
+          ["Er komt vandaag geen post.", "There's no post today."],
+          ["Er zijn drie brieven voor u.", "There are three letters for you."],
+          ["Er zit iets in de brievenbus.", "There's something in the letterbox."]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "Where er goes" },
+        { "t": "list", "items": [
+          "<b>At the start</b>: <i>Er komt vandaag geen post.</i>",
+          "<b>After the verb</b>, when something else comes first: <i>Vandaag komt er geen post.</i> <i>Gisteren lag er een briefje in de brievenbus.</i>",
+          "<b>In a subclause</b>, straight after the joining word: <i>Ik weet niet of er post is.</i> <i>Ik deed open, omdat er iemand voor de deur stond.</i>"
+        ] },
+        { "t": "p", "html": "After a place word at the front, er may be left out: <i>In de brievenbus zat (er) een kaartje.</i> Both are right." },
+        { "t": "h", "text": "No er with a definite subject" },
+        { "t": "p", "html": "With <i>de, het</i>, a name, <i>mijn, dit</i> or a pronoun, start with the subject: <i>De postbode staat voor de deur.</i> <i>Mijn pakket ligt bij de buren.</i>" },
+        { "t": "h", "text": "Er with a number" },
+        { "t": "p", "html": "After a number or an amount without its noun, er stands for the noun. In the perfect it goes after <i>heb</i> or <i>heeft</i>." },
+        { "t": "table", "head": ["Question", "Answer", "English"], "rows": [
+          ["Hoeveel postzegels heeft u nodig?", "Ik heb er drie nodig.", "I need three."],
+          ["Hoeveel pakketten heb je verstuurd?", "Ik heb er twee verstuurd.", "I've sent two."],
+          ["Heb je nog een oplader?", "Ja, ik heb er nog een.", "Yes, I've got another one."],
+          ["Zijn er nog postzegels?", "Nee, ik heb er geen meer.", "No, I've got none left."],
+          ["Hoeveel brieven zijn er?", "Er zijn er vijf.", "There are five."],
+          ["Heb je veel apps?", "Ja, ik heb er veel.", "Yes, I've got lots."]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Post and phone" },
+        { "t": "list", "items": [
+          "<i>een pakket versturen</i>: to send a parcel",
+          "<i>aangetekend versturen</i>: to send by registered post",
+          "<i>de afzender, de ontvanger</i>: the sender, the recipient",
+          "<i>U spreekt met Mark.</i>: You're speaking to Mark. (on the phone)",
+          "<i>Wat is uw klantnummer?</i>: What's your customer number?",
+          "<i>Ik bel over een probleem met mijn mobiel.</i>: I'm ringing about a problem with my mobile."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Gisteren stond er niemand bij de balie.", "en": "Yesterday there was nobody at the desk." },
+          { "x": "Ik weet niet of er vandaag een pakket komt.", "en": "I don't know if a parcel is coming today." },
+          { "x": "De bezorger heeft een kaartje in de brievenbus gedaan.", "en": "The delivery man has put a card through the letterbox." },
+          { "x": "Hoeveel postzegels heeft u gekocht? Ik heb er tien gekocht.", "en": "How many stamps did you buy? I bought ten." },
+          { "x": "Het scherm van mijn mobiel is kapot en ik ben mijn wachtwoord vergeten.", "en": "My phone screen is broken and I've forgotten my password." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik heb drie gekocht</i> (of stamps) is wrong. Without the noun, add er: <i>Ik heb er drie gekocht.</i><br><i>Er staat de postbode voor de deur</i> is wrong. A definite subject comes first: <i>De postbode staat voor de deur.</i><br><i>Een pakket ligt bij de buren</i> sounds wrong. Start with er: <i>Er ligt een pakket bij de buren.</i>" }
+      ],
+      "rules": [
+        "New subject (een, geen, a number, iemand): er first. Er ligt een pakket bij de buren.",
+        "Something else first: er after the verb. Vandaag komt er geen post.",
+        "De, het, a name or mijn: no er. De postbode staat voor de deur.",
+        "A number without its noun: er. Ik heb er drie gekocht.",
+        "Ik heb er geen meer: I've got none left."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Where is the parcel?", "x": "Er ligt een pakket voor u bij de buren.", "options": ["in the letterbox", "at the neighbours'", "at the town hall"], "answer": 1, "why": "Bij de buren = at the neighbours'." },
+            { "q": "How many stamps does she need?", "x": "Postzegels? Ik heb er nog twee, maar ik heb er vijf nodig.", "options": ["two", "three", "five"], "answer": 2, "why": "Ik heb er vijf nodig = I need five." },
+            { "q": "\"There's someone at the door\": which one?", "options": ["Iemand staat er voor de deur.", "Er staat iemand voor de deur.", "Er iemand staat voor de deur."], "answer": 1, "why": "A new subject: er, the verb, then iemand." },
+            { "q": "Is there any post today?", "x": "Vandaag komt er geen post.", "options": ["Yes, a lot", "No", "Only a parcel"], "answer": 1, "why": "Geen post = no post." },
+            { "q": "\"The postman is at the door\": which one?", "options": ["De postbode staat voor de deur.", "Er staat de postbode voor de deur.", "Er staat voor de deur de postbode."], "answer": 0, "why": "De postbode is definite: no er." },
+            { "q": "\"I've bought three\" (stamps): which one?", "options": ["Ik heb drie gekocht.", "Ik heb gekocht er drie.", "Ik heb er drie gekocht."], "answer": 2, "why": "A number without its noun takes er, after heb." },
+            { "q": "What is the problem?", "x": "Ik bel over mijn mobiel. Het scherm is kapot.", "options": ["The screen is broken.", "He has forgotten his password.", "The charger doesn't work."], "answer": 0, "why": "Het scherm = the screen." },
+            { "q": "Has he got any chargers left?", "x": "Opladers? Nee, ik heb er geen meer.", "options": ["Yes, one", "No, none", "Yes, lots"], "answer": 1, "why": "Ik heb er geen meer = I've got none left." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Er or no er",
+          "help": "Fill the gap. Use er where the sentence needs it.",
+          "items": [
+            { "q": "___ iemand voor de deur. (staan)", "x": "Er staat", "en": "There's someone at the door.", "why": "Iemand is new: er first." },
+            { "q": "De postbode ___ voor de deur. (staan)", "x": "staat", "en": "The postman is at the door.", "why": "De postbode is definite: no er." },
+            { "q": "Vandaag ___ geen post. (komen)", "x": "komt er", "en": "There's no post today.", "why": "Vandaag first, then the verb, then er." },
+            { "q": "Gisteren ___ een briefje in de brievenbus. (liggen)", "x": "lag er", "en": "Yesterday there was a note in the letterbox.", "why": "Gisteren first: lag er." },
+            { "q": "Postzegels? Ik heb ___ gisteren tien gekocht.", "x": "er", "en": "Stamps? I bought ten yesterday.", "why": "Tien without its noun: er." },
+            { "q": "Hoeveel pakketten heb je verstuurd? Ik heb ___ twee verstuurd.", "x": "er", "en": "How many parcels have you sent? I've sent two.", "why": "Twee without its noun: er." },
+            { "q": "Ik weet niet of ___ iemand thuis is.", "x": "er", "en": "I don't know if anyone's at home.", "why": "In a subclause er comes straight after of." },
+            { "q": "___ drie brieven voor u. (zijn)", "x": "Er zijn", "en": "There are three letters for you.", "why": "Drie brieven is new: er zijn." },
+            { "q": "Mijn pakket ___ bij de buren. (liggen)", "x": "ligt", "en": "My parcel is at the neighbours'.", "why": "Mijn pakket is definite: no er." },
+            { "q": "Opladers? Ik heb ___ geen meer.", "x": "er", "en": "Chargers? I've got none left.", "why": "Ik heb er geen meer = I've got none left." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "There's a parcel at the neighbours'.", "x": "Er ligt een pakket bij de buren.", "chips": ["er", "ligt", "een", "pakket", "bij", "de", "buren"] },
+            { "en": "Yesterday there was nobody at the desk.", "x": "Gisteren stond er niemand bij de balie.", "alts": ["Er stond gisteren niemand bij de balie."], "chips": ["gisteren", "stond", "er", "niemand", "bij", "de", "balie"] },
+            { "en": "I've sent two.", "x": "Ik heb er twee verstuurd.", "chips": ["ik", "heb", "er", "twee", "verstuurd"] },
+            { "en": "I don't know if there's any post today.", "x": "Ik weet niet of er vandaag post is.", "chips": ["ik", "weet", "niet", "of", "er", "vandaag", "post", "is"] },
+            { "en": "There's no post today.", "x": "Vandaag komt er geen post.", "alts": ["Er komt vandaag geen post."], "chips": ["vandaag", "komt", "er", "geen", "post"] },
+            { "en": "I've got none left.", "x": "Ik heb er geen meer.", "chips": ["ik", "heb", "er", "geen", "meer"] }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "There's someone at the door.", "x": "Er staat iemand voor de deur.", "alts": ["Er staat iemand aan de deur.", "Er is iemand aan de deur.", "Er is iemand voor de deur."], "why": "Iemand is new: er first." },
+            { "en": "There's a parcel for you at the neighbours'. (to a friend)", "x": "Er ligt een pakket voor je bij de buren.", "alts": ["Er ligt een pakket voor jou bij de buren.", "Er is een pakket voor je bij de buren.", "Er is een pakket voor jou bij de buren.", "Bij de buren ligt een pakket voor je.", "Bij de buren ligt een pakket voor jou.", "Bij de buren ligt er een pakket voor je.", "Bij de buren ligt er een pakket voor jou."], "why": "Een pakket is new: er ligt." },
+            { "en": "Stamps? I need four.", "x": "Postzegels? Ik heb er vier nodig.", "why": "Vier without its noun: er." },
+            { "en": "I bought ten yesterday. (stamps)", "x": "Ik heb er gisteren tien gekocht.", "alts": ["Gisteren heb ik er tien gekocht.", "Ik kocht er gisteren tien.", "Gisteren kocht ik er tien."], "why": "Er goes after heb, before the rest." },
+            { "en": "My parcel is at the neighbours'.", "x": "Mijn pakket ligt bij de buren.", "alts": ["Mijn pakket is bij de buren."], "why": "Mijn pakket is definite: no er." },
+            { "en": "I've forgotten my password.", "x": "Ik ben mijn wachtwoord vergeten.", "alts": ["Ik heb mijn wachtwoord vergeten."], "why": "Vergeten takes zijn or hebben." },
+            { "en": "Is there a problem with your phone? (formal)", "x": "Is er een probleem met uw mobiel?", "alts": ["Is er een probleem met uw telefoon?", "Heeft u een probleem met uw mobiel?", "Heeft u een probleem met uw telefoon?"], "why": "Een probleem is new: is er." },
+            { "en": "I want to send this parcel by registered post.", "x": "Ik wil dit pakket aangetekend versturen.", "alts": ["Ik wil dit pakket graag aangetekend versturen.", "Ik wil graag dit pakket aangetekend versturen.", "Ik zou dit pakket aangetekend willen versturen.", "Ik zou dit pakket graag aangetekend willen versturen.", "Ik wil dit pakket aangetekend sturen."], "why": "Aangetekend versturen = to send by registered post." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What is on your desk or in your bag now? Write three sentences with er ligt, er staat or er zit, and one with a number: Pennen? Ik heb er ...",
+              "checks": [
+                { "label": "Er with a new subject: er ligt, er staat", "type": "regex", "pattern": "\\ber (ligt|liggen|staat|staan|zit|zitten|is|zijn|hangt|hangen)\\b|\\b(ligt|liggen|staat|staan|zit|zitten|is|zijn|hangt|hangen) er\\b" },
+                { "label": "Er with a number: ik heb er drie", "type": "regex", "pattern": "\\ber (een|één|twee|drie|vier|vijf|zes|zeven|acht|negen|tien|elf|twaalf|geen|veel|\\d+)\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Op mijn bureau staat een lamp en er ligt een boek. In mijn tas zit een oplader. Er ligt ook een brief, maar die heb ik nog niet gelezen. Pennen? Ik heb er drie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-14-l3",
+      "title": "At the bank, and a form",
+      "canDo": "Open an account, pay and transfer money, ask about a loan, and fill in a form.",
+      "intro": "Phrases for the bank: an account, paying by card, a transfer and a loan. Then a form: each field takes a word, a date or a number, not a sentence.",
+      "words": [
+        { "x": "de bankrekening", "en": "bank account" },
+        { "x": "het rekeningnummer", "en": "account number" },
+        { "x": "de pinpas", "en": "debit card" },
+        { "x": "pinnen", "en": "to pay by card, to take out cash" },
+        { "x": "de pincode", "en": "PIN" },
+        { "x": "overmaken (maakte over, overgemaakt)", "en": "to transfer (money)" },
+        { "x": "de lening", "en": "loan" },
+        { "x": "lenen", "en": "to borrow, to lend" },
+        { "x": "het bedrag", "en": "amount" },
+        { "x": "de rente", "en": "interest" },
+        { "x": "sparen", "en": "to save (money)" },
+        { "x": "de geboorteplaats", "en": "place of birth" },
+        { "x": "de nationaliteit", "en": "nationality" },
+        { "x": "het beroep", "en": "profession" },
+        { "x": "verplicht", "en": "compulsory" },
+        { "x": "aankruisen (kruiste aan, aangekruist)", "en": "to tick" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "At the bank" },
+        { "t": "table", "head": ["Dutch", "English"], "rows": [
+          ["Ik wil graag een rekening openen.", "I'd like to open an account."],
+          ["Ik wil geld overmaken naar een andere rekening.", "I want to transfer money to another account."],
+          ["Kan ik hier pinnen?", "Can I pay by card here?"],
+          ["Mijn pinpas is kapot.", "My card doesn't work."],
+          ["Mijn pinpas is kwijt.", "I've lost my card."],
+          ["Ik ben mijn pincode vergeten.", "I've forgotten my PIN."],
+          ["Wat is het rekeningnummer?", "What's the account number?"],
+          ["Hoe hoog is de rente?", "What's the interest rate?"],
+          ["We willen een lening aanvragen.", "We want to apply for a loan."],
+          ["Hoeveel kunnen we lenen?", "How much can we borrow?"]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "Lenen" },
+        { "t": "p", "html": "<i>Lenen</i> is both borrow and lend. You borrow <b>van</b> a person and <b>bij</b> a bank: <i>Ik leen geld van mijn broer.</i> <i>We lenen geld bij de bank.</i> <i>Kun je me tien euro lenen?</i> (Can you lend me ten euros?)" },
+        { "t": "h", "text": "Numbers and money in writing" },
+        { "t": "list", "items": [
+          "<i>20.000 euro</i>: twenty thousand euros, with a point for thousands",
+          "<i>€2,50</i>: a comma for cents, said <i>twee euro vijftig</i>",
+          "<i>3 mei 1995</i> or <i>03-05-1995</i>: day, month, year"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Kunt u me vertellen hoeveel rente ik betaal?", "en": "Could you tell me how much interest I pay?" },
+          { "x": "Ik wil graag weten of we een lening kunnen krijgen.", "en": "I'd like to know if we can get a loan." },
+          { "x": "Het bedrag is 20.000 euro.", "en": "The amount is 20,000 euros." },
+          { "x": "Ik spaar elke maand honderd euro.", "en": "I save a hundred euros every month." },
+          { "x": "Ik heb gisteren vijftig euro naar je overgemaakt.", "en": "I transferred fifty euros to you yesterday." }
+        ] },
+        { "t": "h", "text": "A form" },
+        { "t": "table", "head": ["On the form", "English", "Example"], "rows": [
+          ["Achternaam", "Surname", "Doyle"],
+          ["Voornaam", "First name", "Clare"],
+          ["Geboortedatum", "Date of birth", "3 mei 1995"],
+          ["Geboorteplaats", "Place of birth", "Cork"],
+          ["Nationaliteit", "Nationality", "Iers"],
+          ["Adres, postcode, woonplaats", "Address, postcode, town", "Appelstraat 12, Deventer"],
+          ["Beroep", "Profession", "meubelmaker"],
+          ["Datum, handtekening", "Date, signature", "1 december"]
+        ], "targetCols": [0, 2] },
+        { "t": "h", "text": "Instructions on forms" },
+        { "t": "list", "items": [
+          "<i>Velden met een * zijn verplicht.</i>: Fields with a * are compulsory.",
+          "<i>Kruis aan wat van toepassing is.</i>: Tick what applies.",
+          "<i>Schrijf in hoofdletters.</i>: Write in capitals."
+        ] },
+        { "t": "p", "html": "Fill in a word or a number, not a sentence: <i>Beroep: meubelmaker.</i> <i>Nationaliteit: Iers.</i> Nationalities have a capital. In the A2 writing exam spelling counts on the form too, so copy names and numbers carefully." },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik wil geld lenen van de bank</i> is wrong. From a bank is <i>bij</i>: <i>Ik wil geld lenen bij de bank.</i><br><i>een rekening maken</i> is wrong: <i>een rekening openen</i>.<br><i>Mijn nationaliteit is ierse</i> is wrong: <i>Mijn nationaliteit is Iers.</i>" }
+      ],
+      "rules": [
+        "een rekening openen, geld overmaken naar, pinnen",
+        "Lenen bij de bank, lenen van a person.",
+        "20.000: a point for thousands. €2,50: a comma for cents.",
+        "On a form: a word or a number, not a sentence. Nationalities have a capital."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What does she want to know?", "x": "Kan ik hier pinnen?", "options": ["if she can pay by card here", "if she can open an account here", "where the nearest bank is"], "answer": 0, "why": "Pinnen = to pay by card." },
+            { "q": "What's the problem?", "x": "Mijn pinpas is kwijt.", "options": ["His card is broken.", "He has lost his card.", "He has forgotten his PIN."], "answer": 1, "why": "Kwijt = lost." },
+            { "q": "How much is it?", "x": "Het bedrag is €1.250.", "options": ["€1.25", "€125", "€1,250"], "answer": 2, "why": "A point for thousands in Dutch." },
+            { "q": "You want to transfer money to your sister. What do you say?", "options": ["Ik wil geld overmaken naar mijn zus.", "Ik wil geld maken over naar mijn zus.", "Ik wil geld naar mijn zus lenen."], "answer": 0, "why": "Geld overmaken naar = to transfer money to." },
+            { "q": "\"We want to borrow money from the bank\": which one?", "options": ["We willen geld lenen van de bank.", "We willen geld lenen bij de bank.", "We willen geld lenen aan de bank."], "answer": 1, "why": "From a bank: bij." },
+            { "q": "What must you fill in?", "x": "Velden met een * zijn verplicht.", "options": ["every field", "nothing, it's all optional", "the fields with a *"], "answer": 2, "why": "Verplicht = compulsory." },
+            { "q": "Where is she from?", "x": "Nationaliteit: Iers", "options": ["Iceland", "Ireland", "the Netherlands"], "answer": 1, "why": "Iers = Irish." },
+            { "q": "What does he do every month?", "x": "Ik spaar elke maand vijftig euro.", "options": ["He saves fifty euros.", "He borrows fifty euros.", "He transfers fifty euros."], "answer": 0, "why": "Sparen = to save." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The missing word",
+          "help": "Fill in one word. A verb in brackets goes in the right form.",
+          "items": [
+            { "q": "Ik wil graag een rekening ___.", "x": "openen", "en": "I'd like to open an account.", "why": "Een rekening openen." },
+            { "q": "Kan ik hier met mijn pinpas ___?", "x": "betalen", "en": "Can I pay with my card here?", "why": "Met de pinpas betalen." },
+            { "q": "Ik heb gisteren honderd euro naar je ___. (overmaken)", "x": "overgemaakt", "en": "I transferred a hundred euros to you yesterday.", "why": "Ge goes inside: overgemaakt." },
+            { "q": "We willen een lening ___ voor de werkplaats. (aanvragen)", "x": "aanvragen", "en": "We want to apply for a loan for the workshop.", "why": "After willen the infinitive, whole." },
+            { "q": "Ik ben mijn ___ vergeten, dus ik kan niet pinnen.", "x": "pincode", "en": "I've forgotten my PIN, so I can't pay by card.", "why": "De pincode = PIN." },
+            { "q": "Hoeveel geld wil je ___ bij de bank?", "x": "lenen", "en": "How much money do you want to borrow from the bank?", "why": "Lenen bij de bank." },
+            { "q": "Elke maand ___ ik honderd euro. (sparen)", "x": "spaar", "en": "Every month I save a hundred euros.", "why": "Sparen, stem spaar." },
+            { "q": "___ aan wat van toepassing is. (aankruisen)", "x": "Kruis", "en": "Tick what applies.", "why": "An instruction: the stem, with aan at the end." },
+            { "q": "Hoe hoog is de ___? Twee procent.", "x": "rente", "en": "What's the interest rate? Two per cent.", "why": "De rente = interest." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "de pinpas", "en": "debit card" },
+            { "x": "de pincode", "en": "PIN" },
+            { "x": "de rente", "en": "interest" },
+            { "x": "het bedrag", "en": "amount" },
+            { "x": "de lening", "en": "loan" },
+            { "x": "het rekeningnummer", "en": "account number" },
+            { "x": "verplicht", "en": "compulsory" },
+            { "x": "het beroep", "en": "profession" }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "I'd like to open an account.", "x": "Ik wil graag een rekening openen.", "alts": ["Ik wil een rekening openen.", "Ik zou graag een rekening willen openen.", "Ik zou graag een rekening openen.", "Ik wil graag een bankrekening openen.", "Ik wil een bankrekening openen."], "why": "Een rekening openen." },
+            { "en": "Can I pay by card here?", "x": "Kan ik hier pinnen?", "alts": ["Kan ik hier met de pinpas betalen?", "Kan ik hier met mijn pinpas betalen?", "Kan ik hier met pin betalen?"], "why": "Pinnen = to pay by card." },
+            { "en": "I've lost my card.", "x": "Mijn pinpas is kwijt.", "alts": ["Ik ben mijn pinpas kwijt.", "Ik ben mijn pinpas verloren.", "Ik heb mijn pinpas verloren."], "why": "Kwijt = lost." },
+            { "en": "I've forgotten my PIN.", "x": "Ik ben mijn pincode vergeten.", "alts": ["Ik heb mijn pincode vergeten."], "why": "Vergeten takes zijn or hebben." },
+            { "en": "We want to borrow money from the bank.", "x": "We willen geld lenen bij de bank.", "alts": ["We willen bij de bank geld lenen."], "why": "From a bank: bij." },
+            { "en": "Could you tell me how much interest I pay? (formal)", "x": "Kunt u me vertellen hoeveel rente ik betaal?", "alts": ["Kunt u mij vertellen hoeveel rente ik betaal?", "Kunt u me zeggen hoeveel rente ik betaal?", "Kunt u mij zeggen hoeveel rente ik betaal?", "Kan u me vertellen hoeveel rente ik betaal?", "Kan u mij vertellen hoeveel rente ik betaal?", "Kan u me zeggen hoeveel rente ik betaal?", "Kan u mij zeggen hoeveel rente ik betaal?"], "why": "Hoeveel rente, the subject, then the verb." },
+            { "en": "I transferred the money yesterday.", "x": "Ik heb het geld gisteren overgemaakt.", "alts": ["Gisteren heb ik het geld overgemaakt.", "Ik maakte het geld gisteren over.", "Gisteren maakte ik het geld over."], "why": "Overmaken, overgemaakt." },
+            { "en": "Her nationality is Irish.", "x": "Haar nationaliteit is Iers.", "why": "Iers, with a capital." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "Each sentence has one mistake. Put it right.",
+          "items": [
+            { "bad": "De vrouw die helpt mij, heet Esther.", "x": "De vrouw die mij helpt, heet Esther.", "alts": ["De vrouw die me helpt, heet Esther."], "en": "The woman who is helping me is called Esther.", "why": "Verb last in a clause with die." },
+            { "bad": "Dat is de collega met die ik werk.", "x": "Dat is de collega met wie ik werk.", "alts": ["Dat is de collega met wie ik samenwerk."], "en": "That's the colleague I work with.", "why": "A person after a preposition: met wie." },
+            { "bad": "Toen ik kwam thuis, lag er een kaartje in de brievenbus.", "x": "Toen ik thuiskwam, lag er een kaartje in de brievenbus.", "en": "When I got home, there was a card in the letterbox.", "why": "Verb last after toen, and thuiskomen whole." },
+            { "bad": "De trein had vertraging, daarom ik was te laat.", "x": "De trein had vertraging, daarom was ik te laat.", "alts": ["De trein had vertraging. Daarom was ik te laat."], "en": "The train was delayed, so I was late.", "why": "Verb second after daarom." },
+            { "bad": "Weet u waar is het gemeentehuis?", "x": "Weet u waar het gemeentehuis is?", "en": "Do you know where the town hall is?", "why": "Verb last in an indirect question." },
+            { "bad": "Ik vraag me af of komt de bus nog.", "x": "Ik vraag me af of de bus nog komt.", "en": "I wonder if the bus is still coming.", "why": "Verb last after of." },
+            { "bad": "Terwijl ik bij de balie wachtte, ik las de krant.", "x": "Terwijl ik bij de balie wachtte, las ik de krant.", "en": "While I waited at the desk, I read the paper.", "why": "After a clause at the front, the verb comes next." },
+            { "bad": "Dat is de pen waarmee ik heb het formulier ingevuld.", "x": "Dat is de pen waarmee ik het formulier heb ingevuld.", "alts": ["Dat is de pen waarmee ik het formulier ingevuld heb."], "en": "That's the pen I filled in the form with.", "why": "Verb last after waarmee." },
+            { "bad": "Het was druk bij het loket, toch ik bleef wachten.", "x": "Het was druk bij het loket, toch bleef ik wachten.", "alts": ["Het was druk bij het loket. Toch bleef ik wachten."], "en": "It was busy at the counter, but I still kept waiting.", "why": "Verb second after toch." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Fill in a short form about yourself, one field per line: Achternaam, Voornaam, Geboorteplaats, Nationaliteit, Beroep.",
+              "checks": [
+                { "label": "Achternaam and Voornaam", "type": "regex", "pattern": "achternaam[\\s\\S]*voornaam|voornaam[\\s\\S]*achternaam" },
+                { "label": "Your place of birth", "type": "regex", "pattern": "geboorteplaats\\s*:?\\s*\\S" },
+                { "label": "Nationaliteit with a capital: Iers, Brits", "type": "regex", "pattern": "[Nn]ationaliteit\\s*:?\\s*[A-Z]", "flags": "" },
+                { "label": "Your profession", "type": "regex", "pattern": "beroep\\s*:?\\s*\\S" }
+              ],
+              "model": "Achternaam: Doyle\nVoornaam: Clare\nGeboorteplaats: Cork\nNationaliteit: Iers\nBeroep: meubelmaker"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-14-story",
+      "title": "Esther asks everything",
+      "band": "A2",
+      "recap": "Clare followed the red cupboard from Kees Dekker's order book in Zutphen to Kampen, to Gerrit's second-hand shop in Zwolle and to Thijs, a bike courier in Utrecht, who kept his tools in it, painted grey. Thijs gave it up for a long table that Joost promised to make. On Saturdays in October Clare and Joost restored it with Kees in Zutphen, but the small secret drawer stayed shut. Hanneke stops at the end of the year, and Clare and Joost want to take over the workshop. At Fenna's seventh birthday Joost gave a toast to the new Werkplaats Vos, and Hanneke invited everyone to her farewell on 19 December. The bank wanted to see them in two weeks, and they had no plan on paper.",
+      "cast": [
+        ["Clare", "31, a furniture maker from Cork"],
+        ["Joost", "38, works with Clare in Hanneke's workshop"],
+        ["Willemien", "72, Clare's landlady in the Appelstraat"],
+        ["Noor", "20, a student, the other lodger"],
+        ["Esther Verhoef", "a business adviser at the bank"],
+        ["Thijs", "27, a bike courier in Utrecht"],
+        ["Kees Dekker", "made the cupboards in 1965"]
+      ],
+      "paras": [
+        [
+          { "x": "In november zaten Clare en Joost drie avonden aan de keukentafel van Willemien.", "en": "In November Clare and Joost sat at Willemien's kitchen table for three evenings." },
+          { "x": "Ze schreven een plan voor de werkplaats: de klanten, de opdrachten voor volgend jaar, de huur, het gereedschap en de prijs die Hanneke vroeg.", "en": "They wrote a plan for the workshop: the customers, next year's orders, the rent, the tools and the price Hanneke was asking." },
+          { "x": "Die prijs was eerlijk, maar het was toch te veel.", "en": "The price was fair, but it was still too much." },
+          { "x": "Willemien zette thee, en boven oefende Noor op haar trompet.", "en": "Willemien made tea, and upstairs Noor practised her trumpet." }
+        ],
+        [
+          { "x": "Op een grijze dinsdag zaten ze bij de bank, tegenover Esther Verhoef.", "en": "On a grey Tuesday they sat in the bank, opposite Esther Verhoef." },
+          { "x": "Ze was vriendelijk, maar ze wilde alles weten.", "en": "She was friendly, but she wanted to know everything." },
+          { "x": "Hoeveel klanten heeft u nu?", "en": "How many customers do you have now?", "s": "Esther Verhoef" },
+          { "x": "Weet u of die klanten blijven als mevrouw Vos stopt?", "en": "Do you know if those customers will stay when Mrs Vos stops?", "s": "Esther Verhoef" },
+          { "x": "Waarom denkt u dat u meer kunt verdienen dan zij?", "en": "Why do you think you can earn more than she does?", "s": "Esther Verhoef" },
+          { "x": "En wie is er verantwoordelijk voor de boekhouding?", "en": "And who is responsible for the books?", "s": "Esther Verhoef" },
+          { "x": "Joost beantwoordde de vragen over hout.", "en": "Joost answered the questions about wood." },
+          { "x": "Clare beantwoordde de vragen over geld, en ze wist zelf niet dat ze dat kon.", "en": "Clare answered the questions about money, and she hadn't known she could do it." }
+        ],
+        [
+          { "x": "Aan het einde legde Esther haar pen neer.", "en": "At the end Esther put down her pen." },
+          { "x": "Ik vraag me af of u in de eerste maanden genoeg werk heeft.", "en": "I wonder if you'll have enough work in the first months.", "s": "Esther Verhoef" },
+          { "x": "Ik wil graag een lijst van de klanten die blijven, met hun handtekening.", "en": "I'd like a list of the customers who are staying, with their signatures.", "s": "Esther Verhoef" },
+          { "x": "Kunt u me die voor 15 december sturen?", "en": "Can you send it to me before 15 December?", "s": "Esther Verhoef" }
+        ],
+        [
+          { "x": "Die week belde Clare 40 klanten.", "en": "That week Clare rang 40 customers." },
+          { "x": "Er waren er 31 die ja zeiden.", "en": "31 of them said yes." },
+          { "x": "Bij elke ja zette ze een kruisje op een papiertje boven haar bed.", "en": "For every yes she put a cross on a sheet of paper above her bed." }
+        ],
+        [
+          { "x": "Op zaterdag kwamen Thijs en drie huisgenoten met een geleend busje naar Deventer.", "en": "On Saturday Thijs and three housemates came to Deventer in a borrowed van." },
+          { "x": "Ze kwamen hun nieuwe tafel halen: vier meter lang, van oud eikenhout.", "en": "They came to fetch their new table: four metres long, made of old oak." },
+          { "x": "Thijs ging er meteen aan zitten.", "en": "Thijs sat down at it straight away." },
+          { "x": "Eindelijk kunnen we met z'n achten aan één tafel eten.", "en": "At last the eight of us can eat at one table.", "s": "Thijs" },
+          { "x": "Op de terugweg reden ze via Zutphen, want Thijs wilde het kastje nog één keer zien.", "en": "On the way back they drove through Zutphen, because Thijs wanted to see the cupboard one more time." },
+          { "x": "Het stond in de oude werkplaats van Kees, rood en bijna klaar.", "en": "It stood in Kees's old workshop, red and almost finished." },
+          { "x": "Thijs stond er lang voor.", "en": "Thijs stood in front of it for a long time." },
+          { "x": "Het is veel mooier dan ik dacht. Hebben jullie het kleine laatje al opengekregen?", "en": "It's much more beautiful than I thought. Have you got the little drawer open yet?", "s": "Thijs" },
+          { "x": "Nee. En Kees weet ook niet meer hoe het opengaat.", "en": "No. And Kees doesn't remember how it opens either.", "s": "Clare" }
+        ],
+        [
+          { "x": "Op weg naar huis besloten Clare en Joost waar het kastje op het afscheid van Hanneke moest staan.", "en": "On the way home Clare and Joost decided where the cupboard should stand at Hanneke's farewell." },
+          { "x": "Voor het raam van de werkplaats, als eerste stuk van de nieuwe Werkplaats Vos.", "en": "In the workshop window, as the first piece of the new Werkplaats Vos." }
+        ]
+      ],
+      "gloss": [
+        { "x": "eerlijk", "en": "fair, honest" },
+        { "x": "oefenen (oefende)", "en": "to practise" },
+        { "x": "tegenover", "en": "opposite" },
+        { "x": "verdienen", "en": "to earn" },
+        { "x": "de boekhouding", "en": "the books, the accounts" },
+        { "x": "beantwoorden (beantwoordde)", "en": "to answer" },
+        { "x": "neerleggen (legde neer)", "en": "to put down" },
+        { "x": "de handtekening", "en": "signature" },
+        { "x": "het kruisje", "en": "small cross" },
+        { "x": "het papiertje", "en": "piece of paper" },
+        { "x": "de huisgenoot (huisgenoten)", "en": "housemate" },
+        { "x": "geleend", "en": "borrowed" },
+        { "x": "het busje", "en": "van" },
+        { "x": "het eikenhout", "en": "oak" },
+        { "x": "meteen", "en": "straight away" },
+        { "x": "met z'n achten", "en": "the eight of us" },
+        { "x": "via", "en": "by way of, through" },
+        { "x": "het laatje", "en": "small drawer" },
+        { "x": "openkrijgen (kreeg open, opengekregen)", "en": "to get open" },
+        { "x": "opengaan", "en": "to open" },
+        { "x": "besluiten (besloot, besloten)", "en": "to decide" },
+        { "x": "het stuk", "en": "piece" }
+      ],
+      "questions": [
+        { "q": "How many evenings did they spend writing the plan?", "options": ["two", "three", "four"], "answer": 1 },
+        { "q": "What did they think of Hanneke's price?", "options": ["fair, but still too much", "too low", "not fair at all"], "answer": 0 },
+        { "q": "Who answered the questions about money?", "options": ["Joost", "Esther", "Clare"], "answer": 2 },
+        { "q": "What does Esther want before 15 December?", "options": ["a new plan with figures", "a list of customers who are staying, with signatures", "the rent of the building"], "answer": 1 },
+        { "q": "How many customers said yes? Answer in Dutch.", "accept": ["31", "eenendertig", "er waren er 31", "er waren er eenendertig"] },
+        { "q": "Why did Thijs come to Deventer?", "options": ["to see the cupboard", "to bring back a van", "to fetch the new table"], "answer": 2 },
+        { "q": "What did Thijs ask about the cupboard?", "options": ["if they had opened the little drawer", "if he could have it back", "how much it cost"], "answer": 0 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-14-t1",
+      "title": "A letter from the bank",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Geachte mevrouw Doyle, geachte heer Mulder,", "en": "Dear Ms Doyle, dear Mr Mulder," },
+          { "x": "Hierbij bevestig ik onze afspraak op 17 november om 10.00 uur.", "en": "I am writing to confirm our appointment on 17 November at 10.00." },
+          { "x": "We praten dan over een zakelijke rekening en een lening voor de werkplaats.", "en": "We will talk about a business account and a loan for the workshop." },
+          { "x": "Wilt u deze documenten meenemen?", "en": "Would you bring these documents?" },
+          { "x": "Uw geldige identiteitsbewijzen, uw plan voor de werkplaats en een overzicht van uw klanten en opdrachten.", "en": "Your valid ID, your plan for the workshop and an overview of your customers and orders." },
+          { "x": "Wilt u ook het formulier hieronder invullen?", "en": "Would you also fill in the form below?" },
+          { "x": "Heeft u nog vragen? Bel me gerust of stuur een e-mail.", "en": "Any questions? Feel free to ring me or send an email." },
+          { "x": "Met vriendelijke groet,", "en": "Kind regards," },
+          { "x": "Esther Verhoef, adviseur zakelijke klanten", "en": "Esther Verhoef, business customer adviser" }
+        ],
+        [
+          { "x": "Formulier zakelijke rekening", "en": "Form: business account" },
+          { "x": "Velden met een * zijn verplicht. Schrijf in hoofdletters.", "en": "Fields with a * are compulsory. Write in capitals." },
+          { "x": "Naam van het bedrijf*:", "en": "Name of the business*:" },
+          { "x": "Achternaam*: Voornaam*:", "en": "Surname*: First name*:" },
+          { "x": "Geboortedatum*: Nationaliteit*:", "en": "Date of birth*: Nationality*:" },
+          { "x": "Adres van het bedrijf:", "en": "Address of the business:" },
+          { "x": "Kruis aan wat van toepassing is: eenmanszaak of vof.", "en": "Tick what applies: sole trader or partnership." },
+          { "x": "Datum en handtekening*:", "en": "Date and signature*:" }
+        ]
+      ],
+      "gloss": [
+        { "x": "hierbij", "en": "herewith, with this letter" },
+        { "x": "bevestigen", "en": "to confirm" },
+        { "x": "zakelijk (zakelijke)", "en": "business" },
+        { "x": "het overzicht", "en": "overview, list" },
+        { "x": "hieronder", "en": "below" },
+        { "x": "invullen", "en": "to fill in" },
+        { "x": "gerust", "en": "feel free to, without worrying" },
+        { "x": "de adviseur", "en": "adviser" },
+        { "x": "het veld", "en": "field" },
+        { "x": "de hoofdletter", "en": "capital letter" },
+        { "x": "de eenmanszaak", "en": "business with one owner" },
+        { "x": "de vof (vennootschap onder firma)", "en": "partnership" },
+        { "x": "de handtekening", "en": "signature" }
+      ],
+      "questions": [
+        { "q": "When is the appointment?", "options": ["17 November at ten", "15 December at ten", "17 November at noon"], "answer": 0 },
+        { "q": "What will they talk about?", "options": ["a new house", "a business account and a loan", "the rent of the workshop"], "answer": 1 },
+        { "q": "What do they not need to bring?", "options": ["their ID", "a list of customers and orders", "a letter from Hanneke"], "answer": 2 },
+        { "q": "Which fields must they fill in?", "options": ["only the address", "the fields with a *", "every field"], "answer": 1 },
+        { "q": "How must they write on the form?", "options": ["in capitals", "in pencil", "in English"], "answer": 0 },
+        { "q": "What can they do if they have questions?", "options": ["come to the desk without an appointment", "ring or email Esther", "write a letter to the bank"], "answer": 1 },
+        { "q": "Which box will Clare and Joost tick, as two owners? Answer in Dutch.", "accept": ["vof", "de vof", "vennootschap onder firma"] }
+      ]
+    },
+    {
+      "id": "a2-14-t2",
+      "title": "Town hall: opening hours and appointments",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Het gemeentehuis is open van maandag tot en met vrijdag, van 9.00 tot 17.00 uur.", "en": "The town hall is open from Monday to Friday, from 9.00 to 17.00." },
+          { "x": "Op donderdag is het ook 's avonds open, tot 20.00 uur.", "en": "On Thursday it is also open in the evening, until 20.00." },
+          { "x": "Op zaterdag en zondag is het gemeentehuis gesloten.", "en": "On Saturday and Sunday the town hall is closed." }
+        ],
+        [
+          { "x": "De balie werkt alleen op afspraak.", "en": "The desk works by appointment only." },
+          { "x": "Een afspraak maakt u op de website van de gemeente of telefonisch.", "en": "You make an appointment on the council's website or by phone." },
+          { "x": "Komt u zonder afspraak? Dan kunnen we u helaas niet helpen.", "en": "If you come without an appointment, unfortunately we can't help you." }
+        ],
+        [
+          { "x": "Paspoort of identiteitskaart aanvragen: u komt zelf naar de balie.", "en": "Applying for a passport or identity card: you come to the desk yourself." },
+          { "x": "Neem uw oude document mee en een goede pasfoto die niet ouder is dan zes maanden.", "en": "Bring your old document and a good passport photo that is no more than six months old." },
+          { "x": "U haalt het nieuwe document later zelf op.", "en": "You collect the new document yourself later." },
+          { "x": "Rijbewijs verlengen: neem uw oude rijbewijs en een pasfoto mee.", "en": "Renewing a driving licence: bring your old licence and a passport photo." },
+          { "x": "Verhuizing doorgeven: dat kan online met DigiD. U hoeft daarvoor niet naar het gemeentehuis te komen.", "en": "Reporting a move: you can do that online with DigiD. You don't have to come to the town hall for it." }
+        ],
+        [
+          { "x": "Aan de balie betaalt u met uw pinpas. Contant betalen kan niet.", "en": "At the desk you pay with your debit card. You can't pay in cash." },
+          { "x": "Er is een parkeerplaats achter het gemeentehuis.", "en": "There is a car park behind the town hall." },
+          { "x": "Heeft u een vraag? Kijk eerst op de website. Weet u daarna nog niet wat u moet doen? Bel ons dan.", "en": "Do you have a question? Look on the website first. If you still don't know what to do, ring us." }
+        ]
+      ],
+      "gloss": [
+        { "x": "telefonisch", "en": "by phone" },
+        { "x": "helaas", "en": "unfortunately" },
+        { "x": "de identiteitskaart", "en": "identity card" },
+        { "x": "de pasfoto", "en": "passport photo" },
+        { "x": "ophalen (haalde op)", "en": "to collect" },
+        { "x": "het rijbewijs", "en": "driving licence" },
+        { "x": "verlengen", "en": "to renew" },
+        { "x": "de verhuizing doorgeven", "en": "to report a move" },
+        { "x": "DigiD", "en": "the Dutch government's login for online services" },
+        { "x": "niet hoeven te", "en": "not to have to" },
+        { "x": "contant", "en": "in cash" },
+        { "x": "de parkeerplaats", "en": "car park" }
+      ],
+      "questions": [
+        { "q": "Is the town hall open on Saturday?", "options": ["Yes, in the morning", "No", "Only by appointment"], "answer": 1 },
+        { "q": "When can you go in the evening?", "options": ["on Monday", "on Friday", "on Thursday"], "answer": 2 },
+        { "q": "What happens if you come without an appointment?", "options": ["They can't help you.", "You take a number and wait.", "You pay more."], "answer": 0 },
+        { "q": "What do you bring for a new passport?", "options": ["your birth certificate", "your old document and a photo", "a letter from your bank"], "answer": 1 },
+        { "q": "How old may the photo be?", "options": ["up to six months", "up to one year", "any age"], "answer": 0 },
+        { "q": "How can you report a move?", "options": ["only at the desk", "by letter", "online with DigiD"], "answer": 2 },
+        { "q": "How do you pay at the desk? Answer in Dutch.", "accept": ["met de pinpas", "met uw pinpas", "met je pinpas", "met mijn pinpas", "met pinpas", "pinnen", "met de pin"] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-14-h1",
+      "title": "Customer service",
+      "band": "A2",
+      "kind": "message",
+      "speakersNote": "a recorded phone menu, then Clare and a man at a delivery company",
+      "paras": [
+        [
+          { "x": "Welkom bij de klantenservice.", "en": "Welcome to customer service.", "s": "Verteller" },
+          { "x": "Heeft u een vraag over een pakket dat u verwacht? Toets dan één.", "en": "Do you have a question about a parcel you're expecting? Then press one.", "s": "Verteller" },
+          { "x": "Wilt u zelf een pakket versturen? Toets twee.", "en": "Do you want to send a parcel yourself? Press two.", "s": "Verteller" },
+          { "x": "Heeft u een vraag over een rekening? Toets drie.", "en": "Do you have a question about a bill? Press three.", "s": "Verteller" },
+          { "x": "Er zijn nog drie wachtenden voor u.", "en": "There are three more callers ahead of you.", "s": "Verteller" }
+        ],
+        [
+          { "x": "Goedemiddag, u spreekt met Mark. Wat kan ik voor u doen?", "en": "Good afternoon, you're speaking to Mark. What can I do for you?", "s": "Medewerker" },
+          { "x": "Goedemiddag, met Clare Doyle. Ik bel over een pakket.", "en": "Good afternoon, this is Clare Doyle. I'm ringing about a parcel.", "s": "Clare" },
+          { "x": "Ik heb er twee besteld, maar er is er maar één gekomen.", "en": "I ordered two, but only one has come.", "s": "Clare" },
+          { "x": "Wat vervelend. Wat is uw achternaam en uw huisnummer?", "en": "How annoying. What's your surname and your house number?", "s": "Medewerker" },
+          { "x": "Doyle, D, O, Y, L, E. Nummer twaalf.", "en": "Doyle, D, O, Y, L, E. Number twelve.", "s": "Clare" },
+          { "x": "Een moment, ik kijk het even na.", "en": "One moment, I'll just check.", "s": "Medewerker" },
+          { "x": "Hier staat dat het tweede pakket bij de buren ligt, op nummer veertien.", "en": "It says here that the second parcel is at the neighbours', at number fourteen.", "s": "Medewerker" },
+          { "x": "Op nummer veertien? Daar woont niemand. Dat huis staat leeg.", "en": "At number fourteen? Nobody lives there. That house is empty.", "s": "Clare" },
+          { "x": "Dan is er iets fout gegaan. Ik vraag me af of de bezorger het goede adres had.", "en": "Then something has gone wrong. I wonder if the delivery man had the right address.", "s": "Medewerker" },
+          { "x": "Ik zoek het uit en ik bel u morgen voor twaalf uur terug.", "en": "I'll find out and ring you back tomorrow before twelve.", "s": "Medewerker" },
+          { "x": "Graag. Dank u wel.", "en": "Yes, please. Thank you.", "s": "Clare" }
+        ]
+      ],
+      "gloss": [
+        { "x": "verwachten", "en": "to expect" },
+        { "x": "toetsen", "en": "to press (a key)" },
+        { "x": "de wachtende (wachtenden)", "en": "person waiting" },
+        { "x": "bestellen", "en": "to order" },
+        { "x": "vervelend", "en": "annoying" },
+        { "x": "nakijken (keek na)", "en": "to check" },
+        { "x": "leegstaan", "en": "to be empty (a building)" },
+        { "x": "fout gaan", "en": "to go wrong" },
+        { "x": "uitzoeken", "en": "to find out" }
+      ],
+      "questions": [
+        { "q": "Which number do you press about a parcel you are waiting for?", "options": ["one", "two", "three"], "answer": 0 },
+        { "q": "How many callers are ahead of Clare?", "options": ["two", "three", "four"], "answer": 1 },
+        { "q": "How many parcels did Clare order? Answer in Dutch.", "accept": ["twee", "2", "ze heeft er twee besteld"] },
+        { "q": "What does Clare spell?", "options": ["her first name", "her street", "her surname"], "answer": 2 },
+        { "q": "Where should the second parcel be?", "options": ["at the neighbours' at number fourteen", "at the post point", "in her letterbox"], "answer": 0 },
+        { "q": "What is wrong with number fourteen?", "options": ["The neighbours are on holiday.", "Nobody lives there.", "It is a shop."], "answer": 1 },
+        { "q": "What will Mark do?", "options": ["send a new parcel today", "send the delivery man back at once", "ring Clare back tomorrow before twelve"], "answer": 2 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-14-d1",
+      "title": "Questions and er",
+      "lines": [
+        { "x": "Weet u of de bank op zaterdag open is?", "en": "Do you know if the bank is open on Saturday?" },
+        { "x": "Kunt u me zeggen waar het loket is?", "en": "Can you tell me where the counter is?" },
+        { "x": "Ik vraag me af waarom de brief niet is aangekomen.", "en": "I wonder why the letter hasn't arrived." },
+        { "x": "Er ligt een pakket voor u bij de buren.", "en": "There's a parcel for you at the neighbours'." },
+        { "x": "Vandaag komt er geen post.", "en": "There's no post today." },
+        { "x": "Postzegels? Ik heb er gisteren tien gekocht.", "en": "Stamps? I bought ten yesterday." },
+        { "x": "Neem een geldig identiteitsbewijs mee.", "en": "Bring valid ID." },
+        { "x": "Ik wil graag geld overmaken naar een andere rekening.", "en": "I'd like to transfer money to another account." },
+        { "x": "Het gemeentehuis is alleen op afspraak open.", "en": "The town hall is open by appointment only." },
+        { "x": "Gisteren stond er niemand bij de balie.", "en": "Yesterday there was nobody at the desk." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-14-tr1",
+      "title": "An email to the bank",
+      "intro": "Clare writes to Esther Verhoef after the meeting. Write it in Dutch, with u. De boekhouding: the books.",
+      "lines": [
+        { "en": "Dear Mrs Verhoef, thank you for the meeting on Tuesday.", "x": "Geachte mevrouw Verhoef, bedankt voor het gesprek van dinsdag.", "alts": ["Geachte mevrouw Verhoef, hartelijk bedankt voor het gesprek van dinsdag.", "Geachte mevrouw Verhoef, dank u wel voor het gesprek van dinsdag.", "Geachte mevrouw Verhoef, bedankt voor het gesprek op dinsdag.", "Geachte mevrouw Verhoef, dank u wel voor het gesprek op dinsdag.", "Geachte mevrouw Verhoef, bedankt voor de afspraak van dinsdag."] },
+        { "en": "You asked how many customers we have.", "x": "U vroeg hoeveel klanten we hebben.", "alts": ["U vroeg hoeveel klanten wij hebben.", "U heeft gevraagd hoeveel klanten we hebben.", "U heeft gevraagd hoeveel klanten wij hebben."] },
+        { "en": "There are 43 now.", "x": "Er zijn er nu 43.", "alts": ["Het zijn er nu 43.", "Er zijn er nu drieënveertig.", "Het zijn er nu drieënveertig.", "Nu zijn het er 43.", "Nu zijn er 43."] },
+        { "en": "You also asked who is responsible for the books.", "x": "U vroeg ook wie verantwoordelijk is voor de boekhouding.", "alts": ["U vroeg ook wie er verantwoordelijk is voor de boekhouding.", "U vroeg ook wie voor de boekhouding verantwoordelijk is.", "U heeft ook gevraagd wie verantwoordelijk is voor de boekhouding.", "U heeft ook gevraagd wie er verantwoordelijk is voor de boekhouding."] },
+        { "en": "That's me, and Joost helps me.", "x": "Dat ben ik, en Joost helpt me.", "alts": ["Dat ben ik en Joost helpt me.", "Dat ben ik, en Joost helpt mij.", "Dat ben ik en Joost helpt mij."] },
+        { "en": "I'd like to know if you want the list by post too.", "x": "Ik wil graag weten of u de lijst ook per post wilt.", "alts": ["Ik wil graag weten of u de lijst ook per post wil.", "Ik zou graag willen weten of u de lijst ook per post wilt.", "Ik wil graag weten of u de lijst ook met de post wilt.", "Ik vraag me af of u de lijst ook per post wilt."] },
+        { "en": "Kind regards, Clare Doyle", "x": "Met vriendelijke groet, Clare Doyle", "alts": ["Met vriendelijke groeten, Clare Doyle", "Vriendelijke groet, Clare Doyle"] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-14-b1",
+      "title": "A card in the letterbox",
+      "sents": [
+        { "x": "Vanochtend lag er een kaartje in de brievenbus.", "en": "This morning there was a card in the letterbox." },
+        { "x": "Er was een pakket voor mij, maar ik was niet thuis.", "en": "There was a parcel for me, but I wasn't at home." },
+        { "x": "Het pakket lag in de supermarkt om de hoek.", "en": "The parcel was at the supermarket round the corner." },
+        { "x": "Ik vroeg aan de balie of ik mijn paspoort nodig had.", "en": "I asked at the counter if I needed my passport." },
+        { "x": "Ja, en ik moest ook tekenen.", "en": "Yes, and I had to sign as well." },
+        { "x": "Er lagen twee pakketten voor ons huis, maar er was er maar één voor mij.", "en": "There were two parcels for our house, but only one was for me." },
+        { "x": "Het andere was voor Noor.", "en": "The other one was for Noor." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-14-sc1",
+      "title": "At the town hall desk",
+      "brief": "You have an appointment at the town hall to apply for a new passport. The man at the desk says u, and so do you.",
+      "turns": [
+        {
+          "npc": "Goedemorgen. Waarmee kan ik u helpen?",
+          "npcEn": "Good morning. How can I help you?",
+          "intent": "Say good morning and that you have an appointment at ten o'clock.",
+          "accept": ["Goedemorgen. Ik heb een afspraak om tien uur.", "Goedemorgen, ik heb om tien uur een afspraak.", "Goedemorgen. Ik heb een afspraak om 10.00 uur."],
+          "require": [
+            { "label": "say good morning", "type": "regex", "pattern": "\\b(goedemorgen|goeiemorgen|goedendag|dag|hallo)\\b" },
+            { "label": "an appointment", "type": "regex", "pattern": "afspraak" },
+            { "label": "at ten o'clock", "type": "regex", "pattern": "\\btien\\b|\\b10\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Prima. Waarvoor komt u?",
+          "npcEn": "Fine. What have you come for?",
+          "intent": "Say you'd like to apply for a new passport.",
+          "accept": ["Ik wil graag een nieuw paspoort aanvragen.", "Ik wil een nieuw paspoort aanvragen.", "Ik kom voor een nieuw paspoort."],
+          "require": [
+            { "label": "a new passport", "type": "regex", "pattern": "nieuw(e)? paspoort" },
+            { "label": "apply for it: aanvragen", "type": "regex", "pattern": "aanvragen|aanvraag|\\bkom voor\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Mag ik uw oude paspoort en uw pasfoto?",
+          "npcEn": "May I have your old passport and your photo?",
+          "intent": "Hand them over, and ask if the photo is all right.",
+          "accept": ["Alstublieft. Is de foto goed?", "Ja, alstublieft. Weet u of de foto goed is?", "Hier zijn ze. Is de pasfoto goed?"],
+          "require": [
+            { "label": "hand them over: alstublieft", "type": "regex", "pattern": "alstublieft|alsjeblieft|hier\\b" },
+            { "label": "ask about the photo", "type": "regex", "pattern": "foto" },
+            { "type": "question", "label": "ask a question, with its question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Ja, die is goed. Wat is uw geboortedatum?",
+          "npcEn": "Yes, that's fine. What's your date of birth?",
+          "intent": "Give your date of birth.",
+          "accept": ["3 mei 1995.", "Mijn geboortedatum is 3 mei 1995.", "Drie mei 1995."],
+          "free": true,
+          "require": [
+            { "label": "a day and a month", "type": "regex", "pattern": "\\b(\\d{1,2}|een|één|twee|drie|vier|vijf|zes|zeven|acht|negen|tien|elf|twaalf)\\b.*\\b(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)\\b|\\d{1,2}-\\d{1,2}-\\d{2,4}" },
+            { "label": "a year", "type": "regex", "pattern": "\\b(19|20)\\d\\d\\b|negentien|tweeduizend" }
+          ]
+        },
+        {
+          "npc": "En wat is uw nationaliteit?",
+          "npcEn": "And what's your nationality?",
+          "intent": "Give your nationality.",
+          "accept": ["Ik ben Iers.", "Iers.", "Mijn nationaliteit is Iers."],
+          "free": true,
+          "require": [
+            { "label": "a nationality: Iers, Brits", "type": "regex", "pattern": "\\b(iers|brits|engels|schots|welsh|amerikaans|canadees|australisch|nederlands|duits|frans|pools|spaans|italiaans|indiaas|chinees|\\w+(s|ees|aans|isch))\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Dank u. U betaalt hier aan de balie, met uw pinpas.",
+          "npcEn": "Thank you. You pay here at the desk, by card.",
+          "intent": "Ask how long it takes before the passport is ready.",
+          "accept": ["Hoe lang duurt het voordat het paspoort klaar is?", "Weet u wanneer het paspoort klaar is?", "Kunt u me zeggen wanneer het klaar is?"],
+          "require": [
+            { "label": "ask how long or when", "type": "regex", "pattern": "hoe lang|wanneer|hoe laat" },
+            { "label": "ready: klaar", "type": "regex", "pattern": "klaar" },
+            { "type": "question", "label": "ask a question, with its question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Ongeveer een week. U krijgt bericht als het klaar is.",
+          "npcEn": "About a week. You'll get a message when it's ready.",
+          "intent": "Say thank you and goodbye.",
+          "accept": ["Dank u wel. Tot ziens.", "Bedankt, dag!", "Dank u wel, goedemorgen."],
+          "require": [
+            { "label": "say thank you", "type": "regex", "pattern": "dank|bedankt" },
+            { "label": "say goodbye", "type": "regex", "pattern": "\\b(dag|tot ziens|goedemorgen|goedemiddag|doei)\\b" }
+          ]
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-14-k1",
+      "title": "Services and information",
+      "brief": "Answer in one to three sentences. In a situation, say what you would say there, with u.",
+      "prompts": [
+        {
+          "role": "ask",
+          "en": "You are at the station. Ask a man if the bus to the centre stops here.",
+          "hints": ["Pardon, weet u of ...?", "de bus naar het centrum", "stoppen"],
+          "model": [
+            { "x": "Pardon, weet u of de bus naar het centrum hier stopt?", "en": "Excuse me, do you know if the bus to the centre stops here?" }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "You ring the town hall. Ask what the opening hours are and if you need an appointment.",
+          "hints": ["Kunt u me zeggen ...?", "de openingstijden", "Weet u of ...?"],
+          "model": [
+            { "x": "Goedemorgen. Kunt u me zeggen wat de openingstijden zijn?", "en": "Good morning. Can you tell me what the opening hours are?" },
+            { "x": "En weet u of ik een afspraak moet maken?", "en": "And do you know if I have to make an appointment?" }
+          ]
+        },
+        {
+          "x": "Hoe betaal je in de winkel: met je pinpas, met je telefoon of contant?",
+          "en": "How do you pay in shops: by card, with your phone or in cash?",
+          "s": "Noor",
+          "hints": ["Meestal pin ik.", "met mijn telefoon", "contant"],
+          "model": [
+            { "x": "Meestal pin ik met mijn pinpas.", "en": "Usually I pay by card." },
+            { "x": "Contant betaal ik bijna nooit, want ik heb bijna nooit geld bij me.", "en": "I hardly ever pay cash, because I hardly ever have money on me." }
+          ]
+        },
+        {
+          "x": "Heb je weleens een probleem met een pakket gehad?",
+          "en": "Have you ever had a problem with a parcel?",
+          "s": "Joost",
+          "hints": ["Ik bestelde ...", "Er kwam niets.", "de klantenservice"],
+          "model": [
+            { "x": "Ja, vorig jaar. Ik bestelde een jas, maar er kwam niets.", "en": "Yes, last year. I ordered a coat, but nothing came." },
+            { "x": "Ik heb de klantenservice gebeld, en een week later lag het pakket bij de buren.", "en": "I rang customer service, and a week later the parcel was at the neighbours'." }
+          ]
+        },
+        {
+          "x": "Wat doe je als je mobiel of je computer niet werkt?",
+          "en": "What do you do when your mobile or your computer doesn't work?",
+          "s": "Samir",
+          "hints": ["Eerst ...", "uitzetten en weer aanzetten", "Ik vraag het aan ..."],
+          "model": [
+            { "x": "Eerst zet ik hem uit en weer aan.", "en": "First I turn it off and on again." },
+            { "x": "Als dat niet helpt, vraag ik het aan mijn zoon.", "en": "If that doesn't help, I ask my son." }
+          ]
+        },
+        {
+          "x": "Hoe verstuur je een pakket in jouw land?",
+          "en": "How do you send a parcel in your country?",
+          "s": "Noor",
+          "hints": ["Ik breng het naar ...", "het postkantoor", "betalen"],
+          "model": [
+            { "x": "In Ierland breng ik een pakket naar het postkantoor.", "en": "In Ireland I take a parcel to the post office." },
+            { "x": "Daar betaal ik aan het loket, en ik koop er meteen postzegels.", "en": "There I pay at the counter, and I buy stamps there at the same time." }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "You are at the bank. Ask if you can open an account today.",
+          "hints": ["Weet u of ...?", "een rekening openen", "vandaag"],
+          "model": [
+            { "x": "Goedemiddag. Weet u of ik vandaag een rekening kan openen?", "en": "Good afternoon. Do you know if I can open an account today?" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-14-w1",
+      "title": "A form for a sports club",
+      "prompt": "Fill in the form to join a sports club, one field per line: Achternaam, Voornaam, Geboortedatum, Geboorteplaats, Adres, Nationaliteit, Beroep. Under it write one sentence: why you want to join, with want or omdat.",
+      "minWords": 20,
+      "maxWords": 70,
+      "plan": ["Achternaam:", "Voornaam:", "Geboortedatum:", "Geboorteplaats:", "Adres:", "Nationaliteit:", "Beroep:", "One sentence with want or omdat"],
+      "checks": [
+        { "label": "Achternaam and Voornaam", "type": "regex", "pattern": "achternaam[\\s\\S]*voornaam" },
+        { "label": "Your date of birth", "type": "regex", "pattern": "geboortedatum\\s*:?\\s*\\S" },
+        { "label": "Your place of birth", "type": "regex", "pattern": "geboorteplaats\\s*:?\\s*\\S" },
+        { "label": "Nationaliteit with a capital: Iers, Brits", "type": "regex", "pattern": "[Nn]ationaliteit\\s*:?\\s*[A-Z]", "flags": "" },
+        { "label": "Your profession", "type": "regex", "pattern": "beroep\\s*:?\\s*\\S" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Achternaam: Doyle\nVoornaam: Clare\nGeboortedatum: 3 mei 1995\nGeboorteplaats: Cork\nAdres: Appelstraat 12, Deventer\nNationaliteit: Iers\nBeroep: meubelmaker\nIk wil lid worden, omdat ik meer wil sporten."
+    },
+    {
+      "id": "a2-14-w2",
+      "title": "Questions for the town hall",
+      "prompt": "You are moving to a town in the Netherlands. Write an email to the town hall: say why you are writing, ask three questions in a polite way (Weet u of ...? Kunt u me zeggen ...?), give one reason with want or omdat, and end politely. 60 to 90 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["Geachte heer, mevrouw,", "Why you are writing", "Three polite questions", "A reason with want or omdat", "Met vriendelijke groet,"],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "Begin with Geachte", "type": "regex", "pattern": "^\\s*geachte\\b" },
+        { "label": "End with Met vriendelijke groet", "type": "regex", "pattern": "met vriendelijke groet" },
+        { "label": "Polite questions: Weet u of, Kunt u me zeggen", "type": "regex", "pattern": "weet u|kunt u (me|mij)|ik wil graag weten|ik vraag me af" },
+        { "label": "Three questions", "type": "regex", "pattern": "(\\b(of|hoe|wanneer|waar|welke|hoeveel|wat|waarom|wie)\\b[\\s\\S]*){3}" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Geachte heer, mevrouw, Volgende maand verhuis ik naar Zwolle. Ik heb een paar vragen. Weet u of ik mijn verhuizing online kan doorgeven? Ik heb nog geen DigiD. Kunt u me ook zeggen welke documenten ik moet meenemen als ik naar de balie kom? En ik wil graag weten of het gemeentehuis op donderdagavond open is, omdat ik overdag werk. Alvast bedankt voor uw antwoord. Met vriendelijke groet, Femke de Wit"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "What does the woman want to know?", "x": "Kunt u me zeggen waar de bushalte is?", "options": ["when the bus comes", "where the bus stop is", "if the bus stops here"], "answer": 1, "why": "Waar = where.", "lesson": "a2-14-l1" },
+    { "kind": "choose", "q": "\"I wonder if the bank is still open\": which one?", "options": ["Ik vraag me af als de bank nog open is.", "Ik vraag me af of is de bank nog open.", "Ik vraag me af of de bank nog open is."], "answer": 2, "why": "Of, the subject, then is at the end.", "lesson": "a2-14-l1" },
+    { "kind": "gap", "q": "Weet u hoe laat ___? (de post, komen)", "x": "de post komt", "en": "Do you know what time the post comes?", "why": "Hoe laat, the subject, then the verb.", "lesson": "a2-14-l1" },
+    { "kind": "order", "en": "Can you tell me how much a stamp costs?", "x": "Kunt u me zeggen hoeveel een postzegel kost?", "chips": ["kunt", "u", "me", "zeggen", "hoeveel", "een", "postzegel", "kost"], "why": "Hoeveel, the subject, then kost at the end.", "lesson": "a2-14-l1" },
+    { "kind": "type", "en": "Do you know if Noor is at home? (to a friend)", "x": "Weet je of Noor thuis is?", "alts": ["Weet jij of Noor thuis is?"], "why": "Of, then is at the end.", "lesson": "a2-14-l1" },
+    { "kind": "fix", "bad": "Ik weet niet wanneer begint de les.", "x": "Ik weet niet wanneer de les begint.", "en": "I don't know when the lesson starts.", "why": "Verb last after wanneer.", "lesson": "a2-14-l1" },
+    { "kind": "type", "en": "I wonder why the counter is closed.", "x": "Ik vraag me af waarom het loket gesloten is.", "alts": ["Ik vraag me af waarom het loket dicht is.", "Ik vraag mij af waarom het loket gesloten is.", "Ik vraag mij af waarom het loket dicht is."], "why": "Waarom, the subject, then is at the end.", "lesson": "a2-14-l1" },
+    { "kind": "choose", "q": "How many letters are there?", "x": "Er zitten drie brieven in de brievenbus.", "options": ["two", "three", "none"], "answer": 1, "why": "Drie brieven = three letters.", "lesson": "a2-14-l2" },
+    { "kind": "choose", "q": "\"There's nobody at the desk\": which one?", "options": ["Er staat niemand bij de balie.", "Niemand staat er bij de balie.", "Er niemand staat bij de balie."], "answer": 0, "why": "Niemand is new: er, the verb, then niemand.", "lesson": "a2-14-l2" },
+    { "kind": "gap", "q": "Pennen? Ik heb ___ nog twee.", "x": "er", "en": "Pens? I've still got two.", "why": "Twee without its noun: er.", "lesson": "a2-14-l2" },
+    { "kind": "gap", "q": "Vanochtend ___ een kaartje in de brievenbus. (zitten)", "x": "zat er", "en": "This morning there was a card in the letterbox.", "why": "Vanochtend first: zat er.", "lesson": "a2-14-l2" },
+    { "kind": "fix", "bad": "Er ligt de oplader op tafel.", "x": "De oplader ligt op tafel.", "alts": ["De oplader ligt op de tafel."], "en": "The charger is on the table.", "why": "De oplader is definite: no er.", "lesson": "a2-14-l2" },
+    { "kind": "type", "en": "There are two parcels for you. (formal)", "x": "Er zijn twee pakketten voor u.", "alts": ["Er liggen twee pakketten voor u."], "why": "Twee pakketten is new: er zijn.", "lesson": "a2-14-l2" },
+    { "kind": "type", "en": "I've sent three. (letters)", "x": "Ik heb er drie verstuurd.", "alts": ["Ik heb er drie gestuurd."], "why": "Drie without its noun: er, after heb.", "lesson": "a2-14-l2" },
+    { "kind": "choose", "q": "Who lends him the money?", "x": "Ik leen geld van mijn broer.", "options": ["the bank", "his boss", "his brother"], "answer": 2, "why": "Lenen van = to borrow from.", "lesson": "a2-14-l3" },
+    { "kind": "choose", "q": "You want to open an account. What do you say?", "options": ["Ik wil graag een rekening maken.", "Ik wil graag een rekening openen.", "Ik wil graag een rekening openmaken."], "answer": 1, "why": "Een rekening openen.", "lesson": "a2-14-l3" },
+    { "kind": "gap", "q": "Heb je het bedrag al ___? (overmaken)", "x": "overgemaakt", "en": "Have you transferred the amount yet?", "why": "Ge goes inside: overgemaakt.", "lesson": "a2-14-l3" },
+    { "kind": "type", "en": "How much can we borrow?", "x": "Hoeveel kunnen we lenen?", "alts": ["Hoeveel kunnen wij lenen?", "Hoeveel geld kunnen we lenen?", "Hoeveel geld kunnen wij lenen?"], "why": "Lenen = to borrow.", "lesson": "a2-14-l3" },
+    { "kind": "fix", "bad": "Nationaliteit: nederlands", "x": "Nationaliteit: Nederlands", "en": "Nationality: Dutch", "why": "Nationalities have a capital.", "lesson": "a2-14-l3" },
+    { "kind": "choose", "q": "What do you do?", "x": "Kruis aan wat van toepassing is.", "options": ["sign the form", "tick what applies", "write in capitals"], "answer": 1, "why": "Aankruisen = to tick.", "lesson": "a2-14-l3" }
+  ]
+}

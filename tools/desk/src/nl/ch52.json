@@ -1,0 +1,1114 @@
+{
+ "id": "b2-06",
+ "band": "B2",
+ "n": 6,
+ "title": "Not only, but also: building an essay about school",
+ "goal": "Join ideas with paired words, build a text of paragraphs with an introduction, a body and a conclusion and the right signal words, and talk and read about the Dutch school system and the choices in it.",
+ "canDo": [
+  "Join two ideas with zowel ... als, noch ... noch, niet alleen ... maar ook, hetzij ... hetzij",
+  "Weigh and grade with enerzijds ... anderzijds and hoe ... des te",
+  "Build a text: introduction, paragraphs with a key sentence, signal words, conclusion",
+  "Explain the Dutch school system and give a reasoned view on choosing a school at twelve"
+ ],
+ "lessons": [
+  {
+   "id": "b2-06-l1",
+   "title": "Zowel ... als, noch ... noch, niet alleen ... maar ook, hetzij ... hetzij",
+   "canDo": "Join two words, phrases or clauses with a pair of joining words, and name the types of Dutch school.",
+   "intro": "Four pairs of joining words for two things at once, and the words for the Dutch school system.",
+   "words": [
+    {"x": "de basisschool (basisscholen)", "en": "primary school"},
+    {"x": "de groep (groepen)", "en": "group; year (in primary school)"},
+    {"x": "het schooladvies", "en": "school advice (for secondary school)"},
+    {"x": "de doorstroomtoets", "en": "national test at the end of primary school"},
+    {"x": "de brugklas (brugklassen)", "en": "first year of secondary school"},
+    {"x": "het vmbo", "en": "pre-vocational secondary education"},
+    {"x": "de havo", "en": "senior general secondary education"},
+    {"x": "het vwo", "en": "pre-university secondary education"},
+    {"x": "het gymnasium (gymnasia)", "en": "grammar school (vwo with Latin and Greek)"},
+    {"x": "de leerkracht (leerkrachten)", "en": "teacher (primary school)"},
+    {"x": "de leerplicht", "en": "compulsory schooling"},
+    {"x": "het onderwijs", "en": "education"},
+    {"x": "het eindexamen (eindexamens)", "en": "final exam (of secondary school)"},
+    {"x": "stapelen", "en": "to stack; to go up a level with one diploma after another"},
+    {"x": "zowel ... als", "en": "both ... and"},
+    {"x": "noch ... noch", "en": "neither ... nor"},
+    {"x": "niet alleen ... maar ook", "en": "not only ... but also"},
+    {"x": "hetzij ... hetzij", "en": "either ... or (formal)"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Four pairs"},
+    {"t": "p", "html": "Each pair links two words, phrases or clauses of the same kind."},
+    {"t": "table", "head": ["Pair", "English", "Note"], "rows": [
+     ["zowel ... als", "both ... and", "two subjects take a plural verb"],
+     ["noch ... noch", "neither ... nor", "no niet or geen with it"],
+     ["niet alleen ... maar ook", "not only ... but also", "first in the sentence: the verb next"],
+     ["hetzij ... hetzij", "either ... or", "formal, in rules and forms"]
+    ], "targetCols": [0]},
+    {"t": "ex", "items": [
+     {"x": "Zowel Fenna als haar vriendin zitten in groep 5.", "en": "Both Fenna and her friend are in group 5."},
+     {"x": "Ze spreekt zowel Arabisch als Nederlands.", "en": "She speaks both Arabic and Dutch."},
+     {"x": "Noch de school noch de ouders wisten het.", "en": "Neither the school nor the parents knew."},
+     {"x": "Hij is noch leraar noch ouder.", "en": "He is neither a teacher nor a parent."},
+     {"x": "Ze leerde niet alleen Nederlands, maar ook Engels.", "en": "She learned not only Dutch but also English."},
+     {"x": "U kunt zich aanmelden hetzij per post, hetzij online.", "en": "You can register either by post or online."}
+    ]},
+    {"t": "h", "text": "Niet alleen first"},
+    {"t": "p", "html": "When <i>niet alleen</i> opens the sentence, the verb comes next, and the second half is a sentence of its own: <i>Niet alleen leerde ze de taal, ze haalde ook haar diploma.</i> After <i>maar</i> the word order does not change: <i>Ze haalde niet alleen haar diploma, maar ze won ook een prijs.</i>"},
+    {"t": "p", "html": "In everyday speech people say <i>of ... of</i> for either ... or: <i>Of je komt nu, of je blijft thuis.</i>"},
+    {"t": "h", "text": "Dutch schools"},
+    {"t": "table", "head": ["School", "English", "Years", "Leads to"], "rows": [
+     ["de basisschool", "primary school", "8, groep 1 to 8, from about four to twelve", "secondary school"],
+     ["het vmbo", "pre-vocational", "4", "mbo"],
+     ["de havo", "senior general", "5", "hbo"],
+     ["het vwo", "pre-university", "6", "university (wo)"]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "In groep 8 a child gets a recommendation for secondary school (<i>het schooladvies</i>) and takes a national test (<i>de doorstroomtoets</i>). Many secondary schools start with a mixed first year, <i>de brugklas</i>. The <i>gymnasium</i> is vwo with Latin and Greek. With one diploma you can go on to the next level (<i>stapelen</i>): vmbo, then havo, then hbo. School is compulsory up to sixteen (<i>de leerplicht</i>); after that, young people without a havo, vwo or mbo 2 diploma must go on learning until eighteen."},
+    {"t": "ex", "items": [
+     {"x": "Fenna zit in groep 5 van de basisschool.", "en": "Fenna is in group 5 of primary school."},
+     {"x": "Het schooladvies komt in groep 8.", "en": "The school advice comes in group 8."},
+     {"x": "Na het vmbo ging hij naar de havo.", "en": "After vmbo he went to havo."},
+     {"x": "Ze heeft haar diploma's gestapeld: vmbo, havo, hbo.", "en": "She stacked her diplomas: vmbo, havo, hbo."},
+     {"x": "In mei doen de leerlingen eindexamen.", "en": "In May the pupils take their final exams."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Noch de school niet noch de ouders</i> is wrong: <i>Noch de school noch de ouders</i>.<br><i>Niet alleen ze leerde de taal</i> is wrong: <i>Niet alleen leerde ze de taal</i>.<br><i>Zowel Fenna als haar vriendin zit</i> also occurs, but the plural is usual: write <i>Zowel Fenna als haar vriendin zitten</i>."}
+   ],
+   "rules": [
+    "zowel ... als = both ... and; noch ... noch = neither ... nor; niet alleen ... maar ook = not only ... but also; hetzij ... hetzij = either ... or (formal)",
+    "No niet or geen with noch: Noch de school noch de ouders wisten het",
+    "Niet alleen first, the verb next: Niet alleen leerde ze de taal",
+    "Zowel ... als with two subjects: a plural verb"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Wie wist het?", "en": "Who knew?", "x": "Noch de school noch de ouders wisten het.", "options": ["de school", "de ouders, maar niet de school", "niemand van hen"], "optionsEn": ["the school", "the parents, but not the school", "none of them"], "answer": 2, "why": "Noch ... noch = neither ... nor."},
+     {"q": "Welke talen spreekt ze?", "en": "Which languages does she speak?", "x": "Ze spreekt zowel Arabisch als Nederlands.", "options": ["Arabisch en Nederlands", "alleen Arabisch", "Arabisch of Nederlands"], "optionsEn": ["Arabic and Dutch", "only Arabic", "Arabic or Dutch"], "answer": 0, "why": "Zowel ... als = both ... and."},
+     {"q": "\"Neither the teacher nor the parents\": which one?", "options": ["noch de leerkracht niet noch de ouders", "noch de leerkracht noch de ouders", "geen leerkracht noch de ouders"], "answer": 1, "why": "No niet or geen with noch."},
+     {"q": "Hoe kunt u zich aanmelden?", "en": "How can you register?", "x": "U kunt zich hetzij per post, hetzij online aanmelden.", "options": ["alleen online", "per post en online tegelijk", "op een van de twee manieren"], "optionsEn": ["only online", "by post and online at the same time", "in one of the two ways"], "answer": 2, "why": "Hetzij ... hetzij = either ... or."},
+     {"q": "Wie waren enthousiast?", "en": "Who were keen?", "x": "Niet alleen de kinderen, maar ook de ouders waren enthousiast.", "options": ["alleen de kinderen", "de kinderen en de ouders", "alleen de ouders, niet de kinderen"], "optionsEn": ["only the children", "the children and the parents", "only the parents, not the children"], "answer": 1, "why": "Niet alleen ... maar ook: both."},
+     {"q": "Which one is right?", "options": ["Niet alleen leerde ze de taal, ze haalde ook haar diploma.", "Niet alleen ze leerde de taal, ze haalde ook haar diploma.", "Niet alleen de taal ze leerde, ze haalde ook haar diploma."], "answer": 0, "why": "Niet alleen first: the verb next."},
+     {"q": "Hoe oud was hij ongeveer toen hij naar het vmbo ging?", "en": "About how old was he when he went to vmbo?", "x": "Na de basisschool ging hij naar het vmbo.", "options": ["acht", "zestien", "twaalf"], "optionsEn": ["eight", "sixteen", "twelve"], "answer": 2, "why": "The basisschool ends at about twelve."}
+    ]},
+    {"kind": "gap", "title": "Which word?", "help": "Fill in the missing word of the pair.", "items": [
+     {"q": "Zowel de leerlingen ___ de leerkrachten kregen een vrije dag.", "x": "als", "en": "Both the pupils and the teachers got a day off.", "why": "Zowel ... als."},
+     {"q": "Ze sprak ___ Nederlands noch Engels.", "x": "noch", "en": "She spoke neither Dutch nor English.", "why": "Noch ... noch."},
+     {"q": "Hij las niet alleen het advies, ___ ook de uitslag van de toets.", "x": "maar", "en": "He read not only the advice but also the result of the test.", "why": "Niet alleen ... maar ook."},
+     {"q": "U kunt het formulier ___ per post, hetzij per e-mail opsturen.", "x": "hetzij", "en": "You can send the form either by post or by email.", "why": "Hetzij ... hetzij."},
+     {"q": "___ de school noch de gemeente wilde de reis betalen.", "x": "Noch", "en": "Neither the school nor the council wanted to pay for the trip.", "why": "Noch ... noch."},
+     {"q": "Op het gymnasium leren de leerlingen zowel Latijn ___ Grieks.", "x": "als", "en": "At the gymnasium the pupils learn both Latin and Greek.", "why": "Zowel ... als."},
+     {"q": "Ze haalde niet ___ haar havodiploma, maar ook haar vwo-diploma.", "x": "alleen", "en": "She got not only her havo diploma but also her vwo diploma.", "why": "Niet alleen ... maar ook."},
+     {"q": "Ze is ___ leerkracht als moeder, dus ze kent beide kanten.", "x": "zowel", "en": "She is both a teacher and a mother, so she knows both sides.", "why": "Zowel ... als."},
+     {"q": "Kinderen leren niet alleen lezen en rekenen, maar ___ samenwerken.", "x": "ook", "en": "Children learn not only to read and do sums but also to work together.", "why": "Niet alleen ... maar ook."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "Ze haalde niet alleen haar diploma, maar ___. (ze, ook, een prijs, winnen)", "x": "ze won ook een prijs", "alts": ["ze heeft ook een prijs gewonnen"], "en": "She not only got her diploma, but she also won a prize.", "why": "After maar: verb second. Winnen, won."},
+     {"q": "Niet alleen ___, hij hielp ook de andere kinderen. (hij, de taal, leren)", "x": "leerde hij de taal", "en": "Not only did he learn the language, he also helped the other children.", "why": "Niet alleen first: the verb next."},
+     {"q": "Zowel mijn zoon als mijn dochter ___. (naar de havo, gaan)", "x": "gaan naar de havo", "en": "Both my son and my daughter are going to havo.", "why": "Two subjects: plural."},
+     {"q": "Toen ze aankwam, ___. (ze, spreken, noch Nederlands, noch Engels)", "x": "sprak ze noch Nederlands noch Engels", "alts": ["sprak ze noch Nederlands, noch Engels"], "en": "When she arrived, she spoke neither Dutch nor English.", "why": "After the toen clause: the verb first."},
+     {"q": "U kunt het formulier hetzij op het gemeentehuis afgeven, hetzij ___. (online, het, invullen)", "x": "het online invullen", "alts": ["online invullen"], "en": "You can either hand the form in at the town hall or fill it in online.", "why": "Hetzij ... hetzij: two parts of the same kind."},
+     {"q": "Na het vmbo ___. (ze, naar, de havo, gaan)", "x": "ging ze naar de havo", "alts": ["is ze naar de havo gegaan"], "en": "After vmbo she went to havo.", "why": "Na het vmbo first: the verb next."},
+     {"q": "Hij is niet alleen leerkracht, ___. (maar, hij, ook, kinderboeken, schrijven)", "x": "maar hij schrijft ook kinderboeken", "en": "He is not only a teacher, he also writes children's books.", "why": "After maar: verb second."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "Both the children and the teacher were happy.", "x": "Zowel de kinderen als de leerkracht waren blij.", "alts": ["Zowel de kinderen als de leerkracht waren tevreden.", "Zowel de kinderen als de juf waren blij.", "Zowel de kinderen als de leraar waren blij."], "why": "Zowel ... als, plural verb."},
+     {"en": "She speaks neither Dutch nor English.", "x": "Ze spreekt noch Nederlands noch Engels.", "alts": ["Zij spreekt noch Nederlands noch Engels.", "Ze spreekt noch Nederlands, noch Engels.", "Zij spreekt noch Nederlands, noch Engels."], "why": "Noch ... noch, no niet."},
+     {"en": "My daughter is in group 8.", "x": "Mijn dochter zit in groep 8.", "alts": ["Mijn dochter zit in groep acht."], "why": "In groep 8 zitten."},
+     {"en": "After vwo he went to university.", "x": "Na het vwo ging hij naar de universiteit.", "alts": ["Na het vwo is hij naar de universiteit gegaan.", "Hij ging na het vwo naar de universiteit.", "Hij is na het vwo naar de universiteit gegaan.", "Na het vwo ging hij studeren aan de universiteit."], "why": "Na het vwo first, then the verb."},
+     {"en": "Not only the pupils but also the parents had questions.", "x": "Niet alleen de leerlingen, maar ook de ouders hadden vragen.", "alts": ["Niet alleen de leerlingen maar ook de ouders hadden vragen."], "why": "Niet alleen ... maar ook."},
+     {"en": "The school advice was havo.", "x": "Het schooladvies was havo.", "alts": ["Het advies was havo."], "why": "Het schooladvies."},
+     {"en": "Children go to primary school at four.", "x": "Kinderen gaan met vier jaar naar de basisschool.", "alts": ["Kinderen gaan op hun vierde naar de basisschool.", "Met vier jaar gaan kinderen naar de basisschool.", "Op hun vierde gaan kinderen naar de basisschool.", "Kinderen gaan naar de basisschool als ze vier zijn.", "Kinderen gaan naar de basisschool als ze vier jaar zijn.", "Kinderen gaan met vier naar de basisschool."], "why": "Met vier jaar or op hun vierde."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about the schools you went to. Use zowel ... als or niet alleen ... maar ook, and noch ... noch.", "checks": [
+      {"label": "A pair: zowel ... als or niet alleen ... maar ook", "type": "regex", "pattern": "zowel[\\s\\S]*\\bals\\b|niet alleen[\\s\\S]*\\book\\b"},
+      {"label": "noch ... noch", "type": "regex", "pattern": "\\bnoch\\b[\\s\\S]*\\bnoch\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Ik heb in Leeds op een grote basisschool gezeten, met zowel jongens als meisjes in de klas. Op de middelbare school leerde ik niet alleen Frans, maar ook een beetje Duits. Ik had noch talent voor wiskunde noch zin in sport. Toch heb ik mijn eindexamen in één keer gehaald."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-06-l2",
+   "title": "Enerzijds ... anderzijds, hoe ... des te: weighing and grading",
+   "canDo": "Weigh two sides, say that one thing grows with another, and pick out the main point in the debate about schools.",
+   "intro": "Two pairs for weighing and grading, words that pick out the main point, and words from the debate about schools.",
+   "words": [
+    {"x": "de schakelklas (schakelklassen)", "en": "bridging class (for newcomers)"},
+    {"x": "de prestatiedruk", "en": "pressure to perform"},
+    {"x": "de bijles (bijlessen)", "en": "extra tuition"},
+    {"x": "de selectie (selecties)", "en": "selection"},
+    {"x": "toetsen", "en": "to test"},
+    {"x": "de ouderavond (ouderavonden)", "en": "parents' evening"},
+    {"x": "de onderwijzer (onderwijzers)", "en": "teacher (primary, old-fashioned)"},
+    {"x": "onderwijzen (onderwees, onderwezen)", "en": "to teach"},
+    {"x": "voortijdig", "en": "early, premature"},
+    {"x": "de schooluitval", "en": "early school leaving, drop-out"},
+    {"x": "het lerarentekort", "en": "shortage of teachers"},
+    {"x": "de voorsprong", "en": "head start, lead"},
+    {"x": "de achterstand (achterstanden)", "en": "disadvantage; arrears"},
+    {"x": "hoe ... des te", "en": "the ... the (written)"},
+    {"x": "gelijke kansen", "en": "equal opportunities"},
+    {"x": "op je twaalfde", "en": "at twelve"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Enerzijds ... anderzijds"},
+    {"t": "p", "html": "<i>Enerzijds ... anderzijds</i> (on the one hand ... on the other) weighs two sides. In a paragraph each one opens its own sentence, and the verb comes next."},
+    {"t": "ex", "items": [
+     {"x": "Enerzijds krijgen kinderen onderwijs op hun eigen niveau.", "en": "On the one hand, children are taught at their own level."},
+     {"x": "Anderzijds moeten ze op hun twaalfde al kiezen.", "en": "On the other hand, they already have to choose at twelve."}
+    ]},
+    {"t": "h", "text": "Hoe ... des te"},
+    {"t": "p", "html": "The more ..., the more ...: in writing, <i>hoe</i> + comparative, then <i>des te</i> + comparative. The <i>hoe</i> clause has its verb last; after <i>des te</i> + comparative the verb usually comes next (verb last is also correct)."},
+    {"t": "table", "head": ["Dutch", "Word order"], "rows": [
+     ["Hoe eerder kinderen Nederlands leren,", "hoe clause: verb last"],
+     ["des te beter gaat het op school.", "des te + comparative: verb next"]
+    ], "targetCols": [0]},
+    {"t": "ex", "items": [
+     {"x": "Hoe eerder kinderen Nederlands leren, des te beter gaat het op school.", "en": "The sooner children learn Dutch, the better they do at school."},
+     {"x": "Hoe langer je wacht, des te moeilijker wordt het.", "en": "The longer you wait, the harder it gets."},
+     {"x": "Het advies was laag; des te trotser was ze op haar diploma.", "en": "The advice was low; she was all the prouder of her diploma."}
+    ]},
+    {"t": "p", "html": "In speech people say <i>hoe ... hoe</i>, with the verb last in both halves: <i>Hoe meer je leest, hoe beter je schrijft.</i> <i>Des te</i> can also stand alone after a reason, as in the last example."},
+    {"t": "h", "text": "Picking out a point"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["vooral", "above all, especially"],
+     ["met name", "in particular"],
+     ["in het bijzonder", "in particular (formal)"],
+     ["bovendien, daarnaast", "moreover, besides"],
+     ["bijgevolg", "as a result"]
+    ], "targetCols": [0]},
+    {"t": "ex", "items": [
+     {"x": "Vooral kinderen van nieuwkomers krijgen soms een te laag advies.", "en": "Children of newcomers above all sometimes get a recommendation that is too low."},
+     {"x": "Er is een lerarentekort, met name in de grote steden.", "en": "There is a shortage of teachers, in particular in the big cities."},
+     {"x": "Er zijn te weinig leerkrachten; bijgevolg krijgen sommige klassen vier dagen per week les.", "en": "There are too few teachers; as a result some classes are taught four days a week."}
+    ]},
+    {"t": "h", "text": "The school debate"},
+    {"t": "p", "html": "A child who arrives at twelve without Dutch often starts in a class for newcomers, <i>een internationale schakelklas</i>, for a year or two."},
+    {"t": "ex", "items": [
+     {"x": "Veel leerlingen voelen te veel prestatiedruk.", "en": "Many pupils feel too much pressure to perform."},
+     {"x": "Kinderen met ouders die bijles kunnen betalen, hebben een voorsprong.", "en": "Children whose parents can pay for extra tuition have a head start."},
+     {"x": "Wie met een achterstand begint, moet harder werken.", "en": "Anyone who starts at a disadvantage has to work harder."},
+     {"x": "Gelijke kansen voor ieder kind.", "en": "Equal opportunities for every child."},
+     {"x": "De school doet veel tegen schooluitval.", "en": "The school does a lot against early school leaving."},
+     {"x": "Mijn opa was onderwijzer in een dorp; hij onderwees veertig jaar lang op dezelfde school.", "en": "My grandad was a village schoolteacher; he taught at the same school for forty years."},
+     {"x": "De school toetst de kinderen twee keer per jaar.", "en": "The school tests the children twice a year."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Hoe eerder kinderen leren Nederlands, des te beter</i> is wrong: <i>Hoe eerder kinderen Nederlands leren, des te beter</i>.<br><i>Hoe meer je leest, des te je woordenschat groter wordt</i> is wrong: <i>des te groter wordt je woordenschat</i>.<br><i>Enerzijds het is goed</i> is wrong: <i>Enerzijds is het goed</i>."}
+   ],
+   "rules": [
+    "Enerzijds ..., anderzijds ...: each opens a sentence, the verb next",
+    "Hoe + comparative, verb last; des te + comparative, verb usually next",
+    "In speech: hoe ... hoe, verb last in both halves",
+    "vooral, met name, in het bijzonder pick out a point; bijgevolg gives a result"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Wat gebeurde er met meer bijles?", "en": "What happened with more tuition?", "x": "Hoe meer bijles hij kreeg, des te slechter sliep hij.", "options": ["Hij sliep beter.", "Hij sliep slechter.", "Hij sliep even goed."], "optionsEn": ["He slept better.", "He slept worse.", "He slept just as well."], "answer": 1, "why": "Hoe meer ..., des te slechter."},
+     {"q": "Wat weet ze nog niet?", "en": "What doesn't she know yet?", "x": "Enerzijds wil ze naar het gymnasium. Anderzijds wil ze bij haar vriendinnen blijven.", "options": ["welke school ze kiest", "of ze wil kiezen", "waar haar vriendinnen wonen"], "optionsEn": ["which school she'll choose", "whether she wants to choose", "where her friends live"], "answer": 0, "why": "She weighs two sides."},
+     {"q": "Waar is het tekort het grootst?", "en": "Where is the shortage biggest?", "x": "Er is een lerarentekort, vooral in de grote steden.", "options": ["in de dorpen", "overal in het land even groot", "in de grote steden"], "optionsEn": ["in the villages", "the same all over the country", "in the big cities"], "answer": 2, "why": "Vooral picks out the cities."},
+     {"q": "Hoe was het advies waarschijnlijk?", "en": "What was the advice probably like?", "x": "De toets ging slecht; des te blijer was hij met het advies.", "options": ["beter dan de toets", "slechter dan de toets", "precies zoals de toets"], "optionsEn": ["better than the test", "worse than the test", "exactly like the test"], "answer": 0, "why": "Des te blijer: all the happier, after a bad test."},
+     {"q": "\"The longer you wait, the harder it gets\": which one?", "options": ["Hoe langer je wacht, des te het moeilijker wordt.", "Hoe langer wacht je, des te moeilijker wordt het.", "Hoe langer je wacht, des te moeilijker wordt het."], "answer": 2, "why": "Hoe clause: verb last; des te: verb next."},
+     {"q": "Wie heeft een voorsprong?", "en": "Who has a head start?", "x": "Kinderen met ouders die bijles kunnen betalen, hebben een voorsprong.", "options": ["kinderen van leerkrachten", "kinderen van ouders met geld", "kinderen die zelf heel hard werken"], "optionsEn": ["teachers' children", "children of parents with money", "children who work very hard themselves"], "answer": 1, "why": "Bijles kost geld."},
+     {"q": "Which one is right?", "options": ["Enerzijds is het goed.", "Enerzijds het is goed.", "Enerzijds goed het is."], "answer": 0, "why": "Enerzijds first: the verb next."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word or words.", "items": [
+     {"q": "___ ouder de kinderen worden, des te meer willen ze zelf kiezen.", "x": "Hoe", "en": "The older the children get, the more they want to choose for themselves.", "why": "Hoe ... des te."},
+     {"q": "Hoe meer ze oefende, ___ beter ging het.", "x": "des te", "en": "The more she practised, the better it went.", "why": "Des te + comparative, verb next."},
+     {"q": "Enerzijds is het advies duidelijk. ___ is het voor een kind van twaalf erg vroeg.", "x": "Anderzijds", "en": "On the one hand the advice is clear. On the other hand it's very early for a child of twelve.", "why": "Enerzijds ... anderzijds."},
+     {"q": "Er zijn te weinig leerkrachten; ___ krijgen sommige klassen maar vier dagen per week les.", "x": "bijgevolg", "alts": ["daardoor", "daarom", "dus"], "en": "There are too few teachers; as a result some classes are only taught four days a week.", "why": "A result: bijgevolg, then the verb."},
+     {"q": "Kinderen die op hun twaalfde naar Nederland komen, beginnen vaak in een ___.", "x": "schakelklas", "alts": ["internationale schakelklas"], "en": "Children who come to the Netherlands at twelve often start in a bridging class.", "why": "De schakelklas."},
+     {"q": "Op de ___ praten ouders met de leerkracht over hun kind.", "x": "ouderavond", "en": "At the parents' evening parents talk to the teacher about their child.", "why": "De ouderavond."},
+     {"q": "Wie met een ___ begint, moet vaak extra hard werken.", "x": "achterstand", "en": "Anyone who starts at a disadvantage often has to work extra hard.", "why": "De achterstand."},
+     {"q": "Veel leerlingen hebben last van ___: ze willen altijd een tien halen.", "x": "prestatiedruk", "en": "Many pupils suffer from pressure to perform: they always want to get top marks.", "why": "De prestatiedruk."},
+     {"q": "Hoe ___ je begint met lezen, hoe makkelijker het later wordt.", "x": "eerder", "alts": ["vroeger"], "en": "The earlier you start reading, the easier it gets later.", "why": "A comparative after hoe."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "help": "Write it in Dutch.", "items": [
+     {"en": "The more you read, the better you write.", "x": "Hoe meer je leest, des te beter schrijf je.", "alts": ["Hoe meer je leest, hoe beter je schrijft.", "Hoe meer je leest, des te beter je schrijft."], "why": "Hoe: verb last; des te: verb next."},
+     {"en": "On the one hand the test is useful. On the other hand it causes stress.", "x": "Enerzijds is de toets nuttig. Anderzijds zorgt hij voor stress.", "alts": ["Enerzijds is de toets nuttig, anderzijds zorgt hij voor stress.", "Enerzijds is de toets nuttig. Anderzijds zorgt die voor stress.", "Enerzijds is de toets nuttig. Anderzijds geeft hij stress.", "Enerzijds is de toets nuttig. Anderzijds veroorzaakt hij stress.", "Enerzijds is de toets handig. Anderzijds zorgt hij voor stress.", "Enerzijds is de toets nuttig, anderzijds zorgt die voor stress.", "Enerzijds is de toets nuttig, anderzijds geeft hij stress."], "why": "Each opens a sentence, the verb next."},
+     {"en": "There is a shortage of teachers, especially in the cities.", "x": "Er is een lerarentekort, vooral in de steden.", "alts": ["Er is een lerarentekort, met name in de steden.", "Er is een tekort aan leraren, vooral in de steden.", "Er is een tekort aan leerkrachten, vooral in de steden.", "Er is een lerarentekort, in het bijzonder in de steden.", "Er is een tekort aan leraren, met name in de steden."], "why": "Vooral or met name picks out the point."},
+     {"en": "At twelve she had to choose a school.", "x": "Op haar twaalfde moest ze een school kiezen.", "alts": ["Ze moest op haar twaalfde een school kiezen.", "Op haar twaalfde moest zij een school kiezen.", "Toen ze twaalf was, moest ze een school kiezen.", "Met twaalf jaar moest ze een school kiezen.", "Ze moest met twaalf jaar een school kiezen."], "why": "Op haar twaalfde first, then the verb."},
+     {"en": "Equal opportunities for every child.", "x": "Gelijke kansen voor ieder kind.", "alts": ["Gelijke kansen voor elk kind."], "why": "Gelijke kansen."},
+     {"en": "Children whose parents can pay for extra tuition have a head start.", "x": "Kinderen van wie de ouders bijles kunnen betalen, hebben een voorsprong.", "alts": ["Kinderen van wie de ouders bijles kunnen betalen hebben een voorsprong.", "Kinderen met ouders die bijles kunnen betalen, hebben een voorsprong.", "Kinderen met ouders die bijles kunnen betalen hebben een voorsprong.", "Kinderen waarvan de ouders bijles kunnen betalen, hebben een voorsprong.", "Kinderen wier ouders bijles kunnen betalen, hebben een voorsprong."], "why": "Verb last in the relative clause."},
+     {"en": "He left school early.", "x": "Hij heeft de school voortijdig verlaten.", "alts": ["Hij verliet de school voortijdig.", "Hij is voortijdig van school gegaan.", "Hij ging voortijdig van school."], "why": "Voortijdig: before the end."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Ik heb hem het gegeven.", "x": "Ik heb het hem gegeven.", "en": "I gave it to him.", "why": "Het comes before hem."},
+     {"bad": "Heeft ze je het verteld?", "x": "Heeft ze het je verteld?", "alts": ["Heeft ze het jou verteld?"], "en": "Has she told you?", "why": "Het comes before je."},
+     {"bad": "Dat advies ik begrijp niet.", "x": "Dat advies begrijp ik niet.", "en": "I don't understand that advice.", "why": "A fronted object: the verb next."},
+     {"bad": "Heb je het door de school gestuurd bericht gelezen?", "x": "Heb je het door de school gestuurde bericht gelezen?", "en": "Have you read the message sent by the school?", "why": "After het: gestuurde, with -e."},
+     {"bad": "Het advies die ze kreeg, was te laag.", "x": "Het advies dat ze kreeg, was te laag.", "alts": ["Het advies dat ze kreeg was te laag."], "en": "The advice she got was too low.", "why": "A het word: dat."},
+     {"bad": "Ze heeft naar de havo gegaan.", "x": "Ze is naar de havo gegaan.", "alts": ["Zij is naar de havo gegaan."], "en": "She went to havo.", "why": "Gaan with a goal: zijn."},
+     {"bad": "Hij is twee jaar op het vmbo gezeten.", "x": "Hij heeft twee jaar op het vmbo gezeten.", "en": "He spent two years at vmbo.", "why": "Zitten takes hebben."},
+     {"bad": "Het aantal leerlingen heeft gedaald.", "x": "Het aantal leerlingen is gedaald.", "en": "The number of pupils has fallen.", "why": "Dalen takes zijn."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about learning a language or a skill. Use hoe ... des te (or hoe ... hoe) once, and enerzijds ... anderzijds once.", "checks": [
+      {"label": "hoe ... des te or hoe ... hoe", "type": "regex", "pattern": "\\bhoe\\b[\\s\\S]*\\b(des te|hoe)\\b"},
+      {"label": "enerzijds ... anderzijds", "type": "regex", "pattern": "enerzijds[\\s\\S]*anderzijds"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Ik leer nu twee jaar Nederlands. Hoe meer ik lees, des te beter begrijp ik de krant. Enerzijds gaat het steeds sneller. Anderzijds maak ik nog veel fouten met de en het. Gelukkig lachen mijn collega's niet."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-06-l3",
+   "title": "Paragraphs, key sentences and signal words",
+   "canDo": "Build a text of paragraphs with an introduction, key sentences, signal words and a conclusion.",
+   "intro": "How a Dutch text is built: introduction, body and ending, a key sentence in each paragraph, and signal words by what they do.",
+   "words": [
+    {"x": "de kern", "en": "core, heart; body (of a text)"},
+    {"x": "de kernzin (kernzinnen)", "en": "key sentence"},
+    {"x": "het signaalwoord (signaalwoorden)", "en": "signal word"},
+    {"x": "de opbouw", "en": "structure, build-up"},
+    {"x": "de samenhang", "en": "coherence, connection"},
+    {"x": "de stelling (stellingen)", "en": "proposition, thesis"},
+    {"x": "het tegenargument (tegenargumenten)", "en": "counter-argument"},
+    {"x": "citeren", "en": "to quote"},
+    {"x": "de witregel (witregels)", "en": "blank line"},
+    {"x": "de hoofdgedachte", "en": "main idea"},
+    {"x": "de slotzin (slotzinnen)", "en": "closing sentence"},
+    {"x": "daarentegen", "en": "on the other hand, by contrast"},
+    {"x": "al met al", "en": "all in all"},
+    {"x": "dat is echter niet het hele verhaal", "en": "that is not the whole story, though"},
+    {"x": "volgens de bron", "en": "according to the source"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Three parts"},
+    {"t": "table", "head": ["Part", "English", "What goes in it"], "rows": [
+     ["de inleiding", "introduction", "the subject, why now (a question or a fact), and your main point"],
+     ["de kern", "body", "one point a paragraph: key sentence first, then explanation and an example"],
+     ["het slot, de conclusie", "ending, conclusion", "a summary, your view once more, perhaps a proposal; nothing new"]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "In the exam a text is scored on its <i>samenhang en opbouw</i> (coherence and structure). Give it a title, and put a blank line (<i>een witregel</i>) or an indent between paragraphs. The main idea of the whole text, <i>de hoofdgedachte</i>, or in an argument <i>de stelling</i>, comes in the introduction."},
+    {"t": "h", "text": "The key sentence"},
+    {"t": "p", "html": "Each paragraph has one point. Its first sentence, <i>de kernzin</i>, says that point; the rest explains it and gives an example. A paragraph from an essay:"},
+    {"t": "ex", "items": [
+     {"x": "Ten eerste is twaalf jaar erg jong om te kiezen.", "en": "Firstly, twelve is very young to choose."},
+     {"x": "Veel kinderen ontwikkelen zich pas later.", "en": "Many children only develop later."},
+     {"x": "Mijn buurjongen kreeg bijvoorbeeld een vmbo-advies, terwijl hij nu op de universiteit zit.", "en": "The boy next door, for example, got a vmbo recommendation, whereas he is now at university."}
+    ]},
+    {"t": "h", "text": "Signal words"},
+    {"t": "table", "head": ["Job", "Signal words"], "rows": [
+     ["listing", "ten eerste, ten tweede, daarnaast, bovendien, ten slotte"],
+     ["contrast", "maar, echter, toch, daarentegen, aan de andere kant"],
+     ["cause and result", "doordat, omdat, daardoor, daarom, dus, zodat"],
+     ["example", "bijvoorbeeld, zo"],
+     ["conclusion", "kortom, samenvattend, al met al"]
+    ], "targetCols": [1]},
+    {"t": "p", "html": "A signal word that opens a sentence takes the first place, so the verb comes next: <i>Ten eerste is ...</i>, <i>Daarnaast heeft ...</i>, <i>Al met al is ...</i> <i>Kortom</i> usually stands apart with a comma: <i>Kortom, het advies kwam te vroeg.</i>"},
+    {"t": "p", "html": "<i>Echter</i> stands after the verb or after the first part of the sentence, not first, in careful writing: <i>Het advies was echter te laag. Dat is echter niet het hele verhaal.</i>"},
+    {"t": "p", "html": "<i>Daarentegen</i> sets two things against each other: <i>Nederlandse kinderen kiezen op hun twaalfde; Finse kinderen kiezen daarentegen pas rond hun zestiende.</i> For a point in addition, use <i>daarnaast</i>."},
+    {"t": "h", "text": "Quoting and sources"},
+    {"t": "ex", "items": [
+     {"x": "Volgens de inspectie krijgen sommige kinderen een te laag advies.", "en": "According to the inspectorate, some children get a recommendation that is too low."},
+     {"x": "De leerkracht zei: \"Ze kan meer dan ze laat zien.\"", "en": "The teacher said: \"She can do more than she shows.\""},
+     {"x": "Volgens de bron gaat het om een kleine groep.", "en": "According to the source, it's a small group."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Echter, het advies was laag</i> is wrong: <i>Het advies was echter laag</i>.<br><i>Ten slotte ik wil zeggen</i> is wrong: <i>Ten slotte wil ik zeggen</i>.<br><i>Daarentegen</i> for in addition is wrong: <i>daarnaast</i>."}
+   ],
+   "rules": [
+    "Inleiding, kern, slot: one point a paragraph, the key sentence first",
+    "A signal word first, then the verb: Ten eerste is ...",
+    "Echter not first: Het advies was echter laag",
+    "Daarentegen for a contrast; daarnaast for a point in addition"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Past het advies bij de toets?", "en": "Does the advice match the test?", "x": "De toets ging goed. Het advies was echter laag.", "options": ["Nee, het advies is lager.", "Ja, precies.", "Nee, het advies is hoger."], "optionsEn": ["No, the advice is lower.", "Yes, exactly.", "No, the advice is higher."], "answer": 0, "why": "Echter: a contrast."},
+     {"q": "Hoe zijn de klassen in het dorp?", "en": "What are the classes like in the village?", "x": "In de stad zijn de klassen groot. In het dorp zijn ze daarentegen klein.", "options": ["ook groot", "klein", "even groot als in de stad"], "optionsEn": ["big too", "small", "as big as in the town"], "answer": 1, "why": "Daarentegen: the opposite."},
+     {"q": "Which word adds a second point?", "options": ["daarentegen", "echter", "daarnaast"], "answer": 2, "why": "Daarnaast = in addition."},
+     {"q": "Wat vindt de schrijver?", "en": "What does the writer think?", "x": "Kortom, het advies kwam te vroeg.", "options": ["Het advies kwam op het goede moment.", "Het advies had later moeten komen.", "Er kwam geen advies."], "optionsEn": ["The advice came at the right moment.", "The advice should have come later.", "No advice came."], "answer": 1, "why": "Te vroeg = too early."},
+     {"q": "Which one is right?", "options": ["Ten slotte ik wil zeggen dat ...", "Ten slotte zeggen ik wil dat ...", "Ten slotte wil ik zeggen dat ..."], "answer": 2, "why": "Ten slotte first: the verb next."},
+     {"q": "Wie zegt dat Fenna meer kan?", "en": "Who says that Fenna can do more?", "x": "Volgens de leerkracht kan Fenna meer dan ze laat zien.", "options": ["de leerkracht", "Fenna zelf", "de schrijver"], "optionsEn": ["the teacher", "Fenna herself", "the writer"], "answer": 0, "why": "Volgens de leerkracht."},
+     {"q": "In a paragraph, where does the kernzin usually go?", "options": ["in the middle", "first", "last"], "answer": 1, "why": "The key sentence comes first."}
+    ]},
+    {"kind": "order", "title": "Put it in order", "items": [
+     {"en": "Firstly, twelve is very young.", "x": "Ten eerste is twaalf erg jong."},
+     {"en": "The advice was too low, though.", "x": "Het advies was echter te laag."},
+     {"en": "In addition, many children develop later.", "x": "Daarnaast ontwikkelen veel kinderen zich later."},
+     {"en": "All in all, it is a good system.", "x": "Al met al is het een goed systeem."},
+     {"en": "Village schools, on the other hand, are small.", "x": "Dorpsscholen zijn daarentegen klein.", "alts": ["Daarentegen zijn dorpsscholen klein."]},
+     {"en": "According to the inspectorate, the test is fair.", "x": "Volgens de inspectie is de toets eerlijk.", "alts": ["De toets is volgens de inspectie eerlijk."]},
+     {"en": "That is not the whole story, though.", "x": "Dat is echter niet het hele verhaal."},
+     {"en": "In summary, you can say that the choice comes too early.", "x": "Samenvattend kun je zeggen dat de keuze te vroeg komt."}
+    ]},
+    {"kind": "gap", "title": "Signal words", "help": "Fill in a signal word: bijvoorbeeld, daarentegen, daarnaast, daarom, doordat, echter, kortom or ten eerste.", "items": [
+     {"q": "___ is twaalf jaar erg jong om te kiezen.", "x": "Ten eerste", "en": "Firstly, twelve is very young to choose.", "why": "Listing: ten eerste."},
+     {"q": "Veel kinderen ontwikkelen zich later. Mijn zus kreeg ___ een vmbo-advies en is nu arts.", "x": "bijvoorbeeld", "en": "Many children develop later. My sister, for example, got a vmbo recommendation and is now a doctor.", "why": "An example: bijvoorbeeld."},
+     {"q": "Het advies was ___ te laag, zei de leerkracht later.", "x": "echter", "en": "The advice was too low, though, the teacher said later.", "why": "A contrast after the verb: echter."},
+     {"q": "De doorstroomtoets is voor iedereen hetzelfde. ___ kost hij weinig tijd.", "x": "Daarnaast", "alts": ["Bovendien"], "en": "The national test is the same for everyone. Besides, it takes little time.", "why": "A second point: daarnaast."},
+     {"q": "Mijn zoon houdt van sport. Mijn dochter leest ___ liever een boek.", "x": "daarentegen", "en": "My son loves sport. My daughter, on the other hand, would rather read a book.", "why": "Two things set against each other: daarentegen."},
+     {"q": "___ haar Nederlands nog zwak was, kreeg ze een laag advies.", "x": "Doordat", "alts": ["Omdat"], "en": "Because her Dutch was still weak, she got a low recommendation.", "why": "A cause: doordat, verb last."},
+     {"q": "___, het systeem werkt voor veel kinderen, maar niet voor iedereen.", "x": "Kortom", "en": "In short, the system works for many children, but not for everyone.", "why": "A conclusion with a comma: kortom."},
+     {"q": "Ze kreeg een laag advies. ___ ging ze naar het vmbo.", "x": "Daarom", "alts": ["Dus", "Daardoor"], "en": "She got a low recommendation. So she went to vmbo.", "why": "A result: daarom, then the verb."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "The test, however, was easy.", "x": "De toets was echter makkelijk.", "alts": ["De toets was echter gemakkelijk.", "De toets echter was makkelijk.", "De toets echter was gemakkelijk."], "why": "Echter not first."},
+     {"en": "Firstly, the children are too young.", "x": "Ten eerste zijn de kinderen te jong.", "why": "Ten eerste, then the verb."},
+     {"en": "All in all, I am satisfied.", "x": "Al met al ben ik tevreden.", "why": "Al met al, then the verb."},
+     {"en": "According to the teacher, she can do more.", "x": "Volgens de leerkracht kan ze meer.", "alts": ["Volgens de leerkracht kan zij meer.", "Volgens de leraar kan ze meer.", "Volgens de juf kan ze meer.", "Volgens de lerares kan ze meer."], "why": "Volgens ..., then the verb."},
+     {"en": "Every paragraph begins with a key sentence.", "x": "Elke alinea begint met een kernzin.", "alts": ["Iedere alinea begint met een kernzin."], "why": "De kernzin."},
+     {"en": "In short, the choice comes too early.", "x": "Kortom, de keuze komt te vroeg.", "alts": ["Kortom: de keuze komt te vroeg.", "Kortom, de keus komt te vroeg."], "why": "Kortom with a comma."},
+     {"en": "Put a blank line between the paragraphs.", "x": "Zet een witregel tussen de alinea's.", "alts": ["Laat een witregel tussen de alinea's.", "Zet een witregel tussen de alinea's in."], "why": "De witregel."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write a paragraph of four or five sentences on this point: 'In een kleine klas leer je meer.' Start with a key sentence, give an example, and end with kortom or al met al.", "checks": [
+      {"label": "An example: bijvoorbeeld or zo", "type": "regex", "pattern": "bijvoorbeeld|\\bzo\\b"},
+      {"label": "An ending: kortom, al met al or samenvattend", "type": "regex", "pattern": "kortom|al met al|samenvattend"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "In een kleine klas leer je meer, omdat de leerkracht tijd heeft voor iedereen. Op mijn eerste school zaten we bijvoorbeeld met veertien kinderen in de klas. De juf zag meteen wie iets niet begreep. Op de middelbare school zaten we daarentegen met dertig, en daar viel ik niet op. Kortom, hoe kleiner de klas, des te meer leer je."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-06-l4",
+   "title": "Text craft: the reasoned essay (het betoog)",
+   "canDo": "Plan, write and check an argumentative essay: a thesis, arguments, a counter-argument answered, a conclusion.",
+   "intro": "The two opinion texts of the exam, the plan of a betoog, how to support, refute and qualify a point, and a list to check your text against.",
+   "words": [
+    {"x": "het betoog (betogen)", "en": "argumentative text, argument"},
+    {"x": "betogend", "en": "argumentative"},
+    {"x": "beschouwend", "en": "reflective"},
+    {"x": "de beschouwing (beschouwingen)", "en": "reflective essay, reflection"},
+    {"x": "de afweging (afwegingen)", "en": "weighing up, consideration"},
+    {"x": "de onderbouwing", "en": "support, substantiation"},
+    {"x": "onderbouwen (onderbouwde, onderbouwd)", "en": "to support, substantiate"},
+    {"x": "weerleggen (weerlegde, weerlegd)", "en": "to refute"},
+    {"x": "de nuance (nuances)", "en": "nuance"},
+    {"x": "nuanceren", "en": "to qualify, nuance"},
+    {"x": "de overtuigingskracht", "en": "persuasiveness"},
+    {"x": "de redenering (redeneringen)", "en": "reasoning"},
+    {"x": "de tegenwerping (tegenwerpingen)", "en": "objection"},
+    {"x": "een stelling verdedigen", "en": "to defend a thesis"},
+    {"x": "tegenstanders zeggen dat", "en": "opponents say that"},
+    {"x": "dat is waar, maar", "en": "that is true, but"},
+    {"x": "in veel gevallen", "en": "in many cases"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Two opinion texts"},
+    {"t": "table", "head": ["Text", "English", "What it does"], "rows": [
+     ["de beschouwing", "reflective essay", "weighs both sides and may end without a firm choice: Enerzijds ..., anderzijds ... Al met al ..."],
+     ["het betoog", "argumentative essay", "defends one stelling with arguments, answers the strongest counter-argument and ends with the stelling again"]
+    ], "targetCols": [0]},
+    {"t": "h", "text": "The plan of a betoog"},
+    {"t": "list", "items": [
+     "Title",
+     "Introduction: the subject, and your stelling in one sentence: <i>Kinderen moeten niet op hun twaalfde hoeven te kiezen.</i>",
+     "Paragraph 1: an argument with an example",
+     "Paragraph 2: a second argument",
+     "Paragraph 3: the counter-argument and why it is weaker: <i>Tegenstanders zeggen dat ... Dat is waar, maar ...</i>",
+     "Conclusion: the stelling again, and a proposal"
+    ]},
+    {"t": "p", "html": "A betoog for the exam is 250 to 350 words. Write the stelling itself; <i>Ik ga betogen dat ...</i> is heavy."},
+    {"t": "h", "text": "Support, refute, qualify"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["onderbouwen", "to support a point with a fact, an example or a source"],
+     ["weerleggen", "to refute a counter-argument, without mocking it"],
+     ["nuanceren", "to qualify a point: niet altijd, in veel gevallen, vaak"]
+    ], "targetCols": [0]},
+    {"t": "ex", "items": [
+     {"x": "Uit onderzoek blijkt dat veel kinderen zich na hun twaalfde nog sterk ontwikkelen.", "en": "Research shows that many children still develop a great deal after twelve."},
+     {"x": "Tegenstanders zeggen dat sterke leerlingen zich dan vervelen. Dat is waar, maar een goede leerkracht geeft hun extra werk.", "en": "Opponents say that strong pupils then get bored. That is true, but a good teacher gives them extra work."},
+     {"x": "In veel gevallen klopt het advies.", "en": "In many cases the advice is right."},
+     {"x": "Een vroege keuze is niet altijd slecht.", "en": "An early choice is not always bad."}
+    ]},
+    {"t": "h", "text": "Check before you hand in"},
+    {"t": "list", "items": [
+     "One point a paragraph, and a signal word at each step",
+     "The verb next after every opening signal word: <i>Ten eerste is ...</i>",
+     "The verb last in every subclause: <i>dat het goed werkt</i>",
+     "<i>Er</i> where it belongs, and <i>het</i> not dropped: <i>maar het werkt niet</i>",
+     "t and d: <i>ik vind, hij vindt, hij vond, gevonden</i>"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ten eerste kinderen zijn te jong</i> is wrong: <i>Ten eerste zijn kinderen te jong</i>.<br><i>Tegenstanders zeggen dat het werkt goed</i> is wrong: <i>Tegenstanders zeggen dat het goed werkt</i>."}
+   ],
+   "rules": [
+    "Beschouwing: both sides, may end open. Betoog: one stelling, defended",
+    "Betoog: introduction with the stelling, two arguments, the counter-argument answered, conclusion",
+    "Support with a fact, an example or a source; qualify with niet altijd, in veel gevallen, vaak",
+    "Tegenstanders zeggen dat ... Dat is waar, maar ..."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Wat vindt de schrijver van de toets?", "en": "What does the writer think of the test?", "x": "Tegenstanders zeggen dat de toets eerlijk is. Dat is waar, maar een toets meet maar één dag.", "options": ["De toets zegt niet alles.", "De toets is oneerlijk.", "De toets moet vaker worden gedaan."], "optionsEn": ["The test doesn't tell you everything.", "The test is unfair.", "The test should be done more often."], "answer": 0, "why": "Dat is waar, maar: the writer answers the point."},
+     {"q": "Klopt het advies altijd?", "en": "Is the advice always right?", "x": "In veel gevallen klopt het advies, maar niet altijd.", "options": ["Ja.", "Bijna nooit.", "Meestal wel."], "optionsEn": ["Yes.", "Hardly ever.", "Usually."], "answer": 2, "why": "In veel gevallen = in many cases."},
+     {"q": "Which text weighs both sides and may end without a firm choice?", "options": ["een betoog", "een beschouwing", "een stelling"], "answer": 1, "why": "Een beschouwing is reflective."},
+     {"q": "Waarmee steunt de schrijver zijn stelling?", "en": "What does the writer back up his thesis with?", "x": "De schrijver onderbouwt zijn stelling met cijfers van de inspectie.", "options": ["met cijfers", "met een verhaal over zijn zoon", "met de woorden van een leerkracht"], "optionsEn": ["with figures", "with a story about his son", "with a teacher's words"], "answer": 0, "why": "Onderbouwen met cijfers."},
+     {"q": "Wat bedoelt de schrijver?", "en": "What does the writer mean?", "x": "Een vroege keuze is niet altijd slecht.", "options": ["Een vroege keuze is altijd goed.", "Een vroege keuze is altijd slecht.", "Een vroege keuze is soms goed."], "optionsEn": ["An early choice is always good.", "An early choice is always bad.", "An early choice is sometimes good."], "answer": 2, "why": "Niet altijd qualifies the point."},
+     {"q": "Which one is right?", "options": ["Ten eerste kinderen zijn te jong.", "Ten eerste zijn kinderen te jong.", "Ten eerste zijn te jong kinderen."], "answer": 1, "why": "Ten eerste first: the verb next."},
+     {"q": "Which one is right?", "options": ["Tegenstanders zeggen dat het goed werkt.", "Tegenstanders zeggen dat het werkt goed.", "Tegenstanders zeggen het dat goed werkt."], "answer": 0, "why": "Verb last after dat."}
+    ]},
+    {"kind": "gap", "title": "Phrases for an argument", "help": "Fill in the missing word.", "items": [
+     {"q": "Tegenstanders ___ dat kinderen een duidelijke keuze nodig hebben.", "x": "zeggen", "en": "Opponents say that children need a clear choice.", "why": "Tegenstanders zeggen dat."},
+     {"q": "Dat is ___, maar een kind van twaalf verandert nog veel.", "x": "waar", "en": "That is true, but a child of twelve still changes a lot.", "why": "Dat is waar, maar."},
+     {"q": "In veel ___ klopt het advies van de leerkracht.", "x": "gevallen", "en": "In many cases the teacher's advice is right.", "why": "In veel gevallen."},
+     {"q": "Een goede schrijver ___ zijn stelling met feiten en voorbeelden.", "x": "onderbouwt", "en": "A good writer supports his thesis with facts and examples.", "why": "Hij onderbouwt: stem + t."},
+     {"q": "Ze probeerde het tegenargument te ___ met cijfers.", "x": "weerleggen", "en": "She tried to refute the counter-argument with figures.", "why": "Te + infinitive."},
+     {"q": "Het is niet zwart-wit; je moet je mening ___.", "x": "nuanceren", "en": "It isn't black and white; you have to qualify your opinion.", "why": "Nuanceren = to qualify."},
+     {"q": "In het debat moest ze haar stelling ___ tegen drie tegenstanders.", "x": "verdedigen", "en": "In the debate she had to defend her thesis against three opponents.", "why": "Een stelling verdedigen."},
+     {"q": "Zijn betoog had weinig ___: niemand was overtuigd.", "x": "overtuigingskracht", "en": "His essay wasn't very persuasive: nobody was convinced.", "why": "De overtuigingskracht."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "Opponents say that the test is fair.", "x": "Tegenstanders zeggen dat de toets eerlijk is.", "why": "Verb last after dat."},
+     {"en": "That is true, but it does not apply to every child.", "x": "Dat is waar, maar het geldt niet voor elk kind.", "alts": ["Dat is waar, maar het geldt niet voor ieder kind.", "Dat is waar, maar dat geldt niet voor elk kind.", "Dat is waar, maar dat geldt niet voor ieder kind."], "why": "Het not dropped after maar."},
+     {"en": "In many cases the advice is right.", "x": "In veel gevallen klopt het advies.", "alts": ["Het advies klopt in veel gevallen.", "In veel gevallen is het advies juist.", "In veel gevallen is het advies goed."], "why": "In veel gevallen, then the verb."},
+     {"en": "She defended her thesis well.", "x": "Ze verdedigde haar stelling goed.", "alts": ["Zij verdedigde haar stelling goed.", "Ze heeft haar stelling goed verdedigd.", "Zij heeft haar stelling goed verdedigd."], "why": "Een stelling verdedigen."},
+     {"en": "Support every argument with an example.", "x": "Onderbouw elk argument met een voorbeeld.", "alts": ["Onderbouw ieder argument met een voorbeeld."], "why": "Onderbouwen met."},
+     {"en": "His reasoning is not clear.", "x": "Zijn redenering is niet duidelijk.", "alts": ["Zijn redenering is onduidelijk."], "why": "De redenering."}
+    ]},
+    {"kind": "fix", "title": "A pupil's essay", "help": "Part of a betoog by a pupil in havo 4. Each line has one mistake. Put it right.", "items": [
+     {"bad": "Kinderen in Nederland moet op hun twaalfde kiezen tussen vmbo, havo en vwo.", "x": "Kinderen in Nederland moeten op hun twaalfde kiezen tussen vmbo, havo en vwo.", "en": "Children in the Netherlands have to choose between vmbo, havo and vwo at twelve.", "why": "Kinderen: plural, moeten."},
+     {"bad": "Ik vind dat die keuze komt te vroeg.", "x": "Ik vind dat die keuze te vroeg komt.", "en": "I think that choice comes too early.", "why": "Verb last after dat."},
+     {"bad": "Ten eerste veel kinderen ontwikkelen zich pas later.", "x": "Ten eerste ontwikkelen veel kinderen zich pas later.", "en": "Firstly, many children only develop later.", "why": "Ten eerste first: the verb next."},
+     {"bad": "Mijn broer krijgde bijvoorbeeld een vmbo-advies, maar hij is nu student aan de universiteit.", "x": "Mijn broer kreeg bijvoorbeeld een vmbo-advies, maar hij is nu student aan de universiteit.", "en": "My brother, for example, got a vmbo recommendation, but he is now a student at university.", "why": "Krijgen, kreeg."},
+     {"bad": "Hij heeft wel twee jaar langer over gedaan.", "x": "Hij heeft er wel twee jaar langer over gedaan.", "en": "It did take him two years longer, though.", "why": "Ergens over doen: er is needed."},
+     {"bad": "Daarnaast hangt het advies vaak van de ouders.", "x": "Daarnaast hangt het advies vaak af van de ouders.", "alts": ["Daarnaast hangt het advies vaak van de ouders af."], "en": "Besides, the advice often depends on the parents.", "why": "Afhangen van: af is needed."},
+     {"bad": "Kinderen van wie de ouders hebben gestudeerd, krijgen vaker een hoge advies.", "x": "Kinderen van wie de ouders hebben gestudeerd, krijgen vaker een hoog advies.", "alts": ["Kinderen van wie de ouders gestudeerd hebben, krijgen vaker een hoog advies."], "en": "Children whose parents went to university get a high recommendation more often.", "why": "Een + het word: hoog, without -e."},
+     {"bad": "Tegenstanders zeggen dat het systeem goed werkt, omdat de schooluitval heeft gedaald.", "x": "Tegenstanders zeggen dat het systeem goed werkt, omdat de schooluitval is gedaald.", "alts": ["Tegenstanders zeggen dat het systeem goed werkt, omdat de schooluitval gedaald is."], "en": "Opponents say that the system works well, because early school leaving has fallen.", "why": "Dalen takes zijn."},
+     {"bad": "Dat is waar, maar komt niet door de vroege keuze.", "x": "Dat is waar, maar het komt niet door de vroege keuze.", "alts": ["Dat is waar, maar dat komt niet door de vroege keuze."], "en": "That is true, but it isn't because of the early choice.", "why": "Het is not dropped."},
+     {"bad": "Kortom, ik vindt dat kinderen beter pas op hun vijftiende kunnen kiezen.", "x": "Kortom, ik vind dat kinderen beter pas op hun vijftiende kunnen kiezen.", "en": "In short, I think children would do better to choose at fifteen.", "why": "Ik vind, without t."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write the introduction to a betoog, three or four sentences, on a stelling of your own about school or work. Give the stelling in one sentence, without 'Ik ga betogen dat'.", "checks": [
+      {"label": "A clear view: vind, denk, moet, zou moeten", "type": "regex", "pattern": "\\b(vind|denk|moet|moeten|zou|zouden)\\b"},
+      {"label": "No 'ik ga betogen'", "type": "regex", "pattern": "^(?![\\s\\S]*ik ga betogen)"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Steeds meer kinderen krijgen na school bijles. Ouders betalen daar soms honderden euro's per maand voor. Toch vind ik dat bijles niet nodig zou moeten zijn: een goede school geeft ieder kind wat het nodig heeft."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-06-story",
+   "title": "A bend in the sand",
+   "band": "B2",
+   "recap": "The draft decision for the side channel is open for written views until 23 December. Gert has taken a lawyer, and he and Bas have quarrelled; Kees's written view, which he wrote in the attic with Yara and Clare, has gone to the water board. On the evening of Sunday 21 November Bas stood at Willemien's door in the Appelstraat in Deventer and asked for Clare and whether anyone knew of a room.",
+   "cast": [
+    ["Clare", "a furniture maker, runs Werkplaats Vos with Joost; lodges at Willemien's"],
+    ["Bas Wolters", "25, Gert's son, works on water for an engineering firm"],
+    ["Willemien", "Clare's landlady in the Appelstraat"],
+    ["Kees Dekker", "86, the old cabinetmaker; his house is in the plan"],
+    ["Yara Haddad", "31, a historian at the museum in Zutphen"],
+    ["Fenna", "8, Joost's daughter"]
+   ],
+   "gloss": [
+    {"x": "de voorkamer", "en": "front room"},
+    {"x": "de kubieke meter", "en": "cubic metre"},
+    {"x": "de seconde (seconden)", "en": "second"},
+    {"x": "het schrift (schriften)", "en": "notebook"},
+    {"x": "het etiket (etiketten)", "en": "label"},
+    {"x": "de leuning", "en": "handrail"},
+    {"x": "de lerares", "en": "teacher (a woman)"},
+    {"x": "de erwtensoep", "en": "pea soup"},
+    {"x": "een jaar overdoen (deed over)", "en": "to repeat a year"},
+    {"x": "bovenop", "en": "on top of"},
+    {"x": "scheppen (schepte)", "en": "to ladle, to scoop"},
+    {"x": "de bak (bakken)", "en": "tray, container"},
+    {"x": "de juf", "en": "(woman) teacher, in primary school"},
+    {"x": "de kan (kannen)", "en": "jug"},
+    {"x": "schuin", "en": "at a slant"},
+    {"x": "met de armen over elkaar", "en": "with arms folded"},
+    {"x": "de uiterwaarden", "en": "river meadows (between the river and the dyke)"},
+    {"x": "het potlood (potloden)", "en": "pencil"}
+   ],
+   "paras": [
+    [
+     {"x": "Bas sliep nu al bijna een week op de oude bank in de voorkamer van Willemien.", "en": "Bas had been sleeping on the old sofa in Willemien's front room for almost a week now."},
+     {"x": "Een kamer had ze niet voor hem: boven woonden Clare en Noor al.", "en": "She didn't have a room for him: Clare and Noor already lived upstairs."},
+     {"x": "Die bank is ouder dan jij, maar hij houdt het nog wel.", "en": "That sofa is older than you, but it'll hold out a while yet.", "s": "Willemien"},
+     {"x": "Huur wilde ze niet, dus betaalde Bas op zijn eigen manier: hij deed de boodschappen, waste elke avond af en repareerde de kraan in de keuken, die al jaren lekte.", "en": "She didn't want rent, so Bas paid in his own way: he did the shopping, washed up every evening and mended the kitchen tap, which had been dripping for years."},
+     {"x": "Als Noor naar bed was, bleven ze nog lang aan tafel zitten en praatten ze over de rivier.", "en": "When Noor had gone to bed, they stayed at the table for a long time and talked about the river."},
+     {"x": "Willemien wist nog hoe hoog de IJssel in 1995 had gestaan; Bas wist hoeveel kubieke meter water er elke seconde langs Deventer stroomde.", "en": "Willemien remembered how high the IJssel had been in 1995; Bas knew how many cubic metres of water flowed past Deventer every second."},
+     {"x": "Over zijn vader praatte hij niet.", "en": "He didn't talk about his father."}
+    ],
+    [
+     {"x": "Op zaterdag 27 november zat Yara weer op de zolder van Kees, tussen de dozen met schriften.", "en": "On Saturday 27 November Yara sat in Kees's attic again, among the boxes of notebooks."},
+     {"x": "Ze gaf elk schrift een nummer en een etiket.", "en": "She gave each notebook a number and a label."},
+     {"x": "Kees kwam met twee koppen thee de trap op, langzaam, met één hand aan de leuning.", "en": "Kees came up the stairs with two cups of tea, slowly, with one hand on the rail."},
+     {"x": "Wil je er suiker in, Yara?", "en": "Do you want sugar in it, Yara?", "s": "Kees"},
+     {"x": "Ze keek op.", "en": "She looked up."},
+     {"x": "U zei je.", "en": "You said je.", "s": "Yara"},
+     {"x": "Het werd tijd. En dan zeg jij voortaan ook Kees.", "en": "It was about time. And from now on you say Kees too.", "s": "Kees"},
+     {"x": "Yara lachte.", "en": "Yara laughed."},
+     {"x": "Dat ging sneller dan bij mijn eerste lerares Nederlands. Die noemde me een half jaar lang Sara.", "en": "That was quicker than with my first Dutch teacher. She called me Sara for half a year.", "s": "Yara"}
+    ],
+    [
+     {"x": "Clare was die ochtend gekomen om de post van Kees door te nemen, en om één uur aten ze met z'n drieën erwtensoep in de keuken.", "en": "Clare had come that morning to go through Kees's post, and at one o'clock the three of them ate pea soup in the kitchen."},
+     {"x": "Clare vroeg hoe het was geweest om op je twaalfde in een nieuw land naar school te gaan.", "en": "Clare asked what it had been like to go to school in a new country at twelve."},
+     {"x": "Het eerste jaar zat ik in een schakelklas. Ik sprak noch Nederlands noch Engels, alleen Arabisch.", "en": "The first year I was in a bridging class. I spoke neither Dutch nor English, only Arabic.", "s": "Yara"},
+     {"x": "Daarna kreeg ik een vmbo-advies. Niet omdat ik dom was, maar omdat mijn Nederlands nog zwak was.", "en": "After that I got a vmbo recommendation. Not because I was stupid, but because my Dutch was still weak.", "s": "Yara"},
+     {"x": "Dus ging ik naar het vmbo, toen naar de havo, waar ik een jaar moest overdoen, en toen naar het vwo. Pas op mijn tweeëntwintigste begon ik aan de universiteit, met geschiedenis.", "en": "So I went to vmbo, then to havo, where I had to repeat a year, and then to vwo. I only started university at twenty-two, in history.", "s": "Yara"},
+     {"x": "Elke stap was een diploma bovenop het vorige.", "en": "Every step was a diploma on top of the last one.", "s": "Yara"},
+     {"x": "Clare vroeg of ze daar nooit boos over was geweest.", "en": "Clare asked whether she had never been angry about it."},
+     {"x": "Boos? Nee. Alleen moe. Zowel mijn ouders als mijn leraren zeiden steeds: nog één jaar.", "en": "Angry? No. Just tired. Both my parents and my teachers kept saying: one more year.", "s": "Yara"},
+     {"x": "Kees zei niets en schepte nog wat soep in haar kom.", "en": "Kees said nothing and ladled some more soup into her bowl."}
+    ],
+    [
+     {"x": "Op donderdag 2 december gaf Bas een gastles over rivieren in groep 5, de klas van Fenna; Joost had het geregeld.", "en": "On Thursday 2 December Bas gave a guest lesson about rivers in group 5, Fenna's class; Joost had arranged it."},
+     {"x": "Hij had een grote bak zand meegenomen en een kan water.", "en": "He had brought a big tray of sand and a jug of water."},
+     {"x": "Hij zette de bak een beetje schuin, en de kinderen mochten om de beurt water op het zand gieten.", "en": "He tilted the tray a little, and the children were allowed to pour water onto the sand in turn."},
+     {"x": "Het water zocht zelf zijn weg, eerst recht naar beneden en daarna in bochten.", "en": "The water found its own way, straight down at first and then in bends."},
+     {"x": "Zo maakt een rivier zijn eigen bedding.", "en": "That's how a river makes its own bed.", "s": "Bas"},
+     {"x": "Fenna keek met haar armen over elkaar naar het water.", "en": "Fenna watched the water with her arms folded."},
+     {"x": "Zo loopt hij niet.", "en": "That's not how it goes.", "s": "Fenna"},
+     {"x": "Ze liep naar de oude kaart aan de muur van het lokaal, een kaart van de IJssel tussen Deventer en Zutphen zoals hij vroeger liep, met een grote bocht die er nu niet meer is.", "en": "She went to the old map on the classroom wall, a map of the IJssel between Deventer and Zutphen as it used to run, with a big bend that isn't there any more."},
+     {"x": "De kaart hing er al zo lang dat niemand er nog naar keek.", "en": "The map had hung there so long that nobody looked at it any more."},
+     {"x": "Met haar vinger trok Fenna een nieuwe lijn door het zand, precies zoals op de kaart, en toen Bas water goot, volgde het haar bocht.", "en": "With her finger Fenna drew a new line through the sand, exactly as on the map, and when Bas poured water, it followed her bend."},
+     {"x": "Niet alleen de kinderen klapten, maar ook de juf.", "en": "Not only the children clapped, but the teacher too."}
+    ],
+    [
+     {"x": "Na school kwam Fenna naar de werkplaats, waar haar vader nog aan het werk was.", "en": "After school Fenna came to the workshop, where her father was still at work."},
+     {"x": "Ze had de rivier ook op papier getekend, met blauw potlood, en ze liet de tekening trots aan Clare zien.", "en": "She had drawn the river on paper too, in blue pencil, and she proudly showed the drawing to Clare."},
+     {"x": "Clare keek lang naar de bocht.", "en": "Clare looked at the bend for a long time."},
+     {"x": "Toen pakte ze haar telefoon en zocht de foto die ze in september had gemaakt: de laatste bladzijde van het schrift van 1926.", "en": "Then she took out her phone and looked for the photo she had taken in September: the last page of the notebook of 1926."},
+     {"x": "Ze legde de telefoon naast de tekening.", "en": "She laid the phone next to the drawing."},
+     {"x": "De bocht van Fenna liep door de uiterwaarden, precies waar de vader van Kees zijn lijn in potlood had getrokken.", "en": "Fenna's bend ran through the river meadows exactly where Kees's father had drawn his pencil line."},
+     {"x": "Waarom kijk je zo?", "en": "Why are you looking like that?", "s": "Fenna"},
+     {"x": "Omdat jij net iets hebt getekend wat een man honderd jaar geleden ook al wist.", "en": "Because you've just drawn something that a man already knew a hundred years ago.", "s": "Clare"}
+    ]
+   ],
+   "questions": [
+    {"q": "Waarom slaapt Bas op de bank?", "en": "Why is Bas sleeping on the sofa?", "options": ["Hij vindt de bank fijner dan een bed.", "Willemien heeft geen kamer vrij.", "Noor slaapt in zijn kamer."], "optionsEn": ["He likes the sofa better than a bed.", "Willemien has no room free.", "Noor is sleeping in his room."], "answer": 1},
+    {"q": "Hoe betaalt Bas voor zijn plek?", "en": "How does Bas pay for his place?", "options": ["met boodschappen en werk in huis", "met huur", "met lessen voor Willemien"], "optionsEn": ["with shopping and jobs in the house", "with rent", "with lessons for Willemien"], "answer": 0},
+    {"q": "Waarom keek Yara op toen Kees met de thee kwam?", "en": "Why did Yara look up when Kees came with the tea?", "options": ["Hij had geen suiker.", "Hij viel bijna van de trap.", "Hij zei je tegen haar."], "optionsEn": ["He had no sugar.", "He nearly fell down the stairs.", "He said je to her."], "answer": 2},
+    {"q": "Hoe noemde de eerste lerares van Yara haar een half jaar lang?", "en": "What did Yara's first teacher call her for half a year?", "accept": ["Sara"]},
+    {"q": "Waarom kreeg Yara een vmbo-advies?", "en": "Why did Yara get a vmbo recommendation?", "options": ["Ze wilde zelf graag naar het vmbo.", "Haar Nederlands was nog zwak.", "Ze was niet slim genoeg."], "optionsEn": ["She herself really wanted to go to vmbo.", "Her Dutch was still weak.", "She wasn't clever enough."], "answer": 1},
+    {"q": "Hoe oud was Yara toen ze aan de universiteit begon?", "en": "How old was Yara when she started university?", "accept": ["tweeëntwintig", "22", "22 jaar", "tweeëntwintig jaar"]},
+    {"q": "Klopt het dat Yara boos is over haar weg door de school?", "en": "Is it true that Yara is angry about her route through school?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 1},
+    {"q": "Wat vond Fenna van de weg van het water in de bak?", "en": "What did Fenna think of the way the water went in the tray?", "options": ["Die klopte niet met de oude kaart.", "Die was mooi.", "Die was te kort."], "optionsEn": ["It didn't match the old map.", "It was beautiful.", "It was too short."], "answer": 0},
+    {"q": "Wat zag Clare toen ze de foto naast de tekening legde?", "en": "What did Clare see when she laid the photo next to the drawing?", "options": ["Fenna had de bocht op de verkeerde plek getekend.", "Het schrift was van 1995.", "De bocht liep waar de lijn van 1926 liep."], "optionsEn": ["Fenna had drawn the bend in the wrong place.", "The notebook was from 1995.", "The bend ran where the 1926 line ran."], "answer": 2}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-06-t1",
+   "title": "A letter to the parents of group 5",
+   "band": "B2",
+   "gloss": [
+    {"x": "de verzorger (verzorgers)", "en": "carer, guardian"},
+    {"x": "het waterbeheer", "en": "water management"},
+    {"x": "het ingenieursbureau", "en": "engineering firm"},
+    {"x": "de excursie (excursies)", "en": "school trip, outing"},
+    {"x": "meegeven (gaf mee)", "en": "to give (someone) to take along"},
+    {"x": "de begeleider (begeleiders)", "en": "adult who goes along, supervisor"},
+    {"x": "het hesje (hesjes)", "en": "high-visibility vest"},
+    {"x": "het strookje (strookjes)", "en": "slip, tear-off form"},
+    {"x": "stormen", "en": "to blow a gale"}
+   ],
+   "paras": [
+    [
+     {"x": "Basisschool De Wilg, Deventer", "en": "De Wilg Primary School, Deventer"},
+     {"x": "Deventer, 22 november 2027", "en": "Deventer, 22 November 2027"},
+     {"x": "Aan de ouders en verzorgers van groep 5", "en": "To the parents and carers of group 5"}
+    ],
+    [
+     {"x": "Beste ouders en verzorgers,", "en": "Dear parents and carers,"}
+    ],
+    [
+     {"x": "Dit schooljaar werken we in groep 5 aan het project Water in onze stad.", "en": "This school year group 5 is working on the project Water in Our Town."},
+     {"x": "Daarom krijgen de kinderen op donderdag 2 december een gastles over rivieren van Bas Wolters.", "en": "So on Thursday 2 December the children will have a guest lesson about rivers from Bas Wolters."},
+     {"x": "Hij heeft waterbeheer gestudeerd en werkt voor een ingenieursbureau.", "en": "He studied water management and works for an engineering firm."},
+     {"x": "Hij neemt een bak met zand mee, zodat de kinderen zelf kunnen zien hoe een rivier zijn weg zoekt.", "en": "He's bringing a tray of sand, so that the children can see for themselves how a river finds its way."},
+     {"x": "Aan het eind van de les mogen de kinderen ook zelf een rivier maken.", "en": "At the end of the lesson the children may make a river themselves too."}
+    ],
+    [
+     {"x": "Op woensdag 8 december maken we een excursie naar de uiterwaarden aan de overkant van de IJssel.", "en": "On Wednesday 8 December we're going on a trip to the river meadows on the other side of the IJssel."},
+     {"x": "We lopen met de hele groep over de Wilhelminabrug, en Bas Wolters gaat mee om te vertellen over hoog water.", "en": "The whole group will walk over the Wilhelmina Bridge, and Bas Wolters is coming along to talk about high water."},
+     {"x": "Onderweg doen de kinderen opdrachten: ze meten hoe snel het water stroomt en zoeken sporen van het hoge water van vorige winter.", "en": "On the way the children will do tasks: they'll measure how fast the water flows and look for traces of last winter's high water."},
+     {"x": "We vertrekken om 8.45 uur van school en zijn om 12.00 uur weer terug.", "en": "We leave school at 8.45 and will be back at 12.00."},
+     {"x": "De excursie gaat door, tenzij het hard regent of stormt; u hoort dat dan uiterlijk dinsdagavond via de app van de school.", "en": "The trip will go ahead unless there's heavy rain or a storm; you'll hear by Tuesday evening at the latest through the school app."}
+    ],
+    [
+     {"x": "Meenemen: laarzen of oude schoenen die vies mogen worden, warme kleren, een regenjas en iets te eten en te drinken voor de pauze.", "en": "To bring: boots or old shoes that may get dirty, warm clothes, a raincoat and something to eat and drink for the break."},
+     {"x": "Graag ook een tas met droge sokken meegeven.", "en": "Please also send a bag with dry socks."}
+    ],
+    [
+     {"x": "Zowel de kinderen als de begeleiders dragen een geel hesje, zodat we elkaar goed kunnen zien.", "en": "Both the children and the adults coming along will wear a yellow vest, so that we can see each other clearly."},
+     {"x": "We zoeken nog drie ouders die willen meelopen als begeleider.", "en": "We're still looking for three parents who'd like to come along as supervisors."},
+     {"x": "Wilt u meelopen, vul dat dan in op het strookje.", "en": "If you'd like to come along, please put that on the slip."},
+     {"x": "Uw kind mag alleen mee, mits wij het strookje hieronder uiterlijk vrijdag 3 december terug hebben.", "en": "Your child may only come provided that we have the slip below back by Friday 3 December at the latest."}
+    ],
+    [
+     {"x": "Met vriendelijke groet,", "en": "Kind regards,"},
+     {"x": "Dewi Kroeze, leerkracht groep 5", "en": "Dewi Kroeze, group 5 teacher"}
+    ],
+    [
+     {"x": "Strookje: inleveren uiterlijk vrijdag 3 december", "en": "Slip: hand in by Friday 3 December at the latest"},
+     {"x": "Naam van het kind:", "en": "Name of the child:"},
+     {"x": "Mijn kind mag mee naar de uiterwaarden: ja of nee.", "en": "My child may come to the river meadows: yes or no."},
+     {"x": "Ik wil meelopen als begeleider: ja of nee.", "en": "I'd like to come along as a supervisor: yes or no."},
+     {"x": "Handtekening van ouder of verzorger:", "en": "Signature of parent or carer:"}
+    ]
+   ],
+   "questions": [
+    {"q": "Wanneer is de gastles?", "en": "When is the guest lesson?", "accept": ["op donderdag 2 december", "donderdag 2 december", "2 december", "op 2 december", "donderdag"]},
+    {"q": "Wat neemt Bas mee naar de klas?", "en": "What is Bas bringing to the class?", "options": ["een kaart van de IJssel", "een bak met zand", "een boot"], "optionsEn": ["a map of the IJssel", "a tray of sand", "a boat"], "answer": 1},
+    {"q": "Hoe komen de kinderen bij de uiterwaarden?", "en": "How do the children get to the river meadows?", "options": ["lopend", "met de bus", "op de fiets"], "optionsEn": ["on foot", "by bus", "by bike"], "answer": 0},
+    {"q": "Hoe laat zijn de kinderen terug op school?", "en": "What time are the children back at school?", "accept": ["om 12.00 uur", "12.00 uur", "12.00", "om twaalf uur", "twaalf uur", "12 uur", "om 12 uur"]},
+    {"q": "Wat gebeurt er als het hard regent?", "en": "What happens if it rains hard?", "options": ["De kinderen nemen een regenjas mee.", "De kinderen blijven op de brug.", "De excursie gaat niet door."], "optionsEn": ["The children take a raincoat.", "The children stay on the bridge.", "The trip doesn't go ahead."], "answer": 2},
+    {"q": "Wat moeten de ouders in een tas meegeven?", "en": "What should the parents send in a bag?", "options": ["een regenjas", "droge sokken", "geld"], "optionsEn": ["a raincoat", "dry socks", "money"], "answer": 1},
+    {"q": "Wanneer mag een kind niet mee?", "en": "When may a child not come?", "options": ["als het een beetje regent", "zonder het strookje", "als de ouders niet meelopen"], "optionsEn": ["if it rains a little", "without the slip", "if the parents don't come along"], "answer": 1},
+    {"q": "Wat zoekt de school nog?", "en": "What is the school still looking for?", "options": ["drie begeleiders", "nog een gastles over water", "gele hesjes"], "optionsEn": ["three supervisors", "another guest lesson about water", "yellow vests"], "answer": 0}
+   ]
+  },
+  {
+   "id": "b2-06-t2",
+   "title": "Choosing at twelve",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {"id": "A", "para": 2, "at": 2},
+    {"id": "B", "para": 4, "at": 2},
+    {"id": "C", "para": 5, "at": 3}
+   ],
+   "gloss": [
+    {"x": "onnodig", "en": "needlessly"},
+    {"x": "in paniek raken", "en": "to panic"},
+    {"x": "de lat", "en": "bar (as in raising the bar)"},
+    {"x": "vastlopen (liep vast)", "en": "to get stuck"},
+    {"x": "de oefentoets (oefentoetsen)", "en": "practice test"},
+    {"x": "de onderwijsinspectie", "en": "schools inspectorate"},
+    {"x": "hoogopgeleid", "en": "highly educated"},
+    {"x": "kansrijk adviseren", "en": "to advise in the child's favour (when in doubt, the higher level)"},
+    {"x": "Fins", "en": "Finnish"},
+    {"x": "theoretisch", "en": "theoretical; academic"},
+    {"x": "de masteropleiding", "en": "master's degree course"},
+    {"x": "uitdagen (daagde uit, uitgedaagd)", "en": "to challenge, to stretch"},
+    {"x": "ernaast zitten", "en": "to be wrong, to be off the mark"},
+    {"x": "de voorspelling (voorspellingen)", "en": "prediction"},
+    {"x": "de schoolleider (schoolleiders)", "en": "head teacher"},
+    {"x": "per se", "en": "necessarily"},
+    {"x": "bij elkaar", "en": "together"},
+    {"x": "volhouden (hield vol)", "en": "to keep going, to stick it out"},
+    {"x": "de invloed", "en": "influence"}
+   ],
+   "paras": [
+    [
+     {"x": "Noah is twaalf, en hij weet nog niet wat hij later wil worden.", "en": "Noah is twelve, and he doesn't know yet what he wants to be."},
+     {"x": "Toch moet hij dit voorjaar een belangrijke keuze maken: vmbo, havo of vwo.", "en": "Yet this spring he has to make an important choice: vmbo, havo or vwo."},
+     {"x": "In januari kreeg hij van zijn leerkracht een voorlopig schooladvies, in februari maakte hij de doorstroomtoets, en in maart volgt het definitieve advies.", "en": "In January his teacher gave him a provisional school advice, in February he took the national test, and in March the final advice follows."},
+     {"x": "Met zijn ouders heeft hij al vier open dagen bezocht.", "en": "He has already been to four open days with his parents."},
+     {"x": "In weinig andere landen kiezen kinderen zo jong.", "en": "In few other countries do children choose so young."},
+     {"x": "Is dat verstandig, of maken we het kinderen onnodig moeilijk?", "en": "Is that sensible, or are we making it needlessly hard for children?"}
+    ],
+    [
+     {"x": "Leerkrachten van groep 8 verdedigen het systeem vaak.", "en": "Group 8 teachers often defend the system."},
+     {"x": "Het advies is volgens hen veel meer dan een cijfer op een toets.", "en": "In their view the advice is much more than a mark on a test."},
+     {"x": "Een leerling die hard werkt maar snel in paniek raakt, heeft niets aan een te hoog advies, zegt een leerkracht uit Apeldoorn.", "en": "A pupil who works hard but panics easily gains nothing from a recommendation that is too high, says a teacher from Apeldoorn."},
+     {"x": "\"Hoe hoger de lat ligt, des te groter is de kans dat zo'n kind vastloopt.\"", "en": "\"The higher the bar, the greater the chance that a child like that gets stuck.\""},
+     {"x": "Volgens veel leerkrachten klopt het advies in de meeste gevallen.", "en": "According to many teachers, the advice is right in most cases."}
+    ],
+    [
+     {"x": "Ouders zijn veel minder eensgezind.", "en": "Parents are far less of one mind."},
+     {"x": "Sommigen vertrouwen volledig op de leerkracht; anderen betalen honderden euro's voor bijles en oefentoetsen, in de hoop op een hoger advies.", "en": "Some trust the teacher completely; others pay hundreds of euros for tuition and practice tests, hoping for a higher recommendation."},
+     {"x": "Onderzoekers zien daarin een probleem.", "en": "Researchers see a problem in that."},
+     {"x": "Volgens de onderwijsinspectie krijgen kinderen van ouders met weinig geld of opleiding bij dezelfde resultaten vaak een lager advies dan kinderen van hoogopgeleide ouders.", "en": "According to the schools inspectorate, children of parents with little money or education often get a lower recommendation for the same results than children of highly educated parents."},
+     {"x": "Scholen worden daarom gevraagd om kansrijk te adviseren: twijfelt de leerkracht tussen twee niveaus, dan kiest hij het hoogste.", "en": "Schools are therefore asked to advise in the child's favour: if the teacher is in doubt between two levels, he chooses the higher one."},
+     {"x": "\"Liever een kind dat het iets te zwaar heeft dan een kind dat zich verveelt,\" zegt een schoolleider uit Zwolle.", "en": "\"Better a child who finds it a bit too hard than a child who is bored,\" says a head teacher from Zwolle."},
+     {"x": "Valt de uitslag van de toets hoger uit dan het advies, dan moet de school het advies opnieuw bekijken.", "en": "If the test result is higher than the advice, the school has to look at the advice again."}
+    ],
+    [
+     {"x": "Hoe doen andere landen het?", "en": "How do other countries do it?"},
+     {"x": "In Duitsland kiezen kinderen meestal al op hun tiende, en ook daar gaat de discussie vaak over gelijke kansen.", "en": "In Germany children usually choose as early as ten, and there too the debate is often about equal opportunities."},
+     {"x": "Pas daarna kiezen ze tussen een praktische en een theoretische opleiding.", "en": "Only after that do they choose between a practical and an academic course."},
+     {"x": "Toch doen Finse leerlingen het in internationale vergelijkingen al jaren goed.", "en": "Yet Finnish pupils have done well in international comparisons for years."},
+     {"x": "In Finland hebben alle leraren bovendien een masteropleiding.", "en": "In Finland, moreover, all teachers have a master's degree."},
+     {"x": "Een late keuze is dus niet per se slecht voor sterke leerlingen.", "en": "So a late choice is not necessarily bad for strong pupils."}
+    ],
+    [
+     {"x": "Ook in Nederland hoeft de keuze op je twaalfde niet altijd definitief te zijn.", "en": "In the Netherlands, too, the choice at twelve doesn't always have to be final."},
+     {"x": "Veel scholen beginnen met een brede brugklas, waarin leerlingen met verschillende adviezen samen les krijgen.", "en": "Many schools start with a broad first year, in which pupils with different recommendations are taught together."},
+     {"x": "Sommige scholen gaan nog verder: daar blijven leerlingen met een havo- en een vwo-advies twee jaar bij elkaar.", "en": "Some schools go further still: there pupils with a havo and a vwo recommendation stay together for two years."},
+     {"x": "Leerkrachten krijgen zo meer tijd om een kind te leren kennen, en een kind krijgt meer tijd om te groeien.", "en": "That way teachers get more time to get to know a child, and a child gets more time to grow."},
+     {"x": "Sommige ouders vinden wel dat sterke leerlingen in zo'n klas te weinig worden uitgedaagd.", "en": "Some parents do think, though, that strong pupils aren't stretched enough in a class like that."}
+    ],
+    [
+     {"x": "Wie toch op een lager niveau begint, kan later nog verder.", "en": "Anyone who does start at a lower level can still go further later."},
+     {"x": "Met een vmbo-diploma kun je naar de havo, en met een havodiploma naar het vwo of het hbo.", "en": "With a vmbo diploma you can go to havo, and with a havo diploma to vwo or hbo."},
+     {"x": "Dat heet stapelen.", "en": "That's called stacking."},
+     {"x": "Ook met een mbo-diploma kun je daarna nog naar het hbo.", "en": "With an mbo diploma, too, you can go on to hbo afterwards."},
+     {"x": "Tamara Oosterhof (27) kreeg in groep 8 een vmbo-advies; nu is ze arts.", "en": "Tamara Oosterhof (27) got a vmbo recommendation in group 8; now she's a doctor."},
+     {"x": "\"Ik heb er twee jaar langer over gedaan dan mijn vriendinnen,\" zegt ze.", "en": "\"It took me two years longer than my friends,\" she says."},
+     {"x": "\"Maar elke keer dat ik een diploma haalde, wist ik zeker dat ik meer kon.\"", "en": "\"But every time I got a diploma, I knew for sure that I could do more.\""},
+     {"x": "Ze is niet de enige: elk jaar stapelen duizenden leerlingen het ene diploma op het andere.", "en": "She isn't the only one: every year thousands of pupils stack one diploma on top of another."},
+     {"x": "Haar verhaal laat zien dat de weg omhoog bestaat, maar ook dat hij lang en zwaar is, en niet ieder kind houdt dat vol.", "en": "Her story shows that the way up exists, but also that it is long and hard, and not every child sticks it out."}
+    ],
+    [
+     {"x": "Al met al is het Nederlandse systeem noch helemaal goed noch helemaal slecht.", "en": "All in all, the Dutch system is neither wholly good nor wholly bad."},
+     {"x": "Enerzijds krijgen kinderen les op hun eigen niveau, en wie wil, kan stapelen.", "en": "On the one hand, children are taught at their own level, and anyone who wants to can stack diplomas."},
+     {"x": "Anderzijds hangt de keuze nog te vaak af van de school en de ouders, en niet alleen van het kind.", "en": "On the other hand, the choice still depends too often on the school and the parents, and not only on the child."},
+     {"x": "Een advies op je twaalfde is bovendien een voorspelling, en voorspellingen over kinderen zitten er vaak naast.", "en": "An advice at twelve is also a prediction, and predictions about children are often wrong."},
+     {"x": "Hoe later een kind kiest, des te kleiner lijkt die invloed te worden.", "en": "The later a child chooses, the smaller that influence seems to become."},
+     {"x": "Misschien is de vraag dus niet of kinderen moeten kiezen, maar wanneer.", "en": "So perhaps the question is not whether children should choose, but when."}
+    ]
+   ],
+   "questions": [
+    {"q": "In welke alinea staat dat sommige ouders geld uitgeven om de kans op een hoger advies te vergroten?", "en": "In which paragraph does it say that some parents spend money to improve the chance of a higher recommendation?", "options": ["Alinea 2", "Alinea 6", "Alinea 3", "Alinea 7"], "optionsEn": ["Paragraph 2", "Paragraph 6", "Paragraph 3", "Paragraph 7"], "answer": 2},
+    {"q": "In welke alinea staat dat er een land is waar kinderen nog jonger kiezen dan in Nederland?", "en": "In which paragraph does it say that there is a country where children choose even younger than in the Netherlands?", "options": ["Alinea 4", "Alinea 1", "Alinea 5", "Alinea 3"], "optionsEn": ["Paragraph 4", "Paragraph 1", "Paragraph 5", "Paragraph 3"], "answer": 0},
+    {"q": "Welke alinea past het best bij de titel \"Langzaam, maar toch naar boven\"?", "en": "Which paragraph best fits the title \"Slowly, but still upwards\"?", "options": ["Alinea 2", "Alinea 5", "Alinea 6", "Alinea 7"], "optionsEn": ["Paragraph 2", "Paragraph 5", "Paragraph 6", "Paragraph 7"], "answer": 2},
+    {"q": "Welke zin past op plek A?", "en": "Which sentence fits in gap A?", "options": ["Pas in de derde klas kiezen ze definitief voor een schooltype.", "De zomervakantie duurt in Nederland zes weken en begint niet overal in het land op hetzelfde moment.", "Zij zien niet alleen wat een kind kan, maar ook hoe het werkt en wat het aankan.", "Daarentegen zitten kinderen in Finland en Zweden tot hun zestiende samen op dezelfde school."], "optionsEn": ["Only in the third year do they choose a type of school for good.", "The summer holiday in the Netherlands lasts six weeks and doesn't start at the same time everywhere in the country.", "They see not only what a child can do, but also how it works and what it can cope with.", "By contrast, children in Finland and Sweden stay together at the same school until they are sixteen."], "answer": 2},
+    {"q": "Welke zin past op plek B?", "en": "Which sentence fits in gap B?", "options": ["Daarentegen zitten kinderen in Finland en Zweden tot hun zestiende samen op dezelfde school.", "Zij zien niet alleen wat een kind kan, maar ook hoe het werkt en wat het aankan.", "Pas in de derde klas kiezen ze definitief voor een schooltype.", "De zomervakantie duurt in Nederland zes weken en begint niet overal in het land op hetzelfde moment."], "optionsEn": ["By contrast, children in Finland and Sweden stay together at the same school until they are sixteen.", "They see not only what a child can do, but also how it works and what it can cope with.", "Only in the third year do they choose a type of school for good.", "The summer holiday in the Netherlands lasts six weeks and doesn't start at the same time everywhere in the country."], "answer": 0},
+    {"q": "Welke zin past op plek C?", "en": "Which sentence fits in gap C?", "options": ["Zij zien niet alleen wat een kind kan, maar ook hoe het werkt en wat het aankan.", "De zomervakantie duurt in Nederland zes weken en begint niet overal in het land op hetzelfde moment.", "Daarentegen zitten kinderen in Finland en Zweden tot hun zestiende samen op dezelfde school.", "Pas in de derde klas kiezen ze definitief voor een schooltype."], "optionsEn": ["They see not only what a child can do, but also how it works and what it can cope with.", "The summer holiday in the Netherlands lasts six weeks and doesn't start at the same time everywhere in the country.", "By contrast, children in Finland and Sweden stay together at the same school until they are sixteen.", "Only in the third year do they choose a type of school for good."], "answer": 3},
+    {"q": "Wanneer krijgt Noah het definitieve advies?", "en": "When does Noah get the final advice?", "options": ["in januari", "in februari", "in maart", "in mei"], "optionsEn": ["in January", "in February", "in March", "in May"], "answer": 2},
+    {"q": "Wat wil de schrijver vooral?", "en": "What does the writer mainly want to do?", "options": ["ouders aanraden om altijd bijles te betalen", "voor en tegen een vroege keuze laten zien", "de leerkrachten de schuld geven", "uitleggen hoe je arts wordt"], "optionsEn": ["advise parents always to pay for tuition", "show the case for and against an early choice", "blame the teachers", "explain how you become a doctor"], "answer": 1},
+    {"q": "Wat vindt de schrijver waarschijnlijk zelf? Dat staat er niet letterlijk.", "en": "What does the writer probably think? It isn't said in so many words.", "options": ["Kinderen moeten nog eerder kiezen.", "De doorstroomtoets moet verdwijnen.", "Leerkrachten van groep 8 geven te hoge adviezen.", "Kinderen zouden beter later kunnen kiezen."], "optionsEn": ["Children should choose even earlier.", "The national test should go.", "Group 8 teachers recommend levels that are too high.", "Children would do better to choose later."], "answer": 3},
+    {"q": "Welk woord in de tekst betekent \"het met elkaar eens\"?", "en": "Which word in the text means \"in agreement with each other\"?", "options": ["definitief", "kansrijk", "eensgezind", "verstandig"], "optionsEn": ["definitief", "kansrijk", "eensgezind", "verstandig"], "answer": 2}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-06-h1",
+   "title": "At the school gate",
+   "band": "B2",
+   "kind": "conversation",
+   "once": true,
+   "speakersNote": "three parents of children in group 8 at the school gate at half past two, the week the school advice came out",
+   "gloss": [
+    {"x": "het hek", "en": "gate"},
+    {"x": "de juf", "en": "(woman) teacher, in primary school"},
+    {"x": "zeuren", "en": "to go on, to nag"},
+    {"x": "heroverwegen", "en": "to reconsider"},
+    {"x": "de vriendengroep", "en": "group of friends"},
+    {"x": "verdienen", "en": "to deserve; to earn"},
+    {"x": "aandringen (drong aan)", "en": "to insist, to push"}
+   ],
+   "paras": [
+    [
+     {"x": "Hé Hakan. En, heeft Elif haar advies al?", "en": "Hey Hakan. So, has Elif got her advice yet?", "s": "Inge"},
+     {"x": "Sinds gisteren: vmbo. En weet je wat? Zowel haar juf als Elif zelf vinden het een goed advies.", "en": "Since yesterday: vmbo. And you know what? Both her teacher and Elif herself think it's a good recommendation.", "s": "Hakan"},
+     {"x": "En jij?", "en": "And you?", "s": "Inge"},
+     {"x": "Ik ook. Ze wil verpleegkundige worden, dus dan gaat ze daarna naar het mbo. Waarom zou ik zeuren?", "en": "Me too. She wants to be a nurse, so then she'll go to mbo afterwards. Why should I make a fuss?", "s": "Hakan"},
+     {"x": "Nou, ik ga wel zeuren. Siem heeft havo gekregen, maar zijn toets was vwo.", "en": "Well, I am going to make a fuss. Siem got havo, but his test said vwo.", "s": "Inge"},
+     {"x": "Vwo? Dan moeten ze toch...", "en": "Vwo? Then surely they have to...", "s": "Margriet"},
+     {"x": "Ja, dan moeten ze het advies heroverwegen. Dat is de regel. Ik mail de juf vanavond nog.", "en": "Yes, then they have to reconsider the advice. That's the rule. I'm emailing the teacher this evening.", "s": "Inge"}
+    ],
+    [
+     {"x": "Maar wat zegt Siem zelf?", "en": "But what does Siem say himself?", "s": "Hakan"},
+     {"x": "Siem zegt niks. Siem wil vooral bij zijn vrienden blijven, en die gaan allemaal naar dezelfde school.", "en": "Siem says nothing. Above all Siem wants to stay with his friends, and they're all going to the same school.", "s": "Inge"},
+     {"x": "Dat is anders ook een goede reden.", "en": "Actually, that's a good reason too.", "s": "Margriet"},
+     {"x": "Voor een kind van twaalf, ja. Maar hoe hoger hij begint, des te meer keuze hij later heeft.", "en": "For a child of twelve, yes. But the higher he starts, the more choice he'll have later.", "s": "Inge"},
+     {"x": "En bijles? Daar doen jullie toch ook aan?", "en": "And tuition? You do that too, don't you?", "s": "Hakan"},
+     {"x": "Twee keer per week, sinds de zomer. Ja, dat kost wat.", "en": "Twice a week, since the summer. Yes, it costs a bit.", "s": "Inge"},
+     {"x": "Daar heb ik het geld niet voor, en Elif de zin niet.", "en": "I haven't got the money for that, and Elif doesn't feel like it.", "s": "Hakan"},
+     {"x": "Ik had zelf ook een laag advies, en kijk mij nu: ik heb mijn eigen garage.", "en": "I had a low recommendation myself, and look at me now: I've got my own garage.", "s": "Hakan"},
+     {"x": "Dat is waar, maar dat was dertig jaar geleden.", "en": "That's true, but that was thirty years ago.", "s": "Inge"}
+    ],
+    [
+     {"x": "Margriet, jij bent zo stil. Isa had toch vwo?", "en": "Margriet, you're very quiet. Isa got vwo, didn't she?", "s": "Inge"},
+     {"x": "Vwo, en de toets ook. Dus over het advies zijn we het eens.", "en": "Vwo, and the test too. So we agree about the advice.", "s": "Margriet"},
+     {"x": "Nou dan. Gymnasium?", "en": "Well then. Gymnasium?", "s": "Hakan"},
+     {"x": "Nee. Noch Isa noch ik willen het gymnasium. Ze is nu al zo moe van school.", "en": "No. Neither Isa nor I want the gymnasium. She's already so tired of school.", "s": "Margriet"},
+     {"x": "Moe? Op haar twaalfde?", "en": "Tired? At twelve?", "s": "Inge"},
+     {"x": "Ze wil altijd een tien. Als ze een zeven haalt, huilt ze. Ik wil een school met een brede brugklas, waar ze een beetje rust krijgt.", "en": "She always wants top marks. If she gets a seven, she cries. I want a school with a broad first year, where she gets a bit of peace.", "s": "Margriet"},
+     {"x": "Dat snap ik. Het gaat niet alleen om het niveau, maar ook om hoe een kind zich voelt.", "en": "I understand. It's not only about the level, but also about how a child feels.", "s": "Hakan"}
+    ],
+    [
+     {"x": "Ja, ja. Maar Siem verdient een kans, en die ga ik voor hem halen.", "en": "Yes, yes. But Siem deserves a chance, and I'm going to get it for him.", "s": "Inge"},
+     {"x": "Dring niet te hard aan, Inge. Hij moet het straks zelf doen, niet jij.", "en": "Don't push too hard, Inge. He'll have to do it himself soon, not you.", "s": "Margriet"},
+     {"x": "Daar is hij. Siem! Jas aan, we gaan.", "en": "There he is. Siem! Coat on, we're off.", "s": "Inge"}
+    ]
+   ],
+   "questions": [
+    {"q": "Welk advies kreeg Siem?", "en": "Which advice did Siem get?", "options": ["vmbo", "havo", "vwo"], "optionsEn": ["vmbo", "havo", "vwo"], "answer": 1},
+    {"q": "Wie vinden het advies van Elif goed?", "en": "Who think Elif's advice is good?", "options": ["alleen Hakan", "alleen de juf en Elif zelf", "de juf, Elif en Hakan"], "optionsEn": ["only Hakan", "only the teacher and Elif herself", "the teacher, Elif and Hakan"], "answer": 2},
+    {"q": "Wat gaat Inge vanavond doen?", "en": "What is Inge going to do this evening?", "options": ["de juf mailen", "bijles zoeken voor Siem", "met Siem over zijn vrienden praten"], "optionsEn": ["email the teacher", "find tuition for Siem", "talk to Siem about his friends"], "answer": 0},
+    {"q": "Wat wil Siem zelf het liefst?", "en": "What does Siem himself want most?", "options": ["naar het vwo, zoals zijn moeder wil", "bij zijn vrienden blijven", "naar het gymnasium"], "optionsEn": ["to go to vwo, as his mother wants", "to stay with his friends", "to go to the gymnasium"], "answer": 1},
+    {"q": "Waarom krijgt Elif geen bijles?", "en": "Why doesn't Elif get tuition?", "options": ["Haar juf vindt bijles voor Elif helemaal niet nodig.", "Het advies is al goed.", "Er is geen geld voor, en ze wil het niet."], "optionsEn": ["Her teacher thinks tuition for Elif isn't needed at all.", "The advice is already good.", "There's no money for it, and she doesn't want it."], "answer": 2},
+    {"q": "Wie wil dat Isa naar het gymnasium gaat?", "en": "Who wants Isa to go to the gymnasium?", "options": ["geen van beiden", "Isa", "Margriet"], "optionsEn": ["neither of them", "Isa", "Margriet"], "answer": 0},
+    {"q": "Waarom wil Margriet een school met een brede brugklas?", "en": "Why does Margriet want a school with a broad first year?", "options": ["Isa heeft een laag advies.", "Isa heeft last van prestatiedruk.", "Isa wil bij haar vriendinnen blijven."], "optionsEn": ["Isa has a low recommendation.", "Isa suffers from pressure to perform.", "Isa wants to stay with her friends."], "answer": 1},
+    {"q": "Wie van de drie ouders is niet tevreden met het advies? Dat zegt ze niet letterlijk.", "en": "Which of the three parents is not happy with the advice? She doesn't say so in so many words.", "options": ["Margriet", "Inge", "geen van de drie"], "optionsEn": ["Margriet", "Inge", "none of the three"], "answer": 1}
+   ]
+  },
+  {
+   "id": "b2-06-h2",
+   "title": "My way",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "Yara Haddad in a short piece for the local radio series Mijn weg",
+   "gloss": [
+    {"x": "de historica", "en": "historian (a woman)"},
+    {"x": "de mijne", "en": "mine"},
+    {"x": "het broertje", "en": "little brother"},
+    {"x": "de ingenieur (ingenieurs)", "en": "engineer"},
+    {"x": "loskomen van (kwam los, is losgekomen)", "en": "to get away from, to let go of"},
+    {"x": "de collegezaal", "en": "lecture hall"},
+    {"x": "de doorzetter (doorzetters)", "en": "someone who keeps going"},
+    {"x": "opzoeken (zocht op)", "en": "to look up"},
+    {"x": "overslaan (sloeg over, overgeslagen)", "en": "to skip"},
+    {"x": "het eindpunt", "en": "end point, end"}
+   ],
+   "paras": [
+    [
+     {"x": "Goedemiddag. Ik ben Yara Haddad, en ik werk als historica bij het museum in Zutphen.", "en": "Good afternoon. I'm Yara Haddad, and I work as a historian at the museum in Zutphen.", "s": "Yara"},
+     {"x": "In deze serie vertellen mensen over hun weg, en dit is de mijne.", "en": "In this series people talk about their way, and this is mine.", "s": "Yara"},
+     {"x": "Ik was twaalf toen ik met mijn ouders en mijn broertje naar Nederland kwam.", "en": "I was twelve when I came to the Netherlands with my parents and my little brother.", "s": "Yara"},
+     {"x": "Ik sprak geen woord Nederlands.", "en": "I didn't speak a word of Dutch.", "s": "Yara"},
+     {"x": "Ik heb een jaar in een schakelklas gezeten, met kinderen uit tien verschillende landen.", "en": "I spent a year in a bridging class, with children from ten different countries.", "s": "Yara"},
+     {"x": "We leerden eerst de woorden voor de bus, de winkel en de dokter, en pas daarna die voor de school.", "en": "First we learned the words for the bus, the shop and the doctor, and only after that the ones for school.", "s": "Yara"}
+    ],
+    [
+     {"x": "Na dat jaar kreeg ik een advies: vmbo.", "en": "After that year I got a recommendation: vmbo.", "s": "Yara"},
+     {"x": "Mijn vader was boos, want hij is ingenieur, en hij wist dat ik meer kon.", "en": "My father was angry, because he's an engineer, and he knew I could do more.", "s": "Yara"},
+     {"x": "Maar mijn Nederlands was nog niet goed genoeg voor iets anders, en dat was eerlijk gezegd waar.", "en": "But my Dutch wasn't good enough yet for anything else, and to be honest that was true.", "s": "Yara"},
+     {"x": "Op het vmbo ontdekte ik geschiedenis, en daar ben ik nooit meer van losgekomen.", "en": "At vmbo I discovered history, and I've never let go of it since.", "s": "Yara"},
+     {"x": "Ik las alles over oude steden, over rivieren, over mensen die ook ergens opnieuw moesten beginnen.", "en": "I read everything about old towns, about rivers, about people who also had to start again somewhere.", "s": "Yara"}
+    ],
+    [
+     {"x": "Na het vmbo ging ik naar de havo.", "en": "After vmbo I went to havo.", "s": "Yara"},
+     {"x": "Dat was zwaar: ik moest een jaar overdoen.", "en": "That was hard: I had to repeat a year.", "s": "Yara"},
+     {"x": "Daarna deed ik nog twee jaar vwo, omdat ik naar de universiteit wilde.", "en": "After that I did two more years of vwo, because I wanted to go to university.", "s": "Yara"},
+     {"x": "Ik had dus drie diploma's voordat ik aan de universiteit mocht beginnen.", "en": "So I had three diplomas before I was allowed to start university.", "s": "Yara"},
+     {"x": "Op mijn tweeëntwintigste zat ik eindelijk in de collegezaal, vier jaar ouder dan de meeste studenten.", "en": "At twenty-two I was finally sitting in the lecture hall, four years older than most of the students.", "s": "Yara"}
+    ],
+    [
+     {"x": "Mijn mentor op de havo noemde me een doorzetter.", "en": "My mentor at havo called me someone who keeps going.", "s": "Yara"},
+     {"x": "Dat woord moest ik thuis opzoeken.", "en": "I had to look that word up at home.", "s": "Yara"},
+     {"x": "Was het eerlijk? Ik weet het niet.", "en": "Was it fair? I don't know.", "s": "Yara"},
+     {"x": "Ik heb er jaren langer over gedaan dan anderen, maar ik heb niets overgeslagen.", "en": "It took me years longer than others, but I didn't skip anything.", "s": "Yara"},
+     {"x": "Mijn advies aan kinderen die nu in een schakelklas zitten? Een laag advies is geen eindpunt, maar een begin.", "en": "My advice to children who are in a bridging class now? A low recommendation is not an end, but a beginning.", "s": "Yara"}
+    ]
+   ],
+   "questions": [
+    {"q": "Ik was ______ toen ik met mijn ouders en mijn broertje naar Nederland kwam.", "en": "Gap: I was ______ when I came to the Netherlands with my parents and my little brother.", "accept": ["twaalf", "12"]},
+    {"q": "Ik heb ______ in een schakelklas gezeten, met kinderen uit tien verschillende landen.", "en": "Gap: I spent ______ in a bridging class, with children from ten different countries.", "accept": ["een jaar", "één jaar", "1 jaar"]},
+    {"q": "Na dat jaar kreeg ik een advies: ______.", "en": "Gap: after that year I got a recommendation: ______.", "accept": ["vmbo", "het vmbo"]},
+    {"q": "Op het vmbo ontdekte ik ______, en daar ben ik nooit meer van losgekomen.", "en": "Gap: at vmbo I discovered ______, and I've never let go of it since.", "accept": ["geschiedenis"]},
+    {"q": "Na het vmbo ging ik naar de ______.", "en": "Gap: after vmbo I went to ______.", "accept": ["havo"]},
+    {"q": "Ik had dus ______ diploma's voordat ik aan de universiteit mocht beginnen.", "en": "Gap: so I had ______ diplomas before I was allowed to start university.", "accept": ["drie", "3"]},
+    {"q": "Mijn mentor op de havo noemde me een ______.", "en": "Gap: my mentor at havo called me a ______.", "accept": ["doorzetter"]},
+    {"q": "Een laag advies is geen eindpunt, maar een ______.", "en": "Gap: a low recommendation is not an end, but a ______.", "accept": ["begin"]}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-06-d1",
+   "title": "Paired words and signal words",
+   "lines": [
+    {"x": "Zowel de leerkracht als de ouders waren tevreden.", "en": "Both the teacher and the parents were satisfied."},
+    {"x": "Hoe eerder je begint, des te makkelijker wordt het.", "en": "The sooner you start, the easier it gets."},
+    {"x": "Het advies was echter te laag.", "en": "The advice was too low, though."},
+    {"x": "Ze sprak noch Nederlands noch Engels toen ze in Nederland aankwam.", "en": "She spoke neither Dutch nor English when she arrived in the Netherlands."},
+    {"x": "Niet alleen leerde ze de taal, ze haalde ook drie diploma's.", "en": "Not only did she learn the language, she also got three diplomas."},
+    {"x": "Enerzijds is een vroege keuze duidelijk; anderzijds is twaalf erg jong.", "en": "On the one hand an early choice is clear; on the other, twelve is very young."},
+    {"x": "Ten eerste ontwikkelen veel kinderen zich pas na hun twaalfde.", "en": "Firstly, many children only develop after twelve."},
+    {"x": "Op het vmbo leer je daarentegen veel in de praktijk.", "en": "At vmbo, on the other hand, you learn a lot in practice."},
+    {"x": "Al met al is het systeem noch goed noch slecht.", "en": "All in all, the system is neither good nor bad."},
+    {"x": "Kortom, de keuze komt voor veel kinderen te vroeg.", "en": "In short, the choice comes too early for many children."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-06-tr1",
+   "title": "Yara's way, for the museum's website",
+   "intro": "A paragraph about Yara for the education page of the museum's website. Say ze for Yara. De schakelklas: the bridging class. De historica: historian (a woman).",
+   "lines": [
+    {"en": "Yara Haddad came to the Netherlands at twelve.", "x": "Yara Haddad kwam op haar twaalfde naar Nederland.", "alts": ["Yara Haddad kwam met twaalf jaar naar Nederland.", "Yara Haddad kwam naar Nederland toen ze twaalf was.", "Op haar twaalfde kwam Yara Haddad naar Nederland.", "Toen ze twaalf was, kwam Yara Haddad naar Nederland.", "Yara Haddad kwam op haar twaalfde in Nederland.", "Yara Haddad kwam op twaalfjarige leeftijd naar Nederland."]},
+    {"en": "She spoke neither Dutch nor English.", "x": "Ze sprak noch Nederlands noch Engels.", "alts": ["Zij sprak noch Nederlands noch Engels.", "Ze sprak noch Nederlands, noch Engels.", "Zij sprak noch Nederlands, noch Engels."]},
+    {"en": "The first year she was in a bridging class.", "x": "Het eerste jaar zat ze in een schakelklas.", "alts": ["Het eerste jaar zat zij in een schakelklas.", "In het eerste jaar zat ze in een schakelklas.", "Het eerste jaar zat ze in een internationale schakelklas.", "Het eerste jaar ging ze naar een schakelklas."]},
+    {"en": "She not only learned the language, but also got three diplomas.", "x": "Ze leerde niet alleen de taal, maar haalde ook drie diploma's.", "alts": ["Ze leerde niet alleen de taal, maar ze haalde ook drie diploma's.", "Ze leerde niet alleen de taal maar haalde ook drie diploma's.", "Zij leerde niet alleen de taal, maar haalde ook drie diploma's.", "Niet alleen leerde ze de taal, ze haalde ook drie diploma's.", "Niet alleen leerde ze de taal, maar ze haalde ook drie diploma's.", "Ze heeft niet alleen de taal geleerd, maar ook drie diploma's gehaald."]},
+    {"en": "The longer she studied, the more she loved history.", "x": "Hoe langer ze studeerde, des te meer hield ze van geschiedenis.", "alts": ["Hoe langer ze studeerde, hoe meer ze van geschiedenis hield.", "Hoe langer ze studeerde, des te meer ze van geschiedenis hield.", "Hoe langer zij studeerde, des te meer hield zij van geschiedenis.", "Hoe langer ze leerde, des te meer hield ze van geschiedenis.", "Hoe langer ze leerde, hoe meer ze van geschiedenis hield."]},
+    {"en": "Now she is a historian at the museum in Zutphen.", "x": "Nu is ze historica bij het museum in Zutphen.", "alts": ["Ze is nu historica bij het museum in Zutphen.", "Nu werkt ze als historica bij het museum in Zutphen.", "Nu is zij historica bij het museum in Zutphen.", "Nu is ze historica in het museum in Zutphen.", "Nu is ze historicus bij het museum in Zutphen.", "Ze is nu historicus bij het museum in Zutphen."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-06-b1",
+   "title": "Choosing later",
+   "sents": [
+    {"x": "Enerzijds leren kinderen in Nederland op hun eigen niveau.", "en": "On the one hand, children in the Netherlands learn at their own level."},
+    {"x": "Anderzijds moeten ze al heel vroeg kiezen.", "en": "On the other hand, they have to choose very early."},
+    {"x": "Zowel leerkrachten als ouders maken zich daar zorgen over.", "en": "Both teachers and parents worry about that."},
+    {"x": "Een kind van twaalf weet vaak nog niet wat het kan.", "en": "A child of twelve often doesn't know yet what it can do."},
+    {"x": "Bovendien hangt het advies soms af van de ouders.", "en": "Moreover, the advice sometimes depends on the parents."},
+    {"x": "Wie later kiest, heeft meer tijd om te groeien.", "en": "Anyone who chooses later has more time to grow."},
+    {"x": "Hoe meer tijd een kind krijgt, des te beter kiest het.", "en": "The more time a child gets, the better it chooses."},
+    {"x": "Al met al vind ik dat de keuze later moet komen.", "en": "All in all, I think the choice should come later."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-06-sc1",
+   "title": "At the parents' evening",
+   "brief": "It is the parents' evening at your son Jonas's primary school. Jonas is in group 8, and you are talking to his teacher, meneer Lamberts, about the school advice. Say u.",
+   "turns": [
+    {"npc": "Goedenavond, komt u binnen. U bent de vader of moeder van Jonas?", "npcEn": "Good evening, do come in. You're Jonas's father or mother?", "intent": "Say yes, and say that you'd like to talk about his school advice.", "accept": ["Ja, dat klopt. Ik wil graag met u praten over het schooladvies van Jonas.", "Goedenavond. Ja, ik ben de moeder van Jonas. Ik wil graag over zijn advies praten.", "Ja, ik ben zijn vader. Ik kom voor het schooladvies van Jonas."], "free": true, "require": [
+     {"label": "the advice: het advies, het schooladvies", "type": "regex", "pattern": "advies"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Prima. Jonas krijgt van ons het voorlopige advies havo. Hij is een fijne leerling, maar hij plant zijn werk nog niet zo goed.", "npcEn": "Fine. We're giving Jonas the provisional advice havo. He's a lovely pupil, but he doesn't plan his work very well yet.", "intent": "Disagree politely: his marks are good. Ask why the advice isn't vwo.", "accept": ["Dat verbaast me, want zijn cijfers zijn goed. Waarom is het geen vwo?", "Ik ben het daar niet helemaal mee eens. Hij heeft goede cijfers. Waarom krijgt hij geen vwo-advies?", "Sorry, maar zijn cijfers zijn toch goed? Waarom havo en niet vwo?"], "free": true, "require": [
+     {"label": "his marks: cijfers", "type": "regex", "pattern": "cijfer"},
+     {"label": "vwo", "type": "regex", "pattern": "vwo"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "We kijken zowel naar de cijfers als naar hoe een kind werkt. En we geven een kansrijk advies, dus dit is al het hoogste niveau dat we verantwoord vinden.", "npcEn": "We look at both the marks and how a child works. And we give a kansrijk recommendation, so this is already the highest level we think is responsible.", "intent": "You didn't catch one term. Ask him to repeat it and explain what a kansrijk advies is.", "accept": ["Sorry, kunt u dat herhalen? Wat is een kansrijk advies precies?", "Pardon, wat bedoelt u met een kansrijk advies?", "Kunt u nog eens uitleggen wat kansrijk betekent?"], "free": true, "require": [
+     {"label": "the term: kansrijk", "type": "regex", "pattern": "kansrijk"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Natuurlijk. Kansrijk adviseren betekent: twijfelen we tussen twee niveaus, dan kiezen we het hoogste. Bij Jonas twijfelen we niet: het is havo.", "npcEn": "Of course. Advising kansrijk means: if we're in doubt between two levels, we choose the higher one. With Jonas we're not in doubt: it's havo.", "intent": "Ask what happens if his result on the national test in February is higher than the advice.", "accept": ["En wat gebeurt er als de uitslag van de doorstroomtoets hoger is dan het advies?", "Wat als zijn toets in februari hoger uitvalt dan het advies?", "En als Jonas in februari een hogere uitslag heeft, wat gebeurt er dan?"], "free": true, "require": [
+     {"label": "the test or its result: toets, uitslag", "type": "regex", "pattern": "toets|uitslag"},
+     {"label": "higher: hoger", "type": "regex", "pattern": "hoger"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dan moeten we het advies opnieuw bekijken. Het kan dan vwo worden, maar dat hoeft niet.", "npcEn": "Then we have to look at the advice again. It may then become vwo, but it doesn't have to.", "intent": "Say you'd also like to discuss it with the head of the school, and ask whether that's possible.", "accept": ["Ik wil er ook graag met de directeur over praten. Kan dat?", "Zou ik hierover ook met de directeur kunnen spreken?", "Is het mogelijk om ook een gesprek met de directeur te hebben?"], "free": true, "require": [
+     {"label": "the head: de directeur, de directie, de schoolleider", "type": "regex", "pattern": "directeur|directrice|directie|schoolleider"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat kan. De directeur heeft op dinsdagmiddag en donderdagmiddag tijd. Wat past u het best?", "npcEn": "That's possible. The head has time on Tuesday and Thursday afternoons. What suits you best?", "intent": "Choose an afternoon and a time, and ask whether Jonas may come too.", "accept": ["Donderdag om half vier past mij goed. Mag Jonas ook mee?", "Dinsdagmiddag om drie uur, graag. Kan Jonas er ook bij zijn?", "Liefst donderdag om vier uur. Mag Jonas meekomen?"], "free": true, "require": [
+     {"label": "a day: dinsdag or donderdag", "type": "regex", "pattern": "dinsdag|donderdag"},
+     {"label": "a time: om ... uur, half ...", "type": "regex", "pattern": "\\buur\\b|\\bhalf\\b|\\bkwart\\b|\\d"},
+     {"label": "Jonas", "type": "regex", "pattern": "jonas|hij|hem"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Ik zet het in de agenda. Jonas mag zeker mee; het gaat tenslotte over hem.", "npcEn": "I'll put it in the diary. Jonas is certainly welcome; it's about him, after all.", "intent": "Thank him, and say that both you and Jonas want to hear the reasons once more.", "accept": ["Dank u wel. Zowel Jonas als ik willen de redenen graag nog een keer horen.", "Bedankt. Zowel ik als Jonas willen graag nog eens horen waarom.", "Dank u. Zowel Jonas als ik willen de redenen nog eens horen."], "free": true, "require": [
+     {"label": "thanks: dank u, bedankt", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "both: zowel ... als", "type": "regex", "pattern": "zowel[\\s\\S]*\\bals\\b"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat begrijp ik heel goed. Dan zie ik u allebei bij de directeur. Een fijne avond nog.", "npcEn": "I understand that very well. Then I'll see you both at the head's. Have a good evening.", "intent": "Say goodbye, and say you'll see him then.", "accept": ["Tot dan, en u ook een fijne avond.", "Dank u, tot dan. Goedenavond.", "Tot ziens, meneer Lamberts. U ook een fijne avond."], "free": true, "require": [
+     {"label": "a goodbye: tot dan, tot ziens, goedenavond", "type": "regex", "pattern": "tot dan|tot ziens|goedenavond|tot donderdag|tot dinsdag|dag meneer"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-06-k1",
+   "title": "School and choices",
+   "brief": "Talk about school and the choices in it. Short questions want one or two sentences; Middle ones three to five. Each question says which it is. The two pictures want four or five sentences, and the last task is a prepared talk of 12 to 15 sentences.",
+   "prompts": [
+    {"x": "Wat voor school heb jij eigenlijk gedaan?", "en": "A colleague asks what kind of school you went to. Answer. (Short)", "s": "Mila", "hints": ["Ik heb op ... gezeten.", "Daarna ..."], "model": [
+     {"x": "Ik heb in Engeland op een gewone middelbare school gezeten, met kinderen van alle niveaus.", "en": "I went to an ordinary secondary school in England, with children of all levels."},
+     {"x": "Daarna heb ik geschiedenis gestudeerd.", "en": "After that I studied history."}
+    ]},
+    {"x": "Noem eens twee dingen die zowel leraren als ouders willen voor kinderen.", "en": "Name two things that both teachers and parents want for children. (Short)", "s": "Interviewer", "hints": ["Zowel leraren als ouders willen ...", "Bovendien ..."], "model": [
+     {"x": "Zowel leraren als ouders willen dat kinderen zich veilig voelen op school.", "en": "Both teachers and parents want children to feel safe at school."},
+     {"x": "Bovendien willen ze allebei dat ieder kind een eerlijke kans krijgt.", "en": "Moreover, they both want every child to get a fair chance."}
+    ]},
+    {"x": "Hoe ziet het schoolsysteem in uw land eruit? Vergelijk het eens met het Nederlandse.", "en": "Describe the school system in your country and compare it with the Dutch one. (Middle)", "s": "Interviewer", "hints": ["In mijn land gaan kinderen op hun ... naar ...", "In Nederland daarentegen ...", "Het Nederlandse systeem is ..., maar ..."], "model": [
+     {"x": "In Engeland gaan de meeste kinderen op hun elfde naar een middelbare school voor iedereen.", "en": "In England most children go to a secondary school for everyone at eleven."},
+     {"x": "Daar zitten ze met kinderen van alle niveaus, maar voor sommige vakken krijgen ze les in groepen op niveau.", "en": "There they're with children of all levels, but for some subjects they're taught in groups by level."},
+     {"x": "In Nederland kiezen kinderen daarentegen op hun twaalfde al tussen vmbo, havo en vwo.", "en": "In the Netherlands, by contrast, children already choose between vmbo, havo and vwo at twelve."},
+     {"x": "Het Nederlandse systeem is dus duidelijker, maar het Engelse geeft kinderen meer tijd.", "en": "So the Dutch system is clearer, but the English one gives children more time."}
+    ]},
+    {"x": "Is twaalf te jong om een schooltype te kiezen? Wat vindt u?", "en": "Is twelve too young to choose a type of school? Give both sides and your view. (Middle)", "s": "Interviewer", "hints": ["Enerzijds ...", "Anderzijds ...", "Hoe later ..., des te ...", "Daarom vind ik ..."], "model": [
+     {"x": "Enerzijds is het goed dat kinderen les krijgen op hun eigen niveau.", "en": "On the one hand, it's good that children are taught at their own level."},
+     {"x": "Anderzijds weet een kind van twaalf vaak nog niet wat het kan.", "en": "On the other hand, a child of twelve often doesn't know yet what it can do."},
+     {"x": "Hoe later je kiest, des te meer weet je over jezelf.", "en": "The later you choose, the more you know about yourself."},
+     {"x": "Daarom vind ik twaalf te jong, al kun je in Nederland gelukkig stapelen.", "en": "So I think twelve is too young, though luckily in the Netherlands you can stack diplomas."}
+    ]},
+    {"role": "ask", "en": "At a parents' evening the teacher talks about your child's werkhouding, a word you don't know. Ask what it means. Say u. (Short)", "hints": ["Sorry, wat bedoelt u met ...?", "Kunt u dat uitleggen?"], "model": [
+     {"x": "Sorry, wat bedoelt u met werkhouding?", "en": "Sorry, what do you mean by werkhouding?"},
+     {"x": "Kunt u dat even uitleggen?", "en": "Could you explain that?"}
+    ]},
+    {"x": "Vergelijk de twee plaatjes. Wat zijn de voor- en nadelen, en waar zou u een kind liever naartoe sturen?", "en": "Picture 1: a big secondary school, hundreds of pupils in a hall, lockers, a modern building. Picture 2: a small village school, one classroom with children of several ages and one teacher. Compare them: pros and cons, and where you would rather send a child.", "s": "Interviewer", "hints": ["Op het eerste plaatje ...", "Op het tweede plaatje daarentegen ...", "Het voordeel van ... is dat ...", "Ik zou een kind liever naar ... sturen, omdat ..."], "model": [
+     {"x": "Op het eerste plaatje zie je een grote, moderne school met honderden leerlingen in een hal.", "en": "In the first picture you see a big, modern school with hundreds of pupils in a hall."},
+     {"x": "Het voordeel van zo'n school is dat er veel vakken en veel niveaus zijn.", "en": "The advantage of a school like that is that there are lots of subjects and lots of levels."},
+     {"x": "Op het tweede plaatje daarentegen zitten kinderen van verschillende leeftijden samen in één klas, met één leerkracht.", "en": "In the second picture, on the other hand, children of different ages sit together in one class, with one teacher."},
+     {"x": "Daar kent de leerkracht ieder kind goed, maar er is minder keus.", "en": "There the teacher knows every child well, but there's less choice."},
+     {"x": "Voor een jong kind zou ik de kleine school kiezen, omdat het zich daar sneller thuis voelt.", "en": "For a young child I'd choose the small school, because it would feel at home there more quickly."}
+    ]},
+    {"x": "Wat laat de tabel zien, en wat moet er volgens u gebeuren?", "en": "A table for one town: where pupils go after primary school. Children of parents with a university degree: vmbo 20 percent, havo 30 percent, vwo 50 percent. Children of parents without one: vmbo 60 percent, havo 25 percent, vwo 15 percent. Say what the table shows and what should follow. Prepare a talk of 12 to 15 sentences.", "s": "Interviewer", "hints": ["1. Wat de tabel laat zien: de tabel gaat over ...", "2. Het grootste verschil: ... tegenover ...", "3. Wat er moet gebeuren: ik vind dat ..., bijvoorbeeld ..."], "model": [
+     {"x": "De tabel gaat over leerlingen in één stad en laat zien naar welke school ze na de basisschool gaan.", "en": "The table is about pupils in one town and shows which school they go to after primary school."},
+     {"x": "Hij vergelijkt twee groepen: kinderen van ouders met een universitaire opleiding en kinderen van ouders zonder.", "en": "It compares two groups: children of parents with a university degree and children of parents without one."},
+     {"x": "Van de eerste groep gaat de helft naar het vwo.", "en": "Of the first group, half go to vwo."},
+     {"x": "Van de tweede groep is dat maar vijftien procent.", "en": "Of the second group, it's only fifteen percent."},
+     {"x": "Bij het vmbo is het precies andersom: twintig procent tegenover zestig procent.", "en": "With vmbo it's exactly the other way round: twenty percent against sixty percent."},
+     {"x": "Alleen bij de havo zijn de groepen ongeveer even groot.", "en": "Only with havo are the groups about the same size."},
+     {"x": "Het grootste verschil zit dus bij het vwo en het vmbo.", "en": "So the biggest difference is in vwo and vmbo."},
+     {"x": "Dat betekent niet dat de ene groep slimmer is dan de andere.", "en": "That doesn't mean that one group is cleverer than the other."},
+     {"x": "Kinderen van hoogopgeleide ouders krijgen vaak meer hulp thuis, en soms bijles.", "en": "Children of highly educated parents often get more help at home, and sometimes tuition."},
+     {"x": "Ik vind dat de school die achterstand moet inhalen, niet de ouders.", "en": "I think the school should make up that disadvantage, not the parents."},
+     {"x": "Scholen zouden bijvoorbeeld gratis huiswerkbegeleiding kunnen geven.", "en": "Schools could, for example, give free homework support."},
+     {"x": "Daarnaast moeten leerkrachten kansrijk adviseren: bij twijfel het hogere niveau.", "en": "Besides, teachers should advise kansrijk: if in doubt, the higher level."},
+     {"x": "Kortom, de tabel laat zien dat gelijke kansen nog geen werkelijkheid zijn.", "en": "In short, the table shows that equal opportunities are not yet a reality."}
+    ]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-06-w1",
+   "title": "An email about the school advice",
+   "prompt": "Your child is in group 8 and has a provisional school advice you have doubts about. Write an email to the teacher: say that you would like to talk about the advice, why, and when you can come. Say u. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Beste mevrouw ... or Beste meneer ...,", "The advice your child got, and why you have doubts", "That you would like to talk", "When you can come", "Met vriendelijke groet, your name"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "An opening: Beste or Geachte", "type": "regex", "pattern": "beste|geachte"},
+    {"label": "The advice: advies", "type": "regex", "pattern": "advies"},
+    {"label": "Why: omdat, want, doordat, aangezien", "type": "regex", "pattern": "\\b(omdat|want|doordat|aangezien)\\b"},
+    {"label": "When you can come: a day or a time", "type": "regex", "pattern": "maandag|dinsdag|woensdag|donderdag|vrijdag|\\buur\\b|middag|ochtend|avond"},
+    {"label": "A close: Met vriendelijke groet", "type": "regex", "pattern": "met vriendelijke groet|vriendelijke groeten|hartelijke groet"},
+    {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Beste mevrouw Takens,\n\nVorige week kregen wij het voorlopige schooladvies van Floris: vmbo. Eerlijk gezegd zijn we daarvan geschrokken, omdat zijn cijfers voor taal en rekenen het hele jaar goed zijn geweest. Thuis leest hij bovendien elke avond. We begrijpen dat u niet alleen naar cijfers kijkt, maar ook naar hoe hij werkt. Toch willen we graag weten waarom u voor dit advies heeft gekozen, en wat Floris kan doen om te laten zien wat hij kan.\n\nZou u tijd hebben voor een gesprek? Ik kan op dinsdag en donderdag na half drie, en mijn man kan op woensdagochtend. Als dat niet uitkomt, horen we graag wanneer het u wel past.\n\nAlvast bedankt voor uw antwoord.\n\nMet vriendelijke groet,\nLinda Veenstra"
+  },
+  {
+   "id": "b2-06-w2",
+   "title": "A betoog for the school magazine",
+   "prompt": "Write a betoog for a school magazine on the stelling 'Kinderen moeten pas op hun vijftiende kiezen'. You may agree or disagree. Give it a title, an introduction with your stelling, two arguments, a counter-argument that you answer, and a conclusion. 250 to 350 words.",
+   "minWords": 250,
+   "maxWords": 350,
+   "essay": true,
+   "plan": ["A title", "Introduction: the subject and your stelling", "Argument 1, with an example", "Argument 2", "The counter-argument: Tegenstanders zeggen dat ... Dat is waar, maar ...", "Conclusion: the stelling again and a proposal"],
+   "checks": [
+    {"label": "At least 250 words", "type": "minWords", "n": 250},
+    {"label": "Paragraphs, with an empty line between them", "type": "regex", "pattern": "(\\n\\s*\\n[\\s\\S]*){4}"},
+    {"label": "The stelling: kiezen at fifteen (vijftiende, vijftien, 15)", "type": "regex", "pattern": "vijftiende|vijftien|\\b15\\b"},
+    {"label": "Signal words for your arguments: ten eerste, daarnaast, bovendien, ten tweede", "type": "regex", "pattern": "ten eerste|daarnaast|bovendien|ten tweede"},
+    {"label": "A counter-argument: tegenstanders, sommige mensen, dat is waar, aan de andere kant", "type": "regex", "pattern": "tegenstanders|sommige mensen|sommigen|dat is waar|aan de andere kant|natuurlijk"},
+    {"label": "A conclusion: kortom, al met al, samenvattend, daarom", "type": "regex", "pattern": "kortom|al met al|samenvattend|concluderend|daarom"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Kiezen kan ook later\n\nIn Nederland kiezen kinderen al op hun twaalfde tussen vmbo, havo en vwo. Die keuze bepaalt voor een groot deel welke opleiding ze later kunnen doen. Ik vind dat kinderen pas op hun vijftiende zouden moeten kiezen.\n\nTen eerste ontwikkelen veel kinderen zich pas na hun twaalfde. Een kind dat in groep 8 nog moeite heeft met lezen, kan twee jaar later een van de beste van de klas zijn. Mijn neef kreeg bijvoorbeeld een vmbo-advies, maar hij haalde later zonder problemen zijn vwo-diploma. Hij heeft er wel twee jaar langer over gedaan.\n\nDaarnaast hangt een vroege keuze te veel af van de ouders. Kinderen van wie de ouders bijles kunnen betalen, hebben een voorsprong. Hoe later de keuze valt, des te kleiner wordt die voorsprong, want de school heeft dan meer tijd om achterstanden in te halen.\n\nTegenstanders zeggen dat sterke leerlingen zich vervelen in een klas met kinderen van alle niveaus. Dat is waar, maar dat probleem is op te lossen. Een goede leerkracht kan sterke leerlingen extra opdrachten geven, terwijl ze in dezelfde klas blijven. Bovendien leren ze daar iets wat ook belangrijk is: samenwerken met mensen die anders zijn dan zij.\n\nKortom, een keuze op je twaalfde is voor veel kinderen te vroeg. Ik stel voor dat alle middelbare scholen beginnen met drie jaar brugklas voor iedereen. Pas daarna kiezen de leerlingen, met een advies dat niet alleen op een toets, maar ook op drie jaar werk is gebaseerd. Dan kiezen kinderen niet op een vaste leeftijd, maar wanneer ze er klaar voor zijn."
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "Heeft de school een tuin?", "en": "Has the school got a garden?", "x": "De school heeft noch een tuin noch een sportveld.", "options": ["Ja, en ook een sportveld.", "Nee, alleen een sportveld.", "Nee, en ook geen sportveld."], "optionsEn": ["Yes, and a sports field too.", "No, only a sports field.", "No, and no sports field either."], "answer": 2, "why": "Noch ... noch = neither ... nor.", "lesson": "b2-06-l1"},
+  {"kind": "choose", "q": "\"Both my son and my daughter\": which one?", "options": ["zowel mijn zoon als mijn dochter", "zowel mijn zoon en mijn dochter", "noch mijn zoon als mijn dochter"], "answer": 0, "why": "Zowel ... als.", "lesson": "b2-06-l1"},
+  {"kind": "gap", "q": "Ze spreekt zowel Engels ___ Duits.", "x": "als", "en": "She speaks both English and German.", "why": "Zowel ... als.", "lesson": "b2-06-l1"},
+  {"kind": "type", "en": "After havo she went to a university of applied sciences.", "x": "Na de havo ging ze naar het hbo.", "alts": ["Na de havo ging ze naar een hogeschool.", "Na de havo is ze naar het hbo gegaan.", "Na de havo is ze naar een hogeschool gegaan.", "Ze ging na de havo naar het hbo.", "Ze is na de havo naar het hbo gegaan.", "Na de havo ging zij naar het hbo.", "Ze ging na de havo naar een hogeschool."], "why": "Na de havo first, then the verb.", "lesson": "b2-06-l1"},
+  {"kind": "fix", "bad": "Niet alleen hij leerde Nederlands, hij leerde ook Engels.", "x": "Niet alleen leerde hij Nederlands, hij leerde ook Engels.", "alts": ["Hij leerde niet alleen Nederlands, maar ook Engels."], "en": "Not only did he learn Dutch, he also learned English.", "why": "Niet alleen first: the verb next.", "lesson": "b2-06-l1"},
+  {"kind": "choose", "q": "Wanneer kunt u komen?", "en": "When can you come?", "x": "U kunt hetzij op maandag, hetzij op woensdag komen.", "options": ["alleen op woensdag", "op een van die twee dagen", "op maandag en op woensdag allebei"], "optionsEn": ["only on Wednesday", "on one of those two days", "on both Monday and Wednesday"], "answer": 1, "why": "Hetzij ... hetzij = either ... or.", "lesson": "b2-06-l1"},
+  {"kind": "choose", "q": "Wat gebeurde er als hij meer oefende?", "en": "What happened when he practised more?", "x": "Hoe vaker hij oefende, des te rustiger werd hij.", "options": ["Hij werd zenuwachtiger.", "Hij werd rustiger.", "Er veranderde niets."], "optionsEn": ["He got more nervous.", "He got calmer.", "Nothing changed."], "answer": 1, "why": "Hoe vaker ..., des te rustiger.", "lesson": "b2-06-l2"},
+  {"kind": "gap", "q": "___ langer ze in Nederland woont, des te beter spreekt ze de taal.", "x": "Hoe", "en": "The longer she lives in the Netherlands, the better she speaks the language.", "why": "Hoe ... des te.", "lesson": "b2-06-l2"},
+  {"kind": "fix", "bad": "Hoe eerder je begint, des te je wordt beter.", "x": "Hoe eerder je begint, des te beter word je.", "en": "The sooner you start, the better you get.", "why": "Des te + comparative, then the verb; word je, without t.", "lesson": "b2-06-l2"},
+  {"kind": "type", "en": "On the one hand the school is big. On the other hand it is close by.", "x": "Enerzijds is de school groot. Anderzijds ligt hij dichtbij.", "alts": ["Enerzijds is de school groot, anderzijds ligt hij dichtbij.", "Enerzijds is de school groot. Anderzijds is hij dichtbij.", "Enerzijds is de school groot. Anderzijds ligt ze dichtbij.", "Enerzijds is de school groot. Anderzijds ligt die dichtbij.", "Enerzijds is de school groot, anderzijds ligt ze dichtbij.", "Enerzijds is de school groot, anderzijds is hij dichtbij."], "why": "Each opens a sentence, the verb next.", "lesson": "b2-06-l2"},
+  {"kind": "choose", "q": "Waarom krijgt groep 6 op vrijdag geen les?", "en": "Why does group 6 have no lessons on Friday?", "x": "Door het lerarentekort krijgt groep 6 op vrijdag geen les.", "options": ["De leerkracht is ziek.", "De kinderen hebben een toets.", "Er zijn te weinig leraren."], "optionsEn": ["The teacher is ill.", "The children have a test.", "There are too few teachers."], "answer": 2, "why": "Het lerarentekort.", "lesson": "b2-06-l2"},
+  {"kind": "choose", "q": "Which one is right in careful writing?", "options": ["Echter, de toets was makkelijk.", "De toets was echter makkelijk.", "Echter de toets makkelijk was."], "answer": 1, "why": "Echter after the verb.", "lesson": "b2-06-l3"},
+  {"kind": "gap", "q": "Mijn broer wil naar de havo. Mijn zus wil ___ naar het vmbo.", "x": "daarentegen", "en": "My brother wants to go to havo. My sister, on the other hand, wants to go to vmbo.", "why": "Two things set against each other: daarentegen.", "lesson": "b2-06-l3"},
+  {"kind": "choose", "q": "Hoe was de ouderavond volgens de schrijver?", "en": "What was the parents' evening like, according to the writer?", "x": "Al met al was het een goede ouderavond.", "options": ["alles bij elkaar goed", "slecht, op een paar dingen na", "te lang"], "optionsEn": ["good, all things considered", "bad, apart from a few things", "too long"], "answer": 0, "why": "Al met al = all in all.", "lesson": "b2-06-l3"},
+  {"kind": "type", "en": "Firstly, the classes are too big.", "x": "Ten eerste zijn de klassen te groot.", "why": "Ten eerste, then the verb.", "lesson": "b2-06-l3"},
+  {"kind": "fix", "bad": "Ten tweede de toets is maar één dag.", "x": "Ten tweede is de toets maar één dag.", "en": "Secondly, the test is only one day.", "why": "Ten tweede first: the verb next.", "lesson": "b2-06-l3"},
+  {"kind": "choose", "q": "Wat vindt de schrijver van bijles?", "en": "What does the writer think of tuition?", "x": "Tegenstanders zeggen dat bijles oneerlijk is. Dat is waar, maar het helpt wel.", "options": ["Het is eerlijk en altijd nuttig.", "Het helpt niet.", "Het is oneerlijk, maar nuttig."], "optionsEn": ["It's fair and always useful.", "It doesn't help.", "It's unfair, but useful."], "answer": 2, "why": "Dat is waar, maar ...", "lesson": "b2-06-l4"},
+  {"kind": "choose", "q": "Which text defends one stelling?", "options": ["een beschouwing", "een verslag", "een betoog"], "answer": 2, "why": "Een betoog defends one stelling.", "lesson": "b2-06-l4"},
+  {"kind": "gap", "q": "Een sterke stelling moet je ___ met feiten en voorbeelden.", "x": "onderbouwen", "en": "You have to support a strong thesis with facts and examples.", "why": "Onderbouwen met.", "lesson": "b2-06-l4"},
+  {"kind": "type", "en": "That is true, but it is not the whole story.", "x": "Dat is waar, maar het is niet het hele verhaal.", "alts": ["Dat is waar, maar dat is niet het hele verhaal."], "why": "Het not dropped after maar.", "lesson": "b2-06-l4"},
+  {"kind": "fix", "bad": "Tegenstanders zeggen dat de school is te groot.", "x": "Tegenstanders zeggen dat de school te groot is.", "en": "Opponents say that the school is too big.", "why": "Verb last after dat.", "lesson": "b2-06-l4"},
+  {"kind": "choose", "q": "Is een vroege keuze een probleem?", "en": "Is an early choice a problem?", "x": "In veel gevallen is een vroege keuze geen probleem.", "options": ["altijd", "vaak niet", "nooit"], "optionsEn": ["always", "often not", "never"], "answer": 1, "why": "In veel gevallen = in many cases.", "lesson": "b2-06-l4"}
+ ]
+}

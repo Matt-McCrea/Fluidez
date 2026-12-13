@@ -1,0 +1,967 @@
+{
+ "id": "b2-15",
+ "band": "B2",
+ "n": 15,
+ "title": "Dutch or English? Loanwords, anglicisms and the languages of the Netherlands",
+ "goal": "Use English verbs and nouns in Dutch with Dutch forms, avoid the anglicisms that mark a learner, recognise what Dutch speakers say but do not write, and talk and read about English at universities, Frisian and dialect.",
+ "canDo": [
+  "Conjugate English verbs the Dutch way: gecanceld, geliket, gedeletet",
+  "Avoid English-shaped Dutch: het heeft geen zin, ik heb het naar mijn zin, ik woon hier al drie jaar",
+  "Recognise spoken forms you should not write: hun hebben, groter als",
+  "Talk and read about language and identity: English, Frisian, dialect, the mother tongue"
+ ],
+ "lessons": [
+  {
+   "id": "b2-15-l1",
+   "title": "English words in Dutch, and anglicisms to avoid",
+   "canDo": "Use English verbs and nouns with Dutch forms, and replace the English-shaped Dutch that marks a learner.",
+   "intro": "English verbs in Dutch take Dutch endings. This lesson has the rule for the past and the participle, the gender of English nouns, the anglicisms that mark a learner with the Dutch to use instead, and four false friends.",
+   "words": [
+    {"x": "het anglicisme (anglicismen)", "en": "anglicism"},
+    {"x": "het leenwoord (leenwoorden)", "en": "loanword"},
+    {"x": "de verengelsing", "en": "anglicisation"},
+    {"x": "verengelsen", "en": "to anglicise"},
+    {"x": "Engelstalig", "en": "English-language"},
+    {"x": "Nederlandstalig", "en": "Dutch-language"},
+    {"x": "cancelen (cancelde, gecanceld)", "en": "to cancel"},
+    {"x": "liken (likete, geliket)", "en": "to like (online)"},
+    {"x": "deleten (deletete, gedeletet)", "en": "to delete"},
+    {"x": "de uitdrukking (uitdrukkingen)", "en": "expression"},
+    {"x": "de zegswijze (zegswijzen)", "en": "saying"},
+    {"x": "de vertaling (vertalingen)", "en": "translation"},
+    {"x": "het taalgevoel", "en": "feel for language"},
+    {"x": "de woordenschat", "en": "vocabulary"},
+    {"x": "meelevend", "en": "sympathetic"},
+    {"x": "beheersen (beheerste, beheerst)", "en": "to control; to master (a language)"},
+    {"x": "werkelijk", "en": "real, actual; really"},
+    {"x": "sympathiek", "en": "likeable, nice"},
+    {"x": "het heeft geen zin", "en": "it's pointless, there's no point"},
+    {"x": "het naar je zin hebben", "en": "to have a good time"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "English verbs with Dutch endings"},
+    {"t": "p", "html": "An English verb in Dutch is a regular verb. Keep the English spelling of the stem and add Dutch endings. Choose <i>-te</i> or <i>-de</i> by the last sound of the stem, as for every regular verb: <i>-te</i> after the sounds of 't kofschip (t, k, f, s, ch, p), <i>-de</i> after the others."},
+    {"t": "table", "head": ["Infinitive", "Ik", "Past", "Participle", "Last sound"], "rows": [
+     ["cancelen", "ik cancel", "cancelde", "gecanceld", "l: -de, -d"],
+     ["mailen", "ik mail", "mailde", "gemaild", "l: -de, -d"],
+     ["downloaden", "ik download", "downloadde", "gedownload", "d: -de, -d"],
+     ["liken", "ik like", "likete", "geliket", "k: -te, -t"],
+     ["checken", "ik check", "checkte", "gecheckt", "k: -te, -t"],
+     ["deleten", "ik delete", "deletete", "gedeletet", "t: -te, -t"],
+     ["updaten", "ik update", "updatete", "geüpdatet", "t: -te, -t"]
+    ], "targetCols": [0, 1, 2, 3]},
+    {"t": "p", "html": "With <i>hij</i>, <i>zij</i> and <i>u</i> add <i>-t</i> to the stem: <i>hij liket</i>, <i>zij deletet</i>, <i>hij updatet</i>, <i>zij cancelt</i>."},
+    {"t": "ex", "items": [
+     {"x": "Ze heeft de afspraak gecanceld.", "en": "She has cancelled the appointment."},
+     {"x": "Hij heeft mijn foto meteen geliket.", "en": "He liked my photo straight away."},
+     {"x": "Ik heb de oude bestanden gedeletet.", "en": "I've deleted the old files."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik heb het gecanceled</i> is wrong: <i>Ik heb het gecanceld</i>.<br><i>Hij heeft het geliked</i> is wrong: <i>Hij heeft het geliket</i>."},
+    {"t": "h", "text": "English nouns"},
+    {"t": "p", "html": "Most English nouns take <i>de</i>: <i>de deadline</i>, <i>de app</i>, <i>de website</i>. Many that end in <i>-ment</i>, and some others, take <i>het</i>: <i>het management</i>, <i>het team</i>, <i>het event</i>. When in doubt, look the word up in the Woordenlijst, the official word list. The plural is usually <i>-s</i>: <i>de deadlines</i>, <i>de teams</i>."},
+    {"t": "h", "text": "Anglicisms that mark a learner"},
+    {"t": "p", "html": "These come from English word for word. A Dutch reader understands them, but they sound foreign, and in the exam they cost marks."},
+    {"t": "table", "head": ["English", "Not this", "Say this"], "rows": [
+     ["It makes no sense.", "Het maakt geen zin.", "Het heeft geen zin."],
+     ["I had a good time.", "Ik had een goede tijd.", "Ik heb het naar mijn zin gehad."],
+     ["I have lived here for three years.", "Ik woon hier sinds drie jaar.", "Ik woon hier al drie jaar."],
+     ["I'm cold.", "Ik ben koud.", "Ik heb het koud."],
+     ["to take a photo", "een foto nemen", "een foto maken"]
+    ], "targetCols": [1, 2]},
+    {"t": "p", "html": "<i>Sinds</i> takes a moment: <i>sinds 2024</i>, <i>sinds de zomer</i>. For a period up to now use <i>al</i>: <i>al drie jaar</i>. <i>Hij is goed in koken</i> is right, but <i>Hij kan goed koken</i> is more usual. <i>Ik realiseer me dat ...</i> is accepted; <i>ik besef dat ...</i> is better. <i>At the end of the day</i>, meaning when all is said and done, is <i>uiteindelijk</i>; <i>aan het eind van de dag</i> means only the evening."},
+    {"t": "h", "text": "False friends"},
+    {"t": "table", "head": ["Dutch", "Means", "For the English look-alike say"], "rows": [
+     ["controleren", "to check", "to control: beheersen"],
+     ["eventueel", "possibly, if need be", "eventually: uiteindelijk"],
+     ["actueel", "topical, current", "actual: werkelijk"],
+     ["sympathiek", "likeable, nice", "sympathetic: meelevend"]
+    ], "targetCols": [0]},
+    {"t": "ex", "items": [
+     {"x": "Eventueel kunnen we het volgende week doen.", "en": "If need be, we can do it next week."},
+     {"x": "Uiteindelijk hebben we het de week daarna gedaan.", "en": "In the end we did it the following week."},
+     {"x": "Wat is de werkelijke reden?", "en": "What is the actual reason?"},
+     {"x": "Ze luisterde meelevend naar zijn verhaal.", "en": "She listened sympathetically to his story."}
+    ]}
+   ],
+   "rules": [
+    "English verbs take Dutch endings: the stem as written, -te or -de by the last sound: likete, geliket; cancelde, gecanceld.",
+    "Most English nouns take de; het management, het team, het event. The plural is usually -s.",
+    "Het heeft geen zin. Ik heb het naar mijn zin. Ik woon hier al drie jaar. Ik heb het koud. Een foto maken.",
+    "False friends: controleren is check, eventueel is possibly, actueel is topical, sympathiek is likeable."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Wat is er met de afspraak gebeurd?", "en": "What has happened to the appointment?", "x": "Ik heb de afspraak van morgen gecanceld.", "options": ["Die is naar later verzet.", "Die gaat niet door.", "Die is nog een keer bevestigd."], "optionsEn": ["It has been moved to later.", "It isn't going ahead.", "It has been confirmed again."], "answer": 1, "why": "Cancelen: it's off."},
+     {"q": "Waarom belt de schrijver niet?", "en": "Why isn't the writer ringing?", "x": "Het heeft geen zin om nu nog te bellen; het kantoor is dicht.", "options": ["Het kantoor is al dicht.", "Hij heeft geen zin om te bellen.", "Hij weet het nummer niet meer."], "optionsEn": ["The office is already closed.", "He doesn't feel like ringing.", "He no longer knows the number."], "answer": 0, "why": "Het heeft geen zin = there's no point; geen zin hebben = not to feel like it."},
+     {"q": "Wat zegt de schrijver over volgende week?", "en": "What does the writer say about next week?", "x": "Eventueel kunnen we volgende week ook nog afspreken.", "options": ["Dan spreken ze uiteindelijk zeker af.", "Dan kan het ook, als het nodig is.", "Dan kunnen ze in elk geval niet."], "optionsEn": ["In the end they'll definitely meet then.", "That's possible too, if need be.", "They certainly can't then."], "answer": 1, "why": "Eventueel = possibly, if need be."},
+     {"q": "Wat voor man is hij?", "en": "What sort of man is he?", "x": "Iedereen vindt hem erg sympathiek.", "options": ["een man die met je meeleeft", "een man die snel kwaad wordt", "een man die mensen aardig vinden"], "optionsEn": ["a man who sympathises with you", "a man who gets angry quickly", "a man people find nice"], "answer": 2, "why": "Sympathiek = likeable."},
+     {"q": "Which one is right?", "options": ["Ik heb het bericht gedeleted.", "Ik heb het bericht gedeletet.", "Ik heb het bericht gedelete."], "answer": 1, "why": "Stem delete, last sound t: gedeletet."},
+     {"q": "Which one is right?", "options": ["Ik ben koud, mag het raam dicht?", "Ik heb koud, mag het raam dicht?", "Ik heb het koud, mag het raam dicht?"], "answer": 2, "why": "Het koud hebben."},
+     {"q": "Which one is right?", "options": ["We wonen hier sinds vijf jaar.", "We wonen hier al vijf jaar.", "We wonen hier voor vijf jaar."], "answer": 1, "why": "A period up to now: al."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "Gisteren ___. (de afspraak, ik, cancelen)", "x": "cancelde ik de afspraak", "alts": ["heb ik de afspraak gecanceld"], "en": "Yesterday I cancelled the appointment.", "why": "A time first: the verb next. Cancelen, cancelde."},
+     {"q": "Ze zegt dat ___. (ze, de foto, al, liken, hebben)", "x": "ze de foto al heeft geliket", "alts": ["ze de foto al geliket heeft"], "en": "She says she has already liked the photo.", "why": "Like + t: geliket."},
+     {"q": "Het heeft geen zin ___. (wachten, om, langer, te)", "x": "om langer te wachten", "en": "There's no point in waiting any longer.", "why": "Om ... te + infinitive."},
+     {"q": "Ik woon ___. (hier, vier jaar, al)", "x": "hier al vier jaar", "en": "I've lived here for four years.", "why": "Al + a period: it is still going on."},
+     {"q": "Hij heeft het bestand ___. (per ongeluk, deleten)", "x": "per ongeluk gedeletet", "en": "He deleted the file by mistake.", "why": "Delete + t: gedeletet."},
+     {"q": "Op het feest ___. (het, ik, naar mijn zin, hebben)", "x": "had ik het naar mijn zin", "alts": ["heb ik het naar mijn zin gehad"], "en": "I had a good time at the party.", "why": "Het naar je zin hebben."},
+     {"q": "Mijn vader ___. (koken, goed, kunnen)", "x": "kan goed koken", "en": "My father is good at cooking.", "why": "Goed kunnen + infinitive."},
+     {"q": "Wil je ___ van ons? (een foto, maken)", "x": "een foto maken", "en": "Will you take a photo of us?", "why": "Een foto maken, not nemen."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "I've updated the app.", "x": "Ik heb de app geüpdatet.", "alts": ["Ik heb de app bijgewerkt."], "why": "Update + t: geüpdatet."},
+     {"en": "There's no point in translating word for word.", "x": "Het heeft geen zin om woord voor woord te vertalen.", "alts": ["Het heeft geen zin woord voor woord te vertalen."], "why": "Het heeft geen zin om te ..."},
+     {"en": "Are you cold?", "x": "Heb je het koud?", "alts": ["Heb jij het koud?", "Hebt u het koud?", "Heeft u het koud?"], "why": "Het koud hebben."},
+     {"en": "Did you have a good time?", "x": "Heb je het naar je zin gehad?", "alts": ["Had je het naar je zin?", "Heb jij het naar je zin gehad?", "Heeft u het naar uw zin gehad?", "Hebt u het naar uw zin gehad?", "Had u het naar uw zin?"], "why": "Het naar je zin hebben."},
+     {"en": "She checks every translation twice.", "x": "Ze controleert elke vertaling twee keer.", "alts": ["Zij controleert elke vertaling twee keer.", "Ze controleert iedere vertaling twee keer.", "Ze checkt elke vertaling twee keer.", "Zij checkt elke vertaling twee keer.", "Ze controleert elke vertaling tweemaal."], "why": "Controleren = to check."},
+     {"en": "In the end we stayed at home.", "x": "Uiteindelijk zijn we thuisgebleven.", "alts": ["Uiteindelijk zijn wij thuisgebleven.", "Uiteindelijk bleven we thuis.", "Uiteindelijk bleven wij thuis."], "why": "In the end: uiteindelijk."},
+     {"en": "He has a large vocabulary.", "x": "Hij heeft een grote woordenschat.", "why": "De woordenschat."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word.", "items": [
+     {"q": "Downloaden is een Engels ___ in het Nederlands.", "x": "leenwoord", "en": "Downloaden is an English loanword in Dutch.", "why": "Het leenwoord."},
+     {"q": "Het maakt geen zin is een ___: het komt woord voor woord uit het Engels.", "x": "anglicisme", "en": "Het maakt geen zin is an anglicism: it comes word for word from English.", "why": "Het anglicisme."},
+     {"q": "Ze heeft een goed ___: ze hoort meteen wat niet klopt.", "x": "taalgevoel", "en": "She has a good feel for language: she hears straight away what's wrong.", "why": "Het taalgevoel."},
+     {"q": "Veel mensen maken zich zorgen over de ___ van het Nederlands.", "x": "verengelsing", "en": "Many people worry about the anglicisation of Dutch.", "why": "De verengelsing."},
+     {"q": "Hij luisterde ___ naar het verhaal van de oude man.", "x": "meelevend", "en": "He listened sympathetically to the old man's story.", "why": "Meelevend = sympathetic."},
+     {"q": "'Wie A zegt, moet ook B zeggen' is een bekende ___.", "x": "zegswijze", "alts": ["uitdrukking"], "en": "'In for a penny, in for a pound' is a well-known saying.", "why": "De zegswijze."},
+     {"q": "Het is een ___ krant: hij verschijnt in het Engels.", "x": "Engelstalige", "en": "It's an English-language newspaper: it comes out in English.", "why": "Een Engelstalige krant: -e before a de noun."},
+     {"q": "Ze ___ drie talen goed: Nederlands, Engels en Arabisch.", "x": "beheerst", "en": "She has a good command of three languages: Dutch, English and Arabic.", "why": "Een taal beheersen."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about English words in your Dutch: one you use, or an anglicism you used to make. Use an English verb in the past or the perfect, and het heeft geen zin or het naar mijn zin.", "checks": [
+      {"label": "An English verb with a Dutch ending: gedownload, geüpdatet, gecanceld, geliket ...", "type": "regex", "pattern": "ge(download|updat|üpdat|cancel|lik|delet|mail|check|googel|app)|(download|updat|cancel|lik|delet|mail|check|googel|app)(de|te)\\b"},
+      {"label": "het heeft geen zin, or het naar mijn zin", "type": "regex", "pattern": "geen zin|naar (mijn|m'n|je|ons|onze) zin"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Vroeger zei ik vaak: het maakt geen zin. Een collega legde me uit dat dat een anglicisme is, en nu zeg ik: het heeft geen zin. Gisteren heb ik een app geüpdatet en daarna per ongeluk al mijn oude berichten gedeletet. Daar heb ik nu spijt van."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-15-l2",
+   "title": "What people say but you do not write",
+   "canDo": "Recognise spoken forms that are not standard written Dutch, and write the standard form.",
+   "intro": "You will hear Dutch speakers use forms that are not standard written Dutch. This lesson shows the common ones, with the form to write in their place, and the forms that are fine.",
+   "words": [
+    {"x": "de spreektaal", "en": "spoken language"},
+    {"x": "de schrijftaal", "en": "written language"},
+    {"x": "de standaardtaal", "en": "standard language"},
+    {"x": "de norm (normen)", "en": "norm, standard"},
+    {"x": "correct", "en": "correct"},
+    {"x": "de taalfout (taalfouten)", "en": "language mistake"},
+    {"x": "het taalgebruik", "en": "use of language"},
+    {"x": "de taalkundige (taalkundigen)", "en": "linguist"},
+    {"x": "afkeuren (keurde af, afgekeurd)", "en": "to disapprove of, reject"},
+    {"x": "de purist (puristen)", "en": "purist"},
+    {"x": "het purisme", "en": "purism"},
+    {"x": "de eigenaardigheid (eigenaardigheden)", "en": "peculiarity"},
+    {"x": "uitspreken (sprak uit, uitgesproken)", "en": "to pronounce"},
+    {"x": "plat", "en": "broad, coarse (of speech); flat"},
+    {"x": "het taaladvies", "en": "language advice"},
+    {"x": "in de spreektaal", "en": "in spoken language"},
+    {"x": "volgens de norm", "en": "according to the standard"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Spoken and written Dutch"},
+    {"t": "p", "html": "Standard Dutch (<i>de standaardtaal</i>) is the Dutch of the news, of schools and of careful writing. Spoken Dutch (<i>de spreektaal</i>) is looser, and some forms you hear every day are not standard. They are not dialect and not slang: many educated speakers use them. Recognise them, and do not write them, in the exam or anywhere else."},
+    {"t": "table", "head": ["You hear", "You write", "English"], "rows": [
+     ["Hun hebben het gedaan.", "Zij hebben het gedaan.", "They did it."],
+     ["Hij is groter als ik.", "Hij is groter dan ik.", "He is taller than me."],
+     ["Me fiets is weg.", "Mijn fiets is weg.", "My bike's gone."],
+     ["Die z'n auto staat voor de deur.", "De auto van die man staat voor de deur.", "That man's car is outside."],
+     ["het boek wat ik las", "het boek dat ik las", "the book I read"],
+     ["'t Is koud. 'k Heb het koud.", "Het is koud. Ik heb het koud.", "It's cold. I'm cold."]
+    ], "targetCols": [0, 1]},
+    {"t": "p", "html": "<i>M'n</i>, <i>z'n</i> and <i>'t</i> are fine in a message to a friend, never in a formal letter."},
+    {"t": "h", "text": "Groter dan, even groot als"},
+    {"t": "p", "html": "After a comparative, write <i>dan</i>. <i>Als</i> after a comparative is very common in speech, but it is not accepted in standard Dutch. <i>Als</i> is right when two things are the same: <i>even groot als</i>, <i>zo oud als</i>."},
+    {"t": "ex", "items": [
+     {"x": "Mijn zus is ouder dan ik.", "en": "My sister is older than me."},
+     {"x": "Ze is even oud als haar man.", "en": "She is as old as her husband."},
+     {"x": "Het is hier drukker dan vorig jaar.", "en": "It's busier here than last year."}
+    ]},
+    {"t": "h", "text": "Dat or wat"},
+    {"t": "p", "html": "After a <i>de</i> or <i>het</i> noun, the relative pronoun is <i>die</i> or <i>dat</i>. <i>Wat</i> is right after <i>alles</i>, <i>iets</i>, <i>niets</i>, <i>het enige</i> and a superlative used as a noun."},
+    {"t": "ex", "items": [
+     {"x": "Het huis dat we kochten, staat aan de dijk.", "en": "The house we bought is on the dike."},
+     {"x": "Alles wat hij zei, klopte.", "en": "Everything he said was right."},
+     {"x": "Dat is het mooiste wat ik ken.", "en": "That's the most beautiful thing I know."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Hun hebben gelijk</i> is wrong in writing: <i>Zij hebben gelijk</i>.<br><i>ouder als ik</i> is wrong in writing: <i>ouder dan ik</i>.<br><i>het huis wat ik kocht</i> is wrong: <i>het huis dat ik kocht</i>."},
+    {"t": "h", "text": "Forms that are fine"},
+    {"t": "p", "html": "<i>Gaan</i> for the future is standard, in speech and in informal writing: <i>Ik ga het je vertellen.</i> A regional accent or a dialect word is not a mistake either. For doubts about the norm, the Dutch Language Union's advice service, taaladvies.net, gives the standard."}
+   ],
+   "rules": [
+    "Write zij or ze as the subject, never hun: Zij hebben gelijk.",
+    "After a comparative write dan: groter dan ik. When two things are the same: even groot als, zo oud als.",
+    "After a noun: die or dat. Wat after alles, iets, niets, het enige and a superlative.",
+    "M'n, z'n, 't and 'k only in messages to friends; mijn, zijn, het and ik in other writing."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Wie is het oudst?", "en": "Who is the oldest?", "x": "Mijn broer is twee jaar ouder als ik.", "options": ["de broer", "de spreker", "ze zijn even oud"], "optionsEn": ["the brother", "the speaker", "they're the same age"], "answer": 0, "why": "Ouder als, in speech = ouder dan."},
+     {"q": "Wie hebben er gewacht?", "en": "Who waited?", "x": "Hun hebben de hele middag op ons gewacht.", "options": ["wij", "zij", "jullie"], "optionsEn": ["we", "they", "you (plural)"], "answer": 1, "why": "Hun as a subject, in speech = zij."},
+     {"q": "Van wie is de tas?", "en": "Whose bag is it?", "x": "Me tas ligt nog in de auto van me broer.", "options": ["van de broer", "van de spreker", "van iemand anders"], "optionsEn": ["the brother's", "the speaker's", "someone else's"], "answer": 1, "why": "Me, in speech = mijn."},
+     {"q": "Wat vindt de spreker ervan?", "en": "What does the speaker think of it?", "x": "Dat is het mooiste wat ik in jaren heb gelezen.", "options": ["Het is te lang.", "Het is niet nieuw.", "Het is heel mooi."], "optionsEn": ["It's too long.", "It isn't new.", "It's very beautiful."], "answer": 2, "why": "Het mooiste wat: wat after a superlative."},
+     {"q": "Which one is right in a letter?", "options": ["Hun hebben het contract getekend.", "Hen hebben het contract getekend.", "Zij hebben het contract getekend."], "answer": 2, "why": "Zij as the subject."},
+     {"q": "Which one is right in a letter?", "options": ["De boerderij is ouder als het dorp.", "De boerderij is ouder dan het dorp.", "De boerderij is ouder of het dorp."], "answer": 1, "why": "After a comparative: dan."},
+     {"q": "Which one is right?", "options": ["De brief wat ze schreef, is lang.", "De brief dat ze schreef, is lang.", "De brief die ze schreef, is lang."], "answer": 2, "why": "De brief: die."}
+    ]},
+    {"kind": "gap", "title": "Spoken or written?", "help": "Fill in the word you would write in a letter.", "items": [
+     {"q": "___ hebben het zelf gezegd.", "x": "Zij", "alts": ["Ze"], "en": "They said it themselves.", "why": "Zij or ze as the subject."},
+     {"q": "Mijn zus is twee jaar ouder ___ ik.", "x": "dan", "en": "My sister is two years older than me.", "why": "After a comparative: dan."},
+     {"q": "Hij is even oud ___ ik.", "x": "als", "en": "He is as old as me.", "why": "Even oud als: the same."},
+     {"q": "Het huis ___ ze kochten, staat aan de dijk.", "x": "dat", "en": "The house they bought is on the dike.", "why": "Het huis: dat."},
+     {"q": "Alles ___ ze zei, klopte.", "x": "wat", "en": "Everything she said was right.", "why": "After alles: wat."},
+     {"q": "De vrouw ___ naast ons woont, spreekt Fries.", "x": "die", "en": "The woman who lives next door to us speaks Frisian.", "why": "De vrouw: die."},
+     {"q": "Het is hier veel drukker ___ vorig jaar.", "x": "dan", "en": "It's much busier here than last year.", "why": "After a comparative: dan."},
+     {"q": "Het enige ___ ik niet begrijp, is dat woord.", "x": "wat", "alts": ["dat"], "en": "The only thing I don't understand is that word.", "why": "After het enige: wat (dat is accepted too)."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "help": "Write it in Dutch, as you would write it.", "items": [
+     {"en": "They have already left.", "x": "Ze zijn al vertrokken.", "alts": ["Zij zijn al vertrokken.", "Ze zijn al weggegaan.", "Zij zijn al weggegaan."], "why": "Ze or zij, not hun."},
+     {"en": "My brother is taller than me.", "x": "Mijn broer is groter dan ik.", "alts": ["Mijn broer is langer dan ik."], "why": "After a comparative: dan."},
+     {"en": "Everything he said was true.", "x": "Alles wat hij zei, was waar.", "alts": ["Alles wat hij zei was waar.", "Alles wat hij heeft gezegd, was waar.", "Alles wat hij gezegd heeft, was waar."], "why": "After alles: wat."},
+     {"en": "The letter she wrote is on the table.", "x": "De brief die ze schreef, ligt op tafel.", "alts": ["De brief die ze schreef ligt op tafel.", "De brief die zij schreef, ligt op tafel.", "De brief die zij schreef ligt op tafel.", "De brief die ze heeft geschreven, ligt op tafel.", "De brief die ze geschreven heeft, ligt op tafel."], "why": "De brief: die."},
+     {"en": "You often hear that in spoken language.", "x": "In de spreektaal hoor je dat vaak.", "alts": ["Dat hoor je vaak in de spreektaal.", "In de spreektaal hoor je dat veel.", "In spreektaal hoor je dat vaak."], "why": "De spreektaal."},
+     {"en": "She is as old as her husband.", "x": "Ze is even oud als haar man.", "alts": ["Zij is even oud als haar man.", "Ze is net zo oud als haar man.", "Zij is net zo oud als haar man.", "Ze is zo oud als haar man."], "why": "The same: even oud als."},
+     {"en": "That is the nicest thing I've heard today.", "x": "Dat is het mooiste wat ik vandaag heb gehoord.", "alts": ["Dat is het mooiste wat ik vandaag gehoord heb.", "Dat is het leukste wat ik vandaag heb gehoord.", "Dat is het leukste wat ik vandaag gehoord heb.", "Dat is het mooiste dat ik vandaag heb gehoord.", "Dat is het leukste dat ik vandaag heb gehoord."], "why": "After a superlative: wat."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Ik heb ingelogt en het bestand gedownload.", "x": "Ik heb ingelogd en het bestand gedownload.", "en": "I logged in and downloaded the file.", "why": "Inloggen: the sound g, so -d."},
+     {"bad": "Ze heeft de afspraak gecanceled.", "x": "Ze heeft de afspraak gecanceld.", "en": "She has cancelled the appointment.", "why": "Cancel + d: gecanceld."},
+     {"bad": "Hij uitspreekt het woord anders.", "x": "Hij spreekt het woord anders uit.", "en": "He pronounces the word differently.", "why": "Uitspreken splits: spreekt ... uit."},
+     {"bad": "Kun je het even op zoeken?", "x": "Kun je het even opzoeken?", "en": "Can you look it up?", "why": "The infinitive is one word."},
+     {"bad": "Doordat ik te laat vertrok, ik miste de trein.", "x": "Doordat ik te laat vertrok, miste ik de trein.", "en": "Because I left too late, I missed the train.", "why": "After the doordat clause, the verb comes first."},
+     {"bad": "Er is veel mensen gekomen.", "x": "Er zijn veel mensen gekomen.", "en": "A lot of people have come.", "why": "Veel mensen: plural verb."},
+     {"bad": "Het aantal studenten zijn gestegen.", "x": "Het aantal studenten is gestegen.", "en": "The number of students has risen.", "why": "Het aantal: singular verb."},
+     {"bad": "De trein is uitgevallen omdat een storing.", "x": "De trein is uitgevallen door een storing.", "alts": ["De trein is uitgevallen vanwege een storing.", "De trein is uitgevallen omdat er een storing was."], "en": "The train was cancelled because of a fault.", "why": "Omdat needs a clause; before a noun: door."},
+     {"bad": "Ik heb het formulier ingevult.", "x": "Ik heb het formulier ingevuld.", "en": "I've filled in the form.", "why": "Invullen: the sound l, so -d."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about the Dutch around you: where you hear loose spoken Dutch, and how you write in an email or a letter. Use a comparison with dan.", "checks": [
+      {"label": "A comparison with dan", "type": "regex", "pattern": "\\bdan\\b"},
+      {"label": "Where you hear it: hoor, zegt, praten", "type": "regex", "pattern": "hoor|zeg|zei|praat"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Op mijn werk praten de meeste mensen veel losser dan in hun mails. Ze laten letters weg en zeggen dingen die je niet schrijft. Ik hoor het graag, maar in een brief schrijf ik altijd de standaardtaal. Mijn collega's lachen daar soms om."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-15-l3",
+   "title": "Language and identity: English, Frisian, dialect",
+   "canDo": "Talk and read about the languages of the Netherlands, dialect and accent, and English at university.",
+   "intro": "Words to talk about the languages of the Netherlands: Frisian, the regional languages, dialects, accents and English at university. The lesson ends with an email full of anglicisms to put right.",
+   "words": [
+    {"x": "het dialect (dialecten)", "en": "dialect"},
+    {"x": "de streektaal (streektalen)", "en": "regional language"},
+    {"x": "het Fries", "en": "Frisian (the language)"},
+    {"x": "tweetalig", "en": "bilingual"},
+    {"x": "de voertaal (voertalen)", "en": "language of teaching, working language"},
+    {"x": "het accent (accenten)", "en": "accent"},
+    {"x": "de tongval", "en": "way of speaking, regional accent"},
+    {"x": "de klank (klanken)", "en": "sound"},
+    {"x": "de minderheidstaal (minderheidstalen)", "en": "minority language"},
+    {"x": "de internationalisering", "en": "internationalisation"},
+    {"x": "het erfgoed", "en": "heritage"},
+    {"x": "immaterieel", "en": "intangible"},
+    {"x": "de taalgrens (taalgrenzen)", "en": "language border"},
+    {"x": "de identiteit (identiteiten)", "en": "identity"},
+    {"x": "het gewest (gewesten)", "en": "region"},
+    {"x": "internationaal", "en": "international"},
+    {"x": "de zachte g", "en": "the soft g"},
+    {"x": "plat praten", "en": "to speak broad dialect"},
+    {"x": "met een accent spreken", "en": "to speak with an accent"},
+    {"x": "van huis uit", "en": "from home, by upbringing"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "The languages of the Netherlands"},
+    {"t": "p", "html": "Dutch is the language of the whole country. Frisian (<i>het Fries</i>) is an official language in the province of Friesland, beside Dutch, and many Frisians grow up bilingual (<i>tweetalig</i>). Regional languages are recognised too: Nedersaksisch (Low Saxon) in the north-east and east, the family to which the old dialects around Zutphen belong, and Limburgs in the south. Dialects differ from village to village, and fewer young people speak them."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Mijn moedertaal is het Fries.", "My mother tongue is Frisian."],
+     ["Met mijn moeder spreek ik Fries, op mijn werk Nederlands.", "With my mother I speak Frisian, at work Dutch."],
+     ["Ik voel me thuis in twee talen.", "I feel at home in two languages."],
+     ["Thuis spraken we plat.", "At home we spoke broad dialect."],
+     ["Van huis uit spreek ik Limburgs.", "I grew up speaking Limburgish."],
+     ["Ze spreekt met een Fries accent.", "She speaks with a Frisian accent."]
+    ], "targetCols": [0]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik spreek in Fries met mijn moeder</i> is wrong: <i>Ik spreek Fries met mijn moeder</i>.<br><i>een zware accent</i> is wrong: <i>een zwaar accent</i>."},
+    {"t": "h", "text": "Accent and tongval"},
+    {"t": "p", "html": "<i>Een accent</i> is the way someone's speech sounds; <i>de tongval</i> is the same, said of a region: <i>een Twentse tongval</i>. In the south many people have a soft g (<i>de zachte g</i>); in the north and west the g is hard. An accent belongs to a person, and it is not a mistake. Many people see their dialect as heritage you cannot touch but can lose: <i>immaterieel erfgoed</i>."},
+    {"t": "h", "text": "English at university"},
+    {"t": "p", "html": "At Dutch universities many master's courses, and some bachelor's courses, are taught in English. The language of teaching is <i>de voertaal</i>. There is a public debate about how far that should go: some worry about Dutch as a language of science, others about rooms for students; the universities point to <i>de internationalisering</i>."},
+    {"t": "ex", "items": [
+     {"x": "Bij deze master is Engels de voertaal.", "en": "English is the language of teaching in this master's."},
+     {"x": "Ze is tweetalig opgegroeid, met Fries en Nederlands.", "en": "She grew up bilingual, with Frisian and Dutch."},
+     {"x": "Het Fries is een minderheidstaal.", "en": "Frisian is a minority language."},
+     {"x": "In België loopt de taalgrens tussen het Nederlands en het Frans dwars door het land.", "en": "In Belgium the language border between Dutch and French runs right across the country."},
+     {"x": "Een regio heet in België officieel een gewest: het Vlaamse Gewest.", "en": "In Belgium a region is officially called a gewest: the Flemish Region."}
+    ]}
+   ],
+   "rules": [
+    "No preposition before a language: Ik spreek Fries met mijn moeder.",
+    "Het accent, het dialect, het Fries: een zwaar accent, een oud dialect.",
+    "Plat praten is speaking broad dialect; met een accent spreken is speaking with an accent.",
+    "De voertaal is the language of teaching or work: Engels is de voertaal van deze master."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Welke taal sprak de buurvrouw als kind thuis?", "en": "Which language did the neighbour speak at home as a child?", "x": "Mijn buurvrouw spreekt van huis uit Fries. Nederlands leerde ze pas op school.", "options": ["Nederlands", "Fries", "allebei"], "optionsEn": ["Dutch", "Frisian", "both"], "answer": 1, "why": "Van huis uit = from home."},
+     {"q": "Wat betekent dat?", "en": "What does that mean?", "x": "Bij deze opleiding is Engels de voertaal.", "options": ["Er zijn ook lessen Engels.", "De lessen zijn in het Engels.", "Je leert er Engels als vak."], "optionsEn": ["There are English lessons too.", "The classes are in English.", "You learn English as a subject there."], "answer": 1, "why": "De voertaal = the language of teaching."},
+     {"q": "Wie kan het dialect nog verstaan?", "en": "Who can still understand the dialect?", "x": "Opa praatte plat. Mijn vader verstaat het nog, maar ik niet meer.", "options": ["alleen de spreker", "de spreker en de vader", "opa en de vader"], "optionsEn": ["only the speaker", "the speaker and the father", "grandad and the father"], "answer": 2, "why": "Ik niet meer: not the speaker."},
+     {"q": "Wat hoor je aan haar?", "en": "What can you hear from her speech?", "x": "Ze heeft een zachte g.", "options": ["waar ze vandaan komt", "hoe oud ze ongeveer is", "welk werk ze precies doet"], "optionsEn": ["where she comes from", "roughly how old she is", "what work exactly she does"], "answer": 0, "why": "The soft g: the south."},
+     {"q": "Which one is right?", "options": ["Met mijn moeder spreek ik in Fries.", "Met mijn moeder spreek ik Fries.", "Met mijn moeder spreek ik de Fries."], "answer": 1, "why": "No preposition before the language."},
+     {"q": "Which one is right?", "options": ["Hij heeft een zwaar accent.", "Hij heeft een zware accent.", "Hij heeft zware accent."], "answer": 0, "why": "Het accent: een zwaar accent."},
+     {"q": "Which one is right?", "options": ["De universiteit's voertaal is Engels.", "De voertaal van de universiteit is Engels.", "De universiteit z'n voertaal is Engels."], "answer": 1, "why": "Van + the noun."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word.", "items": [
+     {"q": "In Friesland groeien veel kinderen ___ op: met Fries en Nederlands.", "x": "tweetalig", "en": "In Friesland many children grow up bilingual: with Frisian and Dutch.", "why": "Tweetalig."},
+     {"q": "Een ___ is een taal van één deel van het land, zoals het Limburgs.", "x": "streektaal", "en": "A regional language is a language of one part of the country, like Limburgish.", "why": "De streektaal."},
+     {"q": "Bij veel masteropleidingen is Engels de ___.", "x": "voertaal", "en": "In many master's courses English is the language of teaching.", "why": "De voertaal."},
+     {"q": "Hij woont al twintig jaar in Utrecht, maar je hoort nog steeds zijn Twentse ___.", "x": "tongval", "alts": ["accent"], "en": "He has lived in Utrecht for twenty years, but you can still hear his Twente accent.", "why": "Een Twentse tongval."},
+     {"q": "Voor veel mensen hoort hun dialect bij hun ___.", "x": "identiteit", "en": "For many people their dialect is part of their identity.", "why": "De identiteit."},
+     {"q": "In België loopt de ___ tussen het Nederlands en het Frans dwars door het land.", "x": "taalgrens", "en": "In Belgium the language border between Dutch and French runs right across the country.", "why": "De taalgrens."},
+     {"q": "Het Fries is een ___: veel minder mensen spreken het dan het Nederlands.", "x": "minderheidstaal", "en": "Frisian is a minority language: far fewer people speak it than Dutch.", "why": "De minderheidstaal."},
+     {"q": "Een dialect kun je niet aanraken: het is ___ erfgoed.", "x": "immaterieel", "en": "You can't touch a dialect: it is intangible heritage.", "why": "Immaterieel erfgoed."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "I speak Frisian with my mother.", "x": "Ik spreek Fries met mijn moeder.", "alts": ["Met mijn moeder spreek ik Fries.", "Ik praat Fries met mijn moeder.", "Met mijn moeder praat ik Fries."], "why": "No preposition before the language."},
+     {"en": "She grew up bilingual.", "x": "Ze is tweetalig opgegroeid.", "alts": ["Zij is tweetalig opgegroeid.", "Ze groeide tweetalig op.", "Zij groeide tweetalig op."], "why": "Opgroeien takes zijn."},
+     {"en": "My grandfather spoke broad dialect.", "x": "Mijn opa praatte plat.", "alts": ["Mijn grootvader praatte plat.", "Mijn opa sprak plat.", "Mijn grootvader sprak plat.", "Mijn opa sprak dialect.", "Mijn grootvader sprak dialect."], "why": "Plat praten."},
+     {"en": "You can hear that she comes from the south.", "x": "Je hoort dat ze uit het zuiden komt.", "alts": ["Je kunt horen dat ze uit het zuiden komt.", "Je hoort dat zij uit het zuiden komt.", "Je kunt horen dat zij uit het zuiden komt."], "why": "Dat: the verb last."},
+     {"en": "I feel at home in two languages.", "x": "Ik voel me thuis in twee talen.", "alts": ["Ik voel mij thuis in twee talen."], "why": "Zich thuis voelen in."},
+     {"en": "He speaks Dutch with an English accent.", "x": "Hij spreekt Nederlands met een Engels accent.", "alts": ["Hij praat Nederlands met een Engels accent."], "why": "Het accent: een Engels accent."}
+    ]},
+    {"kind": "fix", "title": "An email full of anglicisms", "help": "An email from an English speaker to a Dutch colleague. Each line has one mistake. Put it right.", "items": [
+     {"bad": "Ik heb onze afspraak van vrijdag gecanceled, want ik ben ziek.", "x": "Ik heb onze afspraak van vrijdag gecanceld, want ik ben ziek.", "en": "I've cancelled our appointment on Friday, because I'm ill.", "why": "Cancel + d: gecanceld."},
+     {"bad": "Ik ben koud en ik blijf vandaag in bed.", "x": "Ik heb het koud en ik blijf vandaag in bed.", "en": "I'm cold and I'm staying in bed today.", "why": "Het koud hebben."},
+     {"bad": "De actuele reden is volgens mij dat ik te hard werk.", "x": "De werkelijke reden is volgens mij dat ik te hard werk.", "en": "The actual reason, I think, is that I work too hard.", "why": "Actual: werkelijk."},
+     {"bad": "Het maakt geen zin om nu de cijfers te checken.", "x": "Het heeft geen zin om nu de cijfers te checken.", "en": "There's no point in checking the figures now.", "why": "Het heeft geen zin."},
+     {"bad": "Ik heb je de cijfers gemaild, maar ik heb per ongeluk de nieuwe versie gedeleted.", "x": "Ik heb je de cijfers gemaild, maar ik heb per ongeluk de nieuwe versie gedeletet.", "en": "I emailed you the figures, but I deleted the new version by mistake.", "why": "Delete + t: gedeletet."},
+     {"bad": "Ik stuur je het nieuwe planning morgen.", "x": "Ik stuur je de nieuwe planning morgen.", "alts": ["Ik stuur je morgen de nieuwe planning."], "en": "I'll send you the new schedule tomorrow.", "why": "De planning."},
+     {"bad": "Ik werk hier sinds drie maanden en ik heb het echt naar mijn zin.", "x": "Ik werk hier al drie maanden en ik heb het echt naar mijn zin.", "en": "I've been working here for three months and I really enjoy it.", "why": "A period up to now: al."},
+     {"bad": "Bedankt nog voor je sympathieke kaartje toen mijn vader in het ziekenhuis lag.", "x": "Bedankt nog voor je meelevende kaartje toen mijn vader in het ziekenhuis lag.", "en": "Thanks again for your kind card when my father was in hospital.", "why": "Sympathetic: meelevend."},
+     {"bad": "Op het feest heb ik veel foto's genomen; ik stuur ze je later.", "x": "Op het feest heb ik veel foto's gemaakt; ik stuur ze je later.", "en": "I took a lot of photos at the party; I'll send them to you later.", "why": "Een foto maken."},
+     {"bad": "Over het project: aan het eind van de dag is het jouw beslissing.", "x": "Over het project: uiteindelijk is het jouw beslissing.", "en": "About the project: at the end of the day it's your decision.", "why": "When all is said and done: uiteindelijk."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about the languages in your life: your mother tongue, where you use which language, and whether people hear an accent in your Dutch.", "checks": [
+      {"label": "Your mother tongue: moedertaal", "type": "regex", "pattern": "moedertaal"},
+      {"label": "An accent or a way of speaking: accent, tongval, uitspraak", "type": "regex", "pattern": "accent|tongval|uitspra"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Mijn moedertaal is Engels. Op mijn werk spreek ik Nederlands, en met mijn familie Engels. Ik voel me nog niet helemaal thuis in het Nederlands. Iedereen hoort meteen dat ik een Engels accent heb, maar dat vind ik niet erg."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-15-story",
+   "title": "The old deep",
+   "band": "B2",
+   "recap": "In April a salesman sold Kees flood barriers at the door; Clare helped him cancel the purchase, and his deposit came back. At the end of April Gert and Marja counted more than 4,000 signatures on the action group's petition, Kees's among them.",
+   "cast": [
+    ["Clare", "a furniture maker; runs Werkplaats Vos with Joost"],
+    ["Annemiek Hoekstra", "project leader at the water board, from Friesland"],
+    ["Yara Haddad", "31, a historian at the museum in Zutphen"],
+    ["Kees Dekker", "86, the old cabinetmaker; his father kept the notebooks"],
+    ["Gert and Marja Wolters", "dairy farmers across the river"]
+   ],
+   "gloss": [
+    {"x": "iemand op de koffie vragen", "en": "to invite someone for coffee"},
+    {"x": "de kantine", "en": "canteen"},
+    {"x": "de dumkes", "en": "small Frisian biscuits"},
+    {"x": "dromen (droomde, gedroomd)", "en": "to dream"},
+    {"x": "geen van ons drieën", "en": "none of the three of us"},
+    {"x": "de map (mappen)", "en": "folder"},
+    {"x": "het handschrift", "en": "handwriting"},
+    {"x": "zijn hoofd schudden", "en": "to shake one's head"},
+    {"x": "klaarliggen", "en": "to be ready, laid out"},
+    {"x": "de leesbril", "en": "reading glasses"},
+    {"x": "het diep", "en": "deep water, channel"},
+    {"x": "de grootvader", "en": "grandfather"},
+    {"x": "het sprookje", "en": "fairy tale"},
+    {"x": "de stok", "en": "walking stick"},
+    {"x": "de streek (streken)", "en": "area, region"}
+   ],
+   "paras": [
+    [
+     {"x": "Op dinsdagochtend 9 mei vroeg Annemiek Hoekstra Clare en Yara op de koffie bij het waterschap.", "en": "On the morning of Tuesday 9 May Annemiek Hoekstra invited Clare and Yara for coffee at the water board."},
+     {"x": "Het kantoor was een modern gebouw van glas en hout, vlak achter de dijk.", "en": "The office was a modern building of glass and wood, just behind the dike."},
+     {"x": "Vanaf de tweede verdieping keek je over de dijk heen naar de rivier.", "en": "From the second floor you could see over the dike to the river."},
+     {"x": "Annemiek had koffie gehaald in de kantine en een schaal met Friese dumkes op tafel gezet.", "en": "Annemiek had fetched coffee from the canteen and put a dish of Frisian biscuits on the table."},
+     {"x": "Die stuurde haar moeder haar elke maand, zei ze.", "en": "Her mother sent them to her every month, she said."}
+    ],
+    [
+     {"x": "Ze praatten eerst over de werkplaats en over de tentoonstelling die Yara aan het voorbereiden was.", "en": "First they talked about the workshop and about the exhibition Yara was preparing."},
+     {"x": "Halverwege ging de telefoon van Annemiek. Ze keek naar het scherm en lachte.", "en": "Halfway through, Annemiek's phone rang. She looked at the screen and laughed."},
+     {"x": "Sorry, mijn moeder. Twee minuten.", "en": "Sorry, my mother. Two minutes.", "s": "Annemiek"},
+     {"x": "Ze liep naar het raam en praatte Fries, snel en zacht, en een paar keer lachte ze hardop.", "en": "She went over to the window and talked Frisian, fast and softly, and a few times she laughed out loud."},
+     {"x": "Clare verstond er geen woord van.", "en": "Clare didn't understand a word of it."},
+     {"x": "Yara hoorde af en toe iets wat op Nederlands leek, en dan weer niets.", "en": "Now and then Yara heard something that sounded like Dutch, and then nothing again."}
+    ],
+    [
+     {"x": "Toen Annemiek terugkwam, pakte ze haar kopje en ging ze weer zitten.", "en": "When Annemiek came back, she picked up her cup and sat down again."},
+     {"x": "Ze belt altijd op het verkeerde moment. Tot mijn twintigste droomde ik in het Fries, wisten jullie dat?", "en": "She always rings at the wrong moment. I dreamt in Frisian until I was twenty, did you know that?", "s": "Annemiek"},
+     {"x": "Nu droom ik in het Nederlands. Maar tellen doe ik nog altijd in het Fries.", "en": "Now I dream in Dutch. But I still count in Frisian.", "s": "Annemiek"},
+     {"x": "Ik tel in het Arabisch. Zeker als ik moe ben.", "en": "I count in Arabic. Certainly when I'm tired.", "s": "Yara"},
+     {"x": "En ik in het Engels.", "en": "And I count in English.", "s": "Clare"},
+     {"x": "Ze keken elkaar aan.", "en": "They looked at each other."},
+     {"x": "Geen van ons drieën telt in het Nederlands.", "en": "None of the three of us counts in Dutch.", "s": "Clare"},
+     {"x": "En toch werken we alle drie de hele dag in het Nederlands.", "en": "And yet all three of us work in Dutch all day.", "s": "Annemiek"}
+    ],
+    [
+     {"x": "Toen haalde Annemiek een foto uit een map.", "en": "Then Annemiek took a photograph out of a folder."},
+     {"x": "Het was de bladzijde van januari 1926 uit het schrift van de vader van Kees: de lijn door de weilanden, en daarnaast de twee woorden in potlood.", "en": "It was the page of January 1926 from the notebook of Kees's father: the line through the meadows, and beside it the two words in pencil."},
+     {"x": "Het schrift zelf had ze in maart al aan Kees teruggegeven.", "en": "She had given the notebook itself back to Kees in March."},
+     {"x": "Heeft iemand van jullie al geprobeerd om deze twee woorden te lezen?", "en": "Has either of you tried to read these two words yet?", "s": "Annemiek"},
+     {"x": "Yara boog zich over de foto. Ze kon bijna elk oud handschrift lezen, maar nu schudde ze haar hoofd.", "en": "Yara bent over the photo. She could read almost any old handwriting, but now she shook her head."},
+     {"x": "De letters kan ik lezen. Maar dit lijkt op geen enkel Nederlands dat ik ken.", "en": "I can read the letters. But this looks like no Dutch I know.", "s": "Yara"},
+     {"x": "Op Fries lijkt het ook niet, dat weet ik zeker.", "en": "It doesn't look like Frisian either, I'm sure of that.", "s": "Annemiek"},
+     {"x": "Clare en Yara maakten allebei met hun telefoon een foto van de foto.", "en": "Clare and Yara both took a photo of the photo with their phones."},
+     {"x": "Clare keek er lang naar, en ze dacht aan Gert, die zijn hele leven aan de overkant van de rivier had gewoond.", "en": "Clare looked at it for a long time, and she thought of Gert, who had lived all his life across the river."}
+    ],
+    [
+     {"x": "Die avond haalde Clare Kees op in De Hoven.", "en": "That evening Clare picked Kees up in De Hoven."},
+     {"x": "Hij had het schrift van 1926 al klaarliggen, in een plastic tas, en onderweg zei hij bijna niets.", "en": "He had the 1926 notebook ready, in a plastic bag, and on the way he said almost nothing."},
+     {"x": "Op de boerderij zat Marja aan de keukentafel. Gert kwam net uit de stal.", "en": "At the farm Marja was sitting at the kitchen table. Gert had just come in from the cowshed."},
+     {"x": "Clare legde het schrift open op tafel en wees de twee woorden aan.", "en": "Clare laid the notebook open on the table and pointed to the two words."}
+    ],
+    [
+     {"x": "Gert zette zijn leesbril op en keek een hele tijd naar de bladzijde.", "en": "Gert put on his reading glasses and looked at the page for a long time."},
+     {"x": "Toen las hij de twee woorden hardop, langzaam, in het oude dialect van de streek.", "en": "Then he read the two words aloud, slowly, in the old dialect of the area."},
+     {"x": "Marja keek op. Zo had ze hem in jaren niet horen praten.", "en": "Marja looked up. She hadn't heard him talk like that for years."},
+     {"x": "Het oude diep. Zo noemde mijn grootvader die lage lijn in het land.", "en": "The old deep. That's what my grandfather called that low line in the land.", "s": "Gert"},
+     {"x": "Daar liep de rivier, lang voordat er dijken waren. Als kind dacht ik dat het een sprookje was.", "en": "That's where the river ran, long before there were dikes. As a child I thought it was a fairy tale.", "s": "Gert"},
+     {"x": "Wist je grootvader dat het water daar altijd het eerst kwam?", "en": "Did your grandfather know that the water always came there first?", "s": "Clare"},
+     {"x": "Iedereen wist dat. Daar bouwde je niets.", "en": "Everybody knew that. You didn't build anything there.", "s": "Gert"}
+    ],
+    [
+     {"x": "Het werd stil in de keuken.", "en": "The kitchen went quiet."},
+     {"x": "Kees, die met Clare was meegekomen, zei niets.", "en": "Kees, who had come along with Clare, said nothing."},
+     {"x": "Hij schoof zijn stoel naar achteren, pakte zijn stok en liep naar buiten.", "en": "He pushed his chair back, took his stick and went outside."},
+     {"x": "Het was inmiddels donker.", "en": "By now it was dark."},
+     {"x": "Door het raam zagen ze hem bij de knotwilgen staan, met beide handen op zijn stok.", "en": "Through the window they saw him standing by the pollard willows, with both hands on his stick."},
+     {"x": "Marja zette nog een keer koffie. Niemand ging hem halen.", "en": "Marja made coffee once more. Nobody went to fetch him."}
+    ]
+   ],
+   "questions": [
+    {"q": "Waar dronken ze 's ochtends koffie?", "en": "Where did they have coffee in the morning?", "options": ["in de werkplaats van Clare en Joost", "op het kantoor van het waterschap", "in het museum waar Yara werkt"], "optionsEn": ["in Clare and Joost's workshop", "at the water board's office", "in the museum where Yara works"], "answer": 1},
+    {"q": "Met wie belde Annemiek?", "en": "Who did Annemiek talk to on the phone?", "accept": ["met haar moeder", "haar moeder", "moeder"]},
+    {"q": "In welke taal telt Yara?", "en": "Which language does Yara count in?", "options": ["in het Engels", "in het Fries", "in het Arabisch"], "optionsEn": ["in English", "in Frisian", "in Arabic"], "answer": 2},
+    {"q": "Wat merkte Clare op?", "en": "What did Clare point out?", "options": ["Ze tellen alle drie in het Nederlands.", "Geen van hen telt in het Nederlands.", "Ze dromen alle drie in het Engels."], "optionsEn": ["All three of them count in Dutch.", "None of them counts in Dutch.", "All three of them dream in English."], "answer": 1},
+    {"q": "Wat haalde Annemiek uit een map?", "en": "What did Annemiek take out of a folder?", "options": ["een oude kaart van de rivier en de dijk", "een foto van een bladzijde uit 1926", "het schrift van de vader van Kees"], "optionsEn": ["an old map of the river and the dike", "a photo of a page from 1926", "the notebook of Kees's father"], "answer": 1},
+    {"q": "Wat zei Yara over de twee woorden?", "en": "What did Yara say about the two words?", "options": ["Ze kon de letters niet lezen.", "Het was zeker Fries.", "Ze kende die taal niet."], "optionsEn": ["She couldn't read the letters.", "It was certainly Frisian.", "She didn't know that language."], "answer": 2},
+    {"q": "Wie haalde Clare die avond op?", "en": "Who did Clare pick up that evening?", "accept": ["Kees", "Kees Dekker", "meneer Dekker"]},
+    {"q": "Hoe las Gert de twee woorden?", "en": "How did Gert read the two words?", "options": ["in het oude dialect van de streek", "in het Fries, net als Annemiek", "in gewoon Nederlands, heel snel"], "optionsEn": ["in the old dialect of the area", "in Frisian, like Annemiek", "in ordinary Dutch, very fast"], "answer": 0},
+    {"q": "Waarom keek Marja op?", "en": "Why did Marja look up?", "options": ["Gert praatte bijna nooit dialect.", "Gert las slecht zonder bril.", "Gert had het schrift nooit gezien."], "optionsEn": ["Gert hardly ever spoke dialect.", "Gert read badly without glasses.", "Gert had never seen the notebook."], "answer": 0},
+    {"q": "Wat was het oude diep volgens Gert?", "en": "What was the old deep, according to Gert?", "options": ["een sloot die zijn vader had gegraven", "de plek waar de rivier vroeger liep", "een diepe put achter de boerderij"], "optionsEn": ["a ditch his father had dug", "the place where the river used to run", "a deep well behind the farm"], "answer": 1},
+    {"q": "Wat deed Kees na het verhaal van Gert?", "en": "What did Kees do after Gert's story?", "options": ["Hij vertelde over zijn vader.", "Hij ging naar buiten, naar de wilgen.", "Hij vroeg Gert om het op te schrijven."], "optionsEn": ["He talked about his father.", "He went outside, to the willows.", "He asked Gert to write it down."], "answer": 1}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-15-t1",
+   "title": "Which language?",
+   "band": "B2",
+   "gloss": [
+    {"x": "de faculteit (faculteiten)", "en": "faculty"},
+    {"x": "met uitzondering van", "en": "with the exception of"},
+    {"x": "de bacheloropleiding", "en": "bachelor's course"},
+    {"x": "de masteropleiding", "en": "master's course"},
+    {"x": "het tentamen (tentamens)", "en": "exam (at university)"},
+    {"x": "de scriptie", "en": "thesis, dissertation"},
+    {"x": "het talencentrum", "en": "language centre"},
+    {"x": "het studentenportaal", "en": "student portal"},
+    {"x": "met een voldoende", "en": "with a pass mark"},
+    {"x": "de studievereniging", "en": "students' society (of one subject)"},
+    {"x": "het hoofdgebouw", "en": "main building"},
+    {"x": "binnenlopen (liep binnen, binnengelopen)", "en": "to walk in, drop in"},
+    {"x": "de studieadviseur", "en": "student adviser"},
+    {"x": "erkend", "en": "recognised"},
+    {"x": "de taaleis (taaleisen)", "en": "language requirement"}
+   ],
+   "paras": [
+    [
+     {"x": "Welkom aan de faculteit", "en": "Welcome to the faculty"},
+     {"x": "In welke taal studeer je?", "en": "Which language do you study in?"}
+    ],
+    [
+     {"x": "Aan onze faculteit wordt in twee talen lesgegeven: in het Nederlands en in het Engels.", "en": "At our faculty teaching is in two languages: in Dutch and in English."},
+     {"x": "De bacheloropleidingen worden in het Nederlands gegeven, met uitzondering van de opleiding Internationale Studies, die volledig Engelstalig is.", "en": "The bachelor's courses are taught in Dutch, with the exception of International Studies, which is entirely in English."},
+     {"x": "Alle masteropleidingen zijn Engelstalig, behalve de master Nederlandse Taal en Cultuur.", "en": "All the master's courses are in English, except the master's in Dutch Language and Culture."},
+     {"x": "Zo kun je kiezen wat bij je past.", "en": "So you can choose what suits you."},
+     {"x": "Kijk bij je keuze ook naar de taal waarin je het liefst leest en schrijft.", "en": "When you choose, also think about the language you most like reading and writing in."}
+    ],
+    [
+     {"x": "Wat betekent dat voor jou?", "en": "What does that mean for you?"},
+     {"x": "In een Engelstalige opleiding worden alle colleges, opdrachten en tentamens in het Engels gegeven.", "en": "In an English-language course all lectures, assignments and exams are in English."},
+     {"x": "Ook je scriptie schrijf je in het Engels.", "en": "You write your thesis in English too."},
+     {"x": "In een Nederlandstalige opleiding zijn de colleges en tentamens in het Nederlands, maar een deel van de artikelen die je leest, is in het Engels.", "en": "In a Dutch-language course the lectures and exams are in Dutch, but some of the articles you read are in English."}
+    ],
+    [
+     {"x": "Nederlands voor internationale studenten", "en": "Dutch for international students"},
+     {"x": "Internationale studenten kunnen in hun eerste jaar gratis een cursus Nederlands volgen, op drie niveaus.", "en": "International students can take a Dutch course free of charge in their first year, at three levels."},
+     {"x": "De cursus bestaat uit twee lessen per week en wordt gegeven in het talencentrum, in groepen van hoogstens twaalf studenten.", "en": "The course consists of two lessons a week and is taught at the language centre, in groups of twelve students at most."},
+     {"x": "Aanmelden kan tot 15 september via het studentenportaal.", "en": "You can sign up until 15 September through the student portal."},
+     {"x": "Wie de cursus met een voldoende afrondt, krijgt een certificaat.", "en": "Anyone who completes the course with a pass mark gets a certificate."}
+    ],
+    [
+     {"x": "Taalcafé", "en": "Language café"},
+     {"x": "Elke donderdag van 17.00 tot 19.00 uur organiseert de studievereniging van de faculteit een taalcafé in de kantine van het hoofdgebouw.", "en": "Every Thursday from 5 to 7 pm the faculty's students' society runs a language café in the canteen of the main building."},
+     {"x": "Nederlandse en internationale studenten praten er het eerste uur Nederlands en het tweede uur Engels.", "en": "Dutch and international students speak Dutch there for the first hour and English for the second."},
+     {"x": "Je hoeft je niet aan te melden: loop gewoon binnen.", "en": "You don't need to sign up: just drop in."},
+     {"x": "De eerste kop koffie is gratis, en ook docenten komen er af en toe langs.", "en": "The first cup of coffee is free, and lecturers drop in now and then too."}
+    ],
+    [
+     {"x": "Twijfel je?", "en": "Not sure?"},
+     {"x": "Twijfel je over je Engels of je Nederlands? Maak dan een afspraak met de studieadviseur.", "en": "Are you unsure about your English or your Dutch? Then make an appointment with the student adviser."},
+     {"x": "Voor een Engelstalige master wordt een bewijs van je Engels gevraagd, bijvoorbeeld de uitslag van een erkende taaltest.", "en": "For an English-language master's you are asked for proof of your English, for example the result of a recognised language test."},
+     {"x": "De taaleisen per opleiding vind je op de website van de faculteit.", "en": "You'll find the language requirements for each course on the faculty's website."},
+     {"x": "We wensen je een goede start van je studie!", "en": "We wish you a good start to your studies!"}
+    ]
+   ],
+   "questions": [
+    {"q": "In welke taal is de bachelor Internationale Studies?", "en": "Which language is the bachelor's in International Studies in?", "options": ["in het Nederlands", "in het Engels", "in twee talen"], "optionsEn": ["in Dutch", "in English", "in two languages"], "answer": 1},
+    {"q": "Welke master wordt in het Nederlands gegeven?", "en": "Which master's is taught in Dutch?", "accept": ["Nederlandse Taal en Cultuur", "de master Nederlandse Taal en Cultuur", "Nederlandse taal en cultuur"]},
+    {"q": "In welke taal schrijf je je scriptie in een Engelstalige opleiding?", "en": "In an English-language course, which language do you write your thesis in?", "accept": ["in het Engels", "Engels", "het Engels"]},
+    {"q": "Wat kan in een Nederlandstalige opleiding in het Engels zijn?", "en": "In a Dutch-language course, what may be in English?", "options": ["een deel van de artikelen", "de meeste tentamens", "de colleges van het eerste jaar"], "optionsEn": ["some of the articles", "most of the exams", "the first-year lectures"], "answer": 0},
+    {"q": "Wat kost de cursus Nederlands in het eerste jaar?", "en": "What does the Dutch course cost in the first year?", "options": ["een klein bedrag", "niets", "Dat staat er niet."], "optionsEn": ["a small amount", "nothing", "It doesn't say."], "answer": 1},
+    {"q": "Hoe vaak is er les in de cursus Nederlands?", "en": "How often are there lessons on the Dutch course?", "options": ["één keer per week", "twee keer per week", "elke dag"], "optionsEn": ["once a week", "twice a week", "every day"], "answer": 1},
+    {"q": "Wanneer is het taalcafé?", "en": "When is the language café?", "options": ["op dinsdag van vijf tot zeven", "op donderdag van zeven tot negen", "op donderdag van vijf tot zeven"], "optionsEn": ["on Tuesday from five to seven", "on Thursday from seven to nine", "on Thursday from five to seven"], "answer": 2},
+    {"q": "Moet je je aanmelden voor het taalcafé?", "en": "Do you have to sign up for the language café?", "options": ["Ja, via het studentenportaal.", "Nee, je kunt zo binnenlopen.", "Ja, bij de studieadviseur."], "optionsEn": ["Yes, through the student portal.", "No, you can just drop in.", "Yes, with the student adviser."], "answer": 1},
+    {"q": "Wat moet je laten zien voor een Engelstalige master?", "en": "What do you have to show for an English-language master's?", "options": ["een brief van je school", "een bewijs van je Engels", "een bewijs van je Nederlands"], "optionsEn": ["a letter from your school", "proof of your English", "proof of your Dutch"], "answer": 1}
+   ]
+  },
+  {
+   "id": "b2-15-t2",
+   "title": "Studying in English",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {"id": "A", "para": 2, "at": 3},
+    {"id": "B", "para": 4, "at": 2},
+    {"id": "C", "para": 6, "at": 1}
+   ],
+   "gloss": [
+    {"x": "de collegezaal (collegezalen)", "en": "lecture hall"},
+    {"x": "de eerstejaars", "en": "first-year student(s)"},
+    {"x": "de dia (dia's)", "en": "slide"},
+    {"x": "het collegegeld", "en": "tuition fees"},
+    {"x": "de medestudent (medestudenten)", "en": "fellow student"},
+    {"x": "de huisgenoot (huisgenoten)", "en": "housemate"},
+    {"x": "ergens nog niet aan toe zijn", "en": "not to be ready for something yet"},
+    {"x": "gemengd", "en": "mixed"},
+    {"x": "levendig", "en": "lively"},
+    {"x": "op den duur", "en": "in the long run"},
+    {"x": "rechten", "en": "law (as a subject)"},
+    {"x": "de studentenstad (studentensteden)", "en": "university town"},
+    {"x": "het hostel", "en": "hostel"},
+    {"x": "terrein winnen", "en": "to gain ground"},
+    {"x": "raken aan", "en": "to touch on"},
+    {"x": "de streek (streken)", "en": "area, region"}
+   ],
+   "paras": [
+    [
+     {"x": "Het is maandagochtend, negen uur, in een grote collegezaal.", "en": "It's Monday morning, nine o'clock, in a big lecture hall."},
+     {"x": "Tweehonderd eerstejaars zitten klaar, de docent zet zijn eerste dia op het scherm en begint: 'Good morning, everyone.'", "en": "Two hundred first-year students are ready, the lecturer puts his first slide on the screen and begins: 'Good morning, everyone.'"},
+     {"x": "Niemand kijkt op.", "en": "Nobody looks up."},
+     {"x": "Bij veel masteropleidingen en bij een deel van de bacheloropleidingen in Nederland is Engels de voertaal.", "en": "In many master's courses and in some of the bachelor's courses in the Netherlands, English is the language of teaching."},
+     {"x": "Waarom eigenlijk? En wat betekent dat voor studenten, voor docenten en voor het Nederlands?", "en": "Why, actually? And what does that mean for students, for lecturers and for Dutch?"}
+    ],
+    [
+     {"x": "De universiteiten zelf geven een duidelijk antwoord: de wetenschap is internationaal.", "en": "The universities themselves give a clear answer: science is international."},
+     {"x": "Onderzoek wordt bijna altijd in het Engels gepubliceerd, en wie in het Engels studeert, kan later overal ter wereld werken.", "en": "Research is almost always published in English, and anyone who studies in English can later work anywhere in the world."},
+     {"x": "Bovendien trekt een Engelstalige opleiding studenten uit het buitenland aan.", "en": "Moreover, an English-language course attracts students from abroad."},
+     {"x": "Over geld wordt minder gesproken.", "en": "Less is said about money."},
+     {"x": "Maar het bedrag dat een universiteit van de overheid krijgt, hangt voor een deel af van het aantal studenten.", "en": "But the amount a university receives from the government depends partly on the number of students."},
+     {"x": "En veel studenten van buiten Europa betalen een veel hoger collegegeld dan hun Nederlandse medestudenten.", "en": "And many students from outside Europe pay much higher tuition fees than their Dutch fellow students."}
+    ],
+    [
+     {"x": "Sytske Bouma (21) komt uit een dorp in Friesland en studeert geschiedenis.", "en": "Sytske Bouma (21) comes from a village in Friesland and studies history."},
+     {"x": "Met haar ouders spreekt ze Fries, met haar huisgenoten Nederlands en in de collegezaal Engels.", "en": "She speaks Frisian with her parents, Dutch with her housemates and English in the lecture hall."},
+     {"x": "'Ik denk soms in drie talen tegelijk,' zegt ze lachend. 'Sommige woorden ken ik alleen in het Engels, omdat ik ze daar geleerd heb.'", "en": "'Sometimes I think in three languages at once,' she says, laughing. 'Some words I only know in English, because that's where I learnt them.'"},
+     {"x": "Ze vindt het geen probleem: 'Ik ben tweetalig opgegroeid. Een derde taal is dan geen grote stap.'", "en": "She doesn't see it as a problem: 'I grew up bilingual. Then a third language isn't a big step.'"},
+     {"x": "Voor Mateo Ruiz (23) uit Spanje ligt het anders.", "en": "For Mateo Ruiz (23) from Spain it's different."},
+     {"x": "'Mijn Engels is goed genoeg voor de colleges,' zegt hij. 'Maar in de supermarkt en bij de huisarts spreekt iedereen Nederlands, en daar ben ik nog niet aan toe.'", "en": "'My English is good enough for the lectures,' he says. 'But in the supermarket and at the doctor's everyone speaks Dutch, and I'm not ready for that yet.'"},
+     {"x": "Na twee jaar in Nederland kent hij nog steeds weinig Nederlanders.", "en": "After two years in the Netherlands he still knows few Dutch people."},
+     {"x": "Hij volgt nu de gratis cursus Nederlands van zijn universiteit, maar na een dag colleges is hij vaak te moe.", "en": "He is now taking his university's free Dutch course, but after a day of lectures he is often too tired."}
+    ],
+    [
+     {"x": "Wie met docenten praat, hoort eerst vaak iets positiefs: de groepen zijn gemengder en de discussies levendiger dan vroeger.", "en": "If you talk to lecturers, you often hear something positive first: the groups are more mixed and the discussions livelier than before."},
+     {"x": "De meeste docenten spreken goed Engels en werken graag samen met collega's uit het buitenland.", "en": "Most lecturers speak good English and like working with colleagues from abroad."},
+     {"x": "Als er in een vak alleen nog in het Engels wordt gesproken en geschreven, verdwijnen op den duur de Nederlandse woorden voor dat vak, zeggen ze.", "en": "If a subject is only spoken and written about in English, the Dutch words for that subject will disappear in the long run, they say."},
+     {"x": "'Mijn studenten kennen het Engelse woord voor een begrip, maar niet het Nederlandse,' zegt Marten Brouwer (58), docent rechten.", "en": "'My students know the English word for a concept, but not the Dutch one,' says Marten Brouwer (58), a law lecturer."},
+     {"x": "'Dat is een probleem, want later moeten ze een Nederlandse cliënt in het Nederlands uitleggen wat de wet zegt.'", "en": "'That's a problem, because later they'll have to explain to a Dutch client in Dutch what the law says.'"},
+     {"x": "Hij geeft zijn colleges in het Engels, maar bij elk nieuw begrip zet hij ook het Nederlandse woord op zijn dia.", "en": "He gives his lectures in English, but for every new concept he also puts the Dutch word on his slide."}
+    ],
+    [
+     {"x": "Daarnaast speelt er een heel ander probleem: de woningnood.", "en": "On top of that there's a quite different problem: the housing shortage."},
+     {"x": "In veel studentensteden is een kamer moeilijk te vinden, en internationale studenten hebben het daarbij extra zwaar.", "en": "In many university towns a room is hard to find, and international students have an extra hard time of it."},
+     {"x": "Ze kennen niemand in de stad en zoeken vaak al vanuit het buitenland.", "en": "They don't know anyone in the town and often start looking from abroad."},
+     {"x": "Sommigen beginnen hun studie in een hostel of op de bank bij een vriend.", "en": "Some start their studies in a hostel or on a friend's sofa."},
+     {"x": "Wie wel een kamer vindt, betaalt er vaak veel geld voor.", "en": "Those who do find a room often pay a lot of money for it."},
+     {"x": "Bewoners en gemeenten vragen zich af of de universiteiten genoeg rekening houden met de woningnood.", "en": "Residents and councils wonder whether the universities take enough account of the housing shortage."}
+    ],
+    [
+     {"x": "Lange tijd leek het Engels aan de universiteiten alleen maar terrein te winnen.", "en": "For a long time English seemed only to be gaining ground at the universities."},
+     {"x": "Sommige universiteiten hebben aangekondigd dat ze een deel van hun bacheloropleidingen weer in het Nederlands gaan geven.", "en": "Some universities have announced that they will teach some of their bachelor's courses in Dutch again."},
+     {"x": "Andere openen naast een Engelstalige groep ook een Nederlandstalige.", "en": "Others are opening a Dutch-language group beside an English-language one."},
+     {"x": "En veel universiteiten bieden internationale studenten lessen Nederlands aan, zodat ze na hun studie makkelijker in Nederland kunnen blijven werken.", "en": "And many universities offer international students Dutch lessons, so that after their studies they can more easily stay and work in the Netherlands."},
+     {"x": "Of dat genoeg is, moet nog blijken.", "en": "Whether that is enough remains to be seen."}
+    ],
+    [
+     {"x": "Sytske heeft er haar eigen mening over.", "en": "Sytske has her own opinion about it."},
+     {"x": "'Ik studeer best in het Engels,' zegt ze. 'Maar later wil ik lesgeven op een middelbare school in Friesland.'", "en": "'I don't mind studying in English,' she says. 'But later I want to teach at a secondary school in Friesland.'"},
+     {"x": "'Dan wil ik de woorden van mijn vak ook in het Nederlands en het Fries kennen.'", "en": "'Then I want to know the words of my subject in Dutch and Frisian too.'"},
+     {"x": "Mateo denkt er net zo over. Hij wil na zijn studie in Nederland blijven, en daar hoort de taal bij, zegt hij.", "en": "Mateo feels the same. He wants to stay in the Netherlands after his studies, and the language goes with that, he says."},
+     {"x": "Daarmee raken ze aan de kern van de discussie.", "en": "With that they touch on the heart of the debate."},
+     {"x": "Een universiteit is een plek voor de hele wereld, maar ook voor de streek waarin ze staat.", "en": "A university is a place for the whole world, but also for the region it stands in."}
+    ]
+   ],
+   "questions": [
+    {"q": "In welke alinea staat waarom universiteiten voor het Engels kiezen?", "en": "In which paragraph does it say why universities choose English?", "options": ["Alinea 4", "Alinea 2", "Alinea 6", "Alinea 1"], "optionsEn": ["Paragraph 4", "Paragraph 2", "Paragraph 6", "Paragraph 1"], "answer": 1},
+    {"q": "In welke alinea lees je dat nieuwe studenten moeilijk woonruimte vinden?", "en": "In which paragraph do you read that new students have trouble finding somewhere to live?", "options": ["Alinea 3", "Alinea 7", "Alinea 5", "Alinea 2"], "optionsEn": ["Paragraph 3", "Paragraph 7", "Paragraph 5", "Paragraph 2"], "answer": 2},
+    {"q": "Welke alinea past het best bij de titel 'Drie talen per dag'?", "en": "Which paragraph best fits the title 'Three languages a day'?", "options": ["Alinea 3", "Alinea 6", "Alinea 4", "Alinea 7"], "optionsEn": ["Paragraph 3", "Paragraph 6", "Paragraph 4", "Paragraph 7"], "answer": 0},
+    {"q": "Welke zin past op plek A?", "en": "Which sentence fits in gap A?", "options": ["Toch maken veel docenten zich ook zorgen.", "Een Engels studieboek is in de boekwinkel niet altijd goedkoper dan een Nederlands.", "Tegenwoordig wordt er weer vaker voor het Nederlands gekozen.", "Zij brengen andere ideeën mee naar de collegezaal, zeggen de universiteiten."], "optionsEn": ["Yet many lecturers are worried too.", "In the bookshop an English textbook is not always cheaper than a Dutch one.", "These days Dutch is being chosen more often again.", "They bring other ideas into the lecture hall, the universities say."], "answer": 3},
+    {"q": "Welke zin past op plek B?", "en": "Which sentence fits in gap B?", "options": ["Tegenwoordig wordt er weer vaker voor het Nederlands gekozen.", "Toch maken veel docenten zich ook zorgen.", "Zij brengen andere ideeën mee naar de collegezaal, zeggen de universiteiten.", "Een Engels studieboek is in de boekwinkel niet altijd goedkoper dan een Nederlands."], "optionsEn": ["These days Dutch is being chosen more often again.", "Yet many lecturers are worried too.", "They bring other ideas into the lecture hall, the universities say.", "In the bookshop an English textbook is not always cheaper than a Dutch one."], "answer": 1},
+    {"q": "Welke zin past op plek C?", "en": "Which sentence fits in gap C?", "options": ["Een Engels studieboek is in de boekwinkel niet altijd goedkoper dan een Nederlands.", "Zij brengen andere ideeën mee naar de collegezaal, zeggen de universiteiten.", "Toch maken veel docenten zich ook zorgen.", "Tegenwoordig wordt er weer vaker voor het Nederlands gekozen."], "optionsEn": ["In the bookshop an English textbook is not always cheaper than a Dutch one.", "They bring other ideas into the lecture hall, the universities say.", "Yet many lecturers are worried too.", "These days Dutch is being chosen more often again."], "answer": 3},
+    {"q": "Wat vindt Mateo nog moeilijk?", "en": "What does Mateo still find hard?", "options": ["het snelle Engels van zijn docenten", "het Nederlands buiten de collegezaal", "een betaalbare kamer vinden in de stad", "de tentamens van het eerste jaar"], "optionsEn": ["his lecturers' fast English", "Dutch outside the lecture hall", "finding an affordable room in the town", "the first-year exams"], "answer": 1},
+    {"q": "Wat wil de schrijver vooral?", "en": "What does the writer mainly want to do?", "options": ["laten zien dat Engels aan de universiteit slecht is", "verschillende kanten van de discussie laten zien", "studenten overhalen om in het buitenland te studeren", "uitleggen hoe je een studentenkamer vindt"], "optionsEn": ["show that English at university is bad", "show different sides of the debate", "persuade students to study abroad", "explain how to find a student room"], "answer": 1},
+    {"q": "Wat denkt de schrijver waarschijnlijk? Dat staat er niet letterlijk.", "en": "What does the writer probably think? It isn't said in so many words.", "options": ["Universiteiten kozen het Engels ook om het geld.", "De meeste docenten spreken slecht Engels.", "Internationale studenten willen geen Nederlands leren.", "Over tien jaar spreekt niemand nog Fries."], "optionsEn": ["Universities chose English partly for the money.", "Most lecturers speak poor English.", "International students don't want to learn Dutch.", "In ten years' time nobody will speak Frisian."], "answer": 0},
+    {"q": "Welk woord in de tekst betekent 'de taal waarin les wordt gegeven'?", "en": "Which word in the text means 'the language in which teaching is given'?", "options": ["het collegegeld", "de woningnood", "de voertaal", "de streek"], "optionsEn": ["het collegegeld", "de woningnood", "de voertaal", "de streek"], "answer": 2}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-15-h1",
+   "title": "Mem and heit",
+   "band": "B2",
+   "kind": "conversation",
+   "once": true,
+   "speakersNote": "coffee at the water board office: Annemiek has just finished a phone call, and the three women talk about the languages they grew up with",
+   "gloss": [
+    {"x": "mem", "en": "mum (Frisian)"},
+    {"x": "heit", "en": "dad (Frisian)"},
+    {"x": "andersom", "en": "the other way round"},
+    {"x": "het Iers", "en": "Irish (the language)"},
+    {"x": "zonde", "en": "a pity, a shame"},
+    {"x": "het mengsel", "en": "mixture"},
+    {"x": "zich erbij neerleggen", "en": "to accept it, come to terms with it"}
+   ],
+   "paras": [
+    [
+     {"x": "Sorry, dat duurde langer dan twee minuten. Dat was mem.", "en": "Sorry, that took longer than two minutes. That was mem.", "s": "Annemiek"},
+     {"x": "Mem?", "en": "Mem?", "s": "Yara"},
+     {"x": "Mijn moeder. Zo zeg je dat in het Fries. Mem en heit, moeder en vader.", "en": "My mother. That's how you say it in Frisian. Mem and heit, mother and father.", "s": "Annemiek"},
+     {"x": "En met wie spreek je nog meer Fries?", "en": "And who else do you speak Frisian with?", "s": "Clare"},
+     {"x": "Met mijn zus. Ze is drie jaar ouder als ik en woont nog in ons dorp. Met haar is het altijd Fries, ook als we appen.", "en": "With my sister. She's three years older than me and still lives in our village. With her it's always Frisian, even when we text.", "s": "Annemiek"},
+     {"x": "Hier op kantoor spreek ik natuurlijk Nederlands. Versta jij een beetje Fries, Clare?", "en": "Here at the office I speak Dutch, of course. Do you understand a bit of Frisian, Clare?", "s": "Annemiek"},
+     {"x": "Geen woord. Ik hoorde je net lachen, en dat was het enige wat ik begreep.", "en": "Not a word. I heard you laughing just now, and that was the only thing I understood.", "s": "Clare"}
+    ],
+    [
+     {"x": "Bij ons thuis was het precies andersom.", "en": "At our house it was exactly the other way round.", "s": "Yara"},
+     {"x": "Mijn ouders spraken Arabisch, en mijn broertje en ik leerden op school Nederlands.", "en": "My parents spoke Arabic, and my little brother and I learnt Dutch at school.", "s": "Yara"},
+     {"x": "Na een paar jaar spraken we samen alleen nog Nederlands. Mijn moeder vond dat vreselijk.", "en": "After a few years we only spoke Dutch to each other. My mother hated it.", "s": "Yara"},
+     {"x": "Waarom?", "en": "Why?", "s": "Clare"},
+     {"x": "Ze verstond niet waar we het over hadden. Dus aan tafel moest het Arabisch zijn.", "en": "She didn't understand what we were talking about. So at the table it had to be Arabic.", "s": "Yara"},
+     {"x": "En nu? Met je broer?", "en": "And now? With your brother?", "s": "Annemiek"},
+     {"x": "Nederlands. Met mijn ouders Arabisch. En op mijn werk soms Engels, als er bezoekers uit het buitenland zijn.", "en": "Dutch. With my parents Arabic. And at work sometimes English, when there are visitors from abroad.", "s": "Yara"},
+     {"x": "Mijn broer spreekt nu beter Nederlands dan Arabisch. Mijn moeder heeft zich erbij neergelegd.", "en": "My brother speaks better Dutch than Arabic now. My mother has come to terms with it.", "s": "Yara"}
+    ],
+    [
+     {"x": "En jij, Clare? Jij komt toch uit Ierland? Spreek je Iers?", "en": "And you, Clare? You're from Ireland, aren't you? Do you speak Irish?", "s": "Annemiek"},
+     {"x": "Ik heb op school twaalf jaar Iers gehad. Twaalf jaar! En ik kan nog bijna niets zeggen.", "en": "I had twelve years of Irish at school. Twelve years! And I can still hardly say anything.", "s": "Clare"},
+     {"x": "Thuis spraken we Engels, zoals bijna iedereen in Cork.", "en": "At home we spoke English, like almost everyone in Cork.", "s": "Clare"},
+     {"x": "Dat is toch zonde.", "en": "That's a shame, isn't it?", "s": "Yara"},
+     {"x": "Ja. Mijn moeder zegt nog wel een paar woorden in het Iers, als ze boos is.", "en": "Yes. My mother does still say a few words in Irish when she's angry.", "s": "Clare"},
+     {"x": "Dat ken ik. Als ik boos word, wordt het ook altijd Fries.", "en": "I know that one. When I get angry, it always turns into Frisian too.", "s": "Annemiek"}
+    ],
+    [
+     {"x": "En dromen? In welke taal dromen jullie?", "en": "And dreaming? Which language do you dream in?", "s": "Clare"},
+     {"x": "In het Nederlands, al jaren. Maar ik tel in het Arabisch.", "en": "In Dutch, for years now. But I count in Arabic.", "s": "Yara"},
+     {"x": "Ik droom tegenwoordig ook in het Nederlands. Mijn zus droomt nog steeds in het Fries, zegt ze.", "en": "I dream in Dutch too these days. My sister still dreams in Frisian, she says.", "s": "Annemiek"},
+     {"x": "Ik droom soms in een soort mengsel. Laatst droomde ik dat Kees Engels sprak, met een zware tongval.", "en": "Sometimes I dream in a sort of mixture. The other day I dreamt that Kees was speaking English, with a heavy accent.", "s": "Clare"},
+     {"x": "Kees? Die spreekt geen woord Engels.", "en": "Kees? He doesn't speak a word of English.", "s": "Yara"},
+     {"x": "Daarom was het ook een droom.", "en": "That's why it was a dream.", "s": "Clare"},
+     {"x": "Nou, wie weet leert hij het nog. Hij is pas zesentachtig.", "en": "Well, who knows, he may still learn it. He's only eighty-six.", "s": "Annemiek"}
+    ]
+   ],
+   "questions": [
+    {"q": "Met wie belde Annemiek?", "en": "Who was Annemiek on the phone to?", "options": ["met haar zus", "met haar moeder", "met een collega"], "optionsEn": ["her sister", "her mother", "a colleague"], "answer": 1},
+    {"q": "Wat betekent heit?", "en": "What does heit mean?", "options": ["zus", "moeder", "vader"], "optionsEn": ["sister", "mother", "father"], "answer": 2},
+    {"q": "Wie is het oudst?", "en": "Who is the oldest?", "options": ["Annemiek", "de zus van Annemiek", "Ze zijn even oud."], "optionsEn": ["Annemiek", "Annemiek's sister", "They're the same age."], "answer": 1},
+    {"q": "In welke taal appt Annemiek met haar zus?", "en": "Which language does Annemiek text her sister in?", "accept": ["Fries", "in het Fries", "het Fries"]},
+    {"q": "Waarom vond de moeder van Yara het vreselijk?", "en": "Why did Yara's mother hate it?", "options": ["Ze verstond haar kinderen niet meer.", "De kinderen spraken slecht Nederlands.", "De kinderen praatten te veel aan tafel."], "optionsEn": ["She no longer understood her children.", "The children spoke poor Dutch.", "The children talked too much at the table."], "answer": 0},
+    {"q": "Welke taal spreekt Yara nu met haar broer?", "en": "Which language does Yara speak with her brother now?", "options": ["Arabisch", "Nederlands", "Engels"], "optionsEn": ["Arabic", "Dutch", "English"], "answer": 1},
+    {"q": "Wanneer spreekt Yara Engels?", "en": "When does Yara speak English?", "options": ["thuis, met haar ouders", "op haar werk, soms", "met haar broertje"], "optionsEn": ["at home, with her parents", "at work, sometimes", "with her little brother"], "answer": 1},
+    {"q": "Wat zegt Clare over het Iers?", "en": "What does Clare say about Irish?", "options": ["Ze spreekt het thuis.", "Ze heeft het nooit gehad.", "Ze kent er weinig van."], "optionsEn": ["She speaks it at home.", "She never had it at school.", "She knows little of it."], "answer": 2},
+    {"q": "Wat gebeurt er als Annemiek boos wordt?", "en": "What happens when Annemiek gets angry?", "options": ["Ze gaat Fries praten.", "Ze zegt niets meer.", "Ze gaat Engels praten."], "optionsEn": ["She starts speaking Frisian.", "She stops saying anything.", "She starts speaking English."], "answer": 0},
+    {"q": "Wat vindt Yara jammer? Dat zegt ze niet letterlijk.", "en": "What does Yara think is a pity? She doesn't say so in so many words.", "options": ["dat Clare weinig Iers kan", "dat Clare in het Engels droomt", "dat de moeder van Clare boos wordt"], "optionsEn": ["that Clare knows little Irish", "that Clare dreams in English", "that Clare's mother gets angry"], "answer": 0}
+   ]
+  },
+  {
+   "id": "b2-15-h2",
+   "title": "The twelve o'clock news",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "the news on regional radio at twelve on Thursday 11 May, read by a newsreader",
+   "gloss": [
+    {"x": "het studiejaar", "en": "academic year"},
+    {"x": "verdeeld", "en": "divided"},
+    {"x": "vrezen", "en": "to fear"},
+    {"x": "de Achterhoek", "en": "a region in the east of Gelderland"},
+    {"x": "mopperen", "en": "to grumble"},
+    {"x": "de vervoerder", "en": "transport company"},
+    {"x": "de reistijd", "en": "journey time"}
+   ],
+   "paras": [
+    [
+     {"x": "Het is twaalf uur. Hier is het nieuws.", "en": "It's twelve o'clock. Here is the news.", "s": "Nieuwslezer"},
+     {"x": "Een grote universiteit gaat volgend studiejaar meer vakken in het Nederlands geven.", "en": "A large university is going to teach more subjects in Dutch next academic year.", "s": "Nieuwslezer"},
+     {"x": "Vanaf september worden in drie bacheloropleidingen de eerste twee jaar weer in het Nederlands gegeven, meldt de universiteit. In het derde jaar blijft Engels de voertaal.", "en": "From September the first two years of three bachelor's courses will be taught in Dutch again, the university reports. In the third year English remains the language of teaching.", "s": "Nieuwslezer"},
+     {"x": "'We hebben goed geluisterd,' zegt een woordvoerder. 'We willen dat studenten de taal van hun vak ook in het Nederlands leren.'", "en": "'We have listened carefully,' says a spokesperson. 'We want students to learn the language of their subject in Dutch too.'", "s": "Nieuwslezer"},
+     {"x": "Docenten zijn over het algemeen positief, al vrezen sommigen dat er te weinig tijd is om al het lesmateriaal te vertalen.", "en": "Lecturers are generally positive, though some fear there is too little time to translate all the teaching material.", "s": "Nieuwslezer"},
+     {"x": "Studenten reageren verdeeld. 'Eindelijk,' zegt een eerstejaars. 'Ik dacht dat ik in Nederland ging studeren.'", "en": "Students' reactions are divided. 'At last,' says a first-year student. 'I thought I was going to study in the Netherlands.'", "s": "Nieuwslezer"},
+     {"x": "Een internationale student is minder blij. Zij vreest dat er straks minder plaats is voor studenten uit het buitenland.", "en": "An international student is less pleased. She fears that there will soon be less room for students from abroad.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "In een dorp in de Achterhoek krijgen kinderen vanaf volgende week les in het dialect.", "en": "In a village in the Achterhoek, children will have lessons in the dialect from next week.", "s": "Nieuwslezer"},
+     {"x": "De lessen worden op woensdagmiddag in de bibliotheek gegeven, door twee vrijwilligers van een plaatselijke vereniging.", "en": "The lessons will be given on Wednesday afternoons in the library, by two volunteers from a local society.", "s": "Nieuwslezer"},
+     {"x": "Naar verluidt is de belangstelling groot: de eerste groep van vijftien kinderen zou al vol zijn.", "en": "Interest is said to be great: the first group of fifteen children is reportedly already full.", "s": "Nieuwslezer"},
+     {"x": "De vereniging hoopt dat er na de zomer een tweede groep kan beginnen.", "en": "The society hopes that a second group can start after the summer.", "s": "Nieuwslezer"},
+     {"x": "'Mijn opa en oma praten nog plat, maar mijn ouders niet meer,' zegt een meisje van negen. 'Ik wil weten wat opa zegt als hij moppert.'", "en": "'My grandad and grandma still speak dialect, but my parents don't any more,' says a girl of nine. 'I want to know what grandad says when he grumbles.'", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "Tussen Zutphen en Winterswijk rijden de rest van de dag geen treinen.", "en": "No trains will run between Zutphen and Winterswijk for the rest of the day.", "s": "Nieuwslezer"},
+     {"x": "Een trein kreeg vanochtend bij Vorden een storing en staat nog op het spoor, meldt de vervoerder.", "en": "A train broke down near Vorden this morning and is still on the track, the transport company reports.", "s": "Nieuwslezer"},
+     {"x": "Er rijden bussen in plaats van treinen. Reizigers moeten rekening houden met een halfuur extra reistijd.", "en": "Buses are running instead of trains. Passengers should allow an extra half hour of journey time.", "s": "Nieuwslezer"},
+     {"x": "Op het station van Zutphen staan medewerkers klaar om reizigers de weg te wijzen.", "en": "At Zutphen station staff are on hand to show passengers the way.", "s": "Nieuwslezer"},
+     {"x": "Morgenochtend rijden de treinen naar verwachting weer normaal. De vervoerder biedt reizigers zijn excuses aan.", "en": "The trains are expected to run normally again tomorrow morning. The transport company apologises to passengers.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "En dan het weer: vanmiddag is het zonnig, met in het oosten later een bui. Het wordt achttien graden.", "en": "And now the weather: this afternoon it will be sunny, with a shower later in the east. It will be eighteen degrees.", "s": "Nieuwslezer"}
+    ]
+   ],
+   "questions": [
+    {"q": "Wat verandert er volgend studiejaar?", "en": "What will change next academic year?", "options": ["Drie opleidingen worden vanaf nu helemaal Engelstalig.", "Drie opleidingen beginnen weer in het Nederlands.", "Alle opleidingen van de universiteit worden Nederlandstalig."], "optionsEn": ["Three courses will be entirely in English from now on.", "Three courses will start in Dutch again.", "All the university's courses will be in Dutch."], "answer": 1},
+    {"q": "In welk jaar blijft Engels de voertaal?", "en": "In which year does English remain the language of teaching?", "options": ["in het eerste jaar", "in het tweede jaar", "in het derde jaar"], "optionsEn": ["in the first year", "in the second year", "in the third year"], "answer": 2},
+    {"q": "Wat weten we waarschijnlijk over de universiteit? Dat wordt niet letterlijk gezegd.", "en": "What do we probably know about the university? It isn't said in so many words.", "options": ["Ze had kritiek gekregen op het vele Engels.", "Ze had te weinig internationale studenten.", "Ze wilde geld besparen op docenten."], "optionsEn": ["It had been criticised for all the English.", "It had too few international students.", "It wanted to save money on lecturers."], "answer": 0},
+    {"q": "Waarom is de internationale student minder blij?", "en": "Why is the international student less pleased?", "options": ["Ze moet vanaf september ook Nederlands leren.", "Er komt misschien minder plaats voor haar.", "Ze vindt de colleges in het Engels al te moeilijk."], "optionsEn": ["She'll have to learn Dutch too from September.", "There may be less room for her.", "She already finds the lectures in English too hard."], "answer": 1},
+    {"q": "Waar krijgen de kinderen dialectles?", "en": "Where will the children have dialect lessons?", "options": ["op school", "in het dorpshuis", "in de bibliotheek"], "optionsEn": ["at school", "in the village hall", "in the library"], "answer": 2},
+    {"q": "Hoeveel kinderen zitten er in de eerste groep?", "en": "How many children are in the first group?", "accept": ["vijftien", "15", "vijftien kinderen", "15 kinderen"]},
+    {"q": "Wat kun je opmaken uit wat het meisje zegt? Dat wordt niet letterlijk gezegd.", "en": "What can you tell from what the girl says? It isn't said in so many words.", "options": ["Steeds minder mensen spreken het dialect.", "Haar ouders spreken het dialect heel goed.", "Op school leren kinderen het dialect al."], "optionsEn": ["Fewer and fewer people speak the dialect.", "Her parents speak the dialect very well.", "Children already learn the dialect at school."], "answer": 0},
+    {"q": "Hoe komen reizigers vandaag tussen Zutphen en Winterswijk?", "en": "How do passengers get between Zutphen and Winterswijk today?", "options": ["met een latere trein", "met de bus", "Er is geen vervoer."], "optionsEn": ["on a later train", "by bus", "There's no transport."], "answer": 1}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-15-d1",
+   "title": "Words from English, words from home",
+   "lines": [
+    {"x": "Het heeft geen zin om te wachten.", "en": "There's no point in waiting."},
+    {"x": "Ze heeft de afspraak gecanceld.", "en": "She has cancelled the appointment."},
+    {"x": "Ik woon hier al drie jaar en ik heb het naar mijn zin.", "en": "I've lived here for three years and I'm enjoying it."},
+    {"x": "Hij heeft het bericht per ongeluk gedeletet.", "en": "He deleted the message by mistake."},
+    {"x": "Met haar moeder spreekt Annemiek Fries.", "en": "Annemiek speaks Frisian with her mother."},
+    {"x": "Mijn zus is twee jaar ouder dan ik.", "en": "My sister is two years older than me."},
+    {"x": "Alles wat hij zei, klopte.", "en": "Everything he said was right."},
+    {"x": "Bij veel masteropleidingen is Engels de voertaal.", "en": "In many master's courses English is the language of teaching."},
+    {"x": "Mijn opa praatte plat, maar mijn vader niet meer.", "en": "My grandad spoke broad dialect, but my father doesn't any more."},
+    {"x": "Je hoort aan haar zachte g dat ze uit het zuiden komt.", "en": "You can hear from her soft g that she comes from the south."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-15-tr1",
+   "title": "Yara's message to Clare",
+   "intro": "The message Yara sends Clare on the evening after the coffee at the water board. Write it as Yara, with je.",
+   "lines": [
+    {"en": "I had a good time at the coffee this morning.", "x": "Ik heb het vanochtend bij de koffie naar mijn zin gehad.", "alts": ["Ik had het vanochtend bij de koffie naar mijn zin.", "Ik heb het vanmorgen bij de koffie naar mijn zin gehad.", "Ik had het vanmorgen bij de koffie naar mijn zin.", "Vanochtend bij de koffie heb ik het naar mijn zin gehad.", "Vanochtend bij de koffie had ik het naar mijn zin.", "Ik heb het vanochtend naar mijn zin gehad bij de koffie."]},
+    {"en": "Annemiek speaks Frisian with her mother, did you hear?", "x": "Annemiek spreekt Fries met haar moeder, heb je dat gehoord?", "alts": ["Annemiek spreekt Fries met haar moeder, hoorde je dat?", "Met haar moeder spreekt Annemiek Fries, heb je dat gehoord?", "Met haar moeder spreekt Annemiek Fries, hoorde je dat?", "Annemiek praat Fries met haar moeder, heb je dat gehoord?", "Annemiek spreekt Fries met haar moeder, heb je het gehoord?"]},
+    {"en": "There's no point in guessing the two words.", "x": "Het heeft geen zin om de twee woorden te raden.", "alts": ["Het heeft geen zin de twee woorden te raden.", "Het heeft geen zin om naar de twee woorden te raden.", "Het heeft geen zin naar de twee woorden te raden."]},
+    {"en": "I've lived in Zutphen for almost twenty years and I still don't know the dialect.", "x": "Ik woon al bijna twintig jaar in Zutphen en ik ken het dialect nog steeds niet.", "alts": ["Ik woon al bijna twintig jaar in Zutphen, en ik ken het dialect nog steeds niet.", "Ik woon al bijna twintig jaar in Zutphen en ik ken het dialect nog altijd niet.", "Ik woon al bijna twintig jaar in Zutphen en ken het dialect nog steeds niet.", "Ik woon nu al bijna twintig jaar in Zutphen en ik ken het dialect nog steeds niet."]},
+    {"en": "And I deleted the wrong photo by mistake.", "x": "En ik heb per ongeluk de verkeerde foto gedeletet.", "alts": ["En ik heb de verkeerde foto per ongeluk gedeletet.", "En ik heb per ongeluk de verkeerde foto verwijderd.", "En ik heb de verkeerde foto per ongeluk verwijderd."]},
+    {"en": "Can you send me yours?", "x": "Kun je mij die van jou sturen?", "alts": ["Kun je me die van jou sturen?", "Kun jij mij die van jou sturen?", "Kun jij me die van jou sturen?", "Kun je mij de jouwe sturen?", "Kun je me de jouwe sturen?", "Kan je mij die van jou sturen?", "Kan je me die van jou sturen?"]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-15-b1",
+   "title": "Three years",
+   "sents": [
+    {"x": "Ik woon hier al drie jaar.", "en": "I have lived here for three years."},
+    {"x": "In het begin maakte ik foto's van elke straat.", "en": "At first I took photos of every street."},
+    {"x": "Na een tijdje besefte ik dat mijn Nederlands vol Engels zat.", "en": "After a while I realised that my Dutch was full of English."},
+    {"x": "Ik vertaalde alles woord voor woord.", "en": "I translated everything word for word."},
+    {"x": "Maar dat heeft geen zin: Nederlands is geen Engels met andere woorden.", "en": "But there's no point: Dutch isn't English with other words."},
+    {"x": "Nu luister ik beter naar hoe mensen echt praten.", "en": "Now I listen more carefully to how people really talk."},
+    {"x": "Ik heb het naar mijn zin als ik Nederlands spreek.", "en": "I have a good time when I speak Dutch."},
+    {"x": "Mijn buren zeggen dat ik steeds beter word.", "en": "My neighbours say I'm getting better and better."},
+    {"x": "En soms droom ik er zelfs in.", "en": "And sometimes I even dream in it."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-15-sc1",
+   "title": "At the language café",
+   "brief": "You are at the language café in the library. A volunteer helps you practise. Say je to her. Tell her about your week, ask why a form you used is wrong, and ask about a word from her dialect.",
+   "turns": [
+    {"npc": "Hoi, welkom bij het taalcafé! Ik ben Ineke. Hoe was je week?", "npcEn": "Hi, welcome to the language café! I'm Ineke. How was your week?", "intent": "Say your week was good, that you had a good time, and say one thing you did.", "accept": ["Mijn week was goed. Ik heb het naar mijn zin gehad, want ik ben naar een concert geweest.", "Goed! Ik had het naar mijn zin. Ik heb veel gefietst.", "Leuk, dank je. Ik heb het echt naar mijn zin gehad. Ik ben bij vrienden geweest."], "free": true, "require": [
+     {"label": "a good time: naar mijn zin, leuk, goed, fijn", "type": "regex", "pattern": "naar (mijn|m'n) zin|leuk|goed|fijn"},
+     {"label": "say je, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Mag ik iets zeggen? Je zei net in de pauze: ik woon hier sinds twee jaar. Wij zeggen: ik woon hier al twee jaar.", "npcEn": "May I say something? In the break just now you said: ik woon hier sinds twee jaar. We say: ik woon hier al twee jaar.", "intent": "Thank her, and ask why sinds is wrong there.", "accept": ["Dank je! Waarom is sinds daar fout?", "Bedankt. Maar waarom kan sinds daar niet?", "O, dank je wel. Waarom zeg je daar geen sinds?"], "free": true, "require": [
+     {"label": "ask why: waarom", "type": "regex", "pattern": "waarom"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say je, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Na sinds komt een moment, zoals sinds 2024 of sinds de zomer. Voor een periode tot nu gebruik je al: al twee jaar, al drie maanden.", "npcEn": "After sinds comes a moment, like since 2024 or since the summer. For a period up to now you use al: for two years, for three months.", "intent": "Say you understand, and make your own sentence with al and a period of time.", "accept": ["Ik snap het. Ik leer al twee jaar Nederlands.", "O, duidelijk. Ik werk hier al drie maanden.", "Ik begrijp het. Ik woon al vijf jaar in deze stad."], "free": true, "require": [
+     {"label": "al + a period: al twee jaar, al drie maanden", "type": "regex", "pattern": "\\bal\\s+(\\w+\\s+)?(jaar|jaren|maand|maanden|week|weken|dag|dagen)\\b"},
+     {"label": "say je, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Heel goed! Ik kom trouwens uit Brabant. Als ik wegga, zeg ik altijd houdoe.", "npcEn": "Very good! I'm from Brabant, by the way. When I leave, I always say houdoe.", "intent": "Ask her to say the word again.", "accept": ["Kun je dat nog een keer zeggen?", "Sorry, wil je dat woord herhalen?", "Hoe zeg je het? Kun je het nog eens zeggen?"], "free": true, "require": [
+     {"label": "again: nog een keer, nog eens, herhalen", "type": "regex", "pattern": "nog (een keer|eens)|herha|opnieuw"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say je, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Houdoe. Hou, doe.", "npcEn": "Houdoe. Hou, doe.", "intent": "Ask what it means.", "accept": ["Wat betekent dat?", "Wat betekent houdoe?", "En wat betekent het precies?"], "free": true, "require": [
+     {"label": "what it means: betekent", "type": "regex", "pattern": "beteken"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say je, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Het betekent dag, tot ziens. Het komt van houd u goed. Hoe zeg je dag in jouw taal?", "npcEn": "It means bye, see you. It comes from houd u goed, take care. How do you say bye in your language?", "intent": "Tell her how you say goodbye in your language, and thank her for her help.", "accept": ["In het Engels zeggen we bye. Bedankt voor je hulp!", "In mijn taal zeg je adiós. Dank je wel voor de uitleg!", "Wij zeggen tschüss. Dank je voor je hulp."], "free": true, "require": [
+     {"label": "thanks: dank je, bedankt", "type": "regex", "pattern": "dank"},
+     {"label": "say je, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-15-k1",
+   "title": "Language and identity",
+   "brief": "Talk about language and identity. Short questions want one or two sentences; Middle ones three to five. Each question says which it is. The two pictures want four or five sentences, and the last task is a prepared talk of 12 to 15 sentences.",
+   "prompts": [
+    {"x": "Een collega zegt: het maakt geen zin. Hoe zegt u dat beter?", "en": "A colleague says Het maakt geen zin. Say what she should say instead. (Short)", "s": "Interviewer", "hints": ["Beter is: ...", "Je kunt ook zeggen: ..."], "model": [
+     {"x": "Beter is: het heeft geen zin.", "en": "Better is: het heeft geen zin."},
+     {"x": "Je kunt ook zeggen: het is niet logisch.", "en": "You can also say: it isn't logical."}
+    ]},
+    {"x": "In welke taal telt u als u moe bent?", "en": "Say which language you count in when you are tired. (Short)", "s": "Interviewer", "hints": ["Als ik moe ben, ...", "Dat komt doordat ..."], "model": [
+     {"x": "Als ik moe ben, tel ik in het Engels.", "en": "When I'm tired, I count in English."},
+     {"x": "Dat komt doordat ik als kind in het Engels heb leren rekenen.", "en": "That's because I learnt to do sums in English as a child."}
+    ]},
+    {"x": "Met welke talen bent u opgegroeid, en wanneer gebruikt u ze nu?", "en": "Talk about the languages you grew up with and when you use them now. (Middle)", "s": "Interviewer", "hints": ["Van huis uit spreek ik ...", "Op school leerde ik ...", "Nu gebruik ik ... als ..."], "model": [
+     {"x": "Van huis uit spreek ik Engels; mijn ouders komen allebei uit Londen.", "en": "I grew up speaking English; my parents both come from London."},
+     {"x": "Op school leerde ik Frans, maar daar weet ik niet veel meer van.", "en": "At school I learnt French, but I don't remember much of it."},
+     {"x": "Nu spreek ik op mijn werk Nederlands en thuis nog steeds Engels.", "en": "Now I speak Dutch at work and still English at home."},
+     {"x": "Met mijn kinderen spreek ik allebei, zodat ze tweetalig opgroeien.", "en": "With my children I speak both, so that they grow up bilingual."}
+    ]},
+    {"x": "Moeten Nederlandse universiteiten vooral in het Nederlands lesgeven? Wat vindt u?", "en": "Should Dutch universities teach mainly in Dutch? Give your opinion with reasons. (Middle)", "s": "Interviewer", "hints": ["Ik vind dat ...", "Enerzijds ..., anderzijds ...", "Daarom ..."], "model": [
+     {"x": "Ik vind dat bacheloropleidingen vooral in het Nederlands moeten zijn.", "en": "I think bachelor's courses should be mainly in Dutch."},
+     {"x": "Enerzijds is de wetenschap internationaal, dus een master in het Engels is logisch.", "en": "On the one hand science is international, so a master's in English makes sense."},
+     {"x": "Anderzijds moeten artsen en leraren later in het Nederlands werken.", "en": "On the other hand doctors and teachers will later have to work in Dutch."},
+     {"x": "Ze moeten de woorden van hun vak dus ook in het Nederlands kennen.", "en": "So they need to know the words of their subject in Dutch too."},
+     {"x": "Daarom kies ik voor de bachelor in het Nederlands en de master in het Engels.", "en": "That's why I'd choose the bachelor's in Dutch and the master's in English."}
+    ]},
+    {"x": "Uw buurman gebruikt een woord dat u niet kent. Wat vraagt u?", "en": "Your neighbour uses a dialect word you don't know. Ask what it means. (Short)", "s": "Interviewer", "hints": ["Sorry, dat woord ...", "Is dat ...?"], "model": [
+     {"x": "Sorry, dat woord ken ik niet. Wat betekent het?", "en": "Sorry, I don't know that word. What does it mean?"},
+     {"x": "Is dat een woord uit het dialect?", "en": "Is that a dialect word?"}
+    ]},
+    {"x": "Vergelijk de twee plaatjes. Wat zeggen ze over taal, en wat vindt u belangrijker?", "en": "Picture 1: a lecture hall with an English slide on the screen and students from many countries. Picture 2: a small classroom where an old man teaches children words in the local dialect. Compare them: what do they say about language today, and which do you find more important?", "s": "Interviewer", "hints": ["Op het eerste plaatje ...", "Op het tweede plaatje daarentegen ...", "Het eerste laat zien dat ...", "Ik vind ... belangrijker, omdat ..."], "model": [
+     {"x": "Op het eerste plaatje zie je een grote collegezaal met studenten uit veel landen, en op het scherm staat een dia in het Engels.", "en": "In the first picture you see a big lecture hall with students from many countries, and there's a slide in English on the screen."},
+     {"x": "Het laat zien dat het Engels de taal van de wetenschap is geworden.", "en": "It shows that English has become the language of science."},
+     {"x": "Op het tweede plaatje daarentegen leert een oude man kinderen woorden uit het dialect van hun dorp.", "en": "In the second picture, on the other hand, an old man is teaching children words from the dialect of their village."},
+     {"x": "Dat laat zien dat mensen hun eigen taal willen bewaren.", "en": "That shows that people want to keep their own language."},
+     {"x": "Ik vind ze allebei belangrijk, maar het tweede raakt me meer, omdat een dialect makkelijk verdwijnt en het Engels niet.", "en": "I find them both important, but the second moves me more, because a dialect disappears easily and English doesn't."}
+    ]},
+    {"x": "Wat zou u kiezen? Vergelijk de twee mogelijkheden en kies.", "en": "Your child will go to school in the Netherlands. Option A: a bilingual school where half the lessons are in English. Option B: an ordinary Dutch school near home. Compare the options and choose. Prepare a talk of 12 to 15 sentences.", "s": "Interviewer", "hints": ["1. De twee mogelijkheden: een tweetalige school, of een gewone school dichtbij", "2. Voor en tegen: het voordeel van ... is dat ..., het nadeel is dat ...", "3. Mijn keuze: ik kies voor ..., omdat ..."], "model": [
+     {"x": "Ik moet kiezen tussen twee scholen voor mijn zoon.", "en": "I have to choose between two schools for my son."},
+     {"x": "De eerste mogelijkheid is een tweetalige school, waar de helft van de lessen in het Engels wordt gegeven.", "en": "The first option is a bilingual school, where half the lessons are taught in English."},
+     {"x": "De tweede is een gewone Nederlandse school vlak bij ons huis.", "en": "The second is an ordinary Dutch school close to our house."},
+     {"x": "Het voordeel van de tweetalige school is dat hij jong goed Engels leert.", "en": "The advantage of the bilingual school is that he'll learn good English young."},
+     {"x": "Dat is handig voor een studie of een baan later.", "en": "That's useful for studying or a job later on."},
+     {"x": "Het nadeel is dat die school verder weg is, zodat hij elke dag lang onderweg is.", "en": "The disadvantage is that the school is further away, so he'd spend a long time travelling every day."},
+     {"x": "Bovendien wonen zijn vriendjes dan niet in de buurt.", "en": "What's more, his friends wouldn't live nearby."},
+     {"x": "Het voordeel van de gewone school is dat hij met kinderen uit de buurt opgroeit.", "en": "The advantage of the ordinary school is that he grows up with children from the neighbourhood."},
+     {"x": "Hij leert er goed Nederlands, ook de woorden die je alleen in het dorp hoort.", "en": "He'll learn good Dutch there, including the words you only hear in the village."},
+     {"x": "Het nadeel is dat hij er minder Engels leert dan op de tweetalige school.", "en": "The disadvantage is that he'll learn less English there than at the bilingual school."},
+     {"x": "Maar Engels hoort hij toch al overal: op televisie, in spelletjes en bij ons thuis.", "en": "But he hears English everywhere anyway: on television, in games and at home with us."},
+     {"x": "Daarom kies ik voor de gewone school bij ons in de buurt.", "en": "That's why I choose the ordinary school in our neighbourhood."},
+     {"x": "Goed Nederlands en vrienden in de straat vind ik op die leeftijd belangrijker dan een tweede taal op school.", "en": "At that age I find good Dutch and friends in the street more important than a second language at school."}
+    ]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-15-w1",
+   "title": "A message to put three anglicisms right",
+   "prompt": "In your last email to a Dutch friend you used three anglicisms. Write her a message: say which three, and what you meant. Say je. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Hoi ...,", "Why you are writing again", "Anglicism 1: what you wrote, and what you meant", "Anglicism 2", "Anglicism 3", "A friendly close", "Groetjes, and your name"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "What you meant: ik bedoelde, dat moet zijn, je zegt", "type": "regex", "pattern": "bedoel|moet zijn|je zegt|zeg je"},
+    {"label": "Say je, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+    {"label": "An informal close: groetjes, groet, liefs", "type": "regex", "pattern": "groet|liefs"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Hoi Femke,\n\nIk las mijn mail van gisteren nog eens terug en ik schrok. Er stonden drie anglicismen in, en dat terwijl ik al vier jaar Nederlands leer!\n\nTen eerste schreef ik 'het maakt geen zin om te wachten'. Ik bedoelde natuurlijk: het heeft geen zin om te wachten.\n\nTen tweede schreef ik dat ik een goede tijd had op je verjaardag. Zo zeg je dat niet: ik heb het erg naar mijn zin gehad.\n\nEn ten derde schreef ik 'ik woon hier sinds vier jaar'. Dat moet zijn: ik woon hier al vier jaar.\n\nAls je nog meer fouten ziet, zeg het dan gerust. Daar leer ik van.\n\nGroetjes,\n\nMark"
+  },
+  {
+   "id": "b2-15-w2",
+   "title": "An article: Hoeveel talen spreek jij?",
+   "prompt": "Write an article for a student magazine with the title 'Hoeveel talen spreek jij?': the languages around you, English at university, dialect and identity. Say je to the reader. Give it an introduction, paragraphs and a conclusion. 250 to 350 words.",
+   "minWords": 250,
+   "maxWords": 350,
+   "essay": true,
+   "plan": ["Title: Hoeveel talen spreek jij?", "Introduction: the languages you hear around you", "English at university: for and against", "Dialect and identity", "Your own languages", "Conclusion: one or two sentences"],
+   "checks": [
+    {"label": "At least 250 words", "type": "minWords", "n": 250},
+    {"label": "Paragraphs: a title and four parts, with an empty line between them", "type": "regex", "pattern": "(\\n\\s*\\n[\\s\\S]*){4}"},
+    {"label": "Languages: taal, talen, moedertaal, dialect", "type": "regex", "pattern": "\\btalen?\\b|moedertaal|dialect"},
+    {"label": "University: universiteit, opleiding, voertaal", "type": "regex", "pattern": "universiteit|opleiding|voertaal|studie"},
+    {"label": "A conclusion: kortom, al met al, tot slot", "type": "regex", "pattern": "kortom|al met al|samenvattend|tot slot"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Hoeveel talen spreek jij?\n\nAls ik 's ochtends naar mijn werk fiets, hoor ik in tien minuten vier of vijf talen. Op het fietspad praten twee studenten Engels, bij de bakker spreekt de eigenaar Turks met zijn zoon, en mijn buurvrouw roept haar hond in het Pools. Nederland is meertaliger dan veel mensen denken.\n\nOok aan de universiteit hoor je veel Engels. Bij veel masteropleidingen is Engels de voertaal, en dat heeft voordelen: studenten uit het buitenland kunnen hier studeren, en Nederlandse studenten leren werken in een internationale omgeving. Toch zie ik ook een nadeel. Wie alleen in het Engels studeert, kent de Nederlandse woorden van zijn vak soms niet. Een arts of een leraar moet later wel in het Nederlands werken.\n\nDaarnaast zijn er de talen van vroeger. Mijn schoonvader komt uit de Achterhoek en praat met zijn broers nog plat. Zijn kleinkinderen verstaan er bijna niets van. Dat vind ik jammer, want een dialect is meer dan een manier van praten. Het hoort bij een streek en bij een familie, en als het verdwijnt, verdwijnt er ook een stukje geschiedenis.\n\nZelf ben ik tweetalig opgegroeid, met Engels en Nederlands. Ik tel in het Engels en ik droom in allebei. Soms voel ik me thuis in twee talen, en soms in geen van beide. Toch zou ik geen van mijn twee talen willen missen.\n\nKortom: hoeveel talen spreek jij? Waarschijnlijk meer dan je denkt. Een accent, een paar woorden dialect of de taal van je ouders: het hoort allemaal bij wie je bent. Laten we daar zuinig op zijn."
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "Wat heeft de schrijver gedaan?", "en": "What has the writer done?", "x": "Ik heb je foto van gisteren geliket.", "options": ["De foto verwijderd.", "Op 'vind ik leuk' geklikt.", "De foto naar iemand doorgestuurd."], "optionsEn": ["Deleted the photo.", "Clicked 'like'.", "Forwarded the photo to someone."], "answer": 1, "why": "Liken: clicking 'like'.", "lesson": "b2-15-l1"},
+  {"kind": "gap", "q": "Gisteren ___ ik de app. (updaten)", "x": "updatete", "en": "Yesterday I updated the app.", "why": "Update + te: the sound t.", "lesson": "b2-15-l1"},
+  {"kind": "fix", "bad": "Ze hebben het concert gecanceled.", "x": "Ze hebben het concert gecanceld.", "en": "They've cancelled the concert.", "why": "Cancel + d: gecanceld.", "lesson": "b2-15-l1"},
+  {"kind": "type", "en": "There's no point in ringing now.", "x": "Het heeft geen zin om nu te bellen.", "alts": ["Het heeft geen zin nu te bellen.", "Het heeft nu geen zin om te bellen."], "why": "Het heeft geen zin.", "lesson": "b2-15-l1"},
+  {"kind": "choose", "q": "Which one is right?", "options": ["Ik nam een foto van de dijk.", "Ik maakte een foto van de dijk.", "Ik deed een foto van de dijk."], "answer": 1, "why": "Een foto maken.", "lesson": "b2-15-l1"},
+  {"kind": "gap", "q": "Mijn zoon ___ goed tekenen. (kunnen)", "x": "kan", "en": "My son is good at drawing.", "why": "Goed kunnen + infinitive.", "lesson": "b2-15-l1"},
+  {"kind": "choose", "q": "Komen ze zaterdag?", "en": "Are they coming on Saturday?", "x": "We kunnen eventueel ook zaterdag komen.", "options": ["Ja, dat is al afgesproken.", "Misschien, als het nodig is.", "Nee, op zaterdag kunnen ze niet."], "optionsEn": ["Yes, that's already been arranged.", "Perhaps, if need be.", "No, they can't on Saturday."], "answer": 1, "why": "Eventueel = possibly, if need be.", "lesson": "b2-15-l1"},
+  {"kind": "choose", "q": "Wie zeggen dat?", "en": "Who is saying that?", "x": "Hun zeggen dat het morgen gaat regenen.", "options": ["zij", "jullie", "wij"], "optionsEn": ["they", "you (plural)", "we"], "answer": 0, "why": "Hun as a subject, in speech = zij.", "lesson": "b2-15-l2"},
+  {"kind": "gap", "q": "Ons huis is ouder ___ dat van de buren.", "x": "dan", "en": "Our house is older than the neighbours'.", "why": "After a comparative: dan.", "lesson": "b2-15-l2"},
+  {"kind": "fix", "bad": "Het schrift wat ze vond, lag op zolder.", "x": "Het schrift dat ze vond, lag op zolder.", "en": "The notebook she found was in the attic.", "why": "Het schrift: dat.", "lesson": "b2-15-l2"},
+  {"kind": "type", "en": "They are right.", "x": "Ze hebben gelijk.", "alts": ["Zij hebben gelijk."], "why": "Ze or zij, not hun.", "lesson": "b2-15-l2"},
+  {"kind": "choose", "q": "Which one is right in an email to a customer?", "options": ["Me collega belt u morgen.", "Mijn collega belt u morgen.", "M'n collega belt u morgen."], "answer": 1, "why": "In writing: mijn.", "lesson": "b2-15-l2"},
+  {"kind": "fix", "bad": "Hij logde in en downloadte het bestand.", "x": "Hij logde in en downloadde het bestand.", "en": "He logged in and downloaded the file.", "why": "Download ends in d: -de.", "lesson": "b2-15-l2"},
+  {"kind": "gap", "q": "Alles ___ je zegt, schrijf ik op.", "x": "wat", "en": "I write down everything you say.", "why": "After alles: wat.", "lesson": "b2-15-l2"},
+  {"kind": "choose", "q": "Wat spraken ze thuis?", "en": "What did they speak at home?", "x": "Thuis spraken we plat, maar op school moest het Nederlands zijn.", "options": ["Nederlands", "dialect", "Engels"], "optionsEn": ["Dutch", "dialect", "English"], "answer": 1, "why": "Plat spreken = speaking dialect.", "lesson": "b2-15-l3"},
+  {"kind": "gap", "q": "Veel kinderen in Friesland groeien ___ op, met Fries en Nederlands.", "x": "tweetalig", "en": "Many children in Friesland grow up bilingual, with Frisian and Dutch.", "why": "Tweetalig.", "lesson": "b2-15-l3"},
+  {"kind": "fix", "bad": "Mijn buurman spreekt met een zware Limburgse accent.", "x": "Mijn buurman spreekt met een zwaar Limburgs accent.", "en": "My neighbour speaks with a strong Limburg accent.", "why": "Het accent: een zwaar Limburgs accent.", "lesson": "b2-15-l3"},
+  {"kind": "type", "en": "My mother tongue is Frisian.", "x": "Mijn moedertaal is het Fries.", "alts": ["Mijn moedertaal is Fries."], "why": "Het Fries.", "lesson": "b2-15-l3"},
+  {"kind": "choose", "q": "Wanneer leerde ze Fries?", "en": "When did she learn Frisian?", "x": "Ze is van huis uit tweetalig: Fries en Nederlands.", "options": ["als kind, thuis", "op de universiteit", "pas toen ze verhuisde"], "optionsEn": ["as a child, at home", "at university", "only when she moved"], "answer": 0, "why": "Van huis uit = from home.", "lesson": "b2-15-l3"},
+  {"kind": "gap", "q": "Hij woont al jaren in Amsterdam, maar je hoort aan zijn ___ nog steeds dat hij uit Limburg komt.", "x": "accent", "alts": ["tongval"], "en": "He has lived in Amsterdam for years, but you can still hear from his accent that he comes from Limburg.", "why": "Het accent, de tongval.", "lesson": "b2-15-l3"},
+  {"kind": "type", "en": "My grandmother spoke broad dialect with her sisters.", "x": "Mijn oma praatte plat met haar zussen.", "alts": ["Mijn oma sprak plat met haar zussen.", "Met haar zussen praatte mijn oma plat.", "Met haar zussen sprak mijn oma plat.", "Mijn grootmoeder praatte plat met haar zussen.", "Mijn grootmoeder sprak plat met haar zussen.", "Mijn oma sprak dialect met haar zussen."], "why": "Plat praten.", "lesson": "b2-15-l3"}
+ ]
+}

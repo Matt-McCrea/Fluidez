@@ -1,0 +1,899 @@
+{
+ "id": "b1-03",
+ "band": "B1",
+ "n": 3,
+ "title": "What is done: the passive, the gemeente and the formal email",
+ "goal": "Use the passive with worden, say what people do in general, and write a formal email to an office.",
+ "canDo": [
+  "Say what is done and was done: wordt betaald, werd gebouwd, door for the doer",
+  "Choose between the passive, men, je and ze",
+  "Read a letter from the gemeente and understand what you must do",
+  "Write a formal email with Geachte, u and uw, and Met vriendelijke groet"
+ ],
+ "lessons": [
+  {
+   "id": "b1-03-l1",
+   "title": "Is checked, was built: the passive with worden",
+   "canDo": "Say what is done and what was done: wordt gecontroleerd, werd gebouwd, with door for who does it.",
+   "intro": "The passive (de lijdende vorm) says what is done to something, not who does it. Formula: worden + participle. If you need the doer, add door.",
+   "words": [
+    {"x": "het besluit", "en": "decision"},
+    {"x": "de vergunning", "en": "permit"},
+    {"x": "de ambtenaar (ambtenaren)", "en": "civil servant, official"},
+    {"x": "behandelen", "en": "to deal with, to treat"},
+    {"x": "beoordelen", "en": "to assess, to judge"},
+    {"x": "het bezwaar", "en": "objection"},
+    {"x": "de regel", "en": "rule"},
+    {"x": "de wet", "en": "law"},
+    {"x": "de toestemming", "en": "permission"},
+    {"x": "goedkeuren (keurde goed, goedgekeurd)", "en": "to approve"},
+    {"x": "afwijzen (wees af, afgewezen)", "en": "to turn down, to reject"},
+    {"x": "de eis", "en": "requirement, demand"},
+    {"x": "voldoen aan (voldeed, voldaan)", "en": "to meet, to satisfy"},
+    {"x": "de termijn", "en": "period, term"},
+    {"x": "controleren", "en": "to check, to inspect"},
+    {"x": "het gebruik", "en": "use"},
+    {"x": "veilig", "en": "safe"},
+    {"x": "de garage (garages)", "en": "garage"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Present and past"},
+    {"t": "table", "head": ["Person", "Present", "Past"], "rows": [
+     ["ik", "word gecontroleerd", "werd gecontroleerd"],
+     ["jij, je", "wordt gecontroleerd (word je gecontroleerd?)", "werd gecontroleerd"],
+     ["u", "wordt gecontroleerd", "werd gecontroleerd"],
+     ["hij, zij, het", "wordt gecontroleerd", "werd gecontroleerd"],
+     ["wij, jullie, zij", "worden gecontroleerd", "werden gecontroleerd"]
+    ]},
+    {"t": "h", "text": "Word order"},
+    {"t": "p", "html": "<i>worden</i> is the verb in second place and the participle goes to the end: <i>Het pakhuis wordt volgende week gecontroleerd.</i> In a subclause both go to the end: <i>dat het pakhuis wordt gecontroleerd</i> (or <i>gecontroleerd wordt</i>). A separable verb stays whole: <i>De meubels worden morgen opgehaald.</i>"},
+    {"t": "ex", "items": [
+     {"x": "Het pakhuis werd lang geleden gebouwd.", "en": "The warehouse was built a long time ago."},
+     {"x": "De meubels werden naar boven gedragen.", "en": "The furniture was carried upstairs."},
+     {"x": "Er wordt een brief geschreven.", "en": "A letter is being written."},
+     {"x": "Wanneer wordt het besluit genomen?", "en": "When will the decision be taken?"},
+     {"x": "Voor een werkplaats in een garage is een vergunning nodig.", "en": "A workshop in a garage needs a permit."}
+    ]},
+    {"t": "h", "text": "Who did it: door"},
+    {"t": "p", "html": "<i>door</i> + the doer: <i>De brief werd door Ingrid Meijer geschreven.</i> <i>Uw aanvraag wordt door de afdeling Vergunningen behandeld.</i> Leave the doer out when it isn't known, doesn't matter or is an office: <i>Uw aanvraag wordt binnen acht weken behandeld.</i>"},
+    {"t": "h", "text": "Passive or active"},
+    {"t": "p", "html": "Offices, rules and notices use the passive. When you tell a story, Dutch prefers the active: <i>De buren hielpen ons</i> sounds better than <i>Wij werden door de buren geholpen</i>."},
+    {"t": "h", "text": "t and dt"},
+    {"t": "list", "items": [
+     "<i>het wordt, u wordt, wordt u?</i>: with dt",
+     "<i>word je?</i>: no t, because je comes after the verb",
+     "<i>werd, werden</i>: the past, never werdt"
+    ]},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": [
+     "<i>een vergunning aanvragen</i>: to apply for a permit",
+     "<i>bezwaar maken tegen</i>: to object to",
+     "<i>voldoen aan de eisen</i>: to meet the requirements",
+     "<i>binnen acht weken</i>: within eight weeks",
+     "<i>controleren</i> is to check. To control is <i>beheersen</i> or <i>regelen</i>."
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Het wordt gedaan bij de gemeente</i> is wrong: <i>Het wordt door de gemeente gedaan</i>.<br><i>De brief werdt gisteren bezorgd</i> is wrong: <i>De brief werd gisteren bezorgd</i>.<br><i>Wordt je geholpen?</i> is wrong: <i>Word je geholpen?</i>"}
+   ],
+   "rules": [
+    "Passive: worden + participle. Het wordt gecontroleerd. Het werd gebouwd.",
+    "The doer with door: door de gemeente",
+    "word je?, but wordt u? and het wordt. The past is werd, never werdt.",
+    "In a subclause both at the end: dat het wordt gecontroleerd"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Who wrote the letter?", "x": "De brief werd door Ingrid Meijer geschreven.", "options": ["Clare", "Ingrid Meijer", "nobody knows"], "answer": 1, "why": "Door Ingrid Meijer = by Ingrid Meijer."},
+     {"q": "\"The warehouse is being checked\": which one?", "options": ["Het pakhuis werdt gecontroleerd.", "Het pakhuis gecontroleerd wordt.", "Het pakhuis wordt gecontroleerd."], "answer": 2, "why": "Wordt in second place, the participle at the end."},
+     {"q": "When is the application dealt with?", "x": "Uw aanvraag wordt binnen acht weken behandeld.", "options": ["within eight weeks", "after eight weeks", "every eight weeks"], "answer": 0, "why": "Binnen = within."},
+     {"q": "When were the houses built?", "x": "Deze huizen werden in de jaren dertig gebouwd.", "options": ["thirty years ago", "in the thirties", "in the thirteenth century"], "answer": 1, "why": "In de jaren dertig = in the thirties."},
+     {"q": "\"Are you being helped?\" (to a friend): which one?", "options": ["Wordt je geholpen?", "Wordt jij geholpen?", "Word je geholpen?"], "answer": 2, "why": "Je after the verb: word, no t."},
+     {"q": "What happens to the furniture tomorrow?", "x": "De meubels worden morgen opgehaald.", "options": ["It's collected.", "It's repaired.", "It's painted."], "answer": 0, "why": "Ophalen = to collect."},
+     {"q": "Did they get the permit?", "x": "De aanvraag werd afgewezen, want de garage was te klein.", "options": ["Yes", "No, it was turned down.", "Not yet"], "answer": 1, "why": "Afwijzen = to turn down."},
+     {"q": "Who checks the electricity?", "x": "De elektriciteit wordt door een elektricien gecontroleerd.", "options": ["the owner", "the gemeente", "an electrician"], "answer": 2, "why": "Door een elektricien = by an electrician."}
+    ]},
+    {"kind": "gap", "title": "Wordt, werd or worden", "help": "Write word, wordt, worden, werd or werden.", "items": [
+     {"q": "Dit huis ___ in 1910 gebouwd.", "x": "werd", "en": "This house was built in 1910.", "why": "The past, one thing: werd."},
+     {"q": "Uw aanvraag ___ binnen acht weken behandeld.", "x": "wordt", "en": "Your application is dealt with within eight weeks.", "why": "Uw aanvraag: wordt."},
+     {"q": "De bewoners ___ vorige week door de gemeente gewaarschuwd.", "x": "werden", "en": "The residents were warned by the council last week.", "why": "The past, more than one: werden."},
+     {"q": "___ je vandaag nog geholpen?", "x": "Word", "en": "Are you being helped today?", "why": "Je after the verb: word, no t."},
+     {"q": "De containers ___ elke maandag geleegd.", "x": "worden", "en": "The bins are emptied every Monday.", "why": "More than one: worden."},
+     {"q": "___ u al geholpen?", "x": "Wordt", "en": "Are you being helped?", "why": "U: wordt."},
+     {"q": "Het besluit ___ gisteren genomen.", "x": "werd", "en": "The decision was taken yesterday.", "why": "Gisteren: the past, werd."},
+     {"q": "Ik ___ morgen door de huisarts gebeld.", "x": "word", "en": "The doctor is ringing me tomorrow.", "why": "Ik: word."},
+     {"q": "De meubels ___ die nacht naar boven gedragen.", "x": "werden", "en": "The furniture was carried upstairs that night.", "why": "The past, more than one: werden."},
+     {"q": "Wanneer ___ de nieuwe brug geopend? Volgende week?", "x": "wordt", "en": "When is the new bridge being opened? Next week?", "why": "The future, one thing: wordt."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form. Use the passive.", "items": [
+     {"q": "Ik weet niet of ___. (de aanvraag, al, behandelen)", "x": "de aanvraag al wordt behandeld", "alts": ["de aanvraag al behandeld wordt"], "en": "I don't know if the application is being dealt with yet.", "why": "Verb last after of: wordt behandeld."},
+     {"q": "De gemeente schrijft dat ___. (het pakhuis, volgende week, controleren)", "x": "het pakhuis volgende week wordt gecontroleerd", "alts": ["het pakhuis volgende week gecontroleerd wordt"], "en": "The council writes that the warehouse is being checked next week.", "why": "Verb last after dat."},
+     {"q": "We moesten lang wachten, omdat ___. (de brug, repareren)", "x": "de brug werd gerepareerd", "alts": ["de brug gerepareerd werd"], "en": "We had to wait a long time because the bridge was being repaired.", "why": "The past: werd gerepareerd."},
+     {"q": "Ik ben blij dat ___. (de vloer, morgen, vervangen)", "x": "de vloer morgen wordt vervangen", "alts": ["de vloer morgen vervangen wordt"], "en": "I'm glad that the floor is being replaced tomorrow.", "why": "Vervangen has no ge-: wordt vervangen."},
+     {"q": "Weet u wanneer ___? (het besluit, nemen)", "x": "het besluit wordt genomen", "alts": ["het besluit genomen wordt"], "en": "Do you know when the decision will be taken?", "why": "Verb last after wanneer in an indirect question."},
+     {"q": "Toen ___, stond Clare naast de inspecteur. (de vloer, controleren)", "x": "de vloer werd gecontroleerd", "alts": ["de vloer gecontroleerd werd"], "en": "When the floor was being checked, Clare stood next to the inspector.", "why": "Toen + the past: werd gecontroleerd."},
+     {"q": "De weg was dicht, omdat ___. (er, een nieuw fietspad, aanleggen)", "x": "er een nieuw fietspad werd aangelegd", "alts": ["er een nieuw fietspad aangelegd werd"], "en": "The road was closed because a new cycle path was being built.", "why": "An indefinite subject: er first. Aanleggen: aangelegd."},
+     {"q": "Het spijt me dat ___. (uw e-mail, niet, beantwoorden)", "x": "uw e-mail niet werd beantwoord", "alts": ["uw e-mail niet beantwoord werd"], "en": "I'm sorry that your email wasn't answered.", "why": "Beantwoorden has no ge-: beantwoord."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "The letter was written by the council.", "x": "De brief werd door de gemeente geschreven.", "alts": ["De brief werd geschreven door de gemeente.", "De brief is door de gemeente geschreven.", "De brief is geschreven door de gemeente."], "why": "Werd + participle; the doer with door."},
+     {"en": "Your application is being dealt with. (formal)", "x": "Uw aanvraag wordt behandeld.", "alts": ["Uw aanvraag wordt op dit moment behandeld."], "why": "Wordt + participle."},
+     {"en": "Are you being helped? (to a friend)", "x": "Word je geholpen?", "alts": ["Word jij geholpen?", "Word je al geholpen?"], "why": "Word je, no t."},
+     {"en": "The bridge was built in 1930.", "x": "De brug werd in 1930 gebouwd.", "alts": ["De brug werd gebouwd in 1930.", "In 1930 werd de brug gebouwd.", "De brug is in 1930 gebouwd.", "In 1930 is de brug gebouwd."], "why": "The past: werd gebouwd."},
+     {"en": "The rubbish is collected on Mondays.", "x": "Het afval wordt op maandag opgehaald.", "alts": ["Het afval wordt maandag opgehaald.", "Op maandag wordt het afval opgehaald.", "Het afval wordt op maandagen opgehaald.", "Het afval wordt elke maandag opgehaald.", "Elke maandag wordt het afval opgehaald."], "why": "Ophalen stays whole in the participle: opgehaald."},
+     {"en": "The garage is checked every year.", "x": "De garage wordt elk jaar gecontroleerd.", "alts": ["De garage wordt ieder jaar gecontroleerd.", "Elk jaar wordt de garage gecontroleerd.", "Ieder jaar wordt de garage gecontroleerd."], "why": "Wordt + participle."},
+     {"en": "The application was turned down.", "x": "De aanvraag werd afgewezen.", "alts": ["De aanvraag is afgewezen."], "why": "Afwijzen, afgewezen."},
+     {"en": "The chairs were carried upstairs by the neighbours.", "x": "De stoelen werden door de buren naar boven gedragen.", "alts": ["De stoelen werden naar boven gedragen door de buren.", "De stoelen zijn door de buren naar boven gedragen."], "why": "Werden + participle; the doer with door."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about your street or your town: when something was built, and what is done there now, and by whom. Use the passive.", "checks": [
+      {"label": "The passive: wordt, worden, werd or werden", "type": "regex", "pattern": "\\b(wordt|worden|werd|werden)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Mijn straat werd in de jaren zestig aangelegd. De huizen werden allemaal door één bouwbedrijf gebouwd. Het afval wordt op dinsdag opgehaald. Het parkje aan het eind van de straat wordt door de buren schoongehouden."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-03-l2",
+   "title": "You need a permit: men, je, ze and the passive",
+   "canDo": "Say what people do in general with je, men, ze, u or the passive, and keep to one of them.",
+   "intro": "Dutch has several ways to say what people do in general: je, men, ze, the passive, and u in official texts. Which one you choose depends on how formal the text is.",
+   "words": [
+    {"x": "de overheid", "en": "government, the state"},
+    {"x": "de burger", "en": "citizen"},
+    {"x": "de belasting", "en": "tax"},
+    {"x": "het burgerservicenummer (NT2Lex B2)", "en": "citizen service number"},
+    {"x": "de gegevens", "en": "details, data"},
+    {"x": "de procedure (procedures)", "en": "procedure"},
+    {"x": "digitaal", "en": "digital, online"},
+    {"x": "het tarief (tarieven)", "en": "rate, charge"},
+    {"x": "het bewijs", "en": "proof, certificate"},
+    {"x": "persoonlijk", "en": "personal, in person"},
+    {"x": "officieel", "en": "official"},
+    {"x": "de instantie", "en": "authority, body"},
+    {"x": "de regeling", "en": "arrangement, scheme"},
+    {"x": "de aanvrager", "en": "applicant"},
+    {"x": "de plicht", "en": "duty"},
+    {"x": "het recht", "en": "right, law"},
+    {"x": "het stadhuis", "en": "town hall"},
+    {"x": "indienen (diende in, ingediend)", "en": "to submit"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Five ways"},
+    {"t": "table", "head": ["Dutch", "Where", "Example"], "rows": [
+     ["je", "speech, friendly texts", "Je kunt een vergunning online aanvragen."],
+     ["men", "formal writing, rare in speech", "Men moet de aanvraag digitaal indienen."],
+     ["ze", "they: the people in charge, or people in general", "Ze gaan de kade repareren."],
+     ["the passive", "offices, notices", "De aanvraag wordt digitaal ingediend."],
+     ["u", "the reader of an official text", "U kunt de aanvraag online indienen."]
+    ]},
+    {"t": "p", "html": "<i>men</i> takes the singular verb: <i>men moet, men kan, men zegt</i>. Keep to one choice: a text that starts with <i>u</i> doesn't go on with <i>je</i>. In speech people often say <i>je kan</i>; write <i>je kunt</i>."},
+    {"t": "ex", "items": [
+     {"x": "Als je verhuist, moet je dat doorgeven.", "en": "When you move, you have to report it."},
+     {"x": "Men zegt dat het water nog stijgt.", "en": "People say the water is still rising."},
+     {"x": "Ze zeggen dat het water nog stijgt.", "en": "They say the water is still rising."},
+     {"x": "U ontvangt binnen acht weken een besluit.", "en": "You'll receive a decision within eight weeks."},
+     {"x": "De aanvraag wordt digitaal ingediend.", "en": "The application is submitted online."}
+    ]},
+    {"t": "h", "text": "Formal and informal"},
+    {"t": "table", "head": ["Formal", "Informal", "English"], "rows": [
+     ["u, uw", "je, jij, jouw", "you, your"],
+     ["ontvangen", "krijgen", "to receive, to get"],
+     ["indienen", "opsturen, insturen", "to submit, to send in"],
+     ["men", "je, ze", "one, people"],
+     ["hierbij", "(left out)", "herewith"]
+    ]},
+    {"t": "h", "text": "Government words"},
+    {"t": "list", "items": [
+     "<i>de overheid</i>: the government, the state, at every level",
+     "<i>de gemeente</i>: the council, the town",
+     "<i>het burgerservicenummer</i>: citizen service number, often called the BSN",
+     "<i>DigiD</i>: the login for government websites",
+     "<i>de gegevens</i>: details, data (always plural)",
+     "<i>een bewijs van inschrijving</i>: proof of registration"
+    ]},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": [
+     "<i>recht hebben op</i>: to be entitled to",
+     "<i>een aanvraag indienen</i>: to submit an application",
+     "<i>je gegevens doorgeven</i>: to pass on your details",
+     "<i>in persoon</i>: in person"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Man moet een formulier invullen</i> is wrong: <i>Men moet een formulier invullen</i>.<br><i>Men moeten</i> is wrong: <i>men moet</i>.<br><i>U kunt ... en dan moet je ...</i> is wrong: <i>U kunt ... en dan moet u ...</i>"}
+   ],
+   "rules": [
+    "In general: je (speech), men (formal writing), ze (they, in charge), the passive (offices), u (the reader)",
+    "men + the singular verb: men moet, men kan",
+    "Keep to one: u ... u, or je ... je",
+    "de gegevens: always plural"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Who is going to repair the quay?", "x": "Ze gaan de kade repareren.", "options": ["the speaker and her friends", "the people in charge", "you"], "answer": 1, "why": "Ze = they, the people in charge."},
+     {"q": "\"One must fill in a form\" (in an official text): which one?", "options": ["Man moet een formulier invullen.", "Men moeten een formulier invullen.", "Men moet een formulier invullen."], "answer": 2, "why": "Men, with the singular verb."},
+     {"q": "How can you apply?", "x": "Je kunt een vergunning online aanvragen.", "options": ["online", "only in person", "only by post"], "answer": 0, "why": "Online aanvragen = apply online."},
+     {"q": "You're writing to the gemeente. Which line fits?", "options": ["U kunt ons bellen, en dan moet je je BSN doorgeven.", "U kunt ons bellen, en dan moet u uw BSN doorgeven.", "Je kunt ons bellen, en dan moet u uw BSN doorgeven."], "answer": 1, "why": "Keep to one: u ... u, uw."},
+     {"q": "What does every citizen have to do?", "x": "Iedere burger moet belasting betalen.", "options": ["vote", "carry a passport", "pay tax"], "answer": 2, "why": "Belasting = tax."},
+     {"q": "What do you need for the website?", "x": "Voor deze website heeft u uw DigiD nodig.", "options": ["your DigiD", "your passport", "a photo"], "answer": 0, "why": "Nodig hebben = to need."},
+     {"q": "What are you entitled to?", "x": "U heeft recht op een bewijs van inschrijving.", "options": ["a lower tax rate", "proof of registration", "a free parking permit"], "answer": 1, "why": "Recht hebben op = to be entitled to."},
+     {"q": "How must the application be submitted?", "x": "Men moet de aanvraag digitaal indienen.", "options": ["in person", "by post", "online"], "answer": 2, "why": "Digitaal = online."}
+    ]},
+    {"kind": "gap", "title": "Men, je, ze or u", "help": "Write men, je, ze, u or uw.", "items": [
+     {"q": "U kunt de aanvraag online indienen. Daarna ontvangt ___ een bevestiging.", "x": "u", "en": "You can submit the application online. After that you'll receive a confirmation.", "why": "Keep to u."},
+     {"q": "Als je verhuist, moet ___ dat aan de gemeente doorgeven.", "x": "je", "en": "When you move, you have to tell the council.", "why": "Keep to je."},
+     {"q": "Hierbij ontvangt u ___ nieuwe pas.", "x": "uw", "en": "Please find enclosed your new card.", "why": "Formal: uw."},
+     {"q": "Het gemeentehuis? ___ gaan het volgend jaar verbouwen.", "x": "Ze", "en": "The town hall? They're going to renovate it next year.", "why": "Ze = they, the people in charge."},
+     {"q": "___ zegt dat de winter streng wordt.", "x": "Men", "en": "People say the winter is going to be hard.", "why": "Zegt, singular: men."},
+     {"q": "Hoe vraag ___ een paspoort aan? (to a friend)", "x": "je", "alts": ["jij"], "en": "How do you apply for a passport?", "why": "To a friend: je."},
+     {"q": "Vul ___ gegevens in en klik op Verzenden. (formal)", "x": "uw", "en": "Fill in your details and click Send.", "why": "Formal: uw."},
+     {"q": "In Nederland moet ___ belasting betalen over je loon.", "x": "je", "en": "In the Netherlands you have to pay tax on your wages.", "why": "Je loon: keep to je."}
+    ]},
+    {"kind": "fix", "title": "Find the mistake", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Man moet hier een nummer trekken.", "x": "Men moet hier een nummer trekken.", "en": "You have to take a number here.", "why": "One, people: men, with an e."},
+     {"bad": "Men moeten de aanvraag online indienen.", "x": "Men moet de aanvraag online indienen.", "en": "The application must be submitted online.", "why": "Men + the singular verb: moet."},
+     {"bad": "U kunt het formulier invullen, en dan moet je het opsturen.", "x": "U kunt het formulier invullen, en dan moet u het opsturen.", "alts": ["Je kunt het formulier invullen, en dan moet je het opsturen."], "en": "You can fill in the form, and then you have to send it.", "why": "Keep to one: u ... u."},
+     {"bad": "Wordt je al geholpen?", "x": "Word je al geholpen?", "en": "Are you being helped?", "why": "Je after the verb: word, no t."},
+     {"bad": "Mijn gegeven zijn veranderd.", "x": "Mijn gegevens zijn veranderd.", "en": "My details have changed.", "why": "Gegevens: always plural."},
+     {"bad": "De aanvraag werdt in maart ingediend.", "x": "De aanvraag werd in maart ingediend.", "en": "The application was submitted in March.", "why": "The past: werd, never werdt."},
+     {"bad": "Iedereen heeft recht van hulp.", "x": "Iedereen heeft recht op hulp.", "en": "Everyone is entitled to help.", "why": "Recht hebben op."},
+     {"bad": "De brief werd geschreven bij de gemeente.", "x": "De brief werd door de gemeente geschreven.", "alts": ["De brief werd geschreven door de gemeente."], "en": "The letter was written by the council.", "why": "The doer: door."},
+     {"bad": "Ik heb mijn nieuwe adres doorgegeefd.", "x": "Ik heb mijn nieuwe adres doorgegeven.", "en": "I've passed on my new address.", "why": "Geven, gegeven: doorgegeven."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "You can apply for a permit online. (to a friend)", "x": "Je kunt een vergunning online aanvragen.", "alts": ["Je kunt online een vergunning aanvragen.", "Je kan een vergunning online aanvragen.", "Je kan online een vergunning aanvragen."], "why": "Generic je; aanvragen stays whole after kunt."},
+     {"en": "People say that the river is still rising.", "x": "Men zegt dat de rivier nog stijgt.", "alts": ["Men zegt dat de rivier nog steeds stijgt.", "Ze zeggen dat de rivier nog stijgt.", "Ze zeggen dat de rivier nog steeds stijgt.", "Mensen zeggen dat de rivier nog stijgt.", "Mensen zeggen dat de rivier nog steeds stijgt."], "why": "Men zegt, singular. Verb last after dat."},
+     {"en": "They're going to repair the bridge.", "x": "Ze gaan de brug repareren.", "alts": ["Zij gaan de brug repareren."], "why": "Ze = they, the people in charge."},
+     {"en": "You have to pass on your details. (formal)", "x": "U moet uw gegevens doorgeven.", "why": "Keep to u: u ... uw."},
+     {"en": "Every citizen has a citizen service number.", "x": "Iedere burger heeft een burgerservicenummer.", "alts": ["Elke burger heeft een burgerservicenummer."], "why": "Ieder and elk + singular."},
+     {"en": "You're entitled to help. (formal)", "x": "U heeft recht op hulp.", "alts": ["U hebt recht op hulp."], "why": "Recht hebben op."},
+     {"en": "The application is submitted online.", "x": "De aanvraag wordt online ingediend.", "alts": ["De aanvraag wordt digitaal ingediend."], "why": "Indienen, ingediend."},
+     {"en": "Can I do it in person?", "x": "Kan ik het in persoon doen?", "alts": ["Kan ik dat in persoon doen?", "Kan ik het persoonlijk doen?", "Kan ik dat persoonlijk doen?"], "why": "In persoon = in person."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Tell a newcomer to your town how to get a library card or a parking permit, in three sentences with je. Then write one of the sentences again with u.", "checks": [
+      {"label": "Generic je", "type": "regex", "pattern": "\\bje\\b"},
+      {"label": "One sentence with u", "type": "regex", "pattern": "\\bu\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Als je een bibliotheekpas wilt, ga je naar de bibliotheek in het centrum. Je neemt een identiteitsbewijs mee. De pas wordt meteen gemaakt. Formeel: U neemt een identiteitsbewijs mee."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-03-l3",
+   "title": "Geachte mevrouw Meijer: the formal email",
+   "canDo": "Write a formal email or letter to an office: the layout, opening and closing lines, and polite requests.",
+   "intro": "A formal email or letter has a fixed layout and fixed phrases. Write u and uw, in small letters, all the way through.",
+   "words": [
+    {"x": "de aanhef", "en": "salutation"},
+    {"x": "de afsluiting", "en": "closing"},
+    {"x": "geacht (Geachte)", "en": "dear (formal)"},
+    {"x": "de heer", "en": "Mr, gentleman"},
+    {"x": "hierbij", "en": "herewith, with this"},
+    {"x": "het verzoek", "en": "request"},
+    {"x": "verzoeken (verzocht, verzocht)", "en": "to request, to ask"},
+    {"x": "betreffen (betrof, betroffen)", "en": "to concern"},
+    {"x": "bevestigen", "en": "to confirm"},
+    {"x": "de bevestiging (NT2Lex B2)", "en": "confirmation"},
+    {"x": "reageren", "en": "to react, to reply"},
+    {"x": "de reactie", "en": "reaction, reply"},
+    {"x": "de ontvangst", "en": "receipt, reception"},
+    {"x": "de toelichting", "en": "explanation"},
+    {"x": "toelichten (lichtte toe, toegelicht) (NT2Lex B2)", "en": "to explain"},
+    {"x": "het e-mailadres", "en": "email address"},
+    {"x": "beleefd", "en": "polite"},
+    {"x": "formeel", "en": "formal"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Layout"},
+    {"t": "table", "head": ["Part", "Example"], "rows": [
+     ["Onderwerp (in a letter: Betreft)", "Aanvraag vergunning garage Appelstraat"],
+     ["de aanhef", "Geachte mevrouw Meijer, / Geachte heer Bosman,"],
+     ["de aanhef, name unknown", "Geachte heer, mevrouw,"],
+     ["opening line", "Hierbij vraag ik een vergunning aan voor ..."],
+     ["closing line", "Ik hoor graag van u."],
+     ["de afsluiting", "Met vriendelijke groet,"],
+     ["your name, on its own line", "Clare Doyle"]
+    ]},
+    {"t": "list", "items": [
+     "After the comma of the aanhef, start a new line with a capital letter.",
+     "<i>u</i> and <i>uw</i> always in small letters.",
+     "One point per paragraph."
+    ]},
+    {"t": "h", "text": "Opening lines"},
+    {"t": "list", "items": [
+     "<i>Hierbij vraag ik een vergunning aan voor ...</i>: I hereby apply for a permit for ...",
+     "<i>Ik schrijf u omdat ...</i>: I'm writing to you because ...",
+     "<i>In uw brief van 3 februari vraagt u ...</i>: In your letter of 3 February you ask ...",
+     "<i>Het betreft ...</i>: It concerns ..."
+    ]},
+    {"t": "h", "text": "Requests"},
+    {"t": "list", "items": [
+     "<i>Ik verzoek u ...</i>: I ask you to ...",
+     "<i>Zou u mij kunnen laten weten ...?</i>: Could you let me know ...?",
+     "<i>Kunt u bevestigen dat ...?</i>: Can you confirm that ...?",
+     "<i>Graag ontvang ik ...</i>: I would like to receive ..."
+    ]},
+    {"t": "h", "text": "Closing lines"},
+    {"t": "list", "items": [
+     "<i>In de bijlage vindt u ...</i>: Please find attached ...",
+     "<i>Bij voorbaat dank voor uw reactie.</i>: Thank you in advance for your reply.",
+     "<i>Ik hoor graag van u.</i>: I look forward to hearing from you.",
+     "<i>Met vriendelijke groet,</i>: Kind regards, (<i>Met vriendelijke groeten</i> is right too)"
+    ]},
+    {"t": "h", "text": "Informal"},
+    {"t": "list", "items": [
+     "<i>Hoi Noor, / Hallo Daan,</i>: Hi Noor, / Hello Daan,",
+     "<i>Groetjes, / Groet,</i>: Bye, / Regards,",
+     "<i>Liefs,</i>: Love, (to family and close friends)"
+    ]},
+    {"t": "h", "text": "A short formal email"},
+    {"t": "ex", "items": [
+     {"x": "Geachte mevrouw Meijer,", "en": "Dear Ms Meijer,"},
+     {"x": "Hierbij vraag ik een vergunning aan voor de garage achter Appelstraat 12.", "en": "I hereby apply for a permit for the garage behind Appelstraat 12."},
+     {"x": "In de bijlage vindt u een tekening van de garage.", "en": "Please find attached a drawing of the garage."},
+     {"x": "Bij voorbaat dank voor uw reactie.", "en": "Thank you in advance for your reply."},
+     {"x": "Met vriendelijke groet,", "en": "Kind regards,"},
+     {"x": "Clare Doyle", "en": "Clare Doyle"}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Lieve mevrouw Meijer</i> is wrong in a formal email: <i>Geachte mevrouw Meijer</i>.<br><i>U</i> and <i>Uw</i> with a capital are wrong: <i>u</i> and <i>uw</i>.<br><i>Met vriendelijke groet, Clare</i> on one line is wrong: the name goes on the next line."}
+   ],
+   "rules": [
+    "Aanhef: Geachte mevrouw Meijer, or Geachte heer, mevrouw, then a new line with a capital",
+    "u and uw in small letters, all the way through",
+    "Hierbij vraag ik ... aan. In de bijlage vindt u ... Ik hoor graag van u.",
+    "Met vriendelijke groet, then your name on the next line"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "You're writing to the gemeente and don't know a name. How do you start?", "options": ["Lieve heer, mevrouw,", "Geachte heer, mevrouw,", "Hoi gemeente,"], "answer": 1, "why": "Name unknown: Geachte heer, mevrouw,"},
+     {"q": "What is in the attachment?", "x": "In de bijlage vindt u een kopie van mijn paspoort.", "options": ["a photo of the garage", "a form", "a copy of her passport"], "answer": 2, "why": "In de bijlage vindt u = please find attached."},
+     {"q": "What does the writer want?", "x": "Graag ontvang ik een bevestiging van mijn afspraak.", "options": ["a confirmation of her appointment", "a new appointment", "an explanation"], "answer": 0, "why": "De bevestiging = confirmation."},
+     {"q": "What did the gemeente ask for on 3 February?", "x": "In uw brief van 3 februari vraagt u om een tekening van de garage.", "options": ["a fee", "a drawing of the garage", "a visit"], "answer": 1, "why": "Vragen om = to ask for."},
+     {"q": "How do you end a formal email?", "options": ["Liefs,", "Groetjes,", "Met vriendelijke groet,"], "answer": 2, "why": "Formal: Met vriendelijke groet,"},
+     {"q": "What is the email about?", "x": "Het betreft de garage achter Appelstraat 12.", "options": ["the garage behind Appelstraat 12", "the house at Appelstraat 12", "a car"], "answer": 0, "why": "Het betreft = it concerns."},
+     {"q": "You want the gemeente to confirm that your email has arrived. What do you write?", "options": ["Kun je zeggen of je mijn mail hebt?", "Kunt u bevestigen dat u mijn e-mail heeft ontvangen?", "Bevestig mijn e-mail."], "answer": 1, "why": "Formal and polite: Kunt u bevestigen dat ...?"},
+     {"q": "What is Clare doing?", "x": "Hierbij vraag ik een vergunning aan voor een werkplaats.", "options": ["objecting to a permit", "asking for a meeting", "applying for a permit"], "answer": 2, "why": "Een vergunning aanvragen = to apply for a permit."}
+    ]},
+    {"kind": "gap", "title": "Phrases for a formal email", "help": "Write the missing word.", "items": [
+     {"q": "___ mevrouw Meijer,", "x": "Geachte", "en": "Dear Ms Meijer,", "why": "Formal: Geachte."},
+     {"q": "___ vraag ik een vergunning aan voor mijn garage.", "x": "Hierbij", "en": "I hereby apply for a permit for my garage.", "why": "Hierbij = herewith."},
+     {"q": "In de ___ vindt u een tekening.", "x": "bijlage", "en": "Please find attached a drawing.", "why": "In de bijlage = attached."},
+     {"q": "Bij ___ dank voor uw reactie.", "x": "voorbaat", "en": "Thank you in advance for your reply.", "why": "Bij voorbaat = in advance."},
+     {"q": "Met vriendelijke ___,", "x": "groet", "alts": ["groeten"], "en": "Kind regards,", "why": "Met vriendelijke groet (or groeten)."},
+     {"q": "Ik hoor graag ___ u.", "x": "van", "en": "I look forward to hearing from you.", "why": "Horen van."},
+     {"q": "Kunt u ___ dat u mijn aanvraag heeft ontvangen?", "x": "bevestigen", "en": "Can you confirm that you've received my application?", "why": "Bevestigen = to confirm."},
+     {"q": "Het ___ de garage achter ons huis.", "x": "betreft", "en": "It concerns the garage behind our house.", "why": "Het betreft = it concerns."},
+     {"q": "Ik ___ u mij een nieuwe datum te sturen.", "x": "verzoek", "en": "I ask you to send me a new date.", "why": "Ik verzoek u ... te ... = I ask you to ..."},
+     {"q": "Dank u voor uw snelle ___.", "x": "reactie", "alts": ["antwoord"], "en": "Thank you for your quick reply.", "why": "De reactie = reply."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "items": [
+     {"en": "Dear Mr Bosman,", "x": "Geachte heer Bosman,", "why": "Formal, with a name: Geachte heer."},
+     {"en": "I hereby apply for a permit.", "x": "Hierbij vraag ik een vergunning aan.", "why": "Aanvragen splits: vraag ... aan."},
+     {"en": "Please find attached a drawing of the garage.", "x": "In de bijlage vindt u een tekening van de garage.", "alts": ["Bijgaand vindt u een tekening van de garage."], "why": "In de bijlage vindt u = please find attached."},
+     {"en": "Thank you in advance for your reply.", "x": "Bij voorbaat dank voor uw reactie.", "alts": ["Bij voorbaat dank voor uw antwoord."], "why": "A fixed closing line."},
+     {"en": "Could you confirm that you've received my email?", "x": "Kunt u bevestigen dat u mijn e-mail heeft ontvangen?", "alts": ["Kunt u bevestigen dat u mijn e-mail hebt ontvangen?", "Kunt u bevestigen dat u mijn e-mail ontvangen heeft?", "Kunt u bevestigen dat u mijn e-mail ontvangen hebt?", "Zou u kunnen bevestigen dat u mijn e-mail heeft ontvangen?", "Zou u kunnen bevestigen dat u mijn e-mail ontvangen heeft?", "Kunt u bevestigen dat u mijn mail heeft ontvangen?"], "why": "Verb last after dat."},
+     {"en": "I look forward to hearing from you.", "x": "Ik hoor graag van u.", "why": "A fixed closing line."},
+     {"en": "I'm writing to you because I have a question about my application.", "x": "Ik schrijf u omdat ik een vraag heb over mijn aanvraag.", "alts": ["Ik schrijf u omdat ik een vraag over mijn aanvraag heb.", "Ik schrijf u, omdat ik een vraag heb over mijn aanvraag."], "why": "Verb last after omdat."},
+     {"en": "Kind regards, Joost Mulder", "x": "Met vriendelijke groet, Joost Mulder", "alts": ["Met vriendelijke groeten, Joost Mulder"], "why": "Then the name on its own line."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Ik wacht al een week voor een antwoord.", "x": "Ik wacht al een week op een antwoord.", "en": "I've been waiting a week for an answer.", "why": "Wachten op."},
+     {"bad": "Clare denkt vaak van haar moeder in Cork.", "x": "Clare denkt vaak aan haar moeder in Cork.", "en": "Clare often thinks of her mother in Cork.", "why": "Denken aan = to think of."},
+     {"bad": "Joost is trots over zijn werkplaats.", "x": "Joost is trots op zijn werkplaats.", "en": "Joost is proud of his workshop.", "why": "Trots op."},
+     {"bad": "Wie zorgt op de kat als je weg bent?", "x": "Wie zorgt voor de kat als je weg bent?", "en": "Who looks after the cat when you're away?", "why": "Zorgen voor."},
+     {"bad": "Ik heb geen zin op die brief.", "x": "Ik heb geen zin in die brief.", "en": "I don't feel like doing that letter.", "why": "Zin hebben in."},
+     {"bad": "Iedereen moeten een nummer trekken.", "x": "Iedereen moet een nummer trekken.", "en": "Everyone has to take a number.", "why": "Iedereen + the singular verb."},
+     {"bad": "Gisteren ik heb de gemeente gebeld.", "x": "Gisteren heb ik de gemeente gebeld.", "alts": ["Ik heb gisteren de gemeente gebeld."], "en": "I rang the council yesterday.", "why": "The verb comes second."},
+     {"bad": "Ik weet niet wanneer de inspecteur komt terug.", "x": "Ik weet niet wanneer de inspecteur terugkomt.", "en": "I don't know when the inspector is coming back.", "why": "At the end of a clause the verb stays whole."},
+     {"bad": "Ik heb lang gewacht erop, maar er kwam geen antwoord.", "x": "Ik heb er lang op gewacht, maar er kwam geen antwoord.", "en": "I waited a long time for it, but no answer came.", "why": "Er ... op: er in the middle, op before the participle."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write a short formal email to an office you deal with (the gemeente, your landlord, a school): the aanhef, one or two lines about what you want, a closing line and the afsluiting.", "checks": [
+      {"label": "Aanhef: Geachte", "type": "regex", "pattern": "geachte"},
+      {"label": "u or uw", "type": "regex", "pattern": "\\b(u|uw)\\b"},
+      {"label": "Afsluiting: Met vriendelijke groet", "type": "regex", "pattern": "met vriendelijke groet"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Geachte heer, mevrouw, Hierbij vraag ik een parkeervergunning aan voor mijn nieuwe adres. In de bijlage vindt u een kopie van mijn huurcontract. Bij voorbaat dank voor uw reactie. Met vriendelijke groet, Tom Jacobs"}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-03-story",
+   "title": "A letter from the council",
+   "band": "B1",
+   "recap": "One night in January the IJssel came over the quay. Neighbours and Daan's Repair Café carried the customers' furniture and the red cupboard out of the warehouse before the water stood thirty centimetres deep. The next morning Willemien slipped on the ice, broke her wrist and made Clare promise not to tell Lida. That evening Lida rang: she had seen Deventer on the news.",
+   "cast": [["Clare", "a furniture maker from Cork, runs Werkplaats Vos with Joost"], ["Joost", "runs the workshop with Clare"], ["Willemien", "72, Clare's landlady, her arm in plaster"], ["Noor", "20, a student who lodges at Willemien's"], ["Erik Bosman", "63, lives on the lane behind the Appelstraat"]],
+   "paras": [
+    [
+     {"x": "Een week na het hoge water kwam er een man van de gemeente naar het pakhuis.", "en": "A week after the high water a man from the council came to the warehouse."},
+     {"x": "Hij keek lang naar de vloer, naar de natte muren en naar de oude meterkast, en hij schreef veel op.", "en": "He looked for a long time at the floor, the wet walls and the old fuse box, and he wrote a lot down."},
+     {"x": "Hij zei bijna niets.", "en": "He said almost nothing."},
+     {"x": "Toen hij wegging, gaf hij Joost een hand en zei alleen: u hoort van ons.", "en": "When he left, he shook Joost's hand and only said: you'll hear from us."},
+     {"x": "Vijf dagen later werd er een brief bezorgd. Onderaan stond: Ingrid Meijer, afdeling Vergunningen.", "en": "Five days later a letter was delivered. At the bottom it said: Ingrid Meijer, Permits Department."},
+     {"x": "Clare las hem twee keer.", "en": "Clare read it twice."},
+     {"x": "Het pakhuis moest voorlopig dicht. Eerst werden de vloer en de elektriciteit opnieuw gecontroleerd, en dat kon maanden duren.", "en": "The warehouse had to stay closed for the time being. First the floor and the electricity would be checked again, and that could take months."}
+    ],
+    [
+     {"x": "Maanden? Ik heb acht stoelen en een tafel die af moeten. Waar moeten we werken?", "en": "Months? I've got eight chairs and a table that have to be finished. Where are we supposed to work?", "s": "Joost"},
+     {"x": "Ze zaten met z'n drieën in de keuken in de Appelstraat.", "en": "The three of them were sitting in the kitchen in the Appelstraat."},
+     {"x": "Willemien roerde in haar thee met haar goede hand.", "en": "Willemien stirred her tea with her good hand."},
+     {"x": "En de garage dan?", "en": "What about the garage?", "s": "Willemien"},
+     {"x": "Clare en Joost keken haar aan.", "en": "Clare and Joost looked at her."},
+     {"x": "Hij is klein en vol, maar hij heeft stroom en een grote deur.", "en": "It's small and full, but it has electricity and a big door.", "s": "Willemien"}
+    ],
+    [
+     {"x": "Achter de huizen van de Appelstraat loopt een smal straatje, en daar staat de oude garage van Willemien.", "en": "Behind the houses of the Appelstraat runs a narrow lane, and that's where Willemien's old garage is."},
+     {"x": "Sinds haar man was overleden, had niemand hem gebruikt.", "en": "Since her husband had died, nobody had used it."},
+     {"x": "Maar leeg was hij niet: hij stond vol met zijn spullen.", "en": "But it wasn't empty: it was full of his things."},
+     {"x": "Willemien wilde zelf beslissen wat er met die spullen gebeurde.", "en": "Willemien wanted to decide herself what happened to those things."},
+     {"x": "Diezelfde avond zocht Joost op de website van de gemeente.", "en": "That same evening Joost searched the council's website."},
+     {"x": "Hier staat het. Voor een werkplaats in een garage in een woonstraat heb je een vergunning nodig. De aanvraag wordt door de gemeente beoordeeld.", "en": "Here it is. For a workshop in a garage in a residential street you need a permit. The application is assessed by the council.", "s": "Joost"},
+     {"x": "Dan mailen we de gemeente toch gewoon?", "en": "Then why don't we just email the council?", "s": "Clare"}
+    ],
+    [
+     {"x": "Clare schreef haar eerste formele e-mail in het Nederlands.", "en": "Clare wrote her first formal email in Dutch."},
+     {"x": "Noor las over haar schouder mee en streepte de helft door.", "en": "Noor read over her shoulder and crossed out half of it."},
+     {"x": "Je schrijft Geachte mevrouw, niet Lieve mevrouw. En u met een kleine letter.", "en": "You write Geachte mevrouw, not Lieve mevrouw. And u with a small letter.", "s": "Noor"},
+     {"x": "Ik heb drie keer Hierbij geschreven.", "en": "I've written Hierbij three times.", "s": "Clare"},
+     {"x": "Twee keer te veel.", "en": "Twice too many.", "s": "Noor"},
+     {"x": "Om middernacht klikte Clare op Verzenden.", "en": "At midnight Clare clicked on Send."}
+    ],
+    [
+     {"x": "De volgende dag kwam er al een antwoord. Clare las het voor aan Joost en Willemien.", "en": "The next day an answer came already. Clare read it out to Joost and Willemien."},
+     {"x": "Uw aanvraag wordt binnen acht weken behandeld. Wij raden u aan om eerst met de buren te praten.", "en": "Your application will be dealt with within eight weeks. We advise you to talk to the neighbours first.", "s": "Clare"},
+     {"x": "Welke buren?", "en": "Which neighbours?", "s": "Joost"},
+     {"x": "Links woont niemand. Rechts woont meneer Bosman. Die speelt cello.", "en": "Nobody lives on the left. On the right lives Mr Bosman. He plays the cello.", "s": "Willemien"},
+     {"x": "Een cello? Dat is toch geen probleem?", "en": "A cello? That's no problem, is it?", "s": "Joost"},
+     {"x": "Dat zullen we zien.", "en": "We'll see about that.", "s": "Willemien"}
+    ],
+    [
+     {"x": "Op zaterdag gingen Clare en Joost naar de garage.", "en": "On Saturday Clare and Joost went to the garage."},
+     {"x": "Willemien was meegekomen en zat op een kruk in de deur.", "en": "Willemien had come along and sat on a stool in the doorway."},
+     {"x": "Ze schoven dozen opzij en maakten een plek vrij voor de zaag.", "en": "They pushed boxes aside and cleared a space for the saw."},
+     {"x": "Van achter de heg klonk muziek: een cello, langzaam en mooi.", "en": "Music came from behind the hedge: a cello, slow and beautiful."},
+     {"x": "Joost zette de zaag aan, om hem even te proberen.", "en": "Joost switched on the saw, to try it out."},
+     {"x": "De muziek stopte meteen.", "en": "The music stopped at once."},
+     {"x": "Boven de heg verscheen een grijs hoofd.", "en": "A grey head appeared above the hedge."},
+     {"x": "Goedemiddag. Erik Bosman, ik woon hiernaast.", "en": "Good afternoon. Erik Bosman, I live next door.", "s": "Erik"},
+     {"x": "Mag ik heel beleefd vragen hoe lang dit gaat duren?", "en": "May I very politely ask how long this is going to go on?", "s": "Erik"}
+    ]
+   ],
+   "gloss": [
+    {"x": "de meterkast", "en": "fuse box (the cupboard with the meters)"},
+    {"x": "onderaan", "en": "at the bottom"},
+    {"x": "dicht moeten (moest dicht)", "en": "to have to stay closed"},
+    {"x": "de elektriciteit", "en": "electricity"},
+    {"x": "af moeten", "en": "to have to be finished"},
+    {"x": "met z'n drieën", "en": "the three of them"},
+    {"x": "En de garage dan?", "en": "What about the garage?"},
+    {"x": "het straatje", "en": "lane, little street"},
+    {"x": "de spullen", "en": "things, stuff"},
+    {"x": "de woonstraat", "en": "residential street"},
+    {"x": "meelezen (las mee, meegelezen)", "en": "to read along"},
+    {"x": "doorstrepen (streepte door, doorgestreept)", "en": "to cross out"},
+    {"x": "voorlezen (las voor, voorgelezen)", "en": "to read out"},
+    {"x": "aanraden (raadde aan, aangeraden)", "en": "to advise"},
+    {"x": "de stroom", "en": "electricity"},
+    {"x": "klikken op", "en": "to click on"},
+    {"x": "Verzenden", "en": "Send (a button)"},
+    {"x": "de cello (cello's)", "en": "cello"},
+    {"x": "de kruk", "en": "stool"},
+    {"x": "de doos (dozen)", "en": "box"},
+    {"x": "opzij", "en": "aside"},
+    {"x": "vrijmaken (maakte vrij, vrijgemaakt)", "en": "to clear (a space)"},
+    {"x": "de zaag", "en": "saw"},
+    {"x": "de heg", "en": "hedge"},
+    {"x": "hiernaast", "en": "next door"},
+    {"x": "gewoon", "en": "just, simply"},
+    {"x": "mailen (mailde, gemaild)", "en": "to email"}
+   ],
+   "questions": [
+    {"q": "What did the man from the council do at the warehouse?", "options": ["He repaired the fuse box.", "He looked at everything and wrote a lot down.", "He talked for a long time."], "answer": 1},
+    {"q": "Who signed the letter? Answer in Dutch.", "accept": ["Ingrid Meijer", "Ingrid", "mevrouw Meijer", "Meijer"]},
+    {"q": "What did the letter say?", "options": ["The warehouse had to stay closed for the time being.", "The warehouse could open again in a week.", "Clare and Joost had to pay a fine."], "answer": 0},
+    {"q": "Why is Joost worried?", "options": ["He has no customers.", "He has eight chairs and a table to finish.", "The red cupboard is wet."], "answer": 1},
+    {"q": "Why was the garage full?", "options": ["Joost had put the furniture there.", "Noor kept her bike there.", "Willemien's late husband's things were still there."], "answer": 2},
+    {"q": "What did Noor do with Clare's email?", "options": ["She crossed out half of it.", "She sent it for her.", "She translated it into English."], "answer": 0},
+    {"q": "What did the council advise?", "options": ["to wait eight weeks before starting", "to talk to the neighbours first", "to find another warehouse"], "answer": 1},
+    {"q": "What happened when Joost switched on the saw?", "options": ["The electricity went off.", "The cello music stopped.", "Willemien came out."], "answer": 1}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-03-t1",
+   "title": "A letter from the council",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Aan Werkplaats Vos, Havenkwartier, Deventer", "en": "To Werkplaats Vos, Havenkwartier, Deventer"},
+     {"x": "Deventer, 29 januari", "en": "Deventer, 29 January"},
+     {"x": "Betreft: gebruik van uw pakhuis na de overstroming", "en": "Re: use of your warehouse after the flood"}
+    ],
+    [
+     {"x": "Geachte mevrouw Doyle, geachte heer Mulder,", "en": "Dear Ms Doyle, dear Mr Mulder,"}
+    ],
+    [
+     {"x": "Op donderdag 28 januari werd uw pakhuis door een inspecteur van de gemeente gecontroleerd.", "en": "On Thursday 28 January your warehouse was inspected by an inspector from the council."},
+     {"x": "Bij die controle werden twee ernstige problemen gevonden.", "en": "During that inspection two serious problems were found."},
+     {"x": "De houten vloer is na het hoge water niet meer stevig genoeg, en de elektriciteit in het gebouw is niet veilig.", "en": "After the high water the wooden floor is no longer strong enough, and the electricity in the building is not safe."}
+    ],
+    [
+     {"x": "Daarom mag u het pakhuis voorlopig niet gebruiken. Dat geldt ook voor de opslag van meubels.", "en": "You may therefore not use the warehouse for the time being. That also applies to storing furniture."},
+     {"x": "Bij de controle zagen wij dat er nog meubels van klanten op de zolder staan.", "en": "During the inspection we saw that there is still customers' furniture in the loft."},
+     {"x": "U moet deze meubels binnen twee weken uit het pakhuis halen. U mag daarvoor één keer naar binnen, samen met een medewerker van de gemeente.", "en": "You must remove this furniture from the warehouse within two weeks. You may go in once to do so, together with someone from the council."},
+     {"x": "De eigenaar van het gebouw, de heer Visscher, wordt door ons over de reparaties geïnformeerd.", "en": "The owner of the building, Mr Visscher, is being informed by us about the repairs."},
+     {"x": "Na de reparaties worden de vloer en de elektriciteit opnieuw gecontroleerd.", "en": "After the repairs the floor and the electricity will be checked again."},
+     {"x": "Pas als alles in orde is, krijgt u van ons bericht dat u het pakhuis weer mag gebruiken. Dit kan enkele maanden duren.", "en": "Only when everything is in order will you hear from us that you may use the warehouse again. This may take several months."}
+    ],
+    [
+     {"x": "Wij begrijpen dat dit een moeilijke tijd is voor uw bedrijf.", "en": "We understand that this is a difficult time for your business."},
+     {"x": "Voor vragen kunt u mij bellen of mailen. Mijn gegevens staan onder aan deze brief.", "en": "If you have questions, you can ring or email me. My details are at the bottom of this letter."}
+    ],
+    [
+     {"x": "Met vriendelijke groet,", "en": "Kind regards,"},
+     {"x": "Ingrid Meijer", "en": "Ingrid Meijer"},
+     {"x": "Afdeling Vergunningen en Toezicht", "en": "Permits and Inspection Department"}
+    ]
+   ],
+   "gloss": [
+    {"x": "Betreft:", "en": "Re: (concerning)"},
+    {"x": "de inspecteur", "en": "inspector"},
+    {"x": "de controle", "en": "inspection, check"},
+    {"x": "ernstig", "en": "serious"},
+    {"x": "stevig", "en": "strong, solid"},
+    {"x": "de elektriciteit", "en": "electricity"},
+    {"x": "de opslag", "en": "storage"},
+    {"x": "de medewerker", "en": "employee, member of staff"},
+    {"x": "pas als", "en": "only when"},
+    {"x": "in orde", "en": "in order, all right"},
+    {"x": "enkele", "en": "several, a few"},
+    {"x": "het toezicht", "en": "inspection, supervision"},
+    {"x": "de reparatie (reparaties)", "en": "repair"},
+    {"x": "mailen (mailde, gemaild)", "en": "to email"}
+   ],
+   "questions": [
+    {"q": "When was the warehouse inspected?", "options": ["on 29 January", "on 28 January", "on 21 January"], "answer": 1},
+    {"q": "What problems were found?", "options": ["The floor isn't strong enough and the electricity isn't safe.", "The roof leaks and the windows are broken.", "The walls are wet and the doors don't close."], "answer": 0},
+    {"q": "Can Clare and Joost store furniture in the warehouse?", "options": ["Yes, but only upstairs", "Yes, for a few weeks", "No"], "answer": 2},
+    {"q": "What must Clare and Joost do within two weeks?", "options": ["fetch the customers' furniture from the loft", "repair the floor", "pay the inspector"], "answer": 0},
+    {"q": "Who is informed about the repairs?", "options": ["the owner of the building", "Clare and Joost", "the insurer"], "answer": 0},
+    {"q": "What happens after the repairs?", "options": ["Clare and Joost can open at once.", "The floor and the electricity are checked again.", "The gemeente buys the building."], "answer": 1},
+    {"q": "How long may it take?", "options": ["a few days", "a few weeks", "several months"], "answer": 2},
+    {"q": "What may they not use for the time being? Answer in Dutch.", "accept": ["het pakhuis", "pakhuis", "hun pakhuis", "het gebouw"]}
+   ]
+  },
+  {
+   "id": "b1-03-t2",
+   "title": "Applying for a permit",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Een vergunning aanvragen: zo werkt het", "en": "Applying for a permit: how it works"},
+     {"x": "Als je iets wilt bouwen of verbouwen, of als je een gebouw anders wilt gebruiken, heb je soms een vergunning nodig.", "en": "If you want to build or alter something, or if you want to use a building differently, you sometimes need a permit."},
+     {"x": "Bijvoorbeeld als je in je garage een werkplaats wilt beginnen, of als je een dakkapel wilt bouwen.", "en": "For example if you want to start a workshop in your garage, or if you want to build a dormer window."},
+     {"x": "Soms is een melding genoeg, en soms heb je helemaal niets nodig.", "en": "Sometimes a notification is enough, and sometimes you need nothing at all."},
+     {"x": "Op deze pagina lees je hoe het werkt.", "en": "On this page you can read how it works."}
+    ],
+    [
+     {"x": "Stap 1: kijk of je een vergunning nodig hebt.", "en": "Step 1: check whether you need a permit."},
+     {"x": "Op internet staat een check met een paar vragen. Je beantwoordt de vragen, en je ziet meteen of je een vergunning nodig hebt.", "en": "There's a check online with a few questions. You answer the questions, and you see at once whether you need a permit."},
+     {"x": "Als je twijfelt, kun je de gemeente bellen.", "en": "If you're not sure, you can ring the council."}
+    ],
+    [
+     {"x": "Stap 2: praat met je buren.", "en": "Step 2: talk to your neighbours."},
+     {"x": "De gemeente raadt aan om je plannen eerst met je buren te bespreken.", "en": "The council advises you to discuss your plans with your neighbours first."},
+     {"x": "Zo worden problemen vaak al vroeg opgelost.", "en": "That way problems are often solved early on."}
+    ],
+    [
+     {"x": "Stap 3: dien de aanvraag in.", "en": "Step 3: submit the application."},
+     {"x": "De aanvraag wordt digitaal ingediend, met je DigiD.", "en": "The application is submitted online, with your DigiD."},
+     {"x": "Voeg tekeningen, foto's en een korte uitleg toe.", "en": "Add drawings, photos and a short explanation."},
+     {"x": "Een aanvraag zonder tekeningen wordt niet in behandeling genomen.", "en": "An application without drawings is not dealt with."},
+     {"x": "Bij veel gemeenten kun je ook in persoon hulp krijgen, bijvoorbeeld op het stadhuis.", "en": "At many councils you can also get help in person, for example at the town hall."}
+    ],
+    [
+     {"x": "Stap 4: de gemeente beoordeelt je aanvraag.", "en": "Step 4: the council assesses your application."},
+     {"x": "Je aanvraag wordt eerst gecontroleerd: is alles compleet? Als er iets ontbreekt, krijg je een brief of word je gebeld.", "en": "Your application is checked first: is everything complete? If something is missing, you get a letter or a phone call."},
+     {"x": "Daarna wordt de aanvraag door een ambtenaar beoordeeld: past het plan bij de regels voor die plek?", "en": "After that the application is assessed by an official: does the plan fit the rules for that place?"},
+     {"x": "Je aanvraag wordt ook bekendgemaakt. Dan weten de buren ervan.", "en": "Your application is also made public. Then the neighbours know about it."}
+    ],
+    [
+     {"x": "Stap 5: het besluit.", "en": "Step 5: the decision."},
+     {"x": "Meestal krijg je binnen acht weken een besluit. Bij een groot plan duurt het soms langer.", "en": "You usually get a decision within eight weeks. With a big plan it sometimes takes longer."},
+     {"x": "Het besluit wordt ook bekendgemaakt.", "en": "The decision is also made public."},
+     {"x": "Als je aanvraag wordt goedgekeurd, mag je beginnen. Maar let op: buren kunnen nog bezwaar maken tegen het besluit.", "en": "If your application is approved, you may start. But note: neighbours can still object to the decision."},
+     {"x": "Als je aanvraag wordt afgewezen, kun je zelf ook bezwaar maken. Je hebt daar zes weken voor.", "en": "If your application is turned down, you can object yourself too. You have six weeks for that."}
+    ],
+    [
+     {"x": "Wat kost het?", "en": "What does it cost?"},
+     {"x": "Voor een aanvraag betaal je leges. Hoeveel dat is, staat op de website van je gemeente.", "en": "For an application you pay a fee. How much that is, is on your council's website."}
+    ]
+   ],
+   "gloss": [
+    {"x": "verbouwen", "en": "to alter, to rebuild"},
+    {"x": "de dakkapel", "en": "dormer window"},
+    {"x": "de melding", "en": "notification"},
+    {"x": "de pagina", "en": "page"},
+    {"x": "de stap (stappen)", "en": "step"},
+    {"x": "oplossen (loste op, opgelost)", "en": "to solve"},
+    {"x": "DigiD", "en": "the login for government websites"},
+    {"x": "toevoegen (voegde toe, toegevoegd)", "en": "to add"},
+    {"x": "de tekening (tekeningen)", "en": "drawing"},
+    {"x": "de uitleg", "en": "explanation"},
+    {"x": "in behandeling nemen", "en": "to start dealing with"},
+    {"x": "compleet", "en": "complete"},
+    {"x": "ontbreken (ontbrak, ontbroken)", "en": "to be missing"},
+    {"x": "bekendmaken (maakte bekend, bekendgemaakt)", "en": "to make public"},
+    {"x": "de leges", "en": "fee (for a document or a permit)"},
+    {"x": "anders", "en": "differently"},
+    {"x": "bijvoorbeeld", "en": "for example"}
+   ],
+   "questions": [
+    {"q": "Which of these is an example of when you may need a permit?", "options": ["painting your front door", "starting a workshop in your garage", "buying a new car"], "answer": 1},
+    {"q": "What can you do if you're not sure whether you need a permit?", "options": ["ring the council", "ask the neighbours", "just start"], "answer": 0},
+    {"q": "Why does the council advise talking to the neighbours first?", "options": ["They must sign the application.", "The law says so.", "Problems are often solved early that way."], "answer": 2},
+    {"q": "How is the application submitted?", "options": ["online, with DigiD", "by post", "only at the town hall"], "answer": 0},
+    {"q": "What happens if something is missing?", "options": ["The application is turned down.", "You get a letter or a phone call.", "You pay a higher fee."], "answer": 1},
+    {"q": "Who assesses the plan?", "options": ["the neighbours", "an official", "an inspector from the water board"], "answer": 1},
+    {"q": "Within how many weeks do you usually get a decision? Answer in Dutch.", "accept": ["acht weken", "acht", "8 weken", "8", "binnen acht weken", "binnen 8 weken"]},
+    {"q": "Where can you find out what the fee is?", "options": ["on your council's website", "in your DigiD", "on this page"], "answer": 0}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-03-h1",
+   "title": "How it works",
+   "band": "B1",
+   "kind": "conversation",
+   "speakersNote": "Joost rings Ingrid Meijer at the council about the permit for the garage",
+   "paras": [
+    [
+     {"x": "Gemeente, afdeling Vergunningen, met Ingrid Meijer.", "en": "Council, Permits Department, Ingrid Meijer speaking.", "s": "Ingrid"},
+     {"x": "Goedemorgen, mevrouw Meijer. U spreekt met Joost Mulder van Werkplaats Vos. Mijn compagnon heeft u gemaild over de garage achter de Appelstraat.", "en": "Good morning, Ms Meijer. This is Joost Mulder from Werkplaats Vos. My partner emailed you about the garage behind the Appelstraat.", "s": "Joost"},
+     {"x": "Ja, die mail heb ik gelezen. Wat kan ik voor u doen?", "en": "Yes, I've read that email. What can I do for you?", "s": "Ingrid"},
+     {"x": "Ik wil graag weten hoe het nu verder gaat. Wat gebeurt er met onze aanvraag?", "en": "I'd like to know what happens next. What happens to our application?", "s": "Joost"}
+    ],
+    [
+     {"x": "Eerst dient u de aanvraag online in, met tekeningen en foto's van de garage. Dat doet u zelf.", "en": "First you submit the application online, with drawings and photos of the garage. You do that yourselves.", "s": "Ingrid"},
+     {"x": "Dan wordt de aanvraag door mij gecontroleerd. Ik kijk of alles compleet is.", "en": "Then the application is checked by me. I look at whether everything is complete.", "s": "Ingrid"},
+     {"x": "Daarna wordt hij bekendgemaakt op de website van de gemeente. Zo weten de buren ervan.", "en": "After that it's made public on the council's website. That way the neighbours know about it.", "s": "Ingrid"},
+     {"x": "En wie beslist er?", "en": "And who decides?", "s": "Joost"},
+     {"x": "Het plan wordt door een collega van mij beoordeeld. Hij komt ook even naar de garage kijken. Het besluit wordt daarna door mij geschreven.", "en": "The plan is assessed by a colleague of mine. He'll also come and have a look at the garage. Then the decision is written by me.", "s": "Ingrid"}
+    ],
+    [
+     {"x": "Hoe lang duurt dat allemaal?", "en": "How long does all that take?", "s": "Joost"},
+     {"x": "U krijgt binnen acht weken een besluit. Soms wordt die termijn met zes weken verlengd, maar dat verwacht ik hier niet.", "en": "You'll get a decision within eight weeks. Sometimes that period is extended by six weeks, but I don't expect that here.", "s": "Ingrid"},
+     {"x": "Acht weken. En we hebben acht stoelen die af moeten.", "en": "Eight weeks. And we've got eight chairs that have to be finished.", "s": "Joost"},
+     {"x": "Dat begrijp ik. Mag ik u een tip geven? Praat eerst met de buren. Een bezwaar van een buurman kost veel tijd.", "en": "I understand. May I give you a tip? Talk to the neighbours first. An objection from a neighbour takes a lot of time.", "s": "Ingrid"},
+     {"x": "Dat schreef u ook al in uw mail. Dat gaan we doen.", "en": "You wrote that in your email too. We'll do that.", "s": "Joost"},
+     {"x": "Goed. Dan zie ik uw aanvraag graag tegemoet. Prettige dag nog.", "en": "Good. Then I look forward to your application. Have a nice day.", "s": "Ingrid"}
+    ]
+   ],
+   "gloss": [
+    {"x": "met Ingrid Meijer", "en": "Ingrid Meijer speaking (on the phone)"},
+    {"x": "de compagnon", "en": "business partner"},
+    {"x": "verder gaan", "en": "to go on, to continue"},
+    {"x": "de tekening (tekeningen)", "en": "drawing"},
+    {"x": "compleet", "en": "complete"},
+    {"x": "bekendmaken (maakte bekend, bekendgemaakt)", "en": "to make public"},
+    {"x": "verlengen", "en": "to extend"},
+    {"x": "af moeten", "en": "to have to be finished"},
+    {"x": "de tip (tips)", "en": "tip"},
+    {"x": "tegemoet zien", "en": "to look forward to (formal)"},
+    {"x": "mailen (mailde, gemaild)", "en": "to email"}
+   ],
+   "questions": [
+    {"q": "Why does Joost ring?", "options": ["to complain about a neighbour", "to ask what happens to the application", "to cancel the application"], "answer": 1},
+    {"q": "Who submits the application?", "options": ["Ingrid", "Ingrid's colleague", "Joost and Clare themselves"], "answer": 2},
+    {"q": "Who checks whether the application is complete?", "options": ["Ingrid", "a colleague of Ingrid's", "a neighbour"], "answer": 0},
+    {"q": "Who assesses the plan?", "options": ["Ingrid", "a colleague of Ingrid's", "the neighbours"], "answer": 1},
+    {"q": "How do the neighbours find out about it?", "options": ["Ingrid rings them.", "Joost tells them.", "It's made public on the council's website."], "answer": 2},
+    {"q": "Within how many weeks will they get a decision? Answer in Dutch.", "accept": ["acht weken", "acht", "8 weken", "8", "binnen acht weken", "binnen 8 weken"]},
+    {"q": "Does Ingrid expect the period to be extended?", "options": ["No", "Yes, by six weeks", "She doesn't know yet."], "answer": 0},
+    {"q": "What happens first?", "options": ["The plan is assessed.", "The decision is written.", "The application is checked to see if it's complete."], "answer": 2},
+    {"q": "Why does Ingrid advise talking to the neighbours?", "options": ["An objection from a neighbour takes a lot of time.", "The neighbours must sign the application.", "Her colleague will ask them."], "answer": 0}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-03-d1",
+   "title": "Wordt and werd",
+   "lines": [
+    {"x": "Uw aanvraag wordt binnen acht weken behandeld.", "en": "Your application is dealt with within eight weeks."},
+    {"x": "Het pakhuis werd op donderdag door een inspecteur gecontroleerd.", "en": "The warehouse was inspected by an inspector on Thursday."},
+    {"x": "Geachte mevrouw Meijer, hierbij vraag ik een vergunning aan.", "en": "Dear Ms Meijer, I hereby apply for a permit."},
+    {"x": "In de bijlage vindt u een tekening van de garage.", "en": "Please find attached a drawing of the garage."},
+    {"x": "De brief werd door Ingrid Meijer geschreven.", "en": "The letter was written by Ingrid Meijer."},
+    {"x": "Men moet de aanvraag digitaal indienen.", "en": "The application must be submitted online."},
+    {"x": "Je kunt een vergunning online aanvragen.", "en": "You can apply for a permit online."},
+    {"x": "Wordt de vloer volgende week opnieuw gecontroleerd?", "en": "Is the floor being checked again next week?"},
+    {"x": "Ik hoor graag van u. Met vriendelijke groet, Clare Doyle", "en": "I look forward to hearing from you. Kind regards, Clare Doyle"},
+    {"x": "Als je verhuist, moet je dat aan de gemeente doorgeven.", "en": "When you move, you have to tell the council."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-03-tr1",
+   "title": "Clare's email to the council",
+   "intro": "Clare asks the gemeente for a permit for the garage. Write it formally, with u. De zaag: saw. De schuurmachine: sanding machine. Laten weten: to let know.",
+   "lines": [
+    {"en": "Dear Ms Meijer,", "x": "Geachte mevrouw Meijer,"},
+    {"en": "I hereby apply for a permit for the garage behind Appelstraat 12.", "x": "Hierbij vraag ik een vergunning aan voor de garage achter Appelstraat 12.", "alts": ["Hierbij vraag ik voor de garage achter Appelstraat 12 een vergunning aan."]},
+    {"en": "We repair old chairs, tables and cupboards.", "x": "Wij repareren oude stoelen, tafels en kasten.", "alts": ["We repareren oude stoelen, tafels en kasten.", "Wij repareren oude stoelen, tafels en kastjes."]},
+    {"en": "We want to work there from Monday to Friday, from nine to five.", "x": "We willen daar van maandag tot en met vrijdag werken, van negen tot vijf.", "alts": ["We willen daar van maandag tot vrijdag werken, van negen tot vijf.", "We willen daar van maandag tot en met vrijdag van negen tot vijf werken.", "We willen daar van maandag tot vrijdag van negen tot vijf werken.", "We willen er van maandag tot en met vrijdag werken, van negen tot vijf.", "We willen er van maandag tot vrijdag werken, van negen tot vijf.", "We willen er van maandag tot en met vrijdag van negen tot vijf werken.", "We willen er van maandag tot vrijdag van negen tot vijf werken.", "Wij willen daar van maandag tot en met vrijdag werken, van negen tot vijf.", "Wij willen daar van maandag tot vrijdag van negen tot vijf werken."]},
+    {"en": "We use a saw and a sanding machine, but never in the evening.", "x": "We gebruiken een zaag en een schuurmachine, maar nooit 's avonds.", "alts": ["Wij gebruiken een zaag en een schuurmachine, maar nooit 's avonds.", "We gebruiken een zaag en een schuurmachine, maar nooit in de avond."]},
+    {"en": "Could you let me know what else is needed?", "x": "Kunt u mij laten weten wat er verder nodig is?", "alts": ["Kunt u me laten weten wat er verder nodig is?", "Zou u mij kunnen laten weten wat er verder nodig is?", "Zou u me kunnen laten weten wat er verder nodig is?", "Kunt u mij laten weten wat er nog meer nodig is?", "Zou u mij kunnen laten weten wat er nog meer nodig is?", "Kunt u mij laten weten wat er nog nodig is?", "Zou u mij kunnen laten weten wat er nog nodig is?"]},
+    {"en": "Kind regards, Clare Doyle", "x": "Met vriendelijke groet, Clare Doyle", "alts": ["Met vriendelijke groeten, Clare Doyle"]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-03-b1",
+   "title": "When you move",
+   "sents": [
+    {"x": "Als je verhuist, moet je dat doorgeven aan de gemeente.", "en": "When you move, you have to tell the council."},
+    {"x": "Je kunt het al een paar weken voor de verhuizing doen.", "en": "You can do it a few weeks before the move."},
+    {"x": "Je doet het online, met je DigiD.", "en": "You do it online, with your DigiD."},
+    {"x": "Je hebt je burgerservicenummer en je nieuwe adres nodig.", "en": "You need your citizen service number and your new address."},
+    {"x": "Als je kinderen hebt, geef je hun gegevens ook door.", "en": "If you have children, you pass on their details too."},
+    {"x": "Je verhuizing wordt meestal binnen een paar dagen behandeld.", "en": "Your move is usually dealt with within a few days."},
+    {"x": "Daarna krijg je een bevestiging per post of per e-mail.", "en": "After that you get a confirmation by post or by email."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-03-sc1",
+   "title": "At the town hall desk",
+   "brief": "You're at the desk in the town hall. You want to ask about a permit for the garage. The official speaks fast. Say u.",
+   "turns": [
+    {"npc": "Goedemiddag. Waarmee kan ik u helpen?", "npcEn": "Good afternoon. How can I help you?", "intent": "Say you have a question about a permit for a workshop in a garage.", "accept": ["Goedemiddag. Ik heb een vraag over een vergunning voor een werkplaats in een garage.", "Goedemiddag, ik wil graag iets vragen over een vergunning voor onze garage. We willen er een werkplaats beginnen.", "Ik wil een vergunning aanvragen voor een werkplaats in een garage. Kunt u mij helpen?"], "free": true, "require": [
+     {"label": "a permit", "type": "regex", "pattern": "vergunning"},
+     {"label": "the garage or the workshop", "type": "regex", "pattern": "garage|werkplaats"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dan raad ik u aan om eerst een vooroverleg aan te vragen. Dat kan online, en daarna dient u de aanvraag in.", "npcEn": "Then I'd advise you to ask for a vooroverleg first. You can do that online, and after that you submit the application.", "intent": "You don't know the word vooroverleg. Ask what she means by it.", "accept": ["Sorry, wat bedoelt u met vooroverleg?", "Wat is een vooroverleg precies?", "Pardon, dat woord ken ik niet. Wat betekent vooroverleg?"], "free": true, "require": [
+     {"label": "ask what it means", "type": "regex", "pattern": "bedoelt u|betekent|wat is|ken ik niet|begrijp"},
+     {"label": "the word: vooroverleg", "type": "regex", "pattern": "vooroverleg|dat woord"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Een vooroverleg is een gesprek met een ambtenaar, voordat u de aanvraag indient. Daarna dient u de aanvraag digitaal in, met tekeningen, foto's en een beschrijving van de machines en de werktijden.", "npcEn": "A vooroverleg is a talk with an official before you submit the application. After that you submit the application online, with drawings, photos and a description of the machines and the working hours.", "intent": "That was too fast. Ask her to repeat what you must send with the application.", "accept": ["Dat ging te snel. Kunt u herhalen wat ik met de aanvraag moet meesturen?", "Sorry, kunt u dat nog een keer zeggen? Wat moet ik allemaal opsturen?", "Pardon, wilt u het laatste deel herhalen, wat langzamer?"], "free": true, "require": [
+     {"label": "ask her to say it again", "type": "regex", "pattern": "herhalen|nog een keer|nog eens|langzaam"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Natuurlijk. Tekeningen van de garage, foto's, en een beschrijving van de machines en de werktijden.", "npcEn": "Of course. Drawings of the garage, photos, and a description of the machines and the working hours.", "intent": "Say you tried to start the application on the website yesterday, but the website gave an error. Complain politely.", "accept": ["Ik heb het gisteren op de website geprobeerd, maar ik kreeg steeds een foutmelding. Dat is vervelend.", "De website werkte gisteren niet goed. Ik kreeg een fout en kon niet verder.", "Helaas lukte het gisteren niet op uw website: er kwam steeds een foutmelding."], "free": true, "require": [
+     {"label": "the website", "type": "regex", "pattern": "website|online|internet|site"},
+     {"label": "it gave an error", "type": "regex", "pattern": "fout|werkte niet|lukte niet|niet verder|niet goed"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "O, wat vervelend. Weet u nog waar het misging?", "npcEn": "Oh, how annoying. Do you remember where it went wrong?", "intent": "Say it went wrong after the page with the drawings, and you had to start again three times.", "accept": ["Na de pagina met de tekeningen. Ik moest drie keer opnieuw beginnen.", "Het ging mis bij de tekeningen, en ik ben drie keer opnieuw begonnen.", "Na de tekeningen kreeg ik de foutmelding. Ik moest drie keer opnieuw beginnen."], "require": [
+     {"label": "the drawings", "type": "regex", "pattern": "tekening"},
+     {"label": "three times", "type": "regex", "pattern": "drie keer|3 keer|opnieuw"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat hoor ik vaker. Ik geef het door aan onze collega's. Wilt u nu een afspraak maken voor het vooroverleg?", "npcEn": "I hear that more often. I'll pass it on to our colleagues. Would you like to make an appointment for the vooroverleg now?", "intent": "Say yes, and ask if it can be next week, in the morning.", "accept": ["Ja, graag. Kan het volgende week, in de ochtend?", "Graag. Is er volgende week 's ochtends nog een plek?", "Ja, dat is goed. Kan het volgende week op een ochtend?"], "require": [
+     {"label": "say yes", "type": "regex", "pattern": "\\bja\\b|graag|prima|goed"},
+     {"label": "next week", "type": "regex", "pattern": "volgende week"},
+     {"label": "in the morning", "type": "regex", "pattern": "ochtend|morgens|'s morgens|voor twaalf"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dinsdag om tien uur kan. Op welke naam mag ik de afspraak zetten?", "npcEn": "Tuesday at ten is possible. What name shall I put the appointment under?", "intent": "Give your name, Clare Doyle, and thank her.", "accept": ["Op naam van Clare Doyle. Dank u wel.", "Clare Doyle. Bedankt voor uw hulp.", "Doyle, Clare Doyle. Hartelijk dank."], "require": [
+     {"label": "your name", "type": "regex", "pattern": "doyle|clare"},
+     {"label": "say thank you", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-03-k1",
+   "title": "Offices and rules",
+   "brief": "Short questions want one or two sentences; Middle ones three to five. Each question says which it is.",
+   "prompts": [
+    {"role": "ask", "en": "You're at the town hall desk and you didn't understand what the official said. What do you say? (Short)", "hints": ["Sorry, dat heb ik niet begrepen.", "Kunt u het nog een keer zeggen?"], "model": [{"x": "Sorry, dat heb ik niet begrepen. Kunt u het nog een keer zeggen, wat langzamer?", "en": "Sorry, I didn't understand that. Could you say it again, a bit more slowly?"}]},
+    {"x": "Hoe heb jij meestal contact met de gemeente: per telefoon, per e-mail of aan de balie?", "en": "How do you usually get in touch with the council: by phone, by email or at the desk? (Short)", "s": "Noor", "hints": ["Meestal per ...", "want ..."], "model": [{"x": "Meestal per e-mail, want dan heb ik alles op papier.", "en": "Usually by email, because then I've got everything in writing."}, {"x": "Maar voor mijn paspoort moest ik naar de balie.", "en": "But for my passport I had to go to the desk."}]},
+    {"x": "Leg eens uit hoe je in jouw land een nieuw paspoort of een nieuwe identiteitskaart aanvraagt.", "en": "Explain how you apply for a new passport or a new identity card in your country. (Middle)", "s": "Joost", "hints": ["In mijn land vraag je ...", "Je stuurt ...", "Het paspoort wordt ...", "Je kunt het ook ..."], "model": [{"x": "In mijn land vraag je een nieuw paspoort meestal online aan.", "en": "In my country you usually apply for a new passport online."}, {"x": "Je stuurt een foto en je oude paspoort op.", "en": "You send off a photo and your old passport."}, {"x": "Het nieuwe paspoort wordt na een paar weken met de post bezorgd.", "en": "The new passport is delivered by post after a few weeks."}, {"x": "Je kunt het ook aan een balie aanvragen, maar dat duurt langer.", "en": "You can also apply at a desk, but that takes longer."}]},
+    {"x": "Vertel eens over een brief van een instantie die je niet begreep. Wat heb je toen gedaan?", "en": "Tell me about a letter from an authority that you didn't understand. What did you do? (Middle)", "s": "Willemien", "hints": ["Vorig jaar kreeg ik ...", "Er stonden ...", "Het bleek dat ..."], "model": [{"x": "Vorig jaar kreeg ik een brief over mijn belasting.", "en": "Last year I got a letter about my tax."}, {"x": "Er stonden veel moeilijke woorden in, en ik begreep niet wat ik moest doen.", "en": "There were a lot of difficult words in it, and I didn't understand what I had to do."}, {"x": "Een collega heeft de brief met mij gelezen.", "en": "A colleague read the letter with me."}, {"x": "Het bleek dat ik nog een formulier moest invullen. Dat heb ik dezelfde week gedaan.", "en": "It turned out that I still had to fill in a form. I did that the same week."}]},
+    {"x": "Je hebt een formele e-mail geschreven. Vraag een collega om hem te lezen voordat je hem verstuurt.", "en": "You've written a formal email. Ask a colleague to read it before you send it. (Short)", "s": "Noor", "hints": ["Wil jij even ...?", "voordat ik hem verstuur"], "model": [{"x": "Wil jij even naar deze e-mail kijken voordat ik hem verstuur? Hij is voor de gemeente.", "en": "Would you have a quick look at this email before I send it? It's for the council."}]},
+    {"x": "Welke regel in jouw stad vind je vreemd of handig? Zeg ook waarom.", "en": "Which rule in your town do you find strange or useful? Say why. (Middle)", "s": "Joost", "hints": ["In mijn stad mag je ...", "Eerst vond ik dat ...", "Maar nu ...", "omdat ..."], "model": [{"x": "In mijn stad mag je je auto maar twee uur in het centrum parkeren.", "en": "In my town you can only park your car in the centre for two hours."}, {"x": "Eerst vond ik dat vreemd, want je moet steeds naar je auto lopen.", "en": "At first I found that strange, because you keep having to walk back to your car."}, {"x": "Maar nu vind ik het handig, omdat er altijd een plek vrij is.", "en": "But now I find it useful, because there's always a space free."}]},
+    {"x": "Bel de gemeente en vraag hoe lang je aanvraag gaat duren.", "en": "Ring the council and ask how long your application will take. (Short)", "s": "Willemien", "hints": ["Goedemorgen, u spreekt met ...", "Ik heb ... aangevraagd.", "Kunt u me zeggen ...?"], "model": [{"x": "Goedemorgen, ik heb vorige week een vergunning aangevraagd.", "en": "Good morning, I applied for a permit last week."}, {"x": "Kunt u me zeggen hoe lang het duurt voordat ik een besluit krijg?", "en": "Could you tell me how long it'll be before I get a decision?"}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-03-w1",
+   "title": "The contact form",
+   "prompt": "Use the contact form on the gemeente's website. Ask what you need to use your garage as a small workshop: say what you want to do and why you're asking. Write formally, with u. 50 to 90 words.",
+   "minWords": 50,
+   "maxWords": 90,
+   "plan": ["Geachte heer, mevrouw,", "What you want to do in the garage", "Your question: do you need a permit, what must you send", "Why you're asking, with omdat or want", "Met vriendelijke groet, your name"],
+   "checks": [
+    {"label": "At least 50 words", "type": "minWords", "n": 50},
+    {"label": "Formal: Geachte and u or uw", "type": "regex", "pattern": "geachte[\\s\\S]*\\b(u|uw)\\b"},
+    {"label": "The permit or what you need", "type": "regex", "pattern": "vergunning|nodig|toestemming"},
+    {"type": "question", "label": "a question, with its question mark"},
+    {"label": "A reason with omdat or want", "type": "regex", "pattern": "\\b(omdat|want)\\b"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Geachte heer, mevrouw, Ik wil in mijn garage een kleine werkplaats beginnen. Ik maak houten speelgoed, en ik werk met een zaag en een boormachine. De garage staat in een woonstraat. Heb ik daarvoor een vergunning nodig? En welke documenten moet ik bij u indienen? Ik vraag het nu al, want ik wil geen problemen met de buren. Met vriendelijke groet, Sara Willems"
+  },
+  {
+   "id": "b1-03-w2",
+   "title": "Applying for a permit",
+   "prompt": "Write a formal email to the gemeente to apply for a permit for a workshop in your garage. Say what you want to do and why, which days and hours you'll work, which machines you use, and what you've attached. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Geachte ...,", "Hierbij vraag ik ... aan", "What you make, and why you need the garage (omdat or want)", "Days, hours and machines", "In de bijlage vindt u ...", "A closing line and Met vriendelijke groet"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "Aanhef: Geachte", "type": "regex", "pattern": "geachte"},
+    {"label": "u or uw", "type": "regex", "pattern": "\\b(u|uw)\\b"},
+    {"label": "Days or hours", "type": "regex", "pattern": "maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|\\buur\\b|\\d"},
+    {"label": "An attachment: bijlage", "type": "regex", "pattern": "bijlage"},
+    {"label": "A reason with omdat or want", "type": "regex", "pattern": "\\b(omdat|want)\\b"},
+    {"label": "Afsluiting: Met vriendelijke groet", "type": "regex", "pattern": "met vriendelijke groet"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Geachte mevrouw Meijer, Hierbij vraag ik een vergunning aan voor een kleine werkplaats in mijn garage aan de Lindelaan 4. Ik restaureer oude fietsen en verkoop ze daarna. Ik heb de garage nodig, omdat er in mijn huis geen ruimte is. Ik werk van maandag tot en met vrijdag, van 9.00 tot 17.00 uur, en nooit in het weekend. Ik gebruik een boormachine en een compressor, maar die gebruik ik nooit lang achter elkaar. Ik heb al met mijn buren gepraat, en zij hebben geen bezwaar. In de bijlage vindt u een tekening van de garage en foto's van de machines. Zou u mij kunnen laten weten of u nog meer informatie nodig heeft? Bij voorbaat dank voor uw reactie. Met vriendelijke groet, Peter de Haan"
+  },
+  {
+   "id": "b1-03-w3",
+   "title": "The same plan, to a friend",
+   "prompt": "Write an informal email to a friend about the same plan: what you want to do, what you hope, what worries you, and what the neighbours may say. Say why. 120 to 180 words.",
+   "minWords": 120,
+   "maxWords": 180,
+   "plan": ["Hoi ...,", "Your plan and what you've already done", "What you hope", "What worries you, and why (omdat or want)", "What the neighbours may say", "A question to your friend, and Groetjes"],
+   "checks": [
+    {"label": "At least 120 words", "type": "minWords", "n": 120},
+    {"label": "An informal greeting", "type": "regex", "pattern": "^\\s*(hoi|hallo|hey|lieve|beste)\\b"},
+    {"label": "What you hope: ik hoop", "type": "regex", "pattern": "\\bhoop\\b|\\bhopen\\b"},
+    {"label": "What worries you", "type": "regex", "pattern": "bang|zorgen|spannend|ongerust|vervelend|moeilijk"},
+    {"label": "The neighbours", "type": "regex", "pattern": "buur|buren"},
+    {"label": "A reason with omdat or want", "type": "regex", "pattern": "\\b(omdat|want)\\b"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Hoi Lisa, ik heb groot nieuws: ik wil een werkplaats beginnen in mijn garage! Ik repareer al jaren fietsen voor vrienden, en nu wil ik er echt mijn werk van maken. Gisteren heb ik een vergunning aangevraagd bij de gemeente. Ik hoop dat ik in april kan beginnen. Maar ik ben ook een beetje bang. Mijn buurvrouw werkt 's nachts in het ziekenhuis en slaapt overdag, dus misschien vindt ze het lawaai vervelend. Ik ga morgen met haar praten, want ik wil geen ruzie. Ik wil haar ook beloven dat ik nooit voor tien uur 's ochtends iets doe met machines. De andere buren vinden het een leuk plan, denk ik. Ze brengen hun fietsen nu al naar mij! Wat vind jij ervan? Ik hoor graag wat je denkt. Groetjes, Femke"
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"The letter was sent yesterday\": which one?", "options": ["De brief werdt gisteren verstuurd.", "De brief werd gisteren verstuurd.", "De brief wordt gisteren verstuurd."], "answer": 1, "why": "The past: werd, never werdt.", "lesson": "b1-03-l1"},
+  {"kind": "choose", "q": "Who repaired the roof?", "x": "Het dak werd door de eigenaar gerepareerd.", "options": ["the tenant", "the owner", "the council"], "answer": 1, "why": "Door de eigenaar = by the owner.", "lesson": "b1-03-l1"},
+  {"kind": "gap", "q": "De nieuwe brug ___ volgend jaar geopend.", "x": "wordt", "en": "The new bridge is being opened next year.", "why": "One thing, the present for the future: wordt.", "lesson": "b1-03-l1"},
+  {"kind": "gap", "q": "Gisteren ___ de kinderen door hun opa van school gehaald.", "x": "werden", "en": "Yesterday the children were picked up from school by their grandfather.", "why": "Gisteren, more than one: werden.", "lesson": "b1-03-l1"},
+  {"kind": "gap", "q": "Weet jij of ___? (het afval, morgen, ophalen)", "x": "het afval morgen wordt opgehaald", "alts": ["het afval morgen opgehaald wordt"], "en": "Do you know if the rubbish is being collected tomorrow?", "why": "Verb last after of; opgehaald stays whole.", "lesson": "b1-03-l1"},
+  {"kind": "type", "en": "The house was sold last year.", "x": "Het huis werd vorig jaar verkocht.", "alts": ["Vorig jaar werd het huis verkocht.", "Het huis is vorig jaar verkocht.", "Vorig jaar is het huis verkocht."], "why": "Werd + participle.", "lesson": "b1-03-l1"},
+  {"kind": "type", "en": "The floor is being checked by Joost.", "x": "De vloer wordt door Joost gecontroleerd.", "alts": ["De vloer wordt gecontroleerd door Joost."], "why": "Wordt + participle; the doer with door.", "lesson": "b1-03-l1"},
+  {"kind": "choose", "q": "\"People say that ...\" (formal writing): which one?", "options": ["Man zegt dat ...", "Men zeggen dat ...", "Men zegt dat ..."], "answer": 2, "why": "Men, with the singular verb.", "lesson": "b1-03-l2"},
+  {"kind": "choose", "q": "What must you bring?", "x": "Voor de afspraak neemt u een geldig identiteitsbewijs mee.", "options": ["a valid ID", "a photo", "your tax form"], "answer": 0, "why": "Geldig identiteitsbewijs = valid ID.", "lesson": "b1-03-l2"},
+  {"kind": "gap", "q": "In Nederland ___ men een identiteitsbewijs bij zich hebben.", "x": "moet", "en": "In the Netherlands you have to carry an ID.", "why": "Men + the singular verb: moet.", "lesson": "b1-03-l2"},
+  {"kind": "gap", "q": "U kunt het formulier online invullen. Daarna stuurt ___ het naar de gemeente.", "x": "u", "en": "You can fill in the form online. Then you send it to the council.", "why": "Keep to u.", "lesson": "b1-03-l2"},
+  {"kind": "fix", "bad": "U kunt het online regelen, maar dan heb je eerst je DigiD nodig.", "x": "U kunt het online regelen, maar dan heeft u eerst uw DigiD nodig.", "alts": ["U kunt het online regelen, maar dan hebt u eerst uw DigiD nodig.", "Je kunt het online regelen, maar dan heb je eerst je DigiD nodig."], "en": "You can arrange it online, but then you need your DigiD first.", "why": "Keep to one: u ... u, uw.", "lesson": "b1-03-l2"},
+  {"kind": "type", "en": "They're going to build a new town hall.", "x": "Ze gaan een nieuw stadhuis bouwen.", "alts": ["Zij gaan een nieuw stadhuis bouwen."], "why": "Ze = they, the people in charge.", "lesson": "b1-03-l2"},
+  {"kind": "type", "en": "You have to pay tax. (in general, informal)", "x": "Je moet belasting betalen.", "why": "Generic je.", "lesson": "b1-03-l2"},
+  {"kind": "choose", "q": "You're writing to Mrs De Vries at the bank. How do you start?", "options": ["Beste De Vries,", "Geachte mevrouw De Vries,", "Lieve mevrouw De Vries,"], "answer": 1, "why": "Formal: Geachte mevrouw.", "lesson": "b1-03-l3"},
+  {"kind": "choose", "q": "What is attached?", "x": "In de bijlage vindt u mijn cv en een kopie van mijn diploma.", "options": ["a photo and a form", "her CV and a copy of her diploma", "a letter from her school"], "answer": 1, "why": "In de bijlage vindt u = please find attached.", "lesson": "b1-03-l3"},
+  {"kind": "gap", "q": "___ vraag ik een parkeervergunning aan.", "x": "Hierbij", "en": "I hereby apply for a parking permit.", "why": "Hierbij = herewith.", "lesson": "b1-03-l3"},
+  {"kind": "gap", "q": "Ik hoor graag van u, en bij voorbaat dank voor uw ___.", "x": "reactie", "alts": ["antwoord", "hulp"], "en": "I look forward to hearing from you, and thank you in advance for your reply.", "why": "De reactie = reply.", "lesson": "b1-03-l3"},
+  {"kind": "fix", "bad": "Ik heb een vraag over Uw brief van 3 februari.", "x": "Ik heb een vraag over uw brief van 3 februari.", "en": "I have a question about your letter of 3 February.", "why": "uw in a small letter.", "lesson": "b1-03-l3"},
+  {"kind": "type", "en": "Dear Sir or Madam,", "x": "Geachte heer, mevrouw,", "alts": ["Geachte heer of mevrouw,", "Geachte mevrouw, heer,"], "why": "Name unknown: Geachte heer, mevrouw,", "lesson": "b1-03-l3"},
+  {"kind": "type", "en": "Could you let me know when the inspector is coming?", "x": "Kunt u mij laten weten wanneer de inspecteur komt?", "alts": ["Kunt u me laten weten wanneer de inspecteur komt?", "Zou u mij kunnen laten weten wanneer de inspecteur komt?", "Zou u me kunnen laten weten wanneer de inspecteur komt?"], "why": "Verb last after wanneer.", "lesson": "b1-03-l3"},
+  {"kind": "order", "en": "Please find attached the drawings of the garage.", "x": "In de bijlage vindt u de tekeningen van de garage.", "alts": ["De tekeningen van de garage vindt u in de bijlage."], "chips": ["in", "de", "bijlage", "vindt", "u", "de", "tekeningen", "van", "de", "garage"], "why": "The verb comes second: vindt u.", "lesson": "b1-03-l3"}
+ ]
+}

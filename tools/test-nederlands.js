@@ -62,7 +62,7 @@ V.forEach(v => {
   ok(!seenV[v.v], w + ' duplicate'); seenV[v.v] = 1;
   ok(v.en && !/[–—]|\s-\s|-/.test(v.en), w + ' gloss with dash or empty: ' + v.en);
   ok(['h', 'z', 'hz'].includes(v.aux), w + ' aux');
-  ok(['A1', 'A2', 'B1'].includes(v.b), w + ' band');
+  ok(['A1', 'A2', 'B1', 'B2'].includes(v.b), w + ' band');
   ok(v.f && v.f.inf === v.v, w + ' inf');
   const want = [];
   ['ik', 'jij', 'jinv', 'u', 'hij', 'wij', 'jullie', 'zij'].forEach(p => want.push(['ott.' + p, v.f.ott && v.f.ott[p]]));
@@ -74,7 +74,7 @@ V.forEach(v => {
 ['zijn', 'hebben', 'worden', 'zullen', 'kunnen', 'moeten', 'mogen', 'willen', 'gaan', 'komen', 'doen', 'zien', 'weten', 'krijgen', 'geven', 'staan', 'zitten', 'liggen',
   'opbellen', 'opstaan', 'meenemen', 'aankomen', 'uitgaan', 'terugkomen', 'ophalen', 'afmaken', 'aanbieden', 'schoonmaken']
   .forEach(x => ok(seenV[x], 'verb required: ' + x));
-ok(V.length >= 240 && V.length <= 260, 'about 250 verbs, got ' + V.length);
+ok(V.length >= 340 && V.length <= 360, 'about 350 verbs, got ' + V.length);
 
 // ---- data: words ----------------------------------------------------------------------
 const THEMES = ['basis', 'doen', 'beschrijven', 'getallen', 'kleur', 'familie', 'mensen', 'lichaam', 'eten', 'huis', 'stad', 'reizen', 'weer', 'tijd', 'werk', 'school', 'vrijetijd', 'kleding', 'gevoel', 'natuur', 'taal', 'samenleving'];

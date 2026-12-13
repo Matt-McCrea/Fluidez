@@ -1,0 +1,970 @@
+{
+  "id": "a2-03",
+  "band": "A2",
+  "n": 3,
+  "title": "Has or is: the perfect with zijn, and moving house",
+  "goal": "Talk about moving house and changes with the perfect, choosing hebben or zijn, and spell participles right.",
+  "canDo": [
+    "Choose hebben or zijn in the perfect: ik heb gefietst, ik ben naar huis gefietst",
+    "Spell participles right, also without ge-: betaald, verteld, verhuisd, gebeurd",
+    "Talk about a house or flat: rooms, rent, the landlord",
+    "Write an email to say you have moved"
+  ],
+  "lessons": [
+    {
+      "id": "a2-03-l1",
+      "title": "I have cycled, I have cycled home",
+      "canDo": "Choose hebben or zijn in the perfect, and talk about a house or flat.",
+      "intro": "The perfect takes zijn for a change of place to a goal and for a change of state. Everything else takes hebben. So a verb of movement takes hebben without a goal and zijn with one.",
+      "words": [
+        { "x": "groeien (is gegroeid)", "en": "to grow" },
+        { "x": "trouwen (is getrouwd)", "en": "to get married" },
+        { "x": "veranderen (is or heeft veranderd)", "en": "to change" },
+        { "x": "verdwijnen (verdween, is verdwenen)", "en": "to disappear" },
+        { "x": "de huur", "en": "rent" },
+        { "x": "huren", "en": "to rent, to hire" },
+        { "x": "de verhuurder", "en": "landlord, letting company" },
+        { "x": "de eigenaar (eigenaren or eigenaars)", "en": "owner" },
+        { "x": "het appartement", "en": "flat, apartment" },
+        { "x": "de verdieping", "en": "floor, storey" },
+        { "x": "de lift", "en": "lift" },
+        { "x": "de zolder", "en": "attic" },
+        { "x": "de gang", "en": "hall, corridor" },
+        { "x": "het balkon (balkons)", "en": "balcony" },
+        { "x": "het dak", "en": "roof" },
+        { "x": "de verwarming", "en": "heating" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Zijn: a change of state" },
+        { "t": "p", "html": "Someone or something has become different." },
+        { "t": "ex", "items": [
+          { "x": "Fenna is dit jaar erg gegroeid.", "en": "Fenna has grown a lot this year." },
+          { "x": "Mijn broer en zijn vriendin zijn getrouwd.", "en": "My brother and his girlfriend have got married." },
+          { "x": "De sleutel van de zolder is verdwenen.", "en": "The key to the attic has disappeared." },
+          { "x": "Ik ben ziek geworden.", "en": "I've fallen ill." },
+          { "x": "De film is al begonnen.", "en": "The film has already started." }
+        ] },
+        { "t": "h", "text": "Always zijn" },
+        { "t": "table", "head": ["Infinitive", "Perfect", "English"], "rows": [
+          ["zijn", "is geweest", "has been"],
+          ["blijven", "is gebleven", "has stayed"],
+          ["gebeuren", "is gebeurd", "has happened"],
+          ["worden", "is geworden", "has become"],
+          ["gaan, komen", "is gegaan, is gekomen", "has gone, has come"],
+          ["vertrekken", "is vertrokken", "has left"],
+          ["aankomen", "is aangekomen", "has arrived"],
+          ["verhuizen", "is verhuisd", "has moved house"],
+          ["vallen", "is gevallen", "has fallen"],
+          ["verdwijnen", "is verdwenen", "has disappeared"],
+          ["groeien", "is gegroeid", "has grown"],
+          ["trouwen", "is getrouwd", "has got married"],
+          ["beginnen", "is begonnen", "has begun"],
+          ["sterven", "is gestorven", "has died"]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Movement: hebben, or zijn with a goal" },
+        { "t": "p", "html": "A goal is the place where the movement ends: <i>naar Zutphen, naar huis, naar de overkant</i>. With a goal, use zijn." },
+        { "t": "table", "head": ["Hebben, no goal", "English", "Zijn, with a goal", "English"], "rows": [
+          ["Ik heb gefietst.", "I've cycled.", "Ik ben naar Zutphen gefietst.", "I've cycled to Zutphen."],
+          ["We hebben de hele dag gelopen.", "We've walked all day.", "We zijn naar huis gelopen.", "We've walked home."],
+          ["Hij heeft gezwommen.", "He's been swimming.", "Hij is naar de overkant gezwommen.", "He's swum to the other side."],
+          ["Ze heeft drie uur gereden.", "She's driven for three hours.", "Ze is naar Utrecht gereden.", "She's driven to Utrecht."]
+        ], "targetCols": [0, 2] },
+        { "t": "h", "text": "Hebben or zijn by meaning" },
+        { "t": "p", "html": "With an object, <i>veranderen</i> and <i>stoppen</i> take hebben: <i>Het huis is veranderd</i>, the house has changed; <i>Ik heb het huis veranderd</i>, I've changed the house. <i>De bus is gestopt</i>, the bus has stopped." },
+        { "t": "h", "text": "Questions and subclauses" },
+        { "t": "ex", "items": [
+          { "x": "Ben je al verhuisd?", "en": "Have you moved yet?" },
+          { "x": "Heb je gefietst of ben je met de bus gekomen?", "en": "Did you cycle or did you come by bus?" },
+          { "x": "Wat is er gebeurd?", "en": "What has happened?" },
+          { "x": "Ik ben moe, omdat ik naar huis ben gefietst.", "en": "I'm tired, because I cycled home." }
+        ] },
+        { "t": "h", "text": "The house" },
+        { "t": "list", "items": [
+          "<i>op de eerste verdieping</i>: on the first floor (one floor up)",
+          "<i>op zolder</i>: in the attic",
+          "<i>de huur betalen</i>: to pay the rent",
+          "<i>een huis huren</i>: to rent a house"
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik heb naar huis gefietst</i> is wrong. With a goal: <i>Ik ben naar huis gefietst</i>.<br><i>Ik heb gebleven</i> is wrong: <i>Ik ben gebleven</i>.<br><i>Ik ben gewerkt</i> is wrong: <i>Ik heb gewerkt</i>." }
+      ],
+      "rules": [
+        "Zijn for a change of state: Hij is gegroeid. Ze zijn getrouwd.",
+        "Always zijn: zijn, blijven, gebeuren, worden, gaan, komen, vertrekken, verhuizen.",
+        "Movement without a goal: hebben. With a goal: zijn. Ik heb gefietst. Ik ben naar huis gefietst.",
+        "With an object: hebben. Ik heb het huis veranderd."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Where does Samir live now?", "x": "Samir is gisteren naar Utrecht verhuisd.", "options": ["in Deventer", "in Utrecht", "in Zutphen"], "answer": 1, "why": "Is verhuisd = has moved." },
+            { "q": "\"I've cycled home\": which one?", "options": ["Ik heb naar huis gefietst.", "Ik ben gefietst naar huis.", "Ik ben naar huis gefietst."], "answer": 2, "why": "A goal (naar huis): zijn." },
+            { "q": "What has happened to Fenna?", "x": "Fenna is dit jaar tien centimeter gegroeid.", "options": ["She has grown.", "She has moved.", "She has been ill."], "answer": 0, "why": "Gegroeid = grown." },
+            { "q": "How did they get home?", "x": "We hebben de hele dag gewandeld, maar we zijn met de bus naar huis gegaan.", "options": ["on foot", "by bus", "by bike"], "answer": 1, "why": "Met de bus = by bus." },
+            { "q": "\"Has the film started?\": which one?", "options": ["Heeft de film begonnen?", "Is de film begonnen?", "Is de film gebeginnen?"], "answer": 1, "why": "Beginnen takes zijn: is begonnen." },
+            { "q": "What is true?", "x": "Mijn oude straat is erg veranderd.", "options": ["The street is still the same.", "She has changed the street.", "The street has changed a lot."], "answer": 2, "why": "Is veranderd = has changed, by itself." },
+            { "q": "\"We stayed at home\": which one?", "options": ["We hebben thuis gebleven.", "We zijn thuis gebleven.", "We zijn thuis geblijfd."], "answer": 1, "why": "Blijven takes zijn: zijn gebleven." },
+            { "q": "Do you have to take the stairs?", "x": "Het appartement is op de vierde verdieping, maar er is een lift.", "options": ["Yes, there's no lift.", "Only to the attic.", "No, there's a lift."], "answer": 2, "why": "Er is een lift = there is a lift." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Hebben or zijn",
+          "help": "Fill in the right form of hebben or zijn.",
+          "items": [
+            { "q": "Ik ___ gisteren naar Zwolle gefietst.", "x": "ben", "en": "Yesterday I cycled to Zwolle.", "why": "A goal (naar Zwolle): zijn." },
+            { "q": "We ___ de hele middag gefietst.", "x": "hebben", "en": "We cycled all afternoon.", "why": "No goal: hebben." },
+            { "q": "Wat ___ er gebeurd?", "x": "is", "en": "What has happened?", "why": "Gebeuren always takes zijn." },
+            { "q": "Mijn zus ___ in mei getrouwd.", "x": "is", "en": "My sister got married in May.", "why": "Trouwen takes zijn." },
+            { "q": "___ je lang in Cork gebleven?", "x": "Ben", "en": "Did you stay in Cork for long?", "why": "Blijven takes zijn: ben je gebleven." },
+            { "q": "Ze ___ de huur nog niet betaald.", "x": "heeft", "en": "She hasn't paid the rent yet.", "why": "Betalen: hebben." },
+            { "q": "Hij ___ naar de overkant gezwommen.", "x": "is", "en": "He swam to the other side.", "why": "A goal (naar de overkant): zijn." },
+            { "q": "Jullie ___ erg gegroeid!", "x": "zijn", "en": "You've grown a lot!", "why": "Groeien takes zijn." },
+            { "q": "De verhuurder ___ de verwarming gerepareerd.", "x": "heeft", "en": "The landlord has repaired the heating.", "why": "Repareren has an object: hebben." },
+            { "q": "Mijn sleutels ___ verdwenen.", "x": "zijn", "en": "My keys have disappeared.", "why": "Verdwijnen takes zijn." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "We moved last year.", "x": "We zijn vorig jaar verhuisd.", "alts": ["Vorig jaar zijn we verhuisd."], "chips": ["we", "zijn", "vorig", "jaar", "verhuisd"] },
+            { "en": "She has walked to the station.", "x": "Ze is naar het station gelopen.", "chips": ["ze", "is", "naar", "het", "station", "gelopen"] },
+            { "en": "Has the bus already left?", "x": "Is de bus al vertrokken?", "chips": ["is", "de", "bus", "al", "vertrokken"] },
+            { "en": "We cycled all day.", "x": "We hebben de hele dag gefietst.", "alts": ["De hele dag hebben we gefietst."], "chips": ["we", "hebben", "de", "hele", "dag", "gefietst"] },
+            { "en": "My street has changed a lot.", "x": "Mijn straat is erg veranderd.", "chips": ["mijn", "straat", "is", "erg", "veranderd"] },
+            { "en": "Did you come by bike? (to a friend)", "x": "Ben je met de fiets gekomen?", "chips": ["ben", "je", "met", "de", "fiets", "gekomen"] }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "I've cycled to the station.", "x": "Ik ben naar het station gefietst.", "why": "A goal: zijn." },
+            { "en": "We've walked a lot.", "x": "We hebben veel gelopen.", "alts": ["We hebben veel gewandeld.", "We hebben heel veel gelopen.", "We hebben heel veel gewandeld."], "why": "No goal: hebben." },
+            { "en": "What happened?", "x": "Wat is er gebeurd?", "why": "Gebeuren takes zijn." },
+            { "en": "They got married last year.", "x": "Ze zijn vorig jaar getrouwd.", "alts": ["Vorig jaar zijn ze getrouwd."], "why": "Trouwen takes zijn." },
+            { "en": "The children have grown.", "x": "De kinderen zijn gegroeid.", "why": "Groeien takes zijn." },
+            { "en": "Has your address changed? (to a friend)", "x": "Is je adres veranderd?", "alts": ["Is jouw adres veranderd?"], "why": "The address changes by itself: zijn." },
+            { "en": "We rent a flat on the third floor.", "x": "We huren een appartement op de derde verdieping.", "why": "Op de derde verdieping." },
+            { "en": "Have you paid the rent? (to a friend)", "x": "Heb je de huur betaald?", "alts": ["Heb je de huur al betaald?"], "why": "Betalen: hebben." },
+            { "en": "The cat has disappeared.", "x": "De kat is verdwenen.", "why": "Verdwijnen takes zijn." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What has changed in your life or your town in the last few years? Write three sentences in the perfect, at least one with zijn and one with hebben.",
+              "checks": [
+                { "label": "The perfect with zijn: ik ben verhuisd, het is veranderd", "type": "regex", "pattern": "\\b(ben|bent|is|zijn)\\b[\\s\\S]*\\b(ge\\w+(d|t|en)|verhuisd|verdwenen|veranderd|vertrokken|begonnen)\\b" },
+                { "label": "The perfect with hebben", "type": "regex", "pattern": "\\b(heb|hebt|heeft|hebben)\\b[\\s\\S]*\\b(ge\\w+|\\w+d|\\w+t)\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Drie jaar geleden ben ik naar Utrecht verhuisd. Mijn oude straat in Leiden is erg veranderd: de bakker is verdwenen. Ik heb een nieuwe baan gevonden, en vorig jaar ben ik getrouwd."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-03-l2",
+      "title": "Paid, told, moved: participles without ge-",
+      "canDo": "Spell participles right, with and without ge-, and talk about a move.",
+      "intro": "A regular participle is ge + stem + t or d. Verbs that start with be-, ge-, her-, ont-, ver- or er- take no ge-: betaald, verteld. Separable verbs put ge- after the first part: ingepakt.",
+      "words": [
+        { "x": "de verhuizing", "en": "move (house)" },
+        { "x": "de verhuisdoos (verhuisdozen)", "en": "moving box" },
+        { "x": "het busje", "en": "van" },
+        { "x": "tillen", "en": "to lift" },
+        { "x": "de buurman (buren)", "en": "neighbour (man)" },
+        { "x": "herhalen", "en": "to repeat" },
+        { "x": "bestellen", "en": "to order" },
+        { "x": "ontvangen (ontving, ontvangen)", "en": "to receive" },
+        { "x": "vervangen (verving, vervangen)", "en": "to replace" },
+        { "x": "beschadigen", "en": "to damage" },
+        { "x": "breekbaar (breekbare)", "en": "fragile" },
+        { "x": "voorzichtig", "en": "careful" },
+        { "x": "zwaar (zware)", "en": "heavy" },
+        { "x": "licht", "en": "light" },
+        { "x": "leeg (lege)", "en": "empty" },
+        { "x": "vol", "en": "full" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Regular: ge + stem + t or d" },
+        { "t": "p", "html": "The t or d is the same as in the past: <i>werkte, gewerkt</i>; <i>woonde, gewoond</i>. A stem that ends in t or d gets nothing extra." },
+        { "t": "table", "head": ["Infinitive", "Past", "Participle", "English"], "rows": [
+          ["werken", "werkte", "gewerkt", "worked"],
+          ["fietsen", "fietste", "gefietst", "cycled"],
+          ["wonen", "woonde", "gewoond", "lived"],
+          ["tillen", "tilde", "getild", "lifted"],
+          ["praten", "praatte", "gepraat", "talked"],
+          ["antwoorden", "antwoordde", "geantwoord", "answered"]
+        ], "targetCols": [0, 1, 2] },
+        { "t": "h", "text": "No ge-" },
+        { "t": "p", "html": "Verbs that start with <b>be-, ge-, her-, ont-, ver-</b> or <b>er-</b> take no ge-. These first parts are never stressed. Strong verbs still end in -en." },
+        { "t": "table", "head": ["Infinitive", "Participle", "English"], "rows": [
+          ["betalen", "betaald", "paid"],
+          ["bestellen", "besteld", "ordered"],
+          ["beschadigen", "beschadigd", "damaged"],
+          ["gebeuren", "gebeurd", "happened"],
+          ["herhalen", "herhaald", "repeated"],
+          ["ontmoeten", "ontmoet", "met"],
+          ["ontvangen", "ontvangen", "received"],
+          ["vertellen", "verteld", "told"],
+          ["verhuizen", "verhuisd", "moved house"],
+          ["vervangen", "vervangen", "replaced"],
+          ["verdwijnen", "verdwenen", "disappeared"]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Separable verbs: ge- in the middle" },
+        { "t": "list", "items": [
+          "<i>opbellen, opgebeld</i>: to ring, rung",
+          "<i>inpakken, ingepakt</i>: to pack, packed",
+          "<i>uitpakken, uitgepakt</i>: to unpack, unpacked",
+          "<i>openmaken, opengemaakt</i>: to open, opened"
+        ] },
+        { "t": "h", "text": "v, z and the d at the end" },
+        { "t": "p", "html": "Verbs with v or z write f or s in the stem, but the participle ends in d: <i>geleefd, geloofd, geverfd, verhuisd</i>." },
+        { "t": "p", "html": "Some present forms sound like the participle. Think of the past: <i>verhuisde</i>, so <i>verhuisd</i>; <i>gebeurde</i>, so <i>gebeurd</i>." },
+        { "t": "table", "head": ["Now", "Done", "English"], "rows": [
+          ["het gebeurt", "het is gebeurd", "it happens, it has happened"],
+          ["hij verhuist", "hij is verhuisd", "he moves, he has moved"],
+          ["het verandert", "het is veranderd", "it changes, it has changed"]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Moving day" },
+        { "t": "list", "items": [
+          "<i>Voorzichtig!</i>: Careful!",
+          "<i>Pas op, breekbaar.</i>: Careful, fragile.",
+          "<i>een busje huren</i>: to hire a van",
+          "<i>De doos is zwaar, licht, leeg, vol.</i>: The box is heavy, light, empty, full."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "We hebben gisteren veertig dozen ingepakt.", "en": "Yesterday we packed forty boxes." },
+          { "x": "Joost heeft een busje gehuurd.", "en": "Joost has hired a van." },
+          { "x": "Twee borden zijn gebroken.", "en": "Two plates have broken." },
+          { "x": "Ik heb de nieuwe sleutel ontvangen.", "en": "I've received the new key." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik heb het gebetaald</i> is wrong. No ge- with be-: <i>Ik heb het betaald</i>.<br><i>Het is gebeurt</i> is wrong. The participle ends in d: <i>Het is gebeurd</i>.<br><i>Ik heb de doos geopengemaakt</i> is wrong: <i>Ik heb de doos opengemaakt</i>." }
+      ],
+      "rules": [
+        "ge + stem + t or d, as in the past: gewerkt, gewoond, getild.",
+        "No ge- after be-, ge-, her-, ont-, ver-, er-: betaald, gebeurd, ontmoet, verteld.",
+        "Separable verbs: ge- in the middle. ingepakt, opgebeld.",
+        "Think of the past: verhuisde, so verhuisd; gebeurde, so gebeurd."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "\"It has happened\": which one?", "options": ["Het is gebeurt.", "Het is gebeurd.", "Het is gegebeurd."], "answer": 1, "why": "Gebeurde, so gebeurd, with no ge-." },
+            { "q": "What is the problem with the box?", "x": "Pas op, die doos is erg zwaar.", "options": ["It's heavy.", "It's empty.", "It's broken."], "answer": 0, "why": "Zwaar = heavy." },
+            { "q": "\"I've paid the rent\": which one?", "options": ["Ik heb de huur gebetaald.", "Ik heb de huur betaalt.", "Ik heb de huur betaald."], "answer": 2, "why": "No ge- with be-, and a d: betaald." },
+            { "q": "What has Joost done?", "x": "Joost heeft een busje gehuurd voor zaterdag.", "options": ["He has hired a van.", "He has bought a van.", "He has repaired a van."], "answer": 0, "why": "Huren = to hire, to rent." },
+            { "q": "\"He has moved house\": which one?", "options": ["Hij is verhuist.", "Hij is verhuisd.", "Hij heeft verhuisd."], "answer": 1, "why": "Verhuizen takes zijn, and the participle ends in d." },
+            { "q": "What happened?", "x": "In de verhuisdoos zijn twee glazen gebroken.", "options": ["Two glasses broke.", "Two glasses are missing.", "The box is empty."], "answer": 0, "why": "Gebroken = broken." },
+            { "q": "What did Willemien say?", "x": "Willemien zei het drie keer: voorzichtig, breekbaar!", "options": ["Hurry up!", "Careful, fragile!", "Put it down!"], "answer": 1, "why": "Breekbaar = fragile." },
+            { "q": "\"We've packed everything\": which one?", "options": ["We hebben alles gepakt in.", "We hebben alles geïngepakt.", "We hebben alles ingepakt."], "answer": 2, "why": "Separable: ge- in the middle." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Spell the participle",
+          "help": "Put the verb in brackets in the participle.",
+          "items": [
+            { "q": "Ik heb de rekening al ___. (betalen)", "x": "betaald", "en": "I've already paid the bill.", "why": "No ge- with be-: betaald." },
+            { "q": "Wat is er ___? (gebeuren)", "x": "gebeurd", "en": "What has happened?", "why": "Gebeurde, so gebeurd." },
+            { "q": "Ze heeft me alles ___. (vertellen)", "x": "verteld", "en": "She has told me everything.", "why": "No ge- with ver-: verteld." },
+            { "q": "Mijn broer is vorige maand ___. (verhuizen)", "x": "verhuisd", "en": "My brother moved last month.", "why": "Verhuisde, so verhuisd." },
+            { "q": "We hebben gisteren dertig dozen ___. (inpakken)", "x": "ingepakt", "en": "Yesterday we packed thirty boxes.", "why": "Separable: ge- in the middle." },
+            { "q": "Heb je mijn mail ___? (ontvangen)", "x": "ontvangen", "en": "Have you received my email?", "why": "No ge- with ont-, and strong: ontvangen." },
+            { "q": "De verhuurder heeft de oude deur ___. (vervangen)", "x": "vervangen", "en": "The landlord has replaced the old door.", "why": "No ge- with ver-: vervangen." },
+            { "q": "Joost heeft de kast naar boven ___. (tillen)", "x": "getild", "en": "Joost has lifted the cupboard upstairs.", "why": "Tilde, so getild." },
+            { "q": "Ik heb een nieuw bed ___. (bestellen)", "x": "besteld", "en": "I've ordered a new bed.", "why": "No ge- with be-: besteld." },
+            { "q": "Wie heeft de tafel ___? (beschadigen)", "x": "beschadigd", "en": "Who has damaged the table?", "why": "Beschadigde, so beschadigd." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Find the mistake",
+          "help": "Each sentence has one mistake in the participle or the auxiliary. Put it right.",
+          "items": [
+            { "bad": "Ik heb de pizza gebesteld.", "x": "Ik heb de pizza besteld.", "en": "I've ordered the pizza.", "why": "No ge- with be-." },
+            { "bad": "Hij is gisteren verhuist.", "x": "Hij is gisteren verhuisd.", "en": "He moved yesterday.", "why": "Verhuisde, so verhuisd." },
+            { "bad": "Het is in 2020 gebeurt.", "x": "Het is in 2020 gebeurd.", "en": "It happened in 2020.", "why": "Gebeurde, so gebeurd." },
+            { "bad": "We hebben de dozen geuitpakt.", "x": "We hebben de dozen uitgepakt.", "en": "We've unpacked the boxes.", "why": "Separable: ge- in the middle." },
+            { "bad": "Ze heeft het twee keer geherhaald.", "x": "Ze heeft het twee keer herhaald.", "en": "She repeated it twice.", "why": "No ge- with her-." },
+            { "bad": "Ik heb haar in Utrecht geontmoet.", "x": "Ik heb haar in Utrecht ontmoet.", "en": "I met her in Utrecht.", "why": "No ge- with ont-." },
+            { "bad": "Wij hebben de hele dag getilt.", "x": "Wij hebben de hele dag getild.", "alts": ["We hebben de hele dag getild."], "en": "We lifted things all day.", "why": "Tilde, so getild." },
+            { "bad": "Mijn adres heeft veranderd.", "x": "Mijn adres is veranderd.", "en": "My address has changed.", "why": "No object: zijn." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "Careful, it's fragile!", "x": "Voorzichtig, het is breekbaar!", "alts": ["Pas op, het is breekbaar!", "Voorzichtig, breekbaar!", "Pas op, breekbaar!"], "why": "Breekbaar = fragile." },
+            { "en": "We've hired a van.", "x": "We hebben een busje gehuurd.", "why": "Huurde, so gehuurd." },
+            { "en": "The box is empty.", "x": "De doos is leeg.", "why": "Leeg = empty." },
+            { "en": "Have you received the key? (to a friend)", "x": "Heb je de sleutel ontvangen?", "alts": ["Heb je de sleutel gekregen?"], "why": "No ge- with ont-: ontvangen." },
+            { "en": "He has told me everything.", "x": "Hij heeft me alles verteld.", "alts": ["Hij heeft mij alles verteld."], "why": "No ge- with ver-: verteld." },
+            { "en": "The boxes are very heavy.", "x": "De dozen zijn erg zwaar.", "alts": ["De dozen zijn heel zwaar."], "why": "Zwaar = heavy. De doos, de dozen." },
+            { "en": "Our neighbours have moved.", "x": "Onze buren zijn verhuisd.", "why": "Verhuizen takes zijn: verhuisd." },
+            { "en": "Can you repeat that? (formal)", "x": "Kunt u dat herhalen?", "alts": ["Kunt u dat nog een keer herhalen?", "Kan u dat herhalen?", "Kan u dat nog een keer herhalen?"], "why": "Herhalen = to repeat." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences about a move you remember: when you moved, what you packed or carried, and what broke or went missing.",
+              "checks": [
+                { "label": "The perfect: ik ben verhuisd, we hebben ingepakt", "type": "regex", "pattern": "verhuisd|ingepakt|uitgepakt|getild|gebroken|verdwenen|beschadigd|gehuurd|gedragen|verloren" },
+                { "label": "Something you moved: een doos, een kast, een busje", "type": "regex", "pattern": "doos|dozen|busje|kast|bed|tafel|piano|boeken|spiegel" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Vijf jaar geleden zijn we naar Leiden verhuisd. We hebben vijftig dozen ingepakt en een busje gehuurd. De piano was erg zwaar, en onderweg is een spiegel gebroken."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-03-l3",
+      "title": "A new address",
+      "canDo": "Say you have moved, give your new address, and write a short email about it.",
+      "intro": "How to say you've moved, who to tell, and how to write a short email with your new address. Give the news in the perfect: Ik ben verhuisd.",
+      "words": [
+        { "x": "de gemeente (gemeenten or gemeentes)", "en": "municipality, town council" },
+        { "x": "doorgeven (gaf door, doorgegeven)", "en": "to pass on, to report" },
+        { "x": "de wijziging", "en": "change (in writing)" },
+        { "x": "de post", "en": "post, mail" },
+        { "x": "de brievenbus", "en": "letterbox, postbox" },
+        { "x": "het abonnement", "en": "subscription" },
+        { "x": "opzeggen (zei op or zegde op, opgezegd)", "en": "to cancel (a subscription, a contract)" },
+        { "x": "het contract", "en": "contract" },
+        { "x": "de borg", "en": "deposit" },
+        { "x": "de bewoner", "en": "resident, occupant" },
+        { "x": "de energie", "en": "energy (gas and electricity)" },
+        { "x": "het internet", "en": "internet" },
+        { "x": "de huisbaas (huisbazen)", "en": "landlord" },
+        { "x": "binnen", "en": "within, inside" },
+        { "x": "de meterstand", "en": "meter reading" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Saying you've moved" },
+        { "t": "list", "items": [
+          "<i>Ik ben verhuisd.</i>: I've moved.",
+          "<i>Mijn nieuwe adres is ...</i>: My new address is ...",
+          "<i>Vanaf 1 juli woon ik in Utrecht.</i>: From 1 July I'll be living in Utrecht.",
+          "<i>Per 1 juli is mijn adres veranderd.</i>: My address has changed from 1 July. (<i>per</i> with a date: in writing)"
+        ] },
+        { "t": "h", "text": "Who to tell" },
+        { "t": "p", "html": "In the Netherlands you pass on your move to the gemeente of the town you move to. Do it in time; the gemeente's website says how. Then tell everyone else." },
+        { "t": "table", "head": ["Who", "What you say", "English"], "rows": [
+          ["de gemeente", "Ik wil mijn verhuizing doorgeven.", "I'd like to report my move."],
+          ["de bank, de werkgever, de huisarts", "Mijn adres is veranderd.", "My address has changed."],
+          ["internet, de krant", "Ik wil mijn abonnement opzeggen.", "I'd like to cancel my subscription."],
+          ["het energiebedrijf", "Ik wil de meterstand doorgeven.", "I'd like to give the meter reading."]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Rent" },
+        { "t": "list", "items": [
+          "<i>Hoeveel is de huur?</i>: How much is the rent?",
+          "<i>De huur is €850 per maand, inclusief gas en licht.</i>: The rent is €850 a month, including gas and electricity. (<i>exclusief</i>: not including)",
+          "<i>De borg is één maand huur.</i>: The deposit is one month's rent.",
+          "<i>Het contract begint op 1 juli.</i>: The contract starts on 1 July.",
+          "<i>de huisbaas</i> (in speech), <i>de verhuurder</i> (in writing): the landlord"
+        ] },
+        { "t": "h", "text": "An email" },
+        { "t": "list", "items": [
+          "To a friend: <i>Hoi Joost,</i> or <i>Beste Joost,</i> and <i>Groetjes,</i>",
+          "Polite: <i>Beste mevrouw Bos,</i> and <i>Hartelijke groet,</i> or <i>Met vriendelijke groet,</i>",
+          "An address: street and number, then the postcode (four digits, a space, two capitals) and the town."
+        ] },
+        { "t": "model", "title": "Onderwerp: Nieuw adres", "html": "Hoi allemaal,<br>Ik ben gisteren verhuisd! Mijn nieuwe adres is Lindelaan 14, 3811 KL Amersfoort. Ik heb mijn nieuwe sleutel al gekregen, maar ik heb nog geen internet. Kom je een keer langs?<br>Groetjes,<br>Lotte" },
+        { "t": "ex", "items": [
+          { "x": "Ik ben gisteren verhuisd.", "en": "I moved yesterday." },
+          { "x": "Ik heb mijn verhuizing al doorgegeven.", "en": "I've already reported my move." },
+          { "x": "De meterstand staat op de foto.", "en": "The meter reading is in the photo." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik ben bewogen</i> is wrong for I've moved house. Bewegen is to move your body: <i>Ik ben verhuisd</i>.<br><i>Ik heb verhuisd</i> is wrong: <i>Ik ben verhuisd</i>." }
+      ],
+      "rules": [
+        "Ik ben verhuisd. Mijn adres is veranderd.",
+        "Pass on your move to the gemeente: Ik wil mijn verhuizing doorgeven.",
+        "inclusief: including; exclusief: not including. De borg: the deposit.",
+        "Friend: Groetjes. Polite: Met vriendelijke groet."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "When does Daan start living in Utrecht?", "x": "Per 1 september woont Daan in Utrecht.", "options": ["on 1 July", "on 1 September", "next week"], "answer": 1, "why": "Per 1 september = from 1 September." },
+            { "q": "Are gas and electricity in the rent?", "x": "De huur is €900 per maand, exclusief gas en licht.", "options": ["Yes", "Only gas", "No"], "answer": 2, "why": "Exclusief = not including." },
+            { "q": "How much is the deposit?", "x": "De borg is twee maanden huur.", "options": ["two months' rent", "one month's rent", "€200"], "answer": 0, "why": "De borg = the deposit." },
+            { "q": "You've moved house. What do you tell a friend?", "options": ["Ik ben bewogen.", "Ik heb verhuisd.", "Ik ben verhuisd."], "answer": 2, "why": "Verhuizen takes zijn." },
+            { "q": "You're writing to a landlord you don't know. How do you end?", "options": ["Groetjes,", "Met vriendelijke groet,", "Doei,"], "answer": 1, "why": "Met vriendelijke groet: polite." },
+            { "q": "What does the caller want?", "x": "Goedemiddag. Ik wil mijn abonnement opzeggen.", "options": ["to stop a subscription", "to start a subscription", "to pay a bill"], "answer": 0, "why": "Opzeggen = to cancel." },
+            { "q": "When can you move in?", "x": "Het appartement is vanaf 1 augustus vrij.", "options": ["until 1 August", "from 1 August", "in August next year"], "answer": 1, "why": "Vanaf = from. Vrij = free, empty." },
+            { "q": "\"I'd like to report my move\": which one?", "options": ["Ik wil mijn verhuizing doorgeven.", "Ik wil mijn verhuizing geven door.", "Ik wil mijn verhuizing doorgegeven."], "answer": 0, "why": "After wil: the infinitive, in one piece." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Words for moving",
+          "help": "Fill in the missing word.",
+          "items": [
+            { "q": "Hoeveel is de ___ per maand?", "x": "huur", "en": "How much is the rent a month?", "why": "De huur = the rent." },
+            { "q": "Ik wil mijn verhuizing ___ aan de gemeente.", "x": "doorgeven", "en": "I'd like to report my move to the gemeente.", "why": "Doorgeven = to pass on." },
+            { "q": "De ___ is één maand huur.", "x": "borg", "en": "The deposit is one month's rent.", "why": "De borg = the deposit." },
+            { "q": "Mijn nieuwe ___ is Lindelaan 14.", "x": "adres", "en": "My new address is Lindelaan 14.", "why": "Het adres = the address." },
+            { "q": "Het contract ___ op 1 juli.", "x": "begint", "en": "The contract starts on 1 July.", "why": "Het contract begint." },
+            { "q": "Ik heb mijn ___ op de krant opgezegd.", "x": "abonnement", "en": "I've cancelled my newspaper subscription.", "why": "Een abonnement op de krant." },
+            { "q": "Hoi Mark, ik ___ gisteren verhuisd!", "x": "ben", "en": "Hi Mark, I moved yesterday!", "why": "Verhuizen takes zijn." },
+            { "q": "De huur is ___ gas en licht, dus u betaalt verder niets.", "x": "inclusief", "en": "The rent includes gas and electricity, so you pay nothing else.", "why": "Inclusief = including." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "de huisbaas", "en": "landlord" },
+            { "x": "de borg", "en": "deposit" },
+            { "x": "de meterstand", "en": "meter reading" },
+            { "x": "het abonnement", "en": "subscription" },
+            { "x": "de brievenbus", "en": "letterbox" },
+            { "x": "de bewoner", "en": "resident" }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "I've moved.", "x": "Ik ben verhuisd.", "why": "Verhuizen takes zijn." },
+            { "en": "My address has changed.", "x": "Mijn adres is veranderd.", "why": "No object: zijn." },
+            { "en": "How much is the rent?", "x": "Hoeveel is de huur?", "alts": ["Wat is de huur?", "Hoe hoog is de huur?"], "why": "De huur = the rent." },
+            { "en": "From 1 July I'll be living in Utrecht.", "x": "Vanaf 1 juli woon ik in Utrecht.", "alts": ["Per 1 juli woon ik in Utrecht.", "Ik woon vanaf 1 juli in Utrecht.", "Ik woon per 1 juli in Utrecht."], "why": "Vanaf first, then the verb." },
+            { "en": "I'd like to cancel my subscription.", "x": "Ik wil mijn abonnement opzeggen.", "alts": ["Ik wil graag mijn abonnement opzeggen.", "Ik wil mijn abonnement graag opzeggen."], "why": "After wil: opzeggen in one piece." },
+            { "en": "Does the rent include gas and electricity?", "x": "Is de huur inclusief gas en licht?", "why": "Inclusief = including." },
+            { "en": "I've already got my new key.", "x": "Ik heb mijn nieuwe sleutel al gekregen.", "alts": ["Ik heb mijn nieuwe sleutel al ontvangen."], "why": "Krijgen, gekregen." },
+            { "en": "Kind regards, Clare", "x": "Met vriendelijke groet, Clare", "alts": ["Met vriendelijke groet, Clare."], "why": "Met vriendelijke groet: polite." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "You've just moved, or imagine you have. Write a short message to a friend: that you've moved, where you live now, and when they can come.",
+              "checks": [
+                { "label": "Ik ben verhuisd", "type": "regex", "pattern": "\\b(ben|zijn)\\b[\\s\\S]*verhuisd" },
+                { "label": "Where you live now", "type": "regex", "pattern": "\\b(woon|wonen|adres)\\b" },
+                { "label": "When they can come", "type": "regex", "pattern": "langs|kom|welkom|zaterdag|zondag|weekend|volgende week" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Hoi Mila, ik ben verhuisd! Ik woon nu in een klein appartement in Arnhem, op de tweede verdieping. Kom je volgende week zaterdag langs? Groetjes, Ellen"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-03-story",
+      "title": "A son for a while",
+      "band": "A2",
+      "recap": "Clare and Willemien went to Zutphen to see Kees Dekker. In his order book from 1965 Kees found Jan Smit, Jannie's father, who ordered the red cupboard. It was ready in the spring of 1966, when the Smits already lived in Kampen, and Kees took it there himself. The red cupboard had a secret drawer, and only Jannie could open it.",
+      "cast": [
+        ["Clare", "31, a furniture maker from Cork"],
+        ["Willemien", "72, owns the house in the Appelstraat"],
+        ["Samir", "25, a nurse, the other lodger"],
+        ["Joost", "38, works with Clare at the workshop"],
+        ["Hanneke", "52, owns the workshop"],
+        ["Mosterd", "the cat"]
+      ],
+      "paras": [
+        [
+          { "x": "In de laatste week van juni kreeg Samir de baan die hij wilde, in een ziekenhuis in Utrecht.", "en": "In the last week of June Samir got the job he wanted, at a hospital in Utrecht." },
+          { "x": "Ik heb de baan! Op 1 juli begin ik.", "en": "I've got the job! I start on 1 July.", "s": "Samir" },
+          { "x": "Ineens stond het smalle huis vol verhuisdozen.", "en": "Suddenly the narrow house was full of moving boxes." },
+          { "x": "Samir pakte zijn pannen en zijn boeken in.", "en": "Samir packed his pans and his books." },
+          { "x": "Joost huurde een busje, en Clare droeg de dozen de trap af.", "en": "Joost hired a van, and Clare carried the boxes down the stairs." },
+          { "x": "Willemien stond in de gang en zei bij alles hetzelfde.", "en": "Willemien stood in the hall and said the same thing about everything." },
+          { "x": "Voorzichtig! Pas op, die lamp is breekbaar!", "en": "Careful! Watch out, that lamp is fragile!", "s": "Willemien" }
+        ],
+        [
+          { "x": "Op vrijdagavond was Mosterd ineens weg.", "en": "On Friday evening Mosterd was suddenly gone." },
+          { "x": "Ze zochten in de keuken, op straat en onder alle bedden.", "en": "They looked in the kitchen, in the street and under all the beds." },
+          { "x": "Waar is hij nou? Hij is nog nooit weggelopen.", "en": "Where is he? He's never run away before.", "s": "Clare" },
+          { "x": "Om elf uur vond Samir hem op zolder, in een lege doos.", "en": "At eleven Samir found him in the attic, in an empty box." },
+          { "x": "Hij wil mee naar Utrecht, denk ik.", "en": "He wants to come to Utrecht, I think.", "s": "Samir" }
+        ],
+        [
+          { "x": "Op zaterdagochtend gaf Samir zijn sleutel aan Willemien.", "en": "On Saturday morning Samir gave his key to Willemien." },
+          { "x": "Ze zei dank je wel, ging naar haar kamer en deed de deur dicht.", "en": "She said thank you, went to her room and closed the door." },
+          { "x": "Clare begreep het. Voor Willemien was Samir bijna een zoon, en nu ging hij weg.", "en": "Clare understood. For Willemien Samir was almost a son, and now he was leaving." },
+          { "x": "Om tien uur reden ze naar Utrecht.", "en": "At ten o'clock they drove to Utrecht." },
+          { "x": "Het nieuwe appartement was klein en lag op de derde verdieping. Er was geen lift.", "en": "The new flat was small and on the third floor. There was no lift." },
+          { "x": "Ze droegen alles naar boven: dozen, een bed, een tafel, twee stoelen en een fiets.", "en": "They carried everything upstairs: boxes, a bed, a table, two chairs and a bike." },
+          { "x": "Om zes uur zaten ze op de vloer en aten ze pizza uit de doos.", "en": "At six o'clock they sat on the floor and ate pizza out of the box." },
+          { "x": "Het is klein, maar het is van mij.", "en": "It's small, but it's mine.", "s": "Samir" }
+        ],
+        [
+          { "x": "Op maandagochtend zette Hanneke koffie voor iedereen in de werkplaats.", "en": "On Monday morning Hanneke made coffee for everyone in the workshop." },
+          { "x": "Ik heb goed nagedacht. Aan het eind van het jaar stop ik.", "en": "I've thought hard. At the end of the year I'm stopping.", "s": "Hanneke" },
+          { "x": "Dan ga ik op mijn boot wonen.", "en": "Then I'm going to live on my boat.", "s": "Hanneke" },
+          { "x": "Joost keek in zijn koffie. Niemand zei iets.", "en": "Joost looked into his coffee. Nobody said anything." },
+          { "x": "Clares contract liep ook tot 31 december.", "en": "Clare's contract also ran until 31 December." },
+          { "x": "Hanneke keek haar aan.", "en": "Hanneke looked at her." },
+          { "x": "En jij, Clare? Wat ga jij doen?", "en": "And you, Clare? What are you going to do?", "s": "Hanneke" }
+        ]
+      ],
+      "gloss": [
+        { "x": "de baan", "en": "job" },
+        { "x": "het ziekenhuis", "en": "hospital" },
+        { "x": "ineens", "en": "suddenly" },
+        { "x": "weg", "en": "gone, away" },
+        { "x": "de pan", "en": "pan" },
+        { "x": "de trap af", "en": "down the stairs" },
+        { "x": "hetzelfde", "en": "the same thing" },
+        { "x": "nou", "en": "now (in questions, impatient)" },
+        { "x": "weglopen (liep weg, is weggelopen)", "en": "to run away" },
+        { "x": "dichtdoen (deed dicht)", "en": "to close" },
+        { "x": "weggaan (ging weg)", "en": "to leave, to go away" },
+        { "x": "naar boven", "en": "upstairs" },
+        { "x": "van mij", "en": "mine" },
+        { "x": "nadenken (dacht na, nagedacht)", "en": "to think (about something)" },
+        { "x": "het eind", "en": "end" },
+        { "x": "lopen tot", "en": "to run until (a contract)" },
+        { "x": "aankijken (keek aan)", "en": "to look at (someone)" }
+      ],
+      "questions": [
+        { "q": "Where is Samir's new job?", "options": ["at a school in Utrecht", "at a hospital in Utrecht", "at a hospital in Zwolle"], "answer": 1 },
+        { "q": "What did Joost do?", "options": ["He hired a van.", "He packed the books.", "He looked for the cat."], "answer": 0 },
+        { "q": "What did Willemien say about everything?", "options": ["Hurry up!", "That's mine!", "Careful!"], "answer": 2 },
+        { "q": "Where did Samir find Mosterd?", "options": ["under a bed", "in an empty box in the attic", "in the street"], "answer": 1 },
+        { "q": "What did Willemien do when Samir gave her his key?", "options": ["She went to her room and closed the door.", "She cried in the hall.", "She gave him a present."], "answer": 0 },
+        { "q": "What was the problem with Samir's new flat?", "options": ["It was expensive.", "It was far from the hospital.", "It was on the third floor with no lift."], "answer": 2 },
+        { "q": "Where is Hanneke going to live? Answer in Dutch.", "accept": ["op haar boot", "op de boot", "op een boot", "boot", "haar boot"] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-03-t1",
+      "title": "To let",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Kamer te huur in Deventer", "en": "Room to let in Deventer" },
+          { "x": "Gemeubileerde kamer van 14 m² op de tweede verdieping, in een smal, oud huis in de binnenstad.", "en": "Furnished room of 14 m² on the second floor, in a narrow old house in the town centre." },
+          { "x": "Keuken en badkamer deelt u met twee andere bewoners.", "en": "You share the kitchen and bathroom with two other residents." },
+          { "x": "Huur: €475 per maand, inclusief gas, water, licht en internet.", "en": "Rent: €475 a month, including gas, water, electricity and internet." },
+          { "x": "Borg: één maand huur.", "en": "Deposit: one month's rent." },
+          { "x": "Vrij vanaf 1 juli.", "en": "Free from 1 July." },
+          { "x": "In huis woont een kat.", "en": "There is a cat in the house." },
+          { "x": "Interesse? Bel Willemien Bos, liefst na 18.00 uur.", "en": "Interested? Ring Willemien Bos, preferably after 6 p.m." }
+        ],
+        [
+          { "x": "Appartement te huur in Utrecht", "en": "Flat to let in Utrecht" },
+          { "x": "Licht appartement van 45 m² op de derde verdieping, tien minuten fietsen van het centrum.", "en": "Light flat of 45 m² on the third floor, ten minutes by bike from the centre." },
+          { "x": "Woonkamer met balkon, slaapkamer, kleine keuken en badkamer.", "en": "Living room with balcony, bedroom, small kitchen and bathroom." },
+          { "x": "Er is geen lift.", "en": "There is no lift." },
+          { "x": "Huur: €1.150 per maand, exclusief energie en internet.", "en": "Rent: €1,150 a month, not including energy and internet." },
+          { "x": "Borg: twee maanden huur.", "en": "Deposit: two months' rent." },
+          { "x": "Beschikbaar per 1 juli.", "en": "Available from 1 July." },
+          { "x": "Huisdieren zijn niet toegestaan.", "en": "Pets are not allowed." },
+          { "x": "Een bezichtiging is alleen mogelijk op afspraak. Mail de verhuurder.", "en": "Viewings by appointment only. Email the letting company." }
+        ]
+      ],
+      "gloss": [
+        { "x": "te huur", "en": "to let, for rent" },
+        { "x": "gemeubileerd", "en": "furnished" },
+        { "x": "de binnenstad", "en": "town centre, old town" },
+        { "x": "delen", "en": "to share" },
+        { "x": "vrij", "en": "free, available" },
+        { "x": "de interesse", "en": "interest" },
+        { "x": "liefst", "en": "preferably" },
+        { "x": "de woonkamer", "en": "living room" },
+        { "x": "beschikbaar", "en": "available" },
+        { "x": "het huisdier", "en": "pet" },
+        { "x": "toegestaan", "en": "allowed" },
+        { "x": "de bezichtiging", "en": "viewing" },
+        { "x": "op afspraak", "en": "by appointment" }
+      ],
+      "questions": [
+        { "q": "What is in the rent of the room in Deventer?", "options": ["only gas and water", "nothing", "gas, water, electricity and internet"], "answer": 2 },
+        { "q": "Who does the person in the room share the kitchen with?", "options": ["two other residents", "the landlord's family", "nobody"], "answer": 0 },
+        { "q": "When should you ring Willemien?", "options": ["before 6 p.m.", "after 6 p.m.", "only at the weekend"], "answer": 1 },
+        { "q": "Which floor is the flat in Utrecht on?", "options": ["the second", "the ground floor", "the third"], "answer": 2 },
+        { "q": "What is not in the rent of the flat?", "options": ["energy and internet", "the balcony", "the kitchen"], "answer": 0 },
+        { "q": "How much is the deposit for the flat?", "options": ["€475", "two months' rent", "one month's rent"], "answer": 1 },
+        { "q": "Which animal lives in the house in Deventer? Answer in Dutch.", "accept": ["een kat", "kat", "de kat"] }
+      ]
+    },
+    {
+      "id": "a2-03-t2",
+      "title": "My new address",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Onderwerp: Mijn nieuwe adres", "en": "Subject: My new address" },
+          { "x": "Hoi allemaal,", "en": "Hi everyone," },
+          { "x": "Ik ben verhuisd! Sinds zaterdag woon ik in Utrecht.", "en": "I've moved! I've been living in Utrecht since Saturday." },
+          { "x": "Ik heb een klein appartement op de derde verdieping, met een balkon.", "en": "I have a small flat on the third floor, with a balcony." },
+          { "x": "Mijn nieuwe postcode is 3531 KP en mijn huisnummer is 14. Mijn bel is de bovenste.", "en": "My new postcode is 3531 KP and my house number is 14. My bell is the top one." }
+        ],
+        [
+          { "x": "Er is veel veranderd.", "en": "A lot has changed." },
+          { "x": "Ik fiets nu twintig minuten naar mijn werk, en ik kook voor één persoon. Dat is nog raar.", "en": "I now cycle twenty minutes to work, and I cook for one person. That still feels strange." },
+          { "x": "De buren zijn vriendelijk.", "en": "The neighbours are friendly." },
+          { "x": "De buurvrouw van de tweede verdieping heeft me op de eerste dag koffie gebracht.", "en": "The neighbour from the second floor brought me coffee on the first day." },
+          { "x": "Mijn adres heb ik al doorgegeven aan de gemeente, de bank en mijn werk.", "en": "I've already given my address to the gemeente, the bank and work." },
+          { "x": "Het internet doet het nog niet. Bellen kan wel!", "en": "The internet isn't working yet. You can ring me though!" }
+        ],
+        [
+          { "x": "Over twee weken geef ik op zaterdagmiddag een klein feest.", "en": "In two weeks I'm having a small party on Saturday afternoon." },
+          { "x": "Kom je ook? Neem geen cadeau mee, maar wel een stoel. Ik heb maar twee stoelen.", "en": "Are you coming too? Don't bring a present, but do bring a chair. I've only got two chairs." },
+          { "x": "Groetjes, Samir", "en": "Love, Samir" },
+          { "x": "PS Willemien, ik mis de Appelstraat nu al.", "en": "PS Willemien, I already miss the Appelstraat." }
+        ]
+      ],
+      "gloss": [
+        { "x": "het onderwerp", "en": "subject (of an email)" },
+        { "x": "het huisnummer", "en": "house number" },
+        { "x": "de bel", "en": "doorbell" },
+        { "x": "bovenste", "en": "top" },
+        { "x": "de persoon", "en": "person" },
+        { "x": "de buurvrouw", "en": "neighbour (woman)" },
+        { "x": "het doen", "en": "to work (of a machine)" },
+        { "x": "over twee weken", "en": "in two weeks' time" },
+        { "x": "missen", "en": "to miss" }
+      ],
+      "questions": [
+        { "q": "Since when has Samir lived in Utrecht?", "options": ["since Saturday", "since last month", "since 1 June"], "answer": 0 },
+        { "q": "What is Samir's new postcode?", "options": ["3513 KP", "3531 KP", "3531 PK"], "answer": 1 },
+        { "q": "What still feels strange to Samir?", "options": ["cycling to work", "cooking for one person", "living on the third floor"], "answer": 1 },
+        { "q": "What did the neighbour do on the first day?", "options": ["She helped him carry boxes.", "She rang his bell at night.", "She brought him coffee."], "answer": 2 },
+        { "q": "Who has Samir given his new address to?", "options": ["the gemeente, the bank and work", "only the gemeente", "his landlord"], "answer": 0 },
+        { "q": "Why should guests bring a chair?", "options": ["The party is outside.", "He only has two chairs.", "His chairs are broken."], "answer": 1 },
+        { "q": "What isn't working yet? Answer in Dutch.", "accept": ["het internet", "internet"] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-03-h1",
+      "title": "Two phone calls",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Samir rings the gemeente in Utrecht, then Clare in Deventer",
+      "paras": [
+        [
+          { "x": "Gemeente Utrecht, goedemiddag.", "en": "Utrecht council, good afternoon.", "s": "Medewerker" },
+          { "x": "Goedemiddag, u spreekt met Samir Bakkali. Ik ben naar Utrecht verhuisd en ik wil mijn verhuizing doorgeven.", "en": "Good afternoon, this is Samir Bakkali. I've moved to Utrecht and I'd like to report my move.", "s": "Samir" },
+          { "x": "Dat kan. Wanneer bent u verhuisd?", "en": "That's fine. When did you move?", "s": "Medewerker" },
+          { "x": "Op 27 juni. Moet ik het in Deventer ook doorgeven?", "en": "On 27 June. Do I have to report it in Deventer too?", "s": "Samir" },
+          { "x": "Nee, dat hoeft niet. U geeft het alleen door aan de gemeente waar u nu woont.", "en": "No, you don't need to. You only report it to the gemeente where you live now.", "s": "Medewerker" },
+          { "x": "Wat is uw nieuwe postcode?", "en": "What's your new postcode?", "s": "Medewerker" },
+          { "x": "Drie vijf drie één, K van Karel, P van Pieter. Huisnummer veertien.", "en": "Three five three one, K for Karel, P for Pieter. House number fourteen.", "s": "Samir" },
+          { "x": "Dank u. Het makkelijkst geeft u uw verhuizing online door, op onze website. Daarvoor heeft u DigiD nodig.", "en": "Thank you. The easiest way is to report your move online, on our website. You need DigiD for that.", "s": "Medewerker" },
+          { "x": "Dat heb ik. Dan doe ik het vanavond.", "en": "I've got that. Then I'll do it this evening.", "s": "Samir" }
+        ],
+        [
+          { "x": "Met Clare.", "en": "Clare speaking.", "s": "Clare" },
+          { "x": "Hoi Clare, met Samir. Zeg, staat er nog een doos van mij in de gang?", "en": "Hi Clare, it's Samir. Listen, is there still a box of mine in the hall?", "s": "Samir" },
+          { "x": "Ja, een kleine doos met boeken. Die staat bij de trap.", "en": "Yes, a small box of books. It's by the stairs.", "s": "Clare" },
+          { "x": "Die ben ik vergeten! Kun je die met de post sturen?", "en": "I forgot that one! Can you send it by post?", "s": "Samir" },
+          { "x": "Nee joh, dat is veel te duur. Ik kom zaterdag naar Utrecht, met de trein van tien uur. Dan neem ik die mee.", "en": "No, that's far too expensive. I'm coming to Utrecht on Saturday, on the ten o'clock train. I'll bring it then.", "s": "Clare" }
+        ]
+      ],
+      "gloss": [
+        { "x": "het hoeft niet", "en": "you don't need to" },
+        { "x": "K van Karel", "en": "K for Karel (spelling a letter)" },
+        { "x": "het makkelijkst", "en": "the easiest way" },
+        { "x": "online", "en": "online" },
+        { "x": "de website", "en": "website" },
+        { "x": "DigiD", "en": "the Dutch government's online login" },
+        { "x": "zeg", "en": "listen, say" },
+        { "x": "sturen", "en": "to send" },
+        { "x": "joh", "en": "(friendly word, to a friend)" }
+      ],
+      "questions": [
+        { "q": "Why does Samir ring the gemeente?", "options": ["to report his move", "to ask about a parking permit", "to make an appointment"], "answer": 0 },
+        { "q": "When did Samir move? Answer in Dutch.", "accept": ["27 juni", "op 27 juni", "zevenentwintig juni", "op zevenentwintig juni"] },
+        { "q": "Does he have to report the move in Deventer too?", "options": ["Yes, the same day.", "No, only in Utrecht.", "Yes, within a week."], "answer": 1 },
+        { "q": "What is his new postcode?", "options": ["3531 PK", "3513 KP", "3531 KP"], "answer": 2 },
+        { "q": "What is the easiest way to report the move?", "options": ["online, on the website", "at the desk", "by post"], "answer": 0 },
+        { "q": "What has Samir forgotten in Deventer?", "options": ["his bike", "a small box of books", "a lamp"], "answer": 1 },
+        { "q": "Where is it?", "options": ["in his old room", "in the kitchen", "by the stairs"], "answer": 2 },
+        { "q": "How will the box get to Utrecht?", "options": ["by post", "Clare will bring it on Saturday.", "Samir will fetch it."], "answer": 1 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-03-d1",
+      "title": "Hebben or zijn",
+      "lines": [
+        { "x": "Samir is in juni naar Utrecht verhuisd.", "en": "Samir moved to Utrecht in June." },
+        { "x": "We hebben de hele ochtend dozen ingepakt.", "en": "We packed boxes all morning." },
+        { "x": "Ik ben gisteren naar Zwolle gefietst.", "en": "Yesterday I cycled to Zwolle." },
+        { "x": "Wat is er met de lamp gebeurd?", "en": "What has happened to the lamp?" },
+        { "x": "De verhuurder heeft de oude deur vervangen.", "en": "The landlord has replaced the old door." },
+        { "x": "Heb je de huur al betaald?", "en": "Have you paid the rent yet?" },
+        { "x": "Ze heeft ons alles verteld.", "en": "She has told us everything." },
+        { "x": "Ik heb je brief gisteren ontvangen.", "en": "I received your letter yesterday." },
+        { "x": "Mijn oude straat is erg veranderd.", "en": "My old street has changed a lot." },
+        { "x": "De kat is twee keer verdwenen.", "en": "The cat has disappeared twice." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-03-tr1",
+      "title": "Moving day",
+      "intro": "Clare writes in her diary on Saturday evening. Give the news in the perfect, then tell the day in the past. De trap op: up the stairs. Het bord (borden): plate.",
+      "lines": [
+        { "en": "Today Samir moved to Utrecht.", "x": "Vandaag is Samir naar Utrecht verhuisd.", "alts": ["Samir is vandaag naar Utrecht verhuisd."] },
+        { "en": "At eight o'clock we packed the last boxes.", "x": "Om acht uur pakten we de laatste dozen in.", "alts": ["We pakten om acht uur de laatste dozen in."] },
+        { "en": "Joost drove the van to Utrecht.", "x": "Joost reed het busje naar Utrecht.", "alts": ["Joost reed met het busje naar Utrecht."] },
+        { "en": "There was no lift, so we carried everything up the stairs.", "x": "Er was geen lift, dus we droegen alles de trap op.", "alts": ["Er was geen lift, dus droegen we alles de trap op.", "Er was geen lift, dus we droegen alles naar boven.", "Er was geen lift, dus droegen we alles naar boven."] },
+        { "en": "A box fell and two plates broke.", "x": "Een doos viel en twee borden braken.", "alts": ["Er viel een doos en er braken twee borden.", "Er viel een doos en twee borden braken."] },
+        { "en": "In the evening we ate pizza on the floor.", "x": "'s Avonds aten we pizza op de vloer.", "alts": ["We aten 's avonds pizza op de vloer."] },
+        { "en": "Samir has a new home, but Willemien is sad.", "x": "Samir heeft een nieuw huis, maar Willemien is verdrietig.", "alts": ["Samir heeft een nieuw thuis, maar Willemien is verdrietig."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-03-b1",
+      "title": "My sister's new flat",
+      "sents": [
+        { "x": "Vorige maand is mijn zus naar een appartement in Zwolle verhuisd.", "en": "Last month my sister moved to a flat in Zwolle." },
+        { "x": "Het ligt op de vierde verdieping, en gelukkig is er een lift.", "en": "It's on the fourth floor, and luckily there's a lift." },
+        { "x": "De verhuurder heeft de oude verwarming vervangen.", "en": "The landlord has replaced the old heating." },
+        { "x": "Maar de huur is ook gestegen: ze betaalt nu €980 per maand.", "en": "But the rent has gone up too: she now pays €980 a month." },
+        { "x": "Haar kat vindt het nieuwe huis niet leuk.", "en": "Her cat doesn't like the new home." },
+        { "x": "Hij is al twee keer verdwenen.", "en": "He has already disappeared twice." },
+        { "x": "De eerste keer zat hij bij de buren op het balkon, de tweede keer op zolder.", "en": "The first time he was on the neighbours' balcony, the second time in the attic." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-03-sc1",
+      "title": "A viewing",
+      "brief": "You're looking at a flat to rent. The landlord shows you round. Ask your questions. You say u to him.",
+      "turns": [
+        {
+          "npc": "Goedemiddag! Komt u voor het appartement?",
+          "npcEn": "Good afternoon! Are you here for the flat?",
+          "intent": "Say yes, and ask how much the rent is.",
+          "accept": ["Ja. Hoeveel is de huur?", "Ja, goedemiddag. Wat is de huur?", "Ja. Hoeveel is de huur per maand?"],
+          "require": [
+            { "label": "say yes", "type": "regex", "pattern": "\\bja\\b" },
+            { "label": "ask about the rent", "type": "regex", "pattern": "huur" },
+            { "type": "question", "label": "ask a question, with its question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "De huur is €1.050 per maand.",
+          "npcEn": "The rent is €1,050 a month.",
+          "intent": "Ask if that includes gas and electricity.",
+          "accept": ["Is dat inclusief gas en licht?", "Is dat inclusief energie?", "Is dat inclusief gas en licht, of exclusief?"],
+          "require": [
+            { "label": "inclusief or exclusief", "type": "regex", "pattern": "inclusief|exclusief" },
+            { "type": "question", "label": "ask a question, with its question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Nee, dat is exclusief. En de borg is één maand huur.",
+          "npcEn": "No, that's not included. And the deposit is one month's rent.",
+          "intent": "Ask which floor the flat is on, and if there's a lift.",
+          "accept": ["Op welke verdieping is het? Is er een lift?", "Op welke verdieping ligt het appartement? En is er een lift?", "Is er een lift? Op welke verdieping is het?"],
+          "require": [
+            { "label": "which floor", "type": "regex", "pattern": "verdieping" },
+            { "label": "a lift", "type": "regex", "pattern": "\\blift\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Op de tweede verdieping. Een lift is er niet, maar de trap is breed.",
+          "npcEn": "On the second floor. There's no lift, but the stairs are wide.",
+          "intent": "Ask if the heating is new.",
+          "accept": ["Is de verwarming nieuw?", "En de verwarming, is die nieuw?", "Is de verwarming nieuw of oud?"],
+          "require": [
+            { "label": "the heating", "type": "regex", "pattern": "verwarming" },
+            { "type": "question", "label": "ask a question, with its question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Ja, die hebben we vorig jaar vervangen.",
+          "npcEn": "Yes, we replaced it last year.",
+          "intent": "Ask when you can move in.",
+          "accept": ["Wanneer kan ik verhuizen?", "Vanaf wanneer is het appartement vrij?", "Wanneer begint het contract?"],
+          "require": [
+            { "label": "ask when", "type": "regex", "pattern": "wanneer" },
+            { "type": "question", "label": "ask a question, with its question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Het contract begint op 1 september. Wat denkt u?",
+          "npcEn": "The contract starts on 1 September. What do you think?",
+          "intent": "Thank him, say you don't know yet, and that you'll ring him tomorrow.",
+          "accept": ["Dank u wel. Ik weet het nog niet. Ik bel u morgen.", "Bedankt. Ik weet het nog niet, maar ik bel u morgen.", "Dank u. Ik weet het nog niet. Morgen bel ik u."],
+          "require": [
+            { "label": "thank him", "type": "regex", "pattern": "dank|bedankt" },
+            { "label": "you don't know yet", "type": "regex", "pattern": "weet het nog niet|weet nog niet" },
+            { "label": "ring tomorrow", "type": "regex", "pattern": "morgen" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-03-k1",
+      "title": "Houses and moving",
+      "brief": "Answer in two or three sentences.",
+      "prompts": [
+        {
+          "x": "Waar woon je nu, en sinds wanneer?",
+          "en": "Where do you live now, and since when?",
+          "s": "Samir",
+          "hints": ["Ik woon in ...", "Ik woon daar al ... jaar.", "sinds 2020"],
+          "model": [
+            { "x": "Ik woon in een appartement in Leeds.", "en": "I live in a flat in Leeds." },
+            { "x": "Ik woon daar al vier jaar.", "en": "I've lived there for four years." }
+          ]
+        },
+        {
+          "x": "Hoe vaak ben je verhuisd?",
+          "en": "How many times have you moved?",
+          "s": "Willemien",
+          "hints": ["Ik ben ... keer verhuisd.", "De laatste keer ..."],
+          "model": [
+            { "x": "Ik ben vijf keer verhuisd.", "en": "I've moved five times." },
+            { "x": "De laatste keer was in 2022, naar een groter huis.", "en": "The last time was in 2022, to a bigger house." }
+          ]
+        },
+        {
+          "x": "Wat is er veranderd in je straat of je stad?",
+          "en": "What has changed in your street or your town?",
+          "s": "Samir",
+          "hints": ["Er is ... gekomen.", "... is verdwenen."],
+          "model": [
+            { "x": "Er is een nieuwe supermarkt gekomen.", "en": "A new supermarket has opened." },
+            { "x": "En de oude bakker is verdwenen.", "en": "And the old baker's has gone." }
+          ]
+        },
+        {
+          "x": "Vertel eens over je huis.",
+          "en": "Tell me about your house or flat.",
+          "s": "Willemien",
+          "hints": ["Ik woon in ...", "beneden, boven, op zolder", "de woonkamer, de slaapkamer"],
+          "model": [
+            { "x": "Ik woon in een rijtjeshuis met een kleine tuin.", "en": "I live in a terraced house with a small garden." },
+            { "x": "Beneden is de woonkamer, boven zijn twee slaapkamers en op zolder werk ik.", "en": "Downstairs is the living room, upstairs there are two bedrooms and I work in the attic." }
+          ]
+        },
+        {
+          "x": "Wat vind je het beste en het slechtste aan je huis?",
+          "en": "What's the best and the worst thing about your house?",
+          "s": "Samir",
+          "hints": ["Het beste is ...", "Het slechtste is ...", "want ..."],
+          "model": [
+            { "x": "Het beste is de tuin, want daar zit ik in de zomer elke avond.", "en": "The best thing is the garden, because I sit there every evening in summer." },
+            { "x": "Het slechtste is de verwarming. Die is oud, en het huis is vaak koud.", "en": "The worst thing is the heating. It's old, and the house is often cold." }
+          ]
+        },
+        {
+          "x": "Hoe ging je laatste verhuizing?",
+          "en": "How did your last move go?",
+          "s": "Willemien",
+          "hints": ["Mijn vrienden hebben ...", "We hebben ... gehuurd.", "... is gebroken."],
+          "model": [
+            { "x": "Mijn vrienden hebben geholpen, en we hebben alles in één dag gedaan.", "en": "My friends helped, and we did everything in one day." },
+            { "x": "Maar onderweg is een spiegel gebroken.", "en": "But on the way a mirror broke." }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Ask a friend if he has moved yet.",
+          "hints": ["Ben je ...?"],
+          "model": [
+            { "x": "Ben je al verhuisd?", "en": "Have you moved yet?" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-03-w1",
+      "title": "I've moved",
+      "prompt": "Write an email to a friend: you've moved, your new address, one thing that is better and one thing that is worse. Give a reason with want or omdat. 40 to 70 words.",
+      "minWords": 40,
+      "maxWords": 70,
+      "plan": ["Hoi ...,", "Ik ben verhuisd!", "Your new address", "One thing better, one thing worse, with want or omdat", "Groetjes"],
+      "checks": [
+        { "label": "At least 40 words", "type": "minWords", "n": 40 },
+        { "label": "Ik ben verhuisd", "type": "regex", "pattern": "\\b(ben|zijn)\\b[\\s\\S]*verhuisd" },
+        { "label": "Your new address", "type": "regex", "pattern": "adres|\\d{4} ?[a-z]{2}" },
+        { "label": "Better and worse", "type": "regex", "pattern": "beter|groter|mooier|fijner|leuker|slechter|kleiner|duurder|minder|meer|niet zo" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Hoi Tim, ik ben verhuisd! Mijn nieuwe adres is Beukenlaan 7, 7312 AB Apeldoorn. Het huis is groter dan mijn oude appartement en ik heb nu een tuin. Maar ik fiets nu veertig minuten naar mijn werk, en dat vind ik minder leuk, want het regent vaak. Groetjes, Sara"
+    },
+    {
+      "id": "a2-03-w2",
+      "title": "To the landlord",
+      "prompt": "You've moved into a flat. Write an email to your landlord: you've moved in, two things in the flat are broken or missing, and a question about the meter reading. Give a reason with want or omdat. 60 to 90 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["Beste meneer ... or Beste mevrouw ...,", "You've moved in: when", "Two things broken or missing", "A question about the meter reading", "A reason with want or omdat", "Met vriendelijke groet"],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "A polite start and end", "type": "regex", "pattern": "^\\s*(beste|geachte)\\b[\\s\\S]*(vriendelijke groet|hartelijke groet)" },
+        { "label": "Something broken or missing", "type": "regex", "pattern": "kapot|werkt niet|doet het niet|ontbreekt|mist|geen|gebroken" },
+        { "label": "A question about the meter reading", "type": "regex", "pattern": "meterstand[\\s\\S]*\\?|\\?[\\s\\S]*meterstand" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Beste meneer De Vries, sinds zaterdag woon ik in het appartement aan de Beukenlaan. Het is mooi en licht, maar er zijn twee problemen. De verwarming in de slaapkamer doet het niet, en dat is vervelend, want 's nachts is het al koud. In de badkamer is de lamp kapot. Kunt u iemand sturen? Ik heb ook een vraag: moet ik de meterstand aan u doorgeven of aan het energiebedrijf? Met vriendelijke groet, Sara Jansen"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "\"We've walked to the beach\": which one?", "options": ["We hebben naar het strand gelopen.", "We zijn naar het strand gelopen.", "We zijn gelopen naar het strand."], "answer": 1, "why": "A goal: zijn.", "lesson": "a2-03-l1" },
+    { "kind": "choose", "q": "What happened to her grandmother last year?", "x": "Mijn oma is vorig jaar gestorven.", "options": ["She moved.", "She got married.", "She died."], "answer": 2, "why": "Gestorven = died.", "lesson": "a2-03-l1" },
+    { "kind": "gap", "q": "Ze ___ in 2015 getrouwd. (hebben or zijn)", "x": "zijn", "en": "They got married in 2015.", "why": "Trouwen takes zijn.", "lesson": "a2-03-l1" },
+    { "kind": "gap", "q": "Ik ___ vandaag veel gefietst. (hebben or zijn)", "x": "heb", "en": "I've cycled a lot today.", "why": "No goal: hebben.", "lesson": "a2-03-l1" },
+    { "kind": "type", "en": "Has the train already left?", "x": "Is de trein al vertrokken?", "why": "Vertrekken takes zijn.", "lesson": "a2-03-l1" },
+    { "kind": "fix", "bad": "Ik heb twee weken in Spanje gebleven.", "x": "Ik ben twee weken in Spanje gebleven.", "en": "I stayed in Spain for two weeks.", "why": "Blijven takes zijn.", "lesson": "a2-03-l1" },
+    { "kind": "order", "en": "The children have grown a lot.", "x": "De kinderen zijn erg gegroeid.", "chips": ["de", "kinderen", "zijn", "erg", "gegroeid"], "why": "Groeien takes zijn.", "lesson": "a2-03-l1" },
+    { "kind": "choose", "q": "\"Have you ordered the pizza?\": which one?", "options": ["Heb je de pizza gebesteld?", "Heb je de pizza besteld?", "Heb je de pizza bestelt?"], "answer": 1, "why": "No ge- with be-, and a d.", "lesson": "a2-03-l2" },
+    { "kind": "choose", "q": "What has happened to the table?", "x": "Joost heeft de tafel beschadigd.", "options": ["It has been damaged.", "It has been sold.", "It has been moved."], "answer": 0, "why": "Beschadigd = damaged.", "lesson": "a2-03-l2" },
+    { "kind": "gap", "q": "Hebben jullie de nieuwe sleutels ___? (ontvangen)", "x": "ontvangen", "en": "Have you received the new keys?", "why": "No ge- with ont-.", "lesson": "a2-03-l2" },
+    { "kind": "gap", "q": "De buurman heeft ons met de kast ___. (helpen)", "x": "geholpen", "en": "The neighbour helped us with the cupboard.", "why": "Helpen is strong: geholpen.", "lesson": "a2-03-l2" },
+    { "kind": "fix", "bad": "Wat is er gisteren gebeurt?", "x": "Wat is er gisteren gebeurd?", "en": "What happened yesterday?", "why": "Gebeurde, so gebeurd.", "lesson": "a2-03-l2" },
+    { "kind": "type", "en": "We've packed the boxes.", "x": "We hebben de dozen ingepakt.", "why": "Separable: ge- in the middle.", "lesson": "a2-03-l2" },
+    { "kind": "choose", "q": "Where does she live from 1 October?", "x": "Per 1 oktober woon ik in Arnhem.", "options": ["in Utrecht", "in Arnhem", "she doesn't know yet"], "answer": 1, "why": "Per 1 oktober = from 1 October.", "lesson": "a2-03-l3" },
+    { "kind": "choose", "q": "You're writing to the gemeente. How do you end the email?", "options": ["Groetjes en tot snel!", "Met vriendelijke groet,", "Doei!"], "answer": 1, "why": "Polite: Met vriendelijke groet.", "lesson": "a2-03-l3" },
+    { "kind": "gap", "q": "Ik heb mijn verhuizing al ___. (doorgeven)", "x": "doorgegeven", "en": "I've already reported my move.", "why": "Separable: ge- in the middle.", "lesson": "a2-03-l3" },
+    { "kind": "type", "en": "How much is the deposit?", "x": "Hoeveel is de borg?", "alts": ["Wat is de borg?", "Hoe hoog is de borg?"], "why": "De borg = the deposit.", "lesson": "a2-03-l3" },
+    { "kind": "type", "en": "I've cancelled my subscription.", "x": "Ik heb mijn abonnement opgezegd.", "why": "Opzeggen, opgezegd.", "lesson": "a2-03-l3" },
+    { "kind": "order", "en": "The rent is €800 a month.", "x": "De huur is €800 per maand.", "chips": ["de", "huur", "is", "€800", "per", "maand"], "why": "Per maand = a month.", "lesson": "a2-03-l3" },
+    { "kind": "type", "en": "Have you moved yet? (formal)", "x": "Bent u al verhuisd?", "why": "Verhuizen takes zijn: bent u.", "lesson": "a2-03-l3" }
+  ]
+}

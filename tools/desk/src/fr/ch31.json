@@ -1,0 +1,1009 @@
+{
+  "id": "b1-03",
+  "band": "B1",
+  "n": 3,
+  "title": "If things were different",
+  "goal": "Imagine with si + imperfect + conditional, suggest with et si on, talk about money, the bank and a budget, and keep si and s'y apart.",
+  "canDo": [
+    "say what would happen if things were different: si j'avais le temps, je viendrais",
+    "use the three kinds of si sentence you know: si + present, si + imperfect, même si",
+    "suggest with et si on + imperfect, and answer",
+    "talk about an account, a loan, a budget and paying",
+    "write si and s'y correctly"
+  ],
+  "lessons": [
+    {
+      "id": "b1-03-l1",
+      "title": "If I had the money: si + imperfect",
+      "canDo": "imagine what would happen if things were different: si j'avais l'argent, j'achèterais la boutique",
+      "intro": "To imagine what isn't true now, or isn't likely, French uses si + imperfect, then the conditional. The imperfect here is about now, not the past.",
+      "words": [
+        { "x": "gagner au loto", "en": "to win the lottery" },
+        { "x": "riche", "en": "rich" },
+        { "x": "pauvre", "en": "poor" },
+        { "x": "aisé / aisée", "en": "well off" },
+        { "x": "une somme", "en": "a sum" },
+        { "x": "une économie / des économies", "en": "a saving / savings" },
+        { "x": "faire des économies", "en": "to save money" },
+        { "x": "épargner", "en": "to save (money)" },
+        { "x": "dépenser", "en": "to spend (money)" },
+        { "x": "une dépense", "en": "an expense" },
+        { "x": "un revenu", "en": "an income" },
+        { "x": "les moyens (m)", "en": "the means (avoir les moyens de: to be able to afford to)" },
+        { "x": "une dette", "en": "a debt" },
+        { "x": "endetté / endettée", "en": "in debt" },
+        { "x": "le risque", "en": "the risk" },
+        { "x": "risquer de (+ inf)", "en": "to risk, to be likely to" },
+        { "x": "dépendre de", "en": "to depend on" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Form" },
+        { "t": "table", "head": ["si + imperfect", "conditional", "In English"], "rows": [
+          ["Si j'avais 120 000 euros,", "j'achèterais la boutique.", "If I had 120,000 euros, I'd buy the shop."],
+          ["Si Claire vendait,", "elle partirait à Nantes.", "If Claire sold, she'd go to Nantes."],
+          ["Si on ne travaillait pas,", "on irait à Lyon.", "If we weren't working, we'd go to Lyon."],
+          ["Si j'étais riche,", "je ne travaillerais plus.", "If I were rich, I wouldn't work any more."],
+          ["Si tu avais le temps,", "tu viendrais ?", "If you had time, would you come?"]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "The two halves can swap: <i>J'achèterais la boutique si j'avais l'argent.</i> After <i>si</i>, never the conditional. <i>Si j'étais toi</i> and <i>si j'étais à ta place</i> mean if I were you." },
+        { "t": "h", "text": "Possible or imagined" },
+        { "t": "table", "head": ["French", "In English", "Said when"], "rows": [
+          ["Si je gagne au loto, je partirai.", "If I win the lottery, I'll go away.", "I play every week: it could happen."],
+          ["Si je gagnais au loto, je partirais.", "If I won the lottery, I'd go away.", "I never play: I'm imagining it."],
+          ["S'il pleut demain, on restera ici.", "If it rains tomorrow, we'll stay here.", "Rain is possible."],
+          ["Si tu as le temps, viens.", "If you've got time, come.", "You may have time."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "What is possible: <i>si</i> + present, then the future, the present or a command. What you imagine: <i>si</i> + imperfect, then the conditional." },
+        { "t": "h", "text": "s'il, même si, questions" },
+        { "t": "list", "items": [
+          "<i>Si</i> becomes <i>s'</i> before <i>il</i> and <i>ils</i> only: <i>s'il vient, s'ils viennent</i>, but <i>si elle vient, si on vient</i>.",
+          "<i>Même si</i> (even if) takes the same tenses as <i>si</i>: <i>Même si j'avais l'argent, je ne partirais pas. Même s'il pleut, on ira.</i>",
+          "<i>Qu'est-ce que tu ferais si tu perdais ton travail ?</i>: What would you do if you lost your job? In writing: <i>Que ferais-tu si ...</i>"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Si nous avions les moyens, nous achèterions un appartement.", "en": "If we could afford it, we'd buy a flat." },
+          { "x": "Si je dépensais moins, je ferais des économies.", "en": "If I spent less, I'd save money." },
+          { "x": "Même s'il était riche, il ne changerait pas de vie.", "en": "Even if he were rich, he wouldn't change his way of life." },
+          { "x": "Qu'est-ce que vous feriez si vous gagniez au loto ?", "en": "What would you do if you won the lottery?" },
+          { "x": "Si elle avait moins de dettes, elle dormirait mieux.", "en": "If she had fewer debts, she'd sleep better." },
+          { "x": "Ça dépend de la somme : je ne risquerais pas tout mon argent.", "en": "It depends on the sum: I wouldn't risk all my money." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Si j'aurais l'argent</i> is wrong: <i>Si j'avais l'argent.</i><br><i>Si il vient</i> is wrong: <i>S'il vient.</i><br><i>Si je gagnerai</i> is wrong: <i>Si je gagne.</i>" }
+      ],
+      "rules": [
+        "si + imperfect, then the conditional: Si j'avais le temps, je viendrais.",
+        "si + present, then future, present or command: S'il pleut demain, on restera ici.",
+        "Never the future or the conditional after si.",
+        "s'il, s'ils; but si elle, si on",
+        "même si: the same tenses as si"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Is he rich?", "x": "Si j'étais riche, je ne travaillerais plus.", "options": ["Yes, he has stopped working.", "No: he's imagining it.", "He was rich before."], "answer": 1, "why": "Si + imperfect: he's imagining it." },
+            { "q": "Si j'___ le temps, je viendrais.", "options": ["aurais", "aurai", "avais"], "answer": 2, "why": "Si + imperfect, never the conditional." },
+            { "q": "Will it rain tomorrow?", "x": "S'il pleut demain, on restera à la maison.", "options": ["Perhaps: they'll stay in if it does.", "No: they're imagining it.", "It rained yesterday."], "answer": 0, "why": "Si + present: it's possible." },
+            { "q": "Has Marc got the money?", "x": "Même si Marc avait l'argent, il n'achèterait pas cette voiture.", "options": ["Yes, and he'll buy the car.", "No, and he wouldn't buy that car anyway.", "No, so he's saving up."], "answer": 1, "why": "Même si + imperfect: even if he had it, he wouldn't buy it." },
+            { "q": "If he comes, call me.", "options": ["S'il vient, appelle-moi.", "Si il vient, appelle-moi.", "S'il viendra, appelle-moi."], "answer": 0, "why": "S'il, and the present after si." },
+            { "q": "What would you do if you lost your job? (to a friend)", "options": ["Qu'est-ce que tu fais si tu perdais ton travail ?", "Qu'est-ce que tu ferais si tu perdrais ton travail ?", "Qu'est-ce que tu ferais si tu perdais ton travail ?"], "answer": 2, "why": "Si + imperfect, then the conditional." },
+            { "q": "What does she mean?", "x": "Si j'étais toi, je ferais des économies.", "options": ["She'd save money if she were you.", "She has saved money.", "She'd like your money."], "answer": 0, "why": "Si j'étais toi = if I were you." },
+            { "q": "Even if it rains, we'll go.", "options": ["Même s'il pleuvrait, on ira.", "Même s'il pleuvra, on ira.", "Même s'il pleut, on ira."], "answer": 2, "why": "Même si + present, as si." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "si + imperfect",
+          "help": "Write the verb in brackets in the imperfect or the conditional.",
+          "items": [
+            { "q": "Si j'___ plus d'argent, je voyagerais. (avoir)", "x": "avais", "en": "If I had more money, I'd travel.", "why": "After si: the imperfect." },
+            { "q": "Si nous habitions à la campagne, nous ___ moins. (dépenser)", "x": "dépenserions", "en": "If we lived in the country, we'd spend less.", "why": "The other half: the conditional." },
+            { "q": "Si tu ___ moins, tu ferais des économies. (sortir)", "x": "sortais", "en": "If you went out less, you'd save money.", "why": "After si: the imperfect." },
+            { "q": "Ils ___ une maison s'ils avaient les moyens. (acheter)", "x": "achèteraient", "en": "They'd buy a house if they could afford it.", "why": "The other half: the conditional, with è." },
+            { "q": "S'il ___ beau, on irait au lac. (faire)", "x": "faisait", "en": "If the weather were fine, we'd go to the lake.", "why": "After si: the imperfect." },
+            { "q": "Si elle n'avait pas de dettes, elle ___ plus tranquille. (être)", "x": "serait", "en": "If she had no debts, she'd be calmer.", "why": "The other half: the conditional." },
+            { "q": "Même si j'___ riche, je garderais mon travail. (être)", "x": "étais", "en": "Even if I were rich, I'd keep my job.", "why": "Même si + imperfect." },
+            { "q": "Qu'est-ce que vous ___ si vous gagniez au loto ? (faire)", "x": "feriez", "en": "What would you do if you won the lottery?", "why": "The other half: the conditional." },
+            { "q": "Si on ___ le train, ça coûterait moins cher. (prendre)", "x": "prenait", "en": "If we took the train, it would cost less.", "why": "After si: the imperfect." },
+            { "q": "Si j'___ toi, j'épargnerais un peu chaque mois. (être)", "x": "étais", "en": "If I were you, I'd save a little every month.", "why": "Si j'étais toi = if I were you." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "If I had the money, I'd buy the shop.", "x": "Si j'avais l'argent, j'achèterais la boutique.", "alts": ["J'achèterais la boutique si j'avais l'argent.", "Si j'avais l'argent, j'achèterais le magasin.", "J'achèterais le magasin si j'avais l'argent."], "why": "Si + imperfect, then the conditional." },
+            { "en": "If it rains tomorrow, we'll stay here.", "x": "S'il pleut demain, on restera ici.", "alts": ["S'il pleut demain, nous resterons ici.", "On restera ici s'il pleut demain.", "Nous resterons ici s'il pleut demain."], "why": "Possible: si + present, then the future." },
+            { "en": "Even if I were rich, I would work.", "x": "Même si j'étais riche, je travaillerais.", "alts": ["Je travaillerais même si j'étais riche."], "why": "Même si + imperfect, then the conditional." },
+            { "en": "What would you do if you won the lottery? (to a friend)", "x": "Qu'est-ce que tu ferais si tu gagnais au loto ?", "alts": ["Que ferais-tu si tu gagnais au loto ?", "Tu ferais quoi si tu gagnais au loto ?", "Si tu gagnais au loto, qu'est-ce que tu ferais ?", "Si tu gagnais au loto, tu ferais quoi ?"], "why": "Si + imperfect, then the conditional." },
+            { "en": "If she spent less, she would save money.", "x": "Si elle dépensait moins, elle ferait des économies.", "alts": ["Si elle dépensait moins, elle économiserait de l'argent.", "Si elle dépensait moins, elle épargnerait de l'argent.", "Elle ferait des économies si elle dépensait moins."], "why": "Si elle: no elision." },
+            { "en": "If they came, we'd be happy.", "x": "S'ils venaient, nous serions contents.", "alts": ["S'ils venaient, on serait contents.", "S'ils venaient, nous serions heureux.", "S'ils venaient, on serait heureux.", "S'ils venaient, nous serions contentes.", "S'ils venaient, on serait contentes.", "S'ils venaient, on serait content."], "why": "S'ils, with an apostrophe." },
+            { "en": "It depends on the price.", "x": "Ça dépend du prix.", "alts": ["Cela dépend du prix."], "why": "Dépendre de: de + le = du." },
+            { "en": "We can't afford to buy a car.", "x": "Nous n'avons pas les moyens d'acheter une voiture.", "alts": ["On n'a pas les moyens d'acheter une voiture."], "why": "Avoir les moyens de + infinitive." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Put it right",
+          "help": "One mistake in each line.",
+          "items": [
+            { "bad": "Si j'aurais le temps, je viendrais.", "x": "Si j'avais le temps, je viendrais.", "en": "If I had time, I'd come.", "why": "After si: the imperfect, never the conditional." },
+            { "bad": "Si il fait beau, on ira à la plage.", "x": "S'il fait beau, on ira à la plage.", "en": "If the weather's fine, we'll go to the beach.", "why": "Si il becomes s'il." },
+            { "bad": "S'elle vient, je serai content.", "x": "Si elle vient, je serai content.", "alts": ["Si elle vient, je serai contente."], "en": "If she comes, I'll be happy.", "why": "Si elle: no elision." },
+            { "bad": "Si je gagnerai au loto, je partirai.", "x": "Si je gagne au loto, je partirai.", "en": "If I win the lottery, I'll go away.", "why": "Si + present, never the future." },
+            { "bad": "Si nous avions une voiture, nous allons à la mer.", "x": "Si nous avions une voiture, nous irions à la mer.", "en": "If we had a car, we'd go to the sea.", "why": "Si + imperfect, then the conditional." },
+            { "bad": "Ça dépend le temps.", "x": "Ça dépend du temps.", "en": "It depends on the weather.", "why": "Dépendre de: du temps." },
+            { "bad": "Même si il pleut, on sortira.", "x": "Même s'il pleut, on sortira.", "en": "Even if it rains, we'll go out.", "why": "Si il becomes s'il, after même too." },
+            { "bad": "Si j'étais toi, je dépenserai moins.", "x": "Si j'étais toi, je dépenserais moins.", "en": "If I were you, I'd spend less.", "why": "Would: the conditional, -rais." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Imagine you had a whole year free and enough money. Say what you would do and where you would go, and one thing you would not do, even if you could.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "si + imperfect: si j'avais", "type": "regex", "pattern": "(?<!\\p{L})(?:si\\s|s['’]ils?\\s)[^.!?]{0,30}?\\p{L}(?:ais|ait|ions|iez|aient)(?!\\p{L})", "flags": "iu" },
+                { "label": "The conditional", "type": "regex", "pattern": "(?<!\\p{L})\\p{L}+r(?:ais|ait|ions|iez|aient)(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Si j'avais une année libre et assez d'argent, je partirais en Amérique du Sud. Je voyagerais en bus et en train, et j'apprendrais l'espagnol. Je dépenserais peu : je dormirais chez l'habitant. Mais même si j'avais beaucoup d'argent, je ne prendrais pas l'avion tous les mois."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-03-l2",
+      "title": "What if we went? Suggestions, si and s'y",
+      "canDo": "suggest with et si on + imperfect, answer a suggestion, and write si or s'y",
+      "intro": "Et si + imperfect makes a suggestion: what if we ...? how about ...? Si has four meanings, and s'y sounds the same.",
+      "words": [
+        { "x": "une suggestion", "en": "a suggestion" },
+        { "x": "suggérer", "en": "to suggest" },
+        { "x": "une piste", "en": "a lead, a track" },
+        { "x": "un financement", "en": "funding" },
+        { "x": "un projet de financement", "en": "a funding plan" },
+        { "x": "une cagnotte", "en": "a kitty, a whip-round" },
+        { "x": "un don", "en": "a gift, a donation" },
+        { "x": "un donateur / une donatrice", "en": "a donor" },
+        { "x": "un soutien", "en": "support" },
+        { "x": "lancer un appel", "en": "to launch an appeal" },
+        { "x": "une association", "en": "an association, a society" },
+        { "x": "un / une bénévole", "en": "a volunteer" },
+        { "x": "participer à", "en": "to take part in" },
+        { "x": "collectif / collective", "en": "collective, shared" },
+        { "x": "une réunion", "en": "a meeting" },
+        { "x": "s'habituer à", "en": "to get used to" },
+        { "x": "s'attendre à", "en": "to expect" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Suggesting" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Et si on allait à Lyon ?", "What if we went to Lyon?"],
+          ["Et si tu demandais à Lucien ?", "How about asking Lucien?"],
+          ["Et si nous écrivions à la banque ?", "What if we wrote to the bank?"],
+          ["On pourrait lancer une cagnotte.", "We could start a kitty."],
+          ["Ça te dirait de venir à la réunion ?", "Would you like to come to the meeting?"],
+          ["Pourquoi ne pas vendre des parts ?", "Why not sell shares?"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Et si</i> + imperfect has no second half: it's a suggestion, not a condition. <i>Pourquoi ne pas</i> + infinitive is a suggestion too." },
+        { "t": "h", "text": "Answering" },
+        { "t": "list", "items": [
+          "<i>Bonne idée !</i>: Good idea!",
+          "<i>Pourquoi pas ?</i>: Why not?",
+          "<i>D'accord, allons-y.</i>: All right, let's do it.",
+          "<i>Je ne sais pas trop.</i>: I'm not sure.",
+          "<i>Ça ne me dit rien.</i>: I don't fancy it.",
+          "<i>Plutôt pas.</i>: I'd rather not."
+        ] },
+        { "t": "h", "text": "Four meanings of si" },
+        { "t": "table", "head": ["si", "Example", "In English"], "rows": [
+          ["if", "Si tu veux, je t'aide.", "If you like, I'll help you."],
+          ["whether", "Je ne sais pas si elle vient.", "I don't know whether she's coming."],
+          ["so (before an adjective or adverb)", "Elle est si gentille !", "She's so kind!"],
+          ["yes, after a negative question", "Tu ne viens pas ? Si, je viens !", "Aren't you coming? Yes, I am!"]
+        ], "targetCols": [1] },
+        { "t": "h", "text": "si or s'y" },
+        { "t": "p", "html": "<i>S'y</i> is <i>se</i> + <i>y</i>, with a reflexive verb. It sounds like <i>si</i>. Say the sentence with <i>je</i>: if it needs <i>m'y</i>, write <i>s'y</i>." },
+        { "t": "list", "items": [
+          "<i>Elle s'y intéresse.</i> (je m'y intéresse): She's interested in it.",
+          "<i>On s'y habitue.</i> (je m'y habitue): You get used to it.",
+          "<i>Il s'y est installé.</i> (je m'y suis installé): He settled there.",
+          "<i>Elle s'y attendait.</i> (je m'y attendais): She expected it."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Et si on lançait un appel aux lecteurs ?", "en": "What if we launched an appeal to readers?" },
+          { "x": "L'association cherche des bénévoles pour samedi.", "en": "The association is looking for volunteers for Saturday." },
+          { "x": "Tous les voisins ont participé à la cagnotte.", "en": "All the neighbours chipped in to the kitty." },
+          { "x": "Je ne m'attendais pas à un don si généreux.", "en": "I didn't expect such a generous donation." },
+          { "x": "La nouvelle salle est grande, mais on s'y habitue.", "en": "The new room is big, but you get used to it." },
+          { "x": "Il nous faudrait un vrai projet de financement.", "en": "We'd need a real funding plan." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Et si on va à Lyon ?</i> is wrong: <i>Et si on allait à Lyon ?</i><br><i>Elle si intéresse</i> is wrong: <i>Elle s'y intéresse.</i><br><i>Tu ne viens pas ? Oui, je viens</i> is wrong: <i>Si, je viens.</i>" }
+      ],
+      "rules": [
+        "Et si + imperfect: a suggestion. Et si on allait à Lyon ?",
+        "Bonne idée ! Pourquoi pas ? Ça ne me dit rien. Plutôt pas.",
+        "si: if, whether, so, and yes after a negative question",
+        "s'y = se + y: elle s'y intéresse (je m'y intéresse)"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What does Paul suggest?", "x": "Et si on allait au cinéma ce soir ?", "options": ["He went to the cinema.", "Going to the cinema tonight", "He'll go to the cinema alone."], "answer": 1, "why": "Et si on allait = what if we went." },
+            { "q": "You suggest a walk to a friend. Does she want to go?", "x": "Ça ne me dit rien.", "options": ["No, she doesn't fancy it.", "Yes, gladly.", "She doesn't understand."], "answer": 0, "why": "Ça ne me dit rien = I don't fancy it." },
+            { "q": "You ask: Tu ne viens pas ? Is he coming?", "x": "Si, bien sûr !", "options": ["No.", "Perhaps.", "Yes, of course."], "answer": 2, "why": "Si after a negative question = yes." },
+            { "q": "Elle ___ intéresse beaucoup.", "options": ["si", "s'y", "ci"], "answer": 1, "why": "Je m'y intéresse, so s'y." },
+            { "q": "What if we wrote to the bank?", "options": ["Et si on écrivait à la banque ?", "Et si on écrirait à la banque ?", "Et si on écrit à la banque ?"], "answer": 0, "why": "Et si + imperfect." },
+            { "q": "What does she say about the job?", "x": "C'est dur au début, mais on s'y habitue.", "options": ["You never get used to it.", "She's leaving it.", "You get used to it."], "answer": 2, "why": "On s'y habitue = you get used to it." },
+            { "q": "Your friend suggests selling shares in the shop. You like the idea. What do you say?", "options": ["Ça ne me dit rien.", "Bonne idée, allons-y !", "Plutôt pas."], "answer": 1, "why": "Bonne idée = good idea." },
+            { "q": "What doesn't he know?", "x": "Je ne sais pas si la banque va nous aider.", "options": ["Whether the bank will help them", "When the bank opens", "Where the bank is"], "answer": 0, "why": "Si after savoir = whether." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "si, s'y and suggestions",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "Et ___ on demandait aux lecteurs ?", "x": "si", "en": "What if we asked the readers?", "why": "Et si + imperfect." },
+            { "q": "Le jardinage ? Elle ___ intéresse depuis longtemps.", "x": "s'y", "en": "Gardening? She's been interested in it for a long time.", "why": "Je m'y intéresse, so s'y." },
+            { "q": "Ce quartier ? Il ___ est installé en 2010.", "x": "s'y", "en": "This area? He settled there in 2010.", "why": "Je m'y suis installé, so s'y." },
+            { "q": "Il parle ___ vite ! Je ne comprends rien.", "x": "si", "en": "He speaks so fast! I can't understand a thing.", "why": "Si before an adverb = so." },
+            { "q": "Tu n'as pas faim ? ___, j'ai très faim !", "x": "Si", "en": "Aren't you hungry? Yes, I'm very hungry!", "why": "Yes after a negative question: si." },
+            { "q": "Et si nous ___ un appel aux donateurs ? (lancer)", "x": "lancions", "en": "What if we launched an appeal to donors?", "why": "Et si + imperfect." },
+            { "q": "Pourquoi ne ___ organiser une réunion ?", "x": "pas", "en": "Why not organise a meeting?", "why": "Pourquoi ne pas + infinitive." },
+            { "q": "Je ne m'___ attendais pas.", "x": "y", "en": "I didn't expect it.", "why": "S'attendre à: je m'y attendais." },
+            { "q": "Et si tu ___ à Lucien ? (demander)", "x": "demandais", "en": "How about asking Lucien?", "why": "Et si + imperfect." },
+            { "q": "On ___ participer à la cagnotte. (could)", "x": "pourrait", "en": "We could chip in to the kitty.", "why": "On pourrait + infinitive." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "What if we went to Lyon?", "x": "Et si on allait à Lyon ?", "alts": ["Et si nous allions à Lyon ?"], "why": "Et si + imperfect." },
+            { "en": "How about asking the bank? (to a friend)", "x": "Et si tu demandais à la banque ?", "alts": ["Et si on demandait à la banque ?", "Pourquoi ne pas demander à la banque ?", "Et si nous demandions à la banque ?"], "why": "Et si + imperfect." },
+            { "en": "Why not launch an appeal?", "x": "Pourquoi ne pas lancer un appel ?", "why": "Pourquoi ne pas + infinitive." },
+            { "en": "She's interested in it.", "x": "Elle s'y intéresse.", "why": "S'intéresser à: s'y." },
+            { "en": "You get used to it.", "x": "On s'y habitue.", "why": "S'habituer à: s'y." },
+            { "en": "I didn't expect it.", "x": "Je ne m'y attendais pas.", "alts": ["Je m'y attendais pas."], "why": "S'attendre à: m'y." },
+            { "en": "Aren't you coming? Yes, I am! (to a friend)", "x": "Tu ne viens pas ? Si, je viens !", "alts": ["Tu viens pas ? Si, je viens !", "Tu ne viens pas ? Si !", "Tu viens pas ? Si !"], "why": "Yes after a negative question: si." },
+            { "en": "We need volunteers for the meeting.", "x": "Nous avons besoin de bénévoles pour la réunion.", "alts": ["On a besoin de bénévoles pour la réunion."], "why": "Avoir besoin de, with no article." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "What if we organised a meeting?", "x": "Et si on organisait une réunion ?", "chips": ["et", "si", "on", "organisait", "une", "réunion"] },
+            { "en": "He soon got used to it.", "x": "Il s'y est vite habitué.", "chips": ["il", "s'y", "est", "vite", "habitué"] },
+            { "en": "Why not chip in to the kitty?", "x": "Pourquoi ne pas participer à la cagnotte ?", "chips": ["pourquoi", "ne", "pas", "participer", "à", "la", "cagnotte"] },
+            { "en": "She's so kind!", "x": "Elle est si gentille !", "chips": ["elle", "est", "si", "gentille"] },
+            { "en": "I don't know whether he's coming.", "x": "Je ne sais pas s'il vient.", "chips": ["je", "ne", "sais", "pas", "s'il", "vient"] },
+            { "en": "Thank you for your support.", "x": "Merci pour votre soutien.", "chips": ["merci", "pour", "votre", "soutien"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "A club or group you belong to needs money for a trip. Suggest three ideas.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "A suggestion: et si on ... ?", "type": "regex", "pattern": "(?<!\\p{L})et si(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Et si on organisait un vide-grenier dans la cour de l'école ? On pourrait aussi lancer une cagnotte sur internet. Et si on écrivait aux commerçants du quartier ? Pourquoi ne pas vendre des gâteaux le samedi matin ?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-03-l3",
+      "title": "The bank and a budget",
+      "canDo": "talk about an account, a loan, a budget and paying",
+      "intro": "Words for an account, a loan and a budget, and the numbers that go with them. Emprunter means to borrow, prêter to lend.",
+      "words": [
+        { "x": "un conseiller / une conseillère", "en": "an adviser" },
+        { "x": "un découvert", "en": "an overdraft" },
+        { "x": "un virement", "en": "a transfer" },
+        { "x": "un relevé de compte", "en": "a bank statement" },
+        { "x": "un prêt", "en": "a loan" },
+        { "x": "un emprunt", "en": "a loan (that you take out)" },
+        { "x": "emprunter à", "en": "to borrow from" },
+        { "x": "un taux / des taux", "en": "a rate" },
+        { "x": "une mensualité", "en": "a monthly payment" },
+        { "x": "une garantie", "en": "a guarantee, a security" },
+        { "x": "une caution", "en": "a deposit, a guarantor" },
+        { "x": "un budget", "en": "a budget" },
+        { "x": "le chiffre d'affaires", "en": "turnover" },
+        { "x": "un bénéfice", "en": "a profit" },
+        { "x": "une perte", "en": "a loss" },
+        { "x": "gérer", "en": "to manage" },
+        { "x": "régler", "en": "to pay, to settle" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "At the bank" },
+        { "t": "list", "items": [
+          "<i>ouvrir un compte</i>: to open an account",
+          "<i>un compte courant, un compte d'épargne</i>: a current account, a savings account",
+          "<i>retirer de l'argent</i>: to take out money",
+          "<i>déposer un chèque</i>: to pay in a cheque",
+          "<i>faire un virement</i>: to make a transfer",
+          "<i>être à découvert</i>: to be overdrawn",
+          "<i>prendre rendez-vous avec sa conseillère</i>: to make an appointment with your adviser",
+          "<i>déposer un dossier</i>: to hand in an application"
+        ] },
+        { "t": "h", "text": "Borrowing and lending" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Claire emprunte 60 000 euros à la banque.", "Claire borrows 60,000 euros from the bank."],
+          ["La banque prête 60 000 euros à Claire.", "The bank lends Claire 60,000 euros."],
+          ["Elle fait un emprunt sur quinze ans.", "She takes out a loan over fifteen years."],
+          ["Elle rembourse le prêt en quinze ans.", "She pays back the loan in fifteen years."],
+          ["Le taux d'intérêt est de 3,5 %.", "The interest rate is 3.5%."],
+          ["Les mensualités sont d'environ 430 euros.", "The monthly payments are about 430 euros."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Emprunter à</i>: from the person or bank that lends. <i>Un prêt</i> is the loan the bank gives, <i>un emprunt</i> the loan you take out. <i>Un taux</i> is the same in the plural: <i>les taux</i>." },
+        { "t": "h", "text": "A budget" },
+        { "t": "list", "items": [
+          "<i>les recettes (f)</i>: income (of a business)",
+          "<i>les dépenses (f)</i>: spending, expenses",
+          "<i>le loyer, les charges (f)</i>: the rent, the service charges and bills",
+          "<i>le chiffre d'affaires</i>: turnover",
+          "<i>le bénéfice, la perte</i>: profit, loss",
+          "<i>Le budget est équilibré.</i>: The budget balances.",
+          "<i>On est dans le rouge.</i>: We're in the red."
+        ] },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect", "Conditional"], "rows": [
+          ["gérer (to manage)", "je gère, nous gérons", "j'ai géré", "je gérerais"],
+          ["régler (to pay, to settle)", "je règle, nous réglons", "j'ai réglé", "je réglerais"],
+          ["coûter (to cost)", "il coûte, ils coûtent", "il a coûté", "il coûterait"],
+          ["dépendre de (to depend on)", "je dépends, nous dépendons", "j'ai dépendu", "je dépendrais"],
+          ["risquer de (to risk, to be likely to)", "je risque, nous risquons", "j'ai risqué", "je risquerais"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Gérer</i> and <i>régler</i> change <i>é</i> to <i>è</i> before a silent ending, like <i>préférer</i>: <i>je gère, ils règlent</i>. <i>Régler une facture, régler par carte. On risque de perdre la boutique</i>: we may lose the shop." },
+        { "t": "h", "text": "Numbers" },
+        { "t": "list", "items": [
+          "<i>120 000</i>: cent vingt mille (<i>mille</i> never takes s)",
+          "<i>60 000 €</i>: soixante mille euros",
+          "<i>1 500 € par mois</i>: mille cinq cents euros par mois",
+          "<i>3,5 %</i>: trois virgule cinq pour cent"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Si la banque prêtait la moitié, il faudrait trouver 60 000 euros.", "en": "If the bank lent half, we'd have to find 60,000 euros." },
+          { "x": "J'ai pris rendez-vous avec ma conseillère pour parler d'un prêt.", "en": "I've made an appointment with my adviser to talk about a loan." },
+          { "x": "Le chiffre d'affaires a baissé, mais nous n'avons pas fait de perte.", "en": "Turnover has gone down, but we haven't made a loss." },
+          { "x": "Vous pouvez régler par carte ou par virement.", "en": "You can pay by card or by transfer." },
+          { "x": "Si on ne gérait pas bien le budget, on serait dans le rouge.", "en": "If we didn't manage the budget well, we'd be in the red." },
+          { "x": "La banque demande une garantie et un budget sérieux.", "en": "The bank asks for a security and a serious budget." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Emprunter de la banque</i> is wrong: <i>emprunter à la banque.</i><br><i>Cent vingt milles</i> is wrong: <i>cent vingt mille.</i><br><i>3.5 %</i> is wrong: <i>3,5 %.</i>" }
+      ],
+      "rules": [
+        "emprunter à: to borrow from; prêter à: to lend to; rembourser: to pay back",
+        "un prêt (the bank gives it), un emprunt (you take it out); un taux, des taux",
+        "je gère, ils règlent: è before a silent ending",
+        "cent vingt mille: mille never takes s; 3,5 % with a comma"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Who is lending the money?", "x": "Agathe emprunte 10 000 euros à sa sœur.", "options": ["Agathe", "Her sister", "The bank"], "answer": 1, "why": "Emprunter à = to borrow from: her sister lends." },
+            { "q": "What does she want?", "x": "Je voudrais ouvrir un compte d'épargne.", "options": ["To open a savings account", "To close an account", "To take out a loan"], "answer": 0, "why": "Un compte d'épargne = a savings account." },
+            { "q": "How much does she pay back?", "x": "Les mensualités sont de 350 euros.", "options": ["350 euros a year", "3,500 euros in all", "350 euros a month"], "answer": 2, "why": "Une mensualité = a monthly payment." },
+            { "q": "Is the shop doing well?", "x": "Cette année, on est dans le rouge.", "options": ["Yes, it's making a profit.", "No, it's losing money.", "It's breaking even."], "answer": 1, "why": "Dans le rouge = in the red." },
+            { "q": "120,000", "options": ["cent vingt milles", "cents vingt mille", "cent vingt mille"], "answer": 2, "why": "Mille never takes s." },
+            { "q": "I borrowed money from the bank.", "options": ["J'ai emprunté de l'argent à la banque.", "J'ai emprunté de l'argent de la banque.", "J'ai prêté de l'argent à la banque."], "answer": 0, "why": "Emprunter à." },
+            { "q": "Can you pay by card?", "x": "Vous pouvez régler par carte ou en espèces.", "options": ["No, only in cash.", "Yes, or in cash.", "Only by transfer."], "answer": 1, "why": "Régler par carte = pay by card; en espèces = in cash." },
+            { "q": "Nous ___ le budget ensemble. (gérer, present)", "options": ["gèrons", "gérons", "gérrons"], "answer": 1, "why": "Nous gérons: the ending is heard, so é." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The bank and a budget",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "J'ai emprunté 2 000 euros ___ mes parents.", "x": "à", "en": "I borrowed 2,000 euros from my parents.", "why": "Emprunter à." },
+            { "q": "La banque lui a ___ la moitié de la somme. (prêter)", "x": "prêté", "en": "The bank lent her half the sum.", "why": "Prêter: the bank lends." },
+            { "q": "Je ___ toujours mes factures par carte. (régler, present)", "x": "règle", "en": "I always pay my bills by card.", "why": "Je règle: è before a silent ending." },
+            { "q": "Elle ___ le budget de l'association. (gérer, present)", "x": "gère", "en": "She manages the association's budget.", "why": "Elle gère: è before a silent ending." },
+            { "q": "Ils ___ le prêt en dix ans. (rembourser, future)", "x": "rembourseront", "en": "They'll pay back the loan in ten years.", "why": "Future: rembourser + -ont." },
+            { "q": "Ça ___ de la banque. (dépendre, present)", "x": "dépend", "en": "It depends on the bank.", "why": "Il dépend, with d." },
+            { "q": "On risque ___ perdre la boutique.", "x": "de", "en": "We may lose the shop.", "why": "Risquer de + infinitive." },
+            { "q": "Ce mois-ci, les dépenses sont plus fortes que les ___ : nous sommes dans le rouge.", "x": "recettes", "en": "This month spending is higher than income: we're in the red.", "why": "Les recettes = income of a business." },
+            { "q": "Combien ça ___ ? (coûter)", "x": "coûte", "en": "How much does it cost?", "why": "Ça coûte, with û." },
+            { "q": "Si la banque prêtait la moitié, il ___ trouver le reste. (falloir)", "x": "faudrait", "en": "If the bank lent half, we'd have to find the rest.", "why": "Falloir in the conditional: il faudrait." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I'd like to open an account.", "x": "Je voudrais ouvrir un compte.", "alts": ["J'aimerais ouvrir un compte."], "why": "Polite: je voudrais." },
+            { "en": "She borrowed money from her brother.", "x": "Elle a emprunté de l'argent à son frère.", "why": "Emprunter à." },
+            { "en": "The bank would lend half.", "x": "La banque prêterait la moitié.", "alts": ["La banque prêterait la moitié de la somme."], "why": "Prêter in the conditional." },
+            { "en": "Can I pay by card? (formal)", "x": "Je peux régler par carte ?", "alts": ["Est-ce que je peux régler par carte ?", "Puis-je régler par carte ?", "Je peux payer par carte ?", "Est-ce que je peux payer par carte ?", "Puis-je payer par carte ?"], "why": "Régler par carte." },
+            { "en": "We're in the red.", "x": "Nous sommes dans le rouge.", "alts": ["On est dans le rouge."], "why": "Être dans le rouge." },
+            { "en": "It depends on the rate.", "x": "Ça dépend du taux.", "alts": ["Cela dépend du taux.", "Ça dépend du taux d'intérêt.", "Cela dépend du taux d'intérêt."], "why": "Dépendre de: du taux." },
+            { "en": "If we sold more, we would make a profit.", "x": "Si nous vendions plus, nous ferions un bénéfice.", "alts": ["Si on vendait plus, on ferait un bénéfice.", "Si nous vendions plus, nous ferions des bénéfices.", "Si on vendait plus, on ferait des bénéfices.", "Nous ferions un bénéfice si nous vendions plus.", "On ferait un bénéfice si on vendait plus."], "why": "Si + imperfect, then the conditional." },
+            { "en": "She manages the shop's budget.", "x": "Elle gère le budget de la boutique.", "alts": ["Elle gère le budget du magasin."], "why": "Elle gère, with è." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line. These points come from A2 and units 1 and 2.",
+          "items": [
+            { "bad": "J'ai ce compte pendant dix ans.", "x": "J'ai ce compte depuis dix ans.", "en": "I've had this account for ten years.", "why": "Still true: depuis + present." },
+            { "bad": "J'ai ouvert ce compte depuis trois ans.", "x": "J'ai ouvert ce compte il y a trois ans.", "en": "I opened this account three years ago.", "why": "Ago: il y a." },
+            { "bad": "Dès que je reçois mon salaire, je te rembourserai.", "x": "Dès que je recevrai mon salaire, je te rembourserai.", "en": "As soon as I get my pay, I'll pay you back.", "why": "Dès que + future for future time." },
+            { "bad": "Quand je suis arrivé à la banque, ma conseillère est déjà partie.", "x": "Quand je suis arrivé à la banque, ma conseillère était déjà partie.", "alts": ["Quand je suis arrivée à la banque, ma conseillère était déjà partie."], "en": "When I got to the bank, my adviser had already left.", "why": "She left first: était déjà partie." },
+            { "bad": "Demain, je réglerais la facture sans faute.", "x": "Demain, je réglerai la facture sans faute.", "en": "Tomorrow I'll pay the bill without fail.", "why": "It will happen: the future, -rai." },
+            { "bad": "Je n'ai pas des économies.", "x": "Je n'ai pas d'économies.", "en": "I haven't got any savings.", "why": "After a negative, des becomes de." },
+            { "bad": "De l'argent ? Je n'ai pas.", "x": "De l'argent ? Je n'en ai pas.", "en": "Money? I haven't got any.", "why": "An amount: en." },
+            { "bad": "La banque ? Je vais demain.", "x": "La banque ? J'y vais demain.", "en": "The bank? I'm going tomorrow.", "why": "A place: y." },
+            { "bad": "Quand j'aurai l'argent, j'achèterais une voiture.", "x": "Quand j'aurai l'argent, j'achèterai une voiture.", "en": "When I have the money, I'll buy a car.", "why": "It will happen: the future, -rai." },
+            { "bad": "Nous avons attendu la conseillère depuis une heure.", "x": "Nous avons attendu la conseillère pendant une heure.", "alts": ["Nous avons attendu la conseillère une heure."], "en": "We waited for the adviser for an hour.", "why": "A finished length of time: pendant." },
+            { "bad": "Il ne y a pas de distributeur ici.", "x": "Il n'y a pas de distributeur ici.", "en": "There's no cash machine here.", "why": "Ne becomes n' before y." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Say how you manage your money each month: what you spend on, what you save, and one thing you would change if you could.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "Money words: dépenser, économies, épargner, budget", "type": "regex", "pattern": "d[ée]pens|[ée]conomi|[ée]pargn|budget|compte", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Chaque mois, je dépense beaucoup pour mon loyer et pour le train. J'épargne cent livres sur un compte d'épargne. Je règle presque tout par carte. Si je pouvais, je ferais plus d'économies : j'irais moins souvent au restaurant !"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-03-story",
+      "title": "Et si on demandait aux lecteurs ?",
+      "band": "B1",
+      "recap": "Claire has shown Nina and Théo the letter: she has fifteen thousand euros saved, and she says she would rather close than take her son's money. Théo told Nina that his mother has dreamt of the bookshop since she was twenty. In the novel Nina has met Mado, Saïd and Luc, and Karim told her to read the whole book before she shows it to Lucien.",
+      "cast": [
+        ["Nina", "from Leeds, works in Claire's bookshop"],
+        ["Claire", "owns the bookshop « Le Temps de lire »"],
+        ["Madame Perrin", "Claire's adviser at the bank"],
+        ["Lucien", "the old watchmaker at 12, rue du Cadran"]
+      ],
+      "paras": [
+        [
+          { "x": "Le mardi matin, Claire avait rendez-vous à la banque. Elle avait mis sa plus belle veste, et elle avait mal dormi.", "en": "On Tuesday morning Claire had an appointment at the bank. She had put on her best jacket, and she had slept badly." },
+          { "x": "Nina aime les chiffres, et Claire ne les aime pas du tout. Alors Nina est venue avec elle.", "en": "Nina likes numbers, and Claire doesn't like them at all. So Nina came with her." },
+          { "x": "Madame Perrin, la conseillère, était polie et précise. Sur son bureau, à côté de l'ordinateur, il y avait un roman ouvert.", "en": "Madame Perrin, the adviser, was polite and exact. On her desk, next to the computer, there was an open novel." }
+        ],
+        [
+          { "x": "Elle a regardé les comptes de la librairie pendant dix minutes, sans rien dire.", "en": "She looked at the bookshop's accounts for ten minutes without saying anything." },
+          { "x": "Votre librairie marche bien, madame Marchand, mais elle ne gagne pas beaucoup d'argent.", "en": "Your bookshop is doing well, Madame Marchand, but it doesn't make much money.", "s": "Madame Perrin" },
+          { "x": "Si vous vendiez un peu plus, la banque pourrait vous prêter la moitié de la somme : 60 000 euros, sur quinze ans.", "en": "If you sold a little more, the bank could lend you half the sum: 60,000 euros, over fifteen years.", "s": "Madame Perrin" },
+          { "x": "Mais seulement si vous trouviez l'autre moitié vous-même. Et il me faudrait un budget sérieux d'ici janvier.", "en": "But only if you found the other half yourself. And I'd need a serious budget by January.", "s": "Madame Perrin" },
+          { "x": "Et si je ne trouvais pas l'autre moitié ?", "en": "And if I didn't find the other half?", "s": "Claire" },
+          { "x": "Alors, je ne pourrais rien faire pour vous. Je suis désolée.", "en": "Then I couldn't do anything for you. I'm sorry.", "s": "Madame Perrin" }
+        ],
+        [
+          { "x": "Sur le chemin du retour, Claire n'a rien dit.", "en": "On the way back Claire didn't say anything." },
+          { "x": "Nina, elle, faisait des calculs au dos d'une enveloppe.", "en": "Nina was doing sums on the back of an envelope." },
+          { "x": "Si la librairie vendait dix livres de plus par jour... Si tu te payais un peu moins... Si la salle de lecture devenait un café...", "en": "If the bookshop sold ten more books a day... If you paid yourself a little less... If the reading room became a café...", "s": "Nina" },
+          { "x": "Arrête, Nina. Et si personne ne voulait donner d'argent à une librairie ?", "en": "Stop it, Nina. And what if nobody wanted to give money to a bookshop?", "s": "Claire" },
+          { "x": "Nina s'est arrêtée au milieu du pont. Puis elle a eu une idée.", "en": "Nina stopped in the middle of the bridge. Then she had an idea." },
+          { "x": "Et si on demandait aux lecteurs ? Si deux cents lecteurs donnaient cent euros par personne, ça ferait vingt mille euros.", "en": "What if we asked the readers? If two hundred readers gave a hundred euros each, that would make twenty thousand euros.", "s": "Nina" },
+          { "x": "Tu es folle.", "en": "You're mad.", "s": "Claire" },
+          { "x": "Elles ont marché un moment en silence. Devant la librairie, Claire s'est retournée.", "en": "They walked for a while in silence. In front of the bookshop, Claire turned round." },
+          { "x": "Ce n'est pas complètement fou.", "en": "It's not completely mad.", "s": "Claire" },
+          { "x": "Dans la librairie, elle a sorti un cahier neuf, et elle a écrit sur la première page : « Budget ». Puis, en dessous, en plus petit : « Lecteurs ? »", "en": "In the bookshop she took out a new exercise book and wrote on the first page: \"Budget\". Then, underneath, in smaller letters: \"Readers?\"" }
+        ],
+        [
+          { "x": "L'après-midi, la librairie était pleine.", "en": "In the afternoon the bookshop was full." },
+          { "x": "Nina a laissé le manuscrit sur le comptoir pour servir une cliente.", "en": "Nina left the manuscript on the counter to serve a customer." },
+          { "x": "Quand elle est revenue, Lucien était là. Il était venu acheter son journal, comme tous les jours.", "en": "When she came back, Lucien was there. He had come to buy his newspaper, as he did every day." },
+          { "x": "Il avait ouvert les pages au hasard, et il lisait, debout. Son visage était tout blanc.", "en": "He had opened the pages at random, and he was reading, standing up. His face was quite white." },
+          { "x": "Lucien ? Ça va ?", "en": "Lucien? Are you all right?", "s": "Nina" },
+          { "x": "Il a mis longtemps à répondre.", "en": "He took a long time to answer." },
+          { "x": "Si je ne savais pas que c'est impossible, je dirais que c'est moi.", "en": "If I didn't know it was impossible, I'd say it was me.", "s": "Lucien" },
+          { "x": "Il a reposé les pages sur le comptoir, très doucement. Il a payé son journal, et il est sorti sans le prendre.", "en": "He put the pages back down on the counter, very gently. He paid for his newspaper, and went out without taking it." }
+        ]
+      ],
+      "gloss": [
+        { "x": "avoir rendez-vous", "en": "to have an appointment" },
+        { "x": "les chiffres (m)", "en": "numbers, figures" },
+        { "x": "précis / précise", "en": "exact, precise" },
+        { "x": "marcher bien", "en": "to go well, to do well" },
+        { "x": "la moitié", "en": "half" },
+        { "x": "sur quinze ans", "en": "over fifteen years" },
+        { "x": "vous-même", "en": "yourself" },
+        { "x": "sur le chemin du retour", "en": "on the way back" },
+        { "x": "un calcul", "en": "a sum, a calculation" },
+        { "x": "au dos de", "en": "on the back of" },
+        { "x": "une salle de lecture", "en": "a reading room" },
+        { "x": "fou / folle", "en": "mad" },
+        { "x": "se retourner", "en": "to turn round" },
+        { "x": "au hasard", "en": "at random" },
+        { "x": "debout", "en": "standing up" },
+        { "x": "sa plus belle veste", "en": "her best jacket" },
+        { "x": "en dessous", "en": "underneath" },
+        { "x": "mettre longtemps à (+ inf)", "en": "to take a long time to" },
+        { "x": "reposer", "en": "to put back down" },
+        { "x": "sans le prendre", "en": "without taking it" }
+      ],
+      "questions": [
+        { "q": "Why did Nina go to the bank with Claire?", "options": ["Claire was ill.", "Nina likes numbers, and Claire doesn't.", "Nina wanted to open an account."], "answer": 1 },
+        { "q": "How much could the bank lend?", "options": ["Half the sum, over fifteen years", "All of it, over fifteen years", "Fifteen thousand euros"], "answer": 0 },
+        { "q": "What would Madame Perrin need by January?", "options": ["Twenty thousand euros", "A new bookshop", "A serious budget"], "answer": 2 },
+        { "q": "What would happen if Claire didn't find the other half?", "options": ["The bank would lend all of it.", "Madame Perrin couldn't do anything for her.", "Claire would sell her flat."], "answer": 1 },
+        { "q": "What was Nina doing on the way back?", "options": ["Sums on the back of an envelope", "Reading the novel", "Phoning Théo"], "answer": 0 },
+        { "q": "What does Claire say about Nina's idea, in the end?", "options": ["It's mad.", "It's not completely mad.", "It's perfect."], "answer": 1 },
+        { "q": "What did Lucien do after he put the pages down?", "options": ["He took the manuscript home.", "He asked Nina who wrote it.", "He paid for his newspaper and left without it."], "answer": 2 },
+        { "q": "How much would two hundred readers give, in Nina's idea? Answer in French.", "accept": ["vingt mille euros", "20 000 euros", "20 000 €", "vingt mille", "Ça ferait vingt mille euros.", "20 000", "20000 euros", "Vingt mille euros."] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-03-t1",
+      "title": "Un prêt pour votre entreprise",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Vous voulez créer, acheter ou agrandir une petite entreprise ? Un prêt professionnel peut vous aider. Voici les réponses à vos questions.", "en": "Do you want to set up, buy or expand a small business? A business loan can help you. Here are the answers to your questions." }
+        ],
+        [
+          { "x": "Qu'est-ce qu'un prêt professionnel ?", "en": "What is a business loan?" },
+          { "x": "C'est une somme que la banque prête à votre entreprise. Vous la remboursez chaque mois, avec des intérêts, en cinq, dix ou quinze ans.", "en": "It's a sum that the bank lends to your business. You pay it back every month, with interest, over five, ten or fifteen years." }
+        ],
+        [
+          { "x": "Qu'est-ce que la banque vous demande ?", "en": "What does the bank ask you for?" },
+          { "x": "D'abord, un budget sérieux sur trois ans : vos recettes, vos dépenses et votre bénéfice. Ensuite, une garantie.", "en": "First, a serious budget over three years: your income, your spending and your profit. Next, a security." },
+          { "x": "Enfin, il faut apporter une partie de l'argent vous-même : la banque ne prête presque jamais toute la somme.", "en": "Lastly, you must put in part of the money yourself: the bank almost never lends the whole amount." }
+        ],
+        [
+          { "x": "Un exemple : vous empruntez 60 000 € à un taux fixe de 3,5 %.", "en": "An example: you borrow 60,000 € at a fixed rate of 3.5%." },
+          { "x": "Si vous remboursez en dix ans, vos mensualités sont d'environ 593 €.", "en": "If you pay back over ten years, your monthly payments are about 593 €." },
+          { "x": "Si vous remboursez en quinze ans, elles sont d'environ 429 € : vous payez moins chaque mois, mais le prêt vous coûte plus cher au total.", "en": "If you pay back over fifteen years, they are about 429 €: you pay less each month, but the loan costs you more in total." },
+          { "x": "Exemple donné à titre indicatif.", "en": "Example given for information only." }
+        ],
+        [
+          { "x": "Les questions à poser à votre conseiller", "en": "Questions to ask your adviser" },
+          { "x": "Quel est le taux d'intérêt ? Y a-t-il des frais de dossier ?", "en": "What is the interest rate? Is there an arrangement fee?" },
+          { "x": "Si mes recettes baissent, est-ce que je peux payer moins pendant quelques mois ?", "en": "If my income falls, can I pay less for a few months?" },
+          { "x": "Est-ce que je peux rembourser plus tôt ?", "en": "Can I pay back early?" }
+        ],
+        [
+          { "x": "Prenez rendez-vous dans votre agence ou en ligne. Un conseiller vous répondra sous 48 heures.", "en": "Make an appointment at your branch or online. An adviser will answer you within 48 hours." }
+        ]
+      ],
+      "gloss": [
+        { "x": "agrandir", "en": "to expand, to make bigger" },
+        { "x": "professionnel / professionnelle", "en": "for business, professional" },
+        { "x": "les intérêts (m)", "en": "interest (on a loan)" },
+        { "x": "apporter", "en": "to bring, to put in" },
+        { "x": "une partie de", "en": "part of" },
+        { "x": "fixe", "en": "fixed" },
+        { "x": "au total", "en": "in total" },
+        { "x": "à titre indicatif", "en": "for information only" },
+        { "x": "les frais de dossier (m)", "en": "an arrangement fee" },
+        { "x": "baisser", "en": "to fall, to go down" },
+        { "x": "une agence", "en": "a branch (of a bank)" },
+        { "x": "sous 48 heures", "en": "within 48 hours" }
+      ],
+      "questions": [
+        { "q": "How much does the bank usually lend?", "options": ["All of the sum", "Half of the sum", "A third of the sum"], "answer": 1 },
+        { "q": "What must the budget show?", "options": ["Income, spending and profit over three years", "Your savings over ten years", "The price of the building"], "answer": 0 },
+        { "q": "Why might you pay back over ten years rather than fifteen?", "options": ["The rate is lower.", "You pay less each month.", "The loan costs less in total."], "answer": 2 },
+        { "q": "What can you ask if your income falls?", "options": ["Whether you can borrow more", "Whether you can pay less for a few months", "Whether you can change banks"], "answer": 1 },
+        { "q": "How quickly will an adviser answer?", "options": ["Within 48 hours", "The same day", "Within a week"], "answer": 0 },
+        { "q": "In the example, how much is the monthly payment over fifteen years? Answer in French.", "accept": ["environ 429 €", "429 €", "429 euros", "environ 429 euros", "quatre cent vingt-neuf euros", "environ quatre cent vingt-neuf euros", "Elles sont d'environ 429 €."] }
+      ]
+    },
+    {
+      "id": "b1-03-t2",
+      "title": "Et si vous aviez 1 000 euros de plus par mois ?",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Nous avons posé cette question à six personnes, dans la rue, à Besançon. Voici leurs réponses.", "en": "We asked six people this question, in the street, in Besançon. Here are their answers." }
+        ],
+        [
+          { "x": "Chloé, 19 ans, étudiante : « Je ferais des économies pour partir un an en Australie. Mais même si j'avais mille euros de plus, je garderais mon petit travail au café : j'aime bien mes collègues. »", "en": "Chloé, 19, student: \"I'd save up to go to Australia for a year. But even if I had a thousand euros more, I'd keep my little job at the café: I like my colleagues.\"" }
+        ],
+        [
+          { "x": "Gérard, 67 ans, retraité : « Je donnerais la moitié à ma petite-fille, qui fait des études de médecine. Avec le reste, je changerais enfin ma vieille voiture. »", "en": "Gérard, 67, retired: \"I'd give half to my granddaughter, who's studying medicine. With the rest, I'd finally change my old car.\"" }
+        ],
+        [
+          { "x": "Sabrina, 41 ans, aide-soignante : « Moi, je travaillerais moins. Je passerais à quatre jours par semaine, et le vendredi, je serais avec mes enfants. Ce serait ça, le vrai luxe ! »", "en": "Sabrina, 41, care assistant: \"I'd work less. I'd go down to four days a week, and on Fridays I'd be with my children. That would be real luxury!\"" }
+        ],
+        [
+          { "x": "Thomas, 33 ans, informaticien : « J'achèterais une petite boutique de vélos. Ça dépendrait du prix, bien sûr, mais j'en rêve depuis longtemps. »", "en": "Thomas, 33, IT worker: \"I'd buy a little bike shop. It would depend on the price, of course, but I've been dreaming of it for a long time.\"" }
+        ],
+        [
+          { "x": "Jacqueline, 78 ans : « Je ne dépenserais rien pour moi : à mon âge, j'ai déjà tout, et mes petits-enfants aussi ! Je donnerais l'argent à des associations, surtout pour les enfants. »", "en": "Jacqueline, 78: \"I wouldn't spend anything on myself: at my age I've already got everything, and so have my grandchildren! I'd give the money to charities, especially for children.\"" }
+        ],
+        [
+          { "x": "Malik, 25 ans, livreur : « Si j'avais mille euros de plus par mois, je ne serais plus endetté ! D'abord, je rembourserais mon prêt étudiant. Après, on verra. »", "en": "Malik, 25, delivery driver: \"If I had a thousand euros more a month, I wouldn't be in debt any more! First I'd pay back my student loan. After that, we'll see.\"" }
+        ]
+      ],
+      "gloss": [
+        { "x": "faire des études de médecine", "en": "to study medicine" },
+        { "x": "un / une aide-soignant(e)", "en": "a care assistant" },
+        { "x": "passer à", "en": "to go down to, to change to" },
+        { "x": "un informaticien / une informaticienne", "en": "an IT worker" },
+        { "x": "à mon âge", "en": "at my age" },
+        { "x": "un livreur / une livreuse", "en": "a delivery driver" },
+        { "x": "un prêt étudiant", "en": "a student loan" },
+        { "x": "on verra", "en": "we'll see" }
+      ],
+      "questions": [
+        { "q": "Who would work less?", "options": ["Thomas", "Sabrina", "Malik"], "answer": 1 },
+        { "q": "Why would Chloé keep her job at the café?", "options": ["She likes her colleagues.", "She needs the money.", "It's near her university."], "answer": 0 },
+        { "q": "What would Gérard do with half the money?", "options": ["Buy a new car", "Give it to charities", "Give it to his granddaughter"], "answer": 2 },
+        { "q": "What would Thomas's plan depend on?", "options": ["His wife", "The price", "His job"], "answer": 1 },
+        { "q": "Who would give the money to charities?", "options": ["Jacqueline", "Gérard", "Chloé"], "answer": 0 },
+        { "q": "What would Malik do first? Answer in French.", "accept": ["rembourser son prêt étudiant", "Il rembourserait son prêt étudiant.", "rembourser son prêt", "Il rembourserait son prêt.", "il rembourserait son prêt étudiant", "Il rembourserait d'abord son prêt étudiant."] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-03-h1",
+      "title": "Fin de mois difficile",
+      "band": "B1",
+      "kind": "interview",
+      "speakersNote": "Olivier, a presenter on a local radio station, talks to Corinne Vallet, a family budget adviser.",
+      "paras": [
+        [
+          { "x": "Bonjour, et bienvenue. Aujourd'hui, nous parlons d'argent avec Corinne Vallet, conseillère en budget familial.", "en": "Hello, and welcome. Today we're talking about money with Corinne Vallet, a family budget adviser.", "s": "Olivier" },
+          { "x": "Corinne, pourquoi est-ce que tant de familles sont dans le rouge à la fin du mois ?", "en": "Corinne, why are so many families in the red at the end of the month?", "s": "Olivier" },
+          { "x": "Souvent, ce n'est pas une grosse dépense. Ce sont les petites dépenses qu'on ne voit pas : un café par-ci, un abonnement par-là. À la fin du mois, ça fait beaucoup.", "en": "Often it isn't one big expense. It's the little expenses you don't see: a coffee here, a subscription there. At the end of the month it adds up to a lot.", "s": "Corinne" }
+        ],
+        [
+          { "x": "Vous avez trois règles simples pour nos auditeurs ?", "en": "Have you got three simple rules for our listeners?", "s": "Olivier" },
+          { "x": "Oui. D'abord, notez toutes vos dépenses pendant un mois. Ensuite, payez d'abord les factures : le loyer, l'électricité, l'assurance.", "en": "Yes. First, write down everything you spend for a month. Next, pay the bills first: the rent, the electricity, the insurance.", "s": "Corinne" },
+          { "x": "Enfin, mettez un peu d'argent de côté au début du mois, même vingt euros.", "en": "Lastly, put a little money aside at the start of the month, even twenty euros.", "s": "Corinne" },
+          { "x": "Et si on a besoin d'un prêt ?", "en": "And if you need a loan?", "s": "Olivier" },
+          { "x": "Si vous avez besoin d'un prêt, comparez au moins trois banques. Et ne signez rien le jour même : emportez les papiers chez vous, et lisez-les tranquillement.", "en": "If you need a loan, compare at least three banks. And don't sign anything on the day: take the papers home and read them in peace.", "s": "Corinne" }
+        ],
+        [
+          { "x": "Et les cartes bancaires ?", "en": "And bank cards?", "s": "Olivier" },
+          { "x": "Attention ! Quand on paie tout par carte, on ne voit plus l'argent partir. Moi, je conseille de retirer un peu d'argent liquide chaque semaine : quand il n'y en a plus, on arrête.", "en": "Be careful! When you pay for everything by card, you don't see the money going. I advise taking out a little cash every week: when there's none left, you stop.", "s": "Corinne" },
+          { "x": "Beaucoup d'auditeurs nous écrivent : « Si j'avais un meilleur salaire, je n'aurais pas de problèmes. » C'est vrai ?", "en": "A lot of listeners write to us: \"If I had a better salary, I wouldn't have any problems.\" Is that true?", "s": "Olivier" },
+          { "x": "Pas toujours. Même si vous gagniez deux fois plus, vous risqueriez de dépenser deux fois plus ! Le problème, ce n'est pas seulement le revenu. C'est la façon de gérer.", "en": "Not always. Even if you earned twice as much, you'd be likely to spend twice as much! The problem isn't only income. It's how you manage it.", "s": "Corinne" },
+          { "x": "Dernière question : si vous aviez vingt ans aujourd'hui, qu'est-ce que vous feriez ?", "en": "Last question: if you were twenty today, what would you do?", "s": "Olivier" },
+          { "x": "J'ouvrirais un compte d'épargne, et je mettrais dix pour cent de chaque salaire dessus. Et je n'achèterais jamais une voiture neuve à crédit.", "en": "I'd open a savings account, and I'd put ten per cent of every pay packet into it. And I'd never buy a new car on credit.", "s": "Corinne" },
+          { "x": "Merci, Corinne Vallet. Et si vous avez des questions, écrivez-nous : Corinne vous répondra la semaine prochaine.", "en": "Thank you, Corinne Vallet. And if you have any questions, write to us: Corinne will answer you next week.", "s": "Olivier" }
+        ]
+      ],
+      "gloss": [
+        { "x": "familial / familiale", "en": "family (adjective)" },
+        { "x": "tant de", "en": "so many" },
+        { "x": "par-ci, par-là", "en": "here and there" },
+        { "x": "un abonnement", "en": "a subscription" },
+        { "x": "un auditeur / une auditrice", "en": "a listener" },
+        { "x": "une assurance", "en": "insurance" },
+        { "x": "mettre de côté", "en": "to put aside" },
+        { "x": "le jour même", "en": "on the day itself" },
+        { "x": "emporter", "en": "to take away, to take with you" },
+        { "x": "la façon de", "en": "the way of" },
+        { "x": "dessus", "en": "on it, into it" },
+        { "x": "à crédit", "en": "on credit" },
+        { "x": "l'argent liquide (m)", "en": "cash" }
+      ],
+      "questions": [
+        { "q": "Why are many families in the red, according to Corinne?", "options": ["Rents are too high.", "Little expenses that they don't notice add up.", "They have too many loans."], "answer": 1 },
+        { "q": "What is her first rule?", "options": ["Write down everything you spend for a month.", "Pay the rent first.", "Open a savings account."], "answer": 0 },
+        { "q": "What should you do before you sign for a loan?", "options": ["Ask your family", "Sign on the first day", "Compare banks and read the papers at home"], "answer": 2 },
+        { "q": "The listeners who write « Si j'avais un meilleur salaire »: have they got a better salary?", "options": ["Yes, they've just had a rise.", "No: they're imagining it.", "They don't say."], "answer": 1 },
+        { "q": "Does Corinne think a better salary solves the problem?", "options": ["Yes, always.", "No: you might spend twice as much.", "Only for young people."], "answer": 1 },
+        { "q": "When does Corinne talk about opening a savings account?", "options": ["She did it when she was twenty.", "She'd do it if she were twenty today.", "She'll do it next year."], "answer": 1 },
+        { "q": "What does Corinne advise about paying?", "options": ["Pay everything by card.", "Take out a little cash every week.", "Never use cash."], "answer": 1 },
+        { "q": "When will Corinne answer the listeners' questions?", "options": ["Next week", "Tomorrow", "At the end of the month"], "answer": 0 },
+        { "q": "What would Corinne never buy on credit? Answer in French.", "accept": ["une voiture neuve", "Une voiture neuve.", "une voiture", "Elle n'achèterait jamais une voiture neuve à crédit.", "une nouvelle voiture"] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-03-d1",
+      "title": "At the bank",
+      "lines": [
+        { "x": "Mardi, Claire avait rendez-vous à la banque avec Nina.", "en": "On Tuesday Claire had an appointment at the bank with Nina." },
+        { "x": "Si elle trouvait la moitié, la banque prêterait le reste.", "en": "If she found half, the bank would lend the rest." },
+        { "x": "La boutique coûte cent vingt mille euros.", "en": "The shop costs a hundred and twenty thousand euros." },
+        { "x": "La banque prêterait soixante mille euros sur quinze ans.", "en": "The bank would lend sixty thousand euros over fifteen years." },
+        { "x": "S'il fallait tout payer seule, Claire fermerait la librairie.", "en": "If she had to pay for everything alone, Claire would close the bookshop." },
+        { "x": "Si elle demandait aux lecteurs, ils l'aideraient peut-être.", "en": "If she asked the readers, perhaps they would help her." },
+        { "x": "Claire gère bien la librairie, mais elle n'aime pas les chiffres.", "en": "Claire manages the bookshop well, but she doesn't like numbers." },
+        { "x": "Elle règle toujours ses factures à la fin du mois.", "en": "She always pays her bills at the end of the month." },
+        { "x": "Les budgets ? Elle ne s'y intéresse pas.", "en": "Budgets? She isn't interested in them." },
+        { "x": "Le quartier est bruyant, mais on s'y habitue vite.", "en": "The area is noisy, but you soon get used to it." },
+        { "x": "Lucien lisait les pages, et son visage était tout blanc.", "en": "Lucien was reading the pages, and his face was quite white." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-03-tr1",
+      "title": "Nina's notes",
+      "intro": "Nina writes notes after the bank. Half: la moitié. The readers: les lecteurs. A reading room: une salle de lecture.",
+      "lines": [
+        { "en": "The bank would lend half, 60,000 euros, over fifteen years.", "x": "La banque prêterait la moitié, 60 000 euros, sur quinze ans.", "alts": ["La banque prêterait la moitié, soixante mille euros, sur quinze ans.", "La banque nous prêterait la moitié, 60 000 euros, sur quinze ans.", "La banque prêterait la moitié, 60 000 €, sur quinze ans.", "La banque prêterait la moitié, soit 60 000 euros, sur quinze ans."] },
+        { "en": "But Claire would have to find the other half herself.", "x": "Mais Claire devrait trouver l'autre moitié elle-même.", "alts": ["Mais Claire devrait trouver elle-même l'autre moitié.", "Mais Claire devrait trouver l'autre moitié toute seule."] },
+        { "en": "Madame Perrin wants a serious budget by January.", "x": "Madame Perrin veut un budget sérieux d'ici janvier.", "alts": ["Madame Perrin voudrait un budget sérieux d'ici janvier.", "D'ici janvier, Madame Perrin veut un budget sérieux.", "Mme Perrin veut un budget sérieux d'ici janvier."] },
+        { "en": "What if we asked the readers?", "x": "Et si on demandait aux lecteurs ?", "alts": ["Et si nous demandions aux lecteurs ?"] },
+        { "en": "What if we organised a reading club?", "x": "Et si on organisait un club de lecture ?", "alts": ["Et si nous organisions un club de lecture ?"] },
+        { "en": "What if the reading room became a café?", "x": "Et si la salle de lecture devenait un café ?" },
+        { "en": "If two hundred readers gave a hundred euros each, that would make twenty thousand euros.", "x": "Si deux cents lecteurs donnaient cent euros par personne, ça ferait vingt mille euros.", "alts": ["Si deux cents lecteurs donnaient cent euros chacun, ça ferait vingt mille euros.", "Si deux cents lecteurs donnaient cent euros par personne, cela ferait vingt mille euros.", "Si deux cents lecteurs donnaient 100 euros par personne, ça ferait 20 000 euros.", "Si 200 lecteurs donnaient 100 euros par personne, ça ferait 20 000 euros.", "Si deux cents lecteurs donnaient cent euros chacun, cela ferait vingt mille euros."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-03-b1",
+      "title": "Another life",
+      "sents": [
+        { "x": "Si j'habitais à la campagne, j'aurais un grand jardin avec des légumes.", "en": "If I lived in the country, I'd have a big garden with vegetables." },
+        { "x": "Je dépenserais moins, parce que je ne sortirais pas tous les soirs.", "en": "I'd spend less, because I wouldn't go out every evening." },
+        { "x": "Je ferais des économies, et je pourrais peut-être travailler à temps partiel.", "en": "I'd save money, and perhaps I could work part time." },
+        { "x": "Le samedi, mes amis viendraient de la ville, et nous mangerions dehors.", "en": "On Saturdays my friends would come from town, and we'd eat outside.", "alts": ["Le samedi, mes amis viendraient de la ville, et on mangerait dehors."] },
+        { "x": "Mais même si je gagnais plus, je n'achèterais pas de voiture : je prendrais mon vélo.", "en": "But even if I earned more, I wouldn't buy a car: I'd take my bike." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-03-s1",
+      "title": "At the bank",
+      "brief": "You want to open an account for a small association. Say vous.",
+      "turns": [
+        {
+          "npc": "Bonjour, asseyez-vous. Qu'est-ce que je peux faire pour vous ?",
+          "npcEn": "Hello, have a seat. What can I do for you?",
+          "intent": "Say hello: you'd like to open an account for a small association.",
+          "accept": ["Bonjour. Je voudrais ouvrir un compte pour une petite association.", "Bonjour ! J'aimerais ouvrir un compte : c'est pour notre association.", "Bonjour. Nous voudrions ouvrir un compte pour l'association de notre quartier."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])comptes?(?![\\p{L}\\d])", "flags": "iu", "label": "what: an account, un compte" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:association|club)s?(?![\\p{L}\\d])", "flags": "iu", "label": "who for: an association" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Très bien. C'est une association de quoi ?",
+          "npcEn": "Very good. What sort of association is it?",
+          "intent": "Say it's a cycling club in your area, with about thirty members.",
+          "accept": ["C'est un club de vélo dans notre quartier. Nous avons une trentaine de membres.", "Un club de vélo, pour les gens du quartier. Il y a environ trente membres.", "C'est une association de vélo : nous sommes trente."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:v[ée]los?|cyclisme|cyclistes?|bicyclettes?)(?![\\p{L}\\d])", "flags": "iu", "label": "what: cycling, le vélo" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:trente|trentaine|30)(?![\\p{L}\\d])", "flags": "iu", "label": "how many: about thirty" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Et combien d'argent entre chaque mois, à peu près ?",
+          "npcEn": "And how much money comes in each month, roughly?",
+          "intent": "Say about 300 euros a month, a little more in spring.",
+          "accept": ["Environ trois cents euros par mois. Un peu plus au printemps.", "À peu près 300 euros par mois, et un peu plus au printemps.", "Ça dépend du mois : environ trois cents euros, et plus au printemps."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:trois[^\\p{L}\\d]+cents?|300)(?![\\p{L}\\d])", "flags": "iu", "label": "how much: about 300 euros" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])printemps(?![\\p{L}\\d])", "flags": "iu", "label": "more in spring" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Qui va gérer le compte ?",
+          "npcEn": "Who's going to manage the account?",
+          "intent": "Say you will, with another member, Paul.",
+          "accept": ["Moi, avec un autre membre, Paul.", "Je vais le gérer avec Paul, un autre membre.", "Je le gérerai avec Paul. Il est aussi membre du club."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:moi|je|j['’])", "flags": "iu", "label": "say you will" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])paul(?![\\p{L}\\d])", "flags": "iu", "label": "with Paul" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "D'accord. Vous avez des questions ?",
+          "npcEn": "All right. Have you got any questions?",
+          "intent": "Ask how much the account costs a month, and whether you could have two cards.",
+          "accept": ["Oui. Combien coûte le compte par mois ? Et est-ce que nous pourrions avoir deux cartes ?", "Combien ça coûte par mois ? Et on pourrait avoir deux cartes ?", "Le compte coûte combien par mois ? Nous aurions besoin de deux cartes : c'est possible ?"],
+          "require": [
+            { "type": "question", "label": "ask a question" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:co[ûu]t\\p{L}*|frais|prix|combien|cher)(?![\\p{L}\\d])", "flags": "iu", "label": "ask the price" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])cartes?(?![\\p{L}\\d])", "flags": "iu", "label": "ask about two cards" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Le compte coûte quatre euros par mois, avec deux cartes. Pour l'ouvrir, il me faudrait les statuts de l'association et une pièce d'identité.",
+          "npcEn": "The account costs four euros a month, with two cards. To open it, I'd need the association's rules and some ID.",
+          "intent": "Say you'll bring them next week, and ask whether Tuesday would suit.",
+          "accept": ["D'accord, je les apporterai la semaine prochaine. Mardi, ça vous conviendrait ?", "Très bien. Je reviendrai mardi prochain avec les papiers. Ça vous va ?", "Je vous apporterai tout ça la semaine prochaine. Est-ce que mardi vous conviendrait ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:apport\\p{L}*|reviend\\p{L}*|revien\\p{L}*|repass\\p{L}*|amen\\p{L}*)", "flags": "iu", "label": "say you'll bring them" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])mardi(?![\\p{L}\\d])", "flags": "iu", "label": "when: Tuesday" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Mardi à dix heures, c'est parfait. Bonne journée !",
+          "npcEn": "Tuesday at ten is perfect. Have a good day!",
+          "intent": "Thank them and say goodbye.",
+          "accept": ["Merci beaucoup. À mardi, au revoir !", "Merci, à mardi ! Bonne journée.", "Parfait, merci. Au revoir, et à mardi."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "say thank you" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:au[^\\p{L}\\d]+revoir|bonne[^\\p{L}\\d]+(?:journ[eé]e|soir[eé]e|fin[^\\p{L}\\d]+de[^\\p{L}\\d]+journ[eé]e)|[àa][^\\p{L}\\d]+mardi)(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-03-k1",
+      "title": "Money and choices",
+      "brief": "The DELF B1 guided interview, then money and what you would do with it. Say two or three sentences each time, and six to eight for the two minute talk.",
+      "prompts": [
+        {
+          "x": "Bonjour. Est-ce que vous faites des économies ? Pour quoi ?",
+          "en": "Hello. Do you save money? What for?",
+          "s": "Samia",
+          "hints": ["Oui, j'épargne ... par mois.", "C'est pour ...", "Non, je n'arrive pas à ..."],
+          "model": [
+            { "x": "Oui, j'épargne un peu chaque mois, environ cent livres.", "en": "Yes, I save a little every month, about a hundred pounds." },
+            { "x": "C'est pour un grand voyage, l'année prochaine.", "en": "It's for a big trip next year." },
+            { "x": "Mais ce n'est pas facile, parce que mon loyer est cher.", "en": "But it isn't easy, because my rent is high." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que vous feriez si vous aviez une année libre et assez d'argent ?",
+          "en": "What would you do if you had a year free and enough money?",
+          "s": "Karim",
+          "hints": ["Si j'avais une année libre, je ...", "J'irais ...", "J'apprendrais ..."],
+          "model": [
+            { "x": "Si j'avais une année libre, je ferais le tour de l'Europe en train.", "en": "If I had a year free, I'd travel round Europe by train." },
+            { "x": "Je passerais un mois dans chaque pays, et j'apprendrais un peu chaque langue.", "en": "I'd spend a month in each country, and I'd learn a little of each language." },
+            { "x": "Et je passerais l'été en France, bien sûr !", "en": "And I'd spend the summer in France, of course!" }
+          ]
+        },
+        {
+          "x": "Expliquez comment vous gérez votre argent chaque mois : vos dépenses, vos économies, et une chose que vous changeriez. Parlez pendant deux minutes.",
+          "en": "Explain how you manage your money each month: your spending, your savings, and one thing you would change. Speak for two minutes.",
+          "s": "Samia",
+          "hints": ["Chaque mois, je dépense ...", "Je règle ...", "J'épargne ...", "Si je pouvais, je ..."],
+          "model": [
+            { "x": "Chaque mois, ma plus grosse dépense, c'est le loyer.", "en": "Every month my biggest expense is the rent." },
+            { "x": "Ensuite, il y a les courses, le train et le téléphone.", "en": "Then there's the shopping, the train and the phone." },
+            { "x": "Je règle presque tout par carte, et je regarde mon compte tous les dimanches.", "en": "I pay for nearly everything by card, and I look at my account every Sunday." },
+            { "x": "Le premier du mois, je mets cent livres sur un compte d'épargne.", "en": "On the first of the month I put a hundred pounds into a savings account." },
+            { "x": "Je ne suis jamais à découvert, mais je ne fais pas beaucoup d'économies.", "en": "I'm never overdrawn, but I don't save much." },
+            { "x": "Si je pouvais changer une chose, je mangerais moins souvent au restaurant.", "en": "If I could change one thing, I'd eat out less often." },
+            { "x": "Avec cet argent, je partirais plus souvent en week-end.", "en": "With that money I'd go away for the weekend more often." }
+          ]
+        },
+        {
+          "x": "Un ami veut vous emprunter de l'argent. Qu'est-ce que vous lui répondez, et pourquoi ?",
+          "en": "A friend wants to borrow money from you. What do you say to him, and why?",
+          "s": "Karim",
+          "hints": ["Ça dépend de ...", "Je lui prêterais ...", "Je ne lui prêterais pas ..., parce que ..."],
+          "model": [
+            { "x": "Ça dépend de la somme et de l'ami.", "en": "It depends on the sum and on the friend." },
+            { "x": "Pour une petite somme, je lui prêterais l'argent tout de suite.", "en": "For a small sum, I'd lend him the money straight away." },
+            { "x": "Mais pour une grosse somme, je réfléchirais, parce que l'argent peut abîmer une amitié.", "en": "But for a large sum, I'd think about it, because money can spoil a friendship." }
+          ]
+        },
+        {
+          "x": "Proposez trois activités gratuites à des amis pour ce week-end. Commencez par « Et si on ... ? ».",
+          "en": "Suggest three free things to do with friends this weekend. Begin with « Et si on ... ? ».",
+          "s": "Samia",
+          "hints": ["Et si on allait ... ?", "Et si on faisait ... ?", "Et si on organisait ... ?"],
+          "model": [
+            { "x": "Et si on allait se promener au bord de la rivière samedi ?", "en": "What if we went for a walk by the river on Saturday?" },
+            { "x": "Et si on faisait un pique-nique au parc ?", "en": "How about a picnic in the park?" },
+            { "x": "Et si on organisait une soirée jeux chez moi dimanche ?", "en": "What if we had a games evening at my place on Sunday?" }
+          ]
+        },
+        {
+          "x": "Est-ce que vous prêteriez de l'argent à une petite boutique que vous aimez ? Pourquoi ?",
+          "en": "Would you lend money to a little shop you like? Why?",
+          "s": "Karim",
+          "hints": ["Oui, je prêterais ...", "Non, même si ..., je ne ...", "parce que ..."],
+          "model": [
+            { "x": "Oui, je prêterais un peu d'argent à ma librairie préférée.", "en": "Yes, I'd lend a little money to my favourite bookshop." },
+            { "x": "Si elle fermait, le quartier serait triste.", "en": "If it closed, the area would be a sad place." },
+            { "x": "Mais même si je l'aimais beaucoup, je ne prêterais pas toutes mes économies.", "en": "But even if I loved it, I wouldn't lend all my savings." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-03-w1",
+      "title": "A loan for a café?",
+      "prompt": "Your French friend Camille wants to take out a loan to open a café. Write her an email (tu): say what you would do in her place, what could go wrong, and what she should ask the bank. 160 to 200 words.",
+      "minWords": 160,
+      "maxWords": 220,
+      "plan": ["A greeting, and what you think of her news.", "What you would do in her place: à ta place, je ...", "What could go wrong: si + imperfect (si les clients ne venaient pas ...).", "What she should ask the bank: tu devrais demander ...", "Your opinion in the end: même si ...", "A question, and a friendly close."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "A greeting", "type": "regex", "pattern": "(?<!\\p{L})(?:salut|cher|ch[èe]re|coucou|bonjour)(?!\\p{L})", "flags": "iu" },
+        { "label": "si + imperfect: si les clients ne venaient pas", "type": "regex", "pattern": "(?<!\\p{L})(?:si\\s|s['’]ils?\\s)[^.!?]{0,30}?\\p{L}(?:ais|ait|ions|iez|aient)(?!\\p{L})", "flags": "iu" },
+        { "label": "Advice: à ta place, tu devrais", "type": "regex", "pattern": "[àa] ta place|devrais|vaudrait mieux|ferais mieux|si j'[ée]tais toi", "flags": "i" },
+        { "label": "The bank: banque, prêt, taux", "type": "regex", "pattern": "banque|pr[êe]t|emprunt|taux", "flags": "i" },
+        { "label": "A question", "type": "question" },
+        { "label": "A friendly close", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t|amicalement|amiti[ée]s", "flags": "i" }
+      ],
+      "model": "Chère Camille, quelle nouvelle ! Un café à toi, c'est ton rêve depuis toujours, et je comprends ton envie. Mais un emprunt, c'est sérieux. À ta place, je ne signerais rien tout de suite. D'abord, je ferais un budget très précis : le loyer, les charges, le salaire d'un serveur et les mensualités du prêt. Ensuite, je comparerais au moins trois banques. Qu'est-ce qui pourrait mal se passer ? Si les clients ne venaient pas les premiers mois, tu risquerais d'être dans le rouge. Et si tu étais malade, qui gérerait le café ? Tu devrais demander à la banque le taux exact, la durée du prêt et la garantie qu'elle veut. Pose aussi des questions sur les frais. Et tu pourrais commencer petit : un café avec dix tables, pas trente. Si tu veux, je t'aiderai avec le budget. Même si c'est risqué, je crois que tu as raison d'essayer : tu es courageuse, et tu connais bien le métier. On en parle samedi ? Bises, Sam"
+    },
+    {
+      "id": "b1-03-w2",
+      "title": "If you won 10,000 euros",
+      "prompt": "Write a forum post for « Si vous gagniez 10 000 euros... »: what you would do with the money, one thing you would not do even if everyone told you to, and why. 160 to 200 words.",
+      "minWords": 160,
+      "maxWords": 220,
+      "plan": ["Your first reaction: si je gagnais 10 000 euros, je ...", "What you would do with it, in order: d'abord, ensuite, enfin.", "One thing you would not do, même si ...", "Why.", "A question to the other readers."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "si + imperfect", "type": "regex", "pattern": "(?<!\\p{L})(?:si\\s|s['’]ils?\\s)[^.!?]{0,30}?\\p{L}(?:ais|ait|ions|iez|aient)(?!\\p{L})", "flags": "iu" },
+        { "label": "même si", "type": "regex", "pattern": "m[êe]me si|m[êe]me s['’]il", "flags": "i" },
+        { "label": "The conditional", "type": "regex", "pattern": "(?<!\\p{L})\\p{L}+r(?:ais|ait|ions|iez|aient)(?!\\p{L})", "flags": "iu" },
+        { "label": "Words for the order: d'abord, ensuite, enfin", "type": "regex", "pattern": "d['’]abord|ensuite|puis|enfin", "flags": "i" }
+      ],
+      "model": "Si je gagnais 10 000 euros, je serais très content, mais je ne changerais pas de vie. D'abord, je rembourserais la dette de ma carte de crédit : je n'aime pas être endetté, même un peu. Ensuite, je mettrais 4 000 euros sur un compte d'épargne, pour les mauvais jours. Avec le reste, je ferais un beau voyage avec ma femme : nous irions trois semaines au Japon, un pays qui nous fait rêver depuis longtemps. Enfin, je donnerais 500 euros à l'association de mon quartier, qui aide les personnes âgées. Mais même si tous mes amis insistaient, je n'achèterais pas de nouvelle voiture. Ma vieille voiture marche très bien, et je prends surtout le vélo. Une voiture neuve, c'est cher, et elle perd de sa valeur dès le premier jour. Je préférerais dépenser mon argent pour des souvenirs plutôt que pour des objets. Et vous, qu'est-ce que vous feriez avec cette somme ? Est-ce que vous la dépenseriez tout de suite ou est-ce que vous l'épargneriez ?"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Si nous ___ plus jeunes, nous partirions.", "options": ["serions", "étions", "sommes"], "answer": 1, "why": "After si: the imperfect.", "lesson": "b1-03-l1" },
+    { "kind": "choose", "q": "Has she got a car?", "x": "Si j'avais une voiture, j'irais te voir plus souvent.", "options": ["Yes, she has.", "She'll have one soon.", "No: she's imagining it."], "answer": 2, "why": "Si + imperfect: imagined.", "lesson": "b1-03-l1" },
+    { "kind": "gap", "q": "S'ils ___ moins, ils seraient moins fatigués. (travailler)", "x": "travaillaient", "en": "If they worked less, they'd be less tired.", "why": "After si: the imperfect.", "lesson": "b1-03-l1" },
+    { "kind": "gap", "q": "Si tu venais samedi, nous ___ au restaurant. (aller)", "x": "irions", "en": "If you came on Saturday, we'd go to a restaurant.", "why": "The other half: the conditional.", "lesson": "b1-03-l1" },
+    { "kind": "type", "en": "If I were rich, I'd stop working.", "x": "Si j'étais riche, j'arrêterais de travailler.", "alts": ["J'arrêterais de travailler si j'étais riche.", "Si j'étais riche, je ne travaillerais plus.", "Si j'étais riche, j'arrêterais de travailler."], "why": "Si + imperfect, then the conditional.", "lesson": "b1-03-l1" },
+    { "kind": "type", "en": "If he comes, I'll call you. (to a friend)", "x": "S'il vient, je t'appellerai.", "alts": ["S'il vient, je vais t'appeler.", "Je t'appellerai s'il vient."], "why": "Possible: si + present, then the future.", "lesson": "b1-03-l1" },
+    { "kind": "fix", "bad": "Si on aurait plus de temps, on lirait plus.", "x": "Si on avait plus de temps, on lirait plus.", "alts": ["Si on avait plus de temps, on lirait davantage."], "en": "If we had more time, we'd read more.", "why": "After si: the imperfect, never the conditional.", "lesson": "b1-03-l1" },
+    { "kind": "choose", "q": "What does your friend suggest?", "x": "Et si on faisait une cagnotte pour Marc ?", "options": ["Lending Marc money", "Collecting money for Marc", "Asking Marc for money"], "answer": 1, "why": "Une cagnotte = a kitty, a collection.", "lesson": "b1-03-l2" },
+    { "kind": "choose", "q": "Il ___ est habitué très vite.", "options": ["si", "ci", "s'y"], "answer": 2, "why": "Je m'y suis habitué, so s'y.", "lesson": "b1-03-l2" },
+    { "kind": "choose", "q": "A friend asks: Tu n'aimes pas le café ? You do like it. What do you say?", "options": ["Si, j'aime le café.", "Oui, j'aime le café.", "Non, j'aime le café."], "answer": 0, "why": "Yes after a negative question: si.", "lesson": "b1-03-l2" },
+    { "kind": "gap", "q": "Et si nous ___ des bénévoles ? (chercher)", "x": "cherchions", "en": "What if we looked for volunteers?", "why": "Et si + imperfect.", "lesson": "b1-03-l2" },
+    { "kind": "type", "en": "Why not ask the neighbours?", "x": "Pourquoi ne pas demander aux voisins ?", "why": "Pourquoi ne pas + infinitive.", "lesson": "b1-03-l2" },
+    { "kind": "type", "en": "She expected it.", "x": "Elle s'y attendait.", "why": "S'attendre à: s'y.", "lesson": "b1-03-l2" },
+    { "kind": "fix", "bad": "Et si on va au lac demain ?", "x": "Et si on allait au lac demain ?", "en": "What if we went to the lake tomorrow?", "why": "Et si + imperfect.", "lesson": "b1-03-l2" },
+    { "kind": "choose", "q": "Who lent the money?", "x": "Mes parents m'ont prêté 5 000 euros.", "options": ["My parents", "I did", "The bank"], "answer": 0, "why": "Prêter = to lend.", "lesson": "b1-03-l3" },
+    { "kind": "choose", "q": "How much is the rent?", "x": "Le loyer est de mille deux cents euros par mois.", "options": ["1,200 euros a year", "12,000 euros a month", "1,200 euros a month"], "answer": 2, "why": "Mille deux cents = 1,200; par mois = a month.", "lesson": "b1-03-l3" },
+    { "kind": "choose", "q": "200,000 euros", "options": ["deux cent mille euros", "deux cents mille euros", "deux cent milles euros"], "answer": 0, "why": "Cent loses its s before mille, and mille never takes s.", "lesson": "b1-03-l3" },
+    { "kind": "gap", "q": "Nous ___ le loyer le 5 de chaque mois. (régler, present)", "x": "réglons", "en": "We pay the rent on the 5th of each month.", "why": "Nous réglons: the ending is heard, so é.", "lesson": "b1-03-l3" },
+    { "kind": "gap", "q": "Ils ___ leurs dépenses avec soin. (gérer, present)", "x": "gèrent", "en": "They manage their spending carefully.", "why": "Ils gèrent: è before a silent ending.", "lesson": "b1-03-l3" },
+    { "kind": "type", "en": "I'd like to make a transfer.", "x": "Je voudrais faire un virement.", "alts": ["J'aimerais faire un virement."], "why": "Faire un virement.", "lesson": "b1-03-l3" },
+    { "kind": "type", "en": "We borrowed from the bank.", "x": "Nous avons emprunté à la banque.", "alts": ["On a emprunté à la banque.", "Nous avons emprunté de l'argent à la banque.", "On a emprunté de l'argent à la banque."], "why": "Emprunter à.", "lesson": "b1-03-l3" },
+    { "kind": "fix", "bad": "J'ai emprunté 500 euros de mon frère.", "x": "J'ai emprunté 500 euros à mon frère.", "en": "I borrowed 500 euros from my brother.", "why": "Emprunter à.", "lesson": "b1-03-l3" }
+  ]
+}

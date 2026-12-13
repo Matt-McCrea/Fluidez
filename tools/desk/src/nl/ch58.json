@@ -1,0 +1,902 @@
+{
+ "id": "b2-12",
+ "band": "B2",
+ "n": 12,
+ "title": "Er or no er, and other exam errors: writing a news report",
+ "goal": "Get er right where the exam marks it, never drop het, make verbs agree with tricky subjects, and write a clear news report about an election.",
+ "canDo": [
+  "Use er after a place word, with an indefinite subject only, in passives and with two jobs at once",
+  "Never drop het: maar het was duur",
+  "Make the verb agree: een aantal mensen is or zijn, iedereen is, de meeste mensen zijn",
+  "Write a news report that answers who, what, where, when, why and how, with both sides heard"
+ ],
+ "lessons": [
+  {
+   "id": "b2-12-l1",
+   "title": "Er or no er",
+   "canDo": "Use er where the exam marks it, and leave it out with a definite subject.",
+   "intro": "When er takes the subject's place and when it must go, er in the passive, one er for two jobs, and the words of the newsroom.",
+   "words": [
+    {"x": "het persbericht (persberichten)", "en": "press release"},
+    {"x": "de persconferentie", "en": "press conference"},
+    {"x": "de woordvoerder (woordvoerders)", "en": "spokesperson"},
+    {"x": "de primeur (primeurs)", "en": "scoop"},
+    {"x": "de nieuwsredactie", "en": "newsroom"},
+    {"x": "de publicatie", "en": "publication"},
+    {"x": "de nieuwswaarde", "en": "news value"},
+    {"x": "de berichtgeving", "en": "reporting, coverage"},
+    {"x": "de krantenkop (krantenkoppen)", "en": "headline"},
+    {"x": "de oplage (oplages)", "en": "circulation (of a paper)"},
+    {"x": "de persvrijheid", "en": "freedom of the press"},
+    {"x": "het nepnieuws", "en": "fake news"},
+    {"x": "de desinformatie", "en": "disinformation"},
+    {"x": "de bronbescherming", "en": "protection of sources"},
+    {"x": "de betrouwbaarheid", "en": "reliability"},
+    {"x": "de onafhankelijkheid", "en": "independence"},
+    {"x": "de actualiteit (actualiteiten)", "en": "current affairs, topicality"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Er in the subject's place"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Er staan drie kandidaten op de lijst.", "There are three candidates on the list."],
+     ["De kandidaten staan op de lijst.", "The candidates are on the list."],
+     ["Er komt een persconferentie.", "There's going to be a press conference."],
+     ["De persconferentie begint om tien uur.", "The press conference starts at ten."],
+     ["Gisteren kwamen de uitslagen binnen.", "Yesterday the results came in."],
+     ["In het stembureau zaten (er) drie vrijwilligers.", "Three volunteers sat in the polling station."],
+     ["Gisteren waren er veel kiezers.", "Yesterday there were a lot of voters."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "Look at the subject. Is it indefinite: <i>een</i>, <i>geen</i>, <i>veel</i>, a number, or no article at all? Then <i>er</i> takes the subject's place: <i>Er staan drie kandidaten op de lijst.</i> Is it definite: <i>de</i>, <i>het</i>, <i>die</i>, <i>mijn</i>, a name? Then there is no <i>er</i>: <i>De kandidaten staan op de lijst.</i> When a place or a time word comes first, <i>er</i> may stay or go with an indefinite subject: <i>In het stembureau zaten (er) drie vrijwilligers.</i> If it stays, it comes straight after the verb: <i>Op de lijst staan er drie kandidaten</i>, never <i>Op de lijst er staan</i>."},
+    {"t": "h", "text": "Er in the passive"},
+    {"t": "p", "html": "A passive with no subject needs <i>er</i>: <i>Er wordt gestemd.</i> <i>Er is lang over gepraat.</i> After a fronted word the <i>er</i> often goes: <i>Vandaag wordt (er) gestemd.</i> With a subject, the rule above holds: <i>Er is een persbericht verstuurd</i> (indefinite), but <i>Het persbericht is gisteren verstuurd</i> (definite)."},
+    {"t": "h", "text": "One er, two jobs"},
+    {"t": "p", "html": "<i>Er</i> can present something and stand for a number at the same time: <i>Er zijn er drie</i> (there are three of them). Here both stay. But when one <i>er</i> presents and the other belongs to a preposition (<i>erover</i>, <i>ervan</i>), a single <i>er</i> does both jobs: <i>Er wordt over gepraat</i>, not <i>Er wordt er over gepraat</i>. <i>Er is gisteren over gestemd.</i> In a longer sentence <i>er</i> and the preposition split, and the preposition goes just before the verbs at the end: <i>Ik heb er lang over nagedacht.</i> <i>De woordvoerder wilde er niets over zeggen.</i>"},
+    {"t": "ex", "items": [
+     {"x": "Er is vanochtend een persbericht verstuurd.", "en": "A press release was sent out this morning."},
+     {"x": "De woordvoerder wilde er niets over zeggen.", "en": "The spokesperson would say nothing about it."},
+     {"x": "Er komt morgen een persconferentie.", "en": "There will be a press conference tomorrow."},
+     {"x": "Er zijn er maar twee gekozen.", "en": "Only two of them have been elected."},
+     {"x": "In de krant stond er niets over.", "en": "There was nothing about it in the paper."},
+     {"x": "Er staat veel nepnieuws op sociale media.", "en": "There is a lot of fake news on social media."},
+     {"x": "Een regionale krant had de primeur.", "en": "A regional paper had the scoop."},
+     {"x": "De oplage van de krant daalt al jaren.", "en": "The paper's circulation has been falling for years."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Er kwamen de kiezers</i> is wrong: <i>De kiezers kwamen.</i><br><i>Op de lijst er staan drie kandidaten</i> is wrong: <i>Op de lijst staan (er) drie kandidaten.</i><br><i>Er wordt er over gepraat</i> is wrong: <i>Er wordt over gepraat.</i>"},
+    {"t": "h", "text": "Phrases of the newsroom"},
+    {"t": "list", "items": ["<i>geen commentaar</i>: no comment", "<i>naar buiten brengen</i>: to make public", "<i>een primeur hebben</i>: to have a scoop", "<i>in het nieuws komen</i>: to make the news"]}
+   ],
+   "rules": [
+    "Indefinite subject (een, geen, veel, a number): er in the subject's place: Er staan drie kandidaten op de lijst",
+    "Definite subject (de, het, die, mijn, a name): no er: De kandidaten staan op de lijst",
+    "Passive without a subject: Er wordt gestemd; after a fronted word the er may go",
+    "One er presents and goes with a preposition: Er wordt over gepraat"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "\"There are three candidates on the list.\": which one?", "options": ["Er staan drie kandidaten op de lijst.", "De drie kandidaten staan er op de lijst.", "Er staan de drie kandidaten op de lijst."], "answer": 0, "why": "An indefinite subject: er in its place."},
+     {"q": "\"The results came in yesterday.\": which one?", "options": ["Gisteren kwamen er de uitslagen binnen.", "Gisteren kwamen de uitslagen binnen.", "Er kwamen gisteren de uitslagen binnen."], "answer": 1, "why": "De uitslagen is definite: no er."},
+     {"q": "Wat wil de woordvoerder?", "en": "What does the spokesperson want?", "x": "Geen commentaar. Daar zeg ik op dit moment niets over.", "options": ["nu nog niets vertellen", "een persconferentie geven", "het nieuws zelf naar buiten brengen"], "optionsEn": ["to say nothing yet", "to give a press conference", "to make the news public himself"], "answer": 0, "why": "Op dit moment niets = nothing for now."},
+     {"q": "\"A lot is being said about it.\": which one?", "options": ["Er wordt er veel over gepraat.", "Er wordt veel over gepraat.", "Er wordt veel erover gepraat."], "answer": 1, "why": "One er does both jobs."},
+     {"q": "Wat is er gebeurd?", "en": "What has happened?", "x": "De regionale krant had gisteren de primeur: de burgemeester stopt ermee.", "options": ["De krant bracht het nieuws als eerste.", "De burgemeester gaf een persconferentie.", "Alle kranten hadden het nieuws tegelijk."], "optionsEn": ["The paper brought the news first.", "The mayor gave a press conference.", "All the papers had the news at the same time."], "answer": 0, "why": "De primeur hebben = to be first with the news."},
+     {"q": "\"Voting is taking place today.\": which one?", "options": ["Vandaag stemt er.", "Vandaag wordt er gestemd.", "Vandaag er wordt gestemd."], "answer": 1, "why": "A passive without a subject; the verb second."},
+     {"q": "Wat zegt de zin over het bericht?", "en": "What does the sentence say about the report?", "x": "Over de betrouwbaarheid van het bericht bestaat twijfel: de bron is onbekend.", "options": ["Het bericht is zeker nepnieuws.", "Het is niet zeker of het bericht klopt.", "Het bericht komt van de woordvoerder van de gemeente."], "optionsEn": ["The report is certainly fake news.", "It isn't certain whether the report is right.", "The report comes from the gemeente's spokesperson."], "answer": 1, "why": "Twijfel = doubt."},
+     {"q": "Waarom is dit nieuws?", "en": "Why is this news?", "x": "Het verhaal heeft veel nieuwswaarde: het gaat over iedereen in de regio.", "options": ["Het is een grappig verhaal over een bekende inwoner.", "Het raakt alle mensen in de regio.", "Het staat al in alle kranten."], "optionsEn": ["It's a funny story about a well-known resident.", "It affects everyone in the region.", "It's already in all the papers."], "answer": 1, "why": "Het gaat over iedereen in de regio."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "Op de lijst ___. (er, drie kandidaten, staan)", "x": "staan er drie kandidaten", "alts": ["staan drie kandidaten"], "en": "There are three candidates on the list.", "why": "After a place word the verb comes next; er may stay or go."},
+     {"q": "Gisteren ___. (de uitslag, komen, binnen)", "x": "kwam de uitslag binnen", "en": "Yesterday the result came in.", "why": "A definite subject: no er."},
+     {"q": "De woordvoerder wilde ___. (er, zeggen, niets, over)", "x": "er niets over zeggen", "en": "The spokesperson would say nothing about it.", "why": "Er and over split around niets."},
+     {"q": "Ik heb ___. (er, nadenken, lang, over)", "x": "er lang over nagedacht", "en": "I thought about it for a long time.", "why": "Er and over split; the participle last."},
+     {"q": "In het stembureau ___. (er, zitten, drie vrijwilligers)", "x": "zaten er drie vrijwilligers", "alts": ["zaten drie vrijwilligers"], "en": "Three volunteers sat in the polling station.", "why": "After a place word er may stay or go."},
+     {"q": "Vanochtend ___. (een persbericht, versturen, zijn, er)", "x": "is er een persbericht verstuurd", "alts": ["is een persbericht verstuurd"], "en": "A press release was sent out this morning.", "why": "An indefinite subject in the passive."},
+     {"q": "Op de persconferentie ___. (er, over, worden, praten, lang)", "x": "werd er lang over gepraat", "en": "At the press conference there was a long discussion about it.", "why": "One er does both jobs."},
+     {"q": "Van de vijf kandidaten zijn ___. (er, maar twee, kiezen)", "x": "er maar twee gekozen", "en": "Of the five candidates, only two have been elected.", "why": "Er with a number."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "There is a press conference at ten.", "x": "Er is om tien uur een persconferentie.", "alts": ["Om tien uur is er een persconferentie.", "Er is een persconferentie om tien uur.", "Er komt om tien uur een persconferentie.", "Om tien uur komt er een persconferentie.", "Om tien uur is een persconferentie."], "why": "An indefinite subject: er."},
+     {"en": "The paper had the scoop.", "x": "De krant had de primeur.", "why": "Een primeur hebben."},
+     {"en": "There is a lot of fake news on the internet.", "x": "Er staat veel nepnieuws op internet.", "alts": ["Er is veel nepnieuws op internet.", "Er staat veel nepnieuws op het internet.", "Er is veel nepnieuws op het internet.", "Op internet staat veel nepnieuws.", "Op internet staat er veel nepnieuws.", "Op internet is er veel nepnieuws.", "Op het internet staat veel nepnieuws."], "why": "Veel nepnieuws is indefinite."},
+     {"en": "The water board made the plan public yesterday.", "x": "Het waterschap heeft het plan gisteren naar buiten gebracht.", "alts": ["Het waterschap bracht het plan gisteren naar buiten.", "Gisteren heeft het waterschap het plan naar buiten gebracht.", "Gisteren bracht het waterschap het plan naar buiten."], "why": "Naar buiten brengen."},
+     {"en": "Freedom of the press is important.", "x": "De persvrijheid is belangrijk.", "alts": ["Persvrijheid is belangrijk."], "why": "De persvrijheid."},
+     {"en": "We have talked about it for a long time.", "x": "We hebben er lang over gepraat.", "alts": ["Wij hebben er lang over gepraat.", "We hebben er lang over gesproken.", "Wij hebben er lang over gesproken."], "why": "Er and over split."},
+     {"en": "The village made the news.", "x": "Het dorp kwam in het nieuws.", "alts": ["Het dorp is in het nieuws gekomen."], "why": "In het nieuws komen."},
+     {"en": "The spokesperson said: no comment.", "x": "De woordvoerder zei: geen commentaar.", "alts": ["De woordvoerder zei: 'Geen commentaar.'"], "why": "Geen commentaar."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about how you follow the news: where you read it, what makes a report reliable, and whether there is a lot of fake news. Use er at least twice.", "checks": [
+      {"label": "er, at least twice", "type": "regex", "pattern": "\\ber\\b[\\s\\S]*\\ber"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Ik lees het nieuws meestal op mijn telefoon, in de trein. Ik vind een bericht betrouwbaar als er een bron bij staat. Op sociale media staat er volgens mij veel nepnieuws. Daarom kijk ik bij groot nieuws altijd of een andere krant er ook over schrijft."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-12-l2",
+   "title": "Het not dropped, and verbs that agree",
+   "canDo": "Never drop het, make the verb agree with tricky subjects, and talk about how you vote.",
+   "intro": "Why Dutch always needs het, which verb form goes with een aantal, iedereen and de meeste, and how an election works in the Netherlands.",
+   "words": [
+    {"x": "de verkiezing (verkiezingen)", "en": "election"},
+    {"x": "de campagne (campagnes)", "en": "campaign"},
+    {"x": "de lijsttrekker (lijsttrekkers)", "en": "party leader (top of the list)"},
+    {"x": "de kandidatenlijst", "en": "list of candidates"},
+    {"x": "het stembureau (stembureaus)", "en": "polling station"},
+    {"x": "de stempas", "en": "polling card"},
+    {"x": "het stemhokje (stemhokjes)", "en": "voting booth"},
+    {"x": "het stembiljet (stembiljetten)", "en": "ballot paper"},
+    {"x": "het potlood (potloden)", "en": "pencil"},
+    {"x": "de zetel (zetels)", "en": "seat"},
+    {"x": "de peiling", "en": "poll"},
+    {"x": "de kiesgerechtigde (kiesgerechtigden)", "en": "person entitled to vote"},
+    {"x": "verkiezen (verkoos, verkozen)", "en": "to elect; to prefer"},
+    {"x": "de telling", "en": "count"},
+    {"x": "tellen", "en": "to count"},
+    {"x": "feitelijk", "en": "factual, in fact"},
+    {"x": "subjectief", "en": "subjective"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Never drop het"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Ik heb een mooi boek gekocht, maar het was heel duur.", "I bought a nice book, but it was very expensive."],
+     ["We hebben het geprobeerd, maar het lukte niet.", "We tried, but it didn't work."],
+     ["Ik heb gestemd, maar het was moeilijk.", "I voted, but it was difficult."],
+     ["Ik weet het niet.", "I don't know."],
+     ["Ik heb het gezien.", "I saw it."],
+     ["Dat vind ik niet.", "I don't think so."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "In spoken English you can say <i>bought a book but was expensive</i>. In Dutch the subject is never dropped: <i>maar het was duur</i>. Dutch also needs <i>het</i> where English has nothing: <i>Ik weet het niet</i>, <i>Ik hoop het</i>, <i>Ik denk het wel</i>. With an opinion and <i>vinden</i>, <i>dat</i> often comes first instead: <i>Dat vind ik niet.</i> The raters mark a dropped <i>het</i> every time."},
+    {"t": "h", "text": "Verbs that agree"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["De uitslag van de verkiezingen in de drie gemeenten is bekend.", "The result of the elections in the three municipalities is known."],
+     ["Een aantal kiezers is niet gekomen.", "A number of voters did not come."],
+     ["Een aantal kiezers zijn niet gekomen.", "A number of voters did not come."],
+     ["Iedereen is welkom.", "Everyone is welcome."],
+     ["De meeste kiezers stemden 's ochtends.", "Most voters voted in the morning."],
+     ["Geen van beide kandidaten is gekozen.", "Neither candidate has been elected."],
+     ["Twee jaar is lang.", "Two years is a long time."],
+     ["Er is één kandidaat; er zijn twee kandidaten.", "There is one candidate; there are two candidates."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "The verb agrees with the subject, also when it stands far away: in <i>De uitslag van de verkiezingen ... is bekend</i> the subject is <i>de uitslag</i>, not <i>de verkiezingen</i>. After <i>een aantal</i>, <i>een groot deel</i>, <i>het merendeel</i> or <i>een derde</i> with a plural noun, both forms are accepted. <i>Iedereen</i>, <i>niemand</i> and <i>iemand</i> take the singular; <i>de meeste mensen</i> and <i>veel mensen</i> the plural. An amount seen as one whole is singular: <i>Twee jaar is lang.</i> After <i>er</i>, look at the subject behind the verb: <i>er is een</i>, <i>er zijn twee</i>."},
+    {"t": "h", "text": "How you vote"},
+    {"t": "p", "html": "In the Netherlands your polling card (<i>de stempas</i>) comes to your home. You take it with an ID to a polling station (<i>het stembureau</i>), get a ballot paper (<i>het stembiljet</i>) and vote in a booth (<i>het stemhokje</i>) with a red pencil (<i>het potlood</i>). The water board elections are held every four years in March, on the same day as the provincial elections. Most of the seats (<i>de zetels</i>) on the water board's general board are shared out by the votes."},
+    {"t": "ex", "items": [
+     {"x": "Wie een stempas heeft, neemt die mee naar het stembureau, samen met een identiteitsbewijs.", "en": "If you have a polling card, you take it to the polling station, together with an ID."},
+     {"x": "De lijsttrekker staat bovenaan de kandidatenlijst.", "en": "The party leader is at the top of the list of candidates."},
+     {"x": "Volgens de laatste peiling wint de lijst twee zetels.", "en": "According to the latest poll the list will win two seats."},
+     {"x": "Veel zwevende kiezers beslissen pas in het stemhokje.", "en": "Many floating voters only decide in the voting booth."},
+     {"x": "Na de telling is de uitslag bekend.", "en": "After the count the result is known."},
+     {"x": "Ze werd met veel stemmen verkozen.", "en": "She was elected with a lot of votes."},
+     {"x": "Een groot deel van de kiesgerechtigden heeft zijn stem uitgebracht.", "en": "A large part of those entitled to vote cast their vote."},
+     {"x": "Het is een feitelijk verslag, geen subjectief verhaal.", "en": "It's a factual report, not a subjective story."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik heb gestemd, maar was moeilijk</i> is wrong: <i>maar het was moeilijk</i>.<br><i>Iedereen zijn welkom</i> is wrong: <i>Iedereen is welkom</i>.<br><i>De uitslag van de verkiezingen zijn bekend</i> is wrong: <i>De uitslag van de verkiezingen is bekend</i>."},
+    {"t": "h", "text": "Phrases for elections"},
+    {"t": "list", "items": ["<i>je stem uitbrengen</i>: to cast your vote", "<i>de zwevende kiezer</i>: the floating voter", "<i>zetels winnen, zetels verliezen</i>: to win, lose seats", "<i>gekozen worden</i>: to be elected"]}
+   ],
+   "rules": [
+    "Never drop het: maar het was duur; Ik weet het niet",
+    "The verb agrees with the subject, also far away: De uitslag van de verkiezingen is bekend",
+    "Een aantal, een groot deel + plural noun: is or zijn; iedereen, niemand: singular; de meeste: plural",
+    "Er is een, er zijn twee: the verb agrees with the subject behind it"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "\"I bought it, but it was expensive.\": which one?", "options": ["Ik heb het gekocht, maar was duur.", "Ik heb het gekocht, maar het was duur.", "Ik heb gekocht, maar het was duur."], "answer": 1, "why": "Never drop the subject het."},
+     {"q": "\"Everyone is welcome.\": which one?", "options": ["Iedereen zijn welkom.", "Iedereen is welkom.", "Iedereen bent welkom."], "answer": 1, "why": "Iedereen takes the singular."},
+     {"q": "\"The result of the elections is known.\": which one?", "options": ["De uitslag van de verkiezingen zijn bekend.", "De uitslag van de verkiezingen is bekend.", "De uitslagen van de verkiezing is bekend."], "answer": 1, "why": "The subject is de uitslag."},
+     {"q": "Wat moet je meenemen naar het stembureau?", "en": "What do you have to take to the polling station?", "x": "Neem uw stempas en een identiteitsbewijs mee naar het stembureau.", "options": ["alleen je stempas", "je stempas en een identiteitsbewijs", "een rood potlood en een recente pasfoto"], "optionsEn": ["only your polling card", "your polling card and an ID", "a red pencil and a recent passport photo"], "answer": 1, "why": "Stempas en identiteitsbewijs."},
+     {"q": "Hoe ging de verkiezing voor de lijst?", "en": "How did the election go for the list?", "x": "De lijst verloor twee zetels, maar blijft de grootste.", "options": ["De lijst won er twee zetels bij en is nu de grootste.", "De lijst is nog steeds de grootste.", "De lijst is nu de kleinste."], "optionsEn": ["The list gained two seats and is now the biggest.", "The list is still the biggest.", "The list is now the smallest."], "answer": 1, "why": "Verloor, maar blijft de grootste."},
+     {"q": "Wat is een zwevende kiezer?", "en": "What is a floating voter?", "x": "Veel zwevende kiezers beslissen pas in het stemhokje.", "options": ["iemand die niet gaat stemmen", "iemand die nog niet weet op wie hij stemt", "iemand die altijd op dezelfde lijst stemt"], "optionsEn": ["someone who isn't going to vote", "someone who doesn't know yet who they will vote for", "someone who always votes for the same list"], "answer": 1, "why": "Pas in het stemhokje beslissen."},
+     {"q": "\"A number of voters did not come.\": which one?", "options": ["Een aantal kiezers zijn niet gekomen.", "Een aantal kiezer is niet gekomen.", "Een aantal kiezers hebben niet gekomen."], "answer": 0, "why": "After een aantal + plural, is and zijn are both accepted; komen takes zijn."},
+     {"q": "Wat voor tekst is dit?", "en": "What kind of text is this?", "x": "In dit verslag staan alleen feiten: wie, wat, waar en wanneer. Een mening vindt u in de column.", "options": ["een subjectief stuk", "een feitelijk verslag", "een column met een mening"], "optionsEn": ["a subjective piece", "a factual report", "a column with an opinion"], "answer": 1, "why": "Alleen feiten."}
+    ]},
+    {"kind": "gap", "title": "Het, or a verb that agrees", "help": "Fill in het, or the right form of the verb in brackets.", "items": [
+     {"q": "Ik heb het boek gelezen, maar ___ was te lang.", "x": "het", "en": "I read the book, but it was too long.", "why": "Never drop the subject."},
+     {"q": "Iedereen ___ (zijn) welkom op de avond.", "x": "is", "en": "Everyone is welcome at the evening.", "why": "Iedereen: singular."},
+     {"q": "De meeste kiezers ___ (stemmen) 's ochtends.", "x": "stemmen", "en": "Most voters vote in the morning.", "why": "De meeste: plural."},
+     {"q": "De uitslag van de verkiezingen in de drie gemeenten ___ (zijn) om middernacht bekend.", "x": "was", "en": "The result of the elections in the three municipalities was known at midnight.", "why": "The subject is de uitslag."},
+     {"q": "Geen van beide kandidaten ___ (worden) gekozen.", "x": "werd", "alts": ["is"], "en": "Neither candidate was elected.", "why": "Geen van beide: singular."},
+     {"q": "Er ___ (zijn) maar twee stembureaus in het dorp.", "x": "zijn", "en": "There are only two polling stations in the village.", "why": "The subject behind the verb is plural."},
+     {"q": "Weet je wie er gewonnen heeft? Nee, ik weet ___ niet.", "x": "het", "en": "Do you know who won? No, I don't know.", "why": "Ik weet het niet."},
+     {"q": "Twee jaar ___ (zijn) lang voor een plan.", "x": "is", "en": "Two years is a long time for a plan.", "why": "An amount as one whole."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "help": "Write it in Dutch.", "items": [
+     {"en": "I voted, but it was difficult.", "x": "Ik heb gestemd, maar het was moeilijk.", "alts": ["Ik stemde, maar het was moeilijk.", "Ik heb gestemd, maar het was lastig.", "Ik stemde, maar het was lastig."], "why": "Never drop het."},
+     {"en": "Everyone is welcome at the count.", "x": "Iedereen is welkom bij de telling.", "alts": ["Bij de telling is iedereen welkom."], "why": "Iedereen is."},
+     {"en": "Most voters cast their vote in the morning.", "x": "De meeste kiezers brachten 's ochtends hun stem uit.", "alts": ["De meeste kiezers hebben 's ochtends hun stem uitgebracht.", "De meeste kiezers brachten hun stem 's ochtends uit.", "De meeste kiezers hebben hun stem 's ochtends uitgebracht."], "why": "De meeste: plural."},
+     {"en": "The list won two seats.", "x": "De lijst heeft twee zetels gewonnen.", "alts": ["De lijst won twee zetels."], "why": "De lijst heeft."},
+     {"en": "There are three candidates on the list.", "x": "Er staan drie kandidaten op de lijst.", "alts": ["Op de lijst staan drie kandidaten.", "Op de lijst staan er drie kandidaten.", "Er zijn drie kandidaten op de lijst.", "Op de lijst zijn er drie kandidaten."], "why": "An indefinite subject: er."},
+     {"en": "Neither candidate was elected.", "x": "Geen van beide kandidaten is gekozen.", "alts": ["Geen van beide kandidaten werd gekozen.", "Geen van beide kandidaten is verkozen.", "Geen van beide kandidaten werd verkozen."], "why": "Geen van beide: singular."},
+     {"en": "I don't know, but I hope so.", "x": "Ik weet het niet, maar ik hoop het.", "alts": ["Ik weet het niet, maar ik hoop het wel."], "why": "Het, twice."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Toen we om tien uur aankwamen, werd het stembureau al een uur gesloten.", "x": "Toen we om tien uur aankwamen, was het stembureau al een uur gesloten.", "alts": ["Toen wij om tien uur aankwamen, was het stembureau al een uur gesloten."], "en": "When we arrived at ten, the polling station had already been closed for an hour.", "why": "A state: zijn, not worden."},
+     {"bad": "Hij werd een boete opgelegd.", "x": "Hij kreeg een boete opgelegd.", "alts": ["Hem werd een boete opgelegd."], "en": "He was given a fine.", "why": "The krijgen passive: the person who gets it is the subject."},
+     {"bad": "Het waterschap moet rekening houden aan de bewoners.", "x": "Het waterschap moet rekening houden met de bewoners.", "alts": ["Het waterschap moet met de bewoners rekening houden."], "en": "The water board must take the residents into account.", "why": "Rekening houden met."},
+     {"bad": "De gemeente heeft gisteren een besluit gemaakt.", "x": "De gemeente heeft gisteren een besluit genomen.", "alts": ["De gemeente nam gisteren een besluit."], "en": "The gemeente took a decision yesterday.", "why": "Een besluit nemen."},
+     {"bad": "Er is nog geen besluit genomen, omdat de stemmen worden nog geteld.", "x": "Er is nog geen besluit genomen, omdat de stemmen nog worden geteld.", "alts": ["Er is nog geen besluit genomen, omdat de stemmen nog geteld worden.", "Er is nog geen besluit genomen omdat de stemmen nog worden geteld.", "Er is nog geen besluit genomen omdat de stemmen nog geteld worden."], "en": "No decision has been taken yet, because the votes are still being counted.", "why": "Omdat sends the verbs last."},
+     {"bad": "Ik weet niet of de stemmen moeten worden geteld vanavond.", "x": "Ik weet niet of de stemmen vanavond moeten worden geteld.", "alts": ["Ik weet niet of de stemmen vanavond geteld moeten worden."], "en": "I don't know whether the votes have to be counted tonight.", "why": "Vanavond goes before the verbs at the end."},
+     {"bad": "Het plan komt in aanmerking voor subsidie niet.", "x": "Het plan komt niet in aanmerking voor subsidie.", "alts": ["Het plan komt niet voor subsidie in aanmerking."], "en": "The plan is not eligible for a grant.", "why": "Niet before in aanmerking."},
+     {"bad": "Het is belangrijk dat er rekening wordt mee gehouden.", "x": "Het is belangrijk dat er rekening mee wordt gehouden.", "alts": ["Het is belangrijk dat er rekening mee gehouden wordt."], "en": "It is important that it is taken into account.", "why": "Mee goes before the verbs at the end."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about voting: have you ever voted, here or in another country? What was it like? Use het at least once, and iedereen, niemand, de meeste or een aantal.", "checks": [
+      {"label": "het", "type": "regex", "pattern": "\\bhet\\b"},
+      {"label": "iedereen, niemand, de meeste or een aantal", "type": "regex", "pattern": "iedereen|niemand|de meeste|een aantal"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "In mijn land heb ik twee keer gestemd. De eerste keer was ik zenuwachtig, maar het was eigenlijk heel makkelijk. In ons dorp kende iedereen de mensen van het stembureau. De meeste mensen gingen na het stemmen samen koffie drinken."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-12-l3",
+   "title": "Writing a news report",
+   "canDo": "Write a news report with a headline, a lead and both sides heard.",
+   "intro": "How a news report is built, from the headline to the last line the editor can cut, which tenses it uses, and how both sides get a say.",
+   "words": [
+    {"x": "het verslag (verslagen)", "en": "report, account"},
+    {"x": "de verslaggeving", "en": "reporting"},
+    {"x": "de wederhoor", "en": "the other side's reply"},
+    {"x": "de eindredactie", "en": "final editing, subediting"},
+    {"x": "de nieuwsbrief (nieuwsbrieven)", "en": "newsletter"},
+    {"x": "de onthulling", "en": "revelation"},
+    {"x": "anoniem", "en": "anonymous"},
+    {"x": "de ingewijde (ingewijden)", "en": "insider"},
+    {"x": "inkorten (kortte in, ingekort)", "en": "to shorten, cut"},
+    {"x": "verifiëren (verifieerde, geverifieerd)", "en": "to verify, check"},
+    {"x": "de correctie (correcties)", "en": "correction"},
+    {"x": "de rectificatie (rectificaties)", "en": "correction (printed)"},
+    {"x": "de redacteur (redacteuren)", "en": "editor"},
+    {"x": "redigeren", "en": "to edit"},
+    {"x": "beknopt", "en": "concise"},
+    {"x": "chronologisch", "en": "chronological"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "From the top down"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Bewoners winnen twee zetels in waterschap", "Residents win two seats on water board (the headline)"],
+     ["De lijst van bewoners en boeren uit de uiterwaarden heeft bij de waterschapsverkiezingen van woensdag twee zetels gewonnen.", "The list of residents and farmers from the river meadows won two seats in Wednesday's water board elections. (the lead)"],
+     ["De telling duurde tot middernacht.", "The count went on until midnight."],
+     ["'We gaan ons best doen,' zegt de lijsttrekker.", "'We're going to do our best,' says the party leader."],
+     ["De lijsttrekker zegt dat ze haar best gaat doen.", "The party leader says she is going to do her best."],
+     ["Het waterschap laat in een reactie weten dat het met alle partijen wil samenwerken.", "In a response, the water board says it wants to work with all parties."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "A news report answers six questions: <i>wie</i>, <i>wat</i>, <i>waar</i>, <i>wanneer</i>, <i>waarom</i> and <i>hoe</i>, the most important first. The headline (<i>de kop</i>) is short and in the present, often without an article. The lead, the first paragraph, gives the whole news in one or two sentences. Then come details, figures, quotes and background, the least important last, so that the editor can cut from the bottom (<i>van onderaf inkorten</i>)."},
+    {"t": "h", "text": "Tenses and quotes"},
+    {"t": "p", "html": "Use the perfect for the news itself (<i>heeft gewonnen</i>), the simple past for the story of how it went (<i>De telling duurde tot middernacht</i>), and the present for what is true now. A quote has its source: <i>'We gaan ons best doen,' zegt de lijsttrekker.</i> Or pass it on with <i>dat</i>, and no comma before <i>dat</i>: <i>De woordvoerder zegt dat het waterschap ...</i>"},
+    {"t": "h", "text": "Both sides heard"},
+    {"t": "p", "html": "<i>Hoor en wederhoor</i>: whoever is criticised gets the chance to react before the report appears: <i>Het waterschap laat in een reactie weten dat ...</i> A report holds facts and who says what. Your opinion goes in a column, not in a report. Use an anonymous source (<i>volgens ingewijden</i>) only when there is no other way, and verify what they say."},
+    {"t": "ex", "items": [
+     {"x": "De redacteur heeft het verslag met de helft ingekort.", "en": "The editor cut the report by half."},
+     {"x": "Voor publicatie moet je elk feit verifiëren.", "en": "Before publication you have to verify every fact."},
+     {"x": "De krant plaatste de volgende dag een rectificatie.", "en": "The paper printed a correction the next day."},
+     {"x": "De eindredactie maakt de koppen.", "en": "The subeditors write the headlines."},
+     {"x": "Schrijf beknopt en chronologisch.", "en": "Write concisely and in chronological order."},
+     {"x": "De bron wil anoniem blijven.", "en": "The source wants to stay anonymous."},
+     {"x": "De onthulling stond eerst in een nieuwsbrief.", "en": "The revelation first appeared in a newsletter."},
+     {"x": "Goede verslaggeving begint met hoor en wederhoor.", "en": "Good reporting starts with hearing both sides."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Bewoners winnen twee zetels, maar is weinig</i> is wrong: <i>maar dat is weinig</i>.<br><i>De woordvoerder zegt, dat het waterschap ...</i> is wrong: no comma before <i>dat</i>.<br><i>Volgens de lijsttrekker de uitslag is goed</i> is wrong: <i>Volgens de lijsttrekker is de uitslag goed</i>."},
+    {"t": "h", "text": "Phrases for reporting"},
+    {"t": "list", "items": ["<i>hoor en wederhoor</i>: hearing both sides", "<i>in een reactie laten weten</i>: to say in a response", "<i>volgens ingewijden</i>: according to insiders", "<i>van onderaf inkorten</i>: to cut from the bottom"]}
+   ],
+   "rules": [
+    "The headline is short and in the present: Bewoners winnen twee zetels",
+    "The lead gives the whole news in one or two sentences",
+    "Perfect for the news, simple past for how it went",
+    "Hoor en wederhoor: the other side reacts; no opinion in a report"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Welke kop past het best bij een nieuwsbericht?", "en": "Which headline best fits a news report?", "options": ["Bewoners winnen twee zetels", "Gisteren werden er door de bewoners twee zetels gewonnen", "Wat een prachtige avond voor de bewoners!"], "optionsEn": ["Residents win two seats", "Yesterday two seats were won by the residents", "What a wonderful evening for the residents!"], "answer": 0, "why": "Short, in the present, no article."},
+     {"q": "Wat staat er in de intro?", "en": "What is in the lead?", "x": "De intro van een nieuwsbericht geeft het hele nieuws in één of twee zinnen.", "options": ["het belangrijkste nieuws, kort", "alle details, cijfers en citaten van de dag", "de mening van de journalist"], "optionsEn": ["the most important news, briefly", "all the details, figures and quotes of the day", "the journalist's opinion"], "answer": 0, "why": "Het hele nieuws in één of twee zinnen."},
+     {"q": "Wat heeft de verslaggever gedaan?", "en": "What has the reporter done?", "x": "Het waterschap laat in een reactie weten dat het met alle partijen wil samenwerken.", "options": ["Ze heeft ook het waterschap gebeld.", "Ze heeft haar eigen mening gegeven.", "Ze heeft het bericht anoniem geschreven."], "optionsEn": ["She has called the water board too.", "She has given her own opinion.", "She has written the report anonymously."], "answer": 0, "why": "In een reactie: the other side was heard."},
+     {"q": "\"The spokesperson says that the plan stays.\": which one?", "options": ["De woordvoerder zegt, dat het plan blijft.", "De woordvoerder zegt dat het plan blijft.", "De woordvoerder zegt dat blijft het plan."], "answer": 1, "why": "No comma before dat; the verb last."},
+     {"q": "\"According to the party leader the result is good.\": which one?", "options": ["Volgens de lijsttrekker de uitslag is goed.", "Volgens de lijsttrekker is de uitslag goed.", "Volgens de lijsttrekker goed is de uitslag."], "answer": 1, "why": "After volgens ... the verb comes next."},
+     {"q": "Waarom staat dit onderaan in het bericht?", "en": "Why is this at the bottom of the report?", "x": "De koffie in het stembureau werd geschonken door de bakker uit het dorp.", "options": ["Het is het minst belangrijk.", "Het is een mening.", "Het moet nog worden geverifieerd."], "optionsEn": ["It's the least important.", "It's an opinion.", "It still has to be verified."], "answer": 0, "why": "The least important comes last."},
+     {"q": "Wat is een rectificatie?", "en": "What is a rectificatie?", "x": "Gisteren stond er een fout in ons verslag: de vergadering is niet op dinsdag, maar op donderdag.", "options": ["een correctie in de krant", "een kort bericht in de nieuwsbrief", "een stuk dat anoniem is geschreven"], "optionsEn": ["a correction in the paper", "a short item in the newsletter", "a piece written anonymously"], "answer": 0, "why": "De krant verbetert een fout."},
+     {"q": "Wie is de bron van dit nieuws?", "en": "Who is the source of this news?", "x": "Volgens ingewijden stopt de lijsttrekker na de verkiezingen.", "options": ["de lijsttrekker zelf", "mensen die het van binnenuit weten", "een woordvoerder van het waterschap"], "optionsEn": ["the party leader herself", "people who know it from the inside", "a spokesperson for the water board"], "answer": 1, "why": "Ingewijden = insiders."}
+    ]},
+    {"kind": "order", "title": "Put it in order", "items": [
+     {"en": "The count lasted until midnight.", "x": "De telling duurde tot middernacht."},
+     {"en": "In a response the water board says that it wants to talk.", "x": "In een reactie laat het waterschap weten dat het wil praten.", "alts": ["Het waterschap laat in een reactie weten dat het wil praten."]},
+     {"en": "The editor has cut the report from the bottom.", "x": "De redacteur heeft het verslag van onderaf ingekort."},
+     {"en": "According to insiders the list wants a new plan.", "x": "Volgens ingewijden wil de lijst een nieuw plan."},
+     {"en": "You have to verify every fact before publication.", "x": "Je moet elk feit voor publicatie verifiëren.", "alts": ["Voor publicatie moet je elk feit verifiëren.", "Je moet voor publicatie elk feit verifiëren."]},
+     {"en": "The source wants to remain anonymous.", "x": "De bron wil anoniem blijven."},
+     {"en": "The next day the paper printed a correction.", "x": "De volgende dag plaatste de krant een rectificatie.", "alts": ["De krant plaatste de volgende dag een rectificatie."]}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "Residents win two seats (a headline)", "x": "Bewoners winnen twee zetels", "why": "A headline: short, present, no article."},
+     {"en": "The report has to be concise.", "x": "Het verslag moet beknopt zijn.", "why": "Beknopt."},
+     {"en": "The editor asked whether I had called the water board.", "x": "De redacteur vroeg of ik het waterschap had gebeld.", "alts": ["De redacteur vroeg of ik het waterschap gebeld had.", "De redacteur heeft gevraagd of ik het waterschap had gebeld."], "why": "Of sends the verbs last."},
+     {"en": "Write it chronologically.", "x": "Schrijf het chronologisch.", "alts": ["Schrijf het chronologisch op.", "Schrijf het in chronologische volgorde."], "why": "Chronologisch."},
+     {"en": "The newsletter comes out every week.", "x": "De nieuwsbrief verschijnt elke week.", "alts": ["De nieuwsbrief komt elke week uit.", "De nieuwsbrief verschijnt iedere week.", "De nieuwsbrief komt iedere week uit."], "why": "Verschijnen."},
+     {"en": "The spokesperson says that the plan will go ahead.", "x": "De woordvoerder zegt dat het plan doorgaat.", "alts": ["De woordvoerder zegt dat het plan door zal gaan.", "De woordvoerder zegt dat het plan zal doorgaan."], "why": "No comma before dat."},
+     {"en": "Hearing both sides is the most important rule.", "x": "Hoor en wederhoor is de belangrijkste regel.", "why": "Hoor en wederhoor is one rule: singular."}
+    ]},
+    {"kind": "fix", "title": "Noor's first version", "help": "The first version of Noor's report on election night. Each line has one mistake. Put it right.", "items": [
+     {"bad": "De lijst van bewoners en boeren uit de uiterwaarden hebben bij de waterschapsverkiezingen twee zetels gewonnen.", "x": "De lijst van bewoners en boeren uit de uiterwaarden heeft bij de waterschapsverkiezingen twee zetels gewonnen.", "en": "The list of residents and farmers from the river meadows has won two seats in the water board elections.", "why": "The subject is de lijst: heeft."},
+     {"bad": "Er was de opkomst hoger dan de vorige keer.", "x": "De opkomst was hoger dan de vorige keer.", "alts": ["De opkomst was hoger dan vorige keer."], "en": "The turnout was higher than last time.", "why": "A definite subject: no er."},
+     {"bad": "In het gemeentehuis er werd tot middernacht geteld.", "x": "In het gemeentehuis werd er tot middernacht geteld.", "alts": ["In het gemeentehuis werd tot middernacht geteld."], "en": "In the town hall the counting went on until midnight.", "why": "The verb second; er after it, or no er."},
+     {"bad": "De lijst won twee zetels, maar is niet genoeg voor een meerderheid.", "x": "De lijst won twee zetels, maar dat is niet genoeg voor een meerderheid.", "alts": ["De lijst won twee zetels, maar het is niet genoeg voor een meerderheid.", "De lijst won twee zetels, maar dat is niet genoeg voor de meerderheid."], "en": "The list won two seats, but that is not enough for a majority.", "why": "Never drop the subject: maar dat is."},
+     {"bad": "Iedereen in de hal waren stil toen de uitslag bekend werd.", "x": "Iedereen in de hal was stil toen de uitslag bekend werd.", "en": "Everyone in the hall was quiet when the result became known.", "why": "Iedereen: singular."},
+     {"bad": "Lijsttrekker Hester Wijnands zegt, dat het plan opnieuw moet worden onderzocht.", "x": "Lijsttrekker Hester Wijnands zegt dat het plan opnieuw moet worden onderzocht.", "alts": ["Lijsttrekker Hester Wijnands zegt dat het plan opnieuw onderzocht moet worden."], "en": "Party leader Hester Wijnands says that the plan must be investigated again.", "why": "No comma before dat."},
+     {"bad": "Volgens Wijnands de route moet anders.", "x": "Volgens Wijnands moet de route anders.", "en": "According to Wijnands the route has to change.", "why": "After volgens ... the verb comes next."},
+     {"bad": "Er wordt er al jaren over gepraat, zegt ze.", "x": "Er wordt al jaren over gepraat, zegt ze.", "en": "It has been talked about for years, she says.", "why": "One er does both jobs."},
+     {"bad": "Het waterschap laten in een reactie weten dat het met elke partij wil samenwerken.", "x": "Het waterschap laat in een reactie weten dat het met elke partij wil samenwerken.", "en": "In a response the water board says that it wants to work with every party.", "why": "The subject is het waterschap: laat."},
+     {"bad": "De uitslagen van alle stembureaus is vandaag op de website te vinden.", "x": "De uitslagen van alle stembureaus zijn vandaag op de website te vinden.", "en": "The results of all the polling stations can be found on the website today.", "why": "The subject is de uitslagen: zijn."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write a short news item of three or four sentences about something that happened in your street or at your work this week: who, what, where and when, and a quote with its source.", "checks": [
+      {"label": "a quote with its source: zegt, zei, vertelt", "type": "regex", "pattern": "zegt|zei|vertelt|vertelde"},
+      {"label": "when it happened: a day, gisteren, vorige week", "type": "regex", "pattern": "maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|gisteren|vorige week|vanochtend"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "In de Lindelaan zijn op dinsdag vier nieuwe bankjes geplaatst. De bewoners hadden er een jaar om gevraagd. 'Nu kunnen de ouderen even uitrusten op weg naar de winkel,' zegt buurtbewoner Fleur Mol. De gemeente heeft de bankjes betaald."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-12-story",
+   "title": "Two seats",
+   "band": "B2",
+   "recap": "In February Clare's column about the line in pencil appeared in the paper, and more than two hundred readers responded. Bas read it twice and said nothing; Gert cut it out and put it on the fridge. Annemiek rang the workshop, said the column was fair and the board would decide, and offered to say je. Then she spent three hours in Kees's attic with Yara and borrowed the notebook of 1926, without saying why.",
+   "cast": [
+    ["Noor", "Clare's friend, an intern at the local newsroom"],
+    ["Frank Bakker", "the chief editor of the newsroom"],
+    ["Hester Wijnands", "a teacher, leader of a new list for the water board"],
+    ["Gert and Marja Wolters", "dairy farmers across the river"],
+    ["Bas Wolters", "Gert's son, at the water board"],
+    ["Clare", "a furniture maker from Cork"]
+   ],
+   "gloss": [
+    {"x": "de poster (posters)", "en": "poster"},
+    {"x": "oprichten (richtte op, opgericht)", "en": "to set up, found"},
+    {"x": "uitzoeken (zocht uit)", "en": "to pick out"},
+    {"x": "het vakje", "en": "little box (on a form)"},
+    {"x": "dubbelvouwen (vouwde dubbel)", "en": "to fold in two"},
+    {"x": "de stembus", "en": "ballot box"},
+    {"x": "de uitdraai", "en": "printout"},
+    {"x": "de binnenzak", "en": "inside pocket"},
+    {"x": "doorstrepen (streepte door)", "en": "to cross out"},
+    {"x": "blaffen", "en": "to bark"},
+    {"x": "tegenhouden (hield tegen)", "en": "to stop, block"},
+    {"x": "het informatiebord (informatieborden)", "en": "information board"},
+    {"x": "bespuiten (bespoot, bespoten)", "en": "to spray"},
+    {"x": "de streep", "en": "line, stripe"}
+   , {"x": "erdoorheen", "en": "through it"}],
+   "paras": [
+    [
+     {"x": "In maart hingen er overal in de uiterwaarden posters.", "en": "In March there were posters everywhere in the river meadows."},
+     {"x": "De meeste waren van het waterschap zelf: Stem op 15 maart. Het gaat om uw water.", "en": "Most of them were the water board's own: Vote on 15 March. It's about your water."},
+     {"x": "Maar langs de dijkweg stonden er ook andere, met groene letters: Bewoners en Boeren Uiterwaarden.", "en": "But along the dike road there were others too, with green letters: Residents and Farmers of the River Meadows."},
+     {"x": "Het was een nieuwe lijst, in januari opgericht door mensen die vonden dat er over hun land werd beslist zonder dat iemand het hun vroeg.", "en": "It was a new list, set up in January by people who felt that decisions were being made about their land without anyone asking them."},
+     {"x": "Lijsttrekker was Hester Wijnands, een lerares uit het dorp. Op de derde plaats stond Gert Wolters.", "en": "The leader was Hester Wijnands, a teacher from the village. In third place was Gert Wolters."},
+     {"x": "Op de poster droeg hij zijn beste overhemd en lachte hij een beetje stijf.", "en": "On the poster he wore his best shirt and smiled a little stiffly."},
+     {"x": "'Het overhemd heeft Marja uitgezocht,' zei hij tegen iedereen die erover begon. 'De lach niet.'", "en": "'Marja picked out the shirt,' he said to anyone who brought it up. 'Not the smile.'"}
+    ],
+    [
+     {"x": "Op woensdag 15 maart ging Bas om half acht 's ochtends stemmen, in een sporthal, voordat hij naar zijn werk ging.", "en": "On Wednesday 15 March Bas went to vote at half past seven in the morning, in a sports hall, before he went to work."},
+     {"x": "De vorige keer was hij niet gegaan. Hij had toen niet eens geweten dat er voor het waterschap werd gestemd.", "en": "Last time he had not gone. Back then he hadn't even known that there was a vote for the water board."},
+     {"x": "Nu stond hij met het rode potlood in het stemhokje en keek hij een hele tijd naar het stembiljet.", "en": "Now he stood in the voting booth with the red pencil and looked at the ballot paper for a long time."},
+     {"x": "Toen maakte hij één vakje rood, vouwde het biljet dubbel en deed het in de stembus.", "en": "Then he filled in one box in red, folded the paper in two and put it in the ballot box."},
+     {"x": "Wat hij heeft gekozen, heeft hij aan niemand verteld. Niet aan zijn vader, en ook niet aan Clare, die het hem 's avonds vroeg.", "en": "He has told no one what he chose. Not his father, and not Clare either, who asked him that evening."}
+    ],
+    [
+     {"x": "Noor had die avond dienst.", "en": "Noor was on duty that evening."},
+     {"x": "Om negen uur gingen de stembureaus dicht, en om tien uur zat ze met haar laptop in de hal van het gemeentehuis, aan een tafel bij de koffie, waar de uitslagen per stembureau binnenkwamen.", "en": "At nine the polling stations closed, and at ten she was sitting with her laptop in the hall of the town hall, at a table by the coffee, where the results came in polling station by polling station."},
+     {"x": "Ze schreef snel: over de opkomst, over de nieuwe lijst, over de mensen die tot het laatste moment hadden getwijfeld.", "en": "She wrote fast: about the turnout, about the new list, about the people who had been in doubt until the last moment."},
+     {"x": "Om half elf kwam Frank Bakker binnen met een uitdraai van haar eerste versie, die ze hem had gemaild.", "en": "At half past ten Frank Bakker came in with a printout of her first version, which she had emailed him."},
+     {"x": "Hij ging tegenover haar zitten, haalde een rode pen uit zijn binnenzak en streepte de helft door.", "en": "He sat down opposite her, took a red pen out of his inside pocket and crossed out half of it."},
+     {"x": "'Goed stuk,' zei hij. 'Nu nog het waterschap. Heb je ze gebeld?'", "en": "'Good piece,' he said. 'Now the water board. Did you call them?'"},
+     {"x": "Noor zei niets. 'Hoor en wederhoor, Noor. Ook om half elf 's avonds.'", "en": "Noor said nothing. 'Both sides, Noor. Even at half past ten at night.'"}
+    ],
+    [
+     {"x": "Ze ging naar buiten en belde de woordvoerder van het waterschap. Hij nam pas de derde keer op.", "en": "She went outside and rang the water board's spokesperson. He only answered the third time."},
+     {"x": "Eerst wilde hij niets zeggen, en toen toch één zin: het waterschap zou met elke partij samenwerken.", "en": "At first he would say nothing, and then one sentence after all: the water board would work with every party."},
+     {"x": "Ze zette de zin in haar verslag, onder de woorden van Hester Wijnands.", "en": "She put the sentence in her report, below Hester Wijnands's words."},
+     {"x": "Frank las het nog een keer. 'Nu is het een verslag,' zei hij, en hij gaf haar de rode pen. 'Hou maar. Je zult hem nodig hebben.'", "en": "Frank read it once more. 'Now it's a report,' he said, and he gave her the red pen. 'Keep it. You'll need it.'"}
+    ],
+    [
+     {"x": "Om half twaalf belde de lokale radio Gert. Volgens de eerste cijfers was hij niet gekozen.", "en": "At half past eleven the local radio rang Gert. According to the first figures he had not been elected."},
+     {"x": "'Teleurgesteld?' zei hij. 'Ik? Ik wilde helemaal niet gekozen worden. Ik moet er om vijf uur weer uit voor de koeien.'", "en": "'Disappointed?' he said. 'Me? I didn't want to be elected at all. I have to be up at five for the cows.'"},
+     {"x": "In de keuken lachte Marja zo hard naar de radio dat de hond begon te blaffen.", "en": "In the kitchen Marja laughed so loudly at the radio that the dog started barking."},
+     {"x": "Om middernacht was de uitslag duidelijk. Er was meer gestemd dan de vorige keer, en Bewoners en Boeren Uiterwaarden had twee zetels gewonnen.", "en": "At midnight the result was clear. More people had voted than last time, and Residents and Farmers of the River Meadows had won two seats."},
+     {"x": "Twee zetels: niet genoeg om iets tegen te houden, maar genoeg om gehoord te worden.", "en": "Two seats: not enough to stop anything, but enough to be heard."}
+    ],
+    [
+     {"x": "De volgende ochtend fietste een vrouw uit het dorp vroeg over de dijk.", "en": "The next morning a woman from the village cycled along the dike early."},
+     {"x": "Langs de geplande route van de nevengeul lagen de informatieborden van het waterschap in de sloot, met rode verf bespoten.", "en": "Along the planned route of the side channel, the water board's information boards lay in the ditch, sprayed with red paint."},
+     {"x": "Op één bord kon je de kaart van de route nog net zien, met een dikke rode streep erdoorheen.", "en": "On one board you could just about still see the map of the route, with a thick red line through it."},
+     {"x": "Om acht uur stond er een foto op internet. Om twaalf uur zei het halve dorp dat het wist wie het had gedaan.", "en": "At eight there was a photo on the internet. By twelve half the village said it knew who had done it."},
+     {"x": "Niemand noemde dezelfde naam.", "en": "No one gave the same name."}
+    ]
+   ],
+   "questions": [
+    {"q": "Op welke plaats stond Gert op de lijst?", "en": "Where was Gert on the list?", "accept": ["op de derde plaats", "de derde plaats", "derde", "derde plaats", "nummer drie", "drie", "3"]},
+    {"q": "Wat zei Gert over de foto op de poster?", "en": "What did Gert say about the photo on the poster?", "options": ["dat Marja zijn overhemd had uitgezocht", "dat hij er eigenlijk helemaal niet op had willen staan", "dat de foto al oud was"], "optionsEn": ["that Marja had picked out his shirt", "that he hadn't really wanted to be on it at all", "that the photo was already old"], "answer": 0},
+    {"q": "Wat deed Bas anders dan de vorige keer?", "en": "What did Bas do differently from last time?", "options": ["Hij gaf een volmacht aan zijn vader.", "Hij stemde voor het waterschap.", "Hij ging dit keer pas 's avonds stemmen."], "optionsEn": ["He gave his father a proxy.", "He voted for the water board.", "This time he didn't go to vote until the evening."], "answer": 1},
+    {"q": "Waarmee streepte Frank de helft van Noors verslag door?", "en": "What did Frank cross out half of Noor's report with?", "accept": ["met een rode pen", "een rode pen", "rode pen", "met rode pen", "een pen", "met een pen"]},
+    {"q": "Wat had Noor vergeten?", "en": "What had Noor forgotten?", "options": ["het waterschap om een reactie te vragen", "de opkomst van dit jaar en van de vorige keer te noemen", "Hester Wijnands te citeren"], "optionsEn": ["to ask the water board for a response", "to give this year's turnout and last time's", "to quote Hester Wijnands"], "answer": 0},
+    {"q": "Wat zei de woordvoerder?", "en": "What did the spokesperson say?", "options": ["dat hij geen commentaar wilde geven op de uitslag", "dat ze met elke partij zouden samenwerken", "dat de route niet zou veranderen"], "optionsEn": ["that he wouldn't comment on the result", "that they would work with every party", "that the route would not change"], "answer": 1},
+    {"q": "Waarom gaf Frank Noor de rode pen?", "en": "Why did Frank give Noor the red pen?", "options": ["Hij had zelf geen pen meer nodig.", "Ze moet voortaan zelf inkorten.", "Hij wilde dat ze het verslag nog korter maakte."], "optionsEn": ["He didn't need a pen himself any more.", "From now on she must cut things herself.", "He wanted her to make the report even shorter."], "answer": 1},
+    {"q": "Hoeveel zetels won de nieuwe lijst?", "en": "How many seats did the new list win?", "accept": ["twee", "2", "twee zetels", "2 zetels"]},
+    {"q": "Wat bedoelt Gert waarschijnlijk op de radio?", "en": "What does Gert probably mean on the radio?", "options": ["Hij is blij dat hij niet gekozen is.", "Hij is meer teleurgesteld dan hij zegt.", "Hij vindt zijn koeien belangrijker dan het waterschap."], "optionsEn": ["He's glad he wasn't elected.", "He's more disappointed than he says.", "He thinks his cows matter more than the water board."], "answer": 1},
+    {"q": "Wat zag de vrouw de volgende ochtend?", "en": "What did the woman see the next morning?", "options": ["posters met rode letters", "informatieborden in de sloot", "een foto van Gert op internet"], "optionsEn": ["posters with red letters", "information boards in the ditch", "a photo of Gert on the internet"], "answer": 1}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-12-t1",
+   "title": "The water board's election leaflet",
+   "band": "B2",
+   "gloss": [
+    {"x": "de waterschapsverkiezingen", "en": "water board elections"},
+    {"x": "de vaart (vaarten)", "en": "canal (in the country)"},
+    {"x": "zuiveren", "en": "to purify, clean"},
+    {"x": "het afvalwater", "en": "waste water"},
+    {"x": "de waterschapsbelasting", "en": "water board tax"},
+    {"x": "de volmacht", "en": "proxy (vote)"}
+   , {"x": "het vakje", "en": "little box (on a form)"}],
+   "paras": [
+    [
+     {"x": "Waterschapsverkiezingen: woensdag 15 maart", "en": "Water board elections: Wednesday 15 March"}
+    ],
+    [
+     {"x": "Wat doet het waterschap?", "en": "What does the water board do?"},
+     {"x": "Het waterschap zorgt ervoor dat u droge voeten houdt, dat er genoeg water is en dat het water schoon is.", "en": "The water board makes sure that you keep your feet dry, that there is enough water and that the water is clean."},
+     {"x": "Wij onderhouden de dijken, regelen het waterpeil in sloten en vaarten en zuiveren het afvalwater uit uw huis.", "en": "We maintain the dikes, control the water level in ditches and canals and clean the waste water from your home."},
+     {"x": "Daarvoor betaalt u waterschapsbelasting.", "en": "For this you pay water board tax."}
+    ],
+    [
+     {"x": "Waarom is uw stem belangrijk?", "en": "Why does your vote matter?"},
+     {"x": "Het algemeen bestuur van het waterschap beslist over de dijken, over de belasting en over grote plannen, zoals de nevengeul in de uiterwaarden.", "en": "The water board's general board decides on the dikes, on the tax and on large plans, such as the side channel in the river meadows."},
+     {"x": "Wie er in het bestuur komen, bepaalt u. Toch heeft bij de vorige verkiezingen maar ongeveer de helft van de kiesgerechtigden gestemd.", "en": "You decide who sits on the board. Yet at the last elections only about half of those entitled to vote did so."}
+    ],
+    [
+     {"x": "Hoe stemt u?", "en": "How do you vote?"},
+     {"x": "Uiterlijk twee weken voor de verkiezingen krijgt u uw stempas thuis.", "en": "You will receive your polling card at home at least two weeks before the elections."},
+     {"x": "Neem uw stempas en een identiteitsbewijs mee naar het stembureau: een paspoort, een identiteitskaart of een rijbewijs. Uw identiteitsbewijs mag op de dag van de verkiezingen niet langer dan vijf jaar verlopen zijn.", "en": "Take your polling card and proof of identity to the polling station: a passport, an identity card or a driving licence. On election day your ID may not have expired more than five years ago."},
+     {"x": "U mag stemmen in elk stembureau in uw gemeente. De stembureaus zijn open van half acht 's ochtends tot negen uur 's avonds.", "en": "You may vote at any polling station in your gemeente. The polling stations are open from half past seven in the morning until nine in the evening."},
+     {"x": "In het stemhokje maakt u met het rode potlood één wit vakje rood, naast de naam van de kandidaat van uw keuze.", "en": "In the voting booth you use the red pencil to fill in one white box, next to the name of the candidate you choose."},
+     {"x": "Kunt u zelf niet gaan? Dan kunt u een andere kiezer vragen om voor u te stemmen. Dat heet een volmacht.", "en": "Can't you go yourself? Then you can ask another voter to vote for you. That is called a proxy."},
+     {"x": "Op dezelfde dag wordt er ook gestemd voor de provincie.", "en": "On the same day there is also a vote for the province."}
+    ],
+    [
+     {"x": "Op wie kunt u stemmen?", "en": "Who can you vote for?"},
+     {"x": "Alle kandidatenlijsten vindt u op onze website, en ze hangen ook in het stembureau.", "en": "You will find all the lists of candidates on our website, and they also hang in the polling station."},
+     {"x": "Op de website vertelt elke lijst ook in een paar zinnen waar hij voor staat. Twee voorbeelden:", "en": "On the website each list also says in a few sentences what it stands for. Two examples:"},
+     {"x": "Lijst Droge Voeten: 'Veiligheid eerst. De dijken moeten sterk zijn, en de belasting moet betaalbaar blijven.'", "en": "Dry Feet List: 'Safety first. The dikes must be strong, and the tax must stay affordable.'"},
+     {"x": "Bewoners en Boeren Uiterwaarden: 'Wij willen dat er bij grote plannen eerst naar de mensen in het gebied wordt geluisterd.'", "en": "Residents and Farmers of the River Meadows: 'We want the people in the area to be listened to first when there are large plans.'"}
+    ],
+    [
+     {"x": "Heeft u vragen over uw stempas? Neem dan contact op met uw gemeente.", "en": "Do you have questions about your polling card? Then contact your gemeente."},
+     {"x": "Stem op 15 maart. Het gaat om uw water.", "en": "Vote on 15 March. It's about your water."}
+    ]
+   ],
+   "questions": [
+    {"q": "Wie heeft deze folder gemaakt?", "en": "Who made this leaflet?", "options": ["de gemeente", "het waterschap", "een van de lijsten"], "optionsEn": ["the gemeente", "the water board", "one of the lists"], "answer": 1},
+    {"q": "Waarvoor betaalt u waterschapsbelasting?", "en": "What do you pay water board tax for?", "options": ["voor het organiseren van de verkiezingen", "voor dijken en schoon water", "voor het drinkwater dat uit uw kraan komt"], "optionsEn": ["for organising the elections", "for dikes and clean water", "for the drinking water that comes out of your tap"], "answer": 1},
+    {"q": "Hoeveel kiesgerechtigden stemden de vorige keer?", "en": "How many of those entitled to vote voted last time?", "options": ["bijna iedereen", "ongeveer de helft", "minder dan een derde"], "optionsEn": ["almost everyone", "about half", "less than a third"], "answer": 1},
+    {"q": "Wanneer krijgt u uw stempas?", "en": "When do you get your polling card?", "options": ["op de dag van de verkiezingen in het stembureau", "als u er bij de gemeente om vraagt", "uiterlijk twee weken van tevoren, thuis"], "optionsEn": ["on election day at the polling station", "if you ask the gemeente for it", "at least two weeks beforehand, at home"], "answer": 2},
+    {"q": "Welk identiteitsbewijs mag u gebruiken?", "en": "Which proof of identity may you use?", "options": ["alleen een paspoort dat nog geldig is", "een rijbewijs dat drie jaar verlopen is", "een bankpas of een andere pas met uw foto"], "optionsEn": ["only a passport that is still valid", "a driving licence that expired three years ago", "a bank card or another card with your photo"], "answer": 1},
+    {"q": "Waar mag u stemmen?", "en": "Where may you vote?", "options": ["alleen in het stembureau bij u in de straat", "in elk stembureau in uw gemeente", "in elk stembureau in het land"], "optionsEn": ["only at the polling station in your street", "at any polling station in your gemeente", "at any polling station in the country"], "answer": 1},
+    {"q": "Wat doet u in het stemhokje?", "en": "What do you do in the voting booth?", "options": ["U zet een kruisje achter een naam.", "U maakt één vakje rood met het potlood.", "U schrijft de naam van een kandidaat op."], "optionsEn": ["You put a cross after a name.", "You fill in one box in red with the pencil.", "You write down the name of a candidate."], "answer": 1},
+    {"q": "Wat wil Bewoners en Boeren Uiterwaarden?", "en": "What does Residents and Farmers of the River Meadows want?", "options": ["dat de belasting van het waterschap omlaag gaat", "dat bewoners eerst gehoord worden", "dat de dijken sneller worden verhoogd"], "optionsEn": ["that the water board tax goes down", "that residents are heard first", "that the dikes are raised faster"], "answer": 1}
+   ]
+  },
+  {
+   "id": "b2-12-t2",
+   "title": "From a media magazine: a day in the newsroom",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {"id": "A", "para": 2, "at": 4},
+    {"id": "B", "para": 4, "at": 0},
+    {"id": "C", "para": 6, "at": 3}
+   ],
+   "gloss": [
+    {"x": "het weekblad", "en": "weekly paper"},
+    {"x": "het whiteboard", "en": "whiteboard"},
+    {"x": "de stagiaire", "en": "intern (a woman)"},
+    {"x": "stagelopen (liep stage)", "en": "to do an internship"},
+    {"x": "het onderschrift (onderschriften)", "en": "caption"},
+    {"x": "de beschuldiging (beschuldigingen)", "en": "accusation"},
+    {"x": "aftreden (trad af)", "en": "to resign"},
+    {"x": "de eindredacteur", "en": "subeditor"},
+    {"x": "de uitslagenavond", "en": "election results evening"},
+    {"x": "herschrijven (herschreef)", "en": "to rewrite"},
+    {"x": "de onderwerpregel", "en": "subject line"}
+   , {"x": "omwaaien (waaide om)", "en": "to blow down"}, {"x": "bekritiseren", "en": "to criticise"}],
+   "paras": [
+    [
+     {"x": "Het is half negen 's ochtends op de dag van de gemeenteraadsverkiezingen, en op de redactie van een regionaal weekblad ruikt het naar koffie en natte jassen.", "en": "It is half past eight in the morning on the day of the municipal elections, and the newsroom of a regional weekly smells of coffee and wet coats."},
+     {"x": "Hoofdredacteur Arjen Pool, 58, staat bij het whiteboard. Er staan zes namen op, en achter elke naam een opdracht.", "en": "Chief editor Arjen Pool, 58, is standing by the whiteboard. There are six names on it, and after each name a task."},
+     {"x": "'Vandaag schrijven we niet wat we vinden,' zegt hij. 'Vandaag schrijven we wat er gebeurt.'", "en": "'Today we don't write what we think,' he says. 'Today we write what happens.'"},
+     {"x": "Hij zegt het op elke verkiezingsdag, vertelt een collega later. Iedereen kent de zin, en toch luistert iedereen.", "en": "He says it on every election day, a colleague says later. Everyone knows the sentence, and still everyone listens."}, {"x": "Dan wijst hij naar de klok. 'En om tien uur 's avonds wil ik alles binnen hebben.'", "en": "Then he points at the clock. 'And at ten in the evening I want everything in.'"}
+    ],
+    [
+     {"x": "De redactie is klein.", "en": "The newsroom is small."},
+     {"x": "Er werken vier journalisten, een fotograaf en een eindredacteur, en dit voorjaar ook een stagiaire: Merel, 21 jaar, studente journalistiek.", "en": "Four journalists, a photographer and a subeditor work there, and this spring an intern as well: Merel, 21, a journalism student."},
+     {"x": "Ze loopt er al drie maanden stage en heeft tot nu toe vooral korte berichten geschreven: een nieuwe bakker, een omgewaaide boom, een koor dat vijftig jaar bestaat.", "en": "She has been an intern there for three months and so far has mainly written short items: a new baker's, a tree blown down, a choir celebrating fifty years."},
+     {"x": "Vandaag krijgt ze voor het eerst een groot verhaal.", "en": "Today, for the first time, she is getting a big story."},
+     {"x": "'Ik had het niet verwacht,' zegt ze. 'Ik dacht dat ik de onderschriften bij de foto's zou doen.'", "en": "'I hadn't expected it,' she says. 'I thought I would be doing the captions for the photos.'"}
+    ],
+    [
+     {"x": "Pool heeft drie regels, en ze hangen boven het koffieapparaat.", "en": "Pool has three rules, and they hang above the coffee machine."},
+     {"x": "De eerste is hoor en wederhoor. 'Wie in een stuk wordt bekritiseerd, krijgt altijd de kans om te reageren. Ook als het laat is, en ook als je denkt dat je het antwoord al weet.'", "en": "The first is hearing both sides. 'Anyone who is criticised in a piece always gets the chance to respond. Even if it's late, and even if you think you already know the answer.'"},
+     {"x": "De tweede: geen anonieme beschuldigingen. 'Iemand mag anoniem iets vertellen, maar niet anoniem een ander iets verwijten. Dan schrijven we het niet.'", "en": "The second: no anonymous accusations. 'Someone may tell us something anonymously, but not blame someone else anonymously. Then we don't write it.'"},
+     {"x": "De derde regel is de kortste: controleer alles twee keer. 'Een naam, een getal, een datum. Juist de kleine fouten zien lezers het eerst.'", "en": "The third rule is the shortest: check everything twice. 'A name, a figure, a date. Readers spot the small mistakes first.'"}, {"x": "Wie een regel vergeet, hoeft niet bang te zijn voor Pool, zegt een collega. 'Hij wordt niet boos. Hij kijkt je alleen aan.'", "en": "Anyone who forgets a rule needn't be afraid of Pool, says a colleague. 'He doesn't get angry. He just looks at you.'"}
+    ],
+    [
+     {"x": "Twee jaar geleden schreef de krant dat een wethouder was afgetreden. Hij was niet afgetreden: hij was op vakantie.", "en": "Two years ago the paper wrote that an alderman had resigned. He had not resigned: he was on holiday."},
+     {"x": "'Een bron had het gezegd, en die bron was betrouwbaar, dachten we,' zegt Pool. 'We hadden de wethouder niet zelf gebeld.'", "en": "'A source had said it, and that source was reliable, we thought,' says Pool. 'We hadn't rung the alderman ourselves.'"},
+     {"x": "De week erna stond er een rectificatie op pagina twee, groter dan het oorspronkelijke bericht. 'Dat was mijn idee. Een fout die je klein herstelt, vergeten lezers niet.'", "en": "The week after, there was a correction on page two, bigger than the original item. 'That was my idea. A mistake you put right in small print is one readers don't forget.'"},
+     {"x": "Waar klagen lezers het vaakst over? 'Over een verkeerd gespelde naam,' zegt de eindredacteur. 'Daar krijgen we meer mails over dan over een verkeerde uitslag.'", "en": "What do readers complain about most often? 'About a name spelled wrong,' says the subeditor. 'We get more emails about that than about a wrong result.'"}
+    ],
+    [
+     {"x": "In de loop van de dag komen de berichten binnen.", "en": "In the course of the day the news comes in."},
+     {"x": "Er is een stembureau in een school waar de verwarming het niet doet, en er is een kiezer die zijn stempas in de wasmachine heeft laten zitten.", "en": "There is a polling station in a school where the heating isn't working, and there is a voter who left his polling card in the washing machine."},
+     {"x": "Merel loopt met de lijsttrekker mee langs drie stembureaus en een verzorgingshuis. Ze schrijft alles op, ook wat ze niet zal gebruiken.", "en": "Merel goes with the party leader to three polling stations and a care home. She writes everything down, including what she won't use."},
+     {"x": "Om zes uur leest Pool haar eerste versie. Hij zegt alleen: 'De intro is te lang. Wie, wat, waar, wanneer. De rest komt later.'", "en": "At six Pool reads her first version. All he says is: 'The lead is too long. Who, what, where, when. The rest comes later.'"}, {"x": "Merel knikt, gaat zitten en begint opnieuw.", "en": "Merel nods, sits down and starts again."}
+    ],
+    [
+     {"x": "De uitslagenavond is in het gemeentehuis.", "en": "The results evening is in the town hall."},
+     {"x": "Het is er warm en vol, en er wordt veel koffie gedronken.", "en": "It's warm and full, and a lot of coffee is being drunk."},
+     {"x": "De stemmen zijn in de stembureaus geteld, en de uitkomsten komen een voor een binnen.", "en": "The votes have been counted in the polling stations, and the outcomes come in one by one."},
+     {"x": "Merel heeft dan nog vijf minuten om haar stuk af te maken.", "en": "Merel then has five more minutes to finish her piece."},
+     {"x": "Ze herschrijft de intro, belt de lijsttrekker voor een laatste reactie en belt daarna ook de partij die er twee zetels bij heeft gekregen. Hoor en wederhoor.", "en": "She rewrites the lead, rings the party leader for a last reaction, and then also rings the party that has gained two seats. Both sides heard."},
+     {"x": "Om tien over twaalf staat het verhaal op de website.", "en": "At ten past twelve the story is on the website."}, {"x": "Daarna drinkt ze voor het eerst die dag een kop koffie die nog warm is.", "en": "Then, for the first time that day, she drinks a cup of coffee that is still hot."}
+    ],
+    [
+     {"x": "De volgende ochtend vraagt Merel aan Pool wat hij van haar stuk vond.", "en": "The next morning Merel asks Pool what he thought of her piece."},
+     {"x": "'Het kon korter,' zegt hij, en hij loopt naar zijn bureau.", "en": "'It could have been shorter,' he says, and he walks to his desk."},
+     {"x": "Een uur later stuurt hij het stuk naar alle collega's, met in de onderwerpregel één woord: 'Zo.'", "en": "An hour later he sends the piece to all his colleagues, with one word in the subject line: 'Like this.'"},
+     {"x": "Merel heeft dat mailtje niet gekregen. Een collega laat het haar 's middags zien, op zijn telefoon.", "en": "Merel didn't get that email. A colleague shows it to her in the afternoon, on his phone."}
+    ]
+   ],
+   "questions": [
+    {"q": "In welke alinea staat hoe de krant een fout herstelde?", "en": "In which paragraph does it say how the paper put a mistake right?", "options": ["Alinea 4", "Alinea 2", "Alinea 6", "Alinea 3"], "optionsEn": ["Paragraph 4", "Paragraph 2", "Paragraph 6", "Paragraph 3"], "answer": 0},
+    {"q": "In welke alinea lees je wat de stagiaire tot nu toe heeft geschreven?", "en": "In which paragraph do you read what the intern has written so far?", "options": ["Alinea 5", "Alinea 7", "Alinea 2", "Alinea 1"], "optionsEn": ["Paragraph 5", "Paragraph 7", "Paragraph 2", "Paragraph 1"], "answer": 2},
+    {"q": "Welke alinea past het best bij de titel \"De regels van de hoofdredacteur\"?", "en": "Which paragraph best fits the title \"The chief editor's rules\"?", "options": ["Alinea 1", "Alinea 3", "Alinea 5", "Alinea 6"], "optionsEn": ["Paragraph 1", "Paragraph 3", "Paragraph 5", "Paragraph 6"], "answer": 1},
+    {"q": "Welke zin past op plek A?", "en": "Which sentence fits in gap A?", "options": ["Toch gaat het weleens mis.", "Zij moet de hele dag de lijsttrekker van de grootste partij volgen, van het stembureau tot de uitslagenavond.", "De kosten van papier en drukwerk zijn de afgelopen jaren sterk gestegen.", "Om middernacht is de uitslag bekend: de grootste partij blijft de grootste, maar verliest twee zetels."], "optionsEn": ["Yet things sometimes go wrong.", "She has to follow the leader of the biggest party all day, from the polling station to the results evening.", "The cost of paper and printing has risen sharply in recent years.", "At midnight the result is known: the biggest party stays the biggest, but loses two seats."], "answer": 1},
+    {"q": "Welke zin past op plek B?", "en": "Which sentence fits in gap B?", "options": ["Om middernacht is de uitslag bekend: de grootste partij blijft de grootste, maar verliest twee zetels.", "De kosten van papier en drukwerk zijn de afgelopen jaren sterk gestegen.", "Zij moet de hele dag de lijsttrekker van de grootste partij volgen, van het stembureau tot de uitslagenavond.", "Toch gaat het weleens mis."], "optionsEn": ["At midnight the result is known: the biggest party stays the biggest, but loses two seats.", "The cost of paper and printing has risen sharply in recent years.", "She has to follow the leader of the biggest party all day, from the polling station to the results evening.", "Yet things sometimes go wrong."], "answer": 3},
+    {"q": "Welke zin past op plek C?", "en": "Which sentence fits in gap C?", "options": ["Zij moet de hele dag de lijsttrekker van de grootste partij volgen, van het stembureau tot de uitslagenavond.", "Toch gaat het weleens mis.", "Om middernacht is de uitslag bekend: de grootste partij blijft de grootste, maar verliest twee zetels.", "De kosten van papier en drukwerk zijn de afgelopen jaren sterk gestegen."], "optionsEn": ["She has to follow the leader of the biggest party all day, from the polling station to the results evening.", "Yet things sometimes go wrong.", "At midnight the result is known: the biggest party stays the biggest, but loses two seats.", "The cost of paper and printing has risen sharply in recent years."], "answer": 2},
+    {"q": "Wat zegt Pool over de eerste versie van Merel?", "en": "What does Pool say about Merel's first version?", "options": ["Er ontbreekt een reactie van de andere partij.", "De intro moet korter.", "Het stuk is te subjectief geschreven."], "optionsEn": ["A response from the other party is missing.", "The lead must be shorter.", "The piece is written too subjectively."], "answer": 1},
+    {"q": "Wat wil de schrijver met dit artikel vooral laten zien?", "en": "What does the writer mainly want to show with this article?", "options": ["dat stagiaires op een redactie te veel werk krijgen", "hoe een kleine redactie werkt", "dat lokale kranten door de hoge kosten verdwijnen"], "optionsEn": ["that interns in a newsroom are given too much work", "how a small newsroom works", "that local papers are disappearing because of high costs"], "answer": 1},
+    {"q": "Wat kun je uit de laatste alinea opmaken?", "en": "What can you conclude from the last paragraph?", "options": ["Pool vond het stuk van Merel eigenlijk te lang.", "Pool is trotser dan hij laat merken.", "Merel is teleurgesteld over haar eerste grote stuk."], "optionsEn": ["Pool actually thought Merel's piece was too long.", "Pool is prouder than he shows.", "Merel is disappointed with her first big piece."], "answer": 1},
+    {"q": "Welk woord in de tekst betekent \"een bericht waarin de krant een eigen fout verbetert\"?", "en": "Which word in the text means \"an item in which the paper corrects its own mistake\"?", "accept": ["rectificatie", "de rectificatie", "een rectificatie"]}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-12-h1",
+   "title": "Election night on local radio",
+   "band": "B2",
+   "kind": "discussion",
+   "once": true,
+   "speakersNote": "election night on local radio: the presenter, Noor reporting from the town hall, the leader of the new list, and Gert on the phone",
+   "gloss": [{"x": "aan de lijn", "en": "on the line"},
+    {"x": "er leeft iets", "en": "people care about something"},
+    {"x": "dromen", "en": "to dream"},
+    {"x": "welnee", "en": "not at all"},
+    {"x": "het pak", "en": "suit"},
+    {"x": "overtuigd", "en": "convinced"}
+   , {"x": "dolblij", "en": "overjoyed"}],
+   "paras": [
+    [
+     {"x": "Goedenavond, het is half twaalf, en u luistert naar de verkiezingsavond van uw lokale radio.", "en": "Good evening, it's half past eleven, and you're listening to election night on your local radio.", "s": "Presentator"},
+     {"x": "Vandaag is er gestemd voor het waterschap en voor de provincie, en de eerste uitslagen zijn binnen.", "en": "Today there was voting for the water board and for the province, and the first results are in.", "s": "Presentator"},
+     {"x": "Noor, die voor de krant op het gemeentehuis is, is bij ons aan de telefoon. Noor, hoe is het daar?", "en": "Noor, who is at the town hall for the paper, is with us on the phone. Noor, how is it there?", "s": "Presentator"}
+    ],
+    [
+     {"x": "Het is hier warm en druk. Er zitten zeker honderd mensen in de hal, en er wordt heel veel koffie gedronken.", "en": "It's warm and busy here. There are at least a hundred people in the hall, and a great deal of coffee is being drunk.", "s": "Noor"},
+     {"x": "Van de negentien stembureaus in de gemeente zijn er zeventien geteld.", "en": "Of the nineteen polling stations in the gemeente, seventeen have been counted.", "s": "Noor"},
+     {"x": "De opkomst voor het waterschap is hoger dan de vorige keer: achtenvijftig procent, tegen vierenvijftig procent toen.", "en": "Turnout for the water board is higher than last time: fifty-eight percent, against fifty-four percent then.", "s": "Noor"},
+     {"x": "En de verrassing van de avond: de nieuwe lijst, Bewoners en Boeren Uiterwaarden, haalt volgens de voorlopige cijfers twee zetels.", "en": "And the surprise of the evening: the new list, Residents and Farmers of the River Meadows, is getting two seats according to the provisional figures.", "s": "Noor"}
+    ],
+    [
+     {"x": "Twee zetels voor een lijst die in december nog niet bestond. De lijsttrekker, Hester Wijnands, is nu bij ons aan de lijn. Mevrouw Wijnands, gefeliciteerd. Had u dit verwacht?", "en": "Two seats for a list that didn't exist in December. The leader, Hester Wijnands, is on the line with us now. Mrs Wijnands, congratulations. Did you expect this?", "s": "Presentator"},
+     {"x": "Dank u wel. Eerlijk gezegd niet. We hoopten op één zetel.", "en": "Thank you. To be honest, no. We were hoping for one seat.", "s": "Hester"},
+     {"x": "Er zijn de afgelopen weken zoveel mensen met ons komen praten, aan de keukentafel en op de markt, dat we wisten dat er iets leefde. Maar twee zetels, dat is meer dan we durfden te dromen.", "en": "So many people have come to talk to us in the last few weeks, at the kitchen table and at the market, that we knew people cared. But two seats, that's more than we dared to dream of.", "s": "Hester"},
+     {"x": "Wat gaat u met die twee zetels doen? Het plan voor de nevengeul tegenhouden?", "en": "What are you going to do with those two seats? Stop the plan for the side channel?", "s": "Presentator"},
+     {"x": "Tegenhouden kunnen we het niet met twee zetels, dat weet iedereen. Maar we kunnen wel zorgen dat er geluisterd wordt.", "en": "We can't stop it with two seats, everyone knows that. But we can make sure that people listen.", "s": "Hester"},
+     {"x": "Het eerste wat we vragen, is dat het waterschap de oude lijn in de weilanden laat onderzoeken.", "en": "The first thing we're asking is that the water board has the old line in the meadows investigated.", "s": "Hester"}
+    ],
+    [
+     {"x": "Op de derde plaats van uw lijst staat Gert Wolters, melkveehouder in de uiterwaarden. Hij is niet gekozen. Meneer Wolters, bent u er nog?", "en": "In third place on your list is Gert Wolters, a dairy farmer in the river meadows. He has not been elected. Mr Wolters, are you still there?", "s": "Presentator"},
+     {"x": "Ik ben er nog, ja. Ik zit in de keuken.", "en": "I'm still here, yes. I'm sitting in the kitchen.", "s": "Gert"},
+     {"x": "Bent u teleurgesteld?", "en": "Are you disappointed?", "s": "Presentator"},
+     {"x": "Teleurgesteld? Ik? Welnee, ik ben dolblij. Nu hoef ik niet elke maand in een pak naar vergaderingen. Ik moet er om vijf uur weer uit voor de koeien.", "en": "Disappointed? Me? Not at all, I'm delighted. Now I don't have to go to meetings every month in a suit. I have to be up at five for the cows.", "s": "Gert"},
+     {"x": "U klinkt niet helemaal overtuigd.", "en": "You don't sound entirely convinced.", "s": "Presentator"},
+     {"x": "De koeien zijn overtuigd. Dat is genoeg.", "en": "The cows are convinced. That's enough.", "s": "Gert"}
+    ],
+    [
+     {"x": "Dan dank ik u wel. Noor, nog één vraag: wanneer is de uitslag definitief?", "en": "Then thank you very much. Noor, one more question: when is the result final?", "s": "Presentator"},
+     {"x": "De laatste twee stembureaus worden nu geteld. Over een half uur weten we het zeker. Het waterschap maakt de officiële uitslag over een paar dagen bekend.", "en": "The last two polling stations are being counted now. In half an hour we'll know for sure. The water board will announce the official result in a few days.", "s": "Noor"},
+     {"x": "Dank je, Noor. Na het nieuws zijn we terug met de uitslag voor de provincie.", "en": "Thank you, Noor. After the news we'll be back with the result for the province.", "s": "Presentator"}
+    ]
+   ],
+   "questions": [
+    {"q": "Waar is Noor?", "en": "Where is Noor?", "options": ["in de studio van de radio", "op het gemeentehuis", "bij Gert in de keuken"], "optionsEn": ["in the radio studio", "at the town hall", "in Gert's kitchen"], "answer": 1},
+    {"q": "Hoeveel stembureaus zijn er al geteld?", "en": "How many polling stations have been counted so far?", "options": ["negentien", "zeventien", "zeven"], "optionsEn": ["nineteen", "seventeen", "seven"], "answer": 1},
+    {"q": "Hoe hoog is de opkomst voor het waterschap?", "en": "How high is the turnout for the water board?", "options": ["vierenvijftig procent", "achtenvijftig procent", "vijfenveertig procent"], "optionsEn": ["fifty-four percent", "fifty-eight percent", "forty-five percent"], "answer": 1},
+    {"q": "Waar hoopte de lijst op?", "en": "What was the list hoping for?", "options": ["op twee zetels", "op één zetel", "op een meerderheid"], "optionsEn": ["two seats", "one seat", "a majority"], "answer": 1},
+    {"q": "Wat vertelt Hester Wijnands over de campagne?", "en": "What does Hester Wijnands say about the campaign?", "options": ["Ze hadden weinig geld voor posters.", "Veel mensen kwamen met hen praten.", "Ze voerden vooral campagne op internet."], "optionsEn": ["They had little money for posters.", "Many people came to talk to them.", "They campaigned mainly on the internet."], "answer": 1},
+    {"q": "Wat kan de lijst volgens Wijnands met twee zetels?", "en": "According to Wijnands, what can the list do with two seats?", "options": ["het hele plan voor de nevengeul tegenhouden", "zorgen dat er geluisterd wordt", "een nieuwe route kiezen"], "optionsEn": ["stop the whole plan for the side channel", "make sure people listen", "choose a new route"], "answer": 1},
+    {"q": "Wat vraagt de lijst als eerste?", "en": "What is the list asking for first?", "options": ["dat de boeren in de uiterwaarden meer geld krijgen", "een onderzoek naar de oude lijn", "dat er een nieuwe verkiezing komt"], "optionsEn": ["that the farmers in the river meadows get more money", "an investigation of the old line", "that there is a new election"], "answer": 1},
+    {"q": "Waar is Gert tijdens het gesprek?", "en": "Where is Gert during the conversation?", "options": ["in de keuken", "op het gemeentehuis", "in de stal"], "optionsEn": ["in the kitchen", "at the town hall", "in the cowshed"], "answer": 0},
+    {"q": "Wat bedoelt Gert waarschijnlijk?", "en": "What does Gert probably mean?", "options": ["Hij is opgelucht dat hij niet gekozen is.", "Hij is eigenlijk wel teleurgesteld.", "Hij wil nooit meer met politiek te maken hebben."], "optionsEn": ["He's relieved that he wasn't elected.", "He is actually disappointed.", "He never wants anything to do with politics again."], "answer": 1},
+    {"q": "Wanneer is de officiële uitslag bekend?", "en": "When will the official result be known?", "options": ["over een half uur", "over een paar dagen", "morgenochtend vroeg"], "optionsEn": ["in half an hour", "in a few days", "early tomorrow morning"], "answer": 1}
+   ]
+  },
+  {
+   "id": "b2-12-h2",
+   "title": "How to write a news report",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "the chief editor's short talk to new interns on their first morning",
+   "gloss": [
+    {"x": "het huis", "en": "here: the firm, this paper"},
+    {"x": "schrappen (schrapte)", "en": "to cut, delete"},
+    {"x": "wezenlijk", "en": "essential"}
+   ],
+   "paras": [
+    [
+     {"x": "Goedemorgen allemaal, en welkom op de redactie. Ik ben Frank Bakker, de hoofdredacteur.", "en": "Good morning, everyone, and welcome to the newsroom. I'm Frank Bakker, the chief editor.", "s": "Frank"},
+     {"x": "Jullie zijn hier om te leren schrijven, dus ik houd het kort.", "en": "You're here to learn to write, so I'll keep it short.", "s": "Frank"},
+     {"x": "Een nieuwsbericht beantwoordt zes vragen: wie, wat, waar, wanneer, waarom en hoe. Zes W's, zeggen we hier, ook al begint hoe met een h.", "en": "A news report answers six questions: who, what, where, when, why and how. Six W's, we say here, even though hoe starts with an h.", "s": "Frank"}
+    ],
+    [
+     {"x": "Het belangrijkste staat bovenaan. De eerste alinea noemen we de intro.", "en": "The most important thing goes at the top. We call the first paragraph the intro.", "s": "Frank"},
+     {"x": "In de intro staat het hele nieuws, in één of twee zinnen. Wie alleen de intro leest, moet weten wat er is gebeurd.", "en": "The intro holds the whole news, in one or two sentences. Anyone who reads only the intro must know what has happened.", "s": "Frank"},
+     {"x": "Mijn regel: een intro heeft nooit meer dan vijfendertig woorden. Tellen mag.", "en": "My rule: an intro never has more than thirty-five words. You're allowed to count.", "s": "Frank"}
+    ],
+    [
+     {"x": "Dan de belangrijkste regel van dit huis: hoor en wederhoor.", "en": "Then the most important rule of this house: hearing both sides.", "s": "Frank"},
+     {"x": "Schrijf je over iemand, dan bel je die persoon voordat het stuk verschijnt. Ook als het laat is. Ook als je denkt dat je het antwoord al weet.", "en": "If you write about someone, you ring that person before the piece appears. Even if it's late. Even if you think you already know the answer.", "s": "Frank"},
+     {"x": "Neemt er niemand op, dan schrijf je dat ook: we hebben geprobeerd hem te bereiken.", "en": "If nobody answers, you write that too: we tried to reach him.", "s": "Frank"}
+    ],
+    [
+     {"x": "De krant verschijnt op woensdag, maar de website wacht niet. Wat vandaag gebeurt, staat vandaag online.", "en": "The paper comes out on Wednesday, but the website doesn't wait. What happens today is online today.", "s": "Frank"},
+     {"x": "De eindredactie maakt de kop en kort jullie stukken in als het moet. En we korten altijd in van onderaf.", "en": "The subeditors write the headline and cut your pieces if they have to. And we always cut from the bottom.", "s": "Frank"},
+     {"x": "Zet het minst belangrijke dus onderaan. Dan kunnen we snel schrappen zonder dat er iets wezenlijks verdwijnt.", "en": "So put the least important thing at the bottom. Then we can cut quickly without anything essential disappearing.", "s": "Frank"}
+    ],
+    [
+     {"x": "Wat hoort er niet in een nieuwsbericht? Je mening. Die bewaar je voor een column, als je die ooit mag schrijven.", "en": "What doesn't belong in a news report? Your opinion. You save that for a column, if you're ever allowed to write one.", "s": "Frank"},
+     {"x": "En tot slot mijn laatste advies, het enige dat ik elke week herhaal: twijfel je over een naam, een getal of een datum, dan bel je. Niet mailen. Bellen.", "en": "And finally my last piece of advice, the only one I repeat every week: if you're in doubt about a name, a figure or a date, you ring. Don't email. Ring.", "s": "Frank"}, {"x": "Wie die regels kent, schrijft een goed bericht. Wie ze vergeet, hoort dat van mij.", "en": "Whoever knows these rules writes a good report. Whoever forgets them will hear about it from me.", "s": "Frank"}
+    ]
+   ],
+   "questions": [
+    {"q": "Een nieuwsbericht beantwoordt ______ vragen.", "en": "Gap: a news report answers ______ questions.", "accept": ["zes", "6"]},
+    {"q": "De eerste alinea noemen we de ______.", "en": "Gap: we call the first paragraph the ______.", "accept": ["intro"]},
+    {"q": "Een intro heeft nooit meer dan ______ woorden.", "en": "Gap: an intro never has more than ______ words.", "accept": ["vijfendertig", "35"]},
+    {"q": "De belangrijkste regel van dit huis is hoor en ______.", "en": "Gap: the most important rule of this house is hoor en ______.", "accept": ["wederhoor"]},
+    {"q": "De krant verschijnt op ______.", "en": "Gap: the paper comes out on ______.", "accept": ["woensdag"]},
+    {"q": "We korten altijd in van ______.", "en": "Gap: we always cut from the ______.", "accept": ["onderaf", "onderen"]},
+    {"q": "Wat hoort er niet in een nieuwsbericht? Je ______.", "en": "Gap: what doesn't belong in a news report? Your ______.", "accept": ["mening", "eigen mening"]},
+    {"q": "Twijfel je over een naam? Niet mailen, maar ______.", "en": "Gap: in doubt about a name? Don't email, but ______.", "accept": ["bellen"]}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-12-d1",
+   "title": "Er, het and agreement",
+   "lines": [
+    {"x": "Er zijn er maar twee gekozen.", "en": "Only two of them have been elected."},
+    {"x": "Ik heb het gelezen, maar het was lang.", "en": "I read it, but it was long."},
+    {"x": "Een aantal kiezers is niet gekomen.", "en": "A number of voters did not come."},
+    {"x": "Er staan dit jaar acht lijsten op het stembiljet.", "en": "There are eight lists on the ballot paper this year."},
+    {"x": "De uitslag van de verkiezingen is om middernacht bekend.", "en": "The result of the elections is known at midnight."},
+    {"x": "Iedereen met een stempas mag zijn stem uitbrengen.", "en": "Everyone with a polling card may cast their vote."},
+    {"x": "De woordvoerder wilde er niets over zeggen.", "en": "The spokesperson would say nothing about it."},
+    {"x": "Er wordt in het dorp veel over gepraat.", "en": "People in the village are talking about it a lot."},
+    {"x": "De meeste kandidaten wonen in de regio.", "en": "Most of the candidates live in the region."},
+    {"x": "Geen van beide kandidaten is gekozen.", "en": "Neither candidate has been elected."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-12-tr1",
+   "title": "Noor's report for the website",
+   "intro": "Noor's report on the night of the election. Keep the list's name as it is: Bewoners en Boeren Uiterwaarden. De waterschapsverkiezingen: the water board elections. De opkomst: the turnout. Samenwerken: to work together.",
+   "lines": [
+    {"en": "The list Bewoners en Boeren Uiterwaarden has won two seats in the water board elections.", "x": "De lijst Bewoners en Boeren Uiterwaarden heeft bij de waterschapsverkiezingen twee zetels gewonnen.", "alts": ["De lijst Bewoners en Boeren Uiterwaarden heeft twee zetels gewonnen bij de waterschapsverkiezingen.", "Bewoners en Boeren Uiterwaarden heeft bij de waterschapsverkiezingen twee zetels gewonnen.", "Bewoners en Boeren Uiterwaarden heeft twee zetels gewonnen bij de waterschapsverkiezingen.", "De lijst Bewoners en Boeren Uiterwaarden heeft in de waterschapsverkiezingen twee zetels gewonnen.", "De lijst Bewoners en Boeren Uiterwaarden won bij de waterschapsverkiezingen twee zetels."]},
+    {"en": "The turnout was higher than last time.", "x": "De opkomst was hoger dan de vorige keer.", "alts": ["De opkomst was hoger dan vorige keer."]},
+    {"en": "A number of voters did not know what the water board does.", "x": "Een aantal kiezers wist niet wat het waterschap doet.", "alts": ["Een aantal kiezers wisten niet wat het waterschap doet.", "Een aantal kiezers wist niet wat het waterschap precies doet.", "Een aantal kiezers wisten niet wat het waterschap precies doet."]},
+    {"en": "The list's leader says that the plan must be investigated again.", "x": "De lijsttrekker zegt dat het plan opnieuw moet worden onderzocht.", "alts": ["De lijsttrekker zegt dat het plan opnieuw onderzocht moet worden.", "De lijsttrekker zegt dat het plan nog een keer moet worden onderzocht.", "De lijsttrekker zegt dat het plan nog een keer onderzocht moet worden.", "De lijsttrekker van de lijst zegt dat het plan opnieuw moet worden onderzocht."]},
+    {"en": "In a response the water board says that it will work with every party.", "x": "In een reactie laat het waterschap weten dat het met elke partij zal samenwerken.", "alts": ["Het waterschap laat in een reactie weten dat het met elke partij zal samenwerken.", "In een reactie laat het waterschap weten dat het met elke partij gaat samenwerken.", "Het waterschap laat in een reactie weten dat het met elke partij gaat samenwerken.", "In een reactie laat het waterschap weten dat het met iedere partij zal samenwerken.", "In een reactie zegt het waterschap dat het met elke partij zal samenwerken.", "In een reactie laat het waterschap weten dat het met alle partijen zal samenwerken."]},
+    {"en": "Everyone is welcome at the first meeting.", "x": "Iedereen is welkom bij de eerste vergadering.", "alts": ["Iedereen is welkom op de eerste vergadering.", "Bij de eerste vergadering is iedereen welkom.", "Op de eerste vergadering is iedereen welkom."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-12-b1",
+   "title": "Election day",
+   "sents": [
+    {"x": "Gisteren waren er verkiezingen voor het waterschap.", "en": "Yesterday there were elections for the water board."},
+    {"x": "Een aantal kiezers wist niet wat het waterschap doet.", "en": "A number of voters did not know what the water board does."},
+    {"x": "Toch was de opkomst hoger dan de vorige keer.", "en": "Still, the turnout was higher than last time."}, {"x": "Veel mensen gingen al vroeg in de ochtend stemmen, voordat ze naar hun werk gingen.", "en": "Many people went to vote early in the morning, before they went to work."},
+    {"x": "De stemmen werden in de stembureaus geteld.", "en": "The votes were counted in the polling stations."},
+    {"x": "De uitslag werd om middernacht bekendgemaakt.", "en": "The result was announced at midnight."},
+    {"x": "De nieuwe lijst won twee zetels, maar het was niet genoeg voor een meerderheid.", "en": "The new list won two seats, but it was not enough for a majority."}, {"x": "Volgens de lijsttrekker is het nog maar het begin.", "en": "According to the party leader it is only the beginning."},
+    {"x": "Er wordt in het dorp nog steeds veel over gepraat.", "en": "People in the village are still talking about it a lot."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-12-sc1",
+   "title": "A mistake about my street",
+   "brief": "Last Wednesday the paper wrote that the road works in your street will last a year. In fact they will take three weeks, and your neighbours are worried. You ring the newsroom. Say u. De wegwerkzaamheden: the road works. De rectificatie: the printed correction.",
+   "turns": [
+    {"npc": "Redactie, goedemiddag, met Frank Bakker.", "npcEn": "Newsroom, good afternoon, Frank Bakker speaking.", "intent": "Say who you are and that there is a mistake in a report about your street.", "accept": ["Goedemiddag, u spreekt met Sara de Wit. Er staat een fout in een bericht over mijn straat.", "Goedemiddag. Mijn naam is Sara de Wit, en ik bel over een fout in uw krant over mijn straat.", "Goedemiddag, met Sara de Wit. Het bericht over mijn straat klopt niet."], "free": true, "require": [
+     {"label": "the mistake: een fout, klopt niet", "type": "regex", "pattern": "fout|klopt niet|vergissing|niet juist"},
+     {"label": "your street", "type": "regex", "pattern": "straat"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat spijt me. Over welk bericht gaat het, en wat klopt er niet?", "npcEn": "I'm sorry about that. Which report is it, and what is wrong?", "intent": "Say it was in Wednesday's paper: it said the road works in your street will take a year, but they will take three weeks.", "accept": ["Het stond woensdag in de krant. Er stond dat de wegwerkzaamheden een jaar duren, maar ze duren drie weken.", "In de krant van woensdag staat dat de werkzaamheden in onze straat een jaar duren. Dat is niet waar: het zijn drie weken.", "Het bericht van afgelopen woensdag. Volgens u duren de wegwerkzaamheden een jaar, maar het is maar drie weken."], "require": [
+     {"label": "when: woensdag", "type": "regex", "pattern": "woensdag"},
+     {"label": "the real length: drie weken", "type": "regex", "pattern": "drie weken|3 weken"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dank u. Ik zie het. Onze verslaggever heeft de gemeente gebeld, maar de bewoners niet, begrijp ik. Wij werken altijd met hoor en wederhoor.", "npcEn": "Thank you. I see it. Our reporter rang the gemeente, but not the residents, I understand. We always work with hoor en wederhoor.", "intent": "You don't know the term hoor en wederhoor. Ask what it means.", "accept": ["Pardon, wat bedoelt u met hoor en wederhoor?", "Wat betekent hoor en wederhoor precies?", "Neemt u me niet kwalijk, maar wat is hoor en wederhoor?", "Kunt u uitleggen wat hoor en wederhoor betekent?"], "require": [
+     {"label": "the term: hoor en wederhoor", "type": "regex", "pattern": "wederhoor"},
+     {"label": "ask what it means: wat bedoelt u, wat betekent, uitleggen", "type": "regex", "pattern": "bedoelt u|betekent|uitleg|wat is"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat betekent dat we iedereen over wie we schrijven, laten reageren. Hier hebben we de bewoners niet gesproken. Dat had wel gemoeten.", "npcEn": "It means that we let everyone we write about respond. Here we didn't speak to the residents. We should have.", "intent": "Say that the people in your street are worried now, and ask what the paper is going to do about it.", "accept": ["De mensen in mijn straat maken zich nu zorgen. Wat gaat de krant eraan doen?", "Mijn buren zijn nu ongerust. Wat gaat u daaraan doen?", "Veel buren maken zich zorgen. Hoe gaat u dit rechtzetten?"], "require": [
+     {"label": "worried: zich zorgen maken, ongerust, bezorgd", "type": "regex", "pattern": "zorgen|ongerust|bezorgd|schrikken|geschrokken"},
+     {"label": "ask what they will do: wat gaat u doen, rechtzetten, oplossen", "type": "regex", "pattern": "doen|rechtzetten|oplossen|verbeteren"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "We kunnen volgende week een rectificatie plaatsen.", "npcEn": "We can print a correction next week.", "intent": "Ask where it will be printed: you want it in the same place as the report, not small at the back.", "accept": ["Waar komt die rectificatie te staan? Ik wil graag dat hij op dezelfde plek staat als het bericht.", "Op welke pagina komt de rectificatie? Het liefst op dezelfde pagina als het bericht, en niet klein achterin.", "Komt de rectificatie op dezelfde plaats als het bericht? Niet klein achter in de krant, hoop ik."], "require": [
+     {"label": "where: welke pagina, plek, plaats", "type": "regex", "pattern": "pagina|plek|plaats|waar"},
+     {"label": "the same place: dezelfde", "type": "regex", "pattern": "zelfde"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Het bericht stond op pagina drie. Ik zal de rectificatie ook op pagina drie zetten.", "npcEn": "The report was on page three. I'll put the correction on page three as well.", "intent": "Say that is fine, and ask whether the report on the website can be corrected today too.", "accept": ["Dat is goed. Kan het bericht op de website vandaag ook worden aangepast?", "Prima, dank u. Kunt u het bericht op de website vandaag al verbeteren?", "Dat vind ik goed. En kan de fout op de website vandaag nog worden verbeterd?"], "require": [
+     {"label": "the website", "type": "regex", "pattern": "website|site"},
+     {"label": "today: vandaag", "type": "regex", "pattern": "vandaag"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat doe ik direct. Mag ik uw naam nog even noteren, voor het geval de verslaggever vragen heeft?", "npcEn": "I'll do that straight away. May I just note your name, in case the reporter has questions?", "intent": "Give your name, say he can best email you, and thank him.", "accept": ["Natuurlijk. Ik ben Sara de Wit. U kunt mij het beste mailen. Hartelijk bedankt voor uw hulp.", "Mijn naam is Sara de Wit. Mailen is voor mij het makkelijkst. Dank u wel.", "Sara de Wit. Als de verslaggever vragen heeft, kan hij me mailen. Bedankt."], "free": true, "require": [
+     {"label": "email: mailen", "type": "regex", "pattern": "mail"},
+     {"label": "thanks: dank u, bedankt", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-12-k1",
+   "title": "Media and elections",
+   "brief": "Talk about the news and about elections. Short questions want one or two sentences; Middle ones three to five. Each question says which it is. The two pictures want four or five sentences, and the last task is a prepared talk of 12 to 15 sentences.",
+   "prompts": [
+    {"x": "Ga jij woensdag eigenlijk stemmen?", "en": "A friend asks whether you are going to vote. Answer with a reason. (Short)", "s": "Noor", "hints": ["Ja, want ...", "Nee, omdat ..."], "model": [
+     {"x": "Ja, ik ga zeker stemmen.", "en": "Yes, I'm definitely going to vote."},
+     {"x": "Het waterschap beslist over de dijk achter mijn huis, en daar wil ik iets over te zeggen hebben.", "en": "The water board decides about the dike behind my house, and I want to have a say in that."}
+    ]},
+    {"x": "Waar haal jij je nieuws eigenlijk vandaan?", "en": "Say where you get most of your news. (Short)", "s": "Bas", "hints": ["Ik lees het nieuws meestal ...", "In het weekend ..."], "model": [
+     {"x": "Ik lees het meeste nieuws op mijn telefoon, meestal in de trein.", "en": "I read most of the news on my phone, usually on the train."},
+     {"x": "In het weekend lees ik er een papieren krant bij.", "en": "At the weekend I read a paper newspaper as well."}
+    ]},
+    {"x": "Hoe gaan verkiezingen eigenlijk in jouw land?", "en": "Describe how elections work in your country. (Middle)", "s": "Yara", "hints": ["In mijn land wordt er ... gestemd.", "Je krijgt ...", "Daar ...", "De uitslag ..."], "model": [
+     {"x": "In mijn land wordt er om de vier jaar gestemd voor het parlement.", "en": "In my country there's a vote for parliament every four years."},
+     {"x": "Je krijgt thuis een kaart, en daarmee ga je naar een stembureau in een school of een sporthal.", "en": "You get a card at home, and you take it to a polling station in a school or a sports hall."},
+     {"x": "Daar zet je in een hokje een kruisje achter een naam.", "en": "There, in a booth, you put a cross next to a name."},
+     {"x": "De stemmen worden 's avonds met de hand geteld, en de volgende ochtend is de uitslag bekend.", "en": "The votes are counted by hand in the evening, and the next morning the result is known."}
+    ]},
+    {"x": "Is lokaal nieuws nog belangrijk, nu iedereen het landelijke nieuws online leest?", "en": "Is local news still important when everyone reads national news online? Give your opinion. (Middle)", "s": "Frank", "hints": ["Ik vind dat ...", "Ten eerste ...", "Bovendien ...", "Daarom ..."], "model": [
+     {"x": "Ik vind dat lokaal nieuws juist nu heel belangrijk is.", "en": "I think local news matters a great deal, now more than ever."},
+     {"x": "Ten eerste lees je in het landelijke nieuws bijna nooit iets over je eigen gemeente.", "en": "Firstly, you hardly ever read anything about your own gemeente in the national news."},
+     {"x": "Bovendien houden lokale journalisten in de gaten wat de gemeente en het waterschap doen.", "en": "What's more, local journalists keep an eye on what the gemeente and the water board do."},
+     {"x": "Daarom zou ik het jammer vinden als er geen lokale krant meer was.", "en": "That's why I'd be sorry if there were no local paper any more."}
+    ]},
+    {"role": "ask", "en": "The newsreader said the word opkomst, and you did not know it. Ask your neighbour what it means. (Short)", "hints": ["Wat betekent ... eigenlijk?", "Dat woord ken ik niet."], "model": [
+     {"x": "Wat betekent opkomst eigenlijk?", "en": "What does opkomst actually mean?"},
+     {"x": "Dat woord ken ik niet.", "en": "I don't know that word."}
+    ]},
+    {"x": "Vergelijk de twee foto's. Wat zijn de voordelen en de nadelen van elke manier om het nieuws te volgen, en wat heeft u zelf liever?", "en": "Picture 1: an old man reading a printed local paper at a kitchen table. Picture 2: a young woman reading the news on her phone on a train. Compare them: the pros and cons of each way of following the news, and which you prefer.", "s": "Interviewer", "hints": ["In het eerste plaatje ...", "Op de tweede foto daarentegen ...", "Het voordeel van ... is dat ...", "Ik zou zelf ..., omdat ..."], "model": [
+     {"x": "In het eerste plaatje zit een oudere man aan de keukentafel met een papieren krant.", "en": "In the first picture an older man is sitting at the kitchen table with a printed paper."},
+     {"x": "Op de tweede foto daarentegen leest een jonge vrouw het nieuws op haar telefoon in de trein.", "en": "In the second photo, on the other hand, a young woman is reading the news on her phone on the train."},
+     {"x": "Het voordeel van een papieren krant is dat je rustig leest en dat er veel lokaal nieuws in staat.", "en": "The advantage of a printed paper is that you read calmly and that there's a lot of local news in it."},
+     {"x": "Het voordeel van de telefoon is dat het nieuws er meteen op staat, maar het nadeel is dat er ook veel nepnieuws tussen zit.", "en": "The advantage of the phone is that the news is on it straight away, but the drawback is that there's a lot of fake news mixed in."},
+     {"x": "Ik zou zelf voor de telefoon kiezen, omdat ik weinig tijd heb, maar in het weekend lees ik graag de krant.", "en": "I'd choose the phone myself, because I have little time, but at the weekend I like reading the paper."}
+    ]},
+    {"x": "Wat laat de grafiek zien, en wat moet het waterschap volgens u doen?", "en": "A chart in English: turnout at water board elections in one region: 2015 44 percent, 2019 51 percent, 2023 55 percent; residents who know what the water board does: 30, 35 and 38 percent. Say what the chart shows and what the water board should do. Prepare a talk of 12 to 15 sentences.", "s": "Interviewer", "hints": ["1. Wat de grafiek laat zien: de grafiek laat twee dingen zien ...", "2. De opvallendste cijfers: tussen 2015 en 2023 ...", "3. Wat het waterschap moet doen: ten eerste ..., daarnaast ..., ten slotte ..."], "model": [
+     {"x": "De grafiek laat twee dingen zien over de waterschapsverkiezingen in één regio.", "en": "The chart shows two things about the water board elections in one region."},
+     {"x": "Het eerste is de opkomst: hoeveel procent van de kiesgerechtigden zijn stem heeft uitgebracht.", "en": "The first is the turnout: what percentage of those entitled to vote cast their vote."},
+     {"x": "In 2015 was dat 44 procent, in 2019 51 procent en in 2023 al 55 procent.", "en": "In 2015 that was 44 percent, in 2019 51 percent and in 2023 as much as 55 percent."},
+     {"x": "De opkomst is in acht jaar dus met elf procentpunten gestegen.", "en": "So turnout rose by eleven percentage points in eight years."},
+     {"x": "Het tweede is hoeveel bewoners weten wat het waterschap doet.", "en": "The second is how many residents know what the water board does."},
+     {"x": "Dat was in 2015 30 procent, en in 2023 38 procent.", "en": "That was 30 percent in 2015, and 38 percent in 2023."},
+     {"x": "Het opvallendste vind ik dat er meer mensen stemmen dan er weten wat het waterschap doet.", "en": "What strikes me most is that more people vote than know what the water board does."},
+     {"x": "In 2023 stemde 55 procent, terwijl maar 38 procent wist waarvoor het waterschap zorgt.", "en": "In 2023, 55 percent voted, while only 38 percent knew what the water board takes care of."},
+     {"x": "Een groot deel van de kiezers stemt dus zonder precies te weten waar het over gaat.", "en": "So a large part of the voters vote without knowing exactly what it's about."},
+     {"x": "Daarom vind ik dat het waterschap beter moet uitleggen wat het doet.", "en": "That's why I think the water board should explain better what it does."},
+     {"x": "Ten eerste zou het op scholen les kunnen geven over dijken en water.", "en": "Firstly, it could give lessons about dikes and water in schools."},
+     {"x": "Daarnaast kan het bij grote plannen avonden organiseren in de dorpen zelf, niet alleen op het kantoor.", "en": "Besides that, when there are big plans it can hold evenings in the villages themselves, not only at the office."},
+     {"x": "Ten slotte zou het voor de verkiezingen een korte, duidelijke folder kunnen sturen.", "en": "Finally, before the elections it could send out a short, clear leaflet."},
+     {"x": "Als meer mensen weten wat het waterschap doet, stemmen ze ook bewuster.", "en": "If more people know what the water board does, they will also vote more consciously."}
+    ]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-12-w1",
+   "title": "A news item for the neighbourhood website",
+   "prompt": "Write a short news item for your neighbourhood website about an event in your street, such as a street party, a new playground or a fallen tree: a headline, then who, what, where and when, and a quote from someone who was there. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Headline: short, in the present", "Lead: who, what, where and when in one or two sentences", "Details: how it went", "A quote: '...,' zegt ...", "The least important last"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "A quote with its source: zegt, zei, vertelt", "type": "regex", "pattern": "zegt|zei|vertelt|vertelde|aldus"},
+    {"label": "When it happened: a day, gisteren, vorige week", "type": "regex", "pattern": "maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|gisteren|vorige week|vanochtend"},
+    {"label": "A headline, then paragraphs with an empty line between them", "type": "regex", "pattern": "\\n\\s*\\n[\\s\\S]*\\n\\s*\\n"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Buren vieren eerste straatfeest in de Lindelaan\n\nIn de Lindelaan is zaterdag voor het eerst een straatfeest gehouden. Er kwamen ongeveer tachtig bewoners, van baby's tot de oudste bewoner van de straat, die volgende maand 92 wordt.\n\nHet feest begon om twee uur met koffie en taart. Er werden spelletjes gedaan voor de kinderen, en 's avonds stond er een grote barbecue midden op straat. De gemeente had de straat daarvoor een dag afgesloten.\n\n'We wonen hier al jaren naast elkaar, maar veel mensen kenden elkaar niet,' zegt organisator Fleur Mol. 'Nu wel.'\n\nDe bewoners hebben het feest zelf betaald. Volgend jaar willen ze het opnieuw organiseren."
+  },
+  {
+   "id": "b2-12-w2",
+   "title": "An election report",
+   "prompt": "Write a news report of 250 to 350 words for a local news website from these notes. Water board elections, Wednesday. Turnout 58 percent (last time 54). New list 'Bewoners en Boeren Uiterwaarden', set up in January: 2 seats. Leader Hester Wijnands: 'More than we dared to hope. First we want the old line in the meadows investigated.' Third on the list, farmer Gert Wolters: not elected, says he did not want to be. Water board spokesperson: will work with every party; no comment yet on the route of the side channel. Count finished at midnight; official result in a few days. Give a headline, a lead, the body with quotes, and the other side's reaction.",
+   "minWords": 250,
+   "maxWords": 350,
+   "plan": ["Headline: short, in the present", "Lead: the whole news in one or two sentences", "The result and the turnout, with figures", "Quotes from the list's leader", "The other side: the water board's reaction", "What happens next, the least important last"],
+   "checks": [
+    {"label": "At least 250 words", "type": "minWords", "n": 250},
+    {"label": "A headline and paragraphs, with an empty line between them", "type": "regex", "pattern": "(\\n\\s*\\n[\\s\\S]*){4}"},
+    {"label": "Figures: the turnout", "type": "regex", "pattern": "\\d|procent"},
+    {"label": "Quotes with their source: zegt, laat weten, aldus", "type": "regex", "pattern": "zegt|zei|laat weten|liet weten|aldus|vertelt"},
+    {"label": "Both sides: in een reactie, de woordvoerder", "type": "regex", "pattern": "reactie|woordvoerder|laat weten"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Nieuwe lijst wint twee zetels in waterschap\n\nDe nieuwe lijst Bewoners en Boeren Uiterwaarden heeft bij de waterschapsverkiezingen van woensdag twee zetels gewonnen. De lijst werd pas in januari opgericht, en twee zetels is meer dan verwacht.\n\nDe opkomst was met 58 procent hoger dan de vorige keer, toen 54 procent van de kiesgerechtigden zijn stem uitbracht. De telling in de stembureaus duurde tot middernacht. Het waterschap maakt de officiële uitslag over een paar dagen bekend.\n\nLijsttrekker Hester Wijnands is blij met de uitslag. 'Dit is meer dan we durfden te hopen,' zegt ze. Volgens Wijnands vraagt de lijst eerst om een onderzoek naar een oude lijn in de weilanden. 'Daar wordt nu veel over gepraat, maar er is nog nooit goed naar gekeken.' Met twee zetels kan de lijst het plan voor de nevengeul niet tegenhouden. 'Dat weten we,' zegt Wijnands. 'Maar er zal naar ons geluisterd moeten worden.'\n\nIn een reactie laat een woordvoerder van het waterschap weten dat het waterschap met elke partij zal samenwerken. Over de route van de nevengeul wilde hij nog niets zeggen. Het algemeen bestuur neemt daar dit voorjaar een besluit over.\n\nBewoners en Boeren Uiterwaarden werd opgericht door mensen uit de uiterwaarden die vinden dat er over hun land wordt beslist zonder dat ze worden gehoord. De lijst voerde vooral campagne aan keukentafels en op de markt.\n\nNummer drie op de lijst, melkveehouder Gert Wolters, is niet gekozen. Hij zegt dat hij dat ook niet wilde. 'Ik moet er om vijf uur weer uit voor de koeien.'\n\nDe nieuwe leden van het algemeen bestuur worden over een paar weken geïnstalleerd."
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"There are two press releases.\": which one?", "options": ["Er zijn twee persberichten.", "Er is twee persberichten.", "Er zijn er twee persberichten."], "answer": 0, "why": "An indefinite plural subject: er zijn.", "lesson": "b2-12-l1"},
+  {"kind": "gap", "q": "___ wordt morgen een persconferentie gehouden.", "x": "Er", "en": "A press conference will be held tomorrow.", "why": "An indefinite subject in the passive: er.", "lesson": "b2-12-l1"},
+  {"kind": "fix", "bad": "Er kwamen de journalisten om tien uur binnen.", "x": "De journalisten kwamen om tien uur binnen.", "alts": ["Om tien uur kwamen de journalisten binnen."], "en": "The journalists came in at ten.", "why": "A definite subject: no er.", "lesson": "b2-12-l1"},
+  {"kind": "type", "en": "Nobody wanted to talk about it.", "x": "Niemand wilde erover praten.", "alts": ["Niemand wilde daarover praten.", "Niemand wilde erover spreken.", "Niemand wilde er iets over zeggen."], "why": "Erover.", "lesson": "b2-12-l1"},
+  {"kind": "choose", "q": "\"It's being talked about.\": which one?", "options": ["Er wordt er over gepraat.", "Er wordt over gepraat.", "Er over wordt gepraat."], "answer": 1, "why": "One er does both jobs.", "lesson": "b2-12-l1"},
+  {"kind": "choose", "q": "Wat bedoelt de wethouder?", "en": "What does the alderman mean?", "x": "Op de vraag of hij stopt, zei de wethouder: geen commentaar.", "options": ["Hij stopt zeker niet als wethouder.", "Hij wil er niets over zeggen.", "Hij stopt morgen, na de vergadering."], "optionsEn": ["He is certainly not stopping as alderman.", "He doesn't want to say anything about it.", "He's stopping tomorrow, after the meeting."], "answer": 1, "why": "Geen commentaar = no comment.", "lesson": "b2-12-l1"},
+  {"kind": "gap", "q": "Heb je er al ___ nagedacht?", "x": "over", "en": "Have you thought about it yet?", "why": "Er ... over around the middle.", "lesson": "b2-12-l1"},
+  {"kind": "choose", "q": "\"Everyone has voted.\": which one?", "options": ["Iedereen hebben gestemd.", "Iedereen heeft gestemd.", "Iedereen is gestemd."], "answer": 1, "why": "Iedereen: singular; stemmen takes hebben.", "lesson": "b2-12-l2"},
+  {"kind": "fix", "bad": "Ik heb de folder gelezen, maar was niet duidelijk.", "x": "Ik heb de folder gelezen, maar het was niet duidelijk.", "alts": ["Ik heb de folder gelezen, maar die was niet duidelijk.", "Ik las de folder, maar het was niet duidelijk."], "en": "I read the leaflet, but it wasn't clear.", "why": "Never drop the subject.", "lesson": "b2-12-l2"},
+  {"kind": "gap", "q": "De meeste mensen in het dorp ___ (stemmen) gisteren op de nieuwe lijst.", "x": "stemden", "en": "Most people in the village voted for the new list yesterday.", "why": "De meeste: plural.", "lesson": "b2-12-l2"},
+  {"kind": "type", "en": "The result of the count is known.", "x": "De uitslag van de telling is bekend.", "alts": ["De uitslag van de telling is nu bekend."], "why": "The subject is de uitslag.", "lesson": "b2-12-l2"},
+  {"kind": "choose", "q": "Wat is een stempas?", "en": "What is a stempas?", "x": "Neem uw stempas mee naar het stembureau. Zonder stempas kunt u niet stemmen.", "options": ["een lijst met de namen van alle kandidaten", "een kaart waarmee je mag stemmen", "het papier waarop je stemt"], "optionsEn": ["a list with the names of all the candidates", "a card that lets you vote", "the paper you vote on"], "answer": 1, "why": "Zonder stempas kunt u niet stemmen.", "lesson": "b2-12-l2"},
+  {"kind": "gap", "q": "Er ___ (zijn) vanavond maar drie stembureaus open.", "x": "zijn", "en": "There are only three polling stations open tonight.", "why": "The subject behind the verb is plural.", "lesson": "b2-12-l2"},
+  {"kind": "type", "en": "Will she win? I hope so.", "x": "Wint ze? Ik hoop het.", "alts": ["Gaat ze winnen? Ik hoop het.", "Zal ze winnen? Ik hoop het.", "Wint zij? Ik hoop het.", "Gaat zij winnen? Ik hoop het."], "why": "Ik hoop het: het is needed.", "lesson": "b2-12-l2"},
+  {"kind": "fix", "bad": "Wij werden door de boeren veel steun gegeven.", "x": "Wij kregen veel steun van de boeren.", "alts": ["We kregen veel steun van de boeren.", "Wij kregen van de boeren veel steun.", "We kregen van de boeren veel steun.", "Wij hebben veel steun gekregen van de boeren.", "We hebben veel steun gekregen van de boeren.", "Ons werd door de boeren veel steun gegeven."], "en": "We got a lot of support from the farmers.", "why": "Whoever gets something is the subject of krijgen.", "lesson": "b2-12-l2"},
+  {"kind": "choose", "q": "\"... because the votes are still being counted.\": which one?", "options": ["... omdat de stemmen worden nog geteld.", "... omdat de stemmen nog worden geteld.", "... omdat worden de stemmen nog geteld."], "answer": 1, "why": "Omdat sends the verbs last.", "lesson": "b2-12-l2"},
+  {"kind": "choose", "q": "Welke zin is een goede intro?", "en": "Which sentence is a good lead?", "options": ["Het was een lange, spannende avond in het gemeentehuis.", "De nieuwe lijst heeft woensdag twee zetels gewonnen.", "Om middernacht dronk de lijsttrekker een glas wijn."], "optionsEn": ["It was a long, exciting evening in the town hall.", "The new list won two seats on Wednesday.", "At midnight the party leader drank a glass of wine."], "answer": 1, "why": "The whole news in one sentence.", "lesson": "b2-12-l3"},
+  {"kind": "fix", "bad": "De woordvoerder zegt, dat er nog geen besluit is.", "x": "De woordvoerder zegt dat er nog geen besluit is.", "en": "The spokesperson says there is no decision yet.", "why": "No comma before dat.", "lesson": "b2-12-l3"},
+  {"kind": "type", "en": "The editor has cut my report.", "x": "De redacteur heeft mijn verslag ingekort.", "alts": ["De eindredacteur heeft mijn verslag ingekort.", "De eindredactie heeft mijn verslag ingekort."], "why": "Inkorten, ingekort.", "lesson": "b2-12-l3"},
+  {"kind": "gap", "q": "Volgens ingewijden ___ (willen) de lijsttrekker stoppen.", "x": "wil", "en": "According to insiders the party leader wants to stop.", "why": "After volgens ... the verb comes next, and it agrees with de lijsttrekker.", "lesson": "b2-12-l3"},
+  {"kind": "choose", "q": "Wat ontbreekt er in dit bericht?", "en": "What is missing from this report?", "x": "Bewoners zijn boos over het plan van het waterschap. 'Ze luisteren niet naar ons,' zegt een bewoner.", "options": ["een citaat van een van de bewoners", "een reactie van het waterschap", "de mening van de bewoners"], "optionsEn": ["a quote from one of the residents", "a response from the water board", "the residents' opinion"], "answer": 1, "why": "Hoor en wederhoor: the water board must react.", "lesson": "b2-12-l3"},
+  {"kind": "fix", "bad": "Volgens de redacteur het verslag is te lang.", "x": "Volgens de redacteur is het verslag te lang.", "en": "According to the editor the report is too long.", "why": "After volgens ... the verb comes next.", "lesson": "b2-12-l3"}
+ ]
+}

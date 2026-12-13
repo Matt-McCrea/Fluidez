@@ -1,0 +1,964 @@
+{
+  "id": "b2-13",
+  "band": "B2",
+  "n": 13,
+  "title": "According to sources",
+  "goal": "Report news that is not confirmed with the conditional, read and write headlines made of nouns, and give figures, fractions, percentages and frequencies exactly; check a rumour.",
+  "canDo": [
+    "use the conditional and past conditional for unconfirmed news: le maire aurait signé, l'accident aurait fait deux blessés",
+    "name sources: selon, d'après, de source sûre, à en croire, il paraît que, aux dires de",
+    "read and write headlines made of nouns: Fermeture de la ligne : la colère des usagers",
+    "give figures: fractions, percentages, une hausse de 3 %, un sur deux, deux fois plus, en moyenne, and frequencies: un lundi sur deux, chaque fois que",
+    "check a rumour and say what is confirmed and what is not"
+  ],
+  "lessons": [
+    {
+      "id": "b2-13-l1",
+      "title": "The mayor is said to have signed: unconfirmed news",
+      "canDo": "report news that is not confirmed with the conditional, and name its source",
+      "intro": "News that is not confirmed goes in the conditional in French: la région préparerait un accord (is said to be preparing a deal). A past fact takes the past conditional: le contrat aurait été signé. Then the ways to name a source, and this unit's verbs.",
+      "words": [
+        { "x": "selon", "en": "according to" },
+        { "x": "d'après", "en": "according to" },
+        { "x": "de source sûre", "en": "from a reliable source" },
+        { "x": "à en croire", "en": "if we are to believe" },
+        { "x": "aux dires de", "en": "according to (what someone says)" },
+        { "x": "il paraît que", "en": "I hear that, apparently" },
+        { "x": "présumé / présumée", "en": "alleged" },
+        { "x": "supposé / supposée", "en": "supposed" },
+        { "x": "une allégation", "en": "an allegation" },
+        { "x": "infirmer", "en": "to show to be false" },
+        { "x": "déduire", "en": "to deduce" },
+        { "x": "une déduction", "en": "a deduction" },
+        { "x": "observer", "en": "to observe" },
+        { "x": "un observateur / une observatrice", "en": "an observer" },
+        { "x": "marquer", "en": "to mark, to score" },
+        { "x": "une dépêche", "en": "a news agency report" },
+        { "x": "une agence de presse", "en": "a news agency" },
+        { "x": "une brève", "en": "a short news item" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "The conditional of news" },
+        { "t": "table", "head": ["Fact", "Not confirmed", "In English"], "rows": [
+          ["La région prépare un accord.", "La région préparerait un accord.", "The region is said to be preparing a deal."],
+          ["Le contrat a été signé.", "Le contrat aurait été signé.", "The contract is said to have been signed."],
+          ["L'accident a fait deux blessés.", "L'accident aurait fait deux blessés.", "The accident reportedly injured two people."],
+          ["La décision est prise.", "La décision serait prise.", "The decision has reportedly been taken."],
+          ["Les travaux commenceront en octobre.", "Les travaux commenceraient en octobre.", "The work would reportedly start in October."],
+          ["Le maire a démissionné.", "Le maire aurait démissionné.", "The mayor has reportedly resigned."]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "The present conditional for a present or future fact, the past conditional for a past one. English says <i>reportedly, allegedly, is said to</i>; French changes the verb, and often names a source too. Once the news is confirmed, it goes back to the indicative: <i>La région a confirmé que la lettre avait été signée.</i>" },
+        { "t": "h", "text": "Naming the source" },
+        { "t": "list", "items": [
+          "<i>selon, d'après</i>: <i>selon nos informations, d'après un responsable de la région</i>",
+          "<i>de source sûre</i>: from a reliable source; <i>de source officieuse</i>: unofficially",
+          "<i>à en croire</i> + noun: <i>à en croire la rumeur</i>, if the rumour is to be believed",
+          "<i>aux dires de</i>: <i>aux dires des voisins</i>, according to what the neighbours say",
+          "<i>il paraît que</i> + indicative, in speech: <i>Il paraît que la ligne va fermer.</i>",
+          "<i>présumé, supposé</i>: <i>le présumé coupable</i>, the alleged culprit; <i>une allégation</i>, an allegation"
+        ] },
+        { "t": "p", "html": "No <i>si</i> after <i>selon</i>: <i>selon la région</i>, <i>selon lui</i>. After <i>il paraît que</i>, the indicative: <i>il paraît que la ligne va fermer</i>. A reporter writes <i>selon nos informations</i>; <i>selon moi</i> gives an opinion." },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect", "Future"], "rows": [
+          ["confirmer (to confirm)", "je confirme, nous confirmons", "j'ai confirmé", "je confirmerai"],
+          ["infirmer (to show to be false)", "j'infirme, nous infirmons", "j'ai infirmé", "j'infirmerai"],
+          ["déduire (to deduce)", "je déduis, nous déduisons", "j'ai déduit", "je déduirai"],
+          ["observer (to observe)", "j'observe, nous observons", "j'ai observé", "j'observerai"],
+          ["marquer (to mark, to score)", "je marque, nous marquons", "j'ai marqué", "je marquerai"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Déduire</i> goes like <i>conduire</i>: <i>ils déduisent</i>, past participle <i>déduit</i>; <i>j'en déduis que</i>, I deduce from this that. <i>Marquer</i> is also to leave a mark: <i>cette décision marquera la vallée</i>; <i>marquer un but</i>, to score a goal." },
+        { "t": "ex", "items": [
+          { "x": "Selon nos informations, la région aurait déjà signé avec les cars.", "en": "According to our information, the region has reportedly already signed with the coaches." },
+          { "x": "L'incendie aurait fait trois blessés, d'après les pompiers.", "en": "The fire reportedly injured three people, according to the fire brigade." },
+          { "x": "À en croire la rumeur, la consultation ne servirait à rien.", "en": "If the rumour is to be believed, the consultation is pointless." },
+          { "x": "Il paraît que le train de 6 h 50 va changer d'horaire.", "en": "Apparently the 6.50 train is going to change its time." },
+          { "x": "La région a confirmé que la lettre avait été signée.", "en": "The region confirmed that the letter had been signed." },
+          { "x": "J'en déduis que personne n'a vu le document.", "en": "I deduce from this that nobody has seen the document." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Selon une source, la région a signé</i> states it as a fact: <i>Selon une source, la région aurait signé.</i><br><i>Il paraît que la ligne fermerait</i> is wrong: <i>Il paraît que la ligne va fermer.</i><br><i>Reportedly</i> is not <i>rapportement</i>: use the conditional, or <i>selon certaines sources</i>." }
+      ],
+      "rules": [
+        "Unconfirmed news: the conditional; a past fact: the past conditional: le contrat aurait été signé",
+        "Sources: selon, d'après, de source sûre, à en croire, aux dires de; never selon si",
+        "il paraît que + indicative; confirmed news goes back to the indicative",
+        "déduire like conduire: nous déduisons, déduit"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Le journaliste est-il sûr ?", "en": "Is the reporter sure?", "x": "Selon nos informations, le maire aurait démissionné hier soir.", "options": ["Oui, le maire l'a annoncé lui-même.", "Non, ce n'est pas encore confirmé.", "Oui, il était là quand c'est arrivé."], "optionsEn": ["Yes, the mayor announced it himself.", "No, it isn't confirmed yet.", "Yes, he was there when it happened."], "answer": 1, "why": "Aurait démissionné: the conditional, not confirmed." },
+            { "q": "Combien de blessés y a-t-il eu ?", "en": "How many people were injured?", "x": "L'accident aurait fait deux blessés, selon les pompiers.", "options": ["Deux, selon les pompiers", "Deux, c'est confirmé par la police", "Aucun, d'après les pompiers"], "optionsEn": ["Two, according to the fire brigade", "Two, confirmed by the police", "None, according to the fire brigade"], "answer": 0, "why": "The figure comes from one source and is not confirmed." },
+            { "q": "Que dit la rumeur ?", "en": "What does the rumour say?", "x": "À en croire la rumeur, la consultation ne servirait à rien.", "options": ["Que la consultation a été prolongée jusqu'en juin", "Que la rumeur est fausse, d'après la région", "Que la consultation est inutile"], "optionsEn": ["That the consultation has been extended until June", "That the rumour is false, according to the region", "That the consultation is pointless"], "answer": 2, "why": "Ne servirait à rien = would be pointless." },
+            { "q": "Qu'est-ce qui est confirmé ?", "en": "What is confirmed?", "x": "La région a confirmé qu'une lettre avait été signée.", "options": ["Rien, ce n'est qu'une rumeur.", "Qu'un contrat aurait peut-être été signé", "La signature d'une lettre"], "optionsEn": ["Nothing, it's only a rumour.", "That a contract may have been signed", "The signing of a letter"], "answer": 2, "why": "A confirmé: back to the indicative." },
+            { "q": "The mayor is said to have signed. Le maire ___ signé.", "options": ["a", "aurait", "avait"], "answer": 1, "why": "A past fact, not confirmed: the past conditional." },
+            { "q": "Il paraît que la ligne ___ fermer.", "options": ["irait", "aille", "va"], "answer": 2, "why": "Il paraît que + indicative." },
+            { "q": "J'___ que personne n'a lu le document. (I deduce from this)", "options": ["en déduit", "en déduis", "en déduise"], "answer": 1, "why": "Je déduis, with s." },
+            { "q": "Que sait-on du présumé coupable ?", "en": "What do we know about the alleged culprit?", "x": "Le présumé coupable a été arrêté mardi.", "options": ["Il a tout avoué devant le juge mardi.", "Sa culpabilité n'est pas prouvée.", "Il a été jugé et condamné mardi."], "optionsEn": ["He confessed everything to the judge on Tuesday.", "His guilt has not been proved.", "He was tried and sentenced on Tuesday."], "answer": 1, "why": "Présumé = alleged: not proved." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "News in the conditional",
+          "help": "Put the verb in brackets in the conditional: present for now or later, past for what has happened. Three items need the indicative.",
+          "items": [
+            { "q": "Selon nos informations, la région ___ un accord avec les cars. (préparer)", "x": "préparerait", "en": "According to our information, the region is preparing a deal with the coaches.", "why": "Now, not confirmed: the present conditional." },
+            { "q": "Le contrat ___ signé en secret. (être)", "x": "aurait été", "en": "The contract is said to have been signed in secret.", "why": "A past passive, not confirmed: aurait été signé." },
+            { "q": "L'accident ___ deux blessés. (faire)", "x": "aurait fait", "en": "The accident reportedly injured two people.", "why": "Past, not confirmed: aurait fait." },
+            { "q": "D'après un responsable, les travaux ___ en octobre. (commencer)", "x": "commenceraient", "en": "According to an official, the work will start in October.", "why": "Future, not confirmed: the present conditional." },
+            { "q": "Le maire ___ hier soir, selon une source sûre. (démissionner)", "x": "aurait démissionné", "en": "The mayor resigned last night, according to a reliable source.", "why": "Past, not confirmed: aurait démissionné." },
+            { "q": "À en croire la rumeur, la décision ___ déjà prise. (être)", "x": "serait", "en": "If the rumour is to be believed, the decision has already been taken.", "why": "Serait prise: the present conditional of être." },
+            { "q": "Selon la police, les voleurs ___ par la fenêtre. (entrer)", "x": "seraient entrés", "en": "According to the police, the thieves got in through the window.", "why": "Entrer takes être: seraient entrés." },
+            { "q": "Il paraît que la boulangerie ___ en juin. (fermer, future)", "x": "fermera", "en": "Apparently the bakery will close in June.", "why": "Il paraît que + indicative." },
+            { "q": "Hier, la région a ___ la signature d'une lettre. (confirmer)", "x": "confirmé", "en": "Yesterday the region confirmed that a letter had been signed.", "why": "Confirmed news: the indicative." },
+            { "q": "Nous ___ de ces chiffres que la ligne est utile. (déduire, present)", "x": "déduisons", "en": "We deduce from these figures that the line is useful.", "why": "Déduire: nous déduisons." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "According to our information, the region has reportedly signed.", "x": "Selon nos informations, la région aurait signé.", "alts": ["D'après nos informations, la région aurait signé."], "why": "The past conditional." },
+            { "en": "The accident reportedly injured two people.", "x": "L'accident aurait fait deux blessés.", "alts": ["L'accident aurait blessé deux personnes."], "why": "Aurait fait deux blessés." },
+            { "en": "The decision has reportedly been taken.", "x": "La décision aurait été prise.", "alts": ["La décision serait prise."], "why": "The conditional of news." },
+            { "en": "Apparently the line is going to close.", "x": "Il paraît que la ligne va fermer.", "alts": ["Il paraît que la ligne fermera."], "why": "Il paraît que + indicative." },
+            { "en": "If the rumour is to be believed, the consultation is pointless.", "x": "À en croire la rumeur, la consultation ne servirait à rien.", "alts": ["À en croire la rumeur, la consultation serait inutile."], "why": "À en croire + the conditional." },
+            { "en": "The region confirmed that the letter had been signed.", "x": "La région a confirmé que la lettre avait été signée.", "why": "Confirmed: the indicative." },
+            { "en": "The work would reportedly start in October.", "x": "Les travaux commenceraient en octobre.", "alts": ["Les travaux débuteraient en octobre."], "why": "Future, not confirmed: the present conditional." },
+            { "en": "I deduce from this that nobody has read it.", "x": "J'en déduis que personne ne l'a lu.", "alts": ["J'en déduis que personne ne l'a lue."], "why": "J'en déduis que." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            { "prompt": "Report a piece of news from your town or your work that is not confirmed yet: what is said, by whom, and what is certain.", "checks": [{ "label": "At least three sentences", "type": "minSentences", "n": 3 }, { "label": "The conditional of news: fermerait, aurait signé", "type": "regex", "pattern": "(?:rait|raient)(?!\\p{L})", "flags": "iu" }, { "label": "A source: selon, d'après, à en croire", "type": "regex", "pattern": "selon|d['’]apr[èe]s|[àa] en croire|aux dires|il para[îi]t|de source", "flags": "iu" }, { "type": "proof", "label": "the right forms" }], "model": "Selon le journal local, la piscine de mon quartier fermerait l'été prochain pour des travaux. Les travaux dureraient un an et coûteraient près de deux millions d'euros. D'après un voisin, la mairie aurait déjà choisi l'entreprise. La seule chose confirmée, c'est qu'une réunion publique aura lieu en mai." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-13-l2",
+      "title": "Closure of the line: headlines in nouns",
+      "canDo": "read and write headlines made of nouns, turn them into sentences, and know the parts of a news item",
+      "intro": "French headlines are often nouns, with no verb: Fermeture de la ligne : la colère des usagers. Here is how a verb becomes a noun, how to read a headline as a sentence, and how a news item is built.",
+      "words": [
+        { "x": "le maintien", "en": "keeping (a service)" },
+        { "x": "la suppression", "en": "abolition, cutting" },
+        { "x": "supprimer", "en": "to cut, to abolish" },
+        { "x": "une impasse", "en": "a deadlock" },
+        { "x": "un refus", "en": "a refusal" },
+        { "x": "la nominalisation", "en": "turning a verb into a noun" },
+        { "x": "un titre nominal", "en": "a headline with no verb" },
+        { "x": "le chapô", "en": "the standfirst (the bold first lines)" },
+        { "x": "un bandeau", "en": "a banner (on a screen or page)" },
+        { "x": "un flash", "en": "a news flash" },
+        { "x": "à la hausse", "en": "upwards" },
+        { "x": "à la baisse", "en": "downwards" },
+        { "x": "vers", "en": "towards" },
+        { "x": "inquiet / inquiète", "en": "worried" },
+        { "x": "un tollé", "en": "an outcry" },
+        { "x": "l'indignation (f)", "en": "indignation" },
+        { "x": "un revirement", "en": "a U-turn" },
+        { "x": "un coup de théâtre", "en": "a dramatic turn" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "A verb becomes a noun" },
+        { "t": "table", "head": ["Verb", "Noun", "In a headline"], "rows": [
+          ["fermer", "la fermeture", "Fermeture de la ligne : la colère des usagers"],
+          ["augmenter", "la hausse, l'augmentation", "Hausse des prix du train : les frontaliers inquiets"],
+          ["baisser", "la baisse", "Baisse du nombre de voyageurs"],
+          ["signer", "la signature", "Signature d'une lettre d'intention"],
+          ["maintenir", "le maintien", "Maintien de la ligne : la région hésite"],
+          ["supprimer", "la suppression", "Suppression de deux haltes ?"],
+          ["refuser", "le refus", "Refus du comité"],
+          ["reporter", "le report", "Report du vote à l'automne"]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "The noun takes <i>de</i>: <i>la fermeture de la ligne</i>, not <i>la ligne fermeture</i>. A question mark shows news that is not confirmed: <i>Accord secret entre la région et les cars ?</i> <i>Vers</i> gives a direction: <i>Vers un compromis.</i> The colon joins the subject and the news: <i>Ligne des Horlogers : la région répond.</i>" },
+        { "t": "h", "text": "From headline to sentence" },
+        { "t": "table", "head": ["Headline", "Sentence"], "rows": [
+          ["Fermeture de la ligne : la colère des usagers", "La ligne va fermer, ce qui met les usagers en colère."],
+          ["Hausse des prix : les frontaliers inquiets", "Les prix augmentent, et les frontaliers s'inquiètent."],
+          ["Vers un compromis", "On va sans doute vers un compromis."],
+          ["Accord secret entre la région et les cars ?", "La région aurait signé un accord secret avec les cars."]
+        ], "targetCols": [1] },
+        { "t": "h", "text": "A news item" },
+        { "t": "list", "items": [
+          "<i>le titre</i>: the headline, often in nouns",
+          "<i>le chapô</i>: the bold lines under it: who, what, where, when",
+          "<i>le corps</i>: the body, with the details and the quotes",
+          "<i>la source</i>: the reporter's name, or <i>avec une agence de presse</i>"
+        ] },
+        { "t": "p", "html": "<i>Une brève</i> is a short item; <i>une dépêche</i> comes from <i>une agence de presse</i>; <i>un bandeau</i> runs along a screen. <i>Un tollé</i> is an outcry; <i>un revirement</i>, a U-turn; <i>un coup de théâtre</i>, a dramatic turn. <i>Revoir à la baisse</i>: to revise downwards." },
+        { "t": "ex", "items": [
+          { "x": "Maintien de la ligne : les usagers soulagés.", "en": "Line kept: users relieved." },
+          { "x": "Suppression de deux haltes : un tollé dans les villages.", "en": "Two halts cut: an outcry in the villages." },
+          { "x": "Coup de théâtre au conseil régional : le vote est reporté.", "en": "Dramatic turn at the regional council: the vote is postponed." },
+          { "x": "Les chiffres ont été revus à la baisse.", "en": "The figures have been revised downwards." },
+          { "x": "Revirement de la région sur les horaires.", "en": "U-turn by the region on the times." },
+          { "x": "Le refus du maire a provoqué l'indignation des parents.", "en": "The mayor's refusal caused indignation among the parents." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>La ligne fermeture</i> is wrong: <i>la fermeture de la ligne.</i><br><i>Le maintenance de la ligne</i> is wrong: <i>le maintien de la ligne</i> (<i>la maintenance</i> is servicing machines).<br><i>Un compromise</i> is wrong: <i>un compromis.</i>" }
+      ],
+      "rules": [
+        "Headlines in nouns: la fermeture de la ligne; the noun takes de",
+        "A question mark: not confirmed. Vers: towards. The colon joins subject and news",
+        "maintenir, le maintien; supprimer, la suppression; refuser, le refus; reporter, le report"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Que dit ce titre ?", "en": "What does this headline say?", "x": "Fermeture de la ligne : la colère des usagers", "options": ["Les usagers en colère ont fermé la ligne eux-mêmes.", "Les usagers sont en colère : la ligne ferme.", "La colère des usagers a fait rouvrir la ligne."], "optionsEn": ["The angry users closed the line themselves.", "The users are angry: the line is closing.", "The users' anger got the line reopened."], "answer": 1, "why": "Fermeture de la ligne: the line is closing; la colère des usagers: the users are angry." },
+            { "q": "Ce titre annonce-t-il une nouvelle sûre ?", "en": "Does this headline give a sure piece of news?", "x": "Accord secret entre la région et les cars ?", "options": ["Oui, l'accord a été signé et publié.", "Non, ce n'est pas confirmé.", "Oui, la région l'a confirmé ce matin."], "optionsEn": ["Yes, the deal has been signed and published.", "No, it isn't confirmed.", "Yes, the region confirmed it this morning."], "answer": 1, "why": "The question mark: not confirmed." },
+            { "q": "Que se passe-t-il ?", "en": "What is happening?", "x": "Report du vote à l'automne", "options": ["Le vote aura lieu plus tard.", "Le vote a eu lieu cet automne.", "Le résultat du vote est connu."], "optionsEn": ["The vote will take place later.", "The vote took place this autumn.", "The result of the vote is known."], "answer": 0, "why": "Le report = the postponement." },
+            { "q": "Que veut dire ce titre ?", "en": "What does this headline mean?", "x": "Vers un compromis", "options": ["Un compromis a été refusé.", "Le compromis est signé.", "On s'approche d'un accord."], "optionsEn": ["A compromise has been rejected.", "The compromise is signed.", "They are getting close to a deal."], "answer": 2, "why": "Vers = towards." },
+            { "q": "The noun for maintenir:", "options": ["le maintien", "la maintenance", "le maintenu"], "answer": 0, "why": "La maintenance is servicing machines." },
+            { "q": "The noun for refuser:", "options": ["le refusement", "le refus", "la refusation"], "answer": 1, "why": "Le refus." },
+            { "q": "Que s'est-il passé ?", "en": "What happened?", "x": "Revirement de la région sur les horaires", "options": ["La région a gardé ses horaires.", "La région a enfin publié les nouveaux horaires d'hiver.", "La région a changé d'avis sur les horaires."], "optionsEn": ["The region kept its times.", "The region has at last published the new winter times.", "The region changed its mind about the times."], "answer": 2, "why": "Un revirement = a U-turn." },
+            { "q": "Où trouve-t-on qui, quoi, où et quand dans un article ?", "en": "Where do you read the who, what, where and when of a news item?", "options": ["Dans le chapô", "Dans le bandeau du bas de l'écran", "Dans la source"], "optionsEn": ["In the standfirst", "In the ticker at the bottom of the screen", "In the source"], "answer": 0, "why": "Le chapô: the bold lines under the headline." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Verbs into nouns",
+          "help": "One word in each gap: the noun of the verb in brackets.",
+          "items": [
+            { "q": "___ de la ligne : la colère des usagers (fermer)", "x": "Fermeture", "en": "Closure of the line: the users' anger", "why": "Fermer, la fermeture." },
+            { "q": "Forte ___ des prix du train (augmenter)", "x": "hausse", "alts": ["augmentation"], "en": "Sharp rise in train prices", "why": "La hausse, l'augmentation." },
+            { "q": "___ de la ligne : la région hésite (maintenir)", "x": "Maintien", "en": "Keeping the line: the region hesitates", "why": "Maintenir, le maintien." },
+            { "q": "___ de deux haltes ? (supprimer)", "x": "Suppression", "en": "Two halts cut?", "why": "Supprimer, la suppression." },
+            { "q": "___ d'une lettre d'intention (signer)", "x": "Signature", "en": "Letter of intent signed", "why": "Signer, la signature." },
+            { "q": "Le ___ du comité surprend la région. (refuser)", "x": "refus", "en": "The committee's refusal surprises the region.", "why": "Refuser, le refus." },
+            { "q": "___ du vote à l'automne (reporter)", "x": "Report", "en": "Vote postponed to the autumn", "why": "Reporter, le report." },
+            { "q": "Forte ___ du nombre de voyageurs (baisser)", "x": "baisse", "en": "Sharp fall in the number of passengers", "why": "Baisser, la baisse." },
+            { "q": "La ___ d'un nouveau parking est prévue en mai. (construire)", "x": "construction", "en": "Building a new car park is planned for May.", "why": "Construire, la construction." },
+            { "q": "L'___ de la consultation est fixée au 1er mars. (ouvrir)", "x": "ouverture", "en": "The consultation opens on 1 March.", "why": "Ouvrir, l'ouverture." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Closure of the line: the users' anger.", "x": "Fermeture de la ligne : la colère des usagers.", "alts": ["Fermeture de la ligne : les usagers en colère."], "why": "The noun takes de." },
+            { "en": "Towards a compromise.", "x": "Vers un compromis.", "why": "Un compromis, with no e." },
+            { "en": "Keeping the line: the region hesitates.", "x": "Maintien de la ligne : la région hésite.", "why": "Le maintien." },
+            { "en": "Two halts cut?", "x": "Suppression de deux haltes ?", "why": "La suppression; the question mark: not confirmed." },
+            { "en": "Vote postponed to the autumn.", "x": "Report du vote à l'automne.", "alts": ["Vote reporté à l'automne."], "why": "Le report." },
+            { "en": "Fall in the number of passengers.", "x": "Baisse du nombre de voyageurs.", "alts": ["Baisse du nombre de passagers."], "why": "La baisse." },
+            { "en": "The figures were revised downwards.", "x": "Les chiffres ont été revus à la baisse.", "why": "Revoir à la baisse." },
+            { "en": "Secret deal between the region and the coaches?", "x": "Accord secret entre la région et les cars ?", "why": "A headline with a question mark." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each sentence: put it right. These points come from units 8, 11 and 12 and from A1.",
+          "items": [
+            { "bad": "Elle a dit qu'elle viendra le lendemain.", "x": "Elle a dit qu'elle viendrait le lendemain.", "en": "She said she would come the next day.", "why": "Reported in the past: the future becomes the conditional." },
+            { "bad": "Il a demandé qu'est-ce que nous pensions.", "x": "Il a demandé ce que nous pensions.", "en": "He asked what we thought.", "why": "In a reported question: ce que." },
+            { "bad": "Il m'a dit que je signe ici.", "x": "Il m'a dit de signer ici.", "en": "He told me to sign here.", "why": "An order: de + infinitive." },
+            { "bad": "Elle a affirmé qu'elle aura fini avant juin.", "x": "Elle a affirmé qu'elle aurait fini avant juin.", "en": "She stated she would have finished before June.", "why": "The future perfect becomes the past conditional." },
+            { "bad": "J'ai beau de chercher, je ne trouve pas la source.", "x": "J'ai beau chercher, je ne trouve pas la source.", "en": "However hard I look, I can't find the source.", "why": "Avoir beau + infinitive, with no de." },
+            { "bad": "Même si la rumeur soit fausse, elle fait peur.", "x": "Même si la rumeur est fausse, elle fait peur.", "en": "Even if the rumour is false, it frightens people.", "why": "Même si + indicative." },
+            { "bad": "Même si la région signerait, nous continuerions.", "x": "Même si la région signait, nous continuerions.", "en": "Even if the region signed, we would carry on.", "why": "Même si + imperfect, never the conditional." },
+            { "bad": "La lettre a été signé par la région.", "x": "La lettre a été signée par la région.", "en": "The letter was signed by the region.", "why": "The passive: agreement with la lettre." },
+            { "bad": "Les cars ont été commandé par la société.", "x": "Les cars ont été commandés par la société.", "en": "The coaches were ordered by the company.", "why": "The passive: agreement with les cars." },
+            { "bad": "Le comité a recueilli quatre-vingt signatures au marché.", "x": "Le comité a recueilli quatre-vingts signatures au marché.", "en": "The committee collected eighty signatures at the market.", "why": "Quatre-vingts takes an s when nothing follows the number." },
+            { "bad": "Deux cent personnes ont lu le message en une heure.", "x": "Deux cents personnes ont lu le message en une heure.", "en": "Two hundred people read the message in an hour.", "why": "Deux cents takes an s when nothing follows the number." },
+            { "bad": "Il y avait vingt et un personnes dans la salle.", "x": "Il y avait vingt et une personnes dans la salle.", "en": "There were twenty-one people in the room.", "why": "Une personne: vingt et une." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            { "prompt": "Write three headlines in nouns about news from your town or your work this month, then turn one of them into a full sentence.", "checks": [{ "label": "At least three sentences or headlines", "type": "minSentences", "n": 3 }, { "label": "A noun from a verb: fermeture, hausse, maintien", "type": "regex", "pattern": "(?:ture|tion|sion|ment|hausse|baisse|maintien|refus|report)(?!\\p{L})", "flags": "iu" }, { "label": "A colon joining subject and news", "type": "regex", "pattern": ":", "flags": "u" }, { "type": "proof", "label": "the right forms" }], "model": "Ouverture d'une nouvelle bibliothèque : les enfants ravis. Hausse du prix des parkings : la colère des commerçants. Fermeture de la piscine pour l'été. La piscine va fermer pendant tout l'été, ce qui déçoit beaucoup de familles." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-13-l3",
+      "title": "One in two, a third, 3 %: figures",
+      "canDo": "give fractions, percentages, comparisons and frequencies exactly, with the right agreement",
+      "intro": "Figures need exact words: un sur deux, les deux tiers, une hausse de 3 %, deux fois plus. Here are fractions, percentages, comparisons and frequencies, and how the verb agrees after them.",
+      "words": [
+        { "x": "un tiers", "en": "a third" },
+        { "x": "les deux tiers (m)", "en": "two thirds" },
+        { "x": "un quart", "en": "a quarter" },
+        { "x": "les trois quarts (m)", "en": "three quarters" },
+        { "x": "un cinquième", "en": "a fifth" },
+        { "x": "un dixième", "en": "a tenth" },
+        { "x": "une fraction", "en": "a fraction" },
+        { "x": "une proportion", "en": "a proportion" },
+        { "x": "tripler", "en": "to treble" },
+        { "x": "une progression", "en": "an increase, progress" },
+        { "x": "un recul", "en": "a fall, a drop" },
+        { "x": "se stabiliser", "en": "to level off" },
+        { "x": "en moyenne", "en": "on average" },
+        { "x": "un échantillon", "en": "a sample" },
+        { "x": "représentatif / représentative", "en": "representative" },
+        { "x": "une courbe", "en": "a curve, a line on a graph" },
+        { "x": "un record", "en": "a record" },
+        { "x": "approximativement", "en": "approximately" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Fractions and percentages" },
+        { "t": "table", "head": ["Figure", "In French", "In English"], "rows": [
+          ["1/2", "la moitié", "half"],
+          ["1/3, 2/3", "un tiers, les deux tiers", "a third, two thirds"],
+          ["1/4, 3/4", "un quart, les trois quarts", "a quarter, three quarters"],
+          ["1/5, 1/10", "un cinquième, un dixième", "a fifth, a tenth"],
+          ["1,5", "un et demi", "one and a half"],
+          ["40 %", "quarante pour cent", "forty per cent"],
+          ["3,5 %", "trois virgule cinq pour cent", "three point five per cent"]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "French puts a space before % and a comma for the decimal point: <i>3,5 %</i>. A rise <i>of</i> 3 %: <i>une hausse de 3 %, augmenter de 3 %</i>. From ... to: <i>passer de 100 à 120</i>. <i>Une progression, un recul</i>: a rise, a fall; <i>se stabiliser</i>: to level off." },
+        { "t": "h", "text": "Comparing and how often" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["deux fois plus de voyageurs", "twice as many passengers"],
+          ["deux fois moins cher", "half the price"],
+          ["trois fois plus cher", "three times as expensive"],
+          ["tripler, diminuer de moitié", "to treble, to halve"],
+          ["un usager sur deux", "one user in two"],
+          ["un lundi sur deux", "every other Monday"],
+          ["toutes les deux semaines", "every two weeks"],
+          ["chaque fois que le train est en retard", "whenever the train is late"],
+          ["en moyenne", "on average"]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "The verb after a fraction" },
+        { "t": "p", "html": "After <i>la moitié, un tiers, 40 %</i> + a plural noun, this course puts the verb in the plural: <i>La moitié des usagers prennent le car. Un tiers des trains sont en retard. 40 % des voyageurs sont des frontaliers.</i> With a singular noun, the singular: <i>La moitié de la ligne est en travaux.</i>" },
+        { "t": "p", "html": "Charts: <i>une courbe</i> (a line), <i>un histogramme</i> (a bar chart), <i>un camembert</i> (a pie chart, in speech). About: <i>environ, approximativement, près de, une dizaine, une centaine, un millier</i>. A survey asks <i>un échantillon représentatif</i>, a representative sample." },
+        { "t": "ex", "items": [
+          { "x": "Un voyageur sur deux est un frontalier.", "en": "One passenger in two is a cross-border worker." },
+          { "x": "Les deux tiers des trains du soir roulent presque vides.", "en": "Two thirds of the evening trains run nearly empty." },
+          { "x": "Le prix du billet a augmenté de 3 % en un an.", "en": "The ticket price has gone up by 3% in a year." },
+          { "x": "Le car s'arrête deux fois plus souvent que le train.", "en": "The coach stops twice as often as the train." },
+          { "x": "Chaque fois que le train est en retard, Théo rate son premier cours.", "en": "Whenever the train is late, Théo misses his first lesson." },
+          { "x": "En moyenne, Aurélie passe deux heures par jour dans sa voiture.", "en": "On average, Aurélie spends two hours a day in her car." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>40%</i> is wrong in French: <i>40 %</i>, with a space.<br><i>Augmenter par 3 %</i> is wrong: <i>augmenter de 3 %.</i><br><i>Un de deux usagers</i> is wrong: <i>un usager sur deux.</i><br><i>Chaque fois quand</i> is wrong: <i>chaque fois que.</i>" }
+      ],
+      "rules": [
+        "la moitié, un tiers, les deux tiers, un quart; 40 % with a space; 3,5 % with a comma",
+        "une hausse de, augmenter de 3 %; passer de ... à; deux fois plus, deux fois moins",
+        "un sur deux, un lundi sur deux, chaque fois que + indicative",
+        "la moitié des usagers prennent: the plural after a plural noun"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Quelle part des voyageurs sont des frontaliers ?", "en": "What share of the passengers are cross-border workers?", "x": "Un voyageur sur deux est un frontalier.", "options": ["Un tiers", "La moitié", "Deux sur trois"], "optionsEn": ["A third", "Half", "Two in three"], "answer": 1, "why": "Un sur deux = half." },
+            { "q": "Quelle part des trains est en retard ?", "en": "What share of the trains is late?", "x": "Les trois quarts des trains sont à l'heure.", "options": ["Un quart", "Les trois quarts", "La moitié"], "optionsEn": ["A quarter", "Three quarters", "Half"], "answer": 0, "why": "Three quarters on time, so a quarter late." },
+            { "q": "Comment le prix a-t-il changé ?", "en": "How has the price changed?", "x": "Le prix du billet est passé de 2 € à 2,50 €.", "options": ["Il a baissé de cinquante centimes.", "Il a augmenté d'un quart.", "Il a doublé en un an."], "optionsEn": ["It went down by fifty cents.", "It went up by a quarter.", "It doubled in a year."], "answer": 1, "why": "50 cents on 2 euros: a quarter." },
+            { "q": "Quand Monsieur Petit va-t-il au marché ?", "en": "When does Mr Petit go to the market?", "x": "Monsieur Petit va au marché un samedi sur deux.", "options": ["Tous les samedis matin", "Deux samedis par mois, au moins", "Le samedi, une semaine sur deux"], "optionsEn": ["Every Saturday morning", "At least two Saturdays a month", "On Saturdays, every other week"], "answer": 2, "why": "Un samedi sur deux = every other Saturday." },
+            { "q": "Le prix a augmenté ___ 3 %.", "options": ["de", "par", "à"], "answer": 0, "why": "Augmenter de: by." },
+            { "q": "40 % des voyageurs ___ des frontaliers.", "options": ["est", "sont", "soit"], "answer": 1, "why": "After a percentage + plural noun, the plural." },
+            { "q": "Which is right in French?", "options": ["3.5 %", "3,5%", "3,5 %"], "answer": 2, "why": "A comma, and a space before %." },
+            { "q": "Que montre ce chiffre ?", "en": "What does this figure show?", "x": "Le car dessert deux fois plus d'arrêts que le train.", "options": ["Le car s'arrête dans deux fois plus de villages.", "Le train s'arrête dans plus de villages.", "Le car et le train s'arrêtent aux mêmes endroits."], "optionsEn": ["The coach stops in twice as many villages.", "The train stops in more villages.", "The coach and the train stop in the same places."], "answer": 0, "why": "Deux fois plus = twice as many." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Figures in words",
+          "help": "One word in each gap. The English in brackets gives the meaning.",
+          "items": [
+            { "q": "Un usager ___ deux prend le car. (in)", "x": "sur", "en": "One user in two takes the coach.", "why": "Un sur deux." },
+            { "q": "Les deux ___ des trains sont pleins le matin. (thirds)", "x": "tiers", "en": "Two thirds of the trains are full in the morning.", "why": "Les deux tiers, no s on tiers." },
+            { "q": "Le prix a augmenté ___ 3 %. (by)", "x": "de", "en": "The price went up by 3%.", "why": "Augmenter de." },
+            { "q": "Le nombre de voyageurs est passé de 100 ___ 120. (to)", "x": "à", "en": "The number of passengers went from 100 to 120.", "why": "Passer de ... à." },
+            { "q": "Le car coûte deux fois ___ cher que le train. (less)", "x": "moins", "en": "The coach costs half as much as the train.", "why": "Deux fois moins cher." },
+            { "q": "___ fois que le train est en retard, je rate mon cours. (every)", "x": "Chaque", "en": "Whenever the train is late, I miss my lesson.", "why": "Chaque fois que." },
+            { "q": "En ___, les voyageurs attendent dix minutes. (average)", "x": "moyenne", "en": "On average, passengers wait ten minutes.", "why": "En moyenne." },
+            { "q": "Le nombre d'abonnés a ___ en dix ans. (trebled)", "x": "triplé", "en": "The number of season-ticket holders has trebled in ten years.", "why": "Tripler." },
+            { "q": "Les trois ___ des sièges sont vides à 14 h. (quarters)", "x": "quarts", "en": "Three quarters of the seats are empty at 2 pm.", "why": "Les trois quarts." },
+            { "q": "Une ___ de personnes attendaient sur le quai. (about ten)", "x": "dizaine", "en": "About ten people were waiting on the platform.", "why": "Une dizaine." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "One user in two takes the coach.", "x": "Un usager sur deux prend le car.", "alts": ["Une usagère sur deux prend le car."], "why": "Un sur deux." },
+            { "en": "Two thirds of the trains are full.", "x": "Les deux tiers des trains sont pleins.", "why": "The plural after a plural noun." },
+            { "en": "The price went up by 3%.", "x": "Le prix a augmenté de 3 %.", "alts": ["Le prix a augmenté de trois pour cent."], "why": "Augmenter de; a space before %." },
+            { "en": "The coach is half the price.", "x": "Le car est deux fois moins cher.", "alts": ["Le car coûte deux fois moins cher.", "Le car est moitié moins cher.", "Le car coûte moitié moins cher."], "why": "Deux fois moins cher." },
+            { "en": "Whenever the train is late, I miss my bus.", "x": "Chaque fois que le train est en retard, je rate mon bus.", "alts": ["Chaque fois que le train a du retard, je rate mon bus.", "À chaque fois que le train est en retard, je rate mon bus."], "why": "Chaque fois que + indicative." },
+            { "en": "I work every other Monday.", "x": "Je travaille un lundi sur deux.", "why": "Un lundi sur deux." },
+            { "en": "On average, the coach takes twenty minutes longer.", "x": "En moyenne, le car met vingt minutes de plus.", "alts": ["En moyenne, le car prend vingt minutes de plus."], "why": "En moyenne." },
+            { "en": "The number of passengers went from 300 to 450.", "x": "Le nombre de voyageurs est passé de 300 à 450.", "alts": ["Le nombre de passagers est passé de 300 à 450."], "why": "Passer de ... à." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "A news site's item",
+          "help": "An extract of a local news site's item on the rumour. One mistake in each line: put it right.",
+          "items": [
+            { "bad": "Selon une source sûre, la région a déjà signé avec les cars Bouveret.", "x": "Selon une source sûre, la région aurait déjà signé avec les cars Bouveret.", "en": "According to a reliable source, the region has reportedly already signed with Bouveret coaches.", "why": "Not confirmed: the past conditional." },
+            { "bad": "Il paraît que la consultation ne servirait à rien.", "x": "Il paraît que la consultation ne sert à rien.", "en": "Apparently the consultation is pointless.", "why": "Il paraît que + indicative." },
+            { "bad": "Selon l'étude, le car coûterait 40% de moins que le train.", "x": "Selon l'étude, le car coûterait 40 % de moins que le train.", "en": "According to the study, the coach would cost 40% less than the train.", "why": "A space before %." },
+            { "bad": "Le nombre de contributions aurait augmenté par 20 % en une semaine.", "x": "Le nombre de contributions aurait augmenté de 20 % en une semaine.", "en": "The number of contributions has reportedly gone up by 20% in a week.", "why": "Augmenter de." },
+            { "bad": "Un de deux usagers serait un frontalier.", "x": "Un usager sur deux serait un frontalier.", "en": "One user in two is said to be a cross-border worker.", "why": "Un usager sur deux." },
+            { "bad": "Chaque fois quand la région répond, une nouvelle rumeur circule.", "x": "Chaque fois que la région répond, une nouvelle rumeur circule.", "en": "Every time the region answers, a new rumour goes round.", "why": "Chaque fois que." },
+            { "bad": "Hier, Madame Faivre a déclaré qu'aucun accord ne sera signé avant juin.", "x": "Hier, Madame Faivre a déclaré qu'aucun accord ne serait signé avant juin.", "en": "Yesterday Mrs Faivre declared that no deal would be signed before June.", "why": "Reported in the past: the future becomes the conditional." },
+            { "bad": "Elle a ajouté que la région publiera bientôt tous les documents.", "x": "Elle a ajouté que la région publierait bientôt tous les documents.", "en": "She added that the region would soon publish all the documents.", "why": "Reported in the past: publierait." },
+            { "bad": "Selon le comité, la région n'a pas suffisament expliqué sa décision.", "x": "Selon le comité, la région n'a pas suffisamment expliqué sa décision.", "en": "According to the committee, the region has not explained its decision enough.", "why": "Suffisant, suffisamment: two m." },
+            { "bad": "Selon si la région, aucun contrat n'a été signé.", "x": "Selon la région, aucun contrat n'a été signé.", "en": "According to the region, no contract has been signed.", "why": "Never si after selon." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            { "prompt": "Describe your town, your work or your school in figures: what share, how often, how much more, with at least one fraction or percentage and one frequency.", "checks": [{ "label": "At least three sentences", "type": "minSentences", "n": 3 }, { "label": "A fraction or a percentage: la moitié, un tiers, 20 %", "type": "regex", "pattern": "moiti|tiers|quart|cinqui[èe]me|dixi[èe]me|%|pour cent|(?:un|une) \\p{L}+ sur (?:deux|trois|quatre|cinq|dix)", "flags": "iu" }, { "label": "How often or on average: chaque fois que, toutes les, en moyenne", "type": "regex", "pattern": "sur deux|sur trois|chaque fois|toutes les|tous les|fois par|en moyenne", "flags": "iu" }, { "type": "proof", "label": "the right forms" }], "model": "Dans mon bureau, nous sommes vingt, et la moitié des employés viennent à vélo. Un collègue sur trois travaille de chez lui le vendredi. Chaque fois qu'il pleut, le parking est plein. En deux ans, le prix du café de la cafétéria a augmenté de 20 %." }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b2-13-story",
+      "title": "Selon une source sûre",
+      "band": "B2",
+      "recap": "Nina found that the region's minutes leave out what Hélène Faivre had said in December.",
+      "cast": [
+        ["Nina", "from Leeds; reports for Julien's local radio and teaches English in the evenings"],
+        ["Julien Roy", "runs the local radio"],
+        ["Karim", "history teacher, chair of the users' committee"],
+        ["Marc Bouveret", "director of a coach company"],
+        ["Hélène Faivre", "regional councillor in charge of transport"],
+        ["Théo", "Claire's son, in his last year at the watchmaking school at Morteau"],
+        ["Mathis Jeunet", "a young watchmaker, now in a factory in Switzerland"]
+      ],
+      "paras": [
+        [
+          { "x": "Le lundi 27 mars, vers sept heures du matin, un message a commencé à circuler dans la vallée.", "en": "On Monday 27 March, at about seven in the morning, a message began to go round the valley." },
+          { "x": "Il affirmait que, selon une source sûre, la région aurait déjà signé avec les cars Bouveret, et que la consultation ne serait qu'une comédie.", "en": "It claimed that, according to a reliable source, the region had already signed with Bouveret coaches, and that the consultation was only a show." },
+          { "x": "À midi, il avait été partagé des centaines de fois ; le soir, la moitié de la vallée y croyait.", "en": "By midday it had been shared hundreds of times; by the evening, half the valley believed it." },
+          { "x": "Le quotidien régional l'a repris sur son site, avec un point d'interrogation : « Accord secret entre la région et les cars ? »", "en": "The regional daily picked it up on its website, with a question mark: \"Secret deal between the region and the coaches?\"" },
+          { "x": "En rentrant de sa nuit à l'hôpital, Aurélie l'a entendue trois fois dans la même boulangerie de Morteau.", "en": "On her way home from her night shift at the hospital, Aurélie heard it three times in the same bakery in Morteau." },
+          { "x": "Karim a convoqué le comité pour le soir même, dans l'arrière-boutique.", "en": "Karim called the committee for that same evening, in the back room of the shop." }
+        ],
+        [
+          { "x": "Nina ne s'occupait plus de la ligne, mais elle n'arrivait pas à penser à autre chose.", "en": "Nina was no longer covering the line, but she couldn't think of anything else." },
+          { "x": "Si la rumeur était vraie, son enregistrement de décembre prouvait qu'Hélène Faivre avait menti à toute la vallée. Si elle était fausse, quelqu'un d'autre mentait.", "en": "If the rumour was true, her December recording proved that Hélène Faivre had lied to the whole valley. If it was false, someone else was lying." },
+          { "x": "Le mardi matin, elle est entrée dans le bureau de Julien sans frapper.", "en": "On Tuesday morning she walked into Julien's office without knocking." },
+          { "x": "Julien l'a écoutée jusqu'au bout sans l'interrompre, puis il a soupiré.", "en": "Julien listened to her to the end without interrupting, then he sighed." },
+          { "x": "D'accord, tu vérifies. Mais tu ne me rapportes que ce qui est confirmé. Pas de « il paraît que », pas de « selon une source ». Des faits.", "en": "All right, you check it. But you bring me back only what's confirmed. No \"apparently\", no \"according to a source\". Facts.", "s": "Julien" }
+        ],
+        [
+          { "x": "Pendant trois jours, elle a appelé la région, la société Bouveret et un conseiller régional de l'opposition.", "en": "For three days she phoned the region, the Bouveret company and a regional councillor from the opposition." },
+          { "x": "À la région, on lui a d'abord répondu qu'aucun commentaire ne serait fait sur une rumeur.", "en": "At the region, she was first told that no comment would be made on a rumour." },
+          { "x": "Marc Bouveret, lui, a ri au téléphone, puis il est devenu sérieux.", "en": "Marc Bouveret laughed on the phone, then became serious." },
+          { "x": "J'ai signé une lettre d'intention, oui. Pour les cars de substitution, pendant les deux années de travaux. Rien d'autre. Ça, tout le monde le sait depuis septembre.", "en": "I've signed a letter of intent, yes. For the replacement coaches, during the two years of works. Nothing else. Everybody has known that since September.", "s": "Marc" },
+          { "x": "Le conseiller de l'opposition, qui aurait pu profiter de la rumeur, a dit la même chose : il avait vu la lettre, et elle ne parlait que des travaux.", "en": "The opposition councillor, who could have made use of the rumour, said the same thing: he had seen the letter, and it only dealt with the works." },
+          { "x": "Le soir, dans un cahier, elle a tracé deux colonnes : ce qui était confirmé, et ce qui ne l'était pas.", "en": "In the evening she drew two columns in a notebook: what was confirmed, and what was not." },
+          { "x": "Chaque fois que Nina demandait qui avait lancé le message, personne ne le savait.", "en": "Whenever Nina asked who had started the message, nobody knew." }
+        ],
+        [
+          { "x": "Le vendredi 31 mars, Hélène Faivre l'a reçue dans son bureau.", "en": "On Friday 31 March Hélène Faivre received her in her office." },
+          { "x": "Elle avait l'air fatiguée, et pour la première fois, elle n'avait aucun dossier devant elle.", "en": "She looked tired, and for the first time she had no file in front of her." },
+          { "x": "Nina a posé son téléphone sur la table, entre elles deux, avec l'enregistrement de décembre.", "en": "Nina put her phone on the table between them, with the December recording." },
+          { "x": "Je n'ai pas besoin de l'écouter. Je sais ce que j'ai dit ce jour-là. Le procès-verbal est faux, et il sera corrigé lundi.", "en": "I don't need to listen to it. I know what I said that day. The minutes are wrong, and they will be corrected on Monday.", "s": "Hélène Faivre" },
+          { "x": "Et la rumeur ? Qui l'a lancée ?", "en": "And the rumour? Who started it?", "s": "Nina" },
+          { "x": "Je ne le sais pas. Et je vous avoue que j'aimerais beaucoup le savoir.", "en": "I don't know. And I'll admit to you that I'd very much like to know.", "s": "Hélène Faivre" }
+        ],
+        [
+          { "x": "Le soir même, le journal de dix-huit heures a donné les faits, sans un seul conditionnel : les cars pendant les travaux étaient certains ; pour la suite, rien n'était décidé.", "en": "That same evening the six o'clock news gave the facts, without a single conditional: the coaches during the works were certain; for what came after, nothing was decided." },
+          { "x": "Julien n'a rien dit. Il a seulement posé un café sur le bureau de Nina.", "en": "Julien said nothing. He just put a coffee on Nina's desk." },
+          { "x": "Vers onze heures du soir, le téléphone de Théo a sonné. C'était Mathis, qui appelait du Locle.", "en": "At about eleven at night, Théo's phone rang. It was Mathis, calling from Le Locle." },
+          { "x": "Il a parlé lentement, avec la voix de quelqu'un qui a longtemps réfléchi.", "en": "He spoke slowly, in the voice of someone who has thought for a long time." },
+          { "x": "Je reviens, si vous voulez encore de moi.", "en": "I'm coming back, if you'll still have me.", "s": "Mathis" }
+        ]
+      ],
+      "gloss": [
+        { "x": "circuler", "en": "here: to go round" },
+        { "x": "une comédie", "en": "here: a show, a pretence" },
+        { "x": "partager", "en": "here: to share (online)" },
+        { "x": "convoquer", "en": "to call (a meeting, a person)" },
+        { "x": "s'occuper de", "en": "here: to cover, to be in charge of" },
+        { "x": "frapper", "en": "here: to knock" },
+        { "x": "rapporter", "en": "here: to bring back" },
+        { "x": "l'opposition (f)", "en": "the opposition (councillors not in the majority)" },
+        { "x": "une lettre d'intention", "en": "a letter of intent" },
+        { "x": "profiter de", "en": "here: to make use of, to take advantage of" },
+        { "x": "lancer", "en": "here: to start (a rumour)" },
+        { "x": "vouloir de quelqu'un", "en": "to want someone (to have them)" }
+      ],
+      "questions": [
+        { "q": "Que disait le message du lundi ?", "en": "What did Monday's message say?", "options": ["Que la consultation était prolongée jusqu'en mai", "Que la région aurait déjà signé avec les cars", "Que la ligne fermerait dès le mois d'avril"], "optionsEn": ["That the consultation had been extended until May", "That the region had reportedly already signed with the coaches", "That the line would close from April"], "answer": 1 },
+        { "q": "Comment le quotidien régional a-t-il repris la nouvelle ?", "en": "How did the regional daily pick up the news?", "options": ["Avec un point d'interrogation", "En une, comme une certitude", "Il ne l'a pas reprise du tout, faute de source."], "optionsEn": ["With a question mark", "On the front page, as a certainty", "It didn't pick it up at all, for lack of a source."], "answer": 0 },
+        { "q": "Pourquoi Nina ne peut-elle pas ignorer cette rumeur ?", "en": "Why can't Nina ignore this rumour?", "options": ["Julien lui a demandé de l'écrire tout de suite.", "Karim lui a demandé de la démentir à la radio.", "Dans les deux cas, quelqu'un ment."], "optionsEn": ["Julien asked her to write it up straight away.", "Karim asked her to deny it on the radio.", "Either way, someone is lying."], "answer": 2 },
+        { "q": "Quelle est la condition de Julien ?", "en": "What is Julien's condition?", "options": ["Qu'elle ne rapporte que des faits confirmés", "Qu'elle n'appelle surtout pas la région elle-même", "Qu'elle finisse son enquête avant mercredi soir"], "optionsEn": ["That she brings back only confirmed facts", "That she on no account calls the region herself", "That she finishes her investigation before Wednesday evening"], "answer": 0 },
+        { "q": "Selon Marc Bouveret, que concerne la lettre qu'il a signée ?", "en": "According to Marc Bouveret, what does the letter he signed cover?", "options": ["L'avenir de la ligne après les travaux", "Seulement les cars pendant les travaux", "L'achat de ses cars par la région"], "optionsEn": ["The line's future after the works", "Only the coaches during the works", "The region buying his coaches"], "answer": 1 },
+        { "q": "Que dit le conseiller de l'opposition ?", "en": "What does the opposition councillor say?", "options": ["Qu'il a vu un accord secret signé en décembre", "Qu'il n'a jamais entendu parler d'une lettre", "La même chose que Marc Bouveret"], "optionsEn": ["That he saw a secret deal signed in December", "That he had never heard of a letter", "The same as Marc Bouveret"], "answer": 2 },
+        { "q": "Qu'annonce Hélène Faivre à Nina ?", "en": "What does Hélène Faivre tell Nina?", "options": ["Que le procès-verbal sera corrigé", "Qu'elle sait qui a lancé la rumeur", "Qu'elle veut d'abord écouter l'enregistrement"], "optionsEn": ["That the minutes will be corrected", "That she knows who started the rumour", "That she wants to listen to the recording first"], "answer": 0 },
+        { "q": "Qu'a fait Julien après le journal de dix-huit heures ?", "en": "What did Julien do after the six o'clock news?", "options": ["Il a félicité Nina devant toute l'équipe de la radio.", "Il lui a posé un café sur son bureau.", "Il lui a rendu le sujet de la ligne."], "optionsEn": ["He congratulated Nina in front of the whole radio team.", "He put a coffee on her desk.", "He gave her the story of the line back."], "answer": 1 },
+        { "q": "Que dit Mathis à Théo ?", "en": "What does Mathis tell Théo?", "options": ["Qu'il reste en Suisse, mais qu'il passera les voir", "Qu'il revient, si on veut encore de lui", "Qu'il a enfin appris qui avait lancé la rumeur"], "optionsEn": ["That he is staying in Switzerland, but will come and see them", "That he is coming back, if they'll still have him", "That he has at last found out who started the rumour"], "answer": 1 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b2-13-t1",
+      "title": "Les brèves du mercredi 29 mars",
+      "band": "B2",
+      "paras": [
+        [
+          { "x": "Les brèves d'un site d'information local. Brèves données à titre d'exemple : les informations sont inventées.", "en": "The short items of a local news website. Items given as an example: the news is invented." }
+        ],
+        [
+          { "x": "Ligne des Horlogers : accord secret entre la région et les cars ?", "en": "Ligne des Horlogers: secret deal between the region and the coaches?" },
+          { "x": "Selon un message largement partagé depuis lundi, la région aurait déjà signé avec une société de cars de la vallée, et la consultation sur l'avenir de la ligne ne servirait à rien.", "en": "According to a message widely shared since Monday, the region has reportedly already signed with a coach company in the valley, and the consultation on the line's future would be pointless." },
+          { "x": "L'origine du message reste inconnue. La région n'a pas encore répondu sur le fond.", "en": "Where the message came from is still unknown. The region has not yet answered on the substance." }
+        ],
+        [
+          { "x": "Rumeur : la région promet une réponse vendredi", "en": "Rumour: the region promises an answer on Friday" },
+          { "x": "Interrogée mardi, la région a indiqué qu'elle répondrait « vendredi au plus tard ».", "en": "Asked on Tuesday, the region said it would answer \"by Friday at the latest\"." },
+          { "x": "D'après un conseiller régional de l'opposition, une lettre aurait bien été signée, mais elle ne concernerait que la période des travaux.", "en": "According to a regional councillor from the opposition, a letter has indeed been signed, but it reportedly only covers the period of the works." }
+        ],
+        [
+          { "x": "Bus du plateau : forte baisse de la fréquentation", "en": "Plateau bus: sharp fall in passenger numbers" },
+          { "x": "La ligne de bus qui relie trois villages du plateau a perdu un quart de ses voyageurs en un an, selon les chiffres publiés par la communauté de communes.", "en": "The bus line linking three villages on the plateau has lost a quarter of its passengers in a year, according to figures published by the group of local councils." },
+          { "x": "En cause, selon les élus : de nouveaux horaires, mal adaptés aux lycéens.", "en": "The cause, according to the councillors: new times that don't suit secondary school pupils." }
+        ],
+        [
+          { "x": "Ouverture d'une nouvelle halte dans une région voisine", "en": "New halt opens in a neighbouring region" },
+          { "x": "Une halte ferroviaire a ouvert lundi dans une petite commune d'une région voisine, à la demande des habitants.", "en": "A railway halt opened on Monday in a small town in a neighbouring region, at the residents' request." },
+          { "x": "Deux cents d'entre eux avaient signé une pétition. Huit trains par jour s'y arrêtent, et la commune espère attirer de jeunes familles.", "en": "Two hundred of them had signed a petition. Eight trains a day stop there, and the town hopes to attract young families." }
+        ],
+        [
+          { "x": "Carburant : nouvelle hausse à la pompe", "en": "Fuel: another rise at the pump" },
+          { "x": "Dans les stations-service de la vallée, le prix du gazole a augmenté de 3 % en un mois.", "en": "At the valley's filling stations, the price of diesel has gone up by 3% in a month." },
+          { "x": "Pour les frontaliers qui font chaque jour plus de quatre-vingts kilomètres, la facture s'alourdit encore.", "en": "For the cross-border workers who drive more than eighty kilometres every day, the bill is getting heavier still." }
+        ],
+        [
+          { "x": "Neige : record de l'hiver sur le plateau", "en": "Snow: winter record on the plateau" },
+          { "x": "Il est tombé jusqu'à quarante centimètres de neige dans la nuit de lundi à mardi, du jamais vu cet hiver.", "en": "Up to forty centimetres of snow fell on Monday night, something not seen all winter." },
+          { "x": "Les cars scolaires n'ont pas circulé mardi matin. Selon la météo, la neige devrait fondre d'ici le week-end.", "en": "The school coaches didn't run on Tuesday morning. According to the forecast, the snow should melt by the weekend." }
+        ]
+      ],
+      "gloss": [
+        { "x": "largement", "en": "widely" },
+        { "x": "réagir", "en": "to react" },
+        { "x": "au plus tard", "en": "at the latest" },
+        { "x": "une communauté de communes", "en": "a group of local councils" },
+        { "x": "en cause", "en": "the cause is" },
+        { "x": "une commune", "en": "a town or village (as a local authority)" },
+        { "x": "le gazole", "en": "diesel" },
+        { "x": "s'alourdir", "en": "to get heavier" },
+        { "x": "du jamais vu", "en": "something never seen before" },
+        { "x": "fondre", "en": "to melt" }
+      ],
+      "questions": [
+        { "q": "D'après la première brève, qu'est-ce qui est sûr ?", "en": "According to the first item, what is certain?", "options": ["Que la région a signé avec une société de cars", "Qu'un message circule depuis lundi", "Que la consultation a été annulée"], "optionsEn": ["That the region has signed with a coach company", "That a message has been going round since Monday", "That the consultation has been cancelled"], "answer": 1 },
+        { "q": "Que sait-on de la lettre, d'après la deuxième brève ?", "en": "What do we know about the letter, according to the second item?", "options": ["Elle a été publiée mardi sur le site de la région.", "Elle prévoit la fermeture définitive de la ligne en juin.", "Selon un élu, elle ne concernerait que les travaux."], "optionsEn": ["It was published on Tuesday on the region's website.", "It plans for the line to close for good in June.", "According to a councillor, it reportedly only covers the works."], "answer": 2 },
+        { "q": "Combien de voyageurs la ligne de bus a-t-elle perdus ?", "en": "How many passengers has the bus line lost?", "options": ["Un quart", "La moitié", "Un tiers"], "optionsEn": ["A quarter", "Half", "A third"], "answer": 0 },
+        { "q": "Pourquoi la nouvelle halte a-t-elle ouvert ?", "en": "Why did the new halt open?", "options": ["La région voulait remplacer une ligne de car.", "Les habitants l'avaient demandée.", "Une gare voisine avait fermé l'année d'avant."], "optionsEn": ["The region wanted to replace a coach line.", "The residents had asked for it.", "A nearby station had closed the year before."], "answer": 1 },
+        { "q": "De combien le gazole a-t-il augmenté ?", "en": "By how much has diesel gone up?", "options": ["De 3 % en un an", "De 30 % en un mois", "De 3 % en un mois"], "optionsEn": ["By 3% in a year", "By 30% in a month", "By 3% in a month"], "answer": 2 },
+        { "q": "Dans la dernière brève, qu'est-ce qui n'est qu'une prévision ?", "en": "In the last item, what is only a forecast?", "options": ["Que la neige fondra d'ici le week-end", "Que les cars scolaires n'ont pas circulé mardi matin", "Qu'il est tombé quarante centimètres en une nuit"], "optionsEn": ["That the snow will melt by the weekend", "That the school coaches didn't run on Tuesday morning", "That forty centimetres fell in one night"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "b2-13-t2",
+      "title": "Ce que disent vraiment les chiffres de la ligne",
+      "band": "B2",
+      "exam": true,
+      "gaps": [{ "id": "A", "para": 2, "at": 3 }, { "id": "B", "para": 4, "at": 2 }, { "id": "C", "para": 5, "at": 2 }],
+      "paras": [
+        [
+          { "x": "Le lundi 27 mars, un message est parti d'un téléphone, quelque part dans la vallée.", "en": "On Monday 27 March a message left a phone somewhere in the valley." },
+          { "x": "Il affirmait que la région aurait déjà signé avec une société de cars, et que la consultation publique ne serait qu'une comédie.", "en": "It claimed that the region had already signed with a coach company, and that the public consultation was only a show." },
+          { "x": "En une journée, il a été partagé plus de deux mille fois, et un quotidien régional l'a repris sur son site, avec un point d'interrogation.", "en": "In one day it was shared more than two thousand times, and a regional daily picked it up on its website, with a question mark." },
+          { "x": "Personne ne savait d'où il venait ; tout le monde, ou presque, l'avait lu.", "en": "Nobody knew where it came from; everyone, or nearly everyone, had read it." },
+          { "x": "Le soir même, certains habitants annonçaient qu'ils ne participeraient plus à la consultation.", "en": "That same evening some residents were announcing that they would no longer take part in the consultation." }
+        ],
+        [
+          { "x": "Que disent les chiffres de l'étude publiée en février par la région ?", "en": "What do the figures in the study the region published in February say?" },
+          { "x": "D'abord, qu'un voyageur sur deux est un frontalier.", "en": "First, that one passenger in two is a cross-border worker." },
+          { "x": "Ensuite, que les trains sont pleins à sept heures du matin, quand les frontaliers et les lycéens partent.", "en": "Next, that the trains are full at seven in the morning, when the cross-border workers and the secondary school pupils set off." },
+          { "x": "À quatorze heures, un train transporte parfois moins de dix voyageurs.", "en": "At two in the afternoon, a train sometimes carries fewer than ten passengers." },
+          { "x": "Enfin, l'étude estime qu'un service de cars coûterait 40 % de moins que des trains sur une ligne rénovée.", "en": "Lastly, the study estimates that a coach service would cost 40% less than trains on a renovated line." }
+        ],
+        [
+          { "x": "Ces chiffres, pourtant, ne disent pas tout.", "en": "These figures, however, don't tell the whole story." },
+          { "x": "Ils comptent les voyageurs d'aujourd'hui, pas ceux qui prendraient le train s'il arrivait à l'heure.", "en": "They count today's passengers, not those who would take the train if it arrived on time." },
+          { "x": "Ils ne disent pas combien d'automobilistes laisseraient leur voiture si les horaires suivaient les équipes des hôpitaux.", "en": "They don't say how many drivers would leave their car at home if the times matched the hospitals' shifts." },
+          { "x": "Ils oublient aussi les lycéens, qui n'ont pas encore de voiture et n'en auront peut-être jamais.", "en": "They also forget the secondary school pupils, who don't have a car yet and may never have one." },
+          { "x": "Quant aux 40 %, ils supposent que le prix du gazole et le salaire des chauffeurs ne changeraient pas pendant vingt ans. Ce sont des hypothèses, et l'étude le reconnaît elle-même.", "en": "As for the 40%, it assumes that the price of diesel and drivers' wages would not change for twenty years. These are assumptions, and the study admits it itself." }
+        ],
+        [
+          { "x": "Qu'en est-il de l'accord secret ?", "en": "What about the secret deal?" },
+          { "x": "Après quatre jours de vérifications, notre rédaction peut l'affirmer : une lettre d'intention a bien été signée entre la région et une société de cars.", "en": "After four days of checking, our newsroom can state it: a letter of intent has indeed been signed between the region and a coach company." },
+          { "x": "Elle prévoit que des cars remplaceront les trains pendant la fermeture de la ligne, ce qui était annoncé depuis septembre.", "en": "It provides for coaches to replace the trains while the line is closed, which had been announced since September." },
+          { "x": "Nous l'avons lue : elle tient en deux pages, et elle ne contient aucun engagement au-delà de la fin des travaux.", "en": "We have read it: it runs to two pages, and it contains no commitment beyond the end of the works." },
+          { "x": "Elle ne dit rien de ce qui se passera après.", "en": "It says nothing about what will happen afterwards." }
+        ],
+        [
+          { "x": "Pour comprendre ces chiffres, nous avons interrogé une statisticienne qui enseigne à Besançon.", "en": "To understand these figures, we asked a statistician who teaches in Besançon." },
+          { "x": "Elle met d'abord en garde contre les moyennes.", "en": "First she warns against averages." },
+          { "x": "Dire qu'un train transporte en moyenne cinquante voyageurs, c'est mélanger le train plein de sept heures et le train presque vide de quatorze heures.", "en": "Saying that a train carries fifty passengers on average means mixing up the full seven o'clock train and the nearly empty two o'clock one." },
+          { "x": "Elle conseille aussi de toujours demander la taille de l'échantillon : une enquête faite auprès de cent personnes ne vaut pas une enquête faite auprès de dix mille.", "en": "She also advises always asking the size of the sample: a survey of a hundred people is not worth as much as a survey of ten thousand." }
+        ],
+        [
+          { "x": "Ce qui reste ouvert, c'est l'essentiel.", "en": "What remains open is what matters most." },
+          { "x": "Le conseil régional votera en juin sur l'avenir de la ligne après les travaux : trains, cars, ou un mélange des deux.", "en": "The regional council will vote in June on the line's future after the works: trains, coaches, or a mixture of the two." },
+          { "x": "La consultation, prolongée jusqu'au 15 avril, a déjà reçu plus de cinq mille contributions, et la région a promis de les lire toutes.", "en": "The consultation, extended until 15 April, has already received more than five thousand contributions, and the region has promised to read them all." },
+          { "x": "Elle a aussi annoncé que le procès-verbal d'une réunion de décembre, contesté par le comité des usagers, serait corrigé.", "en": "It has also announced that the minutes of a December meeting, disputed by the users' committee, will be corrected." }
+        ],
+        [
+          { "x": "Que retenir de cette semaine ? D'abord, qu'un chiffre seul ne prouve rien.", "en": "What should we take from this week? First, that a figure on its own proves nothing." },
+          { "x": "Avant de partager une information, il faut se demander d'où elle vient, qui la donne et ce qu'elle ne dit pas.", "en": "Before sharing a piece of news, you have to ask where it comes from, who is giving it and what it doesn't say." },
+          { "x": "La rumeur du 27 mars n'était pas entièrement fausse : elle mélangeait un fait connu de tous et une conclusion que personne n'avait vérifiée.", "en": "The rumour of 27 March was not entirely false: it mixed a fact everyone knew with a conclusion nobody had checked." },
+          { "x": "Une rumeur à moitié vraie est souvent plus dangereuse qu'un mensonge complet, parce qu'elle contient de quoi la croire.", "en": "A half-true rumour is often more dangerous than a complete lie, because it contains enough to make you believe it." },
+          { "x": "Il est enfin difficile de ne pas remarquer qu'elle est apparue la semaine où les contributions à la consultation étaient les plus nombreuses.", "en": "Lastly, it is hard not to notice that it appeared in the very week when contributions to the consultation were at their highest." }
+        ]
+      ],
+      "gloss": [
+        { "x": "qu'en est-il de ... ?", "en": "what about ...?" },
+        { "x": "prévoir", "en": "here: to provide for" },
+        { "x": "un automobiliste", "en": "a driver (of a car)" },
+        { "x": "mettre en garde contre", "en": "to warn against" },
+        { "x": "mélanger", "en": "to mix up" }
+      ],
+      "questions": [
+        { "q": "Dans quel paragraphe explique-t-on les limites des chiffres de l'étude ?", "en": "In which paragraph are the limits of the study's figures explained?", "options": ["Paragraphe 2", "Paragraphe 6", "Paragraphe 3", "Paragraphe 7"], "optionsEn": ["Paragraph 2", "Paragraph 6", "Paragraph 3", "Paragraph 7"], "answer": 2 },
+        { "q": "Dans quel paragraphe apprend-on ce que la rédaction a vérifié ?", "en": "In which paragraph do we learn what the newsroom has checked?", "options": ["Paragraphe 4", "Paragraphe 1", "Paragraphe 5", "Paragraphe 6"], "optionsEn": ["Paragraph 4", "Paragraph 1", "Paragraph 5", "Paragraph 6"], "answer": 0 },
+        { "q": "Dans quel paragraphe parle-t-on de ce qui n'est pas encore décidé ?", "en": "In which paragraph is what has not yet been decided discussed?", "options": ["Paragraphe 1", "Paragraphe 3", "Paragraphe 4", "Paragraphe 6"], "optionsEn": ["Paragraph 1", "Paragraph 3", "Paragraph 4", "Paragraph 6"], "answer": 3 },
+        { "q": "Quelle phrase va dans le trou A ?", "en": "Which sentence goes in gap A?", "options": ["Cette lettre ne concerne que les deux années de travaux.", "Le reste de la journée, en revanche, la moitié des sièges restent vides.", "Le prix du gazole a augmenté de 3 % en un mois.", "Une moyenne, rappelle-t-elle, cache toujours des extrêmes."], "optionsEn": ["This letter only covers the two years of works.", "For the rest of the day, on the other hand, half the seats stay empty.", "The price of diesel has gone up by 3% in a month.", "An average, she points out, always hides extremes."], "answer": 1 },
+        { "q": "Quelle phrase va dans le trou B ?", "en": "Which sentence goes in gap B?", "options": ["Le prix du gazole a augmenté de 3 % en un mois.", "Une moyenne, rappelle-t-elle, cache toujours des extrêmes.", "Le reste de la journée, en revanche, la moitié des sièges restent vides.", "Cette lettre ne concerne que les deux années de travaux."], "optionsEn": ["The price of diesel has gone up by 3% in a month.", "An average, she points out, always hides extremes.", "For the rest of the day, on the other hand, half the seats stay empty.", "This letter only covers the two years of works."], "answer": 3 },
+        { "q": "Quelle phrase va dans le trou C ?", "en": "Which sentence goes in gap C?", "options": ["Une moyenne, rappelle-t-elle, cache toujours des extrêmes.", "Cette lettre ne concerne que les deux années de travaux.", "Le prix du gazole a augmenté de 3 % en un mois.", "Le reste de la journée, en revanche, la moitié des sièges restent vides."], "optionsEn": ["An average, she points out, always hides extremes.", "This letter only covers the two years of works.", "The price of diesel has gone up by 3% in a month.", "For the rest of the day, on the other hand, half the seats stay empty."], "answer": 0 },
+        { "q": "Que prévoit la lettre d'intention ?", "en": "What does the letter of intent provide for?", "options": ["Le remplacement définitif des trains par des cars", "Des cars pendant les travaux seulement", "La rénovation de la ligne par une société privée", "Une baisse de 40 % du prix des billets de train"], "optionsEn": ["Replacing the trains with coaches for good", "Coaches during the works only", "The renovation of the line by a private company", "A 40% cut in the price of train tickets"], "answer": 1 },
+        { "q": "Quel est le but principal de l'article ?", "en": "What is the article's main aim?", "options": ["Défendre la région contre une rumeur injuste", "Montrer que les cars coûtent bien moins cher", "Distinguer le confirmé du non confirmé", "Critiquer les journaux qui ont repris la rumeur"], "optionsEn": ["To defend the region against an unfair rumour", "To show that coaches cost much less", "To separate what is confirmed from what is not", "To criticise the papers that picked up the rumour"], "answer": 2 },
+        { "q": "Que laisse entendre l'auteur à propos de la rumeur ?", "en": "What does the writer suggest about the rumour?", "options": ["Elle venait sans doute de la société de cars.", "Elle était fausse, du début à la fin.", "Elle a été lancée par un journaliste du quotidien.", "Elle visait peut-être la consultation."], "optionsEn": ["It probably came from the coach company.", "It was false from beginning to end.", "It was started by a journalist on the daily.", "It may have been aimed at the consultation."], "answer": 3 },
+        { "q": "Quel mot du texte désigne « une partie choisie pour représenter le tout » ?", "en": "Which word in the text means \"a part chosen to stand for the whole\"?", "options": ["une moyenne", "un échantillon", "une hypothèse", "une contribution"], "optionsEn": ["une moyenne", "un échantillon", "une hypothèse", "une contribution"], "answer": 1 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b2-13-h1",
+      "title": "Comment naît une rumeur",
+      "band": "B2",
+      "kind": "interview",
+      "speakersNote": "Saturday morning on the local radio: Julien Roy interviews a secondary school teacher who teaches media studies.",
+      "paras": [
+        [
+          { "x": "Bonjour à tous, il est huit heures dix. Cette semaine, une rumeur a traversé la vallée en une seule journée.", "en": "Hello, everyone, it's ten past eight. This week a rumour crossed the valley in a single day.", "s": "Julien" },
+          { "x": "Pour comprendre comment, j'ai invité une professeure de lycée qui enseigne l'éducation aux médias. Bonjour.", "en": "To understand how, I've invited a secondary school teacher who teaches media studies. Hello.", "s": "Julien" },
+          { "x": "Bonjour, et merci de l'invitation.", "en": "Hello, and thank you for the invitation.", "s": "Invitée" }
+        ],
+        [
+          { "x": "Comment une rumeur se répand-elle aussi vite dans une petite région ?", "en": "How does a rumour spread so fast in a small region?", "s": "Julien" },
+          { "x": "Justement parce que la région est petite. Tout le monde se connaît, et on fait confiance à un message qui vient d'un voisin ou d'un cousin.", "en": "Precisely because the region is small. Everyone knows everyone, and you trust a message that comes from a neighbour or a cousin.", "s": "Invitée" },
+          { "x": "Lundi, le message disait qu'une « source sûre » aurait vu un contrat. Personne ne savait qui était cette source, mais chacun connaissait la personne qui lui avait envoyé le message. C'est cela qui donne confiance.", "en": "On Monday the message said that a \"reliable source\" had seen a contract. Nobody knew who that source was, but everyone knew the person who had sent them the message. That's what makes people trust it.", "s": "Invitée" },
+          { "x": "Et vous, vous l'aviez cru ?", "en": "And you, had you believed it?", "s": "Julien" },
+          { "x": "Pendant une heure, je l'avoue. Puis j'ai cherché la source, et je ne l'ai pas trouvée.", "en": "For an hour, I admit. Then I looked for the source, and I didn't find it.", "s": "Invitée" }
+        ],
+        [
+          { "x": "Les journalistes aussi utilisent le conditionnel. Quelle est la différence ?", "en": "Journalists use the conditional too. What's the difference?", "s": "Julien" },
+          { "x": "Quand un journaliste écrit que la région aurait signé, il dit à ses lecteurs : attention, ce n'est pas confirmé. C'est une précaution, et c'est honnête.", "en": "When a journalist writes that the region is said to have signed, he's telling his readers: careful, this isn't confirmed. It's a precaution, and it's honest.", "s": "Invitée" },
+          { "x": "Le problème, c'est que beaucoup de lecteurs ne voient pas le conditionnel. Ils lisent « la région aurait signé », et ils retiennent « la région a signé ».", "en": "The problem is that many readers don't see the conditional. They read \"the region is said to have signed\", and what they remember is \"the region has signed\".", "s": "Invitée" }
+        ],
+        [
+          { "x": "Et cette fois, qu'est-ce qui était vrai ?", "en": "And this time, what was true?", "s": "Julien" },
+          { "x": "Une lettre a bien été signée, c'est confirmé : la région l'a reconnu hier. Mais elle concerne seulement les cars pendant les travaux.", "en": "A letter was indeed signed, that's confirmed: the region admitted it yesterday. But it only covers the coaches during the works.", "s": "Invitée" },
+          { "x": "Le reste, l'accord secret, la consultation qui ne servirait à rien, n'a jamais été prouvé.", "en": "The rest, the secret deal, the consultation that was supposedly pointless, has never been proved.", "s": "Invitée" }
+        ],
+        [
+          { "x": "Faut-il alors interdire les messages anonymes ?", "en": "So should anonymous messages be banned?", "s": "Julien" },
+          { "x": "Je ne crois pas. Les lanceurs d'alerte, par exemple, ont parfois besoin de rester anonymes pour se protéger.", "en": "I don't think so. Whistleblowers, for instance, sometimes need to stay anonymous to protect themselves.", "s": "Invitée" },
+          { "x": "Mais un message anonyme doit être vérifié deux fois plus qu'un autre. Et un journal qui le reprend doit dire clairement qu'il ne sait pas d'où il vient.", "en": "But an anonymous message has to be checked twice as carefully as any other. And a paper that picks it up must say clearly that it doesn't know where it comes from.", "s": "Invitée" }
+        ],
+        [
+          { "x": "Comment vérifier un chiffre qu'on lit sur son téléphone ?", "en": "How can you check a figure you read on your phone?", "s": "Julien" },
+          { "x": "Je donne trois conseils à mes élèves. D'abord, chercher la source : qui a calculé ce chiffre, et comment ?", "en": "I give my pupils three pieces of advice. First, look for the source: who worked out this figure, and how?", "s": "Invitée" },
+          { "x": "Ensuite, se demander ce qu'on compare : quarante pour cent de moins, mais par rapport à quoi ? Enfin, regarder la date. Un chiffre vrai il y a dix ans peut être faux aujourd'hui.", "en": "Next, ask what is being compared: forty per cent less, but compared with what? Lastly, look at the date. A figure that was true ten years ago can be wrong today.", "s": "Invitée" }
+        ],
+        [
+          { "x": "Et vos élèves vous écoutent ?", "en": "And do your pupils listen to you?", "s": "Julien" },
+          { "x": "Pas toujours ! D'après une petite enquête faite dans ma classe, deux élèves sur trois avaient vu le message lundi. Un seul avait vérifié d'où il venait.", "en": "Not always! According to a little survey I did in my class, two pupils in three had seen the message on Monday. Only one had checked where it came from.", "s": "Invitée" },
+          { "x": "Mais hier, quand la vérité est sortie, ils étaient tous furieux d'avoir été trompés. Et ça, c'est une bonne leçon.", "en": "But yesterday, when the truth came out, they were all furious at having been fooled. And that's a good lesson.", "s": "Invitée" }
+        ],
+        [
+          { "x": "Que peuvent faire nos auditeurs, concrètement ?", "en": "What can our listeners actually do?", "s": "Julien" },
+          { "x": "Attendre avant de partager. Une rumeur vit de la vitesse. Si vous attendez une journée, la vérité arrive souvent avant vous.", "en": "Wait before sharing. A rumour lives on speed. If you wait a day, the truth often gets there before you.", "s": "Invitée" },
+          { "x": "Et si vous ne savez pas, dites-le. « Je ne sais pas » est une phrase très utile.", "en": "And if you don't know, say so. \"I don't know\" is a very useful sentence.", "s": "Invitée" },
+          { "x": "Merci beaucoup. Nous sommes le 1er avril, mais tout ce que vous venez d'entendre est vrai : ce n'est pas un poisson d'avril.", "en": "Thank you very much. It's the first of April, but everything you've just heard is true: it isn't an April fool.", "s": "Julien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "se répandre", "en": "to spread" },
+        { "x": "justement", "en": "precisely" },
+        { "x": "une précaution", "en": "a precaution" },
+        { "x": "retenir", "en": "here: to remember, to take away" },
+        { "x": "un poisson d'avril", "en": "an April fool (joke)" }
+      ],
+      "questions": [
+        { "q": "Selon l'invitée, pourquoi la rumeur s'est-elle répandue si vite ?", "en": "According to the guest, why did the rumour spread so fast?", "options": ["Le quotidien régional l'avait publiée en une.", "La région a mis une semaine à répondre.", "On croit les gens qu'on connaît."], "optionsEn": ["The regional daily had put it on the front page.", "The region took a week to answer.", "People believe those they know."], "answer": 2 },
+        { "q": "Que disait le message de lundi ?", "en": "What did Monday's message say?", "options": ["Qu'une source aurait vu un contrat", "Que la région avait démenti", "Que la consultation était prolongée"], "optionsEn": ["That a source had reportedly seen a contract", "That the region had denied it", "That the consultation had been extended"], "answer": 0 },
+        { "q": "Pourquoi un journaliste utilise-t-il le conditionnel ?", "en": "Why does a journalist use the conditional?", "options": ["Pour rendre la nouvelle plus intéressante", "Pour signaler un doute", "Pour ne pas avoir à citer sa source"], "optionsEn": ["To make the news more interesting", "To show there is a doubt", "So as not to have to name his source"], "answer": 1 },
+        { "q": "Qu'est-ce qui est confirmé ?", "en": "What is confirmed?", "options": ["Un accord secret pour remplacer le train", "Une lettre pour les cars pendant les travaux", "L'annulation de la consultation publique de mars"], "optionsEn": ["A secret deal to replace the train", "A letter for the coaches during the works", "The cancellation of the March public consultation"], "answer": 1 },
+        { "q": "Que faut-il regarder, selon le troisième conseil ?", "en": "What should you look at, according to the third piece of advice?", "options": ["La date", "La source", "La comparaison"], "optionsEn": ["The date", "The source", "The comparison"], "answer": 0 },
+        { "q": "Combien d'élèves avaient vérifié d'où venait le message ?", "en": "How many pupils had checked where the message came from?", "options": ["Deux sur trois", "Aucun", "Un seul"], "optionsEn": ["Two in three", "None", "Only one"], "answer": 2 },
+        { "q": "Que conseille-t-elle aux auditeurs ?", "en": "What does she advise listeners to do?", "options": ["De partager tout de suite pour prévenir les autres", "D'attendre avant de partager", "De ne plus lire les nouvelles sur leur téléphone"], "optionsEn": ["To share straight away to warn others", "To wait before sharing", "To stop reading the news on their phones"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b2-13-h2",
+      "title": "Le journal du vendredi 31 mars",
+      "band": "B2",
+      "kind": "news",
+      "once": true,
+      "speakersNote": "A newsreader on the local radio, on the Friday of the rumour week. You will hear it once.",
+      "paras": [
+        [
+          { "x": "Bonsoir. Il est dix-huit heures. Voici les informations de ce vendredi 31 mars.", "en": "Good evening. It's six o'clock. Here is the news for this Friday, 31 March.", "s": "Présentatrice" }
+        ],
+        [
+          { "x": "La région dément tout accord secret avec les cars.", "en": "The region denies any secret deal with the coaches.", "s": "Présentatrice" },
+          { "x": "Depuis lundi, un message affirmait qu'elle aurait déjà signé avec une société de cars de la vallée, et que la consultation sur la ligne des Horlogers ne servirait à rien.", "en": "Since Monday a message had been claiming that it had already signed with a coach company in the valley, and that the consultation on the ligne des Horlogers was pointless.", "s": "Présentatrice" },
+          { "x": "Cet après-midi, la conseillère régionale chargée des transports, Hélène Faivre, a confirmé qu'une lettre d'intention avait bien été signée. Elle s'exprimait devant la presse, à l'issue d'une séance de la commission des transports.", "en": "This afternoon the regional councillor in charge of transport, Hélène Faivre, confirmed that a letter of intent had indeed been signed. She was speaking to the press after a meeting of the transport committee.", "s": "Présentatrice" },
+          { "x": "Mais elle a précisé que cette lettre ne concernait que les cars de substitution, pendant les deux années de travaux. « Rien n'est décidé pour la suite », a-t-elle ajouté.", "en": "But she made clear that the letter only covered the replacement coaches, during the two years of works. \"Nothing has been decided for afterwards,\" she added.", "s": "Présentatrice" },
+          { "x": "Elle dit ne pas savoir qui a lancé la rumeur, mais selon elle, celle-ci « ne doit rien au hasard ». Le conseil régional votera en juin.", "en": "She says she doesn't know who started the rumour, but in her view it \"is no accident\". The regional council will vote in June.", "s": "Présentatrice" },
+          { "x": "Selon nos informations, la lettre ne comporterait aucun montant.", "en": "According to our information, the letter reportedly gives no sum of money.", "s": "Présentatrice" }
+        ],
+        [
+          { "x": "Toujours sur ce sujet : selon une enquête menée auprès de six cents lycéens du département, un jeune sur trois s'informe surtout sur les réseaux sociaux.", "en": "Still on this subject: according to a survey of six hundred secondary school pupils in the département, one young person in three gets their news mainly from social media.", "s": "Présentatrice" },
+          { "x": "L'enquête a été réalisée en février dans douze lycées.", "en": "The survey was carried out in February in twelve secondary schools.", "s": "Présentatrice" },
+          { "x": "Seulement un sur dix dit vérifier régulièrement la source d'une information, et près de la moitié disent avoir déjà partagé une nouvelle qu'ils savaient douteuse.", "en": "Only one in ten says they regularly check the source of a piece of news, and nearly half say they have already shared news they knew was doubtful.", "s": "Présentatrice" },
+          { "x": "Les auteurs de l'enquête, deux professeurs du département, proposent d'ajouter au lycée une heure d'éducation aux médias par mois.", "en": "The authors of the survey, two teachers in the département, suggest adding one hour of media studies a month at secondary school.", "s": "Présentatrice" }
+        ],
+        [
+          { "x": "Enfin, le procès-verbal d'une réunion publique sera corrigé.", "en": "Lastly, the minutes of a public meeting will be corrected.", "s": "Présentatrice" },
+          { "x": "Le comité des usagers de la ligne avait contesté un compte rendu de la région, daté du 13 décembre, qui prêtait à Hélène Faivre des propos qu'elle n'avait pas tenus.", "en": "The line's users' committee had disputed a report by the region, dated 13 December, which attributed to Hélène Faivre words she had not said.", "s": "Présentatrice" },
+          { "x": "La région a reconnu une erreur de rédaction. La version corrigée sera mise en ligne lundi.", "en": "The region has admitted a drafting error. The corrected version will be put online on Monday.", "s": "Présentatrice" },
+          { "x": "Le président du comité, Karim Meziane, s'est dit satisfait, tout en regrettant que cette erreur ait pu nourrir la rumeur de la semaine.", "en": "The committee's chair, Karim Meziane, said he was satisfied, while regretting that this error may have fed this week's rumour.", "s": "Présentatrice" },
+          { "x": "Il est dix-huit heures quatre. Place à la météo.", "en": "It's four minutes past six. Over to the weather.", "s": "Présentatrice" }
+        ]
+      ],
+      "gloss": [
+        { "x": "ne rien devoir au hasard", "en": "to be no accident" },
+        { "x": "le département", "en": "the département (an area of France)" },
+        { "x": "prêter des propos à quelqu'un", "en": "to attribute words to someone" },
+        { "x": "une erreur de rédaction", "en": "a drafting error" }
+      ],
+      "questions": [
+        { "q": "Qu'a confirmé Hélène Faivre ?", "en": "What did Hélène Faivre confirm?", "options": ["Un accord secret avec les cars", "L'annulation de la consultation publique", "La signature d'une lettre d'intention"], "optionsEn": ["A secret deal with the coaches", "The cancellation of the public consultation", "The signing of a letter of intent"], "answer": 2 },
+        { "q": "Que concerne cette lettre ?", "en": "What does this letter cover?", "options": ["Seulement la période des travaux", "L'avenir de la ligne après les travaux", "La vente des trains à une autre région"], "optionsEn": ["Only the period of the works", "The line's future after the works", "Selling the trains to another region"], "answer": 0 },
+        { "q": "Que peut-on comprendre à propos de la rumeur ?", "en": "What can we tell about the rumour?", "options": ["Elle était entièrement fausse.", "Elle contenait une part de vérité.", "Elle venait de la région elle-même."], "optionsEn": ["It was entirely false.", "It had some truth in it.", "It came from the region itself."], "answer": 1 },
+        { "q": "Quand le conseil régional votera-t-il ?", "en": "When will the regional council vote?", "options": ["En juin", "En avril", "En décembre"], "optionsEn": ["In June", "In April", "In December"], "answer": 0 },
+        { "q": "Selon l'enquête, quelle part des jeunes s'informe surtout sur les réseaux sociaux ?", "en": "According to the survey, what share of young people get their news mainly from social media?", "options": ["Un sur dix", "Deux sur trois", "Un sur trois"], "optionsEn": ["One in ten", "Two in three", "One in three"], "answer": 2 },
+        { "q": "Que proposent les auteurs de l'enquête ?", "en": "What do the authors of the survey suggest?", "options": ["D'interdire les téléphones portables dans tous les lycées", "Une nouvelle enquête auprès de six cents adultes", "Une heure d'éducation aux médias par mois"], "optionsEn": ["Banning mobile phones in all secondary schools", "A new survey of six hundred adults", "One hour of media studies a month"], "answer": 2 },
+        { "q": "Pourquoi le procès-verbal sera-t-il corrigé ?", "en": "Why will the minutes be corrected?", "options": ["Il citait mal Hélène Faivre.", "Il donnait une mauvaise date pour la réunion.", "Le comité avait oublié de le signer."], "optionsEn": ["It misquoted Hélène Faivre.", "It gave the wrong date for the meeting.", "The committee had forgotten to sign it."], "answer": 0 },
+        { "q": "Que pense Hélène Faivre de la rumeur ?", "en": "What does Hélène Faivre think of the rumour?", "options": ["Elle a été lancée par erreur, sans mauvaise intention.", "Quelqu'un avait intérêt à la lancer.", "Elle vient du comité des usagers."], "optionsEn": ["It was started by mistake, with no bad intent.", "Someone had an interest in starting it.", "It comes from the users' committee."], "answer": 1 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b2-13-d1",
+      "title": "The rumour week",
+      "lines": [
+        { "x": "Selon une source sûre, la région aurait déjà signé avec les cars.", "en": "According to a reliable source, the region has reportedly already signed with the coaches." },
+        { "x": "Le contrat aurait été signé en secret, d'après le message.", "en": "The contract was reportedly signed in secret, according to the message." },
+        { "x": "Accord secret entre la région et les cars ?", "en": "Secret deal between the region and the coaches?" },
+        { "x": "En une journée, la moitié de la vallée a cru la rumeur.", "en": "In one day half the valley believed the rumour." },
+        { "x": "Un voyageur sur deux est un frontalier, selon l'étude de la région.", "en": "One passenger in two is a cross-border worker, according to the region's study." },
+        { "x": "Les trains sont pleins à sept heures et presque vides à quatorze heures.", "en": "The trains are full at seven and nearly empty at two." },
+        { "x": "D'après l'étude, les cars coûteraient quarante pour cent de moins.", "en": "According to the study, the coaches would cost forty per cent less." },
+        { "x": "Julien a dit à Nina qu'il ne voulait que des faits confirmés.", "en": "Julien told Nina he only wanted confirmed facts." },
+        { "x": "La lettre d'intention ne concerne que les deux années de travaux.", "en": "The letter of intent only covers the two years of works." },
+        { "x": "Mathis a dit qu'il reviendrait, si on voulait encore de lui.", "en": "Mathis said he would come back, if they still wanted him." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b2-13-tr1",
+      "title": "The radio's correction",
+      "intro": "The radio sets the record straight on its website. The conditional for what was only said, the indicative for what is confirmed.",
+      "lines": [
+        { "en": "On Monday, according to a reliable source, the region had reportedly signed with the coach company.", "x": "Lundi, selon une source sûre, la région aurait signé avec la société de cars.", "alts": ["Lundi, d'après une source sûre, la région aurait signé avec la société de cars.", "Lundi, selon une source sûre, la région aurait signé avec l'entreprise de cars."] },
+        { "en": "In fact, a letter was signed only for the two years of works.", "x": "En réalité, une lettre a été signée seulement pour les deux années de travaux.", "alts": ["En fait, une lettre a été signée seulement pour les deux années de travaux.", "En réalité, une lettre n'a été signée que pour les deux années de travaux.", "En fait, une lettre n'a été signée que pour les deux années de travaux.", "En réalité, une lettre a été signée uniquement pour les deux années de travaux."] },
+        { "en": "One passenger in two is a cross-border worker.", "x": "Un voyageur sur deux est un frontalier.", "alts": ["Un passager sur deux est un frontalier.", "Un voyageur sur deux est frontalier.", "Un passager sur deux est frontalier."] },
+        { "en": "The trains are full in the morning, but half the seats are empty for the rest of the day.", "x": "Les trains sont pleins le matin, mais la moitié des sièges sont vides le reste de la journée.", "alts": ["Les trains sont pleins le matin, mais la moitié des sièges est vide le reste de la journée.", "Les trains sont pleins le matin, mais le reste de la journée, la moitié des sièges sont vides.", "Les trains sont pleins le matin, mais le reste de la journée, la moitié des sièges est vide.", "Les trains sont pleins le matin, mais la moitié des places sont vides le reste de la journée."] },
+        { "en": "What will happen after the works is still open.", "x": "Ce qui se passera après les travaux reste ouvert.", "alts": ["Ce qui se passera après les travaux n'est pas encore décidé.", "Ce qui arrivera après les travaux reste ouvert.", "Ce qui se passera après les travaux est encore ouvert."] },
+        { "en": "Nothing else has been confirmed.", "x": "Rien d'autre n'a été confirmé.", "alts": ["Aucune autre information n'a été confirmée."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b2-13-b1",
+      "title": "Nina reports to Julien",
+      "sents": [
+        { "x": "La rumeur disait que la région aurait déjà signé avec les cars Bouveret.", "en": "The rumour said the region had already signed with Bouveret coaches." },
+        { "x": "J'ai appelé la région, la société Bouveret et un conseiller de l'opposition.", "en": "I phoned the region, the Bouveret company and an opposition councillor." },
+        { "x": "La région a confirmé qu'une lettre avait été signée, mais seulement pour les cars pendant les travaux.", "en": "The region confirmed that a letter had been signed, but only for the coaches during the works." },
+        { "x": "Chaque fois que je demandais qui avait lancé la rumeur, personne ne le savait.", "en": "Whenever I asked who had started the rumour, nobody knew." },
+        { "x": "En une journée, la moitié de la vallée y avait cru.", "en": "In one day half the valley had believed it." },
+        { "x": "Je ne t'apporte que ce qui est confirmé, comme tu me l'as demandé.", "en": "I'm bringing you only what's confirmed, as you asked me to." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b2-13-s1",
+      "title": "At the committee's emergency meeting",
+      "brief": "The evening after the rumour, a committee member says it proves the region has already decided, and that the committee should stop taking part in the consultation. Say vous. Each time he objects, grant him a point, then answer with what is confirmed and what is not (selon, aurait, a confirmé).",
+      "turns": [
+        { "npc": "Vous avez lu le message ? La région aurait déjà signé avec les cars. Tout est décidé. Je propose qu'on arrête de participer à la consultation.", "npcEn": "Have you read the message? The region has reportedly already signed with the coaches. It's all decided. I suggest we stop taking part in the consultation.", "intent": "Grant him that the message is worrying, then say that it is not confirmed: according to the message the region is said to have signed, but nobody has seen a contract.", "accept": ["Je vous accorde que ce message est inquiétant. Toutefois, rien n'est confirmé : selon le message, la région aurait signé, mais personne n'a vu de contrat.", "Certes, c'est inquiétant. Mais ce n'est qu'une rumeur : personne n'a vu le contrat.", "Il est vrai que ce message fait peur. Néanmoins, selon qui la région aurait-elle signé ? Personne ne le sait."], "require": [{ "type": "regex", "pattern": "certes|je vous l['’]accorde|je vous accorde|vous avez raison|il est vrai|c['’]est vrai|bien s[uû]r", "flags": "iu", "label": "grant him a point" }, { "type": "regex", "pattern": "confirm|rumeur|aurait|personne n['’]a vu|pas prouv|v[ée]rifi", "flags": "iu", "label": "it isn't confirmed" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Pas confirmé ? Le quotidien régional l'a publié !", "npcEn": "Not confirmed? The regional daily has published it!", "intent": "Grant him that the paper ran it, then point out that it put a question mark: it isn't sure either.", "accept": ["C'est vrai, il l'a publié. Mais il a mis un point d'interrogation : lui non plus n'en est pas sûr.", "Certes. Toutefois, le titre se termine par un point d'interrogation, ce qui veut dire que rien n'est confirmé.", "Je vous l'accorde. Mais regardez le titre : c'est une question, pas une information."], "require": [{ "type": "regex", "pattern": "certes|je vous l['’]accorde|je vous accorde|vous avez raison|il est vrai|c['’]est vrai|bien s[uû]r", "flags": "iu", "label": "grant him a point" }, { "type": "regex", "pattern": "point d['’]interrogation|question|pas s[uû]r|doute|conditionnel", "flags": "iu", "label": "the question mark" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Et s'il y a vraiment un contrat ? On aura perdu notre temps.", "npcEn": "And what if there really is a contract? We'll have wasted our time.", "intent": "Grant him the risk, then say that if the committee stops now, it gives up the only place where it can be heard.", "accept": ["Il est vrai que c'est possible. Néanmoins, si nous arrêtons maintenant, nous renonçons au seul endroit où nous pouvons être entendus.", "Certes, le risque existe. Mais quitter la consultation, ce serait nous taire nous-mêmes.", "Je vous l'accorde. Toutefois, sans la consultation, plus personne ne nous entendra."], "require": [{ "type": "regex", "pattern": "certes|je vous l['’]accorde|je vous accorde|vous avez raison|il est vrai|c['’]est vrai|bien s[uû]r|possible", "flags": "iu", "label": "grant him the risk" }, { "type": "regex", "pattern": "consultation|entendu|entendra|parole|contribution|taire", "flags": "iu", "label": "the only place to be heard" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Vous croyez encore Madame Faivre, après le procès-verbal de décembre ?", "npcEn": "You still believe Mrs Faivre, after the December minutes?", "intent": "Say you don't ask him to believe her, you ask him to check: Nina is calling the region and the coach company.", "accept": ["Je ne vous demande pas de la croire, je vous demande de vérifier. Nina appelle la région et la société de cars.", "Il ne s'agit pas de la croire, mais de vérifier. Nina est en train d'appeler la région et les cars Bouveret.", "Je ne la crois pas sur parole. Nous vérifions : Nina appelle la région et la société Bouveret."], "require": [{ "type": "regex", "pattern": "v[ée]rifi|appel|preuve|confirm", "flags": "iu", "label": "check it" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Et si ce qu'elle apprend est mauvais ?", "npcEn": "And if what she finds out is bad?", "intent": "Grant him that it is possible, then propose to wait until the facts are confirmed before deciding anything.", "accept": ["C'est possible, je vous l'accorde. Mais attendons que les faits soient confirmés avant de décider quoi que ce soit.", "Certes. Toutefois, je propose d'attendre d'avoir des faits avant de prendre une décision.", "Il est vrai que ce serait grave. Néanmoins, ne décidons rien avant d'avoir des faits confirmés."], "require": [{ "type": "regex", "pattern": "certes|je vous l['’]accorde|je vous accorde|vous avez raison|il est vrai|c['’]est vrai|bien s[uû]r|possible", "flags": "iu", "label": "grant him a point" }, { "type": "regex", "pattern": "attend|avant de d[ée]cider|ne d[ée]cidons|avant de prendre", "flags": "iu", "label": "wait before deciding" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Très bien. Mais si la rumeur est vraie, je quitte le comité.", "npcEn": "Very well. But if the rumour is true, I'm leaving the committee.", "intent": "Say you respect that, and that in that case the committee will vote again on the consultation.", "accept": ["Je respecte votre choix. Dans ce cas, le comité votera de nouveau sur la consultation.", "Je le comprends. Si la rumeur est vraie, nous voterons une nouvelle fois, et chacun décidera.", "C'est votre droit. Et si c'est vrai, le comité devra voter de nouveau."], "require": [{ "type": "regex", "pattern": "respect|comprend|droit|d['’]accord|entendu", "flags": "iu", "label": "you respect that" }, { "type": "regex", "pattern": "vot|d[ée]cid", "flags": "iu", "label": "vote again" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Alors, qu'est-ce qu'on fait ce soir ?", "npcEn": "So what do we do tonight?", "intent": "Propose a vote by show of hands: the committee keeps taking part in the consultation until the facts are known.", "accept": ["Je propose un vote à main levée : nous continuons à participer à la consultation jusqu'à ce que les faits soient connus.", "Votons à main levée : le comité reste dans la consultation tant que rien n'est confirmé.", "Je vous propose de voter : nous continuons la consultation en attendant les faits."], "require": [{ "type": "regex", "pattern": "vot|main lev", "flags": "iu", "label": "a vote" }, { "type": "regex", "pattern": "consultation", "flags": "iu", "label": "keep taking part in the consultation" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b2-13-k1",
+      "title": "News, rumours and figures",
+      "brief": "The DELF B2 speaking paper starts with questions about you and ends with a monologue on a document. Answer in three or four sentences, the two minute talk in six to eight, the pictures in four or five, and the monologue in twelve to fifteen, with a plan.",
+      "prompts": [
+        { "x": "Bonjour. Comment vérifiez-vous qu'une information est vraie ?", "en": "Hello. How do you check that a piece of news is true?", "s": "Julien", "hints": ["D'abord, je regarde ...", "Je compare ...", "Si je ne trouve pas la source, ..."], "model": [
+          { "x": "D'abord, je regarde qui a publié l'information, et à quelle date.", "en": "First I look at who published the news, and on what date." },
+          { "x": "Ensuite, je compare avec deux ou trois autres sources, de préférence des journaux qui n'ont pas les mêmes idées.", "en": "Then I compare it with two or three other sources, preferably papers that don't share the same views." },
+          { "x": "Si un titre est au conditionnel, je sais que rien n'est encore confirmé.", "en": "If a headline is in the conditional, I know nothing is confirmed yet." },
+          { "x": "Et si je ne trouve pas la source, je ne partage pas.", "en": "And if I can't find the source, I don't share it." }
+        ] },
+        { "x": "Racontez une rumeur que vous avez crue un jour : qu'est-ce qu'on disait, et qu'est-ce qui était vrai ?", "en": "Tell me about a rumour you once believed: what was being said, and what was true?", "s": "Claire", "hints": ["On disait que ...", "Selon ...", "En réalité, ..."], "model": [
+          { "x": "Quand j'étais au collège, on disait que notre école allait fermer à la fin de l'année.", "en": "When I was at secondary school, people said our school was going to close at the end of the year." },
+          { "x": "Selon un élève de troisième, le directeur l'aurait annoncé aux professeurs en secret.", "en": "According to a pupil in the top year, the head had supposedly announced it to the teachers in secret." },
+          { "x": "Pendant une semaine, nous avons tous cru que nous changerions d'école.", "en": "For a week we all believed we would be changing school." },
+          { "x": "En réalité, seule la cantine fermait, pour des travaux de deux mois.", "en": "In fact only the canteen was closing, for two months of work." }
+        ] },
+        { "x": "Décrivez un chiffre qui vous a surpris récemment.", "en": "Describe a figure that surprised you recently.", "s": "Julien", "hints": ["un sur deux", "deux fois plus", "en moyenne"], "model": [
+          { "x": "Récemment, j'ai lu que, dans mon entreprise, un salarié sur deux travaillait de chez lui au moins un jour par semaine.", "en": "Recently I read that in my company one employee in two works from home at least one day a week." },
+          { "x": "Je pensais que c'était beaucoup moins.", "en": "I thought it was much less." },
+          { "x": "Le même document disait que les salariés qui travaillent de chez eux prenaient deux fois moins de jours de maladie.", "en": "The same document said that employees who work from home take half as many sick days." },
+          { "x": "Je me suis tout de même demandé qui avait fait le calcul, et sur quel échantillon.", "en": "All the same, I wondered who had done the calculation, and on what sample." }
+        ] },
+        { "x": "Parlez pendant deux minutes : pourquoi les rumeurs se répandent-elles si vite aujourd'hui ?", "en": "Speak for two minutes: why do rumours spread so fast today?", "s": "Claire", "hints": ["D'abord, ...", "De plus, ...", "Certes, ...", "Pour conclure, ..."], "model": [
+          { "x": "À mon avis, les rumeurs se répandent vite aujourd'hui pour trois raisons.", "en": "In my view, rumours spread fast today for three reasons." },
+          { "x": "D'abord, il suffit d'appuyer sur un bouton pour partager un message avec des centaines de personnes.", "en": "First, you only have to press a button to share a message with hundreds of people." },
+          { "x": "Ensuite, on fait confiance à ceux qu'on connaît : si un ami m'envoie une information, je la crois plus facilement.", "en": "Next, we trust those we know: if a friend sends me some news, I believe it more easily." },
+          { "x": "De plus, une rumeur est souvent plus simple et plus spectaculaire que la vérité.", "en": "What's more, a rumour is often simpler and more spectacular than the truth." },
+          { "x": "Certes, il y a toujours eu des rumeurs, au village comme au bureau.", "en": "Admittedly, there have always been rumours, in the village as in the office." },
+          { "x": "Mais autrefois, elles mettaient des jours à circuler ; aujourd'hui, il leur faut quelques minutes.", "en": "But in the past they took days to go round; today they need a few minutes." },
+          { "x": "Pour conclure, je pense que la meilleure arme contre les rumeurs, c'est d'attendre avant de partager.", "en": "To conclude, I think the best weapon against rumours is to wait before sharing." }
+        ] },
+        { "x": "Les journalistes devraient-ils publier des informations qui ne sont pas confirmées ?", "en": "Should journalists ever publish news that is not confirmed?", "s": "Julien", "hints": ["À mon avis, ...", "Certes, ...", "Toutefois, ..."], "model": [
+          { "x": "À mon avis, ils peuvent le faire, mais seulement dans certains cas.", "en": "In my view they can, but only in certain cases." },
+          { "x": "Si une information est importante pour la sécurité du public, il vaut mieux la donner tôt, au conditionnel.", "en": "If a piece of news matters for public safety, it's better to give it early, in the conditional." },
+          { "x": "Certes, le conditionnel est une précaution honnête.", "en": "Admittedly, the conditional is an honest precaution." },
+          { "x": "Toutefois, beaucoup de lecteurs ne le remarquent pas, et ils retiennent une rumeur comme un fait.", "en": "However, many readers don't notice it, and they remember a rumour as a fact." }
+        ] },
+        { "x": "Comparez les deux photos : ces deux façons de recevoir l'information. La vérification, la vitesse, la confiance. Laquelle utilisez-vous ?", "en": "Picture 1: a television news studio, a presenter in front of a graph. Picture 2: a phone screen with a viral post and thousands of shares. Compare the two ways information reaches people: checks, speed, trust. Which do you rely on?", "s": "Claire", "hints": ["selon", "d'après", "il paraît que", "en revanche"], "model": [
+          { "x": "Sur la première photo, une présentatrice explique un graphique dans un studio de télévision.", "en": "In the first photo, a presenter is explaining a graph in a television studio." },
+          { "x": "Son information a été vérifiée par une rédaction, mais elle arrive plus lentement.", "en": "Her news has been checked by a newsroom, but it arrives more slowly." },
+          { "x": "Sur la deuxième, en revanche, un message a été partagé des milliers de fois en quelques heures.", "en": "In the second, on the other hand, a message has been shared thousands of times in a few hours." },
+          { "x": "Personne ne sait d'où il vient, mais tout le monde semble y croire.", "en": "Nobody knows where it comes from, but everyone seems to believe it." },
+          { "x": "Personnellement, je lis les nouvelles sur mon téléphone, mais je fais davantage confiance à une source que je connais.", "en": "Personally, I read the news on my phone, but I trust a source I know more." }
+        ] },
+        { "x": "Lisez ce document : « Rumeurs en ligne : tous responsables ? Une fausse information est partagée six fois plus vite qu'une vraie, selon une étude. Les plateformes promettent d'agir. Les lecteurs, eux, partagent souvent sans lire. » Présentez le problème, puis donnez votre point de vue avec un plan.", "en": "Read this document: \"Online rumours: are we all responsible? A false piece of news is shared six times faster than a true one, according to a study. The platforms promise to act. Readers, for their part, often share without reading.\" (The figure is the document's.) Present the problem, then give your view with a plan.", "s": "Julien", "hints": ["Ce document parle de ...", "Il pose la question suivante : ...", "Je parlerai d'abord de ..., puis de ...", "Certes, ... ; néanmoins, ...", "Pour conclure, ..."], "model": [
+          { "x": "Ce document parle des fausses informations qui circulent sur internet.", "en": "This document is about false news that goes round on the internet." },
+          { "x": "Selon l'étude qu'il cite, une fausse information serait partagée six fois plus vite qu'une vraie.", "en": "According to the study it quotes, a false piece of news is shared six times faster than a true one." },
+          { "x": "Il pose donc une question : qui est responsable, les plateformes ou les lecteurs ?", "en": "So it raises a question: who is responsible, the platforms or the readers?" },
+          { "x": "Je parlerai d'abord du rôle des plateformes, puis de celui des lecteurs, et enfin de ce que l'on pourrait faire.", "en": "I'll talk first about the platforms' role, then about the readers', and lastly about what could be done." },
+          { "x": "D'abord, les plateformes gagnent de l'argent quand on partage beaucoup, et une fausse nouvelle est souvent plus spectaculaire qu'une vraie.", "en": "First, the platforms earn money when people share a lot, and a false piece of news is often more spectacular than a true one." },
+          { "x": "Elles ont donc une part de responsabilité, et elles devraient signaler plus clairement les informations douteuses.", "en": "So they bear part of the responsibility, and they should flag doubtful news more clearly." },
+          { "x": "Certes, une plateforme ne peut pas vérifier des millions de messages par jour.", "en": "Admittedly, a platform can't check millions of messages a day." },
+          { "x": "Néanmoins, les lecteurs ont aussi un rôle : le document rappelle que beaucoup partagent sans même lire.", "en": "Nevertheless, readers have a role too: the document points out that many share without even reading." },
+          { "x": "Personne ne nous oblige à appuyer sur le bouton.", "en": "Nobody forces us to press the button." },
+          { "x": "Que faire ? On pourrait enseigner l'éducation aux médias dès l'école primaire.", "en": "What can be done? Media studies could be taught from primary school." },
+          { "x": "On pourrait aussi ralentir le partage, par exemple en demandant au lecteur s'il a bien lu l'article.", "en": "Sharing could also be slowed down, for instance by asking readers whether they have actually read the article." },
+          { "x": "Pour conclure, je pense que nous sommes tous responsables, mais pas de la même façon.", "en": "To conclude, I think we are all responsible, but not in the same way." },
+          { "x": "Les plateformes doivent changer leurs règles ; nous, nous devons apprendre à attendre avant de partager.", "en": "The platforms must change their rules; we must learn to wait before sharing." }
+        ] }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b2-13-w1",
+      "title": "How a rumour crossed the valley",
+      "prompt": "Write a critical article for the radio's website: « Comment une rumeur a traversé la vallée ». Say what was said on Monday 27 March (in the conditional), what has been confirmed and what has not, give two figures (the shares, the study's figures), and draw a lesson for readers. Give your article a headline in nouns. 260 to 330 words.",
+      "minWords": 260,
+      "maxWords": 330,
+      "plan": [
+        "A headline in nouns, and a chapô: who, what, where, when.",
+        "What the rumour said: Selon le message, la région aurait ...",
+        "What is confirmed: La région a confirmé que ... ; what is not.",
+        "Two figures: un voyageur sur deux, 40 %, partagé deux mille fois.",
+        "The lesson: Avant de partager, ...",
+        "Check: the conditional only for what is not confirmed, a space before %."
+      ],
+      "checks": [
+        { "label": "At least 260 words", "type": "minWords", "n": 260 },
+        { "label": "The conditional of news: aurait signé, serait", "type": "regex", "pattern": "(?:rait|raient)(?!\\p{L})", "flags": "iu" },
+        { "label": "A source: selon, d'après, à en croire", "type": "regex", "pattern": "selon|d['’]apr[èe]s|[àa] en croire|aux dires|de source", "flags": "iu" },
+        { "label": "What is confirmed", "type": "regex", "pattern": "confirm", "flags": "iu" },
+        { "label": "A figure: un sur deux, 40 %, la moitié", "type": "regex", "pattern": "%|pour cent|moiti|tiers|quart|sur deux|sur trois|mille", "flags": "iu" }
+      ],
+      "model": "Rumeur sur la ligne des Horlogers : les faits contre le message. Lundi 27 mars, un message a traversé la vallée en une journée. Quatre jours plus tard, voici ce qui est vrai, et ce qui ne l'est pas. Selon ce message, dont personne ne connaît l'origine, la région aurait déjà signé avec une société de cars, et la consultation sur l'avenir de la ligne ne serait qu'une comédie. Il a été partagé plus de deux mille fois, et un quotidien régional l'a repris sur son site, avec un point d'interrogation. Le soir même, la moitié de la vallée y croyait. Qu'est-ce qui est confirmé ? Une lettre d'intention a bien été signée entre la région et une société de cars. Mais elle ne concerne que les cars de substitution, pendant les deux années de travaux, ce que la région annonçait depuis septembre. La conseillère régionale chargée des transports l'a confirmé vendredi, et un élu de l'opposition, qui a vu le document, dit la même chose. Rien, en revanche, ne prouve qu'un accord secret existe pour la suite. Les chiffres, eux, sont plus nuancés que la rumeur. D'après l'étude de la région, un voyageur sur deux est un frontalier, et les trains du matin sont pleins. La même étude estime que des cars coûteraient 40 % de moins, mais elle reconnaît que ce chiffre repose sur des hypothèses. Personne ne sait encore qui a lancé le message. On remarquera seulement qu'il est apparu la semaine où les contributions à la consultation étaient les plus nombreuses. La leçon est simple. Une rumeur mélange souvent un fait vrai et une conclusion que personne n'a vérifiée. Avant de partager, demandons-nous d'où vient l'information, qui la donne, et ce qu'elle ne dit pas. Le vote aura lieu en juin : d'ici là, la consultation reste ouverte jusqu'au 15 avril."
+    },
+    {
+      "id": "b2-13-w2",
+      "title": "A letter to the editor",
+      "prompt": "Write a formal letter to the editor of the regional daily. Protest, politely, that the paper printed an unconfirmed rumour as a headline on its website (« Accord secret entre la région et les cars ? »), explain the facts that have since been confirmed, and ask for a correction in the same place and with the same prominence. Vous all through. 250 to 300 words.",
+      "minWords": 250,
+      "maxWords": 300,
+      "plan": [
+        "Madame, Monsieur le Rédacteur en chef, and why you are writing.",
+        "What the paper printed, and why a question mark is not enough.",
+        "The facts confirmed since: La région a confirmé que ...",
+        "Your request: une rectification, à la même place.",
+        "A formal close: Je vous prie d'agréer ...",
+        "Check: vous all through, ne in every negative, the conditional only for the rumour."
+      ],
+      "checks": [
+        { "label": "At least 250 words", "type": "minWords", "n": 250 },
+        { "label": "A formal greeting: Madame, Monsieur", "type": "regex", "pattern": "(?<!\\p{L})(?:madame|monsieur)(?!\\p{L})", "flags": "iu" },
+        { "label": "The facts confirmed", "type": "regex", "pattern": "confirm", "flags": "iu" },
+        { "label": "Ask for a correction", "type": "regex", "pattern": "rectifi|correction|corrig", "flags": "iu" },
+        { "label": "A formal close: je vous prie d'agréer", "type": "regex", "pattern": "agr[ée]er|salutations|sentiments", "flags": "iu" },
+        { "label": "vous, not tu", "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu" }
+      ],
+      "model": "Monsieur le Rédacteur en chef, Lecteur fidèle de votre journal depuis de nombreuses années, je me permets de vous écrire au sujet de l'article publié sur votre site le lundi 27 mars, sous le titre « Accord secret entre la région et les cars ? ». Cet article reprenait un message anonyme selon lequel la région aurait déjà signé avec une société de cars, et la consultation sur la ligne des Horlogers ne servirait à rien. Je sais que le point d'interrogation et le conditionnel avaient pour but de montrer que rien n'était confirmé. Toutefois, beaucoup de lecteurs ne lisent que les titres. Ce jour-là, dans mon village, chacun répétait que tout était décidé, et plusieurs voisins m'ont dit qu'ils ne participeraient plus à la consultation. Or, les faits confirmés depuis sont très différents. Vendredi, la région a confirmé qu'une lettre d'intention avait été signée, mais seulement pour les cars de substitution pendant les deux années de travaux, ce qui était annoncé depuis septembre. Elle a précisé que rien n'était décidé pour la suite. Un conseiller de l'opposition, qui a vu le document, l'a confirmé à son tour. Je ne vous reproche pas d'avoir parlé de cette rumeur. Je vous reproche de lui avoir donné un titre, sans source, avant toute vérification. Je vous demande donc de bien vouloir publier une rectification, à la même place et avec la même taille de titre que l'article du 27 mars, afin que vos lecteurs connaissent les faits. Je vous remercie par avance de l'attention que vous porterez à ma demande, et je vous prie d'agréer, Monsieur le Rédacteur en chef, l'expression de mes salutations distinguées."
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "The contract is said to have been signed. Le contrat ___ signé.", "options": ["a été", "aurait été", "avait été"], "answer": 1, "why": "Not confirmed, past: the past conditional.", "lesson": "b2-13-l1" },
+    { "kind": "choose", "q": "La nouvelle est-elle confirmée ?", "en": "Is the news confirmed?", "x": "D'après la police, le voleur serait un ancien employé.", "options": ["Oui, la police l'a arrêté et il a avoué.", "Non, c'est ce que pense la police.", "Oui, l'employé l'a reconnu lui-même devant le juge."], "optionsEn": ["Yes, the police arrested him and he confessed.", "No, it's what the police think.", "Yes, the employee admitted it himself before the judge."], "answer": 1, "why": "Serait: the conditional, not confirmed.", "lesson": "b2-13-l1" },
+    { "kind": "gap", "q": "Selon la radio, le pont ___ fermé la semaine prochaine. (être)", "x": "serait", "en": "According to the radio, the bridge will be closed next week.", "why": "Future, not confirmed: the present conditional.", "lesson": "b2-13-l1" },
+    { "kind": "gap", "q": "L'incendie ___ deux maisons, selon les pompiers. (détruire)", "x": "aurait détruit", "en": "The fire reportedly destroyed two houses, according to the fire brigade.", "why": "Past, not confirmed: aurait détruit.", "lesson": "b2-13-l1" },
+    { "kind": "type", "en": "According to the mayor, the school is reportedly staying open.", "x": "Selon le maire, l'école resterait ouverte.", "alts": ["D'après le maire, l'école resterait ouverte."], "why": "The conditional of news.", "lesson": "b2-13-l1" },
+    { "kind": "type", "en": "Apparently the bakery is going to close.", "x": "Il paraît que la boulangerie va fermer.", "alts": ["Il paraît que la boulangerie fermera."], "why": "Il paraît que + indicative.", "lesson": "b2-13-l1" },
+    { "kind": "fix", "bad": "Il paraît que le maire démissionnerait.", "x": "Il paraît que le maire va démissionner.", "alts": ["Il paraît que le maire démissionne.", "Il paraît que le maire démissionnera."], "en": "Apparently the mayor is going to resign.", "why": "Il paraît que + indicative.", "lesson": "b2-13-l1" },
+    { "kind": "choose", "q": "Que dit ce titre ?", "en": "What does this headline say?", "x": "Maintien de l'école du village : les parents soulagés", "options": ["L'école ferme, les parents protestent.", "L'école reste ouverte.", "Les parents ont fermé l'école."], "optionsEn": ["The school is closing, parents protest.", "The school is staying open.", "The parents have closed the school."], "answer": 1, "why": "Le maintien = keeping.", "lesson": "b2-13-l2" },
+    { "kind": "choose", "q": "The noun for supprimer:", "options": ["le supprimement", "la supprimure", "la suppression"], "answer": 2, "why": "Supprimer, la suppression.", "lesson": "b2-13-l2" },
+    { "kind": "gap", "q": "___ des horaires d'été : les cyclistes ravis (prolonger)", "x": "Prolongation", "en": "Summer times extended: cyclists delighted", "why": "Prolonger, la prolongation.", "lesson": "b2-13-l2" },
+    { "kind": "gap", "q": "La région a revu ses chiffres à la ___. (downwards)", "x": "baisse", "en": "The region revised its figures downwards.", "why": "Revoir à la baisse.", "lesson": "b2-13-l2" },
+    { "kind": "type", "en": "Closure of the swimming pool: the parents' anger.", "x": "Fermeture de la piscine : la colère des parents.", "alts": ["Fermeture de la piscine : les parents en colère."], "why": "A headline in nouns.", "lesson": "b2-13-l2" },
+    { "kind": "type", "en": "Towards an agreement?", "x": "Vers un accord ?", "why": "Vers; the question mark: not confirmed.", "lesson": "b2-13-l2" },
+    { "kind": "fix", "bad": "La ligne fermeture inquiète les usagers.", "x": "La fermeture de la ligne inquiète les usagers.", "en": "The closure of the line worries the users.", "why": "The noun takes de.", "lesson": "b2-13-l2" },
+    { "kind": "choose", "q": "Un tiers des élèves ___ en car.", "options": ["viennent", "vient de", "venir"], "answer": 0, "why": "After a fraction + plural noun, the course writes the plural.", "lesson": "b2-13-l3" },
+    { "kind": "choose", "q": "Combien coûte le car ?", "en": "How much does the coach cost?", "x": "Le car coûte deux fois moins cher que le train, qui coûte 6 €.", "options": ["12 €", "3 €", "4 €"], "optionsEn": ["12 euros", "3 euros", "4 euros"], "answer": 1, "why": "Deux fois moins cher = half the price.", "lesson": "b2-13-l3" },
+    { "kind": "gap", "q": "Je vais à la piscine un mardi ___ deux. (in)", "x": "sur", "en": "I go to the swimming pool every other Tuesday.", "why": "Un mardi sur deux.", "lesson": "b2-13-l3" },
+    { "kind": "gap", "q": "Le nombre d'élèves est passé de 200 ___ 150. (to)", "x": "à", "en": "The number of pupils went from 200 to 150.", "why": "Passer de ... à.", "lesson": "b2-13-l3" },
+    { "kind": "type", "en": "Half of the passengers are students.", "x": "La moitié des voyageurs sont des étudiants.", "alts": ["La moitié des voyageurs est étudiante.", "La moitié des passagers sont des étudiants.", "La moitié des voyageurs sont étudiants."], "why": "La moitié des + plural noun.", "lesson": "b2-13-l3" },
+    { "kind": "type", "en": "The rent went up by 2%.", "x": "Le loyer a augmenté de 2 %.", "alts": ["Le loyer a augmenté de deux pour cent."], "why": "Augmenter de; a space before %.", "lesson": "b2-13-l3" },
+    { "kind": "fix", "bad": "Un de trois élèves vient au lycée à vélo.", "x": "Un élève sur trois vient au lycée à vélo.", "en": "One pupil in three cycles to school.", "why": "Un ... sur trois.", "lesson": "b2-13-l3" },
+    { "kind": "fix", "bad": "Chaque fois quand il pleut, le car est en retard.", "x": "Chaque fois qu'il pleut, le car est en retard.", "en": "Whenever it rains, the coach is late.", "why": "Chaque fois que.", "lesson": "b2-13-l3" }
+  ]
+}

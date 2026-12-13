@@ -1,0 +1,982 @@
+{
+ "id": "b2-05",
+ "band": "B2",
+ "n": 5,
+ "title": "Provided that, unless: formal joining words, law and rights",
+ "goal": "Join conditions, exceptions and reasons in formal Dutch with aangezien, mits, tenzij, zodra, nu, zolang and opdat, and understand your rights as a tenant, in a dispute and when you object to a plan or a decision.",
+ "canDo": [
+  "Set a condition or an exception: mits het waterschap akkoord gaat; tenzij er geen overeenkomst mogelijk is",
+  "Give a formal reason or a time: aangezien, nu, zodra, zolang",
+  "Understand the steps of a dispute and of an objection: zienswijze, bezwaar, beroep",
+  "Read and write about a tenancy dispute and about your rights"
+ ],
+ "lessons": [
+  {
+   "id": "b2-05-l1",
+   "title": "Aangezien, mits, tenzij, zodra, nu",
+   "canDo": "Join a reason, a condition, an exception or a time in formal Dutch.",
+   "intro": "Five formal joining words for a reason, a condition, an exception and a time, each with the verb last, and words for courts and disputes.",
+   "words": [
+    {"x": "de rechter (rechters)", "en": "judge"},
+    {"x": "de rechtbank", "en": "court"},
+    {"x": "de advocaat (advocaten)", "en": "lawyer"},
+    {"x": "de jurist (juristen)", "en": "lawyer, legal expert"},
+    {"x": "het geschil (geschillen)", "en": "dispute"},
+    {"x": "het vonnis (vonnissen)", "en": "judgment, sentence"},
+    {"x": "juridisch", "en": "legal"},
+    {"x": "de rechtszaak (rechtszaken)", "en": "court case, lawsuit"},
+    {"x": "aanklagen (klaagde aan, aangeklaagd)", "en": "to sue, to prosecute"},
+    {"x": "de wetgeving", "en": "legislation"},
+    {"x": "de bepaling", "en": "provision, clause (in a law or contract)"},
+    {"x": "de clausule (clausules)", "en": "clause"},
+    {"x": "ontbinden (ontbond, ontbonden)", "en": "to dissolve, to cancel (a contract)"},
+    {"x": "de bemiddeling", "en": "mediation"},
+    {"x": "de bemiddelaar (bemiddelaars)", "en": "mediator"},
+    {"x": "de schikking (NT2Lex C1)", "en": "settlement"},
+    {"x": "procederen", "en": "to go to law, to litigate"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Five joining words"},
+    {"t": "p", "html": "Each one starts a subclause, so the verb goes last (verb last, de bijzin)."},
+    {"t": "table", "head": ["Word", "English", "Use"], "rows": [
+     ["aangezien", "since, as", "a reason the reader knows or accepts"],
+     ["mits", "provided that", "a condition that must be met"],
+     ["tenzij", "unless", "an exception"],
+     ["zodra", "as soon as", "a time"],
+     ["nu", "now that", "a new situation as the reason"]
+    ], "targetCols": [0]},
+    {"t": "ex", "items": [
+     {"x": "Aangezien u niet heeft gereageerd, gaan wij ervan uit dat u akkoord bent.", "en": "As you have not replied, we assume that you agree."},
+     {"x": "U mag het huis verbouwen, mits het waterschap toestemming geeft.", "en": "You may alter the house, provided that the water board gives permission."},
+     {"x": "De zaak komt niet voor de rechter, tenzij de bemiddeling mislukt.", "en": "The case won't come before the court unless the mediation fails."},
+     {"x": "Zodra het besluit is genomen, krijgt u bericht.", "en": "As soon as the decision has been taken, you will be informed."},
+     {"x": "Nu het ontwerp ter inzage ligt, kunt u reageren.", "en": "Now that the draft is open for inspection, you can respond."}
+    ]},
+    {"t": "h", "text": "A clause first"},
+    {"t": "p", "html": "When the subclause comes first, the main clause starts with its verb: <i>Tenzij u bezwaar maakt, loopt het contract door.</i> <i>Zodra de stukken binnen zijn, doet de rechter uitspraak.</i>"},
+    {"t": "h", "text": "Without a verb"},
+    {"t": "p", "html": "<i>Mits</i> and <i>tenzij</i> can stand with only a word or two: <i>Dat mag, mits schriftelijk</i> (that's allowed, provided it's in writing). <i>U betaalt de kosten, tenzij anders afgesproken</i> (you pay the costs, unless agreed otherwise)."},
+    {"t": "h", "text": "Formal and everyday"},
+    {"t": "table", "head": ["Formal", "Everyday", "English"], "rows": [
+     ["aangezien", "omdat", "since, because"],
+     ["mits", "alleen als", "provided that, only if"],
+     ["tenzij", "behalve als", "unless"]
+    ], "targetCols": [0, 1]},
+    {"t": "p", "html": "Write the formal ones in letters and reports. <i>Mits</i> is a condition that must be met; <i>tenzij</i> is an exception that cancels the rule."},
+    {"t": "h", "text": "Courts and disputes"},
+    {"t": "ex", "items": [
+     {"x": "De zaak komt voor de rechter.", "en": "The case is coming before the court."},
+     {"x": "De rechter doet volgende week uitspraak.", "en": "The judge will give judgment next week."},
+     {"x": "Ze hebben een schikking getroffen.", "en": "They have reached a settlement."},
+     {"x": "De advocaat raadt aan om eerst bemiddeling te proberen.", "en": "The lawyer advises trying mediation first."},
+     {"x": "Het contract kan worden ontbonden, mits beide partijen akkoord gaan.", "en": "The contract can be dissolved, provided that both parties agree."},
+     {"x": "Hij heeft zijn oude werkgever aangeklaagd.", "en": "He has sued his former employer."},
+     {"x": "Ze wil niet procederen: een rechtszaak duurt lang en kost veel geld.", "en": "She doesn't want to go to law: a court case takes a long time and costs a lot of money."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Mits u bezwaar maakt, loopt het contract door</i> is wrong for unless: <i>Tenzij u bezwaar maakt, loopt het contract door.</i><br><i>Aangezien hij was ziek</i> is wrong: <i>Aangezien hij ziek was.</i><br><i>Zodra het besluit is genomen, u krijgt bericht</i> is wrong: <i>Zodra het besluit is genomen, krijgt u bericht.</i>"}
+   ],
+   "rules": [
+    "aangezien = since (a reason), mits = provided that, tenzij = unless, zodra = as soon as, nu = now that",
+    "All five take the verb last: aangezien hij ziek was",
+    "Clause first, then the verb: Zodra het besluit is genomen, krijgt u bericht",
+    "Mits and tenzij also without a verb: mits schriftelijk; tenzij anders afgesproken"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Mag hij het huis verbouwen?", "en": "May he alter the house?", "x": "U mag het huis verbouwen, mits het waterschap toestemming geeft.", "options": ["Ja, ook zonder toestemming van iemand.", "Ja, als het waterschap het goedvindt.", "Nee, nooit."], "optionsEn": ["Yes, even without anyone's permission.", "Yes, if the water board agrees.", "No, never."], "answer": 1, "why": "Mits = provided that: only with permission."},
+     {"q": "\"Unless you object\": which one?", "options": ["Mits u bezwaar maakt", "Tenzij u bezwaar maakt", "Zodra u bezwaar maakt"], "answer": 1, "why": "Tenzij = unless."},
+     {"q": "Wanneer krijgt u bericht?", "en": "When will you be informed?", "x": "Zodra het besluit is genomen, krijgt u bericht.", "options": ["voordat het besluit is genomen", "meteen na het besluit", "een jaar na het besluit"], "optionsEn": ["before the decision is taken", "straight after the decision", "a year after the decision"], "answer": 1, "why": "Zodra = as soon as."},
+     {"q": "Komt de zaak voor de rechter?", "en": "Will the case come before the court?", "x": "De zaak komt niet voor de rechter, tenzij de bemiddeling mislukt.", "options": ["Ja, meteen, ook als de bemiddeling lukt.", "Alleen als de bemiddeling niet lukt.", "Nee, nooit."], "optionsEn": ["Yes, straight away, even if the mediation works.", "Only if the mediation doesn't work.", "No, never."], "answer": 1, "why": "Tenzij = unless: the exception is a failed mediation."},
+     {"q": "Waarom gaan ze ervan uit dat u akkoord bent?", "en": "Why do they assume that you agree?", "x": "Aangezien u niet heeft gereageerd, gaan wij ervan uit dat u akkoord bent.", "options": ["U heeft ja gezegd.", "U heeft niet gereageerd.", "U heeft bezwaar gemaakt."], "optionsEn": ["You said yes.", "You didn't reply.", "You objected."], "answer": 1, "why": "Aangezien = since: the reason is your silence."},
+     {"q": "\"As soon as the papers are in\": which one?", "options": ["Zodra de stukken binnen zijn", "Zodra zijn de stukken binnen", "Zodra de stukken zijn binnen"], "answer": 0, "why": "Verb last after zodra."},
+     {"q": "Wie betaalt de kosten?", "en": "Who pays the costs?", "x": "U betaalt de kosten, tenzij anders afgesproken.", "options": ["altijd de andere partij, wat er ook is afgesproken", "u, behalve als er iets anders is afgesproken", "niemand"], "optionsEn": ["always the other party, whatever was agreed", "you, unless something else was agreed", "nobody"], "answer": 1, "why": "Tenzij anders afgesproken = unless agreed otherwise."},
+     {"q": "Hoe is het geschil afgelopen?", "en": "How did the dispute end?", "x": "Ze hebben het geschil met een schikking opgelost.", "options": ["De rechter heeft een vonnis gegeven.", "Ze zijn het samen eens geworden.", "Ze praten niet meer met elkaar."], "optionsEn": ["The judge gave a judgment.", "They came to an agreement together.", "They no longer talk to each other."], "answer": 1, "why": "Een schikking = a settlement the parties agree on."}
+    ]},
+    {"kind": "gap", "title": "Which joining word?", "help": "Fill in aangezien, mits, tenzij, zodra or nu.", "items": [
+     {"q": "___ u niet heeft gereageerd, sturen wij de zaak door naar onze jurist.", "x": "Aangezien", "en": "As you have not replied, we are passing the case to our legal expert.", "why": "A reason: aangezien."},
+     {"q": "U mag de muur verven, ___ u hem bij uw vertrek weer wit maakt.", "x": "mits", "en": "You may paint the wall, provided that you make it white again when you leave.", "why": "A condition: mits."},
+     {"q": "De huur stopt op 1 maart, ___ u voor die datum iets anders laat weten.", "x": "tenzij", "en": "The tenancy ends on 1 March, unless you let us know otherwise before that date.", "why": "An exception: tenzij."},
+     {"q": "___ de stukken binnen zijn, doet de rechter uitspraak.", "x": "Zodra", "en": "As soon as the papers are in, the judge will give judgment.", "why": "A time: zodra."},
+     {"q": "___ het ontwerp ter inzage ligt, kan iedereen reageren.", "x": "Nu", "en": "Now that the draft is open for inspection, anyone can respond.", "why": "A new situation: nu."},
+     {"q": "Ik bel u terug, ___ ik meer weet.", "x": "zodra", "en": "I'll ring you back as soon as I know more.", "why": "A time: zodra."},
+     {"q": "We gaan niet naar de rechter, ___ het echt niet anders kan.", "x": "tenzij", "en": "We won't go to court unless there's really no other way.", "why": "An exception: tenzij."},
+     {"q": "Het contract kan worden ontbonden, ___ beide partijen akkoord gaan.", "x": "mits", "en": "The contract can be dissolved, provided that both parties agree.", "why": "A condition: mits."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "De rechter doet uitspraak, zodra ___. (alle stukken, binnen, zijn)", "x": "alle stukken binnen zijn", "en": "The judge will give judgment as soon as all the papers are in.", "why": "Verb last after zodra."},
+     {"q": "U krijgt uw geld terug, mits ___. (u, de bon, bewaren, hebben)", "x": "u de bon heeft bewaard", "alts": ["u de bon bewaard heeft", "u de bon hebt bewaard", "u de bon bewaard hebt"], "en": "You'll get your money back, provided that you have kept the receipt.", "why": "Verb last after mits."},
+     {"q": "Het contract loopt door, tenzij ___. (iemand, bezwaar, maken)", "x": "iemand bezwaar maakt", "en": "The contract continues unless someone objects.", "why": "Verb last after tenzij."},
+     {"q": "Aangezien ___, sturen wij u een herinnering. (u, nog niet, betalen, hebben)", "x": "u nog niet heeft betaald", "alts": ["u nog niet betaald heeft", "u nog niet hebt betaald", "u nog niet betaald hebt"], "en": "As you have not paid yet, we are sending you a reminder.", "why": "Verb last after aangezien."},
+     {"q": "Nu ___, kunnen we de zaak sluiten. (de partijen, een schikking, treffen, hebben)", "x": "de partijen een schikking hebben getroffen", "alts": ["de partijen een schikking getroffen hebben"], "en": "Now that the parties have reached a settlement, we can close the case.", "why": "Verb last after nu."},
+     {"q": "Zodra de advocaat terug is, ___. (ze, u, bellen)", "x": "belt ze u", "alts": ["belt zij u", "zal ze u bellen", "zal zij u bellen"], "en": "As soon as the lawyer is back, she will ring you.", "why": "After the clause the main clause starts with its verb."},
+     {"q": "We proberen eerst bemiddeling, tenzij ___. (de andere partij, dat, niet, willen)", "x": "de andere partij dat niet wil", "en": "We'll try mediation first, unless the other party doesn't want that.", "why": "Verb last after tenzij."},
+     {"q": "U mag het contract opzeggen, mits ___. (u, het, een maand van tevoren, melden)", "x": "u het een maand van tevoren meldt", "alts": ["u het een maand van tevoren laat weten"], "en": "You may end the contract, provided that you give notice a month in advance.", "why": "Verb last after mits; u meldt."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "The case is coming before the court.", "x": "De zaak komt voor de rechter.", "alts": ["De rechtszaak komt voor de rechter."], "why": "Voor de rechter komen."},
+     {"en": "The judge gives judgment tomorrow.", "x": "De rechter doet morgen uitspraak.", "alts": ["Morgen doet de rechter uitspraak.", "De rechter zal morgen uitspraak doen."], "why": "Uitspraak doen."},
+     {"en": "They have reached a settlement.", "x": "Ze hebben een schikking getroffen.", "alts": ["Zij hebben een schikking getroffen."], "why": "Een schikking treffen."},
+     {"en": "I'll ring you as soon as I know more. Say u.", "x": "Ik bel u zodra ik meer weet.", "alts": ["Ik bel u, zodra ik meer weet.", "Zodra ik meer weet, bel ik u.", "Ik zal u bellen zodra ik meer weet.", "Zodra ik meer weet, zal ik u bellen."], "why": "Zodra, verb last."},
+     {"en": "We assume that you agree. Say u.", "x": "Wij gaan ervan uit dat u akkoord bent.", "alts": ["We gaan ervan uit dat u akkoord bent.", "Wij gaan ervan uit dat u akkoord gaat.", "We gaan ervan uit dat u akkoord gaat.", "Wij gaan ervan uit dat u het ermee eens bent.", "We gaan ervan uit dat u het ermee eens bent."], "why": "Ervan uitgaan dat."},
+     {"en": "The lawyer advises trying mediation first.", "x": "De advocaat raadt aan om eerst bemiddeling te proberen.", "alts": ["De advocaat raadt aan eerst bemiddeling te proberen.", "De advocaat adviseert om eerst bemiddeling te proberen.", "De advocaat adviseert eerst bemiddeling te proberen."], "why": "Aanraden om ... te."},
+     {"en": "Unless you object, the contract ends on 1 May. Say u.", "x": "Tenzij u bezwaar maakt, eindigt het contract op 1 mei.", "alts": ["Het contract eindigt op 1 mei, tenzij u bezwaar maakt.", "Het contract eindigt op 1 mei tenzij u bezwaar maakt.", "Tenzij u bezwaar maakt, loopt het contract op 1 mei af.", "Het contract loopt op 1 mei af, tenzij u bezwaar maakt."], "why": "Tenzij first, then the verb."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a rule at your work, your home or your club, with one condition and one exception. Use mits and tenzij.", "checks": [
+      {"label": "A condition: mits", "type": "regex", "pattern": "\\bmits\\b"},
+      {"label": "An exception: tenzij", "type": "regex", "pattern": "\\btenzij\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Bij ons op het werk mag je thuiswerken, mits je team ervan weet. Op vrijdag is iedereen op kantoor, tenzij je ziek bent. Aangezien veel collega's ver weg wonen, beginnen we pas om negen uur. Ik vind dat een goede regel."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-05-l2",
+   "title": "Zolang, opdat, terwijl; rights as a tenant",
+   "canDo": "Say as long as, so that and whereas in formal Dutch, and know your main rights as a tenant.",
+   "intro": "Zolang, opdat and terwijl for a contrast in formal texts, ofschoon to recognise, and the main rights of a tenant in the Netherlands.",
+   "words": [
+    {"x": "de borgsom (borgsommen)", "en": "deposit"},
+    {"x": "de huurbescherming", "en": "rent protection"},
+    {"x": "de Huurcommissie", "en": "rent tribunal"},
+    {"x": "de pacht", "en": "lease (of farmland)"},
+    {"x": "de pachter (pachters)", "en": "tenant farmer"},
+    {"x": "pachten", "en": "to lease (land)"},
+    {"x": "de kantonrechter", "en": "district judge (small claims, tenancy, work)"},
+    {"x": "de eiser (eisers)", "en": "claimant"},
+    {"x": "de gedaagde (gedaagden)", "en": "defendant"},
+    {"x": "de dagvaarding (NT2Lex C1)", "en": "summons"},
+    {"x": "overeenkomen (kwam overeen, is overeengekomen)", "en": "to agree (on)"},
+    {"x": "de ingebrekestelling", "en": "notice of default"},
+    {"x": "de aanmaning", "en": "reminder (to pay), demand"},
+    {"x": "opschorten (schortte op, opgeschort)", "en": "to suspend, to postpone"},
+    {"x": "rechtvaardig", "en": "fair, just"},
+    {"x": "onrechtvaardig", "en": "unfair, unjust"},
+    {"x": "opleveren (leverde op, opgeleverd)", "en": "to hand over (a home); to yield"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Three more joining words"},
+    {"t": "table", "head": ["Word", "English", "Use"], "rows": [
+     ["zolang", "as long as", "for as long as something lasts"],
+     ["opdat", "so that", "a purpose; formal and written"],
+     ["terwijl", "whereas, while", "a contrast; also a time"]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "All three take the verb last. Everyday Dutch says <i>zodat</i> or <i>om ... te</i> for <i>opdat</i>: <i>De dijk wordt verlegd, zodat de rivier meer ruimte krijgt.</i> <i>Ofschoon</i> is old and formal for <i>hoewel</i>; you only need to recognise it."},
+    {"t": "ex", "items": [
+     {"x": "Zolang de procedure loopt, mag er niet worden gebouwd.", "en": "As long as the procedure is running, no building is allowed."},
+     {"x": "De dijk wordt verlegd, opdat de rivier meer ruimte krijgt.", "en": "The dyke is being moved so that the river gets more room."},
+     {"x": "De verhuurder houdt de borg, terwijl de woning schoon is opgeleverd.", "en": "The landlord is keeping the deposit, whereas the home was handed back clean."},
+     {"x": "Ofschoon hij gelijk had, kreeg hij geen geld terug.", "en": "Although he was right, he got no money back."}
+    ]},
+    {"t": "h", "text": "Your rights as a tenant"},
+    {"t": "p", "html": "In general terms, for most homes. The rules change, so check the government's website before you act."},
+    {"t": "list", "items": [
+     "<b>Huurbescherming</b> (rent protection): the landlord can't simply end the contract, only for reasons the law gives, and if you don't agree, a judge decides.",
+     "<b>De borg</b> or <b>de borgsom</b> (the deposit) comes back when you leave the home in order, minus costs the landlord can prove.",
+     "<b>Koop breekt geen huur</b>: if the home is sold, your contract goes on with the new owner.",
+     "<b>De Huurcommissie</b>, an independent body, decides on disputes about the rent and repairs.",
+     "<b>De kantonrechter</b> decides on disputes about money, such as a deposit. You don't need a lawyer there.",
+     "<b>Het Juridisch Loket</b> gives free first advice."
+    ]},
+    {"t": "h", "text": "Before you go to court"},
+    {"t": "p", "html": "Write to the other party, give a last date, and keep copies. A letter that gives a last date and says what you will do after it is <i>een ingebrekestelling</i>: you put the other party in default (<i>in gebreke stellen</i>). A reminder to pay is <i>een aanmaning</i>. In court the one who starts the case is <i>de eiser</i>, the other <i>de gedaagde</i>, who gets <i>een dagvaarding</i>."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Hierbij stel ik u in gebreke.", "I hereby give you notice of default."],
+     ["Ik verzoek u het bedrag uiterlijk 10 december over te maken.", "I ask you to transfer the amount by 10 December at the latest."],
+     ["Anders stap ik naar de rechter.", "Otherwise I'll go to court."],
+     ["Ik maak aanspraak op de volledige borgsom.", "I claim the full deposit."],
+     ["De woning is in goede staat opgeleverd.", "The home was handed back in good condition."],
+     ["We zijn een nieuwe datum overeengekomen.", "We've agreed on a new date."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "<i>Overeenkomen</i> takes <i>zijn</i>, even with an object: <i>We zijn een prijs overeengekomen.</i>"},
+    {"t": "h", "text": "Farmland"},
+    {"t": "p", "html": "Land can be rented too: <i>de pacht</i> is the lease of farmland, <i>de pachter</i> the tenant farmer, <i>pachten</i> to lease. <i>Een deel van het land pacht hij van de kerk.</i>"},
+    {"t": "note", "html": "<b>Watch out.</b> <i>opdat de rivier krijgt meer ruimte</i> is wrong: <i>opdat de rivier meer ruimte krijgt.</i><br><i>Ik ga naar de rechter om mijn borgsom</i> is wrong: <i>Ik stap naar de rechter voor mijn borgsom.</i><br><i>Zolang de procedure loopt, er mag niets gebeuren</i> is wrong: <i>Zolang de procedure loopt, mag er niets gebeuren.</i>"}
+   ],
+   "rules": [
+    "zolang = as long as; opdat = so that (formal; everyday zodat); terwijl = whereas, while",
+    "Verb last after all three: opdat de rivier meer ruimte krijgt",
+    "Ofschoon = hoewel, old and formal: recognise it",
+    "Koop breekt geen huur: a sale does not end the tenancy",
+    "In gebreke stellen: a letter with a last date before court; overeenkomen takes zijn"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Mag er nu gebouwd worden?", "en": "May building go ahead now?", "x": "Zolang de procedure loopt, mag er niet worden gebouwd.", "options": ["Ja, de procedure is klaar.", "Nee, de procedure loopt nog.", "Ja, maar alleen in het weekend."], "optionsEn": ["Yes, the procedure is over.", "No, the procedure is still running.", "Yes, but only at the weekend."], "answer": 1, "why": "Zolang = as long as."},
+     {"q": "Waarom wordt de dijk verlegd?", "en": "Why is the dyke being moved?", "x": "De dijk wordt verlegd, opdat de rivier meer ruimte krijgt.", "options": ["om de rivier meer ruimte te geven", "omdat de oude dijk niet meer sterk genoeg is", "om er een weg te bouwen"], "optionsEn": ["to give the river more room", "because the old dyke isn't strong enough any more", "to build a road there"], "answer": 0, "why": "Opdat = so that: a purpose."},
+     {"q": "Klopt het dat de woning schoon was?", "en": "Is it true that the home was clean?", "x": "De verhuurder houdt de borg, terwijl de woning schoon is opgeleverd.", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 0, "why": "Terwijl = whereas: it was handed back clean."},
+     {"q": "Wat gebeurt er met het huurcontract als het huis wordt verkocht?", "en": "What happens to the tenancy if the house is sold?", "x": "Koop breekt geen huur.", "options": ["Het contract stopt op de dag dat het huis wordt verkocht.", "Het contract loopt door met de nieuwe eigenaar.", "De huurder moet het huis kopen."], "optionsEn": ["The contract ends on the day the house is sold.", "The contract goes on with the new owner.", "The tenant must buy the house."], "answer": 1, "why": "A sale doesn't break the tenancy."},
+     {"q": "Wat doet de schrijver als het geld er op 10 december niet is?", "en": "What will the writer do if the money isn't there by 10 December?", "x": "Als het bedrag niet uiterlijk 10 december op mijn rekening staat, stap ik naar de rechter.", "options": ["Hij stuurt nog een brief.", "Hij gaat naar de rechter.", "Hij geeft het op."], "optionsEn": ["He sends another letter.", "He goes to court.", "He gives up."], "answer": 1, "why": "Naar de rechter stappen = to go to court."},
+     {"q": "\"so that the river gets more room\": which one?", "options": ["opdat de rivier krijgt meer ruimte", "opdat de rivier meer ruimte krijgt", "opdat krijgt de rivier meer ruimte"], "answer": 1, "why": "Verb last after opdat."},
+     {"q": "Wat vraagt de huurder?", "en": "What is the tenant asking for?", "x": "Ik maak aanspraak op de volledige borgsom.", "options": ["de helft van de borg", "de hele borg", "een lagere huur"], "optionsEn": ["half the deposit", "the whole deposit", "a lower rent"], "answer": 1, "why": "Volledig = full, whole."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word.", "items": [
+     {"q": "Gert huurt een deel van zijn land: daar is hij ___.", "x": "pachter", "en": "Gert rents part of his land: he's a tenant farmer there.", "why": "De pachter = tenant farmer."},
+     {"q": "Een ruzie over geld met uw verhuurder kunt u voorleggen aan de ___.", "x": "kantonrechter", "alts": ["rechter"], "en": "You can bring a quarrel about money with your landlord before the district judge.", "why": "Money and tenancy: de kantonrechter."},
+     {"q": "Wie de zaak begint, is de ___; de andere partij is de gedaagde.", "x": "eiser", "en": "Whoever starts the case is the claimant; the other party is the defendant.", "why": "De eiser = claimant."},
+     {"q": "De gedaagde krijgt een ___: een brief waarin staat dat hij voor de rechter moet komen.", "x": "dagvaarding", "en": "The defendant gets a summons: a letter saying he must come before the court.", "why": "De dagvaarding = summons."},
+     {"q": "U heeft de rekening nog niet betaald. Dit is de tweede ___.", "x": "aanmaning", "en": "You haven't paid the bill yet. This is the second reminder.", "why": "De aanmaning = reminder to pay."},
+     {"q": "De bouw is tot maart ___, omdat de procedure nog loopt.", "x": "opgeschort", "en": "The building has been suspended until March, because the procedure is still running.", "why": "Opschorten, opgeschort."},
+     {"q": "We zijn een nieuwe prijs ___.", "x": "overeengekomen", "en": "We've agreed on a new price.", "why": "Overeenkomen, with zijn."},
+     {"q": "Ik vind het ___ dat hij de hele borg houdt.", "x": "onrechtvaardig", "alts": ["oneerlijk"], "en": "I think it's unfair that he's keeping the whole deposit.", "why": "Onrechtvaardig = unfair."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "help": "Write it in Dutch. Say u unless the sentence says otherwise.", "items": [
+     {"en": "As long as the procedure is running, nothing may be built.", "x": "Zolang de procedure loopt, mag er niets worden gebouwd.", "alts": ["Zolang de procedure loopt, mag er niets gebouwd worden.", "Er mag niets worden gebouwd zolang de procedure loopt.", "Er mag niets gebouwd worden zolang de procedure loopt.", "Er mag niets worden gebouwd, zolang de procedure loopt."], "why": "Zolang first, then mag."},
+     {"en": "The landlord must pay back the deposit.", "x": "De verhuurder moet de borg terugbetalen.", "alts": ["De verhuurder moet de borgsom terugbetalen.", "De verhuurder moet de borg teruggeven.", "De verhuurder moet de borgsom teruggeven."], "why": "Terugbetalen, whole at the end."},
+     {"en": "I handed back the room in good condition.", "x": "Ik heb de kamer in goede staat opgeleverd.", "alts": ["Ik leverde de kamer in goede staat op.", "Ik heb de kamer in een goede staat opgeleverd."], "why": "Opleveren, opgeleverd."},
+     {"en": "Otherwise I'll go to court.", "x": "Anders stap ik naar de rechter.", "alts": ["Anders ga ik naar de rechter.", "Anders stap ik naar de kantonrechter.", "Anders ga ik naar de kantonrechter.", "Anders stap ik naar de rechtbank.", "Anders ga ik naar de rechtbank."], "why": "Anders, then the verb."},
+     {"en": "We agreed that she would pay half.", "x": "We zijn overeengekomen dat ze de helft zou betalen.", "alts": ["Wij zijn overeengekomen dat ze de helft zou betalen.", "We zijn overeengekomen dat zij de helft zou betalen.", "We zijn overeengekomen dat ze de helft betaalt.", "Wij zijn overeengekomen dat ze de helft betaalt.", "We kwamen overeen dat ze de helft zou betalen.", "Wij kwamen overeen dat ze de helft zou betalen.", "We hebben afgesproken dat ze de helft zou betalen.", "Wij hebben afgesproken dat ze de helft zou betalen."], "why": "Overeenkomen takes zijn."},
+     {"en": "You can go to the rent tribunal about the repairs.", "x": "U kunt over de reparaties naar de Huurcommissie gaan.", "alts": ["Over de reparaties kunt u naar de Huurcommissie gaan.", "U kunt naar de Huurcommissie gaan over de reparaties.", "U kunt met de reparaties naar de Huurcommissie gaan.", "Met de reparaties kunt u naar de Huurcommissie gaan.", "U kunt over de reparaties naar de Huurcommissie stappen."], "why": "Kunt ... gaan, the infinitive at the end."},
+     {"en": "The work has been suspended until March.", "x": "Het werk is opgeschort tot maart.", "alts": ["Het werk is tot maart opgeschort.", "Het werk wordt opgeschort tot maart.", "Het werk wordt tot maart opgeschort.", "De werkzaamheden zijn opgeschort tot maart.", "De werkzaamheden zijn tot maart opgeschort."], "why": "Opschorten, opgeschort."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Als ik het had geweten, ik was eerder gekomen.", "x": "Als ik het had geweten, was ik eerder gekomen.", "alts": ["Als ik het had geweten, zou ik eerder zijn gekomen.", "Als ik het had geweten, zou ik eerder gekomen zijn."], "en": "If I had known, I would have come earlier.", "why": "After the als clause, the verb comes first."},
+     {"bad": "Je had het moeten gezegd.", "x": "Je had het moeten zeggen.", "alts": ["Jij had het moeten zeggen."], "en": "You should have said it.", "why": "After moeten: the infinitive."},
+     {"bad": "Ik heb hem het gisteren gegeven.", "x": "Ik heb het hem gisteren gegeven.", "en": "I gave it to him yesterday.", "why": "Het comes before the person."},
+     {"bad": "Die fout ik neem op me.", "x": "Die fout neem ik op me.", "alts": ["Die fout neem ik op mij."], "en": "I'll take the blame for that mistake.", "why": "Something first: the verb second."},
+     {"bad": "Hij vind dat het plan wordt uitgesteld.", "x": "Hij vindt dat het plan wordt uitgesteld.", "alts": ["Hij vindt dat het plan uitgesteld wordt."], "en": "He thinks the plan is being postponed.", "why": "Hij: stem + t, vindt."},
+     {"bad": "Wordt je morgen gebeld?", "x": "Word je morgen gebeld?", "en": "Will you be rung tomorrow?", "why": "Verb before je: no t."},
+     {"bad": "Het bezwaar is verwerkt en beantwoordt.", "x": "Het bezwaar is verwerkt en beantwoord.", "en": "The objection has been dealt with and answered.", "why": "The participle of beantwoorden ends in d."},
+     {"bad": "De advocaat word om tien uur verwacht.", "x": "De advocaat wordt om tien uur verwacht.", "en": "The lawyer is expected at ten.", "why": "Hij or zij: word + t, wordt."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a time you had a problem with a landlord, a shop or a company. What happened, and what would you do now? Use zolang, terwijl or opdat.", "checks": [
+      {"label": "Zolang, terwijl or opdat", "type": "regex", "pattern": "\\b(zolang|terwijl|opdat)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Toen ik student was, hield mijn verhuurder mijn borg, terwijl de kamer helemaal schoon was. Ik heb hem drie keer gebeld, maar hij nam nooit op. Achteraf had ik hem een brief met een datum moeten sturen. Zolang je niets op papier hebt, kun je weinig doen."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-05-l3",
+   "title": "Objecting to a plan or a decision: zienswijze, bezwaar, beroep",
+   "canDo": "Understand the steps for reacting to a plan or a decision, and write a zienswijze.",
+   "intro": "The three steps for reacting to a plan or a decision of a public body, what a zienswijze holds, and a resident's zienswijze with one mistake a line.",
+   "words": [
+    {"x": "de zienswijze (zienswijzen)", "en": "written view (on a draft plan)"},
+    {"x": "het bezwaarschrift", "en": "letter of objection"},
+    {"x": "de belanghebbende (belanghebbenden)", "en": "interested party"},
+    {"x": "het ontwerpbesluit", "en": "draft decision"},
+    {"x": "de onteigening", "en": "expropriation"},
+    {"x": "onteigenen", "en": "to expropriate"},
+    {"x": "de hoorzitting", "en": "hearing"},
+    {"x": "gegrond", "en": "well-founded"},
+    {"x": "ongegrond", "en": "unfounded"},
+    {"x": "ontvankelijk", "en": "admissible"},
+    {"x": "de kennisgeving", "en": "notice, announcement"},
+    {"x": "definitief", "en": "final, definitive"},
+    {"x": "het uitstel", "en": "delay, postponement"},
+    {"x": "de rechtsbijstand", "en": "legal aid"},
+    {"x": "de beroepstermijn", "en": "time limit for an appeal"},
+    {"x": "als zodanig", "en": "as such"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Three steps"},
+    {"t": "table", "head": ["Step", "Dutch", "What happens"], "rows": [
+     ["1. A draft", "een zienswijze indienen", "A draft (een ontwerpbesluit) is open for inspection (ligt ter inzage) for a set time, often six weeks. In that time anyone can send a written view."],
+     ["2. A decision", "bezwaar maken", "Against a decision (een besluit) of a public body you can usually object by letter within six weeks. The body looks at it again, often after a hearing (een hoorzitting)."],
+     ["3. The court", "in beroep gaan", "After that, or for some decisions straight away, you can appeal to the court (de rechtbank)."]
+    ], "targetCols": [1]},
+    {"t": "p", "html": "The letter with the decision always says which step is open and by when. Only a <i>belanghebbende</i>, someone whose own interest is directly affected, can object. The objection is found <i>gegrond</i> (well-founded: you were right) or <i>ongegrond</i> (you were not). A letter that comes too late is <i>niet ontvankelijk</i>: it is not dealt with."},
+    {"t": "p", "html": "<i>Onteigening</i> (expropriation) is a last step for public works: it goes through the court, and the owner gets compensation. A public body announces a draft in <i>een kennisgeving</i>; after the last step a decision is <i>definitief</i> (final)."},
+    {"t": "h", "text": "What a zienswijze holds"},
+    {"t": "list", "items": [
+     "who you are, with your address",
+     "which plan, with its name and date",
+     "what you object to, and why",
+     "what you propose"
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Hierbij dien ik een zienswijze in op het ontwerpbesluit voor de nevengeul.", "en": "I hereby submit a written view on the draft decision for the side channel."},
+     {"x": "Ik ben eigenaar van een huis in het gebied van het plan.", "en": "I own a house in the area of the plan."},
+     {"x": "Ik maak geen bezwaar tegen de nevengeul als zodanig, mits andere routes eerst worden onderzocht.", "en": "I don't object to the side channel as such, provided that other routes are investigated first."},
+     {"x": "Ik verzoek u om uitstel van het besluit.", "en": "I ask you to postpone the decision."},
+     {"x": "Ik wil graag worden gehoord.", "en": "I would like to be heard."},
+     {"x": "Wie geen geld heeft voor een advocaat, kan rechtsbijstand krijgen.", "en": "Anyone who can't afford a lawyer can get legal aid."},
+     {"x": "De beroepstermijn is zes weken.", "en": "The time limit for an appeal is six weeks."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik maak bezwaar op het besluit</i> is wrong: <i>Ik maak bezwaar tegen het besluit.</i><br><i>Ik ga in appel</i> is wrong for a Dutch court: <i>Ik ga in beroep</i> (<i>in hoger beroep</i> at the second court)."}
+   ],
+   "rules": [
+    "A draft: een zienswijze indienen; a decision: bezwaar maken tegen; then the court: in beroep gaan",
+    "Gegrond = you were right; ongegrond = you were not; niet ontvankelijk = not dealt with",
+    "A zienswijze: who you are, which plan, what you object to and why, what you propose"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Wat kan de lezer nu doen?", "en": "What can the reader do now?", "x": "Het ontwerpbesluit ligt tot en met 23 december ter inzage.", "options": ["tot 23 december een zienswijze indienen", "na 23 december in beroep gaan", "niets meer, want het besluit is al definitief"], "optionsEn": ["submit a written view until 23 December", "appeal after 23 December", "nothing more, because the decision is already final"], "answer": 0, "why": "A draft open for inspection: a zienswijze."},
+     {"q": "Had ze gelijk?", "en": "Was she right?", "x": "Haar bezwaar is gegrond verklaard.", "options": ["Ja.", "Nee.", "Dat is nog niet bekend."], "optionsEn": ["Yes.", "No.", "It isn't known yet."], "answer": 0, "why": "Gegrond = well-founded."},
+     {"q": "Wat wil de schrijver?", "en": "What does the writer want?", "x": "Ik maak geen bezwaar tegen de nevengeul als zodanig, mits andere routes eerst worden onderzocht.", "options": ["dat er nooit een nevengeul komt", "dat eerst andere routes worden onderzocht", "dat de nevengeul zo snel mogelijk wordt gegraven"], "optionsEn": ["that there's never a side channel", "that other routes are investigated first", "that the side channel is dug as soon as possible"], "answer": 1, "why": "Mits: the condition is other routes first."},
+     {"q": "Wie mag bezwaar maken?", "en": "Who may object?", "x": "Alleen een belanghebbende kan bezwaar maken.", "options": ["iedereen die in Nederland woont, ook zonder eigen belang", "iemand bij wie het eigen belang direct speelt", "alleen een advocaat"], "optionsEn": ["anyone who lives in the Netherlands, even with nothing at stake", "someone whose own interest is directly at stake", "only a lawyer"], "answer": 1, "why": "Een belanghebbende = an interested party."},
+     {"q": "Waarom wordt het bezwaar niet behandeld?", "en": "Why isn't the objection dealt with?", "x": "Het bezwaarschrift kwam na zeven weken binnen en is niet ontvankelijk.", "options": ["Het kwam te laat.", "Het was niet duidelijk.", "Het was gegrond."], "optionsEn": ["It came too late.", "It wasn't clear.", "It was well-founded."], "answer": 0, "why": "After the six weeks: niet ontvankelijk."},
+     {"q": "\"I object to the decision\": which one?", "options": ["Ik maak bezwaar op het besluit.", "Ik maak bezwaar tegen het besluit.", "Ik maak bezwaar voor het besluit."], "answer": 1, "why": "Bezwaar maken tegen."},
+     {"q": "Wat vraagt de schrijver?", "en": "What is the writer asking for?", "x": "Ik verzoek u het besluit uit te stellen en wil graag worden gehoord.", "options": ["een snel besluit, zodat hij weet waar hij aan toe is", "uitstel en de kans om zijn verhaal te doen", "geld"], "optionsEn": ["a quick decision, so that he knows where he stands", "a delay and the chance to have his say", "money"], "answer": 1, "why": "Uitstellen = to postpone; gehoord worden = to be heard."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word.", "items": [
+     {"q": "Ik maak bezwaar ___ het besluit.", "x": "tegen", "en": "I object to the decision.", "why": "Bezwaar maken tegen."},
+     {"q": "U kunt tot 23 december een zienswijze ___.", "x": "indienen", "en": "You can submit a written view until 23 December.", "why": "Een zienswijze indienen."},
+     {"q": "Het ontwerp ligt zes weken ter ___.", "x": "inzage", "en": "The draft is open for inspection for six weeks.", "why": "Ter inzage liggen."},
+     {"q": "Na de hoorzitting werd haar bezwaar ___ verklaard: ze kreeg gelijk.", "x": "gegrond", "en": "After the hearing her objection was declared well-founded: she was proved right.", "why": "Gegrond = well-founded."},
+     {"q": "Tegen deze uitspraak kunt u in ___ gaan.", "x": "beroep", "alts": ["hoger beroep"], "en": "You can appeal against this judgment.", "why": "In beroep gaan."},
+     {"q": "Alleen een ___ kan bezwaar maken.", "x": "belanghebbende", "en": "Only an interested party can object.", "why": "Belanghebbende = interested party."},
+     {"q": "De ___ is zes weken: daarna kunt u niet meer in beroep gaan.", "x": "beroepstermijn", "en": "The time limit for an appeal is six weeks: after that you can no longer appeal.", "why": "De termijn voor beroep."},
+     {"q": "Wie weinig verdient, kan ___ krijgen voor een advocaat.", "x": "rechtsbijstand", "en": "Anyone who earns little can get legal aid for a lawyer.", "why": "Rechtsbijstand = legal aid."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "I object to the plan.", "x": "Ik maak bezwaar tegen het plan.", "alts": ["Ik heb bezwaar tegen het plan."], "why": "Bezwaar maken tegen."},
+     {"en": "I would like to be heard.", "x": "Ik wil graag worden gehoord.", "alts": ["Ik wil graag gehoord worden.", "Ik zou graag worden gehoord.", "Ik zou graag gehoord worden.", "Graag word ik gehoord."], "why": "The passive: worden gehoord."},
+     {"en": "We are going to appeal.", "x": "We gaan in beroep.", "alts": ["Wij gaan in beroep.", "We zullen in beroep gaan.", "Wij zullen in beroep gaan."], "why": "In beroep gaan."},
+     {"en": "Her objection was declared unfounded.", "x": "Haar bezwaar werd ongegrond verklaard.", "alts": ["Haar bezwaar is ongegrond verklaard.", "Haar bezwaarschrift werd ongegrond verklaard.", "Haar bezwaarschrift is ongegrond verklaard."], "why": "Ongegrond verklaren."},
+     {"en": "The decision isn't final yet.", "x": "Het besluit is nog niet definitief.", "why": "Definitief = final."},
+     {"en": "I am submitting a written view on the draft decision.", "x": "Ik dien een zienswijze in op het ontwerpbesluit.", "alts": ["Ik dien een zienswijze op het ontwerpbesluit in.", "Ik dien op het ontwerpbesluit een zienswijze in.", "Hierbij dien ik een zienswijze in op het ontwerpbesluit.", "Ik dien een zienswijze in over het ontwerpbesluit.", "Ik dien een zienswijze over het ontwerpbesluit in."], "why": "Indienen splits: dien ... in."}
+    ]},
+    {"kind": "fix", "title": "A resident's zienswijze", "help": "Part of a zienswijze to the water board. Each line has one mistake. Put it right.", "items": [
+     {"bad": "Hierbij indien ik een zienswijze op het ontwerpbesluit voor de nevengeul.", "x": "Hierbij dien ik een zienswijze in op het ontwerpbesluit voor de nevengeul.", "alts": ["Hierbij dien ik een zienswijze op het ontwerpbesluit voor de nevengeul in."], "en": "I hereby submit a written view on the draft decision for the side channel.", "why": "Indienen splits in a main clause: dien ... in."},
+     {"bad": "Ik woon sinds dertig jaar in het gebied van het plan.", "x": "Ik woon al dertig jaar in het gebied van het plan.", "en": "I have lived in the area of the plan for thirty years.", "why": "For a length of time: al dertig jaar."},
+     {"bad": "Ik maak geen bezwaar op de nevengeul als zodanig.", "x": "Ik maak geen bezwaar tegen de nevengeul als zodanig.", "en": "I don't object to the side channel as such.", "why": "Bezwaar maken tegen."},
+     {"bad": "Wel ik vind dat het waterschap te snel voor deze route heeft gekozen.", "x": "Wel vind ik dat het waterschap te snel voor deze route heeft gekozen.", "alts": ["Wel vind ik dat het waterschap te snel voor deze route gekozen heeft."], "en": "I do think, though, that the water board chose this route too quickly.", "why": "Wel first: the verb second."},
+     {"bad": "Volgens de stukken zijn andere routes niet nader onderzoekt.", "x": "Volgens de stukken zijn andere routes niet nader onderzocht.", "en": "According to the documents, other routes have not been looked into more closely.", "why": "The participle of onderzoeken is onderzocht."},
+     {"bad": "Ik heb niet op de eerste informatieavond geweest, omdat ik toen in het ziekenhuis lag.", "x": "Ik ben niet op de eerste informatieavond geweest, omdat ik toen in het ziekenhuis lag.", "en": "I wasn't at the first information evening, because I was in hospital then.", "why": "Zijn in the perfect: ben ... geweest."},
+     {"bad": "Langs mijn pad staan oude knotwilgen; mijn vader heeft zes geplant.", "x": "Langs mijn pad staan oude knotwilgen; mijn vader heeft er zes geplant.", "en": "Old pollard willows stand along my path; my father planted six of them.", "why": "A number on its own takes er."},
+     {"bad": "Ik begrijp dat de rivier meer ruimte nodig heeft, maar is ook ons land.", "x": "Ik begrijp dat de rivier meer ruimte nodig heeft, maar het is ook ons land.", "en": "I understand that the river needs more room, but it is our land too.", "why": "Het is not dropped."},
+     {"bad": "Ik stel voor dat het waterschap onderzoekt eerst de oude route van de rivier.", "x": "Ik stel voor dat het waterschap eerst de oude route van de rivier onderzoekt.", "en": "I propose that the water board first investigates the old route of the river.", "why": "Verb last after dat."},
+     {"bad": "Zolang dat niet is gebeurd, verzoek ik u geen besluit te genomen.", "x": "Zolang dat niet is gebeurd, verzoek ik u geen besluit te nemen.", "alts": ["Zolang dat niet gebeurd is, verzoek ik u geen besluit te nemen."], "en": "As long as that has not happened, I ask you not to take a decision.", "why": "After te: the infinitive."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a plan in your area: a road, a building, a park. Say what you think and what you would propose. Use mits or tenzij.", "checks": [
+      {"label": "A condition or an exception: mits, tenzij", "type": "regex", "pattern": "\\b(mits|tenzij)\\b"},
+      {"label": "A proposal: ik stel voor, ik zou, het is beter", "type": "regex", "pattern": "stel voor|voorstel|\\bzou\\b|\\bzouden\\b|beter|graag"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "In mijn wijk wil de gemeente een parkeergarage bouwen op het plein. Ik heb geen bezwaar tegen een garage als zodanig, mits de bomen blijven staan. Ik stel voor om de ingang aan de achterkant te maken. Tenzij de gemeente het plan verandert, dien ik een zienswijze in."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-05-story",
+   "title": "Six weeks",
+   "band": "B2",
+   "recap": "Kees Dekker opened the water board's letter at last: a side channel through the river meadows across the IJssel from Zutphen would take his house, the farm of his neighbour Gert Wolters and a row of old willows. At the consultation evening in October Gert spoke against the plan, and his son Bas, who studied water management, spoke for it. Annemiek Hoekstra, the project leader, came to see Kees's house, and Clare wrote on Kees's behalf to ask for the documents behind the choice of route. In them she read that other routes had not been looked into closely. Yara Haddad from the museum is listing Kees's father's flood notebooks in his attic.",
+   "cast": [
+    ["Clare", "a furniture maker, runs Werkplaats Vos with Joost; helps Kees with his papers"],
+    ["Kees Dekker", "86, the old cabinetmaker; his house is in the plan"],
+    ["Gert Wolters", "58, a dairy farmer, Kees's neighbour"],
+    ["Marja Wolters", "Gert's wife"],
+    ["Bas Wolters", "25, their son, thinks the plan is right"],
+    ["Nicole Zandbergen", "a lawyer from Zutphen"],
+    ["Yara Haddad", "a historian at the museum in Zutphen"]
+   ],
+   "gloss": [
+    {"x": "het dorpshuis", "en": "village hall"},
+    {"x": "de map (mappen)", "en": "folder, file"},
+    {"x": "mr.", "en": "title of a lawyer (meester)"},
+    {"x": "bijschenken (schonk bij)", "en": "to top up (a drink)"},
+    {"x": "aan te pas komen", "en": "to be involved, to come into it"},
+    {"x": "de koffiepot", "en": "coffee pot"},
+    {"x": "de archiefdoos (archiefdozen)", "en": "archive box"},
+    {"x": "er niet omheen kunnen", "en": "to be unable to get round it"},
+    {"x": "in elk geval", "en": "in any case"},
+    {"x": "pa", "en": "Dad"},
+    {"x": "typen (typte)", "en": "to type"},
+    {"x": "de ronde", "en": "round, walk round"},
+    {"x": "luiden (luidde)", "en": "to read, to go (of a text)"},
+    {"x": "voorleggen aan (legde voor)", "en": "to put to, to bring before"},
+    {"x": "de rugzak", "en": "rucksack"}
+   ],
+   "paras": [
+    [
+     {"x": "Op donderdag 11 november legde het waterschap het ontwerpbesluit voor de nevengeul ter inzage, in het dorpshuis aan de overkant van de rivier en op internet.", "en": "On Thursday 11 November the water board put the draft decision for the side channel on display, in the village hall across the river and online."},
+     {"x": "Vanaf die dag hadden de bewoners zes weken om te reageren, tot en met donderdag 23 december.", "en": "From that day the residents had six weeks to respond, up to and including Thursday 23 December."},
+     {"x": "In het dorpshuis lag een dikke map op een tafel bij de deur, naast een kaart waarop de geul als een blauwe lijn door de uiterwaarden liep.", "en": "In the village hall a thick folder lay on a table by the door, next to a map on which the channel ran through the river meadows like a blue line."},
+     {"x": "Gert Wolters las de map niet. Hij belde een advocaat.", "en": "Gert Wolters didn't read the folder. He rang a lawyer."}
+    ],
+    [
+     {"x": "De dinsdag daarna zat mr. Nicole Zandbergen uit Zutphen aan de keukentafel van de boerderij, in haar jas, alsof ze elk moment weer weg kon gaan.", "en": "The Tuesday after that, Nicole Zandbergen, a lawyer from Zutphen, sat at the farm's kitchen table in her coat, as if she might leave again at any moment."},
+     {"x": "Gert had Kees ook uitgenodigd, en Kees had Clare gevraagd om mee te komen, omdat hij bang was dat hij de helft niet zou verstaan.", "en": "Gert had invited Kees too, and Kees had asked Clare to come along, because he was afraid he wouldn't catch half of it."},
+     {"x": "Marja schonk steeds koffie bij en zorgde ervoor dat niemand te hard praatte.", "en": "Marja kept topping up the coffee and made sure nobody talked too loudly."},
+     {"x": "Ik begin met het slechte nieuws, meneer Wolters. Een derde van uw land is niet van u. Dat pacht u.", "en": "I'll start with the bad news, Mr Wolters. A third of your land isn't yours. You lease it.", "s": "Nicole"},
+     {"x": "Dat pachtte mijn grootvader al.", "en": "My grandfather leased it before me.", "s": "Gert"},
+     {"x": "Dat weet ik. Maar als pachter heeft u minder rechten dan een eigenaar. Over die grond praat het waterschap vooral met de eigenaar.", "en": "I know. But as a tenant farmer you have fewer rights than an owner. About that land the water board talks mainly to the owner.", "s": "Nicole"},
+     {"x": "Voor uw eigen grond ligt het anders. Het waterschap kan die alleen onteigenen als er geen overeenkomst mogelijk is, en daar komt altijd een rechter aan te pas.", "en": "For your own land it's different. The water board can only expropriate it if no agreement is possible, and a judge is always involved in that.", "s": "Nicole"},
+     {"x": "Dien in elk geval binnen zes weken een zienswijze in. Wie dat niet doet, kan later meestal niet in beroep.", "en": "In any case, submit a written view within six weeks. Anyone who doesn't usually can't appeal later.", "s": "Nicole"}
+    ],
+    [
+     {"x": "Bas had de hele tijd met zijn armen over elkaar bij het raam gestaan.", "en": "Bas had stood by the window the whole time with his arms folded."},
+     {"x": "Dus we gaan procederen tegen een plan dat goed is? Een advocaat zorgt er alleen voor dat het langer duurt, pa.", "en": "So we're going to law against a plan that's right? A lawyer only makes it take longer, Dad.", "s": "Bas"},
+     {"x": "Gert keek zijn zoon lang aan.", "en": "Gert gave his son a long look."},
+     {"x": "Als jij dat vindt, kun je ook ergens anders gaan wonen.", "en": "If that's what you think, you can go and live somewhere else.", "s": "Gert"},
+     {"x": "Niemand zei iets. Marja zette de koffiepot neer, en Bas pakte zijn jas en liep de koude avond in.", "en": "Nobody said anything. Marja put down the coffee pot, and Bas took his coat and walked out into the cold evening."}
+    ],
+    [
+     {"x": "Kees wilde geen ruzie met het waterschap.", "en": "Kees didn't want a fight with the water board."},
+     {"x": "Op zaterdag zat hij met Clare op zolder, tussen de archiefdozen van Yara, en vertelde wat hij wilde zeggen. Clare typte.", "en": "On Saturday he sat with Clare in the attic, among Yara's archive boxes, and said what he wanted to say. Clare typed."},
+     {"x": "Ik heb niets tegen een nevengeul. Dat de rivier ruimte nodig heeft, weet ik al tachtig jaar. Maar ze hebben maar één route echt onderzocht.", "en": "I've nothing against a side channel. I've known for eighty years that the river needs room. But they've only really investigated one route.", "s": "Kees"},
+     {"x": "Dan schrijven we precies dat: geen bezwaar tegen een nevengeul als zodanig, mits de andere routes eerst worden onderzocht.", "en": "Then we write exactly that: no objection to a side channel as such, provided that the other routes are investigated first.", "s": "Clare"},
+     {"x": "Mits. Dat is een mooi woord. Daar kunnen ze niet omheen.", "en": "Provided that. That's a fine word. They can't get round that.", "s": "Kees"},
+     {"x": "Yara las de tekst twee keer, met een potlood in haar hand, en veranderde één woord: van 'eis' maakte ze 'verzoek'.", "en": "Yara read the text twice, with a pencil in her hand, and changed one word: she turned 'demand' into 'request'."},
+     {"x": "Waarom?", "en": "Why?", "s": "Kees"},
+     {"x": "Omdat mensen beter luisteren naar een verzoek dan naar een eis, meneer Dekker.", "en": "Because people listen better to a request than to a demand, Mr Dekker.", "s": "Yara"},
+     {"x": "Kees zette langzaam zijn handtekening, en op maandag bracht Clare de brief zelf naar het kantoor van het waterschap.", "en": "Kees slowly signed it, and on Monday Clare took the letter to the water board's office herself."}
+    ],
+    [
+     {"x": "Clare had zelf ook nog een brief te schrijven, maar haar probleem was kleiner.", "en": "Clare had a letter of her own to write too, but her problem was smaller."},
+     {"x": "Henk Visscher, de eigenaar van het oude pakhuis in het Havenkwartier, had de borg van de werkplaats nog altijd niet terugbetaald, bijna vier maanden na het einde van de huur.", "en": "Henk Visscher, the owner of the old warehouse in the Havenkwartier, still hadn't paid back the workshop's deposit, almost four months after the end of the lease."},
+     {"x": "Bij de laatste ronde door het pand had hij niets over schade gezegd. Nu schreef hij dat alle muren opnieuw geverfd moesten worden.", "en": "On the last walk round the building he had said nothing about damage. Now he wrote that all the walls had to be repainted."},
+     {"x": "Clare schreef hem een korte, beleefde brief: de feiten, de afspraak in het huurcontract en één datum.", "en": "Clare wrote him a short, polite letter: the facts, what the lease said and one date."},
+     {"x": "De laatste zin luidde: Tenzij het bedrag uiterlijk vrijdag 10 december op onze rekening staat, leggen wij de zaak voor aan de kantonrechter.", "en": "The last sentence read: Unless the amount is in our account by Friday 10 December at the latest, we will bring the matter before the district judge."},
+     {"x": "Vriendelijk, en toch streng. Mooi.", "en": "Friendly, and still firm. Nice.", "s": "Joost"}
+    ],
+    [
+     {"x": "Op zondagavond 21 november ging de bel in het smalle huis in de Appelstraat.", "en": "On Sunday evening 21 November the doorbell rang at the narrow house in the Appelstraat."},
+     {"x": "Willemien deed open.", "en": "Willemien opened the door."},
+     {"x": "Op de stoep stond Bas Wolters, met een rugzak en natte haren van de regen.", "en": "On the doorstep stood Bas Wolters, with a rucksack and hair wet from the rain."},
+     {"x": "Goedenavond, mevrouw. Sorry dat ik zo laat stoor. Is Clare thuis? En weet iemand hier misschien een kamer?", "en": "Good evening. Sorry to disturb you so late. Is Clare at home? And does anyone here happen to know of a room?", "s": "Bas"}
+    ]
+   ],
+   "questions": [
+    {"q": "Hoe lang hadden de bewoners om te reageren?", "en": "How long did the residents have to respond?", "options": ["vier weken", "zes weken", "drie maanden"], "optionsEn": ["four weeks", "six weeks", "three months"], "answer": 1},
+    {"q": "Waarom ging Clare mee naar de boerderij?", "en": "Why did Clare go along to the farm?", "options": ["Ze is de advocaat die Kees voor de zaak heeft ingehuurd.", "Kees was bang dat hij niet alles zou verstaan.", "Ze wilde Marja helpen met de koffie."], "optionsEn": ["She's the lawyer Kees has hired for the case.", "Kees was afraid he wouldn't catch everything.", "She wanted to help Marja with the coffee."], "answer": 1},
+    {"q": "Klopt het dat al het land van Gert van hemzelf is?", "en": "Is it true that all Gert's land is his own?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 1},
+    {"q": "Wat moet Gert volgens de advocaat binnen zes weken doen?", "en": "According to the lawyer, what must Gert do within six weeks?", "accept": ["een zienswijze indienen", "zienswijze indienen", "een zienswijze", "een zienswijze schrijven", "een zienswijze insturen", "hij moet een zienswijze indienen"]},
+    {"q": "Wat vindt Bas van de advocaat?", "en": "What does Bas think of the lawyer?", "options": ["Ze helpt de familie goed en geeft eerlijk advies.", "Ze zorgt er alleen voor dat het langer duurt.", "Ze is te duur."], "optionsEn": ["She's helping the family well and gives honest advice.", "She only makes it take longer.", "She's too expensive."], "answer": 1},
+    {"q": "Wat schrijft Kees in zijn zienswijze?", "en": "What does Kees write in his written view?", "options": ["dat er nooit een nevengeul mag komen, nergens in de uiterwaarden langs de IJssel", "dat hij geen bezwaar heeft, mits eerst andere routes worden onderzocht", "dat het waterschap zijn huis moet kopen"], "optionsEn": ["that there must never be a side channel, anywhere in the floodplains along the IJssel", "that he has no objection, provided that other routes are investigated first", "that the water board must buy his house"], "answer": 1},
+    {"q": "Waarom verandert Yara één woord?", "en": "Why does Yara change one word?", "options": ["Er stond een spelfout in de laatste alinea.", "Mensen luisteren beter naar een verzoek.", "Kees wilde het zo."], "optionsEn": ["There was a spelling mistake in the last paragraph.", "People listen better to a request.", "Kees wanted it that way."], "answer": 1},
+    {"q": "Wat gebeurt er als Henk niet op tijd betaalt?", "en": "What happens if Henk doesn't pay in time?", "options": ["De zaak gaat naar de kantonrechter.", "Clare schrijft hem nog een tweede, strengere brief.", "Joost gaat naar zijn kantoor."], "optionsEn": ["The matter goes to the district judge.", "Clare writes him a second, stricter letter.", "Joost goes to his office."], "answer": 0},
+    {"q": "Wat vraagt Bas op de stoep?", "en": "What does Bas ask on the doorstep?", "options": ["of Willemien hem kan helpen met een brief", "of iemand een kamer weet", "of Kees daar is"], "optionsEn": ["whether Willemien can help him with a letter", "whether anyone knows of a room", "whether Kees is there"], "answer": 1}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-05-t1",
+   "title": "Notice: the draft decision is open for inspection",
+   "band": "B2",
+   "gloss": [
+    {"x": "bekendmaken (maakte bekend)", "en": "to announce, to make public"},
+    {"x": "de aanleg", "en": "construction"},
+    {"x": "stroomafwaarts", "en": "downstream"},
+    {"x": "tot en met", "en": "up to and including"},
+    {"x": "het dorpshuis", "en": "village hall"},
+    {"x": "de inloopmiddag", "en": "drop-in afternoon"},
+    {"x": "gedurende", "en": "during"},
+    {"x": "in elk geval", "en": "in any case"},
+    {"x": "in behandeling nemen", "en": "to deal with"},
+    {"x": "verstrijken (verstreek, is verstreken)", "en": "to pass, to expire"},
+    {"x": "bundelen", "en": "to put together"},
+    {"x": "de nota van beantwoording", "en": "report answering the written views"},
+    {"x": "naar verwachting", "en": "it is expected"},
+    {"x": "in de regel", "en": "as a rule"}
+   ],
+   "paras": [
+    [
+     {"x": "Kennisgeving", "en": "Notice"},
+     {"x": "Ontwerpbesluit nevengeul IJssel bij Zutphen ter inzage", "en": "Draft decision on the IJssel side channel near Zutphen open for inspection"}
+    ],
+    [
+     {"x": "Het dagelijks bestuur van het waterschap maakt bekend dat het ontwerpbesluit voor de aanleg van een nevengeul in de uiterwaarden tegenover Zutphen ter inzage ligt.", "en": "The executive board of the water board announces that the draft decision on the construction of a side channel in the river meadows opposite Zutphen is open for inspection."},
+     {"x": "Het ontwerpbesluit bouwt voort op het ontwerp dat sinds 13 oktober ter inzage ligt; wie daarop al heeft gereageerd, hoeft dat niet opnieuw te doen.", "en": "The draft decision builds on the draft that has been on display since 13 October; anyone who has already responded to it need not do so again."},
+     {"x": "Met de nevengeul krijgt de IJssel bij hoogwater meer ruimte, zodat het waterpeil bij Zutphen en verder stroomafwaarts lager blijft.", "en": "With the side channel the IJssel gets more room at high water, so that the water level at Zutphen and further downstream stays lower."}
+    ],
+    [
+     {"x": "Waar en wanneer?", "en": "Where and when?"},
+     {"x": "Het ontwerpbesluit ligt van donderdag 11 november tot en met donderdag 23 december 2027 ter inzage.", "en": "The draft decision is open for inspection from Thursday 11 November up to and including Thursday 23 December 2027."},
+     {"x": "U kunt de stukken bekijken in het dorpshuis, op werkdagen van 9.00 tot 17.00 uur, en op het kantoor van het waterschap in Zutphen, op werkdagen van 8.30 tot 16.30 uur.", "en": "You can look at the documents in the village hall, on working days from 9.00 to 17.00, and at the water board's office in Zutphen, on working days from 8.30 to 16.30."},
+     {"x": "Alle stukken staan ook op de website van het waterschap.", "en": "All the documents are also on the water board's website."},
+     {"x": "Op dinsdag 30 november is er van 16.00 tot 20.00 uur een inloopmiddag in het dorpshuis, waar medewerkers uw vragen beantwoorden.", "en": "On Tuesday 30 November there is a drop-in afternoon in the village hall from 16.00 to 20.00, where staff will answer your questions."}
+    ],
+    [
+     {"x": "Een zienswijze indienen", "en": "Submitting a written view"},
+     {"x": "Gedurende deze zes weken kan iedereen een zienswijze indienen.", "en": "During these six weeks anyone can submit a written view."},
+     {"x": "Dat kan per brief aan het dagelijks bestuur of digitaal, via het formulier op de website.", "en": "You can do this by letter to the executive board or online, using the form on the website."},
+     {"x": "Wilt u uw zienswijze liever mondeling geven, dan kunt u een afspraak maken met de projectleider.", "en": "If you would rather give your view in person, you can make an appointment with the project leader."},
+     {"x": "Vermeld in elk geval uw naam en adres, de datum, de naam van het ontwerpbesluit en de redenen van uw zienswijze.", "en": "Always state your name and address, the date, the name of the draft decision and the reasons for your view."},
+     {"x": "Zienswijzen die na 23 december binnenkomen, worden niet in behandeling genomen.", "en": "Written views that arrive after 23 December will not be dealt with."}
+    ],
+    [
+     {"x": "Hoe gaat het verder?", "en": "What happens next?"},
+     {"x": "Zodra de termijn is verstreken, worden alle zienswijzen gebundeld en beantwoord in een nota van beantwoording.", "en": "As soon as the period has expired, all the written views will be put together and answered in a report."},
+     {"x": "Op basis daarvan kan het ontwerp nog worden aangepast.", "en": "On that basis the draft may still be changed."},
+     {"x": "Het algemeen bestuur neemt naar verwachting in het voorjaar van 2028 een besluit.", "en": "The general board is expected to take a decision in the spring of 2028."},
+     {"x": "Wie een zienswijze heeft ingediend, kan in de regel later tegen het besluit in beroep gaan bij de rechter.", "en": "Anyone who has submitted a written view can, as a rule, later appeal against the decision in court."}
+    ],
+    [
+     {"x": "Vragen?", "en": "Questions?"},
+     {"x": "Neem contact op met mevrouw A. Hoekstra, projectleider, via het algemene telefoonnummer of het e-mailadres van het waterschap.", "en": "Contact Mrs A. Hoekstra, project leader, through the water board's general phone number or email address."}
+    ]
+   ],
+   "questions": [
+    {"q": "Wat ligt er ter inzage?", "en": "What is open for inspection?", "options": ["het definitieve besluit over de nevengeul", "het ontwerpbesluit voor de nevengeul", "de kaart van een nieuwe dijk"], "optionsEn": ["the final decision on the side channel", "the draft decision for the side channel", "the map of a new dyke"], "answer": 1},
+    {"q": "Tot wanneer kunt u een zienswijze indienen?", "en": "Until when can you submit a written view?", "accept": ["tot en met 23 december", "23 december", "tot 23 december", "donderdag 23 december", "tot en met donderdag 23 december", "tot en met 23 december 2027", "23 december 2027"]},
+    {"q": "Waar kunt u de stukken op een zaterdag bekijken?", "en": "Where can you look at the documents on a Saturday?", "options": ["in het dorpshuis", "op het kantoor van het waterschap", "op de website"], "optionsEn": ["in the village hall", "at the water board's office", "on the website"], "answer": 2},
+    {"q": "U schrijft niet graag. Wat kunt u doen?", "en": "You don't like writing. What can you do?", "options": ["uw zienswijze naar de gemeente sturen", "een afspraak maken met de projectleider", "niets: een zienswijze moet op papier"], "optionsEn": ["send your view to the gemeente", "make an appointment with the project leader", "nothing: a written view has to be on paper"], "answer": 1},
+    {"q": "Wat gebeurt er met een zienswijze die op 3 januari binnenkomt?", "en": "What happens to a written view that arrives on 3 January?", "options": ["Die wordt niet behandeld.", "Die komt in de nota van beantwoording.", "Die gaat naar de rechter."], "optionsEn": ["It isn't dealt with.", "It goes into the report.", "It goes to the court."], "answer": 0},
+    {"q": "Klopt het dat het ontwerp nog kan veranderen?", "en": "Is it true that the draft may still change?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 0},
+    {"q": "Wanneer beslist het algemeen bestuur waarschijnlijk?", "en": "When is the general board likely to decide?", "options": ["op 23 december", "in het voorjaar van 2028", "op 30 november"], "optionsEn": ["on 23 December", "in the spring of 2028", "on 30 November"], "answer": 1},
+    {"q": "Wie kan later in beroep gaan?", "en": "Who can appeal later?", "options": ["iedereen", "wie een zienswijze heeft ingediend", "alleen bewoners van de uiterwaarden"], "optionsEn": ["anyone", "whoever has submitted a written view", "only residents of the floodplains"], "answer": 1}
+   ]
+  },
+  {
+   "id": "b2-05-t2",
+   "title": "From a consumer magazine: ask the lawyer",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {"id": "A", "para": 2, "at": 5},
+    {"id": "B", "para": 3, "at": 1},
+    {"id": "C", "para": 7, "at": 3}
+   ],
+   "gloss": [
+    {"x": "geregeld", "en": "regularly"},
+    {"x": "het geval (gevallen)", "en": "case"},
+    {"x": "bewijzen (bewees)", "en": "to prove"},
+    {"x": "zomaar", "en": "just like that, without reason"},
+    {"x": "de sociale huurwoning", "en": "social rented home (from a housing association)"},
+    {"x": "bedoeld voor", "en": "meant for"},
+    {"x": "onbetaald", "en": "unpaid"},
+    {"x": "de slijtage", "en": "wear and tear"},
+    {"x": "verbleekt", "en": "faded"},
+    {"x": "voor rekening van", "en": "at the expense of"},
+    {"x": "aftrekken (trok af)", "en": "to deduct"},
+    {"x": "vaststellen (stelde vast)", "en": "to set, to fix"},
+    {"x": "het maximum", "en": "maximum"},
+    {"x": "vastleggen (legde vast)", "en": "to record, to put down"},
+    {"x": "erin trekken (trok erin)", "en": "to move in"},
+    {"x": "in de praktijk", "en": "in practice"},
+    {"x": "zelden", "en": "rarely"},
+    {"x": "het komt zover", "en": "it gets that far"}
+   ],
+   "paras": [
+    [
+     {"x": "Elke maand beantwoordt advocaat Sophie Dijkman in deze rubriek vragen van lezers over hun rechten.", "en": "Every month the lawyer Sophie Dijkman answers readers' questions about their rights in this column."},
+     {"x": "Deze keer gaat het over huren: een borg die niet terugkomt, een huur die stijgt en een kamer die is verkocht.", "en": "This time it's about renting: a deposit that doesn't come back, a rent that goes up and a room that has been sold."},
+     {"x": "De namen van de lezers zijn bekend bij de redactie.", "en": "The readers' names are known to the editors."},
+     {"x": "Haar antwoorden gelden voor de meeste huurwoningen en kamers in Nederland.", "en": "Her answers apply to most rented homes and rooms in the Netherlands."},
+     {"x": "De regels veranderen geregeld, dus kijk voor de actuele situatie altijd ook op de website van de overheid.", "en": "The rules change regularly, so always check the government's website as well for the current situation."}
+    ],
+    [
+     {"x": "Mijn verhuurder houdt mijn borg", "en": "My landlord is keeping my deposit"},
+     {"x": "In juli ben ik uit mijn studentenkamer vertrokken.", "en": "In July I moved out of my student room."},
+     {"x": "Ik heb de kamer schoongemaakt, de muren geverfd en de sleutels netjes ingeleverd.", "en": "I cleaned the room, painted the walls and handed in the keys properly."},
+     {"x": "Nu, drie maanden later, heb ik mijn borg van 900 euro nog steeds niet terug.", "en": "Now, three months later, I still haven't got my deposit of 900 euros back."},
+     {"x": "Ik heb hem twee keer gemaild, maar hij antwoordt niet.", "en": "I've emailed him twice, but he doesn't answer."},
+     {"x": "Mijn verhuurder zegt dat hij de vloer moet vervangen.", "en": "My landlord says he has to replace the floor."},
+     {"x": "Maar die vloer lag er al toen ik er kwam wonen, en hij was toen ook al oud.", "en": "But that floor was already there when I moved in, and it was already old then."},
+     {"x": "Wat kan ik doen? Joris (23), Utrecht", "en": "What can I do? Joris (23), Utrecht"}
+    ],
+    [
+     {"x": "U heeft recht op uw borg.", "en": "You are entitled to your deposit."},
+     {"x": "Een borg is bedoeld voor schade of onbetaalde huur, en de verhuurder moet die kosten kunnen bewijzen.", "en": "A deposit is meant for damage or unpaid rent, and the landlord must be able to prove those costs."},
+     {"x": "Gewone slijtage, zoals een oude vloer of verbleekte gordijnen, komt voor rekening van de verhuurder.", "en": "Ordinary wear and tear, such as an old floor or faded curtains, is at the landlord's expense."},
+     {"x": "Volgens de wet moet hij de borg binnen twee weken na het einde van de huur terugbetalen, of binnen een maand als hij kosten wil aftrekken.", "en": "By law he must pay back the deposit within two weeks of the end of the tenancy, or within a month if he wants to deduct costs."},
+     {"x": "Stuur hem een brief waarin u hem een laatste termijn van twee weken geeft: een ingebrekestelling.", "en": "Send him a letter giving him a last deadline of two weeks: a notice of default."},
+     {"x": "Betaalt hij dan nog niet, dan kunt u naar de kantonrechter. Daar heeft u geen advocaat nodig.", "en": "If he still doesn't pay, you can go to the district judge. You don't need a lawyer there."},
+     {"x": "Bewaar ook de foto's die u bij uw vertrek heeft gemaakt: die zijn uw beste bewijs.", "en": "Also keep the photos you took when you left: they are your best proof."}
+    ],
+    [
+     {"x": "Mag de huur zomaar omhoog?", "en": "Can the rent just go up?"},
+     {"x": "Mijn verhuurder schrijft dat mijn huur vanaf 1 juli met tien procent omhooggaat. Mag dat? Nadia (41), Arnhem", "en": "My landlord writes that my rent is going up by ten per cent from 1 July. Is that allowed? Nadia (41), Arnhem"},
+     {"x": "Niet zomaar. Meestal mag de huur één keer per jaar omhoog, en voor de meeste woningen stelt de overheid elk jaar vast hoeveel dat maximaal mag zijn.", "en": "Not just like that. The rent may usually go up once a year, and for most homes the government sets each year how much it may be at most."},
+     {"x": "Tien procent is in de meeste gevallen meer dan het maximum.", "en": "Ten per cent is in most cases more than the maximum."},
+     {"x": "Vraag de verhuurder ook hoe hij aan dat percentage komt.", "en": "Also ask the landlord how he arrives at that percentage."},
+     {"x": "Bent u het niet eens met de verhoging, laat dat de verhuurder dan op tijd en schriftelijk weten.", "en": "If you don't agree with the increase, let the landlord know in time and in writing."},
+     {"x": "Komt u er samen niet uit, dan kan bij een sociale huurwoning de Huurcommissie een uitspraak doen.", "en": "If you can't settle it between you, the rent tribunal can give a ruling in the case of a social rented home."}
+    ],
+    [
+     {"x": "Mijn kamer is verkocht. Moet ik eruit?", "en": "My room has been sold. Do I have to leave?"},
+     {"x": "Het huis waarin ik een kamer huur, is verkocht.", "en": "The house in which I rent a room has been sold."},
+     {"x": "De nieuwe eigenaar wil er zelf gaan wonen en zegt dat ik over een maand weg moet.", "en": "The new owner wants to live there himself and says I must leave in a month."},
+     {"x": "Ik heb geen idee waar ik zo snel iets anders moet vinden.", "en": "I've no idea where I'll find something else so quickly."},
+     {"x": "Ik woon er al vier jaar en ik heb altijd op tijd betaald. Klopt dit? Thomas (29), Deventer", "en": "I've lived there for four years and always paid on time. Is this right? Thomas (29), Deventer"}
+    ],
+    [
+     {"x": "Nee. In het Nederlandse recht geldt de regel 'koop breekt geen huur'.", "en": "No. In Dutch law the rule is 'sale does not break a tenancy'."},
+     {"x": "Uw huurcontract gaat gewoon door met de nieuwe eigenaar, met dezelfde huur en dezelfde afspraken.", "en": "Your tenancy simply carries on with the new owner, with the same rent and the same terms."},
+     {"x": "Daarnaast heeft u huurbescherming: een verhuurder kan het contract alleen opzeggen om redenen die in de wet staan, en als u niet akkoord gaat, beslist de rechter.", "en": "You also have rent protection: a landlord can only end the contract for reasons given in the law, and if you don't agree, a judge decides."},
+     {"x": "Dat de eigenaar er zelf wil wonen, kan zo'n reden zijn, maar alleen als hij de kamer dringend nodig heeft.", "en": "The owner wanting to live there himself can be such a reason, but only if he urgently needs the room."},
+     {"x": "Woont de eigenaar zelf ook in het huis, dan gelden er soms andere regels; vraag dan advies.", "en": "If the owner lives in the house too, other rules sometimes apply; in that case, get advice."},
+     {"x": "Een maand is in elk geval veel te kort. Blijf dus rustig wonen en ga niet zomaar weg.", "en": "A month is far too short in any case. So stay put calmly and don't just leave."}
+    ],
+    [
+     {"x": "Wat kunt u in alle gevallen doen?", "en": "What can you do in every case?"},
+     {"x": "Leg alles schriftelijk vast, bewaar kopieën en maak foto's van de woning als u erin trekt en als u vertrekt.", "en": "Put everything in writing, keep copies and take photos of the home when you move in and when you leave."},
+     {"x": "Vraag gratis advies bij het Juridisch Loket, en probeer eerst samen een oplossing te vinden, eventueel met een bemiddelaar.", "en": "Ask for free advice at the Juridisch Loket, and first try to find a solution together, with a mediator if need be."},
+     {"x": "Een rechtszaak kost tijd, geld en vaak ook een goede verhouding.", "en": "A court case costs time, money and often a good relationship too."},
+     {"x": "In de praktijk komt het zelden zover: de meeste zaken die ik zie, eindigen met een goede brief.", "en": "In practice it rarely gets that far: most cases I see end with a good letter."}
+    ]
+   ],
+   "questions": [
+    {"q": "In welke alinea staat dat een huurder niet hoeft te betalen voor een oude vloer?", "en": "In which paragraph does it say that a tenant doesn't have to pay for an old floor?", "options": ["Alinea 2", "Alinea 4", "Alinea 3", "Alinea 6"], "optionsEn": ["Paragraph 2", "Paragraph 4", "Paragraph 3", "Paragraph 6"], "answer": 2},
+    {"q": "In welke alinea legt de advocaat uit dat een nieuwe eigenaar het huurcontract moet overnemen?", "en": "In which paragraph does the lawyer explain that a new owner has to take over the tenancy?", "options": ["Alinea 6", "Alinea 5", "Alinea 1", "Alinea 7"], "optionsEn": ["Paragraph 6", "Paragraph 5", "Paragraph 1", "Paragraph 7"], "answer": 0},
+    {"q": "Welke alinea past het best bij de titel \"Eerst praten, dan pas de rechter\"?", "en": "Which paragraph best fits the title \"Talk first, court later\"?", "options": ["Alinea 3", "Alinea 4", "Alinea 6", "Alinea 7"], "optionsEn": ["Paragraph 3", "Paragraph 4", "Paragraph 6", "Paragraph 7"], "answer": 3},
+    {"q": "Welke zin past op plek A?", "en": "Which sentence fits in gap A?", "options": ["Mits u de kamer in goede staat heeft opgeleverd, krijgt u het hele bedrag terug.", "Wie een huis koopt, moet in de meeste gevallen ook overdrachtsbelasting betalen.", "Die heeft bij mijn vertrek niet eens naar de kamer gekeken.", "Pas daarna is het tijd voor de rechter."], "optionsEn": ["Provided that you handed the room back in good condition, you get the whole amount back.", "Anyone who buys a house usually has to pay transfer tax as well.", "He didn't even look at the room when I left.", "Only after that is it time for the court."], "answer": 2},
+    {"q": "Welke zin past op plek B?", "en": "Which sentence fits in gap B?", "options": ["Mits u de kamer in goede staat heeft opgeleverd, krijgt u het hele bedrag terug.", "Pas daarna is het tijd voor de rechter.", "Die heeft bij mijn vertrek niet eens naar de kamer gekeken.", "Wie een huis koopt, moet in de meeste gevallen ook overdrachtsbelasting betalen."], "optionsEn": ["Provided that you handed the room back in good condition, you get the whole amount back.", "Only after that is it time for the court.", "He didn't even look at the room when I left.", "Anyone who buys a house usually has to pay transfer tax as well."], "answer": 0},
+    {"q": "Welke zin past op plek C?", "en": "Which sentence fits in gap C?", "options": ["Die heeft bij mijn vertrek niet eens naar de kamer gekeken.", "Wie een huis koopt, moet in de meeste gevallen ook overdrachtsbelasting betalen.", "Mits u de kamer in goede staat heeft opgeleverd, krijgt u het hele bedrag terug.", "Pas daarna is het tijd voor de rechter."], "optionsEn": ["He didn't even look at the room when I left.", "Anyone who buys a house usually has to pay transfer tax as well.", "Provided that you handed the room back in good condition, you get the whole amount back.", "Only after that is it time for the court."], "answer": 3},
+    {"q": "Hoe hoog is de borg van Joris?", "en": "How much is Joris's deposit?", "options": ["300 euro", "900 euro", "1.200 euro", "90 euro"], "optionsEn": ["300 euros", "900 euros", "1,200 euros", "90 euros"], "answer": 1},
+    {"q": "Waarom schrijft Sophie Dijkman deze rubriek?", "en": "Why does Sophie Dijkman write this column?", "options": ["om lezers hun rechten uit te leggen", "om reclame te maken voor haar kantoor", "om verhuurders te verdedigen", "om huurders aan te raden een huis te kopen"], "optionsEn": ["to explain readers' rights to them", "to advertise her office", "to defend landlords", "to advise tenants to buy a house"], "answer": 0},
+    {"q": "Wat denkt de advocaat waarschijnlijk over de meeste verhuurders? Ze zegt het niet letterlijk.", "en": "What does the lawyer probably think about most landlords? She doesn't say it in so many words.", "options": ["Ze winnen meestal als het tot een rechtszaak komt.", "Ze reageren nooit op brieven.", "Ze geven toe voordat het een rechtszaak wordt.", "Ze vragen te weinig borg."], "optionsEn": ["They usually win if it comes to a court case.", "They never answer letters.", "They give in before it becomes a court case.", "They ask too little deposit."], "answer": 2},
+    {"q": "Welk woord in de tekst betekent \"wat er met dingen gebeurt als je ze lang normaal gebruikt\"?", "en": "Which word in the text means \"what happens to things when you use them normally for a long time\"?", "options": ["de schade", "de slijtage", "de borg", "de huurbescherming"], "optionsEn": ["de schade", "de slijtage", "de borg", "de huurbescherming"], "answer": 1}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-05-h1",
+   "title": "Your money, your rights: a phone-in",
+   "band": "B2",
+   "kind": "discussion",
+   "once": true,
+   "speakersNote": "a consumer programme on local radio: the presenter, a caller and a lawyer in the studio",
+   "gloss": [
+    {"x": "aan de lijn", "en": "on the line"},
+    {"x": "lappen", "en": "to clean (windows)"},
+    {"x": "het gaatje (gaatjes)", "en": "small hole"},
+    {"x": "dichtmaken (maakte dicht)", "en": "to fill, to close"},
+    {"x": "het griffierecht", "en": "court fee"},
+    {"x": "ermee wegkomen", "en": "to get away with it"},
+    {"x": "het is hoog tijd", "en": "it's high time"},
+    {"x": "aftrekken (trok af)", "en": "to deduct"},
+    {"x": "lastig", "en": "difficult, awkward"},
+    {"x": "het opleverrapport", "en": "check-out report (signed when you leave a home)"},
+    {"x": "opzoeken (zocht op)", "en": "to look up, to dig out"}
+   ],
+   "paras": [
+    [
+     {"x": "Goedemiddag, u luistert naar Uw geld, uw recht. Vandaag gaat het over de borg.", "en": "Good afternoon, you're listening to Your Money, Your Rights. Today it's about deposits.", "s": "Presentator"},
+     {"x": "Aan de lijn hebben we Kim, en in de studio zit advocaat Marcel Lammers. Kim, wat is er gebeurd?", "en": "On the line we have Kim, and in the studio is the lawyer Marcel Lammers. Kim, what happened?", "s": "Presentator"}
+    ],
+    [
+     {"x": "Nou, ik heb drie jaar een appartement gehuurd in Apeldoorn. In augustus ben ik verhuisd, en ik heb alles netjes achtergelaten. Ik heb zelfs de ramen gelapt.", "en": "Well, I rented a flat in Apeldoorn for three years. In August I moved, and I left everything tidy. I even cleaned the windows.", "s": "Kim"},
+     {"x": "Maar mijn verhuurder houdt mijn hele borg, 1.700 euro. Hij zegt dat er gaten in de muur zitten.", "en": "But my landlord is keeping my whole deposit, 1,700 euros. He says there are holes in the wall.", "s": "Kim"},
+     {"x": "Mag ik even iets vragen? Zaten die gaten er al toen u er kwam wonen?", "en": "May I just ask something? Were those holes there when you moved in?", "s": "Marcel"},
+     {"x": "Nee, die zijn van mij, van schilderijen. Maar het zijn vier kleine gaatjes, en ik heb ze dichtgemaakt, en...", "en": "No, they're mine, from pictures. But they're four small holes, and I filled them, and...", "s": "Kim"},
+     {"x": "Dat is belangrijk. Kleine gaatjes van schilderijen horen bij normaal gebruik. Daar mag een verhuurder geen geld voor houden.", "en": "That's important. Small holes from pictures are part of normal use. A landlord may not keep money for that.", "s": "Marcel"}
+    ],
+    [
+     {"x": "Dus Kim krijgt haar geld gewoon terug?", "en": "So Kim simply gets her money back?", "s": "Presentator"},
+     {"x": "Wacht even, ik was nog niet klaar. Eerst stuurt Kim een brief met een termijn van twee weken.", "en": "Just a moment, I hadn't finished. First Kim sends a letter with a deadline of two weeks.", "s": "Marcel"},
+     {"x": "Zodra die termijn voorbij is zonder dat er geld is, kan ze naar de kantonrechter.", "en": "As soon as that deadline has passed without any money, she can go to the district judge.", "s": "Marcel"},
+     {"x": "Maar dat kost toch heel veel geld? Een advocaat en zo...", "en": "But that costs a lot of money, doesn't it? A lawyer and all that...", "s": "Kim"},
+     {"x": "Nee, bij de kantonrechter heeft u geen advocaat nodig. U betaalt wel griffierecht, maar dat krijgt u terug, mits de rechter u gelijk geeft.", "en": "No, you don't need a lawyer at the district court. You do pay a court fee, but you get it back, provided that the judge finds in your favour.", "s": "Marcel"},
+     {"x": "En als hij zegt dat de hele muur geverfd moest worden?", "en": "And if he says the whole wall had to be painted?", "s": "Kim"},
+     {"x": "Heeft hij foto's van die muur? Een rekening van de schilder? Zonder bewijs komt hij er niet mee weg.", "en": "Does he have photos of that wall? A bill from the painter? Without proof he won't get away with it.", "s": "Marcel"}
+    ],
+    [
+     {"x": "Marcel, nog één ding: hoe lang mag een verhuurder wachten met terugbetalen?", "en": "Marcel, one more thing: how long may a landlord wait before paying back?", "s": "Presentator"},
+     {"x": "Twee weken na het einde van de huur, of een maand als hij kosten wil aftrekken. En Kim wacht nu al drie maanden.", "en": "Two weeks after the end of the tenancy, or a month if he wants to deduct costs. And Kim has already been waiting three months.", "s": "Marcel"},
+     {"x": "Drie en een halve.", "en": "Three and a half.", "s": "Kim"},
+     {"x": "Dan is het hoog tijd. O, en Kim, één uitzondering. Heeft u bij uw vertrek een opleverrapport getekend?", "en": "Then it's high time. Oh, and Kim, one exception. Did you sign a check-out report when you left?", "s": "Marcel"},
+     {"x": "Eh, ja. Daar stond iets over de muur, denk ik.", "en": "Er, yes. There was something about the wall in it, I think.", "s": "Kim"},
+     {"x": "Dan wordt het lastiger. Wat u heeft getekend, geldt, tenzij u kunt laten zien dat het niet klopte. Zoek dat papier dus eerst op, voordat u de brief stuurt.", "en": "Then it gets harder. What you signed counts, unless you can show that it wasn't right. So dig out that paper first, before you send the letter.", "s": "Marcel"}
+    ],
+    [
+     {"x": "Kim, succes. Na het nieuws: wat doet u als uw nieuwe bank niet wordt bezorgd?", "en": "Kim, good luck. After the news: what do you do if your new sofa isn't delivered?", "s": "Presentator"}
+    ]
+   ],
+   "questions": [
+    {"q": "Hoe lang woonde Kim in het appartement?", "en": "How long did Kim live in the flat?", "options": ["één jaar", "drie jaar", "drie maanden"], "optionsEn": ["one year", "three years", "three months"], "answer": 1},
+    {"q": "Waarom houdt de verhuurder de borg?", "en": "Why is the landlord keeping the deposit?", "options": ["Kim heeft de huur niet betaald.", "Er zitten gaten in de muur.", "De ramen waren vies."], "optionsEn": ["Kim didn't pay the rent.", "There are holes in the wall.", "The windows were dirty."], "answer": 1},
+    {"q": "Hoe hoog is de borg van Kim? Typ het bedrag.", "en": "How much is Kim's deposit? Type the amount.", "accept": ["1.700 euro", "1700 euro", "€1.700", "€ 1.700", "1.700", "1700", "€1700", "zeventienhonderd euro"]},
+    {"q": "Wat moet Kim eerst doen, volgens de advocaat?", "en": "According to the lawyer, what must Kim do first?", "options": ["zonder brief meteen een zaak beginnen bij de kantonrechter", "een brief sturen met een termijn van twee weken", "een advocaat zoeken"], "optionsEn": ["start a case at the district court straight away, without a letter", "send a letter with a two-week deadline", "find a lawyer"], "answer": 1},
+    {"q": "Wanneer krijgt Kim het griffierecht terug?", "en": "When does Kim get the court fee back?", "options": ["altijd, ook als ze de zaak verliest", "als de rechter haar gelijk geeft", "nooit"], "optionsEn": ["always, even if she loses the case", "if the judge finds in her favour", "never"], "answer": 1},
+    {"q": "Hoe lang wacht Kim al op haar geld?", "en": "How long has Kim been waiting for her money?", "options": ["twee maanden en twee weken", "drie maanden", "drie en een halve maand"], "optionsEn": ["two months and two weeks", "three months", "three and a half months"], "answer": 2},
+    {"q": "Klopt het dat Kim een advocaat nodig heeft bij de kantonrechter?", "en": "Is it true that Kim needs a lawyer at the district court?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 1},
+    {"q": "Waarom wordt het misschien lastiger voor Kim?", "en": "Why might it get harder for Kim?", "options": ["Ze heeft bij haar vertrek geen foto's van de muur gemaakt.", "Ze tekende een rapport dat iets over de muur zegt.", "Haar verhuurder heeft een advocaat."], "optionsEn": ["She didn't take any photos of the wall when she left.", "She signed a report that says something about the wall.", "Her landlord has a lawyer."], "answer": 1}
+   ]
+  },
+  {
+   "id": "b2-05-h2",
+   "title": "The six o'clock news",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "the news on local radio, read by a newsreader",
+   "gloss": [
+    {"x": "wijken (week, is geweken)", "en": "to make way"},
+    {"x": "het dorpshuis", "en": "village hall"},
+    {"x": "de inloopmiddag", "en": "drop-in afternoon"},
+    {"x": "naar verwachting", "en": "it is expected"},
+    {"x": "bewijzen (bewees)", "en": "to prove"},
+
+    {"x": "onder meer", "en": "among other things"},
+    {"x": "bepalen", "en": "to rule, to decide"},
+    {"x": "de binnenstad", "en": "town centre"},
+    {"x": "in totaal", "en": "in all"},
+    {"x": "doorzetten (zette door)", "en": "to keep going, to persist"},
+    {"x": "vermist", "en": "missing"},
+    {"x": "het dier", "en": "animal"},
+    {"x": "de penning", "en": "tag (on a collar)"},
+    {"x": "de halsband", "en": "collar"},
+    {"x": "naar verluidt", "en": "reportedly"},
+    {"x": "terugvinden (vond terug)", "en": "to find (something lost)"},
+    {"x": "flink", "en": "considerable, big"}
+   ],
+   "paras": [
+    [
+     {"x": "Het is zes uur. Hier is het nieuws.", "en": "It's six o'clock. Here is the news.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "Het ontwerpbesluit voor de nevengeul in de uiterwaarden tegenover Zutphen ligt sinds vandaag ter inzage, meldt het waterschap.", "en": "The draft decision for the side channel in the river meadows opposite Zutphen has been open for inspection since today, the water board reports.", "s": "Nieuwslezer"},
+     {"x": "Bewoners en andere belanghebbenden hebben zes weken de tijd om een zienswijze in te dienen.", "en": "Residents and other interested parties have six weeks to submit a written view.", "s": "Nieuwslezer"},
+     {"x": "Volgens het waterschap moet de geul het waterpeil bij Zutphen bij hoogwater met enkele centimeters verlagen.", "en": "According to the water board, the channel should lower the water level at Zutphen by a few centimetres at high water.", "s": "Nieuwslezer"},
+     {"x": "Voor de geul moeten onder meer een woonhuis, een deel van een boerderij en een rij oude knotwilgen wijken.", "en": "Among other things, a house, part of a farm and a row of old pollard willows will have to make way for the channel.", "s": "Nieuwslezer"},
+     {"x": "Het algemeen bestuur van het waterschap neemt naar verwachting in het voorjaar een besluit.", "en": "The general board of the water board is expected to take a decision in the spring.", "s": "Nieuwslezer"},
+     {"x": "Op dinsdag 30 november kunnen bewoners hun vragen stellen op een inloopmiddag in het dorpshuis.", "en": "On Tuesday 30 November residents can ask their questions at a drop-in afternoon in the village hall.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "De kantonrechter heeft bepaald dat een verhuurder in Deventer de borg van acht studenten volledig moet terugbetalen.", "en": "The district judge has ruled that a landlord in Deventer must pay back the deposits of eight students in full.", "s": "Nieuwslezer"},
+     {"x": "De studenten huurden samen een huis aan de rand van de binnenstad en vertrokken deze zomer.", "en": "The students rented a house together on the edge of the town centre and left this summer.", "s": "Nieuwslezer"},
+     {"x": "De verhuurder hield de borg van in totaal ruim 9.000 euro, omdat het huis volgens hem vies was.", "en": "The landlord kept the deposits, over 9,000 euros in all, because in his view the house was dirty.", "s": "Nieuwslezer"},
+     {"x": "Volgens de uitspraak kon hij dat niet bewijzen. De studenten hadden bij hun vertrek foto's van elke kamer gemaakt.", "en": "According to the ruling he couldn't prove that. The students had taken photos of every room when they left.", "s": "Nieuwslezer"},
+     {"x": "De verhuurder moet ook de kosten van de rechtszaak betalen.", "en": "The landlord must also pay the costs of the case.", "s": "Nieuwslezer"},
+     {"x": "Hij moet het geld binnen twee weken overmaken.", "en": "He must transfer the money within two weeks.", "s": "Nieuwslezer"},
+     {"x": "Een van de studenten laat weten dat ze blij zijn dat ze hebben doorgezet.", "en": "One of the students says they're glad they kept going.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "In Olst is een hond teruggevonden die al een week werd vermist.", "en": "In Olst a dog that had been missing for a week has been found.", "s": "Nieuwslezer"},
+     {"x": "Een fietser zag het dier gistermiddag op de dijk langs de IJssel en bracht het naar het adres op de penning aan de halsband.", "en": "A cyclist saw the animal yesterday afternoon on the dyke along the IJssel and took it to the address on the tag on its collar.", "s": "Nieuwslezer"},
+     {"x": "Naar verluidt was de hond in goede gezondheid, al had hij flinke honger.", "en": "The dog was reportedly in good health, although it was very hungry.", "s": "Nieuwslezer"},
+     {"x": "Op de posters die nog in de hele omgeving hangen, stond het telefoonnummer van de eigenaar.", "en": "The owner's phone number was on the posters that are still up all over the area.", "s": "Nieuwslezer"},
+     {"x": "De eigenaar wil de fietser bedanken met een taart.", "en": "The owner wants to thank the cyclist with a cake.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "Dan het weer. Vannacht kan het op enkele plaatsen licht vriezen. Morgen is het droog en zonnig, bij zeven graden.", "en": "Then the weather. Tonight there may be a light frost in places. Tomorrow will be dry and sunny, at seven degrees.", "s": "Nieuwslezer"}
+    ]
+   ],
+   "questions": [
+    {"q": "Hoe lang hebben bewoners de tijd voor een zienswijze?", "en": "How long do residents have for a written view?", "options": ["twee weken", "zes weken", "zes maanden"], "optionsEn": ["two weeks", "six weeks", "six months"], "answer": 1},
+    {"q": "Wat moet er volgens het waterschap lager worden?", "en": "What should get lower, according to the water board?", "options": ["de huur van de woningen in de uiterwaarden", "het waterpeil bij hoogwater", "de dijk"], "optionsEn": ["the rent of the homes in the floodplains", "the water level at high water", "the dyke"], "answer": 1},
+    {"q": "Wat moet er voor de geul wijken?", "en": "What has to make way for the channel?", "options": ["een basisschool en een sportveld", "een woonhuis en oude knotwilgen", "een brug"], "optionsEn": ["a primary school and a sports field", "a house and old pollard willows", "a bridge"], "answer": 1},
+    {"q": "Wat moet de verhuurder van de studenten doen?", "en": "What must the students' landlord do?", "options": ["de helft van de borg terugbetalen", "de hele borg terugbetalen", "het huis laten schoonmaken"], "optionsEn": ["pay back half the deposit", "pay back the whole deposit", "have the house cleaned"], "answer": 1},
+    {"q": "Wat kun je afleiden over het huis van de studenten? Het wordt niet letterlijk gezegd.", "en": "What can you infer about the students' house? It isn't said in so many words.", "options": ["Ze hadden het netjes achtergelaten.", "Het was erg vies en er was veel kapot.", "Ze wonen er nog."], "optionsEn": ["They had left it tidy.", "It was very dirty and a lot was broken.", "They still live there."], "answer": 0},
+    {"q": "Waar vond de fietser de hond?", "en": "Where did the cyclist find the dog?", "options": ["in een bos", "op de dijk langs de IJssel", "in de binnenstad van Deventer"], "optionsEn": ["in a wood", "on the dyke along the IJssel", "in Deventer town centre"], "answer": 1},
+    {"q": "Wat kun je afleiden over de eigenaar van de hond? Het wordt niet letterlijk gezegd.", "en": "What can you infer about the dog's owner? It isn't said in so many words.", "options": ["Die had overal naar de hond gezocht.", "Die wilde de hond helemaal niet meer terug.", "Die woont op de dijk."], "optionsEn": ["They had searched everywhere for the dog.", "They didn't want the dog back at all.", "They live on the dyke."], "answer": 0},
+    {"q": "Hoe wordt het weer morgen?", "en": "What will the weather be like tomorrow?", "options": ["regen en harde wind", "droog en zonnig", "sneeuw"], "optionsEn": ["rain and strong wind", "dry and sunny", "snow"], "answer": 1}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-05-d1",
+   "title": "Conditions and exceptions",
+   "lines": [
+    {"x": "Tenzij u binnen zes weken reageert, wordt het besluit definitief.", "en": "Unless you respond within six weeks, the decision becomes final."},
+    {"x": "Zodra de stukken binnen zijn, doet de rechter uitspraak.", "en": "As soon as the papers are in, the judge will give judgment."},
+    {"x": "U krijgt de borg terug, mits de kamer schoon is.", "en": "You get the deposit back, provided that the room is clean."},
+    {"x": "Aangezien u niet heeft gereageerd, gaan wij ervan uit dat u akkoord bent.", "en": "As you have not replied, we assume that you agree."},
+    {"x": "Nu het ontwerp ter inzage ligt, kan iedereen een zienswijze indienen.", "en": "Now that the draft is open for inspection, anyone can submit a written view."},
+    {"x": "Zolang de procedure loopt, mag er niets worden gebouwd.", "en": "As long as the procedure is running, nothing may be built."},
+    {"x": "De dijk wordt verlegd, opdat de rivier meer ruimte krijgt.", "en": "The dyke is being moved so that the river gets more room."},
+    {"x": "Ik maak bezwaar tegen het besluit van de gemeente.", "en": "I object to the gemeente's decision."},
+    {"x": "Koop breekt geen huur: het contract loopt gewoon door.", "en": "A sale doesn't break a tenancy: the contract simply carries on."},
+    {"x": "Ze hebben het geschil met een schikking opgelost.", "en": "They settled the dispute."},
+    {"x": "Haar bezwaar is gegrond verklaard, dus ze krijgt gelijk.", "en": "Her objection has been declared well-founded, so she has been proved right."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-05-tr1",
+   "title": "Kees writes to the water board",
+   "intro": "Kees's written view to the water board. Say u. De nevengeul: the side channel. Onderzoeken: to investigate.",
+   "lines": [
+    {"en": "Dear Board,", "x": "Geacht bestuur,", "alts": ["Geacht dagelijks bestuur,", "Geachte leden van het bestuur,", "Geachte heer, mevrouw,"]},
+    {"en": "I am the owner of the house by the river, opposite Zutphen.", "x": "Ik ben de eigenaar van het huis aan de rivier, tegenover Zutphen.", "alts": ["Ik ben eigenaar van het huis aan de rivier, tegenover Zutphen.", "Ik ben de eigenaar van het huis aan de rivier tegenover Zutphen.", "Ik ben eigenaar van het huis aan de rivier tegenover Zutphen.", "Ik ben de eigenaar van het huis bij de rivier, tegenover Zutphen.", "Ik ben eigenaar van het huis bij de rivier, tegenover Zutphen.", "Ik ben de eigenaar van het huis aan de IJssel, tegenover Zutphen."]},
+    {"en": "I have no objection to a side channel as such, provided that the other routes are investigated first.", "x": "Ik heb geen bezwaar tegen een nevengeul als zodanig, mits de andere routes eerst worden onderzocht.", "alts": ["Ik heb geen bezwaar tegen een nevengeul als zodanig, mits de andere routes eerst onderzocht worden.", "Ik heb geen bezwaar tegen een nevengeul als zodanig, mits eerst de andere routes worden onderzocht.", "Ik heb geen bezwaar tegen een nevengeul als zodanig, mits eerst de andere routes onderzocht worden.", "Ik maak geen bezwaar tegen een nevengeul als zodanig, mits de andere routes eerst worden onderzocht.", "Ik maak geen bezwaar tegen een nevengeul als zodanig, mits de andere routes eerst onderzocht worden.", "Ik maak geen bezwaar tegen een nevengeul als zodanig, mits eerst de andere routes worden onderzocht.", "Tegen een nevengeul als zodanig heb ik geen bezwaar, mits de andere routes eerst worden onderzocht.", "Tegen een nevengeul als zodanig heb ik geen bezwaar, mits eerst de andere routes worden onderzocht."]},
+    {"en": "Unless that happens, I ask you not to take a decision.", "x": "Tenzij dat gebeurt, verzoek ik u geen besluit te nemen.", "alts": ["Tenzij dat gebeurt, verzoek ik u om geen besluit te nemen.", "Tenzij dat gebeurt, vraag ik u geen besluit te nemen.", "Tenzij dat gebeurt, vraag ik u om geen besluit te nemen.", "Ik verzoek u geen besluit te nemen, tenzij dat gebeurt.", "Ik vraag u geen besluit te nemen, tenzij dat gebeurt.", "Ik verzoek u om geen besluit te nemen, tenzij dat gebeurt."]},
+    {"en": "I would like to be heard.", "x": "Ik wil graag worden gehoord.", "alts": ["Ik wil graag gehoord worden.", "Ik zou graag worden gehoord.", "Ik zou graag gehoord worden.", "Graag word ik gehoord."]},
+    {"en": "Yours faithfully, K. Dekker", "x": "Met vriendelijke groet, K. Dekker", "alts": ["Hoogachtend, K. Dekker", "Met vriendelijke groeten, K. Dekker"]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-05-b1",
+   "title": "My deposit",
+   "sents": [
+    {"x": "Mijn verhuurder heeft mijn borg nog niet terugbetaald, hoewel ik de kamer in goede staat heb opgeleverd.", "en": "My landlord hasn't paid back my deposit yet, although I handed the room back in good condition."},
+    {"x": "Ik heb hem twee keer gemaild, maar hij reageert niet.", "en": "I've emailed him twice, but he doesn't respond."},
+    {"x": "Daarom heb ik hem vandaag een brief gestuurd.", "en": "That's why I sent him a letter today."},
+    {"x": "Tenzij hij binnen twee weken betaalt, stap ik naar de kantonrechter.", "en": "Unless he pays within two weeks, I'll go to the district judge."},
+    {"x": "Zolang hij niet antwoordt, blijf ik schrijven.", "en": "As long as he doesn't answer, I'll keep writing."},
+    {"x": "Ik heb alles op papier, en ik heb foto's van elke muur.", "en": "I have everything on paper, and I have photos of every wall."},
+    {"x": "Volgens het Juridisch Loket heb ik een sterke zaak.", "en": "According to the Juridisch Loket I have a strong case."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-05-sc1",
+   "title": "Ringing your old landlord",
+   "brief": "You moved out of a room in Utrecht in August, and your landlord, meneer Hoving, still has your deposit of €800. Ring him. Say u.",
+   "turns": [
+    {"npc": "Met Hoving.", "npcEn": "Hoving speaking.", "intent": "Give your name, say you rented his room until August, and say you're ringing about your deposit.", "accept": ["Goedemiddag, met Sam. Ik heb tot augustus uw kamer gehuurd. Ik bel over mijn borg.", "Goedemiddag meneer Hoving. Ik heb tot augustus een kamer van u gehuurd, en ik bel over de borg.", "Dag meneer Hoving, u spreekt met Sam. Ik huurde tot augustus uw kamer. Het gaat over mijn borg."], "free": true, "require": [
+     {"label": "the deposit: de borg", "type": "regex", "pattern": "borg"},
+     {"label": "the room until August", "type": "regex", "pattern": "augustus|kamer"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Ah ja. Die borg houd ik, want de muren waren vies. Ik heb ze moeten laten schilderen.", "npcEn": "Ah yes. I'm keeping that deposit, because the walls were dirty. I had to have them painted.", "intent": "Say you handed the room back clean, and ask for proof and a list of the costs.", "accept": ["Dat begrijp ik niet. Ik heb de kamer schoon opgeleverd. Kunt u me bewijs en een lijst van de kosten sturen?", "Maar ik heb de kamer in goede staat opgeleverd. Heeft u foto's en een rekening van de schilder?", "De kamer was schoon toen ik vertrok. Mag ik het bewijs en een overzicht van de kosten zien?"], "free": true, "require": [
+     {"label": "the room was clean: schoon, netjes, in goede staat", "type": "regex", "pattern": "schoon|netjes|goede staat"},
+     {"label": "proof or a list: bewijs, foto's, rekening, lijst", "type": "regex", "pattern": "bewijs|foto|rekening|factuur|lijst|overzicht"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Een lijst? Die heb ik niet. Ik weet toch wel wat een schilder kost.", "npcEn": "A list? I haven't got one. I know perfectly well what a painter costs.", "intent": "Say that without proof he may not keep the deposit, and that the law gives him two weeks to pay it back.", "accept": ["Zonder bewijs mag u de borg niet houden. Volgens de wet moet u hem binnen twee weken terugbetalen.", "Zonder bewijs mag u niets van de borg houden, en de wet geeft u twee weken om te betalen.", "Zonder bewijs mag dat niet. U had de borg volgens de wet binnen twee weken moeten terugbetalen."], "free": true, "require": [
+     {"label": "without proof: zonder bewijs", "type": "regex", "pattern": "zonder|bewijs"},
+     {"label": "the law, two weeks: de wet, twee weken", "type": "regex", "pattern": "wet|twee weken|veertien dagen|termijn"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Goed, goed. Ik wil best de helft terugbetalen. Vierhonderd euro.", "npcEn": "All right, all right. I'm willing to pay back half. Four hundred euros.", "intent": "Say half is not enough. Offer to accept €700, because one wall did have a few marks.", "accept": ["De helft is niet genoeg. Ik wil zevenhonderd euro, want op één muur zaten wel een paar vlekken.", "Dat is te weinig. Ik ga akkoord met 700 euro, omdat er op één muur een paar vlekken zaten.", "Nee, de helft is te weinig. Zevenhonderd euro vind ik redelijk: één muur had inderdaad een paar vlekken."], "free": true, "require": [
+     {"label": "not enough: niet genoeg, te weinig", "type": "regex", "pattern": "niet genoeg|te weinig|te laag|niet akkoord|\\bnee\\b"},
+     {"label": "the amount: 700, zevenhonderd", "type": "regex", "pattern": "\\b700\\b|zevenhonderd"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Zevenhonderd? Hm. Zeshonderd, en dan zijn we klaar.", "npcEn": "Seven hundred? Hm. Six hundred, and then we're done.", "intent": "Meet him in the middle at €650, and ask when he will transfer it.", "accept": ["Laten we zeggen zeshonderdvijftig. Wanneer maakt u het over?", "Zeshonderdvijftig euro, dan zijn we het eens. Wanneer staat het op mijn rekening?", "Kunnen we 650 euro afspreken? En wanneer maakt u het geld over?"], "free": true, "require": [
+     {"label": "the amount: 650, zeshonderdvijftig", "type": "regex", "pattern": "\\b650\\b|zeshonderdvijftig"},
+     {"label": "ask when: wanneer", "type": "regex", "pattern": "wanneer|welke dag|datum"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Akkoord, zeshonderdvijftig. Ik maak het volgende week wel een keer over.", "npcEn": "Agreed, six hundred and fifty. I'll transfer it some time next week.", "intent": "Ask for a firm date: by Friday 10 December at the latest.", "accept": ["Ik wil graag een vaste datum: uiterlijk vrijdag 10 december.", "Kunt u het uiterlijk vrijdag 10 december overmaken?", "Graag uiterlijk vrijdag 10 december, anders stap ik alsnog naar de rechter."], "free": true, "require": [
+     {"label": "the date: vrijdag 10 december", "type": "regex", "pattern": "10 december|tien december|vrijdag"},
+     {"label": "at the latest: uiterlijk, voor", "type": "regex", "pattern": "uiterlijk|\\bvoor\\b|vaste datum|op vrijdag"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Vrijdag 10 december, goed. Wat was uw rekeningnummer ook alweer? Ik heb het niet goed verstaan.", "npcEn": "Friday 10 December, fine. What was your account number again? I didn't catch it properly.", "intent": "Give your account number again, slowly: NL44 BANK 0123 4567 89.", "accept": ["Natuurlijk. Mijn rekeningnummer is NL44 BANK 0123 4567 89.", "Ik herhaal het langzaam: NL44 BANK 0123 4567 89.", "Het is NL44 BANK 0123 4567 89. Zal ik het ook even mailen?"], "free": true, "require": [
+     {"label": "the number: NL44 BANK 0123 4567 89", "type": "regex", "pattern": "NL\\s*44|0123"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Ik heb het. Dan is het rond.", "npcEn": "Got it. Then that's settled.", "intent": "Thank him, and say you'll send an email to confirm what you agreed.", "accept": ["Dank u wel. Ik stuur u vandaag een e-mail om de afspraak te bevestigen.", "Bedankt. Ik zet de afspraak nog even in een mail naar u.", "Dank u. Ik bevestig het vanavond per e-mail."], "free": true, "require": [
+     {"label": "thanks: dank u, bedankt", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "confirm by email: mail, bevestigen", "type": "regex", "pattern": "mail|bevestig|schriftelijk|op papier"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-05-k1",
+   "title": "Rights and disputes",
+   "brief": "Talk about rights, rules and disputes. Short questions want one or two sentences; Middle ones three to five. Each question says which it is. The two pictures want four or five sentences, and the last task is a prepared talk of 12 to 15 sentences.",
+   "prompts": [
+    {"role": "ask", "en": "Your landlord tells you the rent goes up next month. Ask on what basis. Say u. (Short)", "hints": ["Op basis waarvan ...?", "Mag ik ... zien?"], "model": [
+     {"x": "Op basis waarvan gaat de huur omhoog?", "en": "On what basis is the rent going up?"},
+     {"x": "Mag ik de berekening zien?", "en": "May I see the calculation?"}
+    ]},
+    {"x": "Wat zou jij doen als je je borg niet terugkreeg?", "en": "What would you do if you didn't get your deposit back? (Short)", "s": "Noor", "hints": ["Dan zou ik eerst ...", "Als hij dan nog niet ..., zou ik ..."], "model": [
+     {"x": "Dan zou ik de verhuurder eerst een brief sturen met een datum.", "en": "Then I'd first send the landlord a letter with a date."},
+     {"x": "Als hij dan nog niet betaalde, zou ik naar de kantonrechter stappen.", "en": "If he still didn't pay, I'd go to the district judge."}
+    ]},
+    {"x": "Vertel eens over een conflict met een bedrijf, een verhuurder of een buurman. Hoe is het afgelopen?", "en": "Tell me about a disagreement with a company, a landlord or a neighbour. How did it end? (Middle)", "s": "Daan", "hints": ["Een paar jaar geleden had ik een probleem met ...", "Eerst ..., daarna ...", "Uiteindelijk ..."], "model": [
+     {"x": "Twee jaar geleden had ik een probleem met een webwinkel.", "en": "Two years ago I had a problem with an online shop."},
+     {"x": "Ik had een kast besteld, maar die kwam beschadigd aan, en de winkel wilde hem niet terugnemen.", "en": "I had ordered a cupboard, but it arrived damaged, and the shop wouldn't take it back."},
+     {"x": "Eerst heb ik drie keer gebeld, daarna heb ik een brief met foto's gestuurd.", "en": "First I rang three times, then I sent a letter with photos."},
+     {"x": "Uiteindelijk kreeg ik mijn geld terug, maar het duurde twee maanden.", "en": "In the end I got my money back, but it took two months."}
+    ]},
+    {"x": "Moet iedere bewoner een plan kunnen tegenhouden als zijn huis erdoor verdwijnt? Wat vindt u?", "en": "Should every resident be able to stop a plan if it means their home disappears? What do you think? (Middle)", "s": "Interviewer", "hints": ["Ik begrijp dat ...", "Aan de andere kant ...", "Daarom vind ik dat ..., mits ..."], "model": [
+     {"x": "Ik begrijp dat mensen hun huis niet kwijt willen.", "en": "I understand that people don't want to lose their home."},
+     {"x": "Aan de andere kant kan één bewoner geen plan tegenhouden dat duizenden mensen droog houdt.", "en": "On the other hand, one resident can't stop a plan that keeps thousands of people dry."},
+     {"x": "Daarom vind ik dat de overheid door mag gaan, mits ze eerst goed naar andere oplossingen heeft gekeken.", "en": "So I think the authorities may go ahead, provided that they have first looked properly at other solutions."},
+     {"x": "En de bewoners moeten een eerlijke prijs krijgen.", "en": "And the residents must get a fair price."}
+    ]},
+    {"role": "ask", "en": "You didn't understand what a gegrond objection is. Ask the official to explain. Say u. (Short)", "hints": ["Wat betekent ...?", "Kunt u dat uitleggen?"], "model": [
+     {"x": "Sorry, wat betekent het dat een bezwaar gegrond is?", "en": "Sorry, what does it mean that an objection is well-founded?"},
+     {"x": "Kunt u dat nog een keer uitleggen?", "en": "Could you explain that once more?"}
+    ]},
+    {"x": "Vergelijk de twee plaatjes. Wat zijn de voor- en nadelen van elke manier om een conflict op te lossen, en wat zou u kiezen?", "en": "Picture 1: a courtroom, a judge, two lawyers, a man and a woman on opposite sides. Picture 2: a small room with a round table, two neighbours and a mediator with coffee. Compare them: what are the pros and cons of each way to solve a dispute, and which would you choose?", "s": "Interviewer", "hints": ["In het eerste plaatje ...", "Op het tweede plaatje daarentegen ...", "Het voordeel van ... is dat ...", "Ik zou kiezen voor ..., omdat ..."], "model": [
+     {"x": "In het eerste plaatje zie je een rechtszaal, met een rechter en twee advocaten.", "en": "In the first picture you see a courtroom, with a judge and two lawyers."},
+     {"x": "Het voordeel van de rechter is dat er een duidelijk vonnis komt, ook als de andere partij niet wil praten.", "en": "The advantage of the judge is that there's a clear judgment, even if the other party won't talk."},
+     {"x": "Op het tweede plaatje daarentegen zitten twee buren met een bemiddelaar aan een ronde tafel.", "en": "In the second picture, on the other hand, two neighbours are sitting at a round table with a mediator."},
+     {"x": "Het voordeel van bemiddeling is dat het sneller en goedkoper is, en dat de buren daarna nog met elkaar kunnen praten.", "en": "The advantage of mediation is that it's quicker and cheaper, and that the neighbours can still talk to each other afterwards."},
+     {"x": "Ik zou eerst voor bemiddeling kiezen, tenzij de andere partij helemaal niet wil.", "en": "I'd choose mediation first, unless the other party refuses completely."}
+    ]},
+    {"x": "Uw buurman heeft een aanbouw gebouwd die uw licht wegneemt. Vergelijk de twee mogelijkheden en kies.", "en": "Your neighbour's new extension blocks your light. Option A: go to a lawyer and object formally to the permit. Option B: ask a mediator to help you talk to your neighbour first. Compare the options and choose. Prepare a talk of 12 to 15 sentences.", "s": "Interviewer", "hints": ["1. De twee mogelijkheden: een advocaat en bezwaar, of eerst een bemiddelaar", "2. Voor en tegen: het voordeel van ... is dat ..., het nadeel is dat ...", "3. Mijn keuze: ik kies voor ..., omdat ..."], "model": [
+     {"x": "Mijn buurman heeft een aanbouw gebouwd, en sindsdien is mijn keuken 's middags donker.", "en": "My neighbour has built an extension, and since then my kitchen has been dark in the afternoons."},
+     {"x": "Ik heb twee mogelijkheden.", "en": "I have two options."},
+     {"x": "De eerste is dat ik naar een advocaat ga en formeel bezwaar maak tegen de vergunning.", "en": "The first is that I go to a lawyer and object formally to the permit."},
+     {"x": "De tweede is dat ik een bemiddelaar vraag om ons te helpen met een gesprek.", "en": "The second is that I ask a mediator to help us with a conversation."},
+     {"x": "Het voordeel van een advocaat is dat hij de regels kent en precies weet welke termijnen gelden.", "en": "The advantage of a lawyer is that he knows the rules and exactly which deadlines apply."},
+     {"x": "Als het bezwaar gegrond is, moet de gemeente opnieuw naar de vergunning kijken.", "en": "If the objection is well-founded, the gemeente has to look at the permit again."},
+     {"x": "Het nadeel is dat het duur is en lang duurt, en dat mijn buurman daarna waarschijnlijk niet meer met me praat.", "en": "The disadvantage is that it's expensive and takes a long time, and that my neighbour probably won't talk to me afterwards."},
+     {"x": "Bemiddeling is goedkoper en sneller.", "en": "Mediation is cheaper and quicker."},
+     {"x": "Bovendien kunnen we samen een oplossing zoeken, bijvoorbeeld een glazen dak of een raam in de muur.", "en": "Besides, we can look for a solution together, for example a glass roof or a window in the wall."},
+     {"x": "Het nadeel is dat er geen garantie is: mijn buurman hoeft niets te beloven.", "en": "The disadvantage is that there's no guarantee: my neighbour doesn't have to promise anything."},
+     {"x": "Toch kies ik eerst voor bemiddeling, omdat we nog jaren naast elkaar wonen.", "en": "All the same I'd choose mediation first, because we'll be living next to each other for years."},
+     {"x": "Wel let ik op de termijn voor bezwaar, zodat ik die niet mis.", "en": "But I'll keep an eye on the deadline for an objection, so that I don't miss it."},
+     {"x": "Tenzij de bemiddeling binnen een paar weken iets oplevert, ga ik alsnog naar een advocaat.", "en": "Unless the mediation produces something within a few weeks, I'll go to a lawyer after all."}
+    ]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-05-w1",
+   "title": "A letter about a deposit",
+   "prompt": "Your former landlady, mevrouw Schouten, has not returned your deposit. Write her a formal letter: the facts, the rule, the date by which you expect the money, and what you will do otherwise. Say u. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Geachte mevrouw Schouten,", "The facts: which room, when you left, the deposit", "The rule: when a landlord may keep a deposit", "The date and your account number", "What you will do otherwise", "Met vriendelijke groet, your name"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "Formal opening: Geachte", "type": "regex", "pattern": "geachte"},
+    {"label": "The deposit: borg", "type": "regex", "pattern": "borg"},
+    {"label": "A date by which you expect the money", "type": "regex", "pattern": "\\b\\d{1,2} (januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)\\b|uiterlijk|binnen (twee|veertien|\\d+)"},
+    {"label": "What you will do otherwise: tenzij, anders, zo niet", "type": "regex", "pattern": "tenzij|anders|zo niet|als [^.]* niet"},
+    {"label": "Formal close: Met vriendelijke groet", "type": "regex", "pattern": "met vriendelijke groet|hoogachtend"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Geachte mevrouw Schouten,\n\nOp 31 augustus heb ik de kamer aan de Molenstraat 8 verlaten. Bij de oplevering heeft u de kamer bekeken en geen schade gemeld. Toch heeft u mijn borg van 750 euro nog steeds niet terugbetaald.\n\nEen verhuurder mag de borg alleen houden voor schade of onbetaalde huur die hij kan bewijzen. Aangezien u geen bewijs heeft gestuurd, maak ik aanspraak op de volledige borgsom.\n\nHierbij stel ik u in gebreke. Ik verzoek u het bedrag uiterlijk 15 december over te maken op mijn rekening NL44 BANK 0123 4567 89. Tenzij het bedrag dan op mijn rekening staat, leg ik de zaak voor aan de kantonrechter.\n\nIk zie uw reactie graag tegemoet.\n\nMet vriendelijke groet,\n\nRobin Verhoef"
+  },
+  {
+   "id": "b2-05-w2",
+   "title": "A zienswijze",
+   "prompt": "There is a plan in your area that you have doubts about: a road, a wind farm, new houses on a field. Write a zienswijze to the gemeente: who you are, which plan, what you object to and why, and what you propose. Use a formal layout and paragraphs. 250 to 350 words.",
+   "minWords": 250,
+   "maxWords": 350,
+   "plan": ["Your name and address, place and date, Onderwerp: zienswijze ...", "Geachte heer, mevrouw,", "Who you are and which plan, with its name and date", "What you object to, and why: two reasons", "What you propose, with mits or tenzij", "A closing request, Met vriendelijke groet"],
+   "checks": [
+    {"label": "At least 250 words", "type": "minWords", "n": 250},
+    {"label": "Paragraphs, with an empty line between them", "type": "regex", "pattern": "(\\n\\s*\\n[\\s\\S]*){4}"},
+    {"label": "The word zienswijze", "type": "regex", "pattern": "zienswijze"},
+    {"label": "Formal opening and close: Geachte, Met vriendelijke groet", "type": "regex", "pattern": "geachte[\\s\\S]*(met vriendelijke groet|hoogachtend)"},
+    {"label": "A formal joining word: mits, tenzij, aangezien, zolang, zodra", "type": "regex", "pattern": "\\b(mits|tenzij|aangezien|zolang|zodra|opdat)\\b"},
+    {"label": "Signal words: ten eerste, daarnaast, bovendien, tot slot", "type": "regex", "pattern": "ten eerste|daarnaast|bovendien|tot slot|ten slotte|ten tweede"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Anna Veltman\nVeldstraat 12\n7211 AB Eefde\n\nEefde, 2 december 2027\n\nAan het college van burgemeester en wethouders\n\nOnderwerp: zienswijze op het ontwerpplan Groene Weide\n\nGeachte heer, mevrouw,\n\nHierbij dien ik een zienswijze in op het ontwerpplan Groene Weide, dat sinds 4 november ter inzage ligt. Ik woon al twaalf jaar aan de rand van de weide waarop de gemeente veertig nieuwe woningen wil bouwen, en mijn twee kinderen zitten op de basisschool in onze straat.\n\nIk heb geen bezwaar tegen nieuwe woningen als zodanig. Er is in ons dorp een groot tekort aan huizen, vooral voor jonge mensen en ouderen. Wel heb ik twee bezwaren tegen dit plan.\n\nTen eerste komt al het verkeer van de nieuwe wijk door onze smalle straat. Daar spelen veel kinderen, en er is geen fietspad. Volgens het plan rijden er straks honderden auto's per dag langs de basisschool. Een fietspad langs de straat zou al veel helpen.\n\nTen tweede staan er op de weide drie oude eiken, en die moeten volgens het ontwerp weg. Aangezien de bomen meer dan honderd jaar oud zijn, kunnen ze niet zomaar worden vervangen.\n\nIk stel daarom voor om de toegang tot de wijk aan de andere kant te maken, langs de provinciale weg. Daarnaast vraag ik u de eiken te laten staan en de woningen eromheen te bouwen. Mits de gemeente deze twee punten aanpast, steun ik het plan van harte.\n\nTot slot verzoek ik u mij uit te nodigen als er een hoorzitting of een informatieavond komt. Ik wil mijn zienswijze graag mondeling toelichten.\n\nIk zie uw reactie graag tegemoet.\n\nMet vriendelijke groet,\n\nAnna Veltman"
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"Provided that you pay on time\": which one?", "options": ["mits u op tijd betaalt", "tenzij u op tijd betaalt", "mits betaalt u op tijd"], "answer": 0, "why": "Mits = provided that, verb last.", "lesson": "b2-05-l1"},
+  {"kind": "choose", "q": "Gaat de wandeling door?", "en": "Is the walk going ahead?", "x": "De wandeling gaat door, tenzij het hard regent.", "options": ["Ja, behalve als het hard regent.", "Nee, want het regent vandaag al de hele dag.", "Alleen als het regent."], "optionsEn": ["Yes, unless it rains hard.", "No, because it's been raining all day today.", "Only if it rains."], "answer": 0, "why": "Tenzij = unless.", "lesson": "b2-05-l1"},
+  {"kind": "gap", "q": "___ het gemeentehuis op zaterdag dicht is, kunt u alleen op werkdagen komen.", "x": "Aangezien", "alts": ["Omdat"], "en": "As the town hall is closed on Saturdays, you can only come on working days.", "why": "A reason: aangezien.", "lesson": "b2-05-l1"},
+  {"kind": "gap", "q": "Ik stuur u de stukken, ___ ik ze heb ontvangen.", "x": "zodra", "en": "I'll send you the papers as soon as I've received them.", "why": "A time: zodra.", "lesson": "b2-05-l1"},
+  {"kind": "type", "en": "The judge will give judgment on Friday.", "x": "De rechter doet vrijdag uitspraak.", "alts": ["De rechter doet op vrijdag uitspraak.", "Vrijdag doet de rechter uitspraak.", "Op vrijdag doet de rechter uitspraak.", "De rechter zal vrijdag uitspraak doen.", "De rechter zal op vrijdag uitspraak doen."], "why": "Uitspraak doen.", "lesson": "b2-05-l1"},
+  {"kind": "fix", "bad": "Zodra de brief is binnen, bel ik u.", "x": "Zodra de brief binnen is, bel ik u.", "en": "As soon as the letter is in, I'll ring you.", "why": "Verb last after zodra.", "lesson": "b2-05-l1"},
+  {"kind": "fix", "bad": "Tenzij u bezwaar maakt, het contract loopt door.", "x": "Tenzij u bezwaar maakt, loopt het contract door.", "en": "Unless you object, the contract continues.", "why": "After the clause, the verb comes first.", "lesson": "b2-05-l1"},
+  {"kind": "type", "en": "Now that the shop is closed, we'll come back tomorrow.", "x": "Nu de winkel dicht is, komen we morgen terug.", "alts": ["Nu de winkel dicht is, komen wij morgen terug.", "Nu de winkel gesloten is, komen we morgen terug.", "Nu de winkel dicht is, gaan we morgen terug.", "We komen morgen terug, nu de winkel dicht is.", "We komen morgen terug nu de winkel dicht is.", "Nu de winkel dicht is, komen we morgen wel terug."], "why": "Nu first, then the verb.", "lesson": "b2-05-l1"},
+  {"kind": "choose", "q": "Waarom wordt de weg breder gemaakt?", "en": "Why is the road being widened?", "x": "De weg wordt breder gemaakt, opdat bussen er beter langs kunnen.", "options": ["zodat bussen er beter langs kunnen", "omdat er elke dag te veel fietsers en auto's zijn", "om de weg mooier te maken"], "optionsEn": ["so that buses can get past more easily", "because there are too many cyclists and cars every day", "to make the road nicer"], "answer": 0, "why": "Opdat = so that.", "lesson": "b2-05-l2"},
+  {"kind": "choose", "q": "Moet de huurder weg nu het huis is verkocht?", "en": "Must the tenant leave now that the house has been sold?", "x": "Het huis is verkocht, maar koop breekt geen huur.", "options": ["Ja, binnen een maand.", "Nee, het contract loopt door.", "Ja, als de nieuwe eigenaar dat wil."], "optionsEn": ["Yes, within a month.", "No, the contract carries on.", "Yes, if the new owner wants that."], "answer": 1, "why": "A sale doesn't break a tenancy.", "lesson": "b2-05-l2"},
+  {"kind": "gap", "q": "___ de woning niet is opgeleverd, betaalt u de huur door.", "x": "Zolang", "en": "As long as the home has not been handed back, you go on paying the rent.", "why": "Zolang = as long as.", "lesson": "b2-05-l2"},
+  {"kind": "gap", "q": "Hierbij stel ik u in ___.", "x": "gebreke", "en": "I hereby give you notice of default.", "why": "In gebreke stellen.", "lesson": "b2-05-l2"},
+  {"kind": "type", "en": "The landlord kept the deposit, whereas the room was clean.", "x": "De verhuurder hield de borg, terwijl de kamer schoon was.", "alts": ["De verhuurder heeft de borg gehouden, terwijl de kamer schoon was.", "De verhuurder hield de borgsom, terwijl de kamer schoon was.", "De verhuurder heeft de borgsom gehouden, terwijl de kamer schoon was.", "De verhuurder hield de borg, hoewel de kamer schoon was.", "De verhuurder heeft de borg gehouden, hoewel de kamer schoon was."], "why": "Terwijl for a contrast, verb last.", "lesson": "b2-05-l2"},
+  {"kind": "fix", "bad": "Zolang hij niet betaalt, ik blijf schrijven.", "x": "Zolang hij niet betaalt, blijf ik schrijven.", "en": "As long as he doesn't pay, I'll keep writing.", "why": "After the clause, the verb comes first.", "lesson": "b2-05-l2"},
+  {"kind": "type", "en": "We have agreed on a new date.", "x": "We zijn een nieuwe datum overeengekomen.", "alts": ["Wij zijn een nieuwe datum overeengekomen.", "We hebben een nieuwe datum afgesproken.", "Wij hebben een nieuwe datum afgesproken.", "We kwamen een nieuwe datum overeen."], "why": "Overeenkomen takes zijn.", "lesson": "b2-05-l2"},
+  {"kind": "choose", "q": "Kreeg hij gelijk?", "en": "Was he proved right?", "x": "Zijn bezwaar is ongegrond verklaard.", "options": ["Ja.", "Nee.", "Dat staat er niet."], "optionsEn": ["Yes.", "No.", "It doesn't say."], "answer": 1, "why": "Ongegrond = not well-founded.", "lesson": "b2-05-l3"},
+  {"kind": "choose", "q": "\"We are appealing\": which one?", "options": ["We gaan in appel.", "We gaan in beroep.", "We maken beroep."], "answer": 1, "why": "In beroep gaan.", "lesson": "b2-05-l3"},
+  {"kind": "gap", "q": "Iedereen kan tot 23 december een ___ indienen op het ontwerp.", "x": "zienswijze", "en": "Anyone can submit a written view on the draft until 23 December.", "why": "On a draft: een zienswijze.", "lesson": "b2-05-l3"},
+  {"kind": "gap", "q": "Ze maakt bezwaar ___ de nieuwe parkeerregels.", "x": "tegen", "en": "She objects to the new parking rules.", "why": "Bezwaar maken tegen.", "lesson": "b2-05-l3"},
+  {"kind": "fix", "bad": "Ik maak bezwaar op de bouw van de flat.", "x": "Ik maak bezwaar tegen de bouw van de flat.", "en": "I object to the building of the block of flats.", "why": "Bezwaar maken tegen.", "lesson": "b2-05-l3"},
+  {"kind": "type", "en": "My neighbour is an interested party, so he can object.", "x": "Mijn buurman is belanghebbende, dus hij kan bezwaar maken.", "alts": ["Mijn buurman is een belanghebbende, dus hij kan bezwaar maken.", "Mijn buurman is belanghebbende, dus kan hij bezwaar maken.", "Mijn buurman is een belanghebbende, dus kan hij bezwaar maken."], "why": "Dus: either order after it.", "lesson": "b2-05-l3"},
+  {"kind": "type", "en": "The letter arrived too late and is not admissible.", "x": "De brief kwam te laat binnen en is niet ontvankelijk.", "alts": ["De brief is te laat binnengekomen en is niet ontvankelijk.", "De brief kwam te laat en is niet ontvankelijk.", "De brief is te laat gekomen en is niet ontvankelijk."], "why": "Niet ontvankelijk = not admissible.", "lesson": "b2-05-l3"}
+ ]
+}

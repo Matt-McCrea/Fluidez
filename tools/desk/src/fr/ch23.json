@@ -1,0 +1,988 @@
+{
+  "id": "a2-11",
+  "band": "A2",
+  "n": 11,
+  "title": "How, how often, how much",
+  "goal": "Say how and how often you do things with adverbs, talk about sport and leisure, and explain at the doctor's what is wrong.",
+  "canDo": [
+    "make adverbs from adjectives: lentement, vraiment, évidemment",
+    "put an adverb in the right place, also in the perfect: il a bien dormi",
+    "say how often: from time to time, twice a week, hardly ever",
+    "talk about your sport and your free time",
+    "say where it hurts and how you feel, and understand the doctor"
+  ],
+  "lessons": [
+    {
+      "id": "a2-11-l1",
+      "title": "Slowly, really, of course: adverbs in -ment",
+      "canDo": "make adverbs from adjectives: lentement, vraiment, évidemment",
+      "intro": "Most adverbs that say how are made from the feminine of the adjective + -ment: lente, lentement (slowly). Adjectives in -ant and -ent make -amment and -emment. A few are irregular.",
+      "words": [
+        { "x": "lentement", "en": "slowly" },
+        { "x": "vraiment", "en": "really" },
+        { "x": "doucement", "en": "gently, quietly" },
+        { "x": "heureusement", "en": "fortunately" },
+        { "x": "évidemment", "en": "of course" },
+        { "x": "récemment", "en": "recently" },
+        { "x": "couramment", "en": "fluently" },
+        { "x": "prudemment", "en": "carefully" },
+        { "x": "gentiment", "en": "kindly" },
+        { "x": "absolument", "en": "absolutely" },
+        { "x": "seulement", "en": "only" },
+        { "x": "rarement", "en": "rarely" },
+        { "x": "simplement", "en": "simply" },
+        { "x": "facilement", "en": "easily" },
+        { "x": "complètement", "en": "completely" },
+        { "x": "sérieusement", "en": "seriously" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Feminine + -ment" },
+        { "t": "table", "head": ["Adjective", "Feminine", "Adverb", "In English"], "rows": [
+          ["lent", "lente", "lentement", "slowly"],
+          ["heureux", "heureuse", "heureusement", "fortunately, happily"],
+          ["doux", "douce", "doucement", "gently, quietly"],
+          ["sérieux", "sérieuse", "sérieusement", "seriously"],
+          ["complet", "complète", "complètement", "completely"],
+          ["facile", "facile", "facilement", "easily"],
+          ["rare", "rare", "rarement", "rarely"]
+        ], "targetCols": [0, 1, 2] },
+        { "t": "p", "html": "When the masculine ends in a vowel, <i>-ment</i> goes on the masculine:" },
+        { "t": "list", "items": [
+          "<i>vrai, vraiment</i>: really",
+          "<i>poli, poliment</i>: politely",
+          "<i>absolu, absolument</i>: absolutely",
+          "<i>simple, simplement</i>: simply"
+        ] },
+        { "t": "h", "text": "-amment and -emment" },
+        { "t": "p", "html": "Adjectives in <i>-ant</i> make <i>-amment</i>, and adjectives in <i>-ent</i> make <i>-emment</i>. Both endings are said the same, like <i>-amment</i>." },
+        { "t": "table", "head": ["Adjective", "Adverb", "In English"], "rows": [
+          ["courant", "couramment", "fluently"],
+          ["constant", "constamment", "constantly"],
+          ["évident", "évidemment", "of course, obviously"],
+          ["récent", "récemment", "recently"],
+          ["prudent", "prudemment", "carefully"]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "A few others" },
+        { "t": "list", "items": [
+          "<i>précis, précisément</i>: precisely",
+          "<i>énorme, énormément</i>: a great deal",
+          "<i>profond, profondément</i>: deeply",
+          "<i>gentil, gentiment</i>: kindly",
+          "<i>bon, bien</i>: well",
+          "<i>mauvais, mal</i>: badly",
+          "<i>meilleur, mieux</i>: better"
+        ] },
+        { "t": "p", "html": "Some everyday adverbs have no <i>-ment</i>: <i>vite</i> (fast), <i>bien, mal</i>, and <i>fort</i> (loudly): <i>parler fort</i>. The two you'll use most are <i>seulement</i> (only) and <i>vraiment</i> (really): <i>pas vraiment</i> (not really), <i>absolument pas</i> (absolutely not), <i>tout simplement</i> (quite simply)." },
+        { "t": "ex", "items": [
+          { "x": "Parlez lentement, s'il vous plaît.", "en": "Speak slowly, please." },
+          { "x": "Heureusement, Samia est arrivée.", "en": "Fortunately, Samia arrived." },
+          { "x": "Manon parle couramment anglais et italien.", "en": "Manon speaks English and Italian fluently." },
+          { "x": "Il a fermé la porte doucement.", "en": "He closed the door quietly." },
+          { "x": "Tu viens courir demain ? Pas vraiment, non.", "en": "Are you coming running tomorrow? Not really, no." },
+          { "x": "Évidemment, il pleut quand on sort !", "en": "Of course it rains when we go out!" }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Il parle bon français</i> is wrong: with a verb it's <i>bien</i>. <i>Il parle bien français.</i><br><i>Vitement</i> doesn't exist: <i>vite</i>.<br><i>Évidement</i> with one m is wrong: <i>évidemment</i>." }
+      ],
+      "rules": [
+        "Feminine + -ment: lente, lentement; douce, doucement",
+        "Vowel at the end: vraiment, poliment, absolument",
+        "-ant makes -amment, -ent makes -emment, both said -amment",
+        "gentiment, bien, mal, mieux; vite has no -ment"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Parlez plus ___, s'il vous plaît.", "options": ["lentement", "lent", "lentment"], "answer": 0, "why": "Lente + -ment: lentement." },
+            { "q": "Conduis ___ : il y a des enfants dans la rue.", "options": ["prudentement", "prudemment", "prudament"], "answer": 1, "why": "Prudent ends in -ent: prudemment." },
+            { "q": "Elle parle très ___ français.", "options": ["bon", "bonne", "bien"], "answer": 2, "why": "With a verb: bien." },
+            { "q": "Il m'a répondu très ___.", "options": ["gentiment", "gentillement", "gentilment"], "answer": 0, "why": "Gentil makes gentiment." },
+            { "q": "What is true?", "x": "Heureusement, le médecin est arrivé vite.", "options": ["The doctor was late, sadly.", "Luckily, the doctor came quickly.", "The doctor came in a good mood."], "answer": 1, "why": "Heureusement = fortunately. Vite = quickly." },
+            { "q": "How well does Manon speak English?", "x": "Manon parle couramment anglais.", "options": ["A little", "Not at all", "Fluently"], "answer": 2, "why": "Couramment = fluently." },
+            { "q": "How often does Lucien go to the doctor?", "x": "Lucien va rarement chez le médecin.", "options": ["Not often", "Every week", "Never"], "answer": 0, "why": "Rarement = rarely." },
+            { "q": "A friend asks if you want to go running at six in the morning. You don't, at all. What do you say?", "options": ["Évidemment !", "Absolument pas !", "Absolument !"], "answer": 1, "why": "Absolument pas = absolutely not." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Make the adverb",
+          "help": "Make the adverb from the adjective in brackets.",
+          "items": [
+            { "q": "Il a fermé la fenêtre ___. (doux)", "x": "doucement", "en": "He closed the window gently.", "why": "Douce + -ment." },
+            { "q": "Je vais ___ à la piscine. (rare)", "x": "rarement", "en": "I rarely go to the swimming pool.", "why": "Rare + -ment." },
+            { "q": "Tu as ___ raison. (absolu)", "x": "absolument", "en": "You're absolutely right.", "why": "Absolu ends in a vowel: absolument." },
+            { "q": "Ils ont déménagé ___. (récent)", "x": "récemment", "en": "They moved house recently.", "why": "Récent ends in -ent: récemment." },
+            { "q": "La boutique est ___ vide. (complet)", "x": "complètement", "en": "The shop is completely empty.", "why": "Complète + -ment." },
+            { "q": "___, il ne pleut pas. (heureux)", "x": "Heureusement", "alts": ["heureusement"], "en": "Fortunately, it isn't raining.", "why": "Heureuse + -ment." },
+            { "q": "Elle parle ___ trois langues. (courant)", "x": "couramment", "en": "She speaks three languages fluently.", "why": "Courant ends in -ant: couramment." },
+            { "q": "Lucien a répondu ___. (poli)", "x": "poliment", "en": "Lucien answered politely.", "why": "Poli ends in a vowel: poliment." },
+            { "q": "On peut ___ prendre le tram. (simple)", "x": "simplement", "en": "We can simply take the tram.", "why": "Simple + -ment." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Speak slowly, please. (vous)", "x": "Parlez lentement, s'il vous plaît.", "alts": ["Parlez plus lentement, s'il vous plaît.", "Parlez lentement s'il vous plaît."], "why": "Lente + -ment." },
+            { "en": "Fortunately, the shop is open.", "x": "Heureusement, la boutique est ouverte.", "alts": ["Heureusement, le magasin est ouvert.", "Heureusement la boutique est ouverte.", "Heureusement le magasin est ouvert."], "why": "Heureuse + -ment." },
+            { "en": "Of course!", "x": "Évidemment !", "alts": ["Bien sûr !"], "why": "Évident makes évidemment." },
+            { "en": "Not really.", "x": "Pas vraiment.", "why": "Vrai ends in a vowel: vraiment." },
+            { "en": "He speaks French fluently.", "x": "Il parle couramment français.", "alts": ["Il parle français couramment.", "Il parle couramment le français.", "Il parle le français couramment."], "why": "Courant makes couramment." },
+            { "en": "It's really easy.", "x": "C'est vraiment facile.", "why": "Vraiment before the adjective." },
+            { "en": "She answered kindly.", "x": "Elle a répondu gentiment.", "why": "Gentil makes gentiment." },
+            { "en": "Drive carefully! (to a friend)", "x": "Conduis prudemment !", "why": "Prudent makes prudemment." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "doucement", "en": "gently, quietly" },
+            { "x": "sérieusement", "en": "seriously" },
+            { "x": "facilement", "en": "easily" },
+            { "x": "seulement", "en": "only" },
+            { "x": "complètement", "en": "completely" },
+            { "x": "tout simplement", "en": "quite simply" },
+            { "x": "absolument pas", "en": "absolutely not" },
+            { "x": "vite", "en": "fast" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Say how you do three things: how you speak French, how you drive or cycle, and one thing you do rarely.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "Adverbs: lentement, rarement, bien, vite ...", "type": "regex", "pattern": "ment\\b|\\bvite\\b|\\bbien\\b|\\bmal\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Je parle français lentement, mais je le lis facilement. Je conduis prudemment, et je fais rarement du vélo en ville. Je vais rarement au cinéma : je préfère regarder des films chez moi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-11-l2",
+      "title": "Where the adverb goes, and how often",
+      "canDo": "put the adverb in its place and say how often you do sport",
+      "intro": "In French the adverb comes after the verb, never between the subject and the verb as in English. In the perfect, short adverbs go between the helper and the past participle. Then come how often, and sport.",
+      "words": [
+        { "x": "courir", "en": "to run" },
+        { "x": "la course", "en": "a race, running" },
+        { "x": "le foot", "en": "football" },
+        { "x": "le tennis", "en": "tennis" },
+        { "x": "la natation", "en": "swimming" },
+        { "x": "la randonnée", "en": "hiking, a hike" },
+        { "x": "le ski", "en": "skiing" },
+        { "x": "une équipe", "en": "a team" },
+        { "x": "un match", "en": "a match" },
+        { "x": "un joueur / une joueuse", "en": "a player" },
+        { "x": "un entraînement", "en": "a training session" },
+        { "x": "s'entraîner", "en": "to train" },
+        { "x": "battre", "en": "to beat" },
+        { "x": "un but", "en": "a goal" },
+        { "x": "un terrain", "en": "a pitch, a ground" },
+        { "x": "tirer", "en": "to pull, to shoot" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "After the verb" },
+        { "t": "p", "html": "In the present, the imperfect and the future, the adverb goes straight after the verb: <i>je cours souvent</i> (I often run), <i>elle parle très bien français</i> (she speaks French very well), <i>il courait vite</i> (he ran fast)." },
+        { "t": "h", "text": "In the perfect" },
+        { "t": "p", "html": "Short common adverbs go between the helper and the past participle: <i>bien, mal, beaucoup, trop, assez, déjà, encore, toujours, souvent, vite, vraiment</i>. Long <i>-ment</i> adverbs usually go after the participle." },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Il a bien dormi.", "He slept well."],
+          ["J'ai beaucoup mangé.", "I ate a lot."],
+          ["Tu as trop travaillé.", "You've worked too much."],
+          ["Elle a vite compris.", "She understood quickly."],
+          ["On a souvent joué ensemble.", "We often played together."],
+          ["Il a conduit prudemment.", "He drove carefully."],
+          ["Elle a répondu gentiment.", "She answered kindly."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "Before an infinitive the short adverbs come first: <i>il faut bien manger</i> (you have to eat well), <i>je veux vraiment venir</i> (I really want to come). <i>Hier, aujourd'hui, ici, là-bas</i> go at the start or at the end: <i>Hier, j'ai couru.</i> <i>J'ai couru hier.</i>" },
+        { "t": "h", "text": "How often" },
+        { "t": "list", "items": [
+          "<i>toujours</i>: always",
+          "<i>presque toujours</i>: nearly always",
+          "<i>souvent</i>: often",
+          "<i>de temps en temps</i>: from time to time",
+          "<i>parfois</i>: sometimes",
+          "<i>rarement</i>: rarely",
+          "<i>presque jamais</i>: hardly ever (with <i>ne</i>: <i>je ne cours presque jamais</i>)",
+          "<i>une fois par semaine</i>: once a week",
+          "<i>deux fois par jour</i>: twice a day",
+          "<i>tous les deux jours</i>: every other day",
+          "<i>le samedi</i>: on Saturdays",
+          "<i>environ dix kilomètres, à peu près dix kilomètres</i>: about ten kilometres"
+        ] },
+        { "t": "h", "text": "courir and battre" },
+        { "t": "table", "head": ["Person", "courir (to run)", "battre (to beat)"], "rows": [
+          ["je", "cours", "bats"],
+          ["tu", "cours", "bats"],
+          ["il, elle, on", "court", "bat"],
+          ["nous", "courons", "battons"],
+          ["vous", "courez", "battez"],
+          ["ils, elles", "courent", "battent"],
+          ["perfect", "j'ai couru", "j'ai battu"],
+          ["future", "je courrai", "je battrai"]
+        ], "targetCols": [1, 2] },
+        { "t": "p", "html": "The future of <i>courir</i> has two r: <i>je courrai</i>. <i>Tirer</i> is regular: <i>tirer un penalty</i> (to take a penalty); <i>Tirez</i> on a door means Pull." },
+        { "t": "h", "text": "Playing and doing sport" },
+        { "t": "list", "items": [
+          "<i>jouer au foot, jouer au tennis</i>: to play football, tennis (<i>jouer à</i> + a game)",
+          "<i>faire du ski</i>: to ski",
+          "<i>faire de la natation</i>: to swim (as a sport)",
+          "<i>faire de la randonnée</i>: to go hiking",
+          "<i>faire de la course à pied</i>: to go running"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Je cours au bord du Doubs deux fois par semaine.", "en": "I run along the Doubs twice a week." },
+          { "x": "Hier, Théo a bien joué : il a tiré trois fois et il a marqué un but.", "en": "Yesterday Théo played well: he shot three times and scored a goal." },
+          { "x": "Notre équipe a battu Morteau samedi.", "en": "Our team beat Morteau on Saturday." },
+          { "x": "Elles s'entraînent tous les deux jours sur le terrain du quartier.", "en": "They train every other day on the local pitch." },
+          { "x": "Je ne fais presque jamais de ski : c'est trop cher.", "en": "I hardly ever ski: it's too expensive." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Je souvent cours</i> is wrong: <i>Je cours souvent.</i><br><i>J'ai dormi bien</i> is wrong: <i>J'ai bien dormi.</i><br><i>Je joue foot</i> is wrong: <i>Je joue au foot.</i>" }
+      ],
+      "rules": [
+        "Adverb after the verb: je cours souvent",
+        "Perfect: il a bien dormi, j'ai beaucoup mangé; il a conduit prudemment",
+        "jouer au foot; faire du ski, de la natation, de la randonnée",
+        "courir: je cours, nous courons, j'ai couru, je courrai",
+        "une fois par semaine, tous les deux jours, presque jamais"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "I often run.", "options": ["Je souvent cours.", "Je cours souvent.", "Je suis souvent courant."], "answer": 1, "why": "The adverb goes after the verb." },
+            { "q": "He slept well.", "options": ["Il a bien dormi.", "Il a dormi bien.", "Il bien a dormi."], "answer": 0, "why": "Bien between the helper and the participle." },
+            { "q": "Nous ___ le samedi matin.", "options": ["courrons", "courez", "courons"], "answer": 2, "why": "Present, nous: courons. Courrons is the future." },
+            { "q": "Elle joue ___ tennis avec sa sœur.", "options": ["du", "au", "le"], "answer": 1, "why": "Jouer à + a game: au tennis." },
+            { "q": "How often does Nina swim?", "x": "Nina fait de la natation deux fois par semaine.", "options": ["On Sundays", "Every other day", "Twice a week"], "answer": 2, "why": "Deux fois par semaine = twice a week." },
+            { "q": "Who won?", "x": "Les filles du club ont battu l'équipe de Dole.", "options": ["The club's girls", "The Dole team", "Nobody"], "answer": 0, "why": "Battre = to beat." },
+            { "q": "How far does Karim run?", "x": "Karim court environ dix kilomètres tous les deux jours.", "options": ["Ten kilometres every day", "About ten kilometres every other day", "Two kilometres every ten days"], "answer": 1, "why": "Environ = about. Tous les deux jours = every other day." },
+            { "q": "A friend asks how often you play football. Hardly ever. What do you say?", "options": ["De temps en temps.", "Presque toujours.", "Presque jamais."], "answer": 2, "why": "Presque jamais = hardly ever." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "He ate too much.", "x": "Il a trop mangé.", "chips": ["il", "a", "trop", "mangé"] },
+            { "en": "I really want to come.", "x": "Je veux vraiment venir.", "chips": ["je", "veux", "vraiment", "venir"] },
+            { "en": "We play football on Saturdays.", "x": "Nous jouons au foot le samedi.", "chips": ["nous", "jouons", "au", "foot", "le", "samedi"] },
+            { "en": "She understood quickly.", "x": "Elle a vite compris.", "chips": ["elle", "a", "vite", "compris"] },
+            { "en": "They train three times a week.", "x": "Ils s'entraînent trois fois par semaine.", "chips": ["ils", "s'entraînent", "trois", "fois", "par", "semaine"] },
+            { "en": "He drove carefully.", "x": "Il a conduit prudemment.", "chips": ["il", "a", "conduit", "prudemment"] }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I often go to the swimming pool.", "x": "Je vais souvent à la piscine.", "why": "Souvent after the verb." },
+            { "en": "She slept well.", "x": "Elle a bien dormi.", "why": "Bien between the helper and the participle." },
+            { "en": "We train twice a week.", "x": "Nous nous entraînons deux fois par semaine.", "alts": ["On s'entraîne deux fois par semaine."], "why": "Deux fois par semaine = twice a week." },
+            { "en": "He plays football from time to time.", "x": "Il joue au foot de temps en temps.", "alts": ["De temps en temps, il joue au foot.", "Il joue au football de temps en temps.", "De temps en temps, il joue au football."], "why": "Jouer au foot." },
+            { "en": "I hardly ever ski.", "x": "Je ne fais presque jamais de ski.", "why": "After jamais, du becomes de." },
+            { "en": "Our team beat Morteau.", "x": "Notre équipe a battu Morteau.", "alts": ["Notre équipe a battu l'équipe de Morteau."], "why": "Battre: j'ai battu." },
+            { "en": "You've worked too much. (to a friend)", "x": "Tu as trop travaillé.", "why": "Trop between the helper and the participle." },
+            { "en": "I run about five kilometres.", "x": "Je cours environ cinq kilomètres.", "alts": ["Je cours à peu près cinq kilomètres.", "Je cours environ 5 kilomètres.", "Je cours à peu près 5 kilomètres."], "why": "Courir: je cours. Environ = about." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Say what sport or exercise you do, how often, and how it went last time.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "How often", "type": "regex", "pattern": "souvent|fois par|de temps en temps|parfois|rarement|jamais|toujours|tous les|le (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Je fais de la natation deux fois par semaine, le mardi et le vendredi. Je cours aussi de temps en temps au bord du lac. Samedi, j'ai couru huit kilomètres, mais j'ai couru lentement !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-11-l3",
+      "title": "At the doctor's",
+      "canDo": "say where it hurts and how you feel, and understand the doctor",
+      "intro": "Avoir mal à says where it hurts, and se sentir says how you feel. Then come what the doctor asks and tells you, and the verbs souffrir, s'inquiéter and coucher.",
+      "words": [
+        { "x": "une douleur", "en": "a pain" },
+        { "x": "une maladie", "en": "an illness" },
+        { "x": "une blessure", "en": "an injury" },
+        { "x": "la santé", "en": "health" },
+        { "x": "une piqûre", "en": "an injection, a sting" },
+        { "x": "un pansement", "en": "a plaster, a dressing" },
+        { "x": "une radio", "en": "an X-ray" },
+        { "x": "un comprimé", "en": "a tablet" },
+        { "x": "un sirop", "en": "a syrup (for a cough)" },
+        { "x": "un / une kinésithérapeute", "en": "a physiotherapist" },
+        { "x": "un / une dentiste", "en": "a dentist" },
+        { "x": "les urgences (f)", "en": "A&E" },
+        { "x": "une ambulance", "en": "an ambulance" },
+        { "x": "se sentir", "en": "to feel" },
+        { "x": "souffrir", "en": "to suffer, be in pain" },
+        { "x": "s'inquiéter", "en": "to worry" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Where it hurts" },
+        { "t": "list", "items": [
+          "<i>J'ai mal à la tête.</i>: I've got a headache.",
+          "<i>J'ai mal au dos, au genou.</i>: My back hurts, my knee hurts. (<i>à + le = au</i>)",
+          "<i>J'ai mal aux dents.</i>: I've got toothache. (<i>à + les = aux</i>)",
+          "<i>Ça me fait mal.</i>: It hurts.",
+          "<i>Je me suis fait mal au genou.</i>: I've hurt my knee.",
+          "<i>J'ai de la fièvre. Je tousse.</i>: I've got a temperature. I've got a cough."
+        ] },
+        { "t": "p", "html": "To say how it happened, use the two past tenses: <i>Je courais et je me suis fait mal au genou.</i> (I was running and I hurt my knee.)" },
+        { "t": "h", "text": "How you feel, and three verbs" },
+        { "t": "table", "head": ["Person", "se sentir (to feel)", "s'inquiéter (to worry)", "souffrir (to suffer)"], "rows": [
+          ["je", "me sens", "m'inquiète", "souffre"],
+          ["tu", "te sens", "t'inquiètes", "souffres"],
+          ["il, elle, on", "se sent", "s'inquiète", "souffre"],
+          ["nous", "nous sentons", "nous inquiétons", "souffrons"],
+          ["vous", "vous sentez", "vous inquiétez", "souffrez"],
+          ["ils, elles", "se sentent", "s'inquiètent", "souffrent"],
+          ["perfect", "je me suis senti, sentie", "je me suis inquiété, inquiétée", "j'ai souffert"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "list", "items": [
+          "<i>Je me sens mal.</i>: I don't feel well.",
+          "<i>Je me sens fatigué, fatiguée.</i>: I feel tired.",
+          "<i>Je me sens mieux.</i>: I feel better.",
+          "<i>Il souffre du dos.</i>: He has trouble with his back.",
+          "<i>Je m'inquiète pour toi.</i>: I'm worried about you.",
+          "<i>Ne t'inquiète pas. Ne vous inquiétez pas.</i>: Don't worry. (tu, vous)"
+        ] },
+        { "t": "h", "text": "What the doctor says" },
+        { "t": "list", "items": [
+          "<i>Qu'est-ce qui ne va pas ?</i>: What's the matter?",
+          "<i>Où avez-vous mal ?</i>: Where does it hurt?",
+          "<i>Depuis quand ?</i>: Since when?",
+          "<i>Je vais vous examiner.</i>: I'm going to examine you.",
+          "<i>Prenez ce médicament trois fois par jour, pendant une semaine.</i>: Take this medicine three times a day for a week.",
+          "<i>Il faut faire une radio.</i>: You need an X-ray.",
+          "<i>Reposez-vous.</i>: Rest."
+        ] },
+        { "t": "p", "html": "<i>Coucher</i> is to put someone to bed: <i>je couche les enfants à huit heures</i>. To go to bed yourself is <i>se coucher</i>. In an emergency, go to <i>les urgences</i> or call 15 (le SAMU, for a medical emergency) or 112 (any emergency)." },
+        { "t": "ex", "items": [
+          { "x": "Je me sens mal depuis ce matin.", "en": "I haven't felt well since this morning." },
+          { "x": "Ma grand-mère souffre du dos, mais elle ne dit rien.", "en": "My grandmother has back trouble, but she doesn't say anything." },
+          { "x": "Le kinésithérapeute dit : « Marchez doucement. »", "en": "The physiotherapist says: \"Walk slowly.\"" },
+          { "x": "Prenez deux comprimés le soir, et couchez-vous tôt.", "en": "Take two tablets in the evening, and go to bed early." },
+          { "x": "Ne t'inquiète pas, ce n'est pas grave.", "en": "Don't worry, it's not serious." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Je sens malade</i> is wrong: for how you feel it's <i>se sentir</i>. <i>Je me sens malade.</i><br><i>Je suis malade de la tête</i> is wrong: <i>J'ai mal à la tête.</i><br><i>Un rayon X</i> is wrong for an X-ray at the doctor's: <i>une radio</i>." }
+      ],
+      "rules": [
+        "J'ai mal à la tête, au genou, aux dents",
+        "se sentir: je me sens mieux, je me suis sentie mal",
+        "Ne t'inquiète pas. Ne vous inquiétez pas.",
+        "souffrir like offrir: je souffre, j'ai souffert; souffrir du dos"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "J'ai mal ___ dos.", "options": ["à le", "au", "du"], "answer": 1, "why": "À + le = au." },
+            { "q": "Elle a mal ___ dents.", "options": ["aux", "à les", "des"], "answer": 0, "why": "À + les = aux." },
+            { "q": "Comment tu ___ aujourd'hui ? Mieux ?", "options": ["sens", "se sens", "te sens"], "answer": 2, "why": "Se sentir: tu te sens." },
+            { "q": "What's wrong with Lucien?", "x": "Lucien souffre du genou depuis une semaine.", "options": ["He has a cough.", "He hurt his knee a week ago, and it's fine now.", "His knee has hurt for a week."], "answer": 2, "why": "Depuis + present: it still hurts." },
+            { "q": "What must Karim do?", "x": "Le médecin dit à Karim : « Reposez-vous et ne courez pas pendant dix jours. »", "options": ["Rest, and not run for ten days", "Run every ten days", "Come back in ten days"], "answer": 0, "why": "Reposez-vous = rest. Ne courez pas = don't run." },
+            { "q": "How does Samia feel?", "x": "Samia s'inquiète pour sa grand-mère.", "options": ["She's angry with her grandmother.", "She's worried about her grandmother.", "She feels better."], "answer": 1, "why": "S'inquiéter pour = to worry about." },
+            { "q": "A friend has an exam tomorrow and is nervous. What do you say?", "options": ["Ne t'inquiètes pas !", "Ne vous inquiétez pas !", "Ne t'inquiète pas !"], "answer": 2, "why": "To a friend: ne t'inquiète pas, with no s in the command." },
+            { "q": "The doctor asks where it hurts. It's your head. What do you say?", "options": ["Je suis malade de la tête.", "J'ai mal à la tête.", "Ma tête me fait malade."], "answer": 1, "why": "Avoir mal à." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Verb forms",
+          "help": "Write the verb in brackets in the right form.",
+          "items": [
+            { "q": "Je ne ___ pas bien ce matin. (se sentir)", "x": "me sens", "en": "I don't feel well this morning.", "why": "Je me sens." },
+            { "q": "Nous ___ pour toi. (s'inquiéter)", "x": "nous inquiétons", "en": "We're worried about you.", "why": "Nous nous inquiétons: é before a sounded ending." },
+            { "q": "Ma mère ___ du dos depuis des années. (souffrir)", "x": "souffre", "en": "My mother has had back trouble for years.", "why": "Elle souffre, like elle offre." },
+            { "q": "Il a beaucoup ___ après son accident. (souffrir)", "x": "souffert", "en": "He suffered a lot after his accident.", "why": "Souffrir: j'ai souffert." },
+            { "q": "Ne ___ pas, madame, ce n'est pas grave. (s'inquiéter)", "x": "vous inquiétez", "en": "Don't worry, madam, it's not serious.", "why": "Vous: ne vous inquiétez pas." },
+            { "q": "Tu ___ mieux ? (se sentir)", "x": "te sens", "en": "Do you feel better?", "why": "Tu te sens." },
+            { "q": "Hier soir, j'___ les enfants à huit heures. (coucher, perfect)", "x": "ai couché", "en": "Last night I put the children to bed at eight.", "why": "Coucher someone takes avoir." },
+            { "q": "Elle s'est ___ mal hier, mais aujourd'hui elle va mieux. (sentir)", "x": "sentie", "en": "She felt ill yesterday, but today she's better.", "why": "Se sentir takes être: elle s'est sentie." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I've got a headache.", "x": "J'ai mal à la tête.", "why": "Avoir mal à + la tête." },
+            { "en": "My knee hurts.", "x": "J'ai mal au genou.", "alts": ["Mon genou me fait mal."], "why": "À + le = au." },
+            { "en": "I feel tired. (a woman speaking)", "x": "Je me sens fatiguée.", "why": "Se sentir, and fatiguée for a woman." },
+            { "en": "Don't worry. (to a friend)", "x": "Ne t'inquiète pas.", "why": "No s in the tu command." },
+            { "en": "Take this medicine twice a day. (vous)", "x": "Prenez ce médicament deux fois par jour.", "why": "Deux fois par jour = twice a day." },
+            { "en": "You need an X-ray.", "x": "Il faut faire une radio.", "why": "Une radio = an X-ray." },
+            { "en": "Since when have you had a temperature? (vous)", "x": "Vous avez de la fièvre depuis quand ?", "alts": ["Depuis quand avez-vous de la fièvre ?", "Depuis quand est-ce que vous avez de la fièvre ?", "Depuis quand vous avez de la fièvre ?"], "why": "Depuis + present." },
+            { "en": "I was running and I hurt my knee.", "x": "Je courais et je me suis fait mal au genou.", "alts": ["Je courais, et je me suis fait mal au genou.", "Je courais et je me suis blessé au genou.", "Je courais et je me suis blessée au genou."], "why": "Was running: imperfect. Hurt: perfect." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line.",
+          "items": [
+            { "bad": "Je suis courant au bord du Doubs.", "x": "Je cours au bord du Doubs.", "alts": ["Je suis en train de courir au bord du Doubs."], "en": "I'm running by the Doubs.", "why": "No -ing form: je cours." },
+            { "bad": "Il était pleuvant quand nous sommes sortis.", "x": "Il pleuvait quand nous sommes sortis.", "en": "It was raining when we went out.", "why": "Was -ing is the imperfect: il pleuvait." },
+            { "bad": "Nous avons regardé le match pendant que tu étais dormant.", "x": "Nous avons regardé le match pendant que tu dormais.", "en": "We watched the match while you were sleeping.", "why": "Were sleeping: tu dormais." },
+            { "bad": "Je souvent joue au tennis le dimanche.", "x": "Je joue souvent au tennis le dimanche.", "en": "I often play tennis on Sundays.", "why": "The adverb goes after the verb." },
+            { "bad": "Elle rarement mange au restaurant.", "x": "Elle mange rarement au restaurant.", "en": "She rarely eats out.", "why": "The adverb goes after the verb." },
+            { "bad": "Depuis hier, j'ai mal à le dos.", "x": "Depuis hier, j'ai mal au dos.", "alts": ["Depuis hier j'ai mal au dos."], "en": "My back has hurt since yesterday.", "why": "À + le = au." },
+            { "bad": "Mon grand-père a mal à les jambes.", "x": "Mon grand-père a mal aux jambes.", "en": "My grandfather's legs hurt.", "why": "À + les = aux." },
+            { "bad": "Je me sens pas bien depuis lundi.", "x": "Je ne me sens pas bien depuis lundi.", "en": "I haven't felt well since Monday.", "why": "In writing, ne is always there." },
+            { "bad": "Désolé, je sais pas où il habite.", "x": "Désolé, je ne sais pas où il habite.", "alts": ["Désolée, je ne sais pas où il habite."], "en": "Sorry, I don't know where he lives.", "why": "In writing, ne is always there." },
+            { "bad": "À la fête, j'ai rencontré quelqu'un gentil.", "x": "À la fête, j'ai rencontré quelqu'un de gentil.", "alts": ["À la fête j'ai rencontré quelqu'un de gentil."], "en": "At the party I met someone nice.", "why": "Quelqu'un de + adjective." },
+            { "bad": "On cherche quelque chose nouveau pour la vitrine.", "x": "On cherche quelque chose de nouveau pour la vitrine.", "alts": ["Nous cherchons quelque chose de nouveau pour la vitrine."], "en": "We're looking for something new for the window.", "why": "Quelque chose de + adjective." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Think of the last time you were ill or hurt. Say what was wrong, how you felt and what you did to get better.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "Where it hurt or how you felt", "type": "regex", "pattern": "mal (à|au|aux)|me sen|me suis senti|fi[èe]vre|touss", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "L'hiver dernier, j'ai eu de la fièvre pendant trois jours. Je me sentais très fatiguée et j'avais mal à la gorge. Je suis allée chez le médecin, et j'ai pris un sirop deux fois par jour. Une semaine après, je me sentais mieux."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-11-story",
+      "title": "Un seul mot",
+      "band": "A2",
+      "recap": "In the tin under Nina's floor were a stopped LIP watch, a strike leaflet and a photo of Rachid and Lucien at a bench at Palente in 1973. Lucien says the watch is Rachid's, and that he cut the other photo himself, in August. Théo has his brevet and wants to board at the watchmaking school at Morteau; Claire says no. Nina and Lucien now say tu, and Lucien has asked her to come: he wants to tell her about August 1973.",
+      "cast": [
+        ["Nina", "from Leeds, a guide at the musée du Temps this summer"],
+        ["Lucien", "a watchmaker, 74, on the first floor"],
+        ["Samia", "Nina's flatmate, a nurse"],
+        ["Rachid", "Leïla's husband, worked at LIP, died in 2019"],
+        ["Leïla", "Samia's grandmother, 84, now in a care home"]
+      ],
+      "paras": [
+        [
+          { "x": "Le soir, Lucien et Nina ont marché lentement au bord du Doubs.", "en": "In the evening, Lucien and Nina walked slowly along the Doubs." },
+          { "x": "Lucien avait mal au genou, mais il ne voulait pas le dire.", "en": "Lucien's knee hurt, but he didn't want to say so." },
+          { "x": "Tu as mal ?", "en": "Does it hurt?", "s": "Nina" },
+          { "x": "Non, non. J'aime marcher lentement, c'est tout.", "en": "No, no. I like walking slowly, that's all.", "s": "Lucien" },
+          { "x": "Puis il a parlé, doucement. Il regardait l'eau, pas Nina.", "en": "Then he talked, quietly. He was looking at the water, not at Nina." }
+        ],
+        [
+          { "x": "En juillet 1973, mon père est tombé malade.", "en": "In July 1973 my father fell ill.", "s": "Lucien" },
+          { "x": "Le médecin lui a dit : « Il faut vous reposer. Plus de travail. »", "en": "The doctor told him: \"You must rest. No more work.\"", "s": "Lucien" },
+          { "x": "Sans lui, la boutique allait fermer.", "en": "Without him, the shop was going to close.", "s": "Lucien" },
+          { "x": "Alors, je travaillais à Palente le jour, avec les autres, et à la boutique la nuit.", "en": "So I worked at Palente by day, with the others, and in the shop at night.", "s": "Lucien" },
+          { "x": "Je ne dormais presque jamais.", "en": "I hardly ever slept.", "s": "Lucien" }
+        ],
+        [
+          { "x": "Rachid venait tous les soirs. Il me racontait les réunions de la journée, et il parlait, il parlait...", "en": "Rachid came every evening. He told me about the day's meetings, and he talked and talked...", "s": "Lucien" },
+          { "x": "Et moi, je l'écoutais de moins en moins.", "en": "And I listened to him less and less.", "s": "Lucien" },
+          { "x": "Le 14 août, la police a repris l'usine.", "en": "On the 14th of August the police took the factory back.", "s": "Lucien" },
+          { "x": "Après ça, je ne suis plus allé aux réunions. Je suis resté à mon établi, rue du Cadran, du matin au soir.", "en": "After that, I didn't go to the meetings any more. I stayed at my bench in rue du Cadran, from morning to night.", "s": "Lucien" },
+          { "x": "Et Rachid ?", "en": "And Rachid?", "s": "Nina" },
+          { "x": "Attends.", "en": "Wait.", "s": "Lucien" }
+        ],
+        [
+          { "x": "Sur le pont Battant, ils ont rencontré Samia, qui rentrait de l'hôpital.", "en": "On the pont Battant they met Samia, who was coming home from the hospital." },
+          { "x": "Elle est infirmière : elle a tout de suite remarqué que Lucien marchait mal.", "en": "She's a nurse: she noticed at once that Lucien was walking badly." },
+          { "x": "Monsieur Morel, vous avez mal au genou depuis quand ?", "en": "Monsieur Morel, how long has your knee been hurting?", "s": "Samia" },
+          { "x": "Depuis une semaine. Ce n'est rien.", "en": "For a week. It's nothing.", "s": "Lucien" },
+          { "x": "Une semaine ! Demain matin, vous allez chez le médecin. Je vous prends rendez-vous pour neuf heures.", "en": "A week! Tomorrow morning you're going to the doctor's. I'll make you an appointment for nine o'clock.", "s": "Samia" },
+          { "x": "Lucien a regardé Samia, puis il a répondu simplement : « D'accord. »", "en": "Lucien looked at Samia, then he simply answered: \"All right.\"" },
+          { "x": "Nina n'a rien dit, mais elle a souri : Lucien chez le médecin, c'était vraiment nouveau.", "en": "Nina said nothing, but she smiled: Lucien at the doctor's, that really was new." }
+        ],
+        [
+          { "x": "Devant la porte du 12, rue du Cadran, Lucien s'est arrêté.", "en": "In front of the door of number 12, rue du Cadran, Lucien stopped." },
+          { "x": "Le 14 août au soir, Rachid est venu à la boutique avec sa montre.", "en": "On the evening of the 14th of August, Rachid came to the shop with his watch.", "s": "Lucien" },
+          { "x": "Il m'a dit un mot. Un seul.", "en": "He said one word to me. Just one.", "s": "Lucien" },
+          { "x": "Puis il est monté chez lui, et ce soir-là, il n'a rien dit de plus.", "en": "Then he went up to his flat, and that evening he said nothing more." }
+        ]
+      ],
+      "gloss": [
+        { "x": "tomber malade", "en": "to fall ill" },
+        { "x": "plus de travail", "en": "no more work" },
+        { "x": "allait fermer", "en": "was going to close" },
+        { "x": "le jour, la nuit", "en": "by day, at night" },
+        { "x": "une réunion", "en": "a meeting" },
+        { "x": "de moins en moins", "en": "less and less" },
+        { "x": "la police", "en": "the police" },
+        { "x": "a repris", "en": "took back" },
+        { "x": "attends", "en": "wait" },
+        { "x": "rien de plus", "en": "nothing more" }
+      ],
+      "questions": [
+        { "q": "Why do Lucien and Nina walk slowly?", "options": ["Nina is tired.", "Lucien's knee hurts.", "They want to talk."], "answer": 1 },
+        { "q": "What happened to Lucien's father in July 1973?", "options": ["He fell ill.", "He closed the shop.", "He went to Palente."], "answer": 0 },
+        { "q": "When did Lucien work in the shop that summer?", "options": ["On Sundays", "In the mornings", "At night"], "answer": 2 },
+        { "q": "What did Rachid do every evening?", "options": ["He worked in the shop.", "He told Lucien about the meetings.", "He came for dinner."], "answer": 1 },
+        { "q": "What did Lucien do after the 14th of August?", "options": ["He stayed at his bench in rue du Cadran.", "He went to every meeting.", "He left Besançon."], "answer": 0 },
+        { "q": "Where will Lucien be tomorrow at nine?", "options": ["At the hospital with Samia", "At the shop", "At the doctor's"], "answer": 2 },
+        { "q": "What did Rachid say to Lucien on the evening of the 14th of August?", "options": ["Nothing", "One word", "A lot of things"], "answer": 1 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-11-t1",
+      "title": "Les Foulées du Doubs : programme d'été",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Les Foulées du Doubs, club de course et de randonnée", "en": "Les Foulées du Doubs, running and hiking club" },
+          { "x": "Cet été, le club vous propose trois activités, pour tous les niveaux.", "en": "This summer the club offers you three activities, for all levels." }
+        ],
+        [
+          { "x": "Course à pied au bord du Doubs", "en": "Running along the Doubs" },
+          { "x": "Deux fois par semaine, le mardi et le jeudi, de 18 h 30 à 19 h 30. Départ devant la piscine.", "en": "Twice a week, on Tuesdays and Thursdays, from 6.30 to 7.30 p.m. Start in front of the swimming pool." },
+          { "x": "Groupe débutants : on court lentement, environ cinq kilomètres.", "en": "Beginners' group: we run slowly, about five kilometres." },
+          { "x": "Groupe confirmés : huit à dix kilomètres, plus vite.", "en": "Experienced group: eight to ten kilometres, faster." }
+        ],
+        [
+          { "x": "Natation", "en": "Swimming" },
+          { "x": "Le samedi matin, de 9 h à 10 h, à la piscine du quartier.", "en": "On Saturday mornings, from 9 to 10 a.m., at the local swimming pool." },
+          { "x": "Avec un entraîneur, vous nagez mieux et plus longtemps.", "en": "With a coach, you swim better and for longer." }
+        ],
+        [
+          { "x": "Randonnée dans le Haut-Doubs", "en": "Hiking in the Haut-Doubs" },
+          { "x": "Un dimanche par mois, en juillet et en août. Départ à 7 h en minibus, retour vers 19 h.", "en": "One Sunday a month, in July and August. Leaving at 7 a.m. by minibus, back at about 7 p.m." },
+          { "x": "Environ quinze kilomètres en forêt. Prenez de bonnes chaussures, deux litres d'eau et un pique-nique.", "en": "About fifteen kilometres in the forest. Bring good shoes, two litres of water and a picnic." }
+        ],
+        [
+          { "x": "Prix", "en": "Prices" },
+          { "x": "Course : gratuit pour les membres du club. Natation : 4 € la séance. Randonnée : 12 €, minibus compris.", "en": "Running: free for club members. Swimming: 4 euros a session. Hiking: 12 euros, minibus included." },
+          { "x": "Membre du club : 30 € pour l'été.", "en": "Club membership: 30 euros for the summer." },
+          { "x": "Venez essayer : la première séance est gratuite pour tout le monde !", "en": "Come and try: the first session is free for everyone!" }
+        ]
+      ],
+      "gloss": [
+        { "x": "une foulée", "en": "a stride" },
+        { "x": "proposer", "en": "to offer" },
+        { "x": "un débutant, des débutants", "en": "a beginner, beginners" },
+        { "x": "un niveau", "en": "a level" },
+        { "x": "confirmé", "en": "experienced" },
+        { "x": "un départ", "en": "a start, a departure" },
+        { "x": "un entraîneur", "en": "a coach, a trainer" },
+        { "x": "nager", "en": "to swim" },
+        { "x": "plus longtemps", "en": "for longer" },
+        { "x": "un pique-nique", "en": "a picnic" },
+        { "x": "gratuit", "en": "free (no charge)" },
+        { "x": "un membre", "en": "a member" },
+        { "x": "une séance", "en": "a session" },
+        { "x": "compris", "en": "included" },
+        { "x": "essayer", "en": "to try" }
+      ],
+      "questions": [
+        { "q": "How often does the club run along the Doubs?", "options": ["Every day", "Twice a week", "One Sunday a month"], "answer": 1 },
+        { "q": "How far does the beginners' group run?", "options": ["About five kilometres", "Eight to ten kilometres", "About fifteen kilometres"], "answer": 0 },
+        { "q": "When is the swimming?", "options": ["On Tuesday evenings", "On Sundays", "On Saturday mornings"], "answer": 2 },
+        { "q": "What must you bring on the hike?", "options": ["A swimsuit and a towel", "Good shoes, water and a picnic", "Nothing: lunch is included"], "answer": 1 },
+        { "q": "How much is one swimming session?", "options": ["4 euros", "12 euros", "Nothing for members"], "answer": 0 },
+        { "q": "What is free for everyone?", "options": ["The hike", "The minibus", "The first session"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "a2-11-t2",
+      "title": "Bien dormir, bien manger, bouger un peu",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Vous êtes assis toute la journée, au bureau ou devant un écran ?", "en": "Do you sit all day, at the office or in front of a screen?" },
+          { "x": "Anne Mercier, médecin à Besançon, vous donne cinq conseils.", "en": "Anne Mercier, a GP in Besançon, gives you five pieces of advice." }
+        ],
+        [
+          { "x": "1. Levez-vous souvent : toutes les heures, marchez deux ou trois minutes.", "en": "1. Get up often: every hour, walk for two or three minutes." },
+          { "x": "2. Bougez un peu chaque jour. Pas besoin de courir un marathon : marchez rapidement trente minutes, ou prenez l'escalier.", "en": "2. Move a little every day. No need to run a marathon: walk fast for thirty minutes, or take the stairs." },
+          { "x": "3. Mangez lentement, et pas devant l'écran.", "en": "3. Eat slowly, and not in front of the screen." },
+          { "x": "4. Buvez régulièrement de l'eau, surtout quand il fait chaud.", "en": "4. Drink water regularly, above all when it's hot." },
+          { "x": "5. Dormez bien : couchez-vous à heures fixes, et laissez votre portable dans une autre pièce la nuit.", "en": "5. Sleep well: go to bed at regular times, and leave your phone in another room at night." }
+        ],
+        [
+          { "x": "Vos questions", "en": "Your questions" },
+          { "x": "« Je cours trois fois par semaine, mais j'ai souvent mal aux genoux. Je dois arrêter ? » Paul, 45 ans", "en": "\"I run three times a week, but my knees often hurt. Must I stop?\" Paul, 45" },
+          { "x": "Pas forcément. Courez moins vite et moins longtemps, et allez voir un kinésithérapeute.", "en": "Not necessarily. Run more slowly and for less time, and go and see a physiotherapist." }
+        ],
+        [
+          { "x": "« Je dors mal depuis des mois. Qu'est-ce que je peux faire ? » Julie, 29 ans", "en": "\"I've been sleeping badly for months. What can I do?\" Julie, 29" },
+          { "x": "Le soir, mangez légèrement, et ne buvez pas de café après 16 h.", "en": "In the evening, eat lightly, and don't drink coffee after 4 p.m." },
+          { "x": "Si ça ne va pas mieux, parlez-en à votre médecin.", "en": "If it doesn't get better, talk to your doctor about it." }
+        ]
+      ],
+      "gloss": [
+        { "x": "bouger", "en": "to move" },
+        { "x": "assis", "en": "sitting" },
+        { "x": "un écran", "en": "a screen" },
+        { "x": "un conseil", "en": "a piece of advice" },
+        { "x": "pas besoin de", "en": "no need to" },
+        { "x": "rapidement", "en": "quickly, fast" },
+        { "x": "régulièrement", "en": "regularly" },
+        { "x": "à heures fixes", "en": "at regular times" },
+        { "x": "arrêter", "en": "to stop" },
+        { "x": "pas forcément", "en": "not necessarily" },
+        { "x": "moins longtemps", "en": "for less time" },
+        { "x": "légèrement", "en": "lightly" }
+      ],
+      "questions": [
+        { "q": "Who is the article for?", "options": ["Runners", "People who sit all day", "Doctors"], "answer": 1 },
+        { "q": "How often should you get up and walk?", "options": ["Every hour", "Twice a day", "Every morning"], "answer": 0 },
+        { "q": "How long should you walk fast each day?", "options": ["Two or three minutes", "An hour", "Thirty minutes"], "answer": 2 },
+        { "q": "Where should your phone be at night?", "options": ["By your bed", "In another room", "In the kitchen, switched off"], "answer": 1 },
+        { "q": "What does the doctor tell Paul?", "options": ["To run more slowly and see a physiotherapist", "To stop running", "To run every day"], "answer": 0 },
+        { "q": "What should Julie not do after 4 p.m.?", "options": ["Eat", "Walk", "Drink coffee"], "answer": 2 },
+        { "q": "How long has Julie been sleeping badly? Answer in French.", "accept": ["depuis des mois", "Depuis des mois.", "des mois", "Elle dort mal depuis des mois."] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-11-h1",
+      "title": "Les nouvelles du soir",
+      "band": "A2",
+      "kind": "news",
+      "speakersNote": "A presenter on a local radio station in Besançon: three short items.",
+      "paras": [
+        [
+          { "x": "Bonsoir, et voici les nouvelles de Besançon.", "en": "Good evening, and here is the news from Besançon." },
+          { "x": "Football d'abord : samedi, les filles du club de Battant ont battu Morteau trois buts à un.", "en": "Football first: on Saturday the Battant club's girls beat Morteau three goals to one." },
+          { "x": "Elles ont très bien joué, surtout en deuxième mi-temps.", "en": "They played very well, above all in the second half." },
+          { "x": "Leur entraîneuse est contente : « On s'entraîne trois fois par semaine, et ça marche ! »", "en": "Their coach is happy: \"We train three times a week, and it works!\"" }
+        ],
+        [
+          { "x": "Dimanche matin, c'est la Course du Doubs.", "en": "On Sunday morning it's the Doubs Race." },
+          { "x": "Le départ est à 8 h, au pont Battant. Dix kilomètres au bord de l'eau, et environ huit cents coureurs.", "en": "The start is at 8 a.m., at the pont Battant. Ten kilometres by the water, and about eight hundred runners." },
+          { "x": "Attention : le pont est fermé aux voitures de 7 h à 11 h.", "en": "Careful: the bridge is closed to cars from 7 to 11 a.m." }
+        ],
+        [
+          { "x": "Enfin, la chaleur. Il va faire très chaud cette semaine, jusqu'à trente-six degrés.", "en": "Finally, the heat. It's going to be very hot this week, up to thirty-six degrees." },
+          { "x": "Les médecins de l'hôpital donnent quelques conseils.", "en": "The hospital's doctors are giving some advice." },
+          { "x": "Buvez souvent, au moins un litre et demi d'eau par jour.", "en": "Drink often, at least one and a half litres of water a day." },
+          { "x": "Ne courez pas entre midi et 16 h.", "en": "Don't run between noon and 4 p.m." },
+          { "x": "Et téléphonez régulièrement aux personnes âgées : elles ne boivent presque jamais assez.", "en": "And phone older people regularly: they hardly ever drink enough." }
+        ]
+      ],
+      "gloss": [
+        { "x": "d'abord", "en": "first" },
+        { "x": "surtout", "en": "above all" },
+        { "x": "la deuxième mi-temps", "en": "the second half (of a match)" },
+        { "x": "une entraîneuse", "en": "a coach (a woman)" },
+        { "x": "un coureur", "en": "a runner" },
+        { "x": "enfin", "en": "finally" },
+        { "x": "au moins", "en": "at least" },
+        { "x": "régulièrement", "en": "regularly" },
+        { "x": "les personnes âgées", "en": "older people" }
+      ],
+      "questions": [
+        { "q": "Who won the football match?", "options": ["Morteau", "The Battant club's girls", "Nobody: it was a draw"], "answer": 1 },
+        { "q": "What was the score?", "options": ["Three to one", "One to three", "Three to nil"], "answer": 0 },
+        { "q": "How often does the team train?", "options": ["Twice a week", "Every day", "Three times a week"], "answer": 2 },
+        { "q": "How long is the race?", "options": ["Ten kilometres", "Eight kilometres", "Eight hundred metres"], "answer": 0 },
+        { "q": "When is the bridge closed to cars?", "options": ["All day Sunday", "From 7 to 11 a.m.", "From 8 a.m. to noon"], "answer": 1 },
+        { "q": "How much water should you drink a day?", "options": ["One litre", "Two glasses", "At least one and a half litres"], "answer": 2 },
+        { "q": "When shouldn't you run?", "options": ["Between noon and 4 p.m.", "In the morning", "On Sunday"], "answer": 0 },
+        { "q": "Who hardly ever drinks enough?", "options": ["Runners", "Older people", "Children"], "answer": 1 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-11-d1",
+      "title": "Sport and health",
+      "lines": [
+        { "x": "Elle parle couramment anglais et français.", "en": "She speaks English and French fluently." },
+        { "x": "Évidemment, il est arrivé en retard.", "en": "Of course he arrived late." },
+        { "x": "Récemment, j'ai couru dix kilomètres.", "en": "Recently I ran ten kilometres." },
+        { "x": "Conduis prudemment, il y a de la neige.", "en": "Drive carefully, there's snow." },
+        { "x": "Elle a répondu gentiment à toutes les questions.", "en": "She answered all the questions kindly." },
+        { "x": "Il a bien dormi cette nuit.", "en": "He slept well last night." },
+        { "x": "Je me sens beaucoup mieux aujourd'hui.", "en": "I feel much better today." },
+        { "x": "Nous allons à la piscine une fois par semaine.", "en": "We go to the swimming pool once a week." },
+        { "x": "Parle lentement, s'il te plaît.", "en": "Speak slowly, please." },
+        { "x": "Ils ont vraiment bien joué samedi.", "en": "They played really well on Saturday." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-11-tr1",
+      "title": "The summer of 1973",
+      "intro": "Lucien tells Nina about the summer of 1973.",
+      "lines": [
+        { "en": "In July 1973 my father fell ill.", "x": "En juillet 1973, mon père est tombé malade.", "alts": ["En juillet 1973 mon père est tombé malade.", "Mon père est tombé malade en juillet 1973."] },
+        { "en": "The doctor told him: \"You must rest.\"", "x": "Le médecin lui a dit : « Il faut vous reposer. »", "alts": ["Le médecin lui a dit : « Vous devez vous reposer. »", "Le médecin lui a dit : « Reposez-vous. »"] },
+        { "en": "So I worked at Palente by day and in the shop at night.", "x": "Alors, je travaillais à Palente le jour et à la boutique la nuit.", "alts": ["Alors je travaillais à Palente le jour et à la boutique la nuit.", "Donc, je travaillais à Palente le jour et à la boutique la nuit.", "Alors, je travaillais à Palente pendant la journée et à la boutique la nuit.", "Alors, je travaillais à Palente le jour et au magasin la nuit."] },
+        { "en": "I hardly ever slept.", "x": "Je ne dormais presque jamais.", "alts": ["Je ne dormais presque pas."] },
+        { "en": "Rachid came every evening, and I listened to him less and less.", "x": "Rachid venait tous les soirs, et je l'écoutais de moins en moins.", "alts": ["Rachid venait tous les soirs et je l'écoutais de moins en moins.", "Rachid venait chaque soir, et je l'écoutais de moins en moins."] },
+        { "en": "After the 14th of August, I didn't go to the meetings any more.", "x": "Après le 14 août, je ne suis plus allé aux réunions.", "alts": ["Après le 14 août je ne suis plus allé aux réunions.", "Après le 14 août, je n'allais plus aux réunions."] },
+        { "en": "I stayed at my bench from morning to night.", "x": "Je suis resté à mon établi du matin au soir.", "alts": ["Je restais à mon établi du matin au soir."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-11-b1",
+      "title": "My week of sport",
+      "sents": [
+        { "x": "Je fais du sport trois fois par semaine.", "en": "I do sport three times a week." },
+        { "x": "Le lundi et le jeudi, je cours environ six kilomètres au bord du lac.", "en": "On Mondays and Thursdays I run about six kilometres by the lake." },
+        { "x": "Le samedi, je joue au tennis avec ma sœur, et elle me bat presque toujours.", "en": "On Saturdays I play tennis with my sister, and she nearly always beats me." },
+        { "x": "Je ne vais presque jamais à la piscine.", "en": "I hardly ever go to the swimming pool." },
+        { "x": "La semaine dernière, je courais sous la pluie et je suis tombé.", "en": "Last week I was running in the rain and I fell." },
+        { "x": "Je me suis fait mal au genou.", "en": "I hurt my knee." },
+        { "x": "Maintenant, je marche lentement, mais je me sens mieux.", "en": "Now I walk slowly, but I feel better." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-11-s1",
+      "title": "At the doctor's",
+      "brief": "You hurt your knee running by the Doubs on Saturday. You're at the doctor's. Say vous. Say what hurts and since when, say how it happened, answer her questions, ask how often to take the tablets and whether you can run next week.",
+      "turns": [
+        {
+          "npc": "Bonjour. Asseyez-vous. Qu'est-ce qui ne va pas ?",
+          "npcEn": "Hello. Sit down. What's the matter?",
+          "intent": "Say your knee hurts, since Saturday.",
+          "accept": ["J'ai mal au genou depuis samedi.", "Bonjour, docteur. J'ai mal au genou depuis samedi.", "Mon genou me fait mal depuis samedi."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])genou(?![\\p{L}\\d])", "flags": "iu", "label": "say it's your knee" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])mal(?![\\p{L}\\d])", "flags": "iu", "label": "say it hurts" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:depuis|samedi)(?![\\p{L}\\d])", "flags": "iu", "label": "say since Saturday" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Comment est-ce que c'est arrivé ?",
+          "npcEn": "How did it happen?",
+          "intent": "Say you were running by the Doubs and you fell.",
+          "accept": ["Je courais au bord du Doubs et je suis tombé.", "Je courais au bord du Doubs, et je suis tombée.", "Je courais au bord du Doubs et je me suis fait mal."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])courais(?![\\p{L}\\d])", "flags": "iu", "label": "say you were running: je courais" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:tomb[ée]e?|fait[^\\p{L}\\d]+mal|bless[ée]e?)(?![\\p{L}\\d])", "flags": "iu", "label": "say what happened" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Et ça vous fait mal quand vous marchez ?",
+          "npcEn": "And does it hurt when you walk?",
+          "intent": "Say yes, it really hurts when you walk fast.",
+          "accept": ["Oui, ça me fait vraiment mal quand je marche vite.", "Oui, très mal, quand je marche vite.", "Oui, quand je marche vite, ça me fait très mal."],
+          "require": [
+            { "type": "regex", "pattern": "^(?![^\\p{L}]*non(?![\\p{L}\\d]))", "flags": "iu", "label": "say yes" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])mal(?![\\p{L}\\d])", "flags": "iu", "label": "say it hurts" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])vite(?![\\p{L}\\d])", "flags": "iu", "label": "say when you walk fast" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Vous avez de la fièvre ? Vous avez pris des médicaments ?",
+          "npcEn": "Do you have a temperature? Have you taken any medicine?",
+          "intent": "Say no, you haven't got a temperature, and you haven't taken anything.",
+          "accept": ["Non, je n'ai pas de fièvre, et je n'ai rien pris.", "Non, pas de fièvre. Je n'ai pas pris de médicaments.", "Non, je n'ai pas de fièvre et je n'ai pas pris de médicament."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:pas[^\\p{L}\\d]+de[^\\p{L}\\d]+fi[èe]vre|non)(?![\\p{L}\\d])", "flags": "iu", "label": "say no temperature" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:rien|pas[^\\p{L}\\d]+(?:pris[^\\p{L}\\d]+)?de[^\\p{L}\\d]+m[ée]dicaments?)(?![\\p{L}\\d])", "flags": "iu", "label": "say you've taken nothing" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bon, je vais vous examiner... Ce n'est pas grave. Prenez ces comprimés et reposez-vous.",
+          "npcEn": "Right, I'm going to examine you... It's not serious. Take these tablets and rest.",
+          "intent": "Ask how many times a day you take them.",
+          "accept": ["Je les prends combien de fois par jour ?", "Combien de fois par jour, s'il vous plaît ?", "Je dois les prendre combien de fois par jour ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])combien(?![\\p{L}\\d])", "flags": "iu", "label": "ask how many: combien" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])fois(?![\\p{L}\\d])", "flags": "iu", "label": "how many times: fois" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Trois fois par jour, pendant cinq jours, après les repas.",
+          "npcEn": "Three times a day, for five days, after meals.",
+          "intent": "Ask if you can run next week.",
+          "accept": ["Est-ce que je peux courir la semaine prochaine ?", "Je peux courir la semaine prochaine ?", "Et je pourrai courir la semaine prochaine ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])courir(?![\\p{L}\\d])", "flags": "iu", "label": "say run: courir" },
+            { "type": "regex", "pattern": "semaine[^\\p{L}\\d]+prochaine", "flags": "iu", "label": "say next week" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Pas la semaine prochaine. Marchez un peu, doucement. Vous pourrez courir à la fin du mois.",
+          "npcEn": "Not next week. Walk a little, slowly. You'll be able to run at the end of the month.",
+          "intent": "Thank the doctor and say goodbye.",
+          "accept": ["Merci beaucoup, docteur. Au revoir !", "D'accord. Merci, madame. Au revoir !", "Merci, docteur. Bonne journée !"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "thank her" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:au[^\\p{L}\\d]+revoir|bonne[^\\p{L}\\d]+(?:journ[eé]e|soir[eé]e))(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-11-k1",
+      "title": "Sport, free time and health",
+      "brief": "Answer about sport, your free time and your health. Say one or two sentences each time; for the two minute talk, say six to eight.",
+      "prompts": [
+        {
+          "x": "Tu fais du sport ? Combien de fois par semaine ?",
+          "en": "Do you do any sport? How many times a week?",
+          "s": "Samia",
+          "hints": ["Je fais de la natation ...", "Je cours ...", "... fois par semaine"],
+          "model": [
+            { "x": "Oui, je cours deux fois par semaine, le mardi et le samedi.", "en": "Yes, I run twice a week, on Tuesdays and Saturdays." },
+            { "x": "Je fais aussi de la natation de temps en temps.", "en": "I also swim from time to time." }
+          ]
+        },
+        {
+          "x": "Parle-moi de ton temps libre : qu'est-ce que tu fais, avec qui, combien de fois, et pourquoi tu aimes ça ?",
+          "en": "Tell me about your free time: what you do, who with, how often, and why you like it.",
+          "s": "Karim",
+          "hints": ["Pendant mon temps libre, je ...", "le samedi, le dimanche", "J'aime ça parce que ..."],
+          "model": [
+            { "x": "Pendant mon temps libre, je fais beaucoup de sport.", "en": "In my free time I do a lot of sport." },
+            { "x": "Je cours trois fois par semaine, le matin, avant le travail.", "en": "I run three times a week, in the morning, before work." },
+            { "x": "Le samedi, je joue au foot avec des amis de mon quartier.", "en": "On Saturdays I play football with friends from my area." },
+            { "x": "On joue sur un petit terrain près de la gare, et on s'amuse bien.", "en": "We play on a small pitch near the station, and we have a good time." },
+            { "x": "Le dimanche, je fais de temps en temps une randonnée avec ma femme.", "en": "On Sundays I sometimes go hiking with my wife." },
+            { "x": "J'aime le sport parce que je me sens mieux après.", "en": "I like sport because I feel better afterwards." },
+            { "x": "Et le soir, je lis : je lis lentement, mais je lis beaucoup.", "en": "And in the evening I read: I read slowly, but I read a lot." }
+          ]
+        },
+        {
+          "x": "Tu faisais du sport à l'école ? Tu étais bon ?",
+          "en": "Did you do sport at school? Were you good?",
+          "s": "Karim",
+          "hints": ["À l'école, je jouais ...", "J'étais bon, bonne ...", "Je n'étais pas très bon ..."],
+          "model": [
+            { "x": "Oui, je jouais au tennis le mercredi.", "en": "Yes, I played tennis on Wednesdays." },
+            { "x": "Je n'étais pas très bonne, mais j'aimais beaucoup ça.", "en": "I wasn't very good, but I loved it." }
+          ]
+        },
+        {
+          "x": "La dernière fois que tu as été malade, qu'est-ce que tu as fait ?",
+          "en": "The last time you were ill, what did you do?",
+          "s": "Samia",
+          "hints": ["J'avais de la fièvre ...", "Je suis allé chez le médecin.", "Je me suis reposé."],
+          "model": [
+            { "x": "En mars, j'avais de la fièvre et j'avais mal à la tête.", "en": "In March I had a temperature and a headache." },
+            { "x": "Je suis resté au lit pendant deux jours, et je me suis vite senti mieux.", "en": "I stayed in bed for two days, and I soon felt better." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que tu fais pour rester en forme ?",
+          "en": "What do you do to stay fit?",
+          "s": "Samia",
+          "hints": ["Je marche ...", "Je mange ...", "Je dors ..."],
+          "model": [
+            { "x": "Je marche beaucoup et je prends rarement la voiture.", "en": "I walk a lot and I rarely take the car." },
+            { "x": "Et je dors huit heures par nuit.", "en": "And I sleep eight hours a night." }
+          ]
+        },
+        {
+          "x": "Tu préfères regarder le sport ou en faire ?",
+          "en": "Do you prefer watching sport or doing it?",
+          "s": "Karim",
+          "hints": ["Je préfère regarder ...", "Je préfère en faire ..."],
+          "model": [
+            { "x": "Je préfère en faire.", "en": "I prefer doing it." },
+            { "x": "Je regarde parfois des matchs à la télé, mais je préfère jouer.", "en": "I sometimes watch matches on TV, but I prefer playing." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-11-w1",
+      "title": "No running on Saturday",
+      "prompt": "Write to a friend (tu). You can't come running on Saturday because you've hurt your knee. Say how it happened, what the doctor gave you or told you to do, and when you hope to run again. 60 to 80 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["Say you can't come on Saturday.", "How you hurt your knee: what you were doing, what happened.", "The doctor: what she gave you, what you must do.", "When you hope to run again, and a friendly ending."],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "Say you can't come", "type": "regex", "pattern": "ne (peux|pourrai) pas|d[ée]sol[ée]", "flags": "i" },
+        { "label": "Your knee", "type": "regex", "pattern": "genou", "flags": "i" },
+        { "label": "What you were doing: the imperfect", "type": "regex", "pattern": "\\b(?:je\\s+|j['’])(?:me\\s+|m['’])?\\S*ais\\b", "flags": "i" },
+        { "label": "The doctor", "type": "regex", "pattern": "m[ée]decin|docteur", "flags": "i" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t", "flags": "i" }
+      ],
+      "model": "Salut Julie ! Désolée, je ne peux pas venir courir samedi. Mardi soir, je courais au bord du lac et je suis tombée. Je me suis fait mal au genou, et maintenant je marche très lentement ! Je suis allée chez le médecin hier. Elle m'a examinée et elle m'a donné des comprimés. Je dois me reposer pendant deux semaines. J'espère courir avec vous à la fin du mois. Bon entraînement ! Bises, Claire"
+    },
+    {
+      "id": "a2-11-w2",
+      "title": "My week",
+      "prompt": "Write an email to a friend about your week: what you do every day, what you do from time to time, what you never do, and what you would like to change. 80 to 100 words.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["A greeting.", "What you do every day.", "What you do from time to time, and how often.", "What you never do.", "What you would like to change, a question and an ending."],
+      "checks": [
+        { "label": "At least 80 words", "type": "minWords", "n": 80 },
+        { "label": "Every day", "type": "regex", "pattern": "tous les jours|chaque jour|tous les (matins|soirs)", "flags": "i" },
+        { "label": "From time to time or how often", "type": "regex", "pattern": "de temps en temps|parfois|fois par|souvent|rarement", "flags": "i" },
+        { "label": "Never", "type": "regex", "pattern": "jamais", "flags": "i" },
+        { "label": "What you'd like: j'aimerais or je voudrais", "type": "regex", "pattern": "aimerais|voudrais", "flags": "i" }
+      ],
+      "model": "Chère Emma, voici ma semaine. Tous les jours, je me lève à sept heures et je vais au travail à vélo. Je travaille beaucoup, et je mange souvent trop vite, au bureau. Le mardi et le jeudi, je vais à la piscine après le travail. De temps en temps, le samedi, je fais une randonnée avec des amis. Je ne regarde presque jamais la télévision, et je ne fais jamais de ski : c'est trop cher ! J'aimerais dormir plus et manger plus lentement. Et toi, comment est ta semaine ? Bises, Paul"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Le bébé dort : parle ___ !", "options": ["doux", "doucement", "douce"], "answer": 1, "why": "Douce + -ment: doucement.", "lesson": "a2-11-l1" },
+    { "kind": "choose", "q": "C'est ___ trop cher.", "options": ["vraiment", "vraiement", "vrayment"], "answer": 0, "why": "Vrai ends in a vowel: vraiment.", "lesson": "a2-11-l1" },
+    { "kind": "gap", "q": "___, il a oublié ses clés ! (évident)", "x": "Évidemment", "alts": ["évidemment"], "en": "Of course he's forgotten his keys!", "why": "Évident ends in -ent: évidemment.", "lesson": "a2-11-l1" },
+    { "kind": "type", "en": "My father speaks English fluently.", "x": "Mon père parle couramment anglais.", "alts": ["Mon père parle anglais couramment.", "Mon père parle couramment l'anglais.", "Mon père parle l'anglais couramment."], "why": "Courant makes couramment.", "lesson": "a2-11-l1" },
+    { "kind": "fix", "bad": "Il travaille sérieusment.", "x": "Il travaille sérieusement.", "en": "He works seriously.", "why": "Sérieuse + -ment.", "lesson": "a2-11-l1" },
+    { "kind": "choose", "q": "What is true?", "x": "Je parle seulement un peu italien.", "options": ["I don't speak Italian.", "I speak Italian well.", "I speak only a little Italian."], "answer": 2, "why": "Seulement = only.", "lesson": "a2-11-l1" },
+    { "kind": "choose", "q": "We often eat at the café.", "options": ["Nous mangeons souvent au café.", "Nous souvent mangeons au café.", "Nous mangeons au café souventement."], "answer": 0, "why": "The adverb goes after the verb.", "lesson": "a2-11-l2" },
+    { "kind": "choose", "q": "I ate too much.", "options": ["J'ai mangé trop.", "Je trop ai mangé.", "J'ai trop mangé."], "answer": 2, "why": "Trop between the helper and the participle.", "lesson": "a2-11-l2" },
+    { "kind": "gap", "q": "Ils ___ tous les matins dans le parc. (courir)", "x": "courent", "en": "They run in the park every morning.", "why": "Ils courent.", "lesson": "a2-11-l2" },
+    { "kind": "gap", "q": "Dimanche prochain, je ___ dix kilomètres. (courir, future)", "x": "courrai", "en": "Next Sunday I'll run ten kilometres.", "why": "The future of courir has two r.", "lesson": "a2-11-l2" },
+    { "kind": "type", "en": "I play tennis once a week.", "x": "Je joue au tennis une fois par semaine.", "why": "Jouer au tennis. Une fois par semaine.", "lesson": "a2-11-l2" },
+    { "kind": "order", "en": "They played well.", "x": "Ils ont bien joué.", "chips": ["ils", "ont", "bien", "joué"], "lesson": "a2-11-l2" },
+    { "kind": "fix", "bad": "Je fais le ski en janvier.", "x": "Je fais du ski en janvier.", "en": "I ski in January.", "why": "Faire du ski.", "lesson": "a2-11-l2" },
+    { "kind": "choose", "q": "How often does Claire swim?", "x": "Claire va à la piscine tous les deux jours.", "options": ["Twice a day", "Every other day", "Every day"], "answer": 1, "why": "Tous les deux jours = every other day.", "lesson": "a2-11-l2" },
+    { "kind": "choose", "q": "Il a mal ___ pieds.", "options": ["au", "à les", "aux"], "answer": 2, "why": "À + les = aux.", "lesson": "a2-11-l3" },
+    { "kind": "choose", "q": "Where must he go?", "x": "C'est grave : il faut aller aux urgences.", "options": ["To A&E", "To the chemist's", "Home to bed"], "answer": 0, "why": "Les urgences = A&E.", "lesson": "a2-11-l3" },
+    { "kind": "gap", "q": "Vous ___ mieux, madame ? (se sentir)", "x": "vous sentez", "en": "Do you feel better, madam?", "why": "Vous vous sentez.", "lesson": "a2-11-l3" },
+    { "kind": "type", "en": "Don't worry. (vous)", "x": "Ne vous inquiétez pas.", "why": "Vous: ne vous inquiétez pas.", "lesson": "a2-11-l3" },
+    { "kind": "fix", "bad": "Je sens fatigué ce soir.", "x": "Je me sens fatigué ce soir.", "alts": ["Je me sens fatiguée ce soir."], "en": "I feel tired this evening.", "why": "How you feel: se sentir.", "lesson": "a2-11-l3" },
+    { "kind": "type", "en": "I've got toothache.", "x": "J'ai mal aux dents.", "why": "À + les = aux.", "lesson": "a2-11-l3" }
+  ]
+}

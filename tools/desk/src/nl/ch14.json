@@ -1,0 +1,972 @@
+{
+  "id": "a2-02",
+  "band": "A2",
+  "n": 2,
+  "title": "Went, saw, wrote: the irregular past",
+  "goal": "Tell about a trip or a holiday with the common irregular pasts, and talk about the weather.",
+  "canDo": [
+    "Use the past of about sixty common irregular verbs, one person and more: gaf, gaven",
+    "Tell about a holiday or a day out in the past",
+    "Talk about the weather and the seasons, and make small talk about it",
+    "Read a simple holiday brochure"
+  ],
+  "lessons": [
+    {
+      "id": "a2-02-l1",
+      "title": "Wrote, chose, closed, found: vowel groups 1",
+      "canDo": "Use the past of strong verbs with ij, ie, ui, i and e: schreef, koos, sloot, vond, trok.",
+      "intro": "Strong verbs (sterke werkwoorden) change their vowel in the past and add no -te or -de: schrijven, schreef. More than one person adds -en. Verbs with the same vowel often change in the same way, so learn them in groups.",
+      "words": [
+        { "x": "de vakantie", "en": "holiday" },
+        { "x": "het vliegtuig", "en": "plane" },
+        { "x": "vliegen (vloog, gevlogen)", "en": "to fly" },
+        { "x": "de koffer", "en": "suitcase" },
+        { "x": "inpakken (pakte in, ingepakt)", "en": "to pack" },
+        { "x": "het buitenland", "en": "abroad, other countries" },
+        { "x": "de kust", "en": "coast" },
+        { "x": "het bos", "en": "wood, forest" },
+        { "x": "de berg", "en": "mountain" },
+        { "x": "het meer (meren)", "en": "lake" },
+        { "x": "de camping", "en": "campsite" },
+        { "x": "krijgen (kreeg, gekregen)", "en": "to get" },
+        { "x": "kiezen (koos, gekozen)", "en": "to choose" },
+        { "x": "rijden (reed, gereden)", "en": "to drive, to ride" },
+        { "x": "verliezen (verloor, verloren)", "en": "to lose" },
+        { "x": "sluiten (sloot, gesloten)", "en": "to close" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "ij becomes ee" },
+        { "t": "table", "head": ["Infinitive", "Past, one person", "Past, more than one", "Participle", "English"], "rows": [
+          ["blijven", "bleef", "bleven", "is gebleven", "stayed"],
+          ["schrijven", "schreef", "schreven", "geschreven", "wrote"],
+          ["kijken", "keek", "keken", "gekeken", "looked, watched"],
+          ["krijgen", "kreeg", "kregen", "gekregen", "got"],
+          ["rijden", "reed", "reden", "gereden", "drove, rode"],
+          ["lijken", "leek", "leken", "geleken", "seemed, looked like"],
+          ["begrijpen", "begreep", "begrepen", "begrepen", "understood"],
+          ["verdwijnen", "verdween", "verdwenen", "is verdwenen", "disappeared"]
+        ], "targetCols": [0, 1, 2, 3] },
+        { "t": "h", "text": "ie and ui become oo" },
+        { "t": "table", "head": ["Infinitive", "Past, one person", "Past, more than one", "Participle", "English"], "rows": [
+          ["kiezen", "koos", "kozen", "gekozen", "chose"],
+          ["verliezen", "verloor", "verloren", "verloren", "lost"],
+          ["vliegen", "vloog", "vlogen", "gevlogen", "flew"],
+          ["bieden", "bood", "boden", "geboden", "offered"],
+          ["vriezen", "vroor", "vroren", "gevroren", "froze"],
+          ["sluiten", "sloot", "sloten", "gesloten", "closed"],
+          ["ruiken", "rook", "roken", "geroken", "smelled"]
+        ], "targetCols": [0, 1, 2, 3] },
+        { "t": "h", "text": "i and e become o" },
+        { "t": "table", "head": ["Infinitive", "Past, one person", "Past, more than one", "Participle", "English"], "rows": [
+          ["drinken", "dronk", "dronken", "gedronken", "drank"],
+          ["beginnen", "begon", "begonnen", "is begonnen", "began"],
+          ["vinden", "vond", "vonden", "gevonden", "found"],
+          ["winnen", "won", "wonnen", "gewonnen", "won"],
+          ["zingen", "zong", "zongen", "gezongen", "sang"],
+          ["zwemmen", "zwom", "zwommen", "gezwommen", "swam"],
+          ["trekken", "trok", "trokken", "getrokken", "pulled"],
+          ["vertrekken", "vertrok", "vertrokken", "is vertrokken", "left"]
+        ], "targetCols": [0, 1, 2, 3] },
+        { "t": "h", "text": "Spelling the plural" },
+        { "t": "list", "items": [
+          "<i>bleef, bleven</i>: one e, because the syllable is open",
+          "<i>won, wonnen</i> and <i>begon, begonnen</i>: double n after a short o",
+          "<i>koos, kozen</i>: s becomes z, as in the infinitive kiezen",
+          "<i>schreef, schreven</i>: f becomes v, as in the infinitive schrijven"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "We vertrokken om zeven uur en kwamen om tien uur aan.", "en": "We left at seven and arrived at ten." },
+          { "x": "In Frankrijk reden we elke dag naar de kust.", "en": "In France we drove to the coast every day." },
+          { "x": "Ik koos de kleine koffer.", "en": "I chose the small suitcase." },
+          { "x": "Het vroor 's nachts.", "en": "It froze at night." },
+          { "x": "De kinderen zwommen elke ochtend in het meer.", "en": "The children swam in the lake every morning." }
+        ] },
+        { "t": "h", "text": "Holiday phrases" },
+        { "t": "list", "items": [
+          "<i>op vakantie gaan</i>: to go on holiday",
+          "<i>naar het buitenland gaan</i>: to go abroad",
+          "<i>met het vliegtuig</i>: by plane",
+          "<i>aan de kust</i>: on the coast"
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik schrijfde</i> is wrong. Schrijven is strong: <i>Ik schreef</i>.<br><i>Wij bleefden</i> and <i>wij bleefen</i> are wrong: <i>Wij bleven</i>.<br><i>Wij wonen</i> is the present of wonen, to live. The past of winnen is <i>wij wonnen</i>." }
+      ],
+      "rules": [
+        "Strong verbs change the vowel and add no -te or -de: schrijven, schreef.",
+        "ij becomes ee: bleef, schreef, reed. ie and ui become oo: koos, vloog, sloot.",
+        "i and e become o: dronk, vond, zwom, trok.",
+        "More than one adds -en: bleven, kozen, wonnen, schreven."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Where did they drive to every day?", "x": "In Spanje reden we elke dag naar de kust.", "options": ["to the mountains", "to the coast", "to the lake"], "answer": 1, "why": "De kust = the coast." },
+            { "q": "\"We stayed at home\": which one?", "options": ["We bleefden thuis.", "We blijfden thuis.", "We bleven thuis."], "answer": 2, "why": "Blijven, bleef, bleven: one e in the plural." },
+            { "q": "What did Joost lose?", "x": "Op de camping verloor Joost zijn sleutels.", "options": ["his keys", "his suitcase", "his tent"], "answer": 0, "why": "Verloor = lost." },
+            { "q": "\"They chose a campsite by the lake\": which one?", "options": ["Ze kozen een camping bij het meer.", "Ze koosen een camping bij het meer.", "Ze kiesden een camping bij het meer."], "answer": 0, "why": "Koos, kozen: s becomes z in the plural." },
+            { "q": "Who won?", "x": "Mijn broers wonnen, maar ik won niet.", "options": ["the speaker", "the brothers", "nobody"], "answer": 1, "why": "Wonnen = won, more than one person." },
+            { "q": "When did the film start?", "x": "De film begon om acht uur, maar wij kwamen pas om kwart over acht.", "options": ["at a quarter past eight", "at half past eight", "at eight"], "answer": 2, "why": "Begon = started." },
+            { "q": "\"I wrote a letter\": which one?", "options": ["Ik schrijfde een brief.", "Ik schreef een brief.", "Ik schreven een brief."], "answer": 1, "why": "Schrijven, schreef: no -de." },
+            { "q": "How did they travel?", "x": "We vlogen naar Spanje en daarna namen we de bus naar de kust.", "options": ["by train and by bus", "by car", "by plane and by bus"], "answer": 2, "why": "Vlogen = flew." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The past of the verb",
+          "help": "Put the verb in brackets in the simple past.",
+          "items": [
+            { "q": "Vorig jaar ___ we drie weken in Italië. (blijven)", "x": "bleven", "en": "Last year we stayed in Italy for three weeks.", "why": "Blijven, bleef, bleven." },
+            { "q": "Ik ___ een brief aan mijn moeder. (schrijven)", "x": "schreef", "en": "I wrote a letter to my mother.", "why": "Schrijven, schreef: no -de." },
+            { "q": "We ___ om zes uur 's ochtends. (vertrekken)", "x": "vertrokken", "en": "We left at six in the morning.", "why": "Vertrekken, vertrok, vertrokken." },
+            { "q": "De kinderen ___ in het meer. (zwemmen)", "x": "zwommen", "en": "The children swam in the lake.", "why": "Zwom, zwommen: double m after a short o." },
+            { "q": "Clare ___ de blauwe koffer. (kiezen)", "x": "koos", "en": "Clare chose the blue suitcase.", "why": "Kiezen, koos." },
+            { "q": "Het ___ die nacht in de bergen. (vriezen)", "x": "vroor", "en": "It froze in the mountains that night.", "why": "Vriezen, vroor." },
+            { "q": "Mijn ouders ___ een mooie kamer aan de kust. (krijgen)", "x": "kregen", "en": "My parents got a lovely room on the coast.", "why": "Krijgen, kreeg, kregen." },
+            { "q": "We ___ een oude kaart in de kast. (vinden)", "x": "vonden", "en": "We found an old map in the cupboard.", "why": "Vinden, vond, vonden." },
+            { "q": "Hij ___ de deur en ging naar bed. (sluiten)", "x": "sloot", "en": "He closed the door and went to bed.", "why": "Sluiten, sloot." },
+            { "q": "___ jullie elke dag naar het strand? (rijden)", "x": "Reden", "en": "Did you drive to the beach every day?", "why": "Rijden, reed, reden: one e in the plural." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "We flew to Ireland.", "x": "We vlogen naar Ierland.", "why": "Vliegen, vloog, vlogen." },
+            { "en": "Yesterday I packed my suitcase.", "x": "Gisteren pakte ik mijn koffer in.", "alts": ["Ik pakte gisteren mijn koffer in.", "Gisteren pakte ik mijn koffer.", "Ik pakte gisteren mijn koffer."], "why": "Inpakken is regular and splits: pakte ... in." },
+            { "en": "We stayed on the coast for a week.", "x": "We bleven een week aan de kust.", "alts": ["We bleven een week lang aan de kust."], "why": "Blijven, bleven." },
+            { "en": "She drank coffee and he drank tea.", "x": "Ze dronk koffie en hij dronk thee.", "why": "Drinken, dronk." },
+            { "en": "Did you find the key? (to a friend)", "x": "Vond je de sleutel?", "alts": ["Heb je de sleutel gevonden?"], "why": "Vinden, vond." },
+            { "en": "The shops closed at six o'clock.", "x": "De winkels sloten om zes uur.", "alts": ["Om zes uur sloten de winkels."], "why": "Sluiten, sloot, sloten." },
+            { "en": "Last summer they went abroad.", "x": "Vorige zomer gingen ze naar het buitenland.", "alts": ["Ze gingen vorige zomer naar het buitenland.", "Afgelopen zomer gingen ze naar het buitenland.", "Ze gingen afgelopen zomer naar het buitenland.", "Vorige zomer zijn ze naar het buitenland gegaan.", "Ze zijn vorige zomer naar het buitenland gegaan."], "why": "Gaan, ging, gingen." },
+            { "en": "Fenna won and her friends lost.", "x": "Fenna won en haar vrienden verloren.", "alts": ["Fenna won en haar vriendinnen verloren."], "why": "Won, and verloren for more than one." },
+            { "en": "It froze last night.", "x": "Het vroor vannacht.", "alts": ["Vannacht vroor het."], "why": "Vriezen, vroor." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three or four sentences about a holiday or a trip: where you went, how you travelled, where you stayed and one thing you did.",
+              "checks": [
+                { "label": "A strong past: ging, bleef, reed, vloog, zwom", "type": "regex", "pattern": "\\b(ging|gingen|bleef|bleven|reed|reden|vloog|vlogen|koos|kozen|zwom|zwommen|vond|vonden|kreeg|kregen|dronk|dronken|vertrok|vertrokken|keek|keken)\\b" },
+                { "label": "A place: de kust, de bergen, een meer, een camping", "type": "regex", "pattern": "kust|berg|bos|meer|camping|buitenland|strand|stad|hotel|huisje" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Vorig jaar gingen we met de auto naar Oostenrijk. We bleven twee weken op een camping aan een meer. Elke ochtend zwommen we in het meer, en op een dag reden we naar een hoge berg."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-02-l2",
+      "title": "Gave, read, ate, walked: vowel groups 2, and the weather",
+      "canDo": "Use the past of strong verbs with e, a and oo, and say what the weather was like.",
+      "intro": "More groups of strong verbs. In the first group the plural has a long a: gaf, gaven. Then the weather in the past: het regende, het vroor, de zon scheen.",
+      "words": [
+        { "x": "de sneeuw", "en": "snow" },
+        { "x": "sneeuwen", "en": "to snow" },
+        { "x": "het onweer", "en": "thunderstorm" },
+        { "x": "de bui", "en": "shower (of rain)" },
+        { "x": "de wolk", "en": "cloud" },
+        { "x": "bewolkt", "en": "cloudy" },
+        { "x": "zonnig", "en": "sunny" },
+        { "x": "nat (natte)", "en": "wet" },
+        { "x": "droog (droge)", "en": "dry" },
+        { "x": "heet (hete)", "en": "hot" },
+        { "x": "de graad (graden)", "en": "degree" },
+        { "x": "de temperatuur (temperaturen)", "en": "temperature" },
+        { "x": "het weerbericht", "en": "weather forecast" },
+        { "x": "de mist", "en": "fog" },
+        { "x": "vriezen (vroor, gevroren)", "en": "to freeze" },
+        { "x": "vallen (viel, is gevallen)", "en": "to fall" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Pasts with a" },
+        { "t": "p", "html": "The plural has a long a, written with one a: <i>gaf, gaven</i>; <i>at, aten</i>. In <i>las, lazen</i> the s becomes z, as in lezen." },
+        { "t": "table", "head": ["Infinitive", "Past, one person", "Past, more than one", "Participle", "English"], "rows": [
+          ["geven", "gaf", "gaven", "gegeven", "gave"],
+          ["lezen", "las", "lazen", "gelezen", "read"],
+          ["eten", "at", "aten", "gegeten", "ate"],
+          ["vergeten", "vergat", "vergaten", "vergeten", "forgot"],
+          ["zitten", "zat", "zaten", "gezeten", "sat"],
+          ["liggen", "lag", "lagen", "gelegen", "lay"],
+          ["zien", "zag", "zagen", "gezien", "saw"],
+          ["spreken", "sprak", "spraken", "gesproken", "spoke"],
+          ["nemen", "nam", "namen", "genomen", "took"],
+          ["breken", "brak", "braken", "gebroken", "broke"],
+          ["komen", "kwam", "kwamen", "is gekomen", "came"]
+        ], "targetCols": [0, 1, 2, 3] },
+        { "t": "h", "text": "Pasts with oe, ie and i" },
+        { "t": "table", "head": ["Infinitive", "Past, one person", "Past, more than one", "Participle", "English"], "rows": [
+          ["dragen", "droeg", "droegen", "gedragen", "carried, wore"],
+          ["slaan", "sloeg", "sloegen", "geslagen", "hit"],
+          ["vragen", "vroeg", "vroegen", "gevraagd", "asked"],
+          ["lopen", "liep", "liepen", "gelopen", "walked"],
+          ["slapen", "sliep", "sliepen", "geslapen", "slept"],
+          ["roepen", "riep", "riepen", "geroepen", "called, shouted"],
+          ["vallen", "viel", "vielen", "is gevallen", "fell"],
+          ["laten", "liet", "lieten", "gelaten", "let, left"],
+          ["houden", "hield", "hielden", "gehouden", "held, kept"],
+          ["helpen", "hielp", "hielpen", "geholpen", "helped"],
+          ["sterven", "stierf", "stierven", "is gestorven", "died"],
+          ["hangen", "hing", "hingen", "gehangen", "hung"],
+          ["gaan", "ging", "gingen", "is gegaan", "went"],
+          ["vangen", "ving", "vingen", "gevangen", "caught"]
+        ], "targetCols": [0, 1, 2, 3] },
+        { "t": "h", "text": "The weather, now and in the past" },
+        { "t": "table", "head": ["Now", "Past", "English"], "rows": [
+          ["het regent", "het regende", "it rains, it rained"],
+          ["het sneeuwt", "het sneeuwde", "it snows, it snowed"],
+          ["het vriest", "het vroor", "it is freezing, it froze"],
+          ["het onweert", "het onweerde", "there's a thunderstorm, there was a thunderstorm"],
+          ["het waait", "het waaide (also woei)", "it is windy, it was windy"],
+          ["de zon schijnt", "de zon scheen", "the sun shines, the sun shone"],
+          ["er valt regen", "er viel sneeuw", "rain falls, snow fell"]
+        ], "targetCols": [0, 1] },
+        { "t": "list", "items": [
+          "<i>Het is zonnig, bewolkt, mistig.</i>: It's sunny, cloudy, foggy.",
+          "<i>Het is twintig graden.</i>: It's twenty degrees.",
+          "<i>Het was min drie.</i>: It was minus three.",
+          "<i>Hoe warm is het?</i>: How warm is it?",
+          "<i>Wat voor weer wordt het morgen?</i>: What will the weather be like tomorrow?",
+          "<i>in de lente, in de zomer, in de herfst, in de winter</i>: in spring, summer, autumn, winter"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Het weerbericht zegt dat het gaat regenen.", "en": "The forecast says it's going to rain." },
+          { "x": "We liepen naar huis en kregen een bui.", "en": "We walked home and got caught in a shower." },
+          { "x": "In de winter viel er veel sneeuw en het vroor elke nacht.", "en": "In the winter a lot of snow fell and it froze every night." },
+          { "x": "We zaten de hele middag in de zon.", "en": "We sat in the sun all afternoon." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Wij gafen</i> and <i>wij gaafden</i> are wrong: <i>Wij gaven</i>.<br><i>Wij lasen</i> is wrong: <i>Wij lazen</i>.<br><i>Ik ben warm</i> is wrong for I'm hot. Say <i>Ik heb het warm</i>." }
+      ],
+      "rules": [
+        "Pasts with a have a long a in the plural: gaf, gaven; at, aten; las, lazen.",
+        "Others have oe, ie or i: droeg, vroeg, liep, sliep, hield, ging.",
+        "Weather verbs take het: het regende, het vroor, het waaide.",
+        "Ik heb het warm, ik heb het koud: not ik ben warm."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "\"We gave him a book\": which one?", "options": ["We gaafden hem een boek.", "We gaven hem een boek.", "We gafen hem een boek."], "answer": 1, "why": "Gaf, gaven: a long a, written with one a." },
+            { "q": "What is the weather like today?", "x": "Gisteren viel er veel sneeuw, en vandaag is het min vijf.", "options": ["very cold", "warm and wet", "foggy"], "answer": 0, "why": "Min vijf = minus five." },
+            { "q": "What will the weather be like tomorrow?", "x": "Het weerbericht zegt dat het morgen zonnig wordt.", "options": ["cloudy", "sunny", "wet"], "answer": 1, "why": "Zonnig = sunny." },
+            { "q": "Where were they when the storm came?", "x": "Toen het onweerde, zaten we in de auto.", "options": ["on the beach", "in the tent", "in the car"], "answer": 2, "why": "Zaten = sat, were sitting." },
+            { "q": "\"They read the paper\" (yesterday): which one?", "options": ["Ze leesden de krant.", "Ze lasen de krant.", "Ze lazen de krant."], "answer": 2, "why": "Las, lazen: s becomes z." },
+            { "q": "What happened on the way to the station?", "x": "We liepen naar het station en kregen een bui.", "options": ["They got caught in a shower.", "They got lost.", "They missed the train."], "answer": 0, "why": "Een bui krijgen = to get caught in a shower." },
+            { "q": "What did grandad do?", "x": "Opa sliep in de tuin en oma las een boek.", "options": ["He read.", "He worked in the garden.", "He slept."], "answer": 2, "why": "Sliep = slept." },
+            { "q": "You're very hot. What do you say?", "options": ["Ik ben heet.", "Ik heb het warm.", "Ik ben warm."], "answer": 1, "why": "Ik heb het warm = I'm hot." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The past of the verb",
+          "help": "Put the verb in brackets in the simple past.",
+          "items": [
+            { "q": "Mijn opa ___ ons elke zondag een euro. (geven)", "x": "gaf", "en": "My grandad gave us a euro every Sunday.", "why": "Geven, gaf." },
+            { "q": "We ___ de hele avond aan tafel. (zitten)", "x": "zaten", "en": "We sat at the table all evening.", "why": "Zat, zaten." },
+            { "q": "De kinderen ___ elke avond een boek. (lezen)", "x": "lazen", "en": "The children read a book every evening.", "why": "Las, lazen: s becomes z." },
+            { "q": "Ik ___ mijn telefoon thuis. (vergeten)", "x": "vergat", "en": "I left my phone at home.", "why": "Vergeten, vergat." },
+            { "q": "Fenna ___ van haar fiets. (vallen)", "x": "viel", "en": "Fenna fell off her bike.", "why": "Vallen, viel." },
+            { "q": "Wij ___ tot negen uur. (slapen)", "x": "sliepen", "en": "We slept until nine.", "why": "Slapen, sliep, sliepen." },
+            { "q": "De zon ___ de hele dag. (schijnen)", "x": "scheen", "en": "The sun shone all day.", "why": "Schijnen, scheen." },
+            { "q": "Joost ___ alle koffers naar de auto. (dragen)", "x": "droeg", "en": "Joost carried all the suitcases to the car.", "why": "Dragen, droeg." },
+            { "q": "Gisteren ___ het de hele dag. (sneeuwen)", "x": "sneeuwde", "en": "Yesterday it snowed all day.", "why": "Sneeuwen is regular: sneeuwde." },
+            { "q": "We ___ de bus van acht uur. (nemen)", "x": "namen", "en": "We took the eight o'clock bus.", "why": "Nemen, nam, namen." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "It snowed all night.", "x": "Het sneeuwde de hele nacht.", "why": "Sneeuwen is regular: sneeuwde." },
+            { "en": "We ate fish on the coast.", "x": "We aten vis aan de kust.", "alts": ["Aan de kust aten we vis."], "why": "Eten, at, aten." },
+            { "en": "Yesterday it was minus three.", "x": "Gisteren was het min drie.", "alts": ["Het was gisteren min drie.", "Gisteren was het min drie graden.", "Het was gisteren min drie graden."], "why": "Min drie = minus three." },
+            { "en": "The sun shone all week.", "x": "De zon scheen de hele week.", "why": "Schijnen, scheen." },
+            { "en": "She helped me with my suitcase.", "x": "Ze hielp me met mijn koffer.", "alts": ["Ze hielp mij met mijn koffer."], "why": "Helpen, hielp." },
+            { "en": "I forgot my keys.", "x": "Ik vergat mijn sleutels.", "alts": ["Ik ben mijn sleutels vergeten.", "Ik heb mijn sleutels vergeten."], "why": "Vergeten, vergat." },
+            { "en": "What will the weather be like tomorrow?", "x": "Wat voor weer wordt het morgen?", "alts": ["Hoe wordt het weer morgen?"], "why": "Wat voor weer wordt het?" },
+            { "en": "We walked home in the rain.", "x": "We liepen in de regen naar huis.", "alts": ["We liepen naar huis in de regen."], "why": "Lopen, liep, liepen." },
+            { "en": "It was thirty degrees and very hot.", "x": "Het was dertig graden en erg heet.", "alts": ["Het was dertig graden en heel heet.", "Het was 30 graden en erg heet.", "Het was 30 graden en heel heet.", "Het was dertig graden en erg warm.", "Het was dertig graden en heel warm.", "Het was 30 graden en erg warm.", "Het was 30 graden en heel warm."], "why": "Graden: the plural of graad." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What was the weather like last week where you live? Write three sentences: a day with rain or wind, a sunny day, and how warm or cold it was.",
+              "checks": [
+                { "label": "The weather in the past: het regende, de zon scheen", "type": "regex", "pattern": "regende|sneeuwde|vroor|waaide|woei|scheen|onweerde|\\bwas\\b.*\\b(zonnig|bewolkt|koud|warm|heet|nat|droog|mistig|fris)\\b" },
+                { "label": "How warm: graden, min", "type": "regex", "pattern": "graden|graad|\\bmin\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Maandag en dinsdag regende het de hele dag, en het waaide hard. Op vrijdag scheen de zon en ik zat 's middags in de tuin. Het was achttien graden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-02-l3",
+      "title": "Brought, thought, bought: irregular verbs and small talk",
+      "canDo": "Use the past of the common irregular verbs, tell about a holiday, and make small talk about the weather.",
+      "intro": "These common verbs fit no group, so learn them one by one. Then: the perfect for the news of a holiday, the past for the story, and set phrases for small talk about the weather.",
+      "words": [
+        { "x": "brengen (bracht, gebracht)", "en": "to bring, to take" },
+        { "x": "genieten (genoot, genoten)", "en": "to enjoy" },
+        { "x": "de folder", "en": "brochure, leaflet" },
+        { "x": "de rondleiding", "en": "guided tour" },
+        { "x": "het uitzicht", "en": "view" },
+        { "x": "het museum (musea)", "en": "museum" },
+        { "x": "de ansichtkaart", "en": "picture postcard" },
+        { "x": "bruin", "en": "brown, tanned" },
+        { "x": "het terras", "en": "terrace (of a café)" },
+        { "x": "het ijs", "en": "ice, ice cream" },
+        { "x": "benauwd", "en": "close, muggy" },
+        { "x": "het vliegveld", "en": "airport" },
+        { "x": "onderweg", "en": "on the way" },
+        { "x": "de grens (grenzen)", "en": "border" },
+        { "x": "de zonnebrandcrème", "en": "sun cream" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Irregular verbs" },
+        { "t": "table", "head": ["Infinitive", "Past, one person", "Past, more than one", "Participle", "English"], "rows": [
+          ["hebben", "had", "hadden", "gehad", "had"],
+          ["zijn", "was", "waren", "is geweest", "was, were"],
+          ["doen", "deed", "deden", "gedaan", "did"],
+          ["staan", "stond", "stonden", "gestaan", "stood"],
+          ["weten", "wist", "wisten", "geweten", "knew"],
+          ["zeggen", "zei", "zeiden", "gezegd", "said"],
+          ["worden", "werd", "werden", "is geworden", "became"],
+          ["brengen", "bracht", "brachten", "gebracht", "brought, took"],
+          ["denken", "dacht", "dachten", "gedacht", "thought"],
+          ["kopen", "kocht", "kochten", "gekocht", "bought"],
+          ["zoeken", "zocht", "zochten", "gezocht", "looked for"]
+        ], "targetCols": [0, 1, 2, 3] },
+        { "t": "p", "html": "The modals: <i>kunnen, kon, konden</i>; <i>moeten, moest, moesten</i>; <i>mogen, mocht, mochten</i>; <i>willen, wilde, wilden</i>. In speech people also say <i>wou</i> for wilde." },
+        { "t": "h", "text": "Telling about a holiday" },
+        { "t": "p", "html": "Give the news in the perfect, then tell the story in the past." },
+        { "t": "ex", "items": [
+          { "x": "Ik ben in Frankrijk geweest.", "en": "I've been to France." },
+          { "x": "We gingen met de auto, het regende de hele week, maar we hadden het gezellig.", "en": "We went by car, it rained all week, but we had a nice time." },
+          { "x": "Was het leuk? Hoe was het weer?", "en": "Was it nice? What was the weather like?" },
+          { "x": "Onderweg stonden we twee uur in de file bij de grens.", "en": "On the way we were stuck in a queue of traffic at the border for two hours." }
+        ] },
+        { "t": "h", "text": "Small talk about the weather" },
+        { "t": "list", "items": [
+          "<i>Lekker weertje, hè?</i>: Lovely weather, isn't it?",
+          "<i>Wat een weer!</i>: What weather! (good or bad)",
+          "<i>Wat is het benauwd vandaag.</i>: It's so close today.",
+          "<i>Het gaat zo regenen.</i>: It's going to rain soon.",
+          "<i>Gelukkig is het droog.</i>: Luckily it's dry.",
+          "<i>Het is koud voor de tijd van het jaar.</i>: It's cold for the time of year.",
+          "<i>Het zal wel meevallen.</i>: It won't be that bad.",
+          "<i>Ja, heerlijk.</i> <i>Ja, vreselijk, hè.</i>: Yes, lovely. Yes, awful, isn't it."
+        ] },
+        { "t": "h", "text": "On a postcard" },
+        { "t": "list", "items": [
+          "<i>Groeten uit Zutphen!</i>: Greetings from Zutphen!",
+          "<i>Het weer is mooi, het eten is lekker.</i>: The weather is lovely, the food is good.",
+          "<i>op een terras zitten</i>: to sit outside at a café",
+          "<i>genieten van</i>: to enjoy. <i>We genieten van de zon.</i>"
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik brengde</i> and <i>ik kochte</i> are wrong: <i>Ik bracht</i>, <i>ik kocht</i>.<br><i>Ik zegde</i> is wrong: <i>Ik zei</i>, <i>wij zeiden</i>." }
+      ],
+      "rules": [
+        "Learn these one by one: had, was, deed, stond, wist, zei, werd.",
+        "bracht, dacht, kocht, zocht: -cht, no -te.",
+        "News first in the perfect, then the story in the past: Ik ben in Frankrijk geweest. We gingen met de auto.",
+        "Lekker weertje, hè? Ja, heerlijk."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What does the neighbour say?", "x": "Lekker weertje, hè?", "options": ["Lovely weather, isn't it?", "Will it rain later?", "It's too hot, isn't it?"], "answer": 0, "why": "Lekker weertje = lovely weather." },
+            { "q": "\"I bought a new suitcase\": which one?", "options": ["Ik koopte een nieuwe koffer.", "Ik kochte een nieuwe koffer.", "Ik kocht een nieuwe koffer."], "answer": 2, "why": "Kopen, kocht." },
+            { "q": "When was she in Portugal?", "x": "Ik ben vorige maand in Portugal geweest.", "options": ["last year", "last month", "next month"], "answer": 1, "why": "Vorige maand = last month." },
+            { "q": "It has rained all day. A neighbour says: Wat een weer! What do you answer?", "options": ["Ja, heerlijk, hè.", "Ja, lekker weertje.", "Ja, vreselijk, hè."], "answer": 2, "why": "Vreselijk = awful." },
+            { "q": "What were they looking for?", "x": "We zochten de hele ochtend de zonnebrandcrème.", "options": ["the sun cream", "the passports", "the map"], "answer": 0, "why": "Zochten = looked for." },
+            { "q": "What does she think?", "x": "Wat is het benauwd vandaag. Het gaat zo regenen.", "options": ["It rained this morning.", "It will be cold tonight.", "It will rain soon."], "answer": 2, "why": "Zo = soon." },
+            { "q": "\"We knew it\": which one?", "options": ["We weetten het.", "We wisten het.", "We wisden het."], "answer": 1, "why": "Weten, wist, wisten." },
+            { "q": "What did they enjoy?", "x": "Op het terras aten we een ijsje en genoten we van het uitzicht.", "options": ["the view", "the music", "the sun"], "answer": 0, "why": "Het uitzicht = the view." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The irregular past",
+          "help": "Put the verb in brackets in the simple past.",
+          "items": [
+            { "q": "Samir ___ bloemen voor Willemien. (kopen)", "x": "kocht", "en": "Samir bought flowers for Willemien.", "why": "Kopen, kocht." },
+            { "q": "Ik ___ dat het ging regenen. (denken)", "x": "dacht", "en": "I thought it was going to rain.", "why": "Denken, dacht." },
+            { "q": "Ze ___ niets en ging naar boven. (zeggen)", "x": "zei", "en": "She said nothing and went upstairs.", "why": "Zeggen, zei." },
+            { "q": "Wij ___ niet waar de camping was. (weten)", "x": "wisten", "en": "We didn't know where the campsite was.", "why": "Weten, wist, wisten." },
+            { "q": "Mijn ouders ___ me naar het vliegveld. (brengen)", "x": "brachten", "en": "My parents took me to the airport.", "why": "Brengen, bracht, brachten." },
+            { "q": "Het ___ koud, dus we gingen naar huis. (worden)", "x": "werd", "en": "It got cold, so we went home.", "why": "Worden, werd." },
+            { "q": "Waar ___ jullie in juli? (zijn)", "x": "waren", "en": "Where were you in July?", "why": "Zijn, was, waren." },
+            { "q": "Wat ___ je in de vakantie? (doen)", "x": "deed", "en": "What did you do in the holidays?", "why": "Doen, deed." },
+            { "q": "We ___ een uur in de rij bij de grens. (staan)", "x": "stonden", "en": "We queued at the border for an hour.", "why": "Staan, stond, stonden." },
+            { "q": "Joost ___ zijn sleutels, maar hij vond ze niet. (zoeken)", "x": "zocht", "en": "Joost looked for his keys, but he didn't find them.", "why": "Zoeken, zocht." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Small talk",
+          "items": [
+            { "x": "Lekker weertje, hè?", "en": "Lovely weather, isn't it?" },
+            { "x": "Wat een weer!", "en": "What weather!" },
+            { "x": "Het gaat zo regenen.", "en": "It's going to rain soon." },
+            { "x": "Gelukkig is het droog.", "en": "Luckily it's dry." },
+            { "x": "Het zal wel meevallen.", "en": "It won't be that bad." },
+            { "x": "Het is koud voor de tijd van het jaar.", "en": "It's cold for the time of year." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "We had a nice time.", "x": "We hadden het gezellig.", "alts": ["We hadden het erg gezellig.", "We hadden het heel gezellig.", "We hebben het gezellig gehad."], "why": "Het gezellig hebben = to have a nice time." },
+            { "en": "I've been to Spain.", "x": "Ik ben in Spanje geweest.", "why": "News: the perfect, with zijn." },
+            { "en": "Was it nice?", "x": "Was het leuk?", "alts": ["Was het gezellig?"], "why": "Zijn, was." },
+            { "en": "What was the weather like?", "x": "Hoe was het weer?", "why": "Hoe was het weer?" },
+            { "en": "We bought ice cream and sat on a terrace.", "x": "We kochten ijs en zaten op een terras.", "alts": ["We kochten een ijsje en zaten op een terras.", "We kochten ijs en we zaten op een terras.", "We kochten een ijsje en we zaten op een terras."], "why": "Kochten, zaten." },
+            { "en": "My father took us to the airport.", "x": "Mijn vader bracht ons naar het vliegveld.", "why": "Brengen, bracht." },
+            { "en": "I didn't know that.", "x": "Dat wist ik niet.", "alts": ["Ik wist dat niet."], "why": "Weten, wist." },
+            { "en": "Greetings from Zutphen! The weather is lovely.", "x": "Groeten uit Zutphen! Het weer is heerlijk.", "alts": ["Groeten uit Zutphen! Het weer is mooi.", "Groeten uit Zutphen! Het is heerlijk weer.", "Groeten uit Zutphen! Het is mooi weer."], "why": "Groeten uit ... on a postcard." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Tell a friend about a day out or a holiday: give the news in one sentence with the perfect, then tell two or three things in the past.",
+              "checks": [
+                { "label": "The news in the perfect: Ik ben in ... geweest", "type": "regex", "pattern": "\\b(ben|is|zijn|heb|heeft|hebben)\\b[\\s\\S]*\\bge\\w+(d|t|en)\\b" },
+                { "label": "The story in the past: we gingen, het was", "type": "regex", "pattern": "\\b(was|waren|ging|gingen|had|hadden|deed|deden|kocht|kochten|zat|zaten|at|aten|\\w+(te|de|ten|den))\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Ik ben vorige week in Groningen geweest. We gingen met de trein en we bezochten een museum. Het regende, maar we zaten 's middags toch op een terras. Het was erg gezellig."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-02-story",
+      "title": "The order book",
+      "band": "A2",
+      "recap": "Under the drawer of the blue cupboard lay a bill from Kees Dekker: three cupboards in 1965, blue for W. Bos, green for L. Bos and red for J. Smit. Willemien remembered Jannie Smit, a girl from across the street, whose family moved to Kampen the year after. Nobody knows where the red cupboard is now. Clare wants to find it, and Willemien said: then you have to go to Zutphen.",
+      "cast": [
+        ["Clare", "31, a furniture maker from Cork"],
+        ["Willemien", "72, owns the house in the Appelstraat"],
+        ["Kees Dekker", "84, made the three cupboards in Zutphen"],
+        ["Jannie Smit", "the girl from across the street, in the summers of 1965"]
+      ],
+      "paras": [
+        [
+          { "x": "Op een donderdag in juni namen Clare en Willemien de trein naar Zutphen.", "en": "On a Thursday in June Clare and Willemien took the train to Zutphen." },
+          { "x": "Het was warm en benauwd.", "en": "It was warm and close." },
+          { "x": "In de trein praatte Willemien alleen over het weer.", "en": "On the train Willemien talked only about the weather." },
+          { "x": "Wat een hitte. Gisteren was het nog zo fris. Vanavond gaat het onweren, denk ik.", "en": "What heat. Yesterday it was still so fresh. There'll be a thunderstorm tonight, I think.", "s": "Willemien" },
+          { "x": "Clare begreep het wel. Willemien wilde niet over Jannie praten.", "en": "Clare understood. Willemien didn't want to talk about Jannie." }
+        ],
+        [
+          { "x": "Kees zat in zijn tuin aan het water, onder een grote boom.", "en": "Kees was sitting in his garden by the water, under a big tree." },
+          { "x": "Op de tafel stonden een kan limonade en een map met oude tekeningen.", "en": "On the table there was a jug of lemonade and a folder of old drawings." },
+          { "x": "Dag Willemien, dag Clare. Kom zitten.", "en": "Hello Willemien, hello Clare. Come and sit down.", "s": "Kees" },
+          { "x": "Clare gaf hem de rekening uit het blauwe kastje.", "en": "Clare gave him the bill from the blue cupboard." },
+          { "x": "Kees las de rekening langzaam en knikte.", "en": "Kees read the bill slowly and nodded." },
+          { "x": "1965. Dat was een rare zomer.", "en": "1965. That was a strange summer.", "s": "Kees" },
+          { "x": "Eerst regende het wekenlang, en toen werd het ineens heet.", "en": "First it rained for weeks, and then suddenly it got hot.", "s": "Kees" },
+          { "x": "Ja! We zwommen elke dag in de IJssel, Lida, Jannie en ik.", "en": "Yes! We swam in the IJssel every day, Lida, Jannie and me.", "s": "Willemien" },
+          { "x": "En Jannie won altijd. Ze zwom als een vis.", "en": "And Jannie always won. She swam like a fish.", "s": "Willemien" }
+        ],
+        [
+          { "x": "Kees stond op en ging naar binnen.", "en": "Kees got up and went inside." },
+          { "x": "Hij kwam terug met een dik, oud boek.", "en": "He came back with a thick old book." },
+          { "x": "Mijn orderboek van 1965. Ik schreef alles op.", "en": "My order book from 1965. I wrote everything down.", "s": "Kees" },
+          { "x": "Langzaam sloeg hij de bladzijden om.", "en": "Slowly he turned the pages." },
+          { "x": "Hier. Jan Smit. Hij kwam in augustus naar de werkplaats.", "en": "Here. Jan Smit. He came to the workshop in August.", "s": "Kees" },
+          { "x": "Zijn dochter wilde ook een kastje, net als de meisjes Bos. Maar dan rood.", "en": "His daughter wanted a cupboard too, just like the Bos girls. But a red one.", "s": "Kees" },
+          { "x": "Het kastje was laat klaar, pas in het voorjaar van 1966.", "en": "The cupboard was ready late, not until the spring of 1966.", "s": "Kees" },
+          { "x": "Toen woonden de Smits al in Kampen. Ik bracht het zelf, met de bestelauto.", "en": "By then the Smits were already living in Kampen. I took it there myself, in the van.", "s": "Kees" },
+          { "x": "Staat hun adres ook in het boek?", "en": "Is their address in the book too?", "s": "Clare" },
+          { "x": "Ja, hier. Een huis aan de IJssel, in de oude stad.", "en": "Yes, here. A house on the IJssel, in the old town.", "s": "Kees" }
+        ],
+        [
+          { "x": "Clare keek naar Willemien, maar Willemien zei niets.", "en": "Clare looked at Willemien, but Willemien said nothing." },
+          { "x": "Ze dronk haar limonade en keek naar de rivier.", "en": "She drank her lemonade and looked at the river." },
+          { "x": "Kees las nog een regel, en ineens begon hij te lachen.", "en": "Kees read one more line, and suddenly he began to laugh." },
+          { "x": "Kijk eens. Dat ben ik helemaal vergeten.", "en": "Look at that. I'd completely forgotten.", "s": "Kees" },
+          { "x": "Er zat een geheim laatje in het rode kastje. Jannie wilde dat zo graag.", "en": "The red cupboard had a secret drawer. Jannie wanted one so much.", "s": "Kees" },
+          { "x": "En alleen Jannie kon het openen.", "en": "And only Jannie could open it.", "s": "Kees" }
+        ]
+      ],
+      "gloss": [
+        { "x": "de hitte", "en": "heat" },
+        { "x": "fris", "en": "fresh, cool" },
+        { "x": "onweren", "en": "to thunder (het onweert: there's a thunderstorm)" },
+        { "x": "de boom", "en": "tree" },
+        { "x": "de kan", "en": "jug" },
+        { "x": "de limonade", "en": "lemonade, squash" },
+        { "x": "de map", "en": "folder" },
+        { "x": "de tekening", "en": "drawing" },
+        { "x": "raar", "en": "strange, odd" },
+        { "x": "wekenlang", "en": "for weeks" },
+        { "x": "ineens", "en": "suddenly" },
+        { "x": "naar binnen", "en": "inside" },
+        { "x": "dik", "en": "thick" },
+        { "x": "het orderboek", "en": "order book" },
+        { "x": "de bladzijden omslaan (sloeg om)", "en": "to turn the pages" },
+        { "x": "net als", "en": "just like" },
+        { "x": "het voorjaar", "en": "spring" },
+        { "x": "de bestelauto", "en": "van" },
+        { "x": "de regel", "en": "line" },
+        { "x": "het geheime laatje, een geheim laatje", "en": "the secret drawer, a secret drawer" },
+        { "x": "zo graag", "en": "so much" }
+      ],
+      "questions": [
+        { "q": "What was the weather like that day?", "options": ["cold and wet", "warm and close", "windy and cool"], "answer": 1 },
+        { "q": "Why did Willemien talk only about the weather?", "options": ["She didn't want to talk about Jannie.", "She was afraid of storms.", "Clare asked her about it."], "answer": 0 },
+        { "q": "What did the three girls do every day in the hot weeks of 1965?", "options": ["They played in Kees's workshop.", "They swam in the IJssel.", "They fetched ice cream."], "answer": 1 },
+        { "q": "Who always won? Answer in Dutch.", "accept": ["Jannie", "Jannie Smit", "Jannie won altijd"] },
+        { "q": "When was the red cupboard ready?", "options": ["in August 1965", "at the end of 1965", "in the spring of 1966"], "answer": 2 },
+        { "q": "How did the cupboard get to Kampen?", "options": ["Kees took it there himself.", "Jan Smit fetched it.", "It went by train."], "answer": 0 },
+        { "q": "What did Kees find in his order book?", "options": ["Jannie's new address", "a secret drawer that only Jannie could open", "a second red cupboard"], "answer": 1 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-02-t1",
+      "title": "Summer in Zutphen",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Zomer in Zutphen", "en": "Summer in Zutphen" },
+          { "x": "Een dag uit in de oude Hanzestad aan de IJssel.", "en": "A day out in the old Hanseatic town on the IJssel." }
+        ],
+        [
+          { "x": "Stadswandeling met gids", "en": "Town walk with a guide" },
+          { "x": "Elke dinsdag, donderdag en zaterdag om 14.00 uur.", "en": "Every Tuesday, Thursday and Saturday at 2 p.m." },
+          { "x": "We beginnen bij de Walburgiskerk.", "en": "We start at the Walburgiskerk." },
+          { "x": "De wandeling duurt anderhalf uur.", "en": "The walk takes an hour and a half." },
+          { "x": "U ziet de oude stadsmuur, de Drogenapstoren en de Librije: een bibliotheek uit de zestiende eeuw, met boeken aan kettingen.", "en": "You see the old town wall, the Drogenapstoren and the Librije: a sixteenth century library with books on chains." },
+          { "x": "Prijs: €8,50, kinderen tot 12 jaar €4,00.", "en": "Price: €8.50, children up to 12 €4.00." }
+        ],
+        [
+          { "x": "Boottocht op de IJssel", "en": "Boat trip on the IJssel" },
+          { "x": "Van 1 juni tot en met 31 augustus, elke dag om 11.00 en om 15.00 uur.", "en": "From 1 June to 31 August, every day at 11 a.m. and 3 p.m." },
+          { "x": "De tocht duurt een uur.", "en": "The trip takes an hour." },
+          { "x": "Op de boot zijn koffie, thee en ijs te koop.", "en": "Coffee, tea and ice cream are on sale on the boat." },
+          { "x": "Prijs: €12,00, kinderen €6,00.", "en": "Price: €12.00, children €6.00." },
+          { "x": "Bij onweer vaart de boot niet.", "en": "In a thunderstorm the boat doesn't sail." }
+        ],
+        [
+          { "x": "Tips", "en": "Tips" },
+          { "x": "Regent het? Bezoek dan een van de musea in het centrum.", "en": "Is it raining? Then visit one of the museums in the centre." },
+          { "x": "Is het zonnig? Neem zonnebrandcrème en water mee, en zoek na de wandeling een terras aan de rivier.", "en": "Is it sunny? Bring sun cream and water, and find a terrace by the river after the walk." },
+          { "x": "Kaartjes koopt u bij de gids of op de boot.", "en": "You buy tickets from the guide or on the boat." }
+        ]
+      ],
+      "gloss": [
+        { "x": "de Hanzestad", "en": "Hanseatic town (an old trading town)" },
+        { "x": "de stadswandeling", "en": "town walk" },
+        { "x": "de gids", "en": "guide" },
+        { "x": "duren", "en": "to last, to take (time)" },
+        { "x": "anderhalf uur", "en": "an hour and a half" },
+        { "x": "de stadsmuur", "en": "town wall" },
+        { "x": "de toren", "en": "tower" },
+        { "x": "de bibliotheek", "en": "library" },
+        { "x": "de eeuw", "en": "century" },
+        { "x": "de ketting", "en": "chain" },
+        { "x": "de boottocht, de tocht", "en": "boat trip, trip" },
+        { "x": "tot en met", "en": "up to and including" },
+        { "x": "te koop", "en": "for sale" },
+        { "x": "varen", "en": "to sail, to go by boat" },
+        { "x": "bezoeken", "en": "to visit" },
+        { "x": "het kaartje", "en": "ticket" }
+      ],
+      "questions": [
+        { "q": "On which days is there a town walk?", "options": ["every day", "Tuesday, Thursday and Saturday", "only at the weekend"], "answer": 1 },
+        { "q": "Where does the walk start?", "options": ["at the Walburgiskerk", "at the river", "at the library"], "answer": 0 },
+        { "q": "What is special about the Librije?", "options": ["It is in a tower.", "It has a café on the roof.", "Its books are on chains."], "answer": 2 },
+        { "q": "How much is the walk for a child of ten?", "options": ["€4,00", "€6,00", "€8,50"], "answer": 0 },
+        { "q": "When does the boat not sail?", "options": ["on Mondays", "in a thunderstorm", "in the afternoon"], "answer": 1 },
+        { "q": "What does the leaflet suggest when it rains?", "options": ["a boat trip", "a terrace by the river", "a museum"], "answer": 2 },
+        { "q": "How long is the town walk? Answer in Dutch.", "accept": ["anderhalf uur", "anderhalf", "1,5 uur", "een uur en een half"] }
+      ]
+    },
+    {
+      "id": "a2-02-t2",
+      "title": "A card from the Ardennes",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Hoi allemaal,", "en": "Hi all," },
+          { "x": "Groeten uit de Ardennen!", "en": "Greetings from the Ardennes!" },
+          { "x": "De eerste drie dagen regende het.", "en": "For the first three days it rained." },
+          { "x": "Onze tent stond in een grote plas, en Fenna sliep twee nachten in de auto.", "en": "Our tent stood in a big puddle, and Fenna slept in the car for two nights." },
+          { "x": "Gisteren scheen eindelijk de zon.", "en": "Yesterday the sun finally came out." },
+          { "x": "We liepen door het bos naar een berg bij de camping.", "en": "We walked through the woods to a mountain near the campsite." },
+          { "x": "Fenna liep het hele stuk zelf, en bovenop riep ze: Dit is mijn eerste berg!", "en": "Fenna walked the whole way herself, and at the top she shouted: This is my first mountain!" },
+          { "x": "Vandaag zwommen we in de rivier. Het water was ijskoud.", "en": "Today we swam in the river. The water was ice cold." },
+          { "x": "Hoe is het weer in Deventer?", "en": "What's the weather like in Deventer?" },
+          { "x": "Groetjes, Joost en Fenna", "en": "Love, Joost and Fenna" }
+        ],
+        [
+          { "x": "Beste Joost en Fenna,", "en": "Dear Joost and Fenna," },
+          { "x": "Wat een mooie kaart! Fenna, ik ben trots op je.", "en": "What a lovely card! Fenna, I'm proud of you." },
+          { "x": "Hier was het de hele week heet: dertig graden en geen wolkje aan de lucht.", "en": "Here it was hot all week: thirty degrees and not a cloud in the sky." },
+          { "x": "Niemand sliep goed.", "en": "Nobody slept well." },
+          { "x": "Mosterd lag de hele dag op de koele tegels in de keuken.", "en": "Mosterd lay on the cool tiles in the kitchen all day." },
+          { "x": "Gisteravond onweerde het eindelijk, en vandaag is het lekker fris.", "en": "Last night there was a thunderstorm at last, and today it's nice and fresh." },
+          { "x": "Clare en ik zijn in Zutphen geweest, bij Kees Dekker.", "en": "Clare and I have been to Zutphen, to see Kees Dekker." },
+          { "x": "Dat vertel ik jullie later.", "en": "I'll tell you about it later." },
+          { "x": "Geniet van de zon!", "en": "Enjoy the sun!" },
+          { "x": "Groetjes, Willemien", "en": "Best wishes, Willemien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "de Ardennen", "en": "the Ardennes (hills in Belgium)" },
+        { "x": "de tent", "en": "tent" },
+        { "x": "de plas", "en": "puddle" },
+        { "x": "eindelijk", "en": "at last, finally" },
+        { "x": "het hele stuk", "en": "the whole way" },
+        { "x": "bovenop", "en": "at the top" },
+        { "x": "ijskoud", "en": "ice cold" },
+        { "x": "trots op", "en": "proud of" },
+        { "x": "geen wolkje aan de lucht", "en": "not a cloud in the sky" },
+        { "x": "koel", "en": "cool" },
+        { "x": "de tegel", "en": "tile" },
+        { "x": "gisteravond", "en": "last night, yesterday evening" }
+      ],
+      "questions": [
+        { "q": "What was the weather like for the first three days?", "options": ["hot", "rainy", "foggy"], "answer": 1 },
+        { "q": "Where did Fenna sleep for two nights?", "options": ["in the car", "in the tent", "in a hotel"], "answer": 0 },
+        { "q": "What did Fenna shout at the top?", "options": ["I'm tired!", "I want an ice cream!", "This is my first mountain!"], "answer": 2 },
+        { "q": "What was the river like?", "options": ["warm", "ice cold", "dirty"], "answer": 1 },
+        { "q": "What was the weather like in Deventer that week?", "options": ["hot, with no clouds", "rainy and cool", "windy"], "answer": 0 },
+        { "q": "Where did Mosterd spend the hot days?", "options": ["in the garden", "on Willemien's bed", "on the kitchen tiles"], "answer": 2 },
+        { "q": "How warm was it in Deventer? Answer in Dutch.", "accept": ["dertig graden", "30 graden", "dertig", "30"] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-02-h1",
+      "title": "The weekend weather",
+      "band": "A2",
+      "kind": "report",
+      "speakersNote": "The weather on local radio, then Willemien and a neighbour in the street",
+      "paras": [
+        [
+          { "x": "En dan nu het weer voor het weekend.", "en": "And now the weather for the weekend.", "s": "Presentator" },
+          { "x": "Vanavond en vannacht blijft het warm en benauwd, met hier en daar een flinke onweersbui.", "en": "This evening and tonight it stays warm and close, with a heavy thunderstorm here and there.", "s": "Presentator" },
+          { "x": "Morgen, zaterdag, wordt het heet: dertig graden, en in Deventer en Zwolle misschien zelfs eenendertig.", "en": "Tomorrow, Saturday, it will be hot: thirty degrees, and in Deventer and Zwolle maybe even thirty one.", "s": "Presentator" },
+          { "x": "Het waait bijna niet, dus het voelt nog warmer.", "en": "There is hardly any wind, so it feels even warmer.", "s": "Presentator" },
+          { "x": "Zondag wordt het bewolkt, en in de middag valt er regen.", "en": "On Sunday it will be cloudy, and in the afternoon there will be rain.", "s": "Presentator" },
+          { "x": "Het wordt dan een stuk koeler, maximaal twintig graden.", "en": "It will then be a lot cooler, twenty degrees at most.", "s": "Presentator" },
+          { "x": "Maandag is het weer droog en zonnig, bij vierentwintig graden.", "en": "On Monday it will be dry and sunny again, at twenty four degrees.", "s": "Presentator" }
+        ],
+        [
+          { "x": "Goedemorgen, Willemien. Heb je het weerbericht gehoord?", "en": "Good morning, Willemien. Have you heard the forecast?", "s": "Buurman" },
+          { "x": "Ja. Dertig graden morgen! Dat is veel te warm voor mij.", "en": "Yes. Thirty degrees tomorrow! That's far too hot for me.", "s": "Willemien" },
+          { "x": "Ach, het valt wel mee. Zondag is het alweer twintig graden.", "en": "Oh, it's not that bad. On Sunday it'll be twenty degrees again.", "s": "Buurman" },
+          { "x": "En dan komt de regen. Gelukkig, want mijn planten hebben het nodig.", "en": "And then the rain comes. Good, because my plants need it.", "s": "Willemien" },
+          { "x": "Wat ga je morgen doen?", "en": "What are you going to do tomorrow?", "s": "Buurman" },
+          { "x": "Vroeg boodschappen doen. Daarna blijf ik binnen, met de gordijnen dicht.", "en": "Do the shopping early. Then I'll stay inside, with the curtains closed.", "s": "Willemien" },
+          { "x": "Verstandig. Ik ga om zeven uur fietsen, voordat het te heet wordt.", "en": "Sensible. I'm going cycling at seven, before it gets too hot.", "s": "Buurman" }
+        ]
+      ],
+      "gloss": [
+        { "x": "flink", "en": "heavy, big" },
+        { "x": "de onweersbui", "en": "thunderstorm" },
+        { "x": "zelfs", "en": "even" },
+        { "x": "voelen", "en": "to feel" },
+        { "x": "een stuk koeler", "en": "a lot cooler" },
+        { "x": "maximaal", "en": "at most" },
+        { "x": "het valt wel mee", "en": "it's not that bad" },
+        { "x": "alweer", "en": "again (sooner than expected)" },
+        { "x": "nodig hebben", "en": "to need" },
+        { "x": "binnen", "en": "inside" },
+        { "x": "het gordijn (gordijnen)", "en": "curtain" },
+        { "x": "verstandig", "en": "sensible" }
+      ],
+      "questions": [
+        { "q": "What will the weather be like tonight?", "options": ["cool and dry", "warm and close, with storms here and there", "foggy and cold"], "answer": 1 },
+        { "q": "How warm can it get in Deventer on Saturday?", "options": ["31 degrees", "24 degrees", "20 degrees"], "answer": 0 },
+        { "q": "When will it rain?", "options": ["on Saturday morning", "on Monday", "on Sunday afternoon"], "answer": 2 },
+        { "q": "What will Monday be like?", "options": ["dry and sunny", "cloudy and cool", "wet and windy"], "answer": 0 },
+        { "q": "What does the neighbour think about the heat?", "options": ["It will be terrible.", "It won't be that bad.", "It will last all week."], "answer": 1 },
+        { "q": "Why is Willemien glad about the rain?", "options": ["It will be cooler.", "She can stay inside.", "Her plants need it."], "answer": 2 },
+        { "q": "What will Willemien do after the shopping?", "options": ["stay inside with the curtains closed", "go cycling", "sit in the garden"], "answer": 0 },
+        { "q": "What time will the neighbour go cycling? Answer in Dutch.", "accept": ["om zeven uur", "zeven uur", "om 7 uur", "7 uur", "zeven"] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-02-d1",
+      "title": "Strong pasts",
+      "lines": [
+        { "x": "We bleven twee weken aan de kust.", "en": "We stayed on the coast for two weeks." },
+        { "x": "Ik koos de kleine koffer en mijn zus koos de grote.", "en": "I chose the small suitcase and my sister chose the big one." },
+        { "x": "De kinderen kozen een camping bij het meer.", "en": "The children chose a campsite by the lake." },
+        { "x": "Mijn vader gaf me een oude kaart van Frankrijk.", "en": "My father gave me an old map of France." },
+        { "x": "De buren gaven ons elke ochtend vers brood.", "en": "The neighbours gave us fresh bread every morning." },
+        { "x": "Fenna won, en haar vriendinnen wonnen ook.", "en": "Fenna won, and her friends won too." },
+        { "x": "In de herfst aten we vaak soep.", "en": "In the autumn we often had soup." },
+        { "x": "Het vroor die nacht vijf graden.", "en": "It was five degrees below zero that night." },
+        { "x": "De zon scheen de hele dag.", "en": "The sun shone all day." },
+        { "x": "We vertrokken om zes uur en kwamen 's avonds aan.", "en": "We left at six and arrived in the evening." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-02-tr1",
+      "title": "The summer of 1965",
+      "intro": "Kees tells about the summer of 1965. Write it in the simple past. Wekenlang: for weeks. Ineens: suddenly. Bestellen: to order.",
+      "lines": [
+        { "en": "In the summer of 1965 it rained for weeks.", "x": "In de zomer van 1965 regende het wekenlang.", "alts": ["Het regende in de zomer van 1965 wekenlang.", "In de zomer van 1965 regende het weken lang.", "In de zomer van 1965 regende het weken."] },
+        { "en": "Then it suddenly got hot.", "x": "Toen werd het ineens heet.", "alts": ["Daarna werd het ineens heet.", "Toen werd het plotseling heet.", "Daarna werd het plotseling heet.", "Toen werd het opeens heet.", "Daarna werd het opeens heet."] },
+        { "en": "The three girls swam in the IJssel every day.", "x": "De drie meisjes zwommen elke dag in de IJssel.", "alts": ["Elke dag zwommen de drie meisjes in de IJssel.", "De drie meisjes zwommen iedere dag in de IJssel."] },
+        { "en": "In August Jan Smit came to my workshop.", "x": "In augustus kwam Jan Smit naar mijn werkplaats.", "alts": ["Jan Smit kwam in augustus naar mijn werkplaats.", "In augustus kwam Jan Smit in mijn werkplaats.", "In augustus kwam Jan Smit naar de werkplaats."] },
+        { "en": "He ordered a cupboard for his daughter.", "x": "Hij bestelde een kastje voor zijn dochter.", "alts": ["Hij bestelde een kast voor zijn dochter."] },
+        { "en": "She chose red.", "x": "Ze koos rood.", "alts": ["Zij koos rood.", "Ze koos de kleur rood."] },
+        { "en": "I took it to Kampen myself.", "x": "Ik bracht het zelf naar Kampen.", "alts": ["Ik bracht het kastje zelf naar Kampen.", "Ik heb het zelf naar Kampen gebracht."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-02-b1",
+      "title": "Two weeks in Spain",
+      "sents": [
+        { "x": "Vorig jaar vlogen we in juli naar Spanje.", "en": "Last year we flew to Spain in July." },
+        { "x": "We bleven twee weken in een klein hotel aan de kust.", "en": "We stayed in a small hotel on the coast for two weeks." },
+        { "x": "Het was elke dag heet, meer dan dertig graden.", "en": "It was hot every day, more than thirty degrees." },
+        { "x": "We zwommen 's ochtends in de zee en 's middags sliepen we.", "en": "We swam in the sea in the mornings and slept in the afternoons." },
+        { "x": "'s Avonds aten we vis op een terras.", "en": "In the evenings we ate fish on a terrace." },
+        { "x": "Op de vierde dag verloor ik mijn zonnebril.", "en": "On the fourth day I lost my sunglasses." },
+        { "x": "Ik zocht overal, maar ik vond de bril niet.", "en": "I looked everywhere, but I didn't find them." },
+        { "x": "Thuis pakte ik de koffer uit, en daar lag mijn zonnebril, in een sok.", "en": "At home I unpacked the suitcase, and there were my sunglasses, in a sock." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-02-sc1",
+      "title": "At the bus stop",
+      "brief": "You're waiting at the bus stop. An older woman you don't know starts to talk about the weather. You say u to her.",
+      "turns": [
+        {
+          "npc": "Lekker weertje, hè?",
+          "npcEn": "Lovely weather, isn't it?",
+          "intent": "Agree, and say it's nice and warm.",
+          "accept": ["Ja, heerlijk! Het is lekker warm.", "Ja, heerlijk, hè. Lekker warm.", "Ja, prachtig weer. Lekker warm."],
+          "free": true,
+          "require": [
+            { "label": "agree", "type": "regex", "pattern": "\\b(ja|heerlijk|lekker|mooi|prachtig|zeker)\\b" },
+            { "label": "say it's warm", "type": "regex", "pattern": "\\b(warm|heet|zon|zonnig)\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Gaat u ook naar het centrum?",
+          "npcEn": "Are you going to the centre too?",
+          "intent": "Say no, you're going to the station, because you're going to Zutphen.",
+          "accept": ["Nee, ik ga naar het station, want ik ga naar Zutphen.", "Nee, naar het station. Ik ga naar Zutphen.", "Nee, ik ga naar het station, omdat ik naar Zutphen ga."],
+          "require": [
+            { "label": "say no", "type": "regex", "pattern": "\\bnee\\b" },
+            { "label": "to the station", "type": "regex", "pattern": "\\bstation\\b" },
+            { "label": "to Zutphen", "type": "regex", "pattern": "zutphen" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Zutphen! Wat gaat u daar doen?",
+          "npcEn": "Zutphen! What are you going to do there?",
+          "intent": "Say you're going to the museum. Last year you went on a boat trip there.",
+          "accept": ["Ik ga naar het museum. Vorig jaar heb ik daar een boottocht gemaakt.", "Naar het museum. Vorig jaar maakte ik daar een boottocht.", "Ik ga naar een museum. Vorig jaar ging ik daar met de boot."],
+          "free": true,
+          "require": [
+            { "label": "the museum", "type": "regex", "pattern": "museum" },
+            { "label": "last year", "type": "regex", "pattern": "vorig jaar" },
+            { "label": "what you did, in the past", "type": "regex", "pattern": "\\b(ging|was|maakte|gemaakt|deed|gedaan|geweest|zag|gezien|voer|gevaren)\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "O, wat leuk. Was het mooi weer toen?",
+          "npcEn": "Oh, how nice. Was the weather good then?",
+          "intent": "Say no, it rained all day, but it was nice.",
+          "accept": ["Nee, het regende de hele dag, maar het was leuk.", "Nee, het regende de hele dag. Maar het was toch gezellig.", "Nee, helaas. Het regende de hele dag, maar het was mooi."],
+          "require": [
+            { "label": "say it rained", "type": "regex", "pattern": "regende|regen" },
+            { "label": "say it was nice", "type": "regex", "pattern": "\\b(leuk|gezellig|mooi|fijn)\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Ach, zo gaat dat. Kijk, daar komt mijn bus.",
+          "npcEn": "Oh well, that's how it goes. Look, here comes my bus.",
+          "intent": "Say goodbye and wish her a nice day.",
+          "accept": ["Dag! Nog een fijne dag.", "Tot ziens, en een fijne dag nog!", "Dag mevrouw, nog een prettige dag."],
+          "free": true,
+          "require": [
+            { "label": "say goodbye", "type": "regex", "pattern": "\\b(dag|tot ziens)\\b" },
+            { "label": "wish her a nice day", "type": "regex", "pattern": "(fijne|prettige|mooie|goede) dag" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-02-k1",
+      "title": "Holidays and weather",
+      "brief": "Answer in two or three sentences. Tell what you did in the past.",
+      "prompts": [
+        {
+          "x": "Waar ging je vorig jaar op vakantie?",
+          "en": "Where did you go on holiday last year?",
+          "s": "Joost",
+          "hints": ["Vorig jaar ging ik naar ...", "We bleven ..."],
+          "model": [
+            { "x": "Vorig jaar ging ik naar Schotland.", "en": "Last year I went to Scotland." },
+            { "x": "We bleven twee weken in een huisje aan de kust.", "en": "We stayed in a cottage on the coast for two weeks." }
+          ]
+        },
+        {
+          "x": "Hoe reisde je?",
+          "en": "How did you travel?",
+          "s": "Willemien",
+          "hints": ["met de trein", "met het vliegtuig", "We vlogen ..."],
+          "model": [
+            { "x": "We namen de trein naar Londen en daarna de nachttrein.", "en": "We took the train to London and then the night train." },
+            { "x": "De reis duurde een hele dag, maar het was leuk.", "en": "The journey took a whole day, but it was fun." }
+          ]
+        },
+        {
+          "x": "Hoe was het weer?",
+          "en": "What was the weather like?",
+          "s": "Joost",
+          "hints": ["Het regende ...", "De zon scheen ...", "... graden"],
+          "model": [
+            { "x": "De eerste week regende het bijna elke dag.", "en": "The first week it rained almost every day." },
+            { "x": "Daarna scheen de zon en was het twintig graden.", "en": "After that the sun came out and it was twenty degrees." }
+          ]
+        },
+        {
+          "x": "Wat deed je elke dag?",
+          "en": "What did you do every day?",
+          "s": "Willemien",
+          "hints": ["Elke ochtend ...", "'s Avonds ...", "We liepen ..."],
+          "model": [
+            { "x": "Elke ochtend liepen we langs het strand.", "en": "Every morning we walked along the beach." },
+            { "x": "'s Avonds aten we vis in het dorp.", "en": "In the evening we ate fish in the village." }
+          ]
+        },
+        {
+          "x": "Wat is je favoriete seizoen, en waarom?",
+          "en": "What's your favourite season, and why?",
+          "s": "Joost",
+          "hints": ["de lente, de zomer, de herfst, de winter", "want ..."],
+          "model": [
+            { "x": "De herfst, want ik houd van wandelen in het bos.", "en": "Autumn, because I love walking in the woods." },
+            { "x": "De zomer vind ik vaak te heet.", "en": "I often find the summer too hot." }
+          ]
+        },
+        {
+          "x": "Lekker weertje, hè?",
+          "en": "Lovely weather, isn't it?",
+          "s": "Willemien",
+          "hints": ["Ja, heerlijk!", "Gelukkig is het droog.", "Gisteren ..."],
+          "model": [
+            { "x": "Ja, heerlijk! Eindelijk is het droog.", "en": "Yes, lovely! It's dry at last." },
+            { "x": "Gisteren regende het de hele dag.", "en": "Yesterday it rained all day." }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Ask a colleague if he had good weather on holiday.",
+          "hints": ["Was het ...?", "Had je ...?"],
+          "model": [
+            { "x": "Had je mooi weer op vakantie?", "en": "Did you have good weather on holiday?" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-02-w1",
+      "title": "A postcard",
+      "prompt": "You're on a trip. Write a postcard to a friend: where you are, the weather, and what you did yesterday. Give a reason with want or omdat. 40 to 60 words.",
+      "minWords": 40,
+      "maxWords": 60,
+      "plan": ["Lieve ... or Hoi ...,", "Groeten uit ...", "The weather", "Yesterday: what you did", "A reason with want or omdat", "Groetjes"],
+      "checks": [
+        { "label": "At least 40 words", "type": "minWords", "n": 40 },
+        { "label": "Where you are: Groeten uit ...", "type": "regex", "pattern": "groeten uit|\\bin\\b|\\bop\\b|\\baan\\b" },
+        { "label": "The weather", "type": "regex", "pattern": "weer|zon|regen|regende|scheen|warm|heet|koud|graden|bewolkt|zonnig|waai" },
+        { "label": "What you did yesterday, in the past", "type": "regex", "pattern": "gisteren[\\s\\S]*\\b(ging|gingen|liep|liepen|zwom|zwommen|reed|reden|at|aten|zat|zaten|kocht|kochten|zag|zagen|\\w+(te|de|ten|den))\\b" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Lieve Anna, groeten uit Zeeland! We zitten op een camping aan de kust. Het weer is mooi: elke dag zon en vijfentwintig graden. Gisteren fietsten we naar Middelburg en aten we vis op een terras. Vandaag blijven we op het strand, want het is te warm om te fietsen. Groetjes, Tom"
+    },
+    {
+      "id": "a2-02-w2",
+      "title": "My last holiday",
+      "prompt": "Write an email to a friend about your last holiday: where you went, how you travelled, the weather, two things you did and one thing that went wrong. Give a reason with want or omdat. 70 to 100 words.",
+      "minWords": 70,
+      "maxWords": 100,
+      "plan": ["Hoi ...,", "The news: Ik ben in ... geweest.", "How you travelled, the weather", "Two things you did", "One thing that went wrong", "A reason with want or omdat", "Groetjes"],
+      "checks": [
+        { "label": "At least 70 words", "type": "minWords", "n": 70 },
+        { "label": "Begin and end like an email", "type": "regex", "pattern": "^\\s*(hoi|hallo|beste|lieve|dag)\\b[\\s\\S]*(groet|groetjes|tot)" },
+        { "label": "How you travelled", "type": "regex", "pattern": "trein|vliegtuig|vlogen|vloog|auto|bus|fiets|boot|reden|reed" },
+        { "label": "Strong pasts: gingen, bleven, zwommen", "type": "regex", "pattern": "(\\b(ging|gingen|bleef|bleven|zwom|zwommen|liep|liepen|at|aten|zag|zagen|vloog|vlogen|reed|reden|verloor|verloren|vergat|vergaten|kreeg|kregen|vond|vonden)\\b[\\s\\S]*){2}" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Hoi Sanne, ik ben twee weken in Noorwegen geweest! We vlogen naar Bergen en daarna reden we met de bus naar het noorden. Het weer was niet altijd goed: soms scheen de zon, soms regende het. We liepen elke dag in de bergen en op een dag zwommen we in een ijskoud meer. Maar op de laatste dag ging het mis. Ik verloor mijn telefoon in de bus. Gelukkig kwam de chauffeur 's avonds naar ons hotel, want hij vond mijn telefoon onder een stoel. Groetjes, Emma"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "\"We found the key\": which one?", "options": ["We vinden de sleutel.", "We vondden de sleutel.", "We vonden de sleutel."], "answer": 2, "why": "Vinden, vond, vonden.", "lesson": "a2-02-l1" },
+    { "kind": "choose", "q": "What happened to Fenna on holiday?", "x": "In de vakantie verloor Fenna haar tas.", "options": ["She lost something.", "She found something.", "She got a present."], "answer": 0, "why": "Verloor = lost.", "lesson": "a2-02-l1" },
+    { "kind": "gap", "q": "Vorige week ___ mijn broer naar New York. (vliegen)", "x": "vloog", "en": "Last week my brother flew to New York.", "why": "Vliegen, vloog.", "lesson": "a2-02-l1" },
+    { "kind": "gap", "q": "We ___ elke avond thee bij de tent. (drinken)", "x": "dronken", "en": "We drank tea by the tent every evening.", "why": "Drinken, dronk, dronken.", "lesson": "a2-02-l1" },
+    { "kind": "fix", "bad": "Wij koosen het hotel aan het meer.", "x": "Wij kozen het hotel aan het meer.", "alts": ["We kozen het hotel aan het meer."], "en": "We chose the hotel by the lake.", "why": "Koos, kozen: s becomes z.", "lesson": "a2-02-l1" },
+    { "kind": "type", "en": "The children got an ice cream.", "x": "De kinderen kregen een ijsje.", "alts": ["De kinderen kregen ijs."], "why": "Krijgen, kreeg, kregen.", "lesson": "a2-02-l1" },
+    { "kind": "order", "en": "Last summer we stayed by a lake.", "x": "Vorige zomer bleven we bij een meer.", "alts": ["We bleven vorige zomer bij een meer."], "chips": ["vorige", "zomer", "bleven", "we", "bij", "een", "meer"], "why": "Vorige zomer first, then the verb.", "lesson": "a2-02-l1" },
+    { "kind": "choose", "q": "\"They sat in the garden\": which one?", "options": ["Ze zatten in de tuin.", "Ze zaten in de tuin.", "Ze zitten in de tuin."], "answer": 1, "why": "Zat, zaten: a long a.", "lesson": "a2-02-l2" },
+    { "kind": "choose", "q": "Why didn't they see the mountain?", "x": "Het was mistig, dus we zagen de berg niet.", "options": ["It was foggy.", "It was dark.", "It was snowing."], "answer": 0, "why": "Mistig = foggy.", "lesson": "a2-02-l2" },
+    { "kind": "gap", "q": "De kinderen ___ door de regen naar school. (lopen)", "x": "liepen", "en": "The children walked to school in the rain.", "why": "Lopen, liep, liepen.", "lesson": "a2-02-l2" },
+    { "kind": "gap", "q": "Mijn opa ___ in 1990. (sterven)", "x": "stierf", "en": "My grandad died in 1990.", "why": "Sterven, stierf.", "lesson": "a2-02-l2" },
+    { "kind": "type", "en": "It rained all day and it was cold.", "x": "Het regende de hele dag en het was koud.", "why": "Regende, was.", "lesson": "a2-02-l2" },
+    { "kind": "fix", "bad": "Gisteren wij namen de trein.", "x": "Gisteren namen wij de trein.", "alts": ["Gisteren namen we de trein."], "en": "Yesterday we took the train.", "why": "The verb comes second: Gisteren namen wij.", "lesson": "a2-02-l2" },
+    { "kind": "choose", "q": "\"She said nothing\": which one?", "options": ["Ze zegde niets.", "Ze zei niets.", "Ze zegte niets."], "answer": 1, "why": "Zeggen, zei.", "lesson": "a2-02-l3" },
+    { "kind": "choose", "q": "You're back from a week in France. A colleague asks about it. You say you've been to Paris. What do you say?", "options": ["Ik heb in Parijs geweest.", "Ik ben in Parijs geweest.", "Ik was geweest in Parijs."], "answer": 1, "why": "Zijn takes zijn: ik ben geweest.", "lesson": "a2-02-l3" },
+    { "kind": "gap", "q": "Wat ___ jullie op de markt? (kopen)", "x": "kochten", "en": "What did you buy at the market?", "why": "Kopen, kocht, kochten.", "lesson": "a2-02-l3" },
+    { "kind": "gap", "q": "We ___ de hele middag een camping. (zoeken)", "x": "zochten", "en": "We looked for a campsite all afternoon.", "why": "Zoeken, zocht, zochten.", "lesson": "a2-02-l3" },
+    { "kind": "type", "en": "We enjoyed the view.", "x": "We genoten van het uitzicht.", "why": "Genieten van, genoot, genoten.", "lesson": "a2-02-l3" },
+    { "kind": "type", "en": "I didn't know that it was so far.", "x": "Ik wist niet dat het zo ver was.", "why": "Weten, wist; verb last after dat.", "lesson": "a2-02-l3" },
+    { "kind": "choose", "q": "What does the neighbour mean?", "x": "Het is koud voor de tijd van het jaar.", "options": ["It's cold every year.", "It's time for a coat.", "It's cold for this time of year."], "answer": 2, "why": "Voor de tijd van het jaar = for the time of year.", "lesson": "a2-02-l3" }
+  ]
+}

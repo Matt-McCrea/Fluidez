@@ -1,0 +1,1091 @@
+{
+ "id": "b2-13",
+ "band": "B2",
+ "n": 13,
+ "title": "Reportedly: news at a distance, police and rights",
+ "goal": "Report what is said but not proven with zou and naar verluidt, report statements exactly, and talk and read about the police, the courts and the rights of suspects and citizens.",
+ "canDo": [
+  "Report what is claimed but not proven: De verdachte zou ... hebben gedaan. Naar verluidt ...",
+  "Report statements and denials: verklaarde dat, liet weten dat, ontkende dat, gaf toe dat",
+  "Keep rumour and fact apart in speech and in writing",
+  "Talk and read about the police, a court case and basic rights"
+ ],
+ "lessons": [
+  {
+   "id": "b2-13-l1",
+   "title": "Zou for hearsay, naar verluidt, volgens",
+   "canDo": "Report what is said but not proven with zou, naar verluidt and volgens.",
+   "intro": "How the news keeps its distance: zou for what is said but not proven, naar verluidt and volgens, words like vermoedelijk and vermeend, and the words of police work.",
+   "words": [
+    {"x": "de verdenking", "en": "suspicion"},
+    {"x": "verdenken van (verdacht, verdacht)", "en": "to suspect of"},
+    {"x": "het vandalisme", "en": "vandalism"},
+    {"x": "de vernieling", "en": "destruction, damage"},
+    {"x": "vernielen", "en": "to destroy, vandalise"},
+    {"x": "de recherche", "en": "detective branch (of the police)"},
+    {"x": "de aanhouding", "en": "arrest"},
+    {"x": "arresteren", "en": "to arrest"},
+    {"x": "de arrestatie", "en": "arrest"},
+    {"x": "de graffiti", "en": "graffiti"},
+    {"x": "bekladden (beklad)", "en": "to deface, daub"},
+    {"x": "de camerabeelden", "en": "camera footage"},
+    {"x": "vermoedelijk", "en": "presumably, probably"},
+    {"x": "vermeend", "en": "alleged"},
+    {"x": "het politiebureau (politiebureaus)", "en": "police station"},
+    {"x": "opsporen (spoorde op, opgespoord)", "en": "to trace, track down"},
+    {"x": "de opsporing", "en": "investigation, tracing"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Zou: said, not proven"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["De verdachte zou de borden hebben vernield.", "The suspect is said to have destroyed the boards."],
+     ["Het plan zou duurder zijn dan gedacht.", "The plan is said to be more expensive than expected."],
+     ["De dader zou op een trekker zijn gevlucht.", "The offender is said to have fled on a tractor."],
+     ["Volgens de buren zou hij al eerder borden hebben vernield.", "According to the neighbours he is said to have destroyed boards before."],
+     ["Naar verluidt waren er drie jongens bij.", "Reportedly there were three boys involved."],
+     ["Volgens getuigen reed er om twee uur een auto weg.", "According to witnesses a car drove off at two."],
+     ["De vermeende dader woont vermoedelijk in de buurt.", "The alleged offender probably lives nearby."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "The news uses <i>zou</i> for what someone says but nobody has proven. For now or in general: <i>zou</i> + infinitive (<i>zou zijn</i>, <i>zou hebben</i>). For something before now: <i>zou</i> + <i>hebben</i> or <i>zijn</i> + participle (<i>zou hebben vernield</i>, <i>zou zijn gevlucht</i>). In a clause all the verbs go last: <i>dat hij de borden zou hebben vernield</i>. <i>Naar verluidt</i> (reportedly) is formal and fixed, and the verb comes straight after it. <i>Volgens</i> + a source says who claims it: <i>volgens de politie</i>, <i>volgens getuigen</i>."},
+    {"t": "h", "text": "Rumour or fact"},
+    {"t": "p", "html": "Say who says it, use <i>zou</i> or <i>volgens</i>, and never put a name next to a claim that is not proven. <i>Vermoedelijk</i> (presumably) and <i>vermeend</i> (alleged) keep the same distance: <i>de vermeende dader</i>. Don't mix this <i>zou</i> up with the others you know: what is not real (<i>Als ik tijd had, zou ik komen</i>), a future passed on (<i>Ze zei dat ze zou komen</i>) and politeness (<i>Zou u even willen wachten?</i>)."},
+    {"t": "ex", "items": [
+     {"x": "De politie doet onderzoek naar de vernieling.", "en": "The police are investigating the damage."},
+     {"x": "Er is aangifte gedaan van vandalisme.", "en": "A report of vandalism has been made to the police."},
+     {"x": "De camerabeelden worden bekeken.", "en": "The camera footage is being examined."},
+     {"x": "Twee jongens zijn aangehouden.", "en": "Two boys have been arrested."},
+     {"x": "De recherche probeert de dader op te sporen.", "en": "The detectives are trying to track down the offender."},
+     {"x": "Hij wordt verdacht van vandalisme.", "en": "He is suspected of vandalism."},
+     {"x": "De muur van de school is met graffiti beklad.", "en": "The school wall has been daubed with graffiti."},
+     {"x": "Na de arrestatie werd hij naar het politiebureau gebracht.", "en": "After the arrest he was taken to the police station."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>De verdachte zou hebben de borden vernield</i> is wrong: <i>De verdachte zou de borden hebben vernield</i> (or <i>vernield hebben</i>).<br><i>Naar verluidt de politie weet het</i> is wrong: <i>Naar verluidt weet de politie het</i>.<br><i>Hij werd verdacht voor vandalisme</i> is wrong: <i>verdacht van vandalisme</i>."},
+    {"t": "h", "text": "Phrases that keep distance"},
+    {"t": "list", "items": ["<i>naar verluidt</i>: reportedly", "<i>volgens getuigen</i>: according to witnesses", "<i>onderzoek doen naar</i>: to investigate", "<i>verdacht worden van</i>: to be suspected of"]}
+   ],
+   "rules": [
+    "Said but not proven: zou + infinitive, or zou + hebben or zijn + participle: De verdachte zou de borden hebben vernield",
+    "Naar verluidt, then the verb: Naar verluidt weet de politie het",
+    "Volgens + the source: volgens de politie, volgens getuigen",
+    "Verdacht worden van; onderzoek doen naar"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "\"The suspect is said to have destroyed the boards.\": which one?", "options": ["De verdachte zou hebben de borden vernield.", "De verdachte zou de borden hebben vernield.", "De verdachte heeft de borden zou vernield."], "answer": 1, "why": "Zou, the middle, then hebben + participle."},
+     {"q": "Wat weten we zeker?", "en": "What do we know for certain?", "x": "Volgens getuigen zou de dader op een scooter zijn gevlucht.", "options": ["dat de dader op een scooter vluchtte", "dat getuigen dat zeggen", "dat de politie de dader heeft"], "optionsEn": ["that the offender fled on a scooter", "that witnesses say so", "that the police have the offender"], "answer": 1, "why": "Volgens getuigen ... zou: only what they say is certain."},
+     {"q": "\"Reportedly the police know it.\": which one?", "options": ["Naar verluidt weet de politie het.", "Naar verluidt de politie weet het.", "Naar verluidt het weet de politie."], "answer": 0, "why": "After naar verluidt the verb comes next."},
+     {"q": "Wat betekent zou hier?", "en": "What does zou mean here?", "x": "Het nieuwe plan zou twee keer zo duur zijn als het oude.", "options": ["Het plan is zeker twee keer zo duur.", "Dat wordt gezegd, maar het is niet bewezen.", "Het plan wordt over een paar jaar nog veel duurder."], "optionsEn": ["The plan is certainly twice as expensive.", "That's what people say, but it isn't proven.", "The plan will become much more expensive in a few years."], "answer": 1, "why": "Zou for hearsay."},
+     {"q": "\"He is suspected of vandalism.\": which one?", "options": ["Hij wordt verdacht voor vandalisme.", "Hij wordt verdacht van vandalisme.", "Hij wordt verdacht met vandalisme."], "answer": 1, "why": "Verdacht worden van."},
+     {"q": "Wie is de vermeende dader?", "en": "Who is the alleged offender?", "x": "De vermeende dader is een man van 35 uit de regio.", "options": ["iemand van wie de rechter heeft bewezen dat hij het deed", "iemand van wie gezegd wordt dat hij het deed", "iemand die het zelf heeft toegegeven"], "optionsEn": ["someone a judge has proved did it", "someone who is said to have done it", "someone who has admitted it himself"], "answer": 1, "why": "Vermeend = alleged."},
+     {"q": "Wat zei ze?", "en": "What did she say?", "x": "Ze zei dat ze om acht uur zou komen.", "options": ["'Ze zeggen dat ik om acht uur kom.'", "'Ik kom om acht uur.'", "'Mag ik om acht uur komen?'"], "optionsEn": ["'They say I'm coming at eight.'", "'I'll come at eight.'", "'May I come at eight?'"], "answer": 1, "why": "Zei dat ze zou komen: a future passed on."},
+     {"q": "Wat doet de politie?", "en": "What are the police doing?", "x": "De politie doet onderzoek naar de vernieling en bekijkt de camerabeelden.", "options": ["Ze heeft de dader al opgespoord en aangehouden.", "Ze probeert uit te zoeken wat er is gebeurd.", "Ze heeft het onderzoek gestopt."], "optionsEn": ["They have already tracked down and arrested the offender.", "They are trying to find out what happened.", "They have stopped the investigation."], "answer": 1, "why": "Onderzoek doen naar."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "Volgens de buren zou ___. (de dader, al, eerder, borden, vernielen)", "x": "de dader al eerder borden hebben vernield", "alts": ["de dader al eerder borden vernield hebben"], "en": "According to the neighbours the offender is said to have destroyed boards before.", "why": "Zou + hebben + participle, the verbs last."},
+     {"q": "Naar verluidt ___. (drie jongens, er, bij, zijn)", "x": "waren er drie jongens bij", "alts": ["zijn er drie jongens bij geweest"], "en": "Reportedly there were three boys involved.", "why": "After naar verluidt the verb comes next."},
+     {"q": "De dader zou ___. (een trekker, op, vluchten)", "x": "op een trekker zijn gevlucht", "alts": ["op een trekker gevlucht zijn"], "en": "The offender is said to have fled on a tractor.", "why": "Vluchten takes zijn."},
+     {"q": "Het plan zou ___. (duurder, zijn, dan gedacht)", "x": "duurder zijn dan gedacht", "en": "The plan is said to be more expensive than expected.", "why": "Zou + infinitive for now."},
+     {"q": "De politie doet ___. (de vernieling, onderzoek, naar)", "x": "onderzoek naar de vernieling", "en": "The police are investigating the damage.", "why": "Onderzoek doen naar."},
+     {"q": "Volgens getuigen ___. (een auto, er, wegrijden, om twee uur)", "x": "reed er om twee uur een auto weg", "alts": ["reed om twee uur een auto weg", "is er om twee uur een auto weggereden"], "en": "According to witnesses a car drove off at two.", "why": "After volgens ... the verb comes next."},
+     {"q": "Hij werd ___. (vandalisme, verdenken, van)", "x": "verdacht van vandalisme", "en": "He was suspected of vandalism.", "why": "Verdacht worden van."},
+     {"q": "Het is niet zeker dat de man de borden ___. (zou, vernielen, hebben)", "x": "zou hebben vernield", "alts": ["vernield zou hebben", "zou vernield hebben"], "en": "It is not certain that the man destroyed the boards, as people say.", "why": "In a clause all the verbs go last."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "The suspect is said to live in the village.", "x": "De verdachte zou in het dorp wonen.", "alts": ["Naar verluidt woont de verdachte in het dorp."], "why": "Zou + infinitive."},
+     {"en": "Reportedly the boards were daubed with paint.", "x": "Naar verluidt zijn de borden met verf beklad.", "alts": ["Naar verluidt werden de borden met verf beklad.", "Naar verluidt zijn de borden beklad met verf.", "Naar verluidt werden de borden beklad met verf."], "why": "Naar verluidt, then the verb."},
+     {"en": "The police are looking at the camera footage.", "x": "De politie bekijkt de camerabeelden.", "alts": ["De politie kijkt naar de camerabeelden."], "why": "De camerabeelden."},
+     {"en": "The offender has not been traced yet.", "x": "De dader is nog niet opgespoord.", "why": "Opsporen, opgespoord."},
+     {"en": "According to the police nobody was hurt.", "x": "Volgens de politie is er niemand gewond geraakt.", "alts": ["Volgens de politie is niemand gewond geraakt.", "Volgens de politie raakte niemand gewond.", "Volgens de politie raakte er niemand gewond.", "Volgens de politie is er niemand gewond.", "Volgens de politie was er niemand gewond."], "why": "After volgens ... the verb comes next."},
+     {"en": "The alleged offender is presumably sixteen.", "x": "De vermeende dader is vermoedelijk zestien.", "alts": ["De vermeende dader is vermoedelijk zestien jaar.", "De vermeende dader is vermoedelijk zestien jaar oud."], "why": "Vermeend, vermoedelijk."},
+     {"en": "He was taken to the police station.", "x": "Hij werd naar het politiebureau gebracht.", "alts": ["Hij is naar het politiebureau gebracht."], "why": "Het politiebureau."},
+     {"en": "The wall was daubed with graffiti.", "x": "De muur is met graffiti beklad.", "alts": ["De muur werd met graffiti beklad.", "De muur is beklad met graffiti.", "De muur werd beklad met graffiti."], "why": "Bekladden, beklad."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about something in your town or in the news that people say but nobody has proven. Use zou or naar verluidt, and volgens.", "checks": [
+      {"label": "zou or naar verluidt", "type": "regex", "pattern": "\\bzou\\b|\\bzouden\\b|naar verluidt"},
+      {"label": "volgens + a source", "type": "regex", "pattern": "volgens"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "In onze straat is vorige week een fiets gestolen. Volgens mijn buurman zou de dief een jongen uit de buurt zijn, maar niemand heeft het gezien. Naar verluidt heeft de politie camerabeelden van de supermarkt. Ik noem dus nog geen namen."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-13-l2",
+   "title": "Verklaarde dat, liet weten dat, ontkende dat: reporting statements",
+   "canDo": "Report statements, denials and admissions exactly, and talk about what happens in a court case.",
+   "intro": "The formal verbs of the news, each with dat and the verb last, the tense shift, and how a criminal case goes in the Netherlands.",
+   "words": [
+    {"x": "beschuldigen van", "en": "to accuse of"},
+    {"x": "de beschuldiging", "en": "accusation"},
+    {"x": "vrijlaten (liet vrij, vrijgelaten)", "en": "to release"},
+    {"x": "vrijspreken (sprak vrij, vrijgesproken)", "en": "to acquit"},
+    {"x": "de vrijspraak", "en": "acquittal"},
+    {"x": "veroordelen", "en": "to convict, condemn"},
+    {"x": "de veroordeling", "en": "conviction"},
+    {"x": "de straf (straffen)", "en": "punishment, sentence"},
+    {"x": "de taakstraf (taakstraffen)", "en": "community sentence"},
+    {"x": "justitie", "en": "the justice system"},
+    {"x": "de officier (officieren)", "en": "officer"},
+    {"x": "de minderjarige (minderjarigen)", "en": "minor"},
+    {"x": "het verhoor (verhoren)", "en": "questioning, interrogation"},
+    {"x": "verhoren", "en": "to question"},
+    {"x": "bekennen", "en": "to confess"},
+    {"x": "de bekentenis", "en": "confession"},
+    {"x": "het alibi (alibi's)", "en": "alibi"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Verbs for statements"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["De woordvoerder verklaarde dat er niemand gewond was.", "The spokesperson stated that nobody was hurt."],
+     ["Het waterschap liet weten dat de borden worden vervangen.", "The water board said that the boards will be replaced."],
+     ["Hij ontkende dat hij erbij was.", "He denied that he was there."],
+     ["Een van de jongens gaf toe dat hij had gespoten.", "One of the boys admitted that he had sprayed the paint."],
+     ["De politie benadrukt dat niemand is beschuldigd.", "The police stress that nobody has been accused."],
+     ["De politie bevestigt dat er twee jongens zijn aangehouden.", "The police confirm that two boys have been arrested."],
+     ["Hij werd ervan beschuldigd dat hij de borden had vernield.", "He was accused of having destroyed the boards."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "Each of these verbs takes <i>dat</i> with the verb last. When the reporting verb is in the past, the tense shifts as in reported speech: the present becomes the past, and the perfect and the simple past become the past perfect. <i>'Ik was er niet'</i> becomes <i>Hij verklaarde dat hij er niet was geweest.</i> <i>Beschuldigen van</i> keeps its <i>van</i>: <i>beschuldigd van vernieling</i>. Before a clause it becomes <i>ervan ... dat</i>."},
+    {"t": "h", "text": "A criminal case"},
+    {"t": "p", "html": "In the Netherlands the public prosecutor (<i>de officier van justitie</i>) decides whether a suspect goes to court. A judge can acquit (<i>vrijspreken</i>) or convict (<i>veroordelen</i>). Minors are tried by a juvenile judge (<i>de kinderrechter</i>), and the sentence young people are given most often is a community sentence (<i>een taakstraf</i>). Until a judge has decided, everyone is innocent."},
+    {"t": "ex", "items": [
+     {"x": "De verdachte is na het verhoor vrijgelaten.", "en": "The suspect was released after questioning."},
+     {"x": "Hij legde een verklaring af bij de politie.", "en": "He made a statement to the police."},
+     {"x": "De rechter sprak de man vrij.", "en": "The judge acquitted the man."},
+     {"x": "Ze werd veroordeeld tot een taakstraf van veertig uur.", "en": "She was sentenced to forty hours of community service."},
+     {"x": "De jongens moeten voor de rechter verschijnen.", "en": "The boys have to appear in court."},
+     {"x": "Hij werd op heterdaad betrapt.", "en": "He was caught red-handed."},
+     {"x": "Na een lang verhoor bekende ze.", "en": "After a long interrogation she confessed."},
+     {"x": "Zijn alibi bleek niet te kloppen.", "en": "His alibi turned out not to hold."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Hij ontkende dat hij was er</i> is wrong: <i>dat hij er was</i>.<br><i>Hij werd beschuldigd voor vernieling</i> is wrong: <i>beschuldigd van vernieling</i>.<br><i>De politie bevestigt dat twee jongens zijn aangehouden geworden</i> is wrong: <i>dat er twee jongens zijn aangehouden</i>."},
+    {"t": "h", "text": "Phrases for court and police"},
+    {"t": "list", "items": ["<i>de officier van justitie</i>: the public prosecutor", "<i>voor de rechter verschijnen</i>: to appear in court", "<i>op heterdaad betrappen</i>: to catch red-handed", "<i>een verklaring afleggen</i>: to make a statement"]}
+   ],
+   "rules": [
+    "Verklaren, laten weten, ontkennen, toegeven, bevestigen + dat, the verb last",
+    "After a past reporting verb the tense shifts: Hij verklaarde dat hij er niet was geweest",
+    "Beschuldigen van; before a clause: ervan beschuldigen dat",
+    "The perfect passive is zijn + participle: zijn aangehouden, never aangehouden geworden"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "\"He denied that he was there.\": which one?", "options": ["Hij ontkende dat hij was er.", "Hij ontkende dat hij er was.", "Hij ontkende dat er hij was."], "answer": 1, "why": "Dat sends the verb last."},
+     {"q": "Wat heeft de jongen gedaan?", "en": "What has the boy done?", "x": "Een van de jongens gaf toe dat hij de borden had beklad.", "options": ["Hij zei dat hij het niet was.", "Hij zei dat hij het wel had gedaan.", "Hij wilde niets tegen de politie zeggen."], "optionsEn": ["He said it wasn't him.", "He said he had done it.", "He wouldn't say anything to the police."], "answer": 1, "why": "Toegeven = to admit."},
+     {"q": "\"The police confirm that two boys have been arrested.\": which one?", "options": ["De politie bevestigt dat er twee jongens zijn aangehouden.", "De politie bevestigt dat twee jongens zijn aangehouden geworden.", "De politie bevestigt dat er twee jongens aangehouden zijn geworden."], "answer": 0, "why": "The perfect passive: zijn + participle."},
+     {"q": "Wat is er met de man gebeurd?", "en": "What has happened to the man?", "x": "De rechter sprak de man vrij: er was niet genoeg bewijs.", "options": ["Hij moet een paar maanden de gevangenis in.", "Hij heeft geen straf gekregen.", "Hij moet een taakstraf doen."], "optionsEn": ["He has to go to prison for a few months.", "He hasn't been punished.", "He has to do community service."], "answer": 1, "why": "Vrijspreken = to acquit."},
+     {"q": "Wie beslist of de verdachte voor de rechter komt?", "en": "Who decides whether the suspect goes to court?", "x": "De officier van justitie besluit of de zaak naar de rechter gaat.", "options": ["de politie", "de officier van justitie", "de advocaat van de verdachte"], "optionsEn": ["the police", "the public prosecutor", "the suspect's lawyer"], "answer": 1, "why": "De officier van justitie."},
+     {"q": "\"He was accused of vandalism.\": which one?", "options": ["Hij werd beschuldigd van vandalisme.", "Hij werd beschuldigd voor vandalisme.", "Hij werd beschuldigd om vandalisme."], "answer": 0, "why": "Beschuldigen van."},
+     {"q": "Wat zei de man tegen de politie?", "en": "What did the man tell the police?", "x": "Hij verklaarde dat hij die nacht thuis had geslapen.", "options": ["dat hij thuis was geweest", "dat hij de borden had vernield", "dat hij niets wilde zeggen"], "optionsEn": ["that he had been at home", "that he had destroyed the boards", "that he didn't want to say anything"], "answer": 0, "why": "Thuis geslapen = he was at home."},
+     {"q": "Wat betekent op heterdaad betrapt?", "en": "What does op heterdaad betrapt mean?", "x": "De twee mannen werden op heterdaad betrapt in de schuur van de buren.", "options": ["Ze werden gezien terwijl ze het deden.", "Ze werden later via camerabeelden gevonden.", "Ze hebben zich zelf bij de politie gemeld."], "optionsEn": ["They were seen while they were doing it.", "They were found later through camera footage.", "They reported to the police themselves."], "answer": 0, "why": "Op heterdaad = in the act."}
+    ]},
+    {"kind": "gap", "title": "Reporting verbs", "help": "Fill in the missing word, or the right form of the verb in brackets.", "items": [
+     {"q": "De burgemeester ___ (verklaren) dat de school dicht blijft.", "x": "verklaart", "en": "The mayor states that the school will stay closed.", "why": "Hij verklaart: stem + t."},
+     {"q": "Hij ___ (ontkennen) dat hij die avond in het dorp was.", "x": "ontkende", "en": "He denied that he was in the village that evening.", "why": "The past: ontkende."},
+     {"q": "Een van de jongens gaf ___ dat hij de foto had gemaakt.", "x": "toe", "en": "One of the boys admitted that he had taken the photo.", "why": "Toegeven, gaf toe."},
+     {"q": "Hij werd ___ beschuldigd dat hij geld had gestolen.", "x": "ervan", "en": "He was accused of having stolen money.", "why": "Beschuldigen van, before a clause: ervan ... dat."},
+     {"q": "De gemeente liet ___ dat de weg morgen weer open is.", "x": "weten", "en": "The gemeente said that the road will be open again tomorrow.", "why": "Laten weten."},
+     {"q": "De rechter sprak de vrouw ___.", "x": "vrij", "en": "The judge acquitted the woman.", "why": "Vrijspreken, sprak vrij."},
+     {"q": "Ze werd ___ (veroordelen) tot een taakstraf.", "x": "veroordeeld", "en": "She was sentenced to community service.", "why": "Veroordelen: stem veroordeel, so -d."},
+     {"q": "De verdachte ___ (leggen) gisteren een verklaring af.", "x": "legde", "en": "The suspect made a statement yesterday.", "why": "Een verklaring afleggen, past legde af."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "help": "Write it in Dutch.", "items": [
+     {"en": "He denied that he had been there.", "x": "Hij ontkende dat hij er was geweest.", "alts": ["Hij ontkende dat hij er geweest was.", "Hij heeft ontkend dat hij er was geweest.", "Hij heeft ontkend dat hij er geweest was."], "why": "The tense shifts: was geweest."},
+     {"en": "The police confirm that two boys have been arrested.", "x": "De politie bevestigt dat er twee jongens zijn aangehouden.", "alts": ["De politie bevestigt dat twee jongens zijn aangehouden.", "De politie bevestigt dat er twee jongens aangehouden zijn.", "De politie bevestigt dat er twee jongens zijn gearresteerd.", "De politie bevestigt dat er twee jongens gearresteerd zijn."], "why": "Zijn aangehouden."},
+     {"en": "One of them admitted that he had made the video.", "x": "Een van hen gaf toe dat hij de video had gemaakt.", "alts": ["Eén van hen gaf toe dat hij de video had gemaakt.", "Een van hen gaf toe dat hij de video gemaakt had.", "Een van hen heeft toegegeven dat hij de video had gemaakt.", "Een van hen gaf toe dat hij het filmpje had gemaakt."], "why": "Toegeven dat."},
+     {"en": "The judge acquitted the man.", "x": "De rechter heeft de man vrijgesproken.", "alts": ["De rechter sprak de man vrij."], "why": "Vrijspreken."},
+     {"en": "The suspect was released after questioning.", "x": "De verdachte is na het verhoor vrijgelaten.", "alts": ["De verdachte werd na het verhoor vrijgelaten.", "Na het verhoor is de verdachte vrijgelaten.", "Na het verhoor werd de verdachte vrijgelaten."], "why": "Vrijlaten, vrijgelaten."},
+     {"en": "The public prosecutor wants a community sentence.", "x": "De officier van justitie wil een taakstraf.", "alts": ["De officier van justitie eist een taakstraf."], "why": "De officier van justitie."},
+     {"en": "He was accused of theft.", "x": "Hij werd beschuldigd van diefstal.", "alts": ["Hij is beschuldigd van diefstal."], "why": "Beschuldigen van."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "De politie verdenkt hem van diefstal, maar hij is nog niet verhoort.", "x": "De politie verdenkt hem van diefstal, maar hij is nog niet verhoord.", "en": "The police suspect him of theft, but he has not been questioned yet.", "why": "Verhoren: stem verhoor, so the participle ends in d."},
+     {"bad": "Word hij morgen verhoord?", "x": "Wordt hij morgen verhoord?", "en": "Is he being questioned tomorrow?", "why": "Hij wordt, also when hij comes after the verb."},
+     {"bad": "Het bord is vernielt en vervangen.", "x": "Het bord is vernield en vervangen.", "en": "The board has been destroyed and replaced.", "why": "Vernielen: stem verniel ends in l, so -d."},
+     {"bad": "Ze antwoorde dat ze het niet wist.", "x": "Ze antwoordde dat ze het niet wist.", "en": "She answered that she didn't know.", "why": "Antwoorden: stem antwoord + de."},
+     {"bad": "De rechter heeft rekening genomen met zijn leeftijd.", "x": "De rechter heeft rekening gehouden met zijn leeftijd.", "en": "The judge took his age into account.", "why": "Rekening houden met."},
+     {"bad": "Het aantal vernielingen zijn vorig jaar gestegen.", "x": "Het aantal vernielingen is vorig jaar gestegen.", "alts": ["Het aantal vernielingen steeg vorig jaar."], "en": "The number of acts of vandalism rose last year.", "why": "Het aantal: singular."},
+     {"bad": "De zaak kwam gisteren op sprake in de raad.", "x": "De zaak kwam gisteren ter sprake in de raad.", "alts": ["De zaak kwam gisteren in de raad ter sprake."], "en": "The matter came up in the council yesterday.", "why": "Ter sprake komen."},
+     {"bad": "De politie vind dat niemand een naam mag noemen.", "x": "De politie vindt dat niemand een naam mag noemen.", "en": "The police think that nobody should name names.", "why": "Stem vind + t."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a news story you have read: who said what? Use at least two of: verklaarde, liet weten, ontkende, gaf toe, bevestigde.", "checks": [
+      {"label": "a reporting verb: verklaarde, liet weten, ontkende, gaf toe, bevestigde", "type": "regex", "pattern": "verklaar|liet weten|laat weten|ontken|gaf toe|geeft toe|bevestig|benadruk"},
+      {"label": "dat, with the verb last", "type": "regex", "pattern": "\\bdat\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Gisteren las ik over een brand in een fabriek. De brandweer liet weten dat niemand gewond was. De eigenaar verklaarde dat het vuur in een machine was begonnen. Een medewerker ontkende dat hij de machine had aangelaten."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-13-l3",
+   "title": "Rights: innocent until proven guilty",
+   "canDo": "Talk and read about basic rights, and stay careful when someone is accused.",
+   "intro": "The basic rights in the Dutch constitution, the rights of a suspect, why the news writes Mark D., and how to stay careful when a rumour goes round.",
+   "words": [
+    {"x": "het grondrecht (grondrechten)", "en": "fundamental right"},
+    {"x": "de grondwet (grondwetten)", "en": "constitution"},
+    {"x": "de vrijheid (vrijheden)", "en": "freedom"},
+    {"x": "de meningsuiting", "en": "expression of opinion"},
+    {"x": "de rechtsstaat", "en": "rule of law, constitutional state"},
+    {"x": "de onschuld", "en": "innocence"},
+    {"x": "onschuldig", "en": "innocent"},
+    {"x": "het strafblad (strafbladen)", "en": "criminal record"},
+    {"x": "het misdrijf (misdrijven)", "en": "crime"},
+    {"x": "de overtreding", "en": "offence (minor)"},
+    {"x": "strafbaar", "en": "punishable, criminal"},
+    {"x": "de smaad", "en": "defamation"},
+    {"x": "de laster", "en": "slander"},
+    {"x": "de aantijging", "en": "allegation"},
+    {"x": "gerechtelijk", "en": "judicial, legal"},
+    {"x": "het motief (motieven)", "en": "motive"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Rights in the Netherlands"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["De Grondwet begint met gelijke behandeling: discriminatie is verboden.", "The constitution begins with equal treatment: discrimination is forbidden."],
+     ["Iedereen heeft recht op vrijheid van meningsuiting.", "Everyone has the right to freedom of expression."],
+     ["Een verdachte heeft het recht om te zwijgen.", "A suspect has the right to remain silent."],
+     ["Een verdachte heeft recht op een advocaat.", "A suspect has the right to a lawyer."],
+     ["Iemand is onschuldig tot het tegendeel bewezen is.", "Someone is innocent until proven guilty."],
+     ["Smaad en laster zijn strafbaar.", "Defamation and slander are criminal offences."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "The Dutch constitution (<i>de Grondwet</i>) begins with article 1: everyone in the Netherlands is treated equally in equal cases, and discrimination is not allowed. It also protects freedom of expression (<i>de vrijheid van meningsuiting</i>), freedom of religion, freedom of assembly and the right to privacy. The police may question a suspect, who has the right to remain silent and to a lawyer. The presumption of innocence (<i>het vermoeden van onschuld</i>) means that someone is innocent until a judge has decided otherwise. That is why the news writes <i>zou</i>, and gives a suspect's first name and the first letter of the surname: <i>Mark D.</i>"},
+    {"t": "h", "text": "Careful words"},
+    {"t": "p", "html": "Spreading an untrue accusation about a named person can be a crime: <i>smaad</i> or <i>laster</i>. In a conversation you can stay careful with: <i>Dat weten we niet.</i> <i>Dat is een gerucht.</i> <i>Heb je dat zelf gezien?</i> <i>Wie zegt dat?</i> <i>Je mag niemand beschuldigen zonder bewijs.</i> <i>Daar ben ik voorzichtig mee.</i>"},
+    {"t": "ex", "items": [
+     {"x": "Een overtreding is minder ernstig dan een misdrijf.", "en": "An offence is less serious than a crime."},
+     {"x": "Hij heeft geen strafblad.", "en": "He has no criminal record."},
+     {"x": "Nederland is een rechtsstaat: ook de overheid moet zich aan de wet houden.", "en": "The Netherlands is a state under the rule of law: the government too must keep to the law."},
+     {"x": "Wat was het motief van de dader?", "en": "What was the offender's motive?"},
+     {"x": "De aantijgingen bleken niet te kloppen.", "en": "The allegations turned out to be untrue."},
+     {"x": "Ze kondigde gerechtelijke stappen aan.", "en": "She announced legal action."},
+     {"x": "Is dat strafbaar?", "en": "Is that a criminal offence?"},
+     {"x": "Vrijheid van meningsuiting betekent niet dat je alles over iedereen mag zeggen.", "en": "Freedom of expression doesn't mean you may say anything about anyone."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Hij is onschuldig tot bewezen schuldig</i> is English: <i>Iemand is onschuldig tot het tegendeel bewezen is.</i><br><i>de vrijheid van mening</i> is wrong: <i>de vrijheid van meningsuiting</i>.<br><i>zonder bewijs hebben</i> is wrong: <i>zonder bewijs</i>, or <i>zonder bewijs te hebben</i>."},
+    {"t": "h", "text": "Phrases for rights"},
+    {"t": "list", "items": ["<i>de vrijheid van meningsuiting</i>: freedom of expression", "<i>het vermoeden van onschuld</i>: the presumption of innocence", "<i>het recht om te zwijgen</i>: the right to remain silent", "<i>zonder bewijs</i>: without proof"]}
+   ],
+   "rules": [
+    "Article 1 of the Grondwet: equal treatment, no discrimination",
+    "A suspect has the right to remain silent and to a lawyer",
+    "Het vermoeden van onschuld: innocent until a judge decides; so the news writes zou and Mark D.",
+    "Smaad and laster: an untrue accusation about a named person can be a crime"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Wat staat er in artikel 1 van de Grondwet?", "en": "What is in article 1 of the constitution?", "options": ["dat iedereen gelijk wordt behandeld", "dat iedereen mag zeggen wat hij wil", "dat de koning het land bestuurt"], "optionsEn": ["that everyone is treated equally", "that everyone may say what they like", "that the king governs the country"], "answer": 0, "why": "Gelijke behandeling, no discrimination."},
+     {"q": "Wat mag een verdachte?", "en": "What may a suspect do?", "x": "Een verdachte heeft het recht om te zwijgen.", "options": ["Hij hoeft geen vragen te beantwoorden.", "Hij mag na het eerste verhoor meteen naar huis.", "Hij mag zelf de rechter kiezen."], "optionsEn": ["He doesn't have to answer questions.", "He may go home straight after the first questioning.", "He may choose the judge himself."], "answer": 0, "why": "Zwijgen = to remain silent."},
+     {"q": "\"freedom of expression\": which one?", "options": ["de vrijheid van mening", "de vrijheid van meningsuiting", "de vrijheid van spreken"], "answer": 1, "why": "Vrijheid van meningsuiting."},
+     {"q": "Waarom schrijft de krant Mark D.?", "en": "Why does the paper write Mark D.?", "x": "Mark D. (52) wordt verdacht van vernieling.", "options": ["Zijn achternaam is te lang.", "Hij is nog niet veroordeeld.", "De krant kent zijn achternaam niet."], "optionsEn": ["His surname is too long.", "He hasn't been convicted yet.", "The paper doesn't know his surname."], "answer": 1, "why": "Het vermoeden van onschuld."},
+     {"q": "Wat zegt deze buurvrouw eigenlijk?", "en": "What is this neighbour really saying?", "x": "Ik heb het zelf niet gezien, hoor. Het is maar een gerucht.", "options": ["Ze weet het zeker.", "Ze weet het niet zeker.", "Ze heeft het zelf gezien."], "optionsEn": ["She knows for sure.", "She doesn't know for sure.", "She saw it herself."], "answer": 1, "why": "Maar een gerucht."},
+     {"q": "Wat is het verschil?", "en": "What's the difference?", "x": "Een overtreding is lichter dan een misdrijf.", "options": ["Een misdrijf is ernstiger.", "Een overtreding is ernstiger.", "Ze zijn even ernstig."], "optionsEn": ["A crime is more serious.", "An offence is more serious.", "They are equally serious."], "answer": 0, "why": "Lichter = less serious."},
+     {"q": "Waarom kan dit strafbaar zijn?", "en": "Why can this be a criminal offence?", "x": "In een groep van tweehonderd mensen schreef een man dat zijn buurman een dief is. Dat was niet waar.", "options": ["Het is smaad of laster.", "Het is een overtreding van de verkeersregels.", "Het is discriminatie."], "optionsEn": ["It's defamation or slander.", "It's a breach of the traffic rules.", "It's discrimination."], "answer": 0, "why": "An untrue accusation about a named person."},
+     {"q": "Wat betekent dit?", "en": "What does this mean?", "x": "Iemand is onschuldig tot het tegendeel bewezen is.", "options": ["Iedereen die wordt verdacht, is schuldig.", "Zonder bewijs ben je onschuldig.", "Alleen de politie mag zeggen wie schuldig is."], "optionsEn": ["Everyone who is suspected is guilty.", "Without proof you are innocent.", "Only the police may say who is guilty."], "answer": 1, "why": "Het tegendeel = the opposite."}
+    ]},
+    {"kind": "order", "title": "Put it in order", "items": [
+     {"en": "A suspect has the right to a lawyer.", "x": "Een verdachte heeft recht op een advocaat."},
+     {"en": "You may not accuse anyone without proof.", "x": "Je mag niemand beschuldigen zonder bewijs.", "alts": ["Je mag zonder bewijs niemand beschuldigen."]},
+     {"en": "That is only a rumour.", "x": "Dat is maar een gerucht."},
+     {"en": "Did you see that yourself?", "x": "Heb je dat zelf gezien?"},
+     {"en": "He has no criminal record.", "x": "Hij heeft geen strafblad."},
+     {"en": "I'm careful about that.", "x": "Daar ben ik voorzichtig mee.", "alts": ["Ik ben daar voorzichtig mee."]},
+     {"en": "The allegations turned out to be untrue.", "x": "De aantijgingen bleken niet te kloppen."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "Discrimination is forbidden.", "x": "Discriminatie is verboden.", "alts": ["Discriminatie is niet toegestaan."], "why": "Verboden."},
+     {"en": "Someone is innocent until the opposite is proven.", "x": "Iemand is onschuldig tot het tegendeel bewezen is.", "alts": ["Iemand is onschuldig totdat het tegendeel bewezen is.", "Iemand is onschuldig tot het tegendeel is bewezen.", "Iemand is onschuldig totdat het tegendeel is bewezen."], "why": "Het tegendeel."},
+     {"en": "Is that a crime?", "x": "Is dat een misdrijf?", "alts": ["Is dat strafbaar?"], "why": "Het misdrijf."},
+     {"en": "Freedom of expression is a fundamental right.", "x": "De vrijheid van meningsuiting is een grondrecht.", "alts": ["Vrijheid van meningsuiting is een grondrecht."], "why": "Het grondrecht."},
+     {"en": "What was his motive?", "x": "Wat was zijn motief?", "why": "Het motief."},
+     {"en": "The man was innocent.", "x": "De man was onschuldig.", "why": "Onschuldig."},
+     {"en": "Who says so?", "x": "Wie zegt dat?", "alts": ["Wie zegt dat eigenlijk?"], "why": "Wie zegt dat?"}
+    ]},
+    {"kind": "fix", "title": "A message in the village group", "help": "A neighbour's message about the damaged boards. Each line has one mistake. Put it right.", "items": [
+     {"bad": "Hoi allemaal, heeft jullie de borden langs de dijk gezien?", "x": "Hoi allemaal, hebben jullie de borden langs de dijk gezien?", "en": "Hi everyone, have you seen the boards along the dike?", "why": "Jullie: hebben."},
+     {"bad": "Ze ligt allemaal in de sloot, met rode verf erop.", "x": "Ze liggen allemaal in de sloot, met rode verf erop.", "en": "They're all lying in the ditch, with red paint on them.", "why": "Ze, the boards, is plural: liggen."},
+     {"bad": "Iemand heeft vannacht om twee uur een trekker op de dijkweg gezient.", "x": "Iemand heeft vannacht om twee uur een trekker op de dijkweg gezien.", "en": "Someone saw a tractor on the dike road at two o'clock last night.", "why": "Zien, gezien: a strong verb."},
+     {"bad": "Volgens mijn buurman heeft de boer van de overkant het gedaan.", "x": "Volgens mijn buurman zou de boer van de overkant het hebben gedaan.", "alts": ["Volgens mijn buurman zou de boer van de overkant het gedaan hebben."], "en": "According to my neighbour the farmer across the way is said to have done it.", "why": "Not proven: zou + hebben + participle."},
+     {"bad": "Hij was boos, omdat hij is niet gekozen.", "x": "Hij was boos, omdat hij niet gekozen is.", "alts": ["Hij was boos, omdat hij niet is gekozen.", "Hij was boos omdat hij niet is gekozen.", "Hij was boos omdat hij niet gekozen is."], "en": "He was angry because he wasn't elected.", "why": "Omdat sends the verb last."},
+     {"bad": "Ik heb de politie gebeld, maar wilde niets zeggen.", "x": "Ik heb de politie gebeld, maar die wilde niets zeggen.", "alts": ["Ik heb de politie gebeld, maar ze wilde niets zeggen.", "Ik heb de politie gebeld, maar ze wilden niets zeggen.", "Ik heb de politie gebeld, maar zij wilde niets zeggen."], "en": "I rang the police, but they wouldn't say anything.", "why": "Never drop the subject."},
+     {"bad": "Er wordt er in het dorp veel over gepraat.", "x": "Er wordt in het dorp veel over gepraat.", "en": "People in the village are talking about it a lot.", "why": "One er does both jobs."},
+     {"bad": "Iedereen weten toch wie het was?", "x": "Iedereen weet toch wie het was?", "en": "Everyone knows who it was, don't they?", "why": "Iedereen: singular."},
+     {"bad": "Wie iets heeft gezien, kan de wijkagent bellen. Hij antwoord altijd snel.", "x": "Wie iets heeft gezien, kan de wijkagent bellen. Hij antwoordt altijd snel.", "en": "Anyone who saw something can ring the neighbourhood officer. He always answers quickly.", "why": "Hij antwoordt: stem antwoord + t."},
+     {"bad": "Ik hoop dat ze de dader snel vinden en dat hij krijgt een flinke straf.", "x": "Ik hoop dat ze de dader snel vinden en dat hij een flinke straf krijgt.", "en": "I hope they find the offender soon and that he gets a heavy punishment.", "why": "Dat sends the verb last."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Someone in your street has been accused in a group chat, without proof. Write a careful reply of three or four sentences. Use at least one of: Dat weten we niet, Heb je dat zelf gezien, zonder bewijs, het is een gerucht.", "checks": [
+      {"label": "a careful phrase: weten we niet, zelf gezien, zonder bewijs, gerucht", "type": "regex", "pattern": "weten we niet|zelf gezien|zonder bewijs|gerucht|voorzichtig"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Heb je dat zelf gezien? Volgens mij weten we nog helemaal niet wie het was. Zonder bewijs mag je niemand beschuldigen, en het is ook niet eerlijk tegenover de buurman. Als je iets weet, kun je beter de politie bellen."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-13-story",
+   "title": "What the village knew",
+   "band": "B2",
+   "recap": "In March a new list of residents and farmers stood for the water board, with Gert in third place. On election day Bas voted for the water board for the first time and told no one what he chose. Noor wrote her first report at the town hall; Frank cut it in half and sent her to call the water board. The list won two seats. Gert was not elected, and told the radio he had not wanted to be. The next morning the water board's information boards lay in the ditch, sprayed with red paint.",
+   "cast": [
+    ["Noor", "Clare's friend, an intern at the local newsroom"],
+    ["Rob de Groot", "44, the neighbourhood police officer"],
+    ["Bas Wolters", "Gert's son, at the water board"],
+    ["Gert and Marja Wolters", "dairy farmers across the river"],
+    ["Frank Bakker", "the chief editor of the newsroom"]
+   ],
+   "gloss": [
+    {"x": "de dorpswinkel", "en": "village shop"},
+    {"x": "rondgaan (ging rond)", "en": "to go round"},
+    {"x": "zonder omwegen", "en": "straight out"},
+    {"x": "het kalf (kalveren)", "en": "calf"},
+    {"x": "de fles", "en": "here: (baby's) bottle"},
+    {"x": "het hok", "en": "pen, shed (for animals)"},
+    {"x": "het stro", "en": "straw"},
+    {"x": "op je hurken zitten", "en": "to squat"},
+    {"x": "het filmpje", "en": "short video"}
+   , {"x": "kort toeknikken", "en": "to give a short nod"}],
+   "paras": [
+    [
+     {"x": "Op donderdagavond had het verhaal een naam.", "en": "By Thursday evening the story had a name."},
+     {"x": "De volgende ochtend hoorde Noor het in de dorpswinkel drie keer: bij de kassa, bij het brood en bij de deur.", "en": "The next morning Noor heard it three times in the village shop: at the till, by the bread and at the door."},
+     {"x": "Gert Wolters zou de borden in de nacht van woensdag op donderdag uit de grond hebben getrokken. Iemand had om twee uur 's nachts zijn trekker op de dijkweg gezien.", "en": "Gert Wolters was said to have pulled the boards out of the ground in the night from Wednesday to Thursday. Someone had seen his tractor on the dike road at two in the morning."},
+     {"x": "'Hij was toch niet gekozen,' zei een vrouw bij het brood. 'Dan weet je het wel.'", "en": "'Well, he wasn't elected, was he,' said a woman by the bread. 'Then you know enough.'"}, {"x": "Bij de deur zei een man dat hij het altijd al had gedacht. Niemand vroeg wat hij precies had gedacht.", "en": "At the door a man said he had always thought so. Nobody asked what exactly he had thought."}
+    ],
+    [
+     {"x": "Noor schreef niets.", "en": "Noor wrote nothing."},
+     {"x": "Ze ging op het bankje voor de winkel zitten en belde Rob de Groot, de wijkagent.", "en": "She sat down on the bench outside the shop and rang Rob de Groot, the neighbourhood police officer."},
+     {"x": "'Ik kan u vertellen dat er onderzoek wordt gedaan,' zei hij. 'Het waterschap heeft aangifte gedaan, en er zijn camerabeelden van de brug. Meer zeg ik niet.'", "en": "'I can tell you that there is an investigation,' he said. 'The water board has reported it, and there is camera footage from the bridge. I'm not saying any more.'"},
+     {"x": "'En de naam die in het dorp rondgaat?'", "en": "'And the name that's going round the village?'"},
+     {"x": "'Over namen zeg ik niets, mevrouw. Ook niet over namen die iedereen al denkt te kennen.'", "en": "'I say nothing about names, madam. Not even about names everyone thinks they already know.'"}, {"x": "Noor bedankte hem en bleef nog even op het bankje zitten. Toen ze weer naar binnen ging om brood te kopen, viel het gesprek bij de kassa stil.", "en": "Noor thanked him and sat on the bench a little longer. When she went back in to buy bread, the conversation at the till fell silent."}
+    ],
+    [
+     {"x": "Bas hoorde het van een collega bij het waterschap, die het weer van zijn vrouw had.", "en": "Bas heard it from a colleague at the water board, who had it from his wife."},
+     {"x": "Die avond reed hij voor het eerst in weken naar de boerderij. Zijn vader stond in de stal.", "en": "That evening he drove to the farm for the first time in weeks. His father was standing in the cowshed."}, {"x": "Bas klopte niet aan; hij liep gewoon de stal in, zoals vroeger.", "en": "Bas didn't knock; he just walked into the cowshed, as he used to."},
+     {"x": "Bas vroeg het zonder omwegen: 'Was jij het?'", "en": "Bas asked straight out: 'Was it you?'"},
+     {"x": "Gert keek hem lang aan. 'Ik heb om twee uur een kalf gehaald bij de buren, verderop aan de dijk. Het wilde bij hen niet drinken, en Marja zou het met de fles proberen.'", "en": "Gert looked at him for a long time. 'At two o'clock I fetched a calf from the neighbours, further along the dike. It wouldn't drink at their place, and Marja was going to try it with the bottle.'"},
+     {"x": "Hij draaide zich om naar de koeien. 'En dat zeg ik één keer, Bas. Niet twee keer.'", "en": "He turned back to the cows. 'And I'm saying that once, Bas. Not twice.'"}
+    ],
+    [
+     {"x": "Marja liep met Bas naar het kleine hok achter de schuur.", "en": "Marja walked with Bas to the little pen behind the barn."},
+     {"x": "In het stro lag een bruin kalf met een witte vlek op zijn kop.", "en": "In the straw lay a brown calf with a white patch on its head."},
+     {"x": "'Vier uur heb ik die nacht bij hem gezeten,' zei ze. 'Vraag de buren maar.'", "en": "'I sat with him for four hours that night,' she said. 'Ask the neighbours if you like.'"},
+     {"x": "Bas vroeg de buren niets. Hij ging naast het kalf op zijn hurken zitten en bleef daar een hele tijd.", "en": "Bas asked the neighbours nothing. He squatted down beside the calf and stayed there a long time."}
+    ],
+    [
+     {"x": "Drie dagen later, op maandag 20 maart, bevestigde de politie dat twee jongens uit een stadje verderop hadden bekend.", "en": "Three days later, on Monday 20 March, the police confirmed that two boys from a small town nearby had confessed."},
+     {"x": "Ze waren zestien en zeventien. Ze hadden zichzelf gefilmd terwijl ze de borden met verf bespoten, en het filmpje op internet gezet.", "en": "They were sixteen and seventeen. They had filmed themselves spraying the boards with paint, and put the video on the internet."},
+     {"x": "In de dorpswinkel werd die dag weinig gezegd. Niemand kwam naar de boerderij om sorry te zeggen.", "en": "Little was said in the village shop that day. No one came to the farm to say sorry."}, {"x": "Alleen de vrouw van het brood knikte Marja de volgende ochtend bij de kassa kort toe.", "en": "Only the woman from the bread gave Marja a short nod at the till the next morning."},
+     {"x": "Noor schreef een kort bericht, met alleen wat de politie had bevestigd, en Frank veranderde er geen woord aan.", "en": "Noor wrote a short report, with only what the police had confirmed, and Frank didn't change a word of it."}
+    ],
+    [
+     {"x": "Die avond liepen Gert en Bas samen over de dijk. Het waaide hard, en ze zeiden lange tijd niets.", "en": "That evening Gert and Bas walked along the dike together. The wind was strong, and for a long time they said nothing."},
+     {"x": "Bij de plek waar de borden hadden gestaan, bleef Gert staan. Hij keek over de weilanden naar de rivier.", "en": "At the spot where the boards had stood, Gert stopped. He looked across the meadows to the river."},
+     {"x": "'Is er nou echt geen andere route?' vroeg hij.", "en": "'Is there really no other route?' he asked."},
+     {"x": "Het was de eerste keer dat hij het aan Bas vroeg, en niet aan het waterschap.", "en": "It was the first time he had asked Bas, and not the water board."}, {"x": "Bas gaf niet meteen antwoord. 'Ik zal het vragen,' zei hij ten slotte.", "en": "Bas didn't answer straight away. 'I'll ask,' he said at last."}
+    ]
+   ],
+   "questions": [
+    {"q": "Waar hoorde Noor het gerucht?", "en": "Where did Noor hear the rumour?", "accept": ["in de dorpswinkel", "de dorpswinkel", "dorpswinkel", "in de winkel", "de winkel"]},
+    {"q": "Waarom dachten mensen dat Gert het had gedaan?", "en": "Why did people think Gert had done it?", "options": ["Hij had het zelf aan de buren in de winkel verteld.", "Zijn trekker was 's nachts gezien.", "Er stond een foto van hem op internet."], "optionsEn": ["He had told the neighbours in the shop himself.", "His tractor had been seen at night.", "There was a photo of him on the internet."], "answer": 1},
+    {"q": "Wat vertelde Rob de Groot aan Noor?", "en": "What did Rob de Groot tell Noor?", "options": ["welke naam er in het dorp rondgaat en of die klopt", "dat er camerabeelden van de brug zijn", "dat Gert al was verhoord"], "optionsEn": ["which name was going round the village and whether it was right", "that there is camera footage from the bridge", "that Gert had already been questioned"], "answer": 1},
+    {"q": "Wat deed Noor voordat ze iets schreef?", "en": "What did Noor do before she wrote anything?", "options": ["Ze ging naar de boerderij.", "Ze belde de politie.", "Ze vroeg Frank om raad."], "optionsEn": ["She went to the farm.", "She rang the police.", "She asked Frank for advice."], "answer": 1},
+    {"q": "Wat deed Gert om twee uur 's nachts?", "en": "What was Gert doing at two in the morning?", "options": ["Hij reed met de trekker naar het stadje verderop.", "Hij haalde een kalf bij de buren.", "Hij keek naar de borden."], "optionsEn": ["He drove the tractor to the small town nearby.", "He fetched a calf from the neighbours.", "He was looking at the boards."], "answer": 1},
+    {"q": "Wat liet Marja aan Bas zien?", "en": "What did Marja show Bas?", "accept": ["het kalf", "een kalf", "het kalfje", "een kalfje", "het kalf in het hok"]},
+    {"q": "Wie hadden de borden vernield?", "en": "Who had destroyed the boards?", "options": ["twee jongens uit een stadje verderop", "Gert en een buurman", "een paar leden van de nieuwe lijst uit het dorp"], "optionsEn": ["two boys from a small town nearby", "Gert and a neighbour", "a few members of the new list from the village"], "answer": 0},
+    {"q": "Wat hadden de jongens met hun filmpje gedaan?", "en": "What had the boys done with their video?", "options": ["Ze hadden het aan de politie gegeven.", "Ze hadden het op internet gezet.", "Ze hadden het naar Gert gestuurd."], "optionsEn": ["They had given it to the police.", "They had put it on the internet.", "They had sent it to Gert."], "answer": 1},
+    {"q": "Wat kun je opmaken uit de reactie van het dorp?", "en": "What can you conclude from the village's reaction?", "options": ["Iedereen kwam naar de boerderij om sorry te zeggen.", "Mensen schamen zich, maar zeggen niets.", "Het dorp gelooft de politie niet."], "optionsEn": ["Everyone came to the farm to say sorry.", "People are ashamed, but say nothing.", "The village doesn't believe the police."], "answer": 1},
+    {"q": "Wat is er nieuw aan Gerts vraag op de dijk?", "en": "What is new about Gert's question on the dike?", "options": ["Hij wil zelf een nieuwe route bedenken.", "Hij vraagt het aan Bas.", "Hij wil dat Bas bij het waterschap stopt."], "optionsEn": ["He wants to think up a new route himself.", "He is asking Bas.", "He wants Bas to leave the water board."], "answer": 1}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-13-t1",
+   "title": "The police in the village group",
+   "band": "B2",
+   "gloss": [{"x": "de deurbelcamera", "en": "doorbell camera"},
+    {"x": "in het openbaar", "en": "in public"},
+    {"x": "op de hoogte houden", "en": "to keep informed"}
+   ],
+   "paras": [
+    [
+     {"x": "Bericht van de politie", "en": "Message from the police"},
+     {"x": "Wijkagent Rob de Groot, donderdag 16 maart", "en": "Neighbourhood officer Rob de Groot, Thursday 16 March"}
+    ],
+    [
+     {"x": "Beste bewoners,", "en": "Dear residents,"},
+     {"x": "In de nacht van woensdag 15 op donderdag 16 maart zijn langs de dijkweg zes informatieborden van het waterschap vernield.", "en": "In the night from Wednesday 15 to Thursday 16 March, six of the water board's information boards along the dike road were destroyed."},
+     {"x": "De borden zijn uit de grond getrokken, met rode verf beklad en in de sloot gegooid.", "en": "The boards were pulled out of the ground, daubed with red paint and thrown in the ditch."}, {"x": "Het gaat om de borden met informatie over de plannen voor de nevengeul.", "en": "These are the boards with information about the plans for the side channel."},
+     {"x": "Het waterschap heeft aangifte gedaan, en wij doen onderzoek naar de vernieling.", "en": "The water board has reported it to the police, and we are investigating the damage."}
+    ],
+    [
+     {"x": "Heeft u iets gezien of gehoord?", "en": "Did you see or hear anything?"},
+     {"x": "Wij zijn op zoek naar getuigen. Was u die nacht tussen elf uur 's avonds en zes uur 's ochtends op of bij de dijkweg, en heeft u iets bijzonders gezien of gehoord? Laat het ons weten.", "en": "We are looking for witnesses. Were you on or near the dike road that night between eleven in the evening and six in the morning, and did you see or hear anything unusual? Let us know."},
+     {"x": "Heeft u een deurbelcamera of een camera in uw auto? Bekijk dan de beelden van die nacht, en neem contact met ons op als u iets ziet wat ons kan helpen.", "en": "Do you have a doorbell camera or a camera in your car? Then look at the footage from that night, and contact us if you see anything that could help us."}, {"x": "Ook kleine dingen kunnen belangrijk zijn, zoals een auto of een fiets die u niet kende.", "en": "Small things can matter too, such as a car or a bike you didn't recognise."}
+    ],
+    [
+     {"x": "Een dringend verzoek", "en": "An urgent request"},
+     {"x": "In deze groep en op sociale media worden al namen genoemd. Wij vragen u dringend: noem geen namen en beschuldig niemand.", "en": "Names are already being mentioned in this group and on social media. We urgently ask you: do not name names and do not accuse anyone."},
+     {"x": "Zolang er niets bewezen is, is iedereen onschuldig. Iemand die niets heeft gedaan, kan veel last krijgen van een gerucht.", "en": "As long as nothing is proven, everyone is innocent. Someone who has done nothing can suffer a lot from a rumour."},
+     {"x": "Bovendien kan het strafbaar zijn om iemand zonder bewijs in het openbaar te beschuldigen.", "en": "What's more, accusing someone in public without proof can be a criminal offence."}, {"x": "Laat het onderzoek over aan de politie.", "en": "Leave the investigation to the police."}
+    ],
+    [
+     {"x": "Hoe geeft u informatie door?", "en": "How do you pass on information?"},
+     {"x": "U kunt ons bellen via het algemene nummer van de politie, of een bericht sturen via onze website.", "en": "You can ring us on the general police number, or send a message through our website."},
+     {"x": "Wilt u liever anoniem blijven? Dan kunt u uw informatie doorgeven aan Meld Misdaad Anoniem.", "en": "Would you rather stay anonymous? Then you can pass on your information to Meld Misdaad Anoniem, the anonymous crime line."},
+     {"x": "Ziet u op dit moment iets verdachts? Bel dan 112.", "en": "Do you see something suspicious right now? Then call 112."}
+    ],
+    [
+     {"x": "Wij houden u via deze groep op de hoogte. Bedankt voor uw hulp.", "en": "We will keep you informed through this group. Thank you for your help."},
+     {"x": "Rob de Groot, wijkagent", "en": "Rob de Groot, neighbourhood police officer"}
+    ]
+   ],
+   "questions": [
+    {"q": "Wie heeft dit bericht geschreven?", "en": "Who wrote this message?", "options": ["het waterschap", "de wijkagent", "een buurman"], "optionsEn": ["the water board", "the neighbourhood police officer", "a neighbour"], "answer": 1},
+    {"q": "Wat is er met de borden gebeurd?", "en": "What happened to the boards?", "options": ["Ze zijn gestolen.", "Ze zijn vernield en in de sloot gegooid.", "Ze zijn door het waterschap zelf weggehaald."], "optionsEn": ["They were stolen.", "They were destroyed and thrown in the ditch.", "The water board removed them itself."], "answer": 1},
+    {"q": "Wie heeft aangifte gedaan?", "en": "Who reported it to the police?", "options": ["het waterschap", "de wijkagent", "de bewoners van de dijkweg"], "optionsEn": ["the water board", "the neighbourhood officer", "the residents of the dike road"], "answer": 0},
+    {"q": "Naar wie zoekt de politie?", "en": "Who are the police looking for?", "options": ["naar de eigenaar van een trekker", "naar mensen die iets hebben gezien", "naar vrijwilligers voor nieuwe borden"], "optionsEn": ["the owner of a tractor", "people who saw something", "volunteers for new boards"], "answer": 1},
+    {"q": "Wat vraagt de politie aan mensen met een deurbelcamera?", "en": "What do the police ask people with a doorbell camera?", "options": ["dat ze de camera uitzetten", "dat ze de beelden van die nacht bekijken", "dat ze hun camera een tijdje aan de politie uitlenen"], "optionsEn": ["that they switch the camera off", "that they look at the footage from that night", "that they lend their camera to the police for a while"], "answer": 1},
+    {"q": "Waarom mag je geen namen noemen?", "en": "Why shouldn't you name names?", "options": ["De politie weet de naam al.", "Niets is nog bewezen.", "Het waterschap wil dat niet."], "optionsEn": ["The police already know the name.", "Nothing has been proven yet.", "The water board doesn't want it."], "answer": 1},
+    {"q": "Hoe kun je anoniem informatie doorgeven?", "en": "How can you pass on information anonymously?", "options": ["via een privébericht aan de wijkagent in de groep", "via Meld Misdaad Anoniem", "via 112"], "optionsEn": ["by a private message to the officer in the group", "through Meld Misdaad Anoniem", "through 112"], "answer": 1},
+    {"q": "Wanneer bel je 112?", "en": "When do you call 112?", "options": ["als je iets weet over de borden", "als je nu iets verdachts ziet", "als je anoniem wilt blijven"], "optionsEn": ["if you know something about the boards", "if you see something suspicious now", "if you want to stay anonymous"], "answer": 1}
+   ]
+  },
+  {
+   "id": "b2-13-t2",
+   "title": "From a weekend paper: the village already knew",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 3,
+     "at": 0
+    },
+    {
+     "id": "B",
+     "para": 5,
+     "at": 2
+    },
+    {
+     "id": "C",
+     "para": 6,
+     "at": 3
+    }
+   ],
+   "gloss": [
+    {
+     "x": "bekrassen (bekraste)",
+     "en": "to scratch"
+    },
+    {
+     "x": "de schermafbeelding (schermafbeeldingen)",
+     "en": "screenshot"
+    },
+    {
+     "x": "aantasten",
+     "en": "to damage, harm"
+    },
+    {
+     "x": "de eer",
+     "en": "honour, good name"
+    }
+   , {"x": "het krijt", "en": "chalk"}, {"x": "opzettelijk", "en": "deliberately"}, {"x": "vernietigen", "en": "to destroy"}, {"x": "het oordeel", "en": "judgement"}],
+   "paras": [
+    [
+     {
+      "x": "Op een zaterdagochtend in oktober vonden de bewoners van een straat in een dorp in het oosten van het land hun auto's bekrast.",
+      "en": "One Saturday morning in October the residents of a street in a village in the east of the country found their cars scratched."
+     },
+     {
+      "x": "Zeven auto's, met een sleutel of een mes, van voor tot achter.",
+      "en": "Seven cars, with a key or a knife, from front to back."
+     }, {"x": "De schade liep in totaal op tot duizenden euro's.", "en": "In total the damage came to thousands of euros."},
+     {
+      "x": "Binnen een uur stond er een bericht in de buurtapp. 'Ik weet wie het was,' schreef een bewoonster. 'Die man van nummer 30 loopt elke nacht door de straat.'",
+      "en": "Within an hour there was a message in the neighbourhood chat group. 'I know who it was,' a resident wrote. 'That man at number 30 walks down the street every night.'"
+     },
+     {
+      "x": "De man van nummer 30 heet Leon. Hij is 44, woont alleen en werkt in de nachtdienst van een bakkerij. Daarom loopt hij elke nacht om half drie door de straat.",
+      "en": "The man at number 30 is called Leon. He is 44, lives alone and works the night shift at a bakery. That is why he walks down the street every night at half past two."
+     }
+    ],
+    [
+     {
+      "x": "Het bericht werd binnen een paar uur tientallen keren gelezen en doorgestuurd.",
+      "en": "Within a few hours the message had been read and forwarded dozens of times."
+     },
+     {
+      "x": "Iemand maakte een schermafbeelding en zette die op sociale media, met een foto van Leons huis erbij.",
+      "en": "Someone took a screenshot and put it on social media, with a photo of Leon's house."
+     },
+     {
+      "x": "Aan het eind van de middag wist het hele dorp het. In de supermarkt groette niemand hem meer, en 's avonds stond er met krijt een woord op zijn voordeur.",
+      "en": "By the end of the afternoon the whole village knew. In the supermarket nobody said hello to him any more, and in the evening there was a word in chalk on his front door."
+     },
+     {
+      "x": "'Ik wist niet eens dat er iets was gebeurd,' zegt Leon. 'Ik had geslapen.'",
+      "en": "'I didn't even know something had happened,' says Leon. 'I had been asleep.'"
+     }, {"x": "Toen hij wakker werd, had hij zeventien gemiste oproepen en lag er een briefje in de bus: 'Wij weten wat je gedaan hebt.'", "en": "When he woke up, he had seventeen missed calls and there was a note in his letterbox: 'We know what you did.'"}
+    ],
+    [
+     {
+      "x": "Twee weken later kreeg de politie beelden van een deurbelcamera aan het eind van de straat.",
+      "en": "Two weeks later the police got footage from a doorbell camera at the end of the street."
+     },
+     {
+      "x": "Daarop waren twee jonge mannen te zien die om één uur 's nachts langs de auto's liepen. Leon stond er niet op.",
+      "en": "It showed two young men walking past the cars at one in the morning. Leon was not on it."
+     },
+     {
+      "x": "De twee mannen bekenden kort daarna.",
+      "en": "The two men confessed shortly afterwards."
+     }, {"x": "Het waren twee mannen van begin twintig uit een dorp verderop, die van een feest op weg naar huis waren. Ze hadden gedronken, verklaarden ze later, en wilden iets geks doen.", "en": "They were two men in their early twenties from a village nearby, who were on their way home from a party. They had been drinking, they stated later, and wanted to do something crazy."}
+    ],
+    [
+     {
+      "x": "Volgens advocaat Marit Wolf, die vaak zaken over smaad behandelt, denken veel mensen dat een buurtapp een gesprek aan de keukentafel is.",
+      "en": "According to lawyer Marit Wolf, who often handles defamation cases, many people think a neighbourhood chat group is a conversation at the kitchen table."
+     },
+     {
+      "x": "'Dat is het niet. Wie in een groep met honderd mensen schrijft dat iemand iets heeft gedaan, maakt het openbaar.'",
+      "en": "'It isn't. Anyone who writes in a group of a hundred people that someone did something is making it public.'"
+     }, {"x": "'Mensen typen sneller dan ze denken,' zegt ze. Ook wie zo'n bericht doorstuurt, kan volgens haar niet zeggen dat hij er niets mee te maken heeft.", "en": "'People type faster than they think,' she says. Anyone who forwards such a message cannot, in her view, say that it has nothing to do with them either."},
+     {
+      "x": "Wie opzettelijk iemands goede naam aantast door hem van iets te beschuldigen, kan zich schuldig maken aan smaad. Wie weet dat het niet waar is, aan laster.",
+      "en": "Anyone who deliberately damages someone's good name by accusing him of something can be guilty of defamation. Anyone who knows it isn't true, of slander."
+     },
+     {
+      "x": "'En vergeet het vermoeden van onschuld niet,' zegt ze. 'Dat geldt niet alleen in de rechtszaal. Het is ook een manier van met elkaar omgaan.'",
+      "en": "'And don't forget the presumption of innocence,' she says. 'It doesn't only apply in the courtroom. It's also a way of treating each other.'"
+     }
+    ],
+    [
+     {
+      "x": "De politie ziet het vaker gebeuren.",
+      "en": "The police see it happen more often."
+     },
+     {
+      "x": "'Bij bijna elke vernieling of inbraak gaan er binnen een paar uur namen rond,' zegt een wijkagent uit de regio. 'Wij vragen mensen: deel geen namen, maar bel ons. Een naam in een app helpt ons niet. Een getuige wel.'",
+      "en": "'With almost every case of vandalism or burglary, names go round within a few hours,' says a neighbourhood officer from the region. 'We ask people: don't share names, call us. A name in an app doesn't help us. A witness does.'"
+     },
+     {
+      "x": "Volgens de wijkagent worden er bovendien weleens sporen vernietigd, doordat bewoners zelf op onderzoek uitgaan.",
+      "en": "According to the officer, traces are sometimes destroyed as well, because residents go out investigating themselves."
+     }, {"x": "Toch wil hij niet dat bewoners ophouden met opletten. 'Kijk goed, schrijf op wat je ziet, en bel ons. Maar laat het oordeel aan ons en aan de rechter over.'", "en": "Still, he doesn't want residents to stop paying attention. 'Look carefully, write down what you see, and call us. But leave the judgement to us and to the judge.'"}
+    ],
+    [
+     {
+      "x": "Leon woont nog steeds op nummer 30.",
+      "en": "Leon still lives at number 30."
+     },
+     {
+      "x": "Hij praat rustig, maar hij kijkt veel naar zijn handen.",
+      "en": "He speaks calmly, but he looks at his hands a lot."
+     },
+     {
+      "x": "'Ik deed boodschappen in de stad, twintig kilometer verderop,' zegt hij. 'Hier durfde ik niet meer.'",
+      "en": "'I went shopping in town, twenty kilometres away,' he says. 'I didn't dare to here any more.'"
+     },
+     {
+      "x": "Van wie, weet hij niet. 'Het is aardig,' zegt hij. 'Maar het is geen sorry.'",
+      "en": "He doesn't know who from. 'It's kind,' he says. 'But it isn't a sorry.'"
+     }, {"x": "Hij heeft de bloemen in een vaas gezet, op de vensterbank aan de straatkant.", "en": "He has put the flowers in a vase, on the windowsill on the street side."}
+    ],
+    [
+     {
+      "x": "In de buurtapp van Leons straat is over hem nooit meer iets geschreven.",
+      "en": "In the chat group of Leon's street, nothing has ever been written about him again."
+     },
+     {
+      "x": "Ook geen bericht dat de daders gevonden waren.",
+      "en": "Not even a message that the offenders had been found."
+     }, {"x": "In de krant stond het wel, met de voornamen van de twee daders en de eerste letter van hun achternaam.", "en": "It was in the paper, though, with the first names of the two offenders and the first letter of their surnames."},
+     {
+      "x": "De bewoonster van het eerste bericht woont drie huizen verderop. Ze zwaait soms, zegt Leon. Hij zwaait dan terug.",
+      "en": "The resident who wrote the first message lives three houses away. She waves sometimes, says Leon. He waves back."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "In welke alinea staat wat een advocaat zegt over smaad?",
+     "en": "In which paragraph does it say what a lawyer says about defamation?",
+     "options": [
+      "Alinea 2",
+      "Alinea 4",
+      "Alinea 6",
+      "Alinea 7"
+     ],
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 4",
+      "Paragraph 6",
+      "Paragraph 7"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "In welke alinea lees je hoe snel het gerucht zich verspreidde?",
+     "en": "In which paragraph do you read how fast the rumour spread?",
+     "options": [
+      "Alinea 4",
+      "Alinea 1",
+      "Alinea 2",
+      "Alinea 3"
+     ],
+     "optionsEn": [
+      "Paragraph 4",
+      "Paragraph 1",
+      "Paragraph 2",
+      "Paragraph 3"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Welke alinea past het best bij de titel \"Wat de politie vraagt\"?",
+     "en": "Which paragraph best fits the title \"What the police ask\"?",
+     "options": [
+      "Alinea 5",
+      "Alinea 3",
+      "Alinea 7",
+      "Alinea 1"
+     ],
+     "optionsEn": [
+      "Paragraph 5",
+      "Paragraph 3",
+      "Paragraph 7",
+      "Paragraph 1"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Welke zin past op plek A?",
+     "en": "Which sentence fits in gap A?",
+     "options": [
+      "Een week later stond er een bos bloemen voor zijn deur, zonder kaartje.",
+      "Toch gebeurt het steeds weer.",
+      "Dat gerucht bleek niet te kloppen.",
+      "Een zwart-witte kat met een rode halsband wordt sinds zondag vermist."
+     ],
+     "optionsEn": [
+      "A week later there was a bunch of flowers outside his door, without a card.",
+      "Yet it happens again and again.",
+      "That rumour turned out to be wrong.",
+      "A black and white cat with a red collar has been missing since Sunday."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Welke zin past op plek B?",
+     "en": "Which sentence fits in gap B?",
+     "options": [
+      "Een zwart-witte kat met een rode halsband wordt sinds zondag vermist.",
+      "Toch gebeurt het steeds weer.",
+      "Dat gerucht bleek niet te kloppen.",
+      "Een week later stond er een bos bloemen voor zijn deur, zonder kaartje."
+     ],
+     "optionsEn": [
+      "A black and white cat with a red collar has been missing since Sunday.",
+      "Yet it happens again and again.",
+      "That rumour turned out to be wrong.",
+      "A week later there was a bunch of flowers outside his door, without a card."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Welke zin past op plek C?",
+     "en": "Which sentence fits in gap C?",
+     "options": [
+      "Dat gerucht bleek niet te kloppen.",
+      "Een zwart-witte kat met een rode halsband wordt sinds zondag vermist.",
+      "Toch gebeurt het steeds weer.",
+      "Een week later stond er een bos bloemen voor zijn deur, zonder kaartje."
+     ],
+     "optionsEn": [
+      "That rumour turned out to be wrong.",
+      "A black and white cat with a red collar has been missing since Sunday.",
+      "Yet it happens again and again.",
+      "A week later there was a bunch of flowers outside his door, without a card."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Hoe ontdekte de politie wie de auto's had bekrast?",
+     "en": "How did the police find out who had scratched the cars?",
+     "options": [
+      "Een bewoonster zag het gebeuren en belde de politie.",
+      "De politie kreeg beelden van een deurbelcamera.",
+      "De daders meldden zich zelf op het bureau."
+     ],
+     "optionsEn": [
+      "A resident saw it happen and rang the police.",
+      "The police got footage from a doorbell camera.",
+      "The offenders reported to the police station themselves."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wat wil de schrijver met dit artikel vooral laten zien?",
+     "en": "What does the writer mainly want to show with this article?",
+     "options": [
+      "dat de politie te weinig doet tegen vandalisme in dorpen",
+      "wat een gerucht met een onschuldige doet",
+      "hoe je een buurtapp moet opzetten en beheren"
+     ],
+     "optionsEn": [
+      "that the police do too little about vandalism in villages",
+      "what a rumour does to an innocent person",
+      "how to set up and run a neighbourhood chat group"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wat vindt de schrijver, al zegt hij het niet letterlijk?",
+     "en": "What does the writer think, though he doesn't say it in so many words?",
+     "options": [
+      "dat Leon beter had kunnen verhuizen naar een ander dorp",
+      "dat de buren Leon excuses schuldig zijn",
+      "dat de bewoonster gelijk had dat ze iets schreef"
+     ],
+     "optionsEn": [
+      "that Leon would have done better to move to another village",
+      "that the neighbours owe Leon an apology",
+      "that the resident was right to write something"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Welk woord in de tekst betekent \"toegeven dat je iets fout hebt gedaan\"?",
+     "en": "Which word in the text means \"to admit that you did something wrong\"?",
+     "accept": [
+      "bekenden",
+      "bekennen",
+      "bekende"
+     ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-13-h1",
+   "title": "What can I write?",
+   "band": "B2",
+   "kind": "conversation",
+   "once": true,
+   "speakersNote": "Noor on the phone, first with the neighbourhood police officer, then with her editor",
+   "gloss": [{"x": "zorgelijk", "en": "worrying"},
+    {"x": "erbij schrijven", "en": "to add (in writing)"},
+    {"x": "kapotmaken", "en": "to destroy, ruin"}
+   ],
+   "paras": [
+    [
+     {"x": "Met Rob de Groot.", "en": "Rob de Groot speaking.", "s": "Rob"},
+     {"x": "Goedemorgen, meneer De Groot, met Noor van de krant. Ik bel over de borden in de uiterwaarden.", "en": "Good morning, Mr De Groot, this is Noor from the paper. I'm calling about the boards in the river meadows.", "s": "Noor"},
+     {"x": "In het dorp wordt gezegd dat een boer het zou hebben gedaan. Kunt u dat bevestigen?", "en": "In the village people are saying that a farmer is supposed to have done it. Can you confirm that?", "s": "Noor"},
+     {"x": "Nee, dat kan ik niet bevestigen. Ik kan wel bevestigen dat de borden zijn vernield, dat het waterschap aangifte heeft gedaan en dat wij onderzoek doen.", "en": "No, I can't confirm that. I can confirm that the boards have been destroyed, that the water board has reported it, and that we are investigating.", "s": "Rob"}, {"x": "Het gaat om zes borden langs de dijkweg.", "en": "It concerns six boards along the dike road.", "s": "Rob"}
+    ],
+    [
+     {"x": "Klopt het dat er een trekker is gezien?", "en": "Is it true that a tractor was seen?", "s": "Noor"},
+     {"x": "Volgens een getuige reed er die nacht een trekker op de dijkweg. Dat is alles wat ik daarover zeg.", "en": "According to a witness a tractor was driving on the dike road that night. That's all I'm saying about it.", "s": "Rob"},
+     {"x": "En eerlijk gezegd, mevrouw: een trekker op een dijkweg tussen de boerderijen, dat zegt niet zoveel.", "en": "And to be honest, madam: a tractor on a dike road between farms doesn't say very much.", "s": "Rob"},
+     {"x": "Zijn er camerabeelden?", "en": "Is there camera footage?", "s": "Noor"},
+     {"x": "Er zijn beelden van de camera bij de brug. Die worden nu bekeken. Wat erop staat, weet ik nog niet. En als ik het wist, zou ik het u nu niet vertellen.", "en": "There is footage from the camera at the bridge. It's being looked at now. What's on it, I don't know yet. And if I knew, I wouldn't tell you now.", "s": "Rob"},
+     {"x": "Is er al iemand aangehouden?", "en": "Has anyone been arrested yet?", "s": "Noor"},
+     {"x": "Nee. Er is niemand aangehouden en er is niemand verhoord. Schrijf dat er maar bij. Er gaan in het dorp namen rond, en dat vind ik zorgelijk.", "en": "No. Nobody has been arrested and nobody has been questioned. Do put that in. Names are going round the village, and I find that worrying.", "s": "Rob"}, {"x": "Mag ik u citeren?", "en": "May I quote you?", "s": "Noor"}, {"x": "Wat ik net heb gezegd, mag u citeren. Wat ik niet heb gezegd, mag u ook niet tussen de regels door schrijven.", "en": "What I've just said, you may quote. What I haven't said, you may not write between the lines either.", "s": "Rob"}
+    ],
+    [
+     {"x": "Frank, ik heb de wijkagent gesproken.", "en": "Frank, I've spoken to the neighbourhood officer.", "s": "Noor"},
+     {"x": "En?", "en": "And?", "s": "Frank"},
+     {"x": "Er is onderzoek, er zijn beelden van de brug, en er is niemand aangehouden. Maar in het dorp noemt iedereen de naam van Gert Wolters. Mag ik schrijven dat mensen dat zeggen?", "en": "There's an investigation, there's footage from the bridge, and nobody has been arrested. But in the village everyone is naming Gert Wolters. May I write that people are saying that?", "s": "Noor"},
+     {"x": "Nee. Als je schrijft dat het dorp een naam noemt, noem je hem zelf. Ook met zou erbij.", "en": "No. If you write that the village is naming someone, you're naming him yourself. Even with zou.", "s": "Frank"}
+    ],
+    [
+     {"x": "Maar het is toch nieuws dat het hele dorp het zegt?", "en": "But surely it's news that the whole village is saying it?", "s": "Noor"},
+     {"x": "Het is een gerucht. Een gerucht is pas nieuws als het klopt, of als het iemand kapotmaakt. En dat laatste wil ik niet op onze pagina.", "en": "It's a rumour. A rumour is only news if it's true, or if it ruins someone. And I don't want the second on our page.", "s": "Frank"},
+     {"x": "Wat schrijf ik dan?", "en": "So what do I write?", "s": "Noor"},
+     {"x": "Wat de politie bevestigt. Borden vernield, aangifte gedaan, onderzoek loopt, niemand aangehouden. Vier zinnen. En de oproep voor getuigen.", "en": "What the police confirm. Boards destroyed, reported to the police, investigation under way, nobody arrested. Four sentences. And the appeal for witnesses.", "s": "Frank"}, {"x": "En Noor: goed dat je eerst hebt gebeld.", "en": "And Noor: well done for ringing first.", "s": "Frank"}
+    ]
+   ],
+   "questions": [
+    {"q": "Wat kan Rob de Groot bevestigen?", "en": "What can Rob de Groot confirm?", "options": ["dat een boer de borden heeft vernield", "dat er onderzoek wordt gedaan", "dat er iemand is aangehouden"], "optionsEn": ["that a farmer destroyed the boards", "that there is an investigation", "that someone has been arrested"], "answer": 1},
+    {"q": "Wat zegt Rob over de trekker?", "en": "What does Rob say about the tractor?", "options": ["De trekker was van een boer uit de uiterwaarden.", "Volgens een getuige reed er een trekker.", "De trekker staat op de camerabeelden."], "optionsEn": ["The tractor belonged to a farmer from the river meadows.", "According to a witness a tractor was driving there.", "The tractor is on the camera footage."], "answer": 1},
+    {"q": "Wat vindt Rob van de trekker als bewijs?", "en": "What does Rob think of the tractor as evidence?", "options": ["Het is sterk bewijs.", "Het zegt niet zoveel.", "Het moet nog worden onderzocht."], "optionsEn": ["It's strong evidence.", "It doesn't say very much.", "It still has to be investigated."], "answer": 1},
+    {"q": "Wat weet Rob over de camerabeelden?", "en": "What does Rob know about the camera footage?", "options": ["Er staan twee jongens en een trekker op.", "Hij weet nog niet wat erop staat.", "Er zijn geen beelden."], "optionsEn": ["Two boys and a tractor are on it.", "He doesn't know yet what's on it.", "There isn't any footage."], "answer": 1},
+    {"q": "Wat wil Rob dat Noor erbij schrijft?", "en": "What does Rob want Noor to add?", "options": ["de naam van de getuige die de trekker zag", "dat er niemand is aangehouden", "dat het waterschap boos is"], "optionsEn": ["the name of the witness who saw the tractor", "that nobody has been arrested", "that the water board is angry"], "answer": 1},
+    {"q": "Wat vindt Rob zorgelijk?", "en": "What does Rob find worrying?", "options": ["dat er geen beelden zijn", "dat er namen rondgaan", "dat de krant belt"], "optionsEn": ["that there isn't any footage", "that names are going round", "that the paper is calling"], "answer": 1},
+    {"q": "Waarom mag Noor niet schrijven dat het dorp een naam noemt?", "en": "Why may Noor not write that the village is naming someone?", "options": ["Dan noemt ze de naam zelf ook.", "Gert heeft de krant gebeld en het verboden.", "De politie wil dat niet."], "optionsEn": ["Then she names him herself too.", "Gert has rung the paper and forbidden it.", "The police don't want it."], "answer": 0},
+    {"q": "Wanneer is een gerucht volgens Frank nieuws?", "en": "According to Frank, when is a rumour news?", "options": ["als het hele dorp het al dagen zegt", "als het waar is, of iemand kapotmaakt", "als de politie het niet wil ontkennen of bevestigen"], "optionsEn": ["when the whole village has been saying it for days", "when it's true, or ruins someone", "when the police won't deny or confirm it"], "answer": 1},
+    {"q": "Wat moet Noor schrijven?", "en": "What must Noor write?", "options": ["wat het dorp zegt, met zou", "alleen wat de politie bevestigt", "een column over hoe snel geruchten zich verspreiden"], "optionsEn": ["what the village is saying, with zou", "only what the police confirm", "a column about how fast rumours spread"], "answer": 1}
+   ]
+  },
+  {
+   "id": "b2-13-h2",
+   "title": "The six o'clock news",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "the regional news on the radio",
+   "gloss": [{"x": "de kosten verhalen op", "en": "to recover the costs from"},
+    {"x": "op voorwaarde dat", "en": "on condition that"}
+   , {"x": "in hoger beroep gaan", "en": "to appeal"}, {"x": "het Openbaar Ministerie", "en": "the Public Prosecution Service"}],
+   "paras": [
+    [
+     {"x": "Het is zes uur. Hier is het nieuws.", "en": "It's six o'clock. Here is the news.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "Twee jongens uit een stadje in de regio hebben bekend dat ze vorige week informatieborden van het waterschap in de uiterwaarden hebben vernield. Dat bevestigt de politie.", "en": "Two boys from a small town in the region have confessed that last week they destroyed the water board's information boards in the river meadows. The police confirm this.", "s": "Nieuwslezer"},
+     {"x": "De jongens, van zestien en zeventien, hadden zichzelf gefilmd terwijl ze de borden met verf bespoten, en het filmpje op internet gezet.", "en": "The boys, aged sixteen and seventeen, had filmed themselves spraying the boards with paint, and put the video on the internet.", "s": "Nieuwslezer"},
+     {"x": "Ze zijn verhoord en daarna weer naar huis gegaan. De officier van justitie beslist later over een straf.", "en": "They have been questioned and have since gone home. The public prosecutor will decide on a punishment later.", "s": "Nieuwslezer"}, {"x": "Volgens de politie zijn de jongens samen met hun ouders naar het bureau gekomen.", "en": "According to the police the boys came to the station together with their parents.", "s": "Nieuwslezer"},
+     {"x": "In het dorp werd de afgelopen dagen over iemand anders gesproken. De politie benadrukt dat er in deze zaak geen andere verdachten zijn.", "en": "In the village there was talk of someone else in recent days. The police stress that there are no other suspects in this case.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "De rechtbank heeft vandaag een man van 41 vrijgesproken van diefstal uit een supermarkt.", "en": "The court today acquitted a man of 41 of theft from a supermarket.", "s": "Nieuwslezer"},
+     {"x": "Hij zou vorig jaar voor ruim tweehonderd euro aan vlees hebben meegenomen zonder te betalen.", "en": "He was alleged to have taken over two hundred euros' worth of meat last year without paying.", "s": "Nieuwslezer"},
+     {"x": "Volgens de rechter waren de camerabeelden van de winkel niet duidelijk genoeg om te zien of het echt om deze man ging.", "en": "According to the judge, the shop's camera footage was not clear enough to see whether it really was this man.", "s": "Nieuwslezer"},
+     {"x": "De officier van justitie had een taakstraf van zestig uur geëist. De man verklaarde na afloop dat hij vooral blij was dat het voorbij was.", "en": "The public prosecutor had asked for sixty hours of community service. Afterwards the man said that above all he was glad it was over.", "s": "Nieuwslezer"}, {"x": "Het Openbaar Ministerie kan nog in hoger beroep gaan.", "en": "The Public Prosecution Service can still appeal.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "Het waterschap vervangt deze week de vernielde borden langs de dijkweg. Dat laat een woordvoerder weten.", "en": "The water board is replacing the destroyed boards along the dike road this week. A spokesperson says so.", "s": "Nieuwslezer"},
+     {"x": "De nieuwe borden kosten samen ongeveer drieduizend euro.", "en": "The new boards cost about three thousand euros altogether.", "s": "Nieuwslezer"},
+     {"x": "Het waterschap zal de kosten niet op de jongens verhalen, op voorwaarde dat ze helpen om de nieuwe borden te plaatsen.", "en": "The water board will not recover the costs from the boys, on condition that they help to put up the new boards.", "s": "Nieuwslezer"},
+     {"x": "'Dan zien ze ook voor wie die borden bedoeld zijn,' aldus de woordvoerder.", "en": "'Then they'll also see who those boards are meant for,' the spokesperson said.", "s": "Nieuwslezer"}, {"x": "De nieuwe borden komen op dezelfde plekken te staan als de oude.", "en": "The new boards will stand in the same places as the old ones.", "s": "Nieuwslezer"}, {"x": "Dan het weer. Morgen blijft het droog, met af en toe zon en een matige westenwind. Het wordt ongeveer twaalf graden.", "en": "Then the weather. Tomorrow stays dry, with occasional sun and a moderate westerly wind. It will be about twelve degrees.", "s": "Nieuwslezer"}
+    ]
+   ],
+   "questions": [
+    {"q": "Wie hebben de borden vernield?", "en": "Who destroyed the boards?", "options": ["twee jongens uit een stadje in de regio", "een boer uit de uiterwaarden", "een groep jongeren uit het dorp zelf, met een trekker"], "optionsEn": ["two boys from a small town in the region", "a farmer from the river meadows", "a group of young people from the village itself, with a tractor"], "answer": 0},
+    {"q": "Hoe weet de politie dat de jongens het waren?", "en": "How do the police know it was the boys?", "options": ["Ze werden op heterdaad betrapt.", "Ze hadden zichzelf gefilmd.", "Een buurman had ze gezien."], "optionsEn": ["They were caught red-handed.", "They had filmed themselves.", "A neighbour had seen them."], "answer": 1},
+    {"q": "Wat kun je opmaken over het gerucht in het dorp?", "en": "What can you conclude about the rumour in the village?", "options": ["Het klopte.", "Het klopte niet.", "Het is nog niet duidelijk."], "optionsEn": ["It was true.", "It wasn't true.", "It isn't clear yet."], "answer": 1},
+    {"q": "Waarvan werd de man van 41 vrijgesproken?", "en": "What was the man of 41 acquitted of?", "options": ["van vernieling", "van diefstal", "van geweld"], "optionsEn": ["of vandalism", "of theft", "of violence"], "answer": 1},
+    {"q": "Waarom werd hij vrijgesproken?", "en": "Why was he acquitted?", "options": ["Hij had een alibi van zijn werkgever.", "De beelden waren te onduidelijk.", "Hij had het vlees later toch betaald."], "optionsEn": ["He had an alibi from his employer.", "The footage was too unclear.", "He had paid for the meat later after all."], "answer": 1},
+    {"q": "Wat had de officier van justitie geëist?", "en": "What had the public prosecutor asked for?", "options": ["een flinke boete", "een taakstraf", "vrijspraak"], "optionsEn": ["a large fine", "community service", "acquittal"], "answer": 1},
+    {"q": "Op welke voorwaarde hoeven de jongens niet te betalen?", "en": "On what condition do the boys not have to pay?", "options": ["als ze in de krant hun excuses aanbieden aan het dorp", "als ze helpen de nieuwe borden te plaatsen", "als hun ouders de borden betalen"], "optionsEn": ["if they apologise to the village in the paper", "if they help put up the new boards", "if their parents pay for the boards"], "answer": 1},
+    {"q": "Wat zal er waarschijnlijk gebeuren?", "en": "What will probably happen?", "options": ["De jongens krijgen later toch nog een rekening van het waterschap.", "De jongens leren mensen van het waterschap kennen.", "Het waterschap plaatst voorlopig geen nieuwe borden."], "optionsEn": ["The boys will get a bill from the water board later after all.", "The boys will get to know people from the water board.", "The water board won't put up new boards for the time being."], "answer": 1}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-13-d1",
+   "title": "Hearsay and statements",
+   "lines": [
+    {"x": "Volgens getuigen zou de dader op een trekker zijn gevlucht.", "en": "According to witnesses the offender is said to have fled on a tractor."},
+    {"x": "De politie bevestigt dat er twee jongens zijn aangehouden.", "en": "The police confirm that two boys have been arrested."},
+    {"x": "Hij ontkende dat hij erbij was geweest.", "en": "He denied that he had been there."},
+    {"x": "Naar verluidt zijn de borden met rode verf beklad.", "en": "Reportedly the boards were daubed with red paint."},
+    {"x": "De camerabeelden van de brug worden nu bekeken.", "en": "The camera footage from the bridge is being examined now."},
+    {"x": "Iemand is onschuldig tot het tegendeel bewezen is.", "en": "Someone is innocent until proven guilty."},
+    {"x": "Ze verklaarde dat ze die nacht thuis was.", "en": "She stated that she was at home that night."},
+    {"x": "Het bord is vernield en vervangen.", "en": "The board has been destroyed and replaced."},
+    {"x": "Wordt hij morgen verhoord?", "en": "Is he being questioned tomorrow?"},
+    {"x": "Je mag niemand beschuldigen zonder bewijs.", "en": "You may not accuse anyone without proof."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-13-tr1",
+   "title": "Noor's careful report",
+   "intro": "Noor's short report, with only what is confirmed. Het informatiebord: the information board. De dijkweg: the road along the dike. Aangifte doen van: to report (a crime) to the police.",
+   "lines": [
+    {"en": "In the night from Wednesday to Thursday, information boards in the river meadows were destroyed.", "x": "In de nacht van woensdag op donderdag zijn informatieborden in de uiterwaarden vernield.", "alts": ["In de nacht van woensdag op donderdag werden informatieborden in de uiterwaarden vernield.", "In de nacht van woensdag op donderdag zijn er informatieborden in de uiterwaarden vernield.", "In de nacht van woensdag op donderdag werden er informatieborden in de uiterwaarden vernield.", "In de nacht van woensdag op donderdag zijn in de uiterwaarden informatieborden vernield.", "In de nacht van woensdag op donderdag zijn er in de uiterwaarden informatieborden vernield."]},
+    {"en": "According to residents a tractor was seen on the dike road.", "x": "Volgens bewoners is er een trekker op de dijkweg gezien.", "alts": ["Volgens bewoners werd er een trekker op de dijkweg gezien.", "Volgens bewoners is op de dijkweg een trekker gezien.", "Volgens bewoners werd op de dijkweg een trekker gezien.", "Volgens bewoners is een trekker op de dijkweg gezien.", "Volgens bewoners zou er een trekker op de dijkweg zijn gezien.", "Volgens bewoners is er op de dijkweg een trekker gezien."]},
+    {"en": "The police say that they are investigating.", "x": "De politie zegt dat ze onderzoek doet.", "alts": ["De politie zegt dat zij onderzoek doet.", "De politie laat weten dat ze onderzoek doet.", "De politie laat weten dat zij onderzoek doet.", "De politie zegt dat ze een onderzoek doet.", "De politie zegt dat ze onderzoek doen."]},
+    {"en": "They will not name anyone.", "x": "Ze noemt geen namen.", "alts": ["Ze zal geen namen noemen.", "Zij noemt geen namen.", "De politie noemt geen namen.", "De politie zal geen namen noemen.", "Ze noemen geen namen.", "Ze zullen geen namen noemen."]},
+    {"en": "Nobody has been arrested.", "x": "Er is niemand aangehouden.", "alts": ["Niemand is aangehouden.", "Er is nog niemand aangehouden.", "Er is niemand gearresteerd.", "Niemand is gearresteerd."]},
+    {"en": "The water board has reported the damage to the police.", "x": "Het waterschap heeft aangifte gedaan van de vernieling.", "alts": ["Het waterschap heeft van de vernieling aangifte gedaan.", "Het waterschap heeft aangifte gedaan van de vernielingen.", "Het waterschap heeft bij de politie aangifte gedaan van de vernieling.", "Het waterschap deed aangifte van de vernieling."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-13-b1",
+   "title": "Not him",
+   "sents": [
+    {"x": "De borden zouden door een boer zijn vernield.", "en": "The boards were reportedly destroyed by a farmer."},
+    {"x": "Volgens getuigen had zijn trekker 's nachts op de dijkweg gereden.", "en": "According to witnesses his tractor had been driving on the dike road at night."},
+    {"x": "Dat werd in het hele dorp gezegd.", "en": "That was being said all over the village."},
+    {"x": "De politie verklaarde dat ze dat niet kon bevestigen.", "en": "The police stated that they could not confirm it."},
+    {"x": "Er werden camerabeelden bekeken, maar er werd niemand aangehouden.", "en": "Camera footage was examined, but nobody was arrested."},
+    {"x": "Drie dagen later gaven twee jongens toe dat zij het hadden gedaan.", "en": "Three days later two boys admitted that they had done it."},
+    {"x": "Ze hadden zichzelf gefilmd.", "en": "They had filmed themselves."},
+    {"x": "De boer was onschuldig, maar niemand bood zijn excuses aan.", "en": "The farmer was innocent, but nobody apologised."},
+    {"x": "Ook in de winkel werd er weinig meer over gezegd.", "en": "In the shop too, little more was said about it."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-13-sc1",
+   "title": "At the police station",
+   "brief": "On Sunday morning you found the door of your bike shed kicked in. You go to the counter of the police station. Say u. Aangifte doen: to report a crime. De fietsenschuur: the bike shed. Het slot: the lock.",
+   "turns": [
+    {"npc": "Goedemiddag. Waar kan ik u mee helpen?", "npcEn": "Good afternoon. How can I help you?", "intent": "Say you want to report that your bike shed has been damaged.", "accept": ["Goedemiddag. Ik wil graag aangifte doen, want mijn fietsenschuur is vernield.", "Ik kom aangifte doen van vernieling. De deur van mijn fietsenschuur is kapot.", "Goedemiddag. Iemand heeft mijn fietsenschuur beschadigd, en daar wil ik aangifte van doen."], "free": true, "require": [
+     {"label": "report it: aangifte doen, melden", "type": "regex", "pattern": "aangifte|melden|melding"},
+     {"label": "the shed: de schuur, de fietsenschuur", "type": "regex", "pattern": "schuur|fietsenhok|berging"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Vervelend. Wanneer is het gebeurd, en wat is er precies beschadigd?", "npcEn": "How annoying. When did it happen, and what exactly was damaged?", "intent": "Say it happened in the night from Saturday to Sunday: the door was kicked in and the lock is broken.", "accept": ["In de nacht van zaterdag op zondag. De deur is ingetrapt en het slot is kapot.", "Het is gebeurd in de nacht van zaterdag op zondag. Iemand heeft de deur ingetrapt, en het slot is kapot.", "Zaterdagnacht. De deur is opengetrapt, en het slot werkt niet meer."], "require": [
+     {"label": "when: zaterdag, zondag, nacht", "type": "regex", "pattern": "zaterdag|zondag|nacht"},
+     {"label": "what: de deur, het slot", "type": "regex", "pattern": "deur|slot"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Is er ook iets weggenomen?", "npcEn": "Was anything taken?", "intent": "Say that as far as you know nothing was taken.", "accept": ["Voor zover ik weet, is er niets weggenomen.", "Nee, er is volgens mij niets gestolen.", "Voor zover ik kan zien, is er niets weg."], "require": [
+     {"label": "nothing: niets, niks", "type": "regex", "pattern": "niets|niks|geen"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Heeft u zelf iets gezien of gehoord?", "npcEn": "Did you see or hear anything yourself?", "intent": "Say you saw nothing yourself, but your neighbour is said to have seen two boys. Be careful: use zou or volgens.", "accept": ["Zelf heb ik niets gezien, maar mijn buurvrouw zou twee jongens hebben gezien.", "Nee, ik heb niets gemerkt. Volgens mijn buurvrouw liepen er twee jongens rond.", "Ik niet, maar volgens mijn buurman zou hij twee jongens bij de schuur hebben gezien."], "require": [
+     {"label": "keep distance: zou, volgens, naar verluidt", "type": "regex", "pattern": "\\bzou\\b|volgens|naar verluidt"},
+     {"label": "the neighbour", "type": "regex", "pattern": "buurvrouw|buurman|buren"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Zou? Heeft uw buurvrouw dat zelf gezien, of heeft ze het van iemand anders gehoord?", "npcEn": "Is said to? Did your neighbour see it herself, or did she hear it from someone else?", "intent": "Say you don't know for sure; the officer had better ask her himself. She lives at number 12.", "accept": ["Dat weet ik niet zeker. U kunt het haar het beste zelf vragen. Ze woont op nummer 12.", "Dat weet ik eerlijk gezegd niet. Misschien kunt u haar zelf vragen? Ze woont op nummer twaalf.", "Ik weet het niet precies. Het is beter als u het haar zelf vraagt. Ze woont op nummer 12."], "require": [
+     {"label": "not sure: weet ik niet, niet zeker", "type": "regex", "pattern": "weet|zeker"},
+     {"label": "ask her: zelf vragen", "type": "regex", "pattern": "vragen|vraagt"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Goed. Ik neem uw aangifte op, en een collega gaat met uw buurvrouw praten. Als er beelden zijn, bekijken we die.", "npcEn": "Good. I'll take your report, and a colleague will talk to your neighbour. If there is footage, we'll look at it.", "intent": "Say, politely but clearly, that last time, when your bikes were stolen, you never heard anything again.", "accept": ["Dat is fijn. Maar de vorige keer, toen onze fietsen werden gestolen, heb ik nooit meer iets gehoord.", "Prima. Ik wil wel zeggen dat ik de vorige keer nooit meer iets van u heb gehoord, toen mijn fietsen gestolen waren.", "Goed, maar vorig jaar zijn onze fietsen gestolen, en daarna hebben we nooit meer iets gehoord."], "require": [
+     {"label": "last time: de vorige keer, vorig jaar", "type": "regex", "pattern": "vorige keer|vorig jaar|laatste keer"},
+     {"label": "nothing again: nooit meer iets", "type": "regex", "pattern": "nooit|niets|niks"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat begrijp ik. Een onderzoek kost soms tijd, en we kunnen niet altijd iets laten weten.", "npcEn": "I understand. An investigation sometimes takes time, and we can't always let people know.", "intent": "Ask whether they can keep you informed this time, for example by email.", "accept": ["Kunt u mij deze keer op de hoogte houden, bijvoorbeeld per mail?", "Zou u mij dit keer willen laten weten hoe het gaat? Een mailtje is genoeg.", "Kunt u mij deze keer wel informeren, bijvoorbeeld via de mail?"], "require": [
+     {"label": "keep you informed: op de hoogte houden, laten weten, informeren", "type": "regex", "pattern": "op de hoogte|laten weten|informeren|bericht"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat kan. U krijgt een bevestiging van de aangifte per mail, met een nummer. Als er nieuws is, nemen we contact met u op.", "npcEn": "That's possible. You'll get a confirmation of the report by email, with a number. If there's news, we'll contact you.", "intent": "Thank the officer, and say you will ask the neighbours whether anyone has a camera.", "accept": ["Hartelijk bedankt. Ik ga de buren vragen of iemand een camera heeft.", "Dank u wel. Ik zal ook even bij de buren vragen of er iemand camerabeelden heeft.", "Bedankt voor uw hulp. Ik vraag de buren of er iemand een deurbelcamera heeft."], "free": true, "require": [
+     {"label": "thanks: dank u, bedankt", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "a camera: camera, beelden", "type": "regex", "pattern": "camera|beelden"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-13-k1",
+   "title": "Rumours, police and rights",
+   "brief": "Talk about rumours, the police and rights. Short questions want one or two sentences; Middle ones three to five. Each question says which it is. The two pictures want four or five sentences, and the last task is a prepared talk of 12 to 15 sentences.",
+   "prompts": [
+    {"x": "Weet je dat die man op nummer acht een dief is? Iedereen zegt het.", "en": "A neighbour says a man in your street is a thief. React carefully. (Short)", "s": "Buurman", "hints": ["Heb je dat zelf gezien?", "Zolang er geen bewijs is, ..."], "model": [
+     {"x": "Heb je dat zelf gezien?", "en": "Did you see that yourself?"},
+     {"x": "Zolang er geen bewijs is, zou ik daar heel voorzichtig mee zijn.", "en": "As long as there's no proof, I'd be very careful with that."}
+    ]},
+    {"x": "Wat zou jij doen als je zag dat iemand een auto beschadigde?", "en": "Say what you would do if you saw someone damaging a car. (Short)", "s": "Noor", "hints": ["Ik zou ...", "Ik zou niet ..., maar wel ..."], "model": [
+     {"x": "Ik zou meteen 112 bellen, omdat het op dat moment gebeurt.", "en": "I'd ring 112 straight away, because it's happening right then."},
+     {"x": "Ik zou er niet zelf op af gaan, maar wel goed kijken hoe de dader eruitzag.", "en": "I wouldn't go up to them myself, but I would look carefully at what the offender looked like."}
+    ]},
+    {"x": "Heb je weleens meegemaakt dat een gerucht niet klopte?", "en": "Tell about a time when a rumour turned out to be wrong. (Middle)", "s": "Clare", "hints": ["Een paar jaar geleden ...", "Iedereen dacht dat ...", "Later bleek dat ...", "Sindsdien ..."], "model": [
+     {"x": "Een paar jaar geleden ging op mijn werk het gerucht dat onze afdeling dicht zou gaan.", "en": "A few years ago there was a rumour at work that our department was going to close."},
+     {"x": "Iedereen was ongerust, en een collega zocht zelfs al een andere baan.", "en": "Everyone was worried, and one colleague was even looking for another job."},
+     {"x": "Later bleek dat er alleen een nieuwe manager zou komen.", "en": "Later it turned out that there was only going to be a new manager."},
+     {"x": "Sindsdien geloof ik een gerucht pas als ik het van de baas zelf hoor.", "en": "Since then I only believe a rumour when I hear it from the boss."}
+    ]},
+    {"x": "Moeten kranten de volledige naam van een verdachte noemen?", "en": "Should newspapers print the full names of suspects? Give your opinion with reasons. (Middle)", "s": "Frank", "hints": ["Ik vind van niet, want ...", "Zolang ...", "Bovendien ...", "Daarom ..."], "model": [
+     {"x": "Ik vind van niet.", "en": "I don't think so."},
+     {"x": "Zolang een rechter niet heeft beslist, is iemand onschuldig.", "en": "As long as a judge hasn't decided, someone is innocent."},
+     {"x": "Als de naam in de krant staat, raakt iemand misschien zijn werk kwijt, ook als hij later wordt vrijgesproken.", "en": "If the name is in the paper, someone may lose their job, even if they're acquitted later."},
+     {"x": "Daarom vind ik het goed dat kranten alleen de voornaam en de eerste letter van de achternaam noemen.", "en": "That's why I think it's right that papers only give the first name and the first letter of the surname."}
+    ]},
+    {"role": "ask", "en": "The officer at the counter used the word aangifte. Ask what it means. (Short)", "hints": ["Pardon, wat bedoelt u met ...?", "Dat woord ken ik niet."], "model": [
+     {"x": "Pardon, wat bedoelt u precies met aangifte?", "en": "Sorry, what exactly do you mean by aangifte?"},
+     {"x": "Dat woord ken ik niet.", "en": "I don't know that word."}
+    ]},
+    {"x": "Vergelijk de twee foto's. Wat zijn de voordelen en de nadelen van elk voor de veiligheid in een wijk, en wat heeft u zelf liever?", "en": "Picture 1: a police officer on a bike talking to residents in a village street. Picture 2: a wall of camera screens in a control room. Compare them: the pros and cons of each for safety in a neighbourhood, and which you prefer.", "s": "Interviewer", "hints": ["In het eerste plaatje ...", "Op de tweede foto daarentegen ...", "Het voordeel van ... is dat ...", "Ik zou zelf ..., omdat ..."], "model": [
+     {"x": "In het eerste plaatje praat een agent op de fiets met bewoners in een dorpsstraat.", "en": "In the first picture an officer on a bike is talking to residents in a village street."},
+     {"x": "Op de tweede foto daarentegen zie je een muur met schermen van camera's in een controlekamer.", "en": "In the second photo, on the other hand, you see a wall of camera screens in a control room."},
+     {"x": "Het voordeel van een wijkagent is dat hij de mensen kent en dat bewoners hem iets durven te vertellen.", "en": "The advantage of a neighbourhood officer is that he knows the people and that residents dare to tell him things."},
+     {"x": "Het voordeel van camera's is dat ze dag en nacht alles zien, maar het nadeel is dat je minder privacy hebt.", "en": "The advantage of cameras is that they see everything day and night, but the drawback is that you have less privacy."},
+     {"x": "Ik zou zelf voor de wijkagent kiezen, omdat ik denk dat contact meer helpt dan kijken.", "en": "I'd choose the neighbourhood officer myself, because I think contact helps more than watching."}
+    ]},
+    {"x": "Hoe zouden die jongens gestraft moeten worden? Vergelijk de twee mogelijkheden en kies.", "en": "Boys of sixteen have damaged public property. Option A: a fine and a criminal record. Option B: a community sentence in which they repair the damage and meet the people affected. Compare the options and choose. Prepare a talk of 12 to 15 sentences.", "s": "Interviewer", "hints": ["1. De twee mogelijkheden: een boete of een taakstraf", "2. Voor en tegen: het voordeel van ... is dat ..., een nadeel is dat ...", "3. Mijn keuze: ik zou kiezen voor ..., omdat ..."], "model": [
+     {"x": "Twee jongens van zestien hebben borden en bankjes in een park vernield, en de vraag is hoe ze gestraft moeten worden.", "en": "Two sixteen-year-old boys have damaged signs and benches in a park, and the question is how they should be punished."},
+     {"x": "Er zijn twee mogelijkheden: een boete met een strafblad, of een taakstraf waarbij ze de schade herstellen.", "en": "There are two options: a fine with a criminal record, or a community sentence in which they repair the damage."},
+     {"x": "Het voordeel van een boete is dat het snel geregeld is en dat het duidelijk een straf is.", "en": "The advantage of a fine is that it's settled quickly and that it's clearly a punishment."},
+     {"x": "Een nadeel is dat bij jongeren vaak de ouders de boete betalen.", "en": "A drawback is that with young people it's often the parents who pay the fine."},
+     {"x": "Dan merken de jongens zelf weinig van hun straf.", "en": "Then the boys themselves hardly notice their punishment."},
+     {"x": "Bovendien kan een strafblad hun later in de weg zitten, bijvoorbeeld als ze een baan zoeken.", "en": "What's more, a criminal record can get in their way later, for example when they look for a job."},
+     {"x": "Het voordeel van een taakstraf is dat de jongens zelf moeten werken om de schade te herstellen.", "en": "The advantage of a community sentence is that the boys have to work themselves to repair the damage."},
+     {"x": "Ze ontmoeten ook de mensen die last hebben gehad van de vernieling.", "en": "They also meet the people who suffered from the damage."},
+     {"x": "Daardoor zien ze wat hun daad voor anderen betekent.", "en": "That way they see what their act means for others."},
+     {"x": "Een nadeel is dat het meer tijd en begeleiding kost.", "en": "A drawback is that it takes more time and supervision."},
+     {"x": "Sommige mensen vinden een taakstraf ook te licht.", "en": "Some people also think a community sentence is too light."},
+     {"x": "Toch zou ik kiezen voor de taakstraf.", "en": "Still, I would choose the community sentence."},
+     {"x": "Ik denk dat jongeren meer leren van het herstellen van de schade dan van het betalen van geld.", "en": "I think young people learn more from repairing the damage than from paying money."},
+     {"x": "En ik verwacht dat ze het dan minder snel nog een keer doen.", "en": "And I expect that they will then be less likely to do it again."}
+    ]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-13-w1",
+   "title": "A message to the street group",
+   "prompt": "A rumour about a neighbour is going round your street's chat group. Write a message to the group: ask people not to spread it, and say what is known and what is not. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Greeting: Hoi allemaal,", "Why you write: the rumour", "What we know", "What we don't know: zou, volgens, dat weten we niet", "What people should do instead: the police", "A friendly close"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "The rumour: gerucht, naam", "type": "regex", "pattern": "gerucht|naam|namen"},
+    {"label": "Keep known and not known apart: zou, volgens, weten we niet", "type": "regex", "pattern": "\\bzou\\b|volgens|weten we niet|niet zeker|weet niemand"},
+    {"label": "What to do instead: the police", "type": "regex", "pattern": "politie|wijkagent"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Hoi allemaal,\n\nIn deze groep gaat sinds gisteren een naam rond van iemand die de borden langs de dijk zou hebben vernield. Ik wil jullie vragen om daarmee te stoppen.\n\nWat weten we? De borden zijn in de nacht van woensdag op donderdag vernield, en de politie doet onderzoek. Wat weten we niet? Wie het heeft gedaan. Volgens de wijkagent is er niemand aangehouden, en hij noemt geen namen.\n\nEen gerucht is snel verspreid, maar het gaat niet meer weg, ook als het niet klopt. Stel je voor dat het over jou ging. Heeft iemand iets gezien, bel dan de politie, en zet het niet hier in de groep.\n\nGroet,\nje buurvrouw van nummer 6"
+  },
+  {
+   "id": "b2-13-w2",
+   "title": "A careful report",
+   "prompt": "Write a careful report of 250 to 350 words for a local news website from these notes. Saturday night, about 1 a.m.: the slide in the playground on the Parklaan set on fire. Fire brigade put it out; nobody hurt. Police investigating; asking for witnesses and doorbell camera footage. According to residents a group of young people was in the park that evening. On social media a resident writes that she knows who did it; the police: nobody arrested, no suspects, please name no names. Gemeente: playground closed; a new slide costs about 15,000 euros; open again in May, it expects. Use zou and volgens where nothing is proven, and give a headline.",
+   "minWords": 250,
+   "maxWords": 350,
+   "plan": ["Headline: short, in the present", "Lead: what happened, where and when", "What the police say and ask", "What residents say: volgens, zou", "The gemeente's reaction and what happens next"],
+   "checks": [
+    {"label": "At least 250 words", "type": "minWords", "n": 250},
+    {"label": "A headline and paragraphs, with an empty line between them", "type": "regex", "pattern": "(\\n\\s*\\n[\\s\\S]*){4}"},
+    {"label": "Keep distance where nothing is proven: zou, volgens, naar verluidt", "type": "regex", "pattern": "\\bzou\\b|\\bzouden\\b|naar verluidt"},
+    {"label": "Sources: volgens", "type": "regex", "pattern": "volgens"},
+    {"label": "Reporting verbs: laat weten, benadrukt, verklaart, zegt", "type": "regex", "pattern": "laat weten|liet weten|benadruk|verklaar|bevestig|zegt|aldus"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Glijbaan in speeltuin Parklaan in brand gestoken\n\nIn de speeltuin aan de Parklaan is in de nacht van zaterdag op zondag de glijbaan in brand gestoken. Er raakte niemand gewond.\n\nDe brand werd rond één uur 's nachts ontdekt door een buurtbewoner, die de brandweer belde. De brandweer had het vuur snel onder controle, maar van de glijbaan is weinig over. Hoe het vuur precies is aangestoken, wordt nog onderzocht.\n\nDe politie doet onderzoek naar de brand en is op zoek naar getuigen. Ook vraagt de politie bewoners met een deurbelcamera om hun beelden van die nacht te bekijken. Wie die nacht iets heeft gezien of gehoord, kan contact opnemen met de politie. Volgens buurtbewoners zou er die avond een groep jongeren in het park zijn geweest. Of zij iets met de brand te maken hebben, is niet bekend.\n\nOp sociale media schrijft een bewoonster dat zij weet wie het heeft gedaan. De politie benadrukt in een reactie dat er niemand is aangehouden en dat er geen verdachten zijn. 'We vragen mensen dringend om geen namen te noemen,' aldus een woordvoerder. 'Wie iets weet, kan ons beter bellen.' Volgens de politie helpen zulke berichten het onderzoek niet.\n\nDe gemeente laat weten dat de speeltuin voorlopig dicht blijft. Een nieuwe glijbaan kost ongeveer 15.000 euro. De gemeente verwacht dat de speeltuin in mei weer opengaat. Tot die tijd kunnen kinderen terecht in de speeltuin bij de school, een paar straten verderop.\n\nVoor de kinderen in de buurt is het een flinke klap. 'Mijn dochter vraagt elke dag wanneer ze weer mag glijden,' zegt een moeder bij het hek van de speeltuin."
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"The offender is said to have fled.\": which one?", "options": ["De dader zou zijn gevlucht.", "De dader zou hebben gevlucht.", "De dader is zou gevlucht."], "answer": 0, "why": "Vluchten takes zijn: zou zijn gevlucht.", "lesson": "b2-13-l1"},
+  {"kind": "gap", "q": "Naar verluidt ___ (hebben) de politie al een verdachte.", "x": "heeft", "en": "Reportedly the police already have a suspect.", "why": "After naar verluidt the verb comes next; de politie is singular.", "lesson": "b2-13-l1"},
+  {"kind": "fix", "bad": "Hij werd verdacht voor diefstal.", "x": "Hij werd verdacht van diefstal.", "alts": ["Hij wordt verdacht van diefstal."], "en": "He was suspected of theft.", "why": "Verdacht worden van.", "lesson": "b2-13-l1"},
+  {"kind": "type", "en": "According to witnesses the car was red.", "x": "Volgens getuigen was de auto rood.", "why": "After volgens ... the verb comes next.", "lesson": "b2-13-l1"},
+  {"kind": "choose", "q": "Wat is zeker?", "en": "What is certain?", "x": "De schuur zou door een buurman zijn beklad.", "options": ["Een buurman heeft de schuur beklad en het toegegeven.", "Dat wordt gezegd, maar het is niet bewezen.", "De buurman is al aangehouden."], "optionsEn": ["A neighbour daubed the shed and admitted it.", "That's what people say, but it isn't proven.", "The neighbour has already been arrested."], "answer": 1, "why": "Zou for hearsay.", "lesson": "b2-13-l1"},
+  {"kind": "gap", "q": "De politie probeert de dader op te ___.", "x": "sporen", "en": "The police are trying to track down the offender.", "why": "Opsporen: op te sporen.", "lesson": "b2-13-l1"},
+  {"kind": "choose", "q": "\"... that he is said to have destroyed the car.\": which one?", "options": ["... dat hij de auto zou hebben vernield.", "... dat hij zou de auto hebben vernield.", "... dat hij de auto vernield zou hebben geworden."], "answer": 0, "why": "In a clause all the verbs go last.", "lesson": "b2-13-l1"},
+  {"kind": "choose", "q": "\"She denied that she had stolen it.\": which one?", "options": ["Ze ontkende dat ze had het gestolen.", "Ze ontkende dat ze het had gestolen.", "Ze ontkende dat had ze het gestolen."], "answer": 1, "why": "Dat sends the verbs last.", "lesson": "b2-13-l2"},
+  {"kind": "gap", "q": "De politie ___ (bevestigen) gisteren dat er een man is aangehouden.", "x": "bevestigde", "en": "Yesterday the police confirmed that a man has been arrested.", "why": "The past: bevestigde.", "lesson": "b2-13-l2"},
+  {"kind": "type", "en": "The suspect has confessed.", "x": "De verdachte heeft bekend.", "alts": ["De verdachte bekende."], "why": "Bekennen, bekend.", "lesson": "b2-13-l2"},
+  {"kind": "fix", "bad": "Hij werd beschuldigd voor vernieling.", "x": "Hij werd beschuldigd van vernieling.", "alts": ["Hij is beschuldigd van vernieling."], "en": "He was accused of vandalism.", "why": "Beschuldigen van.", "lesson": "b2-13-l2"},
+  {"kind": "choose", "q": "Wat betekent dit voor de vrouw?", "en": "What does this mean for the woman?", "x": "De rechter heeft de vrouw vrijgesproken.", "options": ["Ze moet een boete betalen.", "Ze krijgt geen straf.", "Ze moet een taakstraf doen."], "optionsEn": ["She has to pay a fine.", "She gets no punishment.", "She has to do community service."], "answer": 1, "why": "Vrijspreken = to acquit.", "lesson": "b2-13-l2"},
+  {"kind": "type", "en": "He has an alibi.", "x": "Hij heeft een alibi.", "why": "Het alibi.", "lesson": "b2-13-l2"},
+  {"kind": "fix", "bad": "Hij word morgen verhoord.", "x": "Hij wordt morgen verhoord.", "en": "He will be questioned tomorrow.", "why": "Hij wordt: stem + t.", "lesson": "b2-13-l2"},
+  {"kind": "fix", "bad": "De auto is gisteren vernielt.", "x": "De auto is gisteren vernield.", "alts": ["De auto werd gisteren vernield."], "en": "The car was vandalised yesterday.", "why": "Vernielen, vernield: -d.", "lesson": "b2-13-l2"},
+  {"kind": "choose", "q": "\"the presumption of innocence\": which one?", "options": ["het vermoeden van onschuld", "de veronderstelling van onschuld", "het vermoeden van onschuldig"], "answer": 0, "why": "Het vermoeden van onschuld.", "lesson": "b2-13-l3"},
+  {"kind": "gap", "q": "Zolang het ___ niet bewezen is, is hij onschuldig.", "x": "tegendeel", "en": "As long as the opposite isn't proven, he is innocent.", "why": "Het tegendeel.", "lesson": "b2-13-l3"},
+  {"kind": "type", "en": "That is slander.", "x": "Dat is laster.", "alts": ["Dat is smaad."], "why": "De laster.", "lesson": "b2-13-l3"},
+  {"kind": "choose", "q": "Wat bedoelt de buurman?", "en": "What does the neighbour mean?", "x": "Heb je dat zelf gezien, of heb je het van iemand gehoord?", "options": ["Hij twijfelt of het verhaal klopt.", "Hij heeft het zelf ook gezien.", "Hij wil weten wie de dader is en waar hij woont."], "optionsEn": ["He doubts whether the story is true.", "He has seen it himself too.", "He wants to know who the offender is and where he lives."], "answer": 0, "why": "A careful question.", "lesson": "b2-13-l3"},
+  {"kind": "fix", "bad": "Iedereen heeft recht op vrijheid van mening.", "x": "Iedereen heeft recht op vrijheid van meningsuiting.", "alts": ["Iedereen heeft recht op de vrijheid van meningsuiting."], "en": "Everyone has the right to freedom of expression.", "why": "De vrijheid van meningsuiting.", "lesson": "b2-13-l3"},
+  {"kind": "gap", "q": "Zonder ___ kun je niemand van iets beschuldigen.", "x": "bewijs", "en": "Without proof you can't accuse anyone of anything.", "why": "Zonder bewijs.", "lesson": "b2-13-l3"},
+  {"kind": "choose", "q": "Welk recht heeft een verdachte bij de politie?", "en": "What right does a suspect have at the police station?", "options": ["het recht om meteen naar huis te gaan", "het recht om niets te zeggen", "het recht om de agent te kiezen"], "optionsEn": ["the right to go home straight away", "the right to say nothing", "the right to choose the officer"], "answer": 1, "why": "Het recht om te zwijgen.", "lesson": "b2-13-l3"}
+ ]
+}

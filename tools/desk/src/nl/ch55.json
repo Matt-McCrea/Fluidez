@@ -1,0 +1,959 @@
+{
+ "id": "b2-09",
+ "band": "B2",
+ "n": 9,
+ "title": "Een besluit nemen: verb and noun pairs, the economy and work",
+ "goal": "Use the fixed pairs of verb and noun that formal and everyday Dutch rely on, and talk and read about the labour market, flexible and fixed contracts, the economy and a family farm.",
+ "canDo": [
+  "Use verb and noun pairs with their preposition: een besluit nemen, een rol spelen bij, rekening houden met, in aanmerking komen voor",
+  "Use the formal pairs: aandacht besteden aan, ter sprake komen, in gebruik nemen, op prijs stellen, van belang zijn",
+  "Talk about the labour market, flexible work and fixed contracts",
+  "Read and talk about the economics of a family business"
+ ],
+ "lessons": [
+  {
+   "id": "b2-09-l1",
+   "title": "Een besluit nemen, een rol spelen, rekening houden met",
+   "canDo": "Use fixed pairs of a verb and a noun with their preposition, and talk about the labour market.",
+   "intro": "Fixed pairs of a verb and a noun, the prepositions that go with them, where the noun stands in the sentence, and words for the labour market.",
+   "words": [
+    {"x": "de arbeidsmarkt", "en": "labour market"},
+    {"x": "de werkgelegenheid", "en": "employment, jobs"},
+    {"x": "de werkloosheid", "en": "unemployment"},
+    {"x": "het tekort (tekorten)", "en": "shortage, deficit"},
+    {"x": "de krapte", "en": "shortage, tightness (of the market)"},
+    {"x": "de flexwerker (flexwerkers)", "en": "flexible worker"},
+    {"x": "het uitzendbureau (uitzendbureaus)", "en": "temp agency"},
+    {"x": "de uitzendkracht (uitzendkrachten)", "en": "temp, agency worker"},
+    {"x": "de oproepkracht (oproepkrachten)", "en": "on-call worker"},
+    {"x": "de zelfstandige (zelfstandigen)", "en": "self-employed person"},
+    {"x": "de zzp'er (zzp'ers)", "en": "freelancer (self-employed, without staff)"},
+    {"x": "het nulurencontract (nulurencontracten)", "en": "zero-hours contract"},
+    {"x": "het dienstverband", "en": "employment, contract of employment"},
+    {"x": "de werkzekerheid", "en": "job security"},
+    {"x": "de onzekerheid", "en": "uncertainty"},
+    {"x": "de vergrijzing", "en": "ageing (of the population)"},
+    {"x": "de loonsverhoging", "en": "pay rise"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "A verb and a noun together"},
+    {"t": "p", "html": "Dutch has many fixed pairs of a verb and a noun, often with a preposition. English often uses a different verb, or one verb on its own. Learn each pair as a whole, with its preposition. English often says make a decision; Dutch says <i>een besluit nemen</i>, never <i>maken</i>."},
+    {"t": "table", "head": ["Dutch", "English", "Example"], "rows": [
+     ["een besluit nemen", "to take a decision", "Het bestuur neemt in juni een besluit."],
+     ["een keuze maken", "to make a choice", "Je moet nu een keuze maken."],
+     ["een rol spelen bij", "to play a part in", "Geld speelt een rol bij die keuze."],
+     ["rekening houden met", "to take into account", "Wij houden rekening met de boeren."],
+     ["in aanmerking komen voor", "to be eligible for", "Hij komt in aanmerking voor een vaste baan."],
+     ["een beroep doen op", "to call on, to appeal to", "De gemeente doet een beroep op vrijwilligers."],
+     ["indruk maken op", "to impress", "Haar verhaal maakte indruk op iedereen."],
+     ["invloed hebben op", "to influence", "Het weer heeft invloed op de oogst."],
+     ["contact opnemen met", "to get in touch with", "Neem gerust contact met ons op."],
+     ["een poging doen", "to make an attempt", "Hij deed nog één poging."],
+     ["schade lijden", "to suffer damage, a loss", "Veel bedrijven leden schade door de storm."]
+    ], "targetCols": [0]},
+    {"t": "h", "text": "Where the noun stands"},
+    {"t": "p", "html": "The noun stays in the middle of the sentence, close to the end. Only the verb moves: second in a main clause, last in a clause with <i>omdat</i>, <i>dat</i> or <i>als</i>."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Het bestuur neemt in juni een besluit.", "The board will take a decision in June."],
+     ["Het bestuur heeft nog geen besluit genomen.", "The board hasn't taken a decision yet."],
+     ["Ze wachten, omdat het bestuur nog geen besluit heeft genomen.", "They're waiting, because the board hasn't taken a decision yet."],
+     ["Daar moet je rekening mee houden.", "You have to take that into account."],
+     ["Waar komt hij voor in aanmerking?", "What is he eligible for?"],
+     ["Een besluit is er nog niet.", "There's no decision yet."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "With <i>daar</i>, <i>er</i> or <i>waar</i> the preposition goes to the end of the middle, just before the verbs: <i>Daar moet je rekening mee houden</i>, not <i>rekening houden mee</i>. <i>Met</i> becomes <i>mee</i> (B1 unit 9). To stress the noun, put it first: <i>Een besluit is er nog niet.</i>"},
+    {"t": "h", "text": "The labour market"},
+    {"t": "ex", "items": [
+     {"x": "Er is krapte op de arbeidsmarkt.", "en": "There's a shortage of workers on the labour market."},
+     {"x": "In de zorg zijn veel vacatures.", "en": "There are many vacancies in care."},
+     {"x": "Veel jongeren werken als flexwerker of via een uitzendbureau.", "en": "Many young people work as flexible workers or through a temp agency."},
+     {"x": "Een oproepkracht hoort vaak pas een paar dagen van tevoren wanneer hij moet werken.", "en": "An on-call worker often hears only a few days beforehand when he has to work."},
+     {"x": "Wie een vast contract heeft, komt eerder in aanmerking voor een hypotheek.", "en": "Anyone with a permanent contract is more likely to be eligible for a mortgage."},
+     {"x": "Door de vergrijzing gaan de komende jaren veel mensen met pensioen.", "en": "Because of the ageing population, many people will retire in the coming years."},
+     {"x": "De vakbond vraagt om een loonsverhoging.", "en": "The union is asking for a pay rise."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Een besluit maken</i> is wrong: <i>een besluit nemen</i>.<br><i>Rekening houden op</i> is wrong: <i>rekening houden met</i>.<br><i>Ik kom in aanmerking van een subsidie</i> is wrong: <i>Ik kom in aanmerking voor een subsidie</i>."}
+   ],
+   "rules": [
+    "Learn the pair as a whole, with its preposition: een besluit nemen, rekening houden met, in aanmerking komen voor.",
+    "The noun stays in the middle; only the verb moves: Het bestuur heeft nog geen besluit genomen.",
+    "With daar, er or waar the preposition goes just before the verbs: Daar moet je rekening mee houden.",
+    "English make is not always maken: een besluit nemen, een poging doen, but een keuze maken."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Wat heeft het bestuur gedaan?", "en": "What has the board done?", "x": "Het bestuur heeft nog geen besluit genomen.", "options": ["Het heeft al lang een besluit genomen.", "Het heeft nog niets besloten.", "Het heeft gisteren toch een besluit genomen."], "optionsEn": ["It took a decision long ago.", "It hasn't decided anything yet.", "It did take a decision yesterday after all."], "answer": 1, "why": "Nog geen besluit genomen: nothing decided yet."},
+     {"q": "Wat gebeurt er na een jaar?", "en": "What happens after a year?", "x": "Na een jaar komt Sanne in aanmerking voor een vast contract.", "options": ["Sanne kan dan een vast contract krijgen.", "Sanne moet dan een ander bedrijf zoeken voor werk.", "Sanne krijgt dan minder uren en minder loon."], "optionsEn": ["Sanne can get a permanent contract then.", "Sanne has to look for another company to work for then.", "Sanne gets fewer hours and lower pay then."], "answer": 0, "why": "In aanmerking komen voor: to be eligible for."},
+     {"q": "Is het salaris belangrijk bij de keuze?", "en": "Is the salary important in the choice?", "x": "Bij die keuze speelt het salaris geen rol.", "options": ["Ja, het is het belangrijkste van alles.", "Ja, maar alleen in het eerste jaar.", "Nee, het maakt niet uit."], "optionsEn": ["Yes, it's the most important thing of all.", "Yes, but only in the first year.", "No, it doesn't matter."], "answer": 2, "why": "Geen rol spelen: not to matter."},
+     {"q": "Wat betekent dit?", "en": "What does this mean?", "x": "Daar hadden we geen rekening mee gehouden.", "options": ["We hadden het niet verwacht.", "We hadden er geen geld meer voor over.", "We hadden het al lang van tevoren geweten."], "optionsEn": ["We hadn't expected it.", "We had no money left for it.", "We had known it long beforehand."], "answer": 0, "why": "Geen rekening houden met: not to take into account, not to expect."},
+     {"q": "Welke zin is goed?", "en": "Which sentence is right?", "options": ["Wij moeten snel een besluit maken.", "Wij moeten snel een besluit nemen.", "Wij moeten nu snel een besluit doen."], "optionsEn": ["We must decide quickly (maken).", "We must decide quickly (nemen).", "We must decide quickly now (doen)."], "answer": 1, "why": "Een besluit nemen."},
+     {"q": "Welke zin is goed?", "en": "Which sentence is right?", "options": ["Daar moet je echt rekening houden mee.", "Daar moet je rekening houden met.", "Daar moet je rekening mee houden."], "optionsEn": ["You really have to take that into account (mee at the end).", "You have to take that into account (met at the end).", "You have to take that into account (mee before houden)."], "answer": 2, "why": "Mee goes just before the verbs: rekening mee houden."},
+     {"q": "Wat vraagt de gemeente?", "en": "What is the council asking?", "x": "De gemeente doet een beroep op alle inwoners om zuinig te zijn met water.", "options": ["dat iedereen een formulier invult over zijn waterverbruik", "dat de inwoners een klacht indienen bij het waterschap", "dat iedereen weinig water gebruikt"], "optionsEn": ["that everyone fills in a form about their water use", "that the residents make a complaint to the water board", "that everyone uses little water"], "answer": 2, "why": "Een beroep doen op: to call on."},
+     {"q": "Hoe reageerde de klas?", "en": "How did the class react?", "x": "Haar verhaal over de overstroming maakte veel indruk op de klas.", "options": ["De klas vond het verhaal nogal saai en lang.", "De klas was erg onder de indruk.", "De klas lachte om het verhaal."], "optionsEn": ["The class found the story rather dull and long.", "The class was very impressed.", "The class laughed at the story."], "answer": 1, "why": "Indruk maken op: to impress."}
+    ]},
+    {"kind": "gap", "title": "Which word?", "help": "Fill in the missing noun, verb or preposition.", "items": [
+     {"q": "Het bestuur heeft vorige week een besluit ___.", "x": "genomen", "en": "The board took a decision last week.", "why": "Een besluit nemen, genomen."},
+     {"q": "Bij die keuze speelt de afstand een grote ___.", "x": "rol", "en": "The distance plays a big part in that choice.", "why": "Een rol spelen bij."},
+     {"q": "Wij houden graag rekening ___ uw wensen.", "x": "met", "en": "We are happy to take your wishes into account.", "why": "Rekening houden met."},
+     {"q": "Met een tijdelijk contract kom je niet in aanmerking ___ deze lening.", "x": "voor", "en": "With a temporary contract you aren't eligible for this loan.", "why": "In aanmerking komen voor."},
+     {"q": "De burgemeester doet een ___ op alle vrijwilligers.", "x": "beroep", "en": "The mayor is calling on all volunteers.", "why": "Een beroep doen op."},
+     {"q": "Haar presentatie maakte veel ___ op de klanten.", "x": "indruk", "en": "Her presentation made a big impression on the customers.", "why": "Indruk maken op."},
+     {"q": "Ik wil graag contact ___ met de projectleider.", "x": "opnemen", "en": "I'd like to get in touch with the project leader.", "why": "Contact opnemen met."},
+     {"q": "Hij ___ nog één poging, maar de deur bleef dicht.", "x": "deed", "en": "He made one more attempt, but the door stayed shut.", "why": "Een poging doen, deed."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "Bas twijfelt, omdat ___. (hij, rekening houden met, zijn vader, moeten)", "x": "hij rekening moet houden met zijn vader", "alts": ["hij met zijn vader rekening moet houden", "hij rekening met zijn vader moet houden", "hij rekening houden moet met zijn vader", "hij met zijn vader rekening houden moet", "hij rekening met zijn vader houden moet"], "en": "Bas is in doubt, because he has to take his father into account.", "why": "Verbs last; the noun stays in the middle."},
+     {"q": "Het is nog onduidelijk, omdat ___. (het bestuur, nog geen besluit, nemen, hebben)", "x": "het bestuur nog geen besluit heeft genomen", "alts": ["het bestuur nog geen besluit genomen heeft"], "en": "It's still unclear, because the board hasn't taken a decision yet.", "why": "Heeft genomen at the end, besluit in the middle."},
+     {"q": "Ze vroeg aan de werkgever of ___. (zij, in aanmerking komen voor, een vast contract)", "x": "zij in aanmerking kwam voor een vast contract", "alts": ["zij in aanmerking komt voor een vast contract", "ze in aanmerking kwam voor een vast contract", "ze in aanmerking komt voor een vast contract", "zij voor een vast contract in aanmerking kwam", "ze voor een vast contract in aanmerking kwam"], "en": "She asked the employer whether she was eligible for a permanent contract.", "why": "After of the verb goes last; voor + noun may follow it."},
+     {"q": "Ik weet niet zeker of ___. (het weer, een rol spelen bij, de prijs)", "x": "het weer een rol speelt bij de prijs", "alts": ["het weer bij de prijs een rol speelt"], "en": "I'm not sure whether the weather plays a part in the price.", "why": "Speelt last, or bij de prijs after it."},
+     {"q": "Het plan is veranderd, nadat ___. (de bewoners, een beroep doen op, de gemeente, hebben)", "x": "de bewoners een beroep hadden gedaan op de gemeente", "alts": ["de bewoners een beroep op de gemeente hadden gedaan", "de bewoners een beroep op de gemeente gedaan hadden", "de bewoners een beroep hebben gedaan op de gemeente", "de bewoners een beroep op de gemeente hebben gedaan"], "en": "The plan was changed after the residents had appealed to the council.", "why": "Nadat: what came first, the verbs last."},
+     {"q": "De cijfers laten zien dat ___. (de krapte, invloed hebben op, de lonen)", "x": "de krapte invloed heeft op de lonen", "alts": ["de krapte invloed op de lonen heeft"], "en": "The figures show that the shortage influences wages.", "why": "Heeft last, or op de lonen after it."},
+     {"q": "Ze wil weten waar ___. (zij, rekening mee houden, moeten)", "x": "zij rekening mee moet houden", "alts": ["ze rekening mee moet houden"], "en": "She wants to know what she has to take into account.", "why": "Waar ... mee: mee stays just before the verbs."},
+     {"q": "Het bedrijf heeft veel geld verloren, omdat ___. (het, schade lijden, door de storm, hebben)", "x": "het schade heeft geleden door de storm", "alts": ["het door de storm schade heeft geleden", "het schade door de storm heeft geleden", "het door de storm schade geleden heeft", "het schade geleden heeft door de storm"], "en": "The company lost a lot of money, because it suffered damage in the storm.", "why": "Schade lijden, heeft geleden."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "The board has taken a decision.", "x": "Het bestuur heeft een besluit genomen.", "why": "Een besluit nemen."},
+     {"en": "We take the farmers into account.", "x": "Wij houden rekening met de boeren.", "alts": ["We houden rekening met de boeren."], "why": "Rekening houden met."},
+     {"en": "Money plays a big part in it.", "x": "Geld speelt daarbij een grote rol.", "alts": ["Geld speelt daar een grote rol bij.", "Het geld speelt daarbij een grote rol.", "Het geld speelt daar een grote rol bij.", "Geld speelt er een grote rol bij.", "Het geld speelt er een grote rol bij."], "why": "Een rol spelen bij: daarbij or daar ... bij."},
+     {"en": "Is he eligible for a permanent contract?", "x": "Komt hij in aanmerking voor een vast contract?", "alts": ["Komt hij voor een vast contract in aanmerking?"], "why": "In aanmerking komen voor."},
+     {"en": "There's a shortage on the labour market.", "x": "Er is krapte op de arbeidsmarkt.", "alts": ["Er is een tekort op de arbeidsmarkt."], "why": "De krapte op de arbeidsmarkt."},
+     {"en": "Many young people work through a temp agency.", "x": "Veel jongeren werken via een uitzendbureau.", "alts": ["Veel jongeren werken via uitzendbureaus."], "why": "Via een uitzendbureau."},
+     {"en": "You have to take that into account.", "x": "Daar moet je rekening mee houden.", "alts": ["Je moet daar rekening mee houden.", "Daarmee moet je rekening houden.", "Je moet er rekening mee houden.", "Daar moet u rekening mee houden.", "U moet daar rekening mee houden."], "why": "Mee just before the verbs."},
+     {"en": "Please get in touch with us. Say u.", "x": "Neemt u contact met ons op.", "alts": ["Neem contact met ons op.", "Neemt u alstublieft contact met ons op.", "Neem alstublieft contact met ons op.", "Wilt u contact met ons opnemen?"], "why": "Contact opnemen met: op goes to the end."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a decision about work or study that you once took: what played a part, and what you took into account.", "checks": [
+      {"label": "A decision or a choice: een besluit nemen, een keuze maken", "type": "regex", "pattern": "besluit|keuze|knoop"},
+      {"label": "A pair with a preposition: rekening houden met, een rol spelen bij, in aanmerking komen voor", "type": "regex", "pattern": "rekening\\s+(\\w+\\s+){0,3}(met|mee)|\\brol\\b|in aanmerking"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Drie jaar geleden heb ik een besluit genomen: ik ben gestopt met mijn studie economie. Het geld speelde daarbij een grote rol, want ik had geen beurs meer. Ik moest ook rekening houden met mijn moeder, die ziek was. Nu werk ik als zzp'er, en daar heb ik nog geen spijt van."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-09-l2",
+   "title": "Aandacht besteden aan, ter sprake komen, op prijs stellen: formal pairs",
+   "canDo": "Use formal pairs in reports, letters and meetings, and talk about the economy.",
+   "intro": "Formal pairs for reports, letters and meetings, the plain words they replace in speech, and words for the economy.",
+   "words": [
+    {"x": "de economie (economieën)", "en": "economy"},
+    {"x": "economisch", "en": "economic"},
+    {"x": "de inflatie", "en": "inflation"},
+    {"x": "de koopkracht", "en": "purchasing power"},
+    {"x": "de groei", "en": "growth"},
+    {"x": "de recessie (recessies)", "en": "recession"},
+    {"x": "de investering", "en": "investment"},
+    {"x": "investeren (investeerde, geïnvesteerd)", "en": "to invest"},
+    {"x": "de concurrentie", "en": "competition"},
+    {"x": "de concurrent (concurrenten)", "en": "competitor"},
+    {"x": "de export", "en": "export, exports"},
+    {"x": "de import", "en": "import, imports"},
+    {"x": "de afnemer (afnemers)", "en": "buyer, customer (of a business)"},
+    {"x": "de arbeidskracht (arbeidskrachten)", "en": "worker; labour"},
+    {"x": "de scholing", "en": "training"},
+    {"x": "het personeel", "en": "staff, personnel"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Formal pairs"},
+    {"t": "p", "html": "Reports, letters and meetings use more fixed pairs. They sound more formal than one plain verb."},
+    {"t": "table", "head": ["Dutch", "English", "Example"], "rows": [
+     ["aandacht besteden aan", "to pay attention to, to deal with", "In het rapport wordt weinig aandacht besteed aan de boeren."],
+     ["ter sprake komen", "to come up (in a discussion)", "Die route kwam niet ter sprake."],
+     ["ter sprake brengen", "to bring up", "Ik wil de kosten graag ter sprake brengen."],
+     ["in gebruik nemen", "to put into use, to open", "De nieuwe brug wordt in mei in gebruik genomen."],
+     ["op prijs stellen", "to appreciate", "Wij stellen uw reactie op prijs."],
+     ["van belang zijn", "to be important", "Het is van belang dat iedereen wordt gehoord."],
+     ["een bijdrage leveren aan", "to contribute to", "Iedereen kan een bijdrage leveren aan het plan."],
+     ["zorg dragen voor", "to see to (formal)", "De gemeente draagt zorg voor de veiligheid."],
+     ["in staat zijn om", "to be able to", "Het bedrijf is niet in staat om meer te betalen."],
+     ["tot een conclusie komen", "to reach a conclusion", "Na drie uur kwamen ze tot een conclusie."],
+     ["ter discussie staan", "to be open to question", "Het plan staat opnieuw ter discussie."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "In the passive the noun stays with its verb: <i>Er wordt weinig aandacht aan besteed. De brug wordt in gebruik genomen.</i> <i>Ter</i> is an old form of <i>te der</i>, so the noun keeps an old ending: <i>ter sprake</i>, never <i>ter spraak</i>."},
+    {"t": "h", "text": "Plain or formal"},
+    {"t": "table", "head": ["Plain (speech)", "Formal (report, letter)"], "rows": [
+     ["Dat is belangrijk.", "Dat is van belang."],
+     ["We hebben de kosten besproken.", "De kosten zijn ter sprake gekomen."],
+     ["De gemeente zorgt voor de veiligheid.", "De gemeente draagt zorg voor de veiligheid."],
+     ["Fijn dat u heeft gereageerd.", "Wij stellen uw reactie op prijs."],
+     ["De brug gaat in mei open.", "De brug wordt in mei in gebruik genomen."]
+    ], "targetCols": [1]},
+    {"t": "p", "html": "In speech the plain form is usually better; in a report or a formal letter use the formal pair. A whole letter full of formal pairs sounds stiff: one or two in a paragraph is enough."},
+    {"t": "h", "text": "The economy"},
+    {"t": "ex", "items": [
+     {"x": "De economie groeit, maar door de inflatie wordt de koopkracht kleiner.", "en": "The economy is growing, but inflation is reducing purchasing power."},
+     {"x": "Bedrijven investeren minder in tijden van onzekerheid.", "en": "Companies invest less in times of uncertainty."},
+     {"x": "De concurrentie uit het buitenland speelt een grote rol.", "en": "Competition from abroad plays a big part."},
+     {"x": "Nederland verdient veel aan export.", "en": "The Netherlands earns a lot from exports."},
+     {"x": "Het bedrijf investeert in scholing voor zijn personeel.", "en": "The company invests in training for its staff."},
+     {"x": "In een recessie verliezen veel mensen hun baan.", "en": "In a recession many people lose their jobs."},
+     {"x": "Onze grootste afnemer zit in Duitsland.", "en": "Our biggest customer is in Germany."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Aandacht betalen aan</i> is wrong: <i>aandacht besteden aan</i>.<br><i>Het kwam ter spraak</i> is wrong: <i>Het kwam ter sprake</i>.<br><i>Daar moet je rekening houden mee</i> is wrong: <i>Daar moet je rekening mee houden</i>."}
+   ],
+   "rules": [
+    "Formal pairs: aandacht besteden aan, ter sprake komen, in gebruik nemen, op prijs stellen, van belang zijn.",
+    "Use the formal pair in a report or a letter, the plain word in speech: van belang zijn, belangrijk zijn.",
+    "In the passive the noun stays: Er wordt weinig aandacht aan besteed. De brug wordt in gebruik genomen."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Wat staat er in het rapport over de boeren?", "en": "What does the report say about the farmers?", "x": "In het rapport wordt weinig aandacht besteed aan de boeren.", "options": ["heel veel, in een apart hoofdstuk", "niet veel", "alleen wat zij zelf hebben geschreven"], "optionsEn": ["a great deal, in a separate chapter", "not much", "only what they wrote themselves"], "answer": 1, "why": "Weinig aandacht besteden aan: to say little about."},
+     {"q": "Is er gisteren over de kosten gepraat?", "en": "Were the costs talked about yesterday?", "x": "De kosten zijn gisteren niet ter sprake gekomen.", "options": ["Nee.", "Ja, als eerste punt op de agenda.", "Ja, maar heel kort aan het eind."], "optionsEn": ["No.", "Yes, as the first item on the agenda.", "Yes, but very briefly at the end."], "answer": 0, "why": "Niet ter sprake komen: not to come up."},
+     {"q": "Wanneer kun je over de brug?", "en": "When can you go over the bridge?", "x": "De nieuwe brug wordt in mei in gebruik genomen.", "options": ["nu al, sinds vorig jaar", "pas als de bouw van de nieuwe weg klaar is", "vanaf mei"], "optionsEn": ["already, since last year", "only when the new road has been built", "from May"], "answer": 2, "why": "In gebruik nemen: to open, to put into use."},
+     {"q": "Wat vindt de schrijver van de reactie?", "en": "What does the writer think of the response?", "x": "Wij stellen uw reactie zeer op prijs.", "options": ["Hij is er eigenlijk niet zo blij mee.", "Hij vindt dat de reactie te laat is gekomen.", "Hij is er blij mee."], "optionsEn": ["He isn't really very pleased with it.", "He thinks the response came too late.", "He's pleased with it."], "answer": 2, "why": "Op prijs stellen: to appreciate."},
+     {"q": "Welke zin past in een rapport?", "en": "Which sentence fits in a report?", "options": ["Dat is echt superbelangrijk.", "Het is van belang dat iedereen wordt gehoord.", "Iedereen moet natuurlijk gewoon even zijn zegje kunnen doen."], "optionsEn": ["That's really super important.", "It is important that everyone is heard.", "Everyone should just get to have their say, of course."], "answer": 1, "why": "Van belang zijn: the formal pair."},
+     {"q": "Welke zin is goed?", "en": "Which sentence is right?", "options": ["Het kwam niet ter sprake.", "Het kwam niet ter spraak.", "Het kwam niet op de sprake."], "optionsEn": ["It didn't come up (ter sprake).", "It didn't come up (ter spraak).", "It didn't come up (op de sprake)."], "answer": 0, "why": "Ter sprake, with the old ending."},
+     {"q": "Wat betekent dit voor de mensen?", "en": "What does this mean for people?", "x": "Door de inflatie wordt de koopkracht kleiner.", "options": ["Ze kunnen met hun geld minder kopen.", "Ze verdienen elke maand meer geld dan vroeger.", "Ze hoeven minder belasting te betalen dan vorig jaar."], "optionsEn": ["They can buy less with their money.", "They earn more money every month than before.", "They have to pay less tax than last year."], "answer": 0, "why": "De koopkracht: what you can buy with your money."},
+     {"q": "Waar geeft het bedrijf geld aan uit?", "en": "What is the company spending money on?", "x": "Het bedrijf investeert in scholing voor zijn personeel.", "options": ["nieuwe machines voor de fabriek in het buitenland", "een groter kantoor in het centrum van de stad", "cursussen voor de mensen die er werken"], "optionsEn": ["new machines for the factory abroad", "a bigger office in the town centre", "courses for the people who work there"], "answer": 2, "why": "Scholing voor het personeel: training for the staff."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word.", "items": [
+     {"q": "In de brief wordt veel aandacht ___ aan de kosten.", "x": "besteed", "en": "The letter pays a lot of attention to the costs.", "why": "Aandacht besteden aan, the participle besteed."},
+     {"q": "Die vraag is op de vergadering niet ter ___ gekomen.", "x": "sprake", "en": "That question didn't come up at the meeting.", "why": "Ter sprake komen."},
+     {"q": "Wij stellen het zeer op ___ als u ons laat weten of u komt.", "x": "prijs", "en": "We would much appreciate it if you let us know whether you are coming.", "why": "Op prijs stellen."},
+     {"q": "Het is van groot ___ dat de dijk op tijd klaar is.", "x": "belang", "en": "It is very important that the dyke is ready on time.", "why": "Van belang zijn."},
+     {"q": "Het nieuwe station wordt volgend jaar in ___ genomen.", "x": "gebruik", "en": "The new station will be opened next year.", "why": "In gebruik nemen."},
+     {"q": "Door de hoge ___ worden de boodschappen steeds duurder.", "x": "inflatie", "en": "Because of high inflation the shopping keeps getting more expensive.", "why": "De inflatie: prices go up."},
+     {"q": "Onze grootste ___ is een bedrijf uit België; het koopt de helft van onze producten.", "x": "afnemer", "alts": ["klant"], "en": "Our biggest customer is a company from Belgium; it buys half our products.", "why": "De afnemer: a business that buys from you."},
+     {"q": "In een ___ krimpt de economie en verliezen veel mensen hun baan.", "x": "recessie", "en": "In a recession the economy shrinks and many people lose their jobs.", "why": "De recessie."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "help": "Write it in Dutch.", "items": [
+     {"en": "We appreciate your help. Say u.", "x": "Wij stellen uw hulp op prijs.", "alts": ["We stellen uw hulp op prijs.", "Wij stellen uw hulp zeer op prijs.", "We stellen uw hulp zeer op prijs."], "why": "Op prijs stellen."},
+     {"en": "The costs didn't come up.", "x": "De kosten kwamen niet ter sprake.", "alts": ["De kosten zijn niet ter sprake gekomen."], "why": "Ter sprake komen."},
+     {"en": "The report pays little attention to the farmers.", "x": "Het rapport besteedt weinig aandacht aan de boeren.", "alts": ["In het rapport wordt weinig aandacht besteed aan de boeren.", "In het rapport wordt weinig aandacht aan de boeren besteed."], "why": "Aandacht besteden aan."},
+     {"en": "It is important that everyone is heard.", "x": "Het is van belang dat iedereen wordt gehoord.", "alts": ["Het is van belang dat iedereen gehoord wordt.", "Het is belangrijk dat iedereen wordt gehoord.", "Het is belangrijk dat iedereen gehoord wordt."], "why": "Van belang zijn, the formal pair."},
+     {"en": "The new bridge will be opened in May.", "x": "De nieuwe brug wordt in mei in gebruik genomen.", "alts": ["In mei wordt de nieuwe brug in gebruik genomen.", "De nieuwe brug wordt in mei geopend.", "In mei wordt de nieuwe brug geopend."], "why": "In gebruik nemen, in the passive."},
+     {"en": "Companies invest less when there's uncertainty.", "x": "Bedrijven investeren minder als er onzekerheid is.", "alts": ["Bedrijven investeren minder wanneer er onzekerheid is.", "Als er onzekerheid is, investeren bedrijven minder.", "Wanneer er onzekerheid is, investeren bedrijven minder.", "Bedrijven investeren minder in tijden van onzekerheid."], "why": "Investeren; after the als clause, the verb first."},
+     {"en": "May I bring up the salary?", "x": "Mag ik het salaris ter sprake brengen?", "alts": ["Kan ik het salaris ter sprake brengen?", "Mag ik het over het salaris hebben?"], "why": "Ter sprake brengen."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Aangezien u niet heeft gereageerd, wij gaan ervan uit dat u akkoord bent.", "x": "Aangezien u niet heeft gereageerd, gaan wij ervan uit dat u akkoord bent.", "alts": ["Aangezien u niet heeft gereageerd, gaan we ervan uit dat u akkoord bent."], "en": "Since you haven't responded, we assume that you agree.", "why": "After the aangezien clause, the verb comes first."},
+     {"bad": "U mag de schuur verbouwen, mits de gemeente geeft toestemming.", "x": "U mag de schuur verbouwen, mits de gemeente toestemming geeft.", "en": "You may convert the barn, provided that the council gives permission.", "why": "Mits sends the verb to the end."},
+     {"bad": "We beginnen om negen uur, tenzij de trein heeft vertraging.", "x": "We beginnen om negen uur, tenzij de trein vertraging heeft.", "alts": ["Wij beginnen om negen uur, tenzij de trein vertraging heeft."], "en": "We start at nine, unless the train is late.", "why": "Tenzij sends the verb to the end."},
+     {"bad": "Zolang de procedure loopt, er mag niet worden gebouwd.", "x": "Zolang de procedure loopt, mag er niet worden gebouwd.", "alts": ["Zolang de procedure loopt, mag er niet gebouwd worden."], "en": "As long as the procedure is running, no building may be done.", "why": "After the zolang clause, the verb comes first."},
+     {"bad": "Enerzijds wil Bas de baan, anderzijds hij wil zijn vader niet teleurstellen.", "x": "Enerzijds wil Bas de baan, anderzijds wil hij zijn vader niet teleurstellen.", "en": "On the one hand Bas wants the job, on the other he doesn't want to disappoint his father.", "why": "After anderzijds, the verb comes next."},
+     {"bad": "Noch Gert noch Marja wilde niet over de toekomst praten.", "x": "Noch Gert noch Marja wilde over de toekomst praten.", "alts": ["Noch Gert noch Marja wilden over de toekomst praten."], "en": "Neither Gert nor Marja wanted to talk about the future.", "why": "Noch ... noch takes no niet."},
+     {"bad": "Niet alleen werkt hij voor het waterschap, maar ook hij geeft les.", "x": "Niet alleen werkt hij voor het waterschap, maar hij geeft ook les.", "alts": ["Niet alleen werkt hij voor het waterschap, maar ook geeft hij les."], "en": "Not only does he work for the water board, he also teaches.", "why": "Maar opens the clause; ook goes after the verb."},
+     {"bad": "Het weer heeft veel invloed aan de oogst.", "x": "Het weer heeft veel invloed op de oogst.", "en": "The weather has a lot of influence on the harvest.", "why": "Invloed hebben op."},
+     {"bad": "Iedereen kan een bijdrage leveren voor het plan.", "x": "Iedereen kan een bijdrage leveren aan het plan.", "en": "Everyone can contribute to the plan.", "why": "Een bijdrage leveren aan."},
+     {"bad": "Wij doen een beroep aan alle inwoners.", "x": "Wij doen een beroep op alle inwoners.", "alts": ["We doen een beroep op alle inwoners."], "en": "We are calling on all residents.", "why": "Een beroep doen op."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences as if for a short report about your town, your work or your school: what is important, what deserves more attention, and what you appreciate. Use at least two formal pairs.", "checks": [
+      {"label": "A formal pair: van belang, aandacht besteden aan, op prijs stellen, ter sprake, in gebruik", "type": "regex", "pattern": "van (groot )?belang|aandacht|op prijs|ter sprake|in gebruik|bijdrage|zorg (draagt|dragen)"},
+      {"label": "A second formal pair", "type": "regex", "pattern": "(van (groot )?belang|aandacht|op prijs|ter sprake|in gebruik|bijdrage|zorg (draagt|dragen))[\\s\\S]+(van (groot )?belang|aandacht|op prijs|ter sprake|in gebruik|bijdrage|zorg (draagt|dragen))"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "In onze wijk wordt weinig aandacht besteed aan de oudere bewoners. Het is van belang dat er een plek komt waar zij elkaar kunnen ontmoeten. Volgend jaar wordt het nieuwe buurthuis in gebruik genomen. De bewoners stellen het zeer op prijs dat de gemeente daar geld voor heeft gegeven."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-09-l3",
+   "title": "A family farm: the economics of a business",
+   "canDo": "Talk about the economics of a family business, and say who holds what against whom.",
+   "intro": "Words and pairs for a family business, a farm in figures, the question of who takes over, and iemand iets kwalijk nemen.",
+   "words": [
+    {"x": "het melkveebedrijf (melkveebedrijven)", "en": "dairy farm"},
+    {"x": "de melkveehouder (melkveehouders)", "en": "dairy farmer"},
+    {"x": "de veehouder (veehouders)", "en": "livestock farmer"},
+    {"x": "de zuivel", "en": "dairy products"},
+    {"x": "de kaasmakerij (kaasmakerijen)", "en": "cheese dairy"},
+    {"x": "de agrariër (agrariërs)", "en": "farmer (formal)"},
+    {"x": "de landbouw", "en": "agriculture"},
+    {"x": "de veestapel", "en": "livestock, herd"},
+    {"x": "de opvolger (opvolgers)", "en": "successor"},
+    {"x": "de opvolging", "en": "succession"},
+    {"x": "het familiebedrijf (familiebedrijven)", "en": "family business"},
+    {"x": "de schaalvergroting", "en": "increase in scale"},
+    {"x": "de marge (marges)", "en": "margin"},
+    {"x": "de stal (stallen)", "en": "cowshed, stable"},
+    {"x": "de melkprijs", "en": "milk price"},
+    {"x": "de melkrobot (melkrobots)", "en": "milking robot"},
+    {"x": "schommelen (schommelde, geschommeld)", "en": "to fluctuate"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "A farm as a business"},
+    {"t": "p", "html": "A dairy farm is a family business, and like any business it has to earn money. In the river area many farms have passed from parent to child for generations, but there are fewer every year."},
+    {"t": "ex", "items": [
+     {"x": "Gert heeft een melkveebedrijf met honderd koeien.", "en": "Gert has a dairy farm with a hundred cows."},
+     {"x": "De melk gaat naar een kaasmakerij.", "en": "The milk goes to a cheese dairy."},
+     {"x": "De melkprijs schommelt, en de kosten stijgen.", "en": "The milk price fluctuates, and the costs are rising."},
+     {"x": "De marges zijn klein: er blijft weinig over.", "en": "The margins are small: there's little left over."},
+     {"x": "Door de schaalvergroting worden de boerderijen minder, maar groter.", "en": "With the increase in scale, farms are becoming fewer, but bigger."},
+     {"x": "Wie wordt de opvolger? Niet elk kind wil boer worden.", "en": "Who will be the successor? Not every child wants to be a farmer."},
+     {"x": "Een deel van het land is eigen grond, een deel is pachtgrond.", "en": "Part of the land is the farm's own, part is leased."}
+    ]},
+    {"t": "h", "text": "Pairs in business"},
+    {"t": "table", "head": ["Dutch", "English", "Example"], "rows": [
+     ["een lening afsluiten", "to take out a loan", "Voor de nieuwe stal sloot hij een lening af."],
+     ["een investering doen", "to make an investment", "Ze deden een grote investering in een melkrobot."],
+     ["winst maken", "to make a profit", "Vorig jaar maakte het bedrijf weinig winst."],
+     ["verlies lijden", "to make a loss", "In een slecht jaar lijdt het bedrijf verlies."],
+     ["schulden aflossen", "to pay off debts", "Ze lossen elk jaar een deel van hun schulden af."],
+     ["de knoop doorhakken", "to make the final decision", "Na lang twijfelen hakte hij de knoop door."],
+     ["iemand iets kwalijk nemen", "to hold something against someone", "Ik neem het je niet kwalijk."],
+     ["overgaan van vader op zoon", "to pass from father to son", "Het bedrijf ging over van vader op zoon."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "<i>Verlies maken</i> is often heard, but write <i>verlies lijden</i>. Say <i>een investering doen</i>, not <i>maken</i>. <i>De knoop doorhakken</i> is for a decision after a long time of doubt."},
+    {"t": "h", "text": "Iets kwalijk nemen"},
+    {"t": "p", "html": "<i>Iemand iets kwalijk nemen</i> takes two objects, without a preposition. As pronouns, <i>het</i> comes first and then the person (B2 unit 2). <i>Neem het me niet kwalijk</i> is also a polite way to say sorry."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Ik neem het je niet kwalijk.", "I don't hold it against you."],
+     ["Hij neemt het hem kwalijk.", "He holds it against him."],
+     ["Neem het me niet kwalijk, maar ik moet gaan.", "Forgive me, but I have to go."],
+     ["Zij nam het haar vader kwalijk dat hij niets zei.", "She held it against her father that he said nothing."],
+     ["Ik nam het hem niet kwalijk.", "I didn't hold it against him."]
+    ], "targetCols": [0]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik neem het niet kwalijk naar jou</i> is wrong: <i>Ik neem het je niet kwalijk</i>.<br><i>Een investering maken</i> is wrong: <i>een investering doen</i>."}
+   ],
+   "rules": [
+    "Business pairs: een lening afsluiten, een investering doen, winst maken, verlies lijden, schulden aflossen.",
+    "De knoop doorhakken: to make the final decision after long doubt.",
+    "Iemand iets kwalijk nemen, no preposition; het before the person: Ik neem het je niet kwalijk."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Wat doet de melkprijs?", "en": "What does the milk price do?", "x": "De melkprijs schommelt sterk.", "options": ["Hij wordt elk jaar een beetje hoger.", "Hij gaat op en neer.", "Hij blijft al jaren precies hetzelfde."], "optionsEn": ["It gets a little higher every year.", "It goes up and down.", "It has stayed exactly the same for years."], "answer": 1, "why": "Schommelen: to go up and down."},
+     {"q": "Wat betekent dit voor het bedrijf?", "en": "What does this mean for the business?", "x": "De marges zijn klein.", "options": ["Er blijft weinig geld over.", "Het bedrijf heeft te weinig ruimte voor de koeien.", "Het bedrijf verkoopt alleen aan kleine winkels."], "optionsEn": ["Little money is left over.", "The farm has too little room for the cows.", "The business only sells to small shops."], "answer": 0, "why": "De marge: what is left between price and costs."},
+     {"q": "Wat heeft Ans gedaan?", "en": "What has Ans done?", "x": "Na maanden twijfelen heeft Ans de knoop doorgehakt.", "options": ["Ze heeft het probleem voorlopig laten liggen.", "Ze heeft nog steeds geen idee wat ze wil.", "Ze heeft besloten."], "optionsEn": ["She has left the problem for now.", "She still has no idea what she wants.", "She has decided."], "answer": 2, "why": "De knoop doorhakken: to make the final decision."},
+     {"q": "Wat vindt de vader?", "en": "What does the father think?", "x": "Hij neemt het zijn zoon kwalijk dat hij weggaat.", "options": ["Hij is boos op zijn zoon.", "Hij is blij dat zijn zoon eindelijk een goede baan heeft.", "Hij vindt het jammer, maar hij begrijpt het wel."], "optionsEn": ["He's angry with his son.", "He's glad his son finally has a good job.", "He's sorry, but he does understand it."], "answer": 0, "why": "Iets kwalijk nemen: to hold it against someone."},
+     {"q": "Wat is het probleem?", "en": "What is the problem?", "x": "Niemand van de kinderen wil het bedrijf overnemen.", "options": ["Het bedrijf is te klein voor alle kinderen samen.", "Er is geen opvolger.", "De kinderen hebben ruzie over wie het mag hebben."], "optionsEn": ["The farm is too small for all the children together.", "There's no successor.", "The children are quarrelling over who may have it."], "answer": 1, "why": "De opvolger: the one who takes over."},
+     {"q": "Welke zin is goed?", "en": "Which sentence is right?", "options": ["Ze hebben een grote investering gemaakt.", "Ze hebben een grote investering gedaan.", "Ze hebben een grote investering genomen."], "optionsEn": ["They made a big investment (gemaakt).", "They made a big investment (gedaan).", "They made a big investment (genomen)."], "answer": 1, "why": "Een investering doen."},
+     {"q": "Wat gebeurt er met de boerderijen?", "en": "What is happening to the farms?", "x": "Door de schaalvergroting zijn er steeds minder boerderijen.", "options": ["Ze worden minder, maar groter.", "Er komen er steeds meer bij, maar ze zijn klein.", "Ze blijven allemaal precies even groot als vroeger."], "optionsEn": ["They're becoming fewer, but bigger.", "More and more are added, but they're small.", "They all stay exactly as big as before."], "answer": 0, "why": "Schaalvergroting: fewer and bigger."},
+     {"q": "Hoe ging het vorig jaar?", "en": "How did last year go?", "x": "Vorig jaar leed het bedrijf verlies.", "options": ["Het bedrijf verdiende meer dan ooit tevoren.", "Het bedrijf kocht een tweede boerderij erbij.", "Het ging slecht."], "optionsEn": ["The business earned more than ever before.", "The business bought a second farm.", "It went badly."], "answer": 2, "why": "Verlies lijden: to make a loss."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word.", "items": [
+     {"q": "Gert heeft een ___ met honderd koeien.", "x": "melkveebedrijf", "en": "Gert has a dairy farm with a hundred cows.", "why": "Het melkveebedrijf."},
+     {"q": "De melk gaat naar een ___, waar er kaas van wordt gemaakt.", "x": "kaasmakerij", "en": "The milk goes to a cheese dairy, where cheese is made from it.", "why": "De kaasmakerij."},
+     {"q": "De melkprijs ___: het ene jaar is hij hoog, het andere jaar laag.", "x": "schommelt", "en": "The milk price fluctuates: one year it's high, the next year low.", "why": "Schommelen, schommelt."},
+     {"q": "Voor de nieuwe stal moesten ze een lening ___.", "x": "afsluiten", "en": "They had to take out a loan for the new cowshed.", "why": "Een lening afsluiten."},
+     {"q": "Na lang twijfelen hakte ze de knoop ___.", "x": "door", "en": "After long doubt she made the final decision.", "why": "De knoop doorhakken: door at the end."},
+     {"q": "Wie wordt de ___? Geen van de kinderen wil boer worden.", "x": "opvolger", "en": "Who will be the successor? None of the children wants to be a farmer.", "why": "De opvolger."},
+     {"q": "Ik neem het ___ niet kwalijk, Bas.", "x": "je", "alts": ["jou"], "en": "I don't hold it against you, Bas.", "why": "Het first, then the person: het je."},
+     {"q": "Het bedrijf is al honderd jaar een ___: het gaat over van vader op zoon.", "x": "familiebedrijf", "en": "The business has been a family business for a hundred years: it passes from father to son.", "why": "Het familiebedrijf."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "The milk price fluctuates.", "x": "De melkprijs schommelt.", "why": "Schommelen."},
+     {"en": "The margins are small.", "x": "De marges zijn klein.", "why": "De marge, de marges."},
+     {"en": "Who will be the successor?", "x": "Wie wordt de opvolger?", "alts": ["Wie wordt er de opvolger?", "Wie wordt de opvolger dan?"], "why": "De opvolger."},
+     {"en": "I don't hold it against you. Say je.", "x": "Ik neem het je niet kwalijk.", "alts": ["Ik neem het jou niet kwalijk."], "why": "Het first, then je."},
+     {"en": "Last year the farm made a loss.", "x": "Vorig jaar leed het bedrijf verlies.", "alts": ["Het bedrijf leed vorig jaar verlies.", "Vorig jaar heeft het bedrijf verlies geleden.", "Het bedrijf heeft vorig jaar verlies geleden.", "Vorig jaar leed de boerderij verlies.", "De boerderij leed vorig jaar verlies."], "why": "Verlies lijden, leed."},
+     {"en": "They took out a loan for the new cowshed.", "x": "Ze sloten een lening af voor de nieuwe stal.", "alts": ["Ze hebben een lening afgesloten voor de nieuwe stal.", "Voor de nieuwe stal sloten ze een lening af.", "Zij sloten een lening af voor de nieuwe stal.", "Ze sloten voor de nieuwe stal een lening af.", "Ze hebben voor de nieuwe stal een lening afgesloten.", "Voor de nieuwe stal hebben ze een lening afgesloten."], "why": "Een lening afsluiten: af goes to the end."},
+     {"en": "In the end he made the final decision.", "x": "Uiteindelijk hakte hij de knoop door.", "alts": ["Uiteindelijk heeft hij de knoop doorgehakt.", "Hij hakte uiteindelijk de knoop door.", "Hij heeft uiteindelijk de knoop doorgehakt."], "why": "De knoop doorhakken."}
+    ]},
+    {"kind": "fix", "title": "Bas writes to his mother", "help": "Bas writes to his mother about the job offer. Each line has one mistake. Put it right.", "items": [
+     {"bad": "Hoi mam, vanochtend heb ik een telefoontje van het waterschap gekrijgd.", "x": "Hoi mam, vanochtend heb ik een telefoontje van het waterschap gekregen.", "en": "Hi Mum, this morning I got a phone call from the water board.", "why": "Krijgen, gekregen."},
+     {"bad": "Ik kreeg een vaste baan als adviseur aangebiedt, met een proeftijd van twee maanden.", "x": "Ik kreeg een vaste baan als adviseur aangeboden, met een proeftijd van twee maanden.", "en": "I was offered a permanent job as an adviser, with a probation period of two months.", "why": "Aanbieden, aangeboden."},
+     {"bad": "Ik moet voor maandag een besluit maken.", "x": "Ik moet voor maandag een besluit nemen.", "en": "I have to take a decision by Monday.", "why": "Een besluit nemen."},
+     {"bad": "Natuurlijk wil ik rekening houden op papa.", "x": "Natuurlijk wil ik rekening houden met papa.", "en": "Of course I want to take Dad into account.", "why": "Rekening houden met."},
+     {"bad": "Ik weet dat hij het kwalijk neemt naar mij, als ik voor het waterschap ga werken.", "x": "Ik weet dat hij het mij kwalijk neemt, als ik voor het waterschap ga werken.", "alts": ["Ik weet dat hij het me kwalijk neemt, als ik voor het waterschap ga werken.", "Ik weet dat hij het mij kwalijk neemt als ik voor het waterschap ga werken.", "Ik weet dat hij het me kwalijk neemt als ik voor het waterschap ga werken."], "en": "I know he'll hold it against me if I go and work for the water board.", "why": "Iemand iets kwalijk nemen, no preposition."},
+     {"bad": "Maar met een vast contract kom ik eindelijk in aanmerking van een hypotheek.", "x": "Maar met een vast contract kom ik eindelijk in aanmerking voor een hypotheek.", "en": "But with a permanent contract I'll finally be eligible for a mortgage.", "why": "In aanmerking komen voor."},
+     {"bad": "Dan kan ik een huis kopen, in plaats van bij Willemien op de bank slapen.", "x": "Dan kan ik een huis kopen, in plaats van bij Willemien op de bank te slapen.", "en": "Then I can buy a house, instead of sleeping on Willemien's sofa.", "why": "In plaats van ... te + infinitive."},
+     {"bad": "Zowel het salaris als de collega's is goed.", "x": "Zowel het salaris als de collega's zijn goed.", "en": "Both the salary and the colleagues are good.", "why": "Zowel ... als with a plural noun: zijn."},
+     {"bad": "Wil jij het met papa ter spraak brengen, of moet ik het zelf doen?", "x": "Wil jij het met papa ter sprake brengen, of moet ik het zelf doen?", "en": "Will you bring it up with Dad, or do I have to do it myself?", "why": "Ter sprake."},
+     {"bad": "Ik stel jouw mening erg op de prijs. Liefs, Bas", "x": "Ik stel jouw mening erg op prijs. Liefs, Bas", "alts": ["Ik stel je mening erg op prijs. Liefs, Bas"], "en": "I really value your opinion. Love, Bas", "why": "Op prijs stellen, no de."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a family business you know: a shop, a farm, a café. Who runs it, how does it earn money, and who will take it over?", "checks": [
+      {"label": "The family business or the successor: familiebedrijf, opvolger, overnemen", "type": "regex", "pattern": "familiebedrijf|opvolg|overne|neemt[\\s\\S]*over|over van"},
+      {"label": "A business pair: winst maken, verlies lijden, een lening, een investering", "type": "regex", "pattern": "winst|verlies|lening|investering|marge|schuld"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "In mijn straat is een kleine fietsenwinkel, een familiebedrijf. De vader en zijn dochter maken vooral winst met reparaties. Vorig jaar deden ze een grote investering in elektrische fietsen. De dochter wordt later de opvolger; ze heeft de knoop al doorgehakt."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-09-story",
+   "title": "Not at my table",
+   "band": "B2",
+   "recap": "Just before Christmas Bas showed Clare and Daan the water board's river model in a café in Deventer. Three routes for the side channel were tested, and the chosen one gives the most effect for the least money. On the height map Daan saw a low line curving through the meadows, an old arm of the river that the model leaves out, and it looked like the pencil line of 1926 in Kees's father's notebook. Gert has been offered a price for his land. Kees is still at the care home in Zutphen after his fall, and Bas still sleeps in Willemien's front room.",
+   "cast": [
+    ["Ruben", "Lida's son, sells cheese at the market"],
+    ["Gert Wolters", "58, dairy farmer in the meadows across the IJssel from Zutphen"],
+    ["Marja Wolters", "56, Gert's wife, keeps the farm's books"],
+    ["Bas Wolters", "25, their son, works for an engineering firm"],
+    ["Clare", "a furniture maker from Cork, runs Werkplaats Vos with Joost"],
+    ["Annemiek Hoekstra", "project leader at the water board"]
+   ],
+   "gloss": [
+    {"x": "melken (melkte, gemolken)", "en": "to milk"},
+    {"x": "trots", "en": "proud"},
+    {"x": "het handschrift", "en": "handwriting"},
+    {"x": "inschenken (schonk in)", "en": "to pour (a drink)"},
+    {"x": "bijdraaien (draait bij)", "en": "to come round"},
+    {"x": "bijhouden (houdt bij)", "en": "here: to keep (the books)"},
+    {"x": "afvallen (viel af)", "en": "here: to be dropped, to drop out"},
+    {"x": "openslaan (sloeg open)", "en": "to open (a book, a file)"}
+   ],
+   "paras": [
+    [
+     {"x": "Op zondag 16 januari reed Ruben met een hele kaas achter in zijn bus naar de boerderij van Gert Wolters.", "en": "On Sunday 16 January Ruben drove out to Gert Wolters's farm with a whole cheese in the back of his van."},
+     {"x": "Zijn kaas wordt al twintig jaar gemaakt van de melk van Gerts koeien, bij een kleine kaasmakerij aan de andere kant van Zutphen.", "en": "For twenty years his cheese has been made from the milk of Gert's cows, at a small cheese dairy on the other side of Zutphen."},
+     {"x": "Als de boerderij zou verdwijnen, zou ook de smaak verdwijnen die zijn klanten elke zaterdag op de markt kopen.", "en": "If the farm were to go, the taste his customers buy at the market every Saturday would go too."},
+     {"x": "Daar wilde Ruben over praten, voordat iemand anders een besluit nam.", "en": "Ruben wanted to talk about that before anyone else took a decision."}
+    ],
+    [
+     {"x": "Gert liep met hem door de stal.", "en": "Gert walked him round the cowshed."},
+     {"x": "Er stonden honderd koeien, vertelde hij, en elke koe ging zelf naar de melkrobot als ze dat wilde.", "en": "There were a hundred cows, he said, and each cow went to the milking robot by herself whenever she wanted."},
+     {"x": "Zijn opa melkte nog met de hand, zijn vader had veertig koeien, en hij was de vierde generatie op dit bedrijf.", "en": "His grandfather still milked by hand, his father had forty cows, and he was the fourth generation on this farm."},
+     {"x": "Hij zei het zacht, maar Ruben hoorde hoe trots hij was.", "en": "He said it quietly, but Ruben heard how proud he was."}
+    ],
+    [
+     {"x": "Daarna gingen ze in de keuken zitten.", "en": "Then they sat down in the kitchen."},
+     {"x": "Marja, die de boeken van het bedrijf bijhoudt, legde de cijfers van het afgelopen jaar op tafel.", "en": "Marja, who keeps the farm's books, put the figures for the past year on the table."},
+     {"x": "De melkprijs schommelt, de kosten worden elk jaar hoger, en de marges zijn klein.", "en": "The milk price fluctuates, the costs get higher every year, and the margins are small."},
+     {"x": "Gert zei dat ze niet zoveel koeien meer konden houden als het waterschap een deel van het land kocht, en dat het bedrijf dan te klein werd om van te leven.", "en": "Gert said that they couldn't keep as many cows any more if the water board bought part of the land, and that the farm would then be too small to live from."},
+     {"x": "Ruben zei dat hij een andere boer zou zoeken als het moest, maar dat hij dat liever niet deed.", "en": "Ruben said he would look for another farmer if he had to, but that he would rather not."},
+     {"x": "Jouw melk speelt een grote rol bij de smaak, zei hij. Dat proeven mijn klanten echt.", "en": "Your milk plays a big part in the taste, he said. My customers really taste that."}
+    ],
+    [
+     {"x": "Toen kwam Clare binnen, met een map onder haar arm.", "en": "Then Clare came in, with a folder under her arm."},
+     {"x": "Kees had haar gevraagd om twee dingen naar de boerderij te brengen: een kopie van een bladzijde uit zijn orderboek van 1966, en de tekening van de kast die hij voor de bruiloft van Gerts ouders had gemaakt.", "en": "Kees had asked her to bring two things to the farm: a copy of a page from his order book of 1966, and the drawing of the cabinet he had made for Gert's parents' wedding."},
+     {"x": "Onder de tekening stond in het kleine handschrift van Kees: eiken, voor Wolters, met de nerf mee.", "en": "Under the drawing, in Kees's small handwriting, it said: oak, for Wolters, with the grain."},
+     {"x": "Gert keek er lang naar, en Marja legde haar hand op zijn arm.", "en": "Gert looked at it for a long time, and Marja put her hand on his arm."},
+     {"x": "Toen schonk hij koffie voor Clare in en zei: zeg maar je, dat doet iedereen hier, en je komt vaak genoeg.", "en": "Then he poured Clare a coffee and said: you might as well say je, everyone here does, and you come often enough."},
+     {"x": "Clare lachte en zei dat ze dat op prijs stelde.", "en": "Clare laughed and said she appreciated that."}
+    ],
+    [
+     {"x": "Marja wachtte tot iedereen koffie had.", "en": "Marja waited until everyone had coffee."},
+     {"x": "Toen vertelde ze dat Bas donderdag had gebeld.", "en": "Then she told them that Bas had phoned on Thursday."},
+     {"x": "Na twee jaar met tijdelijke contracten bij het ingenieursbureau kreeg hij een vaste baan bij het waterschap aangeboden.", "en": "After two years of temporary contracts at the engineering firm he had been offered a permanent job at the water board."},
+     {"x": "Hij kon op 1 februari beginnen.", "en": "He could start on 1 February."},
+     {"x": "Het werd heel stil in de keuken, en Gert zei een hele minuut niets.", "en": "It went very quiet in the kitchen, and Gert said nothing for a whole minute."},
+     {"x": "Toen zei hij dat zijn zoon mocht werken voor wie hij wilde, maar niet aan zijn tafel.", "en": "Then he said that his son could work for whoever he liked, but not at his table."}
+    ],
+    [
+     {"x": "Ruben stond op om de kaas in de koelkast te leggen, en Clare liep met hem mee naar buiten.", "en": "Ruben got up to put the cheese in the fridge, and Clare walked outside with him."},
+     {"x": "Bij de bus zei Ruben zacht dat Gert het zijn zoon kwalijk nam, maar niet echt.", "en": "By the van Ruben said quietly that Gert held it against his son, but not really."},
+     {"x": "Hij is bang dat er na hem niemand meer op deze boerderij woont.", "en": "He's afraid that after him nobody will live on this farm any more."},
+     {"x": "Clare vroeg: en jij?", "en": "Clare asked: and you?"},
+     {"x": "Ik ben bang dat er niemand meer melk voor mijn kaas heeft, zei Ruben. Maar dat zeg ik niet aan zijn tafel.", "en": "I'm afraid nobody will have milk for my cheese any more, said Ruben. But I don't say that at his table."}
+    ],
+    [
+     {"x": "Die avond belde Marja haar zoon.", "en": "That evening Marja phoned her son."},
+     {"x": "Later vertelde Bas aan Clare wat zijn moeder had gezegd: neem die baan, je vader draait wel bij.", "en": "Later Bas told Clare what his mother had said: take that job, your father will come round."},
+     {"x": "Diezelfde nacht hakte Bas de knoop door.", "en": "That same night Bas made the final decision."}
+    ],
+    [
+     {"x": "Op dinsdag 1 februari begon hij bij het waterschap.", "en": "On Tuesday 1 February he started at the water board."},
+     {"x": "Annemiek gaf hem een hand, een bureau bij het raam en een dikke map.", "en": "Annemiek gave him a handshake, a desk by the window and a thick folder."},
+     {"x": "Lees dit eerst maar, zei ze. Dit zijn de routes die al vóór het onderzoek zijn afgevallen.", "en": "Read this first, she said. These are the routes that were dropped before the study."},
+     {"x": "Bas sloeg de map open.", "en": "Bas opened the folder."},
+     {"x": "Op de eerste kaart liep een lage lijn door de weilanden, in een bocht die hij kende.", "en": "On the first map a low line ran through the meadows, in a bend he knew."}
+    ]
+   ],
+   "questions": [
+    {"q": "Waarom reed Ruben naar de boerderij?", "en": "Why did Ruben drive to the farm?", "options": ["Hij moest kaas bezorgen bij Marja.", "Hij maakt zich zorgen om zijn kaas.", "Hij wilde het land van Gert kopen voor zijn bedrijf."], "optionsEn": ["He had to deliver cheese to Marja.", "He's worried about his cheese.", "He wanted to buy Gert's land for his business."], "answer": 1},
+    {"q": "Hoeveel koeien had de vader van Gert?", "en": "How many cows did Gert's father have?", "options": ["veertig", "honderd", "twintig"], "optionsEn": ["forty", "a hundred", "twenty"], "answer": 0},
+    {"q": "Waarom zou het bedrijf te klein kunnen worden?", "en": "Why might the farm become too small?", "options": ["omdat Gert met pensioen wil en minder koeien wil houden", "omdat er minder land overblijft", "omdat Bas het bedrijf niet wil overnemen"], "optionsEn": ["because Gert wants to retire and keep fewer cows", "because less land will be left", "because Bas doesn't want to take over the farm"], "answer": 1},
+    {"q": "Wat bracht Clare mee?", "en": "What did Clare bring?", "options": ["een kaas van Ruben voor in de koelkast", "een brief van het waterschap voor Gert", "papieren van Kees over de kast"], "optionsEn": ["a cheese from Ruben for the fridge", "a letter from the water board for Gert", "papers from Kees about the cabinet"], "answer": 2},
+    {"q": "Wat bood Gert aan Clare aan?", "en": "What did Gert offer Clare?", "options": ["een rondleiding door de stal", "een baan op de boerderij", "dat ze voortaan je zegt"], "optionsEn": ["a tour of the cowshed", "a job on the farm", "that she says je from now on"], "answer": 2},
+    {"q": "Wat voor contracten heeft Bas bij het ingenieursbureau gehad?", "en": "What kind of contracts has Bas had at the engineering firm?", "options": ["twee jaar tijdelijke contracten", "al jaren een vast contract", "een nulurencontract via een uitzendbureau"], "optionsEn": ["two years of temporary contracts", "a permanent contract for years", "a zero-hours contract through a temp agency"], "answer": 0},
+    {"q": "Hoe reageerde Gert op het nieuws?", "en": "How did Gert react to the news?", "options": ["Hij was meteen heel blij voor zijn zoon.", "Hij zei lang niets en werd toen boos.", "Hij belde Bas meteen om hem te feliciteren."], "optionsEn": ["He was very pleased for his son at once.", "He said nothing for a long time and then got angry.", "He phoned Bas at once to congratulate him."], "answer": 1},
+    {"q": "Wat denkt Ruben over Gert?", "en": "What does Ruben think about Gert?", "options": ["Gert is vooral bang voor de toekomst.", "Gert wil nooit meer met zijn zoon Bas praten.", "Gert wil de boerderij zo snel mogelijk verkopen."], "optionsEn": ["Gert is mainly afraid of the future.", "Gert never wants to talk to his son Bas again.", "Gert wants to sell the farm as soon as possible."], "answer": 0},
+    {"q": "Wat kreeg Bas van Annemiek op zijn eerste werkdag?", "en": "What did Bas get from Annemiek on his first working day?", "options": ["een kaart van de nieuwe dijk bij Zutphen en Deventer", "een map met afgevallen routes", "een vast contract en een sleutel van het kantoor"], "optionsEn": ["a map of the new dyke near Zutphen and Deventer", "a folder of dropped routes", "a permanent contract and a key to the office"], "answer": 1}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-09-t1",
+   "title": "A vacancy at the water board",
+   "band": "B2",
+   "gloss": [
+    {"x": "de waterveiligheid", "en": "flood safety"},
+    {"x": "droge voeten houden", "en": "to keep your feet dry (to stay safe from flooding)"},
+    {"x": "Rijkswaterstaat", "en": "the national agency for roads and waterways"},
+    {"x": "civiele techniek", "en": "civil engineering"},
+    {"x": "vergelijkbaar", "en": "comparable, similar"},
+    {"x": "universitair", "en": "university (as an adjective)"},
+    {"x": "helder", "en": "clear"},
+    {"x": "deels", "en": "partly"},
+    {"x": "de ontwikkeling", "en": "development"}
+   ],
+   "paras": [
+    [
+     {"x": "Vacature", "en": "Vacancy"},
+     {"x": "Adviseur waterveiligheid (rivieren), 36 uur per week", "en": "Adviser on flood safety (rivers), 36 hours a week"}
+    ],
+    [
+     {"x": "Wie zijn wij?", "en": "Who are we?"},
+     {"x": "Ons waterschap zorgt ervoor dat de mensen in ons gebied droge voeten houden en schoon water hebben.", "en": "Our water board makes sure that the people in our area keep their feet dry and have clean water."},
+     {"x": "We werken aan sterke dijken, schone rivieren en genoeg water in droge zomers.", "en": "We work on strong dykes, clean rivers and enough water in dry summers."},
+     {"x": "De komende jaren is er langs de IJssel veel werk te doen.", "en": "In the coming years there's a lot of work to be done along the IJssel."}
+    ],
+    [
+     {"x": "Wat ga je doen?", "en": "What will you do?"},
+     {"x": "Als adviseur maak je berekeningen met riviermodellen en schrijf je adviezen voor het bestuur.", "en": "As an adviser you do calculations with river models and write advice for the board."},
+     {"x": "Je werkt mee aan het plan voor een nevengeul bij Zutphen, en je besteedt aandacht aan de gevolgen voor bewoners, boeren en natuur.", "en": "You help with the plan for a side channel near Zutphen, and you pay attention to the effects on residents, farmers and nature."},
+     {"x": "Je hebt veel contact met gemeenten, de provincie en Rijkswaterstaat.", "en": "You have a lot of contact with councils, the province and Rijkswaterstaat."},
+     {"x": "Ook leg je op informatieavonden aan bewoners uit wat de plannen zijn.", "en": "You also explain the plans to residents at information evenings."},
+     {"x": "Daarbij werk je samen met een team van acht collega's.", "en": "In this you work together with a team of eight colleagues."}
+    ],
+    [
+     {"x": "Wat vragen wij?", "en": "What do we ask?"},
+     {"x": "Je hebt een afgeronde opleiding in waterbeheer, civiele techniek of iets vergelijkbaars, op hbo- of universitair niveau.", "en": "You have completed a degree in water management, civil engineering or something similar, at a university of applied sciences or a university."},
+     {"x": "Je hebt minstens twee jaar ervaring met riviermodellen.", "en": "You have at least two years' experience with river models."},
+     {"x": "Je kunt ingewikkelde cijfers helder uitleggen, op papier en in een zaal vol mensen.", "en": "You can explain complicated figures clearly, on paper and in a hall full of people."},
+     {"x": "Je houdt rekening met verschillende belangen, en je blijft rustig als het spannend wordt.", "en": "You take different interests into account, and you stay calm when things get tense."}
+    ],
+    [
+     {"x": "Wat bieden wij?", "en": "What do we offer?"},
+     {"x": "Je krijgt meteen een vast dienstverband, met een proeftijd van twee maanden.", "en": "You get a permanent post straight away, with a probation period of two months."},
+     {"x": "Het salaris is maximaal €5.400 bruto per maand, afhankelijk van je ervaring.", "en": "The salary is at most €5,400 gross a month, depending on your experience."},
+     {"x": "Je werktijden zijn flexibel, en je kunt deels thuis werken.", "en": "Your working hours are flexible, and you can partly work from home."},
+     {"x": "Wij investeren in je ontwikkeling: er is elk jaar een budget voor scholing en cursussen.", "en": "We invest in your development: there's a budget every year for training and courses."}
+    ],
+    [
+     {"x": "Interesse?", "en": "Interested?"},
+     {"x": "Stuur je brief en je cv vóór maandag 3 januari 2028 via onze website.", "en": "Send your letter and your CV via our website before Monday 3 January 2028."},
+     {"x": "De gesprekken zijn in de week van 10 januari.", "en": "The interviews are in the week of 10 January."},
+     {"x": "Wil je eerst meer weten? Neem dan contact op met Annemiek Hoekstra, projectleider.", "en": "Would you like to know more first? Then get in touch with Annemiek Hoekstra, project leader."},
+     {"x": "Wij stellen het op prijs als je in je brief vertelt waarom je juist bij ons wilt werken.", "en": "We would appreciate it if you said in your letter why you want to work for us in particular."}
+    ]
+   ],
+   "questions": [
+    {"q": "Hoeveel uur per week is de baan?", "en": "How many hours a week is the job?", "options": ["36 uur", "32 uur", "40 uur"], "optionsEn": ["36 hours", "32 hours", "40 hours"], "answer": 0},
+    {"q": "Wat doet de adviseur onder andere?", "en": "What, among other things, does the adviser do?", "options": ["Hij graaft zelf de nevengeul.", "Hij rekent met riviermodellen.", "Hij beslist over de plannen voor de IJssel."], "optionsEn": ["He digs the side channel himself.", "He calculates with river models.", "He decides on the plans for the IJssel."], "answer": 1},
+    {"q": "Met wie heeft de adviseur veel contact?", "en": "Who does the adviser have a lot of contact with?", "options": ["met gemeenten, de provincie en Rijkswaterstaat", "vooral met waterschappen in het buitenland, zoals in Duitsland", "alleen met de collega's van het eigen team"], "optionsEn": ["with councils, the province and Rijkswaterstaat", "mainly with water boards abroad, as in Germany", "only with the colleagues in his own team"], "answer": 0},
+    {"q": "Hoeveel ervaring met riviermodellen moet je hebben?", "en": "How much experience with river models do you need?", "options": ["geen, je leert het op het werk", "minstens twee jaar", "minstens vijf jaar"], "optionsEn": ["none, you learn it at work", "at least two years", "at least five years"], "answer": 1},
+    {"q": "Wat voor contract krijg je?", "en": "What kind of contract do you get?", "options": ["een contract voor een jaar", "een nulurencontract voor drie maanden", "meteen een vast dienstverband"], "optionsEn": ["a contract for a year", "a zero-hours contract for three months", "a permanent post straight away"], "answer": 2},
+    {"q": "Wat staat er over het salaris?", "en": "What does it say about the salary?", "options": ["Het is voor iedereen precies even hoog.", "Het hangt af van je ervaring.", "Het wordt pas na een jaar bekendgemaakt."], "optionsEn": ["It's exactly the same for everyone.", "It depends on your experience.", "It will only be announced after a year."], "answer": 1},
+    {"q": "Waarin investeert het waterschap?", "en": "What does the water board invest in?", "options": ["in nieuwe computers voor thuiswerkers", "in een nieuw kantoor in Zutphen", "in scholing van het personeel"], "optionsEn": ["in new computers for people working at home", "in a new office in Zutphen", "in training for the staff"], "answer": 2},
+    {"q": "Wat stelt het waterschap op prijs?", "en": "What does the water board appreciate?", "options": ["dat je zegt waarom je juist daar wilt werken", "dat je brief niet langer is dan één enkele bladzijde", "dat je een foto van jezelf meestuurt"], "optionsEn": ["that you say why you want to work there in particular", "that your letter is no longer than a single page", "that you send a photo of yourself"], "answer": 0}
+   ]
+  },
+  {
+   "id": "b2-09-t2",
+   "title": "From the weekend paper: always temporary",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {"id": "A", "para": 2, "at": 2},
+    {"id": "B", "para": 4, "at": 3},
+    {"id": "C", "para": 6, "at": 0}
+   ],
+   "gloss": [
+    {"x": "de reeks", "en": "series, string"},
+    {"x": "het magazijn (magazijnen)", "en": "warehouse"},
+    {"x": "ontslaan (ontsloeg, ontslagen)", "en": "to dismiss, to sack"},
+    {"x": "verpakken", "en": "to pack"},
+    {"x": "inzetten (zette in)", "en": "here: to put to work"},
+    {"x": "de verplichting", "en": "obligation"},
+    {"x": "eindeloos", "en": "endlessly"},
+    {"x": "het aanbod", "en": "offer"},
+    {"x": "de econoom (economen)", "en": "economist"},
+    {"x": "de macht", "en": "power"},
+    {"x": "de directie", "en": "management, the directors"},
+    {"x": "de gedachte", "en": "idea, thinking"}
+   ],
+   "paras": [
+    [
+     {"x": "Iris de Wit is achtentwintig en heeft in zes jaar voor negen werkgevers gewerkt.", "en": "Iris de Wit is twenty-eight and has worked for nine employers in six years."},
+     {"x": "Ze werkte via uitzendbureaus in magazijnen, als oproepkracht in een hotel en nu met een reeks tijdelijke contracten bij een webwinkel.", "en": "She worked through temp agencies in warehouses, as an on-call worker in a hotel, and now on a string of temporary contracts at an online shop."},
+     {"x": "Ik ben nooit ontslagen, zegt ze. Mijn contract werd gewoon niet verlengd.", "en": "I've never been sacked, she says. My contract just wasn't renewed."},
+     {"x": "Elke keer begon ze opnieuw: nieuwe collega's, nieuwe regels, en weer onderaan de lijst als er minder werk was.", "en": "Each time she started again: new colleagues, new rules, and back at the bottom of the list when there was less work."},
+     {"x": "Iris is geen uitzondering.", "en": "Iris is no exception."},
+     {"x": "De meeste werknemers onder de vijfentwintig hebben geen vast contract, en ook daarboven werken veel mensen jarenlang op tijdelijke basis.", "en": "Most employees under twenty-five don't have a permanent contract, and above that age, too, many people work on a temporary basis for years."},
+     {"x": "Sommigen kiezen daar zelf voor, omdat ze vrij willen zijn.", "en": "Some choose it themselves, because they want to be free."},
+     {"x": "Maar veel anderen, zoals Iris, zouden liever vandaag dan morgen een vast contract tekenen.", "en": "But many others, like Iris, would sign a permanent contract today rather than tomorrow."}
+    ],
+    [
+     {"x": "Waarom krijgen mensen als Iris geen vast contract?", "en": "Why don't people like Iris get a permanent contract?"},
+     {"x": "Bert Jansen heeft een bedrijf met veertig medewerkers dat groente verpakt voor supermarkten.", "en": "Bert Jansen has a company with forty employees that packs vegetables for supermarkets."},
+     {"x": "In de zomer hebben we twee keer zoveel mensen nodig als in de winter, zegt Jansen. Met alleen vaste krachten kan ik dat niet betalen.", "en": "In summer we need twice as many people as in winter, says Jansen. With only permanent staff I can't pay for that."},
+     {"x": "Bovendien houdt hij rekening met slechte jaren: als een grote afnemer vertrekt, moet hij snel minder mensen kunnen inzetten.", "en": "Besides, he takes bad years into account: if a big customer leaves, he must be able to put fewer people to work quickly."},
+     {"x": "Een vast contract is voor een werkgever een grote verplichting, want wie een vaste medewerker wil ontslaan, heeft daar een goede reden voor nodig.", "en": "A permanent contract is a big obligation for an employer, because anyone who wants to dismiss a permanent employee needs a good reason for it."}
+    ],
+    [
+     {"x": "De wet stelt wel grenzen.", "en": "The law does set limits."},
+     {"x": "Een werkgever mag iemand niet eindeloos tijdelijke contracten geven: wie meer dan drie contracten heeft gehad, of langer dan drie jaar tijdelijk heeft gewerkt, krijgt automatisch een vast contract.", "en": "An employer may not give someone temporary contracts endlessly: anyone who has had more than three contracts, or has worked on a temporary basis for longer than three years, automatically gets a permanent contract."},
+     {"x": "In de praktijk stoppen veel werkgevers vlak voor die grens.", "en": "In practice many employers stop just before that limit."},
+     {"x": "Ze laten de werknemer dan gaan, en soms mag hij na een tijd weer terugkomen.", "en": "They then let the employee go, and sometimes he's allowed to come back after a while."},
+     {"x": "Voor oproepkrachten geldt dat de werkgever na een jaar een contract met een vast aantal uren moet aanbieden.", "en": "For on-call workers, the rule is that after a year the employer must offer a contract with a fixed number of hours."},
+     {"x": "Of iedereen dat aanbod ook krijgt, is de vraag.", "en": "Whether everyone actually gets that offer is another matter."}
+    ],
+    [
+     {"x": "Volgens econoom Hanna Visser is er in veel sectoren een groot tekort aan mensen, vooral in de zorg, het onderwijs en de techniek.", "en": "According to the economist Hanna Visser, there is a big shortage of people in many sectors, especially in care, education and technology."},
+     {"x": "Dat komt voor een groot deel door de vergrijzing, zegt ze. Elk jaar gaan er veel mensen met pensioen, en er komen minder jongeren bij dan er ouderen vertrekken.", "en": "That's largely because of the ageing population, she says. Every year many people retire, and fewer young people come in than older people leave."},
+     {"x": "In een krappe markt hebben werknemers meer macht: wie goed is, kan kiezen.", "en": "In a tight market employees have more power: anyone who is good can choose."},
+     {"x": "Visser ziet daar een duidelijke reden voor.", "en": "Visser sees a clear reason for that."},
+     {"x": "Werkgevers zijn bang voor een nieuwe recessie, en met flexibele contracten kunnen ze snel minder mensen inzetten als het slechter gaat.", "en": "Employers are afraid of a new recession, and with flexible contracts they can quickly put fewer people to work when things get worse."}
+    ],
+    [
+     {"x": "Voor Iris heeft een tijdelijk contract ook gevolgen buiten haar werk.", "en": "For Iris a temporary contract also has consequences outside her work."},
+     {"x": "Ze woont met haar vriend in een kleine huurwoning en wil graag een huis kopen.", "en": "She lives with her boyfriend in a small rented home and would like to buy a house."},
+     {"x": "Samen verdienen ze genoeg, en elke maand gaat er veel geld naar de huur.", "en": "Together they earn enough, and every month a lot of money goes on the rent."},
+     {"x": "Maar met een tijdelijk contract is een hypotheek moeilijker te krijgen, want de bank wil weten of je over een jaar nog inkomen hebt.", "en": "But with a temporary contract a mortgage is harder to get, because the bank wants to know whether you'll still have an income in a year's time."},
+     {"x": "Soms helpt een verklaring van de werkgever dat het contract waarschijnlijk wordt verlengd, maar niet elke werkgever wil die geven.", "en": "Sometimes a statement from the employer that the contract will probably be renewed helps, but not every employer is willing to give one."},
+     {"x": "Ik werk net zo hard als mijn collega's met een vast contract, zegt Iris. Maar ik kom voor bijna niets in aanmerking.", "en": "I work just as hard as my colleagues with a permanent contract, says Iris. But I'm eligible for almost nothing."}
+    ],
+    [
+     {"x": "Haar leidinggevende is tevreden en heeft het onderwerp al twee keer ter sprake gebracht bij de directie.", "en": "Her manager is satisfied and has already brought the subject up twice with the management."},
+     {"x": "Een besluit is er nog niet.", "en": "There's no decision yet."},
+     {"x": "Haar leidinggevende zou haar niet graag zien vertrekken.", "en": "Her manager wouldn't like to see her leave."},
+     {"x": "Intussen kijkt Iris ook naar vacatures in de zorg, waar ze meteen een vast contract kan krijgen.", "en": "Meanwhile Iris is also looking at vacancies in care, where she can get a permanent contract straight away."},
+     {"x": "Ik heb geen opleiding in de zorg, zegt ze, maar ze bieden zelfs scholing aan. Misschien moet ik de knoop maar doorhakken.", "en": "I have no training in care, she says, but they even offer training. Maybe I should just make the decision."}
+    ],
+    [
+     {"x": "Een krappe arbeidsmarkt zou goed nieuws moeten zijn voor jongeren als Iris.", "en": "A tight labour market ought to be good news for young people like Iris."},
+     {"x": "Werkgevers die geen mensen kunnen vinden, zullen hun werknemers beter moeten behandelen, zo is de gedachte.", "en": "Employers who can't find people will have to treat their employees better, so the thinking goes."},
+     {"x": "Maar zolang een tijdelijk contract voor een werkgever minder risico betekent, verdwijnt dat contract niet zomaar.", "en": "But as long as a temporary contract means less risk for an employer, that contract won't simply disappear."},
+     {"x": "De krapte heeft Iris in elk geval nog geen huis opgeleverd.", "en": "In any case, the shortage hasn't got Iris a house yet."},
+     {"x": "En niemand weet hoe lang hij duurt.", "en": "And nobody knows how long it will last."}
+    ]
+   ],
+   "questions": [
+    {"q": "In welke alinea legt een werkgever uit waarom hij tijdelijke contracten geeft?", "en": "In which paragraph does an employer explain why he gives temporary contracts?", "options": ["Alinea 1", "Alinea 2", "Alinea 4", "Alinea 6"], "optionsEn": ["Paragraph 1", "Paragraph 2", "Paragraph 4", "Paragraph 6"], "answer": 1},
+    {"q": "In welke alinea staat wat de wet zegt over tijdelijke contracten?", "en": "In which paragraph does it say what the law says about temporary contracts?", "options": ["Alinea 5", "Alinea 7", "Alinea 2", "Alinea 3"], "optionsEn": ["Paragraph 5", "Paragraph 7", "Paragraph 2", "Paragraph 3"], "answer": 3},
+    {"q": "In welke alinea staat waarom een tijdelijk contract een probleem is als je een huis wilt kopen?", "en": "In which paragraph does it say why a temporary contract is a problem if you want to buy a house?", "options": ["Alinea 5", "Alinea 3", "Alinea 6", "Alinea 1"], "optionsEn": ["Paragraph 5", "Paragraph 3", "Paragraph 6", "Paragraph 1"], "answer": 0},
+    {"q": "Welke zin past op plek A?", "en": "Which sentence fits in gap A?", "options": ["Toch hebben nog steeds veel jongeren geen vast contract.", "Hij legt uit dat het werk in zijn bedrijf per seizoen sterk verschilt.", "In Duitsland hebben werknemers geen wettelijk recht op vakantiegeld; veel van hen krijgen het wel via hun cao.", "Na twee jaar bij dezelfde webwinkel hoopt Iris nu op een vast contract."], "optionsEn": ["Yet many young people still don't have a permanent contract.", "He explains that the work in his company varies a great deal from season to season.", "In Germany employees have no legal right to holiday pay; many of them do get it through their collective agreement.", "After two years at the same online shop, Iris is now hoping for a permanent contract."], "answer": 1},
+    {"q": "Welke zin past op plek B?", "en": "Which sentence fits in gap B?", "options": ["Hij legt uit dat het werk in zijn bedrijf per seizoen sterk verschilt.", "Toch hebben nog steeds veel jongeren geen vast contract.", "Na twee jaar bij dezelfde webwinkel hoopt Iris nu op een vast contract.", "In Duitsland hebben werknemers geen wettelijk recht op vakantiegeld; veel van hen krijgen het wel via hun cao."], "optionsEn": ["He explains that the work in his company varies a great deal from season to season.", "Yet many young people still don't have a permanent contract.", "After two years at the same online shop, Iris is now hoping for a permanent contract.", "In Germany employees have no legal right to holiday pay; many of them do get it through their collective agreement."], "answer": 1},
+    {"q": "Welke zin past op plek C?", "en": "Which sentence fits in gap C?", "options": ["In Duitsland hebben werknemers geen wettelijk recht op vakantiegeld; veel van hen krijgen het wel via hun cao.", "Hij legt uit dat het werk in zijn bedrijf per seizoen sterk verschilt.", "Toch hebben nog steeds veel jongeren geen vast contract.", "Na twee jaar bij dezelfde webwinkel hoopt Iris nu op een vast contract."], "optionsEn": ["In Germany employees have no legal right to holiday pay; many of them do get it through their collective agreement.", "He explains that the work in his company varies a great deal from season to season.", "Yet many young people still don't have a permanent contract.", "After two years at the same online shop, Iris is now hoping for a permanent contract."], "answer": 3},
+    {"q": "Wanneer krijgt een werknemer volgens de wet automatisch een vast contract?", "en": "According to the law, when does an employee automatically get a permanent contract?", "options": ["na meer dan drie contracten of drie jaar", "zodra hij een jaar als oproepkracht heeft gewerkt", "als zijn leidinggevende tevreden is over zijn werk"], "optionsEn": ["after more than three contracts or three years", "as soon as he has worked as an on-call worker for a year", "if his manager is satisfied with his work"], "answer": 0},
+    {"q": "Wat wil de schrijver vooral laten zien?", "en": "What does the writer mainly want to show?", "options": ["dat werkgevers in Nederland slecht met hun personeel omgaan", "hoe het is om jarenlang tijdelijk te werken", "dat jongeren beter in de zorg kunnen gaan werken dan in een magazijn"], "optionsEn": ["that employers in the Netherlands treat their staff badly", "what it's like to work on temporary contracts for years", "that young people would do better to work in care than in a warehouse"], "answer": 1},
+    {"q": "Wat denkt de schrijver over de krapte op de arbeidsmarkt?", "en": "What does the writer think about the shortage on the labour market?", "options": ["Dat die binnen een paar jaar alle problemen van jonge werknemers oplost.", "Dat die alleen niet genoeg zekerheid geeft.", "Dat die vooral slecht is voor werkgevers die groente verpakken."], "optionsEn": ["That it will solve all young workers' problems within a few years.", "That it doesn't give enough security on its own.", "That it is mainly bad for employers who pack vegetables."], "answer": 1},
+    {"q": "Welk woord uit de tekst betekent: een contract langer laten duren?", "en": "Which word in the text means: to make a contract last longer?", "options": ["ontslaan", "inzetten", "verlengen", "aanbieden"], "optionsEn": ["to dismiss", "to put to work", "to extend", "to offer"], "answer": 2}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-09-h1",
+   "title": "Round the kitchen table",
+   "band": "B2",
+   "kind": "discussion",
+   "once": true,
+   "speakersNote": "Ruben, Gert and Marja at the kitchen table on the farm, before Clare arrives",
+   "gloss": [
+    {"x": "weten waar je aan toe bent", "en": "to know where you stand"},
+    {"x": "omhoog", "en": "up"},
+    {"x": "omlaag", "en": "down"},
+    {"x": "de hectare (hectares)", "en": "hectare"},
+    {"x": "iemand een plezier doen", "en": "to do someone a favour, to please someone"},
+    {"x": "aan iemand liggen", "en": "to be up to someone"}
+   ],
+   "paras": [
+    [
+     {"x": "Gert, ik zal eerlijk zijn. Ik kom niet alleen voor de koffie.", "en": "Gert, I'll be honest. I haven't only come for the coffee.", "s": "Ruben"},
+     {"x": "Dat dacht ik al. Je kaas ligt nog in de bus, toch?", "en": "I thought as much. Your cheese is still in the van, isn't it?", "s": "Gert"},
+     {"x": "Ja, een hele. Maar ik wil weten waar ik aan toe ben. Als het waterschap jullie land koopt, wat gebeurt er dan met de melk?", "en": "Yes, a whole one. But I want to know where I stand. If the water board buys your land, what happens to the milk?", "s": "Ruben"},
+     {"x": "Dat weet ik niet. Er is nog geen besluit genomen. Het bestuur beslist in het voorjaar.", "en": "I don't know. No decision has been taken yet. The board decides in the spring.", "s": "Gert"}
+    ],
+    [
+     {"x": "Maar we moeten er wel rekening mee houden. Ik heb de cijfers hier.", "en": "But we do have to take it into account. I've got the figures here.", "s": "Marja"},
+     {"x": "De melkprijs is het afgelopen jaar drie keer flink veranderd, eerst omhoog en toen weer omlaag. We maken nog winst, maar de marge is klein.", "en": "The milk price changed sharply three times last year, first up and then down again. We're still making a profit, but the margin is small.", "s": "Marja"},
+     {"x": "Als we twintig hectare kwijtraken, kunnen we dertig koeien minder houden. Dan blijft er bijna niets over.", "en": "If we lose twenty hectares, we can keep thirty cows fewer. Then there's almost nothing left over.", "s": "Marja"},
+     {"x": "En de pachtgrond?", "en": "And the leased land?", "s": "Ruben"},
+     {"x": "Die is niet van ons. Als het waterschap die ook wil hebben, wordt het nog moeilijker.", "en": "That isn't ours. If the water board wants that too, it gets even harder.", "s": "Gert"}
+    ],
+    [
+     {"x": "Kijk, jullie melk speelt een grote rol bij mijn kaas. Ik verkoop hem al twintig jaar, en mijn klanten proeven het verschil.", "en": "Look, your milk plays a big part in my cheese. I've been selling it for twenty years, and my customers taste the difference.", "s": "Ruben"},
+     {"x": "Dat zeg je om mij een plezier te doen.", "en": "You're saying that to please me.", "s": "Gert"},
+     {"x": "Nee, dat zeg ik omdat het waar is. Als het moet, zoek ik een andere boer. Maar ik doe het liever niet.", "en": "No, I'm saying it because it's true. If I have to, I'll look for another farmer. But I'd rather not.", "s": "Ruben"},
+     {"x": "Een andere boer. Er zijn er hier nog maar drie over. Toen mijn vader begon, waren het er twintig.", "en": "Another farmer. There are only three left round here. When my father started, there were twenty.", "s": "Gert"}
+    ],
+    [
+     {"x": "En na jou, Gert? Wie neemt het bedrijf over?", "en": "And after you, Gert? Who takes over the farm?", "s": "Ruben"},
+     {"x": "Dat is een vraag voor een andere keer, Ruben.", "en": "That's a question for another time, Ruben.", "s": "Marja"},
+     {"x": "Bas heeft water gestudeerd, geen koeien. Hij heeft zijn eigen plannen.", "en": "Bas studied water, not cows. He has his own plans.", "s": "Gert"},
+     {"x": "Hij heeft het recht om zijn eigen keuze te maken, Gert.", "en": "He has the right to make his own choice, Gert.", "s": "Marja"},
+     {"x": "Dat zeg ik toch ook?", "en": "That's what I'm saying, isn't it?", "s": "Gert"},
+     {"x": "Ja. Op jouw manier.", "en": "Yes. In your way.", "s": "Marja"}
+    ],
+    [
+     {"x": "Ik neem het niemand kwalijk, hoor. Ik wil alleen weten of ik over vijf jaar nog kaas van jullie melk maak.", "en": "I don't hold it against anyone, mind. I just want to know whether I'll still be making cheese from your milk in five years.", "s": "Ruben"},
+     {"x": "Als het aan mij ligt, wel. Maar het ligt niet alleen aan mij.", "en": "If it's up to me, yes. But it isn't only up to me.", "s": "Gert"},
+     {"x": "Daar komt Clare aan, met de papieren van Kees. Ik zet nog een keer koffie.", "en": "Here comes Clare, with Kees's papers. I'll make another pot of coffee.", "s": "Marja"}
+    ]
+   ],
+   "questions": [
+    {"q": "Waarom is Ruben gekomen?", "en": "Why has Ruben come?", "options": ["om te horen wat er met de melk gebeurt", "om kaas te verkopen aan Gert en Marja", "om het land van Gert te kopen voor zijn bedrijf"], "optionsEn": ["to hear what will happen to the milk", "to sell cheese to Gert and Marja", "to buy Gert's land for his business"], "answer": 0},
+    {"q": "Heeft het bestuur al een besluit genomen?", "en": "Has the board taken a decision yet?", "options": ["Ja, in het najaar.", "Nee, dat gebeurt in het voorjaar.", "Ja, maar dat mag nog niemand weten van het bestuur."], "optionsEn": ["Yes, in the autumn.", "No, that happens in the spring.", "Yes, but the board won't let anyone know yet."], "answer": 1},
+    {"q": "Wat zegt Marja over de cijfers?", "en": "What does Marja say about the figures?", "options": ["Het bedrijf lijdt al jaren verlies.", "Er is winst, maar weinig.", "Het bedrijf verdient meer dan ooit."], "optionsEn": ["The farm has been making a loss for years.", "There's a profit, but a small one.", "The farm is earning more than ever."], "answer": 1},
+    {"q": "Wat gebeurt er als ze twintig hectare kwijtraken?", "en": "What happens if they lose twenty hectares?", "options": ["Ze kunnen minder koeien houden.", "Ze moeten de hele boerderij meteen verkopen.", "Ze krijgen meer pachtgrond terug van de eigenaar."], "optionsEn": ["They can keep fewer cows.", "They have to sell the whole farm at once.", "They get more leased land back from the owner."], "answer": 0},
+    {"q": "Waarom wil Ruben de melk van Gert houden?", "en": "Why does Ruben want to keep Gert's milk?", "options": ["Die is veel goedkoper dan de melk van andere boeren.", "Gert is zijn beste vriend uit het dorp.", "Zijn klanten proeven het verschil."], "optionsEn": ["It's much cheaper than other farmers' milk.", "Gert is his best friend from the village.", "His customers taste the difference."], "answer": 2},
+    {"q": "Hoeveel boeren waren er vroeger in de buurt?", "en": "How many farmers used to be round there?", "options": ["drie", "vijftig", "twintig"], "optionsEn": ["three", "fifty", "twenty"], "answer": 2},
+    {"q": "Waarom zegt Marja: dat is een vraag voor een andere keer?", "en": "Why does Marja say: that's a question for another time?", "options": ["Ze weet het antwoord echt niet.", "Ze wil nu nog niet over Bas praten.", "Ze vindt dat Ruben te lang blijft zitten."], "optionsEn": ["She really doesn't know the answer.", "She doesn't want to talk about Bas yet.", "She thinks Ruben is staying too long."], "answer": 1},
+    {"q": "Wat vindt Marja van de keuze van Bas?", "en": "What does Marja think about Bas's choice?", "options": ["Dat hij moet doen wat zijn vader wil.", "Dat hij beter boer kan worden dan adviseur.", "Dat hij die zelf mag maken."], "optionsEn": ["That he must do what his father wants.", "That he'd do better to be a farmer than an adviser.", "That he may make it himself."], "answer": 2}
+   ]
+  },
+  {
+   "id": "b2-09-h2",
+   "title": "The six o'clock news",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "the news on local radio, read by a newsreader",
+   "gloss": [
+    {"x": "vervullen (vervulde, vervuld)", "en": "to fill (a vacancy)"},
+    {"x": "de timmerman (timmerlieden)", "en": "carpenter"},
+    {"x": "de vervoerder", "en": "transport company"}
+   ],
+   "paras": [
+    [
+     {"x": "Het is zes uur. Hier is het nieuws.", "en": "It's six o'clock. Here is the news.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "In onze regio zijn minder mensen zonder werk dan een jaar geleden, volgens de cijfers die vandaag zijn gepubliceerd.", "en": "In our region fewer people are out of work than a year ago, according to the figures published today.", "s": "Nieuwslezer"},
+     {"x": "Vooral in de zorg en in de bouw is de krapte groot. Werkgevers kunnen daar honderden vacatures niet vervullen.", "en": "The shortage is greatest in care and building. Employers there can't fill hundreds of vacancies.", "s": "Nieuwslezer"},
+     {"x": "Ook in de techniek en het onderwijs zijn veel vacatures. Volgens de cijfers is ook het aantal jongeren zonder werk kleiner geworden.", "en": "There are also many vacancies in technology and education. According to the figures, the number of young people out of work has also fallen.", "s": "Nieuwslezer"},
+     {"x": "Een bouwbedrijf uit de regio zoekt al maanden tevergeefs timmerlieden. Goede mensen kosten geld, zegt de directeur. Dat weten wij ook.", "en": "A building firm in the region has been looking for carpenters in vain for months. Good people cost money, says the director. We know that too.", "s": "Nieuwslezer"},
+     {"x": "In de zorg wordt een beroep gedaan op mensen die al met pensioen zijn. Zij kunnen een paar uur per week terugkomen.", "en": "In care, people who have already retired are being called on. They can come back for a few hours a week.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "Een kaasmakerij in het rivierengebied opent zaterdag een nieuwe winkel bij de boerderij.", "en": "A cheese dairy in the river area is opening a new shop at the farm on Saturday.", "s": "Nieuwslezer"},
+     {"x": "De kaasmakerij werkt met melk van vier boerderijen in de buurt.", "en": "The cheese dairy works with milk from four farms nearby.", "s": "Nieuwslezer"},
+     {"x": "Het was een moeilijk jaar, laat de eigenaar weten. De melkprijs schommelde sterk, en de kosten van energie werden hoger.", "en": "It has been a difficult year, the owner says. The milk price fluctuated sharply, and energy costs went up.", "s": "Nieuwslezer"},
+     {"x": "Toch heeft het bedrijf besloten om te investeren. Klanten willen weten waar hun kaas vandaan komt, zegt de eigenaar, en in de winkel kunnen ze de koeien zien.", "en": "Still, the business has decided to invest. Customers want to know where their cheese comes from, says the owner, and in the shop they can see the cows.", "s": "Nieuwslezer"},
+     {"x": "De winkel gaat zaterdag om tien uur open. Bezoekers kunnen er gratis kaas proeven.", "en": "The shop opens at ten on Saturday. Visitors can taste cheese there for free.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "Tussen Zutphen en Deventer rijden komend weekend geen treinen, meldt de vervoerder.", "en": "No trains will run between Zutphen and Deventer next weekend, the transport company reports.", "s": "Nieuwslezer"},
+     {"x": "Er wordt gewerkt aan het spoor en aan een brug.", "en": "Work is being done on the track and on a bridge.", "s": "Nieuwslezer"},
+     {"x": "Van vrijdagavond tien uur tot maandagochtend vijf uur rijden er bussen in plaats van treinen.", "en": "From ten on Friday evening until five on Monday morning, buses will run instead of trains.", "s": "Nieuwslezer"},
+     {"x": "De bussen stoppen in alle dorpen langs de route. Fietsen kunnen niet mee in de bus.", "en": "The buses stop in every village along the route. Bicycles can't be taken on the bus.", "s": "Nieuwslezer"},
+     {"x": "Reizigers die niet met de bus kunnen reizen, kunnen bij de vervoerder een taxi aanvragen.", "en": "Travellers who can't travel by bus can ask the transport company for a taxi.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "Dan het weer. Morgen is het droog, maar koud, met in de ochtend kans op mist. In de middag schijnt af en toe de zon, en het wordt ongeveer vier graden.", "en": "And now the weather. Tomorrow will be dry but cold, with a chance of fog in the morning. In the afternoon the sun will come out now and then, and it will be about four degrees.", "s": "Nieuwslezer"}
+    ]
+   ],
+   "questions": [
+    {"q": "Waar is de krapte volgens het bericht het grootst?", "en": "According to the report, where is the shortage greatest?", "options": ["in de landbouw en het onderwijs", "in de zorg en de bouw", "bij de banken en in de winkels"], "optionsEn": ["in agriculture and education", "in care and building", "at the banks and in the shops"], "answer": 1},
+    {"q": "Wat zullen werkgevers in de bouw waarschijnlijk doen?", "en": "What will employers in building probably do?", "options": ["minder mensen aannemen dan vorig jaar", "hogere lonen bieden", "het werk naar het buitenland brengen"], "optionsEn": ["take on fewer people than last year", "offer higher wages", "move the work abroad"], "answer": 1},
+    {"q": "Op wie doet de zorg een beroep?", "en": "Who is care calling on?", "options": ["op mensen die al met pensioen zijn", "op scholieren in de zomervakantie", "op mensen uit andere landen in Europa"], "optionsEn": ["on people who have already retired", "on school pupils in the summer holidays", "on people from other countries in Europe"], "answer": 0},
+    {"q": "Hoe was het afgelopen jaar voor de kaasmakerij?", "en": "How was the past year for the cheese dairy?", "options": ["het beste jaar ooit", "moeilijk", "rustig, zoals altijd"], "optionsEn": ["the best year ever", "difficult", "quiet, as always"], "answer": 1},
+    {"q": "Waarom opent de kaasmakerij een winkel bij de boerderij?", "en": "Why is the cheese dairy opening a shop at the farm?", "options": ["omdat de oude winkel in de stad te duur was geworden", "omdat de melkprijs het afgelopen jaar hoger was", "omdat klanten de koeien willen zien"], "optionsEn": ["because the old shop in town had become too expensive", "because the milk price was higher last year", "because customers want to see the cows"], "answer": 2},
+    {"q": "Wanneer rijden er weer treinen tussen Zutphen en Deventer?", "en": "When will trains run between Zutphen and Deventer again?", "options": ["maandagochtend", "zaterdagmiddag", "vrijdagavond"], "optionsEn": ["Monday morning", "Saturday afternoon", "Friday evening"], "answer": 0},
+    {"q": "Wat betekent het werk aan het spoor voor reizigers?", "en": "What does the work on the track mean for travellers?", "options": ["Ze moeten meer betalen voor een kaartje.", "Ze moeten de hele route zelf fietsen.", "Ze zijn langer onderweg."], "optionsEn": ["They have to pay more for a ticket.", "They have to cycle the whole route themselves.", "Their journey takes longer."], "answer": 2},
+    {"q": "Wat kan er niet mee in de bus?", "en": "What can't be taken on the bus?", "options": ["een koffer", "een hond", "een fiets"], "optionsEn": ["a suitcase", "a dog", "a bicycle"], "answer": 2}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-09-d1",
+   "title": "Pairs that belong together",
+   "lines": [
+    {"x": "Het bestuur heeft nog geen besluit genomen.", "en": "The board hasn't taken a decision yet."},
+    {"x": "Daar moeten we rekening mee houden.", "en": "We have to take that into account."},
+    {"x": "Die route is niet ter sprake gekomen.", "en": "That route didn't come up."},
+    {"x": "Met een vast contract kom je eerder in aanmerking voor een hypotheek.", "en": "With a permanent contract you're more likely to be eligible for a mortgage."},
+    {"x": "Het geld speelt bij die keuze een grote rol.", "en": "Money plays a big part in that choice."},
+    {"x": "Wij stellen uw reactie zeer op prijs.", "en": "We very much appreciate your response."},
+    {"x": "De melkprijs schommelt, en de marges zijn klein.", "en": "The milk price fluctuates, and the margins are small."},
+    {"x": "Niemand van de kinderen wil het familiebedrijf overnemen.", "en": "None of the children wants to take over the family business."},
+    {"x": "Na lang twijfelen hakte hij de knoop door.", "en": "After long doubt he made the final decision."},
+    {"x": "Ik neem het je niet kwalijk.", "en": "I don't hold it against you."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-09-tr1",
+   "title": "Bas accepts the job",
+   "intro": "Bas emails Annemiek the morning after his decision. Say je: they always do. Het aanbod: the offer. Betrokken: involved.",
+   "lines": [
+    {"en": "Dear Annemiek, thank you for the offer.", "x": "Beste Annemiek, bedankt voor het aanbod.", "alts": ["Beste Annemiek, dank je wel voor het aanbod.", "Beste Annemiek, dank je voor het aanbod.", "Hoi Annemiek, bedankt voor het aanbod."]},
+    {"en": "I really appreciate it.", "x": "Ik stel het erg op prijs.", "alts": ["Ik stel het zeer op prijs.", "Ik stel het heel erg op prijs.", "Dat stel ik erg op prijs.", "Dat stel ik zeer op prijs."]},
+    {"en": "I've taken a decision: I accept the job.", "x": "Ik heb een besluit genomen: ik neem de baan aan.", "alts": ["Ik heb een besluit genomen: ik accepteer de baan.", "Ik heb besloten: ik neem de baan aan.", "Ik heb een beslissing genomen: ik neem de baan aan."]},
+    {"en": "I'd like you to take into account that my family is involved.", "x": "Ik zou graag willen dat je er rekening mee houdt dat mijn familie erbij betrokken is.", "alts": ["Ik wil graag dat je er rekening mee houdt dat mijn familie erbij betrokken is.", "Ik zou graag willen dat je er rekening mee houdt dat mijn familie betrokken is.", "Ik wil graag dat je er rekening mee houdt dat mijn familie betrokken is.", "Ik wil graag dat je rekening houdt met het feit dat mijn familie betrokken is.", "Ik zou graag willen dat je rekening houdt met het feit dat mijn familie erbij betrokken is."]},
+    {"en": "Can we discuss that on my first day?", "x": "Kunnen we dat op mijn eerste dag bespreken?", "alts": ["Kunnen we dat op mijn eerste werkdag bespreken?", "Kunnen we het daar op mijn eerste dag over hebben?", "Kunnen we dat op mijn eerste dag ter sprake brengen?", "Kan dat op mijn eerste dag ter sprake komen?"]},
+    {"en": "See you on 1 February. Best wishes, Bas", "x": "Tot 1 februari. Groet, Bas", "alts": ["Tot 1 februari! Groet, Bas", "Tot 1 februari. Groetjes, Bas", "Tot 1 februari. Hartelijke groet, Bas", "Tot 1 februari. Met vriendelijke groet, Bas"]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-09-b1",
+   "title": "A permanent job, in the end",
+   "sents": [
+    {"x": "Na twee jaar met tijdelijke contracten heb ik een vaste baan bij het waterschap aangeboden gekregen.", "en": "After two years of temporary contracts I've been offered a permanent job at the water board."},
+    {"x": "Ik begin op 1 februari.", "en": "I start on 1 February."},
+    {"x": "Die baan speelt een grote rol in mijn leven.", "en": "That job plays a big part in my life."},
+    {"x": "Aangezien ik nu meer zekerheid heb, kom ik eindelijk in aanmerking voor een hypotheek.", "en": "Since I now have more security, I'm finally eligible for a mortgage."},
+    {"x": "Mijn vader neemt het me kwalijk, en daar moet ik rekening mee houden.", "en": "My father holds it against me, and I have to take that into account."},
+    {"x": "Toch moest ik een besluit nemen.", "en": "Still, I had to take a decision."},
+    {"x": "Zowel mijn moeder als mijn vrienden vonden dat ik de baan moest nemen.", "en": "Both my mother and my friends thought I should take the job."},
+    {"x": "Ik hoop dat mijn vader op een dag begrijpt waarom.", "en": "I hope my father will understand why one day."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-09-sc1",
+   "title": "At a job interview",
+   "brief": "You're at an interview for a job as a planner at a transport company. Say u. Het contract voor een jaar: the one-year contract.",
+   "turns": [
+    {"npc": "Goedemorgen, fijn dat u er bent. Vertelt u eerst eens waarom u bij ons wilt werken.", "npcEn": "Good morning, good of you to come. First tell us why you want to work for us.", "intent": "Say why: you like planning, and the company has a good name.", "accept": ["Ik plan graag, en uw bedrijf heeft een goede naam.", "Omdat ik heel graag plan, en omdat uw bedrijf een goede naam heeft.", "Plannen vind ik leuk, en ik hoor alleen maar goede dingen over uw bedrijf."], "free": true, "require": [
+     {"label": "planning: plannen, planning, plan", "type": "regex", "pattern": "plan"},
+     {"label": "the company: bedrijf, naam", "type": "regex", "pattern": "bedrijf|naam|goede dingen"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dank u. We kunnen u een contract voor een jaar aanbieden, met een proeftijd van een maand.", "npcEn": "Thank you. We can offer you a contract for a year, with a probation period of one month.", "intent": "Ask whether a permanent contract is possible later.", "accept": ["Is er daarna een vast contract mogelijk?", "Kom ik later in aanmerking voor een vast contract?", "Is een vast dienstverband later ook mogelijk?"], "free": true, "require": [
+     {"label": "permanent: vast", "type": "regex", "pattern": "\\bvast"},
+     {"label": "a contract: contract, dienstverband", "type": "regex", "pattern": "contract|dienstverband"},
+     {"label": "a question", "type": "regex", "pattern": "\\?"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Als het goed gaat, komt u na een jaar in aanmerking voor een vast contract. De werktijden zijn flexibel.", "npcEn": "If it goes well, you'll be eligible for a permanent contract after a year. The working hours are flexible.", "intent": "Ask what exactly flexible working hours mean.", "accept": ["Wat bedoelt u precies met flexibele werktijden?", "Wat betekent dat precies, flexibele werktijden?", "Kunt u uitleggen wat flexibele werktijden precies betekent?"], "free": true, "require": [
+     {"label": "the hours: werktijden, flexibel, uren", "type": "regex", "pattern": "werktijd|flexib|uren"},
+     {"label": "a question", "type": "regex", "pattern": "\\?"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "U werkt 32 uur, verdeeld over vier dagen. Wanneer u begint en stopt, bepaalt u grotendeels zelf, tussen zeven uur 's ochtends en zeven uur 's avonds.", "npcEn": "You work 32 hours, spread over four days. When you start and stop is largely up to you, between seven in the morning and seven in the evening.", "intent": "Say that suits you, and ask about training: you'd like to do a course in planning software.", "accept": ["Dat past mij goed. Is er ook scholing? Ik wil graag een cursus in planningssoftware doen.", "Dat komt mij goed uit. Kan ik ook een cursus volgen in planningssoftware?", "Prima. Ik zou graag een cursus planningssoftware volgen. Is dat mogelijk?"], "free": true, "require": [
+     {"label": "it suits you: past, komt goed uit, prima", "type": "regex", "pattern": "past|goed uit|prima|fijn|mooi"},
+     {"label": "training: cursus, scholing, opleiding", "type": "regex", "pattern": "cursus|scholing|opleiding|training"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Scholing vinden wij belangrijk. Er is elk jaar een budget van €1.500 per medewerker.", "npcEn": "We think training is important. There's a budget of €1,500 per employee every year.", "intent": "Say you appreciate that, with op prijs stellen.", "accept": ["Dat stel ik erg op prijs.", "Dat stel ik zeer op prijs.", "Wat goed, dat stel ik echt op prijs."], "free": true, "require": [
+     {"label": "op prijs stellen", "type": "regex", "pattern": "op prijs"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Mooi. Wat is uw opzegtermijn bij uw huidige werkgever?", "npcEn": "Good. What's your notice period with your current employer?", "intent": "Say your notice period is one month.", "accept": ["Mijn opzegtermijn is een maand.", "Een maand.", "Ik heb een opzegtermijn van een maand."], "free": true, "require": [
+     {"label": "one month: een maand", "type": "regex", "pattern": "maand"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Sorry, er ging net een telefoon. Wat zei u?", "npcEn": "Sorry, a phone just went off. What did you say?", "intent": "Repeat it: one month, so you can start on 1 March at the earliest.", "accept": ["Mijn opzegtermijn is een maand. Ik kan dus op zijn vroegst op 1 maart beginnen.", "Een maand. Dus ik kan op 1 maart beginnen, niet eerder.", "Ik zei: een maand. Ik kan op zijn vroegst op 1 maart beginnen."], "free": true, "require": [
+     {"label": "one month: een maand", "type": "regex", "pattern": "maand"},
+     {"label": "1 March: 1 maart", "type": "regex", "pattern": "maart"},
+     {"label": "start: beginnen, starten", "type": "regex", "pattern": "begin|start"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "1 maart, dat is prima. Heeft u verder nog vragen?", "npcEn": "1 March, that's fine. Do you have any other questions?", "intent": "Ask when they will take a decision, and thank them for the interview.", "accept": ["Wanneer nemen jullie een besluit? En bedankt voor het gesprek.", "Wanneer hoor ik of ik de baan krijg? Hartelijk dank voor het gesprek.", "Wanneer wordt er een besluit genomen? Dank u wel voor het gesprek."], "free": true, "require": [
+     {"label": "when they decide: besluit, beslissen, horen", "type": "regex", "pattern": "besluit|beslis|hoor|laten weten"},
+     {"label": "thanks: dank, bedankt", "type": "regex", "pattern": "dank"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-09-k1",
+   "title": "Work and money",
+   "brief": "Talk about work, contracts and money. Short questions want one or two sentences; Middle ones three to five. Each question says which it is. The two pictures want four or five sentences, and the last task is a prepared talk of 12 to 15 sentences.",
+   "prompts": [
+    {"x": "Heb je al een besluit genomen over die nieuwe baan?", "en": "A friend asks whether you've taken a decision about the new job. Answer. (Short)", "s": "Noor", "hints": ["Ja, ik heb ...", "Nee, ik heb nog geen ..."], "model": [
+     {"x": "Nee, ik heb nog geen besluit genomen.", "en": "No, I haven't taken a decision yet."},
+     {"x": "Ik wil eerst met mijn partner praten, want de reistijd speelt ook een rol.", "en": "I want to talk to my partner first, because the travelling time plays a part too."}
+    ]},
+    {"x": "Waar houd jij rekening mee als je een baan kiest?", "en": "Name one thing you take into account when you choose a job. (Short)", "s": "Daan", "hints": ["Ik houd vooral rekening met ...", "... speelt voor mij een grote rol."], "model": [
+     {"x": "Ik houd vooral rekening met de collega's.", "en": "Above all I take the colleagues into account."},
+     {"x": "Als het team niet goed is, helpt een hoog salaris ook niet.", "en": "If the team isn't good, a high salary doesn't help either."}
+    ]},
+    {"x": "Hoe ziet de arbeidsmarkt eruit in jouw vak of in jouw land?", "en": "Describe the labour market in your field or your country. (Middle)", "s": "Yara", "hints": ["In mijn vak is er ...", "Veel mensen werken als ...", "Door ... is er ..."], "model": [
+     {"x": "Ik werk in de zorg, en daar is een groot tekort aan mensen.", "en": "I work in care, and there's a big shortage of people there."},
+     {"x": "Door de vergrijzing zijn er steeds meer ouderen die zorg nodig hebben.", "en": "Because of the ageing population there are more and more older people who need care."},
+     {"x": "Tegelijk gaan veel collega's met pensioen.", "en": "At the same time many colleagues are retiring."},
+     {"x": "Daardoor kun je als verpleegkundige bijna overal meteen beginnen, vaak met een vast contract.", "en": "So as a nurse you can start almost anywhere straight away, often with a permanent contract."},
+     {"x": "Het werk is wel zwaar, en dat speelt een rol bij de krapte.", "en": "The work is hard, though, and that plays a part in the shortage."}
+    ]},
+    {"x": "Is flexibel werk goed of slecht voor jongeren? Geef je mening met redenen.", "en": "Is flexible work good or bad for young people? Give your opinion with reasons. (Middle)", "s": "Bas", "hints": ["Enerzijds ...", "Anderzijds ...", "Al met al vind ik ..."], "model": [
+     {"x": "Enerzijds is flexibel werk goed voor jongeren die nog niet weten wat ze willen.", "en": "On the one hand, flexible work is good for young people who don't know yet what they want."},
+     {"x": "Ze kunnen verschillende bedrijven leren kennen.", "en": "They can get to know different companies."},
+     {"x": "Anderzijds geeft het weinig zekerheid.", "en": "On the other hand, it gives little security."},
+     {"x": "Ik heb zelf twee jaar tijdelijke contracten gehad, en zonder vast contract kom je bijvoorbeeld niet makkelijk in aanmerking voor een hypotheek.", "en": "I had temporary contracts myself for two years, and without a permanent contract, for example, you don't easily get a mortgage."},
+     {"x": "Al met al vind ik dat flexibel werk goed is voor een paar jaar, maar niet voor altijd.", "en": "All in all I think flexible work is fine for a few years, but not for ever."}
+    ]},
+    {"role": "ask", "en": "At an interview you didn't catch the salary. Ask again politely. (Short)", "hints": ["Neemt u me niet kwalijk, ik heb ... niet goed verstaan.", "Kunt u ... nog een keer noemen?"], "model": [
+     {"x": "Neemt u me niet kwalijk, ik heb het salaris niet goed verstaan.", "en": "Excuse me, I didn't quite catch the salary."},
+     {"x": "Kunt u het bedrag nog een keer noemen?", "en": "Could you say the amount once more?"}
+    ]},
+    {"x": "Vergelijk de twee foto's. Wat zijn de voordelen en de nadelen van elke manier van werken, en wat zou u kiezen?", "en": "Picture 1: a young woman with a laptop in a café, working as a freelancer. Picture 2: a man in an office with his name on the door and a team around him. Compare them: the pros and cons of each way of working, and which you would choose.", "s": "Interviewer", "hints": ["Op de eerste foto ...", "Op de tweede foto daarentegen ...", "Het voordeel van ... is dat ...", "Ik zou kiezen voor ..., omdat ..."], "model": [
+     {"x": "Op de eerste foto werkt een jonge vrouw als zzp'er met haar laptop in een café.", "en": "In the first photo a young woman is working as a freelancer with her laptop in a café."},
+     {"x": "Het voordeel is dat ze zelf haar werktijden en haar klanten kiest.", "en": "The advantage is that she chooses her own hours and her own clients."},
+     {"x": "Op de tweede foto daarentegen zit een man in een kantoor, met zijn naam op de deur en een team om zich heen.", "en": "In the second photo, on the other hand, a man is sitting in an office, with his name on the door and a team around him."},
+     {"x": "Hij heeft meer zekerheid, maar hij is minder vrij.", "en": "He has more security, but he's less free."},
+     {"x": "Ik zou voor een vast dienstverband kiezen, omdat ik graag met collega's werk en zekerheid belangrijk vind.", "en": "I would choose a permanent job, because I like working with colleagues and I think security is important."}
+    ]},
+    {"x": "Vergelijk de twee mogelijkheden en geef de familie een advies.", "en": "A family farm has no successor. Option A: sell the farm to a big neighbouring farm. Option B: turn it into a smaller farm with a farm shop and holiday rooms. Compare the options and advise the family. Prepare a talk of 12 to 15 sentences.", "s": "Interviewer", "hints": ["1. De twee mogelijkheden: de familie kan ... of ...", "2. Voor en tegen: het voordeel van ... is dat ..., maar een nadeel is ...", "3. Mijn keuze: ik zou de familie adviseren om ..., omdat ..."], "model": [
+     {"x": "Een familie heeft een boerderij, maar er is geen opvolger.", "en": "A family has a farm, but there's no successor."},
+     {"x": "Ze moeten een besluit nemen, en ze hebben twee mogelijkheden.", "en": "They have to take a decision, and they have two options."},
+     {"x": "De eerste mogelijkheid is om de boerderij aan een groot buurbedrijf te verkopen.", "en": "The first option is to sell the farm to a big neighbouring farm."},
+     {"x": "Het voordeel daarvan is dat de familie in één keer veel geld krijgt en haar schulden kan aflossen.", "en": "The advantage of that is that the family gets a lot of money at once and can pay off its debts."},
+     {"x": "Een nadeel is dat het familiebedrijf dan na honderd jaar verdwijnt.", "en": "A disadvantage is that the family business then disappears after a hundred years."},
+     {"x": "Bovendien gaat de schaalvergroting zo verder, en dat is niet goed voor het dorp.", "en": "What's more, the increase in scale goes on that way, and that isn't good for the village."},
+     {"x": "De tweede mogelijkheid is om een kleinere boerderij te houden, met een winkel en kamers voor toeristen.", "en": "The second option is to keep a smaller farm, with a shop and rooms for tourists."},
+     {"x": "Het voordeel is dat de familie op de boerderij kan blijven wonen.", "en": "The advantage is that the family can go on living on the farm."},
+     {"x": "Klanten willen steeds vaker weten waar hun eten vandaan komt, en daar kan een winkel op inspelen.", "en": "Customers more and more want to know where their food comes from, and a shop can respond to that."},
+     {"x": "Aan de andere kant moet de familie eerst een grote investering doen, en de marges van zo'n winkel zijn klein.", "en": "On the other hand, the family first has to make a big investment, and the margins of a shop like that are small."},
+     {"x": "Ook moeten ze rekening houden met veel extra werk, zeven dagen per week.", "en": "They also have to take a lot of extra work into account, seven days a week."},
+     {"x": "Als ik moet kiezen, zou ik de familie de tweede mogelijkheid adviseren, mits ze er allebei echt zin in hebben.", "en": "If I have to choose, I'd advise the family to take the second option, provided they both really want to do it."},
+     {"x": "Zo blijft de boerderij een familiebedrijf, en misschien wil een kleinkind het later toch overnemen.", "en": "That way the farm stays a family business, and perhaps a grandchild will want to take it over after all one day."},
+     {"x": "Maar als ze geen zin meer hebben in hard werken, is verkopen beter: het is hun leven.", "en": "But if they no longer feel like working hard, selling is better: it's their life."}
+    ]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-09-w1",
+   "title": "A job offer",
+   "prompt": "Write an email to a friend: you've been offered a job. Give the pros and cons, and ask for advice. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Greeting and the news: what job, where", "That you have to take a decision, and when", "The pros: zekerheid, salaris, werktijden, scholing", "The cons, and what you have to take into account", "Ask for advice, and a greeting"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "A verb and noun pair: een besluit nemen, rekening houden met, in aanmerking komen voor, een rol spelen", "type": "regex", "pattern": "besluit|rekening\\s+(\\w+\\s+){0,3}(met|mee)|in aanmerking|\\brol\\b|knoop"},
+    {"label": "Pros and cons: het voordeel, het nadeel, aan de andere kant", "type": "regex", "pattern": "voordeel|nadeel|aan de andere kant|enerzijds|anderzijds"},
+    {"label": "Ask for advice: wat zou jij doen, wat vind jij", "type": "regex", "pattern": "\\?"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Hoi Sanne,\n\nIk heb nieuws: ik heb een baan als planner aangeboden gekregen bij een vervoersbedrijf in Arnhem. Ik moet voor vrijdag een besluit nemen, en ik twijfel.\n\nHet voordeel is dat ik na een jaar in aanmerking kom voor een vast contract. Bovendien zijn de werktijden flexibel, en er is geld voor scholing. Aan de andere kant moet ik elke dag een uur reizen, en het salaris is iets lager dan nu. Daar moet ik wel rekening mee houden, want mijn huur gaat volgend jaar omhoog.\n\nWat zou jij doen? Je kent mij goed, en ik stel je mening erg op prijs. Kunnen we zaterdag even bellen?\n\nGroetjes,\nLisa"
+  },
+  {
+   "id": "b2-09-w2",
+   "title": "A family business",
+   "prompt": "Write an article for a regional magazine about a family business you know or invent: its history, how it earns money, its problems and its future. Give it a title, an introduction, three paragraphs and a conclusion. 250 to 350 words.",
+   "minWords": 250,
+   "maxWords": 350,
+   "plan": ["Title", "Introduction: where the business is and why it is special", "History: who started it, how it passed on", "How it earns money: its products and its afnemers", "Problems: costs, concurrentie, marges, and what they did about them", "The future and a conclusion: who takes over, your view"],
+   "checks": [
+    {"label": "At least 250 words", "type": "minWords", "n": 250},
+    {"label": "Paragraphs: a title, an introduction, three paragraphs and a conclusion, with an empty line between them", "type": "regex", "pattern": "(\\n\\s*\\n[\\s\\S]*){5}"},
+    {"label": "A business pair: winst maken, verlies lijden, een investering doen, een lening afsluiten", "type": "regex", "pattern": "winst|verlies|investering|lening|schulden"},
+    {"label": "A formal pair: van belang, aandacht besteden aan, een rol spelen, rekening houden met", "type": "regex", "pattern": "van (groot )?belang|aandacht|\\brol\\b|rekening|op prijs|in gebruik"},
+    {"label": "The future: opvolger, overnemen, de toekomst", "type": "regex", "pattern": "opvolg|overne|toekomst"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Bakkerij Smit: vier generaties brood\n\nWie op zaterdagochtend door het centrum van ons dorp loopt, ruikt het al van ver: vers brood van Bakkerij Smit. De bakkerij bestaat dit jaar honderd jaar, en is nog altijd een familiebedrijf.\n\nIn 1928 begon Jan Smit met een kleine oven achter zijn huis. Het bedrijf ging over van vader op zoon, en sinds 2015 staat zijn achterkleindochter Eva in de bakkerij. Zij heeft het bedrijf samen met haar man overgenomen.\n\nDe bakkerij verdient vooral geld met brood en gebak voor mensen uit het dorp. Daarnaast brengt Eva elke ochtend brood naar twee hotels en een school. Die afnemers zijn van groot belang, zegt ze, want daardoor weet ze zeker dat ze elke dag genoeg verkoopt.\n\nToch is het niet makkelijk. De prijs van meel en energie schommelt sterk, en de marges zijn klein. Bovendien is de concurrentie groot: in de supermarkt is brood veel goedkoper. Twee jaar geleden leed de bakkerij voor het eerst verlies. Eva hakte toen de knoop door: ze sloot een lening af en deed een grote investering in een nieuwe oven die veel minder energie gebruikt. Die oven speelt nu een grote rol bij het succes van de bakkerij. Ook besteedt Eva meer aandacht aan haar klanten: op zaterdag kunnen kinderen zelf een broodje bakken.\n\nEn de toekomst? Haar dochter van zestien helpt al op zaterdag, maar wil eerst gaan studeren. Ik neem het haar niet kwalijk als ze iets anders kiest, zegt Eva. Een opvolger kun je niet dwingen.\n\nKortom, Bakkerij Smit laat zien dat een klein familiebedrijf kan blijven bestaan, mits het durft te investeren en dicht bij zijn klanten blijft."
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"To take a decision\": which one?", "options": ["een besluit maken", "een besluit doen", "een besluit nemen"], "answer": 2, "why": "Een besluit nemen.", "lesson": "b2-09-l1"},
+  {"kind": "choose", "q": "Wie kan de subsidie krijgen?", "en": "Who can get the grant?", "x": "Voor die subsidie komen alleen jonge boeren in aanmerking.", "options": ["alle boeren in de hele provincie", "alleen jonge boeren", "alleen boeren die al een subsidie hebben"], "optionsEn": ["all farmers in the whole province", "only young farmers", "only farmers who already have a grant"], "answer": 1, "why": "In aanmerking komen voor: to be eligible for.", "lesson": "b2-09-l1"},
+  {"kind": "gap", "q": "Het weer heeft veel ___ op de prijs van groente.", "x": "invloed", "en": "The weather has a big influence on the price of vegetables.", "why": "Invloed hebben op.", "lesson": "b2-09-l1"},
+  {"kind": "gap", "q": "In de planning houden wij rekening ___ de schoolvakanties.", "x": "met", "en": "In the planning we take the school holidays into account.", "why": "Rekening houden met.", "lesson": "b2-09-l1"},
+  {"kind": "type", "en": "The council is calling on all residents.", "x": "De gemeente doet een beroep op alle inwoners.", "alts": ["De gemeente doet een beroep op alle bewoners.", "De gemeente roept alle inwoners op."], "why": "Een beroep doen op.", "lesson": "b2-09-l1"},
+  {"kind": "fix", "bad": "Daar heb ik geen rekening gehouden mee.", "x": "Daar heb ik geen rekening mee gehouden.", "alts": ["Ik heb daar geen rekening mee gehouden."], "en": "I didn't take that into account.", "why": "Mee goes just before the verbs.", "lesson": "b2-09-l1"},
+  {"kind": "type", "en": "Many young people work as temps.", "x": "Veel jongeren werken als uitzendkracht.", "alts": ["Veel jongeren werken via een uitzendbureau.", "Veel jongeren zijn uitzendkracht.", "Veel jongeren werken als uitzendkrachten."], "why": "De uitzendkracht.", "lesson": "b2-09-l1"},
+  {"kind": "choose", "q": "Welke zin past het best in een officiële brief?", "en": "Which sentence fits best in an official letter?", "options": ["Super dat je hebt gereageerd!", "Wij stellen uw reactie op prijs.", "Fijn dat je even iets terugstuurde, hoor."], "optionsEn": ["Great that you responded!", "We appreciate your response.", "Nice of you to send something back, really."], "answer": 1, "why": "Op prijs stellen: formal.", "lesson": "b2-09-l2"},
+  {"kind": "choose", "q": "Wanneer kun je in het nieuwe zwembad zwemmen?", "en": "When can you swim in the new swimming pool?", "x": "Het nieuwe zwembad wordt in september in gebruik genomen.", "options": ["vanaf september", "nu al, het is sinds de zomer open", "pas over een paar jaar, na de verbouwing"], "optionsEn": ["from September", "already, it has been open since the summer", "only in a few years, after the alterations"], "answer": 0, "why": "In gebruik nemen: to open.", "lesson": "b2-09-l2"},
+  {"kind": "gap", "q": "Op de vergadering kwam ook de nieuwe parkeerplaats ter ___.", "x": "sprake", "en": "The new car park also came up at the meeting.", "why": "Ter sprake komen.", "lesson": "b2-09-l2"},
+  {"kind": "gap", "q": "In zijn toespraak besteedde de burgemeester veel ___ aan de vrijwilligers.", "x": "aandacht", "en": "In his speech the mayor paid a lot of attention to the volunteers.", "why": "Aandacht besteden aan.", "lesson": "b2-09-l2"},
+  {"kind": "fix", "bad": "Het is van groot belangrijk dat u op tijd reageert.", "x": "Het is van groot belang dat u op tijd reageert.", "alts": ["Het is erg belangrijk dat u op tijd reageert.", "Het is heel belangrijk dat u op tijd reageert."], "en": "It is very important that you respond in time.", "why": "Van belang zijn, with the noun.", "lesson": "b2-09-l2"},
+  {"kind": "fix", "bad": "Aangezien de kosten hoog zijn, wij investeren dit jaar niet.", "x": "Aangezien de kosten hoog zijn, investeren wij dit jaar niet.", "alts": ["Aangezien de kosten hoog zijn, investeren we dit jaar niet."], "en": "Since the costs are high, we aren't investing this year.", "why": "After the aangezien clause, the verb comes first.", "lesson": "b2-09-l2"},
+  {"kind": "type", "en": "Exports are growing.", "x": "De export groeit.", "alts": ["De export wordt groter.", "De export neemt toe."], "why": "De export, groeien.", "lesson": "b2-09-l2"},
+  {"kind": "type", "en": "The council isn't able to help everyone.", "x": "De gemeente is niet in staat om iedereen te helpen.", "alts": ["De gemeente is niet in staat iedereen te helpen.", "De gemeente kan niet iedereen helpen."], "why": "In staat zijn om ... te.", "lesson": "b2-09-l2"},
+  {"kind": "choose", "q": "Wat is er nog niet duidelijk?", "en": "What isn't clear yet?", "x": "De opvolging is nog niet geregeld.", "options": ["hoeveel het bedrijf waard is", "waar de nieuwe stal moet komen te staan", "wie het bedrijf later overneemt"], "optionsEn": ["how much the business is worth", "where the new cowshed is to stand", "who will take over the business later"], "answer": 2, "why": "De opvolging: who takes over.", "lesson": "b2-09-l3"},
+  {"kind": "choose", "q": "Wat bedoelt de verkoper?", "en": "What does the shop assistant mean?", "x": "Neem het ons niet kwalijk, maar de winkel gaat nu dicht.", "options": ["Het spijt hem.", "Hij is boos op de klanten.", "Hij heeft de klanten iets kwalijk genomen."], "optionsEn": ["He's sorry.", "He's angry with the customers.", "He has held something against the customers."], "answer": 0, "why": "Neem het ons niet kwalijk: a polite sorry.", "lesson": "b2-09-l3"},
+  {"kind": "gap", "q": "Ze maken al drie jaar geen winst; vorig jaar ___ ze zelfs verlies.", "x": "leden", "alts": ["hadden"], "en": "They haven't made a profit for three years; last year they even made a loss.", "why": "Verlies lijden, leden.", "lesson": "b2-09-l3"},
+  {"kind": "gap", "q": "Door de ___ zijn er steeds minder, maar grotere boerderijen.", "x": "schaalvergroting", "en": "With the increase in scale there are fewer and fewer, but bigger, farms.", "why": "De schaalvergroting.", "lesson": "b2-09-l3"},
+  {"kind": "fix", "bad": "Ik neem het niet kwalijk naar hem.", "x": "Ik neem het hem niet kwalijk.", "en": "I don't hold it against him.", "why": "Iemand iets kwalijk nemen, no preposition.", "lesson": "b2-09-l3"},
+  {"kind": "type", "en": "The farm passed from mother to daughter.", "x": "Het bedrijf ging over van moeder op dochter.", "alts": ["De boerderij ging over van moeder op dochter.", "Het bedrijf is overgegaan van moeder op dochter.", "De boerderij is overgegaan van moeder op dochter."], "why": "Overgaan van ... op ...", "lesson": "b2-09-l3"},
+  {"kind": "fix", "bad": "Voor de nieuwe stal hebben ze een grote investering gemaakt.", "x": "Voor de nieuwe stal hebben ze een grote investering gedaan.", "alts": ["Voor de nieuwe stal hebben zij een grote investering gedaan."], "en": "They made a big investment for the new cowshed.", "why": "Een investering doen.", "lesson": "b2-09-l3"}
+ ]
+}

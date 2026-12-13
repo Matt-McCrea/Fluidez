@@ -1,0 +1,1265 @@
+{
+  "id": "b2-01",
+  "band": "B2",
+  "n": 1,
+  "title": "What would have happened",
+  "goal": "Say what would have happened if things had been different, regret and reproach in the past conditional, and say how sure you are of what is likely; the topic is life choices and work across the border.",
+  "canDo": [
+    "say what would have happened if something had been different: si j'avais su, je serais venu",
+    "say what would be true today if the past had been different: si j'avais pris ce poste, je serais riche aujourd'hui",
+    "express regret and reproach: j'aurais dû, tu aurais pu, il aurait mieux valu, vous auriez dû me prévenir",
+    "say how likely something is: sans doute, probablement, il est probable que, il est peu probable que",
+    "talk about choosing a job, moving, and crossing the border to work",
+    "follow a long radio interview and a news bulletin heard once"
+  ],
+  "lessons": [
+    {
+      "id": "b2-01-l1",
+      "title": "If I had known",
+      "canDo": "say what would have happened if something had been different: si j'avais su, je serais venu",
+      "intro": "The past conditional (conditionnel passé) says what would have happened. It is avoir or être in the conditional + the past participle. After si + the pluperfect, it makes if sentences about the past.",
+      "words": [
+        { "x": "un dilemme", "en": "a dilemma" },
+        { "x": "une offre d'emploi", "en": "a job offer" },
+        { "x": "accepter un poste", "en": "to accept a job" },
+        { "x": "trancher", "en": "to decide, to settle (a question)" },
+        { "x": "une hésitation", "en": "a hesitation" },
+        { "x": "le destin", "en": "fate" },
+        { "x": "par hasard", "en": "by chance" },
+        { "x": "considérer", "en": "to consider" },
+        { "x": "oser (+ inf)", "en": "to dare to" },
+        { "x": "repartir", "en": "to leave again, to set off again" },
+        { "x": "renvoyer", "en": "to send back, to dismiss" },
+        { "x": "se rendre à", "en": "to go to (formal)" },
+        { "x": "se rendre compte de", "en": "to realise" },
+        { "x": "autrement", "en": "otherwise, differently" },
+        { "x": "un choix de vie", "en": "a life choice" },
+        { "x": "avec le recul", "en": "looking back" },
+        { "x": "s'expatrier", "en": "to move abroad" },
+        { "x": "a posteriori", "en": "with hindsight" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Form" },
+        { "t": "table", "head": ["Person", "prendre (avoir): would have taken", "venir (être): would have come"], "rows": [
+          ["je, j'", "j'aurais pris", "je serais venu(e)"],
+          ["tu", "tu aurais pris", "tu serais venu(e)"],
+          ["il, elle, on", "il aurait pris", "il serait venu, elle serait venue"],
+          ["nous", "nous aurions pris", "nous serions venu(e)s"],
+          ["vous", "vous auriez pris", "vous seriez venu(e)(s)"],
+          ["ils, elles", "ils auraient pris", "ils seraient venus, elles seraient venues"]
+        ], "targetCols": [1, 2] },
+        { "t": "p", "html": "The helper and the agreement are those of the perfect: <i>elle serait venue</i>, <i>je me serais levé(e)</i>, <i>la lettre que j'aurais écrite</i>. <i>Ne</i> and the object pronouns go before the helper: <i>je ne l'aurais pas vu</i>." },
+        { "t": "h", "text": "If sentences about the past" },
+        { "t": "table", "head": ["si + pluperfect", "past conditional", "In English"], "rows": [
+          ["Si j'avais su,", "je serais venu.", "If I had known, I would have come."],
+          ["S'il avait pris le train,", "il ne serait pas arrivé en retard.", "If he had taken the train, he wouldn't have been late."],
+          ["Si nous étions partis plus tôt,", "nous l'aurions vu.", "If we had left earlier, we would have seen him."]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "The si half can come second: <i>Je serais venu si j'avais su.</i> The verb after <i>si</i> is never in the conditional. <i>Si</i> becomes <i>s'</i> only before <i>il</i> and <i>ils</i>: <i>s'il avait su</i>, but <i>si elle avait su</i>." },
+        { "t": "h", "text": "Then and now" },
+        { "t": "list", "items": [
+          "<i>si</i> + pluperfect, then the conditional, for a result today: <i>Si j'avais accepté ce poste, je travaillerais en Suisse aujourd'hui.</i> If I had taken that job, I'd be working in Switzerland today.",
+          "<i>Si elle n'était pas tombée, elle serait là.</i> If she hadn't fallen, she would be here.",
+          "<i>si</i> + imperfect, then the past conditional, for a condition that is still true now: <i>Si j'étais plus courageux, j'aurais dit non.</i> If I were braver, I would have said no."
+        ] },
+        { "t": "h", "text": "The three if sentences" },
+        { "t": "table", "head": ["If", "Then", "In English"], "rows": [
+          ["si + present: Si tu viens,", "future: je serai content.", "If you come, I'll be pleased."],
+          ["si + imperfect: Si tu venais,", "conditional: je serais content.", "If you came, I'd be pleased."],
+          ["si + pluperfect: Si tu étais venu,", "past conditional: j'aurais été content.", "If you had come, I'd have been pleased."]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Questions, and sans" },
+        { "t": "list", "items": [
+          "<i>Qu'est-ce que tu aurais fait à ma place ?</i> What would you have done in my place?",
+          "<i>Qu'est-ce qui se serait passé si le train n'avait pas existé ?</i> What would have happened if there had been no train?",
+          "<i>Sans toi, je n'aurais rien su.</i> Without you, I wouldn't have known anything.",
+          "<i>Ça aurait pu être pire.</i> It could have been worse.",
+          "<i>Les choses auraient été différentes.</i> Things would have been different.",
+          "<i>Je n'aurais jamais osé.</i> I would never have dared."
+        ] },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect", "Past conditional"], "rows": [
+          ["se rendre (to go, formal)", "je me rends, nous nous rendons", "je me suis rendu(e)", "je me serais rendu(e)"],
+          ["se rendre compte de (to realise)", "je me rends compte, ils se rendent compte", "elle s'est rendu compte", "je me serais rendu compte"],
+          ["considérer (to consider)", "je considère, nous considérons", "j'ai considéré", "j'aurais considéré"],
+          ["renvoyer (to send back)", "je renvoie, nous renvoyons", "j'ai renvoyé", "j'aurais renvoyé"],
+          ["repartir (to leave again)", "je repars, nous repartons", "je suis reparti(e)", "je serais reparti(e)"],
+          ["oser (to dare)", "j'ose, nous osons", "j'ai osé", "j'aurais osé"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Considérer</i> has <i>è</i> only before a silent ending: <i>je considère, ils considèrent</i>, but <i>nous considérons, j'ai considéré, je considérerais</i>. <i>Renvoyer</i> has its future and conditional in <i>renverr-</i>: <i>je renverrai, je renverrais</i>. In <i>elle s'est rendu compte</i> the participle does not agree, because <i>compte</i> is its object. <i>Se rendre compte de</i> + noun, <i>se rendre compte que</i> + verb. <i>Oser</i> takes the infinitive with no preposition: <i>je n'ose pas répondre</i>." },
+        { "t": "ex", "items": [
+          { "x": "Si elle avait accepté ce poste, elle se serait expatriée en Suisse.", "en": "If she had accepted that job, she would have moved abroad, to Switzerland." },
+          { "x": "Nous serions repartis le lendemain si le train avait roulé.", "en": "We would have set off again the next day if the train had been running." },
+          { "x": "Je l'ai rencontrée par hasard : si j'avais pris le bus, je ne l'aurais jamais connue.", "en": "I met her by chance: if I had taken the bus, I would never have known her." },
+          { "x": "S'il avait osé dire non, sa vie aurait été différente.", "en": "If he had dared to say no, his life would have been different." },
+          { "x": "Si l'entreprise ne l'avait pas renvoyé, il serait encore à Besançon.", "en": "If the firm hadn't dismissed him, he would still be in Besançon." },
+          { "x": "Avec le recul, je me rends compte de mon erreur.", "en": "Looking back, I realise my mistake." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Si j'aurais su</i> is wrong: <i>Si j'avais su.</i><br><i>Elle aurait venu</i> is wrong: <i>Elle serait venue.</i><br><i>J'ai réalisé qu'il partait</i>, for I realised, is common in speech but frowned on in writing: <i>Je me suis rendu compte qu'il partait.</i>" }
+      ],
+      "rules": [
+        "Past conditional: avoir or être in the conditional + participle: j'aurais pris, je serais venu(e)",
+        "Past: si + pluperfect, past conditional: Si j'avais su, je serais venu.",
+        "Result today: si + pluperfect, conditional: Si j'avais accepté, je serais en Suisse.",
+        "Never the conditional after si; s' only before il and ils",
+        "se rendre compte de + noun, que + verb; elle s'est rendu compte (no agreement)"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Si j'___ su, je serais venu.", "options": ["aurais", "ai", "avais"], "answer": 2, "why": "After si, the pluperfect: j'avais su." },
+            { "q": "She would have come.", "options": ["Elle serait venue.", "Elle aurait venu.", "Elle serait venu."], "answer": 0, "why": "Venir takes être, and venue agrees with elle." },
+            { "q": "A-t-il accepté le poste ?", "en": "Did he take the job?", "x": "S'il avait accepté ce poste, il travaillerait en Suisse aujourd'hui.", "options": ["Oui, et il travaille en Suisse maintenant.", "Non, il ne l'a pas accepté.", "Oui, mais il a quitté la Suisse."], "optionsEn": ["Yes, and he works in Switzerland now.", "No, he didn't take it.", "Yes, but he has left Switzerland."], "answer": 1, "why": "S'il avait accepté = if he had accepted: he didn't." },
+            { "q": "Est-elle là ?", "en": "Is she here?", "x": "Si elle n'avait pas raté son train, elle serait là.", "options": ["Oui, elle est venue en train.", "Oui, mais elle est en retard.", "Non, elle a raté son train."], "optionsEn": ["Yes, she came by train.", "Yes, but she's late.", "No, she missed her train."], "answer": 2, "why": "Si elle n'avait pas raté = if she hadn't missed: she did miss it." },
+            { "q": "Que veut-il dire ?", "en": "What does he mean?", "x": "Je serais venu si j'avais su.", "options": ["Il ne savait pas, et il n'est pas venu.", "Il savait, et il est venu.", "Il viendra s'il le sait."], "optionsEn": ["He didn't know, and he didn't come.", "He knew, and he came.", "He'll come if he knows."], "answer": 0, "why": "Je serais venu si j'avais su = I would have come if I had known: he didn't know." },
+            { "q": "Que s'est-il passé ?", "en": "What happened?", "x": "Si nous étions partis plus tôt, nous l'aurions vue.", "options": ["Nous sommes partis tôt et nous l'avons vue.", "Nous sommes partis trop tard pour la voir.", "Nous l'avons vue, puis nous sommes partis."], "optionsEn": ["We left early and saw her.", "We left too late to see her.", "We saw her, then we left."], "answer": 1, "why": "Nous l'aurions vue = we would have seen her: we didn't." },
+            { "q": "Last year you turned down a job. You ask a friend what she would have done in your place. What do you say?", "options": ["Qu'est-ce que tu as fait à ma place ?", "Qu'est-ce que tu feras à ma place ?", "Qu'est-ce que tu aurais fait à ma place ?"], "answer": 2, "why": "A past choice: tu aurais fait." },
+            { "q": "___ il avait su, il serait resté.", "options": ["S'", "Si", "Se"], "answer": 0, "why": "Si becomes s' before il." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "If sentences about the past",
+          "help": "Write the verb in brackets in the right form. Where there is no bracket, write the missing word.",
+          "items": [
+            { "q": "Si tu m'avais prévenu, je ___ te chercher. (venir)", "x": "serais venu", "alts": ["serais venue"], "en": "If you had let me know, I would have come to pick you up.", "why": "Venir takes être: je serais venu(e)." },
+            { "q": "S'il ___ le train, il serait arrivé à l'heure. (prendre)", "x": "avait pris", "en": "If he had taken the train, he would have arrived on time.", "why": "After si, the pluperfect." },
+            { "q": "Si nous avions su, nous ___ plus tôt. (partir)", "x": "serions partis", "alts": ["serions parties"], "en": "If we had known, we would have left earlier.", "why": "Partir takes être: nous serions partis." },
+            { "q": "Elle ___ la lettre si l'adresse avait été fausse. (renvoyer)", "x": "aurait renvoyé", "en": "She would have sent the letter back if the address had been wrong.", "why": "Renvoyer takes avoir: elle aurait renvoyé." },
+            { "q": "Si j'avais accepté ce poste, j'___ en Suisse aujourd'hui. (habiter)", "x": "habiterais", "en": "If I had accepted that job, I would live in Switzerland today.", "why": "A result today: the conditional." },
+            { "q": "Si elle ___ plus tôt, elle n'aurait pas raté le car. (se lever)", "x": "s'était levée", "en": "If she had got up earlier, she wouldn't have missed the coach.", "why": "After si, the pluperfect; reflexive verbs take être." },
+            { "q": "Je n'___ jamais osé dire non.", "x": "aurais", "en": "I would never have dared to say no.", "why": "Oser takes avoir: je n'aurais jamais osé." },
+            { "q": "Sans ta voiture, nous ___ à pied. (rentrer)", "x": "serions rentrés", "alts": ["serions rentrées"], "en": "Without your car, we would have walked home.", "why": "Rentrer takes être: nous serions rentrés." },
+            { "q": "Si tu avais vu son visage, tu ___ compris.", "x": "aurais", "en": "If you had seen her face, you would have understood.", "why": "Comprendre takes avoir: tu aurais compris." },
+            { "q": "Elle se ___ compte de son erreur si elle avait relu la lettre. (rendre)", "x": "serait rendu", "en": "She would have realised her mistake if she had reread the letter.", "why": "Être, and no agreement: compte is the object." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "If I had known, I would have come.", "x": "Si j'avais su, je serais venu.", "alts": ["Si j'avais su, je serais venue.", "Je serais venu si j'avais su.", "Je serais venue si j'avais su."], "why": "Si + pluperfect, then the past conditional." },
+            { "en": "If she had taken the train, she wouldn't have been late.", "x": "Si elle avait pris le train, elle ne serait pas arrivée en retard.", "alts": ["Si elle avait pris le train, elle n'aurait pas été en retard.", "Elle ne serait pas arrivée en retard si elle avait pris le train.", "Elle n'aurait pas été en retard si elle avait pris le train."], "why": "Si elle avait pris, then elle ne serait pas arrivée." },
+            { "en": "If he had accepted the job, he would be in Switzerland today.", "x": "S'il avait accepté le poste, il serait en Suisse aujourd'hui.", "alts": ["S'il avait accepté ce poste, il serait en Suisse aujourd'hui.", "S'il avait accepté le poste, aujourd'hui, il serait en Suisse.", "S'il avait accepté le poste, il serait aujourd'hui en Suisse.", "Il serait en Suisse aujourd'hui s'il avait accepté le poste.", "S'il avait accepté l'emploi, il serait en Suisse aujourd'hui.", "S'il avait accepté le travail, il serait en Suisse aujourd'hui."], "why": "A result today: the conditional, il serait." },
+            { "en": "What would you have done in my place? (to a friend)", "x": "Qu'est-ce que tu aurais fait à ma place ?", "alts": ["Qu'aurais-tu fait à ma place ?", "Tu aurais fait quoi à ma place ?"], "why": "Tu aurais fait: the past conditional." },
+            { "en": "Without you, I wouldn't have known anything. (to a friend)", "x": "Sans toi, je n'aurais rien su.", "alts": ["Sans toi, je n'en aurais rien su."], "why": "Sans + noun works like an if: je n'aurais rien su." },
+            { "en": "We would have set off again the next day.", "x": "Nous serions repartis le lendemain.", "alts": ["Nous serions reparties le lendemain.", "On serait repartis le lendemain.", "On serait reparties le lendemain.", "Le lendemain, nous serions repartis.", "Le lendemain, nous serions reparties.", "Le lendemain, on serait repartis."], "why": "Repartir takes être: nous serions repartis." },
+            { "en": "I would never have dared.", "x": "Je n'aurais jamais osé.", "why": "Ne before the helper, jamais after it." },
+            { "en": "Looking back, I realise that I was lucky.", "x": "Avec le recul, je me rends compte que j'ai eu de la chance.", "alts": ["Avec le recul, je me rends compte que j'avais de la chance.", "A posteriori, je me rends compte que j'ai eu de la chance.", "Avec le recul, je me rends compte que j'ai eu beaucoup de chance."], "why": "Se rendre compte que + a verb." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "An email from Inès",
+          "help": "Inès writes to a friend on the evening of the meeting. One mistake in each line: put it right.",
+          "items": [
+            { "bad": "Salut Chloé, je sors du réunion publique sur la ligne des Horlogers, à Besançon.", "x": "Salut Chloé, je sors de la réunion publique sur la ligne des Horlogers, à Besançon.", "en": "Hi Chloé, I've just come out of the public meeting about the ligne des Horlogers, in Besançon.", "why": "La réunion is feminine: de la réunion." },
+            { "bad": "Quand je suis arrivée, il pleut et la salle était déjà pleine.", "x": "Quand je suis arrivée, il pleuvait et la salle était déjà pleine.", "alts": ["Quand je suis arrivée, il pleuvait, et la salle était déjà pleine."], "en": "When I arrived, it was raining and the hall was already full.", "why": "The background in the past: the imperfect, il pleuvait." },
+            { "bad": "Si j'aurais su, je serais partie de Morteau plus tôt : il n'y avait plus de chaises.", "x": "Si j'avais su, je serais partie de Morteau plus tôt : il n'y avait plus de chaises.", "en": "If I had known, I would have left Morteau earlier: there were no chairs left.", "why": "After si, the pluperfect: si j'avais su." },
+            { "bad": "La conseillère régionale est resté deux heures pour répondre aux questions.", "x": "La conseillère régionale est restée deux heures pour répondre aux questions.", "en": "The regional councillor stayed two hours to answer questions.", "why": "With être, the participle agrees: restée." },
+            { "bad": "Ton frère ? J'ai le vu au fond de la salle, mais il est parti avant la fin.", "x": "Ton frère ? Je l'ai vu au fond de la salle, mais il est parti avant la fin.", "en": "Your brother? I saw him at the back of the hall, but he left before the end.", "why": "The pronoun goes before the helper: je l'ai vu." },
+            { "bad": "Une journaliste de la radio m'a posé des questions, et je lui ai parlé de l'offre de Le Locle.", "x": "Une journaliste de la radio m'a posé des questions, et je lui ai parlé de l'offre du Locle.", "en": "A journalist from the radio asked me some questions, and I told her about the offer from Le Locle.", "why": "De + le Locle: du Locle." },
+            { "bad": "Je n'ai pas encore osé de leur répondre.", "x": "Je n'ai pas encore osé leur répondre.", "en": "I haven't dared to answer them yet.", "why": "Oser + infinitive, with no de." },
+            { "bad": "J'ai dû leur répondre la semaine dernière, mais j'hésite encore.", "x": "J'aurais dû leur répondre la semaine dernière, mais j'hésite encore.", "en": "I should have answered them last week, but I still can't decide.", "why": "I should have: j'aurais dû. J'ai dû = I had to." },
+            { "bad": "Si j'avais trouvé un poste comme ça en France, je n'aurais pas hésitée une seconde.", "x": "Si j'avais trouvé un poste comme ça en France, je n'aurais pas hésité une seconde.", "en": "If I had found a job like that in France, I wouldn't have hesitated for a second.", "why": "With avoir and no object before it, no agreement: hésité." },
+            { "bad": "Qu'est-ce que tu aurais fait à ma place ? Répond-moi vite. Bises, Inès", "x": "Qu'est-ce que tu aurais fait à ma place ? Réponds-moi vite. Bises, Inès", "en": "What would you have done in my place? Answer me soon. Love, Inès", "why": "The tu command of répondre: réponds." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Think of a choice you made: a job, a move, a course. Say what would have happened if you had chosen differently, and what your life would be like today.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "If: si j'avais, si j'étais", "type": "regex", "pattern": "(?<!\\p{L})(?:si|s['’](?=ils?(?!\\p{L})))\\s*(?:\\p{L}+['’]\\s*|\\p{L}+\\s+){0,3}?(?:avais|avait|avions|aviez|avaient|étais|était|étions|étiez|étaient)(?!\\p{L})", "flags": "iu" },
+                { "label": "What would have happened: j'aurais, je serais + participle", "type": "regex", "pattern": "(?<!\\p{L})(?:aurais|aurait|aurions|auriez|auraient|serais|serait|serions|seriez|seraient)\\s+(?:[\\p{L}'’]+\\s+){0,2}?\\p{L}+(?:é|ée|és|ées|i|ie|is|ies|u|ue|us|ues|it|ite|its|ites|ert|erte|erts|ertes|û)(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Il y a dix ans, j'ai refusé un poste à Édimbourg, parce que je ne voulais pas quitter mes amis. Si j'avais accepté, j'aurais gagné beaucoup plus d'argent. Je ne serais peut-être jamais venue à Bristol, et je n'aurais pas rencontré mon mari. Aujourd'hui, je vivrais en Écosse, et je ne parlerais sans doute pas français !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-01-l2",
+      "title": "I should have, you could have",
+      "canDo": "say what you or others should have done, reproach someone kindly, and answer a reproach",
+      "intro": "The past conditional of devoir, pouvoir and falloir gives regret and reproach: j'aurais dû (I should have), tu aurais pu (you could have), il aurait fallu (it would have been necessary). Each one takes an infinitive.",
+      "words": [
+        { "x": "regrettable", "en": "regrettable, unfortunate" },
+        { "x": "culpabiliser", "en": "to feel guilty" },
+        { "x": "fautif / fautive", "en": "at fault" },
+        { "x": "une maladresse", "en": "a blunder, a clumsy act" },
+        { "x": "démissionner", "en": "to resign" },
+        { "x": "une démission", "en": "a resignation" },
+        { "x": "une ascension", "en": "a rise (in a career)" },
+        { "x": "licencier", "en": "to lay off, to dismiss" },
+        { "x": "un licenciement", "en": "a dismissal, a lay-off" },
+        { "x": "être muté / mutée", "en": "to be transferred (work)" },
+        { "x": "une mutation", "en": "a transfer (work)" },
+        { "x": "un sacrifice", "en": "a sacrifice" },
+        { "x": "navré / navrée", "en": "very sorry" },
+        { "x": "décevoir", "en": "to disappoint" },
+        { "x": "rétrospectivement", "en": "looking back" },
+        { "x": "amer / amère", "en": "bitter" },
+        { "x": "l'amertume (f)", "en": "bitterness" },
+        { "x": "tant pis", "en": "too bad, never mind" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Regret" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["J'aurais dû partir plus tôt.", "I should have left earlier."],
+          ["Je n'aurais pas dû accepter.", "I shouldn't have accepted."],
+          ["J'aurais pu travailler en Suisse.", "I could have worked in Switzerland."],
+          ["J'aurais aimé rester.", "I would have liked to stay."],
+          ["J'aurais voulu que tu sois là.", "I wish you had been there."],
+          ["J'aurais préféré que tu me le dises.", "I'd rather you had told me."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>J'aurais aimé, j'aurais voulu, j'aurais préféré</i> take an infinitive when the subject stays the same, and <i>que</i> + subjunctive when it changes: <i>J'aurais aimé partir. J'aurais aimé que tu partes.</i> In every person: <i>tu aurais dû, il aurait dû, nous aurions dû, vous auriez dû, ils auraient dû</i>." },
+        { "t": "h", "text": "Reproach" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Tu aurais pu me le dire !", "You could have told me!"],
+          ["Vous auriez dû me prévenir.", "You should have warned me."],
+          ["Il aurait fallu réserver.", "We should have booked."],
+          ["Il aurait mieux valu attendre.", "It would have been better to wait."],
+          ["Tu aurais quand même pu téléphoner.", "You could at least have phoned."],
+          ["Tu n'aurais peut-être pas dû.", "Perhaps you shouldn't have."],
+          ["On aurait dit qu'il avait peur.", "You'd have thought he was afraid."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "After <i>dû</i> and <i>pu</i>, the pronouns go before the infinitive: <i>Tu aurais pu me le dire. Je n'aurais pas dû le lui dire.</i> In a plain past conditional they go before the helper: <i>Je le lui aurais dit.</i> <i>Il aurait fallu</i> and <i>il aurait mieux valu</i> have only the il form." },
+        { "t": "h", "text": "Answering a reproach" },
+        { "t": "list", "items": [
+          "<i>Tu as raison, j'aurais dû.</i> You're right, I should have.",
+          "<i>Je ne pouvais pas savoir.</i> I couldn't have known.",
+          "<i>Comment est-ce que j'aurais pu le savoir ?</i> How could I have known?",
+          "<i>Je suis navré(e).</i> I'm very sorry.",
+          "<i>C'était une maladresse.</i> That was clumsy of me."
+        ] },
+        { "t": "h", "text": "No regrets" },
+        { "t": "list", "items": [
+          "<i>Je ne regrette rien.</i> I regret nothing.",
+          "<i>Si c'était à refaire, je le referais.</i> If I had to do it again, I would.",
+          "<i>Tant pis.</i> Never mind. Too bad.",
+          "<i>C'est la vie.</i> That's life.",
+          "<i>avoir des regrets, avoir des remords</i>: to have regrets, to feel remorse"
+        ] },
+        { "t": "h", "text": "Choices in a working life" },
+        { "t": "list", "items": [
+          "<i>changer de métier</i>: to change careers",
+          "<i>quitter son emploi, démissionner</i>: to leave your job, to resign",
+          "<i>être licencié(e)</i>: to be laid off",
+          "<i>être muté(e) à Lyon</i>: to be transferred to Lyon",
+          "<i>une carrière, une reconversion</i>: a career, a change of career",
+          "<i>une ascension rapide</i>: a quick rise"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "J'aurais dû démissionner il y a deux ans.", "en": "I should have resigned two years ago." },
+          { "x": "Vous auriez pu me prévenir de votre mutation.", "en": "You could have told me about your transfer." },
+          { "x": "Il aurait mieux valu ne rien dire.", "en": "It would have been better to say nothing." },
+          { "x": "Elle ne regrette rien, même si sa démission a déçu son patron.", "en": "She regrets nothing, even if her resignation disappointed her boss." },
+          { "x": "Rétrospectivement, ce sacrifice était inutile.", "en": "Looking back, that sacrifice was pointless." },
+          { "x": "Ne culpabilise pas : tu ne pouvais pas savoir.", "en": "Don't feel guilty: you couldn't have known." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'ai dû partir plus tôt</i>, for I should have left earlier, is wrong: <i>J'aurais dû partir plus tôt.</i> (<i>J'ai dû</i>: I had to.)<br><i>Tu pourrais avoir téléphoné</i>, for you could have phoned, is wrong: <i>Tu aurais pu téléphoner.</i><br><i>Je suis déceptionné</i> is wrong: <i>Je suis déçu.</i>" }
+      ],
+      "rules": [
+        "j'aurais dû + infinitive: I should have; j'aurais pu: I could have",
+        "il aurait fallu, il aurait mieux valu + infinitive: only the il form",
+        "j'aurais aimé, voulu, préféré + infinitive, or que + subjunctive",
+        "Pronouns before the infinitive: Tu aurais pu me le dire.",
+        "j'ai dû = I had to; j'aurais dû = I should have"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "I should have left earlier.", "options": ["J'ai dû partir plus tôt.", "Je devrais avoir parti plus tôt.", "J'aurais dû partir plus tôt."], "answer": 2, "why": "I should have: j'aurais dû + infinitive." },
+            { "q": "Votre amie vous dit cela. Avez-vous téléphoné ?", "en": "Your friend says this to you. Did you phone?", "x": "Tu aurais quand même pu téléphoner !", "options": ["Oui, plusieurs fois.", "Non, et elle n'est pas contente.", "Oui, mais trop tard."], "optionsEn": ["Yes, several times.", "No, and she's annoyed.", "Yes, but too late."], "answer": 1, "why": "Tu aurais pu = you could have: you didn't." },
+            { "q": "Pourquoi est-il parti plus tôt ?", "en": "Why did he leave early?", "x": "J'ai dû partir plus tôt : ma fille était malade.", "options": ["Il était obligé : sa fille était malade.", "Il aurait dû partir encore plus tôt.", "Il n'est pas parti."], "optionsEn": ["He had to: his daughter was ill.", "He should have left even earlier.", "He didn't leave."], "answer": 0, "why": "J'ai dû = I had to." },
+            { "q": "Que pense-t-elle ?", "en": "What does she think?", "x": "Il aurait mieux valu attendre la réponse.", "options": ["On attend encore la réponse.", "Attendre la réponse a été une erreur.", "Il aurait été préférable d'attendre la réponse."], "optionsEn": ["They're still waiting for the answer.", "Waiting for the answer was a mistake.", "It would have been better to wait for the answer."], "answer": 2, "why": "Il aurait mieux valu = it would have been better." },
+            { "q": "Regrette-t-il d'être parti ?", "en": "Does he regret leaving?", "x": "Si c'était à refaire, je le referais.", "options": ["Non, il le referait.", "Oui, beaucoup.", "Il ne sait pas encore."], "optionsEn": ["No, he would do it again.", "Yes, very much.", "He doesn't know yet."], "answer": 0, "why": "Je le referais = I would do it again." },
+            { "q": "A colleague is cross that you didn't warn him about a strike. You couldn't have known about it. What do you say?", "options": ["Je ne pourrais pas savoir.", "Je ne pouvais pas savoir.", "Je n'aurai pas su."], "answer": 1, "why": "I couldn't have known: je ne pouvais pas savoir." },
+            { "q": "You could have told me! (to a friend)", "options": ["Tu aurais pu le me dire !", "Tu as pu me le dire !", "Tu aurais pu me le dire !"], "answer": 2, "why": "Me before le, both before the infinitive." },
+            { "q": "Your friend feels guilty about a mistake that wasn't his fault. What do you say?", "options": ["Tant pis pour toi.", "Ne culpabilise pas, tu ne pouvais pas savoir.", "Tu aurais dû culpabiliser."], "answer": 1, "why": "Ne culpabilise pas = don't feel guilty." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Regret and reproach",
+          "help": "One or two words in each gap. The English in brackets helps where there is a bracket.",
+          "items": [
+            { "q": "Vous ___ dû me prévenir.", "x": "auriez", "en": "You should have warned me.", "why": "Vous auriez dû." },
+            { "q": "Il aurait ___ réserver. (been necessary)", "x": "fallu", "en": "We should have booked.", "why": "Il aurait fallu + infinitive." },
+            { "q": "Il aurait mieux ___ attendre.", "x": "valu", "en": "It would have been better to wait.", "why": "Il aurait mieux valu." },
+            { "q": "Nous ___ pu gagner.", "x": "aurions", "en": "We could have won.", "why": "Nous aurions pu." },
+            { "q": "J'aurais aimé que tu ___ là. (être)", "x": "sois", "en": "I wish you had been there.", "why": "Que + subjunctive: sois." },
+            { "q": "Tu pars ? Tu aurais pu ___ dire ! (it, to me)", "x": "me le", "en": "You're leaving? You could have told me!", "why": "Me before le, both before dire." },
+            { "q": "Je n'aurais pas dû ___ dire. (it, to her)", "x": "le lui", "en": "I shouldn't have told her.", "why": "Le before lui, both before dire." },
+            { "q": "Ils auraient ___ partir plus tôt. (should)", "x": "dû", "en": "They should have left earlier.", "why": "Dû, with a circumflex." },
+            { "q": "Ne ___ pas : ce n'est pas de ta faute. (culpabiliser)", "x": "culpabilise", "en": "Don't feel guilty: it isn't your fault.", "why": "The tu command: ne culpabilise pas." },
+            { "q": "Sa démission a ___ toute l'équipe. (décevoir)", "x": "déçu", "en": "Her resignation disappointed the whole team.", "why": "Décevoir: déçu, with a cedilla." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I shouldn't have accepted.", "x": "Je n'aurais pas dû accepter.", "why": "Ne ... pas round the helper." },
+            { "en": "You should have warned me. (formal)", "x": "Vous auriez dû me prévenir.", "why": "Me before the infinitive." },
+            { "en": "It would have been better to wait.", "x": "Il aurait mieux valu attendre.", "why": "Il aurait mieux valu + infinitive." },
+            { "en": "We should have booked.", "x": "Il aurait fallu réserver.", "alts": ["Nous aurions dû réserver.", "On aurait dû réserver."], "why": "Il aurait fallu, or nous aurions dû." },
+            { "en": "I would have liked you to come. (to a friend)", "x": "J'aurais aimé que tu viennes.", "alts": ["J'aurais voulu que tu viennes."], "why": "Another subject: que + subjunctive." },
+            { "en": "I regret nothing.", "x": "Je ne regrette rien.", "why": "Ne ... rien." },
+            { "en": "You're right, I should have. (to a friend)", "x": "Tu as raison, j'aurais dû.", "alts": ["Tu as raison : j'aurais dû."], "why": "J'aurais dû can stand alone." },
+            { "en": "She was transferred to Lyon, and she didn't dare to say no.", "x": "Elle a été mutée à Lyon, et elle n'a pas osé dire non.", "alts": ["Elle a été mutée à Lyon et elle n'a pas osé dire non.", "Elle a été mutée à Lyon, et elle n'a pas osé refuser.", "Elle a été mutée à Lyon et elle n'a pas osé refuser."], "why": "Être muté(e); oser + infinitive." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "You could have told me.", "x": "Tu aurais pu me le dire.", "chips": ["tu", "aurais", "pu", "me", "le", "dire"] },
+            { "en": "I shouldn't have told him.", "x": "Je n'aurais pas dû le lui dire.", "chips": ["je", "n'aurais", "pas", "dû", "le", "lui", "dire"] },
+            { "en": "It would have been better to wait.", "x": "Il aurait mieux valu attendre.", "chips": ["il", "aurait", "mieux", "valu", "attendre"] },
+            { "en": "We would have liked to stay.", "x": "Nous aurions aimé rester.", "chips": ["nous", "aurions", "aimé", "rester"] },
+            { "en": "They should have warned us.", "x": "Ils auraient dû nous prévenir.", "chips": ["ils", "auraient", "dû", "nous", "prévenir"] },
+            { "en": "If I had to do it again, I would.", "x": "Si c'était à refaire, je le referais.", "chips": ["si", "c'était", "à", "refaire,", "je", "le", "referais"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Think of a decision at work or in your studies. Say what you should have done, what you could have done, and whether you regret it.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "I should have: j'aurais dû", "type": "regex", "pattern": "aurai[st] d[ûu]|aurions d[ûu]|auraient d[ûu]", "flags": "iu" },
+                { "label": "I could have, it would have been: j'aurais pu, il aurait été", "type": "regex", "pattern": "aurai[st] (?:pu|aim[ée]|voulu|pr[ée]f[ée]r[ée]|[ée]t[ée])|aurait (?:fallu|mieux valu)|aurions pu", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Il y a cinq ans, mon entreprise m'a proposé une mutation à Manchester, et j'ai refusé. J'aurais dû accepter, car le poste était plus intéressant. J'aurais pu apprendre beaucoup, et mon salaire aurait été plus élevé. Mais ma fille commençait le lycée, et il aurait été difficile de déménager. Finalement, je ne regrette rien."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-01-l3",
+      "title": "Probably, no doubt, I'm not sure: work across the border",
+      "canDo": "say how sure you are, hesitate while you think, and talk about working across the border",
+      "intro": "Words for how sure you are, from certain to unlikely, with the mood each one takes. Then phrases for hesitating while you speak, and the words for working across the border.",
+      "words": [
+        { "x": "un frontalier / une frontalière", "en": "a cross-border worker" },
+        { "x": "la douane", "en": "customs" },
+        { "x": "un douanier / une douanière", "en": "a customs officer" },
+        { "x": "faire la navette", "en": "to commute" },
+        { "x": "une navette", "en": "a shuttle" },
+        { "x": "un bouchon", "en": "a traffic jam (and a cork)" },
+        { "x": "le coût de la vie", "en": "the cost of living" },
+        { "x": "un franc suisse", "en": "a Swiss franc" },
+        { "x": "le taux de change", "en": "the exchange rate" },
+        { "x": "un permis de travail", "en": "a work permit" },
+        { "x": "vraisemblablement", "en": "in all likelihood" },
+        { "x": "sûrement", "en": "surely, very probably" },
+        { "x": "un trajet quotidien", "en": "a daily journey" },
+        { "x": "un mode de vie", "en": "a way of life" },
+        { "x": "le carburant", "en": "fuel" },
+        { "x": "attirant / attirante", "en": "attractive (a place, an offer)" },
+        { "x": "un écart", "en": "a gap, a difference" },
+        { "x": "une contrepartie", "en": "something in return, a price to pay" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "How sure" },
+        { "t": "table", "head": ["French", "Then", "In English"], "rows": [
+          ["Je suis certain(e) que, je suis persuadé(e) que", "indicative", "I'm certain that, I'm convinced that"],
+          ["Il est évident que", "indicative", "It's obvious that"],
+          ["Il est très probable que, il est probable que", "indicative", "It's very likely that, it's likely that"],
+          ["Il est possible que, il se peut que", "subjunctive", "It's possible that, it may be that"],
+          ["Il est peu probable que", "subjunctive", "It's unlikely that"],
+          ["Il n'est pas certain que, je ne suis pas sûr(e) que", "subjunctive", "It isn't certain that, I'm not sure that"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Il est probable que</i> takes the indicative: <i>Il est probable que la ligne fermera.</i> <i>Il est possible que, il se peut que</i> and <i>il est peu probable que</i> take the subjunctive: <i>Il se peut qu'elle vienne. Il est peu probable qu'il accepte.</i>" },
+        { "t": "h", "text": "Adverbs" },
+        { "t": "list", "items": [
+          "<i>sûrement, sans doute</i>: very probably, probably",
+          "<i>probablement, vraisemblablement</i>: probably, in all likelihood",
+          "<i>sans aucun doute</i>: certainly, without a doubt",
+          "<i>peut-être</i>: perhaps"
+        ] },
+        { "t": "p", "html": "In a simple tense the adverb goes after the verb: <i>Il viendra sans doute.</i> In a compound tense it goes between the helper and the participle: <i>Il a probablement oublié.</i> In speech, <i>peut-être que</i> can start the sentence: <i>Peut-être qu'il viendra.</i> Careful writing also has <i>Peut-être viendra-t-il.</i>" },
+        { "t": "h", "text": "Hesitating" },
+        { "t": "list", "items": [
+          "<i>Je ne sais pas trop.</i> I don't really know.",
+          "<i>J'hésite.</i> I can't decide.",
+          "<i>Je me demande si ...</i> I wonder if ...",
+          "<i>Comment dire ...</i> How can I put it ...",
+          "<i>Disons que ...</i> Let's say ...",
+          "<i>Je dirais que ...</i> I'd say ...",
+          "<i>C'est difficile à dire.</i> It's hard to say.",
+          "<i>Ça dépend.</i> It depends."
+        ] },
+        { "t": "h", "text": "Working across the border" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["un frontalier, une frontalière", "someone who lives in France and works in Switzerland"],
+          ["traverser la frontière, passer la douane", "to cross the border, to go through customs"],
+          ["faire la navette entre Morteau et Le Locle", "to commute between Morteau and Le Locle"],
+          ["une heure de route, les bouchons", "an hour's drive, the traffic jams"],
+          ["un salaire en francs suisses", "a salary in Swiss francs"],
+          ["le coût de la vie, le taux de change", "the cost of living, the exchange rate"],
+          ["en contrepartie", "in return, in exchange"],
+          ["le Haut-Doubs, la vallée, le plateau", "the Haut-Doubs, the valley, the plateau"]
+        ], "targetCols": [0] },
+        { "t": "ex", "items": [
+          { "x": "Il est probable que la ligne fermera l'année prochaine.", "en": "The line will probably close next year." },
+          { "x": "Il a sans doute oublié l'heure du train.", "en": "He's probably forgotten the time of the train." },
+          { "x": "Il est peu probable qu'elle accepte ce poste.", "en": "She's unlikely to accept that job." },
+          { "x": "Ma voisine fait la navette entre Morteau et La Chaux-de-Fonds.", "en": "My neighbour commutes between Morteau and La Chaux-de-Fonds." },
+          { "x": "Les salaires sont attirants, mais le trajet quotidien est long.", "en": "The salaries are attractive, but the daily journey is long." },
+          { "x": "Il gagne plus, mais en contrepartie, il voit moins ses enfants.", "en": "He earns more, but in return he sees less of his children." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Il est probable qu'il vienne</i> is wrong: <i>Il est probable qu'il viendra.</i><br><i>Il a oublié probablement</i> is wrong: <i>Il a probablement oublié.</i><br><i>Sans doute</i>, for certainly, is wrong: <i>sans aucun doute.</i>" }
+      ],
+      "rules": [
+        "Indicative: je suis sûr que, il est probable que: Il est probable que la ligne fermera.",
+        "Subjunctive: il est possible que, il se peut que, il est peu probable que",
+        "sans doute = probably; sans aucun doute = certainly",
+        "Adverb between helper and participle: il a probablement oublié",
+        "faire la navette = to commute; un frontalier lives in France and works in Switzerland"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Il est probable que le train ___ en retard.", "options": ["sera", "soit", "serait"], "answer": 0, "why": "Il est probable que + indicative." },
+            { "q": "Que pense-t-elle ?", "en": "What does she think?", "x": "Il viendra sans doute demain.", "options": ["Il viendra, c'est certain.", "Il viendra probablement.", "Il ne viendra pas."], "optionsEn": ["He'll come, it's certain.", "He'll probably come.", "He won't come."], "answer": 1, "why": "Sans doute = probably." },
+            { "q": "Que pense-t-il ?", "en": "What does he think?", "x": "Il est peu probable qu'elle accepte.", "options": ["Elle acceptera sans doute.", "Elle a déjà accepté.", "Elle n'acceptera probablement pas."], "optionsEn": ["She'll probably accept.", "She has already accepted.", "She probably won't accept."], "answer": 2, "why": "Il est peu probable = it's unlikely." },
+            { "q": "Que fait la sœur de votre amie ?", "en": "What does your friend's sister do?", "x": "Ma sœur fait la navette entre Morteau et Le Locle.", "options": ["Elle conduit une navette.", "Elle fait le trajet entre les deux villes tous les jours.", "Elle s'est installée au Locle."], "optionsEn": ["She drives a shuttle bus.", "She travels between the two towns every day.", "She has moved to Le Locle."], "answer": 1, "why": "Faire la navette = to commute." },
+            { "q": "He has probably forgotten.", "options": ["Il probablement a oublié.", "Il a oublié probablement.", "Il a probablement oublié."], "answer": 2, "why": "Between the helper and the participle." },
+            { "q": "A friend asks if you'll take a job abroad. You haven't decided. What do you say?", "options": ["J'hésite, je ne sais pas trop.", "Sans aucun doute.", "Je suis persuadé que oui."], "answer": 0, "why": "J'hésite = I can't decide." },
+            { "q": "Que se passe-t-il le soir ?", "en": "What happens in the evening?", "x": "Le soir, il y a toujours des bouchons à la frontière.", "options": ["Les voitures avancent lentement à la frontière.", "La frontière est fermée.", "Les douaniers rentrent chez eux."], "optionsEn": ["The cars move slowly at the border.", "The border is closed.", "The customs officers go home."], "answer": 0, "why": "Un bouchon = a traffic jam." },
+            { "q": "It may be that she's ill.", "options": ["Il se peut qu'elle est malade.", "Il se peut qu'elle serait malade.", "Il se peut qu'elle soit malade."], "answer": 2, "why": "Il se peut que + subjunctive." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "How sure, and the border",
+          "help": "One word in each gap. A verb in brackets goes in the right form; English in brackets gives the meaning.",
+          "items": [
+            { "q": "Il est probable qu'elle ___ le poste. (accepter, future)", "x": "acceptera", "en": "She'll probably accept the job.", "why": "Il est probable que + indicative." },
+            { "q": "Il se peut qu'il ___ en retard. (être)", "x": "soit", "en": "He may be late.", "why": "Il se peut que + subjunctive." },
+            { "q": "Il est peu probable que la région ___ d'avis. (changer)", "x": "change", "en": "The region is unlikely to change its mind.", "why": "Il est peu probable que + subjunctive." },
+            { "q": "Je suis persuadé qu'il ___ raison. (avoir, present)", "x": "a", "en": "I'm convinced he's right.", "why": "Persuadé que + indicative." },
+            { "q": "Ils ont ___ raté le car. (probably)", "x": "probablement", "alts": ["sans doute", "sûrement", "vraisemblablement"], "en": "They've probably missed the coach.", "why": "Between the helper and the participle." },
+            { "q": "Elle fait la ___ entre Morteau et Le Locle. (commute)", "x": "navette", "en": "She commutes between Morteau and Le Locle.", "why": "Faire la navette." },
+            { "q": "Le soir, il y a des ___ sur la route de la frontière. (traffic jams)", "x": "bouchons", "en": "In the evening there are traffic jams on the road to the border.", "why": "Un bouchon, des bouchons." },
+            { "q": "Il faut passer la ___ pour entrer en Suisse. (customs)", "x": "douane", "en": "You have to go through customs to get into Switzerland.", "why": "La douane." },
+            { "q": "Les salaires sont plus élevés, mais en ___, le trajet est long. (return)", "x": "contrepartie", "en": "The salaries are higher, but in return the journey is long.", "why": "En contrepartie = in return." },
+            { "q": "C'est difficile à ___ : ça dépend du salaire. (say)", "x": "dire", "en": "It's hard to say: it depends on the salary.", "why": "C'est difficile à dire." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The line will probably close.", "x": "Il est probable que la ligne fermera.", "alts": ["La ligne fermera probablement.", "La ligne fermera sans doute.", "La ligne va probablement fermer.", "La ligne va sans doute fermer.", "Il est probable que la ligne va fermer.", "La ligne fermera sûrement."], "why": "Il est probable que + indicative." },
+            { "en": "She has probably forgotten.", "x": "Elle a probablement oublié.", "alts": ["Elle a sans doute oublié.", "Elle a sûrement oublié.", "Elle a vraisemblablement oublié."], "why": "The adverb between the helper and the participle." },
+            { "en": "It's unlikely that he'll come.", "x": "Il est peu probable qu'il vienne.", "why": "Il est peu probable que + subjunctive." },
+            { "en": "I don't really know, it's hard to say.", "x": "Je ne sais pas trop, c'est difficile à dire.", "alts": ["Je ne sais pas trop. C'est difficile à dire.", "Je ne sais pas trop : c'est difficile à dire."], "why": "Je ne sais pas trop = I don't really know." },
+            { "en": "My brother commutes between France and Switzerland.", "x": "Mon frère fait la navette entre la France et la Suisse.", "why": "Faire la navette entre ... et ..." },
+            { "en": "The cost of living is higher in Switzerland.", "x": "Le coût de la vie est plus élevé en Suisse.", "alts": ["En Suisse, le coût de la vie est plus élevé."], "why": "Le coût de la vie; en Suisse." },
+            { "en": "Perhaps she'll come.", "x": "Elle viendra peut-être.", "alts": ["Peut-être qu'elle viendra.", "Peut-être viendra-t-elle.", "Elle va peut-être venir."], "why": "Peut-être after the verb, or peut-être que first." },
+            { "en": "He earns more, but in return he spends two hours on the road.", "x": "Il gagne plus, mais en contrepartie, il passe deux heures sur la route.", "alts": ["Il gagne plus, mais en contrepartie il passe deux heures sur la route.", "Il gagne davantage, mais en contrepartie, il passe deux heures sur la route.", "Il gagne plus, mais en contrepartie, il passe deux heures sur la route chaque jour."], "why": "En contrepartie = in return." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "un frontalier", "en": "a cross-border worker" },
+            { "x": "la douane", "en": "customs" },
+            { "x": "un bouchon", "en": "a traffic jam" },
+            { "x": "le taux de change", "en": "the exchange rate" },
+            { "x": "le carburant", "en": "fuel" },
+            { "x": "un écart", "en": "a gap, a difference" },
+            { "x": "un mode de vie", "en": "a way of life" },
+            { "x": "un permis de travail", "en": "a work permit" }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line. These points come from B1 and earlier.",
+          "items": [
+            { "bad": "Il faut que tu viens avant midi.", "x": "Il faut que tu viennes avant midi.", "en": "You must come before noon.", "why": "Il faut que + subjunctive." },
+            { "bad": "Bien qu'il pleut, le car est à l'heure.", "x": "Bien qu'il pleuve, le car est à l'heure.", "en": "Although it's raining, the coach is on time.", "why": "Bien que + subjunctive." },
+            { "bad": "Je t'appelle pour que tu sais l'heure de la réunion.", "x": "Je t'appelle pour que tu saches l'heure de la réunion.", "en": "I'm calling so that you know the time of the meeting.", "why": "Pour que + subjunctive." },
+            { "bad": "Je pense qu'il soit trop tard.", "x": "Je pense qu'il est trop tard.", "en": "I think it's too late.", "why": "Je pense que + indicative." },
+            { "bad": "J'espère que tu viennes jeudi.", "x": "J'espère que tu viendras jeudi.", "alts": ["J'espère que tu viens jeudi."], "en": "I hope you'll come on Thursday.", "why": "Espérer que + indicative." },
+            { "bad": "C'est l'offre que je t'ai parlé.", "x": "C'est l'offre dont je t'ai parlé.", "en": "It's the offer I told you about.", "why": "Parler de: dont." },
+            { "bad": "Ce que j'ai besoin, c'est d'un peu de temps.", "x": "Ce dont j'ai besoin, c'est d'un peu de temps.", "en": "What I need is a bit of time.", "why": "Avoir besoin de: ce dont." },
+            { "bad": "Le dossier ? Je lui l'ai envoyé hier.", "x": "Le dossier ? Je le lui ai envoyé hier.", "en": "The file? I sent it to him yesterday.", "why": "Le before lui." },
+            { "bad": "Elle m'a dit qu'elle viendra le lendemain.", "x": "Elle m'a dit qu'elle viendrait le lendemain.", "en": "She told me she would come the next day.", "why": "Reported in the past: the conditional, viendrait." },
+            { "bad": "Les lettres que j'ai écrit sont parties hier.", "x": "Les lettres que j'ai écrites sont parties hier.", "en": "The letters I wrote went yesterday.", "why": "Que = les lettres, before avoir: écrites." },
+            { "bad": "J'aime trains, mais je déteste les bouchons.", "x": "J'aime les trains, mais je déteste les bouchons.", "en": "I like trains, but I hate traffic jams.", "why": "A general statement takes les." },
+            { "bad": "Ma sœur est une infirmière en Suisse.", "x": "Ma sœur est infirmière en Suisse.", "en": "My sister is a nurse in Switzerland.", "why": "A job after être: no article." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Would you work in another country to earn more? Say how likely it is, hesitate if you need to, and give one advantage and one drawback.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "How sure: probablement, sans doute, il est peu probable que", "type": "regex", "pattern": "probabl|sans doute|s[ûu]rement|peut-[êe]tre|il se peut|possible|certaine?s?(?!\\p{L})|persuad[ée]", "flags": "iu" },
+                { "label": "An advantage and a drawback: mais, en contrepartie", "type": "regex", "pattern": "(?<!\\p{L})mais(?!\\p{L})|en contrepartie|cependant|pourtant|en revanche", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "C'est difficile à dire. Je ne sais pas trop, mais je travaillerais probablement en Suisse pour un an ou deux. Les salaires sont attirants, et j'aimerais vivre dans les montagnes. En contrepartie, je verrais moins ma famille, et le coût de la vie est plus élevé. Il est peu probable que je parte avant la fin de mes études."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b2-01-story",
+      "title": "Décision en juin",
+      "band": "B2",
+      "recap": "In April, on the platform of the gare Viotte, a notice announced a study on the future of the ligne des Horlogers, the train from Besançon to Morteau, and a public meeting in September. Théo read it twice. The bookshop was saved on the last evening of March, and Annie Lacroix's novel comes out in October.",
+      "cast": [
+        ["Nina", "from Leeds; teaches English in the evenings and now reports for Julien's local radio"],
+        ["Hélène Faivre", "the regional councillor for transport"],
+        ["Aurélie Mougin", "a nurse from Morteau who works in Switzerland"],
+        ["Théo", "Claire's son, 16, in his last year at the watchmaking school at Morteau"],
+        ["Inès Cuenot", "a young watchmaker just trained at Morteau"],
+        ["Lucien", "the old watchmaker at 12, rue du Cadran"],
+        ["Jeanne", "his partner in the shop"],
+        ["Karim", "history teacher, a friend of Nina and Samia"],
+        ["Julien", "a journalist at the local radio"]
+      ],
+      "paras": [
+        [
+          { "x": "Le jeudi 2 septembre, il pleuvait sur Besançon, et pourtant, à six heures et demie, le gymnase d'un collège, près de la gare Viotte, était plein à craquer.", "en": "On Thursday 2 September it was raining on Besançon, and yet at half past six the gym of a secondary school near the gare Viotte was packed." },
+          { "x": "Nina était assise au premier rang, avec un micro et un casque.", "en": "Nina was sitting in the front row, with a microphone and headphones." },
+          { "x": "Depuis le 1er septembre, elle a un CDI à L'Atelier des langues, où elle donne ses cours d'anglais le soir, et elle travaille trois jours par semaine pour la radio de Julien.", "en": "Since 1 September she has had a permanent contract at L'Atelier des langues, where she teaches her English classes in the evenings, and she works three days a week for Julien's radio." },
+          { "x": "Le samedi, elle aide encore Claire à la librairie.", "en": "On Saturdays she still helps Claire in the bookshop." },
+          { "x": "Ce soir-là, c'était son premier reportage.", "en": "That evening was her first report." }
+        ],
+        [
+          { "x": "À l'heure exacte, une femme en tailleur gris est montée sur l'estrade : Hélène Faivre, conseillère régionale chargée des transports.", "en": "On the dot, a woman in a grey suit went up onto the stage: Hélène Faivre, the regional councillor in charge of transport." },
+          { "x": "Vous le savez tous : cette ligne est vieille, et elle a besoin de travaux.", "en": "You all know it: this line is old, and it needs work.", "s": "Hélène Faivre" },
+          { "x": "À partir de l'automne 2028, elle sera fermée pendant deux ans, et des cars feront le trajet à la place des trains.", "en": "From autumn 2028 it will be closed for two years, and coaches will make the journey instead of the trains.", "s": "Hélène Faivre" },
+          { "x": "Je vais aussi vous dire les choses franchement : la région étudie une autre solution, garder les cars pour toujours.", "en": "I'm also going to be frank with you: the region is studying another solution, keeping the coaches for good.", "s": "Hélène Faivre" },
+          { "x": "Il est probable que nous connaîtrons le coût exact des travaux en mars. La décision sera prise en juin.", "en": "We will probably know the exact cost of the works in March. The decision will be taken in June.", "s": "Hélène Faivre" },
+          { "x": "Dans la salle, il y a eu un long murmure.", "en": "There was a long murmur in the hall." }
+        ],
+        [
+          { "x": "Au troisième rang, une femme brune s'est levée.", "en": "In the third row, a dark-haired woman stood up." },
+          { "x": "Je m'appelle Aurélie Mougin. Je suis infirmière, j'habite à Morteau et je travaille dans un hôpital en Suisse.", "en": "My name is Aurélie Mougin. I'm a nurse, I live in Morteau and I work in a hospital in Switzerland.", "s": "Aurélie" },
+          { "x": "Matin et soir, je fais une heure de route.", "en": "Morning and evening, I drive for an hour.", "s": "Aurélie" },
+          { "x": "Madame, si le train avait été à l'heure une seule fois cette année, j'aurais laissé ma voiture à la maison !", "en": "Madame, if the train had been on time just once this year, I would have left my car at home!", "s": "Aurélie" },
+          { "x": "Toute la salle a applaudi. Puis Théo a levé la main.", "en": "The whole hall clapped. Then Théo put his hand up." },
+          { "x": "Cette année, il ne dort plus à l'internat : il prend tous les matins le train de 6 h 50 pour son école, à Morteau.", "en": "This year he no longer sleeps at the boarding house: every morning he takes the 6.50 train to his school in Morteau." },
+          { "x": "Madame, si la ligne avait fermé avant la rentrée, qu'est-ce que j'aurais fait, moi ?", "en": "Madame, if the line had closed before the start of term, what would I have done?", "s": "Théo" },
+          { "x": "Vous auriez pris un car, et votre trajet aurait sans doute été plus long. Je ne vais pas vous mentir.", "en": "You would have taken a coach, and your journey would probably have been longer. I'm not going to lie to you.", "s": "Hélène Faivre" }
+        ],
+        [
+          { "x": "Après la réunion, Nina a cherché des voix pour son reportage.", "en": "After the meeting, Nina looked for voices for her report." },
+          { "x": "Près de la porte, une jeune femme lisait l'affiche de la région.", "en": "Near the door, a young woman was reading the region's poster." },
+          { "x": "Elle s'appelait Inès Cuenot, elle avait vingt-deux ans, et elle venait de finir sa formation à l'école d'horlogerie de Morteau.", "en": "Her name was Inès Cuenot, she was twenty-two, and she had just finished her training at the watchmaking school in Morteau." },
+          { "x": "Tu es frontalière ?", "en": "Do you work across the border?", "s": "Nina" },
+          { "x": "Pas encore. Une manufacture du Locle m'a fait une offre d'emploi. Le salaire est bien plus élevé que tout ce qu'on m'a proposé en France.", "en": "Not yet. A watch factory in Le Locle has offered me a job. The salary is much higher than anything I've been offered in France.", "s": "Inès" },
+          { "x": "Et tu as accepté ?", "en": "And have you accepted?", "s": "Nina" },
+          { "x": "Non, je n'ai pas encore osé dire oui. Si on m'avait posé la question il y a un an, j'aurais dit oui tout de suite.", "en": "No, I haven't dared to say yes yet. If someone had asked me a year ago, I would have said yes straight away.", "s": "Inès" },
+          { "x": "Mais si je pars, il est probable que je ne reviendrai jamais.", "en": "But if I go, I'll probably never come back.", "s": "Inès" }
+        ],
+        [
+          { "x": "Nina est rentrée à pied avec Lucien et Jeanne.", "en": "Nina walked home with Lucien and Jeanne." },
+          { "x": "Sur le pont Battant, Lucien s'est arrêté et il a regardé le Doubs.", "en": "On the pont Battant, Lucien stopped and looked at the Doubs." },
+          { "x": "En 1970, on m'a proposé une place dans une usine du Locle. J'avais dix-huit ans.", "en": "In 1970 I was offered a job in a factory in Le Locle. I was eighteen.", "s": "Lucien" },
+          { "x": "Si j'étais parti, j'aurais gagné plus, mais je n'aurais jamais pris la suite de mon père à la boutique.", "en": "If I had gone, I would have earned more, but I would never have taken over from my father in the shop.", "s": "Lucien" },
+          { "x": "Je ne vous aurais pas connues, Jeanne et toi. Et je serais peut-être riche aujourd'hui.", "en": "I wouldn't have known you, Jeanne and you. And perhaps I'd be rich today.", "s": "Lucien" },
+          { "x": "J'aurais peut-être dû partir. Mais je ne regrette rien.", "en": "Perhaps I should have gone. But I don't regret anything.", "s": "Lucien" },
+          { "x": "Riche, je ne sais pas. Mais moi, je sais une chose : nous aurions dû embaucher quelqu'un il y a un an.", "en": "Rich, I don't know. But I know one thing: we should have taken someone on a year ago.", "s": "Jeanne" },
+          { "x": "Depuis la réouverture, les réparations attendent des semaines sur les étagères.", "en": "Since the reopening, the repairs have been waiting for weeks on the shelves.", "s": "Jeanne" },
+          { "x": "Lucien n'a rien répondu.", "en": "Lucien didn't answer." }
+        ],
+        [
+          { "x": "Chez Claire, Samia et Karim attendaient Nina et Théo avec une soupe chaude.", "en": "At Claire's, Samia and Karim were waiting for Nina and Théo with hot soup." },
+          { "x": "Pendant le dîner, tout le monde a parlé de la ligne.", "en": "During dinner, everyone talked about the line." },
+          { "x": "Une ligne de train, c'est à ceux qui la prennent de la défendre.", "en": "A railway line has to be defended by the people who take it.", "s": "Karim" },
+          { "x": "Il y a eu un silence, et tout le monde à table l'a regardé.", "en": "There was a silence, and everyone at the table looked at him." },
+          { "x": "Quoi ? Pourquoi vous me regardez tous comme ça ?", "en": "What? Why are you all looking at me like that?", "s": "Karim" }
+        ],
+        [
+          { "x": "Le lendemain matin, à la radio, Nina a trouvé le texte de son reportage sur son bureau.", "en": "The next morning, at the radio, Nina found the script of her report on her desk." },
+          { "x": "Sous la dernière ligne, Julien avait écrit au stylo rouge :", "en": "Under the last line, Julien had written in red pen:" },
+          { "x": "« Décision en juin. Tu suis l'affaire jusqu'au bout. »", "en": "\"Decision in June. You follow the story to the end.\"" }
+        ]
+      ],
+      "gloss": [
+        { "x": "plein à craquer", "en": "packed, full to bursting" },
+        { "x": "un casque", "en": "here: headphones" },
+        { "x": "un tailleur", "en": "a woman's suit" },
+        { "x": "une estrade", "en": "a stage, a platform" },
+        { "x": "chargé / chargée de", "en": "in charge of" },
+        { "x": "à la place de", "en": "instead of" },
+        { "x": "franchement", "en": "frankly" },
+        { "x": "un murmure", "en": "a murmur" },
+        { "x": "brun / brune", "en": "dark-haired" },
+        { "x": "une affiche", "en": "a poster, a notice" },
+        { "x": "une manufacture", "en": "here: a watch factory" },
+        { "x": "élevé / élevée", "en": "high" },
+        { "x": "prendre la suite de quelqu'un", "en": "to take over from someone" },
+        { "x": "une affaire", "en": "here: a story, a case" },
+        { "x": "jusqu'au bout", "en": "to the end" }
+      ],
+      "questions": [
+        { "q": "Pourquoi Nina était-elle à la réunion ?", "en": "Why was Nina at the meeting?", "options": ["Elle prend le train tous les jours.", "Elle faisait son premier reportage pour la radio.", "Elle voulait parler à Hélène Faivre."], "optionsEn": ["She takes the train every day.", "She was doing her first report for the radio.", "She wanted to talk to Hélène Faivre."], "answer": 1 },
+        { "q": "Quelle autre solution la région étudie-t-elle ?", "en": "What other solution is the region studying?", "options": ["Garder les cars pour toujours", "Fermer la ligne dès mars", "Construire une nouvelle gare"], "optionsEn": ["Keeping the coaches for good", "Closing the line from March", "Building a new station"], "answer": 0 },
+        { "q": "Que dit Aurélie ?", "en": "What does Aurélie say?", "options": ["Elle prend le train tous les jours.", "Elle va quitter son travail en Suisse.", "Elle aurait laissé sa voiture si le train avait été à l'heure."], "optionsEn": ["She takes the train every day.", "She is going to leave her job in Switzerland.", "She would have left her car if the train had been on time."], "answer": 2 },
+        { "q": "Selon Hélène Faivre, qu'est-ce que Théo aurait fait si la ligne avait fermé ?", "en": "According to Hélène Faivre, what would Théo have done if the line had closed?", "options": ["Il serait resté à l'internat.", "Il aurait changé d'école.", "Il aurait pris un car, sans doute pour un trajet plus long."], "optionsEn": ["He would have stayed at the boarding house.", "He would have changed schools.", "He would have taken a coach, probably on a longer journey."], "answer": 2 },
+        { "q": "Pourquoi Inès n'a-t-elle pas encore dit oui ?", "en": "Why hasn't Inès said yes yet?", "options": ["Le salaire est trop bas.", "Elle pense qu'elle ne reviendrait sans doute jamais.", "Elle a déjà un poste à Besançon."], "optionsEn": ["The salary is too low.", "She thinks she would probably never come back.", "She already has a job in Besançon."], "answer": 1 },
+        { "q": "Qu'est-ce que Lucien aurait pu faire en 1970 ?", "en": "What could Lucien have done in 1970?", "options": ["Partir travailler au Locle", "Faire des études à Lyon", "Vendre la boutique de son père"], "optionsEn": ["Go and work in Le Locle", "Study in Lyon", "Sell his father's shop"], "answer": 0 },
+        { "q": "Selon Jeanne, qu'est-ce qu'ils auraient dû faire il y a un an ?", "en": "According to Jeanne, what should they have done a year ago?", "options": ["Fermer la boutique", "Partir en Suisse", "Embaucher quelqu'un"], "optionsEn": ["Close the shop", "Go to Switzerland", "Take someone on"], "answer": 2 },
+        { "q": "Quand la décision sur la ligne sera-t-elle prise ?", "en": "When will the decision on the line be taken?", "accept": ["en juin", "En juin.", "au mois de juin", "en juin prochain", "La décision sera prise en juin.", "Elle sera prise en juin."] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b2-01-t1",
+      "title": "Ligne des Horlogers : réunions publiques",
+      "band": "B2",
+      "paras": [
+        [
+          { "x": "Ligne des Horlogers (Besançon, Morteau, Le Locle) : les travaux et l'avenir de la ligne", "en": "The ligne des Horlogers (Besançon, Morteau, Le Locle): the works and the future of the line" },
+          { "x": "Invitation aux réunions publiques de septembre 2027", "en": "Invitation to the public meetings of September 2027" }
+        ],
+        [
+          { "x": "Madame, Monsieur,", "en": "Dear Sir or Madam," },
+          { "x": "Ouverte en 1884, la ligne des Horlogers relie Besançon au Locle, en Suisse, par Valdahon et Morteau.", "en": "Opened in 1884, the ligne des Horlogers links Besançon to Le Locle, in Switzerland, by way of Valdahon and Morteau." },
+          { "x": "Chaque jour, des élèves, des salariés et des frontaliers la prennent pour aller étudier ou travailler.", "en": "Every day, pupils, employees and cross-border workers take it to go to school or to work." },
+          { "x": "Aujourd'hui, ses voies et plusieurs de ses ponts doivent être rénovés.", "en": "Today its tracks and several of its bridges need to be renovated." }
+        ],
+        [
+          { "x": "Les travaux sont prévus à partir de l'automne 2028, pour une durée de deux ans environ.", "en": "The works are planned from autumn 2028, for about two years." },
+          { "x": "Pendant cette période, la ligne sera fermée entre Besançon et Morteau, et des cars remplaceront tous les trains.", "en": "During that time the line will be closed between Besançon and Morteau, and coaches will replace all the trains." },
+          { "x": "Les cars partiront aux mêmes heures que les trains d'aujourd'hui, avec un départ de plus à 5 h 30, le matin, pour les salariés qui commencent tôt.", "en": "The coaches will leave at the same times as today's trains, with one extra departure at 5.30 in the morning for employees who start early." },
+          { "x": "En car, le trajet sera plus long d'environ vingt minutes.", "en": "By coach, the journey will take about twenty minutes longer." }
+        ],
+        [
+          { "x": "La région a aussi demandé une étude sur l'avenir de la ligne après les travaux.", "en": "The region has also asked for a study on the future of the line after the works." },
+          { "x": "Cette étude compare deux solutions : rouvrir la ligne avec plus de trains aux heures de pointe, ou garder les cars, qui peuvent s'arrêter dans plus de villages.", "en": "This study compares two solutions: reopening the line with more trains at rush hour, or keeping the coaches, which can stop in more villages." },
+          { "x": "Aucune décision n'a encore été prise. Le conseil régional votera en juin 2028, après la consultation.", "en": "No decision has been taken yet. The regional council will vote in June 2028, after the consultation." }
+        ],
+        [
+          { "x": "Venez donner votre avis à l'une des trois réunions publiques :", "en": "Come and give your opinion at one of the three public meetings:" },
+          { "x": "Besançon, jeudi 2 septembre, 18 h 30, gymnase du collège, près de la gare Viotte ;", "en": "Besançon, Thursday 2 September, 6.30 pm, school gym, near the gare Viotte;" },
+          { "x": "Valdahon, jeudi 16 septembre, 18 h 30, salle des fêtes ;", "en": "Valdahon, Thursday 16 September, 6.30 pm, village hall;" },
+          { "x": "Morteau, jeudi 23 septembre, 18 h 30, salle des fêtes.", "en": "Morteau, Thursday 23 September, 6.30 pm, village hall." },
+          { "x": "Madame Hélène Faivre, conseillère régionale chargée des transports, présentera le projet et répondra à vos questions.", "en": "Madame Hélène Faivre, the regional councillor in charge of transport, will present the plan and answer your questions." },
+          { "x": "Entrée libre, sans inscription.", "en": "Free entry, no need to register." }
+        ],
+        [
+          { "x": "Vous ne pouvez pas venir ?", "en": "You can't come?" },
+          { "x": "Envoyez votre avis avant le 15 octobre 2027, par courrier au service des transports de la région, ou sur le site de la consultation.", "en": "Send your opinion before 15 October 2027, by post to the region's transport department, or on the consultation website." },
+          { "x": "Si vous prenez le train tous les jours, merci d'indiquer vos horaires et votre trajet : ces informations seront utiles à l'étude.", "en": "If you take the train every day, please give your times and your journey: this information will help the study." },
+          { "x": "Les horaires des cars donnés dans cette lettre sont provisoires.", "en": "The coach times given in this letter are provisional." }
+        ],
+        [
+          { "x": "Nous comptons sur votre participation.", "en": "We are counting on you to take part." },
+          { "x": "Le service des transports de la région", "en": "The region's transport department" }
+        ]
+      ],
+      "gloss": [
+        { "x": "relier", "en": "to link" },
+        { "x": "les heures de pointe (f)", "en": "rush hour" },
+        { "x": "le conseil régional", "en": "the regional council" },
+        { "x": "une consultation", "en": "here: a public consultation" },
+        { "x": "une salle des fêtes", "en": "a village hall, a function room" },
+        { "x": "une inscription", "en": "here: registering" },
+        { "x": "indiquer", "en": "to give, to state" },
+        { "x": "provisoire", "en": "provisional" },
+        { "x": "compter sur", "en": "to count on" },
+        { "x": "chargé / chargée de", "en": "in charge of" }
+      ],
+      "questions": [
+        { "q": "Qu'est-ce qui doit être rénové ?", "en": "What has to be renovated?", "options": ["Les gares", "Les voies et plusieurs ponts", "Les trains"], "optionsEn": ["The stations", "The tracks and several bridges", "The trains"], "answer": 1 },
+        { "q": "Que se passera-t-il entre Besançon et Morteau pendant les travaux ?", "en": "What will happen between Besançon and Morteau during the works?", "options": ["Les trains rouleront plus lentement.", "Il n'y aura aucun transport.", "Des cars remplaceront les trains."], "optionsEn": ["The trains will run more slowly.", "There will be no transport at all.", "Coaches will replace the trains."], "answer": 2 },
+        { "q": "Pour qui y aura-t-il un car à 5 h 30 ?", "en": "Who will there be a 5.30 coach for?", "options": ["Pour les salariés qui commencent tôt", "Pour les élèves", "Pour les frontaliers qui rentrent de Suisse"], "optionsEn": ["For employees who start early", "For pupils", "For cross-border workers coming back from Switzerland"], "answer": 0 },
+        { "q": "Qu'est-ce que l'étude compare ?", "en": "What does the study compare?", "options": ["Le prix du train et le prix de la voiture", "Deux solutions pour la ligne après les travaux", "Les salaires en France et en Suisse"], "optionsEn": ["The price of the train and the price of the car", "Two solutions for the line after the works", "Salaries in France and in Switzerland"], "answer": 1 },
+        { "q": "Quand le conseil régional prendra-t-il sa décision ?", "en": "When will the regional council take its decision?", "options": ["En septembre 2027", "En octobre 2027", "En juin 2028"], "optionsEn": ["In September 2027", "In October 2027", "In June 2028"], "answer": 2 },
+        { "q": "Vous prenez le train tous les jours, mais vous ne pouvez pas venir aux réunions. Que devez-vous faire ?", "en": "You take the train every day, but you can't come to the meetings. What should you do?", "options": ["Envoyer votre avis avant le 15 octobre, avec vos horaires et votre trajet", "Téléphoner à Madame Faivre", "Attendre le vote de juin"], "optionsEn": ["Send your opinion before 15 October, with your times and your journey", "Phone Madame Faivre", "Wait for the vote in June"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "b2-01-t2",
+      "title": "Frontaliers : la vie de l'autre côté",
+      "band": "B2",
+      "exam": true,
+      "gaps": [
+        { "id": "A", "para": 3, "at": 4 },
+        { "id": "B", "para": 5, "at": 2 },
+        { "id": "C", "para": 6, "at": 4 }
+      ],
+      "paras": [
+        [
+          { "x": "Il est cinq heures et demie du matin, et il fait encore nuit sur la route de Morteau au Locle.", "en": "It is half past five in the morning, and it is still dark on the road from Morteau to Le Locle." },
+          { "x": "Pourtant, à la frontière, la file de voitures avance déjà au pas, phares allumés.", "en": "Yet at the border the queue of cars is already moving at walking pace, headlights on." },
+          { "x": "Dans presque chaque voiture, il y a une seule personne, avec un café à côté du volant.", "en": "In almost every car there is just one person, with a coffee next to the steering wheel." },
+          { "x": "Ce sont des frontaliers : ils vivent en France et travaillent en Suisse.", "en": "They are cross-border workers: they live in France and work in Switzerland." },
+          { "x": "Dans la région, ils sont des dizaines de milliers à faire ce trajet chaque jour.", "en": "In the region, tens of thousands of them make this journey every day." }
+        ],
+        [
+          { "x": "Pourquoi traversent-ils la frontière ?", "en": "Why do they cross the border?" },
+          { "x": "D'abord pour le salaire : pour le même métier, on gagne souvent beaucoup plus de l'autre côté.", "en": "First for the salary: for the same job, you often earn much more on the other side." },
+          { "x": "Ensuite pour l'emploi : les manufactures de montres et les hôpitaux suisses ont besoin de personnel, et ils recrutent en France.", "en": "Then for the work: Swiss watch factories and hospitals need staff, and they recruit in France." },
+          { "x": "Les horlogers formés à Morteau y sont très demandés.", "en": "Watchmakers trained at Morteau are much in demand there." },
+          { "x": "« J'ai trouvé un poste en une semaine », raconte Julie, vingt-six ans, polisseuse dans une manufacture.", "en": "\"I found a job in a week,\" says Julie, twenty-six, a polisher in a watch factory." }
+        ],
+        [
+          { "x": "Ce salaire a cependant une contrepartie : le temps.", "en": "This salary comes at a price, however: time." },
+          { "x": "Sébastien, quarante et un ans, est horloger et habite dans un village du plateau.", "en": "Sébastien, forty-one, is a watchmaker and lives in a village on the plateau." },
+          { "x": "Les bons jours, il lui faut cinquante minutes pour aller à son atelier ; les jours de neige ou de bouchons, presque deux heures.", "en": "On good days it takes him fifty minutes to get to his workshop; on days of snow or traffic jams, almost two hours." },
+          { "x": "Certaines semaines, cela fait plus de dix heures dans sa voiture.", "en": "Some weeks, that comes to more than ten hours in his car." },
+          { "x": "Il part avant le réveil de ses enfants, et il rentre souvent après leur dîner.", "en": "He leaves before his children wake up, and he often gets home after their supper." },
+          { "x": "« Si j'avais su, j'aurais cherché une maison plus près de la frontière », dit-il.", "en": "\"If I had known, I would have looked for a house nearer the border,\" he says." }
+        ],
+        [
+          { "x": "Nathalie, quarante-quatre ans, est infirmière dans un hôpital suisse depuis douze ans.", "en": "Nathalie, forty-four, has been a nurse in a Swiss hospital for twelve years." },
+          { "x": "Elle quitte Morteau à cinq heures et quart pour commencer son service à six heures et demie.", "en": "She leaves Morteau at a quarter past five to start her shift at half past six." },
+          { "x": "Le premier train de la journée n'arrive à la frontière qu'après le début de son service.", "en": "The first train of the day only reaches the border after her shift has begun." },
+          { "x": "Si elle était restée en France, elle aurait gagné beaucoup moins, mais elle aurait travaillé à dix minutes de chez elle.", "en": "If she had stayed in France, she would have earned much less, but she would have worked ten minutes from home." },
+          { "x": "« J'aurais vu grandir mes filles », dit-elle simplement.", "en": "\"I would have watched my daughters grow up,\" she says simply." },
+          { "x": "Elle ne regrette pas son choix, mais elle ne le conseille pas à sa nièce, qui vient de finir ses études d'infirmière.", "en": "She doesn't regret her choice, but she doesn't recommend it to her niece, who has just finished her nursing studies." }
+        ],
+        [
+          { "x": "Pour les villages français, les frontaliers sont d'abord une chance.", "en": "For the French villages, the cross-border workers are first of all a stroke of luck." },
+          { "x": "Ils dépensent leur salaire en France, et les boulangeries, les garages et les agences immobilières en vivent.", "en": "They spend their salaries in France, and the bakeries, the garages and the estate agents live off it." },
+          { "x": "Dans les hôpitaux de la région, des postes d'infirmière restent vides pendant des mois, et des ateliers d'horlogerie ferment parce qu'ils ne trouvent plus d'apprentis.", "en": "In the region's hospitals, nursing posts stay empty for months, and watchmaking workshops close because they can no longer find apprentices." },
+          { "x": "« Je forme des jeunes pendant trois ans, et ils partent le lendemain de leur diplôme », regrette un horloger de Morteau.", "en": "\"I train young people for three years, and they leave the day after they qualify,\" says a watchmaker in Morteau sadly." }
+        ],
+        [
+          { "x": "Autre problème : le logement.", "en": "Another problem: housing." },
+          { "x": "Avec un salaire suisse, on peut payer cher une maison ou un appartement, et les prix montent dans les villages proches de la frontière.", "en": "With a Swiss salary you can pay a lot for a house or a flat, and prices are rising in the villages near the border." },
+          { "x": "Kévin, vingt-neuf ans, est boulanger à Morteau, et il est payé en euros.", "en": "Kévin, twenty-nine, is a baker in Morteau, and he is paid in euros." },
+          { "x": "Il y a trois ans, il a cherché une maison pour sa famille : tout ce qu'il visitait coûtait plus que ce que la banque voulait lui prêter.", "en": "Three years ago he looked for a house for his family: everything he visited cost more than the bank was willing to lend him." },
+          { "x": "Il loue un trois-pièces à vingt kilomètres de la frontière, et il fait maintenant une demi-heure de route pour aller travailler.", "en": "He rents a three-room flat twenty kilometres from the border, and he now drives half an hour to get to work." },
+          { "x": "« Je ne suis pas jaloux, dit-il. Mais ici, pour se loger, il faudrait être payé en francs. »", "en": "\"I'm not jealous,\" he says. \"But here, to find somewhere to live, you'd need to be paid in francs.\"" }
+        ],
+        [
+          { "x": "Que changerait un bon train ?", "en": "What would a good train change?" },
+          { "x": "Pour les frontaliers, quelques heures de plus en famille chaque semaine, et moins de fatigue sur la route.", "en": "For the cross-border workers, a few more hours with the family each week, and less tiredness on the road." },
+          { "x": "Pour tout le monde, moins de bouchons à la frontière et moins de carburant brûlé.", "en": "For everyone, fewer traffic jams at the border and less fuel burnt." },
+          { "x": "En revanche, il est probable que les salaires resteraient plus élevés en Suisse, et que les villages continueraient à perdre des infirmières.", "en": "On the other hand, salaries would probably stay higher in Switzerland, and the villages would go on losing nurses." },
+          { "x": "Pour Sébastien, pourtant, la question est simple : « Dans un train, je lirais. Dans ma voiture, je regarde les feux des autres voitures. »", "en": "For Sébastien, though, the question is simple: \"On a train, I'd read. In my car, I look at the lights of the other cars.\"" }
+        ]
+      ],
+      "gloss": [
+        { "x": "une file", "en": "a queue (of cars)" },
+        { "x": "au pas", "en": "at walking pace" },
+        { "x": "un phare", "en": "a headlight" },
+        { "x": "allumé / allumée", "en": "on, lit" },
+        { "x": "le volant", "en": "the steering wheel" },
+        { "x": "des dizaines de milliers", "en": "tens of thousands" },
+        { "x": "formé / formée", "en": "trained" },
+        { "x": "demandé / demandée", "en": "here: in demand" },
+        { "x": "un polisseur / une polisseuse", "en": "a polisher" },
+        { "x": "le réveil", "en": "waking up" },
+        { "x": "le service", "en": "here: a shift (in a hospital)" },
+        { "x": "une agence immobilière", "en": "an estate agent's" },
+        { "x": "en vivre", "en": "to live off it" },
+        { "x": "le logement", "en": "housing" },
+        { "x": "se loger", "en": "to find somewhere to live" },
+        { "x": "les feux (m)", "en": "here: the lights (of a car)" }
+      ],
+      "questions": [
+        { "q": "Dans quel paragraphe apprend-on que le prix des maisons augmente près de la frontière ?", "en": "In which paragraph do we learn that house prices are rising near the border?", "options": ["Paragraphe 2", "Paragraphe 6", "Paragraphe 4", "Paragraphe 1"], "optionsEn": ["Paragraph 2", "Paragraph 6", "Paragraph 4", "Paragraph 1"], "answer": 1 },
+        { "q": "Dans quel paragraphe une infirmière parle-t-elle de son choix ?", "en": "In which paragraph does a nurse talk about her choice?", "options": ["Paragraphe 4", "Paragraphe 3", "Paragraphe 7", "Paragraphe 5"], "optionsEn": ["Paragraph 4", "Paragraph 3", "Paragraph 7", "Paragraph 5"], "answer": 0 },
+        { "q": "Dans quel paragraphe l'auteur imagine-t-il les effets d'une meilleure ligne de train ?", "en": "In which paragraph does the writer imagine the effects of a better train line?", "options": ["Paragraphe 2", "Paragraphe 5", "Paragraphe 1", "Paragraphe 7"], "optionsEn": ["Paragraph 2", "Paragraph 5", "Paragraph 1", "Paragraph 7"], "answer": 3 },
+        { "q": "Quelle phrase va dans le trou A ?", "en": "Which sentence goes in gap A?", "options": ["Pourtant, ce sont aussi les villages de départ qui paient.", "Ces heures-là, personne ne les lui rend.", "La Suisse a aussi ses propres problèmes de transport.", "Depuis, il a renoncé à acheter."], "optionsEn": ["Yet the home villages pay too.", "Nobody gives him those hours back.", "Switzerland has its own transport problems too.", "Since then he has given up on buying."], "answer": 1 },
+        { "q": "Quelle phrase va dans le trou B ?", "en": "Which sentence goes in gap B?", "options": ["Depuis, il a renoncé à acheter.", "La Suisse a aussi ses propres problèmes de transport.", "Ces heures-là, personne ne les lui rend.", "Pourtant, ce sont aussi les villages de départ qui paient."], "optionsEn": ["Since then he has given up on buying.", "Switzerland has its own transport problems too.", "Nobody gives him those hours back.", "Yet the home villages pay too."], "answer": 3 },
+        { "q": "Quelle phrase va dans le trou C ?", "en": "Which sentence goes in gap C?", "options": ["Depuis, il a renoncé à acheter.", "Pourtant, ce sont aussi les villages de départ qui paient.", "La Suisse a aussi ses propres problèmes de transport.", "Ces heures-là, personne ne les lui rend."], "optionsEn": ["Since then he has given up on buying.", "Yet the home villages pay too.", "Switzerland has its own transport problems too.", "Nobody gives him those hours back."], "answer": 0 },
+        { "q": "À quelle heure Nathalie quitte-t-elle Morteau ?", "en": "What time does Nathalie leave Morteau?", "options": ["À cinq heures et demie", "À six heures et demie", "À cinq heures et quart", "À six heures"], "optionsEn": ["At half past five", "At half past six", "At a quarter past five", "At six"], "answer": 2 },
+        { "q": "Que veut faire l'auteur dans cet article ?", "en": "What does the writer want to do in this article?", "options": ["Convaincre les jeunes horlogers de partir travailler en Suisse", "Montrer ce que les frontaliers et leurs villages gagnent et perdent", "Critiquer les hôpitaux suisses qui recrutent en France", "Annoncer les nouveaux horaires des trains de la vallée"], "optionsEn": ["Persuade young watchmakers to go and work in Switzerland", "Show what the cross-border workers and their villages gain and lose", "Criticise the Swiss hospitals that recruit in France", "Announce the new times of the trains in the valley"], "answer": 1 },
+        { "q": "Que peut-on comprendre à propos de Nathalie ?", "en": "What can we tell about Nathalie?", "options": ["Elle n'aime plus son travail à l'hôpital.", "Elle va bientôt chercher un poste en France.", "Elle a déjà essayé le car pour aller travailler.", "Elle prendrait sans doute le train s'il arrivait plus tôt."], "optionsEn": ["She no longer likes her job at the hospital.", "She is soon going to look for a job in France.", "She has already tried the coach to get to work.", "She would probably take the train if it arrived earlier."], "answer": 3 },
+        { "q": "Quel mot du texte veut dire « le prix à payer » ?", "en": "Which word in the text means \"the price to pay\"?", "options": ["le salaire", "la contrepartie", "le trajet", "le logement"], "optionsEn": ["le salaire", "la contrepartie", "le trajet", "le logement"], "answer": 1 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b2-01-h1",
+      "title": "Partir en Suisse à vingt ans ?",
+      "band": "B2",
+      "kind": "interview",
+      "speakersNote": "Julien Roy interviews a careers adviser on the local radio.",
+      "paras": [
+        [
+          { "x": "Bonjour à tous. Ce matin, nous parlons des jeunes horlogers qui partent travailler en Suisse.", "en": "Hello, everyone. This morning we're talking about the young watchmakers who go to work in Switzerland.", "s": "Julien" },
+          { "x": "Mon invitée est conseillère d'orientation dans un lycée de Besançon depuis vingt ans. Bonjour, Valérie Jacquot.", "en": "My guest has been a careers adviser in a Besançon secondary school for twenty years. Hello, Valérie Jacquot.", "s": "Julien" },
+          { "x": "Bonjour, Julien.", "en": "Hello, Julien.", "s": "Invitée" },
+          { "x": "Vos élèves vous parlent souvent de la Suisse ?", "en": "Do your pupils often talk to you about Switzerland?", "s": "Julien" },
+          { "x": "Tout le temps, surtout ceux qui font de l'horlogerie. Ils savent qu'à la sortie de l'école, ils trouveront un poste de l'autre côté de la frontière en quelques semaines, et mieux payé qu'ici.", "en": "All the time, especially the ones doing watchmaking. They know that when they leave school they'll find a job on the other side of the border in a few weeks, and better paid than here.", "s": "Invitée" },
+          { "x": "Et ils ont tort ?", "en": "And are they wrong?", "s": "Julien" },
+          { "x": "Non, pas du tout. Le salaire est bien réel, et le travail est souvent passionnant. À vingt ans, on n'a pas d'enfants, pas de maison à payer.", "en": "No, not at all. The salary is real, and the work is often fascinating. At twenty you don't have children or a house to pay for.", "s": "Invitée" },
+          { "x": "Mais je leur pose toujours la même question : où est-ce que vous voulez vivre dans dix ans ?", "en": "But I always ask them the same question: where do you want to live in ten years' time?", "s": "Invitée" },
+          { "x": "Qu'est-ce qu'ils répondent ?", "en": "What do they answer?", "s": "Julien" },
+          { "x": "La plupart disent : ici, dans la vallée. Alors je leur parle du trajet. Une heure de route le matin, une heure le soir, la neige en hiver, les bouchons à la douane.", "en": "Most of them say: here, in the valley. So I talk to them about the journey. An hour's drive in the morning, an hour in the evening, snow in winter, the queues at customs.", "s": "Invitée" },
+          { "x": "Certains n'y avaient jamais pensé.", "en": "Some had never thought about it.", "s": "Invitée" },
+          { "x": "Et les ateliers de la vallée, qu'est-ce qu'ils deviennent ?", "en": "And what becomes of the workshops in the valley?", "s": "Julien" },
+          { "x": "Ils ont du mal à garder leurs jeunes. Un petit atelier ne peut pas payer un salaire suisse, c'est impossible.", "en": "They find it hard to keep their young people. A small workshop can't pay a Swiss salary, it's impossible.", "s": "Invitée" },
+          { "x": "Chaque année, en juin, des patrons m'appellent pour me demander si j'ai un élève à leur envoyer. Souvent, je n'en ai aucun.", "en": "Every year in June, employers ring me to ask if I have a pupil to send them. Often I haven't got a single one.", "s": "Invitée" }
+        ],
+        [
+          { "x": "Vous avez un fils qui a fait ce choix, je crois.", "en": "You have a son who made that choice, I believe.", "s": "Julien" },
+          { "x": "Oui. Il est parti à vingt et un ans, dans une manufacture du Locle. Aujourd'hui, il en a trente.", "en": "Yes. He left at twenty-one, for a watch factory in Le Locle. He's thirty now.", "s": "Invitée" },
+          { "x": "Si vous aviez pu choisir pour lui, qu'est-ce que vous auriez fait ?", "en": "If you could have chosen for him, what would you have done?", "s": "Julien" },
+          { "x": "Je lui aurais dit d'attendre un an. D'apprendre d'abord son métier dans un petit atelier d'ici, avec un vieil horloger, et de partir après.", "en": "I would have told him to wait a year. To learn his trade first in a little workshop here, with an old watchmaker, and to leave afterwards.", "s": "Invitée" },
+          { "x": "J'aurais aimé qu'il connaisse aussi cette façon de travailler.", "en": "I would have liked him to know that way of working too.", "s": "Invitée" },
+          { "x": "Et vous le lui avez dit ?", "en": "And did you tell him?", "s": "Julien" },
+          { "x": "Non. J'aurais pu, mais je ne l'ai pas fait. Il était tellement content d'avoir ce poste. J'ai préféré ne rien dire.", "en": "No. I could have, but I didn't. He was so happy to have that job. I preferred to say nothing.", "s": "Invitée" },
+          { "x": "Est-ce qu'il regrette son choix ?", "en": "Does he regret his choice?", "s": "Julien" },
+          { "x": "Lui ? Pas du tout. Il gagne bien sa vie, il a acheté une maison à Morteau, et il fait la navette tous les jours.", "en": "Him? Not at all. He earns a good living, he has bought a house in Morteau, and he commutes every day.", "s": "Invitée" },
+          { "x": "Mais l'autre jour, il m'a dit : « Maman, je passe plus de temps dans ma voiture qu'avec ma fille. »", "en": "But the other day he said to me: \"Mum, I spend more time in my car than with my daughter.\"", "s": "Invitée" }
+        ],
+        [
+          { "x": "La région va fermer la ligne des Horlogers pendant deux ans pour des travaux. Qu'est-ce que vous en pensez ?", "en": "The region is going to close the ligne des Horlogers for two years for works. What do you think about that?", "s": "Julien" },
+          { "x": "Il est probable que beaucoup de jeunes prendront encore plus la voiture. C'est dommage.", "en": "A lot of young people will probably use the car even more. It's a pity.", "s": "Invitée" },
+          { "x": "Pour un jeune qui commence, le train, c'est la liberté : pas de voiture à acheter, pas de carburant à payer.", "en": "For a young person starting out, the train means freedom: no car to buy, no fuel to pay for.", "s": "Invitée" },
+          { "x": "Si j'étais à la place de la région, je penserais d'abord à eux.", "en": "If I were in the region's place, I would think of them first.", "s": "Invitée" },
+          { "x": "Il y a quand même des jeunes qui restent dans la vallée ?", "en": "There are still some young people who stay in the valley, though?", "s": "Julien" },
+          { "x": "Oui, heureusement. Souvent pour leur famille, ou parce qu'ils rêvent d'ouvrir un jour leur propre atelier.", "en": "Yes, fortunately. Often for their families, or because they dream of opening their own workshop one day.", "s": "Invitée" },
+          { "x": "Ils gagnent moins, c'est vrai. Mais ils ne passent pas deux heures par jour sur la route.", "en": "They earn less, it's true. But they don't spend two hours a day on the road.", "s": "Invitée" },
+          { "x": "Un dernier conseil pour un jeune qui hésite ?", "en": "One last piece of advice for a young person who can't decide?", "s": "Julien" },
+          { "x": "Qu'il fasse le calcul honnêtement : le salaire, mais aussi les heures sur la route.", "en": "Let them do the sums honestly: the salary, but also the hours on the road.", "s": "Invitée" },
+          { "x": "Et qu'il se souvienne d'une chose : on peut toujours partir plus tard. Revenir, c'est plus difficile.", "en": "And let them remember one thing: you can always leave later. Coming back is harder.", "s": "Invitée" },
+          { "x": "Merci, Valérie Jacquot.", "en": "Thank you, Valérie Jacquot.", "s": "Julien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "un conseiller / une conseillère d'orientation", "en": "a careers adviser (at school)" },
+        { "x": "à la sortie de l'école", "en": "when they leave school" },
+        { "x": "une manufacture", "en": "here: a watch factory" },
+        { "x": "tellement", "en": "so (very)" },
+        { "x": "gagner bien sa vie", "en": "to earn a good living" },
+        { "x": "qu'il fasse", "en": "let him do (here: let them do)" },
+        { "x": "faire le calcul", "en": "to do the sums" }
+      ],
+      "questions": [
+        { "q": "Que savent les élèves qui font de l'horlogerie ?", "en": "What do the pupils who do watchmaking know?", "options": ["Qu'ils trouveront vite un poste mieux payé en Suisse", "Qu'il n'y a pas de travail en Suisse", "Qu'ils doivent d'abord travailler un an en France"], "optionsEn": ["That they'll quickly find a better paid job in Switzerland", "That there's no work in Switzerland", "That they must first work for a year in France"], "answer": 0 },
+        { "q": "Quelle question la conseillère pose-t-elle toujours à ses élèves ?", "en": "What question does the adviser always ask her pupils?", "options": ["Combien ils veulent gagner", "Où ils veulent vivre dans dix ans", "S'ils ont une voiture"], "optionsEn": ["How much they want to earn", "Where they want to live in ten years", "Whether they have a car"], "answer": 1 },
+        { "q": "Qu'a fait le fils de la conseillère ?", "en": "What did the adviser's son do?", "options": ["Il a appris son métier chez un vieil horloger de la vallée.", "Il a attendu un an avant de partir.", "Il est parti travailler au Locle à vingt et un ans."], "optionsEn": ["He learnt his trade with an old watchmaker in the valley.", "He waited a year before leaving.", "He went to work in Le Locle at twenty-one."], "answer": 2 },
+        { "q": "Qu'est-ce que la conseillère aurait aimé ?", "en": "What would the adviser have liked?", "options": ["Que son fils apprenne d'abord dans un petit atelier d'ici", "Que son fils reste au lycée", "Que son fils parte plus tôt"], "optionsEn": ["For her son to learn first in a little workshop here", "For her son to stay at school", "For her son to leave earlier"], "answer": 0 },
+        { "q": "A-t-elle dit à son fils d'attendre un an ?", "en": "Did she tell her son to wait a year?", "options": ["Oui, et il l'a écoutée.", "Non, elle n'a rien dit.", "Oui, mais il n'a pas voulu."], "optionsEn": ["Yes, and he listened to her.", "No, she said nothing.", "Yes, but he didn't want to."], "answer": 1 },
+        { "q": "Qu'est-ce que son fils lui a dit l'autre jour ?", "en": "What did her son say to her the other day?", "options": ["Qu'il veut revenir travailler en France", "Qu'il regrette d'avoir acheté une maison", "Qu'il passe plus de temps dans sa voiture qu'avec sa fille"], "optionsEn": ["That he wants to come back and work in France", "That he regrets buying a house", "That he spends more time in his car than with his daughter"], "answer": 2 },
+        { "q": "Selon la conseillère, que va-t-il probablement se passer pendant les travaux ?", "en": "According to the adviser, what will probably happen during the works?", "options": ["Les jeunes prendront encore plus la voiture.", "Les jeunes resteront en France.", "Les cars seront pleins."], "optionsEn": ["Young people will use the car even more.", "Young people will stay in France.", "The coaches will be full."], "answer": 0 }
+      ]
+    },
+    {
+      "id": "b2-01-h2",
+      "title": "Le journal de huit heures",
+      "band": "B2",
+      "kind": "news",
+      "once": true,
+      "speakersNote": "A newsreader on the local radio, the morning after the meeting.",
+      "paras": [
+        [
+          { "x": "Bonjour, il est huit heures. Voici le journal de la région.", "en": "Good morning, it's eight o'clock. Here is the regional news.", "s": "Présentatrice" }
+        ],
+        [
+          { "x": "La ligne des Horlogers fermera pendant deux ans à partir de l'automne 2028.", "en": "The ligne des Horlogers will close for two years from autumn 2028.", "s": "Présentatrice" },
+          { "x": "C'est ce qu'a annoncé hier soir Hélène Faivre, conseillère régionale chargée des transports, lors d'une réunion publique à Besançon.", "en": "That is what Hélène Faivre, the regional councillor in charge of transport, announced last night at a public meeting in Besançon.", "s": "Présentatrice" },
+          { "x": "Pendant les travaux, des cars assureront le service entre Besançon et Morteau.", "en": "During the works, coaches will run the service between Besançon and Morteau.", "s": "Présentatrice" },
+          { "x": "Selon la région, une étude examine aussi la possibilité de garder les cars après les travaux.", "en": "According to the region, a study is also looking at the possibility of keeping the coaches after the works.", "s": "Présentatrice" },
+          { "x": "La conseillère a précisé que le conseil régional voterait en juin.", "en": "The councillor said that the regional council would vote in June.", "s": "Présentatrice" },
+          { "x": "Elle a reconnu que le trajet en car serait plus long d'une vingtaine de minutes.", "en": "She admitted that the journey by coach would be about twenty minutes longer.", "s": "Présentatrice" },
+          { "x": "Plus de quatre cents personnes étaient présentes, et de nombreux usagers ont exprimé leur colère.", "en": "More than four hundred people were there, and many passengers expressed their anger.", "s": "Présentatrice" },
+          { "x": "« Nous voulons des trains à nos heures », a déclaré un frontalier de Morteau, sous les applaudissements de la salle.", "en": "\"We want trains at our times,\" said a cross-border worker from Morteau, to applause from the hall.", "s": "Présentatrice" },
+          { "x": "Deux autres réunions auront lieu ce mois-ci, à Valdahon et à Morteau.", "en": "Two more meetings will take place this month, in Valdahon and in Morteau.", "s": "Présentatrice" }
+        ],
+        [
+          { "x": "Un poids lourd a bloqué la circulation pendant trois heures, hier en fin d'après-midi, sur une route de montagne entre Morteau et la frontière suisse.", "en": "A lorry blocked the traffic for three hours late yesterday afternoon, on a mountain road between Morteau and the Swiss border.", "s": "Présentatrice" },
+          { "x": "Le camion, qui transportait du bois, s'est mis en travers de la chaussée dans un virage.", "en": "The lorry, which was carrying timber, slewed across the road on a bend.", "s": "Présentatrice" },
+          { "x": "Aucun blessé n'est à déplorer.", "en": "Nobody was hurt.", "s": "Présentatrice" },
+          { "x": "Le chauffeur a expliqué que ses freins avaient chauffé dans la descente.", "en": "The driver explained that his brakes had overheated on the way down.", "s": "Présentatrice" },
+          { "x": "La circulation a été rétablie vers vingt heures, a indiqué la gendarmerie.", "en": "The traffic was moving again by about eight o'clock, the gendarmerie said.", "s": "Présentatrice" },
+          { "x": "Cette route est très fréquentée en fin de journée, à l'heure où les frontaliers rentrent de Suisse.", "en": "This road is very busy at the end of the day, when the cross-border workers come home from Switzerland.", "s": "Présentatrice" }
+        ],
+        [
+          { "x": "Enfin, après un été très chaud et très sec, les vendanges ont commencé plus tôt que d'habitude dans les vignes de la région.", "en": "Lastly, after a very hot and very dry summer, the grape harvest has begun earlier than usual in the region's vineyards.", "s": "Présentatrice" },
+          { "x": "Dans les vergers, la cueillette des pommes a aussi commencé.", "en": "In the orchards, the apple picking has begun too.", "s": "Présentatrice" },
+          { "x": "Les producteurs sont plutôt satisfaits : les fruits sont petits, mais très sucrés.", "en": "The growers are fairly pleased: the fruit is small, but very sweet.", "s": "Présentatrice" },
+          { "x": "Dans certaines exploitations, la récolte sera plus petite que l'année dernière, mais de très bonne qualité.", "en": "On some farms the crop will be smaller than last year, but of very good quality.", "s": "Présentatrice" },
+          { "x": "En revanche, les producteurs cherchent encore des saisonniers pour les prochaines semaines.", "en": "On the other hand, they are still looking for seasonal workers for the coming weeks.", "s": "Présentatrice" },
+          { "x": "Prochain journal à neuf heures.", "en": "Next news at nine o'clock.", "s": "Présentatrice" }
+        ]
+      ],
+      "gloss": [
+        { "x": "lors de", "en": "at, during" },
+        { "x": "assurer le service", "en": "to run the service" },
+        { "x": "selon", "en": "according to" },
+        { "x": "un usager / une usagère", "en": "a user (of a public service), a passenger" },
+        { "x": "exprimer sa colère", "en": "to express your anger" },
+        { "x": "un poids lourd", "en": "a lorry, a heavy goods vehicle" },
+        { "x": "se mettre en travers de la chaussée", "en": "to end up across the road" },
+        { "x": "un virage", "en": "a bend" },
+        { "x": "aucun blessé n'est à déplorer", "en": "nobody was hurt (news phrase)" },
+        { "x": "les freins (m)", "en": "the brakes" },
+        { "x": "une descente", "en": "a downhill stretch" },
+        { "x": "rétablir", "en": "to restore" },
+        { "x": "la gendarmerie", "en": "the gendarmerie (police outside towns)" },
+        { "x": "fréquenté / fréquentée", "en": "busy (a road, a place)" },
+        { "x": "les vendanges (f)", "en": "the grape harvest" },
+        { "x": "une vigne", "en": "a vineyard, a vine" },
+        { "x": "un verger", "en": "an orchard" },
+        { "x": "la cueillette", "en": "picking (fruit)" },
+        { "x": "une exploitation", "en": "here: a farm, a vineyard" },
+        { "x": "la récolte", "en": "the crop, the harvest" },
+        { "x": "un saisonnier / une saisonnière", "en": "a seasonal worker" }
+      ],
+      "questions": [
+        { "q": "Pendant combien de temps la ligne sera-t-elle fermée ?", "en": "For how long will the line be closed?", "options": ["Deux mois", "Deux ans", "Jusqu'en juin"], "optionsEn": ["Two months", "Two years", "Until June"], "answer": 1 },
+        { "q": "Que peut-on dire de l'avenir de la ligne après les travaux ?", "en": "What can we say about the future of the line after the works?", "options": ["Rien n'est encore décidé.", "Les cars resteront.", "Il y aura plus de trains."], "optionsEn": ["Nothing has been decided yet.", "The coaches will stay.", "There will be more trains."], "answer": 0 },
+        { "q": "Combien de réunions publiques y aura-t-il encore ce mois-ci ?", "en": "How many more public meetings will there be this month?", "options": ["Une", "Trois", "Deux"], "optionsEn": ["One", "Three", "Two"], "answer": 2 },
+        { "q": "Qu'est-ce qui a bloqué la route ?", "en": "What blocked the road?", "options": ["Un accident entre deux voitures", "Un camion en travers de la route", "Un arbre tombé"], "optionsEn": ["An accident between two cars", "A lorry across the road", "A fallen tree"], "answer": 1 },
+        { "q": "Y a-t-il eu des blessés ?", "en": "Was anyone hurt?", "options": ["Oui, le chauffeur", "Non, personne", "Oui, deux automobilistes"], "optionsEn": ["Yes, the driver", "No, nobody", "Yes, two drivers"], "answer": 1 },
+        { "q": "Que peut-on comprendre à propos des frontaliers qui rentraient de Suisse ce soir-là ?", "en": "What can we tell about the cross-border workers coming back from Switzerland that evening?", "options": ["Beaucoup sont sans doute rentrés très tard.", "Ils ont dormi en Suisse.", "Ils ont pris le train."], "optionsEn": ["Many probably got home very late.", "They slept in Switzerland.", "They took the train."], "answer": 0 },
+        { "q": "Pourquoi les vendanges ont-elles commencé plus tôt ?", "en": "Why did the grape harvest start earlier?", "options": ["Il a beaucoup plu.", "L'été a été très chaud et sec.", "Les producteurs avaient peur de la pluie."], "optionsEn": ["It rained a lot.", "The summer was very hot and dry.", "The growers were afraid of rain."], "answer": 1 },
+        { "q": "Que cherchent encore les producteurs ?", "en": "What are the growers still looking for?", "options": ["Des saisonniers", "Des acheteurs", "Des camions"], "optionsEn": ["Seasonal workers", "Buyers", "Lorries"], "answer": 0 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b2-01-d1",
+      "title": "After the meeting",
+      "lines": [
+        { "x": "Si elle était partie en Suisse l'année dernière, elle serait restée là-bas.", "en": "If she had gone to Switzerland last year, she would have stayed there." },
+        { "x": "Si on m'avait posé la question il y a un an, j'aurais dit oui.", "en": "If someone had asked me a year ago, I would have said yes." },
+        { "x": "Elle aurait dû répondre à la manufacture, mais elle n'a pas encore osé.", "en": "She should have answered the watch factory, but she hasn't dared yet." },
+        { "x": "Ses parents seraient sans doute contents si elle restait en France.", "en": "Her parents would probably be pleased if she stayed in France." },
+        { "x": "La salle était pleine, et beaucoup de gens sont restés debout.", "en": "The hall was full, and a lot of people stood the whole time." },
+        { "x": "La conseillère a probablement préparé ses chiffres pendant tout l'été.", "en": "The councillor probably prepared her figures all summer." },
+        { "x": "Tu aurais pu me le dire avant la réunion !", "en": "You could have told me before the meeting!" },
+        { "x": "Il est probable que des cars remplaceront les trains pendant deux ans.", "en": "Coaches will probably replace the trains for two years." },
+        { "x": "Si nous étions arrivés plus tôt, nous aurions trouvé des chaises.", "en": "If we had arrived earlier, we would have found chairs." },
+        { "x": "Je n'aurais jamais osé parler devant toute la salle.", "en": "I would never have dared to speak in front of the whole hall." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b2-01-tr1",
+      "title": "Lucien on the bridge",
+      "intro": "Lucien talks to Nina and Jeanne on the pont Battant after the meeting. He says tu to both. A job: une place. To take over from: prendre la suite de.",
+      "lines": [
+        { "en": "In 1970 I was offered a job in a factory in Le Locle. I was eighteen.", "x": "En 1970, on m'a proposé une place dans une usine du Locle. J'avais dix-huit ans.", "alts": ["En 1970, on m'a proposé un poste dans une usine du Locle. J'avais dix-huit ans.", "En 1970, on m'a offert une place dans une usine du Locle. J'avais dix-huit ans.", "En 1970, on m'a proposé une place dans une usine du Locle. J'avais 18 ans.", "En 1970, on m'a proposé un travail dans une usine du Locle. J'avais dix-huit ans.", "On m'a proposé une place dans une usine du Locle en 1970. J'avais dix-huit ans."] },
+        { "en": "If I had gone, I would have earned more, but I would never have taken over from my father in the shop.", "x": "Si j'étais parti, j'aurais gagné plus, mais je n'aurais jamais pris la suite de mon père à la boutique.", "alts": ["Si j'étais parti, j'aurais gagné plus, mais je n'aurais jamais pris la suite de mon père dans la boutique.", "Si j'étais parti, j'aurais gagné davantage, mais je n'aurais jamais pris la suite de mon père à la boutique.", "Si j'étais parti, j'aurais gagné plus d'argent, mais je n'aurais jamais pris la suite de mon père à la boutique.", "Si j'étais parti, j'aurais gagné plus, mais je n'aurais jamais repris la boutique de mon père."] },
+        { "en": "I wouldn't have known you, Jeanne and you.", "x": "Je ne vous aurais pas connues, Jeanne et toi.", "alts": ["Je ne vous aurais pas connues, toi et Jeanne.", "Je ne vous aurais jamais connues, Jeanne et toi."] },
+        { "en": "And perhaps I'd be rich today.", "x": "Et je serais peut-être riche aujourd'hui.", "alts": ["Et aujourd'hui, je serais peut-être riche.", "Et peut-être que je serais riche aujourd'hui.", "Et je serais peut-être riche, aujourd'hui."] },
+        { "en": "Perhaps I should have gone.", "x": "J'aurais peut-être dû partir.", "alts": ["Peut-être que j'aurais dû partir."] },
+        { "en": "But I don't regret anything.", "x": "Mais je ne regrette rien.", "alts": ["Mais je ne regrette rien du tout."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b2-01-b1",
+      "title": "Aurélie speaks up",
+      "sents": [
+        { "x": "Je m'appelle Aurélie Mougin, je suis infirmière et j'habite à Morteau.", "en": "My name is Aurélie Mougin, I'm a nurse and I live in Morteau." },
+        { "x": "Je travaille en Suisse, et je fais une heure de route matin et soir.", "en": "I work in Switzerland, and I drive for an hour morning and evening." },
+        { "x": "Si le train avait été à l'heure une seule fois cette année, j'aurais laissé ma voiture à la maison.", "en": "If the train had been on time just once this year, I would have left my car at home." },
+        { "x": "J'aurais dû me plaindre plus tôt, mais je n'avais jamais le temps.", "en": "I should have complained earlier, but I never had the time." },
+        { "x": "Il est probable que beaucoup de conducteurs prendraient le train s'il partait aux heures de nos services.", "en": "Many drivers would probably take the train if it left at the times of our shifts." },
+        { "x": "Mais je ne suis pas sûre que la région nous écoute.", "en": "But I'm not sure the region will listen to us." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b2-01-s1",
+      "title": "A debate by the door",
+      "brief": "After the meeting, a man by the door says the frontaliers chose their life and should pay for their own cars. You disagree. Say vous. Each time he objects, grant him a point (c'est vrai, je vous l'accorde: I grant you that), then answer back.",
+      "turns": [
+        {
+          "npc": "Les frontaliers ont choisi leur vie. Ils gagnent bien leur vie en Suisse : qu'ils paient leur voiture !",
+          "npcEn": "The frontaliers chose their life. They earn a good living in Switzerland: let them pay for their cars!",
+          "intent": "Say they would have taken the train if it had run at the hours of their work.",
+          "accept": ["Ils auraient pris le train s'il avait roulé à leurs horaires.", "S'il y avait eu des trains à leurs heures de travail, ils auraient pris le train.", "Beaucoup auraient pris le train si les horaires avaient été meilleurs."],
+          "require": [
+            { "type": "regex", "pattern": "(?<!\\p{L})(?:aurai[st]|aurions|auriez|auraient)\\s+(?:[\\p{L}'’]+\\s+){0,2}?pris(?!\\p{L})", "flags": "iu", "label": "they would have taken it: ils auraient pris" },
+            { "type": "regex", "pattern": "(?<!\\p{L})trains?(?!\\p{L})", "flags": "iu", "label": "the train" },
+            { "type": "regex", "pattern": "(?<!\\p{L})(?:si|s['’](?=ils?(?!\\p{L})))\\s*(?:\\p{L}+['’]\\s*|\\p{L}+\\s+){0,3}?(?:avait|avaient|était|étaient)(?!\\p{L})", "flags": "iu", "label": "if: si + pluperfect" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Des trains à cinq heures du matin ? Ils rouleraient vides, et ça coûterait une fortune.",
+          "npcEn": "Trains at five in the morning? They'd run empty, and it would cost a fortune.",
+          "intent": "Grant him that it would cost money, but say the trains would probably be full: the roads are full every morning.",
+          "accept": ["C'est vrai, ça coûterait cher. Mais les trains seraient sans doute pleins : les routes sont pleines tous les matins.", "Je vous l'accorde, ce serait cher. Mais il est probable que les trains seraient pleins, car les routes sont pleines chaque matin.", "Vous avez raison pour le prix. Pourtant, les trains seraient probablement pleins : tous les matins, il y a des bouchons."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant him a point: c'est vrai, je vous l'accorde" },
+            { "type": "regex", "pattern": "sans doute|probabl|s[ûu]rement|vraisemblablement", "flags": "iu", "label": "probably: sans doute, probablement" },
+            { "type": "regex", "pattern": "plein|bouchon|monde", "flags": "iu", "label": "the trains would be full, the roads are full" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Et les villages ? Le train ne s'arrête pas dans les petits villages. Un car passe partout.",
+          "npcEn": "And the villages? The train doesn't stop in the small villages. A coach goes everywhere.",
+          "intent": "Grant him that the coaches go through more villages, but say a coach gets stuck in the same traffic jams as the cars.",
+          "accept": ["C'est vrai, les cars passent par plus de villages. Mais un car reste dans les mêmes bouchons que les voitures.", "Je vous l'accorde. Mais en hiver, les cars sont bloqués dans les bouchons, comme les voitures.", "Vous avez raison pour les villages. Pourtant, un car est pris dans les bouchons, et le train non."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant him a point: c'est vrai, je vous l'accorde" },
+            { "type": "regex", "pattern": "bouchon", "flags": "iu", "label": "the traffic jams: les bouchons" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Vous êtes jeune. À votre âge, j'aurais pris ma voiture sans me plaindre.",
+          "npcEn": "You're young. At your age, I would have taken my car without complaining.",
+          "intent": "Grant him the point, but say that if fuel had cost as much in his day, he would have complained too.",
+          "accept": ["C'est possible. Mais si le carburant avait coûté aussi cher à votre époque, vous vous seriez plaint aussi.", "Peut-être. Mais si l'essence avait été aussi chère, vous auriez protesté, vous aussi.", "Je vous l'accorde. Pourtant, si le carburant avait coûté ce prix-là, vous n'auriez pas pris votre voiture si facilement."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant him a point: c'est possible, je vous l'accorde" },
+            { "type": "regex", "pattern": "(?<!\\p{L})(?:si|s['’](?=ils?(?!\\p{L})))\\s*(?:\\p{L}+['’]\\s*|\\p{L}+\\s+){0,3}?(?:avait|avaient|était|étaient)(?!\\p{L})", "flags": "iu", "label": "if: si + pluperfect" },
+            { "type": "regex", "pattern": "(?<!\\p{L})(?:aurais|aurait|aurions|auriez|auraient|serais|serait|serions|seriez|seraient)\\s+(?:[\\p{L}'’]+\\s+){0,2}?\\p{L}+(?:é|ée|és|ées|i|ie|is|ies|u|ue|us|ues|t|te|ts|tes|s)(?!\\p{L})", "flags": "iu", "label": "what he would have done: vous auriez, vous vous seriez" },
+            { "type": "regex", "pattern": "carburant|essence|gazole|gasoil|prix|cher|co[ûu]t", "flags": "iu", "label": "the fuel, the price" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Si la région paie des trains pour les frontaliers, ce sont tous les habitants qui paieront.",
+          "npcEn": "If the region pays for trains for the frontaliers, it's everyone who lives here who will pay.",
+          "intent": "Grant him that, but say the train is not only for the frontaliers: pupils and older people take it too.",
+          "accept": ["C'est vrai. Mais le train n'est pas seulement pour les frontaliers : les élèves et les personnes âgées le prennent aussi.", "Je vous l'accorde, mais les lycéens et les retraités prennent aussi ce train.", "D'accord, tout le monde paiera. Mais tout le monde peut aussi le prendre : les élèves, les personnes âgées."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant him a point: c'est vrai, je vous l'accorde" },
+            { "type": "regex", "pattern": "[ée]l[èe]ves?|lyc[ée]ens?|coll[ée]giens?|[ée]tudiants?|jeunes|personnes [âa]g[ée]es|retrait[ée]s?|anciens|tout le monde", "flags": "iu", "label": "who else takes it: pupils, older people" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bon. Et vous, qu'est-ce que vous auriez fait à la place de la région ?",
+          "npcEn": "All right. And you, what would you have done in the region's place?",
+          "intent": "Say you would have asked the frontaliers for their hours before doing the study.",
+          "accept": ["J'aurais demandé leurs horaires aux frontaliers avant de faire l'étude.", "À la place de la région, j'aurais d'abord demandé aux usagers à quelle heure ils travaillent.", "J'aurais commencé par écouter les gens qui prennent le train tous les jours."],
+          "require": [
+            { "type": "regex", "pattern": "(?<!\\p{L})(?:aurais|aurions)\\s+(?:[\\p{L}'’]+\\s+){0,2}?\\p{L}+(?:é|ée|és|ées|i|is|u|us|it|t|s)(?!\\p{L})", "flags": "iu", "label": "what you would have done: j'aurais demandé" },
+            { "type": "regex", "pattern": "horaire|heure|demand|[ée]cout|usager|frontalier|gens|voyageur", "flags": "iu", "label": "ask the people who take it" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Vous n'avez peut-être pas tort. Mais je vous préviens : en juin, ils fermeront tout.",
+          "npcEn": "You may not be wrong. But I'm warning you: in June they'll close the lot.",
+          "intent": "Say it's unlikely, because nothing has been decided yet, and say goodbye.",
+          "accept": ["Je ne crois pas. Il est peu probable qu'ils ferment tout : rien n'est décidé. Au revoir, monsieur.", "C'est peu probable : la décision n'est pas encore prise. Bonne soirée, monsieur !", "On verra en juin. Rien n'est encore décidé. Au revoir et bonne soirée."],
+          "require": [
+            { "type": "regex", "pattern": "peu probable|je ne crois pas|je doute|pas s[ûu]re?|on verra|rien n['’]est|pas encore", "flags": "iu", "label": "say it's unlikely: nothing is decided" },
+            { "type": "regex", "pattern": "au revoir|bonne soir[ée]e|bonne journ[ée]e|bonsoir|[àa] bient[ôo]t", "flags": "iu", "label": "say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b2-01-k1",
+      "title": "Choices, regrets and work",
+      "brief": "The DELF B2 speaking paper starts with questions about you and ends with a monologue on a document. Answer in three or four sentences, the two minute talk in six to eight, the pictures in four or five, and the monologue in twelve to fifteen, with a plan.",
+      "prompts": [
+        {
+          "x": "Bonjour. Parlez-moi de vos études, de votre travail, et d'un choix qui a changé votre vie.",
+          "en": "Hello. Tell me about your studies, your work, and a choice that changed your life.",
+          "s": "Claire",
+          "hints": ["J'ai fait des études de ...", "Aujourd'hui, je travaille comme ...", "Le choix qui a changé ma vie, c'est ..."],
+          "model": [
+            { "x": "J'ai fait des études d'ingénieur à Manchester, puis j'ai travaillé dix ans dans une grande entreprise.", "en": "I studied engineering in Manchester, then I worked for ten years in a big company." },
+            { "x": "Aujourd'hui, je suis professeur de maths dans un lycée, à Leeds.", "en": "Today I'm a maths teacher in a secondary school, in Leeds." },
+            { "x": "Le choix qui a changé ma vie, c'est ma reconversion, il y a six ans.", "en": "The choice that changed my life was my change of career, six years ago." },
+            { "x": "J'ai quitté un bon salaire, mais je ne regrette rien : j'aime enseigner.", "en": "I gave up a good salary, but I regret nothing: I love teaching." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que vous auriez fait si vous n'aviez pas choisi votre travail ou vos études ?",
+          "en": "What would you have done if you hadn't chosen your work or your studies?",
+          "s": "Julien",
+          "hints": ["Si je n'avais pas choisi ..., j'aurais ...", "Je serais peut-être ...", "Avec le recul, ..."],
+          "model": [
+            { "x": "Si je n'avais pas choisi l'enseignement, je serais resté ingénieur.", "en": "If I hadn't chosen teaching, I would have stayed an engineer." },
+            { "x": "J'aurais sans doute gagné plus d'argent, et j'aurais peut-être travaillé à l'étranger.", "en": "I would probably have earned more money, and I might have worked abroad." },
+            { "x": "Mais je n'aurais pas eu le temps d'apprendre le français.", "en": "But I wouldn't have had the time to learn French." },
+            { "x": "Avec le recul, je crois que j'ai fait le bon choix.", "en": "Looking back, I think I made the right choice." }
+          ]
+        },
+        {
+          "x": "Racontez une chose que vous auriez dû faire et que vous n'avez pas faite. Que s'est-il passé, et que se serait-il passé autrement ?",
+          "en": "Tell me about something you should have done and didn't do. What happened, and what would have happened otherwise?",
+          "s": "Claire",
+          "hints": ["Il y a ... ans, ...", "J'aurais dû ...", "Si j'avais ..., nous aurions ..."],
+          "model": [
+            { "x": "Il y a trois ans, mon oncle m'a demandé de l'aider à vider sa maison, et j'ai dit que je n'avais pas le temps.", "en": "Three years ago my uncle asked me to help him clear his house, and I said I didn't have the time." },
+            { "x": "J'aurais dû y aller : il est tombé malade l'hiver suivant.", "en": "I should have gone: he fell ill the following winter." },
+            { "x": "Si j'étais allé chez lui, nous aurions parlé de sa vie, et j'aurais gardé quelques souvenirs.", "en": "If I had gone to his house, we would have talked about his life, and I would have kept a few mementoes." },
+            { "x": "Aujourd'hui encore, je m'en veux un peu.", "en": "Even today, I'm a bit angry with myself." }
+          ]
+        },
+        {
+          "x": "Parlez pendant deux minutes : est-ce que vous travailleriez dans un autre pays pour gagner plus ? Pourquoi ?",
+          "en": "Speak for two minutes: would you work in another country to earn more? Why?",
+          "s": "Julien",
+          "hints": ["C'est une question difficile, et j'hésite.", "D'un côté, ... De l'autre, ...", "En contrepartie, ...", "Il est peu probable que je ..."],
+          "model": [
+            { "x": "C'est une question difficile, et j'hésite.", "en": "It's a hard question, and I can't decide." },
+            { "x": "D'un côté, travailler dans un autre pays pour gagner plus, c'est attirant.", "en": "On the one hand, working in another country to earn more is attractive." },
+            { "x": "On découvre une autre culture, on apprend une langue, et on peut mettre de l'argent de côté.", "en": "You discover another culture, you learn a language, and you can put some money aside." },
+            { "x": "Par exemple, ma cousine a travaillé deux ans en Norvège, et elle a pu acheter un appartement en rentrant.", "en": "For example, my cousin worked in Norway for two years, and she was able to buy a flat when she came back." },
+            { "x": "De l'autre, il y a une contrepartie : on est loin de sa famille et de ses amis.", "en": "On the other hand, there's a price to pay: you're far from your family and your friends." },
+            { "x": "Si j'avais vingt ans, je partirais sans doute tout de suite.", "en": "If I were twenty, I would probably leave straight away." },
+            { "x": "Mais aujourd'hui, j'ai des enfants, et il est peu probable que je parte : pour moi, le temps passé avec eux compte plus que le salaire.", "en": "But today I have children, and I'm unlikely to go: for me, the time spent with them matters more than the salary." }
+          ]
+        },
+        {
+          "x": "Dans votre pays, est-ce que les gens traversent une frontière ou font une longue route pour travailler ? Qu'est-ce qu'ils y gagnent, et qu'est-ce qu'ils y perdent ?",
+          "en": "In your country, do people cross a border or travel a long way to work? What do they gain, and what do they lose?",
+          "s": "Claire",
+          "hints": ["Chez nous, beaucoup de gens ...", "Ils gagnent ...", "En contrepartie, ..."],
+          "model": [
+            { "x": "En Angleterre, il n'y a pas de frontière à traverser, mais beaucoup de gens font de longs trajets pour travailler à Londres.", "en": "In England there's no border to cross, but a lot of people travel a long way to work in London." },
+            { "x": "Ils prennent le train tous les jours, parfois pendant deux heures, parce que les loyers sont trop chers en ville.", "en": "They take the train every day, sometimes for two hours, because rents are too high in town." },
+            { "x": "Ils gagnent un meilleur salaire, et ils vivent à la campagne, dans une maison plus grande.", "en": "They earn a better salary, and they live in the country, in a bigger house." },
+            { "x": "En contrepartie, ils passent beaucoup de temps dans les transports, et les billets coûtent cher.", "en": "In return, they spend a lot of time travelling, and the tickets are expensive." }
+          ]
+        },
+        {
+          "x": "Comparez les deux photos. Quels sont les avantages et les inconvénients de chaque façon d'aller au travail ? Qu'est-ce que vous préférez, et pourquoi ?",
+          "en": "Picture 1: a long queue of cars at a border crossing at dawn, headlights on. Picture 2: a small regional train in a green valley, a few passengers reading. Compare them: the advantages and drawbacks of each way of getting to work. Which do you prefer, and why?",
+          "s": "Julien",
+          "hints": ["sur la première photo", "en revanche", "l'avantage du train, c'est que"],
+          "model": [
+            { "x": "Sur la première photo, on voit une longue file de voitures à la frontière, très tôt le matin.", "en": "In the first photo you can see a long queue of cars at the border, very early in the morning." },
+            { "x": "Chaque conducteur est seul, et il attend sans doute depuis longtemps.", "en": "Each driver is alone, and has probably been waiting for a long time." },
+            { "x": "Sur la deuxième photo, en revanche, un petit train traverse une vallée verte, et les voyageurs lisent tranquillement.", "en": "In the second photo, on the other hand, a little train is crossing a green valley, and the passengers are reading quietly." },
+            { "x": "L'avantage de la voiture, c'est qu'on part à l'heure qu'on veut ; l'avantage du train, c'est qu'on peut lire, dormir ou travailler.", "en": "The advantage of the car is that you leave when you want; the advantage of the train is that you can read, sleep or work." },
+            { "x": "Moi, je préfère le train, mais seulement s'il part aux bonnes heures.", "en": "I prefer the train, but only if it leaves at the right times." }
+          ]
+        },
+        {
+          "x": "Lisez ce document : « Travailler de l'autre côté de la frontière : une chance ou un piège ? Chaque jour, des milliers de frontaliers traversent la frontière pour des salaires plus élevés. Leurs villes se vident de leurs infirmières et de leurs artisans. Certains maires demandent une compensation. » Présentez le problème, puis donnez votre point de vue avec un plan.",
+          "en": "Read this document: \"Working on the other side of the border: an opportunity or a trap? Every day thousands of cross-border workers cross the border for higher salaries. Their towns are losing their nurses and their craftspeople. Some mayors are asking for compensation.\" Present the problem, then give your view with a plan.",
+          "s": "Claire",
+          "hints": ["Ce document pose la question de ...", "Je parlerai d'abord de ..., puis de ...", "D'abord, ... Cependant, ...", "À mon avis, ...", "Pour conclure, ..."],
+          "model": [
+            { "x": "Ce document parle des frontaliers, ces personnes qui vivent en France et travaillent en Suisse.", "en": "This document is about cross-border workers, the people who live in France and work in Switzerland." },
+            { "x": "Il pose une question importante : travailler de l'autre côté de la frontière, est-ce une chance ou un piège, pour eux et pour leurs villes ?", "en": "It raises an important question: is working on the other side of the border an opportunity or a trap, for them and for their towns?" },
+            { "x": "Je parlerai d'abord des avantages, puis des problèmes, et enfin je donnerai mon avis.", "en": "I'll talk first about the advantages, then about the problems, and lastly I'll give my opinion." },
+            { "x": "D'abord, pour les frontaliers, c'est sans doute une chance.", "en": "First, for the cross-border workers it's probably an opportunity." },
+            { "x": "Ils gagnent un meilleur salaire, et ils trouvent du travail dans leur métier, par exemple dans l'horlogerie ou dans les hôpitaux.", "en": "They earn a better salary, and they find work in their own trade, for example in watchmaking or in hospitals." },
+            { "x": "De plus, ils dépensent une partie de cet argent en France, dans les commerces de leur village.", "en": "What's more, they spend part of that money in France, in the shops of their village." },
+            { "x": "Cependant, il y a une contrepartie.", "en": "However, there's a price to pay." },
+            { "x": "Les frontaliers passent des heures sur la route, et ils voient moins leur famille.", "en": "The cross-border workers spend hours on the road, and they see less of their families." },
+            { "x": "Leurs villes, elles, perdent des infirmières et des artisans, et les loyers augmentent pour ceux qui sont payés en euros.", "en": "Their towns lose nurses and craftspeople, and rents go up for the people who are paid in euros." },
+            { "x": "À mon avis, ce n'est ni une chance ni un piège : c'est un choix, avec un prix.", "en": "In my opinion it's neither an opportunity nor a trap: it's a choice, with a price." },
+            { "x": "Si les deux pays avaient travaillé ensemble plus tôt, la situation aurait été plus facile.", "en": "If the two countries had worked together sooner, the situation would have been easier." },
+            { "x": "Une compensation aiderait probablement les villes à mieux payer leurs infirmières.", "en": "Compensation would probably help the towns to pay their nurses better." },
+            { "x": "Il faudrait aussi de bons trains, pour que les frontaliers passent moins de temps sur la route.", "en": "Good trains would also be needed, so that the cross-border workers spend less time on the road." },
+            { "x": "Pour conclure, je pense que la frontière peut rester une chance, à une condition : que chacun paie sa part.", "en": "To conclude, I think the border can stay an opportunity, on one condition: that everyone pays their share." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b2-01-w1",
+      "title": "Trains or coaches in the valleys?",
+      "prompt": "The region's website asks for contributions to a debate: « Faut-il remplacer les trains par des cars dans les vallées ? » Write your contribution (vous, nous; formal). Say what would have happened in your region without the train or the bus, give your view and two arguments with examples, grant the other side a point, and conclude. 250 to 300 words.",
+      "minWords": 250,
+      "maxWords": 330,
+      "plan": ["The question, and your view in one sentence.", "What would have happened in your region without the train or the bus: si + pluperfect.", "First argument, with an example: D'abord, ... Par exemple, ...", "Second argument: Ensuite, ...", "The other side: Il faut cependant reconnaître que ...", "Conclusion, with how likely your solution is: Pour conclure, ... Il est probable que ...", "Check: nous, not on; ne in every negative; the agreements."],
+      "checks": [
+        { "label": "At least 250 words", "type": "minWords", "n": 250 },
+        { "label": "The past that did not happen: si + pluperfect", "type": "regex", "pattern": "(?<!\\p{L})(?:si|s['’](?=ils?(?!\\p{L})))\\s*(?:\\p{L}+['’]\\s*|\\p{L}+\\s+){0,3}?(?:avais|avait|avions|aviez|avaient|étais|était|étions|étiez|étaient)(?!\\p{L})", "flags": "iu" },
+        { "label": "How sure: il est probable que, sans doute, probablement", "type": "regex", "pattern": "il est (?:tr[èe]s |peu )?probable que|sans doute|probablement|vraisemblablement|s[ûu]rement", "flags": "iu" },
+        { "label": "The other side: il faut reconnaître que, c'est vrai que, cependant", "type": "regex", "pattern": "c['’]est vrai|reconna[iî]t|admettre|cependant|pourtant|en revanche|certes", "flags": "iu" },
+        { "label": "An example: par exemple", "type": "regex", "pattern": "par exemple|notamment", "flags": "iu" },
+        { "label": "A conclusion: pour conclure", "type": "regex", "pattern": "pour conclure|en conclusion|pour finir|en somme|finalement", "flags": "iu" }
+      ],
+      "model": "Faut-il remplacer les trains par des cars dans les vallées ? Je ne le crois pas, et je voudrais expliquer pourquoi. Il y a vingt ans, dans ma région, la petite ligne de train qui reliait mon village à la ville a fermé. Si elle était restée ouverte, beaucoup de jeunes seraient restés au village au lieu de partir habiter en ville. Un car l'a remplacée, mais il passait seulement trois fois par jour, et peu à peu, presque tout le monde a pris sa voiture. D'abord, le train est plus fiable. En hiver, quand la neige tombe sur le plateau, un car reste bloqué dans les mêmes bouchons que les voitures. Le train, lui, arrive à l'heure, ou presque. Par exemple, dans la vallée du Doubs, de nombreux frontaliers attendent un train fiable aux heures de leur travail, et ils l'utiliseraient sans doute tous les jours. Ensuite, le train est meilleur pour l'environnement. Un train plein transporte des centaines de personnes et consomme beaucoup moins de carburant par voyageur qu'une voiture. Il faut cependant reconnaître que les cars ont des avantages. Ils s'arrêtent dans des villages où le train ne passe pas, et ils coûtent moins cher à la région. Pour les personnes âgées qui habitent loin d'une gare, c'est important, et nous ne devons pas les oublier. Pour conclure, je pense qu'il faut garder le train et ajouter des cars pour relier les villages aux gares. Il est probable que cette solution coûtera plus cher au début. Mais si nous fermons nos lignes aujourd'hui, nous ne les rouvrirons jamais."
+    },
+    {
+      "id": "b2-01-w2",
+      "title": "Turning down a job",
+      "prompt": "A watch firm in Switzerland has offered you a post. Write a formal letter (vous) to its head of human resources, Madame Rochat: thank her, decline the post and explain why with regret, say what you would have done if things had been different, and ask whether your application could be considered again in a year. 250 to 300 words.",
+      "minWords": 250,
+      "maxWords": 330,
+      "plan": ["Madame, and thanks for the letter and the offer.", "The refusal, with regret: C'est avec regret que ...", "What you would have done: J'aurais été heureux (heureuse) de ... Si cette offre était arrivée ..., je l'aurais acceptée.", "Your reason, plainly.", "Your request: Serait-il possible de ... ?", "A formal close: Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées.", "Check: vous all through, ne in every negative, inversion in the question."],
+      "checks": [
+        { "label": "At least 250 words", "type": "minWords", "n": 250 },
+        { "label": "A formal greeting: Madame", "type": "regex", "pattern": "(?<!\\p{L})(?:madame|monsieur)(?!\\p{L})", "flags": "iu" },
+        { "label": "Regret: c'est avec regret, malheureusement", "type": "regex", "pattern": "regret|malheureusement|navr[ée]|d[ée]sol[ée]", "flags": "iu" },
+        { "label": "What you would have done: j'aurais été heureux de", "type": "regex", "pattern": "(?<!\\p{L})(?:aurais|aurait|aurions|serais|serait|serions)\\s+(?:[\\p{L}'’]+\\s+){0,2}?\\p{L}+(?:é|ée|és|ées|i|ie|is|ies|u|ue|us|ues|it|ite|its|ites)(?!\\p{L})", "flags": "iu" },
+        { "label": "Your request: serait-il possible, pourriez-vous", "type": "regex", "pattern": "serait-il possible|pourriez-vous|vous serait-il possible|je souhaiterais savoir|je voudrais savoir|accepteriez-vous", "flags": "iu" },
+        { "label": "A formal close: je vous prie d'agréer", "type": "regex", "pattern": "agr[ée]er|salutations|sentiments", "flags": "iu" },
+        { "label": "vous, not tu", "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu" }
+      ],
+      "model": "Madame, Je vous remercie de votre lettre du 30 août et de l'offre d'emploi que vous m'avez faite pour le poste d'horlogère dans votre atelier de réparation. J'ai été très touchée par votre confiance. C'est pourtant avec regret que je dois aujourd'hui refuser ce poste. J'aurais été heureuse de rejoindre votre équipe, car votre maison est connue pour la qualité de son travail, et ce poste correspondait exactement à ma formation. Si votre offre était arrivée un an plus tôt, je l'aurais acceptée sans hésiter. Ma situation a cependant changé cet été. Ma mère est tombée malade, et je souhaite rester près d'elle pendant quelques mois. Mon frère habite à l'étranger, et je suis la seule de la famille à vivre près de chez elle. Avec le trajet quotidien entre mon village et votre atelier, je ne pourrais pas m'occuper d'elle comme je le voudrais. J'aurais pu essayer de tout faire en même temps, mais cela n'aurait été juste ni pour elle, ni pour vous. Je me permets donc de vous poser une question. Serait-il possible de considérer de nouveau ma candidature dans un an, si un poste semblable se libère dans votre atelier ? Je serais très heureuse de vous rencontrer à ce moment-là, et je vous tiendrai informée de ma situation. En attendant, je continue à travailler comme horlogère dans un petit atelier de ma ville, où j'apprends beaucoup sur la réparation des montres anciennes. En vous remerciant encore de votre offre et de votre compréhension, je vous prie d'agréer, Madame, l'expression de mes salutations distinguées."
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Si tu m'___ appelé, je serais venu.", "options": ["aurais", "avais", "as"], "answer": 1, "why": "After si, the pluperfect: si tu m'avais appelé.", "lesson": "b2-01-l1" },
+    { "kind": "choose", "q": "Est-elle partie en Suisse ?", "en": "Did she go to Switzerland?", "x": "Si elle était partie en Suisse, elle gagnerait plus aujourd'hui.", "options": ["Oui, et elle gagne plus.", "Oui, mais elle est revenue.", "Non, elle est restée."], "optionsEn": ["Yes, and she earns more.", "Yes, but she came back.", "No, she stayed."], "answer": 2, "why": "Si elle était partie = if she had gone: she didn't.", "lesson": "b2-01-l1" },
+    { "kind": "choose", "q": "They would have arrived on time.", "options": ["Ils seraient arrivés à l'heure.", "Ils auraient arrivé à l'heure.", "Ils seraient arrivé à l'heure."], "answer": 0, "why": "Arriver takes être, and arrivés agrees.", "lesson": "b2-01-l1" },
+    { "kind": "gap", "q": "S'il avait plu, nous ___ à la maison. (rester)", "x": "serions restés", "alts": ["serions restées"], "en": "If it had rained, we would have stayed at home.", "why": "Rester takes être: nous serions restés.", "lesson": "b2-01-l1" },
+    { "kind": "gap", "q": "Elle ne se serait ___ compte de rien. (rendre)", "x": "rendu", "en": "She wouldn't have noticed anything.", "why": "No agreement: compte is the object.", "lesson": "b2-01-l1" },
+    { "kind": "type", "en": "If they had known, they would have come earlier.", "x": "S'ils avaient su, ils seraient venus plus tôt.", "alts": ["Ils seraient venus plus tôt s'ils avaient su.", "S'ils avaient su, ils seraient arrivés plus tôt.", "Ils seraient arrivés plus tôt s'ils avaient su."], "why": "S'ils avaient su, then ils seraient venus.", "lesson": "b2-01-l1" },
+    { "kind": "type", "en": "If I had accepted that job, I would live in Le Locle today.", "x": "Si j'avais accepté ce poste, j'habiterais au Locle aujourd'hui.", "alts": ["Si j'avais accepté ce poste, aujourd'hui, j'habiterais au Locle.", "Si j'avais accepté ce poste, je vivrais au Locle aujourd'hui.", "Si j'avais accepté cet emploi, j'habiterais au Locle aujourd'hui.", "Si j'avais accepté ce travail, j'habiterais au Locle aujourd'hui.", "J'habiterais au Locle aujourd'hui si j'avais accepté ce poste."], "why": "A result today: the conditional.", "lesson": "b2-01-l1" },
+    { "kind": "fix", "bad": "Si j'aurais su, je ne serais pas venu.", "x": "Si j'avais su, je ne serais pas venu.", "alts": ["Si j'avais su, je ne serais pas venue."], "en": "If I had known, I wouldn't have come.", "why": "After si, never the conditional: si j'avais su.", "lesson": "b2-01-l1" },
+    { "kind": "order", "en": "I would never have dared to say it.", "x": "Je n'aurais jamais osé le dire.", "chips": ["je", "n'aurais", "jamais", "osé", "le", "dire"], "lesson": "b2-01-l1" },
+    { "kind": "choose", "q": "Que s'est-il passé ?", "en": "What happened?", "x": "J'aurais dû prendre un parapluie.", "options": ["J'ai pris un parapluie.", "Je n'ai pas pris de parapluie, et je le regrette.", "J'ai été obligé de prendre un parapluie."], "optionsEn": ["I took an umbrella.", "I didn't take an umbrella, and I regret it.", "I had to take an umbrella."], "answer": 1, "why": "J'aurais dû = I should have: I didn't.", "lesson": "b2-01-l2" },
+    { "kind": "choose", "q": "It would have been better to stay.", "options": ["Il aurait mieux valu de rester.", "Il aurait mieux fallu rester.", "Il aurait mieux valu rester."], "answer": 2, "why": "Il aurait mieux valu + infinitive.", "lesson": "b2-01-l2" },
+    { "kind": "gap", "q": "Vous ___ pu me téléphoner !", "x": "auriez", "en": "You could have phoned me!", "why": "Vous auriez pu.", "lesson": "b2-01-l2" },
+    { "kind": "gap", "q": "Il ___ fallu partir plus tôt.", "x": "aurait", "en": "We should have left earlier.", "why": "Il aurait fallu + infinitive.", "lesson": "b2-01-l2" },
+    { "kind": "type", "en": "You should have told me. (formal)", "x": "Vous auriez dû me le dire.", "why": "Me le before the infinitive.", "lesson": "b2-01-l2" },
+    { "kind": "type", "en": "She shouldn't have resigned.", "x": "Elle n'aurait pas dû démissionner.", "why": "Ne ... pas round the helper.", "lesson": "b2-01-l2" },
+    { "kind": "fix", "bad": "Vous auriez pu le nous dire.", "x": "Vous auriez pu nous le dire.", "en": "You could have told us.", "why": "Nous before le.", "lesson": "b2-01-l2" },
+    { "kind": "choose", "q": "Il est probable qu'il ___ demain.", "options": ["vienne", "viendra", "viendrait"], "answer": 1, "why": "Il est probable que + indicative.", "lesson": "b2-01-l3" },
+    { "kind": "choose", "q": "Qu'apprend-on sur Paul ?", "en": "What do we learn about Paul?", "x": "Paul a sans doute raté son train.", "options": ["On sait qu'il a raté son train.", "Il a pris son train.", "Il a probablement raté son train."], "optionsEn": ["We know he has missed his train.", "He has caught his train.", "He has probably missed his train."], "answer": 2, "why": "Sans doute = probably.", "lesson": "b2-01-l3" },
+    { "kind": "gap", "q": "Il est peu probable que nous ___ à l'heure. (être)", "x": "soyons", "en": "We're unlikely to be on time.", "why": "Il est peu probable que + subjunctive.", "lesson": "b2-01-l3" },
+    { "kind": "gap", "q": "Ils sont ___ partis. (probably)", "x": "probablement", "alts": ["sans doute", "sûrement", "vraisemblablement"], "en": "They've probably left.", "why": "Between the helper and the participle.", "lesson": "b2-01-l3" },
+    { "kind": "type", "en": "My neighbour commutes between Besançon and Valdahon.", "x": "Mon voisin fait la navette entre Besançon et Valdahon.", "alts": ["Ma voisine fait la navette entre Besançon et Valdahon."], "why": "Faire la navette = to commute.", "lesson": "b2-01-l3" },
+    { "kind": "type", "en": "It's hard to say.", "x": "C'est difficile à dire.", "why": "Difficile à + infinitive.", "lesson": "b2-01-l3" },
+    { "kind": "fix", "bad": "Il est probable qu'il pleuve demain.", "x": "Il est probable qu'il pleuvra demain.", "alts": ["Il est probable qu'il va pleuvoir demain."], "en": "It will probably rain tomorrow.", "why": "Il est probable que + indicative.", "lesson": "b2-01-l3" }
+  ]
+}

@@ -1,0 +1,913 @@
+{
+  "id": "a2-13",
+  "band": "A2",
+  "n": 13,
+  "title": "Going up, coming back",
+  "goal": "Use monter, descendre, sortir, rentrer, passer and retourner with être and with avoir, say where things are in a landscape, and travel by train into the mountains.",
+  "canDo": [
+    "say she went up and she took the case up: elle est montée, elle a monté la valise",
+    "say where things are: at the end of, at the top, down there, around, along",
+    "understand station announcements and buy a regional train ticket",
+    "describe a day in the mountains: the landscape, the plants and the animals"
+  ],
+  "lessons": [
+    {
+      "id": "a2-13-l1",
+      "title": "I went up, I took it up",
+      "canDo": "use monter, descendre, sortir, rentrer, passer and retourner with être and with avoir",
+      "intro": "Monter, descendre, sortir, rentrer, passer and retourner take être when they have no direct object, and avoir when they have one. The meaning changes a little.",
+      "words": [
+        { "x": "un TER", "en": "a regional train" },
+        { "x": "une voie", "en": "a track, a platform (number)" },
+        { "x": "un contrôleur / une contrôleuse", "en": "a ticket inspector" },
+        { "x": "un trajet", "en": "a journey, a trip" },
+        { "x": "un passager / une passagère", "en": "a passenger" },
+        { "x": "un abonnement", "en": "a season ticket" },
+        { "x": "un tunnel", "en": "a tunnel" },
+        { "x": "un viaduc", "en": "a viaduct" },
+        { "x": "la frontière", "en": "the border" },
+        { "x": "la Suisse", "en": "Switzerland" },
+        { "x": "les bagages (m)", "en": "luggage" },
+        { "x": "un arrêt", "en": "a stop" },
+        { "x": "une sortie", "en": "an exit" },
+        { "x": "manquer", "en": "to miss" },
+        { "x": "attraper", "en": "to catch" },
+        { "x": "un car", "en": "a coach" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Two helpers, two meanings" },
+        { "t": "table", "head": ["With être: no object", "In English", "With avoir: + object", "In English"], "rows": [
+          ["Elle est montée dans le train.", "She got on the train.", "Elle a monté la valise.", "She carried the case up."],
+          ["Ils sont descendus à Morteau.", "They got off at Morteau.", "Ils ont descendu l'escalier.", "They went down the stairs."],
+          ["Je suis sorti ce soir.", "I went out this evening.", "J'ai sorti la poubelle.", "I took the bin out."],
+          ["Elle est rentrée tard.", "She came home late.", "Elle a rentré le vélo.", "She brought the bike in."],
+          ["Il est passé chez moi.", "He called round.", "Il a passé une semaine à Morteau.", "He spent a week in Morteau."],
+          ["Je suis retourné à Palente.", "I went back to Palente.", "J'ai retourné la carte.", "I turned the card over."]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "Is there a direct object after the verb, a thing or a person with no preposition? Then <i>avoir</i>. <i>Passer par</i> has no object: <i>le train est passé par Morteau</i>. <i>Passer un examen</i> is to take an exam, not to pass it." },
+        { "t": "h", "text": "Agreement" },
+        { "t": "p", "html": "With <i>être</i> the past participle agrees with the subject: <i>elle est montée, ils sont sortis, elles sont rentrées</i>. With <i>avoir</i> it never agrees with the subject: <i>elle a monté la valise</i>. It agrees only with <i>le, la, les</i> before it: <i>La valise ? Elle l'a montée.</i>" },
+        { "t": "h", "text": "On the train" },
+        { "t": "list", "items": [
+          "<i>monter dans le train</i>: to get on the train",
+          "<i>descendre du train</i>: to get off the train",
+          "<i>manquer le train</i>: to miss the train",
+          "<i>attraper le train</i>: to catch the train",
+          "<i>Le train part de la voie 2.</i>: The train leaves from platform 2.",
+          "<i>Il manque une pièce.</i>: A piece is missing."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Nina est montée dans le TER à la gare Viotte.", "en": "Nina got on the regional train at the gare Viotte." },
+          { "x": "Un passager a monté ses bagages dans le train.", "en": "A passenger lifted his luggage up into the train." },
+          { "x": "Le train est passé dans un long tunnel.", "en": "The train went through a long tunnel." },
+          { "x": "Nous sommes descendus au dernier arrêt, près de la frontière.", "en": "We got off at the last stop, near the border." },
+          { "x": "Le contrôleur ? Il est passé deux fois.", "en": "The inspector? He came round twice." },
+          { "x": "J'ai manqué le train de 8 h, mais j'ai attrapé le car.", "en": "I missed the 8 o'clock train, but I caught the coach." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Elle a monté dans le train</i> is wrong: there's no object, so <i>être</i>. <i>Elle est montée dans le train.</i><br><i>Il est sorti le chien</i> is wrong: <i>le chien</i> is an object. <i>Il a sorti le chien.</i>" }
+      ],
+      "rules": [
+        "No object: être. Elle est montée dans le train.",
+        "An object: avoir. Elle a monté la valise.",
+        "With être, agree with the subject: elles sont rentrées",
+        "monter dans le train, descendre du train, manquer le train"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "She got on the train.", "options": ["Elle a monté dans le train.", "Elle est montée dans le train.", "Elle est monté dans le train."], "answer": 1, "why": "No object: être, and montée agrees with elle." },
+            { "q": "He took the dog out.", "options": ["Il est sorti le chien.", "Il a sortie le chien.", "Il a sorti le chien."], "answer": 2, "why": "Le chien is an object: avoir." },
+            { "q": "Nous ___ à Morteau. (got off)", "options": ["sommes descendus", "avons descendu", "sommes descendu"], "answer": 0, "why": "No object: être, and the participle agrees." },
+            { "q": "Elle ___ la valise au troisième étage.", "options": ["est montée", "a montée", "a monté"], "answer": 2, "why": "La valise is an object: avoir, and no agreement with the subject." },
+            { "q": "What did Claire do?", "x": "Claire a passé deux semaines en Suisse.", "options": ["She went through Switzerland.", "She spent two weeks in Switzerland.", "She took an exam in Switzerland."], "answer": 1, "why": "Passer + a time = to spend." },
+            { "q": "Where did they go?", "x": "Ils sont retournés au village de leur enfance.", "options": ["They left their village.", "They turned the village upside down.", "They went back to their childhood village."], "answer": 2, "why": "Retourner with être = to go back." },
+            { "q": "Did Karim catch his train?", "x": "Karim a manqué le train de 8 h.", "options": ["No, he missed it.", "Yes, just in time.", "He missed his family on the train."], "answer": 0, "why": "Manquer le train = to miss the train." },
+            { "q": "The inspector asks where you're getting off. Morteau. What do you say?", "options": ["Je sors à Morteau.", "Je descends à Morteau.", "Je monte à Morteau."], "answer": 1, "why": "Descendre = to get off." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "être or avoir",
+          "help": "Write the verb in brackets in the perfect, with être or avoir.",
+          "items": [
+            { "q": "Samia ___ tard hier soir. (rentrer)", "x": "est rentrée", "en": "Samia came home late last night.", "why": "No object: être, and the e for Samia." },
+            { "q": "Samia ___ les chaises du jardin. (rentrer)", "x": "a rentré", "en": "Samia brought the garden chairs in.", "why": "Les chaises is an object: avoir." },
+            { "q": "Nous ___ ce week-end. (sortir)", "x": "sommes sortis", "alts": ["sommes sorties"], "en": "We went out this weekend.", "why": "No object: être, plural." },
+            { "q": "Il ___ son portable de sa poche. (sortir)", "x": "a sorti", "en": "He took his mobile out of his pocket.", "why": "Son portable is an object: avoir." },
+            { "q": "Les touristes ___ du train à Morteau. (descendre)", "x": "sont descendus", "en": "The tourists got off the train at Morteau.", "why": "No object: être, plural." },
+            { "q": "Le contrôleur ___ la valise de la dame. (descendre)", "x": "a descendu", "en": "The inspector took the lady's case down.", "why": "La valise is an object: avoir." },
+            { "q": "Elles ___ à Palente après cinquante ans. (retourner)", "x": "sont retournées", "en": "They went back to Palente after fifty years.", "why": "No object: être, feminine plural." },
+            { "q": "J'___ trois jours dans le Haut-Doubs. (passer)", "x": "ai passé", "en": "I spent three days in the Haut-Doubs.", "why": "Passer + a time: avoir." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "We got on the train at the gare Viotte.", "x": "Nous sommes montés dans le train à la gare Viotte.", "alts": ["On est montés dans le train à la gare Viotte.", "On est monté dans le train à la gare Viotte.", "Nous sommes montées dans le train à la gare Viotte."], "why": "No object: être." },
+            { "en": "She took the bin out.", "x": "Elle a sorti la poubelle.", "why": "La poubelle is an object: avoir." },
+            { "en": "I missed the train.", "x": "J'ai manqué le train.", "alts": ["J'ai raté le train."], "why": "Manquer le train." },
+            { "en": "They came home late.", "x": "Ils sont rentrés tard.", "alts": ["Elles sont rentrées tard."], "why": "No object: être, plural." },
+            { "en": "He spent a week in Switzerland.", "x": "Il a passé une semaine en Suisse.", "why": "Passer + a time: avoir. En Suisse." },
+            { "en": "Get off at the next stop. (vous)", "x": "Descendez au prochain arrêt.", "why": "Descendre = to get off." },
+            { "en": "She took the luggage upstairs.", "x": "Elle a monté les bagages.", "why": "Les bagages is an object: avoir." },
+            { "en": "I caught the last train.", "x": "J'ai attrapé le dernier train.", "alts": ["J'ai pris le dernier train."], "why": "Attraper takes avoir." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe a short trip by train: where you got on, where you got off, what you carried and when you came home.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "A verb of this lesson with être", "type": "regex", "pattern": "\\b(suis|sommes|est|sont|es|êtes)\\s+(mont|descendu|rentr|sorti|pass|retourn)", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Samedi, je suis montée dans le train à Manchester à huit heures. J'avais une grande valise, et un monsieur l'a montée dans le train pour moi. Je suis descendue à York, et je suis rentrée le soir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-13-l2",
+      "title": "At the end, up there, all around",
+      "canDo": "say where things are in a landscape",
+      "intro": "Most place words take de before a noun: de + le makes du, de + les makes des. Without a noun the de goes. Then come the words for a landscape.",
+      "words": [
+        { "x": "une vallée", "en": "a valley" },
+        { "x": "une colline", "en": "a hill" },
+        { "x": "un sommet", "en": "a top, a summit" },
+        { "x": "une rivière", "en": "a river" },
+        { "x": "une cascade", "en": "a waterfall" },
+        { "x": "une source", "en": "a spring, a source" },
+        { "x": "un rocher", "en": "a rock" },
+        { "x": "un sentier", "en": "a path (in the country)" },
+        { "x": "un chemin", "en": "a path, a way" },
+        { "x": "un pré", "en": "a meadow" },
+        { "x": "un champ", "en": "a field" },
+        { "x": "une ferme", "en": "a farm" },
+        { "x": "un village", "en": "a village" },
+        { "x": "le paysage", "en": "the landscape" },
+        { "x": "le bout", "en": "the end" },
+        { "x": "le milieu", "en": "the middle" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Place words" },
+        { "t": "table", "head": ["French", "In English", "Example"], "rows": [
+          ["près de", "near", "près de la gare"],
+          ["loin de", "far from", "loin du village"],
+          ["au bord de", "at the edge of, by", "au bord du lac"],
+          ["au bout de", "at the end of", "au bout de la rue, au bout du quai"],
+          ["en haut de", "at the top of", "en haut de la colline"],
+          ["en bas de", "at the bottom of", "en bas de l'escalier"],
+          ["autour de", "around", "autour du lac"],
+          ["au-dessus de", "above", "au-dessus du village"],
+          ["au-dessous de", "below", "au-dessous du pont"],
+          ["au milieu de", "in the middle of", "au milieu du pré"],
+          ["au fond de", "at the bottom of, at the back of", "au fond de la vallée"],
+          ["de l'autre côté de", "on the other side of", "de l'autre côté de la rivière"],
+          ["le long de", "along", "le long du Doubs"]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "Without a noun the <i>de</i> goes: <i>en haut, en bas, au milieu, au fond, à côté</i>. <i>En haut, on voit la Suisse.</i> (At the top you can see Switzerland.) <i>Il attend en bas.</i> (He's waiting downstairs.) <i>Là-bas</i> is over there." },
+        { "t": "p", "html": "<i>Au bout de</i> also goes with a length of time: <i>au bout d'une heure</i> (after an hour)." },
+        { "t": "p", "html": "<i>Une rivière</i> flows into another river; <i>un fleuve</i> flows into the sea. The Doubs is <i>une rivière</i>; the Seine is <i>un fleuve</i>. <i>Y</i> replaces a place: <i>Le sommet ? On y monte à pied.</i> (The top? We go up on foot.)" },
+        { "t": "ex", "items": [
+          { "x": "La ferme est au bout du chemin, au milieu des champs.", "en": "The farm is at the end of the path, in the middle of the fields." },
+          { "x": "Il y a une source au fond de la vallée.", "en": "There's a spring at the bottom of the valley." },
+          { "x": "Nous avons marché le long de la rivière jusqu'à la cascade.", "en": "We walked along the river as far as the waterfall." },
+          { "x": "Le village est de l'autre côté de la colline.", "en": "The village is on the other side of the hill." },
+          { "x": "Au bout d'une heure, on est arrivés en haut.", "en": "After an hour we got to the top." },
+          { "x": "Le paysage est magnifique : des prés, des rochers, et la Suisse là-bas.", "en": "The landscape is wonderful: meadows, rocks, and Switzerland over there." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Au bout la rue</i> is wrong: <i>Au bout de la rue.</i><br><i>Autour le lac</i> is wrong: <i>Autour du lac.</i><br><i>En haut de le sommet</i> is wrong: <i>en haut</i>, or simply <i>au sommet</i>." }
+      ],
+      "rules": [
+        "près de, au bout de, en haut de, autour de, le long de: de + le = du, de + les = des",
+        "No noun: en haut, en bas, au fond, au milieu",
+        "au bout d'une heure: after an hour",
+        "une rivière flows into a river, un fleuve into the sea"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "La ferme est au bout ___ chemin.", "options": ["de", "du", "de le"], "answer": 1, "why": "De + le = du." },
+            { "q": "Il y a des chevaux autour ___ lac.", "options": ["du", "de", "le"], "answer": 0, "why": "Autour de, and de + le = du." },
+            { "q": "Le village est en haut ___ colline.", "options": ["du", "à la", "de la"], "answer": 2, "why": "En haut de + la colline." },
+            { "q": "Where is the farm?", "x": "La ferme est au fond de la vallée.", "options": ["On top of the hill", "At the bottom of the valley", "Beside the river"], "answer": 1, "why": "Au fond de = at the bottom of." },
+            { "q": "When did the rain stop?", "x": "Au bout d'une heure, la pluie s'est arrêtée.", "options": ["An hour ago", "At the end of the path", "After an hour"], "answer": 2, "why": "Au bout de + a time = after." },
+            { "q": "Where did they walk?", "x": "Nous avons marché le long de la rivière jusqu'à la cascade.", "options": ["Along the river to the waterfall", "Around the lake", "Across a field"], "answer": 0, "why": "Le long de = along." },
+            { "q": "A friend is ready to go and asks where you are. You're downstairs. What do you say?", "options": ["Je suis en bas de !", "Je suis au bas !", "Je suis en bas !"], "answer": 2, "why": "No noun after it: en bas." },
+            { "q": "Someone asks where the station is. It's on the other side of the bridge. What do you say?", "options": ["C'est de l'autre côté du pont.", "C'est à l'autre côté de le pont.", "C'est l'autre côté du pont."], "answer": 0, "why": "De l'autre côté de + le = du." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "du, de la, des",
+          "help": "Write du, de la, de l', des or d' in each gap.",
+          "items": [
+            { "q": "La gare est au bout ___ rue.", "x": "de la", "en": "The station is at the end of the street.", "why": "De + la." },
+            { "q": "On a pique-niqué au milieu ___ pré.", "x": "du", "en": "We had a picnic in the middle of the meadow.", "why": "De + le = du." },
+            { "q": "Il y a un sentier le long ___ Doubs.", "x": "du", "en": "There's a path along the Doubs.", "why": "De + le = du." },
+            { "q": "Nous habitons de l'autre côté ___ rivière.", "x": "de la", "en": "We live on the other side of the river.", "why": "De + la." },
+            { "q": "Le chemin passe au milieu ___ champs.", "x": "des", "en": "The path goes through the middle of the fields.", "why": "De + les = des." },
+            { "q": "Ils attendent en bas ___ escalier.", "x": "de l'", "en": "They're waiting at the bottom of the stairs.", "why": "De + l' before a vowel." },
+            { "q": "Au bout ___ heure, on est arrivés au sommet.", "x": "d'une", "en": "After an hour we reached the summit.", "why": "Au bout de + une heure: d'une." },
+            { "q": "Il y a des rochers au-dessus ___ village.", "x": "du", "en": "There are rocks above the village.", "why": "De + le = du." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The farm is at the end of the path.", "x": "La ferme est au bout du chemin.", "alts": ["La ferme est au bout du sentier."], "why": "Au bout de + le = au bout du." },
+            { "en": "We walked along the Doubs.", "x": "Nous avons marché le long du Doubs.", "alts": ["On a marché le long du Doubs."], "why": "Le long de + le = le long du." },
+            { "en": "At the top, you can see Switzerland.", "x": "En haut, on voit la Suisse.", "why": "No noun: en haut." },
+            { "en": "There's a waterfall at the bottom of the valley.", "x": "Il y a une cascade au fond de la vallée.", "why": "Au fond de = at the bottom of." },
+            { "en": "He's waiting downstairs.", "x": "Il attend en bas.", "why": "No noun: en bas." },
+            { "en": "The village is on the other side of the river.", "x": "Le village est de l'autre côté de la rivière.", "why": "De l'autre côté de." },
+            { "en": "After an hour, we stopped.", "x": "Au bout d'une heure, nous nous sommes arrêtés.", "alts": ["Au bout d'une heure nous nous sommes arrêtés.", "Au bout d'une heure, on s'est arrêtés.", "Au bout d'une heure, on s'est arrêté.", "Au bout d'une heure, nous nous sommes arrêtées."], "why": "Au bout de + a time = after." },
+            { "en": "There are rocks around the lake.", "x": "Il y a des rochers autour du lac.", "why": "Autour de + le = autour du." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "une vallée", "en": "a valley" },
+            { "x": "une colline", "en": "a hill" },
+            { "x": "un sommet", "en": "a summit" },
+            { "x": "une cascade", "en": "a waterfall" },
+            { "x": "un pré", "en": "a meadow" },
+            { "x": "un champ", "en": "a field" },
+            { "x": "une source", "en": "a spring" },
+            { "x": "le paysage", "en": "the landscape" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe the country around a place you like: what is near it, at the top, at the bottom or on the other side.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "Place words", "type": "regex", "pattern": "au bout|en haut|en bas|autour|au bord|le long|de l['’]autre c[ôo]t[ée]|au milieu|au fond|au-dessus|au-dessous|pr[èe]s d", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "La maison de mes parents est au bord d'un petit lac. Autour du lac, il y a des champs et une ferme. Au bout du chemin, il y a une colline : en haut, on voit la mer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-13-l3",
+      "title": "A day in the Haut-Doubs: animals, plants, the whole story",
+      "canDo": "tell a day in the country with both past tenses, and name its animals and plants",
+      "intro": "A day out is told in the perfect for what happened and in the imperfect for what it was like, with the right helper and agreement in every sentence. Then come the animals and plants of the mountains and the farms.",
+      "words": [
+        { "x": "une vache", "en": "a cow" },
+        { "x": "un veau / des veaux", "en": "a calf / calves" },
+        { "x": "un cheval / des chevaux", "en": "a horse / horses" },
+        { "x": "un mouton", "en": "a sheep" },
+        { "x": "une chèvre", "en": "a goat" },
+        { "x": "un cochon", "en": "a pig" },
+        { "x": "un renard", "en": "a fox" },
+        { "x": "un sapin", "en": "a fir tree" },
+        { "x": "l'herbe (f)", "en": "grass" },
+        { "x": "un arbre", "en": "a tree" },
+        { "x": "une plante", "en": "a plant" },
+        { "x": "une feuille", "en": "a leaf, a sheet (of paper)" },
+        { "x": "un troupeau", "en": "a herd" },
+        { "x": "le comté", "en": "comté (cheese)" },
+        { "x": "une saucisse", "en": "a sausage" },
+        { "x": "survivre", "en": "to survive" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "What happened, and what it was like" },
+        { "t": "table", "head": ["Perfect: what happened", "In English"], "rows": [
+          ["Nous sommes partis à 8 h.", "We left at 8."],
+          ["Le train est monté lentement.", "The train climbed slowly."],
+          ["Nous sommes descendus à Morteau.", "We got off at Morteau."],
+          ["Nous avons marché au bord du Doubs.", "We walked by the Doubs."],
+          ["Claire a sorti son appareil photo.", "Claire took out her camera."],
+          ["Nous sommes rentrés le soir.", "We came home in the evening."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "The scene goes in the imperfect:" },
+        { "t": "list", "items": [
+          "<i>Il faisait frais.</i>: It was cool.",
+          "<i>Il y avait des vaches dans les prés.</i>: There were cows in the meadows.",
+          "<i>Les sapins sentaient bon.</i>: The fir trees smelt good."
+        ] },
+        { "t": "h", "text": "Check each verb" },
+        { "t": "list", "items": [
+          "Helper: <i>être</i> for verbs of movement with no object (<i>aller, partir, arriver, monter</i> ...) and for reflexive verbs; <i>avoir</i> for the rest.",
+          "Past participle: <i>marché, parti, descendu, pris, vu</i>.",
+          "After <i>être</i>, agreement with the subject: <i>elles sont parties</i>."
+        ] },
+        { "t": "h", "text": "On the farm" },
+        { "t": "list", "items": [
+          "<i>une vache et son veau</i>: a cow and her calf",
+          "<i>un troupeau de moutons</i>: a flock of sheep",
+          "<i>à la ferme</i>: on the farm",
+          "<i>en pleine nature</i>: out in the country",
+          "<i>ça sent bon</i>: it smells good"
+        ] },
+        { "t": "p", "html": "Two products of the region: <i>le comté</i>, a cheese made with the cows' milk, and <i>la saucisse de Morteau</i>." },
+        { "t": "p", "html": "<i>Survivre</i> is like <i>vivre</i>: <i>je survis, nous survivons, j'ai survécu</i>. <i>Toucher</i> takes an object with no <i>à</i>: <i>Ne le touche pas !</i> <i>Marcher</i> is to walk, and for a machine, to work: <i>la montre ne marche pas</i> (the watch doesn't work)." },
+        { "t": "ex", "items": [
+          { "x": "Quand nous sommes arrivés, il y avait du brouillard au fond de la vallée.", "en": "When we arrived, there was fog at the bottom of the valley." },
+          { "x": "Un renard est sorti de la forêt et il nous a regardés.", "en": "A fox came out of the forest and looked at us." },
+          { "x": "Les chèvres mangeaient les feuilles des arbres.", "en": "The goats were eating the leaves of the trees." },
+          { "x": "À la ferme, nous avons goûté le comté et la saucisse de Morteau.", "en": "On the farm we tasted the comté and the Morteau sausage." },
+          { "x": "Ce vieux sapin a survécu à cent hivers.", "en": "This old fir tree has survived a hundred winters." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Des chevals</i> is wrong: <i>des chevaux</i>.<br><i>Nous avons partis</i> is wrong: <i>Nous sommes partis.</i><br><i>Sur la ferme</i> is wrong: <i>à la ferme</i>." }
+      ],
+      "rules": [
+        "Events: the perfect. The scene: the imperfect.",
+        "Movement with no object, and reflexive verbs: être, with agreement",
+        "un cheval, des chevaux; un veau, des veaux",
+        "survivre: j'ai survécu. La montre ne marche pas."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Two horses", "options": ["deux chevals", "deux chevaux", "deux chevaus"], "answer": 1, "why": "Un cheval, des chevaux." },
+            { "q": "Hier, nous ___ à 7 h.", "options": ["sommes partis", "avons partis", "sommes parti"], "answer": 0, "why": "Partir takes être, and agrees: partis." },
+            { "q": "Quand nous sommes arrivés, il ___ beau.", "options": ["a fait", "faisait", "est fait"], "answer": 1, "why": "Weather in the background: the imperfect." },
+            { "q": "Ils travaillent ___ la ferme.", "options": ["sur", "dans le", "à"], "answer": 2, "why": "À la ferme = on the farm." },
+            { "q": "What is true?", "x": "Ma montre ne marche plus.", "options": ["I don't walk any more.", "My watch is lost.", "My watch doesn't work any more."], "answer": 2, "why": "Marcher = to work, for a machine." },
+            { "q": "What did they see?", "x": "Dans le pré, il y avait une vache et son veau.", "options": ["A cow and her calf", "Two horses", "A herd of goats"], "answer": 0, "why": "Un veau = a calf." },
+            { "q": "What got through the winter?", "x": "Le petit renard a survécu à l'hiver.", "options": ["Nothing", "The little fox", "The fir trees"], "answer": 1, "why": "Survivre = to survive." },
+            { "q": "Your friend wants to stroke a horse. The farmer says no. What does he say?", "options": ["Ne lui touchez pas !", "Ne touchez pas le !", "Ne le touchez pas !"], "answer": 2, "why": "Toucher has no à: le, before the verb." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Perfect or imperfect",
+          "help": "Write the verb in brackets in the perfect or the imperfect.",
+          "items": [
+            { "q": "Ce matin-là, il ___ frais dans la vallée. (faire)", "x": "faisait", "en": "That morning it was cool in the valley.", "why": "The scene: the imperfect." },
+            { "q": "À 8 h, nous ___ à la gare. (arriver)", "x": "sommes arrivés", "alts": ["sommes arrivées"], "en": "At 8 we arrived at the station.", "why": "An event: the perfect, with être." },
+            { "q": "Il y ___ des chèvres sur le chemin. (avoir)", "x": "avait", "en": "There were goats on the path.", "why": "The scene: il y avait." },
+            { "q": "Claire ___ son appareil photo. (sortir)", "x": "a sorti", "en": "Claire took out her camera.", "why": "An object: avoir." },
+            { "q": "Les sapins ___ bon. (sentir)", "x": "sentaient", "en": "The fir trees smelt good.", "why": "The scene: the imperfect." },
+            { "q": "Nina ___ en haut de la colline. (monter)", "x": "est montée", "en": "Nina went up to the top of the hill.", "why": "No object: être, and the e for Nina." },
+            { "q": "Pendant que nous mangions, un renard ___ devant nous. (passer)", "x": "est passé", "en": "While we were eating, a fox went past in front of us.", "why": "An event: the perfect, with être." },
+            { "q": "Le soir, elles ___ fatiguées mais contentes. (rentrer)", "x": "sont rentrées", "en": "In the evening they came home tired but happy.", "why": "Être, feminine plural." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "We left at eight o'clock.", "x": "Nous sommes partis à huit heures.", "alts": ["Nous sommes partis à 8 h.", "On est partis à huit heures.", "On est parti à huit heures.", "Nous sommes parties à huit heures."], "why": "Partir takes être." },
+            { "en": "It was cool and the fir trees smelt good.", "x": "Il faisait frais et les sapins sentaient bon.", "alts": ["Il faisait frais, et les sapins sentaient bon."], "why": "The scene: the imperfect." },
+            { "en": "There were cows in the meadows.", "x": "Il y avait des vaches dans les prés.", "why": "Il y avait for the scene." },
+            { "en": "She took the horses out.", "x": "Elle a sorti les chevaux.", "why": "An object: avoir. Des chevaux." },
+            { "en": "My watch doesn't work.", "x": "Ma montre ne marche pas.", "why": "Marcher for a machine." },
+            { "en": "We ate comté on the farm.", "x": "Nous avons mangé du comté à la ferme.", "alts": ["On a mangé du comté à la ferme."], "why": "À la ferme = on the farm." },
+            { "en": "A fox came out of the forest.", "x": "Un renard est sorti de la forêt.", "why": "No object: être." },
+            { "en": "Don't touch the calf! (to a child)", "x": "Ne touche pas le veau !", "why": "Toucher has no à." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line.",
+          "items": [
+            { "bad": "Je suis marché jusqu'au village.", "x": "J'ai marché jusqu'au village.", "en": "I walked as far as the village.", "why": "Marcher takes avoir." },
+            { "bad": "Nous avons allés à Morteau en train.", "x": "Nous sommes allés à Morteau en train.", "alts": ["Nous sommes allées à Morteau en train."], "en": "We went to Morteau by train.", "why": "Aller takes être." },
+            { "bad": "Elle est parti à huit heures.", "x": "Elle est partie à huit heures.", "en": "She left at eight o'clock.", "why": "After être, agree with the subject: partie." },
+            { "bad": "Mes sœurs sont arrivé hier soir.", "x": "Mes sœurs sont arrivées hier soir.", "en": "My sisters arrived last night.", "why": "After être, agree with the subject: arrivées." },
+            { "bad": "Ils sont resté deux jours à la ferme.", "x": "Ils sont restés deux jours à la ferme.", "en": "They stayed two days on the farm.", "why": "After être, agree with the subject: restés." },
+            { "bad": "Sa montre ? Il la oubliée chez moi.", "x": "Sa montre ? Il l'a oubliée chez moi.", "en": "His watch? He left it at my place.", "why": "L'a = la + a, the helper." },
+            { "bad": "Ton sac est la, sur la chaise.", "x": "Ton sac est là, sur la chaise.", "en": "Your bag is there, on the chair.", "why": "There: là, with an accent." },
+            { "bad": "Tu vas à Morteau ? Oui, je vais demain.", "x": "Tu vas à Morteau ? Oui, j'y vais demain.", "en": "Are you going to Morteau? Yes, I'm going tomorrow.", "why": "Y for the place." },
+            { "bad": "La ferme ? Nous sommes y allés samedi.", "x": "La ferme ? Nous y sommes allés samedi.", "alts": ["La ferme ? On y est allés samedi."], "en": "The farm? We went there on Saturday.", "why": "There, for a place already named: y, before the helper." },
+            { "bad": "Quand nous sommes arrivés, il a plu.", "x": "Quand nous sommes arrivés, il pleuvait.", "en": "When we arrived, it was raining.", "why": "Was raining: the imperfect." },
+            { "bad": "Quand je suis entré, Claire a lu dans le jardin.", "x": "Quand je suis entré, Claire lisait dans le jardin.", "en": "When I came in, Claire was reading in the garden.", "why": "Was reading: the imperfect." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe a day out in the country: what happened, in the perfect, and what it was like, in the imperfect.",
+              "checks": [
+                { "label": "At least four sentences", "type": "minSentences", "n": 4 },
+                { "label": "A verb with être in the perfect", "type": "regex", "pattern": "(?<![\\p{L}])(?:suis|sommes|est|sont|es|êtes)\\s+\\S+(?:é|ée|és|ées|i|ie|is|ies|u|ue|us|ues)(?![\\p{L}])", "flags": "iu" },
+                { "label": "The scene: the imperfect", "type": "regex", "pattern": "\\b\\S+(ait|aient)\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Dimanche, nous sommes partis à la campagne en voiture. Il faisait beau, et il y avait des chevaux dans les champs. Nous avons marché jusqu'à une ferme, et nous avons acheté du fromage. Nous sommes rentrés tard, très fatigués."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-13-story",
+      "title": "Le premier jour",
+      "band": "A2",
+      "recap": "Lucien has told Nina about the summer of 1973: on the evening of the 14th of August, Rachid came to the shop with his watch and said one word to him. Théo has an interview at the watchmaking school at Morteau on the 20th of August; Claire will come, just to see. Leïla has let Théo repair Rachid's watch, on one condition: Lucien must not touch it.",
+      "cast": [
+        ["Théo", "Claire's son, 15, wants to be a watchmaker"],
+        ["Claire", "Théo's mother"],
+        ["Nina", "from Leeds, a guide at the musée du Temps this summer"],
+        ["Monsieur Vuillemin", "the watchmaking teacher at Morteau"],
+        ["Rachid", "Leïla's husband, worked at LIP, died in 2019"],
+        ["Lucien", "a watchmaker, 74, on the first floor"]
+      ],
+      "paras": [
+        [
+          { "x": "Le 20 août, Théo, Claire et Nina ont pris le petit train de Besançon à Morteau.", "en": "On the 20th of August, Théo, Claire and Nina took the little train from Besançon to Morteau." },
+          { "x": "Le train est monté lentement, au-dessus de la vallée du Doubs.", "en": "The train climbed slowly, above the valley of the Doubs." },
+          { "x": "Il est passé dans des tunnels et sur des viaducs. Puis il y avait des forêts de sapins, et des prés pleins de vaches.", "en": "It went through tunnels and over viaducts. Then there were forests of fir trees, and meadows full of cows." },
+          { "x": "Pour Claire, c'était la première fois depuis vingt ans. Elle n'a rien dit pendant tout le trajet.", "en": "For Claire it was the first time in twenty years. She said nothing for the whole journey." },
+          { "x": "Théo tenait une petite boîte sur ses genoux.", "en": "Théo was holding a small box on his knees." }
+        ],
+        [
+          { "x": "Ils sont descendus du train à Morteau. Monsieur Vuillemin les attendait sur le quai.", "en": "They got off the train at Morteau. Monsieur Vuillemin was waiting for them on the platform." },
+          { "x": "C'était un grand homme calme, avec de grosses mains.", "en": "He was a big, quiet man with large hands." },
+          { "x": "Dans son atelier, il a parlé à Théo comme à un collègue.", "en": "In his workshop he spoke to Théo as to a colleague." },
+          { "x": "Alors, Théo, montrez-moi cette montre.", "en": "So, Théo, show me this watch.", "s": "Monsieur Vuillemin" },
+          { "x": "Il l'a regardée de près.", "en": "He looked at it closely." },
+          { "x": "Une LIP. Ouvrez-la, s'il vous plaît. Doucement.", "en": "A LIP. Open it, please. Gently.", "s": "Monsieur Vuillemin" }
+        ],
+        [
+          { "x": "Théo a ouvert le fond de la montre.", "en": "Théo opened the back of the watch." },
+          { "x": "À l'intérieur, dans le métal, il y avait quelques petites lettres : R. H. et L. M., Palente, 12.6.73.", "en": "Inside, scratched into the metal, there were a few small letters: R. H. and L. M., Palente, 12.6.73." },
+          { "x": "R. H., Rachid Haddad. L. M., Lucien Morel...", "en": "R. H., Rachid Haddad. L. M., Lucien Morel...", "s": "Nina" },
+          { "x": "Et ici, il manque une pièce. Une toute petite pièce. Sans elle, la montre ne peut pas marcher.", "en": "And here, a piece is missing. A tiny piece. Without it, the watch can't run.", "s": "Monsieur Vuillemin" },
+          { "x": "On peut la trouver ?", "en": "Can we find it?", "s": "Théo" },
+          { "x": "Personne ne fabrique cette pièce depuis cinquante ans.", "en": "Nobody has made this piece for fifty years.", "s": "Monsieur Vuillemin" }
+        ],
+        [
+          { "x": "Dans le train du retour, Théo parlait, parlait : de l'atelier, des outils, de Monsieur Vuillemin, de l'internat.", "en": "On the train home Théo talked and talked: about the workshop, the tools, Monsieur Vuillemin, the boarding house." },
+          { "x": "Claire ne disait rien. Elle regardait son fils.", "en": "Claire said nothing. She was watching her son." },
+          { "x": "Puis Théo a pris la montre dans sa main.", "en": "Then Théo took the watch in his hand." },
+          { "x": "Ils l'ont faite ensemble.", "en": "They made it together.", "s": "Théo" },
+          { "x": "Le premier jour.", "en": "On the first day.", "s": "Théo" }
+        ]
+      ],
+      "gloss": [
+        { "x": "tenir", "en": "to hold" },
+        { "x": "calme", "en": "quiet, calm" },
+        { "x": "gros, grosse", "en": "big, large" },
+        { "x": "un atelier", "en": "a workshop" },
+        { "x": "un collègue", "en": "a colleague" },
+        { "x": "le fond de la montre", "en": "the back of the watch" },
+        { "x": "à l'intérieur", "en": "inside" },
+        { "x": "le métal", "en": "metal" },
+        { "x": "il manque une pièce", "en": "a piece is missing" },
+        { "x": "une toute petite pièce", "en": "a tiny piece" },
+        { "x": "fabriquer", "en": "to make, manufacture" },
+        { "x": "le retour", "en": "the way back" }
+      ],
+      "questions": [
+        { "q": "How did they go to Morteau?", "options": ["By coach", "By train", "By car"], "answer": 1 },
+        { "q": "What did they see from the train?", "options": ["Forests of fir trees and meadows full of cows", "Lakes and boats", "Big towns"], "answer": 0 },
+        { "q": "When was Claire last up there?", "options": ["Last year", "Never", "Twenty years ago"], "answer": 2 },
+        { "q": "How did Monsieur Vuillemin speak to Théo?", "options": ["As to a child", "As to a colleague", "Coldly"], "answer": 1 },
+        { "q": "What was inside the watch?", "options": ["A note", "A photo", "Letters and a date in the metal"], "answer": 2 },
+        { "q": "Why can't the watch run?", "options": ["A tiny piece is missing.", "It's broken in two.", "It's too old."], "answer": 0 },
+        { "q": "What did Théo do on the train home?", "options": ["He slept.", "He talked and talked.", "He read Monsieur Vuillemin's letter."], "answer": 1 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-13-t1",
+      "title": "Besançon, Morteau : horaires",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "TER Besançon Viotte, Morteau et retour", "en": "Regional train Besançon Viotte, Morteau and back" },
+          { "x": "Horaires d'exemple, du lundi au samedi", "en": "Example times, Monday to Saturday" }
+        ],
+        [
+          { "x": "Aller : départ de Besançon Viotte à 7 h 10, arrivée à Morteau à 8 h 40.", "en": "Out: leaves Besançon Viotte at 7.10, arrives in Morteau at 8.40." },
+          { "x": "Départ à 11 h 50, arrivée à 13 h 20.", "en": "Leaves at 11.50, arrives at 13.20." },
+          { "x": "Départ à 17 h 35, arrivée à 19 h 05.", "en": "Leaves at 17.35, arrives at 19.05." }
+        ],
+        [
+          { "x": "Retour : départ de Morteau à 6 h 30, arrivée à Besançon Viotte à 8 h.", "en": "Back: leaves Morteau at 6.30, arrives at Besançon Viotte at 8.00." },
+          { "x": "Départ à 14 h 15, arrivée à 15 h 45.", "en": "Leaves at 14.15, arrives at 15.45." },
+          { "x": "Départ à 18 h 40, arrivée à 20 h 10.", "en": "Leaves at 18.40, arrives at 20.10." }
+        ],
+        [
+          { "x": "Le dimanche : un seul train dans chaque sens. Départ de Besançon à 9 h 15, départ de Morteau à 18 h.", "en": "On Sundays: only one train each way. Leaves Besançon at 9.15, leaves Morteau at 18.00." },
+          { "x": "Vélos : gratuits dans le train, sauf entre 7 h et 9 h du matin.", "en": "Bikes: free on the train, except between 7 and 9 a.m." },
+          { "x": "Travaux : le mercredi 2 septembre, un car remplace le train toute la journée. Il part devant la gare, dix minutes plus tôt.", "en": "Works: on Wednesday 2 September, a coach replaces the train all day. It leaves from in front of the station, ten minutes earlier." }
+        ]
+      ],
+      "gloss": [
+        { "x": "un horaire, des horaires", "en": "a time, a timetable" },
+        { "x": "un exemple", "en": "an example" },
+        { "x": "l'aller, le retour", "en": "the way there, the way back" },
+        { "x": "un départ, une arrivée", "en": "a departure, an arrival" },
+        { "x": "dans chaque sens", "en": "each way" },
+        { "x": "gratuit", "en": "free (no charge)" },
+        { "x": "sauf", "en": "except" },
+        { "x": "les travaux (m)", "en": "works (on the line)" },
+        { "x": "remplacer", "en": "to replace" },
+        { "x": "plus tôt", "en": "earlier" }
+      ],
+      "questions": [
+        { "q": "Léo must be in Morteau before 9 in the morning. Which train does he take?", "options": ["The 11.50", "The 7.10", "The 17.35"], "answer": 1 },
+        { "q": "Anne works in Besançon until 5 p.m. and wants to go to Morteau after work. Which train?", "options": ["The 17.35", "The 11.50", "The 18.40"], "answer": 0 },
+        { "q": "Marc wants to go to Morteau on a Sunday. When does his train leave?", "options": ["At 7.10", "At 18.00", "At 9.15"], "answer": 2 },
+        { "q": "Can Julie take her bike on the 7.10 from Besançon?", "options": ["Yes, if she pays", "No: not between 7 and 9 a.m.", "Yes, it's free"], "answer": 1 },
+        { "q": "Paul is in Morteau and must be in Besançon by 4 p.m. Which train?", "options": ["The 14.15", "The 18.40", "The 6.30 the next day"], "answer": 0 },
+        { "q": "What happens on Wednesday 2 September?", "options": ["There are no trains or coaches.", "The trains leave from another platform.", "A coach replaces the train."], "answer": 2 },
+        { "q": "On 2 September, where does the coach leave from? Answer in French.", "accept": ["devant la gare", "Devant la gare.", "Il part devant la gare.", "de devant la gare"] }
+      ]
+    },
+    {
+      "id": "a2-13-t2",
+      "title": "Le Haut-Doubs en train",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Une journée en pleine nature", "en": "A day out in the country" },
+          { "x": "Prenez le TER à la gare Viotte : le train monte doucement vers le Haut-Doubs, au milieu des forêts de sapins.", "en": "Take the regional train at the gare Viotte: the train climbs gently up to the Haut-Doubs, through the middle of fir forests." },
+          { "x": "Descendez à Morteau, la ville des horlogers.", "en": "Get off at Morteau, the town of watchmakers." }
+        ],
+        [
+          { "x": "Le matin : la promenade", "en": "The morning: the walk" },
+          { "x": "Avec notre guide, marchez le long du Doubs jusqu'à la frontière.", "en": "With our guide, walk along the Doubs as far as the border." },
+          { "x": "De l'autre côté de la rivière, c'est la Suisse !", "en": "On the other side of the river, it's Switzerland!" }
+        ],
+        [
+          { "x": "À midi : à la ferme", "en": "At noon: on the farm" },
+          { "x": "Une famille vous accueille dans sa ferme. Vous verrez les vaches et leurs veaux dans les prés.", "en": "A family welcomes you on their farm. You'll see the cows and their calves in the meadows." },
+          { "x": "Avec le lait de ces vaches, on fait le comté.", "en": "Comté is made with these cows' milk." },
+          { "x": "Au repas : du comté, une vraie saucisse de Morteau et des pommes de terre.", "en": "For the meal: comté, a real Morteau sausage and potatoes." }
+        ],
+        [
+          { "x": "L'après-midi : la ville", "en": "The afternoon: the town" },
+          { "x": "Visitez Morteau à votre rythme, puis reprenez le train du soir.", "en": "Visit Morteau at your own pace, then take the evening train back." }
+        ],
+        [
+          { "x": "Pratique", "en": "Practical information" },
+          { "x": "Prix : 35 € par adulte, repas compris. Le billet de train n'est pas compris.", "en": "Price: 35 euros per adult, meal included. The train ticket is not included." },
+          { "x": "Réservation obligatoire, au plus tard deux jours avant.", "en": "Booking required, at the latest two days before." },
+          { "x": "Prenez de bonnes chaussures : le sentier est parfois humide.", "en": "Bring good shoes: the path is sometimes damp." }
+        ]
+      ],
+      "gloss": [
+        { "x": "vers", "en": "towards" },
+        { "x": "pratique", "en": "here: practical information" },
+        { "x": "une promenade", "en": "a walk" },
+        { "x": "accueillir", "en": "to welcome" },
+        { "x": "le lait", "en": "milk" },
+        { "x": "le repas", "en": "the meal" },
+        { "x": "des pommes de terre (f)", "en": "potatoes" },
+        { "x": "à votre rythme", "en": "at your own pace" },
+        { "x": "compris", "en": "included" },
+        { "x": "une réservation", "en": "a booking" },
+        { "x": "obligatoire", "en": "required" },
+        { "x": "au plus tard", "en": "at the latest" }
+      ],
+      "questions": [
+        { "q": "What is Morteau, in the brochure?", "options": ["The town of watchmakers", "A ski town", "A village on a lake"], "answer": 0 },
+        { "q": "Where does the morning walk go?", "options": ["Up to a summit", "Along the Doubs to the border", "Around a lake"], "answer": 1 },
+        { "q": "What is on the other side of the river?", "options": ["A farm", "Morteau", "Switzerland"], "answer": 2 },
+        { "q": "What will you see at the farm?", "options": ["Cows and their calves", "Horses and sheep", "Goats"], "answer": 0 },
+        { "q": "What is made with the cows' milk?", "options": ["Morteau sausage", "Comté", "Butter"], "answer": 1 },
+        { "q": "What does the price include?", "options": ["The train", "Nothing", "The meal"], "answer": 2 },
+        { "q": "When must you book?", "options": ["At least two days before", "On the day", "A week before"], "answer": 0 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-13-h1",
+      "title": "Annonces en gare et à bord",
+      "band": "A2",
+      "kind": "messages",
+      "speakersNote": "Six announcements at the gare Viotte in Besançon and on the train to Morteau.",
+      "paras": [
+        [
+          { "x": "Votre attention, s'il vous plaît. Le TER de 11 h 50 à destination de Morteau partira de la voie 3, et non de la voie 1. Je répète : voie 3.", "en": "Your attention, please. The 11.50 regional train to Morteau will leave from platform 3, not platform 1. I repeat: platform 3." }
+        ],
+        [
+          { "x": "Le TER de 12 h 05 à destination de Dole a un retard d'environ quinze minutes. Nous vous prions de nous excuser.", "en": "The 12.05 regional train to Dole is about fifteen minutes late. We apologise." }
+        ],
+        [
+          { "x": "Mesdames et messieurs, bienvenue à bord de ce TER à destination de Morteau.", "en": "Ladies and gentlemen, welcome aboard this regional train to Morteau." },
+          { "x": "Ce train s'arrête dans toutes les gares. Arrivée à Morteau à 13 h 20.", "en": "This train stops at every station. Arrival in Morteau at 13.20." }
+        ],
+        [
+          { "x": "Il n'y a pas de voiture-bar dans ce train. Pensez à prendre de l'eau : il fait chaud aujourd'hui.", "en": "There is no buffet car on this train. Remember to take some water: it's hot today." }
+        ],
+        [
+          { "x": "Travaux : demain, mercredi, un car remplace le train entre Besançon et Morteau toute la journée.", "en": "Works: tomorrow, Wednesday, a coach replaces the train between Besançon and Morteau all day." },
+          { "x": "Le car part devant la gare, dix minutes avant l'heure du train.", "en": "The coach leaves from in front of the station, ten minutes before the train time." }
+        ],
+        [
+          { "x": "Prochain arrêt : Morteau, terminus de ce train. Tous les voyageurs descendent. N'oubliez pas vos bagages.", "en": "Next stop: Morteau, where this train terminates. All passengers please get off. Don't forget your luggage." }
+        ]
+      ],
+      "gloss": [
+        { "x": "à destination de", "en": "to, going to" },
+        { "x": "et non", "en": "and not" },
+        { "x": "un retard", "en": "a delay" },
+        { "x": "nous vous prions de nous excuser", "en": "we apologise" },
+        { "x": "à bord", "en": "on board" },
+        { "x": "s'arrêter", "en": "to stop" },
+        { "x": "une voiture-bar", "en": "a buffet car" },
+        { "x": "penser à", "en": "to remember to" },
+        { "x": "le terminus", "en": "the last stop" },
+        { "x": "un voyageur", "en": "a passenger, a traveller" }
+      ],
+      "questions": [
+        { "q": "Which platform does the 11.50 to Morteau leave from?", "options": ["Platform 1", "Platform 3", "Platform 13"], "answer": 1 },
+        { "q": "How late is the train to Dole?", "options": ["About fifteen minutes", "About fifty minutes", "Five minutes"], "answer": 0 },
+        { "q": "When does the train arrive in Morteau?", "options": ["At 12.05", "At 11.50", "At 13.20"], "answer": 2 },
+        { "q": "What should you take on the train, and why?", "options": ["Water, because there's no buffet car and it's hot", "Food, because the buffet car is closed", "A coat, because it's cold"], "answer": 0 },
+        { "q": "What replaces the train tomorrow?", "options": ["Another train", "A coach", "Nothing"], "answer": 1 },
+        { "q": "When does the coach leave?", "options": ["At the train time", "Ten minutes after the train time", "Ten minutes before the train time"], "answer": 2 },
+        { "q": "Who gets off at Morteau?", "options": ["Everyone", "Only people with luggage", "Only people going to Switzerland"], "answer": 0 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-13-d1",
+      "title": "A day in the mountains",
+      "lines": [
+        { "x": "Elle est montée dans le train à huit heures.", "en": "She got on the train at eight o'clock." },
+        { "x": "Elle a monté la valise au premier étage.", "en": "She carried the case up to the first floor." },
+        { "x": "Nous sommes descendus du train à Morteau.", "en": "We got off the train at Morteau." },
+        { "x": "Sa clé ? Il l'a sortie de sa poche.", "en": "His key? He took it out of his pocket." },
+        { "x": "La ferme est au bout du chemin.", "en": "The farm is at the end of the path." },
+        { "x": "En haut de la colline, il y a un sapin.", "en": "At the top of the hill there's a fir tree." },
+        { "x": "Il y a des chevaux autour du lac.", "en": "There are horses around the lake." },
+        { "x": "Les veaux sont dans le pré avec leur mère.", "en": "The calves are in the meadow with their mother." },
+        { "x": "Ils sont rentrés tard, très fatigués.", "en": "They came home late, very tired." },
+        { "x": "Elle a passé une semaine en Suisse.", "en": "She spent a week in Switzerland." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-13-tr1",
+      "title": "Claire's message",
+      "intro": "On the train home, Claire writes to Samia.",
+      "lines": [
+        { "en": "Today we went to Morteau by train.", "x": "Aujourd'hui, nous sommes allés à Morteau en train.", "alts": ["Aujourd'hui nous sommes allés à Morteau en train.", "Nous sommes allés à Morteau en train aujourd'hui.", "Aujourd'hui, on est allés à Morteau en train.", "Aujourd'hui, on est allé à Morteau en train."] },
+        { "en": "The train climbed slowly through the fir forests.", "x": "Le train est monté lentement dans les forêts de sapins.", "alts": ["Le train est monté lentement à travers les forêts de sapins.", "Le train est monté lentement au milieu des forêts de sapins."] },
+        { "en": "There were cows in all the meadows.", "x": "Il y avait des vaches dans tous les prés.", "alts": ["Dans tous les prés, il y avait des vaches."] },
+        { "en": "Monsieur Vuillemin looked at the watch for a long time.", "x": "Monsieur Vuillemin a regardé la montre longtemps.", "alts": ["Monsieur Vuillemin a longtemps regardé la montre.", "M. Vuillemin a regardé la montre longtemps."] },
+        { "en": "Théo opened it in front of him.", "x": "Théo l'a ouverte devant lui.", "alts": ["Théo l'a ouvert devant lui."] },
+        { "en": "Inside there were letters: R. H. and L. M., Palente, 12.6.73.", "x": "À l'intérieur, il y avait des lettres : R. H. et L. M., Palente, 12.6.73.", "alts": ["Dedans, il y avait des lettres : R. H. et L. M., Palente, 12.6.73.", "À l'intérieur, il y avait des lettres : R. H. et L. M., Palente, 12.6.73"] },
+        { "en": "And a tiny piece is missing.", "x": "Et il manque une toute petite pièce.", "alts": ["Et il manque une très petite pièce.", "Il manque une toute petite pièce."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-13-b1",
+      "title": "A day out by train",
+      "sents": [
+        { "x": "Samedi, nous sommes partis tôt, à sept heures.", "en": "On Saturday we left early, at seven." },
+        { "x": "Nous sommes montés dans le train avec nos vélos.", "en": "We got on the train with our bikes." },
+        { "x": "Nous sommes descendus dans un petit village, au fond de la vallée.", "en": "We got off at a little village at the bottom of the valley." },
+        { "x": "Nous avons marché le long de la rivière jusqu'à une cascade.", "en": "We walked along the river as far as a waterfall." },
+        { "x": "Il y avait des chèvres sur les rochers et des chevaux dans un pré.", "en": "There were goats on the rocks and horses in a meadow." },
+        { "x": "À midi, nous avons mangé du comté au bord de l'eau.", "en": "At noon we ate comté by the water." },
+        { "x": "Nous sommes rentrés à neuf heures du soir.", "en": "We came home at nine in the evening." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-13-s1",
+      "title": "At the ticket office",
+      "brief": "You're at the ticket office at the gare Viotte in Besançon. You want to go to Morteau today with your bike. Say vous. Ask for a return ticket, the time of the next train, the platform, whether you can take your bike, and when the last train comes back.",
+      "turns": [
+        {
+          "npc": "Bonjour. Je vous écoute.",
+          "npcEn": "Hello. How can I help?",
+          "intent": "Say hello and ask for a return ticket to Morteau.",
+          "accept": ["Bonjour, un aller-retour pour Morteau, s'il vous plaît.", "Bonjour monsieur. Je voudrais un aller-retour pour Morteau.", "Bonjour, je voudrais un billet aller-retour pour Morteau, s'il vous plaît."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "aller[^\\p{L}\\d]*retour", "flags": "iu", "label": "a return: un aller-retour" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])morteau(?![\\p{L}\\d])", "flags": "iu", "label": "where: Morteau" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Pour aujourd'hui ?",
+          "npcEn": "For today?",
+          "intent": "Say yes, and ask what time the next train leaves.",
+          "accept": ["Oui. Le prochain train part à quelle heure ?", "Oui, pour aujourd'hui. À quelle heure est le prochain train ?", "Oui. Quand part le prochain train ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])prochain(?![\\p{L}\\d])", "flags": "iu", "label": "the next: le prochain" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:heure|quand)(?![\\p{L}\\d])", "flags": "iu", "label": "ask when: quelle heure, quand" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Le prochain part à 11 h 50.",
+          "npcEn": "The next one leaves at 11.50.",
+          "intent": "Ask which platform it leaves from.",
+          "accept": ["Il part de quelle voie ?", "De quelle voie, s'il vous plaît ?", "Il part de quel quai ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:voie|quai)(?![\\p{L}\\d])", "flags": "iu", "label": "the platform: voie or quai" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Voie 3. Vous voyagez seul ?",
+          "npcEn": "Platform 3. Are you travelling alone?",
+          "intent": "Say yes, but with a bike, and ask if you can take it on the train.",
+          "accept": ["Oui, mais j'ai un vélo. Je peux le prendre dans le train ?", "Oui, avec mon vélo. Est-ce que je peux le monter dans le train ?", "Oui. Est-ce que je peux prendre mon vélo dans le train ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])v[ée]lo(?![\\p{L}\\d])", "flags": "iu", "label": "your bike" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Oui, les vélos sont gratuits, sauf entre 7 h et 9 h. Voilà votre billet : ça fait 28 euros.",
+          "npcEn": "Yes, bikes are free, except between 7 and 9 a.m. Here's your ticket: that's 28 euros.",
+          "intent": "Say here you are, and ask when the last train comes back from Morteau.",
+          "accept": ["Voilà. Le dernier train part de Morteau à quelle heure ?", "Voici 30 euros. Et le dernier train pour revenir de Morteau, c'est quand ?", "Voilà. À quelle heure est le dernier train de Morteau ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])dernier(?![\\p{L}\\d])", "flags": "iu", "label": "the last: le dernier" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:heure|quand)(?![\\p{L}\\d])", "flags": "iu", "label": "ask when" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Le dernier part de Morteau à 18 h 40.",
+          "npcEn": "The last one leaves Morteau at 18.40.",
+          "intent": "Thank him and say goodbye.",
+          "accept": ["Merci beaucoup, monsieur. Au revoir !", "Très bien, merci. Bonne journée !", "Merci, au revoir !"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "thank him" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:au[^\\p{L}\\d]+revoir|bonne[^\\p{L}\\d]+(?:journ[eé]e|soir[eé]e))(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-13-k1",
+      "title": "Trips and the countryside",
+      "brief": "Answer about trips, the country and the place where you live. Say one or two sentences each time; for the two minute talk, say six to eight.",
+      "prompts": [
+        {
+          "x": "Tu préfères la montagne, la mer ou la ville ? Pourquoi ?",
+          "en": "Do you prefer the mountains, the sea or the town? Why?",
+          "s": "Samia",
+          "hints": ["Je préfère ...", "parce que ..."],
+          "model": [
+            { "x": "Je préfère la montagne.", "en": "I prefer the mountains." },
+            { "x": "J'aime marcher en pleine nature, et en haut, le paysage est magnifique.", "en": "I like walking out in the country, and at the top the view is wonderful." }
+          ]
+        },
+        {
+          "x": "Raconte-moi une journée à la campagne : où est-ce que tu es allé, comment, et qu'est-ce que tu as vu ?",
+          "en": "Tell me about a day in the country: where you went, how, and what you saw.",
+          "s": "Théo",
+          "hints": ["Je suis parti ...", "Nous sommes descendus ...", "Il y avait ...", "Nous sommes rentrés ..."],
+          "model": [
+            { "x": "L'été dernier, je suis allé dans le Yorkshire avec deux amis.", "en": "Last summer I went to Yorkshire with two friends." },
+            { "x": "Nous sommes partis de Leeds en train, à huit heures du matin.", "en": "We left Leeds by train at eight in the morning." },
+            { "x": "Nous sommes descendus dans un petit village, au fond d'une vallée.", "en": "We got off at a little village at the bottom of a valley." },
+            { "x": "Il faisait beau, et il y avait des moutons partout dans les champs.", "en": "The weather was fine, and there were sheep everywhere in the fields." },
+            { "x": "Nous avons marché le long d'une rivière jusqu'à une grande cascade.", "en": "We walked along a river as far as a big waterfall." },
+            { "x": "À midi, nous avons mangé dans une ferme, au milieu des prés.", "en": "At noon we ate at a farm, in the middle of the meadows." },
+            { "x": "Nous sommes rentrés le soir, très fatigués mais contents.", "en": "We came home in the evening, very tired but happy." }
+          ]
+        },
+        {
+          "x": "La dernière fois que tu as pris le train, tu es descendu où ?",
+          "en": "The last time you took the train, where did you get off?",
+          "s": "Samia",
+          "hints": ["Je suis descendu à ...", "Je suis descendue à ..."],
+          "model": [
+            { "x": "Je suis descendue à Londres, il y a deux semaines.", "en": "I got off in London, two weeks ago." },
+            { "x": "J'ai passé deux jours chez ma sœur.", "en": "I spent two days at my sister's." }
+          ]
+        },
+        {
+          "x": "Quels animaux est-ce qu'il y a près de chez toi ?",
+          "en": "What animals are there near where you live?",
+          "s": "Théo",
+          "hints": ["Il y a des ...", "Dans les champs, ..."],
+          "model": [
+            { "x": "Il y a des vaches et des moutons dans les champs autour du village.", "en": "There are cows and sheep in the fields around the village." },
+            { "x": "Et le soir, on voit parfois un renard au bout de la rue.", "en": "And in the evening you sometimes see a fox at the end of the street." }
+          ]
+        },
+        {
+          "x": "Comment est le paysage autour de ta ville ?",
+          "en": "What is the landscape like around your town?",
+          "s": "Samia",
+          "hints": ["Autour de ma ville, il y a ...", "Au bord de ...", "De l'autre côté de ..."],
+          "model": [
+            { "x": "Ma ville est au bord de la mer.", "en": "My town is by the sea." },
+            { "x": "Autour, il y a des collines et de petits villages.", "en": "Around it there are hills and little villages." }
+          ]
+        },
+        {
+          "x": "Tu as déjà manqué un train ou un avion ? Qu'est-ce qui s'est passé ?",
+          "en": "Have you ever missed a train or a plane? What happened?",
+          "s": "Théo",
+          "hints": ["Oui, j'ai manqué ...", "J'ai attrapé ...", "Non, jamais."],
+          "model": [
+            { "x": "Oui, j'ai manqué un avion pour Rome il y a trois ans.", "en": "Yes, I missed a plane to Rome three years ago." },
+            { "x": "Le bus était en retard, et je suis arrivé à l'aéroport trop tard.", "en": "The bus was late, and I got to the airport too late." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-13-w1",
+      "title": "My day in the mountains",
+      "prompt": "Write to a friend (tu) about your day in the mountains: when you left, what you did, what you saw and when you came back. 60 to 80 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["A greeting, and where you went.", "When you left and where you got off.", "What it was like, and what you saw.", "When you came back, and a friendly ending."],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "A movement verb with être", "type": "regex", "pattern": "\\b(suis|sommes|est|sont)\\s+(all|part|mont|descendu|rentr|arriv|sorti|pass|rest|retourn)", "flags": "i" },
+        { "label": "What it was like: the imperfect", "type": "regex", "pattern": "\\b\\S+(ait|aient)\\b", "flags": "i" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t", "flags": "i" }
+      ],
+      "model": "Salut Léa ! Dimanche, je suis allée à la montagne avec mon frère. Nous sommes partis à sept heures en train, et nous sommes descendus dans un petit village. Il faisait beau. Nous sommes montés jusqu'au sommet d'une colline : en haut, on voyait toute la vallée. Il y avait des vaches partout, et nous avons vu un renard dans la forêt. Nous sommes rentrés le soir, fatigués mais contents. Bises, Emma"
+    },
+    {
+      "id": "a2-13-w2",
+      "title": "A weekend in the country",
+      "prompt": "Write an email to invite a friend (tu) for a weekend in the countryside: how to get there, what is around the house, and what you will do. 80 to 100 words.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["A greeting and the invitation: when and where.", "How to get there.", "Where the house is, and what is around it.", "What you will do, and ask for an answer."],
+      "checks": [
+        { "label": "At least 80 words", "type": "minWords", "n": 80 },
+        { "label": "The invitation", "type": "regex", "pattern": "viens|tu veux|[çc]a te dirait|je t['’]invite|tu pourrais", "flags": "i" },
+        { "label": "Place words", "type": "regex", "pattern": "au bout|en haut|en bas|autour|au bord|le long|de l['’]autre c[ôo]t[ée]|au milieu|au fond|pr[èe]s d", "flags": "i" },
+        { "label": "The future", "type": "regex", "pattern": "\\b\\S+(rai|ras|ra|rons|rez|ront)\\b", "flags": "i" },
+        { "label": "A question", "type": "question" }
+      ],
+      "model": "Salut Tom ! Ça te dirait de passer le week-end du 12 avec nous à la campagne ? Nous avons loué une petite maison au bord d'une rivière. Pour venir, prends le train jusqu'à Morteau : nous viendrons te chercher à la gare. La maison est au bout d'un petit chemin, au milieu des prés. Autour, il y a des fermes, des vaches et une grande forêt de sapins. Samedi, nous ferons une randonnée jusqu'à une cascade, et le soir, nous mangerons du comté et de la saucisse de Morteau ! Tu viens ? Bises, Lucy"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Ils ___ par Dole pour aller à Paris.", "options": ["ont passé", "sont passés", "sont passé"], "answer": 1, "why": "Passer par has no object: être, and the participle agrees.", "lesson": "a2-13-l1" },
+    { "kind": "choose", "q": "J'___ la poubelle ce matin.", "options": ["ai sorti", "suis sorti", "ai sortie"], "answer": 0, "why": "La poubelle is an object: avoir, no agreement.", "lesson": "a2-13-l1" },
+    { "kind": "gap", "q": "Ma grand-mère ___ l'escalier très lentement. (descendre, perfect)", "x": "a descendu", "en": "My grandmother went down the stairs very slowly.", "why": "L'escalier is an object: avoir.", "lesson": "a2-13-l1" },
+    { "kind": "gap", "q": "Les filles ___ dans le car. (monter, perfect)", "x": "sont montées", "en": "The girls got on the coach.", "why": "No object: être, feminine plural.", "lesson": "a2-13-l1" },
+    { "kind": "type", "en": "I got off at the next stop. (a man speaking)", "x": "Je suis descendu au prochain arrêt.", "why": "Descendre with no object: être.", "lesson": "a2-13-l1" },
+    { "kind": "fix", "bad": "Nous avons rentré à minuit.", "x": "Nous sommes rentrés à minuit.", "alts": ["Nous sommes rentrées à minuit."], "en": "We came home at midnight.", "why": "No object: être.", "lesson": "a2-13-l1" },
+    { "kind": "choose", "q": "What did Karim do?", "x": "Karim a attrapé le dernier car pour Morteau.", "options": ["He missed the last coach.", "He drove the coach.", "He caught the last coach to Morteau."], "answer": 2, "why": "Attraper = to catch.", "lesson": "a2-13-l1" },
+    { "kind": "choose", "q": "Le café est au bout ___ quai.", "options": ["du", "de", "de le"], "answer": 0, "why": "De + le = du.", "lesson": "a2-13-l2" },
+    { "kind": "choose", "q": "Where is the spring?", "x": "La source est au-dessus du village.", "options": ["Below the village", "In the village", "Above the village"], "answer": 2, "why": "Au-dessus de = above.", "lesson": "a2-13-l2" },
+    { "kind": "gap", "q": "Il y a une ferme au milieu ___ prés.", "x": "des", "en": "There's a farm in the middle of the meadows.", "why": "De + les = des.", "lesson": "a2-13-l2" },
+    { "kind": "type", "en": "There's a farm on the other side of the hill.", "x": "Il y a une ferme de l'autre côté de la colline.", "why": "De l'autre côté de.", "lesson": "a2-13-l2" },
+    { "kind": "order", "en": "We walked around the lake.", "x": "Nous avons marché autour du lac.", "chips": ["nous", "avons", "marché", "autour", "du", "lac"], "lesson": "a2-13-l2" },
+    { "kind": "fix", "bad": "La boulangerie est au bout la rue.", "x": "La boulangerie est au bout de la rue.", "en": "The baker's is at the end of the street.", "why": "Au bout de.", "lesson": "a2-13-l2" },
+    { "kind": "choose", "q": "un veau, deux ___", "options": ["veaus", "veaux", "veau"], "answer": 1, "why": "Un veau, des veaux.", "lesson": "a2-13-l3" },
+    { "kind": "gap", "q": "Quand nous sommes arrivés à la ferme, il ___. (pleuvoir)", "x": "pleuvait", "en": "When we arrived at the farm, it was raining.", "why": "The scene: the imperfect.", "lesson": "a2-13-l3" },
+    { "kind": "type", "en": "The watch doesn't work any more.", "x": "La montre ne marche plus.", "why": "Marcher for a machine; ne ... plus.", "lesson": "a2-13-l3" },
+    { "kind": "fix", "bad": "Les vaches sont mangé toute l'herbe.", "x": "Les vaches ont mangé toute l'herbe.", "en": "The cows have eaten all the grass.", "why": "Manger takes avoir.", "lesson": "a2-13-l3" },
+    { "kind": "choose", "q": "What is comté?", "x": "Avec le lait des vaches, on fait le comté.", "options": ["A cheese", "A sausage", "A kind of cow"], "answer": 0, "why": "Le comté is a cheese made with cows' milk.", "lesson": "a2-13-l3" },
+    { "kind": "type", "en": "We spent the day on the farm.", "x": "Nous avons passé la journée à la ferme.", "alts": ["On a passé la journée à la ferme."], "why": "Passer + a time: avoir. À la ferme.", "lesson": "a2-13-l3" },
+    { "kind": "choose", "q": "A child wants to touch a goat. The farmer says that's fine. What does he say?", "options": ["Tu peux lui toucher.", "Tu peux la toucher.", "Tu peux toucher la."], "answer": 1, "why": "Toucher has no à: la, before the infinitive.", "lesson": "a2-13-l3" }
+  ]
+}

@@ -87,7 +87,7 @@ V.forEach((v, i) => {
   ok(!seenV[v.v], w + ' duplicate'); seenV[v.v] = 1;
   ok(v.en && !/[–—]|\s-\s|-/.test(v.en), w + ' gloss with dash or empty: ' + v.en);
   ok(['a', 'e', 'ae'].includes(v.aux), w + ' aux');
-  ok(['A1', 'A2', 'B1'].includes(v.b), w + ' band');
+  ok(['A1', 'A2', 'B1', 'B2'].includes(v.b), w + ' band');
   ok(v.r === i + 1, w + ' rank');
   ok(v.f && v.f.inf === v.v, w + ' inf');
   if (v.pron) ok(v.aux === 'e' && /^(se |s')/.test(v.v), w + ' pronominal: se/s\' and être');
@@ -112,7 +112,8 @@ V.forEach((v, i) => {
 ['aller', 'venir', 'arriver', 'partir', 'entrer', 'naître', 'mourir', 'rester', 'tomber', 'devenir', 'revenir'].forEach(x => eq(FR.verb(x).aux, 'e', 'aux ' + x));
 ['monter', 'descendre', 'sortir', 'rentrer', 'passer', 'retourner'].forEach(x => eq(FR.verb(x).aux, 'ae', 'aux ' + x));
 ['parler', 'finir', 'manger', 'faire', 'avoir', 'être', 'prendre'].forEach(x => eq(FR.verb(x).aux, 'a', 'aux ' + x));
-ok(V.length >= 290 && V.length <= 310, 'about 300 verbs, got ' + V.length);
+ok(V.length >= 390 && V.length <= 410, 'about 400 verbs (300 to B1, 100 B2), got ' + V.length);
+ok(V.filter(v => v.b === 'B2').length === 100 && V.slice(0, 300).every(v => v.b !== 'B2'), '100 B2 verbs, all after the first 300');
 ok(V.filter(v => v.b === 'A1').length === 90 && V.filter(v => v.b === 'A2').length === 110, 'verb bands 90 / 110');
 
 // ---- data: words ----------------------------------------------------------------------

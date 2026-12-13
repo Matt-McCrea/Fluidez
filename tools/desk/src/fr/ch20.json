@@ -1,0 +1,978 @@
+{
+  "id": "a2-08",
+  "band": "A2",
+  "n": 8,
+  "title": "Mine, yours, this one, that one",
+  "goal": "Say whose things are, choose between this one and that one, say what things are made of and what they are for, and compare amounts.",
+  "canDo": [
+    "say it's mine, it's hers, theirs is bigger",
+    "choose this one or that one, Jeanne's or Lucien's",
+    "say what something is made of and what it is for (une montre en or, une tasse à café)",
+    "buy, try on and take back clothes, and compare prices",
+    "say plus right in its three sounds"
+  ],
+  "lessons": [
+    {
+      "id": "a2-08-l1",
+      "title": "Mine, yours, theirs",
+      "canDo": "say whose things are: c'est le mien, c'est la sienne",
+      "intro": "Le mien, la tienne, les leurs and the rest mean mine, yours, theirs. They agree with the thing owned, not with the owner. This lesson also has paraître (to seem) and il paraît que (apparently).",
+      "words": [
+        { "x": "une ceinture", "en": "a belt" },
+        { "x": "une écharpe", "en": "a scarf" },
+        { "x": "un gant", "en": "a glove" },
+        { "x": "un bonnet", "en": "a woolly hat" },
+        { "x": "une cravate", "en": "a tie" },
+        { "x": "un costume", "en": "a suit" },
+        { "x": "un tee-shirt", "en": "a T-shirt" },
+        { "x": "un short", "en": "shorts" },
+        { "x": "un jean", "en": "jeans" },
+        { "x": "une botte", "en": "a boot" },
+        { "x": "une basket", "en": "a trainer" },
+        { "x": "un maillot de bain", "en": "a swimsuit" },
+        { "x": "un collier", "en": "a necklace" },
+        { "x": "une boucle d'oreille", "en": "an earring" },
+        { "x": "un sac à main", "en": "a handbag" },
+        { "x": "paraître", "en": "to seem, appear" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "The forms" },
+        { "t": "table", "head": ["Means", "One thing (m)", "One thing (f)", "Several (m)", "Several (f)"], "rows": [
+          ["mine", "le mien", "la mienne", "les miens", "les miennes"],
+          ["yours (tu)", "le tien", "la tienne", "les tiens", "les tiennes"],
+          ["his, hers", "le sien", "la sienne", "les siens", "les siennes"],
+          ["ours", "le nôtre", "la nôtre", "les nôtres", "les nôtres"],
+          ["yours (vous)", "le vôtre", "la vôtre", "les vôtres", "les vôtres"],
+          ["theirs", "le leur", "la leur", "les leurs", "les leurs"]
+        ], "targetCols": [1, 2, 3, 4] },
+        { "t": "p", "html": "The thing decides the form: <i>Ta montre ? C'est la mienne</i>, said by a man or a woman. <i>Le sien</i> is his or hers: <i>Lucien a sa montre et Leïla a la sienne</i> (Leïla has hers)." },
+        { "t": "p", "html": "<i>Le nôtre</i> and <i>le vôtre</i> have a circumflex and a long o. <i>Notre</i> and <i>votre</i> before a noun have none: <i>notre maison, la nôtre</i>." },
+        { "t": "h", "text": "With à and de" },
+        { "t": "p", "html": "<i>À le</i> becomes <i>au</i> and <i>de le</i> becomes <i>du</i>, as with any noun." },
+        { "t": "list", "items": [
+          "<i>Je pense à mon père, tu penses au tien.</i>: I'm thinking about my father, you're thinking about yours.",
+          "<i>Je parle de ma ville, il parle de la sienne.</i>: I talk about my town, he talks about his.",
+          "<i>Elle écrit à ses parents, et moi aux miens.</i>: She writes to her parents, and I write to mine."
+        ] },
+        { "t": "h", "text": "C'est à moi or c'est le mien" },
+        { "t": "p", "html": "<i>C'est à moi</i> answers whose. <i>C'est le mien</i> picks out one of several." },
+        { "t": "list", "items": [
+          "<i>C'est à qui ? C'est à moi.</i>: Whose is it? It's mine.",
+          "<i>C'est à lui, c'est à elle, c'est à eux.</i>: It's his, it's hers, it's theirs.",
+          "<i>Quel parapluie ? Le mien, c'est le noir.</i>: Which umbrella? Mine is the black one."
+        ] },
+        { "t": "h", "text": "paraître" },
+        { "t": "table", "head": ["Person", "paraître"], "rows": [
+          ["je", "parais"],
+          ["tu", "parais"],
+          ["il, elle, on", "paraît"],
+          ["nous", "paraissons"],
+          ["vous", "paraissez"],
+          ["ils, elles", "paraissent"],
+          ["perfect", "j'ai paru"]
+        ], "targetCols": [1] },
+        { "t": "list", "items": [
+          "<i>Elle paraît fatiguée.</i>: She seems tired.",
+          "<i>Il paraît que la boutique va ouvrir en septembre.</i>: Apparently the shop is going to open in September."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Ce n'est pas mon écharpe. C'est la tienne ?", "en": "It isn't my scarf. Is it yours?" },
+          { "x": "Mes gants sont noirs, les siens sont gris.", "en": "My gloves are black, his are grey." },
+          { "x": "Notre appartement est petit, mais le leur est encore plus petit.", "en": "Our flat is small, but theirs is even smaller." },
+          { "x": "Ces boucles d'oreilles ? Ce sont les miennes.", "en": "These earrings? They're mine." },
+          { "x": "Votre sac à main est bleu. Le mien est rouge.", "en": "Your handbag is blue. Mine is red." },
+          { "x": "Il paraît que Théo a un nouveau costume.", "en": "Apparently Théo has a new suit." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>C'est mienne</i> is wrong: it needs the article. <i>C'est la mienne.</i><br><i>La montre de Lucien ? C'est le sien</i> is wrong: <i>montre</i> is feminine. <i>C'est la sienne.</i><br><i>Mes gants et les tiennes</i> is wrong: <i>gant</i> is masculine. <i>Les tiens.</i>" }
+      ],
+      "rules": [
+        "le mien, la mienne, les miens, les miennes: they agree with the thing",
+        "le sien = his or hers: Leïla a la sienne",
+        "le nôtre, le vôtre with a circumflex; notre, votre + noun without",
+        "à + le tien = au tien; de + le sien = du sien",
+        "C'est à moi: whose. C'est le mien: which one"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Ma ceinture est noire. Et ___ ?", "options": ["le tien", "les tiennes", "la tienne"], "answer": 2, "why": "Ceinture is feminine: la tienne." },
+            { "q": "Ce sont tes gants ? Oui, ce sont ___.", "options": ["les miennes", "les miens", "le mien"], "answer": 1, "why": "Gants is masculine plural: les miens." },
+            { "q": "C'est votre maison ? Oui, c'est ___.", "options": ["la notre", "le nôtre", "la nôtre"], "answer": 2, "why": "Maison is feminine, and nôtre has a circumflex." },
+            { "q": "Ils ont leurs billets, et nous avons ___.", "options": ["la nôtre", "les nôtres", "le nôtre"], "answer": 1, "why": "Billets is plural: les nôtres." },
+            { "q": "What is true?", "x": "Samia a oublié son écharpe, alors elle a pris la mienne.", "options": ["Samia took my scarf.", "I took Samia's scarf.", "Samia lost her scarf."], "answer": 0, "why": "La mienne = my scarf." },
+            { "q": "Whose bag is the black one?", "x": "Le sac noir, c'est le mien. Le tien, c'est le rouge.", "options": ["Mine", "Yours", "Theirs"], "answer": 0, "why": "Le mien = mine." },
+            { "q": "What does Nina hear?", "x": "Il paraît que Jeanne a vendu son collier.", "options": ["Jeanne is wearing a necklace.", "Jeanne seems tired.", "Apparently Jeanne has sold her necklace."], "answer": 2, "why": "Il paraît que = apparently." },
+            { "q": "A friend holds up a trainer: « C'est à qui ? » It's yours. What do you say?", "options": ["C'est mienne.", "C'est à moi.", "C'est le moi."], "answer": 1, "why": "C'est à moi answers whose." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Mine, yours, theirs",
+          "help": "Write the pronoun with its article, or paraître in the right form.",
+          "items": [
+            { "q": "Mon bonnet est vert. ___ est bleu. (yours, tu)", "x": "Le tien", "alts": ["le tien"], "en": "My woolly hat is green. Yours is blue.", "why": "Bonnet is masculine: le tien." },
+            { "q": "J'ai mes bottes. Samia a ___. (hers)", "x": "les siennes", "en": "I've got my boots. Samia has hers.", "why": "Bottes is feminine plural: les siennes." },
+            { "q": "Ce n'est pas notre voiture, c'est ___. (theirs)", "x": "la leur", "en": "It isn't our car, it's theirs.", "why": "Voiture is feminine, one car: la leur." },
+            { "q": "Vos enfants sont grands. ___ sont encore petits. (ours)", "x": "Les nôtres", "alts": ["les nôtres"], "en": "Your children are big. Ours are still small.", "why": "Plural, with a circumflex: les nôtres." },
+            { "q": "Tu penses à ton travail, et moi, je pense ___. (about mine)", "x": "au mien", "en": "You're thinking about your work, and I'm thinking about mine.", "why": "À + le mien = au mien." },
+            { "q": "Elle parle de sa famille, et il parle ___. (about his)", "x": "de la sienne", "en": "She talks about her family, and he talks about his.", "why": "Famille is feminine: de la sienne." },
+            { "q": "Ce maillot de bain est à toi ? Non, ce n'est pas ___. (mine)", "x": "le mien", "en": "Is this swimsuit yours? No, it isn't mine.", "why": "Maillot is masculine: le mien." },
+            { "q": "Elle ___ fatiguée ce soir. (paraître)", "x": "paraît", "en": "She seems tired this evening.", "why": "Il, elle paraît, with î." },
+            { "q": "Les enfants ___ contents. (paraître)", "x": "paraissent", "en": "The children seem happy.", "why": "Ils paraissent: ss in the plural." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "It isn't my tie. It's his.", "x": "Ce n'est pas ma cravate. C'est la sienne.", "alts": ["Ce n'est pas ma cravate, c'est la sienne."], "why": "Cravate is feminine: la sienne." },
+            { "en": "Is this handbag yours? (to a friend)", "x": "Ce sac à main est à toi ?", "alts": ["C'est ton sac à main ?", "Ce sac à main, c'est le tien ?", "C'est le tien, ce sac à main ?", "Est-ce que ce sac à main est à toi ?", "C'est à toi, ce sac à main ?"], "why": "À toi answers whose." },
+            { "en": "Our flat is bigger than theirs.", "x": "Notre appartement est plus grand que le leur.", "why": "Appartement is masculine: le leur." },
+            { "en": "Apparently it's going to rain tomorrow.", "x": "Il paraît qu'il va pleuvoir demain.", "alts": ["Il paraît qu'il pleuvra demain.", "Il paraît que demain, il va pleuvoir."], "why": "Il paraît que = apparently." },
+            { "en": "My trainers are white. What about yours? (to a friend)", "x": "Mes baskets sont blanches. Et les tiennes ?", "alts": ["Mes baskets sont blanches, et les tiennes ?"], "why": "Basket is feminine: les tiennes." },
+            { "en": "Whose are these gloves? They're mine.", "x": "Ces gants sont à qui ? Ils sont à moi.", "alts": ["À qui sont ces gants ? Ils sont à moi.", "C'est à qui, ces gants ? Ils sont à moi.", "Ces gants sont à qui ? Ce sont les miens.", "À qui sont ces gants ? Ce sont les miens.", "C'est à qui, ces gants ? Ce sont les miens.", "C'est à qui, ces gants ? C'est à moi."], "why": "À qui ? asks whose. Gants is masculine: les miens." },
+            { "en": "Your necklace is pretty. Mine is old. (vous)", "x": "Votre collier est joli. Le mien est vieux.", "why": "Collier is masculine: le mien." },
+            { "en": "She seems happy.", "x": "Elle paraît contente.", "alts": ["Elle a l'air contente.", "Elle a l'air content."], "why": "Paraître + adjective; the adjective agrees with elle." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "Is it yours or his? (to a friend)", "x": "C'est le tien ou le sien ?", "chips": ["c'est", "le", "tien", "ou", "le", "sien"] },
+            { "en": "Their house is next to ours.", "x": "Leur maison est à côté de la nôtre.", "chips": ["leur", "maison", "est", "à", "côté", "de", "la", "nôtre"] },
+            { "en": "Apparently the shop is shut.", "x": "Il paraît que le magasin est fermé.", "chips": ["il", "paraît", "que", "le", "magasin", "est", "fermé"] },
+            { "en": "I've got my scarf. Have you got yours? (to a friend)", "x": "J'ai mon écharpe. Tu as la tienne ?", "chips": ["j'ai", "mon", "écharpe.", "tu", "as", "la", "tienne"] },
+            { "en": "These earrings are hers.", "x": "Ces boucles d'oreilles sont à elle.", "chips": ["ces", "boucles", "d'oreilles", "sont", "à", "elle"] },
+            { "en": "My jeans are older than yours. (vous)", "x": "Mon jean est plus vieux que le vôtre.", "chips": ["mon", "jean", "est", "plus", "vieux", "que", "le", "vôtre"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What are you wearing today? Compare two of your things with a friend's or with someone's in your family.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "le mien, la sienne, les leurs or another of these", "type": "regex", "pattern": "\\b(le|la|les|au|du|aux|des) (mien|mienne|miens|miennes|tien|tienne|tiens|tiennes|sien|sienne|siens|siennes|nôtre|nôtres|vôtre|vôtres|leur|leurs)\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Aujourd'hui, je porte un jean et un pull bleu. Ma sœur porte toujours des robes. Mes baskets sont blanches, les siennes sont noires. Mon manteau est vieux, le sien est neuf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-08-l2",
+      "title": "This one, that one, Lucien's, and what it's made of",
+      "canDo": "choose this one or that one, say whose, and say what a thing is made of and what it is for",
+      "intro": "Celui, celle, ceux and celles mean the one or the ones. They take -ci, -là or de after them. Then come noun + en, à or de: une montre en or, une tasse à café, une tasse de café.",
+      "words": [
+        { "x": "l'or (m)", "en": "gold" },
+        { "x": "l'acier (m)", "en": "steel" },
+        { "x": "le cuir", "en": "leather" },
+        { "x": "la laine", "en": "wool" },
+        { "x": "le coton", "en": "cotton" },
+        { "x": "la soie", "en": "silk" },
+        { "x": "le bois", "en": "wood" },
+        { "x": "le plastique", "en": "plastic" },
+        { "x": "le métal", "en": "metal" },
+        { "x": "le tissu", "en": "fabric" },
+        { "x": "une vitrine", "en": "a shop window" },
+        { "x": "un modèle", "en": "a model, a style" },
+        { "x": "une marque", "en": "a brand, a mark" },
+        { "x": "une brosse", "en": "a brush" },
+        { "x": "valoir", "en": "to be worth" },
+        { "x": "apprécier", "en": "to appreciate, like" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "This one, that one" },
+        { "t": "table", "head": ["Gender", "this one, that one", "these, those"], "rows": [
+          ["masculine", "celui-ci, celui-là", "ceux-ci, ceux-là"],
+          ["feminine", "celle-ci, celle-là", "celles-ci, celles-là"]
+        ], "targetCols": [1, 2] },
+        { "t": "list", "items": [
+          "<i>Quelle montre ? Celle-ci ou celle-là ?</i>: Which watch? This one or that one?",
+          "<i>Je préfère celle-ci.</i>: I prefer this one.",
+          "<i>Ces gants-là ou ceux-ci ?</i>: Those gloves or these?",
+          "<i>Je prends ça.</i>: I'll take this. (a thing you don't name)"
+        ] },
+        { "t": "p", "html": "In speech <i>celui-là</i> often means this one too." },
+        { "t": "h", "text": "Lucien's: celui de, celle de" },
+        { "t": "p", "html": "French has no 's. Use <i>celui de</i>, <i>celle de</i>, with the gender of the thing." },
+        { "t": "list", "items": [
+          "<i>la montre de Rachid et celle de Lucien</i>: Rachid's watch and Lucien's",
+          "<i>les clés de la boutique et celles de la cave</i>: the shop keys and the cellar keys",
+          "<i>le train de 8 h ou celui de 9 h ?</i>: the 8 o'clock train or the 9 o'clock?",
+          "<i>Ton vélo est plus rapide que celui de Théo.</i>: Your bike is faster than Théo's."
+        ] },
+        { "t": "h", "text": "Made of, for, full of" },
+        { "t": "table", "head": ["Word", "Means", "Examples"], "rows": [
+          ["en", "made of", "une montre en or, un bracelet en cuir, une table en bois, un pull en laine, une boîte en métal"],
+          ["à", "for, with", "une tasse à café, une brosse à dents, une machine à laver, un gâteau aux pommes, une glace à la vanille"],
+          ["de", "full of, a kind of", "une tasse de café, un verre d'eau, un billet de train, un professeur de français"]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "<i>Une tasse à café</i> is a coffee cup, full or empty. <i>Une tasse de café</i> is a cup of coffee. A flavour with <i>à</i> takes the article: <i>aux pommes, à la vanille, aux fraises</i>." },
+        { "t": "h", "text": "valoir" },
+        { "t": "table", "head": ["Person", "valoir"], "rows": [
+          ["je", "vaux"],
+          ["tu", "vaux"],
+          ["il, elle, ça", "vaut"],
+          ["nous", "valons"],
+          ["vous", "valez"],
+          ["ils, elles", "valent"],
+          ["perfect", "il a valu"]
+        ], "targetCols": [1] },
+        { "t": "list", "items": [
+          "<i>Ça vaut combien ?</i>: What's it worth?",
+          "<i>Ça vaut le coup.</i>: It's worth it.",
+          "<i>J'apprécie beaucoup ce modèle.</i>: I really like this style."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Cette écharpe-ci est en soie, celle-là est en laine.", "en": "This scarf is silk, that one is wool." },
+          { "x": "Le portefeuille de Karim est en cuir, celui de Nina est en tissu.", "en": "Karim's wallet is leather, Nina's is fabric." },
+          { "x": "Dans la vitrine, il y a une horloge en bois et deux montres en acier.", "en": "In the window there's a wooden clock and two steel watches." },
+          { "x": "Je voudrais un gâteau aux pommes et une tasse de café.", "en": "I'd like an apple cake and a cup of coffee." },
+          { "x": "Cette marque est chère, mais ça vaut le coup.", "en": "This brand is expensive, but it's worth it." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Une montre d'or</i> is old-fashioned. Today: <i>une montre en or</i>.<br><i>Celui de Jeanne</i> for her watch is wrong: <i>montre</i> is feminine. <i>Celle de Jeanne.</i>" }
+      ],
+      "rules": [
+        "celui, celle, ceux, celles + -ci, -là or de",
+        "celle de Jeanne = Jeanne's (une montre)",
+        "en = made of: une montre en or",
+        "à = for: une tasse à café. de = full of: une tasse de café",
+        "valoir: il vaut, ils valent. Ça vaut le coup."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Quelle cravate ? ___ ou celle-là ?", "options": ["Celui-ci", "Celle-ci", "Ceux-ci"], "answer": 1, "why": "Cravate is feminine: celle-ci." },
+            { "q": "Les gants de Lucien ou ___ de Théo ?", "options": ["ceux", "celles", "celui"], "answer": 0, "why": "Gants is masculine plural: ceux." },
+            { "q": "Une bague ___ or.", "options": ["à", "de", "en"], "answer": 2, "why": "En for what it's made of." },
+            { "q": "Une brosse ___ dents.", "options": ["à", "de", "en"], "answer": 0, "why": "À for what it's for." },
+            { "q": "What are you offered?", "x": "Tu veux une tasse de thé ?", "options": ["An empty cup", "A cup of tea", "A teapot"], "answer": 1, "why": "Une tasse de thé = a cup full of tea." },
+            { "q": "Whose watch is gold?", "x": "La montre de Karim est en acier, celle de Samia est en or.", "options": ["Karim's", "Both", "Samia's"], "answer": 2, "why": "Celle de Samia = Samia's watch." },
+            { "q": "What does the speaker think about the jacket?", "x": "Cette veste en cuir est chère, mais ça vaut le coup.", "options": ["It's worth the price.", "It's too expensive.", "It isn't real leather."], "answer": 0, "why": "Ça vaut le coup = it's worth it." },
+            { "q": "You point at the gloves in front of you. What do you say?", "options": ["Je prends celles-ci.", "Je prends ceux-ci.", "Je prends celui-ci."], "answer": 1, "why": "Gants is masculine plural: ceux-ci." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The one, and what it's made of",
+          "help": "Write celui, celle, ceux or celles; en, à or de; or valoir in the right form.",
+          "items": [
+            { "q": "Ma voiture est grise, ___ de Samia est rouge.", "x": "celle", "en": "My car is grey, Samia's is red.", "why": "Voiture is feminine: celle." },
+            { "q": "Ces bottes-ci sont jolies, mais je préfère ___-là.", "x": "celles", "en": "These boots are pretty, but I prefer those.", "why": "Bottes is feminine plural: celles." },
+            { "q": "Le train de 8 h ou ___ de 9 h ?", "x": "celui", "en": "The 8 o'clock train or the 9 o'clock?", "why": "Train is masculine: celui." },
+            { "q": "Les enfants de Sophie sont plus âgés que ___ de Marc.", "x": "ceux", "en": "Sophie's children are older than Marc's.", "why": "Enfants, masculine plural: ceux." },
+            { "q": "J'ai acheté un pull ___ laine.", "x": "en", "en": "I bought a wool jumper.", "why": "En for what it's made of." },
+            { "q": "Je voudrais une glace ___ la vanille.", "x": "à", "en": "I'd like a vanilla ice cream.", "why": "À + the flavour." },
+            { "q": "Elle boit un verre ___ eau.", "x": "d'", "en": "She's drinking a glass of water.", "why": "De for what is inside; d' before a vowel." },
+            { "q": "Combien ___ cette montre ? (valoir)", "x": "vaut", "en": "How much is this watch worth?", "why": "Elle vaut." },
+            { "q": "Ces vieux bijoux ___ cher. (valoir)", "x": "valent", "en": "This old jewellery is worth a lot.", "why": "Ils valent." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Which bag? This one or that one?", "x": "Quel sac ? Celui-ci ou celui-là ?", "why": "Sac is masculine: celui-ci, celui-là." },
+            { "en": "Jeanne's watch is gold.", "x": "La montre de Jeanne est en or.", "why": "En or = made of gold." },
+            { "en": "I'd like a cup of coffee, please.", "x": "Je voudrais une tasse de café, s'il vous plaît.", "alts": ["Je voudrais une tasse de café, s'il te plaît.", "Une tasse de café, s'il vous plaît."], "why": "De: a cup full of coffee." },
+            { "en": "These shirts are cotton.", "x": "Ces chemises sont en coton.", "why": "En coton = made of cotton." },
+            { "en": "My keys and Samia's are on the table.", "x": "Mes clés et celles de Samia sont sur la table.", "why": "Clés is feminine plural: celles de Samia." },
+            { "en": "It's worth it.", "x": "Ça vaut le coup.", "why": "Valoir le coup = to be worth it." },
+            { "en": "I'll have an apple tart.", "x": "Je prends une tarte aux pommes.", "alts": ["Je vais prendre une tarte aux pommes.", "Je voudrais une tarte aux pommes."], "why": "À + les pommes = aux pommes." },
+            { "en": "Lucien really likes wooden clocks.", "x": "Lucien apprécie beaucoup les horloges en bois.", "alts": ["Lucien aime beaucoup les horloges en bois."], "why": "En bois; les for things in general." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "une tasse à café", "en": "a coffee cup" },
+            { "x": "une tasse de café", "en": "a cup of coffee" },
+            { "x": "une brosse à dents", "en": "a toothbrush" },
+            { "x": "une boîte en métal", "en": "a metal box" },
+            { "x": "un billet de train", "en": "a train ticket" },
+            { "x": "en argent", "en": "made of silver" },
+            { "x": "celle de Jeanne", "en": "Jeanne's" },
+            { "x": "ceux-là", "en": "those ones" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Think of an object you own and like. Say what it is made of, where it comes from, and compare it with someone else's.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "what it's made of: en + a material", "type": "regex", "pattern": "\\ben (or|argent|acier|cuir|laine|coton|soie|bois|plastique|métal|metal|tissu)\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "J'ai une vieille montre en acier. Elle vient de Suisse, et c'était la montre de mon grand-père. Le bracelet est en cuir. Celle de mon frère est en plastique, mais il l'apprécie beaucoup."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-08-l3",
+      "title": "As much as, and the three sounds of plus",
+      "canDo": "compare how much people do and have, say plus right, and shop in the sales",
+      "intro": "With a verb, use plus que, moins que or autant que. With a noun, use plus de, moins de or autant de. Plus has three sounds. Then come the phrases for shopping in the sales.",
+      "words": [
+        { "x": "un rayon", "en": "a department, a shelf (shop)" },
+        { "x": "une caisse", "en": "a till, a checkout" },
+        { "x": "un ticket de caisse", "en": "a receipt (shop)" },
+        { "x": "les soldes (m)", "en": "the sales" },
+        { "x": "une réduction", "en": "a reduction, a discount" },
+        { "x": "une promotion", "en": "a special offer" },
+        { "x": "un client / une cliente", "en": "a customer" },
+        { "x": "la mode", "en": "fashion" },
+        { "x": "coûter", "en": "to cost" },
+        { "x": "rembourser", "en": "to refund, pay back" },
+        { "x": "échanger", "en": "to exchange" },
+        { "x": "bon marché", "en": "cheap" },
+        { "x": "gratuit / gratuite", "en": "free (of charge)" },
+        { "x": "élégant / élégante", "en": "smart, elegant" },
+        { "x": "deviner", "en": "to guess" },
+        { "x": "prouver", "en": "to prove" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "With a verb" },
+        { "t": "list", "items": [
+          "<i>Il travaille plus que moi.</i>: He works more than me.",
+          "<i>Elle sort moins que sa sœur.</i>: She goes out less than her sister.",
+          "<i>Théo lit autant que Nina.</i>: Théo reads as much as Nina."
+        ] },
+        { "t": "h", "text": "With a noun" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Il a autant de patience que son grand-père.", "He has as much patience as his grandfather."],
+          ["Il y a moins de clients que l'an dernier.", "There are fewer customers than last year."],
+          ["Elle a plus de chaussures que moi.", "She has more shoes than me."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Autant</i> goes with <i>que</i>, never with <i>comme</i>. <i>De</i> stays <i>de</i> before any noun: <i>autant de clients, plus d'argent</i>." },
+        { "t": "h", "text": "The three sounds of plus" },
+        { "t": "table", "head": ["Sound", "When", "Examples"], "rows": [
+          ["pluss (s heard)", "more, at the end or after a verb", "J'en veux plus. Il travaille plus. en plus"],
+          ["plu (no s)", "in ne ... plus, and before a consonant", "Je n'en veux plus. plus grand, plus cher"],
+          ["pluz (z heard)", "before a vowel", "plus important, plus âgé, plus élégant"]
+        ], "targetCols": [2] },
+        { "t": "p", "html": "<i>J'en veux plus</i> (pluss) is I want more. <i>Je n'en veux plus</i> (plu) is I don't want any more. In writing, <i>ne</i> shows the difference." },
+        { "t": "h", "text": "Shopping" },
+        { "t": "list", "items": [
+          "<i>Je peux l'essayer ?</i>: Can I try it on?",
+          "<i>Vous l'avez en 40 ?</i>: Do you have it in a 40?",
+          "<i>C'est en solde.</i>: It's in the sale.",
+          "<i>Il y a une réduction de 20 %.</i>: There's 20% off.",
+          "<i>Je voudrais l'échanger.</i>: I'd like to exchange it.",
+          "<i>Vous pouvez me rembourser ?</i>: Can you give me a refund?",
+          "<i>Devine combien je l'ai payé !</i>: Guess how much I paid for it!",
+          "<i>Je t'assure, c'est vrai.</i>: I promise you, it's true."
+        ] },
+        { "t": "p", "html": "<i>Bon marché</i> (cheap) never changes: <i>des chaussures bon marché</i>. <i>Gratuit</i> is free of charge. A seat nobody has taken is <i>libre</i>." },
+        { "t": "ex", "items": [
+          { "x": "Les soldes commencent mercredi.", "en": "The sales start on Wednesday." },
+          { "x": "Ce jean coûte moins cher que celui-là.", "en": "These jeans cost less than those." },
+          { "x": "Au rayon des chaussures, il y a une promotion sur les bottes.", "en": "In the shoe department there's a special offer on boots." },
+          { "x": "L'entrée est gratuite pour les enfants.", "en": "Entry is free for children." },
+          { "x": "Il ne peut pas prouver qu'il a payé : il n'a pas de ticket de caisse.", "en": "He can't prove he paid: he hasn't got a receipt." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Il travaille autant comme moi</i> is wrong: <i>autant que moi</i>.<br><i>Autant des clients</i> is wrong: <i>autant de clients</i>.<br><i>Je ne veux plus</i> with the s said is wrong: in <i>ne ... plus</i> it's plu." }
+      ],
+      "rules": [
+        "verb + plus que, moins que, autant que: il travaille autant que moi",
+        "plus de, moins de, autant de + noun + que",
+        "plus: pluss for more, plu in ne ... plus and before a consonant, pluz before a vowel",
+        "bon marché never changes. gratuit = free of charge, libre = not taken"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Elle lit ___ que son frère.", "options": ["autant", "autant de", "comme"], "answer": 0, "why": "With a verb: autant que." },
+            { "q": "Il y a ___ clients que l'an dernier.", "options": ["moins des", "moins de", "moins"], "answer": 1, "why": "Before a noun: moins de." },
+            { "q": "Ces chaussures sont ___.", "options": ["bon marchées", "bons marchés", "bon marché"], "answer": 2, "why": "Bon marché never changes." },
+            { "q": "Does she want more cake?", "x": "Encore du gâteau ? Non merci, je n'en veux plus.", "options": ["Yes, a lot more", "No", "Yes, a little"], "answer": 1, "why": "Ne ... plus = not any more." },
+            { "q": "How much is the concert?", "x": "Le concert est gratuit.", "options": ["Nothing", "Twenty euros", "It's sold out."], "answer": 0, "why": "Gratuit = free of charge." },
+            { "q": "What is true about the jumper?", "x": "Ce pull est en solde : il y a une réduction de 30 %.", "options": ["It costs 30 euros.", "There are none left.", "It costs 30% less."], "answer": 2, "why": "Une réduction de 30 % = 30% off." },
+            { "q": "Who works more?", "x": "Samia travaille plus que Nina, mais elle sort moins.", "options": ["Nina", "Samia", "They work the same."], "answer": 1, "why": "Plus que = more than." },
+            { "q": "You bought a shirt yesterday, but it's too small. What do you say in the shop?", "options": ["Je voudrais l'échanger.", "Je peux l'essayer ?", "Elle est en solde ?"], "answer": 0, "why": "Échanger = to exchange." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Comparing, and the new verbs",
+          "help": "Write que, de or d', or the verb in brackets in the right form.",
+          "items": [
+            { "q": "Il mange autant ___ son père.", "x": "que", "en": "He eats as much as his father.", "why": "Autant que, never comme." },
+            { "q": "Elle a plus ___ amis que moi.", "x": "d'", "en": "She has more friends than me.", "why": "Plus de + noun; d' before a vowel." },
+            { "q": "Nous avons moins ___ temps cette année.", "x": "de", "en": "We have less time this year.", "why": "Moins de + noun." },
+            { "q": "Nous ___ beaucoup ce magasin. (apprécier)", "x": "apprécions", "en": "We really like this shop.", "why": "Nous apprécions." },
+            { "q": "___ combien elle coûte ! (deviner, tu)", "x": "Devine", "alts": ["devine"], "en": "Guess how much it costs!", "why": "Command to a friend: devine, no s." },
+            { "q": "Je vous ___ que c'est la bonne taille. (assurer)", "x": "assure", "en": "I promise you it's the right size.", "why": "Je vous assure = I assure you." },
+            { "q": "Ce ticket de caisse ___ que j'ai payé. (prouver)", "x": "prouve", "en": "This receipt proves that I paid.", "why": "Il prouve." },
+            { "q": "Les soldes ___ mercredi prochain. (commencer, future)", "x": "commenceront", "en": "The sales will start next Wednesday.", "why": "Future: commencer + ont." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I work as much as my sister.", "x": "Je travaille autant que ma sœur.", "why": "Verb + autant que." },
+            { "en": "He has more patience than me.", "x": "Il a plus de patience que moi.", "why": "Plus de + noun + que." },
+            { "en": "Can I try it on? (the dress)", "x": "Je peux l'essayer ?", "alts": ["Est-ce que je peux l'essayer ?", "Puis-je l'essayer ?"], "why": "L' before the infinitive." },
+            { "en": "Do you have it in a 38? (the jacket, vous)", "x": "Vous l'avez en 38 ?", "alts": ["Est-ce que vous l'avez en 38 ?", "Vous l'avez en trente-huit ?", "Est-ce que vous l'avez en trente-huit ?", "L'avez-vous en 38 ?"], "why": "En + the size." },
+            { "en": "Can you give me a refund, please? (vous)", "x": "Vous pouvez me rembourser, s'il vous plaît ?", "alts": ["Pouvez-vous me rembourser, s'il vous plaît ?", "Est-ce que vous pouvez me rembourser, s'il vous plaît ?"], "why": "Me before the infinitive." },
+            { "en": "These boots are in the sale.", "x": "Ces bottes sont en solde.", "why": "En solde = in the sale." },
+            { "en": "I don't want any more, thanks.", "x": "Je n'en veux plus, merci.", "alts": ["Merci, je n'en veux plus."], "why": "Ne ... plus, with en: je n'en veux plus." },
+            { "en": "The concert is free.", "x": "Le concert est gratuit.", "why": "Gratuit = free of charge." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "She goes out as much as her friends.", "x": "Elle sort autant que ses amies.", "alts": ["Elle sort autant que ses amis."], "chips": ["elle", "sort", "autant", "que", "ses", "amies"] },
+            { "en": "I paid less than you. (to a friend)", "x": "J'ai payé moins que toi.", "chips": ["j'ai", "payé", "moins", "que", "toi"] },
+            { "en": "Guess how much I paid for it! (to a friend)", "x": "Devine combien je l'ai payé !", "chips": ["devine", "combien", "je", "l'ai", "payé"] },
+            { "en": "There's no more bread.", "x": "Il n'y a plus de pain.", "chips": ["il", "n'y", "a", "plus", "de", "pain"] },
+            { "en": "Is this seat free?", "x": "Cette place est libre ?", "chips": ["cette", "place", "est", "libre"] },
+            { "en": "This shirt costs more than that one.", "x": "Cette chemise coûte plus cher que celle-là.", "chips": ["cette", "chemise", "coûte", "plus", "cher", "que", "celle-là"] }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "J'ai acheté une veste ___ hier. (black)", "x": "noire", "en": "I bought a black jacket yesterday.", "why": "A colour goes after the noun, with e for a feminine." },
+            { "q": "C'est une ___ robe. (pretty)", "x": "jolie", "en": "It's a pretty dress.", "why": "Joli goes before the noun." },
+            { "q": "Ma grand-mère habite dans une ___ maison. (old)", "x": "vieille", "en": "My grandmother lives in an old house.", "why": "Vieux goes before the noun; feminine vieille." },
+            { "q": "Tes chaussures sont ___ ? (new)", "x": "neuves", "alts": ["nouvelles"], "en": "Are your shoes new?", "why": "Brand new is neuf; chaussures is feminine plural: neuves." },
+            { "q": "Elles sont ___ ce soir. (tired)", "x": "fatiguées", "en": "They're tired this evening.", "why": "Elles: e and s, though you can't hear them." },
+            { "q": "J'adore ___ cuir. (the)", "x": "le", "en": "I love leather.", "why": "French says le for a thing in general." },
+            { "q": "Il n'aime pas ___ cravates.", "x": "les", "en": "He doesn't like ties.", "why": "Les for things in general." },
+            { "q": "Des pommes ? J'___ ai acheté deux kilos.", "x": "en", "en": "Apples? I bought two kilos.", "why": "En with an amount." },
+            { "q": "Des gants ? Non, je n'___ ai pas.", "x": "en", "en": "Gloves? No, I haven't got any.", "why": "En: none of them." },
+            { "q": "La vendeuse ___ travaille ici est très gentille.", "x": "qui", "en": "The shop assistant who works here is very kind.", "why": "A verb comes next: qui." },
+            { "q": "Le pull ___ tu portes est en laine ?", "x": "que", "en": "Is the jumper you're wearing wool?", "why": "A subject comes next: que." },
+            { "q": "C'est la boutique ___ j'ai acheté mes bottes.", "x": "où", "en": "It's the shop where I bought my boots.", "why": "A place: où." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Think of something you bought in the sales or a present you took back to a shop. Say what it was, what it cost, and compare it with something else.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "plus, moins or autant", "type": "regex", "pattern": "\\b(plus|moins|autant)\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "En janvier, j'ai acheté des bottes en solde, avec une réduction de 40 %. Elles ont coûté 60 euros. Elles sont moins élégantes que les bottes de ma sœur, mais elles sont plus chaudes. Devine combien elle a payé les siennes !"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-08-story",
+      "title": "Celle de Rachid",
+      "band": "A2",
+      "recap": "Under the third board in Nina's room was the tin Leïla hid in 1973: a stopped LIP watch, a strike leaflet and a photo of Rachid and Lucien at a bench at Palente. Leïla wants to know what happened that August. Nina now guides visitors at the musée du Temps. Jeanne told Lucien about the tin, and he asked to see it. He looked at the photo for a long time, then asked Nina whether Leïla had told her where to look.",
+      "cast": [
+        ["Nina", "from Leeds, now a guide at the musée du Temps"],
+        ["Lucien", "a watchmaker, 74, on the first floor"],
+        ["Jeanne", "a watchmaker, 71, Lucien's partner in the shop"],
+        ["Claire", "Théo's mother, a neighbour"],
+        ["Leïla", "Samia's grandmother, 84, lived in Nina's room from 1965 to 1975"],
+        ["Rachid", "Leïla's husband, a worker at LIP, died in 2019"]
+      ],
+      "paras": [
+        [
+          { "x": "Lucien a posé la photo sur le bureau et il a pris la montre.", "en": "Lucien put the photo down on the desk and picked up the watch." },
+          { "x": "Il l'a tournée dans sa main, sans un mot.", "en": "He turned it over in his hand, without a word." },
+          { "x": "C'est votre montre ?", "en": "Is it your watch?", "s": "Nina" },
+          { "x": "Non. Ce n'est pas la mienne.", "en": "No. It isn't mine.", "s": "Lucien" },
+          { "x": "C'est la sienne. C'est celle de Rachid.", "en": "It's his. It's Rachid's.", "s": "Lucien" },
+          { "x": "Il a remis la montre dans la boîte, à côté du tract.", "en": "He put the watch back in the tin, next to the leaflet." },
+          { "x": "Rends la photo à Madame Haddad, s'il te plaît. Elle est à elle.", "en": "Give the photo back to Madame Haddad, please. It's hers.", "s": "Lucien" },
+          { "x": "Puis il est descendu à la boutique, où Jeanne choisissait la nouvelle enseigne.", "en": "Then he went down to the shop, where Jeanne was choosing the new sign." }
+        ],
+        [
+          { "x": "Pendant une semaine, tout le monde a parlé de la réouverture, du matin au soir.", "en": "For a week everybody talked about the reopening, from morning to night." },
+          { "x": "Les lettres de l'enseigne : en acier ou en laiton ?", "en": "The letters on the sign: steel or brass?" },
+          { "x": "Jeanne voulait des lettres en acier, Lucien des lettres en laiton.", "en": "Jeanne wanted steel letters, Lucien brass ones." },
+          { "x": "Et pour la vitrine, quelles montres ? Celles-ci ou celles-là ?", "en": "And for the window, which watches? These or those?" },
+          { "x": "Et Lucien, qu'est-ce qu'il va porter ce jour-là ?", "en": "And what is Lucien going to wear that day?" },
+          { "x": "Claire et Nina lui ont acheté une cravate en soie bleue, très élégante.", "en": "Claire and Nina bought him a very smart blue silk tie." },
+          { "x": "Merci. Elle est très belle.", "en": "Thank you. It's very beautiful.", "s": "Lucien" },
+          { "x": "Il l'a mise dans un tiroir.", "en": "He put it in a drawer." },
+          { "x": "Il ne la mettra jamais, tu sais.", "en": "He'll never wear it, you know.", "s": "Claire" }
+        ],
+        [
+          { "x": "Jeudi, Nina était à la boutique avec Jeanne.", "en": "On Thursday Nina was in the shop with Jeanne." },
+          { "x": "Elles ont mis dans la vitrine une montre en or, deux montres en acier et une vieille horloge en bois.", "en": "They put a gold watch, two steel watches and an old wooden clock in the window." },
+          { "x": "Vous connaissez Lucien depuis longtemps ?", "en": "Have you known Lucien for a long time?", "s": "Nina" },
+          { "x": "Depuis cinquante ans.", "en": "For fifty years.", "s": "Jeanne" },
+          { "x": "Et en cinquante ans, il ne m'a jamais parlé de 1973. Jamais.", "en": "And in fifty years he has never talked to me about 1973. Never.", "s": "Jeanne" },
+          { "x": "Les autres horlogers de Besançon en parlent souvent. Lui, non.", "en": "The other watchmakers in Besançon often talk about it. Not him.", "s": "Jeanne" }
+        ],
+        [
+          { "x": "Vendredi soir, quelqu'un a frappé à la porte de Nina.", "en": "On Friday evening someone knocked at Nina's door." },
+          { "x": "C'était Lucien, avec une enveloppe à la main.", "en": "It was Lucien, with an envelope in his hand." },
+          { "x": "Dans l'enveloppe, il y avait une deuxième photo : le même établi, les mêmes blouses, le même jour.", "en": "In the envelope there was a second photo: the same bench, the same work coats, the same day." },
+          { "x": "Mais quelqu'un a coupé la moitié de droite avec des ciseaux.", "en": "But someone had cut off the right half with scissors." },
+          { "x": "Sur la photo, il reste Rachid, seul, qui rit.", "en": "Rachid is left in the photo, alone, laughing." },
+          { "x": "C'est la vôtre ?", "en": "Is it yours?", "s": "Nina" },
+          { "x": "Oui, c'est la mienne. C'est moi qui l'ai coupée. En août.", "en": "Yes, it's mine. I'm the one who cut it. In August.", "s": "Lucien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "rendre", "en": "to give back" },
+        { "x": "la réouverture", "en": "the reopening" },
+        { "x": "le laiton", "en": "brass" },
+        { "x": "frapper", "en": "to knock" },
+        { "x": "une enveloppe", "en": "an envelope" },
+        { "x": "le même / la même", "en": "the same" },
+        { "x": "la moitié", "en": "half" },
+        { "x": "des ciseaux (m)", "en": "scissors" },
+        { "x": "il reste", "en": "there is still, there is left" }
+      ],
+      "questions": [
+        { "q": "Whose watch is it, Lucien says?", "options": ["Lucien's", "Rachid's", "Leïla's"], "answer": 1 },
+        { "q": "What does Lucien ask Nina to do?", "options": ["Give the photo back to Leïla", "Keep the watch", "Show the photo to Jeanne"], "answer": 0 },
+        { "q": "What do Jeanne and Lucien not agree about?", "options": ["The colour of the shop", "The price of the watches", "What the letters on the sign are made of"], "answer": 2 },
+        { "q": "What does Lucien do with the tie?", "options": ["He puts it in a drawer.", "He wears it at once.", "He gives it to Théo."], "answer": 0 },
+        { "q": "What has Lucien never talked about with Jeanne?", "options": ["His father", "1973", "Leïla"], "answer": 1 },
+        { "q": "What is different about the second photo?", "options": ["It shows another bench.", "Someone has cut half of it off.", "Lucien is alone in it."], "answer": 1 },
+        { "q": "Who cut the photo?", "options": ["Rachid", "Leïla", "Lucien"], "answer": 2 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-08-t1",
+      "title": "En vitrine",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Soldes d'été", "en": "Summer sales" },
+          { "x": "30 % de réduction sur les robes et les jupes, 50 % sur les maillots de bain.", "en": "30% off dresses and skirts, 50% off swimsuits." },
+          { "x": "Rayon femmes, premier étage.", "en": "Women's department, first floor." }
+        ],
+        [
+          { "x": "Échanges et remboursements", "en": "Exchanges and refunds" },
+          { "x": "Vous pouvez échanger un article pendant trente jours avec votre ticket de caisse.", "en": "You can exchange an item for thirty days with your receipt." },
+          { "x": "Nous ne remboursons pas les articles en solde.", "en": "We do not refund sale items." }
+        ],
+        [
+          { "x": "Horlogerie Dubois : réparation de montres", "en": "Dubois watchmaker's: watch repairs" },
+          { "x": "Changement de pile : 8 €, pendant que vous attendez.", "en": "New battery: 8 euros, while you wait." },
+          { "x": "Bracelets en cuir et en acier : vingt modèles en magasin.", "en": "Leather and steel straps: twenty styles in the shop." }
+        ],
+        [
+          { "x": "Chaussures", "en": "Shoes" },
+          { "x": "Vous ne trouvez pas votre pointure ? Demandez à la caisse : nous avons d'autres pointures en réserve.", "en": "Can't find your size? Ask at the till: we have other sizes in the stockroom." }
+        ],
+        [
+          { "x": "Bijoux en argent", "en": "Silver jewellery" },
+          { "x": "Promotion : pour deux bijoux achetés, le troisième est gratuit.", "en": "Special offer: buy two pieces of jewellery, get the third free." }
+        ],
+        [
+          { "x": "Nouveau : sacs à main en cuir, fabriqués à Besançon.", "en": "New: leather handbags, made in Besançon." },
+          { "x": "Celui de la vitrine : 89 €. Ceux du rayon : de 45 à 120 €.", "en": "The one in the window: 89 euros. The ones in the department: 45 to 120 euros." }
+        ]
+      ],
+      "gloss": [
+        { "x": "un article", "en": "an item (in a shop)" },
+        { "x": "un remboursement", "en": "a refund" },
+        { "x": "une horlogerie", "en": "a watchmaker's shop" },
+        { "x": "une pile", "en": "a battery" },
+        { "x": "un bracelet", "en": "a strap, a bracelet" },
+        { "x": "en réserve", "en": "in the stockroom" },
+        { "x": "fabriqué / fabriquée", "en": "made" }
+      ],
+      "questions": [
+        { "q": "How much off are the swimsuits?", "options": ["30%", "50%", "8 euros"], "answer": 1 },
+        { "q": "Can you get your money back for something you bought in the sale?", "options": ["Yes, for thirty days", "Yes, with the receipt", "No"], "answer": 2 },
+        { "q": "How much does a new watch battery cost?", "options": ["8 euros", "20 euros", "89 euros"], "answer": 0 },
+        { "q": "What should you do if your shoe size isn't on the shelf?", "options": ["Come back next week", "Ask at the till", "Phone the shop"], "answer": 1 },
+        { "q": "You buy three silver rings. How many do you pay for?", "options": ["One", "Three", "Two"], "answer": 2 },
+        { "q": "How much is the handbag in the window?", "options": ["89 euros", "45 euros", "120 euros"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "a2-08-t2",
+      "title": "Trois montres, trois prix",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Trois montres, trois prix", "en": "Three watches, three prices" },
+          { "x": "Vous cherchez une montre ? Nous avons comparé trois modèles.", "en": "Looking for a watch? We compared three models." }
+        ],
+        [
+          { "x": "La première est en plastique. Elle coûte 25 euros, elle est légère, et elle donne l'heure aussi bien que les autres.", "en": "The first one is plastic. It costs 25 euros, it's light, and it tells the time as well as the others." },
+          { "x": "Mais après deux ans, le bracelet casse souvent, et personne ne peut la réparer.", "en": "But after two years the strap often breaks, and nobody can repair it." }
+        ],
+        [
+          { "x": "La deuxième est en acier, avec un bracelet en cuir. Elle coûte 180 euros.", "en": "The second one is steel, with a leather strap. It costs 180 euros." },
+          { "x": "Elle est solide, et un horloger peut la réparer, même après vingt ans.", "en": "It's strong, and a watchmaker can repair it, even after twenty years." }
+        ],
+        [
+          { "x": "La troisième est en or. Elle coûte 2 400 euros, plus que treize montres en acier.", "en": "The third one is gold. It costs 2,400 euros, more than thirteen steel watches." },
+          { "x": "Elle est très élégante, mais elle n'est pas plus précise que la montre en acier.", "en": "It's very elegant, but it isn't more accurate than the steel watch." }
+        ],
+        [
+          { "x": "Notre avis : la montre en plastique ne vaut pas le coup, parce que vous allez la jeter après deux ans.", "en": "Our view: the plastic watch isn't worth it, because you'll throw it away after two years." },
+          { "x": "La montre en or est belle, mais c'est un bijou, pas un outil.", "en": "The gold watch is beautiful, but it's a piece of jewellery, not a tool." },
+          { "x": "Et la mienne ? Je porte une montre en acier depuis douze ans, et elle marche toujours.", "en": "And mine? I've worn a steel watch for twelve years, and it still works." }
+        ]
+      ],
+      "gloss": [
+        { "x": "comparer", "en": "to compare" },
+        { "x": "léger / légère", "en": "light (not heavy)" },
+        { "x": "aussi bien que", "en": "as well as" },
+        { "x": "casser", "en": "to break" },
+        { "x": "solide", "en": "strong" },
+        { "x": "même", "en": "even" },
+        { "x": "précis / précise", "en": "accurate" },
+        { "x": "un avis", "en": "an opinion, a view" }
+      ],
+      "questions": [
+        { "q": "What is the problem with the plastic watch?", "options": ["It's heavy.", "It doesn't tell the time well.", "The strap often breaks after two years."], "answer": 2 },
+        { "q": "What is the strap of the steel watch made of?", "options": ["Leather", "Steel", "Plastic"], "answer": 0 },
+        { "q": "Why does the writer like the steel watch?", "options": ["It's the cheapest.", "A watchmaker can repair it for many years.", "It's the most elegant."], "answer": 1 },
+        { "q": "Is the gold watch more accurate than the steel one?", "options": ["Yes", "No", "The article doesn't say."], "answer": 1 },
+        { "q": "What does the writer say about the gold watch?", "options": ["It's a piece of jewellery, not a tool.", "It's worth the price.", "It breaks easily."], "answer": 0 },
+        { "q": "How long has the writer worn a steel watch?", "options": ["Two years", "Twenty years", "Twelve years"], "answer": 2 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-08-h1",
+      "title": "Les soldes",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Samia and Nina in a clothes shop during the sales, and Sophie, the shop assistant.",
+      "paras": [
+        [
+          { "x": "Bonjour, mesdames. Je peux vous aider ?", "en": "Hello. Can I help you?", "s": "Sophie" },
+          { "x": "Oui, je cherche une robe pour un mariage. En 38.", "en": "Yes, I'm looking for a dress for a wedding. In a 38.", "s": "Samia" },
+          { "x": "Alors, celle-ci est en soie, et celle-là est en coton. Les deux sont en solde.", "en": "Well, this one is silk, and that one is cotton. They're both in the sale.", "s": "Sophie" },
+          { "x": "Je peux essayer celle-là, la bleue ?", "en": "Can I try that one, the blue one?", "s": "Samia" },
+          { "x": "Bien sûr. Les cabines sont au fond.", "en": "Of course. The changing rooms are at the back.", "s": "Sophie" }
+        ],
+        [
+          { "x": "Alors, Nina ? Elle me va ?", "en": "So, Nina? Does it suit me?", "s": "Samia" },
+          { "x": "Oui, très bien. Elle est plus élégante que la mienne !", "en": "Yes, very well. It's smarter than mine!", "s": "Nina" },
+          { "x": "La tienne est très jolie aussi. Bon, je la prends.", "en": "Yours is very pretty too. Right, I'll take it.", "s": "Samia" }
+        ],
+        [
+          { "x": "Moi, je voudrais échanger ce pull. C'est un cadeau de ma mère, mais il est trop grand.", "en": "I'd like to exchange this jumper. It's a present from my mother, but it's too big.", "s": "Nina" },
+          { "x": "Vous avez le ticket de caisse ?", "en": "Have you got the receipt?", "s": "Sophie" },
+          { "x": "Non, je ne l'ai pas.", "en": "No, I haven't got it.", "s": "Nina" },
+          { "x": "Alors je ne peux pas vous rembourser, mais vous pouvez l'échanger.", "en": "Then I can't give you a refund, but you can exchange it.", "s": "Sophie" },
+          { "x": "D'accord. Je prends le même en 36.", "en": "All right. I'll take the same one in a 36.", "s": "Nina" }
+        ],
+        [
+          { "x": "Il y a encore des ceintures en solde ?", "en": "Are there any belts left in the sale?", "s": "Samia" },
+          { "x": "Non, désolée, il n'y en a plus.", "en": "No, sorry, there are none left.", "s": "Sophie" },
+          { "x": "Et des écharpes ?", "en": "And scarves?", "s": "Samia" },
+          { "x": "Des écharpes, oui, et il y en a encore plus au fond, sur la grande table.", "en": "Scarves, yes, and there are even more at the back, on the big table.", "s": "Sophie" }
+        ]
+      ],
+      "gloss": [
+        { "x": "mesdames", "en": "ladies (polite, to several women)" },
+        { "x": "un mariage", "en": "a wedding" },
+        { "x": "au fond", "en": "at the back" },
+        { "x": "elle me va ?", "en": "does it suit me?" },
+        { "x": "le même", "en": "the same one" }
+      ],
+      "questions": [
+        { "q": "What is Samia looking for?", "options": ["A jumper", "A dress for a wedding", "A belt"], "answer": 1 },
+        { "q": "Which dress does Samia try on?", "options": ["The blue cotton one", "The silk one", "One like Nina's"], "answer": 0 },
+        { "q": "What does Nina think of the dress?", "options": ["It's too big.", "It's too expensive.", "It's smarter than hers."], "answer": 2 },
+        { "q": "Why does Nina want to exchange the jumper?", "options": ["It's too big.", "She doesn't like the colour.", "It has a hole."], "answer": 0 },
+        { "q": "Why can't the shop give Nina a refund?", "options": ["It was in the sale.", "She has no receipt.", "She has worn it."], "answer": 1 },
+        { "q": "Are there any belts left in the sale?", "options": ["Yes, more than before", "Yes, at the till", "No, none"], "answer": 2 },
+        { "q": "Where are the scarves?", "options": ["In the window", "At the back, on the big table", "At the till"], "answer": 1 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-08-d1",
+      "title": "In a shop",
+      "lines": [
+        { "x": "Ce n'est pas ma veste, c'est la tienne.", "en": "It isn't my jacket, it's yours." },
+        { "x": "Leurs enfants sont plus âgés que les nôtres.", "en": "Their children are older than ours." },
+        { "x": "Je préfère celui-ci, il est en cuir.", "en": "I prefer this one, it's leather." },
+        { "x": "Les clés de la boutique et celles de la cave sont ici.", "en": "The shop keys and the cellar keys are here." },
+        { "x": "Elle porte une bague en or et un collier en argent.", "en": "She's wearing a gold ring and a silver necklace." },
+        { "x": "Je voudrais deux tasses à café et une brosse à dents.", "en": "I'd like two coffee cups and a toothbrush." },
+        { "x": "Il travaille plus que moi, mais il gagne moins.", "en": "He works more than me, but he earns less." },
+        { "x": "Votre sac est plus grand que le nôtre.", "en": "Your bag is bigger than ours." },
+        { "x": "Il paraît que les soldes commencent mercredi.", "en": "Apparently the sales start on Wednesday." },
+        { "x": "Je n'en veux plus, merci.", "en": "I don't want any more, thank you." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-08-tr1",
+      "title": "The sign and the window",
+      "intro": "Jeanne and Nina get the shop ready. Brass: le laiton.",
+      "lines": [
+        { "en": "Jeanne showed Nina two signs: this one or that one?", "x": "Jeanne a montré deux enseignes à Nina : celle-ci ou celle-là ?", "alts": ["Jeanne a montré à Nina deux enseignes : celle-ci ou celle-là ?"] },
+        { "en": "The letters of the first one are steel, those of the second one are brass.", "x": "Les lettres de la première sont en acier, celles de la deuxième sont en laiton.", "alts": ["Les lettres de la première sont en acier, et celles de la deuxième sont en laiton.", "Les lettres de la première sont en acier, celles de la seconde sont en laiton."] },
+        { "en": "\"I prefer this one,\" said Nina.", "x": "« Je préfère celle-ci », a dit Nina.", "alts": ["Nina a dit : « Je préfère celle-ci. »", "« Je préfère celle-ci », dit Nina."] },
+        { "en": "For the window, Jeanne chose a gold watch and two steel watches.", "x": "Pour la vitrine, Jeanne a choisi une montre en or et deux montres en acier.", "alts": ["Jeanne a choisi une montre en or et deux montres en acier pour la vitrine."] },
+        { "en": "The gold watch is hers, and the steel watches are Lucien's.", "x": "La montre en or est la sienne, et les montres en acier sont celles de Lucien.", "alts": ["La montre en or est à elle, et les montres en acier sont à Lucien.", "La montre en or est la sienne, et les montres en acier sont à Lucien.", "La montre en or est à elle, et les montres en acier sont celles de Lucien."] },
+        { "en": "Jeanne's is older, and it's worth more.", "x": "Celle de Jeanne est plus vieille, et elle vaut plus.", "alts": ["Celle de Jeanne est plus ancienne, et elle vaut plus.", "Celle de Jeanne est plus vieille, et elle vaut plus cher.", "Celle de Jeanne est plus ancienne, et elle vaut plus cher."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-08-b1",
+      "title": "Léa's things and mine",
+      "sents": [
+        { "x": "Léa et moi, nous avons des portables de la même marque.", "en": "Léa and I have phones of the same brand." },
+        { "x": "Mais le sien est plus récent que le mien, et il a coûté plus cher.", "en": "But hers is newer than mine, and it cost more." },
+        { "x": "Nos sacs sont en cuir, mais le mien est plus vieux.", "en": "Our bags are leather, but mine is older." },
+        { "x": "C'était le sac de ma grand-mère.", "en": "It was my grandmother's bag." },
+        { "x": "Nos vélos ? Celui de Léa est rouge, le mien est noir.", "en": "Our bikes? Léa's is red, mine is black." },
+        { "x": "Elle fait autant de vélo que moi, mais elle est plus rapide.", "en": "She cycles as much as me, but she's faster." },
+        { "x": "Mais mon vélo est plus beau que le sien, je t'assure !", "en": "But my bike is nicer than hers, I promise you!" }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-08-s1",
+      "title": "Taking back a present",
+      "brief": "Someone gave you a blue jumper, but it's too small. You take it back to the shop with the receipt. Say vous. Say what you want, answer the assistant, ask for a refund, then choose another jumper and thank her.",
+      "turns": [
+        {
+          "npc": "Bonjour. Je peux vous aider ?",
+          "npcEn": "Hello. Can I help you?",
+          "intent": "Say hello, and say you'd like to exchange this jumper: it's a present.",
+          "accept": ["Bonjour, je voudrais échanger ce pull. C'est un cadeau.", "Bonjour madame. Oui, je voudrais échanger ce pull : c'est un cadeau.", "Bonjour, c'est un cadeau, et je voudrais l'échanger."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:[ée]chang|chang)", "flags": "iu", "label": "say you want to exchange it" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])cadeau(?![\\p{L}\\d])", "flags": "iu", "label": "say it's a present" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Il y a un problème avec ce pull ?",
+          "npcEn": "Is there a problem with this jumper?",
+          "intent": "Say it's too small for you.",
+          "accept": ["Oui, il est trop petit.", "Il est trop petit pour moi.", "Oui, il est trop petit, je fais du 40."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])trop(?![\\p{L}\\d])", "flags": "iu", "label": "say too" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])petit(?![\\p{L}\\d])", "flags": "iu", "label": "say small" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Vous avez le ticket de caisse ?",
+          "npcEn": "Have you got the receipt?",
+          "intent": "Say yes, here it is.",
+          "accept": ["Oui, le voilà.", "Oui, voilà le ticket de caisse.", "Oui, il est là. Voilà."],
+          "require": [
+            { "type": "regex", "pattern": "^(?![^\\p{L}]*non(?![\\p{L}\\d]))", "flags": "iu", "label": "say yes, not no" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:voil[aà]|voici|tenez)(?![\\p{L}\\d])", "flags": "iu", "label": "here it is" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Merci. Vous voulez une autre taille, ou une autre couleur ?",
+          "npcEn": "Thank you. Would you like another size, or another colour?",
+          "intent": "Ask if they have it in blue, in a 40.",
+          "accept": ["Vous l'avez en bleu, en 40 ?", "Je voudrais le même en bleu, en 40.", "Est-ce que vous l'avez en 40, en bleu ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])bleu(?![\\p{L}\\d])", "flags": "iu", "label": "the colour: blue" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:40|quarante)(?![\\p{L}\\d])", "flags": "iu", "label": "the size: 40" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Désolée, en bleu, il n'y en a plus. Il reste celui-ci, en gris, et celui-là, en vert.",
+          "npcEn": "Sorry, there are none left in blue. There's this one, in grey, and that one, in green.",
+          "intent": "Ask if she can give you a refund.",
+          "accept": ["Vous pouvez me rembourser ?", "Est-ce que vous pouvez me rembourser, s'il vous plaît ?", "Alors, vous pouvez me rembourser ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])rembours", "flags": "iu", "label": "ask for a refund" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Ce pull était en solde, donc je ne peux pas vous rembourser. Mais vous pouvez choisir un autre article.",
+          "npcEn": "This jumper was in the sale, so I can't give you a refund. But you can choose another item.",
+          "intent": "Say all right, you'll take the grey one, and thank her.",
+          "accept": ["D'accord, je prends celui-ci, le gris. Merci beaucoup.", "Bon, je prends le gris. Merci, madame.", "D'accord. Je prends le pull gris, merci."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])gris(?![\\p{L}\\d])", "flags": "iu", "label": "the grey one" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "thank her" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-08-k1",
+      "title": "Clothes and the things you own",
+      "brief": "Answer about your clothes and your things. For the second question, talk for about two minutes.",
+      "prompts": [
+        {
+          "x": "Qu'est-ce que tu portes, d'habitude, le week-end ?",
+          "en": "What do you usually wear at the weekend?",
+          "s": "Manon",
+          "hints": ["D'habitude, je porte ...", "Quand il fait froid, ..."],
+          "model": [
+            { "x": "D'habitude, je porte un jean, un tee-shirt et des baskets.", "en": "I usually wear jeans, a T-shirt and trainers." },
+            { "x": "Quand il fait froid, je mets un pull en laine et un bonnet.", "en": "When it's cold, I put on a wool jumper and a woolly hat." }
+          ]
+        },
+        {
+          "x": "Parle-moi d'un objet important pour toi. Il est en quoi, d'où il vient, et pourquoi tu le gardes ?",
+          "en": "Talk for two minutes about an object that matters to you. What is it made of, where does it come from, and why do you keep it?",
+          "s": "Samia",
+          "hints": ["C'est un ... en ...", "Il vient de ...", "Je le garde parce que ..."],
+          "model": [
+            { "x": "L'objet le plus important pour moi, c'est une petite boîte en bois.", "en": "The most important object for me is a small wooden box." },
+            { "x": "Elle vient du Maroc, et elle était à ma grand-mère.", "en": "It comes from Morocco, and it was my grandmother's." },
+            { "x": "Elle l'a achetée au marché de Fès, quand elle avait vingt ans.", "en": "She bought it at the market in Fez when she was twenty." },
+            { "x": "Dedans, elle gardait ses boucles d'oreilles en argent.", "en": "She kept her silver earrings in it." },
+            { "x": "Aujourd'hui, j'y mets mes lettres et mes vieilles photos.", "en": "Today I keep my letters and my old photos in it." },
+            { "x": "Elle ne vaut pas beaucoup d'argent, mais pour moi, elle vaut plus qu'une montre en or.", "en": "It isn't worth much money, but for me it's worth more than a gold watch." },
+            { "x": "Ma sœur a la sienne, en métal, mais je préfère la mienne.", "en": "My sister has hers, a metal one, but I prefer mine." }
+          ]
+        },
+        {
+          "x": "Tu achètes des vêtements pendant les soldes ? Qu'est-ce que tu as acheté la dernière fois ?",
+          "en": "Do you buy clothes in the sales? What did you buy last time?",
+          "s": "Manon",
+          "hints": ["Oui, j'attends les soldes ...", "La dernière fois, j'ai acheté ..."],
+          "model": [
+            { "x": "Oui, j'attends toujours les soldes.", "en": "Yes, I always wait for the sales." },
+            { "x": "La dernière fois, j'ai acheté des bottes avec une réduction de 50 %.", "en": "Last time I bought boots with 50% off." }
+          ]
+        },
+        {
+          "x": "Ton portable est meilleur que celui de tes amis ?",
+          "en": "Is your phone better than your friends' phones?",
+          "s": "Samia",
+          "hints": ["Le mien est plus ... que le leur.", "Celui de mon ami ..."],
+          "model": [
+            { "x": "Non, le mien est vieux et il est moins rapide que le leur.", "en": "No, mine is old and it's slower than theirs." },
+            { "x": "Mais il marche bien, et il a coûté moins cher.", "en": "But it works well, and it cost less." }
+          ]
+        },
+        {
+          "x": "Tu as déjà échangé un cadeau dans un magasin ? Comment ça s'est passé ?",
+          "en": "Have you ever exchanged a present in a shop? How did it go?",
+          "s": "Manon",
+          "hints": ["Oui, j'ai échangé ...", "Le vendeur m'a ...", "Je n'avais pas le ticket de caisse."],
+          "model": [
+            { "x": "Oui, l'année dernière, j'ai échangé une écharpe.", "en": "Yes, last year I exchanged a scarf." },
+            { "x": "Je n'avais pas le ticket de caisse, mais la vendeuse était gentille, et j'en ai pris une autre.", "en": "I didn't have the receipt, but the shop assistant was kind, and I took another one." }
+          ]
+        },
+        {
+          "x": "Tu achètes autant de vêtements que tes amis ?",
+          "en": "Do you buy as many clothes as your friends?",
+          "s": "Samia",
+          "hints": ["J'en achète moins que ...", "J'en achète autant que ..."],
+          "model": [
+            { "x": "Non, j'en achète moins qu'eux.", "en": "No, I buy fewer than them." },
+            { "x": "Je n'aime pas beaucoup la mode, je préfère les voyages.", "en": "I'm not very interested in fashion; I prefer travelling." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-08-w1",
+      "title": "Is it yours?",
+      "prompt": "Write to a friend (tu). After your party you found a scarf and a glove at your place. Are they hers? Describe them, and say where they are now. 60 to 80 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["Say what you found after the party, and where.", "Describe the scarf and the glove: colour and what they are made of.", "Ask if they are hers, or whose they are.", "Say where they are now, and end the message."],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "le tien, la tienne or à toi", "type": "regex", "pattern": "\\b(le tien|la tienne|les tiens|les tiennes|à toi|a toi)\\b", "flags": "i" },
+        { "label": "What they are made of: en + a material", "type": "regex", "pattern": "\\ben (laine|coton|cuir|soie|tissu|plastique)\\b", "flags": "i" },
+        { "label": "A question", "type": "question" }
+      ],
+      "model": "Salut Emma ! Après la fête, j'ai trouvé une écharpe et un gant sous le canapé. L'écharpe est rouge et blanche, en laine, et elle est très longue. Le gant est noir, en cuir. C'est à toi ? Je crois que l'écharpe est la tienne, mais le gant est peut-être celui de Marc. Ils sont chez moi, sur la table de la cuisine. Tu peux passer samedi ? Bises, Julie"
+    },
+    {
+      "id": "a2-08-w2",
+      "title": "This one or that one?",
+      "prompt": "Write an email to a friend. You want to buy one of two things (a watch, a bag, a phone, a coat). Compare them: what they are made of, the price, the style. Ask which one she prefers. 80 to 100 words.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["Say what you want to buy.", "Describe the first one: material, price, style.", "Describe the second one and compare it with the first.", "Ask which one she prefers, and end the email."],
+      "checks": [
+        { "label": "At least 80 words", "type": "minWords", "n": 80 },
+        { "label": "Compare with plus, moins or autant", "type": "regex", "pattern": "\\b(plus|moins|autant)\\b", "flags": "i" },
+        { "label": "What it's made of: en + a material", "type": "regex", "pattern": "\\ben (or|argent|acier|cuir|laine|coton|soie|bois|plastique|métal|tissu)\\b", "flags": "i" },
+        { "label": "A question", "type": "question" }
+      ],
+      "model": "Salut Léa ! Je voudrais acheter une nouvelle montre, et j'ai deux idées. La première est en acier, avec un bracelet en cuir. Elle coûte 150 euros. Elle est élégante et solide. La deuxième est en plastique, et elle coûte 40 euros. Celle-ci est moins belle, mais elle est bon marché, et je peux la porter à la piscine. Ma sœur préfère la montre en acier, parce qu'elle vaut le coup. Et toi, tu préfères la première ou la deuxième ? Bises, Anna"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "C'est ton bonnet ? Non, ce n'est pas ___.", "options": ["la mienne", "le mien", "les miens"], "answer": 1, "why": "Bonnet is masculine: le mien.", "lesson": "a2-08-l1" },
+    { "kind": "choose", "q": "Nous avons nos billets. Vous avez ___ ?", "options": ["les vôtres", "les votres", "le vôtre"], "answer": 0, "why": "Billets is plural, and vôtres has a circumflex.", "lesson": "a2-08-l1" },
+    { "kind": "choose", "q": "What does the speaker say?", "x": "Il paraît que Karim a un nouveau costume.", "options": ["Karim seems tired.", "Karim wears a suit at work.", "Apparently Karim has a new suit."], "answer": 2, "why": "Il paraît que = apparently.", "lesson": "a2-08-l1" },
+    { "kind": "gap", "q": "Mes bottes sont plus vieilles que ___. (yours, tu)", "x": "les tiennes", "en": "My boots are older than yours.", "why": "Bottes is feminine plural: les tiennes.", "lesson": "a2-08-l1" },
+    { "kind": "type", "en": "Is this scarf yours? (vous)", "x": "Cette écharpe est à vous ?", "alts": ["C'est votre écharpe ?", "Cette écharpe, c'est la vôtre ?", "C'est la vôtre, cette écharpe ?", "Est-ce que cette écharpe est à vous ?", "C'est à vous, cette écharpe ?"], "why": "À vous answers whose.", "lesson": "a2-08-l1" },
+    { "kind": "fix", "bad": "La montre de Leïla ? C'est le sien.", "x": "La montre de Leïla ? C'est la sienne.", "en": "Leïla's watch? It's hers.", "why": "Montre is feminine: la sienne.", "lesson": "a2-08-l1" },
+    { "kind": "order", "en": "Theirs is next to ours. (the car)", "x": "La leur est à côté de la nôtre.", "chips": ["la", "leur", "est", "à", "côté", "de", "la", "nôtre"], "lesson": "a2-08-l1" },
+    { "kind": "choose", "q": "Quels gants ? ___ ?", "options": ["Celles-ci", "Ceux-ci", "Celui-ci"], "answer": 1, "why": "Gants is masculine plural: ceux-ci.", "lesson": "a2-08-l2" },
+    { "kind": "choose", "q": "What does the person want?", "x": "Je voudrais un verre d'eau, s'il vous plaît.", "options": ["Some water in a glass", "An empty glass", "A glass of wine"], "answer": 0, "why": "Un verre d'eau = a glass full of water.", "lesson": "a2-08-l2" },
+    { "kind": "gap", "q": "Je voudrais une tarte ___ fraises.", "x": "aux", "en": "I'd like a strawberry tart.", "why": "À + les fraises = aux fraises.", "lesson": "a2-08-l2" },
+    { "kind": "gap", "q": "Ça ne ___ pas le coup. (valoir)", "x": "vaut", "en": "It isn't worth it.", "why": "Ça vaut.", "lesson": "a2-08-l2" },
+    { "kind": "type", "en": "Théo's bike and Karim's are in the courtyard.", "x": "Le vélo de Théo et celui de Karim sont dans la cour.", "why": "Vélo is masculine: celui de Karim.", "lesson": "a2-08-l2" },
+    { "kind": "fix", "bad": "C'est le vélo de Théo ou celle de Karim ?", "x": "C'est le vélo de Théo ou celui de Karim ?", "en": "Is it Théo's bike or Karim's?", "why": "Vélo is masculine: celui.", "lesson": "a2-08-l2" },
+    { "kind": "type", "en": "We have a wooden table and two leather armchairs.", "x": "Nous avons une table en bois et deux fauteuils en cuir.", "alts": ["On a une table en bois et deux fauteuils en cuir."], "why": "En for what it's made of.", "lesson": "a2-08-l2" },
+    { "kind": "choose", "q": "Il a autant ___ amis que son frère.", "options": ["d'", "des", "que"], "answer": 0, "why": "Autant de + noun; d' before a vowel.", "lesson": "a2-08-l3" },
+    { "kind": "choose", "q": "Does she want more?", "x": "Merci, je n'en veux plus.", "options": ["Yes", "No", "A little"], "answer": 1, "why": "Ne ... plus = not any more.", "lesson": "a2-08-l3" },
+    { "kind": "choose", "q": "Ces sacs sont ___.", "options": ["bons marchés", "bon marchés", "bon marché"], "answer": 2, "why": "Bon marché never changes.", "lesson": "a2-08-l3" },
+    { "kind": "type", "en": "She works less than me.", "x": "Elle travaille moins que moi.", "why": "Verb + moins que.", "lesson": "a2-08-l3" },
+    { "kind": "fix", "bad": "Il mange autant comme moi.", "x": "Il mange autant que moi.", "en": "He eats as much as me.", "why": "Autant que, never comme.", "lesson": "a2-08-l3" },
+    { "kind": "type", "en": "Can I try them on? (the boots)", "x": "Je peux les essayer ?", "alts": ["Est-ce que je peux les essayer ?", "Puis-je les essayer ?"], "why": "Les before the infinitive.", "lesson": "a2-08-l3" },
+    { "kind": "gap", "q": "Le bus est ___ le dimanche. (free of charge)", "x": "gratuit", "en": "The bus is free on Sundays.", "why": "Gratuit = free of charge.", "lesson": "a2-08-l3" }
+  ]
+}

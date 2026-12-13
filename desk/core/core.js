@@ -297,10 +297,12 @@ window.Desk = (function () {
     opts = opts || {};
     var s = D.el('span', 'tx' + (opts.cls ? ' ' + opts.cls : '')); s.lang = D.lang.bcp; s.dir = D.lang.dir;
     if (opts.plain) { s.textContent = x; return s; }
-    var text = String(x), at = 0;
+    var text = String(x), at = 0, rd = opts.read && opts.read.fade ? opts.read : null;
     D.lang.words(text).forEach(function (w) {
       if (w.start > at) s.appendChild(document.createTextNode(text.slice(at, w.start)));
-      var b = D.el('span', 'w', text.slice(w.start, w.end)); b.dataset.w = w.w; s.appendChild(b); at = w.end;
+      var full = text.slice(w.start, w.end), lite = rd ? rd.fade(full) : full;
+      var b = D.el('span', 'w', rd && rd.faded ? lite : full); b.dataset.w = w.w; s.appendChild(b); at = w.end;
+      if (lite !== full) { b.dataset.full = full; b.dataset.faded = lite; }
     });
     if (at < text.length) s.appendChild(document.createTextNode(text.slice(at)));
     return s;
@@ -314,8 +316,20 @@ window.Desk = (function () {
     if (!take.length || take[0].nodeType !== 1 || take.some(function (z) { return z.textContent.length > 24; })) { parent.appendChild(document.createTextNode('\u00A0')); parent.appendChild(b); return b; }
     take.forEach(function (z) { nb.appendChild(z); }); nb.appendChild(document.createTextNode('\u00A0')); nb.appendChild(b); t.appendChild(nb); return b;
   };
+  /* Reading that fades: the marks (stress in Russian, vowels in Arabic) a language leaves off a passage by band. D.lang.fade(chapter, item, part) gives
+     a function from a word to what shows, or nothing where the part is not faded. A switch shows them all (kept in settings), a tap shows one word's. */
+  D.readCtx = function (c, it, part) { var f = D.lang.fade && c ? D.lang.fade(c, it, part) : null; return f ? { fade: f, faded: !D.setting('marks') } : null; };
+  function marksShow(root, all) { Array.prototype.forEach.call(root.querySelectorAll('.w[data-full]'), function (n) { n.textContent = all ? n.dataset.full : n.dataset.faded; }); }
+  D.marksSwitch = function (root, rd) {
+    if (!rd || !root.querySelector('.w[data-full]')) return null;
+    var label = D.lang.fadeLabel || 'Show marks', b = D.btn(label, 'btn switch', function () {
+      var on = b.getAttribute('aria-checked') !== 'true'; b.setAttribute('aria-checked', on ? 'true' : 'false'); D.update('set', {}, function (o) { o.marks = on; }); rd.faded = !on; marksShow(root, on);
+    });
+    b.setAttribute('role', 'switch'); b.setAttribute('aria-checked', D.setting('marks') ? 'true' : 'false'); return b;
+  };
   document.addEventListener('click', function (e) {
-    var w = e.target.closest && e.target.closest('.w'); if (w && !(window.getSelection && String(window.getSelection()).trim())) { D.dock.show(w.dataset.w || w.textContent, w); }
+    var w = e.target.closest && e.target.closest('.w'); if (w && w.dataset.full && !D.setting('marks')) w.textContent = w.textContent === w.dataset.full ? w.dataset.faded : w.dataset.full;
+    if (w && !(window.getSelection && String(window.getSelection()).trim())) { D.dock.show(w.dataset.w || w.textContent, w); }
   });
 
   /* one full stop at the end, never two */

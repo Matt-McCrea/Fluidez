@@ -21,6 +21,8 @@ const ROOT = path.join(__dirname, '..', '..');
 const K = require('./kaikki-index.js');
 const fix = JSON.parse(fs.readFileSync(path.join(__dirname, 'src', 'verb-fix.json'), 'utf8'));
 const AUX = JSON.parse(fs.readFileSync(path.join(__dirname, 'src', 'verb-aux.json'), 'utf8'));
+const PS = fs.existsSync(require('./kaikki-ps.js').OUT) ? require('./kaikki-ps.js').load() : null;   // passé simple: node tools/fr/kaikki-ps.js
+const B2N = 100;                                // verbs added after the first N, band B2
 const N = 300;
 const PERS = ['je', 'tu', 'il', 'nous', 'vous', 'ils'];
 const MUST = ['être', 'avoir', 'aller', 'faire', 'dire', 'pouvoir', 'vouloir', 'savoir', 'voir', 'venir', 'prendre', 'mettre', 'devoir', 'falloir', 'parler', 'manger', 'commencer', 'finir',
@@ -75,6 +77,14 @@ function reForms(inf) {
   const subj = { je: st + 'e', tu: st + 'es', il: st + 'e', nous: st + 'ions', vous: st + 'iez', ils: st + 'ent' };
   return { pres, imp, fut: fu, cond: co, subj, imper: { tu: pres.tu, nous: pres.nous, vous: pres.vous }, pp: st + 'u', ppr: st + 'ant' };
 }
+/* passé simple of the regular groups, to check the table against */
+function psRule(inf, g) {
+  const E = (st, e) => { const o = {}; PERS.forEach((p, i) => { o[p] = st + e[i]; }); return o; };
+  if (/er$/.test(inf) && !/^(aller|envoyer|renvoyer)$/.test(inf)) { const st = inf.slice(0, -2), o = E(st, ['ai', 'as', 'a', 'âmes', 'âtes', 'èrent']); ['je', 'tu', 'il'].forEach((p, i) => { o[p] = stemPlus(st, ['ai', 'as', 'a'][i]); }); o.nous = stemPlus(st, 'âmes'); o.vous = stemPlus(st, 'âtes'); return o; }
+  if (/ir$/.test(inf) && g.pres && g.pres.nous && /issons$/.test(g.pres.nous) && !/^(haïr|fleurir|maudire)$/.test(inf)) { return E(inf.slice(0, -2), ['is', 'is', 'it', 'îmes', 'îtes', 'irent']); }
+  if (/(end|ond|erd|ord)re$/.test(inf) && !/prendre$/.test(inf)) return E(inf.slice(0, -2), ['is', 'is', 'it', 'îmes', 'îtes', 'irent']);
+  return null;
+}
 /* the rule conjugator for a verb whose group the table confirms, else null */
 function ruleFor(inf, g) {
   if (/er$/.test(inf) && !/^(aller|envoyer|renvoyer)$/.test(inf)) return erForms(inf);
@@ -128,7 +138,7 @@ function table(e, pron) {
     if (has(f, 'third-person')) return sg ? 'il' : pl ? 'ils' : null;
     return null;
   };
-  const t = { pres: {}, imp: {}, fut: {}, cond: {}, subj: {}, imper: {} };
+  const t = { pres: {}, imp: {}, fut: {}, cond: {}, subj: {}, si: {}, imper: {} };
   for (const f of cf) {
     const p = per(f); const v = clean(f[0], pron);
     const tg = TAGS(f);
@@ -137,7 +147,7 @@ function table(e, pron) {
     if (tg.includes('perfect') || tg.includes('pluperfect') || tg.includes('anterior')) continue;
     let tense = null;
     if (tg.includes('imperative')) { tense = 'imper'; }
-    else if (tg.includes('subjunctive')) { tense = tg.includes('imperfect') ? null : 'subj'; }
+    else if (tg.includes('subjunctive')) { tense = tg.includes('imperfect') ? 'si' : 'subj'; }
     else if (tg.includes('indicative')) tense = tg.includes('imperfect') ? 'imp' : tg.includes('future') ? 'fut' : tg.includes('present') ? 'pres' : null;
     else if (tg.includes('conditional')) tense = 'cond';
     if (!tense) continue;
@@ -181,12 +191,17 @@ const setPath = (g, k, v) => { const [a, b] = k.split('.'); if (b) { g[a] = g[a]
 function build() {
   const I = K.load();
   const sc = scores(I);
-  const pronSrc = AUX.pron;
+  const pronSrc = Object.assign({}, AUX.pron, AUX.pron2 || {});
   const ranked = Object.entries(sc).sort((a, b) => b[1] - a[1]).map(a => a[0]).filter(v => !DROP.has(v) && !/[\s']/.test(v) && !(v in pronSrc));
   const chosen = new Set(MUST);
   for (const v of ranked) { if (chosen.size >= N) break; chosen.add(v); }
+  const first = new Set(chosen), b2 = new Set((fix.b2force || []).filter(v => !first.has(v)));   // B2: the chosen few, then the commonest not yet taken
+  const b2drop = new Set(fix.b2drop || []);
+  for (const v of ranked) { if (b2.size >= B2N) break; if (!first.has(v) && !b2drop.has(v)) b2.add(v); }
+  b2.forEach(v => chosen.add(v));
   const sortKey = v => sc[v] || sc[pronSrc[v]] * 0.4 || 0;
-  const order = [...chosen].sort((a, b) => sortKey(b) - sortKey(a));
+  const byKey = (a, b) => sortKey(b) - sortKey(a);
+  const order = [...first].sort(byKey).concat([...b2].sort(byKey));
   const out = [], problems = [], settled = [], unsettled = [];
   for (const inf of order) {
     const src = pronSrc[inf] || inf, pron = inf in pronSrc;
@@ -194,12 +209,14 @@ function build() {
     const es = (I[src] || []).filter(x => x.pos === 'verb' && x.cf && x.cf.some(f => TAGS(f).includes('infinitive')));
     if (!es.length) { problems.push(inf + ': not in kaikki'); continue; }
     const e = es[0];
-    const g = table(e, srcPron);
+    const stripC = srcPron || pron, g = table(e, stripC);
+    // passé simple (kaikki "historic" forms, not in the index): for reading only
+    g.ps = {}; if (PS && PS[src]) PERS.forEach(p => { const w = clean(PS[src][p], stripC); if (w) g.ps[p] = w; });
     const base = pron ? (srcPron ? src.replace(/^(se |s')/, '') : src) : inf;
     const F = (fix.set || {})[inf] || {}, OK = (fix.ok || {})[inf] || [];
     const RW = (fix.rule || {})[inf] || (/é([^aeiouy]|[^aeiouy][lr])er$/.test(base) ? ['fut', 'cond'] : []);   // the traditional é in répéterai, not Wiktionary's répèterai
     const defective = inf === 'falloir' || inf === 'pleuvoir';
-    const rule = ruleFor(base, g);
+    const rule = ruleFor(base, g), psr = psRule(base, g);
     const cons = consistency(g, base);
     const check = (k, want, label) => {
       const got = getPath(g, k);
@@ -213,7 +230,13 @@ function build() {
       PERS.forEach(p => ['pres', 'imp', 'fut', 'cond', 'subj'].forEach(t => check(t + '.' + p, rule[t][p], 'rule')));
       ['tu', 'nous', 'vous'].forEach(p => check('imper.' + p, rule.imper[p], 'rule'));
       check('pp', rule.pp, 'rule'); check('ppr', rule.ppr, 'rule');
+      if (psr) PERS.forEach(p => check('ps.' + p, psr[p], 'rule'));
     } else Object.keys(cons).forEach(k => check(k, cons[k], 'consistency'));
+    if (g.ps.tu && g.si) {                         // imparfait du subjonctif: the tu form of the passé simple, then -se, -ses, -t, -sions, -siez, -sent
+      const t = g.ps.tu, circ = { a: 'â', e: 'ê', i: 'î', o: 'ô', u: 'û' };
+      const c = { je: t + 'se', tu: t + 'ses', il: t.replace(/s$/, '').replace(/([aeiou])([^aeiou]*)$/, (m, v, r) => circ[v] + r) + 't', nous: t + 'sions', vous: t + 'siez', ils: t + 'sent' };
+      PERS.forEach(p => check('si.' + p, c[p], 'ps'));
+    }
     // fix.rule { verb: ["fut", "cond"] }: the rule wins for these tenses or fields (the traditional é in répéterai)
     if (rule) RW.forEach(t => { const keys = t.includes('.') ? [t] : t === 'pp' || t === 'ppr' ? [t] : PERS.map(p => t + '.' + p); keys.forEach(k => { const w = getPath(rule, k); if (w) setPath(g, k, w); }); });
     Object.keys(F).forEach(k => setPath(g, k, F[k]));
@@ -229,11 +252,13 @@ function build() {
     if (pron) v.pron = 1;
     if (defective) v.def = 1;
     const f = { pres: g.pres, imp: g.imp, fut: g.fut, cond: g.cond, subj: g.subj, imper: g.imper || undefined, pp: g.pp, ppr: g.ppr || null, inf };
-    if (defective) { ['pres', 'imp', 'fut', 'cond', 'subj'].forEach(t => { f[t] = f[t].il ? { il: f[t].il } : {}; Object.keys(f[t]).length || delete f[t]; }); f.imper = undefined; delete f.imper; }
+    if (Object.keys(g.ps).length) f.ps = g.ps;
+    if (g.si && Object.keys(g.si).length) f.si = g.si;
+    if (defective) { ['pres', 'imp', 'fut', 'cond', 'subj'].forEach(t => { f[t] = f[t].il ? { il: f[t].il } : {}; Object.keys(f[t]).length || delete f[t]; }); f.imper = undefined; delete f.imper; ['ps', 'si'].forEach(t => { if (f[t]) { if (f[t].il) f[t] = { il: f[t].il }; else delete f[t]; } }); }
     v.f = f;
     out.push(v);
   }
-  out.forEach((v, i) => { v.r = i + 1; v.b = i < 90 ? 'A1' : i < 200 ? 'A2' : 'B1'; });
+  out.forEach((v, i) => { v.r = i + 1; v.b = i < 90 ? 'A1' : i < 200 ? 'A2' : b2.has(v.v) ? 'B2' : 'B1'; });
   return { out, problems, settled, unsettled, sc };
 }
 
@@ -245,10 +270,11 @@ if (require.main === module) {
   if (report) settled.forEach(p => console.log('  settled ' + p));
   const head = `/* ============================================================================
  * VERBS: GENERATED by tools/fr/build-verbs.js. Do not edit.
- * ${out.length} verbs, commonest first. { v, en, r, b, aux ('a' | 'e' | 'ae'), pron?, def?, f: { pres, imp, fut, cond, subj, imper, pp, ppr, inf } }.
+ * ${out.length} verbs, commonest first. { v, en, r, b, aux ('a' | 'e' | 'ae'), pron?, def?, f: { pres, imp, fut, cond, subj, imper, pp, ppr, inf, ps, si } }.
  * Forms: English Wiktionary conjugation tables via kaikki.org (CC BY-SA 4.0),
  * cross-checked with a rule conjugator and hand overrides (tools/fr/src/verb-fix.json).
  * Order: hermitdave FrequencyWords fr 2018, OpenSubtitles (CC BY-SA 4.0).
+ * ps (passé simple) and si (imparfait du subjonctif) are for reading only; the phone app does not use them.
  * Pronominal verbs (pron) are stored without the pronoun: se lever has lève, not me lève.
  * Defective verbs (def: falloir, pleuvoir) have only the il forms.
  * This table is shared under CC BY-SA 4.0.

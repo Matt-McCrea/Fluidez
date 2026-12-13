@@ -1,0 +1,945 @@
+{
+  "id": "a2-07",
+  "band": "A2",
+  "n": 7,
+  "title": "The town where I live",
+  "goal": "Describe your town and your home with qui, que and où, put one part of a sentence first with c'est ... que, and hear words that run together.",
+  "canDo": [
+    "join two sentences with qui, que and où",
+    "say it's Lucien I'm looking for and it was in 1973 that it started",
+    "read a small ad for a flat and ask about the rent",
+    "describe your quarter, your home and its furniture",
+    "hear the four links that are always made and words that run together"
+  ],
+  "lessons": [
+    {
+      "id": "a2-07-l1",
+      "title": "The street where I was born: qui, que, où",
+      "canDo": "join two sentences: la femme qui habite ici, la maison que j'ai achetée, la ville où je suis né",
+      "intro": "Qui, que and où join a sentence to a noun. Qui is the subject of the verb after it, que is the object, and où is for places and times.",
+      "words": [
+        { "x": "un quartier", "en": "a quarter, a neighbourhood" },
+        { "x": "le centre-ville", "en": "the town centre" },
+        { "x": "une rue piétonne", "en": "a pedestrian street" },
+        { "x": "un trottoir", "en": "a pavement" },
+        { "x": "un carrefour", "en": "a crossroads" },
+        { "x": "un feu / des feux", "en": "a traffic light" },
+        { "x": "un parking", "en": "a car park" },
+        { "x": "une mairie", "en": "a town hall" },
+        { "x": "une bibliothèque", "en": "a library" },
+        { "x": "une piscine", "en": "a swimming pool" },
+        { "x": "un stade", "en": "a stadium" },
+        { "x": "un parc", "en": "a park" },
+        { "x": "une église", "en": "a church" },
+        { "x": "un habitant / une habitante", "en": "an inhabitant" },
+        { "x": "la banlieue", "en": "the suburbs" },
+        { "x": "reconnaître", "en": "to recognise" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Who, which, that, where" },
+        { "t": "table", "head": ["Word", "When", "Example", "In English"], "rows": [
+          ["qui", "a verb follows", "la femme qui habite ici", "the woman who lives here"],
+          ["qui", "a verb follows", "le tram qui passe devant la gare", "the tram that goes past the station"],
+          ["que, qu'", "a subject follows", "la maison que Lucien a achetée", "the house (that) Lucien bought"],
+          ["que, qu'", "a subject follows", "le quartier qu'elle préfère", "the quarter she prefers"],
+          ["où", "a place", "la ville où je suis né", "the town where I was born"],
+          ["où", "a time", "le jour où il est parti", "the day (when) he left"]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "English often drops who, which or that: the man I saw. French never drops <i>que</i>: <i>l'homme que j'ai vu</i>. <i>Que</i> becomes <i>qu'</i> before a vowel; <i>qui</i> never does: <i>l'ami qui est venu</i>." },
+        { "t": "h", "text": "Qui or que?" },
+        { "t": "p", "html": "Look at what comes after it. A verb, perhaps with <i>ne</i> or a pronoun in front (<i>qui habite, qui ne parle pas, qui m'a vu</i>): <i>qui</i>. A subject (je, tu, il, Lucien, les gens): <i>que</i>." },
+        { "t": "list", "items": [
+          "<i>la rue qui monte à la Citadelle</i>: the street that goes up to the Citadelle",
+          "<i>la rue que je prends tous les jours</i>: the street I take every day",
+          "<i>les gens qui habitent ici</i>: the people who live here",
+          "<i>les gens que je connais</i>: the people I know"
+        ] },
+        { "t": "p", "html": "After <i>qui</i>, the verb agrees with the noun before it: <i>c'est moi qui suis en retard, c'est nous qui avons la clé</i>. After <i>que</i> + <i>avoir</i>, the past participle agrees in writing with that noun: <i>la maison que j'ai achetée</i>." },
+        { "t": "h", "text": "Three verbs" },
+        { "t": "table", "head": ["Person", "reconnaître", "détruire", "protéger"], "rows": [
+          ["je", "reconnais", "détruis", "protège"],
+          ["tu", "reconnais", "détruis", "protèges"],
+          ["il, elle, on", "reconnaît", "détruit", "protège"],
+          ["nous", "reconnaissons", "détruisons", "protégeons"],
+          ["vous", "reconnaissez", "détruisez", "protégez"],
+          ["ils, elles", "reconnaissent", "détruisent", "protègent"],
+          ["perfect", "j'ai reconnu", "j'ai détruit", "j'ai protégé"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Protéger</i> and <i>diriger</i> (to run, manage) keep e before o: <i>nous protégeons, nous dirigeons</i>." },
+        { "t": "ex", "items": [
+          { "x": "C'est la ville où je suis née.", "en": "It's the town where I was born." },
+          { "x": "Le tram qui passe devant la mairie va à la gare Viotte.", "en": "The tram that goes past the town hall goes to the gare Viotte." },
+          { "x": "La bibliothèque que je préfère est au centre-ville.", "en": "The library I like best is in the town centre." },
+          { "x": "Tu reconnais la rue où ils habitaient ?", "en": "Do you recognise the street where they lived?" },
+          { "x": "Les habitants veulent protéger le vieux parc.", "en": "The inhabitants want to protect the old park." },
+          { "x": "Le jour où il est parti, il pleuvait.", "en": "The day he left, it was raining." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>L'homme j'ai vu</i> is wrong: French never drops <i>que</i>. <i>L'homme que j'ai vu.</i><br><i>L'ami qu'est venu</i> is wrong: <i>qui</i> never becomes <i>qu'</i>. <i>L'ami qui est venu.</i><br><i>Le jour que il est parti</i> is wrong: for a time, <i>où</i>. <i>Le jour où il est parti.</i>" }
+      ],
+      "rules": [
+        "qui + verb: la femme qui habite ici",
+        "que + subject: la maison que Lucien a achetée. Never dropped.",
+        "où for places and times: la ville où je suis né, le jour où il est parti",
+        "qui never becomes qu'. que becomes qu' before a vowel",
+        "c'est moi qui suis, c'est nous qui avons"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "C'est le quartier ___ je préfère.", "options": ["qui", "que", "où"], "answer": 1, "why": "A subject follows (je): que." },
+            { "q": "La femme ___ habite au coin de la rue est médecin.", "options": ["qui", "que", "où"], "answer": 0, "why": "A verb follows (habite): qui." },
+            { "q": "La ville ___ Leïla est née s'appelle Constantine.", "options": ["que", "qui", "où"], "answer": 2, "why": "A place: où." },
+            { "q": "Le jour ___ je suis arrivée, il neigeait.", "options": ["que", "où", "qui"], "answer": 1, "why": "A time: où." },
+            { "q": "C'est moi qui ___ la clé.", "options": ["a", "ai", "as"], "answer": 1, "why": "After qui, the verb agrees with moi: j'ai." },
+            { "q": "Who saw whom?", "x": "C'est l'homme que Samia a vu au marché.", "options": ["Samia saw the man.", "The man saw Samia.", "They saw each other."], "answer": 0, "why": "Que: Samia is the subject, the man is the object." },
+            { "q": "Who called?", "x": "Le garçon qui a appelé Lucien est mon fils.", "options": ["Lucien", "My son", "Me"], "answer": 1, "why": "Qui a appelé: the boy called." },
+            { "q": "What is true?", "x": "Je ne reconnais pas la rue où j'habitais.", "options": ["She lived in that street before.", "She has never lived there.", "She lives there now."], "answer": 0, "why": "Où j'habitais = where I used to live." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "qui, que, qu' or où",
+          "help": "Write qui, que, qu' or où.",
+          "items": [
+            { "q": "Le tram ___ passe devant la mairie va à Planoise.", "x": "qui", "en": "The tram that goes past the town hall goes to Planoise.", "why": "A verb follows: qui." },
+            { "q": "C'est la piscine ___ je vais le mercredi.", "x": "où", "en": "It's the pool where I go on Wednesdays.", "why": "A place: où." },
+            { "q": "La bibliothèque ___ elle préfère est près du stade.", "x": "qu'", "en": "The library she likes best is near the stadium.", "why": "A subject follows, and a vowel: qu'." },
+            { "q": "Les habitants ___ j'ai rencontrés sont très sympas.", "x": "que", "en": "The inhabitants I met are very nice.", "why": "A subject follows: que." },
+            { "q": "Le parc ___ est au bord du Doubs est très beau.", "x": "qui", "en": "The park that is by the Doubs is very beautiful.", "why": "A verb follows: qui." },
+            { "q": "L'année ___ ils sont arrivés, il faisait très froid.", "x": "où", "en": "The year they arrived, it was very cold.", "why": "A time: où." },
+            { "q": "C'est l'église ___ on voit de la Citadelle.", "x": "qu'", "en": "It's the church you can see from the Citadelle.", "why": "A subject follows (on), and a vowel: qu'." },
+            { "q": "J'habite dans une rue ___ n'a pas de trottoir.", "x": "qui", "en": "I live in a street that has no pavement.", "why": "No subject follows, only ne and the verb: qui." },
+            { "q": "Le carrefour ___ il y a un feu est dangereux.", "x": "où", "en": "The crossroads where there's a traffic light is dangerous.", "why": "A place: où." },
+            { "q": "Les gens ___ tu vois là-bas habitent en banlieue.", "x": "que", "en": "The people you can see over there live in the suburbs.", "why": "A subject follows: que." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The town where I was born is very small.", "x": "La ville où je suis né est très petite.", "alts": ["La ville où je suis née est très petite."], "why": "A place: où." },
+            { "en": "The woman I saw is a doctor.", "x": "La femme que j'ai vue est médecin.", "alts": ["La femme que j'ai vu est médecin."], "why": "French never drops que. A job without an article." },
+            { "en": "The tram that goes to the station is full.", "x": "Le tram qui va à la gare est plein.", "why": "A verb follows: qui." },
+            { "en": "It's the quarter I prefer.", "x": "C'est le quartier que je préfère.", "why": "A subject follows: que." },
+            { "en": "Do you recognise the church? (to a friend)", "x": "Tu reconnais l'église ?", "alts": ["Est-ce que tu reconnais l'église ?", "Reconnais-tu l'église ?"], "why": "Reconnaître: tu reconnais." },
+            { "en": "I remember the day he left.", "x": "Je me rappelle le jour où il est parti.", "alts": ["Je me souviens du jour où il est parti."], "why": "A time: le jour où." },
+            { "en": "The people who live here are very kind.", "x": "Les gens qui habitent ici sont très gentils.", "alts": ["Les gens qui vivent ici sont très gentils."], "why": "A verb follows: qui, and habitent agrees with les gens." },
+            { "en": "I'm the one who has the key.", "x": "C'est moi qui ai la clé.", "why": "After qui, the verb agrees with moi." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "Here is the library where I work.", "x": "Voici la bibliothèque où je travaille.", "chips": ["voici", "la", "bibliothèque", "où", "je", "travaille"] },
+            { "en": "The house Lucien bought is old.", "x": "La maison que Lucien a achetée est vieille.", "chips": ["la", "maison", "que", "Lucien", "a", "achetée", "est", "vieille"] },
+            { "en": "The street that goes up to the Citadelle is very long.", "x": "La rue qui monte à la Citadelle est très longue.", "chips": ["la", "rue", "qui", "monte", "à", "la", "Citadelle", "est", "très", "longue"] },
+            { "en": "They destroyed the old stadium.", "x": "Ils ont détruit le vieux stade.", "chips": ["ils", "ont", "détruit", "le", "vieux", "stade"] },
+            { "en": "It's the café where we met.", "x": "C'est le café où nous nous sommes rencontrés.", "chips": ["c'est", "le", "café", "où", "nous", "nous", "sommes", "rencontrés"] },
+            { "en": "We protect the trees of the park.", "x": "Nous protégeons les arbres du parc.", "chips": ["nous", "protégeons", "les", "arbres", "du", "parc"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe the street or the town where you were born or where you live now: a place you like, a person who lives there, and the day you arrived or left.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "qui, que or où", "type": "regex", "pattern": "\\bqui\\b|\\bque\\b|\\bqu['’]|\\boù\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Je suis né à Bristol, dans une rue qui monte vers le port. Il y a un petit café que j'aime beaucoup. Ma tante, qui habite toujours là, connaît tout le monde. Le jour où je suis parti, il pleuvait, bien sûr !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07-l2",
+      "title": "It's here that: c'est ... que, and housing",
+      "canDo": "say it's Lucien who has the key, it's here that they lived, and read a small ad for a flat",
+      "intro": "To put one part of a sentence first, French uses c'est ... qui for the subject and c'est ... que for anything else. English often does it with the voice.",
+      "words": [
+        { "x": "un loyer", "en": "a rent" },
+        { "x": "un / une propriétaire", "en": "an owner, a landlord" },
+        { "x": "un / une locataire", "en": "a tenant" },
+        { "x": "louer", "en": "to rent, to let" },
+        { "x": "une location", "en": "renting, a rental" },
+        { "x": "un deux-pièces", "en": "a two-room flat" },
+        { "x": "meublé / meublée", "en": "furnished" },
+        { "x": "un balcon", "en": "a balcony" },
+        { "x": "un ascenseur", "en": "a lift" },
+        { "x": "le chauffage", "en": "the heating" },
+        { "x": "les charges (f)", "en": "service charges" },
+        { "x": "un mètre carré", "en": "a square metre" },
+        { "x": "une annonce", "en": "an advert, an announcement" },
+        { "x": "tenir", "en": "to hold, to run (a shop)" },
+        { "x": "appartenir à", "en": "to belong to" },
+        { "x": "un endroit", "en": "a place" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Putting one part first" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["C'est Lucien qui a la clé.", "It's Lucien who has the key."],
+          ["C'est Lucien que je cherche.", "It's Lucien I'm looking for."],
+          ["C'est en 1973 que tout a commencé.", "It was in 1973 that it all began."],
+          ["C'est ici qu'ils habitaient.", "This is where they lived."],
+          ["C'est à Leïla que j'ai écrit.", "It was Leïla I wrote to."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>C'est ... qui</i> when a verb follows, <i>c'est ... que</i> when a subject follows. <i>C'est</i> usually stays in the present, even about the past (<i>c'était</i> is also right). With a plural, people say <i>c'est eux qui</i>; in writing, <i>ce sont eux qui</i>." },
+        { "t": "h", "text": "tenir and appartenir" },
+        { "t": "table", "head": ["Person", "tenir", "appartenir"], "rows": [
+          ["je", "tiens", "appartiens"],
+          ["tu", "tiens", "appartiens"],
+          ["il, elle, on", "tient", "appartient"],
+          ["nous", "tenons", "appartenons"],
+          ["vous", "tenez", "appartenez"],
+          ["ils, elles", "tiennent", "appartiennent"],
+          ["perfect", "j'ai tenu", "j'ai appartenu"]
+        ], "targetCols": [1, 2] },
+        { "t": "list", "items": [
+          "<i>tenir un magasin</i>: to run a shop",
+          "<i>Tiens ! Tenez !</i>: Here you are. (tu, vous)",
+          "<i>La maison appartient à Lucien.</i>: The house belongs to Lucien.",
+          "<i>À qui appartient ce vélo ?</i>: Who does this bike belong to?"
+        ] },
+        { "t": "h", "text": "Flats and rents" },
+        { "t": "list", "items": [
+          "<i>un appartement de trois pièces, un deux-pièces</i>: a three-room flat, a two-room flat",
+          "<i>au deuxième étage, avec ascenseur</i>: on the second floor, with a lift",
+          "<i>Le loyer est de 600 euros par mois, charges comprises.</i>: The rent is 600 euros a month, service charges included.",
+          "<i>meublé, libre le 1er août</i>: furnished, available on 1 August",
+          "<i>2 p., 45 m², chauff. coll.</i>: in small ads, deux pièces, 45 mètres carrés, chauffage collectif (shared heating)"
+        ] },
+        { "t": "p", "html": "<i>Une pièce</i> is any main room: a <i>deux-pièces</i> has a living room and a bedroom, plus a kitchen and a bathroom. <i>Une location</i> is a rental. A place is <i>un endroit</i>." },
+        { "t": "ex", "items": [
+          { "x": "C'est Jeanne qui tient le magasin avec Lucien.", "en": "It's Jeanne who runs the shop with Lucien." },
+          { "x": "C'est ici que nous habitions quand j'étais petit.", "en": "This is where we lived when I was little." },
+          { "x": "La propriétaire loue un deux-pièces meublé au centre-ville.", "en": "The landlady is letting a furnished two-room flat in the town centre." },
+          { "x": "Ce vélo appartient à la locataire du troisième.", "en": "This bike belongs to the tenant on the third floor." },
+          { "x": "Le loyer est de 520 euros, charges comprises.", "en": "The rent is 520 euros, service charges included." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>C'est Lucien qui je cherche</i> is wrong: a subject follows, so <i>que</i>. <i>C'est Lucien que je cherche.</i><br><i>La maison appartient Lucien</i> is wrong: <i>La maison appartient à Lucien.</i><br><i>Ils tienent</i> is wrong: <i>Ils tiennent.</i>" }
+      ],
+      "rules": [
+        "c'est ... qui + verb: c'est Lucien qui a la clé",
+        "c'est ... que + subject: c'est ici qu'ils habitaient",
+        "tenir: je tiens, nous tenons, ils tiennent, j'ai tenu",
+        "appartenir à: la maison appartient à Lucien",
+        "une location = a rental. un endroit = a place"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "C'est Samia ___ a trouvé l'appartement.", "options": ["qui", "que", "qu'"], "answer": 0, "why": "A verb follows: qui." },
+            { "q": "C'est à Morteau ___ il veut aller.", "options": ["qui", "qu'", "où"], "answer": 1, "why": "C'est ... que, and a vowel follows: qu'." },
+            { "q": "C'est nous qui ___ la clé.", "options": ["avons", "ont", "a"], "answer": 0, "why": "After qui, the verb agrees with nous." },
+            { "q": "Ce vélo appartient ___ ma voisine.", "options": ["de", "à", "pour"], "answer": 1, "why": "Appartenir à." },
+            { "q": "When is Leïla moving?", "x": "C'est en juillet que Leïla déménage.", "options": ["In June", "In July", "In August"], "answer": 1, "why": "C'est en juillet que = it's in July that." },
+            { "q": "Who phoned?", "x": "C'est Karim qui a téléphoné, pas Samia.", "options": ["Samia", "Karim", "Both of them"], "answer": 1, "why": "C'est Karim qui = it's Karim who." },
+            { "q": "How much will you pay each month?", "x": "Loyer : 650 €, charges comprises.", "options": ["650 euros in all", "650 euros plus charges", "650 euros for the charges"], "answer": 0, "why": "Charges comprises = service charges included." },
+            { "q": "You hand a friend her keys. What do you say?", "options": ["Tiens, tes clés.", "Tient, tes clés.", "Tenez, tes clés."], "answer": 0, "why": "Tiens to a friend: tu. Tenez goes with votre." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "c'est ... qui, c'est ... que, tenir, appartenir",
+          "help": "Write qui, que or qu', or the verb in brackets in the present.",
+          "items": [
+            { "q": "C'est Théo ___ a réparé l'horloge.", "x": "qui", "en": "It was Théo who repaired the clock.", "why": "A verb follows: qui." },
+            { "q": "C'est en 1965 ___ Leïla est arrivée à Besançon.", "x": "que", "en": "It was in 1965 that Leïla came to Besançon.", "why": "A subject follows: que." },
+            { "q": "C'est ici ___ ils habitaient.", "x": "qu'", "en": "This is where they lived.", "why": "A subject follows, and a vowel: qu'." },
+            { "q": "C'est toi ___ as les clés ?", "x": "qui", "en": "Are you the one who has the keys?", "why": "A verb follows: qui." },
+            { "q": "Mes parents ___ un petit hôtel à Dole. (tenir)", "x": "tiennent", "en": "My parents run a small hotel in Dole.", "why": "Ils tiennent: two n." },
+            { "q": "Ces livres ___ à Claire. (appartenir)", "x": "appartiennent", "en": "These books belong to Claire.", "why": "Ils appartiennent: two n." },
+            { "q": "Nous ___ ce café depuis dix ans. (tenir)", "x": "tenons", "en": "We've run this café for ten years.", "why": "Nous tenons: one n." },
+            { "q": "C'est la propriétaire ___ je dois appeler.", "x": "que", "en": "It's the landlady I have to call.", "why": "A subject follows: que." },
+            { "q": "À qui ___ ce parapluie ? (appartenir)", "x": "appartient", "en": "Who does this umbrella belong to?", "why": "Il appartient." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "It's Lucien who has the key.", "x": "C'est Lucien qui a la clé.", "why": "C'est ... qui + verb." },
+            { "en": "This is where they lived.", "x": "C'est ici qu'ils habitaient.", "alts": ["C'est ici qu'elles habitaient.", "C'est là qu'ils habitaient.", "C'est ici qu'ils vivaient."], "why": "C'est ici que + subject." },
+            { "en": "It was in 1973 that it all began.", "x": "C'est en 1973 que tout a commencé.", "alts": ["C'était en 1973 que tout a commencé."], "why": "C'est ... que, with c'est in the present." },
+            { "en": "Who does this flat belong to?", "x": "À qui appartient cet appartement ?", "alts": ["Cet appartement appartient à qui ?", "Cet appartement est à qui ?", "C'est à qui, cet appartement ?"], "why": "Appartenir à." },
+            { "en": "The rent is 600 euros a month.", "x": "Le loyer est de 600 euros par mois.", "alts": ["Le loyer est de six cents euros par mois.", "Le loyer est de 600 € par mois.", "Le loyer fait 600 euros par mois."], "why": "Le loyer est de ..." },
+            { "en": "Is the flat furnished? (formal)", "x": "L'appartement est meublé ?", "alts": ["Est-ce que l'appartement est meublé ?", "L'appartement est-il meublé ?"], "why": "Meublé = furnished." },
+            { "en": "My aunt runs a shop.", "x": "Ma tante tient un magasin.", "alts": ["Ma tante tient une boutique."], "why": "Tenir un magasin = to run a shop." },
+            { "en": "It's a beautiful place.", "x": "C'est un bel endroit.", "alts": ["C'est un très bel endroit.", "C'est un endroit très beau.", "C'est un joli endroit."], "why": "Un endroit = a place. Bel before a vowel." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "un loyer", "en": "a rent" },
+            { "x": "un locataire", "en": "a tenant" },
+            { "x": "un propriétaire", "en": "a landlord" },
+            { "x": "meublé", "en": "furnished" },
+            { "x": "un ascenseur", "en": "a lift" },
+            { "x": "les charges", "en": "service charges" },
+            { "x": "un balcon", "en": "a balcony" },
+            { "x": "le chauffage", "en": "the heating" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe where you live: the kind of home, the floor, how many rooms, and who does what at home (c'est moi qui ...).",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "c'est ... qui or c'est ... que", "type": "regex", "pattern": "c['’]est [^.!?]*\\b(qui|que|qu['’])", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "J'habite dans un trois-pièces au quatrième étage, sans ascenseur. Le loyer est de 700 euros par mois. Chez nous, c'est moi qui fais la cuisine, et c'est mon mari qui fait le ménage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07-l3",
+      "title": "Four links always made, and furniture",
+      "canDo": "hear words that run together, and talk about furniture",
+      "intro": "Spoken French runs the words of a group together. This lesson shows the links that are always made, and where there is no link.",
+      "words": [
+        { "x": "un meuble", "en": "a piece of furniture" },
+        { "x": "un canapé", "en": "a sofa" },
+        { "x": "un fauteuil", "en": "an armchair" },
+        { "x": "une étagère", "en": "a shelf" },
+        { "x": "une armoire", "en": "a wardrobe" },
+        { "x": "une commode", "en": "a chest of drawers" },
+        { "x": "un frigo", "en": "a fridge" },
+        { "x": "une machine à laver", "en": "a washing machine" },
+        { "x": "un évier", "en": "a sink" },
+        { "x": "une baignoire", "en": "a bath (tub)" },
+        { "x": "un coussin", "en": "a cushion" },
+        { "x": "une couverture", "en": "a blanket" },
+        { "x": "bouger", "en": "to move" },
+        { "x": "installer", "en": "to put in, set up" },
+        { "x": "vider", "en": "to empty" },
+        { "x": "créer", "en": "to create" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Running together" },
+        { "t": "p", "html": "A consonant that is always said at the end of a word moves on to the vowel that starts the next one: <i>une amie</i> sounds like u-na-mie. The same in <i>avec elle, il arrive, cette année, quatre heures</i>." },
+        { "t": "h", "text": "Links always made" },
+        { "t": "p", "html": "A silent consonant at the end of a word is said before a vowel, and it starts the next syllable (liaison). S and x are said z." },
+        { "t": "table", "head": ["Where", "Examples", "You hear"], "rows": [
+          ["1 a determiner and its noun", "les amis, un enfant, mes enfants, deux heures, trois ans", "z, n, z, z, z"],
+          ["2 a pronoun and its verb, and y and en", "ils ont, nous avons, vous êtes, on y va, ils en veulent", "z, z, z, n, z"],
+          ["3 a verb and the pronoun after it", "vas-y, prends-en, dit-il, ont-ils", "z, z, t, t"],
+          ["4 fixed groups", "de plus en plus, tout à fait, de temps en temps, les États-Unis", "z, t, z, z"]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "In <i>un grand ami</i> the d is said t. In <i>c'est un</i> and <i>quand il</i> you hear t." },
+        { "t": "h", "text": "No link" },
+        { "t": "list", "items": [
+          "after <i>et</i>: <i>et elle</i> (no t)",
+          "before some words in h: <i>les héros, les haricots</i> (no z)",
+          "after a singular noun: <i>un enfant adorable</i> (no t)"
+        ] },
+        { "t": "p", "html": "Some pairs sound the same: <i>qui est</i> and <i>qu'il est</i>, <i>qu'elle</i> and <i>quel</i>. The rest of the sentence tells you which." },
+        { "t": "p", "html": "<i>Bouger</i> (to move) keeps e before o: <i>nous bougeons</i>. <i>Créer</i> has two e's in the past participle: <i>elle a créé</i>." },
+        { "t": "ex", "items": [
+          { "x": "Mes amis ont un grand appartement.", "en": "My friends have a big flat." },
+          { "x": "Des fauteuils ? Ils en veulent deux.", "en": "Armchairs? They want two." },
+          { "x": "On y va de temps en temps.", "en": "We go there from time to time." },
+          { "x": "Nous avons installé une étagère à côté du canapé.", "en": "We've put up a shelf next to the sofa." },
+          { "x": "Ne bouge pas, je vide l'armoire.", "en": "Don't move, I'm emptying the wardrobe." },
+          { "x": "Elle a créé un petit jardin sur son balcon.", "en": "She has made a little garden on her balcony." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Et elle</i> with a t is wrong: there is never a link after <i>et</i>.<br><i>Les héros</i> with z is wrong: no link, or it sounds like <i>les zéros</i>." }
+      ],
+      "rules": [
+        "A said consonant moves on: une amie sounds like u-na-mie",
+        "Always linked: les amis (z), ils ont (z), vas-y (z), tout à fait (t)",
+        "Never linked: after et, before héros, after a singular noun",
+        "qui est and qu'il est sound the same"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "In les amis, what do you hear between les and amis?", "options": ["Nothing: a short break", "A z sound", "An s sound"], "answer": 1, "why": "Liaison: s is said z and starts the next syllable." },
+            { "q": "In un grand ami, what do you hear between grand and ami?", "options": ["A d sound", "A t sound", "Nothing"], "answer": 1, "why": "In a liaison, d is said t." },
+            { "q": "Which group has no link?", "options": ["les enfants", "et elle", "ils ont"], "answer": 1, "why": "Never a link after et." },
+            { "q": "In les héros, what do you hear between les and héros?", "options": ["A z sound", "Nothing", "An s sound"], "answer": 1, "why": "No link before héros." },
+            { "q": "What is the problem?", "x": "Le canapé est trop grand pour le salon.", "options": ["The sofa is too big.", "The armchair is too small.", "The room is empty."], "answer": 0, "why": "Le canapé = the sofa." },
+            { "q": "What did they do?", "x": "On a vidé l'armoire et la commode.", "options": ["They emptied the wardrobe and the chest of drawers.", "They bought a wardrobe.", "They moved the sofa."], "answer": 0, "why": "Vider = to empty." },
+            { "q": "Where is the shelf?", "x": "Elle a installé une étagère à côté de l'évier.", "options": ["Next to the sink", "Under the sink", "In the bathroom"], "answer": 0, "why": "À côté de l'évier = next to the sink." },
+            { "q": "How often do they move the furniture?", "x": "De temps en temps, ils bougent les meubles.", "options": ["Every day", "From time to time", "Never"], "answer": 1, "why": "De temps en temps = from time to time." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Furniture",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "On met les vêtements dans l'___.", "x": "armoire", "en": "You put clothes in the wardrobe.", "why": "Une armoire = a wardrobe." },
+            { "q": "Je lave les assiettes dans l'___.", "x": "évier", "en": "I wash the plates in the sink.", "why": "Un évier = a sink." },
+            { "q": "Il y a du lait dans le ___.", "x": "frigo", "en": "There's milk in the fridge.", "why": "Un frigo = a fridge." },
+            { "q": "Lucien lit dans son ___, près de la fenêtre.", "x": "fauteuil", "en": "Lucien reads in his armchair, by the window.", "why": "Un fauteuil = an armchair." },
+            { "q": "J'ai froid. Tu as une ___ ?", "x": "couverture", "en": "I'm cold. Have you got a blanket?", "why": "Une couverture = a blanket." },
+            { "q": "Les livres sont sur l'___.", "x": "étagère", "en": "The books are on the shelf.", "why": "Une étagère = a shelf." },
+            { "q": "Je prends un bain dans la ___.", "x": "baignoire", "en": "I have a bath in the tub.", "why": "Une baignoire = a bath." },
+            { "q": "Nous avons ___ l'appartement de Leïla en deux jours. (vider)", "x": "vidé", "en": "We emptied Leïla's flat in two days.", "why": "Vider: avons vidé." },
+            { "q": "Elle a ___ un jardin sur son balcon. (créer)", "x": "créé", "en": "She has made a garden on her balcony.", "why": "Créer: créé, with two e's." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Don't move! (to a friend)", "x": "Ne bouge pas !", "alts": ["Ne bouge pas."], "why": "Bouger: ne bouge pas." },
+            { "en": "We cleared out the flat.", "x": "Nous avons vidé l'appartement.", "alts": ["On a vidé l'appartement."], "why": "Vider un appartement." },
+            { "en": "Absolutely.", "x": "Tout à fait.", "why": "Tout à fait, with a t heard." },
+            { "en": "I go there from time to time.", "x": "J'y vais de temps en temps.", "alts": ["De temps en temps, j'y vais."], "why": "De temps en temps, with a z heard." },
+            { "en": "More and more people live in the suburbs.", "x": "De plus en plus de gens habitent en banlieue.", "alts": ["De plus en plus de gens vivent en banlieue."], "why": "De plus en plus de + noun." },
+            { "en": "They want two armchairs.", "x": "Ils veulent deux fauteuils.", "alts": ["Elles veulent deux fauteuils."], "why": "Un fauteuil, des fauteuils." },
+            { "en": "We've put in a washing machine.", "x": "Nous avons installé une machine à laver.", "alts": ["On a installé une machine à laver."], "why": "Installer = to put in." },
+            { "en": "The sofa and the armchair are in the living room.", "x": "Le canapé et le fauteuil sont dans le salon.", "why": "Le canapé, le fauteuil." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "My friends have a big flat.", "x": "Mes amis ont un grand appartement.", "chips": ["mes", "amis", "ont", "un", "grand", "appartement"] },
+            { "en": "They're going there tonight.", "x": "Ils y vont ce soir.", "chips": ["ils", "y", "vont", "ce", "soir"] },
+            { "en": "That's quite true.", "x": "C'est tout à fait vrai.", "chips": ["c'est", "tout", "à", "fait", "vrai"] },
+            { "en": "When he arrives, we'll eat.", "x": "Quand il arrivera, nous mangerons.", "chips": ["quand", "il", "arrivera,", "nous", "mangerons"] },
+            { "en": "She has emptied the chest of drawers.", "x": "Elle a vidé la commode.", "chips": ["elle", "a", "vidé", "la", "commode"] },
+            { "en": "There are cushions on the sofa.", "x": "Il y a des coussins sur le canapé.", "chips": ["il", "y", "a", "des", "coussins", "sur", "le", "canapé"] }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line.",
+          "items": [
+            { "bad": "Il était vingt ans quand il est arrivé.", "x": "Il avait vingt ans quand il est arrivé.", "en": "He was twenty when he arrived.", "why": "Age uses avoir." },
+            { "bad": "Je suis très faim.", "x": "J'ai très faim.", "en": "I'm very hungry.", "why": "Hunger uses avoir: avoir faim." },
+            { "bad": "Elle est très soif après le marché.", "x": "Elle a très soif après le marché.", "en": "She's very thirsty after the market.", "why": "Thirst uses avoir: avoir soif." },
+            { "bad": "Mes sœurs sont parti hier.", "x": "Mes sœurs sont parties hier.", "en": "My sisters left yesterday.", "why": "With être, the participle agrees: parties." },
+            { "bad": "Leïla est arrivé à Besançon en 1965.", "x": "Leïla est arrivée à Besançon en 1965.", "en": "Leïla came to Besançon in 1965.", "why": "With être, the participle agrees: arrivée." },
+            { "bad": "Sa montre ? Il la cachée sous le plancher.", "x": "Sa montre ? Il l'a cachée sous le plancher.", "alts": ["Sa montre ? Il l'a caché sous le plancher."], "en": "His watch? He hid it under the floor.", "why": "L'a = la + a, the helper." },
+            { "bad": "Le colis est la, sur la table.", "x": "Le colis est là, sur la table.", "en": "The parcel is there, on the table.", "why": "Là, with an accent, means there." },
+            { "bad": "Tu vas à la poste ? Oui, je vais.", "x": "Tu vas à la poste ? Oui, j'y vais.", "en": "Are you going to the post office? Yes, I am.", "why": "French keeps y: j'y vais." },
+            { "bad": "Tu es allée à Dole ? Non, je ne suis jamais allée.", "x": "Tu es allée à Dole ? Non, je n'y suis jamais allée.", "en": "Have you been to Dole? No, I've never been.", "why": "French keeps y: je n'y suis jamais allée." },
+            { "bad": "Des fauteuils ? J'ai deux.", "x": "Des fauteuils ? J'en ai deux.", "en": "Armchairs? I've got two.", "why": "With a number, French needs en." },
+            { "bad": "Des coussins ? Il y a trois sur le lit.", "x": "Des coussins ? Il y en a trois sur le lit.", "en": "Cushions? There are three on the bed.", "why": "With a number, French needs en: il y en a." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe your favourite room: the furniture, where things are, and one piece of furniture with a story.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "furniture words", "type": "regex", "pattern": "canap[ée]|fauteuil|[ée]tag[èe]re|armoire|commode|table|lit|chaise|meuble|coussin", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "La pièce que je préfère, c'est le salon. Il y a un grand canapé bleu et une étagère pleine de livres. À côté de la fenêtre, il y a un vieux fauteuil qui appartenait à mon grand-père. Il l'a acheté en 1960 !"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-07-story",
+      "title": "Le fauteuil de Rachid",
+      "band": "A2",
+      "recap": "At the market Marcel, an old man selling cherries, remembered Rachid and Lucien in 1973: the tall one who laughed all the time, and the young watchmaker who never did. After 14 August nobody saw the young one at the meetings any more. Leïla wants to know the truth about that summer, but nobody must ask Lucien. Jeanne knows that Nina has a tin, and she is waiting.",
+      "cast": [
+        ["Leïla", "Samia's grandmother, 84"],
+        ["Samia", "Nina's flatmate, a nurse"],
+        ["Nina", "from Leeds, a guide at the musée du Temps for the summer"],
+        ["Karim", "Nina's colleague, a history teacher"],
+        ["Lucien", "a watchmaker, 74, on the first floor"],
+        ["Jeanne", "a watchmaker, Lucien's old partner"]
+      ],
+      "paras": [
+        [
+          { "x": "En juillet, Leïla quitte Planoise.", "en": "In July Leïla leaves Planoise." },
+          { "x": "Pendant deux jours, Nina, Samia et Karim vident son appartement.", "en": "For two days Nina, Samia and Karim empty her flat." },
+          { "x": "Leïla est assise dans un vieux fauteuil, près de la fenêtre, et c'est elle qui décide.", "en": "Leïla sits in an old armchair by the window, and she is the one who decides." },
+          { "x": "Tout a une histoire, et Leïla la raconte.", "en": "Everything has a story, and Leïla tells it." }
+        ],
+        [
+          { "x": "Grand-mère, ce fauteuil, on le donne ?", "en": "Grandma, this armchair, shall we give it away?", "s": "Samia" },
+          { "x": "Jamais ! C'est Rachid qui l'a acheté, l'année où nous avons quitté la rue du Cadran.", "en": "Never! It was Rachid who bought it, the year we left the rue du Cadran.", "s": "Leïla" },
+          { "x": "Mais il est très vieux !", "en": "But it's very old!", "s": "Samia" },
+          { "x": "Moi aussi, je suis très vieille. Je le garde.", "en": "I'm very old too. I'm keeping it.", "s": "Leïla" }
+        ],
+        [
+          { "x": "La table, vous la donnerez à Karim. C'est là que Rachid faisait ses comptes, le dimanche soir.", "en": "The table, you'll give it to Karim. That's where Rachid did his accounts, on Sunday evenings.", "s": "Leïla" },
+          { "x": "Et l'étagère où il y avait la radio, jetez-la. Elle ne tient plus debout.", "en": "And the shelf where the radio was, throw it away. It won't stand up any more.", "s": "Leïla" },
+          { "x": "Merci, madame Haddad. J'en prendrai soin.", "en": "Thank you, Madame Haddad. I'll take care of it.", "s": "Karim" }
+        ],
+        [
+          { "x": "Le soir, ils l'ont amenée à la maison de retraite.", "en": "In the evening they took her to the care home." },
+          { "x": "Sa chambre donne sur un jardin où il y a un grand tilleul.", "en": "Her room looks out on a garden where there is a big lime tree." },
+          { "x": "La dame qui habite à côté était infirmière avec la mère de Samia.", "en": "The lady who lives next door was a nurse with Samia's mother." },
+          { "x": "Le monde est petit !", "en": "It's a small world!", "s": "Leïla" }
+        ],
+        [
+          { "x": "Quand Nina est rentrée rue du Cadran, Lucien l'attendait dans la cour.", "en": "When Nina came home to the rue du Cadran, Lucien was waiting for her in the courtyard." },
+          { "x": "Jeanne m'a parlé d'une boîte. Je peux la voir ?", "en": "Jeanne told me about a tin. Can I see it?", "s": "Lucien" },
+          { "x": "Nina n'a pas répondu tout de suite. Puis elle est montée avec lui.", "en": "Nina didn't answer at once. Then she went upstairs with him." },
+          { "x": "Elle a ouvert la boîte sur son bureau.", "en": "She opened the tin on her desk." },
+          { "x": "Lucien a pris la photo, et il l'a regardée longtemps. Il n'a rien dit.", "en": "Lucien took the photo, and he looked at it for a long time. He said nothing." },
+          { "x": "Puis il a levé les yeux.", "en": "Then he looked up." },
+          { "x": "C'est toi qui l'as trouvée ?", "en": "Was it you who found it?", "s": "Lucien" },
+          { "x": "Oui.", "en": "Yes.", "s": "Nina" },
+          { "x": "Et c'est elle qui t'a dit où ?", "en": "And was it her who told you where?", "s": "Lucien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "assis / assise", "en": "sitting" },
+        { "x": "décider", "en": "to decide" },
+        { "x": "faire ses comptes", "en": "to do your accounts" },
+        { "x": "tenir debout", "en": "to stand up" },
+        { "x": "prendre soin de", "en": "to take care of" },
+        { "x": "donner sur", "en": "to look out on" },
+        { "x": "un tilleul", "en": "a lime tree" },
+        { "x": "le monde est petit", "en": "it's a small world" },
+        { "x": "tout de suite", "en": "at once" },
+        { "x": "lever les yeux", "en": "to look up" }
+      ],
+      "questions": [
+        { "q": "How long does it take to empty Leïla's flat?", "options": ["One day", "Two days", "A week"], "answer": 1 },
+        { "q": "Why does Leïla keep the armchair?", "options": ["Rachid bought it.", "It's new.", "Samia wants it."], "answer": 0 },
+        { "q": "Who will get the table?", "options": ["Samia", "Karim", "The care home"], "answer": 1 },
+        { "q": "What did Rachid do at that table?", "options": ["His accounts", "Repairs to watches", "His homework"], "answer": 0 },
+        { "q": "Who is Leïla's neighbour at the care home?", "options": ["An old friend from the rue du Cadran", "A nurse who worked with Samia's mother", "Lucien's sister"], "answer": 1 },
+        { "q": "Where is Lucien waiting when Nina comes home?", "options": ["In the shop", "In the courtyard", "On the stairs"], "answer": 1 },
+        { "q": "What does Lucien look at for a long time?", "options": ["The watch", "The leaflet", "The photo"], "answer": 2 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-07-t1",
+      "title": "Petites annonces",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "À louer : deux-pièces meublé, 42 m², centre-ville, 3e étage avec ascenseur.", "en": "To let: furnished two-room flat, 42 square metres, town centre, 3rd floor with lift." },
+          { "x": "Loyer : 590 € charges comprises. Libre le 1er août.", "en": "Rent: 590 euros, service charges included. Available on 1 August." }
+        ],
+        [
+          { "x": "À louer : grand trois-pièces à Planoise, 68 m², 2e étage sans ascenseur, balcon.", "en": "To let: large three-room flat in Planoise, 68 square metres, 2nd floor, no lift, balcony." },
+          { "x": "Loyer : 720 €, plus 80 € de charges. Idéal pour une famille.", "en": "Rent: 720 euros, plus 80 euros service charges. Ideal for a family." }
+        ],
+        [
+          { "x": "Chambre meublée chez une dame qui habite près de la gare Viotte. 300 € par mois.", "en": "Furnished room in the home of a lady who lives near the gare Viotte. 300 euros a month." },
+          { "x": "Je cherche un étudiant ou une étudiante qui fera mes courses le samedi.", "en": "I'm looking for a student who will do my shopping on Saturdays." }
+        ],
+        [
+          { "x": "À vendre : canapé bleu, trois places, en très bon état. 150 €. Je peux le livrer à Besançon.", "en": "For sale: blue sofa, three seats, in very good condition. 150 euros. I can deliver it in Besançon." }
+        ],
+        [
+          { "x": "À vendre : grande armoire ancienne, qui appartenait à ma grand-mère. 200 €. À venir chercher sur place.", "en": "For sale: large old wardrobe, which belonged to my grandmother. 200 euros. Buyer collects." }
+        ],
+        [
+          { "x": "À louer : garage près du pont Battant, 90 € par mois. Idéal pour une voiture ou des vélos.", "en": "To let: garage near the pont Battant, 90 euros a month. Ideal for a car or bikes." }
+        ]
+      ],
+      "gloss": [
+        { "x": "à louer", "en": "to let" },
+        { "x": "à vendre", "en": "for sale" },
+        { "x": "libre", "en": "available, free" },
+        { "x": "idéal / idéale", "en": "ideal" },
+        { "x": "un étudiant / une étudiante", "en": "a student" },
+        { "x": "trois places", "en": "three seats" },
+        { "x": "en très bon état", "en": "in very good condition" },
+        { "x": "ancien / ancienne", "en": "old, antique" },
+        { "x": "à venir chercher sur place", "en": "to be collected" },
+        { "x": "un garage", "en": "a garage" }
+      ],
+      "questions": [
+        { "q": "Inès is a student with little money, and she's free on Saturdays. Which ad is for her?", "options": ["The furnished room", "The garage", "The two-room flat"], "answer": 0 },
+        { "q": "A couple with two children wants a balcony. Which flat is for them?", "options": ["The two-room flat in the town centre", "The three-room flat in Planoise", "The furnished room"], "answer": 1 },
+        { "q": "How much will that family pay each month in all?", "options": ["720 euros", "800 euros", "590 euros"], "answer": 1 },
+        { "q": "Paul has a car and lives near the pont Battant. What can he rent?", "options": ["The garage", "The furnished room", "The two-room flat"], "answer": 0 },
+        { "q": "Which seller can bring the furniture to your home?", "options": ["The person selling the sofa", "The person selling the wardrobe", "Both of them"], "answer": 0 },
+        { "q": "When is the two-room flat free?", "options": ["Now", "On 1 August", "In September"], "answer": 1 },
+        { "q": "Who did the wardrobe belong to?", "options": ["The seller's mother", "The seller's grandmother", "A lady near the station"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "a2-07-t2",
+      "title": "Le quartier Battant à pied",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Le quartier Battant à pied", "en": "The Battant quarter on foot" },
+          { "x": "Le quartier Battant est de l'autre côté du Doubs, en face du centre-ville.", "en": "The Battant quarter is on the other side of the Doubs, opposite the town centre." },
+          { "x": "C'est un quartier où les gens se connaissent, avec de petites rues, des cafés et des boutiques.", "en": "It's a quarter where people know each other, with little streets, cafés and small shops." }
+        ],
+        [
+          { "x": "Votre promenade commence sur le pont Battant.", "en": "Your walk starts on the pont Battant." },
+          { "x": "Au milieu du pont, regardez le Doubs : la rivière fait une grande boucle autour du centre-ville.", "en": "In the middle of the bridge, look at the Doubs: the river makes a big loop around the town centre." }
+        ],
+        [
+          { "x": "Traversez le pont et entrez dans le quartier.", "en": "Cross the bridge and go into the quarter." },
+          { "x": "Prenez les petites rues : vous y trouverez des boulangeries, des épiceries et des cafés où les habitants se retrouvent le matin.", "en": "Take the little streets: you'll find bakers', grocers' and cafés there, where the inhabitants meet in the morning." }
+        ],
+        [
+          { "x": "À la fin de la promenade, levez les yeux.", "en": "At the end of the walk, look up." },
+          { "x": "Au-dessus de la ville, vous verrez la Citadelle de Vauban.", "en": "Above the town you'll see Vauban's Citadelle." },
+          { "x": "C'est un endroit que les habitants aiment beaucoup, et que vous visiterez peut-être demain !", "en": "It's a place the inhabitants love, and which you may visit tomorrow!" }
+        ],
+        [
+          { "x": "Nos conseils : prenez de bonnes chaussures, et n'oubliez pas votre appareil photo.", "en": "Our advice: wear good shoes, and don't forget your camera." }
+        ]
+      ],
+      "gloss": [
+        { "x": "à pied", "en": "on foot" },
+        { "x": "de l'autre côté de", "en": "on the other side of" },
+        { "x": "en face de", "en": "opposite" },
+        { "x": "se connaître", "en": "to know each other" },
+        { "x": "une promenade", "en": "a walk" },
+        { "x": "au milieu de", "en": "in the middle of" },
+        { "x": "une rivière", "en": "a river" },
+        { "x": "une boucle", "en": "a loop" },
+        { "x": "autour de", "en": "around" },
+        { "x": "traverser", "en": "to cross" },
+        { "x": "se retrouver", "en": "to meet" },
+        { "x": "lever les yeux", "en": "to look up" },
+        { "x": "au-dessus de", "en": "above" },
+        { "x": "un appareil photo", "en": "a camera" }
+      ],
+      "questions": [
+        { "q": "Where is the Battant quarter?", "options": ["Across the Doubs from the town centre", "Inside the loop of the Doubs", "Up by the Citadelle"], "answer": 0 },
+        { "q": "Where does the walk start?", "options": ["At the Citadelle", "On the pont Battant", "At the station"], "answer": 1 },
+        { "q": "What can you see from the middle of the bridge?", "options": ["The Doubs making a loop round the centre", "The whole quarter", "The station"], "answer": 0 },
+        { "q": "Where do the inhabitants meet in the morning?", "options": ["On the bridge", "In cafés", "At the market"], "answer": 1 },
+        { "q": "What will you see above the town at the end?", "options": ["A church", "Vauban's Citadelle", "A tall tower"], "answer": 1 },
+        { "q": "What does the leaflet tell you to take?", "options": ["A map and water", "Good shoes and a camera", "A coat and an umbrella"], "answer": 1 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-07-h1",
+      "title": "Deux appartements",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Nina and Samia at home, talking about two flats Samia has visited.",
+      "paras": [
+        [
+          { "x": "Alors, ces deux appartements pour ta collègue ? Tu les as visités ?", "en": "So, these two flats for your colleague? Have you seen them?", "s": "Nina" },
+          { "x": "Oui, ce matin. Clara arrive de Lyon en septembre, et elle ne connaît personne ici.", "en": "Yes, this morning. Clara is coming from Lyon in September, and she doesn't know anyone here.", "s": "Samia" },
+          { "x": "Et le premier, il est comment ?", "en": "And the first one, what's it like?", "s": "Nina" },
+          { "x": "Il est tout près de l'hôpital : elle y sera en cinq minutes à pied.", "en": "It's very near the hospital: she'll be there in five minutes on foot.", "s": "Samia" },
+          { "x": "C'est un deux-pièces au quatrième étage, sans ascenseur. Il est clair, mais la cuisine est toute petite.", "en": "It's a two-room flat on the fourth floor, with no lift. It's light, but the kitchen is tiny.", "s": "Samia" },
+          { "x": "Et le loyer ?", "en": "And the rent?", "s": "Nina" },
+          { "x": "Cinq cent cinquante euros, charges comprises.", "en": "Five hundred and fifty euros, service charges included.", "s": "Samia" }
+        ],
+        [
+          { "x": "Et l'autre ?", "en": "And the other one?", "s": "Nina" },
+          { "x": "L'autre est à Battant. Il est au premier étage, il a un balcon, et il y a un grand arbre devant la fenêtre.", "en": "The other one is in Battant. It's on the first floor, it has a balcony, and there's a big tree in front of the window.", "s": "Samia" },
+          { "x": "Un balcon ! Elle pourra y mettre des fleurs.", "en": "A balcony! She'll be able to put flowers on it.", "s": "Nina" },
+          { "x": "C'est l'appartement que je préfère. Mais il est plus cher : six cent vingt euros, et les charges ne sont pas comprises.", "en": "It's the flat I prefer. But it's more expensive: six hundred and twenty euros, and the service charges aren't included.", "s": "Samia" },
+          { "x": "Et pour aller à l'hôpital ?", "en": "And to get to the hospital?", "s": "Nina" },
+          { "x": "Il faudra prendre le tram. Vingt minutes, à peu près.", "en": "She'll have to take the tram. Twenty minutes, roughly.", "s": "Samia" },
+          { "x": "Qu'est-ce qu'elle va choisir, à ton avis ?", "en": "Which one is she going to choose, do you think?", "s": "Nina" },
+          { "x": "Je ne sais pas. Je lui enverrai les photos ce soir, et c'est elle qui choisira !", "en": "I don't know. I'll send her the photos tonight, and she'll choose!", "s": "Samia" }
+        ]
+      ],
+      "gloss": [
+        { "x": "un / une collègue", "en": "a colleague" },
+        { "x": "tout près de", "en": "very near" },
+        { "x": "clair / claire", "en": "light, bright" },
+        { "x": "tout petit / toute petite", "en": "tiny" },
+        { "x": "un arbre", "en": "a tree" },
+        { "x": "à peu près", "en": "roughly, about" },
+        { "x": "à ton avis", "en": "do you think, in your opinion" }
+      ],
+      "questions": [
+        { "q": "Who are the flats for?", "options": ["Samia", "Samia's new colleague", "Nina"], "answer": 1 },
+        { "q": "Which flat is near the hospital?", "options": ["The first one", "The one in Battant", "Both"], "answer": 0 },
+        { "q": "What is the problem with the first flat?", "options": ["No lift, and a very small kitchen", "It's dark.", "It's far from the hospital."], "answer": 0 },
+        { "q": "How much is the first flat's rent?", "options": ["550 euros with service charges", "550 euros plus service charges", "620 euros"], "answer": 0 },
+        { "q": "Which flat has a balcony?", "options": ["The first one", "The one in Battant", "Neither"], "answer": 1 },
+        { "q": "How will Clara get to the hospital from Battant?", "options": ["On foot", "By tram", "By bike"], "answer": 1 },
+        { "q": "Which flat does Samia prefer?", "options": ["The one near the hospital", "The one in Battant", "She doesn't know yet."], "answer": 1 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-07-d1",
+      "title": "My quarter",
+      "lines": [
+        { "x": "C'est la rue où j'habitais quand j'étais petit.", "en": "It's the street where I lived when I was little." },
+        { "x": "Les habitants de mon quartier sont très gentils.", "en": "The people in my quarter are very kind." },
+        { "x": "C'est un appartement qui a un grand balcon.", "en": "It's a flat that has a big balcony." },
+        { "x": "La maison qu'ils ont achetée est au bord du Doubs.", "en": "The house they bought is by the Doubs." },
+        { "x": "Mes enfants ont deux ans et cinq ans.", "en": "My children are two and five." },
+        { "x": "Ils y habitent depuis trois ans.", "en": "They've lived there for three years." },
+        { "x": "C'est ici qu'elle a ouvert son magasin.", "en": "It's here that she opened her shop." },
+        { "x": "Le quartier où ils vivent est très calme.", "en": "The quarter where they live is very quiet." },
+        { "x": "Il y a une église au coin de la rue.", "en": "There's a church on the corner of the street." },
+        { "x": "Nous avons un ami qui connaît tout le monde.", "en": "We have a friend who knows everyone." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-07-tr1",
+      "title": "Leïla's flat",
+      "intro": "Leïla talks to Nina and Karim on her last day in Planoise. She says vous to them.",
+      "lines": [
+        { "en": "This is the flat where we lived after the rue du Cadran.", "x": "C'est l'appartement où nous avons habité après la rue du Cadran.", "alts": ["Voici l'appartement où nous avons habité après la rue du Cadran.", "C'est l'appartement où on a habité après la rue du Cadran.", "C'est l'appartement où nous avons vécu après la rue du Cadran.", "C'est l'appartement où nous habitions après la rue du Cadran."] },
+        { "en": "Here is the armchair Rachid bought in 1975.", "x": "Voici le fauteuil que Rachid a acheté en 1975.", "alts": ["Voilà le fauteuil que Rachid a acheté en 1975.", "C'est le fauteuil que Rachid a acheté en 1975."] },
+        { "en": "It was by this window that I read in the evenings.", "x": "C'est près de cette fenêtre que je lisais le soir.", "alts": ["C'est à côté de cette fenêtre que je lisais le soir.", "Le soir, je lisais près de cette fenêtre.", "Je lisais près de cette fenêtre le soir."] },
+        { "en": "The neighbours who helped me are still my friends.", "x": "Les voisins qui m'ont aidée sont toujours mes amis.", "alts": ["Les voisins qui m'ont aidé sont toujours mes amis.", "Les voisins qui m'ont aidée sont encore mes amis.", "Les voisins qui m'ont aidé sont encore mes amis."] },
+        { "en": "The shelf where the radio was, you can throw it away.", "x": "L'étagère où il y avait la radio, vous pouvez la jeter.", "alts": ["Vous pouvez jeter l'étagère où il y avait la radio.", "L'étagère où était la radio, vous pouvez la jeter."] },
+        { "en": "But the armchair, I'm keeping it.", "x": "Mais le fauteuil, je le garde.", "alts": ["Mais je garde le fauteuil."] },
+        { "en": "It's Rachid's armchair.", "x": "C'est le fauteuil de Rachid." }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-07-b1",
+      "title": "My town",
+      "sents": [
+        { "x": "J'habite dans une petite ville qui est près de la mer.", "en": "I live in a small town that is near the sea." },
+        { "x": "Ma rue est calme, mais il y a une boulangerie au coin.", "en": "My street is quiet, but there's a baker's on the corner." },
+        { "x": "Le magasin que je préfère est une vieille librairie.", "en": "The shop I like best is an old bookshop." },
+        { "x": "Le dimanche, je vais au parc où il y a un petit lac.", "en": "On Sundays I go to the park where there's a little lake." },
+        { "x": "Dans mon quartier, il y a une dame qui connaît tout le monde.", "en": "In my quarter there's a lady who knows everyone." },
+        { "x": "C'est elle qui donne les nouvelles du quartier !", "en": "She's the one who gives out the local news!" }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-07-s1",
+      "title": "Visiting a flat",
+      "brief": "You are visiting a flat to rent, with the owner. Say vous. Ask about the rent and the service charges, the floor and the lift, the furniture and when it is free. At the end, say you'll think about it and call him tomorrow.",
+      "turns": [
+        {
+          "npc": "Bonjour ! Vous venez pour l'appartement ? Entrez, je vous en prie.",
+          "npcEn": "Hello! Are you here for the flat? Do come in.",
+          "intent": "Say hello, and ask how much the rent is.",
+          "accept": ["Bonjour, monsieur. Le loyer est de combien ?", "Bonjour ! Quel est le loyer, s'il vous plaît ?", "Bonjour. C'est combien, le loyer ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:loyer|combien|prix)(?![\\p{L}\\d])", "flags": "iu", "label": "ask the rent" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Le loyer est de 640 euros par mois.",
+          "npcEn": "The rent is 640 euros a month.",
+          "intent": "Ask if the service charges are included.",
+          "accept": ["Les charges sont comprises ?", "Est-ce que les charges sont comprises ?", "C'est charges comprises ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])charges?(?![\\p{L}\\d])", "flags": "iu", "label": "the service charges" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Non, il y a 60 euros de charges en plus. Mais le chauffage est dans les charges.",
+          "npcEn": "No, there are 60 euros of service charges on top. But the heating is in the charges.",
+          "intent": "Ask which floor it's on, and if there's a lift.",
+          "accept": ["C'est à quel étage ? Il y a un ascenseur ?", "L'appartement est à quel étage, et est-ce qu'il y a un ascenseur ?", "Quel étage ? Et il y a un ascenseur ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])[ée]tage(?![\\p{L}\\d])", "flags": "iu", "label": "the floor" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])ascenseur(?![\\p{L}\\d])", "flags": "iu", "label": "the lift" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "C'est au troisième étage, et oui, il y a un ascenseur.",
+          "npcEn": "It's on the third floor, and yes, there's a lift.",
+          "intent": "Ask if the flat is furnished.",
+          "accept": ["L'appartement est meublé ?", "Est-ce que c'est meublé ?", "Il est meublé ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])meubl\\p{L}*", "flags": "iu", "label": "furnished" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Il y a une armoire, une table et un lit, mais pas de canapé.",
+          "npcEn": "There's a wardrobe, a table and a bed, but no sofa.",
+          "intent": "Ask when the flat is free.",
+          "accept": ["Il est libre quand ?", "Quand est-ce que l'appartement est libre ?", "Il est libre à quelle date ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:libre|disponible|quand|date)(?![\\p{L}\\d])", "flags": "iu", "label": "ask when it's free" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Il est libre le 1er septembre. Alors, il vous plaît ?",
+          "npcEn": "It's free on 1 September. So, do you like it?",
+          "intent": "Say you like it, but you'll think about it, and you'll call him tomorrow.",
+          "accept": ["Oui, il me plaît beaucoup, mais je vais réfléchir. Je vous appellerai demain.", "Il est très bien. Je vais réfléchir, et je vous téléphonerai demain.", "Oui, beaucoup. Mais je vais réfléchir : je vous rappellerai demain."],
+          "require": [
+            { "type": "regex", "pattern": "r[ée]fl[ée]chi", "flags": "iu", "label": "you'll think about it" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:appellerai|t[ée]l[ée]phonerai|rappellerai|appelle|t[ée]l[ée]phone|rappelle)(?![\\p{L}\\d])", "flags": "iu", "label": "you'll call him" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])demain(?![\\p{L}\\d])", "flags": "iu", "label": "tomorrow" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-07-k1",
+      "title": "Where you live",
+      "brief": "Answer about your home, your quarter and your town. One prompt asks you to talk for two minutes: say six to eight sentences.",
+      "prompts": [
+        {
+          "x": "Tu habites dans une maison ou dans un appartement ? Il est comment ?",
+          "en": "Do you live in a house or a flat? What's it like?",
+          "s": "Samia",
+          "hints": ["J'habite dans ...", "Il y a ... pièces.", "C'est au ... étage."],
+          "model": [
+            { "x": "J'habite dans un appartement de trois pièces, au deuxième étage.", "en": "I live in a three-room flat, on the second floor." },
+            { "x": "Il est petit, mais il a un balcon qui donne sur un parc.", "en": "It's small, but it has a balcony that looks out on a park." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce qu'il y a dans ton quartier ?",
+          "en": "What is there in your quarter?",
+          "s": "Karim",
+          "hints": ["Il y a ...", "Il n'y a pas de ..."],
+          "model": [
+            { "x": "Il y a une boulangerie, une pharmacie et une petite bibliothèque.", "en": "There's a baker's, a chemist's and a little library." },
+            { "x": "Mais il n'y a pas de piscine.", "en": "But there's no swimming pool." }
+          ]
+        },
+        {
+          "x": "Parle-moi de ta ville ou de ton quartier pendant deux minutes. Qu'est-ce que tu aimes ? Qu'est-ce que tu n'aimes pas ?",
+          "en": "Talk for two minutes about your town or your quarter. What do you like? What don't you like?",
+          "s": "Samia",
+          "hints": ["J'habite à ...", "C'est une ville qui ...", "L'endroit que je préfère, c'est ...", "Je n'aime pas ..."],
+          "model": [
+            { "x": "J'habite à York, une vieille ville du nord de l'Angleterre.", "en": "I live in York, an old town in the north of England." },
+            { "x": "Mon quartier est près du centre-ville, mais il est très calme.", "en": "My quarter is near the town centre, but it's very quiet." },
+            { "x": "Il y a une rue piétonne où il y a toujours du monde le samedi.", "en": "There's a pedestrian street where there are always people on Saturdays." },
+            { "x": "L'endroit que je préfère, c'est un petit parc au bord de la rivière.", "en": "The place I like best is a little park by the river." },
+            { "x": "J'y vais le dimanche matin avec mon chien.", "en": "I go there on Sunday mornings with my dog." },
+            { "x": "Mais il y a trop de voitures, et les loyers sont très chers.", "en": "But there are too many cars, and rents are very high." },
+            { "x": "C'est une ville que j'aime beaucoup quand même.", "en": "It's a town I love all the same." }
+          ]
+        },
+        {
+          "x": "Quelle est la pièce que tu préfères chez toi ? Quels meubles est-ce qu'il y a ?",
+          "en": "Which room do you like best at home? What furniture is there?",
+          "s": "Karim",
+          "hints": ["La pièce que je préfère, c'est ...", "Il y a un canapé ..."],
+          "model": [
+            { "x": "La pièce que je préfère, c'est la cuisine.", "en": "The room I like best is the kitchen." },
+            { "x": "Il y a une grande table où nous mangeons tous les soirs.", "en": "There's a big table where we eat every evening." }
+          ]
+        },
+        {
+          "x": "Tu as déjà déménagé ? Raconte le jour où tu as déménagé.",
+          "en": "Have you ever moved house? Tell me about the day you moved.",
+          "s": "Samia",
+          "hints": ["Le jour où j'ai déménagé, ...", "Il pleuvait ...", "Mes amis m'ont aidé."],
+          "model": [
+            { "x": "Oui, l'année dernière. Le jour où j'ai déménagé, il pleuvait.", "en": "Yes, last year. The day I moved, it was raining." },
+            { "x": "Mes amis m'ont aidé, et nous avons mangé une pizza sur les cartons.", "en": "My friends helped me, and we ate a pizza on the boxes." }
+          ]
+        },
+        {
+          "x": "Où est-ce que tu habitais quand tu étais petit ou petite ?",
+          "en": "Where did you live when you were little?",
+          "s": "Karim",
+          "hints": ["Quand j'étais petit, j'habitais ...", "C'était une maison qui ..."],
+          "model": [
+            { "x": "Quand j'étais petite, j'habitais dans un village, à la campagne.", "en": "When I was little, I lived in a village in the countryside." },
+            { "x": "C'était une vieille maison qui avait un grand jardin.", "en": "It was an old house that had a big garden." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-07-w1",
+      "title": "Answering a small ad",
+      "prompt": "You have seen a small ad for a flat. Write to the owner (vous): say who you are, ask three questions about the flat, and say when you can visit. 60 to 80 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["Madame, Monsieur, and which ad you are answering.", "Who you are.", "Three questions about the flat.", "When you can visit.", "A polite ending and your name."],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "Three questions", "type": "regex", "pattern": "\\?[^?]*\\?[^?]*\\?", "flags": "" },
+        { "label": "About the flat: rent, charges, floor, lift, furniture", "type": "regex", "pattern": "loyer|charges|[ée]tage|ascenseur|meubl|chauffage|balcon|libre", "flags": "i" },
+        { "label": "Say vous", "type": "regex", "pattern": "\\bvous\\b|\\bvotre\\b", "flags": "i" },
+        { "label": "A polite greeting", "type": "regex", "pattern": "madame|monsieur", "flags": "i" }
+      ],
+      "model": "Madame, Monsieur, j'ai lu votre annonce pour le deux-pièces du centre-ville. Je m'appelle Tom Baker, je suis anglais et je travaille à l'hôpital. J'ai trois questions. Est-ce que l'appartement est meublé ? Il est à quel étage ? Et est-ce que les charges sont comprises dans le loyer ? Je peux venir le voir samedi matin, si vous êtes d'accord. Cordialement, Tom Baker"
+    },
+    {
+      "id": "a2-07-w2",
+      "title": "Come and see my town",
+      "prompt": "A friend is coming to visit your town. Write her an email: the quarter where you live, the places you like, and the person who will meet her. 80 to 100 words.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["A greeting.", "The quarter where you live.", "Two places you like, and why.", "Who will meet her, and where.", "An ending."],
+      "checks": [
+        { "label": "At least 80 words", "type": "minWords", "n": 80 },
+        { "label": "qui, que or où", "type": "regex", "pattern": "\\bqui\\b|\\bque\\b|\\bqu['’]|\\boù\\b", "flags": "i" },
+        { "label": "the future: tu verras, il viendra", "type": "regex", "pattern": "\\w(rai|ras|ra|rons|rez|ront)\\b", "flags": "i" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t|amiti[ée]s", "flags": "i" }
+      ],
+      "model": "Chère Sarah, je suis très contente : tu arrives bientôt ! J'habite dans un vieux quartier qui est près de la rivière. Il y a une rue piétonne où il y a des cafés et des petites boutiques. L'endroit que je préfère, c'est le marché du samedi : on y trouve de tout. Je t'amènerai aussi au parc où je cours le dimanche. Samedi, je travaille le matin, alors c'est mon frère Ben qui viendra te chercher à la gare. Il est grand et il porte des lunettes : tu le reconnaîtras ! Grosses bises, Emma"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Voici la piscine ___ je nage le samedi.", "options": ["qui", "que", "où"], "answer": 2, "why": "A place: où.", "lesson": "a2-07-l1" },
+    { "kind": "choose", "q": "Who is waiting?", "x": "La femme que Karim attend est sa sœur.", "options": ["Karim", "His sister", "Nobody"], "answer": 0, "why": "Que: Karim is the subject of attend.", "lesson": "a2-07-l1" },
+    { "kind": "gap", "q": "Le bus ___ va à Planoise passe ici.", "x": "qui", "en": "The bus that goes to Planoise comes past here.", "why": "A verb follows: qui.", "lesson": "a2-07-l1" },
+    { "kind": "gap", "q": "Je ne reconnais pas l'homme ___ tu m'as montré.", "x": "que", "en": "I don't recognise the man you showed me.", "why": "A subject follows: que.", "lesson": "a2-07-l1" },
+    { "kind": "type", "en": "The library where I work is in the town centre.", "x": "La bibliothèque où je travaille est au centre-ville.", "alts": ["La bibliothèque où je travaille est dans le centre-ville."], "why": "A place: où.", "lesson": "a2-07-l1" },
+    { "kind": "fix", "bad": "Le stade qu'est près de chez moi est fermé.", "x": "Le stade qui est près de chez moi est fermé.", "en": "The stadium near my home is closed.", "why": "Qui never becomes qu'.", "lesson": "a2-07-l1" },
+    { "kind": "order", "en": "I remember the year they arrived.", "x": "Je me rappelle l'année où ils sont arrivés.", "chips": ["je", "me", "rappelle", "l'année", "où", "ils", "sont", "arrivés"], "lesson": "a2-07-l1" },
+    { "kind": "choose", "q": "C'est mon frère ___ j'ai appelé.", "options": ["qui", "que", "où"], "answer": 1, "why": "A subject follows (j'): que.", "lesson": "a2-07-l2" },
+    { "kind": "choose", "q": "Where was he born?", "x": "C'est à Dole que je suis né.", "options": ["In Besançon", "In Dole", "We don't know."], "answer": 1, "why": "C'est à Dole que = it's in Dole that.", "lesson": "a2-07-l2" },
+    { "kind": "gap", "q": "Ce magasin ___ à ma tante. (appartenir, present)", "x": "appartient", "en": "This shop belongs to my aunt.", "why": "Il appartient.", "lesson": "a2-07-l2" },
+    { "kind": "gap", "q": "Ils ___ une boulangerie rue Battant. (tenir, present)", "x": "tiennent", "en": "They run a baker's in the rue Battant.", "why": "Ils tiennent: two n.", "lesson": "a2-07-l2" },
+    { "kind": "type", "en": "It's Leïla who decides.", "x": "C'est Leïla qui décide.", "why": "C'est ... qui + verb.", "lesson": "a2-07-l2" },
+    { "kind": "type", "en": "The rent is 500 euros, service charges included.", "x": "Le loyer est de 500 euros, charges comprises.", "alts": ["Le loyer est de cinq cents euros, charges comprises.", "Le loyer est de 500 €, charges comprises.", "Le loyer fait 500 euros, charges comprises."], "why": "Charges comprises = service charges included.", "lesson": "a2-07-l2" },
+    { "kind": "fix", "bad": "C'est au marché qui je l'ai vue.", "x": "C'est au marché que je l'ai vue.", "alts": ["C'est au marché que je l'ai vu."], "en": "It was at the market that I saw her.", "why": "A subject follows (je): que.", "lesson": "a2-07-l2" },
+    { "kind": "choose", "q": "In ils ont, what do you hear between ils and ont?", "options": ["Nothing: a short break", "A z sound", "An s sound"], "answer": 1, "why": "Liaison: s is said z.", "lesson": "a2-07-l3" },
+    { "kind": "choose", "q": "What is on the sofa?", "x": "Il y a une couverture sur le canapé.", "options": ["A cushion", "A blanket", "A shelf"], "answer": 1, "why": "Une couverture = a blanket.", "lesson": "a2-07-l3" },
+    { "kind": "gap", "q": "Range tes chaussettes dans la ___. (chest of drawers)", "x": "commode", "en": "Put your socks away in the chest of drawers.", "why": "Une commode = a chest of drawers.", "lesson": "a2-07-l3" },
+    { "kind": "type", "en": "Don't move, I'm coming! (to a friend)", "x": "Ne bouge pas, j'arrive !", "alts": ["Ne bouge pas, j'arrive."], "why": "Bouger: ne bouge pas.", "lesson": "a2-07-l3" },
+    { "kind": "order", "en": "We emptied the wardrobe.", "x": "Nous avons vidé l'armoire.", "chips": ["nous", "avons", "vidé", "l'armoire"], "lesson": "a2-07-l3" },
+    { "kind": "fix", "bad": "Des chaises ? Il y a quatre dans la cuisine.", "x": "Des chaises ? Il y en a quatre dans la cuisine.", "en": "Chairs? There are four in the kitchen.", "why": "With a number, French needs en: il y en a.", "lesson": "a2-07-l3" }
+  ]
+}

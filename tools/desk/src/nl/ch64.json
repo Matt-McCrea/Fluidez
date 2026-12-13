@@ -1,0 +1,991 @@
+{
+ "id": "b2-18",
+ "band": "B2",
+ "n": 18,
+ "title": "Summing up what you read and hear",
+ "goal": "Say in your own words, short and in order, what a text or a lecture says: the main point, the reasons and the conclusion, with the speaker's or writer's view kept apart from your own.",
+ "canDo": [
+  "Sum up a text or a lecture in five to eight sentences: de schrijver stelt dat, volgens de spreker, kortom, samenvattend, het komt erop neer dat",
+  "Tell main points from side points and leave the side points out",
+  "Say it in your own words instead of copying sentences",
+  "Take notes during a lecture and turn them into a summary",
+  "Talk about research: a model, an assumption, a result and how sure it is"
+ ],
+ "lessons": [
+  {
+   "id": "b2-18-l1",
+   "title": "The main point: summing up a text",
+   "canDo": "Sum up a text in order and in your own words, with the writer's view kept apart from yours.",
+   "intro": "How to write a summary: the steps, the phrases that keep the writer's view apart from yours, short endings, and three ways to say it in your own words.",
+   "words": [
+    {"x": "samenvatten (vatte samen, samengevat)", "en": "to summarise"},
+    {"x": "de samenvatting (samenvattingen)", "en": "summary"},
+    {"x": "de hoofdzaak (hoofdzaken)", "en": "main point"},
+    {"x": "de bijzaak (bijzaken)", "en": "side issue"},
+    {"x": "het hoofdpunt (hoofdpunten)", "en": "main point"},
+    {"x": "de strekking", "en": "gist, tenor"},
+    {"x": "stellen", "en": "to claim, to state"},
+    {"x": "overzichtelijk", "en": "clear, well organised"},
+    {"x": "het overzicht (overzichten)", "en": "overview"},
+    {"x": "opsommen (somde op, opgesomd)", "en": "to list, to sum up"},
+    {"x": "uitwerken (werkte uit, uitgewerkt)", "en": "to work out, to develop"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Steps"},
+    {"t": "list", "items": ["Read the whole text first.", "Find the main point of each paragraph, often in its first or last sentence.", "Cross out the side points (<i>de bijzaken</i>): examples, details, figures that are not the point.", "Write one sentence per main point, in your own words.", "Join the sentences with signal words, and add nothing of your own."]},
+    {"t": "p", "html": "A summary (<i>een samenvatting</i>) gives the core of a text in order: what the writer claims, why, and what follows. Write in the present tense about what a text says (<i>De schrijver stelt</i>), even if it was written long ago."},
+    {"t": "h", "text": "The writer's view, not yours"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["De schrijver stelt dat oude beddingen laag blijven.", "The writer claims that old beds stay low."],
+     ["Volgens de schrijver moet er minder worden gebouwd.", "According to the writer, less should be built."],
+     ["De auteur is van mening dat de dijken hoog genoeg zijn.", "The author is of the opinion that the dikes are high enough."],
+     ["Ze wijst erop dat het water de oude lopen zoekt.", "She points out that the water looks for the old courses."],
+     ["Hij concludeert dat het plan te duur is.", "He concludes that the plan is too expensive."],
+     ["Kortom, de rivier heeft meer ruimte nodig.", "In short, the river needs more room."],
+     ["Samenvattend kun je zeggen dat beide routes mogelijk zijn.", "To sum up, you could say that both routes are possible."],
+     ["Het komt erop neer dat niemand het precies weet.", "It comes down to the fact that nobody knows exactly."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "After <i>dat</i> the verb goes last. <i>Samenvattend</i> and <i>kortom</i> come first: after <i>samenvattend</i> the verb comes next (<i>Samenvattend kun je zeggen</i>); <i>kortom</i> is followed by a comma and normal order (<i>Kortom, de rivier heeft ...</i>)."},
+    {"t": "h", "text": "In your own words"},
+    {"t": "table", "head": ["What you do", "In the text", "In your summary"], "rows": [
+     ["Change the word", "Het aantal bezoekers is gestegen.", "Er komen meer bezoekers."],
+     ["Change the order", "het door de gemeente gepresenteerde plan", "het plan dat de gemeente presenteerde"],
+     ["Turn a noun into a verb", "na de invoering van de regel", "nadat de regel was ingevoerd"]
+    ], "targetCols": [1, 2]},
+    {"t": "ex", "items": [
+     {"x": "De hoofdzaak is dat de rivier meer ruimte nodig heeft.", "en": "The main point is that the river needs more room."},
+     {"x": "Dat voorbeeld is een bijzaak; dat laat je weg.", "en": "That example is a side point; you leave it out."},
+     {"x": "Kun je de strekking van het artikel in twee zinnen geven?", "en": "Can you give the gist of the article in two sentences?"},
+     {"x": "De schrijver somt vier oorzaken op.", "en": "The writer lists four causes."},
+     {"x": "Het eerste punt werkt hij in drie alinea's uit.", "en": "He develops the first point in three paragraphs."},
+     {"x": "Ze heeft het rapport in tien regels samengevat.", "en": "She summarised the report in ten lines."},
+     {"x": "Een goede samenvatting is kort en overzichtelijk.", "en": "A good summary is short and clear."},
+     {"x": "Hij geeft een overzicht van de hoofdpunten.", "en": "He gives an overview of the main points."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Samenvattend, de schrijver vindt dat</i> is wrong: <i>Samenvattend vindt de schrijver dat</i>.<br><i>Het komt erop neer dat het plan is te duur</i> is wrong: <i>dat het plan te duur is</i>."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": ["<i>kortom</i>: in short", "<i>samenvattend</i>: to sum up", "<i>het komt erop neer dat</i>: it comes down to (the fact that)", "<i>in eigen woorden</i>: in your own words"]}
+   ],
+   "rules": [
+    "A summary: the main points in order, in your own words, nothing of your own",
+    "De schrijver stelt dat, volgens de schrijver, ze wijst erop dat, hij concludeert dat: the verb last after dat",
+    "Samenvattend + the verb; kortom + comma + normal order",
+    "Present tense for what a text says: De schrijver stelt"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "\"To sum up, the writer thinks that ...\": which one?", "options": ["Samenvattend, de schrijver vindt dat ...", "Samenvattend vindt de schrijver dat ...", "Samenvattend de schrijver vindt dat ..."], "answer": 1, "why": "After samenvattend the verb comes next."},
+     {"q": "Wat is hier de hoofdzaak?", "en": "What is the main point here?", "x": "Oude beddingen blijven laag. Zo ligt er bij Zutphen een oude arm waar nu koeien grazen.", "options": ["Bij Zutphen grazen koeien in een oude arm.", "Oude beddingen blijven laag.", "Er zijn veel koeien bij Zutphen."], "optionsEn": ["Near Zutphen cows graze in an old arm.", "Old beds stay low.", "There are a lot of cows near Zutphen."], "answer": 1, "why": "The cows are an example: a side point."},
+     {"q": "Wie vindt dat?", "en": "Who thinks so?", "x": "Volgens de schrijver moeten we niet meer in de uiterwaarden bouwen.", "options": ["de lezer van het artikel", "iedereen in het dorp", "de schrijver"], "optionsEn": ["the reader of the article", "everyone in the village", "the writer"], "answer": 2, "why": "Volgens de schrijver: the writer's view."},
+     {"q": "\"It comes down to the plan being too expensive.\": which one?", "options": ["Het komt erop neer dat het plan is te duur.", "Het komt erop neer dat te duur het plan is.", "Het komt erop neer dat het plan te duur is."], "answer": 2, "why": "Dat sends the verb last."},
+     {"q": "Welke zin zegt hetzelfde in eigen woorden?", "en": "Which sentence says the same in your own words?", "x": "Het aantal bezoekers is sterk gestegen.", "options": ["Het aantal bezoekers is sterk gestegen, zegt de schrijver.", "Er komen nu veel meer bezoekers.", "Er komen minder bezoekers dan vroeger."], "optionsEn": ["The number of visitors has risen sharply, the writer says.", "Many more visitors come now.", "Fewer visitors come than before."], "answer": 1, "why": "Another word, the same meaning."},
+     {"q": "Wat doet de schrijver?", "en": "What does the writer do?", "x": "De schrijver somt vier oorzaken op.", "options": ["Hij werkt één oorzaak heel precies uit.", "Hij noemt vier oorzaken achter elkaar.", "Hij telt de vier oorzaken bij elkaar op."], "optionsEn": ["He develops one cause in great detail.", "He names four causes one after the other.", "He adds the four causes together."], "answer": 1, "why": "Opsommen = to list."},
+     {"q": "Wat hoort niet in een samenvatting?", "en": "What doesn't belong in a summary?", "options": ["de conclusie van de schrijver", "de hoofdpunten in de goede volgorde", "je eigen mening over het onderwerp"], "optionsEn": ["the writer's conclusion", "the main points in the right order", "your own opinion on the subject"], "answer": 2, "why": "A summary keeps your own view out."},
+     {"q": "Welke zin past in een samenvatting?", "en": "Which sentence fits in a summary?", "options": ["De schrijver stelt dat het plan te duur is.", "De schrijver stelde dat het plan te duur zou zijn geweest.", "Ik denk dat het plan te duur is."], "optionsEn": ["The writer claims that the plan is too expensive.", "The writer claimed that the plan would have been too expensive.", "I think the plan is too expensive."], "answer": 0, "why": "Present tense, the writer's view."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "De schrijver stelt dat ___. (oude beddingen, laag, blijven)", "x": "oude beddingen laag blijven", "en": "The writer claims that old beds stay low.", "why": "Dat sends the verb last."},
+     {"q": "Samenvattend kun je zeggen dat ___. (beide routes, mogelijk, zijn)", "x": "beide routes mogelijk zijn", "en": "To sum up, you could say that both routes are possible.", "why": "Dat sends the verb last."},
+     {"q": "Het komt erop neer dat ___. (de rivier, meer ruimte, nodig hebben)", "x": "de rivier meer ruimte nodig heeft", "en": "It comes down to the river needing more room.", "why": "Nodig hebben: nodig heeft at the end."},
+     {"q": "Ze wijst erop dat ___. (het water, de oude lopen, zoeken)", "x": "het water de oude lopen zoekt", "en": "She points out that the water looks for the old courses.", "why": "De loop, de lopen; the verb last."},
+     {"q": "Hij concludeert dat ___. (het plan, te duur, zijn)", "x": "het plan te duur is", "en": "He concludes that the plan is too expensive.", "why": "Dat sends the verb last."},
+     {"q": "Ik laat het voorbeeld weg, omdat ___. (het, een bijzaak, zijn)", "x": "het een bijzaak is", "en": "I leave the example out because it's a side point.", "why": "Omdat sends the verb last."},
+     {"q": "Ze schreef de samenvatting, nadat ___. (ze, het artikel, twee keer, lezen)", "x": "ze het artikel twee keer had gelezen", "alts": ["ze het artikel twee keer gelezen had"], "en": "She wrote the summary after she had read the article twice.", "why": "Nadat + the past perfect."},
+     {"q": "Volgens de schrijver is het onduidelijk of ___. (de dijken, hoog genoeg, zijn)", "x": "de dijken hoog genoeg zijn", "en": "According to the writer it is unclear whether the dikes are high enough.", "why": "Of sends the verb last."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "In short, the river needs more room.", "x": "Kortom, de rivier heeft meer ruimte nodig.", "alts": ["Kortom: de rivier heeft meer ruimte nodig."], "why": "Kortom, then normal order."},
+     {"en": "The writer lists three causes.", "x": "De schrijver somt drie oorzaken op.", "alts": ["De schrijfster somt drie oorzaken op.", "De schrijver noemt drie oorzaken."], "why": "Opsommen splits: somt op."},
+     {"en": "That is a side point.", "x": "Dat is een bijzaak.", "why": "De bijzaak."},
+     {"en": "She summarised the article in five sentences.", "x": "Ze heeft het artikel in vijf zinnen samengevat.", "alts": ["Zij heeft het artikel in vijf zinnen samengevat.", "Ze vatte het artikel in vijf zinnen samen.", "Zij vatte het artikel in vijf zinnen samen."], "why": "Samenvatten: samengevat, vatte samen."},
+     {"en": "According to the writer, the dikes are high enough.", "x": "Volgens de schrijver zijn de dijken hoog genoeg.", "why": "After volgens ... the verb comes next."},
+     {"en": "The summary is short and clear.", "x": "De samenvatting is kort en overzichtelijk.", "alts": ["De samenvatting is kort en duidelijk."], "why": "Overzichtelijk."},
+     {"en": "What is the gist of the article?", "x": "Wat is de strekking van het artikel?", "why": "De strekking."},
+     {"en": "Write it in your own words.", "x": "Schrijf het in eigen woorden.", "alts": ["Schrijf het in je eigen woorden.", "Schrijf het op in eigen woorden.", "Schrijf het op in je eigen woorden."], "why": "In eigen woorden."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Sum up in three or four sentences an article or a news story you read recently. Say what the writer claims and why, without your own opinion.", "checks": [
+      {"label": "the writer's view: de schrijver stelt, volgens", "type": "regex", "pattern": "stelt|volgens|wijst erop|concludeert|is van mening|schrijft dat"},
+      {"label": "dat, with the verb last", "type": "regex", "pattern": "\\bdat\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Het artikel gaat over de prijs van huizen in kleine dorpen. De schrijver stelt dat jonge mensen het dorp verlaten, omdat ze er geen huis kunnen vinden. Volgens hem bouwen gemeenten te weinig kleine woningen. Hij concludeert dat dorpen zonder nieuwe huizen over twintig jaar vooral ouderen hebben."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-18-l2",
+   "title": "A lecture: notes and a summary",
+   "canDo": "Follow a lecture by its signposts, take notes, and turn them into a summary.",
+   "intro": "The signposts of a lecture, how to take notes, how to turn them into a summary with reported speech, and the words for the university.",
+   "words": [
+    {"x": "het hoorcollege (hoorcolleges)", "en": "lecture (at a university)"},
+    {"x": "de collegezaal (collegezalen)", "en": "lecture hall"},
+    {"x": "de hoogleraar (hoogleraren)", "en": "professor"},
+    {"x": "de aantekening (aantekeningen)", "en": "note"},
+    {"x": "de faculteit (faculteiten)", "en": "faculty"},
+    {"x": "de scriptie (scripties)", "en": "thesis (student)"},
+    {"x": "het proefschrift (proefschriften)", "en": "doctoral thesis"},
+    {"x": "promoveren", "en": "to take a doctorate"},
+    {"x": "het tijdschrift (tijdschriften)", "en": "journal, magazine"},
+    {"x": "de lezing (lezingen)", "en": "lecture, talk"},
+    {"x": "de spreker (sprekers)", "en": "speaker"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Signposts in a lecture"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Ik wil vanavond drie dingen bespreken.", "Tonight I want to discuss three things."],
+     ["Eerst ...", "First ..."],
+     ["Dan kom ik bij ...", "Then I come to ..."],
+     ["Tot slot ...", "Finally ..."],
+     ["Met andere woorden ...", "In other words ..."],
+     ["Dat wil zeggen ...", "That is to say ..."],
+     ["Wat ik wil zeggen, is ...", "What I want to say is ..."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "Speakers give their order at the start and say the main point again in other words: listen for those lines and for the stressed words. Note keywords, not sentences; use arrows and your own short forms; write numbers down at once."},
+    {"t": "h", "text": "From notes to a summary"},
+    {"t": "p", "html": "Write the summary the same day: who spoke, the main question, the answer, what is still unsure. A summary of what someone said uses reported speech, with the tense shift after a past verb: <i>'Het onderzoek is nog niet klaar'</i> becomes <i>Ze zei dat het onderzoek nog niet klaar was.</i> Other openings: <i>Volgens de spreker ...</i>, <i>De hoogleraar legde uit dat ...</i>"},
+    {"t": "h", "text": "At a university"},
+    {"t": "p", "html": "A university has faculties (<i>faculteiten</i>). A <i>hoogleraar</i> is a professor, a <i>docent</i> teaches. Students go to lectures (<i>hoorcolleges</i>) and write a thesis (<i>een scriptie</i>). A researcher who takes a doctorate (<i>promoveert</i>) writes <i>een proefschrift</i>. The thesis takes <i>op</i>: <i>Zij is vorig jaar gepromoveerd op een proefschrift over dijken.</i> A public talk outside a course is <i>een lezing</i>."},
+    {"t": "ex", "items": [
+     {"x": "De collegezaal zat vol.", "en": "The lecture hall was full."},
+     {"x": "Ik heb tijdens het hoorcollege veel aantekeningen gemaakt.", "en": "I took a lot of notes during the lecture."},
+     {"x": "De hoogleraar legde uit dat rivieren steeds van loop veranderen.", "en": "The professor explained that rivers keep changing course."},
+     {"x": "Volgens de spreker is het onderzoek nog niet klaar.", "en": "According to the speaker, the research isn't finished yet."},
+     {"x": "Ze schrijft haar scriptie over oude rivierkaarten.", "en": "She is writing her thesis on old river maps."},
+     {"x": "Hij is in 2019 gepromoveerd op een proefschrift over dijken.", "en": "He took his doctorate in 2019 with a thesis on dikes."},
+     {"x": "Het artikel verscheen in een wetenschappelijk tijdschrift.", "en": "The article appeared in a scientific journal."},
+     {"x": "De lezing wordt opgenomen.", "en": "The talk is being recorded."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik heb notities genomen</i> is wrong: <i>Ik heb aantekeningen gemaakt</i>.<br><i>Ik heb een college genomen</i> is wrong: <i>Ik heb een college gevolgd</i>.<br><i>Hij is gepromoveert</i> is wrong: <i>Hij is gepromoveerd</i>."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": ["<i>aantekeningen maken</i>: to take notes", "<i>met andere woorden</i>: in other words", "<i>dat wil zeggen</i>: that is to say", "<i>volgens de spreker</i>: according to the speaker"]}
+   ],
+   "rules": [
+    "Signposts: eerst, dan kom ik bij, tot slot, met andere woorden, dat wil zeggen",
+    "Aantekeningen maken; een college volgen",
+    "Reported speech after a past verb: Ze zei dat het onderzoek nog niet klaar was",
+    "Promoveren op een proefschrift: Zij is gepromoveerd"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "\"I took notes.\": which one?", "options": ["Ik heb notities genomen.", "Ik heb aantekeningen genomen.", "Ik heb aantekeningen gemaakt."], "answer": 2, "why": "Aantekeningen maken."},
+     {"q": "Hoeveel onderwerpen bespreekt de spreker?", "en": "How many subjects does the speaker discuss?", "x": "Ik wil vanavond drie dingen bespreken: de kaarten, de modellen en de plannen.", "options": ["twee", "drie", "vier"], "optionsEn": ["two", "three", "four"], "answer": 1, "why": "Drie dingen."},
+     {"q": "Wat zei de hoogleraar?", "en": "What did the professor say?", "x": "De hoogleraar zei dat het onderzoek nog niet klaar was.", "options": ["'Het onderzoek was al een tijd klaar.'", "'Is het onderzoek eigenlijk al klaar?'", "'Het onderzoek is nog niet klaar.'"], "optionsEn": ["'The research had been finished for a while.'", "'Is the research actually finished yet?'", "'The research isn't finished yet.'"], "answer": 2, "why": "Reported speech: is becomes was."},
+     {"q": "\"She took her doctorate with a thesis on maps.\": which one?", "options": ["Ze is gepromoveerd met een scriptie over kaarten.", "Ze is gepromoveerd op een proefschrift over kaarten.", "Ze is gepromoveerd in een proefschrift over kaarten."], "answer": 1, "why": "Promoveren op een proefschrift."},
+     {"q": "Wat komt er nu?", "en": "What comes now?", "x": "Dan kom ik nu bij mijn tweede punt: de modellen.", "options": ["het tweede punt", "het eerste punt", "het slot van de lezing"], "optionsEn": ["the second point", "the first point", "the end of the talk"], "answer": 0, "why": "Dan kom ik bij: then I come to."},
+     {"q": "Wat doet de spreker?", "en": "What is the speaker doing?", "x": "Met andere woorden: de rivier zoekt zijn oude weg.", "options": ["Hij zegt hetzelfde nog eens anders.", "Hij begint aan een nieuw onderwerp.", "Hij stelt het publiek een moeilijke vraag."], "optionsEn": ["He's saying the same thing again differently.", "He's starting on a new subject.", "He's asking the audience a difficult question."], "answer": 0, "why": "Met andere woorden = in other words."},
+     {"q": "Wie schrijft een proefschrift?", "en": "Who writes a doctoral thesis?", "options": ["een student in het eerste jaar", "een docent die een les voorbereidt", "iemand die gaat promoveren"], "optionsEn": ["a first-year student", "a teacher preparing a lesson", "someone who is going to take a doctorate"], "answer": 2, "why": "Promoveren: het proefschrift."},
+     {"q": "Waar vindt een hoorcollege meestal plaats?", "en": "Where does a lecture usually take place?", "options": ["in een collegezaal", "op de redactie", "in de bibliotheek van de stad"], "optionsEn": ["in a lecture hall", "in the newsroom", "in the town library"], "answer": 0, "why": "De collegezaal."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word.", "items": [
+     {"q": "Ik heb tijdens de lezing veel ___ gemaakt.", "x": "aantekeningen", "en": "I took a lot of notes during the talk.", "why": "Aantekeningen maken."},
+     {"q": "Met andere ___: het water zoekt de oude bedding.", "x": "woorden", "en": "In other words: the water looks for the old bed.", "why": "Met andere woorden."},
+     {"q": "Dat wil ___: de oude arm ligt lager.", "x": "zeggen", "en": "That is to say: the old arm lies lower.", "why": "Dat wil zeggen."},
+     {"q": "Ze schrijft haar ___ over oude kaarten. (student's thesis)", "x": "scriptie", "en": "She is writing her thesis on old maps.", "why": "De scriptie."},
+     {"q": "Hij is vorig jaar ___. (promoveren)", "x": "gepromoveerd", "en": "He took his doctorate last year.", "why": "Promoveer ends in v, so -d."},
+     {"q": "De ___ zat vol met studenten. (lecture hall)", "x": "collegezaal", "en": "The lecture hall was full of students.", "why": "De collegezaal."},
+     {"q": "___ de spreker is het onderzoek nog niet klaar.", "x": "Volgens", "en": "According to the speaker, the research isn't finished yet.", "why": "Volgens."},
+     {"q": "Ik heb dit jaar een college ___ over water. (volgen)", "x": "gevolgd", "en": "This year I took a course of lectures on water.", "why": "Een college volgen."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "help": "Write it in Dutch.", "items": [
+     {"en": "I took a lot of notes.", "x": "Ik heb veel aantekeningen gemaakt.", "alts": ["Ik maakte veel aantekeningen."], "why": "Aantekeningen maken."},
+     {"en": "According to the speaker, the river keeps changing course.", "x": "Volgens de spreker verandert de rivier steeds van loop.", "alts": ["Volgens de spreker verandert de rivier steeds zijn loop.", "Volgens de spreker verandert de rivier voortdurend van loop.", "Volgens de spreker verandert de rivier telkens van loop."], "why": "After volgens ... the verb comes next."},
+     {"en": "The professor explained that old beds stay low.", "x": "De hoogleraar legde uit dat oude beddingen laag blijven.", "alts": ["De hoogleraar heeft uitgelegd dat oude beddingen laag blijven.", "De hoogleraar legde uit dat oude beddingen laag bleven."], "why": "Uitleggen, legde uit; dat sends the verb last."},
+     {"en": "She said that the research was not finished yet.", "x": "Ze zei dat het onderzoek nog niet klaar was.", "alts": ["Zij zei dat het onderzoek nog niet klaar was.", "Ze zei dat het onderzoek nog niet af was.", "Zij zei dat het onderzoek nog niet af was."], "why": "Reported speech: was."},
+     {"en": "The talk is being recorded.", "x": "De lezing wordt opgenomen.", "why": "De lezing; the passive with worden."},
+     {"en": "He took his doctorate with a thesis on dikes.", "x": "Hij is gepromoveerd op een proefschrift over dijken.", "alts": ["Hij promoveerde op een proefschrift over dijken.", "Hij heeft gepromoveerd op een proefschrift over dijken."], "why": "Promoveren op een proefschrift."},
+     {"en": "That is to say: nobody knows exactly.", "x": "Dat wil zeggen: niemand weet het precies.", "alts": ["Dat wil zeggen dat niemand het precies weet.", "Dat wil zeggen: niemand weet het precies."], "why": "Dat wil zeggen; het not dropped."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Het maakt geen zin om alles op te schrijven.", "x": "Het heeft geen zin om alles op te schrijven.", "en": "It's pointless to write everything down.", "why": "Het heeft geen zin."},
+     {"bad": "De tweede spreker was veel beter als de eerste.", "x": "De tweede spreker was veel beter dan de eerste.", "en": "The second speaker was much better than the first.", "why": "After a comparative: dan."},
+     {"bad": "Hun hebben de lezing allemaal opgenomen.", "x": "Zij hebben de lezing allemaal opgenomen.", "alts": ["Ze hebben de lezing allemaal opgenomen."], "en": "They all recorded the talk.", "why": "Hun is not a subject in writing."},
+     {"bad": "Ik woon hier sinds vijf jaar en ik ga elk jaar naar deze lezingen.", "x": "Ik woon hier al vijf jaar en ik ga elk jaar naar deze lezingen.", "en": "I've lived here for five years and I go to these talks every year.", "why": "Al vijf jaar."},
+     {"bad": "De lezing was interessant, maar was ook erg lang.", "x": "De lezing was interessant, maar het was ook erg lang.", "alts": ["De lezing was interessant, maar ze was ook erg lang.", "De lezing was interessant, maar die was ook erg lang."], "en": "The talk was interesting, but it was also very long.", "why": "Never drop the subject."},
+     {"bad": "Ik vind belangrijk dat de spreker de bronnen noemt.", "x": "Ik vind het belangrijk dat de spreker de bronnen noemt.", "en": "I think it's important that the speaker names the sources.", "why": "Ik vind het belangrijk dat: het is needed."},
+     {"bad": "Dit is de beter lezing van de hele reeks.", "x": "Dit is de beste lezing van de hele reeks.", "en": "This is the best talk of the whole series.", "why": "The superlative: de beste."},
+     {"bad": "Meld u nu aan en je krijgt de dia's gratis.", "x": "Meld u nu aan en u krijgt de dia's gratis.", "alts": ["Meld je nu aan en je krijgt de dia's gratis."], "en": "Sign up now and you'll get the slides free.", "why": "Don't mix u and je."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a lecture, talk or lesson you followed: who spoke, what the main point was, and what he or she said. Use reported speech.", "checks": [
+      {"label": "who spoke: de spreker, de docent", "type": "regex", "pattern": "spreker|docent|hoogleraar|leraar|lerares|ze |hij "},
+      {"label": "reported speech: zei dat, legde uit dat, volgens", "type": "regex", "pattern": "zei dat|legde uit dat|vertelde dat|volgens|liet zien dat"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Vorige maand volgde ik een lezing over bijen in de stad. De spreker was een bioloog van de universiteit. Ze legde uit dat er in de stad vaak meer bloemen zijn dan op het platteland. Volgens haar kan iedereen helpen door minder tegels in de tuin te leggen."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-18-l3",
+   "title": "How rivers move: old beds and arms",
+   "canDo": "Read and talk about how a river moves, silts up and leaves old beds behind.",
+   "intro": "Words for how a river moves: bends, old arms, sand and clay, upstream and downstream, with the passive of state and the worden passive.",
+   "words": [
+    {"x": "de meander (meanders)", "en": "meander, river bend"},
+    {"x": "kronkelen", "en": "to wind, to twist"},
+    {"x": "de rivierarm", "en": "river arm, branch"},
+    {"x": "de stroomgeul", "en": "channel"},
+    {"x": "de loop (lopen)", "en": "course (of a river)"},
+    {"x": "verleggen", "en": "to divert, to move"},
+    {"x": "het sediment (sedimenten)", "en": "sediment"},
+    {"x": "afzetten (zette af, afgezet)", "en": "to deposit; to drop off"},
+    {"x": "de afzetting (afzettingen)", "en": "deposit"},
+    {"x": "verzanden (is verzand)", "en": "to silt up"},
+    {"x": "stroomopwaarts", "en": "upstream"},
+    {"x": "stroomafwaarts", "en": "downstream"},
+    {"x": "de klei", "en": "clay"},
+    {"x": "het zand", "en": "sand"},
+    {"x": "de laagte (laagten)", "en": "low place, hollow"},
+    {"x": "ontstaan (ontstond, is ontstaan)", "en": "to come into being, to form"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "How a river moves"},
+    {"t": "p", "html": "A river does not stay in one bed. It winds (<i>kronkelt</i>) in bends (<i>meanders</i>). In a bend the water flows fast on the outside and slowly on the inside; where it flows slowly, it drops sand and clay (<i>zet het zand en klei af</i>). So the bend slowly moves. In a flood a river can cut a new channel and leave an old arm behind, which silts up (<i>verzandt</i>). People have also moved rivers (<i>de loop verleggen</i>) and dug them straight. The old beds stay lower than the land around them, so in a high water the water fills them first, and a height map shows them as dark lines."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["De rivier kronkelt door het landschap.", "The river winds through the landscape."],
+     ["Aan de binnenkant van de bocht zet de rivier zand af.", "On the inside of the bend the river deposits sand."],
+     ["De oude arm is verzand.", "The old arm has silted up."],
+     ["De loop van de rivier werd in de negentiende eeuw verlegd.", "The course of the river was moved in the nineteenth century."],
+     ["In de oude bedding staat nu een rij wilgen.", "In the old bed there is now a row of willows."],
+     ["Zo is er in de wei een laagte ontstaan.", "That is how a hollow formed in the meadow."],
+     ["Deventer ligt stroomafwaarts van Zutphen.", "Deventer lies downstream of Zutphen."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "The passive (unit 8) with these verbs: the state with <i>zijn</i> (<i>De arm is verzand</i>; <i>verzanden</i> itself takes <i>zijn</i>), the process with <i>worden</i> (<i>Het zand wordt afgezet</i>; <i>De loop werd verlegd</i>). The IJssel flows north, so Deventer is downstream of Zutphen."},
+    {"t": "ex", "items": [
+     {"x": "De stroomgeul ligt dicht bij de oever.", "en": "The channel lies close to the bank."},
+     {"x": "Klei is zwaarder en natter dan zand.", "en": "Clay is heavier and wetter than sand."},
+     {"x": "Het sediment wordt stroomafwaarts afgezet.", "en": "The sediment is deposited downstream."},
+     {"x": "Die laagte in het land is een oude meander.", "en": "That hollow in the land is an old meander."},
+     {"x": "De afzettingen van de rivier maken het land vruchtbaar.", "en": "The river's deposits make the land fertile."},
+     {"x": "Een rivierarm die niet meer stroomt, verzandt langzaam.", "en": "A river arm that no longer flows silts up slowly."},
+     {"x": "Hoe is deze bocht ontstaan?", "en": "How did this bend form?"},
+     {"x": "Zalm zwemt stroomopwaarts.", "en": "Salmon swim upstream."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>De rivier is verlegd geworden</i> is wrong: <i>De rivier is verlegd</i> (or <i>werd verlegd</i>).<br><i>De rivier afzet zand</i> is wrong: <i>De rivier zet zand af</i>.<br><i>De arm heeft verzand</i> is wrong: <i>De arm is verzand</i>."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": ["<i>de loop van de rivier</i>: the course of the river", "<i>in de oude bedding</i>: in the old bed", "<i>op zoek naar</i>: looking for", "<i>zijn oude bedding terug</i>: its old bed back"]}
+   ],
+   "rules": [
+    "Fast on the outside of a bend, slow on the inside: there the river zet zand af",
+    "Verzanden and ontstaan take zijn: is verzand, is ontstaan",
+    "State: De arm is verzand. Process: De loop werd verlegd",
+    "Stroomopwaarts against the flow, stroomafwaarts with it"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Waar zet de rivier zand af?", "en": "Where does the river deposit sand?", "x": "Aan de binnenkant van de bocht stroomt het water langzaam.", "options": ["aan de binnenkant van de bocht", "aan de buitenkant van de bocht", "midden in de stroomgeul"], "optionsEn": ["on the inside of the bend", "on the outside of the bend", "in the middle of the channel"], "answer": 0, "why": "Where the water is slow, it drops sand."},
+     {"q": "\"The old arm has silted up.\": which one?", "options": ["De oude arm heeft verzand.", "De oude arm is verzand geworden.", "De oude arm is verzand."], "answer": 2, "why": "Verzanden takes zijn."},
+     {"q": "Wat is er met de rivier gebeurd?", "en": "What happened to the river?", "x": "De loop van de rivier werd in 1890 verlegd.", "options": ["De rivier werd veel breder gemaakt.", "De rivier liep in dat jaar over.", "De rivier kreeg een andere route."], "optionsEn": ["The river was made much wider.", "The river flooded that year.", "The river got a different route."], "answer": 2, "why": "De loop verleggen = to move the course."},
+     {"q": "Waarom staat het water hier het eerst?", "en": "Why is the water here first?", "x": "De wei ligt in een oude bedding, een halve meter lager dan het land eromheen.", "options": ["omdat de wei hoger ligt", "omdat de wei lager ligt", "omdat de dijk hier kapot is"], "optionsEn": ["because the meadow lies higher", "because the meadow lies lower", "because the dike is broken here"], "answer": 1, "why": "Old beds stay low."},
+     {"q": "\"The river deposits sand.\": which one?", "options": ["De rivier zet zand af.", "De rivier afzet zand.", "De rivier zet af zand."], "answer": 0, "why": "Afzetten splits: zet ... af."},
+     {"q": "Welke stad ligt stroomafwaarts?", "en": "Which town is downstream?", "x": "De IJssel stroomt van Zutphen naar Deventer.", "options": ["Zutphen", "allebei even ver", "Deventer"], "optionsEn": ["Zutphen", "both equally far", "Deventer"], "answer": 2, "why": "Stroomafwaarts: with the flow."},
+     {"q": "Hoe is de laagte ontstaan?", "en": "How did the hollow form?", "x": "De laagte is ontstaan doordat hier vroeger een rivierarm lag.", "options": ["Er is hier gegraven.", "Hier lag vroeger een arm van de rivier.", "De grond is hier verzakt door het verkeer."], "optionsEn": ["Someone dug here.", "An arm of the river used to be here.", "The ground has sunk here because of traffic."], "answer": 1, "why": "Ontstaan doordat."},
+     {"q": "Wat doet een meander?", "en": "What does a meander do?", "x": "Een meander schuift heel langzaam op.", "options": ["Hij blijft altijd op dezelfde plek.", "Hij verdwijnt bij hoog water.", "Hij verplaatst zich langzaam."], "optionsEn": ["It always stays in the same place.", "It disappears at high water.", "It slowly moves."], "answer": 2, "why": "Opschuiven = to move along."}
+    ]},
+    {"kind": "match", "title": "River words", "items": [
+     {"x": "de meander", "en": "river bend"},
+     {"x": "de stroomgeul", "en": "channel"},
+     {"x": "de klei", "en": "clay"},
+     {"x": "verzanden", "en": "to silt up"},
+     {"x": "stroomopwaarts", "en": "upstream"},
+     {"x": "de laagte", "en": "hollow"},
+     {"x": "afzetten", "en": "to deposit"},
+     {"x": "verleggen", "en": "to divert"}
+    ]},
+    {"kind": "gap", "title": "On the river", "help": "Fill in the missing word.", "items": [
+     {"q": "De rivier ___ door het landschap. (kronkelen)", "x": "kronkelt", "en": "The river winds through the landscape.", "why": "Stem kronkel + t."},
+     {"q": "Aan de binnenkant van de bocht zet de rivier zand ___.", "x": "af", "en": "On the inside of the bend the river deposits sand.", "why": "Afzetten splits."},
+     {"q": "De oude arm ___ verzand.", "x": "is", "en": "The old arm has silted up.", "why": "Verzanden takes zijn."},
+     {"q": "De loop van de rivier ___ in 1890 verlegd.", "x": "werd", "alts": ["is"], "en": "The course of the river was moved in 1890.", "why": "A process in the past: werd + participle."},
+     {"q": "Zalm zwemt ___, tegen de stroom in.", "x": "stroomopwaarts", "en": "Salmon swim upstream, against the current.", "why": "Stroomopwaarts."},
+     {"q": "Het water zoekt bij hoog water zijn oude ___ op.", "x": "bedding", "alts": ["loop"], "en": "At high water the water seeks out its old bed.", "why": "De bedding."},
+     {"q": "Zo is de laagte in de wei ___. (ontstaan)", "x": "ontstaan", "en": "That is how the hollow in the meadow formed.", "why": "Ontstaan: is ontstaan, no ge-."},
+     {"q": "Op de oevers ligt veel zand en ___. (clay)", "x": "klei", "en": "There is a lot of sand and clay on the banks.", "why": "De klei."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "The old arm has silted up.", "x": "De oude arm is verzand.", "alts": ["De oude rivierarm is verzand."], "why": "Verzanden takes zijn."},
+     {"en": "The river winds through the meadows.", "x": "De rivier kronkelt door de weilanden.", "alts": ["De rivier kronkelt door de weides.", "De rivier kronkelt door de weiden."], "why": "Kronkelen."},
+     {"en": "The course was moved in the nineteenth century.", "x": "De loop werd in de negentiende eeuw verlegd.", "alts": ["De loop is in de negentiende eeuw verlegd.", "In de negentiende eeuw werd de loop verlegd.", "In de negentiende eeuw is de loop verlegd."], "why": "Verleggen, verlegd."},
+     {"en": "The sand is deposited downstream.", "x": "Het zand wordt stroomafwaarts afgezet.", "alts": ["Stroomafwaarts wordt het zand afgezet."], "why": "The worden passive for a process."},
+     {"en": "How did this hollow form?", "x": "Hoe is deze laagte ontstaan?", "why": "Ontstaan takes zijn."},
+     {"en": "In the old bed there are willows now.", "x": "In de oude bedding staan nu wilgen.", "alts": ["In de oude bedding staan er nu wilgen.", "Nu staan er wilgen in de oude bedding."], "why": "In de oude bedding."},
+     {"en": "Clay is heavier than sand.", "x": "Klei is zwaarder dan zand.", "why": "Zwaarder dan."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a river or a stream you know: where it flows, what the banks look like, and whether it ever floods.", "checks": [
+      {"label": "the river: de rivier, de beek", "type": "regex", "pattern": "rivier|beek|stroom|kanaal"},
+      {"label": "where it flows: stroomt, kronkelt, loopt", "type": "regex", "pattern": "stroomt|kronkelt|loopt|komt uit|mondt"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "In de stad waar ik ben opgegroeid, stroomt een kleine rivier. Hij kronkelt door een park en daarna door de weilanden. Aan de binnenkant van de bochten liggen kleine stranden van zand. In de winter staan de weilanden soms een paar dagen onder water."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-18-l4",
+   "title": "Text craft: results and how sure they are",
+   "canDo": "Sum up research in four sentences: the question, the method, the result and how sure it is.",
+   "intro": "Words for research: an assumption, a method, a result and its margin of error; how to say how sure you are, and a summary of research in four sentences.",
+   "words": [
+    {"x": "het scenario (scenario's)", "en": "scenario"},
+    {"x": "de aanname (aannames, aannamen)", "en": "assumption"},
+    {"x": "de foutmarge (foutmarges)", "en": "margin of error"},
+    {"x": "de schatting (schattingen)", "en": "estimate"},
+    {"x": "schatten", "en": "to estimate"},
+    {"x": "vergelijkbaar met", "en": "comparable with"},
+    {"x": "vrijwel", "en": "virtually, almost"},
+    {"x": "nagenoeg", "en": "almost, nearly"},
+    {"x": "gering", "en": "slight, small"},
+    {"x": "verwaarlozen", "en": "to neglect"},
+    {"x": "tegenspreken (sprak tegen, tegengesproken)", "en": "to contradict"},
+    {"x": "aannemelijk", "en": "plausible, likely"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Research in four steps"},
+    {"t": "table", "head": ["Step", "Dutch", "English"], "rows": [
+     ["Question", "De onderzoekers wilden weten of de oude route even goed werkt.", "The researchers wanted to know whether the old route works as well."],
+     ["Method", "Ze berekenden drie scenario's met een computermodel.", "They calculated three scenarios with a computer model."],
+     ["Result", "De uitkomst laat zien dat het water bijna even ver zakt.", "The result shows that the water drops almost as far."],
+     ["How sure", "Het verschil valt binnen de foutmarge.", "The difference is within the margin of error."]
+    ], "targetCols": [1]},
+    {"t": "p", "html": "Write the method in the past (<i>De onderzoekers berekenden</i>) and the result in the present (<i>De uitkomst laat zien dat</i>). Every calculation rests on assumptions (<i>aannames</i>): how much rain, how high the sea. Say them, and say how sure the result is."},
+    {"t": "h", "text": "How sure"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Het lijkt erop dat de nieuwe route werkt.", "It looks as if the new route works."],
+     ["Naar schatting zakt het water 29 centimeter.", "The water drops an estimated 29 centimetres."],
+     ["De uitkomst is vergelijkbaar met die van vorig jaar.", "The result is comparable with last year's."],
+     ["Het verschil is gering.", "The difference is slight."],
+     ["Het verschil is aanzienlijk.", "The difference is considerable."],
+     ["Het verschil is te verwaarlozen.", "The difference is negligible."],
+     ["De nieuwe route werkt vrijwel even goed.", "The new route works virtually as well."],
+     ["Het is aannemelijk dat het klopt.", "It is plausible that it is right."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "<i>Vrijwel</i> and <i>nagenoeg</i> are formal for <i>bijna</i>. Verbs about evidence: <i>aantonen</i> (to show, prove), <i>bevestigen</i> (to confirm), <i>weerleggen</i> (to refute), <i>tegenspreken</i> (to contradict: <i>De nieuwe cijfers spreken de oude tegen</i>)."},
+    {"t": "ex", "items": [
+     {"x": "De berekening rust op twee aannames.", "en": "The calculation rests on two assumptions."},
+     {"x": "We hebben drie scenario's doorgerekend.", "en": "We worked through three scenarios."},
+     {"x": "Volgens de schatting komen er tweeduizend bezoekers.", "en": "According to the estimate two thousand visitors will come."},
+     {"x": "Het model heeft een foutmarge van tien centimeter.", "en": "The model has a margin of error of ten centimetres."},
+     {"x": "De kosten zijn nagenoeg gelijk.", "en": "The costs are almost the same."},
+     {"x": "De uitkomst spreekt het eerste onderzoek niet tegen.", "en": "The result does not contradict the first study."},
+     {"x": "Het onderzoek toont aan dat de oude route werkt.", "en": "The research shows that the old route works."},
+     {"x": "Hoe hoog schat u de kosten?", "en": "How high do you estimate the costs?"}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>De uitkomst is vergelijkbaar aan de vorige</i> is wrong: <i>vergelijkbaar met de vorige</i>.<br><i>Ze tegensprak hem</i> is wrong: <i>Ze sprak hem tegen</i>."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": ["<i>naar schatting</i>: an estimated", "<i>het verschil is te verwaarlozen</i>: the difference is negligible", "<i>vrijwel even goed</i>: almost as well", "<i>met een foutmarge van</i>: with a margin of error of"]}
+   ],
+   "rules": [
+    "Research in four sentences: question, method (past), result (present), how sure",
+    "Vergelijkbaar met; naar schatting; met een foutmarge van",
+    "Vrijwel and nagenoeg are formal for bijna",
+    "Tegenspreken splits: Ze sprak hem tegen"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Hoe groot is het verschil?", "en": "How big is the difference?", "x": "Het verschil tussen de twee routes is te verwaarlozen.", "options": ["groter dan de onderzoekers dachten", "nog niet helemaal bekend", "zo klein dat het niet telt"], "optionsEn": ["bigger than the researchers thought", "not completely known yet", "so small that it doesn't count"], "answer": 2, "why": "Te verwaarlozen = negligible."},
+     {"q": "\"comparable with the first one\": which one?", "options": ["vergelijkbaar aan de eerste", "vergelijkbaar met de eerste", "vergelijkbaar als de eerste"], "answer": 1, "why": "Vergelijkbaar met."},
+     {"q": "Hoe zeker is de uitkomst?", "en": "How certain is the result?", "x": "Het model heeft een foutmarge van tien centimeter. Het verschil is drie centimeter.", "options": ["Het verschil valt binnen de foutmarge.", "Het verschil van drie centimeter is zeker.", "Het model werkt bij dit verschil niet."], "optionsEn": ["The difference is within the margin of error.", "The difference of three centimetres is certain.", "The model doesn't work with this difference."], "answer": 0, "why": "Three is less than ten."},
+     {"q": "Wat betekent vrijwel hier?", "en": "What does vrijwel mean here?", "x": "De nieuwe route werkt vrijwel even goed.", "options": ["bijna", "veel", "helemaal niet"], "optionsEn": ["almost", "much", "not at all"], "answer": 0, "why": "Vrijwel = bijna."},
+     {"q": "\"She contradicted him.\": which one?", "options": ["Ze tegensprak hem.", "Ze sprak hem tegen.", "Ze sprak tegen hem."], "answer": 1, "why": "Tegenspreken splits; tegen hem spreken is to speak to him."},
+     {"q": "Wat zeggen de nieuwe cijfers?", "en": "What do the new figures say?", "x": "De nieuwe cijfers spreken het eerste onderzoek tegen.", "options": ["Ze zeggen precies hetzelfde als het eerste onderzoek.", "Ze zijn nog niet in een tijdschrift verschenen.", "Ze zeggen iets anders dan het eerste onderzoek."], "optionsEn": ["They say exactly the same as the first study.", "They haven't appeared in a journal yet.", "They say something different from the first study."], "answer": 2, "why": "Tegenspreken = to contradict."},
+     {"q": "Hoeveel mensen kwamen er?", "en": "How many people came?", "x": "Naar schatting kwamen er vierhonderd mensen.", "options": ["ongeveer vierhonderd", "precies vierhonderd", "meer dan vierhonderd"], "optionsEn": ["about four hundred", "exactly four hundred", "more than four hundred"], "answer": 0, "why": "Naar schatting = an estimated."},
+     {"q": "Welke zin hoort bij de methode?", "en": "Which sentence belongs to the method?", "options": ["De onderzoekers berekenden drie scenario's.", "De uitkomst laat zien dat het werkt.", "Het verschil tussen de twee routes is erg gering."], "optionsEn": ["The researchers calculated three scenarios.", "The result shows that it works.", "The difference between the two routes is very slight."], "answer": 0, "why": "The method: what they did, in the past."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word.", "items": [
+     {"q": "De uitkomst is vergelijkbaar ___ die van vorig jaar.", "x": "met", "en": "The result is comparable with last year's.", "why": "Vergelijkbaar met."},
+     {"q": "Naar ___ zakt het water 29 centimeter.", "x": "schatting", "en": "The water drops an estimated 29 centimetres.", "why": "Naar schatting."},
+     {"q": "Het model heeft een ___ van tien centimeter. (margin of error)", "x": "foutmarge", "en": "The model has a margin of error of ten centimetres.", "why": "De foutmarge."},
+     {"q": "Het verschil is te ___.", "x": "verwaarlozen", "en": "The difference is negligible.", "why": "Te verwaarlozen."},
+     {"q": "De nieuwe cijfers spreken de oude ___.", "x": "tegen", "en": "The new figures contradict the old ones.", "why": "Tegenspreken splits."},
+     {"q": "De berekening rust op twee ___. (assumptions)", "x": "aannames", "alts": ["aannamen"], "en": "The calculation rests on two assumptions.", "why": "De aanname, de aannames."},
+     {"q": "Het onderzoek ___ aan dat de route werkt. (aantonen)", "x": "toont", "en": "The research shows that the route works.", "why": "Aantonen splits: toont aan."},
+     {"q": "We hebben drie ___ doorgerekend. (scenarios)", "x": "scenario's", "en": "We worked through three scenarios.", "why": "Het scenario, de scenario's."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "The difference is slight.", "x": "Het verschil is gering.", "alts": ["Het verschil is klein."], "why": "Gering."},
+     {"en": "The result is comparable with the first calculation.", "x": "De uitkomst is vergelijkbaar met de eerste berekening.", "why": "Vergelijkbaar met."},
+     {"en": "That is an estimate.", "x": "Dat is een schatting.", "why": "De schatting."},
+     {"en": "The new route works almost as well.", "x": "De nieuwe route werkt bijna even goed.", "alts": ["De nieuwe route werkt vrijwel even goed.", "De nieuwe route werkt nagenoeg even goed.", "De nieuwe route werkt bijna net zo goed."], "why": "Even goed."},
+     {"en": "It is plausible that the model is right.", "x": "Het is aannemelijk dat het model klopt.", "alts": ["Het is aannemelijk dat het model gelijk heeft."], "why": "Aannemelijk; the verb last after dat."},
+     {"en": "Nobody contradicted her.", "x": "Niemand sprak haar tegen.", "alts": ["Niemand heeft haar tegengesproken."], "why": "Tegenspreken splits."},
+     {"en": "How high do you estimate the costs? (formal)", "x": "Hoe hoog schat u de kosten?", "why": "Schatten."}
+    ]},
+    {"kind": "fix", "title": "A student's summary", "help": "A student sums up a lecture for her study group. Each line has one mistake. Put it right.", "items": [
+     {"bad": "Gisteren heb ik de lezing van mevrouw Vermeulen over oude rivierarmen gevolgt.", "x": "Gisteren heb ik de lezing van mevrouw Vermeulen over oude rivierarmen gevolgd.", "en": "Yesterday I attended Ms Vermeulen's talk on old river arms.", "why": "Volgen: stem volg, so -d."},
+     {"bad": "Ze begon met kaarten van drie eeuwen, die laten zien dat de rivier vaak van loop is verandert.", "x": "Ze begon met kaarten van drie eeuwen, die laten zien dat de rivier vaak van loop is veranderd.", "en": "She began with maps from three centuries, which show that the river has often changed course.", "why": "Veranderen: veranderd, with d."},
+     {"bad": "Volgens haar oude beddingen blijven lager dan het land eromheen.", "x": "Volgens haar blijven oude beddingen lager dan het land eromheen.", "en": "According to her, old beds stay lower than the land around them.", "why": "After volgens haar the verb comes next."},
+     {"bad": "Daarom stroomt het water bij hoog water er eerst naartoe er.", "x": "Daarom stroomt het water bij hoog water er eerst naartoe.", "en": "That's why at high water the water flows there first.", "why": "One er."},
+     {"bad": "Ze wees erop dat een oude arm nooit helemaal verzandt is.", "x": "Ze wees erop dat een oude arm nooit helemaal verzand is.", "alts": ["Ze wees erop dat een oude arm nooit helemaal verzandt."], "en": "She pointed out that an old arm never silts up completely.", "why": "The participle: verzand."},
+     {"bad": "Een student vroeg of een oude arm vandaag weer water kan dragen, en zij antwoordde dat het afhangt aan wat er is gebouwd.", "x": "Een student vroeg of een oude arm vandaag weer water kan dragen, en zij antwoordde dat het afhangt van wat er is gebouwd.", "en": "A student asked whether an old arm could carry water again today, and she answered that it depends on what has been built.", "why": "Afhangen van."},
+     {"bad": "De uitkomst van haar eigen berekening is vergelijkbaar aan die van het waterschap.", "x": "De uitkomst van haar eigen berekening is vergelijkbaar met die van het waterschap.", "en": "The result of her own calculation is comparable with the water board's.", "why": "Vergelijkbaar met."},
+     {"bad": "Het verschil is gering, maar is wel interessant.", "x": "Het verschil is gering, maar het is wel interessant.", "en": "The difference is slight, but it is interesting.", "why": "Never drop het."},
+     {"bad": "Kortom, de rivier vergeet niets en wij moeten daar rekening mee houden mee.", "x": "Kortom, de rivier vergeet niets en wij moeten daar rekening mee houden.", "en": "In short, the river forgets nothing and we must take that into account.", "why": "Daar ... mee: one mee."},
+     {"bad": "Ik heb de dia's nog niet, want die is alleen voor studenten.", "x": "Ik heb de dia's nog niet, want die zijn alleen voor studenten.", "en": "I don't have the slides yet, because they're only for students.", "why": "De dia's: plural, zijn."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Think of something you once worked out or measured: a journey time, a budget, a recipe. Write three or four sentences: what you wanted to know, how you did it, what came out, and how sure you are.", "checks": [
+      {"label": "the result: de uitkomst, het resultaat, kwam uit", "type": "regex", "pattern": "uitkomst|resultaat|kwam .*uit|bleek"},
+      {"label": "how sure: ongeveer, naar schatting, gering, vrijwel", "type": "regex", "pattern": "ongeveer|naar schatting|gering|vrijwel|nagenoeg|foutmarge|zeker|aannemelijk"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Ik wilde weten of ik sneller met de fiets of met de bus naar mijn werk ga. Twee weken lang heb ik elke dag de tijd opgeschreven. De uitkomst was dat de fiets naar schatting vier minuten sneller is. Het verschil is gering, maar bij regen kies ik toch de bus."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-18-story",
+   "title": "The river forgets nothing",
+   "band": "B2",
+   "recap": "In a forgotten tin among Kees's papers, Clare found a deed of 1883, the year his great-grandfather bought the house. It says the plot borders on a ditch and 'het oude diep', the same words as on the page of 1926. In the same tin lay a poem in pencil by Kees's father about the river coming back to look for its old bed. Kees will think about lending it to the exhibition. When Clare laid the deed beside Bas's height map with its low line, Kees followed the line with his finger and said only: 'Then it has to go there.'",
+   "cast": [
+    ["Ellen Vermeulen", "55, lecturer in river science at the hogeschool in Deventer"],
+    ["Bas Wolters", "Gert's son, works at the water board"],
+    ["Yara Haddad", "historian at the museum in Zutphen"],
+    ["Daan", "Clare's partner, a physics teacher"]
+   ],
+   "gloss": [
+    {"x": "de aula", "en": "main hall (of a school or university)"},
+    {"x": "de geograaf (geografen)", "en": "geographer"},
+    {"x": "rechttrekken (trok recht)", "en": "to straighten"},
+    {"x": "de vragenronde", "en": "question time"},
+    {"x": "doorstrepen (streepte door)", "en": "to cross out"},
+    {"x": "aanwijzen (wees aan)", "en": "to point out"},
+    {"x": "de map (mappen)", "en": "folder"},
+    {"x": "het blokje", "en": "small block"}
+   ],
+   "paras": [
+    [
+     {"x": "Op donderdag 1 juni nam Yara Clare en Daan mee naar een lezing in de aula van de hogeschool in Deventer.", "en": "On Thursday 1 June Yara took Clare and Daan to a talk in the main hall of the hogeschool in Deventer."},
+     {"x": "De spreker was Ellen Vermeulen, een geograaf die al 30 jaar onderzoek doet naar de IJssel.", "en": "The speaker was Ellen Vermeulen, a geographer who has been researching the IJssel for thirty years."},
+     {"x": "De zaal zat vol. Op de eerste rij zat Bas, met een schrift op zijn knieën.", "en": "The hall was full. In the front row sat Bas, with a notebook on his knees."},
+     {"x": "Yara had drie plaatsen gereserveerd, want de avond was binnen een dag vol.", "en": "Yara had reserved three seats, because the evening was full within a day."}
+    ],
+    [
+     {"x": "Ellen liet kaarten zien uit drie eeuwen.", "en": "Ellen showed maps from three centuries."},
+     {"x": "Op elke kaart lag de rivier net ergens anders: hij kronkelde, verzandde, werd door mensen rechtgetrokken en ging daarna weer kronkelen.", "en": "On each map the river lay just somewhere else: it wound, silted up, was straightened by people and then began to wind again."},
+     {"x": "'Een rivier is geen lijn op een kaart,' zei ze. 'Het is een beweging.'", "en": "'A river isn't a line on a map,' she said. 'It's a movement.'"},
+     {"x": "Daarna liet ze zien dat oude beddingen lager blijven dan het land eromheen, en dat het water bij elk hoog water eerst daarheen stroomt.", "en": "Then she showed that old beds stay lower than the land around them, and that at every high water the water flows there first."},
+     {"x": "'De rivier vergeet niets,' zei ze. 'Wij wel.'", "en": "'The river forgets nothing,' she said. 'We do.'"}
+    ],
+    [
+     {"x": "Clare maakte de hele avond aantekeningen.", "en": "Clare took notes all evening."},
+     {"x": "Kees was niet meegegaan, omdat een avond in een volle zaal hem te veel werd, en ze had beloofd dat ze alles zou opschrijven.", "en": "Kees hadn't come, because an evening in a full hall was too much for him, and she had promised to write everything down."},
+     {"x": "In de trein naar huis maakte ze van twee bladzijden aantekeningen een samenvatting van acht zinnen.", "en": "On the train home she turned two pages of notes into a summary of eight sentences."},
+     {"x": "Daan las mee en wees één zin aan. 'Dat is wat jij denkt,' zei hij. 'Niet wat zij zei.'", "en": "Daan read along and pointed to one sentence. 'That's what you think,' he said. 'Not what she said.'"},
+     {"x": "Clare las de zin nog eens: 'Misschien heeft de rivier het huis van Kees nooit vergeten.' Toen streepte ze hem door.", "en": "Clare read the sentence again: 'Perhaps the river has never forgotten Kees's house.' Then she crossed it out."}
+    ],
+    [
+     {"x": "In de vragenronde stak Bas zijn hand op.", "en": "At question time Bas put up his hand."},
+     {"x": "Hij vroeg of een oude arm vandaag nog water zou kunnen dragen, als je er een geul in groef.", "en": "He asked whether an old arm could still carry water today, if you dug a channel in it."},
+     {"x": "Ellen dacht even na. 'Dat hangt ervan af wat er sinds die tijd in gebouwd is,' zei ze. 'Een weg, een wijk, een boerderij. De rivier vraagt niet om toestemming. Wij wel.'", "en": "Ellen thought for a moment. 'That depends on what has been built in it since then,' she said. 'A road, a housing estate, a farm. The river doesn't ask permission. We do.'"},
+     {"x": "Bas schreef iets op en keek niet meer op.", "en": "Bas wrote something down and didn't look up again."}
+    ],
+    [
+     {"x": "Na afloop liep Yara met haar telefoon naar voren.", "en": "Afterwards Yara went up to the front with her phone."},
+     {"x": "Ze liet Ellen een foto zien van de akte van 1883 en daarna een van de bladzijde uit 1926, met de twee woorden in potlood.", "en": "She showed Ellen a photo of the deed of 1883 and then one of the page from 1926, with the two words in pencil."},
+     {"x": "Ellen keek lang, vergrootte de foto en keek nog langer.", "en": "Ellen looked for a long time, enlarged the photo and looked even longer."},
+     {"x": "'Heeft u die schriften nog?' vroeg ze. 'Alle jaren? Die wil ik graag zien.'", "en": "'Do you still have those notebooks?' she asked. 'All the years? I'd very much like to see them.'"},
+     {"x": "Ze schreef haar e-mailadres op de achterkant van Yara's programma.", "en": "She wrote her email address on the back of Yara's programme."}
+    ],
+    [
+     {"x": "Een week later zat Bas 's avonds laat nog op kantoor.", "en": "A week later Bas was still at the office late in the evening."},
+     {"x": "Hij liet het model nog één keer rekenen, met een nevengeul langs de oude bedding, de route uit de map die Annemiek hem in februari had gegeven.", "en": "He had the model calculate once more, with a side channel along the old bed, the route from the folder Annemiek had given him in February."},
+     {"x": "De uitkomst verbaasde hem. Stroomafwaarts zakte het water bij hoog water naar schatting 29 centimeter, tegen 32 bij de route uit het plan.", "en": "The result surprised him. Downstream, at high water, the water level dropped an estimated 29 centimetres, against 32 with the route in the plan."},
+     {"x": "Het verschil viel binnen de foutmarge.", "en": "The difference was within the margin of error."},
+     {"x": "Hij probeerde het nog twee keer, met andere aannames. De uitkomst bleef vrijwel hetzelfde.", "en": "He tried twice more, with other assumptions. The result stayed almost the same."},
+     {"x": "En de geul bleef 400 meter van de boerderij van zijn vader af.", "en": "And the channel stayed four hundred metres away from his father's farm."}
+    ],
+    [
+     {"x": "Toen zoomde hij in op het scherm.", "en": "Then he zoomed in on the screen."},
+     {"x": "De nieuwe geul liep precies door de plek waar het huis van Kees stond, langs de sloot en onder de wilgen door.", "en": "The new channel ran exactly through the place where Kees's house stood, along the ditch and under the willows."},
+     {"x": "Op het scherm stond het huis als een klein grijs blokje, midden in de blauwe lijn.", "en": "On the screen the house was a small grey block, right in the middle of the blue line."},
+     {"x": "Bas las de uitkomst drie keer.", "en": "Bas read the result three times."},
+     {"x": "Daarna sloot hij zijn laptop en stuurde die avond niemand iets.", "en": "Then he closed his laptop and sent nobody anything that evening."}
+    ]
+   ],
+   "questions": [
+    {"q": "Waar was de lezing?", "en": "Where was the talk?", "options": ["in het museum in Zutphen", "op de hogeschool in Deventer", "op het kantoor van het waterschap"], "optionsEn": ["at the museum in Zutphen", "at the hogeschool in Deventer", "at the water board's office"], "answer": 1},
+    {"q": "Wat liet Ellen zien op de kaarten uit drie eeuwen?", "en": "What did Ellen show on the maps from three centuries?", "options": ["dat de rivier steeds ergens anders lag", "dat de dijken steeds hoger werden", "dat de rivier altijd op dezelfde plek bleef"], "optionsEn": ["that the river kept lying somewhere else", "that the dikes kept getting higher", "that the river always stayed in the same place"], "answer": 0},
+    {"q": "Waarom maakte Clare aantekeningen?", "en": "Why did Clare take notes?", "options": ["Ze moest een stuk voor de krant schrijven.", "Ze had Kees beloofd alles op te schrijven.", "Bas had haar dat gevraagd."], "optionsEn": ["She had to write a piece for the paper.", "She had promised Kees to write everything down.", "Bas had asked her to."], "answer": 1},
+    {"q": "Waarom streepte Clare een zin door?", "en": "Why did Clare cross out a sentence?", "options": ["De zin was te lang voor Kees.", "Er stond een fout in de cijfers.", "Het was haar eigen gedachte."], "optionsEn": ["The sentence was too long for Kees.", "There was a mistake in the figures.", "It was her own thought."], "answer": 2},
+    {"q": "Waar hangt het volgens Ellen van af of een oude arm weer water kan dragen?", "en": "According to Ellen, what does it depend on whether an old arm can carry water again?", "accept": ["van wat er in gebouwd is", "wat er in gebouwd is", "van wat er sinds die tijd in gebouwd is", "wat er gebouwd is", "van wat er gebouwd is"]},
+    {"q": "Wat wilde Ellen graag zien?", "en": "What did Ellen want to see?", "options": ["de schriften van de vader van Kees", "het huis van Kees aan de rivier", "de nieuwe hoogtekaart van het waterschap"], "optionsEn": ["the notebooks of Kees's father", "Kees's house by the river", "the water board's new height map"], "answer": 0},
+    {"q": "Hoeveel zakt het water stroomafwaarts met de route langs de oude bedding?", "en": "How much does the water drop downstream with the route along the old bed?", "accept": ["29 centimeter", "29 cm", "29", "naar schatting 29 centimeter", "negenentwintig centimeter", "ongeveer 29 centimeter"]},
+    {"q": "Klopt het dat de nieuwe route de boerderij van Gert spaart?", "en": "Is it true that the new route spares Gert's farm?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 0},
+    {"q": "Waar loopt de nieuwe geul precies doorheen?", "en": "Exactly where does the new channel run through?", "options": ["door het land van de boerderij van Gert", "door het oude centrum van Zutphen", "door de plek van het huis van Kees"], "optionsEn": ["through the land of Gert's farm", "through the old centre of Zutphen", "through the place where Kees's house stands"], "answer": 2},
+    {"q": "Waarom stuurde Bas die avond waarschijnlijk niemand iets?", "en": "Why probably did Bas send nobody anything that evening?", "options": ["De uitkomst raakt het huis van Kees.", "Hij vertrouwde het model eigenlijk niet.", "Hij was te moe om nog mails te sturen."], "optionsEn": ["The result affects Kees's house.", "He didn't really trust the model.", "He was too tired to send any more emails."], "answer": 0}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-18-t1",
+   "title": "The hogeschool's lecture series",
+   "band": "B2",
+   "gloss": [
+    {"x": "de lezingenreeks", "en": "lecture series"},
+    {"x": "de landschapsarchitect", "en": "landscape architect"},
+    {"x": "terugkijken", "en": "to watch again (online)"},
+    {"x": "vol is vol", "en": "when it's full, it's full"},
+    {"x": "de aula", "en": "main hall (of a school or university)"},
+    {"x": "de voorkennis", "en": "prior knowledge"},
+    {"x": "de ecoloog (ecologen)", "en": "ecologist"}
+   ],
+   "paras": [
+    [
+     {"x": "Lezingenreeks: Water en landschap", "en": "Lecture series: Water and landscape"},
+     {"x": "Drie gratis avonden voor iedereen, in de aula van de hogeschool", "en": "Three free evenings for everyone, in the main hall of the hogeschool"}
+    ],
+    [
+     {"x": "Waar komt ons landschap vandaan, en waar gaat het naartoe?", "en": "Where does our landscape come from, and where is it going?"},
+     {"x": "In deze reeks vertellen drie sprekers over water, land en mensen in het IJsseldal.", "en": "In this series three speakers talk about water, land and people in the IJssel valley."},
+     {"x": "De lezingen zijn bedoeld voor een breed publiek: voorkennis is niet nodig.", "en": "The talks are meant for a wide audience: no prior knowledge is needed."},
+     {"x": "Na elke lezing is er tijd voor vragen uit de zaal.", "en": "After each talk there is time for questions from the audience."}
+    ],
+    [
+     {"x": "Donderdag 18 mei: Leven in de uiterwaarden", "en": "Thursday 18 May: Living in the river meadows"},
+     {"x": "Een ecoloog vertelt over de planten, vogels en vissen die alleen in de uiterwaarden voorkomen, en over wat er verandert als een uiterwaard vaker onder water staat.", "en": "An ecologist talks about the plants, birds and fish found only in the river meadows, and about what changes when a meadow is under water more often."}
+    ],
+    [
+     {"x": "Donderdag 1 juni: Oude rivierarmen in het IJsseldal", "en": "Thursday 1 June: Old river arms in the IJssel valley"},
+     {"x": "Ellen Vermeulen, docent riviergeografie, laat met kaarten uit drie eeuwen zien hoe de IJssel steeds van loop veranderde.", "en": "Ellen Vermeulen, lecturer in river geography, uses maps from three centuries to show how the IJssel kept changing course."},
+     {"x": "Waarom blijven oude beddingen laag, en wat betekent dat voor plannen van nu?", "en": "Why do old beds stay low, and what does that mean for today's plans?"},
+     {"x": "Ze neemt ook kaarten mee uit het archief van het waterschap.", "en": "She is also bringing maps from the water board's archive."}
+    ],
+    [
+     {"x": "Donderdag 15 juni: Wonen met water", "en": "Thursday 15 June: Living with water"},
+     {"x": "Een landschapsarchitect laat voorbeelden zien uit binnen- en buitenland: huizen die mee kunnen drijven, boerderijen op een terp, wijken met ruimte voor regenwater.", "en": "A landscape architect shows examples from home and abroad: houses that can float, farms on a mound, neighbourhoods with room for rainwater."}
+    ],
+    [
+     {"x": "Praktische informatie", "en": "Practical information"},
+     {"x": "De lezingen beginnen om 19.30 uur en duren tot ongeveer 21.00 uur, met een korte pauze. De zaal is open vanaf 19.00 uur; er is koffie en thee.", "en": "The talks start at 7.30 p.m. and last until about 9 p.m., with a short break. The hall opens at 7 p.m.; there is coffee and tea."},
+     {"x": "De toegang is gratis, maar u moet zich wel per avond aanmelden via onze website. De aula heeft 200 plaatsen: vol is vol.", "en": "Admission is free, but you must sign up for each evening through our website. The hall has two hundred seats: when it's full, it's full."},
+     {"x": "Kunt u toch niet komen? Meld u dan af, zodat iemand anders uw plaats kan krijgen.", "en": "Can't come after all? Then cancel, so that someone else can have your seat."},
+     {"x": "De lezingen worden opgenomen en zijn een week later terug te kijken op onze website.", "en": "The talks are recorded and can be watched again on our website a week later."},
+     {"x": "De hogeschool ligt op tien minuten lopen van het station. Er zijn weinig parkeerplaatsen; kom dus liever met de fiets of het openbaar vervoer.", "en": "The hogeschool is a ten-minute walk from the station. There are few parking spaces, so you'd better come by bike or public transport."}
+    ]
+   ],
+   "questions": [
+    {"q": "Voor wie zijn de lezingen bedoeld?", "en": "Who are the talks meant for?", "options": ["alleen voor studenten van de hogeschool", "voor iedereen, ook zonder voorkennis", "voor mensen die in de uiterwaarden wonen"], "optionsEn": ["only for the hogeschool's students", "for everyone, also without prior knowledge", "for people who live in the river meadows"], "answer": 1},
+    {"q": "Waar gaat de eerste lezing over?", "en": "What is the first talk about?", "options": ["over huizen die bij hoog water kunnen drijven", "over planten en dieren in de uiterwaarden", "over oude kaarten van de IJssel uit drie eeuwen"], "optionsEn": ["houses that can float at high water", "plants and animals in the river meadows", "old maps of the IJssel from three centuries"], "answer": 1},
+    {"q": "Wanneer spreekt Ellen Vermeulen?", "en": "When is Ellen Vermeulen speaking?", "accept": ["op donderdag 1 juni", "donderdag 1 juni", "1 juni", "op 1 juni", "op donderdag één juni"]},
+    {"q": "Wat laat de landschapsarchitect onder meer zien?", "en": "What does the landscape architect show, among other things?", "options": ["kaarten uit drie eeuwen", "vogels in de uiterwaarden", "boerderijen op een terp"], "optionsEn": ["maps from three centuries", "birds in the river meadows", "farms on a mound"], "answer": 2},
+    {"q": "Hoe laat gaat de zaal open?", "en": "What time does the hall open?", "options": ["om 19.00 uur", "om 19.30 uur", "om 21.00 uur"], "optionsEn": ["at 7 p.m.", "at 7.30 p.m.", "at 9 p.m."], "answer": 0},
+    {"q": "Wat moet je doen om een lezing bij te wonen?", "en": "What must you do to attend a talk?", "options": ["een kaartje kopen bij de ingang van de zaal", "lid worden van de hogeschool", "je per avond aanmelden via de website"], "optionsEn": ["buy a ticket at the entrance to the hall", "become a member of the hogeschool", "sign up for each evening through the website"], "answer": 2},
+    {"q": "Wat kun je doen als je een lezing hebt gemist?", "en": "What can you do if you missed a talk?", "options": ["de dia's per mail vragen", "de opname later op de website bekijken", "de lezing de week daarna opnieuw bijwonen"], "optionsEn": ["ask for the slides by email", "watch the recording later on the website", "attend the talk again the week after"], "answer": 1},
+    {"q": "Waarom kun je beter niet met de auto komen?", "en": "Why had you better not come by car?", "options": ["Er zijn weinig parkeerplaatsen.", "De hogeschool ligt ver van de weg.", "Parkeren is er erg duur."], "optionsEn": ["There are few parking spaces.", "The hogeschool is far from the road.", "Parking is very expensive there."], "answer": 0}
+   ]
+  },
+  {
+   "id": "b2-18-t2",
+   "title": "From a weekend paper: the river forgets nothing",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {"id": "A", "para": 2, "at": 4},
+    {"id": "B", "para": 4, "at": 1},
+    {"id": "C", "para": 6, "at": 0}
+   ],
+   "gloss": [
+    {"x": "inzoomen", "en": "to zoom in"},
+    {"x": "verlaten", "en": "abandoned"},
+    {"x": "wegschuren", "en": "to scour away"},
+    {"x": "uitslijten", "en": "to wear out, to carve"},
+    {"x": "normaliseren", "en": "here: to straighten and deepen (a river)"},
+    {"x": "afvoeren", "en": "to carry away"},
+    {"x": "het grondwater", "en": "groundwater"},
+    {"x": "de lasermeting (lasermetingen)", "en": "laser measurement"},
+    {"x": "de boorkern (boorkernen)", "en": "drill core"},
+    {"x": "afsnijden (sneed af, afgesneden)", "en": "to cut off"},
+    {"x": "grof", "en": "coarse"},
+    {"x": "de waterbouwer (waterbouwers)", "en": "hydraulic engineer"},
+    {"x": "het bedrijventerrein", "en": "business park"}
+   ],
+   "paras": [
+    [
+     {"x": "Wie op een hoogtekaart van Nederland inzoomt op het rivierengebied, ziet iets wat je vanaf de dijk niet ziet.", "en": "Anyone who zooms in on the river area on a height map of the Netherlands sees something you can't see from the dike."},
+     {"x": "Vanaf de dijk lijkt het gewoon weiland, met koeien, sloten en hier en daar een rij wilgen.", "en": "From the dike it looks like ordinary meadow, with cows, ditches and here and there a row of willows."},
+     {"x": "Op de kaart lopen door de weilanden lange, smalle, kronkelende lijnen, vaak maar een paar decimeter lager dan het land eromheen.", "en": "On the map, long, narrow, winding lines run through the meadows, often only a few decimetres lower than the land around them."},
+     {"x": "Het zijn oude rivierarmen en beddingen, soms eeuwen geleden verlaten.", "en": "They are old river arms and beds, sometimes abandoned centuries ago."},
+     {"x": "Ze vertellen hoe de rivier vroeger liep, en ze vertellen ook iets over de toekomst.", "en": "They tell how the river used to run, and they also tell something about the future."}
+    ],
+    [
+     {"x": "Een rivier ligt nooit stil.", "en": "A river never lies still."},
+     {"x": "In een bocht stroomt het water aan de buitenkant snel en schuurt het de oever weg; aan de binnenkant stroomt het langzaam en zet het zand en klei af.", "en": "In a bend the water flows fast on the outside and scours the bank away; on the inside it flows slowly and deposits sand and clay."},
+     {"x": "Zo schuift een meander in de loop van de jaren langzaam op.", "en": "That is how a meander slowly moves over the years."},
+     {"x": "Bij een grote overstroming kan een rivier bovendien in korte tijd een nieuwe geul uitslijten en de oude laten liggen.", "en": "In a big flood a river can moreover carve a new channel in a short time and leave the old one behind."},
+     {"x": "Zulke oude geulen blijven lager dan het land eromheen, omdat er minder sediment in terechtkomt dan op de oevers van de rivier zelf.", "en": "Such old channels stay lower than the land around them, because less sediment ends up in them than on the banks of the river itself."}
+    ],
+    [
+     {"x": "Eeuwenlang hebben mensen de rivieren een handje geholpen.", "en": "For centuries people have given the rivers a helping hand."},
+     {"x": "Ze bouwden dijken, groeven bochten af en legden de loop van een rivier soms honderden meters verder.", "en": "They built dikes, cut off bends and sometimes moved a river's course hundreds of metres."},
+     {"x": "In de negentiende en de twintigste eeuw werden de grote rivieren genormaliseerd: rechter, smaller en dieper gemaakt, zodat schepen er beter konden varen en het ijs sneller werd afgevoerd.", "en": "In the nineteenth and twentieth centuries the big rivers were normalised: made straighter, narrower and deeper, so that ships could sail better and the ice was carried away faster."},
+     {"x": "Een afgesneden bocht bleef vaak nog jaren als een smal, stil water in het land liggen.", "en": "A bend that had been cut off often lay in the land for years as a narrow, still stretch of water."},
+     {"x": "Wat overbleef van de oude bochten, werd weiland, bos of akker.", "en": "What was left of the old bends became meadow, woodland or farmland."}
+    ],
+    [
+     {"x": "Op het eerste gezicht is er van de oude armen dan ook weinig meer te zien.", "en": "At first sight, then, there is little left to see of the old arms."},
+     {"x": "Bij hoog water vullen ze zich als eerste, omdat het grondwater er hoog staat en het rivierwater via de laagste punten naar binnen stroomt.", "en": "At high water they fill first, because the groundwater is high there and the river water flows in through the lowest points."},
+     {"x": "Boeren in het rivierengebied weten dat al eeuwen: het laagste stuk van de wei is het eerst nat.", "en": "Farmers in the river area have known that for centuries: the lowest part of the meadow is the first to get wet."},
+     {"x": "'De rivier vergeet niets,' zegt fysisch geograaf Marleen Oosterhof.", "en": "'The river forgets nothing,' says physical geographer Marleen Oosterhof."},
+     {"x": "'Wat ooit zijn bedding was, zoekt hij bij hoog water weer op. Ook als er inmiddels koeien op staan.'", "en": "'Whatever was once its bed, it seeks out again at high water. Even if there are cows standing on it by now.'"}
+    ],
+    [
+     {"x": "Hoe weten onderzoekers waar die oude lopen liggen?", "en": "How do researchers know where those old courses lie?"},
+     {"x": "Het belangrijkste hulpmiddel is een hoogtekaart van heel Nederland, gemaakt met lasermetingen vanuit vliegtuigen. Op zo'n kaart is een verschil van tien centimeter al goed te zien.", "en": "The most important tool is a height map of the whole of the Netherlands, made with laser measurements from aircraft. On such a map a difference of ten centimetres can already be seen clearly."},
+     {"x": "Daarnaast gebruiken ze oude kaarten en boorkernen, die laten zien welke laag zand of klei waar ligt.", "en": "They also use old maps and drill cores, which show which layer of sand or clay lies where."},
+     {"x": "Waar onder een laag klei ineens grof zand zit, heeft ooit een rivier gestroomd.", "en": "Where there is suddenly coarse sand under a layer of clay, a river once flowed."},
+     {"x": "En ze lezen archieven: akten van verkoop, verslagen van het waterschap, dagboeken van boeren die elk hoog water opschreven.", "en": "And they read archives: deeds of sale, records of the water board, diaries of farmers who wrote down every high water."},
+     {"x": "'Een oude akte zegt soms meer dan een satelliet,' zegt Oosterhof.", "en": "'An old deed sometimes says more than a satellite,' says Oosterhof."},
+     {"x": "Ook oude namen van wegen en weilanden vertellen soms waar het water ooit liep.", "en": "Old names of roads and meadows also sometimes tell where the water once ran."}
+    ],
+    [
+     {"x": "In 1995 moesten in het rivierengebied ongeveer 250.000 mensen tijdelijk hun huis verlaten.", "en": "In 1995 about 250,000 people in the river area had to leave their homes for a while."},
+     {"x": "Na het hoge water van 1993 en 1995 besloot de overheid de rivieren meer ruimte te geven, in plaats van de dijken alleen maar hoger te maken.", "en": "After the high water of 1993 and 1995 the government decided to give the rivers more room, instead of only making the dikes higher."},
+     {"x": "In het programma Ruimte voor de Rivier kregen de rivieren op ruim 30 plaatsen meer ruimte, onder meer met nevengeulen en lagere uiterwaarden.", "en": "In the Room for the River programme the rivers were given more room in over thirty places, among other things with side channels and lower river meadows."},
+     {"x": "Soms groef men zo'n geul langs een oude arm. 'Daar wil het water toch al heen,' zegt Oosterhof.", "en": "Sometimes such a channel was dug along an old arm. 'That's where the water wants to go anyway,' says Oosterhof."}
+    ],
+    [
+     {"x": "Ze wijst ook op de andere kant.", "en": "She also points to the other side."},
+     {"x": "'In de laatste 50 jaar is er hier en daar gebouwd in een oude bedding: een wijk, een bedrijventerrein, een weg. Op de hoogtekaart zie je dat meteen.'", "en": "'In the last fifty years there has been building here and there in an old bed: a housing estate, a business park, a road. You see it straight away on the height map.'"},
+     {"x": "Voor wie daar woont, is dat geen prettig nieuws, en dat weet ze.", "en": "For anyone who lives there, that is not pleasant news, and she knows it."},
+     {"x": "Het is geen verwijt, zegt ze, maar een les voor de plannen van nu.", "en": "It isn't a reproach, she says, but a lesson for today's plans."},
+     {"x": "Welke plaatsen ze bedoelt, zegt ze niet. 'Dat hoeft ook niet. Wie de kaart opent, ziet het zelf.'", "en": "Which places she means, she doesn't say. 'There's no need. Anyone who opens the map sees it for themselves.'"},
+     {"x": "Een rivier kun je verleggen, zegt ze. Maar je kunt hem niet laten vergeten waar hij vandaan komt.", "en": "You can move a river, she says. But you can't make it forget where it comes from."}
+    ]
+   ],
+   "questions": [
+    {"q": "In welke alinea lees je hoe onderzoekers oude lopen vinden?", "en": "In which paragraph do you read how researchers find old courses?", "options": ["Alinea 5", "Alinea 1", "Alinea 3", "Alinea 7"], "optionsEn": ["Paragraph 5", "Paragraph 1", "Paragraph 3", "Paragraph 7"], "answer": 0},
+    {"q": "In welke alinea staat wat mensen vroeger met de rivieren deden?", "en": "In which paragraph does it say what people used to do with the rivers?", "options": ["Alinea 2", "Alinea 3", "Alinea 4", "Alinea 6"], "optionsEn": ["Paragraph 2", "Paragraph 3", "Paragraph 4", "Paragraph 6"], "answer": 1},
+    {"q": "Welke alinea past het best bij de titel \"Hoe een rivier beweegt\"?", "en": "Which paragraph best fits the title \"How a river moves\"?", "options": ["Alinea 7", "Alinea 5", "Alinea 6", "Alinea 2"], "optionsEn": ["Paragraph 7", "Paragraph 5", "Paragraph 6", "Paragraph 2"], "answer": 3},
+    {"q": "Welke zin past op plek A?", "en": "Which sentence fits in gap A?", "options": ["Toch zijn ze geen gewoon land.", "Die verlaten geul verzandt daarna langzaam, maar verdwijnt bijna nooit helemaal.", "Ook de beroepsvisserij op de grote rivieren is de laatste decennia sterk veranderd.", "Sinds de jaren negentig kijken waterbouwers anders naar die oude lijnen."], "optionsEn": ["Yet they are not ordinary land.", "That abandoned channel then slowly silts up, but almost never disappears completely.", "Commercial fishing on the big rivers has also changed a great deal in recent decades.", "Since the nineties hydraulic engineers have looked at those old lines differently."], "answer": 1},
+    {"q": "Welke zin past op plek B?", "en": "Which sentence fits in gap B?", "options": ["Sinds de jaren negentig kijken waterbouwers anders naar die oude lijnen.", "Ook de beroepsvisserij op de grote rivieren is de laatste decennia sterk veranderd.", "Toch zijn ze geen gewoon land.", "Die verlaten geul verzandt daarna langzaam, maar verdwijnt bijna nooit helemaal."], "optionsEn": ["Since the nineties hydraulic engineers have looked at those old lines differently.", "Commercial fishing on the big rivers has also changed a great deal in recent decades.", "Yet they are not ordinary land.", "That abandoned channel then slowly silts up, but almost never disappears completely."], "answer": 2},
+    {"q": "Welke zin past op plek C?", "en": "Which sentence fits in gap C?", "options": ["Die verlaten geul verzandt daarna langzaam, maar verdwijnt bijna nooit helemaal.", "Sinds de jaren negentig kijken waterbouwers anders naar die oude lijnen.", "Toch zijn ze geen gewoon land.", "Ook de beroepsvisserij op de grote rivieren is de laatste decennia sterk veranderd."], "optionsEn": ["That abandoned channel then slowly silts up, but almost never disappears completely.", "Since the nineties hydraulic engineers have looked at those old lines differently.", "Yet they are not ordinary land.", "Commercial fishing on the big rivers has also changed a great deal in recent decades."], "answer": 1},
+    {"q": "Waarom werden de grote rivieren rechter en dieper gemaakt?", "en": "Why were the big rivers made straighter and deeper?", "options": ["om meer weiland voor de koeien van boeren te krijgen", "voor de scheepvaart en om het ijs af te voeren", "om de oude armen sneller te laten verzanden"], "optionsEn": ["to get more meadow for farmers' cows", "for shipping and to carry the ice away", "to make the old arms silt up faster"], "answer": 1},
+    {"q": "Wat wil de schrijver vooral laten zien?", "en": "What does the writer mainly want to show?", "options": ["hoe je zelf thuis met lasermetingen een hoogtekaart kunt maken", "hoe de overheid de nieuwe dijken van Nederland betaalt", "dat oude rivierarmen belangrijk zijn voor plannen van nu"], "optionsEn": ["how to make a height map yourself at home with laser measurements", "how the government pays for the Netherlands' new dikes", "that old river arms matter for today's plans"], "answer": 2},
+    {"q": "Wat vindt Oosterhof, al zegt ze het niet letterlijk?", "en": "What does Oosterhof think, though she doesn't say it in so many words?", "options": ["dat er hier en daar verkeerd is gebouwd", "dat de hoogtekaart op veel plaatsen niet klopt", "dat de nevengeulen van de laatste jaren overbodig zijn"], "optionsEn": ["that in places people have built in the wrong spot", "that the height map is wrong in many places", "that the side channels of recent years are unnecessary"], "answer": 0},
+    {"q": "Welk woord in de tekst betekent \"de plaats waar een rivier stroomt of vroeger stroomde\"?", "en": "Which word in the text means \"the place where a river flows or used to flow\"?", "accept": ["bedding", "beddingen", "oude bedding", "oude beddingen"]}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-18-h1",
+   "title": "What did she say?",
+   "band": "B2",
+   "kind": "conversation",
+   "once": true,
+   "speakersNote": "Clare, Daan and Bas outside the hogeschool after the talk",
+   "gloss": [
+    {"x": "vooraan", "en": "at the front"},
+    {"x": "dat is nog geen ja", "en": "that's not a yes yet"}
+   ],
+   "paras": [
+    [
+     {"x": "Nou, wat was nou haar belangrijkste punt? Ik heb Kees beloofd dat ik het vanavond nog opschrijf.", "en": "Well, what was her main point, then? I promised Kees I'd write it down tonight.", "s": "Clare"},
+     {"x": "Dat een rivier altijd beweegt. Die kaarten uit drie eeuwen, op elke kaart lag hij weer ergens anders. Dat onthoud ik in elk geval.", "en": "That a river is always moving. Those maps from three centuries, on every map it was somewhere else. That's what I'll remember, anyway.", "s": "Daan"},
+     {"x": "Dat was het begin, Daan. Dat was niet de hoofdzaak.", "en": "That was the beginning, Daan. That wasn't the main point.", "s": "Bas"},
+     {"x": "Wat dan wel?", "en": "What was, then?", "s": "Daan"},
+     {"x": "Dat we in een oude bedding een geul kunnen graven. Dan werkt de rivier met ons mee in plaats van tegen ons.", "en": "That we can dig a channel in an old bed. Then the river works with us instead of against us.", "s": "Bas"}
+    ],
+    [
+     {"x": "Heeft ze dat gezegd? Dat heb ik niet gehoord, en ik zat toch vooraan.", "en": "Did she say that? I didn't hear that, and I was sitting at the front.", "s": "Clare"},
+     {"x": "Niet zo letterlijk. Ze zei dat het ervan afhangt wat er in de bedding gebouwd is.", "en": "Not in so many words. She said it depends on what's been built in the bed.", "s": "Bas"},
+     {"x": "Dan is dat wat jij concludeert, niet wat zij zei. Dat is iets anders.", "en": "Then that's what you conclude, not what she said. That's something else.", "s": "Daan"},
+     {"x": "Daan heeft gelijk, Bas. Wat jij denkt, is ook interessant, maar het hoort niet in mijn samenvatting.", "en": "Daan's right, Bas. What you think is interesting too, but it doesn't belong in my summary.", "s": "Clare"},
+     {"x": "Hm. Oké, daar heb je gelijk in. Maar ze zei ook niet dat het niet kon.", "en": "Hm. Okay, you're right about that. But she didn't say it couldn't be done either.", "s": "Bas"},
+     {"x": "Nee. Maar dat is nog geen ja.", "en": "No. But that's not a yes yet.", "s": "Daan"}
+    ],
+    [
+     {"x": "Ik heb het zo opgeschreven: volgens de spreker verandert een rivier steeds van loop, maar oude beddingen blijven laag en lopen bij hoog water als eerste vol. Kortom: de rivier vergeet niets.", "en": "I wrote it like this: according to the speaker a river keeps changing course, but old beds stay low and fill up first at high water. In short: the river forgets nothing.", "s": "Clare"},
+     {"x": "Dat is goed. Dat zijn allebei haar punten, en het is kort. Die kaarten zijn een voorbeeld, die kun je weglaten.", "en": "That's good. Those are both her points, and it's short. The maps are an example, you can leave them out.", "s": "Daan"},
+     {"x": "En die vijftig centimeter? Dat vond ik het sterkste moment van de avond.", "en": "And the fifty centimetres? I thought that was the strongest moment of the evening.", "s": "Bas"},
+     {"x": "Die zet ik erbij. Een getal onthoudt Kees beter dan een hele zin.", "en": "I'll put that in. Kees remembers a number better than a whole sentence.", "s": "Clare"}
+    ],
+    [
+     {"x": "Ga je het model nog een keer laten rekenen, Bas?", "en": "Are you going to run the model again, Bas?", "s": "Daan"},
+     {"x": "Misschien. Ik weet niet of ik de uitkomst wil weten.", "en": "Maybe. I don't know whether I want to know the result.", "s": "Bas"},
+     {"x": "Waarom niet? Je bent toch altijd zo nieuwsgierig?", "en": "Why not? You're always so curious, aren't you?", "s": "Clare"},
+     {"x": "Omdat ik bang ben dat ik hem al weet. En dat hij me niet bevalt.", "en": "Because I'm afraid I already know it. And that I won't like it.", "s": "Bas"},
+     {"x": "En wanneer weet je het zeker?", "en": "And when will you know for sure?", "s": "Daan"},
+     {"x": "Volgende week, als ik het model 's avonds een keer rustig kan laten draaien.", "en": "Next week, when I can let the model run quietly one evening.", "s": "Bas"},
+     {"x": "Rij voorzichtig, Bas. En doe je lamp aan.", "en": "Ride carefully, Bas. And put your light on.", "s": "Clare"}
+    ]
+   ],
+   "questions": [
+    {"q": "Wat is volgens Daan het belangrijkste punt?", "en": "According to Daan, what is the main point?", "options": ["dat je in oude beddingen kunt graven", "dat een rivier altijd beweegt", "dat de rivier niets vergeet"], "optionsEn": ["that you can dig in old beds", "that a river is always moving", "that the river forgets nothing"], "answer": 1},
+    {"q": "Wat vindt Bas van Daans punt?", "en": "What does Bas think of Daan's point?", "options": ["Het is de hoofdzaak van de lezing.", "Het klopt helemaal niet.", "Het was alleen het begin."], "optionsEn": ["It's the main point of the talk.", "It isn't right at all.", "It was only the beginning."], "answer": 2},
+    {"q": "Wat is volgens Bas de hoofdzaak?", "en": "According to Bas, what is the main point?", "options": ["dat oude beddingen altijd lager blijven dan het land", "dat een geul in een oude bedding goed werkt", "dat de kaarten uit drie eeuwen heel oud zijn"], "optionsEn": ["that old beds always stay lower than the land", "that a channel in an old bed works well", "that the maps from three centuries are very old"], "answer": 1},
+    {"q": "Wat bedoelt Daan met \"dat is nog geen ja\"?", "en": "What does Daan mean by \"that's not a yes yet\"?", "options": ["Ellen heeft niet gezegd dat het kan.", "Ellen heeft duidelijk nee gezegd.", "Bas moet het Ellen morgen nog eens vragen."], "optionsEn": ["Ellen didn't say it can be done.", "Ellen clearly said no.", "Bas must ask Ellen again tomorrow."], "answer": 0},
+    {"q": "Welke samenvatting past het best bij de lezing?", "en": "Which summary fits the talk best?", "options": ["Je moet nevengeulen altijd in oude beddingen graven.", "Op oude kaarten ligt de IJssel steeds ergens anders.", "Oude beddingen blijven laag en lopen als eerste vol."], "optionsEn": ["You should always dig side channels in old beds.", "On old maps the IJssel always lies somewhere else.", "Old beds stay low and fill up first."], "answer": 2},
+    {"q": "Wat laat Clare volgens Daan beter weg?", "en": "According to Daan, what had Clare better leave out?", "options": ["de kaarten", "de vijftig centimeter", "haar conclusie"], "optionsEn": ["the maps", "the fifty centimetres", "her conclusion"], "answer": 0},
+    {"q": "Waarom zet Clare de vijftig centimeter erbij?", "en": "Why does Clare put the fifty centimetres in?", "options": ["Ellen heeft haar dat na afloop zelf gevraagd.", "Kees onthoudt een getal beter dan een zin.", "Het is de hoofdzaak van de hele lezing."], "optionsEn": ["Ellen asked her to herself afterwards.", "Kees remembers a number better than a sentence.", "It's the main point of the whole talk."], "answer": 1},
+    {"q": "Waarom wil Bas de uitkomst misschien niet weten?", "en": "Why might Bas not want to know the result?", "options": ["Hij vertrouwt het model niet.", "Hij heeft er voorlopig geen tijd voor.", "Hij denkt dat hij hem al kent."], "optionsEn": ["He doesn't trust the model.", "He has no time for it for now.", "He thinks he already knows it."], "answer": 2}
+   ]
+  },
+  {
+   "id": "b2-18-h2",
+   "title": "Ellen Vermeulen's talk",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "a part of Ellen Vermeulen's public talk at the hogeschool",
+   "gloss": [
+    {"x": "de binnenbocht", "en": "inside of a bend"},
+    {"x": "rechttrekken", "en": "to straighten"},
+    {"x": "de planner (planners)", "en": "planner"}
+   ],
+   "paras": [
+    [
+     {"x": "Goedenavond allemaal. Ik wil u vanavond iets laten zien wat u elke dag ziet, maar misschien nooit heeft opgemerkt: waar de rivier vroeger liep.", "en": "Good evening, everyone. Tonight I want to show you something you see every day, but may never have noticed: where the river used to run.", "s": "Ellen"},
+     {"x": "Eerst iets over hoe een rivier beweegt.", "en": "First something about how a river moves.", "s": "Ellen"}
+    ],
+    [
+     {"x": "In een bocht stroomt het water aan de buitenkant snel en aan de binnenkant langzaam.", "en": "In a bend the water flows fast on the outside and slowly on the inside.", "s": "Ellen"},
+     {"x": "Waar het water langzaam stroomt, zakt het zand naar de bodem. Zo groeit de binnenbocht, en schuift de hele bocht op.", "en": "Where the water flows slowly, the sand sinks to the bottom. So the inside of the bend grows, and the whole bend moves along.", "s": "Ellen"},
+     {"x": "Zo'n bocht noemen we een meander.", "en": "We call a bend like that a meander.", "s": "Ellen"}
+    ],
+    [
+     {"x": "Op de kaarten die ik u vanavond laat zien, ziet u drie eeuwen IJssel. Op elke kaart ligt de rivier net weer ergens anders.", "en": "On the maps I'm showing you tonight, you see three centuries of the IJssel. On each map the river lies just somewhere else again.", "s": "Ellen"},
+     {"x": "Soms verlaat een rivier een bocht helemaal, bij een grote overstroming, of omdat mensen hem rechttrekken.", "en": "Sometimes a river leaves a bend completely, in a big flood, or because people straighten it.", "s": "Ellen"},
+     {"x": "De oude arm blijft dan achter, en die loopt heel langzaam vol met zand en klei. Maar helemaal vol raakt hij bijna nooit.", "en": "The old arm is then left behind, and it very slowly fills with sand and clay. But it almost never fills up completely.", "s": "Ellen"}
+    ],
+    [
+     {"x": "Daarom ligt een oude bedding vaak zo'n vijftig centimeter lager dan het land eromheen.", "en": "That is why an old bed often lies some fifty centimetres lower than the land around it.", "s": "Ellen"},
+     {"x": "Vijftig centimeter, dat ziet u niet als u erop staat. Maar het water ziet het wel.", "en": "Fifty centimetres, you don't see that when you're standing on it. But the water does.", "s": "Ellen"},
+     {"x": "Bij hoog water zoekt het water als eerste de oude bedding op.", "en": "At high water the water seeks out the old bed first.", "s": "Ellen"}
+    ],
+    [
+     {"x": "In 1995 moesten in het rivierengebied ongeveer 250.000 mensen hun huis verlaten. Daarna kregen de rivieren meer ruimte.", "en": "In 1995 about 250,000 people in the river area had to leave their homes. After that the rivers were given more room.", "s": "Ellen"},
+     {"x": "Waar vindt u die oude lopen? Op de hoogtekaart van Nederland. Daar ziet u ze als donkerblauwe lijnen door de weilanden.", "en": "Where can you find those old courses? On the height map of the Netherlands. There you see them as dark blue lines through the meadows.", "s": "Ellen"}
+    ],
+    [
+     {"x": "Tot slot mijn advies aan iedereen die plannen maakt, voor een huis, een weg of een geul: bouw niet zomaar in een oude bedding, en kijk altijd eerst naar de hoogtekaart.", "en": "Finally my advice to anyone who makes plans, for a house, a road or a channel: don't just build in an old bed, and always look at the height map first.", "s": "Ellen"},
+     {"x": "De rivier weet waar hij vroeger liep. Het wordt tijd dat wij het ook weten.", "en": "The river knows where it used to run. It's time we knew too.", "s": "Ellen"}
+    ]
+   ],
+   "questions": [
+    {"q": "Waar het water ______ stroomt, zakt het zand naar de bodem.", "en": "Gap: where the water flows ______, the sand sinks to the bottom.", "accept": ["langzaam"]},
+    {"q": "Zo'n bocht noemen we een ______.", "en": "Gap: we call a bend like that a ______.", "accept": ["meander"]},
+    {"q": "Op de kaarten ziet u ______ eeuwen IJssel.", "en": "Gap: on the maps you see ______ centuries of the IJssel.", "accept": ["drie", "3"]},
+    {"q": "De oude arm loopt heel langzaam vol met ______.", "en": "Gap: the old arm very slowly fills with ______.", "accept": ["zand en klei", "klei en zand"]},
+    {"q": "Een oude bedding ligt vaak zo'n ______ centimeter lager dan het land eromheen.", "en": "Gap: an old bed often lies some ______ centimetres lower than the land around it.", "accept": ["vijftig", "50"]},
+    {"q": "Bij hoog water zoekt het water als eerste de ______ op.", "en": "Gap: at high water the water first seeks out the ______.", "accept": ["oude bedding", "bedding", "oude beddingen"]},
+    {"q": "In ______ moesten ongeveer 250.000 mensen hun huis verlaten.", "en": "Gap: in ______ about 250,000 people had to leave their homes.", "accept": ["1995", "negentienhonderdvijfennegentig"]},
+    {"q": "Kijk altijd eerst naar de ______.", "en": "Gap: always look at the ______ first.", "accept": ["hoogtekaart", "hoogtekaart van Nederland"]}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-18-d1",
+   "title": "Summing up",
+   "lines": [
+    {"x": "Volgens de spreker zijn oude beddingen lager dan het land eromheen.", "en": "According to the speaker, old beds are lower than the land around them."},
+    {"x": "De uitkomst is vergelijkbaar met de eerste berekening.", "en": "The result is comparable with the first calculation."},
+    {"x": "Kortom, het verschil is gering.", "en": "In short, the difference is slight."},
+    {"x": "De schrijver stelt dat de rivier meer ruimte nodig heeft.", "en": "The writer claims that the river needs more room."},
+    {"x": "Ik heb tijdens de lezing veel aantekeningen gemaakt.", "en": "I took a lot of notes during the talk."},
+    {"x": "Aan de binnenkant van de bocht zet de rivier zand af.", "en": "On the inside of the bend the river deposits sand."},
+    {"x": "De oude arm is in de loop van de eeuwen verzand.", "en": "The old arm has silted up over the centuries."},
+    {"x": "Samenvattend kun je zeggen dat beide routes mogelijk zijn.", "en": "To sum up, you could say that both routes are possible."},
+    {"x": "Het model heeft een foutmarge van tien centimeter.", "en": "The model has a margin of error of ten centimetres."},
+    {"x": "Ze is vorig jaar gepromoveerd op een proefschrift over dijken.", "en": "She took her doctorate last year with a thesis on dikes."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-18-tr1",
+   "title": "Clare's summary for Kees",
+   "intro": "Clare writes Kees a short summary of the talk. De bedding: the bed (of a river).",
+   "lines": [
+    {"en": "The speaker showed maps from three centuries.", "x": "De spreker liet kaarten uit drie eeuwen zien.", "alts": ["De spreker liet kaarten van drie eeuwen zien.", "De spreker heeft kaarten uit drie eeuwen laten zien.", "De spreekster liet kaarten uit drie eeuwen zien.", "De spreker liet kaarten zien uit drie eeuwen."]},
+    {"en": "She said that the river often changed its course.", "x": "Ze zei dat de rivier vaak van loop veranderde.", "alts": ["Zij zei dat de rivier vaak van loop veranderde.", "Ze zei dat de rivier vaak zijn loop veranderde.", "Ze zei dat de rivier vaak van loop is veranderd.", "Ze zei dat de rivier vaak van loop was veranderd."]},
+    {"en": "Old beds stay lower than the land around them.", "x": "Oude beddingen blijven lager dan het land eromheen.", "alts": ["Oude beddingen blijven lager liggen dan het land eromheen."]},
+    {"en": "In a high water they fill first.", "x": "Bij hoog water lopen ze als eerste vol.", "alts": ["Bij hoog water lopen ze het eerst vol.", "Bij hoogwater lopen ze als eerste vol.", "Bij hoog water vullen ze zich als eerste.", "Bij hoog water lopen ze eerst vol."]},
+    {"en": "She wants to see your father's notebooks.", "x": "Ze wil de schriften van je vader zien.", "alts": ["Zij wil de schriften van je vader zien.", "Ze wil de schriften van jouw vader zien.", "Ze wil graag de schriften van je vader zien."]},
+    {"en": "In short, the river remembers where it used to run.", "x": "Kortom, de rivier weet nog waar hij vroeger liep.", "alts": ["Kortom, de rivier onthoudt waar hij vroeger liep.", "Kortom, de rivier weet nog waar ze vroeger liep.", "Kortom: de rivier weet nog waar hij vroeger liep."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-18-b1",
+   "title": "Two routes",
+   "sents": [
+    {"x": "De onderzoekers wilden weten of een geul langs een oude bedding even goed werkt.", "en": "The researchers wanted to know whether a channel along an old bed works as well."},
+    {"x": "Ze berekenden twee routes voor een nevengeul.", "en": "They calculated two routes for a side channel."},
+    {"x": "Volgens hen werkt de nieuwe route vrijwel even goed als de oude.", "en": "According to them, the new route works almost as well as the old one."},
+    {"x": "Het verschil is drie centimeter.", "en": "The difference is three centimetres."},
+    {"x": "Het model heeft een foutmarge van tien centimeter.", "en": "The model has a margin of error of ten centimetres."},
+    {"x": "Het verschil is dus te verwaarlozen.", "en": "So the difference is negligible."},
+    {"x": "Wel gaat de tweede route door minder huizen.", "en": "The second route does go through fewer homes, though."},
+    {"x": "Kortom, beide routes zijn mogelijk, en de keuze ligt nu bij het bestuur.", "en": "In short, both routes are possible, and the choice is now up to the board."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-18-sc1",
+   "title": "After a talk",
+   "brief": "You have been to a public talk at a hogeschool. Afterwards you go up to the speaker. Say u. De dia: the slide. Het getal: the figure.",
+   "turns": [
+    {"npc": "Goedenavond. Had u nog een vraag?", "npcEn": "Good evening. Did you have a question?", "intent": "Say you asked a question in the question time, but you think she didn't hear it.", "accept": ["Goedenavond. Ik heb in de vragenronde een vraag gesteld, maar ik denk dat u hem niet heeft gehoord.", "Ja, ik stelde net een vraag, maar volgens mij heeft u die niet verstaan.", "Goedenavond. Ik had een vraag gesteld, maar ik denk dat u me niet hoorde."], "free": true, "require": [
+     {"label": "a question: vraag", "type": "regex", "pattern": "vraag|gevraagd"},
+     {"label": "not heard: niet gehoord, niet verstaan", "type": "regex", "pattern": "niet .*(ge)?hoord|niet .*verstaan|niet hoorde|niet .*gehoord|niet verstond"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "O, sorry, dat was achterin ook slecht te horen. Wat wilde u weten?", "npcEn": "Oh, sorry, it was hard to hear at the back too. What did you want to know?", "intent": "Ask whether old river arms also exist near your own town.", "accept": ["Ik wilde weten of er bij mijn eigen stad ook oude rivierarmen zijn.", "Zijn er bij mijn woonplaats ook oude rivierarmen?", "Ik woon in een stad aan de rivier. Liggen daar ook oude armen?"], "require": [
+     {"label": "old river arms: rivierarmen, oude armen, beddingen", "type": "regex", "pattern": "arm|bedding|lopen"},
+     {"label": "your town: mijn stad, mijn woonplaats", "type": "regex", "pattern": "mijn|bij ons|onze|ik woon"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Bijna zeker. In dit hele gebied liggen ze, soms maar dertig centimeter lager dan de rest.", "npcEn": "Almost certainly. They're all over this area, sometimes only thirty centimetres lower than the rest.", "intent": "Ask her to repeat the figure: was it thirty or thirteen centimetres?", "accept": ["Pardon, zei u dertig of dertien centimeter?", "Kunt u dat getal herhalen? Was het dertig of dertien centimeter?", "Sorry, hoeveel centimeter zei u? Dertig of dertien?"], "require": [
+     {"label": "the figure: dertig, dertien", "type": "regex", "pattern": "dertig|dertien|30|13|getal|hoeveel"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dertig. Drie, nul. Op de hoogtekaart ziet u het meteen.", "npcEn": "Thirty. Three, zero. You see it straight away on the height map.", "intent": "Thank her, and ask whether the slides will be online.", "accept": ["Dank u. Komen de dia's ook online?", "Duidelijk, bedankt. Worden de dia's online gezet?", "Dank u wel. Kan ik de dia's ergens online vinden?"], "require": [
+     {"label": "thanks: dank u, bedankt", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "the slides: de dia's", "type": "regex", "pattern": "dia|presentatie"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "De opname komt online, maar de dia's zijn alleen voor studenten. Er staan kaarten in die ik niet zomaar mag delen.", "npcEn": "The recording will go online, but the slides are only for students. There are maps in them that I can't just share.", "intent": "Say you understand, but ask politely whether she could email you just the one map of the area.", "accept": ["Dat begrijp ik. Zou u mij misschien alleen die ene kaart van dit gebied kunnen mailen?", "Dat snap ik. Kunt u mij dan alleen de kaart van ons gebied per mail sturen?", "Ik begrijp het. Zou het mogelijk zijn om alleen die ene kaart per e-mail te krijgen?"], "require": [
+     {"label": "understand: begrijp, snap", "type": "regex", "pattern": "begrijp|snap|duidelijk"},
+     {"label": "one map: de kaart", "type": "regex", "pattern": "kaart"},
+     {"label": "by email: mailen, per mail, e-mail", "type": "regex", "pattern": "mail"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat kan wel, die kaart is van mezelf. Schrijft u uw e-mailadres hier maar op.", "npcEn": "That's fine, that map is my own. Just write your email address down here.", "intent": "Write it down, thank her for the talk and for her help, and say goodbye.", "accept": ["Hartelijk dank, ook voor de interessante lezing. Tot ziens.", "Dank u wel voor uw hulp en voor de lezing. Goedenavond.", "Heel erg bedankt. Het was een mooie lezing. Tot ziens."], "free": true, "require": [
+     {"label": "thanks: dank, bedankt", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "the talk: de lezing", "type": "regex", "pattern": "lezing|avond|praatje"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-18-k1",
+   "title": "Science and learning",
+   "brief": "Talk about summing up, learning and research. Short questions want one or two sentences; Middle ones three to five. Each question says which it is. The two pictures want four or five sentences, and the last task is a prepared talk of 12 to 15 sentences.",
+   "prompts": [
+    {"x": "Kun je in één zin vertellen wat het laatste nieuwsbericht was dat je hoorde?", "en": "Sum up in one sentence the last news story you heard. (Short)", "s": "Noor", "hints": ["Het ging over ...", "Volgens ..."], "model": [
+     {"x": "Het ging over een brug die drie weken dicht gaat voor onderhoud.", "en": "It was about a bridge that is closing for three weeks for maintenance."},
+     {"x": "Volgens de provincie kunnen fietsers met een pontje.", "en": "According to the province cyclists can take a small ferry."}
+    ]},
+    {"x": "Maak je aantekeningen op papier of op een scherm?", "en": "Say whether you take notes on paper or on a screen, and why. (Short)", "s": "Daan", "hints": ["Ik maak aantekeningen ...", "omdat ..."], "model": [
+     {"x": "Ik maak aantekeningen op papier, met pijlen en afkortingen.", "en": "I take notes on paper, with arrows and abbreviations."},
+     {"x": "Op een scherm ga ik te veel typen en luister ik minder goed.", "en": "On a screen I start typing too much and I listen less well."}
+    ]},
+    {"x": "Heb je ooit een lezing of les gehad die je anders heeft laten denken?", "en": "Tell about a lecture, talk or lesson that changed how you think. (Middle)", "s": "Yara", "hints": ["Een paar jaar geleden ...", "De spreker legde uit dat ...", "Daarvoor dacht ik ...", "Sindsdien ..."], "model": [
+     {"x": "Een paar jaar geleden volgde ik een lezing over slaap.", "en": "A few years ago I went to a talk about sleep."},
+     {"x": "De spreker legde uit dat we 's nachts onthouden wat we overdag hebben geleerd.", "en": "The speaker explained that at night we remember what we learned during the day."},
+     {"x": "Daarvoor dacht ik dat je het beste kon leren tot diep in de nacht.", "en": "Before that I thought it was best to study until late at night."},
+     {"x": "Sindsdien ga ik voor een examen gewoon op tijd naar bed.", "en": "Since then I just go to bed on time before an exam."}
+    ]},
+    {"x": "Moeten onderzoekers hun werk uitleggen aan gewone mensen?", "en": "Should researchers explain their work to the public? Give your opinion with reasons. (Middle)", "s": "Interviewer", "hints": ["Ik vind van wel, omdat ...", "Ten eerste ...", "Bovendien ...", "Wel moet ..."], "model": [
+     {"x": "Ik vind van wel.", "en": "I think so."},
+     {"x": "Ten eerste wordt veel onderzoek betaald met belastinggeld.", "en": "Firstly, a lot of research is paid for with tax money."},
+     {"x": "Bovendien gaat het vaak over ons eigen leven, zoals ons water, onze gezondheid of onze huizen.", "en": "What's more, it is often about our own lives, such as our water, our health or our homes."},
+     {"x": "Wel moeten ze eerlijk zeggen hoe zeker de uitkomst is.", "en": "But they must say honestly how certain the result is."}
+    ]},
+    {"role": "ask", "en": "You missed a number in a talk. Ask the speaker to repeat it. (Short)", "hints": ["Pardon, ...", "Kunt u ... herhalen?"], "model": [
+     {"x": "Pardon, ik heb het getal niet goed verstaan.", "en": "Excuse me, I didn't catch the figure."},
+     {"x": "Kunt u het nog een keer herhalen?", "en": "Could you repeat it once more?"}
+    ]},
+    {"x": "Vergelijk de twee afbeeldingen. Wat laat elke afbeelding zien, en welke zou je meer vertrouwen?", "en": "Picture 1: an old printed map of a river with a winding course and many arms. Picture 2: a computer screen with a colour height map of the same area, the old arms visible as dark blue lines. Compare them: what can each show, and which would you trust more?", "s": "Interviewer", "hints": ["Op de eerste afbeelding ...", "Op de tweede daarentegen ...", "Het voordeel van ... is dat ...", "Ik zou ... meer vertrouwen, omdat ..."], "model": [
+     {"x": "Op de eerste afbeelding zie je een oude kaart van een rivier met veel bochten en armen.", "en": "In the first picture you see an old map of a river with many bends and arms."},
+     {"x": "Op de tweede daarentegen zie je een hoogtekaart op een scherm, met de oude armen als donkerblauwe lijnen.", "en": "In the second, on the other hand, you see a height map on a screen, with the old arms as dark blue lines."},
+     {"x": "Het voordeel van de oude kaart is dat je ziet hoe de rivier echt liep in die tijd.", "en": "The advantage of the old map is that you see how the river really ran at that time."},
+     {"x": "Het voordeel van de hoogtekaart is dat hij heel precies is, tot op een paar centimeter.", "en": "The advantage of the height map is that it's very precise, to within a few centimetres."},
+     {"x": "Ik zou de hoogtekaart meer vertrouwen, maar samen vertellen ze het meeste.", "en": "I'd trust the height map more, but together they tell the most."}
+    ]},
+    {"x": "Wat laat de tabel zien, en wat moet het bestuur volgens u nu doen?", "en": "A table in English from a water board model. Route A (the plan): water level downstream lower by 32 cm; homes in the path 1; farms 1. Route B (an old river bed): lower by 29 cm; homes 1; farms 0. Margin of error: 10 cm. Say what the table shows and what the board should do next. Prepare a talk of 12 to 15 sentences.", "s": "Interviewer", "hints": ["1. Wat de tabel laat zien: de tabel vergelijkt ...", "2. De opvallendste cijfers: het verschil is ..., dat valt binnen ...", "3. Wat het bestuur moet doen: ten eerste ..., daarnaast ..., tot slot ..."], "model": [
+     {"x": "De tabel vergelijkt twee routes voor een nevengeul.", "en": "The table compares two routes for a side channel."},
+     {"x": "Route A is de route uit het plan, route B loopt door een oude rivierbedding.", "en": "Route A is the route in the plan, route B runs through an old river bed."},
+     {"x": "Bij route A zakt het water stroomafwaarts 32 centimeter, bij route B 29 centimeter.", "en": "With route A the water downstream drops 32 centimetres, with route B 29 centimetres."},
+     {"x": "Het verschil is dus drie centimeter.", "en": "So the difference is three centimetres."},
+     {"x": "Het model heeft een foutmarge van tien centimeter, dus het verschil is te verwaarlozen.", "en": "The model has a margin of error of ten centimetres, so the difference is negligible."},
+     {"x": "Veel opvallender vind ik wat er op de route ligt.", "en": "What I find much more striking is what lies on the route."},
+     {"x": "Route A gaat door een huis en een boerderij.", "en": "Route A goes through a home and a farm."},
+     {"x": "Route B gaat ook door een huis, maar door geen enkele boerderij.", "en": "Route B also goes through a home, but not through a single farm."},
+     {"x": "Met route B verliest dus niemand zijn bedrijf.", "en": "So with route B nobody loses their business."},
+     {"x": "Daarom vind ik dat het bestuur route B serieus moet bekijken.", "en": "That's why I think the board should look at route B seriously."},
+     {"x": "Ten eerste moet het de berekening laten controleren door een tweede bureau.", "en": "Firstly, it should have the calculation checked by a second firm."},
+     {"x": "Daarnaast moet het praten met de bewoner van het huis op route B.", "en": "Besides that, it should talk to the person who lives in the home on route B."},
+     {"x": "Tot slot moet het eerlijk uitleggen waarom het eerst voor route A koos.", "en": "Finally, it should explain honestly why it chose route A at first."}
+    ]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-18-w1",
+   "title": "For a friend who missed it",
+   "prompt": "A friend missed a lecture or talk that you heard. Write him or her a message with a summary: who spoke, the main point, two reasons or examples, and what is still unsure. Keep the speaker's view apart from your own. Say je. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Greeting: Hoi ...,", "Who spoke, and about what", "The main point: volgens de spreker ...", "Two reasons or examples", "What is still unsure", "Your own view, kept apart: zelf vind ik ..."],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "The speaker's view: volgens de spreker, ze zei dat, legde uit dat", "type": "regex", "pattern": "volgens|zei dat|legde uit dat|wees erop dat|stelde dat"},
+    {"label": "Summing up: kortom, het komt erop neer, samenvattend", "type": "regex", "pattern": "kortom|komt erop neer|samenvattend|met andere woorden"},
+    {"label": "What is unsure: niet zeker, onduidelijk, weet nog niet", "type": "regex", "pattern": "niet zeker|onduidelijk|weet (men|ze|niemand)? ?nog niet|nog niet bekend|onzeker|nog niet duidelijk"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Hoi Gijs,\n\nJammer dat je er gisteren niet bij was. De lezing was van een geograaf van de hogeschool, over oude rivierarmen in het IJsseldal.\n\nVolgens de spreker verandert een rivier steeds van loop. Ze liet kaarten uit drie eeuwen zien, en op elke kaart lag de IJssel ergens anders. Daarnaast legde ze uit dat oude beddingen lager blijven dan het land eromheen. Bij hoog water lopen ze daarom als eerste vol.\n\nKortom: de rivier vergeet niets. Wat nog onduidelijk is, is of je in zo'n oude arm vandaag nog een geul kunt graven. Dat hangt volgens haar af van wat er sindsdien is gebouwd.\n\nZelf vond ik het heel verhelderend. De opname staat volgende week online.\n\nGroetjes,\nKerem"
+  },
+  {
+   "id": "b2-18-w2",
+   "title": "A summary for a study group",
+   "prompt": "For your study group, write a summary of a text of your choice: an article, a report or a chapter. Give the main points in order and in your own words. Then add a short paragraph with your own view, clearly kept apart. Use paragraphs and signal words. 250 to 350 words.",
+   "minWords": 250,
+   "maxWords": 350,
+   "plan": ["Which text: title, writer, where it appeared", "The main point: de schrijver stelt dat ...", "The reasons, in order: ten eerste, daarnaast, bovendien", "The conclusion: hij concludeert dat ...", "Your own view, in its own paragraph: zelf vind ik ..."],
+   "checks": [
+    {"label": "At least 250 words", "type": "minWords", "n": 250},
+    {"label": "Paragraphs, with an empty line between them", "type": "regex", "pattern": "(\\n\\s*\\n[\\s\\S]*){3}"},
+    {"label": "The writer's view: de schrijver stelt, volgens de schrijver", "type": "regex", "pattern": "stelt|volgens de (schrijver|auteur|schrijfster)|is van mening|concludeert|wijst erop"},
+    {"label": "Signal words: ten eerste, daarnaast, bovendien, kortom", "type": "regex", "pattern": "ten eerste|daarnaast|bovendien|ten slotte|tot slot|kortom"},
+    {"label": "Your own view, kept apart: zelf, mijn mening, ik vind", "type": "regex", "pattern": "zelf vind|mijn (eigen )?mening|ik vind|volgens mij|zelf denk"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Samenvatting: 'De rivier vergeet niets'\n\nIn een artikel in een weekendkrant beschrijft de schrijver hoe rivieren in Nederland in de loop van de eeuwen zijn verplaatst. De schrijver stelt dat oude rivierarmen belangrijk zijn voor de plannen van nu.\n\nTen eerste legt het artikel uit hoe een rivier beweegt. In een bocht zet het water aan de binnenkant zand en klei af, zodat de bocht langzaam opschuift. Bij een overstroming kan een rivier ook een nieuwe geul maken. De oude beddingen verzanden, maar ze blijven lager dan het land eromheen.\n\nDaarnaast beschrijft de schrijver wat mensen met de rivieren hebben gedaan. Ze bouwden dijken en maakten de rivieren rechter en dieper, zodat schepen beter konden varen. De oude bochten werden weiland. Toch vullen die laagten zich bij hoog water als eerste.\n\nBovendien laat het artikel zien hoe onderzoekers oude lopen vinden: met een hoogtekaart, met oude kaarten en met archieven. Sinds het hoge water van 1993 en 1995 krijgen de rivieren meer ruimte, soms met een nevengeul langs een oude arm.\n\nDe schrijver concludeert dat je een rivier kunt verleggen, maar dat hij zijn oude loop niet vergeet. Kortom: wie plannen maakt, moet eerst naar de oude beddingen kijken.\n\nMijn eigen mening\n\nZelf vind ik het een helder artikel. Het geeft een goed overzicht, en de voorbeelden zijn concreet. Wel had ik graag meer gelezen over de wijken die al in een oude bedding staan. Wat moeten de mensen die daar wonen nu doen? Daar zegt de schrijver niets over, en dat vind ik jammer."
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"To sum up, the speaker thinks that ...\": which one?", "options": ["Samenvattend, de spreker vindt dat ...", "Samenvattend de spreker vindt dat ...", "Samenvattend vindt de spreker dat ..."], "answer": 2, "why": "After samenvattend the verb comes next.", "lesson": "b2-18-l1"},
+  {"kind": "gap", "q": "Het komt erop neer dat de dijk te laag ___. (zijn)", "x": "is", "en": "It comes down to the dike being too low.", "why": "Dat sends the verb last.", "lesson": "b2-18-l1"},
+  {"kind": "choose", "q": "Wat laat je weg in een samenvatting?", "en": "What do you leave out of a summary?", "x": "De schrijver stelt dat fietsen gezond is. Zijn buurman fietst bijvoorbeeld elke dag veertig kilometer.", "options": ["het voorbeeld van de buurman", "dat fietsen volgens de schrijver gezond is", "wat de schrijver in de eerste zin stelt"], "optionsEn": ["the example of the neighbour", "that according to the writer cycling is healthy", "what the writer claims in the first sentence"], "answer": 0, "why": "An example is a side point.", "lesson": "b2-18-l1"},
+  {"kind": "type", "en": "The writer lists four reasons.", "x": "De schrijver somt vier redenen op.", "alts": ["De schrijfster somt vier redenen op.", "De schrijver noemt vier redenen."], "why": "Opsommen splits.", "lesson": "b2-18-l1"},
+  {"kind": "fix", "bad": "Kortom, is de rivier belangrijker dan de dijk.", "x": "Kortom, de rivier is belangrijker dan de dijk.", "en": "In short, the river is more important than the dike.", "why": "Kortom with a comma, then normal order.", "lesson": "b2-18-l1"},
+  {"kind": "gap", "q": "Kun je de ___ van het artikel in twee zinnen geven? (gist)", "x": "strekking", "en": "Can you give the gist of the article in two sentences?", "why": "De strekking.", "lesson": "b2-18-l1"},
+  {"kind": "choose", "q": "\"He took his doctorate in 2020.\": which one?", "options": ["Hij is in 2020 gepromoveert.", "Hij is in 2020 gepromoveerd.", "Hij is in 2020 promoveerd."], "answer": 1, "why": "Promoveer ends in v, so -d, with ge-.", "lesson": "b2-18-l2"},
+  {"kind": "gap", "q": "Ik heb tijdens het hoorcollege ___ gemaakt. (notes)", "x": "aantekeningen", "en": "I took notes during the lecture.", "why": "Aantekeningen maken.", "lesson": "b2-18-l2"},
+  {"kind": "choose", "q": "Wat zei de spreker?", "en": "What did the speaker say?", "x": "De spreker zei dat de kaarten uit drie eeuwen kwamen.", "options": ["'De kaarten komen uit drie eeuwen.'", "'Kwamen de kaarten uit drie eeuwen?'", "'De kaarten zullen drie eeuwen meegaan.'"], "optionsEn": ["'The maps are from three centuries.'", "'Were the maps from three centuries?'", "'The maps will last three centuries.'"], "answer": 0, "why": "Reported speech: komen becomes kwamen.", "lesson": "b2-18-l2"},
+  {"kind": "type", "en": "In other words: nobody knows.", "x": "Met andere woorden: niemand weet het.", "alts": ["Met andere woorden, niemand weet het."], "why": "Met andere woorden.", "lesson": "b2-18-l2"},
+  {"kind": "fix", "bad": "Ik heb dit jaar een college over water genomen.", "x": "Ik heb dit jaar een college over water gevolgd.", "en": "This year I took a course of lectures on water.", "why": "Een college volgen.", "lesson": "b2-18-l2"},
+  {"kind": "choose", "q": "\"The river deposits clay.\": which one?", "options": ["De rivier afzet klei.", "De rivier zet klei af.", "De rivier zet af klei."], "answer": 1, "why": "Afzetten splits: zet ... af.", "lesson": "b2-18-l3"},
+  {"kind": "gap", "q": "De oude rivierarm ___ in de loop van de tijd verzand.", "x": "is", "en": "The old river arm has silted up over time.", "why": "Verzanden takes zijn.", "lesson": "b2-18-l3"},
+  {"kind": "choose", "q": "Wat betekent dit?", "en": "What does this mean?", "x": "Vanuit Deventer gezien ligt Zutphen stroomopwaarts.", "options": ["Het water stroomt eerst langs Deventer en dan langs Zutphen.", "Zutphen en Deventer liggen aan verschillende rivieren.", "Het water stroomt eerst langs Zutphen en dan langs Deventer."], "optionsEn": ["The water flows past Deventer first and then past Zutphen.", "Zutphen and Deventer are on different rivers.", "The water flows past Zutphen first and then past Deventer."], "answer": 2, "why": "Stroomopwaarts: against the flow.", "lesson": "b2-18-l3"},
+  {"kind": "type", "en": "How did this bend form?", "x": "Hoe is deze bocht ontstaan?", "why": "Ontstaan takes zijn.", "lesson": "b2-18-l3"},
+  {"kind": "fix", "bad": "De loop van de rivier is in 1890 verlegd geworden.", "x": "De loop van de rivier is in 1890 verlegd.", "alts": ["De loop van de rivier werd in 1890 verlegd."], "en": "The course of the river was moved in 1890.", "why": "The perfect passive: is + participle, no geworden.", "lesson": "b2-18-l3"},
+  {"kind": "gap", "q": "Op de oevers ligt een dikke laag ___. (clay)", "x": "klei", "en": "There is a thick layer of clay on the banks.", "why": "De klei.", "lesson": "b2-18-l3"},
+  {"kind": "choose", "q": "Wat betekent nagenoeg?", "en": "What does nagenoeg mean?", "x": "De kosten van de twee routes zijn nagenoeg gelijk.", "options": ["helemaal niet", "bijna", "veel hoger"], "optionsEn": ["not at all", "almost", "much higher"], "answer": 1, "why": "Nagenoeg = bijna.", "lesson": "b2-18-l4"},
+  {"kind": "gap", "q": "De tweede berekening is vergelijkbaar ___ de eerste.", "x": "met", "en": "The second calculation is comparable with the first.", "why": "Vergelijkbaar met.", "lesson": "b2-18-l4"},
+  {"kind": "type", "en": "The difference between the two measurements is negligible.", "x": "Het verschil tussen de twee metingen is te verwaarlozen.", "alts": ["Het verschil tussen beide metingen is te verwaarlozen.", "Het verschil tussen de twee metingen is verwaarloosbaar."], "why": "Te verwaarlozen.", "lesson": "b2-18-l4"},
+  {"kind": "fix", "bad": "De nieuwe meting tegenspreekt de oude.", "x": "De nieuwe meting spreekt de oude tegen.", "en": "The new measurement contradicts the old one.", "why": "Tegenspreken splits.", "lesson": "b2-18-l4"},
+  {"kind": "choose", "q": "Is de uitkomst zeker?", "en": "Is the result certain?", "x": "Naar schatting zakt het water 29 centimeter, met een foutmarge van tien centimeter.", "options": ["Nee, het kan tien centimeter meer of minder zijn.", "Ja, het water zakt precies 29 centimeter, niet meer.", "Nee, het water zakt bij hoog water helemaal niet."], "optionsEn": ["No, it could be ten centimetres more or less.", "Yes, the water drops exactly 29 centimetres, no more.", "No, the water doesn't drop at all at high water."], "answer": 0, "why": "Naar schatting, met een foutmarge.", "lesson": "b2-18-l4"}
+ ]
+}

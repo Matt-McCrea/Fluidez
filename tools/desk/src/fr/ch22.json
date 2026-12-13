@@ -1,0 +1,948 @@
+{
+  "id": "a2-10",
+  "band": "A2",
+  "n": 10,
+  "title": "Asking, inviting, arranging",
+  "goal": "Ask, suggest and invite politely with the conditional, make and change appointments, use the phone, and move from vous to tu.",
+  "canDo": [
+    "say I'd like, could you, we could, would you like to",
+    "make, move and cancel an appointment, by phone or in a message",
+    "invite, accept, refuse and thank",
+    "recognise questions with the verb first (Pourriez-vous ... ? Où va-t-on ?)",
+    "interrupt politely and check you've understood; suggest moving to tu"
+  ],
+  "lessons": [
+    {
+      "id": "a2-10-l1",
+      "title": "I'd like, could you: the polite conditional",
+      "canDo": "ask, wish, suggest and invite politely: j'aimerais, tu pourrais, on pourrait, ça te dirait de",
+      "intro": "The conditional (conditionnel) is the future stem + -ais, -ais, -ait, -ions, -iez, -aient. Here it makes requests, wishes, suggestions and invitations polite. This lesson also has s'asseoir (to sit down).",
+      "words": [
+        { "x": "un agenda", "en": "a diary (for dates)" },
+        { "x": "libre", "en": "free (not busy)" },
+        { "x": "occupé / occupée", "en": "busy" },
+        { "x": "un créneau", "en": "a (time) slot" },
+        { "x": "reporter", "en": "to put off, postpone" },
+        { "x": "décaler", "en": "to move (a time)" },
+        { "x": "prévenir", "en": "to let know, warn" },
+        { "x": "une proposition", "en": "a suggestion, an offer" },
+        { "x": "volontiers", "en": "gladly" },
+        { "x": "malheureusement", "en": "unfortunately" },
+        { "x": "un empêchement", "en": "something that stops you coming" },
+        { "x": "un apéritif", "en": "a drink before a meal" },
+        { "x": "s'asseoir", "en": "to sit down" },
+        { "x": "discuter", "en": "to talk, discuss" },
+        { "x": "un moment", "en": "a moment, a while" },
+        { "x": "dommage", "en": "a pity" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Form" },
+        { "t": "p", "html": "Take the stem of the future and add the endings of the imperfect: <i>aimer, j'aimerai, j'aimerais</i>; <i>pouvoir, je pourrai, je pourrais</i>." },
+        { "t": "table", "head": ["Person", "aimer", "pouvoir", "vouloir"], "rows": [
+          ["je, j'", "aimerais", "pourrais", "voudrais"],
+          ["tu", "aimerais", "pourrais", "voudrais"],
+          ["il, elle, on", "aimerait", "pourrait", "voudrait"],
+          ["nous", "aimerions", "pourrions", "voudrions"],
+          ["vous", "aimeriez", "pourriez", "voudriez"],
+          ["ils, elles", "aimeraient", "pourraient", "voudraient"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "list", "items": [
+          "<i>être</i>: <i>Ce serait possible ?</i>: Would it be possible?",
+          "<i>avoir</i>: <i>Vous auriez un moment ?</i>: Would you have a moment?",
+          "<i>préférer</i>: <i>Je préférerais rester ici.</i>: I'd rather stay here.",
+          "<i>dire</i>: <i>Ça te dirait de ... ?</i>: Would you like to ...?",
+          "<i>déranger</i>: <i>Ça vous dérangerait si ... ?</i>: Would you mind if ...?"
+        ] },
+        { "t": "h", "text": "Asking, wishing, suggesting, inviting" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Tu pourrais m'aider ?", "Could you help me?"],
+          ["Vous pourriez parler plus lentement ?", "Could you speak more slowly?"],
+          ["J'aimerais venir avec toi.", "I'd like to come with you."],
+          ["On pourrait aller au lac.", "We could go to the lake."],
+          ["Ça te dirait de dîner samedi ?", "Would you like to have dinner on Saturday?"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Ça vous dérangerait si</i> takes the imperfect: <i>Ça vous dérangerait si j'ouvrais la fenêtre ?</i> (Would you mind if I opened the window?)" },
+        { "t": "p", "html": "<i>Je pourrai</i> (future) and <i>je pourrais</i> sound alike for many speakers. The meaning and the spelling tell them apart." },
+        { "t": "h", "text": "s'asseoir" },
+        { "t": "table", "head": ["Person", "s'asseoir"], "rows": [
+          ["je", "m'assieds"],
+          ["tu", "t'assieds"],
+          ["il, elle, on", "s'assied"],
+          ["nous", "nous asseyons"],
+          ["vous", "vous asseyez"],
+          ["ils, elles", "s'asseyent"],
+          ["perfect", "je me suis assis, assise"]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "<i>Assieds-toi. Asseyez-vous.</i> (Sit down.) <i>Je m'assois</i> and <i>assois-toi</i> are right too." },
+        { "t": "ex", "items": [
+          { "x": "Vous auriez un créneau jeudi ?", "en": "Would you have a slot on Thursday?" },
+          { "x": "On pourrait décaler le rendez-vous à 15 h ?", "en": "Could we move the appointment to 3 pm?" },
+          { "x": "Je préférerais reporter la visite à la semaine prochaine.", "en": "I'd rather put the visit off until next week." },
+          { "x": "Malheureusement, j'ai un empêchement samedi.", "en": "Unfortunately, something has come up on Saturday." },
+          { "x": "Ça te dirait de venir prendre l'apéritif ?", "en": "Would you like to come round for a drink?" },
+          { "x": "Préviens-moi si tu es en retard.", "en": "Let me know if you're late." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ça te dirait venir</i> is wrong: <i>Ça te dirait de venir ?</i><br><i>Tu pourrais aider moi</i> is wrong: <i>Tu pourrais m'aider ?</i><br><i>Ça vous dérangerait si j'ouvre</i>: in careful French, <i>si j'ouvrais</i>." }
+      ],
+      "rules": [
+        "conditional = future stem + -ais, -ais, -ait, -ions, -iez, -aient",
+        "j'aimerais, tu pourrais, on pourrait, vous auriez, ce serait",
+        "Ça te dirait de + infinitive ?",
+        "Ça vous dérangerait si + imperfect ?",
+        "s'asseoir: je m'assieds, assieds-toi, asseyez-vous"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Tu ___ m'aider, s'il te plaît ?", "options": ["pourrais", "pourrait", "pourriez"], "answer": 0, "why": "Tu pourrais." },
+            { "q": "Vous ___ un moment ?", "options": ["auraient", "auriez", "aurions"], "answer": 1, "why": "Vous auriez." },
+            { "q": "Ça te dirait ___ venir au concert ?", "options": ["à", "pour", "de"], "answer": 2, "why": "Ça te dirait de + infinitive." },
+            { "q": "Ça vous dérangerait si j'___ la fenêtre ?", "options": ["ouvrirais", "ouvrais", "ouvrirai"], "answer": 1, "why": "Si + the imperfect." },
+            { "q": "When could they go to the lake?", "x": "On pourrait aller au lac dimanche.", "options": ["On Sunday", "Today", "Next week"], "answer": 0, "why": "Dimanche = on Sunday." },
+            { "q": "Is the person coming on Saturday?", "x": "Malheureusement, j'ai un empêchement samedi.", "options": ["Yes", "No", "Yes, but late"], "answer": 1, "why": "Un empêchement = something that stops you coming." },
+            { "q": "Is she coming?", "x": "J'aimerais beaucoup venir, mais je suis occupée.", "options": ["Yes, gladly", "Yes, a bit later", "No, she's busy"], "answer": 2, "why": "J'aimerais ..., mais = I'd like to ..., but." },
+            { "q": "An older visitor comes into your office. What do you say?", "options": ["Assieds-toi.", "Asseyez-vous.", "Vous asseyez."], "answer": 1, "why": "Vous to a visitor: asseyez-vous." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The polite conditional",
+          "help": "Write the verb in brackets in the conditional, or s'asseoir as asked.",
+          "items": [
+            { "q": "J'___ venir avec toi. (aimer)", "x": "aimerais", "en": "I'd like to come with you.", "why": "Je + -ais." },
+            { "q": "Vous ___ parler plus fort ? (pouvoir)", "x": "pourriez", "en": "Could you speak louder?", "why": "Stem pourr- + -iez." },
+            { "q": "On ___ aller au cinéma ce soir. (pouvoir)", "x": "pourrait", "en": "We could go to the cinema tonight.", "why": "On + -ait." },
+            { "q": "Ce ___ possible demain ? (être)", "x": "serait", "en": "Would it be possible tomorrow?", "why": "Stem ser- + -ait." },
+            { "q": "Ça te ___ de dîner chez moi ? (dire)", "x": "dirait", "en": "Would you like to have dinner at my place?", "why": "Ça te dirait de ... ?" },
+            { "q": "Nous ___ un créneau le matin. (préférer)", "x": "préférerions", "en": "We'd rather have a slot in the morning.", "why": "Stem préférer- + -ions." },
+            { "q": "Ça vous dérangerait si je ___ la porte ? (fermer)", "x": "fermais", "en": "Would you mind if I shut the door?", "why": "Si + the imperfect." },
+            { "q": "___-toi, je t'apporte un café. (s'asseoir)", "x": "Assieds", "alts": ["assieds", "Assois", "assois"], "en": "Sit down, I'll bring you a coffee.", "why": "Command to a friend: assieds-toi." },
+            { "q": "Ils se ___ devant la fenêtre. (s'asseoir, perfect)", "x": "sont assis", "en": "They sat down in front of the window.", "why": "Être, and assis agrees with ils." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Could you help me? (to a friend)", "x": "Tu pourrais m'aider ?", "alts": ["Est-ce que tu pourrais m'aider ?", "Pourrais-tu m'aider ?"], "why": "Tu pourrais; m' before the infinitive." },
+            { "en": "I'd like to come with you. (to a friend)", "x": "J'aimerais venir avec toi.", "alts": ["Je voudrais venir avec toi."], "why": "J'aimerais = I'd like." },
+            { "en": "We could go to the lake.", "x": "On pourrait aller au lac.", "alts": ["Nous pourrions aller au lac."], "why": "On pourrait = we could." },
+            { "en": "Would you like to have dinner on Saturday? (to a friend)", "x": "Ça te dirait de dîner samedi ?", "alts": ["Ça te dirait de dîner ensemble samedi ?", "Est-ce que ça te dirait de dîner samedi ?", "Tu voudrais dîner samedi ?", "Tu aimerais dîner samedi ?"], "why": "Ça te dirait de + infinitive." },
+            { "en": "Would it be possible on Monday?", "x": "Ce serait possible lundi ?", "alts": ["Est-ce que ce serait possible lundi ?", "Lundi, ce serait possible ?"], "why": "Être: ce serait." },
+            { "en": "Would you mind if I opened the window? (vous)", "x": "Ça vous dérangerait si j'ouvrais la fenêtre ?", "why": "Si + the imperfect." },
+            { "en": "Sit down, please. (vous)", "x": "Asseyez-vous, s'il vous plaît.", "alts": ["Asseyez-vous s'il vous plaît.", "Assoyez-vous, s'il vous plaît."], "why": "Command with vous: asseyez-vous." },
+            { "en": "Unfortunately, I'm busy on Thursday.", "x": "Malheureusement, je suis occupé jeudi.", "alts": ["Malheureusement, je suis occupée jeudi.", "Malheureusement, je ne suis pas libre jeudi.", "Malheureusement, je suis pris jeudi.", "Malheureusement, je suis prise jeudi."], "why": "Occupé = busy." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "Could you let me know? (vous)", "x": "Vous pourriez me prévenir ?", "chips": ["vous", "pourriez", "me", "prévenir"] },
+            { "en": "We could move the appointment.", "x": "On pourrait décaler le rendez-vous.", "chips": ["on", "pourrait", "décaler", "le", "rendez-vous"] },
+            { "en": "Would you like to come for a drink? (to a friend)", "x": "Ça te dirait de prendre l'apéritif ?", "chips": ["ça", "te", "dirait", "de", "prendre", "l'apéritif"] },
+            { "en": "I'd rather put off the visit.", "x": "Je préférerais reporter la visite.", "chips": ["je", "préférerais", "reporter", "la", "visite"] },
+            { "en": "It's a pity, I'm not free.", "x": "C'est dommage, je ne suis pas libre.", "chips": ["c'est", "dommage,", "je", "ne", "suis", "pas", "libre"] },
+            { "en": "Would you have a moment? (vous)", "x": "Vous auriez un moment ?", "chips": ["vous", "auriez", "un", "moment"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three polite requests or suggestions to a neighbour you say vous to: ask for help, suggest a day, and ask if they would mind something.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "The polite conditional", "type": "regex", "pattern": "\\b(pourr(ais|ait|ions|iez|aient)|aimer(ais|ait|ions|iez|aient)|voudr(ais|ait|ions|iez|aient)|serait|auriez|dirait|d[ée]rangerait|pr[ée]f[ée]rer(ais|ait|ions|iez))\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Bonjour madame Martin. Vous pourriez garder mes clés samedi ? Ce serait possible de prendre un café ensemble jeudi ? Et ça vous dérangerait si je laissais mon vélo dans la cour ?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-10-l2",
+      "title": "Three ways to ask, and the phone",
+      "canDo": "recognise questions with the verb first, use the phone, interrupt and check you've understood",
+      "intro": "You can ask a question with your voice alone, with est-ce que, or with the verb first (inversion), which is formal and mostly written. This lesson also has the phone, interrupting politely and checking you've understood.",
+      "words": [
+        { "x": "un répondeur", "en": "an answering machine" },
+        { "x": "un bip", "en": "a beep" },
+        { "x": "un appel", "en": "a call" },
+        { "x": "un texto", "en": "a text message" },
+        { "x": "une sonnerie", "en": "a ringtone, a ring" },
+        { "x": "rappeler", "en": "to call back" },
+        { "x": "raccrocher", "en": "to hang up" },
+        { "x": "décrocher", "en": "to pick up (the phone)" },
+        { "x": "joindre", "en": "to reach (by phone)" },
+        { "x": "sonner", "en": "to ring" },
+        { "x": "interrompre", "en": "to interrupt" },
+        { "x": "une erreur", "en": "a mistake" },
+        { "x": "une conversation", "en": "a conversation" },
+        { "x": "allô", "en": "hello (on the phone)" },
+        { "x": "s'excuser", "en": "to apologise" },
+        { "x": "excuser", "en": "to excuse" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Three ways to ask" },
+        { "t": "table", "head": ["Way", "Example", "Where"], "rows": [
+          ["the voice", "Tu viens ? Vous êtes libre ?", "everyday speech"],
+          ["est-ce que", "Est-ce que tu viens ?", "speech and writing"],
+          ["inversion", "Viens-tu ? Pourriez-vous m'aider ?", "formal, mostly written"]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "In inversion the pronoun goes after the verb, with a hyphen: <i>Où allez-vous ? Quand viendrez-vous ?</i> When the verb ends in a vowel and the pronoun starts with one, <i>-t-</i> goes between: <i>A-t-il appelé ? Va-t-elle venir ? Où va-t-on ?</i>" },
+        { "t": "p", "html": "With a noun, the noun comes first and a pronoun follows the verb: <i>Lucien vient-il ?</i> (Is Lucien coming?) You'll read these. When you speak, use the voice or <i>est-ce que</i>, and the polite <i>Pouvez-vous ... ? Avez-vous ... ?</i>" },
+        { "t": "h", "text": "Interrupting and checking" },
+        { "t": "list", "items": [
+          "<i>Excusez-moi de vous interrompre.</i>: Sorry to interrupt.",
+          "<i>Pardon, je peux dire quelque chose ?</i>: Sorry, can I say something?",
+          "<i>Vous pouvez répéter, s'il vous plaît ?</i>: Could you say that again, please?",
+          "<i>Qu'est-ce que vous voulez dire ?</i>: What do you mean?",
+          "<i>Si je comprends bien, c'est samedi ?</i>: If I understand rightly, it's Saturday?",
+          "<i>Comment ?</i>: Sorry? (<i>Quoi ?</i> is rude.)"
+        ] },
+        { "t": "h", "text": "On the phone" },
+        { "t": "list", "items": [
+          "<i>Allô ?</i>: Hello? (on the phone only)",
+          "<i>C'est de la part de qui ?</i>: Who's calling?",
+          "<i>Ne quittez pas.</i>: Hold the line.",
+          "<i>Vous pouvez rappeler plus tard ?</i>: Can you call back later?",
+          "<i>Je rappellerai.</i>: I'll call back.",
+          "<i>Vous faites erreur.</i>: You've got the wrong number.",
+          "<i>Laissez un message après le bip.</i>: Leave a message after the beep."
+        ] },
+        { "t": "p", "html": "<i>Excuser</i> is to excuse: <i>Excusez-moi. Excuse-moi.</i> <i>S'excuser</i> is to apologise: <i>Il s'est excusé.</i>" },
+        { "t": "ex", "items": [
+          { "x": "A-t-elle reçu mon texto ?", "en": "Has she got my text?" },
+          { "x": "Je n'ai pas pu te joindre : ton portable sonnait, mais tu n'as pas décroché.", "en": "I couldn't reach you: your phone was ringing, but you didn't pick up." },
+          { "x": "Il a raccroché sans dire au revoir.", "en": "He hung up without saying goodbye." },
+          { "x": "Excusez-moi, je me suis trompé de numéro.", "en": "Sorry, I've dialled the wrong number." },
+          { "x": "Pourriez-vous me rappeler demain matin ?", "en": "Could you call me back tomorrow morning?" }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>A-il appelé ?</i> is wrong: <i>A-t-il appelé ?</i><br><i>Vient Lucien ?</i> is wrong: <i>Lucien vient ?</i> or <i>Est-ce que Lucien vient ?</i><br><i>Je vais rappeler toi</i> is wrong: <i>Je vais te rappeler.</i>" }
+      ],
+      "rules": [
+        "Tu viens ? Est-ce que tu viens ? Viens-tu ?",
+        "-t- between two vowels: a-t-il, va-t-elle, où va-t-on",
+        "Lucien vient-il ? is written; say Lucien vient ?",
+        "Allô ? C'est de la part de qui ? Ne quittez pas.",
+        "Comment ? or Pardon ?, never Quoi ? to a stranger"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "___ appelé ?", "options": ["A-t-il", "A-il", "Il a-t-il"], "answer": 0, "why": "-t- between two vowels." },
+            { "q": "Où ___ ?", "options": ["va-on", "va-t-on", "on va-t"], "answer": 1, "why": "-t- between two vowels." },
+            { "q": "Someone phones for your boss. You want to know who is calling. What do you say?", "options": ["Qui êtes-vous ?", "Quoi ?", "C'est de la part de qui ?"], "answer": 2, "why": "C'est de la part de qui ? = who's calling?" },
+            { "q": "You didn't hear what a stranger said. What do you say?", "options": ["Quoi ?", "Pardon ?", "Allô ?"], "answer": 1, "why": "Pardon ? is polite; quoi ? is rude." },
+            { "q": "What does the caller want?", "x": "Pourriez-vous me rappeler demain ?", "options": ["You to call back tomorrow", "To come tomorrow", "To call you tomorrow"], "answer": 0, "why": "Me rappeler = call me back." },
+            { "q": "What's the problem?", "x": "Vous faites erreur, monsieur.", "options": ["The man is late.", "The man has the wrong number.", "The line is busy."], "answer": 1, "why": "Vous faites erreur = you've got the wrong number." },
+            { "q": "What does the writer want to know?", "x": "Lucien viendra-t-il samedi ?", "options": ["Where Lucien is on Saturday", "Whether Lucien came on Saturday", "Whether Lucien will come on Saturday"], "answer": 2, "why": "Viendra: future of venir." },
+            { "q": "What does the speaker think?", "x": "Si je comprends bien, la visite est dimanche ?", "options": ["The visit is on Sunday.", "The visit is off.", "The visit was yesterday."], "answer": 0, "why": "Si je comprends bien = if I understand rightly." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Questions and the phone",
+          "help": "One word or letter in each gap, or the verb in brackets.",
+          "items": [
+            { "q": "Va-___-elle venir ?", "x": "t", "en": "Is she going to come?", "why": "-t- between two vowels." },
+            { "q": "Où ___-vous ? (aller)", "x": "allez", "en": "Where are you going?", "why": "Vous allez: allez-vous." },
+            { "q": "C'est de la ___ de qui ?", "x": "part", "en": "Who's calling?", "why": "De la part de = from." },
+            { "q": "Ne ___ pas, je vous passe Madame Roussel.", "x": "quittez", "en": "Hold the line, I'll put you through to Madame Roussel.", "why": "Ne quittez pas = hold the line." },
+            { "q": "Laissez un message après le ___.", "x": "bip", "en": "Leave a message after the beep.", "why": "Un bip = a beep." },
+            { "q": "Il m'___ tout le temps ! (interrompre)", "x": "interrompt", "en": "He interrupts me all the time!", "why": "Il interrompt, with a t." },
+            { "q": "Elle n'a pas ___ : son portable était dans son sac. (décrocher)", "x": "décroché", "en": "She didn't pick up: her phone was in her bag.", "why": "Past participle: décroché." },
+            { "q": "Il s'est ___ pour son retard. (excuser)", "x": "excusé", "en": "He apologised for being late.", "why": "S'excuser takes être." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Who's calling?", "x": "C'est de la part de qui ?", "why": "De la part de qui ? = from whom?" },
+            { "en": "Hold the line.", "x": "Ne quittez pas.", "why": "Ne quittez pas = don't hang up." },
+            { "en": "Could you say that again, please? (vous)", "x": "Vous pouvez répéter, s'il vous plaît ?", "alts": ["Pouvez-vous répéter, s'il vous plaît ?", "Vous pourriez répéter, s'il vous plaît ?", "Pourriez-vous répéter, s'il vous plaît ?", "Est-ce que vous pouvez répéter, s'il vous plaît ?", "Est-ce que vous pourriez répéter, s'il vous plaît ?"], "why": "Répéter = to say again." },
+            { "en": "Sorry to interrupt. (vous)", "x": "Excusez-moi de vous interrompre.", "alts": ["Pardon de vous interrompre.", "Désolé de vous interrompre.", "Désolée de vous interrompre."], "why": "Excusez-moi de + infinitive." },
+            { "en": "I'll call you back tomorrow. (to a friend)", "x": "Je te rappellerai demain.", "alts": ["Je te rappelle demain.", "Je vais te rappeler demain.", "Demain, je te rappellerai."], "why": "Te before the verb; rappeler has ll in the future." },
+            { "en": "What do you mean? (vous)", "x": "Qu'est-ce que vous voulez dire ?", "alts": ["Que voulez-vous dire ?", "Vous voulez dire quoi ?"], "why": "Vouloir dire = to mean." },
+            { "en": "If I understand rightly, it's at ten?", "x": "Si je comprends bien, c'est à dix heures ?", "alts": ["Si je comprends bien, c'est à 10 h ?", "Si j'ai bien compris, c'est à dix heures ?", "Si j'ai bien compris, c'est à 10 h ?"], "why": "Si je comprends bien = if I understand rightly." },
+            { "en": "He hung up.", "x": "Il a raccroché.", "why": "Raccrocher = to hang up." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "Has she got my text?", "x": "A-t-elle reçu mon texto ?", "chips": ["a-t-elle", "reçu", "mon", "texto"] },
+            { "en": "Where are we going tonight?", "x": "Où va-t-on ce soir ?", "chips": ["où", "va-t-on", "ce", "soir"] },
+            { "en": "Could you call me back later? (vous)", "x": "Vous pourriez me rappeler plus tard ?", "chips": ["vous", "pourriez", "me", "rappeler", "plus", "tard"] },
+            { "en": "I couldn't reach her.", "x": "Je n'ai pas pu la joindre.", "chips": ["je", "n'ai", "pas", "pu", "la", "joindre"] },
+            { "en": "Leave a message after the beep.", "x": "Laissez un message après le bip.", "chips": ["laissez", "un", "message", "après", "le", "bip"] },
+            { "en": "Sorry, I've got the wrong number.", "x": "Pardon, je me suis trompé de numéro.", "alts": ["Pardon, je me suis trompée de numéro."], "chips": ["pardon,", "je", "me", "suis", "trompé", "de", "numéro"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write the message you would leave on a friend's answering machine: who you are, why you're calling, and when they can call you back.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "Ask to be called back", "type": "regex", "pattern": "rappel", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Allô, Julie ? C'est Anna. Je t'appelle pour samedi : on pourrait aller au marché ensemble. Tu pourrais me rappeler ce soir, après six heures ? À plus tard !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-10-l3",
+      "title": "Invite, accept, refuse, thank; tu or vous",
+      "canDo": "invite, say yes or no with a reason, thank, and move from vous to tu",
+      "intro": "This lesson has the phrases for inviting, saying yes, saying no with a reason, and thanking. Then comes when to say tu and when to say vous, and how people move from one to the other.",
+      "words": [
+        { "x": "tutoyer", "en": "to say tu to" },
+        { "x": "vouvoyer", "en": "to say vous to" },
+        { "x": "l'aide (f)", "en": "help" },
+        { "x": "un plaisir", "en": "a pleasure" },
+        { "x": "un remerciement", "en": "a thank-you" },
+        { "x": "une occasion", "en": "an occasion, a chance" },
+        { "x": "un hôte / une hôtesse", "en": "a host / a hostess" },
+        { "x": "un bouquet", "en": "a bunch of flowers" },
+        { "x": "une fleur", "en": "a flower" },
+        { "x": "le vin", "en": "wine" },
+        { "x": "la politesse", "en": "politeness" },
+        { "x": "poli / polie", "en": "polite" },
+        { "x": "gêné / gênée", "en": "embarrassed" },
+        { "x": "sincère", "en": "sincere" },
+        { "x": "reconnaissant / reconnaissante", "en": "grateful" },
+        { "x": "accueillir", "en": "to welcome" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Inviting" },
+        { "t": "list", "items": [
+          "<i>Tu es libre samedi ?</i>: Are you free on Saturday?",
+          "<i>Ça te dirait de venir dîner ?</i>: Would you like to come for dinner?",
+          "<i>Je t'invite.</i>: It's on me. I'm inviting you.",
+          "<i>On pourrait se voir jeudi ?</i>: Could we meet on Thursday?"
+        ] },
+        { "t": "h", "text": "Yes and no" },
+        { "t": "table", "head": ["Yes", "No, with a reason"], "rows": [
+          ["Avec plaisir.", "C'est gentil, mais je ne suis pas libre."],
+          ["Volontiers.", "Désolé, je suis pris samedi. Désolée, je suis prise."],
+          ["Bonne idée !", "J'ai un empêchement."],
+          ["D'accord, à samedi.", "Une autre fois, peut-être ?"]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "<i>Accepter de</i> and <i>refuser de</i> + infinitive: <i>Il a accepté de venir. Elle a refusé de répondre.</i>" },
+        { "t": "h", "text": "Thanking" },
+        { "t": "table", "head": ["Thanks", "Answer"], "rows": [
+          ["Merci pour l'invitation.", "De rien."],
+          ["Merci beaucoup pour ton aide.", "Il n'y a pas de quoi."],
+          ["C'est très gentil de ta part.", "Je vous en prie. (vous)"],
+          ["Je vous remercie. Merci mille fois.", "Avec plaisir."]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "<i>Remercier quelqu'un pour</i> or <i>de</i> something: <i>Je te remercie pour les fleurs.</i>" },
+        { "t": "h", "text": "Tu or vous" },
+        { "t": "p", "html": "<i>Tu</i> with friends, family, children and young people of your age. <i>Vous</i> with people you don't know, older people, at work at first, and with any group. The older person, or the one higher up, usually offers <i>tu</i>. Once you've moved to <i>tu</i>, you don't go back." },
+        { "t": "list", "items": [
+          "<i>On se tutoie ?</i>: Shall we say tu?",
+          "<i>On peut se dire tu ?</i>: Can we say tu to each other?",
+          "<i>Tu peux me tutoyer.</i>: You can say tu to me.",
+          "<i>Vous pouvez me dire tu.</i>: You can say tu to me. (said with vous)",
+          "<i>Il vouvoie ses beaux-parents.</i>: He says vous to his in-laws."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Merci pour les fleurs, c'est très gentil de ta part.", "en": "Thank you for the flowers, that's very kind of you." },
+          { "x": "Elle a accepté de nous accueillir chez elle.", "en": "She agreed to have us at her place." },
+          { "x": "Je suis gêné : j'ai oublié son prénom.", "en": "I'm embarrassed: I've forgotten her first name." },
+          { "x": "Je vous suis très reconnaissante.", "en": "I'm very grateful to you. (a woman speaking)" },
+          { "x": "C'est une bonne occasion de se voir.", "en": "It's a good chance to see each other." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Merci pour inviter moi</i> is wrong: <i>Merci pour l'invitation.</i><br><i>Tu</i> to a shop assistant is wrong: say <i>vous</i>.<br><i>Je vous remercie pour venir</i> is wrong: <i>Merci d'être venus</i> (thanks for coming)." }
+      ],
+      "rules": [
+        "Ça te dirait de ... ? Avec plaisir. Volontiers.",
+        "No, with a reason: C'est gentil, mais je suis pris.",
+        "accepter de, refuser de + infinitive",
+        "Merci pour l'invitation. Je vous en prie. Il n'y a pas de quoi.",
+        "On se tutoie ? The older person offers; no going back."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "A friend invites you to dinner on Friday, and you'd love to go. What do you say?", "options": ["Volontiers !", "Je suis pris.", "Une autre fois."], "answer": 0, "why": "Volontiers = gladly." },
+            { "q": "A colleague invites you for a drink, but it's your sister's birthday. What do you say?", "options": ["Avec plaisir !", "Désolé, je suis pris.", "De rien."], "answer": 1, "why": "Je suis pris = I'm busy." },
+            { "q": "Someone thanks you for your help. What do you answer?", "options": ["Je vous remercie.", "Volontiers.", "Il n'y a pas de quoi."], "answer": 2, "why": "Il n'y a pas de quoi = you're welcome." },
+            { "q": "In a shop, you ask the assistant for a size. What do you say?", "options": ["Tu as ce pull en 40 ?", "Vous avez ce pull en 40 ?", "Toi, tu l'as en 40 ?"], "answer": 1, "why": "Vous in a shop." },
+            { "q": "Is he coming?", "x": "Il a refusé de venir.", "options": ["Yes", "No", "He doesn't know yet."], "answer": 1, "why": "Refuser de = to refuse to." },
+            { "q": "What is the person asking?", "x": "On se tutoie ?", "options": ["Whether you can say tu to each other", "Whether you're free", "Whether you know each other"], "answer": 0, "why": "Se tutoyer = to say tu to each other." },
+            { "q": "What has she done?", "x": "Elle a accepté de nous accueillir.", "options": ["She has said no.", "She has agreed to have us.", "She has thanked us."], "answer": 1, "why": "Accepter de = to agree to." },
+            { "q": "What is the speaker thanking her friend for?", "x": "Merci mille fois pour ton aide !", "options": ["A present", "An invitation", "Her help"], "answer": 2, "why": "L'aide = help." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The missing word",
+          "help": "One word in each gap, or the verb in brackets in the present.",
+          "items": [
+            { "q": "Il a accepté ___ venir.", "x": "de", "en": "He agreed to come.", "why": "Accepter de + infinitive." },
+            { "q": "Elle a refusé ___ répondre.", "x": "de", "en": "She refused to answer.", "why": "Refuser de + infinitive." },
+            { "q": "Merci ___ l'invitation !", "x": "pour", "alts": ["de"], "en": "Thank you for the invitation!", "why": "Merci pour + noun." },
+            { "q": "C'est très gentil de ta ___.", "x": "part", "en": "That's very kind of you.", "why": "De ta part = of you, from you." },
+            { "q": "Merci, madame. Je vous en ___.", "x": "prie", "en": "Thank you, madame. You're welcome.", "why": "Je vous en prie = you're welcome (vous)." },
+            { "q": "Merci ! Il n'y a pas de ___.", "x": "quoi", "en": "Thanks! Don't mention it.", "why": "Il n'y a pas de quoi = don't mention it." },
+            { "q": "On se ___ ? (tutoyer)", "x": "tutoie", "en": "Shall we say tu?", "why": "Y becomes i before a silent e: on se tutoie." },
+            { "q": "Je vous ___ pour votre aide. (remercier)", "x": "remercie", "en": "Thank you for your help.", "why": "Je remercie." },
+            { "q": "Désolée, je suis ___ samedi. (busy)", "x": "prise", "alts": ["occupée"], "en": "Sorry, I'm busy on Saturday. (a woman speaking)", "why": "Pris, prise = busy, taken." },
+            { "q": "Nous ___ les invités à la porte. (accueillir)", "x": "accueillons", "en": "We welcome the guests at the door.", "why": "Nous accueillons." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Are you free on Saturday? (to a friend)", "x": "Tu es libre samedi ?", "alts": ["Est-ce que tu es libre samedi ?", "Es-tu libre samedi ?"], "why": "Libre = free, not busy." },
+            { "en": "With pleasure!", "x": "Avec plaisir !", "alts": ["Volontiers !"], "why": "Avec plaisir = with pleasure." },
+            { "en": "That's kind, but I'm not free.", "x": "C'est gentil, mais je ne suis pas libre.", "alts": ["C'est gentil mais je ne suis pas libre.", "C'est très gentil, mais je ne suis pas libre."], "why": "Say no with a reason." },
+            { "en": "Thank you for the invitation.", "x": "Merci pour l'invitation.", "alts": ["Merci de l'invitation.", "Merci beaucoup pour l'invitation."], "why": "Merci pour + noun." },
+            { "en": "Shall we say tu?", "x": "On se tutoie ?", "alts": ["On peut se tutoyer ?", "On peut se dire tu ?", "Est-ce qu'on se tutoie ?", "On se dit tu ?"], "why": "Se tutoyer = to say tu to each other." },
+            { "en": "Another time, perhaps?", "x": "Une autre fois, peut-être ?", "alts": ["Peut-être une autre fois ?"], "why": "A polite no." },
+            { "en": "He agreed to come.", "x": "Il a accepté de venir.", "why": "Accepter de + infinitive." },
+            { "en": "You're welcome. (vous)", "x": "Je vous en prie.", "alts": ["De rien.", "Il n'y a pas de quoi."], "why": "Je vous en prie, to someone you say vous to." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "One word in each gap, or the verb in brackets.",
+          "items": [
+            { "q": "Je la connais ___ dix ans.", "x": "depuis", "en": "I've known her for ten years.", "why": "Depuis + present for something still going on." },
+            { "q": "J'___ à Besançon depuis mai. (habiter)", "x": "habite", "en": "I've lived in Besançon since May.", "why": "Depuis + present." },
+            { "q": "___ est un ami de Lucien. (he)", "x": "C'", "alts": ["c'"], "en": "He's a friend of Lucien's.", "why": "C'est + un, une." },
+            { "q": "___ est très gentil. (he)", "x": "Il", "alts": ["il"], "en": "He's very kind.", "why": "Il est + an adjective." },
+            { "q": "___ est médecin. (she)", "x": "Elle", "alts": ["elle"], "en": "She's a doctor.", "why": "Elle est + a job, with no article." },
+            { "q": "Je ne ___ ai pas encore appelée. (her)", "x": "l'", "en": "I haven't called her yet.", "why": "L' before the helper, inside ne ... pas." },
+            { "q": "Nous ne ___ avons pas répondu. (to them)", "x": "leur", "en": "We didn't answer them.", "why": "Répondre à: leur." },
+            { "q": "La poste ? J'___ vais demain.", "x": "y", "en": "The post office? I'm going there tomorrow.", "why": "Y = there." },
+            { "q": "Du vin ? Oui, j'___ ai acheté deux bouteilles.", "x": "en", "en": "Wine? Yes, I bought two bottles.", "why": "En with an amount." },
+            { "q": "Quand tu ___ à Dole, appelle-moi. (arriver)", "x": "arriveras", "en": "When you get to Dole, call me.", "why": "Quand + future for a future time." },
+            { "q": "Je te téléphonerai dès que j'___ la réponse. (avoir)", "x": "aurai", "en": "I'll phone you as soon as I have the answer.", "why": "Dès que + future." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write a short invitation to a friend. Then write her answer: she says no, gives a reason and suggests another day.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "Invite", "type": "regex", "pattern": "dirait|pourr(ais|ait|ions)|libre|invite|aimerais", "flags": "i" },
+                { "label": "Say no with a reason", "type": "regex", "pattern": "d[ée]sol[ée]|malheureusement|emp[êe]chement|pris|prise|occup[ée]|autre fois", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Salut Léa ! Ça te dirait de venir dîner chez moi vendredi ? Léa : C'est gentil, mais malheureusement, j'ai un empêchement vendredi. On pourrait se voir samedi ?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-10-story",
+      "title": "Pas encore",
+      "band": "A2",
+      "recap": "Théo passed his brevet, and the whole house celebrated in the courtyard. Claire said no to Morteau in front of everyone, and Théo left the table. Lucien and Leïla sat at the same table all evening and never spoke to each other. At the door Lucien asked about Rachid's watch: it hasn't worked for fifty years. « Je sais pourquoi », he said.",
+      "cast": [
+        ["Nina", "from Leeds, a guide at the musée du Temps"],
+        ["Jeanne", "a watchmaker, 71"],
+        ["Lucien", "a watchmaker, 74"],
+        ["Leïla", "Samia's grandmother, 84, in a care home"],
+        ["Manon", "24, a guide at the museum, Nina's colleague"]
+      ],
+      "paras": [
+        [
+          { "x": "Fin juillet, un soir, Nina était à la boutique avec Jeanne et Lucien.", "en": "One evening at the end of July, Nina was in the shop with Jeanne and Lucien." },
+          { "x": "Jeanne rangeait des montres derrière le comptoir.", "en": "Jeanne was putting watches away behind the counter." },
+          { "x": "Dans cette maison, tout le monde me dit tu. Sauf toi, Nina.", "en": "In this house everybody says tu to me. Except you, Nina.", "s": "Jeanne" },
+          { "x": "Tu pourrais me tutoyer, non ?", "en": "You could say tu to me, couldn't you?", "s": "Jeanne" },
+          { "x": "D'accord, Jeanne. Avec plaisir.", "en": "All right, Jeanne. With pleasure.", "s": "Nina" },
+          { "x": "Puis Nina a regardé Lucien.", "en": "Then Nina looked at Lucien." },
+          { "x": "Et toi... On se tutoie ?", "en": "And you... Shall we say tu?", "s": "Nina" },
+          { "x": "Je te dis tu depuis le pont. C'est ton tour.", "en": "I've said tu to you since the bridge. It's your turn.", "s": "Lucien" }
+        ],
+        [
+          { "x": "Nina voulait amener Leïla à la boutique avant la réouverture.", "en": "Nina wanted to bring Leïla to the shop before the reopening." },
+          { "x": "Alors elle a passé une semaine au téléphone avec la maison de retraite.", "en": "So she spent a week on the phone with the care home." },
+          { "x": "Lundi, elle a pris rendez-vous pour jeudi après-midi.", "en": "On Monday she booked a visit for Thursday afternoon." },
+          { "x": "Mardi, l'accueil l'a rappelée : jeudi, Leïla va chez le médecin.", "en": "On Tuesday the reception called her back: on Thursday Leïla is going to the doctor's." },
+          { "x": "On a décalé la visite à samedi.", "en": "They moved the visit to Saturday." }
+        ],
+        [
+          { "x": "Mercredi, au musée, Manon a demandé à Nina :", "en": "On Wednesday, at the museum, Manon asked Nina:" },
+          { "x": "Il y a un concert au bord du Doubs samedi soir. Ça te dirait ?", "en": "There's a concert by the Doubs on Saturday evening. Would you like to come?", "s": "Manon" },
+          { "x": "Avec plaisir !", "en": "I'd love to!", "s": "Nina" }
+        ],
+        [
+          { "x": "Vendredi soir, nouvel appel : le minibus de la maison de retraite est en panne. Il faut tout annuler.", "en": "On Friday evening, another call: the care home's minibus has broken down. Everything has to be cancelled." },
+          { "x": "Samedi matin, Nina est descendue à l'atelier.", "en": "On Saturday morning Nina went down to the workshop." },
+          { "x": "Lucien, ça te dirait de venir avec moi chez Leïla, un jour ?", "en": "Lucien, would you like to come with me to see Leïla one day?", "s": "Nina" },
+          { "x": "Lucien a posé son outil, et il a réfléchi un moment.", "en": "Lucien put down his tool and thought for a moment." },
+          { "x": "C'est très gentil de ta part. Mais je préférerais ne pas venir.", "en": "That's very kind of you. But I'd rather not come.", "s": "Lucien" },
+          { "x": "Il a souri, très poli, et il a continué son travail.", "en": "He smiled, very polite, and went on with his work." }
+        ],
+        [
+          { "x": "Au concert, la musique était forte, et Nina n'a pas entendu son portable.", "en": "At the concert the music was loud, and Nina didn't hear her phone." },
+          { "x": "À onze heures, il y avait un message sur son répondeur.", "en": "At eleven there was a message on her voicemail." },
+          { "x": "Nina, c'est Lucien. Tu pourrais passer à la boutique ce soir ?", "en": "Nina, it's Lucien. Could you come by the shop tonight?", "s": "Lucien" },
+          { "x": "J'aimerais te raconter le mois d'août 1973.", "en": "I'd like to tell you about August 1973.", "s": "Lucien" },
+          { "x": "À toi. Pas à elle. Pas encore.", "en": "To you. Not to her. Not yet.", "s": "Lucien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "le comptoir", "en": "the counter" },
+        { "x": "sauf", "en": "except" },
+        { "x": "c'est ton tour", "en": "it's your turn" },
+        { "x": "un minibus", "en": "a minibus" },
+        { "x": "en panne", "en": "broken down" },
+        { "x": "il faut tout annuler", "en": "everything has to be cancelled" },
+        { "x": "continuer", "en": "to carry on with" }
+      ],
+      "questions": [
+        { "q": "Who doesn't say tu to Jeanne at the start?", "options": ["Lucien", "Nina", "Théo"], "answer": 1 },
+        { "q": "Since when has Lucien said tu to Nina?", "options": ["Since the day on the bridge", "Since Théo's party", "Since this evening"], "answer": 0 },
+        { "q": "Why is the visit moved from Thursday to Saturday?", "options": ["Leïla is going to the doctor's.", "The minibus has broken down.", "Nina is working."], "answer": 0 },
+        { "q": "Why is the visit cancelled?", "options": ["Leïla is ill.", "The care home's minibus has broken down.", "Lucien doesn't want to come."], "answer": 1 },
+        { "q": "What does Lucien answer when Nina asks him to come?", "options": ["Yes, gladly.", "Maybe next week.", "He'd rather not."], "answer": 2 },
+        { "q": "Where is the concert?", "options": ["By the Doubs", "At the museum", "In the courtyard"], "answer": 0 },
+        { "q": "What does Lucien want to do?", "options": ["See Leïla", "Tell Nina about August 1973", "Repair the watch"], "answer": 1 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-10-t1",
+      "title": "La réouverture",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Morel, Roussel et Marchand, horlogers", "en": "Morel, Roussel and Marchand, watchmakers" },
+          { "x": "Jeanne Roussel et Lucien Morel ont le plaisir de vous inviter à la réouverture de leur boutique, au 12, rue du Cadran, le samedi des Journées du patrimoine, en septembre, à 15 h.", "en": "Jeanne Roussel and Lucien Morel have the pleasure of inviting you to the reopening of their shop at 12, rue du Cadran, on the Saturday of the Heritage Days in September, at 3 pm." },
+          { "x": "Il y aura un apéritif dans la cour.", "en": "There will be drinks in the courtyard." },
+          { "x": "Merci de répondre avant le 1er septembre.", "en": "Please reply before 1 September." }
+        ],
+        [
+          { "x": "Madame, Monsieur,", "en": "Dear Madam, dear Sir," },
+          { "x": "Je vous remercie pour votre invitation. J'accepte avec plaisir, et je viendrai avec mon mari.", "en": "Thank you for your invitation. I accept with pleasure, and I'll come with my husband." },
+          { "x": "Bien cordialement, Odile Vidal", "en": "Kind regards, Odile Vidal" }
+        ],
+        [
+          { "x": "Chère Jeanne,", "en": "Dear Jeanne," },
+          { "x": "Merci mille fois pour l'invitation ! Malheureusement, je ne pourrai pas venir : ce week-end-là, je serai au mariage de ma nièce, à Lyon.", "en": "Thank you so much for the invitation! Unfortunately I won't be able to come: that weekend I'll be at my niece's wedding in Lyon." },
+          { "x": "C'est dommage ! Je passerai vous voir en octobre.", "en": "It's a pity! I'll come by and see you both in October." },
+          { "x": "Je t'embrasse, Monique", "en": "Love, Monique" }
+        ],
+        [
+          { "x": "Bonjour Monsieur Morel,", "en": "Hello Monsieur Morel," },
+          { "x": "Merci pour l'invitation. Je viendrai, bien sûr.", "en": "Thank you for the invitation. I'll come, of course." },
+          { "x": "Une question : ça vous dérangerait si je venais avec mon fils ? Il a douze ans, et il adore les horloges.", "en": "One question: would you mind if I came with my son? He's twelve, and he loves clocks." },
+          { "x": "Patrick Roy", "en": "Patrick Roy" }
+        ]
+      ],
+      "gloss": [
+        { "x": "avoir le plaisir de", "en": "to have the pleasure of" },
+        { "x": "la réouverture", "en": "the reopening" },
+        { "x": "les Journées du patrimoine", "en": "the Heritage Days (a weekend in September when old buildings open to the public)" },
+        { "x": "merci de", "en": "please" },
+        { "x": "bien cordialement", "en": "kind regards" }
+      ],
+      "questions": [
+        { "q": "What is the invitation for?", "options": ["The reopening of the shop", "A wedding", "Théo's birthday"], "answer": 0 },
+        { "q": "Where will the drinks be?", "options": ["In the courtyard", "In the shop", "At the museum"], "answer": 0 },
+        { "q": "Who is Odile Vidal coming with?", "options": ["A friend", "Her son", "Her husband"], "answer": 2 },
+        { "q": "Why can't Monique come?", "options": ["She's ill.", "She's working.", "She'll be at her niece's wedding."], "answer": 2 },
+        { "q": "When will Monique come and see them?", "options": ["In October", "In September", "Next week"], "answer": 0 },
+        { "q": "What does Patrick Roy ask?", "options": ["What time it starts", "If he can bring his son", "Where the shop is"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "a2-10-t2",
+      "title": "Tu ou vous ?",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Tu ou vous ?", "en": "Tu or vous?" },
+          { "x": "En France, on se pose souvent la question : au travail, avec les voisins, avec les parents d'un petit ami. Quand peut-on passer au tu ?", "en": "In France people often ask themselves the question: at work, with the neighbours, with a boyfriend's parents. When can you move to tu?" }
+        ],
+        [
+          { "x": "Au travail, on vouvoie souvent ses collègues au début.", "en": "At work people often say vous to their colleagues at first." },
+          { "x": "Dans beaucoup d'entreprises, on passe au tu après quelques semaines.", "en": "In many companies people move to tu after a few weeks." },
+          { "x": "Mais on vouvoie encore le patron, surtout s'il est plus âgé.", "en": "But people still say vous to the boss, above all if he's older." }
+        ],
+        [
+          { "x": "Nous avons demandé à nos lecteurs. Voici quatre histoires.", "en": "We asked our readers. Here are four stories." },
+          { "x": "Sophie, 34 ans : « J'ai vouvoyé ma belle-mère pendant quinze ans. Un jour, à Noël, elle m'a dit : On se tutoie ? J'étais très surprise ! »", "en": "Sophie, 34: \"I said vous to my mother-in-law for fifteen years. One day, at Christmas, she said to me: Shall we say tu? I was very surprised!\"" },
+          { "x": "Marc, 52 ans : « Mes voisins ont trente ans. Ils me disent tu, et moi aussi. C'est plus simple. »", "en": "Marc, 52: \"My neighbours are thirty. They say tu to me, and I do too. It's simpler.\"" },
+          { "x": "Inès, 19 ans : « Au lycée, je vouvoyais tous mes professeurs. À l'université, un professeur nous a dit : Vous pouvez me tutoyer. Personne n'a osé ! »", "en": "Inès, 19: \"At the lycée I said vous to all my teachers. At university, a lecturer told us: You can say tu to me. Nobody dared!\"" },
+          { "x": "Julien, 41 ans : « Chez mes grands-parents, les enfants vouvoyaient leurs parents ! Aujourd'hui, ça paraît bizarre. »", "en": "Julien, 41: \"At my grandparents' house, the children said vous to their parents! Today that seems strange.\"" }
+        ],
+        [
+          { "x": "Une règle simple : c'est la personne la plus âgée, ou la plus importante, qui propose le tu.", "en": "One simple rule: it's the oldest or the most important person who suggests tu." },
+          { "x": "Et quand on se tutoie, on ne revient pas au vous.", "en": "And once you say tu to each other, you don't go back to vous." }
+        ]
+      ],
+      "gloss": [
+        { "x": "se poser la question", "en": "to ask yourself the question" },
+        { "x": "passer au tu", "en": "to move to tu" },
+        { "x": "surtout", "en": "above all, especially" },
+        { "x": "un lecteur / une lectrice", "en": "a reader" },
+        { "x": "surpris / surprise", "en": "surprised" },
+        { "x": "oser", "en": "to dare" },
+        { "x": "bizarre", "en": "strange" },
+        { "x": "proposer", "en": "to suggest, offer" },
+        { "x": "revenir à", "en": "to go back to" }
+      ],
+      "questions": [
+        { "q": "At work, when do people often move to tu?", "options": ["On the first day", "After a few weeks", "Never"], "answer": 1 },
+        { "q": "Who do people still often say vous to at work?", "options": ["Young colleagues", "All their colleagues", "The boss"], "answer": 2 },
+        { "q": "How long did Sophie say vous to her mother-in-law?", "options": ["Fifteen years", "Five years", "Until her wedding"], "answer": 0 },
+        { "q": "Why does Marc say tu to his neighbours?", "options": ["They're his family.", "It's simpler.", "They're older than him."], "answer": 1 },
+        { "q": "What happened when Inès's lecturer said they could say tu?", "options": ["Everyone said tu at once.", "Only Inès did.", "Nobody dared."], "answer": 2 },
+        { "q": "Who usually suggests moving to tu?", "options": ["The younger person", "The older or more important person", "The person who speaks first"], "answer": 1 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-10-h1",
+      "title": "Trois messages",
+      "band": "A2",
+      "kind": "message",
+      "speakersNote": "Three messages on Nina's answering machine: Hélène from the care home, Manon, and Pierre from the museum office.",
+      "paras": [
+        [
+          { "x": "Bonjour madame Walsh, c'est Hélène, de l'accueil de la maison de retraite.", "en": "Hello Ms Walsh, it's Hélène, from the care home reception.", "s": "Hélène" },
+          { "x": "C'est pour la visite de jeudi avec Madame Haddad.", "en": "It's about Thursday's visit with Madame Haddad.", "s": "Hélène" },
+          { "x": "Jeudi après-midi, malheureusement, elle va chez le médecin.", "en": "On Thursday afternoon, unfortunately, she's going to the doctor's.", "s": "Hélène" },
+          { "x": "On pourrait décaler la visite à vendredi ? Non, pardon, vendredi, le minibus n'est pas libre.", "en": "Could we move the visit to Friday? No, sorry, on Friday the minibus isn't free.", "s": "Hélène" },
+          { "x": "Plutôt samedi, à 14 h 30. Vous pourriez me rappeler pour confirmer ? Merci, au revoir.", "en": "Saturday at 2.30 instead. Could you call me back to confirm? Thank you, goodbye.", "s": "Hélène" }
+        ],
+        [
+          { "x": "Salut Nina, c'est Manon ! Pour le concert de samedi, on se retrouve à 20 h devant le musée ?", "en": "Hi Nina, it's Manon! For Saturday's concert, shall we meet at 8 outside the museum?", "s": "Manon" },
+          { "x": "Ah non, attends, je finis à 20 h. Disons 20 h 30, au pont Battant.", "en": "Oh no, wait, I finish at 8. Let's say 8.30, at the pont Battant.", "s": "Manon" },
+          { "x": "Le concert est gratuit, mais apporte un pull : au bord du Doubs, il fait frais le soir. Bises !", "en": "The concert is free, but bring a jumper: by the Doubs it's cool in the evening. Love!", "s": "Manon" }
+        ],
+        [
+          { "x": "Bonjour Nina, c'est Pierre, du bureau du musée.", "en": "Hello Nina, it's Pierre, from the museum office.", "s": "Pierre" },
+          { "x": "Il y a un petit changement pour la semaine prochaine.", "en": "There's a small change for next week.", "s": "Pierre" },
+          { "x": "Lundi, vous ne travaillez pas. Mardi, vous commencez à 9 h, pas à 10 h.", "en": "On Monday you're not working. On Tuesday you start at 9, not at 10.", "s": "Pierre" },
+          { "x": "Et jeudi, vous ferez deux visites en anglais : une à 11 h et une à 15 h. Merci, et bon week-end !", "en": "And on Thursday you'll do two tours in English: one at 11 and one at 3. Thank you, and have a good weekend!", "s": "Pierre" }
+        ]
+      ],
+      "gloss": [
+        { "x": "plutôt", "en": "instead, rather" },
+        { "x": "confirmer", "en": "to confirm" },
+        { "x": "se retrouver", "en": "to meet (up)" },
+        { "x": "disons", "en": "let's say" },
+        { "x": "frais / fraîche", "en": "cool" },
+        { "x": "un changement", "en": "a change" },
+        { "x": "une visite", "en": "a guided tour, a visit" }
+      ],
+      "questions": [
+        { "q": "Why can't Leïla have the visit on Thursday?", "options": ["She's going to the doctor's.", "The minibus isn't free.", "She's tired."], "answer": 0 },
+        { "q": "When is the visit now?", "options": ["Friday at 2.30", "Saturday at 2.30", "Thursday morning"], "answer": 1 },
+        { "q": "What does Hélène ask Nina to do?", "options": ["Bring a present", "Come on Friday", "Call back to confirm"], "answer": 2 },
+        { "q": "Where and when do Nina and Manon meet?", "options": ["At 8.30, at the pont Battant", "At 8, outside the museum", "At 8.30, outside the museum"], "answer": 0 },
+        { "q": "What should Nina bring?", "options": ["A jumper", "Some money", "A friend"], "answer": 0 },
+        { "q": "What time does Nina start on Tuesday?", "options": ["At 10", "She doesn't work.", "At 9"], "answer": 2 },
+        { "q": "How many tours in English will Nina give on Thursday?", "options": ["One", "Two", "Three"], "answer": 1 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-10-d1",
+      "title": "Polite lines",
+      "lines": [
+        { "x": "J'aimerais beaucoup venir avec vous.", "en": "I'd very much like to come with you." },
+        { "x": "Vous pourriez parler plus lentement, s'il vous plaît ?", "en": "Could you speak more slowly, please?" },
+        { "x": "Ça te dirait de dîner chez moi samedi ?", "en": "Would you like to have dinner at my place on Saturday?" },
+        { "x": "A-t-il reçu mon message ?", "en": "Has he got my message?" },
+        { "x": "Va-t-elle venir à la réouverture ?", "en": "Is she going to come to the reopening?" },
+        { "x": "Demain, je pourrai te rappeler à midi.", "en": "Tomorrow I'll be able to call you back at noon." },
+        { "x": "Tu pourrais me rappeler ce soir ?", "en": "Could you call me back this evening?" },
+        { "x": "Asseyez-vous, je vous en prie.", "en": "Do sit down." },
+        { "x": "Merci pour l'invitation, c'est très gentil de ta part.", "en": "Thank you for the invitation, that's very kind of you." },
+        { "x": "On se tutoie ? Avec plaisir !", "en": "Shall we say tu? With pleasure!" }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-10-tr1",
+      "title": "Nina writes to the care home",
+      "intro": "Nina writes three emails to the care home's reception. Say vous. Has broken down: est en panne.",
+      "lines": [
+        { "en": "Hello, I'd like to see Madame Haddad on Thursday afternoon.", "x": "Bonjour, j'aimerais voir Madame Haddad jeudi après-midi.", "alts": ["Bonjour, je voudrais voir Madame Haddad jeudi après-midi.", "Bonjour, j'aimerais rendre visite à Madame Haddad jeudi après-midi.", "Bonjour, je voudrais rendre visite à Madame Haddad jeudi après-midi.", "Bonjour, j'aimerais voir madame Haddad jeudi après-midi."] },
+        { "en": "Would it be possible at three o'clock?", "x": "Ce serait possible à quinze heures ?", "alts": ["Ce serait possible à 15 h ?", "Ce serait possible à trois heures ?", "Est-ce que ce serait possible à quinze heures ?", "Est-ce que ce serait possible à 15 h ?", "Serait-ce possible à quinze heures ?"] },
+        { "en": "Thank you for your message: Saturday at 2.30 is fine.", "x": "Merci pour votre message : samedi à 14 h 30, c'est d'accord.", "alts": ["Merci pour votre message : samedi à quatorze heures trente, c'est d'accord.", "Merci de votre message : samedi à 14 h 30, c'est d'accord.", "Merci pour votre message : samedi à 14 h 30, ça me va."] },
+        { "en": "I understand: the minibus has broken down.", "x": "Je comprends : le minibus est en panne.", "alts": ["Je comprends, le minibus est en panne."] },
+        { "en": "Could we put the visit off until next week?", "x": "On pourrait reporter la visite à la semaine prochaine ?", "alts": ["Nous pourrions reporter la visite à la semaine prochaine ?", "Est-ce qu'on pourrait reporter la visite à la semaine prochaine ?", "Est-ce que nous pourrions reporter la visite à la semaine prochaine ?", "Pourrait-on reporter la visite à la semaine prochaine ?", "Pourrions-nous reporter la visite à la semaine prochaine ?"] },
+        { "en": "Thank you very much, and sorry for all these calls.", "x": "Merci beaucoup, et pardon pour tous ces appels.", "alts": ["Merci beaucoup et pardon pour tous ces appels.", "Merci beaucoup, et désolée pour tous ces appels.", "Merci beaucoup, et excusez-moi pour tous ces appels."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-10-b1",
+      "title": "Sunday by the lake",
+      "sents": [
+        { "x": "Salut Tom ! Tu es libre dimanche ?", "en": "Hi Tom! Are you free on Sunday?" },
+        { "x": "Ça te dirait de marcher au bord du lac ?", "en": "Would you like to go for a walk by the lake?" },
+        { "x": "On pourrait prendre le train de dix heures.", "en": "We could get the ten o'clock train." },
+        { "x": "On se retrouve devant la gare à dix heures moins le quart ?", "en": "Shall we meet outside the station at a quarter to ten?" },
+        { "x": "S'il pleut, on ira au musée, et on déjeunera au café de la place.", "en": "If it rains, we'll go to the museum and have lunch at the café on the square." },
+        { "x": "J'aimerais aussi te présenter ma cousine : elle est en vacances chez moi.", "en": "I'd also like you to meet my cousin: she's staying with me on holiday." },
+        { "x": "Réponds-moi avant samedi !", "en": "Let me know before Saturday!" }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-10-s1",
+      "title": "Calling the care home",
+      "brief": "You phone the care home to speak to Madame Haddad, a friend's grandmother. Say vous. Ask for her, give your name, leave a message, ask about a visit on Sunday, check the new time, ask the receptionist to repeat, and say goodbye.",
+      "turns": [
+        {
+          "npc": "Maison de retraite, bonjour.",
+          "npcEn": "Care home, hello.",
+          "intent": "Say hello, and ask to speak to Madame Haddad, please.",
+          "accept": ["Bonjour madame, je voudrais parler à Madame Haddad, s'il vous plaît.", "Bonjour, est-ce que je pourrais parler à Madame Haddad, s'il vous plaît ?", "Bonjour, je pourrais parler à Madame Haddad ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])parler(?![\\p{L}\\d])", "flags": "iu", "label": "ask to speak to her" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])haddad(?![\\p{L}\\d])", "flags": "iu", "label": "say Madame Haddad" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "C'est de la part de qui ?",
+          "npcEn": "Who's calling?",
+          "intent": "Give your name, and say you're a friend of her granddaughter, Samia.",
+          "accept": ["Je m'appelle Anna Clark. Je suis une amie de sa petite-fille, Samia.", "C'est Tom Davies, un ami de Samia, sa petite-fille.", "De la part d'Anna, une amie de Samia."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:m['’]appelle|c['’]est|je[^\\p{L}\\d]+suis|part|moi)(?![\\p{L}\\d])", "flags": "iu", "label": "your name" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])samia(?![\\p{L}\\d])", "flags": "iu", "label": "say Samia" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Ne quittez pas... Désolée, elle n'est pas dans sa chambre. Vous voulez laisser un message ?",
+          "npcEn": "Hold the line... Sorry, she isn't in her room. Would you like to leave a message?",
+          "intent": "Say yes: could she call you back this evening?",
+          "accept": ["Oui, elle pourrait me rappeler ce soir ?", "Oui, merci. Est-ce qu'elle pourrait me rappeler ce soir ?", "Oui. Elle peut me rappeler ce soir, s'il vous plaît ?"],
+          "require": [
+            { "type": "regex", "pattern": "^(?![^\\p{L}]*non(?![\\p{L}\\d]))", "flags": "iu", "label": "say yes, not no" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])rappel\\p{L}*", "flags": "iu", "label": "call you back" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])soir(?![\\p{L}\\d])", "flags": "iu", "label": "this evening" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "D'accord, je lui dirai. Autre chose ?",
+          "npcEn": "All right, I'll tell her. Anything else?",
+          "intent": "Ask politely if you could visit her on Sunday afternoon.",
+          "accept": ["Oui : est-ce que je pourrais venir la voir dimanche après-midi ?", "Je pourrais lui rendre visite dimanche après-midi ?", "Ce serait possible de venir dimanche après-midi ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])dimanche(?![\\p{L}\\d])", "flags": "iu", "label": "say Sunday" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:pourr\\p{L}+|serait|aimerais|voudrais)(?![\\p{L}\\d])", "flags": "iu", "label": "ask politely: je pourrais, ce serait" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Dimanche après-midi, ce n'est pas possible : il y a un concert dans la grande salle. Mais dimanche matin, à 10 h 30, oui.",
+          "npcEn": "Sunday afternoon isn't possible: there's a concert in the main hall. But Sunday morning at 10.30, yes.",
+          "intent": "Check you've understood: Sunday at half past ten in the morning?",
+          "accept": ["Si je comprends bien, c'est dimanche à dix heures et demie ?", "Donc, dimanche matin à 10 h 30 ?", "D'accord. Dimanche à dix heures et demie, c'est ça ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])dimanche(?![\\p{L}\\d])", "flags": "iu", "label": "say Sunday" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:dix[^\\p{L}\\d]+heures?[^\\p{L}\\d]+(?:et[^\\p{L}\\d]+demie|trente)|10[^\\p{L}\\d]*h[^\\p{L}\\d]*30)(?![\\p{L}\\d])", "flags": "iu", "label": "half past ten" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "C'est bien ça. Vous entrez par la porte du jardin, et vous demandez à l'accueil.",
+          "npcEn": "That's right. Come in by the garden door, and ask at reception.",
+          "intent": "Ask her to say that again, please.",
+          "accept": ["Pardon, vous pouvez répéter, s'il vous plaît ?", "Excusez-moi, vous pourriez répéter ?", "Pardon ? Vous pouvez répéter, s'il vous plaît ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])r[ée]p[ée]t\\p{L}*", "flags": "iu", "label": "ask her to repeat" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:quoi|tu|te|toi)(?![\\p{L}\\d]))", "flags": "iu", "label": "polite: no quoi, no tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bien sûr. Par la porte du jardin, à côté du parking.",
+          "npcEn": "Of course. By the garden door, next to the car park.",
+          "intent": "Thank her and say goodbye.",
+          "accept": ["Merci beaucoup, madame. Au revoir !", "Merci, vous êtes très gentille. Bonne journée !", "Merci pour votre aide. Au revoir, madame."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:merci|remercie)(?![\\p{L}\\d])", "flags": "iu", "label": "thank her" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:au[^\\p{L}\\d]+revoir|bonne[^\\p{L}\\d]+(?:journ[eé]e|soir[eé]e|fin[^\\p{L}\\d]+de[^\\p{L}\\d]+journ[eé]e))(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-10-k1",
+      "title": "Invitations and appointments",
+      "brief": "Answer about invitations and the people you say tu or vous to. For the third question, talk for about two minutes. In the fifth, you ask.",
+      "prompts": [
+        {
+          "x": "Tu dis tu à qui, et vous à qui ?",
+          "en": "Who do you say tu to, and who do you say vous to?",
+          "s": "Manon",
+          "hints": ["Je dis tu à ...", "Je dis vous à ...", "Je vouvoie ..."],
+          "model": [
+            { "x": "Je dis tu à mes amis, à ma famille et à mes collègues.", "en": "I say tu to my friends, my family and my colleagues." },
+            { "x": "Je vouvoie mes voisins âgés et les gens dans les magasins.", "en": "I say vous to my older neighbours and to people in shops." }
+          ]
+        },
+        {
+          "x": "Quand est-ce que tu as invité des amis la dernière fois ? Qu'est-ce que vous avez fait ?",
+          "en": "When did you last invite friends? What did you do?",
+          "s": "Karim",
+          "hints": ["Le mois dernier, j'ai invité ...", "On a ..."],
+          "model": [
+            { "x": "Samedi dernier, j'ai invité quatre amis à dîner.", "en": "Last Saturday I invited four friends for dinner." },
+            { "x": "On a mangé un couscous, et on a discuté toute la soirée.", "en": "We ate couscous and talked all evening." }
+          ]
+        },
+        {
+          "x": "Raconte-moi une fête ou une sortie que tu as organisée. Qui est venu ? Qu'est-ce que vous avez fait ? Comment ça s'est passé ?",
+          "en": "Talk for two minutes about a party or an outing you organised: who came, what you did, and how it went.",
+          "s": "Manon",
+          "hints": ["L'année dernière, j'ai organisé ...", "J'ai invité ...", "On a ...", "Malheureusement, ..."],
+          "model": [
+            { "x": "L'été dernier, j'ai organisé un pique-nique pour l'anniversaire de ma sœur.", "en": "Last summer I organised a picnic for my sister's birthday." },
+            { "x": "J'ai invité toute la famille et quelques amis : vingt personnes en tout.", "en": "I invited the whole family and a few friends: twenty people in all." },
+            { "x": "Chaque invité a apporté un plat, et moi, j'ai fait le gâteau.", "en": "Each guest brought a dish, and I made the cake." },
+            { "x": "On s'est retrouvés à midi dans un grand parc, au bord d'une rivière.", "en": "We met at noon in a big park, by a river." },
+            { "x": "On a mangé, on a joué au football, et mon oncle a raconté des blagues.", "en": "We ate, we played football, and my uncle told jokes." },
+            { "x": "Malheureusement, à quatre heures, il a plu.", "en": "Unfortunately, at four o'clock it rained." },
+            { "x": "Alors tout le monde est venu chez moi, et la fête a continué dans mon petit salon !", "en": "So everybody came to my place, and the party carried on in my little living room!" }
+          ]
+        },
+        {
+          "x": "Quelqu'un t'invite à un concert, mais tu es pris ce soir-là. Qu'est-ce que tu dis ?",
+          "en": "Someone invites you to a concert, but you're busy that evening. What do you say?",
+          "s": "Karim",
+          "hints": ["C'est gentil, mais ...", "J'ai un empêchement.", "Une autre fois ?"],
+          "model": [
+            { "x": "C'est très gentil, mais malheureusement, je ne suis pas libre ce soir-là.", "en": "That's very kind, but unfortunately I'm not free that evening." },
+            { "x": "On pourrait aller à un autre concert, une autre fois ?", "en": "Could we go to another concert some other time?" }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Ask Manon politely if she could lend you her bike on Saturday.",
+          "hints": ["Tu pourrais ... ?", "Ça te dérangerait si ... ?"],
+          "model": [
+            { "x": "Manon, tu pourrais me prêter ton vélo samedi, s'il te plaît ?", "en": "Manon, could you lend me your bike on Saturday, please?" }
+          ]
+        },
+        {
+          "x": "Pour inviter des amis, tu préfères téléphoner, envoyer un texto, ou les voir ?",
+          "en": "To invite friends, do you prefer to phone, send a text, or see them?",
+          "s": "Manon",
+          "hints": ["Je préfère ...", "C'est plus simple ...", "C'est plus sympa ..."],
+          "model": [
+            { "x": "Je préfère envoyer un texto : c'est plus simple.", "en": "I prefer to send a text: it's simpler." },
+            { "x": "Mais pour une grande fête, j'aime mieux téléphoner.", "en": "But for a big party, I'd rather phone." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-10-w1",
+      "title": "Come to my birthday",
+      "prompt": "Write a message inviting a friend (tu). Say what the occasion is, the day and time, the place and what to bring, and ask her to answer. 60 to 80 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["The occasion.", "The invitation, with the day and the time.", "Where it is.", "What she could bring.", "Ask her to answer, and a friendly ending."],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "Invite politely", "type": "regex", "pattern": "dirait|pourr(ais|ait|ions)|aimerais|invite", "flags": "i" },
+        { "label": "The day or the time", "type": "regex", "pattern": "\\d+ ?h|heures?|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche", "flags": "i" },
+        { "label": "What to bring", "type": "regex", "pattern": "appor", "flags": "i" },
+        { "label": "A question", "type": "question" }
+      ],
+      "model": "Salut Camille ! Samedi, c'est mon anniversaire, et j'aimerais le fêter avec mes amis. Ça te dirait de venir dîner chez moi, à 19 h 30 ? J'habite au 4, rue de la Gare, au deuxième étage. Tu pourrais apporter un dessert ? Je fais le plat principal. Après, on pourrait aller danser, si tout le monde est en forme ! Réponds-moi avant jeudi, s'il te plaît. Bises, Julie"
+    },
+    {
+      "id": "a2-10-w2",
+      "title": "Thank you for dinner",
+      "prompt": "Write a message to thank your hosts for a dinner. Say what you liked, and suggest seeing each other again. 60 to 80 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["Thank them for the dinner.", "Say what you liked: the food, the people, the evening.", "Suggest seeing each other again.", "A friendly ending."],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "Thank them", "type": "regex", "pattern": "merci|remerci", "flags": "i" },
+        { "label": "Suggest meeting again", "type": "regex", "pattern": "on pourrait|nous pourrions|vous dirait|te dirait|aimerais|j'invite|je vous invite|je t'invite", "flags": "i" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|embrasse|[àa] bient[ôo]t|amiti[ée]s", "flags": "i" }
+      ],
+      "model": "Chers Marc et Sophie, merci mille fois pour le dîner de samedi ! C'était une très belle soirée. Le poulet aux olives était excellent, et j'ai beaucoup apprécié le gâteau de Sophie. Vos amis étaient charmants, et on a beaucoup ri. La prochaine fois, c'est moi qui vous invite ! Ça vous dirait de venir déjeuner chez moi en septembre ? Je vous embrasse, Anna"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "We could leave earlier: Nous ___ partir plus tôt.", "options": ["pourrions", "pourrons", "pouvions"], "answer": 0, "why": "Could: the conditional, pourr- + -ions.", "lesson": "a2-10-l1" },
+    { "kind": "choose", "q": "What is your friend asking?", "x": "Ça te dirait de venir au cinéma ce soir ?", "options": ["If you went to the cinema", "If you'd like to go to the cinema", "If you like films"], "answer": 1, "why": "Ça te dirait de ... ? = would you like to ...?", "lesson": "a2-10-l1" },
+    { "kind": "choose", "q": "Ça vous dérangerait si je m'___ ici ?", "options": ["assieds", "assiérai", "asseyais"], "answer": 2, "why": "Si + the imperfect: je m'asseyais.", "lesson": "a2-10-l1" },
+    { "kind": "gap", "q": "Ce ___ gentil de m'appeler demain. (être)", "x": "serait", "en": "It would be kind to call me tomorrow.", "why": "Être: ce serait.", "lesson": "a2-10-l1" },
+    { "kind": "type", "en": "Could you shut the door, please? (vous)", "x": "Vous pourriez fermer la porte, s'il vous plaît ?", "alts": ["Pourriez-vous fermer la porte, s'il vous plaît ?", "Est-ce que vous pourriez fermer la porte, s'il vous plaît ?"], "why": "Vous pourriez = could you.", "lesson": "a2-10-l1" },
+    { "kind": "fix", "bad": "Ça te dirait venir avec nous ?", "x": "Ça te dirait de venir avec nous ?", "en": "Would you like to come with us?", "why": "Ça te dirait de + infinitive.", "lesson": "a2-10-l1" },
+    { "kind": "order", "en": "Sit down, please. (to a friend)", "x": "Assieds-toi, s'il te plaît.", "alts": ["Assois-toi, s'il te plaît."], "chips": ["assieds-toi,", "s'il", "te", "plaît"], "lesson": "a2-10-l1" },
+    { "kind": "choose", "q": "___-t-elle reçu ma lettre ?", "options": ["Est", "A", "Va"], "answer": 1, "why": "Elle a reçu: a-t-elle reçu.", "lesson": "a2-10-l2" },
+    { "kind": "choose", "q": "What should the caller do?", "x": "Ne quittez pas, je vous passe le directeur.", "options": ["Hang up", "Call back later", "Wait on the line"], "answer": 2, "why": "Ne quittez pas = hold the line.", "lesson": "a2-10-l2" },
+    { "kind": "choose", "q": "You're in a meeting and want to say something. What do you say?", "options": ["Pardon, je peux dire quelque chose ?", "Quoi ?", "Allô ?"], "answer": 0, "why": "Pardon, je peux dire quelque chose ? = sorry, can I say something?", "lesson": "a2-10-l2" },
+    { "kind": "gap", "q": "Quand ___-t-on à Dole ? (aller)", "x": "va", "en": "When are we going to Dole?", "why": "On va: va-t-on.", "lesson": "a2-10-l2" },
+    { "kind": "type", "en": "I'll call you back later. (vous)", "x": "Je vous rappellerai plus tard.", "alts": ["Je vous rappelle plus tard.", "Je vais vous rappeler plus tard."], "why": "Vous before the verb; ll in the future.", "lesson": "a2-10-l2" },
+    { "kind": "type", "en": "Has he called?", "x": "Il a appelé ?", "alts": ["Est-ce qu'il a appelé ?", "A-t-il appelé ?", "Il a téléphoné ?", "Est-ce qu'il a téléphoné ?", "A-t-il téléphoné ?"], "why": "Any of the three ways to ask.", "lesson": "a2-10-l2" },
+    { "kind": "fix", "bad": "Je vais rappeler toi demain.", "x": "Je vais te rappeler demain.", "alts": ["Je te rappellerai demain.", "Je te rappelle demain."], "en": "I'll call you back tomorrow.", "why": "Te goes before the infinitive.", "lesson": "a2-10-l2" },
+    { "kind": "choose", "q": "A neighbour invites you for a drink on Friday, but you're busy. What do you say?", "options": ["Volontiers !", "C'est gentil, mais je suis pris.", "De rien."], "answer": 1, "why": "Say no with a reason.", "lesson": "a2-10-l3" },
+    { "kind": "choose", "q": "What does the speaker want?", "x": "Tu peux me tutoyer, tu sais.", "options": ["You to say vous", "You to say tu", "You to call later"], "answer": 1, "why": "Tutoyer = to say tu to.", "lesson": "a2-10-l3" },
+    { "kind": "gap", "q": "Ils ont accepté ___ nous aider.", "x": "de", "en": "They agreed to help us.", "why": "Accepter de + infinitive.", "lesson": "a2-10-l3" },
+    { "kind": "type", "en": "Thank you very much for your help. (to a friend)", "x": "Merci beaucoup pour ton aide.", "alts": ["Merci beaucoup de ton aide.", "Merci mille fois pour ton aide."], "why": "Merci pour + noun.", "lesson": "a2-10-l3" },
+    { "kind": "fix", "bad": "Merci pour inviter moi à ta fête !", "x": "Merci pour l'invitation à ta fête !", "alts": ["Merci de m'avoir invité à ta fête !", "Merci de m'avoir invitée à ta fête !", "Merci de l'invitation à ta fête !"], "en": "Thanks for inviting me to your party!", "why": "Merci pour + a noun: l'invitation.", "lesson": "a2-10-l3" },
+    { "kind": "type", "en": "You can say tu to me. (to someone you say vous to)", "x": "Vous pouvez me dire tu.", "alts": ["Vous pouvez me tutoyer."], "why": "Vous pouvez me tutoyer, me dire tu.", "lesson": "a2-10-l3" }
+  ]
+}

@@ -1,0 +1,937 @@
+{
+  "id": "a2-15",
+  "band": "A2",
+  "n": 15,
+  "title": "Telling the whole story",
+  "goal": "Tell a whole story in order with both past tenses, react with exclamations, say what you like and don't, and read news in brief and a short life story.",
+  "canDo": [
+    "say what a day! how beautiful it is! how he has changed!",
+    "tell a story in order with d'abord, ensuite, puis, en plus, finalement",
+    "say what you like, dislike and don't mind about films, concerts and exhibitions",
+    "read and tell news in brief and a short life story with dates"
+  ],
+  "lessons": [
+    {
+      "id": "a2-15-l1",
+      "title": "What a day! How he's changed!",
+      "canDo": "react with quel, que and comme, and say what you like, dislike and don't mind",
+      "intro": "Exclamations: quel + a noun, que or comme + a whole sentence. Then the phrases for what you like, what you don't and what you don't mind, and words for films, concerts and shows.",
+      "words": [
+        { "x": "un concert", "en": "a concert" },
+        { "x": "un spectacle", "en": "a show" },
+        { "x": "une pièce de théâtre", "en": "a play" },
+        { "x": "un film", "en": "a film" },
+        { "x": "un acteur / une actrice", "en": "an actor / an actress" },
+        { "x": "un chanteur / une chanteuse", "en": "a singer" },
+        { "x": "un musicien / une musicienne", "en": "a musician" },
+        { "x": "un orchestre", "en": "an orchestra, a band" },
+        { "x": "une salle", "en": "a hall, a room (cinema, concert)" },
+        { "x": "une scène", "en": "a stage, a scene" },
+        { "x": "un festival", "en": "a festival" },
+        { "x": "un spectateur / une spectatrice", "en": "a member of the audience" },
+        { "x": "le public", "en": "the audience, the public" },
+        { "x": "une exposition", "en": "an exhibition" },
+        { "x": "une séance", "en": "a showing (film)" },
+        { "x": "applaudir", "en": "to clap" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "quel + a noun" },
+        { "t": "p", "html": "<i>Quel</i> agrees with the noun, as in questions. All four forms sound the same." },
+        { "t": "table", "head": ["Form", "Example", "In English"], "rows": [
+          ["masculine", "Quel beau jour !", "What a beautiful day!"],
+          ["feminine", "Quelle surprise !", "What a surprise!"],
+          ["masculine plural", "Quels beaux souvenirs !", "What lovely memories!"],
+          ["feminine plural", "Quelles belles fleurs !", "What beautiful flowers!"]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "There's no <i>un</i> or <i>une</i> after <i>quel</i>: <i>Quelle histoire !</i> (What a story!)" },
+        { "t": "h", "text": "que, comme + a sentence" },
+        { "t": "p", "html": "<i>Que</i> or <i>comme</i>, then a whole sentence in the normal order. In speech people also say <i>qu'est-ce que</i>." },
+        { "t": "list", "items": [
+          "<i>Que c'est beau !</i>: How beautiful it is!",
+          "<i>Qu'il est grand !</i>: How tall he is!",
+          "<i>Comme tu as changé !</i>: How you've changed!",
+          "<i>Comme c'est loin !</i>: It's so far!",
+          "<i>Qu'est-ce que c'est beau !</i>: It's so beautiful! (spoken)"
+        ] },
+        { "t": "h", "text": "Liking and not liking" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["J'adore.", "I love it."],
+          ["Ça me plaît beaucoup.", "I like it a lot."],
+          ["J'aime bien.", "I quite like it."],
+          ["Ça m'est égal.", "I don't mind."],
+          ["Ça ne me dit rien.", "It doesn't appeal to me."],
+          ["Ça ne me plaît pas.", "I don't like it."],
+          ["Je n'aime pas du tout.", "I don't like it at all."],
+          ["Je déteste.", "I hate it."],
+          ["Bof.", "Not much. (spoken)"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Préférer ... à ...</i>: <i>Je préfère le théâtre au cinéma.</i> (I prefer the theatre to the cinema.)" },
+        { "t": "h", "text": "Going out" },
+        { "t": "list", "items": [
+          "<i>aller au concert, au théâtre, au cinéma</i>: to go to a concert, to the theatre, to the cinema",
+          "<i>voir une exposition</i>: to see an exhibition",
+          "<i>un film en version originale, en VO</i>: a film in the original language, with subtitles",
+          "<i>la séance de 20 h</i>: the 8 o'clock showing",
+          "<i>C'est complet.</i>: It's sold out."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Quel beau concert ! Le public a applaudi pendant dix minutes.", "en": "What a wonderful concert! The audience clapped for ten minutes." },
+          { "x": "Comme cette actrice joue bien !", "en": "How well that actress acts!" },
+          { "x": "La séance de 18 h est complète. Ça t'est égal, la séance de 21 h ?", "en": "The 6 o'clock showing is sold out. Do you mind the 9 o'clock one?" },
+          { "x": "Une pièce de théâtre en anglais ? Bof, ça ne me dit rien.", "en": "A play in English? Not really, it doesn't appeal to me." },
+          { "x": "Qu'elle chante bien, cette chanteuse !", "en": "How well that singer sings!" }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Quel belle maison !</i> is wrong in writing: <i>maison</i> is feminine. <i>Quelle belle maison !</i><br><i>Comme est-il grand !</i> is wrong: no inversion. <i>Comme il est grand !</i><br><i>Ça m'est égale</i> is wrong: <i>égal</i> never changes here. <i>Ça m'est égal.</i>" }
+      ],
+      "rules": [
+        "quel, quelle, quels, quelles + noun: Quelle surprise !",
+        "que, comme + normal order: Comme tu as changé ! Qu'il est grand !",
+        "J'adore, j'aime bien, ça m'est égal, ça ne me dit rien, je déteste",
+        "Je préfère le théâtre au cinéma."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "___ belle journée !", "options": ["Quel", "Quelle", "Comme"], "answer": 1, "why": "Journée is feminine: quelle." },
+            { "q": "___ beaux musiciens !", "options": ["Quels", "Quelles", "Que"], "answer": 0, "why": "Musiciens is masculine plural: quels." },
+            { "q": "How beautiful it is!", "options": ["Comme est-ce beau !", "Comme c'est beau !", "Quel c'est beau !"], "answer": 1, "why": "Comme + a sentence in the normal order." },
+            { "q": "Does Karim want to see the film?", "x": "Un film en VO ? Ça ne me dit rien, dit Karim.", "options": ["Yes, very much", "He doesn't mind", "Not really"], "answer": 2, "why": "Ça ne me dit rien = it doesn't appeal to me." },
+            { "q": "Which showing do they go to?", "x": "La séance de 20 h est complète, alors on va à la séance de 22 h.", "options": ["The 8 o'clock one", "The 10 o'clock one", "None"], "answer": 1, "why": "Complète = sold out." },
+            { "q": "What does Manon prefer?", "x": "J'aime bien le cinéma, mais je préfère les concerts.", "options": ["Concerts", "The cinema", "Both the same"], "answer": 0, "why": "Je préfère = I prefer." },
+            { "q": "A friend asks: pizza or pasta tonight? You don't mind. What do you say?", "options": ["Ça m'est égal.", "Ça ne me plaît pas.", "Je déteste."], "answer": 0, "why": "Ça m'est égal = I don't mind." },
+            { "q": "Your friend's son has grown a lot since last year. What do you say?", "options": ["Comme il est grandi !", "Qu'il a grandi !", "Quel il a grandi !"], "answer": 1, "why": "Que + a sentence: Qu'il a grandi !" }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "quel, quelle, quels, quelles",
+          "help": "Write the right form of quel.",
+          "items": [
+            { "q": "___ surprise !", "x": "Quelle", "alts": ["quelle"], "en": "What a surprise!", "why": "Surprise is feminine." },
+            { "q": "___ beau spectacle !", "x": "Quel", "alts": ["quel"], "en": "What a wonderful show!", "why": "Spectacle is masculine." },
+            { "q": "___ acteurs extraordinaires !", "x": "Quels", "alts": ["quels"], "en": "What extraordinary actors!", "why": "Acteurs is masculine plural." },
+            { "q": "___ belles chansons !", "x": "Quelles", "alts": ["quelles"], "en": "What beautiful songs!", "why": "Chansons is feminine plural." },
+            { "q": "___ soirée !", "x": "Quelle", "alts": ["quelle"], "en": "What an evening!", "why": "Soirée is feminine." },
+            { "q": "___ public !", "x": "Quel", "alts": ["quel"], "en": "What an audience!", "why": "Public is masculine." },
+            { "q": "___ histoire !", "x": "Quelle", "alts": ["quelle"], "en": "What a story!", "why": "Histoire is feminine." },
+            { "q": "___ beaux souvenirs !", "x": "Quels", "alts": ["quels"], "en": "What lovely memories!", "why": "Souvenirs is masculine plural." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "What a surprise!", "x": "Quelle surprise !", "why": "Surprise is feminine: quelle." },
+            { "en": "How you've changed! (to a friend)", "x": "Comme tu as changé !", "alts": ["Que tu as changé !", "Qu'est-ce que tu as changé !"], "why": "Comme + a sentence." },
+            { "en": "I don't mind.", "x": "Ça m'est égal.", "alts": ["Cela m'est égal."], "why": "Égal never changes here." },
+            { "en": "I prefer the theatre to the cinema.", "x": "Je préfère le théâtre au cinéma.", "why": "Préférer ... à: à + le = au." },
+            { "en": "The audience clapped for a long time.", "x": "Le public a applaudi longtemps.", "alts": ["Le public a longtemps applaudi.", "Les spectateurs ont applaudi longtemps.", "Les spectateurs ont longtemps applaudi."], "why": "Applaudir: j'ai applaudi." },
+            { "en": "The concert is sold out.", "x": "Le concert est complet.", "alts": ["C'est complet."], "why": "Complet = sold out." },
+            { "en": "How beautiful this exhibition is!", "x": "Comme cette exposition est belle !", "alts": ["Que cette exposition est belle !", "Qu'est-ce qu'elle est belle, cette exposition !", "Comme elle est belle, cette exposition !", "Qu'elle est belle, cette exposition !"], "why": "Comme + the normal order." },
+            { "en": "A film in English? It doesn't appeal to me.", "x": "Un film en anglais ? Ça ne me dit rien.", "why": "Ça ne me dit rien = it doesn't appeal to me." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "How tall he is!", "x": "Qu'il est grand !", "chips": ["qu'il", "est", "grand", "!"] },
+            { "en": "What a beautiful evening!", "x": "Quelle belle soirée !", "chips": ["quelle", "belle", "soirée", "!"] },
+            { "en": "How well she sings!", "x": "Comme elle chante bien !", "chips": ["comme", "elle", "chante", "bien", "!"] },
+            { "en": "I quite like this singer.", "x": "J'aime bien ce chanteur.", "chips": ["j'aime", "bien", "ce", "chanteur"] },
+            { "en": "We're going to the 9 o'clock showing.", "x": "Nous allons à la séance de 21 h.", "chips": ["nous", "allons", "à", "la", "séance", "de", "21", "h"] },
+            { "en": "I don't like that play at all.", "x": "Je n'aime pas du tout cette pièce.", "chips": ["je", "n'aime", "pas", "du", "tout", "cette", "pièce"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What do you like going to: films, concerts, plays, exhibitions? Say what you love, what you don't mind and what doesn't appeal to you, and finish with an exclamation about the last one you saw.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "j'adore, j'aime bien, ça m'est égal or ça ne me dit rien", "type": "regex", "pattern": "j['’]adore|j['’]aime bien|m['’]est [ée]gal|ne me dit rien|me pla[iî]t", "flags": "i" },
+                { "label": "An exclamation with quel, que or comme", "type": "regex", "pattern": "\\b(quel|quelle|quels|quelles|comme|que|qu['’])[^.?!]*!", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "J'adore les concerts, surtout le jazz. Le théâtre, ça m'est égal. Les expositions d'art moderne, ça ne me dit rien. Samedi, j'ai vu un concert au bord de la rivière : quelle belle soirée !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-15-l2",
+      "title": "First, then, in the end: the whole story",
+      "canDo": "tell a story in order with both past tenses",
+      "intro": "Words that put a story in order, and how the perfect (passé composé) and the imperfect (imparfait) share the work in a long story. Then some verbs for feelings and for telling.",
+      "words": [
+        { "x": "une collection", "en": "a collection" },
+        { "x": "une œuvre", "en": "a work (of art)" },
+        { "x": "une sculpture", "en": "a sculpture" },
+        { "x": "un / une artiste", "en": "an artist" },
+        { "x": "un peintre / une peintre", "en": "a painter" },
+        { "x": "une peinture", "en": "a painting, paint" },
+        { "x": "un portrait", "en": "a portrait" },
+        { "x": "un visiteur / une visiteuse", "en": "a visitor" },
+        { "x": "l'art (m)", "en": "art" },
+        { "x": "moderne", "en": "modern" },
+        { "x": "contemporain / contemporaine", "en": "contemporary" },
+        { "x": "une entrée", "en": "an entrance, an admission ticket" },
+        { "x": "rêver de", "en": "to dream of" },
+        { "x": "ressentir", "en": "to feel (an emotion)" },
+        { "x": "ignorer", "en": "not to know, to ignore" },
+        { "x": "supposer", "en": "to suppose" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "In order" },
+        { "t": "list", "items": [
+          "<i>d'abord</i>: first",
+          "<i>ensuite, puis, après</i>: then, next",
+          "<i>et puis</i>: and then",
+          "<i>enfin</i>: at last, finally (the last step)",
+          "<i>finalement</i>: in the end, after all",
+          "<i>au début, à la fin</i>: at the beginning, at the end",
+          "<i>un jour, ce jour-là</i>: one day, that day",
+          "<i>à ce moment-là, plus tard</i>: at that moment, later",
+          "<i>en plus</i>: what's more"
+        ] },
+        { "t": "p", "html": "<i>Premièrement, deuxièmement</i> (firstly, secondly) number points and reasons, not the events of a story." },
+        { "t": "h", "text": "Two past tenses in one story" },
+        { "t": "table", "head": ["What", "Tense", "Example", "In English"], "rows": [
+          ["the scene, the weather, how people were", "imperfect", "Il faisait nuit. Lucien était fatigué.", "It was dark. Lucien was tired."],
+          ["each event that moves the story on", "perfect", "Rachid est entré. Il a posé la montre.", "Rachid came in. He put the watch down."],
+          ["a feeling that starts at one moment", "perfect", "J'ai eu peur. J'ai compris.", "I got scared. I understood."],
+          ["what used to happen", "imperfect", "Le dimanche, ils allaient au bord du Doubs.", "On Sundays they used to go down to the Doubs."],
+          ["then, one day, something new", "perfect", "Un jour, tout a changé.", "One day everything changed."]
+        ], "targetCols": [2] },
+        { "t": "p", "html": "<i>Il avait peur</i> is he was afraid (all along). <i>Il a eu peur</i> is he got scared (at that moment)." },
+        { "t": "h", "text": "Verbs for feelings and for telling" },
+        { "t": "list", "items": [
+          "<i>rêver de</i>: to dream of. <i>Il rêvait de partir.</i>",
+          "<i>ressentir</i>: to feel (an emotion). It goes like <i>sentir</i>: <i>je ressens, nous ressentons, j'ai ressenti</i>.",
+          "<i>jurer</i>: to swear. <i>Je te jure que c'est vrai.</i>",
+          "<i>ignorer</i>: not to know. <i>J'ignorais tout.</i> Also to ignore: <i>Il m'ignore.</i>",
+          "<i>supposer</i>: to suppose. <i>Je suppose que oui.</i>",
+          "<i>tromper</i>: to deceive. <i>se tromper</i>: to be wrong, to make a mistake.",
+          "<i>attaquer</i>: to attack."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Au début, il pleuvait et le musée était vide.", "en": "At the beginning it was raining and the museum was empty." },
+          { "x": "Ensuite, un groupe de visiteurs est arrivé.", "en": "Then a group of visitors arrived." },
+          { "x": "À ce moment-là, j'ai vu le portrait, et j'ai ressenti une grande joie.", "en": "At that moment I saw the portrait, and I felt a great joy." },
+          { "x": "La peintre rêvait d'une grande exposition à Paris.", "en": "The painter dreamt of a big exhibition in Paris." },
+          { "x": "Finalement, nous sommes restés trois heures. En plus, l'entrée était gratuite !", "en": "In the end we stayed three hours. What's more, entry was free!" }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Finalement, tu es là !</i> is wrong for at last, after waiting: <i>Enfin, tu es là !</i><br><i>Il a rêvé à partir</i> is wrong: <i>Il a rêvé de partir.</i><br><i>J'ignore lui</i> is wrong: <i>Je l'ignore.</i>" }
+      ],
+      "rules": [
+        "d'abord, ensuite, puis, enfin; finalement = in the end",
+        "Imperfect: scene, weather, how people were, habits",
+        "Perfect: each event; a feeling that starts: j'ai eu peur",
+        "rêver de; ressentir like sentir; ignorer = not to know"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Quand je suis arrivé, il ___ très froid.", "options": ["a fait", "faisait", "fait"], "answer": 1, "why": "The weather, the scene: imperfect." },
+            { "q": "Soudain, quelqu'un ___ à la porte.", "options": ["frappait", "a frappé", "frappe"], "answer": 1, "why": "An event that moves the story on: perfect." },
+            { "q": "Quand il a vu le chien, il ___ peur.", "options": ["a eu", "avait", "est"], "answer": 0, "why": "He got scared at that moment: perfect." },
+            { "q": "You've waited an hour for a friend. She arrives. What do you say?", "options": ["Finalement, tu es là !", "Enfin, tu es là !", "Ensuite, tu es là !"], "answer": 1, "why": "At last, after waiting: enfin." },
+            { "q": "Did she know about the tin?", "x": "J'ignorais tout de cette boîte, dit Samia.", "options": ["Yes, everything", "Only a little", "No, nothing"], "answer": 2, "why": "Ignorer = not to know." },
+            { "q": "What did they do in the end?", "x": "On voulait voir un film, mais finalement on est allés au musée.", "options": ["They went to the museum.", "They saw a film.", "They stayed at home."], "answer": 0, "why": "Finalement = in the end." },
+            { "q": "What did the painter want?", "x": "Ce peintre rêvait de voir ses tableaux dans un grand musée.", "options": ["To paint a portrait", "To see his paintings in a big museum", "To open a museum"], "answer": 1, "why": "Rêver de = to dream of." },
+            { "q": "Your friend doesn't believe you. What do you say?", "options": ["Je te jure que c'est vrai !", "Je te jure de c'est vrai !", "Je te jure à c'est vrai !"], "answer": 0, "why": "Jurer que + a sentence." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Which past?",
+          "help": "Write the verb in brackets in the perfect or the imperfect.",
+          "items": [
+            { "q": "Il ___ nuit quand Rachid est arrivé. (faire)", "x": "faisait", "en": "It was dark when Rachid arrived.", "why": "The scene: imperfect." },
+            { "q": "Lucien ___ très fatigué ce soir-là. (être)", "x": "était", "en": "Lucien was very tired that evening.", "why": "How someone was: imperfect." },
+            { "q": "D'abord, nous ___ le musée. (visiter)", "x": "avons visité", "en": "First we visited the museum.", "why": "An event: perfect." },
+            { "q": "Ensuite, elles ___ au café. (aller)", "x": "sont allées", "en": "Then they went to the café.", "why": "Aller takes être: elles sont allées." },
+            { "q": "Quand j'étais petite, je ___ d'être chanteuse. (rêver)", "x": "rêvais", "en": "When I was little I dreamt of being a singer.", "why": "Something that went on: imperfect." },
+            { "q": "À ce moment-là, j'___ tout. (comprendre)", "x": "ai compris", "en": "At that moment I understood everything.", "why": "Something that happens at one moment: perfect." },
+            { "q": "Le public ___ pendant dix minutes. (applaudir)", "x": "a applaudi", "en": "The audience clapped for ten minutes.", "why": "An event with a set length: perfect." },
+            { "q": "Tous les dimanches, ils ___ aux cartes. (jouer)", "x": "jouaient", "en": "Every Sunday they used to play cards.", "why": "A habit: imperfect." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "First we went to the museum, then we ate.", "x": "D'abord, nous sommes allés au musée, ensuite nous avons mangé.", "alts": ["D'abord, on est allés au musée, ensuite on a mangé.", "D'abord, nous sommes allés au musée, puis nous avons mangé.", "D'abord, on est allés au musée, puis on a mangé.", "D'abord nous sommes allés au musée, ensuite nous avons mangé.", "D'abord, nous sommes allées au musée, ensuite nous avons mangé."], "why": "Two events: perfect." },
+            { "en": "It was raining and the room was full.", "x": "Il pleuvait et la salle était pleine.", "why": "The scene: imperfect." },
+            { "en": "I got scared.", "x": "J'ai eu peur.", "why": "A feeling that starts at one moment: perfect." },
+            { "en": "In the end we stayed at home.", "x": "Finalement, nous sommes restés à la maison.", "alts": ["Finalement, on est restés à la maison.", "Finalement, nous sommes restés chez nous.", "Finalement, on est restés chez nous.", "Finalement, nous sommes restées à la maison."], "why": "Finalement = in the end." },
+            { "en": "I didn't know anything.", "x": "J'ignorais tout.", "alts": ["Je ne savais rien."], "why": "Ignorer = not to know." },
+            { "en": "I suppose so.", "x": "Je suppose que oui.", "why": "Supposer que + oui." },
+            { "en": "She dreams of an exhibition in Paris.", "x": "Elle rêve d'une exposition à Paris.", "why": "Rêver de, d' before a vowel." },
+            { "en": "What's more, entry is free.", "x": "En plus, l'entrée est gratuite.", "why": "Une entrée: gratuite agrees." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "The lines make one story. One mistake in each line.",
+          "items": [
+            { "bad": "Samedi dernier, je suis allé au concert avec ma sœur et son mari, qui est musicien.", "x": "Samedi dernier, je suis allée au concert avec ma sœur et son mari, qui est musicien.", "en": "Last Saturday I went to the concert with my sister and her husband, who is a musician. (a woman speaking)", "why": "A woman speaking: allée agrees with je." },
+            { "bad": "Il pleuvait, et nous avons arrivés en retard.", "x": "Il pleuvait, et nous sommes arrivés en retard.", "alts": ["Il pleuvait, et nous sommes arrivées en retard."], "en": "It was raining, and we arrived late.", "why": "Arriver takes être." },
+            { "bad": "La salle était pleine, et les musiciens était déjà sur la scène.", "x": "La salle était pleine, et les musiciens étaient déjà sur la scène.", "en": "The room was full, and the musicians were already on the stage.", "why": "Les musiciens = ils: étaient." },
+            { "bad": "Ma sœur a trouvé trois place au fond de la salle.", "x": "Ma sœur a trouvé trois places au fond de la salle.", "en": "My sister found three seats at the back of the hall.", "why": "Trois places: plural, with s." },
+            { "bad": "Le chanteur et très vieux, mais il chante bien.", "x": "Le chanteur est très vieux, mais il chante bien.", "en": "The singer is very old, but he sings well.", "why": "Est is the verb; et means and." },
+            { "bad": "Pendant le concert, ses musiciens son restés derrière lui.", "x": "Pendant le concert, ses musiciens sont restés derrière lui.", "en": "During the concert his musicians stayed behind him.", "why": "Sont is the verb; son means his." },
+            { "bad": "Soudain, une femme a monté sur la scène.", "x": "Soudain, une femme est montée sur la scène.", "en": "Suddenly a woman went up on the stage.", "why": "Monter with no object takes être, and montée agrees." },
+            { "bad": "Elle était la femme du chanteur, et elle a chanté a côté de lui.", "x": "Elle était la femme du chanteur, et elle a chanté à côté de lui.", "en": "She was the singer's wife, and she sang next to him.", "why": "À côté de: the preposition à has an accent." },
+            { "bad": "Quel belle surprise pour le public !", "x": "Quelle belle surprise pour le public !", "en": "What a lovely surprise for the audience!", "why": "Surprise is feminine: quelle." },
+            { "bad": "Après le concert, on a pas trouvé de taxi.", "x": "Après le concert, on n'a pas trouvé de taxi.", "en": "After the concert we couldn't find a taxi.", "why": "In writing ne is always there: on n'a pas." },
+            { "bad": "Nous sommes rentrés à pied, et nous étions fatigué mais heureux.", "x": "Nous sommes rentrés à pied, et nous étions fatigués mais heureux.", "en": "We walked home, and we were tired but happy.", "why": "Nous: fatigués, plural." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Tell a short story from your life in order: where you were, what the weather was like, what happened first, then, and in the end.",
+              "checks": [
+                { "label": "At least four sentences", "type": "minSentences", "n": 4 },
+                { "label": "d'abord, ensuite, puis or finalement", "type": "regex", "pattern": "d['’]abord|ensuite|\\bpuis\\b|finalement|[àa] la fin", "flags": "i" },
+                { "label": "The imperfect for the scene", "type": "regex", "pattern": "\\b\\p{L}+(ais|ait|aient|ions|iez)\\b", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "L'été dernier, j'étais à Lyon pour le travail. Il faisait très chaud. D'abord, j'ai visité un musée d'art moderne. Ensuite, j'ai perdu mon portable dans le métro ! Finalement, un employé l'a trouvé, et je l'ai récupéré le soir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-15-l3",
+      "title": "News in brief and a life story",
+      "canDo": "read and write news in brief and a short life story with dates",
+      "intro": "A news item says who, what, where and when in a few lines: events in the perfect, background in the imperfect. A life story gives the main dates. Then dates, and the summer of 1973 at LIP.",
+      "words": [
+        { "x": "un fait divers", "en": "a news-in-brief item" },
+        { "x": "un journal / des journaux", "en": "a newspaper" },
+        { "x": "un article", "en": "an article" },
+        { "x": "un titre", "en": "a headline, a title" },
+        { "x": "la presse", "en": "the press" },
+        { "x": "un / une journaliste", "en": "a journalist" },
+        { "x": "un témoin", "en": "a witness" },
+        { "x": "un incendie", "en": "a fire (accident)" },
+        { "x": "un accident", "en": "an accident" },
+        { "x": "un voleur / une voleuse", "en": "a thief" },
+        { "x": "une manifestation", "en": "a demonstration, an event" },
+        { "x": "un manifestant / une manifestante", "en": "a demonstrator" },
+        { "x": "la police", "en": "the police" },
+        { "x": "une enquête", "en": "an investigation, a survey" },
+        { "x": "jurer", "en": "to swear" },
+        { "x": "tromper", "en": "to deceive" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "News in brief" },
+        { "t": "p", "html": "Events in the perfect, the background in the imperfect: <i>Samedi soir, un incendie a détruit une grange près de Morteau. Les vaches étaient dans le pré.</i> For nobody was hurt, write <i>Il n'y a pas eu de blessés.</i> (there were no injured people)." },
+        { "t": "p", "html": "Headlines often have no verb:" },
+        { "t": "list", "items": [
+          "<i>Incendie près de Morteau</i>: Fire near Morteau",
+          "<i>Réouverture d'une horlogerie rue du Cadran</i>: Watchmaker's reopens in rue du Cadran",
+          "<i>Accident sur la route de Dole</i>: Accident on the Dole road"
+        ] },
+        { "t": "h", "text": "A life story" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Leïla Haddad est née en 1942 à Constantine.", "Leïla Haddad was born in 1942 in Constantine."],
+          ["Elle a épousé Rachid en 1964.", "She married Rachid in 1964."],
+          ["Elle est arrivée à Besançon en 1965.", "She came to Besançon in 1965."],
+          ["Ils ont habité rue du Cadran de 1965 à 1975.", "They lived in rue du Cadran from 1965 to 1975."],
+          ["Rachid est mort en 2019.", "Rachid died in 2019."]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "Dates" },
+        { "t": "list", "items": [
+          "<i>en 1973</i>: in 1973",
+          "<i>en septembre 1973</i>: in September 1973",
+          "<i>le 29 septembre 1973</i>: on 29 September 1973",
+          "<i>dans les années soixante-dix</i>: in the seventies",
+          "<i>au vingtième siècle</i>: in the twentieth century",
+          "<i>il y a cinquante ans</i>: fifty years ago"
+        ] },
+        { "t": "p", "html": "Years are read as one number: 1973 is <i>mille neuf cent soixante-treize</i>. You'll also hear <i>dix-neuf cent soixante-treize</i>." },
+        { "t": "h", "text": "LIP, summer 1973" },
+        { "t": "list", "items": [
+          "<i>Le 12 juin 1973, les ouvriers de LIP ont découvert un plan de licenciements et ils ont occupé l'usine de Palente.</i>: On 12 June 1973 the LIP workers found a plan to cut jobs and occupied the factory at Palente.",
+          "<i>La nuit, ils ont caché le stock de montres.</i>: That night they hid the stock of watches.",
+          "<i>Le 18 juin, ils ont décidé de fabriquer et de vendre les montres eux-mêmes.</i>: On 18 June they decided to make and sell the watches themselves.",
+          "<i>Le 14 août, la police a repris l'usine.</i>: On 14 August the police took the factory back.",
+          "<i>Le 29 septembre, près de 100 000 personnes ont manifesté dans Besançon, sous la pluie.</i>: On 29 September nearly 100,000 people marched in Besançon, in the rain."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Selon les témoins, l'incendie a commencé vers minuit.", "en": "According to witnesses, the fire started at about midnight." },
+          { "x": "La police a arrêté un voleur dans le tram.", "en": "The police arrested a thief on the tram." },
+          { "x": "Il est né en 1952, dans les années cinquante.", "en": "He was born in 1952, in the fifties." },
+          { "x": "Une journaliste a écrit un article sur la manifestation.", "en": "A journalist wrote an article about the demonstration." },
+          { "x": "Il a trompé tout le monde pendant dix ans.", "en": "He deceived everyone for ten years." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Elle a né en 1942</i> is wrong: <i>Elle est née en 1942.</i><br><i>Dans 1973</i> is wrong: <i>En 1973.</i><br><i>Un feu</i> is a fire in a fireplace, or a traffic light. A fire that burns a house is <i>un incendie</i>." }
+      ],
+      "rules": [
+        "News: events in the perfect, background in the imperfect",
+        "Il est né, elle est née en 1942. Il est mort en 2019.",
+        "en 1973, en juin 1973, le 12 juin 1973, dans les années soixante-dix",
+        "A house fire: un incendie, never un feu"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Mon grand-père ___ en 1950.", "options": ["a né", "est né", "est née"], "answer": 1, "why": "Naître takes être, and né agrees with a man." },
+            { "q": "La boulangerie a ouvert ___ 1965.", "options": ["dans", "à", "en"], "answer": 2, "why": "En + a year." },
+            { "q": "In the seventies:", "options": ["dans les années soixante-dix", "dans les années soixante-dixes", "en les années soixante-dix"], "answer": 0, "why": "Années soixante-dix: the number does not change." },
+            { "q": "Was anyone hurt?", "x": "Incendie à Planoise : il n'y a pas eu de blessés.", "options": ["Yes, two people", "No, nobody", "We don't know"], "answer": 1, "why": "Il n'y a pas eu de blessés = nobody was hurt." },
+            { "q": "When did the fire start?", "x": "Selon les témoins, l'incendie a commencé vers 23 heures.", "options": ["At about 11 pm", "At about 3 pm", "At about midnight"], "answer": 0, "why": "Vers 23 heures = at about 11 pm." },
+            { "q": "What happened on 14 August 1973?", "x": "Le 14 août 1973, la police a repris l'usine de Palente.", "options": ["The workers occupied the factory.", "The police took the factory back.", "100,000 people marched."], "answer": 1, "why": "Reprendre = to take back." },
+            { "q": "What did the thief do?", "x": "Le voleur a trompé une vieille dame : il a dit : « Je suis médecin. »", "options": ["He said he was a doctor.", "He helped an old lady.", "He called a doctor."], "answer": 0, "why": "Tromper = to deceive." },
+            { "q": "You're writing a headline about a barn that burnt down near Morteau. Which one?", "options": ["Un feu près de Morteau", "Incendie près de Morteau", "Feu de cheminée à Morteau"], "answer": 1, "why": "A fire that burns a building: un incendie." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Dates and lives",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "Elle est née ___ 1942.", "x": "en", "en": "She was born in 1942.", "why": "En + a year." },
+            { "q": "Ils ont habité là ___ 1965 à 1975.", "x": "de", "en": "They lived there from 1965 to 1975.", "why": "De ... à: from ... to." },
+            { "q": "Rachid est ___ en 2019.", "x": "mort", "en": "Rachid died in 2019.", "why": "Mourir: il est mort." },
+            { "q": "La manifestation a eu lieu ___ 29 septembre.", "x": "le", "en": "The demonstration took place on 29 September.", "why": "Le + a date: le 29 septembre." },
+            { "q": "C'était dans les ___ soixante-dix.", "x": "années", "en": "It was in the seventies.", "why": "Les années soixante-dix = the seventies." },
+            { "q": "Ils ont marché sous ___ pluie.", "x": "la", "en": "They marched in the rain.", "why": "Sous la pluie = in the rain." },
+            { "q": "___ les témoins, le voleur avait vingt ans.", "x": "Selon", "alts": ["selon"], "en": "According to witnesses, the thief was twenty.", "why": "Selon = according to." },
+            { "q": "Elle est ___ à Besançon en 1965. (arriver)", "x": "arrivée", "en": "She came to Besançon in 1965.", "why": "Arriver takes être, and arrivée agrees with elle." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "She was born in 1942 in Constantine.", "x": "Elle est née en 1942 à Constantine.", "alts": ["Elle est née à Constantine en 1942."], "why": "Elle est née: être, and née agrees." },
+            { "en": "He died in 2019.", "x": "Il est mort en 2019.", "why": "Mourir takes être." },
+            { "en": "Nobody was hurt.", "x": "Il n'y a pas eu de blessés.", "why": "Il n'y a pas eu de = there were no." },
+            { "en": "A fire destroyed a barn on Saturday.", "x": "Un incendie a détruit une grange samedi.", "alts": ["Samedi, un incendie a détruit une grange."], "why": "Un incendie; détruire: détruit." },
+            { "en": "The workers occupied the factory on 12 June 1973.", "x": "Les ouvriers ont occupé l'usine le 12 juin 1973.", "alts": ["Le 12 juin 1973, les ouvriers ont occupé l'usine."], "why": "Le + a date." },
+            { "en": "I swear it's true.", "x": "Je te jure que c'est vrai.", "alts": ["Je vous jure que c'est vrai.", "Je jure que c'est vrai."], "why": "Jurer que." },
+            { "en": "The police are investigating.", "x": "La police fait une enquête.", "alts": ["La police mène une enquête.", "La police enquête."], "why": "La police is singular in French." },
+            { "en": "It happened fifty years ago.", "x": "C'est arrivé il y a cinquante ans.", "alts": ["Ça s'est passé il y a cinquante ans.", "C'est arrivé il y a 50 ans.", "Ça s'est passé il y a 50 ans."], "why": "Il y a + a length = ago." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "un témoin", "en": "a witness" },
+            { "x": "un fait divers", "en": "a news-in-brief item" },
+            { "x": "un titre", "en": "a headline" },
+            { "x": "un voleur", "en": "a thief" },
+            { "x": "une enquête", "en": "an investigation" },
+            { "x": "un manifestant", "en": "a demonstrator" },
+            { "x": "au vingtième siècle", "en": "in the twentieth century" },
+            { "x": "il y a cinquante ans", "en": "fifty years ago" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write the life of someone in your family in four or five sentences, with dates: when and where they were born, two big moments, and where they live now.",
+              "checks": [
+                { "label": "At least four sentences", "type": "minSentences", "n": 4 },
+                { "label": "est né or est née", "type": "regex", "pattern": "\\best n[ée]e?s?\\b|\\bsont n[ée]e?s\\b", "flags": "i" },
+                { "label": "A year", "type": "regex", "pattern": "\\b(1[89]|20)\\d\\d\\b", "flags": "" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Ma grand-mère est née en 1948 à Cork, en Irlande. Elle est arrivée à Londres en 1968. Elle a épousé mon grand-père en 1970, et ils ont ouvert un petit restaurant. Aujourd'hui, elle habite à Brighton, au bord de la mer."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-15-story",
+      "title": "Tic, tac",
+      "band": "A2",
+      "recap": "Théo looked everywhere for the missing piece of Rachid's watch and would not ask Lucien, because of Leïla's condition. Lucien decided to tell the whole story of 1973 on the day of the reopening, in front of everyone. In the morning Théo found a small packet on his bench: a tiny steel piece and a note from Lucien, « Ne lui dis pas que c'est moi. »",
+      "cast": [
+        ["Théo", "Claire's son, 15, repairing Rachid's watch"],
+        ["Nina", "from Leeds, a guide at the musée du Temps"],
+        ["Monsieur Vuillemin", "the watchmaking teacher at Morteau"],
+        ["Lucien", "a watchmaker, 74"],
+        ["Karim", "a history teacher, Nina's friend"],
+        ["Manon", "a guide at the museum, Nina's colleague"],
+        ["Claire", "Théo's mother"]
+      ],
+      "paras": [
+        [
+          { "x": "Le mardi soir, dans l'atelier, Théo a mis la petite pièce dans la montre.", "en": "On Tuesday evening, in the workshop, Théo put the little piece into the watch." },
+          { "x": "Il a fermé le dos, il a tourné la couronne, et il a attendu.", "en": "He closed the back, he turned the winder, and he waited." },
+          { "x": "D'abord, rien. Puis, un petit bruit, très doux : tic, tac, tic, tac.", "en": "At first, nothing. Then a little sound, very soft: tick, tock, tick, tock." },
+          { "x": "La montre de Rachid et de Lucien marchait de nouveau.", "en": "Rachid and Lucien's watch was running again." },
+          { "x": "Je te jure, Nina, je n'ai rien touché d'autre !", "en": "I swear, Nina, I didn't touch anything else!", "s": "Théo" },
+          { "x": "Je te crois. Quelle histoire !", "en": "I believe you. What a story!", "s": "Nina" }
+        ],
+        [
+          { "x": "Le mercredi, Monsieur Vuillemin est descendu de Morteau pour la voir.", "en": "On Wednesday Monsieur Vuillemin came down from Morteau to see it." },
+          { "x": "Il a écouté la montre longtemps, les yeux fermés.", "en": "He listened to the watch for a long time, with his eyes shut." },
+          { "x": "C'est du beau travail, jeune homme. Si votre mère signe, je vous prends à l'école.", "en": "That's fine work, young man. If your mother signs, I'll take you at the school.", "s": "Monsieur Vuillemin" }
+        ],
+        [
+          { "x": "Tous les soirs de la semaine, Lucien a raconté l'été 1973 à Nina, depuis le début.", "en": "Every evening that week, Lucien told Nina about the summer of 1973, from the beginning." },
+          { "x": "Elle l'a aidé à mettre l'histoire en ordre : d'abord l'usine, ensuite son père, et enfin le 14 août.", "en": "She helped him put the story in order: first the factory, then his father, and last the 14th of August." },
+          { "x": "Le 12 juin, on a découvert le plan de licenciements, et on a occupé l'usine. La nuit, on a caché les montres.", "en": "On 12 June we found the plan to cut jobs, and we occupied the factory. That night we hid the watches.", "s": "Lucien" },
+          { "x": "J'avais vingt et un ans, et j'étais fier.", "en": "I was twenty-one, and I was proud.", "s": "Lucien" },
+          { "x": "Samedi, je vais tout raconter. Mais je ne sais pas encore comment finir.", "en": "On Saturday I'm going to tell everything. But I don't know yet how to end.", "s": "Lucien" }
+        ],
+        [
+          { "x": "Le jeudi, Karim est arrivé avec le journal.", "en": "On Thursday Karim arrived with the newspaper." },
+          { "x": "En page quatre, il y avait un petit titre : « Réouverture d'une horlogerie rue du Cadran ».", "en": "On page four there was a small headline: \"Watchmaker's reopens in rue du Cadran\"." },
+          { "x": "Le vendredi soir, Nina, Manon et Karim sont allés à une soirée cinéma sur l'été 1973, à la bibliothèque du quartier.", "en": "On Friday evening Nina, Manon and Karim went to a film evening about the summer of 1973, at the local library." },
+          { "x": "La salle était pleine. Au premier rang, une vieille dame pleurait en silence.", "en": "The room was full. In the front row an old lady was crying quietly." },
+          { "x": "Nina n'a pas vu son visage.", "en": "Nina didn't see her face." }
+        ],
+        [
+          { "x": "Ce soir-là, le formulaire de l'école était sur la table de la cuisine.", "en": "That evening the school's form was on the kitchen table." },
+          { "x": "Claire l'a lu deux fois, mais elle ne l'a pas signé.", "en": "Claire read it twice, but she didn't sign it." },
+          { "x": "Je signerai samedi, quand je la verrai marcher.", "en": "I'll sign on Saturday, when I see it running.", "s": "Claire" }
+        ]
+      ],
+      "gloss": [
+        { "x": "le dos (de la montre)", "en": "the back (of the watch)" },
+        { "x": "la couronne", "en": "the winder (of a watch)" },
+        { "x": "doux / douce", "en": "soft, gentle" },
+        { "x": "de nouveau", "en": "again" },
+        { "x": "rien d'autre", "en": "nothing else" },
+        { "x": "jeune homme", "en": "young man" },
+        { "x": "mettre en ordre", "en": "to put in order" },
+        { "x": "un plan de licenciements", "en": "a plan to cut jobs" },
+        { "x": "au premier rang", "en": "in the front row" },
+        { "x": "en silence", "en": "quietly, in silence" },
+        { "x": "le visage", "en": "the face" }
+      ],
+      "questions": [
+        { "q": "What happened when Théo turned the winder?", "options": ["Nothing at all", "The watch started running.", "The piece broke."], "answer": 1 },
+        { "q": "What does Théo swear to Nina?", "options": ["That he didn't touch anything else", "That Lucien helped him", "That he will tell Leïla"], "answer": 0 },
+        { "q": "What does Monsieur Vuillemin say?", "options": ["Théo must wait a year.", "He will take Théo if Claire signs.", "The watch needs another piece."], "answer": 1 },
+        { "q": "How does Nina help Lucien?", "options": ["She writes his story for the newspaper.", "She finds old photos.", "She helps him put the story in order."], "answer": 2 },
+        { "q": "How old was Lucien in June 1973?", "options": ["Fifteen", "Twenty-one", "Thirty-one"], "answer": 1 },
+        { "q": "What did Nina see at the film evening?", "options": ["An old lady crying in the front row", "Lucien at the back", "An empty room"], "answer": 0 },
+        { "q": "When will Claire sign the form?", "options": ["Tonight", "Never", "On Saturday, when she sees the watch running"], "answer": 2 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-15-t1",
+      "title": "Le week-end du patrimoine à Battant",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Journées du patrimoine : le programme du quartier", "en": "Heritage days: the programme for the quarter" }
+        ],
+        [
+          { "x": "Vendredi, 20 h 30, bibliothèque du quartier : soirée cinéma. Un film sur l'été 1973 chez LIP, puis une discussion. Entrée libre.", "en": "Friday, 8.30 pm, local library: film evening. A film about the summer of 1973 at LIP, then a discussion. Free entry." }
+        ],
+        [
+          { "x": "Samedi, 10 h : visite guidée du quartier Battant avec Karim Meziane, professeur d'histoire. Départ devant le pont Battant. Gratuit.", "en": "Saturday, 10 am: guided tour of the Battant quarter with Karim Meziane, history teacher. Starts in front of the pont Battant. Free." },
+          { "x": "Samedi, 15 h : réouverture de l'horlogerie Morel, Roussel et Marchand, 12, rue du Cadran. Venez voir les horlogers au travail !", "en": "Saturday, 3 pm: reopening of the Morel, Roussel and Marchand watchmaker's, 12, rue du Cadran. Come and see the watchmakers at work!" },
+          { "x": "Samedi, 20 h 30 : concert de jazz au bord du Doubs. Gratuit. S'il pleut, à la salle des fêtes.", "en": "Saturday, 8.30 pm: jazz concert by the Doubs. Free. If it rains, in the village hall." }
+        ],
+        [
+          { "x": "Dimanche, 11 h, salle des fêtes : « Le Lapin et l'Horloge », une pièce de théâtre pour les enfants de 4 à 10 ans. 5 €.", "en": "Sunday, 11 am, village hall: \"The Rabbit and the Clock\", a play for children aged 4 to 10. 5 euros." },
+          { "x": "Dimanche, de 14 h à 18 h, bibliothèque : exposition de photos, « Battant dans les années soixante-dix ».", "en": "Sunday, 2 to 6 pm, library: photo exhibition, \"Battant in the seventies\"." }
+        ]
+      ],
+      "gloss": [
+        { "x": "le patrimoine", "en": "heritage" },
+        { "x": "une discussion", "en": "a discussion" },
+        { "x": "entrée libre", "en": "free entry" },
+        { "x": "le départ", "en": "the start, departure" },
+        { "x": "la salle des fêtes", "en": "the village hall, the community hall" },
+        { "x": "un lapin", "en": "a rabbit" }
+      ],
+      "questions": [
+        { "q": "Sophie loves jazz, but she can't go out before 8 pm. What should she choose?", "options": ["The guided tour", "The concert by the Doubs", "The film evening"], "answer": 1 },
+        { "q": "Marc has two children aged six and eight. What can they see together?", "options": ["The play on Sunday morning", "The photo exhibition", "The reopening"], "answer": 0 },
+        { "q": "Hélène wants to know all about the old streets of the quarter. What should she choose?", "options": ["The film evening", "The play", "The guided tour"], "answer": 2 },
+        { "q": "Jules is interested in the history of LIP. What should he choose?", "options": ["The concert", "The film evening on Friday", "The play"], "answer": 1 },
+        { "q": "Madame Faure has an old watch that doesn't work. Where should she go?", "options": ["To the reopening in rue du Cadran", "To the library", "To the village hall"], "answer": 0 },
+        { "q": "Ahmed loves photography and he is free on Sunday afternoon. What should he choose?", "options": ["The play", "The concert", "The exhibition"], "answer": 2 },
+        { "q": "How much does the play cost? Answer in French.", "accept": ["cinq euros", "5 euros", "5 €", "5€", "Ça coûte cinq euros.", "Cinq euros."] }
+      ]
+    },
+    {
+      "id": "a2-15-t2",
+      "title": "En bref",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Incendie près de Morteau", "en": "Fire near Morteau" },
+          { "x": "Samedi soir, un incendie a détruit une grange près de Morteau.", "en": "On Saturday evening a fire destroyed a barn near Morteau." },
+          { "x": "Les vaches étaient dans le pré, et il n'y a pas eu de blessés.", "en": "The cows were in the meadow, and nobody was hurt." },
+          { "x": "Selon les témoins, l'incendie a commencé vers 22 heures.", "en": "According to witnesses, the fire started at about 10 pm." }
+        ],
+        [
+          { "x": "Un chien voyageur", "en": "A travelling dog" },
+          { "x": "Mardi, un contrôleur a trouvé un petit chien seul dans le TER de Besançon à Morteau.", "en": "On Tuesday a ticket inspector found a small dog alone on the regional train from Besançon to Morteau." },
+          { "x": "Le chien n'avait pas de billet, mais il avait un collier avec un numéro de téléphone.", "en": "The dog had no ticket, but it had a collar with a phone number." },
+          { "x": "Sa propriétaire, une dame de Morteau, l'a récupéré le soir même.", "en": "Its owner, a lady from Morteau, got it back the same evening." }
+        ],
+        [
+          { "x": "Réouverture d'une horlogerie rue du Cadran", "en": "Watchmaker's reopens in rue du Cadran" },
+          { "x": "La boutique de la famille Morel, fermée depuis une trentaine d'années, ouvre de nouveau samedi à 15 heures, pour les Journées du patrimoine.", "en": "The Morel family's shop, closed for about thirty years, opens again on Saturday at 3 pm, for the heritage days." },
+          { "x": "C'était la boutique du père de Lucien Morel, et Lucien y a appris le métier quand il était enfant.", "en": "It was Lucien Morel's father's shop, and Lucien learnt the trade there when he was a child." },
+          { "x": "Sur la nouvelle enseigne, il y a trois noms : Lucien Morel, 74 ans, Jeanne Roussel, 71 ans, et Théo Marchand, 15 ans, qui veut entrer à l'école d'horlogerie de Morteau.", "en": "On the new sign there are three names: Lucien Morel, 74, Jeanne Roussel, 71, and Théo Marchand, 15, who wants to go to the watchmaking school at Morteau." }
+        ]
+      ],
+      "gloss": [
+        { "x": "en bref", "en": "in brief" },
+        { "x": "une grange", "en": "a barn" },
+        { "x": "il n'y a pas eu de blessés", "en": "nobody was hurt" },
+        { "x": "un voyageur", "en": "a traveller" },
+        { "x": "seul / seule", "en": "alone" },
+        { "x": "un collier", "en": "a collar (here)" },
+        { "x": "un / une propriétaire", "en": "an owner" },
+        { "x": "le soir même", "en": "the same evening" },
+        { "x": "une trentaine", "en": "about thirty" },
+        { "x": "le métier", "en": "the trade, the job" }
+      ],
+      "questions": [
+        { "q": "What did the fire destroy?", "options": ["A house", "A barn", "A shop"], "answer": 1 },
+        { "q": "Was anyone hurt in the fire?", "options": ["Yes, a farmer", "Yes, some cows", "No"], "answer": 2 },
+        { "q": "Where was the dog found?", "options": ["On a train", "At the station", "In a barn"], "answer": 0 },
+        { "q": "How did the owner get the dog back?", "options": ["She saw an advert.", "There was a phone number on its collar.", "The dog went home alone."], "answer": 1 },
+        { "q": "How long has the Morel shop been closed?", "options": ["About three years", "About thirty years", "Since 1973"], "answer": 1 },
+        { "q": "When did Lucien learn the trade?", "options": ["At the school at Morteau", "At the LIP factory", "When he was a child, in his father's shop"], "answer": 2 },
+        { "q": "How old is Jeanne Roussel? Answer in French.", "accept": ["soixante et onze ans", "71 ans", "soixante-et-onze ans", "Elle a soixante et onze ans.", "Elle a 71 ans.", "71"] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-15-h1",
+      "title": "Les nouvelles de Besançon",
+      "band": "A2",
+      "kind": "news",
+      "speakersNote": "A presenter on a local radio station: three short items.",
+      "paras": [
+        [
+          { "x": "Bonsoir, il est dix-huit heures. Voici les nouvelles de Besançon.", "en": "Good evening, it's six o'clock. Here is the news from Besançon." },
+          { "x": "Ce week-end, ce sont les Journées du patrimoine.", "en": "This weekend it's the heritage days." },
+          { "x": "Dans toute la ville, des maisons, des ateliers et des églises ouvrent leurs portes, et la plupart des visites sont gratuites.", "en": "All over town, houses, workshops and churches open their doors, and most of the visits are free." },
+          { "x": "Samedi à quinze heures, rue du Cadran, une vieille horlogerie ouvre de nouveau après trente ans. Quelle belle histoire !", "en": "On Saturday at three o'clock, in rue du Cadran, an old watchmaker's opens again after thirty years. What a lovely story!" }
+        ],
+        [
+          { "x": "Samedi soir, concert de jazz gratuit au bord du Doubs, à partir de vingt heures trente.", "en": "On Saturday evening there's a free jazz concert by the Doubs, from half past eight." },
+          { "x": "L'année dernière, deux mille personnes sont venues : quel succès !", "en": "Last year two thousand people came: what a success!" },
+          { "x": "Attention : s'il pleut, le concert aura lieu à la salle des fêtes.", "en": "Note: if it rains, the concert will take place in the village hall." }
+        ],
+        [
+          { "x": "Enfin, à la bibliothèque du quartier Battant, une exposition de photos des années soixante-dix, jusqu'au 30 octobre.", "en": "Finally, at the library in the Battant quarter, an exhibition of photos from the seventies, until 30 October." },
+          { "x": "Des rues, des cafés, des ateliers... Moi, j'ai adoré.", "en": "Streets, cafés, workshops... I loved it." },
+          { "x": "Mon collègue dit que les vieilles photos, ça lui est égal. Mais il y est allé deux fois !", "en": "My colleague says he doesn't care about old photos. But he's been twice!" }
+        ]
+      ],
+      "gloss": [
+        { "x": "le patrimoine", "en": "heritage" },
+        { "x": "une église", "en": "a church" },
+        { "x": "la plupart des", "en": "most of the" },
+        { "x": "un succès", "en": "a success" },
+        { "x": "avoir lieu", "en": "to take place" },
+        { "x": "la salle des fêtes", "en": "the village hall" },
+        { "x": "un / une collègue", "en": "a colleague" }
+      ],
+      "questions": [
+        { "q": "What opens its doors this weekend?", "options": ["Only the museums", "Houses, workshops and churches", "The schools"], "answer": 1 },
+        { "q": "When does the watchmaker's open again?", "options": ["Saturday at 3 pm", "Sunday at 3 pm", "Saturday at 6 pm"], "answer": 0 },
+        { "q": "Where is the jazz concert?", "options": ["At the library", "By the Doubs", "In rue du Cadran"], "answer": 1 },
+        { "q": "What happens if it rains?", "options": ["The concert is cancelled.", "The concert moves to Sunday.", "The concert moves to the village hall."], "answer": 2 },
+        { "q": "How many people came to the concert last year?", "options": ["Two hundred", "Two thousand", "Twelve thousand"], "answer": 1 },
+        { "q": "What is in the exhibition?", "options": ["Photos from the seventies", "Old watches", "Paintings of the Doubs"], "answer": 0 },
+        { "q": "Until when is the exhibition on?", "options": ["Until 13 October", "Until 30 September", "Until 30 October"], "answer": 2 },
+        { "q": "What does the presenter's colleague say, and what does he do?", "options": ["He loves old photos and has never been.", "He doesn't care about old photos, but he went twice.", "He took the photos himself."], "answer": 1 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-15-d1",
+      "title": "A story in order",
+      "lines": [
+        { "x": "D'abord, nous avons visité l'exposition.", "en": "First we visited the exhibition." },
+        { "x": "Ensuite, nous sommes allés au café de la place.", "en": "Then we went to the café on the square." },
+        { "x": "Il pleuvait, et la salle était pleine.", "en": "It was raining, and the room was full." },
+        { "x": "Quelle surprise ! Ma vieille amie était là.", "en": "What a surprise! My old friend was there." },
+        { "x": "Comme elle a changé depuis vingt ans !", "en": "How she has changed in twenty years!" },
+        { "x": "Elle est née dans les années soixante-dix.", "en": "She was born in the seventies." },
+        { "x": "Quand je l'ai vue, j'ai eu un peu peur.", "en": "When I saw her, I got a bit scared." },
+        { "x": "Puis nous avons parlé pendant deux heures.", "en": "Then we talked for two hours." },
+        { "x": "Quelles belles photos elle m'a montrées !", "en": "What beautiful photos she showed me!" },
+        { "x": "Finalement, je suis rentrée à minuit.", "en": "In the end I got home at midnight." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-15-tr1",
+      "title": "Leïla's life, for the care home's newsletter",
+      "intro": "Samia writes her grandmother's life story for the care home's newsletter. Use the perfect for each event.",
+      "lines": [
+        { "en": "Leïla Haddad was born in 1942 in Constantine.", "x": "Leïla Haddad est née en 1942 à Constantine.", "alts": ["Leïla Haddad est née à Constantine en 1942."] },
+        { "en": "She married Rachid in 1964, and they came to Besançon in 1965.", "x": "Elle a épousé Rachid en 1964, et ils sont arrivés à Besançon en 1965.", "alts": ["Elle a épousé Rachid en 1964 et ils sont arrivés à Besançon en 1965.", "Elle s'est mariée avec Rachid en 1964, et ils sont arrivés à Besançon en 1965.", "Elle a épousé Rachid en 1964, et ils sont venus à Besançon en 1965.", "Elle s'est mariée avec Rachid en 1964, et ils sont venus à Besançon en 1965."] },
+        { "en": "From 1965 to 1975 they lived at 12, rue du Cadran, then in Planoise.", "x": "De 1965 à 1975, ils ont habité au 12, rue du Cadran, puis à Planoise.", "alts": ["De 1965 à 1975 ils ont habité au 12, rue du Cadran, puis à Planoise.", "De 1965 à 1975, ils ont habité 12, rue du Cadran, puis à Planoise.", "De 1965 à 1975, ils ont vécu au 12, rue du Cadran, puis à Planoise.", "Ils ont habité au 12, rue du Cadran de 1965 à 1975, puis à Planoise."] },
+        { "en": "Rachid worked at the LIP factory, at Palente.", "x": "Rachid travaillait à l'usine LIP, à Palente.", "alts": ["Rachid a travaillé à l'usine LIP, à Palente.", "Rachid travaillait à l'usine LIP à Palente.", "Rachid a travaillé à l'usine LIP à Palente."] },
+        { "en": "Leïla always loved cooking for the whole house.", "x": "Leïla a toujours aimé faire la cuisine pour toute la maison.", "alts": ["Leïla a toujours aimé cuisiner pour toute la maison.", "Leïla aimait toujours faire la cuisine pour toute la maison.", "Leïla aimait faire la cuisine pour toute la maison."] },
+        { "en": "Rachid died in 2019.", "x": "Rachid est mort en 2019.", "alts": ["Rachid est décédé en 2019."] },
+        { "en": "This summer Leïla left her flat and came to live here, with us.", "x": "Cet été, Leïla a quitté son appartement et elle est venue habiter ici, avec nous.", "alts": ["Cet été, Leïla a quitté son appartement et est venue habiter ici, avec nous.", "Cet été, Leïla a quitté son appartement et elle est venue vivre ici, avec nous.", "Cet été, Leïla a quitté son appartement et est venue vivre ici, avec nous.", "Cet été Leïla a quitté son appartement et elle est venue habiter ici avec nous."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-15-b1",
+      "title": "A good evening out",
+      "sents": [
+        { "x": "Samedi soir, je suis allée au concert avec ma sœur.", "en": "On Saturday evening I went to a concert with my sister." },
+        { "x": "D'abord, nous avons dîné dans un petit restaurant près de la salle.", "en": "First we had dinner in a little restaurant near the hall." },
+        { "x": "Il y avait beaucoup de monde, et il faisait très chaud.", "en": "There were lots of people, and it was very hot." },
+        { "x": "Le chanteur était excellent : quelle voix !", "en": "The singer was excellent: what a voice!" },
+        { "x": "À la fin, tout le public a applaudi pendant dix minutes.", "en": "At the end the whole audience clapped for ten minutes." },
+        { "x": "Ensuite, nous sommes rentrées à pied, sous les étoiles.", "en": "Then we walked home, under the stars." },
+        { "x": "Quelle belle soirée !", "en": "What a lovely evening!" }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-15-s1",
+      "title": "What shall we do on Saturday?",
+      "brief": "You're choosing an evening out with Manon, a friend. Say tu. Suggest a film, then something else, agree on a time and place, say what it costs and end with an exclamation.",
+      "turns": [
+        {
+          "npc": "Salut ! On fait quoi samedi soir ?",
+          "npcEn": "Hi! What shall we do on Saturday evening?",
+          "intent": "Suggest going to see an Italian film at the cinema.",
+          "accept": ["Ça te dirait d'aller au cinéma ? Il y a un film italien.", "On va au cinéma ? Il y a un film italien en VO.", "Tu veux voir un film italien au cinéma ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:cin[eé]ma|cin[eé]|film)(?![\\p{L}\\d])", "flags": "iu", "label": "suggest a film" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])italien(?![\\p{L}\\d])", "flags": "iu", "label": "an Italian film" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:vous|votre|vos)(?![\\p{L}\\d]))", "flags": "iu", "label": "say tu, not vous" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bof, les films en VO, ça ne me dit rien.",
+          "npcEn": "Meh, films in the original language don't appeal to me.",
+          "intent": "Suggest a jazz concert by the Doubs instead.",
+          "accept": ["Alors, un concert ? Il y a un concert de jazz au bord du Doubs.", "Et un concert de jazz au bord du Doubs ? Ça te dit ?", "D'accord. On peut aller au concert de jazz au bord du Doubs."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])concerts?(?![\\p{L}\\d])", "flags": "iu", "label": "suggest a concert" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])jazz(?![\\p{L}\\d])", "flags": "iu", "label": "jazz" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])doubs(?![\\p{L}\\d])", "flags": "iu", "label": "by the Doubs" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Oh oui, j'adore le jazz ! C'est à quelle heure ?",
+          "npcEn": "Oh yes, I love jazz! What time is it?",
+          "intent": "Say it's at 8.30 and suggest meeting at the pont Battant at 8.",
+          "accept": ["C'est à vingt heures trente. On se retrouve au pont Battant à vingt heures ?", "À 20 h 30. Rendez-vous au pont Battant à 20 h ?", "Ça commence à huit heures et demie. On se voit au pont Battant à huit heures ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:vingt[^\\p{L}\\d]+heures|huit[^\\p{L}\\d]+heures|trente|demie)(?![\\p{L}\\d])|20\\s*h|8\\s*h", "flags": "iu", "label": "say the time" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])battant(?![\\p{L}\\d])", "flags": "iu", "label": "where to meet: the pont Battant" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "D'accord. Et c'est combien ?",
+          "npcEn": "All right. And how much is it?",
+          "intent": "Say it's free.",
+          "accept": ["C'est gratuit !", "Rien, c'est gratuit.", "C'est gratuit, en plus !"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])gratuits?(?![\\p{L}\\d])", "flags": "iu", "label": "say it's free: gratuit" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Super ! Je peux venir avec mon frère ?",
+          "npcEn": "Great! Can I come with my brother?",
+          "intent": "Say yes, of course, with pleasure.",
+          "accept": ["Oui, bien sûr ! Avec plaisir.", "Bien sûr ! Ça me fait plaisir.", "Oui, avec plaisir !"],
+          "require": [
+            { "type": "regex", "pattern": "^(?![^\\p{L}]*non(?![\\p{L}\\d]))", "flags": "iu", "label": "say yes, not no" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:oui|bien[^\\p{L}\\d]+s[uû]r|plaisir|d['’]accord|pas[^\\p{L}\\d]+de[^\\p{L}\\d]+probl[eè]me)(?![\\p{L}\\d])", "flags": "iu", "label": "say yes" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Parfait. À samedi, alors !",
+          "npcEn": "Perfect. See you Saturday, then!",
+          "intent": "End with an exclamation: what a good idea! See you Saturday!",
+          "accept": ["Quelle bonne idée ! À samedi !", "Super ! Quelle belle soirée en vue ! À samedi !", "Comme c'est bien ! À samedi !"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:quel|quelle|quels|quelles|comme|que|qu['’])(?![\\p{L}\\d])[^.?!]*!", "flags": "iu", "label": "an exclamation with quel, que or comme" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:[àa][^\\p{L}\\d]+samedi|[àa][^\\p{L}\\d]+bient[ôo]t|salut|ciao)(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-15-k1",
+      "title": "Culture, stories and lives",
+      "brief": "Answer about yourself. Tell things in order, and use both past tenses.",
+      "prompts": [
+        {
+          "x": "Qu'est-ce que tu aimes comme films, comme musique ou comme spectacles ? Et qu'est-ce que tu n'aimes pas ?",
+          "en": "What kind of films, music or shows do you like? And what don't you like?",
+          "s": "Manon",
+          "hints": ["J'adore ...", "J'aime bien ...", "Ça ne me dit rien."],
+          "model": [
+            { "x": "J'adore les films italiens et le jazz.", "en": "I love Italian films and jazz." },
+            { "x": "Le théâtre, ça m'est égal, et l'opéra, ça ne me dit rien.", "en": "I don't mind the theatre, and opera doesn't appeal to me." }
+          ]
+        },
+        {
+          "x": "Raconte la dernière fois que tu es allé au cinéma, au concert ou à une exposition. Parle pendant deux minutes.",
+          "en": "Tell me about the last time you went to the cinema, a concert or an exhibition. Speak for two minutes.",
+          "s": "Karim",
+          "hints": ["Le mois dernier, j'ai vu ...", "D'abord ...", "Il y avait ...", "Quel ... !"],
+          "model": [
+            { "x": "Le mois dernier, je suis allée voir une exposition de photos à Londres.", "en": "Last month I went to see a photo exhibition in London." },
+            { "x": "C'était une exposition sur les villes dans les années soixante-dix.", "en": "It was an exhibition about cities in the seventies." },
+            { "x": "Il y avait beaucoup de visiteurs, et il faisait chaud dans les salles.", "en": "There were lots of visitors, and it was hot in the rooms." },
+            { "x": "D'abord, j'ai regardé les photos de rues et de marchés.", "en": "First I looked at the photos of streets and markets." },
+            { "x": "Ensuite, j'ai vu le portrait d'une vieille dame devant sa porte.", "en": "Then I saw the portrait of an old lady in front of her door." },
+            { "x": "À ce moment-là, j'ai pensé à ma grand-mère.", "en": "At that moment I thought of my grandmother." },
+            { "x": "En plus, l'entrée était gratuite. Quelle belle journée !", "en": "What's more, entry was free. What a lovely day!" }
+          ]
+        },
+        {
+          "x": "Raconte ta vie en six phrases, avec des dates.",
+          "en": "Tell the story of your life in six sentences, with dates.",
+          "s": "Samia",
+          "hints": ["Je suis né en ...", "En ..., j'ai ...", "Depuis ..., j'habite ..."],
+          "model": [
+            { "x": "Je suis née en 1990 à Manchester.", "en": "I was born in 1990 in Manchester." },
+            { "x": "En 2008, je suis allée à l'université à Leeds.", "en": "In 2008 I went to university in Leeds." },
+            { "x": "J'ai commencé à travailler à l'hôpital en 2012.", "en": "I started working at the hospital in 2012." },
+            { "x": "En 2015, j'ai rencontré mon mari dans un train.", "en": "In 2015 I met my husband on a train." },
+            { "x": "Notre fils est né en 2018.", "en": "Our son was born in 2018." },
+            { "x": "Depuis 2020, nous habitons à York.", "en": "Since 2020 we have lived in York." }
+          ]
+        },
+        {
+          "x": "Tu as eu une grande surprise un jour ? Raconte.",
+          "en": "Have you ever had a big surprise? Tell me about it.",
+          "s": "Nina",
+          "hints": ["C'était ...", "Il faisait ...", "Soudain, ...", "Quelle surprise !"],
+          "model": [
+            { "x": "Oui, le jour de mes quarante ans. Il pleuvait, et j'étais un peu triste.", "en": "Yes, on my fortieth birthday. It was raining, and I was a bit sad." },
+            { "x": "Le soir, j'ai ouvert la porte, et tous mes amis étaient là ! Quelle surprise !", "en": "In the evening I opened the door, and all my friends were there! What a surprise!" }
+          ]
+        },
+        {
+          "x": "Qui est-ce que tu admires dans ta famille ? Raconte son histoire.",
+          "en": "Who do you admire in your family? Tell their story.",
+          "s": "Karim",
+          "hints": ["J'admire ...", "Il est né ...", "Il a ..."],
+          "model": [
+            { "x": "J'admire mon grand-père. Il est né en 1945 dans une petite ferme.", "en": "I admire my grandfather. He was born in 1945 on a small farm." },
+            { "x": "À quinze ans, il a commencé à travailler, et plus tard il a ouvert un garage.", "en": "At fifteen he started work, and later he opened a garage." }
+          ]
+        },
+        {
+          "x": "Tu lis les nouvelles ? Raconte une nouvelle de cette semaine.",
+          "en": "Do you read the news? Tell me a piece of news from this week.",
+          "s": "Samia",
+          "hints": ["J'ai lu que ...", "Selon le journal, ..."],
+          "model": [
+            { "x": "Oui, je lis le journal en ligne tous les matins.", "en": "Yes, I read the paper online every morning." },
+            { "x": "Cette semaine, j'ai lu qu'un chien a voyagé seul dans un train ! Le contrôleur l'a trouvé.", "en": "This week I read that a dog travelled alone on a train! The ticket inspector found it." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-15-w1",
+      "title": "A weekend that ended well",
+      "prompt": "Write a letter to a friend (tu). Tell a weekend that started badly and ended well, in order: the scene, the events and how you felt. 100 to 120 words.",
+      "minWords": 100,
+      "maxWords": 130,
+      "plan": ["A greeting.", "The start: where you were, the weather, how you felt (imperfect).", "What went wrong, then what happened next (perfect): d'abord, ensuite, puis.", "How it ended: finalement, à la fin; an exclamation.", "A question and a friendly ending."],
+      "checks": [
+        { "label": "At least 100 words", "type": "minWords", "n": 100 },
+        { "label": "Order words: d'abord, ensuite, puis, finalement", "type": "regex", "pattern": "d['’]abord|ensuite|\\bpuis\\b|finalement|[àa] la fin", "flags": "i" },
+        { "label": "The imperfect for the scene", "type": "regex", "pattern": "\\b\\p{L}+(ais|ait|aient)\\b", "flags": "iu" },
+        { "label": "An exclamation with quel, que or comme", "type": "regex", "pattern": "\\b(quel|quelle|quels|quelles|comme|que|qu['’])[^.?!]*!", "flags": "i" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t", "flags": "i" }
+      ],
+      "model": "Chère Léa, je te raconte mon week-end ! Samedi matin, il pleuvait et j'étais fatiguée. D'abord, j'ai manqué le train pour Dijon : j'avais rendez-vous avec mon frère. Ensuite, j'ai perdu mon parapluie dans le bus ! J'étais très triste et je voulais rentrer à la maison. Puis mon frère m'a téléphoné : il était à la gare de Besançon, pour me faire une surprise. Quelle surprise ! Nous avons déjeuné ensemble au bord du Doubs, et l'après-midi, il faisait beau. Le soir, nous sommes allés au concert. Finalement, c'était un très beau week-end ! Et toi, ton week-end ? Grosses bises, Anna"
+    },
+    {
+      "id": "a2-15-w2",
+      "title": "A life for the newsletter",
+      "prompt": "Write a short life story of a grandparent or an older friend for a newsletter: where they were born, the main dates, and one thing they did that you admire. 80 to 100 words.",
+      "minWords": 80,
+      "maxWords": 110,
+      "plan": ["Born: when and where.", "Three or four main dates: studies, work, marriage, a move.", "Where they live now.", "One thing they did that you admire, and why."],
+      "checks": [
+        { "label": "At least 80 words", "type": "minWords", "n": 80 },
+        { "label": "est né or est née", "type": "regex", "pattern": "\\best n[ée]e?\\b", "flags": "i" },
+        { "label": "At least two years", "type": "regex", "pattern": "\\b(1[89]|20)\\d\\d\\b[\\s\\S]*\\b(1[89]|20)\\d\\d\\b", "flags": "" },
+        { "label": "What you admire", "type": "regex", "pattern": "admir|fier|fi[èe]re", "flags": "i" }
+      ],
+      "model": "Mon grand-père, Tom Walsh, est né en 1946 dans un petit village près de Leeds. À seize ans, il a commencé à travailler dans une usine de vélos. En 1968, il a épousé ma grand-mère, Mary, et ils ont eu trois enfants. En 1975, ils ont ouvert un magasin de vélos dans le centre de Leeds. Mon grand-père y a travaillé pendant quarante ans. Aujourd'hui, il habite toujours au-dessus du magasin. J'admire mon grand-père parce qu'à soixante-dix ans, il a traversé la France à vélo, de Calais à Nice !"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "___ belle exposition !", "options": ["Quel", "Quelle", "Comme"], "answer": 1, "why": "Exposition is feminine: quelle.", "lesson": "a2-15-l1" },
+    { "kind": "choose", "q": "How well he plays!", "options": ["Comme il joue bien !", "Comme joue-t-il bien !", "Quel il joue bien !"], "answer": 0, "why": "Comme + a sentence in the normal order.", "lesson": "a2-15-l1" },
+    { "kind": "choose", "q": "Does Samia want to see the play?", "x": "Une pièce de trois heures ? Bof. Ça ne me dit rien.", "options": ["Yes, very much", "Not really", "She has already seen it"], "answer": 1, "why": "Ça ne me dit rien = it doesn't appeal to me.", "lesson": "a2-15-l1" },
+    { "kind": "gap", "q": "___ beaux tableaux !", "x": "Quels", "alts": ["quels"], "en": "What beautiful paintings!", "why": "Tableaux is masculine plural: quels.", "lesson": "a2-15-l1" },
+    { "kind": "type", "en": "What a beautiful day!", "x": "Quelle belle journée !", "alts": ["Quel beau jour !", "Quelle journée !"], "why": "Journée is feminine: quelle.", "lesson": "a2-15-l1" },
+    { "kind": "type", "en": "I prefer concerts to films.", "x": "Je préfère les concerts aux films.", "why": "Préférer ... à: à + les = aux.", "lesson": "a2-15-l1" },
+    { "kind": "fix", "bad": "Comme est-elle belle, ta maison !", "x": "Comme elle est belle, ta maison !", "alts": ["Qu'elle est belle, ta maison !"], "en": "How beautiful your house is!", "why": "No inversion after comme.", "lesson": "a2-15-l1" },
+    { "kind": "choose", "q": "Il ___ beau quand nous sommes partis.", "options": ["a fait", "faisait", "fera"], "answer": 1, "why": "The weather, the scene: imperfect.", "lesson": "a2-15-l2" },
+    { "kind": "choose", "q": "Quand elle a entendu le bruit, elle ___ peur.", "options": ["avait", "a eu", "est"], "answer": 1, "why": "She got scared at that moment: perfect.", "lesson": "a2-15-l2" },
+    { "kind": "choose", "q": "Where did they go in the end?", "x": "On voulait aller à la mer, mais finalement on est allés à la montagne.", "options": ["To the sea", "To the mountains", "Nowhere"], "answer": 1, "why": "Finalement = in the end.", "lesson": "a2-15-l2" },
+    { "kind": "gap", "q": "Quand il était jeune, il ___ de devenir acteur. (rêver)", "x": "rêvait", "en": "When he was young he dreamt of becoming an actor.", "why": "Something that went on: imperfect.", "lesson": "a2-15-l2" },
+    { "kind": "type", "en": "Then we went home.", "x": "Ensuite, nous sommes rentrés.", "alts": ["Puis nous sommes rentrés.", "Ensuite, on est rentrés.", "Puis on est rentrés.", "Ensuite, nous sommes rentrés à la maison.", "Ensuite, nous sommes rentrées.", "Après, nous sommes rentrés."], "why": "Rentrer takes être.", "lesson": "a2-15-l2" },
+    { "kind": "fix", "bad": "Il a rêvé à devenir peintre.", "x": "Il a rêvé de devenir peintre.", "alts": ["Il rêvait de devenir peintre."], "en": "He dreamt of becoming a painter.", "why": "Rêver de.", "lesson": "a2-15-l2" },
+    { "kind": "order", "en": "At that moment I understood everything.", "x": "À ce moment-là, j'ai tout compris.", "chips": ["à", "ce", "moment-là,", "j'ai", "tout", "compris"], "lesson": "a2-15-l2" },
+    { "kind": "choose", "q": "Ma grand-mère ___ en 1938.", "options": ["est née", "a né", "est né"], "answer": 0, "why": "Naître takes être: elle est née.", "lesson": "a2-15-l3" },
+    { "kind": "choose", "q": "What happened on 29 September 1973?", "x": "Le 29 septembre 1973, près de 100 000 personnes ont manifesté dans Besançon.", "options": ["The workers hid the watches.", "Nearly 100,000 people marched in Besançon.", "The police took the factory back."], "answer": 1, "why": "Manifester = to march, to demonstrate.", "lesson": "a2-15-l3" },
+    { "kind": "gap", "q": "Ils sont arrivés en France ___ 1965.", "x": "en", "en": "They came to France in 1965.", "why": "En + a year.", "lesson": "a2-15-l3" },
+    { "kind": "type", "en": "A thief stole a bike on Monday.", "x": "Un voleur a volé un vélo lundi.", "alts": ["Lundi, un voleur a volé un vélo.", "Une voleuse a volé un vélo lundi.", "Lundi, une voleuse a volé un vélo."], "why": "Events in the news: perfect.", "lesson": "a2-15-l3" },
+    { "kind": "type", "en": "He was born in the fifties.", "x": "Il est né dans les années cinquante.", "why": "Dans les années cinquante = in the fifties.", "lesson": "a2-15-l3" },
+    { "kind": "fix", "bad": "Un feu a détruit la maison de mes voisins.", "x": "Un incendie a détruit la maison de mes voisins.", "en": "A fire destroyed my neighbours' house.", "why": "A fire that burns a house: un incendie.", "lesson": "a2-15-l3" }
+  ]
+}

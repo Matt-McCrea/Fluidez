@@ -1,0 +1,989 @@
+{
+  "id": "b1-06",
+  "band": "B1",
+  "n": 6,
+  "title": "What people say",
+  "goal": "Report what people say and ask now, recognise everyday spoken French, and follow messages, gossip and social media.",
+  "canDo": [
+    "report what someone says: il dit que, elle répond que, il demande si",
+    "report questions with ce que, ce qui and question words",
+    "report orders and requests: il me dit de venir, elle nous demande de partir",
+    "recognise spoken French: moi, je trouve que; le film, je l'ai pas aimé; quoi, hein, du coup",
+    "write quand, quant and qu'en correctly"
+  ],
+  "lessons": [
+    {
+      "id": "b1-06-l1",
+      "title": "She says that, he asks if",
+      "canDo": "report what someone says, asks and tells you to do: il dit que, elle demande si, il me dit de venir",
+      "intro": "When the reporting verb is in the present (il dit, elle demande), the tense of what was said does not change. Only the persons change, and a joining word comes in: que, si, a question word, ce que, ce qui or de.",
+      "words": [
+        { "x": "un commentaire", "en": "a comment" },
+        { "x": "une rumeur", "en": "a rumour" },
+        { "x": "un potin", "en": "a piece of gossip" },
+        { "x": "bavarder", "en": "to chat" },
+        { "x": "bavard / bavarde", "en": "talkative" },
+        { "x": "une confidence", "en": "a secret (told), a confidence" },
+        { "x": "confier à", "en": "to confide to, to entrust to" },
+        { "x": "chuchoter", "en": "to whisper" },
+        { "x": "murmurer", "en": "to murmur" },
+        { "x": "crier", "en": "to shout" },
+        { "x": "interroger", "en": "to question" },
+        { "x": "se demander si", "en": "to wonder whether" },
+        { "x": "un mensonge", "en": "a lie" },
+        { "x": "mentir", "en": "to lie" },
+        { "x": "démentir", "en": "to deny (a rumour, a story)" },
+        { "x": "un menteur / une menteuse", "en": "a liar" },
+        { "x": "une version", "en": "a version (of events)" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Statements: que" },
+        { "t": "table", "head": ["Said", "Reported", "In English"], "rows": [
+          ["« Je suis fatiguée. »", "Elle dit qu'elle est fatiguée.", "She says she's tired."],
+          ["« J'ai lu le livre. »", "Il dit qu'il a lu le livre.", "He says he has read the book."],
+          ["« Je viendrai. »", "Il dit qu'il viendra.", "He says he'll come."],
+          ["« Je t'aime. »", "Il lui dit qu'il l'aime.", "He tells her he loves her."]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "<i>Que</i> is never left out, even where English drops that. Other verbs work the same way: <i>répondre que, expliquer que, ajouter que, penser que</i>." },
+        { "t": "h", "text": "Questions" },
+        { "t": "table", "head": ["Said", "Reported", "In English"], "rows": [
+          ["« Tu viens ? »", "Il demande si je viens.", "He asks if I'm coming."],
+          ["« Où habite-t-elle ? »", "Il demande où elle habite.", "He asks where she lives."],
+          ["« Pourquoi tu pars ? »", "Il veut savoir pourquoi je pars.", "He wants to know why I'm leaving."],
+          ["« Qu'est-ce que tu fais ? »", "Il demande ce que je fais.", "He asks what I'm doing."],
+          ["« Qu'est-ce qui se passe ? »", "Elle demande ce qui se passe.", "She asks what's happening."]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "Yes or no questions take <i>si</i>: <i>s'il, s'ils</i>, but <i>si elle, si on</i>. Question words stay: <i>où, quand, comment, pourquoi, combien, qui, quel</i>. <i>Qu'est-ce que</i> becomes <i>ce que</i>, and <i>qu'est-ce qui</i> becomes <i>ce qui</i>. A reported question has no <i>est-ce que</i>, no inversion and no question mark." },
+        { "t": "h", "text": "Orders and requests: de + infinitive" },
+        { "t": "list", "items": [
+          "<i>« Viens ! »</i> → <i>Il me dit de venir.</i>: He tells me to come.",
+          "<i>« Ne parle pas ! »</i> → <i>Elle lui dit de ne pas parler.</i>: She tells him not to talk.",
+          "<i>« Appelle-moi. »</i> → <i>Je lui demande de m'appeler.</i>: I ask her to call me."
+        ] },
+        { "t": "p", "html": "<i>Dire à quelqu'un de, demander à quelqu'un de</i> + infinitive. In the negative, <i>ne pas</i> go together before the infinitive. <i>Se demander si</i>: to wonder whether: <i>Je me demande si elle viendra.</i>" },
+        { "t": "ex", "items": [
+          { "x": "Bruno dit que ce n'est pas un potin, que c'est la vérité.", "en": "Bruno says it isn't gossip, that it's the truth." },
+          { "x": "Ma voisine est bavarde : elle demande toujours où je vais et avec qui.", "en": "My neighbour is talkative: she always asks where I'm going and who with." },
+          { "x": "Samia chuchote à Nina que Lucien ne dort plus.", "en": "Samia whispers to Nina that Lucien isn't sleeping any more." },
+          { "x": "Le directeur dément la rumeur : il dit que l'usine ne ferme pas.", "en": "The manager denies the rumour: he says the factory isn't closing." },
+          { "x": "Je me demande ce qui lui fait peur.", "en": "I wonder what frightens him." },
+          { "x": "Elle me demande de ne rien dire à personne.", "en": "She asks me not to say anything to anyone." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Il dit il est fatigué</i> is wrong: <i>Il dit qu'il est fatigué.</i><br><i>Il demande qu'est-ce que je fais</i> is wrong: <i>Il demande ce que je fais.</i><br><i>Il me dit venir</i> is wrong: <i>Il me dit de venir.</i>" }
+      ],
+      "rules": [
+        "Il dit qu'il est fatigué: the same tense, and que is never left out",
+        "Yes or no questions: il demande si (s'il, si elle)",
+        "qu'est-ce que → ce que; qu'est-ce qui → ce qui; il demande où elle habite",
+        "Orders: il me dit de venir; elle lui dit de ne pas parler"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "« Je suis fatigué. » Théo dit ___ fatigué.", "options": ["il est", "qu'il est", "que il est"], "answer": 1, "why": "Que, never left out, and qu' before il." },
+            { "q": "What does Samia want to know?", "x": "Samia demande si Nina vient au cinéma ce soir.", "options": ["What film Nina wants to see", "Why Nina isn't coming", "Whether Nina is coming to the cinema tonight"], "answer": 2, "why": "Demande si = asks whether." },
+            { "q": "« Qu'est-ce que tu lis ? » Il me demande ___ je lis.", "options": ["qu'est-ce que", "ce que", "que"], "answer": 1, "why": "Qu'est-ce que becomes ce que." },
+            { "q": "What does Claire tell Théo?", "x": "Claire dit à Théo de ne pas crier.", "options": ["Not to shout", "To shout louder", "To call her"], "answer": 0, "why": "Dire à quelqu'un de ne pas + infinitive." },
+            { "q": "« Qu'est-ce qui se passe ? » Elle demande ___ se passe.", "options": ["ce que", "qu'est-ce qui", "ce qui"], "answer": 2, "why": "Qu'est-ce qui becomes ce qui." },
+            { "q": "What does Karim wonder?", "x": "Karim se demande si Bruno dit la vérité.", "options": ["Whether Bruno is telling the truth", "Why Bruno is lying", "When Bruno will tell the truth"], "answer": 0, "why": "Se demander si = to wonder whether." },
+            { "q": "« Où habites-tu ? » How do you report it?", "options": ["Il me demande où habites-tu.", "Il me demande où j'habite.", "Il me demande si où j'habite."], "answer": 1, "why": "No inversion in a reported question." },
+            { "q": "Is the rumour true, according to Bruno?", "x": "Bruno dit que c'est une rumeur et que Claire ne vend pas la boutique.", "options": ["Yes, Claire is selling.", "He doesn't know.", "No, it's only a rumour."], "answer": 2, "why": "C'est une rumeur = it's a rumour." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Reporting",
+          "help": "Write the joining word or words: que, si, a question word, ce que, ce qui, de or ne pas.",
+          "items": [
+            { "q": "« Je suis en retard. » → Elle dit ___ elle est en retard.", "x": "qu'", "en": "She says she's late.", "why": "Que becomes qu' before elle." },
+            { "q": "« Tu as faim ? » → Il me demande ___ j'ai faim.", "x": "si", "en": "He asks me if I'm hungry.", "why": "A yes or no question: si." },
+            { "q": "« Il vient ? » → Elle demande ___ vient.", "x": "s'il", "en": "She asks if he's coming.", "why": "Si + il = s'il." },
+            { "q": "« Qu'est-ce que tu veux ? » → Il me demande ___ je veux.", "x": "ce que", "en": "He asks me what I want.", "why": "Qu'est-ce que becomes ce que." },
+            { "q": "« Qu'est-ce qui est arrivé ? » → Elle veut savoir ___ est arrivé.", "x": "ce qui", "en": "She wants to know what happened.", "why": "Qu'est-ce qui becomes ce qui." },
+            { "q": "« Quand pars-tu ? » → Il me demande ___ je pars.", "x": "quand", "en": "He asks me when I'm leaving.", "why": "The question word stays." },
+            { "q": "« Rappelle-moi ! » → Elle me dit ___ la rappeler.", "x": "de", "en": "She tells me to call her back.", "why": "An order: de + infinitive." },
+            { "q": "« Ne mens pas ! » → Il lui dit de ___ mentir.", "x": "ne pas", "en": "He tells her not to lie.", "why": "Ne pas together before the infinitive." },
+            { "q": "« Pourquoi est-ce que tu chuchotes ? » → Elle me demande ___ je chuchote.", "x": "pourquoi", "en": "She asks me why I'm whispering.", "why": "The question word stays; est-ce que goes." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "She says she's tired.", "x": "Elle dit qu'elle est fatiguée.", "why": "Que is never left out." },
+            { "en": "He asks if I'm coming.", "x": "Il demande si je viens.", "alts": ["Il me demande si je viens."], "why": "A yes or no question: si." },
+            { "en": "They want to know what we're doing.", "x": "Ils veulent savoir ce que nous faisons.", "alts": ["Ils veulent savoir ce qu'on fait.", "Elles veulent savoir ce que nous faisons.", "Elles veulent savoir ce qu'on fait."], "why": "Qu'est-ce que becomes ce que." },
+            { "en": "He tells me to wait.", "x": "Il me dit d'attendre.", "why": "Dire à quelqu'un de + infinitive." },
+            { "en": "She asks him not to lie.", "x": "Elle lui demande de ne pas mentir.", "why": "Ne pas together before the infinitive." },
+            { "en": "I wonder whether he's lying.", "x": "Je me demande s'il ment.", "why": "Se demander si; si + il = s'il." },
+            { "en": "My mother asks what's going on.", "x": "Ma mère demande ce qui se passe.", "why": "Qu'est-ce qui becomes ce qui." },
+            { "en": "He says he'll call tomorrow.", "x": "Il dit qu'il appellera demain.", "alts": ["Il dit qu'il téléphonera demain.", "Il dit qu'il va appeler demain.", "Il dit qu'il va téléphoner demain."], "why": "The future stays the future." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "She asks where he lives.", "x": "Elle demande où il habite.", "chips": ["elle", "demande", "où", "il", "habite"] },
+            { "en": "He tells me not to shout.", "x": "Il me dit de ne pas crier.", "chips": ["il", "me", "dit", "de", "ne", "pas", "crier"] },
+            { "en": "I wonder what she wants.", "x": "Je me demande ce qu'elle veut.", "chips": ["je", "me", "demande", "ce", "qu'elle", "veut"] },
+            { "en": "They say it's a rumour.", "x": "Ils disent que c'est une rumeur.", "chips": ["ils", "disent", "que", "c'est", "une", "rumeur"] },
+            { "en": "He asks if we have finished.", "x": "Il demande si nous avons fini.", "chips": ["il", "demande", "si", "nous", "avons", "fini"] },
+            { "en": "She explains why she is late.", "x": "Elle explique pourquoi elle est en retard.", "chips": ["elle", "explique", "pourquoi", "elle", "est", "en", "retard"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "A friend or someone in your family has just phoned you. Tell someone else what they say, what they ask, and what they tell you to do.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "What they say: il dit que, elle dit que", "type": "regex", "pattern": "(?<!\\p{L})(?:dit|disent|explique|r[ée]pond|ajoute|raconte)\\s+qu", "flags": "iu" },
+                { "label": "What they ask: demande si, veut savoir", "type": "regex", "pattern": "demande\\s+(?:si|s['’]|o[ùu]|quand|pourquoi|comment|ce\\s+qu|combien|qui|quel)|veut\\s+savoir", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Ma sœur Lucy m'appelle de Londres. Elle dit qu'elle a trouvé un nouveau travail et qu'elle commence lundi. Elle demande si je peux venir la voir en avril, et elle veut savoir ce que je fais pour son anniversaire. Elle me dit de ne pas oublier son cadeau !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-06-l2",
+      "title": "French as friends speak it",
+      "canDo": "understand French as friends speak it, and write quand, quant à and qu'en correctly",
+      "intro": "Friends speak a looser French than the French people write. This lesson is for understanding it; in your own writing, use the forms in the Written column.",
+      "words": [
+        { "x": "familier / familière", "en": "informal, familiar" },
+        { "x": "le langage", "en": "language, a way of speaking" },
+        { "x": "une expression", "en": "an expression, a phrase" },
+        { "x": "courant / courante", "en": "everyday, common" },
+        { "x": "l'argot (m)", "en": "slang" },
+        { "x": "le verlan", "en": "back slang (syllables swapped)" },
+        { "x": "grossier / grossière", "en": "rude, crude" },
+        { "x": "un gros mot", "en": "a swear word" },
+        { "x": "vulgaire", "en": "vulgar, coarse" },
+        { "x": "une abréviation", "en": "an abbreviation" },
+        { "x": "du coup", "en": "so, as a result" },
+        { "x": "quant à", "en": "as for" },
+        { "x": "le tutoiement", "en": "saying tu" },
+        { "x": "un malentendu", "en": "a misunderstanding" },
+        { "x": "un copain d'enfance", "en": "a childhood friend" },
+        { "x": "râler", "en": "to grumble, to moan" },
+        { "x": "se fâcher avec", "en": "to fall out with" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Said and written" },
+        { "t": "table", "head": ["Said", "Written", "In English"], "rows": [
+          ["Moi, je trouve que c'est cher.", "Je trouve que c'est cher.", "I think it's expensive."],
+          ["Le film, je l'ai pas aimé.", "Je n'ai pas aimé le film.", "I didn't like the film."],
+          ["Ta sœur, elle vient ?", "Est-ce que ta sœur vient ?", "Is your sister coming?"],
+          ["Il est sympa, ton voisin.", "Ton voisin est sympa.", "Your neighbour's nice."],
+          ["C'est qui ?", "Qui est-ce ?", "Who is it?"],
+          ["Tu vas où ?", "Où vas-tu ?", "Where are you going?"],
+          ["Tu fais quoi ?", "Qu'est-ce que tu fais ?", "What are you doing?"]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "In speech, people put the person or thing first, or last, and name it again with a pronoun. Questions are made with the voice alone, and the question word often comes at the end. <i>On</i> is the spoken we: <i>on y va, on s'appelle</i>." },
+        { "t": "h", "text": "Small words" },
+        { "t": "list", "items": [
+          "<i>quoi</i>, at the end: you know, I mean: <i>C'est bizarre, quoi.</i>",
+          "<i>hein</i>: eh? right?: <i>Tu viens, hein ?</i>",
+          "<i>du coup</i>: so, as a result: <i>Il pleuvait, du coup on est restés.</i>",
+          "<i>bon, ben, bah</i>: well",
+          "<i>ouais</i>: yeah",
+          "<i>genre</i>: like",
+          "<i>un truc</i>: a thing; <i>un mec</i>: a guy; <i>une nana</i>: a girl, a woman",
+          "<i>bosser</i>: to work; <i>la bouffe</i>: food; <i>une bagnole</i>: a car"
+        ] },
+        { "t": "h", "text": "Sounds that drop" },
+        { "t": "table", "head": ["Heard", "Written"], "rows": [
+          ["je sais pas", "je ne sais pas"],
+          ["faut y aller", "il faut y aller"],
+          ["y a", "il y a"],
+          ["t'as", "tu as"],
+          ["chuis", "je suis"]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "quand, quant à, qu'en" },
+        { "t": "table", "head": ["Written", "Means", "Example", "In English"], "rows": [
+          ["quand", "when", "Quand est-ce qu'il arrive ?", "When is he arriving?"],
+          ["quant à", "as for", "Quant à moi, je reste.", "As for me, I'm staying."],
+          ["qu'en", "que + en", "Qu'en penses-tu ?", "What do you think of it?"]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "They sound the same. <i>Quant</i> is always followed by <i>à, au</i> or <i>aux</i>. <i>Qu'en</i> can be undone into <i>que ... en</i>: <i>Que penses-tu de ce livre ? Qu'en penses-tu ?</i>" },
+        { "t": "ex", "items": [
+          { "x": "Il a raison, ton frère.", "en": "Your brother's right." },
+          { "x": "Moi, je bosse samedi, du coup je viens pas.", "en": "I'm working on Saturday, so I'm not coming." },
+          { "x": "Ce truc, tu l'as acheté où ?", "en": "Where did you buy that thing?" },
+          { "x": "Ben, je sais pas, moi. C'est compliqué, quoi.", "en": "Well, I don't know. It's complicated, you know." },
+          { "x": "Il s'est fâché avec son copain d'enfance après un malentendu.", "en": "He fell out with his childhood friend after a misunderstanding." },
+          { "x": "Mon père râle quand mes amis disent des gros mots.", "en": "My father grumbles when my friends swear." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Quand à moi</i> is wrong: <i>Quant à moi.</i><br><i>Quant penses-tu ?</i> is wrong: <i>Qu'en penses-tu ?</i>" }
+      ],
+      "rules": [
+        "Said: Le film, je l'ai pas aimé. Written: Je n'ai pas aimé le film.",
+        "du coup = so; quoi, hein = you know, right?; un truc = a thing",
+        "Heard: je sais pas, y a, t'as. Written: je ne sais pas, il y a, tu as",
+        "quand = when; quant à = as for; qu'en = que + en: Qu'en penses-tu ?"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What does Karim think?", "x": "Moi, je trouve que Théo a eu raison.", "options": ["Théo was wrong.", "Théo was right.", "He doesn't know."], "answer": 1, "why": "Avoir raison = to be right." },
+            { "q": "What does your friend say about the film?", "x": "Le film ? Je l'ai pas aimé du tout.", "options": ["She liked it a lot.", "She hasn't seen it.", "She didn't like it at all."], "answer": 2, "why": "Je l'ai pas aimé = je ne l'ai pas aimé." },
+            { "q": "What happened?", "x": "Il pleuvait, du coup on est restés à la maison.", "options": ["They stayed at home because of the rain.", "They went out in the rain.", "It rained after they got home."], "answer": 0, "why": "Du coup = so, as a result." },
+            { "q": "What is your friend asking?", "x": "Tu fais quoi ce soir ?", "options": ["Why are you going out tonight?", "What are you doing tonight?", "What did you do last night?"], "answer": 1, "why": "Tu fais quoi ? = qu'est-ce que tu fais ?" },
+            { "q": "You're writing to the bank. Which do you write?", "options": ["Je sais pas quand je peux venir.", "Chais pas quand je peux venir.", "Je ne sais pas quand je peux venir."], "answer": 2, "why": "In writing, keep ne." },
+            { "q": "___ à moi, je n'ai rien dit.", "options": ["Quand", "Quant", "Qu'en"], "answer": 1, "why": "Quant à = as for." },
+            { "q": "Le livre ? ___ penses-tu ?", "options": ["Qu'en", "Quand", "Quant"], "answer": 0, "why": "Que ... en: what do you think of it?" },
+            { "q": "What does Samia say?", "x": "Il est sympa, ton copain.", "options": ["Is your friend nice?", "Your friend's late.", "Your friend's nice."], "answer": 2, "why": "Il est sympa, ton copain = ton copain est sympa." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "quand, quant or qu'en",
+          "help": "Write quand, quant or qu'en.",
+          "items": [
+            { "q": "___ est-ce que tu rentres ?", "x": "Quand", "en": "When are you coming home?", "why": "When: quand." },
+            { "q": "___ à Claire, elle n'a rien dit.", "x": "Quant", "en": "As for Claire, she didn't say anything.", "why": "As for: quant à." },
+            { "q": "Ce roman ? ___ pensez-vous ?", "x": "Qu'en", "en": "This novel? What do you think of it?", "why": "Que ... en: qu'en." },
+            { "q": "Je ne sais pas ___ il arrive.", "x": "quand", "en": "I don't know when he's arriving.", "why": "When: quand." },
+            { "q": "Ton frère vient. Et ___ à ta sœur ?", "x": "quant", "en": "Your brother is coming. And what about your sister?", "why": "As for: quant à." },
+            { "q": "La vidéo ? ___ dit ta mère ?", "x": "Qu'en", "en": "The video? What does your mother say about it?", "why": "Que ... en: qu'en." },
+            { "q": "Appelle-moi ___ tu es prêt.", "x": "quand", "en": "Call me when you're ready.", "why": "When: quand." },
+            { "q": "___ aux voisins, ils ne savent rien.", "x": "Quant", "en": "As for the neighbours, they don't know anything.", "why": "As for: quant aux." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "As for me, I prefer the train.", "x": "Quant à moi, je préfère le train.", "alts": ["Moi, je préfère le train."], "why": "Quant à = as for." },
+            { "en": "What do you think of it? (to a friend)", "x": "Qu'en penses-tu ?", "alts": ["Qu'est-ce que tu en penses ?", "Tu en penses quoi ?"], "why": "Que ... en: qu'en penses-tu ?" },
+            { "en": "I don't know. (in a letter)", "x": "Je ne sais pas.", "why": "In writing, keep ne." },
+            { "en": "There's a misunderstanding.", "x": "Il y a un malentendu.", "alts": ["C'est un malentendu."], "why": "Un malentendu = a misunderstanding." },
+            { "en": "He fell out with his childhood friend.", "x": "Il s'est fâché avec son copain d'enfance.", "alts": ["Il s'est fâché avec son ami d'enfance."], "why": "Se fâcher avec = to fall out with." },
+            { "en": "So we stayed at home.", "x": "Du coup, on est restés à la maison.", "alts": ["Du coup, nous sommes restés à la maison.", "Donc, nous sommes restés à la maison.", "Donc, on est restés à la maison.", "Alors, on est restés à la maison.", "Alors, nous sommes restés à la maison.", "Du coup, on est restées à la maison.", "Du coup, nous sommes restées à la maison.", "Donc, nous sommes restées à la maison.", "Du coup on est restés à la maison.", "Du coup, on est resté à la maison."], "why": "Du coup = so, in speech; donc in writing." },
+            { "en": "He's always grumbling.", "x": "Il râle tout le temps.", "alts": ["Il râle toujours."], "why": "Râler = to grumble." },
+            { "en": "Don't swear. (to a child)", "x": "Ne dis pas de gros mots.", "alts": ["Ne dis pas de gros mots !"], "why": "Un gros mot = a swear word; pas de after a negative." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "un truc", "en": "a thing" },
+            { "x": "un mec", "en": "a guy" },
+            { "x": "bosser", "en": "to work" },
+            { "x": "la bouffe", "en": "food" },
+            { "x": "une bagnole", "en": "a car" },
+            { "x": "du coup", "en": "so, as a result" },
+            { "x": "ouais", "en": "yeah" },
+            { "x": "râler", "en": "to grumble" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write a short message to a friend (tu) about a film or a programme you have seen: what you thought of it, what someone else thought, and ask your friend's opinion.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "quant à, or qu'en penses-tu", "type": "regex", "pattern": "quant\\s+(?:à|au|aux)|qu['’]en\\s+penses|tu\\s+en\\s+penses", "flags": "iu" },
+                { "label": "A question", "type": "question" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Salut Sam ! Hier soir, je suis allé voir « La Nuit des horloges » au cinéma. Moi, j'ai trouvé le film un peu long, mais les acteurs sont excellents. Quant à mon frère, il s'est endormi après vingt minutes ! Tu l'as vu ? Qu'en penses-tu ?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-06-l3",
+      "title": "Messages, gossip, social networks",
+      "canDo": "talk about social networks, get in touch with people, and pass on news and rumours",
+      "intro": "Words for social networks and messages, the verbs for getting in touch, and the phrases people use to pass on news and gossip.",
+      "words": [
+        { "x": "un réseau social / des réseaux sociaux", "en": "a social network" },
+        { "x": "un profil", "en": "a profile" },
+        { "x": "une publication", "en": "a post, a publication" },
+        { "x": "publier", "en": "to publish, to post" },
+        { "x": "mettre en ligne", "en": "to put online" },
+        { "x": "un abonné / une abonnée", "en": "a follower, a subscriber" },
+        { "x": "s'abonner à", "en": "to follow, to subscribe to" },
+        { "x": "une notification", "en": "a notification" },
+        { "x": "la vie privée", "en": "private life, privacy" },
+        { "x": "une vidéo", "en": "a video" },
+        { "x": "un internaute / une internaute", "en": "an internet user" },
+        { "x": "viral / virale (viraux)", "en": "viral" },
+        { "x": "contacter", "en": "to contact" },
+        { "x": "noter", "en": "to write down, to note" },
+        { "x": "une discussion", "en": "a discussion, a thread" },
+        { "x": "un auditeur / une auditrice", "en": "a listener" },
+        { "x": "une émission", "en": "a programme (radio, TV)" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Online" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["publier une vidéo", "to post a video"],
+          ["mettre une photo en ligne", "to put a photo online"],
+          ["s'abonner à un compte", "to follow an account"],
+          ["J'ai deux cents abonnés.", "I've got two hundred followers."],
+          ["La vidéo est devenue virale.", "The video went viral."],
+          ["J'ai reçu une notification.", "I got a notification."],
+          ["respecter la vie privée de quelqu'un", "to respect someone's privacy"]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "Getting in touch" },
+        { "t": "list", "items": [
+          "<i>contacter quelqu'un</i>, with no preposition: <i>Je l'ai contactée par mail.</i>",
+          "<i>téléphoner à quelqu'un</i>: <i>Je lui ai téléphoné hier.</i>",
+          "<i>s'appeler</i>: to be called, and also to call each other: <i>On s'appelle ce soir ?</i>",
+          "<i>noter</i>: to write down: <i>Note mon numéro.</i>",
+          "<i>se disputer avec quelqu'un</i>: to argue with someone",
+          "<i>crier</i>: to shout: <i>Ne crie pas !</i>"
+        ] },
+        { "t": "h", "text": "Passing on news" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Il paraît que Claire vend la boutique.", "Apparently Claire is selling the shop."],
+          ["On dit que ...", "People say that ..."],
+          ["D'après ce qu'on m'a dit, ...", "From what I've been told, ..."],
+          ["Selon Bruno, ...", "According to Bruno, ..."],
+          ["Certains disent que ..., d'autres pensent que ...", "Some say that ..., others think that ..."],
+          ["Ce n'est pas vrai. C'est une rumeur.", "It isn't true. It's a rumour."],
+          ["Qui t'a dit ça ?", "Who told you that?"],
+          ["Je n'en sais rien.", "I've no idea."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Il paraît que</i> and <i>on dit que</i> take the ordinary present, past or future, like <i>il dit que</i>." },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Imperfect", "Perfect"], "rows": [
+          ["contacter (to contact)", "je contacte, nous contactons", "je contactais", "j'ai contacté"],
+          ["crier (to shout)", "je crie, nous crions", "je criais, nous criions", "j'ai crié"],
+          ["noter (to write down)", "je note, nous notons", "je notais", "j'ai noté"],
+          ["téléphoner à (to phone)", "je téléphone, nous téléphonons", "je téléphonais", "j'ai téléphoné"],
+          ["s'appeler (to be called; to call each other)", "je m'appelle, nous nous appelons", "je m'appelais", "je me suis appelé(e)"],
+          ["se disputer (to argue)", "je me dispute, nous nous disputons", "je me disputais", "je me suis disputé(e)"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Crier</i> has two <i>i</i> in <i>nous criions, vous criiez</i>: the stem <i>cri</i> + the endings <i>-ions, -iez</i>. <i>S'appeler</i> doubles the <i>l</i> before a silent <i>e</i>: <i>je m'appelle, ils s'appellent</i>, but <i>nous nous appelons</i>." },
+        { "t": "ex", "items": [
+          { "x": "Théo a mis une vidéo en ligne, et elle est devenue virale en deux jours.", "en": "Théo put a video online, and it went viral in two days." },
+          { "x": "Je me suis abonnée au compte de la librairie.", "en": "I've followed the bookshop's account." },
+          { "x": "Une auditrice a contacté l'émission pour poser une question.", "en": "A listener contacted the programme to ask a question." },
+          { "x": "Il paraît que le nouveau voisin est journaliste.", "en": "Apparently the new neighbour is a journalist." },
+          { "x": "Sur ce forum, la discussion dure depuis trois jours.", "en": "On this forum the thread has been going on for three days." },
+          { "x": "Ne publie pas cette photo : c'est ma vie privée.", "en": "Don't post that photo: it's my private life." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Contacter à quelqu'un</i> is wrong: <i>contacter quelqu'un.</i><br><i>Téléphoner quelqu'un</i> is wrong: <i>téléphoner à quelqu'un.</i>" }
+      ],
+      "rules": [
+        "contacter quelqu'un (je l'ai contactée); téléphoner à quelqu'un (je lui ai téléphoné)",
+        "il paraît que, on dit que + the ordinary tenses",
+        "nous criions, vous criiez; ils s'appellent, nous nous appelons",
+        "publier, mettre en ligne, s'abonner à, un abonné"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What has Théo done?", "x": "Théo a publié une vidéo de la librairie.", "options": ["He watched a video about bookshops.", "He posted a video of the bookshop.", "He sold a video to the bookshop."], "answer": 1, "why": "Publier = to post." },
+            { "q": "What has Bruno heard?", "x": "Il paraît que la boulangerie va fermer.", "options": ["That the baker's is going to close", "That the baker's is open on Sundays", "That the baker is ill"], "answer": 0, "why": "Il paraît que = apparently, people say." },
+            { "q": "What does Samia suggest?", "x": "On s'appelle ce soir ?", "options": ["Shall we go out tonight?", "What's your name?", "Shall we call each other tonight?"], "answer": 2, "why": "S'appeler = to call each other." },
+            { "q": "Je ___ ai téléphoné hier.", "options": ["l'", "lui", "la"], "answer": 1, "why": "Téléphoner à quelqu'un: lui." },
+            { "q": "Ta sœur ? Je ___ ai contactée par mail.", "options": ["lui", "leur", "l'"], "answer": 2, "why": "Contacter quelqu'un: l', and contactée agrees." },
+            { "q": "Pendant le match, nous ___ très fort. (crier, imperfect)", "options": ["crions", "criions", "criyons"], "answer": 1, "why": "Cri + ions: criions." },
+            { "q": "What does Claire mean?", "x": "Je n'en sais rien.", "options": ["I've no idea.", "I know it well.", "I don't want to know."], "answer": 0, "why": "Je n'en sais rien = I don't know anything about it." },
+            { "q": "Someone tells you a rumour. You want to know where it comes from. What do you say?", "options": ["Qui ça t'a dit ?", "Qui t'a dit ça ?", "Qui a dit ça à toi ?"], "answer": 1, "why": "Qui t'a dit ça ? = who told you that?" }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Online and on the phone",
+          "help": "One or two words in each gap.",
+          "items": [
+            { "q": "Je vais ___ ce message sur le forum. (to post)", "x": "publier", "en": "I'm going to post this message on the forum.", "why": "Publier = to post." },
+            { "q": "Tu peux ___ mon adresse ? (write down)", "x": "noter", "en": "Can you write down my address?", "why": "Noter = to write down." },
+            { "q": "Elle a téléphoné ___ son frère.", "x": "à", "en": "She phoned her brother.", "why": "Téléphoner à quelqu'un." },
+            { "q": "Je ___ suis abonné à son compte.", "x": "me", "en": "I've followed his account.", "why": "S'abonner: je me suis abonné." },
+            { "q": "Cette vidéo est devenue ___ en deux jours. (viral)", "x": "virale", "en": "This video went viral in two days.", "why": "Vidéo is feminine: virale." },
+            { "q": "Il paraît ___ Lucien a lu tout le roman.", "x": "que", "en": "Apparently Lucien has read the whole novel.", "why": "Il paraît que." },
+            { "q": "Nous nous ___ tous les dimanches. (s'appeler, present)", "x": "appelons", "en": "We call each other every Sunday.", "why": "One l before a sounded ending: appelons." },
+            { "q": "Ils ___ à cause de la vidéo. (se disputer, perfect)", "x": "se sont disputés", "en": "They argued because of the video.", "why": "Reflexive verbs take être; disputés agrees." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Apparently the bookshop is going to close.", "x": "Il paraît que la librairie va fermer.", "alts": ["On dit que la librairie va fermer."], "why": "Il paraît que = apparently." },
+            { "en": "I phoned her yesterday.", "x": "Je lui ai téléphoné hier.", "alts": ["Hier, je lui ai téléphoné.", "Je l'ai appelée hier.", "Hier, je l'ai appelée."], "why": "Téléphoner à: lui." },
+            { "en": "We contacted the journalist by email.", "x": "Nous avons contacté le journaliste par mail.", "alts": ["On a contacté le journaliste par mail.", "Nous avons contacté la journaliste par mail.", "On a contacté la journaliste par mail.", "Nous avons contacté le journaliste par e-mail.", "Nous avons contacté le journaliste par courriel.", "On a contacté le journaliste par e-mail."], "why": "Contacter quelqu'un, with no preposition." },
+            { "en": "Shall we call each other tomorrow? (to a friend)", "x": "On s'appelle demain ?", "alts": ["On s'appelle demain ?", "Est-ce qu'on s'appelle demain ?"], "why": "S'appeler = to call each other." },
+            { "en": "Who told you that? (to a friend)", "x": "Qui t'a dit ça ?", "alts": ["Qui t'a dit cela ?", "Qui est-ce qui t'a dit ça ?"], "why": "Qui t'a dit ça ?" },
+            { "en": "She has five hundred followers.", "x": "Elle a cinq cents abonnés.", "alts": ["Elle a 500 abonnés."], "why": "Cinq cents, with s." },
+            { "en": "Don't post that photo! (to a friend)", "x": "Ne publie pas cette photo !", "alts": ["Ne mets pas cette photo en ligne !", "Ne publie pas cette photo.", "Ne mets pas cette photo en ligne."], "why": "Publier, mettre en ligne." },
+            { "en": "We were shouting in the street.", "x": "Nous criions dans la rue.", "alts": ["On criait dans la rue."], "why": "Cri + ions: criions." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line. Every line is written French. These points come from A2 and the units before.",
+          "items": [
+            { "bad": "Je lui le dirai demain.", "x": "Je le lui dirai demain.", "en": "I'll tell him tomorrow.", "why": "Le before lui." },
+            { "bad": "Ce problème ? Je pense à lui tous les jours.", "x": "Ce problème ? J'y pense tous les jours.", "alts": ["Ce problème, j'y pense tous les jours."], "en": "That problem? I think about it every day.", "why": "Penser à + a thing: y." },
+            { "bad": "Son frère ? Elle y pense souvent.", "x": "Son frère ? Elle pense souvent à lui.", "alts": ["Son frère, elle pense souvent à lui."], "en": "Her brother? She often thinks about him.", "why": "Penser à + a person: à lui." },
+            { "bad": "Si j'aurais le temps, je t'aiderais.", "x": "Si j'avais le temps, je t'aiderais.", "en": "If I had the time, I'd help you.", "why": "Si + imperfect, never the conditional." },
+            { "bad": "Je sais pas pourquoi elle est partie.", "x": "Je ne sais pas pourquoi elle est partie.", "en": "I don't know why she left.", "why": "In writing, keep ne." },
+            { "bad": "On sont partis à huit heures.", "x": "On est partis à huit heures.", "alts": ["On est parti à huit heures.", "On est parties à huit heures."], "en": "We left at eight.", "why": "On takes the il form: on est." },
+            { "bad": "Je t'écrirai quand je suis à Lyon la semaine prochaine.", "x": "Je t'écrirai quand je serai à Lyon la semaine prochaine.", "en": "I'll write to you when I'm in Lyon next week.", "why": "Quand + future for future time." },
+            { "bad": "Ton vélo ? J'y ai besoin ce soir.", "x": "Ton vélo ? J'en ai besoin ce soir.", "alts": ["Ton vélo, j'en ai besoin ce soir."], "en": "Your bike? I need it tonight.", "why": "Avoir besoin de: en." },
+            { "bad": "Les clés ? Je les ai données à lui.", "x": "Les clés ? Je les lui ai données.", "alts": ["Les clés, je les lui ai données."], "en": "The keys? I gave them to him.", "why": "Both pronouns before the helper: les lui." },
+            { "bad": "Ne le me dis pas !", "x": "Ne me le dis pas !", "en": "Don't tell me!", "why": "Me before le." },
+            { "bad": "Si elle viendrait, je serais content.", "x": "Si elle venait, je serais content.", "alts": ["Si elle venait, je serais contente."], "en": "If she came, I'd be happy.", "why": "Si + imperfect, never the conditional." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write a short post for a social network: pass on a piece of news you have heard about your street or your town, say who told you, and ask your followers what they think.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "il paraît que, on dit que, selon, d'après", "type": "regex", "pattern": "il\\s+para[iî]t\\s+qu|on\\s+dit\\s+qu|(?<!\\p{L})selon(?!\\p{L})|d['’]apr[èe]s", "flags": "iu" },
+                { "label": "A question", "type": "question" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Il paraît que le vieux cinéma de ma rue va rouvrir en mars ! Selon mon voisin, qui connaît le propriétaire, il y aura aussi un petit café. Je ne sais pas si c'est vrai. Quelqu'un en sait plus ? Qu'en pensez-vous ?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-06-story",
+      "title": "La vidéo",
+      "band": "B1",
+      "recap": "The neighbours have helped the bookshop, and Théo has put a box for it on the counter. Leïla recognised Rachid in the novel, and between its pages she found a letter of 1981 from a publisher in Lyon.",
+      "cast": [
+        ["Nina", "works in the bookshop"],
+        ["Karim", "history teacher, Nina's friend"],
+        ["Samia", "Nina's flatmate"],
+        ["Henri Brun", "a publisher in Lyon, who wrote a letter in 1981"],
+        ["Théo", "Claire's son, 15"],
+        ["Claire", "owns the bookshop"],
+        ["Julien Roy", "a journalist at the local radio"]
+      ],
+      "paras": [
+        [
+          { "x": "Le soir même, dans la cuisine, Nina lit la lettre à Karim et à Samia.", "en": "That same evening, in the kitchen, Nina reads the letter to Karim and Samia." },
+          { "x": "« Lyon, le 4 mai 1981. Chère Madame, j'ai lu votre roman avec un très grand plaisir. Je n'ai rien reçu de meilleur cette année.", "en": "\"Lyon, 4 May 1981. Dear Madam, I have read your novel with very great pleasure. I have received nothing better this year." },
+          { "x": "Mais je ne peux pas publier un roman sans sa fin. Envoyez-moi le dernier chapitre : je l'attendrai.", "en": "But I cannot publish a novel without its ending. Send me the last chapter: I shall wait for it." },
+          { "x": "Veuillez croire, chère Madame, à mes sentiments les meilleurs. Henri Brun »", "en": "Yours sincerely, Henri Brun\"" },
+          { "x": "Il n'y a pas de nom, pas d'adresse : seulement « Chère Madame ».", "en": "There is no name, no address: only \"Dear Madam\"." },
+          { "x": "Karim dit qu'un éditeur qui écrivait ça en 1981 est sûrement mort aujourd'hui.", "en": "Karim says that a publisher who wrote that in 1981 is surely dead today." },
+          { "x": "Nina répond qu'il n'est peut-être pas mort, et elle note son nom dans son carnet.", "en": "Nina answers that perhaps he isn't, and she writes his name down in her notebook." }
+        ],
+        [
+          { "x": "Pendant ce temps, Théo a fait quelque chose sans demander à personne.", "en": "Meanwhile, Théo has done something without asking anyone." },
+          { "x": "Le vendredi soir, il a mis une vidéo en ligne sur un réseau social : la librairie, sa mère au comptoir, les voisins qui repeignent la salle, et quelques mots.", "en": "On Friday evening he put a video online on a social network: the bookshop, his mother at the counter, the neighbours repainting the room, and a few words." },
+          { "x": "« Elle a jusqu'au 1er avril. Aidez-la. »", "en": "\"She has until 1 April. Help her.\"" },
+          { "x": "Le dimanche, des milliers de personnes l'ont déjà vue.", "en": "By Sunday, thousands of people have already seen it." }
+        ],
+        [
+          { "x": "Claire est furieuse. Dans la cuisine, elle crie à Théo qu'il n'avait pas le droit, que la librairie n'est pas une œuvre de charité, qu'elle n'est pas une vidéo.", "en": "Claire is furious. In the kitchen she shouts at Théo that he had no right, that the bookshop isn't a charity, that she isn't a video." },
+          { "x": "Tu ne demandes jamais rien à personne ! Jamais !", "en": "You never ask anybody for anything! Never!", "s": "Théo" },
+          { "x": "Ils se disputent pendant une heure. Dans le couloir, Nina ne sait pas où se mettre.", "en": "They argue for an hour. In the corridor, Nina doesn't know where to put herself." }
+        ],
+        [
+          { "x": "Le soir, Claire lit les commentaires, un par un.", "en": "In the evening Claire reads the comments, one by one." },
+          { "x": "Certains disent que les librairies sont finies et que tout le monde achète sur internet.", "en": "Some say that bookshops are finished and that everyone buys on the internet." },
+          { "x": "La plupart demandent comment ils peuvent aider.", "en": "Most ask how they can help." },
+          { "x": "Une femme écrit qu'elle a acheté son premier livre dans cette librairie, à dix ans.", "en": "A woman writes that she bought her first book in this bookshop, at the age of ten." },
+          { "x": "Claire ne dit rien pendant longtemps. Puis elle demande à Théo comment on répond à un commentaire.", "en": "Claire says nothing for a long time. Then she asks Théo how you answer a comment." }
+        ],
+        [
+          { "x": "Le lundi, Nina cherche « Henri Brun » sur internet.", "en": "On Monday Nina looks up \"Henri Brun\" on the internet." },
+          { "x": "Sa maison d'édition a fermé il y a longtemps.", "en": "His publishing house closed a long time ago." },
+          { "x": "Mais d'après un article de journal récent, un Henri Brun de quatre-vingt-six ans habite à Lyon, à la Croix-Rousse.", "en": "But according to a recent newspaper article, an Henri Brun aged eighty-six lives in Lyon, in the Croix-Rousse." }
+        ],
+        [
+          { "x": "L'après-midi, le téléphone de la librairie sonne. Nina décroche.", "en": "In the afternoon the bookshop's phone rings. Nina answers." },
+          { "x": "Bonjour. Je m'appelle Julien Roy, je suis journaliste à la radio locale. J'ai vu la vidéo.", "en": "Hello. My name is Julien Roy, I'm a journalist at the local radio. I've seen the video.", "s": "Julien" },
+          { "x": "Est-ce que Madame Marchand accepterait de venir parler à l'antenne jeudi ?", "en": "Would Madame Marchand agree to come and talk on air on Thursday?", "s": "Julien" },
+          { "x": "Nina regarde Claire. Claire fait non de la tête.", "en": "Nina looks at Claire. Claire shakes her head." }
+        ]
+      ],
+      "gloss": [
+        { "x": "le soir même", "en": "that same evening" },
+        { "x": "Veuillez croire à mes sentiments les meilleurs.", "en": "a formal way to end a letter: Yours sincerely" },
+        { "x": "sûrement", "en": "surely, very probably" },
+        { "x": "pendant ce temps", "en": "meanwhile" },
+        { "x": "des milliers de", "en": "thousands of" },
+        { "x": "furieux / furieuse", "en": "furious" },
+        { "x": "une œuvre de charité", "en": "a charity" },
+        { "x": "le couloir", "en": "the corridor" },
+        { "x": "ne pas savoir où se mettre", "en": "not to know where to put yourself" },
+        { "x": "la plupart", "en": "most (people)" },
+        { "x": "une maison d'édition", "en": "a publishing house" },
+        { "x": "accepterait de", "en": "would agree to" },
+        { "x": "à l'antenne", "en": "on air" },
+        { "x": "faire non de la tête", "en": "to shake your head" }
+      ],
+      "questions": [
+        { "q": "What does Henri Brun ask for in his letter?", "options": ["The author's name", "Money for the book", "The last chapter"], "answer": 2 },
+        { "q": "What does Karim think about Henri Brun?", "options": ["He is surely dead now.", "He still works in Lyon.", "He wrote the novel."], "answer": 0 },
+        { "q": "What did Théo do without asking anyone?", "options": ["He wrote to Henri Brun.", "He put a video of the bookshop online.", "He called the radio."], "answer": 1 },
+        { "q": "Why is Claire furious?", "options": ["Nobody has seen the video.", "Théo didn't ask her before showing her shop and her face to thousands of people.", "Théo has lost his money."], "answer": 1 },
+        { "q": "What does Théo say about his mother?", "options": ["She never asks anybody for anything.", "She shouts too much.", "She works too much."], "answer": 0 },
+        { "q": "What do most of the comments ask?", "options": ["Why the shop is closing", "How they can help", "Where the shop is"], "answer": 1 },
+        { "q": "What does Claire ask Théo in the end?", "options": ["To delete the video", "How you answer a comment", "To call the radio"], "answer": 1 },
+        { "q": "What does Julien Roy want Claire to do on Thursday? Answer in French.", "accept": ["parler à l'antenne", "venir parler à l'antenne", "parler à la radio", "venir parler à la radio", "venir à la radio", "Il veut qu'elle parle à la radio.", "Venir parler à l'antenne jeudi.", "parler à la radio jeudi"] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-06-t1",
+      "title": "Sous la vidéo",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Lucie : Trop bien, cette vidéo ! Je partage.", "en": "Lucie: This video's great! I'm sharing it." }
+        ],
+        [
+          { "x": "Paul : On peut aider comment ? Il y a une cagnotte ?", "en": "Paul: How can we help? Is there a kitty?" }
+        ],
+        [
+          { "x": "Mehdi : Les librairies, c'est fini. Moi, j'achète tout sur internet, c'est moins cher.", "en": "Mehdi: Bookshops are finished. Me, I buy everything on the internet, it's cheaper." }
+        ],
+        [
+          { "x": "Chloé : J'ai acheté mon premier livre dans cette librairie, à dix ans. C'était « Le Petit Prince ». Je l'ai encore. Merci, Madame Marchand.", "en": "Chloé: I bought my first book in this bookshop, when I was ten. It was \"The Little Prince\". I've still got it. Thank you, Madame Marchand." }
+        ],
+        [
+          { "x": "Bastien : Mehdi, sur internet, personne ne te conseille un livre. Ici, on te demande ce que tu aimes.", "en": "Bastien: Mehdi, on the internet nobody recommends you a book. Here they ask you what you like." }
+        ],
+        [
+          { "x": "Martine : Il paraît que tout l'immeuble est à vendre. C'est vrai ?", "en": "Martine: Apparently the whole building is for sale. Is it true?" }
+        ],
+        [
+          { "x": "Jules : Si chaque lecteur donnait dix euros, la librairie serait sauvée en une semaine.", "en": "Jules: If every reader gave ten euros, the bookshop would be saved in a week." }
+        ],
+        [
+          { "x": "Karine : Moi, je trouve ça un peu triste, quoi. Une librairie qui demande de l'argent...", "en": "Karine: Me, I find it a bit sad, you know. A bookshop asking for money..." }
+        ],
+        [
+          { "x": "Hugo : Karine, elle ne demande rien ! C'est son fils qui a fait la vidéo.", "en": "Hugo: Karine, she isn't asking for anything! It's her son who made the video." }
+        ],
+        [
+          { "x": "Sandrine : Je suis professeure dans un collège à Planoise. Mes élèves ont vu la vidéo en classe, et ils demandent comment ils peuvent vous aider.", "en": "Sandrine: I'm a teacher at a secondary school in Planoise. My pupils saw the video in class, and they're asking how they can help you." }
+        ],
+        [
+          { "x": "Robert : Je ne lis pas beaucoup, mais j'aime bien passer devant cette vitrine. Du coup, samedi, je vais acheter un livre.", "en": "Robert: I don't read much, but I like walking past that window. So on Saturday I'm going to buy a book." }
+        ],
+        [
+          { "x": "Le Temps de lire : Merci à tous. Je ne sais pas encore quoi dire. Mon fils ne m'a pas demandé mon avis, mais vous êtes nombreux à vouloir aider, et ça me touche beaucoup. La porte est ouverte : venez nous voir. Claire", "en": "Le Temps de lire: Thank you, everyone. I don't know what to say yet. My son didn't ask my opinion, but many of you want to help, and that touches me very much. The door is open: come and see us. Claire" }
+        ]
+      ],
+      "gloss": [
+        { "x": "trop bien", "en": "great (spoken)" },
+        { "x": "conseiller", "en": "to recommend, to advise" },
+        { "x": "sauvé / sauvée", "en": "saved" },
+        { "x": "être nombreux à", "en": "to be many who" },
+        { "x": "toucher", "en": "to touch, to move" }
+      ],
+      "questions": [
+        { "q": "What does Paul want to know?", "options": ["How he can help", "Where the shop is", "Who made the video"], "answer": 0 },
+        { "q": "Why does Mehdi buy his books on the internet?", "options": ["It's quicker.", "It's cheaper.", "There's no bookshop near him."], "answer": 1 },
+        { "q": "What does Bastien say to Mehdi?", "options": ["The internet is cheaper.", "In the bookshop they ask what you like.", "He should give ten euros."], "answer": 1 },
+        { "q": "What has Martine heard?", "options": ["The bookshop has closed.", "The whole building is for sale.", "Claire is ill."], "answer": 1 },
+        { "q": "What does Hugo answer Karine?", "options": ["Claire isn't asking for anything: her son made the video.", "Bookshops really are finished.", "Claire should ask the bank."], "answer": 0 },
+        { "q": "What will Robert do on Saturday?", "options": ["Give ten euros", "Buy a book", "Share the video"], "answer": 1 },
+        { "q": "What does Claire say about her son?", "options": ["He was right to make the video.", "He will answer the comments.", "He didn't ask her opinion."], "answer": 2 },
+        { "q": "What was Chloé's first book? Answer in French.", "accept": ["Le Petit Prince", "« Le Petit Prince »", "C'était Le Petit Prince.", "C'était « Le Petit Prince ».", "le petit prince"] }
+      ]
+    },
+    {
+      "id": "b1-06-t2",
+      "title": "Nos enfants et les écrans",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Dans la famille Lambert, à Dijon, il y a quatre téléphones, deux ordinateurs et une règle : pas d'écran à table.", "en": "In the Lambert family, in Dijon, there are four phones, two computers and one rule: no screens at the table." },
+          { "x": "Nous avons posé les mêmes questions aux parents et aux enfants.", "en": "We asked the parents and the children the same questions." }
+        ],
+        [
+          { "x": "Valérie, 44 ans, infirmière : « Je demande toujours à mes enfants ce qu'ils font en ligne et avec qui ils parlent.", "en": "Valérie, 44, a nurse: \"I always ask my children what they do online and who they talk to." },
+          { "x": "Je ne lis pas leurs messages, mais je veux savoir s'ils connaissent les gens qui les contactent. »", "en": "I don't read their messages, but I want to know whether they know the people who contact them.\"" }
+        ],
+        [
+          { "x": "Thomas, 46 ans, son mari : « Moi, je leur dis de ne jamais publier une photo de quelqu'un sans lui demander.", "en": "Thomas, 46, her husband: \"I tell them never to post a photo of someone without asking them." },
+          { "x": "Et je leur demande d'éteindre leur téléphone à dix heures du soir. Ce n'est pas toujours facile. »", "en": "And I ask them to switch their phones off at ten at night. It isn't always easy.\"" }
+        ],
+        [
+          { "x": "Léna, 16 ans : « Mes parents ne comprennent pas ce qui est important pour moi.", "en": "Léna, 16: \"My parents don't understand what's important to me." },
+          { "x": "Ma mère me demande avec qui je parle, mais elle ne se demande jamais si j'ai envie de le lui dire !", "en": "My mother asks me who I'm talking to, but she never wonders whether I want to tell her!" },
+          { "x": "J'ai trois cents abonnés, et je fais attention à ma vie privée : je ne publie jamais l'adresse de notre maison. »", "en": "I've got three hundred followers, and I'm careful about my privacy: I never post our address.\"" }
+        ],
+        [
+          { "x": "Noé, 12 ans : « Moi, je n'ai pas encore de réseau social. Mon père dit que je suis trop jeune.", "en": "Noé, 12: \"I'm not on any social network yet. My father says I'm too young." },
+          { "x": "Mais tous mes copains en ont un ! Je me demande ce qu'il va dire pour mes treize ans. »", "en": "But all my friends have one! I wonder what he'll say for my thirteenth birthday.\"" }
+        ],
+        [
+          { "x": "Et la règle du dîner ? Toute la famille dit qu'elle est bonne.", "en": "And the dinner rule? The whole family says it's a good one." },
+          { "x": "Mais Léna ajoute, avec un sourire, que son père est souvent le premier à regarder son téléphone à table.", "en": "But Léna adds, with a smile, that her father is often the first to look at his phone at the table." }
+        ]
+      ],
+      "gloss": [
+        { "x": "faire attention à", "en": "to be careful about" },
+        { "x": "le premier à (+ inf)", "en": "the first to" }
+      ],
+      "questions": [
+        { "q": "What is the family rule?", "options": ["No phones after ten", "No screens at the table", "No social networks before sixteen"], "answer": 1 },
+        { "q": "What does Valérie want to know?", "options": ["What her children's messages say", "How many followers they have", "Whether her children know the people who contact them"], "answer": 2 },
+        { "q": "What does Thomas tell his children never to do?", "options": ["Post a photo of someone without asking them", "Talk to strangers", "Use a computer"], "answer": 0 },
+        { "q": "What is Léna's complaint about her mother?", "options": ["She reads her messages.", "She never wonders whether Léna wants to tell her.", "She has taken her phone."], "answer": 1 },
+        { "q": "What does Léna never post?", "options": ["Photos of herself", "Her family's address", "Videos"], "answer": 1 },
+        { "q": "Why isn't Noé on any social network?", "options": ["He isn't interested.", "His friends aren't on them.", "His father says he's too young."], "answer": 2 },
+        { "q": "According to Léna, who is often the first to look at his phone at the table? Answer in French.", "accept": ["son père", "Son père.", "le père", "Thomas", "C'est son père.", "C'est Thomas.", "son papa", "mon père"] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-06-h1",
+      "title": "Au café",
+      "band": "B1",
+      "kind": "conversation",
+      "speakersNote": "Samia and Karim, two friends, at a café in Battant.",
+      "paras": [
+        [
+          { "x": "T'as vu la vidéo de Théo ?", "en": "Have you seen Théo's video?", "s": "Samia" },
+          { "x": "Ouais, tout le monde l'a vue. Mes élèves l'ont partagée en classe, du coup tout le lycée est au courant.", "en": "Yeah, everyone's seen it. My pupils shared it in class, so the whole school knows.", "s": "Karim" },
+          { "x": "Et toi, t'en penses quoi ?", "en": "And you, what do you think of it?", "s": "Samia" },
+          { "x": "Moi, je trouve qu'il a eu raison, ce gamin. Sans lui, personne savait rien.", "en": "I think he was right, that kid. Without him nobody knew anything.", "s": "Karim" },
+          { "x": "Et maintenant, y a des gens qui veulent donner de l'argent.", "en": "And now there are people who want to give money.", "s": "Karim" }
+        ],
+        [
+          { "x": "Bah, moi, je suis pas d'accord. C'est pas à un gamin de quinze ans de décider ça.", "en": "Well, I don't agree. It's not up to a fifteen-year-old kid to decide that.", "s": "Samia" },
+          { "x": "Claire, elle était furieuse, hein. D'après Nina, ils ont crié pendant une heure.", "en": "Claire was furious, you know. According to Nina, they shouted for an hour.", "s": "Samia" },
+          { "x": "Je la comprends, Claire. Elle aime pas demander de l'aide, quoi. Elle a toujours tout fait toute seule.", "en": "I understand Claire. She doesn't like asking for help, you know. She's always done everything on her own.", "s": "Karim" },
+          { "x": "Justement. Et là, des milliers de gens voient sa tête au comptoir.", "en": "Exactly. And now thousands of people can see her face at the counter.", "s": "Samia" }
+        ],
+        [
+          { "x": "Ma grand-mère l'a vue aussi, la vidéo, sur la tablette d'une infirmière.", "en": "My grandmother saw it too, the video, on a nurse's tablet.", "s": "Samia" },
+          { "x": "Ah bon ? Et elle dit quoi ?", "en": "Oh really? And what does she say?", "s": "Karim" },
+          { "x": "Elle dit que Théo, c'est Lucien à quinze ans. Même tête, même caractère.", "en": "She says Théo is Lucien at fifteen. Same face, same character.", "s": "Samia" },
+          { "x": "C'est pas faux, ça.", "en": "That's not wrong.", "s": "Karim" }
+        ],
+        [
+          { "x": "Bon, et toi, à la place de Théo, tu ferais quoi ?", "en": "Well, and you, in Théo's place, what would you do?", "s": "Samia" },
+          { "x": "Moi ? Pareil. Mais je demanderais à ma mère avant, évidemment.", "en": "Me? The same. But I'd ask my mother first, obviously.", "s": "Karim" },
+          { "x": "Menteur !", "en": "Liar!", "s": "Samia" },
+          { "x": "Bon, d'accord. Je ferais exactement comme lui.", "en": "OK, fine. I'd do exactly what he did.", "s": "Karim" }
+        ]
+      ],
+      "gloss": [
+        { "x": "être au courant", "en": "to know (about something)" },
+        { "x": "un gamin / une gamine", "en": "a kid (spoken)" },
+        { "x": "personne savait rien", "en": "said for: personne ne savait rien" },
+        { "x": "c'est pas à ... de", "en": "it isn't up to ... to" },
+        { "x": "justement", "en": "exactly, that's just it" },
+        { "x": "la tête", "en": "the head; here, the face" },
+        { "x": "une tablette", "en": "a tablet (computer)" },
+        { "x": "pareil", "en": "the same" }
+      ],
+      "questions": [
+        { "q": "How does the whole school know about the video?", "options": ["Karim showed it in class.", "His pupils shared it in class.", "It was on the radio."], "answer": 1 },
+        { "q": "What does Karim think of the video?", "options": ["Théo was right to make it.", "It was a bad idea.", "It's too long."], "answer": 0 },
+        { "q": "What does Samia think?", "options": ["Claire should have made it herself.", "It wasn't for a fifteen-year-old to decide.", "Nobody will give money."], "answer": 1 },
+        { "q": "Why does Karim understand Claire's anger?", "options": ["She hates the internet.", "Théo was rude to her.", "She doesn't like asking for help."], "answer": 2 },
+        { "q": "Where did Leïla see the video?", "options": ["On a nurse's tablet", "On television", "On Samia's phone"], "answer": 0 },
+        { "q": "What does Leïla think of Théo?", "options": ["He should apologise to his mother.", "He is like Lucien at his age.", "He is too young to be on the internet."], "answer": 1 },
+        { "q": "In the end, what would Karim really do in Théo's place?", "options": ["He would ask his mother first.", "He would do nothing.", "Exactly what Théo did, without asking"], "answer": 2 },
+        { "q": "What does Samia call Karim when he says he'd ask his mother first? Answer in French.", "accept": ["menteur", "Menteur !", "un menteur", "Elle l'appelle menteur.", "Menteur."] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-06-d1",
+      "title": "The quarrel",
+      "lines": [
+        { "x": "Karim dit qu'un éditeur qui écrivait ça en 1981 est sûrement mort aujourd'hui.", "en": "Karim says that a publisher who wrote that in 1981 is surely dead today." },
+        { "x": "Nina répond qu'il n'est peut-être pas mort.", "en": "Nina answers that perhaps he isn't." },
+        { "x": "Claire crie à Théo qu'il n'avait pas le droit.", "en": "Claire shouts at Théo that he had no right." },
+        { "x": "Théo répond qu'elle ne demande jamais rien à personne.", "en": "Théo answers that she never asks anybody for anything." },
+        { "x": "Dans le couloir, Nina ne sait pas où se mettre.", "en": "In the corridor, Nina doesn't know where to put herself." },
+        { "x": "Certains disent que les librairies sont finies.", "en": "Some say that bookshops are finished." },
+        { "x": "Une femme écrit qu'elle a acheté son premier livre dans cette librairie.", "en": "A woman writes that she bought her first book in this bookshop." },
+        { "x": "Claire demande à Théo comment on répond à un commentaire.", "en": "Claire asks Théo how you answer a comment." },
+        { "x": "Quant à Henri Brun, il habite peut-être à Lyon.", "en": "As for Henri Brun, perhaps he lives in Lyon." },
+        { "x": "Le journaliste demande si Madame Marchand peut venir jeudi.", "en": "The journalist asks whether Madame Marchand can come on Thursday." },
+        { "x": "Qu'en pense Claire ? Elle fait non de la tête.", "en": "What does Claire think of it? She shakes her head." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-06-tr1",
+      "title": "Nina writes to her mother",
+      "intro": "Nina writes to her mother in Leeds (tu). To put online: mettre en ligne. Thousands of: des milliers de.",
+      "lines": [
+        { "en": "Mum, you won't believe it: Théo has put a video of the bookshop online.", "x": "Maman, tu ne vas pas me croire : Théo a mis une vidéo de la librairie en ligne.", "alts": ["Maman, tu ne vas pas me croire : Théo a mis en ligne une vidéo de la librairie.", "Maman, tu ne vas pas me croire : Théo a publié une vidéo de la librairie.", "Maman, tu ne me croiras pas : Théo a mis une vidéo de la librairie en ligne.", "Maman, tu ne vas pas le croire : Théo a mis une vidéo de la librairie en ligne."] },
+        { "en": "Claire says he had no right.", "x": "Claire dit qu'il n'avait pas le droit.", "alts": ["Claire dit qu'il n'en avait pas le droit."] },
+        { "en": "Théo says his mother never asks anyone for anything.", "x": "Théo dit que sa mère ne demande jamais rien à personne.", "alts": ["Théo dit que sa mère ne demande jamais rien à qui que ce soit."] },
+        { "en": "Thousands of people have seen it, and many ask how they can help.", "x": "Des milliers de personnes l'ont vue, et beaucoup demandent comment ils peuvent aider.", "alts": ["Des milliers de personnes l'ont vue, et beaucoup demandent comment elles peuvent aider.", "Des milliers de personnes l'ont vue et beaucoup demandent comment ils peuvent aider.", "Des milliers de gens l'ont vue, et beaucoup demandent comment ils peuvent aider.", "Des milliers de personnes l'ont regardée, et beaucoup demandent comment ils peuvent aider."] },
+        { "en": "A journalist from the radio is asking if Claire can come and talk on Thursday.", "x": "Un journaliste de la radio demande si Claire peut venir parler jeudi.", "alts": ["Un journaliste de la radio demande si Claire peut venir parler jeudi prochain.", "Un journaliste de la radio demande si Claire peut venir parler à la radio jeudi.", "Un journaliste de la radio demande si Claire peut venir parler à l'antenne jeudi."] },
+        { "en": "Claire says no, but I think she'll go.", "x": "Claire dit non, mais je pense qu'elle ira.", "alts": ["Claire dit que non, mais je pense qu'elle ira.", "Claire dit non, mais je crois qu'elle ira.", "Claire dit que non, mais je crois qu'elle ira.", "Claire dit non, mais je pense qu'elle va y aller."] },
+        { "en": "What do you think of it?", "x": "Qu'en penses-tu ?", "alts": ["Qu'est-ce que tu en penses ?", "Et toi, qu'en penses-tu ?", "Tu en penses quoi ?"] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-06-b1",
+      "title": "A strange video",
+      "sents": [
+        { "x": "Ma copine Julie m'appelle ce matin.", "en": "My friend Julie phones me this morning." },
+        { "x": "Elle dit qu'elle a vu une vidéo bizarre sur internet.", "en": "She says she has seen a strange video on the internet." },
+        { "x": "Elle me demande si je connais les gens de la vidéo.", "en": "She asks me if I know the people in the video." },
+        { "x": "Elle veut savoir ce que j'en pense.", "en": "She wants to know what I think of it." },
+        { "x": "Je lui réponds que je ne l'ai pas encore vue.", "en": "I answer that I haven't seen it yet." },
+        { "x": "Alors, elle me dit de la regarder tout de suite et de la rappeler ce soir.", "en": "So she tells me to watch it straight away and to call her back this evening." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-06-s1",
+      "title": "A rumour at the café",
+      "brief": "At a café, your friend Léo tells you a rumour about Marie, a friend you both know. Say tu.",
+      "turns": [
+        {
+          "npc": "Tu sais pas la nouvelle ? Marie, elle quitte Besançon !",
+          "npcEn": "Haven't you heard the news? Marie is leaving Besançon!",
+          "intent": "Say no, and ask who told him that.",
+          "accept": ["Non ! Qui t'a dit ça ?", "Non, je ne savais pas. Qui te l'a dit ?", "Ah non ? Qui t'a dit ça ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])qui(?![\\p{L}\\d])", "flags": "iu", "label": "ask who: qui" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:dit|racont[ée])(?![\\p{L}\\d])", "flags": "iu", "label": "who told him: qui t'a dit ça ?" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])vous(?![\\p{L}\\d]))", "flags": "iu", "label": "say tu, not vous" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "C'est Paul. Il dit qu'elle a trouvé du boulot à Paris, genre dans une grosse boîte.",
+          "npcEn": "It was Paul. He says she's found a job in Paris, like in a big company.",
+          "intent": "Ask whether Paul said when she's leaving.",
+          "accept": ["Il a dit quand elle part ?", "Et il sait quand elle part ?", "Est-ce qu'il t'a dit quand elle part ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])quand(?![\\p{L}\\d])", "flags": "iu", "label": "ask when: quand" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:part|partira|quitte|s['’]en\\s+va|d[ée]m[ée]nage)(?![\\p{L}\\d])", "flags": "iu", "label": "when she's leaving: quand elle part" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Ben, il dit que c'est en janvier. Mais bon, Paul, il exagère toujours, hein.",
+          "npcEn": "Well, he says it's in January. But then, Paul always exaggerates, you know.",
+          "intent": "Ask whether it's true, or just a rumour.",
+          "accept": ["Tu crois que c'est vrai, ou c'est juste une rumeur ?", "C'est vrai, ou c'est une rumeur ?", "Alors, c'est vrai ou c'est seulement une rumeur ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:vrai|rumeurs?)(?![\\p{L}\\d])", "flags": "iu", "label": "true, or a rumour?" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Je sais pas, moi. Et toi, tu en penses quoi ?",
+          "npcEn": "I don't know. And you, what do you think?",
+          "intent": "Say you think it's a rumour: Marie loves Besançon, and she has just bought a flat.",
+          "accept": ["Moi, je pense que c'est une rumeur. Marie adore Besançon, et elle vient d'acheter un appartement.", "À mon avis, c'est une rumeur : elle aime Besançon, et elle vient d'acheter un appartement !", "Je crois que ce n'est pas vrai. Elle adore Besançon, et elle vient d'acheter un appartement."],
+          "require": [
+            { "type": "regex", "pattern": "rumeur|pas\\s+vrai|faux", "flags": "iu", "label": "say it's a rumour" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:appartement|appart|adore|aime)(?![\\p{L}\\d])", "flags": "iu", "label": "why: she loves Besançon, she has bought a flat" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Ouais, peut-être. Du coup, on fait quoi ?",
+          "npcEn": "Yeah, maybe. So what do we do?",
+          "intent": "Suggest calling Marie to ask her.",
+          "accept": ["On pourrait l'appeler pour lui demander.", "Et si on l'appelait pour lui demander ?", "Appelons-la, et demandons-lui !"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:appel\\p{L}*|t[ée]l[ée]phon\\p{L}*)", "flags": "iu", "label": "suggest calling her" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])vous(?![\\p{L}\\d]))", "flags": "iu", "label": "say tu, not vous" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bonne idée. Tu l'appelles, toi ? Moi, j'ai plus de batterie.",
+          "npcEn": "Good idea. Will you call her? My battery's dead.",
+          "intent": "Say yes, you'll call her now, and tell him not to repeat the rumour to anyone.",
+          "accept": ["D'accord, je l'appelle tout de suite. Et ne répète ça à personne !", "Oui, je l'appelle maintenant. Mais ne le dis à personne, hein !", "OK, je l'appelle. En attendant, ne le répète à personne."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:appelle|appellerai|t[ée]l[ée]phone)(?![\\p{L}\\d])", "flags": "iu", "label": "say you'll call her" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])personne(?![\\p{L}\\d])", "flags": "iu", "label": "tell him: to nobody, à personne" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])vous(?![\\p{L}\\d]))", "flags": "iu", "label": "say tu, not vous" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-06-k1",
+      "title": "Messages and social networks",
+      "brief": "The DELF B1 guided interview: messages, news and social networks. Say two or three sentences each time, and six to eight for the two minute talk.",
+      "prompts": [
+        {
+          "x": "Quels réseaux sociaux ou quelles applications de messages utilisez-vous, et pour quoi faire ?",
+          "en": "Which social networks or messaging apps do you use, and what for?",
+          "s": "Samia",
+          "hints": ["J'utilise surtout ...", "pour parler avec ...", "Je ne suis pas sur ..."],
+          "model": [
+            { "x": "J'utilise surtout une application de messages pour parler avec ma famille.", "en": "I mostly use a messaging app to talk to my family." },
+            { "x": "Je suis aussi sur un réseau social, mais je ne publie presque jamais rien.", "en": "I'm also on a social network, but I hardly ever post anything." },
+            { "x": "Je regarde surtout les photos de mes amis.", "en": "I mostly look at my friends' photos." }
+          ]
+        },
+        {
+          "x": "Un ami ou un collègue vous a donné une nouvelle récemment ? Racontez : qu'est-ce qu'il dit, qu'est-ce qu'il demande ?",
+          "en": "Has a friend or a colleague given you some news recently? Tell us: what do they say, what do they ask?",
+          "s": "Karim",
+          "hints": ["Ma collègue dit que ...", "Elle me demande si ...", "Elle veut savoir ..."],
+          "model": [
+            { "x": "Ma collègue Sarah ne parle que de son voyage.", "en": "My colleague Sarah talks about nothing but her trip." },
+            { "x": "Elle dit qu'elle part au Japon en avril, et qu'elle va y rester un an.", "en": "She says she's going to Japan in April, and that she's going to stay there for a year." },
+            { "x": "Et elle me demande si je veux garder son chat !", "en": "And she's asking me if I want to keep her cat!" }
+          ]
+        },
+        {
+          "x": "Les réseaux sociaux : à quoi servent-ils, et qu'est-ce que vous n'aimez pas ? Parlez pendant deux minutes.",
+          "en": "Social networks: what are they good for, and what don't you like? Speak for two minutes.",
+          "s": "Samia",
+          "hints": ["D'un côté, ...", "Par exemple, ...", "Mais je n'aime pas ...", "Il paraît que ...", "Pour moi, ..."],
+          "model": [
+            { "x": "D'abord, les réseaux sociaux sont utiles pour garder le contact avec les amis qui habitent loin.", "en": "First, social networks are useful for keeping in touch with friends who live far away." },
+            { "x": "Par exemple, ma meilleure amie habite en Australie, et je vois ses photos tous les jours.", "en": "For example, my best friend lives in Australia, and I see her photos every day." },
+            { "x": "On peut aussi trouver des informations très vite, et partager des idées.", "en": "You can also find information very quickly, and share ideas." },
+            { "x": "Mais je n'aime pas les rumeurs : une fausse nouvelle peut devenir virale en une heure.", "en": "But I don't like the rumours: a false story can go viral in an hour." },
+            { "x": "Je n'aime pas non plus les commentaires méchants.", "en": "I don't like nasty comments either." },
+            { "x": "Et il paraît que les jeunes passent quatre heures par jour sur leur téléphone : c'est beaucoup trop.", "en": "And apparently young people spend four hours a day on their phones: that's far too much." },
+            { "x": "Pour moi, c'est un bon outil, mais il faut savoir l'éteindre.", "en": "For me it's a good tool, but you have to know when to switch it off." }
+          ]
+        },
+        {
+          "x": "Un ami publie une photo de vous sans vous demander. Qu'est-ce que vous lui dites ?",
+          "en": "A friend posts a photo of you without asking you. What do you say to him?",
+          "s": "Karim",
+          "hints": ["Je lui dis que ...", "Je lui demande de ...", "La prochaine fois, ..."],
+          "model": [
+            { "x": "Je lui dis que je n'aime pas la photo et que c'est ma vie privée.", "en": "I tell him I don't like the photo and that it's my private life." },
+            { "x": "Je lui demande de l'enlever tout de suite.", "en": "I ask him to take it down straight away." },
+            { "x": "Et je lui dis de me demander avant, la prochaine fois.", "en": "And I tell him to ask me first next time." }
+          ]
+        },
+        {
+          "x": "Vous croyez toujours les informations que vous lisez en ligne ? Comment est-ce que vous vérifiez ?",
+          "en": "Do you always believe the information you read online? How do you check?",
+          "s": "Samia",
+          "hints": ["Non, pas toujours.", "Je regarde qui ...", "Je cherche la même information ..."],
+          "model": [
+            { "x": "Non, pas toujours, surtout quand c'est une rumeur sur une personne célèbre.", "en": "No, not always, especially when it's a rumour about a famous person." },
+            { "x": "Je regarde qui a publié l'information, et je la cherche dans un vrai journal.", "en": "I look at who posted the information, and I look for it in a real newspaper." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que vous ne publieriez jamais ? Pourquoi ?",
+          "en": "What would you never post? Why?",
+          "s": "Karim",
+          "hints": ["Je ne publierais jamais ...", "parce que ...", "C'est ma vie privée."],
+          "model": [
+            { "x": "Je ne publierais jamais de photos de mes enfants.", "en": "I would never post photos of my children." },
+            { "x": "Ils sont petits, et ils ne peuvent pas encore dire oui ou non.", "en": "They're small, and they can't say yes or no yet." },
+            { "x": "Je ne publierais pas non plus mon adresse, bien sûr.", "en": "I wouldn't post my address either, of course." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-06-w1",
+      "title": "Should we share everything online?",
+      "prompt": "Write a forum post, « Faut-il tout partager en ligne ? ». Report two views from the forum (Marc dit que ..., Léa pense que ...) and give your own view with examples. 160 to 200 words.",
+      "minWords": 160,
+      "maxWords": 220,
+      "plan": ["Say what the question is, in one sentence.", "Report the first view: Marc dit que ..., il explique que ...", "Report the second view: Léa pense que ..., elle ajoute que ...", "Your own view, with one or two examples.", "One piece of advice, and a question to the forum.", "Check: que after every reporting verb, ne in every negative."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "Two views reported: dit que, pense que", "type": "regex", "pattern": "(?<!\\p{L})(?:dit|pense|explique|r[ée]pond|ajoute|trouve|croit)\\s+qu[\\s\\S]*(?<!\\p{L})(?:dit|pense|explique|r[ée]pond|ajoute|trouve|croit)\\s+qu", "flags": "iu" },
+        { "label": "Your own view", "type": "regex", "pattern": "je\\s+pense|je\\s+trouve|je\\s+crois|[àa]\\s+mon\\s+avis|pour\\s+moi|quant\\s+[àa]\\s+moi|moi,", "flags": "iu" },
+        { "label": "An example", "type": "regex", "pattern": "par\\s+exemple|comme\\s+|un\\s+jour", "flags": "iu" },
+        { "label": "A question", "type": "question" }
+      ],
+      "model": "Sur ce forum, la question est simple : faut-il tout partager en ligne ? Marc dit qu'il publie tout, ses repas, ses voyages et même ses disputes. Il explique que ses amis habitent loin, et que c'est sa façon de garder le contact. Léa, elle, pense que c'est dangereux. Elle ajoute qu'on ne sait jamais qui regarde, et qu'une photo publiée reste en ligne pour toujours. Quant à moi, je suis plutôt d'accord avec Léa. Je partage des photos de mes promenades ou de mes livres préférés, mais jamais de ma maison ou de mes enfants. Par exemple, l'année dernière, une collègue a mis en ligne une photo de notre fête de bureau sans demander à personne. Le lendemain, tout le monde l'avait vue, même notre directeur, et certains n'étaient pas contents du tout. Pour moi, il faut se poser une question avant de publier : est-ce que je montrerais cette photo à un inconnu dans la rue ? Si la réponse est non, il vaut mieux la garder pour soi. Et vous, qu'est-ce que vous ne partagez jamais ?"
+    },
+    {
+      "id": "b1-06-w2",
+      "title": "A quarrel between friends",
+      "prompt": "Write an email to a French friend (tu). Two people you both know have quarrelled. Report what each one says, what each one asks the other, and what you tell them to do. 160 to 200 words.",
+      "minWords": 160,
+      "maxWords": 220,
+      "plan": ["A greeting, and the news in one sentence.", "What the first one says (il dit que ...) and asks (il demande si ...).", "What the second one answers (elle répond que ...).", "What you tell them to do (je leur dis de ...).", "What you think, and a question to your friend.", "A friendly close."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "A greeting", "type": "regex", "pattern": "(?<!\\p{L})(?:salut|cher|ch[èe]re|coucou|bonjour)(?!\\p{L})", "flags": "iu" },
+        { "label": "What they say: dit que, répond que", "type": "regex", "pattern": "(?<!\\p{L})(?:dit|disent|r[ée]pond|explique|ajoute)\\s+qu", "flags": "iu" },
+        { "label": "What they ask: demande si, demande pourquoi", "type": "regex", "pattern": "demande\\s+(?:si|s['’]|o[ùu]|quand|pourquoi|comment|ce\\s+qu|qui)|veut\\s+savoir", "flags": "iu" },
+        { "label": "What you tell them: je leur dis de, je lui dis de", "type": "regex", "pattern": "(?:dis|demande|conseille)\\s+(?:de|d['’])", "flags": "iu" },
+        { "label": "A question", "type": "question" },
+        { "label": "A friendly close", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t|amicalement|amiti[ée]s", "flags": "i" }
+      ],
+      "model": "Salut Anna ! Tu ne vas pas me croire : Lucas et Emma ne se parlent plus. Tout a commencé samedi, à la fête de Paul. Lucas dit qu'Emma a lu ses messages sur son téléphone pendant qu'il dansait. Il demande pourquoi elle ne lui fait pas confiance. Emma, elle, répond qu'elle n'a rien lu du tout. Elle dit qu'elle a seulement regardé l'heure, et elle veut savoir pourquoi il cache son téléphone depuis un mois. Hier, ils m'ont appelée l'un après l'autre, et tous les deux veulent savoir de quel côté je suis ! Moi, je ne suis du côté de personne. J'ai dit à Lucas de parler calmement avec Emma, et je lui ai demandé de ne pas publier de messages méchants sur internet. Et à Emma, je dis de lui poser la question directement : est-ce qu'il prépare une surprise pour son anniversaire ? Je me demande si c'est ça, son grand secret. Je pense que c'est un malentendu, et qu'ils vont vite se réconcilier. Et toi, qu'en penses-tu ? Tu leur parlerais, à ma place ? Bises, Clara"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "« Je pars demain. » Elle dit ___ demain.", "options": ["elle part", "qu'elle part", "que elle part"], "answer": 1, "why": "Que, and qu' before elle.", "lesson": "b1-06-l1" },
+    { "kind": "choose", "q": "What does the neighbour want to know?", "x": "Le voisin veut savoir pourquoi nous crions.", "options": ["When we are leaving", "Who is shouting", "Why we are shouting"], "answer": 2, "why": "Pourquoi = why.", "lesson": "b1-06-l1" },
+    { "kind": "gap", "q": "« Est-ce qu'ils viennent ? » → Elle demande ___ viennent.", "x": "s'ils", "en": "She asks if they're coming.", "why": "Si + ils = s'ils.", "lesson": "b1-06-l1" },
+    { "kind": "gap", "q": "« Qu'est-ce que vous cherchez ? » → Le vendeur demande ___ nous cherchons.", "x": "ce que", "en": "The shop assistant asks what we're looking for.", "why": "Qu'est-ce que becomes ce que.", "lesson": "b1-06-l1" },
+    { "kind": "type", "en": "She tells me to come at eight.", "x": "Elle me dit de venir à huit heures.", "alts": ["Elle me dit de venir à 8 h.", "Elle me dit de venir à vingt heures.", "Elle me dit de venir à 20 h.", "Elle me dit de venir à 8 heures."], "why": "Dire à quelqu'un de + infinitive.", "lesson": "b1-06-l1" },
+    { "kind": "type", "en": "I wonder what's happening.", "x": "Je me demande ce qui se passe.", "why": "Qu'est-ce qui becomes ce qui.", "lesson": "b1-06-l1" },
+    { "kind": "fix", "bad": "Il me demande où habite-t-elle.", "x": "Il me demande où elle habite.", "en": "He asks me where she lives.", "why": "No inversion in a reported question.", "lesson": "b1-06-l1" },
+    { "kind": "fix", "bad": "Elle dit à moi de partir.", "x": "Elle me dit de partir.", "en": "She tells me to leave.", "why": "Me before the verb: elle me dit.", "lesson": "b1-06-l1" },
+    { "kind": "choose", "q": "What does your friend want to know?", "x": "Ta voisine, elle est partie où ?", "options": ["Where your neighbour has gone", "When your neighbour left", "Who your neighbour is"], "answer": 0, "why": "Elle est partie où ? = où est-elle partie ?", "lesson": "b1-06-l2" },
+    { "kind": "choose", "q": "You're writing to the bank. Which do you write?", "options": ["Le prêt, je l'ai pas reçu.", "Je n'ai pas reçu le prêt.", "Le prêt, j'ai pas reçu."], "answer": 1, "why": "In writing: ne, and the noun in its place.", "lesson": "b1-06-l2" },
+    { "kind": "choose", "q": "Why did he take the bus?", "x": "Il pleuvait, du coup je suis rentré en bus.", "options": ["He was late.", "It was raining.", "He was tired."], "answer": 1, "why": "Du coup = so, as a result.", "lesson": "b1-06-l2" },
+    { "kind": "gap", "q": "___ à mes parents, ils ne savent rien.", "x": "Quant", "en": "As for my parents, they don't know anything.", "why": "As for: quant à.", "lesson": "b1-06-l2" },
+    { "kind": "gap", "q": "Ce film ? ___ pensent tes amis ?", "x": "Qu'en", "en": "This film? What do your friends think of it?", "why": "Que ... en: qu'en.", "lesson": "b1-06-l2" },
+    { "kind": "type", "en": "As for him, he doesn't care.", "x": "Quant à lui, il s'en moque.", "alts": ["Quant à lui, ça lui est égal.", "Quant à lui, il s'en fiche."], "why": "Quant à = as for; s'en moquer = not to care.", "lesson": "b1-06-l2" },
+    { "kind": "choose", "q": "Tu as téléphoné ___ Lucien ?", "options": ["à", "de", "pour"], "answer": 0, "why": "Téléphoner à quelqu'un.", "lesson": "b1-06-l3" },
+    { "kind": "choose", "q": "What did she do?", "x": "Elle a mis la photo en ligne sans me demander.", "options": ["She asked me before posting it.", "She deleted the photo.", "She posted the photo without asking me."], "answer": 2, "why": "Mettre en ligne = to put online.", "lesson": "b1-06-l3" },
+    { "kind": "gap", "q": "Il paraît ___ Bruno sait tout.", "x": "que", "en": "Apparently Bruno knows everything.", "why": "Il paraît que.", "lesson": "b1-06-l3" },
+    { "kind": "gap", "q": "Vous ___ trop fort hier soir ! (crier, imperfect)", "x": "criiez", "en": "You were shouting too loudly last night!", "why": "Cri + iez: criiez.", "lesson": "b1-06-l3" },
+    { "kind": "type", "en": "We argued because of the video.", "x": "Nous nous sommes disputés à cause de la vidéo.", "alts": ["On s'est disputés à cause de la vidéo.", "Nous nous sommes disputées à cause de la vidéo.", "On s'est disputées à cause de la vidéo.", "On s'est disputé à cause de la vidéo."], "why": "Se disputer takes être.", "lesson": "b1-06-l3" },
+    { "kind": "type", "en": "I contacted her yesterday.", "x": "Je l'ai contactée hier.", "alts": ["Hier, je l'ai contactée."], "why": "Contacter quelqu'un: l'; contactée agrees.", "lesson": "b1-06-l3" },
+    { "kind": "fix", "bad": "Je vais téléphoner Samia ce soir.", "x": "Je vais téléphoner à Samia ce soir.", "en": "I'm going to phone Samia tonight.", "why": "Téléphoner à quelqu'un.", "lesson": "b1-06-l3" },
+    { "kind": "fix", "bad": "Il paraît qu'il soit malade.", "x": "Il paraît qu'il est malade.", "en": "Apparently he's ill.", "why": "Il paraît que + the ordinary present.", "lesson": "b1-06-l3" }
+  ]
+}

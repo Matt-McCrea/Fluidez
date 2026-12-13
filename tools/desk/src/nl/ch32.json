@@ -1,0 +1,853 @@
+{
+ "id": "b1-04",
+ "band": "B1",
+ "n": 4,
+ "title": "What has been done: the passive in full, waste and energy",
+ "goal": "Use the passive in the perfect and with modals, and read notices about waste, energy and works.",
+ "canDo": [
+  "Say what has been done and had been done: is opgehaald, was opgeruimd",
+  "Say what must or can be done: moet worden betaald, kan worden opgehaald",
+  "Use Er wordt ... for activity without a doer",
+  "Read notices and announcements about waste, energy and works in the street"
+ ],
+ "lessons": [
+  {
+   "id": "b1-04-l1",
+   "title": "Has been cleared: the passive in the perfect",
+   "canDo": "Say what has been done and what had been done: is opgehaald, zijn gebracht, was opgeruimd.",
+   "intro": "Unit 3 had wordt and werd. When something is done and finished, Dutch uses zijn + participle: Het grofvuil is opgehaald. There is no geworden in it.",
+   "words": [
+    {"x": "het grofvuil", "en": "bulky waste"},
+    {"x": "de container (containers)", "en": "skip, container, wheelie bin"},
+    {"x": "het restafval", "en": "general waste"},
+    {"x": "het tuinafval", "en": "garden waste"},
+    {"x": "het papier", "en": "paper"},
+    {"x": "het karton", "en": "cardboard"},
+    {"x": "het plastic", "en": "plastic"},
+    {"x": "het blik", "en": "tin, can"},
+    {"x": "de glasbak", "en": "bottle bank"},
+    {"x": "de verpakking", "en": "packaging"},
+    {"x": "de vuilniszak", "en": "bin bag"},
+    {"x": "de milieustraat", "en": "recycling centre"},
+    {"x": "chemisch (NT2Lex B2)", "en": "chemical"},
+    {"x": "het milieu", "en": "environment"},
+    {"x": "het statiegeld", "en": "deposit (on bottles and cans)"},
+    {"x": "sorteren (NT2Lex B2)", "en": "to sort"},
+    {"x": "inleveren (leverde in, ingeleverd) (NT2Lex B2)", "en": "to hand in, to return"},
+    {"x": "leeghalen (haalde leeg, leeggehaald)", "en": "to empty, to clear out"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Four tenses"},
+    {"t": "table", "head": ["Dutch", "When", "English"], "rows": [
+     ["Het wordt opgehaald.", "now, or soon", "It's being collected. It will be collected."],
+     ["Het werd opgehaald.", "then, in a story", "It was collected."],
+     ["Het is opgehaald.", "done, news", "It has been collected."],
+     ["Het was opgehaald.", "done before then", "It had been collected."]
+    ]},
+    {"t": "p", "html": "The perfect and the past perfect use <i>zijn</i>, never <i>hebben</i>, and no <i>geworden</i>: <i>Het pakhuis is leeggehaald.</i> More than one: <i>De meubels zijn naar de garage gebracht.</i> <i>Het is gedaan geworden</i> is old or Belgian: you may read it, but don't write it."},
+    {"t": "ex", "items": [
+     {"x": "Het grofvuil is nog niet opgehaald.", "en": "The bulky waste hasn't been collected yet."},
+     {"x": "Uw aanvraag is ontvangen.", "en": "Your application has been received."},
+     {"x": "De container is door de gemeente geplaatst.", "en": "The skip has been put there by the council."},
+     {"x": "Toen we kwamen, was alles al opgeruimd.", "en": "When we arrived, everything had already been tidied up."},
+     {"x": "De kapotte vloer was al verwijderd.", "en": "The broken floor had already been removed."}
+    ]},
+    {"t": "h", "text": "In a subclause"},
+    {"t": "p", "html": "<i>zijn</i> joins the participle at the end: <i>Ik zie dat de container is leeggehaald.</i> The other order is right too: <i>dat de container leeggehaald is</i>."},
+    {"t": "h", "text": "Participles"},
+    {"t": "list", "items": [
+     "'t kofschip as always: <i>gesorteerd, verzameld, gestopt</i>",
+     "No ge- after be-, ver-, ont-, her-, ge-: <i>verzameld, ontvangen, betaald</i>",
+     "Separable verbs keep ge- in the middle: <i>ingeleverd, weggegooid, leeggehaald</i>"
+    ]},
+    {"t": "h", "text": "Where does it go?"},
+    {"t": "table", "head": ["Waste", "Where"], "rows": [
+     ["het restafval", "the grey or black container, in a vuilniszak"],
+     ["het gft: groente-, fruit- en tuinafval", "the green container"],
+     ["papier en karton", "the paper container"],
+     ["glas", "de glasbak"],
+     ["plastic, blik en drinkpakken (de verpakking)", "a separate bag or container"],
+     ["chemisch afval: verf, schoonmaakmiddelen", "de milieustraat"],
+     ["oude batterijen", "a box in many shops"],
+     ["het grofvuil: a sofa, a mattress", "de milieustraat, or collected by appointment"]
+    ]},
+    {"t": "p", "html": "The rules and the colours differ per gemeente. Kijk op de website van je gemeente."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": [
+     "<i>afval scheiden</i>: to separate waste",
+     "<i>naar de milieustraat brengen</i>: to take to the recycling centre",
+     "<i>statiegeld terugkrijgen</i>: to get the deposit back",
+     "<i>aan de straat zetten</i>: to put out on the street"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Het grofvuil is opgehaald geworden</i> is wrong: <i>Het grofvuil is opgehaald</i>.<br><i>Het afval heeft opgehaald</i> is wrong: <i>Het afval is opgehaald</i>.<br><i>De meubels zijn gebracht naar de garage</i> is heard in speech; write <i>De meubels zijn naar de garage gebracht</i>."}
+   ],
+   "rules": [
+    "Done: zijn + participle, no geworden. Het is opgehaald. Ze zijn gebracht.",
+    "Done before then: was or waren + participle. Toen we kwamen, was alles al opgeruimd.",
+    "wordt (now), werd (then), is (done), was (done before then)",
+    "In a subclause: dat het is opgehaald, or dat het opgehaald is"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "What has happened to the bulky waste?", "x": "Het grofvuil is gisteren opgehaald.", "options": ["It's been collected.", "It's going to be collected.", "It hasn't been collected yet."], "answer": 0, "why": "Is opgehaald: done."},
+     {"q": "\"The warehouse has been cleared out\": which one?", "options": ["Het pakhuis is leeggehaald geworden.", "Het pakhuis heeft leeggehaald.", "Het pakhuis is leeggehaald."], "answer": 2, "why": "Zijn + participle, no geworden."},
+     {"q": "Where does the old paint go?", "x": "Oude verf en ander chemisch afval worden naar de milieustraat gebracht.", "options": ["in the general waste", "to the recycling centre", "in the paper container"], "answer": 1, "why": "De milieustraat = the recycling centre."},
+     {"q": "Was the floor still there when they arrived?", "x": "Toen we kwamen, was de kapotte vloer al verwijderd.", "options": ["Yes", "No, it had already been removed.", "It was being removed."], "answer": 1, "why": "Was verwijderd: done before then."},
+     {"q": "Who put the skip there?", "x": "De container is door de gemeente geplaatst.", "options": ["the neighbours", "the owner", "the council"], "answer": 2, "why": "Door de gemeente = by the council."},
+     {"q": "What do you get back?", "x": "Als je de flessen inlevert, krijg je het statiegeld terug.", "options": ["the deposit", "a discount", "a new bottle"], "answer": 0, "why": "Het statiegeld = the deposit."},
+     {"q": "\"Has the rubbish been collected?\": which one?", "options": ["Heeft het afval opgehaald?", "Is het afval opgehaald?", "Is het afval opgehaald geworden?"], "answer": 1, "why": "Zijn, no geworden."},
+     {"q": "What goes in the glasbak?", "options": ["glass", "cardboard", "batteries"], "answer": 0, "why": "Het glas goes in de glasbak."}
+    ]},
+    {"kind": "gap", "title": "Is, zijn, was or waren", "help": "Write is, zijn, was or waren.", "items": [
+     {"q": "Het grofvuil ___ vanochtend opgehaald.", "x": "is", "en": "The bulky waste was collected this morning.", "why": "Done, one thing: is."},
+     {"q": "De meubels ___ naar de garage gebracht.", "x": "zijn", "en": "The furniture has been taken to the garage.", "why": "De meubels, more than one: zijn."},
+     {"q": "Toen we kwamen, ___ alles al opgeruimd.", "x": "was", "en": "When we arrived, everything had already been tidied up.", "why": "Done before then: was."},
+     {"q": "Uw aanvraag ___ ontvangen.", "x": "is", "en": "Your application has been received.", "why": "Done, one thing: is."},
+     {"q": "De dozen ___ gisteren naar de milieustraat gebracht.", "x": "zijn", "en": "The boxes were taken to the recycling centre yesterday.", "why": "More than one: zijn."},
+     {"q": "Toen de brandweer kwam, ___ de zandzakken al gelegd.", "x": "waren", "en": "When the fire brigade came, the sandbags had already been laid.", "why": "Done before then, more than one: waren."},
+     {"q": "___ de vuilniszakken al buiten gezet?", "x": "Zijn", "en": "Have the bin bags been put outside yet?", "why": "More than one: zijn."},
+     {"q": "Het papier ___ nog niet opgehaald.", "x": "is", "en": "The paper hasn't been collected yet.", "why": "One thing: is."},
+     {"q": "Voordat het water kwam, ___ de stoelen al naar boven gedragen.", "x": "waren", "en": "Before the water came, the chairs had already been carried upstairs.", "why": "Done before then, more than one: waren."},
+     {"q": "De glasbak ___ net geleegd, dus er is weer plek.", "x": "is", "en": "The bottle bank has just been emptied, so there's room again.", "why": "Done, one thing: is."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form. Use is, zijn, was or waren.", "items": [
+     {"q": "Ik zie dat ___. (het grofvuil, al, ophalen)", "x": "het grofvuil al is opgehaald", "alts": ["het grofvuil al opgehaald is"], "en": "I can see that the bulky waste has already been collected.", "why": "Verb last after dat: is opgehaald."},
+     {"q": "Joost houdt bij welke spullen ___. (weggooien)", "x": "zijn weggegooid", "alts": ["weggegooid zijn"], "en": "Joost keeps track of which things have been thrown away.", "why": "Spullen, more than one: zijn weggegooid."},
+     {"q": "We waren blij dat ___. (de meubels, al, naar boven, dragen)", "x": "de meubels al naar boven waren gedragen", "alts": ["de meubels al naar boven gedragen waren"], "en": "We were glad that the furniture had already been carried upstairs.", "why": "Done before then: waren gedragen."},
+     {"q": "Weet jij of ___? (de container, al, leeghalen)", "x": "de container al is leeggehaald", "alts": ["de container al leeggehaald is"], "en": "Do you know if the skip has been emptied yet?", "why": "Leeghalen: leeggehaald."},
+     {"q": "Toen Willemien thuiskwam, ___. (de kranten, al, wegbrengen)", "x": "waren de kranten al weggebracht", "en": "When Willemien came home, the newspapers had already been taken away.", "why": "After the toen clause the verb comes first: waren de kranten."},
+     {"q": "Het spijt ons dat ___. (uw vuilniszak, niet, meenemen)", "x": "uw vuilniszak niet is meegenomen", "alts": ["uw vuilniszak niet meegenomen is"], "en": "We're sorry that your bin bag wasn't taken.", "why": "Meenemen: meegenomen."},
+     {"q": "De garage is weer leeg, omdat ___. (alles, opruimen)", "x": "alles is opgeruimd", "alts": ["alles opgeruimd is"], "en": "The garage is empty again because everything has been cleared away.", "why": "Alles takes the singular: is."},
+     {"q": "Clare zag dat ___. (de verf, al, naar de milieustraat, brengen)", "x": "de verf al naar de milieustraat was gebracht", "alts": ["de verf al naar de milieustraat gebracht was"], "en": "Clare saw that the paint had already been taken to the recycling centre.", "why": "Done before then: was gebracht."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "The bulky waste has been collected.", "x": "Het grofvuil is opgehaald.", "alts": ["Het grofvuil is al opgehaald."], "why": "Zijn + participle, no geworden."},
+     {"en": "The warehouse has been cleared out.", "x": "Het pakhuis is leeggehaald.", "alts": ["Het pakhuis is leeggemaakt."], "why": "Leeghalen: leeggehaald."},
+     {"en": "Your application has been received. (formal)", "x": "Uw aanvraag is ontvangen.", "alts": ["Uw aanvraag is in goede orde ontvangen."], "why": "Ontvangen has no ge-."},
+     {"en": "When we arrived, everything had already been tidied up.", "x": "Toen we aankwamen, was alles al opgeruimd.", "alts": ["Toen we kwamen, was alles al opgeruimd.", "Toen wij aankwamen, was alles al opgeruimd.", "Toen wij kwamen, was alles al opgeruimd."], "why": "Done before then: was opgeruimd."},
+     {"en": "The bottles have been taken to the bottle bank.", "x": "De flessen zijn naar de glasbak gebracht.", "alts": ["De flessen zijn naar de glasbak weggebracht."], "why": "More than one: zijn gebracht."},
+     {"en": "The skip has been put on the quay by the council.", "x": "De container is door de gemeente op de kade geplaatst.", "alts": ["De container is op de kade geplaatst door de gemeente.", "De container is door de gemeente op de kade gezet.", "De container is door de gemeente op de kade neergezet."], "why": "Is geplaatst; the doer with door."},
+     {"en": "The waste hasn't been sorted yet.", "x": "Het afval is nog niet gesorteerd.", "alts": ["Het afval is nog niet gescheiden."], "why": "Sorteren: gesorteerd."},
+     {"en": "Had the broken floor already been removed?", "x": "Was de kapotte vloer al verwijderd?", "alts": ["Was de kapotte vloer al weggehaald?"], "why": "Done before then: was verwijderd."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about what has been done in your home or street lately: what has been cleared, repaired or collected, and by whom. Use is or zijn + participle.", "checks": [
+      {"label": "The perfect passive: is or zijn + participle", "type": "regex", "pattern": "\\b(is|zijn)\\b[^.?!]*\\b\\w*ge\\w+[dt]\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Vorige week is de stoep voor ons huis gerepareerd. De oude tegels zijn door de gemeente weggehaald. Ook is het grofvuil opgehaald: mijn oude bank is eindelijk weg. Maar de glasbak op de hoek is nog niet geleegd."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-04-l2",
+   "title": "Must be paid, Er wordt gewerkt: the passive with modals",
+   "canDo": "Say what must, can or may be done, and use Er wordt for activity when nobody is named.",
+   "intro": "With moeten, kunnen or mogen, the passive uses worden + participle at the end. Er wordt gewerkt says that work is going on, without saying who does it.",
+   "words": [
+    {"x": "de stroom", "en": "electricity, current"},
+    {"x": "het gas", "en": "gas"},
+    {"x": "de elektriciteit", "en": "electricity"},
+    {"x": "het zonnepaneel (zonnepanelen)", "en": "solar panel"},
+    {"x": "de warmtepomp", "en": "heat pump"},
+    {"x": "de isolatie", "en": "insulation"},
+    {"x": "isoleren", "en": "to insulate"},
+    {"x": "besparen", "en": "to save (energy, money)"},
+    {"x": "verbruiken", "en": "to use, to consume"},
+    {"x": "het verbruik", "en": "consumption"},
+    {"x": "duurzaam (duurzame)", "en": "sustainable, lasting"},
+    {"x": "de thermostaat (thermostaten)", "en": "thermostat"},
+    {"x": "het stopcontact", "en": "socket"},
+    {"x": "de stekker", "en": "plug"},
+    {"x": "de kraan", "en": "tap"},
+    {"x": "de leiding", "en": "pipe, cable"},
+    {"x": "lekken (NT2Lex B2)", "en": "to leak"},
+    {"x": "het lek", "en": "leak"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Modal + worden + participle"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["De rekening moet worden betaald.", "The bill must be paid."],
+     ["Het grofvuil kan op maandag worden opgehaald.", "Bulky waste can be collected on Monday."],
+     ["De kraan mag niet worden gebruikt.", "The tap may not be used."],
+     ["De stroom moest worden afgesloten.", "The electricity had to be cut off."]
+    ]},
+    {"t": "p", "html": "Both orders are right: <i>moet worden betaald</i> and <i>moet betaald worden</i>. In a subclause the modal joins the end: <i>dat de rekening moet worden betaald</i>. The two dots (a trema) start a new syllable: <i>geïsoleerd</i>."},
+    {"t": "ex", "items": [
+     {"x": "Batterijen moeten apart worden ingeleverd.", "en": "Batteries must be handed in separately."},
+     {"x": "Het dak moet worden geïsoleerd.", "en": "The roof must be insulated."},
+     {"x": "Er moet een nieuwe leiding worden aangelegd.", "en": "A new pipe must be laid."},
+     {"x": "Ik weet niet of het lek vandaag kan worden gerepareerd.", "en": "I don't know if the leak can be repaired today."}
+    ]},
+    {"t": "h", "text": "Er wordt: activity without a doer"},
+    {"t": "p", "html": "<i>Er wordt</i> + participle, with no subject, says that something is going on: <i>Er wordt gebeld.</i> (Someone is ringing.) <i>Er wordt hard gewerkt.</i> <i>Er wordt hier niet gerookt.</i> <i>Er werd gedanst.</i> In a question: <i>Wordt er gewerkt?</i> After a place or time word, er may go: <i>In de garage wordt (er) gewerkt.</i>"},
+    {"t": "h", "text": "Er with a new thing, no er with a known thing"},
+    {"t": "list", "items": [
+     "<i>Er worden morgen containers geplaatst.</i> (some containers: er first)",
+     "<i>Er is een nieuwe meter geplaatst.</i> (a meter: er first)",
+     "<i>De container wordt morgen geplaatst.</i> (the container: no er)"
+    ]},
+    {"t": "h", "text": "Energy"},
+    {"t": "list", "items": [
+     "<i>energie besparen</i>: to save energy",
+     "<i>de verwarming lager zetten</i>: to turn the heating down",
+     "<i>de stekker uit het stopcontact halen</i>: to unplug",
+     "<i>de stroom is uitgevallen</i>: there's a power cut",
+     "<i>Het verbruik is gedaald.</i> Consumption has gone down. (dalen, daalde, is gedaald)",
+     "<i>Je kunt energie besparen door de verwarming lager te zetten.</i> door + te + infinitive: by doing"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>De rekening moet worden betaalt</i> is wrong: <i>moet worden betaald</i>.<br><i>Er wordt de container geplaatst</i> is wrong: <i>De container wordt geplaatst</i>.<br><i>Wordt gewerkt?</i> is wrong: <i>Wordt er gewerkt?</i>"}
+   ],
+   "rules": [
+    "Modal + worden + participle: moet worden betaald, or moet betaald worden",
+    "Er wordt + participle with no subject: Er wordt gewerkt. Wordt er gewerkt?",
+    "er first with a new thing: Er worden containers geplaatst. No er with a known thing: De container wordt geplaatst.",
+    "geïsoleerd, with a trema"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "What must happen to the bill?", "x": "De rekening moet binnen twee weken worden betaald.", "options": ["It must be paid within two weeks.", "It was paid two weeks ago.", "It can be paid in two parts."], "answer": 0, "why": "Moet worden betaald = must be paid."},
+     {"q": "\"The tap may not be used\": which one?", "options": ["De kraan mag niet gebruikt.", "De kraan mag niet worden gebruikt.", "De kraan mag niet wordt gebruikt."], "answer": 1, "why": "Modal + worden + participle."},
+     {"q": "What is going on next door?", "x": "Er wordt hiernaast hard gewerkt.", "options": ["People are working hard.", "Someone is moving out.", "Someone is ringing."], "answer": 0, "why": "Er wordt gewerkt = work is going on."},
+     {"q": "How can you save energy?", "x": "Je kunt energie besparen door de verwarming lager te zetten.", "options": ["by turning the heating down", "by opening the windows", "by buying a new boiler"], "answer": 0, "why": "De verwarming lager zetten = to turn the heating down."},
+     {"q": "What must be done to the roof?", "x": "Het dak moet worden geïsoleerd.", "options": ["It must be repaired.", "It must be insulated.", "It must be painted."], "answer": 1, "why": "Isoleren = to insulate."},
+     {"q": "The doorbell goes. What do you say?", "options": ["Er wordt gebeld.", "Wordt gebeld.", "Het wordt gebeld."], "answer": 0, "why": "No subject: Er wordt gebeld."},
+     {"q": "What has happened to the consumption?", "x": "Sinds de isolatie is ons verbruik flink gedaald.", "options": ["It's gone up.", "It's gone down a lot.", "It's stayed the same."], "answer": 1, "why": "Dalen = to go down; flink = a lot."},
+     {"q": "What is being put in tomorrow?", "x": "Er wordt morgen een nieuwe meter geplaatst.", "options": ["a new meter", "a new tap", "a heat pump"], "answer": 0, "why": "Een nieuwe meter = a new meter."}
+    ]},
+    {"kind": "gap", "title": "Worden, wordt, werd or er", "help": "Write worden, wordt, werd or er.", "items": [
+     {"q": "De rekening moet voor vrijdag ___ betaald.", "x": "worden", "en": "The bill must be paid before Friday.", "why": "After a modal: worden."},
+     {"q": "___ wordt hier niet gerookt.", "x": "Er", "en": "There's no smoking here.", "why": "No subject: er."},
+     {"q": "Batterijen moeten apart ___ ingeleverd.", "x": "worden", "en": "Batteries must be handed in separately.", "why": "After a modal: worden."},
+     {"q": "In de garage ___ elke dag gewerkt.", "x": "wordt", "en": "There's work going on in the garage every day.", "why": "Er wordt, and er may go after a place word."},
+     {"q": "___ worden morgen twee containers geplaatst.", "x": "Er", "en": "Two skips are being put there tomorrow.", "why": "A new thing: er first."},
+     {"q": "Het lek kan vandaag nog ___ gerepareerd.", "x": "worden", "en": "The leak can be repaired today.", "why": "After a modal: worden."},
+     {"q": "De stroom moest gisteren ___ afgesloten.", "x": "worden", "en": "The electricity had to be cut off yesterday.", "why": "After a modal: worden."},
+     {"q": "Gisteravond ___ er bij de buren tot laat gedanst.", "x": "werd", "en": "Last night there was dancing at the neighbours' till late.", "why": "The past: werd."},
+     {"q": "Wordt ___ vandaag aan de leiding gewerkt?", "x": "er", "en": "Is there work on the pipe today?", "why": "No subject: wordt er."},
+     {"q": "De kraan mag niet ___ gebruikt.", "x": "worden", "en": "The tap may not be used.", "why": "After a modal: worden."}
+    ]},
+    {"kind": "fix", "title": "Find the mistake", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "De rekening moet worden betaalt.", "x": "De rekening moet worden betaald.", "alts": ["De rekening moet betaald worden."], "en": "The bill must be paid.", "why": "Betalen, betaald: the participle ends in d."},
+     {"bad": "Er wordt de container morgen geplaatst.", "x": "De container wordt morgen geplaatst.", "alts": ["Morgen wordt de container geplaatst."], "en": "The skip is being put there tomorrow.", "why": "A known thing: no er."},
+     {"bad": "Wordt gewerkt aan de weg?", "x": "Wordt er gewerkt aan de weg?", "alts": ["Wordt er aan de weg gewerkt?"], "en": "Is there work on the road?", "why": "No subject: wordt er."},
+     {"bad": "Het grofvuil is opgehaald geworden.", "x": "Het grofvuil is opgehaald.", "en": "The bulky waste has been collected.", "why": "No geworden in the perfect."},
+     {"bad": "Het afval heeft opgehaald.", "x": "Het afval is opgehaald.", "en": "The rubbish has been collected.", "why": "The passive perfect takes zijn."},
+     {"bad": "Batterijen moeten apart inleveren worden.", "x": "Batterijen moeten apart worden ingeleverd.", "alts": ["Batterijen moeten apart ingeleverd worden."], "en": "Batteries must be handed in separately.", "why": "The participle: ingeleverd."},
+     {"bad": "Je kunt energie besparen door de verwarming lager zetten.", "x": "Je kunt energie besparen door de verwarming lager te zetten.", "alts": ["Je kan energie besparen door de verwarming lager te zetten."], "en": "You can save energy by turning the heating down.", "why": "door ... te + infinitive."},
+     {"bad": "Er worden een nieuwe kraan geplaatst.", "x": "Er wordt een nieuwe kraan geplaatst.", "en": "A new tap is being put in.", "why": "One kraan: wordt."},
+     {"bad": "Mijn kraan lekt al een week, maar hij moet nog gerepareerd wordt.", "x": "Mijn kraan lekt al een week, maar hij moet nog gerepareerd worden.", "alts": ["Mijn kraan lekt al een week, maar hij moet nog worden gerepareerd."], "en": "My tap has been leaking for a week, but it still has to be repaired.", "why": "After a modal: worden."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "The bill must be paid.", "x": "De rekening moet worden betaald.", "alts": ["De rekening moet betaald worden."], "why": "Modal + worden + participle."},
+     {"en": "People are working hard here.", "x": "Er wordt hier hard gewerkt.", "alts": ["Hier wordt hard gewerkt.", "Hier wordt er hard gewerkt."], "why": "No subject: er wordt."},
+     {"en": "The roof must be insulated.", "x": "Het dak moet worden geïsoleerd.", "alts": ["Het dak moet geïsoleerd worden."], "why": "Geïsoleerd, with a trema."},
+     {"en": "There's no smoking here.", "x": "Er wordt hier niet gerookt.", "alts": ["Hier wordt niet gerookt.", "Hier wordt er niet gerookt."], "why": "No subject: er wordt."},
+     {"en": "The leak can be repaired tomorrow.", "x": "Het lek kan morgen worden gerepareerd.", "alts": ["Het lek kan morgen gerepareerd worden.", "Morgen kan het lek worden gerepareerd.", "Morgen kan het lek gerepareerd worden."], "why": "Modal + worden + participle."},
+     {"en": "Two solar panels are being put on the roof tomorrow.", "x": "Er worden morgen twee zonnepanelen op het dak geplaatst.", "alts": ["Morgen worden er twee zonnepanelen op het dak geplaatst.", "Er worden morgen twee zonnepanelen op het dak gelegd.", "Morgen worden er twee zonnepanelen op het dak gelegd."], "why": "A new thing: er first."},
+     {"en": "There's a power cut.", "x": "De stroom is uitgevallen.", "why": "Uitvallen, with zijn."},
+     {"en": "You can save energy by turning the heating down.", "x": "Je kunt energie besparen door de verwarming lager te zetten.", "alts": ["Je kan energie besparen door de verwarming lager te zetten.", "Je kunt energie besparen door de verwarming lager te draaien.", "Je kan energie besparen door de verwarming lager te draaien."], "why": "door + te + infinitive."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about energy in your home: what has been done, what must still be done, and what can be done cheaply. Use moet, kan or mag + worden.", "checks": [
+      {"label": "A modal with worden: moet worden ..., kan worden ...", "type": "regex", "pattern": "\\b(moet|moeten|kan|kunnen|mag|mogen|moest|moesten)\\b[^.?!]*\\bworden\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "In mijn huis moeten de ramen nog worden vervangen, want het tocht erg. Het dak is vorig jaar geïsoleerd. De verwarming kan ook lager worden gezet: ik draag 's avonds gewoon een trui. En er moet een nieuwe thermostaat worden geplaatst."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-04-l3",
+   "title": "Works in your street: notices and announcements",
+   "canDo": "Read a notice or announcement about works, waste or a closed road, and know what you must do.",
+   "intro": "Notices use the passive, er and a few formal words. Read them in this order: what, where, when, why, and what you must do.",
+   "words": [
+    {"x": "de mededeling", "en": "notice, announcement"},
+    {"x": "de aankondiging", "en": "announcement"},
+    {"x": "aankondigen (kondigde aan, aangekondigd)", "en": "to announce"},
+    {"x": "de werkzaamheden", "en": "works"},
+    {"x": "wegens", "en": "because of"},
+    {"x": "afsluiten (sloot af, afgesloten)", "en": "to close off, to turn off"},
+    {"x": "verwijderen", "en": "to remove"},
+    {"x": "plaatsen", "en": "to place, to put up"},
+    {"x": "toegestaan", "en": "allowed"},
+    {"x": "de overlast (NT2Lex B2)", "en": "nuisance"},
+    {"x": "de hinder", "en": "hindrance, inconvenience"},
+    {"x": "het ongemak", "en": "inconvenience"},
+    {"x": "dringend", "en": "urgent"},
+    {"x": "de omgeving", "en": "surroundings, area"},
+    {"x": "de veiligheid", "en": "safety"},
+    {"x": "het tijdstip", "en": "(point in) time"},
+    {"x": "de gebruiker", "en": "user"},
+    {"x": "de bezoeker", "en": "visitor"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Formal words and plain ones"},
+    {"t": "table", "head": ["In a notice", "In speech", "English"], "rows": [
+     ["wegens werkzaamheden", "door de werkzaamheden", "because of works"],
+     ["verwijderen", "weghalen", "to remove"],
+     ["plaatsen", "zetten", "to put"],
+     ["Het is niet toegestaan om ...", "Je mag niet ...", "... is not allowed"],
+     ["het tijdstip", "de tijd", "the time"],
+     ["afsluiten", "dichtdoen, dichtdraaien", "to close off, to turn off"]
+    ]},
+    {"t": "p", "html": "<i>afsluiten</i> is for roads and for water, gas and electricity: <i>De straat wordt afgesloten.</i> <i>Het water wordt afgesloten.</i> <i>wegens</i> needs a noun: <i>wegens werkzaamheden, wegens ziekte</i>."},
+    {"t": "h", "text": "A notice"},
+    {"t": "ex", "items": [
+     {"x": "Let op! Werkzaamheden aan de waterleiding", "en": "Please note! Works on the water main"},
+     {"x": "Op donderdag 4 maart wordt de Kerkstraat afgesloten.", "en": "On Thursday 4 March the Kerkstraat will be closed."},
+     {"x": "Er wordt gewerkt van 7.30 tot 16.00 uur.", "en": "Work will go on from 7.30 to 16.00."},
+     {"x": "Auto's die in de straat staan, worden verwijderd.", "en": "Cars parked in the street will be removed."},
+     {"x": "Excuses voor het ongemak.", "en": "Sorry for the inconvenience."}
+    ]},
+    {"t": "h", "text": "Phrases in notices"},
+    {"t": "list", "items": [
+     "<i>in verband met</i>: in connection with, because of",
+     "<i>Excuses voor het ongemak.</i>: Sorry for the inconvenience.",
+     "<i>Wij vragen uw begrip.</i>: We ask for your understanding.",
+     "<i>Toegang alleen voor bewoners.</i>: Access for residents only.",
+     "<i>Het is niet toegestaan om hier te parkeren.</i>: Parking here is not allowed.",
+     "<i>Voor meer informatie kunt u contact opnemen met ...</i>: For more information you can get in touch with ...",
+     "<i>overlast hebben van</i>: to be bothered by"
+    ]},
+    {"t": "h", "text": "Announcements"},
+    {"t": "list", "items": [
+     "<i>Er worden vandaag bussen ingezet.</i>: Buses are running instead today.",
+     "<i>De kade wordt tot vrijdag afgesloten.</i>: The quay is closed until Friday.",
+     "<i>Wilt u ...?</i>: Would you please ...?"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Wegens is de weg dicht</i> is wrong: <i>Wegens werkzaamheden is de weg dicht</i>.<br><i>In verband van</i> is wrong: <i>in verband met</i>.<br><i>Het is niet toegestaan parkeren</i> is wrong: <i>om te parkeren</i> or <i>te parkeren</i>."}
+   ],
+   "rules": [
+    "Read a notice for what, where, when, why, and what you must do",
+    "wegens + a noun: wegens werkzaamheden. In verband met, never van.",
+    "Het is niet toegestaan om te parkeren",
+    "afsluiten: a road, or water, gas and electricity"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Why is the road closed?", "x": "Wegens werkzaamheden is de weg tot vrijdag afgesloten.", "options": ["because of works", "because of an accident", "because of a market"], "answer": 0, "why": "Wegens werkzaamheden = because of works."},
+     {"q": "What happens to bikes left here?", "x": "Fietsen die hier worden geplaatst, worden verwijderd.", "options": ["They're moved to a bike park.", "They're removed.", "Their owners get a letter."], "answer": 1, "why": "Verwijderen = to remove."},
+     {"q": "\"Sorry for the inconvenience\": which one?", "options": ["Sorry over het ongemak.", "Excuses van het ongemak.", "Excuses voor het ongemak."], "answer": 2, "why": "Excuses voor het ongemak."},
+     {"q": "Who may go in?", "x": "Toegang alleen voor bewoners.", "options": ["everybody", "only residents", "only visitors with a ticket"], "answer": 1, "why": "De bewoners = the residents."},
+     {"q": "What is not allowed?", "x": "Het is niet toegestaan om hier te parkeren.", "options": ["parking here", "cycling here", "walking dogs here"], "answer": 0, "why": "Toegestaan = allowed."},
+     {"q": "Why is there no water tomorrow morning?", "x": "In verband met werkzaamheden aan de leiding wordt het water morgen van 9.00 tot 12.00 uur afgesloten.", "options": ["because of the frost", "because of works on the pipe", "because the bill wasn't paid"], "answer": 1, "why": "In verband met = because of."},
+     {"q": "\"Because of the storm\" in a notice: which one?", "options": ["Wegens de storm", "Wegens is de storm", "In verband van de storm"], "answer": 0, "why": "Wegens + a noun."},
+     {"q": "What can you do if you have questions?", "x": "Voor meer informatie kunt u contact opnemen met de gemeente.", "options": ["wait for a letter", "go to the town hall", "get in touch with the council"], "answer": 2, "why": "Contact opnemen met = to get in touch with."}
+    ]},
+    {"kind": "gap", "title": "Phrases in notices", "help": "Write the missing word.", "items": [
+     {"q": "___ werkzaamheden is de kade afgesloten.", "x": "Wegens", "en": "Because of works the quay is closed.", "why": "Wegens + a noun."},
+     {"q": "In verband ___ de markt is de straat dicht.", "x": "met", "en": "Because of the market the street is closed.", "why": "In verband met."},
+     {"q": "Excuses voor het ___.", "x": "ongemak", "en": "Sorry for the inconvenience.", "why": "Het ongemak = the inconvenience."},
+     {"q": "Wij vragen uw ___.", "x": "begrip", "en": "We ask for your understanding.", "why": "Het begrip = understanding."},
+     {"q": "Het is niet ___ om hier te roken.", "x": "toegestaan", "en": "Smoking here is not allowed.", "why": "Toegestaan = allowed."},
+     {"q": "Voor meer informatie kunt u contact ___ met de gemeente.", "x": "opnemen", "en": "For more information you can get in touch with the council.", "why": "Contact opnemen met."},
+     {"q": "De ___ duren tot vrijdag 12 maart.", "x": "werkzaamheden", "en": "The works go on until Friday 12 March.", "why": "De werkzaamheden = the works, always plural."},
+     {"q": "Op maandag wordt het water van 9.00 tot 12.00 uur ___.", "x": "afgesloten", "en": "On Monday the water will be turned off from 9.00 to 12.00.", "why": "Afsluiten: afgesloten."},
+     {"q": "Heeft u last van lawaai? Meld de ___ bij de gemeente.", "x": "overlast", "en": "Are you bothered by noise? Report the nuisance to the council.", "why": "De overlast = nuisance."},
+     {"q": "Fietsen die hier staan, worden ___.", "x": "verwijderd", "alts": ["weggehaald"], "en": "Bikes left here will be removed.", "why": "Verwijderen: verwijderd."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "items": [
+     {"en": "Because of works, the street is closed.", "x": "Wegens werkzaamheden is de straat afgesloten.", "alts": ["Wegens werkzaamheden is de straat dicht.", "De straat is afgesloten wegens werkzaamheden.", "In verband met werkzaamheden is de straat afgesloten."], "why": "Wegens + a noun; the verb comes second."},
+     {"en": "Sorry for the inconvenience.", "x": "Excuses voor het ongemak.", "alts": ["Onze excuses voor het ongemak."], "why": "A fixed line."},
+     {"en": "Parking is not allowed here.", "x": "Het is hier niet toegestaan om te parkeren.", "alts": ["Het is niet toegestaan om hier te parkeren.", "Het is hier niet toegestaan te parkeren.", "Het is niet toegestaan hier te parkeren.", "Parkeren is hier niet toegestaan."], "why": "Toegestaan om te + infinitive."},
+     {"en": "Access for residents only.", "x": "Toegang alleen voor bewoners.", "alts": ["Alleen toegang voor bewoners."], "why": "A fixed line."},
+     {"en": "The water will be turned off on Monday.", "x": "Het water wordt op maandag afgesloten.", "alts": ["Het water wordt maandag afgesloten.", "Op maandag wordt het water afgesloten.", "Maandag wordt het water afgesloten."], "why": "Wordt afgesloten: the present for the future."},
+     {"en": "For more information you can get in touch with the council. (formal)", "x": "Voor meer informatie kunt u contact opnemen met de gemeente.", "alts": ["Voor meer informatie kunt u met de gemeente contact opnemen."], "why": "Contact opnemen met."},
+     {"en": "The bins must be put out on the street the evening before.", "x": "De containers moeten de avond ervoor aan de straat worden gezet.", "alts": ["De containers moeten de avond ervoor aan de straat gezet worden.", "De containers moeten de avond van tevoren aan de straat worden gezet.", "De containers moeten de avond van tevoren aan de straat gezet worden.", "De containers moeten de vorige avond aan de straat worden gezet."], "why": "Modal + worden + participle."},
+     {"en": "We ask for your understanding.", "x": "Wij vragen uw begrip.", "alts": ["We vragen uw begrip.", "Wij vragen om uw begrip.", "We vragen om uw begrip."], "why": "A fixed line."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Het water steigde de hele nacht.", "x": "Het water steeg de hele nacht.", "en": "The water rose all night.", "why": "Stijgen, steeg, gestegen."},
+     {"bad": "Een oude stoel drijfde op het water.", "x": "Een oude stoel dreef op het water.", "en": "An old chair was floating on the water.", "why": "Drijven, dreef, gedreven."},
+     {"bad": "De boot zinkte in een paar minuten.", "x": "De boot zonk in een paar minuten.", "en": "The boat sank in a few minutes.", "why": "Zinken, zonk, gezonken."},
+     {"bad": "De sneeuw smeltte snel.", "x": "De sneeuw smolt snel.", "en": "The snow melted quickly.", "why": "Smelten, smolt, gesmolten."},
+     {"bad": "Joost meette de garage.", "x": "Joost mat de garage.", "en": "Joost measured the garage.", "why": "Meten, mat, gemeten."},
+     {"bad": "We hebben de garage leeggehaald, maar was veel werk.", "x": "We hebben de garage leeggehaald, maar het was veel werk.", "en": "We cleared out the garage, but it was a lot of work.", "why": "Het is never dropped."},
+     {"bad": "Ik wil de vloer verven, maar mag nog niet.", "x": "Ik wil de vloer verven, maar het mag nog niet.", "en": "I want to paint the floor, but it isn't allowed yet.", "why": "Het is never dropped."},
+     {"bad": "Toen ik kwam, Joost had de kranten al weggebracht.", "x": "Toen ik kwam, had Joost de kranten al weggebracht.", "en": "When I came, Joost had already taken the newspapers away.", "why": "After the toen clause the verb comes first."},
+     {"bad": "Clare heeft het oude kleed weggegooit.", "x": "Clare heeft het oude kleed weggegooid.", "en": "Clare has thrown the old rug away.", "why": "Gooien: the stem ends in a vowel, so d."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write a short notice for your building or street, in four or five sentences: what is going to happen, when, why, and what people must do. Use the passive and one phrase from a notice.", "checks": [
+      {"label": "The passive: wordt or worden", "type": "regex", "pattern": "\\b(wordt|worden)\\b"},
+      {"label": "A phrase from a notice", "type": "regex", "pattern": "wegens|in verband met|excuses|begrip|toegestaan|let op|contact opnemen"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Let op! Op donderdag 11 maart wordt de lift gerepareerd. De lift kan die dag niet worden gebruikt. Haal uw boodschappen dus liever de dag ervoor. Excuses voor het ongemak."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-04-story",
+   "title": "Cleared",
+   "band": "B1",
+   "recap": "After the flood the gemeente closed the warehouse until the floor and the electricity were checked again. Willemien offered the garage on the lane behind the Appelstraat, still full of her late husband's things. Clare wrote to Ingrid Meijer at the gemeente for a permit and was told to talk to the neighbours first. On the first Saturday in the garage Joost switched on the saw, and Erik Bosman's cello stopped.",
+   "cast": [["Clare", "a furniture maker from Cork, runs Werkplaats Vos with Joost"], ["Joost", "runs the workshop with Clare"], ["Willemien", "72, Clare's landlady, her arm in plaster"], ["Daan", "34, a physics teacher who runs a Repair Café"]],
+   "paras": [
+    [
+     {"x": "De laatste week van februari was een week van opruimen.", "en": "The last week of February was a week of clearing up."},
+     {"x": "Toen Clare en Joost op maandag bij het pakhuis kwamen, was de kapotte vloer al verwijderd.", "en": "When Clare and Joost got to the warehouse on Monday, the broken floor had already been taken out."},
+     {"x": "Die week werden de natte machines naar de zolder gedragen.", "en": "That week the wet machines were carried up to the loft."},
+     {"x": "Op de kade was een grote container geplaatst.", "en": "A big skip had been put on the quay."},
+     {"x": "Er liep een medewerker van de gemeente mee, want het pakhuis mocht nog steeds niet worden gebruikt.", "en": "Someone from the council went round with them, because the warehouse still could not be used."},
+     {"x": "Alles wat het water had geraakt, ging erin: natte planken, oude lappen, een werkbank die uit elkaar viel.", "en": "Everything the water had touched went into it: wet planks, old rags, a workbench that was falling apart."},
+     {"x": "Joost stond ernaast met een schrift en hield alles bij.", "en": "Joost stood next to it with an exercise book and kept a record of everything."},
+     {"x": "Alles moet worden opgeschreven, voor de verzekering. Drie eiken planken. Twee dozen schroeven. Eén schuurmachine.", "en": "Everything has to be written down, for the insurance. Three oak planks. Two boxes of screws. One sanding machine.", "s": "Joost"}
+    ],
+    [
+     {"x": "Daarna was de garage aan de beurt.", "en": "Then it was the garage's turn."},
+     {"x": "Daar stonden nog steeds de spullen van Willemiens man: dertig jaar aan potjes met schroeven, blikken verf en stapels kranten.", "en": "Her husband's things were still there: thirty years of jars of screws, tins of paint and piles of newspapers."},
+     {"x": "Willemien zat met haar arm in het gips op een kruk in de deur en besliste over elke doos.", "en": "Willemien sat on a stool in the doorway with her arm in plaster and decided about every box."},
+     {"x": "Clare tilde een doos op en hield hem omhoog.", "en": "Clare lifted a box and held it up."},
+     {"x": "Weg of bewaren?", "en": "Throw away or keep?", "s": "Clare"},
+     {"x": "Weg.", "en": "Away.", "s": "Willemien"},
+     {"x": "De verf moest naar de milieustraat worden gebracht, en de kranten gingen in de papiercontainer.", "en": "The paint had to be taken to the recycling centre, and the newspapers went in the paper container."},
+     {"x": "Toen Joost een oude gereedschapskist pakte, zei Willemien eerst niets.", "en": "When Joost picked up an old toolbox, Willemien said nothing at first."},
+     {"x": "Die blijft. Die heeft hij zelf gemaakt.", "en": "That one stays. He made it himself.", "s": "Willemien"},
+     {"x": "Aan het eind van de week was de garage leeggehaald, op die ene kist na.", "en": "By the end of the week the garage had been cleared out, except for that one box."}
+    ],
+    [
+     {"x": "Op zaterdag kwam Daan met een zaklamp naar de garage.", "en": "On Saturday Daan came to the garage with a torch."},
+     {"x": "Hij scheen met de zaklamp in de oude meterkast en schudde zijn hoofd.", "en": "He shone the torch into the old fuse box and shook his head."},
+     {"x": "Deze meterkast kan jullie machines niet aan. Er moet een nieuwe kabel worden gelegd, en dat moet door een elektricien worden gedaan.", "en": "This fuse box can't cope with your machines. A new cable has to be laid, and that has to be done by an electrician.", "s": "Daan"},
+     {"x": "Daarna keek hij naar het dak.", "en": "Then he looked at the roof."},
+     {"x": "Dit dak is nooit geïsoleerd. Alle warmte gaat zo naar buiten. En er passen makkelijk zes zonnepanelen op.", "en": "This roof has never been insulated. All the heat goes straight out. And six solar panels would easily fit on it.", "s": "Daan"},
+     {"x": "Daan, het is een garage. Geen huis.", "en": "Daan, it's a garage. Not a house.", "s": "Clare"},
+     {"x": "Clare moest om hem lachen, maar Daan vond dat niet erg. Hij praatte gewoon verder over warmtepompen.", "en": "Clare laughed at him, but Daan didn't mind. He just went on talking about heat pumps."}
+    ],
+    [
+     {"x": "Op maandag hing er een mededeling van de gemeente aan het hek in het straatje.", "en": "On Monday a notice from the council was hanging on the fence in the lane."},
+     {"x": "Wegens werkzaamheden aan de waterleiding wordt het straatje op woensdag afgesloten. Excuses voor het ongemak.", "en": "Because of works on the water main the lane will be closed on Wednesday. Sorry for the inconvenience."},
+     {"x": "Dan komt de post woensdag zeker niet.", "en": "Then the post certainly won't come on Wednesday.", "s": "Willemien"},
+     {"x": "Op dinsdagavond zette Clare de container van Willemien aan de Appelstraat.", "en": "On Tuesday evening Clare put Willemien's bin out on the Appelstraat."}
+    ],
+    [
+     {"x": "Maar op woensdag kwam de post toch, langs een graafmachine en een gat in de weg.", "en": "But on Wednesday the post came anyway, past a digger and a hole in the road."},
+     {"x": "Er zat een brief van de verzekering bij.", "en": "There was a letter from the insurance company."},
+     {"x": "Clare maakte hem open en las hem staand op straat.", "en": "Clare opened it and read it standing in the street."},
+     {"x": "De schade aan uw bedrijf is door onze expert beoordeeld. Schade door een overstroming van de rivier is in uw polis uitgesloten. Uw claim is daarom afgewezen.", "en": "The damage to your business has been assessed by our expert. Damage from the river flooding is excluded in your policy. Your claim has therefore been rejected."},
+     {"x": "Clare las de brief nog een keer. Toen vouwde ze hem dubbel en stak hem in haar zak.", "en": "Clare read the letter once more. Then she folded it in half and put it in her pocket."},
+     {"x": "Achter haar ging de graafmachine gewoon door.", "en": "Behind her the digger just went on."}
+    ]
+   ],
+   "gloss": [
+    {"x": "de lap (lappen)", "en": "rag, cloth"},
+    {"x": "de werkbank", "en": "workbench"},
+    {"x": "uit elkaar vallen", "en": "to fall apart"},
+    {"x": "het schrift", "en": "exercise book"},
+    {"x": "bijhouden (hield bij, bijgehouden)", "en": "to keep a record of"},
+    {"x": "eiken", "en": "oak (made of oak)"},
+    {"x": "de schroef (schroeven)", "en": "screw"},
+    {"x": "de schuurmachine", "en": "sanding machine"},
+    {"x": "aan de beurt zijn", "en": "to be next, to be someone's turn"},
+    {"x": "het potje (potjes)", "en": "jar, small pot"},
+    {"x": "de stapel (stapels)", "en": "pile"},
+    {"x": "de kruk", "en": "stool"},
+    {"x": "optillen (tilde op, opgetild)", "en": "to lift"},
+    {"x": "op ... na", "en": "except for ..."},
+    {"x": "de meterkast", "en": "fuse box (the cupboard with the meters)"},
+    {"x": "aankunnen (kon aan, aangekund)", "en": "to cope with"},
+    {"x": "de kabel", "en": "cable"},
+    {"x": "de elektricien", "en": "electrician"},
+    {"x": "moeten lachen om (moest lachen om)", "en": "can't help laughing at"},
+    {"x": "het hek", "en": "fence, gate"},
+    {"x": "de waterleiding", "en": "water main, water pipe"},
+    {"x": "de graafmachine", "en": "digger"},
+    {"x": "de polis", "en": "(insurance) policy"},
+    {"x": "uitsluiten (sloot uit, uitgesloten)", "en": "to exclude"},
+    {"x": "gewoon", "en": "just, simply"},
+    {"x": "de claim", "en": "claim"},
+    {"x": "Excuses voor het ongemak.", "en": "Sorry for the inconvenience."}
+   ],
+   "questions": [
+    {"q": "What had already happened when Clare and Joost got to the warehouse?", "options": ["The floor had been taken out.", "The skip had been emptied.", "The machines had been repaired."], "answer": 0},
+    {"q": "Why does Joost write everything down?", "options": ["for the gemeente", "for the insurance", "for the owner of the warehouse"], "answer": 1},
+    {"q": "Who decides what happens to each box in the garage?", "options": ["Clare", "Joost", "Willemien"], "answer": 2},
+    {"q": "Where does the paint go?", "options": ["in the skip on the quay", "to the recycling centre", "in the paper container"], "answer": 1},
+    {"q": "What does Willemien keep? Answer in Dutch.", "accept": ["de gereedschapskist", "gereedschapskist", "een gereedschapskist", "een oude gereedschapskist", "de kist", "kist", "die kist"]},
+    {"q": "What does Daan say about the fuse box?", "options": ["It's fine for the machines.", "It can't cope with the machines; a new cable is needed.", "It must be moved to the house."], "answer": 1},
+    {"q": "How does Clare react when Daan talks about solar panels?", "options": ["She laughs at him.", "She asks how much they cost.", "She gets angry."], "answer": 0},
+    {"q": "What does the insurer write?", "options": ["They'll pay half.", "They need more photos.", "The claim has been rejected."], "answer": 2}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-04-t1",
+   "title": "Works on the water main",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Mededeling: werkzaamheden aan de waterleiding", "en": "Notice: works on the water main"},
+     {"x": "Aan de bewoners van de Appelstraat en het straatje achter de Appelstraat", "en": "To the residents of the Appelstraat and the lane behind the Appelstraat"},
+     {"x": "Deventer, 26 februari", "en": "Deventer, 26 February"}
+    ],
+    [
+     {"x": "Wat gaat er gebeuren?", "en": "What is going to happen?"},
+     {"x": "Na het hoge water van januari is er een lek gevonden in de waterleiding onder het straatje.", "en": "After the high water in January a leak was found in the water main under the lane."},
+     {"x": "De oude leiding moet worden vervangen. Er wordt een nieuwe leiding van kunststof gelegd.", "en": "The old pipe must be replaced. A new plastic pipe will be laid."}
+    ],
+    [
+     {"x": "Wanneer?", "en": "When?"},
+     {"x": "De werkzaamheden worden uitgevoerd op woensdag 3 maart, van 7.30 tot ongeveer 17.00 uur.", "en": "The works will be carried out on Wednesday 3 March, from 7.30 to about 17.00."},
+     {"x": "Het straatje wordt die dag afgesloten voor auto's. Voetgangers kunnen er wel langs.", "en": "The lane will be closed to cars that day. Pedestrians can still get past."}
+    ],
+    [
+     {"x": "Het water wordt afgesloten", "en": "The water will be turned off"},
+     {"x": "Tussen 9.00 en 14.00 uur wordt het water afgesloten in de Appelstraat, nummer 2 tot en met 24.", "en": "Between 9.00 and 14.00 the water will be turned off in the Appelstraat, numbers 2 to 24."},
+     {"x": "Tip: zet de dag ervoor een paar flessen of een emmer water klaar.", "en": "Tip: put a few bottles or a bucket of water ready the day before."},
+     {"x": "Na de werkzaamheden kan het water een tijdje bruin zijn. Zet de kraan dan een paar minuten open, tot het water weer helder is.", "en": "After the works the water may be brown for a while. Then turn the tap on for a few minutes, until the water is clear again."}
+    ],
+    [
+     {"x": "Afval", "en": "Waste"},
+     {"x": "Op woensdag kan het afval niet in het straatje worden opgehaald.", "en": "On Wednesday the waste can't be collected in the lane."},
+     {"x": "Zet uw container daarom op dinsdagavond, de avond ervoor, aan de Appelstraat. Hij wordt woensdagochtend vroeg geleegd.", "en": "So put your bin out on Tuesday evening, the evening before, on the Appelstraat. It will be emptied early on Wednesday morning."}
+    ],
+    [
+     {"x": "Auto's en garages", "en": "Cars and garages"},
+     {"x": "Op woensdag kunnen de garages in het straatje niet worden gebruikt.", "en": "On Wednesday the garages in the lane can't be used."},
+     {"x": "Auto's die om 7.30 uur nog in het straatje staan, worden verwijderd.", "en": "Cars that are still in the lane at 7.30 will be removed."}
+    ],
+    [
+     {"x": "Vragen?", "en": "Questions?"},
+     {"x": "Wij begrijpen dat de werkzaamheden overlast geven, en wij vragen uw begrip. Excuses voor het ongemak.", "en": "We understand that the works cause a nuisance, and we ask for your understanding. Sorry for the inconvenience."},
+     {"x": "Voor meer informatie kunt u contact opnemen met de gemeente, via de website of het algemene telefoonnummer.", "en": "For more information you can get in touch with the council, through the website or the general phone number."},
+     {"x": "Gemeente Deventer en het waterbedrijf", "en": "Deventer council and the water company"}
+    ]
+   ],
+   "gloss": [
+    {"x": "de waterleiding", "en": "water main, water pipe"},
+    {"x": "de kunststof", "en": "plastic (as a material)"},
+    {"x": "uitvoeren (voerde uit, uitgevoerd)", "en": "to carry out"},
+    {"x": "de voetganger (voetgangers)", "en": "pedestrian"},
+    {"x": "tot en met", "en": "up to and including"},
+    {"x": "de emmer", "en": "bucket"},
+    {"x": "klaarzetten (zette klaar, klaargezet)", "en": "to put ready"},
+    {"x": "helder", "en": "clear"},
+    {"x": "algemeen", "en": "general"},
+    {"x": "het begrip", "en": "understanding"},
+    {"x": "Excuses voor het ongemak.", "en": "Sorry for the inconvenience."}
+   ],
+   "questions": [
+    {"q": "Why must the water main be replaced?", "options": ["It's too old for the new houses.", "A leak was found after the high water.", "The gemeente wants plastic pipes everywhere."], "answer": 1},
+    {"q": "When are the works?", "options": ["on Tuesday 2 March", "on Wednesday 3 March", "on Thursday 4 March"], "answer": 1},
+    {"q": "Who can still go through the lane that day?", "options": ["cars", "pedestrians", "nobody"], "answer": 1},
+    {"q": "What does the notice advise you to do the day before?", "options": ["put some water ready", "move your car to the Appelstraat", "turn off the gas"], "answer": 0},
+    {"q": "What should you do if the water is brown after the works?", "options": ["ring the gemeente", "not drink it for a day", "turn the tap on for a few minutes"], "answer": 2},
+    {"q": "Where must the bins go?", "options": ["on the Appelstraat, on Tuesday evening", "in the lane, on Wednesday morning", "in the garage"], "answer": 0},
+    {"q": "What happens to cars still in the lane at 7.30?", "options": ["They get a fine.", "They're removed.", "Nothing, they can stay."], "answer": 1},
+    {"q": "Between which times is the water off? Answer in Dutch.", "accept": ["tussen 9.00 en 14.00 uur", "tussen negen en twee", "van negen tot twee", "9.00 tot 14.00", "9 tot 14 uur", "van 9.00 tot 14.00 uur", "tussen 9 en 14 uur", "9.00 en 14.00"]}
+   ]
+  },
+  {
+   "id": "b1-04-t2",
+   "title": "An old house, less energy",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Een oud huis, minder energie", "en": "An old house, less energy"},
+     {"x": "In veel Nederlandse steden staan huizen van honderd jaar of ouder.", "en": "In many Dutch towns there are houses that are a hundred years old or older."},
+     {"x": "Ze zijn mooi, maar vaak ook koud: de muren zijn dun, de ramen zijn oud en het tocht overal.", "en": "They're beautiful, but often cold too: the walls are thin, the windows are old and there are draughts everywhere."},
+     {"x": "Daardoor wordt er in zulke huizen veel gas verbruikt.", "en": "Because of that, a lot of gas is used in houses like these."}
+    ],
+    [
+     {"x": "Wat is er al gedaan?", "en": "What has been done already?"},
+     {"x": "In een straat met oude huizen in het oosten van het land hebben de bewoners een paar jaar geleden samen een plan gemaakt.", "en": "In a street of old houses in the east of the country, the residents made a plan together a few years ago."},
+     {"x": "Sindsdien is er veel veranderd. Bij twintig huizen is de vloer geïsoleerd, bij twaalf huizen zijn er zonnepanelen op het dak geplaatst, en drie huizen hebben een warmtepomp gekregen.", "en": "Since then a lot has changed. In twenty houses the floor has been insulated, in twelve houses solar panels have been put on the roof, and three houses have got a heat pump."},
+     {"x": "Het gasverbruik in de straat is in die tijd flink gedaald.", "en": "Gas consumption in the street has gone down a lot in that time."}
+    ],
+    [
+     {"x": "Wat kun je zelf doen?", "en": "What can you do yourself?"},
+     {"x": "Veel maatregelen zijn goedkoop en kunnen door de bewoners zelf worden gedaan.", "en": "Many measures are cheap and can be done by the residents themselves."},
+     {"x": "Tochtstrips bij ramen en deuren kunnen in een middag worden geplakt.", "en": "Draught strips can be stuck round windows and doors in an afternoon."},
+     {"x": "Achter de radiatoren kan folie worden geplakt. Dan gaat de warmte de kamer in, en niet de muur.", "en": "Foil can be stuck behind the radiators. Then the heat goes into the room, and not into the wall."},
+     {"x": "Zet de thermostaat 's nachts en als je weg bent een paar graden lager.", "en": "Turn the thermostat down a few degrees at night and when you're out."},
+     {"x": "Haal de stekker uit het stopcontact als je een apparaat niet gebruikt. En douche korter: dat bespaart gas en water.", "en": "Unplug a device when you're not using it. And take shorter showers: that saves gas and water."}
+    ],
+    [
+     {"x": "Wat moet door een vakman worden gedaan?", "en": "What must be done by a professional?"},
+     {"x": "Voor grotere klussen heb je een vakman nodig.", "en": "For bigger jobs you need a professional."},
+     {"x": "De isolatie van een dak of een vloer moet goed worden gedaan, anders kan het huis vochtig worden.", "en": "The insulation of a roof or a floor must be done properly, otherwise the house can get damp."},
+     {"x": "Zonnepanelen en een warmtepomp moeten door een installateur worden geplaatst.", "en": "Solar panels and a heat pump must be put in by an installer."},
+     {"x": "Vraag eerst advies, bijvoorbeeld bij het energieloket van je gemeente.", "en": "Ask for advice first, for example at your council's energy advice desk."}
+    ],
+    [
+     {"x": "Duurzaam en comfortabel", "en": "Sustainable and comfortable"},
+     {"x": "Een goed geïsoleerd huis is niet alleen duurzaam. Het is ook warmer en stiller, en je rekening wordt lager.", "en": "A well insulated house isn't only sustainable. It's also warmer and quieter, and your bill goes down."},
+     {"x": "Maar let op: wat het kost en wat je terugkrijgt, verandert vaak.", "en": "But note: what it costs and what you get back changes often."},
+     {"x": "Kijk daarom altijd op de website van je gemeente of van de overheid.", "en": "So always look on the website of your council or the government."}
+    ]
+   ],
+   "gloss": [
+    {"x": "tochten (het tocht)", "en": "to be draughty (there's a draught)"},
+    {"x": "zulke", "en": "such, like these"},
+    {"x": "daardoor", "en": "because of that"},
+    {"x": "het oosten", "en": "the east"},
+    {"x": "sindsdien", "en": "since then"},
+    {"x": "flink", "en": "a lot, considerably"},
+    {"x": "dalen (daalde, is gedaald)", "en": "to go down, to fall"},
+    {"x": "de maatregel (maatregelen)", "en": "measure"},
+    {"x": "de tochtstrip (tochtstrips)", "en": "draught strip"},
+    {"x": "de radiator (radiatoren)", "en": "radiator"},
+    {"x": "de folie", "en": "foil"},
+    {"x": "het apparaat", "en": "device, appliance"},
+    {"x": "douchen", "en": "to take a shower"},
+    {"x": "de vakman", "en": "professional, tradesman"},
+    {"x": "de klus (klussen)", "en": "job (around the house)"},
+    {"x": "vochtig", "en": "damp"},
+    {"x": "de installateur", "en": "installer, fitter"},
+    {"x": "het energieloket", "en": "energy advice desk"},
+    {"x": "comfortabel", "en": "comfortable"},
+    {"x": "anders", "en": "otherwise"},
+    {"x": "bijvoorbeeld", "en": "for example"}
+   ],
+   "questions": [
+    {"q": "Why do old houses use a lot of gas?", "options": ["They're very big.", "The walls are thin, the windows old and there are draughts.", "They have old cookers."], "answer": 1},
+    {"q": "In how many houses in the street has the floor been insulated?", "options": ["three", "twelve", "twenty"], "answer": 2},
+    {"q": "What has happened to gas consumption in the street?", "options": ["It has gone down a lot.", "It has stayed the same.", "It has gone up a little."], "answer": 0},
+    {"q": "Which of these can you do yourself?", "options": ["put in a heat pump", "stick draught strips round the windows", "insulate the roof"], "answer": 1},
+    {"q": "Why put foil behind a radiator?", "options": ["so that the heat goes into the room", "so that the radiator doesn't rust", "so that the wall stays clean"], "answer": 0},
+    {"q": "What can happen if insulation is done badly?", "options": ["The roof can leak.", "The house can get damp.", "The windows can break."], "answer": 1},
+    {"q": "Who must put in solar panels?", "options": ["the residents themselves", "the gemeente", "an installer"], "answer": 2},
+    {"q": "Why doesn't the article give prices?", "options": ["Prices are secret.", "Costs and what you get back change often.", "Everything is free."], "answer": 1}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-04-h1",
+   "title": "Four announcements",
+   "band": "B1",
+   "kind": "messages",
+   "speakersNote": "Four announcements: at the recycling centre, on a train, on local radio and in a supermarket",
+   "paras": [
+    [
+     {"x": "Beste bezoekers, let op. Wegens werkzaamheden aan de weegbrug sluit de milieustraat vandaag om vier uur, een uur eerder dan normaal.", "en": "Dear visitors, please note. Because of works on the weighbridge the recycling centre closes at four today, an hour earlier than usual.", "s": "Medewerker"},
+     {"x": "Chemisch afval, zoals verf en batterijen, kan vandaag alleen bij de balie bij de ingang worden ingeleverd.", "en": "Chemical waste, such as paint and batteries, can only be handed in at the desk by the entrance today.", "s": "Medewerker"},
+     {"x": "Heeft u vragen? Een medewerker in een geel hesje helpt u graag.", "en": "Do you have questions? A member of staff in a yellow vest will be glad to help you.", "s": "Medewerker"}
+    ],
+    [
+     {"x": "Dames en heren, in verband met werkzaamheden aan het spoor rijdt deze trein vandaag niet verder dan Olst.", "en": "Ladies and gentlemen, because of works on the track this train will go no further than Olst today.", "s": "Omroeper"},
+     {"x": "Tussen Olst en Zwolle worden er bussen ingezet. Reizigers naar Zwolle stappen in Olst over op de bus.", "en": "Between Olst and Zwolle buses are running instead. Passengers for Zwolle change to the bus at Olst.", "s": "Omroeper"},
+     {"x": "Uw reis duurt daardoor ongeveer een half uur langer. Excuses voor het ongemak.", "en": "Because of that your journey will take about half an hour longer. Sorry for the inconvenience.", "s": "Omroeper"},
+     {"x": "De bussen vertrekken vanaf het plein voor het station.", "en": "The buses leave from the square in front of the station.", "s": "Omroeper"}
+    ],
+    [
+     {"x": "En dan het verkeer in Deventer. De kade langs de IJssel is na het hoge water van januari nog steeds afgesloten.", "en": "And now the traffic in Deventer. The quay along the IJssel is still closed after the high water in January.", "s": "Presentator"},
+     {"x": "Er wordt gewerkt aan de muur langs het water, en dat duurt tot eind maart.", "en": "Work is going on on the wall along the water, and that will last until the end of March.", "s": "Presentator"},
+     {"x": "Fietsers worden omgeleid door het centrum. Het parkeerterrein aan de kade kan ook niet worden gebruikt.", "en": "Cyclists are being diverted through the centre. The car park on the quay can't be used either.", "s": "Presentator"},
+     {"x": "Voor auto's verandert er niets.", "en": "Nothing changes for cars.", "s": "Presentator"}
+    ],
+    [
+     {"x": "Beste klanten, de flessenautomaat bij de ingang is helaas kapot. Hij wordt vanmiddag gerepareerd.", "en": "Dear customers, the bottle machine by the entrance is unfortunately broken. It will be repaired this afternoon.", "s": "Verkoopster"},
+     {"x": "Lege flessen en blikjes kunnen tot die tijd bij de kassa worden ingeleverd.", "en": "Until then, empty bottles and cans can be handed in at the till.", "s": "Verkoopster"},
+     {"x": "Uw statiegeld krijgt u dan terug op uw kassabon. Bedankt voor uw begrip.", "en": "You'll then get your deposit back on your receipt. Thank you for your understanding.", "s": "Verkoopster"}
+    ]
+   ],
+   "gloss": [
+    {"x": "de weegbrug", "en": "weighbridge"},
+    {"x": "daardoor", "en": "because of that"},
+    {"x": "de ingang", "en": "entrance"},
+    {"x": "het hesje", "en": "vest (worn by staff)"},
+    {"x": "Olst, Zwolle", "en": "a village and a city north of Deventer"},
+    {"x": "inzetten (zette in, ingezet)", "en": "here: to put on (extra buses)"},
+    {"x": "omleiden (leidde om, omgeleid)", "en": "to divert"},
+    {"x": "het parkeerterrein", "en": "car park"},
+    {"x": "de flessenautomaat", "en": "bottle machine (for the deposit)"},
+    {"x": "het blikje (blikjes)", "en": "can (of a drink)"},
+    {"x": "eerder", "en": "earlier"},
+    {"x": "Bedankt voor uw begrip.", "en": "Thank you for your understanding."},
+    {"x": "Excuses voor het ongemak.", "en": "Sorry for the inconvenience."}
+   ],
+   "questions": [
+    {"q": "Why does the recycling centre close early?", "options": ["because of works on the weighbridge", "because of the weather", "because there's no staff"], "answer": 0},
+    {"q": "Where can you hand in paint today?", "options": ["in the big container", "at the desk by the entrance", "nowhere today"], "answer": 1},
+    {"q": "At what time does the recycling centre close today? Answer in Dutch.", "accept": ["om vier uur", "vier uur", "vier", "om 4 uur", "4 uur", "4", "16.00", "om 16.00 uur"]},
+    {"q": "How do passengers for Zwolle get there?", "options": ["They wait for the next train.", "They change to a bus in Olst.", "They take a taxi from Olst."], "answer": 1},
+    {"q": "Why is the quay closed?", "options": ["There's a market.", "Work is going on on the wall along the water.", "The water is high again."], "answer": 1},
+    {"q": "Until when does the work on the quay go on?", "options": ["the end of February", "the end of March", "the end of April"], "answer": 1},
+    {"q": "What happens to cyclists?", "options": ["They're diverted through the centre.", "They must walk.", "Nothing changes for them."], "answer": 0},
+    {"q": "Where can you hand in empty bottles in the supermarket now?", "options": ["at the bottle machine", "at the till", "at the entrance"], "answer": 1},
+    {"q": "In which announcement do you hear Excuses voor het ongemak?", "options": ["at the recycling centre", "on the train", "in the supermarket"], "answer": 1}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-04-d1",
+   "title": "Notices",
+   "lines": [
+    {"x": "Het grofvuil is vanochtend opgehaald.", "en": "The bulky waste was collected this morning."},
+    {"x": "Toen we kwamen, was de kapotte vloer al verwijderd.", "en": "When we arrived, the broken floor had already been removed."},
+    {"x": "Er wordt gewerkt aan de waterleiding.", "en": "Work is going on on the water main."},
+    {"x": "Fietsen die hier staan, worden verwijderd.", "en": "Bikes left here will be removed."},
+    {"x": "De rekening moet binnen twee weken worden betaald.", "en": "The bill must be paid within two weeks."},
+    {"x": "Batterijen mogen niet bij het restafval worden gegooid.", "en": "Batteries may not be put in the general waste."},
+    {"x": "Wegens werkzaamheden is de kade afgesloten.", "en": "Because of works the quay is closed."},
+    {"x": "Er moet een nieuwe kabel worden gelegd.", "en": "A new cable must be laid."},
+    {"x": "Het dak is nooit geïsoleerd.", "en": "The roof has never been insulated."},
+    {"x": "Excuses voor het ongemak. Wij vragen uw begrip.", "en": "Sorry for the inconvenience. We ask for your understanding."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-04-tr1",
+   "title": "Joost's list",
+   "intro": "Joost turns his list for the insurance into sentences. Use the passive. Eiken: oak. De schuurmachine: sanding machine. De werkbank: workbench. De schroef: screw.",
+   "lines": [
+    {"en": "Three oak planks have been thrown away.", "x": "Er zijn drie eiken planken weggegooid.", "alts": ["Drie eiken planken zijn weggegooid."]},
+    {"en": "Two boxes of screws have been thrown into the skip.", "x": "Er zijn twee dozen schroeven in de container gegooid.", "alts": ["Twee dozen schroeven zijn in de container gegooid.", "Er zijn twee dozen met schroeven in de container gegooid.", "Twee dozen met schroeven zijn in de container gegooid."]},
+    {"en": "The sanding machine has been dried, but it doesn't work any more.", "x": "De schuurmachine is gedroogd, maar hij werkt niet meer.", "alts": ["De schuurmachine is gedroogd, maar die werkt niet meer.", "De schuurmachine is gedroogd, maar hij doet het niet meer."]},
+    {"en": "The saw must still be checked by an electrician.", "x": "De zaag moet nog door een elektricien worden gecontroleerd.", "alts": ["De zaag moet nog door een elektricien gecontroleerd worden.", "De zaag moet nog worden gecontroleerd door een elektricien.", "De zaag moet nog gecontroleerd worden door een elektricien."]},
+    {"en": "The workbench can't be repaired.", "x": "De werkbank kan niet worden gerepareerd.", "alts": ["De werkbank kan niet gerepareerd worden."]},
+    {"en": "The customers' furniture is dry; nothing has been thrown away.", "x": "De meubels van de klanten zijn droog; er is niets weggegooid.", "alts": ["De meubels van de klanten zijn droog, er is niets weggegooid.", "De meubels van de klanten zijn droog. Er is niets weggegooid.", "De meubels van de klanten zijn droog; er is niks weggegooid."]},
+    {"en": "The list has been sent to the insurance company.", "x": "De lijst is naar de verzekering gestuurd.", "alts": ["De lijst is naar de verzekering verstuurd.", "De lijst is naar de verzekeraar gestuurd.", "De lijst is naar de verzekeraar verstuurd."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-04-b1",
+   "title": "New rules for waste",
+   "sents": [
+    {"x": "Let op: vanaf maandag 8 maart worden de containers een uur eerder geleegd.", "en": "Please note: from Monday 8 March the bins will be emptied an hour earlier."},
+    {"x": "Zet uw container daarom voor 7.00 uur aan de straat.", "en": "So put your bin out on the street before 7.00."},
+    {"x": "Oud papier moet in een doos worden gedaan of met een touw worden vastgebonden.", "en": "Old paper must be put in a box or tied up with string."},
+    {"x": "Batterijen mogen niet bij het restafval worden gegooid.", "en": "Batteries may not be put in the general waste."},
+    {"x": "Ze kunnen in veel winkels in een speciale bak worden ingeleverd.", "en": "They can be handed in at many shops, in a special box."},
+    {"x": "Grofvuil wordt alleen op afspraak opgehaald.", "en": "Bulky waste is only collected by appointment."},
+    {"x": "Heeft u vragen? Dan kunt u een e-mail sturen naar de gemeente.", "en": "Do you have questions? Then you can send an email to the council."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-04-sc1",
+   "title": "At the recycling centre",
+   "brief": "You're at the recycling centre with a trailer (de aanhanger). The man starts with u; when he says je, say je too.",
+   "turns": [
+    {"npc": "Goedemorgen. Wat heeft u bij u?", "npcEn": "Good morning. What have you got with you?", "intent": "Say you've got three tins of paint, a broken chair and an old lamp.", "accept": ["Goedemorgen. Ik heb drie blikken verf, een kapotte stoel en een oude lamp.", "Drie blikken verf, een kapotte stoel en een oude lamp.", "Ik heb een kapotte stoel, een oude lamp en drie blikken verf bij me."], "free": true, "require": [
+     {"label": "the paint", "type": "regex", "pattern": "verf"},
+     {"label": "the chair", "type": "regex", "pattern": "stoel"},
+     {"label": "the lamp", "type": "regex", "pattern": "lamp"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "De stoel kan in de container voor hout, en de lamp bij de elektrische apparaten. Maar verf mag hier niet in. Die moet bij het klein chemisch afval worden ingeleverd.", "npcEn": "The chair can go in the container for wood, and the lamp with the electrical appliances. But paint can't go in here. That has to be handed in with the small chemical waste.", "intent": "You don't know where the chemical waste goes. Ask him to explain where it is.", "accept": ["Sorry, waar is dat precies?", "Waar moet ik de verf dan inleveren? Kunt u dat uitleggen?", "Pardon, waar is het chemisch afval? Dat zie ik niet."], "free": true, "require": [
+     {"label": "ask where", "type": "regex", "pattern": "\\bwaar\\b"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Ziet u dat gebouwtje achter de containers, met het groene dak? Daar is een aparte balie. Zeg trouwens maar je, hoor.", "npcEn": "Do you see that little building behind the containers, with the green roof? There's a separate counter there. And just call me je, by the way.", "intent": "Thank him, saying je now. Then say there's more in your trailer: old planks from your warehouse, which stood under water.", "accept": ["Dank je! Er zit trouwens nog meer in de aanhanger: oude planken uit ons pakhuis.", "Bedankt. Ik heb ook nog oude planken uit het pakhuis in mijn aanhanger.", "Dank je wel. In de aanhanger liggen ook nog planken uit ons pakhuis."], "free": true, "require": [
+     {"label": "say thank you", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "the planks", "type": "regex", "pattern": "plank|hout"},
+     {"label": "say je now, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat zie ik. Die aanhanger is wel erg vol. Eigenlijk mag je per keer maar een kleine aanhanger brengen.", "npcEn": "So I see. That trailer is very full. Actually you're only allowed to bring a small trailer each time.", "intent": "Negotiate: say it's only a little more, it's damage from the flood, and ask if he can make an exception this once.", "accept": ["Het is maar een beetje meer. Het is schade van het hoge water. Kun je deze ene keer een uitzondering maken?", "Ik weet het, maar het komt uit ons pakhuis, dat onder water heeft gestaan. Mag het vandaag één keer?", "Het is echt maar een klein beetje te veel. Het hout is van de overstroming. Kan het vandaag niet even?"], "free": true, "require": [
+     {"label": "the flood", "type": "regex", "pattern": "water|overstroming|schade|pakhuis"},
+     {"label": "ask for an exception", "type": "regex", "pattern": "uitzondering|één keer|een keer|deze keer|vandaag|nu"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say je now, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Van het hoge water? Bij de kade? Nou, vooruit dan. Maar dan wel goed sorteren: het hout links, het metaal rechts.", "npcEn": "From the high water? By the quay? Oh, go on then. But sort it properly: the wood on the left, the metal on the right.", "intent": "Promise to sort it all, and ask him if he has a moment to help you with the heaviest planks.", "accept": ["Dat beloof ik. Heb je even tijd om me te helpen met de zwaarste planken?", "Natuurlijk, ik sorteer alles goed. Kun je me even helpen met de grote planken? Die zijn zwaar.", "Dat doe ik. Wil je even helpen om de zware planken uit de aanhanger te tillen?"], "free": true, "require": [
+     {"label": "promise to sort it", "type": "regex", "pattern": "beloof|sorteer|natuurlijk|doe ik|zeker|prima|goed"},
+     {"label": "ask for help", "type": "regex", "pattern": "help|helpen|tillen"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say je now, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Tuurlijk. Wacht, ik pak even handschoenen. En vergeet die verf niet, hè?", "npcEn": "Sure. Wait, I'll get some gloves. And don't forget that paint, will you?", "intent": "Thank him, and say you'll take the paint to the counter straight away.", "accept": ["Bedankt! Ik breng de verf meteen naar de balie.", "Dank je wel. Ik breng de verf zo meteen weg.", "Top, dank je. De verf gaat meteen naar de balie."], "require": [
+     {"label": "say thank you", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "the paint", "type": "regex", "pattern": "verf"},
+     {"label": "straight away", "type": "regex", "pattern": "meteen|direct|zo|nu"},
+     {"label": "say je now, not u", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-04-k1",
+   "title": "Waste and energy at home",
+   "brief": "Short questions want one or two sentences; Middle ones three to five. Each question says which it is.",
+   "prompts": [
+    {"role": "ask", "en": "At the recycling centre the man says your paint must go to klein chemisch afval. You don't know what he means. Ask him. (Short)", "hints": ["Sorry, wat bedoelt u met ...?", "Waar is dat?"], "model": [{"x": "Sorry, wat bedoelt u met klein chemisch afval? En waar kan ik dat inleveren?", "en": "Sorry, what do you mean by small chemical waste? And where can I hand it in?"}]},
+    {"x": "Wat doe jij met oud glas en oud papier?", "en": "What do you do with old glass and old paper? (Short)", "s": "Noor", "hints": ["Glas breng ik ...", "Papier gaat ..."], "model": [{"x": "Glas breng ik naar de glasbak op de hoek.", "en": "I take glass to the bottle bank on the corner."}, {"x": "Papier gaat in de blauwe container, en die wordt elke twee weken geleegd.", "en": "Paper goes in the blue bin, and that's emptied every two weeks."}]},
+    {"x": "Je buurman zet zijn oude bank op de verkeerde dag aan de straat. Wat zeg je tegen hem?", "en": "Your neighbour puts his old sofa out on the street on the wrong day. What do you say to him? (Short)", "s": "Willemien", "hints": ["Weet je dat ...?", "Het grofvuil wordt pas ..."], "model": [{"x": "Weet je dat het grofvuil pas op donderdag wordt opgehaald?", "en": "Do you know that bulky waste isn't collected till Thursday?"}, {"x": "Misschien kun je de bank nog even in je schuur zetten.", "en": "Maybe you could put the sofa in your shed for now."}]},
+    {"x": "Leg eens uit hoe het afval wordt opgehaald waar jij woont.", "en": "Explain how waste is collected where you live. (Middle)", "s": "Joost", "hints": ["Bij ons wordt ...", "Papier en glas ...", "Grofvuil moet ..."], "model": [{"x": "Bij ons wordt het restafval elke week opgehaald.", "en": "Where I live general waste is collected every week."}, {"x": "Plastic en blik worden apart opgehaald, in een gele zak.", "en": "Plastic and cans are collected separately, in a yellow bag."}, {"x": "Glas moet je zelf naar de glasbak brengen.", "en": "You have to take glass to the bottle bank yourself."}, {"x": "Grofvuil moet je naar de milieustraat brengen, of je maakt een afspraak met de gemeente.", "en": "You have to take bulky waste to the recycling centre, or you make an appointment with the council."}]},
+    {"x": "Wat is er in jouw huis gedaan om energie te besparen, en wat moet er nog gebeuren?", "en": "What has been done in your home to save energy, and what still has to be done? (Middle)", "s": "Daan", "hints": ["Vorig jaar is ...", "Er zijn ...", "Maar ... moet nog ..."], "model": [{"x": "Vorig jaar is de zolder geïsoleerd.", "en": "Last year the loft was insulated."}, {"x": "Er zijn ook nieuwe ramen in de woonkamer geplaatst.", "en": "New windows have also been put in the living room."}, {"x": "Maar de vloer moet nog worden geïsoleerd, want het is beneden nog steeds koud.", "en": "But the floor still has to be insulated, because it's still cold downstairs."}]},
+    {"x": "Je kraan lekt al een paar dagen. Bel je huisbaas.", "en": "Your tap has been leaking for a few days. Ring your landlord. (Short)", "s": "Willemien", "hints": ["Goedemorgen, met ...", "De kraan in ...", "Kan er ...?"], "model": [{"x": "Goedemorgen, met Sam de Jong. De kraan in de keuken lekt al een paar dagen.", "en": "Good morning, this is Sam de Jong. The tap in the kitchen has been leaking for a few days."}, {"x": "Kan er deze week iemand komen om hem te repareren?", "en": "Could someone come this week to repair it?"}]},
+    {"x": "Vergelijk hoe er in jouw land en in Nederland met afval wordt omgegaan.", "en": "Compare how waste is dealt with in your country and in the Netherlands. (Middle)", "s": "Joost", "hints": ["In mijn land wordt ...", "In Nederland ...", "Wat ik beter vind, is ..."], "model": [{"x": "In mijn land wordt het afval minder goed gescheiden dan in Nederland.", "en": "In my country waste is separated less well than in the Netherlands."}, {"x": "Bij ons gaat bijna alles in één container.", "en": "Where I come from almost everything goes in one bin."}, {"x": "In Nederland heb je containers voor papier, glas, plastic en gft.", "en": "In the Netherlands you have bins for paper, glass, plastic and kitchen waste."}, {"x": "Dat vond ik eerst lastig, maar nu vind ik het beter voor het milieu.", "en": "At first I found that difficult, but now I think it's better for the environment."}]},
+    {"x": "Vraag bij de milieustraat waar je oude batterijen kunt inleveren.", "en": "Ask at the recycling centre where you can leave old batteries. (Short)", "s": "Noor", "hints": ["Pardon, waar kan ik ...?", "Moeten die ...?"], "model": [{"x": "Pardon, waar kan ik deze oude batterijen inleveren?", "en": "Excuse me, where can I hand in these old batteries?"}, {"x": "Moeten die ook naar de balie voor chemisch afval?", "en": "Do they also have to go to the chemical waste counter?"}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-04-w1",
+   "title": "A notice in the hall",
+   "prompt": "Write a notice for the hall of your building: bulky waste will be collected. Say when, what may be put out, what may not, and where. Use the passive. 50 to 90 words.",
+   "minWords": 50,
+   "maxWords": 90,
+   "plan": ["A title, for example Let op! Grofvuil", "When it's collected, and when things may be put out", "What may be put out", "What may not, and where that must go", "Who to ask, or Bedankt voor uw medewerking"],
+   "checks": [
+    {"label": "At least 50 words", "type": "minWords", "n": 50},
+    {"label": "Bulky waste: grofvuil", "type": "regex", "pattern": "grofvuil"},
+    {"label": "The passive: wordt or worden", "type": "regex", "pattern": "\\b(wordt|worden)\\b"},
+    {"label": "A day or a time", "type": "regex", "pattern": "maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|\\buur\\b|\\d"},
+    {"label": "What is not allowed: niet", "type": "regex", "pattern": "\\bniet\\b|\\bgeen\\b"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Let op! Grofvuil. Op vrijdag 12 maart wordt het grofvuil opgehaald. U kunt uw spullen op donderdagavond na 19.00 uur naast de ingang zetten. Oude meubels, matrassen en kapotte fietsen mogen buiten worden gezet. Verf, batterijen en elektrische apparaten worden niet meegenomen. Die moeten naar de milieustraat worden gebracht. Zet ook geen vuilniszakken bij het grofvuil. Vragen? Bel de beheerder. Bedankt voor uw medewerking."
+  },
+  {
+   "id": "b1-04-w2",
+   "title": "A leak",
+   "prompt": "Write an email to your landlord about a leak or a problem with the heating: what is wrong, what has been done already, what still must be done, and by when. Write formally, with u. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Geachte ...,", "The problem, and since when", "What has been done already (is or zijn + participle)", "What still must be done (moet worden ...)", "By when, and why it's urgent (omdat or want)", "A closing line and Met vriendelijke groet"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "Aanhef: Geachte", "type": "regex", "pattern": "geachte"},
+    {"label": "u or uw", "type": "regex", "pattern": "\\b(u|uw)\\b"},
+    {"label": "What has been done: is or zijn + participle", "type": "regex", "pattern": "\\b(is|zijn)\\b[^.?!]*\\b\\w*ge\\w+[dt]\\b"},
+    {"label": "What must be done: a modal with worden", "type": "regex", "pattern": "\\b(moet|moeten|kan|kunnen)\\b[^.?!]*\\bworden\\b"},
+    {"label": "A reason with omdat or want", "type": "regex", "pattern": "\\b(omdat|want)\\b"},
+    {"label": "Afsluiting: Met vriendelijke groet", "type": "regex", "pattern": "met vriendelijke groet"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Geachte heer De Vries, Ik schrijf u omdat er sinds vorige week een lek is in de badkamer van mijn appartement. Er komt water uit de leiding onder de wastafel, vooral als ik de kraan open heb. Ik heb de kraan onder de wastafel dichtgedraaid, en het water is opgeruimd. Er is ook een emmer onder de leiding gezet. Maar de leiding moet zo snel mogelijk worden gerepareerd, want het plafond van de buren beneden is al een beetje nat. Kan er deze week een loodgieter worden gestuurd? Ik ben op maandag en woensdag de hele dag thuis. In de bijlage vindt u twee foto's van het lek. Bij voorbaat dank voor uw snelle reactie. Met vriendelijke groet, Amira Mansour"
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"The bin bags have been collected\": which one?", "options": ["De vuilniszakken hebben opgehaald.", "De vuilniszakken zijn opgehaald.", "De vuilniszakken zijn opgehaald geworden."], "answer": 1, "why": "Zijn + participle, no geworden.", "lesson": "b1-04-l1"},
+  {"kind": "choose", "q": "Where does the cardboard go?", "x": "Papier en karton worden in de blauwe container gedaan.", "options": ["in the blue bin", "in the bottle bank", "to the recycling centre"], "answer": 0, "why": "De blauwe container = the blue bin.", "lesson": "b1-04-l1"},
+  {"kind": "gap", "q": "Toen ik bij de glasbak kwam, ___ hij al geleegd.", "x": "was", "en": "When I got to the bottle bank, it had already been emptied.", "why": "Done before then: was.", "lesson": "b1-04-l1"},
+  {"kind": "gap", "q": "Het pakhuis ___ helemaal leeggehaald.", "x": "is", "en": "The warehouse has been completely cleared out.", "why": "Done, one thing: is.", "lesson": "b1-04-l1"},
+  {"kind": "gap", "q": "Ik weet niet of ___. (de verf, al, inleveren)", "x": "de verf al is ingeleverd", "alts": ["de verf al ingeleverd is"], "en": "I don't know if the paint has been handed in yet.", "why": "Verb last after of: is ingeleverd.", "lesson": "b1-04-l1"},
+  {"kind": "type", "en": "The old sofa has been put out on the street.", "x": "De oude bank is aan de straat gezet.", "alts": ["De oude bank is buiten gezet.", "De oude bank is op straat gezet."], "why": "Zijn + participle.", "lesson": "b1-04-l1"},
+  {"kind": "type", "en": "When Clare arrived, the skip had already been put there.", "x": "Toen Clare aankwam, was de container al geplaatst.", "alts": ["Toen Clare kwam, was de container al geplaatst.", "Toen Clare aankwam, was de container al neergezet.", "Toen Clare kwam, was de container al neergezet."], "why": "Done before then: was geplaatst.", "lesson": "b1-04-l1"},
+  {"kind": "choose", "q": "\"The windows must be replaced\": which one?", "options": ["De ramen moeten worden vervangen.", "De ramen moeten vervangen.", "De ramen moet worden vervangen."], "answer": 0, "why": "Modal + worden + participle; ramen, more than one: moeten.", "lesson": "b1-04-l2"},
+  {"kind": "choose", "q": "What is going on upstairs?", "x": "Boven wordt er geverfd.", "options": ["Someone is painting.", "Someone is sleeping.", "Someone is moving furniture."], "answer": 0, "why": "Verven = to paint.", "lesson": "b1-04-l2"},
+  {"kind": "gap", "q": "De oude leiding moet nog ___ vervangen.", "x": "worden", "en": "The old pipe still has to be replaced.", "why": "After a modal: worden.", "lesson": "b1-04-l2"},
+  {"kind": "gap", "q": "___ wordt in onze straat veel energie bespaard.", "x": "Er", "en": "A lot of energy is being saved in our street.", "why": "An indefinite subject: er first.", "lesson": "b1-04-l2"},
+  {"kind": "fix", "bad": "Er wordt de kraan morgen gerepareerd.", "x": "De kraan wordt morgen gerepareerd.", "alts": ["Morgen wordt de kraan gerepareerd."], "en": "The tap is being repaired tomorrow.", "why": "A known thing: no er.", "lesson": "b1-04-l2"},
+  {"kind": "fix", "bad": "Het lek moet snel gerepareerd wordt.", "x": "Het lek moet snel gerepareerd worden.", "alts": ["Het lek moet snel worden gerepareerd."], "en": "The leak must be repaired quickly.", "why": "After a modal: worden.", "lesson": "b1-04-l2"},
+  {"kind": "type", "en": "The heat pump can be put in next week.", "x": "De warmtepomp kan volgende week worden geplaatst.", "alts": ["De warmtepomp kan volgende week geplaatst worden.", "De warmtepomp kan volgende week worden geïnstalleerd.", "De warmtepomp kan volgende week geïnstalleerd worden.", "Volgende week kan de warmtepomp worden geplaatst.", "Volgende week kan de warmtepomp geplaatst worden."], "why": "Modal + worden + participle.", "lesson": "b1-04-l2"},
+  {"kind": "type", "en": "Someone is ringing the doorbell.", "x": "Er wordt aangebeld.", "alts": ["Er wordt gebeld."], "why": "No subject: er wordt.", "lesson": "b1-04-l2"},
+  {"kind": "choose", "q": "Why is the swimming pool closed?", "x": "Wegens onderhoud is het zwembad tot 1 april gesloten.", "options": ["because of the flood", "for maintenance", "because there's no staff"], "answer": 1, "why": "Wegens onderhoud = for maintenance.", "lesson": "b1-04-l3"},
+  {"kind": "choose", "q": "\"In connection with\": which one?", "options": ["in verband van", "in verbinding met", "in verband met"], "answer": 2, "why": "In verband met.", "lesson": "b1-04-l3"},
+  {"kind": "gap", "q": "Het is niet ___ om hier je fiets neer te zetten.", "x": "toegestaan", "en": "You're not allowed to leave your bike here.", "why": "Toegestaan = allowed.", "lesson": "b1-04-l3"},
+  {"kind": "gap", "q": "De ___ aan de brug duren tot eind april.", "x": "werkzaamheden", "en": "The works on the bridge go on until the end of April.", "why": "De werkzaamheden = the works.", "lesson": "b1-04-l3"},
+  {"kind": "fix", "bad": "In verband van het slechte weer gaat de markt niet door.", "x": "In verband met het slechte weer gaat de markt niet door.", "en": "Because of the bad weather the market is off.", "why": "In verband met, never van.", "lesson": "b1-04-l3"},
+  {"kind": "type", "en": "The road will be closed because of works.", "x": "De weg wordt wegens werkzaamheden afgesloten.", "alts": ["Wegens werkzaamheden wordt de weg afgesloten.", "De weg wordt afgesloten wegens werkzaamheden.", "In verband met werkzaamheden wordt de weg afgesloten.", "De weg wordt in verband met werkzaamheden afgesloten."], "why": "Wegens + a noun; wordt afgesloten.", "lesson": "b1-04-l3"},
+  {"kind": "order", "en": "Because of works, the water will be turned off on Monday.", "x": "Wegens werkzaamheden wordt het water op maandag afgesloten.", "alts": ["Op maandag wordt het water wegens werkzaamheden afgesloten.", "Het water wordt op maandag wegens werkzaamheden afgesloten."], "chips": ["wegens", "werkzaamheden", "wordt", "het", "water", "op", "maandag", "afgesloten"], "why": "After wegens werkzaamheden the verb comes second: wordt het water.", "lesson": "b1-04-l3"}
+ ]
+}

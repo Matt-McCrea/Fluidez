@@ -22,20 +22,44 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     var imp = f.imp && !noCommand ? [['jij', (function () { var d = dropD(f.imp), m = rf ? 'je' : ''; return sp(f.imp, m) + '!' + (d ? ' (or ' + sp(d, m) + '!)' : ''); })()], ['u', (v.v === 'zijn' ? 'weest u' : sp(ott.u || f.imp, rf ? 'u zich' : 'u')) + '!'], ['let’s (wij)', 'laten we ' + (rf ? 'ons ' : '') + (f.inf || v.v) + '!']].filter(function (r) { return !(r[0] === 'let’s (wij)' && /^(worden|zijn)$/.test(v.v)); }) : [];
     var SG2 = { willen: 'wou', verraden: 'verraadde', jagen: 'jaagde' }, PL2 = { verraden: 'verraadden', jagen: 'jaagden' }, SG = { ik: 1, jij: 1, u: 1, hij: 1 };
     var IX = ['ik', 'jij', 'u', 'hij', 'wij', 'jullie', 'zij'];
+    var vd = f.vd && f.vd !== '-' ? f.vd : '', inf = f.inf || v.v, pr = function (k) { return rf ? RP[k] + ' ' : ''; };
+    var ZUL = ['zal', 'zult', 'zult', 'zal', 'zullen', 'zullen', 'zullen'], ZOU = ['zou', 'zou', 'zou', 'zou', 'zouden', 'zouden', 'zouden'];
+    var WORD = ['word', 'wordt', 'wordt', 'wordt', 'worden', 'worden', 'worden'], WERD = ['werd', 'werd', 'werd', 'werd', 'werden', 'werden', 'werden'];
+    var WAS = ['was', 'was', 'was', 'was', 'waren', 'waren', 'waren'], HAD = ['had', 'had', 'had', 'had', 'hadden', 'hadden', 'hadden'], HAB = z ? 'zijn' : 'hebben';
+    /* one row per person; fn(person key, index) gives the form, alt the second spelling printed (or ...) */
+    function rowsOf(fn, alt) { return ROWS.map(function (p) { var i = IX.indexOf(p[1]), a = alt ? alt(p[1], i) : ''; return [p[0], fn(p[1], i) + (a ? ' (or ' + a + ')' : '')]; }); }
     var out = [{ id: 'ott', name: 'Present', te: 'onvoltooid tegenwoordige tijd', rows: ROWS.map(function (p) { return [p[0], cell(p[1], ott[p[1]], presTwo(p[1], ott[p[1]]))]; }) },
       { id: 'ovt', name: 'Simple past', te: 'onvoltooid verleden tijd', rows: ovt.sg ? ROWS.map(function (p) { var sg = SG[p[1]]; return [p[0], cell(p[1], sg ? ovt.sg : ovt.pl || ovt.sg, (sg ? SG2 : PL2)[v.v])]; }) : [] },
-      { id: 'vtt', name: 'Perfect (did, have done)', te: 'voltooid tegenwoordige tijd', rows: f.vd && f.vd !== '-' ? ROWS.map(function (p) { var i = IX.indexOf(p[1]), also = []; if (p[1] === 'u' && !z) also.push('hebt'); if (both) also.push(AZ[i]); return [p[0], A[i] + ' ' + (rf ? RP[p[1]] + ' ' : '') + f.vd + (also.length ? ' (or ' + also.join(', ') + ')' : '')]; }) : [] },
-      { id: 'imp', name: 'Command', te: 'gebiedende wijs', rows: imp },
-      { id: 'nonfinite', name: 'Other forms', te: 'overige vormen', rows: [['infinitive', (rf ? 'zich ' : '') + (f.inf || v.v)]].concat(f.vd && f.vd !== '-' ? [['past participle', f.vd]] : []) }];
+      { id: 'vtt', name: 'Perfect (did, have done)', te: 'voltooid tegenwoordige tijd', rows: vd ? ROWS.map(function (p) { var i = IX.indexOf(p[1]), also = []; if (p[1] === 'u' && !z) also.push('hebt'); if (both) also.push(AZ[i]); return [p[0], A[i] + ' ' + (rf ? RP[p[1]] + ' ' : '') + f.vd + (also.length ? ' (or ' + also.join(', ') + ')' : '')]; }) : [] },
+      { id: 'vvt', name: 'Past perfect (had done)', te: 'voltooid verleden tijd', rows: vd ? rowsOf(function (k, i) { return (z ? WAS : HAD)[i] + ' ' + pr(k) + vd; }, both ? function (k, i) { return WAS[i] + ' ' + pr(k) + vd; } : null) : [] },
+      { id: 'toek', name: 'Future (will do)', te: 'onvoltooid toekomende tijd', rows: modal && v.v === 'zullen' ? [] : rowsOf(function (k, i) { return ZUL[i] + ' ' + pr(k) + inf; }, function (k) { return /^(jij|u)$/.test(k) ? 'zal ' + pr(k) + inf : ''; }) },
+      { id: 'vtoek', name: 'Future perfect (will have done)', te: 'voltooid toekomende tijd', rows: vd && !modal ? rowsOf(function (k, i) { return ZUL[i] + ' ' + pr(k) + vd + ' ' + HAB; }, function (k, i) { return /^(jij|u)$/.test(k) ? 'zal ' + pr(k) + vd + ' ' + HAB : both ? ZUL[i] + ' ' + pr(k) + vd + ' zijn' : ''; }) : [] },
+      { id: 'cond', name: 'Conditional (would do)', te: 'conditionalis', rows: modal && v.v === 'zullen' ? [] : rowsOf(function (k, i) { return ZOU[i] + ' ' + pr(k) + inf; }) },
+      { id: 'condp', name: 'Conditional perfect (would have done)', te: 'conditionalis perfectum', rows: vd && !modal ? rowsOf(function (k, i) { return ZOU[i] + ' ' + pr(k) + vd + ' ' + HAB; }, both ? function (k, i) { return ZOU[i] + ' ' + pr(k) + vd + ' zijn'; } : null) : [] }];
+    /* the passive, for verbs that take an object: worden makes the action, zijn the state it leaves; the doer follows with door */
+    var pas = v.tr && vd && !rf && !modal && !thing && !/^(worden|zijn)$/.test(v.v);
+    function pasRows(fn) { return pas ? rowsOf(fn) : []; }
+    out = out.concat([
+      { id: 'pas', name: 'Passive with worden, present (is done)', te: 'passief, onvoltooid tegenwoordige tijd', rows: pasRows(function (k, i) { return WORD[i] + ' ' + vd; }) },
+      { id: 'paso', name: 'Passive with worden, past (was done)', te: 'passief, onvoltooid verleden tijd', rows: pasRows(function (k, i) { return WERD[i] + ' ' + vd; }) },
+      { id: 'pasp', name: 'Passive with worden, perfect (has been done)', te: 'passief, voltooid tegenwoordige tijd', rows: pasRows(function (k, i) { return AZ[i] + ' ' + vd; }) },
+      { id: 'zpas', name: 'Passive with zijn, present (is done, a state)', te: 'zijn-passief, onvoltooid tegenwoordige tijd', rows: pasRows(function (k, i) { return AZ[i] + ' ' + vd; }) },
+      { id: 'zpaso', name: 'Passive with zijn, past (was done, a state)', te: 'zijn-passief, onvoltooid verleden tijd', rows: pasRows(function (k, i) { return WAS[i] + ' ' + vd; }) },
+      { id: 'zpasp', name: 'Passive with zijn, perfect (has been done, a state)', te: 'zijn-passief, voltooid tegenwoordige tijd', rows: pasRows(function (k, i) { return AZ[i] + ' ' + vd + ' geweest'; }) }]);
+    /* the te-infinitive puts te inside a separable verb: op te bellen; modals take none */
+    var teInf = modal ? '' : sep && inf.indexOf(sep) === 0 ? sep + ' te ' + inf.slice(sep.length) : (rf ? 'zich ' : '') + 'te ' + inf;
+    var sub = sep && ott.hij && ovt.sg ? [['subordinate clause, present', 'dat hij ' + ott.hij], ['subordinate clause, past', 'dat hij ' + ovt.sg]] : [];
+    out.push({ id: 'imp', name: 'Command', te: 'gebiedende wijs', rows: imp });
+    out.push({ id: 'nonfinite', name: 'Other forms', te: 'overige vormen', rows: [['infinitive', (rf ? 'zich ' : '') + inf]].concat(teInf ? [['te-infinitive', teInf]] : [], f.vt ? [['present participle', f.vt]] : [], vd ? [['past participle', vd]] : [], sub) });
     return out;
   } }, code: 'nl', name: 'Dutch', bcp: 'nl-NL', app: 'nederlands',
   /* English heads: can, must, may, shall take no to; a reflexive verb says so */
   extra: function (idx) { idx.list.forEach(function (e) { if (!e.verb) return; e.en = e.en.replace(/^to (can|must|may|shall)\b/, '$1'); if (e.x === 'gedragen') e.en = 'to behave (zich gedragen)'; if (e.x === 'herinneren') e.en = 'to remember (zich herinneren), remind'; }); },
   appName: 'Vlot', glob: 'NL', text: window.NL,
   accents: ['é', 'è', 'ë', 'ï', 'ö', 'ü', 'á', 'ó'],
-  path: function (p) { return ({ ott: 'present', ovt: 'simple past', vd: 'past participle', imp: 'command' }[p[0]] || '') + (p[1] && p[1] !== 'jinv' ? ', ' + p[1] : ''); },
+  path: function (p) { return ({ ott: 'present', ovt: 'simple past', vtt: 'perfect', vvt: 'past perfect', toek: 'future', vtoek: 'future perfect', cond: 'conditional', condp: 'conditional perfect', pas: 'passive, present', paso: 'passive, past', pasp: 'passive, perfect', zpas: 'zijn-passive, present', zpaso: 'zijn-passive, past', zpasp: 'zijn-passive, perfect', vd: 'past participle', vt: 'present participle', inf: 'infinitive', imp: 'command' }[p[0]] || '') + (p[1] && p[1] !== 'jinv' ? ', ' + p[1] : ''); },
   info: function (h) { var w = h.e.word; return w && w.pos === 'n' ? [w.art || w.g || '', w.pl ? 'plural ' + w.pl : ''].filter(Boolean).join(', ') : h.e.verb ? 'verb' : ''; },
-  table: function (e, p) { var v = e.verb; if (!v || !v.f) return null; if (p && p[0] === 'ovt') return { head: ['Simple past', ''], rows: [['ik, jij, hij', v.f.ovt.sg], ['wij, jullie, zij', v.f.ovt.pl], ['participle', v.f.vd]] }; var f = v.f.ott || {}; return { head: ['Present', ''], rows: ['ik', 'jij', 'u', 'hij', 'wij', 'jullie', 'zij'].map(function (k) { return [k, f[k] || '']; }).concat(v.f.vd ? [['participle', v.f.vd]] : []) }; },
+  table: function (e, p) { var v = e.verb; if (!v || !v.f) return null; if (p && p[0] === 'vt') return { head: ['Participles', ''], rows: [['present participle', v.f.vt || ''], ['past participle', v.f.vd || '']] }; if (p && p[0] === 'ovt') return { head: ['Simple past', ''], rows: [['ik, jij, hij', v.f.ovt.sg], ['wij, jullie, zij', v.f.ovt.pl], ['participle', v.f.vd]] }; var f = v.f.ott || {}; return { head: ['Present', ''], rows: ['ik', 'jij', 'u', 'hij', 'wij', 'jullie', 'zij'].map(function (k) { return [k, f[k] || '']; }).concat(v.f.vd ? [['participle', v.f.vd]] : []) }; },
   proofNote: 'de and het, the -e of adjectives, verb endings, word order, the perfect, niet and geen, plurals, and some set phrases',
   proof: function (text, idx, h) {
     var P = idx.pf || (idx.pf = (function () {
@@ -258,4 +282,30 @@ Desk.lang.check = function (c, text) {
   var g0 = L.grade, W = { zij: 'ze', jij: 'je', wij: 'we' };
   function weak(s) { var t = L.fold(String(s || '')).split(' '); return t.map(function (w, i) { return (i === 0 || i === t.length - 1) && W[w] ? W[w] : w; }).join(' '); }   /* first or last: never jij boek */
   if (g0) L.grade = function (given, it) { var r = g0(given, it); if (r.ok) return r; var g = weak(given); return [it.x].concat(it.alts || []).some(function (a) { return a && weak(a) === g; }) ? { ok: true, near: false, note: '' } : r; };
+})(Desk.lang);
+/* de and het are graded lightly (docs/dutch/PLAN.md): an answer of three or more words whose only fault is de for het or het for de, with what follows from it
+   (die for dat, deze for dit, the adjective's -e), counts as right and says which article it is. Shorter answers, which are the ones that teach de and het, stay strict. */
+(function (L) {
+  var g0 = L.grade, SWAP = { de: 'het', het: 'de', die: 'dat', dat: 'die', deze: 'dit', dit: 'deze' };
+  function words(s) { return L.fold(String(s || '')).split(' ').filter(Boolean); }
+  function note(given, it) {
+    var g = words(given); if (g.length < 3) return '';
+    var acc = [it.x].concat(it.alts || []).filter(Boolean), i, a, k, d, art, shown;
+    for (i = 0; i < acc.length; i++) {
+      a = words(acc[i]); if (a.length !== g.length) continue;
+      d = []; for (k = 0; k < a.length; k++) if (a[k] !== g[k]) d.push(k);
+      if (!d.length || d.length > 3) continue;
+      art = -1;
+      if (!d.every(function (j) {
+        if ((a[j] === 'de' && g[j] === 'het') || (a[j] === 'het' && g[j] === 'de')) { if (art < 0) art = j; return true; }
+        if (SWAP[a[j]] === g[j] && /^(die|dat|deze|dit)$/.test(a[j])) return true;
+        return j > 0 && d.indexOf(j - 1) >= 0 && (a[j] + 'e' === g[j] || g[j] + 'e' === a[j]) && a[j].length > 2;
+      }) || art < 0) continue;
+      shown = a.slice(art, art + 2); if ((d.indexOf(art + 1) >= 0 || /..e$/.test(a[art + 1] || '')) && a[art + 2] && !/^(is|zijn|was|waren|heeft|hebben|staat|ligt|en|maar|of)$/.test(a[art + 2])) shown.push(a[art + 2]);
+      return 'Right, but: ' + shown.join(' ') + '.';
+    }
+    return '';
+  }
+  L.articleNote = note;
+  if (g0) L.grade = function (given, it) { var r = g0(given, it); if (r.ok) return r; var n = note(given, it); return n ? { ok: true, near: true, note: n } : r; };
 })(Desk.lang);

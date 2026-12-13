@@ -1,0 +1,1046 @@
+{
+  "id": "b2-11",
+  "band": "B2",
+  "n": 11,
+  "title": "Granted, however",
+  "goal": "Concede and oppose with certes, il est vrai que, toutefois, néanmoins, or, avoir beau, même si, alors que, à l'inverse de, quoique and quoi que, and read and discuss an opinion column and the media.",
+  "canDo": [
+    "concede a point and answer: certes ... mais, il est vrai que ... toutefois, je vous l'accorde, ... néanmoins",
+    "use avoir beau + infinitive (however much, no matter how) and tout de même, quand même",
+    "use or to move an argument on, and à l'inverse de, inversement",
+    "tell quoique (although) from quoi que (whatever)",
+    "read an editorial, tell the writer's view and the facts apart, and talk about the media",
+    "follow a radio report, and a news bulletin heard once"
+  ],
+  "lessons": [
+    {
+      "id": "b2-11-l1",
+      "title": "Granted, but: conceding",
+      "canDo": "grant a point and answer it with certes, il est vrai que, toutefois and néanmoins, and move an argument on with or",
+      "intro": "How to grant a point and then answer it: certes ... mais, il est vrai que ... toutefois, je vous l'accorde. Then the written words toutefois and néanmoins, or in an argument, words for opposing two things, and this unit's verbs: prétendre, contredire, s'étonner, insister.",
+      "words": [
+        { "x": "certes", "en": "admittedly, granted" },
+        { "x": "toutefois", "en": "however" },
+        { "x": "néanmoins", "en": "nevertheless" },
+        { "x": "tout de même", "en": "all the same" },
+        { "x": "or", "en": "now, and yet (in an argument)" },
+        { "x": "à l'inverse de", "en": "unlike" },
+        { "x": "inversement", "en": "conversely" },
+        { "x": "prétendre", "en": "to claim" },
+        { "x": "s'étonner de", "en": "to be surprised at" },
+        { "x": "objecter", "en": "to object" },
+        { "x": "répliquer", "en": "to reply, to retort" },
+        { "x": "rétorquer", "en": "to retort" },
+        { "x": "protester", "en": "to protest" },
+        { "x": "s'indigner", "en": "to be indignant" },
+        { "x": "l'ironie (f)", "en": "irony" },
+        { "x": "ironique", "en": "ironic" },
+        { "x": "un camp", "en": "a side (in a debate)" },
+        { "x": "contradictoire", "en": "contradictory" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Granting a point, then answering it" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Certes, le car est moins cher, mais il est plus lent.", "Admittedly, the coach is cheaper, but it's slower."],
+          ["Il est vrai que la ligne coûte cher ; toutefois, elle est indispensable.", "It's true that the line costs a lot; however, it's essential."],
+          ["Je vous l'accorde, les trains étaient souvent en retard. Néanmoins, ils roulaient.", "I grant you that, the trains were often late. Nevertheless, they ran."],
+          ["Bien sûr, la route est plus directe, mais elle ferme quand il neige.", "Of course the road is more direct, but it closes when it snows."],
+          ["Le car dessert sans doute plus de villages, mais il met deux heures.", "The coach no doubt serves more villages, but it takes two hours."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Certes</i> belongs to writing and careful speech. <i>Je vous l'accorde</i> (I grant you that) is said to the person you are answering; to a friend, <i>je te l'accorde</i>. One word of opposition is enough: <i>mais</i> or <i>toutefois</i>, never both." },
+        { "t": "h", "text": "However, all the same" },
+        { "t": "list", "items": [
+          "<i>mais</i>: but (everywhere)",
+          "<i>pourtant, cependant</i>: yet, however",
+          "<i>toutefois</i>: however (written)",
+          "<i>néanmoins</i>: nevertheless (written)",
+          "<i>tout de même, quand même</i>: all the same (<i>quand même</i> mostly spoken)",
+          "<i>en revanche</i>: on the other hand (written); <i>par contre</i> in speech"
+        ] },
+        { "t": "p", "html": "<i>Toutefois</i>, <i>néanmoins</i> and <i>cependant</i> can open the sentence, come after the verb, or stand between commas: <i>Toutefois, la ligne est utile. La ligne est, toutefois, indispensable. Elle reste néanmoins chère.</i> None of them takes <i>que</i>." },
+        { "t": "h", "text": "Or in an argument" },
+        { "t": "p", "html": "<i>Or</i> (now, and yet) brings in a new fact that weighs against what came before. It opens the sentence, with a comma: <i>La région veut économiser. Or, les cars coûteraient plus cher en hiver. Tout le monde dit que le train est vide. Or, le 6 h 50 est plein.</i> It is not a second <i>mais</i>. The noun <i>l'or</i> (gold) is another word: <i>une montre en or</i>." },
+        { "t": "h", "text": "Opposing two things" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Le train va plus vite, alors que le car s'arrête partout.", "The train is faster, whereas the coach stops everywhere."],
+          ["Les frontaliers veulent des trains tôt, tandis que les élèves ont besoin de cars.", "The cross-border workers want early trains, whereas the pupils need coaches."],
+          ["À l'inverse du train, le car passe devant les maisons.", "Unlike the train, the coach goes past people's houses."],
+          ["Contrairement à ce qu'on dit, le train du matin est plein.", "Contrary to what people say, the morning train is full."],
+          ["Le car coûte moins cher à la région ; inversement, il fait perdre plus de temps aux voyageurs.", "The coach costs the region less; conversely, it makes the passengers lose more time."]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect", "Followed by"], "rows": [
+          ["prétendre (to claim)", "je prétends, nous prétendons", "j'ai prétendu", "que + indicative, or an infinitive"],
+          ["contredire (to contradict)", "je contredis, vous contredisez", "j'ai contredit", "a direct object: il me contredit"],
+          ["s'étonner (to be surprised)", "je m'étonne, nous nous étonnons", "je me suis étonné(e)", "de + noun or infinitive; que + subjunctive"],
+          ["insister (to insist)", "j'insiste, nous insistons", "j'ai insisté", "sur + noun; pour + infinitive; pour que + subjunctive"]
+        ], "targetCols": [1, 2] },
+        { "t": "p", "html": "<i>Prétendre</i> means to claim, often with doubt: <i>Il prétend que la ligne est vide.</i> To pretend is <i>faire semblant de</i>: <i>Il fait semblant de dormir.</i> <i>Contredire</i> has <i>vous contredisez</i>, unlike <i>vous dites</i>. After <i>s'étonner que</i> and <i>insister pour que</i>, the subjunctive: <i>Je m'étonne qu'il n'ait rien dit. J'insiste pour que vous veniez.</i>" },
+        { "t": "ex", "items": [
+          { "x": "Certes, le trajet est long ; toutefois, la vue sur la vallée est magnifique.", "en": "Admittedly, the journey is long; however, the view over the valley is magnificent." },
+          { "x": "Il est vrai que le car est moins cher. Néanmoins, il met une heure de plus.", "en": "It's true that the coach is cheaper. Nevertheless, it takes an hour longer." },
+          { "x": "Le maire prétend que personne ne prend le train. Or, j'y vois mes voisins tous les matins.", "en": "The mayor claims nobody takes the train. And yet I see my neighbours on it every morning." },
+          { "x": "Je m'étonne que la région n'ait pas répondu à notre lettre.", "en": "I'm surprised the region hasn't answered our letter." },
+          { "x": "Elle a insisté pour que chaque camp ait le même temps de parole.", "en": "She insisted that each side should have the same speaking time." },
+          { "x": "Vous me contredisez, mais vous n'avez pas lu l'étude.", "en": "You contradict me, but you haven't read the study." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Toutefois, mais elle est utile</i> is wrong: <i>Toutefois, elle est utile.</i><br><i>Je m'étonne qu'il n'a rien dit</i> is wrong: <i>Je m'étonne qu'il n'ait rien dit.</i><br>He's pretending to be ill is not <i>il prétend être malade</i> (he claims he's ill): <i>Il fait semblant d'être malade.</i>" }
+      ],
+      "rules": [
+        "Grant, then answer: certes ... mais; il est vrai que ... ; toutefois; je vous l'accorde",
+        "toutefois, néanmoins (written); tout de même, quand même (spoken); no que after them",
+        "Or + comma brings in a fact against the first: La région veut économiser. Or, ...",
+        "prétendre = to claim; to pretend = faire semblant de",
+        "s'étonner que, insister pour que + subjunctive"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Certes, le car est moins cher, ___ il est plus lent.", "options": ["or", "mais", "donc"], "answer": 1, "why": "Certes ... mais: granted ..., but." },
+            { "q": "Que pense-t-elle du car ?", "en": "What does she think of the coach?", "x": "Il est vrai que le car est lent ; toutefois, il s'arrête devant chez moi.", "options": ["Il est rapide, mais il passe loin de chez elle.", "Il est trop lent pour elle.", "Il est lent, mais il lui est utile."], "optionsEn": ["It's fast, but it goes by far from her home.", "It's too slow for her.", "It's slow, but it's useful to her."], "answer": 2, "why": "Il est vrai que ... toutefois: she grants it's slow, then says it stops at her door." },
+            { "q": "Le train du matin est-il vide ?", "en": "Is the morning train empty?", "x": "On dit que le train est vide. Or, le 6 h 50 est plein tous les jours.", "options": ["Oui, comme on le dit.", "Non, il est plein.", "On ne sait pas."], "optionsEn": ["Yes, as people say.", "No, it's full.", "We don't know."], "answer": 1, "why": "Or brings in the fact against what people say." },
+            { "q": "Que dit-il de la ligne ?", "en": "What does he say about the line?", "x": "Il prétend que la ligne ne sert à rien.", "options": ["Il affirme qu'elle est inutile, mais on en doute.", "Il fait semblant de l'aimer.", "Il a prouvé, chiffres à l'appui, qu'elle est inutile."], "optionsEn": ["He says it's useless, but people doubt it.", "He pretends to like it.", "He has proved, with figures, that it's useless."], "answer": 0, "why": "Prétendre = to claim, often with doubt." },
+            { "q": "You grant a colleague that the coach is cheaper, then say it is slower. What do you say?", "options": ["Je vous accorde, le car est moins cher. Toutefois, mais il est plus lent.", "Je vous l'accorde, le car est moins cher. Mais il est plus lent.", "Je vous l'accorde que le car est moins cher, or il est plus lent."], "answer": 1, "why": "Je vous l'accorde, then one word of opposition: mais." },
+            { "q": "Je m'étonne qu'il ___ rien dit.", "options": ["n'ait", "n'a", "n'avait"], "answer": 0, "why": "S'étonner que + subjunctive: qu'il n'ait rien dit." },
+            { "q": "Elle a insisté pour que nous ___ à la réunion.", "options": ["venons", "viendrons", "venions"], "answer": 2, "why": "Insister pour que + subjunctive: que nous venions." },
+            { "q": "Où passe le car ?", "en": "Where does the coach go?", "x": "À l'inverse du train, le car passe dans chaque village.", "options": ["Seulement dans les grandes villes", "Dans chaque village", "Là où passe le train"], "optionsEn": ["Only in the big towns", "In every village", "Where the train goes"], "answer": 1, "why": "À l'inverse du train = unlike the train." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Granted, however",
+          "help": "One word or expression in each gap. The English in brackets gives the meaning or the verb.",
+          "items": [
+            { "q": "___, la ligne coûte cher, mais elle est utile. (admittedly)", "x": "Certes", "alts": ["Bien sûr"], "en": "Admittedly, the line costs a lot, but it's useful.", "why": "Certes ... mais." },
+            { "q": "Le car est lent ; ___, il passe devant chez moi. (however, written)", "x": "toutefois", "alts": ["cependant", "néanmoins", "pourtant"], "en": "The coach is slow; however, it goes past my house.", "why": "Toutefois: however, in writing." },
+            { "q": "La région veut économiser. ___, les cars coûtent cher en hiver. (and yet, in an argument)", "x": "Or", "en": "The region wants to save money. And yet coaches are expensive in winter.", "why": "Or brings in a new fact against the first." },
+            { "q": "Le train est rapide, ___ le car s'arrête partout. (whereas)", "x": "alors que", "alts": ["tandis que"], "en": "The train is fast, whereas the coach stops everywhere.", "why": "Alors que, tandis que: whereas." },
+            { "q": "___ du train, le car dessert tous les villages. (unlike)", "x": "À l'inverse", "en": "Unlike the train, the coach serves all the villages.", "why": "À l'inverse de: unlike; de + le = du." },
+            { "q": "Il ___ que le train est toujours vide. (prétendre, present)", "x": "prétend", "en": "He claims the train is always empty.", "why": "Il prétend: like il vend." },
+            { "q": "Vous me ___ sans avoir lu l'étude. (contredire, present)", "x": "contredisez", "en": "You contradict me without having read the study.", "why": "Vous contredisez, unlike vous dites." },
+            { "q": "Je m'étonne que vous ne m'___ pas répondu. (avoir)", "x": "ayez", "en": "I'm surprised you haven't answered me.", "why": "S'étonner que + subjunctive: vous ayez." },
+            { "q": "Le comité insiste ___ la sécurité des élèves. (on)", "x": "sur", "en": "The committee insists on the pupils' safety.", "why": "Insister sur + noun." },
+            { "q": "Je vous l'___ : les trains étaient souvent en retard. (grant)", "x": "accorde", "en": "I grant you that: the trains were often late.", "why": "Je vous l'accorde: I grant you that." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Admittedly, the coach is cheaper, but it's slower.", "x": "Certes, le car est moins cher, mais il est plus lent.", "alts": ["Certes, le car coûte moins cher, mais il est plus lent.", "Certes, le car est moins cher, mais il va moins vite."], "why": "Certes ... mais." },
+            { "en": "It's true that the line costs a lot; however, it's essential.", "x": "Il est vrai que la ligne coûte cher ; toutefois, elle est indispensable.", "alts": ["Il est vrai que la ligne coûte cher ; cependant, elle est indispensable.", "Il est vrai que la ligne coûte cher ; néanmoins, elle est indispensable.", "C'est vrai que la ligne coûte cher ; toutefois, elle est indispensable.", "Il est vrai que la ligne coûte cher, mais elle est indispensable.", "Il est vrai que la ligne coûte très cher ; toutefois, elle est indispensable."], "why": "Il est vrai que ... ; toutefois." },
+            { "en": "He claims the train is empty.", "x": "Il prétend que le train est vide.", "why": "Prétendre que + indicative." },
+            { "en": "I'm surprised she didn't come.", "x": "Je m'étonne qu'elle ne soit pas venue.", "alts": ["Ça m'étonne qu'elle ne soit pas venue.", "Cela m'étonne qu'elle ne soit pas venue.", "Je suis étonné qu'elle ne soit pas venue.", "Je suis étonnée qu'elle ne soit pas venue."], "why": "S'étonner que + past subjunctive: qu'elle ne soit pas venue." },
+            { "en": "Unlike the train, the coach stops in every village.", "x": "À l'inverse du train, le car s'arrête dans chaque village.", "alts": ["À l'inverse du train, le car s'arrête dans tous les villages.", "Contrairement au train, le car s'arrête dans chaque village.", "Contrairement au train, le car s'arrête dans tous les villages."], "why": "À l'inverse de + noun." },
+            { "en": "I grant you that, but the trains were full. (formal)", "x": "Je vous l'accorde, mais les trains étaient pleins.", "why": "Je vous l'accorde, then mais." },
+            { "en": "She pretended to be asleep.", "x": "Elle a fait semblant de dormir.", "alts": ["Elle faisait semblant de dormir."], "why": "To pretend: faire semblant de, not prétendre." },
+            { "en": "We insist that the region should answer.", "x": "Nous insistons pour que la région réponde.", "alts": ["On insiste pour que la région réponde."], "why": "Insister pour que + subjunctive." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "Admittedly, it's expensive, but it's useful.", "x": "Certes, c'est cher, mais c'est utile.", "chips": ["certes,", "c'est", "cher,", "mais", "c'est", "utile"] },
+            { "en": "And yet the morning train is full.", "x": "Or, le train du matin est plein.", "chips": ["or,", "le", "train", "du", "matin", "est", "plein"] },
+            { "en": "He claims nobody takes the train.", "x": "Il prétend que personne ne prend le train.", "chips": ["il", "prétend", "que", "personne", "ne", "prend", "le", "train"] },
+            { "en": "I'm surprised he said nothing.", "x": "Je m'étonne qu'il n'ait rien dit.", "chips": ["je", "m'étonne", "qu'il", "n'ait", "rien", "dit"] },
+            { "en": "Unlike the coach, the train is fast.", "x": "À l'inverse du car, le train est rapide.", "chips": ["à", "l'inverse", "du", "car,", "le", "train", "est", "rapide"] },
+            { "en": "The line is, however, essential.", "x": "La ligne est, toutefois, indispensable.", "chips": ["la", "ligne", "est,", "toutefois,", "indispensable"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            { "prompt": "Think of a change in your town or at your work that people argue about. Grant one point to the other side with certes or il est vrai que, then answer it with toutefois, néanmoins or or.", "checks": [{ "label": "At least three sentences", "type": "minSentences", "n": 3 }, { "label": "Grant a point: certes, il est vrai que", "type": "regex", "pattern": "certes|il est vrai que|c['’]est vrai que|je vous l['’]accorde|bien s[uû]r", "flags": "iu" }, { "label": "Answer it: toutefois, néanmoins, or", "type": "regex", "pattern": "toutefois|n[ée]anmoins|cependant|pourtant|(?<!\\p{L})or,|tout de m[êe]me|quand m[êe]me", "flags": "iu" }, { "type": "proof", "label": "the right forms" }], "model": "Dans ma ville, la mairie a fermé le centre aux voitures l'an dernier. Certes, les commerçants ont perdu des clients pendant quelques mois, et beaucoup étaient furieux. Toutefois, l'air est plus pur, et les familles reviennent faire leurs courses à pied. Or, ce sont justement ces familles qui dépensent le plus." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-11-l2",
+      "title": "No matter how hard: avoir beau, quoique, quoi que",
+      "canDo": "say however much with avoir beau, use même si, quoique and quoi que, and talk about newspapers and the people who write them",
+      "intro": "avoir beau + infinitive (however much, no matter how), même si with the indicative, quoique and quoi que with the subjunctive, and en dépit de, au lieu de and loin de. Then the words of the press.",
+      "words": [
+        { "x": "avoir beau (+ inf)", "en": "however much, no matter how" },
+        { "x": "en dépit de", "en": "in spite of" },
+        { "x": "au lieu de", "en": "instead of" },
+        { "x": "un éditorial / des éditoriaux", "en": "an editorial" },
+        { "x": "un éditorialiste / une éditorialiste", "en": "an editorial writer" },
+        { "x": "un chroniqueur / une chroniqueuse", "en": "a columnist" },
+        { "x": "une tribune", "en": "an opinion piece (by an outside writer)" },
+        { "x": "la ligne éditoriale", "en": "the editorial line" },
+        { "x": "la presse écrite", "en": "the print press" },
+        { "x": "la presse régionale", "en": "the regional press" },
+        { "x": "la une", "en": "the front page" },
+        { "x": "un article de fond", "en": "an in-depth article" },
+        { "x": "un envoyé spécial / une envoyée spéciale", "en": "a special correspondent" },
+        { "x": "un média", "en": "a medium, a media outlet" },
+        { "x": "médiatique", "en": "media (adjective)" },
+        { "x": "une polémique", "en": "a controversy, a row" },
+        { "x": "polémique", "en": "controversial" },
+        { "x": "controversé / controversée", "en": "disputed" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "avoir beau + infinitive" },
+        { "t": "p", "html": "<i>Avoir beau</i> + infinitive means however much, no matter how. The tense goes on <i>avoir</i>; the second half says what happens anyway, often with <i>quand même</i>." },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["J'ai beau lui expliquer, il ne comprend pas.", "However much I explain to him, he doesn't understand."],
+          ["Elle avait beau courir, elle a raté le car.", "No matter how fast she ran, she missed the coach."],
+          ["Nous aurons beau protester, la région décidera.", "However much we protest, the region will decide."],
+          ["Il a beau pleuvoir, on sort quand même.", "No matter how hard it rains, we go out all the same."],
+          ["Tu as beau dire, ce car est utile.", "Say what you like, this coach is useful."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "In <i>Le Rouge et le Noir</i>, Stendhal's Julien Sorel comes to Besançon and stops outside the big café: <i>« il avait beau lire le mot café, écrit en gros caractères au-dessus des deux immenses portes, il ne pouvait en croire ses yeux. »</i> (however often he read the word café, written in big letters above the two huge doors, he could not believe his eyes)." },
+        { "t": "h", "text": "Even if, although, whatever" },
+        { "t": "table", "head": ["French", "Mood", "In English"], "rows": [
+          ["Même si la ligne est rénovée, les horaires ne changeront pas.", "indicative", "Even if the line is renovated, the timetable won't change."],
+          ["Même s'il avait su, il n'aurait rien dit.", "indicative", "Even if he had known, he wouldn't have said anything."],
+          ["Quoique la ligne soit chère, elle est utile.", "subjunctive", "Although the line is expensive, it's useful."],
+          ["Bien que le car soit lent, je le prends.", "subjunctive", "Although the coach is slow, I take it."],
+          ["Quoi qu'on dise, le car est utile.", "subjunctive", "Whatever people say, the coach is useful."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "After <i>même si</i>, the tenses of <i>si</i>: never the future or the conditional. <i>Quoique</i> (one word) means although; <i>quoi que</i> (two words) means whatever. To recognise: <i>tout</i> + adjective + <i>que</i> + indicative: <i>Tout riche qu'il est, il prend le car</i> (rich as he is, he takes the coach)." },
+        { "t": "h", "text": "With a noun or an infinitive" },
+        { "t": "list", "items": [
+          "<i>malgré</i> + noun: in spite of: <i>malgré la neige</i>",
+          "<i>en dépit de</i> + noun: in spite of (written): <i>en dépit des critiques</i>",
+          "<i>au lieu de</i> + noun or infinitive: instead of: <i>au lieu de prendre la voiture</i>",
+          "<i>loin de</i> + noun or infinitive: far from: <i>Loin d'être vide, le train du matin est plein.</i>"
+        ] },
+        { "t": "h", "text": "The press" },
+        { "t": "list", "items": [
+          "<i>un éditorial</i> (des éditoriaux), <i>un éditorialiste</i>: an editorial, which gives the paper's view, and its writer",
+          "<i>une tribune</i>: an opinion piece by an outside writer",
+          "<i>un chroniqueur, une chroniqueuse</i>: a columnist, in a paper or on the radio",
+          "<i>la une</i>: the front page; <i>à la une</i>: on the front page",
+          "<i>un article de fond</i>: an in-depth article",
+          "<i>un envoyé spécial, une envoyée spéciale</i>: a special correspondent",
+          "<i>la presse écrite, la presse régionale</i>: the print press, the regional press",
+          "<i>la ligne éditoriale</i>: the editorial line",
+          "<i>un média, des médias; médiatique</i>: a media outlet; media (adjective)",
+          "<i>une polémique</i>: a row; <i>polémique, controversé(e)</i>: controversial, disputed"
+        ] },
+        { "t": "p", "html": "The editor of a paper is <i>le rédacteur en chef, la rédactrice en chef</i>; <i>un éditeur</i> publishes books." },
+        { "t": "ex", "items": [
+          { "x": "J'ai beau relire l'éditorial, je n'y trouve aucun chiffre.", "en": "However many times I reread the editorial, I can't find a single figure in it." },
+          { "x": "Même si l'article est à la une, peu de gens le liront jusqu'au bout.", "en": "Even if the article is on the front page, few people will read it to the end." },
+          { "x": "Quoi que dise la presse régionale, le comité continuera.", "en": "Whatever the regional press says, the committee will carry on." },
+          { "x": "En dépit des critiques, la chroniqueuse n'a pas changé d'avis.", "en": "In spite of the criticism, the columnist didn't change her mind." },
+          { "x": "Au lieu de répondre, le journal a publié une deuxième tribune.", "en": "Instead of answering, the paper published a second opinion piece." },
+          { "x": "Loin d'être neutre, cet article de fond défend un seul camp.", "en": "Far from being neutral, this in-depth article defends one side only." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'ai beau de lui expliquer</i> is wrong: <i>J'ai beau lui expliquer.</i><br><i>Même si la ligne serait rénovée</i> is wrong: <i>Même si la ligne est rénovée.</i><br><i>Quoique tu dises</i> (for whatever you say) is wrong: <i>Quoi que tu dises.</i>" }
+      ],
+      "rules": [
+        "avoir beau + infinitive = however much: J'ai beau expliquer, il ne comprend pas.",
+        "même si + indicative, never the future or the conditional",
+        "quoique, bien que (although) and quoi que (whatever) + subjunctive",
+        "en dépit de, malgré + noun; au lieu de, loin de + noun or infinitive"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "J'ai beau ___, il ne comprend pas.", "options": ["de lui expliquer", "lui expliquer", "lui expliqué"], "answer": 1, "why": "Avoir beau + infinitive, with no de." },
+            { "q": "A-t-elle attrapé le car ?", "en": "Did she catch the coach?", "x": "Elle avait beau courir, elle a raté le car.", "options": ["Non, malgré tous ses efforts.", "Oui, de justesse, grâce à sa course.", "Oui, parce qu'il était en retard."], "optionsEn": ["No, in spite of all her efforts.", "Yes, just, because she ran.", "Yes, because it was late."], "answer": 0, "why": "Avoir beau: she ran, but missed it all the same." },
+            { "q": "Le train du matin est-il vide ?", "en": "Is the morning train empty?", "x": "Loin d'être vide, le train du matin est plein.", "options": ["Oui, presque.", "Il est loin de la gare.", "Non, il est plein."], "optionsEn": ["Yes, almost.", "It's far from the station.", "No, it's full."], "answer": 2, "why": "Loin d'être vide = far from empty." },
+            { "q": "Que fera le comité ?", "en": "What will the committee do?", "x": "Quoi qu'on dise, le comité continuera.", "options": ["Il s'arrêtera si la presse le critique encore.", "Il continuera, malgré les critiques.", "Il attendra ce qu'on va lui dire."], "optionsEn": ["It will stop if the press criticises it again.", "It will carry on, in spite of the criticism.", "It will wait for what it's told."], "answer": 1, "why": "Quoi qu'on dise = whatever people say." },
+            { "q": "Même si la ligne ___ rénovée, les horaires ne changeront pas.", "options": ["serait", "sera", "est"], "answer": 2, "why": "Même si + indicative, never the future or conditional." },
+            { "q": "___ la ligne soit chère, elle est utile.", "options": ["Quoique", "Quoi que", "Même si"], "answer": 0, "why": "Although: quoique, one word, + subjunctive." },
+            { "q": "Où peut-on lire cet article ?", "en": "Where can you read this article?", "x": "L'article sur la ligne est à la une ce matin.", "options": ["En première page du journal", "Dans les dernières pages", "Seulement sur le site internet du journal"], "optionsEn": ["On the paper's front page", "On the last pages", "Only on the paper's website"], "answer": 0, "why": "À la une = on the front page." },
+            { "q": "An opinion piece written by someone from outside the paper is ...", "options": ["un éditorial", "une tribune", "un article de fond"], "answer": 1, "why": "Une tribune; un éditorial gives the paper's own view." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "However much, even if, whatever",
+          "help": "One word in each gap. The English in brackets gives the meaning, or the verb and its tense.",
+          "items": [
+            { "q": "J'___ beau chercher, je ne trouve pas l'article. (avoir, present)", "x": "ai", "en": "However hard I look, I can't find the article.", "why": "The tense is on avoir: j'ai beau." },
+            { "q": "Nous ___ beau protester, la région décidera seule. (avoir, future)", "x": "aurons", "en": "However much we protest, the region will decide alone.", "why": "Future: nous aurons beau." },
+            { "q": "Elle ___ beau courir, elle a raté le car. (avoir, imperfect)", "x": "avait", "en": "No matter how fast she ran, she missed the coach.", "why": "Imperfect: elle avait beau." },
+            { "q": "Même si le car ___ plus lent, je le prendrai. (être)", "x": "est", "en": "Even if the coach is slower, I'll take it.", "why": "Même si + present here, never the future." },
+            { "q": "Quoique la ligne ___ chère, elle est utile. (être)", "x": "soit", "en": "Although the line is expensive, it's useful.", "why": "Quoique + subjunctive." },
+            { "q": "___ que vous disiez, je ne changerai pas d'avis. (whatever)", "x": "Quoi", "en": "Whatever you say, I won't change my mind.", "why": "Whatever: quoi que, two words." },
+            { "q": "En dépit ___ critiques, la chroniqueuse a continué. (of the)", "x": "des", "en": "In spite of the criticism, the columnist carried on.", "why": "En dépit de + les = des." },
+            { "q": "Au lieu ___ répondre, il a raccroché. (of)", "x": "de", "en": "Instead of answering, he hung up.", "why": "Au lieu de + infinitive." },
+            { "q": "Son article est à la ___ de tous les journaux. (front page)", "x": "une", "en": "His article is on the front page of every paper.", "why": "À la une: on the front page." },
+            { "q": "Elle est ___ spéciale à Lyon pour la radio. (correspondent)", "x": "envoyée", "en": "She's the radio's special correspondent in Lyon.", "why": "Une envoyée spéciale." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "However much I explain to him, he doesn't understand.", "x": "J'ai beau lui expliquer, il ne comprend pas.", "alts": ["J'ai beau le lui expliquer, il ne comprend pas.", "J'ai beau lui expliquer, il ne comprend toujours pas."], "why": "Avoir beau + infinitive." },
+            { "en": "Even if the coach is slower, it stops in every village.", "x": "Même si le car est plus lent, il s'arrête dans chaque village.", "alts": ["Même si le car est plus lent, il s'arrête dans tous les villages.", "Même si le car va moins vite, il s'arrête dans chaque village."], "why": "Même si + indicative." },
+            { "en": "Whatever people say, the line is useful.", "x": "Quoi qu'on dise, la ligne est utile.", "alts": ["Quoi que les gens disent, la ligne est utile.", "Quoi que l'on dise, la ligne est utile."], "why": "Quoi que + subjunctive." },
+            { "en": "Although the train is expensive, it is useful.", "x": "Bien que le train soit cher, il est utile.", "alts": ["Quoique le train soit cher, il est utile.", "Bien que le train coûte cher, il est utile.", "Quoique le train coûte cher, il est utile."], "why": "Bien que, quoique + subjunctive." },
+            { "en": "Far from being empty, the train was full.", "x": "Loin d'être vide, le train était plein.", "why": "Loin de + infinitive." },
+            { "en": "In spite of the criticism, the paper published the article.", "x": "En dépit des critiques, le journal a publié l'article.", "alts": ["Malgré les critiques, le journal a publié l'article."], "why": "En dépit de + noun." },
+            { "en": "Instead of answering, he wrote an editorial.", "x": "Au lieu de répondre, il a écrit un éditorial.", "why": "Au lieu de + infinitive." },
+            { "en": "The article is on the front page.", "x": "L'article est à la une.", "alts": ["L'article fait la une."], "why": "À la une." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Nina's draft",
+          "help": "Nina's first draft of her report on the coach. One mistake in each line: put it right.",
+          "items": [
+            { "bad": "Même si le car serait plus lent, il s'arrête devant onze portes.", "x": "Même si le car est plus lent, il s'arrête devant onze portes.", "en": "Even if the coach is slower, it stops at eleven doors.", "why": "Même si + indicative, never the conditional." },
+            { "bad": "Fabrice a beau de connaître chaque virage, il roule doucement sur le verglas.", "x": "Fabrice a beau connaître chaque virage, il roule doucement sur le verglas.", "en": "However well Fabrice knows every bend, he drives slowly on the black ice.", "why": "Avoir beau + infinitive, with no de." },
+            { "bad": "Quoique la région décide, ces gens auront besoin d'un car.", "x": "Quoi que la région décide, ces gens auront besoin d'un car.", "en": "Whatever the region decides, these people will need a coach.", "why": "Whatever: quoi que, two words." },
+            { "bad": "Le car est lent, or il arrive toujours à l'heure.", "x": "Le car est lent, mais il arrive toujours à l'heure.", "alts": ["Le car est lent ; pourtant, il arrive toujours à l'heure.", "Le car est lent, pourtant il arrive toujours à l'heure.", "Le car est lent ; toutefois, il arrive toujours à l'heure."], "en": "The coach is slow, but it always arrives on time.", "why": "A plain but: mais. Or brings a new fact into an argument." },
+            { "bad": "Une collégienne prétend dormir quand je tends mon micro.", "x": "Une collégienne fait semblant de dormir quand je tends mon micro.", "en": "A schoolgirl pretends to be asleep when I hold out my microphone.", "why": "To pretend: faire semblant de. Prétendre = to claim." },
+            { "bad": "Je m'étonne que personne ne m'a jamais parlé de ces villages.", "x": "Je m'étonne que personne ne m'ait jamais parlé de ces villages.", "en": "I'm surprised nobody ever told me about these villages.", "why": "S'étonner que + subjunctive." },
+            { "bad": "Dû au verglas, le car a eu dix minutes de retard.", "x": "À cause du verglas, le car a eu dix minutes de retard.", "alts": ["En raison du verglas, le car a eu dix minutes de retard."], "en": "Because of the black ice, the coach was ten minutes late.", "why": "At the head of a sentence: à cause de or en raison de, not dû à." },
+            { "bad": "Le car s'arrête dans la place de l'église, devant le café.", "x": "Le car s'arrête sur la place de l'église, devant le café.", "en": "The coach stops in the church square, outside the café.", "why": "Sur la place, dans la rue." },
+            { "bad": "Il est vrai que le trajet est long ; toutefois, mais personne ne se plaint.", "x": "Il est vrai que le trajet est long ; toutefois, personne ne se plaint.", "alts": ["Il est vrai que le trajet est long, mais personne ne se plaint."], "en": "It's true that the journey is long; however, nobody complains.", "why": "One word of opposition: toutefois or mais." },
+            { "bad": "Madame Vernier a quatre-vingt-dix ans, et elle a jamais conduit.", "x": "Madame Vernier a quatre-vingt-dix ans, et elle n'a jamais conduit.", "alts": ["Madame Vernier a 90 ans, et elle n'a jamais conduit."], "en": "Madame Vernier is ninety, and she has never driven.", "why": "Ne is kept in writing: n'a jamais." },
+            { "bad": "Devant le collège, les deux collégiennes sont descendu sans un mot.", "x": "Devant le collège, les deux collégiennes sont descendues sans un mot.", "en": "Outside the school, the two schoolgirls got off without a word.", "why": "With être, agreement with the subject: descendues." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            { "prompt": "Tell about something you tried hard to do, with avoir beau, and one thing you go on doing whatever happens, with quoi que or même si.", "checks": [{ "label": "At least three sentences", "type": "minSentences", "n": 3 }, { "label": "avoir beau + infinitive", "type": "regex", "pattern": "(?<!\\p{L})(?:ai|as|a|avons|avez|ont|avais|avait|avions|aviez|avaient|aurai|auras|aura|aurons|aurez|auront|eu)\\s+beau(?!\\p{L})", "flags": "iu" }, { "label": "Whatever or even if: quoi que, même si", "type": "regex", "pattern": "quoi qu|m[êe]me si|m[êe]me s['’]|bien qu|quoiqu", "flags": "iu" }, { "type": "proof", "label": "the right forms" }], "model": "L'an dernier, j'ai voulu apprendre le piano. J'avais beau m'entraîner tous les soirs, mes doigts n'allaient jamais assez vite. Même si je ne serai jamais pianiste, je continue à jouer pour moi. Quoi qu'en pensent mes voisins, je joue tous les dimanches matin." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-11-l3",
+      "title": "Reading an opinion column: fact and view",
+      "canDo": "tell facts from opinions in a column, name the writer's attitude, and talk about bias and the ethics of the press",
+      "intro": "How to tell facts from opinions in a column, the words for a writer's attitude that DELF B2 asks about, and words for bias, fairness and the ethics of the press.",
+      "words": [
+        { "x": "l'objectivité (f)", "en": "objectivity" },
+        { "x": "impartial / impartiale", "en": "impartial" },
+        { "x": "partial / partiale", "en": "biased" },
+        { "x": "un parti pris", "en": "a bias" },
+        { "x": "biaisé / biaisée", "en": "biased, slanted" },
+        { "x": "la neutralité", "en": "neutrality" },
+        { "x": "un conflit d'intérêts", "en": "a conflict of interest" },
+        { "x": "la déontologie", "en": "professional ethics" },
+        { "x": "la liberté de la presse", "en": "freedom of the press" },
+        { "x": "la censure", "en": "censorship" },
+        { "x": "vérifier les faits", "en": "to check the facts" },
+        { "x": "une infox", "en": "a piece of fake news" },
+        { "x": "la désinformation", "en": "disinformation" },
+        { "x": "un démenti", "en": "a denial" },
+        { "x": "anonyme", "en": "anonymous" },
+        { "x": "l'anonymat (m)", "en": "anonymity" },
+        { "x": "l'audience (f)", "en": "audience figures" },
+        { "x": "sceptique", "en": "sceptical" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Facts and opinions" },
+        { "t": "table", "head": ["Sign", "Example", "In English"], "rows": [
+          ["a fact: a date, a figure, a source", "Selon l'étude, les cars coûteraient 40 % de moins.", "According to the study, the coaches would cost 40% less."],
+          ["a judgement", "Il est scandaleux que la région se taise.", "It's outrageous that the region says nothing."],
+          ["a regret", "On ne peut que regretter ce choix.", "One can only regret this choice."],
+          ["a point granted, then dismissed", "Certes, les chiffres sont là. Mais que valent des chiffres face à une vallée entière ?", "Granted, the figures are there. But what are figures worth against a whole valley?"],
+          ["irony", "Bravo à la région, qui a trouvé le moyen de sauver la ligne en la fermant.", "Well done to the region, which has found a way to save the line by closing it."],
+          ["a question that expects no answer", "Qui croit encore que le car arrivera à l'heure en hiver ?", "Who still believes the coach will arrive on time in winter?"]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "<i>Il faut bien reconnaître que</i> (one has to admit that) grants a point before an attack. Adjectives and adverbs of judgement show the writer's view: <i>scandaleux, absurde, regrettable, heureusement, hélas</i>." },
+        { "t": "h", "text": "The writer's attitude" },
+        { "t": "list", "items": [
+          "<i>favorable, défavorable</i>: for, against",
+          "<i>enthousiaste</i>: enthusiastic",
+          "<i>nuancé(e)</i>: balanced, seeing both sides",
+          "<i>critique</i>: critical",
+          "<i>sceptique</i>: sceptical",
+          "<i>ironique</i>: ironic",
+          "<i>inquiet, inquiète</i>: worried",
+          "<i>indigné(e)</i>: indignant",
+          "<i>neutre</i>: neutral"
+        ] },
+        { "t": "h", "text": "Fair and unfair" },
+        { "t": "list", "items": [
+          "<i>l'objectivité, la neutralité; impartial(e)</i>: objectivity, neutrality; impartial",
+          "<i>partial(e), biaisé(e); un parti pris</i>: biased, slanted; a bias",
+          "<i>un conflit d'intérêts</i>: a conflict of interest",
+          "<i>la déontologie</i>: the ethics of a profession",
+          "<i>vérifier les faits; protéger ses sources</i>: to check the facts; to protect your sources",
+          "<i>garder l'anonymat; anonyme</i>: to remain anonymous; anonymous",
+          "<i>une infox, une fausse information, la désinformation</i>: a piece of fake news, false information, disinformation",
+          "<i>un démenti</i>: a denial (<i>démentir</i>: to deny a story)",
+          "<i>la liberté de la presse, la censure</i>: freedom of the press, censorship",
+          "<i>l'audience; un auditoire</i>: audience figures; the listeners"
+        ] },
+        { "t": "p", "html": "<i>Une infox</i> is the recommended word for fake news; <i>une fake news</i> is heard too. <i>Partial</i> means biased; part of is <i>partiel, partielle</i>. People in a hall are <i>le public</i>; <i>l'audience</i> is the number of listeners or viewers, or a hearing in court." },
+        { "t": "ex", "items": [
+          { "x": "L'éditorialiste a un parti pris évident : il ne donne la parole qu'à un seul camp.", "en": "The editorial writer has an obvious bias: he only gives one side its say." },
+          { "x": "Une journaliste qui couvre la ligne de ses amis risque un conflit d'intérêts.", "en": "A journalist who covers her friends' line risks a conflict of interest." },
+          { "x": "Avant de publier, il faut vérifier les faits et donner la parole à chaque camp.", "en": "Before publishing, you must check the facts and give each side its say." },
+          { "x": "Le témoin a demandé à garder l'anonymat.", "en": "The witness asked to remain anonymous." },
+          { "x": "Le journal a publié un démenti le lendemain.", "en": "The paper published a denial the next day." },
+          { "x": "Je suis sceptique : cet article ne cite aucune source.", "en": "I'm sceptical: this article doesn't quote a single source." }
+        ] }
+      ],
+      "rules": [
+        "Facts: dates, figures, sources (selon, d'après). Opinions: judgements, irony, questions.",
+        "Attitude: favorable, défavorable, nuancé, critique, sceptique, ironique, indigné, neutre",
+        "partial = biased; partiel = partial; une infox = fake news"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Quelle est l'attitude de l'auteur ?", "en": "What is the writer's attitude?", "x": "Bravo à la région, qui a trouvé le moyen de fermer une gare en l'appelant « halte rénovée ».", "options": ["Enthousiaste", "Ironique", "Neutre"], "optionsEn": ["Enthusiastic", "Ironic", "Neutral"], "answer": 1, "why": "Bravo for something bad: irony." },
+            { "q": "Cette phrase est-elle un fait ou une opinion ?", "en": "Is this sentence a fact or an opinion?", "x": "Selon l'étude publiée le 12 février, un service de cars coûterait 40 % de moins.", "options": ["Une opinion de l'auteur", "Une question sans réponse", "Un fait, avec sa source"], "optionsEn": ["The writer's opinion", "A question with no answer", "A fact, with its source"], "answer": 2, "why": "A date, a figure and a source: a fact." },
+            { "q": "Que pense l'auteur ?", "en": "What does the writer think?", "x": "On ne peut que regretter le silence de la région.", "options": ["Il regrette que la région se taise.", "Il approuve la région.", "Il ne sait pas ce que fait la région."], "optionsEn": ["He's sorry the region says nothing.", "He approves of the region.", "He doesn't know what the region is doing."], "answer": 0, "why": "On ne peut que regretter = one can only regret." },
+            { "q": "Que reproche-t-on au journaliste ?", "en": "What is the journalist criticised for?", "x": "Son article a un parti pris évident : il ne cite qu'un seul camp.", "options": ["De ne pas être impartial", "D'avoir écrit trop long", "D'avoir caché ses sources"], "optionsEn": ["Not being impartial", "Writing too much", "Hiding his sources"], "answer": 0, "why": "Un parti pris = a bias." },
+            { "q": "Que veut le témoin ?", "en": "What does the witness want?", "x": "Le témoin a accepté de parler, à condition de garder l'anonymat.", "options": ["Qu'on dise son nom", "Qu'on lui paie l'interview", "Qu'on ne dise pas son nom"], "optionsEn": ["His name to be given", "To be paid for the interview", "His name not to be given"], "answer": 2, "why": "Garder l'anonymat = to remain anonymous." },
+            { "q": "Someone says publicly that a story about them is false. This is ...", "options": ["une infox", "un démenti", "une tribune"], "answer": 1, "why": "Un démenti: a denial." },
+            { "q": "This journalist only quotes one side. He is ...", "options": ["partial", "partiel", "impartial"], "answer": 0, "why": "Partial = biased; partiel = partial." },
+            { "q": "Which word is recommended in French for fake news?", "options": ["une fake news", "une info", "une infox"], "answer": 2, "why": "Une infox is the recommended word." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Fair and unfair",
+          "help": "One word in each gap. The English in brackets gives the meaning.",
+          "items": [
+            { "q": "Un bon journaliste doit ___ les faits avant de publier. (check)", "x": "vérifier", "en": "A good journalist must check the facts before publishing.", "why": "Vérifier les faits." },
+            { "q": "Ce reportage manque d'___ : il ne donne la parole qu'à un camp. (objectivity)", "x": "objectivité", "en": "This report lacks objectivity: it only gives one side its say.", "why": "L'objectivité." },
+            { "q": "Elle couvre une ligne que défendent ses amis : c'est un conflit d'___. (interests)", "x": "intérêts", "en": "She covers a line her friends are defending: it's a conflict of interest.", "why": "Un conflit d'intérêts, plural in French." },
+            { "q": "Le témoin a demandé à garder l'___. (anonymity)", "x": "anonymat", "en": "The witness asked to remain anonymous.", "why": "Garder l'anonymat." },
+            { "q": "La ___ de la presse protège les journalistes. (freedom)", "x": "liberté", "en": "Freedom of the press protects journalists.", "why": "La liberté de la presse." },
+            { "q": "Le journal a publié un ___ le lendemain. (denial)", "x": "démenti", "en": "The paper published a denial the next day.", "why": "Un démenti." },
+            { "q": "L'émission a fait une très bonne ___ : deux fois plus d'auditeurs. (audience figures)", "x": "audience", "en": "The programme had very good audience figures: twice as many listeners.", "why": "L'audience = audience figures." },
+            { "q": "Je reste ___ : cet article n'a aucune source. (sceptical)", "x": "sceptique", "en": "I remain sceptical: this article has no source.", "why": "Sceptique, spelt with -sc-." },
+            { "q": "Les journalistes suivent des règles : c'est la ___. (professional ethics)", "x": "déontologie", "en": "Journalists follow rules: those are professional ethics.", "why": "La déontologie." },
+            { "q": "Ce texte est ___ : il ne présente qu'un côté. (biased)", "x": "biaisé", "alts": ["partial"], "en": "This text is biased: it only shows one side.", "why": "Biaisé, partial: biased." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The writer is ironic.", "x": "L'auteur est ironique.", "alts": ["L'auteure est ironique.", "L'autrice est ironique.", "L'auteur se montre ironique."], "why": "Ironique." },
+            { "en": "This article is biased.", "x": "Cet article est partial.", "alts": ["Cet article est biaisé.", "Cet article a un parti pris."], "why": "Partial, biaisé: biased." },
+            { "en": "A journalist must check the facts.", "x": "Un journaliste doit vérifier les faits.", "alts": ["Une journaliste doit vérifier les faits.", "Les journalistes doivent vérifier les faits."], "why": "Vérifier les faits." },
+            { "en": "She wanted to remain anonymous.", "x": "Elle voulait garder l'anonymat.", "alts": ["Elle a voulu garder l'anonymat.", "Elle voulait rester anonyme.", "Elle a voulu rester anonyme."], "why": "Garder l'anonymat, rester anonyme." },
+            { "en": "One can only regret this decision.", "x": "On ne peut que regretter cette décision.", "why": "On ne peut que + infinitive." },
+            { "en": "The paper published a denial.", "x": "Le journal a publié un démenti.", "why": "Un démenti." },
+            { "en": "We gave each side its say.", "x": "Nous avons donné la parole à chaque camp.", "alts": ["On a donné la parole à chaque camp.", "Nous avons donné la parole aux deux camps.", "On a donné la parole aux deux camps."], "why": "Donner la parole à." },
+            { "en": "One has to admit that the figures are right.", "x": "Il faut bien reconnaître que les chiffres sont justes.", "alts": ["Il faut reconnaître que les chiffres sont justes.", "Il faut bien reconnaître que les chiffres sont exacts.", "Il faut reconnaître que les chiffres sont exacts."], "why": "Il faut bien reconnaître que + indicative." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line. These points come from units 8 to 10, from B1 and from A2.",
+          "items": [
+            { "bad": "Le car était plein, si bien que nous soyons restés debout.", "x": "Le car était plein, si bien que nous sommes restés debout.", "alts": ["Le car était plein, si bien que nous sommes restées debout."], "en": "The coach was full, so we stood.", "why": "A result: si bien que + indicative." },
+            { "bad": "Il faut investir d'avantage dans les trains du soir.", "x": "Il faut investir davantage dans les trains du soir.", "en": "We must invest more in the evening trains.", "why": "More: davantage, one word." },
+            { "bad": "Les prix ont augmenté, d'où que les usagers sont en colère.", "x": "Les prix ont augmenté, d'où la colère des usagers.", "en": "Prices have gone up, hence the users' anger.", "why": "D'où + noun." },
+            { "bad": "Faute du temps, je n'ai pas lu toute l'étude.", "x": "Faute de temps, je n'ai pas lu toute l'étude.", "en": "For lack of time, I haven't read the whole study.", "why": "Faute de, with no article." },
+            { "bad": "Elle est partie tôt de façon à ne rater pas le car.", "x": "Elle est partie tôt de façon à ne pas rater le car.", "en": "She left early so as not to miss the coach.", "why": "Ne pas goes before the infinitive." },
+            { "bad": "Grâce à la tempête, la route a été coupée toute la nuit.", "x": "À cause de la tempête, la route a été coupée toute la nuit.", "alts": ["En raison de la tempête, la route a été coupée toute la nuit."], "en": "Because of the storm, the road was cut off all night.", "why": "A bad cause: à cause de, not grâce à." },
+            { "bad": "Les horaires du car ont été modifié en janvier.", "x": "Les horaires du car ont été modifiés en janvier.", "en": "The coach timetable was changed in January.", "why": "The passive agrees with the subject: modifiés." },
+            { "bad": "Jeanne s'est faite opérer de la hanche en janvier.", "x": "Jeanne s'est fait opérer de la hanche en janvier.", "en": "Jeanne had an operation on her hip in January.", "why": "Fait + infinitive never agrees." },
+            { "bad": "C'est l'article que je t'ai parlé hier.", "x": "C'est l'article dont je t'ai parlé hier.", "en": "That's the article I told you about yesterday.", "why": "Parler de: dont." },
+            { "bad": "Ce que j'ai besoin, c'est d'un car le matin.", "x": "Ce dont j'ai besoin, c'est d'un car le matin.", "en": "What I need is a coach in the morning.", "why": "Avoir besoin de: ce dont." },
+            { "bad": "Quand Nina est montée dans le car, il faisait nuit et il a neigé.", "x": "Quand Nina est montée dans le car, il faisait nuit et il neigeait.", "en": "When Nina got on the coach, it was dark and it was snowing.", "why": "The background: the imperfect." },
+            { "bad": "Pendant que le chauffeur a parlé, une vieille dame comptait ses pièces.", "x": "Pendant que le chauffeur parlait, une vieille dame comptait ses pièces.", "en": "While the driver was talking, an old lady was counting her coins.", "why": "Was -ing in the past: the imperfect." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "impartial", "en": "impartial" },
+            { "x": "partial", "en": "biased" },
+            { "x": "un parti pris", "en": "a bias" },
+            { "x": "la censure", "en": "censorship" },
+            { "x": "un démenti", "en": "a denial" },
+            { "x": "l'anonymat", "en": "anonymity" },
+            { "x": "une infox", "en": "a piece of fake news" },
+            { "x": "la déontologie", "en": "professional ethics" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            { "prompt": "Think of a newspaper, a radio or a news site you know. Say what its attitude often is, one thing it does well, and one bias it has, with an example.", "checks": [{ "label": "At least three sentences", "type": "minSentences", "n": 3 }, { "label": "Its attitude: nuancé, critique, partial ...", "type": "regex", "pattern": "ironique|nuanc|critique|neutre|sceptique|favorable|enthousiaste|partial|impartial|objectif|objective|biais|parti pris", "flags": "iu" }, { "label": "An example: par exemple", "type": "regex", "pattern": "par exemple|notamment|ainsi", "flags": "iu" }, { "type": "proof", "label": "the right forms" }], "model": "Tous les matins, je lis un quotidien national sur mon téléphone. Il est souvent nuancé, et il vérifie les faits avant de publier. Toutefois, il a un parti pris : il parle surtout de Londres. Par exemple, la fermeture d'une ligne de bus dans le nord de l'Angleterre n'a eu droit qu'à trois lignes." }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b2-11-story",
+      "title": "Le car des onze portes",
+      "band": "B2",
+      "recap": "Julien has taken Nina off the story of the line, and Mathis has left for a factory in Switzerland. On Friday Julien put a coach timetable on Nina's desk: « Demain, 6 h 10, le premier car de Bouveret. Tu fais le trajet et tu me racontes. »",
+      "cast": [
+        ["Nina", "from Leeds; reports for Julien's local radio and teaches English in the evenings"],
+        ["Aurélie Mougin", "a nurse from Morteau who works in Switzerland; on the users' committee"],
+        ["Fabrice", "a coach driver, Marc Bouveret's cousin"],
+        ["Madame Vernier", "a passenger, ninety"],
+        ["Josiane", "a farmer from the plateau"],
+        ["Karim", "history teacher, chair of the users' committee"],
+        ["Théo", "Claire's son, in his last year at the watchmaking school at Morteau"],
+        ["Inès", "a young watchmaker at the shop"]
+      ],
+      "paras": [
+        [
+          { "x": "Le vendredi soir, Nina a pris le dernier train pour Morteau, et elle a dormi chez Aurélie.", "en": "On Friday evening Nina took the last train to Morteau, and she slept at Aurélie's." },
+          { "x": "Aurélie partait justement pour sa nuit à l'hôpital, de l'autre côté de la frontière.", "en": "Aurélie was just leaving for her night shift at the hospital, on the other side of the border." },
+          { "x": "Elle lui avait laissé un mot sur la table de la cuisine : « Café dans le placard. Dis bonjour aux cars de ma part. »", "en": "She had left her a note on the kitchen table: \"Coffee in the cupboard. Say hello to the coaches from me.\"" },
+          { "x": "Le lendemain, à six heures cinq, Nina attendait dans le noir, sur la place de la gare, le car de 6 h 10.", "en": "The next day, at five past six, Nina was waiting in the dark, on the station square, for the 6.10 coach." }
+        ],
+        [
+          { "x": "Le chauffeur s'appelait Fabrice. C'était un cousin de Marc Bouveret, et il conduisait sur cette ligne depuis vingt ans.", "en": "The driver was called Fabrice. He was a cousin of Marc Bouveret's, and he had been driving on this line for twenty years." },
+          { "x": "Ce matin-là, il s'est arrêté devant onze portes : une ferme, une église, un café fermé, un abribus sans vitres, et sept poteaux au bord de la route, où quelqu'un attendait chaque fois.", "en": "That morning he stopped at eleven doors: a farm, a church, a closed café, a bus shelter with no glass, and seven posts at the roadside, where someone was waiting each time." },
+          { "x": "Aucun train ne passerait jamais devant ces portes-là.", "en": "No train would ever go past those doors." }
+        ],
+        [
+          { "x": "Au quatrième arrêt est montée Madame Vernier, quatre-vingt-dix ans, son cabas à la main : la grand-mère d'Antoine Vernier, le kiné que Julien avait reçu dans son émission cet hiver.", "en": "At the fourth stop Madame Vernier got on, ninety years old, her shopping bag in her hand: the grandmother of Antoine Vernier, the physio Julien had had on his programme that winter." },
+          { "x": "Elle a payé son billet en pièces de vingt centimes, qu'elle a comptées une à une dans la main du chauffeur.", "en": "She paid for her ticket in twenty-cent coins, which she counted one by one into the driver's hand." },
+          { "x": "Merci, Fabrice. Ta maman va mieux ?", "en": "Thank you, Fabrice. Is your mum better?", "s": "Madame Vernier" },
+          { "x": "Elle allait au marché, comme tous les samedis depuis que la dernière épicerie du village avait fermé.", "en": "She was going to the market, as she had every Saturday since the village's last grocer's had closed." },
+          { "x": "Plus loin est montée une agricultrice, Josiane, avec un sac de linge propre : son mari était à l'hôpital de Besançon depuis cinq jours.", "en": "Further on a farmer, Josiane, got on with a bag of clean clothes: her husband had been in hospital in Besançon for five days." },
+          { "x": "Je n'ai jamais passé mon permis. Sans le car, je ne l'aurais pas vu une seule fois.", "en": "I've never taken my driving test. Without the coach I wouldn't have seen him once.", "s": "Josiane" }
+        ],
+        [
+          { "x": "Un samedi ne raconte pas une semaine : Nina a donc repris le même car le lundi et le mardi.", "en": "One Saturday doesn't tell the story of a week, so Nina took the same coach again on Monday and Tuesday." },
+          { "x": "Le lundi, deux collégiennes ont dormi l'une contre l'autre jusqu'à l'arrêt du collège.", "en": "On Monday two schoolgirls slept leaning against each other until the school stop." },
+          { "x": "Derrière elles, un homme d'une cinquantaine d'années, en costume, relisait une feuille à voix basse.", "en": "Behind them, a man of about fifty in a suit was rereading a sheet of paper under his breath." },
+          { "x": "Il avait perdu son emploi à l'automne, il n'avait plus de voiture, et il allait à Besançon pour un entretien d'embauche.", "en": "He had lost his job in the autumn, he no longer had a car, and he was going to Besançon for a job interview." },
+          { "x": "Le mardi, il n'était pas dans le car, et Fabrice a dit qu'il espérait que c'était bon signe.", "en": "On Tuesday he wasn't on the coach, and Fabrice said he hoped it was a good sign." }
+        ],
+        [
+          { "x": "Le soir, Nina a écrit son texte à la table de la cuisine, et elle a eu du mal.", "en": "In the evening Nina wrote her piece at the kitchen table, and she found it hard." },
+          { "x": "Certes, le car était lent : il mettait deux heures pour aller jusqu'à Besançon, alors que le train mettait un peu plus d'une heure.", "en": "Admittedly, the coach was slow: it took two hours to get to Besançon, whereas the train took a little over an hour." },
+          { "x": "Certes, la route était étroite, et en hiver, elle était dangereuse.", "en": "Admittedly, the road was narrow, and in winter it was dangerous." },
+          { "x": "Toutefois, pour ces gens-là, c'était le dernier service public qui leur restait.", "en": "However, for those people it was the last public service they had left." },
+          { "x": "Elle avait beau essayer d'être juste avec le train, elle ne pouvait pas les laisser de côté.", "en": "However hard she tried to be fair to the train, she couldn't leave them out." }
+        ],
+        [
+          { "x": "La même semaine, le quotidien régional a publié un éditorial intitulé « Le train de la nostalgie ».", "en": "The same week the regional daily published an editorial called \"The train of nostalgia\"." },
+          { "x": "L'auteur y prétendait que la ligne était défendue par des gens de la ville qui ne la prenaient jamais, et il appelait le comité « un club de passionnés ».", "en": "In it the writer claimed that the line was defended by town people who never took it, and he called the committee \"a club of enthusiasts\"." },
+          { "x": "Karim, furieux, a écrit une réponse en deux soirées, et il a demandé à Nina de la relire.", "en": "Karim, furious, wrote an answer in two evenings, and he asked Nina to read it over." },
+          { "x": "Je ne peux pas, Karim. Je suis journaliste : je ne peux pas écrire pour un camp.", "en": "I can't, Karim. I'm a journalist: I can't write for one side.", "s": "Nina" },
+          { "x": "En septembre, tu étais moins prudente.", "en": "In September you were less careful.", "s": "Karim" },
+          { "x": "Nina n'a rien répondu.", "en": "Nina said nothing." }
+        ],
+        [
+          { "x": "Théo avait lu l'éditorial dans le train, et le brouillon de Karim à la boutique.", "en": "Théo had read the editorial on the train, and Karim's draft at the shop." },
+          { "x": "L'éditorial est injuste, c'est vrai. Mais ce qu'il dit du car n'est pas faux.", "en": "The editorial is unfair, that's true. But what it says about the coach isn't wrong.", "s": "Théo" },
+          { "x": "Personne autour de la table n'a voulu l'entendre.", "en": "Nobody round the table wanted to hear it." },
+          { "x": "Inès, elle, travaillait pour deux et ne parlait jamais de Mathis.", "en": "Inès was doing the work of two, and she never talked about Mathis." },
+          { "x": "Pourtant, chaque soir, avant de partir, elle photographiait l'établi qu'il avait laissé et elle lui envoyait la photo, sans un mot.", "en": "Yet every evening, before leaving, she took a photo of the bench he had left and sent it to him, without a word." }
+        ],
+        [
+          { "x": "Le samedi suivant, à huit heures, l'émission de Julien a diffusé le reportage de Nina, « Le car des onze portes ».", "en": "The following Saturday, at eight, Julien's programme broadcast Nina's report, \"The coach of the eleven doors\"." },
+          { "x": "Karim l'écoutait dans sa cuisine, les papiers du comité étalés devant lui.", "en": "Karim was listening to it in his kitchen, with the committee's papers spread out in front of him." },
+          { "x": "Quand Madame Vernier a demandé à Fabrice des nouvelles de sa maman, il a posé son stylo.", "en": "When Madame Vernier asked Fabrice how his mum was, he put down his pen." },
+          { "x": "Puis, avant la fin, il s'est levé et il a éteint la radio.", "en": "Then, before the end, he got up and switched off the radio." }
+        ]
+      ],
+      "gloss": [
+        { "x": "justement", "en": "here: just at that moment" },
+        { "x": "un mot", "en": "here: a short note" },
+        { "x": "un abribus", "en": "a bus shelter" },
+        { "x": "un poteau", "en": "a post (here a bus stop sign)" },
+        { "x": "un cabas", "en": "a shopping bag" },
+        { "x": "une à une", "en": "one by one" },
+        { "x": "une agricultrice", "en": "a farmer (a woman)" },
+        { "x": "le linge", "en": "clothes, washing" },
+        { "x": "passer son permis", "en": "to take one's driving test" },
+        { "x": "une collégienne", "en": "a schoolgirl (aged 11 to 15)" },
+        { "x": "une cinquantaine d'années", "en": "about fifty years" },
+        { "x": "avoir du mal", "en": "to find it hard" },
+        { "x": "laisser de côté", "en": "to leave out" },
+        { "x": "intitulé / intitulée", "en": "called, entitled" },
+        { "x": "un passionné", "en": "an enthusiast" },
+        { "x": "diffuser", "en": "to broadcast" },
+        { "x": "étalé / étalée", "en": "spread out" }
+      ],
+      "questions": [
+        { "q": "Où Nina a-t-elle passé la nuit de vendredi ?", "en": "Where did Nina spend Friday night?", "options": ["Dans un hôtel de Morteau", "Chez Aurélie, à Morteau", "Chez elle, à Besançon"], "optionsEn": ["In a hotel in Morteau", "At Aurélie's, in Morteau", "At home, in Besançon"], "answer": 1 },
+        { "q": "Qui est Fabrice ?", "en": "Who is Fabrice?", "options": ["Le conducteur du train de 6 h 50, un ami de Théo", "Le chauffeur, un cousin de Marc Bouveret", "Le fils de Madame Vernier"], "optionsEn": ["The driver of the 6.50 train, a friend of Théo's", "The driver, a cousin of Marc Bouveret's", "Madame Vernier's son"], "answer": 1 },
+        { "q": "Pourquoi Madame Vernier prend-elle le car le samedi ?", "en": "Why does Madame Vernier take the coach on Saturdays?", "options": ["Pour aller chez le médecin du bourg voisin", "Pour rendre visite à son fils à Besançon", "Pour faire ses courses au marché"], "optionsEn": ["To go to the doctor in the next small town", "To visit her son in Besançon", "To do her shopping at the market"], "answer": 2 },
+        { "q": "Pourquoi Josiane a-t-elle besoin du car ?", "en": "Why does Josiane need the coach?", "options": ["Sa voiture est en panne, et le garage est fermé jusqu'à lundi.", "Elle ne conduit pas, et son mari est à l'hôpital.", "Elle travaille le samedi à l'hôpital de Besançon."], "optionsEn": ["Her car has broken down, and the garage is closed until Monday.", "She doesn't drive, and her husband is in hospital.", "She works at the hospital in Besançon on Saturdays."], "answer": 1 },
+        { "q": "Pourquoi Nina reprend-elle le car le lundi et le mardi ?", "en": "Why does Nina take the coach again on Monday and Tuesday?", "options": ["Un samedi ne montre pas toute la semaine.", "Elle avait oublié d'enregistrer le chauffeur le samedi.", "Julien n'était pas content de son premier texte."], "optionsEn": ["One Saturday doesn't show the whole week.", "She had forgotten to record the driver on Saturday.", "Julien wasn't pleased with her first piece."], "answer": 0 },
+        { "q": "Que pense Fabrice quand l'homme en costume n'est pas dans le car le mardi ?", "en": "What does Fabrice think when the man in the suit isn't on the coach on Tuesday?", "options": ["Qu'il a raté le car et qu'il est parti à pied", "Que c'est peut-être bon signe", "Qu'il a acheté une voiture"], "optionsEn": ["That he missed the coach and set off on foot", "That it may be a good sign", "That he has bought a car"], "answer": 1 },
+        { "q": "Pourquoi Nina refuse-t-elle de relire la réponse de Karim ?", "en": "Why does Nina refuse to read over Karim's answer?", "options": ["Elle trouve que l'éditorial a raison sur tout.", "Elle n'a pas le temps, à cause de son reportage.", "Une journaliste ne doit pas prendre parti."], "optionsEn": ["She thinks the editorial is right about everything.", "She hasn't time, because of her report.", "A journalist mustn't take sides."], "answer": 2 },
+        { "q": "Que pense Théo ?", "en": "What does Théo think?", "options": ["Le texte est injuste, mais pas faux sur le car.", "L'éditorial a raison, et le train ne sert à rien.", "Le comité devrait répondre encore plus fort au journal."], "optionsEn": ["The piece is unfair, but not wrong about the coach.", "The editorial is right, and the train is no use.", "The committee should answer the paper even more strongly."], "answer": 0 },
+        { "q": "Qu'a fait Karim avant la fin du reportage ?", "en": "What did Karim do before the end of the report?", "accept": ["Il a éteint la radio.", "Il a éteint la radio", "éteint la radio", "Il s'est levé et il a éteint la radio.", "Il s'est levé et a éteint la radio.", "Il a arrêté la radio.", "Il a coupé la radio."] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b2-11-t1",
+      "title": "Les horaires du car et un avis aux voyageurs",
+      "band": "B2",
+      "paras": [
+        [
+          { "x": "Cars Bouveret. Ligne régulière Morteau-Besançon, par les villages du plateau.", "en": "Bouveret coaches. Regular line Morteau to Besançon, through the villages of the plateau." },
+          { "x": "Horaires du matin, du lundi au samedi, sauf jours fériés. Document donné à titre d'exemple : les horaires sont inventés.", "en": "Morning times, Monday to Saturday, except public holidays. Document given as an example: the times are invented." }
+        ],
+        [
+          { "x": "Départ de Morteau, place de la gare : 6 h 10, 7 h 40, 9 h 15.", "en": "Departure from Morteau, station square: 6.10, 7.40, 9.15." },
+          { "x": "Les Granges-Brûlées, l'église : 6 h 25, 7 h 55, 9 h 30.", "en": "Les Granges-Brûlées, the church: 6.25, 7.55, 9.30." },
+          { "x": "Chaumerot, le café : 6 h 40, 8 h 10, 9 h 45.", "en": "Chaumerot, the café: 6.40, 8.10, 9.45." },
+          { "x": "Montaubert, le collège : 7 h 05, 8 h 35, 10 h 10. Cet arrêt n'est desservi qu'en période scolaire.", "en": "Montaubert, the school: 7.05, 8.35, 10.10. This stop is only served in term time." },
+          { "x": "Arrivée à Besançon, gare routière : 8 h 10, 9 h 40, 11 h 15.", "en": "Arrival at Besançon, coach station: 8.10, 9.40, 11.15." },
+          { "x": "Dans l'autre sens, départs de la gare routière de Besançon à 5 h 45, 7 h 20 et 8 h 50, arrivées à Morteau à 7 h 45, 9 h 20 et 10 h 50.", "en": "In the other direction, departures from Besançon coach station at 5.45, 7.20 and 8.50, arriving in Morteau at 7.45, 9.20 and 10.50." }
+        ],
+        [
+          { "x": "Entre ces arrêts, le car s'arrête aussi à sept arrêts à la demande, marqués d'une étoile sur le plan de la ligne.", "en": "Between these stops the coach also stops at seven request stops, marked with a star on the line map." },
+          { "x": "Pour monter à l'un d'eux, réservez votre place par téléphone la veille, avant 17 h.", "en": "To get on at one of them, book your seat by phone the day before, before 5 pm." },
+          { "x": "Billets en vente à bord : 2 € le trajet. Merci de faire l'appoint.", "en": "Tickets on sale on board: €2 a journey. Please have the exact fare." },
+          { "x": "Le dimanche, consultez la fiche des horaires du week-end.", "en": "On Sundays, see the weekend timetable." }
+        ],
+        [
+          { "x": "Avis aux voyageurs", "en": "Notice to passengers" },
+          { "x": "En raison de travaux sur le pont de Chaumerot, du lundi 20 mars au vendredi 7 avril, l'arrêt « Chaumerot, le café » est déplacé de deux cents mètres, devant la mairie.", "en": "Because of works on the bridge at Chaumerot, from Monday 20 March to Friday 7 April, the stop \"Chaumerot, the café\" is moved two hundred metres, to outside the town hall." },
+          { "x": "Les horaires restent les mêmes.", "en": "The times stay the same." },
+          { "x": "Certes, le trajet à pied sera un peu plus long pour certains d'entre vous ; toutefois, la mairie a accepté d'ouvrir son hall dès 6 h 15, pour que vous puissiez attendre au chaud.", "en": "Admittedly, the walk will be a little longer for some of you; however, the town hall has agreed to open its entrance hall from 6.15, so that you can wait in the warm." },
+          { "x": "Il est rappelé aux usagers que le car ne peut pas s'arrêter sur le pont pendant les travaux.", "en": "Passengers are reminded that the coach cannot stop on the bridge during the works." },
+          { "x": "Nous vous remercions de votre compréhension.", "en": "Thank you for your understanding." }
+        ]
+      ],
+      "gloss": [
+        { "x": "un jour férié", "en": "a public holiday" },
+        { "x": "à titre d'exemple", "en": "as an example" },
+        { "x": "en période scolaire", "en": "in term time" },
+        { "x": "un arrêt à la demande", "en": "a request stop" },
+        { "x": "à bord", "en": "on board" },
+        { "x": "faire l'appoint", "en": "to give the exact money" },
+        { "x": "une fiche", "en": "here: a leaflet, a sheet" },
+        { "x": "déplacer", "en": "to move" },
+        { "x": "le hall", "en": "the entrance hall" },
+        { "x": "au chaud", "en": "in the warm" }
+      ],
+      "questions": [
+        { "q": "À quelle heure part le premier car de Morteau ?", "en": "What time does the first coach leave Morteau?", "options": ["5 h 45", "6 h 10", "7 h 40"], "optionsEn": ["5.45", "6.10", "7.40"], "answer": 1 },
+        { "q": "Combien de temps dure le trajet de Morteau à Besançon ?", "en": "How long is the journey from Morteau to Besançon?", "options": ["Une heure et demie", "Deux heures et demie", "Deux heures"], "optionsEn": ["An hour and a half", "Two and a half hours", "Two hours"], "answer": 2 },
+        { "q": "Que faut-il faire pour monter à un arrêt marqué d'une étoile ?", "en": "What must you do to get on at a stop marked with a star?", "options": ["Téléphoner la veille, avant 17 h", "Acheter son billet à l'avance, en ligne", "Faire signe au chauffeur de loin"], "optionsEn": ["Phone the day before, before 5 pm", "Buy your ticket in advance, online", "Wave to the driver from a distance"], "answer": 0 },
+        { "q": "Comment paie-t-on son billet ?", "en": "How do you pay for your ticket?", "options": ["Uniquement par carte bancaire, au guichet de la gare routière", "Dans le car, si possible avec la somme exacte", "Par abonnement, à acheter la veille"], "optionsEn": ["Only by bank card, at the coach station ticket office", "On the coach, if possible with the exact money", "With a season ticket, bought the day before"], "answer": 1 },
+        { "q": "Pendant les travaux, où attend-on le car à Chaumerot ?", "en": "During the works, where do you wait for the coach in Chaumerot?", "options": ["Sur le pont", "Devant le café, comme avant", "Devant la mairie"], "optionsEn": ["On the bridge", "Outside the café, as before", "Outside the town hall"], "answer": 2 },
+        { "q": "Qu'est-ce que l'avis change pour les horaires ?", "en": "What does the notice change about the times?", "options": ["Rien : ils restent les mêmes.", "Les cars partent dix minutes plus tôt.", "Le premier car est supprimé."], "optionsEn": ["Nothing: they stay the same.", "The coaches leave ten minutes earlier.", "The first coach is cancelled."], "answer": 0 }
+      ]
+    },
+    {
+      "id": "b2-11-t2",
+      "title": "Le train de la nostalgie",
+      "band": "B2",
+      "exam": true,
+      "gaps": [{ "id": "A", "para": 3, "at": 2 }, { "id": "B", "para": 5, "at": 2 }, { "id": "C", "para": 6, "at": 0 }],
+      "paras": [
+        [
+          { "x": "Il suffit de prononcer les mots « ligne des Horlogers » pour que les yeux s'embuent dans la vallée.", "en": "You only have to say the words \"ligne des Horlogers\" for eyes to mist over in the valley." },
+          { "x": "On parle du petit train de son enfance, de la vue sur la vallée du Doubs et sur la citadelle, de l'oncle qui partait travailler en Suisse.", "en": "People talk about the little train of their childhood, the view over the Doubs valley and the citadel, the uncle who went off to work in Switzerland." },
+          { "x": "Chacun a sa photo du train dans la neige, et c'est bien normal.", "en": "Everyone has a photo of the train in the snow, and that's only natural." },
+          { "x": "Personne n'est contre les souvenirs.", "en": "Nobody is against memories." },
+          { "x": "Mais une politique des transports ne se fait pas avec des souvenirs : elle se fait avec des voyageurs, des kilomètres et de l'argent public.", "en": "But a transport policy isn't made with memories: it's made with passengers, kilometres and public money." }
+        ],
+        [
+          { "x": "Combien de voyageurs prennent réellement ce train ?", "en": "How many passengers really take this train?" },
+          { "x": "Le comité des usagers jure que le train de 6 h 50 est plein.", "en": "The users' committee swears that the 6.50 train is full." },
+          { "x": "Votre serviteur, qui n'a pas l'habitude d'être debout à cette heure-là, veut bien le croire.", "en": "Yours truly, who is not in the habit of being up at that hour, is willing to believe it." },
+          { "x": "Mais à midi, l'après-midi ou le dimanche, ces trains roulent presque vides, et chaque passager coûte une petite fortune à la collectivité.", "en": "But at midday, in the afternoon or on Sundays, these trains run almost empty, and every passenger costs the community a small fortune." },
+          { "x": "Les chiffres de fréquentation sont dans l'étude, et ils ne sont pas brillants.", "en": "The passenger figures are in the study, and they aren't impressive." },
+          { "x": "Qui paie ? Le contribuable, c'est-à-dire vous, même si vous n'avez jamais mis les pieds dans une gare.", "en": "Who pays? The taxpayer, that is to say you, even if you have never set foot in a station." }
+        ],
+        [
+          { "x": "L'étude publiée en février par la région dit pourtant tout ce qu'il faut savoir.", "en": "Yet the study published by the region in February says everything we need to know." },
+          { "x": "À la page 143, dans un tableau, on apprend qu'un service de cars coûterait chaque année 40 % de moins que les trains.", "en": "On page 143, in a table, we learn that a coach service would cost 40% less than the trains every year." },
+          { "x": "Faut-il s'en étonner ? Il a fallu qu'une radio locale aille le chercher pour que les habitants de la vallée en entendent parler.", "en": "Should we be surprised? It took a local radio station going to dig it out for the people of the valley to hear about it." },
+          { "x": "Bravo à la région, qui a trouvé le moyen de publier un chiffre tout en le cachant.", "en": "Well done to the region, which has found a way to publish a figure and hide it at the same time." }
+        ],
+        [
+          { "x": "Ensuite, il y a ceux dont personne ne parle : les habitants des villages où le train ne s'arrête pas.", "en": "Then there are the people nobody talks about: those who live in the villages where the train doesn't stop." },
+          { "x": "Pour eux, le train n'a jamais été un souvenir : il passait loin, sans s'arrêter.", "en": "For them the train has never been a memory: it went by far away, without stopping." },
+          { "x": "Ils n'ont ni gare, ni comité, ni pétition.", "en": "They have no station, no committee and no petition." },
+          { "x": "Ils ont un car, plusieurs fois par jour, qui s'arrête devant l'école, la mairie et le médecin.", "en": "They have a coach, several times a day, which stops outside the school, the town hall and the doctor's." },
+          { "x": "Selon l'étude, un service de cars desservirait deux fois plus d'arrêts que le train.", "en": "According to the study, a coach service would serve twice as many stops as the train." },
+          { "x": "Ces gens-là ne sont pas nostalgiques : ils veulent simplement aller chez le médecin sans demander un service à leur voisin.", "en": "Those people aren't nostalgic: they simply want to get to the doctor's without asking their neighbour for a favour." }
+        ],
+        [
+          { "x": "Reste le comité des usagers, qui fait beaucoup de bruit depuis septembre.", "en": "That leaves the users' committee, which has been making a lot of noise since September." },
+          { "x": "Ses membres sont sympathiques, sincères, souvent compétents : un club de passionnés, comme il en existe pour les vieilles voitures.", "en": "Its members are likeable, sincere, often competent: a club of enthusiasts, like the ones that exist for old cars." },
+          { "x": "Combien d'entre eux sont montés cette année dans le train de 14 h ?", "en": "How many of them have got on the 2 pm train this year?" },
+          { "x": "On attend toujours la réponse.", "en": "We are still waiting for the answer." },
+          { "x": "Nous ne doutons pas de leur bonne foi. Mais la bonne foi ne remplit pas un train.", "en": "We don't doubt their good faith. But good faith doesn't fill a train." }
+        ],
+        [
+          { "x": "Deux cents frontaliers l'ont pris ce matin-là, et nous nous en réjouissons.", "en": "Two hundred cross-border workers took it that morning, and we are glad of it." },
+          { "x": "Mais deux jours plus tard, un arbre est tombé sur la voie unique, et ce sont des cars qui ont transporté les voyageurs.", "en": "But two days later a tree fell on the single track, and it was coaches that carried the passengers." },
+          { "x": "Une semaine de neige ne fait pas une politique, ni dans un sens, ni dans l'autre.", "en": "One week of snow doesn't make a policy, one way or the other." },
+          { "x": "Et la prochaine fois, rien ne dit que ce sera la route qui fermera la première.", "en": "And next time, nothing says it will be the road that closes first." }
+        ],
+        [
+          { "x": "La région doit trancher en juin.", "en": "The region must decide in June." },
+          { "x": "Qu'elle ait le courage de regarder les chiffres plutôt que les cartes postales.", "en": "May it have the courage to look at the figures rather than the postcards." },
+          { "x": "Il ne s'agit pas de punir la vallée, mais de servir tous ses habitants, y compris ceux qui n'ont jamais vu passer un train devant chez eux.", "en": "It isn't a matter of punishing the valley, but of serving all its people, including those who have never seen a train go past their door." },
+          { "x": "L'argent public doit aller là où vivent les gens : dans des cars modernes et fréquents, qui s'arrêtent dans chaque village.", "en": "Public money must go where people live: into modern, frequent coaches that stop in every village." },
+          { "x": "Le petit train de notre enfance mérite une belle place dans nos albums de photos. Il ne mérite pas notre argent.", "en": "The little train of our childhood deserves a fine place in our photo albums. It doesn't deserve our money." }
+        ]
+      ],
+      "gloss": [
+        { "x": "s'embuer", "en": "to mist over" },
+        { "x": "votre serviteur", "en": "here: I, the writer (joking)" },
+        { "x": "être debout", "en": "here: to be up, out of bed" },
+        { "x": "une petite fortune", "en": "a small fortune" },
+        { "x": "la collectivité", "en": "the community, public bodies" },
+        { "x": "mettre les pieds", "en": "to set foot" },
+        { "x": "tout en", "en": "while, at the same time as" },
+        { "x": "faire du bruit", "en": "to make a noise, to get attention" },
+        { "x": "rendre service", "en": "to be useful, to help" },
+        { "x": "se réjouir de", "en": "to be glad of" }
+      ],
+      "questions": [
+        { "q": "Dans quel paragraphe l'auteur dit-il qu'en dehors du matin, les trains transportent très peu de monde ?", "en": "In which paragraph does the writer say that, outside the morning, the trains carry very few people?", "options": ["Paragraphe 4", "Paragraphe 2", "Paragraphe 6", "Paragraphe 7"], "optionsEn": ["Paragraph 4", "Paragraph 2", "Paragraph 6", "Paragraph 7"], "answer": 1 },
+        { "q": "Dans quel paragraphe l'auteur parle-t-il des gens qui n'ont pas de gare près de chez eux ?", "en": "In which paragraph does the writer talk about people with no station near their home?", "options": ["Paragraphe 1", "Paragraphe 3", "Paragraphe 5", "Paragraphe 4"], "optionsEn": ["Paragraph 1", "Paragraph 3", "Paragraph 5", "Paragraph 4"], "answer": 3 },
+        { "q": "Dans quel paragraphe l'auteur dit-il à quoi l'argent devrait servir ?", "en": "In which paragraph does the writer say what the money should be used for?", "options": ["Paragraphe 7", "Paragraphe 2", "Paragraphe 5", "Paragraphe 3"], "optionsEn": ["Paragraph 7", "Paragraph 2", "Paragraph 5", "Paragraph 3"], "answer": 0 },
+        { "q": "Quelle phrase va dans le trou A ?", "en": "Which sentence goes in gap A?", "options": ["Ils ont beau signer des pétitions, beaucoup prennent leur voiture pour aller travailler.", "Or, ce chiffre ne figure même pas dans la synthèse de l'étude.", "Les cars électriques arriveront peut-être un jour dans la vallée.", "Certes, en février, quand la neige a fermé la route du plateau, le train a rendu service."], "optionsEn": ["However many petitions they sign, many of them take their car to work.", "And yet this figure doesn't even appear in the study's summary.", "Electric coaches may come to the valley one day.", "Admittedly, in February, when the snow closed the plateau road, the train was useful."], "answer": 1 },
+        { "q": "Quelle phrase va dans le trou B ?", "en": "Which sentence goes in gap B?", "options": ["Les cars électriques arriveront peut-être un jour dans la vallée.", "Certes, en février, quand la neige a fermé la route du plateau, le train a rendu service.", "Ils ont beau signer des pétitions, beaucoup prennent leur voiture pour aller travailler.", "Or, ce chiffre ne figure même pas dans la synthèse de l'étude."], "optionsEn": ["Electric coaches may come to the valley one day.", "Admittedly, in February, when the snow closed the plateau road, the train was useful.", "However many petitions they sign, many of them take their car to work.", "And yet this figure doesn't even appear in the study's summary."], "answer": 2 },
+        { "q": "Quelle phrase va dans le trou C ?", "en": "Which sentence goes in gap C?", "options": ["Certes, en février, quand la neige a fermé la route du plateau, le train a rendu service.", "Or, ce chiffre ne figure même pas dans la synthèse de l'étude.", "Ils ont beau signer des pétitions, beaucoup prennent leur voiture pour aller travailler.", "Les cars électriques arriveront peut-être un jour dans la vallée."], "optionsEn": ["Admittedly, in February, when the snow closed the plateau road, the train was useful.", "And yet this figure doesn't even appear in the study's summary.", "However many petitions they sign, many of them take their car to work.", "Electric coaches may come to the valley one day."], "answer": 0 },
+        { "q": "Selon l'auteur, quel chiffre manque dans la synthèse de l'étude ?", "en": "According to the writer, which figure is missing from the study's summary?", "options": ["Le nombre de voyageurs du train de 6 h 50", "Les 40 % d'économie avec les cars", "Le prix d'un billet de car", "Le nombre d'arrêts des cars"], "optionsEn": ["The number of passengers on the 6.50 train", "The 40% saving with the coaches", "The price of a coach ticket", "The number of coach stops"], "answer": 1 },
+        { "q": "Quelle est l'attitude de l'auteur envers le train ?", "en": "What is the writer's attitude to the train?", "options": ["Enthousiaste", "Neutre : il donne les deux points de vue à égalité", "Ironique et hostile", "Inquiet pour l'avenir de la ligne"], "optionsEn": ["Enthusiastic", "Neutral: he gives both points of view equally", "Ironic and hostile", "Worried about the future of the line"], "answer": 2 },
+        { "q": "Que peut-on comprendre à propos de l'auteur ?", "en": "What can we tell about the writer?", "options": ["Il prend lui-même le train de 6 h 50 tous les matins.", "Il n'a sans doute jamais pris le train de 6 h 50.", "Il fait partie du comité des usagers.", "Il travaille pour les cars Bouveret."], "optionsEn": ["He takes the 6.50 train himself every morning.", "He has probably never taken the 6.50 train.", "He is a member of the users' committee.", "He works for Bouveret coaches."], "answer": 1 },
+        { "q": "Quel mot du texte veut dire « qui regrette le passé » ?", "en": "Which word in the text means \"who miss the past\"?", "options": ["sincères", "nostalgiques", "compétents", "sympathiques"], "optionsEn": ["sincères", "nostalgiques", "compétents", "sympathiques"], "answer": 1 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b2-11-h1",
+      "title": "Le car des onze portes",
+      "band": "B2",
+      "kind": "report",
+      "speakersNote": "Nina's radio report from the coach, with the driver and three passengers.",
+      "paras": [
+        [
+          { "x": "Il est six heures dix, place de la gare, à Morteau. Il fait nuit, il fait moins quatre, et le car est à l'heure.", "en": "It's ten past six, on the station square in Morteau. It's dark, it's minus four, and the coach is on time.", "s": "Nina" },
+          { "x": "Au volant, Fabrice, vingt ans sur cette ligne. Je lui demande combien de voyageurs il attend ce matin.", "en": "At the wheel, Fabrice, twenty years on this line. I ask him how many passengers he expects this morning.", "s": "Nina" },
+          { "x": "Une vingtaine en semaine, moins le samedi. Mais je ne compte pas les gens, moi. Je les connais.", "en": "About twenty in the week, fewer on Saturdays. But I don't count people. I know them.", "s": "Fabrice" },
+          { "x": "Certes, vingt personnes, ce n'est pas beaucoup : un train en transporte dix fois plus. Toutefois, ces vingt personnes-là n'ont pas de gare.", "en": "Admittedly, twenty people isn't many: a train carries ten times as many. However, these twenty people have no station.", "s": "Nina" }
+        ],
+        [
+          { "x": "Quatrième arrêt. Une dame monte, un cabas à la main. Elle a quatre-vingt-dix ans, et elle paie en petites pièces.", "en": "Fourth stop. A lady gets on, a shopping bag in her hand. She's ninety, and she pays in small coins.", "s": "Nina" },
+          { "x": "Madame Vernier, je la connais depuis que je suis tout petit. C'est elle qui m'a appris à lire, à l'école du village.", "en": "Madame Vernier, I've known her since I was very small. She's the one who taught me to read, at the village school.", "s": "Fabrice" },
+          { "x": "Le train, je l'ai pris une seule fois dans ma vie, en 1957, pour aller acheter ma robe de mariée à Besançon. Depuis, c'est le car.", "en": "The train, I've taken it only once in my life, in 1957, to go and buy my wedding dress in Besançon. Since then it's been the coach.", "s": "Madame Vernier" },
+          { "x": "Si on me l'enlève, je ferai comment ? Je ne vais pas apprendre à conduire à mon âge.", "en": "If they take it away from me, what will I do? I'm not going to learn to drive at my age.", "s": "Madame Vernier" },
+          { "x": "Quoi qu'il arrive à la ligne de train, sa vie à elle ne passe pas par la gare.", "en": "Whatever happens to the railway line, her life doesn't go through the station.", "s": "Nina" }
+        ],
+        [
+          { "x": "Un peu plus loin, Josiane, agricultrice, un sac de linge sur les genoux. Son mari a été opéré lundi.", "en": "A little further on, Josiane, a farmer, a bag of washing on her knees. Her husband had an operation on Monday.", "s": "Nina" },
+          { "x": "L'hôpital, c'est deux heures de car à l'aller, deux heures au retour. C'est long, je vous l'accorde. Mais c'est le seul moyen que j'ai.", "en": "The hospital is two hours by coach there and two hours back. It's long, I grant you. But it's the only way I've got.", "s": "Josiane" },
+          { "x": "Et quand il neige, Fabrice passe quand même. Il est toujours passé.", "en": "And when it snows, Fabrice comes all the same. He always has.", "s": "Josiane" },
+          { "x": "Il est vrai qu'en voiture, le trajet prendrait une heure. Encore faut-il avoir une voiture, et un permis.", "en": "It's true that by car the journey would take an hour. Still, you need a car, and a licence.", "s": "Nina" }
+        ],
+        [
+          { "x": "Lundi matin, le car transporte surtout des élèves. Deux collégiennes dorment jusqu'à l'arrêt du collège. Sans ce car, elles seraient internes, comme l'était leur grand-mère.", "en": "On Monday morning the coach carries mostly pupils. Two schoolgirls sleep until the school stop. Without this coach they would be boarders, as their grandmother was.", "s": "Nina" },
+          { "x": "Derrière elles, Didier, cinquante-deux ans, relit ses notes. Il a perdu son emploi à l'automne, et sa voiture de fonction avec.", "en": "Behind them, Didier, fifty-two, is rereading his notes. He lost his job in the autumn, and his company car with it.", "s": "Nina" },
+          { "x": "J'ai un entretien à Besançon ce matin. La gare la plus proche est à quinze kilomètres de chez moi. Le car, lui, passe devant ma porte.", "en": "I've got an interview in Besançon this morning. The nearest station is fifteen kilometres from my house. The coach goes past my door.", "s": "Didier" }
+        ],
+        [
+          { "x": "Alors, le car contre le train ? Ce n'est pas si simple.", "en": "So, the coach against the train? It isn't that simple.", "s": "Nina" },
+          { "x": "Le train et moi, on n'est pas ennemis. Le train emmène ceux qui partent travailler en Suisse. Moi, j'emmène ceux qui restent.", "en": "The train and I aren't enemies. The train takes the people who go off to work in Switzerland. I take the ones who stay.", "s": "Fabrice" },
+          { "x": "Le car coûte moins cher, d'accord. Mais si on supprime le train, les frontaliers ne monteront pas dans mon car. Ils prendront leur voiture.", "en": "The coach costs less, fine. But if they get rid of the train, the cross-border workers won't get on my coach. They'll take their cars.", "s": "Fabrice" },
+          { "x": "Il est vrai que la région doit compter chaque euro. Toutefois, un service public ne se mesure pas seulement au nombre de ses voyageurs.", "en": "It's true that the region has to count every euro. However, a public service isn't measured only by its number of passengers.", "s": "Nina" },
+          { "x": "Le car est lent, la route est étroite, et en hiver, Fabrice met les chaînes deux fois par semaine. Néanmoins, ce matin, il s'est arrêté devant onze portes.", "en": "The coach is slow, the road is narrow, and in winter Fabrice puts the chains on twice a week. Nevertheless, this morning he stopped at eleven doors.", "s": "Nina" },
+          { "x": "Ce reportage ne dit pas qu'il faut fermer la ligne. Il dit seulement qu'à côté des voyageurs du train, il y a ceux du car, et qu'on les entend moins.", "en": "This report doesn't say the line should close. It only says that beside the train's passengers there are the coach's, and that we hear them less.", "s": "Nina" }
+        ]
+      ],
+      "gloss": [
+        { "x": "au volant", "en": "at the wheel" },
+        { "x": "une vingtaine", "en": "about twenty" },
+        { "x": "un cabas", "en": "a shopping bag" },
+        { "x": "une robe de mariée", "en": "a wedding dress" },
+        { "x": "une agricultrice", "en": "a farmer (a woman)" },
+        { "x": "le linge", "en": "clothes, washing" },
+        { "x": "encore faut-il", "en": "still, you need" },
+        { "x": "une collégienne", "en": "a schoolgirl (aged 11 to 15)" },
+        { "x": "être interne", "en": "to board at school" },
+        { "x": "une voiture de fonction", "en": "a company car" },
+        { "x": "emmener", "en": "to take (someone somewhere)" },
+        { "x": "les chaînes (f)", "en": "snow chains" }
+      ],
+      "questions": [
+        { "q": "Combien de voyageurs Fabrice prend-il en semaine ?", "en": "How many passengers does Fabrice take in the week?", "options": ["Une centaine", "Une vingtaine", "Dix fois plus qu'un train"], "optionsEn": ["About a hundred", "About twenty", "Ten times as many as a train"], "answer": 1 },
+        { "q": "Pourquoi Madame Vernier a-t-elle pris le train une fois ?", "en": "Why did Madame Vernier once take the train?", "options": ["Pour aller voir un médecin à l'hôpital", "Pour rendre visite à sa sœur en Suisse", "Pour acheter sa robe de mariée"], "optionsEn": ["To see a doctor at the hospital", "To visit her sister in Switzerland", "To buy her wedding dress"], "answer": 2 },
+        { "q": "Que dit Josiane du trajet en car ?", "en": "What does Josiane say about the coach journey?", "options": ["Il est long, mais c'est son seul moyen d'y aller.", "Il est court, mais le car arrive souvent en retard.", "Elle le trouve trop cher pour deux allers-retours."], "optionsEn": ["It's long, but it's her only way of getting there.", "It's short, but the coach is often late.", "She finds it too expensive for two return trips."], "answer": 0 },
+        { "q": "Pourquoi le train n'est-il pas pratique pour Didier ?", "en": "Why is the train not convenient for Didier?", "options": ["Le premier train arrive trop tard pour son entretien.", "Il habite loin de la gare et il n'a plus de voiture.", "Le billet de train coûte trop cher pour lui."], "optionsEn": ["The first train arrives too late for his interview.", "He lives far from the station and no longer has a car.", "The train ticket is too expensive for him."], "answer": 1 },
+        { "q": "Que feraient les deux collégiennes sans le car ?", "en": "What would the two schoolgirls do without the coach?", "options": ["Elles iraient au collège à vélo.", "Leur mère les conduirait au collège tous les matins en voiture.", "Elles dormiraient au collège pendant la semaine."], "optionsEn": ["They would cycle to school.", "Their mother would drive them to school every morning.", "They would sleep at school during the week."], "answer": 2 },
+        { "q": "Que pense Fabrice du train ?", "en": "What does Fabrice think of the train?", "options": ["Le train et le car ne transportent pas les mêmes gens.", "Le train lui prend ses voyageurs, chaque année un peu plus.", "Le train devrait fermer pour laisser la place aux cars."], "optionsEn": ["The train and the coach don't carry the same people.", "The train takes his passengers, a few more each year.", "The train should close to make room for the coaches."], "answer": 0 },
+        { "q": "Que conclut Nina ?", "en": "What does Nina conclude?", "options": ["Il faut fermer la ligne de train et donner tout l'argent aux cars.", "Les voyageurs du car existent aussi, mais on les entend moins.", "Le car devrait aller plus vite pour remplacer le train."], "optionsEn": ["The railway line should close and all the money go to the coaches.", "The coach's passengers exist too, but we hear them less.", "The coach should go faster to replace the train."], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b2-11-h2",
+      "title": "Le journal de dix-huit heures",
+      "band": "B2",
+      "kind": "news",
+      "once": true,
+      "speakersNote": "A newsreader on the local radio, in the week of the editorial. You will hear it once.",
+      "paras": [
+        [
+          { "x": "Il est dix-huit heures. Voici les informations de la région.", "en": "It's six o'clock. Here is the regional news.", "s": "Présentatrice" }
+        ],
+        [
+          { "x": "Polémique autour de la ligne des Horlogers.", "en": "Controversy over the ligne des Horlogers.", "s": "Présentatrice" },
+          { "x": "L'éditorial publié mardi par le principal quotidien de la région, qui qualifiait la ligne de « train de la nostalgie », a provoqué de nombreuses réactions.", "en": "The editorial published on Tuesday by the region's main daily paper, which called the line \"the train of nostalgia\", has drawn many reactions.", "s": "Présentatrice" },
+          { "x": "Le comité des usagers a vivement réagi. Son président, Karim Meziane, parle d'un texte « injuste et mal informé » et rappelle que le train de 6 h 50 circule plein chaque matin.", "en": "The users' committee reacted strongly. Its chair, Karim Meziane, speaks of a text that is \"unfair and badly informed\" and points out that the 6.50 train runs full every morning.", "s": "Présentatrice" },
+          { "x": "Dans ce texte, l'éditorialiste affirmait que les trains roulaient presque vides en dehors des heures de pointe, et il demandait à la région d'investir dans les cars.", "en": "In that piece the editorial writer stated that the trains ran almost empty outside the rush hours, and he asked the region to invest in coaches.", "s": "Présentatrice" },
+          { "x": "Le comité a envoyé au journal une réponse de deux pages.", "en": "The committee has sent the paper a two-page answer.", "s": "Présentatrice" },
+          { "x": "De son côté, le journal a fait savoir que ses colonnes restaient ouvertes à tous les avis.", "en": "For its part, the paper has let it be known that its columns remain open to all views.", "s": "Présentatrice" }
+        ],
+        [
+          { "x": "Toujours sur la ligne : la consultation publique sur son avenir, ouverte le 1er mars sur le site de la région, devait se terminer à la fin du mois.", "en": "Still on the line: the public consultation on its future, opened on 1 March on the region's website, was due to end at the end of the month.", "s": "Présentatrice" },
+          { "x": "En raison du grand nombre de contributions, elle est prolongée jusqu'au 15 avril.", "en": "Because of the large number of contributions, it has been extended until 15 April.", "s": "Présentatrice" },
+          { "x": "Selon la région, plus de quatre mille habitants ont déjà donné leur avis.", "en": "According to the region, more than four thousand people have already given their views.", "s": "Présentatrice" },
+          { "x": "Les avis peuvent aussi être déposés sur papier, dans les mairies de la vallée.", "en": "Views can also be handed in on paper, at the town halls in the valley.", "s": "Présentatrice" },
+          { "x": "La conseillère régionale chargée des transports, Hélène Faivre, a fait savoir que chaque contribution serait lue.", "en": "The regional councillor in charge of transport, Hélène Faivre, has let it be known that every contribution will be read.", "s": "Présentatrice" }
+        ],
+        [
+          { "x": "Enfin, bonne nouvelle pour un village du plateau.", "en": "Lastly, good news for a village on the plateau.", "s": "Présentatrice" },
+          { "x": "Son école, qui ne compte plus que onze élèves, était menacée de fermeture à la rentrée.", "en": "Its school, which now has only eleven pupils, was threatened with closure in September.", "s": "Présentatrice" },
+          { "x": "Après la mobilisation des parents et du maire, elle restera ouverte au moins une année de plus.", "en": "After a campaign by the parents and the mayor, it will stay open for at least one more year.", "s": "Présentatrice" },
+          { "x": "Le maire s'est dit soulagé, et il a remercié les familles qui avaient écrit chaque semaine aux services de l'Éducation nationale.", "en": "The mayor said he was relieved, and he thanked the families who had written every week to the education authorities.", "s": "Présentatrice" },
+          { "x": "Les parents se réjouissent, mais restent prudents : la question sera de nouveau étudiée l'an prochain, et trois familles doivent déménager cet été.", "en": "The parents are glad, but remain cautious: the question will be looked at again next year, and three families are due to move away this summer.", "s": "Présentatrice" },
+          { "x": "Il est dix-huit heures quatre. Place à la météo.", "en": "It's four minutes past six. Over to the weather.", "s": "Présentatrice" }
+        ]
+      ],
+      "gloss": [
+        { "x": "qualifier de", "en": "to call, to describe as" },
+        { "x": "vivement", "en": "strongly" },
+        { "x": "faire savoir", "en": "to let it be known" },
+        { "x": "les colonnes (f)", "en": "here: the pages of a newspaper" },
+        { "x": "une contribution", "en": "here: a written opinion sent in" },
+        { "x": "la mobilisation", "en": "a campaign, people acting together" }
+      ],
+      "questions": [
+        { "q": "Qu'a fait le comité après l'éditorial ?", "en": "What did the committee do after the editorial?", "options": ["Il a envoyé une réponse au journal.", "Il a demandé une rencontre avec l'éditorialiste.", "Il a organisé une réunion publique."], "optionsEn": ["It sent the paper an answer.", "It asked to meet the editorial writer.", "It organised a public meeting."], "answer": 0 },
+        { "q": "Que dit Karim Meziane du train de 6 h 50 ?", "en": "What does Karim Meziane say about the 6.50 train?", "options": ["Il part souvent en retard.", "Il est plein chaque matin.", "Il devrait partir plus tôt."], "optionsEn": ["It often leaves late.", "It's full every morning.", "It should leave earlier."], "answer": 1 },
+        { "q": "Que peut-on comprendre à propos du journal ?", "en": "What can we tell about the paper?", "options": ["Il refuse de publier la réponse du comité.", "Il va retirer son éditorial et présenter ses excuses.", "Il publiera probablement la réponse du comité."], "optionsEn": ["It refuses to publish the committee's answer.", "It's going to withdraw its editorial and apologise.", "It will probably publish the committee's answer."], "answer": 2 },
+        { "q": "Jusqu'à quand peut-on participer à la consultation ?", "en": "Until when can you take part in the consultation?", "options": ["Jusqu'au 1er mars", "Jusqu'à la fin du mois de mars", "Jusqu'au 15 avril"], "optionsEn": ["Until 1 March", "Until the end of March", "Until 15 April"], "answer": 2 },
+        { "q": "Pourquoi la consultation est-elle prolongée ?", "en": "Why has the consultation been extended?", "options": ["Le site de la région ne fonctionnait pas.", "Beaucoup de gens ont donné leur avis.", "Le comité l'a demandé après l'éditorial."], "optionsEn": ["The region's website wasn't working.", "A lot of people have given their views.", "The committee asked for it after the editorial."], "answer": 1 },
+        { "q": "Combien d'élèves l'école du village compte-t-elle ?", "en": "How many pupils does the village school have?", "options": ["Onze", "Quatre", "Trois"], "optionsEn": ["Eleven", "Four", "Three"], "answer": 0 },
+        { "q": "Que peut-on comprendre sur l'avenir de l'école ?", "en": "What can we tell about the school's future?", "options": ["Elle est sauvée pour de bon, grâce au maire.", "Elle fermera dès la rentrée prochaine.", "Rien n'est sûr au-delà d'une année."], "optionsEn": ["It's saved for good, thanks to the mayor.", "It will close as soon as school starts again.", "Nothing is certain beyond one year."], "answer": 2 },
+        { "q": "Combien d'habitants ont déjà donné leur avis sur la ligne ?", "en": "How many people have already given their views on the line?", "options": ["Plus de quatre cents", "Plus de quatre mille", "Plus de deux mille"], "optionsEn": ["More than four hundred", "More than four thousand", "More than two thousand"], "answer": 1 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b2-11-d1",
+      "title": "Nina's report and the editorial",
+      "lines": [
+        { "x": "Certes, le car est lent ; toutefois, il s'arrête devant onze portes.", "en": "Admittedly, the coach is slow; however, it stops at eleven doors." },
+        { "x": "Il est vrai que la route est étroite, mais Fabrice la connaît par cœur.", "en": "It's true that the road is narrow, but Fabrice knows it by heart." },
+        { "x": "Madame Vernier avait beau compter ses pièces, il lui manquait toujours vingt centimes.", "en": "However carefully Madame Vernier counted her coins, she was always twenty cents short." },
+        { "x": "Même si la ligne est rénovée, ces villages n'auront jamais de gare.", "en": "Even if the line is renovated, these villages will never have a station." },
+        { "x": "Quoi que décide la région, ces gens auront besoin d'un car.", "en": "Whatever the region decides, these people will need a coach." },
+        { "x": "Quoique l'éditorial soit injuste, Théo pense qu'il n'a pas tort sur le car.", "en": "Although the editorial is unfair, Théo thinks it isn't wrong about the coach." },
+        { "x": "L'auteur prétend que la ligne est défendue par des gens qui ne la prennent jamais.", "en": "The writer claims that the line is defended by people who never take it." },
+        { "x": "Or, le train de 6 h 50 est plein tous les matins.", "en": "And yet the 6.50 train is full every morning." },
+        { "x": "Je m'étonne que personne ne m'ait parlé de ces villages avant.", "en": "I'm surprised nobody told me about these villages before." },
+        { "x": "Néanmoins, Nina a refusé de relire la réponse de Karim.", "en": "Nevertheless, Nina refused to read over Karim's answer." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b2-11-tr1",
+      "title": "Karim's reply",
+      "intro": "Karim answers the editorial in a letter to the paper. Careful written French: ne in every negative, nous for we.",
+      "lines": [
+        { "en": "Admittedly, the line costs money.", "x": "Certes, la ligne coûte de l'argent.", "alts": ["Certes, la ligne coûte cher.", "Il est vrai que la ligne coûte de l'argent.", "Il est vrai que la ligne coûte cher."] },
+        { "en": "However, the writer forgets the cross-border workers.", "x": "Toutefois, l'auteur oublie les frontaliers.", "alts": ["Cependant, l'auteur oublie les frontaliers.", "Néanmoins, l'auteur oublie les frontaliers.", "Pourtant, l'auteur oublie les frontaliers.", "Toutefois, l'éditorialiste oublie les frontaliers.", "Cependant, l'éditorialiste oublie les frontaliers.", "Toutefois, l'auteur de l'éditorial oublie les frontaliers."] },
+        { "en": "However much he claims that the trains are empty, the 6.50 is full every morning.", "x": "Il a beau prétendre que les trains sont vides, le 6 h 50 est plein tous les matins.", "alts": ["Il a beau prétendre que les trains sont vides, le train de 6 h 50 est plein tous les matins.", "Il a beau prétendre que les trains sont vides, le 6 h 50 est plein chaque matin.", "Il a beau prétendre que les trains sont vides, le train de 6 h 50 est plein chaque matin.", "Il a beau affirmer que les trains sont vides, le 6 h 50 est plein tous les matins."] },
+        { "en": "Even if the coaches are cheaper, they will not cross the plateau when the road is closed by snow.", "x": "Même si les cars sont moins chers, ils ne traverseront pas le plateau quand la route sera fermée par la neige.", "alts": ["Même si les cars coûtent moins cher, ils ne traverseront pas le plateau quand la route sera fermée par la neige.", "Même si les cars sont moins chers, ils ne traverseront pas le plateau lorsque la route sera fermée par la neige.", "Même si les cars coûtent moins cher, ils ne traverseront pas le plateau lorsque la route sera fermée par la neige."] },
+        { "en": "And yet that is when the valley needs the train most.", "x": "Or, c'est justement à ce moment-là que la vallée a le plus besoin du train.", "alts": ["Or, c'est à ce moment-là que la vallée a le plus besoin du train.", "Or, c'est alors que la vallée a le plus besoin du train.", "Or, c'est justement alors que la vallée a le plus besoin du train."] },
+        { "en": "Whatever he thinks, we are not a club of enthusiasts: we are users.", "x": "Quoi qu'il en pense, nous ne sommes pas un club de passionnés : nous sommes des usagers.", "alts": ["Quoi qu'il pense, nous ne sommes pas un club de passionnés : nous sommes des usagers.", "Quoi qu'il en pense, nous ne sommes pas un club de passionnés, nous sommes des usagers.", "Quoi qu'il pense, nous ne sommes pas un club de passionnés, nous sommes des usagers."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b2-11-b1",
+      "title": "The end of Nina's report",
+      "sents": [
+        { "x": "Certes, le car est lent, et en hiver, la route du plateau est mauvaise.", "en": "Admittedly, the coach is slow, and in winter the plateau road is bad." },
+        { "x": "Néanmoins, ce matin, il s'est arrêté devant onze portes.", "en": "Nevertheless, this morning it stopped at eleven doors." },
+        { "x": "J'ai eu beau chercher, je n'ai trouvé aucun autre service public dans ces villages : plus de poste, plus d'épicerie, plus de gare.", "en": "However hard I looked, I found no other public service in these villages: no post office, no grocer's, no station any more." },
+        { "x": "Il est vrai que le train transporte davantage de monde.", "en": "It's true that the train carries more people." },
+        { "x": "Toutefois, quoi que décide la région, ces gens-là ne doivent pas être oubliés.", "en": "However, whatever the region decides, these people must not be forgotten." },
+        { "x": "Pour la radio, dans le car de 6 h 10, Nina Walsh.", "en": "For the radio, on the 6.10 coach, Nina Walsh." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b2-11-s1",
+      "title": "On the phone with the editorial writer",
+      "brief": "You are on the users' committee. You phone the writer of the editorial « Le train de la nostalgie ». Say vous. Each time he objects, grant him a point (certes, je vous l'accorde, il est vrai que), then answer back (toutefois, or, avoir beau). Stay calm.",
+      "turns": [
+        { "npc": "Bonjour. Vous m'appelez à propos de mon éditorial, je suppose. Je maintiens tout : cette ligne ne vit que de la nostalgie des gens de la ville.", "npcEn": "Hello. You're calling about my editorial, I suppose. I stand by every word: this line lives only on the nostalgia of town people.", "intent": "Grant him that many people love the line for their memories, then say that the morning trains are full of people going to work.", "accept": ["Certes, beaucoup de gens aiment cette ligne pour leurs souvenirs. Toutefois, le train du matin est plein de gens qui vont travailler.", "Je vous l'accorde, il y a de la nostalgie. Mais le 6 h 50 est plein de frontaliers et d'élèves.", "Il est vrai que la ligne rappelle des souvenirs. Néanmoins, le matin, les trains sont pleins."], "require": [{ "type": "regex", "pattern": "certes|je vous l['’]accorde|il est vrai que|c['’]est vrai|vous avez raison|bien s[uû]r", "flags": "iu", "label": "grant him a point: certes, je vous l'accorde" }, { "type": "regex", "pattern": "plein|travail|frontalier|[ée]l[èe]ves|matin", "flags": "iu", "label": "the full morning trains" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Pleins le matin, peut-être. Mais l'après-midi, ils roulent vides. Vous trouvez ça normal ?", "npcEn": "Full in the morning, perhaps. But in the afternoon they run empty. Do you think that's normal?", "intent": "Grant that the afternoon trains are nearly empty, then say that with better times they would fill, and that the region has never tried.", "accept": ["Je vous l'accorde, l'après-midi, ils sont presque vides. Or, la région n'a jamais essayé de changer les horaires.", "Il est vrai que les trains de l'après-midi sont vides. Toutefois, avec de meilleurs horaires, ils se rempliraient.", "Certes, ils sont vides l'après-midi. Mais personne n'a jamais adapté les horaires aux gens qui travaillent."], "require": [{ "type": "regex", "pattern": "certes|je vous l['’]accorde|il est vrai que|c['’]est vrai|vous avez raison|bien s[uû]r", "flags": "iu", "label": "grant him a point" }, { "type": "regex", "pattern": "horaire|heure|rempli|essay", "flags": "iu", "label": "better times would fill them" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Et l'argent ? L'étude le dit : les cars coûteraient 40 % de moins.", "npcEn": "And the money? The study says so: the coaches would cost 40% less.", "intent": "Grant him the figure, then say that however much cheaper they are, coaches can't get across the plateau when snow closes the road.", "accept": ["Certes, le chiffre est réel. Toutefois, les cars ont beau coûter moins cher, ils ne passent pas quand la neige ferme la route.", "Je vous l'accorde, les cars sont moins chers. Mais en février, quand la route était fermée, seul le train roulait.", "C'est vrai, 40 %, ce n'est pas rien. Néanmoins, un car ne traverse pas le plateau sous la neige."], "require": [{ "type": "regex", "pattern": "certes|je vous l['’]accorde|il est vrai que|c['’]est vrai|vous avez raison|bien s[uû]r", "flags": "iu", "label": "grant him the figure" }, { "type": "regex", "pattern": "neige|hiver|route", "flags": "iu", "label": "the snow, the road" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "La neige ! Une semaine par an. Vous n'allez pas garder une ligne pour une semaine de neige.", "npcEn": "Snow! One week a year. You're not going to keep a line for one week of snow.", "intent": "Grant that the snow is rare, then bring in the climate: a full train pollutes far less than hundreds of cars, and his editorial says nothing about it.", "accept": ["Je vous l'accorde, la neige est rare. Toutefois, un train plein pollue beaucoup moins que des centaines de voitures, et votre éditorial n'en dit rien.", "Certes, une semaine, c'est peu. Or, il y a aussi le climat : sans train, les frontaliers prendront leur voiture.", "Il est vrai que la neige ne dure pas. Mais vous ne parlez jamais du climat ni de la pollution."], "require": [{ "type": "regex", "pattern": "certes|je vous l['’]accorde|il est vrai que|c['’]est vrai|vous avez raison|bien s[uû]r", "flags": "iu", "label": "grant him a point" }, { "type": "regex", "pattern": "climat|pollu|[ée]mission|environnement|CO2|carbone", "flags": "iu", "label": "the climate, pollution" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Vous défendez le train parce que vous êtes du comité. Vous n'êtes pas objectif.", "npcEn": "You defend the train because you're on the committee. You're not objective.", "intent": "Grant him that you are not neutral, then say that he isn't either: his editorial gives only one side its say.", "accept": ["Certes, je ne suis pas neutre. Toutefois, vous non plus : votre éditorial ne donne la parole qu'à un seul camp.", "Je vous l'accorde, je défends le train. Mais votre texte a un parti pris évident.", "C'est vrai, je ne suis pas objectif. Néanmoins, vous n'avez interrogé aucun usager."], "require": [{ "type": "regex", "pattern": "certes|je vous l['’]accorde|il est vrai que|c['’]est vrai|vous avez raison|bien s[uû]r", "flags": "iu", "label": "grant him a point" }, { "type": "regex", "pattern": "neutre|objecti|parti pris|un seul camp|partial|biais|non plus|usager", "flags": "iu", "label": "he isn't neutral either" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Moi, j'écris un éditorial. Un éditorial a le droit d'avoir un avis.", "npcEn": "I write an editorial. An editorial has the right to have an opinion.", "intent": "Grant him that, then say that an opinion should rest on facts, and that a club of enthusiasts is not a fact.", "accept": ["Je vous l'accorde, un éditorial a le droit d'avoir un avis. Toutefois, un avis doit reposer sur des faits, et « un club de passionnés » n'est pas un fait.", "Certes. Mais un avis sans faits vérifiés, c'est une opinion de café.", "C'est vrai. Néanmoins, vous n'avez vérifié aucun fait sur le comité."], "require": [{ "type": "regex", "pattern": "certes|je vous l['’]accorde|il est vrai que|c['’]est vrai|vous avez raison|bien s[uû]r", "flags": "iu", "label": "grant him that" }, { "type": "regex", "pattern": "fait|v[ée]rifi|chiffre|preuve", "flags": "iu", "label": "an opinion needs facts" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Bon. Qu'est-ce que vous voulez, au juste ?", "npcEn": "Right. What exactly do you want?", "intent": "Ask him politely to publish the committee's answer in the same place as his editorial.", "accept": ["Je voudrais que vous publiiez la réponse du comité, à la même place que votre éditorial.", "Nous aimerions que notre réponse soit publiée à la même place, s'il vous plaît.", "Pourriez-vous publier notre réponse à la même page que votre éditorial ?"], "require": [{ "type": "regex", "pattern": "publi", "flags": "iu", "label": "publish" }, { "type": "regex", "pattern": "r[ée]ponse|lettre|texte", "flags": "iu", "label": "our answer" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true },
+        { "npc": "Je vais en parler au rédacteur en chef. Je ne vous promets rien.", "npcEn": "I'll talk to the editor about it. I'm not promising anything.", "intent": "Thank him, and say that whatever he decides, the committee will go on answering calmly.", "accept": ["Je vous remercie. Quoi que vous décidiez, nous continuerons à répondre calmement.", "Merci de m'avoir écouté. Quoi qu'il arrive, le comité répondra toujours avec calme.", "Merci beaucoup. En tout cas, nous continuerons à répondre sans nous fâcher."], "require": [{ "type": "regex", "pattern": "remerci|merci", "flags": "iu", "label": "thank him" }, { "type": "regex", "pattern": "quoi qu|en tout cas|de toute fa[çc]on|m[êe]me si", "flags": "iu", "label": "whatever he decides: quoi que" }, { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" }, { "type": "proof", "label": "the right forms" }], "free": true }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b2-11-k1",
+      "title": "The media and opinion",
+      "brief": "The DELF B2 speaking paper starts with questions about you and ends with a monologue on a document. Answer in three or four sentences, the two minute talk in six to eight, the pictures in four or five, and the monologue in twelve to fifteen, with a plan.",
+      "prompts": [
+        { "x": "Bonjour. Où trouvez-vous vos informations, et à quels médias faites-vous confiance ?", "en": "Hello. Where do you get your news, and which media do you trust?", "s": "Julien", "hints": ["Je m'informe surtout ...", "Je fais confiance à ...", "En revanche, je me méfie de ..."], "model": [
+          { "x": "Je m'informe surtout à la radio, le matin, en préparant le petit déjeuner.", "en": "I mostly get my news from the radio, in the morning, while I make breakfast." },
+          { "x": "Le soir, je lis parfois les articles d'un quotidien national sur mon téléphone.", "en": "In the evening I sometimes read articles from a national daily on my phone." },
+          { "x": "Je fais confiance aux médias qui citent leurs sources et qui reconnaissent leurs erreurs.", "en": "I trust the media that quote their sources and admit their mistakes." },
+          { "x": "En revanche, je me méfie des vidéos qu'on partage sur les réseaux sociaux sans savoir d'où elles viennent.", "en": "On the other hand, I'm wary of videos people share on social media without knowing where they come from." }
+        ] },
+        { "x": "Racontez une fois où les médias se sont trompés, ou une histoire que vous avez vue de deux côtés.", "en": "Tell me about a time the media got it wrong, or a story you saw from two sides.", "s": "Claire", "hints": ["Il y a ... ans, ...", "Le journal a surtout parlé de ...", "Quelques semaines plus tard, ..."], "model": [
+          { "x": "Il y a deux ans, une usine de ma ville a annoncé qu'elle allait fermer.", "en": "Two years ago a factory in my town announced it was going to close." },
+          { "x": "Le journal local a surtout parlé des ouvriers qui perdaient leur emploi.", "en": "The local paper talked mostly about the workers who were losing their jobs." },
+          { "x": "Quelques semaines plus tard, une radio a interrogé le directeur, qui expliquait que l'usine perdait de l'argent depuis dix ans.", "en": "A few weeks later a radio station interviewed the manager, who explained that the factory had been losing money for ten years." },
+          { "x": "Les deux avaient en partie raison : j'ai compris qu'une histoire a presque toujours au moins deux côtés.", "en": "Both were partly right: I understood that a story nearly always has at least two sides." }
+        ] },
+        { "x": "Une journaliste peut-elle parler de sa ville et de ses amis ? À quelles conditions ?", "en": "Can a journalist report on her own town and her friends? On what conditions?", "s": "Julien", "hints": ["À mon avis, ...", "Toutefois, elle doit ...", "Si ses amis ..., elle devrait ..."], "model": [
+          { "x": "À mon avis, une journaliste peut parler de sa ville, qu'elle connaît souvent mieux que les autres.", "en": "In my view, a journalist can report on her town, which she often knows better than others do." },
+          { "x": "Toutefois, elle doit donner la parole à tous les camps, même à ceux avec qui elle n'est pas d'accord.", "en": "However, she must give every side its say, even those she disagrees with." },
+          { "x": "Si ses amis sont dans un camp, elle devrait le dire à son rédacteur en chef.", "en": "If her friends are on one side, she should tell her editor." },
+          { "x": "Et si elle n'arrive plus à être juste, il vaut mieux qu'un collègue reprenne le sujet.", "en": "And if she can no longer be fair, it's better for a colleague to take over the story." }
+        ] },
+        { "x": "Parlez pendant deux minutes : un journal, une radio ou une émission que vous aimez, et pourquoi.", "en": "Speak for two minutes: a newspaper, a radio station or a programme you like, and why.", "s": "Claire", "hints": ["L'émission que j'aime le plus, c'est ...", "Chaque semaine, ...", "Ce que j'aime, c'est ...", "Certes, ... ; toutefois, ..."], "model": [
+          { "x": "L'émission que j'aime le plus, c'est un magazine de reportages à la radio, le samedi matin.", "en": "The programme I like most is a radio documentary magazine on Saturday mornings." },
+          { "x": "Chaque semaine, un journaliste passe plusieurs jours dans un endroit dont personne ne parle : un village, un hôpital, une usine.", "en": "Every week a journalist spends several days in a place nobody talks about: a village, a hospital, a factory." },
+          { "x": "On entend les gens parler avec leurs propres mots, sans commentaire inutile.", "en": "You hear people talking in their own words, with no pointless commentary." },
+          { "x": "Ce que j'aime, c'est qu'on ne me dit pas ce que je dois penser.", "en": "What I like is that nobody tells me what I should think." },
+          { "x": "Certes, les sujets ne sont pas toujours importants ; toutefois, j'apprends toujours quelque chose.", "en": "Admittedly, the subjects aren't always important; however, I always learn something." },
+          { "x": "Par exemple, la semaine dernière, j'ai découvert la vie d'une boulangère qui fait encore le pain au feu de bois.", "en": "For example, last week I discovered the life of a baker who still bakes bread in a wood-fired oven." },
+          { "x": "Je l'écoute en faisant mes courses, et j'ai souvent envie de visiter les endroits dont il parle.", "en": "I listen to it while I do my shopping, and I often want to visit the places it talks about." }
+        ] },
+        { "x": "Certes, internet donne la parole à tout le monde. Qu'est-ce que cela change pour la presse ?", "en": "Granted, the internet gives everyone a voice. What does that change for the press?", "s": "Julien", "hints": ["Il est vrai que ...", "Néanmoins, ...", "Or, ..."], "model": [
+          { "x": "Il est vrai qu'internet donne la parole à tout le monde, et c'est une bonne chose.", "en": "It's true that the internet gives everyone a voice, and that's a good thing." },
+          { "x": "Néanmoins, n'importe qui peut aussi publier des informations fausses, et elles circulent très vite.", "en": "Nevertheless, anyone can also publish false information, and it spreads very fast." },
+          { "x": "Pour la presse, cela veut dire qu'elle doit vérifier les faits encore plus qu'avant.", "en": "For the press, that means it must check the facts even more than before." },
+          { "x": "Or, vérifier coûte cher, alors que les lecteurs veulent tout lire gratuitement.", "en": "And yet checking costs money, whereas readers want to read everything for free." }
+        ] },
+        { "x": "Comparez les deux photos : ces deux façons de s'informer. La profondeur, la vitesse, la confiance, le prix. Qui est le mieux informé, à votre avis ?", "en": "Picture 1: a man reading a paper newspaper at a café table. Picture 2: young people scrolling news on their phones in a tram. Compare the two ways of getting news: depth, speed, trust, cost. Who do you think is better informed?", "s": "Claire", "hints": ["certes", "toutefois", "à l'inverse de"], "model": [
+          { "x": "Sur la première photo, un homme lit un journal en papier à la terrasse d'un café.", "en": "In the first photo, a man is reading a paper newspaper outside a café." },
+          { "x": "Il prend sans doute le temps de lire des articles de fond, et il paie pour une information vérifiée.", "en": "He's probably taking the time to read in-depth articles, and he pays for checked news." },
+          { "x": "À l'inverse de cet homme, les jeunes de la deuxième photo font défiler les nouvelles sur leur téléphone, dans le tram.", "en": "Unlike this man, the young people in the second photo are scrolling through the news on their phones, in the tram." },
+          { "x": "Certes, ils sont informés plus vite, et souvent gratuitement ; toutefois, ils lisent surtout des titres.", "en": "Admittedly, they get the news faster, and often for free; however, they mostly read headlines." },
+          { "x": "À mon avis, l'homme au café est mieux informé, même s'il apprend les nouvelles avec un jour de retard.", "en": "In my view, the man at the café is better informed, even if he hears the news a day late." }
+        ] },
+        { "x": "Lisez ce document : « La presse régionale en difficulté. Les ventes des journaux locaux baissent chaque année. Beaucoup de lecteurs s'informent gratuitement sur les réseaux sociaux. Pourtant, les journaux locaux sont souvent les seuls à couvrir les petites communes. » Présentez le problème, puis donnez votre point de vue avec un plan.", "en": "Read this document: \"The regional press in difficulty. Sales of local papers fall every year. Many readers get their news free on social media. Yet local papers are often the only ones to cover small towns and villages.\" Present the problem, then give your view with a plan.", "s": "Julien", "hints": ["Ce document parle de ...", "Il pose la question suivante : ...", "Je parlerai d'abord de ..., puis de ...", "Certes, ... ; néanmoins, ...", "Pour conclure, ..."], "model": [
+          { "x": "Ce document parle des difficultés de la presse régionale.", "en": "This document is about the difficulties of the regional press." },
+          { "x": "Les ventes des journaux locaux baissent, parce que beaucoup de lecteurs s'informent gratuitement sur les réseaux sociaux.", "en": "Sales of local papers are falling, because many readers get their news free on social media." },
+          { "x": "Il pose donc une question importante : qui informera les petites communes si ces journaux disparaissent ?", "en": "So it raises an important question: who will keep small places informed if these papers disappear?" },
+          { "x": "Je parlerai d'abord des causes de cette crise, puis de ses conséquences, et enfin de quelques solutions.", "en": "I'll talk first about the causes of this crisis, then about its consequences, and lastly about some solutions." },
+          { "x": "D'abord, il est vrai que l'information gratuite est partout, et qu'on n'a plus l'habitude de payer pour lire.", "en": "First, it's true that free news is everywhere, and that people are no longer used to paying to read." },
+          { "x": "Toutefois, une information gratuite n'est pas toujours vérifiée.", "en": "However, free news is not always checked." },
+          { "x": "Ensuite, les conséquences sont graves pour la vie démocratique locale.", "en": "Next, the consequences are serious for local democracy." },
+          { "x": "Quand personne ne raconte le conseil municipal, la fermeture d'une école ou d'une ligne de train, les élus décident sans témoins.", "en": "When nobody reports on the town council, the closure of a school or of a railway line, the councillors decide without witnesses." },
+          { "x": "Certes, les réseaux sociaux permettent aux habitants de s'exprimer ; néanmoins, ils ne remplacent pas un journaliste qui pose des questions.", "en": "Admittedly, social media let people express themselves; nevertheless, they don't replace a journalist who asks questions." },
+          { "x": "Que faire ? D'une part, les journaux pourraient proposer des abonnements en ligne moins chers.", "en": "What can be done? On the one hand, papers could offer cheaper online subscriptions." },
+          { "x": "D'autre part, l'école devrait apprendre aux jeunes à reconnaître une source fiable.", "en": "On the other hand, schools should teach young people to recognise a reliable source." },
+          { "x": "Pour conclure, je pense que la presse régionale rend un service public, même si les journaux sont des entreprises privées.", "en": "To conclude, I think the regional press provides a public service, even if the papers are private companies." },
+          { "x": "Elle a beau coûter de l'argent, une ville sans journal coûte bien plus cher.", "en": "However much it costs, a town without a paper costs far more." }
+        ] }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b2-11-w1",
+      "title": "No, the line is not nostalgia",
+      "prompt": "Write a reply to the editorial « Le train de la nostalgie » (text 2) for the same paper, under the title « Non, la ligne n'est pas une nostalgie ». Quote or sum up the editorial's main claims, grant what is right in them (certes, il est vrai que), answer each one (toutefois, or, avoir beau), and conclude. 260 to 330 words.",
+      "minWords": 260,
+      "maxWords": 330,
+      "plan": [
+        "The title, then the editorial's claims in two sentences: Selon lui, ... Il prétend que ...",
+        "Claim 1, granted and answered: Certes, ... Toutefois, ...",
+        "Claim 2, granted and answered: Il est vrai que ... Or, ...",
+        "Claim 3: Je vous l'accorde ... Néanmoins, ... ; l'auteur a beau ..., il oublie que ...",
+        "Conclusion: Pour conclure, ...",
+        "Check: ne in every negative, nous in your own proposals, même si with the indicative."
+      ],
+      "checks": [
+        { "label": "At least 260 words", "type": "minWords", "n": 260 },
+        { "label": "The editorial's claims: selon lui, l'auteur, il prétend", "type": "regex", "pattern": "selon lui|l['’]auteur|l['’][ée]ditorialiste|pr[ée]tend|[«»]", "flags": "iu" },
+        { "label": "Grant a point: certes, il est vrai que", "type": "regex", "pattern": "certes|il est vrai que|je vous l['’]accorde|il faut bien reconna[îi]tre", "flags": "iu" },
+        { "label": "Answer it: toutefois, néanmoins, or", "type": "regex", "pattern": "toutefois|n[ée]anmoins|cependant|(?<!\\p{L})or,", "flags": "iu" },
+        { "label": "avoir beau + infinitive", "type": "regex", "pattern": "(?<!\\p{L})(?:ai|as|a|avons|avez|ont|avait|avaient|aura|auront)\\s+beau(?!\\p{L})", "flags": "iu" },
+        { "label": "A conclusion: pour conclure", "type": "regex", "pattern": "pour conclure|en conclusion|pour finir|en somme|en d[ée]finitive", "flags": "iu" }
+      ],
+      "model": "Non, la ligne n'est pas une nostalgie. Mardi, l'éditorialiste du quotidien régional a qualifié la ligne des Horlogers de « train de la nostalgie ». Selon lui, elle est défendue par des gens de la ville qui ne la prennent jamais, et son comité d'usagers n'est qu'un club de passionnés. Ces affirmations méritent une réponse. Certes, l'émotion existe. Beaucoup d'habitants de la vallée aiment ce train pour les souvenirs qu'il leur rappelle. Toutefois, ce n'est pas la nostalgie qui remplit le train de 6 h 50 : ce sont des frontaliers, des élèves et des infirmières qui vont travailler. Il est vrai que les trains de l'après-midi roulent souvent presque vides. Or, personne n'a jamais essayé de les remplir. Avec des horaires adaptés aux équipes des hôpitaux et des usines, des centaines d'automobilistes laisseraient leur voiture à la maison. L'auteur cite également le chiffre de l'étude : les cars coûteraient 40 % de moins. Je l'accorde volontiers, ce chiffre est réel, et il faut en parler. Néanmoins, une étude ne devrait pas compter seulement en euros. Elle devrait aussi compter les tonnes de CO2, les accidents sur la route du plateau et les jours de neige où la route est fermée. Enfin, l'éditorialiste a beau se moquer du comité, il oublie que beaucoup de ses membres prennent ce train tous les jours, et que les autres le prendraient s'il passait à la bonne heure. Ce ne sont pas des passionnés : ce sont des usagers. Pour conclure, personne ne demande de choisir entre le train et le car. Les villages ont besoin de cars, et la vallée a besoin de trains. Opposer les deux, c'est oublier que les habitants de la vallée prennent l'un et l'autre."
+    },
+    {
+      "id": "b2-11-w2",
+      "title": "Should a journalist be neutral?",
+      "prompt": "A media forum asks: « Un journaliste doit-il être neutre ? » Write a contribution to the debate: your view, two arguments with examples, the other side granted and answered, and a conclusion. 250 to 300 words.",
+      "minWords": 250,
+      "maxWords": 300,
+      "plan": [
+        "Your view in one or two sentences: À mon avis, ...",
+        "Argument 1, with an example: D'abord, ... Par exemple, ...",
+        "Argument 2: Ensuite, ...",
+        "The other side, granted and answered: Certes, certains pensent que ... Néanmoins, ...",
+        "Conclusion: Pour conclure, ...",
+        "Check: ne in every negative, the subjunctive after il faut que and bien que."
+      ],
+      "checks": [
+        { "label": "At least 250 words", "type": "minWords", "n": 250 },
+        { "label": "Your view: à mon avis, je pense", "type": "regex", "pattern": "[àa] mon avis|selon moi|je pense|je crois|il me semble", "flags": "iu" },
+        { "label": "An example: par exemple", "type": "regex", "pattern": "par exemple|notamment|ainsi", "flags": "iu" },
+        { "label": "Grant the other side: certes, il est vrai que", "type": "regex", "pattern": "certes|il est vrai que|je l['’]accorde|il faut bien reconna[îi]tre", "flags": "iu" },
+        { "label": "Answer it: toutefois, néanmoins, cependant", "type": "regex", "pattern": "toutefois|n[ée]anmoins|cependant|pourtant|(?<!\\p{L})or,", "flags": "iu" },
+        { "label": "A conclusion: pour conclure", "type": "regex", "pattern": "pour conclure|en conclusion|pour finir|en somme|en d[ée]finitive", "flags": "iu" }
+      ],
+      "model": "À mon avis, un journaliste ne peut pas être parfaitement neutre, mais il doit être honnête. Ce n'est pas la même chose. D'abord, personne n'écrit de nulle part. Un journaliste a une histoire, des amis, une ville. Quand il choisit un sujet, une photo ou un titre, il fait déjà des choix. Prétendre le contraire, ce serait mentir aux lecteurs. Toutefois, cela ne veut pas dire qu'il peut écrire n'importe quoi. Il doit vérifier les faits, citer ses sources et donner la parole à chaque camp. Par exemple, une journaliste qui parle de la fermeture d'une ligne de train doit interroger les usagers du train, mais aussi ceux qui prennent le car et ceux qui paient la facture. Ensuite, quand un journaliste couvre un sujet qui touche ses proches, il devrait le dire, ou laisser le sujet à un collègue. Une journaliste dont le frère siège au conseil municipal, par exemple, ne devrait pas suivre seule les débats de ce conseil. Les lecteurs le comprennent très bien. C'est une question de déontologie, pas de faiblesse. Certes, certains pensent qu'un journaliste devrait cacher complètement ses opinions. Il est vrai qu'un reportage trop engagé fait perdre la confiance du public. Néanmoins, un éditorial ou une chronique ont le droit de défendre un avis, à condition de le dire clairement. Le problème commence quand une opinion se présente comme une information. Pour conclure, je crois que le lecteur a droit à des faits vérifiés et à des opinions signées. Un journaliste ne sera jamais tout à fait neutre ; il peut néanmoins être juste."
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Certes, c'est cher, ___ c'est indispensable.", "options": ["or", "que", "mais"], "answer": 2, "why": "Certes ... mais.", "lesson": "b2-11-l1" },
+    { "kind": "choose", "q": "Que pense-t-il des chiffres ?", "en": "What does he think of the figures?", "x": "Il prétend que ces chiffres sont faux.", "options": ["Il dit qu'ils sont faux, sans le prouver.", "Il a montré, étude à l'appui, qu'ils sont faux.", "Il pense qu'ils sont justes."], "optionsEn": ["He says they're wrong, without proving it.", "He has shown, with a study, that they're wrong.", "He thinks they're right."], "answer": 0, "why": "Prétendre = to claim, without proof.", "lesson": "b2-11-l1" },
+    { "kind": "gap", "q": "Je m'étonne que le maire ne ___ pas venu à la réunion. (être)", "x": "soit", "en": "I'm surprised the mayor didn't come to the meeting.", "why": "S'étonner que + subjunctive.", "lesson": "b2-11-l1" },
+    { "kind": "gap", "q": "Le maire dit que personne ne prend le car. ___, il est plein chaque matin. (and yet, in an argument)", "x": "Or", "en": "The mayor says nobody takes the coach. And yet it's full every morning.", "why": "Or brings in a fact against the first.", "lesson": "b2-11-l1" },
+    { "kind": "type", "en": "Admittedly, the train is faster; however, it doesn't stop in my village.", "x": "Certes, le train est plus rapide ; toutefois, il ne s'arrête pas dans mon village.", "alts": ["Certes, le train est plus rapide ; cependant, il ne s'arrête pas dans mon village.", "Certes, le train est plus rapide ; néanmoins, il ne s'arrête pas dans mon village.", "Certes, le train est plus rapide, mais il ne s'arrête pas dans mon village.", "Certes, le train va plus vite ; toutefois, il ne s'arrête pas dans mon village."], "why": "Certes ... ; toutefois.", "lesson": "b2-11-l1" },
+    { "kind": "type", "en": "Unlike the coach, the train goes to Switzerland.", "x": "À l'inverse du car, le train va en Suisse.", "alts": ["Contrairement au car, le train va en Suisse."], "why": "À l'inverse de + noun.", "lesson": "b2-11-l1" },
+    { "kind": "fix", "bad": "Il prétend de ne pas connaître l'étude.", "x": "Il prétend ne pas connaître l'étude.", "en": "He claims not to know the study.", "why": "Prétendre + infinitive, with no de.", "lesson": "b2-11-l1" },
+    { "kind": "choose", "q": "Il a beau ___, personne ne l'écoute.", "options": ["de crier", "crier", "crié"], "answer": 1, "why": "Avoir beau + infinitive.", "lesson": "b2-11-l2" },
+    { "kind": "choose", "q": "La région va-t-elle écouter les usagers ?", "en": "Is the region going to listen to the users?", "x": "Nous aurons beau protester, la région décidera seule.", "options": ["Oui, si les usagers protestent.", "Non, elle décidera sans eux.", "Elle a déjà décidé de les écouter."], "optionsEn": ["Yes, if the users protest.", "No, it will decide without them.", "It has already decided to listen to them."], "answer": 1, "why": "Avoir beau: the protest will change nothing.", "lesson": "b2-11-l2" },
+    { "kind": "gap", "q": "Même s'il ___ beau demain, je prendrai le car. (faire)", "x": "fait", "en": "Even if it's fine tomorrow, I'll take the coach.", "why": "Même si + present, never the future.", "lesson": "b2-11-l2" },
+    { "kind": "gap", "q": "___ qu'il arrive, nous continuerons. (whatever)", "x": "Quoi", "en": "Whatever happens, we'll carry on.", "why": "Quoi qu'il arrive: whatever happens.", "lesson": "b2-11-l2" },
+    { "kind": "type", "en": "No matter how hard it snows, the coach runs.", "x": "Il a beau neiger, le car roule.", "alts": ["Il a beau neiger, le car circule.", "Il a beau neiger, le car roule quand même.", "Il a beau neiger, le car circule quand même.", "Il a beau neiger, le car passe quand même."], "why": "Avoir beau + infinitive.", "lesson": "b2-11-l2" },
+    { "kind": "type", "en": "Although she is tired, she takes the first coach.", "x": "Bien qu'elle soit fatiguée, elle prend le premier car.", "alts": ["Quoiqu'elle soit fatiguée, elle prend le premier car."], "why": "Bien que, quoique + subjunctive.", "lesson": "b2-11-l2" },
+    { "kind": "fix", "bad": "Même si le train serait en retard, je l'attendrais.", "x": "Même si le train était en retard, je l'attendrais.", "en": "Even if the train were late, I would wait for it.", "why": "After même si, as after si: the imperfect, never the conditional.", "lesson": "b2-11-l2" },
+    { "kind": "choose", "q": "The front page of a newspaper is ...", "options": ["la tribune", "la une", "la chronique"], "answer": 1, "why": "La une; à la une = on the front page.", "lesson": "b2-11-l2" },
+    { "kind": "choose", "q": "Quelle est l'attitude de l'auteure ?", "en": "What is the writer's attitude?", "x": "Encore une fois, la région décide sans nous : c'est inadmissible.", "options": ["Indignée", "Enthousiaste", "Neutre"], "optionsEn": ["Indignant", "Enthusiastic", "Neutral"], "answer": 0, "why": "C'est inadmissible: indignation.", "lesson": "b2-11-l3" },
+    { "kind": "choose", "q": "Que pense l'auteur de ce reportage ?", "en": "What does the writer think of this report?", "x": "Il faut bien reconnaître que ce reportage donne la parole à chaque camp.", "options": ["Qu'il est partial", "Qu'il est trop court", "Qu'il est impartial"], "optionsEn": ["That it's biased", "That it's too short", "That it's impartial"], "answer": 2, "why": "Each side has its say: impartial.", "lesson": "b2-11-l3" },
+    { "kind": "gap", "q": "Avant de publier, elle a ___ les faits deux fois. (checked)", "x": "vérifié", "en": "Before publishing, she checked the facts twice.", "why": "Vérifier les faits.", "lesson": "b2-11-l3" },
+    { "kind": "gap", "q": "Cet éditorial a un parti ___ évident. (bias)", "x": "pris", "en": "This editorial has an obvious bias.", "why": "Un parti pris.", "lesson": "b2-11-l3" },
+    { "kind": "type", "en": "The driver asked to remain anonymous.", "x": "Le chauffeur a demandé à garder l'anonymat.", "alts": ["Le chauffeur a demandé à rester anonyme."], "why": "Garder l'anonymat.", "lesson": "b2-11-l3" },
+    { "kind": "type", "en": "This article has no source: I'm sceptical.", "x": "Cet article n'a aucune source : je suis sceptique.", "alts": ["Cet article n'a pas de source : je suis sceptique.", "Cet article ne cite aucune source : je suis sceptique."], "why": "Sceptique.", "lesson": "b2-11-l3" },
+    { "kind": "fix", "bad": "Ce journaliste est partiel : il ne cite qu'un camp.", "x": "Ce journaliste est partial : il ne cite qu'un camp.", "alts": ["Ce journaliste est partial : il ne cite qu'un seul camp."], "en": "This journalist is biased: he only quotes one side.", "why": "Biased: partial. Partiel means partial, not whole.", "lesson": "b2-11-l3" }
+  ]
+}

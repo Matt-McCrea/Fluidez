@@ -1,0 +1,957 @@
+{
+  "id": "a2-02",
+  "band": "A2",
+  "n": 2,
+  "title": "Describing how things were",
+  "goal": "Describe places, weather and people in the past, and say what was going on, with the imperfect (imparfait).",
+  "canDo": [
+    "make the imperfect of any verb from its nous form, and of être",
+    "say it was, there was, it was raining, he was twenty",
+    "say what someone was doing when something happened",
+    "describe a photo of people and a place in the past"
+  ],
+  "lessons": [
+    {
+      "id": "a2-02-l1",
+      "title": "It was, there was",
+      "canDo": "describe a room, a thing or a person in the past: c'était, il y avait, il avait vingt ans",
+      "intro": "The imperfect (imparfait) describes how things were: what a place, a thing or a person was like. It is made from the nous form of the present.",
+      "words": [
+        { "x": "une pièce", "en": "a room" },
+        { "x": "un lit", "en": "a bed" },
+        { "x": "un placard", "en": "a cupboard" },
+        { "x": "un rideau", "en": "a curtain" },
+        { "x": "un tapis", "en": "a rug" },
+        { "x": "une lampe", "en": "a lamp" },
+        { "x": "un miroir", "en": "a mirror" },
+        { "x": "sombre", "en": "dark" },
+        { "x": "clair / claire", "en": "light, bright" },
+        { "x": "étroit / étroite", "en": "narrow" },
+        { "x": "ancien / ancienne", "en": "old, former" },
+        { "x": "les cheveux (m)", "en": "hair" },
+        { "x": "une barbe", "en": "a beard" },
+        { "x": "une moustache", "en": "a moustache" },
+        { "x": "mince", "en": "thin, slim" },
+        { "x": "ressembler à", "en": "to look like" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Form" },
+        { "t": "p", "html": "Take the <i>nous</i> form of the present, drop <i>-ons</i>, and add <i>-ais, -ais, -ait, -ions, -iez, -aient</i>." },
+        { "t": "table", "head": ["Person", "parler (nous parlons)", "finir (nous finissons)", "faire (nous faisons)"], "rows": [
+          ["je", "parlais", "finissais", "faisais"],
+          ["tu", "parlais", "finissais", "faisais"],
+          ["il, elle, on", "parlait", "finissait", "faisait"],
+          ["nous", "parlions", "finissions", "faisions"],
+          ["vous", "parliez", "finissiez", "faisiez"],
+          ["ils, elles", "parlaient", "finissaient", "faisaient"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Fais-</i> in <i>faisais</i> and <i>faisait</i> sounds like <i>fe</i>, as in <i>le</i>." },
+        { "t": "list", "items": [
+          "<i>prendre</i>: nous prenons, je prenais",
+          "<i>boire</i>: nous buvons, je buvais",
+          "<i>voir</i>: nous voyons, je voyais",
+          "<i>avoir</i>: nous avons, j'avais",
+          "<i>aller</i>: nous allons, j'allais"
+        ] },
+        { "t": "p", "html": "<i>Être</i> is the one exception. Its stem is <i>ét-</i>: <i>j'étais, tu étais, il était, nous étions, vous étiez, ils étaient</i>." },
+        { "t": "h", "text": "It was, there was" },
+        { "t": "table", "head": ["Now", "Then", "In English"], "rows": [
+          ["c'est", "c'était", "it was"],
+          ["il y a", "il y avait", "there was, there were"],
+          ["il fait froid", "il faisait froid", "it was cold"],
+          ["il faut", "il fallait", "you had to, we had to"],
+          ["il a vingt ans", "il avait vingt ans", "he was twenty"],
+          ["il est huit heures", "il était huit heures", "it was eight o'clock"]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Spelling: -cer and -ger verbs" },
+        { "t": "p", "html": "Before <i>a</i>, <i>-cer</i> verbs take <i>ç</i> and <i>-ger</i> verbs keep an <i>e</i>, so the sound stays the same: <i>je commençais, je mangeais, ils mangeaient</i>. Before <i>i</i> nothing changes: <i>nous commencions, nous mangions</i>." },
+        { "t": "h", "text": "When to use it" },
+        { "t": "p", "html": "Use the imperfect for what a place, a thing or a person was like, for age and the time of day, and for feelings: <i>j'étais fatigué, elle était contente</i>. Was, were, had and there was are the imperfect when they describe." },
+        { "t": "ex", "items": [
+          { "x": "La chambre était petite et sombre.", "en": "The room was small and dark." },
+          { "x": "Il y avait un lit, une table et un vieux placard.", "en": "There was a bed, a table and an old cupboard." },
+          { "x": "Rachid était mince et il avait une moustache.", "en": "Rachid was thin and he had a moustache." },
+          { "x": "À l'époque, Lucien avait treize ans.", "en": "Back then, Lucien was thirteen." },
+          { "x": "Il faisait froid, et j'étais fatiguée.", "en": "It was cold, and I was tired." },
+          { "x": "Il ressemblait beaucoup à son père.", "en": "He looked a lot like his father." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Il était vingt ans</i> is wrong. Age uses <i>avoir</i>: <i>Il avait vingt ans.</i><br><i>Il y était beaucoup de monde</i> is wrong: <i>Il y avait beaucoup de monde.</i><br><i>Je mangais</i> is wrong: keep the e. <i>Je mangeais.</i>" }
+      ],
+      "rules": [
+        "Imperfect: nous form minus -ons, + -ais, -ais, -ait, -ions, -iez, -aient",
+        "être: j'étais, il était, nous étions",
+        "c'était, il y avait, il faisait froid, il fallait",
+        "Age: il avait vingt ans",
+        "je mangeais, je commençais; nous mangions, nous commencions"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Nous finissons, so: je ___", "options": ["finissait", "finais", "finissais"], "answer": 2, "why": "The stem is finiss-. With je: -ais." },
+            { "q": "Quand j'avais dix ans, j'___ à Leeds.", "options": ["habitait", "habitai", "habitais"], "answer": 2, "why": "With je the ending is -ais." },
+            { "q": "Sur la photo, il ___ vingt ans.", "options": ["était", "avait", "faisait"], "answer": 1, "why": "Age uses avoir." },
+            { "q": "Nous ___ chez ma grand-mère.", "options": ["mangeions", "mangions", "mangeons"], "answer": 1, "why": "Before i there is no e: nous mangions." },
+            { "q": "What was the room like?", "x": "La pièce était étroite et sombre.", "options": ["Narrow and dark", "Small and bright", "Big and empty"], "answer": 0, "why": "Étroite = narrow, sombre = dark." },
+            { "q": "What was there back then?", "x": "À l'époque, il y avait un tapis rouge et une lampe verte.", "options": ["A red rug and a green lamp", "A red lamp and a green rug", "A red curtain and a green lamp"], "answer": 0, "why": "Un tapis rouge = a red rug, une lampe verte = a green lamp." },
+            { "q": "What did he look like?", "x": "Il avait les cheveux noirs et une barbe.", "options": ["Black hair, no beard", "Grey hair and a beard", "Black hair and a beard"], "answer": 2, "why": "Les cheveux noirs = black hair, une barbe = a beard." },
+            { "q": "Who did she look like?", "x": "Elle ressemblait à sa mère.", "options": ["Her sister", "Her mother", "Her grandmother"], "answer": 1, "why": "Ressembler à = to look like." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The imperfect",
+          "help": "Write the verb in brackets in the imperfect.",
+          "items": [
+            { "q": "La chambre ___ petite. (être)", "x": "était", "en": "The room was small.", "why": "Être has the stem ét-." },
+            { "q": "Il y ___ un rideau à la fenêtre. (avoir)", "x": "avait", "en": "There was a curtain at the window.", "why": "Il y a becomes il y avait." },
+            { "q": "Nous ___ près du pont Battant. (habiter)", "x": "habitions", "en": "We lived near the pont Battant.", "why": "Nous: -ions." },
+            { "q": "Tu ___ à Leeds à l'époque ? (être)", "x": "étais", "en": "Were you in Leeds back then?", "why": "Tu étais." },
+            { "q": "De leur fenêtre, ils ___ la mer. (voir)", "x": "voyaient", "en": "From their window they could see the sea.", "why": "Nous voyons, so ils voyaient." },
+            { "q": "Il ___ très froid dans la cuisine. (faire)", "x": "faisait", "en": "It was very cold in the kitchen.", "why": "Il fait becomes il faisait." },
+            { "q": "J'___ les cheveux longs. (avoir)", "x": "avais", "en": "I had long hair.", "why": "J'avais." },
+            { "q": "Les enfants ___ dans la cuisine. (manger)", "x": "mangeaient", "en": "The children were eating in the kitchen.", "why": "Keep the e before a: mangeaient." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The room was dark.", "x": "La pièce était sombre.", "alts": ["La chambre était sombre."], "why": "Être: était." },
+            { "en": "There was a mirror on the wall.", "x": "Il y avait un miroir sur le mur.", "alts": ["Il y avait un miroir au mur."], "why": "There was: il y avait." },
+            { "en": "He was twenty.", "x": "Il avait vingt ans.", "alts": ["Il avait 20 ans."], "why": "Age uses avoir." },
+            { "en": "It was cold.", "x": "Il faisait froid.", "why": "Il fait froid becomes il faisait froid." },
+            { "en": "We were tired.", "x": "Nous étions fatigués.", "alts": ["Nous étions fatiguées.", "On était fatigués.", "On était fatiguées.", "On était fatigué."], "why": "Nous étions." },
+            { "en": "Her flat was narrow and light.", "x": "Son appartement était étroit et clair.", "why": "Appartement is masculine: étroit, clair." },
+            { "en": "My grandfather had a beard.", "x": "Mon grand-père avait une barbe.", "alts": ["Mon grand-père portait une barbe."], "why": "Avoir: avait." },
+            { "en": "It was eight o'clock.", "x": "Il était huit heures.", "alts": ["Il était 8 heures.", "Il était 8 h."], "why": "The time uses être: il était." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "There was a lamp next to the bed.", "x": "Il y avait une lampe à côté du lit.", "chips": ["il", "y", "avait", "une", "lampe", "à", "côté", "du", "lit"] },
+            { "en": "Back then, he was thin.", "x": "À l'époque, il était mince.", "chips": ["à", "l'époque,", "il", "était", "mince"], "alts": ["Il était mince à l'époque."] },
+            { "en": "We lived in an old house.", "x": "Nous habitions dans une vieille maison.", "chips": ["nous", "habitions", "dans", "une", "vieille", "maison"] },
+            { "en": "She looked like her grandmother.", "x": "Elle ressemblait à sa grand-mère.", "chips": ["elle", "ressemblait", "à", "sa", "grand-mère"] },
+            { "en": "The curtains were red.", "x": "Les rideaux étaient rouges.", "chips": ["les", "rideaux", "étaient", "rouges"] },
+            { "en": "You had to take the stairs.", "x": "Il fallait prendre l'escalier.", "chips": ["il", "fallait", "prendre", "l'escalier"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Think of a room you knew as a child. Say what it was like and what there was in it.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "c'était, il y avait or another imperfect", "type": "regex", "pattern": "c['’][ée]tait|il y avait|\\b\\w+(ais|ait|ions|iez|aient)\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Quand j'étais petite, ma chambre était au deuxième étage. Elle était petite, mais elle était claire. Il y avait un lit, un placard et un tapis bleu. Sur le mur, il y avait un grand miroir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-02-l2",
+      "title": "I was reading when: was -ing",
+      "canDo": "say what was going on when something happened: je lisais quand elle est entrée",
+      "intro": "The imperfect also says what was going on: I was reading, they were dancing. The perfect says what happened in the middle of it. This lesson also has the weather in the past.",
+      "words": [
+        { "x": "une époque", "en": "a period, a time" },
+        { "x": "un orage", "en": "a storm" },
+        { "x": "un nuage", "en": "a cloud" },
+        { "x": "le brouillard", "en": "fog" },
+        { "x": "la lumière", "en": "the light" },
+        { "x": "l'ombre (f)", "en": "shade, shadow" },
+        { "x": "le ciel", "en": "the sky" },
+        { "x": "chaud / chaude", "en": "hot, warm" },
+        { "x": "doux / douce", "en": "mild, soft, gentle" },
+        { "x": "humide", "en": "damp" },
+        { "x": "une chanson", "en": "a song" },
+        { "x": "un bal", "en": "a dance (event)" },
+        { "x": "pleurer", "en": "to cry" },
+        { "x": "rire", "en": "to laugh" },
+        { "x": "chanter", "en": "to sing" },
+        { "x": "danser", "en": "to dance" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Was -ing" },
+        { "t": "p", "html": "French has no separate -ing form here. <i>Je lisais</i> is I was reading, <i>il pleuvait</i> is it was raining, <i>ils dansaient</i> is they were dancing." },
+        { "t": "h", "text": "Going on, and what happened" },
+        { "t": "table", "head": ["Going on: imperfect", "What happened: perfect", "In English"], "rows": [
+          ["Je lisais", "quand Leïla est entrée.", "I was reading when Leïla came in."],
+          ["Il pleuvait", "quand nous sommes arrivés.", "It was raining when we arrived."],
+          ["Ils dansaient", "quand l'orage a commencé.", "They were dancing when the storm started."],
+          ["Elle chantait", "quand je suis arrivé.", "She was singing when I arrived."]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "<i>Pendant que</i> (while) + imperfect is for two things going on at once: <i>Pendant que Rachid travaillait, Leïla chantait.</i> (While Rachid was working, Leïla was singing.)" },
+        { "t": "h", "text": "In the middle of" },
+        { "t": "p", "html": "<i>Être en train de</i> + infinitive means to be in the middle of doing something. Use it only to insist. The plain verb is the normal way to say it." },
+        { "t": "list", "items": [
+          "<i>Je suis en train de lire.</i>: I'm in the middle of reading. (now)",
+          "<i>J'étais en train de ranger quand tu as appelé.</i>: I was in the middle of tidying up when you called. (then)"
+        ] },
+        { "t": "h", "text": "Weather in the past" },
+        { "t": "list", "items": [
+          "<i>il pleuvait</i>: it was raining",
+          "<i>il neigeait</i>: it was snowing",
+          "<i>il faisait chaud</i>: it was hot",
+          "<i>il faisait beau</i>: the weather was fine",
+          "<i>il y avait du vent</i>: it was windy",
+          "<i>il y avait du brouillard</i>: it was foggy",
+          "<i>le ciel était gris</i>: the sky was grey"
+        ] },
+        { "t": "h", "text": "Then and now" },
+        { "t": "list", "items": [
+          "<i>avant</i>: before",
+          "<i>à l'époque, à cette époque</i>: back then, at that time",
+          "<i>maintenant, aujourd'hui</i>: now, today",
+          "<i>À l'époque, il n'y avait pas de tram ; aujourd'hui, il y a un tram.</i>: Back then there was no tram; today there is one."
+        ] },
+        { "t": "h", "text": "rire" },
+        { "t": "table", "head": ["Person", "Present", "Imperfect"], "rows": [
+          ["je", "ris", "riais"],
+          ["tu", "ris", "riais"],
+          ["il, elle, on", "rit", "riait"],
+          ["nous", "rions", "riions"],
+          ["vous", "riez", "riiez"],
+          ["ils, elles", "rient", "riaient"]
+        ], "targetCols": [1, 2] },
+        { "t": "p", "html": "<i>Nous riions</i> and <i>vous riiez</i> have two i's. <i>Pleurer, chanter</i> and <i>danser</i> are regular: <i>je pleurais, je chantais, je dansais</i>." },
+        { "t": "ex", "items": [
+          { "x": "Il pleuvait quand nous sommes arrivés au bal.", "en": "It was raining when we arrived at the dance." },
+          { "x": "Pendant que les enfants dansaient, les parents riaient.", "en": "While the children were dancing, the parents were laughing." },
+          { "x": "J'étais en train de chanter quand Samia est entrée.", "en": "I was in the middle of singing when Samia came in." },
+          { "x": "Le ciel était gris et il y avait du brouillard.", "en": "The sky was grey and it was foggy." },
+          { "x": "Il faisait doux, et nous étions à l'ombre.", "en": "It was mild, and we were in the shade." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'étais lisant</i> is wrong: <i>Je lisais.</i><br><i>J'ai lu quand elle est entrée</i> is wrong for I was reading when she came in: <i>Je lisais quand elle est entrée.</i>" }
+      ],
+      "rules": [
+        "was -ing: imperfect. je lisais = I was reading",
+        "Going on: imperfect. Happened: perfect. Je lisais quand elle est entrée.",
+        "pendant que + imperfect: while",
+        "être en train de + infinitive: in the middle of",
+        "rire: nous riions, vous riiez"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "I was reading.", "options": ["J'étais lisant.", "Je lisais.", "J'ai lu."], "answer": 1, "why": "Was -ing is the imperfect." },
+            { "q": "Il ___ quand je suis sorti.", "options": ["pleuvait", "a plu", "pleut"], "answer": 0, "why": "It was going on: imperfect." },
+            { "q": "Je dormais quand Samia ___ .", "options": ["rentrait", "est rentrée", "rentre"], "answer": 1, "why": "Samia came home once, in the middle: perfect." },
+            { "q": "Nous ___ quand Lucien est arrivé. (rire)", "options": ["rions", "riions", "riyons"], "answer": 1, "why": "Imperfect of rire: nous riions, with two i's." },
+            { "q": "What was Samia doing?", "x": "Pendant que Nina rangeait la chambre, Samia faisait le ménage dans la cuisine.", "options": ["Tidying the bedroom", "Doing the housework in the kitchen", "Making dinner"], "answer": 1, "why": "Samia faisait le ménage = Samia was doing the housework." },
+            { "q": "What was the weather like?", "x": "Il faisait beau, mais il y avait du vent.", "options": ["Fine but windy", "Rainy and windy", "Foggy and cold"], "answer": 0, "why": "Il faisait beau = it was fine. Du vent = wind." },
+            { "q": "When did you call?", "x": "J'étais en train de danser quand tu as appelé.", "options": ["Before the dance", "After the dance", "While I was dancing"], "answer": 2, "why": "J'étais en train de danser = I was in the middle of dancing." },
+            { "q": "A friend asks what you were doing when she phoned. You were cooking. What do you say?", "options": ["Je fais la cuisine.", "J'ai fait la cuisine.", "Je faisais la cuisine."], "answer": 2, "why": "Was cooking: the imperfect." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Imperfect or perfect",
+          "help": "Write the verb in brackets in the imperfect or the perfect.",
+          "items": [
+            { "q": "Il ___ quand nous sommes sortis. (neiger)", "x": "neigeait", "en": "It was snowing when we went out.", "why": "Going on: imperfect. Neiger keeps the e." },
+            { "q": "Je lisais quand Théo ___ . (arriver)", "x": "est arrivé", "en": "I was reading when Théo arrived.", "why": "He arrived once: perfect, with être." },
+            { "q": "Pendant que je ___ , mon frère dormait. (travailler)", "x": "travaillais", "en": "While I was working, my brother was sleeping.", "why": "Pendant que + imperfect." },
+            { "q": "Les enfants ___ quand l'orage a commencé. (danser)", "x": "dansaient", "en": "The children were dancing when the storm started.", "why": "Going on: imperfect." },
+            { "q": "Elle ___ quand je suis entré dans la pièce. (pleurer)", "x": "pleurait", "en": "She was crying when I came into the room.", "why": "Going on: imperfect." },
+            { "q": "Nous étions en train de chanter quand le professeur ___ . (entrer)", "x": "est entré", "en": "We were in the middle of singing when the teacher came in.", "why": "He came in once: perfect, with être." },
+            { "q": "Le ciel ___ gris ce matin. (être)", "x": "était", "en": "The sky was grey this morning.", "why": "A description: imperfect." },
+            { "q": "Vous ___ quand je vous ai vus. (rire)", "x": "riiez", "en": "You were laughing when I saw you.", "why": "Imperfect of rire: vous riiez, with two i's." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "It was raining.", "x": "Il pleuvait.", "why": "Was -ing: imperfect." },
+            { "en": "We were dancing when the storm started.", "x": "Nous dansions quand l'orage a commencé.", "alts": ["On dansait quand l'orage a commencé."], "why": "Going on: imperfect. Started: perfect." },
+            { "en": "I was in the middle of tidying my room.", "x": "J'étais en train de ranger ma chambre.", "why": "Être en train de + infinitive." },
+            { "en": "While she was singing, he was crying.", "x": "Pendant qu'elle chantait, il pleurait.", "alts": ["Il pleurait pendant qu'elle chantait."], "why": "Pendant que + imperfect." },
+            { "en": "The weather was fine.", "x": "Il faisait beau.", "why": "Il fait beau becomes il faisait beau." },
+            { "en": "It was windy.", "x": "Il y avait du vent.", "alts": ["Il faisait du vent."], "why": "Il y avait du vent." },
+            { "en": "They were laughing when I came in.", "x": "Ils riaient quand je suis entré.", "alts": ["Ils riaient quand je suis entrée.", "Elles riaient quand je suis entré.", "Elles riaient quand je suis entrée."], "why": "Laughing: imperfect. Came in: perfect." },
+            { "en": "What were you doing at eight o'clock? (to a friend)", "x": "Qu'est-ce que tu faisais à huit heures ?", "alts": ["Tu faisais quoi à huit heures ?", "Que faisais-tu à huit heures ?", "Qu'est-ce que tu faisais à 8 heures ?", "Qu'est-ce que tu faisais à 8 h ?"], "why": "Were doing: imperfect, tu faisais." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "It was foggy this morning.", "x": "Il y avait du brouillard ce matin.", "chips": ["il", "y", "avait", "du", "brouillard", "ce", "matin"], "alts": ["Ce matin, il y avait du brouillard."] },
+            { "en": "I was reading when you called.", "x": "Je lisais quand tu as appelé.", "chips": ["je", "lisais", "quand", "tu", "as", "appelé"] },
+            { "en": "While Rachid was working, Leïla was singing.", "x": "Pendant que Rachid travaillait, Leïla chantait.", "chips": ["pendant", "que", "Rachid", "travaillait,", "Leïla", "chantait"] },
+            { "en": "We were in the shade.", "x": "Nous étions à l'ombre.", "chips": ["nous", "étions", "à", "l'ombre"] },
+            { "en": "The light was soft.", "x": "La lumière était douce.", "chips": ["la", "lumière", "était", "douce"] },
+            { "en": "She was in the middle of singing a song.", "x": "Elle était en train de chanter une chanson.", "chips": ["elle", "était", "en", "train", "de", "chanter", "une", "chanson"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What were you doing yesterday at eight in the evening? Who was with you, and what was the weather like?",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "The imperfect", "type": "regex", "pattern": "\\b\\w+(ais|ait|ions|iez|aient)\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Hier, à huit heures du soir, j'étais à la maison. Je faisais la cuisine pendant que mon fils dessinait à côté de moi. Il pleuvait, et il y avait du vent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-02-l3",
+      "title": "Old photos, and hearing the endings",
+      "canDo": "describe an old photo: who is where, what they were wearing, how they looked",
+      "intro": "Words for describing a photo and the people in it. Then the sounds of the imperfect: which endings you can hear and which you can't.",
+      "words": [
+        { "x": "un ouvrier / une ouvrière", "en": "a worker (factory)" },
+        { "x": "une usine", "en": "a factory" },
+        { "x": "un atelier", "en": "a workshop" },
+        { "x": "un établi", "en": "a workbench" },
+        { "x": "une blouse", "en": "a work coat" },
+        { "x": "un / une collègue", "en": "a colleague" },
+        { "x": "un patron / une patronne", "en": "a boss" },
+        { "x": "un salaire", "en": "a wage, a salary" },
+        { "x": "une grève", "en": "a strike" },
+        { "x": "un tract", "en": "a leaflet" },
+        { "x": "un souvenir", "en": "a memory, a souvenir" },
+        { "x": "exister", "en": "to exist" },
+        { "x": "durer", "en": "to last" },
+        { "x": "célèbre", "en": "famous" },
+        { "x": "fier / fière", "en": "proud" },
+        { "x": "timide", "en": "shy" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Describing a photo" },
+        { "t": "list", "items": [
+          "<i>Sur la photo, il y a ...</i>: In the photo there is ...",
+          "<i>à gauche, à droite</i>: on the left, on the right",
+          "<i>au milieu</i>: in the middle",
+          "<i>au fond</i>: in the background",
+          "<i>devant, derrière</i>: in front, behind",
+          "<i>à côté de lui, à côté d'elle</i>: next to him, next to her"
+        ] },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Il portait une blouse.", "He was wearing a work coat."],
+          ["Elle souriait.", "She was smiling."],
+          ["Ils avaient l'air heureux.", "They looked happy."],
+          ["C'est Rachid. À côté de lui, c'est Lucien.", "That's Rachid. Next to him, that's Lucien."],
+          ["Il ressemble à son père.", "He looks like his father."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Avoir l'air</i> + adjective means to look, to seem. The adjective agrees with the person: <i>elle avait l'air fière</i>." },
+        { "t": "h", "text": "Then and now" },
+        { "t": "p", "html": "The imperfect for then, the present for now: <i>Il était mince, il avait une moustache ; aujourd'hui, il a les cheveux blancs.</i>" },
+        { "t": "p", "html": "<i>Ce magasin n'existait pas.</i> (This shop didn't exist.) <i>La grève a duré longtemps.</i> (The strike lasted a long time.) The strike is one event with an end, so it's the perfect." },
+        { "t": "h", "text": "Hearing the endings" },
+        { "t": "p", "html": "<i>-ais, -ait</i> and <i>-aient</i> sound the same, like the <i>è</i> in <i>mère</i>. In <i>je parlais, il parlait, ils parlaient</i> only the subject tells you who it is." },
+        { "t": "table", "head": ["Present", "Imperfect", "What you hear"], "rows": [
+          ["je parle", "je parlais", "the ending"],
+          ["il finit", "il finissait", "the longer stem and the ending"],
+          ["nous parlons", "nous parlions", "the i before -ons"],
+          ["vous parlez", "vous parliez", "the i before -ez"]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "<i>Je parlais</i> and <i>j'ai parlé</i> sound close. Listen for the <i>ai</i> of <i>j'ai</i> at the start: <i>j'ai parlé</i> is the perfect." },
+        { "t": "ex", "items": [
+          { "x": "Au fond, il y avait l'usine.", "en": "In the background was the factory." },
+          { "x": "Les deux ouvriers portaient une blouse et ils avaient l'air heureux.", "en": "The two workers were wearing work coats and they looked happy." },
+          { "x": "À l'époque, il était timide ; aujourd'hui, il est célèbre.", "en": "Back then he was shy; today he is famous." },
+          { "x": "Ce café n'existait pas en 1970.", "en": "This café didn't exist in 1970." },
+          { "x": "Elle était fière de son atelier.", "en": "She was proud of her workshop." },
+          { "x": "Il garde le tract en souvenir.", "en": "He keeps the leaflet as a souvenir." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Il avait l'air heureuse</i> is wrong for a man: <i>Il avait l'air heureux.</i><br><i>Il ressemble son père</i> is wrong: <i>Il ressemble à son père.</i><br><i>Une blouse</i> is a work coat or overall. A woman's blouse is <i>un chemisier</i>." }
+      ],
+      "rules": [
+        "In the photo: à gauche, à droite, au milieu, au fond",
+        "avoir l'air + adjective: il avait l'air heureux, elle avait l'air fière",
+        "Then: imperfect. Now: present.",
+        "-ais, -ait, -aient: one sound. -ions, -iez: you hear the i."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Lucien avait l'air ___ .", "options": ["fière", "fier", "fiers"], "answer": 1, "why": "Avoir l'air + adjective that agrees with the person: one man, fier." },
+            { "q": "Elle ressemble ___ sa mère.", "options": ["à", "de", "avec"], "answer": 0, "why": "Ressembler à." },
+            { "q": "Where is the factory in the photo?", "x": "Au fond de la photo, on voit l'usine.", "options": ["On the left", "In the background", "In the middle"], "answer": 1, "why": "Au fond = in the background." },
+            { "q": "What is true today?", "x": "À l'époque, il était ouvrier ; aujourd'hui, il a son atelier.", "options": ["He works in a factory.", "He has his own workshop.", "He is on strike."], "answer": 1, "why": "Aujourd'hui, il a son atelier = today he has his workshop." },
+            { "q": "How long was the strike?", "x": "La grève a duré trois semaines.", "options": ["Three days", "Three months", "Three weeks"], "answer": 2, "why": "Trois semaines = three weeks." },
+            { "q": "How did the grandfather feel about his work?", "x": "Mon grand-père était timide, mais il était fier de son travail.", "options": ["Proud", "Shy", "Tired"], "answer": 0, "why": "Fier de son travail = proud of his work." },
+            { "q": "Which one is the imperfect?", "options": ["nous parlons", "nous avons parlé", "nous parlions"], "answer": 2, "why": "The i before -ons: the imperfect." },
+            { "q": "You show a friend a photo. Your father is on the left. What do you say?", "options": ["Au gauche, c'est mon père.", "Sur gauche, c'est mon père.", "À gauche, c'est mon père."], "answer": 2, "why": "On the left: à gauche." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The missing word",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "Rachid est à gauche, et à côté de ___ , c'est Lucien.", "x": "lui", "en": "Rachid is on the left, and next to him is Lucien.", "why": "À côté de lui = next to him." },
+            { "q": "Ils avaient l'___ heureux.", "x": "air", "en": "They looked happy.", "why": "Avoir l'air = to look, seem." },
+            { "q": "Elle ressemble ___ son père.", "x": "à", "en": "She looks like her father.", "why": "Ressembler à." },
+            { "q": "Au ___ , il y avait l'usine. (in the background)", "x": "fond", "en": "In the background was the factory.", "why": "Au fond = in the background." },
+            { "q": "Les ouvriers étaient en ___ . (on strike)", "x": "grève", "en": "The workers were on strike.", "why": "Être en grève = to be on strike." },
+            { "q": "Il portait une ___ grise. (a work coat)", "x": "blouse", "en": "He was wearing a grey work coat.", "why": "Une blouse = a work coat." },
+            { "q": "Ce magasin n'___ pas en 1965. (exister)", "x": "existait", "en": "This shop didn't exist in 1965.", "why": "A description of then: imperfect." },
+            { "q": "La grève a ___ longtemps. (durer)", "x": "duré", "en": "The strike lasted a long time.", "why": "One event with an end: perfect, a duré." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "He was wearing a work coat.", "x": "Il portait une blouse.", "why": "Was wearing: imperfect." },
+            { "en": "The children looked happy.", "x": "Les enfants avaient l'air heureux.", "why": "Avoir l'air + adjective." },
+            { "en": "In the background there was a factory.", "x": "Au fond, il y avait une usine.", "alts": ["Il y avait une usine au fond."], "why": "Au fond = in the background." },
+            { "en": "She looks like her father.", "x": "Elle ressemble à son père.", "why": "Ressembler à." },
+            { "en": "This shop didn't exist.", "x": "Ce magasin n'existait pas.", "why": "Exister in the imperfect." },
+            { "en": "My colleague was shy.", "x": "Mon collègue était timide.", "alts": ["Ma collègue était timide."], "why": "Être: était." },
+            { "en": "The workers were on strike.", "x": "Les ouvriers étaient en grève.", "alts": ["Les ouvrières étaient en grève."], "why": "Être en grève." },
+            { "en": "Back then he was thin; today he has white hair.", "x": "À l'époque, il était mince ; aujourd'hui, il a les cheveux blancs.", "alts": ["À l'époque, il était mince, mais aujourd'hui, il a les cheveux blancs."], "why": "Then: imperfect. Now: present." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "au fond", "en": "in the background" },
+            { "x": "au milieu", "en": "in the middle" },
+            { "x": "une blouse", "en": "a work coat" },
+            { "x": "un établi", "en": "a workbench" },
+            { "x": "une usine", "en": "a factory" },
+            { "x": "un tract", "en": "a leaflet" },
+            { "x": "un salaire", "en": "a wage" },
+            { "x": "avoir l'air", "en": "to look, seem" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe an old photo of people in your family: who is where, what they were wearing, how they looked.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "Where they are in the photo", "type": "regex", "pattern": "[àa] gauche|[àa] droite|au milieu|au fond|devant|derri[èe]re|[àa] c[ôo]t[ée]", "flags": "i" },
+                { "label": "The imperfect", "type": "regex", "pattern": "\\b\\w+(ais|ait|ions|iez|aient)\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Sur la photo, il y a mes grands-parents devant leur maison. À gauche, c'est ma grand-mère : elle portait une robe bleue. À côté d'elle, mon grand-père avait l'air fier. Au fond, il y avait la mer."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-02-story",
+      "title": "La boîte sous le plancher",
+      "band": "A2",
+      "recap": "Leïla Haddad, Samia's grandmother, is 84 and moving into a care home. She came to see Nina's room: from 1965 to 1975 it was hers and her husband Rachid's. On the stairs she and Lucien said only hello. At the street door she told Nina: the third board from the window, and tell nobody.",
+      "cast": [
+        ["Nina", "from Leeds, the English assistant at a lycée"],
+        ["Samia", "Nina's flatmate, a nurse"],
+        ["Leïla", "Samia's grandmother, 84"],
+        ["Rachid", "Leïla's husband, died in 2019"],
+        ["Lucien", "a watchmaker, 74, on the first floor"],
+        ["Théo", "Claire's son, 15, mad about clocks"]
+      ],
+      "paras": [
+        [
+          { "x": "Dimanche, Leïla est revenue avec Samia.", "en": "On Sunday Leïla came back with Samia." },
+          { "x": "Vous avez regardé sous la planche ?", "en": "Have you looked under the board?", "s": "Leïla" },
+          { "x": "Non, pas encore. Je voulais vous attendre.", "en": "No, not yet. I wanted to wait for you.", "s": "Nina" },
+          { "x": "Leïla a souri.", "en": "Leïla smiled." }
+        ],
+        [
+          { "x": "Samia a fait du café, et Leïla a parlé de la maison en 1965.", "en": "Samia made coffee, and Leïla talked about the house in 1965." },
+          { "x": "C'était une chambre très simple. Il y avait un lit, une table et un petit poêle.", "en": "It was a very simple room. There was a bed, a table and a little stove.", "s": "Leïla" },
+          { "x": "Il n'y avait pas de porte : il y avait un rideau.", "en": "There was no door: there was a curtain.", "s": "Leïla" },
+          { "x": "Par la fenêtre, on voyait les toits de tout le quartier.", "en": "From the window you could see the roofs of the whole quarter.", "s": "Leïla" },
+          { "x": "En bas, le père de Lucien avait son magasin.", "en": "Downstairs, Lucien's father had his shop.", "s": "Leïla" },
+          { "x": "Lucien avait treize ans. Il était toujours dans l'escalier, avec une montre en morceaux dans les mains.", "en": "Lucien was thirteen. He was always on the stairs, with a watch in pieces in his hands.", "s": "Leïla" }
+        ],
+        [
+          { "x": "Et grand-père ? Il était comment ?", "en": "And Grandpa? What was he like?", "s": "Samia" },
+          { "x": "Rachid travaillait chez LIP, à l'usine de Palente.", "en": "Rachid worked at LIP, at the factory at Palente.", "s": "Leïla" },
+          { "x": "Il était grand et mince, il avait une moustache, et il chantait pendant qu'il se rasait.", "en": "He was tall and thin, he had a moustache, and he sang while he shaved.", "s": "Leïla" },
+          { "x": "Toute la maison l'entendait !", "en": "The whole house could hear him!", "s": "Leïla" },
+          { "x": "Samia a ri.", "en": "Samia laughed." }
+        ],
+        [
+          { "x": "À trois heures, Théo est arrivé avec un tournevis.", "en": "At three o'clock Théo arrived with a screwdriver." },
+          { "x": "Il était en train de compter les planches quand Leïla a montré la troisième.", "en": "He was counting the boards when Leïla pointed to the third one." },
+          { "x": "Théo a retiré la planche.", "en": "Théo took up the board." },
+          { "x": "Dessous, il y avait une vieille boîte à biscuits.", "en": "Underneath there was an old biscuit tin." }
+        ],
+        [
+          { "x": "Dans la boîte, il y avait trois objets.", "en": "In the tin there were three things." },
+          { "x": "Une montre qui ne marchait plus.", "en": "A watch that no longer worked." },
+          { "x": "Un tract plié, avec ces mots : « On fabrique, on vend, on se paie ».", "en": "A folded leaflet with these words: \"We make, we sell, we pay ourselves\"." },
+          { "x": "Et une photo de deux jeunes hommes en blouse, devant un établi. Ils riaient.", "en": "And a photo of two young men in work coats, at a workbench. They were laughing." }
+        ],
+        [
+          { "x": "Leïla a posé le doigt sur le jeune homme de gauche.", "en": "Leïla put her finger on the young man on the left." },
+          { "x": "Ça, c'est Rachid.", "en": "That's Rachid.", "s": "Leïla" },
+          { "x": "Puis elle a posé le doigt sur l'autre.", "en": "Then she put her finger on the other one." },
+          { "x": "Et lui, vous le connaissez.", "en": "And him, you know him.", "s": "Leïla" },
+          { "x": "Nina a regardé de plus près. Le jeune homme de droite, c'était Lucien.", "en": "Nina looked more closely. The young man on the right was Lucien." }
+        ]
+      ],
+      "gloss": [
+        { "x": "simple", "en": "simple, plain" },
+        { "x": "un poêle", "en": "a stove" },
+        { "x": "les toits", "en": "the roofs" },
+        { "x": "un quartier", "en": "a quarter, a district" },
+        { "x": "en bas", "en": "downstairs" },
+        { "x": "en morceaux", "en": "in pieces" },
+        { "x": "chez LIP", "en": "at LIP (a watch firm in Besançon)" },
+        { "x": "se raser", "en": "to shave" },
+        { "x": "un tournevis", "en": "a screwdriver" },
+        { "x": "compter", "en": "to count" },
+        { "x": "dessous", "en": "underneath" },
+        { "x": "une boîte à biscuits", "en": "a biscuit tin" },
+        { "x": "plié / pliée", "en": "folded" },
+        { "x": "fabriquer", "en": "to make, manufacture" },
+        { "x": "vendre", "en": "to sell" },
+        { "x": "se payer", "en": "to pay yourselves" },
+        { "x": "poser le doigt sur", "en": "to put your finger on" },
+        { "x": "l'autre", "en": "the other one" },
+        { "x": "de plus près", "en": "more closely" }
+      ],
+      "questions": [
+        { "q": "Why hasn't Nina looked under the board?", "options": ["She was afraid.", "She wanted to wait for Leïla.", "She had no screwdriver."], "answer": 1 },
+        { "q": "What was there instead of a door?", "options": ["A curtain", "A cupboard", "Nothing"], "answer": 0 },
+        { "q": "How old was Lucien in 1965?", "options": ["Twenty", "Thirteen", "Fifteen"], "answer": 1 },
+        { "q": "What did Rachid do while he shaved?", "options": ["He sang.", "He laughed.", "He talked to Lucien."], "answer": 0 },
+        { "q": "What was in the tin?", "options": ["A watch, a ring and a letter", "Two photos and a leaflet", "A watch, a leaflet and a photo"], "answer": 2 },
+        { "q": "Who is the young man on the right of the photo?", "options": ["Rachid", "Théo's grandfather", "Lucien"], "answer": 2 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-02-t1",
+      "title": "L'album de Leïla",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "La maison de la rue du Cadran, l'hiver 1966.", "en": "The house in rue du Cadran, winter 1966." },
+          { "x": "Il faisait très froid, et il y avait de la neige sur les toits.", "en": "It was very cold, and there was snow on the roofs." }
+        ],
+        [
+          { "x": "La cour, un dimanche de printemps.", "en": "The courtyard, one Sunday in spring." },
+          { "x": "Les enfants des voisins jouaient au ballon devant l'atelier.", "en": "The neighbours' children were playing ball in front of the workshop." }
+        ],
+        [
+          { "x": "Le magasin du père de Lucien, en 1967.", "en": "Lucien's father's shop, in 1967." },
+          { "x": "Dans la vitrine, il y avait des horloges et des montres.", "en": "In the window there were clocks and watches." },
+          { "x": "Lucien avait quinze ans, et il avait l'air très sérieux.", "en": "Lucien was fifteen, and he looked very serious." }
+        ],
+        [
+          { "x": "Rachid et moi au bord du Doubs, l'été 1968.", "en": "Rachid and me on the banks of the Doubs, summer 1968." },
+          { "x": "Il faisait très chaud. Rachid portait une chemise blanche, et moi, une robe rouge.", "en": "It was very hot. Rachid was wearing a white shirt, and I was wearing a red dress." }
+        ],
+        [
+          { "x": "Ma sœur Nadia, à Constantine.", "en": "My sister Nadia, in Constantine." },
+          { "x": "Elle avait vingt ans, et elle était très timide.", "en": "She was twenty, and she was very shy." }
+        ],
+        [
+          { "x": "Notre chambre.", "en": "Our room." },
+          { "x": "Elle était petite, mais elle était claire, et il y avait toujours des fleurs à la fenêtre.", "en": "It was small, but it was light, and there were always flowers at the window." }
+        ],
+        [
+          { "x": "Le bal du 14 Juillet, dans la rue.", "en": "The Bastille Day dance, in the street." },
+          { "x": "Tout le monde dansait, et Rachid chantait.", "en": "Everyone was dancing, and Rachid was singing." }
+        ]
+      ],
+      "gloss": [
+        { "x": "un album", "en": "a photo album" },
+        { "x": "jouer au ballon", "en": "to play ball" },
+        { "x": "une vitrine", "en": "a shop window" },
+        { "x": "sérieux / sérieuse", "en": "serious" },
+        { "x": "une fleur", "en": "a flower" },
+        { "x": "le 14 Juillet", "en": "Bastille Day" }
+      ],
+      "questions": [
+        { "q": "What was on the roofs in the first photo?", "options": ["Snow", "Birds", "Children"], "answer": 0 },
+        { "q": "What were the children doing in the courtyard?", "options": ["Dancing", "Playing ball", "Singing"], "answer": 1 },
+        { "q": "What was in the shop window?", "options": ["Photos", "Flowers", "Clocks and watches"], "answer": 2 },
+        { "q": "What was Rachid wearing by the Doubs?", "options": ["A work coat", "A white shirt", "A grey jumper"], "answer": 1 },
+        { "q": "What was Nadia like?", "options": ["Very funny", "Very tall", "Very shy"], "answer": 2 },
+        { "q": "What were people doing at the Bastille Day dance?", "options": ["Eating", "Dancing", "Working"], "answer": 1 },
+        { "q": "How old was Nadia in the photo? Answer in French.", "accept": ["vingt ans", "20 ans", "vingt", "20", "Elle avait vingt ans", "Elle avait 20 ans"] }
+      ]
+    },
+    {
+      "id": "a2-02-t2",
+      "title": "Ma rue il y a cinquante ans",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Chaque mois, un lecteur décrit sa rue. Ce mois-ci : Monique Girard, 62 ans, quartier Battant.", "en": "Every month a reader describes their street. This month: Monique Girard, 62, Battant quarter." }
+        ],
+        [
+          { "x": "Quand j'étais petite, j'habitais une rue étroite du quartier Battant.", "en": "When I was little, I lived in a narrow street in the Battant quarter." },
+          { "x": "Les maisons étaient vieilles et un peu sombres, mais la rue était pleine de vie.", "en": "The houses were old and a bit dark, but the street was full of life." }
+        ],
+        [
+          { "x": "Il y avait une boulangerie, une boucherie et un petit café.", "en": "There was a bakery, a butcher's and a little café." },
+          { "x": "Mon père était cordonnier, et son atelier était au coin de la rue.", "en": "My father was a shoe repairer, and his workshop was on the corner of the street." }
+        ],
+        [
+          { "x": "Tout le monde se connaissait.", "en": "Everyone knew each other." },
+          { "x": "Les enfants jouaient dans la rue, et les mères parlaient devant les portes.", "en": "The children played in the street, and the mothers talked in front of the doors." },
+          { "x": "En hiver, il faisait froid dans les maisons, mais il y avait toujours un café chaud chez une voisine.", "en": "In winter it was cold in the houses, but there was always a hot coffee at a neighbour's." }
+        ],
+        [
+          { "x": "À l'époque, il n'y avait pas de tram ; aujourd'hui, je le prends pour aller au marché.", "en": "Back then there was no tram; today I take it to go to the market." },
+          { "x": "La boulangerie existe toujours.", "en": "The bakery still exists." },
+          { "x": "La boucherie est devenue un magasin de téléphones, et le café est un restaurant.", "en": "The butcher's has become a phone shop, and the café is a restaurant." }
+        ],
+        [
+          { "x": "Les maisons sont propres et claires.", "en": "The houses are clean and light." },
+          { "x": "Mais les gens ne se parlent plus dans la rue : ils regardent leur portable.", "en": "But people don't talk to each other in the street any more: they look at their mobiles." },
+          { "x": "Je trouve ça un peu triste.", "en": "I find that a bit sad." }
+        ]
+      ],
+      "gloss": [
+        { "x": "un lecteur / une lectrice", "en": "a reader" },
+        { "x": "décrire", "en": "to describe" },
+        { "x": "une boulangerie", "en": "a bakery" },
+        { "x": "une boucherie", "en": "a butcher's" },
+        { "x": "un cordonnier", "en": "a shoe repairer" },
+        { "x": "au coin de", "en": "on the corner of" },
+        { "x": "se connaître", "en": "to know each other" },
+        { "x": "les gens", "en": "people" }
+      ],
+      "questions": [
+        { "q": "What were the houses like back then?", "options": ["New and light", "Old and a bit dark", "Big and cold"], "answer": 1 },
+        { "q": "What was Monique's father's job?", "options": ["Baker", "Butcher", "Shoe repairer"], "answer": 2 },
+        { "q": "Where did the children play?", "options": ["In the street", "In the courtyard", "At the café"], "answer": 0 },
+        { "q": "What is the butcher's today?", "options": ["A restaurant", "A bakery", "A phone shop"], "answer": 2 },
+        { "q": "What is still there?", "options": ["The butcher's", "The bakery", "The café"], "answer": 1 },
+        { "q": "What does Monique find a bit sad?", "options": ["People don't talk in the street.", "The houses are dark.", "There is no tram."], "answer": 0 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-02-h1",
+      "title": "Une vieille photo",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Samia and her grandmother Leïla look at an old photo together.",
+      "paras": [
+        [
+          { "x": "Grand-mère, c'est qui, sur cette photo ?", "en": "Grandma, who's in this photo?", "s": "Samia" },
+          { "x": "C'est ma sœur Nadia et moi, à Constantine. J'avais dix-huit ans.", "en": "It's my sister Nadia and me, in Constantine. I was eighteen.", "s": "Leïla" },
+          { "x": "Et elle, elle avait quel âge ?", "en": "And how old was she?", "s": "Samia" },
+          { "x": "Vingt ans. Aujourd'hui, elle a quatre-vingt-six ans, et elle habite toujours à Constantine.", "en": "Twenty. Today she's eighty-six, and she still lives in Constantine.", "s": "Leïla" }
+        ],
+        [
+          { "x": "Il faisait beau ?", "en": "Was the weather nice?", "s": "Samia" },
+          { "x": "Il faisait très chaud. Nous étions dans le jardin de mon père, à l'ombre d'un arbre.", "en": "It was very hot. We were in my father's garden, in the shade of a tree.", "s": "Leïla" },
+          { "x": "Et qu'est-ce que vous faisiez ?", "en": "And what were you doing?", "s": "Samia" },
+          { "x": "Nadia lisait, et moi, je chantais. Je chantais tout le temps, à l'époque.", "en": "Nadia was reading, and I was singing. I sang all the time back then.", "s": "Leïla" },
+          { "x": "Tu chantes encore aujourd'hui !", "en": "You still sing today!", "s": "Samia" },
+          { "x": "Oui, mais moins bien.", "en": "Yes, but not as well.", "s": "Leïla" }
+        ],
+        [
+          { "x": "Et lui, au fond, c'est qui ?", "en": "And who's he, in the background?", "s": "Samia" },
+          { "x": "C'est mon père. Il était instituteur. Il avait l'air sévère, mais il était très doux.", "en": "That's my father. He was a primary teacher. He looked strict, but he was very gentle.", "s": "Leïla" },
+          { "x": "Il porte un manteau, en été ?", "en": "He's wearing a coat, in summer?", "s": "Samia" },
+          { "x": "Oui. Il avait toujours froid !", "en": "Yes. He was always cold!", "s": "Leïla" }
+        ]
+      ],
+      "gloss": [
+        { "x": "un jardin", "en": "a garden" },
+        { "x": "un arbre", "en": "a tree" },
+        { "x": "tout le temps", "en": "all the time" },
+        { "x": "moins bien", "en": "less well, not as well" },
+        { "x": "un instituteur", "en": "a primary teacher" },
+        { "x": "sévère", "en": "strict" }
+      ],
+      "questions": [
+        { "q": "How old was Leïla in the photo?", "options": ["Eighteen", "Twenty", "Eighty-four"], "answer": 0 },
+        { "q": "Where does Nadia live today?", "options": ["In Besançon", "In Constantine", "In Planoise"], "answer": 1 },
+        { "q": "What was the weather like that day?", "options": ["Cold", "Very hot", "Rainy"], "answer": 1 },
+        { "q": "What was Nadia doing?", "options": ["Singing", "Sleeping", "Reading"], "answer": 2 },
+        { "q": "Does Leïla still sing?", "options": ["Yes, but not as well", "No, never", "Yes, better than before"], "answer": 0 },
+        { "q": "What was Leïla's father's job?", "options": ["Watchmaker", "Primary teacher", "Factory worker"], "answer": 1 },
+        { "q": "Why is the man in the background wearing a coat?", "options": ["It was raining.", "It was his work coat.", "He was always cold."], "answer": 2 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-02-d1",
+      "title": "A room and a photo",
+      "lines": [
+        { "x": "La chambre était petite, mais elle était claire.", "en": "The room was small, but it was light." },
+        { "x": "Il y avait un lit et une vieille lampe.", "en": "There was a bed and an old lamp." },
+        { "x": "J'étais fatiguée, et il faisait froid.", "en": "I was tired, and it was cold." },
+        { "x": "Nous commencions à manger quand il est arrivé.", "en": "We were starting to eat when he arrived." },
+        { "x": "Les enfants mangeaient dans la cuisine.", "en": "The children were eating in the kitchen." },
+        { "x": "Il pleuvait quand nous sommes sortis.", "en": "It was raining when we went out." },
+        { "x": "Sur la photo, nous riions tous les deux.", "en": "In the photo, we were both laughing." },
+        { "x": "Il avait vingt ans et une petite moustache.", "en": "He was twenty and he had a little moustache." },
+        { "x": "Ils avaient l'air heureux devant l'usine.", "en": "They looked happy in front of the factory." },
+        { "x": "Au fond, il y avait le pont Battant.", "en": "In the background was the pont Battant." },
+        { "x": "Je mangeais pendant qu'elle lisait.", "en": "I was eating while she was reading." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-02-tr1",
+      "title": "The room in 1965",
+      "intro": "Leïla tells Nina about the room in 1965. A stove: un poêle. To shave: se raser.",
+      "lines": [
+        { "en": "In 1965 it was our room.", "x": "En 1965, c'était notre chambre.", "alts": ["C'était notre chambre en 1965.", "En 1965, cette chambre était à nous."] },
+        { "en": "It was small, but it was light.", "x": "Elle était petite, mais elle était claire.", "alts": ["Elle était petite, mais claire.", "Elle était petite mais claire."] },
+        { "en": "There was a bed, a table and a little stove.", "x": "Il y avait un lit, une table et un petit poêle." },
+        { "en": "There was no door: there was a curtain.", "x": "Il n'y avait pas de porte : il y avait un rideau.", "alts": ["Il n'y avait pas de porte, il y avait un rideau."] },
+        { "en": "In winter it was cold.", "x": "En hiver, il faisait froid.", "alts": ["Il faisait froid en hiver."] },
+        { "en": "In the mornings, Rachid sang while he was shaving.", "x": "Le matin, Rachid chantait pendant qu'il se rasait.", "alts": ["Rachid chantait le matin pendant qu'il se rasait.", "Le matin, Rachid chantait quand il se rasait."] },
+        { "en": "Lucien was thirteen and he was always on the stairs.", "x": "Lucien avait treize ans, et il était toujours dans l'escalier.", "alts": ["Lucien avait 13 ans, et il était toujours dans l'escalier.", "Lucien avait treize ans, et il était toujours dans les escaliers."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-02-b1",
+      "title": "The house where I grew up",
+      "sents": [
+        { "x": "Quand j'avais dix ans, nous habitions une petite maison près de la mer.", "en": "When I was ten, we lived in a little house near the sea.", "alts": ["Quand j'avais dix ans, nous habitions dans une petite maison près de la mer."] },
+        { "x": "Il y avait trois pièces et une petite cour.", "en": "There were three rooms and a little courtyard." },
+        { "x": "Ma chambre était au premier étage, et elle était très claire.", "en": "My room was on the first floor, and it was very light." },
+        { "x": "En hiver, il faisait froid, et il y avait souvent du vent.", "en": "In winter it was cold, and it was often windy." },
+        { "x": "Ma grand-mère habitait avec nous.", "en": "My grandmother lived with us." },
+        { "x": "Elle était petite et mince, et elle avait les cheveux blancs.", "en": "She was small and thin, and she had white hair." },
+        { "x": "Elle riait beaucoup, et elle chantait tout le temps.", "en": "She laughed a lot, and she sang all the time." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-02-s1",
+      "title": "An old photo",
+      "brief": "You show your friend Karim an old photo of your grandparents. Say tu. Say who they are, where and when it was, how old they were, what they were doing and what the weather was like.",
+      "turns": [
+        {
+          "npc": "Oh, c'est une vieille photo ! C'est qui ?",
+          "npcEn": "Oh, it's an old photo! Who is it?",
+          "intent": "Say it's your grandparents.",
+          "accept": ["Ce sont mes grands-parents.", "C'est mes grands-parents.", "C'est mon grand-père et ma grand-mère."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])grands?[^\\p{L}\\d]*(?:p[èe]re|m[èe]re|parents)(?![\\p{L}\\d])", "flags": "iu", "label": "your grandparents" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "C'était où ?",
+          "npcEn": "Where was it?",
+          "intent": "Say it was in front of their house, by the sea.",
+          "accept": ["C'était devant leur maison, au bord de la mer.", "Devant leur maison, au bord de la mer."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])maison(?![\\p{L}\\d])", "flags": "iu", "label": "their house" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])mer(?![\\p{L}\\d])", "flags": "iu", "label": "by the sea" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Et c'était quand ?",
+          "npcEn": "And when was it?",
+          "intent": "Say it was in summer, in 1975.",
+          "accept": ["C'était en été, en 1975.", "C'était l'été 1975.", "En été, en 1975."],
+          "require": [
+            { "type": "regex", "pattern": "1975|soixante[^\\p{L}\\d]+quinze", "flags": "iu", "label": "the year: 1975" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])[ée]t[ée](?![\\p{L}\\d])", "flags": "iu", "label": "in summer" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Ils avaient quel âge ?",
+          "npcEn": "How old were they?",
+          "intent": "Say your grandfather was thirty and your grandmother was twenty-eight.",
+          "accept": ["Mon grand-père avait trente ans, et ma grand-mère avait vingt-huit ans.", "Il avait trente ans et elle avait vingt-huit ans."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])avait(?![\\p{L}\\d])", "flags": "iu", "label": "age with avoir: avait" },
+            { "type": "regex", "pattern": "trente|30", "flags": "iu", "label": "thirty" },
+            { "type": "regex", "pattern": "vingt[^\\p{L}\\d]*huit|28", "flags": "iu", "label": "twenty-eight" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Qu'est-ce qu'ils faisaient ?",
+          "npcEn": "What were they doing?",
+          "intent": "Say they were eating and laughing.",
+          "accept": ["Ils mangeaient et ils riaient.", "Ils étaient en train de manger, et ils riaient."],
+          "require": [
+            { "type": "regex", "pattern": "mangeaient|manger", "flags": "iu", "label": "eating" },
+            { "type": "regex", "pattern": "riaient", "flags": "iu", "label": "laughing: riaient" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Il faisait beau ?",
+          "npcEn": "Was the weather nice?",
+          "intent": "Say yes, it was hot, but it was windy.",
+          "accept": ["Oui, il faisait chaud, mais il y avait du vent.", "Oui, il faisait chaud mais il y avait du vent."],
+          "require": [
+            { "type": "regex", "pattern": "^(?![^\\p{L}]*non(?![\\p{L}\\d]))", "flags": "iu", "label": "say yes, not no" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])chaud(?![\\p{L}\\d])", "flags": "iu", "label": "it was hot" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])vent(?![\\p{L}\\d])", "flags": "iu", "label": "it was windy" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-02-k1",
+      "title": "Places and people in the past",
+      "brief": "Answer about places and people you knew. Say one or two sentences each time.",
+      "prompts": [
+        {
+          "x": "Où est-ce que tu habitais quand tu avais dix ans ?",
+          "en": "Where did you live when you were ten?",
+          "s": "Karim",
+          "hints": ["J'habitais à ...", "Nous habitions ..."],
+          "model": [
+            { "x": "J'habitais à York, dans une petite rue près de la gare.", "en": "I lived in York, in a little street near the station." }
+          ]
+        },
+        {
+          "x": "Et ta maison, ou ton appartement, c'était comment ?",
+          "en": "And your house or flat, what was it like?",
+          "s": "Samia",
+          "hints": ["C'était ...", "Il y avait ..."],
+          "model": [
+            { "x": "C'était une vieille maison, un peu sombre.", "en": "It was an old house, a bit dark." },
+            { "x": "Il y avait trois chambres et une petite cour.", "en": "There were three bedrooms and a little courtyard." }
+          ]
+        },
+        {
+          "x": "Comment était ton meilleur ami, ou ta meilleure amie, à l'époque ?",
+          "en": "What was your best friend like back then?",
+          "s": "Karim",
+          "hints": ["Il était ...", "Elle avait ..."],
+          "model": [
+            { "x": "Il s'appelait Tom. Il était petit, il avait les cheveux roux, et il riait tout le temps.", "en": "His name was Tom. He was small, he had red hair, and he laughed all the time." }
+          ]
+        },
+        {
+          "x": "Il faisait quel temps, là où tu habitais ?",
+          "en": "What was the weather like where you lived?",
+          "s": "Samia",
+          "hints": ["Il pleuvait souvent.", "Il faisait froid ..."],
+          "model": [
+            { "x": "Il pleuvait souvent, et en hiver il faisait très froid.", "en": "It often rained, and in winter it was very cold." }
+          ]
+        },
+        {
+          "x": "Tu as une photo de toi enfant ? Où est-ce que tu étais ? Qu'est-ce que tu portais ?",
+          "en": "Do you have a photo of yourself as a child? Where were you? What were you wearing?",
+          "s": "Karim",
+          "hints": ["Sur la photo, j'avais ... ans.", "Je portais ..."],
+          "model": [
+            { "x": "Sur la photo, j'avais six ans et j'étais au bord de la mer.", "en": "In the photo I was six and I was at the seaside." },
+            { "x": "Je portais un chapeau rouge, et j'avais l'air très fier.", "en": "I was wearing a red hat, and I looked very proud." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que tu faisais hier à huit heures du soir ?",
+          "en": "What were you doing yesterday at eight in the evening?",
+          "s": "Samia",
+          "hints": ["J'étais en train de ...", "Je ... pendant que ..."],
+          "model": [
+            { "x": "Hier à huit heures, j'étais en train de faire la cuisine.", "en": "Yesterday at eight I was in the middle of cooking." },
+            { "x": "Mon fils dessinait à côté de moi.", "en": "My son was drawing next to me." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-02-w1",
+      "title": "An old photo",
+      "prompt": "Write to a friend (tu) with an old photo of you. Say where it was, how old you were, what you were wearing and what the others were doing. 60 to 80 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["Say what the photo is, and where it was.", "How old you were, and what you were wearing.", "What the others were doing.", "A question, and a friendly ending."],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "How old you were", "type": "regex", "pattern": "\\bans\\b", "flags": "i" },
+        { "label": "What you were wearing", "type": "regex", "pattern": "portais|j['’]avais (un|une|des)", "flags": "i" },
+        { "label": "What the others were doing", "type": "regex", "pattern": "\\b\\w+(ait|aient)\\b", "flags": "i" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t", "flags": "i" }
+      ],
+      "model": "Salut Tom ! Regarde cette photo : c'était à Brighton, l'été 1998. J'avais huit ans. Je portais un pull rouge et un grand chapeau. À gauche, mon père dessinait, et ma mère dormait à l'ombre. Mon frère avait l'air triste : il voulait aller dans la mer, mais il faisait froid ! Et toi, tu as des photos de toi enfant ? Bises, Sam"
+    },
+    {
+      "id": "a2-02-w2",
+      "title": "Ten years ago",
+      "prompt": "Write an email to a friend. Describe the place where you lived ten years ago: the street and the people. Say what is different today. 80 to 100 words.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["A greeting.", "Where you lived ten years ago, and what the street was like.", "What there was, and who lived there.", "What is different today.", "An ending."],
+      "checks": [
+        { "label": "At least 80 words", "type": "minWords", "n": 80 },
+        { "label": "c'était or il y avait", "type": "regex", "pattern": "c['’][ée]tait|il y avait", "flags": "i" },
+        { "label": "Say what is different today", "type": "regex", "pattern": "aujourd['’]hui|maintenant", "flags": "i" },
+        { "label": "The imperfect", "type": "regex", "pattern": "\\b\\w+(ais|ait|ions|iez|aient)\\b", "flags": "i" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t", "flags": "i" }
+      ],
+      "model": "Chère Julie, tu te souviens de mon appartement à Leeds ? Il y a dix ans, j'habitais dans une petite rue près de la gare. La rue était étroite et un peu sombre, mais elle était calme. Il y avait une boulangerie et un café, et le patron du café s'appelait Joe. Mes voisins étaient très gentils : une vieille dame avec trois chats et un étudiant qui chantait le soir. Aujourd'hui, j'habite à Manchester, dans une grande maison. C'est plus calme, mais je ne connais pas mes voisins ! Bises, Anna"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Nous ___ fatigués après le voyage.", "options": ["étions", "étaient", "avions"], "answer": 0, "why": "Être, nous: étions.", "lesson": "a2-02-l1" },
+    { "kind": "choose", "q": "Quand j'étais petit, je ___ la Citadelle de ma fenêtre. (voir)", "options": ["voyait", "voyais", "voiais"], "answer": 1, "why": "Nous voyons, so je voyais.", "lesson": "a2-02-l1" },
+    { "kind": "gap", "q": "Il y ___ beaucoup de monde au marché. (avoir)", "x": "avait", "en": "There were a lot of people at the market.", "why": "Il y a becomes il y avait.", "lesson": "a2-02-l1" },
+    { "kind": "type", "en": "She was twenty.", "x": "Elle avait vingt ans.", "alts": ["Elle avait 20 ans."], "why": "Age uses avoir.", "lesson": "a2-02-l1" },
+    { "kind": "fix", "bad": "Il était trente ans sur la photo.", "x": "Il avait trente ans sur la photo.", "en": "He was thirty in the photo.", "why": "Age uses avoir.", "lesson": "a2-02-l1" },
+    { "kind": "order", "en": "The kitchen was narrow.", "x": "La cuisine était étroite.", "chips": ["la", "cuisine", "était", "étroite"], "lesson": "a2-02-l1" },
+    { "kind": "choose", "q": "What was the street like back then?", "x": "À l'époque, la rue était sombre et il n'y avait pas de magasins.", "options": ["Dark, with no shops", "Light, with lots of shops", "Dark, with one shop"], "answer": 0, "why": "Sombre = dark. Il n'y avait pas de magasins = there were no shops.", "lesson": "a2-02-l1" },
+    { "kind": "choose", "q": "Je dormais quand tu ___ .", "options": ["téléphonais", "as téléphoné", "téléphones"], "answer": 1, "why": "You phoned once, in the middle: perfect.", "lesson": "a2-02-l2" },
+    { "kind": "choose", "q": "What was the weather like when they came out?", "x": "Il neigeait quand nous sommes sortis du cinéma.", "options": ["It was raining.", "It was windy.", "It was snowing."], "answer": 2, "why": "Il neigeait = it was snowing.", "lesson": "a2-02-l2" },
+    { "kind": "gap", "q": "Pendant que Samia ___ , Nina dormait. (travailler)", "x": "travaillait", "en": "While Samia was working, Nina was sleeping.", "why": "Pendant que + imperfect.", "lesson": "a2-02-l2" },
+    { "kind": "type", "en": "I was in the middle of reading.", "x": "J'étais en train de lire.", "why": "Être en train de + infinitive.", "lesson": "a2-02-l2" },
+    { "kind": "type", "en": "It was raining when she arrived.", "x": "Il pleuvait quand elle est arrivée.", "why": "Raining: imperfect. Arrived: perfect.", "lesson": "a2-02-l2" },
+    { "kind": "fix", "bad": "Nous rions quand il est entré.", "x": "Nous riions quand il est entré.", "en": "We were laughing when he came in.", "why": "The imperfect of rire has two i's: nous riions.", "lesson": "a2-02-l2" },
+    { "kind": "order", "en": "The sky was grey yesterday.", "x": "Le ciel était gris hier.", "chips": ["le", "ciel", "était", "gris", "hier"], "alts": ["Hier, le ciel était gris."], "lesson": "a2-02-l2" },
+    { "kind": "choose", "q": "Samia avait l'air ___ .", "options": ["heureux", "heureuse", "heureuses"], "answer": 1, "why": "Avoir l'air + adjective that agrees with the person: Samia, heureuse.", "lesson": "a2-02-l3" },
+    { "kind": "choose", "q": "Who is next to the grandfather?", "x": "Sur la photo, mon grand-père est au milieu, et à côté de lui, c'est son patron.", "options": ["His boss", "His colleague", "His father"], "answer": 0, "why": "Son patron = his boss.", "lesson": "a2-02-l3" },
+    { "kind": "gap", "q": "Il ressemble beaucoup ___ sa sœur.", "x": "à", "en": "He looks a lot like his sister.", "why": "Ressembler à.", "lesson": "a2-02-l3" },
+    { "kind": "type", "en": "The factory didn't exist.", "x": "L'usine n'existait pas.", "why": "Exister in the imperfect.", "lesson": "a2-02-l3" },
+    { "kind": "choose", "q": "Which one is the imperfect?", "options": ["vous parlez", "vous avez parlé", "vous parliez"], "answer": 2, "why": "The i before -ez: the imperfect.", "lesson": "a2-02-l3" },
+    { "kind": "fix", "bad": "Elle ressemble sa grand-mère.", "x": "Elle ressemble à sa grand-mère.", "en": "She looks like her grandmother.", "why": "Ressembler à.", "lesson": "a2-02-l3" }
+  ]
+}

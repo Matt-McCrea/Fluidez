@@ -1,0 +1,84 @@
+{
+ "groups": [
+  {
+   "title": "Verb tenses",
+   "pages": [
+    {
+     "id": "pqp",
+     "title": "The past perfect: had gedaan",
+     "te": "De voltooid verleden tijd",
+     "short": "What had already happened before another moment in the past: Ik had gegeten. Ze was al vertrokken.",
+     "level": "B1",
+     "see": ["past-tenses", "word-order", "cond"],
+     "keywords": ["past perfect", "pluperfect", "had done", "had gedaan", "was gegaan", "before that", "earlier past", "hadden", "waren", "already left", "voltooid verleden tijd"],
+     "blocks": [
+      { "t": "h", "text": "When to use it" },
+      { "t": "list", "items": [
+        "to say what had already happened before another moment in the past: <i>Toen ik aankwam, was de trein al vertrokken.</i>",
+        "to go back inside a story: <i>Hij had de brief nooit gelezen.</i>",
+        "with <i>als</i>, for something that did not happen: <i>Als ik dat had geweten, was ik thuisgebleven.</i>"
+      ] },
+      { "t": "h", "text": "How it is formed" },
+      { "t": "p", "html": "The simple past of the helper, <i>had</i> or <i>was</i>, plus the past participle. The helper is the same as in the perfect: <i>hebben</i> for most verbs, <i>zijn</i> for verbs of movement and change. In the plural: <i>hadden</i> and <i>waren</i>." },
+      { "t": "table", "head": ["Verb", "Past perfect", "Helper"], "rows": [
+        ["werken", "ik had gewerkt", "hebben"],
+        ["zien", "wij hadden gezien", "hebben"],
+        ["gaan", "ik was gegaan", "zijn"],
+        ["blijven", "zij waren gebleven", "zijn"],
+        ["opbellen", "hij had opgebeld", "hebben"]
+      ] },
+      { "t": "h", "text": "Examples" },
+      { "t": "ex", "items": [
+        { "x": "Toen ik aankwam, was de trein al vertrokken.", "en": "When I arrived, the train had already left." },
+        { "x": "Ze had het boek al gelezen.", "en": "She had already read the book." },
+        { "x": "Wij waren net gaan zitten, toen de telefoon ging.", "en": "We had just sat down when the phone rang." },
+        { "x": "Als ik dat had geweten, had ik je gebeld.", "en": "If I had known that, I would have called you." }
+      ] },
+      { "t": "note", "html": "<b>Watch out.</b> The participle goes to the end in a main clause and before the helper in a subordinate clause: <i>Ze had het gezien.</i> <i>Ik wist dat ze het gezien had.</i>" }
+     ]
+    },
+    {
+     "id": "passive",
+     "title": "The passive: wordt gedaan",
+     "te": "Het passief",
+     "short": "What is done to something, often without saying who does it: De brug wordt gerepareerd.",
+     "level": "B1",
+     "see": ["past-tenses", "word-order", "te"],
+     "keywords": ["passive", "passive voice", "wordt gedaan", "werd gedaan", "worden", "zijn passive", "door", "by the police", "is gebouwd", "was built", "is being done", "het passief", "lijdende vorm"],
+     "blocks": [
+      { "t": "h", "text": "When to use it" },
+      { "t": "list", "items": [
+        "when the doer is not known or does not matter: <i>De brug wordt gerepareerd.</i>",
+        "when what happens to something matters more than who does it: <i>Het boek werd in 1990 geschreven.</i>",
+        "to name the doer after all, with <i>door</i>: <i>De dief is door de politie gearresteerd.</i>"
+      ] },
+      { "t": "h", "text": "Worden or zijn?" },
+      { "t": "table", "head": ["", "With worden", "With zijn"], "rows": [
+        ["says", "what happens, the action", "what is the case, the state"],
+        ["present", "De deur wordt gesloten.", "De deur is gesloten."],
+        ["past", "De deur werd gesloten.", "De deur was gesloten."],
+        ["perfect", "De deur is gesloten.", "De deur is gesloten geweest."]
+      ] },
+      { "t": "h", "text": "How it is formed" },
+      { "t": "p", "html": "<i>worden</i> in the tense you need, plus the past participle: <i>ik word gezien, wij werden gezien</i>. The perfect uses <i>zijn</i> and leaves out <i>geworden</i>: <i>ik ben gezien</i>. With <i>zijn</i> and the participle you describe a state: <i>de winkel is gesloten</i>. The participle stays the same for every person. The Verbs page shows the passive for verbs that take an object." },
+      { "t": "table", "head": ["Tense", "Form", "Example"], "rows": [
+        ["present", "word, wordt, worden + participle", "Het huis wordt gebouwd."],
+        ["past", "werd, werden + participle", "Het huis werd gebouwd."],
+        ["perfect", "ben, is, zijn + participle", "Het huis is gebouwd."],
+        ["future", "zal worden after the participle", "Het huis zal gebouwd worden."]
+      ] },
+      { "t": "h", "text": "Examples" },
+      { "t": "ex", "items": [
+        { "x": "De brug wordt nu gerepareerd.", "en": "The bridge is being repaired now." },
+        { "x": "Het boek werd in 1990 geschreven.", "en": "The book was written in 1990." },
+        { "x": "De dief is door de politie gearresteerd.", "en": "The thief has been arrested by the police." },
+        { "x": "Het museum is op maandag gesloten.", "en": "The museum is closed on Mondays." },
+        { "x": "Hier wordt Nederlands gesproken.", "en": "Dutch is spoken here." }
+      ] },
+      { "t": "note", "html": "<b>Watch out.</b> In speech Dutch often avoids the passive with <i>men</i> or <i>ze</i>: <i>Ze repareren de brug.</i> The passive is more usual in writing and in the news." }
+     ]
+    }
+   ]
+  }
+ ]
+}

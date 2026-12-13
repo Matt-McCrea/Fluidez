@@ -14,24 +14,45 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
       return '';
     }
     function or(w, fn) { var y = two(w); return fn(w) + (y && y !== w ? ' (or ' + fn(y) + ')' : ''); }
-    function rows(t, pre) { var o = f[t]; return o ? P.filter(function (p) { return o[p[1]]; }).map(function (p) { var w = or(String(o[p[1]]), function (x) { return refl(p[1], x); }), l = pre ? (v.def ? 'qu’il' : { je: 'que je', tu: 'que tu', il: 'qu’il / elle / on', nous: 'que nous', vous: 'que vous', ils: 'qu’ils / elles' }[p[1]]) : p[0]; return [lab(l, w), w]; }) : []; }
+    var PRE = { je: 'que je', tu: 'que tu', il: 'qu’il / elle / on', nous: 'que nous', vous: 'que vous', ils: 'qu’ils / elles' };
+    function rows(t, pre) { var o = f[t]; return o ? P.filter(function (p) { return o[p[1]]; }).map(function (p) { var w = or(String(o[p[1]]), function (x) { return refl(p[1], x); }), l = pre ? (v.def ? 'qu’il' : PRE[p[1]]) : p[0]; return [lab(l, w), w]; }) : []; }
     /* the perfect: with être the participle agrees, (e) and (s) show the endings it can take; se rappeler has its object after it, so no agreement */
     var K = ['je', 'tu', 'il', 'nous', 'vous', 'ils'], AV = ['ai', 'as', 'a', 'avons', 'avez', 'ont'], ET = ['suis', 'es', 'est', 'sommes', 'êtes', 'sont'];
     var be = v.aux === 'e' || v.aux === 'ae' || rf, agr = be && v.v !== 'se rappeler', endS = /s$/.test(f.pp || '');
     function end(i) { return !agr ? '' : i < 3 ? '(e)' : i === 4 ? '(e)(s)' : endS ? '(es)' : '(e)s'; }
     var pc = f.pp ? P.map(function (p) { var i = K.indexOf(p[1]), w = refl(p[1], (be ? ET : AV)[i]) + ' ' + f.pp + end(i) + (v.aux === 'ae' ? ' (or ' + AV[i] + ' ' + f.pp + ')' : ''); return [lab(p[0], w), w]; }) : [];
+    /* the other compound tenses: the auxiliary in the imperfect, future, conditional or subjunctive, then the same participle with the same agreement marks */
+    var AUXF = { pqp: [['avais', 'avais', 'avait', 'avions', 'aviez', 'avaient'], ['étais', 'étais', 'était', 'étions', 'étiez', 'étaient']], fa: [['aurai', 'auras', 'aura', 'aurons', 'aurez', 'auront'], ['serai', 'seras', 'sera', 'serons', 'serez', 'seront']],
+      cp: [['aurais', 'aurais', 'aurait', 'aurions', 'auriez', 'auraient'], ['serais', 'serais', 'serait', 'serions', 'seriez', 'seraient']], sp: [['aie', 'aies', 'ait', 'ayons', 'ayez', 'aient'], ['sois', 'sois', 'soit', 'soyons', 'soyez', 'soient']] };
+    function comp(id, pre) { var A = AUXF[id]; return f.pp ? P.map(function (p) { var i = K.indexOf(p[1]), w = refl(p[1], A[be ? 1 : 0][i]) + ' ' + f.pp + end(i) + (v.aux === 'ae' ? ' (or ' + A[0][i] + ' ' + f.pp + ')' : ''), l = pre ? (v.def ? 'qu’il' : PRE[p[1]]) : p[0]; return [lab(l, w), w]; }) : []; }
+    /* aller or venir de + the infinitive; a pronominal verb keeps its pronoun in front of the infinitive */
+    var base = String(f.inf || v.v).replace(/^(se |s['’])/, '');
+    function near(aux, link) { return P.map(function (p) { var i = K.indexOf(p[1]), inf = rf ? refl(p[1], base) : base, w = aux[i] + ' ' + (link ? (VW.test(inf) ? 'd’' : 'de ') : '') + inf; return [lab(p[0], w), w]; }); }
+    var NEAR = { fp: ['vais', 'vas', 'va', 'allons', 'allez', 'vont'], pr: ['viens', 'viens', 'vient', 'venons', 'venez', 'viennent'] };
     var ppr = v.v === 'falloir' ? '' : f.ppr ? or(f.ppr, function (x) { return refl('il', x); }) : '';
     var imper = f.imper ? [['tu', 'toi'], ['nous', 'nous'], ['vous', 'vous']].filter(function (p) { return f.imper[p[0]]; }).map(function (p) { return [p[0], or(f.imper[p[0]], function (x) { return x + (rf ? '-' + p[1] : ''); })]; }) : [];
-    return [{ id: 'pres', name: 'Present', te: 'présent', rows: rows('pres') }, { id: 'pc', name: 'Perfect (did, have done' + (v.aux === 'ae' ? '; with an object it takes avoir' : '') + ')', te: 'passé composé', rows: pc }, { id: 'imp', name: 'Imperfect', te: 'imparfait', rows: rows('imp') }, { id: 'fut', name: 'Future', te: 'futur simple', rows: rows('fut') }, { id: 'cond', name: 'Conditional', te: 'conditionnel', rows: rows('cond') }, { id: 'subj', name: 'Present subjunctive', te: 'subjonctif présent', rows: rows('subj', true) }, { id: 'imper', name: 'Command', te: 'impératif', rows: imper },
-      { id: 'nonfinite', name: 'Other forms', te: 'formes non personnelles', rows: [['infinitive', f.inf || v.v], ['present participle (-ing)', ppr], ['past participle', f.pp]] }];
+    /* gerund and compound forms of the participle: ayant parlé, étant allé(e)(s), s’étant levé(e)(s); avoir parlé, être allé(e)(s) */
+    var pe = agr ? '(e)(s)' : '', ger = ppr && v.v !== 'falloir' ? 'en ' + ppr : '', cpt = '', pin = '';
+    if (f.pp) {
+      cpt = (be ? refl('il', 'étant') + ' ' + f.pp + pe : 'ayant ' + f.pp) + (v.aux === 'ae' ? ' (or ayant ' + f.pp + ')' : '');
+      pin = (be ? (rf ? 's’être' : 'être') + ' ' + f.pp + pe : 'avoir ' + f.pp) + (v.aux === 'ae' ? ' (or avoir ' + f.pp + ')' : '');
+    }
+    var nf = [['infinitive', f.inf || v.v], ['present participle (-ing)', ppr], ['gerund (by doing, while doing)', ger], ['past participle', f.pp], ['compound participle (having done)', cpt], ['past infinitive (to have done)', pin]].filter(function (r) { return r[1]; });
+    return [{ id: 'pres', name: 'Present', te: 'présent', rows: rows('pres') }, { id: 'pc', name: 'Perfect (did, have done' + (v.aux === 'ae' ? '; with an object it takes avoir' : '') + ')', te: 'passé composé', rows: pc }, { id: 'imp', name: 'Imperfect', te: 'imparfait', rows: rows('imp') },
+      { id: 'pqp', name: 'Pluperfect (had done)', te: 'plus-que-parfait', rows: comp('pqp') }, { id: 'fut', name: 'Future', te: 'futur simple', rows: rows('fut') }, { id: 'fa', name: 'Future perfect (will have done)', te: 'futur antérieur', rows: comp('fa') },
+      { id: 'cond', name: 'Conditional', te: 'conditionnel', rows: rows('cond') }, { id: 'cp', name: 'Past conditional (would have done)', te: 'conditionnel passé', rows: comp('cp') },
+      { id: 'subj', name: 'Present subjunctive', te: 'subjonctif présent', rows: rows('subj', true) }, { id: 'sp', name: 'Past subjunctive', te: 'subjonctif passé', rows: comp('sp', true) }, { id: 'imper', name: 'Command', te: 'impératif', rows: imper },
+      { id: 'fp', name: 'Near future (going to do)', te: 'futur proche', rows: near(NEAR.fp, false) }, { id: 'pr', name: 'Recent past (has just done)', te: 'passé récent', rows: near(NEAR.pr, true) },
+      { id: 'ps', name: 'Past historic, for reading only', te: 'passé simple', ro: true, rows: rows('ps') }, { id: 'si', name: 'Imperfect subjunctive, for reading only', te: 'imparfait du subjonctif', ro: true, rows: rows('si', true) },
+      { id: 'nonfinite', name: 'Other forms', te: 'formes non personnelles', rows: nf }];
   } }, code: 'fr', name: 'French', bcp: 'fr-FR', app: 'francais', appName: 'Couramment', glob: 'FR', text: window.FR,
   accents: ['à', 'â', 'ç', 'é', 'è', 'ê', 'ë', 'î', 'ï', 'ô', 'ù', 'û', 'œ', '«', '»'],
   wordRe: /[\p{L}\p{M}]+(?:-[\p{L}\p{M}]+)*/gu,
   /* English heads: can and must take no to */
   extra: function (idx) { idx.list.forEach(function (e) { if (e.verb) e.en = e.en.replace(/^to (can|must|may|shall)\b/, '$1'); }); },
-  path: function (p) { var t = { pres: 'present', imp: 'imperfect', fut: 'future', cond: 'conditional', subj: 'subjunctive', imper: 'command', pp: 'past participle' }; return (t[p[0]] || '') + (p[1] ? ', ' + p[1] : ''); },
+  path: function (p) { var t = { pres: 'present', imp: 'imperfect', fut: 'future', cond: 'conditional', subj: 'subjunctive', imper: 'command', pp: 'past participle', ps: 'past historic', si: 'imperfect subjunctive' }; return (t[p[0]] || '') + (p[1] ? ', ' + p[1] : ''); },
   info: function (h) { var w = h.e.word; return w && w.g ? (w.g === 'm' ? 'masculine' : w.g === 'f' ? 'feminine' : '') : h.e.verb ? 'verb' : ''; },
-  table: function (e, p) { var v = e.verb; if (!v || !v.f) return null; var t = p && v.f[p[0]] && typeof v.f[p[0]] === 'object' ? p[0] : 'pres', f = v.f[t]; if (!f) return null; return { head: [{ pres: 'Present', imp: 'Imperfect', fut: 'Future', cond: 'Conditional', subj: 'Subjunctive' }[t] || t, ''], rows: Object.keys(f).map(function (k) { return [k === 'il' ? 'il, elle, on' : k === 'ils' ? 'ils, elles' : k, String(f[k])]; }) }; },
+  table: function (e, p) { var v = e.verb; if (!v || !v.f) return null; var t = p && v.f[p[0]] && typeof v.f[p[0]] === 'object' ? p[0] : 'pres', f = v.f[t]; if (!f) return null; return { head: [{ pres: 'Present', imp: 'Imperfect', fut: 'Future', cond: 'Conditional', subj: 'Subjunctive', ps: 'Past historic', si: 'Imperfect subjunctive' }[t] || t, ''], rows: Object.keys(f).map(function (k) { return [k === 'il' ? 'il, elle, on' : k === 'ils' ? 'ils, elles' : k, String(f[k])]; }) }; },
   nearNote: 'Right, but look at the accents and hyphens',
   proofNote: 'gender and agreement, elision, du and au, verb endings, the perfect, negatives, accents, and some set phrases',
   proof: function (text, idx, h) {

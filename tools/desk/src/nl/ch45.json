@@ -1,0 +1,878 @@
+{
+ "id": "b1-17",
+ "band": "B1",
+ "n": 17,
+ "title": "Giving your opinion with reasons: a plan for the lane",
+ "goal": "Give and defend an opinion with reasons in speech and in a letter to the local paper, in long sentences with the verb in its place.",
+ "canDo": [
+  "Give an opinion, agree and disagree: Ik vind dat ..., Volgens mij ..., Ik ben het (niet) eens met ...",
+  "Give reasons in order and answer the other side: ten eerste, bovendien, aan de andere kant, daarom",
+  "Keep verb second and verb last right in long sentences",
+  "Write a letter to the local paper about a local issue"
+ ],
+ "lessons": [
+  {
+   "id": "b1-17-l1",
+   "title": "I think, in my view, I agree: giving an opinion",
+   "canDo": "Give an opinion, agree and disagree, and ask what someone else thinks.",
+   "intro": "Ways to give an opinion, to agree and disagree, and to ask what someone else thinks. After volgens mij and naar mijn mening the verb comes next; after ik vind dat and ik denk dat the verbs go to the end.",
+   "words": [
+    {"x": "de kwestie (kwesties)", "en": "issue, question"},
+    {"x": "de discussie (discussies)", "en": "discussion"},
+    {"x": "het standpunt", "en": "point of view, position"},
+    {"x": "de voorstander", "en": "supporter, person in favour"},
+    {"x": "de tegenstander", "en": "opponent"},
+    {"x": "de inspraak", "en": "say, public consultation"},
+    {"x": "de inspraakavond", "en": "public consultation evening"},
+    {"x": "de enquête (enquêtes)", "en": "survey"},
+    {"x": "stemmen", "en": "to vote"},
+    {"x": "de meerderheid", "en": "majority"},
+    {"x": "de minderheid", "en": "minority"},
+    {"x": "het belang", "en": "interest, importance"},
+    {"x": "terecht", "en": "justified, rightly"},
+    {"x": "onterecht", "en": "unjustified, wrongly"},
+    {"x": "de kritiek", "en": "criticism"},
+    {"x": "kritisch", "en": "critical"},
+    {"x": "neutraal (neutrale)", "en": "neutral"},
+    {"x": "afwegen (woog af, afgewogen)", "en": "to weigh up"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Giving an opinion"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Het lijkt me goed om ... te ...", "I think it would be good to ..."],
+     ["Ik denk dat ...", "I think (that) ..."],
+     ["Ik vind dat ...", "I think (that) ..., in my judgement ..."],
+     ["Volgens mij ...", "In my view ..."],
+     ["Naar mijn mening ...", "In my opinion ... (written)"],
+     ["Ik ben voor het plan.", "I'm for the plan."],
+     ["Ik ben tegen het plan.", "I'm against the plan."],
+     ["Ik ben ervoor. Ik ben ertegen.", "I'm for it. I'm against it."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "<b>vinden</b> is for a judgement, <b>denken</b> for what you believe is true: <i>Ik vind het plan goed.</i> <i>Ik denk dat het plan doorgaat.</i>"},
+    {"t": "h", "text": "Word order"},
+    {"t": "p", "html": "After <i>volgens mij</i> and <i>naar mijn mening</i> the verb comes next. After <i>ik vind dat</i> and <i>ik denk dat</i> the verbs go to the end."},
+    {"t": "ex", "items": [
+     {"x": "Volgens mij is het plan goed voor de buurt.", "en": "In my view the plan is good for the neighbourhood."},
+     {"x": "Naar mijn mening moet de straat autoluw worden.", "en": "In my opinion the street should have fewer cars."},
+     {"x": "Ik vind dat de gemeente beter moet luisteren.", "en": "I think the gemeente should listen better."},
+     {"x": "Ik denk dat de meeste bewoners ervoor zijn.", "en": "I think most residents are for it."}
+    ]},
+    {"t": "h", "text": "Agreeing and disagreeing"},
+    {"t": "list", "items": [
+     "<i>Ik ben het met u eens.</i>: I agree with you.",
+     "<i>Ik ben het niet met je eens.</i>: I don't agree with you.",
+     "<i>Daar ben ik het (niet) mee eens.</i>: I (don't) agree with that.",
+     "<i>Ik ben het er helemaal mee eens dat ...</i>: I completely agree that ...",
+     "<i>Ik ben het oneens met dit plan.</i>: I disagree with this plan.",
+     "<i>Dat klopt.</i>: That's right.",
+     "<i>Dat is waar, maar ...</i>: That's true, but ...",
+     "<i>Daar heeft u gelijk in.</i>: You're right about that.",
+     "<i>Dat vind ik niet.</i>: I don't think so."
+    ]},
+    {"t": "p", "html": "<i>het</i> always stays in <i>het eens zijn met</i> and <i>het oneens zijn met</i>. For a thing or an idea, use <i>ermee</i> or <i>daarmee</i>, split around the middle: <i>Daar ben ik het mee eens.</i>"},
+    {"t": "h", "text": "Asking"},
+    {"t": "list", "items": [
+     "<i>Wat vindt u ervan?</i>: What do you think of it?",
+     "<i>Bent u het daarmee eens?</i>: Do you agree with that?",
+     "<i>Hoe denkt u erover?</i>: What's your view on it?",
+     "<i>Ben jij voor of tegen?</i>: Are you for or against?"
+    ]},
+    {"t": "h", "text": "Weighing up, and disagreeing politely"},
+    {"t": "list", "items": [
+     "<i>Ik twijfel nog.</i>: I'm still not sure.",
+     "<i>Ik moet het nog afwegen.</i>: I still have to weigh it up.",
+     "<i>Het hangt ervan af.</i>: It depends.",
+     "<i>Ik begrijp uw punt, maar ik zie het anders.</i>: I see your point, but I see it differently.",
+     "<i>Met alle respect, ...</i>: With all due respect, ...",
+     "<i>De kritiek is terecht.</i>: The criticism is justified.",
+     "<i>De kritiek is onterecht.</i>: The criticism is unjustified."
+    ]},
+    {"t": "h", "text": "A consultation"},
+    {"t": "ex", "items": [
+     {"x": "De gemeente organiseert een inspraakavond.", "en": "The gemeente is holding a consultation evening."},
+     {"x": "Bewoners mogen hun mening geven.", "en": "Residents may give their opinion."},
+     {"x": "Er is ook een enquête.", "en": "There's a survey too."},
+     {"x": "De meerderheid is voor, een kleine minderheid is ertegen.", "en": "The majority is for it, a small minority is against it."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Volgens mij het plan is goed</i> is wrong: <i>Volgens mij is het plan goed.</i>"}
+   ],
+   "rules": [
+    "vinden for a judgement, denken for what you believe is true",
+    "Volgens mij, naar mijn mening: the verb comes next. Ik vind dat, ik denk dat: the verbs at the end",
+    "het eens zijn met: Ik ben het met u eens. Daar ben ik het mee eens",
+    "Ik ben ervoor = I'm for it. Ik ben ertegen = I'm against it",
+    "Ik denk het wel = I think so. Ik denk het niet = I don't think so"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Is Erik for or against the plan?", "x": "Erik is ervoor, want hij wil rust in de steeg.", "options": ["against", "for", "not sure yet"], "answer": 1, "why": "Ervoor = for it."},
+     {"q": "\"I agree with you\" (to a neighbour you say u to): which one?", "options": ["Ik ben eens met u.", "Ik ben met u het eens.", "Ik ben het met u eens."], "answer": 2, "why": "Het eens zijn met: het always stays."},
+     {"q": "Has the woman made up her mind?", "x": "Ik twijfel nog. Ik moet het nog afwegen.", "options": ["No, not yet.", "Yes, she's against it.", "Yes, she's for it."], "answer": 0, "why": "Ik twijfel nog = I'm still not sure."},
+     {"q": "At a meeting you don't agree with the speaker. What do you say?", "options": ["U heeft gelijk.", "Ik begrijp uw punt, maar ik zie het anders.", "Ik ben het met u eens."], "answer": 1, "why": "Ik zie het anders = I see it differently."},
+     {"q": "What does he think of the criticism?", "x": "De kritiek van de bewoners is terecht.", "options": ["It came too late.", "It's unfair.", "It's justified."], "answer": 2, "why": "Terecht = justified."},
+     {"q": "\"In my view the plan is good\": which one?", "options": ["Volgens mij is het plan goed.", "Volgens mij het plan is goed.", "Volgens mij het plan goed is."], "answer": 0, "why": "After volgens mij the verb comes next."},
+     {"q": "How many residents are against it?", "x": "De meerderheid is voor, maar een kleine minderheid is ertegen.", "options": ["most of them", "a few of them", "nobody"], "answer": 1, "why": "Een kleine minderheid = a small minority."},
+     {"q": "A friend asks: Komt Daan morgen ook? You believe he is. What do you say?", "options": ["Ik denk zo.", "Ik vind van wel.", "Ik denk het wel."], "answer": 2, "why": "Something you believe is true: denken. Ik denk het wel = I think so."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "Ik ben voor het plan, omdat ___. (de steeg, dan, veiliger, worden)", "x": "de steeg dan veiliger wordt", "en": "I'm for the plan because the lane will be safer then.", "why": "Verb last after omdat."},
+     {"q": "Ik ben ertegen, omdat ___. (ik, mijn auto, niet meer, voor de deur, kunnen, parkeren)", "x": "ik mijn auto niet meer voor de deur kan parkeren", "alts": ["ik mijn auto niet meer voor de deur parkeren kan"], "en": "I'm against it because I won't be able to park my car in front of my door any more.", "why": "Verb last after omdat, the modal first."},
+     {"q": "Volgens mij is het een goed plan, hoewel ___. (het, niet, voor iedereen, makkelijk, zijn)", "x": "het niet voor iedereen makkelijk is", "en": "In my view it's a good plan, although it isn't easy for everyone.", "why": "Verb last after hoewel."},
+     {"q": "Ik vind het jammer dat ___. (de gemeente, de bewoners, niet eerder, vragen)", "x": "de gemeente de bewoners niet eerder heeft gevraagd", "alts": ["de gemeente de bewoners niet eerder gevraagd heeft", "de gemeente de bewoners niet eerder vroeg"], "en": "I think it's a pity that the gemeente didn't ask the residents earlier.", "why": "Verb last after dat, here in the perfect."},
+     {"q": "Als ___, ben ik voor het plan. (bestelbussen, er, nog, kunnen, komen)", "x": "bestelbussen er nog kunnen komen", "alts": ["bestelbussen er nog komen kunnen"], "en": "If delivery vans can still get there, I'm for the plan.", "why": "Verb last after als; then the main clause starts with its verb: ben ik."},
+     {"q": "Ik ben het met u eens dat ___. (er, te veel, auto's, door de straat, rijden)", "x": "er te veel auto's door de straat rijden", "en": "I agree with you that too many cars drive through the street.", "why": "Verb last after dat, and er for an indefinite subject."},
+     {"q": "Wat vindt u ervan dat ___? (de gemeente, hier, bomen, willen, planten)", "x": "de gemeente hier bomen wil planten", "alts": ["de gemeente hier bomen planten wil"], "en": "What do you think of the gemeente wanting to plant trees here?", "why": "Verb last after dat, the modal first."},
+     {"q": "Terwijl ___, waren andere buren er meteen tegen. (Erik, voor het plan, zijn)", "x": "Erik voor het plan was", "en": "While Erik was for the plan, other neighbours were against it at once.", "why": "Terwijl for contrast, verb last, in the past."}
+    ]},
+    {"kind": "order", "title": "Put the words in order", "items": [
+     {"en": "In my view the lane will be safer.", "x": "Volgens mij wordt de steeg veiliger."},
+     {"en": "I don't agree with you.", "x": "Ik ben het niet met je eens."},
+     {"en": "I completely agree with that.", "x": "Daar ben ik het helemaal mee eens.", "alts": ["Ik ben het daar helemaal mee eens."]},
+     {"en": "What do you think of it? (formal)", "x": "Wat vindt u ervan?"},
+     {"en": "I think most residents are for it.", "x": "Ik denk dat de meeste bewoners ervoor zijn."},
+     {"en": "In my opinion the gemeente must listen better.", "x": "Naar mijn mening moet de gemeente beter luisteren."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "I'm for the plan.", "x": "Ik ben voor het plan.", "alts": ["Ik ben voor dat plan.", "Ik ben voor dit plan."], "why": "Voor zijn = to be for."},
+     {"en": "I agree with you. (to a friend)", "x": "Ik ben het met je eens.", "alts": ["Ik ben het met jou eens."], "why": "Het eens zijn met."},
+     {"en": "I'm still not sure.", "x": "Ik twijfel nog.", "alts": ["Ik weet het nog niet.", "Ik twijfel nog steeds."], "why": "Twijfelen = to be unsure."},
+     {"en": "That's true, but it's expensive.", "x": "Dat is waar, maar het is duur.", "alts": ["Dat klopt, maar het is duur.", "Dat is waar, maar het is wel duur.", "Dat klopt, maar het is wel duur."], "why": "Het is not dropped after maar."},
+     {"en": "What's your view on it? (formal)", "x": "Hoe denkt u erover?", "alts": ["Wat vindt u ervan?", "Hoe denkt u daarover?", "Wat vindt u daarvan?", "Wat is uw mening?", "Wat is uw standpunt?"], "why": "Hoe denkt u erover? = What's your view on it?"},
+     {"en": "The majority is against it.", "x": "De meerderheid is ertegen.", "alts": ["De meerderheid is daartegen.", "De meerderheid is tegen."], "why": "Ertegen = against it."},
+     {"en": "The criticism is justified.", "x": "De kritiek is terecht.", "why": "Terecht = justified."},
+     {"en": "It depends.", "x": "Het hangt ervan af.", "alts": ["Dat hangt ervan af.", "Het hangt er van af.", "Dat hangt er van af."], "why": "Afhangen van: het hangt ervan af."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a plan or a change in your town or street: what it is, whether you're for or against it, and why.", "checks": [
+      {"label": "Your opinion: ik vind, volgens mij, ik ben voor or tegen", "type": "regex", "pattern": "\\bvind\\b|volgens mij|naar mijn mening|\\bben (er)?voor\\b|\\bben (er)?tegen\\b|\\beens\\b|lijkt me|\\bdenk\\b"},
+      {"label": "A reason with omdat, want or daarom", "type": "regex", "pattern": "\\b(omdat|want|daarom|doordat)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "In mijn stad wil de gemeente het plein voor het station autovrij maken. Ik ben ervoor, want nu is het daar druk en gevaarlijk. Volgens mij gaan er dan ook meer mensen op het terras zitten. Mijn buurman is het niet met me eens, omdat hij er zijn auto parkeert."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-17-l2",
+   "title": "Firstly, on the other hand, therefore: reasons in order",
+   "canDo": "Give reasons in order, answer the other side, and keep every verb in its place in long sentences.",
+   "intro": "An argument in order: your view, your reasons, the other side, a proposal. After ten eerste, bovendien, aan de andere kant and daarom the verb comes next. Then a check list for long sentences.",
+   "words": [
+    {"x": "autoluw (autoluwe)", "en": "with little car traffic, low-traffic"},
+    {"x": "het bestemmingsverkeer", "en": "local access traffic"},
+    {"x": "de verkeersveiligheid", "en": "road safety"},
+    {"x": "de leefbaarheid", "en": "quality of life (in an area)"},
+    {"x": "de bereikbaarheid", "en": "accessibility, how easy a place is to reach"},
+    {"x": "parkeren", "en": "to park"},
+    {"x": "de parkeerplaats", "en": "parking space"},
+    {"x": "de fietsenstalling", "en": "bike park, bicycle shed"},
+    {"x": "de bestelbus (bestelbussen)", "en": "delivery van"},
+    {"x": "de stoep", "en": "pavement"},
+    {"x": "de paal (palen)", "en": "post, bollard"},
+    {"x": "de snelheid (snelheden)", "en": "speed"},
+    {"x": "de doorgang", "en": "passage, way through"},
+    {"x": "de boom (bomen)", "en": "tree"},
+    {"x": "de speeltuin", "en": "playground"},
+    {"x": "de omwonende (omwonenden)", "en": "local resident"},
+    {"x": "betrekken bij (betrok, betrokken)", "en": "to involve in"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "An argument in order"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Ten eerste ...", "Firstly ..."],
+     ["Ten tweede ...", "Secondly ..."],
+     ["Bovendien ...", "Moreover, what's more ..."],
+     ["Daarnaast ...", "Besides, in addition ..."],
+     ["Aan de andere kant ...", "On the other hand ..."],
+     ["Daarom ...", "That's why ..."],
+     ["Daarom stel ik voor om ... te ...", "That's why I propose to ..."],
+     ["Kortom, ...", "In short, ..."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "After <i>ten eerste, ten tweede, bovendien, daarnaast, aan de andere kant</i> and <i>daarom</i> the verb comes next, then the subject."},
+    {"t": "model", "title": "An argument", "html": "<i>Ik ben voor het plan. Ten eerste wordt de steeg veiliger voor kinderen. Bovendien is er minder lawaai. Aan de andere kant moeten bestelbussen er wel kunnen komen. Daarom stel ik voor dat ze tot elf uur mogen laden en lossen.</i>"},
+    {"t": "h", "text": "Long sentences, every verb in its place"},
+    {"t": "p", "html": "Check a long sentence clause by clause. In a subclause the verbs go to the end. When a subclause comes first, the main clause starts with its verb."},
+    {"t": "ex", "items": [
+     {"x": "Hoewel ik begrijp dat bewoners minder auto's willen, vind ik dat de werkplaats bereikbaar moet blijven.", "en": "Although I understand that residents want fewer cars, I think the workshop must stay easy to reach."},
+     {"x": "Als de steeg autoluw wordt, kunnen bestelbussen alleen 's ochtends laden en lossen.", "en": "If the lane gets fewer cars, delivery vans can only load and unload in the morning."},
+     {"x": "Ik ben ertegen, omdat de bewoners er niet genoeg bij betrokken zijn.", "en": "I'm against it because the residents haven't been involved enough."}
+    ]},
+    {"t": "h", "text": "Check list"},
+    {"t": "list", "items": [
+     "One finite verb in each clause, in the right person: <i>de bewoners willen</i>, <i>het plan wordt</i>",
+     "The verb second in a main clause, also after a clause or after <i>daarom, bovendien</i>",
+     "The verbs last in a subclause, a group in the order <i>moet blijven, is betrokken</i>",
+     "<i>er</i> with a new subject: <i>Er staan te veel auto's op de stoep.</i>",
+     "<i>het</i> not dropped: <i>maar het is duur</i>",
+     "t and d: <i>hij vindt, het wordt, ik vind</i>"
+    ]},
+    {"t": "h", "text": "Words for a street"},
+    {"t": "list", "items": [
+     "<i>autoluw</i>: with few cars, only residents and deliveries",
+     "<i>uitgezonderd bestemmingsverkeer</i>: except for access (on signs)",
+     "<i>laden en lossen</i>: loading and unloading",
+     "<i>de leefbaarheid</i>: how pleasant an area is to live in",
+     "<i>de bereikbaarheid</i>: how easy a place is to reach"
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Aan het begin van de steeg komen twee palen.", "en": "There will be two posts at the start of the lane."},
+     {"x": "Waar nu de auto's staan, komt een fietsenstalling.", "en": "Where the cars are now, there'll be a bike park."},
+     {"x": "De snelheid in de straat is veel te hoog.", "en": "The speed in the street is much too high."},
+     {"x": "De omwonenden zijn niet bij het plan betrokken.", "en": "The local residents haven't been involved in the plan."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ten eerste de steeg wordt veiliger</i> is wrong: <i>Ten eerste wordt de steeg veiliger.</i><br><i>omdat de bewoners zijn niet betrokken</i> is wrong: <i>omdat de bewoners niet betrokken zijn.</i><br><i>Op de andere kant</i> is wrong: <i>Aan de andere kant.</i>"}
+   ],
+   "rules": [
+    "Ten eerste, bovendien, daarnaast, aan de andere kant, daarom: the verb comes next",
+    "A subclause first, then the verb: Als de steeg autoluw wordt, kunnen bestelbussen ...",
+    "Verbs last in every subclause: omdat de bewoners niet betrokken zijn",
+    "aan de andere kant = on the other hand"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Why is the writer for the plan?", "x": "Ik ben voor het plan. Ten eerste wordt de steeg veiliger voor kinderen.", "options": ["There will be more parking.", "It will be safer for children.", "It will be cheaper."], "answer": 1, "why": "Veiliger voor kinderen = safer for children."},
+     {"q": "What may delivery vans do?", "x": "Als de steeg autoluw wordt, mogen bestelbussen tot elf uur laden en lossen.", "options": ["load and unload until eleven", "park all day", "never come in"], "answer": 0, "why": "Tot elf uur laden en lossen = load and unload until eleven."},
+     {"q": "\"On the other hand\": which one?", "options": ["Op de andere kant", "Aan de andere hand", "Aan de andere kant"], "answer": 2, "why": "Aan de andere kant = on the other hand."},
+     {"q": "Who may still drive in?", "x": "Uitgezonderd bestemmingsverkeer.", "options": ["nobody at all", "people who live or deliver there", "only buses"], "answer": 1, "why": "Bestemmingsverkeer = traffic for the street itself."},
+     {"q": "\"That's why I'm against it\": which one?", "options": ["Daarom ben ik ertegen.", "Daarom ik ben ertegen.", "Daarom ertegen ben ik."], "answer": 0, "why": "After daarom the verb comes next."},
+     {"q": "What will come where the cars are now?", "x": "Waar nu de auto's staan, komt een fietsenstalling.", "options": ["a playground", "a bench", "a bike park"], "answer": 2, "why": "De fietsenstalling = bike park."},
+     {"q": "What's the problem, in his view?", "x": "Volgens mij is de snelheid het probleem, niet het aantal auto's.", "options": ["the speed", "the number of cars", "the parking"], "answer": 0, "why": "De snelheid = the speed."},
+     {"q": "Is she for or against the plan?", "x": "Hoewel ik de buren begrijp, ben ik toch voor het plan.", "options": ["against", "for", "she doesn't say"], "answer": 1, "why": "Ben ik toch voor = I'm still for it."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word or words.", "items": [
+     {"q": "___ wordt de straat veiliger. Ten tweede is er minder lawaai.", "x": "Ten eerste", "en": "Firstly the street will be safer. Secondly there will be less noise.", "why": "Ten eerste comes before ten tweede."},
+     {"q": "Er komen meer bomen. ___ komt er een bankje.", "x": "Bovendien", "alts": ["Daarnaast", "Ook"], "en": "There'll be more trees. What's more, there'll be a bench.", "why": "Bovendien = what's more, with the verb next."},
+     {"q": "De steeg wordt rustiger. Aan de andere ___ moeten bestelbussen er wel kunnen komen.", "x": "kant", "en": "The lane will be quieter. On the other hand, vans must still be able to get there.", "why": "Aan de andere kant."},
+     {"q": "Er staan te veel auto's op de stoep. ___ ben ik voor het plan.", "x": "Daarom", "en": "There are too many cars on the pavement. That's why I'm for the plan.", "why": "Daarom = that's why, with the verb next."},
+     {"q": "Ik ben voor de palen, ___ ik begrijp de zorgen van de buren.", "x": "maar", "en": "I'm for the posts, but I understand the neighbours' worries.", "why": "After maar the order stays: ik begrijp."},
+     {"q": "___ ik begrijp dat u uw auto wilt parkeren, ben ik voor het plan.", "x": "Hoewel", "en": "Although I understand that you want to park your car, I'm for the plan.", "why": "Hoewel sends the verb to the end: begrijp ... wilt parkeren."},
+     {"q": "Volgens mij ___ het plan goed voor de buurt. (zijn)", "x": "is", "en": "In my view the plan is good for the neighbourhood.", "why": "After volgens mij the verb comes next."},
+     {"q": "Ik vind dat de gemeente de bewoners erbij moet ___. (betrekken)", "x": "betrekken", "en": "I think the gemeente should involve the residents.", "why": "After moet: the infinitive, at the end."}
+    ]},
+    {"kind": "fix", "title": "Find the mistake", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Ten eerste de steeg wordt veiliger voor kinderen.", "x": "Ten eerste wordt de steeg veiliger voor kinderen.", "en": "Firstly the lane will be safer for children.", "why": "After ten eerste the verb comes next."},
+     {"bad": "Bovendien er is dan minder lawaai.", "x": "Bovendien is er dan minder lawaai.", "en": "What's more, there'll be less noise then.", "why": "After bovendien the verb comes next."},
+     {"bad": "Ik ben tegen het plan, omdat ik heb geen garage.", "x": "Ik ben tegen het plan, omdat ik geen garage heb.", "en": "I'm against the plan because I don't have a garage.", "why": "Verb last after omdat."},
+     {"bad": "Op de andere kant hebben bestelbussen ruimte nodig.", "x": "Aan de andere kant hebben bestelbussen ruimte nodig.", "en": "On the other hand, delivery vans need space.", "why": "Aan de andere kant."},
+     {"bad": "Als de palen er staan, bestelbussen kunnen niet meer door.", "x": "Als de palen er staan, kunnen bestelbussen niet meer door.", "en": "When the posts are there, vans can't get through any more.", "why": "A subclause first, then the verb."},
+     {"bad": "Ik vind dat de gemeente moet de bewoners erbij betrekken.", "x": "Ik vind dat de gemeente de bewoners erbij moet betrekken.", "alts": ["Ik vind dat de gemeente de bewoners erbij betrekken moet."], "en": "I think the gemeente should involve the residents.", "why": "Verbs last after dat."},
+     {"bad": "Daarom ik stel voor om een fietsenstalling te maken.", "x": "Daarom stel ik voor om een fietsenstalling te maken.", "en": "That's why I propose to make a bike park.", "why": "After daarom the verb comes next."},
+     {"bad": "Hoewel het plan goed is, ik heb nog twee vragen.", "x": "Hoewel het plan goed is, heb ik nog twee vragen.", "en": "Although the plan is good, I still have two questions.", "why": "A subclause first, then the verb."},
+     {"bad": "De auto's rijdt te hard door de straat.", "x": "De auto's rijden te hard door de straat.", "en": "The cars drive too fast through the street.", "why": "De auto's: more than one, rijden."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "Firstly, the street will be safer.", "x": "Ten eerste wordt de straat veiliger.", "alts": ["Ten eerste wordt de straat dan veiliger.", "Ten eerste zal de straat veiliger worden.", "Ten eerste gaat de straat veiliger worden."], "why": "After ten eerste the verb comes next."},
+     {"en": "What's more, there will be less noise.", "x": "Bovendien is er dan minder lawaai.", "alts": ["Bovendien is er minder lawaai.", "Bovendien zal er minder lawaai zijn.", "Bovendien komt er minder lawaai."], "why": "Bovendien, then the verb."},
+     {"en": "On the other hand, I need my car.", "x": "Aan de andere kant heb ik mijn auto nodig.", "alts": ["Aan de andere kant heb ik m'n auto nodig."], "why": "Aan de andere kant, then the verb."},
+     {"en": "That's why I'm against the plan.", "x": "Daarom ben ik tegen het plan.", "alts": ["Daarom ben ik tegen dit plan.", "Daarom ben ik tegen dat plan."], "why": "Daarom, then the verb."},
+     {"en": "Where can I park my bike?", "x": "Waar kan ik mijn fiets parkeren?", "alts": ["Waar kan ik m'n fiets parkeren?", "Waar kan ik mijn fiets neerzetten?", "Waar kan ik m'n fiets neerzetten?", "Waar kan ik mijn fiets stallen?"], "why": "Parkeren is also used for bikes."},
+     {"en": "The children play in the playground.", "x": "De kinderen spelen in de speeltuin.", "why": "De speeltuin = playground."},
+     {"en": "The residents must be involved in the plan.", "x": "De bewoners moeten bij het plan worden betrokken.", "alts": ["De bewoners moeten bij het plan betrokken worden.", "De bewoners moeten worden betrokken bij het plan.", "De bewoners moeten betrokken worden bij het plan."], "why": "The passive with a modal: moeten worden betrokken."},
+     {"en": "There are too many cars on the pavement.", "x": "Er staan te veel auto's op de stoep.", "alts": ["Er staan veel te veel auto's op de stoep.", "Er zijn te veel auto's op de stoep."], "why": "Er with a new subject; cars staan."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Give your view on a plan for your town or street in four or five sentences: your view, two reasons with ten eerste and bovendien, and the other side with aan de andere kant.", "checks": [
+      {"label": "ten eerste", "type": "regex", "pattern": "ten eerste"},
+      {"label": "A second reason: bovendien, daarnaast, ten tweede", "type": "regex", "pattern": "bovendien|daarnaast|ten tweede"},
+      {"label": "The other side: aan de andere kant", "type": "regex", "pattern": "aan de andere kant|anderzijds|natuurlijk begrijp"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Ik ben tegen het plan om de markt naar de rand van de stad te verplaatsen. Ten eerste is de markt nu goed bereikbaar voor oudere mensen. Bovendien hebben de winkels in het centrum de markt nodig. Aan de andere kant begrijp ik dat de bewoners minder lawaai willen. Daarom stel ik voor om de markt in het centrum te houden, maar later te beginnen."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-17-l3",
+   "title": "A letter to the local paper",
+   "canDo": "Write a letter to the editor of the local paper: one point, with reasons, the other side and a proposal.",
+   "intro": "A letter to the editor (een ingezonden brief) makes one point, firmly and politely: what it's about, your view, your reasons, the other side, a proposal and a short conclusion.",
+   "words": [
+    {"x": "de ingezonden brief", "en": "letter to the editor"},
+    {"x": "pleiten voor", "en": "to argue for, to plead for"},
+    {"x": "zich uitspreken voor (sprak uit, uitgesproken)", "en": "to come out in favour of"},
+    {"x": "de middenweg", "en": "middle way"},
+    {"x": "het feit", "en": "fact"},
+    {"x": "de bewering", "en": "claim"},
+    {"x": "de werkelijkheid", "en": "reality"},
+    {"x": "de verbazing", "en": "surprise, astonishment"},
+    {"x": "verbazen", "en": "to surprise"},
+    {"x": "hopelijk", "en": "hopefully"},
+    {"x": "uiteraard", "en": "of course"},
+    {"x": "nogmaals", "en": "once again"},
+    {"x": "ondersteunen", "en": "to support"},
+    {"x": "de buurtgenoot (buurtgenoten)", "en": "neighbour, person from the area"},
+    {"x": "scherp", "en": "sharp"},
+    {"x": "de eerlijkheid", "en": "honesty"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "The parts of the letter"},
+    {"t": "table", "head": ["Part", "Dutch"], "rows": [
+     ["Greeting", "Geachte redactie,"],
+     ["What it's about", "In uw krant van 15 juni las ik over het plan om de steeg autoluw te maken."],
+     ["Why you write", "Als bewoner wil ik daarop reageren."],
+     ["Your view", "Ik ben voor het plan, maar ..."],
+     ["Your reasons", "Ten eerste ... Bovendien ..."],
+     ["The other side", "Natuurlijk begrijp ik dat ... Toch ..."],
+     ["A proposal", "Ik stel voor dat ... Een middenweg zou zijn om ..."],
+     ["Conclusion", "Kortom, ... Ik hoop dat de gemeente ..."],
+     ["Closing", "Met vriendelijke groet, your name, your street or town"]
+    ], "targetCols": [1]},
+    {"t": "p", "html": "A paper prints the place under the name. Keep the tone firm and polite: no particles such as <i>hoor</i> or <i>gewoon</i>, no exclamation marks. <i>Uiteraard</i>, <i>hopelijk</i> and <i>nogmaals</i> are fine."},
+    {"t": "h", "text": "Facts and opinions"},
+    {"t": "list", "items": [
+     "<i>Het is een feit dat ...</i>: It's a fact that ...",
+     "<i>Ik heb de indruk dat ...</i>: I have the impression that ...",
+     "<i>In werkelijkheid ...</i>: In reality ...",
+     "<i>Tot mijn verbazing ...</i>: To my surprise ...",
+     "<i>Dat is een bewering, geen feit.</i>: That's a claim, not a fact."
+    ]},
+    {"t": "h", "text": "More letter phrases"},
+    {"t": "list", "items": [
+     "<i>Ik pleit voor een middenweg.</i>: I'm arguing for a middle way.",
+     "<i>De buurt heeft zich uitgesproken voor het plan.</i>: The neighbourhood has come out in favour of the plan.",
+     "<i>Ik wil nogmaals zeggen dat ...</i>: I'd like to say once again that ...",
+     "<i>Deze brief wordt ondersteund door ...</i>: This letter is supported by ..."
+    ]},
+    {"t": "model", "title": "A letter to the paper", "html": "<i>Geachte redactie,<br><br>In uw krant van vorige week las ik dat de gemeente de speeltuin in het park wil sluiten. Als moeder van twee kinderen wil ik daarop reageren.<br><br>Ik ben tegen dit plan. Ten eerste is het de enige speeltuin in de wijk. Bovendien spelen er elke middag veel kinderen. Natuurlijk begrijp ik dat de speeltuin oud is. Toch is sluiten niet de oplossing.<br><br>Ik stel voor dat de gemeente de speeltuin samen met de buurt opknapt. Veel buurtgenoten willen daarbij helpen.<br><br>Met vriendelijke groet,<br>Sandra Kok, Deventer</i>"},
+    {"t": "ex", "items": [
+     {"x": "In werkelijkheid rijden er maar weinig auto's door de steeg.", "en": "In reality only a few cars drive through the lane."},
+     {"x": "Tot mijn verbazing stond er niets over de bestelbussen in het plan.", "en": "To my surprise there was nothing about delivery vans in the plan."},
+     {"x": "Het verbaast me dat niemand de winkeliers heeft gevraagd.", "en": "It surprises me that nobody asked the shopkeepers."},
+     {"x": "Uiteraard ben ik ook voor een veilige straat.", "en": "Of course I'm for a safe street too."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik reageer naar uw artikel</i> is wrong: <i>Ik reageer op uw artikel.</i><br><i>In de werkelijkheid</i> is wrong for in reality: <i>in werkelijkheid</i>."}
+   ],
+   "rules": [
+    "Geachte redactie, ... Met vriendelijke groet, your name and place",
+    "One point: what it's about, your view, reasons, the other side, a proposal, a conclusion",
+    "reageren op: Ik wil op uw artikel reageren",
+    "A fact: Het is een feit dat ... An opinion: Ik heb de indruk dat ...",
+    "in werkelijkheid = in reality; tot mijn verbazing = to my surprise"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Who is the letter to?", "x": "Geachte redactie,", "options": ["a neighbour", "the paper", "the gemeente"], "answer": 1, "why": "De redactie = the editors of a paper."},
+     {"q": "What does the writer say?", "x": "In werkelijkheid rijden er maar weinig auto's door de straat.", "options": ["Only a few cars use the street.", "Too many cars use the street.", "No cars may use the street."], "answer": 0, "why": "Maar weinig = only a few."},
+     {"q": "You end a letter to the paper. What do you write?", "options": ["Groetjes,", "Doei,", "Met vriendelijke groet,"], "answer": 2, "why": "A formal letter ends with Met vriendelijke groet."},
+     {"q": "Is the writer sure that the neighbourhood is against it?", "x": "Ik heb de indruk dat de buurt ertegen is.", "options": ["Yes, it's a fact.", "No, it's an impression.", "She doesn't say."], "answer": 1, "why": "De indruk = the impression."},
+     {"q": "What surprised the writer?", "x": "Tot mijn verbazing stond er niets over fietsers in het plan.", "options": ["There was nothing about cyclists.", "The plan was very long.", "Cyclists were against it."], "answer": 0, "why": "Tot mijn verbazing = to my surprise."},
+     {"q": "\"I'd like to respond to your article\": which one?", "options": ["Ik wil graag naar uw artikel reageren.", "Ik wil graag uw artikel reageren.", "Ik wil graag op uw artikel reageren."], "answer": 2, "why": "Reageren op."},
+     {"q": "What did the neighbourhood do?", "x": "De buurt heeft zich uitgesproken voor het plan.", "options": ["It came out against the plan.", "It came out in favour of the plan.", "It hasn't decided yet."], "answer": 1, "why": "Zich uitspreken voor = to come out in favour of."},
+     {"q": "How many people support the letter?", "x": "Twintig buurtgenoten ondersteunen deze brief.", "options": ["twenty", "twelve", "two"], "answer": 0, "why": "Twintig = twenty."}
+    ]},
+    {"kind": "gap", "title": "Letter phrases", "help": "Fill in the missing word.", "items": [
+     {"q": "___ redactie,", "x": "Geachte", "en": "Dear Editor,", "why": "A formal letter: Geachte."},
+     {"q": "Ik wil graag ___ uw artikel reageren.", "x": "op", "en": "I'd like to respond to your article.", "why": "Reageren op."},
+     {"q": "___ werkelijkheid rijden er weinig auto's door de steeg.", "x": "In", "en": "In reality few cars drive through the lane.", "why": "In werkelijkheid, without de."},
+     {"q": "Tot mijn ___ stond er niets over de bestelbussen in het plan.", "x": "verbazing", "en": "To my surprise there was nothing about the vans in the plan.", "why": "Tot mijn verbazing = to my surprise."},
+     {"q": "Ik pleit ___ een middenweg.", "x": "voor", "en": "I'm arguing for a middle way.", "why": "Pleiten voor."},
+     {"q": "Het is een ___ dat de straat te smal is.", "x": "feit", "en": "It's a fact that the street is too narrow.", "why": "Het feit = fact."},
+     {"q": "Deze brief wordt ___ door tien bewoners. (ondersteunen)", "x": "ondersteund", "en": "This letter is supported by ten residents.", "why": "The participle of ondersteunen ends in d."},
+     {"q": "Met vriendelijke ___,", "x": "groet", "en": "Kind regards,", "why": "Met vriendelijke groet."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "help": "Write it in Dutch. Say u to the paper.", "items": [
+     {"en": "I read about the plan in your paper.", "x": "Ik las in uw krant over het plan.", "alts": ["In uw krant las ik over het plan.", "Ik las over het plan in uw krant.", "Ik heb in uw krant over het plan gelezen.", "In uw krant heb ik over het plan gelezen.", "Ik heb over het plan in uw krant gelezen."], "why": "Uw krant: say u to the paper."},
+     {"en": "As a resident I'd like to respond to it.", "x": "Als bewoner wil ik daarop reageren.", "alts": ["Als bewoner wil ik erop reageren.", "Als bewoner wil ik daar graag op reageren.", "Als bewoner wil ik er graag op reageren.", "Als bewoner wil ik graag daarop reageren.", "Als bewoner wil ik graag erop reageren.", "Als bewoner zou ik daarop willen reageren.", "Als bewoner zou ik erop willen reageren."], "why": "Reageren op: daarop or erop."},
+     {"en": "Of course I understand that people want to park.", "x": "Natuurlijk begrijp ik dat mensen willen parkeren.", "alts": ["Uiteraard begrijp ik dat mensen willen parkeren.", "Natuurlijk begrijp ik dat mensen parkeren willen.", "Uiteraard begrijp ik dat mensen parkeren willen.", "Natuurlijk begrijp ik dat de mensen willen parkeren.", "Uiteraard begrijp ik dat de mensen willen parkeren."], "why": "Natuurlijk first, then the verb; verbs last after dat."},
+     {"en": "It's a fact that the street is too narrow.", "x": "Het is een feit dat de straat te smal is.", "why": "Verb last after dat."},
+     {"en": "To my surprise, nobody asked the residents.", "x": "Tot mijn verbazing heeft niemand de bewoners gevraagd.", "alts": ["Tot mijn verbazing vroeg niemand de bewoners.", "Tot mijn verbazing heeft niemand het de bewoners gevraagd.", "Tot mijn verbazing heeft niemand het aan de bewoners gevraagd.", "Tot mijn verbazing vroeg niemand het aan de bewoners.", "Tot mijn verbazing heeft niemand de bewoners iets gevraagd."], "why": "Tot mijn verbazing first, then the verb."},
+     {"en": "Hopefully the gemeente will listen.", "x": "Hopelijk luistert de gemeente.", "alts": ["Hopelijk gaat de gemeente luisteren.", "Hopelijk zal de gemeente luisteren.", "Hopelijk luistert de gemeente wel."], "why": "Hopelijk first, then the verb."},
+     {"en": "I'm arguing for a middle way.", "x": "Ik pleit voor een middenweg.", "why": "Pleiten voor."},
+     {"en": "This letter has been signed by ten residents.", "x": "Deze brief is ondertekend door tien bewoners.", "alts": ["Deze brief is door tien bewoners ondertekend.", "Deze brief werd ondertekend door tien bewoners.", "Deze brief werd door tien bewoners ondertekend.", "Deze brief is getekend door tien bewoners.", "Deze brief is door tien bewoners getekend."], "why": "The passive in the perfect: is ondertekend, without geworden."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Ik heb een gebrokene pols.", "x": "Ik heb een gebroken pols.", "en": "I have a broken wrist.", "why": "A participle in -en takes no extra -e."},
+     {"bad": "We hebben een geverfd kast gekocht.", "x": "We hebben een geverfde kast gekocht.", "alts": ["Wij hebben een geverfde kast gekocht."], "en": "We've bought a painted cupboard.", "why": "Een kast is a de-word: geverfde."},
+     {"bad": "Na het eten ik ga altijd een rondje lopen.", "x": "Na het eten ga ik altijd een rondje lopen.", "en": "After the meal I always go for a little walk.", "why": "Na het eten first, then the verb."},
+     {"bad": "Zulke ongelukken voorkomen vaak in deze straat.", "x": "Zulke ongelukken komen vaak voor in deze straat.", "alts": ["Zulke ongelukken komen in deze straat vaak voor."], "en": "Accidents like that often happen in this street.", "why": "To happen is vóórkomen, which splits: komen voor."},
+     {"bad": "De palen hebben veel ongelukken voorgekomen.", "x": "De palen hebben veel ongelukken voorkomen.", "en": "The posts have prevented a lot of accidents.", "why": "To prevent is voorkómen: no ge-."},
+     {"bad": "Ik heb het formulier gedownloaden.", "x": "Ik heb het formulier gedownload.", "en": "I've downloaded the form.", "why": "Downloaden is regular: gedownload."},
+     {"bad": "Hij heeft de brief geondertekend.", "x": "Hij heeft de brief ondertekend.", "en": "He has signed the letter.", "why": "Ondertekenen never splits and has no ge-."},
+     {"bad": "Erik opbelde gisteren de gemeente.", "x": "Erik belde gisteren de gemeente op.", "alts": ["Erik belde de gemeente gisteren op."], "en": "Erik rang the gemeente yesterday.", "why": "In a main clause opbellen splits: belde ... op."},
+     {"bad": "De app wordt elke maand geupdate.", "x": "De app wordt elke maand geüpdatet.", "en": "The app is updated every month.", "why": "Updaten: geüpdatet, with a trema and a t."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write the first three sentences of a letter to your local paper: the greeting, what you read about, and your view.", "checks": [
+      {"label": "Geachte redactie", "type": "regex", "pattern": "geachte redactie"},
+      {"label": "What you read: las, gelezen, artikel", "type": "regex", "pattern": "\\blas\\b|gelezen|artikel|krant"},
+      {"label": "Your view: ik ben voor, ik ben tegen, ik vind", "type": "regex", "pattern": "\\bben (er)?voor\\b|\\bben (er)?tegen\\b|\\bvind\\b|volgens mij|naar mijn mening|\\beens\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Geachte redactie, in uw krant van vorige week las ik dat de bibliotheek in ons dorp gaat sluiten. Als lezer en als moeder wil ik daarop reageren. Ik ben tegen dit plan, want de bibliotheek is de enige plek in het dorp waar jong en oud elkaar ontmoeten."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-17-story",
+   "title": "Posts in the lane",
+   "band": "B1",
+   "recap": "After the high water in January, Clare and Joost moved Werkplaats Vos into the old garage on the lane behind Willemien's house. Willemien broke her wrist on the ice; the plaster is off, and with Sanne the physiotherapist she trains her wrist and her legs. Lida has been staying with her sister since the spring. The gemeente granted the permit, with the quiet hours that Clare had offered Erik Bosman, the cellist on the lane. Noor's article in the local paper hurt Erik, but he brought his late wife's music stand to the garage, Clare and Mila mended it, and he said: zeg maar Erik. He did not object to the permit. Clare and Daan see a lot of each other. At the garage door Erik asked whether Clare had seen the gemeente's new plan for the lane.",
+   "cast": [["Clare", "a furniture maker from Cork, runs Werkplaats Vos with Joost"], ["Joost", "runs the workshop with Clare"], ["Willemien", "72, owns the narrow house in the Appelstraat"], ["Lida", "69, her sister from Terschelling, staying with her"], ["Erik Bosman", "63, a retired civil servant on the lane, plays the cello"]],
+   "paras": [
+    [
+     {"x": "Half juni lag er in elke brievenbus van de Appelstraat en de steeg een brief van de gemeente.", "en": "In mid June there was a letter from the gemeente in every letterbox in the Appelstraat and the lane."},
+     {"x": "De gemeente wilde de straat en de steeg autoluw maken.", "en": "The gemeente wanted to make the street and the lane low-traffic."},
+     {"x": "Aan beide kanten zouden palen komen, en alleen bewoners en bestemmingsverkeer mochten er dan nog in.", "en": "There would be posts at both ends, and then only residents and access traffic would be allowed in."},
+     {"x": "Op de plek van de parkeerplaatsen zouden bomen en een bankje komen.", "en": "Where the parking spaces were there would be trees and a bench."},
+     {"x": "Op dinsdag 22 juni was er een inspraakavond in het buurthuis.", "en": "On Tuesday 22 June there was a consultation evening at the community centre."}
+    ],
+    [
+     {"x": "De steeg koos meteen partij.", "en": "The lane took sides at once."},
+     {"x": "Erik was ervoor, vanwege de rust.", "en": "Erik was for it, because of the quiet."},
+     {"x": "Geen auto's meer met een draaiende motor voor mijn raam. Daar wacht ik al jaren op.", "en": "No more cars with the engine running outside my window. I've been waiting for that for years.", "s": "Erik"},
+     {"x": "Lida was er ook voor, vanwege de kinderen en de oudere mensen die elke dag door de steeg liepen.", "en": "Lida was for it too, because of the children and the older people who walked through the lane every day."},
+     {"x": "Ik loop hier elke ochtend mijn rondje. Ik heb geen zin om steeds opzij te springen.", "en": "I do my little walk here every morning. I don't feel like jumping out of the way all the time.", "s": "Lida"},
+     {"x": "De vrouw van nummer 8 was ertegen.", "en": "The woman from number 8 was against it."},
+     {"x": "Ze parkeerde haar auto al jaren in de Appelstraat, vlak bij de steeg, en ze vroeg aan iedereen waar ze straks met haar boodschappen naartoe moest.", "en": "She had parked her car in the Appelstraat, close to the lane, for years, and she asked everyone where she was supposed to go with her shopping."},
+     {"x": "En Joost maakte zich zorgen over het hout.", "en": "And Joost was worried about the wood."},
+     {"x": "Elke week brengt een bestelbus ons hout uit Zwolle. Als die bus de steeg niet meer in mag, sjouwen wij straks elke plank honderd meter.", "en": "Every week a van brings our wood from Zwolle. If that van can't come into the lane any more, we'll be lugging every plank a hundred metres.", "s": "Joost"}
+    ],
+    [
+     {"x": "Clare lag er een nacht wakker van.", "en": "Clare lay awake over it for a night."},
+     {"x": "Ze begreep Erik, en ze begreep Joost.", "en": "She understood Erik, and she understood Joost."},
+     {"x": "De volgende avond schreef ze aan de keukentafel een brief aan de krant.", "en": "The next evening she wrote a letter to the paper at the kitchen table."},
+     {"x": "Ze stelde een middenweg voor: palen, ja, maar laden en lossen tot elf uur 's ochtends, en een fietsenstalling op de plek van de parkeerplaatsen.", "en": "She proposed a middle way: posts, yes, but loading and unloading until eleven in the morning, and a bike park where the parking spaces were."},
+     {"x": "Voordat ze de brief verstuurde, liep ze ermee naar Erik.", "en": "Before she sent the letter, she took it round to Erik."},
+     {"x": "Erik las hem twee keer, met zijn bril op het puntje van zijn neus.", "en": "Erik read it twice, with his glasses on the tip of his nose."},
+     {"x": "Toen pakte hij een potlood en zette één komma op een andere plek.", "en": "Then he took a pencil and moved one comma."},
+     {"x": "Zo. Verder zou ik niets veranderen. Mag ik hem ook ondertekenen?", "en": "There. Apart from that I wouldn't change anything. May I sign it too?", "s": "Erik"},
+     {"x": "Jij? Maar jij bent toch voor het plan?", "en": "You? But you're for the plan, aren't you?", "s": "Clare"},
+     {"x": "Ik ben voor rust. Ik ben niet tegen hout.", "en": "I'm for quiet. I'm not against wood.", "s": "Erik"},
+     {"x": "Negen andere buren ondertekenden hem ook, en een paar dagen later stond de brief in de krant, met elf namen eronder.", "en": "Nine other neighbours signed it too, and a few days later the letter was in the paper, with eleven names under it."}
+    ],
+    [
+     {"x": "Op de inspraakavond was het buurthuis vol.", "en": "On the evening of the consultation the community centre was full."},
+     {"x": "Een medewerker van de gemeente liet tekeningen van de nieuwe straat zien, met bomen, een bankje en palen.", "en": "A gemeente employee showed drawings of the new street, with trees, a bench and posts."},
+     {"x": "Daarna mocht iedereen zijn mening geven.", "en": "Then everyone could give their opinion."},
+     {"x": "De vrouw van nummer 8 sprak over haar auto, Lida over de kinderen en Joost over de bestelbus met hout.", "en": "The woman from number 8 talked about her car, Lida about the children and Joost about the van with the wood."},
+     {"x": "Toen stond achterin een man op.", "en": "Then a man at the back stood up."},
+     {"x": "Hij zei, niet onvriendelijk, dat mevrouw Bos toch binnenkort zou verhuizen.", "en": "He said, not unkindly, that Mrs Bos would be moving soon anyway."},
+     {"x": "Dan was het probleem van de bestelbus vanzelf opgelost.", "en": "Then the problem of the van would solve itself."},
+     {"x": "Het werd stil in de zaal.", "en": "The hall went quiet."}
+    ],
+    [
+     {"x": "Willemien stond langzaam op en hield zich vast aan de stoel voor haar.", "en": "Willemien stood up slowly and held on to the chair in front of her."},
+     {"x": "Ik ga niet verhuizen. Mijn benen zijn sterker dan in januari. Vraag het maar aan mijn fysiotherapeut.", "en": "I'm not moving. My legs are stronger than in January. Just ask my physiotherapist.", "s": "Willemien"},
+     {"x": "Mijn huis is vol werk en mensen. En ik ben van het geluid van een zaag gaan houden.", "en": "My house is full of work and people. And I've grown fond of the sound of a saw.", "s": "Willemien"},
+     {"x": "Ik blijf.", "en": "I'm staying.", "s": "Willemien"},
+     {"x": "Lida, die naast haar zat, was de eerste die klapte.", "en": "Lida, who was sitting beside her, was the first to clap."},
+     {"x": "Daarna klapte bijna de hele zaal.", "en": "Then almost the whole hall clapped."}
+    ]
+   ],
+   "gloss": [
+    {"x": "half juni", "en": "in mid June"},
+    {"x": "partij kiezen (koos partij)", "en": "to take sides"},
+    {"x": "met een draaiende motor", "en": "with the engine running"},
+    {"x": "opzij springen", "en": "to jump out of the way"},
+    {"x": "vlak bij", "en": "close to"},
+    {"x": "zich zorgen maken over", "en": "to worry about"},
+    {"x": "sjouwen", "en": "to lug, to carry (something heavy)"},
+    {"x": "ergens wakker van liggen (lag er wakker van)", "en": "to lie awake over something"},
+    {"x": "laden en lossen", "en": "loading and unloading"},
+    {"x": "het puntje van zijn neus", "en": "the tip of his nose"},
+    {"x": "het potlood", "en": "pencil"},
+    {"x": "de komma (komma's)", "en": "comma"},
+    {"x": "eronder", "en": "under it"},
+    {"x": "de tekening (tekeningen)", "en": "drawing"},
+    {"x": "achterin", "en": "at the back"},
+    {"x": "de medewerker", "en": "employee, member of staff"},
+    {"x": "onvriendelijk", "en": "unkind, unfriendly"},
+    {"x": "verhuizen", "en": "to move (house)"},
+    {"x": "vanzelf opgelost zijn", "en": "to be solved by itself"},
+    {"x": "de zaal", "en": "hall, room"},
+    {"x": "zich vasthouden aan (hield zich vast)", "en": "to hold on to"},
+    {"x": "gaan houden van (ben gaan houden van)", "en": "to grow fond of"},
+    {"x": "klappen", "en": "to clap"}
+   ],
+   "questions": [
+    {"q": "Wat wil de gemeente met de straat en de steeg doen?", "en": "What does the gemeente want to do with the street and the lane?", "options": ["Ze breder maken.", "Er meer parkeerplaatsen maken.", "Ze autoluw maken."], "optionsEn": ["Make them wider.", "Make more parking spaces there.", "Make them low-traffic."], "answer": 2},
+    {"q": "Waarom is Erik voor het plan?", "en": "Why is Erik for the plan?", "options": ["vanwege de kinderen", "vanwege de rust", "vanwege de bomen"], "optionsEn": ["because of the children", "because of the quiet", "because of the trees"], "answer": 1},
+    {"q": "Wat vroeg de vrouw van nummer 8 aan iedereen?", "en": "What did the woman from number 8 ask everyone?", "options": ["wanneer de inspraakavond was", "waar ze straks met haar boodschappen naartoe moest", "wie de brief had geschreven"], "optionsEn": ["when the consultation evening was", "where she was supposed to go with her shopping", "who had written the letter"], "answer": 1},
+    {"q": "Wat brengt de bestelbus elke week?", "en": "What does the van bring every week?", "accept": ["hout", "het hout", "hout uit Zwolle", "het hout uit Zwolle", "planken", "hout voor de werkplaats"]},
+    {"q": "Wat deed Erik met de brief van Clare?", "en": "What did Erik do with Clare's letter?", "options": ["Hij veranderde één komma en wilde hem ook ondertekenen.", "Hij gooide hem weg.", "Hij schreef een nieuwe brief."], "optionsEn": ["He changed one comma and wanted to sign it too.", "He threw it away.", "He wrote a new letter."], "answer": 0},
+    {"q": "Hoeveel namen stonden er onder de brief in de krant?", "en": "How many names were under the letter in the paper?", "options": ["negen", "tien", "elf"], "optionsEn": ["nine", "ten", "eleven"], "answer": 2},
+    {"q": "Wat zei de man achterin de zaal over mevrouw Bos?", "en": "What did the man at the back of the hall say about Mrs Bos?", "options": ["dat ze tegen het plan was", "dat ze ziek was", "dat ze binnenkort zou verhuizen"], "optionsEn": ["that she was against the plan", "that she was ill", "that she would be moving soon"], "answer": 2},
+    {"q": "Klopt het dat Lida als eerste klapte?", "en": "Is it true that Lida was the first to clap?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 0}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-17-t1",
+   "title": "A plan for the Appelstraat",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Aan de bewoners van de Appelstraat en de steeg achter de Appelstraat", "en": "To the residents of the Appelstraat and the lane behind the Appelstraat"},
+     {"x": "Onderwerp: plan voor een autoluwe Appelstraat", "en": "Subject: plan for a low-traffic Appelstraat"}
+    ],
+    [
+     {"x": "In de Appelstraat wordt vaak te hard gereden, en er staan regelmatig auto's op de stoep.", "en": "In the Appelstraat people often drive too fast, and there are often cars on the pavement."},
+     {"x": "Daardoor is de straat niet veilig voor kinderen en oudere bewoners.", "en": "Because of this the street isn't safe for children and older residents."},
+     {"x": "Daarom wil de gemeente de straat en de steeg autoluw maken.", "en": "That's why the gemeente wants to make the street and the lane low-traffic."}
+    ],
+    [
+     {"x": "Wat verandert er?", "en": "What will change?"},
+     {"x": "Aan het begin van de Appelstraat en aan het eind van de steeg worden palen geplaatst.", "en": "Posts will be put up at the start of the Appelstraat and at the end of the lane."},
+     {"x": "Alleen bewoners, hulpdiensten en bestemmingsverkeer hebben dan nog toegang.", "en": "Then only residents, the emergency services and access traffic can get in."},
+     {"x": "De parkeerplaatsen in de Appelstraat verdwijnen. Daarvoor in de plaats komen vier bomen en een bankje.", "en": "The parking spaces in the Appelstraat will go. In their place there will be four trees and a bench."},
+     {"x": "Bewoners kunnen hun auto parkeren op het parkeerterrein aan de IJssel, op vijf minuten lopen.", "en": "Residents can park their cars in the car park by the IJssel, five minutes' walk away."}
+    ],
+    [
+     {"x": "Inspraakavond", "en": "Consultation evening"},
+     {"x": "Wilt u meer weten, of wilt u uw mening geven?", "en": "Would you like to know more, or would you like to give your opinion?"},
+     {"x": "Kom dan naar de inspraakavond op dinsdag 22 juni, van 19.30 tot 21.30 uur, in het buurthuis.", "en": "Then come to the consultation evening on Tuesday 22 June, from 19.30 to 21.30, at the community centre."},
+     {"x": "U hoeft zich niet aan te melden.", "en": "You don't need to register."}
+    ],
+    [
+     {"x": "Enquête", "en": "Survey"},
+     {"x": "Uw mening telt. Vul de enquête in op papier of online, uiterlijk 25 juni.", "en": "Your opinion counts. Fill in the survey on paper or online, by 25 June at the latest."},
+     {"x": "Vraag 1: Bent u voor of tegen een autoluwe Appelstraat?", "en": "Question 1: Are you for or against a low-traffic Appelstraat?"},
+     {"x": "Vraag 2: Waarom?", "en": "Question 2: Why?"},
+     {"x": "Vraag 3: Heeft u een auto, een bestelbus of geen van beide?", "en": "Question 3: Do you have a car, a delivery van or neither?"},
+     {"x": "Vraag 4: Wat wilt u op de plek van de parkeerplaatsen: bomen, een bankje, een speeltuin of iets anders?", "en": "Question 4: What would you like where the parking spaces are: trees, a bench, a playground or something else?"},
+     {"x": "Met vriendelijke groet, afdeling Verkeer, gemeente Deventer", "en": "Kind regards, Traffic Department, Deventer council"}
+    ]
+   ],
+   "gloss": [
+    {"x": "er wordt te hard gereden", "en": "people drive too fast"},
+    {"x": "regelmatig", "en": "regularly, often"},
+    {"x": "de hulpdiensten", "en": "the emergency services"},
+    {"x": "daarvoor in de plaats", "en": "in their place"},
+    {"x": "het parkeerterrein", "en": "car park"},
+    {"x": "op vijf minuten lopen", "en": "five minutes' walk away"},
+    {"x": "tellen", "en": "to count"},
+    {"x": "geen van beide", "en": "neither"}
+   ],
+   "questions": [
+    {"q": "Waarom wil de gemeente de straat autoluw maken?", "en": "Why does the gemeente want to make the street low-traffic?", "options": ["Er wonen te veel mensen.", "De straat is niet veilig.", "De bomen zijn oud."], "optionsEn": ["Too many people live there.", "The street isn't safe.", "The trees are old."], "answer": 1},
+    {"q": "Wie hebben er straks nog toegang?", "en": "Who will still be able to get in?", "options": ["iedereen tot elf uur", "alleen fietsers", "bewoners, hulpdiensten en bestemmingsverkeer"], "optionsEn": ["everyone until eleven", "only cyclists", "residents, the emergency services and access traffic"], "answer": 2},
+    {"q": "Waar kunnen de bewoners straks hun auto parkeren?", "en": "Where will the residents be able to park their cars?", "accept": ["op het parkeerterrein aan de IJssel", "het parkeerterrein aan de IJssel", "aan de IJssel", "bij de IJssel", "op het parkeerterrein bij de IJssel", "op het parkeerterrein", "het parkeerterrein", "bij het water", "aan het water"]},
+    {"q": "Hoeveel bomen komen er in de Appelstraat?", "en": "How many trees will there be in the Appelstraat?", "options": ["twee", "vier", "tien"], "optionsEn": ["two", "four", "ten"], "answer": 1},
+    {"q": "Klopt het dat u zich moet aanmelden voor de inspraakavond?", "en": "Is it true that you have to register for the consultation evening?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 1},
+    {"q": "Tot wanneer kunt u de enquête invullen?", "en": "Until when can you fill in the survey?", "options": ["tot 25 juni", "tot 22 juni", "tot half juli"], "optionsEn": ["until 25 June", "until 22 June", "until mid July"], "answer": 0}
+   ]
+  },
+  {
+   "id": "b1-17-t2",
+   "title": "Letters: fewer cars in the Appelstraat?",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Ingezonden brieven: een autoluwe Appelstraat?", "en": "Letters to the editor: a low-traffic Appelstraat?"}
+    ],
+    [
+     {"x": "Eindelijk! Ik woon al 31 jaar in de Appelstraat, en het wordt elk jaar drukker.", "en": "At last! I've lived in the Appelstraat for 31 years, and it gets busier every year."},
+     {"x": "Auto's rijden hier veel te hard, en ze parkeren op de stoep, zodat ik met mijn rollator op straat moet lopen.", "en": "Cars drive much too fast here, and they park on the pavement, so that I have to walk in the road with my walking frame."},
+     {"x": "Ten eerste wordt de straat met dit plan veiliger. Bovendien komen er bomen, en dat is goed voor de leefbaarheid.", "en": "Firstly, the street will be safer with this plan. What's more, there will be trees, and that's good for the quality of life."},
+     {"x": "Ik hoop dat mijn kleinkinderen straks weer buiten kunnen spelen.", "en": "I hope my grandchildren will soon be able to play outside again."},
+     {"x": "Truus Hoogland, Appelstraat", "en": "Truus Hoogland, Appelstraat"}
+    ],
+    [
+     {"x": "Met verbazing las ik over het plan om de Appelstraat autoluw te maken.", "en": "I read with astonishment about the plan to make the Appelstraat low-traffic."},
+     {"x": "Ik ben 78 en ik heb een slechte heup. Zonder auto kom ik nergens.", "en": "I'm 78 and I have a bad hip. Without a car I can't get anywhere."},
+     {"x": "Het parkeerterrein aan de IJssel is voor mij te ver, en met boodschappen helemaal.", "en": "The car park by the IJssel is too far for me, and with shopping even more so."},
+     {"x": "Bovendien heeft de gemeente de bewoners er niet bij betrokken.", "en": "What's more, the gemeente hasn't involved the residents."},
+     {"x": "Ik heb de indruk dat alles al vaststaat en dat de inspraakavond alleen voor de vorm is.", "en": "I have the impression that everything has already been decided and that the consultation evening is only for show."},
+     {"x": "Natuurlijk wil ik ook een veilige straat. Toch ben ik tegen dit plan.", "en": "Of course I want a safe street too. Still, I'm against this plan."},
+     {"x": "Bert van Dam, Appelstraat", "en": "Bert van Dam, Appelstraat"}
+    ],
+    [
+     {"x": "In uw krant las ik over het plan om de Appelstraat en de steeg autoluw te maken.", "en": "In your paper I read about the plan to make the Appelstraat and the lane low-traffic."},
+     {"x": "Ik woon in de Appelstraat en ik werk in de steeg, in een werkplaats voor meubels.", "en": "I live in the Appelstraat and I work in the lane, in a furniture workshop."},
+     {"x": "Ik ben voor het plan, maar bestelbussen moeten de werkplaats wel kunnen bereiken.", "en": "I'm for the plan, but delivery vans must still be able to reach the workshop."},
+     {"x": "Ten eerste wordt de straat veiliger voor kinderen en oudere bewoners.", "en": "Firstly, the street will be safer for children and older residents."},
+     {"x": "Aan de andere kant brengt een bestelbus elke week ons hout.", "en": "On the other hand, a van brings our wood every week."},
+     {"x": "Daarom stel ik een middenweg voor: palen, maar laden en lossen tot elf uur 's ochtends.", "en": "That's why I'm proposing a middle way: posts, but loading and unloading until eleven in the morning."},
+     {"x": "Daarnaast stel ik voor om een fietsenstalling te maken waar nu de auto's staan.", "en": "I'd also propose making a bike park where the cars are now."},
+     {"x": "Ik hoop dat de gemeente de bewoners bij het plan betrekt.", "en": "I hope the gemeente will involve the residents in the plan."}
+    ],
+    [
+     {"x": "Clare Doyle, Appelstraat", "en": "Clare Doyle, Appelstraat"},
+     {"x": "Deze brief wordt ondersteund door tien buurtgenoten uit de Appelstraat en de steeg, onder wie Erik Bosman.", "en": "This letter is supported by ten neighbours from the Appelstraat and the lane, among them Erik Bosman."}
+    ]
+   ],
+   "gloss": [
+    {"x": "de rollator", "en": "walking frame on wheels"},
+    {"x": "het parkeerterrein", "en": "car park"},
+    {"x": "op straat", "en": "in the road"},
+    {"x": "de heup", "en": "hip"},
+    {"x": "nergens komen", "en": "to get nowhere, to be stuck"},
+    {"x": "vaststaan (stond vast)", "en": "to be fixed, to be decided"},
+    {"x": "voor de vorm", "en": "for show"},
+    {"x": "onder wie", "en": "among them"}
+   ],
+   "questions": [
+    {"q": "Hoe lang woont Truus Hoogland al in de Appelstraat?", "en": "How long has Truus Hoogland lived in the Appelstraat?", "options": ["13 jaar", "31 jaar", "78 jaar"], "optionsEn": ["13 years", "31 years", "78 years"], "answer": 1},
+    {"q": "Waarom moet Truus soms op straat lopen?", "en": "Why does Truus sometimes have to walk in the road?", "options": ["Er staan auto's op de stoep.", "De stoep wordt gerepareerd.", "Ze loopt graag op straat."], "optionsEn": ["There are cars on the pavement.", "The pavement is being repaired.", "She likes walking in the road."], "answer": 0},
+    {"q": "Waarom heeft Bert van Dam zijn auto nodig?", "en": "Why does Bert van Dam need his car?", "options": ["Hij werkt ver weg.", "Hij heeft een slechte heup.", "Hij brengt zijn kleinkinderen naar school."], "optionsEn": ["He works far away.", "He has a bad hip.", "He takes his grandchildren to school."], "answer": 1},
+    {"q": "Wat denkt Bert over de inspraakavond?", "en": "What does Bert think about the consultation evening?", "options": ["Dat de avond te laat begint.", "Dat de gemeente goed luistert.", "Dat het plan toch al vaststaat."], "optionsEn": ["That the evening starts too late.", "That the gemeente listens well.", "That the plan has already been decided anyway."], "answer": 2},
+    {"q": "Klopt het dat Clare tegen het plan is?", "en": "Is it true that Clare is against the plan?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 1},
+    {"q": "Tot hoe laat mogen bestelbussen volgens Clare laden en lossen?", "en": "Until what time does Clare think vans should be allowed to load and unload?", "accept": ["tot elf uur", "elf uur", "tot 11 uur", "11 uur", "tot elf uur 's ochtends", "tot 11.00 uur", "11.00 uur", "tot elf", "tot 11"]},
+    {"q": "Wat wil Clare op de plek waar nu de auto's staan?", "en": "What does Clare want where the cars are now?", "options": ["een fietsenstalling", "een speeltuin", "meer bomen"], "optionsEn": ["a bike park", "a playground", "more trees"], "answer": 0},
+    {"q": "Hoeveel buurtgenoten ondersteunen de brief van Clare?", "en": "How many neighbours support Clare's letter?", "options": ["tien", "elf", "twaalf"], "optionsEn": ["ten", "eleven", "twelve"], "answer": 0}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-17-h1",
+   "title": "Fewer cars: for or against?",
+   "band": "B1",
+   "kind": "discussion",
+   "once": true,
+   "speakersNote": "a presenter on local radio with three guests: Esther, who lives in the town centre, Erwin, who has a shop, and Veerle from a town in Flanders. Veerle speaks Belgian Dutch: plezant, content, handelaar and beenhouwer are Flemish words; in the Netherlands people say leuk, tevreden, winkelier and slager.",
+   "paras": [
+    [
+     {"x": "Goedemiddag, en welkom. Vandaag praten we over straten met minder auto's. Ik heb drie gasten.", "en": "Good afternoon, and welcome. Today we're talking about streets with fewer cars. I have three guests.", "s": "Presentator"},
+     {"x": "Esther, jij woont in de binnenstad. Ben jij voor?", "en": "Esther, you live in the town centre. Are you for it?", "s": "Presentator"},
+     {"x": "Ja, helemaal. Ik heb twee kinderen, van zes en negen. In onze straat rijden de hele dag bestelbussen, en veel te hard.", "en": "Yes, completely. I have two children, aged six and nine. Vans drive through our street all day, and much too fast.", "s": "Esther"},
+     {"x": "Mijn kinderen mogen daarom niet alleen buiten spelen. Dat vind ik zo jammer.", "en": "So my children aren't allowed to play outside on their own. I think that's such a pity.", "s": "Esther"}
+    ],
+    [
+     {"x": "Erwin, jij hebt een schoenenwinkel in het centrum. Jij bent ertegen.", "en": "Erwin, you have a shoe shop in the centre. You're against it.", "s": "Presentator"},
+     {"x": "Ja. Ik begrijp Esther wel, maar de helft van mijn klanten komt met de auto.", "en": "Yes. I do understand Esther, but half of my customers come by car.", "s": "Erwin"},
+     {"x": "Als ze niet meer in de buurt kunnen parkeren, gaan ze naar de winkels buiten de stad. Daar parkeren ze gratis.", "en": "If they can't park nearby any more, they'll go to the shops outside town. They park for free there.", "s": "Erwin"},
+     {"x": "Aan de andere kant komen fietsers vaker, dat klopt. Maar ze kopen minder per keer.", "en": "On the other hand, cyclists come more often, that's true. But they buy less each time.", "s": "Erwin"}
+    ],
+    [
+     {"x": "Veerle, jij komt uit een stad in Vlaanderen. Daar is het centrum al jaren autoluw. Hoe ging dat?", "en": "Veerle, you're from a town in Flanders. The centre there has had few cars for years. How did it go?", "s": "Presentator"},
+     {"x": "Allez, eerst was het echt niet plezant. De handelaars waren niet content, en de beenhouwer op de markt zei dat hij zijn winkel ging sluiten.", "en": "Well, at first it really wasn't nice. The shopkeepers weren't happy, and the butcher on the market square said he was going to close his shop.", "s": "Veerle"},
+     {"x": "Maar we hebben de mensen er vanaf het begin bij betrokken. Er waren veel avonden met bewoners en winkeliers.", "en": "But we involved people from the start. There were a lot of evenings with residents and shopkeepers.", "s": "Veerle"},
+     {"x": "Leveren mag nu tot tien uur 's ochtends, en daarna is het rustig.", "en": "Deliveries are now allowed until ten in the morning, and after that it's quiet.", "s": "Veerle"}
+    ],
+    [
+     {"x": "En de beenhouwer?", "en": "And the butcher?", "s": "Presentator"},
+     {"x": "Die zit er nog altijd. Hij verkoopt nu meer dan vroeger, want de mensen blijven langer in de stad.", "en": "He's still there. He sells more than before now, because people stay in town longer.", "s": "Veerle"},
+     {"x": "Het belangrijkste is: luister naar de mensen, en begin niet met de palen.", "en": "The most important thing is: listen to people, and don't start with the posts.", "s": "Veerle"},
+     {"x": "Hm. Tot tien uur leveren, dat zou voor mij wel kunnen. Ik moet er nog eens over nadenken.", "en": "Hm. Deliveries until ten, that could work for me. I'll have to think about it some more.", "s": "Erwin"},
+     {"x": "Dat is al iets. Bedankt, alle drie.", "en": "That's something already. Thank you, all three of you.", "s": "Presentator"}
+    ]
+   ],
+   "gloss": [
+    {"x": "de binnenstad", "en": "town centre"},
+    {"x": "de schoenenwinkel", "en": "shoe shop"},
+    {"x": "in de buurt", "en": "nearby"},
+    {"x": "Vlaanderen", "en": "Flanders, the Dutch-speaking north of Belgium"},
+    {"x": "allez", "en": "Belgian: well, come on"},
+    {"x": "plezant", "en": "Belgian: nice, fun (in the Netherlands: leuk)"},
+    {"x": "de handelaar (handelaars)", "en": "Belgian here: shopkeeper (in the Netherlands: de winkelier)"},
+    {"x": "content", "en": "Belgian: happy, satisfied (in the Netherlands: tevreden)"},
+    {"x": "de beenhouwer", "en": "Belgian: butcher (in the Netherlands: de slager)"},
+    {"x": "vanaf het begin", "en": "from the start"},
+    {"x": "nog altijd", "en": "still"}
+   ],
+   "questions": [
+    {"q": "Is Esther voor of tegen minder auto's?", "en": "Is Esther for or against fewer cars?", "options": ["voor", "tegen", "Ze twijfelt nog."], "optionsEn": ["for", "against", "She's still not sure."], "answer": 0},
+    {"q": "Waarom mogen de kinderen van Esther niet alleen buiten spelen?", "en": "Why aren't Esther's children allowed to play outside on their own?", "options": ["Er is geen speeltuin.", "Er rijden te veel bestelbussen, en te hard.", "Ze zijn nog te jong."], "optionsEn": ["There's no playground.", "Too many vans drive there, and too fast.", "They're still too young."], "answer": 1},
+    {"q": "Wat voor winkel heeft Erwin?", "en": "What kind of shop does Erwin have?", "accept": ["een schoenenwinkel", "schoenenwinkel", "een schoenwinkel", "schoenwinkel", "schoenen", "een winkel met schoenen", "hij verkoopt schoenen"]},
+    {"q": "Waar gaan de klanten van Erwin volgens hem naartoe als ze niet kunnen parkeren?", "en": "Where does Erwin think his customers will go if they can't park?", "options": ["naar de markt", "naar een andere straat in het centrum", "naar de winkels buiten de stad"], "optionsEn": ["to the market", "to another street in the centre", "to the shops outside town"], "answer": 2},
+    {"q": "Wat zegt Erwin over fietsers?", "en": "What does Erwin say about cyclists?", "options": ["Ze komen vaker, maar kopen minder per keer.", "Ze komen nooit in zijn winkel.", "Ze kopen meer dan mensen met een auto."], "optionsEn": ["They come more often, but buy less each time.", "They never come into his shop.", "They buy more than people with a car."], "answer": 0},
+    {"q": "Hoe vonden de winkeliers in de stad van Veerle het plan eerst?", "en": "What did the shopkeepers in Veerle's town think of the plan at first?", "options": ["Ze waren tevreden.", "Ze waren niet tevreden.", "Ze wisten er niets van."], "optionsEn": ["They were happy.", "They weren't happy.", "They knew nothing about it."], "answer": 1},
+    {"q": "Tot hoe laat mag er in de stad van Veerle geleverd worden?", "en": "Until what time can deliveries be made in Veerle's town?", "options": ["de hele dag", "tot elf uur 's ochtends", "tot tien uur 's ochtends"], "optionsEn": ["all day", "until eleven in the morning", "until ten in the morning"], "answer": 2},
+    {"q": "Wat vindt Erwin aan het eind?", "en": "What does Erwin think at the end?", "options": ["Hij is nu helemaal voor.", "Hij wil er nog over nadenken.", "Hij is nog steeds helemaal tegen."], "optionsEn": ["He's now completely for it.", "He wants to think about it more.", "He's still completely against it."], "answer": 1}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-17-d1",
+   "title": "For, against and a middle way",
+   "lines": [
+    {"x": "Volgens mij wordt de steeg veiliger als er minder auto's komen.", "en": "In my view the lane will be safer if fewer cars come."},
+    {"x": "Ik ben het met u eens, maar ik heb nog één vraag.", "en": "I agree with you, but I still have one question."},
+    {"x": "Ten eerste rijden de auto's hier veel te hard.", "en": "Firstly, the cars here drive much too fast."},
+    {"x": "Bovendien is er voor kinderen nergens een plek om te spelen.", "en": "What's more, there's nowhere for children to play."},
+    {"x": "Aan de andere kant moeten bestelbussen er wel kunnen komen.", "en": "On the other hand, vans must still be able to get there."},
+    {"x": "Hoewel ik het plan goed vind, heb ik twijfels over de palen.", "en": "Although I think the plan is good, I have doubts about the posts."},
+    {"x": "Daarom stel ik voor dat bestelbussen tot elf uur mogen laden.", "en": "That's why I propose that vans may load until eleven."},
+    {"x": "Ik vind dat de gemeente de bewoners erbij moet betrekken.", "en": "I think the gemeente should involve the residents."},
+    {"x": "Erik las de brief twee keer en veranderde maar één komma.", "en": "Erik read the letter twice and changed only one comma."},
+    {"x": "Op de inspraakavond zei Willemien dat ze in haar huis bleef.", "en": "At the consultation evening Willemien said that she was staying in her house."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-17-tr1",
+   "title": "Clare's letter to the paper",
+   "intro": "Part of Clare's letter to the local paper. Write it in Dutch; say u to the paper. Autoluw: low-traffic. Laden en lossen: loading and unloading. De fietsenstalling: the bike park. Bereiken: to reach.",
+   "lines": [
+    {"en": "In your paper I read about the plan to make the Appelstraat and the lane low-traffic.", "x": "In uw krant las ik over het plan om de Appelstraat en de steeg autoluw te maken.", "alts": ["Ik las in uw krant over het plan om de Appelstraat en de steeg autoluw te maken.", "In uw krant heb ik over het plan gelezen om de Appelstraat en de steeg autoluw te maken.", "Ik heb in uw krant over het plan gelezen om de Appelstraat en de steeg autoluw te maken.", "In uw krant las ik over het plan om de steeg en de Appelstraat autoluw te maken."]},
+    {"en": "I'm for the plan, but delivery vans must still be able to reach the workshop.", "x": "Ik ben voor het plan, maar bestelbussen moeten de werkplaats wel kunnen bereiken.", "alts": ["Ik ben voor het plan, maar bestelbussen moeten de werkplaats nog wel kunnen bereiken.", "Ik ben voor het plan, maar bestelbussen moeten de werkplaats nog kunnen bereiken.", "Ik ben voor het plan, maar de bestelbussen moeten de werkplaats wel kunnen bereiken.", "Ik ben voor het plan, maar bestelbussen moeten wel bij de werkplaats kunnen komen.", "Ik ben voor het plan, maar bestelbussen moeten de werkplaats wel kunnen blijven bereiken."]},
+    {"en": "On the other hand, a van brings our wood every week.", "x": "Aan de andere kant brengt een bestelbus elke week ons hout.", "alts": ["Aan de andere kant brengt een bestelbus ons hout elke week.", "Aan de andere kant brengt er elke week een bestelbus ons hout.", "Aan de andere kant brengt elke week een bestelbus ons hout.", "Aan de andere kant brengt een bus elke week ons hout.", "Aan de andere kant brengt een bestelbus iedere week ons hout."]},
+    {"en": "That's why I'm proposing a middle way: posts, but loading and unloading until eleven in the morning.", "x": "Daarom stel ik een middenweg voor: palen, maar laden en lossen tot elf uur 's ochtends.", "alts": ["Daarom stel ik een middenweg voor: palen, maar laden en lossen tot 11 uur 's ochtends.", "Daarom stel ik een middenweg voor: palen, maar laden en lossen tot elf uur 's morgens.", "Daarom stel ik een middenweg voor: palen, maar laden en lossen tot elf uur.", "Daarom stel ik een middenweg voor: wel palen, maar laden en lossen tot elf uur 's ochtends."]},
+    {"en": "I'd also propose making a bike park where the cars are now.", "x": "Daarnaast stel ik voor om een fietsenstalling te maken waar nu de auto's staan.", "alts": ["Daarnaast stel ik voor een fietsenstalling te maken waar nu de auto's staan.", "Ook stel ik voor om een fietsenstalling te maken waar nu de auto's staan.", "Bovendien stel ik voor om een fietsenstalling te maken waar nu de auto's staan.", "Daarnaast stel ik voor om een fietsenstalling te maken op de plek waar nu de auto's staan.", "Daarnaast stel ik voor om een fietsenstalling te maken waar de auto's nu staan.", "Ik stel ook voor om een fietsenstalling te maken waar nu de auto's staan."]},
+    {"en": "I hope the gemeente will involve the residents in the plan.", "x": "Ik hoop dat de gemeente de bewoners bij het plan betrekt.", "alts": ["Ik hoop dat de gemeente de bewoners bij het plan zal betrekken.", "Ik hoop dat de gemeente de bewoners bij het plan gaat betrekken.", "Ik hoop dat de gemeente de bewoners erbij betrekt.", "Ik hoop dat de gemeente de bewoners betrekt bij het plan."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-17-b1",
+   "title": "Against the plan",
+   "sents": [
+    {"x": "Ik ben tegen het plan.", "en": "I'm against the plan."},
+    {"x": "Ten eerste zijn er nu al te weinig parkeerplaatsen in onze wijk.", "en": "Firstly, there are already too few parking spaces in our neighbourhood."},
+    {"x": "Bovendien hebben veel oudere mensen hun auto nodig, bijvoorbeeld om naar de dokter te gaan.", "en": "What's more, a lot of older people need their car, for example to go to the doctor."},
+    {"x": "Aan de andere kant begrijp ik dat kinderen een veilige plek nodig hebben om te spelen.", "en": "On the other hand, I understand that children need a safe place to play."},
+    {"x": "Daarom stel ik een middenweg voor.", "en": "That's why I'm proposing a middle way."},
+    {"x": "Op woensdagmiddag en in het weekend mogen er geen auto's in de straat komen.", "en": "On Wednesday afternoons and at the weekend no cars should be allowed in the street."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-17-sc1",
+   "title": "At the consultation evening",
+   "brief": "You're Clare, at the consultation evening in the community centre. A gemeente employee explains the plan for the lane. You want to know what it means for the van that brings your wood, and you have a proposal. Say u.",
+   "turns": [
+    {"npc": "Goedenavond. Heeft u de tekeningen al gezien?", "npcEn": "Good evening. Have you seen the drawings yet?", "intent": "Say yes, and ask what the plan means for deliveries to your workshop.", "accept": ["Ja, ik heb ze gezien. Wat betekent het plan voor de leveringen aan mijn werkplaats?", "Ja. Maar wat betekent dit voor de bestelbus die ons hout brengt?", "Ja, dank u. Mag de bestelbus van onze werkplaats er straks nog in?"], "free": true, "require": [
+     {"label": "deliveries: de bestelbus, leveren", "type": "regex", "pattern": "bestel|lever|laden|lossen|\\bbus\\b|vrachtwagen|hout"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Na de palen heeft alleen bestemmingsverkeer nog toegang tot de steeg.", "npcEn": "After the posts, only access traffic can still get into the lane.", "intent": "You don't know the word bestemmingsverkeer. Ask what it means.", "accept": ["Sorry, wat betekent bestemmingsverkeer?", "Pardon, wat bedoelt u met bestemmingsverkeer?", "Bestemmingsverkeer? Dat woord ken ik niet. Wat is dat?"], "free": true, "require": [
+     {"label": "ask what it means", "type": "regex", "pattern": "betekent|bedoelt|wat is|ken ik niet|begrijp|snap|uitleggen"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat is verkeer dat in de straat zelf moet zijn: bewoners, bezoek en leveringen.", "npcEn": "That's traffic that needs to be in the street itself: residents, visitors and deliveries.", "intent": "Say you understand, and ask whether a van may come at any time of day.", "accept": ["Ik begrijp het. Mag een bestelbus dan de hele dag komen?", "Dank u, nu snap ik het. Mogen bestelbussen op elk moment komen?", "O, duidelijk. Kan de bestelbus dan altijd komen, of alleen op bepaalde tijden?"], "free": true, "require": [
+     {"label": "say you understand", "type": "regex", "pattern": "begrijp|snap|duidelijk|helder|\\bo\\b|aha|dank"},
+     {"label": "ask about the time: de hele dag, altijd, hoe laat", "type": "regex", "pattern": "hele dag|altijd|elk moment|wanneer|hoe laat|tijd|uur"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Nee. In het plan mogen bestelbussen alleen tussen zeven en negen uur 's ochtends laden en lossen.", "npcEn": "No. In the plan vans may only load and unload between seven and nine in the morning.", "intent": "Disagree politely: that's too early for your wood supplier.", "accept": ["Ik begrijp het, maar dat is te vroeg voor onze houthandel.", "Met alle respect, maar dat is veel te vroeg voor ons. Onze houthandel komt nooit voor negen uur.", "Daar ben ik het niet mee eens. Zo vroeg kan onze leverancier niet."], "free": true, "require": [
+     {"label": "disagree politely", "type": "regex", "pattern": "begrijp|niet mee eens|niet eens|oneens|respect|helaas|jammer|maar|zie het anders"},
+     {"label": "too early", "type": "regex", "pattern": "vroeg|niet voor|pas na|later"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Waarom is dat een probleem? Twee uur is toch genoeg?", "npcEn": "Why is that a problem? Surely two hours is enough?", "intent": "Explain that the van comes from Zwolle and is hardly ever there before ten.", "accept": ["De bus komt uit Zwolle. Hij is bijna nooit voor tien uur bij ons.", "Onze houthandel zit in Zwolle, en de bestelbus is er bijna nooit voor tienen.", "Omdat de bus uit Zwolle komt, is hij meestal pas na tien uur hier."], "free": true, "require": [
+     {"label": "from Zwolle", "type": "regex", "pattern": "zwolle"},
+     {"label": "not before ten", "type": "regex", "pattern": "tien|tienen|\\b10\\b|pas na|later"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Wat zou u dan voorstellen?", "npcEn": "So what would you propose?", "intent": "Propose loading and unloading until eleven in the morning.", "accept": ["Ik stel voor om laden en lossen tot elf uur 's ochtends toe te staan.", "Mijn voorstel is: laden en lossen tot elf uur 's ochtends.", "Ik zou laden en lossen tot elf uur toestaan. Dan kan de bus uit Zwolle ook komen."], "free": true, "require": [
+     {"label": "until eleven", "type": "regex", "pattern": "elf|\\b11\\b"},
+     {"label": "loading: laden, lossen, leveren", "type": "regex", "pattern": "laden|lossen|lever|bestel|\\bbus\\b"},
+     {"label": "propose: ik stel voor, mijn voorstel, ik zou", "type": "regex", "pattern": "stel(\\s+\\w+){0,2}\\s+voor|voorstel|\\bzou\\b|graag|misschien|kunnen"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Sorry, het is hier erg druk. Kunt u uw voorstel nog even herhalen?", "npcEn": "Sorry, it's very busy here. Could you repeat your proposal?", "intent": "Repeat your proposal, short and clear.", "accept": ["Natuurlijk. Laden en lossen tot elf uur 's ochtends.", "Ja hoor. Mijn voorstel is: bestelbussen mogen tot elf uur laden en lossen.", "Tot elf uur 's ochtends laden en lossen, dat is mijn voorstel."], "free": true, "require": [
+     {"label": "until eleven", "type": "regex", "pattern": "elf|\\b11\\b"},
+     {"label": "loading: laden, lossen, leveren", "type": "regex", "pattern": "laden|lossen|lever|bestel|\\bbus\\b"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dank u. Ik schrijf het op. Wilt u het ook in de enquête zetten?", "npcEn": "Thank you. I'll write it down. Would you put it in the survey too?", "intent": "Say you will, and thank him.", "accept": ["Ja, dat doe ik. Dank u wel.", "Zeker, dat zal ik doen. Bedankt voor uw uitleg.", "Natuurlijk. Hartelijk dank voor uw tijd."], "require": [
+     {"label": "say yes: ja, zeker, natuurlijk", "type": "regex", "pattern": "\\bja\\b|zeker|natuurlijk|doe ik|zal ik|prima|goed"},
+     {"label": "thank him", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-17-k1",
+   "title": "Your opinion on a local issue",
+   "brief": "Short questions want one or two sentences; Middle ones three to five. Each question says which it is. Give a reason every time.",
+   "prompts": [
+    {"x": "Ben jij voor of tegen meer auto's in het centrum van je stad? Zeg waarom.", "en": "Are you for or against more cars in the centre of your town? Say why. (Short)", "s": "Daan", "hints": ["Ik ben ertegen, want ...", "Ik ben ervoor, omdat ..."], "model": [{"x": "Ik ben ertegen, want het centrum is nu al te druk.", "en": "I'm against it, because the centre is already too busy."}]},
+    {"x": "Mijn buurman zegt dat het plan slecht is. Ben jij het met hem eens?", "en": "My neighbour says the plan is bad. Do you agree with him? (Short)", "s": "Lida", "hints": ["Daar ben ik het (niet) mee eens.", "Volgens mij ..."], "model": [{"x": "Nee, daar ben ik het niet mee eens.", "en": "No, I don't agree with that."}, {"x": "Volgens mij is het plan juist goed voor de kinderen.", "en": "In my view the plan is actually good for the children."}]},
+    {"x": "Vertel eens over een plan in jouw stad of dorp. Wat vind je ervan, en waarom?", "en": "Tell me about a plan in your town or village. What do you think of it, and why? Give two reasons. (Middle)", "s": "Joost", "hints": ["In mijn stad wil de gemeente ...", "Ik ben ervoor, want ...", "Ten eerste ...", "Bovendien ..."], "model": [{"x": "In mijn stad wil de gemeente een nieuwe brug over de rivier bouwen.", "en": "In my town the council wants to build a new bridge over the river."}, {"x": "Ik ben ervoor.", "en": "I'm for it."}, {"x": "Ten eerste hoeven fietsers dan niet meer om te rijden.", "en": "Firstly, cyclists won't have to make a detour any more."}, {"x": "Bovendien wordt het minder druk in het centrum.", "en": "What's more, it will be less busy in the centre."}]},
+    {"x": "Wat zijn de argumenten voor en tegen gratis parkeren in het centrum? En wat is jouw conclusie?", "en": "What are the arguments for and against free parking in the town centre? And what's your conclusion? (Middle)", "s": "Daan", "hints": ["Een argument voor is dat ...", "Aan de andere kant ...", "Daarom vind ik ..."], "model": [{"x": "Een argument voor is dat er dan meer mensen naar de winkels komen.", "en": "One argument for it is that more people would come to the shops."}, {"x": "Aan de andere kant komen er dan ook meer auto's in het centrum.", "en": "On the other hand, more cars would come into the centre too."}, {"x": "Dat is slecht voor de lucht en voor de fietsers.", "en": "That's bad for the air and for cyclists."}, {"x": "Daarom vind ik dat parkeren niet gratis moet zijn, maar wel goedkoop aan de rand van de stad.", "en": "That's why I think parking shouldn't be free, but it should be cheap on the edge of town."}]},
+    {"role": "ask", "en": "At a meeting, ask the woman next to you what she thinks of the plan. (Short)", "hints": ["Mag ik u iets vragen?", "Wat vindt u ervan?"], "model": [{"x": "Mag ik u iets vragen? Wat vindt u van het plan?", "en": "May I ask you something? What do you think of the plan?"}]},
+    {"x": "Hoe ziet jouw ideale straat eruit? Wat is er wel, wat is er niet, en waarom?", "en": "What does your ideal street look like? What's there, what isn't, and why? (Middle)", "s": "Willemien", "hints": ["In mijn ideale straat ...", "Er zijn geen ...", "want ..."], "model": [{"x": "In mijn ideale straat staan veel bomen en een paar bankjes.", "en": "In my ideal street there are lots of trees and a few benches."}, {"x": "Er rijden bijna geen auto's, want dan kunnen de kinderen buiten spelen.", "en": "There are hardly any cars, because then the children can play outside."}, {"x": "Op de hoek is een bakker, en iedereen kent elkaar.", "en": "There's a baker's on the corner, and everyone knows each other."}]},
+    {"role": "ask", "en": "At a meeting you don't agree with the speaker. Say so politely. (Short)", "hints": ["Ik begrijp uw punt, maar ...", "Met alle respect, ..."], "model": [{"x": "Ik begrijp uw punt, maar ik zie het anders.", "en": "I see your point, but I see it differently."}]},
+    {"x": "Moeten oudere mensen zo lang mogelijk in hun eigen huis blijven wonen? Wat vind jij?", "en": "Should older people stay in their own home as long as possible? What do you think? (Middle)", "s": "Lida", "hints": ["Ik vind dat ...", "Ten eerste ...", "Aan de andere kant ...", "Daarom ..."], "model": [{"x": "Ik vind dat oudere mensen zelf moeten kiezen.", "en": "I think older people should choose for themselves."}, {"x": "Ten eerste voelen veel mensen zich het gelukkigst in hun eigen huis.", "en": "Firstly, a lot of people feel happiest in their own home."}, {"x": "Aan de andere kant is een huis met een steile trap soms gevaarlijk.", "en": "On the other hand, a house with a steep staircase is sometimes dangerous."}, {"x": "Daarom moet er goede hulp zijn voor mensen die thuis willen blijven.", "en": "That's why there must be good help for people who want to stay at home."}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-17-w1",
+   "title": "A reaction for the survey",
+   "prompt": "The gemeente wants to make your street low-traffic and asks for your opinion in a survey. Write a short reaction: are you for or against, and why? Give a reason, and say what you would like instead or as well. 50 to 90 words.",
+   "minWords": 50,
+   "maxWords": 90,
+   "plan": ["Ik ben voor / tegen het plan", "Your first reason, with omdat or want", "A second reason, or the other side", "What you would like instead or as well"],
+   "checks": [
+    {"label": "At least 50 words", "type": "minWords", "n": 50},
+    {"label": "For or against: ik ben voor, ik ben tegen", "type": "regex", "pattern": "\\bben (er)?voor\\b|\\bben (er)?tegen\\b|\\bvind\\b|volgens mij|naar mijn mening"},
+    {"label": "A reason with omdat, want or ten eerste", "type": "regex", "pattern": "\\b(omdat|want|ten eerste|daarom)\\b"},
+    {"label": "What you would like: ik zou, ik wil, ik stel voor", "type": "regex", "pattern": "\\bzou\\b|\\bwil\\b|stel voor|voorstel|graag|hoop"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Ik ben voor het plan, omdat er nu veel te hard wordt gereden in onze straat. Mijn kinderen kunnen daardoor niet buiten spelen. Aan de andere kant heb ik soms mijn auto nodig, bijvoorbeeld voor grote boodschappen. Ik hoop dat bewoners met een auto in de buurt kunnen blijven parkeren. Op de plek van de parkeerplaatsen zou ik graag een speeltuin zien."
+  },
+  {
+   "id": "b1-17-w2",
+   "title": "A letter to the paper",
+   "prompt": "Write a letter to your local paper about a plan in your town or street: what you read, your view, two reasons, the other side, and a proposal. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Geachte redactie,", "What you read about, and why you are writing", "Your view", "Two reasons: ten eerste, bovendien", "The other side: natuurlijk begrijp ik dat ..., aan de andere kant", "A proposal: ik stel voor dat ...", "Met vriendelijke groet, your name and place"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "Start with Geachte redactie", "type": "regex", "pattern": "^\\s*geachte redactie"},
+    {"label": "What you read: las, gelezen, artikel", "type": "regex", "pattern": "\\blas\\b|gelezen|artikel|krant"},
+    {"label": "Two reasons: ten eerste, bovendien, daarnaast", "type": "regex", "pattern": "ten eerste|bovendien|daarnaast|ten tweede"},
+    {"label": "The other side: aan de andere kant, natuurlijk begrijp ik", "type": "regex", "pattern": "aan de andere kant|natuurlijk begrijp|uiteraard begrijp|hoewel|\\btoch\\b"},
+    {"label": "A proposal: ik stel voor", "type": "regex", "pattern": "stel(\\s+\\w+){0,2}\\s+voor|voorstel|middenweg|pleit"},
+    {"label": "End with Met vriendelijke groet", "type": "regex", "pattern": "met vriendelijke groet"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Geachte redactie, in uw krant van vorige week las ik dat de gemeente de bibliotheek in ons dorp wil sluiten. Als lezer wil ik daarop reageren. Ik ben tegen dit plan. Ten eerste is de bibliotheek de enige plek in het dorp waar jong en oud elkaar ontmoeten. Bovendien hebben veel oudere mensen geen computer, en zij lenen daar hun boeken. Natuurlijk begrijp ik dat de gemeente geld moet besparen. Toch is sluiten niet de oplossing. Ik stel voor dat de bibliotheek minder dagen open is en dat vrijwilligers helpen. Kortom, ik hoop dat de gemeente nog eens goed naar het plan kijkt. Met vriendelijke groet, Anna de Lange, Olst"
+  },
+  {
+   "id": "b1-17-w3",
+   "title": "A speech for the consultation evening",
+   "prompt": "Write out what you will say at a consultation evening about a plan in your street: introduce yourself, give your view with reasons, answer one argument of the other side, and end with a proposal. 120 to 180 words.",
+   "minWords": 120,
+   "maxWords": 180,
+   "plan": ["Goedenavond. Who you are and where you live", "Your view", "Your reasons: ten eerste, bovendien", "An argument of the other side, and your answer", "Your proposal: daarom stel ik voor ...", "Thanks"],
+   "checks": [
+    {"label": "At least 120 words", "type": "minWords", "n": 120},
+    {"label": "Introduce yourself: ik heet, mijn naam is, ik woon", "type": "regex", "pattern": "ik heet|mijn naam|ik ben \\w+ en|ik woon"},
+    {"label": "Your view: ik ben voor, ik ben tegen, ik vind", "type": "regex", "pattern": "\\bben (er)?voor\\b|\\bben (er)?tegen\\b|\\bvind\\b|volgens mij|naar mijn mening"},
+    {"label": "Reasons in order: ten eerste, bovendien", "type": "regex", "pattern": "ten eerste|bovendien|daarnaast|ten tweede"},
+    {"label": "The other side: sommige mensen, aan de andere kant", "type": "regex", "pattern": "aan de andere kant|sommige|anderen|natuurlijk|begrijp|hoewel"},
+    {"label": "A proposal: ik stel voor", "type": "regex", "pattern": "stel(\\s+\\w+){0,2}\\s+voor|voorstel|middenweg"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Goedenavond. Mijn naam is Sara Koster en ik woon al twaalf jaar op nummer 5. Ik ben voor het plan om onze straat autoluw te maken, maar niet voor elk onderdeel. Ten eerste rijden er nu veel te veel auto's door de straat, en vaak te hard. Bovendien kunnen de kinderen nergens veilig spelen. Sommige buren zeggen dat ze hun auto dan te ver weg moeten parkeren. Dat begrijp ik, want het parkeerterrein ligt niet om de hoek. Aan de andere kant is vijf minuten lopen voor de meeste mensen geen probleem. Voor bewoners die slecht ter been zijn, moet er wel een oplossing komen. Daarom stel ik voor dat er twee parkeerplaatsen blijven voor mensen met een gehandicaptenparkeerkaart. Dan is de straat veilig, en iedereen kan thuiskomen. Dank u wel."
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"I don't agree with that\": which one?", "options": ["Daar ben ik niet mee eens.", "Daar ben ik het niet mee eens.", "Ik ben daar niet eens."], "answer": 1, "why": "Het eens zijn met: daar ... mee.", "lesson": "b1-17-l1"},
+  {"kind": "choose", "q": "What does Joost think?", "x": "Volgens mij is het plan goed voor de buurt, maar niet voor de werkplaats.", "options": ["It's bad for everyone.", "It's good for everyone.", "It's good for the area, not for the workshop."], "answer": 2, "why": "Goed voor de buurt, maar niet voor de werkplaats.", "lesson": "b1-17-l1"},
+  {"kind": "gap", "q": "Wat de gemeente zegt, klopt. Daar ben ik het helemaal ___ eens.", "x": "mee", "en": "What the gemeente says is right. I completely agree with that.", "why": "Daar ... mee: het eens zijn met.", "lesson": "b1-17-l1"},
+  {"kind": "gap", "q": "Ik ben tegen het plan, omdat ___. (er, dan, te weinig, parkeerplaatsen, zijn)", "x": "er dan te weinig parkeerplaatsen zijn", "en": "I'm against the plan because there will be too few parking spaces then.", "why": "Verb last after omdat.", "lesson": "b1-17-l1"},
+  {"kind": "type", "en": "I think so. (you believe it's true)", "x": "Ik denk het wel.", "alts": ["Ik denk van wel."], "why": "Ik denk het wel = I think so.", "lesson": "b1-17-l1"},
+  {"kind": "type", "en": "Are you for or against? (to a friend)", "x": "Ben je voor of tegen?", "alts": ["Ben jij voor of tegen?", "Ben je ervoor of ertegen?", "Ben jij ervoor of ertegen?"], "why": "Voor of tegen zijn.", "lesson": "b1-17-l1"},
+  {"kind": "fix", "bad": "Volgens mij de gemeente heeft gelijk.", "x": "Volgens mij heeft de gemeente gelijk.", "en": "In my view the gemeente is right.", "why": "After volgens mij the verb comes next.", "lesson": "b1-17-l1"},
+  {"kind": "choose", "q": "\"Moreover, it's cheaper\": which one?", "options": ["Bovendien is het goedkoper.", "Bovendien het is goedkoper.", "Bovendien goedkoper is het."], "answer": 0, "why": "After bovendien the verb comes next.", "lesson": "b1-17-l2"},
+  {"kind": "choose", "q": "Who may still drive into the street?", "x": "Na de palen mogen alleen bewoners en bestemmingsverkeer de straat in.", "options": ["only buses", "residents and access traffic", "everyone until eleven"], "answer": 1, "why": "Alleen bewoners en bestemmingsverkeer.", "lesson": "b1-17-l2"},
+  {"kind": "fix", "bad": "Daarom wij zijn tegen de palen.", "x": "Daarom zijn wij tegen de palen.", "alts": ["Daarom zijn we tegen de palen."], "en": "That's why we're against the posts.", "why": "After daarom the verb comes next.", "lesson": "b1-17-l2"},
+  {"kind": "fix", "bad": "Als het plan doorgaat, de winkels krijgen minder klanten.", "x": "Als het plan doorgaat, krijgen de winkels minder klanten.", "en": "If the plan goes ahead, the shops will get fewer customers.", "why": "A subclause first, then the verb.", "lesson": "b1-17-l2"},
+  {"kind": "gap", "q": "___ de andere kant is de straat nu te gevaarlijk.", "x": "Aan", "en": "On the other hand, the street is too dangerous now.", "why": "Aan de andere kant.", "lesson": "b1-17-l2"},
+  {"kind": "type", "en": "Where can I park?", "x": "Waar kan ik parkeren?", "alts": ["Waar mag ik parkeren?"], "why": "Parkeren = to park.", "lesson": "b1-17-l2"},
+  {"kind": "type", "en": "The trees make the street nicer.", "x": "De bomen maken de straat mooier.", "alts": ["De bomen maken de straat leuker.", "De bomen maken de straat gezelliger.", "De bomen maken de straat prettiger."], "why": "De boom, de bomen.", "lesson": "b1-17-l2"},
+  {"kind": "order", "en": "That's why I'm proposing a bike park.", "x": "Daarom stel ik een fietsenstalling voor.", "why": "Daarom, then the verb; voorstellen splits.", "lesson": "b1-17-l2"},
+  {"kind": "choose", "q": "You're writing to the paper. How do you start?", "options": ["Beste krant,", "Hoi redactie,", "Geachte redactie,"], "answer": 2, "why": "A formal letter: Geachte redactie.", "lesson": "b1-17-l3"},
+  {"kind": "choose", "q": "What does the writer say?", "x": "Het is een feit dat er hier elke dag vrachtwagens door de straat rijden.", "options": ["Lorries drive through the street every day.", "Lorries may no longer drive here.", "She thinks lorries drive here sometimes."], "answer": 0, "why": "Het is een feit dat = it's a fact that.", "lesson": "b1-17-l3"},
+  {"kind": "gap", "q": "Ik wil graag ___ uw artikel van gisteren reageren.", "x": "op", "en": "I'd like to respond to your article of yesterday.", "why": "Reageren op.", "lesson": "b1-17-l3"},
+  {"kind": "type", "en": "In reality the street is quiet.", "x": "In werkelijkheid is de straat rustig.", "alts": ["In werkelijkheid is de straat stil."], "why": "In werkelijkheid, then the verb.", "lesson": "b1-17-l3"},
+  {"kind": "type", "en": "Of course the residents are right.", "x": "Uiteraard hebben de bewoners gelijk.", "alts": ["Natuurlijk hebben de bewoners gelijk."], "why": "Gelijk hebben = to be right.", "lesson": "b1-17-l3"},
+  {"kind": "fix", "bad": "Ik heb het bestand gisteren gedownloadt.", "x": "Ik heb het bestand gisteren gedownload.", "en": "I downloaded the file yesterday.", "why": "Downloaden: gedownload, with a d.", "lesson": "b1-17-l3"},
+  {"kind": "fix", "bad": "Dat is mij nog nooit overgekomen.", "x": "Dat is mij nog nooit overkomen.", "alts": ["Dat is me nog nooit overkomen."], "en": "That has never happened to me.", "why": "To happen to someone is overkómen: no ge-.", "lesson": "b1-17-l3"}
+ ]
+}

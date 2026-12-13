@@ -1,0 +1,988 @@
+{
+  "id": "a2-01",
+  "band": "A2",
+  "n": 1,
+  "title": "Saying what you've done with it",
+  "goal": "Say what you have done with things and people using le, la, les, lui and leur in the past, say that nobody came and nothing happened, and give news.",
+  "canDo": [
+    "say I've seen it, I've told her, I haven't called them yet",
+    "say nobody came, I saw nobody, nothing has changed, I found nothing",
+    "use déjà, pas encore and toujours pas with the perfect",
+    "describe something you have lost and say where you lost it",
+    "give and ask for news of people, and apologise in a short message"
+  ],
+  "lessons": [
+    {
+      "id": "a2-01-l1",
+      "title": "I've seen it, I've told him",
+      "canDo": "say what you have done with things and people: je l'ai vu, je lui ai écrit",
+      "intro": "In the perfect (passé composé), le, la, les, lui and leur go in front of the helper avoir or être, not in front of the past participle.",
+      "words": [
+        { "x": "un portefeuille", "en": "a wallet" },
+        { "x": "un porte-monnaie", "en": "a purse" },
+        { "x": "les lunettes (f)", "en": "glasses" },
+        { "x": "un parapluie", "en": "an umbrella" },
+        { "x": "une montre", "en": "a watch" },
+        { "x": "une bague", "en": "a ring" },
+        { "x": "un bijou / des bijoux", "en": "a jewel / jewellery" },
+        { "x": "un carnet", "en": "a notebook" },
+        { "x": "une poche", "en": "a pocket" },
+        { "x": "un objet", "en": "an object, a thing" },
+        { "x": "un portable", "en": "a mobile phone" },
+        { "x": "un sac à dos", "en": "a rucksack" },
+        { "x": "perdu / perdue", "en": "lost" },
+        { "x": "cacher", "en": "to hide" },
+        { "x": "découvrir", "en": "to discover, find out" },
+        { "x": "remarquer", "en": "to notice" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "In front of the helper" },
+        { "t": "table", "head": ["Pronoun", "Means", "Example", "In English"], "rows": [
+          ["me, m'", "me", "Il m'a appelé.", "He called me."],
+          ["te, t'", "you (a friend)", "Je t'ai attendu.", "I waited for you."],
+          ["le, l'", "him, it", "Je l'ai vu.", "I saw him. I saw it."],
+          ["la, l'", "her, it", "Je l'ai vue.", "I saw her. I saw it."],
+          ["nous", "us", "Elle nous a invités.", "She invited us."],
+          ["vous", "you (polite, several)", "Je vous ai vus.", "I saw you."],
+          ["les", "them", "On les a perdus.", "We lost them."],
+          ["lui", "to him, to her", "Je lui ai écrit.", "I wrote to him. I wrote to her."],
+          ["leur", "to them", "On leur a téléphoné.", "We phoned them."]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "<i>Le</i> and <i>la</i> become <i>l'</i> before <i>ai, as, a, avons, avez, ont</i>. <i>Lui</i> and <i>leur</i> are for verbs with <i>à</i> before the person." },
+        { "t": "table", "head": ["With à: lui, leur", "Without à: le, la, les"], "rows": [
+          ["parler à (speak to), dire à (tell)", "voir (see), regarder (look at)"],
+          ["écrire à (write to), répondre à (answer)", "chercher (look for), trouver (find)"],
+          ["téléphoner à (phone), demander à (ask)", "attendre (wait for), écouter (listen to)"],
+          ["donner à (give), envoyer à (send), montrer à (show)", "aider (help), appeler (call)"]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "Not, never, and questions" },
+        { "t": "p", "html": "<i>Ne</i> goes before the pronoun, and <i>pas</i> or <i>jamais</i> after the helper." },
+        { "t": "list", "items": [
+          "<i>je ne l'ai pas vu</i>: I didn't see it",
+          "<i>je ne lui ai pas encore écrit</i>: I haven't written to her yet",
+          "<i>elle ne les a jamais lus</i>: she has never read them",
+          "<i>Tu l'as vu ?</i> or <i>Est-ce que tu l'as vu ?</i>: Have you seen it?",
+          "<i>Tu l'as trouvé où ?</i>: Where did you find it?",
+          "<i>C'est à qui ?</i>: Whose is it?"
+        ] },
+        { "t": "p", "html": "With <i>aller, pouvoir</i> or <i>vouloir</i> + infinitive, the pronoun goes before the infinitive: <i>je vais le chercher</i> (I'm going to look for it), <i>je peux lui écrire</i> (I can write to her)." },
+        { "t": "h", "text": "Agreement" },
+        { "t": "p", "html": "When <i>le, la</i> or <i>les</i> comes before <i>avoir</i>, the past participle agrees with it in writing: e for a feminine, s for a plural. <i>Me, te, nous</i> and <i>vous</i> do the same when they mean me, you, us: <i>elle nous a invités</i>. You usually can't hear it, but you can with <i>mis, pris, écrit</i> and <i>ouvert</i>." },
+        { "t": "table", "head": ["The thing", "In the perfect", "In English"], "rows": [
+          ["le carnet", "je l'ai trouvé", "I found it"],
+          ["la montre", "je l'ai trouvée", "I found it"],
+          ["les carnets", "je les ai trouvés", "I found them"],
+          ["les lunettes (f)", "je les ai trouvées", "I found them"],
+          ["la lettre", "je l'ai écrite", "I wrote it"],
+          ["les clés", "je les ai prises", "I took them"]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "<i>Lui</i> and <i>leur</i> never change the participle: <i>Leïla ? Je lui ai parlé.</i> (Leïla? I spoke to her.)" },
+        { "t": "ex", "items": [
+          { "x": "Ta montre ? Je l'ai trouvée dans ta poche.", "en": "Your watch? I found it in your pocket." },
+          { "x": "Mes lunettes ? Je ne les ai pas vues.", "en": "My glasses? I haven't seen them." },
+          { "x": "La bague ? Sa grand-mère l'a cachée dans un tiroir.", "en": "The ring? Her grandmother hid it in a drawer." },
+          { "x": "Ce petit objet ? Théo l'a découvert dans un tiroir.", "en": "This little thing? Théo found it in a drawer." },
+          { "x": "J'ai écrit à Karim, mais il ne m'a pas répondu.", "en": "I wrote to Karim, but he didn't answer me." },
+          { "x": "Le parapluie rouge ? Quelqu'un l'a remarqué dans le tram.", "en": "The red umbrella? Someone noticed it on the tram." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Je lui ai vu</i> is wrong: <i>voir</i> has no <i>à</i>. <i>Je l'ai vu.</i><br><i>Je l'ai téléphoné</i> is wrong: it's <i>téléphoner à</i>. <i>Je lui ai téléphoné.</i>" }
+      ],
+      "rules": [
+        "Pronoun before the helper: je l'ai vu, je lui ai écrit",
+        "à + person: lui, leur. No à: le, la, les",
+        "Not: je ne l'ai pas vu, je ne lui ai pas encore écrit",
+        "aller, pouvoir + infinitive: je vais le chercher",
+        "la, les before avoir: je l'ai trouvée, je les ai prises"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Le carnet ? Je ___ ai trouvé dans ma poche.", "options": ["le", "lui", "l'"], "answer": 2, "why": "Trouver has no à, so le, and le becomes l' before ai." },
+            { "q": "Ma mère ? Je ___ ai écrit hier.", "options": ["lui", "l'", "la"], "answer": 0, "why": "Écrire à: lui." },
+            { "q": "Les lettres de Leïla, je les ai ___.", "options": ["lu", "lues", "lus"], "answer": 1, "why": "Les = les lettres, feminine plural: lues." },
+            { "q": "Ta montre ? Je l'ai ___ sous la table.", "options": ["trouvés", "trouvé", "trouvée"], "answer": 2, "why": "L' = la montre, feminine: trouvée." },
+            { "q": "What is true?", "x": "Je ne lui ai pas encore écrit.", "options": ["He hasn't written to me yet.", "I haven't written to him or her yet.", "I wrote to him yesterday."], "answer": 1, "why": "Lui = to him, to her. Pas encore = not yet." },
+            { "q": "Who waited?", "x": "Samia ? On l'a attendue une heure devant le cinéma.", "options": ["Samia", "We did", "Samia's friends"], "answer": 1, "why": "On = we. L' = Samia." },
+            { "q": "Who didn't answer?", "x": "Ils m'ont appelé, mais je ne leur ai pas répondu.", "options": ["I didn't", "They didn't", "Nobody called"], "answer": 0, "why": "Je ne leur ai pas répondu = I didn't answer them." },
+            { "q": "You found Leïla's photo in a drawer. What do you tell her?", "options": ["Je lui ai trouvée dans un tiroir.", "J'ai la trouvée dans un tiroir.", "Je l'ai trouvée dans un tiroir."], "answer": 2, "why": "Trouver has no à, and l' goes before the helper." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The pronoun",
+          "help": "Write le, la, les, lui or leur. Use l' before a vowel.",
+          "items": [
+            { "q": "Les bijoux de Leïla ? Elle ___ a cachés dans une boîte.", "x": "les", "en": "Leïla's jewellery? She hid it in a box.", "why": "Cacher has no à. Les bijoux: les." },
+            { "q": "J'ai vu Théo et je ___ ai dit bonjour.", "x": "lui", "en": "I saw Théo and I said hello to him.", "why": "Dire à: lui." },
+            { "q": "Mes voisins ? Je ___ ai téléphoné ce matin.", "x": "leur", "en": "My neighbours? I phoned them this morning.", "why": "Téléphoner à, several people: leur." },
+            { "q": "Le portable de Samia ? Elle ___ a oublié au travail.", "x": "l'", "en": "Samia's mobile? She left it at work.", "why": "Le becomes l' before a." },
+            { "q": "Lucien ne ___ a pas encore parlé. (to Nina)", "x": "lui", "en": "Lucien hasn't spoken to her yet.", "why": "Parler à: lui." },
+            { "q": "Ton parapluie ? Je ne ___ ai pas vu.", "x": "l'", "en": "Your umbrella? I haven't seen it.", "why": "Voir has no à. Le becomes l' before ai." },
+            { "q": "Tes amies ? Je ___ ai attendues devant le cinéma.", "x": "les", "en": "Your friends? I waited for them in front of the cinema.", "why": "Attendre has no à: les. Attendues agrees with les amies." },
+            { "q": "Ma grand-mère ? Je ___ ai envoyé une carte.", "x": "lui", "en": "My grandmother? I sent her a card.", "why": "Envoyer à: lui." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I haven't seen him.", "x": "Je ne l'ai pas vu.", "why": "Ne before l', pas after the helper." },
+            { "en": "She wrote to them.", "x": "Elle leur a écrit.", "why": "Écrire à: leur, with no s." },
+            { "en": "We called him yesterday.", "x": "Nous l'avons appelé hier.", "alts": ["On l'a appelé hier.", "Hier, nous l'avons appelé.", "Hier, on l'a appelé."], "why": "Appeler has no à: l'." },
+            { "en": "Did you answer him? (to a friend)", "x": "Tu lui as répondu ?", "alts": ["Est-ce que tu lui as répondu ?", "Lui as-tu répondu ?"], "why": "Répondre à: lui, before the helper." },
+            { "en": "I'm going to look for it. (the wallet)", "x": "Je vais le chercher.", "why": "With aller + infinitive, le goes before the infinitive." },
+            { "en": "He hasn't written to her yet.", "x": "Il ne lui a pas encore écrit.", "why": "Ne lui a pas encore: pas encore after the helper." },
+            { "en": "He called me.", "x": "Il m'a appelé.", "alts": ["Il m'a appelée.", "Il m'a téléphoné."], "why": "Me becomes m' before a." },
+            { "en": "Her purse? She lost it on the tram.", "x": "Son porte-monnaie ? Elle l'a perdu dans le tram.", "alts": ["Son porte-monnaie ? Elle l'a perdu dans le tramway."], "why": "Le porte-monnaie: l' before a." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "I didn't see it.", "x": "Je ne l'ai pas vu.", "chips": ["je", "ne", "l'ai", "pas", "vu"] },
+            { "en": "We haven't answered them yet.", "x": "Nous ne leur avons pas encore répondu.", "chips": ["nous", "ne", "leur", "avons", "pas", "encore", "répondu"] },
+            { "en": "Where did you find it? (to a friend)", "x": "Tu l'as trouvé où ?", "chips": ["tu", "l'as", "trouvé", "où"] },
+            { "en": "She has never read them.", "x": "Elle ne les a jamais lus.", "chips": ["elle", "ne", "les", "a", "jamais", "lus"] },
+            { "en": "I'm going to write to him tonight.", "x": "Je vais lui écrire ce soir.", "chips": ["je", "vais", "lui", "écrire", "ce", "soir"], "alts": ["Ce soir, je vais lui écrire."] },
+            { "en": "Whose is this rucksack?", "x": "C'est à qui, ce sac à dos ?", "chips": ["c'est", "à", "qui,", "ce", "sac", "à", "dos"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Think of something you once lost. Say what it was, where you lost it, who found it and who you told.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "le, la, les, lui or leur before the helper", "type": "regex", "pattern": "\\b(l['’]|les |lui |leur )(ai|as|a|avons|avez|ont)\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "J'ai perdu ma bague dans la cuisine. Je l'ai cherchée pendant deux jours. Mon fils l'a trouvée sous la table ! Je lui ai donné un gâteau."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-01-l2",
+      "title": "Nobody, nothing, not yet",
+      "canDo": "say nobody came, nothing has changed, not yet and still not",
+      "intro": "Personne means nobody and rien means nothing. Both go with ne. This lesson also has déjà (already), pas encore (not yet) and toujours pas (still not) with the perfect.",
+      "words": [
+        { "x": "un plancher", "en": "a wooden floor" },
+        { "x": "une planche", "en": "a board, a plank" },
+        { "x": "un clou", "en": "a nail" },
+        { "x": "un mur", "en": "a wall" },
+        { "x": "le sol", "en": "the floor, the ground" },
+        { "x": "un trou", "en": "a hole" },
+        { "x": "un grenier", "en": "an attic" },
+        { "x": "une cave", "en": "a cellar" },
+        { "x": "un carton", "en": "a cardboard box" },
+        { "x": "le ménage", "en": "the housework" },
+        { "x": "ranger", "en": "to tidy, put away" },
+        { "x": "vide", "en": "empty" },
+        { "x": "plein / pleine", "en": "full" },
+        { "x": "retirer", "en": "to take out, take off" },
+        { "x": "récupérer", "en": "to get back" },
+        { "x": "personne (ne)", "en": "nobody" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Nothing and nobody" },
+        { "t": "p", "html": "In the perfect, <i>rien</i> goes before the past participle and <i>personne</i> after it. With an infinitive it's the same: <i>rien</i> before, <i>personne</i> after." },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["je n'ai rien vu", "I saw nothing, I didn't see anything"],
+          ["je n'ai rien trouvé", "I found nothing"],
+          ["je n'ai vu personne", "I saw nobody, I didn't see anyone"],
+          ["il n'a appelé personne", "he called nobody"],
+          ["je ne peux rien dire", "I can't say anything"],
+          ["je ne veux voir personne", "I don't want to see anyone"]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "Nobody and nothing as the subject" },
+        { "t": "p", "html": "They start the sentence, still with <i>ne</i>." },
+        { "t": "list", "items": [
+          "<i>Personne n'est venu.</i>: Nobody came.",
+          "<i>Personne ne m'a appelé.</i>: Nobody called me.",
+          "<i>Rien n'a changé.</i>: Nothing has changed.",
+          "<i>Rien ne marche.</i>: Nothing works."
+        ] },
+        { "t": "h", "text": "Short answers" },
+        { "t": "list", "items": [
+          "<i>Qui a téléphoné ? Personne.</i>: Who phoned? Nobody.",
+          "<i>Qu'est-ce que tu as trouvé ? Rien.</i>: What did you find? Nothing.",
+          "<i>Quelqu'un a appelé ? Non, personne.</i>: Did anyone call? No, nobody.",
+          "<i>Tu as vu quelque chose ? Non, rien.</i>: Did you see anything? No, nothing."
+        ] },
+        { "t": "h", "text": "Already, not yet, still not" },
+        { "t": "p", "html": "In the perfect these go between the helper and the past participle." },
+        { "t": "table", "head": ["Word", "Means", "Example", "In English"], "rows": [
+          ["déjà", "already, ever", "Je l'ai déjà lu.", "I've already read it."],
+          ["pas encore", "not yet", "Je ne l'ai pas encore lu.", "I haven't read it yet."],
+          ["toujours pas", "still not", "Il n'a toujours pas répondu.", "He still hasn't answered."],
+          ["jamais", "never", "Je ne suis jamais allé à Morteau.", "I've never been to Morteau."],
+          ["plus", "not any more", "Il n'a plus téléphoné.", "He didn't phone again."]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "<i>Tu as déjà ... ?</i> asks have you ever: <i>Tu as déjà vu cette photo ? Non, jamais.</i> (Have you ever seen this photo? No, never.)" },
+        { "t": "p", "html": "In writing <i>ne</i> is always there. Friends often leave it out when they talk: <i>j'ai rien vu</i>." },
+        { "t": "ex", "items": [
+          { "x": "Personne n'a jamais retiré les planches.", "en": "Nobody has ever taken up the boards." },
+          { "x": "J'ai rangé le grenier, mais je n'ai rien trouvé.", "en": "I tidied the attic, but I didn't find anything." },
+          { "x": "Il y a un trou dans le mur, et personne ne l'a remarqué.", "en": "There's a hole in the wall, and nobody has noticed it." },
+          { "x": "Tu as fait le ménage ? Non, pas encore.", "en": "Have you done the housework? No, not yet." },
+          { "x": "Le carton est plein de vieux clous.", "en": "The box is full of old nails." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Je n'ai pas vu personne</i> is wrong: there's no <i>pas</i> with <i>personne, rien</i> or <i>jamais</i>. <i>Je n'ai vu personne.</i><br><i>Personne ne sont venus</i> is wrong: the verb is singular. <i>Personne n'est venu.</i>" }
+      ],
+      "rules": [
+        "nothing: je n'ai rien vu. nobody: je n'ai vu personne",
+        "Personne n'est venu. Rien n'a changé. No pas.",
+        "déjà, pas encore, toujours pas, jamais: between the helper and the participle",
+        "Tu as déjà ... ? Have you ever ...?"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Nobody came.", "options": ["Personne n'est venu.", "Personne n'est pas venu.", "Personne ne sont venus."], "answer": 0, "why": "Ne with no pas, and a singular verb." },
+            { "q": "I found nothing.", "options": ["Je n'ai trouvé rien.", "Je n'ai rien trouvé.", "Je n'ai pas rien trouvé."], "answer": 1, "why": "Rien goes before the participle." },
+            { "q": "I saw nobody.", "options": ["Je n'ai personne vu.", "Je n'ai pas vu personne.", "Je n'ai vu personne."], "answer": 2, "why": "Personne goes after the participle, with no pas." },
+            { "q": "What is true?", "x": "Il n'a toujours pas répondu.", "options": ["He has never answered.", "He still hasn't answered.", "He has already answered."], "answer": 1, "why": "Toujours pas = still not." },
+            { "q": "What is the cellar like?", "x": "Rien n'a changé dans la cave.", "options": ["Just as it was", "Empty now", "Full of new boxes"], "answer": 0, "why": "Rien n'a changé = nothing has changed." },
+            { "q": "Has the person answering ever eaten a galette?", "x": "Tu as déjà mangé une galette ? Non, jamais.", "options": ["Yes, once", "Not yet today", "No, never"], "answer": 2, "why": "Tu as déjà ... ? = have you ever ...? Jamais = never." },
+            { "q": "What is in the box?", "x": "J'ai ouvert le carton : il est vide.", "options": ["Old nails", "Nothing", "A photo"], "answer": 1, "why": "Vide = empty." },
+            { "q": "Someone asks who phoned. Nobody did. What do you say?", "options": ["Personne.", "Rien.", "Jamais."], "answer": 0, "why": "Personne = nobody." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The missing word",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "Je n'ai ___ vu dans le grenier. (nothing)", "x": "rien", "en": "I didn't see anything in the attic.", "why": "Rien before the participle." },
+            { "q": "Il n'a appelé ___. (nobody)", "x": "personne", "en": "He called nobody.", "why": "Personne after the participle." },
+            { "q": "___ n'a remarqué le trou dans le mur. (nobody)", "x": "Personne", "alts": ["personne"], "en": "Nobody noticed the hole in the wall.", "why": "Personne as the subject, with ne." },
+            { "q": "Tu as récupéré tes cartons ? Non, pas ___.", "x": "encore", "en": "Have you got your boxes back? No, not yet.", "why": "Pas encore = not yet." },
+            { "q": "Elle n'a ___ pas répondu à ma lettre. (still)", "x": "toujours", "en": "She still hasn't answered my letter.", "why": "Toujours pas = still not." },
+            { "q": "Je ne suis ___ allée à la Citadelle. (never)", "x": "jamais", "en": "I've never been to the Citadelle.", "why": "Jamais between the helper and the participle." },
+            { "q": "___ ne marche dans cette maison ! (nothing)", "x": "Rien", "alts": ["rien"], "en": "Nothing works in this house!", "why": "Rien as the subject, with ne." },
+            { "q": "Tu as ___ rangé la cave ? (already)", "x": "déjà", "en": "Have you already tidied the cellar?", "why": "Déjà between the helper and the participle." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Nobody has phoned.", "x": "Personne n'a téléphoné.", "alts": ["Personne n'a appelé."], "why": "Personne first, with ne and no pas." },
+            { "en": "I didn't find anything in the cellar.", "x": "Je n'ai rien trouvé dans la cave.", "alts": ["Je n'ai rien trouvé à la cave."], "why": "Rien before the participle." },
+            { "en": "We saw nobody.", "x": "Nous n'avons vu personne.", "alts": ["On n'a vu personne."], "why": "Personne after the participle." },
+            { "en": "Nothing has changed.", "x": "Rien n'a changé.", "why": "Rien first, with ne." },
+            { "en": "Have you already tidied your room? (to a friend)", "x": "Tu as déjà rangé ta chambre ?", "alts": ["Est-ce que tu as déjà rangé ta chambre ?", "As-tu déjà rangé ta chambre ?"], "why": "Déjà between the helper and the participle." },
+            { "en": "She still hasn't called me.", "x": "Elle ne m'a toujours pas appelé.", "alts": ["Elle ne m'a toujours pas appelée.", "Elle ne m'a toujours pas téléphoné."], "why": "Ne before m'a, toujours pas after it." },
+            { "en": "I don't want to see anybody.", "x": "Je ne veux voir personne.", "why": "Personne after the infinitive." },
+            { "en": "There's nothing on the floor.", "x": "Il n'y a rien sur le sol.", "alts": ["Il n'y a rien par terre."], "why": "Il n'y a rien = there's nothing." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "I haven't done the housework yet.", "x": "Je n'ai pas encore fait le ménage.", "chips": ["je", "n'ai", "pas", "encore", "fait", "le", "ménage"] },
+            { "en": "Nobody has taken up the boards.", "x": "Personne n'a retiré les planches.", "chips": ["personne", "n'a", "retiré", "les", "planches"] },
+            { "en": "He can't say anything.", "x": "Il ne peut rien dire.", "chips": ["il", "ne", "peut", "rien", "dire"] },
+            { "en": "I've never seen this hole.", "x": "Je n'ai jamais vu ce trou.", "chips": ["je", "n'ai", "jamais", "vu", "ce", "trou"] },
+            { "en": "Did anyone call? No, nobody.", "x": "Quelqu'un a appelé ? Non, personne.", "chips": ["quelqu'un", "a", "appelé", "non,", "personne"] },
+            { "en": "Nobody has been up to the attic.", "x": "Personne n'est monté au grenier.", "chips": ["personne", "n'est", "monté", "au", "grenier"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Think of an attic, a cellar or a cupboard you know. What is in it? What have you never done there, or not done yet?",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "rien, personne, jamais, pas encore or toujours pas", "type": "regex", "pattern": "\\b(rien|personne|jamais|pas encore|toujours pas)\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Chez mes parents, il y a un grenier plein de cartons. Personne ne l'a rangé depuis dix ans. Je n'ai jamais ouvert les vieux cartons de mon grand-père, et je n'ai pas encore trouvé le temps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-01-l3",
+      "title": "News of people, and saying sorry",
+      "canDo": "ask for and give news, say sorry and end a friendly message",
+      "intro": "Recevoir (to receive), envoyer (to send) and croire (to believe, think) are irregular. Then come the phrases for asking for news, saying sorry and ending a friendly message.",
+      "words": [
+        { "x": "recevoir", "en": "to receive, get" },
+        { "x": "envoyer", "en": "to send" },
+        { "x": "croire", "en": "to believe, think" },
+        { "x": "des nouvelles (f)", "en": "news (of people)" },
+        { "x": "désolé / désolée", "en": "sorry" },
+        { "x": "une excuse", "en": "an apology, an excuse" },
+        { "x": "un petit-fils / une petite-fille", "en": "a grandson / a granddaughter" },
+        { "x": "un veuf / une veuve", "en": "a widower / a widow" },
+        { "x": "une maison de retraite", "en": "a care home" },
+        { "x": "déménager", "en": "to move house" },
+        { "x": "un appartement", "en": "a flat" },
+        { "x": "une bise", "en": "a kiss on the cheek" },
+        { "x": "embrasser", "en": "to kiss, hug" },
+        { "x": "le courrier", "en": "the post, mail" },
+        { "x": "un colis", "en": "a parcel" },
+        { "x": "un mail", "en": "an email" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Three verbs" },
+        { "t": "table", "head": ["Person", "recevoir", "envoyer", "croire"], "rows": [
+          ["je, j'", "reçois", "envoie", "crois"],
+          ["tu", "reçois", "envoies", "crois"],
+          ["il, elle, on", "reçoit", "envoie", "croit"],
+          ["nous", "recevons", "envoyons", "croyons"],
+          ["vous", "recevez", "envoyez", "croyez"],
+          ["ils, elles", "reçoivent", "envoient", "croient"],
+          ["perfect", "j'ai reçu", "j'ai envoyé", "j'ai cru"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Ç</i> keeps the s sound before o and u: <i>je reçois, j'ai reçu</i>. Before e it's a plain c: <i>nous recevons</i>. <i>Envoyer</i> has i before a silent e: <i>j'envoie</i>, but <i>nous envoyons</i>." },
+        { "t": "h", "text": "I think that" },
+        { "t": "p", "html": "<i>Croire que</i> + a normal verb. <i>Que</i> is never left out: <i>je crois qu'il est parti</i> (I think he has left)." },
+        { "t": "list", "items": [
+          "<i>je crois que oui</i>: I think so",
+          "<i>je crois que non, je ne crois pas</i>: I don't think so"
+        ] },
+        { "t": "h", "text": "News" },
+        { "t": "list", "items": [
+          "<i>Tu as des nouvelles de Samia ?</i>: Have you heard from Samia?",
+          "<i>Oui, je l'ai vue hier, elle va bien.</i>: Yes, I saw her yesterday, she's well.",
+          "<i>Je n'ai pas de nouvelles de lui.</i>: I haven't heard from him.",
+          "<i>Les nouvelles sont bonnes.</i>: The news is good."
+        ] },
+        { "t": "h", "text": "Saying sorry" },
+        { "t": "list", "items": [
+          "<i>Désolé. Désolée.</i>: Sorry. (a man, a woman)",
+          "<i>Pardon.</i>: Sorry. Excuse me.",
+          "<i>Excuse-moi. Excusez-moi.</i>: Excuse me. Sorry. (tu, vous)",
+          "<i>Désolé d'être en retard.</i>: Sorry I'm late.",
+          "<i>Pardon pour le retard.</i>: Sorry for being late.",
+          "<i>Je te dois des excuses.</i>: I owe you an apology.",
+          "<i>Désolée, je n'ai pas répondu à ton message : je ne l'ai pas vu.</i>: Sorry I didn't answer your message: I didn't see it."
+        ] },
+        { "t": "h", "text": "Ending a friendly message" },
+        { "t": "list", "items": [
+          "<i>Bises</i>: love",
+          "<i>Grosses bises</i>: lots of love",
+          "<i>Je t'embrasse</i>: love (to family and close friends)",
+          "<i>À bientôt</i>: see you soon"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Tu as reçu mon mail ?", "en": "Did you get my email?" },
+          { "x": "Je lui ai envoyé un colis, mais elle ne l'a pas encore reçu.", "en": "I sent her a parcel, but she hasn't received it yet." },
+          { "x": "Je crois qu'elle a déménagé.", "en": "I think she has moved house." },
+          { "x": "Sa grand-mère est veuve, et elle va dans une maison de retraite.", "en": "Her grandmother is a widow, and she's going into a care home." },
+          { "x": "Le courrier arrive à dix heures.", "en": "The post comes at ten." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'ai recevu</i> is wrong: <i>J'ai reçu.</i><br><i>Les nouvelles est bonnes</i> is wrong: <i>nouvelles</i> is plural. <i>Les nouvelles sont bonnes.</i><br><i>Désolé pour être en retard</i> is wrong: <i>Désolé d'être en retard.</i>" }
+      ],
+      "rules": [
+        "recevoir: je reçois, nous recevons, ils reçoivent, j'ai reçu",
+        "envoyer: j'envoie, nous envoyons. croire: je crois, nous croyons, j'ai cru",
+        "I think he left: je crois qu'il est parti",
+        "Tu as des nouvelles de ... ? Je n'ai pas de nouvelles de lui.",
+        "Désolé d'être en retard. Pardon pour le retard."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Tu as ___ mon colis ?", "options": ["recevu", "reçu", "reçue"], "answer": 1, "why": "The participle of recevoir is reçu." },
+            { "q": "Nous ___ beaucoup de courrier.", "options": ["recevons", "reçevons", "reçoivons"], "answer": 0, "why": "C before e, no ç: recevons." },
+            { "q": "Ils ne me ___ pas.", "options": ["croyent", "croivent", "croient"], "answer": 2, "why": "Ils croient: i before the silent ending." },
+            { "q": "What is true?", "x": "Je n'ai pas de nouvelles de Karim.", "options": ["Karim has no news.", "I haven't heard from Karim.", "I don't know Karim."], "answer": 1, "why": "Avoir des nouvelles de = to hear from." },
+            { "q": "What happened in 2019?", "x": "Elle est veuve depuis 2019.", "options": ["Her husband died.", "She moved house.", "She got married."], "answer": 0, "why": "Veuve = widow." },
+            { "q": "What does the person answering think?", "x": "Tu crois qu'il va venir ? Je crois que non.", "options": ["He's coming.", "He isn't coming.", "He came yesterday."], "answer": 1, "why": "Je crois que non = I don't think so." },
+            { "q": "You're meeting a friend and you arrive late. What do you say?", "options": ["Désolé pour être en retard !", "Désolé, je suis retard !", "Désolé d'être en retard !"], "answer": 2, "why": "Désolé de + infinitive." },
+            { "q": "You're ending an email to your sister. What do you write?", "options": ["Cordialement,", "Grosses bises,", "Madame,"], "answer": 1, "why": "Grosses bises = lots of love." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Verb forms",
+          "help": "Write the verb in brackets in the right form.",
+          "items": [
+            { "q": "Je ___ un mail de ma sœur tous les lundis. (recevoir)", "x": "reçois", "en": "I get an email from my sister every Monday.", "why": "Ç before o." },
+            { "q": "Ils ___ des cartes à tous leurs amis. (envoyer)", "x": "envoient", "en": "They send cards to all their friends.", "why": "I before the silent ending." },
+            { "q": "Vous me ___ ? (croire)", "x": "croyez", "en": "Do you believe me?", "why": "Nous croyons, vous croyez: y." },
+            { "q": "Elle a ___ un colis hier. (recevoir)", "x": "reçu", "en": "She received a parcel yesterday.", "why": "Ç before u." },
+            { "q": "Nous ___ une carte à Leïla. (envoyer)", "x": "envoyons", "en": "We're sending Leïla a card.", "why": "Y stays before a sounded ending: envoyons." },
+            { "q": "Tu ___ qu'elle a déménagé ? (croire)", "x": "crois", "en": "Do you think she has moved house?", "why": "Tu crois." },
+            { "q": "Les enfants ___ beaucoup de courrier. (recevoir)", "x": "reçoivent", "en": "The children get a lot of post.", "why": "Ils reçoivent." },
+            { "q": "Je lui ___ trois mails. (envoyer, perfect)", "x": "ai envoyé", "en": "I sent him three emails.", "why": "Envoyer takes avoir: ai envoyé." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Have you heard from Leïla? (to a friend)", "x": "Tu as des nouvelles de Leïla ?", "alts": ["Est-ce que tu as des nouvelles de Leïla ?", "As-tu des nouvelles de Leïla ?"], "why": "Avoir des nouvelles de = to hear from." },
+            { "en": "I think she has moved house.", "x": "Je crois qu'elle a déménagé.", "alts": ["Je pense qu'elle a déménagé."], "why": "Que is never left out." },
+            { "en": "Sorry I'm late. (a woman speaking)", "x": "Désolée d'être en retard.", "alts": ["Pardon pour le retard.", "Désolée pour le retard.", "Désolée, je suis en retard.", "Pardon d'être en retard.", "Excusez-moi pour le retard.", "Excuse-moi pour le retard."], "why": "Désolée de + infinitive." },
+            { "en": "We received a parcel this morning.", "x": "Nous avons reçu un colis ce matin.", "alts": ["On a reçu un colis ce matin.", "Ce matin, nous avons reçu un colis.", "Ce matin, on a reçu un colis."], "why": "Reçu, with ç." },
+            { "en": "Excuse me, sir.", "x": "Excusez-moi, monsieur.", "alts": ["Pardon, monsieur."], "why": "Excusez-moi to someone you say vous to." },
+            { "en": "I sent her an email, but she hasn't answered yet.", "x": "Je lui ai envoyé un mail, mais elle n'a pas encore répondu.", "alts": ["Je lui ai envoyé un mail mais elle n'a pas encore répondu.", "Je lui ai envoyé un mail, mais elle ne m'a pas encore répondu."], "why": "Envoyer à: lui." },
+            { "en": "Her grandson lives in a flat in Planoise.", "x": "Son petit-fils habite dans un appartement à Planoise.", "alts": ["Son petit-fils habite un appartement à Planoise."], "why": "Petit-fils = grandson." },
+            { "en": "I don't think so.", "x": "Je crois que non.", "alts": ["Je ne crois pas.", "Je ne pense pas.", "Je pense que non."], "why": "Je crois que non = I don't think so." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "Je t'embrasse", "en": "Love (end of a letter)" },
+            { "x": "Grosses bises", "en": "Lots of love" },
+            { "x": "À bientôt", "en": "See you soon" },
+            { "x": "Pardon pour le retard", "en": "Sorry for being late" },
+            { "x": "Je crois que oui", "en": "I think so" },
+            { "x": "Je te dois des excuses", "en": "I owe you an apology" },
+            { "x": "le courrier", "en": "the post" },
+            { "x": "une petite-fille", "en": "a granddaughter" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write a short message to someone in your family: give them one piece of news, ask for theirs, and end it as people do in French.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "Ask for news", "type": "regex", "pattern": "nouvelles|ça va|tu vas bien|vous allez bien", "flags": "i" },
+                { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|vous embrasse|[àa] bient[ôo]t", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Salut Marc ! Désolé, je n'ai pas répondu à ton mail. Ici, tout va bien : j'ai reçu une lettre de grand-mère hier. Et toi, tu as des nouvelles de Julie ? Grosses bises, Paul"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-01-story",
+      "title": "La troisième planche",
+      "band": "A2",
+      "recap": "Nina Walsh, from Leeds, is the English assistant at a lycée in Besançon. She lives at 12, rue du Cadran with Samia, a nurse. All year, postcards signed J. came for the watchmaker's shop downstairs, shut for thirty years. In May, Jeanne Roussel came back by bicycle and met Lucien Morel on the pont Battant at ten past four. The stopped clock in Nina's room runs again, and on its back Théo has written his name under Morel and Roussel.",
+      "cast": [
+        ["Nina", "from Leeds, the English assistant at a lycée"],
+        ["Samia", "Nina's flatmate, a nurse"],
+        ["Leïla", "Samia's grandmother, 84"],
+        ["Rachid", "Leïla's husband, died in 2019"],
+        ["Lucien", "a watchmaker, 74, on the first floor"],
+        ["Jeanne", "a watchmaker, Lucien's old partner"],
+        ["Théo", "Claire's son, 15, mad about clocks"]
+      ],
+      "paras": [
+        [
+          { "x": "En mai, au 12, rue du Cadran, tout le monde fait le ménage.", "en": "In May, at 12, rue du Cadran, everyone is doing the housework." },
+          { "x": "Lucien et Jeanne vont ouvrir le magasin en septembre, et ils ont rangé les outils, les horloges et les vieux cartons.", "en": "Lucien and Jeanne are going to open the shop in September, and they have tidied the tools, the clocks and the old boxes." },
+          { "x": "Sur la nouvelle enseigne, il y a trois noms : Morel, Roussel et Marchand.", "en": "On the new sign there are three names: Morel, Roussel and Marchand." },
+          { "x": "Nina a encore six semaines de travail au lycée, et pas encore de projet pour l'été.", "en": "Nina has six more weeks of work at the lycée, and no plan for the summer yet." }
+        ],
+        [
+          { "x": "Samedi matin, Samia est arrivée avec sa grand-mère, Leïla Haddad.", "en": "On Saturday morning Samia arrived with her grandmother, Leïla Haddad." },
+          { "x": "Leïla a quatre-vingt-quatre ans.", "en": "Leïla is eighty-four." },
+          { "x": "Elle quitte son appartement de Planoise : en juillet, elle va dans une maison de retraite.", "en": "She is leaving her flat in Planoise: in July she is going into a care home." },
+          { "x": "Bonjour, Nina. Samia m'a beaucoup parlé de vous.", "en": "Hello, Nina. Samia has told me a lot about you.", "s": "Leïla" },
+          { "x": "Je voudrais voir votre chambre une dernière fois.", "en": "I would like to see your room one last time.", "s": "Leïla" },
+          { "x": "Ma chambre ?", "en": "My room?", "s": "Nina" },
+          { "x": "De 1965 à 1975, c'était notre chambre, à Rachid et à moi.", "en": "From 1965 to 1975 it was our room, Rachid's and mine.", "s": "Leïla" },
+          { "x": "Rachid, c'est mon grand-père. Il est mort en 2019.", "en": "Rachid is my grandfather. He died in 2019.", "s": "Samia" }
+        ],
+        [
+          { "x": "Dans la chambre, Leïla n'a rien dit.", "en": "In the room, Leïla said nothing." },
+          { "x": "Elle est restée longtemps devant la fenêtre, et elle a regardé les toits.", "en": "She stayed in front of the window for a long time, and she looked at the roofs." },
+          { "x": "Puis elle a regardé le plancher.", "en": "Then she looked at the floor." },
+          { "x": "Vous avez déjà trouvé quelque chose sous le plancher ?", "en": "Have you ever found anything under the floor?", "s": "Leïla" },
+          { "x": "Non, rien.", "en": "No, nothing.", "s": "Nina" },
+          { "x": "Et avant vous, quelqu'un a retiré une planche ?", "en": "And before you, did anyone take up a board?", "s": "Leïla" },
+          { "x": "Je ne crois pas. Personne n'a jamais touché à ce plancher.", "en": "I don't think so. Nobody has ever touched this floor.", "s": "Nina" },
+          { "x": "Leïla n'a pas répondu.", "en": "Leïla didn't answer." }
+        ],
+        [
+          { "x": "Dans l'escalier, elles ont rencontré Lucien.", "en": "On the stairs they met Lucien." },
+          { "x": "Il a regardé Leïla, et Leïla l'a regardé.", "en": "He looked at Leïla, and Leïla looked at him." },
+          { "x": "Bonjour, madame Haddad.", "en": "Hello, Madame Haddad.", "s": "Lucien" },
+          { "x": "Bonjour, Lucien.", "en": "Hello, Lucien.", "s": "Leïla" },
+          { "x": "Ils n'ont rien dit d'autre.", "en": "They said nothing else." },
+          { "x": "Grand-mère, je ne t'ai jamais vue comme ça.", "en": "Grandma, I've never seen you like that.", "s": "Samia" }
+        ],
+        [
+          { "x": "À la porte de la rue, Leïla a pris la main de Nina.", "en": "At the street door, Leïla took Nina's hand." },
+          { "x": "La troisième planche à partir de la fenêtre.", "en": "The third board from the window.", "s": "Leïla" },
+          { "x": "Pardon ?", "en": "Sorry?", "s": "Nina" },
+          { "x": "Vous m'avez bien entendue. Et personne ne doit savoir.", "en": "You heard me. And nobody must know.", "s": "Leïla" },
+          { "x": "Puis elle est partie avec Samia.", "en": "Then she left with Samia." },
+          { "x": "Le soir, dans sa chambre, Nina a compté les planches : une, deux, trois.", "en": "In the evening, in her room, Nina counted the boards: one, two, three." }
+        ]
+      ],
+      "gloss": [
+        { "x": "c'était", "en": "it was" },
+        { "x": "les toits", "en": "the roofs" },
+        { "x": "toucher à", "en": "to touch, tamper with" },
+        { "x": "rien d'autre", "en": "nothing else" },
+        { "x": "comme ça", "en": "like that" },
+        { "x": "à partir de", "en": "counting from" },
+        { "x": "compter", "en": "to count" }
+      ],
+      "questions": [
+        { "q": "What are Lucien and Jeanne going to do in September?", "options": ["Open the shop", "Sell the clocks", "Leave the house"], "answer": 0 },
+        { "q": "Where is Leïla going in July?", "options": ["To a flat in Planoise", "To a care home", "To her sister's"], "answer": 1 },
+        { "q": "Who is Rachid?", "options": ["Leïla's son", "Lucien's father", "Samia's grandfather"], "answer": 2 },
+        { "q": "What does Leïla ask Nina in the room?", "options": ["If she has ever found something under the floor", "If she likes the room", "If Lucien still lives in the house"], "answer": 0 },
+        { "q": "What do Lucien and Leïla say on the stairs?", "options": ["Nothing at all", "Hello, and nothing else", "They talk for a long time"], "answer": 1 },
+        { "q": "What does Leïla tell Nina at the street door?", "options": ["When she is coming back", "Where Rachid worked", "Which board to look under"], "answer": 2 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-01-t1",
+      "title": "Perdu, trouvé",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Perdu : portefeuille noir", "en": "Lost: black wallet" },
+          { "x": "J'ai perdu mon portefeuille lundi soir, dans le tram, entre la gare Viotte et le pont Battant.", "en": "I lost my wallet on Monday evening, on the tram, between the gare Viotte and the pont Battant." },
+          { "x": "Il est petit et noir, et dedans il y a ma carte d'identité et une photo de mon chien.", "en": "It is small and black, and inside there are my identity card and a photo of my dog." },
+          { "x": "Si vous l'avez trouvé, merci de téléphoner au 06 39 98 41 27.", "en": "If you have found it, please phone 06 39 98 41 27." },
+          { "x": "Récompense : 50 €", "en": "Reward: 50 euros" }
+        ],
+        [
+          { "x": "Trouvé : parapluie rouge", "en": "Found: red umbrella" },
+          { "x": "Quelqu'un a oublié un grand parapluie rouge dans la salle des professeurs il y a trois semaines.", "en": "Someone left a big red umbrella in the staff room three weeks ago." },
+          { "x": "Personne ne l'a récupéré. Il est à l'accueil du lycée.", "en": "Nobody has taken it back. It is at the lycée's reception." }
+        ],
+        [
+          { "x": "Perdues : lunettes bleues", "en": "Lost: blue glasses" },
+          { "x": "Je les ai perdues mardi, à l'arrêt du tram devant le lycée, ou dans le tram.", "en": "I lost them on Tuesday, at the tram stop in front of the lycée, or on the tram." },
+          { "x": "Elles sont dans une petite boîte noire.", "en": "They are in a little black box." },
+          { "x": "Merci de les donner à l'accueil. Léa Martin", "en": "Please give them to reception. Léa Martin" }
+        ],
+        [
+          { "x": "Trouvée : petite bague", "en": "Found: small ring" },
+          { "x": "J'ai trouvé une petite bague dans la cour, jeudi matin.", "en": "I found a small ring in the courtyard on Thursday morning." },
+          { "x": "C'est peut-être un bijou de famille.", "en": "Perhaps it is a family jewel." },
+          { "x": "Elle est à vous ? Venez me voir en salle 12, le lundi ou le jeudi, à midi.", "en": "Is it yours? Come and see me in room 12, on Mondays or Thursdays, at noon." },
+          { "x": "M. Meziane, professeur d'histoire", "en": "Mr Meziane, history teacher" }
+        ],
+        [
+          { "x": "Merci !", "en": "Thank you!" },
+          { "x": "Merci à la personne qui a trouvé mon portable dans le bus 3 et qui l'a donné au chauffeur.", "en": "Thank you to the person who found my mobile on the number 3 bus and gave it to the driver." },
+          { "x": "Je l'ai récupéré hier soir. Hugo", "en": "I got it back last night. Hugo" }
+        ],
+        [
+          { "x": "Perdu : petit carnet vert", "en": "Lost: small green notebook" },
+          { "x": "Il est plein de dessins de Besançon : le pont Battant, la Citadelle, des gens dans le tram.", "en": "It is full of drawings of Besançon: the pont Battant, the Citadelle, people on the tram." },
+          { "x": "Je l'ai cherché dans tout le lycée, mais personne ne l'a vu.", "en": "I have looked for it all over the lycée, but nobody has seen it." },
+          { "x": "Nina Walsh, assistante d'anglais", "en": "Nina Walsh, English assistant" }
+        ]
+      ],
+      "gloss": [
+        { "x": "dedans", "en": "inside" },
+        { "x": "une carte d'identité", "en": "an identity card" },
+        { "x": "merci de", "en": "please" },
+        { "x": "une récompense", "en": "a reward" },
+        { "x": "la salle des professeurs", "en": "the staff room" },
+        { "x": "un arrêt", "en": "a stop" },
+        { "x": "peut-être", "en": "perhaps" },
+        { "x": "un chauffeur", "en": "a driver" },
+        { "x": "un dessin", "en": "a drawing" },
+        { "x": "des gens", "en": "people" }
+      ],
+      "questions": [
+        { "q": "Where was the black wallet lost?", "options": ["At the gare Viotte café", "On the tram", "In the lycée courtyard"], "answer": 1 },
+        { "q": "What will the owner of the wallet give you?", "options": ["50 euros", "A photo of the dog", "A tram ticket"], "answer": 0 },
+        { "q": "Who has taken the red umbrella back?", "options": ["A teacher", "Léa", "Nobody"], "answer": 2 },
+        { "q": "Where should you take Léa's glasses?", "options": ["To room 12", "To reception", "To the tram stop"], "answer": 1 },
+        { "q": "Who found the ring?", "options": ["A history teacher", "Hugo", "Léa"], "answer": 0 },
+        { "q": "Why does Hugo say thank you?", "options": ["Someone found his wallet.", "The driver drove him home.", "Someone found his mobile and gave it to the driver."], "answer": 2 },
+        { "q": "What is in Nina's notebook?", "options": ["Phone numbers", "Drawings of the town", "Her lessons"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "a2-01-t2",
+      "title": "Des nouvelles de Besançon",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Objet : Des nouvelles de Besançon", "en": "Subject: News from Besançon" }
+        ],
+        [
+          { "x": "Chère maman,", "en": "Dear Mum," },
+          { "x": "Merci pour ton colis ! Je l'ai reçu mardi, et les gâteaux, je les ai déjà mangés.", "en": "Thank you for your parcel! I got it on Tuesday, and the cakes, I've already eaten them." },
+          { "x": "Désolée, je n'ai pas répondu à ton mail de dimanche : j'ai eu une semaine très longue.", "en": "Sorry I didn't answer your email from Sunday: I've had a very long week." }
+        ],
+        [
+          { "x": "Au lycée, tout va bien. Encore six semaines, et c'est fini !", "en": "At the lycée everything is fine. Six more weeks, and it's over!" },
+          { "x": "Samia travaille beaucoup la nuit, donc je ne l'ai pas beaucoup vue cette semaine.", "en": "Samia is working a lot at night, so I haven't seen much of her this week." },
+          { "x": "Théo a réparé une deuxième horloge avec Lucien. Il ne parle plus de vélo, il parle de montres !", "en": "Théo has repaired a second clock with Lucien. He doesn't talk about bikes any more, he talks about watches!" },
+          { "x": "Lucien et Jeanne vont ouvrir le magasin en septembre.", "en": "Lucien and Jeanne are going to open the shop in September." },
+          { "x": "Ils m'ont montré la nouvelle enseigne : il y a trois noms, et le troisième, c'est Théo.", "en": "They showed me the new sign: there are three names, and the third one is Théo." }
+        ],
+        [
+          { "x": "Samedi, une vieille dame est venue voir ma chambre.", "en": "On Saturday an old lady came to see my room." },
+          { "x": "C'est la grand-mère de Samia, Leïla. Elle a quatre-vingt-quatre ans, et de 1965 à 1975, c'était sa chambre !", "en": "She's Samia's grandmother, Leïla. She is eighty-four, and from 1965 to 1975 it was her room!" },
+          { "x": "Elle m'a dit une chose bizarre. Je t'explique plus tard.", "en": "She told me something strange. I'll explain later." }
+        ],
+        [
+          { "x": "Tu as des nouvelles de mon frère ? Il ne m'a toujours pas écrit.", "en": "Have you heard from my brother? He still hasn't written to me." },
+          { "x": "Papa m'a demandé quand je rentre à Leeds. Je ne lui ai pas encore répondu.", "en": "Dad asked me when I'm coming home to Leeds. I haven't answered him yet." }
+        ],
+        [
+          { "x": "Je t'embrasse très fort,", "en": "Lots and lots of love," },
+          { "x": "Nina", "en": "Nina" }
+        ]
+      ],
+      "gloss": [
+        { "x": "l'objet (m) d'un mail", "en": "the subject of an email" },
+        { "x": "maman, papa", "en": "Mum, Dad" },
+        { "x": "c'était", "en": "it was" },
+        { "x": "bizarre", "en": "strange" },
+        { "x": "expliquer", "en": "to explain" },
+        { "x": "plus tard", "en": "later" }
+      ],
+      "questions": [
+        { "q": "When did the parcel arrive?", "options": ["On Sunday", "On Tuesday", "On Saturday"], "answer": 1 },
+        { "q": "Why didn't Nina answer her mother's email?", "options": ["Her week was very long.", "She lost her phone.", "She didn't get it."], "answer": 0 },
+        { "q": "Why hasn't Nina seen much of Samia?", "options": ["Samia is away.", "Nina is busy at the lycée.", "Samia works a lot at night."], "answer": 2 },
+        { "q": "Who has Théo repaired a clock with?", "options": ["Lucien", "Jeanne", "Nina"], "answer": 0 },
+        { "q": "Who came to see Nina's room?", "options": ["Lucien's sister", "Samia's grandmother", "A neighbour from the third floor"], "answer": 1 },
+        { "q": "What hasn't Nina answered yet?", "options": ["Her brother's letter", "Samia's message", "When she is coming home to Leeds"], "answer": 2 },
+        { "q": "How old is Leïla? Answer in French.", "accept": ["quatre-vingt-quatre ans", "84 ans", "quatre-vingt-quatre", "84", "Elle a quatre-vingt-quatre ans", "Elle a 84 ans"] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-01-h1",
+      "title": "La salle des profs",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Nina and two colleagues, Karim and Isabelle, in the staff room at the lycée: four short conversations.",
+      "paras": [
+        [
+          { "x": "Nina, désolé, je n'ai pas répondu à ton message hier soir.", "en": "Nina, sorry, I didn't answer your message last night.", "s": "Karim" },
+          { "x": "Ce n'est pas grave. Tu l'as lu ?", "en": "It doesn't matter. Have you read it?", "s": "Nina" },
+          { "x": "Ce matin, oui. J'ai oublié mon portable ici, au lycée !", "en": "This morning, yes. I left my mobile here, at the lycée!", "s": "Karim" },
+          { "x": "Alors, le cinéma, c'est d'accord pour demain ?", "en": "So, is the cinema all right for tomorrow?", "s": "Nina" },
+          { "x": "D'accord, demain soir.", "en": "All right, tomorrow evening.", "s": "Karim" }
+        ],
+        [
+          { "x": "Karim, tu as des nouvelles de madame Petit ?", "en": "Karim, have you heard from Madame Petit?", "s": "Isabelle" },
+          { "x": "Oui, je l'ai vue dimanche, à l'hôpital. Elle va mieux.", "en": "Yes, I saw her on Sunday, at the hospital. She's better.", "s": "Karim" },
+          { "x": "Tant mieux ! Je lui ai envoyé une carte, mais elle ne m'a pas répondu.", "en": "Good! I sent her a card, but she hasn't answered me.", "s": "Isabelle" },
+          { "x": "Elle l'a reçue, je crois. Elle m'a parlé d'une carte avec un chat.", "en": "She got it, I think. She told me about a card with a cat.", "s": "Karim" }
+        ],
+        [
+          { "x": "Isabelle, tu as vu mes lunettes ? Je les ai mises sur la table, ici.", "en": "Isabelle, have you seen my glasses? I put them on the table, here.", "s": "Nina" },
+          { "x": "Non, je ne les ai pas vues. Tu as regardé dans ton sac ?", "en": "No, I haven't seen them. Have you looked in your bag?", "s": "Isabelle" },
+          { "x": "Oui, deux fois. Rien.", "en": "Yes, twice. Nothing.", "s": "Nina" },
+          { "x": "Et sur ta tête ?", "en": "And on your head?", "s": "Isabelle" },
+          { "x": "Oh non. Merci !", "en": "Oh no. Thank you!", "s": "Nina" }
+        ],
+        [
+          { "x": "Karim, merci pour le livre. Je l'ai lu samedi.", "en": "Karim, thanks for the book. I read it on Saturday.", "s": "Isabelle" },
+          { "x": "Il t'a plu ?", "en": "Did you like it?", "s": "Karim" },
+          { "x": "Beaucoup ! Ma fille veut le lire aussi. Je peux le garder une semaine ?", "en": "Very much! My daughter wants to read it too. Can I keep it for a week?", "s": "Isabelle" },
+          { "x": "Bien sûr. Rien ne presse.", "en": "Of course. There's no hurry.", "s": "Karim" }
+        ]
+      ],
+      "gloss": [
+        { "x": "la salle des profs", "en": "the staff room" },
+        { "x": "ce n'est pas grave", "en": "it doesn't matter" },
+        { "x": "tant mieux", "en": "good, so much the better" },
+        { "x": "il t'a plu ?", "en": "did you like it?" },
+        { "x": "rien ne presse", "en": "there's no hurry" },
+        { "x": "un livre", "en": "a book" },
+        { "x": "bien sûr", "en": "of course" }
+      ],
+      "questions": [
+        { "q": "Why is Karim sorry?", "options": ["He forgot the cinema.", "He didn't answer Nina's message.", "He lost Nina's book."], "answer": 1 },
+        { "q": "Where was Karim's mobile last night?", "options": ["At the lycée", "At home", "At the cinema"], "answer": 0 },
+        { "q": "What are Nina and Karim doing tomorrow evening?", "options": ["Visiting Madame Petit", "Reading a book", "Going to the cinema"], "answer": 2 },
+        { "q": "Where did Karim see Madame Petit?", "options": ["At the lycée", "At the hospital", "At her home"], "answer": 1 },
+        { "q": "What does Karim think about Isabelle's card?", "options": ["Madame Petit has received it.", "It hasn't arrived yet.", "Madame Petit didn't like it."], "answer": 0 },
+        { "q": "Where were Nina's glasses?", "options": ["On the table", "In her bag", "On her head"], "answer": 2 },
+        { "q": "What does Isabelle want to do with the book?", "options": ["Give it back today", "Keep it a week for her daughter", "Buy one for her daughter"], "answer": 1 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-01-d1",
+      "title": "Lost things and news",
+      "lines": [
+        { "x": "Ta sœur ? Je l'ai vue hier au marché.", "en": "Your sister? I saw her yesterday at the market." },
+        { "x": "Ton portefeuille ? Je l'ai trouvé sous la table.", "en": "Your wallet? I found it under the table." },
+        { "x": "Les clés, je les ai prises ce matin.", "en": "The keys, I took them this morning." },
+        { "x": "Il l'a appelée, mais elle n'a pas répondu.", "en": "He called her, but she didn't answer." },
+        { "x": "Le mail ? Elle l'a lu ce matin.", "en": "The email? She read it this morning." },
+        { "x": "Personne n'est venu samedi soir.", "en": "Nobody came on Saturday evening." },
+        { "x": "Je n'ai rien vu et je n'ai rien entendu.", "en": "I saw nothing and I heard nothing." },
+        { "x": "Elle n'a pas encore reçu ton colis.", "en": "She hasn't received your parcel yet." },
+        { "x": "Nous avons reçu des nouvelles de Leïla.", "en": "We have had news from Leïla." },
+        { "x": "Il n'a toujours pas répondu à mon mail.", "en": "He still hasn't answered my email." },
+        { "x": "Je lui ai dit la vérité.", "en": "I told him the truth." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-01-tr1",
+      "title": "Nina's diary",
+      "intro": "Nina writes in her diary on the evening of Leïla's visit. It was: c'était.",
+      "lines": [
+        { "en": "Today Samia's grandmother came to see my room.", "x": "Aujourd'hui, la grand-mère de Samia est venue voir ma chambre.", "alts": ["Aujourd'hui la grand-mère de Samia est venue voir ma chambre.", "La grand-mère de Samia est venue voir ma chambre aujourd'hui."] },
+        { "en": "From 1965 to 1975 it was her room.", "x": "De 1965 à 1975, c'était sa chambre.", "alts": ["De 1965 à 1975 c'était sa chambre.", "C'était sa chambre de 1965 à 1975."] },
+        { "en": "She asked me: \"Have you ever found anything under the floor?\"", "x": "Elle m'a demandé : « Vous avez déjà trouvé quelque chose sous le plancher ? »", "alts": ["Elle m'a demandé : « Est-ce que vous avez déjà trouvé quelque chose sous le plancher ? »", "Elle m'a demandé : « Avez-vous déjà trouvé quelque chose sous le plancher ? »", "Elle m'a demandé : « Tu as déjà trouvé quelque chose sous le plancher ? »", "Elle m'a demandé : « Est-ce que tu as déjà trouvé quelque chose sous le plancher ? »"] },
+        { "en": "Nobody has ever taken up the boards.", "x": "Personne n'a jamais retiré les planches.", "alts": ["Personne n'a jamais retiré une planche.", "Personne n'a jamais enlevé les planches."] },
+        { "en": "On the stairs she met Lucien, but they said nothing else.", "x": "Dans l'escalier, elle a rencontré Lucien, mais ils n'ont rien dit d'autre.", "alts": ["Dans l'escalier elle a rencontré Lucien, mais ils n'ont rien dit d'autre.", "Elle a rencontré Lucien dans l'escalier, mais ils n'ont rien dit d'autre.", "Dans l'escalier, elle a vu Lucien, mais ils n'ont rien dit d'autre."] },
+        { "en": "I haven't taken up the third board yet.", "x": "Je n'ai pas encore retiré la troisième planche.", "alts": ["Je n'ai pas encore enlevé la troisième planche."] },
+        { "en": "And I haven't told Samia.", "x": "Et je ne l'ai pas dit à Samia.", "alts": ["Je ne l'ai pas dit à Samia.", "Et je n'ai rien dit à Samia.", "Je n'ai rien dit à Samia.", "Et je ne l'ai pas encore dit à Samia."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-01-b1",
+      "title": "The wallet on the tram",
+      "sents": [
+        { "x": "Lundi, j'ai perdu mon portefeuille dans le tram.", "en": "On Monday I lost my wallet on the tram.", "alts": ["J'ai perdu mon portefeuille dans le tram lundi."] },
+        { "x": "Je l'ai cherché dans mon sac et dans mes poches, mais je ne l'ai pas trouvé.", "en": "I looked for it in my bag and in my pockets, but I didn't find it." },
+        { "x": "Le soir, une dame m'a téléphoné.", "en": "In the evening a lady phoned me.", "alts": ["Le soir, une dame m'a appelé.", "Le soir, une dame m'a appelée."] },
+        { "x": "Elle l'a trouvé dans le tram, près de la porte.", "en": "She found it on the tram, near the door." },
+        { "x": "Je l'ai récupéré mardi matin à la gare Viotte.", "en": "I got it back on Tuesday morning at the gare Viotte." },
+        { "x": "Mes cartes et mes photos sont là.", "en": "My cards and my photos are there." },
+        { "x": "Mais dans le portefeuille, je n'ai pas trouvé mes vingt euros.", "en": "But in the wallet I didn't find my twenty euros." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-01-s1",
+      "title": "Lost property",
+      "brief": "You lost your black rucksack on the tram yesterday evening. You are at the lost property office of the tram company. Say vous. Say what you lost, when and where, describe it, answer the man's question and thank him.",
+      "turns": [
+        {
+          "npc": "Bonjour. Je peux vous aider ?",
+          "npcEn": "Hello. Can I help you?",
+          "intent": "Say hello, and say you've lost your rucksack on the tram.",
+          "accept": ["Bonjour, j'ai perdu mon sac à dos dans le tram.", "Bonjour monsieur, oui. J'ai oublié mon sac à dos dans le tram.", "Bonjour, j'ai perdu mon sac à dos dans le tram hier soir."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:perdu|oubli[eéè]|laiss[eéè])(?![\\p{L}\\d])", "flags": "iu", "label": "say you lost it" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])sac(?![\\p{L}\\d])", "flags": "iu", "label": "say what: your rucksack" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Vous l'avez perdu quand ?",
+          "npcEn": "When did you lose it?",
+          "intent": "Say yesterday evening, at six o'clock.",
+          "accept": ["Hier soir, à six heures.", "Je l'ai perdu hier soir, à six heures.", "Hier, à dix-huit heures."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])hier(?![\\p{L}\\d])", "flags": "iu", "label": "say yesterday" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:heures?|soir|six|dix[^\\p{L}\\d]+huit)(?![\\p{L}\\d])|\\d+[^\\p{L}\\d]*h", "flags": "iu", "label": "say what time" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Vous avez pris le tram où ?",
+          "npcEn": "Where did you get the tram?",
+          "intent": "Say you took it at the gare Viotte and got off at the pont Battant.",
+          "accept": ["Je l'ai pris à la gare Viotte, et je suis descendu au pont Battant.", "Je l'ai pris à la gare Viotte et je suis descendue au pont Battant.", "À la gare Viotte. Je suis descendu au pont Battant."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])viotte(?![\\p{L}\\d])", "flags": "iu", "label": "where you got on: the gare Viotte" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])battant(?![\\p{L}\\d])", "flags": "iu", "label": "where you got off: the pont Battant" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Il est comment, votre sac ?",
+          "npcEn": "What is your bag like?",
+          "intent": "Say it's black and quite big, and there's a notebook and some glasses in it.",
+          "accept": ["Il est noir et assez grand. Dans le sac, il y a un carnet et des lunettes.", "Il est grand et noir, avec un carnet et mes lunettes dedans.", "C'est un grand sac à dos noir, avec un carnet et des lunettes."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])noir(?![\\p{L}\\d])", "flags": "iu", "label": "the colour: black" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])carnets?(?![\\p{L}\\d])", "flags": "iu", "label": "a notebook" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])lunettes?(?![\\p{L}\\d])", "flags": "iu", "label": "glasses" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "On a trouvé un sac à dos noir ce matin. Qu'est-ce qu'il y a sur la première page du carnet ?",
+          "npcEn": "We found a black rucksack this morning. What is on the first page of the notebook?",
+          "intent": "Say your name and your phone number are on it.",
+          "accept": ["Il y a mon nom et mon numéro de téléphone.", "Mon nom et mon numéro de portable.", "Il y a mon nom et mon numéro : 06 39 98 52 10."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:noms?|pr[eé]noms?|m['’]appelle)(?![\\p{L}\\d])", "flags": "iu", "label": "your name" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:num[eé]ros?|t[eé]l[eé]phone|portable)(?![\\p{L}\\d])|\\d\\d", "flags": "iu", "label": "your phone number" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "C'est bien votre sac. Voilà. Vous pouvez signer ici, s'il vous plaît ?",
+          "npcEn": "It's your bag. Here you are. Can you sign here, please?",
+          "intent": "Say yes, thank him and say goodbye.",
+          "accept": ["Oui, d'accord. Merci beaucoup, monsieur. Au revoir !", "Oui. Merci, vous êtes très gentil. Au revoir !", "Bien sûr. Merci beaucoup, et bonne journée !"],
+          "require": [
+            { "type": "regex", "pattern": "^(?![^\\p{L}]*non(?![\\p{L}\\d]))", "flags": "iu", "label": "say yes, not no" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "thank him" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:au[^\\p{L}\\d]+revoir|bonne[^\\p{L}\\d]+(?:journ[eé]e|soir[eé]e))(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-01-k1",
+      "title": "About you, and news of people",
+      "brief": "Answer about yourself and the people you know. Say one or two sentences each time.",
+      "prompts": [
+        {
+          "x": "Tu peux te présenter ? Ton nom, où tu habites, ton travail.",
+          "en": "Can you introduce yourself? Your name, where you live, your job.",
+          "s": "Karim",
+          "hints": ["Je m'appelle ...", "J'habite à ...", "Je suis ..."],
+          "model": [
+            { "x": "Je m'appelle Anna, et j'habite à Manchester.", "en": "My name is Anna, and I live in Manchester." },
+            { "x": "Je suis infirmière dans un grand hôpital.", "en": "I'm a nurse in a big hospital." }
+          ]
+        },
+        {
+          "x": "Tu as eu des nouvelles de ta famille cette semaine ?",
+          "en": "Have you heard from your family this week?",
+          "s": "Samia",
+          "hints": ["Ma sœur m'a téléphoné ...", "Je n'ai pas de nouvelles de ..."],
+          "model": [
+            { "x": "Oui, ma sœur m'a téléphoné dimanche.", "en": "Yes, my sister phoned me on Sunday." },
+            { "x": "Elle a trouvé un nouveau travail, et elle est très contente.", "en": "She has found a new job, and she's very happy." }
+          ]
+        },
+        {
+          "x": "Tu as déjà perdu quelque chose d'important ?",
+          "en": "Have you ever lost something important?",
+          "s": "Karim",
+          "hints": ["Oui, j'ai perdu ...", "Non, jamais."],
+          "model": [
+            { "x": "Oui, j'ai perdu mon passeport il y a deux ans.", "en": "Yes, I lost my passport two years ago." }
+          ]
+        },
+        {
+          "x": "Où est-ce que tu l'as perdu ? Et tu l'as retrouvé ?",
+          "en": "Where did you lose it? And did you find it again?",
+          "s": "Samia",
+          "hints": ["Je l'ai perdu à ...", "Quelqu'un l'a trouvé.", "Je ne l'ai jamais retrouvé."],
+          "model": [
+            { "x": "Je l'ai perdu à la gare, dans un café.", "en": "I lost it at the station, in a café." },
+            { "x": "Un serveur l'a trouvé, et je l'ai récupéré le soir.", "en": "A waiter found it, and I got it back in the evening." }
+          ]
+        },
+        {
+          "x": "À qui est-ce que tu n'as pas encore téléphoné ce mois-ci ?",
+          "en": "Who haven't you phoned yet this month?",
+          "s": "Karim",
+          "hints": ["Je n'ai pas encore téléphoné à ...", "Je vais lui téléphoner ..."],
+          "model": [
+            { "x": "Je n'ai pas encore téléphoné à mon grand-père.", "en": "I haven't phoned my grandfather yet." },
+            { "x": "Je vais lui téléphoner samedi.", "en": "I'm going to phone him on Saturday." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que tu as fait cette semaine pour la première fois ?",
+          "en": "What have you done this week for the first time?",
+          "s": "Samia",
+          "hints": ["Pour la première fois, j'ai ...", "Je n'ai jamais ..."],
+          "model": [
+            { "x": "Cette semaine, j'ai fait une galette pour la première fois.", "en": "This week I made a galette for the first time." },
+            { "x": "Elle n'est pas très belle, mais mes amis l'ont mangée !", "en": "It isn't very pretty, but my friends ate it!" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-01-w1",
+      "title": "Sorry, I lost my phone",
+      "prompt": "Write to a friend (tu). Say sorry that you haven't answered: you lost your phone, someone found it, and you got it back today. Suggest a time to call. 60 to 80 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["Say sorry, and why you didn't answer.", "Where you lost the phone, and who found it.", "When you got it back.", "When you can call, and a friendly ending."],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "Say sorry", "type": "regex", "pattern": "d[ée]sol[ée]|pardon|excuse", "flags": "i" },
+        { "label": "Say how you got it back", "type": "regex", "pattern": "r[ée]cup[ée]r|retrouv", "flags": "i" },
+        { "label": "le, la, les, lui or leur before the helper", "type": "regex", "pattern": "\\b(l['’]|les |lui |leur )(ai|as|a|avons|avez|ont)\\b", "flags": "i" },
+        { "label": "Suggest a time", "type": "regex", "pattern": "\\d+ ?h|heures?|ce soir|demain|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche", "flags": "i" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t", "flags": "i" }
+      ],
+      "model": "Salut Léa ! Désolée, je n'ai pas répondu à tes messages. J'ai perdu mon portable samedi, dans le tram. Je l'ai cherché dans mon sac et chez moi, mais rien. Lundi, un monsieur m'a téléphoné au travail : il l'a trouvé dans le tram, et il l'a donné à l'accueil de la gare. Je l'ai récupéré ce matin ! Je t'appelle ce soir, à huit heures ? Grosses bises, Anna"
+    },
+    {
+      "id": "a2-01-w2",
+      "title": "A year without news",
+      "prompt": "Write an email to a friend you haven't seen for a year. Give news of two people you both know, say what you have done, and say one thing you haven't done yet. 80 to 100 words.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["A greeting, and sorry for the long silence.", "News of two people you both know.", "What you have done this year.", "One thing you haven't done yet.", "A question, and an ending."],
+      "checks": [
+        { "label": "At least 80 words", "type": "minWords", "n": 80 },
+        { "label": "pas encore or toujours pas", "type": "regex", "pattern": "pas encore|toujours pas", "flags": "i" },
+        { "label": "le, la, les, lui or leur before the helper", "type": "regex", "pattern": "\\b(l['’]|les |lui |leur )(ai|as|a|avons|avez|ont)\\b", "flags": "i" },
+        { "label": "A question", "type": "question" },
+        { "label": "A friendly ending", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t", "flags": "i" }
+      ],
+      "model": "Chère Emma, ça fait un an ! Pardon pour ce long silence. Tu vas bien ? J'ai des nouvelles de nos amis. J'ai vu Marc en mars : il a déménagé à Lyon avec sa femme. Et Julie ? Je l'ai rencontrée au marché la semaine dernière, et elle a eu un petit garçon ! Moi, j'ai changé de travail en janvier, et je suis allé au Maroc. Mais je n'ai pas encore trouvé d'appartement : j'habite toujours chez mes parents ! Et toi, tu as des nouvelles de ton frère ? J'attends ton mail. Je t'embrasse, Paul"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "La clé ? Je ne ___ ai pas trouvée.", "options": ["la", "l'", "lui"], "answer": 1, "why": "La becomes l' before ai.", "lesson": "a2-01-l1" },
+    { "kind": "choose", "q": "Mes amis ? Je ___ ai écrit une carte.", "options": ["les", "leurs", "leur"], "answer": 2, "why": "Écrire à, several people: leur, with no s.", "lesson": "a2-01-l1" },
+    { "kind": "choose", "q": "La bague, elle l'a ___ dans sa poche.", "options": ["mise", "mis", "mises"], "answer": 0, "why": "L' = la bague, feminine: mise.", "lesson": "a2-01-l1" },
+    { "kind": "gap", "q": "Ton frère ? Je ___ ai parlé hier soir.", "x": "lui", "en": "Your brother? I talked to him last night.", "why": "Parler à: lui.", "lesson": "a2-01-l1" },
+    { "kind": "type", "en": "I haven't answered them.", "x": "Je ne leur ai pas répondu.", "why": "Répondre à, several people: leur.", "lesson": "a2-01-l1" },
+    { "kind": "order", "en": "We are going to look for him.", "x": "Nous allons le chercher.", "chips": ["nous", "allons", "le", "chercher"], "lesson": "a2-01-l1" },
+    { "kind": "fix", "bad": "Je lui ai vu au marché.", "x": "Je l'ai vu au marché.", "alts": ["Je l'ai vue au marché."], "en": "I saw him at the market.", "why": "Voir has no à: l'.", "lesson": "a2-01-l1" },
+    { "kind": "choose", "q": "Nothing works.", "options": ["Rien marche pas.", "Rien ne marche pas.", "Rien ne marche."], "answer": 2, "why": "Rien first, with ne and no pas.", "lesson": "a2-01-l2" },
+    { "kind": "choose", "q": "Who looked in the cellar?", "x": "Personne n'a cherché dans la cave.", "options": ["Everyone", "Nobody", "Someone"], "answer": 1, "why": "Personne = nobody.", "lesson": "a2-01-l2" },
+    { "kind": "gap", "q": "Il n'a ___ dit. (nothing)", "x": "rien", "en": "He said nothing.", "why": "Rien before the participle.", "lesson": "a2-01-l2" },
+    { "kind": "type", "en": "Nobody has seen my glasses.", "x": "Personne n'a vu mes lunettes.", "why": "Personne first, with ne and no pas.", "lesson": "a2-01-l2" },
+    { "kind": "type", "en": "I haven't tidied the attic yet.", "x": "Je n'ai pas encore rangé le grenier.", "why": "Pas encore after the helper.", "lesson": "a2-01-l2" },
+    { "kind": "fix", "bad": "Je n'ai pas vu personne dans le grenier.", "x": "Je n'ai vu personne dans le grenier.", "en": "I didn't see anyone in the attic.", "why": "No pas with personne.", "lesson": "a2-01-l2" },
+    { "kind": "order", "en": "He still hasn't called.", "x": "Il n'a toujours pas appelé.", "chips": ["il", "n'a", "toujours", "pas", "appelé"], "lesson": "a2-01-l2" },
+    { "kind": "choose", "q": "Hier, j'ai ___ une lettre de Leïla.", "options": ["reçu", "recevu", "reçue"], "answer": 0, "why": "Reçu, and no agreement: the letter comes after the verb.", "lesson": "a2-01-l3" },
+    { "kind": "choose", "q": "When did the person answering see Samia?", "x": "Tu as des nouvelles de Samia ? Oui, je l'ai vue hier.", "options": ["Today", "Yesterday", "Not yet"], "answer": 1, "why": "Hier = yesterday.", "lesson": "a2-01-l3" },
+    { "kind": "choose", "q": "You haven't answered a friend's message for a week. What do you write?", "options": ["Désolé, je n'ai pas répondu ton message.", "Désolé, je n'ai pas répondu à ton message.", "Désolé de pas répondu à ton message."], "answer": 1, "why": "Répondre à.", "lesson": "a2-01-l3" },
+    { "kind": "gap", "q": "Mes parents ___ que je rentre en juin. (croire)", "x": "croient", "en": "My parents think I'm coming home in June.", "why": "Ils croient.", "lesson": "a2-01-l3" },
+    { "kind": "type", "en": "Did you get my email? (to a friend)", "x": "Tu as reçu mon mail ?", "alts": ["Est-ce que tu as reçu mon mail ?", "As-tu reçu mon mail ?"], "why": "Reçu, with ç.", "lesson": "a2-01-l3" },
+    { "kind": "fix", "bad": "Je crois il a déménagé.", "x": "Je crois qu'il a déménagé.", "en": "I think he has moved house.", "why": "Que is never left out.", "lesson": "a2-01-l3" }
+  ]
+}

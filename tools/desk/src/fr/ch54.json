@@ -1,0 +1,1206 @@
+{
+  "id": "b2-08",
+  "band": "B2",
+  "n": 8,
+  "title": "It's done, it sells",
+  "goal": "Use the passive in every tense and its other forms (ça se vend, se faire + infinitive, il a été décidé que), and explain science, technology, the internet and how things work.",
+  "canDo": [
+    "use the passive in every tense, the future perfect and the past infinitive included: après avoir été réparée",
+    "say what is usually done with se + verb: ça se vend bien, ça ne se fait pas",
+    "say what happened to you with se faire + infinitive: il s'est fait voler son vélo",
+    "read and write official forms: il a été décidé que, il est demandé aux voyageurs de",
+    "explain how a machine, a watch or a website works",
+    "follow a science chronique, and the opening of a lecture heard once"
+  ],
+  "lessons": [
+    {
+      "id": "b2-08-l1",
+      "title": "It will have been repaired: the passive in full",
+      "canDo": "use the passive in every tense, with par or de, and use on where French prefers it",
+      "intro": "The passive is être in the tense you need + the past participle, which agrees with the subject. It is common in writing and in the news; in speech French more often says on. Then words for science and inventions.",
+      "words": [
+        { "x": "une invention", "en": "an invention" },
+        { "x": "inventer", "en": "to invent" },
+        { "x": "un inventeur / une inventrice", "en": "an inventor" },
+        { "x": "une innovation", "en": "an innovation" },
+        { "x": "innover", "en": "to innovate" },
+        { "x": "innovant / innovante", "en": "innovative" },
+        { "x": "un prototype", "en": "a prototype" },
+        { "x": "la technologie", "en": "technology" },
+        { "x": "technologique", "en": "technological" },
+        { "x": "un procédé", "en": "a process" },
+        { "x": "un dispositif", "en": "a device" },
+        { "x": "un mécanisme", "en": "a mechanism" },
+        { "x": "mécanique", "en": "mechanical" },
+        { "x": "le fonctionnement", "en": "the working, how it works" },
+        { "x": "identifier", "en": "to identify" },
+        { "x": "l'identification (f)", "en": "identification" },
+        { "x": "une découverte", "en": "a discovery" },
+        { "x": "breveter", "en": "to patent" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Form" },
+        { "t": "table", "head": ["Tense", "Passive", "In English"], "rows": [
+          ["present", "la montre est réparée", "the watch is repaired"],
+          ["perfect", "la montre a été réparée", "the watch has been repaired, was repaired"],
+          ["imperfect", "la montre était réparée", "the watch was (being) repaired"],
+          ["pluperfect", "la montre avait été réparée", "the watch had been repaired"],
+          ["future", "la montre sera réparée", "the watch will be repaired"],
+          ["future perfect", "la montre aura été réparée", "the watch will have been repaired"],
+          ["conditional", "la montre serait réparée", "the watch would be repaired"],
+          ["past conditional", "la montre aurait été réparée", "the watch would have been repaired"],
+          ["present subjunctive", "qu'elle soit réparée", "that it is repaired"],
+          ["past subjunctive", "qu'elle ait été réparée", "that it has been repaired"],
+          ["infinitive", "être réparée", "to be repaired"],
+          ["past infinitive", "avoir été réparée", "to have been repaired"]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "The participle agrees with the subject: <i>les pièces ont été changées</i>, <i>la décision a été prise</i>. <i>Été</i> never changes. After <i>après</i>, the past infinitive: <i>Après avoir été réparée, la pendule a sonné.</i> (After being repaired, the clock struck.) In writing you will also see <i>ayant été réparée</i> (having been repaired)." },
+        { "t": "h", "text": "par or de" },
+        { "t": "list", "items": [
+          "<i>La décision a été prise par le conseil.</i> The decision was taken by the council.",
+          "<i>Le prototype a été inventé par une jeune ingénieure.</i> The prototype was invented by a young engineer.",
+          "<i>Elle est aimée de tous.</i> She is loved by everyone.",
+          "<i>Le village est entouré de forêts.</i> The village is surrounded by forests.",
+          "<i>La réunion sera suivie d'un débat.</i> The meeting will be followed by a debate."
+        ] },
+        { "t": "p", "html": "<i>Par</i> says who or what does it. <i>De</i> comes after verbs of feeling and of state: <i>aimé de, respecté de, connu de, entouré de, suivi de, accompagné de, couvert de</i>." },
+        { "t": "h", "text": "In speech: on" },
+        { "t": "p", "html": "In speech French more often says <i>on</i>: <i>On a réparé la pendule.</i> Only a direct object can become the subject of a passive. With <i>dire à, demander à, donner à</i>, use <i>on</i>: <i>On m'a dit que</i> (I was told that), <i>On lui a donné un livre</i> (she was given a book), <i>On a demandé à Lucien de venir</i> (Lucien was asked to come)." },
+        { "t": "h", "text": "Science and inventions" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["une invention, inventer, un inventeur, une inventrice", "an invention, to invent, an inventor"],
+          ["une découverte", "a discovery"],
+          ["une innovation, innover, un procédé innovant", "an innovation, to innovate, an innovative process"],
+          ["un prototype", "a prototype"],
+          ["breveter une invention", "to patent an invention"],
+          ["un dispositif de sécurité", "a safety device"],
+          ["un mécanisme, une pièce mécanique", "a mechanism, a mechanical part"],
+          ["le fonctionnement d'une machine", "how a machine works"],
+          ["identifier une panne; l'identification", "to identify a fault; identification"],
+          ["la technologie, technologique", "technology, technological"]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Future", "Perfect"], "rows": [
+          ["identifier (to identify)", "j'identifie, nous identifions", "j'identifierai", "j'ai identifié"],
+          ["inventer (to invent)", "j'invente, nous inventons", "j'inventerai", "j'ai inventé"],
+          ["taper (to type, to hit)", "je tape, nous tapons", "je taperai", "j'ai tapé"],
+          ["charger (to load)", "je charge, nous chargeons", "je chargerai", "j'ai chargé"],
+          ["appuyer sur (to press)", "j'appuie, nous appuyons", "j'appuierai", "j'ai appuyé"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Identifier</i> has <i>ii</i> in the imperfect: <i>nous identifiions, vous identifiiez</i>. <i>Charger</i> keeps an <i>e</i> before <i>a</i> and <i>o</i>: <i>nous chargeons, je chargeais</i>. <i>Appuyer</i> has <i>i</i> before a silent <i>e</i>: <i>j'appuie, ils appuient, j'appuierai</i>, but <i>nous appuyons</i>. <i>Appuyer sur un bouton</i> has no direct object, so it has no passive." },
+        { "t": "ex", "items": [
+          { "x": "Le procédé sera breveté dès que le prototype aura été testé.", "en": "The process will be patented as soon as the prototype has been tested." },
+          { "x": "La panne a été identifiée par Théo en dix minutes.", "en": "The fault was identified by Théo in ten minutes." },
+          { "x": "Ce dispositif innovant avait été inventé par deux étudiantes.", "en": "This innovative device had been invented by two students." },
+          { "x": "Je ne crois pas que la découverte ait été comprise.", "en": "I don't think the discovery has been understood." },
+          { "x": "Le fonctionnement de la machine est expliqué à la page douze.", "en": "How the machine works is explained on page twelve." },
+          { "x": "On a changé le mécanisme, et la pendule sonne de nouveau.", "en": "The mechanism has been changed, and the clock strikes again." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'ai été dit que</i> is wrong: <i>On m'a dit que.</i><br><i>Elle a été donnée un livre</i> is wrong: <i>On lui a donné un livre.</i><br><i>La montre a été réparé</i> is wrong: <i>La montre a été réparée.</i>" }
+      ],
+      "rules": [
+        "Passive: être in the tense needed + participle, agreeing with the subject",
+        "la montre aura été réparée = will have been repaired; avoir été réparée = to have been repaired",
+        "par for who does it; de after feelings and states: aimé de tous, entouré de forêts",
+        "Only a direct object becomes the subject: on m'a dit, not j'ai été dit",
+        "In speech, on: on a réparé la pendule"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "La décision ___ par le conseil hier soir.", "options": ["a été pris", "s'est prise", "a été prise"], "answer": 2, "why": "The passive, with prise agreeing with la décision." },
+            { "q": "Qui a inventé le prototype ?", "en": "Who invented the prototype?", "x": "Ce prototype a été inventé par deux étudiantes de Morteau.", "options": ["Les professeurs de Morteau", "Une usine de Morteau", "Deux étudiantes"], "optionsEn": ["The teachers at Morteau", "A factory at Morteau", "Two students"], "answer": 2, "why": "Par deux étudiantes = by two students." },
+            { "q": "Quand la pendule a-t-elle sonné ?", "en": "When did the clock strike?", "x": "Après avoir été réparée, la pendule a sonné pour la première fois depuis trente ans.", "options": ["Avant la réparation", "Après la réparation", "Pendant la réparation"], "optionsEn": ["Before the repair", "After the repair", "During the repair"], "answer": 1, "why": "Après avoir été réparée = after being repaired." },
+            { "q": "Qu'est-ce que la personne a appris ?", "en": "What did the person find out?", "x": "On m'a dit que la montre serait prête lundi.", "options": ["Une date pour la montre", "Le prix de la réparation", "L'adresse d'un horloger"], "optionsEn": ["A date for the watch", "The price of the repair", "A watchmaker's address"], "answer": 0, "why": "On m'a dit = I was told: the watch will be ready on Monday." },
+            { "q": "I was told the line would close.", "options": ["J'ai été dit que la ligne fermerait.", "On m'a dit que la ligne fermerait.", "Je me suis dit que la ligne fermerait."], "answer": 1, "why": "Dire à quelqu'un: no passive, use on: on m'a dit." },
+            { "q": "Quand vous reviendrez, la montre ___ par Inès.", "options": ["sera réparé", "aurait été réparée", "aura été réparée"], "answer": 2, "why": "Will have been repaired: the future perfect, aura été réparée." },
+            { "q": "You want to say she is loved by everyone. What do you say?", "options": ["Elle est aimée pour tous.", "Elle a aimé de tous.", "Elle est aimée de tous."], "answer": 2, "why": "A feeling: aimée de tous." },
+            { "q": "Qui choisira la date ?", "en": "Who will choose the date?", "x": "La date de la réunion sera fixée par la région.", "options": ["Le comité", "La région", "Les usagers"], "optionsEn": ["The committee", "The region", "The users"], "answer": 1, "why": "Par la région = by the region." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The passive",
+          "help": "Write the verb in brackets in the passive, in the tense the sentence needs.",
+          "items": [
+            { "q": "Hier, la montre de Leïla ___ par Théo. (nettoyer)", "x": "a été nettoyée", "en": "Yesterday Leïla's watch was cleaned by Théo.", "why": "A finished event: the perfect, with nettoyée agreeing with la montre." },
+            { "q": "Demain, les résultats ___ sur le site de la région. (publier)", "x": "seront publiés", "en": "Tomorrow the results will be published on the region's website.", "why": "The future: seront publiés." },
+            { "q": "D'ici vendredi, toutes les pièces ___. (changer)", "x": "auront été changées", "alts": ["seront changées"], "en": "By Friday all the parts will have been changed.", "why": "By a time: the future perfect, with agreement." },
+            { "q": "Autrefois, ces montres ___ entièrement à la main. (fabriquer)", "x": "étaient fabriquées", "en": "In the past these watches were made entirely by hand.", "why": "A past habit: the imperfect." },
+            { "q": "Si le prototype avait été prêt, il ___ au salon. (présenter)", "x": "aurait été présenté", "en": "If the prototype had been ready, it would have been shown at the fair.", "why": "After si + pluperfect: the past conditional." },
+            { "q": "Il faut que la décision ___ avant juin. (prendre)", "x": "soit prise", "en": "The decision has to be taken before June.", "why": "Il faut que + present subjunctive: soit prise." },
+            { "q": "Je ne crois pas que le rapport ___ par tous les élus. (lire)", "x": "ait été lu", "en": "I don't think the report has been read by all the councillors.", "why": "Finished, after je ne crois pas que: the past subjunctive." },
+            { "q": "Après ___, le mouvement a été huilé. (nettoyer)", "x": "avoir été nettoyé", "en": "After being cleaned, the movement was oiled.", "why": "Après + past infinitive: avoir été nettoyé." },
+            { "q": "Cette horlogère ___ de tous ses clients. (respecter)", "x": "est respectée", "en": "This watchmaker is respected by all her customers.", "why": "A state, with de: est respectée de." },
+            { "q": "Le village ___ de sapins. (entourer)", "x": "est entouré", "en": "The village is surrounded by fir trees.", "why": "A state: est entouré de." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The decision was taken by the council.", "x": "La décision a été prise par le conseil.", "alts": ["La décision a été prise par le conseil régional."], "why": "The passive: a été prise, with agreement." },
+            { "en": "I was told the watch would be ready on Friday.", "x": "On m'a dit que la montre serait prête vendredi.", "alts": ["On m'a dit que la montre serait prête ce vendredi.", "On m'a dit que la montre serait prête le vendredi."], "why": "On m'a dit; the future seen from the past: serait." },
+            { "en": "The clock will have been repaired before Christmas.", "x": "La pendule aura été réparée avant Noël.", "why": "The future perfect passive: aura été réparée." },
+            { "en": "After being repaired, the watch was given back to Leïla.", "x": "Après avoir été réparée, la montre a été rendue à Leïla.", "alts": ["Ayant été réparée, la montre a été rendue à Leïla.", "Après avoir été réparée, la montre a été redonnée à Leïla."], "why": "Après + past infinitive: avoir été réparée." },
+            { "en": "She is loved by everyone in the street.", "x": "Elle est aimée de tous dans la rue.", "alts": ["Elle est aimée de tout le monde dans la rue.", "Dans la rue, elle est aimée de tous.", "Dans la rue, elle est aimée de tout le monde.", "Elle est aimée de toute la rue."], "why": "A feeling: aimée de." },
+            { "en": "This device was invented by a woman.", "x": "Ce dispositif a été inventé par une femme.", "alts": ["Cet appareil a été inventé par une femme.", "Ce dispositif a été inventé par une inventrice."], "why": "The passive with par." },
+            { "en": "Lucien was asked to come.", "x": "On a demandé à Lucien de venir.", "alts": ["Il a été demandé à Lucien de venir."], "why": "Demander à: no personal passive; use on." },
+            { "en": "The tin had been hidden in 1973.", "x": "La boîte avait été cachée en 1973.", "alts": ["La boîte en fer avait été cachée en 1973."], "why": "The pluperfect passive: avait été cachée." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "The meeting will be followed by a debate.", "x": "La réunion sera suivie d'un débat.", "chips": ["la", "réunion", "sera", "suivie", "d'un", "débat"] },
+            { "en": "The study has just been published.", "x": "L'étude vient d'être publiée.", "chips": ["l'étude", "vient", "d'être", "publiée"] },
+            { "en": "The parts will have been changed by Friday.", "x": "Les pièces auront été changées d'ici vendredi.", "chips": ["les", "pièces", "auront", "été", "changées", "d'ici", "vendredi"] },
+            { "en": "I don't think the letter has been read.", "x": "Je ne crois pas que la lettre ait été lue.", "chips": ["je", "ne", "crois", "pas", "que", "la", "lettre", "ait", "été", "lue"] },
+            { "en": "Everyone was told on Monday.", "x": "On a prévenu tout le monde lundi.", "chips": ["on", "a", "prévenu", "tout", "le", "monde", "lundi"] },
+            { "en": "Without him, this watch would have been sold.", "x": "Sans lui, cette montre aurait été vendue.", "chips": ["sans", "lui,", "cette", "montre", "aurait", "été", "vendue"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe an object you own that was made, given or repaired by someone: where it was made, by whom it was given to you, what has been done to it since.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "The passive: a été fabriquée, m'a été donnée", "type": "regex", "pattern": "(?<!\\p{L})(?:été|est|sont|était|étaient|sera|seront|serait|seraient)\\s+(?:[\\p{L}'’]+\\s+){0,2}?\\p{L}+(?:é|ée|és|ées|i|ie|is|ies|u|ue|us|ues|it|ite|its|ites|t|te|ts|tes)(?!\\p{L})", "flags": "iu" },
+                { "label": "Who did it: par, de", "type": "regex", "pattern": "(?<!\\p{L})(?:par|de|d['’])\\s", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Ma montre a été fabriquée en Suisse dans les années soixante. Elle m'a été donnée par mon grand-père pour mes dix-huit ans. Depuis, elle a été réparée deux fois, la dernière fois par un horloger de Leeds. Elle est un peu rayée, mais elle est aimée de toute la famille."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-08-l2",
+      "title": "It sells, it isn't done: se vendre, se faire",
+      "canDo": "say what is usually done with se + verb, what was done to you with se faire + infinitive, and talk about computers and the internet",
+      "intro": "A verb with se can stand for the passive when nobody is named: ça se vend bien (it sells well). Se faire + infinitive says what someone does to you: il s'est fait voler son vélo. Then words for computers and the internet.",
+      "words": [
+        { "x": "un logiciel", "en": "software, a program" },
+        { "x": "une application", "en": "an app" },
+        { "x": "une mise à jour", "en": "an update" },
+        { "x": "mettre à jour", "en": "to update" },
+        { "x": "un algorithme", "en": "an algorithm" },
+        { "x": "l'intelligence artificielle (f)", "en": "artificial intelligence" },
+        { "x": "un capteur", "en": "a sensor" },
+        { "x": "une puce", "en": "a chip" },
+        { "x": "automatiser", "en": "to automate" },
+        { "x": "l'automatisation (f)", "en": "automation" },
+        { "x": "robotisé / robotisée", "en": "robotised" },
+        { "x": "sauvegarder", "en": "to back up, to save" },
+        { "x": "le piratage", "en": "hacking" },
+        { "x": "les données personnelles (f)", "en": "personal data" },
+        { "x": "taper", "en": "to type, to hit" },
+        { "x": "une touche", "en": "a key (on a keyboard)" },
+        { "x": "charger", "en": "to load" },
+        { "x": "recharger", "en": "to recharge" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Ça se vend: se + verb" },
+        { "t": "list", "items": [
+          "<i>Ça se vend bien.</i> It sells well.",
+          "<i>Ce vin se boit frais.</i> This wine is drunk chilled.",
+          "<i>Ça ne se fait pas.</i> That isn't done.",
+          "<i>Ça se dit ?</i> Do people say that?",
+          "<i>Le français se parle aussi en Suisse.</i> French is spoken in Switzerland too.",
+          "<i>Les billets se réservent en ligne.</i> Tickets are booked online.",
+          "<i>Ça se répare ?</i> Can it be repaired?"
+        ] },
+        { "t": "p", "html": "Se + the verb in the third person, for what is usually done, true in general, or possible. Nobody is named, and there is never a <i>par</i>. Compound tenses take <i>être</i>, with agreement: <i>Les places se sont vendues en une heure.</i>" },
+        { "t": "h", "text": "Se faire + infinitive" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Il s'est fait voler son vélo.", "His bike was stolen."],
+          ["Elle s'est fait opérer de la hanche.", "She had a hip operation."],
+          ["Je me suis fait avoir.", "I was had."],
+          ["Il s'est fait renvoyer.", "He got sacked."],
+          ["Elle s'est fait remarquer.", "She drew attention to herself."],
+          ["Je me suis fait couper les cheveux.", "I had my hair cut."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "For what someone does to you, wanted or not. <i>Fait</i> never agrees here: <i>elle s'est fait opérer</i>. A part of the body takes <i>le, la, les</i>: <i>je me suis fait couper les cheveux</i>." },
+        { "t": "h", "text": "Se voir, se laisser" },
+        { "t": "list", "items": [
+          "<i>Il s'est vu refuser l'entrée.</i> He was refused entry.",
+          "<i>Elle s'est vu proposer un poste.</i> She was offered a job.",
+          "<i>Il s'est laissé convaincre.</i> He let himself be persuaded."
+        ] },
+        { "t": "p", "html": "<i>Se voir</i> + infinitive is formal, often for a refusal or a duty. <i>Vu</i> does not agree here: <i>elle s'est vu proposer un poste</i>." },
+        { "t": "h", "text": "Computers and the internet" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["un logiciel; une application (une appli in speech)", "software, a program; an app"],
+          ["une mise à jour; mettre à jour un logiciel", "an update; to update a program"],
+          ["sauvegarder un fichier; une sauvegarde", "to back up a file; a backup"],
+          ["taper un mot de passe; une touche", "to type a password; a key"],
+          ["charger une page; recharger un téléphone", "to load a page; to recharge a phone"],
+          ["un algorithme; l'intelligence artificielle (l'IA)", "an algorithm; artificial intelligence (AI)"],
+          ["un capteur; une puce", "a sensor; a chip"],
+          ["automatiser; l'automatisation; une usine robotisée", "to automate; automation; a robotised factory"],
+          ["le piratage; pirater un compte", "hacking; to hack an account"],
+          ["les données personnelles", "personal data"]
+        ], "targetCols": [0] },
+        { "t": "ex", "items": [
+          { "x": "Une montre connectée se recharge tous les soirs.", "en": "A smartwatch is recharged every evening." },
+          { "x": "Ce logiciel se met à jour tout seul, la nuit.", "en": "This program updates itself at night." },
+          { "x": "Mathis s'est fait pirater son compte la semaine dernière.", "en": "Mathis had his account hacked last week." },
+          { "x": "Dans cette usine robotisée, presque tout est automatisé.", "en": "In this robotised factory, almost everything is automated." },
+          { "x": "Les données personnelles ne se vendent pas : elles se protègent.", "en": "Personal data isn't for sale: it must be protected." },
+          { "x": "Tapez votre mot de passe, puis appuyez sur la touche Entrée.", "en": "Type your password, then press the Enter key." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Elle s'est faite opérer</i> is wrong: <i>Elle s'est fait opérer.</i><br><i>Ça se vend par les magasins</i> is wrong: <i>Ça se vend dans les magasins.</i><br><i>Il a eu son vélo volé</i> is wrong: <i>Il s'est fait voler son vélo</i>, or <i>On lui a volé son vélo.</i>" }
+      ],
+      "rules": [
+        "se + verb for what is usually done: ça se vend bien, ça ne se fait pas; never with par",
+        "Compound tenses with être: les places se sont vendues",
+        "se faire + infinitive for what is done to you: il s'est fait voler son vélo",
+        "fait never agrees before an infinitive: elle s'est fait opérer",
+        "se voir refuser, se voir proposer: formal; se laisser convaincre"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Elle s'est fait ___ de la hanche en janvier.", "options": ["opérée", "opérer", "opérées"], "answer": 1, "why": "Se faire + infinitive: opérer." },
+            { "q": "Que veut savoir le client ?", "en": "What does the customer want to know?", "x": "Ça se répare, ce genre de montre ?", "options": ["Si on peut la réparer", "Qui l'a réparée", "Combien elle coûte neuve"], "optionsEn": ["Whether it can be repaired", "Who repaired it", "How much it costs new"], "answer": 0, "why": "Ça se répare ? = can it be repaired?" },
+            { "q": "Qu'est-ce qui s'est passé ?", "en": "What happened?", "x": "Il s'est fait voler son vélo devant la gare.", "options": ["Il a volé un vélo devant la gare.", "Il a fait réparer son vélo.", "Quelqu'un lui a volé son vélo."], "optionsEn": ["He stole a bike outside the station.", "He had his bike repaired.", "Someone stole his bike."], "answer": 2, "why": "Se faire voler = to have something stolen." },
+            { "q": "Que pense la personne ?", "en": "What does the person think?", "x": "Ça ne se fait pas d'appeler un client à dix heures du soir.", "options": ["C'est impossible techniquement.", "Ce n'est pas poli.", "C'est interdit par la loi."], "optionsEn": ["It's technically impossible.", "It isn't polite.", "It's against the law."], "answer": 1, "why": "Ça ne se fait pas = that isn't done." },
+            { "q": "Tickets are booked online.", "options": ["Les billets se réservent en ligne.", "Les billets se réservent par en ligne.", "Les billets sont réservé en ligne."], "answer": 0, "why": "Se + verb, with no par: se réservent." },
+            { "q": "Someone sold you a fake watch at a market. What do you tell a friend?", "options": ["Je me suis fait eu.", "Je me suis faite avoir.", "Je me suis fait avoir."], "answer": 2, "why": "Se faire avoir = to be had; fait never agrees." },
+            { "q": "Que s'est-il passé ?", "en": "What happened?", "x": "Elle s'est vu proposer un poste à Lyon.", "options": ["Elle a proposé un poste à quelqu'un.", "On lui a proposé un poste.", "Elle a vu une offre d'emploi."], "optionsEn": ["She offered someone a job.", "She was offered a job.", "She saw a job advert."], "answer": 1, "why": "Se voir proposer = to be offered." },
+            { "q": "Les places se sont ___ en une heure.", "options": ["vendu", "vendues", "vendus"], "answer": 1, "why": "Être in the compound tense: vendues agrees with les places." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Se + verb and se faire",
+          "help": "Write the verb in brackets in the right tense and form.",
+          "items": [
+            { "q": "Ce vin ___ frais. (se boire)", "x": "se boit", "en": "This wine is drunk chilled.", "why": "Se + verb in the present: se boit." },
+            { "q": "Ça ___ ? Je ne connais pas ce mot. (se dire)", "x": "se dit", "en": "Do people say that? I don't know that word.", "why": "Ça se dit ? = do people say that?" },
+            { "q": "Les billets ___ uniquement en ligne. (se réserver)", "x": "se réservent", "en": "Tickets are booked online only.", "why": "Plural subject: se réservent." },
+            { "q": "L'an dernier, ce modèle ___ en quelques jours. (se vendre)", "x": "s'est vendu", "en": "Last year this model sold out in a few days.", "why": "The perfect with être: s'est vendu." },
+            { "q": "Hier, Mathis ___ voler son portefeuille dans le train. (se faire)", "x": "s'est fait", "en": "Yesterday Mathis had his wallet stolen on the train.", "why": "Se faire voler, in the perfect." },
+            { "q": "Jeanne ___ opérer le lendemain de sa chute. (se faire)", "x": "s'est fait", "en": "Jeanne had her operation the day after her fall.", "why": "Fait never agrees before an infinitive." },
+            { "q": "Ils ___ refuser l'entrée du chantier. (se voir)", "x": "se sont vu", "en": "They were refused entry to the building site.", "why": "Se voir refuser; vu does not agree here." },
+            { "q": "Lucien ___ convaincre par Inès. (se laisser)", "x": "s'est laissé", "en": "Lucien let himself be persuaded by Inès.", "why": "Se laisser + infinitive, in the perfect." },
+            { "q": "Ces montres ne ___ plus : on ne trouve plus les pièces. (se réparer)", "x": "se réparent", "en": "These watches can't be repaired any more: you can't find the parts.", "why": "Se + verb for what is possible: se réparent." },
+            { "q": "Samedi dernier, je ___ couper les cheveux. (se faire)", "x": "me suis fait", "en": "Last Saturday I had my hair cut.", "why": "Se faire couper les cheveux, in the perfect." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "It sells well.", "x": "Ça se vend bien.", "alts": ["Cela se vend bien."], "why": "Se vendre = to sell, with no person named." },
+            { "en": "That isn't done.", "x": "Ça ne se fait pas.", "alts": ["Cela ne se fait pas."], "why": "Ça ne se fait pas." },
+            { "en": "His bike was stolen.", "x": "Il s'est fait voler son vélo.", "alts": ["On lui a volé son vélo.", "Son vélo a été volé."], "why": "Se faire voler, or on lui a volé." },
+            { "en": "She had a hip operation.", "x": "Elle s'est fait opérer de la hanche.", "alts": ["Elle a été opérée de la hanche."], "why": "Se faire opérer de; fait does not agree." },
+            { "en": "Can this watch be repaired?", "x": "Cette montre se répare ?", "alts": ["Est-ce que cette montre se répare ?", "Cette montre se répare-t-elle ?", "Est-ce qu'on peut réparer cette montre ?", "Peut-on réparer cette montre ?", "On peut réparer cette montre ?", "Cette montre peut-elle être réparée ?", "Est-ce que cette montre peut être réparée ?"], "why": "Ça se répare ? = can it be repaired?" },
+            { "en": "Don't forget to update the app. (to a friend)", "x": "N'oublie pas de mettre à jour l'application.", "alts": ["N'oublie pas de mettre l'application à jour.", "N'oublie pas de mettre à jour l'appli.", "N'oublie pas de mettre l'appli à jour."], "why": "Mettre à jour = to update." },
+            { "en": "I back up my files every evening.", "x": "Je sauvegarde mes fichiers tous les soirs.", "alts": ["Tous les soirs, je sauvegarde mes fichiers.", "Je sauvegarde mes fichiers chaque soir.", "Chaque soir, je sauvegarde mes fichiers."], "why": "Sauvegarder = to back up." },
+            { "en": "He let himself be persuaded.", "x": "Il s'est laissé convaincre.", "alts": ["Il s'est laissé persuader."], "why": "Se laisser + infinitive." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "A customer's email",
+          "help": "A customer writes to the shop after booking a repair on Inès's new page. One mistake in each line: put it right.",
+          "items": [
+            { "bad": "Bonjour, ma montre a été déposé chez vous mardi dernier.", "x": "Bonjour, ma montre a été déposée chez vous mardi dernier.", "en": "Hello, my watch was left with you last Tuesday.", "why": "The participle agrees with ma montre: déposée." },
+            { "bad": "J'ai été dit qu'elle serait prête en dix jours.", "x": "On m'a dit qu'elle serait prête en dix jours.", "en": "I was told it would be ready in ten days.", "why": "Dire à quelqu'un: on m'a dit." },
+            { "bad": "Sur votre page, j'ai été demandé de créer un compte, ce que j'ai fait.", "x": "Sur votre page, on m'a demandé de créer un compte, ce que j'ai fait.", "alts": ["Sur votre page, il m'a été demandé de créer un compte, ce que j'ai fait."], "en": "On your page I was asked to create an account, which I did.", "why": "Demander à quelqu'un: on m'a demandé." },
+            { "bad": "J'ai appuyé le bouton « Suivi », mais rien ne s'est passé.", "x": "J'ai appuyé sur le bouton « Suivi », mais rien ne s'est passé.", "en": "I pressed the Tracking button, but nothing happened.", "why": "Appuyer sur un bouton." },
+            { "bad": "Votre page sert pour suivre la réparation, n'est-ce pas ?", "x": "Votre page sert à suivre la réparation, n'est-ce pas ?", "en": "Your page is for following the repair, isn't it?", "why": "Servir à + infinitive." },
+            { "bad": "C'est la montre de ma mère, qui s'est faite opérer en janvier.", "x": "C'est la montre de ma mère, qui s'est fait opérer en janvier.", "en": "It's my mother's watch; she had an operation in January.", "why": "Fait never agrees before an infinitive." },
+            { "bad": "Je sais que ces montres anciennes se réparent par très peu d'horlogers.", "x": "Je sais que ces montres anciennes sont réparées par très peu d'horlogers.", "alts": ["Je sais que très peu d'horlogers réparent ces montres anciennes."], "en": "I know that very few watchmakers repair these old watches.", "why": "With par, the passive: sont réparées par." },
+            { "bad": "Les pièces ont-elles déjà été commandé ?", "x": "Les pièces ont-elles déjà été commandées ?", "en": "Have the parts already been ordered?", "why": "Commandées agrees with les pièces." },
+            { "bad": "Si c'est plus simple, appelez-me après dix-huit heures.", "x": "Si c'est plus simple, appelez-moi après dix-huit heures.", "en": "If it's simpler, call me after six pm.", "why": "After a command, me becomes moi: appelez-moi." },
+            { "bad": "Merci d'avance, et bravo pour cette page, qui a été très bien pensé.", "x": "Merci d'avance, et bravo pour cette page, qui a été très bien pensée.", "en": "Thanks in advance, and well done for this page, which has been very well thought out.", "why": "Pensée agrees with qui, that is cette page." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Say what is done, or not done, where you live (ça se fait, ça ne se fait pas, ça se boit), and tell about a time something was done to you (je me suis fait voler, je me suis fait avoir).",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "What is done: ça se fait, ça ne se fait pas", "type": "regex", "pattern": "(?<!\\p{L})(?:ça|cela|ce|qui)?\\s*(?:ne\\s+)?se\\s+(?:fait|font|vend|vendent|dit|disent|boit|boivent|mange|mangent|prend|prennent|parle|répare|réparent|trouve|trouvent)(?!\\p{L})", "flags": "iu" },
+                { "label": "What was done to you: je me suis fait voler", "type": "regex", "pattern": "(?:me suis|t['’]es|s['’]est|nous sommes|vous êtes|se sont|me|te|se|nous|vous)\\s+fait\\s+\\p{L}+(?:er|ir|re|oir)(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Chez moi, en Angleterre, ça ne se fait pas de demander à quelqu'un combien il gagne. Le thé se boit avec du lait, et le dîner se prend tôt. L'été dernier, je me suis fait voler mon portefeuille dans le métro, à Paris. Le même jour, je me suis aussi fait avoir par un taxi, qui m'a fait payer le double."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-08-l3",
+      "title": "It has been decided that: how things work",
+      "canDo": "read official notices, explain how something works, and name the parts of a watch",
+      "intro": "Official texts use il + a passive with no person: il a été décidé que, il est demandé aux voyageurs de. To explain how something works: ça sert à, ça permet de, il suffit de. Then the parts of a mechanical watch.",
+      "words": [
+        { "x": "il a été décidé que", "en": "it has been decided that" },
+        { "x": "il est prévu que", "en": "it is planned that" },
+        { "x": "constater", "en": "to note, to find" },
+        { "x": "le mouvement", "en": "the movement (of a watch)" },
+        { "x": "remonter une montre", "en": "to wind a watch" },
+        { "x": "les rouages (m)", "en": "the gear train, the wheels" },
+        { "x": "le balancier", "en": "the balance wheel" },
+        { "x": "l'échappement (m)", "en": "the escapement" },
+        { "x": "le boîtier", "en": "the case (of a watch)" },
+        { "x": "le cadran", "en": "the dial" },
+        { "x": "une pièce détachée", "en": "a spare part" },
+        { "x": "le quartz", "en": "quartz" },
+        { "x": "une montre connectée", "en": "a smartwatch" },
+        { "x": "connecté / connectée", "en": "connected, online" },
+        { "x": "un suivi", "en": "a follow-up, tracking" },
+        { "x": "une réservation en ligne", "en": "an online booking" },
+        { "x": "une batterie", "en": "a battery (rechargeable)" },
+        { "x": "débrancher", "en": "to unplug" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "In official texts" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["il a été décidé que ...", "it has been decided that ..."],
+          ["il est prévu que ...", "it is planned that ..."],
+          ["il est rappelé aux usagers que ...", "users are reminded that ..."],
+          ["il est demandé aux voyageurs de (+ inf)", "passengers are asked to ..."],
+          ["il est conseillé de (+ inf)", "it is advisable to ..."],
+          ["il est interdit de (+ inf)", "it is forbidden to ..."],
+          ["il a été constaté que ...", "it was found that ..."],
+          ["il est précisé que ...", "it is stated that ..."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "These take the indicative: <i>Il a été décidé que la ligne fermerait pendant deux ans.</i> For a fixed plan the course writes <i>il est prévu que</i> + future: <i>Il est prévu que les cars circuleront dès sept heures.</i> The people come after <i>à</i>: <i>il est demandé aux voyageurs de présenter leur billet</i>. <i>Il</i> here means it, and it never changes." },
+        { "t": "h", "text": "How it works" },
+        { "t": "list", "items": [
+          "<i>Ça sert à mesurer le temps.</i> It's used to measure time.",
+          "<i>Ça permet de suivre la réparation.</i> It lets you follow the repair.",
+          "<i>Ça fonctionne grâce à un ressort.</i> It works thanks to a spring.",
+          "<i>Il suffit d'appuyer sur ce bouton.</i> You just press this button.",
+          "<i>D'abord, on remonte la montre ; ensuite, le ressort fait tourner les rouages.</i> First you wind the watch; then the spring turns the wheels.",
+          "<i>Une fois que vous aurez tapé votre numéro, vous verrez où en est la réparation.</i> Once you've typed your number, you'll see how the repair is going."
+        ] },
+        { "t": "h", "text": "A mechanical watch" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["le mouvement", "the movement (the works)"],
+          ["le ressort, que l'on remonte; remonter une montre", "the spring, which you wind; to wind a watch"],
+          ["les rouages", "the gear train"],
+          ["le balancier", "the balance wheel, which swings to and fro"],
+          ["l'échappement", "the escapement, which lets the wheels turn step by step"],
+          ["les aiguilles; le cadran", "the hands; the dial"],
+          ["le boîtier", "the case"],
+          ["une pièce détachée", "a spare part"],
+          ["une montre à quartz, avec une pile", "a quartz watch, with a battery"],
+          ["une montre connectée, avec une batterie", "a smartwatch, with a rechargeable battery"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Une pile</i> is a battery you throw away (a watch, a remote control); <i>une batterie</i> is recharged (a phone, a smartwatch, a car). <i>Un suivi</i> is tracking: <i>le suivi de votre réparation</i>, <i>le suivi d'un colis</i>." },
+        { "t": "ex", "items": [
+          { "x": "Il a été décidé que la boutique fermerait le lundi.", "en": "It has been decided that the shop will close on Mondays." },
+          { "x": "Il a été constaté que la batterie chauffait trop.", "en": "It was found that the battery was getting too hot." },
+          { "x": "Le balancier sert à régler la marche de la montre.", "en": "The balance wheel is used to regulate the running of the watch." },
+          { "x": "Sans échappement, les rouages tourneraient beaucoup trop vite.", "en": "Without an escapement, the wheels would turn far too fast." },
+          { "x": "La réservation en ligne permet d'éviter les appels pendant le travail.", "en": "Online booking means avoiding calls during work." },
+          { "x": "Débranchez le chargeur dès que la batterie est pleine.", "en": "Unplug the charger as soon as the battery is full." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ça sert pour mesurer</i> is wrong: <i>Ça sert à mesurer.</i><br><i>Il suffit d'appuyer le bouton</i> is wrong: <i>Il suffit d'appuyer sur le bouton.</i><br><i>Il a été décidé de que</i> is wrong: <i>Il a été décidé que</i>, or <i>il a été décidé de</i> + infinitive." }
+      ],
+      "rules": [
+        "il a été décidé que, il est prévu que + indicative; il est demandé aux voyageurs de + infinitive",
+        "ça sert à + infinitive; ça permet de + infinitive; il suffit de + infinitive",
+        "appuyer sur un bouton",
+        "une pile (thrown away), une batterie (recharged)",
+        "le mouvement, les rouages, le balancier, l'échappement, le boîtier, le cadran"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Ça sert ___ mesurer le temps.", "options": ["pour", "à", "de"], "answer": 1, "why": "Servir à + infinitive." },
+            { "q": "Que doivent faire les voyageurs ?", "en": "What must the passengers do?", "x": "Il est demandé aux voyageurs de présenter leur billet au conducteur.", "options": ["Acheter un billet en ligne avant", "Montrer leur billet", "Demander leur billet au conducteur"], "optionsEn": ["Buy a ticket online beforehand", "Show their ticket", "Ask the driver for their ticket"], "answer": 1, "why": "Présenter son billet = to show your ticket." },
+            { "q": "Qu'est-ce qu'on rappelle aux usagers ?", "en": "What are the users reminded of?", "x": "Il est rappelé aux usagers que la gare ferme à 21 h.", "options": ["Quand la gare ferme", "Le prix des billets du soir", "L'heure du dernier train"], "optionsEn": ["When the station closes", "The price of evening tickets", "The time of the last train"], "answer": 0, "why": "La gare ferme à 21 h = the station closes at 9 pm." },
+            { "q": "Que faut-il faire ?", "en": "What do you have to do?", "x": "Il suffit d'appuyer sur ce bouton pour allumer l'écran.", "options": ["Taper un mot de passe d'abord", "Recharger d'abord la batterie", "Appuyer sur le bouton"], "optionsEn": ["Type a password first", "Recharge the battery first", "Press the button"], "answer": 2, "why": "Il suffit de = you just have to." },
+            { "q": "A customer asks what the balance wheel is for. What do you say?", "options": ["Il sert pour régler la marche de la montre.", "Il se sert de la marche de la montre.", "Il sert à régler la marche de la montre."], "answer": 2, "why": "Servir à + infinitive. Se servir de means to use." },
+            { "q": "a watch battery (you throw it away)", "options": ["une batterie", "une pile", "un chargeur"], "answer": 1, "why": "Une pile is thrown away; une batterie is recharged." },
+            { "q": "Qu'a-t-on découvert ?", "en": "What was found?", "x": "Il a été constaté que la voie était usée sur dix kilomètres.", "options": ["Dix kilomètres de voie sont usés.", "On refera dix kilomètres de voie.", "La voie a fermé pendant dix jours."], "optionsEn": ["Ten kilometres of track are worn.", "Ten kilometres of track will be redone.", "The track closed for ten days."], "answer": 0, "why": "Il a été constaté que = it was found that." },
+            { "q": "Il a été décidé ___ la gare fermerait le dimanche.", "options": ["de", "que", "à ce que"], "answer": 1, "why": "Il a été décidé que + a clause." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "How things work",
+          "help": "One or two words in each gap. The English in brackets gives the meaning.",
+          "items": [
+            { "q": "Avant de partir, il faut ___ la montre. (wind)", "x": "remonter", "en": "Before leaving you have to wind the watch.", "why": "Remonter une montre." },
+            { "q": "Le ___ oscille plusieurs fois par seconde. (balance wheel)", "x": "balancier", "en": "The balance wheel swings several times a second.", "why": "Le balancier." },
+            { "q": "C'est l'___ qui libère les rouages pas à pas. (escapement)", "x": "échappement", "en": "It's the escapement that frees the wheels step by step.", "why": "L'échappement." },
+            { "q": "Le ___ est en acier, le verre en saphir. (case)", "x": "boîtier", "en": "The case is steel, the glass sapphire.", "why": "Le boîtier." },
+            { "q": "Sur ce ___ blanc, les aiguilles sont bleues. (dial)", "x": "cadran", "en": "On this white dial the hands are blue.", "why": "Le cadran." },
+            { "q": "Nous n'avons plus cette ___ : il faut la commander. (spare part)", "x": "pièce détachée", "alts": ["pièce"], "en": "We no longer have this spare part: it has to be ordered.", "why": "Une pièce détachée." },
+            { "q": "Une montre ___ compte vos pas et reçoit vos messages. (connected)", "x": "connectée", "en": "A smartwatch counts your steps and receives your messages.", "why": "Une montre connectée." },
+            { "q": "Pensez à ___ le chargeur la nuit. (unplug)", "x": "débrancher", "en": "Remember to unplug the charger at night.", "why": "Débrancher = to unplug." },
+            { "q": "Le ___ de la réparation se fait sur notre site. (tracking)", "x": "suivi", "en": "The repair is tracked on our website.", "why": "Le suivi." },
+            { "q": "Il a été ___ que la batterie chauffait trop. (found)", "x": "constaté", "en": "It was found that the battery was getting too hot.", "why": "Il a été constaté que." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "It has been decided that the shop will close on Mondays.", "x": "Il a été décidé que la boutique fermerait le lundi.", "alts": ["Il a été décidé que la boutique fermera le lundi.", "On a décidé que la boutique fermerait le lundi.", "On a décidé que la boutique fermera le lundi."], "why": "Il a été décidé que + indicative." },
+            { "en": "Passengers are asked to show their ticket.", "x": "Il est demandé aux voyageurs de montrer leur billet.", "alts": ["Il est demandé aux voyageurs de présenter leur billet.", "Il est demandé aux voyageurs de montrer leurs billets.", "Il est demandé aux voyageurs de présenter leurs billets.", "On demande aux voyageurs de montrer leur billet.", "On demande aux voyageurs de présenter leur billet."], "why": "Il est demandé à + de + infinitive." },
+            { "en": "What is this button for?", "x": "À quoi sert ce bouton ?", "alts": ["Ce bouton sert à quoi ?", "À quoi ce bouton sert-il ?"], "why": "Servir à: à quoi sert ... ?" },
+            { "en": "You just press here.", "x": "Il suffit d'appuyer ici.", "alts": ["Il suffit d'appuyer là."], "why": "Il suffit de + infinitive." },
+            { "en": "This app lets you follow your repair. (formal)", "x": "Cette application permet de suivre votre réparation.", "alts": ["Cette application vous permet de suivre votre réparation.", "Cette appli permet de suivre votre réparation.", "Cette appli vous permet de suivre votre réparation."], "why": "Permettre de + infinitive." },
+            { "en": "A mechanical watch works thanks to a spring.", "x": "Une montre mécanique fonctionne grâce à un ressort.", "alts": ["Une montre mécanique marche grâce à un ressort."], "why": "Fonctionner grâce à." },
+            { "en": "I have to wind my watch every morning.", "x": "Je dois remonter ma montre tous les matins.", "alts": ["Je dois remonter ma montre chaque matin.", "Il faut que je remonte ma montre tous les matins.", "Il faut que je remonte ma montre chaque matin.", "Tous les matins, je dois remonter ma montre."], "why": "Remonter une montre = to wind a watch." },
+            { "en": "We no longer have this spare part.", "x": "Nous n'avons plus cette pièce détachée.", "alts": ["On n'a plus cette pièce détachée.", "Nous n'avons plus cette pièce."], "why": "Une pièce détachée." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "le mouvement", "en": "the movement (of a watch)" },
+            { "x": "les rouages", "en": "the gear train" },
+            { "x": "le balancier", "en": "the balance wheel" },
+            { "x": "l'échappement", "en": "the escapement" },
+            { "x": "le boîtier", "en": "the case" },
+            { "x": "le cadran", "en": "the dial" },
+            { "x": "une pièce détachée", "en": "a spare part" },
+            { "x": "une montre connectée", "en": "a smartwatch" }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "Write the word in brackets in the right form. These points come from units 4, 6 and 7, and from A2.",
+          "items": [
+            { "q": "Je vous prête la voiture à condition que vous la ___ avant midi. (rendre)", "x": "rendiez", "en": "I'll lend you the car on condition that you bring it back before noon.", "why": "À condition que + subjunctive." },
+            { "q": "Nous partirons demain, à moins qu'il ___ trop. (neiger)", "x": "neige", "alts": ["ne neige"], "en": "We'll leave tomorrow, unless it snows too much.", "why": "À moins que + subjunctive." },
+            { "q": "Nous partirons demain, sauf si la route ___ fermée. (être)", "x": "est", "en": "We'll leave tomorrow, unless the road is closed.", "why": "Sauf si + indicative, like si." },
+            { "q": "Prends ton parapluie au cas où il ___. (pleuvoir)", "x": "pleuvrait", "en": "Take your umbrella in case it rains.", "why": "Au cas où + conditional." },
+            { "q": "Je suis contente que tu ___ hier. (venir)", "x": "sois venu", "alts": ["sois venue"], "en": "I'm glad you came yesterday.", "why": "Finished, after a feeling: the past subjunctive." },
+            { "q": "Bien qu'elle ___ tôt, elle a raté le train. (partir)", "x": "soit partie", "en": "Although she left early, she missed the train.", "why": "Bien que + past subjunctive; partie agrees." },
+            { "q": "C'est l'outil avec ___ je règle les montres. (lequel)", "x": "lequel", "en": "It's the tool I adjust the watches with.", "why": "Un outil: masculine, lequel." },
+            { "q": "Voici la table sur ___ Lucien travaille depuis cinquante ans. (lequel)", "x": "laquelle", "en": "Here is the table Lucien has worked at for fifty years.", "why": "La table: laquelle." },
+            { "q": "C'est un projet ___ nous pensons depuis un an. (lequel)", "x": "auquel", "en": "It's a project we've been thinking about for a year.", "why": "Penser à: à + lequel = auquel." },
+            { "q": "Morteau ? J'___ vais tous les jours. (y or en)", "x": "y", "en": "Morteau? I go there every day.", "why": "A place: y." },
+            { "q": "Des pièces détachées ? Nous n'___ avons plus. (y or en)", "x": "en", "en": "Spare parts? We haven't got any left.", "why": "Some of a thing: en." },
+            { "q": "Quand tu ___ au Locle, appelle-moi. (arriver)", "x": "arriveras", "alts": ["seras arrivé", "seras arrivée"], "en": "When you get to Le Locle, call me.", "why": "Future time after quand: the future, or the future perfect." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Explain how an object you use every day works, step by step: what it is for, what you do first, then what happens.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "What it is for: ça sert à, ça permet de, il suffit de", "type": "regex", "pattern": "sert [àa]|servent [àa]|permet de|permet d['’]|permettent de|suffit de|suffit d['’]|fonctionne", "flags": "iu" },
+                { "label": "The steps: d'abord, ensuite, une fois que", "type": "regex", "pattern": "d['’]abord|ensuite|puis|une fois que|une fois qu['’]|enfin", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Ma cafetière sert à faire du café le matin. D'abord, on met de l'eau dans le réservoir et du café dans le filtre. Ensuite, il suffit d'appuyer sur le bouton rouge. L'eau chauffe et passe lentement à travers le café. Une fois que le café est prêt, la machine s'arrête toute seule."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b2-08-story",
+      "title": "Page 143",
+      "band": "B2",
+      "recap": "Maître Girod has explained the cooperative. Inès and Théo said yes at once; Mathis has signed a contract with a watch factory in Switzerland, from 1 March.",
+      "cast": [
+        ["Inès Cuenot", "a young watchmaker trained at Morteau, at the shop from Tuesday to Thursday"],
+        ["Mathis Jeunet", "her friend from the watchmaking school, at the shop until the end of February"],
+        ["Théo", "Claire's son, 16, in his last year at the watchmaking school at Morteau"],
+        ["Lucien", "the old watchmaker at 12, rue du Cadran"],
+        ["Karim", "chairs the users' committee of the line"],
+        ["Aurélie Mougin", "a nurse from Morteau who works in Switzerland, on the committee"],
+        ["Nina", "teaches English in the evenings and reports for Julien's local radio"],
+        ["Julien Roy", "runs the local radio"]
+      ],
+      "paras": [
+        [
+          { "x": "En février, la boutique de la rue du Cadran a continué à tourner comme si de rien n'était, mais chacun savait qu'au 1er mars, il y aurait une paire de mains en moins à l'établi.", "en": "In February the shop in rue du Cadran kept going as if nothing had happened, but everyone knew that on 1 March there would be one pair of hands fewer at the bench." },
+          { "x": "Inès avait décidé d'être en colère pendant une semaine, et pas un jour de plus.", "en": "Inès had decided to be angry for a week, and not a day longer." },
+          { "x": "Le huitième jour, elle a posé son ordinateur à côté des loupes et elle s'est mise à construire une page pour la boutique.", "en": "On the eighth day she put her computer down next to the magnifying glasses and began to build a web page for the shop." },
+          { "x": "Désormais, les réparations se réserveraient en ligne, et chaque client pourrait suivre sa montre, étape par étape.", "en": "From now on, repairs would be booked online, and every customer could follow their watch, step by step." },
+          { "x": "Une montre, ça se répare avec les deux mains. Pas avec une main sur le téléphone.", "en": "A watch is repaired with both hands. Not with one hand on the phone.", "s": "Inès" }
+        ],
+        [
+          { "x": "Le principe était simple.", "en": "The idea was simple." },
+          { "x": "Chaque montre déposée recevrait un numéro ; une fois qu'elle aurait été examinée, un devis serait envoyé au client par courriel, et dès que la réparation aurait été faite, il serait prévenu par un message.", "en": "Every watch left at the shop would get a number; once it had been examined, an estimate would be sent to the customer by email, and as soon as the repair had been done, he would be told by a message." },
+          { "x": "Lucien, qui n'avait jamais tapé un mot de passe de sa vie, a regardé l'écran par-dessus ses lunettes.", "en": "Lucien, who had never typed a password in his life, looked at the screen over his glasses." },
+          { "x": "Ça se fait vraiment, de suivre une montre comme un colis ?", "en": "Do people really do that, follow a watch like a parcel?", "s": "Lucien" },
+          { "x": "Ça se fait partout, vous savez. Il n'y a que les horlogers qui ne le font pas encore.", "en": "It's done everywhere, you know. It's only watchmakers who don't do it yet.", "s": "Inès" },
+          { "x": "Le soir même, Jeanne, qui réapprenait à marcher avec un déambulateur, a demandé au téléphone qu'on lui envoie le lien.", "en": "That same evening, Jeanne, who was learning to walk again with a walking frame, asked on the phone for the link to be sent to her." }
+        ],
+        [
+          { "x": "Mathis, lui, avait encore trois semaines à passer à la boutique, et il n'avait jamais autant travaillé.", "en": "Mathis still had three weeks to spend at the shop, and he had never worked so hard." },
+          { "x": "Le soir, après la fermeture, il restait avec Théo pour lui montrer, sur l'ordinateur d'Inès, les machines robotisées qu'il trouverait en Suisse : des bras qui posaient les rouages, des capteurs qui contrôlaient chaque pièce, des logiciels qui identifiaient la moindre erreur.", "en": "In the evening, after closing, he stayed with Théo to show him, on Inès's computer, the robotised machines he would find in Switzerland: arms that fitted the wheels, sensors that checked every part, programs that identified the smallest mistake." },
+          { "x": "Un soir, sans lever les yeux, il a dit :", "en": "One evening, without looking up, he said:" },
+          { "x": "Là-bas, je serai un numéro. Mais un numéro bien payé.", "en": "Over there I'll be a number. But a well-paid number.", "s": "Mathis" },
+          { "x": "Personne ne l'a contredit.", "en": "Nobody contradicted him." },
+          { "x": "Théo a continué à nettoyer le mouvement qu'il avait devant lui, et Lucien a fait semblant de ne pas avoir entendu.", "en": "Théo went on cleaning the movement in front of him, and Lucien pretended not to have heard." }
+        ],
+        [
+          { "x": "Le 12 février, l'étude sur l'avenir de la ligne a enfin été mise en ligne sur le site de la région : deux cents pages, des dizaines de tableaux, trois scénarios et une synthèse de huit pages.", "en": "On 12 February the study on the future of the line was finally put online on the region's website: two hundred pages, dozens of tables, three scenarios and an eight-page summary." },
+          { "x": "Le lundi suivant, dans l'arrière-boutique, Karim a lu la synthèse à voix haute devant le comité, lentement, comme un juge qui lit un verdict.", "en": "The following Monday, in the back room of the shop, Karim read the summary aloud to the committee, slowly, like a judge reading a verdict." },
+          { "x": "Il a été calculé que la rénovation de la ligne coûterait très cher. Une fois les travaux achevés, les trains gagneraient un quart d'heure entre Besançon et Morteau.", "en": "It has been calculated that renovating the line would be very expensive. Once the works were completed, the trains would save a quarter of an hour between Besançon and Morteau.", "s": "Karim" },
+          { "x": "Un service de cars desservirait deux fois plus d'arrêts. Il est prévu que la consultation publique sera ouverte le 1er mars.", "en": "A coach service would serve twice as many stops. It is planned that the public consultation will open on 1 March.", "s": "Karim" },
+          { "x": "Il a reposé les feuilles sur la table.", "en": "He put the sheets back down on the table." },
+          { "x": "Et la région, qu'est-ce qu'elle préfère ?", "en": "And the region, what does it prefer?", "s": "Aurélie" },
+          { "x": "Ce n'est écrit nulle part. C'est bien ça qui m'inquiète.", "en": "It isn't written anywhere. That's exactly what worries me.", "s": "Karim" }
+        ],
+        [
+          { "x": "Julien, lui, voulait une histoire que personne d'autre n'aurait.", "en": "Julien wanted a story that nobody else would have." },
+          { "x": "Tout le monde va lire la synthèse. Toi, tu lis le reste.", "en": "Everyone's going to read the summary. You read the rest.", "s": "Julien" },
+          { "x": "Nina a lu les deux cents pages en deux nuits, avec un crayon et beaucoup de café.", "en": "Nina read the two hundred pages in two nights, with a pencil and a lot of coffee." },
+          { "x": "À la page 143, dans un tableau dont la synthèse ne disait rien, elle a trouvé une ligne, en petits caractères : si les trains étaient remplacés par des cars pour de bon, le service coûterait chaque année à la région 40 % de moins.", "en": "On page 143, in a table the summary said nothing about, she found one line, in small print: if the trains were replaced by coaches for good, the service would cost the region 40% less each year." },
+          { "x": "Le lendemain matin, au café de la gare, elle a posé la page devant Karim.", "en": "The next morning, in the station café, she put the page down in front of Karim." },
+          { "x": "Il l'a lue deux fois, puis il a replié la feuille.", "en": "He read it twice, then folded the sheet up again." },
+          { "x": "Personne n'ira jusqu'à la page 143. Les gens de la vallée ne liront que la synthèse.", "en": "Nobody will get as far as page 143. The people of the valley will only read the summary.", "s": "Karim" },
+          { "x": "Nina n'a rien répondu. Dans son carnet, elle avait déjà écrit le titre de son prochain reportage : « Les cars, 40 % moins chers ».", "en": "Nina didn't answer. In her notebook she had already written the title of her next report: \"Coaches, 40% cheaper\"." }
+        ]
+      ],
+      "gloss": [
+        { "x": "comme si de rien n'était", "en": "as if nothing had happened" },
+        { "x": "une paire de mains", "en": "a pair of hands" },
+        { "x": "une loupe", "en": "a magnifying glass" },
+        { "x": "se mettre à (+ inf)", "en": "to begin to" },
+        { "x": "désormais", "en": "from now on" },
+        { "x": "le principe", "en": "the idea, the principle" },
+        { "x": "par-dessus", "en": "over" },
+        { "x": "réapprendre", "en": "to learn again" },
+        { "x": "le moindre / la moindre", "en": "the smallest" },
+        { "x": "faire semblant de (+ inf)", "en": "to pretend to" },
+        { "x": "une synthèse", "en": "a summary" },
+        { "x": "un juge", "en": "a judge" },
+        { "x": "reposer", "en": "to put back down" },
+        { "x": "en petits caractères", "en": "in small print" },
+        { "x": "pour de bon", "en": "for good" },
+        { "x": "replier", "en": "to fold up again" }
+      ],
+      "questions": [
+        { "q": "Pourquoi Inès crée-t-elle une page pour la boutique ?", "en": "Why does Inès make a web page for the shop?", "options": ["Pour vendre en ligne les montres neuves de la boutique", "Pour ne plus être dérangée par le téléphone", "Pour remplacer Mathis quand il sera parti"], "optionsEn": ["To sell the shop's new watches online", "So as not to be disturbed by the phone any more", "To replace Mathis when he has gone"], "answer": 1 },
+        { "q": "Quand le client est-il prévenu par un message ?", "en": "When is the customer told by a message?", "options": ["Quand sa montre est déposée à la boutique", "Quand le devis est prêt", "Quand la montre est réparée"], "optionsEn": ["When his watch is left at the shop", "When the estimate is ready", "When the watch has been repaired"], "answer": 2 },
+        { "q": "Que montre Mathis à Théo, le soir ?", "en": "What does Mathis show Théo in the evenings?", "options": ["Les machines qu'il utilisera en Suisse", "Le contrat qu'il a signé avec l'usine suisse", "La page qu'Inès a construite pour la boutique"], "optionsEn": ["The machines he will use in Switzerland", "The contract he has signed with the Swiss factory", "The page Inès has built for the shop"], "answer": 0 },
+        { "q": "Que pense Mathis de son futur travail ?", "en": "What does Mathis think of his future job?", "options": ["Il y apprendra beaucoup plus qu'à la boutique.", "Il sera un numéro, mais bien payé.", "Il le quittera dès qu'il aura assez d'argent."], "optionsEn": ["He'll learn much more there than at the shop.", "He'll be a number, but a well-paid one.", "He'll leave as soon as he has enough money."], "answer": 1 },
+        { "q": "Qu'est-ce qui inquiète Karim dans la synthèse ?", "en": "What worries Karim in the summary?", "options": ["La consultation publique a été annulée par la région.", "Les trains seront plus lents après les travaux.", "On ne sait pas ce que la région préfère."], "optionsEn": ["The public consultation has been cancelled by the region.", "The trains will be slower after the works.", "We don't know what the region prefers."], "answer": 2 },
+        { "q": "Selon l'étude, qu'est-ce que les cars feraient mieux que le train ?", "en": "According to the study, what would the coaches do better than the train?", "options": ["Aller plus vite jusqu'à Morteau", "Rouler aussi la nuit", "S'arrêter à plus d'endroits"], "optionsEn": ["Get to Morteau faster", "Run at night as well", "Stop in more places"], "answer": 2 },
+        { "q": "Que pense Karim des gens de la vallée ?", "en": "What does Karim think about the people of the valley?", "options": ["Ils ne liront pas tout le rapport.", "Ils préfèrent les cars aux trains depuis longtemps.", "Ils liront la page 143 avant tout le reste."], "optionsEn": ["They won't read the whole report.", "They have long preferred coaches to trains.", "They'll read page 143 before anything else."], "answer": 0 },
+        { "q": "Combien les cars coûteraient-ils de moins chaque année, selon le tableau ?", "en": "According to the table, how much less would the coaches cost each year?", "accept": ["40 %", "40%", "quarante pour cent", "40 pour cent", "40 % de moins", "quarante pour cent de moins"] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b2-08-t1",
+      "title": "Les machines remplaceront-elles les artisans ?",
+      "band": "B2",
+      "paras": [
+        [
+          { "x": "Les robots entrent dans les ateliers d'horlogerie. Faut-il s'en inquiéter ? Trois personnes du métier nous répondent.", "en": "Robots are coming into watchmaking workshops. Should we be worried? Three people in the trade answer." }
+        ],
+        [
+          { "x": "Justine, 26 ans, horlogère dans une usine robotisée, en Suisse", "en": "Justine, 26, watchmaker in a robotised factory in Switzerland" },
+          { "x": "Dans mon usine, la plupart des pièces sont fabriquées par des machines, et beaucoup sont même assemblées par des robots.", "en": "In my factory most parts are made by machines, and many are even assembled by robots." },
+          { "x": "Je ne passe plus mes journées à visser de minuscules pièces : je surveille, je contrôle, je règle.", "en": "I no longer spend my days screwing in tiny parts: I watch, I check, I adjust." },
+          { "x": "Au début, j'avais peur de m'ennuyer. En fait, j'apprends tous les jours, parce que chaque machine doit être réglée à la main, avec une précision de quelques microns.", "en": "At first I was afraid of being bored. In fact I learn every day, because each machine has to be adjusted by hand, to within a few microns." },
+          { "x": "Les robots ne remplaceront pas les artisans ; ils changeront notre métier.", "en": "Robots won't replace craftspeople; they'll change our trade." },
+          { "x": "Dans vingt ans, beaucoup des gestes que j'ai appris à l'école auront été oubliés, c'est vrai. Mais d'autres auront été inventés, et c'est nous qui les inventerons.", "en": "In twenty years, many of the movements I learnt at school will have been forgotten, that's true. But others will have been invented, and we're the ones who'll invent them." }
+        ],
+        [
+          { "x": "Roger, 68 ans, réparateur de montres et de pendules, Besançon", "en": "Roger, 68, repairer of watches and clocks, Besançon" },
+          { "x": "On me dit depuis quarante ans que mon métier va disparaître. Il a survécu au quartz ; il survivra aux robots.", "en": "I've been told for forty years that my trade is going to disappear. It survived quartz; it will survive robots." },
+          { "x": "Une machine fabrique mille pièces identiques, mais elle ne sait pas réparer une pendule de 1880 dont la moitié des pièces ont été changées par trois horlogers différents.", "en": "A machine makes a thousand identical parts, but it can't repair an 1880 clock half of whose parts have been changed by three different watchmakers." },
+          { "x": "Ça ne s'apprend pas dans un manuel : ça se voit, ça s'entend, ça se sent sous les doigts.", "en": "You can't learn that from a textbook: you see it, you hear it, you feel it under your fingers." },
+          { "x": "Ce qui me fait peur, ce ne sont pas les robots, ce sont les jeunes qui ne veulent plus apprendre.", "en": "What frightens me isn't the robots, it's the young people who no longer want to learn." },
+          { "x": "Quand je me serai arrêté, qui réparera les pendules de mes clients ?", "en": "When I've stopped, who will repair my customers' clocks?" }
+        ],
+        [
+          { "x": "Sandrine, 41 ans, ingénieure, conçoit des machines pour l'horlogerie, Lyon", "en": "Sandrine, 41, engineer, designs machines for watchmaking, Lyon" },
+          { "x": "J'ai appris à démonter une montre avant de concevoir ma première machine.", "en": "I learnt to take a watch apart before I designed my first machine." },
+          { "x": "Je conçois des machines qui font en une heure ce qu'un horloger faisait en une semaine. On me le reproche souvent.", "en": "I design machines that do in an hour what a watchmaker used to do in a week. People often hold it against me." },
+          { "x": "Pourtant, une machine ne se conçoit pas sans horlogers : chaque robot que nous livrons a été réglé avec eux, geste par geste.", "en": "Yet a machine can't be designed without watchmakers: every robot we deliver has been set up with them, movement by movement." },
+          { "x": "Ce qui disparaîtra, ce sont les tâches répétitives, et personne ne les regrettera.", "en": "What will disappear is the repetitive tasks, and nobody will miss them." },
+          { "x": "Le savoir-faire, lui, ne sera pas remplacé, à condition qu'il soit transmis.", "en": "The skill itself won't be replaced, on condition that it is passed on." },
+          { "x": "C'est là que les écoles ont un rôle à jouer : elles doivent former des horlogers qui comprennent aussi les machines.", "en": "That's where the schools have a part to play: they must train watchmakers who understand machines too." }
+        ]
+      ],
+      "gloss": [
+        { "x": "assembler", "en": "to assemble, to put together" },
+        { "x": "visser", "en": "to screw in" },
+        { "x": "minuscule", "en": "tiny" },
+        { "x": "s'ennuyer", "en": "to be bored" },
+        { "x": "un micron", "en": "a micron (a thousandth of a millimetre)" },
+        { "x": "identique", "en": "identical" },
+        { "x": "un manuel", "en": "a textbook, a manual" },
+        { "x": "concevoir", "en": "to design" },
+        { "x": "reprocher quelque chose à quelqu'un", "en": "to hold something against someone" },
+        { "x": "répétitif / répétitive", "en": "repetitive" }
+      ],
+      "questions": [
+        { "q": "Qui dit que son travail quotidien a déjà changé avec les machines ?", "en": "Who says their daily work has already changed with the machines?", "options": ["Justine", "Roger", "Sandrine"], "optionsEn": ["Justine", "Roger", "Sandrine"], "answer": 0 },
+        { "q": "Qui pense que certaines choses ne s'apprennent pas dans les livres ?", "en": "Who thinks some things can't be learnt from books?", "options": ["Justine", "Roger", "Sandrine"], "optionsEn": ["Justine", "Roger", "Sandrine"], "answer": 1 },
+        { "q": "Qui dit que les machines sont conçues avec l'aide des horlogers ?", "en": "Who says the machines are designed with the help of watchmakers?", "options": ["Justine", "Roger", "Sandrine"], "optionsEn": ["Justine", "Roger", "Sandrine"], "answer": 2 },
+        { "q": "Qui s'inquiète surtout du manque de jeunes dans le métier ?", "en": "Who is worried above all about the lack of young people in the trade?", "options": ["Justine", "Roger", "Sandrine"], "optionsEn": ["Justine", "Roger", "Sandrine"], "answer": 1 },
+        { "q": "Qui pense que les écoles doivent changer leur façon de former les horlogers ?", "en": "Who thinks the schools must change the way they train watchmakers?", "options": ["Justine", "Roger", "Sandrine"], "optionsEn": ["Justine", "Roger", "Sandrine"], "answer": 2 },
+        { "q": "Qui craignait au début de trouver son travail ennuyeux ?", "en": "Who was afraid at first of finding their work boring?", "options": ["Justine", "Roger", "Sandrine"], "optionsEn": ["Justine", "Roger", "Sandrine"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "b2-08-t2",
+      "title": "Comment fonctionne une montre mécanique ?",
+      "band": "B2",
+      "exam": true,
+      "gaps": [
+        { "id": "A", "para": 2, "at": 2 },
+        { "id": "B", "para": 4, "at": 1 },
+        { "id": "C", "para": 6, "at": 3 }
+      ],
+      "paras": [
+        [
+          { "x": "On pourrait croire que la montre mécanique appartient au passé.", "en": "You might think the mechanical watch belongs to the past." },
+          { "x": "Aujourd'hui, l'heure s'affiche partout : sur les téléphones, les ordinateurs, les fours et les tableaux de bord des voitures.", "en": "Today the time is shown everywhere: on phones, computers, ovens and car dashboards." },
+          { "x": "Pourtant, les montres mécaniques se vendent toujours, et de nombreux jeunes s'y intéressent.", "en": "Yet mechanical watches still sell, and many young people are interested in them." },
+          { "x": "Que se passe-t-il donc dans ce petit boîtier, et comment une montre peut-elle marcher sans pile ni batterie ?", "en": "So what goes on inside this little case, and how can a watch run with no battery at all?" }
+        ],
+        [
+          { "x": "Tout commence par un ressort.", "en": "Everything begins with a spring." },
+          { "x": "Quand on remonte la montre en tournant la couronne, on enroule un long ressort d'acier très fin dans une petite boîte ronde, le barillet, et le ressort ainsi tendu garde l'énergie qu'on lui a donnée.", "en": "When you wind the watch by turning the crown, you coil a long, very thin steel spring inside a small round box, the barrel, and the spring, wound tight, keeps the energy you have given it." },
+          { "x": "En se détendant, le ressort fait tourner le barillet, qui entraîne à son tour tout le mécanisme.", "en": "As it unwinds, the spring turns the barrel, which in turn drives the whole mechanism." },
+          { "x": "Dans une montre automatique, le ressort est remonté par une masse qui tourne à chaque mouvement du poignet.", "en": "In an automatic watch, the spring is wound by a weight that turns with every movement of the wrist." },
+          { "x": "Une montre bien remontée marche en général un ou deux jours.", "en": "A fully wound watch generally runs for one or two days." }
+        ],
+        [
+          { "x": "Entre le ressort et les aiguilles, il y a les rouages : une série de roues dentées de tailles différentes, qui s'engrènent les unes dans les autres.", "en": "Between the spring and the hands there is the gear train: a series of toothed wheels of different sizes that mesh with one another." },
+          { "x": "Chaque roue tourne à une vitesse précise.", "en": "Each wheel turns at a precise speed." },
+          { "x": "L'une d'elles fait un tour par heure et porte l'aiguille des minutes ; un jeu de petites roues fait tourner l'aiguille des heures douze fois moins vite.", "en": "One of them makes one turn an hour and carries the minute hand; a set of small wheels turns the hour hand twelve times more slowly." },
+          { "x": "Les rouages ne décident pas de la vitesse de la montre : ils transmettent l'énergie du ressort, rien de plus.", "en": "The gear train doesn't decide the speed of the watch: it passes on the spring's energy, nothing more." }
+        ],
+        [
+          { "x": "C'est l'échappement qui règle tout : il bloque les rouages, puis les libère, à intervalles réguliers, un tout petit pas à la fois.", "en": "It is the escapement that controls everything: it stops the gear train, then frees it, at regular intervals, one tiny step at a time." },
+          { "x": "L'échappement est relié au balancier, une petite roue qui oscille, c'est-à-dire qui va et vient, plusieurs fois par seconde, grâce à un ressort très fin, le spiral.", "en": "The escapement is linked to the balance wheel, a small wheel that oscillates, that is, swings to and fro, several times a second, thanks to a very fine spring, the hairspring." },
+          { "x": "À chaque battement du balancier, l'échappement laisse avancer les rouages d'un cran : c'est le tic-tac que l'on entend.", "en": "With each beat of the balance wheel, the escapement lets the gear train move on one notch: that is the tick-tock you hear." },
+          { "x": "C'est donc le balancier qui divise le temps en parts égales.", "en": "So it is the balance wheel that divides time into equal parts." }
+        ],
+        [
+          { "x": "Aucune montre mécanique n'est parfaitement exacte.", "en": "No mechanical watch is perfectly accurate." },
+          { "x": "Le spiral est sensible à la chaleur et au froid : selon la température, le balancier oscille un peu plus vite ou un peu moins vite.", "en": "The hairspring is sensitive to heat and cold: depending on the temperature, the balance wheel swings a little faster or a little more slowly." },
+          { "x": "La position compte aussi : une montre ne marche pas tout à fait au même rythme posée à plat sur une table ou portée au poignet.", "en": "Position matters too: a watch doesn't run at quite the same rate lying flat on a table and worn on the wrist." },
+          { "x": "Une huile qui a séché, de la poussière ou un choc peuvent aussi la faire avancer ou retarder.", "en": "Oil that has dried, dust or a knock can also make it gain or lose." },
+          { "x": "Quelques secondes par jour, c'est normal ; plusieurs minutes, c'est le signe qu'elle a besoin d'un horloger.", "en": "A few seconds a day is normal; several minutes is a sign that it needs a watchmaker." }
+        ],
+        [
+          { "x": "Une révision complète prend du temps.", "en": "A full service takes time." },
+          { "x": "L'horloger démonte le mouvement pièce par pièce, et il y en a souvent plus d'une centaine.", "en": "The watchmaker takes the movement apart piece by piece, and there are often more than a hundred." },
+          { "x": "Chaque pièce est examinée à la loupe ; celles qui sont usées sont remplacées, puis toutes sont nettoyées dans des bains spéciaux.", "en": "Each part is examined under a magnifying glass; those that are worn are replaced, then all of them are cleaned in special baths." },
+          { "x": "Une goutte trop grosse, et l'huile se répand ; une goutte trop petite, et les pièces s'usent.", "en": "Too big a drop, and the oil spreads; too small a drop, and the parts wear." },
+          { "x": "Enfin, toutes les pièces sont remises en place, et la montre est réglée pendant plusieurs jours, dans différentes positions.", "en": "Lastly, all the parts are put back in place, and the watch is adjusted over several days, in different positions." }
+        ],
+        [
+          { "x": "Pourquoi acheter une montre qui retarde de quelques secondes par jour, quand le téléphone donne l'heure exacte ?", "en": "Why buy a watch that loses a few seconds a day, when your phone gives the exact time?" },
+          { "x": "Ceux qui en portent une parlent d'un objet qui vit : on l'entend, on la remonte, on peut la faire réparer.", "en": "People who wear one talk of an object that lives: you hear it, you wind it, you can have it repaired." },
+          { "x": "Beaucoup choisissent un modèle dont le dos est transparent, pour voir le balancier battre.", "en": "Many choose a model with a see-through back, so as to watch the balance wheel beat." },
+          { "x": "Bien entretenue, une montre mécanique peut durer toute une vie, et même plus : elle se transmet.", "en": "Well looked after, a mechanical watch can last a lifetime, and longer: it is passed on." },
+          { "x": "C'est peut-être cela, au fond, qu'on achète : un peu de temps qu'on peut voir passer.", "en": "Perhaps that, deep down, is what people buy: a little time they can watch go by." }
+        ]
+      ],
+      "gloss": [
+        { "x": "s'afficher", "en": "to be shown (on a screen)" },
+        { "x": "un tableau de bord", "en": "a dashboard" },
+        { "x": "la couronne", "en": "here: the crown (the knob of a watch)" },
+        { "x": "enrouler", "en": "to coil, to wind round" },
+        { "x": "le barillet", "en": "the barrel (box that holds the spring)" },
+        { "x": "tendu / tendue", "en": "tight, wound up" },
+        { "x": "se détendre", "en": "here: to unwind, to slacken" },
+        { "x": "entraîner", "en": "here: to drive (a mechanism)" },
+        { "x": "une masse", "en": "here: a weight" },
+        { "x": "le poignet", "en": "the wrist" },
+        { "x": "une roue dentée", "en": "a toothed wheel, a cog" },
+        { "x": "s'engrener", "en": "to mesh (wheels)" },
+        { "x": "osciller", "en": "to swing to and fro" },
+        { "x": "le spiral", "en": "the hairspring" },
+        { "x": "un cran", "en": "a notch" },
+        { "x": "sensible à", "en": "sensitive to" },
+        { "x": "à plat", "en": "flat" },
+        { "x": "retarder", "en": "here: to lose time (a watch)" },
+        { "x": "une révision", "en": "a service (of a machine)" },
+        { "x": "une goutte", "en": "a drop" },
+        { "x": "se répandre", "en": "to spread" },
+        { "x": "s'user", "en": "to wear" },
+        { "x": "au fond", "en": "deep down, really" }
+      ],
+      "questions": [
+        { "q": "Dans quel paragraphe l'auteur explique-t-il pourquoi une montre prend de l'avance ou du retard ?", "en": "In which paragraph does the writer explain why a watch gains or loses time?", "options": ["Paragraphe 3", "Paragraphe 5", "Paragraphe 1", "Paragraphe 7"], "optionsEn": ["Paragraph 3", "Paragraph 5", "Paragraph 1", "Paragraph 7"], "answer": 1 },
+        { "q": "Dans quel paragraphe apprend-on d'où vient l'énergie de la montre ?", "en": "In which paragraph do we learn where the watch's energy comes from?", "options": ["Paragraphe 2", "Paragraphe 6", "Paragraphe 4", "Paragraphe 3"], "optionsEn": ["Paragraph 2", "Paragraph 6", "Paragraph 4", "Paragraph 3"], "answer": 0 },
+        { "q": "Dans quel paragraphe parle-t-on du travail de l'horloger ?", "en": "In which paragraph is the watchmaker's work described?", "options": ["Paragraphe 4", "Paragraphe 1", "Paragraphe 7", "Paragraphe 6"], "optionsEn": ["Paragraph 4", "Paragraph 1", "Paragraph 7", "Paragraph 6"], "answer": 3 },
+        { "q": "Quelle phrase va dans le trou A ?", "en": "Which sentence goes in gap A?", "options": ["Les montres à quartz, elles, fonctionnent avec une pile qu'il faut changer de temps en temps.", "Cette énergie est ensuite libérée peu à peu.", "Une fois nettoyées, les pièces sont huilées une à une.", "Sans lui, le ressort se détendrait en quelques secondes."], "optionsEn": ["Quartz watches run on a battery that has to be changed now and then.", "This energy is then released little by little.", "Once cleaned, the parts are oiled one by one.", "Without it, the spring would unwind in a few seconds."], "answer": 1 },
+        { "q": "Quelle phrase va dans le trou B ?", "en": "Which sentence goes in gap B?", "options": ["Une fois nettoyées, les pièces sont huilées une à une.", "Les montres à quartz, elles, fonctionnent avec une pile qu'il faut changer de temps en temps.", "Sans lui, le ressort se détendrait en quelques secondes.", "Cette énergie est ensuite libérée peu à peu."], "optionsEn": ["Once cleaned, the parts are oiled one by one.", "Quartz watches run on a battery that has to be changed now and then.", "Without it, the spring would unwind in a few seconds.", "This energy is then released little by little."], "answer": 2 },
+        { "q": "Quelle phrase va dans le trou C ?", "en": "Which sentence goes in gap C?", "options": ["Une fois nettoyées, les pièces sont huilées une à une.", "Sans lui, le ressort se détendrait en quelques secondes.", "Cette énergie est ensuite libérée peu à peu.", "Les montres à quartz, elles, fonctionnent avec une pile qu'il faut changer de temps en temps."], "optionsEn": ["Once cleaned, the parts are oiled one by one.", "Without it, the spring would unwind in a few seconds.", "This energy is then released little by little.", "Quartz watches run on a battery that has to be changed now and then."], "answer": 0 },
+        { "q": "Qu'est-ce qui peut faire retarder une montre ?", "en": "What can make a watch lose time?", "options": ["Le froid, la position ou une huile sèche", "Un ressort trop long pour le barillet", "Le tic-tac trop rapide de l'échappement", "Une couronne tournée dans le mauvais sens"], "optionsEn": ["The cold, its position or dried oil", "A spring too long for the barrel", "The escapement ticking too fast", "A crown turned the wrong way"], "answer": 0 },
+        { "q": "Que veut faire l'auteur dans cet article ?", "en": "What does the writer want to do in this article?", "options": ["Vendre un modèle de montre", "Expliquer simplement un mécanisme", "Critiquer les montres connectées", "Raconter l'histoire de l'horlogerie suisse"], "optionsEn": ["Sell a model of watch", "Explain a mechanism simply", "Criticise smartwatches", "Tell the history of Swiss watchmaking"], "answer": 1 },
+        { "q": "Que peut-on comprendre à propos des acheteurs de montres mécaniques ?", "en": "What can we tell about people who buy mechanical watches?", "options": ["Ils veulent l'heure la plus exacte possible.", "Ils n'ont pas de téléphone.", "Ils aiment voir l'objet fonctionner.", "Ils font réviser leur montre chaque année."], "optionsEn": ["They want the most accurate time possible.", "They don't have a phone.", "They like seeing the object work.", "They have their watch serviced every year."], "answer": 2 },
+        { "q": "Quel mot du texte veut dire « la pièce qui oscille et règle la marche » ?", "en": "Which word in the text means \"the part that swings and controls the running\"?", "options": ["le barillet", "l'échappement", "le balancier", "le boîtier"], "optionsEn": ["le barillet", "l'échappement", "le balancier", "le boîtier"], "answer": 2 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b2-08-h1",
+      "title": "Qui choisit pour nous ?",
+      "band": "B2",
+      "kind": "talk",
+      "speakersNote": "Julien Roy and Thierry, who gives the weekly science chronique on the local radio.",
+      "paras": [
+        [
+          { "x": "Il est sept heures quarante-cinq, c'est l'heure de la chronique des sciences. Bonjour, Thierry.", "en": "It's a quarter to eight, time for the science chronique. Good morning, Thierry.", "s": "Julien" },
+          { "x": "Bonjour, Julien, bonjour à tous. Une question pour commencer : la dernière chanson que vous avez écoutée, qui l'a choisie ?", "en": "Good morning, Julien, good morning, everyone. A question to start with: the last song you listened to, who chose it?", "s": "Chroniqueur" },
+          { "x": "Vous pensez que c'est vous. En réalité, elle vous a sans doute été proposée par un algorithme, c'est-à-dire un programme qui calcule, à partir de ce que vous avez déjà écouté, ce qui a le plus de chances de vous plaire.", "en": "You think it was you. In fact it was probably suggested to you by an algorithm, that is, a program that works out, from what you've already listened to, what is most likely to please you.", "s": "Chroniqueur" },
+          { "x": "Et ça ne s'arrête pas à la musique.", "en": "And it doesn't stop at music.", "s": "Chroniqueur" }
+        ],
+        [
+          { "x": "Prenons les prix. Le prix d'un billet de train ou d'avion n'est pas fixé une fois pour toutes : il est calculé par un logiciel, qui le fait monter quand beaucoup de gens cherchent le même trajet, et baisser quand le train se remplit mal.", "en": "Take prices. The price of a train or plane ticket isn't set once and for all: it's calculated by a program, which pushes it up when a lot of people are looking for the same journey, and down when the train is filling slowly.", "s": "Chroniqueur" },
+          { "x": "Deux voyageurs assis côte à côte ont souvent payé deux prix différents, sans le savoir.", "en": "Two passengers sitting side by side have often paid two different prices, without knowing it.", "s": "Chroniqueur" },
+          { "x": "Prenons les informations. Sur les réseaux sociaux, ce que vous lisez a été choisi pour vous, en grande partie, par des algorithmes.", "en": "Take the news. On social media, what you read has been chosen for you, for the most part, by algorithms.", "s": "Chroniqueur" },
+          { "x": "Leur but n'est pas de vous informer, mais de vous garder le plus longtemps possible devant l'écran. Plus vous restez, plus on vous montre de publicités.", "en": "Their aim isn't to inform you, but to keep you in front of the screen as long as possible. The longer you stay, the more adverts you're shown.", "s": "Chroniqueur" }
+        ],
+        [
+          { "x": "Pour faire tout cela, il faut des données. Et des données, nous en laissons partout.", "en": "To do all this, you need data. And data is something we leave everywhere.", "s": "Chroniqueur" },
+          { "x": "Chaque clic, chaque recherche, chaque trajet fait avec un téléphone dans la poche est enregistré quelque part.", "en": "Every click, every search, every journey made with a phone in your pocket is recorded somewhere.", "s": "Chroniqueur" },
+          { "x": "Ces données personnelles servent à vous connaître, et elles peuvent être revendues à d'autres entreprises, qui s'en servent pour vous vendre leurs produits.", "en": "This personal data is used to get to know you, and it can be sold on to other companies, which use it to sell you their products.", "s": "Chroniqueur" },
+          { "x": "Il a même été constaté que de simples applications, une lampe de poche par exemple, demandaient l'accès à vos contacts ou à l'endroit où vous vous trouvez.", "en": "It has even been found that simple apps, a torch for example, asked for access to your contacts or to where you are.", "s": "Chroniqueur" },
+          { "x": "Tout cela se fait sans nous, ou presque : qui lit vraiment les conditions d'utilisation avant de cliquer sur « J'accepte » ?", "en": "All of this happens without us, or almost: who really reads the terms of use before clicking on \"I accept\"?", "s": "Chroniqueur" },
+          { "x": "Pas moi, je l'avoue. Mais ces algorithmes nous rendent aussi service, non ?", "en": "Not me, I admit. But these algorithms are useful to us too, aren't they?", "s": "Julien" },
+          { "x": "Bien sûr. Ils trouvent en une seconde ce que nous chercherions pendant des heures. Le problème n'est pas qu'ils existent : c'est que leurs choix sont faits sans que nous le sachions.", "en": "Of course. They find in a second what we would spend hours looking for. The problem isn't that they exist: it's that their choices are made without our knowing.", "s": "Chroniqueur" },
+          { "x": "Alors, qu'est-ce qu'on peut faire ?", "en": "So what can we do?", "s": "Julien" }
+        ],
+        [
+          { "x": "D'abord, connaître ses droits. En Europe, la loi protège les données personnelles : vous pouvez demander à un site quelles données il garde sur vous, et vous pouvez demander qu'elles soient effacées.", "en": "First, know your rights. In Europe the law protects personal data: you can ask a website what data it keeps on you, and you can ask for it to be deleted.", "s": "Chroniqueur" },
+          { "x": "Ensuite, refuser ce qui n'est pas nécessaire. Refuser les cookies, ça se fait en deux clics, si on prend le temps de chercher le bon bouton.", "en": "Next, refuse what isn't necessary. Refusing cookies takes two clicks, if you take the time to look for the right button.", "s": "Chroniqueur" },
+          { "x": "Enfin, reprendre un peu la main. Le mois dernier, j'ai fait une expérience : pendant une semaine, j'ai coupé toutes les recommandations automatiques.", "en": "Lastly, take back a bit of control. Last month I tried an experiment: for a week I switched off all the automatic recommendations.", "s": "Chroniqueur" },
+          { "x": "J'ai choisi ma musique moi-même, j'ai cherché mes informations moi-même.", "en": "I chose my music myself, I looked for my news myself.", "s": "Chroniqueur" },
+          { "x": "Et alors ?", "en": "And?", "s": "Julien" },
+          { "x": "Et alors, j'ai réécouté des disques que j'avais oubliés, et j'ai lu des articles que l'algorithme ne m'aurait jamais montrés. C'était plus lent, c'est vrai. Mais c'était moi qui choisissais.", "en": "And I listened again to records I'd forgotten, and I read articles the algorithm would never have shown me. It was slower, that's true. But I was the one choosing.", "s": "Chroniqueur" },
+          { "x": "Mon conseil, pour finir : de temps en temps, cherchez vous-mêmes. L'algorithme ne connaît que ce que vous avez déjà aimé ; il ne peut pas deviner ce que vous aimerez demain.", "en": "My advice, to finish: now and then, look for things yourselves. The algorithm only knows what you've already liked; it can't guess what you'll like tomorrow.", "s": "Chroniqueur" },
+          { "x": "Merci, Thierry. Et cette chronique, qui l'a choisie ?", "en": "Thank you, Thierry. And this chronique, who chose it?", "s": "Julien" },
+          { "x": "Moi, Julien, et personne d'autre. Bonne journée à tous.", "en": "Me, Julien, and nobody else. Have a good day, everyone.", "s": "Chroniqueur" }
+        ]
+      ],
+      "gloss": [
+        { "x": "avoir des chances de", "en": "to be likely to" },
+        { "x": "une fois pour toutes", "en": "once and for all" },
+        { "x": "se remplir", "en": "to fill up" },
+        { "x": "côte à côte", "en": "side by side" },
+        { "x": "plus ... plus", "en": "the more ... the more" },
+        { "x": "une publicité", "en": "an advert" },
+        { "x": "un clic", "en": "a click" },
+        { "x": "les conditions d'utilisation (f)", "en": "the terms of use" },
+        { "x": "effacer", "en": "to delete, to erase" },
+        { "x": "les cookies (m)", "en": "cookies (on a website)" },
+        { "x": "reprendre la main", "en": "to take back control" },
+        { "x": "une recommandation", "en": "a recommendation" },
+        { "x": "un disque", "en": "a record, an album" }
+      ],
+      "questions": [
+        { "q": "Selon Thierry, qui a sans doute choisi la dernière chanson que nous avons écoutée ?", "en": "According to Thierry, who probably chose the last song we listened to?", "options": ["Un ami qui nous connaît", "Un programme", "Un animateur de la radio"], "optionsEn": ["A friend who knows us", "A program", "A radio presenter"], "answer": 1 },
+        { "q": "Qu'est-ce qui fait monter le prix d'un billet de train ?", "en": "What pushes up the price of a train ticket?", "options": ["La demande des voyageurs", "La longueur du trajet en kilomètres", "Le jour de la semaine où l'on part"], "optionsEn": ["Demand from passengers", "The length of the journey in kilometres", "The day of the week you travel"], "answer": 0 },
+        { "q": "Pourquoi les réseaux sociaux nous montrent-ils certaines informations ?", "en": "Why does social media show us certain news?", "options": ["Pour nous informer le mieux possible", "Parce que des journalistes les choisissent", "Pour nous garder longtemps devant l'écran"], "optionsEn": ["To inform us as well as possible", "Because journalists choose it", "To keep us in front of the screen for a long time"], "answer": 2 },
+        { "q": "Que peut-il arriver à nos données personnelles ?", "en": "What can happen to our personal data?", "options": ["Elles sont effacées chaque mois.", "Elles sont gardées par la police.", "Elles sont parfois revendues."], "optionsEn": ["It is deleted every month.", "It is kept by the police.", "It is sometimes sold on."], "answer": 2 },
+        { "q": "En Europe, que peut-on demander à un site ?", "en": "In Europe, what can you ask a website?", "options": ["De payer pour nos données", "D'effacer nos données", "De ne plus montrer de publicités"], "optionsEn": ["To pay for our data", "To delete our data", "To show no more adverts"], "answer": 1 },
+        { "q": "Qu'est-ce que Thierry a fait le mois dernier ?", "en": "What did Thierry do last month?", "options": ["Il a supprimé son téléphone.", "Il a refusé tous les cookies.", "Il a tout choisi lui-même."], "optionsEn": ["He got rid of his phone.", "He refused all cookies.", "He chose everything himself."], "answer": 2 },
+        { "q": "Qu'est-ce qu'un algorithme ne peut pas faire, selon Thierry ?", "en": "What can't an algorithm do, according to Thierry?", "options": ["Deviner nos goûts de demain", "Calculer un prix", "Nous proposer de la musique"], "optionsEn": ["Guess what we'll like tomorrow", "Work out a price", "Suggest music to us"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "b2-08-h2",
+      "title": "Une soirée à l'école d'horlogerie",
+      "band": "B2",
+      "kind": "talk",
+      "once": true,
+      "speakersNote": "A teacher opens an evening lecture at the watchmaking school at Morteau. You will hear it once: fill in the gaps as you listen.",
+      "paras": [
+        [
+          { "x": "Bonsoir à toutes et à tous, et bienvenue à l'école. Je m'appelle Pascal Mairot, et j'enseigne ici depuis vingt ans.", "en": "Good evening, everyone, and welcome to the school. My name is Pascal Mairot, and I've been teaching here for twenty years.", "s": "Conférencier" },
+          { "x": "Je vois des anciens élèves, des parents, des collègues, et même quelques horlogers qui ont fait la route depuis Besançon. Merci d'être venus par ce froid.", "en": "I can see former pupils, parents, colleagues, and even a few watchmakers who have made the journey from Besançon. Thank you for coming in this cold.", "s": "Conférencier" },
+          { "x": "Ce soir, je vais vous parler d'une petite pièce que personne ne voit, et sans laquelle aucune montre ne marcherait : l'échappement.", "en": "This evening I'm going to talk to you about a little part that nobody sees, and without which no watch would work: the escapement.", "s": "Conférencier" }
+        ],
+        [
+          { "x": "Avant de commencer, je remercie nos élèves de deuxième année, qui ont installé la salle et préparé tous les objets que vous verrez ce soir.", "en": "Before I begin, I'd like to thank our second-year pupils, who set up the hall and got ready all the objects you will see this evening.", "s": "Conférencier" },
+          { "x": "Ma conférence se fera en trois parties.", "en": "My lecture will be in three parts.", "s": "Conférencier" },
+          { "x": "D'abord, je vous expliquerai à quoi sert l'échappement, avec un grand modèle en bois fabriqué par nos élèves de première année.", "en": "First I'll explain what the escapement is for, with a big wooden model made by our first-year pupils.", "s": "Conférencier" },
+          { "x": "Ensuite, je vous montrerai un vrai balancier sous une caméra : vous le verrez battre sur le grand écran, derrière moi.", "en": "Next I'll show you a real balance wheel under a camera: you'll see it beat on the big screen behind me.", "s": "Conférencier" },
+          { "x": "Pendant cette deuxième partie, une pendule de 1850, prêtée par un collectionneur, passera de main en main. Elle a été réparée l'an dernier par nos élèves.", "en": "During this second part, a clock from 1850, lent by a collector, will be passed round. It was repaired last year by our pupils.", "s": "Conférencier" },
+          { "x": "Je vous demande d'y faire très attention : elle pèse quatre kilos, et elle n'est pas assurée contre la casse.", "en": "Please be very careful with it: it weighs four kilos, and it isn't insured against breakage.", "s": "Conférencier" },
+          { "x": "Enfin, nous parlerons des montres connectées, et de la question que tout le monde se pose ici : notre métier a-t-il encore un avenir ?", "en": "Lastly we'll talk about smartwatches, and the question everyone here is asking: does our trade still have a future?", "s": "Conférencier" }
+        ],
+        [
+          { "x": "Les questions se poseront à la fin, vers vingt et une heures. Un micro circulera dans la salle.", "en": "Questions will be taken at the end, at about nine o'clock. A microphone will be passed round the hall.", "s": "Conférencier" },
+          { "x": "Après la conférence, les élèves de dernière année vous attendront dans la salle d'exposition, au rez-de-chaussée, où leurs travaux sont exposés jusqu'à la fin du mois.", "en": "After the lecture, the final-year pupils will be waiting for you in the exhibition room, on the ground floor, where their work is on show until the end of the month.", "s": "Conférencier" },
+          { "x": "Un verre vous y sera offert.", "en": "A drink will be served there.", "s": "Conférencier" },
+          { "x": "Une dernière chose : les téléphones se mettent en silencieux, s'il vous plaît. Le tic-tac d'un balancier s'entend mieux sans sonnerie.", "en": "One last thing: phones on silent, please. A balance wheel's tick-tock is heard better without ringtones.", "s": "Conférencier" }
+        ]
+      ],
+      "gloss": [
+        { "x": "faire la route", "en": "to make the journey (by road)" },
+        { "x": "une conférence", "en": "a lecture, a talk" },
+        { "x": "une caméra", "en": "a (video) camera" },
+        { "x": "passer de main en main", "en": "to be passed round" },
+        { "x": "assuré / assurée", "en": "insured" },
+        { "x": "la casse", "en": "breakage" },
+        { "x": "circuler", "en": "here: to go round" },
+        { "x": "exposer", "en": "to show, to exhibit" },
+        { "x": "en silencieux", "en": "on silent" }
+      ],
+      "questions": [
+        { "q": "Sa conférence se fera en ______ parties.", "en": "Gap: his lecture will be in ______ parts.", "accept": ["trois", "3"] },
+        { "q": "Il présentera un grand modèle en ______.", "en": "Gap: he will show a big model made of ______.", "accept": ["bois", "en bois"] },
+        { "q": "Le modèle a été fabriqué par les élèves de ______.", "en": "Gap: the model was made by the ______ pupils.", "accept": ["première année", "1re année", "1ère année", "première"] },
+        { "q": "Sur le grand écran, on verra battre un ______.", "en": "Gap: on the big screen we'll see a ______ beat.", "accept": ["balancier", "vrai balancier", "un balancier"] },
+        { "q": "Une ______ de 1850 passera de main en main.", "en": "Gap: a ______ from 1850 will be passed round.", "accept": ["pendule", "une pendule"] },
+        { "q": "Elle pèse ______.", "en": "Gap: it weighs ______.", "accept": ["quatre kilos", "4 kilos", "4 kg", "quatre kg", "quatre kilogrammes", "4 kilogrammes"] },
+        { "q": "Les questions se poseront vers ______.", "en": "Gap: questions will be taken at about ______.", "accept": ["vingt et une heures", "21 h", "21 heures", "21h", "vingt et une h", "neuf heures"] },
+        { "q": "Les élèves de dernière année attendront le public dans la ______.", "en": "Gap: the final-year pupils will wait for the audience in the ______.", "accept": ["salle d'exposition", "la salle d'exposition", "salle d'exposition au rez-de-chaussée"] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b2-08-d1",
+      "title": "The study and the booking page",
+      "lines": [
+        { "x": "L'étude a été mise en ligne le 12 février sur le site de la région.", "en": "The study was put online on 12 February on the region's website." },
+        { "x": "Il a été calculé que les cars coûteraient moins cher que les trains.", "en": "It has been calculated that the coaches would cost less than the trains." },
+        { "x": "Votre montre a été examinée par nos horlogers ce matin.", "en": "Your watch was examined by our watchmakers this morning." },
+        { "x": "Un devis vous sera envoyé par courriel dans les deux jours.", "en": "An estimate will be sent to you by email within two days." },
+        { "x": "Dès que la réparation aura été faite, vous serez prévenus par un message.", "en": "As soon as the repair has been done, you will be told by a message." },
+        { "x": "Ces montres anciennes se réparent encore, mais les pièces se font rares.", "en": "These old watches can still be repaired, but the parts are getting scarce." },
+        { "x": "Elle s'est fait opérer en janvier, et elle a été très bien soignée.", "en": "She had an operation in January, and she was very well looked after." },
+        { "x": "La synthèse a été lue par tout le monde, le tableau par personne.", "en": "The summary was read by everyone, the table by no one." },
+        { "x": "Il est prévu que la consultation publique sera ouverte le 1er mars.", "en": "It is planned that the public consultation will open on 1 March." },
+        { "x": "Les rouages sont entraînés par un ressort que l'on remonte chaque matin.", "en": "The gear train is driven by a spring that you wind every morning." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b2-08-tr1",
+      "title": "Nina's note on page 143",
+      "intro": "Nina writes a note for herself. The study: l'étude; the summary: la synthèse; the council: le conseil.",
+      "lines": [
+        { "en": "Page 143: it has been calculated that the coaches would cost the region 40% less each year.", "x": "Page 143 : il a été calculé que les cars coûteraient chaque année 40 % de moins à la région.", "alts": ["Page 143 : il a été calculé que les cars coûteraient à la région 40 % de moins chaque année.", "Page 143 : il a été calculé que chaque année, les cars coûteraient 40 % de moins à la région.", "Page 143 : il a été calculé que les cars coûteraient 40 % de moins par an à la région.", "Page 143 : on a calculé que les cars coûteraient chaque année 40 % de moins à la région."] },
+        { "en": "This figure is not mentioned in the summary.", "x": "Ce chiffre n'est pas mentionné dans la synthèse.", "alts": ["Ce chiffre n'est pas cité dans la synthèse.", "La synthèse ne mentionne pas ce chiffre.", "Ce chiffre n'apparaît pas dans la synthèse."] },
+        { "en": "It is planned that a consultation will be held in March.", "x": "Il est prévu qu'une consultation aura lieu en mars.", "alts": ["Il est prévu qu'une consultation ait lieu en mars.", "Il est prévu qu'une consultation sera organisée en mars.", "Il est prévu qu'une consultation soit organisée en mars.", "Il est prévu d'organiser une consultation en mars."] },
+        { "en": "I was told that the study had been read by the council.", "x": "On m'a dit que l'étude avait été lue par le conseil.", "alts": ["On m'a dit que l'étude avait été lue par le conseil régional."] },
+        { "en": "But who reads beyond page ten?", "x": "Mais qui lit au-delà de la page dix ?", "alts": ["Mais qui lit plus loin que la page dix ?", "Mais qui va plus loin que la page dix ?", "Mais qui lit au-delà de la page 10 ?", "Mais qui lit plus loin que la page 10 ?"] },
+        { "en": "The people of the valley must be told.", "x": "Il faut le dire aux gens de la vallée.", "alts": ["Il faut informer les gens de la vallée.", "Les gens de la vallée doivent être informés.", "Il faut que les gens de la vallée le sachent.", "Il faut prévenir les gens de la vallée."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b2-08-b1",
+      "title": "Inès explains her page",
+      "sents": [
+        { "x": "Regardez, c'est très simple.", "en": "Look, it's very simple." },
+        { "x": "Les réparations se réservent en ligne, à toute heure.", "en": "Repairs are booked online, at any time." },
+        { "x": "Chaque montre reçoit un numéro dès qu'elle est déposée.", "en": "Every watch gets a number as soon as it's left with us." },
+        { "x": "Une fois qu'elle a été examinée, le devis est envoyé au client par courriel.", "en": "Once it has been examined, the estimate is sent to the customer by email." },
+        { "x": "Ensuite, le client suit sa montre sur la page, étape par étape.", "en": "Then the customer follows his watch on the page, step by step." },
+        { "x": "Dès qu'elle a été réparée, il est prévenu par un message.", "en": "As soon as it has been repaired, he's told by a message." },
+        { "x": "Ça se fait partout maintenant, vous savez.", "en": "It's done everywhere now, you know." },
+        { "x": "Et le téléphone ne sonnera plus pendant que vous travaillez.", "en": "And the phone won't ring any more while you're working." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b2-08-s1",
+      "title": "A debate at the counter",
+      "brief": "You work at the shop counter. A customer says nobody needs a watch repairer now that smartwatches do everything. You disagree. Say vous. Each time he objects, grant him a point (c'est vrai, je vous l'accorde), then answer back.",
+      "turns": [
+        {
+          "npc": "Franchement, qui a encore besoin d'un horloger ? Ma montre connectée fait tout : l'heure, les messages, mes pas.",
+          "npcEn": "Honestly, who still needs a watchmaker? My smartwatch does everything: the time, messages, my steps.",
+          "intent": "Grant him that a smartwatch does a lot, but say it will be thrown away in a few years, whereas a mechanical watch can be repaired.",
+          "accept": ["C'est vrai, elle fait beaucoup de choses. Mais dans quelques années, elle sera jetée, alors qu'une montre mécanique, ça se répare.", "Je vous l'accorde, elle est très pratique. Pourtant, elle sera jetée dans cinq ans, alors qu'une montre mécanique peut être réparée.", "Vous avez raison, elle fait tout. Mais une montre mécanique se répare, et la vôtre finira à la poubelle."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant him a point: c'est vrai, je vous l'accorde" },
+            { "type": "regex", "pattern": "r[ée]par", "flags": "iu", "label": "it can be repaired: ça se répare" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Une montre connectée se met à jour toute seule. La vôtre, il faut la remonter tous les matins !",
+          "npcEn": "A smartwatch updates itself. Yours has to be wound every morning!",
+          "intent": "Grant him that, but say it takes ten seconds, and that it never needs to be recharged.",
+          "accept": ["C'est vrai, il faut la remonter. Mais ça prend dix secondes, et elle ne se recharge jamais.", "Je vous l'accorde. Pourtant, la remonter prend dix secondes, et elle n'a pas besoin de batterie.", "D'accord, mais dix secondes le matin, ce n'est rien, et vous n'avez jamais besoin de chargeur."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant him a point: c'est vrai, d'accord" },
+            { "type": "regex", "pattern": "recharg|batterie|chargeur|pile|brancher", "flags": "iu", "label": "no recharging: elle ne se recharge jamais" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Et quand elle tombe en panne, une réparation coûte une fortune.",
+          "npcEn": "And when it breaks down, a repair costs a fortune.",
+          "intent": "Admit a repair is not cheap, but say a watch that is looked after lasts a lifetime and is passed on to one's children.",
+          "accept": ["Je vous l'accorde, une réparation n'est pas donnée. Mais une montre bien entretenue dure toute une vie, et elle se transmet à ses enfants.", "C'est vrai, ce n'est pas bon marché. Pourtant, une montre révisée dure toute une vie et se transmet.", "Vous avez raison, c'est cher. Mais elle durera toute votre vie, et vos enfants la porteront après vous."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant him a point: je vous l'accorde" },
+            { "type": "regex", "pattern": "transm|enfant|toute (?:une|la|votre|sa) vie|g[ée]n[ée]ration", "flags": "iu", "label": "it lasts and is passed on: elle se transmet" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Les pièces détachées, ça ne se trouve plus.",
+          "npcEn": "You can't find spare parts any more.",
+          "intent": "Say some parts are rare, but that what can't be found is made here, in the workshop.",
+          "accept": ["C'est vrai, certaines pièces sont rares. Mais ce qui ne se trouve plus, nous le fabriquons ici, à l'atelier.", "Je vous l'accorde, certaines sont introuvables. Pourtant, elles peuvent être fabriquées dans notre atelier.", "Certaines, oui. Mais quand une pièce manque, on la fait nous-mêmes à l'atelier."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre|certaines|oui", "flags": "iu", "label": "grant him a point: c'est vrai, certaines" },
+            { "type": "regex", "pattern": "fabriqu|(?<!\\p{L})(?:fait|faites|faisons|fais|refait|refaites|refaisons)(?!\\p{L})", "flags": "iu", "label": "you make them: nous les fabriquons" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Tout le monde sait que les montres connectées sont plus précises.",
+          "npcEn": "Everybody knows smartwatches are more accurate.",
+          "intent": "Grant him that they are more accurate, but say a mechanical watch isn't bought for its precision: it's bought because you can see it work.",
+          "accept": ["C'est vrai, elles sont plus précises. Mais une montre mécanique ne s'achète pas pour sa précision : elle s'achète parce qu'on la voit fonctionner.", "Je vous l'accorde. Pourtant, on n'achète pas une montre mécanique pour quelques secondes, mais parce qu'on voit le balancier battre.", "Vous avez raison, elles sont plus exactes. Mais ce qu'on aime dans une montre mécanique, c'est de la voir vivre."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant him a point: c'est vrai" },
+            { "type": "regex", "pattern": "voi[rt]|vivre|fonctionner|battre|balancier|m[ée]canisme|mouvement", "flags": "iu", "label": "why people buy it: you can see it work" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bon. Et la mienne, vous savez la réparer ? L'écran est cassé.",
+          "npcEn": "All right. And mine, can you repair it? The screen is broken.",
+          "intent": "Say that this isn't done here, but that you can give him the address of a shop that repairs them, and say goodbye politely.",
+          "accept": ["Non, ça ne se fait pas ici. Mais je peux vous donner l'adresse d'un magasin qui les répare. Bonne journée, monsieur !", "Nous ne réparons pas les écrans, malheureusement. Je vous donne l'adresse d'un réparateur. Au revoir, monsieur.", "Ça ne se fait pas à l'atelier, mais voici l'adresse d'une boutique qui s'en occupe. Bonne journée !"],
+          "require": [
+            { "type": "regex", "pattern": "ne se fait pas|ne se r[ée]pare pas|ne (?:les |la )?r[ée]par(?:ons|e) pas|ne faisons pas|ne fait pas|pas ici|malheureusement", "flags": "iu", "label": "it isn't done here: ça ne se fait pas ici" },
+            { "type": "regex", "pattern": "adresse", "flags": "iu", "label": "an address: l'adresse d'un magasin" },
+            { "type": "regex", "pattern": "au revoir|bonne journ[ée]e|bonne soir[ée]e|bonsoir|[àa] bient[ôo]t", "flags": "iu", "label": "say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b2-08-k1",
+      "title": "Science, machines and how things work",
+      "brief": "The DELF B2 speaking paper starts with questions about you and ends with a monologue on a document. Answer in three or four sentences, the two minute talk in six to eight, the pictures in four or five, and the monologue in twelve to fifteen, with a plan.",
+      "prompts": [
+        {
+          "x": "Bonjour. Quels appareils et quelles applications utilisez-vous tous les jours ? Desquels pourriez-vous vous passer ?",
+          "en": "Hello. Which devices and apps do you use every day? Which of them could you do without?",
+          "s": "Claire",
+          "hints": ["Tous les jours, j'utilise ...", "Je ne pourrais pas me passer de ...", "En revanche, ..."],
+          "model": [
+            { "x": "Tous les jours, j'utilise mon téléphone, mon ordinateur et une application pour mes trajets.", "en": "Every day I use my phone, my computer and an app for my journeys." },
+            { "x": "Je ne pourrais pas me passer de mon ordinateur, parce que je travaille dessus.", "en": "I couldn't do without my computer, because I work on it." },
+            { "x": "En revanche, je pourrais très bien vivre sans les réseaux sociaux.", "en": "On the other hand, I could live perfectly well without social media." },
+            { "x": "Le mois dernier, je les ai supprimés de mon téléphone, et je ne les regrette pas.", "en": "Last month I deleted them from my phone, and I don't miss them." }
+          ]
+        },
+        {
+          "x": "Expliquez comment fonctionne un objet que vous connaissez bien : un vélo, une machine à café, une montre.",
+          "en": "Explain how an object you know well works: a bicycle, a coffee machine, a watch.",
+          "s": "Julien",
+          "hints": ["Ça sert à ...", "D'abord, ... ensuite, ...", "Il suffit de ..."],
+          "model": [
+            { "x": "Un vélo sert à se déplacer sans moteur, grâce à la force des jambes.", "en": "A bicycle is used to get around without an engine, thanks to the strength of your legs." },
+            { "x": "D'abord, on appuie sur les pédales, qui font tourner une roue dentée.", "en": "First you push on the pedals, which turn a toothed wheel." },
+            { "x": "Ensuite, la chaîne transmet ce mouvement à la roue arrière, et le vélo avance.", "en": "Then the chain passes this movement on to the back wheel, and the bike moves forward." },
+            { "x": "Pour monter une côte, il suffit de changer de vitesse : on pédale plus vite, mais avec moins d'effort.", "en": "To go up a hill, you just change gear: you pedal faster, but with less effort." }
+          ]
+        },
+        {
+          "x": "Racontez une fois où on vous a volé quelque chose, ou où vous vous êtes fait avoir. Que s'est-il passé ?",
+          "en": "Tell me about a time something was stolen from you, or you were had. What happened?",
+          "s": "Claire",
+          "hints": ["Je me suis fait voler ...", "Je me suis fait avoir par ...", "Depuis, ..."],
+          "model": [
+            { "x": "Il y a trois ans, je me suis fait voler mon vélo devant la gare de Leeds.", "en": "Three years ago I had my bike stolen outside Leeds station." },
+            { "x": "Il avait pourtant été attaché avec un bon antivol.", "en": "Yet it had been locked with a good lock." },
+            { "x": "La police m'a dit que ça se faisait tous les jours, et qu'il ne serait sans doute jamais retrouvé.", "en": "The police told me it happened every day, and that it would probably never be found." },
+            { "x": "Depuis, je laisse mon vélo à la maison et je prends le bus.", "en": "Since then I leave my bike at home and take the bus." }
+          ]
+        },
+        {
+          "x": "Parlez pendant deux minutes : une invention qui a changé votre vie. Comment l'a-t-elle changée ?",
+          "en": "Speak for two minutes: an invention that changed your life. How did it change it?",
+          "s": "Julien",
+          "hints": ["L'invention qui a changé ma vie, c'est ...", "Avant, ...", "Grâce à elle, ...", "Pourtant, ..."],
+          "model": [
+            { "x": "L'invention qui a le plus changé ma vie, c'est sans doute le téléphone portable.", "en": "The invention that has changed my life most is probably the mobile phone." },
+            { "x": "Quand j'étais jeune, on se donnait rendez-vous une semaine à l'avance, et on ne pouvait pas changer d'avis.", "en": "When I was young, people arranged to meet a week ahead, and couldn't change their minds." },
+            { "x": "Aujourd'hui, tout se décide au dernier moment, par un message.", "en": "Today everything is decided at the last minute, by a message." },
+            { "x": "Grâce à lui, je parle tous les jours à ma fille, qui vit en Australie.", "en": "Thanks to it I talk every day to my daughter, who lives in Australia." },
+            { "x": "Il m'a aussi permis de travailler depuis chez moi.", "en": "It has also allowed me to work from home." },
+            { "x": "Pourtant, je me rends compte qu'il me prend beaucoup de temps, et que je lis moins qu'avant.", "en": "Yet I realise that it takes up a lot of my time, and that I read less than before." },
+            { "x": "Le soir, j'essaie donc de le laisser dans une autre pièce, ce qui n'est pas toujours facile.", "en": "So in the evening I try to leave it in another room, which isn't always easy." }
+          ]
+        },
+        {
+          "x": "Trouvez-vous normal que tant de choses soient décidées par des algorithmes ? Que faudrait-il faire ?",
+          "en": "Do you think it's right that so many things are decided by algorithms? What should be done?",
+          "s": "Claire",
+          "hints": ["Il est normal que ...", "Ce qui me gêne, c'est ...", "Il faudrait que ..."],
+          "model": [
+            { "x": "Il est normal que des machines fassent des calculs pour nous : elles vont plus vite.", "en": "It's natural for machines to do calculations for us: they're faster." },
+            { "x": "Ce qui me gêne, c'est qu'on ne sait jamais comment une décision a été prise.", "en": "What bothers me is that you never know how a decision was taken." },
+            { "x": "Si un crédit m'est refusé, j'aimerais qu'une personne me l'explique.", "en": "If I'm refused a loan, I'd like a person to explain it to me." },
+            { "x": "Il faudrait que les entreprises soient obligées de dire quand un algorithme a décidé.", "en": "Companies should be obliged to say when an algorithm has made the decision." }
+          ]
+        },
+        {
+          "x": "Comparez les deux photos. Que montrent-elles de deux façons de fabriquer ? Quel avenir souhaitez-vous ?",
+          "en": "Picture 1: a robot arm assembling watch parts in a clean, white factory. Picture 2: an old watchmaker's hands holding tweezers over an open movement. Compare the two ways of making things: speed, cost, jobs, quality. Which future do you hope for?",
+          "s": "Julien",
+          "hints": ["est fabriqué par", "ça se fait encore", "en revanche"],
+          "model": [
+            { "x": "Sur la première photo, des pièces de montre sont assemblées par un bras robotisé, dans une usine très propre.", "en": "In the first photo, watch parts are being assembled by a robot arm, in a very clean factory." },
+            { "x": "Sur la deuxième, un vieil horloger travaille à la main, avec une pince, au-dessus d'un mouvement ouvert.", "en": "In the second, an old watchmaker is working by hand, with tweezers, over an open movement." },
+            { "x": "Le robot va beaucoup plus vite et coûte moins cher pour chaque pièce ; en revanche, il ne sait pas réparer une vieille montre.", "en": "The robot is much faster and costs less per part; on the other hand, it can't repair an old watch." },
+            { "x": "Ce que fait l'horloger, ça se fait encore, mais de moins en moins de jeunes l'apprennent.", "en": "What the watchmaker does is still done, but fewer and fewer young people learn it." },
+            { "x": "J'espère un avenir où les deux existent : les machines pour fabriquer, les mains pour réparer et transmettre.", "en": "I hope for a future in which both exist: machines to make things, hands to repair them and pass them on." }
+          ]
+        },
+        {
+          "x": "Lisez ce document : « Réparer plutôt que jeter. Les appareils tombent en panne de plus en plus vite. Les pièces détachées sont chères ou introuvables. Des ateliers de réparation ouvrent dans les villes. » Présentez le problème, puis donnez votre point de vue avec un plan.",
+          "en": "Read this document: \"Repair rather than throw away. Appliances break down faster and faster. Spare parts are expensive or impossible to find. Repair workshops are opening in towns.\" Present the problem, then give your view with a plan.",
+          "s": "Claire",
+          "hints": ["Ce document parle de ...", "Il pose une question : ...", "Je parlerai d'abord de ..., puis de ...", "D'un côté, ... De l'autre, ...", "Pour conclure, ..."],
+          "model": [
+            { "x": "Ce document parle des appareils que nous jetons au lieu de les faire réparer.", "en": "This document is about the appliances we throw away instead of having them repaired." },
+            { "x": "Il pose une question importante : pourquoi est-il devenu si difficile de réparer ce que nous achetons ?", "en": "It raises an important question: why has it become so hard to repair what we buy?" },
+            { "x": "Je parlerai d'abord des causes, puis des conséquences, et enfin des solutions.", "en": "I'll talk first about the causes, then the consequences, and lastly the solutions." },
+            { "x": "D'abord, beaucoup d'appareils sont fabriqués pour durer quelques années seulement.", "en": "First, many appliances are made to last only a few years." },
+            { "x": "Leurs pièces sont collées plutôt que vissées, et elles ne se trouvent plus après quelques années.", "en": "Their parts are glued rather than screwed in, and they can't be found after a few years." },
+            { "x": "Quand une réparation coûte presque le prix d'un appareil neuf, les gens préfèrent en acheter un autre.", "en": "When a repair costs almost the price of a new appliance, people prefer to buy another one." },
+            { "x": "Les conséquences sont graves : des montagnes de déchets, et de l'argent dépensé pour rien.", "en": "The consequences are serious: mountains of waste, and money spent for nothing." },
+            { "x": "De plus, des métiers de la réparation ont presque disparu.", "en": "What's more, repair trades have almost disappeared." },
+            { "x": "Il faut cependant reconnaître que certains appareils neufs consomment moins d'énergie que les anciens.", "en": "It must be admitted, however, that some new appliances use less energy than the old ones." },
+            { "x": "À mon avis, il faudrait d'abord obliger les fabricants à vendre des pièces détachées pendant de longues années.", "en": "In my view, manufacturers should first be obliged to sell spare parts for many years." },
+            { "x": "Il faudrait aussi que les réparations coûtent moins cher, par exemple avec des aides publiques.", "en": "Repairs should also cost less, for example with public grants." },
+            { "x": "Enfin, les ateliers de réparation dont parle le document devraient être soutenus par les villes.", "en": "Lastly, the repair workshops the document mentions should be supported by the towns." },
+            { "x": "Pour conclure, réparer n'est pas seulement une question d'argent : c'est une autre façon de consommer.", "en": "To conclude, repairing isn't only a question of money: it's a different way of consuming." },
+            { "x": "Un objet réparé, c'est un objet qui n'a pas été jeté.", "en": "An object that has been repaired is an object that hasn't been thrown away." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b2-08-w1",
+      "title": "A right to repair?",
+      "prompt": "A technology website asks its readers for a critical article: « Faut-il un droit à la réparation ? » Write it (nous, formal). An introduction, the problem (things are made not to last), arguments with examples, the other side, a conclusion. Use the passive and ça se fait. 260 to 330 words.",
+      "minWords": 260,
+      "maxWords": 330,
+      "plan": ["An introduction: the question, and why it matters now.", "The problem: les appareils sont conçus pour ..., les pièces ne se trouvent plus.", "First argument, with an example: Par exemple, ...", "Second argument: De plus, ...", "The other side: Il faut cependant reconnaître que ...", "A conclusion: Pour conclure, ...", "Check: nous, not on; ne in every negative; the agreements of the passive."],
+      "checks": [
+        { "label": "At least 260 words", "type": "minWords", "n": 260 },
+        { "label": "The passive: sont fabriqués, ont été conçus", "type": "regex", "pattern": "(?<!\\p{L})(?:été|est|sont|était|étaient|sera|seront|serait|seraient)\\s+(?:[\\p{L}'’]+\\s+){0,2}?\\p{L}+(?:é|ée|és|ées|i|ie|is|ies|u|ue|us|ues|it|ite|its|ites|t|te|ts|tes)(?!\\p{L})", "flags": "iu" },
+        { "label": "What is done: ça se fait, cela se répare", "type": "regex", "pattern": "(?<!\\p{L})(?:ne\\s+)?se\\s+(?:fait|font|vend|vendent|répare|réparent|trouve|trouvent|jette|jettent|change|changent|remplace|remplacent)(?!\\p{L})", "flags": "iu" },
+        { "label": "An example: par exemple", "type": "regex", "pattern": "par exemple|notamment", "flags": "iu" },
+        { "label": "The other side: il faut reconnaître que, cependant", "type": "regex", "pattern": "reconna[iî]t|admettre|cependant|pourtant|en revanche|certes", "flags": "iu" },
+        { "label": "A conclusion: pour conclure", "type": "regex", "pattern": "pour conclure|en conclusion|pour finir|en somme|finalement", "flags": "iu" }
+      ],
+      "model": "Faut-il un droit à la réparation ? La question peut sembler technique. Elle concerne pourtant chacun d'entre nous, chaque fois qu'un appareil tombe en panne et qu'on nous conseille d'en acheter un neuf. Aujourd'hui, beaucoup d'appareils sont conçus pour durer quelques années seulement. Leurs pièces sont collées plutôt que vissées, et les pièces détachées ne se trouvent plus après quelques années, ou elles sont vendues si cher que personne ne les achète. Par exemple, une imprimante qui a été payée quatre-vingts euros se jette souvent dès sa première panne, parce qu'une réparation coûterait plus cher. Ce gaspillage a un prix. D'abord, des millions d'objets qui auraient pu être réparés finissent dans des décharges. Ensuite, les consommateurs paient très cher, souvent sans le savoir, des objets qui ne durent pas. De plus, des métiers entiers ont presque disparu : les réparateurs de télévisions ou de machines à laver étaient nombreux autrefois. Il faut cependant reconnaître que réparer n'est pas toujours la meilleure solution. Un vieux réfrigérateur consomme souvent beaucoup plus d'électricité qu'un modèle récent, et certaines technologies changent si vite qu'un téléphone réparé ne reçoit plus les mises à jour. Que faire, alors ? Nous pensons que les fabricants devraient être obligés de vendre des pièces détachées pendant de longues années, à un prix raisonnable. Les appareils devraient aussi pouvoir être ouverts avec des outils ordinaires. Enfin, les ateliers de réparation, qui ouvrent dans de nombreuses villes, devraient être soutenus par les pouvoirs publics. Pour conclure, un droit à la réparation ne réglerait pas tout. Mais il rappellerait une idée simple, que nos grands-parents connaissaient bien : un objet qui se répare est un objet qui se respecte."
+    },
+    {
+      "id": "b2-08-w2",
+      "title": "Will AI replace manual trades?",
+      "prompt": "A careers website opens a debate: « L'intelligence artificielle va-t-elle remplacer les métiers manuels ? » Write your contribution (formal, nous or je). Your view, two arguments with examples, the other side, a conclusion. 250 to 300 words.",
+      "minWords": 250,
+      "maxWords": 300,
+      "plan": ["Your view in one or two sentences.", "First argument, with an example: D'abord, ... Par exemple, ...", "Second argument: Ensuite, ...", "The other side: Certains affirment que ... Il est vrai que ...", "A conclusion: Pour conclure, ...", "Check: ne in every negative; the agreements; the subjunctive after il faut que."],
+      "checks": [
+        { "label": "At least 250 words", "type": "minWords", "n": 250 },
+        { "label": "Your view: à mon avis, je pense que", "type": "regex", "pattern": "[àa] mon avis|je pense que|je crois que|selon moi|nous pensons que|il me semble", "flags": "iu" },
+        { "label": "An example: par exemple", "type": "regex", "pattern": "par exemple|notamment", "flags": "iu" },
+        { "label": "The other side: il est vrai que, certains", "type": "regex", "pattern": "il est vrai|certains|reconna[iî]t|cependant|pourtant|en revanche", "flags": "iu" },
+        { "label": "A conclusion: pour conclure", "type": "regex", "pattern": "pour conclure|en conclusion|pour finir|en somme|finalement", "flags": "iu" }
+      ],
+      "model": "On lit souvent que l'intelligence artificielle fera disparaître de nombreux métiers. À mon avis, les métiers manuels font partie de ceux qu'elle remplacera le plus difficilement. D'abord, un métier manuel ne se fait pas seulement avec la tête. Un plombier, un menuisier ou un horloger travaille dans le monde réel, où rien n'est jamais tout à fait pareil. Par exemple, une vieille pendule qui arrive à l'atelier a souvent été réparée plusieurs fois, par des mains différentes, et chaque réparation est un problème nouveau. Un programme peut aider à identifier une panne, mais il ne sait pas ouvrir un boîtier rouillé sans l'abîmer. Ensuite, ces métiers reposent sur la confiance. Quand on fait réparer sa chaudière ou la montre de son grand-père, on veut parler à quelqu'un, comprendre ce qui a été fait, et pouvoir revenir si quelque chose ne va pas. Certains affirment que les robots finiront par tout faire, comme ils l'ont fait dans les usines. Il est vrai que la fabrication en série a été très largement automatisée, et que beaucoup d'emplois y ont disparu. Il faut aussi reconnaître que l'intelligence artificielle changera ces métiers : les artisans s'en serviront pour leurs devis, leurs commandes ou leurs plans. Mais changer un métier, ce n'est pas le remplacer. Pour conclure, je ne crois pas que l'intelligence artificielle remplace les métiers manuels. Le vrai danger est ailleurs : il faut que les jeunes aient encore envie de les apprendre, et qu'ils soient bien formés. Sans apprentis, ces métiers disparaîtront, mais ce ne sera pas la faute des machines."
+    },
+    {
+      "id": "b2-08-w3",
+      "title": "Summary: Comment fonctionne une montre mécanique ?",
+      "prompt": "Summarise the article « Comment fonctionne une montre mécanique ? » (text 2) in your own words: the main points in order, in the third person, with no opinion of your own and no quotation. 120 to 160 words.",
+      "minWords": 120,
+      "maxWords": 160,
+      "plan": ["First sentence: what the article is about (cet article explique ...).", "The main points in order, one sentence each: the watches still sell, the spring, the gear train, the escapement and the balance wheel, why a watch gains or loses, the service, why people buy them.", "Report the writer: l'auteur explique que, il montre que, il conclut que.", "Reread: no sentence copied from the text, no « », no je pense."],
+      "checks": [
+        { "label": "At least 120 words", "type": "minWords", "n": 120 },
+        { "label": "What it is about: l'article explique, parle de", "type": "regex", "pattern": "parle de|parle d['’]|parle du|parle des|il s['’]agit|traite de|traite du|traite des|explique", "flags": "iu" },
+        { "label": "Report the writer: l'auteur explique, montre, conclut", "type": "regex", "pattern": "explique|montre|souligne|conclut|constate|selon l['’]auteur|pr[ée]cise", "flags": "iu" },
+        { "label": "No quotation: no « »", "type": "regex", "pattern": "^(?![\\s\\S]*[«»])", "flags": "u" },
+        { "label": "No opinion of your own: no je pense, à mon avis", "type": "regex", "pattern": "^(?![\\s\\S]*(?:je pense|[àa] mon avis|selon moi|je trouve|je crois))", "flags": "iu" }
+      ],
+      "model": "Cet article explique le fonctionnement d'une montre mécanique, un objet qui continue de se vendre malgré les téléphones. L'auteur montre d'abord que l'énergie vient d'un ressort, que l'on tend en remontant la montre et qui se détend lentement. Les rouages transmettent ensuite cette énergie jusqu'aux aiguilles, sans régler leur vitesse. C'est l'échappement qui libère les rouages pas à pas, au rythme du balancier, une petite roue qui va et vient plusieurs fois par seconde. L'auteur précise qu'aucune montre n'est parfaitement exacte : la température, la position, la poussière ou une huile trop vieille la font avancer ou retarder. Il décrit aussi le travail de l'horloger, qui démonte, nettoie, huile et règle chaque pièce. Il conclut que les acheteurs aiment surtout un objet vivant, qui se répare et passe d'une génération à l'autre."
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Les résultats ___ demain sur le site.", "options": ["seront publié", "seront publiés", "auront publiés"], "answer": 1, "why": "The passive future: publiés agrees with les résultats.", "lesson": "b2-08-l1" },
+    { "kind": "choose", "q": "Qui a inventé le dispositif ?", "en": "Who invented the device?", "x": "Ce dispositif a été inventé par une horlogère de Morteau.", "options": ["Une horlogère", "Un ingénieur suisse", "Une école de Morteau"], "optionsEn": ["A watchmaker", "A Swiss engineer", "A school at Morteau"], "answer": 0, "why": "Par une horlogère = by a watchmaker.", "lesson": "b2-08-l1" },
+    { "kind": "choose", "q": "I was told to wait.", "options": ["J'ai été dit d'attendre.", "Je me suis dit d'attendre.", "On m'a dit d'attendre."], "answer": 2, "why": "Dire à quelqu'un: on m'a dit.", "lesson": "b2-08-l1" },
+    { "kind": "gap", "q": "Il faut que le rapport ___ avant lundi. (lire)", "x": "soit lu", "en": "The report has to be read before Monday.", "why": "Il faut que + present subjunctive passive: soit lu.", "lesson": "b2-08-l1" },
+    { "kind": "gap", "q": "D'ici juin, la décision ___. (prendre)", "x": "aura été prise", "alts": ["sera prise"], "en": "By June the decision will have been taken.", "why": "By a time: the future perfect passive.", "lesson": "b2-08-l1" },
+    { "kind": "type", "en": "The study was published on Saturday.", "x": "L'étude a été publiée samedi.", "alts": ["L'étude a été publiée samedi dernier.", "On a publié l'étude samedi."], "why": "The passive perfect, with publiée agreeing.", "lesson": "b2-08-l1" },
+    { "kind": "type", "en": "She is respected by everyone.", "x": "Elle est respectée de tous.", "alts": ["Elle est respectée de tout le monde.", "Elle est respectée par tous.", "Elle est respectée par tout le monde."], "why": "A feeling or state: respectée de tous.", "lesson": "b2-08-l1" },
+    { "kind": "fix", "bad": "La montre a été réparé par Théo.", "x": "La montre a été réparée par Théo.", "en": "The watch was repaired by Théo.", "why": "The participle agrees with la montre.", "lesson": "b2-08-l1" },
+    { "kind": "choose", "q": "Ce vin ___ frais.", "options": ["se bois", "se boit", "boit"], "answer": 1, "why": "Se + verb in the third person: se boit.", "lesson": "b2-08-l2" },
+    { "kind": "choose", "q": "Qu'est-ce qui lui est arrivé ?", "en": "What happened to her?", "x": "Elle s'est fait avoir par un faux site.", "options": ["Elle a été trompée.", "Elle a créé un site.", "Elle a acheté un site."], "optionsEn": ["She was cheated.", "She created a website.", "She bought a website."], "answer": 0, "why": "Se faire avoir = to be had.", "lesson": "b2-08-l2" },
+    { "kind": "gap", "q": "Hier, Karim ___ voler son téléphone. (se faire)", "x": "s'est fait", "en": "Yesterday Karim had his phone stolen.", "why": "Se faire voler, in the perfect.", "lesson": "b2-08-l2" },
+    { "kind": "gap", "q": "Hier soir, les places ___ en dix minutes. (se vendre)", "x": "se sont vendues", "en": "Last night the seats sold out in ten minutes.", "why": "The perfect with être: vendues agrees with les places.", "lesson": "b2-08-l2" },
+    { "kind": "type", "en": "That isn't done here.", "x": "Ça ne se fait pas ici.", "alts": ["Cela ne se fait pas ici.", "Ici, ça ne se fait pas.", "Ici, cela ne se fait pas."], "why": "Ça ne se fait pas.", "lesson": "b2-08-l2" },
+    { "kind": "type", "en": "I need to recharge my phone.", "x": "Je dois recharger mon téléphone.", "alts": ["J'ai besoin de recharger mon téléphone.", "Il faut que je recharge mon téléphone.", "Je dois recharger mon portable.", "J'ai besoin de recharger mon portable."], "why": "Recharger = to recharge.", "lesson": "b2-08-l2" },
+    { "kind": "fix", "bad": "Elle s'est faite opérer la semaine dernière.", "x": "Elle s'est fait opérer la semaine dernière.", "en": "She had an operation last week.", "why": "Fait never agrees before an infinitive.", "lesson": "b2-08-l2" },
+    { "kind": "choose", "q": "Que conseille-t-on ?", "en": "What is the advice?", "x": "Il est conseillé de débrancher le chargeur la nuit.", "options": ["De le retirer de la prise la nuit", "D'acheter un nouveau chargeur", "De recharger le téléphone la nuit"], "optionsEn": ["To take it out of the socket at night", "To buy a new charger", "To charge the phone at night"], "answer": 0, "why": "Débrancher = to unplug.", "lesson": "b2-08-l3" },
+    { "kind": "choose", "q": "a smartwatch", "options": ["une montre en ligne", "une montre connectée", "une montre numérisée"], "answer": 1, "why": "Une montre connectée.", "lesson": "b2-08-l3" },
+    { "kind": "gap", "q": "Ce boîtier sert ___ protéger le mouvement.", "x": "à", "en": "This case is used to protect the movement.", "why": "Servir à + infinitive.", "lesson": "b2-08-l3" },
+    { "kind": "gap", "q": "Pour allumer l'écran, il suffit d'appuyer ___ ce bouton.", "x": "sur", "en": "To switch on the screen, you just press this button.", "why": "Appuyer sur.", "lesson": "b2-08-l3" },
+    { "kind": "type", "en": "It has been decided that the line will close.", "x": "Il a été décidé que la ligne fermerait.", "alts": ["Il a été décidé que la ligne fermera.", "On a décidé que la ligne fermerait.", "On a décidé que la ligne fermera."], "why": "Il a été décidé que + indicative.", "lesson": "b2-08-l3" },
+    { "kind": "type", "en": "What is this key for?", "x": "À quoi sert cette touche ?", "alts": ["Cette touche sert à quoi ?", "À quoi cette touche sert-elle ?"], "why": "À quoi sert ... ?", "lesson": "b2-08-l3" },
+    { "kind": "fix", "bad": "Il suffit d'appuyer le bouton rouge.", "x": "Il suffit d'appuyer sur le bouton rouge.", "en": "You just press the red button.", "why": "Appuyer sur un bouton.", "lesson": "b2-08-l3" }
+  ]
+}

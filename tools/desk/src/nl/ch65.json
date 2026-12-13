@@ -1,0 +1,1002 @@
+{
+ "id": "b2-19",
+ "band": "B2",
+ "n": 19,
+ "title": "Giving a talk",
+ "goal": "Prepare and give a short talk in clear order: open it, name the points, link them, end it and take questions; use stress, pauses and fronting so that people can follow by ear.",
+ "canDo": [
+  "Open a talk and give its order: ik wil het hebben over, ten eerste, daarnaast, daar kom ik zo op terug, tot slot",
+  "Use stress and pauses so that the main word of each sentence stands out",
+  "Put the important part first in speech: Die kast, die heeft mijn vader gemaakt",
+  "End a talk and answer questions, also when you do not know the answer",
+  "Talk about a museum, an exhibition and the objects in it"
+ ],
+ "lessons": [
+  {
+   "id": "b2-19-l1",
+   "title": "Opening and ordering a talk",
+   "canDo": "Open a talk, give its order, link the points and end it.",
+   "intro": "The build of a talk: an opening that catches the room, the subject and the order, links between the points, and the end. With u or jullie for the room you have.",
+   "words": [
+    {"x": "de voordracht (voordrachten)", "en": "talk, presentation"},
+    {"x": "de spreekbeurt (spreekbeurten)", "en": "talk (at school)"},
+    {"x": "het publiek", "en": "audience, public"},
+    {"x": "de zaal (zalen)", "en": "hall, room"},
+    {"x": "de microfoon (microfoons)", "en": "microphone"},
+    {"x": "de overgang (overgangen)", "en": "transition"},
+    {"x": "de rode draad", "en": "common thread"},
+    {"x": "de anekdote (anekdotes)", "en": "anecdote"},
+    {"x": "de voorbereiding (voorbereidingen)", "en": "preparation"},
+    {"x": "de dia (dia's)", "en": "slide"},
+    {"x": "het podium (podia, podiums)", "en": "stage"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "The build of a talk"},
+    {"t": "list", "items": ["An opening that catches the room: a question, a short anecdote or a striking figure.", "The subject and the order of your points.", "The points, with a link (<i>een overgang</i>) between each.", "The end: the main point once more.", "Questions from the room."]},
+    {"t": "p", "html": "A talk is <i>een voordracht</i>; a talk at school is <i>een spreekbeurt</i>. The common thread (<i>de rode draad</i>) is the one sentence the room must remember: say it at the start and at the end. Speak to the audience you have: <i>u</i> to a room of strangers or officials, <i>jullie</i> to a class or friends, and keep to it."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Goedenavond allemaal.", "Good evening, everyone."],
+     ["Ik wil het vanavond hebben over de rivier.", "Tonight I want to talk about the river."],
+     ["Ik heb drie punten.", "I have three points."],
+     ["Ten eerste ... Ten tweede ... Daarnaast ... Verder ...", "Firstly ... Secondly ... Besides ... Further ..."],
+     ["Dan kom ik nu bij de kasten.", "That brings me to the cupboards."],
+     ["Dat brengt me bij mijn laatste punt.", "That brings me to my last point."],
+     ["Daar kom ik zo op terug.", "I'll come back to that in a moment."],
+     ["Tot slot ...", "Finally ..."],
+     ["Ik wil eindigen met een vraag.", "I'd like to end with a question."],
+     ["Dank u wel voor uw aandacht.", "Thank you for your attention."],
+     ["Zijn er nog vragen?", "Are there any questions?"]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "After <i>ten eerste</i>, <i>daarnaast</i>, <i>tot slot</i> and the like, the verb comes next: <i>Ten eerste wil ik ...</i> In <i>daar kom ik zo op terug</i>, <i>daar</i> comes first and <i>op</i> goes before <i>terug</i>."},
+    {"t": "ex", "items": [
+     {"x": "Ik heb voor mijn spreekbeurt een anekdote over mijn opa.", "en": "I have an anecdote about my grandfather for my school talk."},
+     {"x": "Het publiek zat al in de zaal.", "en": "The audience was already sitting in the hall."},
+     {"x": "Kunt u de microfoon iets hoger zetten?", "en": "Could you put the microphone a bit higher?"},
+     {"x": "Ten eerste wil ik iedereen bedanken voor de voorbereiding.", "en": "Firstly, I want to thank everyone for the preparation."},
+     {"x": "Tussen twee punten heb je een goede overgang nodig.", "en": "Between two points you need a good transition."},
+     {"x": "De rode draad van mijn voordracht is eenvoudig.", "en": "The common thread of my talk is simple."},
+     {"x": "Op de laatste dia staat alleen een foto.", "en": "The last slide has only a photo on it."},
+     {"x": "Ze stond voor het eerst op een podium.", "en": "She was on a stage for the first time."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik wil het hebben van de rivier</i> is wrong: <i>Ik wil het hebben over de rivier</i>.<br><i>Ten eerste ik wil</i> is wrong: <i>Ten eerste wil ik</i>.<br><i>Ik kom erop later terug</i> is wrong: <i>Daar kom ik later op terug</i>."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": ["<i>ik wil het hebben over</i>: I want to talk about", "<i>daar kom ik zo op terug</i>: I'll come back to that", "<i>dat brengt me bij</i>: that brings me to", "<i>dank u wel voor uw aandacht</i>: thank you for your attention"]}
+   ],
+   "rules": [
+    "A talk: opening, subject and order, points with links, the end, questions",
+    "Ik wil het hebben over; daar kom ik zo op terug; dat brengt me bij",
+    "After ten eerste, daarnaast, tot slot: the verb next",
+    "Say the common thread at the start and at the end; u or jullie, and keep to it"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "\"I want to talk about the river.\": which one?", "options": ["Ik wil het hebben van de rivier.", "Ik wil het hebben over de rivier.", "Ik wil het over hebben de rivier."], "answer": 1, "why": "Het hebben over."},
+     {"q": "Wat belooft de spreker?", "en": "What does the speaker promise?", "x": "Goede vraag. Daar kom ik zo op terug.", "options": ["Ze beantwoordt de vraag vanavond helemaal niet meer.", "Ze vraagt het publiek om hulp bij het antwoord.", "Ze beantwoordt de vraag later in haar voordracht."], "optionsEn": ["She won't answer the question at all tonight.", "She is asking the audience for help with the answer.", "She will answer the question later in her talk."], "answer": 2, "why": "Terugkomen op = to come back to."},
+     {"q": "Wat is de rode draad van een voordracht?", "en": "What is the common thread of a talk?", "options": ["het grappige verhaal waarmee je de zaal wakker maakt", "de zin die het publiek moet onthouden", "de vraag waarmee je begint"], "optionsEn": ["the funny story you wake the room up with", "the sentence the audience must remember", "the question you start with"], "answer": 1, "why": "De rode draad: the one sentence to remember."},
+     {"q": "\"Firstly, I want to thank you.\": which one?", "options": ["Ten eerste ik wil u bedanken.", "Ten eerste wil u ik bedanken.", "Ten eerste wil ik u bedanken."], "answer": 2, "why": "After ten eerste the verb comes next."},
+     {"q": "Tegen wie praat de spreker?", "en": "Who is the speaker talking to?", "x": "Jongens, ik wil jullie vandaag iets vertellen over mijn opa.", "options": ["een klas of een groep vrienden", "een zaal vol ambtenaren", "het bestuur van het waterschap"], "optionsEn": ["a class or a group of friends", "a room full of officials", "the board of the water board"], "answer": 0, "why": "Jongens and jullie: a class or friends."},
+     {"q": "Waar is de spreker nu?", "en": "Where in the talk is the speaker now?", "x": "Dat brengt me bij mijn laatste punt.", "options": ["bijna aan het eind", "aan het begin van de voordracht", "midden in het tweede punt"], "optionsEn": ["almost at the end", "at the start of the talk", "in the middle of the second point"], "answer": 0, "why": "Het laatste punt."},
+     {"q": "Welke opening trekt de aandacht van de zaal?", "en": "Which opening catches the room's attention?", "options": ["Ik heb vanavond drie punten, en ik begin met het eerste.", "Mijn naam is Yara en ik werk in het museum.", "Wie van u heeft thuis nog een kast van zijn oma?"], "optionsEn": ["I have three points tonight, and I'll start with the first.", "My name is Yara and I work at the museum.", "Which of you still has a cupboard of your grandmother's at home?"], "answer": 2, "why": "A question to the room."},
+     {"q": "Wat is een spreekbeurt?", "en": "What is a spreekbeurt?", "options": ["een gesprek met de directeur", "een rondleiding in een museum", "een voordracht op school"], "optionsEn": ["a conversation with the head", "a guided tour in a museum", "a talk at school"], "answer": 2, "why": "De spreekbeurt: a talk at school."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "Ik begin met een vraag, omdat ___. (dat, de zaal, wakker, maken)", "x": "dat de zaal wakker maakt", "en": "I start with a question because that wakes the room up.", "why": "Omdat sends the verb last."},
+     {"q": "Ik wil vanavond uitleggen waarom ___. (gewone kasten, in een museum, horen)", "x": "gewone kasten in een museum horen", "en": "Tonight I want to explain why ordinary cupboards belong in a museum.", "why": "Waarom sends the verb last."},
+     {"q": "Ik zeg de rode draad aan het eind nog een keer, zodat ___. (iedereen, hem, onthouden)", "x": "iedereen hem onthoudt", "en": "I say the common thread once more at the end, so that everyone remembers it.", "why": "Zodat sends the verb last."},
+     {"q": "Ik weet nog niet of ___. (de zaal, een microfoon, hebben)", "x": "de zaal een microfoon heeft", "en": "I don't know yet whether the hall has a microphone.", "why": "Of sends the verb last."},
+     {"q": "Ze belooft dat ___. (ze, daar, straks, op, terugkomen)", "x": "ze daar straks op terugkomt", "alts": ["ze daar straks op terug zal komen"], "en": "She promises that she'll come back to that later.", "why": "Op before terug; the verb last."},
+     {"q": "Als ___, spreek ik de zaal met u aan. (ik, de mensen, niet, kennen)", "x": "ik de mensen niet ken", "en": "If I don't know the people, I address the room with u.", "why": "Als sends the verb last."},
+     {"q": "Ik oefen de voordracht hardop, voordat ___. (ik, hem, echt, houden)", "x": "ik hem echt houd", "alts": ["ik hem echt hou"], "en": "I practise the talk aloud before I really give it.", "why": "Een voordracht houden; the verb last."},
+     {"q": "Het publiek luistert beter wanneer ___. (de spreker, een anekdote, vertellen)", "x": "de spreker een anekdote vertelt", "en": "The audience listens better when the speaker tells an anecdote.", "why": "Wanneer sends the verb last."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "Good evening, everyone.", "x": "Goedenavond allemaal.", "alts": ["Goedenavond, allemaal.", "Goedenavond iedereen.", "Goedenavond, iedereen."], "why": "Goedenavond allemaal."},
+     {"en": "I have three points.", "x": "Ik heb drie punten.", "why": "Het punt, de punten."},
+     {"en": "That brings me to my second point.", "x": "Dat brengt me bij mijn tweede punt.", "alts": ["Dat brengt mij bij mijn tweede punt."], "why": "Dat brengt me bij."},
+     {"en": "I'll come back to that in a moment.", "x": "Daar kom ik zo op terug.", "alts": ["Daar kom ik straks op terug.", "Daar kom ik zo meteen op terug.", "Ik kom daar zo op terug.", "Ik kom er zo op terug.", "Ik kom er straks op terug."], "why": "Terugkomen op."},
+     {"en": "Thank you for your attention.", "x": "Dank u wel voor uw aandacht.", "alts": ["Dank u voor uw aandacht.", "Bedankt voor uw aandacht.", "Hartelijk dank voor uw aandacht.", "Dank jullie wel voor jullie aandacht.", "Bedankt voor jullie aandacht."], "why": "Dank u wel voor uw aandacht."},
+     {"en": "Firstly, I want to tell you something about my grandfather. (formal)", "x": "Ten eerste wil ik u iets vertellen over mijn opa.", "alts": ["Ten eerste wil ik u iets over mijn opa vertellen.", "Ten eerste wil ik u iets vertellen over mijn grootvader.", "Ten eerste wil ik u iets over mijn grootvader vertellen."], "why": "After ten eerste the verb comes next."},
+     {"en": "The slides are ready.", "x": "De dia's zijn klaar.", "why": "De dia, de dia's."},
+     {"en": "Are there any questions?", "x": "Zijn er nog vragen?", "alts": ["Zijn er vragen?", "Heeft iemand nog een vraag?", "Heeft iemand nog vragen?"], "why": "Zijn er nog vragen?"}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write the opening of a short talk on a subject you know well, for a club or a class: catch the room, say the subject and give the order of your points. Three or four sentences.", "checks": [
+      {"label": "the subject: ik wil het hebben over", "type": "regex", "pattern": "hebben over|vertellen over|praten over|gaat over"},
+      {"label": "the order: ten eerste, daarna, drie punten", "type": "regex", "pattern": "ten eerste|punten|daarna|daarnaast|tot slot|eerst"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Wie van jullie heeft wel eens een brood gebakken dat helemaal mislukte? Ik wel, heel vaak. Vanavond wil ik het hebben over brood bakken met zuurdesem. Ik heb drie punten: ten eerste het meel, daarna het water en tot slot het geduld."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-19-l2",
+   "title": "Stress, pauses and fronting in speech",
+   "canDo": "Stress the important word, pause in the right places and put the important part first, so that people can follow by ear.",
+   "intro": "Where the stress falls in a sentence, where to pause, fronting with die and dat in speech, and what to do with nerves.",
+   "words": [
+    {"x": "de nadruk", "en": "stress, emphasis"},
+    {"x": "de intonatie", "en": "intonation"},
+    {"x": "articuleren", "en": "to articulate"},
+    {"x": "haperen", "en": "to falter, to stall"},
+    {"x": "stamelen", "en": "to stammer"},
+    {"x": "pauzeren", "en": "to pause"},
+    {"x": "de zenuwen", "en": "nerves"},
+    {"x": "het oogcontact", "en": "eye contact"},
+    {"x": "aandachtig", "en": "attentive, closely"},
+    {"x": "boeien", "en": "to captivate, to hold"},
+    {"x": "boeiend", "en": "fascinating"},
+    {"x": "pakkend", "en": "catchy, gripping"},
+    {"x": "afdwalen (dwaalde af, is afgedwaald)", "en": "to drift off the subject"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Stress and pauses"},
+    {"t": "p", "html": "Dutch puts the sentence stress (<i>de nadruk</i>) on the new or important word, usually late in the sentence. A contrast moves it. The intonation (<i>de intonatie</i>) falls at the end of a statement and rises at the end of a yes or no question. Pause before the important word and after each point; slow down for figures and names."},
+    {"t": "table", "head": ["Dutch", "English", "Stress on"], "rows": [
+     ["Ik heb die kast in 1965 gemaakt.", "I made that cupboard in 1965.", "gemaakt: the new information"],
+     ["Ik heb hem gemaakt, niet mijn vader.", "I made it, not my father.", "ik: the contrast"],
+     ["Die kast is blauw, niet groen.", "That cupboard is blue, not green.", "blauw: the contrast"],
+     ["Het water steeg dertig centimeter.", "The water rose thirty centimetres.", "dertig: the figure, slowly"]
+    ], "targetCols": [0]},
+    {"t": "h", "text": "Fronting in speech"},
+    {"t": "p", "html": "In speech you may put the important part first and pick it up again with <i>die</i> or <i>dat</i> (unit 2): <i>de</i> words take <i>die</i>, <i>het</i> words <i>dat</i>. In writing this is too loose; in a talk it helps the listener."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Die kast, die heeft mijn vader gemaakt.", "That cupboard, my father made it."],
+     ["Dat schrift, dat heeft hij zeventig jaar bijgehouden.", "That notebook, he kept it for seventy years."],
+     ["Dertig centimeter, zoveel scheelt het.", "Thirty centimetres, that's the difference."],
+     ["Die kaart, die heb ik zelf getekend.", "That map, I drew it myself."]
+    ], "targetCols": [0]},
+    {"t": "h", "text": "Nerves"},
+    {"t": "p", "html": "Speak to three faces in the room and keep eye contact (<i>oogcontact</i>); hold your paper low. If you falter (<i>haperen</i>), stop, breathe and start the sentence again; nobody minds. If you drift off the subject (<i>afdwalen</i>), say: <i>Maar goed, terug naar ...</i>"},
+    {"t": "ex", "items": [
+     {"x": "Leg de nadruk op het belangrijkste woord.", "en": "Stress the most important word."},
+     {"x": "Ze articuleert heel duidelijk.", "en": "She articulates very clearly."},
+     {"x": "Hij haperde even en begon toen opnieuw.", "en": "He faltered for a moment and then started again."},
+     {"x": "Van de zenuwen begon ze te stamelen.", "en": "Her nerves made her stammer."},
+     {"x": "Pauzeer na elk punt.", "en": "Pause after each point."},
+     {"x": "Maak oogcontact met drie mensen in de zaal.", "en": "Make eye contact with three people in the room."},
+     {"x": "Het publiek luisterde aandachtig.", "en": "The audience listened closely."},
+     {"x": "Een pakkende opening boeit de zaal meteen.", "en": "A gripping opening holds the room at once."},
+     {"x": "Het was een boeiend verhaal.", "en": "It was a fascinating story."},
+     {"x": "Ik ben weer afgedwaald. Maar goed, terug naar de kasten.", "en": "I've drifted off again. Anyway, back to the cupboards."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>De nadruk leggen aan</i> is wrong: <i>de nadruk leggen op</i>.<br><i>Ik heb nerveus</i> is wrong: <i>Ik ben zenuwachtig</i> or <i>Ik heb last van de zenuwen</i>.<br><i>Die kast, hij heeft mijn vader gemaakt</i> is wrong: <i>Die kast, die heeft mijn vader gemaakt</i>."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": ["<i>de nadruk leggen op</i>: to stress", "<i>maar goed, terug naar</i>: anyway, back to", "<i>last hebben van de zenuwen</i>: to suffer from nerves", "<i>uit het hoofd</i>: by heart"]}
+   ],
+   "rules": [
+    "Stress the new or important word, usually late; a contrast moves the stress",
+    "Pause before the important word and after each point; slow down for figures",
+    "Fronting in speech: Die kast, die ...; Dat schrift, dat ...",
+    "De nadruk leggen op; Ik ben zenuwachtig; Ik heb last van de zenuwen"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Op welk woord ligt de nadruk?", "en": "Which word is stressed?", "x": "Ik heb hem gemaakt, niet mijn vader.", "options": ["op ik", "op hem", "op gemaakt"], "optionsEn": ["on ik", "on hem", "on gemaakt"], "answer": 0, "why": "Ik against vader: the contrast."},
+     {"q": "\"I'm nervous.\": which one?", "options": ["Ik heb nerveus.", "Ik heb zenuwachtig.", "Ik ben zenuwachtig."], "answer": 2, "why": "Zijn + zenuwachtig."},
+     {"q": "\"That cupboard, my father made it.\": which one?", "options": ["Die kast, die heeft mijn vader gemaakt.", "Die kast, hij heeft mijn vader gemaakt.", "Die kast, dat heeft mijn vader gemaakt."], "answer": 0, "why": "De kast: die."},
+     {"q": "Wat deed de spreker?", "en": "What did the speaker do?", "x": "Ze dwaalde af, maar zei toen: 'Maar goed, terug naar de kasten.'", "options": ["Ze stopte meteen met haar voordracht.", "Ze ging terug naar haar onderwerp.", "Ze stelde de zaal een vraag."], "optionsEn": ["She stopped her talk at once.", "She went back to her subject.", "She asked the room a question."], "answer": 1, "why": "Terug naar: back to the subject."},
+     {"q": "Wat doet de stem aan het eind van deze zin?", "en": "What does the voice do at the end of this sentence?", "x": "Heeft u thuis nog een oude kast?", "options": ["Hij gaat omlaag.", "Hij blijft precies gelijk.", "Hij gaat omhoog."], "optionsEn": ["It goes down.", "It stays exactly level.", "It goes up."], "answer": 2, "why": "A yes or no question rises."},
+     {"q": "Wat betekent boeiend hier?", "en": "What does boeiend mean here?", "x": "Het was een boeiende lezing: niemand keek op zijn telefoon.", "options": ["een beetje saai", "heel interessant", "veel te lang en te moeilijk"], "optionsEn": ["a bit boring", "very interesting", "much too long and too difficult"], "answer": 1, "why": "Boeiend = fascinating."},
+     {"q": "Wat doe je het best als je hapert?", "en": "What is best to do if you falter?", "options": ["snel doorpraten alsof er niets is", "stoppen, ademhalen en de zin opnieuw beginnen", "je uitgebreid excuses aanbieden aan de hele zaal"], "optionsEn": ["talk on fast as if nothing happened", "stop, breathe and start the sentence again", "apologise at length to the whole room"], "answer": 1, "why": "Stop, breathe, start again."},
+     {"q": "\"Stress the figure.\": which one?", "options": ["Leg de nadruk aan het getal.", "Leg de nadruk bij het getal.", "Leg de nadruk op het getal."], "answer": 2, "why": "De nadruk leggen op."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word.", "items": [
+     {"q": "Leg de nadruk ___ het belangrijkste woord.", "x": "op", "en": "Stress the most important word.", "why": "De nadruk leggen op."},
+     {"q": "Die kast, ___ heeft mijn vader gemaakt.", "x": "die", "en": "That cupboard, my father made it.", "why": "De kast: die."},
+     {"q": "Dat schrift, ___ heeft hij zelf bijgehouden.", "x": "dat", "en": "That notebook, he kept it himself.", "why": "Het schrift: dat."},
+     {"q": "Ik heb altijd last van de ___. (nerves)", "x": "zenuwen", "en": "I always suffer from nerves.", "why": "Last hebben van de zenuwen."},
+     {"q": "Maak ___ met drie mensen in de zaal. (eye contact)", "x": "oogcontact", "en": "Make eye contact with three people in the room.", "why": "Het oogcontact."},
+     {"q": "Maar goed, terug ___ de kasten.", "x": "naar", "en": "Anyway, back to the cupboards.", "why": "Terug naar."},
+     {"q": "Ze is van haar onderwerp ___. (afdwalen)", "x": "afgedwaald", "en": "She has drifted off her subject.", "why": "Afdwalen: is afgedwaald."},
+     {"q": "Het publiek luisterde ___. (attentively)", "x": "aandachtig", "en": "The audience listened attentively.", "why": "Aandachtig."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "help": "Write it in Dutch.", "items": [
+     {"en": "I'm always nervous before a talk.", "x": "Ik ben altijd zenuwachtig voor een voordracht.", "alts": ["Ik ben voor een voordracht altijd zenuwachtig.", "Voor een voordracht ben ik altijd zenuwachtig.", "Ik heb altijd last van de zenuwen voor een voordracht.", "Voor een voordracht heb ik altijd last van de zenuwen."], "why": "Zijn + zenuwachtig."},
+     {"en": "That cupboard, my father made it.", "x": "Die kast, die heeft mijn vader gemaakt.", "why": "De kast: die."},
+     {"en": "She stressed the last word.", "x": "Ze legde de nadruk op het laatste woord.", "alts": ["Zij legde de nadruk op het laatste woord.", "Ze heeft de nadruk op het laatste woord gelegd.", "Zij heeft de nadruk op het laatste woord gelegd."], "why": "De nadruk leggen op."},
+     {"en": "Pause after each point.", "x": "Pauzeer na elk punt.", "alts": ["Pauzeer na ieder punt."], "why": "Pauzeren."},
+     {"en": "He faltered and started the sentence again.", "x": "Hij haperde en begon de zin opnieuw.", "alts": ["Hij haperde en begon de zin nog een keer.", "Hij haperde en begon opnieuw aan de zin."], "why": "Haperen, haperde."},
+     {"en": "It was a fascinating story.", "x": "Het was een boeiend verhaal.", "why": "Het verhaal: een boeiend verhaal, no -e."},
+     {"en": "Anyway, back to the museum.", "x": "Maar goed, terug naar het museum.", "why": "Maar goed, terug naar."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Ik kijk vooruit naar de opening van de tentoonstelling.", "x": "Ik kijk uit naar de opening van de tentoonstelling.", "alts": ["Ik verheug me op de opening van de tentoonstelling."], "en": "I'm looking forward to the opening of the exhibition.", "why": "Uitkijken naar."},
+     {"bad": "We zijn heel opgewonden over de nieuwe tentoonstelling.", "x": "We zijn heel benieuwd naar de nieuwe tentoonstelling.", "alts": ["Wij zijn heel benieuwd naar de nieuwe tentoonstelling.", "We verheugen ons erg op de nieuwe tentoonstelling.", "We kijken erg uit naar de nieuwe tentoonstelling."], "en": "We're very excited about the new exhibition.", "why": "Opgewonden is not excited about a plan."},
+     {"bad": "Die vraag kan ik helaas niet antwoorden.", "x": "Die vraag kan ik helaas niet beantwoorden.", "alts": ["Op die vraag kan ik helaas niet antwoorden."], "en": "Unfortunately I can't answer that question.", "why": "Een vraag beantwoorden, or antwoorden op."},
+     {"bad": "Na de voordracht dronken we een tas koffie.", "x": "Na de voordracht dronken we een kop koffie.", "alts": ["Na de voordracht dronken we een kopje koffie."], "en": "After the talk we drank a cup of coffee.", "why": "In the Netherlands: een kop koffie."},
+     {"bad": "Ik heb echt goesting in de rondleiding.", "x": "Ik heb echt zin in de rondleiding.", "en": "I'm really looking forward to the guided tour.", "why": "In the Netherlands: zin hebben in."},
+     {"bad": "Zet de melk na de pauze terug in de frigo.", "x": "Zet de melk na de pauze terug in de koelkast.", "en": "Put the milk back in the fridge after the break.", "why": "In the Netherlands: de koelkast."},
+     {"bad": "Ten eerste ik wil de vrijwilligers bedanken.", "x": "Ten eerste wil ik de vrijwilligers bedanken.", "en": "Firstly, I want to thank the volunteers.", "why": "After ten eerste the verb comes next."},
+     {"bad": "Vooral het slot ik vond erg sterk.", "x": "Vooral het slot vond ik erg sterk.", "en": "I found the end especially strong.", "why": "The verb second, after the fronted part."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a time you spoke in front of a group, or were nervous about it: what happened, and what helped.", "checks": [
+      {"label": "nerves: zenuwachtig, de zenuwen, spannend", "type": "regex", "pattern": "zenuw|spannend|bang|nerveus"},
+      {"label": "the group: de klas, de zaal, het publiek", "type": "regex", "pattern": "klas|zaal|publiek|groep|collega|mensen|gasten"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Op mijn twintigste moest ik een toespraak houden op de bruiloft van mijn zus. Ik was erg zenuwachtig en mijn handen trilden. Bij de eerste zin haperde ik, maar toen keek ik naar mijn moeder in de zaal. Daarna ging het vanzelf."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-19-l3",
+   "title": "A museum and an exhibition",
+   "canDo": "Read labels and press texts about an exhibition, and talk about objects, loans and collections.",
+   "intro": "Words for a museum visit, a review or a talk: the exhibition, the curator, loans and gifts, glass cases and labels, with long phrases before a noun.",
+   "words": [
+    {"x": "de tentoonstelling (tentoonstellingen)", "en": "exhibition"},
+    {"x": "de expositie (exposities)", "en": "exhibition (formal)"},
+    {"x": "de conservator (conservators, conservatoren)", "en": "curator"},
+    {"x": "het bruikleen", "en": "loan (of an object)"},
+    {"x": "de vitrine (vitrines)", "en": "glass case"},
+    {"x": "het kunstwerk (kunstwerken)", "en": "work of art"},
+    {"x": "het voorwerp (voorwerpen)", "en": "object"},
+    {"x": "de collectie (collecties)", "en": "collection"},
+    {"x": "de verzameling (verzamelingen)", "en": "collection"},
+    {"x": "de schenking (schenkingen)", "en": "gift, donation"},
+    {"x": "beschilderen", "en": "to paint (a surface)"},
+    {"x": "de maker (makers)", "en": "maker"},
+    {"x": "toegankelijk", "en": "accessible"},
+    {"x": "grenen", "en": "pine (made of pine)"},
+    {"x": "cultureel (culturele)", "en": "cultural"},
+    {"x": "de catalogus (catalogi, catalogussen)", "en": "catalogue"},
+    {"x": "het beeld (beelden)", "en": "statue; image"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Who and what"},
+    {"t": "p", "html": "An exhibition (<i>een tentoonstelling</i>, formal <i>een expositie</i>) is put together by a curator (<i>de conservator</i>) from the museum's own collection (<i>de collectie</i> or <i>de verzameling</i>) and from loans. An object <i>in bruikleen</i> stays the owner's and goes back after the exhibition; <i>een schenking</i> is a gift for good. Objects (<i>voorwerpen</i>) stand in a glass case (<i>een vitrine</i>) or behind glass (<i>achter glas</i>)."},
+    {"t": "h", "text": "On a label"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Kast, eikenhouten, 1965", "Cupboard, oak, 1965"],
+     ["Tafel, grenen, beschilderd", "Table, pine, painted"],
+     ["Maker onbekend", "Maker unknown"],
+     ["In bruikleen van een particulier", "On loan from a private owner"],
+     ["Schenking van de familie De Vries", "Gift from the De Vries family"]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "Materials: <i>eiken</i> or <i>eikenhouten</i> (oak), <i>grenen</i> (pine). <i>Eiken</i> and <i>grenen</i> never take <i>-e</i>: <i>een eiken kast</i>, <i>de grenen tafel</i>. An exhibition is opened by someone: <i>De tentoonstelling wordt geopend door de burgemeester.</i> A museum that everyone can get into is <i>toegankelijk</i>."},
+    {"t": "h", "text": "Long phrases before a noun"},
+    {"t": "p", "html": "Labels and press texts often put a long phrase before the noun (unit 3). Read it from the noun back."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["de in 1965 door een meubelmaker gemaakte kast", "the cupboard that a furniture maker made in 1965"],
+     ["het door een familie in bruikleen gegeven voorwerp", "the object that a family has lent"],
+     ["de achter glas getoonde kunstwerken", "the works of art shown behind glass"]
+    ], "targetCols": [0]},
+    {"t": "ex", "items": [
+     {"x": "De tentoonstelling wordt zaterdag geopend.", "en": "The exhibition is being opened on Saturday."},
+     {"x": "De kast staat in bruikleen in het museum.", "en": "The cupboard is on loan to the museum."},
+     {"x": "De conservator heeft alle voorwerpen gekozen.", "en": "The curator chose all the objects."},
+     {"x": "Het museum heeft een grote collectie oude kaarten.", "en": "The museum has a large collection of old maps."},
+     {"x": "De tekening is een schenking van een oud-medewerker.", "en": "The drawing is a gift from a former member of staff."},
+     {"x": "In de catalogus staat bij elk kunstwerk de naam van de maker.", "en": "In the catalogue each work of art has the name of its maker."},
+     {"x": "Het museum is goed toegankelijk voor rolstoelen.", "en": "The museum is easy to get into in a wheelchair."},
+     {"x": "Voor de ingang staat een bronzen beeld.", "en": "There is a bronze statue in front of the entrance."},
+     {"x": "Het is een belangrijk cultureel evenement in de stad.", "en": "It is an important cultural event in the town."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>een eikene kast</i> is wrong: <i>een eiken kast</i> or <i>een eikenhouten kast</i>.<br><i>Ze geeft de kast op bruikleen aan het museum</i> is wrong: <i>Ze geeft de kast in bruikleen aan het museum</i>.<br><i>De tentoonstelling opent door de burgemeester</i> is wrong: <i>De tentoonstelling wordt geopend door de burgemeester</i>."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": ["<i>in bruikleen geven</i>: to lend (to a museum)", "<i>de tentoonstelling openen</i>: to open the exhibition", "<i>achter glas</i>: behind glass", "<i>een rondleiding geven</i>: to give a guided tour"]}
+   ],
+   "rules": [
+    "In bruikleen: lent, stays the owner's; een schenking: a gift for good",
+    "Eiken, grenen: no -e; eikenhouten also right",
+    "The exhibition wordt geopend door ...",
+    "Long phrases before a noun: read from the noun back"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Van wie is de kast?", "en": "Whose is the cupboard?", "x": "De kast staat tot januari in bruikleen in het museum.", "options": ["nog steeds van de eigenaar", "van het museum zelf", "van de conservator van het museum"], "optionsEn": ["still the owner's", "the museum's own", "the museum's curator's"], "answer": 0, "why": "In bruikleen: it stays the owner's."},
+     {"q": "\"an oak cupboard\": which one?", "options": ["een eiken kast", "een eikene kast", "een eikens kast"], "answer": 0, "why": "Eiken takes no -e."},
+     {"q": "Wat is een schenking?", "en": "What is a schenking?", "x": "De tekening is een schenking van een oud-medewerker.", "options": ["iets wat het museum voor veel geld heeft gekocht", "iets wat het museum een tijdje heeft geleend", "iets wat het museum heeft gekregen"], "optionsEn": ["something the museum bought for a lot of money", "something the museum has borrowed for a while", "something the museum has been given"], "answer": 2, "why": "Een schenking: a gift for good."},
+     {"q": "\"The exhibition is being opened by the mayor.\": which one?", "options": ["De tentoonstelling opent zich door de burgemeester.", "De tentoonstelling wordt geopend door de burgemeester.", "De tentoonstelling wordt opent door de burgemeester."], "answer": 1, "why": "The passive: wordt geopend door."},
+     {"q": "Waar liggen de gereedschappen?", "en": "Where are the tools?", "x": "De oude gereedschappen liggen achter glas.", "options": ["op het podium in de zaal", "in een vitrine", "in de catalogus"], "optionsEn": ["on the stage in the hall", "in a glass case", "in the catalogue"], "answer": 1, "why": "Achter glas: in a glass case."},
+     {"q": "Wat betekent toegankelijk hier?", "en": "What does toegankelijk mean here?", "x": "Het museum is toegankelijk voor rolstoelen.", "options": ["Het museum verhuurt rolstoelen aan bezoekers.", "Rolstoelen mogen er niet naar binnen.", "Je kunt er met een rolstoel naar binnen."], "optionsEn": ["The museum hires out wheelchairs to visitors.", "Wheelchairs are not allowed in.", "You can get in with a wheelchair."], "answer": 2, "why": "Toegankelijk = accessible."},
+     {"q": "Wie heeft de kast gemaakt?", "en": "Who made the cupboard?", "x": "de in 1965 door een meubelmaker uit Zutphen gemaakte kast", "options": ["een meubelmaker uit Zutphen", "een conservator van het museum", "een kunstenaar uit 1965"], "optionsEn": ["a furniture maker from Zutphen", "a curator of the museum", "an artist from 1965"], "answer": 0, "why": "Read from the noun back."},
+     {"q": "Wat doet een conservator?", "en": "What does a curator do?", "options": ["Hij of zij verkoopt de kaartjes bij de ingang.", "Hij of zij stelt tentoonstellingen samen.", "Hij of zij geeft les op een school."], "optionsEn": ["He or she sells the tickets at the entrance.", "He or she puts exhibitions together.", "He or she teaches at a school."], "answer": 1, "why": "De conservator."}
+    ]},
+    {"kind": "match", "title": "Museum words", "items": [
+     {"x": "de tentoonstelling", "en": "exhibition"},
+     {"x": "de conservator", "en": "curator"},
+     {"x": "de vitrine", "en": "glass case"},
+     {"x": "het bruikleen", "en": "loan"},
+     {"x": "de schenking", "en": "gift"},
+     {"x": "het voorwerp", "en": "object"},
+     {"x": "grenen", "en": "pine"},
+     {"x": "de catalogus", "en": "catalogue"}
+    ]},
+    {"kind": "gap", "title": "At the museum", "help": "Fill in the missing word.", "items": [
+     {"q": "De kast staat in ___ in het museum. (on loan)", "x": "bruikleen", "en": "The cupboard is on loan to the museum.", "why": "In bruikleen."},
+     {"q": "De tentoonstelling ___ zaterdag geopend door de burgemeester.", "x": "wordt", "en": "The exhibition is being opened by the mayor on Saturday.", "why": "The passive: wordt geopend."},
+     {"q": "Een ___ kast is van eikenhout.", "x": "eiken", "alts": ["eikenhouten"], "en": "An oak cupboard is made of oak.", "why": "Eiken, no -e."},
+     {"q": "De oude foto's liggen in een ___. (glass case)", "x": "vitrine", "en": "The old photos are in a glass case.", "why": "De vitrine."},
+     {"q": "Het museum heeft een grote ___ oude kaarten. (collection)", "x": "collectie", "alts": ["verzameling"], "en": "The museum has a large collection of old maps.", "why": "De collectie."},
+     {"q": "De ___ heeft de tentoonstelling samengesteld. (curator)", "x": "conservator", "en": "The curator put the exhibition together.", "why": "De conservator."},
+     {"q": "In de ___ staat bij elk voorwerp een korte tekst. (catalogue)", "x": "catalogus", "en": "In the catalogue there is a short text with each object.", "why": "De catalogus."},
+     {"q": "De kast is groen ___. (beschilderen)", "x": "beschilderd", "en": "The cupboard is painted green.", "why": "Beschilderen: beschilderd, no ge-."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "The cupboard is on loan.", "x": "De kast is in bruikleen.", "alts": ["De kast staat in bruikleen.", "De kast is in bruikleen gegeven."], "why": "In bruikleen."},
+     {"en": "The exhibition is being opened on Saturday.", "x": "De tentoonstelling wordt zaterdag geopend.", "alts": ["Zaterdag wordt de tentoonstelling geopend.", "De expositie wordt zaterdag geopend.", "Zaterdag wordt de expositie geopend."], "why": "The passive: wordt geopend."},
+     {"en": "The museum is accessible to everyone.", "x": "Het museum is toegankelijk voor iedereen.", "alts": ["Het museum is voor iedereen toegankelijk."], "why": "Toegankelijk voor."},
+     {"en": "The drawing is a gift to the museum.", "x": "De tekening is een schenking aan het museum.", "why": "Een schenking aan."},
+     {"en": "an oak table", "x": "een eiken tafel", "alts": ["een eikenhouten tafel"], "why": "Eiken, no -e."},
+     {"en": "The objects are behind glass.", "x": "De voorwerpen liggen achter glas.", "alts": ["De voorwerpen staan achter glas.", "De voorwerpen zijn achter glas."], "why": "Achter glas."},
+     {"en": "Who is giving the guided tour?", "x": "Wie geeft de rondleiding?", "why": "Een rondleiding geven."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a museum or an exhibition you remember: what was shown, one object that struck you, and why.", "checks": [
+      {"label": "the museum or exhibition", "type": "regex", "pattern": "museum|tentoonstelling|expositie|galerie"},
+      {"label": "an object: het voorwerp, het schilderij, het beeld", "type": "regex", "pattern": "voorwerp|schilderij|beeld|kast|foto|kunstwerk|vitrine|tekening|kaart|stoel|jurk|boot|bol"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Een paar jaar geleden zag ik een tentoonstelling over oude kaarten. Eén voorwerp is me altijd bijgebleven: een kleine wereldbol van papier. Hij stond alleen in een vitrine, met een lamp erboven. Ik vond hem prachtig, omdat iemand hem honderden jaren geleden met de hand had beschilderd."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-19-l4",
+   "title": "Text craft: the end, the questions, the rehearsal",
+   "canDo": "End a talk with its main point, answer questions from the room, and rehearse a talk.",
+   "intro": "How to end a talk, how to take questions, also ones you cannot answer, rhetorical questions, and how to rehearse.",
+   "words": [
+    {"x": "applaudisseren", "en": "to applaud"},
+    {"x": "de ovatie (ovaties)", "en": "ovation"},
+    {"x": "de toehoorder (toehoorders)", "en": "listener"},
+    {"x": "het spreekgestoelte (spreekgestoelten, spreekgestoeltes)", "en": "lectern"},
+    {"x": "de generale repetitie (generale repetities)", "en": "dress rehearsal"},
+    {"x": "retorisch", "en": "rhetorical"},
+    {"x": "ingaan op (ging in, ingegaan)", "en": "to go into, to respond to"},
+    {"x": "terugkomen op (kwam terug, is teruggekomen)", "en": "to come back to"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "The end"},
+    {"t": "p", "html": "End with the common thread and a last image, not with a new point. Then stop, and wait for the applause."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Wat ik u wil meegeven, is dit: de rivier vergeet niets.", "What I want to leave you with is this: the river forgets nothing."],
+     ["Ik eindig met een foto.", "I'll end with a photo."],
+     ["Dank u wel voor uw aandacht.", "Thank you for your attention."]
+    ], "targetCols": [0]},
+    {"t": "h", "text": "Questions from the room"},
+    {"t": "p", "html": "Thank the person, repeat the question in short so that the whole room hears it, and answer the question that was asked."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Goede vraag, dank u.", "Good question, thank you."],
+     ["Meneer vraagt of de kasten te koop zijn.", "The gentleman is asking whether the cupboards are for sale."],
+     ["Dat weet ik niet precies, maar ik zoek het voor u uit.", "I don't know exactly, but I'll find out for you."],
+     ["Ik wil graag ingaan op uw eerste punt.", "I'd like to respond to your first point."],
+     ["Daar kom ik straks op terug.", "I'll come back to that later."],
+     ["Zoals beloofd kom ik nog even terug op uw vraag.", "As promised, I'll come back briefly to your question."]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "<i>Ingaan op</i> and <i>terugkomen op</i> keep their <i>op</i>. <i>Terugkomen</i> takes <i>zijn</i>: <i>Ik ben op uw vraag teruggekomen.</i> A rhetorical question (<i>een retorische vraag</i>) needs no answer: <i>Wie wil er nu geen droge voeten?</i>"},
+    {"t": "h", "text": "Rehearsal"},
+    {"t": "p", "html": "Rehearse aloud at least once with a listener; before a talk that matters, hold a dress rehearsal (<i>een generale repetitie</i>) in the room itself if you can. Speak from keywords on cards; learn only the first and the last sentence by heart (<i>uit het hoofd</i>), and never read the whole text."},
+    {"t": "ex", "items": [
+     {"x": "Na de voordracht applaudisseerde de zaal lang.", "en": "After the talk the room applauded for a long time."},
+     {"x": "Ze kreeg een staande ovatie.", "en": "She got a standing ovation."},
+     {"x": "De toehoorders stelden veel vragen.", "en": "The listeners asked a lot of questions."},
+     {"x": "Hij legde zijn kaartjes op het spreekgestoelte.", "en": "He put his cards on the lectern."},
+     {"x": "Morgen is de generale repetitie.", "en": "The dress rehearsal is tomorrow."},
+     {"x": "Dat was een retorische vraag.", "en": "That was a rhetorical question."},
+     {"x": "Ik wil graag op uw vraag ingaan.", "en": "I'd like to respond to your question."},
+     {"x": "Aan het eind is ze nog op de vraag teruggekomen.", "en": "At the end she came back to the question."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik wil uw vraag ingaan</i> is wrong: <i>Ik wil op uw vraag ingaan</i>.<br><i>Daar kom ik later terug</i> is wrong: <i>Daar kom ik later op terug</i>.<br><i>Ik heb op uw vraag teruggekomen</i> is wrong: <i>Ik ben op uw vraag teruggekomen</i>."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": ["<i>wat ik u wil meegeven</i>: what I want to leave you with", "<i>goede vraag</i>: good question", "<i>ik zoek het voor u uit</i>: I'll find out for you", "<i>een staande ovatie</i>: a standing ovation"]}
+   ],
+   "rules": [
+    "End with the common thread and a last image, not a new point",
+    "Questions: thank, repeat in short, answer what was asked",
+    "Ingaan op, terugkomen op; terugkomen takes zijn",
+    "Rehearse aloud with a listener; speak from keywords"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "\"I'd like to respond to your question.\": which one?", "options": ["Ik wil graag uw vraag ingaan.", "Ik wil graag in uw vraag ingaan.", "Ik wil graag op uw vraag ingaan."], "answer": 2, "why": "Ingaan op."},
+     {"q": "Wat zegt de spreker eigenlijk?", "en": "What is the speaker really saying?", "x": "Dat weet ik niet precies, maar ik zoek het voor u uit.", "options": ["Ze wil die vraag liever helemaal niet beantwoorden.", "Ze weet het antwoord niet, maar gaat het zoeken.", "Ze vindt het geen goede vraag."], "optionsEn": ["She'd rather not answer that question at all.", "She doesn't know the answer, but will look for it.", "She doesn't think it's a good question."], "answer": 1, "why": "Uitzoeken = to find out."},
+     {"q": "Moet het publiek hier antwoord geven?", "en": "Does the audience have to answer here?", "x": "Wie wil er nu geen droge voeten?", "options": ["Nee, het is een retorische vraag.", "Ja, iedereen moet zijn hand opsteken.", "Ja, maar pas na de voordracht."], "optionsEn": ["No, it's a rhetorical question.", "Yes, everyone must put up their hand.", "Yes, but only after the talk."], "answer": 0, "why": "A rhetorical question needs no answer."},
+     {"q": "\"I came back to your question.\": which one?", "options": ["Ik heb op uw vraag teruggekomen.", "Ik ben uw vraag teruggekomen.", "Ik ben op uw vraag teruggekomen."], "answer": 2, "why": "Terugkomen op; it takes zijn."},
+     {"q": "Hoe eindig je een voordracht het best?", "en": "How do you best end a talk?", "options": ["met een nieuw punt dat nog niemand heeft gehoord", "met de rode draad en een laatste beeld", "met een lange lijst van bronnen"], "optionsEn": ["with a new point nobody has heard yet", "with the common thread and a last image", "with a long list of sources"], "answer": 1, "why": "End with the common thread."},
+     {"q": "Wat gebeurde er na de voordracht?", "en": "What happened after the talk?", "x": "Iedereen stond op en bleef klappen.", "options": ["Iedereen ging snel naar huis.", "Er was een staande ovatie.", "De zaal stelde veel vragen."], "optionsEn": ["Everyone quickly went home.", "There was a standing ovation.", "The room asked a lot of questions."], "answer": 1, "why": "Opstaan en klappen: een staande ovatie."},
+     {"q": "Waarom herhaal je een vraag uit de zaal?", "en": "Why do you repeat a question from the room?", "options": ["zodat de hele zaal de vraag hoort", "omdat dat in elke voordracht verplicht is", "zodat je zelf tijd hebt om weg te gaan"], "optionsEn": ["so that the whole room hears the question", "because that's compulsory in every talk", "so that you have time to leave"], "answer": 0, "why": "Repeat it so that everyone hears it."},
+     {"q": "Wat is een generale repetitie?", "en": "What is a generale repetitie?", "options": ["de eerste keer dat je de tekst hardop voor jezelf leest", "een vergadering na afloop", "de laatste oefening, precies zoals het echt gaat"], "optionsEn": ["the first time you read the text aloud to yourself", "a meeting afterwards", "the last practice, exactly as it will really go"], "answer": 2, "why": "A dress rehearsal."}
+    ]},
+    {"kind": "gap", "title": "The right word", "help": "Fill in the missing word.", "items": [
+     {"q": "Ik wil graag ___ uw eerste punt ingaan.", "x": "op", "en": "I'd like to respond to your first point.", "why": "Ingaan op."},
+     {"q": "Daar kom ik straks ___ terug.", "x": "op", "en": "I'll come back to that later.", "why": "Terugkomen op."},
+     {"q": "Ze ___ aan het eind nog op de vraag teruggekomen.", "x": "is", "en": "At the end she came back to the question.", "why": "Terugkomen takes zijn."},
+     {"q": "Dat weet ik niet precies, maar ik zoek het voor u ___.", "x": "uit", "en": "I don't know exactly, but I'll find out for you.", "why": "Uitzoeken splits."},
+     {"q": "Wat ik u wil ___, is dit: de rivier vergeet niets.", "x": "meegeven", "en": "What I want to leave you with is this: the river forgets nothing.", "why": "Wat ik u wil meegeven."},
+     {"q": "De zaal gaf haar een staande ___.", "x": "ovatie", "en": "The room gave her a standing ovation.", "why": "Een staande ovatie."},
+     {"q": "Morgen houden we in de zaal de generale ___.", "x": "repetitie", "en": "Tomorrow we're holding the dress rehearsal in the hall.", "why": "De generale repetitie."},
+     {"q": "Na afloop ___ het publiek lang. (applaudisseren, past)", "x": "applaudisseerde", "en": "Afterwards the audience applauded for a long time.", "why": "Applaudisseren: applaudisseerde."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "help": "Write it in Dutch.", "items": [
+     {"en": "Good question, thank you.", "x": "Goede vraag, dank u.", "alts": ["Goede vraag, dank u wel.", "Goede vraag, bedankt.", "Dank u, goede vraag.", "Goeie vraag, dank u."], "why": "Goede vraag."},
+     {"en": "I don't know exactly, but I'll find out for you. (formal)", "x": "Dat weet ik niet precies, maar ik zoek het voor u uit.", "alts": ["Ik weet het niet precies, maar ik zoek het voor u uit.", "Dat weet ik niet precies, maar ik ga het voor u uitzoeken.", "Ik weet het niet precies, maar ik ga het voor u uitzoeken."], "why": "Uitzoeken splits."},
+     {"en": "That was a rhetorical question.", "x": "Dat was een retorische vraag.", "why": "Retorisch."},
+     {"en": "She got a standing ovation.", "x": "Ze kreeg een staande ovatie.", "alts": ["Zij kreeg een staande ovatie.", "Ze heeft een staande ovatie gekregen.", "Zij heeft een staande ovatie gekregen."], "why": "Een staande ovatie."},
+     {"en": "I'll end with a photo.", "x": "Ik eindig met een foto.", "alts": ["Ik sluit af met een foto.", "Ik wil eindigen met een foto."], "why": "Eindigen met."},
+     {"en": "The listeners asked a lot of questions.", "x": "De toehoorders stelden veel vragen.", "alts": ["De toehoorders hebben veel vragen gesteld."], "why": "Vragen stellen."},
+     {"en": "He came back to my question.", "x": "Hij is op mijn vraag teruggekomen.", "alts": ["Hij kwam op mijn vraag terug.", "Hij kwam terug op mijn vraag."], "why": "Terugkomen op; it takes zijn."}
+    ]},
+    {"kind": "fix", "title": "Yara writes to the friends of the museum", "help": "After her talk Yara writes to the friends of the museum. Each line has one mistake. Put it right.", "items": [
+     {"bad": "Vorige week donderdag ik heb u verteld over onze nieuwe tentoonstelling.", "x": "Vorige week donderdag heb ik u verteld over onze nieuwe tentoonstelling.", "en": "Last Thursday I told you about our new exhibition.", "why": "The verb second, after the time."},
+     {"bad": "Er waren meer dan 60 mensen in de zaal, en veel van u hebben een vraag gevraagd.", "x": "Er waren meer dan 60 mensen in de zaal, en veel van u hebben een vraag gesteld.", "en": "There were more than 60 people in the hall, and many of you asked a question.", "why": "Een vraag stellen."},
+     {"bad": "Eén vraag kon ik niet meteen antwoorden: wat de tentoonstelling kost.", "x": "Eén vraag kon ik niet meteen beantwoorden: wat de tentoonstelling kost.", "en": "There was one question I couldn't answer at once: what the exhibition costs.", "why": "Een vraag beantwoorden."},
+     {"bad": "Zoals beloofd kom ik daar nu terug.", "x": "Zoals beloofd kom ik daar nu op terug.", "en": "As promised, I'm now coming back to that.", "why": "Terugkomen op: daar ... op terug."},
+     {"bad": "De tentoonstelling kost ongeveer €85.000, en het grootste deel wordt door een cultuurfonds betaalt.", "x": "De tentoonstelling kost ongeveer €85.000, en het grootste deel wordt door een cultuurfonds betaald.", "en": "The exhibition costs about €85,000, and most of it is paid by a cultural fund.", "why": "Betalen: betaald, with d."},
+     {"bad": "Sinds onze oproep in het voorjaar zijn we meer dan 200 reacties gekregen.", "x": "Sinds onze oproep in het voorjaar hebben we meer dan 200 reacties gekregen.", "en": "Since our call in the spring we have received more than 200 replies.", "why": "Krijgen takes hebben."},
+     {"bad": "Twee zussen geven ons elk een kast uit 1965 op bruikleen.", "x": "Twee zussen geven ons elk een kast uit 1965 in bruikleen.", "en": "Two sisters are each lending us a cupboard from 1965.", "why": "In bruikleen, not op."},
+     {"bad": "Is nog een verrassing in welke zaal de kasten komen.", "x": "Het is nog een verrassing in welke zaal de kasten komen.", "en": "It's still a surprise which room the cupboards will go in.", "why": "Never drop het."},
+     {"bad": "Heeft u thuis nog oude foto's van de rivier, dan horen wij graag over.", "x": "Heeft u thuis nog oude foto's van de rivier, dan horen wij er graag over.", "en": "If you still have old photos of the river at home, we'd be glad to hear about them.", "why": "Er ... over."},
+     {"bad": "Ik hoop u allemaal op zaterdag 24 juni bij de opening zien.", "x": "Ik hoop u allemaal op zaterdag 24 juni bij de opening te zien.", "en": "I hope to see you all at the opening on Saturday 24 June.", "why": "Hopen + te."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "After your talk someone asks a question you cannot answer. Write what you say: thank the person, repeat the question in short, and say what you will do.", "checks": [
+      {"label": "thanks: goede vraag, dank u", "type": "regex", "pattern": "dank|goede vraag|bedankt"},
+      {"label": "what you will do: uitzoeken, terugkomen, laten weten", "type": "regex", "pattern": "uitzoek|zoek .*uit|terug|mail|laat .*weten|laten weten"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Goede vraag, dank u. U vraagt hoeveel bezoekers het museum vorig jaar had. Dat weet ik niet precies, maar ik zoek het voor u uit. Als u uw e-mailadres achterlaat, laat ik het u deze week weten."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-19-story",
+   "title": "Six cards",
+   "band": "B2",
+   "recap": "At a public talk in Deventer, Ellen Vermeulen showed that old river beds stay low and that at high water the water looks for them first. Clare summed the talk up for Kees in eight sentences, and crossed out the one that was her own. A week later Bas ran the model once more, with a side channel along the old bed. The water dropped almost as far as with the plan's route, and the channel missed his father's farm by 400 metres. It ran straight through Kees's house.",
+   "cast": [
+    ["Yara Haddad", "historian at the museum in Zutphen"],
+    ["Lida", "Willemien's sister, the green cupboard"],
+    ["Willemien", "the blue cupboard"],
+    ["Bas Wolters", "Gert's son, works at the water board"]
+   ],
+   "gloss": [
+    {"x": "de Vrienden van het museum", "en": "the museum's friends' association"},
+    {"x": "halverwege", "en": "halfway"},
+    {"x": "overbrengen (bracht over)", "en": "to bring over"},
+    {"x": "de kras (krassen)", "en": "scratch"},
+    {"x": "met ... en al", "en": "... and all"},
+    {"x": "voorleggen (legde voor)", "en": "to put before (a board)"},
+    {"x": "iemand iets uit het hoofd praten", "en": "to talk someone out of something"}
+   ],
+   "paras": [
+    [
+     {"x": "Op donderdag 8 juni stond Yara in de grote zaal van het museum, voor ruim 60 Vrienden van het museum.", "en": "On Thursday 8 June Yara stood in the big hall of the museum, in front of more than 60 members of the museum's friends' association."},
+     {"x": "Over ruim twee weken zou de tentoonstelling 'De rivier en haar makers' opengaan, en in de zalen ernaast werden de eerste vitrines al gebouwd.", "en": "In just over two weeks the exhibition 'The river and its makers' would open, and in the rooms next door the first glass cases were already being built."},
+     {"x": "Ze vertelde over de makers langs de rivier, over de schriften van de vader van Kees en over de kasten die naar het museum kwamen.", "en": "She talked about the makers along the river, about the notebooks of Kees's father and about the cupboards that were coming to the museum."},
+     {"x": "Clare had foto's van de schriften gemaakt voor de dia's.", "en": "Clare had taken photos of the notebooks for the slides."}
+    ],
+    [
+     {"x": "Halverwege klikte Yara naar de volgende dia en bleef staan.", "en": "Halfway through, Yara clicked to the next slide and stopped."},
+     {"x": "'Hier hoorde een foto van een bladzijde uit 1926,' zei ze. 'Die ben ik vergeten.'", "en": "'There should have been a photo of a page from 1926 here,' she said. 'I forgot it.'"},
+     {"x": "Ze lachte, en de zaal lachte met haar mee.", "en": "She laughed, and the room laughed with her."},
+     {"x": "'Dan moet u maar naar de opening komen,' zei ze. Er werd geklapt.", "en": "'Then you'll just have to come to the opening,' she said. People clapped."},
+     {"x": "Iemand op de eerste rij riep: 'Wij geloven u wel!'", "en": "Someone in the front row called out: 'We believe you!'"}
+    ],
+    [
+     {"x": "Die week kwamen de kasten.", "en": "That week the cupboards came."},
+     {"x": "Lida bracht de groene kast, die Kees in 1965 voor haar had gemaakt, met de boot en een gehuurd busje over van Terschelling.", "en": "Lida brought the green cupboard, which Kees had made for her in 1965, over from Terschelling by boat and a hired van."},
+     {"x": "Willemien haalde de blauwe uit haar eigen keuken en zette haar kopjes in dozen.", "en": "Willemien took the blue one out of her own kitchen and put her cups in boxes."},
+     {"x": "Allebei gaven ze hun kast in bruikleen. 'Na de tentoonstelling wil ik hem terug,' zei Willemien. 'Met krassen en al.'", "en": "They both lent their cupboards. 'After the exhibition I want it back,' said Willemien. 'Scratches and all.'"},
+     {"x": "Clare zette de twee kasten naast elkaar in de werkplaats, om ze schoon te maken voordat ze naar het museum gingen.", "en": "Clare put the two cupboards side by side in the workshop, to clean them before they went to the museum."}
+    ],
+    [
+     {"x": "Op zondag 11 juni kwam Bas met zijn laptop naar de werkplaats. Kees zat er al, op een stoel tussen de twee kasten.", "en": "On Sunday 11 June Bas came to the workshop with his laptop. Kees was already there, on a chair between the two cupboards."},
+     {"x": "Bas vroeg of hij Kees even alleen kon spreken.", "en": "Bas asked whether he could speak to Kees alone for a moment."},
+     {"x": "Clare zette koffie en bleef binnen in de garage, terwijl de twee mannen op het bankje in de tuin gingen zitten.", "en": "Clare made coffee and stayed inside the garage, while the two men sat down on the bench in the garden."},
+     {"x": "Door het open raam hoorde ze niet wat Bas zei, alleen hoe lang hij praatte.", "en": "Through the open window she didn't hear what Bas said, only how long he talked."}
+    ],
+    [
+     {"x": "Na een kwartier kwamen ze binnen. Kees keek naar de kasten, niet naar Clare.", "en": "After a quarter of an hour they came in. Kees looked at the cupboards, not at Clare."},
+     {"x": "'Ik wist het al,' zei hij. 'Mijn vader wist het ook. Een rivier praat je zijn eigen bedding niet uit het hoofd.'", "en": "'I already knew,' he said. 'My father knew too. You can't talk a river out of its own bed.'"},
+     {"x": "Bas zei niets. Hij keek naar de groene kast, alsof hij die voor het eerst zag.", "en": "Bas said nothing. He looked at the green cupboard as if he were seeing it for the first time."},
+     {"x": "Kees vroeg Bas om de uitkomst aan het bestuur voor te leggen. Eerlijk, met alle cijfers.", "en": "Kees asked Bas to put the result before the board. Honestly, with all the figures."},
+     {"x": "Bas knikte. 'Dat doe ik,' zei hij. 'Als jij aan het eind van de maand op de laatste bijeenkomst spreekt.'", "en": "Bas nodded. 'I'll do that,' he said. 'If you speak at the last meeting at the end of the month.'"},
+     {"x": "Kees had nog nooit in zijn leven een toespraak gehouden. Hij zei ja.", "en": "Kees had never given a speech in his life. He said yes."}
+    ],
+    [
+     {"x": "Die middag schreven Clare en Kees de toespraak op zes kaartjes, met op elk kaartje één punt.", "en": "That afternoon Clare and Kees wrote the speech on six cards, with one point on each card."},
+     {"x": "Op het eerste stond wie hij was, op het tweede de schriften van zijn vader, op het derde de akte van 1883 en op het vierde de cijfers van Bas.", "en": "The first said who he was, the second his father's notebooks, the third the deed of 1883 and the fourth Bas's figures."},
+     {"x": "Het vijfde ging over het huis, het zesde over de rivier.", "en": "The fifth was about the house, the sixth about the river."},
+     {"x": "Toen las Kees zijn toespraak hardop voor aan de twee kasten. Bas en Clare zaten op de werkbank en luisterden.", "en": "Then Kees read his speech aloud to the two cupboards. Bas and Clare sat on the workbench and listened."},
+     {"x": "Drie keer begon hij opnieuw. De vierde keer liet hij het kaartje met de cijfers weg.", "en": "Three times he started again. The fourth time he left out the card with the figures."},
+     {"x": "'Die kent Bas beter dan ik,' zei hij.", "en": "'Bas knows those better than I do,' he said."}
+    ],
+    [
+     {"x": "Bij de deur bleef Kees staan, met zijn stok in de ene hand en de kaartjes in de andere.", "en": "At the door Kees stopped, with his stick in one hand and the cards in the other."},
+     {"x": "'Wie vertelt het aan Gert?' vroeg hij.", "en": "'Who's going to tell Gert?' he asked."},
+     {"x": "Buiten was het nog licht.", "en": "Outside it was still light."},
+     {"x": "Bas keek naar zijn schoenen. 'Ik,' zei hij.", "en": "Bas looked at his shoes. 'I am,' he said."}
+    ]
+   ],
+   "questions": [
+    {"q": "Voor wie hield Yara haar voordracht?", "en": "Who did Yara give her talk to?", "options": ["voor een klas van de hogeschool", "voor het bestuur van het waterschap", "voor de Vrienden van het museum"], "optionsEn": ["a class at the hogeschool", "the water board's board", "the museum's friends' association"], "answer": 2},
+    {"q": "Welke dia was Yara vergeten?", "en": "Which slide had Yara forgotten?", "options": ["de dia met de naam van de tentoonstelling", "de foto van een bladzijde uit 1926", "de dia met de twee kasten"], "optionsEn": ["the slide with the name of the exhibition", "the photo of a page from 1926", "the slide with the two cupboards"], "answer": 1},
+    {"q": "Hoe reageerde de zaal toen Yara een dia vergeten was?", "en": "How did the room react when Yara had forgotten a slide?", "options": ["Iedereen lachte met haar mee.", "Er werd hardop en boos geklaagd.", "Een paar mensen gingen meteen weg."], "optionsEn": ["Everyone laughed with her.", "People complained loudly and angrily.", "A few people left at once."], "answer": 0},
+    {"q": "Waar kwam de groene kast vandaan?", "en": "Where did the green cupboard come from?", "accept": ["van Terschelling", "Terschelling", "uit Terschelling", "van Terschelling, van Lida"]},
+    {"q": "Wat wil Willemien na de tentoonstelling?", "en": "What does Willemien want after the exhibition?", "options": ["een nieuwe kast van Clare", "haar kast terug", "haar kast aan het museum geven"], "optionsEn": ["a new cupboard from Clare", "her cupboard back", "to give her cupboard to the museum"], "answer": 1},
+    {"q": "Waarom wilde Bas Kees waarschijnlijk alleen spreken?", "en": "Why did Bas probably want to speak to Kees alone?", "options": ["Hij wilde Clare met een cadeau verrassen.", "Hij moest hem iets moeilijks vertellen.", "Hij had geen zin in de koffie van Clare."], "optionsEn": ["He wanted to surprise Clare with a present.", "He had to tell him something difficult.", "He didn't feel like Clare's coffee."], "answer": 1},
+    {"q": "Wat zei Kees over de uitkomst?", "en": "What did Kees say about the result?", "options": ["dat het model niet klopte", "dat hij wilde verhuizen", "dat hij het al wist"], "optionsEn": ["that the model wasn't right", "that he wanted to move", "that he already knew"], "answer": 2},
+    {"q": "Wat moet Kees doen, zodat Bas de uitkomst aan het bestuur voorlegt?", "en": "What must Kees do, so that Bas puts the result before the board?", "options": ["spreken op de laatste bijeenkomst", "een brief aan het bestuur schrijven", "de schriften van zijn vader uitlenen"], "optionsEn": ["speak at the last meeting", "write a letter to the board", "lend his father's notebooks"], "answer": 0},
+    {"q": "Welk kaartje liet Kees de vierde keer weg?", "en": "Which card did Kees leave out the fourth time?", "accept": ["het kaartje met de cijfers", "de cijfers", "het vierde kaartje", "het kaartje over de cijfers", "het vierde", "het kaartje met de cijfers van Bas"]},
+    {"q": "Klopt het dat Kees al vaak een toespraak had gehouden?", "en": "Is it true that Kees had often given a speech before?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 1}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-19-t1",
+   "title": "The museum's announcement",
+   "band": "B2",
+   "gloss": [
+    {"x": "de schipper (schippers)", "en": "skipper, boatman"},
+    {"x": "de steenbakker (steenbakkers)", "en": "brickmaker"},
+    {"x": "aanmelden", "en": "here: to put forward"},
+    {"x": "uitlenen (leende uit)", "en": "to lend"}
+   ],
+   "paras": [
+    [
+     {"x": "De rivier en haar makers", "en": "The river and its makers"},
+     {"x": "Een tentoonstelling over de IJssel en de mensen die eraan werkten", "en": "An exhibition about the IJssel and the people who worked by it"},
+     {"x": "Van 24 juni 2028 tot en met 7 januari 2029", "en": "From 24 June 2028 to 7 January 2029"}
+    ],
+    [
+     {"x": "Eeuwenlang woonden en werkten mensen langs de IJssel: schippers, vissers, boeren, steenbakkers en meubelmakers.", "en": "For centuries people lived and worked along the IJssel: boatmen, fishermen, farmers, brickmakers and furniture makers."},
+     {"x": "Ze bouwden met klei uit de uiterwaarden, met hout dat over de rivier kwam, en met hun eigen handen.", "en": "They built with clay from the river meadows, with wood that came by river, and with their own hands."},
+     {"x": "In deze tentoonstelling vertellen voorwerpen hun verhaal: gereedschap, foto's, kaarten, schriften en meubels.", "en": "In this exhibition objects tell their story: tools, photos, maps, notebooks and furniture."},
+     {"x": "Veel van die voorwerpen komen niet uit onze eigen collectie, maar uit huizen in de buurt.", "en": "Many of those objects don't come from our own collection, but from homes nearby."}
+    ],
+    [
+     {"x": "Oproep: heeft u iets thuis?", "en": "Appeal: do you have something at home?"},
+     {"x": "Voor deze tentoonstelling zoeken wij nog voorwerpen die met de rivier te maken hebben: oude foto's, gereedschap, en meubels die door makers uit de streek zijn gemaakt.", "en": "For this exhibition we are still looking for objects that have to do with the river: old photos, tools, and furniture made by makers from the area."},
+     {"x": "Ook gewone dingen zijn welkom: een stoel, een kist, een schrift met aantekeningen over het weer.", "en": "Ordinary things are welcome too: a chair, a chest, a notebook with notes about the weather."},
+     {"x": "Voorwerpen worden in bruikleen gegeven en blijven van u. Na de tentoonstelling krijgt u ze terug.", "en": "Objects are lent and remain yours. After the exhibition you get them back."},
+     {"x": "Het museum zorgt voor het vervoer en de verzekering.", "en": "The museum takes care of the transport and the insurance."}
+    ],
+    [
+     {"x": "Hoe meldt u een voorwerp aan?", "en": "How do you put an object forward?"},
+     {"x": "Stuur vóór woensdag 31 mei een korte beschrijving en een foto naar onze conservator, Tjeerd Bosma, via het formulier op onze website.", "en": "Send a short description and a photo to our curator, Tjeerd Bosma, before Wednesday 31 May, using the form on our website."},
+     {"x": "Vertel ons ook wat u over het voorwerp weet: wie het maakte, wie het gebruikte en waar het stond.", "en": "Also tell us what you know about the object: who made it, who used it and where it stood."},
+     {"x": "Niet elk voorwerp kan worden getoond. U hoort binnen twee weken of uw voorwerp in de tentoonstelling komt.", "en": "Not every object can be shown. You will hear within two weeks whether your object will be in the exhibition."}
+    ],
+    [
+     {"x": "De opening", "en": "The opening"},
+     {"x": "De tentoonstelling wordt op zaterdag 24 juni om 15.00 uur geopend door de burgemeester.", "en": "The exhibition will be opened by the mayor on Saturday 24 June at 3 p.m."},
+     {"x": "Iedereen die een voorwerp heeft uitgeleend, krijgt een uitnodiging.", "en": "Everyone who has lent an object will receive an invitation."},
+     {"x": "Op de dag van de opening is de toegang voor iedereen gratis.", "en": "On the day of the opening admission is free for everyone."}
+    ],
+    [
+     {"x": "Praktisch", "en": "Practical"},
+     {"x": "Het museum is open van dinsdag tot en met zondag, van 11.00 tot 17.00 uur. Het gebouw is toegankelijk voor rolstoelen.", "en": "The museum is open from Tuesday to Sunday, from 11 a.m. to 5 p.m. The building is accessible to wheelchairs."},
+     {"x": "Elke zondag om 14.00 uur geeft een van onze medewerkers een rondleiding door de tentoonstelling.", "en": "Every Sunday at 2 p.m. one of our staff gives a guided tour of the exhibition."},
+     {"x": "Groepen en schoolklassen kunnen een eigen rondleiding afspreken via de website.", "en": "Groups and school classes can book their own guided tour through the website."}
+    ]
+   ],
+   "questions": [
+    {"q": "Waar gaat de tentoonstelling over?", "en": "What is the exhibition about?", "options": ["over de mensen die langs de IJssel woonden en werkten", "over kunstenaars die de rivier in de negentiende eeuw schilderden", "over de bouw van de dijken langs de IJssel"], "optionsEn": ["the people who lived and worked along the IJssel", "artists who painted the river in the nineteenth century", "the building of the dikes along the IJssel"], "answer": 0},
+    {"q": "Waar komen veel voorwerpen vandaan?", "en": "Where do many of the objects come from?", "options": ["uit huizen in de buurt", "uit de eigen collectie van het museum", "uit een museum in het buitenland"], "optionsEn": ["from homes nearby", "from the museum's own collection", "from a museum abroad"], "answer": 0},
+    {"q": "Wat zoekt het museum nog?", "en": "What is the museum still looking for?", "options": ["alleen schilderijen en beelden van bekende makers", "voorwerpen die met de rivier te maken hebben", "geld voor het vervoer en de verzekering"], "optionsEn": ["only paintings and statues by well-known makers", "objects that have to do with the river", "money for the transport and the insurance"], "answer": 1},
+    {"q": "Van wie blijft een voorwerp dat in bruikleen wordt gegeven?", "en": "Whose does an object that is lent remain?", "options": ["van de eigenaar", "van het museum", "van de conservator"], "optionsEn": ["the owner's", "the museum's", "the curator's"], "answer": 0},
+    {"q": "Wie betaalt het vervoer?", "en": "Who pays for the transport?", "options": ["de eigenaar van het voorwerp", "de burgemeester", "het museum"], "optionsEn": ["the owner of the object", "the mayor", "the museum"], "answer": 2},
+    {"q": "Wanneer moet je een voorwerp uiterlijk aanmelden?", "en": "By when must you put an object forward?", "accept": ["vóór woensdag 31 mei", "voor woensdag 31 mei", "vóór 31 mei", "voor 31 mei", "31 mei", "woensdag 31 mei"]},
+    {"q": "Wat krijg je als je een voorwerp hebt uitgeleend?", "en": "What do you get if you have lent an object?", "options": ["een gratis catalogus", "een rondleiding met de conservator", "een uitnodiging voor de opening"], "optionsEn": ["a free catalogue", "a guided tour with the curator", "an invitation to the opening"], "answer": 2},
+    {"q": "Wanneer is er een rondleiding voor iedereen?", "en": "When is there a guided tour for everyone?", "options": ["elke zondag om 14.00 uur", "elke dag om 11.00 uur", "alleen op de dag van de opening"], "optionsEn": ["every Sunday at 2 p.m.", "every day at 11 a.m.", "only on the day of the opening"], "answer": 0}
+   ]
+  },
+  {
+   "id": "b2-19-t2",
+   "title": "From the local weekly: an interview with the curator",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {"id": "A", "para": 2, "at": 6},
+    {"id": "B", "para": 4, "at": 4},
+    {"id": "C", "para": 6, "at": 1}
+   ],
+   "gloss": [
+    {"x": "afslijten (sleet af)", "en": "to wear away"},
+    {"x": "uit handen geven", "en": "to let go of, to hand over"},
+    {"x": "trekken", "en": "here: to draw (a crowd)"},
+    {"x": "achterin", "en": "at the back"},
+    {"x": "het krat (kratten)", "en": "crate"},
+    {"x": "de roeiboot", "en": "rowing boat"},
+    {"x": "omzetten (zette om)", "en": "here: to rearrange"}
+   ],
+   "paras": [
+    [
+     {"x": "Over twee weken opent in het museum de tentoonstelling 'De rivier en haar makers'.", "en": "In two weeks the exhibition 'The river and its makers' opens at the museum."},
+     {"x": "Conservator Tjeerd Bosma (52) werkt er al anderhalf jaar aan.", "en": "Curator Tjeerd Bosma (52) has been working on it for a year and a half."},
+     {"x": "We spraken hem in een zaal vol dozen, tussen twee vitrines die nog leeg waren.", "en": "We talked to him in a room full of boxes, between two glass cases that were still empty."},
+     {"x": "Op de gang staan nog kratten met gereedschap, en in een hoek ligt een roeiboot van zes meter.", "en": "In the corridor there are still crates of tools, and in a corner lies a six-metre rowing boat."},
+     {"x": "Hij had een kwartier, zei hij. Het werd een uur.", "en": "He had a quarter of an hour, he said. It turned into an hour."}
+    ],
+    [
+     {"x": "Hoe kies je wat er in een tentoonstelling komt?", "en": "How do you choose what goes into an exhibition?"},
+     {"x": "'Ik begin nooit bij de voorwerpen, altijd bij het verhaal,' zegt Bosma.", "en": "'I never start with the objects, always with the story,' says Bosma."},
+     {"x": "'Wat wil je dat een bezoeker na afloop weet? Pas daarna ga je zoeken.'", "en": "'What do you want a visitor to know afterwards? Only then do you start looking.'"},
+     {"x": "'Het mooiste voorwerp is niet altijd het beste voorwerp.'", "en": "'The most beautiful object isn't always the best object.'"},
+     {"x": "Na de oproep in het voorjaar stonden er meer dan 600 voorwerpen op zijn lijst.", "en": "After the appeal in the spring there were more than 600 objects on his list."},
+     {"x": "Er was plaats voor ongeveer 120.", "en": "There was room for about 120."},
+     {"x": "'Ik doe het nooit alleen: twee collega's kijken mee, en als we het niet eens worden, stemmen we.'", "en": "'I never do it alone: two colleagues look with me, and if we don't agree, we vote.'"},
+     {"x": "Elk voorwerp dat niet gekozen wordt, heeft ook een verhaal, zegt hij. 'Die verhalen bewaar ik in een map. Misschien voor een volgende keer.'", "en": "Every object that isn't chosen has a story too, he says. 'I keep those stories in a folder. Maybe for another time.'"}
+    ],
+    [
+     {"x": "Waarom hoort een gewone keukenkast in een museum?", "en": "Why does an ordinary kitchen cupboard belong in a museum?"},
+     {"x": "'Omdat bijna niemand hem bewaart,' zegt Bosma. 'Een schilderij hangt honderd jaar aan de muur. Een keukenkast staat na 30 jaar bij het grofvuil.'", "en": "'Because almost nobody keeps one,' says Bosma. 'A painting hangs on the wall for a hundred years. A kitchen cupboard ends up with the bulky rubbish after 30 years.'"},
+     {"x": "In de tentoonstelling staan twee kasten uit 1965, een blauwe en een groene, door een meubelmaker uit De Hoven gemaakt voor twee zussen.", "en": "In the exhibition there are two cupboards from 1965, a blue one and a green one, made by a furniture maker from De Hoven for two sisters."},
+     {"x": "'Aan zo'n kast zie je hoe mensen leefden. Waar de verf is afgesleten, ging elke dag een hand naar de la.'", "en": "'A cupboard like that shows you how people lived. Where the paint has worn away, a hand went to the drawer every day.'"},
+     {"x": "'Een schilderij laat zien hoe mensen zichzelf wilden zien. Een kast laat zien hoe ze echt leefden.'", "en": "'A painting shows how people wanted to see themselves. A cupboard shows how they really lived.'"},
+     {"x": "Kunst is het niet, zegt hij. 'Maar het is wel met dezelfde aandacht gemaakt.'", "en": "It isn't art, he says. 'But it was made with the same care.'"}
+    ],
+    [
+     {"x": "Hoe kom je aan al die voorwerpen?", "en": "How do you get hold of all those objects?"},
+     {"x": "Op de oproep in het voorjaar reageerden meer dan 200 mensen.", "en": "More than 200 people responded to the appeal in the spring."},
+     {"x": "'De meeste families vinden het een eer,' zegt Bosma. 'Ze brengen hun voorwerp zelf, met een verhaal erbij, en soms met een cake.'", "en": "'Most families think it's an honour,' says Bosma. 'They bring their object themselves, with a story, and sometimes with a cake.'"},
+     {"x": "Sommige mensen kwamen met een hele familiegeschiedenis binnen, anderen met alleen een foto en een naam.", "en": "Some people came in with a whole family history, others with just a photo and a name."},
+     {"x": "'Dat begrijp ik goed. Een kast van je moeder staat niet voor niets 50 jaar in je keuken.'", "en": "'I understand that very well. Your mother's cupboard hasn't stood in your kitchen for 50 years for nothing.'"},
+     {"x": "Daarom neemt het museum alles alleen in bruikleen: na de tentoonstelling gaat elk voorwerp weer naar huis.", "en": "That is why the museum only takes everything on loan: after the exhibition every object goes back home."}
+    ],
+    [
+     {"x": "Het bestuur hoopt op veel bezoekers. Merk je dat?", "en": "The board hopes for a lot of visitors. Do you notice that?"},
+     {"x": "Bosma lacht. 'Een bestuur hoopt altijd op veel bezoekers. Dat is ook zijn taak.'", "en": "Bosma laughs. 'A board always hopes for a lot of visitors. That's its job, too.'"},
+     {"x": "Volgens het bestuur trekken meer voorwerpen meer mensen. Het wilde er eerst 200.", "en": "According to the board, more objects draw more people. At first it wanted 200."},
+     {"x": "'Een bezoeker onthoudt drie dingen,' zegt Bosma. 'Of hij er nu 50 ziet of 200.'", "en": "'A visitor remembers three things,' says Bosma. 'Whether he sees 50 or 200.'"},
+     {"x": "Uiteindelijk werden het er 120. 'Een mooi compromis,' zegt hij, en hij kijkt even naar de dozen in de hoek.", "en": "In the end it became 120. 'A good compromise,' he says, and he glances at the boxes in the corner."}
+    ],
+    [
+     {"x": "Ben je zenuwachtig voor de opening?", "en": "Are you nervous about the opening?"},
+     {"x": "'Dan loop ik 's nachts in gedachten door de zalen en verschuif ik vitrines. De volgende ochtend zet ik ze dan echt ergens anders neer.'", "en": "'Then at night I walk through the rooms in my head and move glass cases. The next morning I really do put them somewhere else.'"},
+     {"x": "Zijn collega's kennen dat. 'Ze laten me. Ze weten dat ik op de dag zelf heel rustig ben.'", "en": "His colleagues know this. 'They let me be. They know I'm very calm on the day itself.'"},
+     {"x": "Twee jaar geleden zette hij op de laatste avond nog een hele zaal om.", "en": "Two years ago he rearranged a whole room on the last evening."},
+     {"x": "Een toespraak houdt hij op de opening niet; dat doet de burgemeester. 'Ik sta achterin. Daar zie je het best hoe mensen kijken.'", "en": "He won't give a speech at the opening; the mayor does that. 'I stand at the back. That's where you see best how people look.'"}
+    ],
+    [
+     {"x": "Wat moeten bezoekers onthouden?", "en": "What should visitors remember?"},
+     {"x": "Bosma denkt lang na. 'Dat de rivier niet alleen water is, maar ook werk. Mensen hebben hier honderden jaren geleefd van wat de rivier hun gaf.'", "en": "Bosma thinks for a long time. 'That the river isn't only water, but work too. People here have lived for hundreds of years from what the river gave them.'"},
+     {"x": "'En dat geschiedenis niet alleen in archieven ligt. Soms staat die gewoon in iemands keuken.'", "en": "'And that history doesn't only lie in archives. Sometimes it's just standing in someone's kitchen.'"},
+     {"x": "Na de opening begint het volgende project al: een tentoonstelling over nieuwkomers in de stad, die een jongere collega samenstelt.", "en": "After the opening the next project already starts: an exhibition about newcomers in the town, which a younger colleague is putting together."},
+     {"x": "De tentoonstelling is van zaterdag 24 juni tot en met zondag 7 januari te zien.", "en": "The exhibition can be seen from Saturday 24 June to Sunday 7 January."}
+    ]
+   ],
+   "questions": [
+    {"q": "In welke alinea lees je waarom gewone meubels in een museum horen?", "en": "In which paragraph do you read why ordinary furniture belongs in a museum?", "options": ["Alinea 2", "Alinea 3", "Alinea 5", "Alinea 7"], "optionsEn": ["Paragraph 2", "Paragraph 3", "Paragraph 5", "Paragraph 7"], "answer": 1},
+    {"q": "In welke alinea gaat het over de wensen van het bestuur?", "en": "In which paragraph is it about what the board wants?", "options": ["Alinea 4", "Alinea 6", "Alinea 1", "Alinea 5"], "optionsEn": ["Paragraph 4", "Paragraph 6", "Paragraph 1", "Paragraph 5"], "answer": 3},
+    {"q": "Welke alinea past het best bij de titel \"Slapeloze nachten\"?", "en": "Which paragraph best fits the title \"Sleepless nights\"?", "options": ["Alinea 6", "Alinea 2", "Alinea 4", "Alinea 7"], "optionsEn": ["Paragraph 6", "Paragraph 2", "Paragraph 4", "Paragraph 7"], "answer": 0},
+    {"q": "Welke zin past op plek A?", "en": "Which sentence fits in gap A?", "options": ["Het museumcafé blijft tijdens de opbouw van de tentoonstelling gewoon open.", "'Dat kiezen is het moeilijkste deel van mijn werk,' zegt hij.", "Maar niet elke familie wil een voorwerp uit handen geven.", "'Een week voor de opening slaap ik altijd slecht,' zegt hij."], "optionsEn": ["The museum café stays open as usual while the exhibition is being set up.", "'That choosing is the hardest part of my job,' he says.", "But not every family wants to let go of an object.", "'A week before the opening I always sleep badly,' he says."], "answer": 1},
+    {"q": "Welke zin past op plek B?", "en": "Which sentence fits in gap B?", "options": ["'Een week voor de opening slaap ik altijd slecht,' zegt hij.", "'Dat kiezen is het moeilijkste deel van mijn werk,' zegt hij.", "Het museumcafé blijft tijdens de opbouw van de tentoonstelling gewoon open.", "Maar niet elke familie wil een voorwerp uit handen geven."], "optionsEn": ["'A week before the opening I always sleep badly,' he says.", "'That choosing is the hardest part of my job,' he says.", "The museum café stays open as usual while the exhibition is being set up.", "But not every family wants to let go of an object."], "answer": 3},
+    {"q": "Welke zin past op plek C?", "en": "Which sentence fits in gap C?", "options": ["Maar niet elke familie wil een voorwerp uit handen geven.", "'Een week voor de opening slaap ik altijd slecht,' zegt hij.", "'Dat kiezen is het moeilijkste deel van mijn werk,' zegt hij.", "Het museumcafé blijft tijdens de opbouw van de tentoonstelling gewoon open."], "optionsEn": ["But not every family wants to let go of an object.", "'A week before the opening I always sleep badly,' he says.", "'That choosing is the hardest part of my job,' he says.", "The museum café stays open as usual while the exhibition is being set up."], "answer": 1},
+    {"q": "Hoeveel voorwerpen stonden er na de oproep op de lijst?", "en": "How many objects were on the list after the appeal?", "options": ["ongeveer 120", "meer dan 600", "precies 200"], "optionsEn": ["about 120", "more than 600", "exactly 200"], "answer": 1},
+    {"q": "Waar begint Bosma volgens hemzelf altijd mee?", "en": "According to Bosma himself, what does he always start with?", "options": ["met de wensen van het bestuur", "met de voorwerpen uit de eigen collectie", "met het verhaal dat hij wil vertellen"], "optionsEn": ["with what the board wants", "with the objects from the museum's own collection", "with the story he wants to tell"], "answer": 2},
+    {"q": "Wat vindt Bosma eigenlijk van het aantal voorwerpen, al zegt hij het niet?", "en": "What does Bosma really think of the number of objects, though he doesn't say so?", "options": ["Hij vindt 120 precies het goede aantal.", "Hij had er graag 200 of meer gehad.", "Hij had er liever nog minder getoond."], "optionsEn": ["He thinks 120 is exactly the right number.", "He would have liked 200 or more.", "He would rather have shown even fewer."], "answer": 2},
+    {"q": "Welk woord in de tekst betekent \"het tijdelijk uitlenen van een voorwerp, dat van de eigenaar blijft\"?", "en": "Which word in the text means \"lending an object for a time, while it stays the owner's\"?", "accept": ["bruikleen", "in bruikleen"]}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-19-h1",
+   "title": "Yara's talk to the friends of the museum",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "Yara in the museum hall, then two people from the room",
+   "gloss": [
+    {"x": "opsteken", "en": "to put up (a hand)"},
+    {"x": "opengeslagen", "en": "lying open"}
+   ],
+   "paras": [
+    [
+     {"x": "Goedenavond allemaal, en fijn dat u er bent. Ik begin met een vraag.", "en": "Good evening, everyone, and lovely that you're here. I'll start with a question.", "s": "Yara"},
+     {"x": "Wie van u heeft thuis nog iets wat een opa, een oma of een buurman zelf heeft gemaakt? Steekt u maar uw hand op.", "en": "Which of you still has something at home that a grandfather, a grandmother or a neighbour made themselves? Just put your hand up.", "s": "Yara"},
+     {"x": "Kijk eens. Dat is bijna de halve zaal. Daarover gaat onze nieuwe tentoonstelling, 'De rivier en haar makers'.", "en": "Look at that. That's almost half the room. That's what our new exhibition is about, 'The river and its makers'.", "s": "Yara"},
+     {"x": "Ik wil het vanavond hebben over drie dingen: ten eerste wie die makers waren, ten tweede welke voorwerpen u straks ziet, en tot slot hoe die voorwerpen bij ons komen.", "en": "Tonight I want to talk about three things: firstly who those makers were, secondly which objects you'll soon see, and finally how those objects come to us.", "s": "Yara"}
+    ],
+    [
+     {"x": "Ten eerste de makers. Langs de IJssel woonden schippers, vissers, steenbakkers en meubelmakers.", "en": "Firstly the makers. Along the IJssel lived boatmen, fishermen, brickmakers and furniture makers.", "s": "Yara"},
+     {"x": "Ze werkten met wat de rivier hun gaf: klei, zand, hout en water. En sommigen hielden bij wat de rivier deed.", "en": "They worked with what the river gave them: clay, sand, wood and water. And some of them kept a record of what the river did.", "s": "Yara"},
+     {"x": "Daar kom ik zo op terug, want dat is misschien wel het mooiste stuk van de tentoonstelling.", "en": "I'll come back to that in a moment, because it may well be the finest part of the exhibition.", "s": "Yara"}
+    ],
+    [
+     {"x": "Dan kom ik nu bij de voorwerpen. U ziet gereedschap, foto's, kaarten en meubels.", "en": "That brings me to the objects. You'll see tools, photos, maps and furniture.", "s": "Yara"},
+     {"x": "Twee kasten uit 1965 bijvoorbeeld, gemaakt door een meubelmaker uit De Hoven. De ene is blauw, de andere groen.", "en": "Two cupboards from 1965, for example, made by a furniture maker from De Hoven. One is blue, the other green.", "s": "Yara"},
+     {"x": "En dan, zoals beloofd, de schriften. Een man uit De Hoven schreef bijna zeventig jaar lang op hoe hoog het water stond.", "en": "And then, as promised, the notebooks. A man from De Hoven wrote down for almost seventy years how high the water was.", "s": "Yara"},
+     {"x": "Hier ziet u een bladzijde uit 1926. O. Nee. Die dia ben ik vergeten. Tja. Dan moet u maar naar de opening komen.", "en": "Here you see a page from 1926. Oh. No. I've forgotten that slide. Well. Then you'll just have to come to the opening.", "s": "Yara"}
+    ],
+    [
+     {"x": "Tot slot: hoe komen al die voorwerpen bij ons? Na onze oproep in het voorjaar kregen we meer dan tweehonderd reacties.", "en": "Finally: how do all those objects come to us? After our appeal in the spring we got more than two hundred replies.", "s": "Yara"},
+     {"x": "De meeste voorwerpen krijgen we in bruikleen. Ze blijven van de familie, en na de tentoonstelling gaan ze weer naar huis.", "en": "We get most of the objects on loan. They remain the family's, and after the exhibition they go back home.", "s": "Yara"},
+     {"x": "Wat ik u wil meegeven, is dit: geschiedenis staat niet alleen in boeken. Die staat ook in uw keuken.", "en": "What I want to leave you with is this: history isn't only in books. It's in your kitchen too.", "s": "Yara"},
+     {"x": "Dank u wel voor uw aandacht. Zijn er nog vragen?", "en": "Thank you for your attention. Are there any questions?", "s": "Yara"}
+    ],
+    [
+     {"x": "Ja, ik. Zijn die schriften straks ook echt te zien, of alleen op een foto?", "en": "Yes, me. Will those notebooks really be on show, or only in a photo?", "s": "Ankie"},
+     {"x": "Goede vraag, dank u. Mevrouw vraagt of de schriften zelf in de tentoonstelling liggen. Als de familie het goedvindt, ja: dan liggen er een paar opengeslagen in een vitrine.", "en": "Good question, thank you. The lady is asking whether the notebooks themselves will be in the exhibition. If the family agrees, yes: then a few will lie open in a glass case.", "s": "Yara"},
+     {"x": "En wat kost zo'n tentoonstelling eigenlijk? En wie betaalt dat?", "en": "And what does an exhibition like that actually cost? And who pays for it?", "s": "Harrie"},
+     {"x": "Dat weet ik niet precies, meneer. Maar ik zoek het voor u uit, en ik zet het in de volgende nieuwsbrief.", "en": "I don't know exactly, sir. But I'll find out for you, and I'll put it in the next newsletter.", "s": "Yara"}
+    ]
+   ],
+   "questions": [
+    {"q": "Hoe begint Yara haar voordracht?", "en": "How does Yara begin her talk?", "options": ["met een grap over het museum", "met een vraag aan de zaal", "met een getal over de bezoekers"], "optionsEn": ["with a joke about the museum", "with a question to the room", "with a figure about the visitors"], "answer": 1},
+    {"q": "Wat is haar tweede punt?", "en": "What is her second point?", "options": ["welke voorwerpen je straks ziet", "wie de makers langs de rivier precies waren", "hoe de voorwerpen bij het museum terechtkomen"], "optionsEn": ["which objects you'll soon see", "who exactly the makers along the river were", "how the objects end up at the museum"], "answer": 0},
+    {"q": "Waar zegt Yara dat ze zo op terugkomt?", "en": "What does Yara say she will come back to in a moment?", "options": ["op de prijs van de tentoonstelling en wie die betaalt", "op wat sommige makers over de rivier bijhielden", "op de kleur van de twee kasten"], "optionsEn": ["the price of the exhibition and who pays it", "what some makers recorded about the river", "the colour of the two cupboards"], "answer": 1},
+    {"q": "Wat ging er mis?", "en": "What went wrong?", "options": ["De microfoon deed het een tijd niet.", "Ze was een dia vergeten.", "Ze kwam een kwartier te laat."], "optionsEn": ["The microphone didn't work for a while.", "She had forgotten a slide.", "She arrived a quarter of an hour late."], "answer": 1},
+    {"q": "Hoeveel reacties kreeg het museum op de oproep?", "en": "How many replies did the museum get to the appeal?", "accept": ["meer dan tweehonderd", "meer dan 200", "ruim tweehonderd", "ruim 200", "tweehonderd", "200"]},
+    {"q": "Wat wil Yara dat de zaal onthoudt?", "en": "What does Yara want the room to remember?", "options": ["dat het museum veel meer geld nodig heeft dan nu", "dat de kasten blauw en groen zijn", "dat geschiedenis ook in gewone huizen staat"], "optionsEn": ["that the museum needs much more money than now", "that the cupboards are blue and green", "that history is also in ordinary homes"], "answer": 2},
+    {"q": "Wat doet Yara eerst met de vraag van de vrouw?", "en": "What does Yara do first with the woman's question?", "options": ["Ze zegt dat ze er later op terugkomt.", "Ze geeft er geen antwoord op.", "Ze herhaalt hem kort voor de zaal."], "optionsEn": ["She says she'll come back to it later.", "She doesn't answer it.", "She repeats it briefly for the room."], "answer": 2},
+    {"q": "Hoe antwoordt Yara op de vraag over het geld?", "en": "How does Yara answer the question about the money?", "options": ["Ze noemt meteen een precies bedrag.", "Ze zegt dat dat geheim moet blijven.", "Ze zegt dat ze het gaat uitzoeken."], "optionsEn": ["She gives an exact sum straight away.", "She says that must stay secret.", "She says she'll find out."], "answer": 2}
+   ]
+  },
+  {
+   "id": "b2-19-h2",
+   "title": "Regional news",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "the regional news on a Friday",
+   "gloss": [
+    {"x": "het streekmuseum", "en": "regional museum"},
+    {"x": "de wieg", "en": "cradle"},
+    {"x": "de aanhanger", "en": "trailer"},
+    {"x": "de debatwedstrijd", "en": "debating competition"},
+    {"x": "verslaan (versloeg)", "en": "to beat"},
+    {"x": "wijken", "en": "here: to make way"},
+    {"x": "in de gaten houden", "en": "to keep an eye on"}
+   ],
+   "paras": [
+    [
+     {"x": "Goedemiddag, hier is het regionale nieuws.", "en": "Good afternoon, here is the regional news.", "s": "Nieuwslezer"},
+     {"x": "Een streekmuseum in het oosten van het land laat vanaf vandaag meubels zien die de afgelopen honderd jaar door makers uit de streek zijn gemaakt.", "en": "A regional museum in the east of the country is showing furniture from today that was made by makers from the area over the last hundred years.", "s": "Nieuwslezer"},
+     {"x": "Het gaat om ruim tachtig stukken: kasten, stoelen, tafels en een wieg. Bijna allemaal zijn ze door families in bruikleen gegeven, meldt het museum.", "en": "It is about more than eighty pieces: cupboards, chairs, tables and a cradle. Almost all of them have been lent by families, the museum reports.", "s": "Nieuwslezer"},
+     {"x": "De oudste stoel is uit 1928, het jongste stuk is een tafel van vorig jaar.", "en": "The oldest chair is from 1928, the newest piece is a table from last year.", "s": "Nieuwslezer"},
+     {"x": "'Zonder de mensen uit de streek hadden we deze zalen nooit vol gekregen,' zegt de directeur. 'Sommige families brachten hun kast zelf, met een aanhanger achter de auto.'", "en": "'Without the people from the area we would never have filled these rooms,' says the director. 'Some families brought their cupboard themselves, with a trailer behind the car.'", "s": "Nieuwslezer"},
+     {"x": "De tentoonstelling is tot het eind van het jaar te zien.", "en": "The exhibition can be seen until the end of the year.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "Een middelbare school uit de regio heeft een landelijke debatwedstrijd voor scholieren gewonnen.", "en": "A secondary school from the region has won a national debating competition for pupils.", "s": "Nieuwslezer"},
+     {"x": "Vier leerlingen uit de vijfde klas versloegen in de finale een school uit het westen van het land.", "en": "Four fifth-year pupils beat a school from the west of the country in the final.", "s": "Nieuwslezer"},
+     {"x": "Het onderwerp was de vraag of rivieren meer ruimte moeten krijgen, ook als daarvoor huizen moeten wijken.", "en": "The subject was whether rivers should be given more room, even if homes have to make way for it.", "s": "Nieuwslezer"},
+     {"x": "De jury prees vooral de opbouw van hun betogen, laat de organisatie weten. 'Je wist steeds waar ze waren, en hoe het ene punt uit het andere volgde.'", "en": "The jury especially praised the structure of their arguments, the organisers say. 'You always knew where they were, and how one point followed from the other.'", "s": "Nieuwslezer"},
+     {"x": "De leerlingen krijgen hun prijs volgende week op school.", "en": "The pupils will receive their prize at school next week.", "s": "Nieuwslezer"}
+    ],
+    [
+     {"x": "Dan het weer. Voor het oosten van het land wordt dit weekend veel regen verwacht, op sommige plaatsen meer dan vijftig millimeter in twee dagen.", "en": "Then the weather. A lot of rain is expected in the east of the country this weekend, in some places more than fifty millimetres in two days.", "s": "Nieuwslezer"},
+     {"x": "Ook in Duitsland valt veel regen, en dat water komt via de Rijn en de IJssel later ook hier.", "en": "A lot of rain is falling in Germany too, and that water later comes here as well, via the Rhine and the IJssel.", "s": "Nieuwslezer"},
+     {"x": "Het waterschap houdt de waterstanden daarom extra in de gaten. In de uiterwaarden kan op sommige plekken water komen te staan.", "en": "The water board is therefore keeping a close eye on the water levels. In the river meadows water may lie in some places.", "s": "Nieuwslezer"},
+     {"x": "Problemen voor huizen of dijken verwacht het waterschap tot nu toe niet.", "en": "So far the water board does not expect problems for homes or dikes.", "s": "Nieuwslezer"},
+     {"x": "Wie in de uiterwaarden fietst of wandelt, wordt gevraagd op de borden te letten.", "en": "Anyone cycling or walking in the river meadows is asked to watch the signs.", "s": "Nieuwslezer"},
+     {"x": "Morgen meldt het waterschap opnieuw hoe het ervoor staat.", "en": "Tomorrow the water board will report again on how things stand.", "s": "Nieuwslezer"}
+    ]
+   ],
+   "questions": [
+    {"q": "Wat laat het streekmuseum zien?", "en": "What is the regional museum showing?", "options": ["meubels van makers uit de streek", "schilderijen van de rivier en de dijken", "oude foto's van boerderijen in de streek"], "optionsEn": ["furniture by makers from the area", "paintings of the river and the dikes", "old photos of farms in the area"], "answer": 0},
+    {"q": "Wat is het jongste stuk?", "en": "What is the newest piece?", "options": ["een stoel uit 1928", "een tafel van vorig jaar", "een wieg van honderd jaar oud"], "optionsEn": ["a chair from 1928", "a table from last year", "a cradle a hundred years old"], "answer": 1},
+    {"q": "Wat heeft het museum waarschijnlijk gedaan?", "en": "What has the museum probably done?", "options": ["de mensen in de streek om hulp gevraagd", "alle meubels zelf gekocht", "de meubels uit een ander museum gehaald"], "optionsEn": ["asked the people in the area for help", "bought all the furniture itself", "fetched the furniture from another museum"], "answer": 0},
+    {"q": "Waar ging het debat in de finale over?", "en": "What was the debate in the final about?", "options": ["of scholieren vanaf zestien mogen stemmen", "of musea voor iedereen gratis moeten zijn", "of rivieren meer ruimte moeten krijgen"], "optionsEn": ["whether pupils should be allowed to vote from sixteen", "whether museums should be free for everyone", "whether rivers should get more room"], "answer": 2},
+    {"q": "Wat vond de jury vooral goed?", "en": "What did the jury especially like?", "options": ["de stemmen van de leerlingen", "hoe snel de leerlingen spraken", "de opbouw van de betogen"], "optionsEn": ["the pupils' voices", "how fast the pupils spoke", "the structure of the arguments"], "answer": 2},
+    {"q": "Waarom komt er later ook hier meer water?", "en": "Why will more water come here later too?", "options": ["Er valt ook veel regen in Duitsland.", "De dijken worden verhoogd.", "Het waterschap laat water uit de uiterwaarden lopen."], "optionsEn": ["A lot of rain is also falling in Germany.", "The dikes are being raised.", "The water board is letting water out of the river meadows."], "answer": 0},
+    {"q": "Wat kun je afleiden over de rivier?", "en": "What can you infer about the river?", "options": ["Het water zal dit weekend langzaam maar zeker zakken.", "Het water komt waarschijnlijk hoger dan gewoonlijk.", "Het water staat nu al tegen de huizen aan de dijk."], "optionsEn": ["The water will slowly but surely drop this weekend.", "The water will probably rise higher than usual.", "The water is already up against the houses by the dike."], "answer": 1},
+    {"q": "Wat wordt fietsers en wandelaars gevraagd?", "en": "What are cyclists and walkers asked?", "options": ["op de borden te letten", "dit weekend thuis te blijven", "het waterschap te bellen"], "optionsEn": ["to watch the signs", "to stay at home this weekend", "to phone the water board"], "answer": 0}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-19-d1",
+   "title": "A talk and an exhibition",
+   "lines": [
+    {"x": "Ik wil het vanavond hebben over de rivier.", "en": "Tonight I want to talk about the river."},
+    {"x": "Daar kom ik zo op terug.", "en": "I'll come back to that in a moment."},
+    {"x": "De kast staat in een vitrine, in bruikleen van de familie.", "en": "The cupboard stands in a glass case, on loan from the family."},
+    {"x": "Ten eerste wil ik iedereen bedanken voor de voorbereiding.", "en": "Firstly, I want to thank everyone for the preparation."},
+    {"x": "Die kast, die heeft mijn vader gemaakt.", "en": "That cupboard, my father made it."},
+    {"x": "Leg de nadruk op het belangrijkste woord en pauzeer na elk punt.", "en": "Stress the most important word and pause after each point."},
+    {"x": "De tentoonstelling wordt zaterdag geopend door de burgemeester.", "en": "The exhibition is being opened by the mayor on Saturday."},
+    {"x": "Dat weet ik niet precies, maar ik zoek het voor u uit.", "en": "I don't know exactly, but I'll find out for you."},
+    {"x": "Na de voordracht kreeg ze een staande ovatie.", "en": "After the talk she got a standing ovation."},
+    {"x": "Morgen houden we de generale repetitie in de grote zaal.", "en": "Tomorrow we're holding the dress rehearsal in the big hall."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-19-tr1",
+   "title": "Kees's first card",
+   "intro": "Kees's first card for the meeting at the end of the month. De akte: the deed. Een toespraak houden: to give a speech.",
+   "lines": [
+    {"en": "Good evening. My name is Kees Dekker.", "x": "Goedenavond. Mijn naam is Kees Dekker.", "alts": ["Goedenavond, mijn naam is Kees Dekker.", "Goedenavond. Ik heet Kees Dekker.", "Goedenavond, ik heet Kees Dekker.", "Goedenavond allemaal. Mijn naam is Kees Dekker."]},
+    {"en": "I have lived by the river for more than eighty years.", "x": "Ik woon al meer dan tachtig jaar aan de rivier.", "alts": ["Ik woon al ruim tachtig jaar aan de rivier.", "Ik woon al meer dan tachtig jaar bij de rivier.", "Ik woon al meer dan 80 jaar aan de rivier.", "Ik woon al ruim 80 jaar aan de rivier."]},
+    {"en": "I have never given a speech before.", "x": "Ik heb nog nooit een toespraak gehouden.", "alts": ["Ik heb nog nooit eerder een toespraak gehouden.", "Ik heb nooit eerder een toespraak gehouden.", "Ik heb nog nooit een voordracht gehouden."]},
+    {"en": "So I'll keep it short.", "x": "Ik houd het dus kort.", "alts": ["Ik hou het dus kort.", "Dus ik houd het kort.", "Dus ik hou het kort.", "Daarom houd ik het kort.", "Daarom hou ik het kort."]},
+    {"en": "I want to talk about three things.", "x": "Ik wil het over drie dingen hebben.", "alts": ["Ik wil het hebben over drie dingen.", "Ik wil over drie dingen praten.", "Ik wil over drie dingen vertellen."]},
+    {"en": "My father's notebooks, an old deed, and the place where the river wants to go.", "x": "De schriften van mijn vader, een oude akte en de plek waar de rivier naartoe wil.", "alts": ["De schriften van mijn vader, een oude akte, en de plek waar de rivier naartoe wil.", "De schriften van mijn vader, een oude akte en de plaats waar de rivier naartoe wil.", "De schriften van mijn vader, een oude akte en de plek waar de rivier heen wil.", "Mijn vaders schriften, een oude akte en de plek waar de rivier naartoe wil."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-19-b1",
+   "title": "A museum label",
+   "sents": [
+    {"x": "Deze kast werd in 1965 gemaakt door een meubelmaker uit Zutphen.", "en": "This cupboard was made in 1965 by a furniture maker from Zutphen."},
+    {"x": "Hij maakte dat jaar drie kasten voor drie meisjes uit dezelfde straat: een blauwe, een groene en een rode.", "en": "That year he made three cupboards for three girls from the same street: a blue one, a green one and a red one."},
+    {"x": "Dit is de blauwe. De verf is nog origineel.", "en": "This is the blue one. The paint is still original."},
+    {"x": "Onder de la lag de rekening van de maker.", "en": "The maker's bill lay under the drawer."},
+    {"x": "De kast is in bruikleen van een familie.", "en": "The cupboard is on loan from a family."},
+    {"x": "De groene kast staat in dezelfde zaal, bij het raam.", "en": "The green cupboard stands in the same room, by the window."},
+    {"x": "Gewone meubels als deze laten zien hoe mensen langs de rivier woonden en werkten.", "en": "Ordinary furniture like this shows how people lived and worked along the river."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-19-sc1",
+   "title": "Lending a cupboard",
+   "brief": "You want to lend an old cupboard of your grandfather's to a museum exhibition. You are at the museum, talking to the curator. Say u. Het vervoer: the transport.",
+   "turns": [
+    {"npc": "Goedemiddag. U komt voor de tentoonstelling, begreep ik?", "npcEn": "Good afternoon. You've come about the exhibition, I understand?", "intent": "Say yes: you would like to lend an old cupboard to the exhibition.", "accept": ["Ja, ik wil graag een oude kast in bruikleen geven voor de tentoonstelling.", "Ja, dat klopt. Ik zou graag een oude kast willen uitlenen.", "Goedemiddag. Ja, ik heb een oude kast die ik graag aan de tentoonstelling wil lenen."], "free": true, "require": [
+     {"label": "the cupboard: de kast", "type": "regex", "pattern": "kast"},
+     {"label": "lend: in bruikleen geven, uitlenen", "type": "regex", "pattern": "bruikleen|lenen|uitlenen|leen"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Wat leuk. Hoe oud is de kast, en in wat voor staat is hij?", "npcEn": "How nice. How old is the cupboard, and what condition is it in?", "intent": "Say your grandfather made it around 1950, and that it is in good condition, apart from a few scratches.", "accept": ["Mijn opa heeft hem rond 1950 gemaakt. Hij is in goede staat, op een paar krassen na.", "Mijn grootvader maakte hem rond 1950. Hij is nog in goede staat, alleen zitten er een paar krassen op.", "Hij is van rond 1950, mijn opa heeft hem zelf gemaakt. Behalve een paar krassen is hij in goede staat."], "require": [
+     {"label": "your grandfather: mijn opa, mijn grootvader", "type": "regex", "pattern": "opa|grootvader"},
+     {"label": "the year: 1950", "type": "regex", "pattern": "1950|negentienhonderdvijftig"},
+     {"label": "the condition: goede staat, krassen", "type": "regex", "pattern": "staat|kras|goed"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat klinkt goed. Dan halen we hem op dinsdag 13 juni op.", "npcEn": "That sounds good. Then we'll collect it on Tuesday 13 June.", "intent": "Ask who pays for the transport and the insurance.", "accept": ["Wie betaalt het vervoer en de verzekering?", "Mag ik vragen wie het vervoer en de verzekering betaalt?", "Wie betaalt er voor het transport en de verzekering?"], "require": [
+     {"label": "the transport: het vervoer", "type": "regex", "pattern": "vervoer|transport"},
+     {"label": "the insurance: de verzekering", "type": "regex", "pattern": "verzeker"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat doet het museum allebei. Daar hoeft u niets voor te betalen.", "npcEn": "The museum does both. You don't have to pay anything for that.", "intent": "Complain that 13 June is too early for you, because you are away that week, and ask for another day.", "accept": ["Fijn. Maar 13 juni is voor mij te vroeg, want ik ben die week weg. Kan het een andere dag?", "Dank u. Alleen komt dinsdag 13 juni mij slecht uit, ik ben dan niet thuis. Kunnen we een andere dag kiezen?", "Mooi. Maar die dinsdag is eigenlijk te vroeg: ik ben die week op vakantie. Is een andere datum mogelijk?"], "require": [
+     {"label": "the problem: te vroeg, weg, niet thuis", "type": "regex", "pattern": "vroeg|weg|niet thuis|vakantie|slecht uit|niet kan"},
+     {"label": "another day: een andere dag, een andere datum", "type": "regex", "pattern": "andere (dag|datum)|later|een dag"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Hm. De datum ligt eigenlijk vast, want de opening is op 24 juni. Wanneer bent u terug?", "npcEn": "Hm. The date is actually fixed, because the opening is on 24 June. When are you back?", "intent": "Say you are back on Wednesday 14 June, and ask whether Thursday 15 June is possible.", "accept": ["Ik ben woensdag 14 juni terug. Kan het op donderdag 15 juni?", "Woensdag de veertiende ben ik weer thuis. Is donderdag 15 juni mogelijk?", "Op woensdag 14 juni ben ik terug. Zou donderdag de vijftiende kunnen?"], "require": [
+     {"label": "back on the 14th", "type": "regex", "pattern": "14|veertien"},
+     {"label": "Thursday the 15th", "type": "regex", "pattern": "15|vijftien|donderdag"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Donderdag de vijftiende, dat moet lukken. Dan komen we 's ochtends, tussen negen en twaalf.", "npcEn": "Thursday the fifteenth, that should work. Then we'll come in the morning, between nine and twelve.", "intent": "Agree, and ask whether you can see the cupboard in the museum before the opening.", "accept": ["Prima. Mag ik de kast voor de opening in het museum komen bekijken?", "Dat is goed. Kan ik de kast voor de opening nog in het museum zien?", "Afgesproken. Mag ik voor de opening even komen kijken waar de kast staat?"], "require": [
+     {"label": "agree: goed, prima, afgesproken", "type": "regex", "pattern": "goed|prima|akkoord|afgesproken|fijn|mooi"},
+     {"label": "see it: zien, kijken, bekijken", "type": "regex", "pattern": "zien|kijk|bekijk"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Natuurlijk. En u krijgt ook een uitnodiging voor de opening.", "npcEn": "Of course. And you'll also get an invitation to the opening.", "intent": "Thank him and say you are looking forward to it.", "accept": ["Dank u wel. Ik kijk er erg naar uit.", "Hartelijk bedankt. Ik verheug me erop.", "Dank u. Ik heb er veel zin in."], "free": true, "require": [
+     {"label": "thanks: dank u, bedankt", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "looking forward: ik kijk ernaar uit, ik verheug me erop", "type": "regex", "pattern": "kijk.*uit|verheug|zin in|zin|leuk"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-19-k1",
+   "title": "Talks and museums",
+   "brief": "Talk about giving talks and about museums. Short questions want one or two sentences; Middle ones three to five. Each question says which it is. The two pictures want four or five sentences, and the last task is a prepared talk of 12 to 15 sentences.",
+   "prompts": [
+    {"x": "U moet uw collega's een nieuw rooster uitleggen. Hoe begint u?", "en": "Open a talk for your colleagues about a new rota. Say the first two sentences. (Short)", "s": "Interviewer", "hints": ["Goedemorgen allemaal.", "Ik wil het hebben over ..."], "model": [
+     {"x": "Goedemorgen allemaal.", "en": "Good morning, everyone."},
+     {"x": "Ik wil het vandaag kort hebben over het nieuwe rooster, en ik heb twee punten.", "en": "Today I want to talk briefly about the new rota, and I have two points."}
+    ]},
+    {"x": "Welk museum zou je graag nog eens bezoeken, en waarom?", "en": "Which museum would you like to visit again, and why? (Short)", "s": "Yara", "hints": ["Ik zou graag nog eens naar ... gaan.", "De vorige keer ..."], "model": [
+     {"x": "Ik zou graag nog eens naar het Rijksmuseum gaan.", "en": "I'd like to go to the Rijksmuseum again."},
+     {"x": "De vorige keer had ik maar een uur, en dat was veel te kort.", "en": "Last time I only had an hour, and that was much too short."}
+    ]},
+    {"x": "Weet je nog hoe het was toen je voor het eerst voor een groep sprak?", "en": "Tell me about the first time you spoke in front of a group. (Middle)", "s": "Daan", "hints": ["Ik was ... jaar oud.", "Ik moest ...", "Ik was erg zenuwachtig, want ...", "Achteraf ..."], "model": [
+     {"x": "Ik was twaalf jaar oud en moest een spreekbeurt houden over mijn hond.", "en": "I was twelve and had to give a talk at school about my dog."},
+     {"x": "Ik was erg zenuwachtig, want de hele klas keek naar mij.", "en": "I was very nervous, because the whole class was looking at me."},
+     {"x": "Halverwege vergat ik wat ik wilde zeggen, en ik keek een hele tijd naar de foto van mijn hond.", "en": "Halfway through I forgot what I wanted to say, and I looked at the photo of my dog for a long time."},
+     {"x": "Achteraf vond iedereen het de leukste spreekbeurt van het jaar.", "en": "Afterwards everyone thought it was the best talk of the year."}
+    ]},
+    {"x": "Moeten musea ook gewone dingen laten zien, zoals keukenkasten en gereedschap?", "en": "Should museums show ordinary things like kitchen cupboards and tools, or only art? Give your opinion. (Middle)", "s": "Interviewer", "hints": ["Ik vind van wel, omdat ...", "Ten eerste ...", "Daarnaast ...", "Natuurlijk ..."], "model": [
+     {"x": "Ik vind van wel.", "en": "I think so."},
+     {"x": "Ten eerste laten gewone dingen zien hoe de meeste mensen vroeger leefden.", "en": "Firstly, ordinary things show how most people used to live."},
+     {"x": "Daarnaast worden ze vaak weggegooid, dus als een museum ze niet bewaart, doet niemand het.", "en": "Besides, they are often thrown away, so if a museum doesn't keep them, nobody will."},
+     {"x": "Natuurlijk moet er ook plaats blijven voor kunst.", "en": "Of course there must still be room for art."}
+    ]},
+    {"x": "Hoeveel bezoekers had het museum vorig jaar eigenlijk?", "en": "After your talk someone asks a question you cannot answer. Say so politely and say what you will do. (Short)", "s": "Spreker", "hints": ["Goede vraag ...", "Dat weet ik niet precies, maar ..."], "model": [
+     {"x": "Goede vraag, dank u.", "en": "Good question, thank you."},
+     {"x": "Dat weet ik niet precies, maar ik zoek het voor u uit.", "en": "I don't know exactly, but I'll find out for you."}
+    ]},
+    {"x": "Vergelijk de twee foto's. Wat doet elke manier om het verleden te laten zien, en wat heeft u zelf liever?", "en": "Picture 1: a painted wooden cupboard in a glass case in a quiet museum room, a label beside it. Picture 2: a workshop open to visitors, where children try old tools on a piece of wood. Compare them: what does each way of showing the past do, and which do you prefer?", "s": "Interviewer", "hints": ["Op de eerste foto ...", "Op de tweede foto daarentegen ...", "Het voordeel van ... is dat ...", "Zelf heb ik liever ..., omdat ..."], "model": [
+     {"x": "Op de eerste foto staat een beschilderde houten kast in een vitrine, met een bordje ernaast.", "en": "In the first photo there is a painted wooden cupboard in a glass case, with a label beside it."},
+     {"x": "Op de tweede foto daarentegen proberen kinderen oud gereedschap uit op een stuk hout.", "en": "In the second photo, on the other hand, children are trying out old tools on a piece of wood."},
+     {"x": "Het voordeel van de vitrine is dat je rustig kunt kijken en lezen, en dat de kast goed bewaard blijft.", "en": "The advantage of the glass case is that you can look and read calmly, and that the cupboard is well kept."},
+     {"x": "Het voordeel van de werkplaats is dat je zelf voelt hoe zwaar het werk vroeger was.", "en": "The advantage of the workshop is that you feel for yourself how hard the work used to be."},
+     {"x": "Zelf heb ik liever de werkplaats, omdat je onthoudt wat je met je handen hebt gedaan.", "en": "I prefer the workshop myself, because you remember what you've done with your hands."}
+    ]},
+    {"x": "U moet op de bruiloft van een vriend een korte toespraak houden. Leert u de tekst uit het hoofd, of spreekt u vanaf kaartjes? Vergelijk de twee en kies.", "en": "You must give a short speech at a friend's wedding. Option A: learn the whole text by heart. Option B: speak from a few cards with keywords. Compare the options and choose. Prepare a talk of 12 to 15 sentences.", "s": "Interviewer", "hints": ["1. De twee mogelijkheden: je kunt ... of ...", "2. Voor en tegen: het voordeel van ... is dat ..., maar ...", "3. Mijn keuze en waarom: daarom kies ik ..., want ..."], "model": [
+     {"x": "Op de bruiloft van een vriend wil je een goede toespraak houden.", "en": "At a friend's wedding you want to give a good speech."},
+     {"x": "Je kunt de hele tekst uit het hoofd leren, of je kunt spreken vanaf een paar kaartjes met trefwoorden.", "en": "You can learn the whole text by heart, or you can speak from a few cards with keywords."},
+     {"x": "Het voordeel van uit het hoofd leren is dat je niets vergeet.", "en": "The advantage of learning it by heart is that you forget nothing."},
+     {"x": "Bovendien kun je de hele tijd naar het bruidspaar en de gasten kijken.", "en": "Moreover, you can look at the couple and the guests the whole time."},
+     {"x": "Maar het nadeel is groot: als je één zin kwijt bent, weet je vaak de rest ook niet meer.", "en": "But the disadvantage is big: if you lose one sentence, you often can't remember the rest either."},
+     {"x": "Ook klinkt een tekst uit het hoofd soms stijf, alsof je een gedicht opzegt.", "en": "A text learned by heart can also sound stiff, as if you're reciting a poem."},
+     {"x": "Met kaartjes ben je vrijer.", "en": "With cards you're freer."},
+     {"x": "Op elk kaartje staat één punt, en de woorden kies je ter plekke zelf.", "en": "Each card has one point, and you choose the words yourself on the spot."},
+     {"x": "Het nadeel is dat je af en toe naar beneden moet kijken.", "en": "The disadvantage is that now and then you have to look down."},
+     {"x": "Ook moet je goed oefenen, anders begin je te haperen.", "en": "You also have to practise well, or you'll start to falter."},
+     {"x": "Toch kies ik voor de kaartjes.", "en": "Still, I choose the cards."},
+     {"x": "Een bruiloft is geen examen: de gasten willen jou horen, niet een perfecte tekst.", "en": "A wedding isn't an exam: the guests want to hear you, not a perfect text."},
+     {"x": "Alleen de eerste en de laatste zin leer ik uit het hoofd, zodat ik goed begin en goed eindig.", "en": "Only the first and the last sentence I learn by heart, so that I start well and end well."}
+    ]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-19-w1",
+   "title": "An object for the exhibition",
+   "prompt": "A museum near you has asked for objects for an exhibition. Write an email to the curator offering an object on loan: what it is, its story, its state, and when it could come. Say u. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Geachte heer or mevrouw ...,", "Why you write: naar aanleiding van uw oproep ...", "The object and its story", "Its state", "When it could come", "A closing sentence, then Met vriendelijke groet, on its own line"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "A formal greeting: Geachte", "type": "regex", "pattern": "geachte|beste"},
+    {"label": "On loan: in bruikleen, uitlenen", "type": "regex", "pattern": "bruikleen|uitlenen|lenen"},
+    {"label": "The state: staat, krassen, goed", "type": "regex", "pattern": "staat|kras|beschadig|goed"},
+    {"label": "When: ophalen, brengen, vanaf", "type": "regex", "pattern": "ophalen|opgehaald|brengen|vanaf|na |wanneer|thuis"},
+    {"label": "A formal closing: Met vriendelijke groet", "type": "regex", "pattern": "met vriendelijke groet|hoogachtend"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Geachte heer Bosma,\n\nNaar aanleiding van uw oproep wil ik graag een voorwerp in bruikleen geven voor de tentoonstelling over de rivier.\n\nHet gaat om een eiken werkbank, die mijn grootvader rond 1930 zelf heeft gemaakt. Hij was timmerman en werkte zijn hele leven aan de IJssel. Op het blad zijn de sporen van zijn gereedschap nog goed te zien, en in een van de laden ligt zijn oude duimstok.\n\nDe werkbank is in goede staat, maar hij is zwaar: ongeveer tachtig kilo. U kunt hem het best met twee personen ophalen. In juni ben ik bijna elke dag thuis. Ik stuur u alvast twee foto's mee.\n\nIk hoop snel van u te horen.\n\nMet vriendelijke groet,\n\nM. de Graaf"
+  },
+  {
+   "id": "b2-19-w2",
+   "title": "The text of a short talk",
+   "prompt": "Write the text of a short talk on a subject you know well, for a club or a class: an opening that catches the room, three points with links between them, and an end. Mark each pause with / . 250 to 350 words.",
+   "minWords": 250,
+   "maxWords": 350,
+   "plan": ["Opening: a question, an anecdote or a figure", "The subject and the order: ik wil het hebben over ..., ik heb drie punten", "Point 1, a link, point 2, a link, point 3", "The end: the common thread once more", "Thanks, and questions"],
+   "checks": [
+    {"label": "At least 250 words", "type": "minWords", "n": 250},
+    {"label": "The subject: ik wil het hebben over", "type": "regex", "pattern": "hebben over|vertellen over|praten over"},
+    {"label": "The order: ten eerste, daarnaast, tot slot", "type": "regex", "pattern": "ten eerste|daarnaast|tot slot|ten tweede|dan kom ik|dat brengt me"},
+    {"label": "Pauses marked with /", "type": "regex", "pattern": "/"},
+    {"label": "The end: dank, aandacht, vragen", "type": "regex", "pattern": "aandacht|vragen|bedankt|dank"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Goedenavond allemaal. / Wie van jullie heeft een balkon? / Steek je hand maar op. / Mooi, dat is bijna iedereen.\n\nIk wil het vanavond hebben over een moestuin op het balkon. / Ik heb drie punten: / wat je nodig hebt, / wat je kunt kweken, / en wat het je oplevert.\n\nTen eerste wat je nodig hebt. / Dat is minder dan je denkt. / Een paar grote bakken, / goede potgrond / en een gieter. / Belangrijk is wel dat je balkon minstens zes uur zon per dag krijgt. / Op een balkon op het noorden wordt het lastig.\n\nDat brengt me bij mijn tweede punt: / wat kun je kweken? / Tomaten doen het heel goed, / net als sla, radijsjes en kruiden. / Aardbeien ook, / als je ze tenminste voor de vogels kunt bewaren. / Begin klein, / met drie of vier soorten. / Daar kom ik straks nog even op terug.\n\nTot slot: / wat levert het op? / Geld bespaar je er nauwelijks mee, / dat moet ik eerlijk zeggen. / Maar je eet in de zomer elke dag iets wat je zelf hebt gekweekt. / En je leert je buren kennen, / want iedereen wil weten hoe je die tomaten zo rood krijgt.\n\nIk zei net dat je klein moet beginnen. / Dat is echt mijn belangrijkste advies. / Wie in het eerste jaar twintig soorten probeert, / geeft het in het tweede jaar op.\n\nWat ik jullie wil meegeven, is dit: / een moestuin heb je niet nodig voor je portemonnee, / maar voor je plezier. / Ook op vier vierkante meter.\n\nDank jullie wel voor jullie aandacht. / Zijn er nog vragen?"
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"Tonight I want to talk about old maps.\": which one?", "options": ["Ik wil het vanavond hebben van oude kaarten.", "Ik wil het vanavond hebben over oude kaarten.", "Ik wil vanavond het over hebben oude kaarten."], "answer": 1, "why": "Het hebben over.", "lesson": "b2-19-l1"},
+  {"kind": "gap", "q": "Dat brengt me ___ mijn laatste punt.", "x": "bij", "en": "That brings me to my last point.", "why": "Dat brengt me bij.", "lesson": "b2-19-l1"},
+  {"kind": "fix", "bad": "Daarnaast ik wil iets zeggen over de kosten.", "x": "Daarnaast wil ik iets zeggen over de kosten.", "alts": ["Daarnaast wil ik iets over de kosten zeggen."], "en": "Besides, I want to say something about the costs.", "why": "After daarnaast the verb comes next.", "lesson": "b2-19-l1"},
+  {"kind": "type", "en": "I'll come back to that later.", "x": "Daar kom ik later op terug.", "alts": ["Daar kom ik straks op terug.", "Ik kom daar later op terug.", "Ik kom er later op terug.", "Ik kom er straks op terug."], "why": "Terugkomen op.", "lesson": "b2-19-l1"},
+  {"kind": "choose", "q": "Wat is de rode draad hier?", "en": "What is the common thread here?", "x": "Ik begon en eindigde met dezelfde zin: 'Geschiedenis staat ook in uw keuken.'", "options": ["Ik begon en eindigde met dezelfde zin.", "Je moet een voordracht goed oefenen.", "Geschiedenis staat ook in uw keuken."], "optionsEn": ["I began and ended with the same sentence.", "You must practise a talk well.", "History is in your kitchen too."], "answer": 2, "why": "The sentence said at the start and at the end.", "lesson": "b2-19-l1"},
+  {"kind": "choose", "q": "\"That map, I drew it myself.\": which one?", "options": ["Die kaart, hij heb ik zelf getekend.", "Die kaart, die heb ik zelf getekend.", "Die kaart, dat heb ik zelf getekend."], "answer": 1, "why": "De kaart: die.", "lesson": "b2-19-l2"},
+  {"kind": "gap", "q": "Hij legde de nadruk ___ de laatste zin.", "x": "op", "en": "He stressed the last sentence.", "why": "De nadruk leggen op.", "lesson": "b2-19-l2"},
+  {"kind": "fix", "bad": "Voor de opening ik heb altijd last van de zenuwen.", "x": "Voor de opening heb ik altijd last van de zenuwen.", "en": "Before the opening I always suffer from nerves.", "why": "The verb second.", "lesson": "b2-19-l2"},
+  {"kind": "type", "en": "She drifted off her subject.", "x": "Ze dwaalde af van haar onderwerp.", "alts": ["Zij dwaalde af van haar onderwerp.", "Ze is van haar onderwerp afgedwaald.", "Zij is van haar onderwerp afgedwaald.", "Ze is afgedwaald van haar onderwerp."], "why": "Afdwalen splits; is afgedwaald.", "lesson": "b2-19-l2"},
+  {"kind": "choose", "q": "Hoe luisterde het publiek?", "en": "How did the audience listen?", "x": "Niemand keek op zijn telefoon; iedereen luisterde aandachtig.", "options": ["met volle aandacht", "afwezig en met de gedachten ergens anders", "met veel lawaai"], "optionsEn": ["with full attention", "absent-mindedly, thinking of something else", "with a lot of noise"], "answer": 0, "why": "Aandachtig = attentively.", "lesson": "b2-19-l2"},
+  {"kind": "choose", "q": "\"a pine table\": which one?", "options": ["een grenen tafel", "een grenene tafel", "een grenens tafel"], "answer": 0, "why": "Grenen takes no -e.", "lesson": "b2-19-l3"},
+  {"kind": "gap", "q": "De foto's liggen achter glas in een ___. (glass case)", "x": "vitrine", "en": "The photos are behind glass in a glass case.", "why": "De vitrine.", "lesson": "b2-19-l3"},
+  {"kind": "fix", "bad": "De expositie opent volgende week door een bekende schrijver.", "x": "De expositie wordt volgende week geopend door een bekende schrijver.", "en": "The exhibition is being opened by a well-known writer next week.", "why": "Opened by someone: wordt geopend door.", "lesson": "b2-19-l3"},
+  {"kind": "type", "en": "The statue is a gift from the town.", "x": "Het beeld is een schenking van de stad.", "alts": ["Het beeld is een schenking van de gemeente."], "why": "Het beeld; een schenking van.", "lesson": "b2-19-l3"},
+  {"kind": "choose", "q": "Wat is er met de stoel gebeurd?", "en": "What has happened to the chair?", "x": "de door de familie aan het museum in bruikleen gegeven stoel", "options": ["De familie heeft hem voor veel geld aan het museum verkocht.", "Het museum heeft hem aan de familie gegeven.", "De familie heeft hem aan het museum uitgeleend."], "optionsEn": ["The family has sold it to the museum for a lot of money.", "The museum has given it to the family.", "The family has lent it to the museum."], "answer": 2, "why": "Read from the noun back.", "lesson": "b2-19-l3"},
+  {"kind": "gap", "q": "Het museum heeft een mooie ___ oude foto's. (collection)", "x": "verzameling", "alts": ["collectie"], "en": "The museum has a fine collection of old photos.", "why": "De verzameling.", "lesson": "b2-19-l3"},
+  {"kind": "choose", "q": "\"I'd like to go into your second point.\": which one?", "options": ["Ik wil graag uw tweede punt ingaan.", "Ik wil graag in uw tweede punt ingaan.", "Ik wil graag op uw tweede punt ingaan."], "answer": 2, "why": "Ingaan op.", "lesson": "b2-19-l4"},
+  {"kind": "gap", "q": "Hij ___ na de pauze op mijn vraag teruggekomen.", "x": "is", "en": "He came back to my question after the break.", "why": "Terugkomen takes zijn.", "lesson": "b2-19-l4"},
+  {"kind": "fix", "bad": "Ik heb op uw vraag van vanochtend teruggekomen.", "x": "Ik ben op uw vraag van vanochtend teruggekomen.", "en": "I've come back to your question from this morning.", "why": "Terugkomen takes zijn.", "lesson": "b2-19-l4"},
+  {"kind": "type", "en": "The listeners applauded for a long time.", "x": "De toehoorders applaudisseerden lang.", "alts": ["De toehoorders hebben lang geapplaudisseerd.", "De toehoorders applaudisseerden heel lang."], "why": "Applaudisseren.", "lesson": "b2-19-l4"},
+  {"kind": "choose", "q": "Wat moet het publiek doen?", "en": "What does the audience have to do?", "x": "Wie wil er nu niet in een veilig huis wonen?", "options": ["niets: het is een retorische vraag", "hun hand opsteken als het antwoord ja is", "het antwoord op een kaartje opschrijven"], "optionsEn": ["nothing: it's a rhetorical question", "put up their hands if the answer is yes", "write the answer down on a card"], "answer": 0, "why": "A rhetorical question needs no answer.", "lesson": "b2-19-l4"},
+  {"kind": "gap", "q": "Morgen is de generale ___ in de grote zaal.", "x": "repetitie", "en": "The dress rehearsal is tomorrow in the big hall.", "why": "De generale repetitie.", "lesson": "b2-19-l4"}
+ ]
+}

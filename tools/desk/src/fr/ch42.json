@@ -1,0 +1,1051 @@
+{
+  "id": "b1-14",
+  "band": "B1",
+  "n": 14,
+  "title": "The job I found",
+  "goal": "Make the participle agree with a direct object placed before avoir, reread a text for agreement, and get through a job interview, a CV, a covering letter and a presentation at a meeting.",
+  "canDo": [
+    "make the participle agree: la lettre que j'ai écrite, je les ai vus, quelles villes as-tu visitées",
+    "know when it does not agree: with en, with lui and leur, with fait + infinitive",
+    "reread a text and correct the agreements",
+    "answer the questions of a job interview and ask your own",
+    "present a plan at a meeting: premier, dernier, précédent, suivant"
+  ],
+  "lessons": [
+    {
+      "id": "b1-14-l1",
+      "title": "The letter I wrote: agreement with avoir",
+      "canDo": "make the past participle agree with a direct object placed before avoir: la lettre que j'ai écrite",
+      "intro": "With avoir, the past participle agrees with the direct object only when that object comes before the verb. It comes before in three places: an object pronoun, que, and a question with quel or combien de.",
+      "words": [
+        { "x": "un accord", "en": "an agreement (in grammar and in business)" },
+        { "x": "un participe passé", "en": "a past participle" },
+        { "x": "une relecture", "en": "a rereading, proofreading" },
+        { "x": "une terminaison", "en": "an ending (of a word)" },
+        { "x": "repérer", "en": "to spot, to find" },
+        { "x": "une correction", "en": "a correction" },
+        { "x": "un complément d'objet direct", "en": "a direct object" },
+        { "x": "placé / placée", "en": "placed" },
+        { "x": "un auxiliaire", "en": "an auxiliary, a helper (verb)" },
+        { "x": "invariable", "en": "invariable, never changing" },
+        { "x": "masculin / masculine", "en": "masculine" },
+        { "x": "féminin / féminine", "en": "feminine" },
+        { "x": "le singulier", "en": "the singular" },
+        { "x": "le pluriel", "en": "the plural" },
+        { "x": "une règle de grammaire", "en": "a grammar rule" },
+        { "x": "une exception", "en": "an exception" },
+        { "x": "atteindre", "en": "to reach, to achieve" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Where the object comes before" },
+        { "t": "table", "head": ["Before the verb", "Example", "In English"], "rows": [
+          ["le, la, l', les", "La lettre ? Je l'ai écrite.", "The letter? I've written it."],
+          ["le, la, l', les", "Les clés ? Je les ai trouvées.", "The keys? I've found them."],
+          ["me, te, nous, vous", "Claire nous a invités, Karim et moi.", "Claire invited us, Karim and me."],
+          ["que", "la lettre que j'ai écrite", "the letter I wrote"],
+          ["que", "les livres que Bruno a apportés", "the books Bruno brought"],
+          ["quel, quelle, quels, quelles + noun", "Quelles villes as-tu visitées ?", "Which towns did you visit?"],
+          ["combien de + noun", "Combien de livres a-t-elle vendus ?", "How many books did she sell?"]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "The participle takes the gender and number of that object: + <i>e</i> (feminine), + <i>s</i> (plural), + <i>es</i> (feminine plural). Be sure of the gender: <i>la photo, une clé, les parts</i> (f), <i>le livre, les cartons</i> (m)." },
+        { "t": "h", "text": "No agreement" },
+        { "t": "list", "items": [
+          "<i>J'ai écrit une lettre.</i>: the object comes after the verb.",
+          "<i>Des parts ? J'en ai acheté trois.</i>: <i>en</i> never makes the participle agree.",
+          "<i>Je lui ai parlé.</i> (to Claire): <i>lui</i> and <i>leur</i> mean to him, to her, to them.",
+          "<i>Elle nous a téléphoné.</i>: <i>téléphoner à</i>, so <i>nous</i> means to us here.",
+          "<i>La maison qu'il a fait construire</i>: <i>fait</i> + infinitive never agrees."
+        ] },
+        { "t": "h", "text": "How to check" },
+        { "t": "p", "html": "Ask what? after the verb, then look in front of it. <i>J'ai écrit quoi ? La lettre</i>, and <i>que</i> stands in front of <i>j'ai écrit</i>: agree, <i>la lettre que j'ai écrite</i>. If nothing answers what? in front of the verb, the participle stays as it is." },
+        { "t": "h", "text": "When you can hear it" },
+        { "t": "p", "html": "Most participles sound the same with or without <i>e</i> and <i>s</i>: <i>trouvé, trouvée, trouvés</i>. You hear the agreement only when the participle ends in a consonant: the <i>t</i> of <i>écrite</i>, the z sound of <i>prise</i>." },
+        { "t": "table", "head": ["Masculine", "Feminine", "Example", "In English"], "rows": [
+          ["écrit", "écrite", "la lettre qu'elle a écrite", "the letter she wrote"],
+          ["fait", "faite", "la faute que j'ai faite", "the mistake I made"],
+          ["pris", "prise", "la décision qu'il a prise", "the decision he took"],
+          ["mis", "mise", "la robe qu'elle a mise", "the dress she put on"],
+          ["ouvert", "ouverte", "la porte qu'on a ouverte", "the door someone opened"],
+          ["offert", "offerte", "la montre qu'il m'a offerte", "the watch he gave me"],
+          ["dit", "dite", "la phrase qu'il a dite", "the sentence he said"]
+        ], "targetCols": [0, 1, 2] },
+        { "t": "ex", "items": [
+          { "x": "La pétition ? Six cents personnes l'ont signée.", "en": "The petition? Six hundred people signed it." },
+          { "x": "Les graphiques que Nina a préparés sont très clairs.", "en": "The charts Nina prepared are very clear." },
+          { "x": "Quelle robe as-tu mise pour l'entretien ?", "en": "Which dress did you wear for the interview?" },
+          { "x": "Des lettres de motivation ? J'en ai écrit dix.", "en": "Covering letters? I've written ten." },
+          { "x": "Mes sœurs ? Je leur ai envoyé une carte.", "en": "My sisters? I sent them a card." },
+          { "x": "Combien de parts avez-vous vendues cette semaine ?", "en": "How many shares have you sold this week?" }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'ai écrite une lettre</i> is wrong: <i>J'ai écrit une lettre.</i><br><i>Les photos, je les ai pris</i> is wrong: <i>je les ai prises.</i><br><i>Combien de livres a-t-elle vendu ?</i> is wrong: <i>vendus.</i>" }
+      ],
+      "rules": [
+        "With avoir, agree only with a direct object placed before: la lettre que j'ai écrite",
+        "Before: le, la, les, me, te, nous, vous; que; quelle(s) + noun; combien de + noun",
+        "No agreement with en, lui, leur, fait + infinitive, or an object after the verb",
+        "Heard only after a consonant: écrite, faite, prise, mise, ouverte"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "La lettre ? Je l'ai ___ hier soir.", "options": ["écrit", "écrits", "écrite"], "answer": 2, "why": "L' = la lettre, feminine, before avoir: écrite." },
+            { "q": "Les photos qu'Henri a ___ sont dans une boîte.", "options": ["gardées", "gardé", "gardés"], "answer": 0, "why": "Que = les photos, feminine plural, before avoir: gardées." },
+            { "q": "Des parts ? Nous en avons ___ cinq.", "options": ["achetées", "acheté", "achetés"], "answer": 1, "why": "En: no agreement." },
+            { "q": "J'ai vu Claire, et je lui ai ___ de ton idée.", "options": ["parlé", "parlée", "parlées"], "answer": 0, "why": "Lui = to her: no agreement." },
+            { "q": "Who wrote the letter?", "x": "C'est Nina qui a relu la lettre que Claire a écrite.", "options": ["Nina", "Claire", "Nina and Claire together"], "answer": 1, "why": "Que Claire a écrite: Claire wrote it, Nina reread it." },
+            { "q": "What has she lost?", "x": "Je les ai perdues hier.", "options": ["Le livre", "Les cahiers", "Les clés"], "answer": 2, "why": "Perdues is feminine plural, so les clés." },
+            { "q": "Which one did she choose?", "x": "Je l'ai prise.", "options": ["La robe bleue", "Le manteau gris", "Les chaussures noires"], "answer": 0, "why": "Prise is feminine singular: la robe." },
+            { "q": "Which towns did you visit? (to a friend)", "options": ["Quelles villes as-tu visité ?", "Quelles villes as-tu visitées ?", "Quelles villes as-tu visités ?"], "answer": 1, "why": "Quelles villes is feminine plural and comes before: visitées." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Agree or not",
+          "help": "Write the past participle of the verb in brackets, agreed if it must be.",
+          "items": [
+            { "q": "Les livres que Bruno a ___ sont dans la réserve. (apporter)", "x": "apportés", "en": "The books Bruno brought are in the storeroom.", "why": "Que = les livres, masculine plural: apportés." },
+            { "q": "La photo ? Je l'ai ___ sur le comptoir. (mettre)", "x": "mise", "en": "The photo? I put it on the counter.", "why": "L' = la photo, feminine: mise." },
+            { "q": "Quelles questions vous a-t-on ___ ? (poser)", "x": "posées", "en": "What questions were you asked?", "why": "Quelles questions comes before: posées." },
+            { "q": "Des cartons ? J'en ai ___ six. (ouvrir)", "x": "ouvert", "en": "Boxes? I've opened six.", "why": "En: no agreement." },
+            { "q": "Claire nous a ___ à dîner, Karim et moi. (inviter)", "x": "invités", "en": "Claire invited us to dinner, Karim and me.", "why": "Nous = Karim and me, masculine plural, direct object: invités." },
+            { "q": "Elle leur a ___ une longue lettre. (écrire)", "x": "écrit", "en": "She wrote them a long letter.", "why": "Leur = to them, and une lettre comes after: écrit." },
+            { "q": "La décision qu'il a ___ me semble juste. (prendre)", "x": "prise", "en": "The decision he took seems fair to me.", "why": "Que = la décision, feminine: prise." },
+            { "q": "Combien de parts avez-vous ___ ? (vendre)", "x": "vendues", "en": "How many shares have you sold?", "why": "Combien de parts comes before, and une part is feminine: vendues." },
+            { "q": "Mes lunettes ? Je ne les ai pas ___. (trouver)", "x": "trouvées", "en": "My glasses? I haven't found them.", "why": "Les = les lunettes, feminine plural: trouvées." },
+            { "q": "Les fautes que j'ai ___ étaient bêtes. (faire)", "x": "faites", "en": "The mistakes I made were silly.", "why": "Que = les fautes, feminine plural: faites." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Put it right",
+          "help": "One agreement mistake in each line.",
+          "items": [
+            { "bad": "La lettre que Nina a écrit est très belle.", "x": "La lettre que Nina a écrite est très belle.", "en": "The letter Nina wrote is very beautiful.", "why": "Que = la lettre, before avoir: écrite." },
+            { "bad": "Les romans de Zola ? Je les ai lu tous les deux.", "x": "Les romans de Zola ? Je les ai lus tous les deux.", "en": "Zola's novels? I've read both of them.", "why": "Les = les romans, masculine plural: lus." },
+            { "bad": "J'ai acheté des parts, et j'en ai données deux à ma sœur.", "x": "J'ai acheté des parts, et j'en ai donné deux à ma sœur.", "en": "I bought some shares, and I gave two to my sister.", "why": "En: no agreement." },
+            { "bad": "Quelle robe as-tu mis pour l'entretien ?", "x": "Quelle robe as-tu mise pour l'entretien ?", "en": "Which dress did you wear for the interview?", "why": "Quelle robe comes before: mise." },
+            { "bad": "Mon oncle a vendue sa voiture.", "x": "Mon oncle a vendu sa voiture.", "en": "My uncle has sold his car.", "why": "The object comes after the verb: vendu." },
+            { "bad": "Je leur ai téléphonés hier soir.", "x": "Je leur ai téléphoné hier soir.", "en": "I phoned them last night.", "why": "Leur = to them: no agreement." },
+            { "bad": "Ce sont les clés que j'ai cherché partout.", "x": "Ce sont les clés que j'ai cherchées partout.", "en": "They're the keys I looked for everywhere.", "why": "Que = les clés, feminine plural: cherchées." },
+            { "bad": "Combien de lettres avez-vous envoyé ?", "x": "Combien de lettres avez-vous envoyées ?", "en": "How many letters have you sent?", "why": "Combien de lettres comes before: envoyées." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The letter? I posted it this morning.", "x": "La lettre ? Je l'ai postée ce matin.", "alts": ["La lettre, je l'ai postée ce matin.", "La lettre ? Je l'ai envoyée ce matin.", "La lettre, je l'ai envoyée ce matin.", "La lettre ? Je l'ai postée ce matin !", "La lettre ? Ce matin, je l'ai postée."], "why": "L' = la lettre, feminine: postée." },
+            { "en": "Here are the photos I took in Lyon.", "x": "Voici les photos que j'ai prises à Lyon.", "alts": ["Voilà les photos que j'ai prises à Lyon."], "why": "Que = les photos: prises." },
+            { "en": "Which books did you read? (to a friend)", "x": "Quels livres as-tu lus ?", "alts": ["Quels livres est-ce que tu as lus ?", "Tu as lu quels livres ?", "Quels livres tu as lus ?"], "why": "Quels livres before the verb: lus." },
+            { "en": "Shares? She bought three.", "x": "Des parts ? Elle en a acheté trois.", "alts": ["Des parts ? Elle en a pris trois.", "Des parts, elle en a acheté trois."], "why": "En: no agreement." },
+            { "en": "I spoke to her yesterday.", "x": "Je lui ai parlé hier.", "alts": ["Hier, je lui ai parlé."], "why": "Lui = to her: no agreement." },
+            { "en": "The mistakes we made were small.", "x": "Les fautes que nous avons faites étaient petites.", "alts": ["Les fautes qu'on a faites étaient petites.", "Les erreurs que nous avons faites étaient petites.", "Les erreurs qu'on a faites étaient petites."], "why": "Que = les fautes, feminine plural: faites." },
+            { "en": "Claire invited us. (Nina and Karim speaking)", "x": "Claire nous a invités.", "why": "Nous = Nina and Karim, a man among them: invités." },
+            { "en": "How many letters did you write? (formal)", "x": "Combien de lettres avez-vous écrites ?", "alts": ["Combien de lettres est-ce que vous avez écrites ?", "Vous avez écrit combien de lettres ?"], "why": "Combien de lettres before the verb: écrites." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write about three things from the last few weeks: something you were given, a photo you took or a letter or message you wrote. Put each one before the verb: la montre qu'on m'a offerte, je l'ai mise.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "An agreed participle: je l'ai mise, les photos que j'ai prises", "type": "regex", "pattern": "(?<!\\p{L})(?:que|qu['’]|l['’]|les|nous|vous)\\s*(?:\\p{L}+\\s+){0,2}?(?:j['’])?(?:ai|as|a|avons|avez|ont|avais|avait|avions|aviez|avaient)\\s+\\p{L}+(?:ée|ées|és|ise|ises|ite|ites|erte|ertes|ue|ues|us|ie|ies)(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Pour mon anniversaire, ma sœur m'a offert une écharpe rouge. Je l'ai mise tous les jours depuis. Les photos que j'ai prises pendant la fête sont un peu floues, mais je les ai envoyées à toute la famille. Des messages de remerciement ? J'en ai écrit une vingtaine !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-14-l2",
+      "title": "Rereading for agreement, and the interview",
+      "canDo": "reread a text for agreement, and answer and ask the questions of a job interview",
+      "intro": "Reread every text in four steps before you hand it in. Then the questions of a job interview, how to answer them and what to ask back.",
+      "words": [
+        { "x": "un entretien d'embauche", "en": "a job interview" },
+        { "x": "embaucher", "en": "to hire" },
+        { "x": "engager", "en": "to hire, to commit" },
+        { "x": "recruter", "en": "to recruit" },
+        { "x": "un recruteur / une recruteuse", "en": "a recruiter" },
+        { "x": "un point fort / un point faible", "en": "a strength / a weakness" },
+        { "x": "polyvalent / polyvalente", "en": "versatile, all-round" },
+        { "x": "rigoureux / rigoureuse", "en": "careful, thorough" },
+        { "x": "à l'aise", "en": "at ease, comfortable" },
+        { "x": "une mission", "en": "a task (in a job), a mission" },
+        { "x": "une période d'essai", "en": "a trial period" },
+        { "x": "un CDI", "en": "a permanent contract" },
+        { "x": "un CDD", "en": "a fixed-term contract" },
+        { "x": "un salarié / une salariée", "en": "an employee" },
+        { "x": "poursuivre", "en": "to continue, to pursue" },
+        { "x": "un poste à pourvoir", "en": "a vacancy" },
+        { "x": "un supérieur / une supérieure", "en": "a superior, a boss" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Rereading: four steps" },
+        { "t": "list", "items": [
+          "1 Each verb and its subject: <i>ils prennent, la plupart des gens pensent</i>.",
+          "2 Each compound tense. With <i>être</i>, agree with the subject: <i>elle est arrivée</i>. With <i>avoir</i>, look for <i>l', la, les, que, quelle</i> in front of the verb; no agreement with <i>en, lui, leur</i> or <i>fait</i> + infinitive.",
+          "3 Each adjective with its noun: <i>une expérience professionnelle, des compétences linguistiques</i>.",
+          "4 The words that sound the same: <i>a</i> and <i>à</i>, <i>ces</i> and <i>ses</i>, <i>-é</i> and <i>-er</i>."
+        ] },
+        { "t": "h", "text": "What the recruiter asks" },
+        { "t": "table", "head": ["Question", "In English"], "rows": [
+          ["Asseyez-vous, je vous en prie.", "Please sit down."],
+          ["Parlez-moi de vous.", "Tell me about yourself."],
+          ["Pourquoi avez-vous choisi notre entreprise ?", "Why did you choose our company?"],
+          ["Quels sont vos points forts ?", "What are your strengths?"],
+          ["Quel est votre point faible ?", "What is your weakness?"],
+          ["Quelles langues avez-vous apprises ?", "Which languages have you learnt?"],
+          ["Où vous voyez-vous dans cinq ans ?", "Where do you see yourself in five years?"]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "Answering" },
+        { "t": "list", "items": [
+          "<i>J'ai travaillé trois ans comme vendeuse.</i>: I worked as a shop assistant for three years.",
+          "<i>J'ai poursuivi mes études à Lyon.</i>: I continued my studies in Lyon.",
+          "<i>J'ai organisé des voyages pour des groupes.</i>: I organised trips for groups.",
+          "<i>J'ai atteint tous mes objectifs.</i>: I reached all my targets.",
+          "<i>Je me suis bien préparé pour cet entretien.</i>: I prepared well for this interview.",
+          "<i>Je suis à l'aise avec les chiffres.</i>: I'm comfortable with figures."
+        ] },
+        { "t": "h", "text": "Asking back" },
+        { "t": "list", "items": [
+          "<i>Quelles seraient mes missions ?</i>: What would my tasks be?",
+          "<i>Quand le poste commence-t-il ?</i>: When does the job start?",
+          "<i>Y a-t-il une période d'essai ?</i>: Is there a trial period?",
+          "<i>Est-ce un CDI ou un CDD ?</i>: Is it a permanent or a fixed-term contract?"
+        ] },
+        { "t": "p", "html": "<i>Un CDI</i> is <i>un contrat à durée indéterminée</i>, <i>un CDD</i> <i>un contrat à durée déterminée</i>. <i>Embaucher, engager</i> and <i>recruter</i> all mean to hire; <i>engager</i> keeps an <i>e</i> before <i>a</i> and <i>o</i>: <i>nous engageons</i>. <i>Poursuivre</i> goes like <i>suivre</i>: <i>je poursuis, j'ai poursuivi</i>. To apply for a job is <i>postuler à un poste</i> or <i>poser sa candidature</i>." },
+        { "t": "ex", "items": [
+          { "x": "L'entreprise engage deux salariés en CDD pour l'été.", "en": "The company is hiring two employees on fixed-term contracts for the summer." },
+          { "x": "La recruteuse m'a demandé quelles langues j'avais apprises.", "en": "The recruiter asked me which languages I had learnt." },
+          { "x": "Je suis polyvalent : j'ai travaillé à la caisse, en cuisine et au bureau.", "en": "I'm versatile: I've worked on the till, in the kitchen and in the office." },
+          { "x": "Mon point faible ? Je suis parfois trop rigoureuse.", "en": "My weakness? I'm sometimes too careful." },
+          { "x": "Après deux ans de travail, elle a poursuivi ses études à Dijon.", "en": "After two years of work, she continued her studies in Dijon." },
+          { "x": "Il y a trois postes à pourvoir dans notre magasin de Besançon.", "en": "There are three vacancies in our Besançon shop." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Je suis confortable avec l'anglais</i> is wrong: <i>Je suis à l'aise en anglais.</i><br><i>J'ai appliqué pour ce poste</i> is wrong: <i>J'ai postulé à ce poste.</i><br><i>Asseyez-toi</i> is wrong: <i>Assieds-toi</i> (tu), <i>Asseyez-vous</i> (vous)." }
+      ],
+      "rules": [
+        "Reread: subject and verb, helper and agreement, adjective and noun, a and à, ces and ses, -é and -er",
+        "Quelles langues avez-vous apprises ? Parlez-moi de vous. Où vous voyez-vous dans cinq ans ?",
+        "je suis à l'aise avec (not confortable); postuler à un poste (not appliquer pour)",
+        "un CDI: permanent; un CDD: fixed-term; une période d'essai: a trial period",
+        "s'asseoir: asseyez-vous, assieds-toi; je me suis assis(e)"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What kind of job is it?", "x": "Nous vous proposons un CDI à temps partiel.", "options": ["A permanent part-time job", "A fixed-term full-time job", "A permanent full-time job"], "answer": 0, "why": "CDI = permanent; à temps partiel = part-time." },
+            { "q": "What happens in the first two months?", "x": "Il y a une période d'essai de deux mois.", "options": ["You train in another town.", "You are on trial.", "You work only in the mornings."], "answer": 1, "why": "Une période d'essai = a trial period." },
+            { "q": "What does she say about herself?", "x": "Mon point faible ? Je suis parfois trop rigoureuse.", "options": ["She is never careful enough.", "She is very strong.", "She is sometimes too careful."], "answer": 2, "why": "Rigoureuse = careful, thorough; trop = too." },
+            { "q": "What does the recruiter want to know?", "x": "Quelles langues avez-vous apprises ?", "options": ["Which languages you want to learn", "Which languages you have learnt", "Which languages you teach"], "answer": 1, "why": "Avez-vous apprises = have you learnt." },
+            { "q": "The recruiter wants you to sit down. What does she say?", "options": ["Asseyez-toi.", "Assieds-vous.", "Asseyez-vous."], "answer": 2, "why": "Vous: asseyez-vous." },
+            { "q": "You want to know what your tasks would be. What do you ask?", "options": ["Quelles seraient mes missions ?", "Quelles étaient mes missions ?", "Quelles missions avez-vous eues ?"], "answer": 0, "why": "Seraient = would be." },
+            { "q": "You're comfortable with computers. What do you say?", "options": ["Je suis confortable avec l'informatique.", "Je suis à l'aise avec l'informatique.", "Je suis à l'aise de l'informatique."], "answer": 1, "why": "Être à l'aise avec." },
+            { "q": "Les compétences que j'ai ___ dans ce stage me servent encore.", "options": ["appris", "apprise", "apprises"], "answer": 2, "why": "Que = les compétences, feminine plural: apprises." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Reread it",
+          "help": "Write the word in brackets in the right form.",
+          "items": [
+            { "q": "La plupart des candidats ___ en avance. (arriver, present)", "x": "arrivent", "en": "Most candidates arrive early.", "why": "La plupart des candidats: a plural verb." },
+            { "q": "Les lettres que la recruteuse a ___ étaient claires. (écrire)", "x": "écrites", "en": "The letters the recruiter wrote were clear.", "why": "Que = les lettres, feminine plural: écrites." },
+            { "q": "Elle est ___ à neuf heures pour l'entretien. (arriver)", "x": "arrivée", "en": "She arrived at nine for the interview.", "why": "With être, agree with the subject: arrivée." },
+            { "q": "J'ai une expérience ___ de trois ans. (professionnel)", "x": "professionnelle", "en": "I have three years' professional experience.", "why": "Une expérience is feminine: professionnelle." },
+            { "q": "Ma sœur ? Je lui ai ___ de ce poste. (parler)", "x": "parlé", "en": "My sister? I told her about this job.", "why": "Lui = to her: no agreement." },
+            { "q": "Les missions qu'on m'a ___ me plaisent. (proposer)", "x": "proposées", "en": "I like the tasks I've been offered.", "why": "Que = les missions, feminine plural: proposées." },
+            { "q": "Je dois ___ ma lettre avant lundi. (envoyer)", "x": "envoyer", "en": "I have to send my letter before Monday.", "why": "After devoir, the infinitive: envoyer." },
+            { "q": "Il a des compétences ___ solides. (linguistique)", "x": "linguistiques", "en": "He has solid language skills.", "why": "Des compétences is plural: linguistiques." },
+            { "q": "J'ai ___ mes études à Lyon. (poursuivre)", "x": "poursuivi", "en": "I continued my studies in Lyon.", "why": "Poursuivre goes like suivre: poursuivi." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "Where do you see yourself in five years?", "x": "Où vous voyez-vous dans cinq ans ?", "chips": ["où", "vous", "voyez-vous", "dans", "cinq", "ans", "?"] },
+            { "en": "Why did you choose our company?", "x": "Pourquoi avez-vous choisi notre entreprise ?", "chips": ["pourquoi", "avez-vous", "choisi", "notre", "entreprise", "?"] },
+            { "en": "I continued my studies in Lyon.", "x": "J'ai poursuivi mes études à Lyon.", "chips": ["j'ai", "poursuivi", "mes", "études", "à", "Lyon"] },
+            { "en": "When does the job start?", "x": "Quand le poste commence-t-il ?", "chips": ["quand", "le", "poste", "commence-t-il", "?"] },
+            { "en": "Is there a trial period?", "x": "Y a-t-il une période d'essai ?", "chips": ["y", "a-t-il", "une", "période", "d'essai", "?"] },
+            { "en": "I'm comfortable with figures.", "x": "Je suis à l'aise avec les chiffres.", "chips": ["je", "suis", "à", "l'aise", "avec", "les", "chiffres"] }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Tell me about yourself. (formal)", "x": "Parlez-moi de vous.", "why": "Parler de: parlez-moi de vous." },
+            { "en": "I worked as a waiter for two years.", "x": "J'ai travaillé deux ans comme serveur.", "alts": ["J'ai travaillé pendant deux ans comme serveur.", "J'ai travaillé comme serveur pendant deux ans.", "J'ai travaillé comme serveur deux ans.", "J'ai travaillé deux ans comme serveuse.", "J'ai travaillé pendant deux ans comme serveuse.", "J'ai travaillé comme serveuse pendant deux ans."], "why": "Comme + job, with no article." },
+            { "en": "Sit down. (to a friend)", "x": "Assieds-toi.", "alts": ["Assois-toi."], "why": "Tu: assieds-toi." },
+            { "en": "She sat down near the window.", "x": "Elle s'est assise près de la fenêtre.", "why": "S'asseoir takes être: elle s'est assise." },
+            { "en": "I reached all my targets.", "x": "J'ai atteint tous mes objectifs.", "why": "Atteindre: j'ai atteint." },
+            { "en": "Which languages have you learnt? (formal)", "x": "Quelles langues avez-vous apprises ?", "alts": ["Quelles langues est-ce que vous avez apprises ?", "Vous avez appris quelles langues ?"], "why": "Quelles langues before the verb: apprises." },
+            { "en": "Is it a permanent contract?", "x": "Est-ce que c'est un CDI ?", "alts": ["C'est un CDI ?", "Est-ce un CDI ?"], "why": "Un CDI = a permanent contract." },
+            { "en": "I'm comfortable with computers.", "x": "Je suis à l'aise avec l'informatique.", "alts": ["Je suis à l'aise avec les ordinateurs."], "why": "Être à l'aise avec." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Answer two interview questions about yourself: Parlez-moi de vous, and Quels sont vos points forts et votre point faible ? Say what you have done, and one thing you have learnt.",
+              "checks": [
+                { "label": "At least four sentences", "type": "minSentences", "n": 4 },
+                { "label": "What you have done: j'ai travaillé, j'ai étudié", "type": "regex", "pattern": "(?<!\\p{L})(?:j['’]ai|je suis)\\s+\\p{L}+", "flags": "iu" },
+                { "label": "A strength or a weakness", "type": "regex", "pattern": "point(?:s)? (?:fort|faible)s?|qualit[ée]s?|d[ée]fauts?|polyvalente?|rigoureu(?:x|se)|s[ée]rieu(?:x|se)|à l['’]aise|a l['’]aise", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Je m'appelle Laura, et j'ai trente ans. J'ai fait des études de chimie à Manchester, puis j'ai travaillé cinq ans dans un laboratoire. Mon point fort, c'est que je suis rigoureuse : les analyses que j'ai faites n'ont jamais contenu d'erreur. Mon point faible ? Je ne suis pas encore à l'aise quand je dois parler devant un groupe. Mais j'ai appris à mieux me préparer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-14-l3",
+      "title": "Presenting at a meeting",
+      "canDo": "present a plan or results at a meeting, with figures, and say the previous and the next",
+      "intro": "A presentation has set phrases to open, to move from one part to the next and to close. Précédent and suivant say the one before and the one after.",
+      "words": [
+        { "x": "un exposé", "en": "a talk, a presentation" },
+        { "x": "un ordre du jour", "en": "an agenda" },
+        { "x": "un compte rendu / des comptes rendus", "en": "a report, minutes" },
+        { "x": "une présentation", "en": "a presentation" },
+        { "x": "un diaporama", "en": "a slide show" },
+        { "x": "un graphique", "en": "a chart, a graph" },
+        { "x": "un chiffre", "en": "a figure, a number" },
+        { "x": "précédent / précédente", "en": "previous" },
+        { "x": "suivant / suivante", "en": "following, next" },
+        { "x": "ci-dessus", "en": "above (in a text)" },
+        { "x": "ci-dessous", "en": "below (in a text)" },
+        { "x": "doubler", "en": "to double" },
+        { "x": "stable", "en": "stable, steady" },
+        { "x": "avancer", "en": "to move forward, to bring forward" },
+        { "x": "organiser", "en": "to organise" },
+        { "x": "une statistique", "en": "a statistic" },
+        { "x": "prendre la parole", "en": "to speak, to take the floor" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Set phrases" },
+        { "t": "list", "items": [
+          "<i>Bonjour à tous.</i>: Hello, everyone.",
+          "<i>Je vais vous présenter notre projet.</i>: I'm going to present our project to you.",
+          "<i>Mon exposé comporte trois parties.</i>: My talk has three parts.",
+          "<i>Dans un premier temps, ... dans un deuxième temps, ... enfin, ...</i>: first, ... second, ... lastly, ...",
+          "<i>Commençons par les chiffres.</i>: Let's begin with the figures.",
+          "<i>Passons maintenant au budget.</i>: Let's move on to the budget.",
+          "<i>Comme vous le voyez sur ce graphique, ...</i>: As you can see on this chart, ...",
+          "<i>Pour résumer, ...</i>: To sum up, ...",
+          "<i>Avez-vous des questions ?</i>: Do you have any questions?",
+          "<i>Merci de votre attention.</i>: Thank you for your attention."
+        ] },
+        { "t": "h", "text": "Before and after" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["le point précédent", "the previous point"],
+          ["le point suivant", "the next point"],
+          ["le mois précédent", "the month before"],
+          ["l'année suivante", "the following year"],
+          ["le premier point, le dernier point", "the first point, the last point"],
+          ["le tableau ci-dessus", "the table above"],
+          ["le graphique ci-dessous", "the chart below"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Prochain</i> counts from today: <i>la semaine prochaine</i>, next week. <i>Suivant</i> counts from another moment, or from a point in a talk: <i>la semaine suivante</i>, the week after; <i>le point suivant</i>, the next point." },
+        { "t": "h", "text": "Figures" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Les ventes ont augmenté de 10 %.", "Sales rose by 10 %."],
+          ["Les ventes ont baissé de 5 %.", "Sales fell by 5 %."],
+          ["Les ventes sont restées stables.", "Sales stayed steady."],
+          ["Le nombre de lecteurs a doublé.", "The number of readers has doubled."],
+          ["Nous avons atteint notre objectif.", "We've reached our target."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>De</i> gives the size of a change: <i>augmenter de 10 %</i>. <i>Rester</i> takes <i>être</i>, so it agrees: <i>les ventes sont restées stables</i>. In reports the participle with <i>avoir</i> agrees as usual: <i>les objectifs que nous avons atteints</i>." },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect"], "rows": [
+          ["engager (to hire)", "j'engage, nous engageons", "j'ai engagé"],
+          ["poursuivre (to continue)", "je poursuis, nous poursuivons", "j'ai poursuivi"],
+          ["avancer (to move forward)", "j'avance, nous avançons", "j'ai avancé"],
+          ["atteindre (to reach)", "j'atteins, nous atteignons, ils atteignent", "j'ai atteint"],
+          ["organiser (to organise)", "j'organise, nous organisons", "j'ai organisé"],
+          ["se préparer (to get ready)", "je me prépare, nous nous préparons", "je me suis préparé(e)"],
+          ["s'asseoir (to sit down)", "je m'assieds, nous nous asseyons, ils s'asseyent", "je me suis assis(e)"]
+        ], "targetCols": [1, 2] },
+        { "t": "p", "html": "<i>Avancer</i> takes <i>ç</i> before <i>a</i> and <i>o</i>: <i>nous avançons</i>. People also say <i>je m'assois, assois-toi</i>: both forms of <i>s'asseoir</i> are right." },
+        { "t": "ex", "items": [
+          { "x": "Bonjour à tous. Je vais vous présenter les résultats de l'année.", "en": "Hello, everyone. I'm going to present the year's results to you." },
+          { "x": "Dans un premier temps, je parlerai des ventes ; dans un deuxième temps, du budget.", "en": "First I'll talk about sales; second, about the budget." },
+          { "x": "Comme vous le voyez sur ce graphique, le nombre de clients a doublé.", "en": "As you can see on this chart, the number of customers has doubled." },
+          { "x": "La réunion est avancée au lundi suivant.", "en": "The meeting has been brought forward to the following Monday." },
+          { "x": "Les chiffres du mois précédent sont dans le tableau ci-dessous.", "en": "The figures for the previous month are in the table below." },
+          { "x": "Karim a pris la parole à la fin de la réunion.", "en": "Karim spoke at the end of the meeting." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Les ventes ont augmenté par 10 %</i> is wrong: <i>de 10 %.</i>" }
+      ],
+      "rules": [
+        "Je vais vous présenter ... Dans un premier temps ... Passons maintenant à ... Pour résumer ...",
+        "précédent: the one before; suivant: the one after, from a past moment or in a talk; prochain: from today",
+        "augmenter de 10 %, baisser de 5 %, rester stable, doubler",
+        "les ventes sont restées stables; les objectifs que nous avons atteints"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What happened to sales?", "x": "Les ventes ont augmenté de 10 % l'année dernière.", "options": ["They fell by 10 %.", "They stayed the same.", "They rose by 10 %."], "answer": 2, "why": "Augmenter de 10 % = to rise by 10 %." },
+            { "q": "When is the meeting now?", "x": "La réunion du 15 est avancée au 8.", "options": ["On the 8th", "On the 15th", "On the 22nd"], "answer": 0, "why": "Avancer = to bring forward." },
+            { "q": "Where is the table?", "x": "Vous trouverez les chiffres dans le tableau ci-dessous.", "options": ["Above", "Below", "On the next page"], "answer": 1, "why": "Ci-dessous = below." },
+            { "q": "What did the number of readers do?", "x": "Le nombre de lecteurs a doublé en un an.", "options": ["It went down by half.", "It doubled.", "It stayed the same."], "answer": 1, "why": "Doubler = to double." },
+            { "q": "You're moving on to the budget in your talk. What do you say?", "options": ["Passons maintenant au budget.", "Passons maintenant le budget.", "Nous passons prochainement au budget."], "answer": 0, "why": "Passer à: passons maintenant au budget." },
+            { "q": "You're telling about last March. You came back the week after. What do you say?", "options": ["Je suis revenue la semaine prochaine.", "Je suis revenue la semaine suivante.", "Je suis revenue la semaine précédente."], "answer": 1, "why": "From a past moment: la semaine suivante." },
+            { "q": "You end your talk. What do you say?", "options": ["Merci pour votre attente.", "Merci à votre attention.", "Merci de votre attention."], "answer": 2, "why": "Merci de votre attention = thank you for your attention." },
+            { "q": "Les ventes sont ___ stables en mars.", "options": ["restés", "restées", "resté"], "answer": 1, "why": "Rester takes être, and les ventes is feminine plural: restées." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "A presentation",
+          "help": "One or two words in each gap.",
+          "items": [
+            { "q": "Mon exposé comporte trois ___. (parts)", "x": "parties", "en": "My talk has three parts.", "why": "Une partie = a part of a whole." },
+            { "q": "Dans un premier ___, je vais parler des ventes.", "x": "temps", "en": "First, I'm going to talk about sales.", "why": "Dans un premier temps = first." },
+            { "q": "Comme vous le ___ sur ce graphique, les ventes ont baissé.", "x": "voyez", "en": "As you can see on this chart, sales have fallen.", "why": "Comme vous le voyez = as you can see." },
+            { "q": "Les ventes ont baissé ___ 3 %.", "x": "de", "en": "Sales fell by 3 %.", "why": "De gives the size of the change." },
+            { "q": "Passons maintenant ___ point suivant.", "x": "au", "en": "Let's move on to the next point.", "why": "Passer à + le = au." },
+            { "q": "Le point ___ était le budget ; parlons maintenant du club. (previous)", "x": "précédent", "en": "The previous point was the budget; now let's talk about the club.", "why": "Précédent = previous." },
+            { "q": "Nous avons ___ la réunion de mardi à lundi. (avancer)", "x": "avancé", "en": "We've brought the meeting forward from Tuesday to Monday.", "why": "Avancer = to bring forward: avancé." },
+            { "q": "Les objectifs que nous avons ___ ont été atteints. (fixer)", "x": "fixés", "en": "The targets we set have been reached.", "why": "Que = les objectifs, masculine plural: fixés." },
+            { "q": "À la fin, Claire a ___ la parole. (prendre)", "x": "pris", "en": "At the end, Claire spoke.", "why": "Prendre la parole; la parole comes after: pris." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I'm going to present our project to you.", "x": "Je vais vous présenter notre projet.", "why": "Présenter quelque chose à quelqu'un: vous présenter notre projet." },
+            { "en": "Let's begin with the figures.", "x": "Commençons par les chiffres.", "why": "Commencer par." },
+            { "en": "Sales stayed steady.", "x": "Les ventes sont restées stables.", "why": "Rester takes être: restées." },
+            { "en": "The number of members has doubled.", "x": "Le nombre de membres a doublé.", "alts": ["Le nombre des membres a doublé."], "why": "Doubler = to double." },
+            { "en": "Sales fell by 5 %.", "x": "Les ventes ont baissé de 5 %.", "alts": ["Les ventes ont baissé de cinq pour cent.", "Les ventes ont diminué de 5 %.", "Les ventes ont diminué de cinq pour cent."], "why": "Baisser de." },
+            { "en": "The meeting has been brought forward to Monday.", "x": "La réunion a été avancée à lundi.", "alts": ["La réunion a été avancée au lundi.", "La réunion est avancée à lundi."], "why": "Avancer = to bring forward; passive: avancée." },
+            { "en": "Do you have any questions? (to a group)", "x": "Avez-vous des questions ?", "alts": ["Vous avez des questions ?", "Est-ce que vous avez des questions ?"], "why": "Vous for a group." },
+            { "en": "Thank you for your attention.", "x": "Merci de votre attention.", "alts": ["Merci pour votre attention.", "Je vous remercie de votre attention."], "why": "A set phrase to close." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "One or two words in each gap. These points come from earlier units.",
+          "items": [
+            { "q": "Je pense que la banque ___ raison. (avoir)", "x": "a", "en": "I think the bank is right.", "why": "Je pense que + indicative." },
+            { "q": "Je ne pense pas que la banque ___ raison. (avoir)", "x": "ait", "en": "I don't think the bank is right.", "why": "Je ne pense pas que + subjunctive." },
+            { "q": "Je doute que Claire ___ l'argent à temps. (trouver)", "x": "trouve", "en": "I doubt Claire will find the money in time.", "why": "Douter que + subjunctive." },
+            { "q": "Je t'explique tout pour que tu ___ ce qui se passe. (comprendre)", "x": "comprennes", "en": "I'm explaining everything so that you understand what's happening.", "why": "Pour que + subjunctive." },
+            { "q": "Bien qu'elle ___ fatiguée, elle est venue. (être)", "x": "soit", "en": "Although she was tired, she came.", "why": "Bien que + subjunctive." },
+            { "q": "La pétition a été ___ par six cents personnes. (signer)", "x": "signée", "en": "The petition was signed by six hundred people.", "why": "Passive: the participle agrees with la pétition." },
+            { "q": "Les livres seront ___ samedi. (livrer)", "x": "livrés", "en": "The books will be delivered on Saturday.", "why": "Passive: livrés agrees with les livres." },
+            { "q": "Les lettres qu'elle avait ___ étaient dans une boîte. (écrire)", "x": "écrites", "en": "The letters she had written were in a box.", "why": "Que = les lettres, before avoir: écrites." },
+            { "q": "Elle était déjà ___ quand je suis arrivé. (partir)", "x": "partie", "en": "She had already left when I arrived.", "why": "Partir takes être: partie." },
+            { "q": "Il n'a pas ___ CV. (a)", "x": "de", "en": "He doesn't have a CV.", "why": "After a negative, un becomes de." },
+            { "q": "Mon frère est ___. (a watchmaker)", "x": "horloger", "en": "My brother is a watchmaker.", "why": "A job after être: no article." },
+            { "q": "Elle veut ___ médecin. (to become)", "x": "devenir", "en": "She wants to become a doctor.", "why": "Devenir + job, no article." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Open a short presentation about a project of yours (a trip, a party, a club, a piece of work): say hello, say what you will present, give its parts, and one figure.",
+              "checks": [
+                { "label": "At least four sentences", "type": "minSentences", "n": 4 },
+                { "label": "An opening: je vais vous présenter", "type": "regex", "pattern": "vous pr[ée]senter|bonjour [àa] tous", "flags": "i" },
+                { "label": "The parts: dans un premier temps, ensuite, enfin", "type": "regex", "pattern": "premier temps|deuxi[èe]me temps|d['’]abord|ensuite|enfin|passons", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Bonjour à tous. Je vais vous présenter le voyage que notre club a organisé en Écosse. Mon exposé comporte trois parties. Dans un premier temps, je parlerai du programme ; dans un deuxième temps, du budget ; enfin, des photos que nous avons prises. Comme vous le voyez sur ce graphique, nous étions douze en 2024 et vingt-quatre cette année : le nombre de participants a doublé."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-14-story",
+      "title": "Trente-huit mille euros",
+      "band": "B1",
+      "recap": "Henri Brun came from Lyon, looked at Lucien for a long time and said: « Vous êtes Luc. » At dinner Nina told Bruno the truth, and Bruno held out his mother's notebook across the table. Lucien would not take it.",
+      "cast": [
+        ["Claire", "Théo's mother, owns the bookshop « Le Temps de lire »"],
+        ["Nina", "from Leeds, teaches English in the evenings and works in Claire's bookshop"],
+        ["Madame Perrin", "Claire's adviser at the bank"],
+        ["Lucien", "the old watchmaker at 12, rue du Cadran"]
+      ],
+      "paras": [
+        [
+          { "x": "En février, Claire a rendez-vous à la banque avec Madame Perrin et le directeur de l'agence.", "en": "In February Claire has an appointment at the bank with Madame Perrin and the branch manager." },
+          { "x": "Depuis deux semaines, elle prépare sa présentation avec Nina, le soir, quand la librairie est fermée.", "en": "For two weeks she has been preparing her presentation with Nina, in the evenings, when the bookshop is closed." },
+          { "x": "Elles y ont mis les ventes des trois dernières années, le club de lecture, les parts, la pétition et un projet : un petit coin café au fond de la librairie.", "en": "They have put in the sales of the last three years, the reading club, the shares, the petition and a plan: a small café corner at the back of the bookshop." },
+          { "x": "Nina a fait des graphiques de toutes les couleurs, et Claire a appris ses notes par cœur.", "en": "Nina has made charts in every colour, and Claire has learnt her notes by heart." }
+        ],
+        [
+          { "x": "Le jour du rendez-vous, Madame Perrin l'a fait entrer dans un petit bureau, et le directeur lui a serré la main sans sourire.", "en": "On the day of the appointment, Madame Perrin showed her into a small office, and the manager shook her hand without smiling." },
+          { "x": "Claire avait le trac. Elle a lu sa première page deux fois, et personne n'a rien dit.", "en": "Claire had stage fright. She read her first page twice, and nobody said anything." },
+          { "x": "Puis le directeur l'a interrompue : les ventes avaient baissé de 8 % l'année précédente, et il voulait savoir pourquoi.", "en": "Then the manager interrupted her: sales had fallen by 8 % the year before, and he wanted to know why." },
+          { "x": "Alors Claire a posé ses notes sur la table.", "en": "So Claire put her notes down on the table." },
+          { "x": "Elle a admis que l'année précédente avait été difficile, mais que depuis octobre, les clients revenaient.", "en": "She admitted that the year before had been difficult, but that since October the customers had been coming back." },
+          { "x": "Et elle a parlé pendant dix minutes de sa librairie : des lecteurs qui ont acheté une part, du club du mardi soir, des enfants qui viennent lire le mercredi, et de la pétition que six cents personnes ont signée en une semaine.", "en": "And she talked for ten minutes about her bookshop: about the readers who have bought a share, the Tuesday evening club, the children who come to read on Wednesdays, and the petition that six hundred people signed in a week." },
+          { "x": "Quand elle s'est arrêtée, Madame Perrin souriait. Claire ne l'avait jamais vue sourire.", "en": "When she stopped, Madame Perrin was smiling. Claire had never seen her smile." }
+        ],
+        [
+          { "x": "Le vendredi suivant, la lettre de la banque est arrivée.", "en": "The following Friday, the bank's letter arrived." },
+          { "x": "La banque prêtera 60 000 euros à Claire, si l'autre moitié, 60 000 euros, est sur son compte le 31 mars.", "en": "The bank will lend Claire 60,000 euros if the other half, 60,000 euros, is in her account on 31 March." },
+          { "x": "Claire a lu la lettre trois fois. Puis elle l'a accrochée au mur, derrière la caisse.", "en": "Claire read the letter three times. Then she hung it on the wall, behind the till." }
+        ],
+        [
+          { "x": "La même semaine, Nina a passé son propre entretien.", "en": "The same week Nina had an interview of her own." },
+          { "x": "Une école de langues de Besançon cherchait un professeur d'anglais pour septembre, en CDI.", "en": "A language school in Besançon was looking for an English teacher for September, on a permanent contract." },
+          { "x": "Deux femmes l'ont reçue dans une salle de classe vide.", "en": "Two women saw her in an empty classroom." },
+          { "x": "Elles lui ont demandé ce qu'elle avait fait avant, quelles langues elle avait apprises et ce que la France lui avait appris.", "en": "They asked her what she had done before, which languages she had learnt and what France had taught her." },
+          { "x": "Puis l'une d'elles lui a demandé où elle se voyait dans cinq ans.", "en": "Then one of them asked her where she saw herself in five years." },
+          { "x": "« Ici », a répondu Nina, sans réfléchir.", "en": "\"Here,\" Nina answered, without thinking." },
+          { "x": "Elle a entendu sa propre voix, et elle a compris que c'était vrai.", "en": "She heard her own voice, and she understood that it was true." },
+          { "x": "Deux jours plus tard, l'école l'a appelée : le poste était à elle.", "en": "Two days later the school phoned her: the job was hers." },
+          { "x": "Elle l'a annoncé d'abord à Lucien, qui a posé ses outils et l'a embrassée.", "en": "She told Lucien first, and he put down his tools and hugged her." },
+          { "x": "Moi, je le savais depuis longtemps.", "en": "I've known that for a long time.", "s": "Lucien" },
+          { "x": "Puis elle a appelé sa mère, à Leeds. Sa mère a pleuré et ri en même temps.", "en": "Then she phoned her mother in Leeds. Her mother cried and laughed at the same time." }
+        ],
+        [
+          { "x": "Le soir, Claire et Nina ont fait les comptes sur la table de la cuisine.", "en": "In the evening Claire and Nina did the accounts on the kitchen table." },
+          { "x": "Les économies de Claire et les parts vendues : en tout, 22 000 euros.", "en": "Claire's savings and the shares sold: 22,000 euros in all." },
+          { "x": "Claire a refait le calcul deux fois.", "en": "Claire did the sum again, twice." },
+          { "x": "Il manque encore 38 000 euros.", "en": "We're still 38,000 euros short.", "s": "Nina" },
+          { "x": "Et il reste six semaines.", "en": "And there are six weeks left.", "s": "Claire" },
+          { "x": "Elle a fermé son cahier, et elles sont restées longtemps sans rien dire, devant la fenêtre noire.", "en": "She closed her notebook, and they sat for a long time without saying anything, in front of the dark window." }
+        ]
+      ],
+      "gloss": [
+        { "x": "une agence (de banque)", "en": "a branch (of a bank)" },
+        { "x": "le directeur de l'agence", "en": "the branch manager" },
+        { "x": "les ventes (f)", "en": "sales" },
+        { "x": "une part", "en": "a share" },
+        { "x": "un coin café", "en": "a café corner" },
+        { "x": "par cœur", "en": "by heart" },
+        { "x": "faire entrer quelqu'un", "en": "to show someone in" },
+        { "x": "serrer la main à quelqu'un", "en": "to shake someone's hand" },
+        { "x": "avoir le trac", "en": "to have stage fright, to be nervous" },
+        { "x": "accrocher", "en": "to hang (on a wall)" },
+        { "x": "une école de langues", "en": "a language school" },
+        { "x": "recevoir quelqu'un", "en": "to see someone (for a meeting)" },
+        { "x": "l'une d'elles", "en": "one of them (women)" },
+        { "x": "propre (before the noun)", "en": "own" },
+        { "x": "faire les comptes", "en": "to do the accounts" },
+        { "x": "en tout", "en": "in all" },
+        { "x": "refaire le calcul", "en": "to do the sum again" },
+        { "x": "il manque 38 000 euros", "en": "38,000 euros are missing, we're 38,000 euros short" }
+      ],
+      "questions": [
+        { "q": "Avec qui Claire a-t-elle rendez-vous à la banque ?", "en": "Who does Claire have an appointment with at the bank?", "options": ["Avec Nina et Madame Perrin", "Avec Madame Perrin et le directeur", "Avec le directeur seulement"], "optionsEn": ["With Nina and Madame Perrin", "With Madame Perrin and the manager", "With the manager only"], "answer": 1 },
+        { "q": "Qu'est-ce que Claire a fait au début de sa présentation ?", "en": "What did Claire do at the start of her presentation?", "options": ["Elle a oublié ses graphiques.", "Elle a montré une vidéo.", "Elle a lu sa première page deux fois."], "optionsEn": ["She forgot her charts.", "She showed a video.", "She read her first page twice."], "answer": 2 },
+        { "q": "Que voulait savoir le directeur ?", "en": "What did the manager want to know?", "options": ["Pourquoi les ventes avaient baissé", "Combien coûtera le coin café", "Qui avait signé la pétition"], "optionsEn": ["Why sales had fallen", "How much the café corner will cost", "Who had signed the petition"], "answer": 0 },
+        { "q": "Qu'est-ce que la banque a décidé ?", "en": "What has the bank decided?", "options": ["Elle prêtera 120 000 euros.", "Elle prêtera 60 000 euros si l'autre moitié est sur le compte le 31 mars.", "Elle ne prêtera rien avant le mois de mai."], "optionsEn": ["It will lend 120,000 euros.", "It will lend 60,000 euros if the other half is in the account on 31 March.", "It won't lend anything before May."], "answer": 1 },
+        { "q": "Qu'est-ce que Claire a fait de la lettre de la banque ?", "en": "What did Claire do with the bank's letter?", "options": ["Elle l'a rangée dans un tiroir.", "Elle l'a donnée à Nina.", "Elle l'a accrochée derrière la caisse."], "optionsEn": ["She put it away in a drawer.", "She gave it to Nina.", "She hung it up behind the till."], "answer": 2 },
+        { "q": "Quel poste Nina a-t-elle obtenu ?", "en": "What job did Nina get?", "options": ["Professeur d'anglais dans une école de langues", "Guide au musée du Temps", "Assistante dans un lycée"], "optionsEn": ["English teacher at a language school", "Guide at the musée du Temps", "Assistant at a lycée"], "answer": 0 },
+        { "q": "À qui Nina a-t-elle annoncé la nouvelle en premier ?", "en": "Who did Nina tell the news to first?", "options": ["À sa mère", "À Lucien", "À Claire"], "optionsEn": ["Her mother", "Lucien", "Claire"], "answer": 1 },
+        { "q": "Combien d'argent manque-t-il encore à Claire ?", "en": "How much money is Claire still short?", "accept": ["38 000 euros", "38 000", "trente-huit mille euros", "trente-huit mille", "Il manque encore 38 000 euros.", "Il lui manque encore 38 000 euros.", "38000 euros", "38 000 €"] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-14-t1",
+      "title": "L'annonce, et le brouillon de Nina",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "L'Atelier des langues, école de langues au centre de Besançon, recrute un professeur d'anglais en CDI, à partir du 1er septembre.", "en": "L'Atelier des langues, a language school in the centre of Besançon, is recruiting an English teacher on a permanent contract, from 1 September." },
+          { "x": "Missions : vous donnerez des cours à des adultes et à des adolescents, en petits groupes, le jour et le soir. Vous préparerez aussi des candidats aux examens d'anglais.", "en": "Tasks: you will teach adults and teenagers, in small groups, by day and in the evening. You will also prepare candidates for English exams." },
+          { "x": "Profil : anglais langue maternelle, bon niveau de français, une première expérience de l'enseignement.", "en": "Profile: English as your mother tongue, a good level of French, some first experience of teaching." },
+          { "x": "Contrat : CDI à temps partiel, vingt-quatre heures par semaine, période d'essai de deux mois.", "en": "Contract: permanent, part-time, twenty-four hours a week, two-month trial period." },
+          { "x": "Pour postuler : envoyez votre CV et une lettre de motivation par courriel avant le 10 février.", "en": "To apply: send your CV and a covering letter by email before 10 February." }
+        ],
+        [
+          { "x": "Objet : candidature au poste de professeur d'anglais", "en": "Re: application for the post of English teacher" }
+        ],
+        [
+          { "x": "Madame, Monsieur,", "en": "Dear Sir or Madam," },
+          { "x": "J'ai lu avec beaucoup d'intérêt l'annonce que vous avez publiée sur votre site, et je souhaite poser ma candidature au poste de professeur d'anglais.", "en": "I read with great interest the advert you published on your website, and I would like to apply for the post of English teacher." }
+        ],
+        [
+          { "x": "Je suis anglaise, de Leeds, et je vis à Besançon depuis un an et demi.", "en": "I'm English, from Leeds, and I've been living in Besançon for a year and a half." },
+          { "x": "L'année dernière, j'ai été assistante d'anglais dans un lycée de la ville. Les cours que j'ai donné à mes élèves m'ont appris à préparer une leçon claire et vivante.", "en": "Last year I was an English assistant at a lycée in the town. The lessons I gave my pupils taught me how to prepare a clear and lively lesson." },
+          { "x": "L'été dernier, j'ai guidé des visiteurs anglophones au musée du Temps, et depuis septembre, je donne des cours du soir à des adultes.", "en": "Last summer I guided English-speaking visitors at the musée du Temps, and since September I've been teaching evening classes to adults." },
+          { "x": "Avec eux, j'utilise les méthodes que j'ai découvert au lycée.", "en": "With them I use the methods I discovered at the lycée." }
+        ],
+        [
+          { "x": "Je suis rigoureuse, et je suis à l'aise avec les adultes comme avec les adolescents.", "en": "I'm thorough, and I'm comfortable with adults as well as with teenagers." },
+          { "x": "Je serais heureuse de vous rencontrer pour vous présenter les activités que j'ai organisé avec mes élèves.", "en": "I would be happy to meet you to present the activities I have organised with my students." },
+          { "x": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "en": "Yours faithfully," },
+          { "x": "Nina Walsh", "en": "Nina Walsh" }
+        ]
+      ],
+      "gloss": [
+        { "x": "à partir du 1er septembre", "en": "from 1 September" },
+        { "x": "la langue maternelle", "en": "the mother tongue" },
+        { "x": "l'enseignement (m)", "en": "teaching" },
+        { "x": "postuler", "en": "to apply (for a job)" },
+        { "x": "par courriel", "en": "by email" },
+        { "x": "poser sa candidature", "en": "to apply" },
+        { "x": "anglophone", "en": "English-speaking" },
+        { "x": "vivant / vivante", "en": "lively" }
+      ],
+      "questions": [
+        { "q": "Que cherche l'école ?", "en": "What is the school looking for?", "options": ["Un professeur de français en CDD", "Un professeur d'anglais en CDI", "Un guide pour l'été"], "optionsEn": ["A French teacher on a fixed-term contract", "An English teacher on a permanent contract", "A guide for the summer"], "answer": 1 },
+        { "q": "À qui le professeur donnera-t-il des cours ?", "en": "Who will the teacher teach?", "options": ["À des adultes et à des adolescents", "Seulement à des enfants", "Seulement à des étudiants"], "optionsEn": ["Adults and teenagers", "Only children", "Only students"], "answer": 0 },
+        { "q": "Combien d'heures par semaine le poste demande-t-il ?", "en": "How many hours a week is the job?", "options": ["Trente-cinq", "Douze", "Vingt-quatre"], "optionsEn": ["Thirty-five", "Twelve", "Twenty-four"], "answer": 2 },
+        { "q": "Qu'est-ce que Nina fait depuis septembre ?", "en": "What has Nina been doing since September?", "options": ["Elle guide des visiteurs au musée.", "Elle donne des cours du soir à des adultes.", "Elle est assistante dans un lycée."], "optionsEn": ["She guides visitors at the museum.", "She teaches evening classes to adults.", "She's an assistant at a lycée."], "answer": 1 },
+        { "q": "Le brouillon a trois fautes d'accord. Corrigez la première : « les cours que j'ai donné ».", "en": "The draft has three agreement mistakes. Correct the first: \"les cours que j'ai donné\".", "accept": ["donnés", "que j'ai donnés", "les cours que j'ai donnés", "Les cours que j'ai donnés"] },
+        { "q": "Corrigez la deuxième : « les méthodes que j'ai découvert ».", "en": "Correct the second: \"les méthodes que j'ai découvert\".", "accept": ["découvertes", "que j'ai découvertes", "les méthodes que j'ai découvertes", "Les méthodes que j'ai découvertes"] },
+        { "q": "Corrigez la troisième : « les activités que j'ai organisé ».", "en": "Correct the third: \"les activités que j'ai organisé\".", "accept": ["organisées", "que j'ai organisées", "les activités que j'ai organisées", "Les activités que j'ai organisées"] }
+      ]
+    },
+    {
+      "id": "b1-14-t2",
+      "title": "Entretien d'embauche : les cinq questions qui font peur",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Vous avez envoyé votre CV, et l'entreprise veut vous rencontrer. Bravo ! Mais maintenant, il faut que vous vous prépariez.", "en": "You've sent your CV, and the company wants to meet you. Well done! But now you need to prepare." },
+          { "x": "Voici les cinq questions qui font peur aux candidats, et comment y répondre.", "en": "Here are the five questions that frighten candidates, and how to answer them." }
+        ],
+        [
+          { "x": "1. « Parlez-moi de vous. » Ce n'est pas une invitation à raconter toute votre vie.", "en": "1. \"Tell me about yourself.\" It's not an invitation to tell your whole life story." },
+          { "x": "Le recruteur ne vous demande que deux minutes : vos études, votre expérience, et pourquoi vous êtes là.", "en": "The recruiter only asks you for two minutes: your studies, your experience, and why you're there." },
+          { "x": "Il vaut mieux que vous prépariez ces deux minutes à la maison, à voix haute.", "en": "It's better to prepare those two minutes at home, out loud." }
+        ],
+        [
+          { "x": "2. « Pourquoi voulez-vous travailler chez nous ? » Ici, il faut que vous connaissiez l'entreprise.", "en": "2. \"Why do you want to work for us?\" Here you need to know the company." },
+          { "x": "Lisez son site et les avis de ses clients. Une réponse comme « parce que c'est près de chez moi » n'a jamais convaincu personne.", "en": "Read its website and its customers' reviews. An answer like \"because it's near where I live\" has never convinced anyone." }
+        ],
+        [
+          { "x": "3. « Quel est votre point faible ? » Ne répondez pas « je suis trop perfectionniste » : les recruteurs l'ont entendu mille fois.", "en": "3. \"What is your weakness?\" Don't answer \"I'm too much of a perfectionist\": recruiters have heard it a thousand times." },
+          { "x": "Choisissez un vrai défaut, pas trop grave pour ce poste, et dites ce que vous faites pour le corriger.", "en": "Choose a real fault, not too serious for this job, and say what you are doing to correct it." }
+        ],
+        [
+          { "x": "4. « Pourquoi avez-vous quitté votre dernier poste ? » Ne critiquez jamais votre ancien employeur.", "en": "4. \"Why did you leave your last job?\" Never criticise your former employer." },
+          { "x": "Parlez plutôt de ce que vous cherchez : de nouvelles missions, plus de responsabilités, une autre ville.", "en": "Talk instead about what you are looking for: new tasks, more responsibility, another town." }
+        ],
+        [
+          { "x": "5. « Avez-vous des questions ? » Répondre « non », c'est une erreur.", "en": "5. \"Do you have any questions?\" Answering \"no\" is a mistake." },
+          { "x": "Posez deux ou trois questions sur les missions ou sur l'équipe. Pour le salaire, il vaut mieux attendre le deuxième entretien.", "en": "Ask two or three questions about the tasks or the team. As for the salary, it's better to wait for the second interview." }
+        ],
+        [
+          { "x": "Et les erreurs que les recruteurs voient le plus souvent ? Arriver en retard, ne rien savoir de l'annonce, et regarder son téléphone pendant l'entretien.", "en": "And the mistakes recruiters see most often? Arriving late, knowing nothing about the advert, and looking at your phone during the interview." },
+          { "x": "Une recruteuse de Lyon nous a dit : « Je ne pense pas qu'un bon CV suffise. Il faut qu'on ait envie de travailler avec vous. »", "en": "A recruiter from Lyon told us: \"I don't think a good CV is enough. People have to want to work with you.\"" }
+        ]
+      ],
+      "gloss": [
+        { "x": "faire peur à", "en": "to frighten" },
+        { "x": "à voix haute", "en": "out loud" },
+        { "x": "chez nous", "en": "here: in our company" },
+        { "x": "un avis", "en": "here: a review" },
+        { "x": "perfectionniste", "en": "perfectionist" },
+        { "x": "critiquer", "en": "to criticise" },
+        { "x": "une responsabilité", "en": "a responsibility" }
+      ],
+      "questions": [
+        { "q": "Combien de temps faut-il parler quand on vous dit « Parlez-moi de vous » ?", "en": "How long should you talk when you're told \"Tell me about yourself\"?", "options": ["Environ deux minutes", "Dix minutes", "Le temps de raconter toute sa vie"], "optionsEn": ["About two minutes", "Ten minutes", "Long enough to tell your whole life"], "answer": 0 },
+        { "q": "Qu'est-ce qu'il faut faire avant l'entretien, selon l'article ?", "en": "What should you do before the interview, according to the article?", "options": ["Appeler le recruteur", "Lire le site de l'entreprise et les avis de ses clients", "Acheter de nouveaux vêtements"], "optionsEn": ["Phone the recruiter", "Read the company's website and its customers' reviews", "Buy new clothes"], "answer": 1 },
+        { "q": "Pourquoi ne faut-il pas répondre « je suis trop perfectionniste » ?", "en": "Why shouldn't you answer \"I'm too much of a perfectionist\"?", "options": ["Parce que c'est un défaut grave", "Parce que c'est trop long", "Parce que les recruteurs l'ont entendu trop souvent"], "optionsEn": ["Because it's a serious fault", "Because it's too long", "Because recruiters have heard it too often"], "answer": 2 },
+        { "q": "Que faut-il dire de son ancien employeur ?", "en": "What should you say about your former employer?", "options": ["Rien de mal", "Pourquoi il était difficile", "Combien il vous payait"], "optionsEn": ["Nothing bad", "Why he was difficult", "How much he paid you"], "answer": 0 },
+        { "q": "Quand est-il préférable de parler du salaire ?", "en": "When is it better to talk about the salary?", "options": ["Au début du premier entretien", "Dans la lettre de motivation", "Au deuxième entretien"], "optionsEn": ["At the start of the first interview", "In the covering letter", "At the second interview"], "answer": 2 },
+        { "q": "Quelle erreur l'article ne cite pas ?", "en": "Which mistake does the article not mention?", "options": ["Arriver en retard", "Parler trop fort", "Regarder son téléphone"], "optionsEn": ["Arriving late", "Talking too loudly", "Looking at your phone"], "answer": 1 },
+        { "q": "Selon la recruteuse de Lyon, qu'est-ce qui ne suffit pas ?", "en": "According to the recruiter from Lyon, what is not enough?", "accept": ["un bon CV", "Un bon CV.", "un bon CV ne suffit pas", "Un bon CV ne suffit pas.", "le CV"] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-14-h1",
+      "title": "Un entretien chez un fabricant de vélos",
+      "band": "B1",
+      "kind": "interview",
+      "speakersNote": "Madame Delorme, who is hiring for a small bicycle maker in the Doubs, and Thomas, a candidate.",
+      "paras": [
+        [
+          { "x": "Bonjour, monsieur Leroy. Asseyez-vous, je vous en prie.", "en": "Hello, Mr Leroy. Please sit down.", "s": "Madame Delorme" },
+          { "x": "Merci, madame.", "en": "Thank you.", "s": "Thomas" },
+          { "x": "Vous postulez au poste d'assistant commercial. Alors, parlez-moi un peu de vous.", "en": "You're applying for the post of sales assistant. So, tell me a little about yourself.", "s": "Madame Delorme" },
+          { "x": "J'ai vingt-six ans. Après le bac, j'ai fait deux ans d'études de commerce à Dijon.", "en": "I'm twenty-six. After the baccalauréat I did two years of business studies in Dijon.", "s": "Thomas" },
+          { "x": "Ensuite, j'ai travaillé trois ans dans un magasin de vélos, à Lyon. Je m'occupais des clients étrangers.", "en": "Then I worked for three years in a bike shop in Lyon. I looked after the foreign customers.", "s": "Thomas" }
+        ],
+        [
+          { "x": "Je vois sur votre CV que vous parlez allemand et italien. Ces langues, où les avez-vous apprises ?", "en": "I see on your CV that you speak German and Italian. Where did you learn those languages?", "s": "Madame Delorme" },
+          { "x": "L'allemand, je l'ai appris à l'école, et l'italien avec ma grand-mère, qui est de Turin.", "en": "German I learnt at school, and Italian with my grandmother, who is from Turin.", "s": "Thomas" },
+          { "x": "Et je les ai beaucoup parlées au travail : la moitié de nos clients venaient de Suisse ou d'Italie.", "en": "And I spoke them a lot at work: half our customers came from Switzerland or Italy.", "s": "Thomas" },
+          { "x": "Pourquoi avez-vous quitté Lyon ?", "en": "Why did you leave Lyon?", "s": "Madame Delorme" },
+          { "x": "Ma compagne a trouvé un poste à l'hôpital de Besançon. C'est une décision que nous avons prise ensemble, et je ne la regrette pas.", "en": "My partner found a job at the hospital in Besançon. It's a decision we took together, and I don't regret it.", "s": "Thomas" },
+          { "x": "Et pourquoi notre entreprise ?", "en": "And why our company?", "s": "Madame Delorme" },
+          { "x": "Parce que vous fabriquez vos vélos ici, dans le Doubs, et que je les connais bien : j'en ai vendu des centaines !", "en": "Because you make your bikes here, in the Doubs, and I know them well: I've sold hundreds of them!", "s": "Thomas" }
+        ],
+        [
+          { "x": "Quel est votre point fort ?", "en": "What is your strength?", "s": "Madame Delorme" },
+          { "x": "Je suis polyvalent. L'année dernière, mon chef est tombé malade juste avant le salon du vélo, et j'ai tout organisé seul.", "en": "I'm versatile. Last year my boss fell ill just before the cycle fair, and I organised everything on my own.", "s": "Thomas" },
+          { "x": "Les ventes que nous avons faites ce week-end-là ont battu tous nos records.", "en": "The sales we made that weekend beat all our records.", "s": "Thomas" },
+          { "x": "Et votre point faible ?", "en": "And your weakness?", "s": "Madame Delorme" },
+          { "x": "Je parle trop vite quand je suis nerveux. Comme maintenant, peut-être.", "en": "I talk too fast when I'm nervous. Like now, perhaps.", "s": "Thomas" },
+          { "x": "Ça va, je vous suis très bien. Vous avez des questions ?", "en": "It's fine, I'm following you very well. Do you have any questions?", "s": "Madame Delorme" }
+        ],
+        [
+          { "x": "Oui. Quelles seraient mes missions, exactement ?", "en": "Yes. What would my tasks be, exactly?", "s": "Thomas" },
+          { "x": "Vous vous occuperiez des clients suisses et allemands, et vous prépareriez les salons, avec une équipe de cinq personnes.", "en": "You would look after the Swiss and German customers, and you would prepare the trade fairs, with a team of five people.", "s": "Madame Delorme" },
+          { "x": "C'est un CDI ?", "en": "Is it a permanent contract?", "s": "Thomas" },
+          { "x": "Oui, avec une période d'essai de trois mois. Le poste commence le 1er avril.", "en": "Yes, with a three-month trial period. The job starts on 1 April.", "s": "Madame Delorme" },
+          { "x": "Très bien. Les documents que vous m'avez demandés, je les ai apportés.", "en": "Very good. I've brought the documents you asked me for.", "s": "Thomas" },
+          { "x": "Parfait. Nous avons vu huit candidats, et nous prendrons notre décision vendredi. Je vous appellerai lundi au plus tard.", "en": "Perfect. We've seen eight candidates, and we'll make our decision on Friday. I'll call you on Monday at the latest.", "s": "Madame Delorme" }
+        ]
+      ],
+      "gloss": [
+        { "x": "un assistant commercial", "en": "a sales assistant (in an office)" },
+        { "x": "les études de commerce (f)", "en": "business studies" },
+        { "x": "étranger / étrangère", "en": "foreign" },
+        { "x": "la moitié de", "en": "half of" },
+        { "x": "un salon", "en": "here: a trade fair" },
+        { "x": "battre un record", "en": "to beat a record" },
+        { "x": "nerveux / nerveuse", "en": "nervous" },
+        { "x": "au plus tard", "en": "at the latest" }
+      ],
+      "questions": [
+        { "q": "Où Thomas a-t-il appris l'italien ?", "en": "Where did Thomas learn Italian?", "options": ["À l'école", "Avec sa grand-mère", "Au travail, à Lyon"], "optionsEn": ["At school", "With his grandmother", "At work, in Lyon"], "answer": 1 },
+        { "q": "Pourquoi Thomas est-il venu à Besançon ?", "en": "Why did Thomas come to Besançon?", "options": ["Sa compagne y a trouvé un poste.", "Il a perdu son travail à Lyon.", "Sa grand-mère habite là."], "optionsEn": ["His partner found a job there.", "He lost his job in Lyon.", "His grandmother lives there."], "answer": 0 },
+        { "q": "Pourquoi Thomas connaît-il bien les vélos de l'entreprise ?", "en": "Why does Thomas know the company's bikes well?", "options": ["Il en a réparé à Dijon.", "Son père en fabrique.", "Il en a vendu beaucoup."], "optionsEn": ["He repaired some in Dijon.", "His father makes them.", "He sold a lot of them."], "answer": 2 },
+        { "q": "Qu'a fait Thomas quand son chef est tombé malade ?", "en": "What did Thomas do when his boss fell ill?", "options": ["Il a annulé le salon.", "Il a organisé le salon tout seul.", "Il a cherché un autre poste."], "optionsEn": ["He cancelled the fair.", "He organised the fair all on his own.", "He looked for another job."], "answer": 1 },
+        { "q": "Comment est Thomas pendant l'entretien, à votre avis ?", "en": "What is Thomas like during the interview, in your opinion?", "options": ["Un peu nerveux", "Très fatigué", "En colère"], "optionsEn": ["A little nervous", "Very tired", "Angry"], "answer": 0 },
+        { "q": "De quels clients Thomas s'occuperait-il ?", "en": "Which customers would Thomas look after?", "options": ["Des clients italiens", "Des clients de Besançon", "Des clients suisses et allemands"], "optionsEn": ["Italian customers", "Customers from Besançon", "Swiss and German customers"], "answer": 2 },
+        { "q": "Combien de temps dure la période d'essai ?", "en": "How long is the trial period?", "options": ["Deux mois", "Trois mois", "Six mois"], "optionsEn": ["Two months", "Three months", "Six months"], "answer": 1 },
+        { "q": "Quand Madame Delorme va-t-elle appeler Thomas ?", "en": "When will Madame Delorme phone Thomas?", "accept": ["lundi", "lundi au plus tard", "Lundi.", "Lundi au plus tard.", "au plus tard lundi", "Elle va l'appeler lundi.", "Elle l'appellera lundi."] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-14-d1",
+      "title": "The bank and the interview",
+      "lines": [
+        { "x": "Claire a préparé sa présentation pendant deux semaines.", "en": "Claire prepared her presentation for two weeks." },
+        { "x": "Les graphiques que Nina a faits étaient très clairs.", "en": "The charts Nina made were very clear." },
+        { "x": "Elle avait appris ses notes par cœur, mais elle les a posées.", "en": "She had learnt her notes by heart, but she put them down." },
+        { "x": "Le directeur lui a posé une question sur les chiffres.", "en": "The manager asked her a question about the figures." },
+        { "x": "Les ventes avaient baissé de huit pour cent l'année précédente.", "en": "Sales had fallen by eight per cent the year before." },
+        { "x": "La pétition ? Six cents personnes l'ont signée en une semaine.", "en": "The petition? Six hundred people signed it in a week." },
+        { "x": "Le vendredi suivant, la lettre de la banque est arrivée.", "en": "The following Friday, the bank's letter arrived." },
+        { "x": "Quelles questions t'ont-elles posées, Nina ?", "en": "What questions did they ask you, Nina?" },
+        { "x": "Elles m'ont demandé quelles langues j'avais apprises.", "en": "They asked me which languages I had learnt." },
+        { "x": "Des lettres de motivation ? J'en ai écrit trois cette semaine.", "en": "Covering letters? I've written three this week." },
+        { "x": "J'ai téléphoné à ma mère, et je lui ai annoncé la nouvelle.", "en": "I phoned my mother and told her the news." },
+        { "x": "Le point suivant de l'ordre du jour est le coin café.", "en": "The next point on the agenda is the café corner." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-14-tr1",
+      "title": "Claire's minutes",
+      "intro": "Claire writes the minutes of her meeting at the bank. The branch manager: le directeur de l'agence. Half: la moitié. A step: une étape.",
+      "lines": [
+        { "en": "Meeting of 12 February at the bank.", "x": "Réunion du 12 février à la banque.", "alts": ["Réunion du 12 février, à la banque.", "Rendez-vous du 12 février à la banque."] },
+        { "en": "Present: Madame Perrin, the branch manager and Claire Marchand.", "x": "Présents : Madame Perrin, le directeur de l'agence et Claire Marchand.", "alts": ["Personnes présentes : Madame Perrin, le directeur de l'agence et Claire Marchand.", "Présents : Mme Perrin, le directeur de l'agence et Claire Marchand."] },
+        { "en": "I presented the sales of the last three years, the reading club and the petition.", "x": "J'ai présenté les ventes des trois dernières années, le club de lecture et la pétition.", "alts": ["J'ai présenté les ventes des trois dernières années, le club de lecture, et la pétition."] },
+        { "en": "The manager asked a question about the previous year's figures.", "x": "Le directeur a posé une question sur les chiffres de l'année précédente.", "alts": ["Le directeur de l'agence a posé une question sur les chiffres de l'année précédente.", "Le directeur a posé une question sur les chiffres de l'an dernier."] },
+        { "en": "The bank will lend 60,000 euros if the other half is in the account on 31 March.", "x": "La banque prêtera 60 000 euros si l'autre moitié est sur le compte le 31 mars.", "alts": ["La banque prêtera 60 000 € si l'autre moitié est sur le compte le 31 mars.", "La banque prêtera soixante mille euros si l'autre moitié est sur le compte le 31 mars.", "La banque va prêter 60 000 euros si l'autre moitié est sur le compte le 31 mars.", "La banque prêtera 60 000 euros si l'autre moitié est sur le compte au 31 mars."] },
+        { "en": "Next steps: send the budget by 1 March and count the shares every week.", "x": "Prochaines étapes : envoyer le budget d'ici le 1er mars et compter les parts chaque semaine.", "alts": ["Prochaines étapes : envoyer le budget avant le 1er mars et compter les parts chaque semaine.", "Prochaines étapes : envoyer le budget d'ici le 1er mars et compter les parts toutes les semaines.", "Prochaines étapes : envoyer le budget avant le 1er mars et compter les parts toutes les semaines."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-14-b1",
+      "title": "From a covering letter",
+      "sents": [
+        { "x": "J'ai fait des études de tourisme à Grenoble, puis j'ai poursuivi ma formation en Espagne.", "en": "I studied tourism in Grenoble, then I continued my training in Spain." },
+        { "x": "J'ai travaillé quatre ans comme guide dans une agence de voyages.", "en": "I worked as a guide in a travel agency for four years." },
+        { "x": "Les langues que j'ai apprises, je les parle tous les jours.", "en": "I speak the languages I've learnt every day." },
+        { "x": "J'ai aussi formé les nouveaux guides que l'agence a engagés.", "en": "I also trained the new guides the agency hired." },
+        { "x": "Les visites que j'ai organisées ont toujours eu beaucoup de succès.", "en": "The tours I organised were always very successful." },
+        { "x": "Je souhaite rejoindre votre équipe parce que j'aime travailler avec des gens de tous les pays.", "en": "I would like to join your team because I like working with people from every country." },
+        { "x": "Je serais heureuse de vous rencontrer.", "en": "I would be happy to meet you." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-14-s1",
+      "title": "A job interview",
+      "brief": "You have an interview for a job in a travel agency. Say vous.",
+      "turns": [
+        {
+          "npc": "Bonjour, entrez. Asseyez-vous, je vous en prie.",
+          "npcEn": "Hello, come in. Please sit down.",
+          "intent": "Say hello, thank her, and say you're glad to be here.",
+          "accept": ["Bonjour, madame. Merci. Je suis très content d'être ici.", "Bonjour, merci beaucoup. Je suis heureuse d'être là.", "Bonjour, madame, merci ! Je suis contente d'être ici."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "thank her: merci" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:content|contente|heureux|heureuse|ravi|ravie)(?![\\p{L}\\d])", "flags": "iu", "label": "say you're glad: je suis content(e) d'être ici" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Alors, parlez-moi de vous.",
+          "npcEn": "So, tell me about yourself.",
+          "intent": "Say what you studied and where, and what you do now.",
+          "accept": ["J'ai fait des études de tourisme à Lyon. Maintenant, je travaille dans un hôtel.", "J'ai étudié les langues à Leeds, et aujourd'hui, je suis serveur dans un restaurant.", "J'ai fait des études d'histoire à Manchester, et maintenant, je travaille comme guide."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:[ée]tudes|[ée]tudi[ée]e?|dipl[ôo]m[ée]e?|formation)(?![\\p{L}\\d])", "flags": "iu", "label": "your studies: j'ai fait des études de ..." },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:travaille|suis|occupe)(?![\\p{L}\\d])", "flags": "iu", "label": "what you do now: je travaille ..." },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Je vois sur votre CV que vous n'avez pas travaillé pendant un an. Pourquoi ?",
+          "npcEn": "I see on your CV that you didn't work for a year. Why?",
+          "intent": "Say your mother was ill and you looked after her.",
+          "accept": ["Ma mère était malade, et je me suis occupé d'elle.", "Ma mère était très malade, alors je me suis occupée d'elle pendant un an.", "Parce que ma mère était malade : je me suis occupé d'elle."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])m[èe]re(?![\\p{L}\\d])", "flags": "iu", "label": "your mother" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])malade(?![\\p{L}\\d])", "flags": "iu", "label": "she was ill: malade" },
+            { "type": "regex", "pattern": "occup[ée]e?|soign[ée]e?|aid[ée]e?", "flags": "iu", "label": "you looked after her: je me suis occupé(e) d'elle" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Je comprends. Quel est votre point faible ?",
+          "npcEn": "I understand. What is your weakness?",
+          "intent": "Say you're sometimes too careful, but you're learning to work faster.",
+          "accept": ["Je suis parfois trop rigoureux, mais j'apprends à travailler plus vite.", "Je suis quelquefois trop rigoureuse. Mais j'apprends à aller plus vite.", "Parfois, je suis trop rigoureux, mais maintenant, j'apprends à travailler plus vite."],
+          "require": [
+            { "type": "regex", "pattern": "rigoureu(?:x|se)|perfectionniste|s[ée]rieu(?:x|se)|lent|lente", "flags": "iu", "label": "too careful: trop rigoureux / rigoureuse" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])trop(?![\\p{L}\\d])", "flags": "iu", "label": "too: trop" },
+            { "type": "regex", "pattern": "plus vite|plus rapidement", "flags": "iu", "label": "faster: plus vite" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Et votre point fort ?",
+          "npcEn": "And your strength?",
+          "intent": "Say you're versatile: in your last job you organised trips and trained new colleagues.",
+          "accept": ["Je suis polyvalent : dans mon dernier poste, j'ai organisé des voyages et j'ai formé les nouveaux collègues.", "Je suis polyvalente. J'ai organisé des voyages, et j'ai formé de nouveaux collègues.", "Je suis polyvalent. Dans mon dernier travail, j'ai organisé des voyages et formé les nouveaux collègues."],
+          "require": [
+            { "type": "regex", "pattern": "polyvalente?", "flags": "iu", "label": "versatile: polyvalent(e)" },
+            { "type": "regex", "pattern": "organis[ée]", "flags": "iu", "label": "you organised trips" },
+            { "type": "regex", "pattern": "form[ée]", "flags": "iu", "label": "you trained colleagues: j'ai formé" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Très bien. Avez-vous des questions ?",
+          "npcEn": "Very good. Do you have any questions?",
+          "intent": "Say yes, and ask what your tasks would be.",
+          "accept": ["Oui. Quelles seraient mes missions ?", "Oui, quelles seraient mes missions, exactement ?", "Oui, j'ai une question : quelles seraient mes missions ?"],
+          "require": [
+            { "type": "regex", "pattern": "missions?|t[âa]ches?", "flags": "iu", "label": "your tasks: mes missions" },
+            { "type": "question", "label": "ask a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Vous vous occuperiez des groupes anglais, et vous travailleriez avec une équipe de six personnes.",
+          "npcEn": "You would look after the English groups, and you would work with a team of six people.",
+          "intent": "Ask whether there is a trial period, and when the job starts.",
+          "accept": ["Y a-t-il une période d'essai ? Et quand le poste commence-t-il ?", "Est-ce qu'il y a une période d'essai ? Et le poste commence quand ?", "Il y a une période d'essai ? Quand est-ce que le poste commence ?"],
+          "require": [
+            { "type": "regex", "pattern": "p[ée]riode d['’]essai", "flags": "iu", "label": "a trial period: une période d'essai" },
+            { "type": "regex", "pattern": "commence|d[ée]but|quand|quelle date", "flags": "iu", "label": "when it starts" },
+            { "type": "question", "label": "ask" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Il y a une période d'essai de deux mois, et le poste commence le 1er mai. Nous vous appellerons la semaine prochaine.",
+          "npcEn": "There's a two-month trial period, and the job starts on 1 May. We'll call you next week.",
+          "intent": "Thank her and say goodbye.",
+          "accept": ["Merci beaucoup, madame. Au revoir !", "Je vous remercie. Au revoir, et bonne journée !", "Merci, et à la semaine prochaine. Au revoir !"],
+          "require": [
+            { "type": "regex", "pattern": "merci|remercie", "flags": "iu", "label": "thank her" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:au[^\\p{L}\\d]+revoir|bonne[^\\p{L}\\d]+(?:journ[eé]e|soir[eé]e|fin[^\\p{L}\\d]+de[^\\p{L}\\d]+journ[eé]e))(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-14-k1",
+      "title": "Work and studies",
+      "brief": "The DELF B1 guided interview: your work and studies. Say two or three sentences each time, six to eight for the two minute talk and ten to twelve for the document.",
+      "prompts": [
+        {
+          "x": "Bonjour. Parlez-moi de vous : vos études, votre travail, les langues que vous parlez.",
+          "en": "Hello. Tell me about yourself: your studies, your work, the languages you speak.",
+          "s": "Karim",
+          "hints": ["J'ai fait des études de ...", "Je travaille comme ... depuis ...", "Je parle ..., et j'apprends le français."],
+          "model": [
+            { "x": "J'ai fait des études d'économie à Bristol.", "en": "I studied economics in Bristol." },
+            { "x": "Depuis six ans, je travaille comme comptable dans une petite entreprise.", "en": "For six years I've worked as an accountant in a small company." },
+            { "x": "Je parle anglais et un peu d'espagnol, et j'apprends le français parce que nous avons des clients à Lyon.", "en": "I speak English and a little Spanish, and I'm learning French because we have customers in Lyon." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que vous avez appris dans votre travail ou vos études, et dont vous êtes fier ou fière ?",
+          "en": "What have you learnt in your work or your studies that you're proud of?",
+          "s": "Claire",
+          "hints": ["Je suis fier / fière de ...", "Les ... que j'ai ..., ce sont ..."],
+          "model": [
+            { "x": "J'ai appris à parler devant un groupe, et j'en suis fière.", "en": "I've learnt to speak in front of a group, and I'm proud of it." },
+            { "x": "Au début, j'avais très peur, mais les présentations que j'ai faites l'année dernière se sont très bien passées.", "en": "At first I was very frightened, but the presentations I gave last year went very well." }
+          ]
+        },
+        {
+          "x": "Racontez un entretien d'embauche ou un examen dont vous vous souvenez : comment vous l'avez préparé, ce qu'on vous a demandé, comment ça s'est passé. Parlez pendant deux minutes.",
+          "en": "Tell about a job interview or an exam you remember: how you prepared for it, what you were asked, how it went. Speak for two minutes.",
+          "s": "Karim",
+          "hints": ["Je me suis préparé(e) en ...", "On m'a demandé ...", "Les questions qu'on m'a posées ...", "Finalement, ..."],
+          "model": [
+            { "x": "Je me souviens bien de mon premier entretien, il y a dix ans, dans une banque de Londres.", "en": "I remember my first interview well, ten years ago, in a bank in London." },
+            { "x": "Je m'étais préparé pendant une semaine, et j'avais appris mes réponses par cœur.", "en": "I had prepared for a week, and I had learnt my answers by heart." },
+            { "x": "Le matin, j'ai mis la cravate que mon père m'avait offerte.", "en": "In the morning I put on the tie my father had given me." },
+            { "x": "Il y avait trois personnes dans la salle, et elles ne souriaient pas.", "en": "There were three people in the room, and they weren't smiling." },
+            { "x": "Les questions qu'elles m'ont posées n'étaient pas celles que j'avais préparées.", "en": "The questions they asked me weren't the ones I had prepared." },
+            { "x": "Alors j'ai oublié mes notes, et j'ai parlé simplement de ce que j'aimais.", "en": "So I forgot my notes and talked simply about what I liked." },
+            { "x": "Deux jours plus tard, ils m'ont appelé : le poste était à moi.", "en": "Two days later they phoned me: the job was mine." }
+          ]
+        },
+        {
+          "x": "Lisez ce document : « La semaine de quatre jours : bientôt la norme ? Plusieurs entreprises françaises testent la semaine de quatre jours. Les salariés sont plus contents, mais certains patrons sont inquiets. » Qu'en pensez-vous ?",
+          "en": "Read this document: \"The four-day week: soon the norm? Several French companies are testing the four-day week. Employees are happier, but some bosses are worried.\" What do you think?",
+          "s": "Claire",
+          "hints": ["Ce document parle de ...", "Je pense que ... / Je ne pense pas que ...", "D'abord, ... Ensuite, ...", "Par exemple, ...", "Pour conclure, je dirais que ..."],
+          "model": [
+            { "x": "Ce document parle de la semaine de quatre jours, que plusieurs entreprises françaises testent en ce moment.", "en": "This document is about the four-day week, which several French companies are testing at the moment." },
+            { "x": "Les salariés sont contents, mais certains patrons ont peur que le travail ne soit pas fait.", "en": "Employees are happy, but some bosses are afraid the work won't get done." },
+            { "x": "Personnellement, je pense que c'est une bonne idée.", "en": "Personally, I think it's a good idea." },
+            { "x": "D'abord, des salariés moins fatigués font moins d'erreurs.", "en": "First, employees who are less tired make fewer mistakes." },
+            { "x": "Ensuite, ils ont plus de temps pour leur famille, pour le sport ou pour apprendre une langue.", "en": "Then they have more time for their family, for sport or for learning a language." },
+            { "x": "Par exemple, ma sœur travaille quatre jours par semaine depuis un an, et elle dit qu'elle est plus efficace.", "en": "For example, my sister has worked four days a week for a year, and she says she's more efficient." },
+            { "x": "Mais je ne pense pas que ce soit possible partout.", "en": "But I don't think it's possible everywhere." },
+            { "x": "Dans un hôpital ou dans un petit magasin, il faut que quelqu'un soit là tous les jours.", "en": "In a hospital or a small shop, someone has to be there every day." },
+            { "x": "Il faudrait donc engager plus de personnel, et ça coûte cher.", "en": "So you would have to hire more staff, and that's expensive." },
+            { "x": "Je comprends aussi que certains patrons soient inquiets pour leurs petites entreprises.", "en": "I also understand that some bosses are worried about their small businesses." },
+            { "x": "Pour conclure, je dirais que la semaine de quatre jours est une bonne chose, mais pas pour tous les métiers.", "en": "To conclude, I would say that the four-day week is a good thing, but not for every job." }
+          ]
+        },
+        {
+          "x": "Présentez un projet que vous avez organisé, en trois parties.",
+          "en": "Present a project you have organised, in three parts.",
+          "s": "Karim",
+          "hints": ["Je vais vous présenter ...", "Dans un premier temps, ...", "Dans un deuxième temps, ...", "Enfin, ...", "Pour résumer, ..."],
+          "model": [
+            { "x": "Je vais vous présenter la fête de quartier que j'ai organisée l'été dernier.", "en": "I'm going to present the street party I organised last summer." },
+            { "x": "Dans un premier temps, j'ai écrit aux voisins, et quarante familles ont répondu.", "en": "First, I wrote to the neighbours, and forty families answered." },
+            { "x": "Dans un deuxième temps, nous avons préparé les tables et la musique.", "en": "Second, we got the tables and the music ready." },
+            { "x": "Enfin, la fête a eu lieu le 21 juin, et le nombre de participants a doublé par rapport à l'année précédente.", "en": "Lastly, the party took place on 21 June, and the number of people who came doubled compared with the year before." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que vous demanderiez à un employeur avant d'accepter un poste ?",
+          "en": "What would you ask an employer before accepting a job?",
+          "s": "Claire",
+          "hints": ["Je demanderais ...", "Quelles seraient mes missions ?", "Y a-t-il une période d'essai ?"],
+          "model": [
+            { "x": "Je demanderais d'abord quelles seraient mes missions, exactement.", "en": "First I would ask what my tasks would be, exactly." },
+            { "x": "Ensuite, je voudrais savoir si c'est un CDI ou un CDD, et s'il y a une période d'essai.", "en": "Then I'd like to know whether it's a permanent or a fixed-term contract, and whether there's a trial period." },
+            { "x": "Et je demanderais à rencontrer l'équipe.", "en": "And I would ask to meet the team." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-14-w1",
+      "title": "A covering letter",
+      "prompt": "Answer the advert of L'Atelier des langues in text 1, or a real advert for a job you would like. Write a covering letter: who you are, the studies you have followed, the experience you have had, the skills you have learnt, and why this post. Use the formal frame. 180 to 220 words.",
+      "minWords": 180,
+      "maxWords": 240,
+      "plan": ["Objet, then Madame, Monsieur,", "Why you are writing: the advert, the post.", "Who you are, and the studies you have followed.", "Your experience and the skills you have learnt: les ... que j'ai ...", "Why this post, and a request for a meeting.", "The closing formula. Then reread for agreement: helper, object before, en, lui."],
+      "checks": [
+        { "label": "At least 180 words", "type": "minWords", "n": 180 },
+        { "label": "Madame, Monsieur", "type": "regex", "pattern": "madame|monsieur", "flags": "i" },
+        { "label": "The post you want: poste, candidature", "type": "regex", "pattern": "poste|candidature|postuler", "flags": "i" },
+        { "label": "An agreed participle: les langues que j'ai apprises", "type": "regex", "pattern": "(?<!\\p{L})(?:que|qu['’]|l['’]|les)\\s*(?:\\p{L}+\\s+){0,2}?(?:j['’])?(?:ai|as|a|avons|avez|ont|avais|avait|avions|aviez|avaient)\\s+\\p{L}+(?:ée|ées|és|ise|ises|ite|ites|erte|ertes|ue|ues|us|ie|ies)(?!\\p{L})", "flags": "iu" },
+        { "label": "A closing formula: veuillez agréer, je vous prie d'agréer", "type": "regex", "pattern": "agr[ée]er|salutations", "flags": "i" }
+      ],
+      "model": "Objet : candidature au poste de professeur d'anglais. Madame, Monsieur, J'ai lu avec intérêt l'annonce que vous avez publiée sur votre site, et je souhaite poser ma candidature au poste de professeur d'anglais. J'ai trente-quatre ans, et je suis écossais. Après des études de littérature à Édimbourg, j'ai poursuivi ma formation à Paris, où j'ai obtenu un diplôme d'enseignement de l'anglais. Pendant cinq ans, j'ai donné des cours dans une école de langues à Lille, à des adultes et à des adolescents. Les cours que j'ai préparés pour les examens ont donné de très bons résultats : l'année dernière, tous mes élèves ont réussi. J'ai aussi organisé des soirées de conversation, que les étudiants ont beaucoup aimées. Je suis rigoureux, patient et à l'aise avec les groupes. Ma compagne vient de trouver un poste à Besançon, et nous nous installerons dans la ville en juillet. Votre école m'intéresse parce que vous travaillez en petits groupes, et je pense que c'est la meilleure façon d'apprendre une langue. Je serais heureux de vous rencontrer pour vous présenter mon travail. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. Andrew Ross"
+    },
+    {
+      "id": "b1-14-w2",
+      "title": "Minutes of a meeting",
+      "prompt": "Write the minutes of a meeting of your club or association (real or invented): who was there, the points on the agenda, what was decided, what had been done the month before, and the next steps with their dates. 160 to 200 words.",
+      "minWords": 160,
+      "maxWords": 220,
+      "plan": ["The title: the meeting, the date, the place.", "Who was there (présents), who was missing (absents).", "Each point of the agenda: what was said and decided.", "What had been done the month before: the pluperfect, or le mois précédent.", "The next steps and their dates: d'ici le ..., la semaine suivante.", "Reread the agreements: les décisions que nous avons prises."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "Who was there: présents", "type": "regex", "pattern": "pr[ée]sents?|pr[ée]sentes?|absents?", "flags": "i" },
+        { "label": "The agenda or the points: ordre du jour, point", "type": "regex", "pattern": "ordre du jour|point", "flags": "i" },
+        { "label": "What was decided", "type": "regex", "pattern": "d[ée]cid[ée]|d[ée]cision", "flags": "i" },
+        { "label": "The next steps: prochaine, suivant, d'ici", "type": "regex", "pattern": "prochaine?s?|suivante?s?|d['’]ici", "flags": "i" }
+      ],
+      "model": "Compte rendu de la réunion du club de randonnée, le 3 mars, à la salle des fêtes. Présents : quatorze membres. Absents : trois membres, qui s'étaient excusés. Premier point de l'ordre du jour : le budget. La présidente a présenté les chiffres de l'année. Les cotisations sont restées stables, mais le prix du car a augmenté de 10 %. Le mois précédent, le bureau avait demandé trois devis, et les membres ont choisi le moins cher. Deuxième point : les sorties du printemps. Nous avons décidé d'organiser quatre sorties, dont une de deux jours dans le Jura. Les dates que nous avons choisies sont le 12 avril, le 3 mai, le 24 mai et les 14 et 15 juin. Dernier point : le site du club. Les photos que Marc a mises en ligne ont eu beaucoup de succès, et le nombre de visiteurs a doublé. Prochaines étapes : envoyer le programme aux membres d'ici le 15 mars, et réserver le car avant la fin du mois. La réunion suivante aura lieu le 7 avril."
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "La lettre ? Je l'ai ___ à Claire.", "options": ["donnée", "donné", "donnés"], "answer": 0, "why": "L' = la lettre, feminine, before avoir: donnée.", "lesson": "b1-14-l1" },
+    { "kind": "choose", "q": "Des pommes ? J'en ai ___ un kilo.", "options": ["achetées", "acheté", "achetés"], "answer": 1, "why": "En: no agreement.", "lesson": "b1-14-l1" },
+    { "kind": "choose", "q": "What did he paint?", "x": "Il l'a peinte en bleu.", "options": ["Le mur", "Les volets", "La porte"], "answer": 2, "why": "Peinte is feminine singular: la porte.", "lesson": "b1-14-l1" },
+    { "kind": "gap", "q": "Quelles chansons avez-vous ___ ? (chanter)", "x": "chantées", "en": "Which songs did you sing?", "why": "Quelles chansons before the verb: chantées.", "lesson": "b1-14-l1" },
+    { "kind": "gap", "q": "Mes parents ? Je leur ai ___ une carte. (envoyer)", "x": "envoyé", "en": "My parents? I sent them a card.", "why": "Leur = to them: no agreement.", "lesson": "b1-14-l1" },
+    { "kind": "type", "en": "The house we bought is old.", "x": "La maison que nous avons achetée est vieille.", "alts": ["La maison qu'on a achetée est vieille.", "La maison que nous avons achetée est ancienne.", "La maison qu'on a achetée est ancienne."], "why": "Que = la maison: achetée.", "lesson": "b1-14-l1" },
+    { "kind": "fix", "bad": "Les tartes que ma mère a fait sont délicieuses.", "x": "Les tartes que ma mère a faites sont délicieuses.", "en": "The tarts my mother made are delicious.", "why": "Que = les tartes, feminine plural: faites.", "lesson": "b1-14-l1" },
+    { "kind": "fix", "bad": "Elle nous a téléphonés dimanche.", "x": "Elle nous a téléphoné dimanche.", "en": "She phoned us on Sunday.", "why": "Téléphoner à: nous = to us, no agreement.", "lesson": "b1-14-l1" },
+    { "kind": "choose", "q": "What is she offered?", "x": "On vous propose un CDD de six mois.", "options": ["A six-month fixed-term contract", "A permanent contract after six months", "A six-month trial period"], "answer": 0, "why": "Un CDD = a fixed-term contract.", "lesson": "b1-14-l2" },
+    { "kind": "choose", "q": "A friend comes into your kitchen. You want her to sit down. What do you say?", "options": ["Asseyez-toi.", "Assieds-toi.", "Assis-toi."], "answer": 1, "why": "Tu: assieds-toi.", "lesson": "b1-14-l2" },
+    { "kind": "choose", "q": "You applied for the job. What do you say?", "options": ["J'ai postulé à ce poste.", "J'ai appliqué pour ce poste.", "J'ai postulé pour à ce poste."], "answer": 0, "why": "Postuler à un poste.", "lesson": "b1-14-l2" },
+    { "kind": "gap", "q": "Ils se sont ___ près de la porte. (s'asseoir)", "x": "assis", "en": "They sat down near the door.", "why": "S'asseoir takes être: assis.", "lesson": "b1-14-l2" },
+    { "kind": "gap", "q": "Après le lycée, elle a ___ ses études à Dijon. (poursuivre)", "x": "poursuivi", "en": "After school she continued her studies in Dijon.", "why": "Poursuivre: poursuivi.", "lesson": "b1-14-l2" },
+    { "kind": "type", "en": "Where do you see yourself in ten years? (formal)", "x": "Où vous voyez-vous dans dix ans ?", "alts": ["Où est-ce que vous vous voyez dans dix ans ?", "Vous vous voyez où dans dix ans ?"], "why": "Se voir: où vous voyez-vous ?", "lesson": "b1-14-l2" },
+    { "kind": "fix", "bad": "Elle est confortable avec les enfants.", "x": "Elle est à l'aise avec les enfants.", "en": "She's comfortable with children.", "why": "Être à l'aise avec.", "lesson": "b1-14-l2" },
+    { "kind": "choose", "q": "When is the meeting now?", "x": "La réunion de jeudi est avancée à mardi.", "options": ["On Thursday", "On Wednesday", "On Tuesday"], "answer": 2, "why": "Avancer = to bring forward.", "lesson": "b1-14-l3" },
+    { "kind": "choose", "q": "You're telling about a past trip. You left Paris the day after. What do you say?", "options": ["Nous avons quitté Paris le jour prochain.", "Nous avons quitté Paris le jour suivant.", "Nous avons quitté Paris le jour précédent."], "answer": 1, "why": "From a past moment: le jour suivant.", "lesson": "b1-14-l3" },
+    { "kind": "gap", "q": "Le prix du pain a augmenté ___ 5 %.", "x": "de", "en": "The price of bread has risen by 5 %.", "why": "De gives the size of the change.", "lesson": "b1-14-l3" },
+    { "kind": "gap", "q": "Passons maintenant ___ dernier point.", "x": "au", "en": "Let's move on now to the last point.", "why": "Passer à + le = au.", "lesson": "b1-14-l3" },
+    { "kind": "type", "en": "As you can see on this chart, sales have doubled.", "x": "Comme vous le voyez sur ce graphique, les ventes ont doublé.", "alts": ["Comme vous le voyez sur ce graphique, les ventes ont doublé !", "Comme vous pouvez le voir sur ce graphique, les ventes ont doublé."], "why": "Comme vous le voyez = as you can see.", "lesson": "b1-14-l3" },
+    { "kind": "type", "en": "The figures stayed steady.", "x": "Les chiffres sont restés stables.", "why": "Rester takes être: restés.", "lesson": "b1-14-l3" },
+    { "kind": "fix", "bad": "Les ventes ont baissé par 3 % en janvier.", "x": "Les ventes ont baissé de 3 % en janvier.", "alts": ["Les ventes ont baissé de trois pour cent en janvier."], "en": "Sales fell by 3 % in January.", "why": "Baisser de.", "lesson": "b1-14-l3" }
+  ]
+}

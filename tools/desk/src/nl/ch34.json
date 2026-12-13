@@ -1,0 +1,824 @@
+{
+ "id": "b1-06",
+ "band": "B1",
+ "n": 6,
+ "title": "Passing on what people said: messages and local news",
+ "goal": "Pass on what someone said or asked, take and leave phone messages, and read local news.",
+ "canDo": [
+  "Report what someone said, with the tense shift: Ze zei dat ze moe was",
+  "Report questions and requests: Hij vroeg of ik kwam; Ze zei dat ik moest bellen",
+  "Take a phone message and pass it on",
+  "Understand zou in the news for something not proved: De dader zou ..."
+ ],
+ "lessons": [
+  {
+   "id": "b1-06-l1",
+   "title": "She said that she was tired: reported statements",
+   "canDo": "Pass on what someone said, with the tense shift: Ze zei dat ze moe was.",
+   "intro": "Reported speech (de indirecte rede): dat + the verb last. After a past verb like zei, the tenses move one step back.",
+   "words": [
+    {"x": "beweren", "en": "to claim"},
+    {"x": "verklaren", "en": "to declare, to state"},
+    {"x": "mededelen (deelde mee, meegedeeld) (NT2Lex B2)", "en": "to inform, to announce"},
+    {"x": "opmerken (merkte op, opgemerkt)", "en": "to remark, to notice"},
+    {"x": "de opmerking", "en": "remark"},
+    {"x": "ontkennen", "en": "to deny"},
+    {"x": "noemen", "en": "to name, to mention, to call"},
+    {"x": "vermelden", "en": "to mention, to state"},
+    {"x": "vermoeden", "en": "to suspect"},
+    {"x": "het gerucht (geruchten) (NT2Lex B2)", "en": "rumour"},
+    {"x": "de waarheid", "en": "truth"},
+    {"x": "de leugen", "en": "lie"},
+    {"x": "het citaat (citaten)", "en": "quotation"},
+    {"x": "letterlijk", "en": "literally, word for word"},
+    {"x": "volgens", "en": "according to"},
+    {"x": "eerder", "en": "earlier, before"},
+    {"x": "inmiddels", "en": "by now"},
+    {"x": "intussen", "en": "meanwhile"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Form"},
+    {"t": "p", "html": "<b>dat</b> + the verb last. <b>dat</b> is never left out: <i>Hij zei dat hij kwam</i>, not <i>Hij zei hij kwam</i>."},
+    {"t": "table", "head": ["She says", "After zegt", "After zei"], "rows": [
+     ["Ik ben moe.", "Ze zegt dat ze moe is.", "Ze zei dat ze moe was."],
+     ["Ik heb gebeld.", "Ze zegt dat ze heeft gebeld.", "Ze zei dat ze had gebeld."],
+     ["Ik ben gekomen.", "Ze zegt dat ze is gekomen.", "Ze zei dat ze was gekomen."],
+     ["Ik kom morgen.", "Ze zegt dat ze morgen komt.", "Ze zei dat ze de volgende dag zou komen."],
+     ["Ik zal het doen.", "Ze zegt dat ze het zal doen.", "Ze zei dat ze het zou doen."]
+    ]},
+    {"t": "h", "text": "The tense shift after a past verb"},
+    {"t": "list", "items": [
+     "present becomes past: <i>is</i> becomes <i>was</i>, <i>komt</i> becomes <i>kwam</i>",
+     "perfect becomes past perfect: <i>heeft gebeld</i> becomes <i>had gebeld</i>, <i>is gekomen</i> becomes <i>was gekomen</i>",
+     "future (zal, gaat or the present) becomes <b>zou</b>: <i>Ik help je</i> becomes <i>Hij zei dat hij me zou helpen</i>"
+    ]},
+    {"t": "p", "html": "In speech people often keep the present when it's still true: <i>Ingrid zei dat de aanvraag nog loopt.</i> Both are right. In writing, shift."},
+    {"t": "h", "text": "Time and place"},
+    {"t": "p", "html": "When you pass it on later, the time and place words change too."},
+    {"t": "table", "head": ["Said", "Passed on later"], "rows": [
+     ["vandaag", "die dag"],
+     ["morgen", "de volgende dag"],
+     ["gisteren", "de dag ervoor"],
+     ["hier", "daar"],
+     ["nu", "toen"]
+    ]},
+    {"t": "h", "text": "Verbs for saying"},
+    {"t": "list", "items": [
+     "<i>zeggen, vertellen</i>: to say, to tell",
+     "<i>beweren</i>: to claim",
+     "<i>verklaren</i>: to state",
+     "<i>mededelen</i>: to inform (formal)",
+     "<i>opmerken</i>: to remark",
+     "<i>ontkennen</i>: to deny",
+     "<i>toegeven</i>: to admit",
+     "<i>beloven</i>: to promise",
+     "<i>antwoorden</i>: to answer"
+    ]},
+    {"t": "h", "text": "In use"},
+    {"t": "ex", "items": [
+     {"x": "Ze vertelde dat ze in Groningen had gestudeerd.", "en": "She told me she'd studied in Groningen."},
+     {"x": "Hij beweerde dat hij niets had gezien.", "en": "He claimed he hadn't seen anything."},
+     {"x": "De buurman ontkende dat hij de brief had geschreven.", "en": "The neighbour denied he'd written the letter."},
+     {"x": "Ze beloofde dat ze me zou bellen.", "en": "She promised she'd ring me."},
+     {"x": "Volgens Ingrid duurt het acht weken.", "en": "According to Ingrid it takes eight weeks."}
+    ]},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": [
+     "<i>de waarheid vertellen</i>: to tell the truth",
+     "<i>volgens Ingrid</i>: according to Ingrid",
+     "<i>de dag ervoor</i>: the day before",
+     "<i>de volgende dag</i>: the next day"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ze zei dat ze is moe</i> is wrong: <i>Ze zei dat ze moe was</i>.<br><i>Hij zei dat hij zal komen</i> is wrong after zei: <i>Hij zei dat hij zou komen</i>.<br><i>Volgens mij ik heb gelijk</i> is wrong: <i>Volgens mij heb ik gelijk</i>."}
+   ],
+   "rules": [
+    "Reported: dat + the verb last. dat is never left out",
+    "After zei: present becomes past, perfect becomes past perfect, future becomes zou",
+    "Passed on later: morgen becomes de volgende dag, gisteren de dag ervoor, hier daar",
+    "volgens = according to: Volgens Ingrid duurt het ... (the verb next)"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "When was she going to come?", "x": "Ze zei dat ze de volgende dag zou komen.", "options": ["the same day", "the next day", "the day before"], "answer": 1, "why": "De volgende dag = the next day."},
+     {"q": "\"He said he was tired\": which one?", "options": ["Hij zei dat hij moe was.", "Hij zei dat hij is moe.", "Hij zei hij was moe."], "answer": 0, "why": "dat, then the verb last, in the past."},
+     {"q": "What does he say about what he saw?", "x": "Hij beweerde dat hij niets had gezien.", "options": ["He says he saw it all.", "He doesn't say anything about it.", "He claims he saw nothing."], "answer": 2, "why": "Beweren = to claim."},
+     {"q": "What did the neighbour deny?", "x": "De buurman ontkende dat hij de fiets had gepakt.", "options": ["that he had a bike", "that he had taken the bike", "that he had seen the bike"], "answer": 1, "why": "Ontkennen = to deny."},
+     {"q": "Ingrid said: Ik bel morgen terug. You pass it on a few days later. What do you say?", "options": ["Ingrid zei dat ze de volgende dag zou terugbellen.", "Ingrid zei dat ze morgen terugbelt.", "Ingrid zei dat ze de dag ervoor had teruggebeld."], "answer": 0, "why": "Later, morgen becomes de volgende dag, and the future becomes zou."},
+     {"q": "Who says it takes eight weeks?", "x": "Volgens Ingrid duurt het acht weken.", "options": ["the neighbours", "nobody knows", "Ingrid"], "answer": 2, "why": "Volgens = according to."},
+     {"q": "What did she promise?", "x": "Ze beloofde dat ze de huur op tijd zou betalen.", "options": ["to pay the rent on time", "to pay half the rent", "to move out"], "answer": 0, "why": "Beloven = to promise."},
+     {"q": "Is the story true?", "x": "Het is maar een gerucht. Niemand weet of het waar is.", "options": ["Yes, it is.", "Nobody knows.", "No, it's a lie."], "answer": 1, "why": "Een gerucht = a rumour."}
+    ]},
+    {"kind": "gap", "title": "The tense shift", "help": "Report it after zei: put the verb in brackets in the right form.", "items": [
+     {"q": "Ik ben moe. → Ze zei dat ze moe ___. (zijn)", "x": "was", "en": "She said she was tired.", "why": "Present becomes past."},
+     {"q": "Ik woon in Zwolle. → Hij zei dat hij in Zwolle ___. (wonen)", "x": "woonde", "en": "He said he lived in Zwolle.", "why": "Woont becomes woonde."},
+     {"q": "Ik heb gebeld. → Ze zei dat ze ___ gebeld. (hebben)", "x": "had", "en": "She said she had rung.", "why": "Perfect becomes past perfect."},
+     {"q": "We zijn te laat gekomen. → Ze zeiden dat ze te laat ___ gekomen. (zijn)", "x": "waren", "en": "They said they had come too late.", "why": "Zijn gekomen becomes waren gekomen."},
+     {"q": "Ik kom morgen. → Hij zei dat hij de volgende dag ___ komen. (zullen)", "x": "zou", "en": "He said he would come the next day.", "why": "The future becomes zou."},
+     {"q": "Ik help je. → Hij zei dat hij me ___ helpen. (zullen)", "x": "zou", "en": "He said he would help me.", "why": "The future becomes zou."},
+     {"q": "Het water stijgt. → De radio meldde dat het water ___. (stijgen)", "x": "steeg", "en": "The radio reported that the water was rising.", "why": "Stijgt becomes steeg."},
+     {"q": "Ik heb niets gezien. → Hij beweerde dat hij niets ___ gezien. (hebben)", "x": "had", "en": "He claimed he hadn't seen anything.", "why": "Perfect becomes past perfect."},
+     {"q": "Ik kan niet komen. → Ze zei dat ze niet ___ komen. (kunnen)", "x": "kon", "en": "She said she couldn't come.", "why": "Kan becomes kon."},
+     {"q": "Ik zal het doen. → Hij beloofde dat hij het ___ doen. (zullen)", "x": "zou", "en": "He promised he would do it.", "why": "Zal becomes zou."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form. After a past verb, the verbs shift.", "items": [
+     {"q": "Ingrid zei dat ___. (de aanvraag, nog niet klaar, zijn)", "x": "de aanvraag nog niet klaar was", "en": "Ingrid said the application wasn't ready yet.", "why": "Verb last after dat; is becomes was."},
+     {"q": "Mijn zus vertelde dat ___. (ze, een nieuwe baan, hebben)", "x": "ze een nieuwe baan had", "alts": ["zij een nieuwe baan had"], "en": "My sister told me she had a new job.", "why": "Verb last after dat; heeft becomes had."},
+     {"q": "Hij beweerde dat ___. (hij, de brief, nooit, krijgen)", "x": "hij de brief nooit had gekregen", "alts": ["hij de brief nooit gekregen had"], "en": "He claimed he had never received the letter.", "why": "The past perfect for what came before."},
+     {"q": "Noor zei dat ___. (Clare, voor vrijdag, moeten, terugbellen)", "x": "Clare voor vrijdag moest terugbellen", "alts": ["Clare voor vrijdag terug moest bellen", "Clare voor vrijdag terugbellen moest"], "en": "Noor said that Clare had to ring back before Friday.", "why": "Moet becomes moest; the verbs at the end."},
+     {"q": "De buurman ontkende dat ___. (hij, iets, zien)", "x": "hij iets had gezien", "alts": ["hij iets gezien had"], "en": "The neighbour denied that he had seen anything.", "why": "The past perfect for what came before."},
+     {"q": "Ze beloofde dat ___. (ze, de volgende dag, komen)", "x": "ze de volgende dag zou komen", "alts": ["zij de volgende dag zou komen", "ze de volgende dag komen zou"], "en": "She promised she would come the next day.", "why": "The future becomes zou."},
+     {"q": "Joost vertelde dat ___. (iemand, zijn fiets, stelen)", "x": "iemand zijn fiets had gestolen", "alts": ["iemand zijn fiets gestolen had"], "en": "Joost told me someone had stolen his bike.", "why": "Stelen, gestolen; the past perfect."},
+     {"q": "Lida zei dat ___. (Willemien, het huis, moeten, verkopen)", "x": "Willemien het huis moest verkopen", "alts": ["Willemien het huis verkopen moest"], "en": "Lida said that Willemien should sell the house.", "why": "Moet becomes moest."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "She said that she was tired.", "x": "Ze zei dat ze moe was.", "alts": ["Zij zei dat ze moe was.", "Ze zei dat zij moe was."], "why": "dat + verb last, in the past."},
+     {"en": "He told me he had moved.", "x": "Hij vertelde me dat hij was verhuisd.", "alts": ["Hij vertelde mij dat hij was verhuisd.", "Hij vertelde me dat hij verhuisd was.", "Hij vertelde mij dat hij verhuisd was."], "why": "Verhuizen takes zijn: was verhuisd."},
+     {"en": "She promised she would ring.", "x": "Ze beloofde dat ze zou bellen.", "alts": ["Zij beloofde dat ze zou bellen.", "Ze beloofde dat zij zou bellen.", "Ze beloofde dat ze zou terugbellen."], "why": "The future becomes zou."},
+     {"en": "According to Joost, the door was locked.", "x": "Volgens Joost was de deur op slot.", "alts": ["De deur was volgens Joost op slot."], "why": "After volgens Joost, the verb comes next."},
+     {"en": "He denied he had done it.", "x": "Hij ontkende dat hij het had gedaan.", "alts": ["Hij ontkende dat hij het gedaan had."], "why": "Ontkennen dat + the past perfect."},
+     {"en": "That's a lie.", "x": "Dat is een leugen.", "alts": ["Dat is gelogen."], "why": "De leugen = lie."},
+     {"en": "They said they would come the next day.", "x": "Ze zeiden dat ze de volgende dag zouden komen.", "alts": ["Zij zeiden dat ze de volgende dag zouden komen.", "Ze zeiden dat zij de volgende dag zouden komen.", "Ze zeiden dat ze de volgende dag kwamen."], "why": "The future becomes zouden."},
+     {"en": "I told the truth.", "x": "Ik heb de waarheid verteld.", "alts": ["Ik vertelde de waarheid."], "why": "De waarheid vertellen."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about something a friend or someone in your family told you recently. Pass it on with dat and the tense shift.", "checks": [
+      {"label": "A verb of saying with dat: zei dat, vertelde dat", "type": "regex", "pattern": "\\b(zei|zeiden|vertelde|vertelden|beweerde|beloofde|verklaarde|ontkende)\\b[^.]*\\bdat\\b"},
+      {"label": "The shift: was, had, zou", "type": "regex", "pattern": "\\b(was|waren|had|hadden|zou|zouden|kon|moest|wilde)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Gisteren belde mijn broer. Hij vertelde dat hij een nieuwe baan had gevonden, in Rotterdam. Hij zei dat hij in mei zou beginnen. Hij beloofde dat hij ons in de zomer zou bezoeken."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-06-l2",
+   "title": "She asked if you could ring back: questions, requests and phone messages",
+   "canDo": "Pass on questions and requests, and take or leave a phone message.",
+   "intro": "Reported questions take of, or keep their question word, with the verb last. Then requests, and the phrases for taking and leaving a phone message.",
+   "words": [
+    {"x": "de boodschap (boodschappen)", "en": "message, errand"},
+    {"x": "het telefoontje", "en": "phone call"},
+    {"x": "de beller", "en": "caller"},
+    {"x": "noteren", "en": "to write down, to note"},
+    {"x": "het briefje", "en": "note"},
+    {"x": "de lijn", "en": "line"},
+    {"x": "doorverbinden (verbond door, doorverbonden)", "en": "to put through"},
+    {"x": "onbereikbaar", "en": "unreachable"},
+    {"x": "het bereik", "en": "signal, range"},
+    {"x": "de pieptoon", "en": "beep"},
+    {"x": "afwezig", "en": "away, absent"},
+    {"x": "de receptionist (receptionisten)", "en": "receptionist"},
+    {"x": "het toestel", "en": "extension, phone"},
+    {"x": "de herhaling (NT2Lex C1)", "en": "repetition"},
+    {"x": "aandringen op (drong aan, aangedrongen)", "en": "to insist on"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Reported questions"},
+    {"t": "p", "html": "A yes or no question takes <b>of</b>; a question with a question word keeps it. The verb goes last, with the same tense shift after <i>vroeg</i>."},
+    {"t": "table", "head": ["Question", "Reported"], "rows": [
+     ["Kom je morgen?", "Hij vroeg of ik de volgende dag kwam."],
+     ["Waar ligt de sleutel?", "Ze vroeg waar de sleutel lag."],
+     ["Wanneer is de vergunning klaar?", "Clare vroeg wanneer de vergunning klaar zou zijn."],
+     ["Heeft u de brief gekregen?", "Ze vroeg of we de brief hadden gekregen."]
+    ]},
+    {"t": "h", "text": "Requests"},
+    {"t": "list", "items": [
+     "<i>Bel me terug!</i> becomes <i>Ze vroeg of je haar wilde terugbellen</i>, <i>Ze zei dat je moest terugbellen</i> or <i>Ze vroeg je om terug te bellen</i>.",
+     "<i>Niet storen!</i> becomes <i>Hij zei dat we hem niet moesten storen.</i>",
+     "<i>Ze wil dat je haar terugbelt.</i>: She wants you to ring her back."
+    ]},
+    {"t": "h", "text": "Taking a message"},
+    {"t": "list", "items": [
+     "<i>Met wie spreek ik?</i>: Who am I speaking to?",
+     "<i>U spreekt met Noor Hendriks.</i>: This is Noor Hendriks speaking.",
+     "<i>Ze is er op dit moment niet.</i>: She isn't here at the moment.",
+     "<i>Ze is in gesprek.</i>: She's on another call.",
+     "<i>Kan ik een boodschap doorgeven?</i>: Can I take a message?",
+     "<i>Zal ik vragen of ze u terugbelt?</i>: Shall I ask her to ring you back?",
+     "<i>Wat is uw nummer? Ik noteer het even.</i>: What's your number? I'll just write it down.",
+     "<i>Ik verbind u door.</i>: I'll put you through."
+    ]},
+    {"t": "h", "text": "Leaving a voicemail"},
+    {"t": "p", "html": "Give your name, why you're ringing, what you want, and your number, slowly. <i>na de pieptoon een boodschap inspreken</i>: to leave a message after the beep."},
+    {"t": "ex", "items": [
+     {"x": "Hallo, u spreekt met Clare Doyle van Werkplaats Vos.", "en": "Hello, this is Clare Doyle from Werkplaats Vos."},
+     {"x": "Ik bel over de aanvraag voor de garage.", "en": "I'm ringing about the application for the garage."},
+     {"x": "Wilt u mij terugbellen? Mijn nummer staat in de aanvraag.", "en": "Could you ring me back? My number is in the application."}
+    ]},
+    {"t": "h", "text": "Passing it on"},
+    {"t": "list", "items": [
+     "<i>Ingrid heeft gebeld.</i>: Ingrid rang.",
+     "<i>Ze zei dat ...</i>: She said that ...",
+     "<i>Ze vroeg of je ...</i>: She asked if you ...",
+     "<i>Ze wil dat je ...</i>: She wants you to ...",
+     "<i>Ze drong aan op een antwoord voor vrijdag.</i>: She pressed for an answer before Friday."
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ze vroeg als je kon bellen</i> is wrong: <i>Ze vroeg of je kon bellen</i>.<br><i>Hij vroeg waar is de sleutel</i> is wrong: <i>Hij vroeg waar de sleutel lag</i>.<br><i>Ze zei om terug te bellen</i> is wrong: <i>Ze zei dat je moest terugbellen</i>."}
+   ],
+   "rules": [
+    "Yes or no: vroeg of ... With a question word: vroeg waar, wanneer, wie ... The verb last",
+    "Requests: vroeg of je wilde ..., zei dat je moest ..., vroeg je om te ...",
+    "On the phone: Met wie spreek ik? Kan ik een boodschap doorgeven? Ik verbind u door."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "What did she want to know?", "x": "Ze vroeg of de vergunning al binnen was.", "options": ["when the permit would come", "if the permit had arrived", "who had the permit"], "answer": 1, "why": "Of = if. Binnen zijn = to have arrived."},
+     {"q": "\"He asked where the key was\": which one?", "options": ["Hij vroeg waar was de sleutel.", "Hij vroeg als de sleutel er was.", "Hij vroeg waar de sleutel was."], "answer": 2, "why": "The question word, then the verb last."},
+     {"q": "What must you do?", "x": "Ingrid zei dat je haar voor vrijdag moest terugbellen.", "options": ["ring her back before Friday", "wait until Friday", "write to her on Friday"], "answer": 0, "why": "Voor vrijdag = before Friday."},
+     {"q": "Your colleague isn't there, and the caller wants to leave a message. What do you say?", "options": ["Kan ik een boodschap doen?", "Kan ik een boodschap doorgeven?", "Mag ik u een boodschap geven?"], "answer": 1, "why": "Een boodschap doorgeven = to pass on a message. Boodschappen doen is shopping."},
+     {"q": "Why can't you speak to her?", "x": "Mevrouw Meijer is op dit moment in gesprek.", "options": ["She's on another call.", "She's on holiday.", "She's gone home."], "answer": 0, "why": "In gesprek = on another call."},
+     {"q": "Someone rings for your colleague and you don't know who it is. What do you ask?", "options": ["Met wie ben ik?", "Wie spreekt u?", "Met wie spreek ik?"], "answer": 2, "why": "Met wie spreek ik? = who am I speaking to?"},
+     {"q": "What will the receptionist do?", "x": "Ik verbind u door met de afdeling Vergunningen.", "options": ["ring you back", "put you through", "take a message"], "answer": 1, "why": "Doorverbinden = to put through."},
+     {"q": "What did he want to know?", "x": "Hij vroeg wanneer we de garage wilden gebruiken.", "options": ["when we wanted to use the garage", "why we wanted the garage", "if we had a garage"], "answer": 0, "why": "Wanneer = when."}
+    ]},
+    {"kind": "gap", "title": "Of or a question word", "help": "Write the missing word: of, or a question word.", "items": [
+     {"q": "Ze vroeg ___ ik morgen kon komen.", "x": "of", "en": "She asked if I could come tomorrow.", "why": "A yes or no question: of."},
+     {"q": "Hij vroeg ___ de sleutel lag.", "x": "waar", "en": "He asked where the key was.", "why": "Waar = where."},
+     {"q": "Clare vroeg ___ de vergunning klaar zou zijn.", "x": "wanneer", "en": "Clare asked when the permit would be ready.", "why": "Wanneer = when."},
+     {"q": "De receptionist vroeg ___ ik was.", "x": "wie", "en": "The receptionist asked who I was.", "why": "Wie = who."},
+     {"q": "Ingrid vroeg ___ we met de buren hadden gepraat.", "x": "of", "en": "Ingrid asked if we had talked to the neighbours.", "why": "A yes or no question: of."},
+     {"q": "Mijn moeder vroeg ___ ik zo laat thuiskwam.", "x": "waarom", "en": "My mother asked why I was coming home so late.", "why": "Waarom = why."},
+     {"q": "De agent vroeg ___ laat het was gebeurd.", "x": "hoe", "en": "The police officer asked what time it had happened.", "why": "Hoe laat = what time."},
+     {"q": "Hij vroeg ___ het pakket kostte.", "x": "wat", "alts": ["hoeveel"], "en": "He asked what the parcel cost.", "why": "Wat or hoeveel for a price."},
+     {"q": "Ze vroeg ___ ik haar wilde terugbellen.", "x": "of", "en": "She asked if I would ring her back.", "why": "A request as a yes or no question: of."},
+     {"q": "Noor vroeg ___ boodschap ze moest doorgeven.", "x": "welke", "en": "Noor asked which message she should pass on.", "why": "Welke = which, for a de-word."}
+    ]},
+    {"kind": "fix", "title": "Find the mistake", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Ze vroeg als je kon bellen.", "x": "Ze vroeg of je kon bellen.", "en": "She asked if you could ring.", "why": "If in a question: of."},
+     {"bad": "Hij vroeg waar is de sleutel.", "x": "Hij vroeg waar de sleutel was.", "alts": ["Hij vroeg waar de sleutel lag.", "Hij vroeg waar de sleutel is.", "Hij vroeg waar de sleutel ligt."], "en": "He asked where the key was.", "why": "The verb goes last."},
+     {"bad": "Ingrid zei dat ze is ziek.", "x": "Ingrid zei dat ze ziek was.", "alts": ["Ingrid zei dat ze ziek is."], "en": "Ingrid said she was ill.", "why": "The verb goes last after dat."},
+     {"bad": "Hij zei hij kwam de volgende dag.", "x": "Hij zei dat hij de volgende dag kwam.", "alts": ["Hij zei dat hij de volgende dag zou komen."], "en": "He said he was coming the next day.", "why": "dat can't be left out, and the verb goes last."},
+     {"bad": "Ze vroeg wanneer zou de vergunning klaar zijn.", "x": "Ze vroeg wanneer de vergunning klaar zou zijn.", "en": "She asked when the permit would be ready.", "why": "The verb goes last."},
+     {"bad": "Ingrid zei ons om haar terug te bellen.", "x": "Ingrid vroeg ons om haar terug te bellen.", "alts": ["Ingrid vroeg ons haar terug te bellen.", "Ingrid zei dat we haar moesten terugbellen.", "Ingrid vroeg of we haar wilden terugbellen."], "en": "Ingrid asked us to ring her back.", "why": "Zeggen doesn't take om te; use vragen om te."},
+     {"bad": "Mevrouw Meijer is er niet. Kan ik een boodschap doen?", "x": "Mevrouw Meijer is er niet. Kan ik een boodschap doorgeven?", "alts": ["Mevrouw Meijer is er niet. Zal ik een boodschap doorgeven?"], "en": "Mrs Meijer isn't here. Can I take a message?", "why": "On the phone: een boodschap doorgeven."},
+     {"bad": "De beller vroeg wie ben ik.", "x": "De beller vroeg wie ik was.", "alts": ["De beller vroeg wie ik ben."], "en": "The caller asked who I was.", "why": "The verb goes last."},
+     {"bad": "Ze zei dat ik moest morgen terugbellen.", "x": "Ze zei dat ik morgen moest terugbellen.", "alts": ["Ze zei dat ik morgen terug moest bellen.", "Ze zei dat ik morgen terugbellen moest."], "en": "She said I had to ring back tomorrow.", "why": "All the verbs go to the end."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "She asked if I could come tomorrow.", "x": "Ze vroeg of ik morgen kon komen.", "alts": ["Zij vroeg of ik morgen kon komen.", "Ze vroeg of ik morgen kan komen.", "Ze vroeg of ik morgen komen kon."], "why": "of + the verb last."},
+     {"en": "He asked where the station was.", "x": "Hij vroeg waar het station was.", "alts": ["Hij vroeg waar het station is."], "why": "The question word, then the verb last."},
+     {"en": "Who am I speaking to?", "x": "Met wie spreek ik?", "why": "On the phone: met wie."},
+     {"en": "She's on another call.", "x": "Ze is in gesprek.", "alts": ["Zij is in gesprek."], "why": "In gesprek zijn."},
+     {"en": "Can I take a message?", "x": "Kan ik een boodschap doorgeven?", "alts": ["Zal ik een boodschap doorgeven?", "Kan ik iets doorgeven?", "Zal ik iets doorgeven?"], "why": "Een boodschap doorgeven."},
+     {"en": "I'll put you through. (formal)", "x": "Ik verbind u door.", "why": "Doorverbinden splits: verbind ... door."},
+     {"en": "She wants you to ring her back. (to a friend)", "x": "Ze wil dat je haar terugbelt.", "alts": ["Zij wil dat je haar terugbelt.", "Ze wil dat jij haar terugbelt."], "why": "Willen dat + the verb last, whole."},
+     {"en": "Leave a message after the beep.", "x": "Spreek een boodschap in na de pieptoon.", "alts": ["Spreek na de pieptoon een boodschap in.", "Spreek een bericht in na de pieptoon.", "Spreek na de pieptoon een bericht in.", "Laat een boodschap achter na de pieptoon.", "Laat na de pieptoon een boodschap achter."], "why": "Een boodschap inspreken."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Someone rang for your partner or a colleague. Write a short note: who rang, what they said, what they asked, and what must be done.", "checks": [
+      {"label": "Who rang: ... heeft gebeld", "type": "regex", "pattern": "\\b(heeft|hebben)\\b[^.]*\\bgebeld\\b|\\b(belde|belden)\\b"},
+      {"label": "What they said: zei dat", "type": "regex", "pattern": "\\b(zei|vertelde)\\b[^.]*\\bdat\\b"},
+      {"label": "What they asked: vroeg of, vroeg wanneer", "type": "regex", "pattern": "\\bvroeg\\b[^.]*\\b(of|wanneer|waar|wie|hoe|waarom|wat|welke|hoeveel|om)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Hoi Tom, je moeder heeft om drie uur gebeld. Ze zei dat ze zaterdag niet kon komen, omdat ze ziek was. Ze vroeg of je haar vanavond kon terugbellen. Ze is na zeven uur thuis."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-06-l3",
+   "title": "The burglars are said to have: local news",
+   "canDo": "Read local news: who said what, and what is said but not proved.",
+   "intro": "Local news reports what others said, with volgens and the tense shift. In the news, zou can also mean that something is said but not proved.",
+   "words": [
+    {"x": "de burgemeester", "en": "mayor"},
+    {"x": "de inbraak (inbraken) (NT2Lex B2)", "en": "burglary, break-in"},
+    {"x": "inbreken (brak in, ingebroken)", "en": "to break in"},
+    {"x": "de inbreker", "en": "burglar"},
+    {"x": "de diefstal", "en": "theft"},
+    {"x": "de dader", "en": "offender"},
+    {"x": "de verdachte", "en": "suspect"},
+    {"x": "verdacht", "en": "suspicious"},
+    {"x": "aanhouden (hield aan, aangehouden) (NT2Lex B2)", "en": "to arrest, to stop"},
+    {"x": "de aangifte", "en": "report (to the police)"},
+    {"x": "het slachtoffer", "en": "victim"},
+    {"x": "de wijkagent", "en": "community police officer"},
+    {"x": "de buurtbewoner", "en": "local resident"},
+    {"x": "de bewakingscamera", "en": "security camera"},
+    {"x": "het metaal (metalen)", "en": "metal"},
+    {"x": "de brand", "en": "fire"},
+    {"x": "het incident (incidenten)", "en": "incident"},
+    {"x": "het nieuwsbericht (NT2Lex B2)", "en": "news report"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Who said it"},
+    {"t": "list", "items": [
+     "<i>Volgens de politie ...</i>: According to the police ...",
+     "<i>De politie meldt dat ...</i>: The police report that ...",
+     "<i>Een woordvoerder van de gemeente laat weten dat ...</i>: A spokesperson for the gemeente says that ...",
+     "<i>De burgemeester zei dat de kade vrijdag weer open zou gaan.</i>: The mayor said the quay would reopen on Friday."
+    ]},
+    {"t": "h", "text": "Zou: said, not proved"},
+    {"t": "p", "html": "In the news, <b>zou</b> + infinitive often means that people say so, but it isn't certain. For the past: <b>zou</b> + participle + <b>zijn</b> or <b>hebben</b>."},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["De dader zou een man van rond de dertig zijn.", "The offender is said to be a man of about thirty."],
+     ["De inbrekers zouden met een boot zijn gekomen.", "The burglars are said to have come by boat."],
+     ["Ze zouden koper hebben gestolen.", "They are said to have stolen copper."],
+     ["De burgemeester zei dat de kade vrijdag open zou gaan.", "The mayor said the quay would open on Friday."]
+    ]},
+    {"t": "p", "html": "The last line is a reported future: it was said the quay would open."},
+    {"t": "h", "text": "Crime in the news"},
+    {"t": "ex", "items": [
+     {"x": "Er is ingebroken in drie pakhuizen.", "en": "There have been break-ins at three warehouses."},
+     {"x": "Er is koper gestolen.", "en": "Copper has been stolen."},
+     {"x": "Twee mannen zijn aangehouden.", "en": "Two men have been arrested."},
+     {"x": "De politie zoekt getuigen.", "en": "The police are looking for witnesses."},
+     {"x": "Heeft u iets gezien? Neem contact op met de politie.", "en": "Did you see anything? Get in touch with the police."}
+    ]},
+    {"t": "h", "text": "Reporting a crime"},
+    {"t": "p", "html": "<i>aangifte doen van</i>: to report a crime to the police. <i>Joost heeft aangifte gedaan van diefstal.</i>: Joost reported a theft."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": [
+     "<i>er is ingebroken</i>: there has been a break-in",
+     "<i>de politie zoekt getuigen</i>: the police are looking for witnesses",
+     "<i>naar buiten brengen</i>: to make public",
+     "<i>iets verdachts</i>: something suspicious"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik heb aangifte gemaakt</i> is wrong: <i>Ik heb aangifte gedaan</i>.<br><i>Er is gebroken in het pakhuis</i> is wrong: <i>Er is in het pakhuis ingebroken</i>."}
+   ],
+   "rules": [
+    "Volgens de politie ..., De politie meldt dat ...",
+    "In the news zou can mean said, not proved: De dader zou ... zijn",
+    "In the past: zou + participle + zijn or hebben: zouden zijn gekomen",
+    "aangifte doen van diefstal = to report a theft to the police"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Is it certain that the burglars came by boat?", "x": "De inbrekers zouden met een boot zijn gekomen.", "options": ["Yes, the police saw the boat.", "No, that's what people say.", "No, they came by car."], "answer": 1, "why": "Zouden zijn gekomen = are said to have come."},
+     {"q": "Who has been arrested?", "x": "Gisteren zijn twee mannen aangehouden.", "options": ["two men", "a man and a woman", "nobody yet"], "answer": 0, "why": "Aanhouden = to arrest."},
+     {"q": "What are the police looking for?", "x": "De politie zoekt getuigen.", "options": ["the stolen goods", "a boat", "witnesses"], "answer": 2, "why": "De getuige = witness."},
+     {"q": "What has been stolen?", "x": "Uit het pakhuis is koper gestolen.", "options": ["bikes", "copper", "machines"], "answer": 1, "why": "Het koper = copper."},
+     {"q": "Your bike has been stolen. What do you say at the police station?", "options": ["Ik wil aangifte maken van diefstal.", "Ik wil aangifte geven van diefstal.", "Ik wil aangifte doen van diefstal."], "answer": 2, "why": "Aangifte doen."},
+     {"q": "When will the quay open, according to the mayor?", "x": "De burgemeester zei dat de kade vrijdag weer open zou gaan.", "options": ["today", "on Friday", "next month"], "answer": 1, "why": "Zou opengaan: a reported future."},
+     {"q": "How old is the offender, people say?", "x": "De dader zou een man van rond de dertig zijn.", "options": ["about thirty", "about twenty", "over fifty"], "answer": 0, "why": "Rond de dertig = about thirty."},
+     {"q": "What happened?", "x": "Vannacht is er ingebroken in een school.", "options": ["There was a fire at a school.", "A school was closed.", "Someone broke into a school."], "answer": 2, "why": "Inbreken = to break in."}
+    ]},
+    {"kind": "gap", "title": "News words", "help": "Write the missing word.", "items": [
+     {"q": "Joost heeft aangifte ___ van diefstal.", "x": "gedaan", "en": "Joost has reported a theft.", "why": "Aangifte doen."},
+     {"q": "Vannacht is er ___ in drie pakhuizen. (inbreken)", "x": "ingebroken", "en": "Last night there were break-ins at three warehouses.", "why": "Inbreken, ingebroken."},
+     {"q": "De politie heeft twee ___ aangehouden. (suspects)", "x": "verdachten", "en": "The police have arrested two suspects.", "why": "De verdachte, de verdachten."},
+     {"q": "De ___ zou met een boot zijn gekomen. (offender)", "x": "dader", "en": "The offender is said to have come by boat.", "why": "De dader = offender."},
+     {"q": "Bij de ___ in de fabriek raakte niemand gewond. (fire)", "x": "brand", "en": "Nobody was hurt in the fire at the factory.", "why": "De brand = fire."},
+     {"q": "___ de politie waren het twee jonge mannen. (according to)", "x": "Volgens", "alts": ["volgens"], "en": "According to the police it was two young men.", "why": "Volgens, then the verb next."},
+     {"q": "De inbrekers ___ koperen leidingen hebben gestolen.", "x": "zouden", "en": "The burglars are said to have stolen copper pipes.", "why": "Zouden + hebben gestolen: said, not proved."},
+     {"q": "De ___ hangt boven de deur en filmt iedereen. (security camera)", "x": "bewakingscamera", "en": "The security camera hangs above the door and films everyone.", "why": "De bewakingscamera."},
+     {"q": "De ___ kent alle buurtbewoners. (community police officer)", "x": "wijkagent", "en": "The community police officer knows all the local residents.", "why": "De wijkagent."},
+     {"q": "De ___ heeft de mensen in de straat een brief gestuurd. (mayor)", "x": "burgemeester", "en": "The mayor has sent the people in the street a letter.", "why": "De burgemeester."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "items": [
+     {"en": "There has been a break-in at our neighbours'.", "x": "Er is bij onze buren ingebroken.", "alts": ["Er is ingebroken bij onze buren.", "Bij onze buren is ingebroken.", "Bij onze buren is er ingebroken."], "why": "Er is ingebroken: the passive with er."},
+     {"en": "Copper has been stolen.", "x": "Er is koper gestolen.", "alts": ["Er werd koper gestolen."], "why": "Er is + participle."},
+     {"en": "I reported the theft to the police.", "x": "Ik heb aangifte gedaan van de diefstal.", "alts": ["Ik heb van de diefstal aangifte gedaan.", "Ik heb bij de politie aangifte gedaan van de diefstal.", "Ik heb aangifte gedaan van de diefstal bij de politie.", "Ik deed aangifte van de diefstal."], "why": "Aangifte doen van."},
+     {"en": "According to the police, the burglars came at night.", "x": "Volgens de politie kwamen de inbrekers 's nachts.", "alts": ["Volgens de politie zijn de inbrekers 's nachts gekomen.", "De inbrekers kwamen volgens de politie 's nachts.", "De inbrekers zijn volgens de politie 's nachts gekomen."], "why": "After volgens de politie, the verb comes next."},
+     {"en": "The police are looking for witnesses.", "x": "De politie zoekt getuigen.", "alts": ["De politie is op zoek naar getuigen."], "why": "De politie is singular: zoekt."},
+     {"en": "Two men have been arrested.", "x": "Er zijn twee mannen aangehouden.", "alts": ["Twee mannen zijn aangehouden.", "Er zijn twee mannen gearresteerd.", "Twee mannen zijn gearresteerd."], "why": "Zijn + participle: the passive in the perfect."},
+     {"en": "The mayor said the bridge would open on Monday.", "x": "De burgemeester zei dat de brug maandag open zou gaan.", "alts": ["De burgemeester zei dat de brug op maandag open zou gaan.", "De burgemeester zei dat de brug maandag zou opengaan.", "De burgemeester zei dat de brug op maandag zou opengaan.", "De burgemeester zei dat de brug maandag open zou zijn.", "De burgemeester zei dat de brug maandag weer open zou gaan."], "why": "A reported future: zou."},
+     {"en": "Did you see anything? (formal)", "x": "Heeft u iets gezien?", "alts": ["Hebt u iets gezien?", "Heeft u iets verdachts gezien?"], "why": "U heeft."}
+    ]},
+    {"kind": "gap", "title": "Back again", "help": "Write the rest of the sentence with the words in brackets. The verbs go last.", "items": [
+     {"q": "Toen we aankwamen, zagen we dat ___. (het water, al, was, gestegen)", "x": "het water al was gestegen", "alts": ["het water al gestegen was"], "en": "When we arrived, we saw that the water had already risen.", "why": "Verb last after dat."},
+     {"q": "Ze fietst niet meer sinds ___. (ze, op het ijs, is, gevallen)", "x": "ze op het ijs is gevallen", "alts": ["ze op het ijs gevallen is", "zij op het ijs is gevallen", "zij op het ijs gevallen is"], "en": "She hasn't cycled since she fell on the ice.", "why": "Verb last after sinds."},
+     {"q": "In de brief staat dat ___. (de aanvraag, binnen acht weken, wordt, behandeld)", "x": "de aanvraag binnen acht weken wordt behandeld", "alts": ["de aanvraag binnen acht weken behandeld wordt"], "en": "The letter says that the application will be dealt with within eight weeks.", "why": "The passive, verb last."},
+     {"q": "Weet u of ___? (de garage, morgen, wordt, gecontroleerd)", "x": "de garage morgen wordt gecontroleerd", "alts": ["de garage morgen gecontroleerd wordt"], "en": "Do you know if the garage is being inspected tomorrow?", "why": "Verb last after of."},
+     {"q": "Nadat ___, gingen we naar huis. (de brandweer, de kelder, had, leeggepompt)", "x": "de brandweer de kelder had leeggepompt", "alts": ["de brandweer de kelder leeggepompt had"], "en": "After the fire brigade had pumped out the cellar, we went home.", "why": "Verb last after nadat."},
+     {"q": "Op de website staat dat ___. (je, een vergunning, online, kunt, aanvragen)", "x": "je een vergunning online kunt aanvragen", "alts": ["je online een vergunning kunt aanvragen", "je een vergunning online aanvragen kunt", "je online een vergunning aanvragen kunt", "je een vergunning online aan kunt vragen", "je online een vergunning aan kunt vragen"], "en": "The website says that you can apply for a permit online.", "why": "Generic je; verb last after dat."},
+     {"q": "Het is jammer dat ___. (de oude brug, wordt, gesloten)", "x": "de oude brug wordt gesloten", "alts": ["de oude brug gesloten wordt"], "en": "It's a pity that the old bridge is being closed.", "why": "The passive, verb last."},
+     {"q": "Toen ___, was de zaag al weg. (Joost, bij het pakhuis, kwam)", "x": "Joost bij het pakhuis kwam", "en": "When Joost got to the warehouse, the saw had already gone.", "why": "Verb last after toen."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about something that happened in your town or street recently, like a news report: what happened, what the police or the council said, and what people say.", "checks": [
+      {"label": "Who said it: volgens, meldt, zei dat", "type": "regex", "pattern": "volgens|meldt|melden|zei dat|zeiden dat|laat weten|liet weten"},
+      {"label": "The past or the perfect", "type": "regex", "pattern": "\\b(was|waren|is|zijn|werd|werden|had|hadden)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Vorige week is er in onze straat ingebroken in twee auto's. Volgens de politie gebeurde het tussen twee en vier uur 's nachts. De inbrekers zouden met een scooter zijn gekomen. De politie zoekt getuigen."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-06-story",
+   "title": "A message on an envelope",
+   "band": "B1",
+   "recap": "Henk Visscher, who owns the warehouse, wanted the full rent although nobody could work there. Hanneke advised Clare on the phone to read the contract and take Joost with her, and in Henk's office they agreed on half the rent for February and March. Lida came from Terschelling to help Willemien, whose wrist is in plaster, and on the first evening she said that if she were Willemien, she would sell the house. Meanwhile the application for a permit to work in Willemien's garage is with the gemeente.",
+   "cast": [["Clare", "a furniture maker from Cork, runs Werkplaats Vos with Joost"], ["Noor", "a student who lodges at Willemien's"], ["Willemien", "72, owns the narrow house in the Appelstraat"], ["Lida", "69, Willemien's sister, staying for a few weeks"], ["Joost", "runs the workshop with Clare"], ["Ingrid Meijer", "46, deals with permits at the gemeente"], ["Erik Bosman", "63, a neighbour on the little street behind the Appelstraat"]],
+   "paras": [
+    [
+     {"x": "Half maart stond de aanvraag voor de garage op de website van de gemeente.", "en": "In the middle of March the application for the garage was on the gemeente's website."},
+     {"x": "Iedereen kon hem lezen, ook de buren.", "en": "Anyone could read it, the neighbours too."},
+     {"x": "Een week later sprak Ingrid Meijer een bericht in op de voicemail van de werkplaats.", "en": "A week later Ingrid Meijer left a message on the workshop's voicemail."},
+     {"x": "Goedemiddag, u spreekt met Ingrid Meijer van de gemeente. Er is een reactie gekomen op uw aanvraag. Wilt u mij terugbellen?", "en": "Good afternoon, this is Ingrid Meijer from the gemeente. There has been a response to your application. Would you ring me back?", "s": "Ingrid"},
+     {"x": "Clare belde meteen terug, maar Ingrid was in gesprek.", "en": "Clare rang back at once, but Ingrid was on another call."}
+    ],
+    [
+     {"x": "Om vijf uur ging de vaste telefoon in de Appelstraat, en Noor nam op.", "en": "At five o'clock the landline in the Appelstraat rang, and Noor answered."},
+     {"x": "Ze luisterde, zei een paar keer ja en schreef alles op de achterkant van een envelop.", "en": "She listened, said yes a few times and wrote everything on the back of an envelope."}
+    ],
+    [
+     {"x": "Bij het eten legde Noor de envelop naast het bord van Clare.", "en": "At dinner Noor put the envelope next to Clare's plate."},
+     {"x": "Mevrouw Meijer heeft gebeld. Ze zei dat een buurman bezwaar had, een meneer Bosman.", "en": "Mrs Meijer rang. She said that a neighbour had an objection, a Mr Bosman.", "s": "Noor"},
+     {"x": "Hij was bang voor het lawaai van de machines, en hij zou het ook op papier zetten.", "en": "He was worried about the noise of the machines, and he was going to put it in writing too.", "s": "Noor"},
+     {"x": "En ze vroeg of je haar voor vrijdag wilde terugbellen.", "en": "And she asked if you would ring her back before Friday.", "s": "Noor"},
+     {"x": "Bosman? Wie is dat?", "en": "Bosman? Who's that?", "s": "Clare"}
+    ],
+    [
+     {"x": "Willemien keek op van haar bord.", "en": "Willemien looked up from her plate."},
+     {"x": "Erik Bosman. Hij woont in het straatje achter ons, aan de andere kant van de heg.", "en": "Erik Bosman. He lives in the little street behind us, on the other side of the hedge.", "s": "Willemien"},
+     {"x": "Hij was ambtenaar, maar zijn leven was de cello. Hij heeft veertig jaar in een orkest gespeeld.", "en": "He was a civil servant, but the cello was his life. He played in an orchestra for forty years.", "s": "Willemien"},
+     {"x": "Zijn vrouw speelde viool. Ze is twee winters geleden overleden, en sindsdien speelt hij 's avonds alleen.", "en": "His wife played the violin. She died two winters ago, and since then he plays alone in the evenings.", "s": "Willemien"},
+     {"x": "Hij groet bijna niemand meer.", "en": "He hardly says hello to anyone any more.", "s": "Willemien"},
+     {"x": "En nu komen jullie naast hem zagen.", "en": "And now you're coming to saw next door to him.", "s": "Lida"},
+     {"x": "Clare dacht aan het grijze hoofd boven de heg, en aan de cello die opeens was gestopt.", "en": "Clare thought of the grey head above the hedge, and of the cello that had suddenly stopped."}
+    ],
+    [
+     {"x": "De volgende ochtend stond er een bericht op de website van de krant.", "en": "The next morning there was a report on the newspaper's website."},
+     {"x": "In de nacht van zaterdag op zondag was er ingebroken in drie lege pakhuizen in het Havenkwartier.", "en": "In the night from Saturday to Sunday there had been break-ins at three empty warehouses in the Havenkwartier."},
+     {"x": "Er waren koperen leidingen gestolen, en volgens de politie zouden de inbrekers met een boot zijn gekomen.", "en": "Copper pipes had been stolen, and according to the police the burglars may have come by boat."},
+     {"x": "Joost las het bericht en fietste meteen naar de kade.", "en": "Joost read the report and cycled straight to the quay."},
+     {"x": "Op de zolder van het pakhuis stonden de natte machines nog, maar de lintzaag was weg.", "en": "The wet machines were still in the loft of the warehouse, but the band saw was gone."},
+     {"x": "Clare, ze hebben de lintzaag meegenomen. Ik ga nu aangifte doen.", "en": "Clare, they've taken the band saw. I'm going to report it now.", "s": "Joost"},
+     {"x": "Op het politiebureau vroeg een agent of hij iets verdachts had gezien.", "en": "At the police station an officer asked him if he had seen anything suspicious."},
+     {"x": "Joost zei dat hij niets had gezien, maar dat de deur op vrijdag nog op slot was geweest.", "en": "Joost said he hadn't seen anything, but that the door had still been locked on Friday."}
+    ],
+    [
+     {"x": "Op vrijdagavond ging de vaste telefoon weer, en weer nam Noor op.", "en": "On Friday evening the landline rang again, and again Noor answered."},
+     {"x": "Ze luisterde lang. Toen kwam ze met de envelop de keuken in.", "en": "She listened for a long time. Then she came into the kitchen with the envelope."},
+     {"x": "Dat was meneer Bosman zelf. Hij was heel beleefd, en heel duidelijk.", "en": "That was Mr Bosman himself. He was very polite, and very clear.", "s": "Noor"},
+     {"x": "Hij zei dat hij bezwaar zou maken. Hij had het al eens eerder gedaan, zei hij, en toen had hij gewonnen.", "en": "He said he would object. He had done it once before, he said, and that time he had won.", "s": "Noor"},
+     {"x": "Niemand zei iets. Achter het huis, aan de andere kant van de heg, begon een cello te spelen.", "en": "Nobody said anything. Behind the house, on the other side of the hedge, a cello began to play."}
+    ]
+   ],
+   "gloss": [
+    {"x": "half maart", "en": "the middle of March"},
+    {"x": "de vaste telefoon", "en": "landline"},
+    {"x": "de achterkant", "en": "back"},
+    {"x": "het lawaai", "en": "noise"},
+    {"x": "opkijken (keek op)", "en": "to look up"},
+    {"x": "het straatje", "en": "little street"},
+    {"x": "de heg", "en": "hedge"},
+    {"x": "de cello", "en": "cello"},
+    {"x": "de viool", "en": "violin"},
+    {"x": "groeten", "en": "to greet, to say hello to"},
+    {"x": "opeens", "en": "suddenly"},
+    {"x": "koperen", "en": "copper (made of copper)"},
+    {"x": "de lintzaag", "en": "band saw"},
+    {"x": "het politiebureau", "en": "police station"},
+    {"x": "op slot", "en": "locked"},
+    {"x": "eens eerder", "en": "once before"},
+    {"x": "duidelijk", "en": "clear"},
+    {"x": "de machine (machines)", "en": "machine"}
+   ],
+   "questions": [
+    {"q": "What did Ingrid's first message say?", "options": ["The permit was ready.", "Someone had responded to the application.", "The garage was too small."], "answer": 1},
+    {"q": "Where did Noor write the message down?", "options": ["on the back of an envelope", "in a notebook", "on her phone"], "answer": 0},
+    {"q": "Why is Mr Bosman against the garage?", "options": ["He wants to buy it.", "He doesn't like Willemien.", "He's worried about the noise of the machines."], "answer": 2},
+    {"q": "By when should Clare ring Ingrid back? Answer in Dutch.", "accept": ["voor vrijdag", "vrijdag", "uiterlijk vrijdag", "voor vrijdag terugbellen", "voor of op vrijdag"]},
+    {"q": "What did Erik do for forty years?", "options": ["He taught music.", "He played the cello in an orchestra.", "He worked for the police."], "answer": 1},
+    {"q": "What happened two winters ago?", "options": ["Erik's wife died.", "Erik stopped playing.", "Erik moved to the little street."], "answer": 0},
+    {"q": "What had been stolen from the empty warehouses?", "options": ["bikes", "furniture", "copper pipes"], "answer": 2},
+    {"q": "What did Joost find in the loft?", "options": ["Everything had gone.", "The machines were there, but the band saw had gone.", "The door was locked."], "answer": 1},
+    {"q": "What did Mr Bosman say on Friday?", "options": ["He would object, and he had won once before.", "He would not object after all.", "He wanted to meet Clare at the garage."], "answer": 0}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-06-t1",
+   "title": "Notes on the kitchen table",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Clare, maandag 11.30 uur", "en": "Clare, Monday 11.30"},
+     {"x": "Mevrouw Van Dam heeft gebeld, over haar stoel met de groene zitting.", "en": "Mrs Van Dam rang, about her chair with the green seat."},
+     {"x": "Ze vroeg of hij al klaar was. Ze zei dat ze zaterdag visite kreeg.", "en": "She asked if it was ready yet. She said she had visitors coming on Saturday."},
+     {"x": "Ik heb gezegd dat je haar vandaag zou terugbellen. Ze is na drie uur thuis. Noor", "en": "I said you'd ring her back today. She's at home after three. Noor"}
+    ],
+    [
+     {"x": "Clare, dinsdag 9.00 uur", "en": "Clare, Tuesday 9.00"},
+     {"x": "Kees belde uit Zutphen. Hij vroeg hoe het met de machines ging.", "en": "Kees rang from Zutphen. He asked how the machines were doing."},
+     {"x": "Hij zei dat je het natte hout niet bij de verwarming moest zetten, want dan scheurt het.", "en": "He said you mustn't put the wet wood near the heating, because then it cracks."},
+     {"x": "Hij zei ook dat hij zijn oude schaaf zou meenemen, want die heb je misschien nodig.", "en": "He also said he would bring his old plane, because you might need it."},
+     {"x": "Hij komt volgende week kijken, en hij vroeg of iemand hem van het station kon halen. Noor", "en": "He's coming to have a look next week, and he asked if someone could pick him up from the station. Noor"}
+    ],
+    [
+     {"x": "Joost, 10.12 uur: Daan vroeg of we zaterdag naar het Repair Café komen. Ze hebben drie stoelen die niemand kan maken.", "en": "Joost, 10.12: Daan asked if we're coming to the Repair Café on Saturday. They've got three chairs nobody can fix."},
+     {"x": "Ik heb gezegd dat we om tien uur zouden komen. Is dat goed?", "en": "I said we'd come at ten. Is that all right?"},
+     {"x": "Lida, 12.40 uur: Wil iemand brood meenemen? Willemien zegt dat ze alleen wit brood wil. Ik vind het niks, maar goed.", "en": "Lida, 12.40: Will someone bring some bread? Willemien says she only wants white bread. I don't think much of it, but fine."},
+     {"x": "Samir, 17.05 uur: Ik ben zaterdag in Deventer. Mag ik 's avonds bij jullie komen eten?", "en": "Samir, 17.05: I'm in Deventer on Saturday. Can I come and eat with you in the evening?"},
+     {"x": "Ik kook wel. Ik neem m'n eigen messen mee, want die van Willemien zijn bot.", "en": "I'll do the cooking. I'll bring my own knives, because Willemien's are blunt."},
+     {"x": "Noor, 18.20 uur: Ik eet vanavond niet thuis. De briefjes voor Clare liggen onder de suikerpot. Niet weggooien!", "en": "Noor, 18.20: I'm not eating at home tonight. The notes for Clare are under the sugar bowl. Don't throw them away!"}
+    ]
+   ],
+   "gloss": [
+    {"x": "de zitting", "en": "seat (of a chair)"},
+    {"x": "visite krijgen", "en": "to have visitors"},
+    {"x": "scheuren", "en": "to crack, to split"},
+    {"x": "halen van", "en": "to pick up from"},
+    {"x": "Ik vind het niks.", "en": "I don't think much of it."},
+    {"x": "m'n", "en": "my (in speech and messages)"},
+    {"x": "bot", "en": "blunt"},
+    {"x": "de schaaf", "en": "plane (tool)"},
+    {"x": "de suikerpot", "en": "sugar bowl"},
+    {"x": "de machine (machines)", "en": "machine"}
+   ],
+   "questions": [
+    {"q": "What did Mrs Van Dam want to know?", "options": ["how much the chair cost", "if her chair was ready", "when the workshop opened"], "answer": 1},
+    {"q": "Why does she want the chair?", "options": ["She has visitors on Saturday.", "She's moving house.", "She wants to sell it."], "answer": 0},
+    {"q": "What did Kees say about the wet wood?", "options": ["Throw it away.", "Dry it as fast as you can.", "Don't put it near the heating."], "answer": 2},
+    {"q": "What did Kees ask?", "options": ["if he could stay the night", "if someone could pick him up from the station", "if the machines had been sold"], "answer": 1},
+    {"q": "What time will they go to the Repair Café, according to Joost? Answer in Dutch.", "accept": ["om tien uur", "tien uur", "10 uur", "om 10 uur", "om 10.00 uur", "zaterdag om tien uur", "zaterdag om 10 uur"]},
+    {"q": "What kind of bread does Willemien want?", "options": ["brown", "white", "none"], "answer": 1},
+    {"q": "What will Samir bring?", "options": ["his own knives", "a cake", "wine"], "answer": 0}
+   ]
+  },
+  {
+   "id": "b1-06-t2",
+   "title": "Break-ins at empty warehouses",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Inbraken in lege pakhuizen na hoog water", "en": "Break-ins at empty warehouses after high water"},
+     {"x": "In de nacht van zaterdag op zondag is er in het Havenkwartier in Deventer ingebroken in drie pakhuizen.", "en": "In the night from Saturday to Sunday there were break-ins at three warehouses in the Havenkwartier in Deventer."},
+     {"x": "De gebouwen stonden leeg sinds het hoge water van januari.", "en": "The buildings had stood empty since the high water in January."}
+    ],
+    [
+     {"x": "Volgens de politie hebben de inbrekers vooral koperen leidingen en kabels meegenomen.", "en": "According to the police, the burglars mainly took copper pipes and cables."},
+     {"x": "Bij een van de bedrijven werd ook gereedschap gestolen.", "en": "At one of the businesses tools were stolen too."},
+     {"x": "Hoeveel de buit waard is, is nog niet bekend.", "en": "How much the haul is worth isn't known yet."},
+     {"x": "Een van de eigenaren zegt dat de schade groter is dan de waarde van het koper, omdat de inbrekers ook deuren en muren hebben kapotgemaakt.", "en": "One of the owners says the damage is greater than the value of the copper, because the burglars also broke doors and walls."}
+    ],
+    [
+     {"x": "De daders zouden via de rivier zijn gekomen.", "en": "The offenders are said to have come by the river."},
+     {"x": "Een buurtbewoner vertelde dat ze rond drie uur 's nachts een motorboot had gehoord, vlak bij de kade.", "en": "A local resident said she had heard a motorboat close to the quay at about three in the morning."},
+     {"x": "Ze dacht eerst dat het de politie was, omdat daar 's nachts bijna nooit iemand vaart.", "en": "At first she thought it was the police, because hardly anybody goes by boat there at night."},
+     {"x": "Volgens de politie zijn de deuren aan de kant van het water opengebroken.", "en": "According to the police, the doors on the water side were forced open."}
+    ],
+    [
+     {"x": "Een woordvoerder van de gemeente laat weten dat lege gebouwen in het Havenkwartier de komende weken vaker worden gecontroleerd.", "en": "A spokesperson for the gemeente says that empty buildings in the Havenkwartier will be checked more often in the coming weeks."},
+     {"x": "Ook rijdt de politie 's nachts extra rondes door de wijk.", "en": "The police are also driving extra rounds through the area at night."},
+     {"x": "Er is nog niemand aangehouden.", "en": "Nobody has been arrested yet."}
+    ],
+    [
+     {"x": "De politie zoekt getuigen.", "en": "The police are looking for witnesses."},
+     {"x": "Heeft u in de nacht van zaterdag op zondag iets verdachts gezien of gehoord, of heeft u een bewakingscamera die op de kade is gericht? Neem dan contact op met de politie.", "en": "Did you see or hear anything suspicious in the night from Saturday to Sunday, or do you have a security camera pointed at the quay? Then get in touch with the police."},
+     {"x": "Ook de wijkagent vraagt buurtbewoners om goed op te letten.", "en": "The community police officer is also asking local residents to keep their eyes open."}
+    ],
+    [
+     {"x": "Hij geeft drie tips: doe deuren en ramen altijd op slot, zorg dat er 's nachts een lamp brandt, en zet dure spullen niet bij het raam.", "en": "He gives three tips: always lock doors and windows, make sure a light is on at night, and don't put expensive things by the window."},
+     {"x": "Wie het slachtoffer is geworden van een inbraak, kan aangifte doen op het politiebureau of online.", "en": "Anyone who has been the victim of a break-in can report it at the police station or online."}
+    ]
+   ],
+   "gloss": [
+    {"x": "vooral", "en": "mainly"},
+    {"x": "de kabel (kabels)", "en": "cable"},
+    {"x": "de buit", "en": "haul, loot"},
+    {"x": "de waarde", "en": "value"},
+    {"x": "kapotmaken (maakte kapot)", "en": "to break, to damage"},
+    {"x": "via", "en": "by way of"},
+    {"x": "vlak bij", "en": "close to"},
+    {"x": "openbreken (brak open, opengebroken)", "en": "to force open"},
+    {"x": "de woordvoerder", "en": "spokesperson"},
+    {"x": "laten weten", "en": "to let (people) know"},
+    {"x": "de ronde (rondes)", "en": "round, patrol"},
+    {"x": "gericht op", "en": "pointed at"},
+    {"x": "opletten (lette op)", "en": "to pay attention"},
+    {"x": "branden", "en": "to burn, to be on (a light)"}
+   ],
+   "questions": [
+    {"q": "When were the break-ins?", "options": ["on Saturday afternoon", "in the night from Saturday to Sunday", "on Sunday night"], "answer": 1},
+    {"q": "Why were the warehouses empty?", "options": ["They had been empty since the high water.", "They were for sale.", "They were being rebuilt."], "answer": 0},
+    {"q": "What did the burglars mainly take?", "options": ["machines", "furniture", "copper pipes and cables"], "answer": 2},
+    {"q": "Why is the damage bigger than the value of the copper?", "options": ["They also broke doors and walls.", "They set fire to a warehouse.", "They took a boat too."], "answer": 0},
+    {"q": "How did the burglars get there, people say?", "options": ["by car", "on foot along the quay", "by boat on the river"], "answer": 2},
+    {"q": "Why did the resident think it was the police at first?", "options": ["She saw blue lights.", "Hardly anyone goes by boat there at night.", "The police had told her."], "answer": 1},
+    {"q": "What will the gemeente do?", "options": ["check empty buildings more often", "close the Havenkwartier at night", "put up security cameras"], "answer": 0},
+    {"q": "Has anyone been arrested?", "options": ["Yes, two men.", "The article doesn't say.", "No, nobody yet."], "answer": 2},
+    {"q": "Where can you report a break-in? Answer in Dutch.", "accept": ["op het politiebureau of online", "op het politiebureau", "online", "bij de politie", "op het politiebureau en online", "online of op het politiebureau", "bij het politiebureau"]}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-06-h1",
+   "title": "Three voicemails",
+   "band": "B1",
+   "kind": "messages",
+   "speakersNote": "three messages on the workshop's voicemail",
+   "paras": [
+    [
+     {"x": "U heeft drie nieuwe berichten. Eerste bericht.", "en": "You have three new messages. First message.", "s": "Omroeper"},
+     {"x": "Goedemorgen, u spreekt met Ingrid Meijer van de gemeente, over de aanvraag voor de garage achter de Appelstraat.", "en": "Good morning, this is Ingrid Meijer from the gemeente, about the application for the garage behind the Appelstraat.", "s": "Ingrid"},
+     {"x": "Ik heb nog twee dingen nodig: een tekening van de garage, met de plek van de machines, en de tijden waarop u er wilt werken.", "en": "I need two more things: a drawing of the garage, showing where the machines go, and the times when you want to work there.", "s": "Ingrid"},
+     {"x": "Zou u die voor vijftien april kunnen mailen? Ik ben er van maandag tot en met donderdag. Dank u wel.", "en": "Could you email them before the fifteenth of April? I'm in from Monday to Thursday. Thank you.", "s": "Ingrid"}
+    ],
+    [
+     {"x": "Tweede bericht.", "en": "Second message.", "s": "Omroeper"},
+     {"x": "Goedemiddag, met Bart Kramer van de verzekeraar van de scooter, over het ongeluk van mevrouw Bos.", "en": "Good afternoon, this is Bart Kramer from the scooter's insurer, about Mrs Bos's accident.", "s": "Medewerker"},
+     {"x": "Het schadenummer is veertig, zeventien, tweeëntachtig. We hebben de verklaring van de getuige ontvangen, dank u.", "en": "The claim number is forty, seventeen, eighty-two. We've received the witness's statement, thank you.", "s": "Medewerker"},
+     {"x": "We hebben nog wel een brief van de huisarts of het ziekenhuis nodig, en de rekeningen van de taxi.", "en": "We do still need a letter from the GP or the hospital, and the taxi bills.", "s": "Medewerker"},
+     {"x": "Als u die binnen twee weken opstuurt, kunnen we het snel afhandelen.", "en": "If you send them within two weeks, we can deal with it quickly.", "s": "Medewerker"}
+    ],
+    [
+     {"x": "Derde bericht.", "en": "Third message.", "s": "Omroeper"},
+     {"x": "Ja, hallo, met Hans de Bruin. Ik heb een stoel bij jullie, een oude eikenhouten stoel van mijn vader.", "en": "Yes, hello, this is Hans de Bruin. You've got a chair of mine, an old oak chair that was my father's.", "s": "Hans"},
+     {"x": "Ik las in de krant over het hoge water in het Havenkwartier, en nu maak ik me een beetje zorgen. Is mijn stoel droog gebleven?", "en": "I read in the paper about the high water in the Havenkwartier, and now I'm a bit worried. Has my chair stayed dry?", "s": "Hans"},
+     {"x": "Ik ben tot vrijdag in het buitenland, maar u kunt me altijd een berichtje sturen. Bellen kan na zes uur 's avonds.", "en": "I'm abroad until Friday, but you can always send me a message. You can ring after six in the evening.", "s": "Hans"},
+     {"x": "Alvast bedankt.", "en": "Thanks in advance.", "s": "Hans"},
+     {"x": "Einde van de berichten.", "en": "End of messages.", "s": "Omroeper"}
+    ]
+   ],
+   "gloss": [
+    {"x": "de tekening", "en": "drawing"},
+    {"x": "tot en met", "en": "up to and including"},
+    {"x": "het schadenummer", "en": "claim number"},
+    {"x": "afhandelen (handelde af)", "en": "to deal with, to settle"},
+    {"x": "eikenhouten", "en": "oak (made of oak)"},
+    {"x": "zich zorgen maken", "en": "to worry"},
+    {"x": "alvast", "en": "in advance"},
+    {"x": "de machine (machines)", "en": "machine"},
+    {"x": "de verzekeraar", "en": "insurer"},
+    {"x": "mailen (mailde, gemaild)", "en": "to email"}
+   ],
+   "questions": [
+    {"q": "What does Ingrid need?", "options": ["a copy of the contract", "a drawing of the garage and the working times", "the names of the neighbours"], "answer": 1},
+    {"q": "By when should Clare email it? Answer in Dutch.", "accept": ["voor vijftien april", "voor 15 april", "15 april", "vijftien april", "voor de vijftiende april"]},
+    {"q": "On which days is Ingrid in?", "options": ["Monday to Thursday", "Monday to Friday", "Tuesday to Thursday"], "answer": 0},
+    {"q": "Who is the second caller?", "options": ["the workshop's insurer", "Willemien's doctor", "the insurer of the scooter"], "answer": 2},
+    {"q": "What is the claim number? Type it in figures.", "accept": ["40 17 82", "401782", "40.17.82"]},
+    {"q": "What does he still need?", "options": ["a letter from the doctor or hospital, and the taxi bills", "the witness's statement", "photos of the scooter"], "answer": 0},
+    {"q": "What is Hans worried about?", "options": ["that the workshop has closed", "that his chair got wet", "that the repair costs too much"], "answer": 1},
+    {"q": "When can you ring Hans?", "options": ["in the morning", "only after Friday", "after six in the evening"], "answer": 2}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-06-d1",
+   "title": "She said, he asked",
+   "lines": [
+    {"x": "Ze zei dat ze de volgende dag zou terugbellen.", "en": "She said she would ring back the next day."},
+    {"x": "Hij vroeg of de vergunning al klaar was.", "en": "He asked if the permit was ready yet."},
+    {"x": "Ingrid wilde weten wanneer we in de garage wilden beginnen.", "en": "Ingrid wanted to know when we wanted to start in the garage."},
+    {"x": "Noor schreef de boodschap op de achterkant van een envelop.", "en": "Noor wrote the message on the back of an envelope."},
+    {"x": "Volgens de politie zijn de inbrekers 's nachts gekomen.", "en": "According to the police, the burglars came at night."},
+    {"x": "De inbrekers zouden met een boot zijn gekomen.", "en": "The burglars are said to have come by boat."},
+    {"x": "Joost heeft op het politiebureau aangifte gedaan van diefstal.", "en": "Joost reported a theft at the police station."},
+    {"x": "Meneer Bosman zei dat hij bezwaar zou maken.", "en": "Mr Bosman said he would object."},
+    {"x": "Mevrouw Meijer is in gesprek. Kan ik een boodschap doorgeven?", "en": "Mrs Meijer is on another call. Can I take a message?"},
+    {"x": "De agent vroeg of hij iets verdachts had gezien.", "en": "The officer asked if he had seen anything suspicious."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-06-tr1",
+   "title": "What Ingrid said",
+   "intro": "Clare tells Joost about her phone call with Ingrid. After zei and vroeg, the verbs shift. Reageren op: to respond to.",
+   "lines": [
+    {"en": "I've spoken to Ingrid Meijer.", "x": "Ik heb Ingrid Meijer gesproken.", "alts": ["Ik heb met Ingrid Meijer gesproken.", "Ik heb met Ingrid Meijer gepraat.", "Ik heb Ingrid Meijer aan de telefoon gehad.", "Ik heb mevrouw Meijer gesproken.", "Ik heb met mevrouw Meijer gesproken."]},
+    {"en": "She said that a neighbour had responded to our application.", "x": "Ze zei dat een buurman op onze aanvraag had gereageerd.", "alts": ["Ze zei dat er een buurman op onze aanvraag had gereageerd.", "Ze zei dat een buurman had gereageerd op onze aanvraag.", "Ze zei dat er een buurman had gereageerd op onze aanvraag.", "Ze zei dat een buurman op onze aanvraag gereageerd had.", "Ze zei dat er een buurman op onze aanvraag gereageerd had.", "Zij zei dat een buurman op onze aanvraag had gereageerd."]},
+    {"en": "He had told her that he would object.", "x": "Hij had tegen haar gezegd dat hij bezwaar zou maken.", "alts": ["Hij had haar gezegd dat hij bezwaar zou maken.", "Hij had haar verteld dat hij bezwaar zou maken.", "Hij had tegen haar gezegd dat hij bezwaar ging maken.", "Hij had haar verteld dat hij bezwaar ging maken."]},
+    {"en": "She said the gemeente would decide within eight weeks.", "x": "Ze zei dat de gemeente binnen acht weken zou beslissen.", "alts": ["Ze zei dat de gemeente binnen acht weken een besluit zou nemen.", "Ze zei dat de gemeente binnen acht weken zou besluiten.", "Zij zei dat de gemeente binnen acht weken zou beslissen.", "Ze zei dat de gemeente binnen 8 weken zou beslissen."]},
+    {"en": "She asked if we had already talked to him.", "x": "Ze vroeg of we al met hem hadden gepraat.", "alts": ["Ze vroeg of we al met hem hadden gesproken.", "Ze vroeg of we al met hem gepraat hadden.", "Ze vroeg of we al met hem gesproken hadden.", "Ze vroeg of wij al met hem hadden gepraat.", "Ze vroeg of wij al met hem hadden gesproken.", "Zij vroeg of we al met hem hadden gepraat."]},
+    {"en": "She said we should talk to him first.", "x": "Ze zei dat we eerst met hem moesten praten.", "alts": ["Ze zei dat we eerst met hem moesten spreken.", "Ze zei dat wij eerst met hem moesten praten.", "Ze zei dat we eerst met hem zouden moeten praten.", "Ze zei dat we eerst met hem praten moesten.", "Zij zei dat we eerst met hem moesten praten."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-06-b1",
+   "title": "Your sister rang",
+   "sents": [
+    {"x": "Je zus heeft net gebeld.", "en": "Your sister has just rung."},
+    {"x": "Ze zei dat ze vanavond later thuis zou zijn.", "en": "She said she'd be home later this evening."},
+    {"x": "Ze moest een uur langer werken, zei ze.", "en": "She had to work an hour longer, she said."},
+    {"x": "Ze vroeg of jij de kinderen om vijf uur van school kon halen.", "en": "She asked if you could pick up the children from school at five."},
+    {"x": "Ze zei ook dat de auto weer was kapotgegaan.", "en": "She also said that the car had broken down again."},
+    {"x": "Ze klonk een beetje moe.", "en": "She sounded a bit tired."},
+    {"x": "Ik heb gezegd dat je om half vijf thuis zou zijn.", "en": "I said you'd be home at half past four."},
+    {"x": "Ze wil dat je haar even terugbelt.", "en": "She'd like you to ring her back."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-06-sc1",
+   "title": "Ringing the gemeente",
+   "brief": "You're Clare. You ring the gemeente and want to speak to Ingrid Meijer about your application for the garage. Say u.",
+   "turns": [
+    {"npc": "Gemeente Deventer, goedemiddag. Waarmee kan ik u helpen?", "npcEn": "Deventer council, good afternoon. How can I help you?", "intent": "Give your name and ask to speak to Ingrid Meijer.", "accept": ["Goedemiddag, u spreekt met Clare Doyle. Ik wil graag Ingrid Meijer spreken.", "Met Clare Doyle. Kan ik mevrouw Meijer spreken?", "Goedemiddag, met Clare Doyle van Werkplaats Vos. Is mevrouw Meijer er ook?"], "free": true, "require": [
+     {"label": "your name", "type": "regex", "pattern": "doyle|clare|spreekt met|\\bmet [A-Za-z]+"},
+     {"label": "Ingrid Meijer", "type": "regex", "pattern": "meijer|ingrid"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Een moment, ik kijk even. Mevrouw Meijer is op dit moment in gesprek.", "npcEn": "One moment, I'll just look. Mrs Meijer is on another call at the moment.", "intent": "Ask if she can put you through later.", "accept": ["Kunt u me later doorverbinden?", "Zou u mij straks kunnen doorverbinden?", "Kunt u mij over een kwartier doorverbinden?"], "free": true, "require": [
+     {"label": "put through later", "type": "regex", "pattern": "doorverbind|door (te )?verbinden|verbinden|later|straks|kwartier"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat gaat helaas niet, ze heeft daarna een vergadering. Wilt u een boodschap achterlaten?", "npcEn": "I'm afraid that won't work, she has a meeting after that. Would you like to leave a message?", "intent": "Say yes: you're ringing about the application for the garage, and you'd like her to ring you back.", "accept": ["Ja, graag. Ik bel over de aanvraag voor de garage. Wilt u vragen of ze me terugbelt?", "Graag. Het gaat over de aanvraag voor de garage achter de Appelstraat. Zou ze mij kunnen terugbellen?", "Ja. Wilt u doorgeven dat ik bel over de aanvraag voor de garage, en dat ik graag word teruggebeld?"], "free": true, "require": [
+     {"label": "the application for the garage", "type": "regex", "pattern": "aanvraag|garage|vergunning"},
+     {"label": "ring you back", "type": "regex", "pattern": "terugbel|terug (te )?bel|teruggebeld|bellen"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat noteer ik. Wat is uw nummer?", "npcEn": "I'll write that down. What's your number?", "intent": "Say your number is in the application, and that you can be reached all afternoon.", "accept": ["Mijn nummer staat in de aanvraag. Ik ben de hele middag bereikbaar.", "Het nummer staat op de aanvraag. Ik ben vanmiddag de hele tijd bereikbaar.", "Mijn nummer staat in de aanvraag, en ik ben de hele middag te bereiken."], "free": true, "require": [
+     {"label": "the number is in the application", "type": "regex", "pattern": "aanvraag|staat"},
+     {"label": "all afternoon", "type": "regex", "pattern": "middag|bereikbaar|te bereiken"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Goed. U kunt haar morgen ook direct bereiken, op toestel 3147.", "npcEn": "Fine. You can also reach her directly tomorrow, on extension 3147.", "intent": "You didn't catch the number. Ask her to repeat it, more slowly.", "accept": ["Sorry, kunt u het nummer herhalen? Iets langzamer, graag.", "Pardon, wat was het nummer? Kunt u het nog een keer zeggen?", "Kunt u dat nummer nog een keer langzaam zeggen?"], "free": true, "require": [
+     {"label": "ask her to repeat it", "type": "regex", "pattern": "herhalen|nog een keer|nog eens|wat was|pardon|langzaam"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Natuurlijk. Toestel drie, een, vier, zeven.", "npcEn": "Of course. Extension three, one, four, seven.", "intent": "Say the number back to check it, then thank her and say goodbye.", "accept": ["Drie, een, vier, zeven. Dank u wel, tot ziens.", "Dus toestel 3147. Bedankt, dag.", "3147. Dank u, tot ziens."], "free": true, "require": [
+     {"label": "the number back: 3147", "type": "regex", "pattern": "3 ?1 ?4 ?7|drie,? (een|één),? vier,? zeven"},
+     {"label": "thank her", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-06-k1",
+   "title": "Messages and news",
+   "brief": "Short questions want one or two sentences; Middle ones three to five. Each question says which it is.",
+   "prompts": [
+    {"x": "Hoe hoor jij het nieuws uit je stad: uit de krant, op de radio of online?", "en": "How do you hear the news from your town: from the paper, on the radio or online? (Short)", "s": "Willemien", "hints": ["Ik lees het meestal ...", "op de website van ...", "op de radio"], "model": [{"x": "Ik lees het meestal online, op de website van de lokale krant.", "en": "I usually read it online, on the local paper's website."}]},
+    {"role": "ask", "en": "Your colleague isn't there. Take a message: ask the caller's name and number. (Short)", "hints": ["Ze is er op dit moment niet.", "Met wie spreek ik?", "Wat is uw nummer?"], "model": [{"x": "Ze is er op dit moment niet. Met wie spreek ik, en wat is uw nummer?", "en": "She isn't here at the moment. Who am I speaking to, and what's your number?"}]},
+    {"role": "ask", "en": "Leave a voicemail for your dentist: you can't come on Tuesday. (Short)", "hints": ["U spreekt met ...", "Ik kan dinsdag helaas niet komen.", "Wilt u mij terugbellen?"], "model": [{"x": "Goedemorgen, u spreekt met Sam de Jong. Ik kan dinsdag helaas niet komen. Wilt u mij terugbellen voor een nieuwe afspraak?", "en": "Good morning, this is Sam de Jong. I'm afraid I can't come on Tuesday. Could you ring me back for a new appointment?"}]},
+    {"role": "ask", "en": "A friend rang for your partner. Pass on what she said and asked. (Middle)", "hints": ["Anna heeft gebeld.", "Ze zei dat ...", "Ze vroeg of ...", "Ze wil dat je ..."], "model": [{"x": "Anna heeft vanmiddag gebeld.", "en": "Anna rang this afternoon."}, {"x": "Ze zei dat ze zaterdag jarig was en een feestje gaf.", "en": "She said it was her birthday on Saturday and she was having a party."}, {"x": "Ze vroeg of we allebei konden komen.", "en": "She asked if we could both come."}, {"x": "Ze wil dat je haar voor donderdag terugbelt.", "en": "She'd like you to ring her back before Thursday."}]},
+    {"x": "Wat is er laatst in je buurt gebeurd? En wat zeiden de mensen erover?", "en": "What happened near you recently? And what did people say about it? (Middle)", "s": "Noor", "hints": ["Vorige week ...", "Volgens de buren ...", "Iemand vertelde dat ...", "De gemeente zei dat ..."], "model": [{"x": "Vorige week is de oude bakker in onze straat gestopt.", "en": "Last week the old baker's in our street closed."}, {"x": "Volgens de buren werd hij te oud voor het werk.", "en": "According to the neighbours, he was getting too old for the work."}, {"x": "Iemand vertelde dat zijn dochter de zaak misschien zou overnemen.", "en": "Someone said that his daughter might take the shop over."}, {"x": "Maar niemand weet of dat waar is.", "en": "But nobody knows if that's true."}]},
+    {"role": "ask", "en": "The person on the phone speaks too fast. Ask her to speak more slowly. (Short)", "hints": ["Kunt u iets langzamer praten?", "Sorry, ik versta u niet goed."], "model": [{"x": "Sorry, ik versta u niet goed. Kunt u iets langzamer praten?", "en": "Sorry, I can't quite follow you. Could you speak a bit more slowly?"}]},
+    {"x": "Vertel eens over een gerucht dat je ooit hebt gehoord en dat niet waar bleek te zijn.", "en": "Tell me about a rumour you once heard that turned out not to be true. (Middle)", "s": "Joost", "hints": ["Op mijn werk zeiden ze dat ...", "Iedereen beweerde dat ...", "Maar het bleek niet waar."], "model": [{"x": "Op mijn oude werk zeiden ze dat het bedrijf naar Duitsland zou verhuizen.", "en": "At my old job people said the company was going to move to Germany."}, {"x": "Iedereen beweerde dat het al besloten was.", "en": "Everyone claimed it had already been decided."}, {"x": "Een collega vertelde dat hij het van de baas zelf had gehoord.", "en": "A colleague said he had heard it from the boss himself."}, {"x": "Maar het bleek niet waar: het bedrijf zit er nog steeds.", "en": "But it turned out not to be true: the company is still there."}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-06-w1",
+   "title": "A phone note",
+   "prompt": "Write a phone note for a colleague: who rang, what they said, what they asked, what must be done by when, and why. 50 to 90 words.",
+   "minWords": 50,
+   "maxWords": 90,
+   "plan": ["Hoi ...,", "Who rang and when", "What they said: zei dat ...", "What they asked: vroeg of ...", "What must be done, by when, and why: want or omdat", "Your name"],
+   "checks": [
+    {"label": "At least 50 words", "type": "minWords", "n": 50},
+    {"label": "Who rang: ... heeft gebeld", "type": "regex", "pattern": "\\b(heeft|hebben)\\b[^.]*\\bgebeld\\b|\\b(belde|belden)\\b"},
+    {"label": "What they said: zei dat", "type": "regex", "pattern": "\\b(zei|zeiden|vertelde)\\b[^.]*\\bdat\\b"},
+    {"label": "What they asked: vroeg of", "type": "regex", "pattern": "\\bvroeg\\b[^.]*\\b(of|wanneer|waar|wie|hoe|waarom|wat|welke|hoeveel|om)\\b"},
+    {"label": "By when", "type": "regex", "pattern": "\\bvoor\\b|uiterlijk|vandaag|morgen|maandag|dinsdag|woensdag|donderdag|vrijdag|\\buur\\b"},
+    {"label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Hoi Mark, om tien uur heeft meneer Verbeek van de drukkerij gebeld. Hij zei dat de folders klaar waren, maar dat er een fout in het telefoonnummer stond. Hij vroeg of je de tekst nog een keer wilde controleren. Bel hem voor drie uur terug, want hij wil vandaag nog drukken. Morgen staat de machine stil. Zijn nummer staat in je mail. Groetjes, Lisa"
+  },
+  {
+   "id": "b1-06-w2",
+   "title": "You missed the meeting",
+   "prompt": "Write an email to a friend who missed a meeting of your street or your club: what the speakers said and asked, what was decided, and why. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Hoi ...,", "Where and when the meeting was", "What the speakers said: vertelde dat ...", "What someone asked: vroeg of ...", "What was decided, and why", "Groetjes"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "Start with a greeting", "type": "regex", "pattern": "^\\s*(hoi|hallo|hey|beste|lieve|dag)\\b"},
+    {"label": "What people said: zei dat, vertelde dat", "type": "regex", "pattern": "\\b(zei|zeiden|vertelde|vertelden|beweerde|meldde)\\b[^.]*\\bdat\\b"},
+    {"label": "What someone asked: vroeg of", "type": "regex", "pattern": "\\b(vroeg|vroegen)\\b[^.]*\\b(of|wanneer|waar|wie|hoe|waarom|wat|welke|hoeveel)\\b"},
+    {"label": "What was decided", "type": "regex", "pattern": "besloten|besluit|afgesproken|gekozen|beslist"},
+    {"label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Hoi Anouk, jammer dat je gisteren niet op de bewonersavond was! Bijna de hele straat was er. Eerst vertelde een vrouw van de gemeente dat ze in mei de stoep zouden repareren. Ze zei dat de werkzaamheden drie weken zouden duren. Meneer Jansen vroeg of we dan ergens anders moesten parkeren. Dat was zo, maar de gemeente zou een plek bij de school regelen. Daarna praatten we over het straatfeest. Sommige buren wilden het in juli, maar dan zijn veel mensen op vakantie. Uiteindelijk hebben we besloten dat het feest op 21 juni is, omdat het dan lang licht is. Ik heb gezegd dat jij misschien wilde helpen met de muziek. Is dat goed? Groetjes, Bram"
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"She said she was ill\": which one?", "options": ["Ze zei dat ze is ziek.", "Ze zei ze was ziek.", "Ze zei dat ze ziek was."], "answer": 2, "why": "dat, then the verb last, in the past.", "lesson": "b1-06-l1"},
+  {"kind": "choose", "q": "When was he going to come?", "x": "Hij beloofde dat hij de volgende dag zou komen.", "options": ["the next day", "that same day", "the day before"], "answer": 0, "why": "De volgende dag = the next day.", "lesson": "b1-06-l1"},
+  {"kind": "gap", "q": "Ik heb het niet gedaan. → Hij ontkende dat hij het ___ gedaan. (hebben)", "x": "had", "en": "He denied he had done it.", "why": "Perfect becomes past perfect.", "lesson": "b1-06-l1"},
+  {"kind": "gap", "q": "We verhuizen morgen. → Ze vertelden dat ze de volgende dag ___ verhuizen. (zullen)", "x": "zouden", "en": "They said they would move the next day.", "why": "The future becomes zouden.", "lesson": "b1-06-l1"},
+  {"kind": "type", "en": "He claimed he had been at home.", "x": "Hij beweerde dat hij thuis was geweest.", "alts": ["Hij beweerde dat hij thuis geweest was."], "why": "Beweren dat + the past perfect.", "lesson": "b1-06-l1"},
+  {"kind": "type", "en": "According to my sister, the film is very good.", "x": "Volgens mijn zus is de film heel goed.", "alts": ["Volgens mijn zus is de film erg goed.", "De film is volgens mijn zus heel goed.", "De film is volgens mijn zus erg goed.", "Volgens mijn zus is de film echt goed."], "why": "After volgens mijn zus, the verb comes next.", "lesson": "b1-06-l1"},
+  {"kind": "fix", "bad": "Volgens Noor Clare moet terugbellen.", "x": "Volgens Noor moet Clare terugbellen.", "en": "According to Noor, Clare has to ring back.", "why": "After volgens Noor, the verb comes next.", "lesson": "b1-06-l1"},
+  {"kind": "choose", "q": "What did he ask?", "x": "Hij vroeg hoe laat de winkel dichtging.", "options": ["where the shop was", "what time the shop closed", "if the shop was open"], "answer": 1, "why": "Hoe laat = what time.", "lesson": "b1-06-l2"},
+  {"kind": "choose", "q": "You answer the phone for your colleague, who's away. What do you say?", "options": ["Hij is er niet. Kan ik een boodschap doorgeven?", "Hij is er niet. Kan ik een boodschap doen?", "Hij is afwezig. Wilt u een boodschap maken?"], "answer": 0, "why": "Een boodschap doorgeven.", "lesson": "b1-06-l2"},
+  {"kind": "gap", "q": "Mijn buurvrouw vroeg ___ ik haar kat eten wilde geven.", "x": "of", "en": "My neighbour asked if I'd feed her cat.", "why": "A yes or no question: of.", "lesson": "b1-06-l2"},
+  {"kind": "gap", "q": "De agent vroeg ___ er was gebeurd.", "x": "wat", "en": "The officer asked what had happened.", "why": "Wat = what.", "lesson": "b1-06-l2"},
+  {"kind": "type", "en": "She asked where I lived.", "x": "Ze vroeg waar ik woonde.", "alts": ["Zij vroeg waar ik woonde.", "Ze vroeg waar ik woon."], "why": "The question word, then the verb last.", "lesson": "b1-06-l2"},
+  {"kind": "type", "en": "I'll just write it down.", "x": "Ik noteer het even.", "alts": ["Ik schrijf het even op.", "Ik noteer het.", "Ik schrijf het op."], "why": "Noteren = to write down.", "lesson": "b1-06-l2"},
+  {"kind": "fix", "bad": "Hij vroeg of kon ik hem helpen.", "x": "Hij vroeg of ik hem kon helpen.", "alts": ["Hij vroeg of ik hem helpen kon."], "en": "He asked if I could help him.", "why": "The verb goes last after of.", "lesson": "b1-06-l2"},
+  {"kind": "choose", "q": "What do the police say?", "x": "Volgens de politie is er niemand gewond geraakt.", "options": ["Two people were hurt.", "They don't know yet.", "Nobody was hurt."], "answer": 2, "why": "Niemand = nobody.", "lesson": "b1-06-l3"},
+  {"kind": "choose", "q": "Is it certain that the man stole the car?", "x": "De man zou de auto hebben gestolen.", "options": ["Yes, the police have proof.", "No, that's what is said.", "No, he bought it."], "answer": 1, "why": "Zou hebben gestolen = is said to have stolen.", "lesson": "b1-06-l3"},
+  {"kind": "gap", "q": "Vannacht is er ___ in de bakkerij. (inbreken)", "x": "ingebroken", "en": "There was a break-in at the baker's last night.", "why": "Inbreken, ingebroken.", "lesson": "b1-06-l3"},
+  {"kind": "gap", "q": "Ik wil graag aangifte ___ van inbraak.", "x": "doen", "en": "I'd like to report a break-in.", "why": "Aangifte doen.", "lesson": "b1-06-l3"},
+  {"kind": "type", "en": "There has been a break-in at the school.", "x": "Er is ingebroken in de school.", "alts": ["Er is in de school ingebroken.", "In de school is ingebroken.", "Er is bij de school ingebroken.", "Er is ingebroken bij de school.", "Bij de school is ingebroken."], "why": "Er is ingebroken.", "lesson": "b1-06-l3"},
+  {"kind": "type", "en": "The police are looking for the offender.", "x": "De politie zoekt de dader.", "alts": ["De politie is op zoek naar de dader."], "why": "De dader = offender.", "lesson": "b1-06-l3"},
+  {"kind": "order", "en": "The burglars are said to have come at night.", "x": "De inbrekers zouden 's nachts zijn gekomen.", "alts": ["De inbrekers zouden 's nachts gekomen zijn."], "chips": ["De", "inbrekers", "zouden", "'s", "nachts", "zijn", "gekomen"], "why": "Zou + participle + zijn: said, not proved.", "lesson": "b1-06-l3"},
+  {"kind": "fix", "bad": "Mijn buurman heeft aangifte gemaakt van inbraak.", "x": "Mijn buurman heeft aangifte gedaan van inbraak.", "alts": ["Mijn buurman heeft van inbraak aangifte gedaan."], "en": "My neighbour has reported a break-in.", "why": "Aangifte doen.", "lesson": "b1-06-l3"}
+ ]
+}

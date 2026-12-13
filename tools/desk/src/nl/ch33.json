@@ -1,0 +1,882 @@
+{
+ "id": "b1-05",
+ "band": "B1",
+ "n": 5,
+ "title": "If I were you: zou, advice and the rent",
+ "goal": "Say what would happen if things were different, give advice, and negotiate about rent and repairs.",
+ "canDo": [
+  "Talk about what isn't real: Als ik tijd had, zou ik ...",
+  "Give and ask for advice: Als ik jou was, zou ik ...; Wat zou jij doen?",
+  "Use a condition without als: Heb je vragen, bel dan",
+  "Negotiate with a landlord about rent and repairs"
+ ],
+ "lessons": [
+  {
+   "id": "b1-05-l1",
+   "title": "If I had money, I would: zou for what isn't real",
+   "canDo": "Say what would happen if things were different: Als ik geld had, zou ik een huis kopen.",
+   "intro": "For something that isn't real, now or in the future: als + the simple past, then zou or zouden + infinitive. Then the words for renting a home.",
+   "words": [
+    {"x": "de woning", "en": "home, dwelling"},
+    {"x": "de huurwoning", "en": "rented home"},
+    {"x": "de koopwoning", "en": "home you own"},
+    {"x": "de flat (flats)", "en": "flat"},
+    {"x": "de woningcorporatie", "en": "housing association"},
+    {"x": "de huurder", "en": "tenant"},
+    {"x": "het huurcontract", "en": "tenancy agreement"},
+    {"x": "de huurprijs (huurprijzen)", "en": "rent"},
+    {"x": "de huurverhoging", "en": "rent increase"},
+    {"x": "de huurtoeslag", "en": "housing benefit"},
+    {"x": "de servicekosten", "en": "service charges"},
+    {"x": "de hypotheek (hypotheken)", "en": "mortgage"},
+    {"x": "het gebrek (gebreken)", "en": "defect, fault"},
+    {"x": "de lekkage", "en": "leak"},
+    {"x": "de schimmel", "en": "mould"},
+    {"x": "het vocht", "en": "damp"},
+    {"x": "vochtig", "en": "damp"},
+    {"x": "de reparatie (reparaties)", "en": "repair"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Form"},
+    {"t": "p", "html": "<b>als</b> + the simple past, then <b>zou</b> or <b>zouden</b> + infinitive. The als clause has the verb last. When it comes first, the main clause starts with zou: <i>Als ik tijd had, zou ik komen.</i>"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["ik zou wonen", "I would live"],
+     ["jij zou wonen, zou jij wonen?", "you would live, would you live?"],
+     ["u zou wonen", "you would live (formal)"],
+     ["hij, zij zou wonen", "he, she would live"],
+     ["wij zouden wonen", "we would live"],
+     ["jullie zouden wonen", "you would live (more than one)"],
+     ["zij zouden wonen", "they would live"]
+    ]},
+    {"t": "h", "text": "Als first or last"},
+    {"t": "ex", "items": [
+     {"x": "Als ik geld had, zou ik een eigen pand kopen.", "en": "If I had money, I'd buy a building of my own."},
+     {"x": "Als het pakhuis droog was, zouden we daar werken.", "en": "If the warehouse were dry, we'd be working there."},
+     {"x": "Ik zou verhuizen als ik een goedkopere woning kon vinden.", "en": "I'd move if I could find a cheaper home."},
+     {"x": "Als we meer ruimte hadden, zouden we meer klanten kunnen helpen.", "en": "If we had more room, we could help more customers."}
+    ]},
+    {"t": "h", "text": "With a modal"},
+    {"t": "list", "items": [
+     "<i>zou kunnen</i>: could",
+     "<i>zou moeten</i>: should",
+     "<i>zou willen</i>: would like",
+     "In the als clause, the past of the modal: <i>Als ik kon, zou ik blijven.</i>: If I could, I'd stay."
+    ]},
+    {"t": "h", "text": "Wishes and questions"},
+    {"t": "list", "items": [
+     "<i>Ik wou dat ik meer tijd had.</i>: I wish I had more time. <i>Wou</i> is usual here; <i>wilde</i> is also right.",
+     "<i>Wat zou je doen als ...?</i>: What would you do if ...?",
+     "<i>Waar zou je wonen als je kon kiezen?</i>: Where would you live if you could choose?"
+    ]},
+    {"t": "h", "text": "About the past"},
+    {"t": "p", "html": "<i>Als ik het had geweten, was ik eerder gekomen</i>, or <i>..., zou ik eerder zijn gekomen</i>: If I'd known, I would have come earlier. You read and hear both."},
+    {"t": "h", "text": "Renting"},
+    {"t": "list", "items": [
+     "<i>De huur is te hoog.</i>: The rent is too high.",
+     "<i>Er zit schimmel in de badkamer.</i>: There's mould in the bathroom.",
+     "<i>De huurprijs wordt per 1 juli verhoogd.</i>: The rent goes up from 1 July.",
+     "<i>huur betalen</i>: to pay rent",
+     "<i>recht hebben op huurtoeslag</i>: to be entitled to housing benefit",
+     "<i>last hebben van schimmel</i>: to have trouble with mould",
+     "<i>een woning zoeken</i>: to look for a home"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Als ik tijd had, ik zou komen</i> is wrong: <i>Als ik tijd had, zou ik komen</i>.<br><i>Als ik het zou weten</i> is heard, but write <i>Als ik het wist</i>."}
+   ],
+   "rules": [
+    "Not real: als + simple past, then zou + infinitive: Als ik tijd had, zou ik komen",
+    "After the als clause the verb comes next: ..., zou ik ...",
+    "zou kunnen = could, zou moeten = should, zou willen = would like",
+    "Ik wou dat ... = I wish ..."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Will she help you?", "x": "Als ik tijd had, zou ik je helpen.", "options": ["Yes, she has time.", "No, she hasn't got time.", "Yes, tomorrow."], "answer": 1, "why": "Als ik tijd had: she hasn't got time."},
+     {"q": "\"If I were rich, I'd buy a house\": which one?", "options": ["Als ik rijk was, zou ik een huis kopen.", "Als ik rijk was, ik zou een huis kopen.", "Als ik rijk ben, zou ik een huis kopen."], "answer": 0, "why": "Als + past, then zou first."},
+     {"q": "Is the warehouse dry?", "x": "Als het pakhuis droog was, zouden we er weer kunnen werken.", "options": ["Yes, it's dry again.", "It doesn't say.", "No, it isn't."], "answer": 2, "why": "Als het pakhuis droog was: it isn't."},
+     {"q": "What's the problem in the bathroom?", "x": "Er zit al maanden schimmel in de badkamer.", "options": ["no hot water", "mould", "a leak in the roof"], "answer": 1, "why": "De schimmel = mould."},
+     {"q": "What does she wish?", "x": "Ik wou dat ik een tuin had.", "options": ["She'd like a garden.", "She has a garden.", "She wants to sell her garden."], "answer": 0, "why": "Ik wou dat = I wish."},
+     {"q": "You'd move if you could find a cheaper flat. What do you say?", "options": ["Ik zou verhuizen als ik kon een goedkopere flat vinden.", "Ik zal verhuizen als ik een goedkopere flat kon vinden.", "Ik zou verhuizen als ik een goedkopere flat kon vinden."], "answer": 2, "why": "Zou, and the verbs last after als."},
+     {"q": "What does he get?", "x": "Hij heeft recht op huurtoeslag.", "options": ["a cheaper flat", "housing benefit", "a rent increase"], "answer": 1, "why": "Recht hebben op = to be entitled to."},
+     {"q": "Where would he live?", "x": "Als hij kon kiezen, zou hij in Zwolle wonen.", "options": ["in Zwolle", "anywhere but Zwolle", "where he lives now"], "answer": 0, "why": "Zou hij in Zwolle wonen = he'd live in Zwolle."}
+    ]},
+    {"kind": "gap", "title": "Zou and the past", "help": "Put the verb in brackets in the right form.", "items": [
+     {"q": "Als ik meer tijd ___, zou ik vaker sporten. (hebben)", "x": "had", "en": "If I had more time, I'd do more sport.", "why": "Not real: als + the past."},
+     {"q": "Als het niet zo duur was, ___ we hier blijven. (zullen)", "x": "zouden", "en": "If it weren't so expensive, we'd stay here.", "why": "We: zouden."},
+     {"q": "Als je kon kiezen, waar ___ je dan wonen? (zullen)", "x": "zou", "en": "If you could choose, where would you live?", "why": "Je: zou."},
+     {"q": "Als de huur lager ___, zou ik de flat nemen. (zijn)", "x": "was", "en": "If the rent were lower, I'd take the flat.", "why": "Als + the past: was."},
+     {"q": "Als jullie een tuin hadden, ___ jullie dan een hond nemen? (zullen)", "x": "zouden", "en": "If you had a garden, would you get a dog?", "why": "Jullie: zouden."},
+     {"q": "Ik ___ dat ik een grotere woning had. (willen)", "x": "wou", "alts": ["wilde"], "en": "I wish I had a bigger home.", "why": "Ik wou dat = I wish."},
+     {"q": "Als ik ___, zou ik je helpen. (kunnen)", "x": "kon", "en": "If I could, I'd help you.", "why": "The past of the modal in the als clause: kon."},
+     {"q": "Als de verhuurder het dak repareerde, ___ er geen lekkage meer zijn. (zullen)", "x": "zou", "en": "If the landlord repaired the roof, there'd be no more leak.", "why": "Er zou ... zijn: there would be."},
+     {"q": "Als we een hypotheek ___, zouden we een huis kopen. (krijgen)", "x": "kregen", "en": "If we got a mortgage, we'd buy a house.", "why": "Krijgen, kreeg, kregen."},
+     {"q": "Als het in de kelder niet zo vochtig ___, zouden we er dozen bewaren. (zijn)", "x": "was", "en": "If it weren't so damp in the cellar, we'd keep boxes there.", "why": "Als + the past: was."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "Ik zou vaker naar het theater gaan als ___. (ik, meer tijd, hebben)", "x": "ik meer tijd had", "en": "I'd go to the theatre more often if I had more time.", "why": "Verb last after als, in the past."},
+     {"q": "We zouden in de stad blijven wonen als ___. (de huur, niet zo hoog, zijn)", "x": "de huur niet zo hoog was", "en": "We'd stay living in town if the rent weren't so high.", "why": "Verb last after als: was."},
+     {"q": "Als ___, zou ik meteen verhuizen. (ik, een goedkope flat, kunnen vinden)", "x": "ik een goedkope flat kon vinden", "alts": ["ik een goedkope flat vinden kon"], "en": "If I could find a cheap flat, I'd move at once.", "why": "Verb last after als, the modal in the past."},
+     {"q": "Ze zou de flat nemen als ___. (er, geen schimmel, in de badkamer, zitten)", "x": "er geen schimmel in de badkamer zat", "en": "She'd take the flat if there were no mould in the bathroom.", "why": "Verb last after als: zat."},
+     {"q": "Als ___, zouden we elke dag kunnen werken. (het pakhuis, droog, zijn)", "x": "het pakhuis droog was", "en": "If the warehouse were dry, we could work every day.", "why": "Verb last after als: was."},
+     {"q": "Ik wou dat ___. (mijn buren, minder geluid, maken)", "x": "mijn buren minder geluid maakten", "en": "I wish my neighbours made less noise.", "why": "Verb last after dat, in the past."},
+     {"q": "Hij zou huurtoeslag krijgen als ___. (hij, minder, verdienen)", "x": "hij minder verdiende", "en": "He'd get housing benefit if he earned less.", "why": "Verb last after als: verdiende."},
+     {"q": "Wat zou je doen als ___? (je, de loterij, winnen)", "x": "je de loterij won", "alts": ["jij de loterij won"], "en": "What would you do if you won the lottery?", "why": "Winnen, won. Verb last after als."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "If I had time, I would come.", "x": "Als ik tijd had, zou ik komen.", "alts": ["Ik zou komen als ik tijd had."], "why": "Als + past, then zou first."},
+     {"en": "The rent is too high.", "x": "De huur is te hoog.", "alts": ["De huurprijs is te hoog."], "why": "Te hoog = too high."},
+     {"en": "There's mould in the bathroom.", "x": "Er zit schimmel in de badkamer.", "alts": ["Er is schimmel in de badkamer."], "why": "Er zit: there is, inside something."},
+     {"en": "I wish I had a bigger flat.", "x": "Ik wou dat ik een grotere flat had.", "alts": ["Ik wilde dat ik een grotere flat had."], "why": "Ik wou dat + the past."},
+     {"en": "What would you do? (to a friend)", "x": "Wat zou jij doen?", "alts": ["Wat zou je doen?"], "why": "Zou + infinitive."},
+     {"en": "We would live here if it weren't so damp.", "x": "We zouden hier wonen als het niet zo vochtig was.", "alts": ["Als het niet zo vochtig was, zouden we hier wonen.", "Wij zouden hier wonen als het niet zo vochtig was.", "Als het niet zo vochtig was, zouden wij hier wonen."], "why": "Not real now: als + past, zouden."},
+     {"en": "If the landlord repaired the leak, we'd pay the rent.", "x": "Als de verhuurder de lekkage repareerde, zouden we de huur betalen.", "alts": ["We zouden de huur betalen als de verhuurder de lekkage repareerde.", "Als de verhuurder het lek repareerde, zouden we de huur betalen.", "We zouden de huur betalen als de verhuurder het lek repareerde.", "Als de verhuurder de lekkage repareerde, zouden wij de huur betalen.", "Als de verhuurder het lek repareerde, zouden wij de huur betalen."], "why": "Als + past, then zouden first."},
+     {"en": "She's entitled to housing benefit.", "x": "Ze heeft recht op huurtoeslag.", "why": "Recht hebben op."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences: what would you change about your home or your life if you could? Use als and zou.", "checks": [
+      {"label": "zou or zouden", "type": "regex", "pattern": "\\bzou(den)?\\b"},
+      {"label": "A clause with als", "type": "regex", "pattern": "\\bals\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Als ik meer geld had, zou ik een huis met een tuin kopen. Ik zou dan elke ochtend buiten koffie drinken. Als ik kon kiezen, zou ik dichter bij de zee wonen. Ik wou dat mijn werk niet zo ver weg was."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-05-l2",
+   "title": "If I were you: advice, and conditions without als",
+   "canDo": "Give and ask for advice, and say if without als: Heb je vragen, bel dan.",
+   "intro": "Advice with zou: Als ik jou was, zou ik ... Then a condition without als: the verb first, then dan and the main clause.",
+   "words": [
+    {"x": "adviseren", "en": "to advise"},
+    {"x": "aanraden (raadde aan or ried aan, aangeraden) (NT2Lex B2)", "en": "to recommend, to advise"},
+    {"x": "de raad", "en": "advice"},
+    {"x": "de oplossing", "en": "solution"},
+    {"x": "de mogelijkheid (mogelijkheden)", "en": "possibility"},
+    {"x": "overwegen (overwoog, overwogen)", "en": "to consider"},
+    {"x": "nadenken over (dacht na, nagedacht)", "en": "to think about"},
+    {"x": "de keuze (keuzes)", "en": "choice"},
+    {"x": "het voordeel (voordelen)", "en": "advantage"},
+    {"x": "het nadeel (nadelen)", "en": "disadvantage"},
+    {"x": "verstandig", "en": "sensible, wise"},
+    {"x": "dom", "en": "stupid"},
+    {"x": "gevaarlijk", "en": "dangerous"},
+    {"x": "de moeite", "en": "trouble, effort"},
+    {"x": "eventueel", "en": "possibly, if need be"},
+    {"x": "anders", "en": "otherwise, different"},
+    {"x": "de twijfel", "en": "doubt"},
+    {"x": "de zekerheid", "en": "certainty, security"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Giving advice"},
+    {"t": "p", "html": "To a friend: <b>Als ik jou was, zou ik ...</b> To someone you call u: <b>Als ik u was, zou ik ...</b> Or simply <b>Ik zou ...</b>"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Als ik jou was, zou ik de verhuurder bellen.", "If I were you, I'd ring the landlord."],
+     ["Als ik u was, zou ik het schriftelijk vragen.", "If I were you, I'd ask in writing."],
+     ["Ik zou eerst het contract lezen.", "I'd read the contract first."],
+     ["Je zou een brief kunnen sturen.", "You could send a letter."],
+     ["Je zou eens met je buurman moeten praten.", "You should have a talk with your neighbour."],
+     ["Het zou beter zijn om te wachten.", "It would be better to wait."],
+     ["Het lijkt me verstandig om eerst te bellen.", "I think it would be sensible to ring first."],
+     ["Zou het niet beter zijn als je bleef?", "Wouldn't it be better if you stayed?"]
+    ]},
+    {"t": "h", "text": "Asking and answering"},
+    {"t": "list", "items": [
+     "<i>Wat zou jij doen?</i>: What would you do?",
+     "<i>Wat raad je me aan?</i>: What do you advise me to do?",
+     "<i>Heb je een tip?</i>: Have you got a tip?",
+     "<i>Ik zou het niet doen.</i>: I wouldn't do it.",
+     "<i>Dat zou ik niet doen als ik jou was.</i>: I wouldn't do that if I were you.",
+     "<i>Ik raad je aan om eerst te bellen.</i>: I'd advise you to ring first."
+    ]},
+    {"t": "h", "text": "A condition without als"},
+    {"t": "p", "html": "Start with the verb, then the main clause with <b>dan</b> and the verb straight after it. It means the same as a clause with als, and you find it in speech, notices and letters."},
+    {"t": "ex", "items": [
+     {"x": "Heb je vragen, bel dan.", "en": "If you have any questions, give us a ring."},
+     {"x": "Is de huur te hoog, dan kun je huurtoeslag aanvragen.", "en": "If the rent's too high, you can apply for housing benefit."},
+     {"x": "Wil je meer weten, kijk dan op de website.", "en": "If you want to know more, have a look at the website."},
+     {"x": "Regent het morgen, dan blijven we thuis.", "en": "If it rains tomorrow, we'll stay at home."}
+    ]},
+    {"t": "h", "text": "Eventueel"},
+    {"t": "p", "html": "<i>eventueel</i> means possibly, if need be: <i>Eventueel kunnen we zaterdag komen.</i> Eventually is <i>uiteindelijk</i>."},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": [
+     "<i>de moeite waard</i>: worth it",
+     "<i>een keuze maken</i>: to make a choice",
+     "<i>goede raad</i>: good advice",
+     "<i>nadenken over</i>: to think about"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Als ik jij was</i> is wrong: <i>Als ik jou was</i>.<br><i>Heb je vragen, dan je belt</i> is wrong: <i>Heb je vragen, dan bel je</i>.<br><i>Ik advies je</i> is wrong: <i>Ik adviseer je</i> or <i>Ik raad je aan</i>."}
+   ],
+   "rules": [
+    "Als ik jou was, zou ik ... (to u: Als ik u was)",
+    "Je zou ... kunnen = you could. Je zou ... moeten = you should",
+    "Without als: verb first, then dan + verb: Heb je vragen, bel dan.",
+    "eventueel = possibly, if need be. Eventually = uiteindelijk"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "What would she do first?", "x": "Als ik jou was, zou ik de verhuurder eerst bellen.", "options": ["write to the landlord", "wait for the landlord", "ring the landlord"], "answer": 2, "why": "Bellen = to ring."},
+     {"q": "A friend asks what you'd do. You'd wait. What do you say?", "options": ["Als ik jij was, zou ik wachten.", "Als ik jou was, zou ik wachten.", "Als ik jou was, ik zou wachten."], "answer": 1, "why": "Als ik jou was, then zou first."},
+     {"q": "When should you ring?", "x": "Heeft u vragen, bel ons dan op maandag.", "options": ["if you have questions, on Monday", "every Monday", "never on a Monday"], "answer": 0, "why": "Heeft u vragen = if you have questions."},
+     {"q": "Will they come on Saturday?", "x": "Eventueel kunnen we zaterdag komen.", "options": ["Yes, for sure.", "No, never on Saturday.", "Perhaps, if need be."], "answer": 2, "why": "Eventueel = possibly, if need be."},
+     {"q": "Is the course worth it?", "x": "Die cursus is echt de moeite waard.", "options": ["Yes, it is.", "No, it isn't.", "Only in summer."], "answer": 0, "why": "De moeite waard = worth it."},
+     {"q": "\"You could send a letter\": which one?", "options": ["Je zou kunnen een brief sturen.", "Je zou een brief kunnen sturen.", "Je zou een brief kan sturen."], "answer": 1, "why": "Zou second, kunnen and sturen at the end."},
+     {"q": "What's good about the flat?", "x": "Het voordeel van deze flat is de lift.", "options": ["the price", "the garden", "the lift"], "answer": 2, "why": "Het voordeel = the advantage."},
+     {"q": "Your friend wants to cycle home across the ice. What do you say?", "options": ["Dat zou ik niet doen. Het is gevaarlijk.", "Dat zou ik niet doen. Het is verstandig.", "Dat zou ik doen. Het is gevaarlijk."], "answer": 0, "why": "Gevaarlijk = dangerous."}
+    ]},
+    {"kind": "gap", "title": "Advice and conditions", "help": "Write the missing word.", "items": [
+     {"q": "Als ik ___ was, zou ik het niet doen.", "x": "jou", "en": "If I were you, I wouldn't do it.", "why": "Als ik jou was."},
+     {"q": "Als ik u ___, zou ik het schriftelijk vragen.", "x": "was", "en": "If I were you, I'd ask in writing.", "why": "Als ik u was: the past of zijn."},
+     {"q": "Je ___ eens met je buurman moeten praten.", "x": "zou", "en": "You should have a talk with your neighbour.", "why": "Zou ... moeten = should."},
+     {"q": "Heb je vragen, bel ___.", "x": "dan", "en": "If you have any questions, give me a ring.", "why": "Without als: dan in the main clause."},
+     {"q": "___ het morgen, dan blijven we thuis. (regenen)", "x": "Regent", "alts": ["regent"], "en": "If it rains tomorrow, we'll stay at home.", "why": "Without als, the verb comes first."},
+     {"q": "___ je meer weten, kijk dan op de website. (willen)", "x": "Wil", "alts": ["wil"], "en": "If you want to know more, have a look at the website.", "why": "Without als, the verb comes first."},
+     {"q": "Is de huur te hoog, dan ___ je huurtoeslag aanvragen. (kunnen)", "x": "kun", "alts": ["kan"], "en": "If the rent's too high, you can apply for housing benefit.", "why": "After dan, the verb comes next."},
+     {"q": "Ik ___ je aan om eerst het contract te lezen. (aanraden)", "x": "raad", "en": "I'd advise you to read the contract first.", "why": "Aanraden splits: ik raad je aan."},
+     {"q": "Het lijkt me ___ om eerst te bellen. (sensible)", "x": "verstandig", "en": "I think it would be sensible to ring first.", "why": "Verstandig = sensible."},
+     {"q": "Vandaag moeten we een ___ maken: de flat of het huis.", "x": "keuze", "en": "Today we have to make a choice: the flat or the house.", "why": "Een keuze maken = to make a choice."}
+    ]},
+    {"kind": "fix", "title": "Find the mistake", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Als ik jij was, zou ik bellen.", "x": "Als ik jou was, zou ik bellen.", "en": "If I were you, I'd ring.", "why": "Als ik jou was."},
+     {"bad": "Als ik tijd had, ik zou je helpen.", "x": "Als ik tijd had, zou ik je helpen.", "en": "If I had time, I'd help you.", "why": "After the als clause the verb comes next."},
+     {"bad": "Heb je vragen, dan je belt mij.", "x": "Heb je vragen, dan bel je mij.", "alts": ["Heb je vragen, dan bel je me.", "Heb je vragen, bel mij dan.", "Heb je vragen, bel me dan."], "en": "If you have any questions, ring me.", "why": "After dan, the verb comes next."},
+     {"bad": "Ik advies je om te wachten.", "x": "Ik adviseer je om te wachten.", "alts": ["Ik adviseer je te wachten.", "Ik raad je aan om te wachten.", "Ik raad je aan te wachten."], "en": "I advise you to wait.", "why": "Het advies is the noun; the verb is adviseren."},
+     {"bad": "Eventueel verkocht ze het huis na veertig jaar.", "x": "Uiteindelijk verkocht ze het huis na veertig jaar.", "en": "Eventually she sold the house after forty years.", "why": "Eventually = uiteindelijk."},
+     {"bad": "Als de huur lager is, zou ik de flat nemen.", "x": "Als de huur lager was, zou ik de flat nemen.", "en": "If the rent were lower, I'd take the flat.", "why": "Not real: als + the past."},
+     {"bad": "Als ik kan, zou ik blijven.", "x": "Als ik kon, zou ik blijven.", "en": "If I could, I'd stay.", "why": "The past of the modal: kon."},
+     {"bad": "Ik wou dat ik meer tijd heb.", "x": "Ik wou dat ik meer tijd had.", "alts": ["Ik wilde dat ik meer tijd had."], "en": "I wish I had more time.", "why": "Ik wou dat + the past."},
+     {"bad": "Regent het morgen, we blijven thuis.", "x": "Regent het morgen, dan blijven we thuis.", "alts": ["Regent het morgen, dan blijven wij thuis."], "en": "If it rains tomorrow, we'll stay at home.", "why": "Without als: dan + verb in the main clause."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "If I were you, I'd ring the landlord. (to a friend)", "x": "Als ik jou was, zou ik de verhuurder bellen.", "alts": ["Ik zou de verhuurder bellen als ik jou was."], "why": "Als ik jou was, then zou first."},
+     {"en": "If I were you, I'd ask in writing. (formal)", "x": "Als ik u was, zou ik het schriftelijk vragen.", "alts": ["Ik zou het schriftelijk vragen als ik u was."], "why": "To someone you call u: als ik u was."},
+     {"en": "What do you advise me to do? (to a friend)", "x": "Wat raad je me aan?", "alts": ["Wat raad je mij aan?", "Wat raad jij me aan?", "Wat raad jij mij aan?", "Wat adviseer je me?", "Wat adviseer je mij?"], "why": "Aanraden splits: raad je ... aan."},
+     {"en": "If you have any questions, ring me. (to a friend)", "x": "Heb je vragen, bel me dan.", "alts": ["Heb je vragen, bel mij dan.", "Heb je vragen, dan bel je me.", "Heb je vragen, dan bel je mij.", "Als je vragen hebt, bel me dan.", "Als je vragen hebt, bel mij dan.", "Als je vragen hebt, bel me.", "Als je vragen hebt, bel mij.", "Bel me als je vragen hebt.", "Bel mij als je vragen hebt."], "why": "Verb first, then dan."},
+     {"en": "You could send an email.", "x": "Je zou een e-mail kunnen sturen.", "alts": ["Je zou een mail kunnen sturen.", "U zou een e-mail kunnen sturen.", "U zou een mail kunnen sturen."], "why": "Zou ... kunnen = could."},
+     {"en": "It would be better to wait.", "x": "Het zou beter zijn om te wachten.", "alts": ["Het zou beter zijn te wachten."], "why": "Het zou beter zijn om te ..."},
+     {"en": "That's a sensible choice.", "x": "Dat is een verstandige keuze.", "why": "De keuze: een verstandige keuze."},
+     {"en": "We could come on Sunday, if need be.", "x": "Eventueel kunnen we zondag komen.", "alts": ["We kunnen eventueel zondag komen.", "Eventueel kunnen we op zondag komen.", "We kunnen eventueel op zondag komen.", "We kunnen zondag eventueel komen.", "Eventueel kunnen wij zondag komen.", "Wij kunnen eventueel zondag komen."], "why": "Eventueel = if need be."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "A friend wants to move to a big city. Write three or four sentences of advice. Use als ik jou was, zou, or a condition without als, and give a reason.", "checks": [
+      {"label": "Advice: als ik jou was, ik zou, je zou", "type": "regex", "pattern": "als ik jou was|als ik u was|\\bzou(den)?\\b"},
+      {"label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Als ik jou was, zou ik eerst een weekend in de stad gaan logeren. Je zou ook met mensen kunnen praten die er al wonen. Ik zou niet meteen een flat kopen, want de prijzen zijn hoog. Vind je het er leuk, dan kun je altijd nog verhuizen."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-05-l3",
+   "title": "Half the rent? Negotiating with the landlord",
+   "canDo": "Propose, accept, refuse and meet in the middle, politely and with u.",
+   "intro": "Phrases for negotiating with zou and the modals: proposing, answering, meeting in the middle and putting it in writing. Then halves, quarters and per cent.",
+   "words": [
+    {"x": "onderhandelen", "en": "to negotiate"},
+    {"x": "het voorstel (voorstellen)", "en": "proposal"},
+    {"x": "het compromis (compromissen)", "en": "compromise"},
+    {"x": "akkoord", "en": "agreed, agreement"},
+    {"x": "de voorwaarde", "en": "condition"},
+    {"x": "eisen", "en": "to demand"},
+    {"x": "toegeven (gaf toe, toegegeven)", "en": "to admit, to give in"},
+    {"x": "weigeren", "en": "to refuse"},
+    {"x": "redelijk", "en": "reasonable"},
+    {"x": "verlagen", "en": "to lower"},
+    {"x": "verhogen", "en": "to raise"},
+    {"x": "het bod", "en": "offer, bid"},
+    {"x": "aanbieden (bood aan, aangeboden)", "en": "to offer"},
+    {"x": "het punt (punten)", "en": "point"},
+    {"x": "de houding", "en": "attitude"},
+    {"x": "zakelijk", "en": "businesslike"},
+    {"x": "de huurachterstand", "en": "rent arrears"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Proposing"},
+    {"t": "list", "items": [
+     "<i>Zou het mogelijk zijn om ...?</i>: Would it be possible to ...?",
+     "<i>Ik stel voor dat we ...</i>: I suggest that we ...",
+     "<i>Kunnen we afspreken dat ...?</i>: Can we agree that ...?",
+     "<i>Wat vindt u ervan als we ...?</i>: How would you feel if we ...?",
+     "<i>Zou u akkoord gaan met ...?</i>: Would you agree to ...?"
+    ]},
+    {"t": "h", "text": "Answering"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Dat lijkt me redelijk.", "That seems reasonable to me."],
+     ["Daar kan ik mee akkoord gaan.", "I can agree to that."],
+     ["Akkoord.", "Agreed."],
+     ["Daar ga ik niet mee akkoord.", "I don't agree to that."],
+     ["Dat vind ik niet redelijk.", "I don't think that's reasonable."],
+     ["Ik begrijp uw punt, maar ...", "I understand your point, but ..."],
+     ["Dat is te veel gevraagd.", "That's asking too much."],
+     ["Goed, ik geef toe dat ...", "All right, I admit that ..."],
+     ["Ik weiger om de volle huur te betalen.", "I refuse to pay the full rent."]
+    ]},
+    {"t": "h", "text": "Meeting in the middle"},
+    {"t": "list", "items": [
+     "<i>Laten we het verschil delen.</i>: Let's split the difference.",
+     "<i>Wat dacht u van zestig procent?</i>: How about sixty per cent?",
+     "<i>Voorlopig de helft, dan zien we verder.</i>: Half for now, then we'll see.",
+     "<i>onder voorwaarde dat ...</i>: on condition that ..."
+    ]},
+    {"t": "h", "text": "Putting it in writing"},
+    {"t": "list", "items": [
+     "<i>Dan zetten we het op papier.</i>: Then we'll put it in writing.",
+     "<i>Zullen we dat schriftelijk vastleggen?</i>: Shall we put that down in writing?"
+    ]},
+    {"t": "h", "text": "Parts and per cent"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["de helft", "half"],
+     ["een kwart", "a quarter"],
+     ["driekwart", "three quarters"],
+     ["vijftig procent", "fifty per cent"],
+     ["vijfenzeventig procent", "seventy-five per cent"]
+    ]},
+    {"t": "p", "html": "With a landlord or a company, keep it <i>zakelijk</i> (businesslike): short polite sentences with u, and few small words like <i>even</i> or <i>hoor</i>."},
+    {"t": "h", "text": "In use"},
+    {"t": "ex", "items": [
+     {"x": "Zou het mogelijk zijn om de huur tijdelijk te verlagen?", "en": "Would it be possible to lower the rent for a while?"},
+     {"x": "Ik geef toe dat het niet uw schuld is.", "en": "I admit it isn't your fault."},
+     {"x": "De verhuurder eist de hele huur.", "en": "The landlord is demanding the whole rent."},
+     {"x": "Hij bood ons een kwart korting aan.", "en": "He offered us a quarter off."},
+     {"x": "We hebben lang onderhandeld en een compromis gevonden.", "en": "We negotiated for a long time and found a compromise."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik ben akkoord met</i> is heard, but write <i>Ik ga akkoord met</i>.<br><i>Ik geef toe het</i> is wrong: <i>Ik geef het toe</i>.<br><i>Ik eis dat u repareert de vloer</i> is wrong: <i>Ik eis dat u de vloer repareert</i>."}
+   ],
+   "rules": [
+    "Proposing: Zou het mogelijk zijn om ...? Ik stel voor dat ...",
+    "akkoord gaan met = to agree to: Daar ga ik (niet) mee akkoord",
+    "toegeven, gaf toe: Ik geef het toe. aanbieden, bood aan: Hij bood het aan",
+    "de helft, een kwart, driekwart, vijftig procent"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "Does the landlord agree?", "x": "Daar ga ik niet mee akkoord.", "options": ["Yes, he does.", "No, he doesn't.", "Only in writing."], "answer": 1, "why": "Niet akkoord gaan = not to agree."},
+     {"q": "How much does she offer?", "x": "Wat dacht u van driekwart van de huur?", "options": ["a quarter of the rent", "half the rent", "three quarters of the rent"], "answer": 2, "why": "Driekwart = three quarters."},
+     {"q": "What does he suggest?", "x": "Ik stel voor dat we het verschil delen.", "options": ["meeting in the middle", "paying nothing", "talking later"], "answer": 0, "why": "Het verschil delen = to split the difference."},
+     {"q": "The offer is fair and you accept it. What do you say?", "options": ["Akkoord, dat is te veel gevraagd.", "Akkoord, dat lijkt me redelijk.", "Dat vind ik niet redelijk."], "answer": 1, "why": "Dat lijkt me redelijk = that seems reasonable."},
+     {"q": "What does the tenant refuse to do?", "x": "Ik weiger om de volle huur te betalen.", "options": ["pay any rent", "sign the contract", "pay the full rent"], "answer": 2, "why": "De volle huur = the full rent."},
+     {"q": "What will they do now?", "x": "Zullen we dat schriftelijk vastleggen?", "options": ["put it in writing", "ring later", "ask a lawyer"], "answer": 0, "why": "Schriftelijk vastleggen = to put down in writing."},
+     {"q": "\"I admit it\": which one?", "options": ["Ik geef toe het.", "Ik geef het toe.", "Ik toegeef het."], "answer": 1, "why": "Toegeven splits, and het comes before toe."},
+     {"q": "How long will they pay half?", "x": "Voorlopig betalen we de helft, dan zien we verder.", "options": ["for now, then they'll see", "for two years", "for ever"], "answer": 0, "why": "Voorlopig = for now."}
+    ]},
+    {"kind": "gap", "title": "Negotiating", "help": "Write the missing word.", "items": [
+     {"q": "Zou het mogelijk zijn ___ de huur te verlagen?", "x": "om", "en": "Would it be possible to lower the rent?", "why": "Om + te + infinitive."},
+     {"q": "Daar kan ik mee ___ gaan.", "x": "akkoord", "en": "I can agree to that.", "why": "Akkoord gaan met = to agree to."},
+     {"q": "Ik ___ uw punt, maar het is te veel gevraagd. (begrijpen)", "x": "begrijp", "en": "I understand your point, but it's asking too much.", "why": "Ik begrijp: no t after ik."},
+     {"q": "Laten we het verschil ___.", "x": "delen", "en": "Let's split the difference.", "why": "Het verschil delen."},
+     {"q": "Gisteren ___ hij ons de helft aan. (aanbieden)", "x": "bood", "en": "Yesterday he offered us half.", "why": "Aanbieden, bood aan."},
+     {"q": "Uiteindelijk ___ ze toe dat het haar fout was. (toegeven)", "x": "gaf", "en": "In the end she admitted it was her mistake.", "why": "Toegeven, gaf toe."},
+     {"q": "Vijftig procent is de ___.", "x": "helft", "en": "Fifty per cent is half.", "why": "De helft = half."},
+     {"q": "We gaan akkoord, onder ___ dat u de vloer repareert.", "x": "voorwaarde", "en": "We agree, on condition that you repair the floor.", "why": "Onder voorwaarde dat = on condition that."},
+     {"q": "Dan zetten we het op ___.", "x": "papier", "en": "Then we'll put it in writing.", "why": "Op papier zetten = to put in writing."},
+     {"q": "De verhuurder wil de huur met tien procent ___. (raise)", "x": "verhogen", "en": "The landlord wants to raise the rent by ten per cent.", "why": "Verhogen = to raise."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "items": [
+     {"en": "Would it be possible to lower the rent?", "x": "Zou het mogelijk zijn om de huur te verlagen?", "alts": ["Zou het mogelijk zijn de huur te verlagen?", "Zou het mogelijk zijn om de huurprijs te verlagen?"], "why": "Zou het mogelijk zijn om ... te ...?"},
+     {"en": "I suggest that we pay half.", "x": "Ik stel voor dat we de helft betalen.", "alts": ["Ik stel voor dat wij de helft betalen.", "Ik stel voor om de helft te betalen."], "why": "Voorstellen dat + the verb last."},
+     {"en": "I don't agree to that.", "x": "Daar ga ik niet mee akkoord.", "alts": ["Ik ga daar niet mee akkoord.", "Ik ga daarmee niet akkoord.", "Daarmee ga ik niet akkoord.", "Ik ga er niet mee akkoord."], "why": "Akkoord gaan met; daar ... mee splits around the middle."},
+     {"en": "That seems reasonable to me.", "x": "Dat lijkt me redelijk.", "alts": ["Dat lijkt mij redelijk."], "why": "Het lijkt me = it seems to me."},
+     {"en": "Let's split the difference.", "x": "Laten we het verschil delen.", "why": "Laten we = let's."},
+     {"en": "He refused to pay the bill.", "x": "Hij weigerde om de rekening te betalen.", "alts": ["Hij weigerde de rekening te betalen.", "Hij heeft geweigerd om de rekening te betalen.", "Hij heeft geweigerd de rekening te betalen."], "why": "Weigeren om te + infinitive."},
+     {"en": "Then we'll put it in writing.", "x": "Dan zetten we het op papier.", "alts": ["Dan zetten wij het op papier.", "Dan leggen we het schriftelijk vast.", "Dan leggen wij het schriftelijk vast."], "why": "Op papier zetten."},
+     {"en": "How about sixty per cent? (formal)", "x": "Wat dacht u van zestig procent?", "alts": ["Wat dacht u van 60 procent?", "Wat vindt u van zestig procent?", "Wat vindt u van 60 procent?"], "why": "Wat dacht u van ...? = how about ...?"}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Vorige week de prijzen stegen weer.", "x": "Vorige week stegen de prijzen weer.", "alts": ["De prijzen stegen vorige week weer."], "en": "Last week prices went up again.", "why": "The verb comes second."},
+     {"bad": "Toen we bij het pakhuis kwamen, het water was al gestegen.", "x": "Toen we bij het pakhuis kwamen, was het water al gestegen.", "alts": ["Toen wij bij het pakhuis kwamen, was het water al gestegen."], "en": "When we got to the warehouse, the water had already risen.", "why": "After a clause, the verb comes next."},
+     {"bad": "Nadat Joost had gebeld, Clare fietste naar de kade.", "x": "Nadat Joost had gebeld, fietste Clare naar de kade.", "en": "After Joost had rung, Clare cycled to the quay.", "why": "After a clause, the verb comes next."},
+     {"bad": "Sinds het ongeluk ze fietst niet meer.", "x": "Sinds het ongeluk fietst ze niet meer.", "alts": ["Sinds het ongeluk fietst zij niet meer."], "en": "Since the accident she hasn't cycled any more.", "why": "The verb comes second."},
+     {"bad": "De dief stool twee fietsen uit de schuur.", "x": "De dief stal twee fietsen uit de schuur.", "en": "The thief stole two bikes from the shed.", "why": "Stelen, stal."},
+     {"bad": "Toen ik aankwam, waren de buren de meubels al naar boven gedragen.", "x": "Toen ik aankwam, hadden de buren de meubels al naar boven gedragen.", "en": "When I arrived, the neighbours had already carried the furniture upstairs.", "why": "Dragen takes hebben: hadden ... gedragen."},
+     {"bad": "Vanaf maandag de brug is dicht.", "x": "Vanaf maandag is de brug dicht.", "alts": ["De brug is vanaf maandag dicht."], "en": "From Monday the bridge is closed.", "why": "The verb comes second."},
+     {"bad": "De sneeuw smeltte binnen een week.", "x": "De sneeuw smolt binnen een week.", "alts": ["De sneeuw smolt binnen één week."], "en": "The snow melted within a week.", "why": "Smelten, smolt."},
+     {"bad": "Twee jaar geleden we hebben dit huis gekocht.", "x": "Twee jaar geleden hebben we dit huis gekocht.", "alts": ["Twee jaar geleden hebben wij dit huis gekocht.", "We hebben dit huis twee jaar geleden gekocht."], "en": "We bought this house two years ago.", "why": "The verb comes second."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences to your landlord or your boss: you want something (lower rent, a repair, a day off). Make a proposal and say what you offer in return. Say u.", "checks": [
+      {"label": "A proposal: ik stel voor, zou het mogelijk zijn", "type": "regex", "pattern": "stel (ik )?voor|voorstel|zou het mogelijk|kunnen we afspreken|wat vindt u|wat dacht u|zou u akkoord"},
+      {"label": "Say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Meneer De Vries, de verwarming in mijn flat is al drie weken kapot. Zou het mogelijk zijn om de huur voor maart te verlagen? Ik stel voor dat ik de helft betaal tot de verwarming is gerepareerd. Dan zetten we het op papier."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-05-story",
+   "title": "Half the rent",
+   "band": "B1",
+   "recap": "In January the IJssel rose higher than in years. One night the water came into the warehouse, and neighbours and Daan's Repair Café carried out the customers' furniture and the red cupboard. Willemien slipped on the ice and broke her wrist. The gemeente closed the warehouse until the floor and the wiring had been checked, so Clare and Joost applied for a permit to work in the old garage behind Willemien's house, and Erik Bosman, a cellist on the lane, asked how long the noise would go on. They cleared out the warehouse and the garage, and at the end of February the insurer wrote that the claim had been rejected.",
+   "cast": [["Clare", "a furniture maker from Cork, runs Werkplaats Vos with Joost"], ["Joost", "runs the workshop with Clare"], ["Henk Visscher", "58, owns the warehouse in the Havenkwartier"], ["Hanneke", "sold the workshop to Clare and Joost, lives on her boat"], ["Willemien", "72, owns the narrow house in the Appelstraat; her wrist is in plaster"], ["Lida", "69, Willemien's sister, lives on Terschelling"], ["Noor", "a student who lodges at Willemien's, like Clare"]],
+   "paras": [
+    [
+     {"x": "Begin maart lag er een brief van Henk Visscher op de mat.", "en": "Early in March there was a letter from Henk Visscher on the doormat."},
+     {"x": "Henk was de eigenaar van het pakhuis in het Havenkwartier.", "en": "Henk was the owner of the warehouse in the Havenkwartier."},
+     {"x": "Clare las de brief aan de keukentafel.", "en": "Clare read the letter at the kitchen table."},
+     {"x": "Het pakhuis staat er nog. De vloer is een zaak van de gemeente, niet van mij.", "en": "The warehouse is still standing. The floor is a matter for the gemeente, not for me.", "s": "Henk"},
+     {"x": "De huur voor februari en maart moet dus gewoon worden betaald.", "en": "So the rent for February and March must be paid as usual.", "s": "Henk"},
+     {"x": "Clare gooide de brief op tafel.", "en": "Clare threw the letter on the table."},
+     {"x": "We kunnen daar al weken niet werken, en hij wil de volle huur!", "en": "We haven't been able to work there for weeks, and he wants the full rent!", "s": "Clare"}
+    ],
+    [
+     {"x": "Die avond belde ze Hanneke, die met haar boot ergens in het zuiden lag.", "en": "That evening she rang Hanneke, whose boat was moored somewhere in the south."},
+     {"x": "Hanneke luisterde en zei eerst niets.", "en": "Hanneke listened and at first said nothing."},
+     {"x": "Rustig maar. Als ik jou was, zou ik eerst het huurcontract lezen. Elk woord.", "en": "Calm down. If I were you, I'd read the tenancy agreement first. Every word.", "s": "Hanneke"},
+     {"x": "En ik zou niet alleen gaan. Neem Joost mee. Met z'n tweeën sta je sterker.", "en": "And I wouldn't go alone. Take Joost with you. With two of you, you're in a stronger position.", "s": "Hanneke"},
+     {"x": "En wat zou jij voorstellen?", "en": "And what would you suggest?", "s": "Clare"},
+     {"x": "De helft van de huur, tot de vloer is gerepareerd. En teken niets op dezelfde dag.", "en": "Half the rent, until the floor has been repaired. And don't sign anything on the same day.", "s": "Hanneke"}
+    ],
+    [
+     {"x": "De volgende ochtend kwam Joost met het contract naar de Appelstraat.", "en": "The next morning Joost came to the Appelstraat with the contract."},
+     {"x": "Hij las het met een potlood in zijn hand, regel voor regel.", "en": "He read it with a pencil in his hand, line by line."},
+     {"x": "Op pagina vier zette hij een streep onder twee zinnen en las ze hardop voor.", "en": "On page four he underlined two sentences and read them out loud."},
+     {"x": "Artikel 6. De verhuurder houdt het gehuurde in goede staat. Het gehuurde moet geschikt zijn voor gebruik als werkplaats.", "en": "Article 6. The landlord keeps the rented property in good repair. The rented property must be suitable for use as a workshop.", "s": "Joost"},
+     {"x": "Dus als we er niet kunnen werken, is dat zijn probleem, niet het onze.", "en": "So if we can't work there, that's his problem, not ours.", "s": "Joost"}
+    ],
+    [
+     {"x": "Henk had een kantoor boven een fietsenwinkel aan de kade.", "en": "Henk had an office above a bike shop on the quay."},
+     {"x": "Hij gaf Clare en Joost een hand, maar hij bood geen koffie aan.", "en": "He shook hands with Clare and Joost, but he didn't offer them coffee."},
+     {"x": "Ik weet waarom jullie komen. Het antwoord is nee.", "en": "I know why you've come. The answer is no.", "s": "Henk"},
+     {"x": "Clare legde het contract op zijn bureau en wees naar artikel 6.", "en": "Clare put the contract on his desk and pointed at article 6."},
+     {"x": "Meneer Visscher, we kunnen het pakhuis sinds januari niet gebruiken. In het contract staat dat u het in goede staat moet houden.", "en": "Mr Visscher, we haven't been able to use the warehouse since January. The contract says that you must keep it in good repair.", "s": "Clare"},
+     {"x": "Daarom stellen we voor dat we de helft betalen, tot de vloer is gerepareerd.", "en": "That's why we suggest that we pay half, until the floor has been repaired.", "s": "Joost"},
+     {"x": "De helft? Nee. Vijfenzeventig procent. Ik heb ook kosten.", "en": "Half? No. Seventy-five per cent. I have costs too.", "s": "Henk"},
+     {"x": "Dat vind ik niet redelijk. De helft voor februari en maart, en dan zien we verder.", "en": "I don't think that's reasonable. Half for February and March, and then we'll see.", "s": "Clare"},
+     {"x": "Henk zweeg en keek lang door het raam naar de rivier.", "en": "Henk said nothing and looked out of the window at the river for a long time."},
+     {"x": "Mijn eigen kelder heeft ook onder water gestaan. Alle papieren van mijn grootvader zijn weg.", "en": "My own cellar was flooded too. All my grandfather's papers are gone.", "s": "Henk"},
+     {"x": "Dat wisten we niet. Wat erg voor u.", "en": "We didn't know that. I'm so sorry.", "s": "Clare"},
+     {"x": "Goed. De helft, twee maanden. Maar dan zetten we het op papier.", "en": "All right. Half, for two months. But then we put it in writing.", "s": "Henk"},
+     {"x": "Hij schreef het meteen op en schoof het papier over het bureau.", "en": "He wrote it down at once and pushed the paper across the desk."},
+     {"x": "Lees het thuis maar rustig. Morgen tekenen we.", "en": "Read it at home in peace. We'll sign tomorrow.", "s": "Henk"},
+     {"x": "Clare dacht aan Hanneke en moest lachen.", "en": "Clare thought of Hanneke and couldn't help laughing."}
+    ],
+    [
+     {"x": "Die week was Lida van Terschelling gekomen om haar zus een paar weken te helpen.", "en": "That week Lida had come over from Terschelling to help her sister for a few weeks."},
+     {"x": "Met haar arm in het gips kon Willemien geen brood snijden en haar jas niet dichtknopen.", "en": "With her arm in plaster, Willemien couldn't cut bread or button up her coat."},
+     {"x": "De eerste avond aten ze met z'n vieren in de smalle keuken.", "en": "On the first evening the four of them ate in the narrow kitchen."},
+     {"x": "Op de boot had Lida lang nagedacht, en nu zei ze het.", "en": "On the ferry Lida had thought about it for a long time, and now she said it."},
+     {"x": "Willemien, als ik jou was, zou ik dit huis verkopen.", "en": "Willemien, if I were you, I'd sell this house.", "s": "Lida"},
+     {"x": "Drie verdiepingen en een steile trap. De volgende keer is het niet je pols, maar je heup.", "en": "Three floors and a steep staircase. Next time it won't be your wrist, it'll be your hip.", "s": "Lida"},
+     {"x": "Noor keek naar Clare. Willemien legde langzaam haar vork neer.", "en": "Noor looked at Clare. Willemien slowly put down her fork."}
+    ]
+   ],
+   "gloss": [
+    {"x": "begin maart", "en": "early in March"},
+    {"x": "de mat", "en": "doormat"},
+    {"x": "een zaak van", "en": "a matter for"},
+    {"x": "gewoon", "en": "here: as usual, just"},
+    {"x": "het zuiden", "en": "the south"},
+    {"x": "met z'n tweeën", "en": "the two of you, with two of you"},
+    {"x": "sterk staan", "en": "to be in a strong position"},
+    {"x": "het potlood", "en": "pencil"},
+    {"x": "regel voor regel", "en": "line by line"},
+    {"x": "een streep zetten onder", "en": "to underline"},
+    {"x": "hardop voorlezen (las voor)", "en": "to read out loud"},
+    {"x": "het artikel", "en": "article, clause"},
+    {"x": "het gehuurde", "en": "the rented property"},
+    {"x": "in goede staat houden", "en": "to keep in good repair"},
+    {"x": "geschikt voor", "en": "suitable for"},
+    {"x": "het onze", "en": "ours"},
+    {"x": "de fietsenwinkel", "en": "bike shop"},
+    {"x": "een hand geven", "en": "to shake hands"},
+    {"x": "de grootvader", "en": "grandfather"},
+    {"x": "dichtknopen", "en": "to button up"},
+    {"x": "met z'n vieren", "en": "the four of them"},
+    {"x": "steil", "en": "steep"},
+    {"x": "de heup", "en": "hip"},
+    {"x": "neerleggen (legde neer)", "en": "to put down"}
+   ],
+   "questions": [
+    {"q": "What does Henk's letter say?", "options": ["They can pay half the rent.", "The rent for February and March must be paid in full.", "The gemeente will pay the rent."], "answer": 1},
+    {"q": "Where was Hanneke when Clare rang?", "options": ["in Deventer", "on Terschelling", "on her boat in the south"], "answer": 2},
+    {"q": "What did Hanneke tell Clare to do first?", "options": ["read the tenancy agreement", "ring Henk at once", "look for a new warehouse"], "answer": 0},
+    {"q": "What does article 6 say?", "options": ["The tenant pays for all repairs.", "The landlord keeps the building in good repair.", "The rent goes up every year."], "answer": 1},
+    {"q": "When Clare and Joost offered half, how much did Henk ask for? Answer in Dutch.", "accept": ["vijfenzeventig procent", "75 procent", "75%", "75 %", "driekwart", "driekwart van de huur", "vijfenzeventig procent van de huur", "75 procent van de huur"]},
+    {"q": "Why did Henk change his mind, do you think?", "options": ["Clare offered him more money.", "He had lost things in the high water himself.", "Joost said he would go to the gemeente."], "answer": 1},
+    {"q": "When will they sign?", "options": ["the next day", "at once, in the office", "after two months"], "answer": 0},
+    {"q": "Why can't Willemien cut bread?", "options": ["Lida does it for her.", "She hasn't got a good knife.", "Her arm is in plaster."], "answer": 2},
+    {"q": "What does Lida think Willemien should do?", "options": ["sell the house", "rent out more rooms", "move to Terschelling"], "answer": 0}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-05-t1",
+   "title": "Flats with a lift",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Nieuw in Zwolle: 24 huurwoningen voor 55-plussers.", "en": "New in Zwolle: 24 rented homes for people over 55."},
+     {"x": "Zou u ook graag dicht bij de winkels wonen, in een flat met een lift? Dan is De Lindehof misschien iets voor u.", "en": "Would you like to live close to the shops too, in a flat with a lift? Then De Lindehof may be just right for you."}
+    ],
+    [
+     {"x": "De woningen", "en": "The homes"},
+     {"x": "De Lindehof ligt aan de rand van de binnenstad, op vijf minuten lopen van het station.", "en": "De Lindehof is on the edge of the town centre, a five-minute walk from the station."},
+     {"x": "Er zijn woningen met twee of drie kamers, op vier verdiepingen.", "en": "There are homes with two or three rooms, on four floors."},
+     {"x": "Elke woning heeft een balkon, een open keuken en een ruime badkamer met een douche zonder drempel.", "en": "Every home has a balcony, an open-plan kitchen and a spacious bathroom with a step-free shower."},
+     {"x": "Alle deuren zijn breed genoeg voor een rollator of een rolstoel, en de lift brengt u van de parkeergarage naar elke verdieping.", "en": "All the doors are wide enough for a walking frame or a wheelchair, and the lift takes you from the car park to every floor."}
+    ],
+    [
+     {"x": "Samen buiten", "en": "Outside together"},
+     {"x": "Op het dak ligt een tuin voor alle bewoners, met bankjes, bloemen en uitzicht over de stad.", "en": "On the roof there's a garden for all the residents, with benches, flowers and a view over the town."},
+     {"x": "De tuin wordt door een tuinman onderhouden. U hoeft alleen maar te genieten.", "en": "The garden is looked after by a gardener. All you have to do is enjoy it."},
+     {"x": "Op de begane grond is een ruimte waar bewoners samen koffie kunnen drinken.", "en": "On the ground floor there's a room where residents can have coffee together."}
+    ],
+    [
+     {"x": "Huur en kosten", "en": "Rent and costs"},
+     {"x": "De huurprijs verschilt per woning. Ook betaalt u servicekosten voor de lift, de schoonmaak van de gangen en de tuin.", "en": "The rent differs from home to home. You also pay service charges for the lift, the cleaning of the corridors and the garden."},
+     {"x": "Heeft u een laag inkomen, dan heeft u misschien recht op huurtoeslag.", "en": "If you have a low income, you may be entitled to housing benefit."},
+     {"x": "De huurprijzen en de servicekosten vindt u op onze website.", "en": "You'll find the rents and the service charges on our website."}
+    ],
+    [
+     {"x": "Hoe reageert u?", "en": "How to apply"},
+     {"x": "U kunt reageren als u 55 jaar of ouder bent en ingeschreven staat als woningzoekende.", "en": "You can apply if you're 55 or older and registered as looking for a home."},
+     {"x": "Wilt u de woningen eerst zien? Kom dan naar de open dag op 12 april, van 10.00 tot 15.00 uur.", "en": "Would you like to see the homes first? Then come to the open day on 12 April, from 10 am to 3 pm."},
+     {"x": "Heeft u vragen, neem dan contact op met de afdeling Verhuur van de woningcorporatie.", "en": "If you have any questions, get in touch with the housing association's lettings department."}
+    ]
+   ],
+   "gloss": [
+    {"x": "55-plussers", "en": "people of 55 and over"},
+    {"x": "iets voor u", "en": "just right for you"},
+    {"x": "de rand", "en": "edge"},
+    {"x": "op vijf minuten lopen", "en": "a five-minute walk away"},
+    {"x": "ruim", "en": "spacious"},
+    {"x": "de rollator", "en": "walking frame (on wheels)"},
+    {"x": "de rolstoel", "en": "wheelchair"},
+    {"x": "de parkeergarage", "en": "car park (indoor)"},
+    {"x": "de tuinman", "en": "gardener"},
+    {"x": "onderhouden (onderhield, onderhouden)", "en": "to look after, to maintain"},
+    {"x": "de begane grond", "en": "ground floor"},
+    {"x": "verschillen", "en": "to differ"},
+    {"x": "de schoonmaak", "en": "cleaning"},
+    {"x": "het inkomen", "en": "income"},
+    {"x": "reageren", "en": "here: to apply"},
+    {"x": "ingeschreven staan als woningzoekende", "en": "to be registered as looking for a home"},
+    {"x": "de afdeling Verhuur", "en": "the lettings department"}
+   ],
+   "questions": [
+    {"q": "Who are the flats for?", "options": ["students", "people of 55 and over", "families with children"], "answer": 1},
+    {"q": "How far is it to the station?", "options": ["five minutes by bike", "ten minutes on foot", "five minutes on foot"], "answer": 2},
+    {"q": "What is on the roof?", "options": ["a garden for all the residents", "solar panels", "a car park"], "answer": 0},
+    {"q": "Who looks after the garden?", "options": ["the residents", "a gardener", "the gemeente"], "answer": 1},
+    {"q": "What do the service charges pay for?", "options": ["gas and electricity", "the car park", "the lift, cleaning the corridors and the garden"], "answer": 2},
+    {"q": "Where can you find the rents? Answer in Dutch.", "accept": ["op de website", "op hun website", "op onze website", "op de website van de woningcorporatie", "de website", "website", "op internet"]},
+    {"q": "When can you see the homes?", "options": ["at the open day on 12 April", "every Saturday", "only after you've applied"], "answer": 0},
+    {"q": "Lida brings this ad home for Willemien. What would be easier for Willemien in De Lindehof?", "options": ["She'd have a bigger kitchen.", "She wouldn't need the stairs.", "She'd have a garden of her own."], "answer": 1}
+   ]
+  },
+  {
+   "id": "b1-05-t2",
+   "title": "Mould in the bathroom",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Vraag het de woonadviseur", "en": "Ask the housing adviser"}
+    ],
+    [
+     {"x": "Mijn man en ik huren al zes jaar een flat van een particuliere verhuurder.", "en": "My husband and I have been renting a flat from a private landlord for six years."},
+     {"x": "Sinds de herfst zit er schimmel in de badkamer: zwarte vlekken op het plafond en tussen de tegels.", "en": "Since the autumn there's been mould in the bathroom: black patches on the ceiling and between the tiles."},
+     {"x": "We hebben de verhuurder in november gebeld en in januari een e-mail gestuurd, maar er is niets gebeurd.", "en": "We rang the landlord in November and sent him an email in January, but nothing has happened."},
+     {"x": "Hij zegt dat het onze schuld is, omdat we niet genoeg ventileren. Maar we zetten elke dag het raam open.", "en": "He says it's our fault, because we don't air the flat enough. But we open the window every day."},
+     {"x": "Wat zou u ons aanraden? Moeten we de volle huur blijven betalen?", "en": "What would you advise us to do? Should we go on paying the full rent?"},
+     {"x": "Marloes, Apeldoorn", "en": "Marloes, Apeldoorn"}
+    ],
+    [
+     {"x": "Beste Marloes, wat vervelend dat u hier al zo lang last van heeft.", "en": "Dear Marloes, how annoying that you've had this trouble for so long."},
+     {"x": "Schimmel is niet alleen lelijk, maar ook slecht voor uw gezondheid.", "en": "Mould isn't only ugly, it's also bad for your health."},
+     {"x": "Een verhuurder moet gebreken aan de woning repareren, en schimmel door vocht in de muren of het dak is in de meeste gevallen een gebrek.", "en": "A landlord must repair defects in a home, and mould caused by damp in the walls or the roof is a defect in most cases."},
+     {"x": "Komt de schimmel door de manier waarop u woont, dan is het iets anders. Maar u zet elke dag het raam open, dus dat lijkt me hier niet het probleem.", "en": "If the mould comes from the way you live, that's another matter. But you open the window every day, so I don't think that's the problem here."}
+    ],
+    [
+     {"x": "Als ik u was, zou ik het gebrek nu schriftelijk melden, per brief of per e-mail.", "en": "If I were you, I'd report the defect in writing now, by letter or by email."},
+     {"x": "Schrijf erbij wat er mis is, sinds wanneer, en wat u al heeft gedaan. Stuur een paar foto's mee, met de datum.", "en": "Say in it what's wrong, since when, and what you've already done. Send a few photos with it, with the date."},
+     {"x": "Geef de verhuurder een redelijke termijn, bijvoorbeeld zes weken, en bewaar van elke brief en e-mail een kopie.", "en": "Give the landlord a reasonable period, six weeks for example, and keep a copy of every letter and email."}
+    ],
+    [
+     {"x": "Gebeurt er daarna nog steeds niets, dan kunt u in veel gevallen naar de Huurcommissie.", "en": "If nothing has happened after that, in many cases you can go to the Huurcommissie, the rent tribunal."},
+     {"x": "Die kan beslissen dat u tijdelijk minder huur betaalt, tot het gebrek is gerepareerd.", "en": "It can decide that you pay less rent for a while, until the defect has been repaired."},
+     {"x": "Ik zou niet zelf minder huur betalen, want dan kunt u een huurachterstand krijgen, en dan staat u zwakker.", "en": "I wouldn't pay less rent on your own, because then you could end up in rent arrears, and then you're in a weaker position."}
+    ],
+    [
+     {"x": "En ventileer ook de komende weken goed: zet na elke douche een kwartier het raam open.", "en": "And keep airing the flat well in the coming weeks: open the window for a quarter of an hour after every shower."},
+     {"x": "Dan kan de verhuurder niet zeggen dat het aan u ligt. Veel succes!", "en": "Then the landlord can't say that it's your fault. Good luck!"},
+     {"x": "Anke Bosch, woonadviseur", "en": "Anke Bosch, housing adviser"}
+    ]
+   ],
+   "gloss": [
+    {"x": "de woonadviseur", "en": "housing adviser"},
+    {"x": "particulier", "en": "private"},
+    {"x": "het plafond", "en": "ceiling"},
+    {"x": "de tegel (tegels)", "en": "tile"},
+    {"x": "ventileren", "en": "to air (a room), to ventilate"},
+    {"x": "vervelend", "en": "annoying"},
+    {"x": "in de meeste gevallen", "en": "in most cases"},
+    {"x": "de manier waarop", "en": "the way (in which)"},
+    {"x": "erbij schrijven", "en": "to add in writing"},
+    {"x": "meesturen (stuurde mee)", "en": "to send with it"},
+    {"x": "de kopie", "en": "copy"},
+    {"x": "de Huurcommissie", "en": "the national rent tribunal"},
+    {"x": "de komende weken", "en": "the coming weeks"},
+    {"x": "aan iemand liggen", "en": "to be someone's fault"},
+    {"x": "schriftelijk", "en": "in writing"},
+    {"x": "bijvoorbeeld", "en": "for example"}
+   ],
+   "questions": [
+    {"q": "How long has Marloes been renting the flat?", "options": ["six months", "six years", "since the autumn"], "answer": 1},
+    {"q": "Where is the mould?", "options": ["on the ceiling and between the tiles of the bathroom", "on the kitchen wall", "in the bedroom"], "answer": 0},
+    {"q": "What does the landlord say?", "options": ["He'll repair it in the spring.", "It isn't mould but dirt.", "It's their fault: they don't air the flat enough."], "answer": 2},
+    {"q": "What should Marloes do first, says the adviser?", "options": ["stop paying the rent", "report it in writing", "ring the Huurcommissie"], "answer": 1},
+    {"q": "What should she send with her letter or email?", "options": ["photos with the date", "a copy of the contract", "a bill from a painter"], "answer": 0},
+    {"q": "What can the Huurcommissie decide?", "options": ["that she must move out", "that the landlord must sell the flat", "that she pays less rent for a while"], "answer": 2},
+    {"q": "Why shouldn't she pay less rent on her own?", "options": ["She could end up in rent arrears.", "The landlord would ring the police.", "The Huurcommissie wouldn't help her any more."], "answer": 0},
+    {"q": "When should she open the window? Answer in Dutch.", "accept": ["na elke douche", "na de douche", "na het douchen", "na elke douche een kwartier", "een kwartier na elke douche", "na elke douche een kwartier lang", "elke keer na het douchen"]}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-05-h1",
+   "title": "A leak and a rent increase",
+   "band": "B1",
+   "kind": "conversation",
+   "speakersNote": "a tenant rings a radio programme and a housing adviser answers",
+   "paras": [
+    [
+     {"x": "Goedemiddag, u luistert naar Wonen en Huren. Vandaag beantwoordt woonadviseur Yvonne Smits weer uw vragen.", "en": "Good afternoon, you're listening to Living and Renting. Today housing adviser Yvonne Smits is answering your questions again.", "s": "Presentator"},
+     {"x": "Onze eerste beller is Karin uit Deventer. Karin, waar gaat het om?", "en": "Our first caller is Karin from Deventer. Karin, what's it about?", "s": "Presentator"}
+    ],
+    [
+     {"x": "Hallo. Ik huur een flat op de derde verdieping, en het lekt al drie weken in de keuken, bij het raam.", "en": "Hello. I rent a flat on the third floor, and for three weeks there's been a leak in the kitchen, by the window.", "s": "Karin"},
+     {"x": "Als het hard regent, staat er een plas water op de vloer.", "en": "When it rains hard, there's a puddle of water on the floor.", "s": "Karin"},
+     {"x": "Ik heb de verhuurder twee keer gebeld, maar hij neemt niet op. En vorige week kreeg ik een brief: per 1 juli gaat de huur omhoog.", "en": "I've rung the landlord twice, but he doesn't answer. And last week I got a letter: from 1 July the rent is going up.", "s": "Karin"},
+     {"x": "Dat is niet leuk. Yvonne, wat zou jij doen?", "en": "That's no fun. Yvonne, what would you do?", "s": "Presentator"}
+    ],
+    [
+     {"x": "Eerst de lekkage. Als ik u was, zou ik niet nog een keer bellen, maar schrijven. Een e-mail is genoeg.", "en": "First the leak. If I were you, I wouldn't ring again, but write. An email is enough.", "s": "Yvonne"},
+     {"x": "Schrijf wat er lekt en sinds wanneer, en stuur foto's mee.", "en": "Write what's leaking and since when, and send photos with it.", "s": "Yvonne"},
+     {"x": "U moet het gebrek melden, dat is uw plicht als huurder. De reparatie is voor de verhuurder.", "en": "You must report the defect, that's your duty as a tenant. The repair is for the landlord.", "s": "Yvonne"},
+     {"x": "En als hij weer niet reageert?", "en": "And if he doesn't respond again?", "s": "Karin"},
+     {"x": "Reageert hij na een paar weken nog steeds niet, dan zou ik hulp zoeken. Maar meestal is een duidelijke e-mail al genoeg.", "en": "If he still hasn't responded after a few weeks, I'd look for help. But usually a clear email is enough.", "s": "Yvonne"}
+    ],
+    [
+     {"x": "En de huurverhoging? Ik vind het niet redelijk, met dat lek in de keuken.", "en": "And the rent increase? I don't think it's reasonable, with that leak in the kitchen.", "s": "Karin"},
+     {"x": "Dat begrijp ik. Vindt u de verhoging te hoog, dan kunt u bezwaar maken.", "en": "I understand. If you think the increase is too high, you can object.", "s": "Yvonne"},
+     {"x": "Maar ik zou de huur gewoon blijven betalen, ook als u bezwaar maakt. Anders krijgt u een huurachterstand, en daar heeft u niets aan.", "en": "But I'd just keep paying the rent, even if you object. Otherwise you'll get into rent arrears, and that won't help you at all.", "s": "Yvonne"},
+     {"x": "Dus schrijven, foto's sturen en gewoon betalen.", "en": "So write, send photos and just pay.", "s": "Karin"},
+     {"x": "Precies. En bewaar van elke brief een kopie.", "en": "Exactly. And keep a copy of every letter.", "s": "Yvonne"},
+     {"x": "Dank je wel, Karin, en veel succes. Dan gaan we nu naar onze volgende beller.", "en": "Thank you, Karin, and good luck. Now we'll go to our next caller.", "s": "Presentator"}
+    ]
+   ],
+   "gloss": [
+    {"x": "de beller", "en": "caller"},
+    {"x": "Waar gaat het om?", "en": "What's it about?"},
+    {"x": "de plas", "en": "puddle"},
+    {"x": "omhooggaan (ging omhoog)", "en": "to go up"},
+    {"x": "meesturen (stuurde mee)", "en": "to send with it"},
+    {"x": "duidelijk", "en": "clear"},
+    {"x": "bezwaar maken", "en": "to object"},
+    {"x": "ergens niets aan hebben", "en": "to get nothing out of something"},
+    {"x": "precies", "en": "exactly"},
+    {"x": "gewoon", "en": "just, simply"}
+   ],
+   "questions": [
+    {"q": "Where is the leak?", "options": ["in the bathroom", "in the kitchen, by the window", "in the roof"], "answer": 1},
+    {"q": "How long has it been leaking?", "options": ["three weeks", "three days", "three months"], "answer": 0},
+    {"q": "What happened when Karin rang her landlord?", "options": ["He promised a repair.", "He said it was her fault.", "He didn't answer."], "answer": 2},
+    {"q": "What would Yvonne do about the leak?", "options": ["ring again", "write an email with photos", "repair it herself"], "answer": 1},
+    {"q": "Who must pay for the repair?", "options": ["the landlord", "Karin", "Karin and the landlord together"], "answer": 0},
+    {"q": "From when is the rent going up? Answer in Dutch.", "accept": ["per 1 juli", "1 juli", "op 1 juli", "vanaf 1 juli", "per een juli", "een juli", "vanaf een juli"]},
+    {"q": "What should Karin do about the rent if she objects?", "options": ["pay half", "stop paying", "keep paying it"], "answer": 2},
+    {"q": "What does Yvonne say is usually enough?", "options": ["a phone call", "a clear email", "a visit to the landlord"], "answer": 1}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-05-d1",
+   "title": "If I were you",
+   "lines": [
+    {"x": "Als ik meer tijd had, zou ik vaker naar de zee gaan.", "en": "If I had more time, I'd go to the seaside more often."},
+    {"x": "Als ik jou was, zou ik niets tekenen.", "en": "If I were you, I wouldn't sign anything."},
+    {"x": "Heb je vragen over de huur, bel dan de verhuurder.", "en": "If you have questions about the rent, ring the landlord."},
+    {"x": "Is de huur te hoog, dan kun je huurtoeslag aanvragen.", "en": "If the rent's too high, you can apply for housing benefit."},
+    {"x": "Ik wou dat ons huis een lift had.", "en": "I wish our house had a lift."},
+    {"x": "Zou het mogelijk zijn om de huur tijdelijk te verlagen?", "en": "Would it be possible to lower the rent for a while?"},
+    {"x": "Henk wilde vijfenzeventig procent, maar wij boden de helft.", "en": "Henk wanted seventy-five per cent, but we offered half."},
+    {"x": "Er zit al maanden schimmel in de badkamer van mijn flat.", "en": "There's been mould in the bathroom of my flat for months."},
+    {"x": "Daar ga ik niet mee akkoord, want dat is niet redelijk.", "en": "I don't agree to that, because it isn't reasonable."},
+    {"x": "Wat zou jij doen als je ergens anders kon wonen?", "en": "What would you do if you could live somewhere else?"}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-05-tr1",
+   "title": "Hanneke's advice",
+   "intro": "Hanneke gives Clare advice on the phone. Het huurcontract: the tenancy agreement. Met z'n tweeën: with two of you. Sterk staan: to be in a strong position. Op dezelfde dag: on the same day.",
+   "lines": [
+    {"en": "If I were you, I would read the tenancy agreement first.", "x": "Als ik jou was, zou ik eerst het huurcontract lezen.", "alts": ["Als ik jou was, zou ik het huurcontract eerst lezen.", "Ik zou eerst het huurcontract lezen als ik jou was.", "Ik zou het huurcontract eerst lezen als ik jou was.", "Als ik jou was, zou ik eerst het contract lezen.", "Als ik jou was, zou ik het contract eerst lezen."]},
+    {"en": "Read every word.", "x": "Lees elk woord.", "alts": ["Lees ieder woord.", "Lees elk woord goed."]},
+    {"en": "And I wouldn't go alone: take Joost with you.", "x": "En ik zou niet alleen gaan: neem Joost mee.", "alts": ["En ik zou niet alleen gaan. Neem Joost mee.", "Ik zou ook niet alleen gaan: neem Joost mee.", "Ik zou ook niet alleen gaan. Neem Joost mee.", "En ik zou niet alleen gaan, neem Joost mee."]},
+    {"en": "With two of you, you're in a stronger position.", "x": "Met z'n tweeën sta je sterker.", "alts": ["Met zijn tweeën sta je sterker.", "Met jullie tweeën sta je sterker.", "Met z'n tweeën staan jullie sterker.", "Met zijn tweeën staan jullie sterker.", "Samen sta je sterker.", "Samen staan jullie sterker."]},
+    {"en": "Offer him half the rent until the floor has been repaired.", "x": "Bied hem de helft van de huur aan tot de vloer is gerepareerd.", "alts": ["Bied hem de helft van de huur aan totdat de vloer is gerepareerd.", "Bied hem de helft van de huur aan tot de vloer gerepareerd is.", "Bied hem de helft van de huur aan totdat de vloer gerepareerd is.", "Bied hem de halve huur aan tot de vloer is gerepareerd.", "Bied hem de halve huur aan totdat de vloer is gerepareerd.", "Bied hem de helft van de huur aan, tot de vloer is gerepareerd."]},
+    {"en": "And don't sign anything on the same day.", "x": "En teken niets op dezelfde dag.", "alts": ["En teken op dezelfde dag niets.", "Teken niets op dezelfde dag.", "Teken op dezelfde dag niets.", "En onderteken niets op dezelfde dag."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-05-b1",
+   "title": "Wait until spring",
+   "sents": [
+    {"x": "Als ik jou was, zou ik nog niet verhuizen.", "en": "If I were you, I wouldn't move yet."},
+    {"x": "Je flat is klein, maar de huur is laag en de buren zijn aardig.", "en": "Your flat is small, but the rent is low and the neighbours are nice."},
+    {"x": "Je zou de verhuurder kunnen vragen om het raam in de slaapkamer te repareren.", "en": "You could ask the landlord to repair the window in the bedroom."},
+    {"x": "Weigert hij, schrijf hem dan een brief.", "en": "If he refuses, write him a letter."},
+    {"x": "Bewaar een kopie, dan heb je een bewijs.", "en": "Keep a copy, then you've got proof."},
+    {"x": "In de winter is het moeilijk om een andere woning te vinden.", "en": "In winter it's hard to find another home."},
+    {"x": "Zou het niet beter zijn om tot de lente te wachten?", "en": "Wouldn't it be better to wait until spring?"},
+    {"x": "Dan heb je meer tijd om rustig te zoeken.", "en": "Then you'll have more time to look in peace."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-05-sc1",
+   "title": "At the landlord's office",
+   "brief": "You're Clare, in Henk Visscher's office with Joost. You can't use the warehouse, and you want to pay less rent until the floor has been repaired. Say u.",
+   "turns": [
+    {"npc": "Goedemorgen. Ik heb niet veel tijd. Waar gaat het over?", "npcEn": "Good morning. I haven't got much time. What's it about?", "intent": "Say you've come about the rent, because you can't use the warehouse.", "accept": ["Goedemorgen, meneer Visscher. We komen voor de huur, want we kunnen het pakhuis niet gebruiken.", "Het gaat over de huur. We kunnen sinds januari niet in het pakhuis werken.", "We willen met u over de huur praten, omdat we het pakhuis niet kunnen gebruiken."], "free": true, "require": [
+     {"label": "the rent", "type": "regex", "pattern": "huur"},
+     {"label": "you can't use the warehouse", "type": "regex", "pattern": "niet (gebruiken|werken|in|kunnen)|kunnen .*niet|dicht|gesloten|onbruikbaar"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat is jammer, maar het pakhuis staat er nog. De huur moet gewoon worden betaald.", "npcEn": "That's a pity, but the warehouse is still standing. The rent must be paid as usual.", "intent": "Say you don't think that's reasonable, and propose paying half the rent.", "accept": ["Dat vind ik niet redelijk. Ik stel voor dat we de helft van de huur betalen.", "Dat lijkt me niet redelijk. Zou het mogelijk zijn om de helft te betalen?", "Dat vinden wij niet redelijk. Wat vindt u ervan als we vijftig procent betalen?"], "free": true, "require": [
+     {"label": "it isn't reasonable", "type": "regex", "pattern": "niet redelijk|onredelijk|niet eerlijk|te veel|niet akkoord"},
+     {"label": "half", "type": "regex", "pattern": "helft|vijftig procent|50 ?(procent|%)|halve"},
+     {"label": "propose it", "type": "regex", "pattern": "stel(len)? (we |ik )?voor|voorstel|zou het mogelijk|wat vindt u|kunnen we|wat dacht u|willen|betalen"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "De helft? Nee. In het contract staat dat kleine reparaties voor de huurder zijn.", "npcEn": "Half? No. The contract says that small repairs are for the tenant.", "intent": "Ask what he means by small repairs.", "accept": ["Wat bedoelt u precies met kleine reparaties?", "Wat bedoelt u met kleine reparaties?", "Sorry, wat zijn kleine reparaties precies?"], "free": true, "require": [
+     {"label": "ask what he means", "type": "regex", "pattern": "bedoelt u|wat zijn|wat betekent|uitleggen|uitleg"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Een lamp, een kraan, een slot. Dat soort dingen.", "npcEn": "A lamp, a tap, a lock. That sort of thing.", "intent": "Say a floor isn't a small repair, and that the contract says he must keep the building in good repair.", "accept": ["Een vloer is geen kleine reparatie. In het contract staat dat u het pakhuis in goede staat moet houden.", "Maar de vloer is geen kleine reparatie. U moet het gehuurde in goede staat houden.", "De vloer is geen kleine reparatie, en volgens artikel 6 moet u het pand in goede staat houden."], "free": true, "require": [
+     {"label": "the floor", "type": "regex", "pattern": "vloer"},
+     {"label": "it isn't a small repair", "type": "regex", "pattern": "geen kleine|niet klein|grote reparatie|groot"},
+     {"label": "in good repair: the contract", "type": "regex", "pattern": "goede staat|onderhoud|artikel|contract|repareren"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Hm. Dan wil ik vijfenzeventig procent. Ik heb ook kosten.", "npcEn": "Hm. Then I want seventy-five per cent. I have costs too.", "intent": "Say that's too much, and propose half for two months; then you'll see.", "accept": ["Dat is te veel gevraagd. De helft voor twee maanden, en dan zien we verder.", "Dat vinden we te veel. Wat dacht u van de helft, voor twee maanden?", "Dat is te veel. Laten we zeggen twee maanden de helft, en daarna kijken we opnieuw."], "free": true, "require": [
+     {"label": "too much", "type": "regex", "pattern": "te veel|teveel|te hoog|niet redelijk"},
+     {"label": "half", "type": "regex", "pattern": "helft|vijftig|50|halve"},
+     {"label": "for two months", "type": "regex", "pattern": "twee maanden|2 maanden|februari en maart"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Goed, twee maanden de helft. Maar dan betaalt u wel op tijd.", "npcEn": "All right, half for two months. But then you pay on time.", "intent": "Promise to pay on time, and ask him to put the agreement in writing.", "accept": ["Natuurlijk, we betalen op tijd. Kunnen we het op papier zetten?", "Dat beloven we. Zullen we het schriftelijk vastleggen?", "Zeker. Wilt u de afspraak op papier zetten?"], "free": true, "require": [
+     {"label": "promise to pay on time", "type": "regex", "pattern": "op tijd|beloof|beloven|natuurlijk|zeker|uiteraard"},
+     {"label": "in writing", "type": "regex", "pattern": "op papier|schriftelijk|zwart op wit|opschrijven|vastleggen|per e-?mail"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat is goed. Ik schrijf het meteen op. Tekent u maar hier.", "npcEn": "Fine. I'll write it down right away. Just sign here.", "intent": "Say you'd like to read it at home first and bring it back tomorrow.", "accept": ["Ik wil het graag eerst thuis lezen. Ik breng het morgen terug.", "Mag ik het eerst thuis rustig lezen? Dan breng ik het morgen terug.", "Ik lees het liever eerst thuis. Morgen krijgt u het terug."], "free": true, "require": [
+     {"label": "at home first", "type": "regex", "pattern": "thuis"},
+     {"label": "tomorrow", "type": "regex", "pattern": "morgen"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Ook goed. Dan zie ik u morgen.", "npcEn": "That's fine too. Then I'll see you tomorrow.", "intent": "Thank him and say goodbye.", "accept": ["Dank u wel, meneer Visscher. Tot morgen.", "Bedankt voor uw tijd. Tot morgen.", "Fijn, dank u. Tot ziens."], "require": [
+     {"label": "thank him", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "say goodbye", "type": "regex", "pattern": "tot (morgen|ziens)|\\bdag\\b|goedendag|goedemorgen"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-05-k1",
+   "title": "Housing and advice",
+   "brief": "Short questions want one or two sentences; Middle ones three to five. Each question says which it is.",
+   "prompts": [
+    {"x": "Wat zou je aan je huis veranderen als je kon?", "en": "What would you change about your home if you could? (Short)", "s": "Clare", "hints": ["Als ik kon, zou ik ...", "een grotere keuken", "een tuin"], "model": [{"x": "Als ik kon, zou ik een grotere keuken maken.", "en": "If I could, I'd make the kitchen bigger."}, {"x": "Ik kook graag, en nu is er bijna geen ruimte.", "en": "I love cooking, and now there's hardly any room."}]},
+    {"role": "ask", "en": "A friend has mould in her bathroom. Give her one piece of advice. (Short)", "hints": ["Als ik jou was, zou ik ...", "Je zou ... moeten"], "model": [{"x": "Als ik jou was, zou ik de verhuurder een e-mail met foto's sturen.", "en": "If I were you, I'd send the landlord an email with photos."}]},
+    {"x": "Vertel eens: als je overal in Nederland kon wonen, waar zou je dan wonen, en waarom?", "en": "Tell me: if you could live anywhere in the Netherlands, where would you live, and why? (Middle)", "s": "Lida", "hints": ["Ik zou in ... wonen, want ...", "Als ik daar woonde, zou ik ...", "Het nadeel is ..."], "model": [{"x": "Ik zou in Utrecht wonen, want het is een gezellige stad.", "en": "I'd live in Utrecht, because it's a lively town."}, {"x": "Als ik daar woonde, zou ik elke dag naar mijn werk fietsen.", "en": "If I lived there, I'd cycle to work every day."}, {"x": "Er zijn veel cafés en het station is groot.", "en": "There are lots of cafés and the station is big."}, {"x": "Het nadeel is dat de huur er heel hoog is.", "en": "The disadvantage is that the rent there is very high."}]},
+    {"role": "ask", "en": "Your landlord wants to raise the rent. Ring him and propose something else. (Middle)", "hints": ["Ik bel over ...", "Ik vind ... niet redelijk, want ...", "Zou het mogelijk zijn om ...?", "Ik stel voor dat ..."], "model": [{"x": "Goedemiddag, met Sam de Jong. Ik bel over de huurverhoging.", "en": "Good afternoon, this is Sam de Jong. I'm ringing about the rent increase."}, {"x": "Ik vind tien procent niet redelijk, want de keuken is nog steeds niet gerepareerd.", "en": "I don't think ten per cent is reasonable, because the kitchen still hasn't been repaired."}, {"x": "Zou het mogelijk zijn om de huur dit jaar niet te verhogen?", "en": "Would it be possible not to raise the rent this year?"}, {"x": "Ik stel voor dat we volgend jaar opnieuw praten.", "en": "I suggest that we talk again next year."}]},
+    {"role": "ask", "en": "Ask a friend what she would do in your place. (Short)", "hints": ["Wat zou jij doen ...?", "in mijn plaats"], "model": [{"x": "Wat zou jij doen in mijn plaats?", "en": "What would you do in my place?"}]},
+    {"x": "Vertel eens: huren of kopen, wat zou jij kiezen? Waarom?", "en": "Tell me: renting or buying, which would you choose? Why? (Middle)", "s": "Joost", "hints": ["Ik zou ... kiezen.", "Het voordeel van ... is ...", "Het nadeel is ...", "Als ik meer geld had, ..."], "model": [{"x": "Ik zou een huis kopen.", "en": "I'd buy a house."}, {"x": "Het voordeel van kopen is dat het huis later van jou is.", "en": "The advantage of buying is that later the house is yours."}, {"x": "Het nadeel is dat je een hypotheek nodig hebt.", "en": "The disadvantage is that you need a mortgage."}, {"x": "Als ik nu genoeg geld had, zou ik morgen een huis kopen.", "en": "If I had enough money now, I'd buy a house tomorrow."}]},
+    {"role": "ask", "en": "You didn't understand what the landlord said. Ask him to explain. (Short)", "hints": ["Wat bedoelt u precies?", "Kunt u dat uitleggen?"], "model": [{"x": "Sorry, wat bedoelt u precies? Kunt u dat nog een keer uitleggen?", "en": "Sorry, what exactly do you mean? Could you explain that again?"}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-05-w1",
+   "title": "A leak in the kitchen",
+   "prompt": "Write a message to your landlord about a leak in the kitchen: what is wrong, since when, and why it is urgent. Ask for a repair this week. 50 to 90 words.",
+   "minWords": 50,
+   "maxWords": 90,
+   "plan": ["Geachte heer ... or Geachte mevrouw ...,", "What's wrong and since when", "Why it's urgent, with want or omdat", "Ask for a repair this week", "Met vriendelijke groet"],
+   "checks": [
+    {"label": "At least 50 words", "type": "minWords", "n": 50},
+    {"label": "Start with Geachte or Beste", "type": "regex", "pattern": "^\\s*(geachte|beste)\\b"},
+    {"label": "The leak", "type": "regex", "pattern": "lek|lekkage|druppel|water"},
+    {"label": "Since when: sinds, al, vorige week", "type": "regex", "pattern": "sinds|\\bal\\b|vorige|gisteren|geleden|maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag"},
+    {"label": "A repair this week", "type": "regex", "pattern": "deze week|zo snel mogelijk|morgen|binnen|vandaag"},
+    {"label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b"},
+    {"label": "End with a greeting", "type": "regex", "pattern": "groet"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Geachte heer De Vries, sinds zaterdag lekt het in mijn keuken. Er komt water uit de leiding onder het aanrecht, en elke ochtend staat er een plas op de vloer. Zou u deze week iemand kunnen sturen voor de reparatie? Het is dringend, want het water loopt al onder de kast en het hout wordt nat. Ik ben elke dag na vijf uur thuis. Met vriendelijke groet, Sam de Jong"
+  },
+  {
+   "id": "b1-05-w2",
+   "title": "Town or village?",
+   "prompt": "A friend asks for advice: should she rent a flat in town or a small house in a village? Write a reply with your advice and the reasons for it. Use als and zou. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Hoi ...,", "Your advice: Als ik jou was, zou ik ...", "Two reasons, with want or omdat", "One disadvantage of your choice", "A condition without als: Is de flat te klein, dan ...", "Groetjes"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "Start with a greeting", "type": "regex", "pattern": "^\\s*(hoi|hallo|hey|beste|lieve|dag)\\b"},
+    {"label": "zou or zouden", "type": "regex", "pattern": "\\bzou(den)?\\b"},
+    {"label": "A clause with als", "type": "regex", "pattern": "\\bals\\b"},
+    {"label": "The town and the village", "type": "regex", "pattern": "stad|dorp|centrum"},
+    {"label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Hoi Eva, wat leuk dat je gaat verhuizen! Ik heb lang over je vraag nagedacht. Als ik jou was, zou ik de flat in de stad nemen. Je werkt in het centrum, dus je zou elke dag naar je werk kunnen fietsen. In het dorp heb je een auto nodig, en dat is duur. Het voordeel van het huis is natuurlijk de tuin, en het is er rustiger. Maar je gaat graag naar het theater en naar concerten, en in het dorp is er bijna niets te doen. Ik zou dus voor de stad kiezen, omdat je daar alles op de fiets kunt doen. Is de flat na een paar jaar te klein, dan kun je altijd nog een huis zoeken. Zal ik zaterdag met je gaan kijken? Groetjes, Mieke"
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"If it were cheaper, we'd buy it\": which one?", "options": ["Als het goedkoper was, we zouden het kopen.", "Als het goedkoper is, zouden we het kopen.", "Als het goedkoper was, zouden we het kopen."], "answer": 2, "why": "Als + past, then zouden first.", "lesson": "b1-05-l1"},
+  {"kind": "choose", "q": "Does he live by the sea?", "x": "Als hij aan zee woonde, zou hij elke dag zwemmen.", "options": ["No, he doesn't.", "Yes, he does.", "It doesn't say."], "answer": 0, "why": "Als hij aan zee woonde: he doesn't.", "lesson": "b1-05-l1"},
+  {"kind": "gap", "q": "Als ik een auto ___, zou ik vaker naar mijn ouders gaan. (hebben)", "x": "had", "en": "If I had a car, I'd go to my parents' more often.", "why": "Not real: als + the past.", "lesson": "b1-05-l1"},
+  {"kind": "gap", "q": "Wat ___ jullie doen als het pakhuis werd verkocht? (zullen)", "x": "zouden", "en": "What would you do if the warehouse were sold?", "why": "Jullie: zouden.", "lesson": "b1-05-l1"},
+  {"kind": "type", "en": "There's damp in the cellar.", "x": "Er zit vocht in de kelder.", "alts": ["Er is vocht in de kelder.", "Het is vochtig in de kelder.", "De kelder is vochtig."], "why": "Het vocht = damp.", "lesson": "b1-05-l1"},
+  {"kind": "type", "en": "If the flat had a lift, my mother would come and live here.", "x": "Als de flat een lift had, zou mijn moeder hier komen wonen.", "alts": ["Mijn moeder zou hier komen wonen als de flat een lift had."], "why": "Als + past, then zou first.", "lesson": "b1-05-l1"},
+  {"kind": "fix", "bad": "Als ik meer geld had, ik zou verhuizen.", "x": "Als ik meer geld had, zou ik verhuizen.", "en": "If I had more money, I'd move.", "why": "After the als clause the verb comes next.", "lesson": "b1-05-l1"},
+  {"kind": "choose", "q": "Your friend wants to buy a house without seeing it. What do you say?", "options": ["Dat zou ik niet doen als ik jij was.", "Dat zou ik niet doen als ik jou was.", "Dat deed ik niet als ik jou zou."], "answer": 1, "why": "Als ik jou was.", "lesson": "b1-05-l2"},
+  {"kind": "choose", "q": "When should you ring the caretaker?", "x": "Is de lift kapot, bel dan de beheerder.", "options": ["before you use the lift", "every day", "when the lift is broken"], "answer": 2, "why": "Is de lift kapot = if the lift is broken. De beheerder = the caretaker.", "lesson": "b1-05-l2"},
+  {"kind": "gap", "q": "Wil je meer weten, kijk ___ op onze website.", "x": "dan", "en": "If you want to know more, have a look at our website.", "why": "Without als: dan in the main clause.", "lesson": "b1-05-l2"},
+  {"kind": "gap", "q": "Mijn zus ___ me aan om de flat te nemen. (aanraden)", "x": "raadde", "alts": ["ried"], "en": "My sister advised me to take the flat.", "why": "Aanraden, raadde aan or ried aan.", "lesson": "b1-05-l2"},
+  {"kind": "type", "en": "You should ring the landlord. (to a friend)", "x": "Je zou de verhuurder moeten bellen.", "alts": ["Je zou de verhuurder eens moeten bellen."], "why": "Zou ... moeten = should.", "lesson": "b1-05-l2"},
+  {"kind": "type", "en": "Eventually she chose the flat in town.", "x": "Uiteindelijk koos ze de flat in de stad.", "alts": ["Uiteindelijk koos zij de flat in de stad.", "Ze koos uiteindelijk de flat in de stad.", "Uiteindelijk heeft ze de flat in de stad gekozen.", "Ze heeft uiteindelijk de flat in de stad gekozen.", "Uiteindelijk heeft zij de flat in de stad gekozen."], "why": "Eventually = uiteindelijk. Kiezen, koos.", "lesson": "b1-05-l2"},
+  {"kind": "fix", "bad": "Heeft u vragen, dan u belt ons.", "x": "Heeft u vragen, dan belt u ons.", "alts": ["Heeft u vragen, bel ons dan.", "Heeft u vragen, belt u ons dan."], "en": "If you have any questions, ring us.", "why": "After dan, the verb comes next.", "lesson": "b1-05-l2"},
+  {"kind": "choose", "q": "What does the landlord offer?", "x": "Ik bied u een kwart korting aan.", "options": ["three quarters off", "a quarter off", "half off"], "answer": 1, "why": "Een kwart = a quarter. De korting = discount.", "lesson": "b1-05-l3"},
+  {"kind": "choose", "q": "The landlord makes a fair proposal and you accept it. What do you say?", "options": ["Daar ga ik mee akkoord.", "Daar ben ik mee akkoord gaan.", "Ik ga akkoord daar."], "answer": 0, "why": "Akkoord gaan met: daar ... mee.", "lesson": "b1-05-l3"},
+  {"kind": "gap", "q": "Ik geef ___ toe: het was mijn fout.", "x": "het", "en": "I admit it: it was my mistake.", "why": "Het comes before toe.", "lesson": "b1-05-l3"},
+  {"kind": "gap", "q": "De verhuurder ___ de volle huur, ook voor maart. (eisen)", "x": "eist", "en": "The landlord is demanding the full rent, for March too.", "why": "Hij eist.", "lesson": "b1-05-l3"},
+  {"kind": "type", "en": "We agree to that.", "x": "Daar gaan we mee akkoord.", "alts": ["We gaan daarmee akkoord.", "Daarmee gaan we akkoord.", "We gaan ermee akkoord.", "Wij gaan daarmee akkoord.", "Wij gaan ermee akkoord.", "Daar gaan wij mee akkoord."], "why": "Akkoord gaan met.", "lesson": "b1-05-l3"},
+  {"kind": "type", "en": "He refuses to lower the rent.", "x": "Hij weigert om de huur te verlagen.", "alts": ["Hij weigert de huur te verlagen.", "Hij weigert om de huurprijs te verlagen.", "Hij weigert de huurprijs te verlagen."], "why": "Weigeren om te + infinitive.", "lesson": "b1-05-l3"},
+  {"kind": "order", "en": "I suggest that we split the difference.", "x": "Ik stel voor dat we het verschil delen.", "chips": ["Ik", "stel", "voor", "dat", "we", "het", "verschil", "delen"], "why": "Voorstellen splits; verb last after dat.", "lesson": "b1-05-l3"},
+  {"kind": "fix", "bad": "Hij gaf toe het na een lang gesprek.", "x": "Hij gaf het na een lang gesprek toe.", "alts": ["Na een lang gesprek gaf hij het toe."], "en": "He admitted it after a long talk.", "why": "Toegeven: het comes before toe, and toe goes to the end.", "lesson": "b1-05-l3"}
+ ]
+}

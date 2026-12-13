@@ -1,0 +1,908 @@
+{
+ "id": "b1-02",
+ "band": "B1",
+ "n": 2,
+ "title": "What had happened before: high water and an accident",
+ "goal": "Say what had already happened before something else, and report an accident.",
+ "canDo": [
+  "Use the past perfect: had gedaan, was gegaan",
+  "Join events with nadat, voordat and toen ... al",
+  "Use sinds, vanaf, van ... tot and geleden correctly",
+  "Describe a traffic accident and fill in a damage report form"
+ ],
+ "lessons": [
+  {
+   "id": "b1-02-l1",
+   "title": "It had already risen: the past perfect",
+   "canDo": "Say what had already happened before another moment in the past: had gebeld, was gestegen.",
+   "intro": "The past perfect (de voltooid verleden tijd) says what had already happened before another moment in the past. Formula: had or was + participle, with the same choice of hebben or zijn as in the perfect.",
+   "words": [
+    {"x": "de overstroming", "en": "flood"},
+    {"x": "overstromen (overstroomde, is overstroomd)", "en": "to flood, to overflow (of a river)"},
+    {"x": "de dijk", "en": "dike, embankment"},
+    {"x": "de waterstand", "en": "water level"},
+    {"x": "het waterschap", "en": "water board"},
+    {"x": "de zandzak", "en": "sandbag"},
+    {"x": "de pomp", "en": "pump"},
+    {"x": "pompen", "en": "to pump"},
+    {"x": "de kelder", "en": "cellar, basement"},
+    {"x": "de drempel", "en": "doorstep, threshold"},
+    {"x": "de laars (laarzen)", "en": "boot"},
+    {"x": "de zaklamp", "en": "torch"},
+    {"x": "de brandweer", "en": "fire brigade"},
+    {"x": "waarschuwen", "en": "to warn"},
+    {"x": "de waarschuwing", "en": "warning"},
+    {"x": "redden", "en": "to save, to rescue"},
+    {"x": "dreigen", "en": "to threaten"},
+    {"x": "de vrachtwagen", "en": "lorry"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Form"},
+    {"t": "p", "html": "Verbs that take <b>hebben</b> in the perfect take <b>had</b>; verbs that take <b>zijn</b> take <b>was</b>. The participle goes to the end."},
+    {"t": "table", "head": ["", "bellen (hebben)", "gaan (zijn)"], "rows": [
+     ["ik", "had gebeld", "was gegaan"],
+     ["jij, je", "had gebeld", "was gegaan"],
+     ["u", "had gebeld", "was gegaan"],
+     ["hij, zij, het", "had gebeld", "was gegaan"],
+     ["wij, we", "hadden gebeld", "waren gegaan"],
+     ["jullie", "hadden gebeld", "waren gegaan"],
+     ["zij, ze", "hadden gebeld", "waren gegaan"]
+    ]},
+    {"t": "p", "html": "In a question: <i>Had jij gebeld?</i> <i>Waren ze al weg?</i>"},
+    {"t": "h", "text": "When to use it"},
+    {"t": "p", "html": "For what happened before another moment in the past. That moment is often a clause with <i>toen</i>, or a time: <i>om twee uur, die ochtend</i>."},
+    {"t": "ex", "items": [
+     {"x": "Toen Clare aankwam, was het water al gestegen.", "en": "When Clare arrived, the water had already risen."},
+     {"x": "De buren hadden al zandzakken gelegd.", "en": "The neighbours had already laid sandbags."},
+     {"x": "Ik had nog nooit zoveel water gezien.", "en": "I had never seen so much water."}
+    ]},
+    {"t": "h", "text": "nadat, voordat, toen ... al"},
+    {"t": "list", "items": [
+     "<i>nadat</i> + past perfect, then the past: <i>Nadat Joost had gebeld, fietste Clare naar het pakhuis.</i>: After Joost had rung, Clare cycled to the warehouse.",
+     "<i>voordat</i> + past, and the past perfect in the main clause: <i>Voordat de brandweer kwam, hadden we de meubels al naar boven gedragen.</i>: Before the fire brigade came, we had already carried the furniture upstairs.",
+     "<i>toen ... al</i>: <i>Toen we bij de dijk kwamen, was de weg al dicht.</i>: When we got to the dike, the road was already closed."
+    ]},
+    {"t": "h", "text": "Word order"},
+    {"t": "p", "html": "In a subclause both verbs go to the end, had or was first: <i>omdat het water al was gestegen</i>, <i>nadat ze was gevallen</i>, <i>dat hij de deur niet op slot had gedaan</i>. The other order is right too: <i>omdat het water al gestegen was</i>. A separable verb stays whole: <i>nadat ze was uitgegleden</i>; <i>Ik had hem al opgebeld.</i>"},
+    {"t": "h", "text": "Perfect or past perfect"},
+    {"t": "list", "items": [
+     "<i>Ik heb al gegeten.</i>: I've already eaten (news, now).",
+     "<i>Ik had al gegeten.</i>: I had already eaten (before then)."
+    ]},
+    {"t": "h", "text": "Water words"},
+    {"t": "list", "items": [
+     "<i>De rivier overstroomde.</i>: The river flooded. No ge- in the participle: <i>is overstroomd</i>.",
+     "<i>De kelder liep vol.</i>: The cellar filled up (vollopen, liep vol, is volgelopen).",
+     "<i>Het water staat hoog.</i>: The water is high.",
+     "<i>De waterstand stijgt.</i>: The water level is rising."
+    ]},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": [
+     "<i>onder water staan</i>: to be flooded",
+     "<i>Het water komt binnen.</i>: The water is coming in.",
+     "<i>in veiligheid brengen</i>: to bring to safety",
+     "<i>Het dreigt te gaan regenen.</i>: It looks like rain."
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Het water had gestegen</i> is wrong: <i>Het water was gestegen</i>.<br><i>Nadat ik heb gegeten, ging ik slapen</i> is wrong: <i>Nadat ik had gegeten, ging ik slapen</i>.<br><i>Toen ik kwam, is hij al weggegaan</i> is wrong: <i>Toen ik kwam, was hij al weg</i> or <i>was hij al weggegaan</i>."}
+   ],
+   "rules": [
+    "Past perfect: had or was + participle, the same choice as heeft or is: had gebeld, was gegaan",
+    "For what had already happened before another moment in the past: Toen ik kwam, was hij al weg.",
+    "nadat + past perfect, then the past: Nadat ze had gebeld, ging ze weg.",
+    "In a subclause both verbs at the end: omdat het water al was gestegen (or gestegen was)"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "What had the neighbours done?", "x": "Toen de brandweer kwam, hadden de buren de kelder al leeggepompt.", "options": ["They had pumped out the cellar.", "They had rung the fire brigade.", "They had gone to bed."], "answer": 0, "why": "Hadden leeggepompt = had pumped out, before the fire brigade came."},
+     {"q": "\"The water had risen\": which one?", "options": ["Het water had gestegen.", "Het water is gestegen geweest.", "Het water was gestegen."], "answer": 2, "why": "Stijgen takes zijn, so: was gestegen."},
+     {"q": "Who rang first?", "x": "Nadat Joost had gebeld, belde Clare de brandweer.", "options": ["Clare", "Joost", "the fire brigade"], "answer": 1, "why": "Nadat Joost had gebeld = after Joost had rung."},
+     {"q": "Was the road open?", "x": "Toen we bij de dijk kwamen, was de weg al dicht.", "options": ["Yes, it was still open.", "It closed after they left.", "No, it was already closed."], "answer": 2, "why": "Toen ... al: already, at that moment."},
+     {"q": "\"After she had fallen, she couldn't get up\": which one?", "options": ["Nadat ze was gevallen, kon ze niet opstaan.", "Nadat ze had gevallen, kon ze niet opstaan.", "Nadat ze was gevallen, ze kon niet opstaan."], "answer": 0, "why": "Vallen takes zijn; after the clause the verb comes first: kon ze."},
+     {"q": "Had he seen so much water before?", "x": "Ik had nog nooit zoveel water gezien.", "options": ["Yes, often", "No, never", "Once, as a child"], "answer": 1, "why": "Nog nooit = never before."},
+     {"q": "Where was the furniture when the fire brigade arrived?", "x": "Voordat de brandweer kwam, hadden we de meubels al naar boven gedragen.", "options": ["still in the cellar", "in a lorry", "upstairs"], "answer": 2, "why": "Naar boven gedragen = carried upstairs, before the fire brigade came."},
+     {"q": "A friend asks if you're hungry. You ate an hour ago. What do you say?", "options": ["Nee, ik had al gegeten.", "Nee, ik heb al gegeten.", "Nee, ik was al gegeten."], "answer": 1, "why": "News, now: the perfect."}
+    ]},
+    {"kind": "gap", "title": "Had or was", "help": "Write had, hadden, was or waren.", "items": [
+     {"q": "Toen we bij de kade kwamen, ___ het water al gestegen.", "x": "was", "en": "When we got to the quay, the water had already risen.", "why": "Stijgen takes zijn: was gestegen."},
+     {"q": "De buren ___ de hele avond zandzakken gevuld.", "x": "hadden", "en": "The neighbours had been filling sandbags all evening.", "why": "Vullen takes hebben; de buren: hadden."},
+     {"q": "Nadat Willemien ___ uitgegleden, kon ze niet meer opstaan.", "x": "was", "en": "After Willemien had slipped, she couldn't get up.", "why": "Uitglijden takes zijn."},
+     {"q": "Ik ___ de waarschuwing op de radio niet gehoord.", "x": "had", "en": "I hadn't heard the warning on the radio.", "why": "Horen takes hebben."},
+     {"q": "Toen de brandweer kwam, ___ wij de kelder al leeggepompt.", "x": "hadden", "en": "When the fire brigade came, we had already pumped out the cellar.", "why": "Wij: hadden."},
+     {"q": "Voordat het ging regenen, ___ de kinderen al naar huis gegaan.", "x": "waren", "en": "Before it started raining, the children had already gone home.", "why": "Gaan takes zijn; de kinderen: waren."},
+     {"q": "Het water ___ in één nacht een meter gestegen.", "x": "was", "en": "The water had risen a metre in one night.", "why": "Stijgen takes zijn."},
+     {"q": "Joost ___ de pomp om twee uur al aangezet.", "x": "had", "en": "Joost had already switched on the pump at two o'clock.", "why": "Aanzetten takes hebben."},
+     {"q": "Om zes uur ___ de kelder helemaal volgelopen.", "x": "was", "en": "By six o'clock the cellar had filled up completely.", "why": "Vollopen takes zijn."},
+     {"q": "We ___ de stoelen net op tijd in veiligheid gebracht.", "x": "hadden", "en": "We had brought the chairs to safety just in time.", "why": "Brengen takes hebben."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "Clare was ongerust, omdat ___. (het water, al, stijgen)", "x": "het water al was gestegen", "alts": ["het water al gestegen was"], "en": "Clare was worried because the water had already risen.", "why": "Verb last after omdat: was gestegen."},
+     {"q": "Nadat ___, fietste Clare naar het pakhuis. (Joost, bellen)", "x": "Joost had gebeld", "alts": ["Joost gebeld had"], "en": "After Joost had rung, Clare cycled to the warehouse.", "why": "Nadat + past perfect, the verbs at the end."},
+     {"q": "Ze kon niet meer fietsen, nadat ___. (ze, op het ijs, uitglijden)", "x": "ze op het ijs was uitgegleden", "alts": ["ze op het ijs uitgegleden was"], "en": "She couldn't cycle any more after she had slipped on the ice.", "why": "Uitglijden takes zijn; the participle stays whole."},
+     {"q": "De buren vertelden dat ___. (ze, de brandweer, al, waarschuwen)", "x": "ze de brandweer al hadden gewaarschuwd", "alts": ["ze de brandweer al gewaarschuwd hadden", "zij de brandweer al hadden gewaarschuwd", "zij de brandweer al gewaarschuwd hadden"], "en": "The neighbours said that they had already warned the fire brigade.", "why": "Verb last after dat: hadden gewaarschuwd."},
+     {"q": "Toen ___, stond het water al in de kelder. (wij, thuiskomen)", "x": "wij thuiskwamen", "alts": ["we thuiskwamen"], "en": "When we got home, the water was already in the cellar.", "why": "Toen + past, the verb whole at the end."},
+     {"q": "Ik wist niet dat ___. (de rivier, zo hoog, komen)", "x": "de rivier zo hoog was gekomen", "alts": ["de rivier zo hoog gekomen was"], "en": "I didn't know that the river had come up so high.", "why": "Komen takes zijn; verb last after dat."},
+     {"q": "Willemien was boos, omdat ___. (niemand, haar, bellen)", "x": "niemand haar had gebeld", "alts": ["niemand haar gebeld had"], "en": "Willemien was cross because nobody had rung her.", "why": "Verb last after omdat: had gebeld."},
+     {"q": "Voordat ___, hadden we alles al naar boven gedragen. (het water, binnenkomen)", "x": "het water binnenkwam", "en": "Before the water came in, we had already carried everything upstairs.", "why": "Voordat + past; the verb whole at the end."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "The water had already risen.", "x": "Het water was al gestegen.", "why": "Stijgen takes zijn: was gestegen."},
+     {"en": "We had never seen so much water.", "x": "We hadden nog nooit zoveel water gezien.", "alts": ["We hadden nog nooit zo veel water gezien."], "why": "Zien takes hebben: hadden gezien."},
+     {"en": "When I arrived, she had already left.", "x": "Toen ik aankwam, was ze al weg.", "alts": ["Toen ik aankwam, was ze al vertrokken.", "Toen ik aankwam, was ze al weggegaan.", "Toen ik kwam, was ze al weg.", "Toen ik kwam, was ze al vertrokken.", "Toen ik kwam, was ze al weggegaan.", "Ze was al weg toen ik aankwam.", "Ze was al vertrokken toen ik aankwam.", "Ze was al weggegaan toen ik aankwam.", "Ze was al weg toen ik kwam.", "Ze was al vertrokken toen ik kwam.", "Ze was al weggegaan toen ik kwam."], "why": "After the toen clause, the verb comes first: was ze."},
+     {"en": "The neighbours had laid sandbags.", "x": "De buren hadden zandzakken gelegd.", "alts": ["De buren hadden zandzakken neergelegd."], "why": "Leggen takes hebben."},
+     {"en": "After she had rung, she went to bed.", "x": "Nadat ze had gebeld, ging ze naar bed.", "alts": ["Nadat ze gebeld had, ging ze naar bed.", "Ze ging naar bed nadat ze had gebeld.", "Ze ging naar bed nadat ze gebeld had.", "Nadat ze had gebeld, ging ze slapen.", "Nadat ze gebeld had, ging ze slapen."], "why": "Nadat + past perfect, then the past."},
+     {"en": "The cellar had filled up.", "x": "De kelder was volgelopen.", "why": "Vollopen takes zijn: was volgelopen."},
+     {"en": "The fire brigade had warned us.", "x": "De brandweer had ons gewaarschuwd.", "why": "Waarschuwen takes hebben."},
+     {"en": "They had saved the red cupboard.", "x": "Ze hadden het rode kastje gered.", "alts": ["Zij hadden het rode kastje gered."], "why": "Redden, redde, gered."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a morning when you were late or something went wrong: what had already happened when you got there, and what you did.", "checks": [
+      {"label": "The past perfect: had gezien, was vertrokken", "type": "regex", "pattern": "\\b(had|hadden|was|waren)\\b[^.!?]*\\b(ge\\w+|\\w+ge\\w+|ver\\w+(en|d|t)|be\\w+(en|d|t)|ont\\w+(en|d|t))\\b"},
+      {"label": "toen, nadat or voordat", "type": "regex", "pattern": "\\b(toen|nadat|voordat)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Vorige maand werd ik te laat wakker. Toen ik bij het station kwam, was mijn trein al vertrokken. Ik had mijn baas nog niet gebeld, dus dat deed ik meteen. Gelukkig had hij zelf ook een trein gemist."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-02-l2",
+   "title": "Since January, from Monday, ago: time and traffic",
+   "canDo": "Say since when, from when and how long ago, and talk about traffic rules.",
+   "intro": "Words for when: sinds, al, vanaf, van ... tot, geleden and lang. Then the traffic rules a cyclist in the Netherlands needs.",
+   "words": [
+    {"x": "de fietser", "en": "cyclist"},
+    {"x": "het fietspad", "en": "cycle path"},
+    {"x": "de automobilist", "en": "motorist, driver"},
+    {"x": "de scooter", "en": "scooter"},
+    {"x": "de voorrang (NT2Lex B2)", "en": "right of way, priority"},
+    {"x": "het kruispunt", "en": "crossroads, junction"},
+    {"x": "de rotonde", "en": "roundabout"},
+    {"x": "de bocht", "en": "bend"},
+    {"x": "het verkeersbord", "en": "traffic sign"},
+    {"x": "de verkeersregel", "en": "traffic rule"},
+    {"x": "remmen", "en": "to brake"},
+    {"x": "inhalen (haalde in, ingehaald)", "en": "to overtake"},
+    {"x": "uitglijden (gleed uit, is uitgegleden)", "en": "to slip"},
+    {"x": "de helm", "en": "helmet"},
+    {"x": "de bel", "en": "bell"},
+    {"x": "de boete", "en": "fine"},
+    {"x": "de politie", "en": "police"},
+    {"x": "de agent", "en": "police officer"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Since, from, until, ago"},
+    {"t": "table", "head": ["Dutch", "English", "Example"], "rows": [
+     ["sinds + a moment or a clause", "since (still going on, with the present)", "Ik woon hier sinds januari."],
+     ["al + a length", "for (still going on, with the present)", "Ik woon hier al drie jaar."],
+     ["vanaf + a moment", "from (rules, plans)", "Vanaf maandag is de brug dicht."],
+     ["van ... tot", "from ... to, from ... until", "van negen tot vijf"],
+     ["tot + a moment", "until", "tot morgen, tot het donker wordt"],
+     ["... geleden", "ago", "twee weken geleden"],
+     ["over + a length", "in (the future)", "over een week"],
+     ["... (lang)", "for (finished)", "Ik heb daar drie jaar (lang) gewoond."]
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Sinds het ongeluk fietst ze niet meer.", "en": "She hasn't cycled since the accident."},
+     {"x": "Sinds ik hier woon, ken ik de buren.", "en": "Since I've lived here, I've known the neighbours."},
+     {"x": "Sindsdien neem ik de bus.", "en": "Since then I've taken the bus."},
+     {"x": "Vanaf 1 maart geldt een nieuwe regel.", "en": "From 1 March a new rule applies."},
+     {"x": "De brug is van 1 januari tot 31 maart dicht.", "en": "The bridge is closed from 1 January to 31 March."},
+     {"x": "Lang geleden lag hier een haven.", "en": "A long time ago there was a harbour here."}
+    ]},
+    {"t": "p", "html": "With <i>sinds</i> and <i>al</i>, Dutch uses the present where English uses the perfect: <i>Ik woon hier al drie jaar</i>: I've lived here for three years."},
+    {"t": "h", "text": "Traffic rules"},
+    {"t": "list", "items": [
+     "<i>Fietsers rijden op het fietspad.</i>: Cyclists ride on the cycle path.",
+     "<i>Verkeer van rechts gaat voor.</i>: Traffic from the right has priority, at a crossroads with no signs or road markings.",
+     "<i>haaientanden</i> (white triangles on the road) or a give way sign: you give way to the traffic on the other road.",
+     "<i>Op een rotonde heeft het verkeer op de rotonde meestal voorrang.</i>: On a roundabout the traffic already on it usually has priority. Always look at the signs.",
+     "<i>Je mag niet met je telefoon in je hand fietsen.</i>: You mustn't cycle with your phone in your hand.",
+     "<i>In het donker moet je licht op je fiets hebben.</i>: In the dark you must have lights on your bike."
+    ]},
+    {"t": "h", "text": "Verbs"},
+    {"t": "list", "items": [
+     "<i>remmen, remde, geremd</i>: to brake",
+     "<i>inhalen, haalde in, ingehaald</i>: to overtake",
+     "<i>uitglijden, gleed uit, is uitgegleden</i>: to slip",
+     "<i>afslaan, sloeg af, is afgeslagen</i>: to turn off. <i>Bij de kerk moet je links afslaan.</i>"
+    ]},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": [
+     "<i>voorrang geven aan</i>: to give way to",
+     "<i>Verkeer van rechts gaat voor.</i>: Traffic from the right has priority.",
+     "<i>een boete krijgen</i>: to get a fine",
+     "<i>drie jaar lang</i>: for three years (finished)"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik woon hier sinds drie jaar</i> is wrong: <i>Ik woon hier al drie jaar</i>.<br><i>Ik heb daar voor drie jaar gewoond</i> is wrong: <i>Ik heb daar drie jaar gewoond</i>.<br><i>Vanaf ik hier woon</i> is wrong: <i>Sinds ik hier woon</i>."}
+   ],
+   "rules": [
+    "sinds + a moment, al + a length, both with the present: sinds januari, al drie jaar",
+    "vanaf + a moment for rules and plans: vanaf maandag. van ... tot. geleden after the time.",
+    "A finished length: drie jaar (lang), never voor drie jaar",
+    "Verkeer van rechts gaat voor, unless signs or haaientanden say otherwise"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "How long has she lived here?", "x": "Ze woont hier al vijf jaar.", "options": ["for five years", "five years ago", "from next year"], "answer": 0, "why": "Al + a length, with the present: still going on."},
+     {"q": "\"I've lived here since May\": which one?", "options": ["Ik woon hier vanaf mei.", "Ik woon hier al mei.", "Ik woon hier sinds mei."], "answer": 2, "why": "Since a moment, still going on: sinds."},
+     {"q": "When does the bridge close?", "x": "Vanaf maandag is de brug dicht.", "options": ["last Monday", "from Monday", "only on Monday"], "answer": 1, "why": "Vanaf = from."},
+     {"q": "Who goes first?", "x": "Op dit kruispunt staan geen borden of haaientanden, en er komt een fietser van rechts.", "options": ["you", "the cyclist from the right", "whoever is faster"], "answer": 1, "why": "No signs: traffic from the right goes first."},
+     {"q": "When did it happen?", "x": "Het ongeluk gebeurde twee weken geleden.", "options": ["in two weeks", "for two weeks", "two weeks ago"], "answer": 2, "why": "Geleden = ago."},
+     {"q": "Why did the cyclist get a fine?", "x": "De agent gaf de fietser een boete, want hij had zijn telefoon in zijn hand.", "options": ["He had his phone in his hand.", "He had no lights.", "He rode on the pavement."], "answer": 0, "why": "Want hij had zijn telefoon in zijn hand = because he had his phone in his hand."},
+     {"q": "\"I overtook the bus\": which one?", "options": ["Ik inhaalde de bus.", "Ik haalde de bus in.", "Ik haalde in de bus."], "answer": 1, "why": "Inhalen splits: haalde ... in, the particle at the end."},
+     {"q": "Does she still cycle?", "x": "Sinds het ongeluk fietst ze niet meer.", "options": ["Yes, every day", "Only in summer", "No, not since the accident"], "answer": 2, "why": "Sinds het ongeluk = since the accident."}
+    ]},
+    {"kind": "gap", "title": "Sinds, al, vanaf or geleden", "help": "Write sinds, al, vanaf, geleden, tot or lang.", "items": [
+     {"q": "Ik werk hier ___ maart.", "x": "sinds", "en": "I've worked here since March.", "why": "Since a moment: sinds."},
+     {"q": "We kennen elkaar ___ twintig jaar.", "x": "al", "en": "We've known each other for twenty years.", "why": "A length, still going on: al."},
+     {"q": "___ volgende week is het fietspad weer open.", "x": "Vanaf", "en": "From next week the cycle path is open again.", "why": "From a moment in the future: vanaf."},
+     {"q": "Hij is drie maanden ___ verhuisd.", "x": "geleden", "en": "He moved three months ago.", "why": "Ago: geleden, after the time."},
+     {"q": "De winkel is open van negen ___ zes.", "x": "tot", "en": "The shop is open from nine to six.", "why": "Van ... tot."},
+     {"q": "Ik heb tien jaar ___ in Utrecht gewoond.", "x": "lang", "en": "I lived in Utrecht for ten years.", "why": "A finished length: tien jaar lang."},
+     {"q": "___ ik een helm draag, voel ik me veiliger.", "x": "Sinds", "en": "Since I've worn a helmet, I've felt safer.", "why": "Sinds + a clause, with the present."},
+     {"q": "De nieuwe regel geldt ___ volgend jaar.", "x": "vanaf", "en": "The new rule applies from next year.", "why": "Rules from a moment: vanaf."},
+     {"q": "Kun je ___ morgen wachten?", "x": "tot", "en": "Can you wait until tomorrow?", "why": "Until: tot."},
+     {"q": "Mijn opa is een jaar ___ gestopt met autorijden.", "x": "geleden", "en": "My grandfather stopped driving a year ago.", "why": "Ago: geleden."}
+    ]},
+    {"kind": "fix", "title": "Find the mistake", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Ik woon hier sinds vier jaar.", "x": "Ik woon hier al vier jaar.", "en": "I've lived here for four years.", "why": "A length: al."},
+     {"bad": "Ik heb daar voor twee jaar gewerkt.", "x": "Ik heb daar twee jaar gewerkt.", "alts": ["Ik heb daar twee jaar lang gewerkt."], "en": "I worked there for two years.", "why": "A finished length: no voor."},
+     {"bad": "Vanaf ik hier woon, fiets ik elke dag.", "x": "Sinds ik hier woon, fiets ik elke dag.", "en": "Since I've lived here, I've cycled every day.", "why": "Since, still going on: sinds."},
+     {"bad": "Ik ben gegleden uit op het ijs.", "x": "Ik ben uitgegleden op het ijs.", "alts": ["Ik ben op het ijs uitgegleden."], "en": "I slipped on the ice.", "why": "The participle stays whole: uitgegleden."},
+     {"bad": "De scooter inhaalde de bus.", "x": "De scooter haalde de bus in.", "en": "The scooter overtook the bus.", "why": "In a main clause the verb splits: haalde ... in."},
+     {"bad": "Gisteren ik kreeg een boete.", "x": "Gisteren kreeg ik een boete.", "alts": ["Ik kreeg gisteren een boete."], "en": "Yesterday I got a fine.", "why": "The verb comes second."},
+     {"bad": "De automobilist remmde te laat.", "x": "De automobilist remde te laat.", "en": "The driver braked too late.", "why": "Rem + de: remde, one m."},
+     {"bad": "Hij gaf geen voorrang op de fietser.", "x": "Hij gaf geen voorrang aan de fietser.", "alts": ["Hij gaf de fietser geen voorrang."], "en": "He didn't give way to the cyclist.", "why": "Voorrang geven aan."},
+     {"bad": "Mijn broer is twee jaar geleden naar Zwolle verhuist.", "x": "Mijn broer is twee jaar geleden naar Zwolle verhuisd.", "en": "My brother moved to Zwolle two years ago.", "why": "Verhuizen: the participle ends in d, verhuisd."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "I've lived in Deventer since January.", "x": "Ik woon sinds januari in Deventer.", "alts": ["Ik woon in Deventer sinds januari.", "Sinds januari woon ik in Deventer."], "why": "Sinds + a moment, with the present."},
+     {"en": "She has been working here for ten years.", "x": "Ze werkt hier al tien jaar.", "alts": ["Ze werkt hier nu al tien jaar."], "why": "Al + a length, with the present."},
+     {"en": "From Monday the cycle path is closed.", "x": "Vanaf maandag is het fietspad dicht.", "alts": ["Vanaf maandag is het fietspad gesloten.", "Het fietspad is vanaf maandag dicht.", "Het fietspad is vanaf maandag gesloten."], "why": "Vanaf + a moment."},
+     {"en": "I lived in Utrecht for two years.", "x": "Ik heb twee jaar in Utrecht gewoond.", "alts": ["Ik heb twee jaar lang in Utrecht gewoond.", "Ik heb in Utrecht twee jaar gewoond.", "Ik heb in Utrecht twee jaar lang gewoond.", "Ik woonde twee jaar in Utrecht.", "Ik woonde twee jaar lang in Utrecht.", "Ik woonde in Utrecht twee jaar."], "why": "A finished length: no voor."},
+     {"en": "You have to give way to traffic from the right.", "x": "Je moet voorrang geven aan verkeer van rechts.", "alts": ["Je moet voorrang geven aan het verkeer van rechts.", "Je moet verkeer van rechts voorrang geven.", "Je moet het verkeer van rechts voorrang geven.", "U moet voorrang geven aan verkeer van rechts.", "U moet voorrang geven aan het verkeer van rechts.", "U moet verkeer van rechts voorrang geven.", "U moet het verkeer van rechts voorrang geven."], "why": "Voorrang geven aan."},
+     {"en": "The car braked too late.", "x": "De auto remde te laat.", "alts": ["De auto heeft te laat geremd."], "why": "Remmen, remde, geremd."},
+     {"en": "He slipped on the ice two days ago.", "x": "Hij is twee dagen geleden op het ijs uitgegleden.", "alts": ["Hij is twee dagen geleden uitgegleden op het ijs.", "Twee dagen geleden is hij op het ijs uitgegleden.", "Twee dagen geleden is hij uitgegleden op het ijs.", "Hij gleed twee dagen geleden uit op het ijs.", "Hij gleed twee dagen geleden op het ijs uit.", "Twee dagen geleden gleed hij uit op het ijs.", "Twee dagen geleden gleed hij op het ijs uit."], "why": "Uitglijden takes zijn; geleden after the time."},
+     {"en": "She got a fine.", "x": "Ze kreeg een boete.", "alts": ["Ze heeft een boete gekregen."], "why": "Een boete krijgen."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about how you get around: since when you've lived where you live, how you travel, and one traffic rule you think is important.", "checks": [
+      {"label": "When: sinds, al, vanaf or geleden", "type": "regex", "pattern": "\\b(sinds|vanaf|geleden|al \\w+ jaar|al \\w+ maanden)\\b"},
+      {"label": "A traffic word: fiets, auto, kruispunt, voorrang", "type": "regex", "pattern": "fiets|auto|bus|trein|kruispunt|rotonde|voorrang|verkeer|stoplicht|helm|licht"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Ik woon sinds 2019 in Leeds. Ik fiets elke dag naar mijn werk, dat is vijf kilometer. Op mijn route liggen drie rotondes, en daar let ik altijd goed op. Ik vind het belangrijk dat fietsers in het donker licht hebben."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-02-l3",
+   "title": "What happened? Reporting an accident",
+   "canDo": "Tell what happened in an accident, in order, and fill in a damage report form.",
+   "intro": "To report an accident, tell the events in the simple past and what came before them in the past perfect. Then the words of a damage report form and of the hospital.",
+   "words": [
+    {"x": "de aanrijding", "en": "collision, being hit (by a vehicle)"},
+    {"x": "de botsing", "en": "collision, crash"},
+    {"x": "botsen", "en": "to collide, to crash"},
+    {"x": "het schadeformulier", "en": "damage report form"},
+    {"x": "de verzekering", "en": "insurance"},
+    {"x": "verzekerd", "en": "insured"},
+    {"x": "aansprakelijk (NT2Lex B2)", "en": "liable"},
+    {"x": "de tegenpartij (NT2Lex B2)", "en": "other party"},
+    {"x": "de getuige", "en": "witness"},
+    {"x": "de verklaring", "en": "statement"},
+    {"x": "het kenteken", "en": "registration number"},
+    {"x": "beschrijven (beschreef, beschreven)", "en": "to describe"},
+    {"x": "melden", "en": "to report"},
+    {"x": "gewond", "en": "injured, hurt"},
+    {"x": "het letsel", "en": "injury"},
+    {"x": "de spoedeisende hulp", "en": "A and E"},
+    {"x": "de röntgenfoto", "en": "X-ray"},
+    {"x": "het gips", "en": "plaster cast"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Telling it in order"},
+    {"t": "p", "html": "The events in the simple past, one after the other. What had happened before them in the past perfect. Time clauses with <i>toen</i> and <i>nadat</i>."},
+    {"t": "ex", "items": [
+     {"x": "Ik reed op het fietspad.", "en": "I was riding on the cycle path."},
+     {"x": "Toen ik bij het kruispunt kwam, kwam er een scooter van rechts.", "en": "When I got to the crossroads, a scooter came from the right."},
+     {"x": "Ik remde, maar het fietspad was glad en ik gleed uit.", "en": "I braked, but the cycle path was slippery and I slipped."},
+     {"x": "Ik had de scooter niet gezien, omdat hij geen licht had.", "en": "I hadn't seen the scooter because it had no lights."}
+    ]},
+    {"t": "h", "text": "Report words"},
+    {"t": "list", "items": [
+     "<i>Het ongeluk gebeurde om tien over zeven.</i>: The accident happened at ten past seven.",
+     "<i>Er waren twee getuigen.</i>: There were two witnesses.",
+     "<i>Ik ben gewond aan mijn pols.</i>: I've hurt my wrist.",
+     "<i>De politie heeft een verklaring opgenomen.</i>: The police took a statement (opnemen, nam op, opgenomen).",
+     "<i>Wie heeft de schuld?</i>: Whose fault is it?",
+     "<i>Hij kreeg de schuld.</i>: He got the blame.",
+     "<i>De bestuurder van de scooter is aansprakelijk.</i>: The scooter rider is liable."
+    ]},
+    {"t": "h", "text": "A damage report form"},
+    {"t": "table", "head": ["Field", "English", "Example"], "rows": [
+     ["datum", "date", "21 januari"],
+     ["tijd", "time", "7.10 uur"],
+     ["plaats", "place", "kruispunt Appelstraat, Deventer"],
+     ["beschrijving van het ongeluk", "what happened", "Fietser gleed uit op glad fietspad."],
+     ["schets", "sketch", "a drawing of the crossroads"],
+     ["gegevens van de tegenpartij", "details of the other party", "naam, adres, kenteken"],
+     ["getuigen", "witnesses", "naam en telefoonnummer"],
+     ["verzekeraar", "insurer", "naam en polisnummer"],
+     ["letsel", "injury", "gebroken pols"],
+     ["schade", "damage", "voorwiel kapot"]
+    ]},
+    {"t": "p", "html": "A form uses short phrases in the past, often without de or het: <i>Fietser gleed uit op glad fietspad.</i> <i>Scooter stopte niet.</i>"},
+    {"t": "h", "text": "At the hospital"},
+    {"t": "list", "items": [
+     "<i>op de spoedeisende hulp</i>: at A and E",
+     "<i>Ze maakten een röntgenfoto.</i>: They took an X-ray.",
+     "<i>de breuk</i>: the break, the fracture",
+     "<i>Ze heeft haar pols gebroken.</i> <i>Haar pols is gebroken.</i>: She has broken her wrist.",
+     "<i>Mijn arm zit in het gips.</i>: My arm is in plaster."
+    ]},
+    {"t": "h", "text": "Afterwards"},
+    {"t": "ex", "items": [
+     {"x": "Ik schrok vreselijk.", "en": "I got a terrible fright."},
+     {"x": "Ik beefde helemaal.", "en": "I was shaking all over."},
+     {"x": "Ik kon niet meer opstaan.", "en": "I couldn't get up."}
+    ]},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": [
+     "<i>in het gips</i>: in plaster",
+     "<i>gewond aan</i>: injured in (a part of the body)",
+     "<i>een ongeluk melden</i>: to report an accident",
+     "<i>de schuld krijgen</i>: to get the blame"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik ben gewond in mijn pols</i> is wrong: <i>Ik ben gewond aan mijn pols</i>.<br><i>Mijn pols is gebreekt</i> is wrong: <i>Mijn pols is gebroken</i>."}
+   ],
+   "rules": [
+    "The events in the simple past, what came before in the past perfect: Ik had de scooter niet gezien.",
+    "gewond aan + a part of the body: gewond aan mijn pols",
+    "A form: short phrases in the past, often without de or het",
+    "News about yourself: the perfect. Ik heb een ongeluk gehad."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "When did the accident happen?", "x": "Het ongeluk gebeurde om tien over half acht.", "options": ["at 7.20", "at 7.40", "at 8.40"], "answer": 1, "why": "Tien over half acht = 7.40."},
+     {"q": "Where is he hurt?", "x": "Hij is gewond aan zijn knie.", "options": ["his knee", "his wrist", "his neck"], "answer": 0, "why": "Gewond aan = hurt in."},
+     {"q": "Why didn't she see the car?", "x": "Ik had de auto niet gezien, omdat de zon in mijn ogen scheen.", "options": ["It was dark.", "The sun was in her eyes.", "The car had no lights."], "answer": 1, "why": "Omdat de zon in mijn ogen scheen = because the sun was shining in my eyes."},
+     {"q": "Who is liable?", "x": "De automobilist is aansprakelijk, zegt de verzekeraar.", "options": ["the cyclist", "nobody", "the driver"], "answer": 2, "why": "Aansprakelijk = liable."},
+     {"q": "How many witnesses were there?", "x": "Er waren drie getuigen, maar niemand had het kenteken gezien.", "options": ["three", "none", "two"], "answer": 0, "why": "Drie getuigen = three witnesses."},
+     {"q": "A friend asks why your arm is in plaster. What do you say?", "options": ["Ik had mijn pols gebreekt.", "Ik ben mijn pols gebroken.", "Ik heb mijn pols gebroken."], "answer": 2, "why": "News: the perfect. Breken, brak, gebroken, with hebben."},
+     {"q": "What did the police do?", "x": "De agent heeft een verklaring opgenomen.", "options": ["gave a fine", "took a statement", "called an ambulance"], "answer": 1, "why": "Een verklaring opnemen = to take a statement."},
+     {"q": "Who got the blame?", "x": "De automobilist kreeg de schuld, want hij reed door rood.", "options": ["the driver", "the cyclist", "the police officer"], "answer": 0, "why": "De schuld krijgen = to get the blame."}
+    ]},
+    {"kind": "gap", "title": "Words for an accident", "help": "Write the missing word.", "items": [
+     {"q": "Ik ben gewond ___ mijn schouder.", "x": "aan", "en": "I've hurt my shoulder.", "why": "Gewond aan."},
+     {"q": "Er was één ___: een vrouw bij de bushalte.", "x": "getuige", "en": "There was one witness: a woman at the bus stop.", "why": "De getuige = witness."},
+     {"q": "Na het ongeluk ging ik naar de spoedeisende ___.", "x": "hulp", "en": "After the accident I went to A and E.", "why": "De spoedeisende hulp = A and E."},
+     {"q": "Op de ___ zag de dokter een breuk.", "x": "röntgenfoto", "en": "The doctor saw a break on the X-ray.", "why": "De röntgenfoto = X-ray."},
+     {"q": "Mijn arm zit zes weken in het ___.", "x": "gips", "en": "My arm is in plaster for six weeks.", "why": "In het gips = in plaster."},
+     {"q": "Schrijf het ___ van de auto op: de letters en de cijfers.", "x": "kenteken", "en": "Write down the car's registration number: the letters and the figures.", "why": "Het kenteken = registration number."},
+     {"q": "Je moet het ongeluk snel ___ bij je verzekeraar.", "x": "melden", "en": "You must report the accident to your insurer quickly.", "why": "Een ongeluk melden = to report an accident."},
+     {"q": "De bestuurder van de scooter is ___ voor de schade.", "x": "aansprakelijk", "en": "The scooter rider is liable for the damage.", "why": "Aansprakelijk voor = liable for."},
+     {"q": "Beschrijf in het ___ precies wat er gebeurde.", "x": "schadeformulier", "en": "Describe exactly what happened on the damage report form.", "why": "Het schadeformulier = damage report form."},
+     {"q": "Twee auto's ___ gisteren op het kruispunt.", "x": "botsten", "en": "Two cars collided at the crossroads yesterday.", "why": "Botsen, botste, botsten."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "items": [
+     {"en": "I've had an accident.", "x": "Ik heb een ongeluk gehad.", "alts": ["Ik heb een ongeval gehad."], "why": "News: the perfect."},
+     {"en": "I hadn't seen the bike.", "x": "Ik had de fiets niet gezien.", "why": "Before the accident: the past perfect."},
+     {"en": "She has broken her wrist.", "x": "Ze heeft haar pols gebroken.", "alts": ["Haar pols is gebroken."], "why": "Breken, gebroken, with hebben."},
+     {"en": "Two cyclists were hurt.", "x": "Twee fietsers waren gewond.", "alts": ["Er waren twee fietsers gewond.", "Twee fietsers raakten gewond.", "Twee fietsers zijn gewond geraakt.", "Er raakten twee fietsers gewond."], "why": "Gewond = hurt, injured."},
+     {"en": "The accident happened at a quarter past eight.", "x": "Het ongeluk gebeurde om kwart over acht.", "alts": ["Het ongeluk is om kwart over acht gebeurd.", "Om kwart over acht gebeurde het ongeluk.", "Om kwart over acht is het ongeluk gebeurd.", "Het ongeluk gebeurde om 8.15 uur."], "why": "Gebeuren takes zijn."},
+     {"en": "The police took a statement.", "x": "De politie heeft een verklaring opgenomen.", "alts": ["De politie nam een verklaring op."], "why": "Opnemen, nam op, opgenomen."},
+     {"en": "I braked, but the road was slippery.", "x": "Ik remde, maar de weg was glad.", "alts": ["Ik heb geremd, maar de weg was glad."], "why": "No inversion after maar."},
+     {"en": "He got the blame.", "x": "Hij kreeg de schuld.", "alts": ["Hij heeft de schuld gekregen."], "why": "De schuld krijgen."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "Kunt u me zeggen waar is de spoedeisende hulp?", "x": "Kunt u me zeggen waar de spoedeisende hulp is?", "alts": ["Kunt u mij zeggen waar de spoedeisende hulp is?"], "en": "Could you tell me where A and E is?", "why": "Verb last in an indirect question."},
+     {"bad": "Ik vraag me af of komt de bus nog.", "x": "Ik vraag me af of de bus nog komt.", "alts": ["Ik vraag mij af of de bus nog komt."], "en": "I wonder if the bus is still coming.", "why": "Verb last after of."},
+     {"bad": "Er staat de politie voor de deur.", "x": "De politie staat voor de deur.", "en": "The police are at the door.", "why": "No er with a definite subject: de politie."},
+     {"bad": "Zandzakken? We hebben tien gevuld.", "x": "Zandzakken? We hebben er tien gevuld.", "alts": ["Zandzakken? Wij hebben er tien gevuld."], "en": "Sandbags? We've filled ten.", "why": "A number without its noun takes er."},
+     {"bad": "De bus? Ik heb twintig minuten gewacht erop.", "x": "De bus? Ik heb er twintig minuten op gewacht.", "en": "The bus? I waited twenty minutes for it.", "why": "Er ... op: er in the middle, op before the participle."},
+     {"bad": "Elke patiënten krijgt een nummer.", "x": "Elke patiënt krijgt een nummer.", "alts": ["Iedere patiënt krijgt een nummer."], "en": "Every patient gets a number.", "why": "Elk + a singular noun."},
+     {"bad": "Beide mijn broers fietsen elke dag.", "x": "Mijn beide broers fietsen elke dag.", "alts": ["Mijn broers fietsen allebei elke dag.", "Allebei mijn broers fietsen elke dag."], "en": "Both my brothers cycle every day.", "why": "Beide comes after mijn: mijn beide broers."},
+     {"bad": "U wordt zo geholpt.", "x": "U wordt zo geholpen.", "en": "You'll be helped in a moment.", "why": "Helpen, geholpen."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write four or five sentences about an accident or a fall you had or saw: where and when it happened, what had happened just before, and what happened afterwards.", "checks": [
+      {"label": "The past perfect: had gezien, was gevallen", "type": "regex", "pattern": "\\b(had|hadden|was|waren)\\b[^.!?]*\\b(ge\\w+|\\w+ge\\w+|ver\\w+(en|d|t)|be\\w+(en|d|t)|ont\\w+(en|d|t))\\b"},
+      {"label": "Where or when: a place or a time", "type": "regex", "pattern": "\\b(om|op|bij|in|gisteren|vorige|vorig|geleden)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Vorige winter viel ik met de fiets bij het station. Het had 's nachts gevroren en ik had het ijs niet gezien. Ik gleed uit en viel op mijn knie. Een man hielp me en belde mijn vriend. Sindsdien fiets ik in de winter heel voorzichtig."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-02-story",
+   "title": "Water in the warehouse",
+   "band": "B1",
+   "recap": "In January the IJssel rose higher than in years. Clare and Joost had just moved Werkplaats Vos into an old warehouse in the Havenkwartier, close to the river. Daan Kuipers, a physics teacher who runs a Repair Café, brought a chair to mend, measured the low doorstep and asked how high the floor lay. That evening the radio said the river would rise further.",
+   "cast": [["Clare", "a furniture maker from Cork, runs Werkplaats Vos with Joost"], ["Joost", "runs the workshop with Clare"], ["Daan", "34, a physics teacher who runs a Repair Café"], ["Willemien", "72, Clare's landlady in the Appelstraat"], ["Lida", "69, Willemien's sister, lives on Terschelling"]],
+   "paras": [
+    [
+     {"x": "In de nacht van woensdag op donderdag ging om twee uur de telefoon.", "en": "In the night from Wednesday to Thursday the phone rang at two o'clock."},
+     {"x": "Clare, het water komt binnen. Kun je komen?", "en": "Clare, the water's coming in. Can you come?", "s": "Joost"},
+     {"x": "Clare trok haar laarzen aan en fietste in het donker langs de kade.", "en": "Clare pulled on her boots and cycled along the quay in the dark."},
+     {"x": "Het regende niet meer, maar het was ijskoud.", "en": "It had stopped raining, but it was freezing cold."},
+     {"x": "Toen ze bij het pakhuis aankwam, hadden de buren al zandzakken voor de deur gelegd.", "en": "When she arrived at the warehouse, the neighbours had already laid sandbags in front of the door."},
+     {"x": "Toch stond er al water op de vloer.", "en": "Even so, there was already water on the floor."}
+    ],
+    [
+     {"x": "Joost stond binnen met een zaklamp.", "en": "Joost was standing inside with a torch."},
+     {"x": "Om half twee ben ik nog even komen kijken. Toen was alles nog droog.", "en": "I came to have a look at half past one. Everything was still dry then.", "s": "Joost"},
+     {"x": "Even later stond Daan in de deur, met vijf mensen van het Repair Café.", "en": "A moment later Daan was standing in the doorway with five people from the Repair Café."},
+     {"x": "Ze hadden allemaal laarzen en zaklampen bij zich.", "en": "They all had boots and torches with them."},
+     {"x": "Joost had de brandweer al gebeld, maar die had het die nacht te druk.", "en": "Joost had already rung the fire brigade, but they were too busy that night."},
+     {"x": "Ik had de waterstand op internet gezien. Toen dacht ik: daar moeten we heen.", "en": "I'd seen the water level online. Then I thought: we've got to go there.", "s": "Daan"}
+    ],
+    [
+     {"x": "Ze werkten snel en zeiden weinig.", "en": "They worked fast and said little."},
+     {"x": "De stoelen en tafels van de klanten droegen ze naar de zolder.", "en": "They carried the customers' chairs and tables up to the loft."},
+     {"x": "Wat daar niet meer paste, tilden ze in de vrachtwagen van een buurman.", "en": "What didn't fit up there any more, they lifted into a neighbour's lorry."},
+     {"x": "Als laatste kwam het rode kastje.", "en": "Last of all came the red cupboard."},
+     {"x": "Dat kastje laat ik niet achter.", "en": "I'm not leaving that cupboard behind.", "s": "Joost"},
+     {"x": "Hij droeg het zelf naar de vrachtwagen.", "en": "He carried it to the lorry himself."}
+    ],
+    [
+     {"x": "Om zes uur stond het water dertig centimeter hoog in het pakhuis.", "en": "At six o'clock the water was thirty centimetres deep in the warehouse."},
+     {"x": "De machines waren nat, de vloer was één grote plas, en niemand had geslapen.", "en": "The machines were wet, the floor was one big puddle, and nobody had slept."},
+     {"x": "Maar alles van de klanten was droog.", "en": "But all the customers' things were dry."},
+     {"x": "Clare keek naar de lage drempel. Daan had het een paar dagen eerder al gezien.", "en": "Clare looked at the low doorstep. Daan had seen it a few days before."}
+    ],
+    [
+     {"x": "Clare had tegen Willemien gezegd: blijf thuis.", "en": "Clare had told Willemien: stay at home."},
+     {"x": "Maar om zeven uur fietste Willemien toch met een thermosfles koffie naar het Havenkwartier.", "en": "But at seven Willemien cycled to the Havenkwartier anyway, with a flask of coffee."},
+     {"x": "Het had die nacht gevroren, en de straten waren glad.", "en": "It had frozen that night, and the streets were slippery."},
+     {"x": "Bij het kruispunt aan het eind van de Appelstraat kwam er een scooter van rechts, veel te snel.", "en": "At the crossroads at the end of the Appelstraat a scooter came from the right, much too fast."},
+     {"x": "Willemien remde, haar fiets gleed weg over het ijs en ze viel op haar pols.", "en": "Willemien braked, her bike slid away across the ice and she fell on her wrist."},
+     {"x": "De scooter stopte een paar meter verder.", "en": "The scooter stopped a few metres further on."},
+     {"x": "De jongen van de scooter schreef zijn naam en adres op, en een vrouw bij de bushalte gaf haar telefoonnummer. Ze had alles gezien.", "en": "The young man on the scooter wrote down his name and address, and a woman at the bus stop gave her phone number. She had seen everything."}
+    ],
+    [
+     {"x": "Op de spoedeisende hulp maakten ze een röntgenfoto. De pols was gebroken.", "en": "At A and E they took an X-ray. The wrist was broken."},
+     {"x": "Om twaalf uur kwam Willemien thuis, met haar arm in het gips.", "en": "At twelve Willemien came home with her arm in plaster."},
+     {"x": "Ze ging aan de keukentafel zitten en keek Clare streng aan.", "en": "She sat down at the kitchen table and gave Clare a stern look."},
+     {"x": "Je zegt niets tegen Lida. Beloofd?", "en": "You say nothing to Lida. Promise?", "s": "Willemien"},
+     {"x": "Lida was de dag voor het hoge water teruggegaan naar Terschelling.", "en": "Lida had gone back to Terschelling the day before the high water."},
+     {"x": "Clare beloofde het.", "en": "Clare promised."}
+    ],
+    [
+     {"x": "Die avond ging de telefoon weer. Het was Lida.", "en": "That evening the phone rang again. It was Lida."},
+     {"x": "Ik heb Deventer net op het nieuws gezien. Het hele Havenkwartier staat onder water! Gaat het goed met jullie?", "en": "I've just seen Deventer on the news. The whole Havenkwartier is under water! Are you all right?", "s": "Lida"},
+     {"x": "Clare keek naar Willemien. Willemien keek naar haar gips.", "en": "Clare looked at Willemien. Willemien looked at her plaster."}
+    ]
+   ],
+   "gloss": [
+    {"x": "in de nacht van woensdag op donderdag", "en": "in the night from Wednesday to Thursday"},
+    {"x": "ijskoud", "en": "freezing cold"},
+    {"x": "komen kijken (kwam kijken, is komen kijken)", "en": "to come and have a look"},
+    {"x": "even later", "en": "a moment later"},
+    {"x": "bij zich hebben", "en": "to have with you"},
+    {"x": "het te druk hebben", "en": "to be too busy"},
+    {"x": "passen (paste)", "en": "here: to fit"},
+    {"x": "als laatste", "en": "last of all"},
+    {"x": "achterlaten (liet achter, achtergelaten)", "en": "to leave behind"},
+    {"x": "de machine (machines)", "en": "machine"},
+    {"x": "de plas", "en": "puddle, pool"},
+    {"x": "een paar dagen eerder", "en": "a few days before"},
+    {"x": "de thermosfles", "en": "vacuum flask"},
+    {"x": "wegglijden (gleed weg, is weggegleden)", "en": "to slide away"},
+    {"x": "verder", "en": "further on"},
+    {"x": "de bushalte", "en": "bus stop"},
+    {"x": "aankijken (keek aan, aangekeken)", "en": "to look at (someone)"},
+    {"x": "Beloofd?", "en": "Promise?"},
+    {"x": "teruggaan (ging terug, is teruggegaan)", "en": "to go back"},
+    {"x": "Gaat het goed met jullie?", "en": "Are you all right?"}
+   ],
+   "questions": [
+    {"q": "Who rang Clare in the night?", "options": ["Daan", "Joost", "Lida"], "answer": 1},
+    {"q": "What had the neighbours done before Clare arrived?", "options": ["They had laid sandbags.", "They had rung the fire brigade.", "They had carried out the machines."], "answer": 0},
+    {"q": "How did Daan know about the water?", "options": ["Joost had rung him.", "He had heard it on the radio.", "He had seen the water level online."], "answer": 2},
+    {"q": "Where did the customers' furniture go?", "options": ["to the loft and into a neighbour's lorry", "to Willemien's house", "to the Repair Café"], "answer": 0},
+    {"q": "Who carried the red cupboard? Answer in Dutch.", "accept": ["Joost", "Joost zelf", "Joost droeg het", "Joost droeg het zelf"]},
+    {"q": "How deep was the water at six o'clock?", "options": ["three centimetres", "thirty centimetres", "a metre"], "answer": 1},
+    {"q": "Why did Willemien fall?", "options": ["The scooter hit her.", "She braked on the ice and slid.", "She was carrying a flask."], "answer": 1},
+    {"q": "What does Willemien ask Clare?", "options": ["to ring Lida", "to say nothing to Lida", "to go back to the warehouse"], "answer": 1},
+    {"q": "How did Lida find out about the water?", "options": ["Clare told her.", "Willemien rang her.", "She saw it on the news."], "answer": 2}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-02-t1",
+   "title": "A damage report form",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Schadeformulier verkeersongeval", "en": "Damage report form: road accident"},
+     {"x": "Vul dit formulier zo volledig mogelijk in. Schrijf in korte zinnen.", "en": "Fill in this form as fully as possible. Write in short sentences."},
+     {"x": "Heeft u foto's of een schets? Stuur die mee als bijlage.", "en": "Do you have photos or a sketch? Send them with the form as an attachment."}
+    ],
+    [
+     {"x": "1. Het ongeval", "en": "1. The accident"},
+     {"x": "Datum: donderdag 21 januari", "en": "Date: Thursday 21 January"},
+     {"x": "Tijd: 7.10 uur", "en": "Time: 7.10 am"},
+     {"x": "Plaats: kruispunt aan het eind van de Appelstraat, Deventer, bij de bushalte", "en": "Place: crossroads at the end of the Appelstraat, Deventer, by the bus stop"},
+     {"x": "Weg en weer: droog, maar glad door vorst. Nog donker, straatlantaarns aan.", "en": "Road and weather: dry, but slippery from the frost. Still dark, street lights on."}
+    ],
+    [
+     {"x": "2. Wat is er gebeurd?", "en": "2. What happened?"},
+     {"x": "Fietster reed op de Appelstraat, richting Havenkwartier.", "en": "Cyclist was riding along the Appelstraat, towards the Havenkwartier."},
+     {"x": "Scooter kwam van rechts uit de zijstraat, te hard.", "en": "Scooter came from the right out of the side street, too fast."},
+     {"x": "Aan die kant staan haaientanden. Scooter moest voorrang geven, maar stopte niet.", "en": "There are give way markings on that side. Scooter had to give way, but didn't stop."},
+     {"x": "Fietster had licht voor en achter op de fiets.", "en": "Cyclist had lights front and back on the bike."},
+     {"x": "Fietster remde, gleed uit op het ijs en viel op haar pols.", "en": "Cyclist braked, slipped on the ice and fell on her wrist."},
+     {"x": "Geen botsing: de scooter heeft de fiets niet geraakt.", "en": "No collision: the scooter didn't hit the bike."},
+     {"x": "Scooter stopte een paar meter verder. Bestuurder gaf zijn naam en adres.", "en": "Scooter stopped a few metres further on. Rider gave his name and address."}
+    ],
+    [
+     {"x": "3. Tegenpartij", "en": "3. Other party"},
+     {"x": "Naam bestuurder: J. de Graaf, Deventer", "en": "Name of rider: J. de Graaf, Deventer"},
+     {"x": "Kenteken scooter: F-217-BD", "en": "Scooter registration number: F-217-BD"},
+     {"x": "Verzekeraar en polisnummer: zie bijlage", "en": "Insurer and policy number: see attachment"}
+    ],
+    [
+     {"x": "4. Getuige", "en": "4. Witness"},
+     {"x": "Naam: A. Veldhuis. Stond bij de bushalte en heeft alles gezien. Telefoonnummer: zie bijlage", "en": "Name: A. Veldhuis. Was standing at the bus stop and saw everything. Phone number: see attachment"}
+    ],
+    [
+     {"x": "5. Letsel en schade", "en": "5. Injury and damage"},
+     {"x": "Letsel: gebroken pols. Röntgenfoto op de spoedeisende hulp, arm zes weken in het gips.", "en": "Injury: broken wrist. X-ray at A and E, arm in plaster for six weeks."},
+     {"x": "Schade: fiets (voorwiel en bel), jas gescheurd, thermosfles kapot.", "en": "Damage: bike (front wheel and bell), coat torn, flask broken."}
+    ],
+    [
+     {"x": "6. Politie", "en": "6. Police"},
+     {"x": "Is de politie gekomen? Ja. Een agent heeft om 7.40 uur met de getuige gesproken.", "en": "Did the police come? Yes. A police officer spoke to the witness at 7.40."},
+     {"x": "Heeft u het ongeval bij de politie gemeld? Ja.", "en": "Have you reported the accident to the police? Yes."}
+    ],
+    [
+     {"x": "Ingevuld door: C. Doyle, voor W. Bos, die haar arm in het gips heeft.", "en": "Filled in by: C. Doyle, for W. Bos, whose arm is in plaster."},
+     {"x": "Datum: vrijdag 22 januari", "en": "Date: Friday 22 January"}
+    ]
+   ],
+   "gloss": [
+    {"x": "het ongeval", "en": "accident (in forms and the news)"},
+    {"x": "zo volledig mogelijk", "en": "as fully as possible"},
+    {"x": "de vorst", "en": "frost"},
+    {"x": "de straatlantaarn (straatlantaarns)", "en": "street light"},
+    {"x": "de fietster", "en": "cyclist (a woman)"},
+    {"x": "de zijstraat", "en": "side street"},
+    {"x": "de haaientanden", "en": "give way markings (white triangles on the road)"},
+    {"x": "raken", "en": "to hit"},
+    {"x": "de bestuurder", "en": "driver, rider"},
+    {"x": "het polisnummer", "en": "policy number"},
+    {"x": "het voorwiel", "en": "front wheel"},
+    {"x": "scheuren (gescheurd)", "en": "to tear"},
+    {"x": "de thermosfles", "en": "vacuum flask"},
+    {"x": "de verzekeraar", "en": "insurer"}
+   ],
+   "questions": [
+    {"q": "At what time did the accident happen?", "options": ["10.07", "7.40", "7.10"], "answer": 2},
+    {"q": "Where did the scooter come from?", "options": ["from behind", "from the right, out of a side street", "from the left"], "answer": 1},
+    {"q": "Why should the scooter rider have stopped?", "options": ["There were give way markings on his side.", "The light was red.", "A police officer waved."], "answer": 0},
+    {"q": "Did the scooter hit the bike?", "options": ["Yes, the front wheel", "The form doesn't say.", "No"], "answer": 2},
+    {"q": "What was the road like?", "options": ["Dry, but slippery from the frost", "Wet from the rain", "Covered in snow"], "answer": 0},
+    {"q": "What was damaged besides the bike?", "options": ["her phone and her bag", "her coat and her flask", "her helmet"], "answer": 1},
+    {"q": "When did a police officer talk to the witness?", "options": ["at 7.10", "at 7.40", "the next day"], "answer": 1},
+    {"q": "Who filled in the form? Answer in Dutch.", "accept": ["Clare", "Clare Doyle", "C. Doyle", "Clare, voor Willemien", "C. Doyle, voor W. Bos"]}
+   ]
+  },
+  {
+   "id": "b1-02-t2",
+   "title": "High water in the IJssel towns",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Hoog water in de IJsselsteden: het ergste lijkt voorbij", "en": "High water in the IJssel towns: the worst seems to be over"},
+     {"x": "De IJssel stond vorige week hoger dan in jaren.", "en": "Last week the IJssel was higher than it had been for years."},
+     {"x": "In de nacht van woensdag op donderdag kwam het water bij Deventer over de kade.", "en": "In the night from Wednesday to Thursday the water came over the quay at Deventer."},
+     {"x": "Maandagochtend was het water al dertig centimeter gezakt, maar het gevaar is nog niet voorbij.", "en": "By Monday morning the water had already gone down thirty centimetres, but the danger is not over yet."}
+    ],
+    [
+     {"x": "In het Havenkwartier stonden donderdag kelders, schuren en werkplaatsen onder water.", "en": "On Thursday cellars, sheds and workshops in the Havenkwartier were flooded."},
+     {"x": "De gemeente had de Welle en een deel van de kade woensdagavond al afgesloten.", "en": "The council had already closed off the Welle and part of the quay on Wednesday evening."},
+     {"x": "Ook in andere plaatsen langs de IJssel liepen kelders en tuinen vol.", "en": "In other places along the IJssel too, cellars and gardens filled with water."},
+     {"x": "Maandag waren de meeste straten weer open. Alleen de Welle is nog dicht.", "en": "On Monday most of the streets were open again. Only the Welle is still closed."}
+    ],
+    [
+     {"x": "Op veel plekken hielpen buren elkaar.", "en": "In many places neighbours helped each other."},
+     {"x": "Bewoners van het Havenkwartier hadden woensdagavond al honderden zandzakken gevuld.", "en": "Residents of the Havenkwartier had already filled hundreds of sandbags on Wednesday evening."},
+     {"x": "Toen het water 's nachts binnenkwam, droegen vrijwilligers van een Repair Café uit de buurt meubels naar een zolder en een vrachtwagen.", "en": "When the water came in during the night, volunteers from a local Repair Café carried furniture to a loft and a lorry."},
+     {"x": "Om drie uur stonden hier twintig mensen, en de helft kende ik niet, vertelt een bewoonster van de kade.", "en": "At three o'clock there were twenty people here, and I didn't know half of them, says a woman who lives on the quay."},
+     {"x": "Iemand had zelfs soep meegenomen.", "en": "Someone had even brought soup."}
+    ],
+    [
+     {"x": "Donderdagochtend was het bovendien glad, want het had 's nachts gevroren.", "en": "On Thursday morning it was slippery as well, because it had frozen in the night."},
+     {"x": "Op de spoedeisende hulp kwamen die ochtend meer mensen binnen dan normaal, vooral fietsers die waren uitgegleden.", "en": "That morning more people than usual came into A and E, above all cyclists who had slipped."},
+     {"x": "De politie vraagt iedereen om voorzichtig te rijden en te fietsen.", "en": "The police are asking everyone to drive and cycle carefully."}
+    ],
+    [
+     {"x": "Voor ondernemers in het Havenkwartier is de schade groot.", "en": "For business owners in the Havenkwartier the damage is great."},
+     {"x": "In een werkplaats aan de kade stond donderdagochtend dertig centimeter water.", "en": "On Thursday morning there was thirty centimetres of water in a workshop on the quay."},
+     {"x": "De eigenaren hadden de meubels van hun klanten 's nachts nog net op tijd naar boven gebracht, met hulp van de buren.", "en": "The owners had got their customers' furniture upstairs just in time during the night, with help from the neighbours."},
+     {"x": "Maar onze machines zijn nat, en we weten nog niet wanneer we weer kunnen werken, zegt een van hen.", "en": "But our machines are wet, and we don't know yet when we can work again, says one of them."}
+    ],
+    [
+     {"x": "Het waterschap houdt de dijken dag en nacht in de gaten.", "en": "The water board is watching the dikes day and night."},
+     {"x": "Het advies aan bewoners langs de rivier: zet spullen uit de kelder op een hoge plek, loop en fiets niet door het water, en houd kinderen en honden weg van de kade.", "en": "The advice to people who live by the river: put things from the cellar somewhere high, don't walk or cycle through the water, and keep children and dogs away from the quay."},
+     {"x": "Bij schade is het advies: maak foto's en bel zo snel mogelijk de verzekeraar.", "en": "If you have damage, the advice is: take photos and ring the insurer as soon as possible."},
+     {"x": "Nieuwe berichten staan op de websites van de gemeente en het waterschap.", "en": "News updates are on the websites of the council and the water board."}
+    ]
+   ],
+   "gloss": [
+    {"x": "het ergste", "en": "the worst"},
+    {"x": "voorbij", "en": "over, past"},
+    {"x": "zakken (zakte, is gezakt)", "en": "here: to go down, to fall"},
+    {"x": "het gevaar", "en": "danger"},
+    {"x": "de Welle", "en": "the old quay of Deventer"},
+    {"x": "afsluiten (sloot af, afgesloten)", "en": "to close off"},
+    {"x": "vollopen (liep vol, is volgelopen)", "en": "to fill up (with water)"},
+    {"x": "vullen (vulde, gevuld)", "en": "to fill"},
+    {"x": "de vrijwilliger (vrijwilligers)", "en": "volunteer"},
+    {"x": "de bewoonster", "en": "resident (a woman)"},
+    {"x": "zelfs", "en": "even"},
+    {"x": "in de gaten houden", "en": "to keep an eye on"},
+    {"x": "op tijd", "en": "in time"},
+    {"x": "de verzekeraar", "en": "insurer"},
+    {"x": "de machine (machines)", "en": "machine"}
+   ],
+   "questions": [
+    {"q": "When did the water come over the quay at Deventer?", "options": ["on Monday morning", "on Wednesday evening", "in the night from Wednesday to Thursday"], "answer": 2},
+    {"q": "How was the water on Monday morning?", "options": ["thirty centimetres lower", "higher than on Thursday", "just as high"], "answer": 0},
+    {"q": "When had the council closed off part of the quay?", "options": ["on Thursday morning", "on Wednesday evening", "on Monday"], "answer": 1},
+    {"q": "Which street is still closed? Answer in Dutch.", "accept": ["de Welle", "Welle", "de Welle is nog dicht"]},
+    {"q": "What had residents of the Havenkwartier done on Wednesday evening?", "options": ["They had made soup.", "They had left their houses.", "They had filled sandbags."], "answer": 2},
+    {"q": "Why were there more people than usual at A and E?", "options": ["People had fallen into the river.", "Cyclists had slipped on the ice.", "People were ill from the water."], "answer": 1},
+    {"q": "What does the water board ask people by the river to do?", "options": ["Keep children and dogs away from the quay.", "Cycle slowly through the water.", "Leave things in the cellar."], "answer": 0},
+    {"q": "What do the owners of the workshop on the quay not know yet?", "options": ["when they can work again", "who helped them", "how deep the water was"], "answer": 0},
+    {"q": "What should you do if you have damage?", "options": ["Wait until the water has gone.", "Ring the water board.", "Take photos and ring the insurer."], "answer": 2}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-02-h1",
+   "title": "What the witness saw",
+   "band": "B1",
+   "kind": "conversation",
+   "speakersNote": "a woman who saw the accident talks to a police officer at the crossroads",
+   "paras": [
+    [
+     {"x": "Goedemorgen, mevrouw. U heeft het ongeluk gezien, hoor ik?", "en": "Good morning, madam. I hear you saw the accident?", "s": "Agent"},
+     {"x": "Ja. Ik stond hier bij de bushalte. Ik wachtte op de bus van tien over zeven.", "en": "Yes. I was standing here at the bus stop. I was waiting for the ten past seven bus.", "s": "Anja"},
+     {"x": "Vertelt u maar wat u heeft gezien.", "en": "Go ahead and tell me what you saw.", "s": "Agent"}
+    ],
+    [
+     {"x": "Nou, eerst hoorde ik die scooter. Hij maakte veel lawaai.", "en": "Well, first I heard that scooter. It was making a lot of noise.", "s": "Anja"},
+     {"x": "Verderop, bij de brug, had hij net de bus ingehaald, veel te hard.", "en": "Further along, by the bridge, he had just overtaken the bus, much too fast.", "s": "Anja"},
+     {"x": "Toen hij bij het kruispunt kwam, keek hij op zijn telefoon.", "en": "When he got to the crossroads, he was looking at his phone.", "s": "Anja"},
+     {"x": "Uit welke richting kwam hij?", "en": "Which direction did he come from?", "s": "Agent"},
+     {"x": "Van rechts, voor de mevrouw op de fiets. Maar aan zijn kant staan haaientanden. Hij moest dus voorrang geven.", "en": "From the right, for the lady on the bike. But there are give way markings on his side. So he had to give way.", "s": "Anja"}
+    ],
+    [
+     {"x": "En de mevrouw op de fiets?", "en": "And the lady on the bike?", "s": "Agent"},
+     {"x": "Die had hem gelukkig op tijd gezien. Ze had al geremd, maar de weg was spiegelglad.", "en": "Luckily she had seen him in time. She had already braked, but the road was like glass.", "s": "Anja"},
+     {"x": "Haar fiets gleed onder haar weg, en ze viel op haar arm.", "en": "Her bike slid away from under her, and she fell on her arm.", "s": "Anja"},
+     {"x": "Heeft de scooter haar geraakt?", "en": "Did the scooter hit her?", "s": "Agent"},
+     {"x": "Nee, hij heeft haar niet geraakt. Hij stopte een paar meter verder. Hij was zelf ook erg geschrokken, denk ik.", "en": "No, he didn't hit her. He stopped a few metres further on. He'd had a bad fright himself, I think.", "s": "Anja"}
+    ],
+    [
+     {"x": "En wat deed u toen?", "en": "And what did you do then?", "s": "Agent"},
+     {"x": "Ik ben naar haar toe gerend en heb haar fiets van de weg gehaald.", "en": "I ran over to her and took her bike off the road.", "s": "Anja"},
+     {"x": "Ze wilde geen ambulance. Ze belde zelf iemand, met één hand.", "en": "She didn't want an ambulance. She rang someone herself, with one hand.", "s": "Anja"},
+     {"x": "O ja, en mijn bus is gewoon doorgereden. Die heb ik dus gemist.", "en": "Oh yes, and my bus just drove on. So I missed it.", "s": "Anja"}
+    ],
+    [
+     {"x": "Dank u wel. Mag ik nog uw naam en uw telefoonnummer? Misschien bellen we u nog.", "en": "Thank you. Could I have your name and phone number? We may ring you again.", "s": "Agent"},
+     {"x": "Natuurlijk. Anja Veldhuis. Ik schrijf mijn nummer even voor u op.", "en": "Of course. Anja Veldhuis. I'll write my number down for you.", "s": "Anja"}
+    ]
+   ],
+   "gloss": [
+    {"x": "Vertelt u maar.", "en": "Go ahead and tell me."},
+    {"x": "het lawaai", "en": "noise"},
+    {"x": "net", "en": "just"},
+    {"x": "de haaientanden", "en": "give way markings (white triangles on the road)"},
+    {"x": "op tijd", "en": "in time"},
+    {"x": "spiegelglad", "en": "as slippery as glass"},
+    {"x": "raken", "en": "to hit"},
+    {"x": "rennen (rende, is gerend)", "en": "to run"},
+    {"x": "doorrijden (reed door, is doorgereden)", "en": "to drive on"},
+    {"x": "gewoon", "en": "just, simply"},
+    {"x": "natuurlijk", "en": "of course"}
+   ],
+   "questions": [
+    {"q": "Why was the woman at the crossroads?", "options": ["She was cycling to work.", "She was waiting for the bus.", "She lives on the corner."], "answer": 1},
+    {"q": "What did she notice first about the scooter?", "options": ["its noise", "its lights", "its colour"], "answer": 0},
+    {"q": "Where had the scooter overtaken the bus? Answer in Dutch.", "accept": ["bij de brug", "de brug", "verderop bij de brug", "bij de brug verderop", "aan de brug", "op de brug"]},
+    {"q": "What was the scooter rider doing at the crossroads?", "options": ["taking off his helmet", "talking to a friend", "looking at his phone"], "answer": 2},
+    {"q": "Who had right of way?", "options": ["the scooter, because it came from the right", "the cyclist, because of the give way markings", "nobody, there were no signs"], "answer": 1},
+    {"q": "Why did the cyclist fall?", "options": ["She had braked and slid on the ice.", "The scooter hit her.", "She was riding too fast."], "answer": 0},
+    {"q": "Put the events in order. What happened first?", "options": ["The cyclist braked.", "The woman ran to the cyclist.", "The scooter overtook the bus."], "answer": 2},
+    {"q": "Why did the woman miss her bus?", "options": ["The bus was early.", "She was helping the cyclist.", "She was talking to the police."], "answer": 1}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-02-d1",
+   "title": "Had and was",
+   "lines": [
+    {"x": "Toen Clare aankwam, hadden de buren al zandzakken gelegd.", "en": "When Clare arrived, the neighbours had already laid sandbags."},
+    {"x": "Het water was in één nacht dertig centimeter gestegen.", "en": "The water had risen thirty centimetres in one night."},
+    {"x": "Nadat Joost had gebeld, fietste Clare in het donker naar het pakhuis.", "en": "After Joost had rung, Clare cycled to the warehouse in the dark."},
+    {"x": "Voordat het water binnenkwam, hadden ze de stoelen naar boven gedragen.", "en": "Before the water came in, they had carried the chairs upstairs."},
+    {"x": "Daan had de waterstand op internet gezien.", "en": "Daan had seen the water level online."},
+    {"x": "Willemien was op het ijs uitgegleden en had haar pols gebroken.", "en": "Willemien had slipped on the ice and broken her wrist."},
+    {"x": "Sinds het ongeluk fietst ze niet meer.", "en": "She hasn't cycled since the accident."},
+    {"x": "Vanaf maandag is de kade weer open.", "en": "From Monday the quay is open again."},
+    {"x": "De scooter moest voorrang geven, maar hij stopte niet.", "en": "The scooter had to give way, but it didn't stop."},
+    {"x": "Een paar dagen eerder had Daan de lage drempel al gezien.", "en": "A few days before, Daan had already noticed the low doorstep."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-02-tr1",
+   "title": "A message to Hanneke",
+   "intro": "The next day Clare writes to Hanneke on her boat. Use the past perfect for what had happened before she got there. De zandzak: sandbag. De zolder: the loft. Vannacht: last night. Kapot: ruined, broken.",
+   "lines": [
+    {"en": "Hanneke, last night the water came into the warehouse.", "x": "Hanneke, vannacht is het water in het pakhuis gekomen.", "alts": ["Hanneke, vannacht kwam het water in het pakhuis.", "Hanneke, vannacht is het water het pakhuis binnengekomen.", "Hanneke, vannacht kwam het water het pakhuis binnen.", "Hanneke, het water is vannacht in het pakhuis gekomen.", "Hanneke, het water kwam vannacht in het pakhuis.", "Hanneke, het water is vannacht het pakhuis binnengekomen.", "Hanneke, het water kwam vannacht het pakhuis binnen."]},
+    {"en": "When I got there, the neighbours had already laid sandbags.", "x": "Toen ik er aankwam, hadden de buren al zandzakken gelegd.", "alts": ["Toen ik daar aankwam, hadden de buren al zandzakken gelegd.", "Toen ik aankwam, hadden de buren al zandzakken gelegd.", "Toen ik er was, hadden de buren al zandzakken gelegd.", "Toen ik daar was, hadden de buren al zandzakken gelegd.", "Toen ik er aankwam, hadden de buren al zandzakken neergelegd.", "Toen ik daar aankwam, hadden de buren al zandzakken neergelegd.", "Toen ik aankwam, hadden de buren al zandzakken neergelegd.", "De buren hadden al zandzakken gelegd toen ik er aankwam.", "De buren hadden al zandzakken gelegd toen ik daar aankwam."]},
+    {"en": "Daan had come with five people from the Repair Café.", "x": "Daan was met vijf mensen van het Repair Café gekomen.", "alts": ["Daan was gekomen met vijf mensen van het Repair Café.", "Daan was met vijf mensen van het Repair Café meegekomen."]},
+    {"en": "We carried everything up to the loft, and the red cupboard is safe.", "x": "We hebben alles naar de zolder gedragen, en het rode kastje is in veiligheid.", "alts": ["We hebben alles naar zolder gedragen, en het rode kastje is in veiligheid.", "We droegen alles naar de zolder, en het rode kastje is in veiligheid.", "We droegen alles naar zolder, en het rode kastje is in veiligheid.", "We hebben alles naar de zolder gedragen, en het rode kastje is veilig.", "We hebben alles naar zolder gedragen, en het rode kastje is veilig.", "We droegen alles naar de zolder, en het rode kastje is veilig.", "We droegen alles naar zolder, en het rode kastje is veilig.", "We hebben alles naar boven gedragen, en het rode kastje is in veiligheid.", "We hebben alles naar boven gedragen, en het rode kastje is veilig."]},
+    {"en": "But the machines are wet, and the floor is ruined.", "x": "Maar de machines zijn nat, en de vloer is kapot.", "alts": ["Maar de machines zijn nat en de vloer is kapot."]},
+    {"en": "And Willemien has broken her wrist. Don't tell Lida!", "x": "En Willemien heeft haar pols gebroken. Zeg het niet tegen Lida!", "alts": ["En Willemien heeft haar pols gebroken. Zeg niets tegen Lida!", "En Willemien heeft haar pols gebroken. Niet tegen Lida zeggen!", "En Willemien heeft haar pols gebroken. Zeg het niet aan Lida!", "Willemien heeft ook haar pols gebroken. Zeg het niet tegen Lida!", "Willemien heeft ook haar pols gebroken. Zeg niets tegen Lida!", "Willemien heeft ook haar pols gebroken. Niet tegen Lida zeggen!"]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-02-b1",
+   "title": "A fall on the ice",
+   "sents": [
+    {"x": "Vorige winter ben ik met de fiets gevallen.", "en": "Last winter I came off my bike."},
+    {"x": "Het was zeven uur 's ochtends en nog donker.", "en": "It was seven in the morning and still dark."},
+    {"x": "Het had die nacht gevroren, maar dat wist ik niet.", "en": "It had frozen that night, but I didn't know."},
+    {"x": "Ik had het ijs op het fietspad niet gezien.", "en": "I hadn't seen the ice on the cycle path."},
+    {"x": "In de bocht gleed ik uit en viel op mijn schouder.", "en": "On the bend I slipped and fell on my shoulder."},
+    {"x": "Een man die alles had gezien, belde een ambulance.", "en": "A man who had seen everything called an ambulance."},
+    {"x": "Op de spoedeisende hulp maakten ze een röntgenfoto, maar er was niets gebroken.", "en": "At A and E they took an X-ray, but nothing was broken."},
+    {"x": "Sindsdien fiets ik in de winter veel langzamer.", "en": "Since then I've cycled much more slowly in winter."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-02-sc1",
+   "title": "Ringing the insurer",
+   "brief": "Willemien fell on the ice because a scooter didn't give way. You ring the scooter rider's insurer to report the accident. Say u.",
+   "turns": [
+    {"npc": "Goedemorgen, u spreekt met de afdeling Schade. Waarmee kan ik u helpen?", "npcEn": "Good morning, you're through to the claims department. How can I help you?", "intent": "Say you want to report an accident with a scooter that is insured with them.", "accept": ["Goedemorgen. Ik wil een ongeluk melden met een scooter die bij u verzekerd is.", "Goedemorgen, ik bel over een ongeluk. De scooter is bij u verzekerd.", "Ik wil graag een ongeval melden. Het gaat om een scooter die bij u verzekerd is."], "free": true, "require": [
+     {"label": "an accident", "type": "regex", "pattern": "ongeluk|ongeval|aanrijding"},
+     {"label": "the scooter", "type": "regex", "pattern": "scooter"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat kan. Wanneer en waar is het ongeluk gebeurd?", "npcEn": "Certainly. When and where did the accident happen?", "intent": "Say it happened on Thursday 21 January at ten past seven, at the crossroads at the end of the Appelstraat in Deventer.", "accept": ["Op donderdag 21 januari om tien over zeven, op het kruispunt aan het eind van de Appelstraat in Deventer.", "Het is donderdag 21 januari gebeurd, om 7.10 uur, bij het kruispunt aan het eind van de Appelstraat in Deventer.", "Donderdag 21 januari, tien over zeven 's ochtends, op het kruispunt bij de Appelstraat in Deventer."], "require": [
+     {"label": "the date: donderdag 21 januari", "type": "regex", "pattern": "donderdag|21"},
+     {"label": "the time: tien over zeven", "type": "regex", "pattern": "tien over zeven|7[.:]10|zeven uur"},
+     {"label": "the place: the Appelstraat", "type": "regex", "pattern": "appelstraat|kruispunt"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "En wat is er precies gebeurd?", "npcEn": "And what exactly happened?", "intent": "Say the scooter came from the right too fast and didn't give way. Willemien braked, slipped on the ice and broke her wrist.", "accept": ["De scooter kwam van rechts, veel te snel, en gaf geen voorrang. Mevrouw Bos remde, gleed uit op het ijs en brak haar pols.", "Er kwam een scooter van rechts. Hij moest voorrang geven, maar hij stopte niet. Mijn huisbazin remde, ze gleed uit en ze heeft haar pols gebroken.", "De scooter reed te hard en gaf geen voorrang. Willemien Bos is op het ijs uitgegleden en heeft haar pols gebroken."], "free": true, "require": [
+     {"label": "he didn't give way", "type": "regex", "pattern": "voorrang|haaientanden|stopte niet|niet gestopt"},
+     {"label": "she slipped or fell", "type": "regex", "pattern": "gleed|uitgegleden|viel|gevallen"},
+     {"label": "her wrist", "type": "regex", "pattern": "pols"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Wat vervelend. Heeft u het kenteken van de scooter? En was er een getuige?", "npcEn": "How awful. Do you have the scooter's registration number? And was there a witness?", "intent": "Give the registration number, F-217-BD, and say a woman at the bus stop saw everything.", "accept": ["Ja, het kenteken is F-217-BD. En een vrouw bij de bushalte heeft alles gezien.", "Het kenteken is F 217 BD. Er was een getuige: een vrouw bij de bushalte.", "F-217-BD. Ja, er was een getuige, ze stond bij de bushalte."], "require": [
+     {"label": "the number: F-217-BD", "type": "regex", "pattern": "f\\W*217\\W*bd"},
+     {"label": "a witness", "type": "regex", "pattern": "getuige|gezien|vrouw"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Prima. Wilt u de foto's en de gegevens van de getuige mailen? Het adres is schade apenstaartje polis streepje schadeloket punt nl.", "npcEn": "Fine. Would you email the photos and the witness's details? The address is schade at polis hyphen schadeloket dot nl.", "intent": "You didn't catch the email address. Ask her to repeat it, slowly.", "accept": ["Sorry, kunt u het e-mailadres herhalen? Wat langzamer, graag.", "Pardon, dat ging te snel. Kunt u het adres nog een keer zeggen?", "Sorry, ik heb het niet goed verstaan. Wilt u het e-mailadres langzaam herhalen?"], "free": true, "require": [
+     {"label": "ask her to say it again", "type": "regex", "pattern": "herhalen|nog een keer|nog eens|langzaam|spellen|verstaan|versta"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Natuurlijk. Schade, apenstaartje, polis, streepje, schadeloket, punt nl. U kunt ook ons online formulier gebruiken.", "npcEn": "Of course. Schade, at, polis, hyphen, schadeloket, dot nl. You can also use our online form.", "intent": "Say politely that you tried the online form, but it doesn't accept the date.", "accept": ["Dat heb ik al geprobeerd, maar het formulier accepteert de datum niet.", "Ik heb het online formulier geprobeerd, maar ik kon de datum niet invullen. Dat is vervelend.", "Helaas werkt uw formulier niet goed: de datum lukt niet."], "free": true, "require": [
+     {"label": "the form", "type": "regex", "pattern": "formulier|website|online"},
+     {"label": "the date", "type": "regex", "pattern": "datum"},
+     {"label": "it doesn't work", "type": "regex", "pattern": "\\bniet\\b|\\bgeen\\b|lukt|fout"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Dat spijt me. Dat hoor ik vaker. Dan mailt u alles gewoon, en ik zet het ongeluk vandaag in ons systeem.", "npcEn": "I'm sorry about that. I hear that more often. Then just email everything, and I'll put the accident into our system today.", "intent": "Thank her and ask how long it will take before you hear something.", "accept": ["Dank u wel. Hoe lang duurt het voordat ik iets van u hoor?", "Bedankt. Wanneer hoor ik iets van u?", "Dank u. Hoe lang duurt het ongeveer?"], "require": [
+     {"label": "say thank you", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "ask how long or when", "type": "regex", "pattern": "hoe lang|wanneer|hoelang"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-02-k1",
+   "title": "On the road",
+   "brief": "Short questions want one or two sentences; Middle ones three to five. Each question says which it is.",
+   "prompts": [
+    {"x": "Hoe ga je meestal naar je werk of naar de winkels?", "en": "How do you usually get to work or to the shops? (Short)", "s": "Daan", "hints": ["Ik ga meestal ...", "op de fiets", "met de bus", "want ..."], "model": [{"x": "Ik ga meestal op de fiets, want het is maar drie kilometer.", "en": "I usually go by bike, because it's only three kilometres."}]},
+    {"x": "Welke verkeersregel vind jij het belangrijkst voor fietsers?", "en": "Which traffic rule do you think matters most for cyclists? (Short)", "s": "Joost", "hints": ["Ik vind ... het belangrijkst.", "licht in het donker", "geen telefoon in je hand"], "model": [{"x": "Ik vind licht in het donker het belangrijkst.", "en": "I think lights in the dark matter most."}, {"x": "Zonder licht zien automobilisten je niet.", "en": "Without lights drivers can't see you."}]},
+    {"x": "Vertel eens over een ongeluk dat je hebt gezien, of bijna een ongeluk. Wat was er eerst gebeurd?", "en": "Tell me about an accident you saw, or a near accident. What had happened first? (Middle)", "s": "Willemien", "hints": ["Vorig jaar ...", "Hij had net ...", "Toen ...", "Gelukkig ..."], "model": [{"x": "Vorig jaar stond ik bij een stoplicht in de stad.", "en": "Last year I was standing at a traffic light in town."}, {"x": "Een jongen op een scooter had net een bus ingehaald.", "en": "A young man on a scooter had just overtaken a bus."}, {"x": "Toen hij de hoek om kwam, stak er een vrouw over.", "en": "When he came round the corner, a woman was crossing."}, {"x": "Hij remde net op tijd, en er gebeurde niets.", "en": "He braked just in time, and nothing happened."}, {"x": "Maar iedereen was erg geschrokken.", "en": "But everyone had had a bad fright."}]},
+    {"x": "Hoe lang woon je al in je stad?", "en": "How long have you lived in your town? (Short)", "s": "Daan", "hints": ["Ik woon er al ...", "sinds ...", "Daarvoor woonde ik in ..."], "model": [{"x": "Ik woon er al zes jaar.", "en": "I've lived there for six years."}, {"x": "Daarvoor woonde ik in Dublin.", "en": "Before that I lived in Dublin."}]},
+    {"x": "Vertel eens over een gevaarlijk kruispunt of een gevaarlijke weg bij jou in de buurt. Waarom is het gevaarlijk?", "en": "Tell me about a dangerous crossroads or road near you. Why is it dangerous? (Middle)", "s": "Joost", "hints": ["Bij mij in de buurt is ...", "Er rijden veel ...", "Bovendien ...", "Daarom ..."], "model": [{"x": "Bij mij in de buurt is een groot kruispunt zonder stoplichten.", "en": "Near me there's a big crossroads without traffic lights."}, {"x": "Er rijden daar veel vrachtwagens, en het fietspad is smal.", "en": "A lot of lorries drive there, and the cycle path is narrow."}, {"x": "Bovendien zie je de auto's van rechts pas heel laat, door een hoge muur.", "en": "What's more, you only see the cars from the right very late, because of a high wall."}, {"x": "Daarom stap ik daar vaak af en loop ik naar de overkant.", "en": "That's why I often get off there and walk across."}]},
+    {"x": "Wat had je vanochtend al gedaan voordat je ging studeren?", "en": "What had you already done this morning before you started studying? (Middle)", "s": "Willemien", "hints": ["Ik was om ... opgestaan.", "Ik had al ...", "Daarna ..."], "model": [{"x": "Ik was om zeven uur opgestaan.", "en": "I had got up at seven."}, {"x": "Ik had al gedoucht en ontbeten, en ik had de hond uitgelaten.", "en": "I had already showered and had breakfast, and I had walked the dog."}, {"x": "Ik had ook al twee e-mails beantwoord.", "en": "I had also answered two emails."}, {"x": "Daarna ben ik met koffie aan mijn bureau gaan zitten.", "en": "Then I sat down at my desk with a coffee."}]},
+    {"x": "Je bent met de fiets gevallen. Bel een vriend en vraag om hulp.", "en": "You've come off your bike. Ring a friend and ask for help. (Short)", "s": "Daan", "hints": ["Hoi, met ...", "Ik ben gevallen bij ...", "Kun je me komen halen?"], "model": [{"x": "Hoi Sam, met mij. Ik ben met de fiets gevallen bij het station en ik kan niet goed lopen.", "en": "Hi Sam, it's me. I've come off my bike by the station and I can't walk properly."}, {"x": "Kun je me komen halen?", "en": "Can you come and pick me up?"}]},
+    {"role": "ask", "en": "A police officer is writing down your details, but he speaks too fast. Ask him to say it again, more slowly. (Short)", "hints": ["Sorry, ik versta u niet goed.", "Kunt u dat langzamer zeggen?"], "model": [{"x": "Sorry, ik versta u niet goed. Kunt u dat nog een keer zeggen, en wat langzamer?", "en": "Sorry, I can't quite understand you. Could you say that again, a bit more slowly?"}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-02-w1",
+   "title": "A damage report form",
+   "prompt": "You came off your bike at a crossroads because a car didn't give way. Fill in the description on a damage report form: the date, the time, the place, what happened in short sentences, why it happened, and the injury or damage. 50 to 90 words.",
+   "minWords": 50,
+   "maxWords": 90,
+   "plan": ["Datum, tijd, plaats", "What happened, in short sentences in the past", "Why it happened, with omdat or want", "Letsel and schade"],
+   "checks": [
+    {"label": "At least 50 words", "type": "minWords", "n": 50},
+    {"label": "The date or the time", "type": "regex", "pattern": "\\b\\d{1,2}[.:]\\d{2}\\b|\\buur\\b|januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december|maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|\\b\\d{1,2}[-/]\\d{1,2}\\b"},
+    {"label": "The past: reed, remde, viel", "type": "regex", "pattern": "\\b(reed|remde|viel|kwam|gleed|stopte|sloeg|gaf|zag|was|had)\\b"},
+    {"label": "A reason with omdat or want", "type": "regex", "pattern": "\\b(omdat|want)\\b"},
+    {"label": "The injury or the damage", "type": "regex", "pattern": "letsel|schade|kapot|gewond|gebroken|pijn"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Datum: 12 februari. Tijd: 8.15 uur. Plaats: kruispunt bij het station, Zwolle. Wat is er gebeurd? Ik reed rechtdoor op het fietspad. Een auto haalde mij in en sloeg vlak voor mij rechtsaf. De automobilist gaf geen voorrang, omdat hij mij niet had gezien. Ik remde hard en viel op mijn schouder. De automobilist stopte en gaf zijn gegevens. Een man bij de bakker heeft alles gezien. Letsel: pijn in mijn schouder. Schade: voorwiel kapot."
+  },
+  {
+   "id": "b1-02-w2",
+   "title": "A night when something went wrong",
+   "prompt": "Write an email to a friend about a night when something went wrong at home or at work: a flood, a burst pipe or a power cut. Say what had already happened by the time you got there, who helped, what you did, and why. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["Hoi ...,", "When and where it happened", "What had already happened when you got there: had or was + participle", "Who helped and what you did", "Why, with omdat or want", "Groetjes"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "Start with a greeting", "type": "regex", "pattern": "^\\s*(hoi|hallo|hey|beste|lieve|dag)\\b"},
+    {"label": "The past perfect: had gezien, was gesprongen", "type": "regex", "pattern": "\\b(had|hadden|was|waren)\\b[^.!?]*\\b(ge\\w+|\\w+ge\\w+|ver\\w+(en|d|t)|be\\w+(en|d|t)|ont\\w+(en|d|t))\\b"},
+    {"label": "Who helped", "type": "regex", "pattern": "hielp|hielpen|geholpen|buurman|buurvrouw|buren|vriend|vriendin|collega|brandweer"},
+    {"label": "A reason with omdat or want", "type": "regex", "pattern": "\\b(omdat|want)\\b"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Hoi Eva, vorige week ging er bij mij thuis iets mis. Ik was een weekend bij mijn ouders, en toen ik zondagavond thuiskwam, stond er water in de keuken. Er was een waterleiding gesprongen, en het water was al tot in de gang gelopen. Ik heb meteen de kraan dichtgedraaid en mijn buurman gebeld. Hij kwam met emmers en handdoeken, en samen hebben we tot middernacht gedweild. De volgende ochtend kwam er een loodgieter. Gelukkig was mijn laptop droog gebleven, want die stond op de tafel. Ik was heel blij met mijn buurman, omdat hij me zo goed had geholpen. Volgende week kook ik voor hem. Groetjes, Mark"
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"When we arrived, the shop had already closed\": which one?", "options": ["Toen we aankwamen, de winkel was al dicht.", "Toen we aankwamen, was de winkel al dicht.", "Toen we aankwamen, had de winkel al dicht."], "answer": 1, "why": "After the toen clause the verb comes first: was de winkel.", "lesson": "b1-02-l1"},
+  {"kind": "choose", "q": "Which came first?", "x": "Nadat de buren de kelder hadden leeggepompt, kwam de brandweer.", "options": ["The fire brigade came.", "The neighbours pumped out the cellar.", "Both at the same time."], "answer": 1, "why": "Nadat + past perfect: that happened first.", "lesson": "b1-02-l1"},
+  {"kind": "gap", "q": "Toen ik wakker werd, ___ de sneeuw al gesmolten.", "x": "was", "en": "When I woke up, the snow had already melted.", "why": "Smelten takes zijn: was gesmolten.", "lesson": "b1-02-l1"},
+  {"kind": "gap", "q": "Nadat we ___ gegeten, gingen we wandelen.", "x": "hadden", "en": "After we had eaten, we went for a walk.", "why": "Eten takes hebben; we: hadden.", "lesson": "b1-02-l1"},
+  {"kind": "gap", "q": "Ze was moe, omdat ___. (ze, de hele nacht, werken)", "x": "ze de hele nacht had gewerkt", "alts": ["ze de hele nacht gewerkt had", "zij de hele nacht had gewerkt", "zij de hele nacht gewerkt had"], "en": "She was tired because she had worked all night.", "why": "Verb last after omdat: had gewerkt.", "lesson": "b1-02-l1"},
+  {"kind": "type", "en": "We had already gone home.", "x": "We waren al naar huis gegaan.", "why": "Gaan takes zijn: waren gegaan.", "lesson": "b1-02-l1"},
+  {"kind": "type", "en": "Nobody had warned us.", "x": "Niemand had ons gewaarschuwd.", "why": "Waarschuwen takes hebben.", "lesson": "b1-02-l1"},
+  {"kind": "choose", "q": "\"We've known each other for ten years\": which one?", "options": ["We kennen elkaar sinds tien jaar.", "We kennen elkaar voor tien jaar.", "We kennen elkaar al tien jaar."], "answer": 2, "why": "A length, still going on: al.", "lesson": "b1-02-l2"},
+  {"kind": "choose", "q": "When did they move?", "x": "Ze zijn een maand geleden verhuisd.", "options": ["a month ago", "in a month", "for a month"], "answer": 0, "why": "Geleden = ago.", "lesson": "b1-02-l2"},
+  {"kind": "gap", "q": "Het museum is open ___ tien tot vijf.", "x": "van", "en": "The museum is open from ten to five.", "why": "Van ... tot.", "lesson": "b1-02-l2"},
+  {"kind": "gap", "q": "___ 1 april rijdt de bus niet meer door onze straat.", "x": "Vanaf", "en": "From 1 April the bus won't go down our street any more.", "why": "From a moment, a plan: vanaf.", "lesson": "b1-02-l2"},
+  {"kind": "fix", "bad": "Ik werk hier sinds zes maanden.", "x": "Ik werk hier al zes maanden.", "en": "I've worked here for six months.", "why": "A length: al.", "lesson": "b1-02-l2"},
+  {"kind": "type", "en": "I haven't cycled since the accident.", "x": "Sinds het ongeluk fiets ik niet meer.", "alts": ["Ik fiets niet meer sinds het ongeluk.", "Ik fiets sinds het ongeluk niet meer.", "Sinds het ongeluk heb ik niet meer gefietst.", "Ik heb sinds het ongeluk niet meer gefietst.", "Sinds het ongeval fiets ik niet meer."], "why": "Sinds, with the present.", "lesson": "b1-02-l2"},
+  {"kind": "type", "en": "You have to give way here.", "x": "Je moet hier voorrang geven.", "alts": ["U moet hier voorrang geven.", "Hier moet je voorrang geven.", "Hier moet u voorrang geven."], "why": "Voorrang geven.", "lesson": "b1-02-l2"},
+  {"kind": "choose", "q": "Where is she hurt?", "x": "Ze is gewond aan haar enkel.", "options": ["her knee", "her neck", "her ankle"], "answer": 2, "why": "De enkel = ankle.", "lesson": "b1-02-l3"},
+  {"kind": "choose", "q": "A friend asks how you are. You came off your bike yesterday. What do you say?", "options": ["Ik heb gisteren een ongeluk gehad.", "Ik had gisteren een ongeluk gehad.", "Ik heb gisteren een ongeluk gehebt."], "answer": 0, "why": "News: the perfect, with gehad.", "lesson": "b1-02-l3"},
+  {"kind": "gap", "q": "Ik ben gewond ___ mijn hand.", "x": "aan", "en": "I've hurt my hand.", "why": "Gewond aan.", "lesson": "b1-02-l3"},
+  {"kind": "gap", "q": "De ___ had alles gezien en gaf haar telefoonnummer.", "x": "getuige", "en": "The witness had seen everything and gave her phone number.", "why": "De getuige = witness.", "lesson": "b1-02-l3"},
+  {"kind": "fix", "bad": "Mijn arm is gebreekt.", "x": "Mijn arm is gebroken.", "en": "My arm is broken.", "why": "Breken, brak, gebroken.", "lesson": "b1-02-l3"},
+  {"kind": "type", "en": "My leg is in plaster.", "x": "Mijn been zit in het gips.", "alts": ["Ik heb mijn been in het gips.", "Ik zit met mijn been in het gips."], "why": "In het gips zitten.", "lesson": "b1-02-l3"},
+  {"kind": "type", "en": "Who got the blame?", "x": "Wie kreeg de schuld?", "alts": ["Wie heeft de schuld gekregen?"], "why": "De schuld krijgen.", "lesson": "b1-02-l3"},
+  {"kind": "order", "en": "I hadn't seen the car because it was dark.", "x": "Ik had de auto niet gezien, omdat het donker was.", "alts": ["Omdat het donker was, had ik de auto niet gezien."], "chips": ["ik", "had", "de", "auto", "niet", "gezien", "omdat", "het", "donker", "was"], "why": "The past perfect for what came before; verb last after omdat.", "lesson": "b1-02-l3"}
+ ]
+}

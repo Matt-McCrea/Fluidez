@@ -1,0 +1,951 @@
+{
+  "id": "a2-13",
+  "band": "A2",
+  "n": 13,
+  "title": "Plans, wishes and invitations",
+  "goal": "Talk about plans and the future, ask politely with zou, give your opinion with vinden and denken, and invite, congratulate and give a toast.",
+  "canDo": [
+    "Talk about plans with the present, gaan and zullen",
+    "Ask politely and say what you would like: Zou je ... willen? Ik zou graag ...",
+    "Say what you want someone else to do: Ik wil dat je komt",
+    "Give an opinion with vinden and a belief with denken",
+    "Invite, accept, congratulate, thank and give a short toast"
+  ],
+  "lessons": [
+    {
+      "id": "a2-13-l1",
+      "title": "I'll do it: the future",
+      "canDo": "Talk about the future with the present, gaan and zullen, and wish people well for the holidays.",
+      "intro": "Three ways to talk about the future: the present with a time word, gaan + infinitive for plans, and zullen + infinitive for promises, offers and suggestions.",
+      "words": [
+        { "x": "binnenkort", "en": "soon" },
+        { "x": "straks", "en": "later, in a while" },
+        { "x": "waarschijnlijk", "en": "probably" },
+        { "x": "de belofte", "en": "promise" },
+        { "x": "de feestdag", "en": "holiday, feast day" },
+        { "x": "de kerst", "en": "Christmas" },
+        { "x": "Sinterklaas", "en": "Saint Nicholas (5 December)" },
+        { "x": "Oud en Nieuw", "en": "New Year's Eve and New Year's Day" },
+        { "x": "de oliebol", "en": "doughnut ball (eaten at New Year)" },
+        { "x": "de wens", "en": "wish" },
+        { "x": "wensen", "en": "to wish" },
+        { "x": "het afscheid", "en": "farewell, goodbye" },
+        { "x": "de toespraak (toespraken)", "en": "speech" },
+        { "x": "voorbereiden (bereidde voor, voorbereid)", "en": "to prepare" },
+        { "x": "de jaarwisseling", "en": "turn of the year" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "The present with a time word" },
+        { "t": "p", "html": "The most usual way: <i>Ik kom morgen.</i> <i>Volgende week begin ik.</i> <i>Over een maand ben ik jarig.</i> (over een maand: in a month's time)" },
+        { "t": "h", "text": "gaan + infinitive" },
+        { "t": "p", "html": "For plans, and for what you can see coming: <i>We gaan verhuizen.</i> <i>Ik ga een plan schrijven.</i> <i>Het gaat regenen.</i>" },
+        { "t": "h", "text": "zullen + infinitive" },
+        { "t": "table", "head": ["Person", "zullen"], "rows": [
+          ["ik", "zal"],
+          ["jij, je", "zult (zal is also said)"],
+          ["u", "zult"],
+          ["hij, zij, het", "zal"],
+          ["wij, we", "zullen"],
+          ["jullie", "zullen"],
+          ["zij, ze (they)", "zullen"]
+        ], "targetCols": [0, 1] },
+        { "t": "table", "head": ["Use", "Dutch", "English"], "rows": [
+          ["a promise", "Ik zal het niet vergeten.", "I won't forget."],
+          ["a promise", "Ik zal je helpen.", "I'll help you."],
+          ["an offer", "Zal ik koffie zetten?", "Shall I make some coffee?"],
+          ["an offer", "Zal ik je even helpen?", "Shall I give you a hand?"],
+          ["a suggestion", "Zullen we gaan?", "Shall we go?"],
+          ["a suggestion", "Zullen we morgen afspreken?", "Shall we meet tomorrow?"],
+          ["in notices and formal writing", "De winkel zal op 24 december om vier uur sluiten.", "The shop will close at four on 24 December."]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "<i>Het zal wel goed komen.</i>: It'll be all right. <i>Willen</i> is to want, never will: <i>Ik wil morgen komen</i> means I want to come tomorrow." },
+        { "t": "h", "text": "Time words and plans" },
+        { "t": "list", "items": [
+          "<i>straks</i>: later today, in a while",
+          "<i>binnenkort</i>: soon",
+          "<i>volgend jaar</i>: next year",
+          "<i>over een week</i>: in a week's time",
+          "<i>waarschijnlijk</i>: probably",
+          "<i>van plan zijn om ... te</i>: to intend to. <i>Ik ben van plan om in Deventer te blijven.</i>",
+          "<i>een belofte doen</i>: to make a promise"
+        ] },
+        { "t": "h", "text": "The winter holidays" },
+        { "t": "list", "items": [
+          "<i>Sinterklaas</i> (5 december): Saint Nicholas, with presents and poems",
+          "<i>de kerst, eerste en tweede kerstdag</i> (25 and 26 December): Christmas, Christmas Day and Boxing Day",
+          "<i>Oud en Nieuw</i>: New Year's Eve and New Year's Day, with <i>oliebollen</i>",
+          "<i>de feestdagen</i>: the holidays",
+          "<i>Fijne feestdagen!</i>: Happy holidays!",
+          "<i>Prettige kerstdagen!</i>: Merry Christmas!",
+          "<i>Gelukkig nieuwjaar!</i>: Happy New Year!",
+          "<i>Ik wens je een gelukkig nieuwjaar.</i>: I wish you a happy New Year."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Straks ga ik boodschappen doen.", "en": "I'm going shopping in a while." },
+          { "x": "Binnenkort gaan we de werkplaats overnemen.", "en": "Soon we're going to take over the workshop." },
+          { "x": "Hanneke bereidt een toespraak voor haar afscheid voor.", "en": "Hanneke is preparing a speech for her farewell." },
+          { "x": "Zal ik de oliebollen bakken?", "en": "Shall I fry the doughnut balls?" },
+          { "x": "Met de kerst ben ik waarschijnlijk in Cork.", "en": "At Christmas I'll probably be in Cork." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik wil je morgen bellen</i> means I want to ring you tomorrow. For I'll ring you tomorrow: <i>Ik bel je morgen</i> or <i>Ik zal je morgen bellen</i>.<br><i>Zal we gaan?</i> is wrong: <i>Zullen we gaan?</i><br><i>Ik plan te blijven</i> is wrong: <i>Ik ben van plan om te blijven</i>." }
+      ],
+      "rules": [
+        "The present + a time word: Ik kom morgen.",
+        "gaan + infinitive for plans: We gaan verhuizen.",
+        "zullen for promises, offers, suggestions: Ik zal je helpen. Zal ik ...? Zullen we ...?",
+        "ik zal, jij zult, u zult, hij zal, wij, jullie, zij zullen",
+        "willen = to want, never will"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "When is Noor's birthday?", "x": "Over een week ben ik jarig.", "options": ["a week ago", "in a week's time", "today"], "answer": 1, "why": "Over een week = in a week's time." },
+            { "q": "What does Joost offer?", "x": "Zal ik koffie zetten?", "options": ["to make coffee", "to buy coffee", "to drink coffee"], "answer": 0, "why": "Zal ik ...? = Shall I ...?" },
+            { "q": "\"Shall we go?\": which one?", "options": ["Zal we gaan?", "Zult we gaan?", "Zullen we gaan?"], "answer": 2, "why": "We: zullen." },
+            { "q": "What does Clare promise?", "x": "Ik zal het niet vergeten, echt niet.", "options": ["She won't forget.", "She'll ring later.", "She'll come tomorrow."], "answer": 0, "why": "Ik zal het niet vergeten = I won't forget." },
+            { "q": "What is the weather going to do?", "x": "Kijk naar de lucht: het gaat regenen.", "options": ["clear up", "rain", "snow"], "answer": 1, "why": "Het gaat regenen = it's going to rain." },
+            { "q": "\"I'll ring you tomorrow\": which one?", "options": ["Ik wil je morgen bellen.", "Ik bel je morgen.", "Ik ga je morgen te bellen."], "answer": 1, "why": "The present + morgen. Wil means want." },
+            { "q": "What does Clare intend to do?", "x": "Ik ben van plan om in Deventer te blijven.", "options": ["stay in Deventer", "move to Cork", "visit Deventer"], "answer": 0, "why": "Van plan zijn = to intend." },
+            { "q": "What do people eat at New Year?", "x": "Met Oud en Nieuw eten we oliebollen.", "options": ["apple cake", "pancakes", "oliebollen"], "answer": 2, "why": "Oud en Nieuw: oliebollen." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Zal, zult or zullen",
+          "help": "Put in the right form of zullen.",
+          "items": [
+            { "q": "___ ik je even helpen?", "x": "Zal", "en": "Shall I give you a hand?", "why": "Ik zal." },
+            { "q": "___ we morgen samen fietsen?", "x": "Zullen", "en": "Shall we cycle together tomorrow?", "why": "We zullen." },
+            { "q": "Ik ___ het niet vergeten.", "x": "zal", "en": "I won't forget it.", "why": "Ik zal." },
+            { "q": "___ jullie de slingers ophangen?", "x": "Zullen", "en": "Will you hang up the paper chains?", "why": "Jullie zullen." },
+            { "q": "U ___ het zien: het komt goed.", "x": "zult", "en": "You'll see: it'll be all right.", "why": "U zult." },
+            { "q": "Het ___ wel goed komen.", "x": "zal", "en": "It'll be all right.", "why": "Het zal." },
+            { "q": "Mijn ouders ___ blij zijn.", "x": "zullen", "en": "My parents will be glad.", "why": "Zij, more than one: zullen." },
+            { "q": "Jij ___ het wel zien.", "x": "zult", "alts": ["zal"], "en": "You'll see.", "why": "Jij zult (zal is also said)." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "We're going to move next year.", "x": "Volgend jaar gaan we verhuizen.", "alts": ["We gaan volgend jaar verhuizen."], "chips": ["volgend", "jaar", "gaan", "we", "verhuizen"] },
+            { "en": "Shall I make some coffee?", "x": "Zal ik koffie zetten?", "chips": ["zal", "ik", "koffie", "zetten"] },
+            { "en": "I'll help you tomorrow.", "x": "Ik zal je morgen helpen.", "alts": ["Morgen zal ik je helpen."], "chips": ["ik", "zal", "je", "morgen", "helpen"] },
+            { "en": "I intend to stay.", "x": "Ik ben van plan om te blijven.", "chips": ["ik", "ben", "van", "plan", "om", "te", "blijven"] },
+            { "en": "It's probably going to snow.", "x": "Het gaat waarschijnlijk sneeuwen.", "alts": ["Waarschijnlijk gaat het sneeuwen."], "chips": ["het", "gaat", "waarschijnlijk", "sneeuwen"] },
+            { "en": "Shall we meet up soon?", "x": "Zullen we binnenkort afspreken?", "chips": ["zullen", "we", "binnenkort", "afspreken"] }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "I'm coming tomorrow.", "x": "Ik kom morgen.", "alts": ["Morgen kom ik.", "Ik zal morgen komen."], "why": "The present + a time word." },
+            { "en": "We're going to paint the kitchen.", "x": "We gaan de keuken verven.", "alts": ["We gaan de keuken schilderen."], "why": "Gaan + infinitive for a plan." },
+            { "en": "Shall we go to the market on Saturday?", "x": "Zullen we zaterdag naar de markt gaan?", "alts": ["Zullen we op zaterdag naar de markt gaan?", "Zullen we zaterdag naar de markt?"], "why": "Zullen we ...? for a suggestion." },
+            { "en": "I won't forget it.", "x": "Ik zal het niet vergeten.", "alts": ["Ik vergeet het niet."], "why": "Zal for a promise." },
+            { "en": "Shall I give you a hand? (to a friend)", "x": "Zal ik je even helpen?", "alts": ["Zal ik je helpen?"], "why": "Zal ik ...? for an offer." },
+            { "en": "My birthday is in two weeks' time.", "x": "Over twee weken ben ik jarig.", "alts": ["Ik ben over twee weken jarig."], "why": "Over twee weken = in two weeks' time." },
+            { "en": "Merry Christmas!", "x": "Prettige kerstdagen!", "alts": ["Fijne kerstdagen!", "Fijne kerst!", "Vrolijk kerstfeest!"], "why": "Prettige kerstdagen." },
+            { "en": "Happy New Year!", "x": "Gelukkig nieuwjaar!", "why": "Gelukkig nieuwjaar, one word." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What are your plans for the coming weeks? Say what you're going to do, one thing you'll do for someone, and where you'll be for the holidays.",
+              "checks": [
+                { "label": "gaan or zullen + infinitive", "type": "regex", "pattern": "\\b(ga|gaat|gaan|zal|zult|zullen)\\b\\s+[\\s\\S]*\\w+en\\b" },
+                { "label": "A time word: morgen, volgende week, binnenkort", "type": "regex", "pattern": "morgen|volgende|volgend|over een|over twee|binnenkort|straks|kerst|weekend|nieuwjaar|oud en nieuw" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Volgende week ga ik met mijn zus naar Amsterdam. Zaterdag zal ik mijn buurvrouw helpen met haar tuin. Met de kerst ben ik waarschijnlijk bij mijn ouders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-13-l2",
+      "title": "Would you mind? I'd like to: zou, willen dat, vinden and denken",
+      "canDo": "Ask politely with zou, say what you want someone to do, and give your opinion with vinden and denken.",
+      "intro": "Zou and zouden make a request or a wish polite. Willen dat is for what you want someone else to do. Vinden gives an opinion, denken what you believe.",
+      "words": [
+        { "x": "de mening", "en": "opinion" },
+        { "x": "de borrel", "en": "drinks (a gathering)" },
+        { "x": "de slinger", "en": "paper chain, garland" },
+        { "x": "de ballon (ballonnen)", "en": "balloon" },
+        { "x": "versieren", "en": "to decorate" },
+        { "x": "trakteren", "en": "to treat (to something)" },
+        { "x": "de traktatie", "en": "treat" },
+        { "x": "het spelletje", "en": "game" },
+        { "x": "verrassen", "en": "to surprise" },
+        { "x": "de verrassing", "en": "surprise" },
+        { "x": "de jarige", "en": "the person whose birthday it is" },
+        { "x": "feliciteren", "en": "to congratulate" },
+        { "x": "het kinderfeestje", "en": "children's party" },
+        { "x": "uitpakken (pakte uit, uitgepakt)", "en": "to unwrap, to unpack" },
+        { "x": "gelijk hebben", "en": "to be right" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "zou: polite" },
+        { "t": "table", "head": ["Dutch", "English"], "rows": [
+          ["Zou je het raam dicht willen doen?", "Would you close the window?"],
+          ["Zou u me kunnen helpen?", "Could you help me?"],
+          ["Zouden jullie iets later kunnen komen?", "Could you come a bit later?"],
+          ["Ik zou graag een tafel willen reserveren.", "I'd like to book a table."],
+          ["Ik zou het leuk vinden als je komt.", "I'd love it if you came."],
+          ["Ik zou graag in Deventer blijven.", "I'd like to stay in Deventer."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "Forms: ik, jij, u, hij, zij <i>zou</i>; wij, jullie, zij <i>zouden</i>. Zou is the verb in second place, and the infinitives go to the end: <i>Ik zou graag willen blijven.</i>" },
+        { "t": "h", "text": "willen dat" },
+        { "t": "p", "html": "When you want someone else to do something: willen dat + a subclause, with the verb last. <i>Ik wil dat je komt.</i> <i>Mijn moeder wil dat ik naar huis kom.</i> <i>Hanneke wil dat we het samen doen.</i>" },
+        { "t": "h", "text": "vinden or denken" },
+        { "t": "table", "head": ["vinden: an opinion", "denken: what you believe or expect"], "rows": [
+          ["Ik vind het een mooi feest.", "Ik denk dat het gaat regenen."],
+          ["Wat vind je van de taart?", "Denk je dat ze komt?"],
+          ["Ik vind dat je gelijk hebt.", "Ik denk het wel. Ik denk het niet."]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "<i>Ik vind het leuk</i>: I like it. <i>Je hebt gelijk</i>: you're right. <i>Wat is jouw mening?</i>: What's your opinion?" },
+        { "t": "h", "text": "A children's party" },
+        { "t": "list", "items": [
+          "<i>de jarige</i>: the birthday girl or boy",
+          "<i>trakteren op school</i>: to bring treats for the class on your birthday",
+          "<i>Ze trakteert op cupcakes.</i>: She's treating them to cupcakes.",
+          "<i>de kamer versieren met slingers en ballonnen</i>: to decorate the room with paper chains and balloons",
+          "<i>een spelletje doen</i>: to play a game",
+          "<i>een cadeau uitpakken</i>: to unwrap a present",
+          "<i>Verrassing!</i>: Surprise!",
+          "<i>een borrel</i>: drinks for the grown-ups"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Zou je de ballonnen willen ophangen?", "en": "Would you hang up the balloons?" },
+          { "x": "Fenna wil dat iedereen een spelletje doet.", "en": "Fenna wants everyone to play a game." },
+          { "x": "Ik vind het een heel leuk kinderfeestje.", "en": "I think it's a really nice children's party." },
+          { "x": "Denk je dat ze de verrassing leuk vindt?", "en": "Do you think she'll like the surprise?" },
+          { "x": "Ik zou het fijn vinden als je straks blijft voor de borrel.", "en": "It would be nice if you stayed for drinks later." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik denk het is mooi</i> is wrong. For an opinion use vinden: <i>Ik vind het mooi</i>. With denken, dat is never dropped: <i>Ik denk dat het mooi is</i>.<br><i>Ik wil je komen</i> is wrong: <i>Ik wil dat je komt</i>.<br><i>Ik ben juist</i> is wrong for I'm right: <i>Ik heb gelijk</i>." }
+      ],
+      "rules": [
+        "zou + infinitive at the end: Zou je ... willen? Ik zou graag ...",
+        "ik, jij, u, hij zou; wij, jullie, zij zouden",
+        "willen dat + verb last: Ik wil dat je komt.",
+        "vinden for an opinion, denken for what you believe: Ik vind het mooi. Ik denk dat ze komt.",
+        "gelijk hebben = to be right"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What does Willemien want?", "x": "Zou je het raam dicht willen doen?", "options": ["the door open", "the window closed", "a drink"], "answer": 1, "why": "Het raam dicht doen = to close the window." },
+            { "q": "\"I'd like to book a table\": which one?", "options": ["Ik zou graag een tafel willen reserveren.", "Ik wil graag een tafel zou reserveren.", "Ik zal graag een tafel reserveren."], "answer": 0, "why": "Zou second, the infinitives at the end." },
+            { "q": "What does Clare's mother want?", "x": "Mijn moeder wil dat ik met de kerst naar huis kom.", "options": ["to come to Deventer at Christmas", "Clare to come home at Christmas", "Clare to ring at Christmas"], "answer": 1, "why": "Wil dat ik naar huis kom = wants me to come home." },
+            { "q": "What does Joost think of the cake?", "x": "Ik vind de taart heerlijk.", "options": ["He loves it.", "He thinks it's too sweet.", "He hasn't tasted it."], "answer": 0, "why": "Heerlijk = delicious." },
+            { "q": "Does Noor think it will rain tomorrow?", "x": "Gaat het morgen regenen? Ik denk het niet.", "options": ["Yes", "No", "She has no idea."], "answer": 1, "why": "Ik denk het niet = I don't think so." },
+            { "q": "\"I think you're right\": which one?", "options": ["Ik denk dat je juist bent.", "Ik vind dat je gelijk hebt.", "Ik vind je hebt gelijk."], "answer": 1, "why": "Gelijk hebben, and dat with the verb last." },
+            { "q": "Who decorated the room?", "x": "Fenna en Noor hebben de kamer versierd met slingers en ballonnen.", "options": ["Joost", "Willemien", "Fenna and Noor"], "answer": 2, "why": "Fenna en Noor hebben versierd." },
+            { "q": "Your friend asks: Wat vind je van mijn nieuwe jas? You like it. What do you say?", "options": ["Ik denk hem mooi.", "Ik vind hem mooi.", "Ik vind dat mooi hem."], "answer": 1, "why": "An opinion: vinden. De jas: hem." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Zou, dat, vinden or denken",
+          "help": "One word in each gap: zou, zouden, dat, or a form of vinden or denken.",
+          "items": [
+            { "q": "___ u me kunnen helpen?", "x": "Zou", "en": "Could you help me?", "why": "U zou." },
+            { "q": "___ jullie iets later kunnen komen?", "x": "Zouden", "en": "Could you come a bit later?", "why": "Jullie zouden." },
+            { "q": "Ik ___ graag in Deventer blijven.", "x": "zou", "en": "I'd like to stay in Deventer.", "why": "Ik zou graag ..." },
+            { "q": "Ik wil ___ je komt.", "x": "dat", "en": "I want you to come.", "why": "Willen dat + verb last." },
+            { "q": "Wat ___ je van het feest?", "x": "vind", "en": "What do you think of the party?", "why": "An opinion: vinden." },
+            { "q": "Ik ___ dat het gaat sneeuwen.", "x": "denk", "en": "I think it's going to snow.", "why": "What you expect: denken." },
+            { "q": "Fenna ___ de ballonnen het leukst.", "x": "vindt", "en": "Fenna likes the balloons best.", "why": "Ze vindt: an opinion." },
+            { "q": "___ je dat ze komt?", "x": "Denk", "en": "Do you think she'll come?", "why": "What you expect: denken. No t before je." },
+            { "q": "Hanneke wil ___ we het samen doen.", "x": "dat", "en": "Hanneke wants us to do it together.", "why": "Willen dat." },
+            { "q": "Ik ___ het een mooi cadeau.", "x": "vind", "en": "I think it's a lovely present.", "why": "An opinion: vinden." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Find the mistake",
+          "help": "Each sentence has one mistake. Put it right.",
+          "items": [
+            { "bad": "Ik denk het is een goed idee.", "x": "Ik vind het een goed idee.", "alts": ["Ik denk dat het een goed idee is."], "en": "I think it's a good idea.", "why": "An opinion: vinden. Or denken dat, with the verb last." },
+            { "bad": "Ik wil je komt.", "x": "Ik wil dat je komt.", "alts": ["Ik wil dat jij komt."], "en": "I want you to come.", "why": "Willen dat + verb last." },
+            { "bad": "Ik denk zo.", "x": "Ik denk het wel.", "en": "I think so.", "why": "I think so: Ik denk het wel." },
+            { "bad": "Ik ben juist.", "x": "Ik heb gelijk.", "en": "I'm right.", "why": "Gelijk hebben." },
+            { "bad": "Zou je willen het raam dicht doen?", "x": "Zou je het raam dicht willen doen?", "en": "Would you close the window?", "why": "The infinitives go to the end." },
+            { "bad": "Mijn moeder wil dat ik kom naar huis.", "x": "Mijn moeder wil dat ik naar huis kom.", "alts": ["Mijn moeder wil dat ik thuiskom."], "en": "My mother wants me to come home.", "why": "After dat the verb is last." },
+            { "bad": "Hij zouden graag komen.", "x": "Hij zou graag komen.", "en": "He'd like to come.", "why": "One person: zou." },
+            { "bad": "Ze heeft de kamer versiert.", "x": "Ze heeft de kamer versierd.", "en": "She has decorated the room.", "why": "R is not in 't kofschip: versierd." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "Could you help me? (to a stranger)", "x": "Zou u me kunnen helpen?", "alts": ["Zou u mij kunnen helpen?", "Kunt u me helpen?", "Kunt u mij helpen?"], "why": "Zou u ... kunnen ...?" },
+            { "en": "I'd like to stay.", "x": "Ik zou graag blijven.", "alts": ["Ik zou graag willen blijven.", "Ik wil graag blijven."], "why": "Ik zou graag ..." },
+            { "en": "I want you to come. (to a friend)", "x": "Ik wil dat je komt.", "alts": ["Ik wil dat jij komt."], "why": "Willen dat + verb last." },
+            { "en": "What do you think of the party? (to a friend)", "x": "Wat vind je van het feest?", "alts": ["Wat vind jij van het feest?"], "why": "An opinion: vinden." },
+            { "en": "I think it's going to rain.", "x": "Ik denk dat het gaat regenen.", "alts": ["Ik denk dat het regenen gaat.", "Ik denk dat het zal regenen."], "why": "Denken dat + verb last." },
+            { "en": "I think so.", "x": "Ik denk het wel.", "why": "Ik denk het wel." },
+            { "en": "You're right. (to a friend)", "x": "Je hebt gelijk.", "alts": ["Jij hebt gelijk."], "why": "Gelijk hebben." },
+            { "en": "The birthday girl unwrapped her presents.", "x": "De jarige pakte haar cadeaus uit.", "alts": ["De jarige heeft haar cadeaus uitgepakt.", "De jarige pakte haar cadeautjes uit.", "De jarige heeft haar cadeautjes uitgepakt."], "why": "Uitpakken splits: pakte ... uit." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write a polite request with zou, one thing you want someone else to do (ik wil dat ...), and what you thought of a party or a meal you remember.",
+              "checks": [
+                { "label": "A request with zou", "type": "regex", "pattern": "\\bzou(den)?\\b" },
+                { "label": "Ik wil dat ...", "type": "regex", "pattern": "\\bwil(t|len)? dat\\b" },
+                { "label": "Your opinion with vinden", "type": "regex", "pattern": "\\b(vind|vindt|vond|vonden)\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Zou je zaterdag de stoelen willen brengen? Ik wil dat iedereen kan zitten. Het etentje bij mijn zus vond ik heel gezellig, en de soep was heerlijk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-13-l3",
+      "title": "Even, maar, eens, wel, toch, hoor: at a party",
+      "canDo": "Use even, maar, eens, wel, toch and hoor, congratulate and thank people, and give a short toast.",
+      "intro": "Even, maar, eens, wel, toch and hoor make requests and replies friendly; English often leaves them out. Then what people say to congratulate, thank and give a toast.",
+      "words": [
+        { "x": "eens", "en": "just, some time (to make it friendly)" },
+        { "x": "wel", "en": "yes, after all; do (for contrast)" },
+        { "x": "hoor", "en": "really, you know (at the end)" },
+        { "x": "proost", "en": "cheers" },
+        { "x": "proosten", "en": "to drink a toast" },
+        { "x": "het applaus", "en": "applause" },
+        { "x": "de gezondheid", "en": "health" },
+        { "x": "het succes", "en": "success" },
+        { "x": "het geluk", "en": "luck, happiness" },
+        { "x": "de gastvrouw", "en": "hostess" },
+        { "x": "de gastheer", "en": "host" },
+        { "x": "het gesprek", "en": "conversation" },
+        { "x": "kletsen", "en": "to chat" },
+        { "x": "de gelegenheid", "en": "occasion, chance" },
+        { "x": "speciaal (speciale)", "en": "special" },
+        { "x": "hartelijk", "en": "warm, hearty" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Small words" },
+        { "t": "table", "head": ["Word", "Use", "Example", "English"], "rows": [
+          ["even", "just, quickly: the request feels small", "Kun je even helpen?", "Can you give me a hand?"],
+          ["maar", "go ahead", "Kom maar binnen.", "Come on in."],
+          ["eens", "some time, just: an invitation, a look", "Kom eens langs.", "Come round some time."],
+          ["wel", "yes, after all; do, for contrast", "Ik drink geen bier, maar wel wijn.", "I don't drink beer, but I do drink wine."],
+          ["toch", "surely: you expect a yes", "Je komt toch ook?", "You're coming too, aren't you?"],
+          ["hoor", "at the end: friendly, it's fine", "Dat geeft niks, hoor.", "That's all right, really."]
+        ], "targetCols": [0, 2] },
+        { "t": "ex", "items": [
+          { "x": "Momentje, ik pak het even.", "en": "Just a moment, I'll get it." },
+          { "x": "Neem maar een stuk taart.", "en": "Do have a piece of cake." },
+          { "x": "Kijk eens! Een cadeau voor jou.", "en": "Look! A present for you." },
+          { "x": "Ik kom wel, maar wat later.", "en": "I am coming, but a bit later." },
+          { "x": "Het is toch je verjaardag?", "en": "It's your birthday, isn't it?" },
+          { "x": "Ja hoor, graag gedaan.", "en": "Yes, of course, you're welcome." },
+          { "x": "Kom maar eens langs. Kijk even.", "en": "Do come round some time. Have a quick look." }
+        ] },
+        { "t": "p", "html": "Combinations are normal: <i>Kom maar eens langs.</i> One or two in a sentence is enough." },
+        { "t": "h", "text": "Congratulating and thanking" },
+        { "t": "list", "items": [
+          "<i>Gefeliciteerd!</i>: Congratulations! Happy birthday!",
+          "<i>Gefeliciteerd met je verjaardag.</i>: Happy birthday.",
+          "<i>Gefeliciteerd met je dochter.</i>: to the parents, on their daughter's birthday. At a birthday the parents and the family are congratulated too, not only the child.",
+          "<i>Gefeliciteerd met je nieuwe baan.</i>: Congratulations on your new job.",
+          "<i>Hartelijk gefeliciteerd!</i>: Warmest congratulations!",
+          "<i>Veel succes!</i>: Good luck!",
+          "<i>Bedankt voor de uitnodiging.</i>: Thanks for the invitation.",
+          "<i>Wat een leuk cadeau!</i>: What a lovely present!",
+          "<i>Leuk dat je er bent.</i>: Nice that you could come."
+        ] },
+        { "t": "h", "text": "A toast" },
+        { "t": "p", "html": "Stand up with a glass. <i>Mag ik even jullie aandacht?</i>: Can I have your attention for a moment? <i>Ik wil graag een toost uitbrengen op Fenna.</i>: I'd like to propose a toast to Fenna. Then: <i>Op Fenna! Proost!</i> or <i>Op je gezondheid!</i>: Your health! On a birthday people sing <i>Lang zal ze leven</i> (for a man or a boy: <i>Lang zal hij leven</i>)." },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Gelukkige verjaardag</i> is wrong. Say <i>Gefeliciteerd</i>.<br><i>Ik heb veel geluk in mijn werk</i> is wrong for I'm happy at work: <i>Ik heb het naar mijn zin op mijn werk</i>." }
+      ],
+      "rules": [
+        "even: just, a small request. maar: go ahead. eens: some time, just.",
+        "wel: yes after all, or do for contrast. toch: you expect a yes. hoor: friendly, at the end.",
+        "Gefeliciteerd met je verjaardag, met je dochter, met je nieuwe baan",
+        "A toast: Mag ik even jullie aandacht? Op Fenna! Proost!"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "A guest arrives at your party. What do you say?", "options": ["Gefeliciteerd dat je er bent!", "Leuk dat je er bent! Kom maar binnen.", "Bedankt voor de uitnodiging!"], "answer": 1, "why": "Leuk dat je er bent = nice that you came." },
+            { "q": "It's your colleague's birthday. What do you say?", "options": ["Gelukkige verjaardag!", "Veel succes!", "Gefeliciteerd!"], "answer": 2, "why": "On a birthday: gefeliciteerd." },
+            { "q": "What does the host want you to do?", "x": "Neem maar een stuk taart, hoor.", "options": ["take a piece of cake", "bring a cake", "wait for the cake"], "answer": 0, "why": "Neem maar = go ahead and take." },
+            { "q": "What does Joost ask?", "x": "Kun je even helpen met de stoelen?", "options": ["where the chairs are", "for a quick hand with the chairs", "for new chairs"], "answer": 1, "why": "Even helpen = give a quick hand." },
+            { "q": "Is Noor coming to the party?", "x": "Ik kom wel, maar wat later.", "options": ["No", "She doesn't know yet.", "Yes, a bit later"], "answer": 2, "why": "Ik kom wel = I am coming." },
+            { "q": "What does Willemien expect?", "x": "Je komt toch ook naar het feest?", "options": ["that you're coming too", "that you can't come", "that you're bringing a cake"], "answer": 0, "why": "Toch: she expects a yes." },
+            { "q": "Your friend says sorry: she's broken a glass. It doesn't matter. What do you say?", "options": ["Op je gezondheid!", "Dat geeft niks, hoor.", "Veel succes, hoor."], "answer": 1, "why": "Dat geeft niks = it doesn't matter." },
+            { "q": "What do the guests do after the toast?", "x": "Iedereen pakte zijn glas en riep: Proost!", "options": ["They pick up their glasses and say cheers.", "They sing.", "They go home."], "answer": 0, "why": "Proost = cheers." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "Gefeliciteerd!", "en": "Congratulations!" },
+            { "x": "Veel succes!", "en": "Good luck!" },
+            { "x": "Proost!", "en": "Cheers!" },
+            { "x": "Op je gezondheid!", "en": "Your health!" },
+            { "x": "Leuk dat je er bent.", "en": "Nice that you came." },
+            { "x": "Bedankt voor de uitnodiging.", "en": "Thanks for the invitation." },
+            { "x": "Kom eens langs.", "en": "Come round some time." },
+            { "x": "Dat geeft niks, hoor.", "en": "That's all right, really." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "One or two words in each gap, or the verb in brackets in the present.",
+          "items": [
+            { "q": "Fenna is gek ___ ballonnen.", "x": "op", "en": "Fenna is crazy about balloons.", "why": "Gek op." },
+            { "q": "Ik heb echt zin ___ het feest.", "x": "in", "en": "I'm really looking forward to the party.", "why": "Zin hebben in." },
+            { "q": "Ik denk nog vaak ___ die zomer.", "x": "aan", "en": "I still often think of that summer.", "why": "Denken aan." },
+            { "q": "Dat is de vriendin ___ ik naar het feest ga.", "x": "met wie", "en": "That's the friend I'm going to the party with.", "why": "A person after a preposition: met wie." },
+            { "q": "Dit is het mes ___ ik de taart snijd.", "x": "waarmee", "en": "This is the knife I cut the cake with.", "why": "A thing after met: waarmee." },
+            { "q": "Het huis ___ Joost woont, is klein.", "x": "waar", "en": "The house where Joost lives is small.", "why": "A place: waar." },
+            { "q": "Morgen ___ ik een appeltaart. (bakken)", "x": "bak", "en": "Tomorrow I'm baking an apple cake.", "why": "Morgen first, then the verb." },
+            { "q": "Na het feest ___ we samen de kamer op. (ruimen)", "x": "ruimen", "en": "After the party we tidy up the room together.", "why": "Na het feest first, then the verb." },
+            { "q": "Op zondag ___ Fenna zeven. (worden)", "x": "wordt", "en": "On Sunday Fenna turns seven.", "why": "Op zondag first, then the verb: wordt." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "Come on in.", "x": "Kom maar binnen.", "alts": ["Kom binnen.", "Kom toch binnen."], "why": "Maar: go ahead." },
+            { "en": "Can you give me a hand? (to a friend)", "x": "Kun je even helpen?", "alts": ["Kan je even helpen?", "Kun je me even helpen?", "Kan je me even helpen?", "Kun je mij even helpen?", "Kan je mij even helpen?"], "why": "Even makes the request small." },
+            { "en": "Come round some time!", "x": "Kom eens langs!", "alts": ["Kom maar eens langs!"], "why": "Eens: some time." },
+            { "en": "You're coming too, aren't you? (to a friend)", "x": "Je komt toch ook?", "alts": ["Jij komt toch ook?"], "why": "Toch: you expect a yes." },
+            { "en": "Congratulations on your new job! (to a friend)", "x": "Gefeliciteerd met je nieuwe baan!", "alts": ["Gefeliciteerd met jouw nieuwe baan!", "Hartelijk gefeliciteerd met je nieuwe baan!"], "why": "Gefeliciteerd met ..." },
+            { "en": "Thanks for the invitation.", "x": "Bedankt voor de uitnodiging.", "alts": ["Dank je voor de uitnodiging.", "Dank je wel voor de uitnodiging.", "Dank u voor de uitnodiging.", "Dank u wel voor de uitnodiging."], "why": "Bedankt voor." },
+            { "en": "I don't drink beer, but I do drink wine.", "x": "Ik drink geen bier, maar wel wijn.", "alts": ["Ik drink geen bier, maar ik drink wel wijn."], "why": "Wel for contrast." },
+            { "en": "To Fenna! Cheers!", "x": "Op Fenna! Proost!", "alts": ["Op Fenna, proost!"], "why": "Op + the person, then proost." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "You're at a friend's birthday party. Write what you say when you arrive, a small request to your friend, and a short toast.",
+              "checks": [
+                { "label": "Congratulate: gefeliciteerd", "type": "regex", "pattern": "gefeliciteerd" },
+                { "label": "A small word: even, maar, eens, wel, toch, hoor", "type": "regex", "pattern": "\\b(even|maar|eens|wel|toch|hoor)\\b" },
+                { "label": "A toast: op ..., proost", "type": "regex", "pattern": "proost|\\bop (je|jou|\\w+)!|toost" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Hoi Sanne, gefeliciteerd! Hier is je cadeau. Mag ik even je telefoon lenen? Mijn batterij is leeg. Mag ik even jullie aandacht? Op Sanne! Proost!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-13-story",
+      "title": "Seven candles",
+      "band": "A2",
+      "recap": "Clare Doyle, a furniture maker from Cork, has found the red cupboard that Kees Dekker made in 1965 for Jannie Smit, the third girl of Willemien and Lida's childhood summers. On Saturdays in October Clare and Joost restored it with Kees in his old workshop in Zutphen: the red came back under the grey paint, but the small hidden drawer stayed shut, and Kees has forgotten the trick. Kees now says je to Clare. Hanneke, who stops at the end of the year, showed them the workshop's books, Clare's mother in Cork wants her home, and on the way back from Zutphen Joost said he would take over the workshop only if Clare stays.",
+      "cast": [
+        ["Clare", "31, a furniture maker from Cork"],
+        ["Joost", "38, Clare's colleague at the workshop"],
+        ["Fenna", "Joost's daughter, seven today"],
+        ["Willemien", "72, owns the house in the Appelstraat"],
+        ["Noor", "20, a student, plays the trumpet"],
+        ["Hanneke", "52, owns the workshop"]
+      ],
+      "paras": [
+        [
+          { "x": "Op de eerste zondag van november werd Fenna zeven.", "en": "On the first Sunday in November Fenna turned seven." },
+          { "x": "Alle uitnodigingen waren van Fenna zelf: op elke kaart stond een taart met zeven kaarsjes, en een rood kastje.", "en": "All the invitations were by Fenna herself: on every card there was a cake with seven candles, and a red cupboard." },
+          { "x": "Ze hoorde al maanden verhalen over het rode kastje, en nu wilde ze het ook tekenen.", "en": "She had been hearing stories about the red cupboard for months, and now she wanted to draw it too." }
+        ],
+        [
+          { "x": "Het kleine huis van Joost was vol slingers, ballonnen en kinderen.", "en": "Joost's little house was full of paper chains, balloons and children." },
+          { "x": "Willemien bracht een appeltaart mee, en Noor speelde Lang zal ze leven op haar trompet.", "en": "Willemien brought an apple cake, and Noor played Lang zal ze leven on her trumpet." },
+          { "x": "Iedereen feliciteerde Joost met zijn dochter.", "en": "Everyone congratulated Joost on his daughter's birthday." },
+          { "x": "Fenna pakte haar cadeaus uit, en bij elk cadeau gilde ze van plezier.", "en": "Fenna unwrapped her presents, and at every present she squealed with delight." }
+        ],
+        [
+          { "x": "Clare was stil die middag.", "en": "Clare was quiet that afternoon." },
+          { "x": "Die ochtend belde haar moeder uit Cork, zoals elke zondag.", "en": "That morning her mother rang from Cork, as she did every Sunday." },
+          { "x": "Ze wilde dat Clare met de kerst naar huis kwam, en na de kerst ook.", "en": "She wanted Clare to come home for Christmas, and after Christmas too." }
+        ],
+        [
+          { "x": "In de keuken, tussen de papieren bordjes, stond Joost naast haar.", "en": "In the kitchen, among the paper plates, Joost stood next to her." },
+          { "x": "En? Heb je al een beslissing genomen?", "en": "Well? Have you made a decision yet?", "s": "Joost" },
+          { "x": "Ik zou graag blijven. Ik denk dat we het samen kunnen.", "en": "I'd like to stay. I think we can do it together.", "s": "Clare" },
+          { "x": "Maar ik wil niet dat je het alleen voor mij doet.", "en": "But I don't want you to do it just for me.", "s": "Clare" },
+          { "x": "Joost lachte, pakte twee glazen limonade en liep de kamer in.", "en": "Joost laughed, took two glasses of lemonade and walked into the room." }
+        ],
+        [
+          { "x": "Mag ik even jullie aandacht?", "en": "Can I have your attention for a moment?", "s": "Joost" },
+          { "x": "Het werd stil. Zelfs de kinderen keken op.", "en": "It went quiet. Even the children looked up." },
+          { "x": "Ik wil graag een toost uitbrengen. Op Fenna, die vandaag zeven is!", "en": "I'd like to propose a toast. To Fenna, who is seven today!", "s": "Joost" },
+          { "x": "En op de nieuwe Werkplaats Vos!", "en": "And to the new Werkplaats Vos!", "s": "Joost" },
+          { "x": "Iedereen riep: Proost! Hanneke stond op en hield haar glas omhoog.", "en": "Everyone called out: Cheers! Hanneke stood up and raised her glass." },
+          { "x": "Dan zal ik ook iets zeggen. Op 19 december geef ik een afscheidsfeest in de werkplaats, en jullie zijn allemaal welkom.", "en": "Then I'll say something too. On 19 December I'm giving a farewell party at the workshop, and you're all welcome.", "s": "Hanneke" }
+        ],
+        [
+          { "x": "Die avond schreef Clare in haar dagboek.", "en": "That evening Clare wrote in her diary." },
+          { "x": "Over twee weken hadden ze een afspraak bij de bank.", "en": "In two weeks they had an appointment at the bank." },
+          { "x": "En ze hadden nog geen plan op papier.", "en": "And they didn't have a plan on paper yet." }
+        ]
+      ],
+      "gloss": [
+        { "x": "de kaart", "en": "card" },
+        { "x": "het kaarsje", "en": "small candle" },
+        { "x": "meebrengen (bracht mee)", "en": "to bring along" },
+        { "x": "Lang zal ze leven", "en": "the Dutch birthday song" },
+        { "x": "de trompet", "en": "trumpet" },
+        { "x": "gillen van plezier", "en": "to squeal with delight" },
+        { "x": "zoals", "en": "as, like" },
+        { "x": "papieren", "en": "paper (made of paper)" },
+        { "x": "het bordje", "en": "small plate" },
+        { "x": "de limonade", "en": "squash, soft drink" },
+        { "x": "de aandacht", "en": "attention" },
+        { "x": "zelfs", "en": "even" },
+        { "x": "opkijken (keek op)", "en": "to look up" },
+        { "x": "een toost uitbrengen", "en": "to propose a toast" },
+        { "x": "omhooghouden (hield omhoog)", "en": "to hold up, to raise" },
+        { "x": "het afscheidsfeest", "en": "farewell party" },
+        { "x": "het dagboek", "en": "diary" }
+      ],
+      "questions": [
+        { "q": "What was on every invitation?", "options": ["a cake with seven candles and a red cupboard", "a photo of Fenna", "the workshop"], "answer": 0 },
+        { "q": "What did Willemien bring?", "options": ["balloons", "an apple cake", "a trumpet"], "answer": 1 },
+        { "q": "What did Noor do?", "options": ["She decorated the room.", "She played the birthday song on her trumpet.", "She baked the cake."], "answer": 1 },
+        { "q": "What does Clare's mother want?", "options": ["to come to Deventer for Christmas", "Clare to come home for Christmas and stay", "Clare to ring more often"], "answer": 1 },
+        { "q": "What doesn't Clare want?", "options": ["Joost to do it just for her", "to stay in Deventer", "to go to the bank"], "answer": 0 },
+        { "q": "Who does Joost toast?", "options": ["Hanneke and her farewell", "Clare and her mother", "Fenna and the new Werkplaats Vos"], "answer": 2 },
+        { "q": "When is Hanneke's farewell party? Answer in Dutch.", "accept": ["op 19 december", "19 december", "negentien december", "op negentien december"] },
+        { "q": "What don't they have yet?", "options": ["an appointment at the bank", "a plan on paper", "a name for the workshop"], "answer": 1 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-13-t1",
+      "title": "An invitation and three replies",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Uitnodiging", "en": "Invitation" },
+          { "x": "Lieve klanten, buren en vrienden van de werkplaats,", "en": "Dear customers, neighbours and friends of the workshop," },
+          { "x": "Na dertig jaar stop ik met Werkplaats Vos, en dat wil ik graag met jullie vieren!", "en": "After thirty years I'm stopping at Werkplaats Vos, and I'd love to celebrate that with you!" },
+          { "x": "Wanneer: 19 december, van 16.00 tot 20.00 uur", "en": "When: 19 December, from 16.00 to 20.00" },
+          { "x": "Waar: in de werkplaats", "en": "Where: at the workshop" },
+          { "x": "Er zijn hapjes en drankjes, en om zes uur is er soep.", "en": "There will be snacks and drinks, and soup at six." },
+          { "x": "Ik wil geen cadeaus. Neem liever een verhaal over de werkplaats mee: een kast, een stoel, een klant die je nooit vergeet.", "en": "I don't want presents. Bring a story about the workshop instead: a cupboard, a chair, a customer you'll never forget." },
+          { "x": "Zou je me voor 10 december even een berichtje willen sturen?", "en": "Would you send me a quick message before 10 December?" },
+          { "x": "Hartelijke groet, Hanneke", "en": "Warm regards, Hanneke" }
+        ],
+        [
+          { "x": "Ja hoor, wij komen graag! Ik neem het verhaal van onze schommelstoel mee. Groetjes, Ans en Henk", "en": "Yes, we'd love to come! I'll bring the story of our rocking chair. Best wishes, Ans and Henk" }
+        ],
+        [
+          { "x": "Leuk! Ik kom zeker. Mag mijn dochter ook mee? Ze heeft twintig jaar geleden een stoeltje van jou gekregen. Groet, Peter Bakker", "en": "Lovely! I'll definitely come. Can my daughter come too? Twenty years ago she got a little chair from you. Regards, Peter Bakker" }
+        ],
+        [
+          { "x": "Wat jammer! Ik zou heel graag komen, maar op 19 december ben ik in Spanje. Ik wens je een mooi feest en alle geluk. Liefs, Marjan", "en": "What a pity! I'd love to come, but on 19 December I'm in Spain. I wish you a lovely party and every happiness. Love, Marjan" }
+        ]
+      ],
+      "gloss": [
+        { "x": "vieren", "en": "to celebrate" },
+        { "x": "de hapjes en drankjes", "en": "snacks and drinks" },
+        { "x": "liever", "en": "rather, instead" },
+        { "x": "het berichtje", "en": "short message" },
+        { "x": "de schommelstoel", "en": "rocking chair" },
+        { "x": "zeker", "en": "definitely" },
+        { "x": "het stoeltje", "en": "little chair" },
+        { "x": "liefs", "en": "love (at the end of a message)" }
+      ],
+      "questions": [
+        { "q": "Why is Hanneke giving a party?", "options": ["It's her birthday.", "She's stopping at the workshop.", "The workshop is thirty years old."], "answer": 1 },
+        { "q": "What time does the party start?", "options": ["at four", "at six", "at eight"], "answer": 0 },
+        { "q": "What does Hanneke want the guests to bring?", "options": ["a present", "soup", "a story about the workshop"], "answer": 2 },
+        { "q": "By when should people send a message?", "options": ["10 December", "19 December", "the end of November"], "answer": 0 },
+        { "q": "What does Peter Bakker ask?", "options": ["if his daughter can come too", "if he can bring a chair", "what time the soup is"], "answer": 0 },
+        { "q": "Why can't Marjan come?", "options": ["She's ill.", "She'll be in Spain.", "She has to work."], "answer": 1 },
+        { "q": "What story will Ans and Henk bring? Answer in Dutch.", "accept": ["het verhaal van de schommelstoel", "het verhaal van hun schommelstoel", "het verhaal van onze schommelstoel", "de schommelstoel", "een schommelstoel", "over de schommelstoel"] }
+      ]
+    },
+    {
+      "id": "a2-13-t2",
+      "title": "A thank-you letter",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Beste Willemien,", "en": "Dear Willemien," },
+          { "x": "Wat een gezellige middag was het zondag!", "en": "What a lovely afternoon it was on Sunday!" },
+          { "x": "Ik wil je nog hartelijk bedanken voor de appeltaart.", "en": "I'd like to thank you again for the apple cake." },
+          { "x": "Fenna praat er nog steeds over: ze vond het de lekkerste taart van het hele feest.", "en": "Fenna is still talking about it: she thought it was the best cake of the whole party." },
+          { "x": "En wat leuk dat we eindelijk kennis hebben gemaakt.", "en": "And how nice that we've finally met." },
+          { "x": "Joost vertelt al maanden over jou en over het rode kastje.", "en": "Joost has been telling me about you and the red cupboard for months." }
+        ],
+        [
+          { "x": "En dan de feestdagen.", "en": "And then the holidays." },
+          { "x": "Met Sinterklaas komen Joost en Fenna bij ons in Apeldoorn.", "en": "For Sinterklaas Joost and Fenna are coming to us in Apeldoorn." },
+          { "x": "Fenna heeft een lange lijst geschreven, met vooral boeken en verf.", "en": "Fenna has written a long list, mostly books and paint." },
+          { "x": "Met de kerst gaan we waarschijnlijk naar mijn zus in Zwolle.", "en": "At Christmas we're probably going to my sister's in Zwolle." },
+          { "x": "En Oud en Nieuw vieren we thuis, met oliebollen en een beetje vuurwerk voor Fenna.", "en": "And we're celebrating New Year at home, with oliebollen and a few fireworks for Fenna." }
+        ],
+        [
+          { "x": "Zou je het leuk vinden om in januari een keer bij ons te komen eten?", "en": "Would you like to come and have dinner with us one day in January?" },
+          { "x": "Dan bak ik iets voor jou.", "en": "Then I'll bake something for you." },
+          { "x": "Ik zal je in december nog even bellen.", "en": "I'll give you a ring in December." },
+          { "x": "Fijne feestdagen alvast, en nogmaals bedankt!", "en": "Happy holidays in advance, and thanks again!" },
+          { "x": "Hartelijke groet, Ria Mulder (de oma van Fenna)", "en": "Warm regards, Ria Mulder (Fenna's grandmother)" }
+        ]
+      ],
+      "gloss": [
+        { "x": "er nog steeds over praten", "en": "to be still talking about it" },
+        { "x": "het lekkerste", "en": "the tastiest" },
+        { "x": "vertellen over", "en": "to tell about" },
+        { "x": "vooral", "en": "mostly, above all" },
+        { "x": "vieren", "en": "to celebrate" },
+        { "x": "het vuurwerk", "en": "fireworks" },
+        { "x": "een keer", "en": "one day, some time" },
+        { "x": "alvast", "en": "in advance, already" },
+        { "x": "nogmaals", "en": "once again" }
+      ],
+      "questions": [
+        { "q": "What does Ria thank Willemien for?", "options": ["the apple cake", "a present for Fenna", "the paper chains"], "answer": 0 },
+        { "q": "What did Fenna think of the cake?", "options": ["It was too sweet.", "It was the best cake at the party.", "She didn't eat any."], "answer": 1 },
+        { "q": "Where will Joost and Fenna be for Sinterklaas?", "options": ["in Zwolle", "at Willemien's", "in Apeldoorn"], "answer": 2 },
+        { "q": "What is on Fenna's list?", "options": ["mostly books and paint", "a bike", "a red cupboard"], "answer": 0 },
+        { "q": "Where will they probably be at Christmas?", "options": ["at home", "at Ria's sister's in Zwolle", "in Deventer"], "answer": 1 },
+        { "q": "What does Ria invite Willemien to do?", "options": ["come to dinner in January", "celebrate New Year with them", "bake oliebollen together"], "answer": 0 },
+        { "q": "What does Ria promise? Answer in Dutch.", "accept": ["dat ze in december belt", "ze zal in december bellen", "in december bellen", "ze belt in december", "bellen", "ik zal je in december nog even bellen"] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-13-h1",
+      "title": "A toast for Fenna",
+      "band": "A2",
+      "kind": "talk",
+      "speakersNote": "Joost's toast at Fenna's party, then Hanneke",
+      "paras": [
+        [
+          { "x": "Mag ik even jullie aandacht? Kinderen, ook jullie even stil, hoor.", "en": "Can I have your attention for a moment? Children, you too, quiet for a moment.", "s": "Joost" },
+          { "x": "Vandaag is Fenna zeven geworden. Zeven! Ik weet nog dat ze zo klein was als een kat.", "en": "Today Fenna turned seven. Seven! I remember when she was as small as a cat.", "s": "Joost" },
+          { "x": "Fenna, je bent lief, je bent slim, en je tekent de mooiste uitnodigingen van Deventer.", "en": "Fenna, you're sweet, you're clever, and you draw the most beautiful invitations in Deventer.", "s": "Joost" },
+          { "x": "Volgend jaar zal ik je helpen met je taart, en dan mag jij hem zelf versieren. Dat beloof ik.", "en": "Next year I'll help you with your cake, and then you can decorate it yourself. I promise.", "s": "Joost" },
+          { "x": "En dan nog iets. Clare en ik gaan de werkplaats van Hanneke samen overnemen.", "en": "And one more thing. Clare and I are going to take over Hanneke's workshop together.", "s": "Joost" },
+          { "x": "Dus: op Fenna, en op de nieuwe Werkplaats Vos! Proost!", "en": "So: to Fenna, and to the new Werkplaats Vos! Cheers!", "s": "Joost" }
+        ],
+        [
+          { "x": "Proost! Dank je, Joost. Dan zal ik ook kort iets zeggen.", "en": "Cheers! Thank you, Joost. Then I'll say something short too.", "s": "Hanneke" },
+          { "x": "Ik ben heel blij dat jullie het gaan doen. Ik zou niemand anders willen.", "en": "I'm very glad you're going to do it. I wouldn't want anyone else.", "s": "Hanneke" },
+          { "x": "Jullie zijn allemaal welkom op mijn afscheid, op 19 december om vier uur, in de werkplaats.", "en": "You're all welcome at my farewell, on 19 December at four, at the workshop.", "s": "Hanneke" },
+          { "x": "Neem geen cadeau mee, maar een verhaal. En Fenna, jij mag de slingers ophangen.", "en": "Don't bring a present, bring a story. And Fenna, you can hang up the paper chains.", "s": "Hanneke" }
+        ]
+      ],
+      "gloss": [
+        { "x": "de aandacht", "en": "attention" },
+        { "x": "stil", "en": "quiet" },
+        { "x": "lief", "en": "sweet, kind" },
+        { "x": "slim", "en": "clever" },
+        { "x": "beloven", "en": "to promise" },
+        { "x": "kort", "en": "short, briefly" },
+        { "x": "niemand anders", "en": "nobody else" },
+        { "x": "ophangen", "en": "to hang up" }
+      ],
+      "questions": [
+        { "q": "What does Joost ask the children?", "options": ["to sing", "to be quiet for a moment", "to sit down"], "answer": 1 },
+        { "q": "How old is Fenna today? Answer in Dutch.", "accept": ["zeven", "zeven jaar", "7", "7 jaar"] },
+        { "q": "What does Joost promise Fenna?", "options": ["a new bike", "to help with her cake next year, and she can decorate it", "a party at the workshop"], "answer": 1 },
+        { "q": "What are Clare and Joost going to do?", "options": ["open a shop in Zutphen", "take over Hanneke's workshop together", "move to Cork"], "answer": 1 },
+        { "q": "What does Hanneke think of it?", "options": ["She's very glad.", "She isn't sure.", "She wants to stay."], "answer": 0 },
+        { "q": "When is Hanneke's farewell?", "options": ["on 19 December at four", "on 9 December at four", "on 19 December at seven"], "answer": 0 },
+        { "q": "What should the guests bring?", "options": ["a present", "a story", "a cake"], "answer": 1 },
+        { "q": "What job does Fenna get?", "options": ["baking the cake", "hanging up the paper chains", "handing out the drinks"], "answer": 1 }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-13-d1",
+      "title": "Plans, wishes and small words",
+      "lines": [
+        { "x": "Zullen we morgen samen naar de markt gaan?", "en": "Shall we go to the market together tomorrow?" },
+        { "x": "Ik zal het niet vergeten.", "en": "I won't forget it." },
+        { "x": "Volgend jaar gaan we verhuizen.", "en": "Next year we're going to move." },
+        { "x": "Ik zou graag in Deventer blijven.", "en": "I'd like to stay in Deventer." },
+        { "x": "Zou u me even kunnen helpen?", "en": "Could you help me for a moment?" },
+        { "x": "Mijn moeder wil dat ik naar huis kom.", "en": "My mother wants me to come home." },
+        { "x": "Ik vind het een heel gezellig feest.", "en": "I think it's a really lovely party." },
+        { "x": "Ik denk dat ze morgen komt.", "en": "I think she's coming tomorrow." },
+        { "x": "Kom maar eens langs, hoor.", "en": "Do come round some time." },
+        { "x": "Gefeliciteerd met je dochter!", "en": "Congratulations on your daughter's birthday!" }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-13-tr1",
+      "title": "A message to Cork",
+      "intro": "After Fenna's party Clare writes to her mother in Cork. Mam: Mum. Beloven: to promise.",
+      "lines": [
+        { "en": "Mum, I've made a decision: I'm staying in Deventer.", "x": "Mam, ik heb een beslissing genomen: ik blijf in Deventer.", "alts": ["Mam, ik heb beslist: ik blijf in Deventer.", "Mam, ik heb besloten: ik blijf in Deventer.", "Mam, ik heb een besluit genomen: ik blijf in Deventer."] },
+        { "en": "Joost and I are going to take over the workshop.", "x": "Joost en ik gaan de werkplaats overnemen.", "alts": ["Joost en ik gaan samen de werkplaats overnemen."] },
+        { "en": "I think we can do it together.", "x": "Ik denk dat we het samen kunnen.", "alts": ["Ik denk dat we het samen kunnen doen.", "Ik denk dat we het samen doen kunnen.", "Ik denk dat wij het samen kunnen.", "Ik denk dat wij het samen kunnen doen.", "Ik denk dat wij het samen doen kunnen."] },
+        { "en": "I know you want me to come home.", "x": "Ik weet dat je wilt dat ik naar huis kom.", "alts": ["Ik weet dat jij wilt dat ik naar huis kom.", "Ik weet dat je wil dat ik naar huis kom.", "Ik weet dat jij wil dat ik naar huis kom.", "Ik weet dat je wilt dat ik thuiskom.", "Ik weet dat je wil dat ik thuiskom."] },
+        { "en": "I'd like to come home for Christmas.", "x": "Ik zou met de kerst graag naar huis komen.", "alts": ["Met de kerst zou ik graag naar huis komen.", "Ik zou graag met de kerst naar huis komen.", "Ik zou met kerst graag naar huis komen.", "Met kerst zou ik graag naar huis komen.", "Ik zou graag met kerst naar huis komen.", "Ik zou met de kerst graag naar huis willen komen.", "Met de kerst zou ik graag naar huis willen komen."] },
+        { "en": "But after Christmas I'm going back to Deventer.", "x": "Maar na de kerst ga ik terug naar Deventer.", "alts": ["Maar na kerst ga ik terug naar Deventer.", "Maar na de kerst ga ik weer naar Deventer.", "Maar na kerst ga ik weer naar Deventer.", "Maar ik ga na de kerst terug naar Deventer."] },
+        { "en": "I promise: I'll ring you every Sunday.", "x": "Ik beloof het: ik zal je elke zondag bellen.", "alts": ["Ik beloof het: ik bel je elke zondag.", "Ik beloof je: ik zal je elke zondag bellen.", "Ik beloof je: ik bel je elke zondag.", "Beloofd: ik zal je elke zondag bellen.", "Ik beloof het: ik zal jou elke zondag bellen."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-13-b1",
+      "title": "A surprise party",
+      "sents": [
+        { "x": "Volgende maand wordt mijn zus veertig.", "en": "Next month my sister turns forty." },
+        { "x": "We gaan een verrassingsfeest voor haar geven.", "en": "We're going to give a surprise party for her." },
+        { "x": "Haar man neemt haar die avond mee naar een restaurant, maar wij zitten daar al met dertig mensen.", "en": "Her husband is taking her to a restaurant that evening, but we'll already be sitting there with thirty people." },
+        { "x": "Ik zou graag zelf een taart bakken.", "en": "I'd like to bake a cake myself." },
+        { "x": "En ik wil dat mijn broer gitaar speelt.", "en": "And I want my brother to play the guitar." },
+        { "x": "Ik denk dat ze gaat huilen.", "en": "I think she's going to cry." },
+        { "x": "Ze huilt altijd als ze blij is.", "en": "She always cries when she's happy." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-13-sc1",
+      "title": "At Fenna's party",
+      "brief": "You're at Fenna's seventh birthday party at Joost's house. Everyone says je. Congratulate Joost, give Fenna your present, have a drink, chat with someone you don't know, say no to more cake, and thank Joost when you leave.",
+      "turns": [
+        {
+          "npc": "Hé, leuk dat je er bent! Kom maar binnen.",
+          "npcEn": "Hey, nice that you came! Come on in.",
+          "intent": "Congratulate Joost on his daughter's birthday.",
+          "accept": ["Gefeliciteerd met je dochter!", "Hoi Joost, gefeliciteerd met Fenna!", "Hartelijk gefeliciteerd met je dochter!"],
+          "require": [
+            { "label": "gefeliciteerd", "type": "regex", "pattern": "gefeliciteerd" },
+            { "label": "with his daughter", "type": "regex", "pattern": "\\bmet\\b[^.!?]*(dochter|fenna)" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Is dat voor mij?",
+          "npcEn": "Is that for me? (Fenna)",
+          "intent": "Say yes, it's for her, and wish her a happy birthday.",
+          "accept": ["Ja, dat is voor jou. Gefeliciteerd, Fenna!", "Ja hoor, voor jou! Gefeliciteerd met je verjaardag.", "Ja, voor jou. Hartelijk gefeliciteerd!"],
+          "require": [
+            { "label": "for her", "type": "regex", "pattern": "voor jou|voor je\\b" },
+            { "label": "gefeliciteerd", "type": "regex", "pattern": "gefeliciteerd" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Wil je iets drinken? Koffie, thee, een biertje?",
+          "npcEn": "Would you like something to drink? Coffee, tea, a beer?",
+          "intent": "Say yes, a coffee, please.",
+          "accept": ["Ja, graag een kopje koffie.", "Koffie, graag!", "Lekker, een koffie graag."],
+          "require": [
+            { "label": "say what you'd like", "type": "regex", "pattern": "koffie|thee|biertje|bier|water|limonade" },
+            { "label": "please", "type": "regex", "pattern": "graag|alsjeblieft|lekker" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Hallo, ik ben Ria, de oma van Fenna. Hoe ken jij Joost?",
+          "npcEn": "Hello, I'm Ria, Fenna's grandmother. How do you know Joost?",
+          "intent": "Say who you are and that you work with Joost.",
+          "accept": ["Ik ben Clare. Ik werk met Joost in de werkplaats.", "Hoi, ik ben Sam. Joost en ik zijn collega's.", "Ik heet Clare, ik werk samen met Joost."],
+          "free": true,
+          "require": [
+            { "label": "your name", "type": "regex", "pattern": "ik ben|ik heet|mijn naam" },
+            { "label": "how you know him", "type": "regex", "pattern": "werk|collega|vriend|buur|ken" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "O, leuk! En vind je het werk leuk?",
+          "npcEn": "Oh, nice! And do you like the work?",
+          "intent": "Say you like it a lot, and give a reason.",
+          "accept": ["Ja, ik vind het heel leuk, want elke dag is anders.", "Ja, heel leuk. Ik werk graag met hout.", "Ja hoor, ik vind het erg leuk, omdat ik met mijn handen werk."],
+          "free": true,
+          "require": [
+            { "label": "say you like it", "type": "regex", "pattern": "vind|leuk|graag|mooi|fijn" },
+            { "label": "a reason", "type": "regex", "pattern": "\\b(want|omdat|graag)\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Neem nog een stukje taart, hoor!",
+          "npcEn": "Do have another piece of cake!",
+          "intent": "Say no thanks, politely: it was delicious, but you've had enough.",
+          "accept": ["Nee, dank je. Hij was heerlijk, maar ik heb genoeg gehad.", "Nee, dank je wel. Het was lekker, maar ik zit vol.", "Liever niet, dank je. Heel lekker, maar ik heb genoeg."],
+          "require": [
+            { "label": "say no", "type": "regex", "pattern": "\\bnee\\b|liever niet" },
+            { "label": "thank her", "type": "regex", "pattern": "dank|bedankt" },
+            { "label": "say it was good", "type": "regex", "pattern": "lekker|heerlijk" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Ga je al? Wat jammer!",
+          "npcEn": "Are you going already? What a pity!",
+          "intent": "Thank Joost for the party and say it was very nice.",
+          "accept": ["Ja, ik moet gaan. Bedankt voor het feest, het was heel gezellig!", "Dank je wel, Joost. Het was een heel leuk feest.", "Bedankt, het was echt gezellig. Tot maandag!"],
+          "free": true,
+          "require": [
+            { "label": "thank him", "type": "regex", "pattern": "dank|bedankt" },
+            { "label": "say it was nice", "type": "regex", "pattern": "gezellig|leuk|fijn|mooi" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-13-k1",
+      "title": "Plans and celebrations",
+      "brief": "Answer in two or three sentences. For plans use gaan, zullen or the present with a time word; for wishes, zou.",
+      "prompts": [
+        {
+          "x": "Wat ga je dit weekend doen?",
+          "en": "What are you going to do this weekend?",
+          "s": "Noor",
+          "hints": ["Zaterdag ga ik ...", "Zondag ...", "waarschijnlijk"],
+          "model": [
+            { "x": "Zaterdag ga ik met een vriendin naar de markt.", "en": "On Saturday I'm going to the market with a friend." },
+            { "x": "Zondag blijf ik waarschijnlijk thuis, want ik ben moe.", "en": "On Sunday I'll probably stay at home, because I'm tired." }
+          ]
+        },
+        {
+          "x": "Wat zou je volgend jaar graag willen doen?",
+          "en": "What would you like to do next year?",
+          "s": "Joost",
+          "hints": ["Ik zou graag ...", "volgend jaar", "Ik ben van plan om ..."],
+          "model": [
+            { "x": "Volgend jaar zou ik graag naar Japan willen gaan.", "en": "Next year I'd like to go to Japan." },
+            { "x": "Ik ben ook van plan om beter Nederlands te leren.", "en": "I also intend to learn better Dutch." }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "A colleague has a new job. Congratulate him and wish him luck.",
+          "hints": ["Gefeliciteerd met ...", "Veel succes!"],
+          "model": [
+            { "x": "Gefeliciteerd met je nieuwe baan! Veel succes, hoor.", "en": "Congratulations on your new job! Good luck." }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Invite a friend to your birthday: say when, where and what you'll do.",
+          "hints": ["Op ... word ik ...", "Ik geef een feest", "Kom je ook?"],
+          "model": [
+            { "x": "Op 12 april word ik veertig.", "en": "On 12 April I'll be forty." },
+            { "x": "Ik geef een feest bij mij thuis, om acht uur. We gaan eten en dansen.", "en": "I'm having a party at my place, at eight. We're going to eat and dance." },
+            { "x": "Kom je ook?", "en": "Will you come?" }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Your friend invites you, but you can't come. Say no politely and say why.",
+          "hints": ["Wat leuk, maar ...", "helaas", "want ..."],
+          "model": [
+            { "x": "Wat leuk dat je me uitnodigt! Maar ik kan helaas niet komen, want ik ben dan in Cork.", "en": "How nice of you to invite me! But I'm afraid I can't come, because I'll be in Cork then." },
+            { "x": "Ik wens je een heel fijn feest.", "en": "I hope you have a really lovely party." }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Give a short toast at your friend Lisa's party.",
+          "hints": ["Mag ik even jullie aandacht?", "Ik wil graag een toost uitbrengen op ...", "Op ...! Proost!"],
+          "model": [
+            { "x": "Mag ik even jullie aandacht?", "en": "Can I have your attention for a moment?" },
+            { "x": "Ik wil graag een toost uitbrengen op Lisa. Ze is mijn beste vriendin, al twintig jaar.", "en": "I'd like to propose a toast to Lisa. She has been my best friend for twenty years." },
+            { "x": "Op Lisa! Proost!", "en": "To Lisa! Cheers!" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-13-w1",
+      "title": "An invitation",
+      "prompt": "Write an invitation to a party: what it is, when, where and what to bring, and ask people to answer. Give one reason with want or omdat. 40 to 70 words.",
+      "minWords": 40,
+      "maxWords": 70,
+      "plan": ["Hoi allemaal, or Lieve ...,", "What and why", "When and where", "What to bring, with want or omdat", "Ask for an answer: Zou je ...?", "Groetjes"],
+      "checks": [
+        { "label": "At least 40 words", "type": "minWords", "n": 40 },
+        { "label": "What: feest, etentje, borrel", "type": "regex", "pattern": "feest|etentje|borrel|verjaardag|barbecue|diner" },
+        { "label": "When: a date or a time", "type": "regex", "pattern": "\\d|uur|januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december|zaterdag|zondag|vrijdag" },
+        { "label": "Ask for an answer", "type": "regex", "pattern": "\\?|stuur|bericht|laat .* weten|antwoord" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Hoi allemaal, op 14 juni word ik tweeëndertig, en dat wil ik vieren! Ik geef een feest in mijn tuin, van vier uur tot middernacht. Neem iets lekkers mee voor de barbecue, want ik zorg voor de drankjes. Zou je me voor 1 juni een berichtje willen sturen? Groetjes, Femke"
+    },
+    {
+      "id": "a2-13-w2",
+      "title": "Thank you",
+      "prompt": "Write a thank-you email after a party or a visit: what you liked, a moment you remember, and an invitation back. Give one reason with want or omdat. 60 to 100 words.",
+      "minWords": 60,
+      "maxWords": 100,
+      "plan": ["Beste or Lieve ...,", "Thank them: bedankt voor ...", "What you liked, with vinden", "A moment you remember", "An invitation back: Zou je ...? Kom eens langs.", "Groetjes"],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "Thank them", "type": "regex", "pattern": "bedankt|dank je|dank u|bedanken" },
+        { "label": "What you liked, with vinden", "type": "regex", "pattern": "\\b(vond|vind|vonden)\\b" },
+        { "label": "An invitation back", "type": "regex", "pattern": "zou je|zou u|zouden jullie|kom eens|kom maar|zullen we|uitnodigen|langs" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Lieve Joost, bedankt voor het leuke feest van zondag! Ik vond het heel gezellig, en de taart van Willemien was heerlijk. Het mooiste moment vond ik jouw toost, want ik wist niet dat je het aan iedereen ging vertellen. Fenna was zo blij met haar cadeaus. Zou je het leuk vinden om met Fenna een keer bij mij te komen eten? Dan maak ik Ierse stoofpot. Groetjes, Clare"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "\"Shall I open the window?\": which one?", "options": ["Zullen ik het raam opendoen?", "Zal ik het raam opendoen?", "Wil ik het raam opendoen?"], "answer": 1, "why": "An offer: Zal ik ...?", "lesson": "a2-13-l1" },
+    { "kind": "choose", "q": "When is Joost going to paint the workshop?", "x": "Volgende maand gaat Joost de werkplaats schilderen.", "options": ["next month", "next week", "tomorrow"], "answer": 0, "why": "Volgende maand = next month.", "lesson": "a2-13-l1" },
+    { "kind": "gap", "q": "___ we vanavond samen koken?", "x": "Zullen", "en": "Shall we cook together tonight?", "why": "A suggestion: Zullen we ...?", "lesson": "a2-13-l1" },
+    { "kind": "gap", "q": "Ik ___ je morgen een berichtje sturen. (zullen)", "x": "zal", "en": "I'll send you a message tomorrow.", "why": "A promise: ik zal.", "lesson": "a2-13-l1" },
+    { "kind": "order", "en": "We're going to celebrate New Year at home.", "x": "We gaan Oud en Nieuw thuis vieren.", "alts": ["Oud en Nieuw gaan we thuis vieren."], "chips": ["we", "gaan", "Oud", "en", "Nieuw", "thuis", "vieren"], "why": "Gaan + infinitive at the end.", "lesson": "a2-13-l1" },
+    { "kind": "type", "en": "Happy holidays!", "x": "Fijne feestdagen!", "alts": ["Prettige feestdagen!"], "why": "Fijne feestdagen.", "lesson": "a2-13-l1" },
+    { "kind": "type", "en": "I'll probably come later.", "x": "Ik kom waarschijnlijk later.", "alts": ["Waarschijnlijk kom ik later.", "Ik kom waarschijnlijk straks.", "Ik zal waarschijnlijk later komen."], "why": "The present with a time word.", "lesson": "a2-13-l1" },
+    { "kind": "choose", "q": "What does Hanneke want?", "x": "Hanneke wil dat iedereen een verhaal meeneemt.", "options": ["everyone to bring a story", "to tell a story", "everyone to bring a present"], "answer": 0, "why": "Wil dat iedereen ... meeneemt = wants everyone to bring.", "lesson": "a2-13-l2" },
+    { "kind": "choose", "q": "Your friend shows you her new bike. You like it. What do you say?", "options": ["Ik denk hem mooi.", "Ik vind hem mooi.", "Ik vind dat hij mooi."], "answer": 1, "why": "An opinion: vinden. De fiets: hem.", "lesson": "a2-13-l2" },
+    { "kind": "gap", "q": "___ jullie de stoelen willen brengen?", "x": "Zouden", "en": "Would you bring the chairs?", "why": "Jullie zouden.", "lesson": "a2-13-l2" },
+    { "kind": "fix", "bad": "Ik denk het wordt een mooie dag.", "x": "Ik denk dat het een mooie dag wordt.", "en": "I think it's going to be a lovely day.", "why": "Denken dat, with the verb last.", "lesson": "a2-13-l2" },
+    { "kind": "fix", "bad": "Ik wil dat jij komt morgen.", "x": "Ik wil dat jij morgen komt.", "alts": ["Ik wil dat je morgen komt."], "en": "I want you to come tomorrow.", "why": "After dat the verb is last.", "lesson": "a2-13-l2" },
+    { "kind": "type", "en": "Would you like to come to dinner? (to a friend)", "x": "Zou je willen komen eten?", "alts": ["Zou jij willen komen eten?", "Zou je bij ons willen komen eten?", "Zou je het leuk vinden om te komen eten?", "Wil je komen eten?"], "why": "Zou je ... willen ...?", "lesson": "a2-13-l2" },
+    { "kind": "type", "en": "I don't think so.", "x": "Ik denk het niet.", "why": "Ik denk het niet.", "lesson": "a2-13-l2" },
+    { "kind": "choose", "q": "What does Willemien tell you to do?", "x": "Ga maar zitten, hoor.", "options": ["sit down", "go home", "wait outside"], "answer": 0, "why": "Ga maar zitten = do sit down.", "lesson": "a2-13-l3" },
+    { "kind": "choose", "q": "Your colleague's son has turned ten. What do you say to her?", "options": ["Gelukkige verjaardag!", "Gefeliciteerd met je zoon!", "Veel succes met je zoon!"], "answer": 1, "why": "The parents are congratulated: gefeliciteerd met je zoon.", "lesson": "a2-13-l3" },
+    { "kind": "gap", "q": "Ik eet geen vlees, maar ___ vis. (do, for contrast)", "x": "wel", "en": "I don't eat meat, but I do eat fish.", "why": "Wel for contrast.", "lesson": "a2-13-l3" },
+    { "kind": "type", "en": "Look! It's snowing.", "x": "Kijk eens! Het sneeuwt.", "alts": ["Kijk! Het sneeuwt.", "Kijk eens, het sneeuwt!", "Kijk, het sneeuwt!"], "why": "Kijk eens!", "lesson": "a2-13-l3" },
+    { "kind": "type", "en": "Just a moment, I'll get it.", "x": "Momentje, ik pak het even.", "alts": ["Een momentje, ik pak het even.", "Moment, ik pak het even.", "Momentje, ik haal het even."], "why": "Even makes it small and quick.", "lesson": "a2-13-l3" },
+    { "kind": "type", "en": "Good luck with your exam!", "x": "Veel succes met je examen!", "alts": ["Veel succes met jouw examen!", "Succes met je examen!"], "why": "Veel succes met ...", "lesson": "a2-13-l3" }
+  ]
+}

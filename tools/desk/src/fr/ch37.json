@@ -1,0 +1,1035 @@
+{
+  "id": "b1-09",
+  "band": "B1",
+  "n": 9,
+  "title": "It was built, I had it done",
+  "goal": "Use the passive in every tense and its other forms with on, say what you have done for you with faire + infinitive, and talk about buildings, crafts, repairs and the arts.",
+  "canDo": [
+    "make the passive in every tense: la maison a été construite en 1830",
+    "say by whom with par and de, and use on where French prefers it",
+    "say what you have done for you: je fais réparer ma montre, elle s'est fait couper les cheveux",
+    "let someone do something: il laisse entrer le chat",
+    "describe a building, a craft or a work of art and how it was made"
+  ],
+  "lessons": [
+    {
+      "id": "b1-09-l1",
+      "title": "It was built in 1830: the passive",
+      "canDo": "make the passive in any tense, say by whom with par or de, and use on instead",
+      "intro": "The passive (la voix passive) is être in any tense + a past participle that agrees with the subject. By whom is par, or de after verbs of feeling and state.",
+      "words": [
+        { "x": "construire", "en": "to build" },
+        { "x": "la construction", "en": "building, construction" },
+        { "x": "un bâtiment", "en": "a building" },
+        { "x": "un architecte / une architecte", "en": "an architect" },
+        { "x": "un chantier", "en": "a building site, works" },
+        { "x": "une façade", "en": "a front (of a building)" },
+        { "x": "un toit", "en": "a roof" },
+        { "x": "un plafond", "en": "a ceiling" },
+        { "x": "une pierre", "en": "a stone" },
+        { "x": "la brique", "en": "brick" },
+        { "x": "le béton", "en": "concrete" },
+        { "x": "rénover", "en": "to renovate" },
+        { "x": "restaurer", "en": "to restore" },
+        { "x": "la rénovation", "en": "renovation" },
+        { "x": "un monument", "en": "a monument" },
+        { "x": "couvrir de", "en": "to cover with" },
+        { "x": "entouré / entourée de", "en": "surrounded by" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Form" },
+        { "t": "table", "head": ["Tense of être", "Passive", "In English"], "rows": [
+          ["present", "La maison est vendue.", "The house is sold."],
+          ["perfect", "La maison a été vendue.", "The house was sold, has been sold."],
+          ["imperfect", "La maison était vendue.", "The house was (already) sold."],
+          ["future", "La maison sera vendue.", "The house will be sold."],
+          ["pluperfect", "La maison avait été vendue.", "The house had been sold."],
+          ["conditional", "La maison serait vendue.", "The house would be sold."]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "The tense is always the tense of <i>être</i>. For an event in the past, use the perfect: <i>L'église a été construite en 1850.</i> The imperfect describes a state: <i>Quand nous sommes arrivés, tout était déjà vendu.</i> The participle agrees with the subject: <i>les lettres ont été envoyées</i>." },
+        { "t": "h", "text": "By whom: par or de" },
+        { "t": "list", "items": [
+          "<i>par</i> for an action: <i>Le livre a été écrit par une ouvrière.</i> (The book was written by a factory worker.)",
+          "<i>de</i> after feelings: <i>Il est aimé de tous.</i> (He is loved by everyone.)",
+          "<i>de</i> for a state: <i>La place est couverte de neige.</i> (The square is covered in snow.) <i>Le bureau était entouré de livres.</i> <i>La boîte était remplie de lettres.</i>"
+        ] },
+        { "t": "h", "text": "on instead of the passive" },
+        { "t": "p", "html": "French uses the passive less than English. When the doer is people in general or nobody in particular, use <i>on</i>. Only verbs with a direct object have a passive: <i>téléphoner à, répondre à, parler à</i> have none." },
+        { "t": "table", "head": ["English", "French"], "rows": [
+          ["I was told that ...", "On m'a dit que ..."],
+          ["He was given a book.", "On lui a donné un livre."],
+          ["We were asked to wait.", "On nous a demandé d'attendre."],
+          ["The house was sold. (in speech)", "On a vendu la maison."]
+        ], "targetCols": [1] },
+        { "t": "ex", "items": [
+          { "x": "Cette maison a été construite en pierre en 1830.", "en": "This house was built of stone in 1830." },
+          { "x": "La façade sera restaurée l'année prochaine.", "en": "The front will be restored next year." },
+          { "x": "Le bâtiment avait été rénové par un architecte de Lyon.", "en": "The building had been renovated by an architect from Lyon." },
+          { "x": "Le toit est couvert de neige depuis lundi.", "en": "The roof has been covered in snow since Monday." },
+          { "x": "La rue est en travaux : il y a un chantier devant la boutique.", "en": "The street is being worked on: there's a building site in front of the shop." },
+          { "x": "On m'a dit que le plafond était tombé.", "en": "I was told that the ceiling had fallen in." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'ai été dit que</i> is wrong: <i>On m'a dit que.</i><br><i>Il a été donné un livre</i> is wrong: <i>On lui a donné un livre.</i><br><i>La maison a été construit</i> is wrong: <i>La maison a été construite.</i>" }
+      ],
+      "rules": [
+        "Passive: être in any tense + participle agreeing with the subject: la maison a été vendue",
+        "An event in the past: a été construite; a state: était construite",
+        "par for an action; de after feelings and states: aimé de tous, couvert de neige",
+        "I was told: on m'a dit. He was given: on lui a donné.",
+        "No passive for téléphoner à, répondre à, parler à"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Cette église ___ construite en 1850 par un architecte de Lyon.", "options": ["a", "a été", "était"], "answer": 1, "why": "An event in the past: a été construite." },
+            { "q": "Who painted the picture?", "x": "Ce tableau a été peint par une ouvrière.", "options": ["A woman factory worker", "The owner of the factory", "Nobody knows."], "answer": 0, "why": "Par une ouvrière = by a woman factory worker." },
+            { "q": "What is around the desk?", "x": "Le bureau est entouré de livres.", "options": ["Books", "Boxes", "Letters"], "answer": 0, "why": "Entouré de livres = surrounded by books." },
+            { "q": "When will the bookshop be sold?", "x": "La librairie sera vendue en avril.", "options": ["It has already been sold.", "In April", "It won't be sold."], "answer": 1, "why": "Sera vendue = will be sold." },
+            { "q": "What happened?", "x": "On m'a dit que le musée était fermé.", "options": ["Someone told me the museum was closed.", "I told someone the museum was closed.", "The museum told me to close."], "answer": 0, "why": "On m'a dit = I was told." },
+            { "q": "You want to say: I was told the news yesterday.", "options": ["J'ai été dit la nouvelle hier.", "On m'a dit la nouvelle hier.", "Je me suis dit la nouvelle hier."], "answer": 1, "why": "I was told: on m'a dit." },
+            { "q": "Les lettres ont été ___ par la poste.", "options": ["envoyé", "envoyées", "envoyés"], "answer": 1, "why": "Les lettres, feminine plural: envoyées." },
+            { "q": "La place est couverte ___ neige.", "options": ["par", "de", "en"], "answer": 1, "why": "A state: couvert de." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The passive in every tense",
+          "help": "Put the verb in brackets in the passive, in the tense given.",
+          "items": [
+            { "q": "La maison ___ en 1900. (construire, perfect)", "x": "a été construite", "en": "The house was built in 1900.", "why": "Perfect of être + construite, agreeing with la maison." },
+            { "q": "Le toit ___ l'année prochaine. (réparer, future)", "x": "sera réparé", "en": "The roof will be repaired next year.", "why": "Future of être: sera." },
+            { "q": "Ces lettres ___ par Jeanne. (écrire, pluperfect)", "x": "avaient été écrites", "en": "These letters had been written by Jeanne.", "why": "Pluperfect of être: avaient été, and écrites agrees." },
+            { "q": "Les chambres ___ chaque matin. (nettoyer, present)", "x": "sont nettoyées", "en": "The rooms are cleaned every morning.", "why": "Present of être: sont, and nettoyées agrees." },
+            { "q": "Les montres ___ dans une cave. (cacher, perfect)", "x": "ont été cachées", "en": "The watches were hidden in a cellar.", "why": "Perfect of être: ont été, and cachées agrees." },
+            { "q": "Si on avait de l'argent, l'église ___. (restaurer, conditional)", "x": "serait restaurée", "en": "If we had money, the church would be restored.", "why": "Conditional of être: serait." },
+            { "q": "Autrefois, cette rue ___ par des artisans. (habiter, imperfect)", "x": "était habitée", "en": "In the old days this street was lived in by craftspeople.", "why": "A state in the past: était, and habitée agrees." },
+            { "q": "Cette école ___ par une architecte célèbre. (dessiner, perfect)", "x": "a été dessinée", "en": "This school was designed by a famous architect.", "why": "Perfect of être: a été, and dessinée agrees with l'école." },
+            { "q": "Quand nous sommes arrivés, toutes les places ___. (vendre, pluperfect)", "x": "avaient été vendues", "en": "When we arrived, all the seats had been sold.", "why": "Before we arrived: avaient été vendues." },
+            { "q": "Le chantier ___ en mars. (finir, future)", "x": "sera fini", "en": "The works will be finished in March.", "why": "Future of être: sera fini." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The house was built in 1830.", "x": "La maison a été construite en 1830.", "why": "An event: a été construite." },
+            { "en": "I was told that the shop was closed.", "x": "On m'a dit que la boutique était fermée.", "alts": ["On m'a dit que le magasin était fermé."], "why": "I was told: on m'a dit." },
+            { "en": "The square is covered in snow.", "x": "La place est couverte de neige.", "why": "A state: couvert de." },
+            { "en": "These letters were written by my grandmother.", "x": "Ces lettres ont été écrites par ma grand-mère.", "why": "Par for who did it; écrites agrees with ces lettres." },
+            { "en": "He was given a book.", "x": "On lui a donné un livre.", "alts": ["On lui a offert un livre."], "why": "He was given: on lui a donné." },
+            { "en": "The roof will be repaired next week.", "x": "Le toit sera réparé la semaine prochaine.", "alts": ["On réparera le toit la semaine prochaine.", "La semaine prochaine, le toit sera réparé."], "why": "Future of être: sera réparé." },
+            { "en": "She is loved by everyone.", "x": "Elle est aimée de tous.", "alts": ["Elle est aimée de tout le monde."], "why": "After a feeling: de." },
+            { "en": "The building is under repair.", "x": "Le bâtiment est en travaux.", "alts": ["L'immeuble est en travaux."], "why": "En travaux = with works going on." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Put it right",
+          "help": "One mistake in each line.",
+          "items": [
+            { "bad": "J'ai été dit que le musée était fermé.", "x": "On m'a dit que le musée était fermé.", "en": "I was told the museum was closed.", "why": "I was told: on m'a dit." },
+            { "bad": "La maison a été construit en 1830.", "x": "La maison a été construite en 1830.", "en": "The house was built in 1830.", "why": "The participle agrees with la maison." },
+            { "bad": "Cette église était construite en 1850 par un architecte de Lyon.", "x": "Cette église a été construite en 1850 par un architecte de Lyon.", "en": "This church was built in 1850 by an architect from Lyon.", "why": "An event, done by someone: a été construite." },
+            { "bad": "Il a été donné un cadeau.", "x": "On lui a donné un cadeau.", "alts": ["On lui a offert un cadeau."], "en": "He was given a present.", "why": "He was given: on lui a donné." },
+            { "bad": "Les lettres ont été envoyé hier.", "x": "Les lettres ont été envoyées hier.", "en": "The letters were sent yesterday.", "why": "The participle agrees with les lettres." },
+            { "bad": "Ce tableau a été peint de ma sœur.", "x": "Ce tableau a été peint par ma sœur.", "en": "This picture was painted by my sister.", "why": "An action: par." },
+            { "bad": "La place était couverte avec de la neige ce matin-là.", "x": "La place était couverte de neige ce matin-là.", "en": "The square was covered in snow that morning.", "why": "A state: couvert de, with no article." },
+            { "bad": "Le toit sera réparée demain.", "x": "Le toit sera réparé demain.", "en": "The roof will be repaired tomorrow.", "why": "Le toit is masculine: réparé." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe the building where you live or work: when it was built, what it is made of, and what has been done to it since.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "The passive: a été construit, sera réparé", "type": "regex", "pattern": "(?<!\\p{L})(?:été|est|sont|sera|seront|était|étaient)\\s+(?:\\p{L}+\\s+)?\\p{L}+(?:é|ée|és|ées|i|ie|is|ies|t|te|ts|tes|u|ue|us|ues)(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "J'habite dans un immeuble en brique qui a été construit en 1910. Il a quatre étages et un toit très pentu. Les fenêtres ont été changées il y a cinq ans, et l'année prochaine, la façade sera rénovée. On m'a dit qu'autrefois, c'était une école."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-09-l2",
+      "title": "I had it repaired: faire, se faire, laisser + infinitive",
+      "canDo": "say what you have done for you, what happens to you and what you let others do",
+      "intro": "Faire + infinitive means to have something done, or to make someone do something. Se faire + infinitive is done to you. Laisser + infinitive means to let.",
+      "words": [
+        { "x": "un garagiste / une garagiste", "en": "a mechanic, a garage owner" },
+        { "x": "un serrurier", "en": "a locksmith" },
+        { "x": "un devis", "en": "a quote, an estimate" },
+        { "x": "une panne", "en": "a breakdown" },
+        { "x": "tomber en panne", "en": "to break down" },
+        { "x": "fonctionner", "en": "to work, to function" },
+        { "x": "placer", "en": "to place, to put" },
+        { "x": "repeindre", "en": "to repaint" },
+        { "x": "une coupe", "en": "a haircut, a cut" },
+        { "x": "opérer", "en": "to operate (on)" },
+        { "x": "voler", "en": "to steal" },
+        { "x": "un artisan / une artisane", "en": "a craftsperson" },
+        { "x": "l'artisanat (m)", "en": "crafts, craftsmanship" },
+        { "x": "une serrure", "en": "a lock" },
+        { "x": "une clé de secours", "en": "a spare key" },
+        { "x": "en état de marche", "en": "in working order" },
+        { "x": "laisser tomber", "en": "to drop, to give up" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Form" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Je fais réparer ma montre.", "I'm having my watch repaired."],
+          ["Claire a fait repeindre la boutique.", "Claire had the shop repainted."],
+          ["Il fait travailler ses élèves.", "He makes his students work."],
+          ["Je fais faire une clé de secours.", "I'm having a spare key made."],
+          ["Elle s'est fait couper les cheveux.", "She had her hair cut."],
+          ["Il laisse entrer le chat.", "He lets the cat in."]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "Pronouns" },
+        { "t": "p", "html": "Pronouns go before <i>faire</i>, not before the infinitive. With a thing and a person, the person becomes <i>lui</i> or <i>leur</i>: <i>Je fais lire le texte à mes élèves</i> gives <i>Je le leur fais lire.</i>" },
+        { "t": "list", "items": [
+          "<i>Je la fais réparer.</i>: I'm having it repaired.",
+          "<i>Je l'ai fait réparer.</i>: I had it repaired.",
+          "<i>Fais-la réparer.</i>: Have it repaired.",
+          "<i>Je ne les ai pas fait réparer.</i>: I didn't have them repaired."
+        ] },
+        { "t": "p", "html": "<i>Fait</i> before an infinitive never agrees: <i>La montre ? Je l'ai fait réparer.</i> The same goes for <i>se faire</i>: <i>Elle s'est fait couper les cheveux.</i>" },
+        { "t": "h", "text": "se faire: done to you" },
+        { "t": "list", "items": [
+          "<i>Il s'est fait opérer du genou.</i>: He had a knee operation.",
+          "<i>Je me suis fait couper les cheveux.</i>: I had my hair cut.",
+          "<i>Je me suis fait voler mon portable.</i>: I had my phone stolen."
+        ] },
+        { "t": "h", "text": "laisser: to let" },
+        { "t": "list", "items": [
+          "<i>Laisse-moi parler.</i>: Let me speak.",
+          "<i>Laissez-moi faire.</i>: Let me do it.",
+          "<i>Ne laisse pas tomber la tasse !</i>: Don't drop the cup!",
+          "<i>J'ai laissé tomber le piano.</i>: I gave up the piano.",
+          "<i>Je les ai laissé partir.</i>: I let them go. (<i>laissé</i> stays the same; <i>laissés</i> is also accepted)"
+        ] },
+        { "t": "h", "text": "Repairs" },
+        { "t": "list", "items": [
+          "<i>La voiture est tombée en panne.</i>: The car broke down.",
+          "<i>Ça ne fonctionne plus.</i>: It doesn't work any more. (In speech: <i>ça ne marche plus</i>.)",
+          "<i>faire faire un devis</i>: to get a quote",
+          "<i>en état de marche</i>: in working order"
+        ] },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect"], "rows": [
+          ["construire (to build)", "je construis, nous construisons, ils construisent", "j'ai construit"],
+          ["couvrir (to cover)", "je couvre, nous couvrons", "j'ai couvert"],
+          ["placer (to place)", "je place, nous plaçons", "j'ai placé"],
+          ["réparer (to repair)", "je répare, nous réparons", "j'ai réparé"],
+          ["couper (to cut)", "je coupe, nous coupons", "j'ai coupé"],
+          ["fonctionner (to work)", "il fonctionne, ils fonctionnent", "il a fonctionné"]
+        ], "targetCols": [1, 2] },
+        { "t": "p", "html": "<i>Construire</i> goes like <i>conduire</i>; <i>couvrir</i> like <i>ouvrir</i> (<i>couvert</i>). <i>Placer</i> takes <i>ç</i> before <i>a</i> and <i>o</i>: <i>nous plaçons, je plaçais</i>." },
+        { "t": "ex", "items": [
+          { "x": "Ma montre ne fonctionne plus : je vais la faire réparer.", "en": "My watch doesn't work any more: I'm going to have it repaired." },
+          { "x": "Le serrurier m'a fait un devis pour changer la serrure.", "en": "The locksmith gave me a quote to change the lock." },
+          { "x": "Nous avons fait faire une clé de secours pour la voisine.", "en": "We had a spare key made for our neighbour." },
+          { "x": "Elle s'est fait couper les cheveux très court.", "en": "She had her hair cut very short." },
+          { "x": "Le garagiste nous a laissé attendre dans son bureau.", "en": "The mechanic let us wait in his office." },
+          { "x": "La vieille radio de mon père est encore en état de marche.", "en": "My father's old radio is still in working order." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'ai eu ma montre réparée</i> is wrong: <i>J'ai fait réparer ma montre.</i><br><i>Je fais la réparer</i> is wrong: <i>Je la fais réparer.</i><br><i>Elle s'est faite couper les cheveux</i> is wrong: <i>Elle s'est fait couper les cheveux.</i>" }
+      ],
+      "rules": [
+        "faire + infinitive: je fais réparer ma montre (I'm having it repaired)",
+        "Pronouns before faire: je la fais réparer, je l'ai fait réparer, fais-la réparer",
+        "fait + infinitive never agrees: elle s'est fait couper les cheveux",
+        "laisser + infinitive: laisse-moi parler; laisser tomber: to drop, to give up"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Who painted the shop?", "x": "Claire a fait repeindre la boutique.", "options": ["Claire herself", "Someone Claire asked", "Nobody yet"], "answer": 1, "why": "Faire repeindre: she had it done." },
+            { "q": "Who cut his hair?", "x": "Je me suis fait couper les cheveux.", "options": ["He did it himself.", "Someone else did.", "Nobody; he's letting it grow."], "answer": 1, "why": "Se faire couper: someone did it for him." },
+            { "q": "What does he do?", "x": "Il laisse entrer le chat.", "options": ["He lets the cat in.", "He puts the cat out.", "He makes the cat come in."], "answer": 0, "why": "Laisser entrer = to let in." },
+            { "q": "What happened to the car?", "x": "Ma voiture est tombée en panne sur l'autoroute.", "options": ["It broke down.", "It was stolen.", "It had an accident."], "answer": 0, "why": "Tomber en panne = to break down." },
+            { "q": "Ma montre ? Je ___ fais réparer.", "options": ["la", "lui", "l'ai"], "answer": 0, "why": "Ma montre is the object: la, before fais." },
+            { "q": "La lampe ? Je l'ai ___ réparer.", "options": ["faite", "fait", "faites"], "answer": 1, "why": "Fait + infinitive never agrees." },
+            { "q": "Your bag was stolen on the tram. What do you tell a friend?", "options": ["Je me suis fait voler mon sac dans le tram.", "J'ai eu mon sac volé dans le tram.", "J'ai fait voler mon sac dans le tram."], "answer": 0, "why": "Done to you: se faire + infinitive." },
+            { "q": "You gave up the guitar last year. What do you say?", "options": ["J'ai fait tomber la guitare l'année dernière.", "J'ai laissé tomber la guitare l'année dernière.", "Je suis tombé de la guitare l'année dernière."], "answer": 1, "why": "Laisser tomber = to give up. Faire tomber = to drop." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "faire, se faire, laisser",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "Je dois ___ réparer mon vélo.", "x": "faire", "en": "I have to get my bike repaired.", "why": "To have something done: faire + infinitive." },
+            { "q": "Ma montre ? Je l'ai ___ réparer chez Lucien.", "x": "fait", "en": "My watch? I had it repaired at Lucien's.", "why": "Fait + infinitive, no agreement." },
+            { "q": "Elle s'est ___ couper les cheveux hier.", "x": "fait", "en": "She had her hair cut yesterday.", "why": "Se faire + infinitive: fait, no agreement." },
+            { "q": "Ne ___ pas tomber le vase !", "x": "laisse", "alts": ["laissez", "fais", "faites"], "en": "Don't drop the vase!", "why": "Laisser tomber = to drop. Ne fais pas tomber is also right." },
+            { "q": "Le professeur ___ lire le texte à ses élèves.", "x": "fait", "en": "The teacher has his students read the text.", "why": "To make someone do something: faire + infinitive." },
+            { "q": "Le serrurier m'a fait un ___ : cent vingt euros.", "x": "devis", "en": "The locksmith gave me a quote: a hundred and twenty euros.", "why": "Un devis = a quote." },
+            { "q": "Mon ordinateur ne ___ plus.", "x": "fonctionne", "alts": ["marche"], "en": "My computer doesn't work any more.", "why": "Fonctionner, for a machine." },
+            { "q": "Les clés ? Je ___ ai fait faire hier.", "x": "les", "en": "The keys? I had them made yesterday.", "why": "Les clés: les, before the helper." },
+            { "q": "Il s'est fait ___ du genou en mai.", "x": "opérer", "en": "He had a knee operation in May.", "why": "Se faire opérer = to have an operation." },
+            { "q": "Laisse-___ parler, s'il te plaît !", "x": "moi", "en": "Let me speak, please!", "why": "Laisse-moi = let me." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I'm having my watch repaired.", "x": "Je fais réparer ma montre.", "why": "Faire + infinitive." },
+            { "en": "She had her hair cut.", "x": "Elle s'est fait couper les cheveux.", "why": "Se faire couper, and fait doesn't agree." },
+            { "en": "I had my phone stolen.", "x": "Je me suis fait voler mon portable.", "alts": ["Je me suis fait voler mon téléphone.", "On m'a volé mon portable.", "On m'a volé mon téléphone."], "why": "Done to you: se faire voler." },
+            { "en": "Let me speak! (to a friend)", "x": "Laisse-moi parler !", "alts": ["Laisse-moi parler.", "Laisse-moi parler!"], "why": "Laisser + infinitive, moi after the command." },
+            { "en": "We had the kitchen repainted.", "x": "Nous avons fait repeindre la cuisine.", "alts": ["On a fait repeindre la cuisine."], "why": "Faire repeindre: we had it done." },
+            { "en": "The car broke down.", "x": "La voiture est tombée en panne.", "why": "Tomber takes être: tombée." },
+            { "en": "My watch? I had it repaired.", "x": "Ma montre ? Je l'ai fait réparer.", "alts": ["Ma montre? Je l'ai fait réparer."], "why": "The pronoun before the helper, and fait doesn't agree." },
+            { "en": "The machine doesn't work any more.", "x": "La machine ne fonctionne plus.", "alts": ["La machine ne marche plus."], "why": "Fonctionner for a machine; ne ... plus." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "I'm having it repaired.", "x": "Je la fais réparer.", "chips": ["je", "la", "fais", "réparer"] },
+            { "en": "He didn't have them repaired.", "x": "Il ne les a pas fait réparer.", "chips": ["il", "ne", "les", "a", "pas", "fait", "réparer"] },
+            { "en": "She had her hair cut.", "x": "Elle s'est fait couper les cheveux.", "chips": ["elle", "s'est", "fait", "couper", "les", "cheveux"] },
+            { "en": "Let me do it. (formal)", "x": "Laissez-moi faire.", "chips": ["laissez-moi", "faire"] },
+            { "en": "I get them to read it.", "x": "Je le leur fais lire.", "chips": ["je", "le", "leur", "fais", "lire"] },
+            { "en": "We had a spare key made.", "x": "Nous avons fait faire une clé de secours.", "chips": ["nous", "avons", "fait", "faire", "une", "clé", "de", "secours"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What have you had done recently: repaired, cut, made, cleaned? Say what you did yourself, and what you let other people do.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "faire + infinitive: j'ai fait réparer", "type": "regex", "pattern": "(?<!\\p{L})(?:fais|fait|faire|ferai|faisons|faites|font|fera)\\s+(?:\\p{L}+\\s+)?\\p{L}+(?:er|ir|re)(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "La semaine dernière, mon vélo est tombé en panne, et je l'ai fait réparer près de chez moi. Samedi, je me suis fait couper les cheveux. Mais la cuisine, je l'ai repeinte moi-même ! Et je laisse toujours mon fils choisir les couleurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-09-l3",
+      "title": "Painting, crafts and a quarter of weavers",
+      "canDo": "describe a picture or a handmade object and say how and by whom it was made",
+      "intro": "These are the words for describing a picture or an object made by hand, and for the silk weavers of Lyon.",
+      "words": [
+        { "x": "un dessin", "en": "a drawing" },
+        { "x": "une toile", "en": "a canvas, a painting" },
+        { "x": "un pinceau", "en": "a paintbrush" },
+        { "x": "la poterie", "en": "pottery" },
+        { "x": "la céramique", "en": "ceramics" },
+        { "x": "un chef-d'œuvre / des chefs-d'œuvre", "en": "a masterpiece" },
+        { "x": "encadrer", "en": "to frame" },
+        { "x": "un cadre", "en": "a frame, a setting" },
+        { "x": "le savoir-faire", "en": "know-how, skill" },
+        { "x": "fait main", "en": "handmade" },
+        { "x": "un métier à tisser", "en": "a loom" },
+        { "x": "tisser", "en": "to weave" },
+        { "x": "un tisserand / une tisserande", "en": "a weaver" },
+        { "x": "un canut / une canuse", "en": "a silk weaver of Lyon" },
+        { "x": "une devise", "en": "a motto" },
+        { "x": "se révolter", "en": "to rise up, to rebel" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Describing a picture" },
+        { "t": "list", "items": [
+          "<i>Ce tableau a été peint en 1920 par ...</i>: This picture was painted in 1920 by ...",
+          "<i>au premier plan</i>: in the foreground",
+          "<i>à l'arrière-plan</i>: in the background",
+          "<i>au centre, à gauche, à droite</i>: in the middle, on the left, on the right",
+          "<i>On voit une femme qui lit.</i>: You can see a woman reading.",
+          "<i>Les couleurs sont vives, sombres, claires.</i>: The colours are bright, dark, light."
+        ] },
+        { "t": "h", "text": "What it is made of" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["une table en bois", "a wooden table"],
+          ["une écharpe en soie", "a silk scarf"],
+          ["un bol en céramique", "a ceramic bowl"],
+          ["une peinture sur soie", "a painting on silk"],
+          ["fait main, fait à la main", "handmade"],
+          ["une boîte couverte de dessins", "a box covered in drawings"]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "Crafts" },
+        { "t": "list", "items": [
+          "<i>l'artisanat</i>: crafts; <i>un artisan, une artisane</i>: a craftsperson",
+          "<i>un atelier</i>: a workshop; <i>le savoir-faire</i>: know-how",
+          "<i>la poterie, la céramique</i>: pottery, ceramics",
+          "<i>tisser</i>: to weave, on <i>un métier à tisser</i>: a loom",
+          "<i>encadrer un dessin</i>: to frame a drawing; <i>un cadre</i>: a frame"
+        ] },
+        { "t": "h", "text": "The canuts of Lyon" },
+        { "t": "list", "items": [
+          "<i>Les canuts étaient des tisserands de soie de Lyon.</i>: The canuts were the silk weavers of Lyon.",
+          "<i>Ils avaient leurs propres métiers à tisser.</i>: They owned their looms.",
+          "<i>Ils travaillaient à la pièce pour les marchands.</i>: They worked by the piece for the merchants.",
+          "<i>La Croix-Rousse était alors une commune séparée, pleine d'ouvriers et d'artisans.</i>: The Croix-Rousse was then a separate town, full of workers and craftspeople.",
+          "<i>Ils se sont révoltés en 1831 et en 1834.</i>: They rose up in 1831 and in 1834.",
+          "<i>Leur devise était « Vivre en travaillant ou mourir en combattant ».</i>: Their motto was \"Live working or die fighting\"."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Au premier plan, on voit un pont ; à l'arrière-plan, la Citadelle.", "en": "In the foreground you can see a bridge; in the background, the Citadelle." },
+          { "x": "Ce bol a été fait à la main par une potière du Jura.", "en": "This bowl was made by hand by a potter from the Jura." },
+          { "x": "J'ai fait encadrer le dessin de ma fille.", "en": "I had my daughter's drawing framed." },
+          { "x": "Les couleurs de cette toile sont très sombres.", "en": "The colours of this painting are very dark." },
+          { "x": "Il faut des années pour apprendre ce savoir-faire.", "en": "It takes years to learn this skill." },
+          { "x": "Elle a couvert la table de vieux pinceaux.", "en": "She covered the table with old paintbrushes." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Un tableau peint de ma sœur</i> is wrong: <i>peint par ma sœur.</i><br><i>Des chef-d'œuvres</i> is wrong: <i>des chefs-d'œuvre.</i><br><i>Elle a couvri</i> is wrong: <i>Elle a couvert.</i>" }
+      ],
+      "rules": [
+        "au premier plan, à l'arrière-plan, au centre",
+        "Made of: en bois, en soie; on silk: sur soie; handmade: fait main, fait à la main",
+        "un chef-d'œuvre, des chefs-d'œuvre",
+        "couvrir: j'ai couvert; couvert de"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Where is the woman?", "x": "Au premier plan, on voit une femme qui lit.", "options": ["In the foreground", "In the background", "Outside the picture"], "answer": 0, "why": "Au premier plan = in the foreground." },
+            { "q": "What is true about the scarf?", "x": "C'est une écharpe en soie, faite main.", "options": ["It's silk and handmade.", "It's made by a machine.", "It's a painting of a scarf."], "answer": 0, "why": "En soie = silk; faite main = handmade." },
+            { "q": "How were the canuts paid?", "x": "Les canuts travaillaient à la pièce pour les marchands.", "options": ["By the piece", "By the month", "They weren't paid."], "answer": 0, "why": "À la pièce = by the piece." },
+            { "q": "What should be done with the drawing?", "x": "Ce dessin mérite un beau cadre.", "options": ["It should be framed.", "It should be sold.", "It should be thrown away."], "answer": 0, "why": "Un cadre = a frame." },
+            { "q": "What was on the box?", "x": "La boîte était couverte de dessins.", "options": ["Drawings", "Paint", "Dust"], "answer": 0, "why": "Couverte de dessins = covered in drawings." },
+            { "q": "The plural of un chef-d'œuvre:", "options": ["des chef-d'œuvres", "des chefs-d'œuvre", "des chefs-d'œuvres"], "answer": 1, "why": "Only chef takes the s: des chefs-d'œuvre." },
+            { "q": "Elle a ___ la table d'une nappe blanche.", "options": ["couvri", "couvert", "couverte"], "answer": 1, "why": "Couvrir goes like ouvrir: couvert." },
+            { "q": "You want to say the bowl was made by hand.", "options": ["Le bol est fait de main.", "Le bol est fait à la main.", "Le bol est fait par main."], "answer": 1, "why": "By hand: à la main, or fait main." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Pictures and crafts",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "Ce tableau a été peint ___ une artiste de Dole.", "x": "par", "en": "This picture was painted by an artist from Dole.", "why": "An action: par." },
+            { "q": "Au premier ___, il y a un pont.", "x": "plan", "en": "In the foreground there's a bridge.", "why": "Au premier plan = in the foreground." },
+            { "q": "C'est une tasse ___ céramique.", "x": "en", "en": "It's a ceramic cup.", "why": "Made of: en." },
+            { "q": "Les canuts ___ la soie pour les marchands. (tisser)", "x": "tissaient", "en": "The canuts wove silk for the merchants.", "why": "A habit in the past: the imperfect." },
+            { "q": "J'ai fait ___ le dessin de ma fille.", "x": "encadrer", "en": "I had my daughter's drawing framed.", "why": "Faire encadrer = to have framed." },
+            { "q": "La neige ___ les toits ce matin. (couvrir)", "x": "couvre", "en": "Snow is covering the roofs this morning.", "why": "Couvrir: il couvre, like ouvrir." },
+            { "q": "Ce potier a un vrai ___ : tout est parfait.", "x": "savoir-faire", "en": "This potter has real skill: everything is perfect.", "why": "Le savoir-faire = know-how, skill." },
+            { "q": "Nous ___ les chaises autour de la table. (placer)", "x": "plaçons", "en": "We're putting the chairs round the table.", "why": "Placer: nous plaçons, with ç before o." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "This picture was painted by a woman from Lyon.", "x": "Ce tableau a été peint par une femme de Lyon.", "alts": ["Cette toile a été peinte par une femme de Lyon.", "Cette peinture a été peinte par une femme de Lyon."], "why": "The passive with par." },
+            { "en": "In the background you can see the river.", "x": "À l'arrière-plan, on voit la rivière.", "alts": ["À l'arrière-plan, on voit le fleuve.", "À l'arrière-plan, on peut voir la rivière.", "On voit la rivière à l'arrière-plan.", "À l'arrière-plan, on peut voir le fleuve."], "why": "À l'arrière-plan = in the background." },
+            { "en": "It's a handmade bowl.", "x": "C'est un bol fait main.", "alts": ["C'est un bol fait à la main."], "why": "Fait main or fait à la main." },
+            { "en": "The canuts were silk weavers.", "x": "Les canuts étaient des tisserands de soie.", "why": "A description in the past: the imperfect." },
+            { "en": "I'd like to have this drawing framed.", "x": "J'aimerais faire encadrer ce dessin.", "alts": ["Je voudrais faire encadrer ce dessin."], "why": "Faire encadrer = to have framed." },
+            { "en": "The colours are very bright.", "x": "Les couleurs sont très vives.", "why": "Vif, vive: bright." },
+            { "en": "The box is covered in drawings.", "x": "La boîte est couverte de dessins.", "why": "A state: couvert de." },
+            { "en": "She covered the walls with paintings.", "x": "Elle a couvert les murs de tableaux.", "alts": ["Elle a couvert les murs de toiles.", "Elle a couvert les murs de peintures."], "why": "Couvrir de; the perfect is couvert." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "un pinceau", "en": "a paintbrush" },
+            { "x": "une toile", "en": "a canvas" },
+            { "x": "un cadre", "en": "a frame" },
+            { "x": "un métier à tisser", "en": "a loom" },
+            { "x": "le savoir-faire", "en": "know-how" },
+            { "x": "la poterie", "en": "pottery" },
+            { "x": "une devise", "en": "a motto" },
+            { "x": "un chef-d'œuvre", "en": "a masterpiece" }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line. These points come from earlier units.",
+          "items": [
+            { "bad": "C'est la librairie que je t'ai parlé.", "x": "C'est la librairie dont je t'ai parlé.", "en": "It's the bookshop I told you about.", "why": "Parler de: dont." },
+            { "bad": "Le roman dont je lis est très long.", "x": "Le roman que je lis est très long.", "en": "The novel I'm reading is very long.", "why": "Lire le roman: the object, so que." },
+            { "bad": "Ce que me gêne, c'est le bruit.", "x": "Ce qui me gêne, c'est le bruit.", "en": "What bothers me is the noise.", "why": "The subject of gêne: ce qui." },
+            { "bad": "Je ne sais pas ce qu'est arrivé.", "x": "Je ne sais pas ce qui est arrivé.", "en": "I don't know what happened.", "why": "The subject of est arrivé: ce qui." },
+            { "bad": "Mes sœurs sont parti hier soir.", "x": "Mes sœurs sont parties hier soir.", "en": "My sisters left last night.", "why": "With être, the participle agrees: parties." },
+            { "bad": "Quand nous sommes arrivés, la porte était déjà fermé.", "x": "Quand nous sommes arrivés, la porte était déjà fermée.", "alts": ["Quand nous sommes arrivées, la porte était déjà fermée."], "en": "When we arrived, the door was already shut.", "why": "La porte, feminine: fermée." },
+            { "bad": "Ma sœur s'était levé à cinq heures.", "x": "Ma sœur s'était levée à cinq heures.", "en": "My sister had got up at five.", "why": "Reflexive verbs take être and agree: levée." },
+            { "bad": "Ces photos ? Je les ai trouvé dans une boîte.", "x": "Ces photos ? Je les ai trouvées dans une boîte.", "alts": ["Ces photos? Je les ai trouvées dans une boîte."], "en": "These photos? I found them in a box.", "why": "Les = les photos, before avoir: trouvées." },
+            { "bad": "La lettre ? Je l'ai mis sur ton bureau.", "x": "La lettre ? Je l'ai mise sur ton bureau.", "alts": ["La lettre? Je l'ai mise sur ton bureau."], "en": "The letter? I put it on your desk.", "why": "L' = la lettre, before avoir: mise." },
+            { "bad": "Le mois dernier, elle a annoncé qu'elle partira la semaine suivante.", "x": "Le mois dernier, elle a annoncé qu'elle partirait la semaine suivante.", "en": "Last month she announced that she would leave the following week.", "why": "Reported in the past: the future becomes the conditional." },
+            { "bad": "Il était fatigué : il a travaillé toute la nuit la veille.", "x": "Il était fatigué : il avait travaillé toute la nuit la veille.", "en": "He was tired: he had worked all night the day before.", "why": "Before he was tired: the pluperfect." },
+            { "bad": "Je n'ai pas lui téléphoné.", "x": "Je ne lui ai pas téléphoné.", "en": "I didn't phone him.", "why": "The pronoun goes before the helper." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe a picture, a photo or a handmade object you like: what it is, who made it and when, what you see, and what it is made of.",
+              "checks": [
+                { "label": "At least four sentences", "type": "minSentences", "n": 4 },
+                { "label": "The passive: a été fait, a été peint", "type": "regex", "pattern": "(?<!\\p{L})été\\s+\\p{L}+", "flags": "iu" },
+                { "label": "Where or what: au premier plan, à l'arrière-plan, en bois ...", "type": "regex", "pattern": "premier plan|arri[èe]re-plan|au centre|[àa] gauche|[àa] droite|(?<!\\p{L})en (?:bois|soie|c[ée]ramique|pierre|laine|verre|m[ée]tal|cuir|coton|terre)", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Dans ma chambre, il y a un petit tableau qui a été peint par mon grand-père en 1975. Au premier plan, on voit une barque sur un lac. À l'arrière-plan, il y a des montagnes couvertes de neige. Les couleurs sont claires et un peu tristes. Je l'ai fait encadrer l'année dernière."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-09-story",
+      "title": "La colline des canuts",
+      "band": "B1",
+      "recap": "Henri Brun remembers the novel and has asked to see Nina in Lyon. After the first evening of the reading club, Bruno asked the novel's title, then left without his scarf.",
+      "cast": [
+        ["Nina", "from Leeds, works in Claire's bookshop"],
+        ["Karim", "a history teacher, Nina's friend"],
+        ["Sophie", "Sophie Brun, who runs a small press in Lyon"],
+        ["Henri", "Henri Brun, 86, Sophie's father, a retired publisher"],
+        ["Mado, Saïd, Luc", "the people of the novel « L'Été des montres »"]
+      ],
+      "paras": [
+        [
+          { "x": "Le samedi avant Noël, Nina et Karim ont pris le train pour Lyon.", "en": "On the Saturday before Christmas, Nina and Karim took the train to Lyon." },
+          { "x": "Sophie Brun les attendait à la gare de la Part-Dieu, dans une petite voiture pleine de livres.", "en": "Sophie Brun was waiting for them at the Part-Dieu station, in a little car full of books." },
+          { "x": "Excusez le désordre ! Ce sont les livres d'un salon. Poussez-les, ils ne mordent pas.", "en": "Sorry about the mess! They're books from a book fair. Push them aside, they don't bite.", "s": "Sophie" },
+          { "x": "Elle les a emmenés en haut de la Croix-Rousse, et pendant le trajet, Karim n'a pas pu s'empêcher d'expliquer l'histoire de la colline.", "en": "She took them up to the top of the Croix-Rousse, and on the way Karim couldn't help explaining the history of the hill." },
+          { "x": "Autrefois, la Croix-Rousse était une commune séparée, pleine d'ouvriers et d'artisans.", "en": "In the old days the Croix-Rousse was a separate town, full of workers and craftspeople.", "s": "Karim" },
+          { "x": "Les canuts y tissaient la soie à la pièce pour les marchands, et ils se sont révoltés deux fois, en 1831 et en 1834.", "en": "The canuts wove silk there by the piece for the merchants, and they rose up twice, in 1831 and in 1834.", "s": "Karim" },
+          { "x": "Sophie a ri.", "en": "Sophie laughed." },
+          { "x": "Mon père va vous adorer.", "en": "My father is going to love you.", "s": "Sophie" }
+        ],
+        [
+          { "x": "Henri Brun habitait au dernier étage d'un vieil immeuble aux fenêtres très hautes.", "en": "Henri Brun lived on the top floor of an old building with very tall windows." },
+          { "x": "Il était petit, droit, très poli, et il choisissait chaque mot.", "en": "He was small, upright, very polite, and he chose every word." },
+          { "x": "Son bureau était couvert de livres du sol au plafond.", "en": "His study was covered in books from floor to ceiling." },
+          { "x": "Il avait fait construire des étagères jusqu'en haut des murs, et chaque lettre qu'il avait reçue depuis cinquante ans était rangée dans une boîte, par année.", "en": "He had had shelves built right up to the top of the walls, and every letter he had received in fifty years was kept in a box, by year." },
+          { "x": "Sur la table, il y avait une vieille machine à écrire.", "en": "On the table there was an old typewriter." },
+          { "x": "Je l'ai fait réparer l'année dernière. On ne sait jamais.", "en": "I had it repaired last year. You never know.", "s": "Henri" },
+          { "x": "Il écrit encore toutes ses lettres avec elle.", "en": "He still writes all his letters on it.", "s": "Sophie" }
+        ],
+        [
+          { "x": "À côté de la machine, il y avait un dossier gris.", "en": "Beside the typewriter there was a grey folder." },
+          { "x": "Ce manuscrit m'a été envoyé par la poste au printemps 1981.", "en": "This manuscript was sent to me by post in the spring of 1981.", "s": "Henri" },
+          { "x": "Il n'y avait pas de nom : seulement une initiale et une boîte postale à Besançon.", "en": "There was no name: only an initial and a post office box in Besançon.", "s": "Henri" },
+          { "x": "J'ai répondu que je le publierais si elle m'envoyait la fin. Elle m'a répondu une seule fois, une ligne, et puis plus rien.", "en": "I replied that I would publish it if she sent me the end. She answered once, one line, and then nothing more.", "s": "Henri" },
+          { "x": "Vous l'avez rencontrée ?", "en": "Did you meet her?", "s": "Nina" },
+          { "x": "Une fois. À Arles, en juillet 1981, pendant le festival de la photographie. C'est elle qui avait demandé à me voir là-bas.", "en": "Once. In Arles, in July 1981, during the photography festival. It was she who had asked to see me there.", "s": "Henri" }
+        ],
+        [
+          { "x": "Nina a sorti de son sac une page du roman, et elle l'a lue à voix haute.", "en": "Nina took a page of the novel out of her bag, and read it aloud." },
+          { "x": "« Cette nuit-là, l'usine de Palente était silencieuse.", "en": "\"That night the factory at Palente was silent.", "s": "Annie" },
+          { "x": "Mado et Saïd descendirent l'escalier noir avec les cartons de montres ; Luc tenait la porte.", "en": "Mado and Saïd went down the dark staircase with the boxes of watches; Luc held the door.", "s": "Annie" },
+          { "x": "Personne ne parlait.", "en": "Nobody spoke.", "s": "Annie" },
+          { "x": "Ils firent vingt voyages, peut-être trente : Mado ne comptait plus, et ses bras lui faisaient mal.", "en": "They made twenty trips, perhaps thirty: Mado had stopped counting, and her arms hurt.", "s": "Annie" },
+          { "x": "Elle pensait à sa mère, qui croyait qu'elle dormait chez une amie.", "en": "She thought of her mother, who believed she was sleeping at a friend's.", "s": "Annie" },
+          { "x": "Quand le dernier carton fut caché, le jour se levait déjà.", "en": "When the last box was hidden, day was already breaking.", "s": "Annie" },
+          { "x": "Saïd s'assit sur une marche et commença à chanter, très doucement.", "en": "Saïd sat down on a step and began to sing, very softly.", "s": "Annie" },
+          { "x": "Luc lui dit de se taire, et Saïd se tut.", "en": "Luc told him to be quiet, and Saïd fell silent.", "s": "Annie" },
+          { "x": "Puis ils se regardèrent tous les trois, et ils rirent comme des enfants. »", "en": "Then the three of them looked at each other, and they laughed like children.\"", "s": "Annie" }
+        ],
+        [
+          { "x": "Henri avait écouté les yeux fermés.", "en": "Henri had listened with his eyes shut." },
+          { "x": "Monsieur Brun, qui a écrit ce livre ?", "en": "Monsieur Brun, who wrote this book?", "s": "Nina" },
+          { "x": "Il l'a regardée longtemps.", "en": "He looked at her for a long time." },
+          { "x": "Non. Je lui ai promis. On ne saura rien par moi.", "en": "No. I promised her. Nobody will learn anything from me.", "s": "Henri" },
+          { "x": "Mais à la porte, il a donné une enveloppe à Nina.", "en": "But at the door he gave Nina an envelope." },
+          { "x": "Dedans, il y avait une photo : une jeune femme aux cheveux courts, assise sur une marche au soleil, un cahier sur les genoux.", "en": "Inside there was a photo: a young woman with short hair, sitting on a step in the sun, a notebook on her knees." },
+          { "x": "Au dos, de son écriture précise, Henri avait écrit : « Arles, juillet 1981 ».", "en": "On the back, in his precise hand, Henri had written: \"Arles, juillet 1981\"." }
+        ]
+      ],
+      "gloss": [
+        { "x": "un salon (du livre)", "en": "a book fair" },
+        { "x": "mordre", "en": "to bite" },
+        { "x": "emmener", "en": "to take (someone somewhere)" },
+        { "x": "ne pas pouvoir s'empêcher de", "en": "can't help (doing)" },
+        { "x": "une commune", "en": "a town, a municipality" },
+        { "x": "à la pièce", "en": "by the piece" },
+        { "x": "droit / droite", "en": "upright, straight" },
+        { "x": "jusqu'en haut de", "en": "right up to the top of" },
+        { "x": "une boîte postale", "en": "a post office box" },
+        { "x": "une initiale", "en": "an initial" },
+        { "x": "à voix haute", "en": "aloud" },
+        { "x": "descendirent", "en": "went down (descendre, past historic)" },
+        { "x": "firent", "en": "made (faire, past historic)" },
+        { "x": "fut caché", "en": "was hidden (être caché, past historic)" },
+        { "x": "le jour se levait", "en": "day was breaking" },
+        { "x": "s'assit", "en": "sat down (s'asseoir, past historic)" },
+        { "x": "commença", "en": "began (commencer, past historic)" },
+        { "x": "dit", "en": "said, told (dire, past historic)" },
+        { "x": "se tut", "en": "fell silent (se taire, past historic)" },
+        { "x": "se regardèrent", "en": "looked at each other (se regarder, past historic)" },
+        { "x": "rirent", "en": "laughed (rire, past historic)" },
+        { "x": "une écriture", "en": "handwriting" }
+      ],
+      "questions": [
+        { "q": "Who met Nina and Karim at the station?", "options": ["Henri", "Sophie", "Nobody"], "answer": 1 },
+        { "q": "Why was Sophie's car full of books?", "options": ["They were for Claire's bookshop.", "They were from a book fair.", "She was moving house."], "answer": 1 },
+        { "q": "What did Karim talk about on the way?", "options": ["The history of the hill and its silk weavers", "How to get to Arles", "The story of LIP"], "answer": 0 },
+        { "q": "How does Henri keep his letters?", "options": ["In boxes, by year", "In a drawer, by name", "He doesn't keep them."], "answer": 0 },
+        { "q": "What was on the manuscript when it came in 1981?", "options": ["A full name and an address", "Only an initial and a post office box", "Nothing at all"], "answer": 1 },
+        { "q": "How many times did the author answer Henri's letter?", "options": ["Never", "Once", "Every year"], "answer": 1 },
+        { "q": "What happens on the page Nina reads?", "options": ["Mado, Saïd and Luc hide the watches at night.", "Luc leaves the factory for good.", "Mado meets Saïd for the first time."], "answer": 0 },
+        { "q": "What did Henri refuse to give Nina? Answer in French.", "accept": ["le nom", "le nom de l'auteur", "le nom de l'autrice", "son nom", "le nom de la femme", "Il a refusé de donner le nom.", "le nom de l'écrivain", "le nom de l'écrivaine"] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-09-t1",
+      "title": "Visiter la Croix-Rousse",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Bienvenue sur la colline de la Croix-Rousse, au-dessus du centre de Lyon !", "en": "Welcome to the hill of the Croix-Rousse, above the centre of Lyon!" },
+          { "x": "Autrefois, la Croix-Rousse était une commune séparée, pleine d'ouvriers et d'artisans.", "en": "In the old days the Croix-Rousse was a separate town, full of workers and craftspeople." }
+        ],
+        [
+          { "x": "Le quartier des canuts", "en": "The canuts' quarter" },
+          { "x": "Les canuts étaient des tisserands de soie. Ils avaient leurs propres métiers à tisser, et ils travaillaient à la pièce pour les marchands.", "en": "The canuts were silk weavers. They owned their looms, and they worked by the piece for the merchants." },
+          { "x": "Ils se sont révoltés deux fois : du 21 novembre au 3 décembre 1831, puis du 9 au 15 avril 1834.", "en": "They rose up twice: from 21 November to 3 December 1831, then from 9 to 15 April 1834." },
+          { "x": "Leur devise était : « Vivre en travaillant ou mourir en combattant ».", "en": "Their motto was: \"Live working or die fighting\"." }
+        ],
+        [
+          { "x": "La colline aujourd'hui", "en": "The hill today" },
+          { "x": "Aujourd'hui, on vient à la Croix-Rousse pour se promener dans ses rues en pente, pour regarder la ville d'en haut et pour faire son marché.", "en": "Today people come to the Croix-Rousse to walk in its sloping streets, to look at the city from above and to do their shopping at the market." },
+          { "x": "Vous y trouverez aussi de petits ateliers d'artisans. Si la porte est ouverte, entrez et dites bonjour : on vous laissera souvent regarder le travail.", "en": "You'll also find small craftspeople's workshops there. If the door is open, go in and say hello: they'll often let you watch the work." },
+          { "x": "Mais demandez toujours la permission avant de prendre des photos dans un atelier.", "en": "But always ask permission before taking photos in a workshop." }
+        ],
+        [
+          { "x": "Visites à pied", "en": "Walking tours" },
+          { "x": "Une visite guidée « Sur les pas des canuts » est proposée le samedi à 14 h, au départ de la place de la Croix-Rousse (horaire donné à titre d'exemple).", "en": "A guided tour, \"In the footsteps of the canuts\", is offered on Saturdays at 2 pm, starting from the place de la Croix-Rousse (time given as an example)." },
+          { "x": "Les groupes sont limités à vingt personnes, et la réservation est conseillée.", "en": "Groups are limited to twenty people, and booking is advised." }
+        ],
+        [
+          { "x": "Comment venir ?", "en": "How to get there" },
+          { "x": "Depuis le centre, on monte à pied par les escaliers, ou en métro.", "en": "From the centre you go up on foot by the steps, or by metro." },
+          { "x": "Prévoyez de bonnes chaussures : ça monte !", "en": "Wear good shoes: it's uphill!" }
+        ]
+      ],
+      "gloss": [
+        { "x": "au-dessus de", "en": "above" },
+        { "x": "une commune", "en": "a town, a municipality" },
+        { "x": "à la pièce", "en": "by the piece" },
+        { "x": "vivre en travaillant ou mourir en combattant", "en": "live working or die fighting" },
+        { "x": "en pente", "en": "sloping" },
+        { "x": "d'en haut", "en": "from above" },
+        { "x": "faire son marché", "en": "to do one's shopping at the market" },
+        { "x": "sur les pas de", "en": "in the footsteps of" },
+        { "x": "au départ de", "en": "starting from" },
+        { "x": "à titre d'exemple", "en": "as an example" },
+        { "x": "prévoir", "en": "to plan, to bring" },
+        { "x": "ça monte", "en": "it's uphill" }
+      ],
+      "questions": [
+        { "q": "What was the Croix-Rousse in the old days?", "options": ["A separate town, full of workers and craftspeople", "The centre of Lyon", "A market for silk merchants"], "answer": 0 },
+        { "q": "Who did the canuts work for?", "options": ["For the town hall", "For the merchants", "For themselves only"], "answer": 1 },
+        { "q": "How many times did they rise up?", "options": ["Once", "Twice", "Three times"], "answer": 1 },
+        { "q": "What does the brochure ask you to do in a workshop?", "options": ["Buy something", "Ask before taking photos", "Book in advance"], "answer": 1 },
+        { "q": "What is said about the guided tour?", "options": ["It's free.", "Booking is advised.", "It's only in summer."], "answer": 1 },
+        { "q": "Why do you need good shoes?", "options": ["The streets are wet.", "The tour is very long.", "It's uphill."], "answer": 2 },
+        { "q": "What was the canuts' motto? Answer in French.", "accept": ["Vivre en travaillant ou mourir en combattant", "« Vivre en travaillant ou mourir en combattant »", "Vivre en travaillant ou mourir en combattant.", "vivre en travaillant ou mourir en combattant"] }
+      ]
+    },
+    {
+      "id": "b1-09-t2",
+      "title": "Il répare ce que les autres jettent",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Dans son petit atelier du quartier Battant, Roger Bailly, 67 ans, répare tout ce qui ne fonctionne plus : des pendules, des lampes, des radios, et même des machines à coudre.", "en": "In his little workshop in the Battant quarter, Roger Bailly, 67, repairs everything that no longer works: clocks, lamps, radios, and even sewing machines." },
+          { "x": "« Ici, rien n'est jeté, dit-il. Tout peut être réparé, ou presque. »", "en": "\"Here nothing is thrown away,\" he says. \"Everything can be repaired, or nearly.\"" }
+        ],
+        [
+          { "x": "Électricien pendant quarante ans, il a ouvert l'atelier quand il a pris sa retraite.", "en": "An electrician for forty years, he opened the workshop when he retired." },
+          { "x": "Ses clients viennent de toute la région. Une dame de Dole lui a fait réparer la radio de son père, qui ne marchait plus depuis 1980.", "en": "His customers come from all over the region. A lady from Dole had him repair her father's radio, which hadn't worked since 1980." },
+          { "x": "Un étudiant lui a apporté une lampe trouvée dans la rue : elle a été réparée en une heure, et elle est maintenant sur son bureau.", "en": "A student brought him a lamp he had found in the street: it was repaired in an hour, and now it's on his desk." }
+        ],
+        [
+          { "x": "Comment se passe une réparation ? D'abord, Roger écoute.", "en": "How does a repair go? First, Roger listens." },
+          { "x": "« Ce dont j'ai besoin, c'est de l'histoire de l'objet : quand il a été acheté, ce qui s'est passé, depuis quand il ne fonctionne plus. »", "en": "\"What I need is the object's story: when it was bought, what happened, how long it hasn't been working.\"" },
+          { "x": "Ensuite, il ouvre, il nettoie, il cherche. Souvent, une petite pièce est cassée.", "en": "Then he opens it, cleans it, looks. Often a small part is broken." },
+          { "x": "S'il ne la trouve pas, il la fait fabriquer par un ami, un ancien horloger de Morteau.", "en": "If he can't find it, he has it made by a friend, a former watchmaker from Morteau." },
+          { "x": "Il fait toujours un devis avant de commencer, et il ne prend rien si la réparation est impossible.", "en": "He always gives a quote before he starts, and he charges nothing if the repair is impossible." }
+        ],
+        [
+          { "x": "Ce qu'il ne peut plus réparer ? Les appareils modernes.", "en": "What can't he repair any more? Modern appliances." },
+          { "x": "« Tout est collé, rien ne s'ouvre. On les a construits pour être jetés. »", "en": "\"Everything is glued, nothing opens. They were built to be thrown away.\"" },
+          { "x": "Ce qu'il aime le plus, c'est le moment où un objet recommence à fonctionner : « Les gens sourient comme des enfants. »", "en": "What he likes most is the moment when an object starts working again: \"People smile like children.\"" }
+        ],
+        [
+          { "x": "Roger voudrait maintenant transmettre son savoir-faire. Il cherche un apprenti ou une apprentie, patient et curieux.", "en": "Roger would now like to pass on his skills. He's looking for an apprentice, patient and curious." },
+          { "x": "Avis aux amateurs !", "en": "Anyone interested, take note!" }
+        ]
+      ],
+      "gloss": [
+        { "x": "une pendule", "en": "a clock" },
+        { "x": "une machine à coudre", "en": "a sewing machine" },
+        { "x": "presque", "en": "nearly" },
+        { "x": "un électricien", "en": "an electrician" },
+        { "x": "une pièce", "en": "a part (of a machine)" },
+        { "x": "fabriquer", "en": "to make" },
+        { "x": "collé / collée", "en": "glued" },
+        { "x": "transmettre", "en": "to pass on" },
+        { "x": "Avis aux amateurs !", "en": "Anyone interested, take note!" }
+      ],
+      "questions": [
+        { "q": "What does Roger repair?", "options": ["Only clocks", "Clocks, lamps, radios and sewing machines", "Cars and bikes"], "answer": 1 },
+        { "q": "What did Roger do before?", "options": ["He was a watchmaker.", "He was an electrician.", "He was a teacher."], "answer": 1 },
+        { "q": "What did the lady from Dole have repaired?", "options": ["Her father's radio", "A lamp from the street", "Her sewing machine"], "answer": 0 },
+        { "q": "What does Roger need first?", "options": ["The money", "The story of the object", "A quote"], "answer": 1 },
+        { "q": "Who makes the parts he can't find?", "options": ["Roger himself", "A shop in Lyon", "A friend from Morteau"], "answer": 2 },
+        { "q": "Why can't he repair modern appliances?", "options": ["They are glued and don't open.", "Nobody brings them.", "The parts are too expensive."], "answer": 0 },
+        { "q": "What is Roger looking for? Answer in French.", "accept": ["un apprenti", "une apprentie", "un apprenti ou une apprentie", "Il cherche un apprenti.", "Il cherche un apprenti ou une apprentie.", "un apprenti patient et curieux"] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-09-h1",
+      "title": "Un atelier dans un garage",
+      "band": "B1",
+      "kind": "interview",
+      "speakersNote": "Julien Roy interviews Élodie Perret, a young potter, on the local radio.",
+      "paras": [
+        [
+          { "x": "Bonjour, Élodie Perret. Vous êtes potière, et vous avez ouvert votre atelier en septembre, dans un ancien garage de Battant. Merci d'être venue.", "en": "Hello, Élodie Perret. You're a potter, and you opened your workshop in September, in an old garage in Battant. Thank you for coming.", "s": "Julien" },
+          { "x": "Merci à vous. Oui, c'était un garage, construit dans les années trente. Quand je l'ai acheté, il était en très mauvais état.", "en": "Thank you. Yes, it was a garage, built in the thirties. When I bought it, it was in very bad condition.", "s": "Élodie" },
+          { "x": "Vous avez tout fait vous-même ?", "en": "Did you do everything yourself?", "s": "Julien" },
+          { "x": "Ah non ! Le toit a été refait par une entreprise, parce que moi, les échelles, je n'aime pas trop.", "en": "Oh no! The roof was redone by a firm, because me and ladders, I'm not keen.", "s": "Élodie" },
+          { "x": "Mais les murs, je les ai repeints moi-même, avec deux amies. Ça nous a pris tout l'été.", "en": "But the walls I repainted myself, with two friends. It took us the whole summer.", "s": "Élodie" },
+          { "x": "Et au fond, j'ai fait installer un grand four. C'est un électricien qui l'a installé, en deux jours.", "en": "And at the back I had a big kiln put in. An electrician installed it, in two days.", "s": "Élodie" }
+        ],
+        [
+          { "x": "Qu'est-ce que vous fabriquez ?", "en": "What do you make?", "s": "Julien" },
+          { "x": "Des bols, des tasses, des assiettes, des vases. Tout est fait à la main, sur le tour, et chaque pièce est unique.", "en": "Bowls, cups, plates, vases. Everything is made by hand, on the wheel, and every piece is unique.", "s": "Élodie" },
+          { "x": "Les couleurs, c'est ma sœur qui les choisit. Elle est peintre, et elle a l'œil, plus que moi.", "en": "The colours are chosen by my sister. She's a painter, and she has a better eye than me.", "s": "Élodie" },
+          { "x": "Et vos clients, qu'est-ce qu'ils vous demandent ?", "en": "And your customers, what do they ask you for?", "s": "Julien" },
+          { "x": "Beaucoup de gens me demandent de la vaisselle pour un mariage. Et de plus en plus de restaurants me font faire leurs assiettes.", "en": "A lot of people ask me for dishes for a wedding. And more and more restaurants have me make their plates.", "s": "Élodie" },
+          { "x": "Un chef de Besançon m'en a commandé deux cents.", "en": "A chef in Besançon ordered two hundred from me.", "s": "Élodie" },
+          { "x": "Deux cents assiettes, à la main ?", "en": "Two hundred plates, by hand?", "s": "Julien" },
+          { "x": "Eh oui. Je les fais une par une, et je les laisse sécher une semaine avant de les cuire. Il va attendre jusqu'en mars !", "en": "Yes indeed. I make them one by one, and I leave them to dry for a week before I fire them. He'll be waiting till March!", "s": "Élodie" }
+        ],
+        [
+          { "x": "Est-ce qu'on peut venir vous voir travailler ?", "en": "Can people come and watch you work?", "s": "Julien" },
+          { "x": "Oui, le samedi matin, l'atelier est ouvert à tout le monde.", "en": "Yes, on Saturday mornings the workshop is open to everyone.", "s": "Élodie" },
+          { "x": "Je laisse les enfants toucher la terre, et ils repartent les mains toutes grises. Les parents sont moins contents !", "en": "I let the children touch the clay, and they go home with their hands all grey. The parents are less pleased!", "s": "Élodie" }
+        ]
+      ],
+      "gloss": [
+        { "x": "un potier / une potière", "en": "a potter" },
+        { "x": "en mauvais état", "en": "in bad condition" },
+        { "x": "refaire", "en": "to redo" },
+        { "x": "un four", "en": "here, a kiln" },
+        { "x": "le tour", "en": "the potter's wheel" },
+        { "x": "avoir l'œil", "en": "to have a good eye" },
+        { "x": "la vaisselle", "en": "dishes, crockery" },
+        { "x": "commander", "en": "to order" },
+        { "x": "sécher", "en": "to dry" },
+        { "x": "cuire", "en": "to fire (pottery), to bake" },
+        { "x": "la terre", "en": "clay, earth" }
+      ],
+      "questions": [
+        { "q": "What was the building before?", "options": ["A garage", "A bakery", "A school"], "answer": 0 },
+        { "q": "Who redid the roof?", "options": ["Élodie", "A firm", "Her sister"], "answer": 1 },
+        { "q": "Why didn't Élodie do the roof herself?", "options": ["She doesn't like ladders.", "She had no time.", "It was too expensive."], "answer": 0 },
+        { "q": "Who repainted the walls?", "options": ["Élodie and two friends", "A painter", "The person who sold her the garage"], "answer": 0 },
+        { "q": "Who put in the kiln?", "options": ["Élodie", "An electrician", "The chef"], "answer": 1 },
+        { "q": "Who chooses the colours?", "options": ["Élodie", "Her sister", "The customers"], "answer": 1 },
+        { "q": "What did a chef order?", "options": ["Two hundred plates", "Twenty bowls", "Dishes for a wedding"], "answer": 0 },
+        { "q": "What does Élodie do before firing the plates?", "options": ["She leaves them to dry for a week.", "She paints them all white.", "She sends them to the chef."], "answer": 0 },
+        { "q": "When can visitors come to the workshop? Answer in French.", "accept": ["le samedi matin", "Le samedi matin.", "samedi matin", "tous les samedis matin", "le samedi", "L'atelier est ouvert le samedi matin."] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-09-d1",
+      "title": "The hill and the study",
+      "lines": [
+        { "x": "La Croix-Rousse était autrefois une commune séparée.", "en": "The Croix-Rousse was once a separate town." },
+        { "x": "Les canuts tissaient la soie pour les marchands.", "en": "The canuts wove silk for the merchants." },
+        { "x": "Ils se sont révoltés en 1831, puis en 1834.", "en": "They rose up in 1831, then in 1834." },
+        { "x": "Le bureau d'Henri est couvert de livres du sol au plafond.", "en": "Henri's study is covered in books from floor to ceiling." },
+        { "x": "Toutes ses lettres sont rangées par année dans des boîtes.", "en": "All his letters are kept in boxes, by year." },
+        { "x": "Le manuscrit lui avait été envoyé au printemps 1981.", "en": "The manuscript had been sent to him in the spring of 1981." },
+        { "x": "Il avait été écrit par une jeune femme sans nom.", "en": "It had been written by a young woman with no name." },
+        { "x": "Henri a fait construire des étagères jusqu'en haut des murs.", "en": "Henri had shelves built right up to the top of the walls." },
+        { "x": "Sa vieille machine à écrire, il l'a fait réparer l'année dernière.", "en": "His old typewriter he had repaired last year." },
+        { "x": "La photo a été prise à Arles, en juillet 1981.", "en": "The photo was taken in Arles, in July 1981." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-09-tr1",
+      "title": "Karim's message from the train",
+      "intro": "Karim writes to Claire on the train home. A silk weaver: un tisserand de soie. On the back: au dos.",
+      "lines": [
+        { "en": "We went up to the Croix-Rousse with Sophie.", "x": "Nous sommes montés à la Croix-Rousse avec Sophie.", "alts": ["On est montés à la Croix-Rousse avec Sophie.", "On est monté à la Croix-Rousse avec Sophie.", "Nous sommes allés à la Croix-Rousse avec Sophie.", "On est allés à la Croix-Rousse avec Sophie."] },
+        { "en": "In the old days the hill was full of silk weavers.", "x": "Autrefois, la colline était pleine de tisserands de soie.", "alts": ["Autrefois, la colline était pleine de canuts.", "Autrefois la colline était pleine de tisserands de soie.", "La colline était autrefois pleine de tisserands de soie."] },
+        { "en": "Henri has kept all his letters, sorted by year.", "x": "Henri a gardé toutes ses lettres, rangées par année.", "alts": ["Henri a gardé toutes ses lettres, classées par année.", "Henri a gardé toutes ses lettres, rangées par an."] },
+        { "en": "The manuscript was sent to him in 1981.", "x": "Le manuscrit lui a été envoyé en 1981.", "alts": ["On lui a envoyé le manuscrit en 1981.", "Le manuscrit lui avait été envoyé en 1981."] },
+        { "en": "He refused to give us the author's name.", "x": "Il a refusé de nous donner le nom de l'auteur.", "alts": ["Il a refusé de nous donner le nom de l'autrice.", "Il a refusé de nous dire le nom de l'auteur.", "Il a refusé de nous dire le nom de l'autrice."] },
+        { "en": "But he gave Nina a photo.", "x": "Mais il a donné une photo à Nina.", "alts": ["Mais il a donné à Nina une photo.", "Mais il a offert une photo à Nina."] },
+        { "en": "On the back he had written: Arles, July 1981.", "x": "Au dos, il avait écrit : « Arles, juillet 1981 ».", "alts": ["Au dos, il avait écrit : Arles, juillet 1981.", "Au dos, il avait écrit : Arles, juillet 1981", "Au dos, il avait écrit: Arles, juillet 1981.", "Derrière, il avait écrit : Arles, juillet 1981."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-09-b1",
+      "title": "An old house",
+      "sents": [
+        { "x": "Cette vieille maison a été construite en 1900.", "en": "This old house was built in 1900." },
+        { "x": "Elle a été achetée il y a trois ans par un jeune couple.", "en": "It was bought three years ago by a young couple." },
+        { "x": "L'année dernière, le toit a été réparé.", "en": "Last year the roof was repaired.", "alts": ["Le toit a été réparé l'année dernière."] },
+        { "x": "Les propriétaires ont fait repeindre tous les murs.", "en": "The owners had all the walls repainted." },
+        { "x": "Ils ont aussi fait faire une grande fenêtre dans la cuisine.", "en": "They also had a big window made in the kitchen." },
+        { "x": "Mais ils ont laissé la vieille porte en bois : elle est là depuis plus de cent ans.", "en": "But they left the old wooden door: it has been there for more than a hundred years." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-09-s1",
+      "title": "At the repair shop",
+      "brief": "Your grandmother's old lamp doesn't work any more. You take it to a repair shop. Say vous.",
+      "turns": [
+        {
+          "npc": "Bonjour ! Qu'est-ce qui vous amène ?",
+          "npcEn": "Hello! What brings you here?",
+          "intent": "Say hello: your grandmother's lamp doesn't work any more.",
+          "accept": ["Bonjour, monsieur. La lampe de ma grand-mère ne fonctionne plus.", "Bonjour ! J'ai une vieille lampe qui ne marche plus. C'était celle de ma grand-mère.", "Bonjour. Cette lampe était à ma grand-mère, et elle ne fonctionne plus."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])lampe(?![\\p{L}\\d])", "flags": "iu", "label": "say what: a lamp, une lampe" },
+            { "type": "regex", "pattern": "(?:ne|n['’])\\s*(?:fonctionne|marche|s['’]allume)\\s+(?:plus|pas)|en panne", "flags": "iu", "label": "it doesn't work any more: ne fonctionne plus" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Depuis quand est-ce qu'elle ne fonctionne plus ? Qu'est-ce qui s'est passé ?",
+          "npcEn": "Since when hasn't it worked? What happened?",
+          "intent": "Say since last week: the cat knocked it over.",
+          "accept": ["Depuis la semaine dernière. Le chat l'a fait tomber.", "Depuis une semaine : mon chat l'a fait tomber de la table.", "Elle ne marche plus depuis la semaine dernière, parce que le chat l'a fait tomber."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:depuis|semaine)(?![\\p{L}\\d])", "flags": "iu", "label": "since when: depuis la semaine dernière" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])chat(?![\\p{L}\\d])", "flags": "iu", "label": "who: the cat" },
+            { "type": "regex", "pattern": "tomb", "flags": "iu", "label": "what happened: le chat l'a fait tomber" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Je vois. Le fil est coupé, et le pied est un peu cassé.",
+          "npcEn": "I see. The wire is cut, and the base is a little broken.",
+          "intent": "Ask whether it can be repaired, and how much it would cost.",
+          "accept": ["Est-ce que vous pouvez la réparer ? Combien est-ce que ça coûterait ?", "Elle peut être réparée ? Et ça coûterait combien ?", "Vous pourriez la réparer ? Vous pouvez me faire un devis ?"],
+          "require": [
+            { "type": "regex", "pattern": "r[ée]par", "flags": "iu", "label": "can it be repaired" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:combien|prix|co[ûu]te|co[ûu]terait|devis|tarif)(?![\\p{L}\\d])", "flags": "iu", "label": "how much: combien, un devis" },
+            { "type": "question", "label": "ask a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Oui, je peux la réparer. Je vous fais un devis : soixante euros, avec le fil et le pied.",
+          "npcEn": "Yes, I can repair it. I'll give you a quote: sixty euros, with the wire and the base.",
+          "intent": "Ask whether it's worth having it repaired, or whether it's better to buy a new one.",
+          "accept": ["Ça vaut la peine de la faire réparer, ou il vaut mieux en acheter une neuve ?", "Est-ce que ça vaut le coup de la faire réparer ? Ou je devrais plutôt en acheter une nouvelle ?", "À votre avis, il vaudrait mieux la faire réparer ou en acheter une neuve ?"],
+          "require": [
+            { "type": "regex", "pattern": "vaut|vaudrait|la peine|le coup|mieux", "flags": "iu", "label": "is it worth it: ça vaut la peine" },
+            { "type": "regex", "pattern": "achet|neuve|nouvelle", "flags": "iu", "label": "or buy a new one" },
+            { "type": "question", "label": "ask a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Une lampe comme ça, on n'en fabrique plus. À votre place, je la ferais réparer.",
+          "npcEn": "Nobody makes lamps like that any more. If I were you, I'd have it repaired.",
+          "intent": "Say all right, you'll have it repaired, and ask when it will be ready.",
+          "accept": ["D'accord, je vais la faire réparer. Elle sera prête quand ?", "Alors, faites-la réparer, s'il vous plaît. Quand est-ce qu'elle sera prête ?", "Très bien, je la fais réparer. Quand est-ce que je peux revenir la chercher ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?:fai|fer|fais)\\p{L}*\\s+r[ée]parer|r[ée]parez|r[ée]parer", "flags": "iu", "label": "you'll have it repaired" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:quand|pr[êe]te|jour|date)(?![\\p{L}\\d])", "flags": "iu", "label": "ask when it will be ready" },
+            { "type": "question", "label": "ask a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Elle sera prête jeudi prochain. Vous pouvez me laisser votre numéro ?",
+          "npcEn": "It'll be ready next Thursday. Can you leave me your number?",
+          "intent": "Give your number (06 12 34 56 78), thank him and say goodbye.",
+          "accept": ["Bien sûr : 06 12 34 56 78. Merci beaucoup, au revoir !", "Oui, c'est le 06 12 34 56 78. Merci, et bonne journée !", "C'est le 06 12 34 56 78. Merci, monsieur, à jeudi !"],
+          "require": [
+            { "type": "regex", "pattern": "06|z[ée]ro six", "flags": "iu", "label": "your number" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "say thank you" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:au[^\\p{L}\\d]+revoir|bonne[^\\p{L}\\d]+(?:journ[eé]e|soir[eé]e)|[àa][^\\p{L}\\d]+jeudi)(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-09-k1",
+      "title": "Buildings, crafts and repairs",
+      "brief": "The DELF B1 guided interview: buildings, crafts and repairs. Say two or three sentences each time, and six to eight for the two minute talk.",
+      "prompts": [
+        {
+          "x": "Décrivez le bâtiment où vous habitez : quand est-ce qu'il a été construit, et en quoi est-il fait ?",
+          "en": "Describe the building you live in: when was it built, and what is it made of?",
+          "s": "Karim",
+          "hints": ["J'habite dans ...", "Il a été construit en ...", "Il est en brique, en pierre, en béton ..."],
+          "model": [
+            { "x": "J'habite dans une petite maison en brique, dans une rue calme.", "en": "I live in a small brick house, in a quiet street." },
+            { "x": "Elle a été construite dans les années trente.", "en": "It was built in the thirties." },
+            { "x": "Le toit a été refait il y a deux ans, mais les fenêtres sont encore d'origine.", "en": "The roof was redone two years ago, but the windows are still the original ones." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que vous avez fait réparer récemment ? Et qu'est-ce que vous avez réparé vous-même ?",
+          "en": "What have you had repaired recently? And what have you repaired yourself?",
+          "s": "Claire",
+          "hints": ["J'ai fait réparer ...", "Je l'ai réparé moi-même.", "Je l'ai porté chez ..."],
+          "model": [
+            { "x": "Le mois dernier, ma machine à laver est tombée en panne, et je l'ai fait réparer.", "en": "Last month my washing machine broke down, and I had it repaired." },
+            { "x": "Le réparateur a changé une pièce en dix minutes.", "en": "The repairman changed a part in ten minutes." },
+            { "x": "Mais mon vélo, je le répare toujours moi-même.", "en": "But my bike I always repair myself." }
+          ]
+        },
+        {
+          "x": "Parlez d'un bâtiment ou d'un monument que vous aimez dans votre ville : quand et par qui a-t-il été construit, et à quoi servait-il ? Parlez pendant deux minutes.",
+          "en": "Talk about a building or monument you like in your town: when and by whom was it built, and what was it used for? Speak for two minutes.",
+          "s": "Karim",
+          "hints": ["Le bâtiment que j'aime le plus, c'est ...", "Il a été construit en ... par ...", "Autrefois, il servait de ...", "Aujourd'hui, ..."],
+          "model": [
+            { "x": "Le bâtiment que j'aime le plus dans ma ville, c'est la vieille bibliothèque.", "en": "The building I like most in my town is the old library." },
+            { "x": "Elle a été construite en 1905, en pierre rouge.", "en": "It was built in 1905, of red stone." },
+            { "x": "Elle a été financée par un riche marchand de laine, qui voulait offrir des livres aux ouvriers.", "en": "It was paid for by a rich wool merchant, who wanted to give the workers books." },
+            { "x": "Autrefois, il y avait aussi des cours du soir au premier étage.", "en": "In the old days there were also evening classes on the first floor." },
+            { "x": "Le bâtiment a été rénové il y a dix ans, et on a fait construire un café dans la cour.", "en": "The building was renovated ten years ago, and a café was built in the courtyard." },
+            { "x": "Ce que j'aime, c'est la grande salle de lecture, avec son plafond en verre.", "en": "What I love is the big reading room, with its glass ceiling." },
+            { "x": "J'y vais tous les samedis matin pour lire le journal.", "en": "I go there every Saturday morning to read the paper." }
+          ]
+        },
+        {
+          "x": "Est-ce que vous pratiquez un artisanat ? Qu'est-ce que vous savez faire de vos mains ?",
+          "en": "Do you practise a craft? What can you make with your hands?",
+          "s": "Claire",
+          "hints": ["Je sais ...", "J'ai appris à ... avec ...", "Je fais ... à la main."],
+          "model": [
+            { "x": "Je sais tricoter : c'est ma grand-mère qui m'a appris.", "en": "I can knit: my grandmother taught me." },
+            { "x": "Je fais des écharpes à la main pour toute la famille.", "en": "I make scarves by hand for the whole family." },
+            { "x": "J'aimerais aussi apprendre la poterie, mais je n'ai pas de four !", "en": "I'd also like to learn pottery, but I haven't got a kiln!" }
+          ]
+        },
+        {
+          "x": "À votre avis, est-ce qu'il vaut mieux réparer ou acheter neuf ? Donnez des exemples.",
+          "en": "In your opinion, is it better to repair or to buy new? Give examples.",
+          "s": "Karim",
+          "hints": ["À mon avis, il vaut mieux ...", "Par exemple, ...", "Mais pour ..., ..."],
+          "model": [
+            { "x": "À mon avis, il vaut mieux réparer quand c'est possible.", "en": "In my opinion it's better to repair when you can." },
+            { "x": "Par exemple, j'ai fait réparer mes chaussures trois fois : elles ont dix ans.", "en": "For example, I've had my shoes repaired three times: they're ten years old." },
+            { "x": "Mais pour les téléphones, c'est difficile, parce que tout est collé.", "en": "But for phones it's hard, because everything is glued." }
+          ]
+        },
+        {
+          "x": "Est-ce que vous laisseriez un jeune réparer un objet précieux pour vous ? Pourquoi ?",
+          "en": "Would you let a young person repair something precious of yours? Why?",
+          "s": "Claire",
+          "hints": ["Oui, je le laisserais ...", "Non, je ne le laisserais pas ...", "Parce que ..."],
+          "model": [
+            { "x": "Oui, je le laisserais faire, mais je resterais à côté de lui !", "en": "Yes, I'd let them do it, but I'd stay beside them!" },
+            { "x": "Il faut bien apprendre un jour.", "en": "You have to learn one day." },
+            { "x": "Et les jeunes ont souvent de meilleurs yeux que les vieux.", "en": "And young people often have better eyes than old ones." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-09-w1",
+      "title": "An old building or a car park?",
+      "prompt": "Your town wants to knock down an old building to build a car park. Write an email to the local paper (vous) with your view: say what the building was used for, what could be done with it, and who should pay. 160 to 200 words.",
+      "minWords": 160,
+      "maxWords": 220,
+      "plan": ["A greeting, and the news: what the town wants to do.", "The building: when it was built, by whom, what it was used for (the passive).", "Your view, with one or two reasons.", "What could be done with it: on pourrait, il faudrait (the conditional).", "Who should pay, and who could do the work.", "A polite close."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "A greeting: Madame, Monsieur", "type": "regex", "pattern": "(?<!\\p{L})(?:madame|monsieur|bonjour)(?!\\p{L})", "flags": "iu" },
+        { "label": "The passive: a été construit", "type": "regex", "pattern": "(?<!\\p{L})(?:été|est|sont|sera|seront|serait|était|étaient)\\s+(?:\\p{L}+\\s+)?\\p{L}+(?:é|ée|és|ées|i|ie|is|ies|t|te|ts|tes|u|ue|us|ues)(?!\\p{L})", "flags": "iu" },
+        { "label": "The conditional: on pourrait, il faudrait", "type": "regex", "pattern": "(?:rais|rait|rions|riez|raient)(?!\\p{L})", "flags": "iu" },
+        { "label": "Who should pay: payer", "type": "regex", "pattern": "pa(?:y|i)", "flags": "i" },
+        { "label": "A polite close", "type": "regex", "pattern": "salutations|cordialement|sentiments|remercie", "flags": "i" }
+      ],
+      "model": "Madame, Monsieur, j'ai appris dans votre journal que la mairie voulait démolir l'ancienne halle du marché pour construire un parking. Je suis contre ce projet. Cette halle a été construite en 1880 par les habitants du quartier, et pendant cent ans, on y a vendu des fruits, des légumes et du fromage. Le toit en bois a été refait en 1990, et la façade est encore très belle. Bien sûr, le bâtiment est vide depuis dix ans, et il faudrait le rénover. Mais un parking, on peut le construire ailleurs, par exemple derrière la gare. À mon avis, on pourrait faire de la halle un marché couvert le samedi, une salle pour les associations et un petit café. Les jeunes du lycée professionnel pourraient faire une partie des travaux, avec leurs professeurs. Pour l'argent, la mairie devrait payer la moitié, et on pourrait demander l'autre moitié aux habitants et aux commerçants, qui en profiteraient. Une ville qui démolit ses vieux bâtiments perd sa mémoire. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
+    },
+    {
+      "id": "b1-09-w2",
+      "title": "An old building or a craftsperson",
+      "prompt": "Write an article for a local website about an old building or a craftsperson you know: when and how the building or the craft object is made, what has been done to it since, and what you have had done there yourself. 160 to 220 words.",
+      "minWords": 160,
+      "maxWords": 240,
+      "plan": ["Who or what: the name, the place.", "When and how it was built or how the work is done (the passive).", "What has been done since: repairs, changes.", "What you have had done there yourself (faire + infinitive).", "Why it matters to the town.", "A last sentence for readers: go and see."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "The passive", "type": "regex", "pattern": "(?<!\\p{L})(?:été|est|sont|sera|seront|était|étaient)\\s+(?:\\p{L}+\\s+)?\\p{L}+(?:é|ée|és|ées|i|ie|is|ies|t|te|ts|tes|u|ue|us|ues)(?!\\p{L})", "flags": "iu" },
+        { "label": "faire + infinitive: j'ai fait réparer", "type": "regex", "pattern": "(?<!\\p{L})(?:fais|fait|faire|ferai|faisons|faites|font|fera)\\s+(?:\\p{L}+\\s+)?\\p{L}+(?:er|ir|re)(?!\\p{L})", "flags": "iu" },
+        { "label": "A date or a time: en 1900, il y a ...", "type": "regex", "pattern": "(?<!\\d)(?:1[5-9]|20)\\d\\d(?!\\d)|il y a|depuis|ann[ée]es", "flags": "i" }
+      ],
+      "model": "Dans ma rue, il y a une petite cordonnerie que tout le monde connaît : celle de Monsieur Ferreira. La boutique a été ouverte en 1962 par son père, qui était arrivé du Portugal quelques années plus tôt. Les étagères en bois ont été faites par son grand-père, et elles sont toujours là. Monsieur Ferreira répare les chaussures, les sacs et les ceintures. Tout est fait à la main, avec des outils qui ont plus de cinquante ans. En 2015, la vitrine a été cassée pendant une tempête, et le quartier a payé une nouvelle vitrine en deux jours. Moi, j'y ai fait réparer les bottes de ma mère, que je n'avais pas osé jeter. Il les a fait briller comme des neuves, et il ne m'a demandé que quinze euros. L'année dernière, j'y ai aussi fait faire une ceinture pour mon fils. Monsieur Ferreira a soixante-dix ans, et il cherche quelqu'un pour reprendre la boutique. Si vous avez des chaussures qui méritent une deuxième vie, allez le voir vite !"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Le château ___ restauré l'année prochaine.", "options": ["est", "sera", "a été"], "answer": 1, "why": "Next year: the future of être, sera.", "lesson": "b1-09-l1" },
+    { "kind": "choose", "q": "Who wrote the letters?", "x": "Ces lettres ont été écrites par un soldat.", "options": ["A soldier", "Someone writing to a soldier", "Nobody knows."], "answer": 0, "why": "Par un soldat = by a soldier.", "lesson": "b1-09-l1" },
+    { "kind": "choose", "q": "What is true?", "x": "On m'a offert ce livre pour mon anniversaire.", "options": ["I gave this book as a present.", "I was given this book for my birthday.", "I bought this book for my birthday."], "answer": 1, "why": "On m'a offert = I was given.", "lesson": "b1-09-l1" },
+    { "kind": "gap", "q": "Les fenêtres ___ hier. (changer, perfect passive)", "x": "ont été changées", "en": "The windows were changed yesterday.", "why": "Perfect of être + changées, agreeing with les fenêtres.", "lesson": "b1-09-l1" },
+    { "kind": "gap", "q": "Le jardin était entouré ___ murs très hauts.", "x": "de", "en": "The garden was surrounded by very high walls.", "why": "A state: entouré de.", "lesson": "b1-09-l1" },
+    { "kind": "type", "en": "The bridge was built in 1950.", "x": "Le pont a été construit en 1950.", "why": "An event: a été construit.", "lesson": "b1-09-l1" },
+    { "kind": "type", "en": "We were told to wait.", "x": "On nous a dit d'attendre.", "alts": ["On nous a demandé d'attendre."], "why": "We were told: on nous a dit.", "lesson": "b1-09-l1" },
+    { "kind": "fix", "bad": "La maison était vendue en 2019 par mes parents.", "x": "La maison a été vendue en 2019 par mes parents.", "en": "The house was sold in 2019 by my parents.", "why": "An event, done by someone: a été vendue.", "lesson": "b1-09-l1" },
+    { "kind": "choose", "q": "Who fixed the lock?", "x": "J'ai fait changer la serrure.", "options": ["I did.", "Someone I asked", "Nobody yet"], "answer": 1, "why": "Faire changer: I had it done.", "lesson": "b1-09-l2" },
+    { "kind": "choose", "q": "Mes chaussures ? Je les ai ___ réparer.", "options": ["faites", "fait", "faits"], "answer": 1, "why": "Fait + infinitive never agrees.", "lesson": "b1-09-l2" },
+    { "kind": "choose", "q": "What happened to him?", "x": "Il s'est fait voler son vélo devant la gare.", "options": ["He stole a bike.", "His bike was stolen.", "He lent his bike."], "answer": 1, "why": "Se faire voler: something was stolen from him.", "lesson": "b1-09-l2" },
+    { "kind": "gap", "q": "La photocopieuse est encore tombée en ___.", "x": "panne", "en": "The photocopier has broken down again.", "why": "Tomber en panne = to break down.", "lesson": "b1-09-l2" },
+    { "kind": "gap", "q": "Ne ___ pas les enfants jouer dans la rue.", "x": "laisse", "alts": ["laissez"], "en": "Don't let the children play in the street.", "why": "Laisser + infinitive = to let.", "lesson": "b1-09-l2" },
+    { "kind": "type", "en": "I'm going to have my car repaired.", "x": "Je vais faire réparer ma voiture.", "why": "Faire réparer = to have repaired.", "lesson": "b1-09-l2" },
+    { "kind": "fix", "bad": "Ma montre ? Je fais la réparer chez Lucien.", "x": "Ma montre ? Je la fais réparer chez Lucien.", "alts": ["Ma montre? Je la fais réparer chez Lucien."], "en": "My watch? I'm having it repaired at Lucien's.", "why": "The pronoun goes before faire.", "lesson": "b1-09-l2" },
+    { "kind": "order", "en": "We had it repainted.", "x": "Nous l'avons fait repeindre.", "chips": ["nous", "l'avons", "fait", "repeindre"], "lesson": "b1-09-l2" },
+    { "kind": "choose", "q": "What is in the background?", "x": "À l'arrière-plan, on voit des montagnes.", "options": ["Mountains", "A river", "A town"], "answer": 0, "why": "À l'arrière-plan = in the background.", "lesson": "b1-09-l3" },
+    { "kind": "choose", "q": "Il a ___ le livre d'un vieux journal.", "options": ["couvri", "couvert", "couvrit"], "answer": 1, "why": "Couvrir: j'ai couvert.", "lesson": "b1-09-l3" },
+    { "kind": "gap", "q": "Ce vase a été fait à la ___.", "x": "main", "en": "This vase was made by hand.", "why": "À la main = by hand.", "lesson": "b1-09-l3" },
+    { "kind": "gap", "q": "Les canuts travaillaient à la ___ pour les marchands.", "x": "pièce", "en": "The canuts worked by the piece for the merchants.", "why": "À la pièce = by the piece.", "lesson": "b1-09-l3" },
+    { "kind": "type", "en": "It's a silk scarf.", "x": "C'est une écharpe en soie.", "why": "Made of: en soie.", "lesson": "b1-09-l3" },
+    { "kind": "fix", "bad": "Le musée a trois chef-d'œuvres de ce peintre.", "x": "Le musée a trois chefs-d'œuvre de ce peintre.", "en": "The museum has three masterpieces by this painter.", "why": "Des chefs-d'œuvre: only chef takes the s.", "lesson": "b1-09-l3" }
+  ]
+}

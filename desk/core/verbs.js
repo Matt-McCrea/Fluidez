@@ -90,7 +90,7 @@
       });
     }));
     tools.appendChild(D.btn('Show answers', 'btn small ghost', function () { cells.forEach(function (c) { if (!c.input) return; c.input.value = c.r[1]; c.input.className = 'field cell'; c.fb.textContent = ''; }); }));
-    if (t.id !== 'nonfinite' && rows.length) { under.insertBefore(fillBtn, under.firstChild); under.insertBefore(tools, fillBtn.nextSibling); }
+    if (t.id !== 'nonfinite' && !t.ro && rows.length) { under.insertBefore(fillBtn, under.firstChild); under.insertBefore(tools, fillBtn.nextSibling); }
     draw(); return sec;
   }
 

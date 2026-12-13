@@ -86,7 +86,7 @@
           if (typeof node === 'string') { add(node.replace(/\{.*?\}/g, ''), { e: e, path: path }); return; }
           if (Array.isArray(node)) { if (o.arrayForms) { node.forEach(function (n, i) { walk(n, path.concat(i)); }); } else walk(node[0], path); return; }
           Object.keys(node).forEach(function (k) { walk(node[k], path.concat(k)); });
-        })(v.f || { pres: v.pres, past: v.past, imp: v.imp, fut: v.fut }, []);
+        })(v.f || { pres: v.pres, past: v.past, imp: v.imp, fut: v.fut, ptc: v.ptc, adv: v.adv }, []);
       });
       (window[o.glob + '_WORDS'] || []).forEach(function (w) { var x = w[o.code], e = { x: x, en: w.en, word: w, r: w.r || 9999 }; idx.list.push(e); add(x, { e: e }); x.split(' ').length === 2 && add(x.split(' ')[1], { e: e }); ['pl', 'f', 'fem', 'mpl', 'fpl', 'gs', 'dim'].forEach(function (k) { if (typeof w[k] === 'string') add(w[k], { e: e, path: [k] }); }); });
       if (o.extra) o.extra(idx, add);
@@ -144,7 +144,7 @@
       },
       tables: function (inf) {
         var e = verbEntries().filter(function (x) { return x.x === inf; })[0]; if (!e) return [];
-        return (o.conj.tenses(e.verb, e) || []).map(function (t) { return { id: t.id, name: t.name, te: t.te, rows: t.rows.map(function (r) { return [r[0], clean(r[1])].concat(r.slice(2)); }).filter(function (r) { return r[1]; }) }; }).filter(function (t) { return t.rows.length; });
+        return (o.conj.tenses(e.verb, e) || []).map(function (t) { return { id: t.id, name: t.name, te: t.te, ro: t.ro, rows: t.rows.map(function (r) { return [r[0], clean(r[1])].concat(r.slice(2)); }).filter(function (r) { return r[1]; }) }; }).filter(function (t) { return t.rows.length; });
       }
     } : null;
     /* closed groups of small words, for hints. A word may stand in two groups (het, zijn, la): then its kind is not named unless the other word has only one of them */

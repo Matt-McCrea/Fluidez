@@ -1,0 +1,989 @@
+{
+  "id": "b1-05",
+  "band": "B1",
+  "n": 5,
+  "title": "Giving it to him",
+  "goal": "Use two object pronouns together, use y and en with verbs + à and de and the right forms for people, and ask for, offer and give help between neighbours.",
+  "canDo": [
+    "put two pronouns in the right order: je le lui donne, il y en a, ne me le dis pas",
+    "use two pronouns in positive commands: donne-le-moi, donne-m'en",
+    "say j'y pense and j'en parle for things, but je pense à elle and je parle de lui for people",
+    "lend, borrow, give and thank between neighbours",
+    "write dans and d'en correctly"
+  ],
+  "lessons": [
+    {
+      "id": "b1-05-l1",
+      "title": "I give it to him: two pronouns together",
+      "canDo": "put two object pronouns before the verb in the right order: je le lui donne, il y en a",
+      "intro": "When two object pronouns go before the verb, their order is fixed: me, te, se, nous, vous first, then le, la, les, then lui, leur, then y, then en.",
+      "words": [
+        { "x": "un emballage", "en": "wrapping, packaging" },
+        { "x": "emballer", "en": "to wrap" },
+        { "x": "le papier cadeau", "en": "wrapping paper" },
+        { "x": "un bon d'achat", "en": "a voucher" },
+        { "x": "une carte cadeau", "en": "a gift card" },
+        { "x": "la générosité", "en": "generosity" },
+        { "x": "généreux / généreuse", "en": "generous" },
+        { "x": "un parfum", "en": "a perfume, a flavour" },
+        { "x": "un présent", "en": "a gift (formal)" },
+        { "x": "la reconnaissance", "en": "gratitude" },
+        { "x": "étonné / étonnée", "en": "surprised" },
+        { "x": "ravi / ravie", "en": "delighted" },
+        { "x": "gâter", "en": "to spoil (a person)" },
+        { "x": "l'argent de poche (m)", "en": "pocket money" },
+        { "x": "une tirelire", "en": "a piggy bank" },
+        { "x": "partager avec", "en": "to share with" },
+        { "x": "une récompense", "en": "a reward" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "The order" },
+        { "t": "table", "head": ["1", "2", "3", "4", "5"], "rows": [
+          ["me, te, se, nous, vous", "le, la, les", "lui, leur", "y", "en"]
+        ], "targetCols": [0, 1, 2, 3, 4] },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Je te le donne.", "I'm giving it to you."],
+          ["Il nous les a envoyés.", "He sent them to us."],
+          ["Je le lui donne.", "I'm giving it to him (to her)."],
+          ["Elle la leur a montrée.", "She showed it to them."],
+          ["Il y en a.", "There is some, there are some."],
+          ["Je lui en ai parlé.", "I talked to him (to her) about it."],
+          ["Elle s'en souvient.", "She remembers it."],
+          ["Je vous en prie.", "You're welcome. Please do."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Me, te, nous, vous</i> never go together with <i>lui</i> or <i>leur</i>. For those, keep the first pronoun and use <i>à</i> + <i>moi, lui, elle</i> and so on: <i>Il m'a présenté à elle</i> (he introduced me to her)." },
+        { "t": "h", "text": "In the perfect" },
+        { "t": "p", "html": "Both pronouns go before the helper. The participle agrees with <i>le, la, les</i>, as with one pronoun, but never with <i>en</i>." },
+        { "t": "list", "items": [
+          "<i>La montre ? Je la lui ai rendue.</i>: The watch? I gave it back to him.",
+          "<i>Les clés ? Je les lui ai données.</i>: The keys? I gave them to her.",
+          "<i>Des fleurs ? Je lui en ai offert.</i>: Flowers? I gave her some."
+        ] },
+        { "t": "h", "text": "Negatives, questions and infinitives" },
+        { "t": "list", "items": [
+          "<i>Je ne le lui ai pas dit.</i>: I didn't tell him.",
+          "<i>Il ne m'en a jamais parlé.</i>: He never talked to me about it.",
+          "<i>Tu le lui as dit ?</i>: Have you told her?",
+          "<i>Je vais te la prêter.</i>: I'm going to lend it to you.",
+          "<i>Tu peux me les envoyer ?</i>: Can you send them to me?"
+        ] },
+        { "t": "p", "html": "<i>Ne</i> goes before the first pronoun and <i>pas</i> after the verb or the helper. With <i>aller, pouvoir, vouloir, devoir</i> + infinitive, both pronouns go before the infinitive. <i>Offrir quelque chose à quelqu'un</i>: to give someone a present. <i>Partager quelque chose avec quelqu'un</i>: to share something with someone." },
+        { "t": "ex", "items": [
+          { "x": "Le papier cadeau ? Ma sœur me l'a prêté.", "en": "The wrapping paper? My sister lent it to me." },
+          { "x": "Cette carte cadeau, je la lui ai offerte pour ses vingt ans.", "en": "That gift card, I gave it to her for her twentieth birthday." },
+          { "x": "Des bonbons ? Je leur en ai donné, mais pas trop.", "en": "Sweets? I gave them some, but not too many." },
+          { "x": "Ma grand-mère nous gâte : elle nous donne de l'argent de poche et elle ne le dit pas à nos parents.", "en": "My grandmother spoils us: she gives us pocket money and doesn't tell our parents." },
+          { "x": "Ce parfum ? Je vous l'emballe ?", "en": "This perfume? Shall I wrap it for you?" },
+          { "x": "Il était étonné, puis ravi : personne ne lui en avait jamais offert.", "en": "He was surprised, then delighted: nobody had ever given him any." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Je lui le donne</i> is wrong: <i>Je le lui donne.</i><br><i>Il en y a</i> is wrong: <i>Il y en a.</i><br><i>Je vais le te prêter</i> is wrong: <i>Je vais te le prêter.</i>" }
+      ],
+      "rules": [
+        "Order before the verb: me, te, se, nous, vous / le, la, les / lui, leur / y / en",
+        "Je te le donne. Je le lui donne. Il y en a. Je lui en ai parlé.",
+        "Perfect: both before the helper, agreement with le, la, les: je la lui ai rendue",
+        "No agreement with en: des fleurs ? je lui en ai offert",
+        "With an infinitive: je vais te le prêter"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Le livre ? Je ___ donne demain.", "options": ["lui le", "le lui", "lui en"], "answer": 1, "why": "Le comes before lui: je le lui donne." },
+            { "q": "Has Claire given Théo the keys?", "x": "Les clés ? Claire les lui a données hier.", "options": ["No, not yet.", "She gave him one key.", "Yes, yesterday."], "answer": 2, "why": "Les lui a données = gave them to him." },
+            { "q": "What is true?", "x": "De l'argent ? Il y en a encore dans la tirelire.", "options": ["There's still some money in the piggy bank.", "The piggy bank is empty.", "Someone has taken the money."], "answer": 0, "why": "Il y en a encore = there is still some." },
+            { "q": "Who never told whom?", "x": "Elle ne me l'a jamais dit.", "options": ["I never told her.", "She never told me.", "She told me once."], "answer": 1, "why": "Elle ne me l'a jamais dit = she never told me." },
+            { "q": "La lettre ? Je ___ ai rendue.", "options": ["lui la", "le lui", "la lui"], "answer": 2, "why": "La lettre: la, then lui. Rendue agrees with la." },
+            { "q": "Des fleurs ? Je lui en ai ___.", "options": ["offert", "offertes", "offerts"], "answer": 0, "why": "No agreement with en." },
+            { "q": "Your friend wants to borrow your bike tomorrow. You'll lend it. What do you say?", "options": ["Je vais le te prêter.", "Je vais te le prêter.", "Je te vais le prêter."], "answer": 1, "why": "Te before le, both before the infinitive." },
+            { "q": "What is he going to do tonight?", "x": "Les photos ? Il va nous les envoyer ce soir.", "options": ["Send us the photos", "Keep the photos", "Show them the photos"], "answer": 0, "why": "Nous les envoyer = send them to us." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Two pronouns",
+          "help": "Write the two pronouns in the right order.",
+          "items": [
+            { "q": "Le vélo ? Je ___ prête pour le week-end. (to you, tu)", "x": "te le", "en": "The bike? I'm lending it to you for the weekend.", "why": "Te before le." },
+            { "q": "Les photos ? Elle ___ a montrées. (to them)", "x": "les leur", "en": "The photos? She showed them to them.", "why": "Les before leur; montrées agrees with les." },
+            { "q": "Des pommes ? Il ___ a donné trois. (to me)", "x": "m'en", "en": "Apples? He gave me three.", "why": "Me, then en: m'en." },
+            { "q": "La carte cadeau ? Je ___ ai offerte pour son anniversaire. (to her)", "x": "la lui", "en": "The gift card? I gave it to her for her birthday.", "why": "La before lui." },
+            { "q": "Du papier cadeau ? Il ___ a dans le tiroir.", "x": "y en", "en": "Wrapping paper? There's some in the drawer.", "why": "Il y en a: y before en." },
+            { "q": "Ce secret ? Je ne ___ ai jamais dit. (to them)", "x": "le leur", "en": "That secret? I've never told them.", "why": "Le before leur." },
+            { "q": "Tes clés ? Je vais ___ rendre ce soir. (to you, tu)", "x": "te les", "en": "Your keys? I'm going to give them back to you tonight.", "why": "Te before les, before the infinitive." },
+            { "q": "De l'argent de poche ? Mes parents ___ donnent chaque semaine. (to us)", "x": "nous en", "en": "Pocket money? Our parents give us some every week.", "why": "Nous, then en." },
+            { "q": "Le parfum ? Nous ___ avons acheté à Lyon. (for her)", "x": "le lui", "en": "The perfume? We bought it for her in Lyon.", "why": "Le before lui." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The book? I'm giving it to him.", "x": "Le livre ? Je le lui donne.", "alts": ["Le livre, je le lui donne.", "Le livre ? Je vais le lui donner."], "why": "Le before lui." },
+            { "en": "There are some in the kitchen.", "x": "Il y en a dans la cuisine.", "why": "Il y en a: y before en." },
+            { "en": "The secret? She didn't tell me.", "x": "Le secret ? Elle ne me l'a pas dit.", "alts": ["Le secret, elle ne me l'a pas dit."], "why": "Ne before me, pas after the helper." },
+            { "en": "The watch? He gave it back to her.", "x": "La montre ? Il la lui a rendue.", "alts": ["La montre, il la lui a rendue."], "why": "La before lui; rendue agrees with la." },
+            { "en": "I'm going to lend them to you. (to a friend)", "x": "Je vais te les prêter.", "why": "Both pronouns before the infinitive." },
+            { "en": "Flowers? We gave her some.", "x": "Des fleurs ? Nous lui en avons offert.", "alts": ["Des fleurs ? On lui en a offert.", "Des fleurs ? Nous lui en avons donné.", "Des fleurs ? On lui en a donné.", "Des fleurs, nous lui en avons offert.", "Des fleurs, on lui en a offert."], "why": "Lui before en; no agreement with en." },
+            { "en": "The photo? Can you send it to me? (to a friend)", "x": "La photo ? Tu peux me l'envoyer ?", "alts": ["La photo ? Est-ce que tu peux me l'envoyer ?", "La photo ? Peux-tu me l'envoyer ?", "La photo, tu peux me l'envoyer ?", "La photo ? Tu pourrais me l'envoyer ?"], "why": "Me before l', before the infinitive." },
+            { "en": "He never talked to us about it.", "x": "Il ne nous en a jamais parlé.", "why": "Ne before nous en, jamais after the helper." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "I didn't tell him.", "x": "Je ne le lui ai pas dit.", "chips": ["je", "ne", "le", "lui", "ai", "pas", "dit"] },
+            { "en": "There are some.", "x": "Il y en a.", "chips": ["il", "y", "en", "a"] },
+            { "en": "She gave them to us.", "x": "Elle nous les a donnés.", "chips": ["elle", "nous", "les", "a", "donnés"] },
+            { "en": "The car? I'm going to lend it to you.", "x": "La voiture ? Je vais te la prêter.", "chips": ["la", "voiture", "?", "je", "vais", "te", "la", "prêter"] },
+            { "en": "He talked to them about it.", "x": "Il leur en a parlé.", "chips": ["il", "leur", "en", "a", "parlé"] },
+            { "en": "Do you remember it? (to a friend)", "x": "Tu t'en souviens ?", "chips": ["tu", "t'en", "souviens", "?"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Think of a present you gave someone. Say what it was, who you gave it to and when, and whether they still have it. Put two pronouns together at least once.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "Two pronouns together: je la lui ai donnée, je le leur ai offert", "type": "regex", "pattern": "(?<!\\p{L})(?:(?:me|te|se|nous|vous)\\s+(?:l['’]|(?:le|la|les)(?!\\p{L}))|(?:le|la|les)\\s+(?:lui|leur)(?!\\p{L})|(?:lui|leur|y)\\s+en(?!\\p{L})|[mts]['’]en(?!\\p{L})|l['’]y(?!\\p{L}))", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "L'année dernière, j'ai offert une montre à mon frère pour ses trente ans. Je la lui ai donnée le jour de son anniversaire, dans une petite boîte rouge. Il était très étonné ! Il la porte encore tous les jours, et il me le dit souvent : c'est son plus beau cadeau."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-05-l2",
+      "title": "Give it to me, don't tell him: commands",
+      "canDo": "use two pronouns in commands: donne-le-moi, donne-m'en, ne me le dis pas",
+      "intro": "In a positive command the pronouns come after the verb, joined by hyphens: le, la, les first, then moi, lui, nous, leur, then y, then en. In a negative command they go back before the verb in the usual order.",
+      "words": [
+        { "x": "le voisinage", "en": "the neighbourhood, the neighbours" },
+        { "x": "un coup de main", "en": "a hand, some help" },
+        { "x": "serviable", "en": "helpful, obliging" },
+        { "x": "un gardien / une gardienne", "en": "a caretaker" },
+        { "x": "la copropriété", "en": "joint ownership (of a building), the owners" },
+        { "x": "les parties communes (f)", "en": "the shared areas (of a building)" },
+        { "x": "bricoler", "en": "to do odd jobs, to do DIY" },
+        { "x": "le bricolage", "en": "DIY" },
+        { "x": "une réparation", "en": "a repair" },
+        { "x": "un tournevis / des tournevis", "en": "a screwdriver" },
+        { "x": "un marteau", "en": "a hammer" },
+        { "x": "une vis / des vis", "en": "a screw" },
+        { "x": "une échelle", "en": "a ladder" },
+        { "x": "une perceuse", "en": "a drill" },
+        { "x": "une rallonge", "en": "an extension lead" },
+        { "x": "nettoyer", "en": "to clean" },
+        { "x": "accompagner", "en": "to go with, to accompany" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Positive commands" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Donne-le-moi.", "Give it to me."],
+          ["Prête-la-lui.", "Lend it to him (to her)."],
+          ["Envoie-les-nous.", "Send them to us."],
+          ["Rends-les-leur.", "Give them back to them."],
+          ["Donne-m'en.", "Give me some."],
+          ["Donne-lui-en.", "Give him (her) some."],
+          ["Prêtez-la-moi.", "Lend it to me. (vous)"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "After the verb, <i>me</i> and <i>te</i> become <i>moi</i> and <i>toi</i>: <i>Donne-moi le marteau.</i> Before <i>en</i> they stay <i>m'</i> and <i>t'</i>: <i>Donne-m'en.</i> <i>Va-t'en</i> means go away." },
+        { "t": "p", "html": "Before <i>y</i> and <i>en</i>, the tu command of <i>-er</i> verbs keeps its <i>s</i>, as with one pronoun: <i>Manges-en. Parles-en à ta mère. Vas-y.</i>" },
+        { "t": "h", "text": "Negative commands" },
+        { "t": "p", "html": "The pronouns go back before the verb, in the order of lesson 1, with <i>ne</i> before them and <i>pas</i> after the verb." },
+        { "t": "list", "items": [
+          "<i>Ne me le dis pas.</i>: Don't tell me.",
+          "<i>Ne la lui prête pas.</i>: Don't lend it to him.",
+          "<i>Ne leur en parle pas.</i>: Don't talk to them about it.",
+          "<i>Ne t'en fais pas.</i>: Don't worry."
+        ] },
+        { "t": "h", "text": "Asking a favour" },
+        { "t": "list", "items": [
+          "<i>Tu pourrais me le prêter ?</i>: Could you lend it to me?",
+          "<i>Ça vous dérangerait de me les garder ?</i>: Would you mind keeping them for me?",
+          "<i>Tu pourrais me donner un coup de main ?</i>: Could you give me a hand?",
+          "<i>rendre service à quelqu'un</i>: to do someone a favour",
+          "<i>Je te rendrai la pareille.</i>: I'll return the favour."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Ta perceuse ? Prête-la-moi pour samedi, s'il te plaît.", "en": "Your drill? Lend it to me for Saturday, please." },
+          { "x": "Tu as des vis ? Donne-m'en trois.", "en": "Have you got any screws? Give me three." },
+          { "x": "Les clés de la cave ? Ne les lui donne pas, il les perd toujours.", "en": "The cellar keys? Don't give them to him, he always loses them." },
+          { "x": "Le gardien est très serviable : il nous a aidés à porter l'échelle.", "en": "The caretaker is very helpful: he helped us carry the ladder." },
+          { "x": "Nettoie le marteau et range-le dans la boîte.", "en": "Clean the hammer and put it away in the box." },
+          { "x": "Ça vous dérangerait de m'accompagner à la cave ?", "en": "Would you mind coming down to the cellar with me?" }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Donne-moi-le</i> is wrong: <i>Donne-le-moi.</i><br><i>Donne-moi-en</i> is wrong: <i>Donne-m'en.</i><br><i>Ne donne-le-moi pas</i> is wrong: <i>Ne me le donne pas.</i>" }
+      ],
+      "rules": [
+        "Positive command: donne-le-moi, prête-la-lui, rends-les-leur, donne-m'en",
+        "After the verb moi and toi, but m' and t' before en: donne-moi, donne-m'en",
+        "Negative command: normal order before the verb: ne me le dis pas",
+        "Tu form of -er verbs keeps s before y and en: manges-en, vas-y"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Your neighbour has your ladder. You need it back today. What do you say?", "options": ["Rendez-moi-la aujourd'hui, s'il vous plaît.", "Rendez-la-moi aujourd'hui, s'il vous plaît.", "Me la rendez aujourd'hui, s'il vous plaît."], "answer": 1, "why": "La first, then moi: rendez-la-moi." },
+            { "q": "What does your friend want?", "x": "Des vis ? Donne-m'en deux.", "options": ["Two screws", "Two screwdrivers", "No screws"], "answer": 0, "why": "Donne-m'en deux = give me two (screws)." },
+            { "q": "What must you not do?", "x": "Le secret de Nina ? Ne le dis pas à Théo !", "options": ["Tell Nina Théo's secret", "Keep the secret from Nina", "Tell Théo Nina's secret"], "answer": 2, "why": "Ne le dis pas à Théo = don't tell it to Théo." },
+            { "q": "What does Jeanne mean?", "x": "Ne t'en fais pas.", "options": ["Don't do it.", "Don't worry.", "Don't go."], "answer": 1, "why": "Ne t'en fais pas = don't worry." },
+            { "q": "Les photos ? ___ !", "options": ["Montre-les-moi", "Montre-moi-les", "Me les montre"], "answer": 0, "why": "Les first, then moi." },
+            { "q": "What is the caretaker asking?", "x": "Ça vous dérangerait de me les garder jusqu'à lundi ?", "options": ["Could you give them back on Monday?", "Could you show them to me on Monday?", "Could you keep them for me until Monday?"], "answer": 2, "why": "Me les garder = keep them for me." },
+            { "q": "Don't lend it to them. (the drill, tu)", "options": ["Ne la leur prête pas.", "Ne prête-la-leur pas.", "Ne leur la prête pas."], "answer": 0, "why": "Negative: normal order before the verb, la before leur." },
+            { "q": "Du gâteau ? ___, il en reste.", "options": ["Mange-en", "Manges-en", "Mange-le-en"], "answer": 1, "why": "Before en the tu form keeps its s: manges-en." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Commands with two pronouns",
+          "help": "Write the command with its pronouns.",
+          "items": [
+            { "q": "Le marteau ? ___. (donner, to me, tu)", "x": "Donne-le-moi", "en": "The hammer? Give it to me.", "why": "Le, then moi." },
+            { "q": "Les clés ? ___. (donner, to him, vous)", "x": "Donnez-les-lui", "en": "The keys? Give them to him.", "why": "Les, then lui." },
+            { "q": "Des vis ? ___ cinq. (passer, to me, tu)", "x": "Passe-m'en", "en": "Screws? Pass me five.", "why": "M' before en." },
+            { "q": "La perceuse ? Ne ___ pas ! (prêter, to them, tu)", "x": "la leur prête", "en": "The drill? Don't lend it to them!", "why": "Negative: la leur before the verb." },
+            { "q": "Cette histoire ? Ne ___ pas ! (raconter, to me, vous)", "x": "me la racontez", "en": "That story? Don't tell it to me!", "why": "Negative: me la before the verb." },
+            { "q": "Ta photo ? ___. (envoyer, to us, tu)", "x": "Envoie-la-nous", "en": "Your photo? Send it to us.", "why": "La, then nous." },
+            { "q": "Du pain ? ___ deux. (acheter, for us, tu)", "x": "Achète-nous-en", "en": "Bread? Buy us two.", "why": "Nous, then en." },
+            { "q": "Le marché ? ___ sans moi. (aller, tu)", "x": "Vas-y", "en": "The market? Go without me.", "why": "Va keeps its s before y: vas-y." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Put it right",
+          "help": "One mistake in each line.",
+          "items": [
+            { "bad": "Donne-moi-le, s'il te plaît.", "x": "Donne-le-moi, s'il te plaît.", "en": "Give it to me, please.", "why": "Le first, then moi." },
+            { "bad": "Ne donne-le-lui pas.", "x": "Ne le lui donne pas.", "en": "Don't give it to him.", "why": "Negative: the pronouns go before the verb." },
+            { "bad": "Donne-moi-en un peu.", "x": "Donne-m'en un peu.", "en": "Give me a little.", "why": "Before en: m'en." },
+            { "bad": "Je t'accompagne avec toi à la gare.", "x": "Je t'accompagne à la gare.", "en": "I'll go with you to the station.", "why": "Accompagner takes a direct object: je t'accompagne." },
+            { "bad": "Mange-en, il y en a beaucoup.", "x": "Manges-en, il y en a beaucoup.", "en": "Have some, there's plenty.", "why": "Before en the tu form keeps its s." },
+            { "bad": "Je nettoyerai l'échelle ce soir.", "x": "Je nettoierai l'échelle ce soir.", "en": "I'll clean the ladder tonight.", "why": "Y becomes i before a silent e: je nettoierai." },
+            { "bad": "Prêtez-moi-la jusqu'à lundi.", "x": "Prêtez-la-moi jusqu'à lundi.", "en": "Lend it to me until Monday.", "why": "La first, then moi." },
+            { "bad": "Ne me dis-le pas.", "x": "Ne me le dis pas.", "en": "Don't tell me.", "why": "Both pronouns before the verb." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The hammer? Give it to me. (to a friend)", "x": "Le marteau ? Donne-le-moi.", "alts": ["Le marteau, donne-le-moi.", "Le marteau ? Passe-le-moi."], "why": "Le, then moi." },
+            { "en": "The secret? Don't tell her. (to a friend)", "x": "Le secret ? Ne le lui dis pas.", "alts": ["Le secret, ne le lui dis pas."], "why": "Negative: le lui before the verb." },
+            { "en": "Bread? Give me some. (to a friend)", "x": "Du pain ? Donne-m'en.", "alts": ["Du pain ? Passe-m'en."], "why": "M' before en." },
+            { "en": "Don't worry. (to a friend)", "x": "Ne t'en fais pas.", "alts": ["T'en fais pas.", "Ne t'inquiète pas.", "T'inquiète pas."], "why": "Ne t'en fais pas = don't worry." },
+            { "en": "Could you give me a hand? (to a friend)", "x": "Tu pourrais me donner un coup de main ?", "alts": ["Est-ce que tu pourrais me donner un coup de main ?", "Pourrais-tu me donner un coup de main ?", "Tu peux me donner un coup de main ?", "Est-ce que tu peux me donner un coup de main ?"], "why": "Me before the infinitive." },
+            { "en": "The photos? Send them to us. (vous)", "x": "Les photos ? Envoyez-les-nous.", "alts": ["Les photos, envoyez-les-nous."], "why": "Les, then nous." },
+            { "en": "The drill? Lend it to them. (vous)", "x": "La perceuse ? Prêtez-la-leur.", "alts": ["La perceuse, prêtez-la-leur."], "why": "La, then leur." },
+            { "en": "I'll go with you to the station. (to a friend)", "x": "Je t'accompagne à la gare.", "alts": ["Je vais t'accompagner à la gare.", "Je t'accompagnerai à la gare."], "why": "Accompagner quelqu'un, with no avec." },
+            { "en": "I'll return the favour. (to a friend)", "x": "Je te rendrai la pareille.", "why": "Rendre la pareille = to return the favour." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write a short note to a neighbour (vous): ask to borrow a tool, say what it is for and when you'll give it back, and offer a favour in return.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "A tool: une perceuse, une échelle, un marteau", "type": "regex", "pattern": "(?<!\\p{L})(?:perceuses?|[ée]chelles?|marteaux?|tournevis|rallonges?|tondeuses?|outils?)(?!\\p{L})", "flags": "iu" },
+                { "label": "When you'll give it back: je vous la rendrai", "type": "regex", "pattern": "(?<!\\p{L})(?:rendrai|rends|rendre)(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Bonjour Madame, j'ai une étagère à installer dans ma cuisine samedi. Pourriez-vous me prêter votre perceuse ? Je vous la rendrai dimanche soir. Et si vous avez besoin d'un coup de main pour vos courses, dites-le-moi !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-05-l3",
+      "title": "I think about it, I think about her",
+      "canDo": "use y and en with verbs + à and de, and à elle, de lui for people; write dans and d'en",
+      "intro": "With verbs + à, a thing becomes y; with verbs + de, it becomes en. People are different: most verbs + à take lui and leur, a few keep à elle, à lui, and verbs + de keep de lui, d'elle.",
+      "words": [
+        { "x": "se servir de", "en": "to use" },
+        { "x": "se moquer de", "en": "to make fun of; not to care about" },
+        { "x": "se méfier de", "en": "to distrust, to be wary of" },
+        { "x": "renoncer à", "en": "to give up (a plan)" },
+        { "x": "obéir à", "en": "to obey" },
+        { "x": "faire confiance à", "en": "to trust" },
+        { "x": "arroser", "en": "to water" },
+        { "x": "un arrosoir", "en": "a watering can" },
+        { "x": "le jardinage", "en": "gardening" },
+        { "x": "un potager", "en": "a vegetable garden" },
+        { "x": "une tondeuse", "en": "a lawnmower" },
+        { "x": "nourrir", "en": "to feed" },
+        { "x": "un animal de compagnie / des animaux de compagnie", "en": "a pet" },
+        { "x": "un double des clés", "en": "a spare set of keys" },
+        { "x": "une absence", "en": "an absence" },
+        { "x": "une fuite", "en": "a leak" },
+        { "x": "un plombier", "en": "a plumber" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Things: y and en" },
+        { "t": "table", "head": ["Verb", "With a thing", "In English"], "rows": [
+          ["penser à", "J'y pense.", "I'm thinking about it."],
+          ["s'habituer à", "Je m'y habitue.", "I'm getting used to it."],
+          ["réfléchir à", "J'y réfléchis.", "I'm thinking it over."],
+          ["faire attention à", "Fais-y attention.", "Be careful with it."],
+          ["renoncer à", "J'y renonce.", "I'm giving it up."],
+          ["s'intéresser à", "Elle s'y intéresse.", "She's interested in it."],
+          ["parler de", "J'en parle.", "I'm talking about it."],
+          ["avoir besoin de", "J'en ai besoin.", "I need it."],
+          ["se souvenir de", "Je m'en souviens.", "I remember it."],
+          ["s'occuper de", "Je m'en occupe.", "I'll take care of it."],
+          ["se servir de", "Je m'en sers.", "I use it."],
+          ["se méfier de", "Je m'en méfie.", "I don't trust it."]
+        ], "targetCols": [1] },
+        { "t": "h", "text": "People" },
+        { "t": "p", "html": "Most verbs + <i>à</i> take <i>lui</i> and <i>leur</i> for people: <i>parler à, téléphoner à, obéir à, faire confiance à</i>. <i>Je lui fais confiance</i> (I trust him). But <i>penser à, s'habituer à, s'intéresser à, faire attention à</i> and <i>renoncer à</i> keep <i>à</i> + <i>moi, toi, lui, elle, nous, vous, eux, elles</i>. Verbs + <i>de</i> always keep <i>de</i> + those forms for people." },
+        { "t": "table", "head": ["A thing", "A person", "In English"], "rows": [
+          ["J'y pense.", "Je pense à elle.", "I'm thinking about it / about her."],
+          ["Je m'y habitue.", "Je m'habitue à lui.", "I'm getting used to it / to him."],
+          ["Fais-y attention.", "Fais attention à eux.", "Be careful with it / with them."],
+          ["J'en parle.", "Je parle de lui.", "I'm talking about it / about him."],
+          ["Je m'en souviens.", "Je me souviens d'elle.", "I remember it / her."],
+          ["Je m'en occupe.", "Je m'occupe d'eux.", "I'll take care of it / of them."]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "<i>Se moquer de</i> means to make fun of, or not to care about: <i>Il se moque de toi</i> (he's making fun of you); <i>Je m'en moque</i> (I don't care)." },
+        { "t": "h", "text": "dans or d'en" },
+        { "t": "p", "html": "They sound the same. <i>Dans</i> means in, inside: <i>dans la boîte</i>. <i>D'en</i> is <i>de</i> + <i>en</i>, and an infinitive usually follows: <i>Je viens d'en acheter</i> (I've just bought some). <i>Il a envie d'en parler</i> (he wants to talk about it)." },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect", "Future"], "rows": [
+          ["partager (to share)", "je partage, nous partageons", "j'ai partagé", "je partagerai"],
+          ["accompagner (to go with)", "j'accompagne, nous accompagnons", "j'ai accompagné", "j'accompagnerai"],
+          ["nettoyer (to clean)", "je nettoie, nous nettoyons", "j'ai nettoyé", "je nettoierai"],
+          ["installer (to put in, to settle)", "j'installe, nous installons", "j'ai installé", "j'installerai"],
+          ["prévenir (to let know, to warn)", "je préviens, nous prévenons", "j'ai prévenu", "je préviendrai"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Partager</i> keeps the <i>e</i> before <i>o</i>: <i>nous partageons</i>. <i>Nettoyer</i> changes <i>y</i> to <i>i</i> before a silent <i>e</i>: <i>je nettoie, je nettoierai</i>, but <i>nous nettoyons</i>. <i>Prévenir</i> is like <i>venir</i> but takes <i>avoir</i>: <i>Il nous a prévenus.</i> <i>Préviens-moi si tu pars</i> (let me know if you go)." },
+        { "t": "ex", "items": [
+          { "x": "Mon arrosoir ? Je m'en sers tous les matins pour le potager.", "en": "My watering can? I use it every morning for the vegetable garden." },
+          { "x": "Pendant mon absence, tu pourrais nourrir le chat ? Je te laisse un double des clés.", "en": "While I'm away, could you feed the cat? I'll leave you a spare set of keys." },
+          { "x": "Il y a une fuite dans la salle de bains : j'ai prévenu le plombier.", "en": "There's a leak in the bathroom: I've let the plumber know." },
+          { "x": "Mes voisins ? Je leur fais confiance, ils ont mes clés.", "en": "My neighbours? I trust them, they have my keys." },
+          { "x": "Le jardinage ? Je m'y intéresse depuis l'année dernière.", "en": "Gardening? I've been interested in it since last year." },
+          { "x": "Ta grand-mère ? Je pense souvent à elle.", "en": "Your grandmother? I often think about her." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'y pense</i>, about Leïla, is wrong: <i>Je pense à elle.</i><br><i>J'en parle</i>, about Bruno, is wrong: <i>Je parle de lui.</i><br><i>Je le fais confiance</i> is wrong: <i>Je lui fais confiance.</i>" }
+      ],
+      "rules": [
+        "à + thing: y (j'y pense); de + thing: en (j'en parle)",
+        "à + person: lui, leur (je lui fais confiance), but je pense à elle, je m'habitue à lui",
+        "de + person: de lui, d'elle, d'eux (je parle de lui, je m'occupe d'eux)",
+        "dans = in; d'en = de + en: je viens d'en acheter",
+        "je nettoie, je nettoierai; il nous a prévenus"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What does Jeanne mean?", "x": "Le chat ? Ne vous inquiétez pas, je m'en occupe.", "options": ["She doesn't like the cat.", "She'll look after the cat.", "She has lost the cat."], "answer": 1, "why": "Je m'en occupe = I'll take care of it." },
+            { "q": "Tu penses à Leïla ?", "options": ["Oui, j'y pense.", "Oui, je lui pense.", "Oui, je pense à elle."], "answer": 2, "why": "Penser à + a person: à elle." },
+            { "q": "Tu as besoin de l'échelle ?", "options": ["Oui, j'en ai besoin.", "Oui, j'y ai besoin.", "Oui, j'ai besoin d'elle."], "answer": 0, "why": "Avoir besoin de + a thing: en." },
+            { "q": "Why can't he lend his ladder?", "x": "Mon échelle ? Désolé, je m'en sers ce week-end.", "options": ["He doesn't trust you.", "He has lost it.", "He's using it this weekend."], "answer": 2, "why": "Je m'en sers = I'm using it." },
+            { "q": "What does Samia say about Lucien?", "x": "Lucien ? Je lui fais confiance.", "options": ["She trusts him.", "She doesn't know him.", "She's worried about him."], "answer": 0, "why": "Faire confiance à = to trust." },
+            { "q": "Ton voisin ? Tu te souviens ___ ?", "options": ["d'elle", "de lui", "en"], "answer": 1, "why": "Se souvenir de + a man: de lui." },
+            { "q": "What has she just done?", "x": "Des tomates ? Je viens d'en acheter au marché.", "options": ["She's going to buy tomatoes.", "She has just bought tomatoes.", "She grows tomatoes."], "answer": 1, "why": "Je viens d'en acheter = I've just bought some." },
+            { "q": "Le jardinage ? Il ___ intéresse beaucoup.", "options": ["s'y", "si", "s'en"], "answer": 0, "why": "S'intéresser à + a thing: s'y." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "y, en, or a person",
+          "help": "One or two words in each gap.",
+          "items": [
+            { "q": "Ton potager ? Tu ___ penses encore ?", "x": "y", "en": "Your vegetable garden? Are you still thinking about it?", "why": "Penser à + a thing: y." },
+            { "q": "Mes enfants ? Je pense souvent ___.", "x": "à eux", "en": "My children? I often think about them.", "why": "Penser à + people: à eux." },
+            { "q": "La tondeuse ? Je ___ sers une fois par semaine.", "x": "m'en", "en": "The lawnmower? I use it once a week.", "why": "Se servir de + a thing: m'en." },
+            { "q": "Le nouveau voisin ? Je me méfie ___.", "x": "de lui", "en": "The new neighbour? I don't trust him.", "why": "Se méfier de + a person: de lui." },
+            { "q": "Les plantes ? Ne t'inquiète pas, je m'___ occupe.", "x": "en", "en": "The plants? Don't worry, I'll take care of them.", "why": "S'occuper de + things: en." },
+            { "q": "Ta grand-mère ? Tu t'occupes beaucoup ___.", "x": "d'elle", "en": "Your grandmother? You look after her a lot.", "why": "S'occuper de + a person: d'elle." },
+            { "q": "Ce bruit ? On s'___ habitue.", "x": "y", "en": "That noise? You get used to it.", "why": "S'habituer à + a thing: y." },
+            { "q": "Il a acheté un arrosoir, et il a envie ___ acheter un deuxième.", "x": "d'en", "en": "He bought a watering can, and he wants to buy a second one.", "why": "De + en before an infinitive: d'en." },
+            { "q": "Les clés sont ___ le tiroir de la cuisine.", "x": "dans", "en": "The keys are in the kitchen drawer.", "why": "In, inside: dans." },
+            { "q": "Ton professeur ? Tu ___ obéis toujours ?", "x": "lui", "en": "Your teacher? Do you always obey him?", "why": "Obéir à + a person: lui." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "My grandmother? I often think about her.", "x": "Ma grand-mère ? Je pense souvent à elle.", "alts": ["Ma grand-mère, je pense souvent à elle."], "why": "Penser à + a person: à elle." },
+            { "en": "The holiday? I'm thinking about it.", "x": "Les vacances ? J'y pense.", "alts": ["Les vacances ? J'y réfléchis.", "Les vacances, j'y pense."], "why": "Penser à + a thing: y." },
+            { "en": "I'll take care of it.", "x": "Je m'en occupe.", "alts": ["Je vais m'en occuper.", "Je m'en occuperai."], "why": "S'occuper de + a thing: en." },
+            { "en": "The drill? I need it on Saturday.", "x": "La perceuse ? J'en ai besoin samedi.", "alts": ["La perceuse, j'en ai besoin samedi.", "La perceuse ? J'en aurai besoin samedi."], "why": "Avoir besoin de + a thing: en." },
+            { "en": "I trust her.", "x": "Je lui fais confiance.", "why": "Faire confiance à + a person: lui." },
+            { "en": "Do you remember him? (to a friend)", "x": "Tu te souviens de lui ?", "alts": ["Est-ce que tu te souviens de lui ?", "Te souviens-tu de lui ?"], "why": "Se souvenir de + a person: de lui." },
+            { "en": "The watering can? We use it every day.", "x": "L'arrosoir ? Nous nous en servons tous les jours.", "alts": ["L'arrosoir ? On s'en sert tous les jours.", "L'arrosoir, nous nous en servons tous les jours.", "L'arrosoir, on s'en sert tous les jours."], "why": "Se servir de + a thing: en." },
+            { "en": "Let me know if you go away. (to a friend)", "x": "Préviens-moi si tu pars.", "alts": ["Préviens-moi si tu t'en vas.", "Si tu pars, préviens-moi."], "why": "Prévenir quelqu'un = to let someone know." },
+            { "en": "I've just bought some.", "x": "Je viens d'en acheter.", "why": "De + en before an infinitive: d'en." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "One or two words in each gap. These points come from A2 and the units before.",
+          "items": [
+            { "q": "Ta sœur ? Je l'ai ___ au marché ce matin. (voir)", "x": "vue", "en": "Your sister? I saw her at the market this morning.", "why": "L' = ta sœur, before avoir: vue." },
+            { "q": "Le marché ? J'___ vais tous les samedis.", "x": "y", "en": "The market? I go there every Saturday.", "why": "A place: y." },
+            { "q": "Des œufs ? J'___ ai acheté une douzaine.", "x": "en", "en": "Eggs? I bought a dozen.", "why": "An amount: en." },
+            { "q": "Tu es fatigué : tu ___ te reposer. (devoir)", "x": "devrais", "en": "You're tired: you ought to rest.", "why": "Advice: the conditional, tu devrais." },
+            { "q": "Il ___ a que deux chaises dans la salle.", "x": "n'y", "en": "There are only two chairs in the room.", "why": "Il n'y a que = there is only." },
+            { "q": "Je n'ai ___ idée. (no)", "x": "aucune", "en": "I have no idea.", "why": "Idée is feminine: aucune." },
+            { "q": "Si j'avais une perceuse, je te la ___. (prêter)", "x": "prêterais", "en": "If I had a drill, I'd lend it to you.", "why": "Si + imperfect, then the conditional." },
+            { "q": "Si nos voisins ___ plus serviables, on vivrait mieux. (être)", "x": "étaient", "en": "If our neighbours were more helpful, we'd live better.", "why": "Si + imperfect, never the conditional." },
+            { "q": "Mon voisin est ___. (a plumber)", "x": "plombier", "en": "My neighbour is a plumber.", "why": "No article after être with a job." },
+            { "q": "J'aime ___ voisins serviables.", "x": "les", "en": "I like helpful neighbours.", "why": "A general statement takes les." },
+            { "q": "___ bricolage, c'est sa passion.", "x": "Le", "en": "DIY is his passion.", "why": "A general statement takes le." },
+            { "q": "Il n'a ___ frère ni sœur.", "x": "ni", "en": "He has neither a brother nor a sister.", "why": "Ne ... ni ... ni." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "A neighbour is going away. Write what you'll do for her: the plants, a pet, the post. Use y or en at least twice.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "y or en: je m'en occupe, j'y penserai", "type": "regex", "pattern": "(?<!\\p{L})(?:(?:[mtsnjl]['’])?(?:y|en)\\s+\\p{L}|[mtsnjl]['’](?:y|en)(?!\\p{L}))", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Ma voisine part en vacances pendant deux semaines, et elle m'a laissé un double des clés. Les plantes ? Je vais les arroser tous les deux jours. Son chat ? Je m'en occupe : je vais le nourrir matin et soir. Le courrier ? J'y penserai, et je le mettrai sur sa table."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-05-story",
+      "title": "Un coup de main",
+      "band": "B1",
+      "recap": "Lucien has read the whole novel and found in it words that only Rachid and he knew. Who wrote it? The typescript stops at a heading, « Chapitre 14 », with nothing below it: the last chapter is missing.",
+      "cast": [
+        ["Claire", "owns the bookshop « Le Temps de lire », which may have to close"],
+        ["Bruno", "the postman"],
+        ["Jeanne", "watchmaker, Lucien's partner in the shop"],
+        ["Karim", "history teacher, Nina's friend"],
+        ["Théo", "Claire's son, a boarder at Morteau"],
+        ["Nina", "works in the bookshop"],
+        ["Lucien", "the old watchmaker"],
+        ["Leïla", "Samia's grandmother, Rachid's widow"],
+        ["Samia", "Nina's flatmate"]
+      ],
+      "paras": [
+        [
+          { "x": "En novembre, toute la rue connaissait la nouvelle : la librairie de Claire était peut-être en danger.", "en": "In November the whole street knew the news: Claire's bookshop might be in danger." },
+          { "x": "Claire n'en avait parlé à personne. Mais Bruno le facteur, lui, l'avait dit à tout le monde.", "en": "Claire hadn't talked about it to anyone. But Bruno the postman had told everyone." },
+          { "x": "Et tout à coup, tout le monde a voulu aider.", "en": "And suddenly everyone wanted to help." }
+        ],
+        [
+          { "x": "Le boulanger d'en face a prêté des tables pour une soirée de lecture.", "en": "The baker opposite lent some tables for a reading evening." },
+          { "x": "Jeanne avait de vieilles lampes dans sa cave : elle les a prêtées à Claire, et elle les lui a apportées elle-même, une par une.", "en": "Jeanne had some old lamps in her cellar: she lent them to Claire, and she brought them to her herself, one by one." },
+          { "x": "Un samedi, Karim est venu avec six de ses élèves, et ils ont repeint la salle de lecture en jaune.", "en": "One Saturday Karim came with six of his pupils, and they repainted the reading room yellow." },
+          { "x": "Un vieux monsieur de l'immeuble d'en face, un électricien à la retraite, a installé de nouvelles lumières dans toute la boutique.", "en": "An old man from the building opposite, a retired electrician, put in new lights all over the shop." },
+          { "x": "Claire a voulu lui donner une enveloppe avec de l'argent, mais il l'a refusée.", "en": "Claire wanted to give him an envelope with some money in it, but he refused it." },
+          { "x": "« Gardez-la pour la boutique », a dit le vieux monsieur.", "en": "\"Keep it for the shop,\" said the old man." }
+        ],
+        [
+          { "x": "Un vendredi soir, Théo est rentré de Morteau avec une boîte en bois.", "en": "One Friday evening Théo came home from Morteau with a wooden box." },
+          { "x": "Il avait fait une fente dans le couvercle, et il avait écrit dessus : « Pour la librairie ».", "en": "He had made a slot in the lid, and he had written on it: \"For the bookshop\"." },
+          { "x": "Il l'a posée sur le comptoir, à côté de la caisse.", "en": "He put it on the counter, next to the till." },
+          { "x": "Claire l'a regardée longtemps. Elle n'a rien dit, mais elle ne l'a pas enlevée.", "en": "Claire looked at it for a long time. She said nothing, but she didn't take it away." },
+          { "x": "Le lundi suivant, il y avait déjà des pièces et deux billets dedans.", "en": "By the following Monday there were already coins and two notes in it." }
+        ],
+        [
+          { "x": "Nina, elle, pensait toujours au roman.", "en": "Nina kept thinking about the novel." },
+          { "x": "Elle voulait le montrer à Leïla, mais elle avait peur de faire de la peine à Lucien.", "en": "She wanted to show it to Leïla, but she was afraid of hurting Lucien." },
+          { "x": "Un soir, elle le lui a demandé.", "en": "One evening she asked him." },
+          { "x": "Lucien y a pensé toute la soirée. Puis il est monté frapper à sa porte.", "en": "Lucien thought about it all evening. Then he went upstairs and knocked at her door." },
+          { "x": "Montre-le-lui. Mais ne lui dis pas ce que j'en pense.", "en": "Show it to her. But don't tell her what I think of it.", "s": "Lucien" }
+        ],
+        [
+          { "x": "Le dimanche suivant, Nina et Samia le lui ont apporté à la maison de retraite.", "en": "The following Sunday, Nina and Samia took it to her at the care home." },
+          { "x": "Leïla a lu lentement, ses lunettes au bout du nez, et pendant une heure, elle n'a pas dit un mot.", "en": "Leïla read slowly, her glasses on the end of her nose, and for an hour she didn't say a word." },
+          { "x": "Puis elle a posé le doigt sur une page : dans le roman, Saïd chante quand il se rase.", "en": "Then she put her finger on a page: in the novel, Saïd sings when he shaves." },
+          { "x": "C'est Rachid. Celui qui a écrit ça l'a connu.", "en": "It's Rachid. Whoever wrote this knew him.", "s": "Leïla" },
+          { "x": "Elle était en colère et émue en même temps. Son mari, dans le livre d'un inconnu ? Ça ne lui plaisait pas du tout.", "en": "She was angry and moved at the same time. Her husband, in a stranger's book? She didn't like that at all." },
+          { "x": "Je peux le garder jusqu'à dimanche prochain ? Je vous le rendrai.", "en": "May I keep it until next Sunday? I'll give it back to you.", "s": "Leïla" }
+        ],
+        [
+          { "x": "Nina et Samia étaient déjà à la porte quand Leïla les a rappelées.", "en": "Nina and Samia were already at the door when Leïla called them back." },
+          { "x": "Entre deux pages, vers la fin, il y avait une lettre pliée en quatre.", "en": "Between two pages, near the end, there was a letter folded in four." },
+          { "x": "C'était le papier à lettres d'un éditeur de Lyon, les Éditions Henri Brun.", "en": "It was the headed paper of a publisher in Lyon, Éditions Henri Brun." },
+          { "x": "La lettre datait de 1981, et elle commençait par « Chère Madame ».", "en": "The letter was dated 1981, and it began \"Chère Madame\"." },
+          { "x": "Leïla la leur a donnée sans un mot.", "en": "Leïla gave it to them without a word." }
+        ]
+      ],
+      "gloss": [
+        { "x": "en danger", "en": "in danger" },
+        { "x": "d'en face", "en": "opposite, across the street" },
+        { "x": "une soirée de lecture", "en": "a reading evening" },
+        { "x": "repeindre", "en": "to repaint" },
+        { "x": "un électricien à la retraite", "en": "a retired electrician" },
+        { "x": "une fente", "en": "a slot" },
+        { "x": "le couvercle", "en": "the lid" },
+        { "x": "faire de la peine à", "en": "to hurt (someone's feelings)" },
+        { "x": "ce que j'en pense", "en": "what I think of it" },
+        { "x": "se raser", "en": "to shave" },
+        { "x": "celui qui", "en": "the person who, whoever" },
+        { "x": "ému / émue", "en": "moved, touched" },
+        { "x": "un inconnu / une inconnue", "en": "a stranger" },
+        { "x": "plié / pliée en quatre", "en": "folded in four" },
+        { "x": "un éditeur", "en": "a publisher (not an editor)" },
+        { "x": "dater de", "en": "to date from" }
+      ],
+      "questions": [
+        { "q": "Who told the street about the bookshop?", "options": ["Claire", "Théo", "Bruno"], "answer": 2 },
+        { "q": "What did Karim do?", "options": ["He repainted the reading room with his pupils.", "He lent tables.", "He put in new lights."], "answer": 0 },
+        { "q": "Why did the old electrician refuse the envelope?", "options": ["He was angry with Claire.", "He wanted the money to stay with the shop.", "He had already been paid."], "answer": 1 },
+        { "q": "What did Claire do with Théo's box?", "options": ["She gave it back to him.", "She hid it in a drawer.", "She left it on the counter."], "answer": 2 },
+        { "q": "What did Lucien ask Nina not to do?", "options": ["Tell Leïla what he thinks of the novel", "Show the novel to Leïla", "Read the end of the novel"], "answer": 0 },
+        { "q": "How did Leïla recognise Rachid?", "options": ["The novel gives his real name.", "Saïd sings when he shaves.", "Saïd has a moustache."], "answer": 1 },
+        { "q": "How did Leïla feel?", "options": ["Angry and moved", "Calm and happy", "Bored"], "answer": 0 },
+        { "q": "What was between two pages near the end? Answer in French.", "accept": ["une lettre", "Une lettre.", "une lettre pliée en quatre", "une lettre de 1981", "une lettre d'un éditeur", "une lettre d'un éditeur de Lyon", "une lettre des Éditions Henri Brun", "Il y avait une lettre.", "Il y avait une lettre pliée en quatre."] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-05-t1",
+      "title": "Le panneau du hall",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "À prêter : une grande échelle et une perceuse.", "en": "To lend: a big ladder and a drill." },
+          { "x": "Si vous en avez besoin, demandez-les-moi : je vous les prête volontiers pour un week-end.", "en": "If you need them, ask me for them: I'm happy to lend them to you for a weekend." },
+          { "x": "Une seule règle : rendez-les-moi propres !", "en": "Just one rule: give them back to me clean!" },
+          { "x": "Paul Mercier, 2e étage, porte de gauche", "en": "Paul Mercier, 2nd floor, door on the left" }
+        ],
+        [
+          { "x": "Chat perdu", "en": "Lost cat" },
+          { "x": "Notre chat Moustache a disparu mardi soir. Il est gris et blanc, et il a peur des gens.", "en": "Our cat Moustache disappeared on Tuesday evening. He's grey and white, and he's afraid of people." },
+          { "x": "Si vous le voyez, ne l'attrapez pas : prévenez-nous, appartement 5.", "en": "If you see him, don't try to catch him: let us know, flat 5." },
+          { "x": "Merci de tout cœur ! La famille Diallo", "en": "Thank you with all our hearts! The Diallo family" }
+        ],
+        [
+          { "x": "La gardienne, Madame Lopes, est dans sa loge du lundi au vendredi, de 8 h à 12 h et de 14 h à 17 h.", "en": "The caretaker, Madame Lopes, is in her lodge from Monday to Friday, from 8 to 12 and from 2 to 5." },
+          { "x": "Vous attendez un colis et vous n'êtes pas là ? Pas de problème : le facteur le lui laisse, et elle vous le garde jusqu'au soir.", "en": "Expecting a parcel and you're out? No problem: the postman leaves it with her, and she keeps it for you until the evening." }
+        ],
+        [
+          { "x": "Copropriété : visite du plombier", "en": "Owners' notice: the plumber's visit" },
+          { "x": "Le plombier passera dans tous les appartements le mardi 17 novembre, entre 9 h et 12 h, pour vérifier les tuyaux.", "en": "The plumber will come round all the flats on Tuesday 17 November, between 9 and 12, to check the pipes." },
+          { "x": "Si vous êtes absent ce jour-là, laissez un double de vos clés à la gardienne : elle le lui donnera.", "en": "If you're out that day, leave a spare set of your keys with the caretaker: she'll give it to him." }
+        ],
+        [
+          { "x": "Qui pourrait me rendre service ?", "en": "Who could do me a favour?" },
+          { "x": "Je pars dix jours à Nantes, chez mon fils, et mes tomates sur le balcon ont besoin d'eau tous les soirs.", "en": "I'm going to my son's in Nantes for ten days, and my tomatoes on the balcony need water every evening." },
+          { "x": "Je laisserai l'arrosoir et un double des clés chez la gardienne.", "en": "I'll leave the watering can and a spare set of keys with the caretaker." },
+          { "x": "En échange, je vous donnerai des tomates, bien sûr ! Monsieur Garnier, 4e étage", "en": "In return I'll give you some tomatoes, of course! Monsieur Garnier, 4th floor" }
+        ],
+        [
+          { "x": "Librairie « Le Temps de lire » : soirée de lecture", "en": "\"Le Temps de lire\" bookshop: a reading evening" },
+          { "x": "Le vendredi 27 novembre, à 19 h, venez avec un livre que vous aimez, et lisez-nous-en une page !", "en": "On Friday 27 November, at 7 pm, come with a book you love, and read us a page of it!" },
+          { "x": "Entrée libre. Les tables, c'est la boulangerie d'en face qui nous les prête, et le café, c'est nous qui vous l'offrons.", "en": "Free entry. The tables are lent to us by the baker's opposite, and the coffee is on us." }
+        ]
+      ],
+      "gloss": [
+        { "x": "de tout cœur", "en": "with all our hearts" },
+        { "x": "une loge", "en": "a caretaker's lodge" },
+        { "x": "un tuyau / des tuyaux", "en": "a pipe" },
+        { "x": "en échange", "en": "in return" },
+        { "x": "l'entrée libre (f)", "en": "free entry" }
+      ],
+      "questions": [
+        { "q": "What does Paul Mercier ask?", "options": ["That you come on Saturday", "That you give his tools back clean", "That you pay for the ladder"], "answer": 1 },
+        { "q": "What should you do if you see Moustache?", "options": ["Tell the family in flat 5", "Catch him and bring him to flat 5", "Give him some food"], "answer": 0 },
+        { "q": "When is the caretaker not in her lodge?", "options": ["On Monday mornings", "At 3 pm on Wednesdays", "At 1 pm on Tuesdays"], "answer": 2 },
+        { "q": "What happens to your parcel if you're out?", "options": ["The postman takes it back to the post office.", "The postman leaves it at your door.", "The caretaker keeps it for you."], "answer": 2 },
+        { "q": "Why is the plumber coming?", "options": ["To check the pipes", "To repair a leak in flat 5", "To change the locks"], "answer": 0 },
+        { "q": "What will Monsieur Garnier give in return?", "options": ["Money", "Some tomatoes", "His watering can"], "answer": 1 },
+        { "q": "What must you bring to the reading evening? Answer in French.", "accept": ["un livre", "Un livre.", "un livre que vous aimez", "un livre qu'on aime", "un livre qu'on aime bien", "Il faut apporter un livre.", "un livre qu'on aime beaucoup"] }
+      ]
+    },
+    {
+      "id": "b1-05-t2",
+      "title": "Entre voisins, on se prête tout",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Une échelle, une perceuse, un double des clés : dans une petite rue de Dole, les voisins se prêtent presque tout.", "en": "A ladder, a drill, a spare set of keys: in a little street in Dole, the neighbours lend each other almost everything." },
+          { "x": "Depuis trois ans, huit familles partagent aussi un potager au bout de la rue. Deux voisins nous racontent.", "en": "For three years eight families have also shared a vegetable garden at the end of the street. Two neighbours tell us about it." }
+        ],
+        [
+          { "x": "Odette a soixante et onze ans, et elle habite la rue depuis 1980.", "en": "Odette is seventy-one, and she has lived in the street since 1980." },
+          { "x": "« Ma tondeuse ? Je la prête à tout le monde. Je ne m'en sers presque plus, à cause de mon dos.", "en": "\"My lawnmower? I lend it to everyone. I hardly use it any more, because of my back." },
+          { "x": "Mes clés, je les ai données à Malik, le jeune voisin d'en face. Je lui fais confiance : quand je pars chez ma sœur, il nourrit mon chat et il arrose mes tomates.", "en": "My keys, I gave them to Malik, the young neighbour opposite. I trust him: when I go to my sister's, he feeds my cat and waters my tomatoes." },
+          { "x": "Et mes livres ? Ça, jamais. On ne me les rend pas ! »", "en": "And my books? Never. People don't give them back!\"" }
+        ],
+        [
+          { "x": "Malik, trente-quatre ans, est plombier.", "en": "Malik, thirty-four, is a plumber." },
+          { "x": "« Moi, je prête surtout mes outils : ma perceuse, mes tournevis, mon échelle. Les voisins me les demandent, et je les leur prête avec plaisir.", "en": "\"Me, I mostly lend my tools: my drill, my screwdrivers, my ladder. The neighbours ask me for them, and I'm glad to lend them." },
+          { "x": "Quand quelqu'un a une fuite, on m'appelle. Je ne fais pas payer les voisins : en échange, on me donne des légumes du potager.", "en": "When someone has a leak, they call me. I don't charge the neighbours: in return, they give me vegetables from the garden." },
+          { "x": "Ma voiture ? Non. Je ne la prête à personne.", "en": "My car? No. I don't lend it to anybody." },
+          { "x": "Je pense souvent à mon grand-père : dans son village, tout le monde se prêtait tout. Ici, c'est un peu pareil. »", "en": "I often think of my grandfather: in his village everyone lent everyone everything. Here it's a bit the same.\"" }
+        ],
+        [
+          { "x": "Au potager, les huit familles se partagent l'eau, les outils et le travail.", "en": "In the vegetable garden the eight families share the water, the tools and the work." },
+          { "x": "Il y a quelques règles : on rend les outils propres, on prévient les autres quand on part, et on ne se moque pas des légumes du voisin.", "en": "There are a few rules: you give the tools back clean, you let the others know when you go away, and you don't make fun of your neighbour's vegetables." },
+          { "x": "Et en été, il y a trop de courgettes pour huit familles : on en donne à toute la rue.", "en": "And in summer there are too many courgettes for eight families: they give some to the whole street." }
+        ]
+      ],
+      "gloss": [
+        { "x": "se prêter", "en": "to lend each other" },
+        { "x": "à cause de", "en": "because of" },
+        { "x": "faire payer", "en": "to charge (someone)" },
+        { "x": "pareil / pareille", "en": "the same" },
+        { "x": "se partager", "en": "to share (among themselves)" },
+        { "x": "une courgette", "en": "a courgette" }
+      ],
+      "questions": [
+        { "q": "Why does Odette hardly use her lawnmower any more?", "options": ["It doesn't work.", "Because of her back", "She has no garden now."], "answer": 1 },
+        { "q": "What does Malik do when Odette goes to her sister's?", "options": ["He mows her lawn.", "He keeps her books.", "He feeds her cat and waters her tomatoes."], "answer": 2 },
+        { "q": "Why doesn't Odette lend her books?", "options": ["People don't give them back.", "They're too old.", "She reads them every day."], "answer": 0 },
+        { "q": "How is Malik paid when he repairs a neighbour's leak?", "options": ["With money", "With a meal", "With vegetables from the garden"], "answer": 2 },
+        { "q": "Who does Malik lend his car to?", "options": ["To nobody", "To Odette", "To the families of the garden"], "answer": 0 },
+        { "q": "Which is one of the rules of the garden?", "options": ["Nobody may go away in summer.", "Tell the others when you go away.", "Each family has its own tools."], "answer": 1 },
+        { "q": "What do they do with the extra courgettes? Answer in French.", "accept": ["Ils en donnent à toute la rue.", "on en donne à toute la rue", "Ils les donnent à toute la rue.", "ils en donnent à la rue", "ils en donnent aux voisins", "Ils les donnent aux voisins.", "On les donne à toute la rue."] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-05-h1",
+      "title": "Dans l'escalier",
+      "band": "B1",
+      "kind": "conversation",
+      "speakersNote": "Madame Bonnet, a neighbour from the house next door, and Jeanne, on the stairs at 12, rue du Cadran.",
+      "paras": [
+        [
+          { "x": "Ah, Madame Roussel, je vous cherchais ! Vous avez une minute ?", "en": "Ah, Madame Roussel, I was looking for you! Have you got a minute?", "s": "Madame Bonnet" },
+          { "x": "Bien sûr. Qu'est-ce qui se passe ?", "en": "Of course. What's happening?", "s": "Jeanne" },
+          { "x": "Je pars demain chez ma fille, à Lille, pour trois semaines. Elle vient d'avoir un bébé.", "en": "I'm going to my daughter's in Lille tomorrow, for three weeks. She's just had a baby.", "s": "Madame Bonnet" },
+          { "x": "Félicitations ! Et vous avez besoin de quelqu'un pour l'appartement ?", "en": "Congratulations! And you need someone for the flat?", "s": "Jeanne" },
+          { "x": "Voilà. Mes clés, je peux vous les laisser ? J'en ai deux : celle de l'appartement et celle de la boîte aux lettres.", "en": "That's it. My keys, can I leave them with you? I've got two: the one for the flat and the one for the letter box.", "s": "Madame Bonnet" },
+          { "x": "Laissez-les-moi, pas de problème. Et vos plantes ?", "en": "Leave them with me, no problem. And your plants?", "s": "Jeanne" },
+          { "x": "Il y en a huit, dans le salon. Il faut les arroser deux fois par semaine, pas plus. L'arrosoir est sous l'évier.", "en": "There are eight, in the sitting room. They need watering twice a week, no more. The watering can is under the sink.", "s": "Madame Bonnet" }
+        ],
+        [
+          { "x": "Et Pacha ? Je m'en occupe aussi ?", "en": "And Pacha? Shall I look after him too?", "s": "Jeanne" },
+          { "x": "Non, non. Vous n'avez pas le temps, avec la boutique. La petite Samia, du deuxième, va le prendre chez elle. Elle l'adore, et je le lui ai déjà demandé.", "en": "No, no. You haven't got time, with the shop. Young Samia, from the second floor, is going to have him at her place. She adores him, and I've already asked her.", "s": "Madame Bonnet" },
+          { "x": "Très bien. Et le courrier, je vous le mets où ?", "en": "Very good. And the post, where shall I put it for you?", "s": "Jeanne" },
+          { "x": "Sur la table de la cuisine. Mais s'il y a une lettre de la banque, ouvrez-la et lisez-la-moi au téléphone, s'il vous plaît.", "en": "On the kitchen table. But if there's a letter from the bank, open it and read it to me on the phone, please.", "s": "Madame Bonnet" },
+          { "x": "D'accord. Je vous appellerai le soir, après huit heures.", "en": "All right. I'll call you in the evening, after eight.", "s": "Jeanne" }
+        ],
+        [
+          { "x": "Ah, et j'allais oublier : le plombier vient mardi à dix heures, pour la fuite de la salle de bains. Vous pourriez lui ouvrir ?", "en": "Oh, and I nearly forgot: the plumber is coming on Tuesday at ten, for the leak in the bathroom. Could you let him in?", "s": "Madame Bonnet" },
+          { "x": "Mardi à dix heures, je suis à la boutique. Mais Lucien peut monter : je le lui demanderai ce soir.", "en": "On Tuesday at ten I'm at the shop. But Lucien can go up: I'll ask him tonight.", "s": "Jeanne" },
+          { "x": "Merci mille fois. Vous me rendez un vrai service. Je vous rapporterai quelque chose de Lille.", "en": "Thank you so much. You're doing me a real favour. I'll bring you something back from Lille.", "s": "Madame Bonnet" },
+          { "x": "Ne vous inquiétez pas pour ça. Rapportez-nous surtout des photos du bébé !", "en": "Don't worry about that. Above all, bring us back some photos of the baby!", "s": "Jeanne" }
+        ]
+      ],
+      "gloss": [
+        { "x": "celle de", "en": "the one for" },
+        { "x": "prendre chez elle", "en": "to have at her place" },
+        { "x": "j'allais oublier", "en": "I nearly forgot" },
+        { "x": "ouvrir à quelqu'un", "en": "to let someone in" },
+        { "x": "rapporter", "en": "to bring back" }
+      ],
+      "questions": [
+        { "q": "Why is Madame Bonnet going away?", "options": ["She's going on holiday.", "Her daughter has just had a baby.", "She has to see a doctor in Lille."], "answer": 1 },
+        { "q": "How long will she be away?", "options": ["Three weeks", "Ten days", "Two weeks"], "answer": 0 },
+        { "q": "What does Jeanne get from Madame Bonnet?", "options": ["One key, for the flat", "The cat", "Two keys"], "answer": 2 },
+        { "q": "How often must the plants be watered?", "options": ["Every day", "Twice a week", "Once a week"], "answer": 1 },
+        { "q": "Who will have the cat?", "options": ["Jeanne", "Lucien", "Samia"], "answer": 2 },
+        { "q": "What must Jeanne do with a letter from the bank?", "options": ["Open it and read it to her on the phone", "Send it to Lille", "Leave it on the kitchen table unopened"], "answer": 0 },
+        { "q": "Why can't Jeanne let the plumber in herself?", "options": ["She'll be at the shop.", "She doesn't have the key.", "She doesn't like plumbers."], "answer": 0 },
+        { "q": "Who is Jeanne going to ask to let the plumber in? Answer in French.", "accept": ["Lucien", "Lucien.", "C'est Lucien.", "à Lucien", "Elle va le demander à Lucien.", "Elle va demander à Lucien."] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-05-d1",
+      "title": "The neighbours' week",
+      "lines": [
+        { "x": "Bruno le facteur l'avait dit à tout le monde.", "en": "Bruno the postman had told everyone." },
+        { "x": "Le boulanger d'en face a prêté des tables pour une soirée de lecture.", "en": "The baker opposite lent some tables for a reading evening." },
+        { "x": "Jeanne avait de vieilles lampes dans sa cave.", "en": "Jeanne had some old lamps in her cellar." },
+        { "x": "Elle les lui a apportées elle-même, une par une.", "en": "She brought them to her herself, one by one." },
+        { "x": "Claire a voulu lui donner une enveloppe, mais il l'a refusée.", "en": "Claire wanted to give him an envelope, but he refused it." },
+        { "x": "Théo a posé la boîte sur le comptoir, à côté de la caisse.", "en": "Théo put the box on the counter, next to the till." },
+        { "x": "Le lundi suivant, il y avait déjà des pièces dedans.", "en": "By the following Monday there were already coins in it." },
+        { "x": "Nina pensait toujours au roman, et elle voulait le montrer à Leïla.", "en": "Nina kept thinking about the novel, and she wanted to show it to Leïla." },
+        { "x": "Montre-le-lui. Mais ne lui dis pas ce que j'en pense.", "en": "Show it to her. But don't tell her what I think of it." },
+        { "x": "Leïla a lu lentement, ses lunettes au bout du nez.", "en": "Leïla read slowly, her glasses on the end of her nose." },
+        { "x": "Dans le roman, il y avait une lettre pliée en quatre.", "en": "In the novel there was a letter folded in four." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-05-tr1",
+      "title": "A note in the window",
+      "intro": "Claire puts a note in the bookshop window to thank the neighbours. To repaint: repeindre. A reading evening: une soirée de lecture.",
+      "lines": [
+        { "en": "A big thank-you to all our neighbours!", "x": "Un grand merci à tous nos voisins !", "alts": ["Un grand merci à tous nos voisins.", "Merci beaucoup à tous nos voisins !", "Merci beaucoup à tous nos voisins."] },
+        { "en": "The baker opposite lent us some tables, and Jeanne lent us her lamps.", "x": "Le boulanger d'en face nous a prêté des tables, et Jeanne nous a prêté ses lampes.", "alts": ["Le boulanger d'en face nous a prêté des tables et Jeanne nous a prêté ses lampes.", "Le boulanger d'en face nous a prêté des tables, et Jeanne ses lampes.", "Le boulanger d'en face nous a prêté des tables, et Jeanne nous a prêté ses vieilles lampes."] },
+        { "en": "Karim's pupils repainted the reading room.", "x": "Les élèves de Karim ont repeint la salle de lecture.", "alts": ["Les élèves de Karim ont repeint la salle de lecture en jaune."] },
+        { "en": "Our neighbour from the building opposite put in the new lights, and he didn't want any money.", "x": "Notre voisin de l'immeuble d'en face a installé les nouvelles lumières, et il n'a pas voulu d'argent.", "alts": ["Notre voisin de l'immeuble d'en face a installé les nouvelles lumières et il n'a pas voulu d'argent.", "Notre voisin de l'immeuble d'en face a installé les nouvelles lumières, et il ne voulait pas d'argent.", "Notre voisin de l'immeuble d'en face a installé les nouvelles lumières, et il n'a rien voulu."] },
+        { "en": "The tables? We'll give them back to him on Saturday, after the reading evening.", "x": "Les tables ? Nous les lui rendrons samedi, après la soirée de lecture.", "alts": ["Les tables ? On les lui rendra samedi, après la soirée de lecture.", "Les tables ? Nous allons les lui rendre samedi, après la soirée de lecture.", "Les tables, nous les lui rendrons samedi, après la soirée de lecture.", "Les tables ? Nous les lui rendrons samedi après la soirée de lecture."] },
+        { "en": "Come and see the new reading room on Friday 27 November, at 7 pm.", "x": "Venez voir la nouvelle salle de lecture le vendredi 27 novembre, à 19 h.", "alts": ["Venez voir la nouvelle salle de lecture vendredi 27 novembre, à 19 h.", "Venez voir la nouvelle salle de lecture le vendredi 27 novembre à 19 h.", "Venez voir la nouvelle salle de lecture le vendredi 27 novembre, à 19 heures.", "Venez voir la nouvelle salle de lecture le vendredi 27 novembre à 19 heures.", "Venez voir la nouvelle salle de lecture le vendredi 27 novembre, à sept heures du soir."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-05-b1",
+      "title": "While she's away",
+      "sents": [
+        { "x": "Ma voisine part trois semaines, et elle m'a laissé ses clés.", "en": "My neighbour is going away for three weeks, and she has left me her keys." },
+        { "x": "Elle me les a données hier soir, avec une longue liste.", "en": "She gave them to me last night, with a long list." },
+        { "x": "Je dois arroser ses plantes tous les deux jours et nourrir son chat.", "en": "I have to water her plants every other day and feed her cat." },
+        { "x": "Ses outils sont dans un placard de la cuisine : elle s'en sert rarement.", "en": "Her tools are in a cupboard in the kitchen: she rarely uses them." },
+        { "x": "Si j'ai besoin de son échelle, je peux la prendre.", "en": "If I need her ladder, I can take it." },
+        { "x": "Je vais aussi prévenir le gardien, et je lui donnerai son numéro.", "en": "I'm also going to let the caretaker know, and I'll give him her number." },
+        { "x": "Ma voisine me fait confiance, et moi aussi, je lui fais confiance.", "en": "My neighbour trusts me, and I trust her too." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-05-s1",
+      "title": "At the neighbour's door",
+      "brief": "You need a drill for the weekend, and you knock at your neighbour's door. Say vous.",
+      "turns": [
+        {
+          "npc": "Bonjour ! Qu'est-ce que je peux faire pour vous ?",
+          "npcEn": "Hello! What can I do for you?",
+          "intent": "Say hello, and ask whether he could lend you his drill for the weekend.",
+          "accept": ["Bonjour, monsieur. Est-ce que vous pourriez me prêter votre perceuse pour le week-end ?", "Bonjour ! Excusez-moi de vous déranger. Vous pourriez me prêter votre perceuse ce week-end ?", "Bonsoir, monsieur. Ça vous dérangerait de me prêter votre perceuse pour le week-end ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])perceuses?(?![\\p{L}\\d])", "flags": "iu", "label": "what: his drill, sa perceuse" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])pr[êe]t(?:er|ez|eriez)(?![\\p{L}\\d])", "flags": "iu", "label": "ask to borrow it: me prêter" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Ma perceuse ? Oui, peut-être. Vous en avez besoin pour quoi ?",
+          "npcEn": "My drill? Yes, perhaps. What do you need it for?",
+          "intent": "Say you want to put up two shelves in your kitchen.",
+          "accept": ["J'en ai besoin pour installer deux étagères dans ma cuisine.", "Je voudrais mettre deux étagères dans ma cuisine.", "C'est pour deux étagères dans la cuisine."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])[ée]tag[èe]res?(?![\\p{L}\\d])", "flags": "iu", "label": "what for: shelves, des étagères" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])cuisine(?![\\p{L}\\d])", "flags": "iu", "label": "where: your kitchen" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "D'accord, je vous la prête. Mais à une condition : rendez-la-moi dimanche soir, j'en ai besoin lundi matin.",
+          "npcEn": "All right, I'll lend it to you. But on one condition: give it back to me on Sunday evening, I need it on Monday morning.",
+          "intent": "Say of course: you'll give it back to him on Sunday evening.",
+          "accept": ["Bien sûr, je vous la rendrai dimanche soir.", "Pas de problème : je vous la rends dimanche soir.", "D'accord, je vous la rapporterai dimanche soir, promis."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:rendrai|rends|rendre|rapporterai|rapporte)(?![\\p{L}\\d])", "flags": "iu", "label": "give it back: je vous la rendrai" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])dimanche(?![\\p{L}\\d])", "flags": "iu", "label": "when: on Sunday" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Alors, regardez : on met la mèche ici, on appuie sur ce bouton, et on ne force jamais. Vous avez des vis ?",
+          "npcEn": "Right, look: you put the bit in here, you press this button, and you never force it. Have you got any screws?",
+          "intent": "Say no, you haven't got any, and ask him if he could give you some.",
+          "accept": ["Non, je n'en ai pas. Vous pourriez m'en donner ?", "Non, malheureusement, je n'en ai pas. Est-ce que vous pourriez m'en donner une dizaine ?", "Non, je n'en ai aucune. Vous pourriez m'en prêter ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:n['’]en|m['’]en)(?![\\p{L}\\d])", "flags": "iu", "label": "use en: je n'en ai pas, m'en donner" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:pourriez|pouvez|donner|donnez|pr[êe]ter)(?![\\p{L}\\d])", "flags": "iu", "label": "ask him to give you some" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bien sûr. Tenez, en voilà dix. Et une rallonge, vous en avez une ?",
+          "npcEn": "Of course. Here you are, here are ten. And an extension lead, have you got one?",
+          "intent": "Say yes, you've got one, and thank him.",
+          "accept": ["Oui, j'en ai une. Merci beaucoup !", "Oui, j'en ai une, merci. C'est très gentil.", "Oui, ça, j'en ai une. Merci mille fois !"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])j['’]en\\s+ai(?![\\p{L}\\d])", "flags": "iu", "label": "say you've got one: j'en ai une" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "thank him" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Alors bon bricolage !",
+          "npcEn": "Well, happy DIY!",
+          "intent": "Thank him again, and offer to water his plants when he is away.",
+          "accept": ["Merci encore ! Et quand vous partirez en vacances, je pourrai arroser vos plantes.", "Merci beaucoup. Si vous partez cet été, je peux arroser vos plantes, avec plaisir.", "Encore merci ! Je vous rendrai la pareille : j'arroserai vos plantes pendant vos vacances."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "thank him again" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:arros\\p{L}*|plantes?)(?![\\p{L}\\d])", "flags": "iu", "label": "offer: water his plants" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-05-k1",
+      "title": "Neighbours and help",
+      "brief": "The DELF B1 guided interview: you and your neighbours. Say two or three sentences each time, and six to eight for the two minute talk.",
+      "prompts": [
+        {
+          "x": "Où habitez-vous, et est-ce que vous connaissez vos voisins ?",
+          "en": "Where do you live, and do you know your neighbours?",
+          "s": "Karim",
+          "hints": ["J'habite dans un immeuble, une maison ...", "Je connais bien ...", "Je ne connais pas ..."],
+          "model": [
+            { "x": "J'habite dans un petit immeuble à Manchester, au troisième étage.", "en": "I live in a small block of flats in Manchester, on the third floor." },
+            { "x": "Je connais bien ma voisine de palier : nous prenons un café ensemble le dimanche.", "en": "I know my next-door neighbour well: we have a coffee together on Sundays." },
+            { "x": "Les autres, je leur dis bonjour dans l'escalier, c'est tout.", "en": "The others, I say hello to them on the stairs, that's all." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que vous prêtez facilement, et qu'est-ce que vous ne prêtez jamais ? Pourquoi ?",
+          "en": "What do you lend easily, and what do you never lend? Why?",
+          "s": "Claire",
+          "hints": ["Je prête facilement ...", "Je ne prête jamais ...", "parce que ..."],
+          "model": [
+            { "x": "Je prête facilement mes livres et mes outils.", "en": "I lend my books and my tools easily." },
+            { "x": "Mais je ne prête jamais ma voiture, parce que j'en ai besoin tous les jours pour aller au travail.", "en": "But I never lend my car, because I need it every day to go to work." }
+          ]
+        },
+        {
+          "x": "Racontez une fois où quelqu'un vous a aidé, ou une fois où vous avez aidé quelqu'un. Parlez pendant deux minutes.",
+          "en": "Tell about a time someone helped you, or a time you helped someone. Speak for two minutes.",
+          "s": "Karim",
+          "hints": ["Il y a deux ans, ...", "Je ne pouvais pas ...", "Ma voisine m'a ...", "Pour la remercier, ..."],
+          "model": [
+            { "x": "Il y a deux ans, je suis tombé de vélo, et j'ai eu le bras dans le plâtre pendant six semaines.", "en": "Two years ago I fell off my bike, and I had my arm in plaster for six weeks." },
+            { "x": "Je ne pouvais ni faire mes courses ni porter mes sacs.", "en": "I could neither do my shopping nor carry my bags." },
+            { "x": "Le lendemain, ma voisine, une dame de soixante-dix ans, a frappé à ma porte.", "en": "The next day my neighbour, a lady of seventy, knocked at my door." },
+            { "x": "Elle m'a proposé de faire mes courses, et je lui ai donné ma liste.", "en": "She offered to do my shopping, and I gave her my list." },
+            { "x": "Tous les mardis, elle me les apportait, et elle ne voulait pas d'argent.", "en": "Every Tuesday she brought it to me, and she didn't want any money." },
+            { "x": "Pour la remercier, je lui ai offert un bouquet de roses.", "en": "To thank her, I gave her a bunch of roses." },
+            { "x": "Depuis, nous prenons le thé ensemble chaque semaine.", "en": "Since then we've had tea together every week." }
+          ]
+        },
+        {
+          "x": "Est-ce que vous avez déjà emprunté quelque chose sans le rendre ?",
+          "en": "Have you ever borrowed something and not given it back?",
+          "s": "Claire",
+          "hints": ["Oui, un jour, j'ai emprunté ...", "Je ne le lui ai jamais rendu.", "Non, jamais : je rends toujours ..."],
+          "model": [
+            { "x": "Oui, un jour, j'ai emprunté un livre à une collègue.", "en": "Yes, once I borrowed a book from a colleague." },
+            { "x": "Je l'ai oublié dans un train, et je ne le lui ai jamais rendu.", "en": "I left it on a train, and I never gave it back to her." },
+            { "x": "J'avais très honte, alors je lui en ai acheté un autre.", "en": "I was very ashamed, so I bought her another one." }
+          ]
+        },
+        {
+          "x": "Est-ce que vous laisseriez vos clés à vos voisins ? Pourquoi ?",
+          "en": "Would you leave your keys with your neighbours? Why?",
+          "s": "Karim",
+          "hints": ["Oui, je les leur laisserais ...", "Non, je ne les laisserais pas ...", "Je leur fais confiance."],
+          "model": [
+            { "x": "Oui, je les laisserais à ma voisine de palier, parce que je lui fais confiance.", "en": "Yes, I'd leave them with my next-door neighbour, because I trust her." },
+            { "x": "Elle a déjà un double des clés, et elle s'occupe de mon chat quand je pars.", "en": "She already has a spare set of keys, and she looks after my cat when I go away." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce que les voisins pourraient faire ensemble, là où vous habitez ?",
+          "en": "What could neighbours do together where you live?",
+          "s": "Claire",
+          "hints": ["On pourrait ...", "Ce serait bien de ...", "Il y a un jardin, une cour ..."],
+          "model": [
+            { "x": "On pourrait faire un petit potager dans la cour, derrière l'immeuble.", "en": "We could make a little vegetable garden in the yard behind the building." },
+            { "x": "On pourrait aussi partager les outils : personne n'a besoin de dix perceuses !", "en": "We could also share tools: nobody needs ten drills!" },
+            { "x": "Et une fête une fois par an, ce serait bien.", "en": "And a party once a year would be nice." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-05-w1",
+      "title": "A note on the board",
+      "prompt": "Write a message for the notice board of your building (vous, to all the neighbours). You're going away for two weeks: ask someone to water your plants and take in a parcel, say where the keys will be, and offer something in return. 160 to 180 words.",
+      "minWords": 160,
+      "maxWords": 200,
+      "plan": ["A greeting, who you are and where you live in the building.", "When you're away, and what you need.", "The plants: how often, where the watering can is.", "The parcel, and where the keys will be (two pronouns: je les laisserai au gardien, vous pouvez les lui demander).", "What you'll do in return.", "Thanks, and how to answer you. Check: vous all through, ne in every negative."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "A greeting", "type": "regex", "pattern": "(?<!\\p{L})(?:bonjour|chers|ch[èe]res|salut)(?!\\p{L})", "flags": "iu" },
+        { "label": "The plants", "type": "regex", "pattern": "plantes?|arros", "flags": "i" },
+        { "label": "The parcel", "type": "regex", "pattern": "(?<!\\p{L})(?:colis|paquets?)(?!\\p{L})", "flags": "iu" },
+        { "label": "Where the keys will be", "type": "regex", "pattern": "(?<!\\p{L})(?:cl[ée]s?|clefs?)(?!\\p{L})", "flags": "iu" },
+        { "label": "A polite request", "type": "regex", "pattern": "pourriez|pourrait|pourrais|d[ée]rangerait|auriez", "flags": "i" },
+        { "label": "Something in return", "type": "regex", "pattern": "[ée]change|pareille|rendrai|m['’]occuperai|apporterai|offrirai|je pourrai", "flags": "i" }
+      ],
+      "model": "Bonjour à tous, je m'appelle Emma, et j'habite au troisième étage, porte de droite. Je pars du 3 au 17 mars, et j'aurais besoin d'un petit coup de main. J'ai six plantes sur mon balcon : il faudrait les arroser deux fois par semaine, le mardi et le vendredi par exemple. L'arrosoir est sur le balcon, derrière la porte. J'attends aussi un colis, qui doit arriver le 5 ou le 6 mars. Est-ce que quelqu'un pourrait le prendre et me le garder jusqu'à mon retour ? Mes clés ? Je les laisserai au gardien, et vous pourrez les lui demander du lundi au vendredi, entre 8 h et 18 h. Bien sûr, je vous rendrai la pareille : si vous partez cet été, je m'occuperai de vos plantes ou de votre chat avec plaisir. Et à mon retour, je vous apporterai des chocolats ! Si vous pouvez m'aider, glissez un petit mot sous ma porte avant samedi. Merci d'avance, et bonne semaine à tous ! Emma, 3e étage"
+    },
+    {
+      "id": "b1-05-w2",
+      "title": "A story about a neighbour",
+      "prompt": "Write an email to a French friend (tu). Tell about a neighbour who helped you, or a quarrel between neighbours: what happened, what you think of it, and what you would do if it happened again. 180 to 220 words.",
+      "minWords": 180,
+      "maxWords": 240,
+      "plan": ["A greeting, and the news in one sentence.", "What happened: the perfect, the imperfect, the pluperfect.", "Who did what for whom (two pronouns: je la lui ai apportée).", "What you think of it now.", "What you would do if it happened again (si + imperfect, then the conditional).", "A question to your friend, and a friendly close."],
+      "checks": [
+        { "label": "At least 180 words", "type": "minWords", "n": 180 },
+        { "label": "A greeting", "type": "regex", "pattern": "(?<!\\p{L})(?:salut|cher|ch[èe]re|coucou|bonjour)(?!\\p{L})", "flags": "iu" },
+        { "label": "Two pronouns together", "type": "regex", "pattern": "(?<!\\p{L})(?:(?:me|te|se|nous|vous)\\s+(?:l['’]|(?:le|la|les)(?!\\p{L}))|(?:le|la|les)\\s+(?:lui|leur)(?!\\p{L})|(?:lui|leur|y)\\s+en(?!\\p{L})|[mts]['’]en(?!\\p{L})|l['’]y(?!\\p{L}))", "flags": "iu" },
+        { "label": "What you would do: si + imperfect, then the conditional", "type": "regex", "pattern": "(?<!\\p{L})si\\s|s['’]il", "flags": "iu" },
+        { "label": "The conditional", "type": "regex", "pattern": "\\p{L}{2,}(?:rais|rait|rions|riez|raient)(?!\\p{L})", "flags": "iu" },
+        { "label": "A question", "type": "question" },
+        { "label": "A friendly close", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t|amicalement|amiti[ée]s", "flags": "i" }
+      ],
+      "model": "Salut Léa ! Je dois te raconter l'histoire de la semaine. Samedi, à minuit, mon voisin du dessous, Monsieur Petit, a frappé à ma porte. Il était furieux : il y avait une fuite dans ma salle de bains, et l'eau coulait dans sa cuisine ! Moi, je n'avais rien remarqué, et j'avais un peu honte. J'ai aussitôt coupé l'eau, et le lendemain matin, j'ai cherché un plombier. Bien sûr, il n'y en avait aucun de libre le dimanche. Alors ma voisine d'en face, Clara, m'a prêté ses outils, et son mari est venu me donner un coup de main. En une heure, il n'y avait plus de fuite. Lundi, j'ai acheté une bonne bouteille de vin pour Monsieur Petit, et je la lui ai apportée avec un petit mot d'excuse. Il l'a acceptée, et il m'a même souri ! Puis il m'a invité à prendre un café chez lui, dans sa cuisine, qui était enfin sèche. Maintenant, je crois que nous sommes presque amis. Si ça arrivait encore, je donnerais tout de suite mon numéro à tous mes voisins, et je vérifierais mes tuyaux plus souvent. Et toi, tu connais bien tes voisins ? Écris-moi vite ! Bises, Tom"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Les photos ? Il ___ a envoyées hier.", "options": ["me les", "les me", "m'en"], "answer": 0, "why": "Me before les.", "lesson": "b1-05-l1" },
+    { "kind": "choose", "q": "Has she given the money back?", "x": "L'argent ? Elle me l'a rendu la semaine dernière.", "options": ["Not yet", "Yes, last week", "She has lost it."], "answer": 1, "why": "Me l'a rendu = gave it back to me.", "lesson": "b1-05-l1" },
+    { "kind": "gap", "q": "Ta voiture ? Je ___ ai prêtée hier. (to them)", "x": "la leur", "en": "Your car? I lent it to them yesterday.", "why": "La before leur.", "lesson": "b1-05-l1" },
+    { "kind": "type", "en": "The keys? She gave them to me.", "x": "Les clés ? Elle me les a données.", "alts": ["Les clés, elle me les a données."], "why": "Me before les; données agrees with les.", "lesson": "b1-05-l1" },
+    { "kind": "fix", "bad": "Il en y a encore dans le frigo.", "x": "Il y en a encore dans le frigo.", "en": "There's still some in the fridge.", "why": "Y before en: il y en a.", "lesson": "b1-05-l1" },
+    { "kind": "order", "en": "We haven't told them yet.", "x": "Nous ne le leur avons pas encore dit.", "chips": ["nous", "ne", "le", "leur", "avons", "pas", "encore", "dit"], "lesson": "b1-05-l1" },
+    { "kind": "choose", "q": "Your friend wants your notes. You'll send them tonight. What do you say?", "options": ["Je les te envoie ce soir.", "Je t'en les envoie ce soir.", "Je te les envoie ce soir."], "answer": 2, "why": "Te before les.", "lesson": "b1-05-l1" },
+    { "kind": "choose", "q": "Du café ? ___ un peu, s'il te plaît.", "options": ["Donne-moi-en", "Donne-m'en", "Donne-en-moi"], "answer": 1, "why": "M' before en.", "lesson": "b1-05-l2" },
+    { "kind": "choose", "q": "What does the caretaker tell you?", "x": "Ce colis ? Ne le lui donnez pas, il n'est pas pour lui.", "options": ["Don't give him the parcel.", "Give him the parcel.", "Open the parcel."], "answer": 0, "why": "Ne le lui donnez pas = don't give it to him.", "lesson": "b1-05-l2" },
+    { "kind": "gap", "q": "Ton dessin ? ___ ! (montrer, to me, tu)", "x": "Montre-le-moi", "en": "Your drawing? Show it to me!", "why": "Le, then moi.", "lesson": "b1-05-l2" },
+    { "kind": "type", "en": "The ladder? Lend it to her. (vous)", "x": "L'échelle ? Prêtez-la-lui.", "alts": ["L'échelle, prêtez-la-lui."], "why": "La, then lui.", "lesson": "b1-05-l2" },
+    { "kind": "fix", "bad": "Ne dis-le-lui pas !", "x": "Ne le lui dis pas !", "en": "Don't tell him!", "why": "Negative: the pronouns go before the verb.", "lesson": "b1-05-l2" },
+    { "kind": "type", "en": "Don't worry, we'll help you. (to a friend)", "x": "Ne t'en fais pas, on va t'aider.", "alts": ["Ne t'en fais pas, nous allons t'aider.", "Ne t'en fais pas, on t'aidera.", "Ne t'inquiète pas, on va t'aider.", "Ne t'inquiète pas, nous allons t'aider.", "T'en fais pas, on va t'aider.", "Ne t'en fais pas, nous t'aiderons."], "why": "Ne t'en fais pas = don't worry.", "lesson": "b1-05-l2" },
+    { "kind": "gap", "q": "Demain, je ___ la cuisine. (nettoyer, future)", "x": "nettoierai", "en": "Tomorrow I'll clean the kitchen.", "why": "Y becomes i: je nettoierai.", "lesson": "b1-05-l2" },
+    { "kind": "choose", "q": "Ton fils ? Tu penses souvent ___ ?", "options": ["y", "à lui", "lui"], "answer": 1, "why": "Penser à + a person: à lui.", "lesson": "b1-05-l3" },
+    { "kind": "choose", "q": "Does she use the drill?", "x": "Ma perceuse ? Je ne m'en sers jamais.", "options": ["Every day", "Never", "Only at weekends"], "answer": 1, "why": "Je ne m'en sers jamais = I never use it.", "lesson": "b1-05-l3" },
+    { "kind": "gap", "q": "Le bruit de la rue ? Je m'___ habitue petit à petit.", "x": "y", "en": "The noise of the street? I'm getting used to it little by little.", "why": "S'habituer à + a thing: y.", "lesson": "b1-05-l3" },
+    { "kind": "gap", "q": "Il vient ___ parler à sa mère.", "x": "d'en", "en": "He's just talked to his mother about it.", "why": "De + en before an infinitive: d'en.", "lesson": "b1-05-l3" },
+    { "kind": "type", "en": "I don't trust him.", "x": "Je ne lui fais pas confiance.", "alts": ["Je me méfie de lui.", "Je n'ai pas confiance en lui."], "why": "Faire confiance à + a person: lui.", "lesson": "b1-05-l3" },
+    { "kind": "type", "en": "Your keys? I'll deal with them. (to a friend)", "x": "Tes clés ? Je m'en occupe.", "alts": ["Tes clés, je m'en occupe.", "Tes clés ? Je vais m'en occuper.", "Tes clés ? Je m'en occuperai."], "why": "S'occuper de + things: en.", "lesson": "b1-05-l3" },
+    { "kind": "fix", "bad": "Mon père ? J'y pense tous les jours.", "x": "Mon père ? Je pense à lui tous les jours.", "alts": ["Mon père, je pense à lui tous les jours."], "en": "My father? I think about him every day.", "why": "Penser à + a person: à lui, not y.", "lesson": "b1-05-l3" },
+    { "kind": "fix", "bad": "Le gardien a prévenu nous hier.", "x": "Le gardien nous a prévenus hier.", "en": "The caretaker let us know yesterday.", "why": "The pronoun goes before the helper, and prévenus agrees with nous.", "lesson": "b1-05-l3" }
+  ]
+}

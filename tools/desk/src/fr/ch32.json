@@ -1,0 +1,1000 @@
+{
+  "id": "b1-04",
+  "band": "B1",
+  "n": 4,
+  "title": "Only, none, neither, without",
+  "goal": "Say only, not one, nowhere, neither ... nor and without, talk to a doctor and a chemist, and say whether you are satisfied.",
+  "canDo": [
+    "say only with ne ... que and none with aucun, in every tense",
+    "say neither ... nor and nowhere",
+    "use sans + infinitive and sans + noun, and il est + adjective + de",
+    "describe symptoms and sleep, and understand a doctor's and a chemist's advice",
+    "say you are satisfied or not, and write sans, s'en, c'en, ni and n'y correctly"
+  ],
+  "lessons": [
+    {
+      "id": "b1-04-l1",
+      "title": "Only two hours: ne ... que, aucun, nulle part",
+      "canDo": "say only with ne ... que, not one with aucun, and nowhere with nulle part",
+      "intro": "Ne ... que means only. Aucun, aucune means not one, no, and nulle part means nowhere. None of them takes pas.",
+      "words": [
+        { "x": "le sommeil", "en": "sleep" },
+        { "x": "l'insomnie (f)", "en": "insomnia" },
+        { "x": "un somnifère", "en": "a sleeping pill" },
+        { "x": "une tisane", "en": "a herbal tea" },
+        { "x": "la sieste", "en": "a nap" },
+        { "x": "un cauchemar", "en": "a nightmare" },
+        { "x": "ronfler", "en": "to snore" },
+        { "x": "la fatigue", "en": "tiredness" },
+        { "x": "épuisé / épuisée", "en": "exhausted" },
+        { "x": "le stress", "en": "stress" },
+        { "x": "le tabac", "en": "tobacco" },
+        { "x": "fumer", "en": "to smoke" },
+        { "x": "supporter", "en": "to bear, to stand" },
+        { "x": "un symptôme", "en": "a symptom" },
+        { "x": "la tension", "en": "blood pressure, tension" },
+        { "x": "une consultation", "en": "an appointment (at the doctor's)" },
+        { "x": "un / une généraliste", "en": "a GP, a family doctor" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Only: ne ... que" },
+        { "t": "p", "html": "<i>Ne</i> goes before the verb and <i>que</i> just before the thing it limits. It isn't a negative: there's no <i>pas</i>, and the article stays (<i>de l'eau, des fruits</i>). <i>Seulement</i> says the same." },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Je n'ai dormi que deux heures.", "I only slept for two hours."],
+          ["Il ne lit que le soir.", "He only reads in the evening."],
+          ["Elle ne boit que de l'eau.", "She only drinks water."],
+          ["Je ne mange que des fruits le matin.", "I only eat fruit in the morning."],
+          ["Je n'ai pris qu'une tisane.", "I only had a herbal tea."],
+          ["J'ai seulement dormi deux heures.", "I only slept for two hours."]
+        ], "targetCols": [0] },
+        { "t": "h", "text": "Not one, no: aucun, aucune" },
+        { "t": "p", "html": "<i>Aucun</i> agrees with its noun and stays singular. In the perfect it comes after the participle. As the subject it comes first, with <i>ne</i> before the verb." },
+        { "t": "list", "items": [
+          "<i>Je n'ai aucune idée.</i>: I've no idea.",
+          "<i>Il n'y a aucun problème.</i>: There's no problem at all.",
+          "<i>Je n'ai vu aucun médecin.</i>: I didn't see a single doctor.",
+          "<i>Aucun médicament ne marche.</i>: No medicine works.",
+          "<i>Aucune pharmacie n'était ouverte.</i>: No chemist's was open.",
+          "<i>Des symptômes ? Je n'en ai aucun.</i>: Symptoms? I haven't got any.",
+          "<i>Combien de somnifères avez-vous pris ? Aucun.</i>: How many sleeping pills did you take? None."
+        ] },
+        { "t": "h", "text": "Nowhere, somewhere, everywhere" },
+        { "t": "list", "items": [
+          "<i>Je ne l'ai trouvé nulle part.</i>: I couldn't find it anywhere.",
+          "<i>Je ne vais nulle part ce soir.</i>: I'm not going anywhere tonight.",
+          "<i>quelque part</i>: somewhere",
+          "<i>partout</i>: everywhere"
+        ] },
+        { "t": "p", "html": "<i>Nulle part</i> goes after the participle, like <i>personne</i>. Two negatives can go together: <i>Je ne vois plus personne. Il ne dit jamais rien.</i> In friends' speech <i>ne</i> is often dropped (<i>j'ai dormi que deux heures</i>); in writing it's always there." },
+        { "t": "p", "html": "<i>Supporter</i> means to bear, to stand: <i>je ne supporte pas le bruit</i>. To support a friend in trouble is <i>soutenir</i>. <i>Fumer</i>: <i>arrêter de fumer</i>, to stop smoking." },
+        { "t": "ex", "items": [
+          { "x": "Je n'ai dormi que quatre heures : je suis épuisé.", "en": "I only slept four hours: I'm exhausted." },
+          { "x": "Elle ne boit qu'une tisane le soir.", "en": "She only has a herbal tea in the evening." },
+          { "x": "Il a arrêté de fumer, mais il ne supporte pas le stress.", "en": "He's stopped smoking, but he can't cope with stress." },
+          { "x": "Je n'ai aucun symptôme, seulement de la fatigue.", "en": "I haven't got any symptoms, just tiredness." },
+          { "x": "Mes lunettes ? Je ne les trouve nulle part.", "en": "My glasses? I can't find them anywhere." },
+          { "x": "Mon mari ronfle, et je fais des cauchemars : nous dormons mal.", "en": "My husband snores, and I have nightmares: we sleep badly." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Je n'ai aucunes idées</i> is wrong: <i>Je n'ai aucune idée.</i><br><i>Aucun médecin est venu</i> is wrong: <i>Aucun médecin n'est venu.</i>" }
+      ],
+      "rules": [
+        "ne ... que = only: Je n'ai dormi que deux heures. No pas, and the article stays.",
+        "ne ... aucun, aucune + a singular noun; as subject: Aucun médecin n'est venu.",
+        "nulle part (nowhere), quelque part (somewhere), partout (everywhere)",
+        "supporter = to bear; to support a friend: soutenir"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "How long did he sleep?", "x": "Je n'ai dormi que trois heures.", "options": ["Three hours, no more", "He didn't sleep at all.", "More than three hours"], "answer": 0, "why": "Ne ... que = only." },
+            { "q": "Does she drink coffee?", "x": "Elle ne boit que du thé.", "options": ["Yes, and tea.", "No, only tea.", "She doesn't drink anything."], "answer": 1, "why": "Ne ... que du thé = only tea." },
+            { "q": "Was a chemist's open?", "x": "Aucune pharmacie n'était ouverte.", "options": ["One was.", "Two were.", "Not one was."], "answer": 2, "why": "Aucune = not one." },
+            { "q": "I've no idea.", "options": ["Je n'ai aucunes idées.", "Je n'ai aucune idée.", "Je n'ai pas aucune idée."], "answer": 1, "why": "Aucune + a singular noun, and no pas." },
+            { "q": "Where is he going tonight?", "x": "Je ne vais nulle part ce soir.", "options": ["Nowhere", "Somewhere far away", "Everywhere"], "answer": 0, "why": "Nulle part = nowhere." },
+            { "q": "No doctor came.", "options": ["Aucun médecin est venu.", "Aucun médecin n'est pas venu.", "Aucun médecin n'est venu."], "answer": 2, "why": "Aucun as subject, with ne and no pas." },
+            { "q": "Can he stand noise?", "x": "Je ne supporte pas le bruit.", "options": ["Yes, he likes it.", "No, he can't bear it.", "He doesn't hear it."], "answer": 1, "why": "Supporter = to bear." },
+            { "q": "I only had a herbal tea.", "options": ["Je n'ai bu qu'une tisane.", "Je n'ai pas bu qu'une tisane.", "Je n'ai bu aucune tisane."], "answer": 0, "why": "Ne ... que, with no pas." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Only, none, nowhere",
+          "help": "One or two words in each gap.",
+          "items": [
+            { "q": "Je n'ai mangé ___ pomme aujourd'hui. (only one)", "x": "qu'une", "en": "I've only eaten one apple today.", "why": "Ne ... que, and que becomes qu' before une." },
+            { "q": "Il n'y a ___ problème. (no ... at all)", "x": "aucun", "en": "There's no problem at all.", "why": "Problème is masculine: aucun." },
+            { "q": "Je n'ai ___ idée. (no)", "x": "aucune", "en": "I've no idea.", "why": "Idée is feminine: aucune." },
+            { "q": "___ pharmacie n'était ouverte. (No)", "x": "Aucune", "en": "No chemist's was open.", "why": "Aucune as subject, with ne." },
+            { "q": "Mes clés ? Je ne les trouve ___. (nowhere)", "x": "nulle part", "en": "My keys? I can't find them anywhere.", "why": "Ne ... nulle part." },
+            { "q": "J'ai cherché ___ : dans la cuisine, dans la voiture, au bureau. (everywhere)", "x": "partout", "en": "I've looked everywhere: in the kitchen, in the car, at the office.", "why": "Partout = everywhere." },
+            { "q": "J'ai laissé mon parapluie ___, mais où ? (somewhere)", "x": "quelque part", "en": "I've left my umbrella somewhere, but where?", "why": "Quelque part = somewhere." },
+            { "q": "Elle ne boit ___ de l'eau. (only)", "x": "que", "en": "She only drinks water.", "why": "Ne ... que = only." },
+            { "q": "Il ne fume ___ depuis un an. (no longer)", "x": "plus", "en": "He hasn't smoked for a year.", "why": "Ne ... plus = no longer." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I only slept two hours.", "x": "Je n'ai dormi que deux heures.", "alts": ["J'ai seulement dormi deux heures.", "Je n'ai dormi que 2 heures."], "why": "Ne ... que: que just before deux heures." },
+            { "en": "There's no problem at all.", "x": "Il n'y a aucun problème.", "why": "Ne ... aucun." },
+            { "en": "She only drinks water.", "x": "Elle ne boit que de l'eau.", "alts": ["Elle boit seulement de l'eau."], "why": "Ne ... que: the article stays." },
+            { "en": "No medicine works.", "x": "Aucun médicament ne marche.", "alts": ["Aucun médicament ne fonctionne."], "why": "Aucun as subject, then ne." },
+            { "en": "I can't find my glasses anywhere.", "x": "Je ne trouve mes lunettes nulle part.", "alts": ["Mes lunettes, je ne les trouve nulle part.", "Je ne trouve nulle part mes lunettes."], "why": "Ne ... nulle part." },
+            { "en": "He has stopped smoking.", "x": "Il a arrêté de fumer.", "why": "Arrêter de + infinitive." },
+            { "en": "I can't stand the noise.", "x": "Je ne supporte pas le bruit.", "why": "Supporter = to bear." },
+            { "en": "I didn't see a single doctor.", "x": "Je n'ai vu aucun médecin.", "why": "Aucun after the participle." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "He only reads in the evening.", "x": "Il ne lit que le soir.", "chips": ["il", "ne", "lit", "que", "le", "soir"] },
+            { "en": "She hasn't got any symptoms.", "x": "Elle n'a aucun symptôme.", "chips": ["elle", "n'a", "aucun", "symptôme"] },
+            { "en": "I'm not going anywhere.", "x": "Je ne vais nulle part.", "chips": ["je", "ne", "vais", "nulle", "part"] },
+            { "en": "He never says anything.", "x": "Il ne dit jamais rien.", "chips": ["il", "ne", "dit", "jamais", "rien"] },
+            { "en": "I don't see anybody any more.", "x": "Je ne vois plus personne.", "chips": ["je", "ne", "vois", "plus", "personne"] },
+            { "en": "I couldn't find it anywhere.", "x": "Je ne l'ai trouvé nulle part.", "chips": ["je", "ne", "l'ai", "trouvé", "nulle", "part"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Say how you slept last night: how many hours, what woke you, and what you did.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "ne ... que, aucun or nulle part", "type": "regex", "pattern": "(?<!\\p{L})(?:n['’]|ne\\s)[^.!?]*(?<!\\p{L})qu(?:e|['’])|aucune?|nulle part", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Cette nuit, je n'ai dormi que cinq heures. Je me suis réveillée à trois heures, parce que le chien du voisin aboyait. Je n'ai trouvé aucune solution : j'ai lu un peu, et je me suis rendormie à quatre heures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-04-l2",
+      "title": "Neither, nor, without; il est difficile de",
+      "canDo": "say neither ... nor and without, say it is important to, and buy something at the chemist's",
+      "intro": "Ni ... ni means neither ... nor, and sans means without. Il est + adjective + de + infinitive says it is ... to.",
+      "words": [
+        { "x": "un pharmacien / une pharmacienne", "en": "a chemist, a pharmacist" },
+        { "x": "un cachet", "en": "a tablet, a pill" },
+        { "x": "une pommade", "en": "an ointment, a cream" },
+        { "x": "un vaccin", "en": "a vaccine" },
+        { "x": "la grippe", "en": "flu" },
+        { "x": "la toux", "en": "a cough" },
+        { "x": "une allergie", "en": "an allergy" },
+        { "x": "allergique à", "en": "allergic to" },
+        { "x": "contagieux / contagieuse", "en": "contagious" },
+        { "x": "une infection", "en": "an infection" },
+        { "x": "un virus / des virus", "en": "a virus" },
+        { "x": "l'estomac (m)", "en": "the stomach" },
+        { "x": "une migraine", "en": "a migraine, a bad headache" },
+        { "x": "soigner", "en": "to treat, to look after (a patient)" },
+        { "x": "guérir", "en": "to cure, to get better" },
+        { "x": "la guérison", "en": "recovery" },
+        { "x": "un traitement", "en": "a treatment" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Neither ... nor" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Je ne bois ni café ni alcool.", "I drink neither coffee nor alcohol."],
+          ["Je n'aime ni le thé ni le café.", "I like neither tea nor coffee."],
+          ["Il ne mange ni ne dort.", "He neither eats nor sleeps."],
+          ["Ni Lucien ni Leïla n'ont parlé.", "Neither Lucien nor Leïla spoke."],
+          ["Moi non plus.", "Me neither."],
+          ["Ni l'un ni l'autre.", "Neither of them."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Ne</i> before the verb, <i>ni</i> before each thing, and no <i>pas</i>. <i>Du, de la, des</i> are dropped after <i>ni</i> (<i>ni café, ni sucre</i>); <i>le, la, les</i> stay. When <i>ni ... ni</i> is the subject, the verb is plural." },
+        { "t": "h", "text": "Without: sans" },
+        { "t": "list", "items": [
+          "<i>Il est parti sans dire au revoir.</i>: He left without saying goodbye.",
+          "<i>Ne prenez pas ce médicament sans manger.</i>: Don't take this medicine without eating.",
+          "<i>sans sucre, sans ordonnance, sans rendez-vous</i>: without sugar, without a prescription, without an appointment"
+        ] },
+        { "t": "p", "html": "<i>Sans</i> + infinitive needs no <i>ne</i>. <i>Sans</i> + noun has no article." },
+        { "t": "h", "text": "It is ... to" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Il est important de dormir.", "It's important to sleep."],
+          ["Il est difficile d'arrêter de fumer.", "It's hard to stop smoking."],
+          ["Il est interdit de fumer ici.", "Smoking isn't allowed here."],
+          ["Il est conseillé de boire de l'eau.", "It's advisable to drink water."],
+          ["C'est difficile de dormir avec ce bruit.", "It's hard to sleep with this noise."],
+          ["Dormir huit heures ? C'est difficile.", "Sleep eight hours? That's hard."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Il est</i> + adjective + <i>de</i> is the written form; in speech people say <i>c'est</i> + adjective + <i>de</i>. When it refers back to something already said, it's <i>c'est</i> + adjective alone." },
+        { "t": "h", "text": "Same sound, different spelling" },
+        { "t": "table", "head": ["Written", "Means", "Example", "In English"], "rows": [
+          ["sans", "without", "Il est parti sans payer.", "He left without paying."],
+          ["s'en", "se + en", "Il s'en va. Elle s'en souvient.", "He's going away. She remembers it."],
+          ["c'en", "ce + en", "C'en est trop !", "That's too much!"],
+          ["ni", "neither, nor", "Ni lui ni moi.", "Neither him nor me."],
+          ["n'y", "ne + y", "Je n'y vais pas. Il n'y a personne.", "I'm not going there. There's nobody."]
+        ], "targetCols": [2] },
+        { "t": "p", "html": "Say the sentence with <i>je</i>: if you need <i>m'en</i> (<i>je m'en souviens</i>), write <i>s'en</i>. <i>N'y</i> comes with <i>pas</i> or another negative word; <i>ni</i> comes twice." },
+        { "t": "h", "text": "At the chemist's" },
+        { "t": "list", "items": [
+          "<i>Vous avez quelque chose contre la toux ?</i>: Have you got something for a cough?",
+          "<i>C'est sans ordonnance ?</i>: Can I get it without a prescription?",
+          "<i>Combien de fois par jour ?</i>: How many times a day?",
+          "<i>À prendre au moment des repas, trois fois par jour, pendant cinq jours.</i>: To be taken with meals, three times a day, for five days."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Je ne bois ni café ni thé après seize heures.", "en": "I don't drink coffee or tea after four in the afternoon." },
+          { "x": "Il est important de bien soigner une grippe.", "en": "It's important to look after flu properly." },
+          { "x": "Vous pouvez acheter cette pommade sans ordonnance.", "en": "You can buy this cream without a prescription." },
+          { "x": "La grippe est contagieuse : il est conseillé de rester chez soi.", "en": "Flu is contagious: it's advisable to stay at home." },
+          { "x": "Il est parti sans prendre son cachet.", "en": "He left without taking his tablet." },
+          { "x": "Ce traitement marche bien : la guérison sera rapide.", "en": "This treatment works well: recovery will be quick." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Je ne bois pas ni café ni thé</i> is wrong: <i>Je ne bois ni café ni thé.</i><br><i>Il est important dormir</i> is wrong: <i>Il est important de dormir.</i><br><i>Il ni a personne</i> is wrong: <i>Il n'y a personne.</i>" }
+      ],
+      "rules": [
+        "ne ... ni ... ni, no pas: ni café (du, de la, des are dropped), ni le thé (le, la, les stay)",
+        "sans + infinitive, sans + noun with no article",
+        "il est + adjective + de + infinitive in writing; c'est + adjective + de in speech",
+        "sans, s'en (je m'en souviens), c'en; ni, n'y (ne + y)"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Does he drink coffee or tea?", "x": "Il ne boit ni café ni thé.", "options": ["Both", "Neither", "Only coffee"], "answer": 1, "why": "Ni ... ni = neither ... nor." },
+            { "q": "Did they speak?", "x": "Ni Paul ni Marie n'ont parlé.", "options": ["Only Paul did.", "Both did.", "Neither of them did."], "answer": 2, "why": "Ni Paul ni Marie = neither Paul nor Marie." },
+            { "q": "I don't drink coffee or alcohol.", "options": ["Je ne bois ni café ni alcool.", "Je ne bois pas ni café ni alcool.", "Je ne bois ni du café ni de l'alcool."], "answer": 0, "why": "No pas, and du, de l' are dropped after ni." },
+            { "q": "Do you need a prescription?", "x": "Ce sirop est vendu sans ordonnance.", "options": ["Yes.", "No.", "Only for children."], "answer": 1, "why": "Sans ordonnance = without a prescription." },
+            { "q": "It's important to sleep.", "options": ["Il est important dormir.", "Il est important à dormir.", "Il est important de dormir."], "answer": 2, "why": "Il est + adjective + de + infinitive." },
+            { "q": "Il ___ va. (He's going away.)", "options": ["s'en", "sans", "c'en"], "answer": 0, "why": "Je m'en vais, so s'en." },
+            { "q": "How often must you take it?", "x": "À prendre trois fois par jour, pendant cinq jours.", "options": ["Five times a day for three days", "Three times a day for five days", "Once a day"], "answer": 1, "why": "Trois fois par jour = three times a day." },
+            { "q": "A friend says: Je n'aime pas les hôpitaux. You don't either. What do you say?", "options": ["Moi aussi.", "Moi si.", "Moi non plus."], "answer": 2, "why": "After a negative: moi non plus." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "ni, n'y, sans, s'en, de",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "Je ne mange ___ viande ni poisson.", "x": "ni", "en": "I eat neither meat nor fish.", "why": "Ni before each thing." },
+            { "q": "Il ___ a personne à la pharmacie.", "x": "n'y", "en": "There's nobody at the chemist's.", "why": "Il n'y a: ne + y." },
+            { "q": "Il est parti ___ dire au revoir.", "x": "sans", "en": "He left without saying goodbye.", "why": "Sans + infinitive." },
+            { "q": "Ce jour-là ? Elle ___ souvient très bien.", "x": "s'en", "en": "That day? She remembers it very well.", "why": "Je m'en souviens, so s'en." },
+            { "q": "Il est difficile ___'arrêter de fumer.", "x": "d", "en": "It's hard to stop smoking.", "why": "Il est difficile de; de becomes d' before a vowel." },
+            { "q": "Prenez ce sirop trois ___ par jour.", "x": "fois", "en": "Take this syrup three times a day.", "why": "Trois fois par jour." },
+            { "q": "On ne peut pas acheter ce médicament ___ ordonnance.", "x": "sans", "en": "You can't buy this medicine without a prescription.", "why": "Sans + noun, with no article." },
+            { "q": "Je n'aime ni le thé ___ le café.", "x": "ni", "en": "I like neither tea nor coffee.", "why": "Ni comes twice." },
+            { "q": "Il est conseillé ___ boire beaucoup d'eau.", "x": "de", "en": "It's advisable to drink a lot of water.", "why": "Il est + adjective + de." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Put it right",
+          "help": "One mistake in each line.",
+          "items": [
+            { "bad": "Je ne bois pas ni café ni thé.", "x": "Je ne bois ni café ni thé.", "en": "I drink neither coffee nor tea.", "why": "Ni ... ni takes no pas." },
+            { "bad": "Elle ne prend ni du sucre ni du lait.", "x": "Elle ne prend ni sucre ni lait.", "en": "She takes neither sugar nor milk.", "why": "Du is dropped after ni." },
+            { "bad": "Il est important dormir huit heures.", "x": "Il est important de dormir huit heures.", "en": "It's important to sleep eight hours.", "why": "Il est + adjective + de." },
+            { "bad": "Il ni a pas de pharmacie ici.", "x": "Il n'y a pas de pharmacie ici.", "en": "There's no chemist's here.", "why": "Il n'y a: ne + y." },
+            { "bad": "Il est parti sans payant.", "x": "Il est parti sans payer.", "en": "He left without paying.", "why": "Sans + infinitive." },
+            { "bad": "Il sans va demain.", "x": "Il s'en va demain.", "en": "He's going away tomorrow.", "why": "Je m'en vais, so s'en." },
+            { "bad": "Vous pouvez venir sans un rendez-vous.", "x": "Vous pouvez venir sans rendez-vous.", "en": "You can come without an appointment.", "why": "Sans + noun, with no article." },
+            { "bad": "Il est interdit à fumer dans l'hôpital.", "x": "Il est interdit de fumer dans l'hôpital.", "alts": ["Il est interdit de fumer à l'hôpital."], "en": "Smoking isn't allowed in the hospital.", "why": "Il est interdit de + infinitive." },
+            { "bad": "Tu n'aimes pas l'hiver ? Moi aussi.", "x": "Tu n'aimes pas l'hiver ? Moi non plus.", "en": "You don't like winter? Me neither.", "why": "After a negative: moi non plus." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I drink neither coffee nor alcohol.", "x": "Je ne bois ni café ni alcool.", "why": "Ni ... ni, no article." },
+            { "en": "Neither Paul nor Anne came.", "x": "Ni Paul ni Anne ne sont venus.", "alts": ["Ni Paul ni Anne n'est venu."], "why": "Ni ... ni as subject: a plural verb." },
+            { "en": "He left without paying.", "x": "Il est parti sans payer.", "why": "Sans + infinitive." },
+            { "en": "It's important to rest.", "x": "Il est important de se reposer.", "alts": ["C'est important de se reposer.", "Il est important de bien se reposer."], "why": "Il est + adjective + de + infinitive." },
+            { "en": "Can I buy it without a prescription?", "x": "Je peux l'acheter sans ordonnance ?", "alts": ["Est-ce que je peux l'acheter sans ordonnance ?", "Puis-je l'acheter sans ordonnance ?"], "why": "Sans ordonnance, with no article." },
+            { "en": "Have you got something for a cough? (formal)", "x": "Vous avez quelque chose contre la toux ?", "alts": ["Avez-vous quelque chose contre la toux ?", "Est-ce que vous avez quelque chose contre la toux ?", "Vous avez quelque chose pour la toux ?", "Avez-vous quelque chose pour la toux ?"], "why": "Quelque chose contre la toux." },
+            { "en": "She remembers it.", "x": "Elle s'en souvient.", "why": "Se souvenir de: s'en." },
+            { "en": "Me neither.", "x": "Moi non plus.", "why": "After a negative: moi non plus." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Say what you never eat or drink, and what is important for you to stay healthy.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "ni ... ni, sans or il est important de", "type": "regex", "pattern": "(?<!\\p{L})(?:ni|sans)(?!\\p{L})|(?:il|c['’])\\s*est\\s+\\p{L}+\\s+d", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Je ne bois ni café ni coca après le déjeuner. Pour moi, il est important de marcher tous les jours, même sous la pluie. Je ne prends jamais de médicaments sans demander au pharmacien."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-04-l3",
+      "title": "At the doctor's, satisfied or not",
+      "canDo": "talk to a doctor, understand the advice, and say whether you are satisfied",
+      "intro": "What you say to a doctor and what the doctor says to you, the verbs of getting up and going to bed in the perfect, and how to say politely that you aren't satisfied.",
+      "words": [
+        { "x": "une entorse", "en": "a sprain" },
+        { "x": "une cheville", "en": "an ankle" },
+        { "x": "une chute", "en": "a fall" },
+        { "x": "un plâtre", "en": "a plaster cast" },
+        { "x": "une béquille", "en": "a crutch" },
+        { "x": "un / une kiné", "en": "a physiotherapist" },
+        { "x": "une analyse", "en": "a test (medical)" },
+        { "x": "une prise de sang", "en": "a blood test" },
+        { "x": "un / une spécialiste", "en": "a specialist" },
+        { "x": "une mutuelle", "en": "top-up health insurance" },
+        { "x": "un remède", "en": "a remedy, a cure" },
+        { "x": "douloureux / douloureuse", "en": "painful" },
+        { "x": "satisfait / satisfaite", "en": "satisfied" },
+        { "x": "mécontent / mécontente", "en": "dissatisfied, unhappy" },
+        { "x": "déçu / déçue", "en": "disappointed" },
+        { "x": "une réclamation", "en": "a complaint" },
+        { "x": "un savon", "en": "a soap" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "At the doctor's" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Qu'est-ce qui ne va pas ?", "What's wrong?"],
+          ["Depuis quand ?", "Since when?"],
+          ["Où avez-vous mal ?", "Where does it hurt?"],
+          ["J'ai mal au dos depuis une semaine.", "I've had backache for a week."],
+          ["Je me suis tordu la cheville.", "I've twisted my ankle."],
+          ["Ça me fait mal quand je marche.", "It hurts when I walk."],
+          ["Je ne dors plus. Je n'ai plus d'appétit.", "I can't sleep any more. I've lost my appetite."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "Learn <i>je me suis tordu la cheville</i> as a whole: <i>tordu</i> doesn't agree here, even for a woman." },
+        { "t": "h", "text": "What the doctor says" },
+        { "t": "list", "items": [
+          "<i>Je vais vous prescrire des analyses, une prise de sang, une radio.</i>: I'm going to send you for tests, a blood test, an X-ray.",
+          "<i>Je vous envoie chez un spécialiste, chez un kiné.</i>: I'm sending you to a specialist, to a physio.",
+          "<i>Il faut vous reposer.</i>: You must rest.",
+          "<i>Évitez de porter des choses lourdes.</i>: Avoid carrying heavy things.",
+          "<i>Voici votre ordonnance.</i>: Here's your prescription."
+        ] },
+        { "t": "p", "html": "<i>Reposer</i> also means to put back: <i>Reposez ce livre.</i> In France you show <i>la carte Vitale</i>, the health insurance card, and <i>une mutuelle</i> pays part of what the state doesn't." },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect", "Conditional"], "rows": [
+          ["se lever (to get up)", "je me lève, nous nous levons", "je me suis levé(e)", "je me lèverais"],
+          ["se coucher (to go to bed)", "je me couche, nous nous couchons", "je me suis couché(e)", "je me coucherais"],
+          ["se réveiller (to wake up)", "je me réveille, nous nous réveillons", "je me suis réveillé(e)", "je me réveillerais"],
+          ["se laver (to wash)", "je me lave, nous nous lavons", "je me suis lavé(e)", "je me laverais"],
+          ["reposer (to put back)", "je repose, nous reposons", "j'ai reposé", "je reposerais"],
+          ["fumer (to smoke)", "je fume, nous fumons", "j'ai fumé", "je fumerais"],
+          ["supporter (to bear)", "je supporte, nous supportons", "j'ai supporté", "je supporterais"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "Reflexive verbs take <i>être</i>, and the participle agrees with the subject: <i>elle s'est levée, ils se sont couchés, nous nous sommes réveillés</i>. For parts of the body French says <i>les</i>, not <i>mes</i>: <i>je me lave les mains</i> (I wash my hands)." },
+        { "t": "h", "text": "Satisfied or not" },
+        { "t": "list", "items": [
+          "<i>Je suis très satisfait du service.</i>: I'm very satisfied with the service.",
+          "<i>Ça me convient.</i>: That suits me.",
+          "<i>Je ne suis pas du tout satisfaite.</i>: I'm not at all satisfied.",
+          "<i>Je suis déçu par le service.</i>: I'm disappointed with the service.",
+          "<i>Ce n'est pas ce que j'avais demandé.</i>: It isn't what I'd asked for.",
+          "<i>Je voudrais faire une réclamation.</i>: I'd like to make a complaint.",
+          "<i>Ça ne me convient pas.</i>: That doesn't suit me."
+        ] },
+        { "t": "p", "html": "<i>Satisfait de, content de, déçu par</i> or <i>déçu de</i>." },
+        { "t": "ex", "items": [
+          { "x": "Après ma chute, j'ai eu une entorse à la cheville.", "en": "After my fall I had a sprained ankle." },
+          { "x": "Il a un plâtre et il marche avec des béquilles.", "en": "He's got a plaster cast and he walks on crutches." },
+          { "x": "Le genou est encore douloureux : je vais chez le kiné deux fois par semaine.", "en": "My knee is still painful: I go to the physio twice a week." },
+          { "x": "Elle s'est réveillée à six heures, et elle s'est levée tout de suite.", "en": "She woke up at six and got up straight away." },
+          { "x": "Je suis déçue par cet hôtel : il n'y avait même pas de savon.", "en": "I'm disappointed with this hotel: there wasn't even any soap." },
+          { "x": "Les clients mécontents peuvent faire une réclamation à l'accueil.", "en": "Unhappy customers can make a complaint at reception." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'ai mal à ma tête</i> is wrong: <i>J'ai mal à la tête.</i><br><i>Je suis déçu avec le service</i> is wrong: <i>Je suis déçu par le service.</i><br><i>Le médecin m'a donné une prescription</i> is wrong: <i>une ordonnance.</i>" }
+      ],
+      "rules": [
+        "J'ai mal au dos, à la tête, aux pieds; ça me fait mal",
+        "elle s'est levée, ils se sont couchés: être, and the participle agrees",
+        "satisfait de, content de, déçu par or de",
+        "faire une réclamation; une ordonnance (a prescription)"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Where does it hurt?", "x": "J'ai mal au dos depuis lundi.", "options": ["Her head", "Her back", "Her foot"], "answer": 1, "why": "Le dos = the back." },
+            { "q": "What does the doctor want?", "x": "Je vais vous prescrire une prise de sang.", "options": ["A blood test", "An X-ray", "A plaster cast"], "answer": 0, "why": "Une prise de sang = a blood test." },
+            { "q": "Is she happy with the hotel?", "x": "Je ne suis pas du tout satisfaite de l'hôtel.", "options": ["Yes, very.", "Quite happy.", "Not at all."], "answer": 2, "why": "Pas du tout satisfaite = not at all satisfied." },
+            { "q": "She got up at seven.", "options": ["Elle s'est levé à sept heures.", "Elle s'est levée à sept heures.", "Elle a levée à sept heures."], "answer": 1, "why": "Être, and levée agrees with elle." },
+            { "q": "I've got a headache.", "options": ["J'ai mal à la tête.", "J'ai mal à ma tête.", "J'ai mal de la tête."], "answer": 0, "why": "Avoir mal à la tête: la, not ma." },
+            { "q": "What does he want to do?", "x": "Je voudrais faire une réclamation.", "options": ["Make an appointment", "Make a complaint", "Pay the bill"], "answer": 1, "why": "Une réclamation = a complaint." },
+            { "q": "I'm disappointed with the service.", "options": ["Je suis déçu avec le service.", "Je suis déçu sur le service.", "Je suis déçu par le service."], "answer": 2, "why": "Déçu par." },
+            { "q": "What must he avoid?", "x": "Évitez de porter des choses lourdes.", "options": ["Carrying heavy things", "Walking", "Sleeping on his back"], "answer": 0, "why": "Porter des choses lourdes = carry heavy things." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "At the doctor's",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "J'ai mal ___ genou depuis une semaine.", "x": "au", "en": "My knee has been hurting for a week.", "why": "À + le = au." },
+            { "q": "Elle s'est ___ à six heures. (se réveiller)", "x": "réveillée", "en": "She woke up at six.", "why": "Être, and the participle agrees with elle." },
+            { "q": "Ils se sont ___ très tard. (se coucher)", "x": "couchés", "en": "They went to bed very late.", "why": "Être, and the participle agrees with ils." },
+            { "q": "Je suis très satisfait ___ votre travail.", "x": "de", "en": "I'm very satisfied with your work.", "why": "Satisfait de." },
+            { "q": "Nous sommes déçus ___ le service.", "x": "par", "en": "We're disappointed with the service.", "why": "Déçu par." },
+            { "q": "Ça me fait ___ quand je marche.", "x": "mal", "en": "It hurts when I walk.", "why": "Ça me fait mal." },
+            { "q": "Le médecin m'a donné une ___ pour des cachets.", "x": "ordonnance", "en": "The doctor gave me a prescription for some tablets.", "why": "A prescription: une ordonnance." },
+            { "q": "Je vais vous envoyer ___ un spécialiste.", "x": "chez", "en": "I'm going to send you to a specialist.", "why": "Chez + a person." },
+            { "q": "Il faut vous ___ : restez trois jours à la maison.", "x": "reposer", "en": "You must rest: stay at home for three days.", "why": "Il faut + infinitive: vous reposer." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I've had backache for a week.", "x": "J'ai mal au dos depuis une semaine.", "alts": ["Depuis une semaine, j'ai mal au dos.", "J'ai mal au dos depuis huit jours."], "why": "Still true: depuis + present." },
+            { "en": "I've twisted my ankle.", "x": "Je me suis tordu la cheville.", "why": "A set phrase: tordu doesn't agree." },
+            { "en": "It hurts when I walk.", "x": "Ça me fait mal quand je marche.", "why": "Ça me fait mal." },
+            { "en": "She got up late.", "x": "Elle s'est levée tard.", "why": "Être, and levée agrees." },
+            { "en": "We're not satisfied with the hotel.", "x": "Nous ne sommes pas satisfaits de l'hôtel.", "alts": ["Nous ne sommes pas satisfaites de l'hôtel.", "On n'est pas satisfaits de l'hôtel.", "On n'est pas satisfaites de l'hôtel.", "On n'est pas satisfait de l'hôtel."], "why": "Satisfait de." },
+            { "en": "I'd like to make a complaint.", "x": "Je voudrais faire une réclamation.", "alts": ["J'aimerais faire une réclamation."], "why": "Faire une réclamation." },
+            { "en": "That doesn't suit me.", "x": "Ça ne me convient pas.", "alts": ["Cela ne me convient pas."], "why": "Convenir à: me convient." },
+            { "en": "You must rest. (formal)", "x": "Il faut vous reposer.", "alts": ["Vous devez vous reposer."], "why": "Il faut + infinitive." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line. These points come from A1, A2 and units 1 and 2.",
+          "items": [
+            { "bad": "J'ai mal à les pieds.", "x": "J'ai mal aux pieds.", "en": "My feet hurt.", "why": "À + les = aux." },
+            { "bad": "J'ai mal à le ventre.", "x": "J'ai mal au ventre.", "en": "I've got stomach ache.", "why": "À + le = au." },
+            { "bad": "J'ai toussé depuis trois jours.", "x": "Je tousse depuis trois jours.", "en": "I've been coughing for three days.", "why": "Still true: depuis + present." },
+            { "bad": "Quand la pharmacie a ouvert, j'ai déjà attendu une heure.", "x": "Quand la pharmacie a ouvert, j'avais déjà attendu une heure.", "en": "When the chemist's opened, I had already waited an hour.", "why": "Before it opened: the pluperfect." },
+            { "bad": "Hier, je m'ai levé à six heures.", "x": "Hier, je me suis levé à six heures.", "alts": ["Hier, je me suis levée à six heures."], "en": "Yesterday I got up at six.", "why": "Reflexive verbs take être." },
+            { "bad": "Elle s'est réveillé à trois heures.", "x": "Elle s'est réveillée à trois heures.", "en": "She woke up at three.", "why": "The participle agrees with elle." },
+            { "bad": "Sommeil est très important.", "x": "Le sommeil est très important.", "en": "Sleep is very important.", "why": "A general statement takes the article." },
+            { "bad": "Les cachets ? J'ai pris deux.", "x": "Les cachets ? J'en ai pris deux.", "en": "The tablets? I took two.", "why": "A number without its noun: en." },
+            { "bad": "La pharmacie ? Je vais demain.", "x": "La pharmacie ? J'y vais demain.", "en": "The chemist's? I'm going tomorrow.", "why": "A place: y." },
+            { "bad": "Tu devrais de te reposer.", "x": "Tu devrais te reposer.", "en": "You should rest.", "why": "Devrais + infinitive, with no de." },
+            { "bad": "Je n'aime pas des hôpitaux.", "x": "Je n'aime pas les hôpitaux.", "en": "I don't like hospitals.", "why": "Likes and dislikes in general: les." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Tell about the last time you went to the doctor: what was wrong, since when, and what the doctor said.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "The doctor: médecin, docteur", "type": "regex", "pattern": "m[ée]decin|docteur|g[ée]n[ée]raliste", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "L'hiver dernier, je suis allé chez le médecin parce que je toussais depuis deux semaines. J'avais aussi mal à la tête, et je ne dormais plus. Le médecin n'a trouvé aucune infection. Il m'a donné une ordonnance pour un sirop, et il m'a conseillé de me reposer."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-04-story",
+      "title": "Chapitre 14",
+      "band": "B1",
+      "recap": "The bank would lend Claire half the money if she found the other half herself, and Nina has had an idea: ask the readers. In the bookshop, Lucien opened the typescript at random and went white. « Si je ne savais pas que c'est impossible, je dirais que c'est moi. » Then he left without his newspaper.",
+      "cast": [
+        ["Lucien", "the old watchmaker at 12, rue du Cadran"],
+        ["Nina", "lives on the second floor with Samia"],
+        ["Samia", "a nurse at the hospital, Leïla's granddaughter"],
+        ["Jeanne", "a watchmaker, Lucien's partner in the shop"],
+        ["Docteur Roche", "a GP"]
+      ],
+      "paras": [
+        [
+          { "x": "Le soir même, Lucien a frappé à la porte de Nina.", "en": "That same evening Lucien knocked at Nina's door." },
+          { "x": "Je pourrais lire le manuscrit ? Tout le manuscrit ?", "en": "Could I read the manuscript? The whole manuscript?", "s": "Lucien" },
+          { "x": "Nina a mis les pages dans un sac, et elle a donné le sac à Lucien sans poser de questions.", "en": "Nina put the pages in a bag and gave the bag to Lucien without asking any questions." },
+          { "x": "Pendant deux jours, personne ne l'a vu. La boutique est restée fermée, et il n'est même pas descendu pour acheter son pain.", "en": "For two days nobody saw him. The shop stayed shut, and he didn't even come down to buy his bread." },
+          { "x": "Jeanne, inquiète, a dit à Nina qu'il ne dormait plus.", "en": "Jeanne, worried, told Nina that he wasn't sleeping any more." }
+        ],
+        [
+          { "x": "Le troisième matin, quand Samia est partie au travail, elle l'a trouvé dans la cour, en manteau, gris et épuisé.", "en": "On the third morning, when Samia left for work, she found him in the courtyard, in his coat, grey and exhausted." },
+          { "x": "J'ai tout lu deux fois.", "en": "I've read it all twice.", "s": "Lucien" },
+          { "x": "Vous avez mangé, monsieur Morel ?", "en": "Have you eaten, Monsieur Morel?", "s": "Samia" },
+          { "x": "Je n'ai mangé qu'un peu de pain, et je n'ai bu que du café. Je n'ai dormi que quatre heures en deux nuits. J'ai mal à la tête, et mon genou recommence à me faire mal.", "en": "I've only eaten a little bread, and I've only drunk coffee. I've only slept four hours in two nights. I've got a headache, and my knee is starting to hurt again.", "s": "Lucien" },
+          { "x": "Samia n'a pas discuté. Elle a téléphoné à l'hôpital pour prévenir de son retard, et elle a pris rendez-vous chez le médecin.", "en": "Samia didn't argue. She phoned the hospital to say she'd be late, and she made an appointment at the doctor's." },
+          { "x": "Elle est allée avec lui.", "en": "She went with him." }
+        ],
+        [
+          { "x": "Le docteur Roche l'a examiné longtemps.", "en": "Dr Roche examined him for a long time." },
+          { "x": "Il n'a trouvé ni infection ni problème cardiaque : seulement de la fatigue et beaucoup de stress.", "en": "He found neither an infection nor a heart problem: only tiredness and a lot of stress." },
+          { "x": "Il n'y a rien de grave, monsieur Morel. Mais il faut vous reposer.", "en": "There's nothing serious, Monsieur Morel. But you must rest.", "s": "Docteur Roche" },
+          { "x": "Dormez, mangez, et ne lisez plus la nuit. À votre âge, il est important de dormir.", "en": "Sleep, eat, and stop reading at night. At your age it's important to sleep.", "s": "Docteur Roche" }
+        ],
+        [
+          { "x": "Dans la salle d'attente, Lucien a parlé à Samia, très bas.", "en": "In the waiting room Lucien spoke to Samia, very quietly." },
+          { "x": "Ce livre raconte le soir du 14 août. Saïd arrive à la boutique de Luc avec une montre à la main. Luc dit non. Et Saïd dit un seul mot.", "en": "This book tells the evening of 14 August. Saïd comes to Luc's shop with a watch in his hand. Luc says no. And Saïd says one single word.", "s": "Lucien" },
+          { "x": "Ces pages ont au moins quarante ans. À l'époque, il n'y avait que deux personnes au monde qui savaient ça : Rachid et moi.", "en": "These pages are at least forty years old. At the time there were only two people in the world who knew that: Rachid and me.", "s": "Lucien" },
+          { "x": "Avant la réouverture, ni Leïla ni Jeanne ne le savaient.", "en": "Before the reopening, neither Leïla nor Jeanne knew it.", "s": "Lucien" },
+          { "x": "Rachid n'écrivait pas de romans. Et moi, je n'ai jamais rien dit à personne. Alors, qui ?", "en": "Rachid didn't write novels. And I never said anything to anybody. So who?", "s": "Lucien" }
+        ],
+        [
+          { "x": "À la maison, Lucien a rendu le manuscrit à Nina, et ils ont regardé les dernières pages ensemble, à la table de la cuisine.", "en": "At home Lucien gave the manuscript back to Nina, and they looked at the last pages together, at the kitchen table." },
+          { "x": "L'histoire s'arrête au milieu de l'été 1973.", "en": "The story stops in the middle of the summer of 1973." },
+          { "x": "La dernière page tapée n'a qu'un titre, « Chapitre 14 », et rien en dessous.", "en": "The last typed page has only a heading, \"Chapitre 14\", and nothing below it." },
+          { "x": "Le lendemain, Nina a cherché partout : dans les six cartons, sous le comptoir, entre les livres d'Odile. Elle n'a trouvé la suite nulle part.", "en": "The next day Nina looked everywhere: in the six boxes, under the counter, between Odile's books. She didn't find the rest anywhere." },
+          { "x": "Il manquait le dernier chapitre.", "en": "The last chapter was missing." }
+        ]
+      ],
+      "gloss": [
+        { "x": "le soir même", "en": "that same evening" },
+        { "x": "frapper", "en": "to knock" },
+        { "x": "poser une question", "en": "to ask a question" },
+        { "x": "en manteau", "en": "in his coat" },
+        { "x": "discuter", "en": "to argue, to discuss" },
+        { "x": "prévenir de son retard", "en": "to say you will be late" },
+        { "x": "examiner", "en": "to examine" },
+        { "x": "cardiaque", "en": "heart (adjective)" },
+        { "x": "la salle d'attente", "en": "the waiting room" },
+        { "x": "très bas", "en": "very quietly" },
+        { "x": "à la main", "en": "in his hand" },
+        { "x": "au moins", "en": "at least" },
+        { "x": "à l'époque", "en": "at the time" },
+        { "x": "rendre", "en": "to give back" },
+        { "x": "tapé / tapée", "en": "typed" }
+      ],
+      "questions": [
+        { "q": "What did Lucien ask Nina for?", "options": ["The first page", "The whole manuscript", "A photo"], "answer": 1 },
+        { "q": "Who said that Lucien wasn't sleeping any more?", "options": ["Samia", "The doctor", "Jeanne"], "answer": 2 },
+        { "q": "What had Lucien eaten and drunk?", "options": ["Only a little bread and coffee", "Nothing at all", "Soup and tea"], "answer": 0 },
+        { "q": "What did the doctor find?", "options": ["An infection", "Only tiredness and stress", "A heart problem"], "answer": 1 },
+        { "q": "When these pages were written, who knew about the evening of 14 August?", "options": ["Leïla and Jeanne", "Only Rachid and Lucien", "The whole street"], "answer": 1 },
+        { "q": "What is on the last typed page?", "options": ["The end of the story", "The writer's name", "Only a heading, « Chapitre 14 »"], "answer": 2 },
+        { "q": "Where did Nina look for the rest?", "options": ["In the boxes, under the counter and between Odile's books", "At Lucien's", "At the library"], "answer": 0 },
+        { "q": "What must Lucien stop doing at night, according to the doctor? Answer in French.", "accept": ["lire", "lire la nuit", "Il doit arrêter de lire la nuit.", "Il ne doit plus lire la nuit.", "Ne plus lire la nuit.", "arrêter de lire", "Il doit arrêter de lire."] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-04-t1",
+      "title": "L'hiver en bonne santé",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Pharmacie du Pont : nos conseils pour l'hiver", "en": "Pharmacie du Pont: our advice for the winter" }
+        ],
+        [
+          { "x": "Rhume ou grippe ?", "en": "Cold or flu?" },
+          { "x": "Un rhume, ce n'est qu'un nez qui coule et un peu de fatigue : il n'est pas nécessaire de voir un médecin.", "en": "A cold is only a runny nose and a little tiredness: there's no need to see a doctor." },
+          { "x": "La grippe, c'est autre chose : une forte fièvre, des douleurs partout et une grande fatigue.", "en": "Flu is something else: a high temperature, aches everywhere and great tiredness." }
+        ],
+        [
+          { "x": "Sans ordonnance", "en": "Without a prescription" },
+          { "x": "Pour un rhume, nous pouvons vous conseiller des produits sans ordonnance.", "en": "For a cold we can recommend products that need no prescription." },
+          { "x": "Mais ne prenez aucun médicament sans demander l'avis du pharmacien, surtout si vous suivez déjà un traitement. Lisez toujours la notice.", "en": "But don't take any medicine without asking the pharmacist's advice, above all if you're already having treatment. Always read the leaflet." }
+        ],
+        [
+          { "x": "Quand voir un médecin ?", "en": "When should you see a doctor?" },
+          { "x": "Si la fièvre dure plus de trois jours, si vous avez du mal à respirer, ou si vous ne buvez ni ne mangez, appelez votre médecin.", "en": "If the fever lasts more than three days, if you find it hard to breathe, or if you're neither drinking nor eating, call your doctor." }
+        ],
+        [
+          { "x": "Le vaccin", "en": "The vaccine" },
+          { "x": "Le vaccin contre la grippe est conseillé aux plus de 65 ans et aux personnes fragiles. Vous pouvez le faire chez nous, sans rendez-vous, du lundi au samedi.", "en": "The flu vaccine is advised for the over-65s and for vulnerable people. You can have it here, without an appointment, from Monday to Saturday." }
+        ],
+        [
+          { "x": "Six règles pour mieux dormir", "en": "Six rules for sleeping better" },
+          { "x": "1. Couchez-vous et levez-vous à la même heure, même le week-end.", "en": "1. Go to bed and get up at the same time, even at weekends." },
+          { "x": "2. Ne buvez ni café ni thé après 16 h.", "en": "2. Drink neither coffee nor tea after 4 p.m." },
+          { "x": "3. Il est conseillé d'éteindre les écrans une heure avant de vous coucher.", "en": "3. It's advisable to switch off screens an hour before you go to bed." },
+          { "x": "4. Ne faites pas de sport tard le soir.", "en": "4. Don't do sport late in the evening." },
+          { "x": "5. La chambre ne doit être ni trop chaude ni trop froide : dix-huit degrés, c'est l'idéal.", "en": "5. The bedroom should be neither too hot nor too cold: eighteen degrees is ideal." },
+          { "x": "6. Si vous ne dormez pas au bout de vingt minutes, levez-vous et lisez un peu.", "en": "6. If you aren't asleep after twenty minutes, get up and read a little." }
+        ]
+      ],
+      "gloss": [
+        { "x": "un nez qui coule", "en": "a runny nose" },
+        { "x": "nécessaire", "en": "necessary" },
+        { "x": "un produit", "en": "a product" },
+        { "x": "l'avis (m)", "en": "the advice, the opinion" },
+        { "x": "suivre un traitement", "en": "to be having treatment" },
+        { "x": "la notice", "en": "the leaflet (in a medicine box)" },
+        { "x": "avoir du mal à (+ inf)", "en": "to find it hard to" },
+        { "x": "fragile", "en": "vulnerable, frail" },
+        { "x": "au bout de", "en": "after" }
+      ],
+      "questions": [
+        { "q": "When is there no need to see a doctor?", "options": ["For flu", "For a cold", "For a fever of three days"], "answer": 1 },
+        { "q": "What should you never do without the pharmacist's advice?", "options": ["Take any medicine", "Have the vaccine", "Go to bed early"], "answer": 0 },
+        { "q": "When should you call your doctor?", "options": ["When you have a runny nose", "When you are tired", "When you are neither eating nor drinking"], "answer": 2 },
+        { "q": "Who is the flu vaccine advised for?", "options": ["Children", "The over-65s and vulnerable people", "Everybody"], "answer": 1 },
+        { "q": "What should you not drink after 4 p.m.?", "options": ["Coffee and tea", "Water", "Herbal tea"], "answer": 0 },
+        { "q": "What is the best temperature for a bedroom? Answer in French.", "accept": ["dix-huit degrés", "18 degrés", "18°", "dix-huit", "18", "C'est dix-huit degrés.", "18 °C"] }
+      ]
+    },
+    {
+      "id": "b1-04-t2",
+      "title": "Rendez-vous du 12 octobre",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Objet : rendez-vous du 12 octobre", "en": "Subject: appointment of 12 October" }
+        ],
+        [
+          { "x": "Madame, Monsieur,", "en": "Dear Sir or Madam," },
+          { "x": "Le 12 octobre, j'avais rendez-vous à 9 h au Centre du sommeil, pour une consultation avec le docteur Lambert. J'avais pris ce rendez-vous trois mois plus tôt.", "en": "On 12 October I had an appointment at 9 a.m. at the Sleep Centre, for a consultation with Dr Lambert. I had made this appointment three months earlier." }
+        ],
+        [
+          { "x": "Je suis arrivée à 8 h 45. J'ai attendu deux heures dans la salle d'attente, et je n'ai vu personne.", "en": "I arrived at 8.45. I waited two hours in the waiting room, and I didn't see anybody." },
+          { "x": "Aucune infirmière ne m'a donné d'explication. À 11 h, la secrétaire m'a enfin dit que le docteur Lambert était malade ce jour-là.", "en": "No nurse gave me any explanation. At 11 the secretary finally told me that Dr Lambert was ill that day." },
+          { "x": "Personne ne m'avait prévenue, ni par téléphone ni par mail.", "en": "Nobody had let me know, either by phone or by email." },
+          { "x": "Ce n'est pas la première fois : en juin, le centre avait déjà annulé mon rendez-vous la veille, par un simple message.", "en": "It isn't the first time: in June the centre had already cancelled my appointment the day before, with a short text message." }
+        ],
+        [
+          { "x": "Pire : à l'accueil, on m'a présenté la facture de la consultation, 50 euros.", "en": "Worse: at reception they gave me the bill for the consultation, 50 euros." },
+          { "x": "J'ai payé, parce que je n'avais pas le choix, mais je ne suis pas du tout satisfaite.", "en": "I paid, because I had no choice, but I'm not at all satisfied." },
+          { "x": "Je n'ai eu ni consultation ni explication, et j'avais pris une journée de congé pour rien.", "en": "I had neither a consultation nor an explanation, and I had taken a day off for nothing." }
+        ],
+        [
+          { "x": "Je voudrais donc récupérer mes 50 euros et obtenir un nouveau rendez-vous rapidement : je ne dors que quatre ou cinq heures par nuit depuis six mois.", "en": "I would therefore like to get my 50 euros back and have a new appointment soon: I have been sleeping only four or five hours a night for six months." },
+          { "x": "Je travaille dans une boulangerie et je me lève à quatre heures : sans sommeil, il est difficile de faire mon métier.", "en": "I work in a bakery and I get up at four: without sleep it's hard to do my job." }
+        ],
+        [
+          { "x": "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.", "en": "I look forward to your reply. Yours faithfully," },
+          { "x": "Sylvie Garnier", "en": "Sylvie Garnier" }
+        ]
+      ],
+      "gloss": [
+        { "x": "un objet (d'un mail)", "en": "a subject (of an email)" },
+        { "x": "le Centre du sommeil", "en": "the Sleep Centre" },
+        { "x": "une explication", "en": "an explanation" },
+        { "x": "une journée de congé", "en": "a day off work" },
+        { "x": "dans l'attente de votre réponse", "en": "I look forward to your reply" },
+        { "x": "je vous prie d'agréer mes salutations distinguées", "en": "yours faithfully (formal letter ending)" }
+      ],
+      "questions": [
+        { "q": "When had Sylvie made the appointment?", "options": ["The day before", "Three months earlier", "Six months earlier"], "answer": 1 },
+        { "q": "How long did she wait?", "options": ["Two hours", "Forty-five minutes", "Three hours"], "answer": 0 },
+        { "q": "Why didn't she see Dr Lambert?", "options": ["She arrived late.", "He was on holiday.", "He was ill that day."], "answer": 2 },
+        { "q": "What did she get from the Sleep Centre?", "options": ["A consultation but no explanation", "Neither a consultation nor an explanation", "An explanation by email"], "answer": 1 },
+        { "q": "What does she want now?", "options": ["Her money back and a new appointment soon", "A different doctor", "A day off"], "answer": 0 },
+        { "q": "How much did she pay? Answer in French.", "accept": ["50 euros", "cinquante euros", "50 €", "Elle a payé 50 euros.", "Elle a payé cinquante euros."] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-04-h1",
+      "title": "Bien dormir",
+      "band": "B1",
+      "kind": "interview",
+      "speakersNote": "Olivier, a presenter on a local radio station, talks to Dr Agnès Faure, a sleep doctor.",
+      "paras": [
+        [
+          { "x": "Bonjour, docteur Faure. Vous êtes médecin du sommeil. Est-ce que les Français dorment mal ?", "en": "Hello, Dr Faure. You're a sleep doctor. Do French people sleep badly?", "s": "Olivier" },
+          { "x": "Oui, beaucoup. Un adulte sur trois dort mal. Et beaucoup ne dorment que six heures par nuit, mais il en faudrait sept ou huit.", "en": "Yes, a lot of them. One adult in three sleeps badly. And many sleep only six hours a night, when they'd need seven or eight.", "s": "Agnès" },
+          { "x": "Et ce n'est pas seulement une question de fatigue : quand on dort mal, on est plus souvent malade.", "en": "And it isn't only a question of tiredness: when you sleep badly, you're ill more often.", "s": "Agnès" },
+          { "x": "Qu'est-ce qu'il ne faut pas faire le soir ?", "en": "What shouldn't you do in the evening?", "s": "Olivier" },
+          { "x": "Trois choses. D'abord, les écrans : il est conseillé de les éteindre une heure avant de se coucher.", "en": "Three things. First, screens: it's advisable to switch them off an hour before going to bed.", "s": "Agnès" },
+          { "x": "Ensuite, le café. Moi, je n'en bois qu'un, le matin, et aucun l'après-midi.", "en": "Next, coffee. I drink only one, in the morning, and none at all in the afternoon.", "s": "Agnès" },
+          { "x": "Enfin, le sport : c'est très bien, mais pas après vingt heures.", "en": "Lastly, sport: it's very good, but not after eight in the evening.", "s": "Agnès" }
+        ],
+        [
+          { "x": "Et les somnifères ? Ils aident ?", "en": "And sleeping pills? Do they help?", "s": "Olivier" },
+          { "x": "Pour quelques nuits difficiles, oui. Mais ils ne règlent aucun problème. Après quelques semaines, on ne peut plus dormir sans eux. Moi, je n'en prescris presque jamais.", "en": "For a few difficult nights, yes. But they don't solve any problem. After a few weeks you can't sleep without them any more. I hardly ever prescribe them.", "s": "Agnès" },
+          { "x": "Beaucoup d'auditeurs nous posent la question : et la sieste ?", "en": "A lot of listeners ask us: what about naps?", "s": "Olivier" },
+          { "x": "La sieste, c'est excellent, mais vingt minutes, pas plus. Et ni après seize heures, ni dans un lit ! Un fauteuil suffit.", "en": "A nap is excellent, but twenty minutes, no more. And neither after four in the afternoon, nor in a bed! An armchair is enough.", "s": "Agnès" },
+          { "x": "Et les personnes âgées ? Elles dorment moins ?", "en": "And older people? Do they sleep less?", "s": "Olivier" },
+          { "x": "Non, elles ne dorment pas moins, mais leur sommeil est plus léger : elles se réveillent plus souvent. Ce n'est pas une maladie. Mais si on est épuisé toute la journée, il faut en parler à son médecin.", "en": "No, they don't sleep less, but their sleep is lighter: they wake up more often. It isn't an illness. But if you're exhausted all day, you should talk to your doctor about it.", "s": "Agnès" }
+        ],
+        [
+          { "x": "Dernière question : vous, docteur, vous dormez bien ?", "en": "Last question: do you sleep well yourself, doctor?", "s": "Olivier" },
+          { "x": "Chez moi, très bien. Mais je ne dors bien nulle part ailleurs ! À l'hôtel, je ne ferme pas l'œil.", "en": "At home, very well. But I don't sleep well anywhere else! In a hotel I don't sleep a wink.", "s": "Agnès" },
+          { "x": "Comme quoi, même les médecins du sommeil... Merci, docteur Faure, et bonne nuit à tous.", "en": "Which goes to show, even sleep doctors... Thank you, Dr Faure, and good night, everyone.", "s": "Olivier" }
+        ]
+      ],
+      "gloss": [
+        { "x": "un adulte sur trois", "en": "one adult in three" },
+        { "x": "il en faudrait sept", "en": "they would need seven" },
+        { "x": "régler un problème", "en": "to solve a problem" },
+        { "x": "prescrire", "en": "to prescribe" },
+        { "x": "léger / légère", "en": "light" },
+        { "x": "ailleurs", "en": "anywhere else, elsewhere" },
+        { "x": "ne pas fermer l'œil", "en": "not to sleep a wink" },
+        { "x": "comme quoi", "en": "which goes to show" }
+      ],
+      "questions": [
+        { "q": "How many adults sleep badly?", "options": ["One in two", "One in three", "One in ten"], "answer": 1 },
+        { "q": "How long do many people sleep?", "options": ["Only six hours", "Seven or eight hours", "Less than five hours"], "answer": 0 },
+        { "q": "How much coffee does the doctor drink?", "options": ["None at all", "Two cups a day", "Only one, in the morning"], "answer": 2 },
+        { "q": "Does she drink coffee in the afternoon?", "options": ["Yes, one.", "No, not at all.", "Only at weekends."], "answer": 1 },
+        { "q": "What does she say about sleeping pills?", "options": ["They solve the problem.", "She prescribes them often.", "They help for a few nights but solve nothing."], "answer": 2 },
+        { "q": "How long should a nap be?", "options": ["Twenty minutes at most", "An hour", "As long as you like"], "answer": 0 },
+        { "q": "What does she say about older people?", "options": ["They sleep less.", "They wake up more often.", "They need sleeping pills."], "answer": 1 },
+        { "q": "Where should you have a nap, according to her?", "options": ["In bed", "In an armchair", "Outside"], "answer": 1 },
+        { "q": "Where does the doctor sleep badly? Answer in French.", "accept": ["à l'hôtel", "À l'hôtel.", "ailleurs", "partout ailleurs", "Elle dort mal à l'hôtel.", "ailleurs que chez elle", "à l'hôtel, ailleurs que chez elle"] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-04-d1",
+      "title": "In the waiting room",
+      "lines": [
+        { "x": "Lucien n'a dormi que quatre heures en deux nuits.", "en": "Lucien has only slept four hours in two nights." },
+        { "x": "Il ne mange presque plus, et il n'a aucune envie de sortir.", "en": "He's hardly eating any more, and he has no wish at all to go out." },
+        { "x": "Samia est partie au travail, et elle l'a trouvé dans la cour.", "en": "Samia left for work, and she found him in the courtyard." },
+        { "x": "Ils se sont assis dans la salle d'attente.", "en": "They sat down in the waiting room." },
+        { "x": "Le médecin n'a trouvé aucune infection.", "en": "The doctor found no infection." },
+        { "x": "Lucien n'a ni infection ni problème cardiaque, seulement de la fatigue.", "en": "Lucien has neither an infection nor a heart problem, only tiredness." },
+        { "x": "Nina a donné les pages à Lucien sans poser de questions.", "en": "Nina gave the pages to Lucien without asking any questions." },
+        { "x": "Il s'en souvient comme si c'était hier.", "en": "He remembers it as if it were yesterday." },
+        { "x": "Ni Leïla ni Jeanne ne le savaient.", "en": "Neither Leïla nor Jeanne knew it." },
+        { "x": "C'en est trop : il faut vous reposer.", "en": "That's too much: you must rest." },
+        { "x": "Il n'y a qu'un titre sur la dernière page.", "en": "There's only a heading on the last page." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-04-tr1",
+      "title": "Samia's message",
+      "intro": "Samia writes to Nina from the doctor's waiting room. She and Nina say tu.",
+      "lines": [
+        { "en": "I'm at the doctor's with Lucien.", "x": "Je suis chez le médecin avec Lucien.", "alts": ["Je suis chez le docteur avec Lucien."] },
+        { "en": "He's only slept four hours in two nights.", "x": "Il n'a dormi que quatre heures en deux nuits.", "alts": ["Il a seulement dormi quatre heures en deux nuits.", "Il n'a dormi que 4 heures en deux nuits."] },
+        { "en": "He's only eaten a little bread.", "x": "Il n'a mangé qu'un peu de pain.", "alts": ["Il a seulement mangé un peu de pain."] },
+        { "en": "The doctor found no infection.", "x": "Le médecin n'a trouvé aucune infection.", "alts": ["Le docteur n'a trouvé aucune infection.", "Le médecin n'a pas trouvé d'infection."] },
+        { "en": "He must rest and stop reading at night.", "x": "Il doit se reposer et arrêter de lire la nuit.", "alts": ["Il faut qu'il se repose et qu'il arrête de lire la nuit.", "Il doit se reposer et ne plus lire la nuit.", "Il doit se reposer, et arrêter de lire la nuit."] },
+        { "en": "In the waiting room he said something strange about the novel.", "x": "Dans la salle d'attente, il a dit quelque chose de bizarre sur le roman.", "alts": ["Dans la salle d'attente, il a dit quelque chose d'étrange sur le roman.", "Il a dit quelque chose de bizarre sur le roman dans la salle d'attente.", "Dans la salle d'attente, il m'a dit quelque chose de bizarre sur le roman.", "Dans la salle d'attente, il m'a dit quelque chose d'étrange sur le roman."] },
+        { "en": "Don't go out this evening: he wants to talk to you.", "x": "Ne sors pas ce soir : il veut te parler.", "alts": ["Ne sors pas ce soir, il veut te parler.", "Ne sors pas ce soir : il voudrait te parler."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-04-b1",
+      "title": "I sleep badly",
+      "sents": [
+        { "x": "Je ne dors que cinq heures par nuit depuis six mois.", "en": "I've been sleeping only five hours a night for six months." },
+        { "x": "Je me réveille toujours à trois heures, et je ne me rendors pas.", "en": "I always wake up at three, and I don't get back to sleep." },
+        { "x": "J'ai essayé les tisanes et les somnifères, sans succès.", "en": "I've tried herbal teas and sleeping pills, without success." },
+        { "x": "Je ne fume pas, et je ne bois ni café ni alcool le soir.", "en": "I don't smoke, and I drink neither coffee nor alcohol in the evening." },
+        { "x": "Mon médecin dit qu'il est important d'éteindre les écrans une heure avant de se coucher.", "en": "My doctor says it's important to switch off screens an hour before going to bed." },
+        { "x": "Je vais essayer, mais je n'y crois pas beaucoup.", "en": "I'm going to try, but I don't have much faith in it." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-04-s1",
+      "title": "At the chemist's",
+      "brief": "You have a cough and a headache, and you can't see a doctor before next week. Say vous.",
+      "turns": [
+        {
+          "npc": "Bonjour ! Qu'est-ce que je peux faire pour vous ?",
+          "npcEn": "Hello! What can I do for you?",
+          "intent": "Say hello: you've got a cough and a headache.",
+          "accept": ["Bonjour. J'ai mal à la tête, et je tousse beaucoup.", "Bonjour ! J'ai de la toux et mal à la tête.", "Bonjour. Je tousse, et j'ai une migraine."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:toux|tousse\\p{L}*)(?![\\p{L}\\d])", "flags": "iu", "label": "a cough: la toux, je tousse" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:t[êe]te|migraine)(?![\\p{L}\\d])", "flags": "iu", "label": "a headache: mal à la tête" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Depuis quand ?",
+          "npcEn": "Since when?",
+          "intent": "Say since Monday, and that you can't see a doctor before next week.",
+          "accept": ["Depuis lundi. Et je ne peux pas voir de médecin avant la semaine prochaine.", "Depuis lundi, mais mon médecin n'a aucun rendez-vous avant la semaine prochaine.", "Depuis lundi. Je n'ai pas de rendez-vous chez le médecin avant la semaine prochaine."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])lundi(?![\\p{L}\\d])", "flags": "iu", "label": "since Monday" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:m[ée]decin|docteur|g[ée]n[ée]raliste)(?![\\p{L}\\d])", "flags": "iu", "label": "the doctor" },
+            { "type": "regex", "pattern": "semaine prochaine|(?<![\\p{L}\\d])(?:avant|pas avant)(?![\\p{L}\\d])", "flags": "iu", "label": "not before next week" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Vous avez de la fièvre ? Vous êtes allergique à un médicament ?",
+          "npcEn": "Have you got a temperature? Are you allergic to any medicine?",
+          "intent": "Say you have no temperature, and you aren't allergic to anything.",
+          "accept": ["Non, je n'ai pas de fièvre, et je ne suis allergique à rien.", "Je n'ai ni fièvre ni allergie.", "Pas de fièvre, et aucune allergie."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])fi[èe]vre(?![\\p{L}\\d])", "flags": "iu", "label": "no temperature" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])allerg\\p{L}*", "flags": "iu", "label": "no allergy" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:non|pas|ni|aucune?|rien)(?![\\p{L}\\d])", "flags": "iu", "label": "say no" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Alors, je vous propose ce sirop, sans ordonnance, et des cachets pour la tête.",
+          "npcEn": "Then I suggest this syrup, which needs no prescription, and some tablets for your head.",
+          "intent": "Ask how many times a day you should take them.",
+          "accept": ["Combien de fois par jour est-ce que je dois les prendre ?", "Je les prends combien de fois par jour ?", "Il faut les prendre combien de fois par jour ?"],
+          "require": [
+            { "type": "question", "label": "ask a question" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:fois|quand|combien)(?![\\p{L}\\d])", "flags": "iu", "label": "how often: combien de fois" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Le sirop trois fois par jour, au moment des repas. Les cachets, deux par jour au maximum, pendant cinq jours.",
+          "npcEn": "The syrup three times a day, with meals. The tablets, two a day at most, for five days.",
+          "intent": "Ask when you should see a doctor.",
+          "accept": ["Et quand est-ce que je dois voir un médecin ?", "À quel moment faut-il voir un médecin ?", "Si ça ne va pas mieux, quand est-ce que je dois aller chez le médecin ?"],
+          "require": [
+            { "type": "question", "label": "ask a question" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:m[ée]decin|docteur|consult\\p{L}*)", "flags": "iu", "label": "ask about the doctor" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Si la toux dure plus d'une semaine, ou si vous avez de la fièvre, n'attendez pas.",
+          "npcEn": "If the cough lasts more than a week, or if you get a temperature, don't wait.",
+          "intent": "Thank them, say you'll pay by card, and say goodbye.",
+          "accept": ["Merci beaucoup. Je vais régler par carte. Au revoir !", "D'accord, merci. Je paie par carte. Bonne journée !", "Merci pour vos conseils. Je règle par carte. Au revoir !"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "say thank you" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:carte|CB)(?![\\p{L}\\d])", "flags": "iu", "label": "by card" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:au[^\\p{L}\\d]+revoir|bonne[^\\p{L}\\d]+(?:journ[eé]e|soir[eé]e|fin[^\\p{L}\\d]+de[^\\p{L}\\d]+journ[eé]e))(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-04-k1",
+      "title": "Health and sleep",
+      "brief": "The DELF B1 guided interview, then your health and your sleep. Say two or three sentences each time, and six to eight for the two minute talk.",
+      "prompts": [
+        {
+          "x": "Bonjour. Comment est-ce que vous prenez soin de votre santé ? Qu'est-ce que vous faites, et qu'est-ce que vous ne faites jamais ?",
+          "en": "Hello. How do you look after your health? What do you do, and what do you never do?",
+          "s": "Manon",
+          "hints": ["Je marche ...", "Je ne fume pas ...", "Je ne bois ni ... ni ...", "Il est important de ..."],
+          "model": [
+            { "x": "Je marche une heure par jour, et je vais à la piscine le samedi.", "en": "I walk for an hour a day, and I go to the pool on Saturdays." },
+            { "x": "Je ne fume pas, et je ne bois ni café ni alcool le soir.", "en": "I don't smoke, and I drink neither coffee nor alcohol in the evening." },
+            { "x": "Pour moi, il est important de manger des légumes tous les jours.", "en": "For me it's important to eat vegetables every day." }
+          ]
+        },
+        {
+          "x": "Combien d'heures dormez-vous, et qu'est-ce qui vous aide à dormir ?",
+          "en": "How many hours do you sleep, and what helps you sleep?",
+          "s": "Karim",
+          "hints": ["Je ne dors que ... heures.", "Je me couche vers ...", "Une tisane, un livre ..."],
+          "model": [
+            { "x": "Pendant la semaine, je ne dors que six heures.", "en": "During the week I only sleep six hours." },
+            { "x": "Je me couche vers minuit, et je me lève à six heures.", "en": "I go to bed at about midnight, and I get up at six." },
+            { "x": "Ce qui m'aide, c'est un livre et une tisane, sans écran.", "en": "What helps me is a book and a herbal tea, with no screen." }
+          ]
+        },
+        {
+          "x": "Racontez la dernière fois que vous avez été malade : qu'est-ce que vous aviez, qu'est-ce que vous avez fait, et qui vous a aidé ? Parlez pendant deux minutes.",
+          "en": "Tell about the last time you were ill: what you had, what you did, and who helped you. Speak for two minutes.",
+          "s": "Manon",
+          "hints": ["L'hiver dernier, j'ai eu ...", "J'avais mal ...", "Je suis allé(e) chez ...", "Mon ami(e) ..."],
+          "model": [
+            { "x": "L'hiver dernier, j'ai eu la grippe.", "en": "Last winter I had flu." },
+            { "x": "J'avais de la fièvre, mal à la tête et mal partout.", "en": "I had a temperature, a headache and aches everywhere." },
+            { "x": "Pendant trois jours, je ne me suis levé que pour boire un peu d'eau.", "en": "For three days I only got up to drink a little water." },
+            { "x": "Je ne suis pas allé chez le médecin, mais j'ai appelé la pharmacie.", "en": "I didn't go to the doctor's, but I phoned the chemist's." },
+            { "x": "La pharmacienne m'a conseillé de boire beaucoup et de me reposer.", "en": "The pharmacist advised me to drink a lot and to rest." },
+            { "x": "Mon voisin m'a apporté de la soupe tous les soirs.", "en": "My neighbour brought me soup every evening." },
+            { "x": "Au bout d'une semaine, j'étais guéri, mais très fatigué.", "en": "After a week I was better, but very tired." }
+          ]
+        },
+        {
+          "x": "Est-ce que vous avez déjà été mécontent d'un service, chez un médecin, dans un magasin ou dans un hôtel ? Qu'est-ce que vous avez fait ?",
+          "en": "Have you ever been unhappy with a service, at a doctor's, in a shop or in a hotel? What did you do?",
+          "s": "Karim",
+          "hints": ["Oui, l'année dernière ...", "J'avais réservé ...", "Je n'étais pas du tout satisfait(e).", "J'ai fait une réclamation."],
+          "model": [
+            { "x": "Oui, l'année dernière, dans un hôtel à Paris.", "en": "Yes, last year, in a hotel in Paris." },
+            { "x": "J'avais réservé une chambre calme, mais elle donnait sur la rue, et je n'ai dormi que trois heures.", "en": "I'd booked a quiet room, but it looked onto the street, and I only slept three hours." },
+            { "x": "J'ai fait une réclamation à l'accueil, et on m'a donné une autre chambre.", "en": "I complained at reception, and they gave me another room." }
+          ]
+        },
+        {
+          "x": "Qu'est-ce qui est difficile à arrêter pour vous, et pourquoi ?",
+          "en": "What is hard for you to stop doing, and why?",
+          "s": "Manon",
+          "hints": ["Pour moi, il est difficile d'arrêter de ...", "parce que ...", "J'ai essayé, mais ..."],
+          "model": [
+            { "x": "Pour moi, il est difficile d'arrêter de regarder mon portable le soir.", "en": "For me it's hard to stop looking at my phone in the evening." },
+            { "x": "J'ai essayé plusieurs fois, sans succès.", "en": "I've tried several times, without success." },
+            { "x": "Mes amis m'écrivent tard, et je n'aime pas répondre le lendemain.", "en": "My friends write to me late, and I don't like answering the next day." }
+          ]
+        },
+        {
+          "x": "Quel conseil donneriez-vous à quelqu'un qui dort mal ?",
+          "en": "What advice would you give someone who sleeps badly?",
+          "s": "Karim",
+          "hints": ["Je lui conseillerais de ...", "Il vaudrait mieux ...", "sans ..."],
+          "model": [
+            { "x": "Je lui conseillerais de se coucher toujours à la même heure.", "en": "I'd advise them always to go to bed at the same time." },
+            { "x": "Il vaudrait mieux ne boire ni café ni thé après le déjeuner.", "en": "It would be better to drink neither coffee nor tea after lunch." },
+            { "x": "Et il devrait lire un peu, sans écran, avant de dormir.", "en": "And they should read a little, without a screen, before sleeping." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-04-w1",
+      "title": "Not what I had booked",
+      "prompt": "Write an email to a hotel (vous) where you stayed: you are not satisfied. Say what you had booked, what happened, what was missing, and what you would like now. 160 to 200 words.",
+      "minWords": 160,
+      "maxWords": 220,
+      "plan": ["Madame, Monsieur, and the dates of your stay.", "What you had booked: the pluperfect (j'avais réservé).", "What happened, in order: d'abord, ensuite, enfin.", "What was missing: aucun, ne ... que, ni ... ni, sans.", "How you feel: je ne suis pas du tout satisfait(e).", "What you would like now, and a formal close."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "Madame, Monsieur", "type": "regex", "pattern": "madame|monsieur", "flags": "i" },
+        { "label": "What you had booked: j'avais réservé", "type": "regex", "pattern": "(?<!\\p{L})(?:avais|avait|avions|aviez)\\s+(?:\\p{L}+\\s+){0,2}?\\p{L}+(?:é|ée|és|ées|i|is|u|ue|it|ite)(?!\\p{L})", "flags": "iu" },
+        { "label": "What was missing: aucun, ne ... que, ni ... ni, sans", "type": "regex", "pattern": "(?<!\\p{L})(?:aucune?|ni|sans)(?!\\p{L})|(?<!\\p{L})(?:n['’]|ne\\s)[^.!?]*(?<!\\p{L})qu(?:e|['’])", "flags": "iu" },
+        { "label": "Not satisfied: satisfait, déçu, mécontent", "type": "regex", "pattern": "satisfait|d[ée][çc]u|m[ée]content", "flags": "i" },
+        { "label": "A formal close", "type": "regex", "pattern": "salutations|cordialement|sentiments", "flags": "i" }
+      ],
+      "model": "Madame, Monsieur, du 3 au 5 août, j'ai passé deux nuits dans votre hôtel, chambre 12. J'avais réservé une chambre calme, avec vue sur le lac et petit déjeuner compris. Malheureusement, ce séjour ne s'est pas passé comme prévu. J'avais choisi votre hôtel pour son calme. D'abord, la chambre donnait sur la rue, et je n'ai dormi que quatre heures à cause du bruit. Ensuite, il n'y avait aucune serviette dans la salle de bains, et la douche ne marchait pas bien. J'ai appelé la réception deux fois, mais personne n'est venu. Enfin, le deuxième matin, il n'y avait ni pain ni café au petit déjeuner après neuf heures, et je suis parti sans manger. Je ne suis pas du tout satisfait de mon séjour : ce n'est pas ce que j'avais réservé, et le prix était élevé. Je vous demande donc le remboursement d'une nuit, soit 95 euros. Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
+    },
+    {
+      "id": "b1-04-w2",
+      "title": "How do you sleep?",
+      "prompt": "Write a forum post for « Comment dormez-vous ? »: your sleep, what you have tried, what works and what doesn't, and one piece of advice for others. 160 to 200 words.",
+      "minWords": 160,
+      "maxWords": 220,
+      "plan": ["How many hours you sleep, and when you go to bed and get up.", "What wakes you or keeps you awake.", "What you have tried: tisanes, sport, no screens ...", "What works, and what doesn't (aucun, ne ... que, sans).", "One piece of advice: il est important de, vous devriez.", "A question to the other readers."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "Your sleep: dormir, se coucher, se réveiller", "type": "regex", "pattern": "dor[ms]|couch|r[ée]veill|sommeil", "flags": "i" },
+        { "label": "ne ... que, aucun, ni ... ni or sans", "type": "regex", "pattern": "(?<!\\p{L})(?:aucune?|ni|sans)(?!\\p{L})|(?<!\\p{L})(?:n['’]|ne\\s)[^.!?]*(?<!\\p{L})qu(?:e|['’])", "flags": "iu" },
+        { "label": "Advice: il est important de, vous devriez", "type": "regex", "pattern": "(?:il|c['’])\\s*est\\s+\\p{L}+\\s+d|devriez|devrait|conseille|vaudrait mieux", "flags": "iu" },
+        { "label": "A question", "type": "question" }
+      ],
+      "model": "Moi, je dors mal depuis la naissance de mon fils, il y a trois ans. Je me couche vers onze heures, mais je me réveille presque toujours à deux heures du matin, et je ne me rendors qu'à cinq heures. Le matin, je suis épuisée. J'ai tout essayé. J'ai bu des tisanes tous les soirs pendant un mois, sans aucun résultat. Mon médecin m'a donné des somnifères, mais je n'en ai pris que trois : le lendemain, j'avais mal à la tête toute la journée. Ce qui marche un peu, c'est le sport : quand je cours le matin, je dors mieux. Et depuis deux semaines, je ne regarde ni mon téléphone ni la télévision après neuf heures du soir. Je lis un roman au lit, et je m'endors plus vite. Mon conseil : il est important de garder les mêmes heures, même le week-end. Et vous, qu'est-ce qui vous aide à dormir ? Avez-vous trouvé une solution qui marche vraiment ?"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "How much did she eat?", "x": "Elle n'a mangé qu'une soupe.", "options": ["Nothing", "Only a soup", "A soup and a dessert"], "answer": 1, "why": "Ne ... que = only.", "lesson": "b1-04-l1" },
+    { "kind": "choose", "q": "Not one shop was open.", "options": ["Aucun magasin était ouvert.", "Aucuns magasins n'étaient ouverts.", "Aucun magasin n'était ouvert."], "answer": 2, "why": "Aucun + singular noun, then ne.", "lesson": "b1-04-l1" },
+    { "kind": "gap", "q": "Je n'ai ___ ami dans cette ville. (not one)", "x": "aucun", "en": "I haven't got a single friend in this town.", "why": "Ami is masculine: aucun.", "lesson": "b1-04-l1" },
+    { "kind": "gap", "q": "Mon portefeuille ? Je ne l'ai trouvé ___. (nowhere)", "x": "nulle part", "en": "My wallet? I couldn't find it anywhere.", "why": "Nulle part after the participle.", "lesson": "b1-04-l1" },
+    { "kind": "type", "en": "I only drink tea.", "x": "Je ne bois que du thé.", "alts": ["Je bois seulement du thé."], "why": "Ne ... que: the article stays.", "lesson": "b1-04-l1" },
+    { "kind": "type", "en": "I haven't got any symptoms.", "x": "Je n'ai aucun symptôme.", "alts": ["Je n'ai pas de symptômes.", "Je n'ai pas de symptôme."], "why": "Ne ... aucun + a singular noun.", "lesson": "b1-04-l1" },
+    { "kind": "fix", "bad": "Aucune infirmière est venue.", "x": "Aucune infirmière n'est venue.", "en": "No nurse came.", "why": "Aucune as subject needs ne.", "lesson": "b1-04-l1" },
+    { "kind": "choose", "q": "Does she take sugar or milk?", "x": "Elle ne prend ni sucre ni lait.", "options": ["Only sugar", "Both", "Neither"], "answer": 2, "why": "Ni ... ni = neither ... nor.", "lesson": "b1-04-l2" },
+    { "kind": "choose", "q": "Le jardin ? Il ___ occupe tous les jours.", "options": ["sans", "s'en", "c'en"], "answer": 1, "why": "Je m'en occupe, so s'en.", "lesson": "b1-04-l2" },
+    { "kind": "gap", "q": "Il n'est pas sorti ___ son parapluie.", "x": "sans", "en": "He didn't go out without his umbrella.", "why": "Sans + noun, with no article.", "lesson": "b1-04-l2" },
+    { "kind": "gap", "q": "Il ___ a aucun médecin le dimanche.", "x": "n'y", "en": "There's no doctor on Sundays.", "why": "Il n'y a: ne + y.", "lesson": "b1-04-l2" },
+    { "kind": "type", "en": "It's hard to sleep.", "x": "Il est difficile de dormir.", "alts": ["C'est difficile de dormir."], "why": "Il est + adjective + de + infinitive.", "lesson": "b1-04-l2" },
+    { "kind": "type", "en": "She left without eating.", "x": "Elle est partie sans manger.", "why": "Sans + infinitive.", "lesson": "b1-04-l2" },
+    { "kind": "fix", "bad": "Il est nécessaire prendre ce sirop.", "x": "Il est nécessaire de prendre ce sirop.", "en": "It's necessary to take this syrup.", "why": "Il est + adjective + de.", "lesson": "b1-04-l2" },
+    { "kind": "choose", "q": "What happened?", "x": "Je me suis tordu la cheville dans l'escalier.", "options": ["She twisted her ankle.", "She broke her arm.", "She hurt her back."], "answer": 0, "why": "Tordu la cheville = twisted her ankle.", "lesson": "b1-04-l3" },
+    { "kind": "choose", "q": "I'm satisfied with the room.", "options": ["Je suis satisfait avec la chambre.", "Je suis satisfait de la chambre.", "Je suis satisfait par la chambre."], "answer": 1, "why": "Satisfait de.", "lesson": "b1-04-l3" },
+    { "kind": "choose", "q": "Does Tuesday suit him?", "x": "Mardi ? Non, ça ne me convient pas.", "options": ["Yes.", "No.", "He doesn't know yet."], "answer": 1, "why": "Ça ne me convient pas = it doesn't suit me.", "lesson": "b1-04-l3" },
+    { "kind": "gap", "q": "Nous nous sommes ___ à sept heures. (se lever)", "x": "levés", "alts": ["levées"], "en": "We got up at seven.", "why": "Être, and the participle agrees with nous.", "lesson": "b1-04-l3" },
+    { "kind": "gap", "q": "Le médecin m'a envoyé ___ un kiné.", "x": "chez", "en": "The doctor sent me to a physio.", "why": "Chez + a person.", "lesson": "b1-04-l3" },
+    { "kind": "type", "en": "I've got stomach ache.", "x": "J'ai mal à l'estomac.", "alts": ["J'ai mal au ventre."], "why": "Avoir mal à + the article.", "lesson": "b1-04-l3" },
+    { "kind": "type", "en": "We are disappointed with the hotel.", "x": "Nous sommes déçus par l'hôtel.", "alts": ["Nous sommes déçues par l'hôtel.", "Nous sommes déçus de l'hôtel.", "Nous sommes déçues de l'hôtel.", "On est déçus par l'hôtel.", "On est déçues par l'hôtel.", "On est déçu par l'hôtel.", "On est déçus de l'hôtel."], "why": "Déçu par or de.", "lesson": "b1-04-l3" },
+    { "kind": "fix", "bad": "Ils se sont réveillé très tard dimanche.", "x": "Ils se sont réveillés très tard dimanche.", "en": "They woke up very late on Sunday.", "why": "The participle agrees with ils.", "lesson": "b1-04-l3" }
+  ]
+}

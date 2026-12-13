@@ -1,0 +1,1006 @@
+{
+  "id": "a2-05",
+  "band": "A2",
+  "n": 5,
+  "title": "Verbs with zich: getting ready, looks and character",
+  "goal": "Use verbs with zich, mezelf and elkaar, and describe how people look and what they are like.",
+  "canDo": [
+    "Say I made a mistake, I overslept, I am in a hurry: ik vergis me, ik heb me verslapen",
+    "Use mezelf, jezelf, zichzelf and elkaar",
+    "Describe what someone looks like",
+    "Describe what someone is like, with an example"
+  ],
+  "lessons": [
+    {
+      "id": "a2-05-l1",
+      "title": "Hurry up: verbs with zich",
+      "canDo": "Say I made a mistake, I overslept, I'm in a hurry: ik vergis me, ik heb me verslapen.",
+      "intro": "Some verbs have a pronoun that points back to the subject: ik vergis me (I'm wrong). These are reflexive verbs (wederkerende werkwoorden). The pronoun changes with the person.",
+      "words": [
+        { "x": "zich vergissen", "en": "to make a mistake, be wrong" },
+        { "x": "zich herinneren", "en": "to remember" },
+        { "x": "zich haasten", "en": "to hurry" },
+        { "x": "zich verslapen (versliep, verslapen)", "en": "to oversleep" },
+        { "x": "zich schamen", "en": "to be ashamed" },
+        { "x": "zich omkleden (kleedde om, omgekleed)", "en": "to get changed" },
+        { "x": "zich scheren (scheerde, geschoren)", "en": "to shave" },
+        { "x": "zich vervelen", "en": "to be bored" },
+        { "x": "zich voorstellen (stelde voor, voorgesteld)", "en": "to introduce yourself, to imagine" },
+        { "x": "zich gedragen (gedroeg, gedragen)", "en": "to behave" },
+        { "x": "zich bewegen (bewoog, bewogen)", "en": "to move (your body)" },
+        { "x": "de spiegel", "en": "mirror" },
+        { "x": "de kam", "en": "comb" },
+        { "x": "de tandenborstel", "en": "toothbrush" },
+        { "x": "de tandpasta", "en": "toothpaste" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "The pronouns" },
+        { "t": "table", "head": ["Person", "zich vergissen", "zich haasten"], "rows": [
+          ["ik", "vergis me", "haast me"],
+          ["jij, je", "vergist je", "haast je"],
+          ["u", "vergist zich (or u)", "haast zich (or u)"],
+          ["hij, zij, het", "vergist zich", "haast zich"],
+          ["wij, we", "vergissen ons", "haasten ons"],
+          ["jullie", "vergissen je", "haasten je"],
+          ["zij, ze (they)", "vergissen zich", "haasten zich"]
+        ], "targetCols": [0, 1, 2] },
+        { "t": "p", "html": "Me, je and ons are the object pronouns you know. Only hij, zij and u have their own form: <b>zich</b>. With u you can also say u: <i>U vergist u.</i>" },
+        { "t": "h", "text": "Where the pronoun goes" },
+        { "t": "list", "items": [
+          "Right after the verb and its subject: <i>Ik haast me.</i> <i>Morgen kleed ik me om.</i>",
+          "In a subclause, right after the subject: <i>... omdat ik me heb verslapen.</i>",
+          "In a question there are two je's, the subject and the pronoun: <i>Haast je je?</i> <i>Vergis je je niet?</i>",
+          "A command has one: <i>Haast je!</i> <i>Kleed je om!</i> To u: <i>Haast u!</i>",
+          "The perfect always takes hebben, with the pronoun before the participle: <i>Ik heb me verslapen.</i> <i>Ze heeft zich vergist.</i> <i>We hebben ons verveeld.</i>"
+        ] },
+        { "t": "h", "text": "Only with zich" },
+        { "t": "table", "head": ["Verb", "Past", "Participle", "English"], "rows": [
+          ["zich vergissen", "vergiste", "vergist", "to make a mistake"],
+          ["zich haasten", "haastte", "gehaast", "to hurry"],
+          ["zich verslapen", "versliep", "verslapen", "to oversleep"],
+          ["zich schamen", "schaamde", "geschaamd", "to be ashamed"],
+          ["zich herinneren", "herinnerde", "herinnerd", "to remember (herinneren aan, without zich: to remind)"]
+        ], "targetCols": [0, 1, 2] },
+        { "t": "h", "text": "More verbs with zich" },
+        { "t": "list", "items": [
+          "<i>Ik was me.</i>: I get washed. <i>Ik was de auto.</i>: I wash the car.",
+          "<i>Ik kleed me aan.</i>: I get dressed. <i>Joost kleedt Fenna aan.</i>: Joost dresses Fenna.",
+          "<i>Ik verveel me.</i>: I'm bored. <i>Die film verveelt me.</i>: That film bores me.",
+          "<i>Mag ik me even voorstellen?</i>: May I introduce myself? <i>Dat kan ik me voorstellen.</i>: I can imagine that.",
+          "<i>Ik kleed me om.</i>: I get changed. <i>Ik heb me omgekleed.</i>: I've changed.",
+          "<i>De kinderen gedragen zich goed.</i>: The children are behaving well.",
+          "<i>Ik kan me bijna niet bewegen.</i>: I can hardly move."
+        ] },
+        { "t": "h", "text": "Getting ready" },
+        { "t": "ex", "items": [
+          { "x": "Ik sta om zeven uur op, ik was me en ik scheer me.", "en": "I get up at seven, I get washed and I shave." },
+          { "x": "Daarna poets ik mijn tanden en kam ik mijn haar.", "en": "Then I brush my teeth and comb my hair." },
+          { "x": "Ik kleed me aan en kijk even in de spiegel.", "en": "I get dressed and have a quick look in the mirror." },
+          { "x": "Vanochtend heb ik me verslapen.", "en": "This morning I overslept." },
+          { "x": "Haast je, de trein vertrekt om acht uur!", "en": "Hurry up, the train leaves at eight!" },
+          { "x": "Herinner je je die zomer nog?", "en": "Do you still remember that summer?" }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik herinner die zomer</i> is wrong. Herinneren needs the pronoun: <i>Ik herinner me die zomer.</i><br><i>Ik ben me vergist</i> is wrong. Reflexive verbs take hebben: <i>Ik heb me vergist.</i><br><i>Ik verveel</i> is wrong for I'm bored. Vervelen needs the pronoun too: <i>Ik verveel me.</i>" }
+      ],
+      "rules": [
+        "The pronoun: ik me, jij je, u zich or u, hij zich, wij ons, jullie je, zij zich",
+        "It comes right after the verb and its subject: Morgen kleed ik me om.",
+        "Question: Haast je je? Command: Haast je!",
+        "Perfect with hebben, pronoun before the participle: Ik heb me verslapen.",
+        "Herinneren needs the pronoun: Ik herinner me die zomer."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Why is Clare late?", "x": "Sorry, ik heb me verslapen.", "options": ["She missed the train.", "She got lost.", "She overslept."], "answer": 2, "why": "Zich verslapen = to oversleep." },
+            { "q": "\"Are you hurrying?\" (to a friend): which one?", "options": ["Haast je?", "Haast je je?", "Haast jij zich?"], "answer": 1, "why": "Two je's: the subject and the pronoun." },
+            { "q": "Does Willemien remember that summer?", "x": "Willemien herinnert zich die zomer nog goed.", "options": ["Yes, well", "Only a little", "No, not at all"], "answer": 0, "why": "Zich herinneren = to remember." },
+            { "q": "\"I was wrong\": which one?", "options": ["Ik ben me vergist.", "Ik heb vergist.", "Ik heb me vergist."], "answer": 2, "why": "Reflexive verbs take hebben, and the pronoun stays." },
+            { "q": "What was the film like?", "x": "Ik heb me de hele film verveeld.", "options": ["boring", "funny", "exciting"], "answer": 0, "why": "Zich vervelen = to be bored." },
+            { "q": "What is Joost doing?", "x": "Joost scheert zich voor de spiegel.", "options": ["He's combing his hair.", "He's shaving.", "He's brushing his teeth."], "answer": 1, "why": "Zich scheren = to shave." },
+            { "q": "A new colleague comes into the workshop. You want to introduce yourself. What do you say?", "options": ["Mag ik even voorstellen?", "Mag ik je even voorstellen?", "Mag ik me even voorstellen?"], "answer": 2, "why": "Zich voorstellen: Mag ik me even voorstellen?" },
+            { "q": "How did the children behave at their grandmother's?", "x": "De kinderen gedroegen zich heel goed bij oma.", "options": ["very badly", "very well", "They were bored."], "answer": 1, "why": "Zich goed gedragen = to behave well." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The pronoun",
+          "help": "Put in me, je, zich or ons.",
+          "items": [
+            { "q": "Sorry, ik vergis ___.", "x": "me", "en": "Sorry, I'm wrong.", "why": "ik: me." },
+            { "q": "Haast ___, Clare! De trein vertrekt om kwart voor acht.", "x": "je", "en": "Hurry up, Clare! The train leaves at a quarter to eight.", "why": "A command: Haast je!" },
+            { "q": "Willemien herinnert ___ die zomer nog goed.", "x": "zich", "en": "Willemien still remembers that summer well.", "why": "zij: zich." },
+            { "q": "We hebben ___ gisteren verslapen.", "x": "ons", "en": "We overslept yesterday.", "why": "we: ons, before the participle." },
+            { "q": "Vergist u ___ niet, mevrouw?", "x": "zich", "alts": ["u"], "en": "Aren't you mistaken, madam?", "why": "u: zich, or u." },
+            { "q": "Kleden jullie ___ om? We eten om zes uur.", "x": "je", "en": "Are you getting changed? We're eating at six.", "why": "jullie: je." },
+            { "q": "Fenna verveelt ___ in de auto.", "x": "zich", "en": "Fenna is bored in the car.", "why": "zij: zich." },
+            { "q": "Ik heb ___ gisteren erg geschaamd.", "x": "me", "en": "I was very ashamed yesterday.", "why": "ik: me, before the participle." },
+            { "q": "Scheer jij ___ elke dag?", "x": "je", "en": "Do you shave every day?", "why": "jij: je." },
+            { "q": "De kinderen gedroegen ___ heel goed.", "x": "zich", "en": "The children behaved very well.", "why": "zij (they): zich." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "Tomorrow I'll get changed at home.", "x": "Morgen kleed ik me thuis om.", "alts": ["Ik kleed me morgen thuis om."], "chips": ["morgen", "kleed", "ik", "me", "thuis", "om"] },
+            { "en": "I overslept this morning.", "x": "Ik heb me vanochtend verslapen.", "alts": ["Vanochtend heb ik me verslapen."], "chips": ["ik", "heb", "me", "vanochtend", "verslapen"] },
+            { "en": "Do you remember that summer?", "x": "Herinner je je die zomer?", "chips": ["herinner", "je", "je", "die", "zomer"] },
+            { "en": "She was ashamed because she was late.", "x": "Ze schaamde zich omdat ze te laat was.", "alts": ["Omdat ze te laat was, schaamde ze zich."], "chips": ["ze", "schaamde", "zich", "omdat", "ze", "te", "laat", "was"] },
+            { "en": "Hurry up, the bus is coming!", "x": "Haast je, de bus komt!", "chips": ["haast", "je", "de", "bus", "komt"] },
+            { "en": "We were bored at the party.", "x": "We verveelden ons op het feest.", "alts": ["Op het feest verveelden we ons."], "chips": ["we", "verveelden", "ons", "op", "het", "feest"] }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "Sorry, I made a mistake.", "x": "Sorry, ik heb me vergist.", "alts": ["Het spijt me, ik heb me vergist.", "Sorry, ik vergiste me.", "Het spijt me, ik vergiste me."], "why": "Ik heb me vergist: hebben, and me." },
+            { "en": "I overslept.", "x": "Ik heb me verslapen.", "alts": ["Ik versliep me."], "why": "Zich verslapen, with hebben." },
+            { "en": "Hurry up! (to a friend)", "x": "Haast je!", "why": "A command has one je." },
+            { "en": "Do you remember my sister? (to a friend)", "x": "Herinner je je mijn zus?", "alts": ["Herinner je je mijn zus nog?", "Herinner jij je mijn zus?", "Herinner jij je mijn zus nog?"], "why": "Two je's: the subject and the pronoun." },
+            { "en": "He shaves every morning.", "x": "Hij scheert zich elke ochtend.", "alts": ["Elke ochtend scheert hij zich.", "Hij scheert zich iedere ochtend.", "Iedere ochtend scheert hij zich.", "Hij scheert zich elke morgen.", "Elke morgen scheert hij zich."], "why": "hij: zich, right after the verb." },
+            { "en": "We were bored.", "x": "We verveelden ons.", "alts": ["We hebben ons verveeld."], "why": "we: ons." },
+            { "en": "May I introduce myself?", "x": "Mag ik me even voorstellen?", "alts": ["Mag ik me voorstellen?", "Mag ik mezelf even voorstellen?", "Mag ik mezelf voorstellen?"], "why": "Zich voorstellen: me before voorstellen." },
+            { "en": "I can imagine that.", "x": "Dat kan ik me voorstellen.", "alts": ["Ik kan me dat voorstellen.", "Dat kan ik me goed voorstellen.", "Ik kan me dat goed voorstellen."], "why": "Zich voorstellen also means to imagine." },
+            { "en": "First I get washed, then I get dressed.", "x": "Eerst was ik me, daarna kleed ik me aan.", "alts": ["Eerst was ik me en daarna kleed ik me aan.", "Eerst was ik me, dan kleed ik me aan.", "Eerst was ik me en dan kleed ik me aan."], "why": "Verb second after eerst and daarna." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "A morning in a hurry. Each sentence has one mistake: the past form or the place of the verb. Put it right.",
+          "items": [
+            { "bad": "Gisteren ik versliep me.", "x": "Gisteren versliep ik me.", "en": "Yesterday I overslept.", "why": "A time word first, then the verb: versliep ik." },
+            { "bad": "Ik wachtde tien minuten op de bus.", "x": "Ik wachtte tien minuten op de bus.", "en": "I waited ten minutes for the bus.", "why": "Wacht + te: tt." },
+            { "bad": "We bleefden te lang in bed.", "x": "We bleven te lang in bed.", "en": "We stayed in bed too long.", "why": "Blijven is strong: bleef, bleven." },
+            { "bad": "Toen ik wakker werd, ik zag de klok.", "x": "Toen ik wakker werd, zag ik de klok.", "en": "When I woke up, I saw the clock.", "why": "After a clause at the start, the verb comes first: zag ik." },
+            { "bad": "Mijn zus praatde een uur aan de telefoon.", "x": "Mijn zus praatte een uur aan de telefoon.", "en": "My sister talked on the phone for an hour.", "why": "Praat + te: tt." },
+            { "bad": "De kinderen koosen snel hun kleren.", "x": "De kinderen kozen snel hun kleren.", "en": "The children quickly chose their clothes.", "why": "Koos, kozen: one o, and s becomes z." },
+            { "bad": "Daarna ik fietste naar het station.", "x": "Daarna fietste ik naar het station.", "en": "Then I cycled to the station.", "why": "Verb second after daarna." },
+            { "bad": "Mijn moeder geefde me een broodje voor in de trein.", "x": "Mijn moeder gaf me een broodje voor in de trein.", "en": "My mother gave me a roll for the train.", "why": "Geven is strong: gaf." },
+            { "bad": "Om acht uur de trein vertrok.", "x": "Om acht uur vertrok de trein.", "en": "At eight o'clock the train left.", "why": "A time first, then the verb: vertrok de trein." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write about your mornings: when you get up and how you get ready. Then say what happened on a morning when you overslept.",
+              "checks": [
+                { "label": "A verb with zich: ik was me, ik kleed me aan", "type": "regex", "pattern": "\\b(me|mij|ons|zich)\\b" },
+                { "label": "What happened, in the past", "type": "regex", "pattern": "versliep|verslapen|\\b\\w+(te|de|ten|den)\\b|\\b(was|had|ging|kwam|zag)\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Ik sta meestal om half zeven op. Ik was me, ik poets mijn tanden en ik kleed me aan. Vorige week heb ik me verslapen. Ik haastte me naar het station, maar de trein was al weg."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-05-l2",
+      "title": "Myself and each other: what someone looks like",
+      "canDo": "Use mezelf, zelf and elkaar, and say what someone looks like.",
+      "intro": "Mezelf, jezelf and zichzelf are the stressed forms, for when the person is the point. Elkaar means each other. Then how to describe someone's looks (het uiterlijk).",
+      "words": [
+        { "x": "het gezicht", "en": "face" },
+        { "x": "de neus (neuzen)", "en": "nose" },
+        { "x": "de baard", "en": "beard" },
+        { "x": "de snor", "en": "moustache" },
+        { "x": "de bril", "en": "glasses" },
+        { "x": "kaal (kale)", "en": "bald" },
+        { "x": "dik (dikke)", "en": "fat, thick" },
+        { "x": "dun (dunne)", "en": "thin" },
+        { "x": "slank", "en": "slim" },
+        { "x": "de krul (krullen)", "en": "curl" },
+        { "x": "lang", "en": "tall, long" },
+        { "x": "kort", "en": "short" },
+        { "x": "het uiterlijk", "en": "appearance, looks" },
+        { "x": "lijken op (leek, geleken)", "en": "to look like, resemble" },
+        { "x": "zelf", "en": "myself, yourself (in person)" },
+        { "x": "elkaar", "en": "each other" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Myself: mezelf" },
+        { "t": "table", "head": ["Person", "Stressed form"], "rows": [
+          ["ik", "mezelf"],
+          ["jij, je", "jezelf"],
+          ["u", "uzelf (or zichzelf)"],
+          ["hij, zij", "zichzelf"],
+          ["wij, we", "onszelf"],
+          ["jullie", "jezelf"],
+          ["zij, ze (they)", "zichzelf"]
+        ], "targetCols": [1] },
+        { "t": "p", "html": "Use them when the person is the point, and mostly after a preposition." },
+        { "t": "ex", "items": [
+          { "x": "Ik zag mezelf in de spiegel.", "en": "I saw myself in the mirror." },
+          { "x": "Ze praat alleen over zichzelf.", "en": "She only talks about herself." },
+          { "x": "Hij denkt alleen aan zichzelf.", "en": "He only thinks of himself." },
+          { "x": "Fenna tekent zichzelf met haar kat.", "en": "Fenna is drawing herself with her cat." }
+        ] },
+        { "t": "h", "text": "Zelf and elkaar" },
+        { "t": "list", "items": [
+          "<i>zelf</i>: in person, without help. <i>Ik heb het zelf gemaakt.</i>: I made it myself.",
+          "<i>Doe het zelf.</i>: Do it yourself.",
+          "<i>elkaar</i>: each other, the same for every person. <i>Ze kennen elkaar al lang.</i>: They've known each other for a long time.",
+          "<i>We zien elkaar morgen.</i>: We'll see each other tomorrow.",
+          "<i>Ze schrijven elkaar elke week.</i>: They write to each other every week."
+        ] },
+        { "t": "h", "text": "What someone looks like" },
+        { "t": "list", "items": [
+          "<i>Hoe ziet hij eruit?</i>: What does he look like?",
+          "<i>Ze ziet er moe uit.</i>: She looks tired.",
+          "<i>Hij is lang en slank.</i>: He's tall and slim.",
+          "<i>Ze heeft kort grijs haar.</i>: She has short grey hair.",
+          "<i>Ze heeft krullen.</i>: She has curly hair.",
+          "<i>Hij draagt een bril.</i>: He wears glasses.",
+          "<i>Hij heeft een baard en een snor.</i>: He has a beard and a moustache.",
+          "<i>Hij is kaal.</i>: He's bald.",
+          "<i>Ze lijkt op haar moeder.</i>: She looks like her mother."
+        ] },
+        { "t": "h", "text": "Adjectives before a noun" },
+        { "t": "table", "head": ["Adjective", "With -e", "Example", "English"], "rows": [
+          ["kaal", "kale", "een kale man", "a bald man"],
+          ["dik", "dikke", "een dikke trui", "a thick jumper"],
+          ["dun", "dunne", "dunne armen", "thin arms"],
+          ["grijs", "grijze", "grijze krullen", "grey curls"],
+          ["lang", "lange", "lange benen", "long legs"],
+          ["slank", "slanke", "een slanke vrouw", "a slim woman"],
+          ["rond", "ronde", "een rond gezicht (het: no -e)", "a round face"]
+        ], "targetCols": [0, 1, 2] },
+        { "t": "p", "html": "The -e comes before a de-word and a plural. With een and a het-word there is no -e: <i>een rond gezicht, een lang gezicht</i>. Hair on your head is <i>het haar</i>, one word: <i>Ze heeft lang haar.</i>" },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ze zien zich morgen</i> is wrong. Each other is elkaar: <i>Ze zien elkaar morgen.</i><br><i>Ze heeft lange haren</i> is wrong for the hair on her head: <i>Ze heeft lang haar.</i><br><i>Hij lijkt zijn vader</i> is wrong. Lijken takes op: <i>Hij lijkt op zijn vader.</i>" }
+      ],
+      "rules": [
+        "mezelf, jezelf, zichzelf, onszelf when the person is the point, and mostly after a preposition",
+        "zelf = in person, without help: Ik heb het zelf gemaakt.",
+        "elkaar = each other, the same for every person",
+        "Hoe ziet ze eruit? Ze ziet er moe uit. Ze lijkt op haar moeder.",
+        "Hair is het haar: Ze heeft lang haar."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What does Riet's neighbour look like?", "x": "Ze is lang en slank, en ze heeft grijze krullen.", "options": ["short, with grey curls", "tall, with grey curls", "tall, with straight grey hair"], "answer": 1, "why": "Lang = tall, krullen = curls." },
+            { "q": "Who does Fenna look like?", "x": "Fenna lijkt op haar vader.", "options": ["her mother", "nobody", "her father"], "answer": 2, "why": "Lijken op = to look like." },
+            { "q": "\"We'll see each other tomorrow\": which one?", "options": ["We zien elkaar morgen.", "We zien ons morgen.", "We zien onszelf morgen."], "answer": 0, "why": "Each other is elkaar." },
+            { "q": "Who made the cupboard?", "x": "Clare heeft het kastje zelf gemaakt.", "options": ["Clare's father", "Clare herself", "a shop"], "answer": 1, "why": "Zelf = in person, without help." },
+            { "q": "How does Willemien look today?", "x": "Willemien ziet er moe uit.", "options": ["happy", "ill", "tired"], "answer": 2, "why": "Er moe uitzien = to look tired." },
+            { "q": "\"She has long hair\": which one?", "options": ["Ze heeft lang haar.", "Ze heeft lange haren.", "Ze heeft lange haar."], "answer": 0, "why": "Het haar, one word, no article: lang haar." },
+            { "q": "What does he talk about?", "x": "Hij praat alleen over zichzelf.", "options": ["about everyone", "only about himself", "only about his father"], "answer": 1, "why": "Zichzelf = himself." },
+            { "q": "What does the man look like?", "x": "Hij is kaal en hij heeft een grote snor.", "options": ["bald, with a moustache", "bald, with a beard", "grey, with a moustache"], "answer": 0, "why": "Kaal = bald, de snor = moustache." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Mezelf, zelf or elkaar",
+          "help": "Put in mezelf, jezelf, zichzelf, zelf or elkaar.",
+          "items": [
+            { "q": "Ik zag ___ in het raam van de trein.", "x": "mezelf", "en": "I saw myself in the train window.", "why": "The person is the point: mezelf." },
+            { "q": "Clare en Joost kennen ___ van het werk.", "x": "elkaar", "en": "Clare and Joost know each other from work.", "why": "Each other: elkaar." },
+            { "q": "Heb je die taart ___ gemaakt?", "x": "zelf", "en": "Did you make that cake yourself?", "why": "Without help: zelf." },
+            { "q": "Noor praat graag over ___.", "x": "zichzelf", "en": "Noor likes talking about herself.", "why": "After a preposition: zichzelf." },
+            { "q": "Lida en Willemien schreven ___ dertig jaar niet.", "x": "elkaar", "en": "Lida and Willemien didn't write to each other for thirty years.", "why": "Each other: elkaar." },
+            { "q": "Denk ook eens aan ___.", "x": "jezelf", "en": "Think of yourself for once.", "why": "After aan: jezelf." },
+            { "q": "We hebben het huis ___ geverfd.", "x": "zelf", "en": "We painted the house ourselves.", "why": "Without help: zelf." },
+            { "q": "Fenna tekent ___ en haar kat.", "x": "zichzelf", "en": "Fenna is drawing herself and her cat.", "why": "The person is the point: zichzelf." },
+            { "q": "We zien ___ zaterdag in Kampen.", "x": "elkaar", "en": "We'll see each other on Saturday in Kampen.", "why": "Each other: elkaar." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Before the noun",
+          "help": "Put the adjective in brackets in the right form.",
+          "items": [
+            { "q": "Ze heeft ___ krullen. (grijs)", "x": "grijze", "en": "She has grey curls.", "why": "A plural: -e, and s becomes z." },
+            { "q": "Hij is een ___ man met een baard. (kaal)", "x": "kale", "en": "He's a bald man with a beard.", "why": "De man: -e, and aa becomes a." },
+            { "q": "Fenna heeft ___ benen. (lang)", "x": "lange", "en": "Fenna has long legs.", "why": "A plural: -e." },
+            { "q": "Hij heeft een ___ gezicht. (rond)", "x": "rond", "en": "He has a round face.", "why": "Een + a het-word: no -e." },
+            { "q": "Ze draagt een ___ trui. (dik)", "x": "dikke", "en": "She's wearing a thick jumper.", "why": "De trui: -e, and k becomes kk." },
+            { "q": "Mijn opa had ___ armen. (dun)", "x": "dunne", "en": "My grandfather had thin arms.", "why": "A plural: -e, and n becomes nn." },
+            { "q": "De ___ vrouw naast ons heet Riet. (slank)", "x": "slanke", "en": "The slim woman next door to us is called Riet.", "why": "De vrouw: -e." },
+            { "q": "Ze heeft ___ haar. (kort)", "x": "kort", "en": "She has short hair.", "why": "Het haar, with no article: no -e." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "What does she look like?", "x": "Hoe ziet ze eruit?", "why": "Hoe ziet ... eruit?" },
+            { "en": "He looks tired.", "x": "Hij ziet er moe uit.", "why": "Er ... uitzien: er after the verb, uit at the end." },
+            { "en": "She has short grey hair and glasses.", "x": "Ze heeft kort grijs haar en een bril.", "alts": ["Ze heeft kort, grijs haar en een bril.", "Ze heeft kort grijs haar en ze draagt een bril.", "Ze heeft kort grijs haar en draagt een bril."], "why": "Het haar: kort grijs haar, no -e." },
+            { "en": "I look like my mother.", "x": "Ik lijk op mijn moeder.", "why": "Lijken op." },
+            { "en": "They've known each other for a long time.", "x": "Ze kennen elkaar al lang.", "alts": ["Ze kennen elkaar al heel lang.", "Zij kennen elkaar al lang."], "why": "Elkaar, and al + the present for how long." },
+            { "en": "I made it myself.", "x": "Ik heb het zelf gemaakt.", "alts": ["Ik maakte het zelf."], "why": "Without help: zelf." },
+            { "en": "My father has a beard and a moustache.", "x": "Mijn vader heeft een baard en een snor.", "why": "De baard, de snor." },
+            { "en": "I saw myself in the mirror.", "x": "Ik zag mezelf in de spiegel.", "alts": ["Ik heb mezelf in de spiegel gezien."], "why": "The person is the point: mezelf." },
+            { "en": "He's a tall, slim man.", "x": "Hij is een lange, slanke man.", "alts": ["Hij is een lange slanke man."], "why": "De man: -e on both." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe someone in your family: what they look like, and who they look like.",
+              "checks": [
+                { "label": "What they look like: haar, bril, baard, lang", "type": "regex", "pattern": "haar|baard|snor|bril|kaal|\\blang|\\bkort|slank|krul|gezicht|ogen|\\bdik|\\bdun" },
+                { "label": "Who they look like: lijkt op", "type": "regex", "pattern": "\\b(lijkt|lijk|lijken|leek|leken)\\b.*\\bop\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Mijn broer is lang en slank. Hij heeft kort donker haar en een baard, en hij draagt een bril. Hij lijkt op onze vader, maar hij heeft de ogen van onze moeder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-05-l3",
+      "title": "Honest, shy, stubborn: what someone is like",
+      "canDo": "Say what someone is like, how much, and give an example.",
+      "intro": "Say what someone is like (het karakter) with an adjective and an example. Small words like heel, best and nogal say how much.",
+      "words": [
+        { "x": "eerlijk", "en": "honest, fair" },
+        { "x": "verlegen", "en": "shy" },
+        { "x": "aardig", "en": "nice, kind" },
+        { "x": "grappig", "en": "funny" },
+        { "x": "slim (slimme)", "en": "clever" },
+        { "x": "lui (luie)", "en": "lazy" },
+        { "x": "geduldig", "en": "patient" },
+        { "x": "nieuwsgierig", "en": "curious" },
+        { "x": "streng", "en": "strict" },
+        { "x": "vrolijk", "en": "cheerful" },
+        { "x": "serieus (serieuze)", "en": "serious" },
+        { "x": "gierig", "en": "mean (with money)" },
+        { "x": "het karakter", "en": "character" },
+        { "x": "zenuwachtig", "en": "nervous" },
+        { "x": "behulpzaam (behulpzame)", "en": "helpful" },
+        { "x": "eigenwijs (eigenwijze)", "en": "headstrong, stubborn" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "An adjective and an example" },
+        { "t": "ex", "items": [
+          { "x": "Hij is erg behulpzaam: hij helpt iedereen met verhuizen.", "en": "He's very helpful: he helps everyone move house." },
+          { "x": "Ze is nogal verlegen, ze zegt niet veel.", "en": "She's rather shy, she doesn't say much." },
+          { "x": "Noor is heel nieuwsgierig: ze wil alles weten.", "en": "Noor is very curious: she wants to know everything." },
+          { "x": "Mijn vader was streng, maar hij was altijd eerlijk.", "en": "My father was strict, but he was always fair." }
+        ] },
+        { "t": "h", "text": "How much" },
+        { "t": "list", "items": [
+          "<i>heel, erg</i>: very. <i>Ze is heel aardig.</i>",
+          "<i>best</i>: quite. <i>Hij is best grappig.</i>",
+          "<i>nogal</i>: rather, often for something less good. <i>Ze is nogal streng.</i>",
+          "<i>een beetje</i>: a bit. <i>Ik ben een beetje lui.</i>",
+          "<i>helemaal niet</i>: not at all. <i>Ik ben helemaal niet geduldig.</i>"
+        ] },
+        { "t": "h", "text": "Opposites with on-" },
+        { "t": "table", "head": ["Dutch", "English", "Opposite", "English"], "rows": [
+          ["geduldig", "patient", "ongeduldig", "impatient"],
+          ["eerlijk", "honest, fair", "oneerlijk", "dishonest, unfair"],
+          ["aardig", "nice", "onaardig", "unkind"],
+          ["vriendelijk", "friendly", "onvriendelijk", "unfriendly"]
+        ], "targetCols": [0, 2] },
+        { "t": "h", "text": "The -e ending" },
+        { "t": "p", "html": "Before a noun the adjective takes -e, except after een with a het-word. After the noun, after zijn, there is no -e: <i>De man is eerlijk.</i>" },
+        { "t": "table", "head": ["Adjective", "De-word", "Het-word with een", "Plural"], "rows": [
+          ["eerlijk", "een eerlijke man", "een eerlijk kind", "eerlijke mensen"],
+          ["serieus", "een serieuze vrouw", "een serieus kind", "serieuze mensen"],
+          ["eigenwijs", "een eigenwijze kat", "een eigenwijs meisje", "eigenwijze kinderen"],
+          ["lui", "een luie hond", "een lui kind", "luie mensen"],
+          ["slim", "een slimme vrouw", "een slim kind", "slimme kinderen"],
+          ["behulpzaam", "een behulpzame buurman", "een behulpzaam kind", "behulpzame buren"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "h", "text": "Asking and saying" },
+        { "t": "list", "items": [
+          "<i>Wat voor iemand is ze?</i>: What sort of person is she?",
+          "<i>Hoe is hij als collega?</i>: What's he like as a colleague?",
+          "<i>Ik ben nieuwsgierig en een beetje eigenwijs.</i>: I'm curious and a bit headstrong.",
+          "<i>Mijn vrienden zeggen dat ik grappig ben.</i>: My friends say I'm funny.",
+          "<i>zuinig</i>: careful with money, a good thing. <i>gierig</i>: mean, not a good thing."
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Hij is brutaal</i> doesn't mean he's brutal. Brutaal is cheeky, rude. Brutal is <i>wreed</i>.<br><i>Hij is gemeen</i> doesn't mean he's mean with money. Gemeen is nasty. Mean with money is <i>gierig</i>.<br><i>Hij is sympathiek</i> means he's likeable, not sympathetic. Sympathetic is <i>medelevend</i>." }
+      ],
+      "rules": [
+        "An adjective and an example: Hij is behulpzaam: hij helpt iedereen.",
+        "heel, erg = very; best = quite; nogal = rather; helemaal niet = not at all",
+        "on- makes the opposite: geduldig, ongeduldig",
+        "Before a noun -e, but een + het-word: een eerlijk kind",
+        "gierig = mean with money; gemeen = nasty; brutaal = cheeky; sympathiek = likeable"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What is Joost like?", "x": "Joost is erg behulpzaam: hij helpt iedereen met verhuizen.", "options": ["He's lazy.", "He's shy.", "He's helpful."], "answer": 2, "why": "Behulpzaam = helpful." },
+            { "q": "Does Fenna say much?", "x": "Fenna is nogal verlegen, ze zegt bijna niets.", "options": ["No, she's rather shy.", "Yes, she's very cheerful.", "Yes, she's rather cheeky."], "answer": 0, "why": "Verlegen = shy, bijna niets = almost nothing." },
+            { "q": "Is Noor patient?", "x": "Noor is helemaal niet geduldig.", "options": ["Yes, very", "Not at all", "A bit"], "answer": 1, "why": "Helemaal niet = not at all." },
+            { "q": "A friend asks: Wat voor iemand is je nieuwe buurvrouw? She's nice and cheerful. What do you say?", "options": ["Ze is gemeen en vrolijk.", "Ze is brutaal en vrolijk.", "Ze is aardig en vrolijk."], "answer": 2, "why": "Aardig = nice. Gemeen is nasty, brutaal is cheeky." },
+            { "q": "\"He's mean with money\": which one?", "options": ["Hij is gierig.", "Hij is gemeen.", "Hij is zuinig."], "answer": 0, "why": "Gierig = mean with money. Zuinig is careful with money." },
+            { "q": "What does Clare's mother say?", "x": "Mijn moeder zegt dat ik eigenwijs ben.", "options": ["that Clare is lazy", "that Clare is stubborn", "that Clare is clever"], "answer": 1, "why": "Eigenwijs = headstrong, stubborn." },
+            { "q": "Is the teacher strict?", "x": "Onze leraar is best streng, maar hij is eerlijk.", "options": ["Yes, quite strict.", "No, not at all.", "Only with the girls."], "answer": 0, "why": "Best streng = quite strict." },
+            { "q": "\"An honest child\": which one?", "options": ["een eerlijke kind", "een kind eerlijk", "een eerlijk kind"], "answer": 2, "why": "Een + a het-word: no -e." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The right form",
+          "help": "Put the adjective in brackets in the right form. With on-: make the opposite.",
+          "items": [
+            { "q": "Mijn opa was een ___ man. (eerlijk)", "x": "eerlijke", "en": "My grandfather was an honest man.", "why": "De man: -e." },
+            { "q": "Het is een ___ kind, het wil alles weten. (nieuwsgierig)", "x": "nieuwsgierig", "en": "It's a curious child, it wants to know everything.", "why": "Een + a het-word: no -e." },
+            { "q": "Wat een ___ hond! Hij ligt de hele dag op de bank. (lui)", "x": "luie", "en": "What a lazy dog! He lies on the sofa all day.", "why": "De hond: -e, luie." },
+            { "q": "Ze heeft twee ___ dochters. (slim)", "x": "slimme", "en": "She has two clever daughters.", "why": "A plural: -e, and m becomes mm." },
+            { "q": "Hij is een ___ collega. (serieus)", "x": "serieuze", "en": "He's a serious colleague.", "why": "De collega: -e, and s becomes z." },
+            { "q": "Fenna is een ___ meisje. (eigenwijs)", "x": "eigenwijs", "en": "Fenna is a headstrong girl.", "why": "Een + a het-word: no -e." },
+            { "q": "Die ___ buurman helpt ons altijd. (behulpzaam)", "x": "behulpzame", "en": "That helpful neighbour always helps us.", "why": "De buurman: -e, and aa becomes a." },
+            { "q": "De kinderen waren erg ___. (zenuwachtig)", "x": "zenuwachtig", "en": "The children were very nervous.", "why": "After zijn: no -e." },
+            { "q": "Hij wacht niet graag. Hij is nogal ___. (geduldig, with on-)", "x": "ongeduldig", "en": "He doesn't like waiting. He's rather impatient.", "why": "on- makes the opposite." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "verlegen", "en": "shy" },
+            { "x": "eigenwijs", "en": "headstrong, stubborn" },
+            { "x": "nieuwsgierig", "en": "curious" },
+            { "x": "behulpzaam", "en": "helpful" },
+            { "x": "gierig", "en": "mean with money" },
+            { "x": "zenuwachtig", "en": "nervous" },
+            { "x": "vrolijk", "en": "cheerful" },
+            { "x": "streng", "en": "strict" }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "She's quite funny.", "x": "Ze is best grappig.", "why": "Best = quite." },
+            { "en": "He's rather strict.", "x": "Hij is nogal streng.", "why": "Nogal = rather." },
+            { "en": "I'm not patient at all.", "x": "Ik ben helemaal niet geduldig.", "why": "Helemaal niet = not at all." },
+            { "en": "What sort of person is he?", "x": "Wat voor iemand is hij?", "why": "Wat voor iemand?" },
+            { "en": "My friends say that I'm curious.", "x": "Mijn vrienden zeggen dat ik nieuwsgierig ben.", "alts": ["Mijn vriendinnen zeggen dat ik nieuwsgierig ben."], "why": "Verb last after dat: ben." },
+            { "en": "She's very helpful: she helps everyone.", "x": "Ze is erg behulpzaam: ze helpt iedereen.", "alts": ["Ze is heel behulpzaam: ze helpt iedereen.", "Ze is erg behulpzaam, ze helpt iedereen.", "Ze is heel behulpzaam, ze helpt iedereen."], "why": "An adjective, then an example." },
+            { "en": "He's a cheerful man.", "x": "Hij is een vrolijke man.", "why": "De man: -e." },
+            { "en": "That's unfair!", "x": "Dat is oneerlijk!", "alts": ["Dat is niet eerlijk!"], "why": "on- makes the opposite." },
+            { "en": "The children were nervous.", "x": "De kinderen waren zenuwachtig.", "why": "After zijn: no -e." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "What are you like? Give two adjectives, each with an example, and say what your friends say about you.",
+              "checks": [
+                { "label": "Two adjectives: eerlijk, nieuwsgierig, verlegen", "type": "regex", "pattern": "(\\b(eerlijk|verlegen|aardig|grappig|slim|lui|geduldig|ongeduldig|nieuwsgierig|streng|vrolijk|serieus|zenuwachtig|behulpzaam|eigenwijs|zuinig|rustig|vriendelijk|stil|druk)\\b[\\s\\S]*){2}" },
+                { "label": "An example: after a colon, or with want", "type": "regex", "pattern": ":|\\bwant\\b|\\bomdat\\b|bijvoorbeeld" },
+                { "label": "What your friends say: zeggen dat", "type": "regex", "pattern": "\\b(zeggen|zegt|vinden|vindt)\\b.*\\bdat\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Ik ben best geduldig: als de bus te laat is, word ik nooit boos. Maar ik ben ook een beetje lui, want ik sta op zaterdag pas om tien uur op. Mijn vrienden zeggen dat ik grappig ben."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-05-story",
+      "title": "The woman next door",
+      "band": "A2",
+      "recap": "Clare Doyle, a furniture maker from Cork, lodges with Willemien Bos in the Appelstraat in Deventer. Under the blue drawer lay a bill from Kees Dekker for three cupboards made in 1965: blue for Willemien, green for Lida and red for J. Smit. Willemien remembered Jannie Smit, the girl across the street, whose family moved to Kampen and who never wrote. In Zutphen Kees found his order book: in 1966 he took the red cupboard to the Smits' new house in Kampen, and it had a secret drawer that only Jannie could open. Samir moved to a job in Utrecht, Hanneke said she will stop at the end of the year, when Clare's contract ends too, and Noor Hendriks, a student from Groningen, took Samir's room. Clare planned to visit the Smits' old house in Kampen with Willemien, but on the Friday evening Willemien said her knee was bad. Noor said: Ik ga wel mee.",
+      "cast": [
+        ["Clare", "31, a furniture maker from Cork"],
+        ["Noor", "20, a student from Groningen, Willemien's new lodger"],
+        ["Riet Kok", "81, lives in the Smits' old street in Kampen"],
+        ["Willemien", "72, owns the house in the Appelstraat"],
+        ["Ruben", "Lida's son, sells cheese at the market"]
+      ],
+      "paras": [
+        [
+          { "x": "Die zaterdag hoorde Clare haar wekker niet.", "en": "That Saturday Clare didn't hear her alarm." },
+          { "x": "Om zeven uur klopte Noor op haar deur.", "en": "At seven Noor knocked on her door." },
+          { "x": "Clare! De trein vertrekt om kwart voor acht!", "en": "Clare! The train leaves at a quarter to eight!", "s": "Noor" },
+          { "x": "Clare keek op haar telefoon en schrok.", "en": "Clare looked at her phone and got a fright." },
+          { "x": "Ik heb me verslapen!", "en": "I've overslept!", "s": "Clare" },
+          { "x": "Ze waste zich snel, kleedde zich aan en haastte zich de trap af.", "en": "She had a quick wash, got dressed and hurried down the stairs." },
+          { "x": "Noor stond al in de gang, met haar jas aan en twee broodjes in haar tas.", "en": "Noor was already standing in the hall, with her coat on and two rolls in her bag." },
+          { "x": "Ze fietsten snel naar het station.", "en": "They cycled quickly to the station." }
+        ],
+        [
+          { "x": "Op het perron begon Noor te lachen.", "en": "On the platform Noor started to laugh." },
+          { "x": "Je hebt je trui binnenstebuiten aan!", "en": "You've got your jumper on inside out!", "s": "Noor" },
+          { "x": "Clare zag zichzelf in het raam van de wachtkamer en schaamde zich een beetje.", "en": "Clare saw herself in the window of the waiting room and was a bit ashamed." },
+          { "x": "In de trein naar Kampen aten ze hun broodjes, en Noor praatte de hele reis over zichzelf.", "en": "On the train to Kampen they ate their rolls, and Noor talked about herself the whole way." },
+          { "x": "Ik ben eerlijk, dat weet je al.", "en": "I'm honest, you know that already.", "s": "Noor" },
+          { "x": "En ik ben een beetje eigenwijs. En veel te nieuwsgierig.", "en": "And I'm a bit headstrong. And much too curious.", "s": "Noor" },
+          { "x": "Clare keek uit het raam en dacht: ze heeft gelijk, over alle drie.", "en": "Clare looked out of the window and thought: she's right about all three." }
+        ],
+        [
+          { "x": "Het oude huis van de Smits stond in een straat bij de rivier.", "en": "The Smits' old house was in a street by the river." },
+          { "x": "Het was een klein huis van rode steen.", "en": "It was a small red brick house." },
+          { "x": "Er woonden nu andere mensen, en de deur was nieuw.", "en": "Other people lived there now, and the door was new." },
+          { "x": "In de tuin ernaast gaf een oude vrouw haar planten water.", "en": "In the garden next door an old woman was watering her plants." },
+          { "x": "Ze keek de hele tijd naar Clare en Noor.", "en": "She kept looking at Clare and Noor." },
+          { "x": "Zoeken jullie iemand?", "en": "Are you looking for someone?", "s": "Riet" },
+          { "x": "Clare stelde zich voor en vertelde over Kees en het rode kastje.", "en": "Clare introduced herself and told her about Kees and the red cupboard." },
+          { "x": "De vrouw heette Riet Kok. Ze was eenentachtig en woonde daar sinds 2005.", "en": "The woman was called Riet Kok. She was eighty-one and had lived there since 2005." }
+        ],
+        [
+          { "x": "De vrouw van hiernaast herinner ik me nog goed.", "en": "I still remember the woman next door well.", "s": "Riet" },
+          { "x": "Ze was lang en slank, met grijze krullen, en ze had het altijd druk.", "en": "She was tall and slim, with grey curls, and she was always busy.", "s": "Riet" },
+          { "x": "Jannie heette ze, geloof ik.", "en": "Jannie, her name was, I think.", "s": "Riet" },
+          { "x": "Noor keek naar Clare, maar Clare zei niets.", "en": "Noor looked at Clare, but Clare said nothing." },
+          { "x": "In 2009 is ze verhuisd, naar een flat. Het hele huis was in één dag leeg.", "en": "In 2009 she moved, to a flat. The whole house was empty in one day.", "s": "Riet" },
+          { "x": "Er stond een busje voor de deur, en een man met een baard droeg alles naar buiten.", "en": "There was a van outside the door, and a man with a beard carried everything out.", "s": "Riet" },
+          { "x": "Op de stoep stond een klein rood kastje met een la.", "en": "On the pavement stood a small red cupboard with a drawer.", "s": "Riet" },
+          { "x": "Ik heb het bijna zelf gekocht.", "en": "I nearly bought it myself.", "s": "Riet" },
+          { "x": "Wat stond er op het busje?", "en": "What did it say on the van?", "s": "Noor" },
+          { "x": "Riet dacht even na.", "en": "Riet thought for a moment." },
+          { "x": "Kringloop. En Zwolle, dat weet ik zeker.", "en": "Kringloop. And Zwolle, I'm sure of that.", "s": "Riet" }
+        ],
+        [
+          { "x": "In de trein terug was Clare stil.", "en": "On the train back Clare was quiet." },
+          { "x": "In Zwolle stapten ze over, en toen herinnerde Clare zich iets.", "en": "In Zwolle they changed trains, and then Clare remembered something." },
+          { "x": "Noor, Ruben heeft een vriend hier in Zwolle. Met een kringloopwinkel.", "en": "Noor, Ruben has a friend here in Zwolle. With a second-hand shop.", "s": "Clare" },
+          { "x": "Noor lachte.", "en": "Noor laughed." },
+          { "x": "En wie is er nu te nieuwsgierig?", "en": "And who's too curious now?", "s": "Noor" }
+        ]
+      ],
+      "gloss": [
+        { "x": "kloppen (klopte)", "en": "to knock" },
+        { "x": "schrikken (schrok)", "en": "to get a fright" },
+        { "x": "snel", "en": "quickly" },
+        { "x": "de trap af", "en": "down the stairs" },
+        { "x": "binnenstebuiten", "en": "inside out" },
+        { "x": "de wachtkamer", "en": "waiting room" },
+        { "x": "de reis", "en": "journey" },
+        { "x": "gelijk hebben", "en": "to be right" },
+        { "x": "de steen", "en": "brick, stone" },
+        { "x": "ernaast", "en": "next to it, next door" },
+        { "x": "water geven", "en": "to water" },
+        { "x": "hiernaast", "en": "next door" },
+        { "x": "het druk hebben", "en": "to be busy" },
+        { "x": "de flat", "en": "flat (in a block)" },
+        { "x": "naar buiten", "en": "outside, out" },
+        { "x": "de stoep", "en": "pavement" },
+        { "x": "nadenken (dacht na)", "en": "to think (about something)" },
+        { "x": "de kringloop, de kringloopwinkel", "en": "second-hand shop (for things people give away)" }
+      ],
+      "questions": [
+        { "q": "Why did Clare have to hurry?", "options": ["Noor took her bike.", "She didn't hear her alarm.", "The train left early."], "answer": 1 },
+        { "q": "What did Noor laugh about on the platform?", "options": ["Clare had her jumper on inside out.", "Clare forgot her bag.", "Clare had no shoes on."], "answer": 0 },
+        { "q": "What does Noor say about herself?", "options": ["She's lazy and shy.", "She's patient and serious.", "She's honest, a bit headstrong and too curious."], "answer": 2 },
+        { "q": "How long has Riet Kok lived in the street?", "options": ["since 1966", "since 2005", "since 2009"], "answer": 1 },
+        { "q": "What did the woman next door look like?", "options": ["tall and slim, with grey curls", "small and round, with grey curls", "tall, with long dark hair"], "answer": 0 },
+        { "q": "What stood on the pavement on the day the house was emptied?", "options": ["a desk and a lamp", "a blue cupboard", "a small red cupboard with a drawer"], "answer": 2 },
+        { "q": "In which town does Ruben's friend have his shop? Answer in Dutch.", "accept": ["Zwolle", "in Zwolle"] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-05-t1",
+      "title": "A room wanted",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Noor, 20 jaar, zoekt een kamer in Deventer", "en": "Noor, 20, is looking for a room in Deventer" }
+        ],
+        [
+          { "x": "Hoi! Ik ben Noor en ik kom uit Groningen.", "en": "Hi! I'm Noor and I'm from Groningen." },
+          { "x": "Vanaf september studeer ik aan de hogeschool in Deventer.", "en": "From September I'm studying at the college in Deventer." },
+          { "x": "Op de foto sta ik met mijn trompet.", "en": "In the photo I'm standing with my trumpet." },
+          { "x": "Ik ben niet zo lang en ik heb lang donker haar, meestal in een staart.", "en": "I'm not very tall and I have long dark hair, usually in a ponytail." }
+        ],
+        [
+          { "x": "Wat voor iemand ben ik?", "en": "What sort of person am I?" },
+          { "x": "Ik ben vrolijk, eerlijk en nogal nieuwsgierig.", "en": "I'm cheerful, honest and rather curious." },
+          { "x": "Mijn vrienden zeggen dat ik een beetje eigenwijs ben. Dat klopt.", "en": "My friends say that I'm a bit headstrong. That's true." },
+          { "x": "Ik ben niet altijd netjes, maar ik doe altijd meteen mijn afwas.", "en": "I'm not always tidy, but I always do my washing up straight away." }
+        ],
+        [
+          { "x": "'s Ochtends sta ik vroeg op.", "en": "In the morning I get up early." },
+          { "x": "Ik douche, ik kleed me aan en ik oefen een half uur op mijn trompet.", "en": "I have a shower, I get dressed and I practise my trumpet for half an hour." },
+          { "x": "Daarna haast ik me naar de hogeschool.", "en": "Then I hurry to college." },
+          { "x": "Ik verveel me nooit: ik speel in een orkest, ik zwem en ik kook graag voor anderen.", "en": "I'm never bored: I play in an orchestra, I swim and I like cooking for other people." }
+        ],
+        [
+          { "x": "Ik zoek een rustig huis met aardige mensen.", "en": "I'm looking for a quiet house with nice people." },
+          { "x": "Heb je een kamer voor mij? Stuur me een bericht!", "en": "Have you got a room for me? Send me a message!" }
+        ]
+      ],
+      "gloss": [
+        { "x": "de hogeschool", "en": "college (for professional training)" },
+        { "x": "de trompet", "en": "trumpet" },
+        { "x": "de staart", "en": "ponytail" },
+        { "x": "Dat klopt.", "en": "That's true, that's right." },
+        { "x": "netjes", "en": "tidy, neat" },
+        { "x": "meteen", "en": "straight away" },
+        { "x": "oefenen", "en": "to practise" },
+        { "x": "het orkest", "en": "orchestra" },
+        { "x": "anderen", "en": "other people" }
+      ],
+      "questions": [
+        { "q": "Where is Noor from?", "options": ["Deventer", "Groningen", "Zwolle"], "answer": 1 },
+        { "q": "What does Noor look like?", "options": ["not very tall, with long dark hair", "tall, with short blond hair", "tall and slim, with curls"], "answer": 0 },
+        { "q": "What do her friends say about her?", "options": ["that she's lazy", "that she's shy", "that she's a bit headstrong"], "answer": 2 },
+        { "q": "What does she always do straight away?", "options": ["her washing up", "her shopping", "her homework"], "answer": 0 },
+        { "q": "What does she do every morning before college?", "options": ["She goes swimming.", "She practises her trumpet.", "She cooks for other people."], "answer": 1 },
+        { "q": "What sort of house is she looking for? Answer in Dutch.", "accept": ["een rustig huis", "een rustig huis met aardige mensen", "rustig", "een rustig huis met aardige mensen."] }
+      ]
+    },
+    {
+      "id": "a2-05-t2",
+      "title": "A letter from 1966",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Deventer, 20 maart 1966", "en": "Deventer, 20 March 1966" },
+          { "x": "Lieve Corrie,", "en": "Dear Corrie," }
+        ],
+        [
+          { "x": "Hartelijk dank voor je brief. Hier is alles goed, maar het is stil in de straat.", "en": "Many thanks for your letter. All is well here, but the street is quiet." },
+          { "x": "Vorige week zijn de buren van de overkant verhuisd, naar Kampen.", "en": "Last week the neighbours from across the street moved, to Kampen." },
+          { "x": "Je kent ze wel: de familie Smit, van het huis met de groene deur.", "en": "You know them: the Smit family, from the house with the green door." }
+        ],
+        [
+          { "x": "Jan Smit is een lange, stille man met een snor.", "en": "Jan Smit is a tall, quiet man with a moustache." },
+          { "x": "Hij zegt nooit veel, maar hij is erg behulpzaam: vorig jaar repareerde hij ons dak.", "en": "He never says much, but he's very helpful: last year he repaired our roof." },
+          { "x": "Zijn vrouw Bep is klein en rond, met zwart haar en altijd een schort voor.", "en": "His wife Bep is small and round, with black hair and always an apron on." },
+          { "x": "Ze is vrolijk en ze praat graag, soms een beetje te veel.", "en": "She's cheerful and she likes talking, sometimes a bit too much." }
+        ],
+        [
+          { "x": "En dan Jannie. Ze is elf, net als onze Willemien, maar ze is al langer dan Lida.", "en": "And then Jannie. She's eleven, just like our Willemien, but she's already taller than Lida." },
+          { "x": "Ze heeft lange benen, sproeten en twee dikke vlechten.", "en": "She has long legs, freckles and two thick plaits." },
+          { "x": "Ze is slim en heel eigenwijs, en ze zwemt beter dan alle jongens in de straat.", "en": "She's clever and very headstrong, and she swims better than all the boys in the street." }
+        ],
+        [
+          { "x": "Op de laatste dag gaven de drie meisjes elkaar een cadeautje.", "en": "On the last day the three girls gave each other a little present." },
+          { "x": "Jannie kreeg een tekening van Lida, en Willemien kreeg een schelp van Jannie.", "en": "Jannie got a drawing from Lida, and Willemien got a shell from Jannie." },
+          { "x": "Willemien huilt nu elke avond. Jannie heeft beloofd dat ze elke week schrijft.", "en": "Willemien cries every evening now. Jannie has promised that she'll write every week." },
+          { "x": "Ik hoop het maar. Kampen is niet zo ver.", "en": "I do hope so. Kampen isn't so far." }
+        ],
+        [
+          { "x": "Veel liefs, ook aan Henk en de jongens,", "en": "Lots of love, to Henk and the boys too," },
+          { "x": "je zus Ans", "en": "your sister Ans" }
+        ]
+      ],
+      "gloss": [
+        { "x": "Hartelijk dank", "en": "Many thanks" },
+        { "x": "de overkant", "en": "the other side (of the street)" },
+        { "x": "het dak", "en": "roof" },
+        { "x": "de schort", "en": "apron" },
+        { "x": "een schort voor hebben", "en": "to wear an apron" },
+        { "x": "net als", "en": "just like" },
+        { "x": "de sproet (sproeten)", "en": "freckle" },
+        { "x": "de vlecht (vlechten)", "en": "plait" },
+        { "x": "het cadeautje", "en": "little present" },
+        { "x": "de tekening", "en": "drawing" },
+        { "x": "huilen", "en": "to cry" },
+        { "x": "beloven (beloofde, beloofd)", "en": "to promise" },
+        { "x": "Veel liefs", "en": "Lots of love" }
+      ],
+      "questions": [
+        { "q": "Where did the Smit family move to?", "options": ["Zutphen", "Kampen", "Zwolle"], "answer": 1 },
+        { "q": "What did Jan Smit do for the Bos family last year?", "options": ["He repaired their roof.", "He painted their door.", "He made a cupboard."], "answer": 0 },
+        { "q": "What is Jannie's mother like?", "options": ["quiet and strict", "shy and serious", "cheerful and talkative"], "answer": 2 },
+        { "q": "What does Jannie look like?", "options": ["short, with curls and glasses", "long legs, freckles and two thick plaits", "small and round, with black hair"], "answer": 1 },
+        { "q": "What is Jannie better at than all the boys in the street?", "options": ["swimming", "running", "drawing"], "answer": 0 },
+        { "q": "What did Willemien get from Jannie?", "options": ["a drawing", "a letter", "a shell"], "answer": 2 },
+        { "q": "What did Jannie promise?", "options": ["to come back in the summer", "to write every week", "to send a photo"], "answer": 1 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-05-h1",
+      "title": "The day the van came",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Riet Kok with Clare and Noor in her front room in Kampen",
+      "paras": [
+        [
+          { "x": "Kom even binnen, dan zet ik koffie.", "en": "Come in for a moment, and I'll make coffee.", "s": "Riet" },
+          { "x": "Kijk, vanuit deze stoel zie ik de hele straat.", "en": "Look, from this chair I can see the whole street.", "s": "Riet" },
+          { "x": "Mijn buurvrouw was een aardige vrouw. Lang, met grijze krullen.", "en": "My neighbour was a nice woman. Tall, with grey curls.", "s": "Riet" },
+          { "x": "Ze was altijd bezig, met haar tuin, met de kerk, met iedereen.", "en": "She was always busy, with her garden, with the church, with everyone.", "s": "Riet" },
+          { "x": "En de dag van de verhuizing? Was u toen thuis?", "en": "And the day of the move? Were you at home then?", "s": "Noor" },
+          { "x": "Natuurlijk. Om acht uur 's ochtends stond er al een busje voor de deur.", "en": "Of course. At eight in the morning there was already a van outside the door.", "s": "Riet" },
+          { "x": "Er waren twee mannen. De ene was groot, met een zwarte baard. Hij zei bijna niets.", "en": "There were two men. One was big, with a black beard. He hardly said a word.", "s": "Riet" },
+          { "x": "De andere was een dunne jongen met een rode pet. Die was vrolijk, die floot de hele dag.", "en": "The other was a thin boy with a red cap. He was cheerful, he whistled all day.", "s": "Riet" },
+          { "x": "En uw buurvrouw zelf?", "en": "And your neighbour herself?", "s": "Clare" },
+          { "x": "Die was er niet. Dat vond ik raar.", "en": "She wasn't there. I thought that was odd.", "s": "Riet" },
+          { "x": "Nu woont er een jong stel. Zij is klein en draagt een bril, hij is kaal.", "en": "Now a young couple live there. She's small and wears glasses, he's bald.", "s": "Riet" },
+          { "x": "Aardige mensen, maar ze zeggen nooit goedemorgen.", "en": "Nice people, but they never say good morning.", "s": "Riet" },
+          { "x": "En het rode kastje? Waarom heeft u het niet gekocht?", "en": "And the red cupboard? Why didn't you buy it?", "s": "Noor" },
+          { "x": "Mijn man leefde toen nog. Hij zei: we hebben al genoeg kasten.", "en": "My husband was still alive then. He said: we've got enough cupboards already.", "s": "Riet" },
+          { "x": "Hij had gelijk. Maar het was een heel mooi kastje.", "en": "He was right. But it was a very pretty cupboard.", "s": "Riet" }
+        ]
+      ],
+      "gloss": [
+        { "x": "vanuit", "en": "from (where you are)" },
+        { "x": "natuurlijk", "en": "of course" },
+        { "x": "bezig", "en": "busy, doing things" },
+        { "x": "de kerk", "en": "church" },
+        { "x": "de ene ... de andere", "en": "one ... the other" },
+        { "x": "de pet", "en": "cap" },
+        { "x": "fluiten (floot)", "en": "to whistle" },
+        { "x": "raar", "en": "odd, strange" },
+        { "x": "het stel", "en": "couple" },
+        { "x": "gelijk hebben", "en": "to be right" }
+      ],
+      "questions": [
+        { "q": "Who had grey curls?", "options": ["the young woman who lives there now", "Riet's neighbour", "Riet"], "answer": 1 },
+        { "q": "Who wore a red cap?", "options": ["the young man", "the man with the beard", "Riet's husband"], "answer": 0 },
+        { "q": "What was the man with the black beard like?", "options": ["He talked a lot.", "He whistled all day.", "He hardly said a word."], "answer": 2 },
+        { "q": "Where was Riet's neighbour on the day of the move?", "options": ["in the garden", "She wasn't there.", "in the van"], "answer": 1 },
+        { "q": "What do the people who live there now look like?", "options": ["She's small with glasses, he's bald.", "She's tall with grey hair, he has a beard.", "She's slim with curls, he has a moustache."], "answer": 0 },
+        { "q": "Why didn't Riet buy the red cupboard?", "options": ["It was too expensive.", "The men didn't want to sell it.", "Her husband said they had enough cupboards."], "answer": 2 },
+        { "q": "At what time did the van come? Answer in Dutch.", "accept": ["om acht uur", "acht uur", "om acht uur 's ochtends", "'s ochtends om acht uur", "om 8 uur", "8 uur"] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-05-d1",
+      "title": "Me, je, zich and the -e",
+      "lines": [
+        { "x": "Ik heb me vanochtend verslapen.", "en": "I overslept this morning." },
+        { "x": "Haast je, de trein vertrekt om acht uur!", "en": "Hurry up, the train leaves at eight!" },
+        { "x": "Herinner je je mijn oma nog?", "en": "Do you still remember my grandmother?" },
+        { "x": "Ze schaamde zich omdat ze te laat was.", "en": "She was ashamed because she was late." },
+        { "x": "We hebben ons de hele avond verveeld.", "en": "We were bored all evening." },
+        { "x": "Ik denk dat hij zich vergist.", "en": "I think he's mistaken." },
+        { "x": "Mijn buurman is een kale man met een snor.", "en": "My neighbour is a bald man with a moustache." },
+        { "x": "Ze heeft grijze krullen en dunne armen.", "en": "She has grey curls and thin arms." },
+        { "x": "Willemien en Lida schrijven elkaar weer elke week.", "en": "Willemien and Lida write to each other every week again." },
+        { "x": "Ze is nogal verlegen, maar heel aardig.", "en": "She's rather shy, but very nice." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-05-tr1",
+      "title": "A message to Willemien",
+      "intro": "Clare writes to Willemien from the train. Write it in Dutch. De buurvrouw: the woman next door.",
+      "lines": [
+        { "en": "The woman next door is called Riet Kok.", "x": "De buurvrouw heet Riet Kok." },
+        { "en": "She's small and thin, and she has short white hair.", "x": "Ze is klein en dun, en ze heeft kort wit haar.", "alts": ["Ze is klein en dun en ze heeft kort wit haar.", "Ze is klein en dun, en heeft kort wit haar.", "Ze is klein en dun en heeft kort wit haar."] },
+        { "en": "She's very curious and she talks a lot.", "x": "Ze is heel nieuwsgierig en ze praat veel.", "alts": ["Ze is erg nieuwsgierig en ze praat veel.", "Ze is heel nieuwsgierig en praat veel.", "Ze is erg nieuwsgierig en praat veel.", "Ze is heel nieuwsgierig en ze praat heel veel.", "Ze is erg nieuwsgierig en ze praat heel veel."] },
+        { "en": "She still remembers Jannie well.", "x": "Ze herinnert zich Jannie nog goed.", "alts": ["Jannie herinnert ze zich nog goed."] },
+        { "en": "In 2009 a man with a beard took the red cupboard away.", "x": "In 2009 heeft een man met een baard het rode kastje meegenomen.", "alts": ["In 2009 nam een man met een baard het rode kastje mee.", "Een man met een baard heeft in 2009 het rode kastje meegenomen.", "Een man met een baard nam in 2009 het rode kastje mee."] },
+        { "en": "Tomorrow I'll ring Ruben.", "x": "Morgen bel ik Ruben.", "alts": ["Ik bel Ruben morgen.", "Morgen bel ik Ruben op.", "Ik bel Ruben morgen op.", "Morgen ga ik Ruben bellen.", "Ik ga Ruben morgen bellen."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-05-b1",
+      "title": "A bad morning",
+      "sents": [
+        { "x": "Gisteren heb ik me verslapen.", "en": "Yesterday I overslept." },
+        { "x": "Ik werd pas om half negen wakker.", "en": "I didn't wake up until half past eight." },
+        { "x": "Ik waste me in twee minuten en kleedde me aan.", "en": "I washed in two minutes and got dressed." },
+        { "x": "Ik had geen tijd om me te scheren.", "en": "I had no time to shave." },
+        { "x": "Ik haastte me naar het station en haalde de trein nog net.", "en": "I hurried to the station and only just caught the train." },
+        { "x": "In de trein zag ik mezelf in het raam.", "en": "On the train I saw myself in the window." },
+        { "x": "Mijn haar zat niet goed en ik had één blauwe en één zwarte sok aan.", "en": "My hair was a mess and I had one blue and one black sock on." },
+        { "x": "Ik schaamde me een beetje, maar niemand keek naar me.", "en": "I was a bit ashamed, but nobody looked at me." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-05-sc1",
+      "title": "At a party",
+      "brief": "At a party a friend of a friend asks about your new housemate. Describe him, say what he's like, and answer her questions. You say je to each other.",
+      "turns": [
+        {
+          "npc": "Je hebt een nieuwe huisgenoot, hè? Hoe ziet hij eruit?",
+          "npcEn": "You've got a new housemate, haven't you? What does he look like?",
+          "intent": "Say what he looks like.",
+          "accept": ["Hij is lang en slank, met kort donker haar.", "Hij is niet zo lang en hij heeft een baard.", "Hij heeft krullen en hij draagt een bril."],
+          "free": true,
+          "require": [
+            { "label": "say what he looks like", "type": "regex", "pattern": "haar|baard|snor|bril|kaal|\\blang|\\bkort|slank|krul|\\bdik|\\bdun|groot|klein" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "En wat voor iemand is hij?",
+          "npcEn": "And what sort of person is he?",
+          "intent": "Say what he's like, with an example.",
+          "accept": ["Hij is erg behulpzaam: hij doet altijd de afwas.", "Hij is best grappig, want hij vertelt leuke verhalen.", "Hij is nogal verlegen: hij zegt niet veel."],
+          "free": true,
+          "require": [
+            { "label": "say what he's like", "type": "regex", "pattern": "eerlijk|verlegen|aardig|grappig|slim|lui|geduldig|nieuwsgierig|streng|vrolijk|serieus|zenuwachtig|behulpzaam|eigenwijs|rustig|vriendelijk|stil|zuinig|gierig" },
+            { "label": "give an example", "type": "regex", "pattern": ":|\\bwant\\b|\\bomdat\\b|\\bhij\\b.*\\bhij\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Leuk. Doen jullie weleens iets samen?",
+          "npcEn": "Nice. Do you ever do things together?",
+          "intent": "Say what you do together.",
+          "accept": ["Ja, we koken vaak samen.", "Ja, op zondag fietsen we samen.", "Soms kijken we samen een film."],
+          "free": true,
+          "require": [
+            { "label": "say what you do together", "type": "regex", "pattern": "\\bsamen\\b|\\bwe\\b|\\bwij\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Waar hebben jullie elkaar ontmoet?",
+          "npcEn": "Where did you meet?",
+          "intent": "Say where you met.",
+          "accept": ["We hebben elkaar op het werk ontmoet.", "Op een feest, vorig jaar.", "We kennen elkaar van de sportschool."],
+          "free": true,
+          "require": [
+            { "label": "say where", "type": "regex", "pattern": "\\b(op|in|bij|van|via)\\b" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Wat grappig! En jij? Wat voor iemand ben jij?",
+          "npcEn": "How funny! And you? What sort of person are you?",
+          "intent": "Say what you're like.",
+          "accept": ["Ik ben nieuwsgierig en een beetje eigenwijs.", "Ik ben best rustig, maar ik ben ook grappig.", "Mijn vrienden zeggen dat ik eerlijk ben."],
+          "free": true,
+          "require": [
+            { "label": "say what you're like", "type": "regex", "pattern": "eerlijk|verlegen|aardig|grappig|slim|lui|geduldig|nieuwsgierig|streng|vrolijk|serieus|zenuwachtig|behulpzaam|eigenwijs|rustig|vriendelijk|stil|zuinig|druk" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-05-k1",
+      "title": "People you know",
+      "brief": "Answer in two or three sentences.",
+      "prompts": [
+        {
+          "x": "Hoe zie je eruit? Vertel eens.",
+          "en": "What do you look like? Tell me.",
+          "s": "Noor",
+          "hints": ["Ik ben lang, niet zo lang", "Ik heb ... haar", "Ik draag een bril"],
+          "model": [
+            { "x": "Ik ben niet zo lang en ik heb kort bruin haar.", "en": "I'm not very tall and I have short brown hair." },
+            { "x": "Ik draag een bril, maar alleen om te lezen.", "en": "I wear glasses, but only for reading." }
+          ]
+        },
+        {
+          "x": "Wat voor iemand ben je? Geef eens een voorbeeld.",
+          "en": "What sort of person are you? Give me an example.",
+          "s": "Clare",
+          "hints": ["Ik ben best ...", "een beetje", "bijvoorbeeld"],
+          "model": [
+            { "x": "Ik ben best geduldig.", "en": "I'm quite patient." },
+            { "x": "Mijn oma belt me bijvoorbeeld elke week over haar telefoon, en ik word nooit boos.", "en": "For example, my grandmother rings me every week about her phone, and I never get cross." }
+          ]
+        },
+        {
+          "x": "Op wie lijk je in je familie?",
+          "en": "Who do you look like in your family?",
+          "s": "Noor",
+          "hints": ["Ik lijk op ...", "de ogen van", "Mijn moeder zegt dat ..."],
+          "model": [
+            { "x": "Ik lijk op mijn vader. We hebben allebei donker haar en een lange neus.", "en": "I look like my father. We both have dark hair and a long nose." },
+            { "x": "Maar ik heb de ogen van mijn moeder.", "en": "But I have my mother's eyes." }
+          ]
+        },
+        {
+          "x": "Vertel eens over een goede vriend of vriendin.",
+          "en": "Tell me about a good friend.",
+          "s": "Clare",
+          "hints": ["Hij is ..., ze is ...", "We kennen elkaar al ...", "We zien elkaar ..."],
+          "model": [
+            { "x": "Mijn vriendin Ellen is lang en ze heeft rode krullen.", "en": "My friend Ellen is tall and she has red curls." },
+            { "x": "Ze is heel grappig en erg eerlijk.", "en": "She's very funny and very honest." },
+            { "x": "We kennen elkaar al twintig jaar en we bellen elkaar elke week.", "en": "We've known each other for twenty years and we ring each other every week." }
+          ]
+        },
+        {
+          "x": "Wat doe je als je je verveelt?",
+          "en": "What do you do when you're bored?",
+          "s": "Noor",
+          "hints": ["Als ik me verveel, ...", "lezen, wandelen, bellen"],
+          "model": [
+            { "x": "Als ik me verveel, ga ik wandelen of ik bel een vriendin.", "en": "When I'm bored, I go for a walk or I ring a friend." },
+            { "x": "Maar ik verveel me bijna nooit.", "en": "But I'm almost never bored." }
+          ]
+        },
+        {
+          "x": "Heb je je weleens verslapen? Wat gebeurde er?",
+          "en": "Have you ever overslept? What happened?",
+          "s": "Clare",
+          "hints": ["Ik heb me ... verslapen", "Ik haastte me", "te laat"],
+          "model": [
+            { "x": "Ja, vorig jaar, op de dag van een examen.", "en": "Yes, last year, on the day of an exam." },
+            { "x": "Ik haastte me naar de bus, maar ik was toch tien minuten te laat.", "en": "I hurried to the bus, but I was still ten minutes late." }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Ask a friend what her new neighbour looks like.",
+          "hints": ["Hoe ziet ... eruit?"],
+          "model": [
+            { "x": "Hoe ziet je nieuwe buurman eruit?", "en": "What does your new neighbour look like?" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-05-w1",
+      "title": "A note to a new housemate",
+      "prompt": "A new housemate arrives next week. Write a note about yourself: what you look like, two things about your character, and one habit. Give one reason with want or omdat. 40 to 80 words.",
+      "minWords": 40,
+      "maxWords": 80,
+      "plan": ["Hoi ...,", "Who you are and what you look like", "Two things about your character", "One habit, with want or omdat", "Groetjes"],
+      "checks": [
+        { "label": "At least 40 words", "type": "minWords", "n": 40 },
+        { "label": "Start with a greeting", "type": "regex", "pattern": "^\\s*(hoi|hallo|hey|beste|lieve|dag)\\b" },
+        { "label": "What you look like", "type": "regex", "pattern": "haar|baard|snor|bril|kaal|\\blang\\b|\\bkort\\b|slank|krul|klein|groot" },
+        { "label": "Your character: eerlijk, verlegen, grappig", "type": "regex", "pattern": "eerlijk|verlegen|aardig|grappig|slim|lui|geduldig|nieuwsgierig|streng|vrolijk|serieus|zenuwachtig|behulpzaam|eigenwijs|rustig|vriendelijk|stil|zuinig|netjes" },
+        { "label": "A habit: elke ochtend, altijd, meestal", "type": "regex", "pattern": "\\belke\\b|\\belk\\b|altijd|meestal|vaak|soms|nooit|'s (ochtends|morgens|avonds|middags)" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Hoi Tim, welkom! Ik ben Clare, ik ben 31 en ik kom uit Ierland. Ik heb lang rood haar en ik draag meestal een blauwe overall. Ik ben rustig en best geduldig, maar 's ochtends ben ik niet zo vrolijk. Ik sta elke dag om zes uur op, want ik begin vroeg in de werkplaats. Ik haast me dus vaak. Tot volgende week! Groetjes, Clare"
+    },
+    {
+      "id": "a2-05-w2",
+      "title": "Someone I met",
+      "prompt": "Write an email to a friend about someone you met: where you met, what they look like and what they are like, with an example. Give one reason with want or omdat. 60 to 100 words.",
+      "minWords": 60,
+      "maxWords": 100,
+      "plan": ["Hoi ...,", "Where and when you met", "What they look like", "What they are like, with an example", "Why you like them, with want or omdat", "Groetjes"],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "Begin and end like an email", "type": "regex", "pattern": "^\\s*(beste|hoi|hallo|lieve|dag)\\b[\\s\\S]*(groet|groetjes|liefs|tot)" },
+        { "label": "Where you met, in the past", "type": "regex", "pattern": "ontmoet|leerde|zag|\\b\\w+(te|de)\\b|\\bwas\\b" },
+        { "label": "What they look like", "type": "regex", "pattern": "haar|baard|snor|bril|kaal|\\blang\\b|\\bkort\\b|slank|krul|klein|groot|ziet er" },
+        { "label": "What they are like", "type": "regex", "pattern": "eerlijk|verlegen|aardig|grappig|slim|lui|geduldig|nieuwsgierig|streng|vrolijk|serieus|zenuwachtig|behulpzaam|eigenwijs|rustig|vriendelijk|stil|zuinig" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Hoi Ellen, zaterdag was ik in Kampen en daar heb ik een bijzondere vrouw ontmoet. Ze heet Riet en ze is eenentachtig. Ze is klein en dun, met kort wit haar en een grote bril. Ze is heel nieuwsgierig: ze ziet alles vanuit haar stoel bij het raam. Ze is ook behulpzaam, want ze heeft ons een uur lang over haar oude buurvrouw verteld. Ik vond haar erg aardig, omdat ze zo eerlijk is. Groetjes, Clare"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "\"They're mistaken\": which one?", "options": ["Ze vergissen zich.", "Ze vergissen ons.", "Ze vergissen."], "answer": 0, "why": "zij (they): zich.", "lesson": "a2-05-l1" },
+    { "kind": "choose", "q": "Is Samir in a hurry?", "x": "Samir haast zich niet, hij heeft nog tijd.", "options": ["Yes, he's late.", "No, he still has time.", "He's not sure."], "answer": 1, "why": "Zich niet haasten = not to hurry.", "lesson": "a2-05-l1" },
+    { "kind": "gap", "q": "Mijn opa scheerde ___ elke ochtend. (zich scheren)", "x": "zich", "en": "My grandfather shaved every morning.", "why": "hij: zich.", "lesson": "a2-05-l1" },
+    { "kind": "gap", "q": "Wij hebben ___ op het feest erg verveeld.", "x": "ons", "en": "We were very bored at the party.", "why": "wij: ons, before the participle.", "lesson": "a2-05-l1" },
+    { "kind": "fix", "bad": "Ik ben me gisteren verslapen.", "x": "Ik heb me gisteren verslapen.", "en": "I overslept yesterday.", "why": "Reflexive verbs take hebben.", "lesson": "a2-05-l1" },
+    { "kind": "order", "en": "On Sunday I got changed at Joost's.", "x": "Zondag heb ik me bij Joost omgekleed.", "alts": ["Ik heb me zondag bij Joost omgekleed."], "chips": ["zondag", "heb", "ik", "me", "bij", "Joost", "omgekleed"], "why": "me right after heb ik, the participle at the end.", "lesson": "a2-05-l1" },
+    { "kind": "type", "en": "I remember that day well.", "x": "Ik herinner me die dag goed.", "alts": ["Die dag herinner ik me goed.", "Ik herinner me die dag nog goed.", "Die dag herinner ik me nog goed."], "why": "Herinneren needs me.", "lesson": "a2-05-l1" },
+    { "kind": "type", "en": "Are you bored? (to a friend)", "x": "Verveel je je?", "alts": ["Verveel jij je?"], "why": "Two je's: the subject and the pronoun.", "lesson": "a2-05-l1" },
+    { "kind": "choose", "q": "\"They write to each other\": which one?", "options": ["Ze schrijven zich.", "Ze schrijven elkaar.", "Ze schrijven zichzelf."], "answer": 1, "why": "Each other: elkaar.", "lesson": "a2-05-l2" },
+    { "kind": "choose", "q": "What does Joost look like?", "x": "Joost is lang, hij heeft een korte baard en hij draagt een bril.", "options": ["tall, with a beard and glasses", "short, with a beard", "tall and bald, with glasses"], "answer": 0, "why": "Lang = tall, een baard, een bril.", "lesson": "a2-05-l2" },
+    { "kind": "gap", "q": "Mijn tante heeft ___ krullen. (grijs)", "x": "grijze", "en": "My aunt has grey curls.", "why": "A plural: -e, and s becomes z.", "lesson": "a2-05-l2" },
+    { "kind": "gap", "q": "Heb je dat brood ___ gebakken?", "x": "zelf", "en": "Did you bake that bread yourself?", "why": "Without help: zelf.", "lesson": "a2-05-l2" },
+    { "kind": "fix", "bad": "Fenna lijkt haar vader.", "x": "Fenna lijkt op haar vader.", "en": "Fenna looks like her father.", "why": "Lijken op.", "lesson": "a2-05-l2" },
+    { "kind": "type", "en": "What does your brother look like? (to a friend)", "x": "Hoe ziet je broer eruit?", "alts": ["Hoe ziet jouw broer eruit?"], "why": "Hoe ziet ... eruit?", "lesson": "a2-05-l2" },
+    { "kind": "type", "en": "The man with the moustache is bald.", "x": "De man met de snor is kaal.", "why": "After zijn: kaal, no -e.", "lesson": "a2-05-l2" },
+    { "kind": "choose", "q": "What is Lida like?", "x": "Lida is erg zuinig: ze koopt nooit iets nieuws.", "options": ["She's mean.", "She's lazy.", "She's careful with money."], "answer": 2, "why": "Zuinig = careful with money.", "lesson": "a2-05-l3" },
+    { "kind": "choose", "q": "\"A cheeky child\": which one?", "options": ["een wreed kind", "een brutaal kind", "een gemeen kind"], "answer": 1, "why": "Brutaal = cheeky.", "lesson": "a2-05-l3" },
+    { "kind": "gap", "q": "Willemien is een ___ vrouw. (serieus)", "x": "serieuze", "en": "Willemien is a serious woman.", "why": "De vrouw: -e, and s becomes z.", "lesson": "a2-05-l3" },
+    { "kind": "gap", "q": "Hij wacht nooit graag, hij is erg ___. (geduldig, with on-)", "x": "ongeduldig", "en": "He never likes waiting, he's very impatient.", "why": "on- makes the opposite.", "lesson": "a2-05-l3" },
+    { "kind": "type", "en": "My sister is rather shy.", "x": "Mijn zus is nogal verlegen.", "why": "Nogal = rather.", "lesson": "a2-05-l3" },
+    { "kind": "type", "en": "He isn't lazy at all.", "x": "Hij is helemaal niet lui.", "why": "Helemaal niet = not at all.", "lesson": "a2-05-l3" }
+  ]
+}

@@ -454,8 +454,9 @@
   function mkChoose(it, li) {
     var opts = it.options || [], ans = typeof it.answer === 'number' ? it.answer : opts.indexOf(it.answer), sel = null, btns = [];
     if (it.x) { var xl = D.el('div', 'q'); xl.appendChild(D.target(it.x)); var sb = D.sayBtn(it.x); if (sb) { xl.appendChild(document.createTextNode(' ')); xl.appendChild(sb); } li.appendChild(xl); }
-    if (it.q) li.appendChild(qLine(it.q));
-    if (it.en) li.appendChild(D.el('div', 'muted small', it.en));
+    var ql = it.q ? qLine(it.q) : null, hid = !!(it.en && it.optionsEn && ql);   /* a question in the language: its English waits behind a button */
+    if (ql) li.appendChild(ql);
+    if (it.en && !hid) li.appendChild(D.el('div', 'muted small', it.en));
     var box = D.el('div', 'opts'); box.setAttribute('role', 'group'); box.setAttribute('aria-label', it.q || it.x || 'Choices');
     opts.forEach(function (o, i) {
       var b = D.btn(o, 'opt', function () { if (u.locked) return; sel = i; paint(); if (u.changed) u.changed(); });
@@ -463,6 +464,7 @@
     });
     btns.map(function (b, k) { return [D.hash((it._salt || '') + (it.q || '') + (it.x || '') + '|' + opts[k] + '|' + k), b]; }).sort(function (a, b) { return a[0] < b[0] ? -1 : 1; }).forEach(function (p) { box.appendChild(p[1]); });
     li.appendChild(box);
+    if (hid) D.qEn(it, ql, btns);
     var fb = fbNode(li, box), whyH = why(it);
     function paint() { btns.forEach(function (b, i) { b.setAttribute('aria-pressed', i === sel ? 'true' : 'false'); b.classList.remove('good', 'bad'); }); }
     var u = {

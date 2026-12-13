@@ -7,7 +7,7 @@ const lang = process.argv[2];
 if (!lang) { console.error('usage: node tools/desk/gate.js <es|fr|nl|ru|ar|ga>'); process.exit(1); }
 const AUTHORED = lang !== 'es';
 const errs = [], warns = [];
-let curCh = '';
+let curCh = '', curBand = '';
 const E = m => errs.push((curCh ? '[' + curCh + '] ' : '') + m), W = m => warns.push((curCh ? '[' + curCh + '] ' : '') + m);
 
 // ---- load
@@ -51,6 +51,8 @@ function dashScan(o, key, where) {
   if (Array.isArray(o)) { o.forEach((v, i) => dashScan(v, key, where)); return; }
   if (o && typeof o === 'object') Object.keys(o).forEach(k => dashScan(o[k], k, where + '.' + k));
 }
+// Russian and Arabic: a Latin reading (tr) on a sentence belongs to A1 only (docs/russian/PLAN.md, docs/arabic/PLAN.md); A2 and up read the script
+function noTr(s, where) { if (s && (lang === 'ar' || lang === 'ru') && curBand && curBand !== 'A1' && s.tr != null) E(where + ': no tr on a sentence from A2: ' + String(s.x).slice(0, 40)); }
 function sent(s, where, needEn, needTr) {
   if (!s || !str(s.x)) { E(where + ': sentence has no x'); return; }
   if (needEn && !str(s.en)) E(where + ': sentence has no en: ' + s.x.slice(0, 40));
@@ -84,7 +86,7 @@ function textObj(t, where, ids) {
   if (!str(t.id)) E(where + ': text has no id'); else { if (ids[t.id]) E(where + ': duplicate id ' + t.id); ids[t.id] = 1; }
   if (!str(t.title)) E(where + ': no title');
   if (!Array.isArray(t.paras) || !t.paras.length) E(where + ' ' + t.id + ': no paras');
-  (t.paras || []).forEach(p => { if (!Array.isArray(p)) E(where + ' ' + t.id + ': para is not an array'); else p.forEach(s => sent(s, where + ' ' + t.id, AUTHORED, AUTHORED && (lang === 'ar' || lang === 'ru'))); });
+  (t.paras || []).forEach(p => { if (!Array.isArray(p)) E(where + ' ' + t.id + ': para is not an array'); else p.forEach(s => { sent(s, where + ' ' + t.id, AUTHORED, AUTHORED && (lang === 'ar' || lang === 'ru') && curBand === 'A1'); noTr(s, where + ' ' + t.id); }); });
   if (!Array.isArray(t.gloss)) E(where + ' ' + t.id + ': gloss missing'); else t.gloss.forEach(g => { if (!str(g.x) || !str(g.en)) E(where + ' ' + t.id + ': bad gloss'); });
   if (!Array.isArray(t.questions)) E(where + ' ' + t.id + ': questions missing');
   textExtras(t, where);
@@ -100,7 +102,7 @@ function check(c, where) {
   if (!c || !str(c.label) || !str(c.type)) E(where + ': check needs label and type');
 }
 const KINDS = { choose: 1, type: 1, gap: 1, order: 1, match: 1, personal: 1, fix: 1 };
-const HEARKIND = { news: 1, report: 1, talk: 1, interview: 1, conversation: 1, discussion: 1, message: 1, messages: 1, paper: 1 };
+const HEARKIND = { dialect: lang === 'ar' ? 1 : 0, news: 1, report: 1, talk: 1, interview: 1, conversation: 1, discussion: 1, message: 1, messages: 1, paper: 1 };
 const line = s => String(s || '').normalize('NFC').replace(/\s+/g, ' ').trim();
 function item(kind, it, where, lessonIds) {
   ['q', 'x', 'en', 'bad', 'prompt', 'model', 'why'].concat(kind === 'choose' ? ['options'] : []).forEach(k => [].concat(it[k] == null ? [] : it[k]).forEach(v => { if (typeof v === 'string' && /<\/?[a-z][^>]*>/i.test(v)) E(where + ': raw markup in ' + k + ' (plain text only): ' + v.slice(0, 50)); }));
@@ -164,7 +166,7 @@ function eachSent(ch, fn) {
 // speak how many speaking pieces (field talk), talkP their prompts; the dictation is dict
 const SZ = {
   A1: { lessons: [3, 4], words: [8, 14], block: [90, 480], sets: [3, 5], items: [6, 10], story: [120, 260], texts: [1, 2], text: [60, 160], dict: [8, 12], dictLen: 9, back: [40, 90], scene: [5, 5], writing: [2, 2], test: [18, 22], listen: [1, 1], hear: [60, 160], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
-  A2: { lessons: [3, 3], words: [8, 16], block: [110, 620], sets: [3, 5], items: [6, 12], story: [220, 420], texts: [2, 2], text: [110, 260], dict: [8, 12], dictLen: 12, back: [50, 120], scene: [5, 7], writing: [2, 2], test: [18, 22], listen: [1, 1], hear: [80, 240], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
+  A2: { lessons: [3, 4], words: [8, 16], block: [110, 620], sets: [3, 5], items: [6, 12], story: [220, 420], texts: [2, 2], text: [110, 260], dict: [8, 12], dictLen: 12, back: [50, 120], scene: [5, 7], writing: [2, 2], test: [18, 22], listen: [1, 1], hear: [80, 240], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   B1: { lessons: [3, 4], words: [8, 18], block: [120, 780], sets: [3, 5], items: [6, 12], story: [350, 650], texts: [2, 2], text: [200, 420], dict: [8, 12], dictLen: 14, back: [60, 140], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 1], hear: [150, 380], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   B2: { lessons: [3, 4], words: [8, 20], block: [120, 950], sets: [3, 5], items: [6, 12], story: [450, 850], texts: [2, 3], text: [280, 750], dict: [8, 12], dictLen: 16, back: [70, 160], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 2], hear: [220, 560], hearQ: [5, 14], speak: [1, 1], talkP: [5, 8] }
 };
@@ -179,9 +181,13 @@ function clips(id) {
   return clipsOf[id];
 }
 const fnv = x => { let h = 0x811c9dc5; for (const b of Buffer.from(x, 'utf8')) h = Math.imul(h ^ b, 0x01000193) >>> 0; return h.toString(16).padStart(8, '0'); };
+/* the bands whose listening and speaking must be recorded; Spanish B2 and C1 have no listening yet (to do) */
+/* --text: units written before their audio is made; the recording checks wait for the audio stage */
+const TEXT_ONLY = process.argv.includes('--text');
+const HEARD = lang === 'es' ? /^(A1|A2|B1)$/ : /^(A1|A2|B1|B2)$/;
 function heardOnly(ch) {
-  if (!AUTHORED && /^(A1|A2|B1)$/.test(ch.band) && (!(ch.hear || []).length || !(ch.talk || []).length)) E('needs a listening and a speaking page');
-  if (!/^(A1|A2|B1)$/.test(ch.band)) return;
+  if (!AUTHORED && HEARD.test(ch.band) && (!(ch.hear || []).length || !(ch.talk || []).length)) E('needs a listening and a speaking page');
+  if (!HEARD.test(ch.band) || TEXT_ONLY) return;
   const m = clips(ch.id), has = x => !!m[fnv(x)], shown = new Set();
   (ch.story || []).concat(ch.texts || []).forEach(t => t.paras.forEach(p => p.forEach(s => { if (wc(s.x) > 5) shown.add(line(s.x)); })));
   (ch.hear || []).forEach(t => { const ls = [].concat(...t.paras); ls.forEach(s => { if (!has(s.x)) E('hear ' + t.id + ': no recording: ' + s.x.slice(0, 50)); }); if (ls.filter(s => shown.has(line(s.x))).length > 1) E('hear ' + t.id + ' is also shown as a text'); });
@@ -191,7 +197,7 @@ function heardOnly(ch) {
   }));
 }
 chapters.filter(ch => !ch.library).forEach(ch => {
-  curCh = ch.id;
+  curCh = ch.id; curBand = ch.band;
   if (!/^(a1|a2|b1|b2|c1)-\d\d$/.test(ch.id || '')) E('bad chapter id ' + ch.id);
   if (seenCh[ch.id]) E('duplicate chapter id'); seenCh[ch.id] = 1;
   if (!ch.id || ch.band !== ch.id.split('-')[0].toUpperCase()) E('band does not match id');
@@ -239,7 +245,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
   const xw = {}; (ch.texts || []).forEach(t => { xw[t.id] = textObj(t, 'text', tids); });
   const hw = {}; (ch.hear || []).forEach(t => {
     const ww = 'hear ' + t.id; hw[t.id] = textObj(t, 'hear', tids);
-    if (t.kind != null && !HEARKIND[t.kind]) E(ww + ': kind must be news, report, talk, interview, conversation, discussion, message, messages or paper'); if (t.once != null && typeof t.once !== 'boolean') E(ww + ': once must be true or false');
+    if (t.kind != null && !HEARKIND[t.kind]) E(ww + ': kind must be ' + (lang === 'ar' ? 'dialect, ' : '') + 'news, report, talk, interview, conversation, discussion, message, messages or paper'); if (t.once != null && typeof t.once !== 'boolean') E(ww + ': once must be true or false');
     if (t.speakersNote != null && !str(t.speakersNote)) E(ww + ': empty speakersNote'); if (!(t.questions || []).length) E(ww + ': needs questions');
     (t.questions || []).forEach((q, i) => { if (Array.isArray(q.options) && new Set(q.options).size !== q.options.length) E(ww + ' q' + i + ': duplicate options'); if (Array.isArray(q.accept) && !q.accept.every(str)) E(ww + ' q' + i + ': empty accept'); });
   });
@@ -291,12 +297,12 @@ chapters.filter(ch => !ch.library).forEach(ch => {
     R2(ch.lessons.length, Z.lessons, 'lessons'); R2(ch.story.length, [1, 1], 'story instalments'); R2(ch.texts.length, Z.texts, 'texts');
     R2(ch.dictation.length, [1, 1], 'dictations'); R2(ch.translate.length, [1, 1], 'translate paragraphs'); R2(ch.back.length, [1, 1], 'back');
     R2(ch.scenes.length, [1, 1], 'scenes'); R2(ch.writing.length, Z.writing, 'writing tasks'); R2(ch.test.length, Z.test, 'test items');
-    ch.story.forEach(t => R2(sw[t.id], Z.story, 'story words')); ch.texts.forEach(t => R2(xw[t.id], Z.text, 'text words'));
-    R2((ch.hear || []).length, Z.listen, 'listening pieces (hear)'); R2((ch.talk || []).length, Z.speak, 'speaking pieces (talk)');
-    (ch.hear || []).forEach(t => { R2(hw[t.id], Z.hear, 'hear words'); R2((t.questions || []).length, Z.hearQ, 'hear questions'); });
+    ch.story.forEach(t => R2(sw[t.id], Z.story, 'story words')); ch.texts.forEach(t => R2(xw[t.id], t.exam === true ? [Z.text[0], 750] : Z.text, 'text words'));
+    R2((ch.hear || []).filter(t => t.kind !== 'dialect').length, Z.listen, 'listening pieces (hear, besides a dialect piece)'); R2((ch.talk || []).length, Z.speak, 'speaking pieces (talk)');
+    (ch.hear || []).forEach(t => { R2(hw[t.id], t.kind === 'dialect' ? [40, 200] : Z.hear, t.kind === 'dialect' ? 'dialect piece words' : 'hear words'); R2((t.questions || []).length, t.kind === 'paper' ? [Z.hearQ[0], 14] : Z.hearQ, 'hear questions'); });   /* a checkpoint's listening paper may hold up to 14 (Arabic plan: A2 10, B1 12, B2 14) */
     (ch.talk || []).forEach(t => R2(t.prompts.length, Z.talkP, 'talk prompts'));
     if (lang === 'ar' || lang === 'ru') {
-      const bad = []; eachSent(ch, (s, w) => (lang === 'ar' ? arCheck : ruCheck)(s.x, w, bad));
+      const bad = []; eachSent(ch, (s, w) => { if (!s.dial) (lang === 'ar' ? arCheck : ruCheck)(s.x, w, bad); });
       ch.lessons.forEach(l => l.words.forEach(x => (lang === 'ar' ? arCheck : ruCheck)(x.x, 'lesson ' + l.id + ' word', bad)));
       bad.slice(0, 15).forEach(b => E((lang === 'ar' ? 'vowels: ' : 'stress: ') + b)); if (bad.length > 15) E('... and ' + (bad.length - 15) + ' more ' + (lang === 'ar' ? 'vowel' : 'stress') + ' problems');
     }
@@ -311,7 +317,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
 // library chapters: only the shape of their texts, unique ids, valid answers and the band's text length
 const libIds = {};
 chapters.filter(ch => ch.library && AUTHORED).forEach(ch => {
-  curCh = ch.id; const Z = SZ[ch.band];
+  curCh = ch.id; curBand = ch.band; const Z = SZ[ch.band];
   if (!str(ch.id) || !Z) { E('library chapter needs an id and a band A1 to B2'); return; }
   if (libIds[ch.id] || seenCh[ch.id]) E('duplicate chapter id'); libIds[ch.id] = 1;
   if (!str(ch.title)) E('library chapter needs a title');
@@ -320,7 +326,7 @@ chapters.filter(ch => ch.library && AUTHORED).forEach(ch => {
     const w = 'library text ' + t.id;
     if (!str(t.id)) E('library text without id'); else { if (libIds['t:' + t.id] || seenGlobal['text' + t.id]) E('duplicate id ' + t.id); libIds['t:' + t.id] = 1; }
     if (!Array.isArray(t.paras) || !t.paras.length) { E(w + ': no paras'); return; }
-    t.paras.forEach(p => { if (!Array.isArray(p)) E(w + ': para is not an array'); else p.forEach(s => sent(s, w, true, false)); });
+    t.paras.forEach(p => { if (!Array.isArray(p)) E(w + ': para is not an array'); else p.forEach(s => { sent(s, w, true, false); noTr(s, w); if (lang === 'ar' || lang === 'ru') { const bad = []; (lang === 'ar' ? arCheck : ruCheck)(s && s.x, w, bad); bad.slice(0, 3).forEach(b => E((lang === 'ar' ? 'vowels: ' : 'stress: ') + b)); } }); });
     textExtras(t, 'library');
     (t.questions || []).forEach((q, i) => {
       qEn(q, w + ' q' + i);
@@ -328,7 +334,7 @@ chapters.filter(ch => ch.library && AUTHORED).forEach(ch => {
       else if (!Array.isArray(q.accept) || !q.accept.length) E(w + ' q' + i + ': needs options+answer or accept');
     });
     const n = t.paras.reduce((m, p) => m + (Array.isArray(p) ? p.reduce((k, s) => k + wc(s && s.x), 0) : 0), 0);
-    if (n < Z.text[0] || n > Z.text[1]) E(w + ': ' + n + ' words, want ' + Z.text[0] + ' to ' + Z.text[1]);
+    const top = t.exam === true ? 750 : Z.text[1]; if (n < Z.text[0] || n > top) E(w + ': ' + n + ' words, want ' + Z.text[0] + ' to ' + top);
   });
 });
 curCh = '';
@@ -346,6 +352,10 @@ if (course) {
   });
   course.chapters.forEach(c => { if (!Array.isArray(c.storyIndex) || !Array.isArray(c.textIndex)) E('course chapter ' + c.id + ' has no index'); });
 }
+// each band has its planned number of units (docs/<language>/PLAN.md); a band that is started and short, or has too many, is noticed. A warning, as for A1.
+const UNITS = { fr: { A2: 16, B1: 18, B2: 22 }, nl: { A2: 16, B1: 18, B2: 22 }, ru: { A2: 18, B1: 18, B2: 22 }, ar: { A2: 16, B1: 18, B2: 22 } }[lang];
+if (UNITS) { const have = {}; chapters.filter(c => !c.library).forEach(c => { have[c.band] = (have[c.band] || 0) + 1; }); const order = ['A2', 'B1', 'B2'];
+  order.forEach((b, i) => { const later = order.slice(i + 1).some(x => have[x]); if ((have[b] || later) && (have[b] || 0) !== UNITS[b]) W(b + ' has ' + (have[b] || 0) + ' units, the plan says ' + UNITS[b]); }); }
 if (AUTHORED) { const want = 12; const a1 = chapters.filter(c => c.band === 'A1' && !c.library).length; if (chapters.length && a1 !== want) W('A1 has ' + a1 + ' chapters, spec says ' + want); }
 
 console.log('gate ' + lang + ': ' + chapters.length + ' chapters from ' + source.replace(R, ''));

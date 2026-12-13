@@ -1,0 +1,924 @@
+{
+  "id": "a2-12",
+  "band": "A2",
+  "n": 12,
+  "title": "Since when, from when",
+  "goal": "Say how long something has been going on and when it starts or ends, talk about studies and training, and read and write a simple CV and job advert.",
+  "canDo": [
+    "say I've been learning French for two years, three ways",
+    "tell en deux heures from dans deux heures, and use à partir de, dès, jusqu'à, entre ... et",
+    "use avant de + infinitive and après + noun",
+    "describe the French school system and your own studies",
+    "read a job advert, write a simple CV and ask for information"
+  ],
+  "lessons": [
+    {
+      "id": "a2-12-l1",
+      "title": "How long it's been: ça fait ... que, il y a ... que, depuis",
+      "canDo": "say how long something has been going on, three ways",
+      "intro": "For something that started in the past and is still going on, French uses the present where English says has been or have been. There are three ways to say it. Then come the schools in France.",
+      "words": [
+        { "x": "l'école maternelle (f)", "en": "nursery school" },
+        { "x": "le collège", "en": "secondary school (11 to 15)" },
+        { "x": "le bac", "en": "the baccalauréat (final school exam)" },
+        { "x": "la fac", "en": "university" },
+        { "x": "un apprentissage", "en": "an apprenticeship" },
+        { "x": "un apprenti / une apprentie", "en": "an apprentice" },
+        { "x": "une formation", "en": "training, a course" },
+        { "x": "un stage", "en": "a work placement, an internship" },
+        { "x": "un / une stagiaire", "en": "a trainee, an intern" },
+        { "x": "la rentrée", "en": "the start of the school year" },
+        { "x": "un internat", "en": "a boarding house (at a school)" },
+        { "x": "un / une interne", "en": "a boarder" },
+        { "x": "un niveau", "en": "a level" },
+        { "x": "un concours", "en": "a competitive exam" },
+        { "x": "une inscription", "en": "a registration" },
+        { "x": "s'inscrire", "en": "to register, enrol" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Still going on: the present" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["J'apprends le français depuis deux ans.", "I've been learning French for two years."],
+          ["Ça fait deux ans que j'apprends le français.", "I've been learning French for two years."],
+          ["Il y a deux ans que j'apprends le français.", "I've been learning French for two years."],
+          ["Elle habite à Besançon depuis juin.", "She has lived in Besançon since June."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Ça fait ... que</i> is the everyday spoken one; <i>il y a ... que</i> is a little more written. <i>Depuis</i> takes a length (<i>depuis deux ans</i>) or a point in time (<i>depuis 2024, depuis juin, depuis mon arrivée</i>)." },
+        { "t": "h", "text": "Asking how long" },
+        { "t": "list", "items": [
+          "<i>Depuis quand ... ?</i>: Since when ...?",
+          "<i>Depuis combien de temps ... ?</i>: How long ...?",
+          "<i>Ça fait combien de temps que ... ?</i>: How long ...? (spoken)"
+        ] },
+        { "t": "h", "text": "Not for a long time" },
+        { "t": "p", "html": "For something that hasn't happened for a time, use the perfect with a negative: <i>Je ne l'ai pas vu depuis 1973.</i> (I haven't seen him since 1973.) <i>Ça fait trois mois que je n'ai pas couru.</i> (I haven't been running for three months.)" },
+        { "t": "h", "text": "depuis, il y a, pendant" },
+        { "t": "table", "head": ["Word", "When", "Example", "In English"], "rows": [
+          ["depuis", "still going on", "Je travaille ici depuis mai.", "I've been working here since May."],
+          ["il y a", "ago", "Je suis arrivé il y a deux ans.", "I arrived two years ago."],
+          ["pendant", "for, and it's finished", "J'ai travaillé à Lyon pendant trois ans.", "I worked in Lyon for three years."]
+        ], "targetCols": [0, 2] },
+        { "t": "h", "text": "Schools in France" },
+        { "t": "list", "items": [
+          "<i>l'école maternelle</i>: nursery school, 3 to 6",
+          "<i>l'école primaire</i>: primary school, 6 to 11",
+          "<i>le collège</i>: secondary school, 11 to 15, with the <i>brevet</i> at the end",
+          "<i>le lycée</i>: 15 to 18, with the <i>bac</i> at the end",
+          "<i>la fac</i> (<i>l'université</i>): university"
+        ] },
+        { "t": "p", "html": "After the <i>collège</i>, some pupils start a training course or an apprenticeship, in watchmaking for example. A pupil who sleeps at the school during the week is <i>un interne, une interne</i>, and sleeps at the <i>internat</i>." },
+        { "t": "ex", "items": [
+          { "x": "Ça fait deux ans que Théo veut être horloger.", "en": "Théo has wanted to be a watchmaker for two years." },
+          { "x": "Nina habite rue du Cadran depuis octobre.", "en": "Nina has lived in rue du Cadran since October." },
+          { "x": "Depuis combien de temps est-ce que vous faites ce métier ?", "en": "How long have you been doing this job?" },
+          { "x": "Ma sœur fait un stage dans une banque depuis lundi.", "en": "My sister has been doing a placement in a bank since Monday." },
+          { "x": "Il s'est inscrit à la fac il y a un mois.", "en": "He enrolled at university a month ago." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'apprends le français pour deux ans</i> is wrong: <i>depuis deux ans</i>.<br><i>Le collège</i> is not a college or a university: it's the school for 11 to 15." }
+      ],
+      "rules": [
+        "Still going on: present + depuis: j'habite ici depuis 2020",
+        "Ça fait deux ans que j'habite ici. Il y a deux ans que j'habite ici.",
+        "Depuis quand ? Depuis combien de temps ?",
+        "Ago: il y a deux ans. Finished: pendant trois ans.",
+        "maternelle, primaire, collège (11 to 15), lycée (15 to 18), la fac"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "I've been living here for two years.", "options": ["J'ai habité ici depuis deux ans.", "J'habite ici depuis deux ans.", "J'habite ici pour deux ans."], "answer": 1, "why": "Still going on: present + depuis." },
+            { "q": "___ deux ans que je travaille ici.", "options": ["Ça fait", "Il fait", "Depuis"], "answer": 0, "why": "Ça fait ... que." },
+            { "q": "J'ai reçu sa lettre ___ trois jours.", "options": ["depuis", "pendant", "il y a"], "answer": 2, "why": "Ago: il y a." },
+            { "q": "Elle a vécu à Lyon ___ dix ans, de 1990 à 2000.", "options": ["depuis", "pendant", "il y a"], "answer": 1, "why": "Finished: pendant." },
+            { "q": "What is true?", "x": "Théo répare des horloges depuis un an.", "options": ["Théo repaired clocks for a year, then stopped.", "Théo repaired a clock a year ago.", "Théo has been repairing clocks for a year."], "answer": 2, "why": "Present + depuis: still going on." },
+            { "q": "How old could her son be?", "x": "Son fils est au collège.", "options": ["Twelve", "Seventeen", "Twenty"], "answer": 0, "why": "Le collège is for 11 to 15." },
+            { "q": "What is true?", "x": "Ça fait trois mois que je n'ai pas couru.", "options": ["I've been running for three months.", "I haven't run for three months.", "I ran for three months."], "answer": 1, "why": "Ça fait ... que + negative perfect: not for a time." },
+            { "q": "Someone asks how long you've been in Besançon. You arrived in June. What do you say?", "options": ["Pendant juin.", "Il y a juin.", "Depuis juin."], "answer": 2, "why": "Depuis + a point in time." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The missing word",
+          "help": "One word or phrase in each gap.",
+          "items": [
+            { "q": "J'apprends l'italien ___ six mois.", "x": "depuis", "en": "I've been learning Italian for six months.", "why": "Still going on: depuis." },
+            { "q": "Ça fait un mois ___ Nina travaille au musée.", "x": "que", "en": "Nina has been working at the museum for a month.", "why": "Ça fait ... que." },
+            { "q": "Il a fait un stage ___ deux mois, en été.", "x": "pendant", "en": "He did a placement for two months, in the summer.", "why": "Finished: pendant." },
+            { "q": "Je l'ai vu ___ une semaine, au marché.", "x": "il y a", "en": "I saw him a week ago, at the market.", "why": "Ago: il y a." },
+            { "q": "___ quand est-ce que tu habites ici ?", "x": "Depuis", "alts": ["depuis"], "en": "Since when have you lived here?", "why": "Depuis quand ?" },
+            { "q": "Ma fille va à l'école ___ : elle a quatre ans.", "x": "maternelle", "en": "My daughter goes to nursery school: she's four.", "why": "L'école maternelle is for 3 to 6." },
+            { "q": "Après le collège, il est allé au ___ et il a eu son bac.", "x": "lycée", "en": "After secondary school he went to the lycée and got his bac.", "why": "The bac comes at the end of the lycée." },
+            { "q": "Je ne lui ai pas parlé ___ 2019.", "x": "depuis", "en": "I haven't spoken to him since 2019.", "why": "Negative perfect + depuis." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I've been learning French for a year.", "x": "J'apprends le français depuis un an.", "alts": ["Ça fait un an que j'apprends le français.", "Il y a un an que j'apprends le français."], "why": "Still going on: the present." },
+            { "en": "How long have you been working here? (vous)", "x": "Depuis combien de temps travaillez-vous ici ?", "alts": ["Depuis combien de temps est-ce que vous travaillez ici ?", "Vous travaillez ici depuis combien de temps ?", "Ça fait combien de temps que vous travaillez ici ?", "Depuis quand travaillez-vous ici ?", "Depuis quand est-ce que vous travaillez ici ?", "Vous travaillez ici depuis quand ?"], "why": "Depuis combien de temps + present." },
+            { "en": "She has been living in Besançon since June.", "x": "Elle habite à Besançon depuis juin.", "alts": ["Elle habite Besançon depuis juin.", "Elle vit à Besançon depuis juin."], "why": "Present + depuis." },
+            { "en": "I haven't seen him for ten years.", "x": "Je ne l'ai pas vu depuis dix ans.", "alts": ["Ça fait dix ans que je ne l'ai pas vu.", "Il y a dix ans que je ne l'ai pas vu."], "why": "Not for a time: negative perfect." },
+            { "en": "He did a placement for three months.", "x": "Il a fait un stage pendant trois mois.", "alts": ["Il a fait un stage de trois mois."], "why": "Finished: pendant." },
+            { "en": "She's a boarder at the lycée.", "x": "Elle est interne au lycée.", "why": "No article after être here, as with a job." },
+            { "en": "School starts again in September.", "x": "La rentrée est en septembre.", "alts": ["C'est la rentrée en septembre."], "why": "La rentrée = the start of the school year." },
+            { "en": "I've registered for a course. (a man speaking)", "x": "Je me suis inscrit à une formation.", "alts": ["Je me suis inscrit à un cours."], "why": "S'inscrire à, with être." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Say how long you've been doing three things: where you live, your job or studies, and learning French.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "depuis or ça fait ... que", "type": "regex", "pattern": "depuis|[çc]a fait .+ qu|il y a .+ qu", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "J'habite à Bristol depuis 2018. Je suis infirmière, et ça fait six ans que je travaille dans le même hôpital. J'apprends le français depuis un an, le mardi soir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-12-l2",
+      "title": "In two hours, from Monday, until Friday",
+      "canDo": "say when something starts, ends and how long it takes",
+      "intro": "En + a length is the time something takes; dans + a length is when it will happen. Then come from, until and between, avant de + infinitive, and the verbs for studies: suivre, réussir, obtenir, permettre, reprendre.",
+      "words": [
+        { "x": "un emploi", "en": "a job, employment" },
+        { "x": "un poste", "en": "a post, a position" },
+        { "x": "un contrat", "en": "a contract" },
+        { "x": "un employeur", "en": "an employer" },
+        { "x": "un employé / une employée", "en": "an employee" },
+        { "x": "un candidat / une candidate", "en": "a candidate" },
+        { "x": "un entretien", "en": "an interview" },
+        { "x": "l'expérience (f)", "en": "experience" },
+        { "x": "une compétence", "en": "a skill" },
+        { "x": "à temps partiel", "en": "part-time" },
+        { "x": "suivre", "en": "to follow, to take (a course)" },
+        { "x": "réussir", "en": "to succeed, to pass (an exam)" },
+        { "x": "obtenir", "en": "to get, obtain" },
+        { "x": "permettre", "en": "to allow" },
+        { "x": "terminer", "en": "to finish" },
+        { "x": "reprendre", "en": "to start again, take back" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "en and dans" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["J'ai fait le trajet en deux heures.", "I did the journey in two hours."],
+          ["Il a appris à réparer une montre en un an.", "He learnt to repair a watch in a year."],
+          ["Je pars dans deux heures.", "I'm leaving in two hours' time."],
+          ["La rentrée est dans trois semaines.", "School starts again in three weeks."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>En</i> is also for a year, a month or a season: <i>en 1973, en juin, en été</i>." },
+        { "t": "h", "text": "From, until, between" },
+        { "t": "list", "items": [
+          "<i>à partir de lundi, à partir du 1er septembre</i>: from Monday, from 1 September",
+          "<i>dès demain, dès 8 h</i>: from tomorrow, from 8 o'clock (as early as)",
+          "<i>jusqu'à vendredi, jusqu'au 15 août</i>: until Friday, until 15 August",
+          "<i>jusqu'à la gare</i>: as far as the station",
+          "<i>entre 9 h et 18 h</i>: between 9 a.m. and 6 p.m.",
+          "<i>du lundi au vendredi</i>: from Monday to Friday",
+          "<i>de 2022 à 2024</i>: from 2022 to 2024"
+        ] },
+        { "t": "h", "text": "Before and after" },
+        { "t": "p", "html": "<i>Avant de</i> + infinitive, when it's the same person: <i>Avant de partir, il a fermé la porte.</i> (Before leaving, he closed the door.) <i>Après</i> takes a noun: <i>après le dîner, après les vacances</i>." },
+        { "t": "h", "text": "Verbs for studies and work" },
+        { "t": "table", "head": ["Person", "suivre", "obtenir", "permettre", "reprendre"], "rows": [
+          ["je", "suis", "obtiens", "permets", "reprends"],
+          ["tu", "suis", "obtiens", "permets", "reprends"],
+          ["il, elle, on", "suit", "obtient", "permet", "reprend"],
+          ["nous", "suivons", "obtenons", "permettons", "reprenons"],
+          ["vous", "suivez", "obtenez", "permettez", "reprenez"],
+          ["ils, elles", "suivent", "obtiennent", "permettent", "reprennent"],
+          ["perfect", "j'ai suivi", "j'ai obtenu", "j'ai permis", "j'ai repris"]
+        ], "targetCols": [1, 2, 3, 4] },
+        { "t": "list", "items": [
+          "<i>suivre un cours, une formation</i>: to take a course, a training course (<i>je suis</i> is also I am)",
+          "<i>réussir un examen</i>: to pass an exam",
+          "<i>passer un examen</i>: to take an exam",
+          "<i>obtenir un diplôme</i>: to get a qualification",
+          "<i>permettre à quelqu'un de</i> + infinitive: to allow someone to",
+          "<i>reprendre le travail</i>: to go back to work",
+          "<i>terminer un stage</i>: to finish a placement",
+          "<i>signer un contrat</i>: to sign a contract"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Le magasin est ouvert le dimanche à partir du 2 septembre.", "en": "The shop is open on Sundays from 2 September." },
+          { "x": "Il a réussi son bac et il a obtenu une mention.", "en": "He passed his bac and got a distinction." },
+          { "x": "Mon contrat me permet de travailler à temps partiel.", "en": "My contract allows me to work part-time." },
+          { "x": "Je reprends le travail dans une semaine.", "en": "I go back to work in a week." },
+          { "x": "Avant de signer le contrat, lisez-le jusqu'au bout.", "en": "Before signing the contract, read it to the end." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'ai passé mon examen</i> means I took it. Passed: <i>J'ai réussi mon examen.</i><br><i>Je pars en deux heures</i> is wrong for in two hours' time: <i>Je pars dans deux heures.</i><br><i>Avant partir</i> is wrong: <i>Avant de partir.</i>" }
+      ],
+      "rules": [
+        "en deux heures: the time it takes. dans deux heures: from now.",
+        "à partir de lundi, dès 8 h, jusqu'au 15 août, entre 9 h et 18 h",
+        "avant de + infinitive; après + noun",
+        "réussir un examen = pass. passer un examen = take.",
+        "suivre: je suis, nous suivons. obtenir: j'obtiens, ils obtiennent"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "I'm leaving in two hours' time.", "options": ["Je pars en deux heures.", "Je pars pendant deux heures.", "Je pars dans deux heures."], "answer": 2, "why": "From now: dans." },
+            { "q": "Il a lu le livre ___ une soirée.", "options": ["en", "dans", "depuis"], "answer": 0, "why": "The time it took: en." },
+            { "q": "Le magasin est ouvert ___ 9 h et 19 h.", "options": ["de", "entre", "dès"], "answer": 1, "why": "Entre ... et." },
+            { "q": "Le stage dure jusqu'___ 30 juin.", "options": ["à le", "du", "au"], "answer": 2, "why": "Jusqu'à + le = jusqu'au." },
+            { "q": "When can Nina start?", "x": "Nina peut commencer à partir du 15 septembre.", "options": ["From 15 September", "Until 15 September", "Before 15 September"], "answer": 0, "why": "À partir de = from." },
+            { "q": "Has Théo passed?", "x": "Théo a passé son examen hier. Il aura les résultats lundi.", "options": ["Yes, he passed.", "He doesn't know yet.", "No, he failed."], "answer": 1, "why": "Passer un examen = to take an exam." },
+            { "q": "How long did the journey take?", "x": "Nous sommes arrivés à Morteau en une heure et demie.", "options": ["Half an hour", "We'll arrive in an hour and a half.", "An hour and a half"], "answer": 2, "why": "En + a length: the time it took." },
+            { "q": "You want to say you locked the door before leaving. What do you say?", "options": ["Avant de partir, j'ai fermé la porte à clé.", "Avant partir, j'ai fermé la porte à clé.", "Avant que partir, j'ai fermé la porte à clé."], "answer": 0, "why": "Avant de + infinitive." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Verb forms",
+          "help": "Write the verb in brackets in the right form.",
+          "items": [
+            { "q": "Je ___ un cours d'anglais le mardi. (suivre)", "x": "suis", "en": "I take an English class on Tuesdays.", "why": "Suivre: je suis." },
+            { "q": "Ils ___ une formation à Morteau. (suivre)", "x": "suivent", "en": "They're doing a training course in Morteau.", "why": "Ils suivent." },
+            { "q": "Elle a ___ son diplôme en juin. (obtenir)", "x": "obtenu", "en": "She got her qualification in June.", "why": "Obtenir, like tenir: obtenu." },
+            { "q": "Mes parents ne me ___ pas de sortir le soir. (permettre)", "x": "permettent", "en": "My parents don't allow me to go out in the evening.", "why": "Ils permettent, like mettre." },
+            { "q": "Nous ___ le travail lundi. (reprendre)", "x": "reprenons", "en": "We go back to work on Monday.", "why": "Nous reprenons, like prendre." },
+            { "q": "Tu as ___ ton examen ? Bravo ! (réussir)", "x": "réussi", "en": "You passed your exam? Well done!", "why": "Réussir: j'ai réussi." },
+            { "q": "Les élèves ___ leur stage à la fin du mois. (terminer)", "x": "terminent", "en": "The pupils finish their placement at the end of the month.", "why": "Ils terminent." },
+            { "q": "Elle ___ le contrat hier. (signer, perfect)", "x": "a signé", "en": "She signed the contract yesterday.", "why": "Signer takes avoir." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I passed my exam.", "x": "J'ai réussi mon examen.", "alts": ["J'ai réussi à mon examen."], "why": "Pass: réussir." },
+            { "en": "The train leaves in ten minutes.", "x": "Le train part dans dix minutes.", "why": "From now: dans." },
+            { "en": "He repaired the clock in two hours.", "x": "Il a réparé l'horloge en deux heures.", "why": "The time it took: en." },
+            { "en": "I'm working until Friday.", "x": "Je travaille jusqu'à vendredi.", "why": "Jusqu'à = until." },
+            { "en": "Before leaving, she phoned her mother.", "x": "Avant de partir, elle a téléphoné à sa mère.", "alts": ["Avant de partir elle a téléphoné à sa mère.", "Avant de partir, elle a appelé sa mère."], "why": "Avant de + infinitive." },
+            { "en": "After dinner, we went out.", "x": "Après le dîner, nous sommes sortis.", "alts": ["Après le dîner nous sommes sortis.", "Après le dîner, on est sortis.", "Après le dîner, on est sorti.", "Nous sommes sortis après le dîner."], "why": "Après + noun." },
+            { "en": "She's taking a course in Besançon.", "x": "Elle suit une formation à Besançon.", "alts": ["Elle suit un cours à Besançon."], "why": "Suivre un cours, une formation." },
+            { "en": "From tomorrow, I'm free.", "x": "Dès demain, je suis libre.", "alts": ["À partir de demain, je suis libre.", "Je suis libre dès demain.", "Je suis libre à partir de demain."], "why": "Dès or à partir de = from." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Say how long something took you to learn, and what you will do in a few weeks or from next month.",
+              "checks": [
+                { "label": "At least two sentences", "type": "minSentences", "n": 2 },
+                { "label": "en, dans, à partir de or dès", "type": "regex", "pattern": "\\ben (un|une|deux|trois|quatre|cinq|six|dix|\\d)|\\bdans (un|une|deux|trois|quatre|cinq|six|dix|\\d)|à partir d|\\bdès\\b", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "J'ai appris à conduire en six mois. Dans trois semaines, je pars en vacances en Italie. À partir du mois prochain, je suivrai un cours de cuisine le jeudi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-12-l3",
+      "title": "A simple CV, a job advert, asking for information",
+      "canDo": "read a job advert, write a simple CV and ask for information",
+      "intro": "A French CV and a job advert use fixed headings. To ask for information in writing, people use a few set phrases. Then come the words for good and bad qualities.",
+      "words": [
+        { "x": "un CV", "en": "a CV" },
+        { "x": "une lettre de motivation", "en": "a covering letter" },
+        { "x": "une candidature", "en": "an application" },
+        { "x": "un centre d'intérêt", "en": "an interest, a hobby" },
+        { "x": "une langue", "en": "a language" },
+        { "x": "bilingue", "en": "bilingual" },
+        { "x": "débutant / débutante", "en": "beginner" },
+        { "x": "le permis de conduire", "en": "the driving licence" },
+        { "x": "motivé / motivée", "en": "motivated, keen" },
+        { "x": "sérieux / sérieuse", "en": "serious, reliable" },
+        { "x": "dynamique", "en": "energetic" },
+        { "x": "ponctuel / ponctuelle", "en": "punctual" },
+        { "x": "patient / patiente", "en": "patient" },
+        { "x": "une qualité", "en": "a quality" },
+        { "x": "un défaut", "en": "a fault, a weakness" },
+        { "x": "expliquer", "en": "to explain" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "A CV" },
+        { "t": "p", "html": "At the top: <i>Nom, Prénom, Adresse, Téléphone, E-mail</i>. Then these headings, with the newest first in each:" },
+        { "t": "table", "head": ["Heading", "In English", "Example"], "rows": [
+          ["Formation", "Education and training", "2022 à 2025 : licence d'anglais, université de Leeds"],
+          ["Expérience professionnelle", "Work experience", "depuis octobre 2025 : assistante d'anglais, lycée, Besançon"],
+          ["Langues", "Languages", "anglais : langue maternelle ; français : courant"],
+          ["Centres d'intérêt", "Interests", "la course à pied, la photo"],
+          ["Permis de conduire", "Driving licence", "permis B"]
+        ], "targetCols": [0, 2] },
+        { "t": "h", "text": "A job advert" },
+        { "t": "list", "items": [
+          "<i>Recherche vendeur / vendeuse (H/F)</i>: Wanted: shop assistant (man or woman)",
+          "<i>à temps partiel, à temps plein</i>: part-time, full-time",
+          "<i>expérience souhaitée</i>: experience preferred",
+          "<i>débutant accepté</i>: no experience needed",
+          "<i>poste à pourvoir dès le 1er septembre</i>: the job starts on 1 September",
+          "<i>envoyer CV et lettre de motivation à ...</i>: send your CV and covering letter to ..."
+        ] },
+        { "t": "h", "text": "Asking for information" },
+        { "t": "list", "items": [
+          "<i>Madame, Monsieur,</i>: Dear Sir or Madam,",
+          "<i>Je vous écris pour avoir des renseignements sur ...</i>: I'm writing to ask for information about ...",
+          "<i>Pourriez-vous me dire ... ?</i>: Could you tell me ...?",
+          "<i>J'aimerais savoir si ...</i>: I'd like to know whether ...",
+          "<i>Je voudrais savoir quand ...</i>: I'd like to know when ...",
+          "<i>Je vous remercie par avance.</i>: Thank you in advance.",
+          "<i>Cordialement. Bien cordialement.</i>: Kind regards. Best regards."
+        ] },
+        { "t": "p", "html": "<i>Savoir si</i> means know whether: <i>J'aimerais savoir si le poste est encore libre.</i> <i>Expliquer</i> takes the thing, then <i>à</i> + the person: <i>Il a expliqué le travail à Nina.</i> <i>Pouvez-vous m'expliquer le contrat ?</i>" },
+        { "t": "ex", "items": [
+          { "x": "Je suis sérieuse, patiente et très motivée.", "en": "I'm reliable, patient and very keen." },
+          { "x": "Mon plus grand défaut ? Je ne suis pas toujours ponctuel.", "en": "My biggest weakness? I'm not always punctual." },
+          { "x": "Il est bilingue : sa mère est anglaise.", "en": "He's bilingual: his mother is English." },
+          { "x": "J'ai envoyé ma candidature lundi, avec mon CV.", "en": "I sent my application on Monday, with my CV." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>J'aimerais savoir que le poste est libre</i> is wrong: <i>J'aimerais savoir si le poste est libre.</i><br><i>Je suis excitée par ce poste</i> is English-shaped: <i>Ce poste m'intéresse beaucoup.</i><br><i>Expliquer moi</i> is wrong: <i>Expliquez-moi.</i>" }
+      ],
+      "rules": [
+        "CV: Formation, Expérience professionnelle, Langues, Centres d'intérêt",
+        "Je vous écris pour avoir des renseignements sur ...",
+        "J'aimerais savoir si ... (whether)",
+        "Je vous remercie par avance. Cordialement."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Who can apply?", "x": "Recherche serveur / serveuse (H/F).", "options": ["Only women", "A man or a woman", "Only men"], "answer": 1, "why": "H/F = homme or femme." },
+            { "q": "What is true?", "x": "Poste à temps partiel, expérience souhaitée.", "options": ["Part-time; experience would be good.", "Full-time; no experience needed.", "Part-time; you must have experience."], "answer": 0, "why": "Souhaitée = wanted, preferred." },
+            { "q": "What does she want to know?", "x": "J'aimerais savoir si le poste est encore libre.", "options": ["When the job starts", "How much the job pays", "Whether the job is still free"], "answer": 2, "why": "Savoir si = to know whether." },
+            { "q": "J'aimerais savoir ___ les cours commencent en septembre.", "options": ["que", "si", "quoi"], "answer": 1, "why": "Whether: si." },
+            { "q": "You're ending a letter to a company. What do you write?", "options": ["Grosses bises,", "À plus,", "Cordialement,"], "answer": 2, "why": "Cordialement in a formal letter." },
+            { "q": "A colleague is never late. He is ___.", "options": ["ponctuel", "patient", "dynamique"], "answer": 0, "why": "Ponctuel = punctual." },
+            { "q": "You want the employer to explain the job to you. What do you say?", "options": ["Expliquer moi le travail, s'il vous plaît.", "Expliquez-moi le travail, s'il vous plaît.", "Expliquez le travail pour moi, s'il vous plaît."], "answer": 1, "why": "Expliquez-moi: the command, with moi after it." },
+            { "q": "What does the advert say about experience?", "x": "Vendeur (H/F), débutant accepté.", "options": ["You don't need any.", "You need a lot.", "You need a year."], "answer": 0, "why": "Débutant accepté = beginners welcome." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "I'm writing to ask for information about your courses.", "x": "Je vous écris pour avoir des renseignements sur vos cours.", "alts": ["Je vous écris pour avoir des informations sur vos cours.", "Je vous écris pour demander des renseignements sur vos cours."], "why": "Avoir des renseignements sur." },
+            { "en": "Could you tell me the price? (vous)", "x": "Pourriez-vous me dire le prix ?", "alts": ["Vous pourriez me dire le prix ?", "Est-ce que vous pourriez me dire le prix ?"], "why": "Pourriez-vous me dire ... ?" },
+            { "en": "I would like to know whether the job is part-time.", "x": "J'aimerais savoir si le poste est à temps partiel.", "alts": ["Je voudrais savoir si le poste est à temps partiel."], "why": "Savoir si = know whether." },
+            { "en": "English: mother tongue.", "x": "Anglais : langue maternelle.", "why": "Langue maternelle = mother tongue." },
+            { "en": "Thank you in advance.", "x": "Je vous remercie par avance.", "alts": ["Je vous remercie d'avance.", "Merci d'avance.", "Merci par avance."], "why": "The usual end of a request." },
+            { "en": "I'm reliable and punctual. (a woman speaking)", "x": "Je suis sérieuse et ponctuelle.", "why": "Feminine: sérieuse, ponctuelle." },
+            { "en": "This job interests me a lot.", "x": "Ce poste m'intéresse beaucoup.", "alts": ["Ce travail m'intéresse beaucoup.", "Cet emploi m'intéresse beaucoup."], "why": "Intéresser: ça m'intéresse." },
+            { "en": "Can you explain the contract to me? (vous)", "x": "Pouvez-vous m'expliquer le contrat ?", "alts": ["Vous pouvez m'expliquer le contrat ?", "Est-ce que vous pouvez m'expliquer le contrat ?", "Pourriez-vous m'expliquer le contrat ?", "Vous pourriez m'expliquer le contrat ?"], "why": "Expliquer quelque chose à quelqu'un: me before the infinitive." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "Formation", "en": "Education and training" },
+            { "x": "Expérience professionnelle", "en": "Work experience" },
+            { "x": "Centres d'intérêt", "en": "Interests" },
+            { "x": "Permis de conduire", "en": "Driving licence" },
+            { "x": "langue maternelle", "en": "mother tongue" },
+            { "x": "à temps partiel", "en": "part-time" },
+            { "x": "une lettre de motivation", "en": "a covering letter" },
+            { "x": "une candidature", "en": "an application" }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "One word or phrase in each gap. Verbs in brackets: write the past tense that fits.",
+          "items": [
+            { "q": "J'habite à Besançon ___ trois ans.", "x": "depuis", "en": "I've lived in Besançon for three years.", "why": "Still going on: depuis." },
+            { "q": "Il a travaillé à Morteau ___ deux ans, puis il est parti.", "x": "pendant", "en": "He worked in Morteau for two years, then he left.", "why": "Finished: pendant." },
+            { "q": "Elle est arrivée ___ une semaine.", "x": "il y a", "en": "She arrived a week ago.", "why": "Ago: il y a." },
+            { "q": "J'aime beaucoup ___ langues.", "x": "les", "en": "I love languages.", "why": "Things in general take le, la, les." },
+            { "q": "Je déteste ___ sport à la télé.", "x": "le", "en": "I hate sport on TV.", "why": "Things in general take le, la, les." },
+            { "q": "Mon frère est ___. (a nurse)", "x": "infirmier", "en": "My brother is a nurse.", "why": "No article for a job after être." },
+            { "q": "Tu vas à la piscine ce soir ? Oui, j'___ vais à sept heures.", "x": "y", "en": "Are you going to the pool tonight? Yes, I'm going at seven.", "why": "Y for the place." },
+            { "q": "Tu as des timbres ? Oui, j'___ ai trois.", "x": "en", "en": "Have you got any stamps? Yes, I've got three.", "why": "En with a number." },
+            { "q": "Quand j'étais petit, j'___ à l'école à pied. (aller)", "x": "allais", "en": "When I was little, I used to walk to school.", "why": "Habit in the past: the imperfect." },
+            { "q": "Un jour, il ___ dans l'escalier. (tomber)", "x": "est tombé", "en": "One day he fell on the stairs.", "why": "One event: the perfect, with être." },
+            { "q": "Hier, il ___ beau, alors nous sommes sortis. (faire)", "x": "faisait", "en": "Yesterday the weather was fine, so we went out.", "why": "Weather in the background: the imperfect." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write the main part of your own CV in French: Formation, Expérience professionnelle and Langues, with dates.",
+              "checks": [
+                { "label": "Formation", "type": "regex", "pattern": "formation", "flags": "i" },
+                { "label": "Expérience professionnelle", "type": "regex", "pattern": "exp[ée]rience", "flags": "i" },
+                { "label": "Langues", "type": "regex", "pattern": "langues?", "flags": "i" },
+                { "label": "Dates", "type": "regex", "pattern": "\\d{4}", "flags": "" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Formation : 2019 à 2022 : licence d'histoire, université de York. Expérience professionnelle : depuis 2023 : employée dans une banque, Londres. Langues : anglais : langue maternelle ; français : niveau A2."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-12-story",
+      "title": "La condition",
+      "band": "A2",
+      "recap": "In the tin under Nina's floor were a stopped LIP watch, a strike leaflet and a photo of Rachid and Lucien at Palente in 1973. Walking by the Doubs, Lucien told Nina about that summer: his father fell ill, he worked at the factory by day and in the shop at night, and after the 14th of August he stopped going to the meetings. That evening Rachid came to the shop with his watch and said one word to him. Théo wants to board at the watchmaking school at Morteau; Claire says no.",
+      "cast": [
+        ["Théo", "Claire's son, 15, wants to be a watchmaker"],
+        ["Claire", "Théo's mother"],
+        ["Nina", "from Leeds, a guide at the musée du Temps this summer"],
+        ["Samia", "Nina's flatmate, a nurse"],
+        ["Leïla", "Samia's grandmother, 84, now in a care home"],
+        ["Monsieur Vuillemin", "the watchmaking teacher at Morteau"]
+      ],
+      "paras": [
+        [
+          { "x": "Début août. Ça fait deux ans que Théo veut être horloger.", "en": "Early August. Théo has wanted to be a watchmaker for two years." },
+          { "x": "Il a écrit lui-même à l'école d'horlogerie de Morteau, avec un CV de quatre lignes et une lettre.", "en": "He wrote to the watchmaking school at Morteau himself, with a four-line CV and a letter." },
+          { "x": "Nina a corrigé la lettre trois fois.", "en": "Nina corrected the letter three times." },
+          { "x": "Une semaine après, la réponse de Monsieur Vuillemin, le professeur, est arrivée.", "en": "A week later the answer from Monsieur Vuillemin, the teacher, arrived." },
+          { "x": "Il reste une place à l'internat. Théo doit venir à un entretien le 20 août, avec une montre ou une horloge qu'il a réparée lui-même.", "en": "There is still a place at the boarding house. Théo must come for an interview on the 20th of August, with a watch or a clock he has repaired himself." },
+          { "x": "Interne dès la rentrée !", "en": "A boarder from the start of term!", "s": "Théo" }
+        ],
+        [
+          { "x": "Claire a lu la lettre deux fois.", "en": "Claire read the letter twice." },
+          { "x": "C'est non, Théo. Tu as quinze ans.", "en": "It's no, Théo. You're fifteen.", "s": "Claire" },
+          { "x": "Maman, s'il te plaît. Viens à l'entretien. Seulement à l'entretien.", "en": "Mum, please. Come to the interview. Just to the interview.", "s": "Théo" },
+          { "x": "D'accord, je viens. Mais pour voir.", "en": "All right, I'll come. But just to see.", "s": "Claire" }
+        ],
+        [
+          { "x": "Nina, elle, a un autre problème : son contrat au musée se termine le 31 août.", "en": "Nina has another problem: her contract at the museum ends on the 31st of August." },
+          { "x": "Au marché, elle a vu une annonce : une école de langues cherche un professeur d'anglais pour des cours du soir, à partir du 15 septembre.", "en": "At the market she saw an advert: a language school is looking for an English teacher for evening classes, from the 15th of September." },
+          { "x": "Le soir même, elle a écrit son premier CV en français.", "en": "That same evening she wrote her first CV in French." },
+          { "x": "Formation, expérience, langues... Trois heures pour une page !", "en": "Education, experience, languages... Three hours for one page!", "s": "Nina" }
+        ],
+        [
+          { "x": "Théo, lui, sait déjà quelle montre il va apporter.", "en": "Théo already knows which watch he's going to bring." },
+          { "x": "Samedi, il est allé avec Samia à la maison de retraite.", "en": "On Saturday he went to the care home with Samia." },
+          { "x": "Leïla était dans le jardin, sous un arbre.", "en": "Leïla was in the garden, under a tree." },
+          { "x": "Madame Haddad, est-ce que je pourrais réparer la montre de Rachid ?", "en": "Madame Haddad, could I repair Rachid's watch?", "s": "Théo" },
+          { "x": "Je voudrais la montrer à Morteau. Je ferai très attention, promis.", "en": "I'd like to show it at Morteau. I'll be very careful, I promise.", "s": "Théo" },
+          { "x": "Leïla l'a regardé longtemps. Elle n'a rien dit.", "en": "Leïla looked at him for a long time. She said nothing." },
+          { "x": "Grand-mère ?", "en": "Grandma?", "s": "Samia" },
+          { "x": "Oui, Théo. Tu peux la réparer. À une condition.", "en": "Yes, Théo. You can repair it. On one condition.", "s": "Leïla" },
+          { "x": "Quelle condition ?", "en": "What condition?", "s": "Théo" },
+          { "x": "Lucien ne doit pas la toucher.", "en": "Lucien must not touch it.", "s": "Leïla" }
+        ]
+      ],
+      "gloss": [
+        { "x": "début août", "en": "early August" },
+        { "x": "l'horlogerie (f)", "en": "watchmaking" },
+        { "x": "une ligne", "en": "a line" },
+        { "x": "un jardin", "en": "a garden" },
+        { "x": "lui-même", "en": "himself" },
+        { "x": "corriger", "en": "to correct" },
+        { "x": "il reste une place", "en": "there is one place left" },
+        { "x": "réparer", "en": "to repair" },
+        { "x": "se terminer", "en": "to end" },
+        { "x": "une annonce", "en": "an advert" },
+        { "x": "le soir même", "en": "that same evening" },
+        { "x": "un arbre", "en": "a tree" },
+        { "x": "faire attention", "en": "to be careful" },
+        { "x": "promis", "en": "I promise" },
+        { "x": "à une condition", "en": "on one condition" }
+      ],
+      "questions": [
+        { "q": "How long has Théo wanted to be a watchmaker?", "options": ["For two months", "For two years", "Since he was ten"], "answer": 1 },
+        { "q": "How many times did Nina correct his letter?", "options": ["Three times", "Once", "Twice"], "answer": 0 },
+        { "q": "What must Théo bring to the interview?", "options": ["His mother's signature", "His brevet", "A watch or a clock he has repaired himself"], "answer": 2 },
+        { "q": "Why is Claire coming to the interview?", "options": ["To sign the form", "Just to see", "To meet Monsieur Vuillemin's wife"], "answer": 1 },
+        { "q": "What is Nina's problem?", "options": ["Her museum contract ends on the 31st of August.", "She has no CV.", "She has to leave the flat."], "answer": 0 },
+        { "q": "Where was Leïla when Théo came?", "options": ["In her room", "In the garden", "At the shop"], "answer": 1 },
+        { "q": "What is Leïla's condition?", "options": ["Samia must help Théo.", "Théo must give the watch back in September.", "Lucien must not touch the watch."], "answer": 2 }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-12-t1",
+      "title": "Petites annonces : emplois",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "1. Apprenti horloger (H/F), Morteau", "en": "1. Apprentice watchmaker (man or woman), Morteau" },
+          { "x": "Vous avez terminé le collège et vous aimez le travail précis ? Contrat d'apprentissage de deux ans, à partir de septembre.", "en": "You have finished secondary school and you like precise work? Two-year apprenticeship contract, from September." }
+        ],
+        [
+          { "x": "2. Guide pour l'été (H/F), Besançon", "en": "2. Summer guide (man or woman), Besançon" },
+          { "x": "Visites de la ville en anglais et en espagnol. Juillet et août, du mardi au dimanche. Anglais et espagnol courants obligatoires.", "en": "Tours of the town in English and Spanish. July and August, Tuesday to Sunday. Fluent English and Spanish required." }
+        ],
+        [
+          { "x": "3. Professeur d'anglais (H/F), cours du soir pour adultes", "en": "3. English teacher (man or woman), evening classes for adults" },
+          { "x": "Lundi et jeudi, entre 18 h et 20 h, à partir du 15 septembre. Anglais langue maternelle. Expérience souhaitée.", "en": "Mondays and Thursdays, between 6 and 8 p.m., from 15 September. English mother tongue. Experience preferred." }
+        ],
+        [
+          { "x": "4. Vendeur / vendeuse à temps partiel (H/F), boulangerie, quartier Battant", "en": "4. Part-time shop assistant (man or woman), baker's, Battant quarter" },
+          { "x": "Le samedi et le dimanche, dès 6 h 30. Débutant accepté. Sérieux et ponctuel.", "en": "Saturdays and Sundays, from 6.30 a.m. Beginners welcome. Reliable and punctual." }
+        ],
+        [
+          { "x": "5. Infirmier / infirmière de nuit (H/F), clinique", "en": "5. Night nurse (man or woman), clinic" },
+          { "x": "Contrat d'un an. Poste à pourvoir dès le 1er octobre. Envoyer CV et lettre de motivation.", "en": "One-year contract. Job starts on 1 October. Send CV and covering letter." }
+        ],
+        [
+          { "x": "6. Famille cherche baby-sitter (H/F)", "en": "6. Family looking for a babysitter (man or woman)" },
+          { "x": "Le mercredi, de 13 h à 18 h, pour deux enfants de 6 et 9 ans. Permis de conduire souhaité.", "en": "Wednesdays, from 1 to 6 p.m., for two children aged 6 and 9. Driving licence preferred." }
+        ]
+      ],
+      "gloss": [
+        { "x": "une petite annonce", "en": "a small ad" },
+        { "x": "l'espagnol (m)", "en": "Spanish" },
+        { "x": "précis", "en": "precise" },
+        { "x": "une visite", "en": "a tour, a visit" },
+        { "x": "obligatoire", "en": "required" },
+        { "x": "souhaité, souhaitée", "en": "preferred, wanted" },
+        { "x": "une boulangerie", "en": "a baker's" },
+        { "x": "une clinique", "en": "a private hospital, a clinic" },
+        { "x": "poste à pourvoir", "en": "job to be filled" },
+        { "x": "un / une baby-sitter", "en": "a babysitter" }
+      ],
+      "questions": [
+        { "q": "Hugo is 15. He has just left secondary school and wants to learn a trade with his hands. Which advert is for him?", "options": ["Advert 4", "Advert 1", "Advert 6"], "answer": 1 },
+        { "q": "Chloé speaks English and Spanish fluently and is free in July and August. Which advert?", "options": ["Advert 2", "Advert 3", "Advert 5"], "answer": 0 },
+        { "q": "Martin is English and has taught before. He works in the day and is free in the evenings. Which advert?", "options": ["Advert 1", "Advert 5", "Advert 3"], "answer": 2 },
+        { "q": "Sarah is a student, free only at weekends, and she has never worked in a shop. Which advert?", "options": ["Advert 4", "Advert 2", "Advert 6"], "answer": 0 },
+        { "q": "Paul is a nurse and prefers to work at night. Which advert?", "options": ["Advert 3", "Advert 5", "Advert 4"], "answer": 1 },
+        { "q": "Emma has a car and is free on Wednesday afternoons. Which advert?", "options": ["Advert 2", "Advert 1", "Advert 6"], "answer": 2 },
+        { "q": "From when is the night nurse's job? Answer in French.", "accept": ["dès le 1er octobre", "le 1er octobre", "à partir du 1er octobre", "Dès le 1er octobre.", "du 1er octobre", "le premier octobre", "dès le premier octobre"] }
+      ]
+    },
+    {
+      "id": "a2-12-t2",
+      "title": "Lettre de l'école d'horlogerie",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Morteau, le 10 août", "en": "Morteau, 10 August" },
+          { "x": "Objet : votre candidature", "en": "Subject: your application" }
+        ],
+        [
+          { "x": "Cher Théo,", "en": "Dear Théo," },
+          { "x": "Merci pour votre lettre et votre CV.", "en": "Thank you for your letter and your CV." },
+          { "x": "Vous avez de la chance : il reste une place à l'internat pour la rentrée.", "en": "You're lucky: there is one place left at the boarding house for the start of the school year." }
+        ],
+        [
+          { "x": "Je vous propose un entretien le jeudi 20 août à 14 h, dans mon atelier.", "en": "I suggest an interview on Thursday 20 August at 2 p.m., in my workshop." },
+          { "x": "L'entretien durera environ une heure.", "en": "The interview will last about an hour." },
+          { "x": "Apportez une montre ou une horloge que vous avez réparée vous-même. Vous l'ouvrirez devant moi.", "en": "Bring a watch or a clock that you have repaired yourself. You will open it in front of me." }
+        ],
+        [
+          { "x": "Vous avez quinze ans : votre mère doit signer le dossier d'inscription.", "en": "You are fifteen: your mother must sign the registration form." },
+          { "x": "Veuillez l'apporter le jour de l'entretien. Votre mère est aussi la bienvenue, évidemment.", "en": "Please bring it on the day of the interview. Your mother is of course welcome too." }
+        ],
+        [
+          { "x": "Avant de venir, merci de me confirmer votre présence par téléphone ou par mail.", "en": "Before you come, please confirm by phone or email that you will be there." },
+          { "x": "À dans dix jours, donc.", "en": "See you in ten days, then." },
+          { "x": "Bien cordialement,", "en": "Best regards," },
+          { "x": "Michel Vuillemin, professeur d'horlogerie", "en": "Michel Vuillemin, watchmaking teacher" }
+        ]
+      ],
+      "gloss": [
+        { "x": "l'horlogerie (f)", "en": "watchmaking" },
+        { "x": "avoir de la chance", "en": "to be lucky" },
+        { "x": "proposer", "en": "to suggest, offer" },
+        { "x": "un atelier", "en": "a workshop" },
+        { "x": "durer", "en": "to last" },
+        { "x": "un dossier", "en": "a file, a form" },
+        { "x": "être le bienvenu, la bienvenue", "en": "to be welcome" },
+        { "x": "merci de", "en": "please" },
+        { "x": "confirmer", "en": "to confirm" },
+        { "x": "votre présence", "en": "that you will be there" }
+      ],
+      "questions": [
+        { "q": "When is the interview?", "options": ["Thursday 20 August at 2 p.m.", "Thursday 9 August at 2 p.m.", "Saturday 20 August at 4 p.m."], "answer": 0 },
+        { "q": "Where will it be?", "options": ["At the station", "In the teacher's workshop", "At the boarding house"], "answer": 1 },
+        { "q": "How long will it last?", "options": ["Ten minutes", "All day", "About an hour"], "answer": 2 },
+        { "q": "What will Théo have to do with the watch or clock?", "options": ["Open it in front of the teacher", "Leave it at the school", "Sell it"], "answer": 0 },
+        { "q": "Who must sign the registration form?", "options": ["Théo", "Monsieur Vuillemin", "Théo's mother"], "answer": 2 },
+        { "q": "What must Théo do before he comes?", "options": ["Send another CV", "Say by phone or email that he will come", "Visit the boarding house"], "answer": 1 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-12-h1",
+      "title": "Un message de Morteau",
+      "band": "A2",
+      "kind": "message",
+      "speakersNote": "A message from the office of the watchmaking school at Morteau, left on Théo's phone.",
+      "paras": [
+        [
+          { "x": "Bonjour, ici le secrétariat de l'école d'horlogerie de Morteau. C'est un message pour Théo Marchand.", "en": "Hello, this is the office of the watchmaking school at Morteau. This is a message for Théo Marchand." },
+          { "x": "Votre entretien avec Monsieur Vuillemin est bien le jeudi 20 août, à 14 h, donc à deux heures de l'après-midi.", "en": "Your interview with Monsieur Vuillemin is indeed on Thursday 20 August, at 14.00, so at two in the afternoon." },
+          { "x": "Attention, ce n'est pas au rez-de-chaussée : son atelier est en salle 8, au premier étage.", "en": "Careful, it isn't on the ground floor: his workshop is in room 8, on the first floor." }
+        ],
+        [
+          { "x": "Pour venir de Besançon, prenez le train de 11 h 50 à la gare Viotte.", "en": "To come from Besançon, take the 11.50 train from the gare Viotte." },
+          { "x": "Monsieur Vuillemin viendra vous chercher à la gare de Morteau.", "en": "Monsieur Vuillemin will come and pick you up at Morteau station." },
+          { "x": "N'oubliez pas : apportez votre montre, et le dossier avec la signature de votre mère.", "en": "Don't forget: bring your watch, and the form with your mother's signature." }
+        ],
+        [
+          { "x": "Si vous avez un problème ou si vous êtes en retard, appelez-nous au 03 53 01 47 28, entre neuf heures et dix-sept heures.", "en": "If you have a problem or if you're late, call us on 03 53 01 47 28, between nine and five." },
+          { "x": "Le secrétariat est fermé le samedi et le dimanche.", "en": "The office is closed on Saturdays and Sundays." },
+          { "x": "Alors, à jeudi 20, dans dix jours ! Bonne journée.", "en": "So, see you on Thursday the 20th, in ten days! Have a good day." }
+        ]
+      ],
+      "gloss": [
+        { "x": "le secrétariat", "en": "the (school) office" },
+        { "x": "bien", "en": "here: indeed, as planned" },
+        { "x": "le rez-de-chaussée", "en": "the ground floor" },
+        { "x": "une salle", "en": "a room (in a school)" },
+        { "x": "venir chercher quelqu'un", "en": "to come and pick someone up" },
+        { "x": "une signature", "en": "a signature" }
+      ],
+      "questions": [
+        { "q": "When is the interview?", "options": ["Thursday 20 August at 2 p.m.", "Thursday 20 August at noon", "Friday 20 August at 2 p.m."], "answer": 0 },
+        { "q": "Where is Monsieur Vuillemin's workshop?", "options": ["On the ground floor", "In room 8, on the first floor", "Next to the station"], "answer": 1 },
+        { "q": "Which train should Théo take?", "options": ["The 14.00", "The 11.15", "The 11.50"], "answer": 2 },
+        { "q": "Who will meet Théo at Morteau station?", "options": ["Monsieur Vuillemin", "Someone from the office", "Nobody: he walks"], "answer": 0 },
+        { "q": "What must Théo bring?", "options": ["His CV and a photo", "His watch and the signed form", "His mother and his brevet"], "answer": 1 },
+        { "q": "When can Théo phone the office?", "options": ["Any day, all day", "At weekends only", "On weekdays, between 9 and 5"], "answer": 2 },
+        { "q": "What is the number of the room? Answer in French.", "accept": ["huit", "8", "la salle 8", "salle 8", "en salle 8", "la salle huit", "salle huit"] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-12-d1",
+      "title": "Studies and work",
+      "lines": [
+        { "x": "Ça fait deux ans que j'apprends le français.", "en": "I've been learning French for two years." },
+        { "x": "Elle habite à Besançon depuis le mois de mai.", "en": "She has lived in Besançon since May." },
+        { "x": "J'ai fait le trajet en deux heures.", "en": "I did the journey in two hours." },
+        { "x": "Le train part dans dix minutes.", "en": "The train leaves in ten minutes." },
+        { "x": "Le musée est ouvert jusqu'au 31 août.", "en": "The museum is open until 31 August." },
+        { "x": "Les cours commencent à partir du 15 septembre.", "en": "Classes start from 15 September." },
+        { "x": "Avant de partir, il a fermé la boutique.", "en": "Before leaving, he closed the shop." },
+        { "x": "J'ai réussi mon examen en juin.", "en": "I passed my exam in June." },
+        { "x": "Il a obtenu son diplôme l'année dernière.", "en": "He got his qualification last year." },
+        { "x": "Depuis combien de temps est-ce que tu travailles ici ?", "en": "How long have you been working here?" }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-12-tr1",
+      "title": "Théo's letter",
+      "intro": "Théo writes to Monsieur Vuillemin. He says vous.",
+      "lines": [
+        { "en": "My name is Théo Marchand and I am fifteen.", "x": "Je m'appelle Théo Marchand et j'ai quinze ans.", "alts": ["Je m'appelle Théo Marchand, et j'ai quinze ans.", "Je m'appelle Théo Marchand. J'ai quinze ans."] },
+        { "en": "I've been repairing clocks with a watchmaker for a year.", "x": "Je répare des horloges avec un horloger depuis un an.", "alts": ["Ça fait un an que je répare des horloges avec un horloger.", "Il y a un an que je répare des horloges avec un horloger.", "Depuis un an, je répare des horloges avec un horloger."] },
+        { "en": "I passed my brevet in July with a distinction.", "x": "J'ai réussi mon brevet en juillet avec une mention.", "alts": ["J'ai eu mon brevet en juillet avec une mention.", "En juillet, j'ai réussi mon brevet avec une mention.", "En juillet, j'ai eu mon brevet avec une mention."] },
+        { "en": "I would like to learn to repair watches.", "x": "J'aimerais apprendre à réparer des montres.", "alts": ["Je voudrais apprendre à réparer des montres.", "J'aimerais apprendre à réparer les montres.", "Je voudrais apprendre à réparer les montres."] },
+        { "en": "I am free from 15 August until the start of the school year.", "x": "Je suis libre à partir du 15 août jusqu'à la rentrée.", "alts": ["Je suis libre du 15 août à la rentrée.", "Je suis libre dès le 15 août jusqu'à la rentrée.", "À partir du 15 août, je suis libre jusqu'à la rentrée."] },
+        { "en": "Thank you in advance.", "x": "Je vous remercie par avance.", "alts": ["Je vous remercie d'avance.", "Merci d'avance.", "Merci par avance."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-12-b1",
+      "title": "My studies",
+      "sents": [
+        { "x": "J'étudie l'histoire à la fac de Lyon depuis deux ans.", "en": "I've been studying history at university in Lyon for two years." },
+        { "x": "J'ai obtenu mon bac en 2024.", "en": "I got my bac in 2024." },
+        { "x": "Cet été, j'ai fait un stage de deux mois dans un musée.", "en": "This summer I did a two-month placement in a museum." },
+        { "x": "J'ai appris à faire des visites en anglais en trois semaines !", "en": "I learnt to give tours in English in three weeks!" },
+        { "x": "Mes cours reprennent dans dix jours.", "en": "My classes start again in ten days." },
+        { "x": "À partir de l'année prochaine, je suivrai une formation de guide.", "en": "From next year I'll take a training course to be a guide." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-12-s1",
+      "title": "At the language school",
+      "brief": "You want to take evening Italian classes. You're at the reception of a language school. Say vous. Ask about the classes, say how long you've been learning, ask the times, the dates, and how to register.",
+      "turns": [
+        {
+          "npc": "Bonjour, École de langues du Centre. Je peux vous aider ?",
+          "npcEn": "Hello, Centre Language School. Can I help you?",
+          "intent": "Say hello, and say you'd like information about the evening Italian classes.",
+          "accept": ["Bonjour, j'aimerais avoir des renseignements sur les cours d'italien du soir.", "Bonjour madame, je voudrais des renseignements sur vos cours d'italien le soir.", "Bonjour. Je voudrais savoir quand sont les cours d'italien du soir."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])italien(?![\\p{L}\\d])", "flags": "iu", "label": "say Italian" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])soir(?![\\p{L}\\d])", "flags": "iu", "label": "say evening classes" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bien sûr. Vous avez déjà fait de l'italien ?",
+          "npcEn": "Of course. Have you done any Italian before?",
+          "intent": "Say you've been learning Italian on your own for six months.",
+          "accept": ["Oui, j'apprends l'italien tout seul depuis six mois.", "Oui, ça fait six mois que j'apprends l'italien toute seule.", "J'apprends l'italien seul depuis six mois."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:depuis|fait[^\\p{L}\\d]+six[^\\p{L}\\d]+mois|y[^\\p{L}\\d]+a[^\\p{L}\\d]+six[^\\p{L}\\d]+mois)(?![\\p{L}\\d])", "flags": "iu", "label": "say how long: depuis or ça fait ... que" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:six|6)[^\\p{L}\\d]+mois(?![\\p{L}\\d])", "flags": "iu", "label": "six months" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:apprends|[ée]tudie|fais)(?![\\p{L}\\d])", "flags": "iu", "label": "the present: j'apprends" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Alors, le niveau 2 est pour vous. Les cours sont le mardi et le jeudi soir.",
+          "npcEn": "Then level 2 is for you. The classes are on Tuesday and Thursday evenings.",
+          "intent": "Ask at what time.",
+          "accept": ["À quelle heure, s'il vous plaît ?", "Les cours sont à quelle heure ?", "Ils commencent à quelle heure ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])heures?(?![\\p{L}\\d])", "flags": "iu", "label": "ask the time: quelle heure" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "De 18 h 30 à 20 h.",
+          "npcEn": "From 6.30 to 8 p.m.",
+          "intent": "Ask from when until when the course runs.",
+          "accept": ["Et le cours commence quand, et il finit quand ?", "De quand à quand, s'il vous plaît ?", "C'est à partir de quand, et jusqu'à quand ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:quand|partir|jusqu|date)(?![\\p{L}\\d])", "flags": "iu", "label": "ask when: quand, à partir de, jusqu'à" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "À partir du 15 septembre, jusqu'au 15 décembre. C'est 240 euros pour les trois mois.",
+          "npcEn": "From 15 September until 15 December. It's 240 euros for the three months.",
+          "intent": "Ask how you can register.",
+          "accept": ["Comment est-ce que je peux m'inscrire ?", "Comment est-ce qu'on s'inscrit, s'il vous plaît ?", "Je peux m'inscrire comment ?"],
+          "require": [
+            { "type": "regex", "pattern": "inscri", "flags": "iu", "label": "register: s'inscrire" },
+            { "type": "question", "label": "a question" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Vous pouvez vous inscrire ici, maintenant, ou en ligne avant le 10 septembre.",
+          "npcEn": "You can register here, now, or online before 10 September.",
+          "intent": "Say you'll register online, thank her and say goodbye.",
+          "accept": ["Je vais m'inscrire en ligne. Merci beaucoup, au revoir !", "Je m'inscris en ligne ce soir. Merci, madame. Bonne journée !", "D'accord, je vais m'inscrire en ligne. Merci et au revoir !"],
+          "require": [
+            { "type": "regex", "pattern": "en[^\\p{L}\\d]+ligne|internet", "flags": "iu", "label": "say online" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])merci(?![\\p{L}\\d])", "flags": "iu", "label": "thank her" },
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:au[^\\p{L}\\d]+revoir|bonne[^\\p{L}\\d]+(?:journ[eé]e|soir[eé]e))(?![\\p{L}\\d])", "flags": "iu", "label": "say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-12-k1",
+      "title": "Studies and work",
+      "brief": "Answer about your studies and your work. Say one or two sentences each time; for the two minute talk, say six to eight.",
+      "prompts": [
+        {
+          "x": "Qu'est-ce que tu fais dans la vie ? Tu es étudiant, tu travailles ?",
+          "en": "What do you do? Are you a student, do you work?",
+          "s": "Manon",
+          "hints": ["Je suis ...", "Je travaille dans ...", "J'étudie ..."],
+          "model": [
+            { "x": "Je travaille dans une banque, à Londres.", "en": "I work in a bank, in London." },
+            { "x": "Je suis employée au service clients.", "en": "I work in customer service." }
+          ]
+        },
+        {
+          "x": "Ça fait combien de temps que tu apprends le français ?",
+          "en": "How long have you been learning French?",
+          "s": "Karim",
+          "hints": ["J'apprends le français depuis ...", "Ça fait ... que ..."],
+          "model": [
+            { "x": "Ça fait un an et demi que j'apprends le français.", "en": "I've been learning French for a year and a half." },
+            { "x": "Avant, j'ai fait un peu d'espagnol à l'école.", "en": "Before that I did a bit of Spanish at school." }
+          ]
+        },
+        {
+          "x": "Comment était ton école quand tu avais quinze ans ?",
+          "en": "What was your school like when you were fifteen?",
+          "s": "Manon",
+          "hints": ["C'était une grande école ...", "Il y avait ...", "J'aimais ..."],
+          "model": [
+            { "x": "C'était une grande école près de chez moi, avec mille élèves.", "en": "It was a big school near my home, with a thousand pupils." },
+            { "x": "J'aimais les langues, mais je détestais les maths.", "en": "I liked languages, but I hated maths." }
+          ]
+        },
+        {
+          "x": "Parle-moi d'un travail que tu as fait ou que tu aimerais faire : qu'est-ce que c'est, qu'est-ce qu'il faut pour le faire, et pourquoi tu l'aimes ?",
+          "en": "Tell me about a job you have done or would like to do: what it is, what you need to do it, and why you like it.",
+          "s": "Karim",
+          "hints": ["J'aimerais être ...", "Il faut être ...", "J'aime ce travail parce que ..."],
+          "model": [
+            { "x": "J'aimerais être guide dans un musée.", "en": "I'd like to be a guide in a museum." },
+            { "x": "Un guide fait des visites, il explique les objets et il répond aux questions.", "en": "A guide gives tours, explains the objects and answers questions." },
+            { "x": "Pour faire ce travail, il faut parler couramment deux ou trois langues.", "en": "To do this job, you need to speak two or three languages fluently." },
+            { "x": "Il faut aussi être patient, dynamique et un peu acteur.", "en": "You also need to be patient, energetic and a bit of an actor." },
+            { "x": "Il y a des formations de guide en un an, à partir de septembre.", "en": "There are one-year training courses for guides, starting in September." },
+            { "x": "J'aime ce travail parce qu'on rencontre des gens du monde entier.", "en": "I like this job because you meet people from all over the world." },
+            { "x": "Et on apprend quelque chose de nouveau tous les jours.", "en": "And you learn something new every day." }
+          ]
+        },
+        {
+          "x": "Quelle formation est-ce que tu aimerais suivre, et pourquoi ?",
+          "en": "What training would you like to take, and why?",
+          "s": "Manon",
+          "hints": ["J'aimerais suivre ...", "parce que ..."],
+          "model": [
+            { "x": "J'aimerais suivre une formation en cuisine.", "en": "I'd like to take a cookery course." },
+            { "x": "J'adore cuisiner, et un jour, je voudrais ouvrir un petit restaurant.", "en": "I love cooking, and one day I'd like to open a little restaurant." }
+          ]
+        },
+        {
+          "x": "Il te faut combien de temps pour aller au travail ou en cours ?",
+          "en": "How long does it take you to get to work or to class?",
+          "s": "Karim",
+          "hints": ["Je fais le trajet en ...", "à pied, à vélo, en bus"],
+          "model": [
+            { "x": "Je fais le trajet en vingt minutes, à vélo.", "en": "I do the journey in twenty minutes, by bike." },
+            { "x": "Quand il pleut, je prends le bus, et c'est plus long.", "en": "When it rains I take the bus, and it takes longer." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-12-w1",
+      "title": "Asking about a course",
+      "prompt": "Write an email to a language school (vous). Ask for information about a course: the levels, the dates, the times, the price and how to register. 60 to 80 words.",
+      "minWords": 60,
+      "maxWords": 90,
+      "plan": ["Madame, Monsieur, and why you're writing.", "How long you've been learning the language.", "Your questions: level, days and times, dates, price.", "How to register, thanks and a formal ending."],
+      "checks": [
+        { "label": "At least 60 words", "type": "minWords", "n": 60 },
+        { "label": "A formal opening", "type": "regex", "pattern": "madame|monsieur", "flags": "i" },
+        { "label": "Why you're writing", "type": "regex", "pattern": "je vous [ée]cris|renseignements|informations", "flags": "i" },
+        { "label": "At least one question", "type": "question" },
+        { "label": "Ask about registering", "type": "regex", "pattern": "inscri", "flags": "i" },
+        { "label": "A formal ending", "type": "regex", "pattern": "cordialement|remercie", "flags": "i" }
+      ],
+      "model": "Madame, Monsieur, je vous écris pour avoir des renseignements sur vos cours d'italien du soir. J'apprends l'italien seule depuis six mois. Pourriez-vous me dire quel niveau est pour moi ? J'aimerais aussi savoir si les cours sont le mardi ou le jeudi, et à quelle heure. Quand est-ce que les cours commencent, et quel est le prix ? Enfin, comment est-ce que je peux m'inscrire ? Je vous remercie par avance. Cordialement, Anna Smith"
+    },
+    {
+      "id": "a2-12-w2",
+      "title": "My CV for your advert",
+      "prompt": "Write a short message to an employer and send your CV (vous). Say who you are, what you have done and since when, what you can do, and when you are free. 80 to 100 words.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["Madame, Monsieur, and which advert.", "Who you are, and since when you've lived here.", "What you have done, with dates.", "Your languages and qualities.", "When you are free, thanks and a formal ending."],
+      "checks": [
+        { "label": "At least 80 words", "type": "minWords", "n": 80 },
+        { "label": "A formal opening", "type": "regex", "pattern": "madame|monsieur", "flags": "i" },
+        { "label": "Since when or how long", "type": "regex", "pattern": "depuis|[çc]a fait|pendant|de \\d{4} [àa]", "flags": "i" },
+        { "label": "When you're free", "type": "regex", "pattern": "libre|disponible|[àa] partir d|d[èe]s", "flags": "i" },
+        { "label": "A formal ending", "type": "regex", "pattern": "cordialement|remercie", "flags": "i" }
+      ],
+      "model": "Madame, Monsieur, j'ai lu votre annonce pour un poste de vendeur à temps partiel, et je vous envoie mon CV. Je m'appelle Tom Baker, j'ai vingt-trois ans et je suis anglais. J'habite à Besançon depuis un an. De 2022 à 2025, j'ai travaillé le samedi dans un magasin de vêtements à Leeds. Je parle couramment anglais, et mon français est bon. Je suis sérieux, patient et ponctuel. Je suis libre à partir du 1er septembre, du lundi au vendredi. Je vous remercie par avance. Cordialement, Tom Baker"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Mes parents habitent à Dole ___ 1990.", "options": ["il y a", "depuis", "pendant"], "answer": 1, "why": "Still going on, from a point in time: depuis.", "lesson": "a2-12-l1" },
+    { "kind": "choose", "q": "___ un mois que Nina travaille au musée.", "options": ["Ça fait", "Ça a fait", "Pendant"], "answer": 0, "why": "Ça fait ... que + present.", "lesson": "a2-12-l1" },
+    { "kind": "gap", "q": "Il a vécu en Algérie ___ cinq ans, puis il est revenu en France.", "x": "pendant", "en": "He lived in Algeria for five years, then he came back to France.", "why": "Finished: pendant.", "lesson": "a2-12-l1" },
+    { "kind": "type", "en": "We've known Leïla for a long time.", "x": "Nous connaissons Leïla depuis longtemps.", "alts": ["On connaît Leïla depuis longtemps.", "Ça fait longtemps que nous connaissons Leïla.", "Ça fait longtemps qu'on connaît Leïla."], "why": "Still going on: present + depuis.", "lesson": "a2-12-l1" },
+    { "kind": "fix", "bad": "J'attends le bus pour vingt minutes.", "x": "J'attends le bus depuis vingt minutes.", "alts": ["Ça fait vingt minutes que j'attends le bus."], "en": "I've been waiting for the bus for twenty minutes.", "why": "Still going on: depuis.", "lesson": "a2-12-l1" },
+    { "kind": "choose", "q": "What is true?", "x": "Mon frère est au lycée : il passe le bac en juin.", "options": ["He passed the bac in June.", "He takes the bac in June.", "He's at university."], "answer": 1, "why": "Passer = to take. The bac comes at the end of the lycée.", "lesson": "a2-12-l1" },
+    { "kind": "order", "en": "How long have you been here? (to a friend)", "x": "Tu es là depuis combien de temps ?", "chips": ["tu", "es", "là", "depuis", "combien", "de", "temps"], "lesson": "a2-12-l1" },
+    { "kind": "choose", "q": "Le cours commence ___ une heure.", "options": ["en", "dans", "pendant"], "answer": 1, "why": "From now: dans.", "lesson": "a2-12-l2" },
+    { "kind": "choose", "q": "Les vacances durent ___ 31 août.", "options": ["jusqu'au", "jusqu'à le", "dès le"], "answer": 0, "why": "Until: jusqu'au.", "lesson": "a2-12-l2" },
+    { "kind": "gap", "q": "Elle ___ son diplôme d'infirmière l'année dernière. (obtenir, perfect)", "x": "a obtenu", "en": "She got her nursing qualification last year.", "why": "Obtenir: j'ai obtenu.", "lesson": "a2-12-l2" },
+    { "kind": "gap", "q": "Il a appris à conduire ___ trois mois. (the time it took)", "x": "en", "en": "He learnt to drive in three months.", "why": "The time it took: en.", "lesson": "a2-12-l2" },
+    { "kind": "type", "en": "I'll call you back in an hour. (to a friend)", "x": "Je te rappelle dans une heure.", "alts": ["Je te rappellerai dans une heure."], "why": "From now: dans.", "lesson": "a2-12-l2" },
+    { "kind": "fix", "bad": "Avant manger, lave-toi les mains.", "x": "Avant de manger, lave-toi les mains.", "en": "Before eating, wash your hands.", "why": "Avant de + infinitive.", "lesson": "a2-12-l2" },
+    { "kind": "choose", "q": "Did Samia pass?", "x": "Samia a réussi tous ses examens.", "options": ["Yes, all of them", "She took them; no results yet", "She failed one"], "answer": 0, "why": "Réussir = to pass.", "lesson": "a2-12-l2" },
+    { "kind": "choose", "q": "J'aimerais savoir ___ vous avez une chambre libre.", "options": ["que", "si", "quoi"], "answer": 1, "why": "Whether: si.", "lesson": "a2-12-l3" },
+    { "kind": "choose", "q": "When does the job start?", "x": "Poste à pourvoir dès le 1er octobre.", "options": ["Before 1 October", "Until 1 October", "On 1 October"], "answer": 2, "why": "Dès le 1er octobre = from 1 October.", "lesson": "a2-12-l3" },
+    { "kind": "type", "en": "Kind regards,", "x": "Cordialement,", "alts": ["Bien cordialement,", "Cordialement", "Bien cordialement"], "why": "The usual formal ending.", "lesson": "a2-12-l3" },
+    { "kind": "gap", "q": "Il a ___ le problème à son patron. (expliquer)", "x": "expliqué", "en": "He explained the problem to his boss.", "why": "Expliquer quelque chose à quelqu'un.", "lesson": "a2-12-l3" },
+    { "kind": "fix", "bad": "J'aimerais savoir que le cours est le mardi.", "x": "J'aimerais savoir si le cours est le mardi.", "en": "I'd like to know whether the class is on Tuesdays.", "why": "Whether: si.", "lesson": "a2-12-l3" },
+    { "kind": "type", "en": "I'm patient and energetic. (a man speaking)", "x": "Je suis patient et dynamique.", "why": "Patient, dynamique.", "lesson": "a2-12-l3" }
+  ]
+}

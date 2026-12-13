@@ -162,7 +162,7 @@
   /* ---- "Fill it in yourself": eight typed forms at the foot of a tense page. Forms and irregular marks come from the same tables as the Verbs page; nothing is stored. ---- */
   var VOS = /^vosotros/i, pools = {};
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  function tensesOf(p, tables) { return tables.filter(function (t) { return t.id !== 'nonfinite' && (covers(p, t.id) || forTense(t) === p); }); }
+  function tensesOf(p, tables) { return tables.filter(function (t) { return t.id !== 'nonfinite' && !t.ro && (covers(p, t.id) || forTense(t) === p); }); }
   /* letters only, no vowel marks or stress: "j’étais" and "j' étais" meet */
   function key(x) { return String(x == null ? '' : x).normalize('NFD').replace(/[\u0301\u064B-\u0652\u0670]/g, '').normalize('NFC').toLowerCase().replace(/[^\p{L}]+/gu, ''); }
   var NOTPERSON = /^(not|question|if|don't|do not|present|past|future|conditional|negative|active|passive)\b/i;
@@ -209,7 +209,7 @@
       });
     }
     var first = list.length ? tensesOf(p, C.tables(list[0].inf)) : [];
-    return (pools[k0] = { reg: reg, irr: irr, miss: miss, many: first.length > 1 });
+    return (pools[k0] = { reg: reg, irr: irr, miss: miss, many: first.length > 1 || (p.tenses || []).length > 1 });
   }
   D.gram.drillPool = function (p) { return D.lang.conj ? poolFor(D.lang.conj, p) : null; };
   /* eight items, one per verb: about four irregular, the rest regular, persons mixed; verbs asked in the last set come last in line */

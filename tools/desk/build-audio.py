@@ -26,7 +26,7 @@ POOLS = {'es': _pair(['es-%s-%sNeural' % (c, f) for c, f, m in _es], ['es-%s-%sN
 POOL = POOLS[L]
 # role names (a man, a doctor, a seller) are not one person: they take a voice per piece, like a narrator
 GENERIC = {'es': {'Señor', 'Señora', 'Vendedor', 'Vendedora', 'Empleado', 'Empleada', 'Periodista', 'Policía', 'Hombre', 'Mujer', 'Recepcionista', 'Profesora', 'Profesor', 'Abuela', 'Abuelo', 'Enfermera', 'Inspector', 'Tío', 'Tía', 'Taxista', 'Gerente', 'Mesero', 'Mesera', 'Doctor', 'Doctora', 'Médico', 'Médica'},
-           'ga': {'Fear', 'Bean', 'Freastalaí', 'Dochtúir', 'Garda', 'Siopadóir', 'Cailín', 'Buachaill'}, 'ar': {'Doctor'}, 'fr': set(), 'nl': set(), 'ru': set()}[L]
+           'ga': {'Fear', 'Bean', 'Freastalaí', 'Dochtúir', 'Garda', 'Siopadóir', 'Cailín', 'Buachaill'}, 'ar': {'Doctor', 'Neighbour'}, 'fr': set(), 'nl': {'Presentator', 'Buurman', 'Buurvrouw', 'Omroeper', 'Omroepster', 'Chauffeur', 'Medewerker', 'Medewerkster'}, 'ru': set()}[L]
 NARR = {'Narrator', 'Verteller', 'Narrateur', 'Narratrice', 'Narrador', 'Scéalaí', 'Рассказчик'}
 PLAN = '--plan' in sys.argv
 CL = os.path.join(ROOT, 'tools/desk/vendor', L); os.makedirs(CL, exist_ok=True)

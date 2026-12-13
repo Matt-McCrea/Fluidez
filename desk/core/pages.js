@@ -137,6 +137,7 @@
 
       var sents = flat(it), spans = [], paras2 = [], hasEn = sents.some(function (s) { return s.en; });
       var reading = D.el('div', 'reading');
+      var rd = D.readCtx(c, it, part);
       (it.paras || []).forEach(function (para, pi) {
         var blk = D.el('div', 'para'), p = null, last = null, en = [], gp = (Array.isArray(it.gaps) ? it.gaps : []).filter(function (g) { return g && g.para === pi + 1; });
         /* an exam text numbers its paragraphs; a gap is a blank at a point between sentences, not a sentence (not spoken, not counted, not in the sentence list) */
@@ -158,7 +159,7 @@
             if (s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s)) { p.appendChild(spk(s.s)); p.appendChild(document.createTextNode(' ')); }
             last = s.s || null;
           }
-          var sp = D.el('span', 'sent'); sp.appendChild(D.target(s.x)); p.appendChild(sp); p.appendChild(document.createTextNode(' '));
+          var sp = D.el('span', 'sent'); sp.appendChild(D.target(s.x, { read: rd })); p.appendChild(sp); p.appendChild(document.createTextNode(' '));
           spans.push(sp); if (s.en) en.push(s);
         });
         gapsAt(para.length);
@@ -190,6 +191,7 @@
         player = mine;
       }
       if (hasAudio) { tools.appendChild(bListen); tools.appendChild(bSlow); }
+      var bMarks = D.marksSwitch(reading, rd); if (bMarks) tools.appendChild(bMarks);
       if (hasEn) { allEn = D.btn('Show English', 'btn', function () { var on = !paras2.every(function (e) { return !e.d.hidden; }); paras2.forEach(function (e) { setEn(e, on); }); }); tools.appendChild(allEn); }
 
       /* listen first: the text stays hidden until it is asked for. Only where every sentence of a story is voiced. */
@@ -560,7 +562,7 @@
   });
 
   /* ================= listening: hear it, answer, then read what was said ================= */
-  var HEARKIND = { news: 'News', report: 'A report', talk: 'A talk', interview: 'An interview', conversation: 'A conversation', discussion: 'A discussion', message: 'A message', messages: 'Messages', paper: 'A listening paper' };
+  var HEARKIND = { news: 'News', report: 'A report', talk: 'A talk', interview: 'An interview', conversation: 'A conversation', discussion: 'A discussion', message: 'A message', messages: 'Messages', paper: 'A listening paper', dialect: 'Spoken dialect' };
   D.screen('part:hear', function (host, args) {
     var c = args.ch, it = args.item;
     if (!it) { host.appendChild(D.el('p', 'muted', 'Nothing here yet.')); return; }
@@ -623,6 +625,7 @@
 
     /* questions, worked as one set */
     var inst = null, body = D.el('div'); host.appendChild(body);
+    var rd = D.readCtx(c, it, 'hear');
     function transcript() {
       var sec = D.el('section', 'heartext'), h2; h2 = D.el('h2', null, hasAudio ? 'What was said' : 'The text'); h2.tabIndex = -1; sec.appendChild(h2);
       var hasEn = sents.some(function (s) { return s.en; }), ens = [], allEn = null, left = D.el('div');
@@ -634,7 +637,7 @@
         var blk = D.el('div', 'para reading'), last = null, en = [];
         para.forEach(function (s) {
           var p = D.el('p', 'sent hearline'); if (s.s && s.s !== last) p.appendChild(spk(s.s)); last = s.s || null;
-          p.appendChild(D.target(s.x)); var b = D.sayBtn(s.x); if (b) { b.addEventListener('click', function () { if (player) stop(); }, true); p.appendChild(document.createTextNode(' ')); p.appendChild(b); }
+          p.appendChild(D.target(s.x, { read: rd })); var b = D.sayBtn(s.x); if (b) { b.addEventListener('click', function () { if (player) stop(); }, true); p.appendChild(document.createTextNode(' ')); p.appendChild(b); }
           if (s.tr) p.appendChild(D.el('div', 'tr', s.tr));
           rows.push(p); blk.appendChild(p); if (s.en) en.push(s);
         });
@@ -646,6 +649,7 @@
         it.gloss.forEach(function (g) { var li = D.el('li'); li.appendChild(D.target(g.x)); li.appendChild(document.createTextNode(' ' + g.en)); ul.appendChild(li); });
         left.appendChild(ul);
       }
+      var mk = D.marksSwitch(left, rd); if (mk) { var tl = left.querySelector('.tools'); if (!tl) { tl = D.el('div', 'tools'); left.insertBefore(tl, left.firstChild); } tl.appendChild(mk); }
       sec.appendChild(left);
       return sec;
     }

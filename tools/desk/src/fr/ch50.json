@@ -1,0 +1,1178 @@
+{
+  "id": "b2-04",
+  "band": "B2",
+  "n": 4,
+  "title": "Which one, to which",
+  "goal": "Ask which one with lequel, join sentences with a preposition + lequel, auquel, duquel and ce à quoi, describe with noun + preposition groups, and write a formal letter of request to a public service.",
+  "canDo": [
+    "ask lequel, laquelle, lesquels, lesquelles, auquel, duquel, and choose among things",
+    "use preposition + lequel in relative clauses: la raison pour laquelle, le bureau auquel, le pont à côté duquel, the people avec qui",
+    "use ce à quoi, ce sur quoi, sans quoi",
+    "describe with groups like une chambre avec vue, un train sans retard, une demande en ligne",
+    "write a formal letter of request to an administration and deal with forms and public services",
+    "follow a radio chronique with irony, and a talk heard once"
+  ],
+  "lessons": [
+    {
+      "id": "b2-04-l1",
+      "title": "Which one? lequel as a question",
+      "canDo": "ask which one with lequel, laquelle, auquel, duquel, and choose among things",
+      "intro": "Lequel means which one. It stands for a noun already mentioned and agrees with it. With à and de it joins like the article: auquel, duquel.",
+      "words": [
+        { "x": "une variante", "en": "a variant" },
+        { "x": "opter pour", "en": "to opt for" },
+        { "x": "un intitulé", "en": "a heading, a title (of a form)" },
+        { "x": "l'un ou l'autre", "en": "one or the other" },
+        { "x": "ni l'un ni l'autre", "en": "neither" },
+        { "x": "un cahier des charges", "en": "a specification, terms of reference" },
+        { "x": "une option", "en": "an option" },
+        { "x": "une alternative", "en": "a choice between two" },
+        { "x": "une préférence", "en": "a preference" },
+        { "x": "de préférence", "en": "preferably" },
+        { "x": "un critère", "en": "a criterion" },
+        { "x": "comparable", "en": "comparable" },
+        { "x": "équitable", "en": "fair" },
+        { "x": "privilégier", "en": "to favour, to give priority to" },
+        { "x": "inclure", "en": "to include" },
+        { "x": "inclus / incluse", "en": "included" },
+        { "x": "concerner", "en": "to concern" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Form" },
+        { "t": "table", "head": ["", "Singular", "Plural"], "rows": [
+          ["masculine", "lequel", "lesquels"],
+          ["feminine", "laquelle", "lesquelles"],
+          ["à + masculine", "auquel", "auxquels"],
+          ["à + feminine", "à laquelle", "auxquelles"],
+          ["de + masculine", "duquel", "desquels"],
+          ["de + feminine", "de laquelle", "desquelles"]
+        ], "targetCols": [1, 2] },
+        { "t": "p", "html": "<i>Lequel</i> is <i>le</i> + <i>quel</i> in one word, and both parts change: <i>laquelle, lesquels</i>. After <i>à</i> and <i>de</i>, the <i>le</i> and <i>les</i> join as in <i>au, aux, du, des</i>: <i>auquel, auxquelles, duquel</i>. <i>À laquelle</i> and <i>de laquelle</i> stay in two words." },
+        { "t": "h", "text": "Asking and answering" },
+        { "t": "table", "head": ["Question", "Answer", "In English"], "rows": [
+          ["Il y a deux trains le matin. Lequel prenez-vous ?", "Celui de 6 h 50.", "There are two trains in the morning. Which one do you take?"],
+          ["Voici trois formulaires : lesquels faut-il remplir ?", "Les deux premiers.", "Here are three forms: which ones do I have to fill in?"],
+          ["Auquel de ces services faut-il écrire ?", "À celui de la région.", "Which of these departments should I write to?"],
+          ["On parle de deux rapports. Duquel parlez-vous ?", "Du plus récent.", "There's talk of two reports. Which one are you talking about?"],
+          ["Laquelle de ces lettres préférez-vous ?", "Ni l'une ni l'autre.", "Which of these letters do you prefer?"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "Before a noun, use <i>quel</i>: <i>Quel train ? Quelle lettre ?</i> With no noun after it, use <i>lequel</i>: <i>Lequel ? Lequel des deux ? Laquelle de ces lettres ?</i> In speech you hear <i>Lequel tu veux ?</i> or <i>Tu veux lequel ?</i>; write <i>Lequel voulez-vous ?</i> or <i>Lequel est-ce que vous voulez ?</i> In an indirect question it comes before the infinitive or the subject: <i>Je ne sais pas lequel choisir. Dites-moi laquelle vous préférez.</i>" },
+        { "t": "h", "text": "Choosing" },
+        { "t": "list", "items": [
+          "<i>Je préfère celui-ci. Je prends celle-là.</i> I prefer this one. I'll take that one.",
+          "<i>Les deux me conviennent.</i> Both suit me.",
+          "<i>Ni l'un ni l'autre.</i> (<i>ni l'une ni l'autre</i>) Neither.",
+          "<i>L'un ou l'autre.</i> One or the other.",
+          "<i>N'importe lequel.</i> (<i>n'importe laquelle</i>) Any one.",
+          "<i>De préférence le matin.</i> Preferably in the morning.",
+          "<i>En ce qui concerne le prix, les deux sont comparables.</i> As regards the price, the two are comparable."
+        ] },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect", "Imperfect"], "rows": [
+          ["remplir (to fill in)", "je remplis, nous remplissons", "j'ai rempli", "je remplissais"],
+          ["joindre (to enclose, to attach)", "je joins, nous joignons", "j'ai joint", "je joignais"],
+          ["inclure (to include)", "j'inclus, nous incluons", "j'ai inclus", "j'incluais"],
+          ["concerner (to concern)", "cela concerne, ils concernent", "cela a concerné", "cela concernait"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Remplir</i> goes like <i>finir</i>. <i>Joindre</i> has <i>-gn-</i> in the plural (<i>nous joignons, ils joignent</i>) and the participle <i>joint</i>, as in <i>ci-joint</i>. <i>Inclure</i> has the participle <i>inclus</i>, with an <i>s</i>: <i>le petit déjeuner est inclus, la taxe est incluse</i>. <i>Concerner</i> is mostly used with a thing as subject: <i>Cela ne vous concerne pas. En ce qui concerne ...</i>" },
+        { "t": "ex", "items": [
+          { "x": "Le bureau d'études a proposé deux variantes. Laquelle la région va-t-elle privilégier ?", "en": "The consultancy has proposed two variants. Which one will the region favour?" },
+          { "x": "Parmi tous ces critères, lesquels comptent le plus pour vous ?", "en": "Of all these criteria, which ones matter most to you?" },
+          { "x": "Il y a deux guichets. Auquel faut-il s'adresser ?", "en": "There are two counters. Which one should I go to?" },
+          { "x": "Je ne sais pas laquelle des deux options est la plus équitable.", "en": "I don't know which of the two options is the fairest." },
+          { "x": "Le train ou le car ? Pour moi, l'un ou l'autre, de préférence le moins cher.", "en": "The train or the coach? For me, one or the other, preferably the cheaper one." },
+          { "x": "Le prix du billet inclut-il le car du retour ? Lequel des deux tarifs l'inclut ?", "en": "Does the ticket price include the coach back? Which of the two fares includes it?" }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Quel est-ce que tu veux ?</i> is wrong: <i>Lequel veux-tu ?</i> or <i>Lequel est-ce que tu veux ?</i><br><i>À lequel</i> is wrong: <i>auquel.</i> <i>De lesquels</i> is wrong: <i>desquels.</i><br><i>Laquelle train ?</i> is wrong: <i>Quel train ?</i><br><i>Une alternative</i> is a choice between two things; for another solution, say <i>une autre solution.</i>" }
+      ],
+      "rules": [
+        "lequel agrees with the noun it stands for: lequel, laquelle, lesquels, lesquelles",
+        "à + lequel = auquel, auxquels, auxquelles; à laquelle stays",
+        "de + lequel = duquel, desquels, desquelles; de laquelle stays",
+        "quel before a noun, lequel alone: Quel train ? Lequel ?",
+        "Indirect: Je ne sais pas lequel choisir."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Il y a deux formulaires. ___ faut-il remplir ?", "options": ["Quel", "Lequel", "Laquelle"], "answer": 1, "why": "No noun after it, masculine: lequel." },
+            { "q": "Que demande-t-il ?", "en": "What is he asking?", "x": "Auquel de ces services faut-il écrire ?", "options": ["À quel service il faut écrire", "Pourquoi il faut écrire", "Quand il faut écrire"], "optionsEn": ["Which department to write to", "Why he has to write", "When he has to write"], "answer": 0, "why": "Auquel = à + lequel: to which one." },
+            { "q": "Que répond-elle ?", "en": "What is she answering?", "x": "Ni l'un ni l'autre ne me convient.", "options": ["Elle accepte les deux.", "Elle refuse les deux.", "Elle choisit le premier."], "optionsEn": ["She accepts both.", "She turns both down.", "She chooses the first one."], "answer": 1, "why": "Ni l'un ni l'autre = neither." },
+            { "q": "Qu'est-ce que la conseillère ne sait pas encore ?", "en": "What does the councillor not know yet?", "x": "Je ne sais pas encore laquelle de ces solutions la région va privilégier.", "options": ["Combien de solutions il y a", "Quelle solution la région va choisir", "Pourquoi la région hésite"], "optionsEn": ["How many solutions there are", "Which solution the region will choose", "Why the region is hesitating"], "answer": 1, "why": "Laquelle de ces solutions = which of these solutions." },
+            { "q": "___ de ces lettres préférez-vous ?", "options": ["Lequel", "Laquelle", "Quelle"], "answer": 1, "why": "Lettre is feminine, and there is no noun right after: laquelle." },
+            { "q": "Which of these departments did you write to?", "options": ["Auquel de ces services avez-vous écrit ?", "À lequel de ces services avez-vous écrit ?", "Duquel de ces services avez-vous écrit ?"], "answer": 0, "why": "Écrire à: à + lequel = auquel." },
+            { "q": "You are offered two trains and either suits you. What do you say?", "options": ["Les deux me conviennent.", "Ni l'un ni l'autre.", "Lequel ?"], "answer": 0, "why": "Les deux me conviennent = both suit me." },
+            { "q": "Which train do you take?", "options": ["Quel train prenez-vous ?", "Lequel train prenez-vous ?", "Laquelle train prenez-vous ?"], "answer": 0, "why": "Before a noun: quel." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Which one",
+          "help": "Write the right form of lequel (with à or de joined where needed), or quel before a noun.",
+          "items": [
+            { "q": "Voici deux dossiers. ___ voulez-vous consulter ?", "x": "Lequel", "en": "Here are two files. Which one do you want to look at?", "why": "Dossier is masculine: lequel." },
+            { "q": "Il y a trois réunions cette semaine. À ___ allez-vous ?", "x": "laquelle", "en": "There are three meetings this week. Which one are you going to?", "why": "Réunion is feminine: à laquelle stays in two words." },
+            { "q": "Parmi ces services, ___ faut-il s'adresser ? (à)", "x": "auquel", "en": "Of these departments, which one should I go to?", "why": "À + lequel = auquel." },
+            { "q": "___ de ces questions vous semblent les plus importantes ?", "x": "Lesquelles", "en": "Which of these questions seem most important to you?", "why": "Questions, feminine plural: lesquelles." },
+            { "q": "Il y a plusieurs critères. ___ comptent le plus pour vous ?", "x": "Lesquels", "en": "There are several criteria. Which ones matter most to you?", "why": "Critères, masculine plural: lesquels." },
+            { "q": "___ train prenez-vous le matin ?", "x": "Quel", "en": "Which train do you take in the morning?", "why": "Before a noun: quel." },
+            { "q": "On parle de deux rapports. ___ parlez-vous ? (de)", "x": "Duquel", "en": "There's talk of two reports. Which one are you talking about?", "why": "De + lequel = duquel." },
+            { "q": "Je ne sais pas ___ choisir : les deux options me conviennent.", "x": "laquelle", "en": "I don't know which one to choose: both options suit me.", "why": "Option is feminine: laquelle." },
+            { "q": "Dites-moi ___ de ces formulaires vous avez déjà remplis.", "x": "lesquels", "en": "Tell me which of these forms you have already filled in.", "why": "Formulaires, masculine plural: lesquels." },
+            { "q": "Ces deux variantes sont comparables. ___ privilégiez-vous ?", "x": "Laquelle", "en": "These two variants are comparable. Which one do you favour?", "why": "Variante is feminine: laquelle." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "Which one do you prefer? (a letter, formal)", "x": "Laquelle préférez-vous ?", "alts": ["Laquelle est-ce que vous préférez ?"], "why": "Lettre is feminine: laquelle." },
+            { "en": "Which of these departments should I write to?", "x": "Auquel de ces services faut-il écrire ?", "alts": ["Auquel de ces services dois-je écrire ?", "Auquel de ces services est-ce que je dois écrire ?", "À quel service faut-il écrire ?", "À quel service dois-je écrire ?"], "why": "À + lequel = auquel." },
+            { "en": "Both suit me.", "x": "Les deux me conviennent.", "alts": ["Les deux me vont."], "why": "Convenir: les deux me conviennent." },
+            { "en": "I don't know which one to choose. (a train)", "x": "Je ne sais pas lequel choisir.", "alts": ["Je ne sais pas quel train choisir."], "why": "Indirect: lequel + infinitive." },
+            { "en": "Neither. (two forms)", "x": "Ni l'un ni l'autre.", "why": "Formulaire is masculine: ni l'un ni l'autre." },
+            { "en": "As regards the timetable, we prefer the first option.", "x": "En ce qui concerne les horaires, nous préférons la première option.", "alts": ["En ce qui concerne l'horaire, nous préférons la première option.", "En ce qui concerne les horaires, on préfère la première option.", "En ce qui concerne l'horaire, on préfère la première option."], "why": "En ce qui concerne = as regards." },
+            { "en": "Breakfast is included.", "x": "Le petit déjeuner est inclus.", "alts": ["Le petit déjeuner est compris.", "Le petit-déjeuner est inclus.", "Le petit-déjeuner est compris."], "why": "Inclus, with an s." },
+            { "en": "Which of the two variants do you favour? (formal)", "x": "Laquelle des deux variantes privilégiez-vous ?", "alts": ["Laquelle des deux variantes est-ce que vous privilégiez ?", "Quelle variante privilégiez-vous ?"], "why": "Laquelle des deux + noun." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "I don't know which one to choose.", "x": "Je ne sais pas lequel choisir.", "chips": ["je", "ne", "sais", "pas", "lequel", "choisir"] },
+            { "en": "Both suit me.", "x": "Les deux me conviennent.", "chips": ["les", "deux", "me", "conviennent"] },
+            { "en": "Tell me which one you prefer.", "x": "Dites-moi laquelle vous préférez.", "chips": ["dites-moi", "laquelle", "vous", "préférez"] },
+            { "en": "Breakfast is included in the price.", "x": "Le petit déjeuner est inclus dans le prix.", "chips": ["le", "petit", "déjeuner", "est", "inclus", "dans", "le", "prix"] },
+            { "en": "As regards the timetable, we have no preference.", "x": "En ce qui concerne les horaires, nous n'avons pas de préférence.", "chips": ["en", "ce", "qui", "concerne", "les", "horaires,", "nous", "n'avons", "pas", "de", "préférence"] },
+            { "en": "Neither one nor the other.", "x": "Ni l'un ni l'autre.", "chips": ["ni", "l'un", "ni", "l'autre"] }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Think of a choice you have now between two or three things (two jobs, two places, two ways to travel). Ask which one with lequel or laquelle, compare them, and say which you prefer and on which criterion.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "Which one: lequel, laquelle, auquel", "type": "regex", "pattern": "(?<!\\p{L})(?:lequel|laquelle|lesquel(?:s|les)|auquel|auxquel(?:s|les)|duquel|desquel(?:s|les))(?!\\p{L})", "flags": "iu" },
+                { "label": "Your choice: je préfère, mon critère, les deux", "type": "regex", "pattern": "je pr[ée]f[èe]re|crit[èe]re|pr[ée]f[ée]rence|privil[ée]gi|convien|les deux|ni l['’]un|l['’]un ou l['’]autre", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Pour aller au travail, j'ai deux options : le train ou la voiture. Laquelle est la meilleure ? Le train est plus lent, mais je peux lire pendant le trajet. En ce qui concerne le prix, les deux sont comparables. Mon critère principal, c'est le calme : je préfère donc le train."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-04-l2",
+      "title": "The reason for which: preposition + lequel",
+      "canDo": "join sentences with a preposition + lequel, auquel, duquel, and use ce à quoi and sans quoi",
+      "intro": "After a preposition, the relative pronoun for things is lequel, agreeing with the noun: la raison pour laquelle, le service auquel. For people, use qui. After plain de, keep dont.",
+      "words": [
+        { "x": "se fonder sur", "en": "to be based on" },
+        { "x": "une méthode", "en": "a method" },
+        { "x": "une condition", "en": "a condition" },
+        { "x": "un motif", "en": "a ground, a reason (formal)" },
+        { "x": "au cours de", "en": "during, in the course of" },
+        { "x": "au milieu de", "en": "in the middle of" },
+        { "x": "sans quoi", "en": "otherwise" },
+        { "x": "faute de quoi", "en": "failing which" },
+        { "x": "un fondement", "en": "a basis, a foundation" },
+        { "x": "fondé / fondée", "en": "well-founded" },
+        { "x": "une estimation", "en": "an estimate" },
+        { "x": "un indicateur", "en": "an indicator" },
+        { "x": "les données (f)", "en": "data" },
+        { "x": "un rapport", "en": "a report" },
+        { "x": "une annexe", "en": "an appendix" },
+        { "x": "consulter", "en": "to consult, to look at" },
+        { "x": "la transparence", "en": "openness, transparency" },
+        { "x": "transparent / transparente", "en": "transparent, open" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "After a preposition" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["le bureau dans lequel je travaille", "the office I work in"],
+          ["la raison pour laquelle je vous écris", "the reason I am writing to you"],
+          ["les documents sur lesquels repose la décision", "the documents the decision rests on"],
+          ["les conditions dans lesquelles ils travaillent", "the conditions they work in"],
+          ["la méthode avec laquelle on a compté les voyageurs", "the method with which the passengers were counted"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "English often puts the preposition at the end (<i>the office I work in</i>) or leaves the pronoun out. French never does: the preposition comes first, then <i>lequel</i>, then the subject and the verb. <i>Lequel</i> agrees with the noun before it: <i>le bureau dans lequel, la raison pour laquelle, les documents sur lesquels</i>." },
+        { "t": "h", "text": "With à and with de" },
+        { "t": "table", "head": ["", "Masculine", "Feminine", "Plural"], "rows": [
+          ["à", "le service auquel j'ai écrit", "la réunion à laquelle j'ai assisté", "les questions auxquelles vous n'avez pas répondu"],
+          ["à côté de, près de", "le pont à côté duquel se trouve la gare", "la place au milieu de laquelle il y a une fontaine", "les années au cours desquelles il a travaillé"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Duquel</i> comes only after a preposition made with <i>de</i>: <i>à côté de, près de, au milieu de, au cours de, en face de, à cause de</i>. After a verb with plain <i>de</i>, keep <i>dont</i>: <i>le dossier dont je parle</i>, never <i>duquel je parle</i>. For people, use <i>qui</i> after a preposition: <i>la personne avec qui je travaille, l'employé à qui j'ai parlé</i> (<i>avec laquelle</i> is possible, but rarer). For a place, <i>où</i> or <i>dans lequel</i>: <i>la ville où je vis, la ville dans laquelle je vis</i>." },
+        { "t": "h", "text": "With no noun: ce à quoi" },
+        { "t": "list", "items": [
+          "<i>Ce à quoi je pense, c'est le prix.</i> What I'm thinking of is the price.",
+          "<i>C'est ce sur quoi nous comptons.</i> That's what we're counting on.",
+          "<i>Ce contre quoi ils se battent, c'est la fermeture.</i> What they are fighting against is the closure.",
+          "<i>Répondez avant le 30, sans quoi votre demande sera annulée.</i> Answer before the 30th, otherwise your request will be cancelled.",
+          "<i>Joignez un justificatif, faute de quoi le dossier ne sera pas traité.</i> Enclose proof, failing which the file will not be processed."
+        ] },
+        { "t": "p", "html": "After a preposition the verb often comes before a short subject: <i>les documents sur lesquels repose la décision</i>. <i>Lequel</i> after a preposition is written and careful French; in speech people often turn the sentence round: <i>le bureau où je travaille</i>." },
+        { "t": "ex", "items": [
+          { "x": "Voici les données sur lesquelles se fonde l'estimation du bureau d'études.", "en": "Here is the data on which the consultancy's estimate is based." },
+          { "x": "La réunion au cours de laquelle la région présentera l'étude aura lieu en janvier.", "en": "The meeting during which the region will present the study will take place in January." },
+          { "x": "Nous voudrions consulter le rapport et les annexes auxquelles il renvoie.", "en": "We would like to look at the report and the appendices it refers to." },
+          { "x": "C'est la raison pour laquelle nous demandons plus de transparence.", "en": "That's the reason why we are asking for more openness." },
+          { "x": "Ce à quoi nous tenons, c'est une estimation fondée sur des données réelles.", "en": "What we care about is an estimate based on real data." },
+          { "x": "Envoyez votre avis avant le 15, faute de quoi il ne sera pas pris en compte.", "en": "Send your opinion before the 15th, failing which it will not be taken into account." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>La raison pourquoi je vous écris</i> is wrong: <i>la raison pour laquelle je vous écris.</i><br><i>Le bureau que je travaille dans</i> is wrong: <i>le bureau dans lequel je travaille.</i><br><i>Le service à lequel</i> is wrong: <i>auquel.</i> <i>Le dossier duquel je parle</i> is wrong: <i>le dossier dont je parle.</i><br><i>Ce que je pense à</i> is wrong: <i>ce à quoi je pense.</i>" }
+      ],
+      "rules": [
+        "Preposition + lequel for things, agreeing: dans lequel, pour laquelle, sur lesquels",
+        "à + lequel = auquel, auxquels, auxquelles; à laquelle",
+        "duquel only after à côté de, au milieu de, au cours de; after plain de: dont",
+        "For people: preposition + qui: avec qui, à qui",
+        "With no noun: ce à quoi, ce sur quoi; sans quoi, faute de quoi"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "La raison ___ je vous écris est simple.", "options": ["pourquoi", "pour laquelle", "pour lequel"], "answer": 1, "why": "Raison is feminine: pour laquelle." },
+            { "q": "Que dit Karim de ces documents ?", "en": "What does Karim say about these documents?", "x": "Ce sont les documents sans lesquels la consultation n'a pas de sens.", "options": ["Ils rendent la consultation inutile.", "Sans eux, la consultation ne sert à rien.", "La consultation a déjà eu lieu."], "optionsEn": ["They make the consultation pointless.", "Without them, the consultation is pointless.", "The consultation has already taken place."], "answer": 1, "why": "Sans lesquels = without which." },
+            { "q": "Où se trouve la gare ?", "en": "Where is the station?", "x": "Voici le pont à côté duquel se trouve la gare.", "options": ["Sous le pont", "Près du pont", "Loin du pont"], "optionsEn": ["Under the bridge", "Next to the bridge", "Far from the bridge"], "answer": 1, "why": "À côté duquel = next to which." },
+            { "q": "Que se passe-t-il si on ne répond pas avant le 30 ?", "en": "What happens if you don't answer before the 30th?", "x": "Répondez avant le 30, faute de quoi votre demande sera annulée.", "options": ["Rien", "La demande est annulée.", "On reçoit un rappel."], "optionsEn": ["Nothing", "The request is cancelled.", "You get a reminder."], "answer": 1, "why": "Faute de quoi = failing which." },
+            { "q": "Le service ___ j'ai écrit ne m'a pas répondu.", "options": ["à lequel", "auquel", "duquel"], "answer": 1, "why": "Écrire à: auquel." },
+            { "q": "Le dossier ___ je parle est sur votre bureau.", "options": ["duquel", "dont", "de lequel"], "answer": 1, "why": "Parler de, plain de: dont." },
+            { "q": "the colleague I work with", "options": ["la collègue avec qui je travaille", "la collègue que je travaille avec", "la collègue avec quoi je travaille"], "answer": 0, "why": "A person after a preposition: avec qui." },
+            { "q": "What I'm thinking of is the price.", "options": ["Ce que je pense à, c'est le prix.", "Ce à quoi je pense, c'est le prix.", "Ce dont je pense, c'est le prix."], "answer": 1, "why": "Penser à: ce à quoi." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Preposition + lequel",
+          "help": "Write lequel in the right form (laquelle, lesquels, auquel, duquel ...), or dont, qui or quoi.",
+          "items": [
+            { "q": "C'est le bureau dans ___ je travaille.", "x": "lequel", "en": "It's the office I work in.", "why": "Bureau, masculine: dans lequel." },
+            { "q": "Voici la réunion à ___ j'ai assisté.", "x": "laquelle", "en": "Here's the meeting I attended.", "why": "Réunion, feminine: à laquelle." },
+            { "q": "Ce sont les questions ___ vous n'avez pas répondu.", "x": "auxquelles", "en": "These are the questions you didn't answer.", "why": "Répondre à + questions: auxquelles." },
+            { "q": "Les documents sur ___ repose l'étude ne sont pas publics.", "x": "lesquels", "en": "The documents the study rests on are not public.", "why": "Documents, masculine plural: sur lesquels." },
+            { "q": "La place au milieu de ___ il y a une fontaine est très ancienne.", "x": "laquelle", "en": "The square in the middle of which there's a fountain is very old.", "why": "Place, feminine: au milieu de laquelle." },
+            { "q": "Le dossier ___ nous avons besoin n'est pas prêt.", "x": "dont", "en": "The file we need isn't ready.", "why": "Avoir besoin de, plain de: dont." },
+            { "q": "L'employée avec ___ j'ai parlé était très aimable.", "x": "qui", "alts": ["laquelle"], "en": "The employee I spoke to was very kind.", "why": "A person: avec qui." },
+            { "q": "C'est ce sur ___ nous comptons.", "x": "quoi", "en": "That's what we're counting on.", "why": "No noun: ce sur quoi." },
+            { "q": "Les années au cours ___ Lucien a travaillé à l'usine ont changé sa vie.", "x": "desquelles", "en": "The years during which Lucien worked at the factory changed his life.", "why": "Au cours de + années: desquelles." },
+            { "q": "Le service ___ nous nous adressons est fermé le lundi.", "x": "auquel", "en": "The department we're dealing with is closed on Mondays.", "why": "S'adresser à: auquel." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "That is the reason I'm writing to you. (formal)", "x": "C'est la raison pour laquelle je vous écris.", "alts": ["Voilà la raison pour laquelle je vous écris.", "Voici la raison pour laquelle je vous écris.", "C'est pour cette raison que je vous écris."], "why": "La raison pour laquelle." },
+            { "en": "The documents the decision rests on are not public.", "x": "Les documents sur lesquels repose la décision ne sont pas publics.", "alts": ["Les documents sur lesquels la décision repose ne sont pas publics."], "why": "Sur lesquels; the verb may come first." },
+            { "en": "the meeting I attended", "x": "la réunion à laquelle j'ai assisté", "alts": ["La réunion à laquelle j'ai assisté"], "why": "Assister à: à laquelle." },
+            { "en": "the questions you didn't answer (formal)", "x": "les questions auxquelles vous n'avez pas répondu", "alts": ["Les questions auxquelles vous n'avez pas répondu"], "why": "Répondre à: auxquelles." },
+            { "en": "the person I work with", "x": "la personne avec qui je travaille", "alts": ["la personne avec laquelle je travaille", "La personne avec qui je travaille", "La personne avec laquelle je travaille"], "why": "A person: avec qui." },
+            { "en": "What I'm thinking of is the price.", "x": "Ce à quoi je pense, c'est le prix.", "why": "Penser à: ce à quoi." },
+            { "en": "Answer before Friday, otherwise your request will be cancelled. (formal)", "x": "Répondez avant vendredi, sans quoi votre demande sera annulée.", "alts": ["Répondez avant vendredi, faute de quoi votre demande sera annulée.", "Répondez avant vendredi, sinon votre demande sera annulée."], "why": "Sans quoi = otherwise." },
+            { "en": "the bridge next to which the station is", "x": "le pont à côté duquel se trouve la gare", "alts": ["le pont à côté duquel la gare se trouve", "Le pont à côté duquel se trouve la gare", "Le pont à côté duquel la gare se trouve", "le pont à côté duquel est la gare"], "why": "À côté de + lequel: à côté duquel." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Karim's letter",
+          "help": "Karim's letter to the region, before he rewrote it for the fourth time. One mistake in each line: put it right.",
+          "items": [
+            { "bad": "En tant que le président du comité des usagers, je me permets de vous écrire.", "x": "En tant que président du comité des usagers, je me permets de vous écrire.", "en": "As chair of the users' committee, I am writing to you.", "why": "En tant que takes no article." },
+            { "bad": "La raison pourquoi je vous écris est simple.", "x": "La raison pour laquelle je vous écris est simple.", "en": "The reason I am writing to you is simple.", "why": "La raison pour laquelle." },
+            { "bad": "Notre comité, à lequel plus de quarante usagers ont adhéré, souhaite comprendre l'étude.", "x": "Notre comité, auquel plus de quarante usagers ont adhéré, souhaite comprendre l'étude.", "en": "Our committee, which more than forty users have joined, wishes to understand the study.", "why": "Adhérer à: auquel." },
+            { "bad": "Nous voudrions consulter les documents que l'étude repose sur.", "x": "Nous voudrions consulter les documents sur lesquels repose l'étude.", "alts": ["Nous voudrions consulter les documents sur lesquels l'étude repose."], "en": "We would like to look at the documents the study rests on.", "why": "The preposition comes first: sur lesquels." },
+            { "bad": "Le dossier duquel nous parlons concerne des milliers d'usagers.", "x": "Le dossier dont nous parlons concerne des milliers d'usagers.", "en": "The file we are talking about concerns thousands of users.", "why": "Parler de, plain de: dont." },
+            { "bad": "Après être allé à la réunion de Valdahon, Aurélie Mougin et moi avons lu le dossier public.", "x": "Après être allés à la réunion de Valdahon, Aurélie Mougin et moi avons lu le dossier public.", "en": "After going to the meeting at Valdahon, Aurélie Mougin and I read the public file.", "why": "With être, agreement with the subject: allés." },
+            { "bad": "Il existe deux méthodes de comptage : nous ne savons pas quelle le bureau d'études a utilisée.", "x": "Il existe deux méthodes de comptage : nous ne savons pas laquelle le bureau d'études a utilisée.", "en": "There are two counting methods: we don't know which one the consultancy used.", "why": "No noun after it: laquelle." },
+            { "bad": "Si un formulaire pour remplir est nécessaire, pourriez-vous nous l'envoyer ?", "x": "Si un formulaire à remplir est nécessaire, pourriez-vous nous l'envoyer ?", "en": "If a form needs to be filled in, could you send it to us?", "why": "A thing to be done: à + infinitive." },
+            { "bad": "Vous trouverez ci-joint la liste des questions à lesquelles nous n'avons pas trouvé de réponse.", "x": "Vous trouverez ci-joint la liste des questions auxquelles nous n'avons pas trouvé de réponse.", "en": "Please find enclosed the list of questions to which we have found no answer.", "why": "À + lesquelles = auxquelles." },
+            { "bad": "Je vous serais reconnaissant si vous pouviez bien vouloir nous faire parvenir ces documents.", "x": "Je vous serais reconnaissant de bien vouloir nous faire parvenir ces documents.", "en": "I would be grateful if you would send us these documents.", "why": "Je vous serais reconnaissant de bien vouloir + infinitive." },
+            { "bad": "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, à l'expression de mes salutations distinguées.", "x": "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, l'expression de mes salutations distinguées.", "en": "Yours faithfully.", "why": "Agréer takes a direct object: agréer l'expression." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe a place that matters to you, or an office you often deal with: the room in which, the people with whom, the reason for which you go there.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "A preposition + lequel: dans lequel, pour laquelle, auquel", "type": "regex", "pattern": "(?<!\\p{L})(?:dans|sur|pour|avec|sans|par|sous|chez|vers|derri[èe]re|devant|entre|parmi|contre|[àa]|de)\\s+(?:lequel|laquelle|lesquel(?:s|les))(?!\\p{L})|(?<!\\p{L})(?:auquel|auxquel(?:s|les)|duquel|desquel(?:s|les))(?!\\p{L})", "flags": "iu" },
+                { "label": "A person after a preposition: avec qui, à qui", "type": "regex", "pattern": "(?<!\\p{L})(?:avec|[àa]|pour|chez|sans|de|par)\\s+qui(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Le lieu auquel je tiens le plus, c'est la bibliothèque de mon quartier, à Leeds. C'est une vieille maison derrière laquelle il y a un petit jardin. La salle dans laquelle je lis donne sur ce jardin. La bibliothécaire avec qui je parle le samedi connaît tous mes goûts. C'est la raison pour laquelle j'y vais chaque semaine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-04-l3",
+      "title": "Public services, forms and the letter of request",
+      "canDo": "describe with noun groups, deal with forms and offices, and write a formal letter of request",
+      "intro": "Noun groups that English makes with a compound or an -ing form, the words of offices and forms, and the formulas of a letter of request to an administration.",
+      "words": [
+        { "x": "un service public", "en": "a public service" },
+        { "x": "l'administration (f)", "en": "the administration, the civil service" },
+        { "x": "un fonctionnaire / une fonctionnaire", "en": "a civil servant" },
+        { "x": "un hôtel de région", "en": "the regional council's building" },
+        { "x": "la préfecture", "en": "the prefecture (State office in a département)" },
+        { "x": "le conseil régional", "en": "the regional council" },
+        { "x": "un élu / une élue", "en": "an elected representative" },
+        { "x": "une collectivité", "en": "a local authority" },
+        { "x": "les démarches administratives (f)", "en": "paperwork, formalities" },
+        { "x": "une pièce justificative", "en": "a supporting document" },
+        { "x": "un justificatif de domicile", "en": "proof of address" },
+        { "x": "une photocopie", "en": "a photocopy" },
+        { "x": "un délai de traitement", "en": "processing time" },
+        { "x": "traiter une demande", "en": "to process a request" },
+        { "x": "une permanence", "en": "office hours, an office open to the public" },
+        { "x": "une plateforme", "en": "a platform (online)" },
+        { "x": "un identifiant", "en": "a username, a login" },
+        { "x": "la dématérialisation", "en": "paperless procedures" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Noun groups" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["une chambre avec vue", "a room with a view"],
+          ["un train sans retard", "a train with no delay"],
+          ["une demande en ligne", "an online application"],
+          ["un billet à tarif réduit", "a reduced-price ticket"],
+          ["une salle d'attente", "a waiting room"],
+          ["un service de proximité", "a local service"],
+          ["un dossier en cours", "a file being processed"],
+          ["un formulaire à remplir", "a form to fill in"],
+          ["une pièce à joindre", "a document to enclose"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "French puts the main noun first and links the second word with a preposition: <i>de</i> for what kind (<i>une salle d'attente</i>), <i>avec</i> and <i>sans</i> for with and without, <i>en</i> for a state (<i>en ligne, en cours</i>). <i>À</i> + infinitive means <i>to be done</i>: <i>un formulaire à remplir, les documents à fournir</i>." },
+        { "t": "h", "text": "Offices and forms" },
+        { "t": "list", "items": [
+          "<i>la mairie</i> (town hall), <i>la préfecture</i> (the State's office), <i>le conseil régional</i> and <i>l'hôtel de région</i> (the region)",
+          "<i>un fonctionnaire, une élue, une collectivité</i> (a town, a département, a region as an authority)",
+          "<i>faire ses démarches, constituer un dossier</i>: to do your paperwork, to put a file together",
+          "<i>une pièce justificative, un justificatif de domicile, une photocopie et l'original</i>",
+          "<i>un numéro de dossier, une référence, un délai de traitement</i>; <i>la demande est en cours de traitement</i>",
+          "<i>une permanence, ouvert au public le mardi de 14 h à 17 h</i>",
+          "online: <i>s'identifier, un identifiant, un mot de passe, une plateforme, la dématérialisation</i>"
+        ] },
+        { "t": "h", "text": "The letter of request" },
+        { "t": "list", "items": [
+          "<i>Objet : demande de communication des documents de l'étude</i>. Subject: request for the documents of the study.",
+          "<i>En tant que président(e) du comité des usagers, je me permets de vous écrire afin de vous demander ...</i> As chair of the users' committee, I am writing to ask you ...",
+          "<i>Je vous serais reconnaissant(e) de bien vouloir me faire parvenir ...</i> I would be grateful if you would send me ...",
+          "<i>Pourriez-vous m'indiquer ... ?</i> Could you tell me ...?",
+          "<i>Vous trouverez ci-joint ...</i> Please find enclosed ...",
+          "<i>Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.</i> Yours faithfully."
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Pour votre demande en ligne, il faut joindre un justificatif de domicile de moins de trois mois.", "en": "For your online application, you must enclose proof of address less than three months old." },
+          { "x": "Le délai de traitement est de trois semaines : votre dossier est en cours.", "en": "The processing time is three weeks: your file is being processed." },
+          { "x": "La mairie tient une permanence le jeudi matin pour les démarches administratives.", "en": "The town hall has office hours on Thursday mornings for paperwork." },
+          { "x": "Je vous serais reconnaissante de bien vouloir me faire parvenir une photocopie du rapport.", "en": "I would be grateful if you would send me a photocopy of the report." },
+          { "x": "Depuis la dématérialisation, on s'identifie sur une plateforme avec un identifiant et un mot de passe.", "en": "Since procedures went paperless, you log in on a platform with a username and a password." },
+          { "x": "Les élus du conseil régional se réunissent à l'hôtel de région.", "en": "The elected members of the regional council meet at the regional council building." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Un formulaire pour remplir</i> is wrong: <i>un formulaire à remplir.</i><br><i>En tant que le président</i> is wrong: <i>en tant que président.</i><br><i>Je vous serais reconnaissant si vous pouviez bien vouloir</i> is wrong: <i>Je vous serais reconnaissant de bien vouloir.</i><br><i>Une application</i>, for a request, is wrong: <i>une demande</i> (une application is an app)." }
+      ],
+      "rules": [
+        "Noun groups: une salle d'attente, une demande en ligne, un train sans retard",
+        "à + infinitive = to be done: un formulaire à remplir, les pièces à joindre",
+        "en tant que + noun with no article: en tant que président",
+        "Je vous serais reconnaissant(e) de bien vouloir me faire parvenir ...",
+        "Vous trouverez ci-joint ...; Pourriez-vous m'indiquer ... ?"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Que faut-il faire du formulaire ?", "en": "What do you have to do with the form?", "x": "Vous trouverez ci-joint un formulaire à remplir.", "options": ["Le remplir", "Le lire seulement", "L'envoyer vide"], "optionsEn": ["Fill it in", "Only read it", "Send it back empty"], "answer": 0, "why": "À remplir = to be filled in." },
+            { "q": "Que veut dire « la permanence » ici ?", "en": "What does « la permanence » mean here?", "x": "La permanence de la mairie a lieu le mardi de 14 h à 17 h.", "options": ["Un employé qui ne part jamais", "Des heures où le bureau reçoit le public", "Une réunion du conseil municipal"], "optionsEn": ["An employee who never leaves", "Hours when the office receives the public", "A meeting of the town council"], "answer": 1, "why": "Une permanence = office hours." },
+            { "q": "Que demande l'auteur de la lettre ?", "en": "What is the writer of the letter asking?", "x": "Je vous serais reconnaissant de bien vouloir me faire parvenir le dossier.", "options": ["Il remercie pour le dossier reçu.", "Il demande qu'on lui envoie le dossier.", "Il envoie le dossier."], "optionsEn": ["He's thanking them for the file he received.", "He's asking them to send him the file.", "He's sending the file."], "answer": 1, "why": "Me faire parvenir = to send me." },
+            { "q": "Combien de temps faut-il attendre ?", "en": "How long do you have to wait?", "x": "Le délai de traitement est de trois semaines.", "options": ["Trois semaines pour envoyer la demande", "Trois semaines de retard", "Trois semaines avant qu'on traite la demande"], "optionsEn": ["Three weeks to send the request", "Three weeks late", "Three weeks before the request is processed"], "answer": 2, "why": "Le délai de traitement = processing time." },
+            { "q": "a form to fill in", "options": ["un formulaire pour remplir", "un formulaire à remplir", "un formulaire de remplir"], "answer": 1, "why": "To be done: à + infinitive." },
+            { "q": "You write as chair of a committee. Which is right?", "options": ["En tant que président du comité, ...", "En tant que le président du comité, ...", "Comme le président du comité, ..."], "answer": 0, "why": "En tant que + noun, no article." },
+            { "q": "The office asks for proof of address. What do you bring?", "options": ["un justificatif de domicile", "une preuve d'adresse", "une application"], "answer": 0, "why": "Un justificatif de domicile." },
+            { "q": "a room with a view", "options": ["une chambre à vue", "une chambre avec vue", "une chambre de vue"], "answer": 1, "why": "With: avec, no article." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Offices and forms",
+          "help": "One word in each gap. The English in brackets gives the meaning.",
+          "items": [
+            { "q": "un billet à tarif ___ (reduced)", "x": "réduit", "en": "a reduced-price ticket", "why": "Un billet à tarif réduit." },
+            { "q": "une demande en ___ (online)", "x": "ligne", "en": "an online application", "why": "En ligne." },
+            { "q": "Il faut ___ une pièce justificative au dossier. (to enclose)", "x": "joindre", "en": "You must enclose a supporting document with the file.", "why": "Joindre: to enclose." },
+            { "q": "Apportez un ___ de domicile. (proof)", "x": "justificatif", "en": "Bring proof of address.", "why": "Un justificatif de domicile." },
+            { "q": "Le ___ de traitement est d'un mois. (processing time)", "x": "délai", "en": "The processing time is one month.", "why": "Un délai de traitement." },
+            { "q": "Je vous serais ___ de bien vouloir me répondre. (grateful, a man)", "x": "reconnaissant", "en": "I would be grateful if you would answer me.", "why": "Reconnaissant, agreeing with the writer." },
+            { "q": "Pour vous connecter, entrez votre ___ et votre mot de passe. (username)", "x": "identifiant", "en": "To log in, enter your username and your password.", "why": "Un identifiant." },
+            { "q": "La ___ de la mairie est ouverte le mardi après-midi. (office hours)", "x": "permanence", "en": "The town hall's office hours are on Tuesday afternoons.", "why": "Une permanence." },
+            { "q": "Merci de nous faire ___ ces documents. (send)", "x": "parvenir", "en": "Please send us these documents.", "why": "Faire parvenir = to send." },
+            { "q": "Vous trouverez ci-joint une ___ de ma carte d'identité. (photocopy)", "x": "photocopie", "alts": ["copie"], "en": "Please find enclosed a photocopy of my identity card.", "why": "Une photocopie." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "a form to fill in", "x": "un formulaire à remplir", "alts": ["Un formulaire à remplir"], "why": "À + infinitive." },
+            { "en": "I would be grateful if you would send me the file. (formal, a man writing)", "x": "Je vous serais reconnaissant de bien vouloir me faire parvenir le dossier.", "alts": ["Je vous serais reconnaissant de bien vouloir m'envoyer le dossier.", "Je vous serais reconnaissant de me faire parvenir le dossier.", "Je vous serais reconnaissant de m'envoyer le dossier."], "why": "Je vous serais reconnaissant de bien vouloir ..." },
+            { "en": "As chair of the committee, I am writing to you. (a man)", "x": "En tant que président du comité, je vous écris.", "alts": ["En tant que président du comité, je me permets de vous écrire."], "why": "En tant que, no article." },
+            { "en": "Please find enclosed a photocopy of my contract.", "x": "Vous trouverez ci-joint une photocopie de mon contrat.", "alts": ["Vous trouverez ci-joint une copie de mon contrat.", "Veuillez trouver ci-joint une photocopie de mon contrat.", "Veuillez trouver ci-joint une copie de mon contrat."], "why": "Vous trouverez ci-joint ..." },
+            { "en": "The town hall is open to the public on Tuesdays.", "x": "La mairie est ouverte au public le mardi.", "alts": ["La mairie est ouverte au public les mardis.", "La mairie est ouverte au public tous les mardis."], "why": "Ouvert au public; le mardi = on Tuesdays." },
+            { "en": "The processing time is three weeks.", "x": "Le délai de traitement est de trois semaines.", "why": "Est de + length of time." },
+            { "en": "My request is being processed.", "x": "Ma demande est en cours de traitement.", "alts": ["Ma demande est en cours.", "Ma demande est en train d'être traitée."], "why": "En cours de traitement." },
+            { "en": "Could you tell me which documents to provide? (formal)", "x": "Pourriez-vous m'indiquer quels documents fournir ?", "alts": ["Pourriez-vous m'indiquer les documents à fournir ?", "Pourriez-vous m'indiquer quels documents je dois fournir ?", "Pourriez-vous me dire quels documents fournir ?", "Pourriez-vous me dire quels documents je dois fournir ?"], "why": "Pourriez-vous m'indiquer ... ?" }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "Write the right form of the word in brackets. These points come from units 2 and 3, and from A1 and A2.",
+          "items": [
+            { "q": "Après ___ la lettre quatre fois, Karim l'a enfin envoyée. (réécrire)", "x": "avoir réécrit", "en": "After rewriting the letter four times, Karim finally sent it.", "why": "Après + past infinitive: avoir réécrit." },
+            { "q": "Après ___ à la librairie, Leïla s'est assise au premier rang. (arriver)", "x": "être arrivée", "en": "After arriving at the bookshop, Leïla sat in the front row.", "why": "Arriver takes être; arrivée agrees with Leïla." },
+            { "q": "___ lu la lettre de la région, Karim l'a posée sur l'établi. (avoir, participle)", "x": "Ayant", "en": "Having read the region's letter, Karim put it down on the workbench.", "why": "The participle of avoir: ayant." },
+            { "q": "La soirée a été longue et ___. (fatiguer)", "x": "fatigante", "en": "The evening was long and tiring.", "why": "The adjective: fatigant, fatigante." },
+            { "q": "Quand la région ___ notre lettre, elle nous répondra. (recevoir, future perfect)", "x": "aura reçu", "en": "When the region has received our letter, it will answer us.", "why": "An earlier future action: aura reçu." },
+            { "q": "Dès que l'étude ___, la consultation commencera. (être publiée, future perfect)", "x": "aura été publiée", "en": "As soon as the study has been published, the consultation will begin.", "why": "Future perfect of a passive: aura été publiée." },
+            { "q": "Leïla ___ quatre-vingt-cinq ans. (to be)", "x": "a", "en": "Leïla is eighty-five.", "why": "Age takes avoir." },
+            { "q": "Les lettres ___ de la région sont toujours courtes. (officiel)", "x": "officielles", "en": "Official letters from the region are always short.", "why": "Adjective after the noun, agreeing: officielles." },
+            { "q": "Mathis n'aime pas ___ romans, mais il a pris celui-ci.", "x": "les", "en": "Mathis doesn't like novels, but he took this one.", "why": "After aimer, a general statement takes les." },
+            { "q": "Karim adore ___ histoire, surtout celle de la vallée.", "x": "l'", "en": "Karim loves history, especially the valley's.", "why": "A general statement: l'histoire." },
+            { "q": "Les lettres que Karim a ___ sont dans le dossier. (écrire)", "x": "écrites", "en": "The letters Karim wrote are in the file.", "why": "Que (les lettres) before avoir: écrites." },
+            { "q": "Les exemplaires que Théo a ___ étaient les derniers de la pile. (vendre)", "x": "vendus", "en": "The copies Théo sold were the last in the pile.", "why": "Que (les exemplaires) before avoir: vendus." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "un service public", "en": "a public service" },
+            { "x": "l'administration", "en": "the civil service" },
+            { "x": "un fonctionnaire", "en": "a civil servant" },
+            { "x": "la préfecture", "en": "the State's office in a département" },
+            { "x": "une collectivité", "en": "a local authority" },
+            { "x": "une élue", "en": "an elected representative" },
+            { "x": "la dématérialisation", "en": "paperless procedures" },
+            { "x": "une plateforme", "en": "an online platform" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write the opening of a formal letter of request to an office you deal with (a council, a bank, a school): the Objet line, who you are, the reason for which you write, and what you would like them to send you.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "The subject line: Objet :", "type": "regex", "pattern": "objet", "flags": "iu" },
+                { "label": "A request: je vous serais reconnaissant(e) de bien vouloir, pourriez-vous", "type": "regex", "pattern": "reconnaissante?|bien vouloir|pourriez-vous|auriez-vous", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Objet : demande de remboursement. Madame, Monsieur, en tant que cliente de votre banque depuis douze ans, je me permets de vous écrire au sujet de mon compte. La raison pour laquelle je vous écris est simple : des frais ont été prélevés deux fois en octobre. Je vous serais reconnaissante de bien vouloir me rembourser la somme payée en trop."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b2-04-story",
+      "title": "La langue des formulaires",
+      "band": "B2",
+      "recap": "Inès and Mathis are on trial at the shop, Inès has turned down Le Locle, and Nina has put a village woman who depends on the coach into her report.",
+      "cast": [
+        ["Nina", "from Leeds; teaches English in the evenings and reports for Julien's local radio"],
+        ["Karim", "history teacher, chair of the users' committee"],
+        ["Aurélie Mougin", "a nurse from Morteau who works in Switzerland, on the committee"],
+        ["Claire", "Théo's mother; runs the bookshop « Le Temps de lire »"],
+        ["Bruno", "Annie Lacroix's son"],
+        ["Sophie Brun", "publisher in Lyon"],
+        ["Leïla", "85, an old friend of Lucien's"],
+        ["Hélène Faivre", "regional councillor for transport"],
+        ["Théo, Inès, Mathis", "Claire's son and the two young watchmakers on trial at the shop"]
+      ],
+      "paras": [
+        [
+          { "x": "À la fin du mois d'octobre, le comité a décidé d'écrire à la région pour demander les documents sur lesquels reposerait l'étude.", "en": "At the end of October the committee decided to write to the region to ask for the documents on which the study would rest." },
+          { "x": "Karim a réécrit la lettre quatre fois. Il voulait savoir quels chiffres le bureau d'études utiliserait, de quelles sources ils viendraient, et sur quelles hypothèses tout le calcul était fondé.", "en": "Karim rewrote the letter four times. He wanted to know which figures the consultancy would use, which sources they would come from, and on which assumptions the whole calculation was based." },
+          { "x": "Chaque question était précise : c'était le genre de question à laquelle on ne peut pas répondre par une phrase toute faite.", "en": "Each question was precise: the kind of question you can't answer with a ready-made sentence." },
+          { "x": "Aurélie, qui était entrée au comité parce que ses horaires à l'hôpital ne correspondaient jamais à ceux des trains, l'a lue par-dessus son épaule, dans l'arrière-boutique.", "en": "Aurélie, who had joined the committee because her shifts at the hospital never matched the trains, read it over his shoulder in the back room." },
+          { "x": "Elle est très bien, ta lettre. Mais ils vont te répondre dans la langue des formulaires.", "en": "It's very good, your letter. But they'll answer you in the language of forms.", "s": "Aurélie" },
+          { "x": "Laquelle ?", "en": "Which one?", "s": "Karim" },
+          { "x": "Celle dans laquelle on dit non sans jamais l'écrire.", "en": "The one in which you say no without ever writing it.", "s": "Aurélie" }
+        ],
+        [
+          { "x": "Le même mois, « L'Été des montres », le roman d'Annie Lacroix, est enfin sorti en librairie.", "en": "The same month, « L'Été des montres », Annie Lacroix's novel, finally came out in the bookshops." },
+          { "x": "Le vendredi 29 octobre, la librairie de Claire, « Le Temps de lire », était pleine une demi-heure avant le début, et on avait poussé les tables pour mettre des chaises jusque devant la vitrine.", "en": "On Friday 29 October Claire's bookshop, « Le Temps de lire », was full half an hour before the start, and the tables had been pushed back to put chairs right up to the window." },
+          { "x": "Sophie Brun, dont la maison d'édition publiait le livre, était venue de Lyon, et Bruno a lu la première page du roman de sa mère d'une voix qui tremblait un peu.", "en": "Sophie Brun, whose publishing house was bringing out the book, had come from Lyon, and Bruno read the first page of his mother's novel in a voice that shook a little." },
+          { "x": "Au premier rang, à côté de Lucien, Leïla a levé la main.", "en": "In the front row, next to Lucien, Leïla raised her hand." },
+          { "x": "Lequel de ces hommes était mon Rachid ?", "en": "Which of these men was my Rachid?", "s": "Leïla" },
+          { "x": "Tout le monde savait qu'elle connaissait la réponse.", "en": "Everyone knew she knew the answer." },
+          { "x": "Saïd, madame. Vous le saviez.", "en": "Saïd, madame. You knew.", "s": "Bruno" },
+          { "x": "Je le savais. Mais je voulais l'entendre ici, devant tout le monde.", "en": "I knew. But I wanted to hear it here, in front of everyone.", "s": "Leïla" }
+        ],
+        [
+          { "x": "Parmi les invités, il y avait aussi Hélène Faivre, qui avait acheté le livre pour sa mère.", "en": "Among the guests was Hélène Faivre too, who had bought the book for her mother." },
+          { "x": "Nina s'est approchée d'elle avec son micro, puis, voyant son regard, elle l'a éteint.", "en": "Nina went up to her with her microphone, then, seeing the look on her face, switched it off." },
+          { "x": "Je vais vous dire la raison pour laquelle je ne peux rien vous dire. L'étude appartient au bureau d'études jusqu'à sa publication.", "en": "I'll tell you the reason why I can't tell you anything. The study belongs to the consultancy until it is published.", "s": "Hélène Faivre" },
+          { "x": "Avant, ce ne sont que des chiffres provisoires, sur lesquels personne ne doit fonder une opinion. Ce soir, je suis seulement une lectrice.", "en": "Until then they're only provisional figures, on which nobody should base an opinion. Tonight I'm just a reader.", "s": "Hélène Faivre" },
+          { "x": "Nina a hoché la tête. Elle comprenait, et cela l'agaçait un peu de comprendre.", "en": "Nina nodded. She understood, and it annoyed her a little to understand." }
+        ],
+        [
+          { "x": "Près de la porte, Théo, Inès et Mathis tenaient la table des ventes : Inès vendait, Théo rendait la monnaie, et Mathis rangeait les livres en piles parfaitement droites.", "en": "Near the door, Théo, Inès and Mathis ran the sales table: Inès sold, Théo gave the change, and Mathis stacked the books in perfectly straight piles." },
+          { "x": "À la fin de la soirée, il ne restait que quelques exemplaires, et Mathis, qui ne lisait jamais, en a emporté un chez lui.", "en": "By the end of the evening only a few copies were left, and Mathis, who never read, took one home." },
+          { "x": "Toi, tu lis des romans, maintenant ?", "en": "You read novels now?", "s": "Inès" },
+          { "x": "C'est une histoire d'horlogers. Ça me concerne, non ?", "en": "It's a story about watchmakers. It concerns me, doesn't it?", "s": "Mathis" },
+          { "x": "Inès a ri, et elle a glissé un marque-page dans son livre, à la première page.", "en": "Inès laughed, and slipped a bookmark into his book, at the first page." }
+        ],
+        [
+          { "x": "La réponse de la région est arrivée dix jours plus tard. Elle faisait quatre lignes.", "en": "The region's answer arrived ten days later. It was four lines long." },
+          { "x": "Les documents seraient publiés « en temps voulu », et la région remerciait le comité de l'intérêt qu'il portait à la ligne.", "en": "The documents would be published \"in due course\", and the region thanked the committee for the interest it took in the line." },
+          { "x": "Karim l'a lue debout dans l'arrière-boutique, puis il l'a posée sur l'établi.", "en": "Karim read it standing in the back room, then put it down on the workbench." },
+          { "x": "En temps voulu ! Ce sont pourtant les documents sans lesquels la consultation ne sera qu'un spectacle.", "en": "In due course! And yet these are the documents without which the consultation will be nothing but a show.", "s": "Karim" },
+          { "x": "Je te l'avais dit. La langue des formulaires.", "en": "I told you so. The language of forms.", "s": "Aurélie" }
+        ],
+        [
+          { "x": "Il y avait pourtant, à la fin de la lettre, une phrase que Nina a lue deux fois.", "en": "There was, however, a sentence at the end of the letter that Nina read twice." },
+          { "x": "« Madame Faivre a par ailleurs accepté de répondre aux questions de la radio locale au mois de novembre. »", "en": "\"Madame Faivre has also agreed to answer the local radio's questions in November.\"" }
+        ]
+      ],
+      "gloss": [
+        { "x": "reposer sur", "en": "to rest on, to be based on" },
+        { "x": "réécrire", "en": "to rewrite" },
+        { "x": "par-dessus son épaule", "en": "over his shoulder" },
+        { "x": "trembler", "en": "to shake, to tremble" },
+        { "x": "lever la main", "en": "to raise your hand" },
+        { "x": "s'approcher de", "en": "to go up to" },
+        { "x": "rendre la monnaie", "en": "to give the change" },
+        { "x": "une pile", "en": "a pile" },
+        { "x": "emporter", "en": "to take away" },
+        { "x": "en temps voulu", "en": "in due course" },
+        { "x": "porter de l'intérêt à", "en": "to take an interest in" },
+        { "x": "une consultation", "en": "here: a public consultation" },
+        { "x": "par ailleurs", "en": "also, moreover" },
+        { "x": "une phrase toute faite", "en": "a stock phrase, a ready-made sentence" },
+        { "x": "hocher la tête", "en": "to nod" },
+        { "x": "agacer", "en": "to annoy" },
+        { "x": "un marque-page", "en": "a bookmark" }
+      ],
+      "questions": [
+        { "q": "Que demande le comité à la région ?", "en": "What is the committee asking the region for?", "options": ["Une réunion publique avec Hélène Faivre en novembre", "Les documents sur lesquels reposera l'étude", "Des cars pour les villages"], "optionsEn": ["A public meeting with Hélène Faivre in November", "The documents the study will rest on", "Coaches for the villages"], "answer": 1 },
+        { "q": "Selon Aurélie, comment la région va-t-elle répondre ?", "en": "According to Aurélie, how will the region answer?", "options": ["Elle dira non sans l'écrire clairement.", "Elle enverra tous les documents demandés, avec les chiffres.", "Elle ne répondra pas du tout."], "optionsEn": ["It will say no without writing it clearly.", "It will send all the documents asked for, with the figures.", "It won't answer at all."], "answer": 0 },
+        { "q": "Qui a lu la première page du roman ?", "en": "Who read the first page of the novel?", "options": ["Sophie Brun", "Claire", "Bruno"], "optionsEn": ["Sophie Brun", "Claire", "Bruno"], "answer": 2 },
+        { "q": "Pourquoi Leïla pose-t-elle une question dont elle connaît la réponse ?", "en": "Why does Leïla ask a question she knows the answer to?", "options": ["Elle a oublié la réponse.", "Elle veut l'entendre devant tout le monde.", "Elle veut tester Bruno."], "optionsEn": ["She has forgotten the answer.", "She wants to hear it in front of everyone.", "She wants to test Bruno."], "answer": 1 },
+        { "q": "Pourquoi Hélène Faivre ne peut-elle rien dire ?", "en": "Why can't Hélène Faivre say anything?", "options": ["L'étude n'est pas encore publiée.", "Elle n'a pas lu l'étude.", "Elle n'aime pas parler à la radio locale."], "optionsEn": ["The study hasn't been published yet.", "She hasn't read the study.", "She doesn't like speaking on local radio."], "answer": 0 },
+        { "q": "Qu'a fait Mathis à la fin de la soirée ?", "en": "What did Mathis do at the end of the evening?", "options": ["Il a rangé la librairie.", "Il a emporté un exemplaire du roman.", "Il a acheté tous les livres qui restaient."], "optionsEn": ["He tidied the bookshop.", "He took a copy of the novel home.", "He bought all the books that were left."], "answer": 1 },
+        { "q": "Que pense Karim de la réponse de la région ?", "en": "What does Karim think of the region's answer?", "options": ["Qu'elle est honnête", "Que la consultation sera un spectacle", "Qu'elle arrive trop tôt, avant la fin de l'étude"], "optionsEn": ["That it's honest", "That the consultation will be a show", "That it has come too early, before the study is finished"], "answer": 1 },
+        { "q": "Qui a accepté de répondre aux questions de la radio en novembre ?", "en": "Who has agreed to answer the radio's questions in November?", "accept": ["Madame Faivre", "Hélène Faivre", "Mme Faivre", "Faivre", "la conseillère régionale", "Madame Hélène Faivre"] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b2-04-t1",
+      "title": "Les démarches en ligne : un progrès pour tous ?",
+      "band": "B2",
+      "paras": [
+        [
+          { "x": "Les démarches administratives se font de plus en plus en ligne. Est-ce un progrès pour tout le monde ? Trois lecteurs nous ont répondu.", "en": "Paperwork is done online more and more. Is it progress for everyone? Three readers answered us." }
+        ],
+        [
+          { "x": "Yanis, 27 ans, frontalier, Morteau", "en": "Yanis, 27, cross-border worker, Morteau" },
+          { "x": "Pour moi, c'est un vrai progrès. Je pars travailler en Suisse à cinq heures et demie, et je rentre quand tous les bureaux sont fermés.", "en": "For me it's real progress. I leave for work in Switzerland at half past five, and I get home when all the offices are closed." },
+          { "x": "Avant, pour la moindre démarche, je devais prendre un jour de congé.", "en": "Before, for the slightest bit of paperwork, I had to take a day off." },
+          { "x": "Aujourd'hui, je remplis le formulaire le soir, je joins mes justificatifs avec mon téléphone, et c'est réglé. Le mois dernier, j'ai changé l'adresse de ma carte grise dans le train, entre deux gares.", "en": "Now I fill in the form in the evening, I attach my documents with my phone, and it's sorted. Last month I changed the address on my car registration on the train, between two stations." },
+          { "x": "Bien sûr, il faut savoir lequel des sites est le bon : certains faux sites font payer des démarches gratuites. Mais avec un peu d'attention, on gagne un temps précieux.", "en": "Of course, you have to know which of the sites is the right one: some fake sites charge for procedures that are free. But with a little care you save precious time." }
+        ],
+        [
+          { "x": "Gilbert, 79 ans, retraité, un village du plateau", "en": "Gilbert, 79, retired, a village on the plateau" },
+          { "x": "Dans mon village, le bureau de poste a fermé, et la mairie n'ouvre plus que le jeudi matin. On me dit : « Tout est sur internet. »", "en": "In my village the post office has closed, and the town hall only opens on Thursday mornings now. People tell me: \"It's all on the internet.\"" },
+          { "x": "Mais je n'ai pas d'ordinateur, et chez moi, le téléphone capte à peine.", "en": "But I haven't got a computer, and at my house the phone hardly gets a signal." },
+          { "x": "Le mois dernier, j'ai voulu demander une aide pour le chauffage. Il fallait créer un identifiant, puis un mot de passe, puis répondre à des questions auxquelles je ne comprenais rien. J'ai abandonné.", "en": "Last month I wanted to apply for help with heating. I had to create a username, then a password, then answer questions I understood nothing of. I gave up." },
+          { "x": "Ma voisine m'a dit plus tard que j'y avais droit. Il faut qu'un service public réponde encore au téléphone, sinon des gens comme moi disparaîtront des dossiers.", "en": "My neighbour told me later that I was entitled to it. A public service has to go on answering the phone, otherwise people like me will disappear from the files." }
+        ],
+        [
+          { "x": "Nathalie, 46 ans, employée de mairie, Valdahon", "en": "Nathalie, 46, town hall employee, Valdahon" },
+          { "x": "Je vois les deux côtés tous les jours. Les formulaires en ligne sont mieux faits que les anciens : ils ne laissent rien oublier, et les dossiers sont traités plus vite.", "en": "I see both sides every day. Online forms are better designed than the old ones: they don't let you forget anything, and files are processed faster." },
+          { "x": "Mais le premier contact est difficile pour beaucoup de gens.", "en": "But the first contact is hard for a lot of people." },
+          { "x": "Le mardi après-midi, je tiens une permanence pendant laquelle j'aide les habitants à créer leur compte. Une fois que c'est fait, la plupart se débrouillent très bien seuls.", "en": "On Tuesday afternoons I hold office hours during which I help residents create their accounts. Once that's done, most of them manage very well on their own." },
+          { "x": "Il faut donc que les mairies gardent un accueil, au moins au début. Le problème, ce n'est pas le numérique. C'est de laisser les gens seuls devant un écran.", "en": "So town halls need to keep a front desk, at least at the start. The problem isn't digital services. It's leaving people alone in front of a screen." }
+        ]
+      ],
+      "gloss": [
+        { "x": "le moindre / la moindre", "en": "the slightest" },
+        { "x": "c'est réglé", "en": "it's sorted" },
+        { "x": "une carte grise", "en": "a car registration document" },
+        { "x": "un faux site", "en": "a fake website" },
+        { "x": "faire payer", "en": "to charge for" },
+        { "x": "capter", "en": "here: to get a signal" },
+        { "x": "à peine", "en": "hardly" },
+        { "x": "une aide", "en": "here: a benefit, financial help" },
+        { "x": "avoir droit à", "en": "to be entitled to" },
+        { "x": "un compte", "en": "here: an account (online)" },
+        { "x": "le numérique", "en": "digital technology, digital services" }
+      ],
+      "questions": [
+        { "q": "Qui pense que les formulaires en ligne sont meilleurs que les formulaires en papier ?", "en": "Who thinks online forms are better than paper ones?", "options": ["Yanis", "Gilbert", "Nathalie"], "optionsEn": ["Yanis", "Gilbert", "Nathalie"], "answer": 2 },
+        { "q": "Qui pense que certaines personnes ne reçoivent pas l'aide à laquelle elles ont droit ?", "en": "Who thinks some people don't get the help they are entitled to?", "options": ["Yanis", "Gilbert", "Nathalie"], "optionsEn": ["Yanis", "Gilbert", "Nathalie"], "answer": 1 },
+        { "q": "Qui pense qu'il faut se méfier de certains sites ?", "en": "Who thinks you have to be wary of some websites?", "options": ["Yanis", "Gilbert", "Nathalie"], "optionsEn": ["Yanis", "Gilbert", "Nathalie"], "answer": 0 },
+        { "q": "Qui pense que la difficulté se trouve surtout au début ?", "en": "Who thinks the difficulty comes mainly at the start?", "options": ["Yanis", "Gilbert", "Nathalie"], "optionsEn": ["Yanis", "Gilbert", "Nathalie"], "answer": 2 },
+        { "q": "Qui pense que les démarches en ligne lui évitent de perdre des jours de congé ?", "en": "Who thinks online procedures save him from losing days off?", "options": ["Yanis", "Gilbert", "Nathalie"], "optionsEn": ["Yanis", "Gilbert", "Nathalie"], "answer": 0 },
+        { "q": "Qui pense qu'un service public doit rester joignable par téléphone ?", "en": "Who thinks a public service must stay reachable by phone?", "options": ["Yanis", "Gilbert", "Nathalie"], "optionsEn": ["Yanis", "Gilbert", "Nathalie"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b2-04-t2",
+      "title": "La fin des guichets ?",
+      "band": "B2",
+      "exam": true,
+      "gaps": [
+        { "id": "A", "para": 2, "at": 3 },
+        { "id": "B", "para": 4, "at": 1 },
+        { "id": "C", "para": 5, "at": 3 }
+      ],
+      "paras": [
+        [
+          { "x": "Le dernier jour de juin, le bureau des services publics d'une petite ville du plateau, que nous appellerons Saint-Aubin, a fermé ses portes.", "en": "On the last day of June the public services office of a small town on the plateau, which we shall call Saint-Aubin, closed its doors." },
+          { "x": "Pendant vingt ans, Josiane, derrière son guichet, avait aidé les habitants à remplir leurs papiers : une demande de retraite, une carte grise, une aide au logement.", "en": "For twenty years Josiane, behind her counter, had helped the residents fill in their papers: a pension claim, a car registration, housing benefit." },
+          { "x": "Le lendemain, une affiche est apparue sur la porte, avec l'adresse d'un site internet et un numéro de téléphone.", "en": "The next day a poster appeared on the door, with the address of a website and a phone number." },
+          { "x": "Des dizaines de petites villes ressemblent aujourd'hui à Saint-Aubin.", "en": "Dozens of small towns look like Saint-Aubin today." }
+        ],
+        [
+          { "x": "Depuis quelques années, la plupart des démarches se font en ligne.", "en": "For some years now most procedures have been done online." },
+          { "x": "Carte grise, déclaration d'impôts, aide au logement : on remplit un formulaire à l'écran, on joint ses pièces justificatives, et on reçoit un numéro de dossier.", "en": "Car registration, tax return, housing benefit: you fill in a form on screen, you attach your supporting documents, and you get a file number." },
+          { "x": "Plus besoin de prendre un jour de congé pour aller faire la queue au guichet.", "en": "No more need to take a day off to go and queue at the counter." },
+          { "x": "L'administration appelle cela la dématérialisation : moins de papier, des dossiers traités plus vite, et des bureaux qu'on peut fermer.", "en": "The administration calls this dématérialisation: less paper, files processed faster, and offices that can be closed." }
+        ],
+        [
+          { "x": "Pour beaucoup, c'est un vrai progrès.", "en": "For many people it is real progress." },
+          { "x": "Les frontaliers qui partent avant l'aube et rentrent après la fermeture des bureaux font leurs démarches le soir, sur leur téléphone.", "en": "Cross-border workers who leave before dawn and get home after the offices close do their paperwork in the evening, on their phones." },
+          { "x": "Les jeunes parents n'ont plus besoin de faire garder leurs enfants pour aller à la préfecture.", "en": "Young parents no longer need to find someone to look after their children to go to the prefecture." },
+          { "x": "Les personnes qui se déplacent difficilement n'ont plus à prendre un car ou un taxi pour un simple formulaire.", "en": "People who have difficulty getting about no longer have to take a coach or a taxi for a mere form." },
+          { "x": "Et les services traitent souvent les demandes plus vite qu'autrefois.", "en": "And departments often process requests faster than they used to." }
+        ],
+        [
+          { "x": "D'autres usagers vivent la même réforme tout autrement.", "en": "Other users experience the same reform quite differently." },
+          { "x": "Ce sont souvent des personnes âgées, qui n'ont jamais eu d'ordinateur, ou des habitants des vallées, où la connexion est si lente qu'une page met plusieurs minutes à s'ouvrir.", "en": "They are often elderly people who have never had a computer, or people in the valleys, where the connection is so slow that a page takes several minutes to open." },
+          { "x": "Il y a aussi ceux qui lisent mal le français, et ceux qui ne savent pas auquel des services ils doivent s'adresser.", "en": "There are also those who read French badly, and those who don't know which of the departments they should apply to." },
+          { "x": "Un mot de passe oublié, une pièce au mauvais format, et le dossier reste bloqué.", "en": "A forgotten password, a document in the wrong format, and the file stays stuck." },
+          { "x": "Après deux ou trois essais, beaucoup referment l'ordinateur et ne recommencent pas.", "en": "After two or three attempts, many close the computer and don't try again." }
+        ],
+        [
+          { "x": "Entre ces deux mondes, un nouveau métier est apparu : médiateur numérique.", "en": "Between these two worlds a new job has appeared: digital helper." },
+          { "x": "Sandrine, une ancienne secrétaire, tient une permanence deux matinées par semaine dans la salle des fêtes d'un village voisin de Saint-Aubin.", "en": "Sandrine, a former secretary, holds office hours two mornings a week in the village hall of a village near Saint-Aubin." },
+          { "x": "Elle a commencé il y a trois ans, avec un ordinateur prêté par la mairie et une imprimante apportée de chez elle.", "en": "She started three years ago, with a computer lent by the town hall and a printer brought from home." },
+          { "x": "On vient la voir pour une retraite, un compte à créer, un courrier qu'on ne comprend pas.", "en": "People come to see her about a pension, an account to create, a letter they don't understand." },
+          { "x": "« Ce à quoi les gens tiennent, dit-elle, ce n'est pas l'ordinateur. C'est quelqu'un qui leur explique. »", "en": "\"What people care about,\" she says, \"isn't the computer. It's someone who explains things to them.\"" }
+        ],
+        [
+          { "x": "Pour les collectivités, le calcul paraît simple.", "en": "For local authorities the calculation seems simple." },
+          { "x": "Un bureau, c'est un loyer, du chauffage et des salaires ; un site, une fois construit, répond jour et nuit à des milliers de personnes.", "en": "An office means rent, heating and salaries; a website, once built, answers thousands of people day and night." },
+          { "x": "Les budgets sont serrés, et chaque fermeture se présente comme une économie.", "en": "Budgets are tight, and each closure is presented as a saving." },
+          { "x": "Mais on compte rarement ce que coûte un dossier abandonné : un rendez-vous manqué, un retard de paiement, un habitant qui se sent oublié.", "en": "But what an abandoned file costs is rarely counted: a missed appointment, a late payment, a resident who feels forgotten." },
+          { "x": "Moins de demandes, c'est aussi, pour l'administration, une économie dont personne ne parle.", "en": "Fewer applications also means, for the administration, a saving nobody talks about." }
+        ],
+        [
+          { "x": "Faut-il pour autant revenir aux files d'attente ? Personne ne le demande.", "en": "Does that mean we should go back to queues? Nobody is asking for that." },
+          { "x": "Le numérique est un outil formidable, et la plupart des usagers ne voudraient plus s'en passer.", "en": "Digital technology is a wonderful tool, and most users would not want to do without it any more." },
+          { "x": "Mais un service public n'est pas seulement un service : il est public, c'est-à-dire pour tous, y compris pour ceux pour lesquels un écran reste un mur.", "en": "But a public service is not just a service: it is public, that is, for everyone, including those for whom a screen remains a wall." },
+          { "x": "Garder un guichet ouvert deux matinées par semaine, avec une personne derrière, ce n'est peut-être pas un luxe.", "en": "Keeping a counter open two mornings a week, with a person behind it, is perhaps not a luxury." },
+          { "x": "C'est peut-être le prix à payer pour que personne ne reste dehors.", "en": "It is perhaps the price to pay so that nobody is left outside." }
+        ]
+      ],
+      "gloss": [
+        { "x": "une affiche", "en": "a poster" },
+        { "x": "une aide au logement", "en": "housing benefit" },
+        { "x": "une carte grise", "en": "a car registration document" },
+        { "x": "la déclaration d'impôts", "en": "the tax return" },
+        { "x": "faire la queue", "en": "to queue" },
+        { "x": "l'aube (f)", "en": "dawn" },
+        { "x": "faire garder", "en": "to have (children) looked after" },
+        { "x": "se déplacer", "en": "to get about" },
+        { "x": "une épreuve", "en": "here: an ordeal" },
+        { "x": "au mauvais format", "en": "in the wrong format" },
+        { "x": "un médiateur numérique / une médiatrice numérique", "en": "a digital helper (who helps people with online procedures)" },
+        { "x": "la salle des fêtes", "en": "the village hall" },
+        { "x": "prêter", "en": "to lend" },
+        { "x": "tenir à", "en": "to care about" },
+        { "x": "serré / serrée", "en": "tight" },
+        { "x": "pour autant", "en": "for all that, therefore" },
+        { "x": "se passer de", "en": "to do without" },
+        { "x": "la file d'attente", "en": "the queue" }
+      ],
+      "questions": [
+        { "q": "Dans quel paragraphe l'auteur explique-t-il pourquoi les collectivités préfèrent un site à un bureau ?", "en": "In which paragraph does the writer explain why local authorities prefer a website to an office?", "options": ["Paragraphe 2", "Paragraphe 6", "Paragraphe 3", "Paragraphe 7"], "optionsEn": ["Paragraph 2", "Paragraph 6", "Paragraph 3", "Paragraph 7"], "answer": 1 },
+        { "q": "Dans quel paragraphe parle-t-on des personnes pour qui les démarches en ligne sont plus faciles ?", "en": "In which paragraph are the people for whom online procedures are easier mentioned?", "options": ["Paragraphe 3", "Paragraphe 5", "Paragraphe 1", "Paragraphe 4"], "optionsEn": ["Paragraph 3", "Paragraph 5", "Paragraph 1", "Paragraph 4"], "answer": 0 },
+        { "q": "Dans quel paragraphe raconte-t-on la fin d'un lieu où l'on recevait le public ?", "en": "In which paragraph is the end of a place that received the public described?", "options": ["Paragraphe 5", "Paragraphe 7", "Paragraphe 2", "Paragraphe 1"], "optionsEn": ["Paragraph 5", "Paragraph 7", "Paragraph 2", "Paragraph 1"], "answer": 3 },
+        { "q": "Quelle phrase va dans le trou A ?", "en": "Which sentence goes in gap A?", "options": ["Pour eux, en revanche, chaque formulaire est une épreuve.", "Les impôts se déclarent aussi sur papier.", "C'est la raison pour laquelle les files d'attente ont disparu.", "Depuis, elle reçoit douze personnes par matinée."], "optionsEn": ["For them, on the other hand, every form is an ordeal.", "Taxes can also be declared on paper.", "That is the reason why the queues have disappeared.", "Since then she has seen twelve people a morning."], "answer": 2 },
+        { "q": "Quelle phrase va dans le trou B ?", "en": "Which sentence goes in gap B?", "options": ["C'est la raison pour laquelle les files d'attente ont disparu.", "Pour eux, en revanche, chaque formulaire est une épreuve.", "Depuis, elle reçoit douze personnes par matinée.", "Les impôts se déclarent aussi sur papier."], "optionsEn": ["That is the reason why the queues have disappeared.", "For them, on the other hand, every form is an ordeal.", "Since then she has seen twelve people a morning.", "Taxes can also be declared on paper."], "answer": 1 },
+        { "q": "Quelle phrase va dans le trou C ?", "en": "Which sentence goes in gap C?", "options": ["Les impôts se déclarent aussi sur papier.", "Depuis, elle reçoit douze personnes par matinée.", "Pour eux, en revanche, chaque formulaire est une épreuve.", "C'est la raison pour laquelle les files d'attente ont disparu."], "optionsEn": ["Taxes can also be declared on paper.", "Since then she has seen twelve people a morning.", "For them, on the other hand, every form is an ordeal.", "That is the reason why the queues have disappeared."], "answer": 1 },
+        { "q": "Qui aide les habitants à faire leurs démarches dans la salle des fêtes ?", "en": "Who helps residents with their paperwork in the village hall?", "options": ["Josiane, l'ancienne employée du guichet", "Une médiatrice numérique, Sandrine", "Un employé de la préfecture", "Les enfants des habitants"], "optionsEn": ["Josiane, the former counter clerk", "A digital helper, Sandrine", "An employee from the prefecture", "The residents' children"], "answer": 1 },
+        { "q": "Que veut montrer l'auteur ?", "en": "What does the writer want to show?", "options": ["Que le numérique est une erreur", "Que les bureaux coûtent trop cher aux petites communes du plateau", "Qu'il faut garder un accueil humain, sans refuser le numérique", "Que les jeunes n'ont plus besoin d'aide"], "optionsEn": ["That digital services are a mistake", "That offices cost too much for the small towns on the plateau", "That a human front desk must be kept, without rejecting digital services", "That young people no longer need help"], "answer": 2 },
+        { "q": "Que peut-on comprendre à propos des personnes qui abandonnent leurs démarches ?", "en": "What can we tell about the people who give up their paperwork?", "options": ["Elles trouvent toujours de l'aide ailleurs, auprès de leur famille.", "Elles ne reçoivent pas toujours ce à quoi elles ont droit.", "Elles reçoivent leur aide plus vite.", "Elles préfèrent les démarches en ligne."], "optionsEn": ["They always find help elsewhere, from their family.", "They don't always get what they are entitled to.", "They get their benefit faster.", "They prefer online procedures."], "answer": 1 },
+        { "q": "Quel mot du texte veut dire « le fait de ne plus utiliser de papier » ?", "en": "Which word in the text means \"no longer using paper\"?", "options": ["la dématérialisation", "une permanence", "un guichet", "une économie"], "optionsEn": ["la dématérialisation", "une permanence", "un guichet", "une économie"], "answer": 0 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b2-04-h1",
+      "title": "C'est très pratique",
+      "band": "B2",
+      "kind": "talk",
+      "speakersNote": "A journalist's weekly chronique on the local radio. She is being ironic.",
+      "paras": [
+        [
+          { "x": "Bonjour à tous. Cette semaine, j'ai vécu une grande aventure : j'ai renouvelé un document en ligne.", "en": "Hello, everyone. This week I had a great adventure: I renewed a document online.", "s": "Journaliste" },
+          { "x": "Je ne vous dirai pas lequel. Disons qu'il s'agit d'un papier très simple, dont j'avais besoin avant vendredi, et que j'avais reçu il y a dix ans au guichet de ma mairie, en dix minutes, avec un sourire.", "en": "I won't tell you which one. Let's say it's a very simple piece of paper, which I needed before Friday, and which I had been given ten years ago at the counter of my town hall, in ten minutes, with a smile.", "s": "Journaliste" },
+          { "x": "Cette fois, on m'a dit : « Faites-le en ligne, c'est très pratique. » J'ai donc ouvert mon ordinateur, pleine de confiance.", "en": "This time I was told: \"Do it online, it's very handy.\" So I opened my computer, full of confidence.", "s": "Journaliste" },
+          { "x": "Je précise que je ne suis pas contre le progrès. J'ai un téléphone, un ordinateur, et même une montre qui compte mes pas. Il était vingt et une heures, et j'avais prévu dix minutes.", "en": "I should point out that I'm not against progress. I have a phone, a computer, and even a watch that counts my steps. It was nine in the evening, and I had allowed ten minutes.", "s": "Journaliste" }
+        ],
+        [
+          { "x": "D'abord, il a fallu créer un compte. Le site m'a demandé un identifiant, puis un mot de passe d'au moins douze caractères, avec une majuscule, un chiffre et un signe spécial. Très pratique.", "en": "First I had to create an account. The site asked me for a username, then a password of at least twelve characters, with a capital letter, a number and a special sign. Very handy.", "s": "Journaliste" },
+          { "x": "Ensuite, il m'a demandé un justificatif de domicile de moins de trois mois. J'en avais un, mais le site n'acceptait que les fichiers de moins de deux mégaoctets. Le mien en faisait trois.", "en": "Then it asked me for proof of address less than three months old. I had one, but the site only accepted files under two megabytes. Mine was three.", "s": "Journaliste" },
+          { "x": "J'ai passé une heure à le rendre plus petit. Très, très pratique.", "en": "I spent an hour making it smaller. Very, very handy.", "s": "Journaliste" },
+          { "x": "Puis est venue la question à laquelle je n'ai jamais trouvé de réponse : « Votre situation a-t-elle changé depuis votre dernière demande ? »", "en": "Then came the question I never found an answer to: \"Has your situation changed since your last application?\"", "s": "Journaliste" },
+          { "x": "En dix ans, j'ai déménagé deux fois, j'ai changé de métier et j'ai eu un enfant. Le site proposait deux cases : oui ou non. Aucune pour « ça dépend ».", "en": "In ten years I've moved twice, changed jobs and had a child. The site offered two boxes: yes or no. None for \"it depends\".", "s": "Journaliste" },
+          { "x": "J'ai cliqué sur l'aide. L'aide m'a proposé une foire aux questions, dans laquelle il y avait quarante questions, mais pas la mienne. Très pratique, vraiment.", "en": "I clicked on help. Help offered me a list of frequently asked questions, in which there were forty questions, but not mine. Very handy, really.", "s": "Journaliste" }
+        ],
+        [
+          { "x": "Au bout de trois soirs, j'ai fait une chose très moderne : j'ai téléphoné.", "en": "After three evenings I did something very modern: I phoned.", "s": "Journaliste" },
+          { "x": "Quarante minutes de musique d'attente. Puis une voix humaine, celle d'une employée du service auquel j'écrivais depuis trois jours sans réponse.", "en": "Forty minutes of hold music. Then a human voice, that of an employee of the department I had been writing to for three days without an answer.", "s": "Journaliste" },
+          { "x": "Elle a tout compris en deux minutes : « Votre dossier est bloqué parce que vous avez coché oui. Cochez non, et tout ira bien. »", "en": "She understood everything in two minutes: \"Your file is stuck because you ticked yes. Tick no, and everything will be fine.\"", "s": "Journaliste" },
+          { "x": "Je lui ai demandé ce que je devais faire si ma situation avait vraiment changé. Elle a ri. « Alors, venez me voir. Mais dépêchez-vous : notre accueil ferme en janvier. »", "en": "I asked her what I should do if my situation really had changed. She laughed. \"Then come and see me. But hurry: our front desk closes in January.\"", "s": "Journaliste" },
+          { "x": "Je l'ai remerciée trois fois. Je crois que je l'aurais embrassée, si elle n'avait pas été à cent kilomètres.", "en": "I thanked her three times. I think I'd have hugged her if she hadn't been a hundred kilometres away.", "s": "Journaliste" }
+        ],
+        [
+          { "x": "Voilà. Mon document est arrivé jeudi. Je suis donc très contente, et je ne voudrais surtout pas avoir l'air de me plaindre.", "en": "There you are. My document arrived on Thursday. So I'm very happy, and I certainly wouldn't want to seem to be complaining.", "s": "Journaliste" },
+          { "x": "Je ne critique personne : ceux qui ont construit ce site ont sûrement fait de leur mieux, avec le budget qu'on leur avait donné.", "en": "I'm not criticising anyone: the people who built this site surely did their best, with the budget they had been given.", "s": "Journaliste" },
+          { "x": "Ce que je retiens de tout cela, c'est que le site n'était pas le problème. Il est très utile pour les questions simples, celles pour lesquelles on n'a besoin de personne.", "en": "What I take from all this is that the site wasn't the problem. It's very useful for simple questions, the ones for which you need nobody.", "s": "Journaliste" },
+          { "x": "Mais pour toutes les autres, il faut quelqu'un à qui parler. Et ce quelqu'un, je l'ai trouvé au bout du fil, dans un bureau qui va fermer.", "en": "But for all the others you need someone to talk to. And I found that someone at the other end of the line, in an office that is going to close.", "s": "Journaliste" },
+          { "x": "Je suppose que c'est très pratique aussi. À la semaine prochaine.", "en": "I suppose that's very handy too. Until next week.", "s": "Journaliste" }
+        ]
+      ],
+      "gloss": [
+        { "x": "renouveler", "en": "to renew" },
+        { "x": "un caractère", "en": "here: a character (letter or sign)" },
+        { "x": "une majuscule", "en": "a capital letter" },
+        { "x": "un mégaoctet", "en": "a megabyte" },
+        { "x": "la musique d'attente", "en": "hold music" },
+        { "x": "avoir l'air de", "en": "to seem to" },
+        { "x": "se plaindre", "en": "to complain" },
+        { "x": "retenir", "en": "here: to take away (a lesson)" },
+        { "x": "au bout du fil", "en": "at the other end of the line" },
+        { "x": "un pas", "en": "a step" },
+        { "x": "une foire aux questions", "en": "a list of frequently asked questions" },
+        { "x": "faire de son mieux", "en": "to do your best" }
+      ],
+      "questions": [
+        { "q": "Quand la journaliste dit que le site est « très pratique », que pense-t-elle vraiment ?", "en": "When the journalist says the site is \"very handy\", what does she really think?", "options": ["Qu'il est vraiment facile à utiliser", "Qu'il est compliqué et pénible", "Qu'elle n'a pas eu le temps de l'essayer"], "optionsEn": ["That it's really easy to use", "That it's complicated and tiresome", "That she hasn't had time to try it"], "answer": 1 },
+        { "q": "Comment s'était passée la même démarche il y a dix ans ?", "en": "How had the same procedure gone ten years ago?", "options": ["Vite et agréablement, au guichet de la mairie", "En trois soirs, sur internet", "Par téléphone, après une longue attente"], "optionsEn": ["Quickly and pleasantly, at the town hall counter", "In three evenings, on the internet", "By phone, after a long wait"], "answer": 0 },
+        { "q": "Quel problème a-t-elle eu avec son justificatif de domicile ?", "en": "What problem did she have with her proof of address?", "options": ["Il avait plus de trois mois, et le site l'a refusé.", "Elle n'en avait pas.", "Le fichier était trop lourd."], "optionsEn": ["It was more than three months old, and the site refused it.", "She didn't have one.", "The file was too big."], "answer": 2 },
+        { "q": "Pourquoi la question sur sa situation l'a-t-elle gênée ?", "en": "Why did the question about her situation bother her?", "options": ["Elle ne comprenait pas les mots de la question, trop techniques.", "Sa vie avait trop changé pour un oui ou un non.", "Le site ne posait aucune question."], "optionsEn": ["She didn't understand the words of the question, too technical.", "Her life had changed too much for a yes or a no.", "The site asked no questions."], "answer": 1 },
+        { "q": "Qu'est-ce qui a finalement débloqué son dossier ?", "en": "What finally got her file moving?", "options": ["Un coup de téléphone à une employée", "Un nouveau mot de passe", "Une visite au guichet de sa mairie, le lendemain"], "optionsEn": ["A phone call to an employee", "A new password", "A visit to her town hall's front desk, the next day"], "answer": 0 },
+        { "q": "Quand elle dit qu'elle ne voudrait pas « avoir l'air de se plaindre », que fait-elle en réalité ?", "en": "When she says she wouldn't want \"to seem to be complaining\", what is she really doing?", "options": ["Elle remercie le site.", "Elle se plaint, avec humour.", "Elle s'excuse auprès des auditeurs."], "optionsEn": ["She's thanking the site.", "She's complaining, with humour.", "She's apologising to the listeners."], "answer": 1 },
+        { "q": "Quelle est sa conclusion sur les services publics ?", "en": "What is her conclusion about public services?", "options": ["Le site suffit pour toutes les démarches, même difficiles.", "Il faudrait fermer les bureaux plus vite.", "Il faut garder quelqu'un à qui parler."], "optionsEn": ["The site is enough for all procedures, even difficult ones.", "Offices should be closed faster.", "Someone to talk to must be kept."], "answer": 2 }
+      ]
+    },
+    {
+      "id": "b2-04-h2",
+      "title": "Réunion d'information à la mairie",
+      "band": "B2",
+      "kind": "talk",
+      "once": true,
+      "speakersNote": "A town hall employee opens an information evening on online procedures. You will hear it once: fill in the gaps as you listen.",
+      "paras": [
+        [
+          { "x": "Bonsoir à tous, et merci d'être venus si nombreux par ce temps.", "en": "Good evening, everyone, and thank you for coming in such numbers in this weather.", "s": "Employée" },
+          { "x": "Je travaille à l'accueil de la mairie, et ce soir, je vais vous présenter les démarches que vous pouvez désormais faire en ligne.", "en": "I work at the town hall's front desk, and tonight I'm going to present the procedures you can now do online.", "s": "Employée" }
+        ],
+        [
+          { "x": "Sur le site de la commune, vous pouvez déjà inscrire vos enfants à la cantine, réserver une salle pour une fête de famille, ou demander un acte de naissance.", "en": "On the town's website you can already register your children for school lunches, book a hall for a family party, or ask for a birth certificate.", "s": "Employée" },
+          { "x": "À partir du mois de janvier, vous pourrez aussi payer en ligne les factures de l'eau.", "en": "From January you will also be able to pay your water bills online.", "s": "Employée" },
+          { "x": "Pour tout ce qui concerne les papiers d'identité, en revanche, il faudra toujours prendre rendez-vous et venir en personne.", "en": "For everything concerning identity papers, on the other hand, you will still have to make an appointment and come in person.", "s": "Employée" }
+        ],
+        [
+          { "x": "Nous savons que ce n'est pas facile pour tout le monde. C'est la raison pour laquelle nous ouvrons, à partir du mois de novembre, une permanence d'aide.", "en": "We know it isn't easy for everyone. That's why, from November, we are opening a help desk.", "s": "Employée" },
+          { "x": "Elle aura lieu chaque mardi, de 14 h à 17 h, dans la salle des mariages, au premier étage, dans laquelle nous avons installé six ordinateurs.", "en": "It will be every Tuesday, from 2 to 5 pm, in the wedding room on the first floor, where we have set up six computers.", "s": "Employée" },
+          { "x": "Chaque rendez-vous dure vingt minutes. Si vous avez besoin de plus de temps, vous pourrez revenir la semaine suivante.", "en": "Each appointment lasts twenty minutes. If you need more time, you can come back the following week.", "s": "Employée" },
+          { "x": "Nous serons deux à vous accueillir : moi-même, et un jeune en service civique, qui connaît très bien les téléphones.", "en": "There will be two of us to welcome you: myself, and a young person doing civic service, who knows phones very well.", "s": "Employée" }
+        ],
+        [
+          { "x": "Le jour du rendez-vous, n'oubliez pas d'apporter votre pièce d'identité, un justificatif de domicile de moins de trois mois, et, si vous en avez un, votre identifiant.", "en": "On the day of the appointment, don't forget to bring your identity document, proof of address less than three months old and, if you have one, your username.", "s": "Employée" },
+          { "x": "Si vous avez oublié votre mot de passe, ce n'est pas grave : c'est même le problème que nous rencontrons le plus souvent.", "en": "If you've forgotten your password, it doesn't matter: it's actually the problem we come across most often.", "s": "Employée" },
+          { "x": "Venez de préférence avec votre propre téléphone, si vous en avez un : c'est souvent sur lui que les problèmes se posent.", "en": "Preferably come with your own phone, if you have one: that's often where the problems arise.", "s": "Employée" },
+          { "x": "Pour prendre rendez-vous, appelez l'accueil ou passez nous voir. Le numéro est sur la feuille qu'on vous a remise à l'entrée.", "en": "To make an appointment, call the front desk or drop in. The number is on the sheet you were given at the door.", "s": "Employée" },
+          { "x": "Maintenant, je réponds volontiers à vos questions.", "en": "Now I'll gladly answer your questions.", "s": "Employée" }
+        ]
+      ],
+      "gloss": [
+        { "x": "un acte de naissance", "en": "a birth certificate" },
+        { "x": "en personne", "en": "in person" },
+        { "x": "la salle des mariages", "en": "the wedding room (in a town hall)" },
+        { "x": "remettre", "en": "here: to hand" },
+        { "x": "un jeune en service civique", "en": "a young person doing civic service (a paid volunteer post)" }
+      ],
+      "questions": [
+        { "q": "Sur le site, on peut inscrire ses enfants à la ______.", "en": "Gap: on the website you can register your children for ______.", "accept": ["cantine", "la cantine"] },
+        { "q": "La permanence d'aide ouvre au mois de ______.", "en": "Gap: the help desk opens in ______.", "accept": ["novembre", "Novembre"] },
+        { "q": "Elle a lieu ______.", "en": "Gap: it takes place ______ (which day).", "accept": ["chaque mardi", "le mardi", "mardi", "tous les mardis", "les mardis"] },
+        { "q": "Elle est ouverte de ______.", "en": "Gap: it is open from ______.", "accept": ["14 h à 17 h", "14h à 17h", "14 heures à 17 heures", "quatorze heures à dix-sept heures", "14 h a 17 h"] },
+        { "q": "Elle se tient dans la ______, au premier étage.", "en": "Gap: it is held in the ______, on the first floor.", "accept": ["salle des mariages", "la salle des mariages"] },
+        { "q": "La salle compte ______ ordinateurs.", "en": "Gap: the room has ______ computers.", "accept": ["six", "6"] },
+        { "q": "Chaque rendez-vous dure ______ minutes.", "en": "Gap: each appointment lasts ______ minutes.", "accept": ["vingt", "20"] },
+        { "q": "Il faut apporter un ______ de moins de trois mois.", "en": "Gap: you must bring a ______ less than three months old.", "accept": ["justificatif de domicile", "justificatif"] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b2-04-d1",
+      "title": "Karim's letter and the region's answer",
+      "lines": [
+        { "x": "En tant que président du comité des usagers, je me permets de vous écrire.", "en": "As chair of the users' committee, I am writing to you." },
+        { "x": "La raison pour laquelle je vous écris concerne l'étude sur la ligne.", "en": "The reason I am writing to you concerns the study on the line." },
+        { "x": "Nous souhaitons consulter les documents sur lesquels repose cette étude.", "en": "We wish to look at the documents on which this study rests." },
+        { "x": "Le dossier dont nous parlons concerne des milliers d'habitants de la vallée.", "en": "The file we are talking about concerns thousands of people in the valley." },
+        { "x": "Vous trouverez ci-joint les questions auxquelles nous n'avons pas trouvé de réponse.", "en": "Please find enclosed the questions to which we have found no answer." },
+        { "x": "Ce à quoi nous tenons avant tout, c'est la transparence.", "en": "What we care about above all is openness." },
+        { "x": "Je vous serais reconnaissant de bien vouloir nous faire parvenir ces documents.", "en": "I would be grateful if you would send us these documents." },
+        { "x": "Faute de quoi, la consultation n'aura aucun sens pour les usagers.", "en": "Failing which, the consultation will mean nothing to the users." },
+        { "x": "Les documents sur lesquels repose l'étude seront publiés en temps voulu.", "en": "The documents on which the study rests will be published in due course." },
+        { "x": "La région vous remercie de l'intérêt que vous portez à la ligne.", "en": "The region thanks you for the interest you take in the line." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b2-04-tr1",
+      "title": "The committee's letter in short",
+      "intro": "Karim writes to the region. Formal: vous. Karim is a man, so reconnaissant. The study: l'étude; the consultancy: le bureau d'études; to rest on: reposer sur.",
+      "lines": [
+        { "en": "As chair of the users' committee, I am writing to you about the study on the line.", "x": "En tant que président du comité des usagers, je vous écris au sujet de l'étude sur la ligne.", "alts": ["En tant que président du comité des usagers, je me permets de vous écrire au sujet de l'étude sur la ligne.", "En tant que président du comité des usagers, je vous écris à propos de l'étude sur la ligne.", "En tant que président du comité des usagers, je vous écris concernant l'étude sur la ligne."] },
+        { "en": "We would like to look at the documents on which the study rests.", "x": "Nous souhaiterions consulter les documents sur lesquels repose l'étude.", "alts": ["Nous voudrions consulter les documents sur lesquels repose l'étude.", "Nous aimerions consulter les documents sur lesquels repose l'étude.", "Nous souhaiterions consulter les documents sur lesquels l'étude repose.", "Nous voudrions consulter les documents sur lesquels l'étude repose.", "Nous aimerions consulter les documents sur lesquels l'étude repose."] },
+        { "en": "Which figures and which sources has the consultancy used?", "x": "Quels chiffres et quelles sources le bureau d'études a-t-il utilisés ?", "alts": ["Quels chiffres et quelles sources est-ce que le bureau d'études a utilisés ?"] },
+        { "en": "I would be grateful if you would send them to us before 30 November.", "x": "Je vous serais reconnaissant de bien vouloir nous les faire parvenir avant le 30 novembre.", "alts": ["Je vous serais reconnaissant de bien vouloir nous les envoyer avant le 30 novembre.", "Je vous serais reconnaissant de nous les faire parvenir avant le 30 novembre.", "Je vous serais reconnaissant de nous les envoyer avant le 30 novembre."] },
+        { "en": "Failing which, the consultation will have no meaning.", "x": "Faute de quoi, la consultation n'aura aucun sens.", "alts": ["Faute de quoi, la consultation n'aura pas de sens.", "Sans quoi, la consultation n'aura aucun sens.", "Sans quoi, la consultation n'aura pas de sens."] },
+        { "en": "Yours faithfully. (Dear Sir or Madam, the formal closing)", "x": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "alts": ["Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b2-04-b1",
+      "title": "Leïla at the launch",
+      "sents": [
+        { "x": "Au lancement du livre, Leïla s'est assise au premier rang, à côté de Lucien.", "en": "At the book launch, Leïla sat in the front row, next to Lucien." },
+        { "x": "Elle a demandé lequel des hommes du roman était son mari.", "en": "She asked which of the men in the novel was her husband." },
+        { "x": "Elle connaissait la réponse : c'était Saïd, le personnage pour lequel Annie avait pris Rachid comme modèle.", "en": "She knew the answer: it was Saïd, the character for whom Annie had taken Rachid as a model." },
+        { "x": "Elle voulait aussi comprendre la raison pour laquelle Annie avait écrit ce livre.", "en": "She also wanted to understand the reason why Annie had written this book." },
+        { "x": "Bruno lui a montré la page sur laquelle Saïd s'abrite sous le parapluie de Luc.", "en": "Bruno showed her the page on which Saïd shelters under Luc's umbrella." },
+        { "x": "Leïla a reconnu la rue au milieu de laquelle ils avaient marché, cet été-là.", "en": "Leïla recognised the street down the middle of which they had marched that summer." },
+        { "x": "« C'est le livre que j'attendais », a-t-elle dit, et elle l'a serré contre elle.", "en": "\"It's the book I was waiting for,\" she said, and she held it close." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b2-04-s1",
+      "title": "At the help desk: the office is closing",
+      "brief": "You are at the front desk of a small public services office. The employee says everything will be done online and the office will close in January. Say vous. Each time she objects, grant her a point, then answer for the people the website leaves out, and end with a compromise.",
+      "turns": [
+        {
+          "npc": "Je vous préviens : à partir de janvier, ce bureau ferme. Tout se fera en ligne. C'est plus simple pour tout le monde.",
+          "npcEn": "I'm warning you: from January this office is closing. Everything will be done online. It's simpler for everyone.",
+          "intent": "Grant her that the website works for most people, but say some people have no internet or no computer.",
+          "accept": ["C'est vrai, le site marche bien pour la plupart des gens. Mais certains n'ont pas internet.", "Je vous l'accorde, pour beaucoup c'est plus simple. Pourtant, il y a des habitants qui n'ont pas d'ordinateur.", "Certes, le site fonctionne. Mais dans les villages, la connexion est très lente."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant her a point: c'est vrai, je vous l'accorde" },
+            { "type": "regex", "pattern": "internet|ordinateur|connexion|r[ée]seau|en ligne|[ée]cran|t[ée]l[ée]phone", "flags": "iu", "label": "those with no internet or computer" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Ceux qui n'ont pas internet peuvent se faire aider par leurs enfants.",
+          "npcEn": "Those who haven't got the internet can get their children to help them.",
+          "intent": "Grant her that some can, but say that not everyone has family nearby, and that some people read French badly.",
+          "accept": ["C'est possible pour certains. Mais tout le monde n'a pas de famille près de chez soi, et certains lisent mal le français.", "Vous avez raison, quand les enfants habitent à côté. Mais beaucoup de personnes âgées vivent seules.", "D'accord, mais il y a aussi des gens qui ne lisent pas bien le français."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant her a point" },
+            { "type": "regex", "pattern": "famille|enfants|seule?s?|fran[çc]ais|lire|lisent|loin", "flags": "iu", "label": "no family nearby, French read badly" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Un bureau ouvert tous les jours, c'est un loyer, du chauffage, deux salaires. Nous n'avons plus le budget.",
+          "npcEn": "An office open every day means rent, heating, two salaries. We no longer have the budget.",
+          "intent": "Grant her the cost, but say that a closed office costs too: people give up the help they are entitled to.",
+          "accept": ["Je vous l'accorde, un bureau coûte cher. Mais quand il ferme, des gens renoncent aux aides auxquelles ils ont droit.", "C'est vrai, le budget compte. Pourtant, un dossier abandonné coûte aussi quelque chose.", "Certes, mais fermer coûte cher aussi : certains abandonneront leurs démarches."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant her a point" },
+            { "type": "regex", "pattern": "co[ûu]t|cher|droit|aide|abandon|renonc", "flags": "iu", "label": "a closure costs too: rights given up" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Et le personnel ? Personne ne veut travailler deux matinées par semaine dans un village.",
+          "npcEn": "And the staff? Nobody wants to work two mornings a week in a village.",
+          "intent": "Grant her that it may be hard to find someone, but suggest that the town hall staff could take turns.",
+          "accept": ["C'est peut-être difficile, je vous l'accorde. Mais les employés de la mairie pourraient venir à tour de rôle.", "Vous avez raison, ce n'est pas facile. Pourtant, une employée de la mairie pourrait tenir une permanence.", "C'est possible. Mais le personnel de la mairie pourrait s'en occuper."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant her a point" },
+            { "type": "regex", "pattern": "mairie|employ[ée]|personnel|permanence|b[ée]n[ée]vole|m[ée]diat", "flags": "iu", "label": "the town hall staff could do it" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Alors, qu'est-ce que vous proposez ? Il faut bien faire des économies.",
+          "npcEn": "So what do you suggest? Savings have to be made.",
+          "intent": "Grant her that savings must be made, then propose keeping the office open two mornings a week, with help for the forms.",
+          "accept": ["Je vous l'accorde. Je propose de garder le bureau ouvert deux matinées par semaine, avec quelqu'un pour aider à remplir les formulaires.", "C'est vrai. Alors pourquoi ne pas ouvrir deux matins par semaine seulement ?", "D'accord pour les économies. On pourrait garder une permanence deux matinées par semaine."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant her a point" },
+            { "type": "regex", "pattern": "deux|matin|matin[ée]e|permanence|par semaine", "flags": "iu", "label": "two mornings a week" },
+            { "type": "regex", "pattern": "propos|pourrai(?:t|ent|s)|pourrions|pourquoi ne pas|il faudrait|garder", "flags": "iu", "label": "a proposal: je propose, on pourrait" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Deux matinées ... Et lesquelles ? Le lundi, personne ne vient.",
+          "npcEn": "Two mornings ... And which ones? On Mondays nobody comes.",
+          "intent": "Grant her that, and choose two mornings, for example market day, the day on which everyone comes to the village.",
+          "accept": ["Vous avez raison. Alors le jeudi, jour du marché, auquel tout le village vient, et le samedi.", "C'est possible. Je choisirais le mardi et le jeudi, les jours où il y a le marché.", "D'accord, pas le lundi. Plutôt le mercredi et le vendredi, les jours pendant lesquels les gens viennent faire leurs courses."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|d['’]accord|c['’]est possible|peut-[êe]tre", "flags": "iu", "label": "grant her a point" },
+            { "type": "regex", "pattern": "mardi|mercredi|jeudi|vendredi|samedi|march[ée]", "flags": "iu", "label": "which mornings: le jeudi, jour du marché" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bon. Je transmettrai votre proposition à la direction. Mais je ne vous promets rien.",
+          "npcEn": "Right. I'll pass your proposal on to management. But I'm not promising you anything.",
+          "intent": "Thank her, and ask her by when you will have an answer.",
+          "accept": ["Je vous remercie. Pourriez-vous me dire quand nous aurons une réponse ?", "Merci beaucoup. Dans quel délai la direction répondra-t-elle ?", "Merci, madame. Quand pensez-vous avoir une réponse ?"],
+          "require": [
+            { "type": "regex", "pattern": "remerci|merci", "flags": "iu", "label": "thank her" },
+            { "type": "regex", "pattern": "quand|d[ée]lai|date|r[ée]ponse|r[ée]pondr", "flags": "iu", "label": "by when: quand, dans quel délai" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b2-04-k1",
+      "title": "Public services and choices",
+      "brief": "The DELF B2 speaking paper starts with questions about you and ends with a monologue on a document. Answer in three or four sentences, the two minute talk in six to eight, the pictures in four or five, and the monologue in twelve to fifteen, with a plan.",
+      "prompts": [
+        {
+          "x": "Bonjour. Quels services publics utilisez-vous, et lequel fonctionne le mieux pour vous ?",
+          "en": "Hello. Which public services do you use, and which one works best for you?",
+          "s": "Claire",
+          "hints": ["J'utilise surtout ...", "Celui qui fonctionne le mieux, c'est ...", "En revanche, ..."],
+          "model": [
+            { "x": "J'utilise surtout la bibliothèque municipale, les transports en commun et le site des impôts.", "en": "I mainly use the public library, public transport and the tax website." },
+            { "x": "Celui qui fonctionne le mieux pour moi, c'est la bibliothèque.", "en": "The one that works best for me is the library." },
+            { "x": "On peut réserver les livres en ligne, et les employés sont toujours prêts à aider.", "en": "You can reserve books online, and the staff are always ready to help." },
+            { "x": "En revanche, le service auquel il est le plus difficile de parler, c'est celui des impôts.", "en": "On the other hand, the department that's hardest to talk to is the tax office." }
+          ]
+        },
+        {
+          "x": "Racontez une démarche qui vous a posé des problèmes : laquelle, et quels documents avez-vous dû fournir ?",
+          "en": "Tell me about a procedure that gave you trouble: which one, and which documents did you have to provide?",
+          "s": "Julien",
+          "hints": ["L'année dernière, j'ai dû ...", "Il fallait fournir ...", "Le problème, c'est que ..."],
+          "model": [
+            { "x": "L'année dernière, j'ai dû faire une demande de passeport pour mon fils.", "en": "Last year I had to apply for a passport for my son." },
+            { "x": "Il fallait fournir une photo, un justificatif de domicile et l'ancien passeport.", "en": "I had to provide a photo, proof of address and the old passport." },
+            { "x": "Le problème, c'est que la photo à laquelle je tenais n'avait pas le bon format.", "en": "The trouble was that the photo I was so keen on wasn't the right format." },
+            { "x": "J'ai dû retourner chez le photographe, et la demande a pris six semaines au lieu de deux.", "en": "I had to go back to the photographer, and the application took six weeks instead of two." }
+          ]
+        },
+        {
+          "x": "Lequel préférez-vous, et pourquoi : un bureau avec une personne, ou un site internet ?",
+          "en": "Which do you prefer, and why: an office with a person, or a website?",
+          "s": "Claire",
+          "hints": ["Pour les démarches simples, ...", "En revanche, pour ...", "Un site ne répond qu'aux questions pour lesquelles ..."],
+          "model": [
+            { "x": "Pour les démarches simples, je préfère le site internet : c'est rapide, et je peux le faire le soir.", "en": "For simple procedures I prefer the website: it's quick, and I can do it in the evening." },
+            { "x": "En revanche, pour une question compliquée, je préfère un bureau avec une personne.", "en": "On the other hand, for a complicated question, I prefer an office with a person." },
+            { "x": "Un site ne répond qu'aux questions pour lesquelles il a été prévu.", "en": "A website only answers the questions it was designed for." },
+            { "x": "Une personne, elle, peut comprendre une situation que personne n'avait imaginée.", "en": "A person can understand a situation nobody had imagined." }
+          ]
+        },
+        {
+          "x": "Parlez pendant deux minutes : l'endroit dans lequel vous aimeriez le plus vivre, et les raisons pour lesquelles vous l'avez choisi.",
+          "en": "Speak for two minutes: the place you would most like to live in, and the reasons why you chose it.",
+          "s": "Julien",
+          "hints": ["L'endroit dans lequel j'aimerais vivre, c'est ...", "La première raison pour laquelle ...", "Ce à quoi je tiens le plus, c'est ...", "Bien sûr, il y a aussi des inconvénients : ..."],
+          "model": [
+            { "x": "L'endroit dans lequel j'aimerais le plus vivre, c'est un petit port de Bretagne.", "en": "The place I'd most like to live in is a little harbour town in Brittany." },
+            { "x": "J'y ai passé toutes les vacances de mon enfance, dans une maison derrière laquelle il y avait un jardin face à la mer.", "en": "I spent all my childhood holidays there, in a house behind which there was a garden facing the sea." },
+            { "x": "La première raison pour laquelle je l'ai choisi, c'est la lumière, qui change à chaque heure.", "en": "The first reason I chose it is the light, which changes every hour." },
+            { "x": "La deuxième, ce sont les gens, avec qui on parle facilement au marché ou sur le port.", "en": "The second is the people, who are easy to talk to at the market or on the quay." },
+            { "x": "Bien sûr, il y a aussi des inconvénients : en hiver, beaucoup de commerces ferment, et la ville la plus proche est loin.", "en": "Of course there are drawbacks too: in winter many shops close, and the nearest town is a long way off." },
+            { "x": "Mais ce à quoi je tiens le plus, c'est le calme, et là-bas, je l'ai toujours trouvé.", "en": "But what I care about most is peace and quiet, and I've always found it there." },
+            { "x": "Si un jour je peux travailler à distance, c'est là que j'irai vivre.", "en": "If one day I can work remotely, that's where I'll go and live." }
+          ]
+        },
+        {
+          "x": "Que devrait toujours offrir un service public, même si cela coûte cher ?",
+          "en": "What should a public service always offer, even if it is expensive?",
+          "s": "Claire",
+          "hints": ["Selon moi, un service public devrait ...", "Il devrait aussi ...", "Un service public n'est pas une entreprise : ..."],
+          "model": [
+            { "x": "Selon moi, un service public devrait toujours offrir une personne à qui parler.", "en": "In my view, a public service should always offer a person to talk to." },
+            { "x": "Il devrait aussi être ouvert à des heures auxquelles les gens qui travaillent peuvent venir.", "en": "It should also be open at times when people who work can come." },
+            { "x": "Ce sont des choses qui coûtent cher, bien sûr.", "en": "Those things are expensive, of course." },
+            { "x": "Mais un service public n'est pas une entreprise : il est là pour tout le monde, même pour ceux qui ne rapportent rien.", "en": "But a public service isn't a business: it's there for everyone, even for those who bring in nothing." }
+          ]
+        },
+        {
+          "x": "Comparez les deux photos. Ces deux façons de faire ses démarches : qui y gagne, qui y perd ? Laquelle préférez-vous ?",
+          "en": "Picture 1: a small post office in a village, an employee chatting with an old man at the counter. Picture 2: a young woman doing her paperwork on her phone on a train. Compare the two ways of dealing with the administration: who gains, who loses? Which do you prefer?",
+          "s": "Julien",
+          "hints": ["dans un cas ... dans l'autre", "ce à quoi on pense moins", "pour ceux qui"],
+          "model": [
+            { "x": "Sur la première photo, une employée discute avec un vieil homme au guichet d'un petit bureau de poste de village.", "en": "In the first photo, an employee is chatting with an old man at the counter of a small village post office." },
+            { "x": "Sur la deuxième, une jeune femme fait ses papiers sur son téléphone, dans un train.", "en": "In the second, a young woman is doing her paperwork on her phone, on a train." },
+            { "x": "Dans un cas, on prend le temps de parler ; dans l'autre, on gagne du temps.", "en": "In one case people take time to talk; in the other, they save time." },
+            { "x": "Ce à quoi on pense moins, c'est que le vieil homme n'a peut-être personne d'autre à qui parler cette semaine.", "en": "What we think about less is that the old man may have nobody else to talk to this week." },
+            { "x": "Moi, je préfère le téléphone pour les démarches simples, mais je voudrais que le petit bureau reste ouvert pour ceux qui en ont besoin.", "en": "I prefer the phone for simple procedures, but I'd like the little office to stay open for those who need it." }
+          ]
+        },
+        {
+          "x": "Lisez ce document : « Services publics : le tout-numérique en question. Les démarches se font de plus en plus en ligne. Les bureaux ferment dans les petites villes. Pour une partie des citoyens, c'est un obstacle. » Présentez le problème, puis donnez votre point de vue avec un plan.",
+          "en": "Read this document: \"Public services: all-digital in question. Procedures are done online more and more. Offices are closing in small towns. For some citizens, this is an obstacle.\" Present the problem, then give your view with a plan.",
+          "s": "Claire",
+          "hints": ["Ce document parle de ...", "Il pose la question suivante : ...", "Je parlerai d'abord de ..., puis de ...", "Cependant, il y a des citoyens pour lesquels ...", "Pour conclure, ..."],
+          "model": [
+            { "x": "Ce document parle de la place du numérique dans les services publics.", "en": "This document is about the place of digital technology in public services." },
+            { "x": "Il constate que les démarches se font de plus en plus en ligne, et que les bureaux ferment dans les petites villes.", "en": "It notes that procedures are done online more and more, and that offices are closing in small towns." },
+            { "x": "Il pose donc une question : le tout-numérique est-il un progrès pour tous les citoyens ?", "en": "So it raises a question: is all-digital progress for every citizen?" },
+            { "x": "Je parlerai d'abord des avantages du numérique, puis de ses limites, et enfin de ce qu'on pourrait faire.", "en": "I'll talk first about the advantages of digital services, then about their limits, and lastly about what could be done." },
+            { "x": "D'abord, les démarches en ligne font gagner beaucoup de temps.", "en": "First, online procedures save a great deal of time." },
+            { "x": "On peut remplir un formulaire le soir, sans prendre un jour de congé, et les dossiers sont traités plus vite.", "en": "You can fill in a form in the evening without taking a day off, and files are processed faster." },
+            { "x": "Pour les personnes qui travaillent loin ou qui se déplacent difficilement, c'est un vrai progrès.", "en": "For people who work far away or have difficulty getting about, it's real progress." },
+            { "x": "Cependant, il y a des citoyens pour lesquels un écran reste un obstacle.", "en": "However, there are citizens for whom a screen remains an obstacle." },
+            { "x": "Je pense aux personnes âgées, aux villages mal connectés, et à ceux qui lisent mal le français.", "en": "I'm thinking of elderly people, villages with poor connections, and those who read French badly." },
+            { "x": "Pour eux, la fermeture d'un guichet signifie parfois qu'ils renoncent aux aides auxquelles ils ont droit.", "en": "For them, the closure of a counter sometimes means they give up the help they are entitled to." },
+            { "x": "À mon avis, la solution n'est pas de revenir en arrière, mais de garder un accueil humain.", "en": "In my view, the solution is not to go backwards, but to keep a human front desk." },
+            { "x": "Par exemple, chaque commune pourrait ouvrir une permanence deux matinées par semaine, avec un médiateur numérique.", "en": "For example, every town could open a help desk two mornings a week, with a digital helper." },
+            { "x": "Ce à quoi je tiens, c'est qu'un service public reste ouvert à tous.", "en": "What I care about is that a public service stays open to everyone." },
+            { "x": "Pour conclure, le numérique est un outil formidable, s'il ne remplace pas complètement les personnes.", "en": "To conclude, digital technology is a wonderful tool, if it doesn't completely replace people." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b2-04-w1",
+      "title": "A letter of request to the region",
+      "prompt": "You chair a users' committee for a train line. Write a formal letter (vous) to the regional council to ask for the documents on which a decision about the line will rest. Give an Objet line, say who you are (en tant que), the reason for which you write, which documents and figures you need, by which date, what will happen failing that, and close with the formulas. Use a preposition + lequel, auquel or ce à quoi. 250 to 300 words.",
+      "minWords": 250,
+      "maxWords": 330,
+      "plan": ["Objet : demande de communication des documents ...", "Madame, Monsieur, who you are: En tant que président(e) du comité ..., je me permets de vous écrire ...", "The reason: La raison pour laquelle je vous écris ...", "What you need, point by point: les documents sur lesquels ..., les hypothèses ..., en ce qui concerne ...", "Why: Ce à quoi nous tenons, c'est ... Faute de quoi, ...", "The request and the date: Je vous serais reconnaissant(e) de bien vouloir me faire parvenir ... avant le ...", "Close: Vous trouverez ci-joint ... Dans l'attente de votre réponse, je vous prie d'agréer ...", "Check: vous all through, nous for the committee, ne in every negative, lequel agreeing with its noun."],
+      "checks": [
+        { "label": "At least 250 words", "type": "minWords", "n": 250 },
+        { "label": "A formal greeting: Madame, Monsieur", "type": "regex", "pattern": "(?<!\\p{L})(?:madame|monsieur)(?!\\p{L})", "flags": "iu" },
+        { "label": "Who you are: en tant que", "type": "regex", "pattern": "en tant que", "flags": "iu" },
+        { "label": "A preposition + lequel: sur lesquels, pour laquelle, auquel", "type": "regex", "pattern": "(?<!\\p{L})(?:dans|sur|pour|avec|sans|par|sous|chez|vers|derri[èe]re|devant|entre|parmi|contre|[àa]|de)\\s+(?:lequel|laquelle|lesquel(?:s|les))(?!\\p{L})|(?<!\\p{L})(?:auquel|auxquel(?:s|les)|duquel|desquel(?:s|les))(?!\\p{L})", "flags": "iu" },
+        { "label": "ce à quoi, sans quoi, faute de quoi", "type": "regex", "pattern": "ce (?:[àa]|sur|contre|pour) quoi|sans quoi|faute de quoi", "flags": "iu" },
+        { "label": "The request: je vous serais reconnaissant(e) de bien vouloir", "type": "regex", "pattern": "reconnaissante?|bien vouloir|pourriez-vous", "flags": "iu" },
+        { "label": "A formal close: je vous prie d'agréer", "type": "regex", "pattern": "agr[ée]er|salutations", "flags": "iu" },
+        { "label": "vous, not tu", "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu" }
+      ],
+      "model": "Objet : demande de communication des documents de l'étude sur la ligne. Madame, Monsieur, En tant que présidente du comité des usagers de la ligne de notre vallée, je me permets de vous écrire au sujet de l'étude que la région a confiée à un bureau d'études. La raison pour laquelle je vous écris est simple : notre comité souhaite comprendre les documents sur lesquels reposera la décision du conseil régional. Notre comité réunit des frontaliers, des élèves et des habitants des villages, pour lesquels cette ligne est le seul moyen de rejoindre la ville. Lors de la réunion publique à laquelle nous avons assisté en septembre, plusieurs questions sont restées sans réponse. En premier lieu, nous aimerions savoir sur quels chiffres de fréquentation l'étude se fonde, et de quelles années ils datent. Ensuite, nous souhaiterions connaître les hypothèses retenues par le bureau d'études, en particulier en ce qui concerne le prix des cars et le nombre de voyageurs dans dix ans. Enfin, nous voudrions savoir à quelles conditions les usagers pourront consulter le rapport complet et ses annexes. Ce à quoi nous tenons avant tout, c'est la transparence. Sans ces documents, une consultation n'aurait pas beaucoup de sens, et les usagers ne pourraient pas donner un avis fondé. Je vous serais donc reconnaissante de bien vouloir nous faire parvenir ces documents avant le 30 novembre, faute de quoi notre comité ne pourra pas préparer sa contribution dans les délais. Vous trouverez ci-joint la liste des questions auxquelles nous n'avons pas encore trouvé de réponse. Je me tiens à votre disposition pour tout renseignement complémentaire. Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+    },
+    {
+      "id": "b2-04-w2",
+      "title": "Do digital services make public services fairer?",
+      "prompt": "A citizens' website asks for contributions to a debate: « Le numérique rend-il les services publics plus justes ? » Give your view, two arguments with examples, the other side, a proposal and a conclusion. Use at least one preposition + lequel and four connectors. 250 to 330 words.",
+      "minWords": 250,
+      "maxWords": 330,
+      "plan": ["The question, and your answer in one sentence: À mon avis, ...", "Argument 1: D'abord, ... Par exemple, ...", "Argument 2: Ensuite, ...", "The other side: Cependant, il ne faut pas oublier ceux pour lesquels ...", "A proposal: Nous pourrions ...", "Conclusion: En conclusion, ...", "Check: nous in your own proposals, ne in every negative, lequel agreeing with its noun."],
+      "checks": [
+        { "label": "At least 250 words", "type": "minWords", "n": 250 },
+        { "label": "Your view: à mon avis, selon moi", "type": "regex", "pattern": "[àa] mon avis|selon moi|je pense|je crois|je suis convaincue?", "flags": "iu" },
+        { "label": "Ordering connectors: d'abord, ensuite", "type": "regex", "pattern": "d['’]abord|ensuite|enfin|premi[èe]rement", "flags": "iu" },
+        { "label": "The other side: cependant, pourtant, en revanche", "type": "regex", "pattern": "cependant|pourtant|en revanche|toutefois|n[ée]anmoins|certes", "flags": "iu" },
+        { "label": "A preposition + lequel: pour lesquels, auxquelles", "type": "regex", "pattern": "(?<!\\p{L})(?:dans|sur|pour|avec|sans|par|sous|chez|vers|derri[èe]re|devant|entre|parmi|contre|[àa]|de)\\s+(?:lequel|laquelle|lesquel(?:s|les))(?!\\p{L})|(?<!\\p{L})(?:auquel|auxquel(?:s|les)|duquel|desquel(?:s|les))(?!\\p{L})", "flags": "iu" },
+        { "label": "A conclusion: en conclusion, pour conclure", "type": "regex", "pattern": "pour conclure|en conclusion|pour finir|en somme", "flags": "iu" }
+      ],
+      "model": "Le numérique rend-il les services publics plus justes ? Depuis quelques années, la plupart des démarches administratives se font en ligne. Pour beaucoup, c'est un progrès ; pour d'autres, c'est un nouvel obstacle. À mon avis, le numérique peut rendre les services publics plus justes, mais seulement à certaines conditions. D'abord, le numérique offre la même porte d'entrée à tous, à toute heure. Par exemple, un frontalier qui rentre à vingt heures, une mère seule qui ne peut pas faire garder ses enfants ou une personne qui se déplace difficilement peuvent tous faire leurs démarches depuis chez eux. Avant, c'étaient justement ceux qui avaient le moins de temps qui attendaient le plus longtemps au guichet. Ensuite, les formulaires en ligne sont souvent mieux faits que les anciens. Ils ne laissent rien oublier, et les dossiers sont traités plus vite. Cependant, il ne faut pas oublier ceux pour lesquels un écran reste un mur. Les personnes âgées, les habitants des villages mal connectés et ceux qui lisent mal le français risquent d'être laissés de côté. Pour eux, la fermeture d'un guichet n'est pas un progrès, mais une porte qui se ferme. Certains finissent même par renoncer aux aides auxquelles ils ont droit. Que pourrions-nous faire ? Nous pourrions garder dans chaque commune une permanence, au moins deux matinées par semaine, avec une personne capable d'aider. Nous pourrions aussi former des médiateurs numériques, comme le font déjà certaines communes. En conclusion, le numérique n'est ni juste ni injuste en lui-même. C'est la manière dont nous l'utilisons qui compte. Un service public en ligne ne sera vraiment juste que le jour où personne ne restera devant la porte."
+    },
+    {
+      "id": "b2-04-w3",
+      "title": "Summary: La fin des guichets ?",
+      "prompt": "Summarise the article « La fin des guichets ? » (text 2) in your own words: the main points in order, in the third person, with no opinion of your own and no quotation. 120 to 160 words.",
+      "minWords": 120,
+      "maxWords": 160,
+      "plan": ["First sentence: what the article is about (cet article parle de ...).", "The main points in order, one sentence each: the closures, the forms online, who gains, who is left behind, the digital helpers, the cost, the writer's question.", "Report the writer: l'auteur explique que, il montre que, il conclut que.", "Reread: no sentence copied from the text, no « », no je pense."],
+      "checks": [
+        { "label": "At least 120 words", "type": "minWords", "n": 120 },
+        { "label": "What it is about: l'article parle de, il s'agit de", "type": "regex", "pattern": "parle de|parle d['’]|parle du|parle des|il s['’]agit|traite de|traite du|traite des", "flags": "iu" },
+        { "label": "Report the writer: l'auteur explique, montre, conclut", "type": "regex", "pattern": "explique|montre|souligne|conclut|constate|selon l['’]auteur", "flags": "iu" },
+        { "label": "No quotation: no « »", "type": "regex", "pattern": "^(?![\\s\\S]*[«»])", "flags": "u" },
+        { "label": "No opinion of your own: no je pense, à mon avis", "type": "regex", "pattern": "^(?![\\s\\S]*(?:je pense|[àa] mon avis|selon moi|je trouve|je crois))", "flags": "iu" }
+      ],
+      "model": "Cet article parle de la fermeture des guichets des services publics dans les petites villes. L'auteur explique d'abord que la plupart des démarches se font désormais en ligne, ce qui fait gagner du temps et supprime les files d'attente. Pour certains usagers, comme les frontaliers, les jeunes parents ou les personnes qui se déplacent difficilement, c'est un vrai progrès. En revanche, les personnes âgées, les habitants des vallées mal connectées et ceux qui lisent mal le français se retrouvent souvent en difficulté, et beaucoup abandonnent leurs démarches. Dans certains villages, des médiateurs numériques les aident désormais. L'auteur montre aussi que fermer un bureau paraît économique, mais que les dossiers abandonnés ont un coût. Il conclut qu'un service public doit rester accessible à tous, et qu'un accueil humain n'est pas un luxe."
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Voici deux formulaires. ___ faut-il remplir en premier ?", "options": ["Quel", "Lequel", "Laquelle"], "answer": 1, "why": "No noun after it, masculine: lequel.", "lesson": "b2-04-l1" },
+    { "kind": "choose", "q": "Que veut-il dire ?", "en": "What does he mean?", "x": "N'importe lequel me convient.", "options": ["Il veut le premier.", "Tous lui conviennent.", "Aucun ne lui convient."], "optionsEn": ["He wants the first one.", "Any of them suits him.", "None of them suits him."], "answer": 1, "why": "N'importe lequel = any one.", "lesson": "b2-04-l1" },
+    { "kind": "choose", "q": "Which of these two offices are you going to?", "options": ["Auquel de ces deux bureaux allez-vous ?", "À lequel de ces deux bureaux allez-vous ?", "Quel de ces deux bureaux allez-vous ?"], "answer": 0, "why": "Aller à: auquel.", "lesson": "b2-04-l1" },
+    { "kind": "gap", "q": "Il y a deux options. ___ préférez-vous ? (one of them)", "x": "Laquelle", "en": "There are two options. Which one do you prefer?", "why": "Option is feminine: laquelle.", "lesson": "b2-04-l1" },
+    { "kind": "gap", "q": "Je ne sais pas ___ de ces rapports lire d'abord.", "x": "lequel", "en": "I don't know which of these reports to read first.", "why": "Rapport is masculine: lequel.", "lesson": "b2-04-l1" },
+    { "kind": "type", "en": "Which one do you want? (a train, formal)", "x": "Lequel voulez-vous ?", "alts": ["Lequel est-ce que vous voulez ?", "Lequel désirez-vous ?"], "why": "Train is masculine: lequel.", "lesson": "b2-04-l1" },
+    { "kind": "type", "en": "Neither suits me. (two letters)", "x": "Ni l'une ni l'autre ne me convient.", "alts": ["Ni l'une ni l'autre ne me conviennent."], "why": "Lettre is feminine: ni l'une ni l'autre.", "lesson": "b2-04-l1" },
+    { "kind": "fix", "bad": "Laquelle lettre avez-vous envoyée ?", "x": "Quelle lettre avez-vous envoyée ?", "en": "Which letter did you send?", "why": "Before a noun: quel, quelle.", "lesson": "b2-04-l1" },
+    { "kind": "choose", "q": "Voici les conditions ___ nous travaillons.", "options": ["dans lesquelles", "dans laquelle", "dans lesquels"], "answer": 0, "why": "Conditions, feminine plural: dans lesquelles.", "lesson": "b2-04-l2" },
+    { "kind": "choose", "q": "Où est la fontaine ?", "en": "Where is the fountain?", "x": "C'est une place au milieu de laquelle il y a une fontaine.", "options": ["Au centre de la place", "À côté de la place", "Sous la place"], "optionsEn": ["In the middle of the square", "Next to the square", "Under the square"], "answer": 0, "why": "Au milieu de laquelle = in the middle of which.", "lesson": "b2-04-l2" },
+    { "kind": "gap", "q": "C'est un projet ___ je tiens beaucoup. (à)", "x": "auquel", "en": "It's a plan I care about a lot.", "why": "Tenir à: auquel.", "lesson": "b2-04-l2" },
+    { "kind": "gap", "q": "Le rapport ___ je vous ai parlé est prêt.", "x": "dont", "en": "The report I told you about is ready.", "why": "Parler de, plain de: dont.", "lesson": "b2-04-l2" },
+    { "kind": "type", "en": "the reason I'm calling you (formal)", "x": "la raison pour laquelle je vous appelle", "alts": ["La raison pour laquelle je vous appelle", "la raison pour laquelle je vous téléphone", "La raison pour laquelle je vous téléphone"], "why": "La raison pour laquelle.", "lesson": "b2-04-l2" },
+    { "kind": "type", "en": "What I'm counting on is your help. (formal)", "x": "Ce sur quoi je compte, c'est votre aide.", "why": "Compter sur: ce sur quoi.", "lesson": "b2-04-l2" },
+    { "kind": "fix", "bad": "La réunion à lequel j'ai assisté était longue.", "x": "La réunion à laquelle j'ai assisté était longue.", "en": "The meeting I attended was long.", "why": "Réunion is feminine: à laquelle.", "lesson": "b2-04-l2" },
+    { "kind": "choose", "q": "Que faut-il apporter ?", "en": "What do you have to bring?", "x": "Merci d'apporter un justificatif de domicile de moins de trois mois.", "options": ["Un document récent qui prouve votre adresse", "Une photo d'identité", "Un ancien contrat"], "optionsEn": ["A recent document that proves your address", "An identity photo", "An old contract"], "answer": 0, "why": "Un justificatif de domicile = proof of address.", "lesson": "b2-04-l3" },
+    { "kind": "choose", "q": "a reduced-price ticket", "options": ["un billet à tarif réduit", "un billet pour tarif réduit", "un billet de réduit"], "answer": 0, "why": "Un billet à tarif réduit.", "lesson": "b2-04-l3" },
+    { "kind": "gap", "q": "Pourriez-vous m'___ les horaires de la permanence ? (tell)", "x": "indiquer", "en": "Could you tell me the office hours?", "why": "Pourriez-vous m'indiquer ... ?", "lesson": "b2-04-l3" },
+    { "kind": "gap", "q": "Ma demande est toujours en ___. (in progress)", "x": "cours", "en": "My request is still being processed.", "why": "En cours.", "lesson": "b2-04-l3" },
+    { "kind": "type", "en": "a document to provide", "x": "un document à fournir", "alts": ["Un document à fournir", "une pièce à fournir", "Une pièce à fournir"], "why": "À + infinitive = to be done.", "lesson": "b2-04-l3" },
+    { "kind": "type", "en": "The office hours are on Thursday mornings.", "x": "La permanence a lieu le jeudi matin.", "alts": ["La permanence est le jeudi matin.", "La permanence a lieu tous les jeudis matin.", "La permanence a lieu les jeudis matin."], "why": "Une permanence; le jeudi = on Thursdays.", "lesson": "b2-04-l3" },
+    { "kind": "fix", "bad": "En tant que la présidente du comité, je vous écris.", "x": "En tant que présidente du comité, je vous écris.", "en": "As chair of the committee, I am writing to you.", "why": "En tant que takes no article.", "lesson": "b2-04-l3" }
+  ]
+}

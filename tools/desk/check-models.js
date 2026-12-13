@@ -1,4 +1,4 @@
-// Every writing and "in your own words" model passes its own checks (regex, contains, words, sentences). node tools/desk/check-models.js <lang...>
+// Every writing and "in your own words" model, and every accepted scene answer, passes its own checks (regex, contains, words, sentences). node tools/desk/check-models.js <lang...>
 const fs = require('fs'), vm = require('vm'), R = require('path').resolve(__dirname, '../..') + '/';
 const WC = '[0-9A-Za-z_\\u00C0-\\u024F\\u0400-\\u04FF\\u0600-\\u06FF]', WB = '(?:(?<=' + WC + ')(?!' + WC + ')|(?<!' + WC + ')(?=' + WC + '))';
 const rx = c => new RegExp(String(c.pattern).replace(/\\\\|\\b/g, m => m === '\\b' ? WB : m), c.flags || 'i');
@@ -26,6 +26,8 @@ let n = 0, bad = 0;
     });
     (ch.writing || []).forEach(w => one(w.id, w.model, (w.checks || []).concat(w.minWords ? [{ type: 'minWords', n: w.minWords, label: 'its own minimum' }] : [], w.maxWords ? [{ type: 'maxWords', n: w.maxWords, label: 'its own maximum' }] : [])));
     (ch.lessons || []).forEach(l => (l.sets || []).forEach(s => { if (s.kind === 'personal') s.items.forEach((i, k) => one(l.id + '/' + k, i.model, i.checks)); }));
+    /* every accepted answer of a scene turn passes the turn's own require checks (types the page leaves to the language adapter, as proof, none, say, are not tested here) */
+    (ch.scenes || []).forEach(sc => (sc.turns || []).forEach((t, k) => (t.accept || []).forEach((x, j) => one((sc.id || ch.id + '-sc') + '/turn' + (k + 1) + '/accept' + (j + 1), x, t.require))));
   });
 });
 console.log(n + ' checks, ' + bad + ' failed'); process.exit(bad ? 1 : 0);

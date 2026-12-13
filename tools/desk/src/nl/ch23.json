@@ -1,0 +1,956 @@
+{
+  "id": "a2-11",
+  "band": "A2",
+  "n": 11,
+  "title": "Telling it in order: journeys, timetables and delays",
+  "goal": "Tell what happened in order with toen, nadat, terwijl, daarna and daarom, and deal with timetables, delays and strikes.",
+  "canDo": [
+    "Join events with toen, als, wanneer, voordat, nadat, terwijl, totdat and sinds",
+    "Start a sentence with a clause and put the verb right after it",
+    "Use daarom, toch, dus, daarna, bovendien, uiteindelijk with the verb second",
+    "Read a timetable and a notice about a delay or strike",
+    "Tell a journey from start to end"
+  ],
+  "lessons": [
+    {
+      "id": "a2-11-l1",
+      "title": "When I got home: time clauses",
+      "canDo": "Join two events with toen, als, wanneer, voordat, nadat, terwijl, totdat and sinds.",
+      "intro": "Joining words for time send the verb to the end of their clause, as omdat does. When the clause comes first, it counts as one part, so the main verb comes straight after it.",
+      "words": [
+        { "x": "nadat", "en": "after (joining word)" },
+        { "x": "totdat", "en": "until (joining word)" },
+        { "x": "het moment", "en": "moment" },
+        { "x": "de halte", "en": "stop (bus, tram)" },
+        { "x": "de tram (trams)", "en": "tram" },
+        { "x": "de metro (metro's)", "en": "underground" },
+        { "x": "de taxi (taxi's)", "en": "taxi" },
+        { "x": "het vervoer", "en": "transport" },
+        { "x": "de reiziger", "en": "traveller, passenger" },
+        { "x": "de dienstregeling", "en": "timetable" },
+        { "x": "de aankomst", "en": "arrival" },
+        { "x": "het vertrek", "en": "departure" },
+        { "x": "de rit", "en": "ride, trip" },
+        { "x": "de afstand", "en": "distance" },
+        { "x": "ongeveer", "en": "about, roughly" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Time words that join" },
+        { "t": "table", "head": ["Dutch", "English", "Example"], "rows": [
+          ["toen", "when (one time or one period in the past)", "Toen ik thuiskwam, was het donker."],
+          ["als", "when, whenever; when (in the future)", "Als ik naar Zwolle ga, neem ik de trein."],
+          ["wanneer", "when (a little more formal than als)", "Wanneer de trein vertrekt, wordt het stil."],
+          ["voordat", "before", "Voordat u instapt, moet u inchecken."],
+          ["nadat", "after", "Nadat u heeft ingecheckt, mag u instappen."],
+          ["terwijl", "while", "Terwijl we wachtten, begon het te regenen."],
+          ["totdat, tot", "until", "Wacht hier tot de bus komt."],
+          ["sinds", "since (with the present for what still goes on)", "Sinds ik in Deventer woon, fiets ik overal naartoe."]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "<i>Toen</i> is for one moment or one period in the past: <i>Toen ik klein was, woonde ik in Cork.</i> For something that happened again and again in the past, and for now and the future, use <i>als</i>: <i>Als het regende, bleven we binnen.</i>" },
+        { "t": "p", "html": "After <i>nadat</i> use the perfect, for now and the future. In a story say <i>na het eten</i>, <i>na de reis</i>, or use toen: <i>Toen het eten klaar was, ...</i>" },
+        { "t": "h", "text": "The clause first, then the verb" },
+        { "t": "p", "html": "A clause at the start is the first part of the sentence. The main verb comes straight after the comma, then the subject. When the clause comes last, the main sentence keeps its normal order." },
+        { "t": "table", "head": ["Clause first", "Clause last"], "rows": [
+          ["Toen ik thuiskwam, belde ik je.", "Ik belde je toen ik thuiskwam."],
+          ["Als het regent, blijf ik thuis.", "Ik blijf thuis als het regent."],
+          ["Voordat je instapt, moet je inchecken.", "Je moet inchecken voordat je instapt."],
+          ["Terwijl we wachtten, dronken we koffie.", "We dronken koffie terwijl we wachtten."]
+        ], "targetCols": [0, 1] },
+        { "t": "p", "html": "Separable verbs are whole at the end of the clause: <i>toen de trein aankwam</i>, <i>voordat je overstapt</i>. <i>Toen</i> can also mean then; then the verb comes straight after it: <i>Toen ging ze weg.</i>" },
+        { "t": "ex", "items": [
+          { "x": "Toen we in Zwolle aankwamen, regende het.", "en": "When we arrived in Zwolle, it was raining." },
+          { "x": "Als je in Harlingen bent, bel me dan.", "en": "When you're in Harlingen, give me a ring." },
+          { "x": "Terwijl Noor sliep, las Clare de krant.", "en": "While Noor was asleep, Clare read the paper." },
+          { "x": "Ik wacht bij de halte totdat de tram komt.", "en": "I'll wait at the stop until the tram comes." },
+          { "x": "Sinds Samir in Utrecht woont, neemt hij elke dag de tram.", "en": "Since Samir has lived in Utrecht, he has taken the tram every day." },
+          { "x": "Hoe ver is het? Ongeveer tien kilometer, een korte rit.", "en": "How far is it? About ten kilometres, a short ride." }
+        ] },
+        { "t": "h", "text": "Getting there" },
+        { "t": "list", "items": [
+          "<i>het openbaar vervoer</i>: public transport",
+          "<i>op tijd</i>: on time",
+          "<i>te laat</i>: late",
+          "<i>op het laatste moment</i>: at the last moment",
+          "<i>de vertrektijd, de aankomsttijd</i>: departure time, arrival time"
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Toen ik kwam thuis</i> is wrong. The verb goes to the end, whole: <i>Toen ik thuiskwam</i>.<br><i>Toen ik thuiskwam, ik belde je</i> is wrong. The main verb comes first after the clause: <i>Toen ik thuiskwam, belde ik je</i>.<br><i>Als ik klein was</i> is wrong for one period in the past: <i>Toen ik klein was</i>." }
+      ],
+      "rules": [
+        "toen, als, wanneer, voordat, nadat, terwijl, totdat, sinds: the verb at the end of their clause",
+        "Clause first, then the main verb, then the subject: Toen ik thuiskwam, belde ik je.",
+        "toen: once in the past. als: whenever, or in the future.",
+        "Separable verbs are whole in the clause: toen de trein aankwam",
+        "nadat with the perfect; in a story: na het eten"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "When was it dark?", "x": "Toen ik thuiskwam, was het al donker.", "options": ["when I left", "when I got home", "all day"], "answer": 1, "why": "Toen ik thuiskwam = when I got home." },
+            { "q": "\"When I got home, I rang you\": which one?", "options": ["Toen ik thuiskwam, ik belde je.", "Toen ik kwam thuis, belde ik je.", "Toen ik thuiskwam, belde ik je."], "answer": 2, "why": "Verb last in the clause, then the main verb." },
+            { "q": "What does Joost do when it rains?", "x": "Als het regent, neemt Joost de bus.", "options": ["He cycles.", "He stays at home.", "He takes the bus."], "answer": 2, "why": "Als het regent = when it rains." },
+            { "q": "What happened while they were waiting?", "x": "Terwijl we op de bus wachtten, begon het te regenen.", "options": ["It started to rain.", "The bus came.", "They drank coffee."], "answer": 0, "why": "Begon het te regenen = it started to rain." },
+            { "q": "When must you check in?", "x": "Voordat u instapt, moet u inchecken.", "options": ["after you get on", "before you get on", "when you get off"], "answer": 1, "why": "Voordat = before." },
+            { "q": "Since when has Clare cycled everywhere?", "x": "Sinds Clare in Deventer woont, fietst ze overal naartoe.", "options": ["since she moved to Deventer", "since last week", "only in the summer"], "answer": 0, "why": "Sinds ze in Deventer woont = since she has lived in Deventer." },
+            { "q": "\"When I was small, I lived in Cork\": which one?", "options": ["Als ik klein was, woonde ik in Cork.", "Toen ik klein was, woonde ik in Cork.", "Toen ik was klein, woonde ik in Cork."], "answer": 1, "why": "One period in the past: toen, and the verb last." },
+            { "q": "How long should you wait?", "x": "Wacht hier tot de tram komt.", "options": ["until the tram comes", "until the taxi comes", "until twelve o'clock"], "answer": 0, "why": "Tot de tram komt = until the tram comes." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The verb at the end",
+          "help": "Put the verb in brackets in the form the sentence needs: the simple past in a story, the present for now and every time.",
+          "items": [
+            { "q": "Toen we in Zwolle ___, regende het. (aankomen)", "x": "aankwamen", "en": "When we arrived in Zwolle, it was raining.", "why": "Toen: the verb at the end, and aankomen stays whole." },
+            { "q": "Als ik naar Utrecht ___, neem ik de trein. (gaan)", "x": "ga", "en": "When I go to Utrecht, I take the train.", "why": "Als for every time: the present, at the end." },
+            { "q": "Terwijl Clare ___, las Noor een boek. (rijden)", "x": "reed", "en": "While Clare was driving, Noor read a book.", "why": "Rijden, reed, at the end of the clause." },
+            { "q": "Voordat je ___, moet je inchecken. (instappen)", "x": "instapt", "en": "Before you get on, you have to check in.", "why": "Instappen stays whole at the end: instapt." },
+            { "q": "Toen de bus eindelijk ___, was het al donker. (komen)", "x": "kwam", "en": "When the bus finally came, it was already dark.", "why": "Komen, kwam, at the end." },
+            { "q": "Wacht hier totdat de trein ___. (stoppen)", "x": "stopt", "en": "Wait here until the train stops.", "why": "Totdat: the verb at the end." },
+            { "q": "Sinds Noor in Deventer ___, speelt ze in een orkest. (wonen)", "x": "woont", "en": "Since Noor has lived in Deventer, she has played in an orchestra.", "why": "Sinds + the present for what still goes on." },
+            { "q": "Nadat u heeft ___, mag u instappen. (inchecken)", "x": "ingecheckt", "en": "After you have checked in, you may get on.", "why": "Nadat + the perfect: ingecheckt, with ge in the middle." },
+            { "q": "Toen ik Lida ___, was ik blij. (zien)", "x": "zag", "en": "When I saw Lida, I was happy.", "why": "Zien, zag, at the end." },
+            { "q": "Als het morgen ___, gaan we niet fietsen. (regenen)", "x": "regent", "en": "If it rains tomorrow, we won't go cycling.", "why": "Als for the future: the present." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "When we arrived, the shop was closed.", "x": "Toen we aankwamen, was de winkel dicht.", "alts": ["De winkel was dicht toen we aankwamen."], "chips": ["toen", "we", "aankwamen", "was", "de", "winkel", "dicht"] },
+            { "en": "If it rains, I'll stay at home.", "x": "Als het regent, blijf ik thuis.", "alts": ["Ik blijf thuis als het regent."], "chips": ["als", "het", "regent", "blijf", "ik", "thuis"] },
+            { "en": "While Joost was cooking, Fenna was drawing.", "x": "Terwijl Joost kookte, tekende Fenna.", "alts": ["Fenna tekende terwijl Joost kookte."], "chips": ["terwijl", "Joost", "kookte", "tekende", "Fenna"] },
+            { "en": "Before you get off, you have to check out.", "x": "Voordat je uitstapt, moet je uitchecken.", "alts": ["Je moet uitchecken voordat je uitstapt."], "chips": ["voordat", "je", "uitstapt", "moet", "je", "uitchecken"] },
+            { "en": "Since I've lived here, I've walked a lot.", "x": "Sinds ik hier woon, wandel ik veel.", "alts": ["Ik wandel veel sinds ik hier woon."], "chips": ["sinds", "ik", "hier", "woon", "wandel", "ik", "veel"] },
+            { "en": "We waited until the taxi came.", "x": "We wachtten totdat de taxi kwam.", "alts": ["We wachtten tot de taxi kwam.", "Totdat de taxi kwam, wachtten we."], "chips": ["we", "wachtten", "totdat", "de", "taxi", "kwam"] }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "When I got home, it was already dark.", "x": "Toen ik thuiskwam, was het al donker.", "alts": ["Het was al donker toen ik thuiskwam."], "why": "Toen ik thuiskwam, then the verb: was." },
+            { "en": "When it rains, I take the tram.", "x": "Als het regent, neem ik de tram.", "alts": ["Ik neem de tram als het regent.", "Wanneer het regent, neem ik de tram.", "Ik neem de tram wanneer het regent."], "why": "Als for every time." },
+            { "en": "While we were waiting, it started to snow.", "x": "Terwijl we wachtten, begon het te sneeuwen.", "alts": ["Het begon te sneeuwen terwijl we wachtten."], "why": "Terwijl: wachtten at the end, then begon." },
+            { "en": "Wait here until the bus comes.", "x": "Wacht hier tot de bus komt.", "alts": ["Wacht hier totdat de bus komt."], "why": "Tot or totdat: the verb at the end." },
+            { "en": "Before I go to bed, I read a book.", "x": "Voordat ik naar bed ga, lees ik een boek.", "alts": ["Ik lees een boek voordat ik naar bed ga."], "why": "Voordat: ga at the end, then lees." },
+            { "en": "When I was twenty, I lived in Utrecht.", "x": "Toen ik twintig was, woonde ik in Utrecht.", "alts": ["Ik woonde in Utrecht toen ik twintig was."], "why": "One period in the past: toen." },
+            { "en": "When the train arrived, we got on.", "x": "Toen de trein aankwam, stapten we in.", "alts": ["We stapten in toen de trein aankwam."], "why": "Aankwam whole at the end; instappen splits in the main clause." },
+            { "en": "How far is it? About five kilometres.", "x": "Hoe ver is het? Ongeveer vijf kilometer.", "alts": ["Hoe ver is het? Ongeveer 5 kilometer.", "Hoe ver is het? Het is ongeveer vijf kilometer."], "why": "Ongeveer = about." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences about your journeys: what you do when it rains, what you did when you last missed a bus or train, and what you do while you travel.",
+              "checks": [
+                { "label": "A time clause: als, toen, terwijl, voordat", "type": "regex", "pattern": "\\b(als|toen|terwijl|voordat|nadat|totdat|wanneer|sinds)\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Als het regent, neem ik de bus. Toen ik vorige week de trein miste, wachtte ik een half uur op het station. Terwijl ik reis, luister ik naar muziek of lees ik een boek."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-11-l2",
+      "title": "So, still, after that: telling in order",
+      "canDo": "Tell what happened in order with eerst, daarna, toen, daarom, toch and uiteindelijk.",
+      "intro": "Words like daarom, toch, daarna and uiteindelijk at the start of a sentence count as the first part, so the verb comes next. En, maar, of and want change nothing.",
+      "words": [
+        { "x": "daarom", "en": "that's why, so" },
+        { "x": "toch", "en": "still, all the same" },
+        { "x": "dus", "en": "so" },
+        { "x": "bovendien", "en": "besides" },
+        { "x": "uiteindelijk", "en": "in the end, finally" },
+        { "x": "ineens", "en": "suddenly" },
+        { "x": "later", "en": "later" },
+        { "x": "meteen", "en": "straight away" },
+        { "x": "gelukkig", "en": "luckily; happy" },
+        { "x": "jammer", "en": "a pity" },
+        { "x": "de route", "en": "route" },
+        { "x": "verdwalen (verdwaalde, is verdwaald)", "en": "to get lost" },
+        { "x": "de richting", "en": "direction" },
+        { "x": "de weg (wegen)", "en": "road, way" },
+        { "x": "de kruising", "en": "crossroads, junction" },
+        { "x": "het stoplicht", "en": "traffic light" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Words that start a sentence" },
+        { "t": "table", "head": ["Dutch", "English", "Example"], "rows": [
+          ["eerst", "first", "Eerst namen we de trein."],
+          ["daarna", "after that", "Daarna stapten we over op de bus."],
+          ["toen", "then", "Toen begon het te regenen."],
+          ["later", "later", "Later belde Lida."],
+          ["meteen", "straight away", "Meteen belde ik mijn zus."],
+          ["ineens", "suddenly", "Ineens stopte de bus."],
+          ["daarom", "that's why, so", "Daarom miste ik de boot."],
+          ["dus", "so", "Dus nam ik een taxi."],
+          ["toch", "still, all the same", "Toch gingen we zwemmen."],
+          ["bovendien", "besides", "Bovendien was het koud."],
+          ["gelukkig", "luckily", "Gelukkig was er nog een boot."],
+          ["uiteindelijk", "in the end", "Uiteindelijk kwamen we om vier uur aan."]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "After all of these the verb comes second, then the subject. <i>Dus</i> can also be followed by the subject: <i>Dus nam ik een taxi</i> and <i>Dus ik nam een taxi</i> are both right. <i>Toch</i> can also stand after the verb: <i>We gingen toch zwemmen.</i>" },
+        { "t": "h", "text": "En, maar, of, want" },
+        { "t": "p", "html": "These four join two sentences and change nothing in the order: <i>Het regende, maar we gingen toch.</i> <i>Want</i> and <i>omdat</i> both mean because. After want the verb is second, after omdat it's last." },
+        { "t": "table", "head": ["want", "omdat"], "rows": [
+          ["Ik nam de bus, want de trein reed niet.", "Ik nam de bus omdat de trein niet reed."],
+          ["We gingen naar huis, want het was laat.", "We gingen naar huis omdat het laat was."]
+        ], "targetCols": [0, 1] },
+        { "t": "h", "text": "A day in order" },
+        { "t": "ex", "items": [
+          { "x": "Vanochtend stond ik om zeven uur op.", "en": "This morning I got up at seven." },
+          { "x": "Eerst ontbeet ik, daarna fietste ik naar het station.", "en": "First I had breakfast, then I cycled to the station." },
+          { "x": "De trein had vertraging, dus ik kwam te laat.", "en": "The train was late, so I was late." },
+          { "x": "Gelukkig was niemand boos.", "en": "Luckily nobody was cross." },
+          { "x": "Het regende de hele dag. Toch fietste ik 's avonds naar huis.", "en": "It rained all day. All the same, I cycled home in the evening." }
+        ] },
+        { "t": "h", "text": "Asking the way" },
+        { "t": "list", "items": [
+          "<i>de weg vragen</i>: to ask the way",
+          "<i>in de richting van Zwolle</i>: towards Zwolle",
+          "<i>Ga bij het stoplicht linksaf.</i>: Turn left at the traffic lights.",
+          "<i>Ga bij de kruising rechtdoor.</i>: Go straight on at the crossroads.",
+          "<i>Ik ben verdwaald.</i>: I'm lost.",
+          "<i>Wat jammer!</i>: What a pity!"
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Daarom ik nam de bus</i> is wrong. After daarom the verb comes next: <i>Daarom nam ik de bus</i>.<br><i>Maar ging ik toch</i> is wrong. Maar changes nothing: <i>Maar ik ging toch</i>.<br><i>Ik ben verdwaalt</i> is wrong. The participle ends in d: <i>Ik ben verdwaald</i>." }
+      ],
+      "rules": [
+        "daarom, toch, dus, daarna, eerst, toen, bovendien, uiteindelijk first: then the verb, then the subject",
+        "dus: both orders. Dus nam ik ... and Dus ik nam ...",
+        "en, maar, of, want change nothing: ..., want de trein reed niet.",
+        "want + verb second, omdat + verb last"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Why did he miss the boat?", "x": "De trein had vertraging. Daarom miste hij de boot.", "options": ["The train was late.", "He got up late.", "The boat was full."], "answer": 0, "why": "Daarom = that's why: because the train was late." },
+            { "q": "\"That's why I took the bus\": which one?", "options": ["Daarom ik nam de bus.", "Daarom nam ik de bus.", "Daarom de bus nam ik."], "answer": 1, "why": "After daarom the verb comes next." },
+            { "q": "Did they go swimming?", "x": "Het water was koud. Toch gingen ze zwemmen.", "options": ["No, it was too cold.", "Yes, all the same.", "Only one of them."], "answer": 1, "why": "Toch = all the same." },
+            { "q": "What did they take last?", "x": "Eerst namen we de trein, daarna de bus en toen de boot.", "options": ["the train", "the bus", "the boat"], "answer": 2, "why": "Eerst, daarna, toen: the boat was last." },
+            { "q": "\"I took the bus, because the train wasn't running\": which one?", "options": ["Ik nam de bus, want de trein niet reed.", "Ik nam de bus, omdat de trein reed niet.", "Ik nam de bus, want de trein reed niet."], "answer": 2, "why": "Want + verb second." },
+            { "q": "What time did they arrive?", "x": "Uiteindelijk kwamen we om vier uur aan.", "options": ["at four", "at two", "at five"], "answer": 0, "why": "Om vier uur = at four." },
+            { "q": "Where should you turn left?", "x": "Ga bij het stoplicht linksaf.", "options": ["at the crossroads", "at the traffic lights", "at the station"], "answer": 1, "why": "Het stoplicht = the traffic lights." },
+            { "q": "What happened suddenly?", "x": "We reden door de stad en ineens stopte de bus.", "options": ["The bus stopped.", "It started to rain.", "The bus turned left."], "answer": 0, "why": "Ineens stopte de bus = suddenly the bus stopped." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "That's why we missed the boat.", "x": "Daarom misten we de boot.", "chips": ["daarom", "misten", "we", "de", "boot"] },
+            { "en": "Still, she went swimming.", "x": "Toch ging ze zwemmen.", "alts": ["Ze ging toch zwemmen."], "chips": ["toch", "ging", "ze", "zwemmen"] },
+            { "en": "After that we took the bus.", "x": "Daarna namen we de bus.", "alts": ["We namen daarna de bus."], "chips": ["daarna", "namen", "we", "de", "bus"] },
+            { "en": "In the end we arrived at six o'clock.", "x": "Uiteindelijk kwamen we om zes uur aan.", "alts": ["We kwamen uiteindelijk om zes uur aan."], "chips": ["uiteindelijk", "kwamen", "we", "om", "zes", "uur", "aan"] },
+            { "en": "Luckily there was another boat.", "x": "Gelukkig was er nog een boot.", "alts": ["Er was gelukkig nog een boot."], "chips": ["gelukkig", "was", "er", "nog", "een", "boot"] },
+            { "en": "It was raining, but we cycled all the same.", "x": "Het regende, maar we fietsten toch.", "alts": ["Het regende, maar toch fietsten we."], "chips": ["het", "regende", "maar", "we", "fietsten", "toch"] },
+            { "en": "I'm lost, so I'm asking the way.", "x": "Ik ben verdwaald, dus ik vraag de weg.", "alts": ["Ik ben verdwaald, dus vraag ik de weg."], "chips": ["ik", "ben", "verdwaald", "dus", "ik", "vraag", "de", "weg"] },
+            { "en": "Besides, it was very cold.", "x": "Bovendien was het erg koud.", "alts": ["Het was bovendien erg koud."], "chips": ["bovendien", "was", "het", "erg", "koud"] }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Find the mistake",
+          "help": "Each sentence has one mistake in the word order. Put it right.",
+          "items": [
+            { "bad": "Daarom ik bleef thuis.", "x": "Daarom bleef ik thuis.", "en": "That's why I stayed at home.", "why": "After daarom the verb comes next." },
+            { "bad": "Maar ging ik toch.", "x": "Maar ik ging toch.", "alts": ["Maar toch ging ik."], "en": "But I went all the same.", "why": "Maar changes nothing: subject, then verb." },
+            { "bad": "Eerst we namen de trein.", "x": "Eerst namen we de trein.", "en": "First we took the train.", "why": "After eerst the verb comes next." },
+            { "bad": "Ik nam een taxi, want de bus niet kwam.", "x": "Ik nam een taxi, want de bus kwam niet.", "alts": ["Ik nam een taxi omdat de bus niet kwam.", "Ik nam een taxi, omdat de bus niet kwam."], "en": "I took a taxi, because the bus didn't come.", "why": "After want the verb is second." },
+            { "bad": "Uiteindelijk we kwamen om acht uur thuis.", "x": "Uiteindelijk kwamen we om acht uur thuis.", "en": "In the end we got home at eight.", "why": "After uiteindelijk the verb comes next." },
+            { "bad": "Gelukkig de trein was op tijd.", "x": "Gelukkig was de trein op tijd.", "en": "Luckily the train was on time.", "why": "After gelukkig the verb comes next." },
+            { "bad": "Ik ging met de trein, omdat de bus was te duur.", "x": "Ik ging met de trein, omdat de bus te duur was.", "alts": ["Ik ging met de trein omdat de bus te duur was.", "Ik ging met de trein, want de bus was te duur."], "en": "I went by train, because the bus was too expensive.", "why": "After omdat the verb is last." },
+            { "bad": "Ineens de bus stopte.", "x": "Ineens stopte de bus.", "en": "Suddenly the bus stopped.", "why": "After ineens the verb comes next." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "The train was late. That's why I missed the boat.", "x": "De trein had vertraging. Daarom miste ik de boot.", "alts": ["De trein was te laat. Daarom miste ik de boot.", "De trein had vertraging. Daarom heb ik de boot gemist.", "De trein was te laat. Daarom heb ik de boot gemist."], "why": "Daarom, then the verb." },
+            { "en": "First we went to the station, then to the harbour.", "x": "Eerst gingen we naar het station, daarna naar de haven.", "alts": ["Eerst gingen we naar het station en daarna naar de haven.", "Eerst gingen we naar het station, toen naar de haven.", "Eerst gingen we naar het station en toen naar de haven."], "why": "Eerst, then the verb." },
+            { "en": "It was cold. Still, we went swimming.", "x": "Het was koud. Toch gingen we zwemmen.", "alts": ["Het was koud, maar we gingen toch zwemmen.", "Het was koud. We gingen toch zwemmen.", "Het was koud, maar toch gingen we zwemmen."], "why": "Toch, then the verb." },
+            { "en": "Luckily the bus was on time.", "x": "Gelukkig was de bus op tijd.", "alts": ["De bus was gelukkig op tijd."], "why": "Gelukkig, then the verb." },
+            { "en": "I'm lost.", "x": "Ik ben verdwaald.", "why": "Verdwalen takes zijn: ik ben verdwaald." },
+            { "en": "Turn right at the traffic lights.", "x": "Ga bij het stoplicht rechtsaf.", "alts": ["Ga rechtsaf bij het stoplicht.", "Bij het stoplicht rechtsaf."], "why": "Bij het stoplicht = at the traffic lights." },
+            { "en": "So I took a taxi.", "x": "Dus nam ik een taxi.", "alts": ["Dus ik nam een taxi."], "why": "Dus: both orders are right." },
+            { "en": "The bus goes towards Zwolle.", "x": "De bus gaat in de richting van Zwolle.", "alts": ["De bus rijdt in de richting van Zwolle."], "why": "In de richting van = towards." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Tell a short journey you made, in order: how you went, what happened and how it ended. Use eerst, daarna or toen, and uiteindelijk.",
+              "checks": [
+                { "label": "Eerst, daarna, toen or uiteindelijk", "type": "regex", "pattern": "\\b(eerst|daarna|toen|uiteindelijk|later|meteen)\\b" },
+                { "label": "The verb straight after daarna, toen or uiteindelijk", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(daarna|uiteindelijk|daarom|bovendien|gelukkig|eerst)\\s+(ik|je|jij|hij|ze|zij|we|wij)\\b)" },
+                { "label": "Verbs in the past", "type": "regex", "pattern": "\\b(\\w+(te|de|ten|den)|ging|gingen|nam|namen|kwam|kwamen|was|waren|reed|reden|liep|liepen)\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Vorig jaar ging ik naar mijn vriendin in Groningen. Eerst nam ik de trein naar Zwolle. Daarna moest ik overstappen, maar mijn trein reed niet. Dus nam ik de bus. Uiteindelijk kwam ik om negen uur 's avonds aan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-11-l3",
+      "title": "Delays, strikes and missed connections",
+      "canDo": "Read notices about delays and strikes, say what went wrong on a journey, and ask at the desk what to do.",
+      "intro": "What notices and announcements say when a train is late or doesn't run, how to say what went wrong, and what to ask at the desk. You say u to the staff.",
+      "words": [
+        { "x": "uitvallen (viel uit, is uitgevallen)", "en": "to be cancelled" },
+        { "x": "de staking", "en": "strike" },
+        { "x": "staken", "en": "to strike" },
+        { "x": "de storing", "en": "fault, breakdown" },
+        { "x": "de aansluiting", "en": "connection" },
+        { "x": "halen", "en": "to catch (a train, a bus)" },
+        { "x": "inchecken (checkte in, ingecheckt)", "en": "to check in" },
+        { "x": "uitchecken (checkte uit, uitgecheckt)", "en": "to check out" },
+        { "x": "de omleiding", "en": "diversion" },
+        { "x": "de file", "en": "traffic jam" },
+        { "x": "het verkeer", "en": "traffic" },
+        { "x": "de snelweg", "en": "motorway" },
+        { "x": "het ongeluk (ongelukken)", "en": "accident" },
+        { "x": "de vlucht", "en": "flight" },
+        { "x": "vervangend", "en": "replacement" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "On the board and in announcements" },
+        { "t": "table", "head": ["Dutch", "English"], "rows": [
+          ["De trein naar Zwolle heeft tien minuten vertraging.", "The train to Zwolle is ten minutes late."],
+          ["De trein van 9.14 uur rijdt niet.", "The 9.14 train isn't running."],
+          ["De trein van 9.14 uur is uitgevallen.", "The 9.14 train has been cancelled."],
+          ["Door een storing rijden er geen treinen tussen Zwolle en Leeuwarden.", "Because of a fault there are no trains between Zwolle and Leeuwarden."],
+          ["Er rijden bussen in plaats van treinen.", "Buses are running instead of trains."],
+          ["Let op: deze trein vertrekt van een ander spoor.", "Please note: this train leaves from a different platform."],
+          ["Door een staking rijden er vandaag minder treinen.", "Because of a strike fewer trains are running today."],
+          ["Reizigers naar Harlingen stappen over in Leeuwarden.", "Passengers for Harlingen change at Leeuwarden."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Door</i> + a noun means because of: <i>door een storing</i>, <i>door de sneeuw</i>. In <i>er rijden bussen</i> and <i>er rijden geen treinen</i>, <i>er</i> is like there in there are: it comes with a subject that has no de or het. Learn these sentences as whole phrases. <i>Vervangend vervoer</i> is the buses that run in place of trains." },
+        { "t": "h", "text": "What went wrong" },
+        { "t": "list", "items": [
+          "<i>Ik heb mijn aansluiting gemist.</i>: I missed my connection.",
+          "<i>Ik heb de trein niet gehaald.</i>: I didn't catch the train.",
+          "<i>We stonden een uur in de file.</i>: We were stuck in a jam for an hour.",
+          "<i>Er was een ongeluk op de snelweg.</i>: There was an accident on the motorway.",
+          "<i>Er was een omleiding, dus het verkeer stond stil.</i>: There was a diversion, so the traffic was at a standstill.",
+          "<i>Mijn vlucht had twee uur vertraging.</i>: My flight was two hours late."
+        ] },
+        { "t": "h", "text": "Checking in and out" },
+        { "t": "p", "html": "On trains, buses and trams you hold your card against a reader at the start of the journey, <i>inchecken</i>, and at the end, <i>uitchecken</i>. <i>Vergeet niet uit te checken.</i>: Don't forget to check out." },
+        { "t": "h", "text": "At the desk" },
+        { "t": "ex", "items": [
+          { "x": "Hoe kom ik nu in Harlingen?", "en": "How do I get to Harlingen now?" },
+          { "x": "Gaat er nog een boot?", "en": "Is there another boat?" },
+          { "x": "Hoe laat vertrekt de volgende?", "en": "What time does the next one leave?" },
+          { "x": "Van welk spoor?", "en": "From which platform?" },
+          { "x": "Moet ik een nieuw kaartje kopen?", "en": "Do I have to buy a new ticket?" },
+          { "x": "Krijg ik mijn geld terug?", "en": "Do I get my money back?" }
+        ] },
+        { "t": "h", "text": "Reading a timetable" },
+        { "t": "list", "items": [
+          "<i>vertrek</i>: departure",
+          "<i>aankomst</i>: arrival",
+          "<i>spoor 5</i>: platform 5 (the number on the board)",
+          "<i>het perron</i>: the platform you stand on",
+          "<i>overstappen</i>: to change",
+          "<i>rijdt niet op zondag</i>: doesn't run on Sundays",
+          "<i>alleen op werkdagen</i>: weekdays only"
+        ] },
+        { "t": "p", "html": "Times in notices are digits with uur: <i>16.30 uur</i>. People say <i>half vijf</i>." },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Ik heb de trein gevangen</i> is wrong. Catching a train is halen: <i>Ik heb de trein gehaald</i>.<br><i>Ik was in de file</i> is wrong. You stand in a jam: <i>Ik stond in de file</i>." }
+      ],
+      "rules": [
+        "door + noun = because of: door een storing, door een staking",
+        "uitvallen takes zijn: de trein is uitgevallen",
+        "de trein halen = to catch the train; in de file staan",
+        "inchecken when you get on, uitchecken when you get off"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "How late is the train?", "x": "De trein naar Zwolle heeft vijf minuten vertraging.", "options": ["five minutes", "fifteen minutes", "It isn't running."], "answer": 0, "why": "Vijf minuten vertraging = five minutes late." },
+            { "q": "Is the 9.14 train running?", "x": "De trein van 9.14 uur is uitgevallen.", "options": ["Yes, on time", "Yes, but late", "No"], "answer": 2, "why": "Uitgevallen = cancelled." },
+            { "q": "Why are there fewer trains today?", "x": "Door een staking rijden er vandaag minder treinen.", "options": ["because of a fault", "because of a strike", "because of the snow"], "answer": 1, "why": "De staking = the strike." },
+            { "q": "Where do passengers for Harlingen change?", "x": "Reizigers naar Harlingen stappen over in Leeuwarden.", "options": ["in Zwolle", "in Leeuwarden", "in Harlingen"], "answer": 1, "why": "Ze stappen over in Leeuwarden." },
+            { "q": "What is different about this train?", "x": "Let op: deze trein vertrekt van een ander spoor.", "options": ["It leaves later.", "It leaves from another platform.", "It doesn't stop in Zwolle."], "answer": 1, "why": "Een ander spoor = another platform." },
+            { "q": "Why was Joost late?", "x": "Ik stond een uur in de file, want er was een ongeluk op de snelweg.", "options": ["His bike broke.", "He missed the train.", "He was stuck in a traffic jam."], "answer": 2, "why": "In de file staan = to be stuck in a jam." },
+            { "q": "What mustn't you forget?", "x": "Vergeet niet uit te checken!", "options": ["to check out", "to check in", "to buy a ticket"], "answer": 0, "why": "Uitchecken = to check out." },
+            { "q": "You're at the desk. Your train has gone and you want to know when the next one leaves. What do you say?", "options": ["Hoe laat vertrok de volgende?", "Hoe laat vertrekt de volgende?", "Wanneer is de volgende vertraging?"], "answer": 1, "why": "The next one is still to come: the present, vertrekt." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "de staking", "en": "strike" },
+            { "x": "de storing", "en": "fault" },
+            { "x": "de aansluiting", "en": "connection" },
+            { "x": "de omleiding", "en": "diversion" },
+            { "x": "de file", "en": "traffic jam" },
+            { "x": "de snelweg", "en": "motorway" },
+            { "x": "de vlucht", "en": "flight" },
+            { "x": "vervangend vervoer", "en": "replacement transport" }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "One word in each gap.",
+          "items": [
+            { "q": "Vandaag is de bus ___ dan de trein. (snel)", "x": "sneller", "en": "Today the bus is faster than the train.", "why": "Comparing: sneller dan." },
+            { "q": "Dit is de ___ weg naar de haven. (kort)", "x": "kortste", "en": "This is the shortest way to the harbour.", "why": "The most: de kortste." },
+            { "q": "Ik heb nog nooit ___ lange file gezien. (such a)", "x": "zo'n", "en": "I've never seen such a long traffic jam.", "why": "Such a = zo'n." },
+            { "q": "We namen ___ trein als gisteren. (the same)", "x": "dezelfde", "en": "We took the same train as yesterday.", "why": "De trein: dezelfde." },
+            { "q": "In Friesland zijn veel kleine ___. (stad)", "x": "steden", "en": "There are lots of small towns in Friesland.", "why": "De stad, de steden." },
+            { "q": "Op de boot dronken we twee ___ thee. (kopje)", "x": "kopjes", "en": "On the boat we drank two cups of tea.", "why": "Words ending in -je add -s: kopjes." },
+            { "q": "We wachtten een half uur ___ de bus.", "x": "op", "en": "We waited half an hour for the bus.", "why": "Wachten op." },
+            { "q": "Ik heb geen zin ___ zo'n lange reis.", "x": "in", "en": "I don't feel like such a long journey.", "why": "Zin hebben in." },
+            { "q": "Ik denk er nog vaak ___.", "x": "aan", "en": "I still often think about it.", "why": "Denken aan: er ... aan." },
+            { "q": "___ wacht je op? Op de boot.", "x": "Waar", "en": "What are you waiting for? For the boat.", "why": "Waar ... op = what ... for." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Type the Dutch",
+          "items": [
+            { "en": "The train to Zwolle is ten minutes late.", "x": "De trein naar Zwolle heeft tien minuten vertraging.", "alts": ["De trein naar Zwolle heeft 10 minuten vertraging."], "why": "Vertraging hebben = to be late." },
+            { "en": "I missed my connection.", "x": "Ik heb mijn aansluiting gemist.", "alts": ["Ik miste mijn aansluiting."], "why": "De aansluiting = the connection." },
+            { "en": "We didn't catch the train.", "x": "We hebben de trein niet gehaald.", "alts": ["We haalden de trein niet."], "why": "De trein halen = to catch the train." },
+            { "en": "There was an accident on the motorway.", "x": "Er was een ongeluk op de snelweg.", "alts": ["Op de snelweg was er een ongeluk.", "Op de snelweg was een ongeluk."], "why": "Het ongeluk = the accident." },
+            { "en": "Is there another boat? (at the desk)", "x": "Gaat er nog een boot?", "alts": ["Vertrekt er nog een boot?", "Is er nog een boot?"], "why": "Nog een = another." },
+            { "en": "Do I get my money back?", "x": "Krijg ik mijn geld terug?", "why": "Terugkrijgen splits: krijg ... terug." },
+            { "en": "We were stuck in a traffic jam for an hour.", "x": "We stonden een uur in de file.", "alts": ["We hebben een uur in de file gestaan.", "We stonden een uur lang in de file."], "why": "In de file staan." },
+            { "en": "Don't forget to check out.", "x": "Vergeet niet uit te checken.", "alts": ["Vergeet niet om uit te checken."], "why": "Te goes in the middle: uit te checken." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write about a journey when something went wrong: a delay, a strike, a traffic jam or a missed connection. Say what happened and what you did.",
+              "checks": [
+                { "label": "What went wrong: vertraging, staking, file, gemist", "type": "regex", "pattern": "vertraging|staking|storing|\\bfile\\b|ongeluk|gemist|miste|uitgevallen|te laat|reed niet" },
+                { "label": "What you did, in the past", "type": "regex", "pattern": "\\b(\\w+(te|de|ten|den)|ging|nam|kwam|was|stond|heb|ben)\\b" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Vorige winter had mijn vlucht naar Dublin drie uur vertraging. Daarom miste ik mijn bus naar huis. Ik nam een taxi, maar die was erg duur. Ik heb mijn geld niet teruggekregen."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-11-story",
+      "title": "The tenth thing",
+      "band": "A2",
+      "recap": "In the summer Clare followed the red cupboard from Kees Dekker's order book in Zutphen to Kampen, where a neighbour, Riet Kok, saw it carried out of the Smits' old house in 2009, and to Gerrit Brouwer's second-hand shop in Zwolle, whose book named a student in Utrecht. Samir, who now works in Utrecht, found it in a student house in the room of Thijs van Leeuwen, a bike courier: broken, painted grey and full of tools. Thijs said he would give it up for a table long enough for the whole house. On the way home Clare found a second, small drawer behind the top one, closed, with no handle and no keyhole. Noor, a student who plays the trumpet, has taken Samir's room at Willemien's. Hanneke will stop at the end of the year, and Clare's contract ends then too. One thing on the sisters' childhood list is still not done: a swim in the sea in October without a coat.",
+      "cast": [
+        ["Clare", "31, a furniture maker from Cork"],
+        ["Willemien", "72, owns the house in the Appelstraat"],
+        ["Noor", "20, a student, rents Samir's old room"],
+        ["Lida", "Willemien's sister, lives on Terschelling"]
+      ],
+      "paras": [
+        [
+          { "x": "In de tweede week van oktober was het eindelijk zover.", "en": "In the second week of October the day had finally come." },
+          { "x": "Willemien, Clare en Noor namen de trein van tien over zeven naar Zwolle.", "en": "Willemien, Clare and Noor took the ten past seven train to Zwolle." },
+          { "x": "Willemien had haar oude badpak bij zich.", "en": "Willemien had her old swimming costume with her." },
+          { "x": "Toen ze in Zwolle uitstapten, was het druk op het perron.", "en": "When they got out in Zwolle, the platform was crowded." },
+          { "x": "Op het bord stond: geen treinen naar Leeuwarden.", "en": "The board said: no trains to Leeuwarden." },
+          { "x": "Er was een storing, dus ze stapten over op een bus.", "en": "There was a fault, so they changed to a bus." }
+        ],
+        [
+          { "x": "De bus reed langzaam over de snelweg en de regen liep langs de ramen naar beneden.", "en": "The bus drove slowly along the motorway and the rain ran down the windows." },
+          { "x": "Noor sliep, Clare keek naar de grijze weilanden en Willemien at een boterham met kaas.", "en": "Noor slept, Clare looked at the grey meadows and Willemien ate a cheese sandwich." },
+          { "x": "Omdat de bus te laat was, misten ze hun aansluiting in Leeuwarden.", "en": "Because the bus was late, they missed their connection in Leeuwarden." },
+          { "x": "Toen ze eindelijk in Harlingen aankwamen, was de boot van twaalf uur al weg.", "en": "When they finally arrived in Harlingen, the twelve o'clock boat had already gone." },
+          { "x": "Nee! Nu hebben we de boot gemist.", "en": "No! Now we've missed the boat.", "s": "Noor" },
+          { "x": "De volgende gaat pas om half drie.", "en": "The next one doesn't go until half past two.", "s": "Clare" },
+          { "x": "Maar Willemien klaagde niet.", "en": "But Willemien didn't complain." },
+          { "x": "Ze kocht drie bekers koffie en ging op een bank bij de haven zitten.", "en": "She bought three cups of coffee and sat down on a bench by the harbour." },
+          { "x": "Ik heb zestig jaar gewacht. Dan kan ik nog wel twee uur wachten.", "en": "I've waited sixty years. I can easily wait another two hours.", "s": "Willemien" }
+        ],
+        [
+          { "x": "Om kwart over vier kwam de boot op Terschelling aan.", "en": "At a quarter past four the boat arrived at Terschelling." },
+          { "x": "Lida stond op de kade, met haar fiets en een grote tas vol handdoeken.", "en": "Lida was standing on the quay, with her bike and a big bag full of towels." },
+          { "x": "Toen ze haar zus zag, begon ze te zwaaien.", "en": "When she saw her sister, she started to wave." },
+          { "x": "Die avond aten ze vis bij Lida.", "en": "That evening they ate fish at Lida's." },
+          { "x": "Daarna gingen ze vroeg naar bed, want de volgende dag was de grote dag.", "en": "After that they went to bed early, because the next day was the big day." }
+        ],
+        [
+          { "x": "Zondagochtend waaide het hard en de zee was grijs.", "en": "On Sunday morning it was very windy and the sea was grey." },
+          { "x": "De vier vrouwen liepen over het strand naar het water.", "en": "The four women walked across the beach to the water." },
+          { "x": "Bij de eerste golven deden ze hun jassen uit.", "en": "At the first waves they took off their coats." },
+          { "x": "Voordat iemand iets kon zeggen, liep Willemien de zee in.", "en": "Before anyone could say anything, Willemien walked into the sea." },
+          { "x": "Noor gilde, Lida lachte en Clare zwom tot ze haar voeten niet meer voelde.", "en": "Noor screamed, Lida laughed and Clare swam until she couldn't feel her feet any more." },
+          { "x": "Daarna dronken ze warme chocolademelk in een strandpaviljoen, met blauwe lippen.", "en": "Afterwards they drank hot chocolate in a beach café, with blue lips." }
+        ],
+        [
+          { "x": "Op de boot terug haalde Willemien de lijst uit haar tas.", "en": "On the boat back Willemien took the list out of her bag." },
+          { "x": "Lida gaf haar een pen.", "en": "Lida gave her a pen." },
+          { "x": "Willemien streepte de laatste regel door: zwemmen in de zee in oktober, zonder jas.", "en": "Willemien crossed out the last line: a swim in the sea in October, without a coat." },
+          { "x": "Ze vouwde de lijst op en keek lang naar het water.", "en": "She folded up the list and looked at the water for a long time." },
+          { "x": "En nu Jannie nog.", "en": "And now there's only Jannie left.", "s": "Willemien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "het is zover", "en": "the day has come" },
+        { "x": "het badpak", "en": "swimming costume" },
+        { "x": "bij zich hebben", "en": "to have with you" },
+        { "x": "het perron", "en": "platform" },
+        { "x": "het bord", "en": "board, sign" },
+        { "x": "het weiland (weilanden)", "en": "meadow" },
+        { "x": "de boterham", "en": "slice of bread, sandwich" },
+        { "x": "pas om half drie", "en": "not until half past two" },
+        { "x": "klagen (klaagde)", "en": "to complain" },
+        { "x": "de beker", "en": "mug, paper cup" },
+        { "x": "de kade", "en": "quay" },
+        { "x": "zwaaien", "en": "to wave" },
+        { "x": "de golf (golven)", "en": "wave" },
+        { "x": "gillen (gilde)", "en": "to scream" },
+        { "x": "de chocolademelk", "en": "hot chocolate, chocolate milk" },
+        { "x": "het strandpaviljoen", "en": "beach café" },
+        { "x": "doorstrepen (streepte door)", "en": "to cross out" },
+        { "x": "de regel", "en": "line" },
+        { "x": "opvouwen (vouwde op)", "en": "to fold up" }
+      ],
+      "questions": [
+        { "q": "Why did they have to take a bus after Zwolle?", "options": ["There was a strike.", "There was a fault on the line.", "The train was full."], "answer": 1 },
+        { "q": "What did Willemien do on the bus?", "options": ["She slept.", "She ate a cheese sandwich.", "She looked at the meadows."], "answer": 1 },
+        { "q": "Why did they miss their connection in Leeuwarden?", "options": ["Noor was asleep.", "They got on the wrong train.", "The bus was late."], "answer": 2 },
+        { "q": "What did Willemien do in Harlingen?", "options": ["She bought three coffees.", "She complained at the desk.", "She rang Lida."], "answer": 0 },
+        { "q": "What did Lida bring to the quay?", "options": ["her car", "her bike and a bag of towels", "hot chocolate"], "answer": 1 },
+        { "q": "Who went into the sea first?", "options": ["Noor", "Clare", "Willemien"], "answer": 2 },
+        { "q": "What did Willemien cross out? Answer in Dutch.", "accept": ["de laatste regel", "laatste regel", "de laatste regel van de lijst", "zwemmen in de zee in oktober, zonder jas", "zwemmen in de zee"] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-11-t1",
+      "title": "Work on the line",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Werk aan het spoor tussen Zwolle en Leeuwarden", "en": "Work on the line between Zwolle and Leeuwarden" },
+          { "x": "In het weekend van 24 en 25 oktober rijden er geen treinen tussen Zwolle en Leeuwarden.", "en": "On the weekend of 24 and 25 October there are no trains between Zwolle and Leeuwarden." },
+          { "x": "Er rijden bussen in plaats van treinen.", "en": "Buses are running instead of trains." },
+          { "x": "De bussen vertrekken voor het station en stoppen niet onderweg.", "en": "The buses leave from in front of the station and don't stop on the way." },
+          { "x": "De reis duurt ongeveer veertig minuten langer.", "en": "The journey takes about forty minutes longer." },
+          { "x": "Fietsen mogen niet mee in de bus.", "en": "Bikes are not allowed on the bus." },
+          { "x": "Reizigers naar Terschelling en Vlieland: vertrek een uur eerder, want de boot wacht niet.", "en": "Passengers for Terschelling and Vlieland: leave an hour earlier, because the boat doesn't wait." }
+        ],
+        [
+          { "x": "Boot Harlingen naar Terschelling, oktober", "en": "Boat from Harlingen to Terschelling, October" },
+          { "x": "Zaterdag en zondag", "en": "Saturday and Sunday" },
+          { "x": "Vertrek uit Harlingen: 9.00 uur, 12.00 uur, 14.30 uur en 19.00 uur.", "en": "Departure from Harlingen: 9.00, 12.00, 14.30 and 19.00." },
+          { "x": "De reis duurt ongeveer twee uur.", "en": "The crossing takes about two hours." },
+          { "x": "Snelle boot: vertrek 10.15 uur en 14.00 uur. De reis duurt ongeveer 45 minuten.", "en": "Fast boat: departure 10.15 and 14.00. The crossing takes about 45 minutes." },
+          { "x": "Voor de snelle boot betaalt u een toeslag.", "en": "For the fast boat you pay a supplement." },
+          { "x": "Wees een kwartier voor vertrek in de haven.", "en": "Be at the harbour a quarter of an hour before departure." }
+        ]
+      ],
+      "gloss": [
+        { "x": "het spoor (sporen)", "en": "railway line, track; platform number" },
+        { "x": "onderweg", "en": "on the way" },
+        { "x": "de reis (reizen)", "en": "journey, crossing" },
+        { "x": "langer", "en": "longer" },
+        { "x": "de toeslag", "en": "supplement, extra charge" },
+        { "x": "wees", "en": "be (an instruction)" },
+        { "x": "een kwartier", "en": "a quarter of an hour" }
+      ],
+      "questions": [
+        { "q": "Why are there no trains between Zwolle and Leeuwarden that weekend?", "options": ["a strike", "a fault", "work on the line"], "answer": 2 },
+        { "q": "Where do the buses leave from?", "options": ["in front of the station", "behind the station", "from platform 5"], "answer": 0 },
+        { "q": "How much longer does the journey take?", "options": ["about ten minutes", "about forty minutes", "about two hours"], "answer": 1 },
+        { "q": "What can't you take on the bus?", "options": ["a big bag", "a dog", "a bike"], "answer": 2 },
+        { "q": "What should people going to Terschelling do?", "options": ["take the fast boat", "leave an hour earlier", "buy a new ticket"], "answer": 1 },
+        { "q": "How long does the normal boat take?", "options": ["about two hours", "about 45 minutes", "about an hour"], "answer": 0 },
+        { "q": "When should you be at the harbour? Answer in Dutch.", "accept": ["een kwartier voor vertrek", "een kwartier voor het vertrek", "15 minuten voor vertrek", "vijftien minuten voor vertrek", "een kwartier van tevoren"] }
+      ]
+    },
+    {
+      "id": "a2-11-t2",
+      "title": "Ten hours to the sea",
+      "band": "A2",
+      "paras": [
+        [
+          { "x": "Tien uur naar zee", "en": "Ten hours to the sea" },
+          { "x": "Zaterdag ging ik met Willemien en Clare naar Terschelling.", "en": "On Saturday I went to Terschelling with Willemien and Clare." },
+          { "x": "Willemien is tweeënzeventig en ze had een plan: zwemmen in de zee, in oktober, zonder jas.", "en": "Willemien is seventy-two and she had a plan: a swim in the sea, in October, without a coat." },
+          { "x": "Om zeven uur stonden we op het station in Deventer.", "en": "At seven o'clock we were at the station in Deventer." },
+          { "x": "Eerst ging alles goed.", "en": "At first everything went well." },
+          { "x": "Maar toen we in Zwolle uitstapten, hoorden we het slechte nieuws: een storing.", "en": "But when we got out in Zwolle, we heard the bad news: a fault." }
+        ],
+        [
+          { "x": "Daarom moesten we met de bus naar Leeuwarden.", "en": "So we had to go to Leeuwarden by bus." },
+          { "x": "In de bus was het warm en vol, en het regende de hele tijd.", "en": "The bus was warm and full, and it rained the whole time." },
+          { "x": "In Leeuwarden was onze trein al weg.", "en": "In Leeuwarden our train had already gone." },
+          { "x": "We namen de volgende, maar toen we in Harlingen aankwamen, was de boot net weg.", "en": "We took the next one, but when we arrived in Harlingen, the boat had just gone." },
+          { "x": "Ik was boos, maar Willemien lachte alleen.", "en": "I was cross, but Willemien just laughed." },
+          { "x": "Ze kocht koffie en vertelde verhalen over vroeger, totdat de volgende boot kwam.", "en": "She bought coffee and told stories about the old days until the next boat came." },
+          { "x": "Uiteindelijk stonden we om vijf uur bij Lida voor de deur, tien uur na ons vertrek.", "en": "In the end we were at Lida's door at five, ten hours after we left." }
+        ],
+        [
+          { "x": "Zondag gingen we zwemmen.", "en": "On Sunday we went swimming." },
+          { "x": "Het water was ongeveer 13 graden.", "en": "The water was about 13 degrees." },
+          { "x": "Ik gilde, maar ik ging toch.", "en": "I screamed, but I went in all the same." },
+          { "x": "Willemien zwom het langst van ons allemaal.", "en": "Willemien swam the longest of all of us." },
+          { "x": "Bovendien had ze daarna als enige geen blauwe lippen.", "en": "What's more, afterwards she was the only one without blue lips." },
+          { "x": "Ik ben nog nooit zo trots op iemand geweest.", "en": "I've never been so proud of anyone." },
+          { "x": "Volgende keer neem ik een warme muts mee.", "en": "Next time I'm taking a warm hat." }
+        ]
+      ],
+      "gloss": [
+        { "x": "slecht", "en": "bad" },
+        { "x": "de hele tijd", "en": "the whole time" },
+        { "x": "net", "en": "just (at that moment)" },
+        { "x": "boos", "en": "cross, angry" },
+        { "x": "het verhaal (verhalen)", "en": "story" },
+        { "x": "bij Lida voor de deur", "en": "at Lida's door" },
+        { "x": "de graad (graden)", "en": "degree" },
+        { "x": "als enige", "en": "as the only one" },
+        { "x": "trots op", "en": "proud of" },
+        { "x": "meenemen (nam mee)", "en": "to take, to bring along" },
+        { "x": "de muts", "en": "woolly hat" }
+      ],
+      "questions": [
+        { "q": "What was Willemien's plan?", "options": ["to see her sister for her birthday", "to swim in the sea in October without a coat", "to cycle round the island"], "answer": 1 },
+        { "q": "When did they hear about the fault?", "options": ["in Deventer", "in Zwolle", "in Leeuwarden"], "answer": 1 },
+        { "q": "What was the bus like?", "options": ["warm and full", "cold and empty", "fast and quiet"], "answer": 0 },
+        { "q": "What happened in Harlingen?", "options": ["The boat had a delay.", "The boat had just gone.", "There was no boat that day."], "answer": 1 },
+        { "q": "What did Willemien do while they waited?", "options": ["She complained.", "She slept on a bench.", "She told stories about the old days."], "answer": 2 },
+        { "q": "How long did the journey take in all?", "options": ["seven hours", "ten hours", "five hours"], "answer": 1 },
+        { "q": "Who swam the longest?", "options": ["Noor", "Clare", "Willemien"], "answer": 2 },
+        { "q": "What will Noor take next time? Answer in Dutch.", "accept": ["een warme muts", "een muts", "warme muts"] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-11-h1",
+      "title": "Platform, bus and harbour",
+      "band": "A2",
+      "kind": "report",
+      "speakersNote": "Announcements at Zwolle station and on the bus, then Clare at the ferry desk in Harlingen",
+      "paras": [
+        [
+          { "x": "Let op: de trein van kwart voor acht naar Leeuwarden vertrekt vandaag van spoor 3, niet van spoor 5.", "en": "Please note: the quarter to eight train to Leeuwarden leaves from platform 3 today, not from platform 5.", "s": "Omroeper" },
+          { "x": "Dames en heren, door een storing rijden er op dit moment geen treinen tussen Zwolle en Leeuwarden.", "en": "Ladies and gentlemen, because of a fault there are no trains between Zwolle and Leeuwarden at the moment.", "s": "Omroeper" },
+          { "x": "De trein van kwart voor acht naar Leeuwarden rijdt niet. Er rijden bussen in plaats van treinen.", "en": "The quarter to eight train to Leeuwarden isn't running. Buses are running instead of trains.", "s": "Omroeper" },
+          { "x": "De bussen vertrekken voor het station.", "en": "The buses leave from in front of the station.", "s": "Omroeper" }
+        ],
+        [
+          { "x": "Goedemorgen allemaal. Deze bus gaat naar Leeuwarden en stopt niet onderweg.", "en": "Good morning, everyone. This bus is going to Leeuwarden and doesn't stop on the way.", "s": "Chauffeur" },
+          { "x": "Wilt u uw grote tassen onder de bus leggen? Dan is er binnen meer plek.", "en": "Would you put your big bags under the bus? Then there's more room inside.", "s": "Chauffeur" },
+          { "x": "Dames en heren, er is een ongeluk op de snelweg, dus we nemen een andere weg.", "en": "Ladies and gentlemen, there's an accident on the motorway, so we're taking another road.", "s": "Chauffeur" },
+          { "x": "Het duurt ongeveer twintig minuten langer. Sorry daarvoor.", "en": "It will take about twenty minutes longer. Sorry about that.", "s": "Chauffeur" }
+        ],
+        [
+          { "x": "Goedemiddag. We wilden de boot van twaalf uur nemen, maar onze bus was te laat.", "en": "Good afternoon. We wanted to take the twelve o'clock boat, but our bus was late.", "s": "Clare" },
+          { "x": "Ja, die boot is twintig minuten geleden vertrokken. De volgende gaat om half drie.", "en": "Yes, that boat left twenty minutes ago. The next one goes at half past two.", "s": "Medewerker" },
+          { "x": "En de snelle boot?", "en": "And the fast boat?", "s": "Clare" },
+          { "x": "Die gaat om twee uur, maar die is helaas vol.", "en": "That goes at two, but I'm afraid it's full.", "s": "Medewerker" },
+          { "x": "Moeten we nieuwe kaartjes kopen?", "en": "Do we have to buy new tickets?", "s": "Clare" },
+          { "x": "Nee hoor, uw kaartjes zijn de hele dag geldig.", "en": "No, your tickets are valid all day.", "s": "Medewerker" },
+          { "x": "Fijn. Hoe laat zijn we dan op Terschelling?", "en": "Good. So what time will we be on Terschelling?", "s": "Clare" },
+          { "x": "Om ongeveer kwart over vier.", "en": "At about a quarter past four.", "s": "Medewerker" }
+        ]
+      ],
+      "gloss": [
+        { "x": "dames en heren", "en": "ladies and gentlemen" },
+        { "x": "onderweg", "en": "on the way" },
+        { "x": "de plek", "en": "room, space" },
+        { "x": "binnen", "en": "inside" },
+        { "x": "sorry daarvoor", "en": "sorry about that" },
+        { "x": "geleden", "en": "ago" },
+        { "x": "geldig", "en": "valid" }
+      ],
+      "questions": [
+        { "q": "Which platform does the train to Leeuwarden leave from, in the first announcement?", "options": ["platform 5", "platform 3", "platform 8"], "answer": 1 },
+        { "q": "What happens to that train in the end?", "options": ["It leaves late.", "It doesn't run.", "It leaves from platform 5 again."], "answer": 1 },
+        { "q": "Where do the buses leave from?", "options": ["in front of the station", "behind the station", "at platform 3"], "answer": 0 },
+        { "q": "Where should people put their big bags?", "options": ["on their knees", "under the bus", "at the back of the bus"], "answer": 1 },
+        { "q": "Why does the bus take longer?", "options": ["It stops on the way.", "There's a traffic jam in Leeuwarden.", "There's an accident on the motorway."], "answer": 2 },
+        { "q": "Which boat did Clare want to take?", "options": ["the twelve o'clock boat", "the fast boat", "the half past two boat"], "answer": 0 },
+        { "q": "Why can't they take the fast boat?", "options": ["It's too expensive.", "It's full.", "It doesn't go on Saturdays."], "answer": 1 },
+        { "q": "Do they need new tickets?", "options": ["Yes, for the fast boat.", "Yes, for every boat.", "No, their tickets are valid all day."], "answer": 2 },
+        { "q": "What time will they be on Terschelling? Answer in Dutch.", "accept": ["om kwart over vier", "kwart over vier", "om ongeveer kwart over vier", "ongeveer kwart over vier", "16.15 uur", "om 16.15 uur"] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-11-d1",
+      "title": "Time clauses and order words",
+      "lines": [
+        { "x": "Toen we in Harlingen aankwamen, was de boot al weg.", "en": "When we arrived in Harlingen, the boat had already gone." },
+        { "x": "Daarom dronken we koffie in de haven.", "en": "So we drank coffee in the harbour." },
+        { "x": "Als het regent, neem ik de bus.", "en": "When it rains, I take the bus." },
+        { "x": "Terwijl we wachtten, begon het te regenen.", "en": "While we were waiting, it started to rain." },
+        { "x": "Voordat u instapt, moet u inchecken.", "en": "Before you get on, you have to check in." },
+        { "x": "De trein naar Zwolle heeft tien minuten vertraging.", "en": "The train to Zwolle is ten minutes late." },
+        { "x": "Eerst namen we de trein, daarna de bus.", "en": "First we took the train, then the bus." },
+        { "x": "Het water was koud. Toch gingen we zwemmen.", "en": "The water was cold. All the same, we went swimming." },
+        { "x": "Uiteindelijk kwamen we om vijf uur bij Lida aan.", "en": "In the end we arrived at Lida's at five." },
+        { "x": "Sinds ik in Deventer woon, fiets ik overal naartoe.", "en": "Since I've lived in Deventer, I've cycled everywhere." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-11-tr1",
+      "title": "Willemien rings Kees",
+      "intro": "On Sunday evening Willemien rings Kees in Zutphen and tells him about the trip. Write it in the simple past. De storing: the fault.",
+      "lines": [
+        { "en": "We left at seven o'clock, but after Zwolle there was a fault.", "x": "We vertrokken om zeven uur, maar na Zwolle was er een storing.", "alts": ["Wij vertrokken om zeven uur, maar na Zwolle was er een storing."] },
+        { "en": "So we had to take a bus to Leeuwarden.", "x": "Daarom moesten we met de bus naar Leeuwarden.", "alts": ["Dus moesten we met de bus naar Leeuwarden.", "Dus we moesten met de bus naar Leeuwarden.", "Daarom moesten we de bus naar Leeuwarden nemen.", "Dus moesten we de bus naar Leeuwarden nemen.", "Dus we moesten de bus naar Leeuwarden nemen."] },
+        { "en": "Because the bus was late, we missed the boat.", "x": "Omdat de bus te laat was, misten we de boot.", "alts": ["We misten de boot omdat de bus te laat was.", "We misten de boot, omdat de bus te laat was.", "Omdat de bus vertraging had, misten we de boot.", "We misten de boot omdat de bus vertraging had.", "Omdat de bus te laat was, hebben we de boot gemist."] },
+        { "en": "While we were waiting, I drank coffee with Clare and Noor.", "x": "Terwijl we wachtten, dronk ik koffie met Clare en Noor.", "alts": ["Ik dronk koffie met Clare en Noor terwijl we wachtten.", "Terwijl we wachtten, dronk ik koffie met Clare en met Noor."] },
+        { "en": "In the end we arrived on Terschelling at a quarter past four.", "x": "Uiteindelijk kwamen we om kwart over vier op Terschelling aan.", "alts": ["Uiteindelijk kwamen we om kwart over vier aan op Terschelling.", "We kwamen uiteindelijk om kwart over vier op Terschelling aan.", "Uiteindelijk waren we om kwart over vier op Terschelling."] },
+        { "en": "On Sunday I swam in the sea, without a coat.", "x": "Zondag zwom ik in de zee, zonder jas.", "alts": ["Op zondag zwom ik in de zee, zonder jas.", "Ik zwom zondag in de zee, zonder jas.", "Zondag zwom ik zonder jas in de zee.", "Zondag zwom ik in zee, zonder jas."] },
+        { "en": "When I came out of the water, Lida was laughing.", "x": "Toen ik uit het water kwam, lachte Lida.", "alts": ["Lida lachte toen ik uit het water kwam.", "Toen ik uit het water kwam, stond Lida te lachen."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-11-b1",
+      "title": "A late visit",
+      "sents": [
+        { "x": "Vorige vrijdag wilde ik naar mijn zus in Kampen.", "en": "Last Friday I wanted to go to my sister's in Kampen." },
+        { "x": "Eerst had de bus twintig minuten vertraging.", "en": "First the bus was twenty minutes late." },
+        { "x": "Daarna miste ik mijn trein in Zwolle.", "en": "Then I missed my train in Zwolle." },
+        { "x": "De volgende trein ging pas een uur later, dus ik nam een taxi.", "en": "The next train didn't go until an hour later, so I took a taxi." },
+        { "x": "Terwijl we over de snelweg reden, belde ik mijn zus.", "en": "While we were driving along the motorway, I rang my sister." },
+        { "x": "Uiteindelijk kwam ik net voor het eten aan.", "en": "In the end I arrived just before dinner." },
+        { "x": "Mijn zus was blij, maar toen zag ik het: het cadeau lag nog thuis op tafel.", "en": "My sister was happy, but then I saw it: the present was still on the table at home." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-11-sc1",
+      "title": "Your train isn't running",
+      "brief": "You're at the information desk at Zwolle station. Your train to Leeuwarden isn't running, and you need to catch a boat in Harlingen. You say u to the man at the desk.",
+      "turns": [
+        {
+          "npc": "Goedemorgen. Kan ik u helpen?",
+          "npcEn": "Good morning. Can I help you?",
+          "intent": "Say your train to Leeuwarden isn't running and ask how you get there now.",
+          "accept": ["Goedemorgen. Mijn trein naar Leeuwarden rijdt niet. Hoe kom ik nu in Leeuwarden?", "Ja, graag. Mijn trein naar Leeuwarden is uitgevallen. Hoe kom ik daar nu?", "Mijn trein naar Leeuwarden rijdt niet. Hoe kom ik er nu?"],
+          "require": [
+            { "label": "say the train isn't running", "type": "regex", "pattern": "rijdt niet|uitgevallen|gaat niet|storing" },
+            { "label": "Leeuwarden", "type": "regex", "pattern": "leeuwarden|daar|\\ber\\b" },
+            { "type": "question", "label": "ask how, with a question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Er rijden bussen in plaats van treinen. Ze vertrekken voor het station.",
+          "npcEn": "Buses are running instead of trains. They leave from in front of the station.",
+          "intent": "Ask what time the next bus leaves.",
+          "accept": ["Hoe laat vertrekt de volgende bus?", "Hoe laat gaat de volgende bus?", "Wanneer vertrekt de volgende bus?"],
+          "require": [
+            { "label": "ask what time or when", "type": "regex", "pattern": "hoe laat|wanneer" },
+            { "label": "the next bus", "type": "regex", "pattern": "volgende|\\bbus\\b" },
+            { "type": "question", "label": "a question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Over tien minuten. De rit duurt ongeveer een uur.",
+          "npcEn": "In ten minutes. The ride takes about an hour.",
+          "intent": "Say you have to be in Harlingen at twelve for the boat, and ask if you'll make it.",
+          "accept": ["Ik moet om twaalf uur in Harlingen zijn, voor de boot. Haal ik dat?", "Ik moet de boot van twaalf uur in Harlingen halen. Lukt dat?", "Haal ik de boot van twaalf uur in Harlingen nog?"],
+          "free": true,
+          "require": [
+            { "label": "Harlingen or the boat", "type": "regex", "pattern": "harlingen|\\bboot\\b" },
+            { "label": "twelve o'clock", "type": "regex", "pattern": "twaalf|\\b12\\b" },
+            { "type": "question", "label": "ask, with a question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Dat wordt krap. In Leeuwarden stapt u over op de trein naar Harlingen Haven.",
+          "npcEn": "That'll be tight. In Leeuwarden you change to the train to Harlingen Haven.",
+          "intent": "Ask if you can use your ticket on the bus.",
+          "accept": ["Mag ik met mijn kaartje in de bus?", "Kan ik met dit kaartje met de bus mee?", "Is mijn kaartje ook goed voor de bus?"],
+          "require": [
+            { "label": "your ticket", "type": "regex", "pattern": "kaartje|\\bkaart\\b|ticket" },
+            { "label": "the bus", "type": "regex", "pattern": "\\bbus\\b" },
+            { "type": "question", "label": "a question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Ja hoor, met uw kaartje mag u gewoon mee.",
+          "npcEn": "Yes, of course, you can go with your ticket.",
+          "intent": "Ask if your bike can come on the bus too.",
+          "accept": ["Mag mijn fiets ook mee in de bus?", "Kan mijn fiets ook mee?", "En mijn fiets? Mag die ook mee?"],
+          "require": [
+            { "label": "your bike", "type": "regex", "pattern": "fiets" },
+            { "type": "question", "label": "a question mark" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        },
+        {
+          "npc": "Nee, helaas. Fietsen mogen niet mee in de bus.",
+          "npcEn": "No, I'm afraid not. Bikes aren't allowed on the bus.",
+          "intent": "Say what a pity, thank him and say goodbye.",
+          "accept": ["Wat jammer. Dank u wel. Dag!", "Jammer. Bedankt voor uw hulp. Tot ziens!", "Wat jammer! Toch bedankt. Dag!"],
+          "free": true,
+          "require": [
+            { "label": "say what a pity", "type": "regex", "pattern": "jammer" },
+            { "label": "thank him", "type": "regex", "pattern": "dank|bedankt" },
+            { "type": "proof", "label": "the right forms" }
+          ]
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-11-k1",
+      "title": "Journeys",
+      "brief": "Answer in two or three sentences. For a story, tell it in the past and in order.",
+      "prompts": [
+        {
+          "x": "Hoe ga je naar je werk of naar je cursus?",
+          "en": "How do you get to work or to your course?",
+          "s": "Joost",
+          "hints": ["met de fiets", "met de trein", "Als het regent, ..."],
+          "model": [
+            { "x": "Meestal ga ik met de fiets.", "en": "I usually go by bike." },
+            { "x": "Als het hard regent, neem ik de bus.", "en": "When it rains hard, I take the bus." }
+          ]
+        },
+        {
+          "x": "Vertel eens over een reis die helemaal fout ging.",
+          "en": "Tell me about a journey that went completely wrong.",
+          "s": "Noor",
+          "hints": ["Eerst ...", "Daarna ...", "Toen ...", "Uiteindelijk ..."],
+          "model": [
+            { "x": "Vorig jaar wilde ik naar Dublin vliegen.", "en": "Last year I wanted to fly to Dublin." },
+            { "x": "Eerst stond ik een uur in de file, daarna had mijn vlucht drie uur vertraging.", "en": "First I was stuck in a jam for an hour, then my flight was three hours late." },
+            { "x": "Uiteindelijk kwam ik om twee uur 's nachts aan.", "en": "In the end I arrived at two in the morning." }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "You're on the platform and your train isn't coming. Ask the man next to you what's going on.",
+          "hints": ["Pardon, ...", "Wat is er aan de hand?", "Rijdt de trein niet?"],
+          "model": [
+            { "x": "Pardon meneer, wat is er aan de hand? Rijdt de trein naar Zwolle niet?", "en": "Excuse me, what's going on? Isn't the train to Zwolle running?" }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Your train is late and you'll miss an appointment with Hanneke. Ring her and say what's going on.",
+          "hints": ["met ...", "Mijn trein heeft vertraging", "Ik kom te laat", "dus"],
+          "model": [
+            { "x": "Hoi Hanneke, met Clare.", "en": "Hi Hanneke, it's Clare." },
+            { "x": "Mijn trein heeft een half uur vertraging, dus ik kom te laat voor onze afspraak.", "en": "My train is half an hour late, so I'll be late for our appointment." },
+            { "x": "Sorry! Ik ben er om ongeveer elf uur.", "en": "Sorry! I'll be there at about eleven." }
+          ]
+        },
+        {
+          "x": "Wat doe je terwijl je op de trein of de bus wacht?",
+          "en": "What do you do while you're waiting for the train or the bus?",
+          "s": "Joost",
+          "hints": ["Terwijl ik wacht, ...", "lezen", "luisteren naar"],
+          "model": [
+            { "x": "Terwijl ik wacht, lees ik meestal het nieuws op mijn telefoon.", "en": "While I'm waiting, I usually read the news on my phone." },
+            { "x": "Soms luister ik naar muziek.", "en": "Sometimes I listen to music." }
+          ]
+        },
+        {
+          "x": "Wat was de mooiste reis van je leven?",
+          "en": "What was the best journey of your life?",
+          "s": "Noor",
+          "hints": ["Toen ik ... was, ...", "We gingen naar ...", "Het mooiste was ..."],
+          "model": [
+            { "x": "Toen ik twintig was, fietste ik met een vriendin door Ierland.", "en": "When I was twenty, I cycled through Ireland with a friend." },
+            { "x": "Het regende veel, maar toch was het prachtig.", "en": "It rained a lot, but it was beautiful all the same." },
+            { "x": "Het mooiste was de laatste dag, aan de zee.", "en": "The best part was the last day, by the sea." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-11-w1",
+      "title": "The story of my day",
+      "prompt": "Write the story of your day yesterday, from morning to evening, with eerst, daarna, toen and uiteindelijk. Give one reason with want or omdat. 40 to 70 words.",
+      "minWords": 40,
+      "maxWords": 70,
+      "plan": ["Gisteren ... (when you got up)", "Eerst ...", "Daarna ... / Toen ...", "A reason with want or omdat", "Uiteindelijk ..."],
+      "checks": [
+        { "label": "At least 40 words", "type": "minWords", "n": 40 },
+        { "label": "Eerst", "type": "regex", "pattern": "\\beerst\\b" },
+        { "label": "Daarna, toen or uiteindelijk", "type": "regex", "pattern": "\\b(daarna|toen|uiteindelijk)\\b" },
+        { "label": "The verb straight after daarna or uiteindelijk", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(daarna|uiteindelijk|daarom|eerst|gelukkig)\\s+(ik|je|jij|hij|ze|zij|we|wij)\\b)" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Gisteren stond ik om zeven uur op. Eerst ontbeet ik en daarna fietste ik naar het station. De trein had vertraging, dus ik kwam te laat op mijn werk. Gelukkig was niemand boos. 's Avonds kookte ik pasta, want ik had veel honger. Uiteindelijk ging ik om elf uur naar bed."
+    },
+    {
+      "id": "a2-11-w2",
+      "title": "A trip that went wrong",
+      "prompt": "Write an email to a friend about a trip: how you travelled, what went wrong, what you did about it and how it ended. Give one reason with want or omdat. 70 to 100 words.",
+      "minWords": 70,
+      "maxWords": 100,
+      "plan": ["Hoi ...,", "Where you went and how", "What went wrong", "What you did, with daarom or dus", "How it ended, with uiteindelijk", "Groetjes"],
+      "checks": [
+        { "label": "At least 70 words", "type": "minWords", "n": 70 },
+        { "label": "Begin and end like an email", "type": "regex", "pattern": "^\\s*(hoi|hallo|hey|beste|lieve|dag)\\b[\\s\\S]*(groet|groetjes|tot|liefs)" },
+        { "label": "A time clause: toen, terwijl, voordat, als", "type": "regex", "pattern": "\\b(toen|terwijl|voordat|als|totdat|wanneer|sinds)\\b" },
+        { "label": "Daarom, dus, toch or uiteindelijk", "type": "regex", "pattern": "\\b(daarom|dus|toch|uiteindelijk|gelukkig|bovendien)\\b" },
+        { "label": "A reason with want or omdat", "type": "regex", "pattern": "\\b(want|omdat)\\b" },
+        { "type": "proof", "label": "the right forms" }
+      ],
+      "model": "Hoi Sara, vorig weekend ging ik met de trein naar Groningen, want mijn broer was jarig. Eerst ging alles goed. Maar toen ik in Zwolle wilde overstappen, reed er geen trein. Er was een staking. Daarom nam ik de bus, maar die stond een uur in de file. Terwijl we wachtten, belde ik mijn broer. Uiteindelijk kwam ik om acht uur aan, net op tijd voor de taart. Het was toch een fijne avond! Groetjes, Clare"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "\"While I was cooking, he rang\": which one?", "options": ["Terwijl ik kookte, hij belde.", "Terwijl ik kookte, belde hij.", "Terwijl kookte ik, belde hij."], "answer": 1, "why": "Terwijl: the verb last, then the main verb.", "lesson": "a2-11-l1" },
+    { "kind": "choose", "q": "How does Joost go to Zutphen?", "x": "Als Joost naar Zutphen gaat, neemt hij altijd de fiets.", "options": ["by train", "by bike", "by car"], "answer": 1, "why": "Neemt hij de fiets = he takes the bike.", "lesson": "a2-11-l1" },
+    { "kind": "gap", "q": "Toen ik gisteren ___, stond de soep al op tafel. (thuiskomen)", "x": "thuiskwam", "en": "When I got home yesterday, the soup was already on the table.", "why": "Toen: the verb at the end, whole.", "lesson": "a2-11-l1" },
+    { "kind": "gap", "q": "Wacht even totdat het licht groen ___. (worden)", "x": "wordt", "en": "Wait until the light turns green.", "why": "Totdat: the verb at the end. Het licht wordt, with dt.", "lesson": "a2-11-l1" },
+    { "kind": "order", "en": "Before you get on, you must buy a ticket.", "x": "Voordat je instapt, moet je een kaartje kopen.", "alts": ["Je moet een kaartje kopen voordat je instapt."], "chips": ["voordat", "je", "instapt", "moet", "je", "een", "kaartje", "kopen"], "why": "Voordat: instapt at the end, then moet.", "lesson": "a2-11-l1" },
+    { "kind": "type", "en": "When I was ten, I lived in Kampen.", "x": "Toen ik tien was, woonde ik in Kampen.", "alts": ["Ik woonde in Kampen toen ik tien was."], "why": "One period in the past: toen.", "lesson": "a2-11-l1" },
+    { "kind": "type", "en": "If it rains tomorrow, I'll take the bus.", "x": "Als het morgen regent, neem ik de bus.", "alts": ["Ik neem de bus als het morgen regent.", "Als het morgen regent, ga ik met de bus.", "Ik ga met de bus als het morgen regent.", "Als het morgen regent, ga ik de bus nemen."], "why": "Als + present for the future, then the main verb.", "lesson": "a2-11-l1" },
+    { "kind": "choose", "q": "Why did Clare stay at home?", "x": "Clare was ziek. Daarom bleef ze thuis.", "options": ["She was ill.", "She had to work.", "It was raining."], "answer": 0, "why": "Daarom = that's why: she was ill.", "lesson": "a2-11-l2" },
+    { "kind": "choose", "q": "\"Besides, it was expensive\": which one?", "options": ["Bovendien het was duur.", "Bovendien duur was het.", "Bovendien was het duur."], "answer": 2, "why": "After bovendien the verb comes next.", "lesson": "a2-11-l2" },
+    { "kind": "fix", "bad": "Daarna we gingen naar het strand.", "x": "Daarna gingen we naar het strand.", "alts": ["We gingen daarna naar het strand."], "en": "After that we went to the beach.", "why": "After daarna the verb comes next.", "lesson": "a2-11-l2" },
+    { "kind": "fix", "bad": "Ik bleef thuis, want ik ziek was.", "x": "Ik bleef thuis, want ik was ziek.", "alts": ["Ik bleef thuis omdat ik ziek was.", "Ik bleef thuis, omdat ik ziek was."], "en": "I stayed at home, because I was ill.", "why": "After want the verb is second.", "lesson": "a2-11-l2" },
+    { "kind": "order", "en": "Still, they missed the train.", "x": "Toch misten ze de trein.", "alts": ["Ze misten toch de trein."], "chips": ["toch", "misten", "ze", "de", "trein"], "why": "Toch, then the verb.", "lesson": "a2-11-l2" },
+    { "kind": "type", "en": "First I took the tram, then the train.", "x": "Eerst nam ik de tram, daarna de trein.", "alts": ["Eerst nam ik de tram en daarna de trein.", "Eerst nam ik de tram, daarna nam ik de trein.", "Eerst nam ik de tram en daarna nam ik de trein.", "Eerst nam ik de tram, toen de trein.", "Eerst nam ik de tram en toen de trein."], "why": "Eerst, then the verb.", "lesson": "a2-11-l2" },
+    { "kind": "type", "en": "Go straight on at the crossroads.", "x": "Ga bij de kruising rechtdoor.", "alts": ["Ga rechtdoor bij de kruising.", "Bij de kruising rechtdoor."], "why": "De kruising = the crossroads.", "lesson": "a2-11-l2" },
+    { "kind": "choose", "q": "Can you take the train to Zutphen?", "x": "Door een storing rijden er geen treinen tussen Deventer en Zutphen.", "options": ["Yes, but it's late.", "No, there's a fault.", "No, there's a strike."], "answer": 1, "why": "Door een storing = because of a fault.", "lesson": "a2-11-l3" },
+    { "kind": "choose", "q": "\"The train has been cancelled\": which one?", "options": ["De trein heeft uitgevallen.", "De trein is uitgevallen.", "De trein is uitgevald."], "answer": 1, "why": "Uitvallen takes zijn: is uitgevallen.", "lesson": "a2-11-l3" },
+    { "kind": "gap", "q": "Ik heb de bus van acht uur niet ___. (halen)", "x": "gehaald", "en": "I didn't catch the eight o'clock bus.", "why": "Halen = to catch: gehaald.", "lesson": "a2-11-l3" },
+    { "kind": "gap", "q": "Gisteren ___ we twee uur in de file. (staan)", "x": "stonden", "en": "Yesterday we were stuck in a traffic jam for two hours.", "why": "In de file staan; the past: stonden.", "lesson": "a2-11-l3" },
+    { "kind": "type", "en": "There's a strike today.", "x": "Er is vandaag een staking.", "alts": ["Vandaag is er een staking."], "why": "De staking = the strike.", "lesson": "a2-11-l3" },
+    { "kind": "type", "en": "My flight was an hour late.", "x": "Mijn vlucht had een uur vertraging.", "alts": ["Mijn vlucht had één uur vertraging.", "Mijn vlucht was een uur te laat."], "why": "Vertraging hebben = to be late.", "lesson": "a2-11-l3" }
+  ]
+}

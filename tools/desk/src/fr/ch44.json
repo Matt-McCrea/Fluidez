@@ -1,0 +1,959 @@
+{
+  "id": "b1-16",
+  "band": "B1",
+  "n": 16,
+  "title": "While doing, by doing",
+  "goal": "Say while, by and how with the gérondif, recognise the present participle in written notices, use par, en and passer par, talk about sport, fitness and travel, choose among four clubs, and summarise an article or a documentary.",
+  "canDo": [
+    "make the gérondif of any verb: en marchant, en faisant, en étant",
+    "say while, by doing and how: il lit en mangeant, on apprend en écoutant",
+    "recognise the present participle in notices: les personnes souhaitant s'inscrire",
+    "choose among four offers for a stated need",
+    "summarise an article or a documentary in a few sentences"
+  ],
+  "lessons": [
+    {
+      "id": "b1-16-l1",
+      "title": "By running, while walking: the gérondif",
+      "canDo": "say while, by and on doing something with en + the present participle: en marchant",
+      "intro": "The gérondif (gerund) is en + the present participle: en marchant. It says while, by or on doing something. Make the present participle from the nous form of the present: take off -ons, add -ant.",
+      "words": [
+        { "x": "la course à pied", "en": "running" },
+        { "x": "un coureur / une coureuse", "en": "a runner" },
+        { "x": "un marathon", "en": "a marathon" },
+        { "x": "l'endurance (f)", "en": "stamina, endurance" },
+        { "x": "s'échauffer", "en": "to warm up" },
+        { "x": "un échauffement", "en": "a warm-up" },
+        { "x": "s'étirer", "en": "to stretch" },
+        { "x": "la musculation", "en": "weight training" },
+        { "x": "une salle de sport", "en": "a gym" },
+        { "x": "un vestiaire", "en": "a changing room" },
+        { "x": "un maillot", "en": "a sports shirt; a swimsuit" },
+        { "x": "un entraîneur / une entraîneuse", "en": "a coach, a trainer" },
+        { "x": "sauter", "en": "to jump" },
+        { "x": "un saut", "en": "a jump" },
+        { "x": "le cyclisme", "en": "cycling" },
+        { "x": "un cycliste / une cycliste", "en": "a cyclist" },
+        { "x": "un nageur / une nageuse", "en": "a swimmer" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Form" },
+        { "t": "table", "head": ["Infinitive", "nous form", "Gérondif"], "rows": [
+          ["marcher", "nous marchons", "en marchant"],
+          ["finir", "nous finissons", "en finissant"],
+          ["prendre", "nous prenons", "en prenant"],
+          ["faire", "nous faisons", "en faisant"],
+          ["lire", "nous lisons", "en lisant"],
+          ["voir", "nous voyons", "en voyant"],
+          ["commencer", "nous commençons", "en commençant"],
+          ["manger", "nous mangeons", "en mangeant"],
+          ["être", "", "en étant"],
+          ["avoir", "", "en ayant"],
+          ["savoir", "", "en sachant"]
+        ], "targetCols": [1, 2] },
+        { "t": "p", "html": "Three are irregular: <i>être, avoir, savoir</i>. Reflexive verbs keep their pronoun, which changes with the person: <i>en me levant, en se promenant</i>. The gérondif never changes for gender or number." },
+        { "t": "h", "text": "What it says" },
+        { "t": "list", "items": [
+          "while, at the same time: <i>Il lit en mangeant.</i>: He reads while he eats.",
+          "by, how: <i>On apprend une langue en parlant.</i>: You learn a language by speaking.",
+          "on, when: <i>En arrivant à la gare, j'ai vu Karim.</i>: On arriving at the station, I saw Karim.",
+          "if: <i>En partant maintenant, tu arriveras à l'heure.</i>: If you leave now, you'll be on time."
+        ] },
+        { "t": "p", "html": "<i>Tout en</i> + the present participle stresses that two things go on together, often against each other: <i>Tout en travaillant, elle fait des études</i> (she studies while working). <i>Il dit non tout en souriant</i> (he says no, smiling all the same)." },
+        { "t": "h", "text": "One subject" },
+        { "t": "p", "html": "The person doing the gérondif is the subject of the main verb. <i>En sortant, j'ai vu la pluie</i>: I went out, I saw. When the subjects are different, use <i>quand</i>: <i>Quand je suis sorti, la pluie a commencé.</i>" },
+        { "t": "ex", "items": [
+          { "x": "Théo écoute de la musique en courant.", "en": "Théo listens to music while he runs." },
+          { "x": "On gagne de l'endurance en courant un peu chaque jour.", "en": "You build up stamina by running a little every day." },
+          { "x": "En arrivant au vestiaire, elle a vu qu'elle avait oublié son maillot.", "en": "When she got to the changing room, she saw she had forgotten her swimsuit." },
+          { "x": "Je me suis fait mal au genou en sautant.", "en": "I hurt my knee jumping." },
+          { "x": "En sachant nager, on n'a pas peur de l'eau.", "en": "If you can swim, you're not afraid of the water." },
+          { "x": "Tout en étant très fatigué, il a fini le marathon.", "en": "Although he was very tired, he finished the marathon." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Je suis courant</i>, for I am running, is wrong: <i>Je cours</i> or <i>Je suis en train de courir.</i><br><i>En savant</i> is wrong: <i>en sachant.</i><br><i>Il lit pendant mangeant</i> is wrong: <i>Il lit en mangeant.</i>" }
+      ],
+      "rules": [
+        "en + nous form without -ons + -ant: en marchant, en finissant, en faisant",
+        "Irregular: en étant, en ayant, en sachant; en commençant, en mangeant",
+        "While, by, on, if: il lit en mangeant; on apprend en parlant",
+        "Same subject as the main verb; otherwise quand: Quand je suis sorti, la pluie a commencé."
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "How did she learn French?", "x": "Elle a appris le français en regardant des films.", "options": ["By watching films", "Before watching films", "After watching films"], "answer": 0, "why": "En regardant = by watching." },
+            { "q": "When does he listen to the radio?", "x": "Il écoute la radio en prenant son petit déjeuner.", "options": ["After breakfast", "While he has breakfast", "Instead of breakfast"], "answer": 1, "why": "En prenant = while he has." },
+            { "q": "When did she see the poster?", "x": "En entrant dans le vestiaire, elle a vu l'affiche.", "options": ["As she was leaving", "Before the match", "As she went in"], "answer": 2, "why": "En entrant = on going in." },
+            { "q": "What is true?", "x": "Tout en travaillant à plein temps, il s'entraîne pour un marathon.", "options": ["He has stopped working to train.", "He works full-time and trains for a marathon.", "He trains instead of working."], "answer": 1, "why": "Tout en travaillant = while working, all the same." },
+            { "q": "Which is right?", "options": ["en savant", "en sachant", "en sachent"], "answer": 1, "why": "Savoir: en sachant." },
+            { "q": "Which is right?", "options": ["en commençant", "en commencant", "en commenceant"], "answer": 0, "why": "C becomes ç before a: commençant." },
+            { "q": "You hurt your back carrying a box. What do you say?", "options": ["Je me suis fait mal au dos en portant un carton.", "Je me suis fait mal au dos pendant porter un carton.", "Je me suis fait mal au dos en porter un carton."], "answer": 0, "why": "En + present participle: en portant." },
+            { "q": "It started raining as you went out. What do you say?", "options": ["En sortant, la pluie a commencé.", "Quand je suis sorti, la pluie a commencé.", "En étant sorti, la pluie a commencé."], "answer": 1, "why": "Two subjects (I, the rain): quand." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The gérondif",
+          "help": "Write the verb in brackets as a gérondif: en + -ant.",
+          "items": [
+            { "q": "Je me suis fait mal au pied ___. (sauter)", "x": "en sautant", "en": "I hurt my foot jumping.", "why": "Nous sautons: en sautant." },
+            { "q": "On apprend à nager ___. (nager)", "x": "en nageant", "en": "You learn to swim by swimming.", "why": "Nous nageons: en nageant, with the e." },
+            { "q": "Elle s'échauffe ___ doucement. (courir)", "x": "en courant", "en": "She warms up by running gently.", "why": "Nous courons: en courant." },
+            { "q": "___ à 6 heures, tu auras le temps de courir. (se lever)", "x": "En te levant", "en": "If you get up at 6, you'll have time to run.", "why": "The pronoun follows the person: en te levant." },
+            { "q": "Il a perdu ses clés ___ du bus. (descendre)", "x": "en descendant", "en": "He lost his keys getting off the bus.", "why": "Nous descendons: en descendant." },
+            { "q": "Tout ___ peu de temps, elle nage tous les jours. (avoir)", "x": "en ayant", "en": "Although she has little time, she swims every day.", "why": "Avoir: en ayant." },
+            { "q": "Elle a trouvé ce club ___ sur internet. (chercher)", "x": "en cherchant", "en": "She found this club by searching on the internet.", "why": "Nous cherchons: en cherchant." },
+            { "q": "On ne parle pas ___. (manger)", "x": "en mangeant", "en": "You don't talk while you're eating.", "why": "Nous mangeons: en mangeant." },
+            { "q": "Tout ___ malade, il est venu au match. (être)", "x": "en étant", "en": "Although he was ill, he came to the match.", "why": "Être: en étant." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Put it right",
+          "help": "One mistake in each line.",
+          "items": [
+            { "bad": "Il chante en se douchent.", "x": "Il chante en se douchant.", "en": "He sings while he's having a shower.", "why": "The ending is -ant: en se douchant." },
+            { "bad": "En fesant du sport, on dort mieux.", "x": "En faisant du sport, on dort mieux.", "en": "By doing sport, you sleep better.", "why": "Faire: en faisant, written ai." },
+            { "bad": "Je suis courant dans le parc.", "x": "Je cours dans le parc.", "alts": ["Je suis en train de courir dans le parc."], "en": "I'm running in the park.", "why": "I am running = je cours." },
+            { "bad": "Elle lit le journal pendant mangeant.", "x": "Elle lit le journal en mangeant.", "en": "She reads the paper while she eats.", "why": "While doing: en + -ant." },
+            { "bad": "En savant la réponse, il a levé la main.", "x": "En sachant la réponse, il a levé la main.", "alts": ["Sachant la réponse, il a levé la main."], "en": "Knowing the answer, he put his hand up.", "why": "Savoir: en sachant." },
+            { "bad": "En commencent tôt, on finit tôt.", "x": "En commençant tôt, on finit tôt.", "en": "If you start early, you finish early.", "why": "Commencer: en commençant, with ç." },
+            { "bad": "En arrivant au stade, le match avait déjà commencé.", "x": "Quand je suis arrivé au stade, le match avait déjà commencé.", "alts": ["Quand je suis arrivée au stade, le match avait déjà commencé.", "Quand nous sommes arrivés au stade, le match avait déjà commencé.", "Quand on est arrivés au stade, le match avait déjà commencé."], "en": "When I got to the stadium, the match had already started.", "why": "The match did not arrive: two subjects, so quand." },
+            { "bad": "Elle s'est fait mal en tombante dans l'escalier.", "x": "Elle s'est fait mal en tombant dans l'escalier.", "en": "She hurt herself falling on the stairs.", "why": "The gérondif never changes: en tombant." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "He reads while he eats.", "x": "Il lit en mangeant.", "why": "While: en + -ant." },
+            { "en": "You learn a language by speaking.", "x": "On apprend une langue en parlant.", "alts": ["On apprend une langue en la parlant."], "why": "By: en parlant." },
+            { "en": "On arriving at the station, I saw Karim.", "x": "En arrivant à la gare, j'ai vu Karim.", "alts": ["J'ai vu Karim en arrivant à la gare."], "why": "On arriving: en arrivant." },
+            { "en": "If you leave now, you'll be on time. (to a friend)", "x": "En partant maintenant, tu arriveras à l'heure.", "alts": ["En partant maintenant, tu seras à l'heure.", "Si tu pars maintenant, tu arriveras à l'heure.", "Si tu pars maintenant, tu seras à l'heure."], "why": "En partant = if you leave." },
+            { "en": "She studies while working.", "x": "Elle fait des études tout en travaillant.", "alts": ["Tout en travaillant, elle fait des études.", "Elle étudie tout en travaillant.", "Tout en travaillant, elle étudie."], "why": "Tout en + -ant: both at the same time." },
+            { "en": "I warm up by walking quickly.", "x": "Je m'échauffe en marchant vite.", "alts": ["Je m'échauffe en marchant rapidement."], "why": "By: en marchant." },
+            { "en": "He hurt himself jumping.", "x": "Il s'est fait mal en sautant.", "alts": ["Il s'est blessé en sautant."], "why": "Sauter: en sautant." },
+            { "en": "We stretch after running.", "x": "Nous nous étirons après la course.", "alts": ["On s'étire après la course.", "Nous nous étirons après avoir couru.", "On s'étire après avoir couru."], "why": "After + a noun: après la course." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Say what you do while you do sport or housework, and how you learnt something useful (by reading, by watching, by doing).",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "A gérondif: en marchant, en écoutant", "type": "regex", "pattern": "(?<!\\p{L})en\\s+(?:(?:me|te|se|nous|vous)\\s+|(?:m|t|s)['’])?\\p{L}+ant(?!\\p{L})", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Je fais du vélo trois fois par semaine, et j'écoute des podcasts en roulant. Je fais la vaisselle en chantant, ce que mes voisins n'aiment pas beaucoup. J'ai appris à cuisiner en regardant ma grand-mère, et j'ai appris le français en lisant des romans policiers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-16-l2",
+      "title": "Notices, and passing through",
+      "canDo": "understand the present participle in notices, and say via, through, along and across",
+      "intro": "Notices and rules use the present participle without en, in place of qui + verb: les personnes souhaitant s'inscrire. Then the words for going via, through, along and across.",
+      "words": [
+        { "x": "un itinéraire", "en": "a route, an itinerary" },
+        { "x": "un détour", "en": "a detour" },
+        { "x": "un raccourci", "en": "a short cut" },
+        { "x": "à travers", "en": "through, across" },
+        { "x": "traverser", "en": "to cross" },
+        { "x": "la traversée", "en": "the crossing" },
+        { "x": "longer", "en": "to go along, to follow (a river, a road)" },
+        { "x": "franchir", "en": "to cross, to get over" },
+        { "x": "rouler", "en": "to drive, to ride, to roll" },
+        { "x": "une rive", "en": "a bank (of a river)" },
+        { "x": "une berge", "en": "a bank (of a river, a canal)" },
+        { "x": "une écluse", "en": "a lock (on a canal)" },
+        { "x": "un gilet de sauvetage", "en": "a life jacket" },
+        { "x": "un dossard", "en": "a race number" },
+        { "x": "un sportif / une sportive", "en": "a sportsperson" },
+        { "x": "être prié de (+ inf)", "en": "to be asked to (formal)" },
+        { "x": "une cotisation", "en": "a membership fee" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "The present participle in notices" },
+        { "t": "table", "head": ["Notice", "Means", "In English"], "rows": [
+          ["Les personnes souhaitant s'inscrire sont priées de remplir ce formulaire.", "les personnes qui souhaitent", "Anyone wishing to sign up is asked to fill in this form."],
+          ["Les voyageurs ayant un billet électronique peuvent monter directement.", "les voyageurs qui ont", "Passengers with an e-ticket can board straight away."],
+          ["Les enfants ne sachant pas nager doivent porter un gilet de sauvetage.", "les enfants qui ne savent pas", "Children who cannot swim must wear a life jacket."],
+          ["Le train partant à 8 h 12 est supprimé.", "le train qui part", "The train leaving at 8:12 is cancelled."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "This form stands for <i>qui</i> + verb, and it never agrees. Read it and understand it; in your own messages write <i>qui</i> + verb: <i>les gens qui souhaitent venir</i>." },
+        { "t": "h", "text": "Via, through, along, across" },
+        { "t": "list", "items": [
+          "<i>passer par</i>: to go via, through: <i>Le train passe par Morteau. Passe par la boulangerie.</i>",
+          "<i>par</i>: by, through: <i>par la fenêtre, par le parc</i>",
+          "<i>par</i>: per, a: <i>trois fois par semaine, dix euros par personne</i>",
+          "<i>à travers</i>: through, across: <i>à travers la forêt</i>",
+          "<i>traverser</i>: to cross: <i>traverser la rue, traverser une période difficile</i>",
+          "<i>longer</i>: to go along: <i>longer le Doubs</i>; <i>le long du Doubs</i>: along the Doubs",
+          "<i>franchir</i>: to cross, to get over: <i>franchir la frontière, franchir la ligne d'arrivée</i>",
+          "<i>rouler</i>: to drive, to ride: <i>On roule à 50 en ville. Je roule à vélo.</i>"
+        ] },
+        { "t": "p", "html": "With transport: <i>en train, en voiture, en bus</i>, but <i>à pied, à vélo</i>. <i>Traverser</i> already means to cross: no <i>à travers</i> after it." },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect", "Gérondif"], "rows": [
+          ["sauter (to jump)", "je saute, nous sautons", "j'ai sauté", "en sautant"],
+          ["rouler (to drive, to ride)", "je roule, nous roulons", "j'ai roulé", "en roulant"],
+          ["traverser (to cross)", "je traverse, nous traversons", "j'ai traversé", "en traversant"],
+          ["entraîner (to train, to coach)", "j'entraîne, nous entraînons", "j'ai entraîné", "en entraînant"],
+          ["s'entraîner (to train)", "je m'entraîne, nous nous entraînons", "je me suis entraîné(e)", "en m'entraînant"],
+          ["se promener (to go for a walk)", "je me promène, nous nous promenons", "je me suis promené(e)", "en me promenant"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>Se promener</i> takes <i>è</i> where the ending is silent: <i>je me promène, ils se promènent</i>, but <i>nous nous promenons</i>." },
+        { "t": "ex", "items": [
+          { "x": "Pour aller à Dijon, le train passe par Dole.", "en": "To get to Dijon, the train goes via Dole." },
+          { "x": "Nous avons longé le Doubs jusqu'à l'écluse.", "en": "We went along the Doubs as far as the lock." },
+          { "x": "Ils ont pris un raccourci à travers les champs.", "en": "They took a short cut across the fields." },
+          { "x": "La cotisation est de quarante euros par an.", "en": "The membership fee is forty euros a year." },
+          { "x": "Les coureurs n'ayant pas de dossard ne pourront pas partir.", "en": "Runners without a race number won't be able to start." },
+          { "x": "On s'est promenés sur la rive gauche.", "en": "We went for a walk on the left bank." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Traverser à travers la rue</i> is wrong: <i>traverser la rue.</i><br><i>Trois fois dans une semaine</i> is wrong: <i>trois fois par semaine.</i><br><i>S'inscrire pour un cours</i> is wrong: <i>s'inscrire à un cours.</i>" }
+      ],
+      "rules": [
+        "Notices: les personnes souhaitant = qui souhaitent; read it, write qui + verb",
+        "passer par = to go via; par semaine = a week; à travers = through",
+        "traverser la rue (no à travers); longer le Doubs = aller le long du Doubs",
+        "en train, en voiture; à pied, à vélo; s'inscrire à un club"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Who is the notice for?", "x": "Les personnes souhaitant s'inscrire sont priées de venir avant 18 h.", "options": ["People who want to sign up", "People who have already signed up", "People who work at the club"], "answer": 0, "why": "Souhaitant = qui souhaitent, who wish." },
+            { "q": "Who must wear a life jacket?", "x": "Les enfants ne sachant pas nager doivent porter un gilet de sauvetage.", "options": ["All children", "Children who can swim", "Children who can't swim"], "answer": 2, "why": "Ne sachant pas nager = who can't swim." },
+            { "q": "Does the bus go to the station?", "x": "Le bus 3 passe par la gare.", "options": ["No, never", "Yes, it goes via the station.", "Only on Sundays"], "answer": 1, "why": "Passer par = to go via." },
+            { "q": "How often does she swim?", "x": "Elle nage trois fois par semaine.", "options": ["Three times a week", "Once every three weeks", "For three weeks"], "answer": 0, "why": "Par semaine = a week." },
+            { "q": "Where did they walk?", "x": "Ils ont longé le Doubs jusqu'à l'écluse.", "options": ["Across the Doubs", "Along the Doubs", "Away from the Doubs"], "answer": 1, "why": "Longer = to go along." },
+            { "q": "You want to cross the street. Which is right?", "options": ["Je traverse à travers la rue.", "Je traverse la rue.", "Je traverse par la rue."], "answer": 1, "why": "Traverser + the place, nothing in between." },
+            { "q": "Your club meets twice a week. What do you say?", "options": ["Deux fois dans une semaine.", "Deux fois pour semaine.", "Deux fois par semaine."], "answer": 2, "why": "Par semaine = a week." },
+            { "q": "You want to join a swimming club. What do you say?", "options": ["Je voudrais m'inscrire au club de natation.", "Je voudrais m'inscrire pour le club de natation.", "Je voudrais inscrire le club de natation."], "answer": 0, "why": "S'inscrire à." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Via, through, along",
+          "help": "One or two words in each gap.",
+          "items": [
+            { "q": "Pour aller de Besançon à Arles, le train passe ___ Lyon.", "x": "par", "en": "To get from Besançon to Arles, the train goes via Lyon.", "why": "Passer par = to go via." },
+            { "q": "Nous nous sommes promenés le ___ du Doubs.", "x": "long", "en": "We went for a walk along the Doubs.", "why": "Le long de = along." },
+            { "q": "Ils ont marché ___ la forêt. (through)", "x": "à travers", "en": "They walked through the forest.", "why": "À travers = through." },
+            { "q": "Il faut ___ le pont pour aller à Battant. (to cross)", "x": "traverser", "en": "You have to cross the bridge to get to Battant.", "why": "Traverser = to cross." },
+            { "q": "Le cours coûte dix euros ___ personne.", "x": "par", "en": "The class costs ten euros per person.", "why": "Par personne = per person." },
+            { "q": "On ___ à 30 km/h dans cette rue. (rouler)", "x": "roule", "en": "You drive at 30 km/h in this street.", "why": "Rouler: on roule." },
+            { "q": "Je vais au club ___ vélo.", "x": "à", "en": "I go to the club by bike.", "why": "À vélo, à pied." },
+            { "q": "Elle va au travail ___ train.", "x": "en", "en": "She goes to work by train.", "why": "En train, en voiture." },
+            { "q": "Les coureurs ont ___ la ligne d'arrivée ensemble. (franchir)", "x": "franchi", "en": "The runners crossed the finishing line together.", "why": "Franchir: franchi." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The train goes via Dole.", "x": "Le train passe par Dole.", "why": "Passer par = to go via." },
+            { "en": "We crossed the river.", "x": "Nous avons traversé la rivière.", "alts": ["On a traversé la rivière."], "why": "Traverser = to cross." },
+            { "en": "I train three times a week.", "x": "Je m'entraîne trois fois par semaine.", "why": "Par semaine = a week." },
+            { "en": "They went along the canal as far as the lock.", "x": "Ils ont longé le canal jusqu'à l'écluse.", "alts": ["Elles ont longé le canal jusqu'à l'écluse.", "Ils sont allés le long du canal jusqu'à l'écluse."], "why": "Longer = to go along." },
+            { "en": "We took a short cut through the park.", "x": "Nous avons pris un raccourci par le parc.", "alts": ["On a pris un raccourci par le parc.", "Nous avons pris un raccourci à travers le parc.", "On a pris un raccourci à travers le parc."], "why": "Par or à travers = through." },
+            { "en": "The membership fee is fifty euros a year.", "x": "La cotisation est de cinquante euros par an.", "alts": ["La cotisation est de 50 euros par an.", "La cotisation coûte cinquante euros par an.", "La cotisation est de 50 € par an."], "why": "Par an = a year." },
+            { "en": "I'd like to sign up for the running club.", "x": "Je voudrais m'inscrire au club de course à pied.", "alts": ["J'aimerais m'inscrire au club de course à pied.", "Je voudrais m'inscrire au club de course."], "why": "S'inscrire à." },
+            { "en": "We went for a walk along the Doubs.", "x": "Nous nous sommes promenés le long du Doubs.", "alts": ["On s'est promenés le long du Doubs.", "Nous nous sommes promenées le long du Doubs.", "On s'est promenées le long du Doubs.", "On s'est promené le long du Doubs."], "why": "Se promener takes être; le long de = along." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "One or two words in each gap. These points come from earlier units.",
+          "items": [
+            { "q": "Chacun ___ son dossard. (avoir, present)", "x": "a", "en": "Everyone has their race number.", "why": "Chacun + singular verb." },
+            { "q": "J'ai ___ idées pour le club. (other)", "x": "d'autres", "en": "I've got other ideas for the club.", "why": "D'autres, never des autres." },
+            { "q": "Ne mange pas n'importe ___ avant de courir.", "x": "quoi", "en": "Don't eat just anything before running.", "why": "N'importe quoi = anything at all." },
+            { "q": "Les chaussures que j'ai ___ sont trop petites. (acheter)", "x": "achetées", "en": "The shoes I bought are too small.", "why": "Que = les chaussures, feminine plural: achetées." },
+            { "q": "Des maillots ? J'en ai ___ trois. (prendre)", "x": "pris", "en": "Shirts? I took three.", "why": "En: no agreement." },
+            { "q": "Je ne pense pas qu'il ___ prêt pour le marathon. (être)", "x": "soit", "en": "I don't think he's ready for the marathon.", "why": "Je ne pense pas que + subjunctive." },
+            { "q": "Bien qu'il ___ froid, ils courent. (faire)", "x": "fasse", "en": "Although it's cold, they're running.", "why": "Bien que + subjunctive." },
+            { "q": "Quand je suis arrivé, la course ___ déjà ___. (commencer)", "x": "avait commencé", "en": "When I arrived, the race had already started.", "why": "Before I arrived: the pluperfect." },
+            { "q": "Elle a fait ___ son vélo chez un ami. (réparer)", "x": "réparer", "en": "She had her bike repaired at a friend's.", "why": "Faire + infinitive." },
+            { "q": "Les maillots qu'il a fait ___ sont bleus. (faire)", "x": "faire", "en": "The shirts he had made are blue.", "why": "Fait + infinitive: no agreement, and faire after it." },
+            { "q": "C'est le club ___ je t'ai parlé.", "x": "dont", "en": "It's the club I told you about.", "why": "Parler de: dont." },
+            { "q": "Voici l'entraîneur ___ tout le monde parle.", "x": "dont", "en": "Here's the coach everyone is talking about.", "why": "Parler de: dont." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Describe a walk or a ride you like: where you go, which way (via, along, across), how often.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "passer par, le long de, traverser, longer or à travers", "type": "regex", "pattern": "pass\\p{L}* par|le long d|travers|long[eé]|longe", "flags": "iu" },
+                { "label": "How often: par semaine, par mois", "type": "regex", "pattern": "par (?:jour|semaine|mois|an)|tous les|chaque", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Le dimanche matin, je fais une promenade à vélo d'environ vingt kilomètres. Je longe la rivière jusqu'au vieux moulin, puis je traverse le pont et je rentre par la forêt. Je passe toujours par la boulangerie du village. Je fais ce tour deux fois par mois, quand il ne pleut pas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-16-l3",
+      "title": "Summarising an article or a documentary",
+      "canDo": "summarise an article or a documentary in the third person, then give your opinion",
+      "intro": "A summary keeps the main ideas in fewer words and in your own words, without your opinion. Your opinion comes after, in its own paragraph.",
+      "words": [
+        { "x": "un résumé", "en": "a summary" },
+        { "x": "résumer", "en": "to summarise" },
+        { "x": "l'essentiel (m)", "en": "the main thing, the essentials" },
+        { "x": "une idée principale", "en": "a main idea" },
+        { "x": "un paragraphe", "en": "a paragraph" },
+        { "x": "un documentaire", "en": "a documentary" },
+        { "x": "aborder", "en": "to deal with, to tackle (a subject)" },
+        { "x": "reformuler", "en": "to rephrase" },
+        { "x": "une citation", "en": "a quotation" },
+        { "x": "citer", "en": "to quote" },
+        { "x": "un passage", "en": "a passage (of a text); a way through" },
+        { "x": "un thème", "en": "a theme, a subject" },
+        { "x": "la conclusion", "en": "the conclusion" },
+        { "x": "c'est-à-dire", "en": "that is to say" },
+        { "x": "en gros", "en": "roughly, broadly" },
+        { "x": "un club / des clubs", "en": "a club" },
+        { "x": "une activité de plein air", "en": "an outdoor activity" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Five steps" },
+        { "t": "list", "items": [
+          "1 Read the text, or watch the documentary, twice. Find the question it answers.",
+          "2 Note the main idea of each part in one line. Leave out examples and figures you don't need.",
+          "3 Join the ideas: <i>d'abord, ensuite, de plus, mais, enfin</i>.",
+          "4 Write in the present and the third person, and report the author: <i>l'auteur explique que ...</i>",
+          "5 Check the length, and that nothing is copied except a short quotation in « »."
+        ] },
+        { "t": "h", "text": "Phrases for a summary" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["L'article parle de ...", "The article is about ..."],
+          ["Dans cet article, il s'agit de ...", "This article is about ..."],
+          ["L'auteur explique que ...", "The author explains that ..."],
+          ["Il montre que ..., il souligne que ...", "He shows that ..., he stresses that ..."],
+          ["Selon lui, ... D'après l'article, ...", "According to him, ... According to the article, ..."],
+          ["Le documentaire présente ..., aborde ...", "The documentary presents ..., deals with ..."],
+          ["Pour résumer, ... En gros, ...", "To sum up, ... Broadly, ..."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Il s'agit de</i> (it's about) only takes <i>il</i> as its subject: <i>Dans ce film, il s'agit de ...</i> With a noun, say <i>parle de</i>: <i>Le film parle de ...</i> <i>C'est-à-dire</i> rephrases: <i>une course solidaire, c'est-à-dire une course pour une bonne cause</i>." },
+        { "t": "p", "html": "After the summary, the opinion: <i>Personnellement, je pense que ...</i> The gérondif is useful in both: <i>En comparant deux villes, l'auteur montre que ...</i>" },
+        { "t": "model", "title": "A summary of five sentences", "html": "<i>Ce documentaire parle des écluses d'un vieux canal. D'abord, il montre comment une écluse fonctionne. Ensuite, il présente un éclusier qui travaille sur le canal depuis trente ans. Selon lui, la plupart des bateaux sont aujourd'hui des bateaux de vacances. Pour résumer, le film explique qu'un canal construit pour le travail est devenu un lieu de loisirs.</i>" },
+        { "t": "ex", "items": [
+          { "x": "L'article aborde un thème important : le sport à l'école.", "en": "The article deals with an important subject: sport at school." },
+          { "x": "Dans ce livre, il s'agit d'une famille qui traverse la France à pied.", "en": "This book is about a family who cross France on foot." },
+          { "x": "L'auteur explique que les jeunes font moins de sport qu'avant.", "en": "The author explains that young people do less sport than they used to." },
+          { "x": "D'après le documentaire, la plupart des coureurs commencent après trente ans.", "en": "According to the documentary, most runners start after thirty." },
+          { "x": "Je cite l'auteur : « Courir, c'est se parler. »", "en": "I'm quoting the author: \"Running is talking to yourself.\"" },
+          { "x": "En gros, le résumé doit garder l'essentiel.", "en": "Broadly, the summary must keep the main points." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Le livre s'agit de</i> is wrong: <i>Le livre parle de</i>, or <i>Dans ce livre, il s'agit de.</i><br><i>Je pense que l'article a raison</i>, inside the summary, is wrong: <i>L'auteur pense que ...</i>; your opinion goes after." }
+      ],
+      "rules": [
+        "A summary: the main ideas, your own words, the present, the third person, no opinion",
+        "L'article parle de; dans cet article, il s'agit de (never: l'article s'agit de)",
+        "L'auteur explique que, montre que, souligne que; selon lui, d'après l'article",
+        "Your opinion after, in its own paragraph: personnellement, je pense que"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "What is the film about?", "x": "Dans ce film, il s'agit d'un vieux pêcheur et de son fils.", "options": ["An old fisherman and his son", "A son who wants to fish", "A fishing competition"], "answer": 0, "why": "Il s'agit de = it is about." },
+            { "q": "What does the author say?", "x": "L'auteur souligne que le sport coûte de plus en plus cher.", "options": ["Sport is cheaper than before.", "Sport is getting more and more expensive.", "Sport is free for children."], "answer": 1, "why": "Souligner = to stress." },
+            { "q": "What does the documentary deal with?", "x": "Le documentaire aborde la vie des bateliers sur le canal.", "options": ["The building of the canal", "The fish in the canal", "The life of the boatmen on the canal"], "answer": 2, "why": "Aborder = to deal with." },
+            { "q": "What does en gros mean here?", "x": "En gros, l'article dit que courir ensemble, c'est plus facile.", "options": ["In large letters", "Broadly, roughly", "At the end"], "answer": 1, "why": "En gros = broadly, roughly." },
+            { "q": "Which sentence is right?", "options": ["Le livre s'agit d'une course.", "Dans ce livre, il s'agit d'une course.", "Le livre il s'agit d'une course."], "answer": 1, "why": "Il s'agit de, with il only." },
+            { "q": "Which sentence belongs in a summary?", "options": ["L'auteur explique que les courses solidaires sont de plus en plus nombreuses.", "Je trouve que les courses solidaires sont géniales.", "Moi, j'ai couru une course solidaire en 2019."], "answer": 0, "why": "A summary reports the author, in the third person." },
+            { "q": "You want to say according to the article. What do you write?", "options": ["Pour l'article, ...", "Selon de l'article, ...", "D'après l'article, ..."], "answer": 2, "why": "D'après l'article or selon l'article." },
+            { "q": "You end your summary. What do you write?", "options": ["Pour résumer, ...", "Pour commencer, ...", "Dans un premier temps, ..."], "answer": 0, "why": "Pour résumer = to sum up." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "The article is about running.", "x": "L'article parle de la course à pied.", "chips": ["l'article", "parle", "de", "la", "course", "à", "pied"] },
+            { "en": "The author explains that sport is good for the heart.", "x": "L'auteur explique que le sport est bon pour le cœur.", "chips": ["l'auteur", "explique", "que", "le", "sport", "est", "bon", "pour", "le", "cœur"] },
+            { "en": "In this film, it's about two brothers.", "x": "Dans ce film, il s'agit de deux frères.", "chips": ["dans", "ce", "film,", "il", "s'agit", "de", "deux", "frères"] },
+            { "en": "According to the article, most clubs are full.", "x": "D'après l'article, la plupart des clubs sont pleins.", "chips": ["d'après", "l'article,", "la", "plupart", "des", "clubs", "sont", "pleins"] },
+            { "en": "To sum up, the documentary shows a changing town.", "x": "Pour résumer, le documentaire montre une ville qui change.", "chips": ["pour", "résumer,", "le", "documentaire", "montre", "une", "ville", "qui", "change"] },
+            { "en": "By comparing two towns, the author shows a problem.", "x": "En comparant deux villes, l'auteur montre un problème.", "chips": ["en", "comparant", "deux", "villes,", "l'auteur", "montre", "un", "problème"] }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "The article is about sport at school.", "x": "L'article parle du sport à l'école.", "alts": ["Dans cet article, il s'agit du sport à l'école.", "L'article parle du sport à l'école."], "why": "Parler de + le = du." },
+            { "en": "The author explains that runners are getting younger.", "x": "L'auteur explique que les coureurs sont de plus en plus jeunes.", "alts": ["L'auteur explique que les coureurs sont plus jeunes qu'avant."], "why": "L'auteur explique que." },
+            { "en": "The documentary deals with outdoor activities.", "x": "Le documentaire aborde les activités de plein air.", "alts": ["Le documentaire parle des activités de plein air."], "why": "Aborder = to deal with." },
+            { "en": "According to her, the club is too expensive.", "x": "Selon elle, le club est trop cher.", "alts": ["D'après elle, le club est trop cher.", "Pour elle, le club est trop cher."], "why": "Selon elle, d'après elle." },
+            { "en": "To sum up, the author is in favour of these races.", "x": "Pour résumer, l'auteur est pour ces courses.", "alts": ["Pour résumer, l'auteur est favorable à ces courses.", "En résumé, l'auteur est pour ces courses."], "why": "Pour résumer = to sum up." },
+            { "en": "Broadly, the article says that sport makes you happy.", "x": "En gros, l'article dit que le sport rend heureux.", "alts": ["En gros, l'article dit que le sport rend les gens heureux."], "why": "En gros = broadly." },
+            { "en": "Personally, I think he's right.", "x": "Personnellement, je pense qu'il a raison.", "alts": ["Personnellement, je trouve qu'il a raison.", "Personnellement, je crois qu'il a raison."], "why": "Your opinion, after the summary." },
+            { "en": "I'm quoting the author.", "x": "Je cite l'auteur.", "why": "Citer = to quote." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Summarise in three or four sentences a film, a documentary or an article you have seen or read recently. Then add one sentence with your opinion.",
+              "checks": [
+                { "label": "At least four sentences", "type": "minSentences", "n": 4 },
+                { "label": "A summary phrase: parle de, il s'agit de, explique que", "type": "regex", "pattern": "parle de|parle d['’]|parle du|parle des|il s['’]agit|explique que|explique qu['’]|montre que|montre qu['’]|pr[ée]sente|aborde", "flags": "i" },
+                { "label": "Your opinion: je pense, à mon avis", "type": "regex", "pattern": "je pense|je trouve|[àa] mon avis|personnellement|je crois", "flags": "i" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Le documentaire que j'ai vu hier parle d'un village de montagne en hiver. D'abord, il présente une institutrice qui fait l'école à huit enfants. Ensuite, il montre comment les familles vivent quand la route est fermée par la neige. Pour résumer, le film explique que le village survit grâce à l'école. Personnellement, je pense que c'est un très beau film, un peu trop long."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-16-story",
+      "title": "Le relais",
+      "band": "B1",
+      "recap": "Sophie Brun will publish Annie's novel in the autumn, but only with its last chapter. Lucien has still not opened Annie's notebook, and the bookshop is still short of money.",
+      "cast": [
+        ["Théo", "Claire's son, a boarder at the watchmaking school at Morteau"],
+        ["Claire", "Théo's mother, owns the bookshop « Le Temps de lire »"],
+        ["Monsieur Vuillemin", "Théo's teacher at Morteau"],
+        ["Nina", "from Leeds, teaches English and works in Claire's bookshop"],
+        ["Lucien", "the old watchmaker at 12, rue du Cadran"],
+        ["Jeanne", "watchmaker, Lucien's partner in the shop"],
+        ["Bruno", "the postman, Annie's son"]
+      ],
+      "paras": [
+        [
+          { "x": "Au début de mars, il manque encore à peu près 17 000 euros.", "en": "At the beginning of March about 17,000 euros are still missing." },
+          { "x": "Théo a une idée, et cette fois, il en parle d'abord à sa mère.", "en": "Théo has an idea, and this time he talks to his mother about it first." },
+          { "x": "Avec ses amis de l'école de Morteau, il veut courir de Morteau à Besançon en relais, par les petites routes, puis le long du Doubs pour les derniers kilomètres.", "en": "With his friends from the school at Morteau, he wants to run from Morteau to Besançon in a relay, by the small roads, then along the Doubs for the last kilometres." },
+          { "x": "Chaque kilomètre sera parrainé par un lecteur, qui donnera ce qu'il veut.", "en": "Each kilometre will be sponsored by a reader, who will give what they like." },
+          { "x": "Ça fait à peu près soixante-dix kilomètres. On sera huit, et chacun courra une dizaine de kilomètres.", "en": "That's about seventy kilometres. There'll be eight of us, and each of us will run about ten kilometres.", "s": "Théo" },
+          { "x": "Claire dit oui, mais seulement s'ils s'entraînent sérieusement et si personne ne court seul.", "en": "Claire says yes, but only if they train properly and nobody runs alone." },
+          { "x": "Monsieur Vuillemin, leur professeur, propose de les suivre dans sa vieille voiture.", "en": "Monsieur Vuillemin, their teacher, offers to follow them in his old car." }
+        ],
+        [
+          { "x": "Ils s'entraînent tous les soirs après les cours, en courant à deux ou à trois, jamais seuls.", "en": "They train every evening after classes, running in twos or threes, never alone." },
+          { "x": "Le vendredi, quand Théo rentre à Besançon, il a mal aux jambes, et il parle des échauffements comme s'il parlait des ressorts d'une montre.", "en": "On Fridays, when Théo comes home to Besançon, his legs ache, and he talks about warm-ups as if he were talking about the springs of a watch." },
+          { "x": "Si on oublie de s'échauffer, ça casse. C'est tout.", "en": "If you forget to warm up, something breaks. That's all.", "s": "Théo" }
+        ],
+        [
+          { "x": "De son côté, à la demande de Sophie, Nina écrit un résumé de « L'Été des montres » pour la presse.", "en": "For her part, at Sophie's request, Nina writes a summary of \"L'Été des montres\" for the press." },
+          { "x": "Ce sont deux pages qui disent ce qui se passe, sans la fin, que personne ne connaît.", "en": "It's two pages that say what happens, without the end, which nobody knows." },
+          { "x": "En l'écrivant, elle comprend mieux le livre : Annie ne juge personne.", "en": "As she writes it, she understands the book better: Annie judges nobody." },
+          { "x": "Ni Luc, ni Saïd, ni les patrons de l'usine, ni Mado elle-même.", "en": "Not Luc, nor Saïd, nor the factory's bosses, nor Mado herself." }
+        ],
+        [
+          { "x": "Lucien se promène maintenant tous les après-midi le long du Doubs, avec Jeanne.", "en": "Lucien now walks along the Doubs every afternoon, with Jeanne." },
+          { "x": "Ils marchent lentement, à cause de son genou.", "en": "They walk slowly, because of his knee." },
+          { "x": "Un après-midi, en traversant le pont Battant, il s'arrête au milieu.", "en": "One afternoon, crossing the pont Battant, he stops in the middle." },
+          { "x": "Jeanne, j'ai été lâche pendant cinquante ans. Je ne veux plus l'être.", "en": "Jeanne, I've been a coward for fifty years. I don't want to be one any more.", "s": "Lucien" },
+          { "x": "Jeanne ne répond rien. Elle lui prend le bras, et ils repartent.", "en": "Jeanne says nothing. She takes his arm, and they walk on." }
+        ],
+        [
+          { "x": "Le soir, Lucien va chez Bruno et lui demande le cahier.", "en": "In the evening Lucien goes to Bruno's and asks him for the notebook." },
+          { "x": "Il le lit seul, dans la boutique, à son établi, sous la lampe, pendant que toute la maison fait semblant de dormir.", "en": "He reads it alone, in the shop, at his workbench, under the lamp, while the whole house pretends to be asleep." },
+          { "x": "La lumière reste allumée jusqu'à deux heures du matin.", "en": "The light stays on until two in the morning." },
+          { "x": "Le lendemain, avant la tournée de Bruno, Lucien monte chez Bruno, le cahier à la main, et il le lui rend.", "en": "The next day, before Bruno's round, Lucien goes up to Bruno's flat with the notebook in his hand, and gives it back to him." },
+          { "x": "C'est à vous de le lire, Bruno. À tout le monde. À voix haute.", "en": "It's for you to read it, Bruno. To everyone. Out loud.", "s": "Lucien" },
+          { "x": "Elle l'a écrit pour ça.", "en": "She wrote it for that.", "s": "Lucien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "en relais", "en": "in a relay" },
+        { "x": "parrainer", "en": "to sponsor" },
+        { "x": "une dizaine de", "en": "about ten" },
+        { "x": "avoir mal aux jambes", "en": "to have aching legs" },
+        { "x": "comme si", "en": "as if" },
+        { "x": "casser", "en": "to break" },
+        { "x": "de son côté", "en": "for her part" },
+        { "x": "à la demande de", "en": "at the request of" },
+        { "x": "juger", "en": "to judge" },
+        { "x": "lâche", "en": "cowardly; a coward" },
+        { "x": "je ne veux plus l'être", "en": "I don't want to be one any more" },
+        { "x": "repartir", "en": "to set off again" },
+        { "x": "faire semblant de", "en": "to pretend to" },
+        { "x": "allumé / allumée", "en": "on (a light)" },
+        { "x": "une tournée", "en": "a round (of a postman)" },
+        { "x": "c'est à vous de (+ inf)", "en": "it's for you to, it's up to you to" },
+        { "x": "à voix haute", "en": "out loud" }
+      ],
+      "questions": [
+        { "q": "Combien d'argent manque-t-il au début de mars ?", "en": "How much money is missing at the beginning of March?", "options": ["Environ 17 000 euros", "38 000 euros", "6 000 euros"], "optionsEn": ["About 17,000 euros", "38,000 euros", "6,000 euros"], "answer": 0 },
+        { "q": "Comment les lecteurs vont-ils aider le relais ?", "en": "How are the readers going to help the relay?", "options": ["En courant avec les élèves", "En parrainant chacun un kilomètre", "En achetant des dossards"], "optionsEn": ["By running with the pupils", "By each sponsoring a kilometre", "By buying race numbers"], "answer": 1 },
+        { "q": "Qu'est-ce que Claire demande aux coureurs ?", "en": "What does Claire ask of the runners?", "options": ["De courir seulement le dimanche", "De courir seuls, sans voiture", "De bien s'entraîner et de ne jamais courir seul"], "optionsEn": ["To run only on Sundays", "To run alone, without a car", "To train well and never run alone"], "answer": 2 },
+        { "q": "Que fera Monsieur Vuillemin le jour du relais ?", "en": "What will Monsieur Vuillemin do on the day of the relay?", "options": ["Il suivra les coureurs en voiture.", "Il courra le dernier kilomètre.", "Il attendra à Besançon."], "optionsEn": ["He'll follow the runners by car.", "He'll run the last kilometre.", "He'll wait in Besançon."], "answer": 0 },
+        { "q": "Qu'est-ce que Nina comprend en écrivant son résumé ?", "en": "What does Nina understand as she writes her summary?", "options": ["Qu'Annie n'aimait pas Luc", "Qu'Annie ne juge personne", "Que la fin est dans le roman"], "optionsEn": ["That Annie didn't like Luc", "That Annie judges nobody", "That the end is in the novel"], "answer": 1 },
+        { "q": "Où Lucien s'arrête-t-il pour parler à Jeanne ?", "en": "Where does Lucien stop to talk to Jeanne?", "options": ["Devant la boutique", "Sur le pont Battant", "Au bord de l'eau, à Morteau"], "optionsEn": ["In front of the shop", "On the pont Battant", "By the water, at Morteau"], "answer": 1 },
+        { "q": "Jusqu'à quelle heure Lucien a-t-il lu le cahier ?", "en": "Until what time did Lucien read the notebook?", "options": ["Minuit", "Six heures du matin", "Deux heures du matin"], "optionsEn": ["Midnight", "Six in the morning", "Two in the morning"], "answer": 2 },
+        { "q": "Selon Lucien, qui doit lire le cahier à tout le monde ?", "en": "According to Lucien, who must read the notebook to everyone?", "accept": ["Bruno", "Bruno.", "C'est Bruno.", "C'est à Bruno de le lire.", "le fils d'Annie"] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-16-t1",
+      "title": "Quatre clubs à Besançon",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "La famille Garnier cherche un club pour le printemps.", "en": "The Garnier family are looking for a club for the spring." },
+          { "x": "Le père, quarante-cinq ans, veut reprendre le sport après dix ans sans rien faire ; il ne peut venir que le soir, après le travail.", "en": "The father, forty-five, wants to take up sport again after ten years of doing nothing; he can only come in the evening, after work." },
+          { "x": "Léa, quinze ans, nage très bien et veut un sport d'équipe sur l'eau.", "en": "Léa, fifteen, swims very well and wants a team sport on the water." },
+          { "x": "La grand-mère, soixante-douze ans, aime marcher, mais pas trop vite, et elle n'a pas de voiture.", "en": "The grandmother, seventy-two, likes walking, but not too fast, and she has no car." }
+        ],
+        [
+          { "x": "Club 1 : course à pied. Pour tous les niveaux, débutants bienvenus.", "en": "Club 1: running. For all levels, beginners welcome." },
+          { "x": "Entraînements le lundi et le jeudi à 18 h 30, et le samedi à 9 h, au bord du Doubs.", "en": "Training on Mondays and Thursdays at 18:30, and on Saturdays at 9:00, by the Doubs." },
+          { "x": "Cotisation : 90 € par an. Les personnes souhaitant essayer peuvent venir deux fois gratuitement. Apportez de bonnes chaussures et une bouteille d'eau.", "en": "Membership: 90 € a year. Anyone wishing to try may come twice for free. Bring good shoes and a bottle of water." }
+        ],
+        [
+          { "x": "Club 2 : aviron. À partir de quatorze ans, en équipes de deux, quatre ou huit rameurs.", "en": "Club 2: rowing. From fourteen, in crews of two, four or eight rowers." },
+          { "x": "Entraînements le mercredi après-midi et le samedi matin, sur le Doubs.", "en": "Training on Wednesday afternoons and Saturday mornings, on the Doubs." },
+          { "x": "Un test de natation est demandé : les jeunes ne sachant pas nager ne peuvent pas s'inscrire. Cotisation : 180 € par an, bateaux fournis. Gilet de sauvetage obligatoire.", "en": "A swimming test is required: young people who cannot swim cannot join. Membership: 180 € a year, boats provided. Life jacket compulsory." }
+        ],
+        [
+          { "x": "Club 3 : randonnée. Une sortie de 8 à 12 kilomètres chaque mardi et chaque dimanche, à un rythme tranquille.", "en": "Club 3: hiking. An outing of 8 to 12 kilometres every Tuesday and every Sunday, at a gentle pace." },
+          { "x": "La plupart de nos membres ont plus de soixante ans. Les membres n'ayant pas de voiture partent avec les autres, en covoiturage.", "en": "Most of our members are over sixty. Members without a car go with the others, sharing cars." },
+          { "x": "Cotisation : 30 € par an. Prévoir de bonnes chaussures et, le dimanche, un pique-nique.", "en": "Membership: 30 € a year. Bring good shoes and, on Sundays, a picnic." }
+        ],
+        [
+          { "x": "Club 4 : cyclisme. Sorties sur route de 50 à 100 kilomètres, le samedi et le dimanche matin, à bonne vitesse.", "en": "Club 4: cycling. Road rides of 50 to 100 kilometres, on Saturday and Sunday mornings, at a good speed." },
+          { "x": "Pour cyclistes entraînés seulement. Les cyclistes ayant moins de dix-huit ans doivent avoir l'accord écrit de leurs parents.", "en": "For trained cyclists only. Cyclists under eighteen must have their parents' written consent." },
+          { "x": "Casque obligatoire. Cotisation : 120 € par an.", "en": "Helmet compulsory. Membership: 120 € a year." }
+        ]
+      ],
+      "gloss": [
+        { "x": "bienvenu / bienvenue", "en": "welcome" },
+        { "x": "l'aviron (m)", "en": "rowing" },
+        { "x": "un rameur / une rameuse", "en": "a rower" },
+        { "x": "fourni / fournie", "en": "provided" },
+        { "x": "un rythme", "en": "a pace, a rhythm" },
+        { "x": "le covoiturage", "en": "car sharing" },
+        { "x": "prévoir", "en": "here: to bring, to plan for" },
+        { "x": "un pique-nique", "en": "a picnic" },
+        { "x": "entraîné / entraînée", "en": "trained, fit" },
+        { "x": "un casque", "en": "a helmet" }
+      ],
+      "questions": [
+        { "q": "Quel club convient au père ?", "en": "Which club suits the father?", "options": ["Club 1 : course à pied", "Club 2 : aviron", "Club 4 : cyclisme"], "optionsEn": ["Club 1: running", "Club 2: rowing", "Club 4: cycling"], "answer": 0 },
+        { "q": "Quel club convient à Léa ?", "en": "Which club suits Léa?", "options": ["Club 3 : randonnée", "Club 2 : aviron", "Club 1 : course à pied"], "optionsEn": ["Club 3: hiking", "Club 2: rowing", "Club 1: running"], "answer": 1 },
+        { "q": "Quel club convient à la grand-mère ?", "en": "Which club suits the grandmother?", "options": ["Club 4 : cyclisme", "Club 1 : course à pied", "Club 3 : randonnée"], "optionsEn": ["Club 4: cycling", "Club 1: running", "Club 3: hiking"], "answer": 2 },
+        { "q": "Pourquoi la grand-mère peut-elle aller au club 3 sans voiture ?", "en": "Why can the grandmother go to club 3 without a car?", "options": ["Le club est à côté de chez elle.", "Elle peut partir avec d'autres membres.", "Le club envoie un bus."], "optionsEn": ["The club is next to her home.", "She can go with other members.", "The club sends a bus."], "answer": 1 },
+        { "q": "Que doivent apporter les jeunes cyclistes de moins de dix-huit ans ?", "en": "What must young cyclists under eighteen bring?", "options": ["L'accord écrit de leurs parents", "Un test de natation", "Un pique-nique"], "optionsEn": ["Their parents' written consent", "A swimming test", "A picnic"], "answer": 0 },
+        { "q": "Quel club est le moins cher ?", "en": "Which club is the cheapest?", "options": ["Le club de course à pied", "Le club de cyclisme", "Le club de randonnée"], "optionsEn": ["The running club", "The cycling club", "The hiking club"], "answer": 2 },
+        { "q": "Combien de fois peut-on essayer le club de course à pied sans payer ?", "en": "How many times can you try the running club without paying?", "accept": ["deux fois", "2 fois", "Deux fois.", "deux", "On peut venir deux fois."] }
+      ]
+    },
+    {
+      "id": "b1-16-t2",
+      "title": "Courir pour une cause",
+      "band": "B1",
+      "paras": [
+        [
+          { "x": "Partout en France, les courses solidaires se multiplient.", "en": "All over France, charity runs are multiplying." },
+          { "x": "Le principe est simple : en courant, on récolte de l'argent pour une association, un hôpital ou une école.", "en": "The idea is simple: by running, you raise money for a charity, a hospital or a school." },
+          { "x": "Chaque coureur cherche des parrains, c'est-à-dire des personnes qui donnent une somme pour chaque kilomètre parcouru.", "en": "Each runner looks for sponsors, that is to say people who give a sum for each kilometre covered." }
+        ],
+        [
+          { "x": "Pourquoi un tel succès ? D'abord, n'importe qui peut participer : il n'est pas nécessaire d'être un grand sportif.", "en": "Why such success? First, anyone can take part: you don't need to be a great athlete." },
+          { "x": "Ensuite, beaucoup de gens aiment se sentir utiles tout en faisant du sport.", "en": "Then, many people like to feel useful while doing sport." },
+          { "x": "Enfin, les réseaux sociaux aident les coureurs à trouver des parrains : la plupart les trouvent en publiant une simple vidéo.", "en": "Lastly, social media help runners to find sponsors: most find them by posting a simple video." }
+        ],
+        [
+          { "x": "Dans un collège de Dole, Martine Roche, professeure d'éducation physique, organise une course chaque printemps.", "en": "At a secondary school in Dole, Martine Roche, a PE teacher, organises a run every spring." },
+          { "x": "« Au début, certains élèves ne voulaient pas courir plus de cinq minutes, raconte-t-elle. Mais en s'entraînant ensemble, ils ont découvert qu'ils pouvaient aller beaucoup plus loin. »", "en": "\"At first some pupils didn't want to run for more than five minutes,\" she says. \"But by training together, they found out they could go much further.\"" },
+          { "x": "L'année dernière, ses élèves ont couru pour les enfants malades de l'hôpital de Besançon.", "en": "Last year her pupils ran for the sick children at the hospital in Besançon." }
+        ],
+        [
+          { "x": "Yanis, quatorze ans, n'aimait pas le sport. « Je courais seulement pour attraper le bus, dit-il en riant. Maintenant, je cours deux fois par semaine. En courant avec les autres, on oublie qu'on est fatigué. »", "en": "Yanis, fourteen, didn't like sport. \"I only ran to catch the bus,\" he says, laughing. \"Now I run twice a week. When you run with the others, you forget you're tired.\"" },
+          { "x": "Clara, treize ans, explique qu'elle a trouvé ses parrains en frappant à toutes les portes de son immeuble. « Chacun a donné un peu. Même ma voisine du cinquième, qui ne me dit jamais bonjour ! »", "en": "Clara, thirteen, explains that she found her sponsors by knocking on every door in her building. \"Everyone gave a little. Even my neighbour on the fifth floor, who never says hello to me!\"" }
+        ],
+        [
+          { "x": "Pour Martine Roche, l'argent n'est pas l'essentiel.", "en": "For Martine Roche, the money isn't the main thing." },
+          { "x": "« Ils apprennent qu'on peut aider les autres en faisant ce qu'on aime. Et ils apprennent à finir ce qu'ils ont commencé. »", "en": "\"They learn that you can help others by doing what you like. And they learn to finish what they've started.\"" }
+        ]
+      ],
+      "gloss": [
+        { "x": "une course solidaire", "en": "a charity run" },
+        { "x": "se multiplier", "en": "to multiply, to grow in number" },
+        { "x": "le principe", "en": "the idea, the principle" },
+        { "x": "récolter", "en": "to collect, to raise (money)" },
+        { "x": "un parrain / une marraine", "en": "a sponsor; a godfather, a godmother" },
+        { "x": "parcouru / parcourue", "en": "covered (a distance)" },
+        { "x": "se sentir utile", "en": "to feel useful" },
+        { "x": "l'éducation physique (f)", "en": "PE, physical education" },
+        { "x": "en riant", "en": "laughing" }
+      ],
+      "questions": [
+        { "q": "Qu'est-ce qu'un parrain, dans une course solidaire ?", "en": "What is a sponsor in a charity run?", "options": ["Un coureur très rapide", "Une personne qui donne de l'argent pour chaque kilomètre", "L'entraîneur de l'équipe"], "optionsEn": ["A very fast runner", "A person who gives money for each kilometre", "The team's coach"], "answer": 1 },
+        { "q": "Selon l'article, qui peut participer ?", "en": "According to the article, who can take part?", "options": ["Seulement les grands sportifs", "Seulement les élèves", "N'importe qui"], "optionsEn": ["Only great athletes", "Only pupils", "Anyone"], "answer": 2 },
+        { "q": "Comment la plupart des coureurs trouvent-ils leurs parrains ?", "en": "How do most runners find their sponsors?", "options": ["En publiant une vidéo", "En écrivant au journal", "En allant à l'hôpital"], "optionsEn": ["By posting a video", "By writing to the paper", "By going to the hospital"], "answer": 0 },
+        { "q": "Qu'est-ce que les élèves de Martine Roche ont découvert ?", "en": "What did Martine Roche's pupils find out?", "options": ["Qu'ils détestaient courir", "Qu'ils pouvaient courir beaucoup plus loin", "Que la course était trop chère"], "optionsEn": ["That they hated running", "That they could run much further", "That the race was too expensive"], "answer": 1 },
+        { "q": "Pourquoi Yanis courait-il avant ?", "en": "Why did Yanis use to run?", "options": ["Pour un marathon", "Pour l'hôpital", "Pour attraper le bus"], "optionsEn": ["For a marathon", "For the hospital", "To catch the bus"], "answer": 2 },
+        { "q": "Pourquoi Clara parle-t-elle de sa voisine du cinquième ?", "en": "Why does Clara mention her neighbour on the fifth floor?", "options": ["Parce que, même elle, elle a donné de l'argent", "Parce qu'elle court avec Clara", "Parce qu'elle a refusé de donner"], "optionsEn": ["Because even she gave money", "Because she runs with Clara", "Because she refused to give"], "answer": 0 },
+        { "q": "Selon Martine Roche, qu'est-ce que les élèves apprennent, en plus d'aider les autres ?", "en": "According to Martine Roche, what do the pupils learn, besides helping others?", "accept": ["à finir ce qu'ils ont commencé", "finir ce qu'ils ont commencé", "À finir ce qu'ils ont commencé.", "Ils apprennent à finir ce qu'ils ont commencé."] }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-16-h1",
+      "title": "La chronique sport : courir à quarante ans",
+      "band": "B1",
+      "kind": "talk",
+      "speakersNote": "Julien Roy introduces the sport chronique of the local radio, given by Romain.",
+      "paras": [
+        [
+          { "x": "Et maintenant, la chronique sport de Romain. Bonjour, Romain !", "en": "And now Romain's sport chronique. Hello, Romain!", "s": "Julien" },
+          { "x": "Bonjour, Julien. Bonjour à tous.", "en": "Hello, Julien. Hello, everyone.", "s": "Romain" },
+          { "x": "Vous avez quarante ans, vous n'avez pas couru depuis le lycée, et vous voulez commencer ? Très bonne idée. Mais pas n'importe comment.", "en": "You're forty, you haven't run since school, and you want to start? A very good idea. But not any old how.", "s": "Romain" }
+        ],
+        [
+          { "x": "Avant de courir, passez chez votre médecin, surtout si vous n'avez pas fait de sport depuis longtemps.", "en": "Before you run, call in at your doctor's, especially if you haven't done any sport for a long time.", "s": "Romain" },
+          { "x": "Ensuite, achetez de bonnes chaussures, et pas n'importe où : dans un magasin de sport, on vous regarde courir avant de vous conseiller.", "en": "Then buy good shoes, and not just anywhere: in a sports shop, they watch you run before advising you.", "s": "Romain" }
+        ],
+        [
+          { "x": "Pour les premières semaines, une règle : commencez en marchant.", "en": "For the first weeks, one rule: start by walking.", "s": "Romain" },
+          { "x": "Une minute de course, deux minutes de marche, et on recommence, pendant vingt minutes.", "en": "One minute of running, two minutes of walking, and again, for twenty minutes.", "s": "Romain" },
+          { "x": "Pendant la course, vous devez pouvoir parler. Si vous ne pouvez pas dire une phrase entière en courant, vous allez trop vite.", "en": "While you run, you should be able to talk. If you can't say a whole sentence while running, you're going too fast.", "s": "Romain" },
+          { "x": "Trois fois par semaine, c'est parfait. Tous les jours, c'est trop : le corps a besoin de repos.", "en": "Three times a week is perfect. Every day is too much: the body needs rest.", "s": "Romain" }
+        ],
+        [
+          { "x": "Après la course, étirez-vous doucement et buvez de l'eau.", "en": "After running, stretch gently and drink some water.", "s": "Romain" },
+          { "x": "Et en écoutant votre corps, vous saurez quand vous pouvez courir plus longtemps.", "en": "And by listening to your body, you'll know when you can run for longer.", "s": "Romain" },
+          { "x": "La plus grosse erreur des débutants ? Vouloir aller trop vite, en courant trop longtemps dès la première semaine. Après quinze jours, ils ont mal au genou, et ils arrêtent.", "en": "The biggest mistake beginners make? Wanting to go too fast, by running too long in the very first week. After a fortnight their knee hurts, and they give up.", "s": "Romain" }
+        ],
+        [
+          { "x": "Et si vous voulez voir de vrais coureurs, rendez-vous samedi 20 mars, au pont Battant.", "en": "And if you want to see real runners, come to the pont Battant on Saturday 20 March.", "s": "Romain" },
+          { "x": "Huit élèves de l'école d'horlogerie de Morteau arriveront en courant de Morteau, en relais, pour la librairie « Le Temps de lire ».", "en": "Eight pupils from the watchmaking school at Morteau will arrive running from Morteau, in a relay, for the bookshop \"Le Temps de lire\".", "s": "Romain" },
+          { "x": "Chaque kilomètre est parrainé par un lecteur. Venez les encourager : ils l'ont bien mérité !", "en": "Each kilometre is sponsored by a reader. Come and cheer them on: they've really earned it!", "s": "Romain" },
+          { "x": "Merci, Romain. À la semaine prochaine !", "en": "Thank you, Romain. Until next week!", "s": "Julien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "passer chez", "en": "to call in at" },
+        { "x": "entier / entière", "en": "whole" },
+        { "x": "le repos", "en": "rest" },
+        { "x": "le corps", "en": "the body" },
+        { "x": "dès", "en": "from, as early as" },
+        { "x": "quinze jours", "en": "a fortnight" },
+        { "x": "parrainé / parrainée", "en": "sponsored" }
+      ],
+      "questions": [
+        { "q": "Que faut-il faire avant de commencer à courir ?", "en": "What should you do before you start running?", "options": ["Courir tous les jours", "Aller chez son médecin", "S'inscrire à un marathon"], "optionsEn": ["Run every day", "Go to your doctor", "Sign up for a marathon"], "answer": 1 },
+        { "q": "Pourquoi faut-il acheter ses chaussures dans un magasin de sport ?", "en": "Why should you buy your shoes in a sports shop?", "options": ["Elles sont moins chères.", "On vous regarde courir avant de vous conseiller.", "On vous les offre."], "optionsEn": ["They're cheaper.", "They watch you run before advising you.", "They give them to you for free."], "answer": 1 },
+        { "q": "Comment faut-il commencer, les premières semaines ?", "en": "How should you start, in the first weeks?", "options": ["En marchant et en courant, l'un après l'autre", "En courant vingt minutes sans s'arrêter", "En faisant de la musculation"], "optionsEn": ["Walking and running, one after the other", "Running for twenty minutes without stopping", "Doing weight training"], "answer": 0 },
+        { "q": "Comment savoir si on court trop vite ?", "en": "How do you know if you're running too fast?", "options": ["On a mal aux pieds.", "On ne voit plus la route.", "On ne peut pas dire une phrase entière."], "optionsEn": ["Your feet hurt.", "You can't see the road any more.", "You can't say a whole sentence."], "answer": 2 },
+        { "q": "Combien de fois par semaine Romain conseille-t-il de courir ?", "en": "How many times a week does Romain advise running?", "options": ["Une fois", "Trois fois", "Tous les jours"], "optionsEn": ["Once", "Three times", "Every day"], "answer": 1 },
+        { "q": "Que faut-il faire après la course ?", "en": "What should you do after running?", "options": ["S'étirer et boire de l'eau", "Manger tout de suite", "Courir encore cinq minutes"], "optionsEn": ["Stretch and drink water", "Eat straight away", "Run for five more minutes"], "answer": 0 },
+        { "q": "Que se passe-t-il pour les débutants qui vont trop vite ?", "en": "What happens to beginners who go too fast?", "options": ["Ils gagnent des courses.", "Ils changent de club.", "Ils ont mal au genou et ils arrêtent."], "optionsEn": ["They win races.", "They change clubs.", "Their knee hurts and they give up."], "answer": 2 },
+        { "q": "Où peut-on encourager les coureurs du relais ?", "en": "Where can you cheer on the relay runners?", "accept": ["au pont Battant", "Au pont Battant.", "pont Battant", "sur le pont Battant", "à Besançon, au pont Battant"] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-16-d1",
+      "title": "The relay",
+      "lines": [
+        { "x": "Théo en a parlé à sa mère en rentrant de Morteau.", "en": "Théo told his mother about it on his way home from Morteau." },
+        { "x": "En commençant doucement, on peut courir loin.", "en": "By starting gently, you can run a long way." },
+        { "x": "Ils s'entraînent en courant le long de la rivière.", "en": "They train by running along the river." },
+        { "x": "En mangeant trop avant la course, on a mal au ventre.", "en": "If you eat too much before the race, you get stomach ache." },
+        { "x": "Tout en étant fatigués, ils ont couru jusqu'au bout.", "en": "Although they were tired, they ran to the end." },
+        { "x": "En sachant que les lecteurs les attendent, ils courent plus vite.", "en": "Knowing that the readers are waiting for them, they run faster." },
+        { "x": "Le relais passera par les petites routes.", "en": "The relay will go by the small roads." },
+        { "x": "Ils s'entraînent trois fois par semaine.", "en": "They train three times a week." },
+        { "x": "Les coureurs arriveront au pont Battant.", "en": "The runners will arrive at the pont Battant." },
+        { "x": "Les filles se sont étirées après la course.", "en": "The girls stretched after the race." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-16-tr1",
+      "title": "Théo's leaflet",
+      "intro": "Théo writes a leaflet for sponsors. A relay: un relais. To sponsor: parrainer. The finish: l'arrivée.",
+      "lines": [
+        { "en": "On Saturday 20 March, eight pupils from the school at Morteau will run to Besançon in a relay.", "x": "Le samedi 20 mars, huit élèves de l'école de Morteau courront jusqu'à Besançon en relais.", "alts": ["Samedi 20 mars, huit élèves de l'école de Morteau courront jusqu'à Besançon en relais.", "Le samedi 20 mars, huit élèves de l'école de Morteau vont courir jusqu'à Besançon en relais.", "Samedi 20 mars, huit élèves de l'école de Morteau vont courir jusqu'à Besançon en relais.", "Le samedi 20 mars, huit élèves de l'école de Morteau courront en relais jusqu'à Besançon."] },
+        { "en": "We will go by the small roads, then along the Doubs.", "x": "Nous passerons par les petites routes, puis le long du Doubs.", "alts": ["On passera par les petites routes, puis le long du Doubs.", "Nous passerons par les petites routes, puis nous longerons le Doubs.", "On passera par les petites routes, puis on longera le Doubs."] },
+        { "en": "Each kilometre can be sponsored by a reader.", "x": "Chaque kilomètre peut être parrainé par un lecteur.", "alts": ["Chaque kilomètre peut être parrainé par une lectrice ou un lecteur.", "Chaque kilomètre pourra être parrainé par un lecteur."] },
+        { "en": "You give what you like, by leaving your name at the bookshop.", "x": "Vous donnez ce que vous voulez, en laissant votre nom à la librairie.", "alts": ["Vous donnez ce que vous voulez en laissant votre nom à la librairie.", "Vous donnez ce que vous voulez, en laissant votre nom à la librairie !"] },
+        { "en": "All the money will go to the bookshop « Le Temps de lire ».", "x": "Tout l'argent ira à la librairie « Le Temps de lire ».", "alts": ["Tout l'argent sera pour la librairie « Le Temps de lire ».", "Tout l'argent ira à la librairie Le Temps de lire."] },
+        { "en": "Come and cheer us on at the finish, at the pont Battant!", "x": "Venez nous encourager à l'arrivée, au pont Battant !", "alts": ["Venez nous encourager à l'arrivée, au pont Battant.", "Venez nous encourager à l'arrivée, sur le pont Battant !"] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-16-b1",
+      "title": "Advice for a beginner",
+      "sents": [
+        { "x": "Pour être en forme, commence en marchant.", "en": "To get fit, start by walking." },
+        { "x": "Tu peux t'échauffer en écoutant de la musique.", "en": "You can warm up while listening to music." },
+        { "x": "Ne cours jamais en mangeant : tu auras mal au ventre.", "en": "Never run while you're eating: you'll get stomach ache." },
+        { "x": "Bois de l'eau avant et après la course.", "en": "Drink water before and after the run." },
+        { "x": "En courant trois fois par semaine, tu te sentiras mieux.", "en": "By running three times a week, you'll feel better." },
+        { "x": "Et en courant avec des amis, tu ne voudras plus arrêter.", "en": "And by running with friends, you won't want to stop." },
+        { "x": "Enfin, en dormant bien, tu seras moins fatigué.", "en": "Lastly, by sleeping well, you'll be less tired." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-16-s1",
+      "title": "At a sports club",
+      "brief": "You go to the front desk of a sports club to sign up for running or swimming. Say vous.",
+      "turns": [
+        {
+          "npc": "Bonjour ! Je peux vous aider ?",
+          "npcEn": "Hello! Can I help you?",
+          "intent": "Say hello, and say you'd like to sign up for running or swimming.",
+          "accept": ["Bonjour ! Je voudrais m'inscrire à la course à pied.", "Bonjour, je voudrais m'inscrire à la natation, s'il vous plaît.", "Bonjour. J'aimerais m'inscrire au club de course."],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:b[oô]nj[oô]ur|b[oô]ns[oô]ir)(?![\\p{L}\\d])", "flags": "iu", "label": "say hello" },
+            { "type": "regex", "pattern": "inscri", "flags": "iu", "label": "sign up: m'inscrire à" },
+            { "type": "regex", "pattern": "course|courir|natation|nager|piscine", "flags": "iu", "label": "running or swimming" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Très bien. Vous avez déjà fait du sport ? Vous êtes en bonne santé ?",
+          "npcEn": "Very good. Have you done any sport before? Are you in good health?",
+          "intent": "Say you played tennis at school but haven't done any sport for ten years, and that you're in good health.",
+          "accept": ["Je jouais au tennis au lycée, mais je n'ai pas fait de sport depuis dix ans. Je suis en bonne santé.", "J'ai fait du tennis à l'école, mais plus rien depuis dix ans. Oui, je suis en bonne santé.", "Oui, je suis en bonne santé. J'ai joué au tennis au lycée, mais je ne fais plus de sport depuis dix ans."],
+          "require": [
+            { "type": "regex", "pattern": "tennis", "flags": "iu", "label": "tennis at school" },
+            { "type": "regex", "pattern": "dix ans|10 ans", "flags": "iu", "label": "not for ten years" },
+            { "type": "regex", "pattern": "bonne sant[ée]|en forme", "flags": "iu", "label": "in good health: en bonne santé" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Nous avons un groupe pour les débutants et un groupe pour les sportifs entraînés.",
+          "npcEn": "We have a group for beginners and a group for trained athletes.",
+          "intent": "Say you'll go in the beginners' group, and ask when they train.",
+          "accept": ["Je vais aller dans le groupe des débutants. Les entraînements ont lieu quand ?", "Le groupe des débutants, alors. Quand est-ce qu'ils s'entraînent ?", "Je préfère le groupe des débutants. Quels sont les horaires ?"],
+          "require": [
+            { "type": "regex", "pattern": "d[ée]butant", "flags": "iu", "label": "the beginners' group" },
+            { "type": "regex", "pattern": "quand|horaires?|quel jour|quels jours|[àa] quelle heure", "flags": "iu", "label": "ask when" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Le mardi et le vendredi, à 18 h 30. Le premier mois, vous pouvez venir essayer sans payer.",
+          "npcEn": "On Tuesdays and Fridays at 18:30. The first month you can come and try it, without paying.",
+          "intent": "Ask how much the membership fee is after that, and what you need to bring.",
+          "accept": ["Et après, la cotisation coûte combien ? Qu'est-ce que je dois apporter ?", "Combien coûte la cotisation, ensuite ? Et qu'est-ce qu'il faut apporter ?", "Quel est le prix de la cotisation ? Et qu'est-ce que je dois apporter ?"],
+          "require": [
+            { "type": "regex", "pattern": "cotisation|combien|prix|tarif", "flags": "iu", "label": "the fee: la cotisation" },
+            { "type": "regex", "pattern": "apporter|prendre|amener|besoin", "flags": "iu", "label": "what to bring" },
+            { "type": "question", "label": "ask" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "La cotisation est de cent vingt euros par an. Apportez de bonnes chaussures, une bouteille d'eau, et un certificat de votre médecin.",
+          "npcEn": "The fee is a hundred and twenty euros a year. Bring good shoes, a bottle of water and a certificate from your doctor.",
+          "intent": "Say that's fine: you'll go to your doctor this week, and you'll come on Tuesday.",
+          "accept": ["D'accord. Je vais chez mon médecin cette semaine, et je viendrai mardi.", "Très bien. J'irai chez le médecin cette semaine, et je viens mardi.", "Parfait. Je passerai chez mon médecin cette semaine, et je viendrai mardi soir."],
+          "require": [
+            { "type": "regex", "pattern": "d['’]accord|tr[èe]s bien|parfait|entendu|[çc]a va|(?<![\\p{L}\\d])oui(?![\\p{L}\\d])", "flags": "iu", "label": "say it's fine" },
+            { "type": "regex", "pattern": "m[ée]decin|docteur", "flags": "iu", "label": "your doctor" },
+            { "type": "regex", "pattern": "mardi", "flags": "iu", "label": "you'll come on Tuesday" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Parfait. Vous pouvez remplir ce formulaire en attendant ?",
+          "npcEn": "Perfect. Could you fill in this form while you wait?",
+          "intent": "Say yes, of course, and ask for a pen.",
+          "accept": ["Oui, bien sûr. Vous avez un stylo, s'il vous plaît ?", "Bien sûr. Vous pourriez me prêter un stylo ?", "Oui, avec plaisir. Est-ce que vous avez un stylo ?"],
+          "require": [
+            { "type": "regex", "pattern": "(?<![\\p{L}\\d])(?:oui|bien s[ûu]r|avec plaisir|volontiers)(?![\\p{L}\\d])", "flags": "iu", "label": "say yes" },
+            { "type": "regex", "pattern": "stylo|crayon", "flags": "iu", "label": "a pen: un stylo" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-16-k1",
+      "title": "Sport, travel and summaries",
+      "brief": "The DELF B1 guided interview: sport, travel and what you have read. Say two or three sentences each time, six to eight for the two minute talk and ten to twelve for the document.",
+      "prompts": [
+        {
+          "x": "Est-ce que vous faites du sport ? Combien de fois par semaine, où, avec qui ?",
+          "en": "Do you do any sport? How many times a week, where, with whom?",
+          "s": "Karim",
+          "hints": ["Je fais du ... deux fois par semaine.", "Je m'entraîne avec ...", "En faisant du sport, je ..."],
+          "model": [
+            { "x": "Je nage deux fois par semaine, à la piscine près de mon bureau.", "en": "I swim twice a week, at the pool near my office." },
+            { "x": "J'y vais seule, à l'heure du déjeuner.", "en": "I go on my own, at lunchtime." },
+            { "x": "En nageant, j'oublie le travail pendant une heure.", "en": "When I'm swimming, I forget work for an hour." }
+          ]
+        },
+        {
+          "x": "Comment avez-vous appris quelque chose d'important : en lisant, en regardant, en faisant ?",
+          "en": "How did you learn something important: by reading, by watching, by doing?",
+          "s": "Claire",
+          "hints": ["J'ai appris à ... en ...", "On apprend mieux en ..."],
+          "model": [
+            { "x": "J'ai appris à cuisiner en regardant mon père, le dimanche.", "en": "I learnt to cook by watching my father, on Sundays." },
+            { "x": "Mais je crois qu'on apprend surtout en faisant des erreurs.", "en": "But I think you learn above all by making mistakes." },
+            { "x": "Mon premier gâteau était immangeable !", "en": "My first cake was inedible!" }
+          ]
+        },
+        {
+          "x": "Racontez une promenade ou un voyage le long d'une rivière ou d'une côte, et ce que vous avez vu en chemin. Parlez pendant deux minutes.",
+          "en": "Tell about a walk or a trip along a river or a coast, and what you saw on the way. Speak for two minutes.",
+          "s": "Karim",
+          "hints": ["L'été dernier, nous avons longé ...", "Nous sommes passés par ...", "En marchant, nous avons vu ...", "Le soir, ..."],
+          "model": [
+            { "x": "L'été dernier, j'ai fait une randonnée de quatre jours le long de la côte de Cornouailles.", "en": "Last summer I did a four-day walk along the Cornish coast." },
+            { "x": "Nous étions trois amis, et nous dormions dans de petits hôtels.", "en": "There were three of us, friends, and we slept in little hotels." },
+            { "x": "Le chemin passait par des villages de pêcheurs et au-dessus de plages vides.", "en": "The path went through fishing villages and above empty beaches." },
+            { "x": "En marchant, nous avons vu des phoques, et une fois, des dauphins.", "en": "As we walked, we saw seals and, once, dolphins." },
+            { "x": "Le deuxième jour, nous avons pris un raccourci, et nous nous sommes perdus pendant deux heures.", "en": "On the second day we took a short cut, and we were lost for two hours." },
+            { "x": "Le soir, nous mangions du poisson en regardant la mer.", "en": "In the evenings we ate fish while looking at the sea." },
+            { "x": "J'avais mal aux pieds, mais je voudrais recommencer l'année prochaine.", "en": "My feet hurt, but I'd like to do it again next year." }
+          ]
+        },
+        {
+          "x": "Lisez ce document : « Sport sur ordonnance : les médecins pourront prescrire de l'activité physique. Pour certaines maladies, le médecin peut conseiller du sport au lieu de médicaments. » Qu'en pensez-vous ?",
+          "en": "Read this document: \"Sport on prescription: doctors will be able to prescribe physical activity. For some illnesses the doctor can advise sport instead of medicines.\" What do you think?",
+          "s": "Claire",
+          "hints": ["Ce document parle de ...", "Je pense que ...", "D'abord, ... Ensuite, ...", "En faisant du sport, ...", "Mais je ne crois pas que ...", "Pour conclure, ..."],
+          "model": [
+            { "x": "Ce document parle du sport sur ordonnance.", "en": "This document is about sport on prescription." },
+            { "x": "Pour certaines maladies, le médecin peut conseiller de l'activité physique au lieu de médicaments.", "en": "For some illnesses the doctor can advise physical activity instead of medicines." },
+            { "x": "Personnellement, je pense que c'est une très bonne idée.", "en": "Personally, I think it's a very good idea." },
+            { "x": "D'abord, en bougeant plus, on dort mieux et on est moins stressé.", "en": "First, by moving more, you sleep better and you're less stressed." },
+            { "x": "Ensuite, beaucoup de médicaments coûtent cher, mais une promenade est gratuite.", "en": "Then, many medicines are expensive, but a walk is free." },
+            { "x": "Par exemple, mon oncle avait mal au dos depuis des années.", "en": "For example, my uncle had had back pain for years." },
+            { "x": "Son médecin lui a conseillé de nager, et en nageant deux fois par semaine, il a presque arrêté ses médicaments.", "en": "His doctor advised him to swim, and by swimming twice a week he has almost stopped his medicines." },
+            { "x": "Mais je ne crois pas que le sport puisse tout guérir.", "en": "But I don't think sport can cure everything." },
+            { "x": "Il faut que le médecin choisisse un sport qui convient à chaque malade.", "en": "The doctor has to choose a sport that suits each patient." },
+            { "x": "Et il faut que quelqu'un aide les malades qui n'ont jamais fait de sport.", "en": "And someone has to help the patients who have never done any sport." },
+            { "x": "Pour conclure, je dirais que le sport est un bon médicament, mais pas le seul.", "en": "To conclude, I'd say that sport is a good medicine, but not the only one." }
+          ]
+        },
+        {
+          "x": "Résumez un documentaire ou un article que vous avez vu ou lu récemment.",
+          "en": "Summarise a documentary or an article you have seen or read recently.",
+          "s": "Karim",
+          "hints": ["L'article parle de ...", "Dans ce documentaire, il s'agit de ...", "L'auteur explique que ...", "Pour résumer, ..."],
+          "model": [
+            { "x": "J'ai lu un article sur les jardins partagés à Londres.", "en": "I read an article about community gardens in London." },
+            { "x": "L'auteur explique que les habitants cultivent des légumes ensemble sur des terrains vides.", "en": "The author explains that residents grow vegetables together on empty plots." },
+            { "x": "Selon lui, ces jardins aident les voisins à se connaître.", "en": "According to him, these gardens help neighbours get to know each other." },
+            { "x": "Pour résumer, l'article montre qu'un petit jardin peut changer un quartier.", "en": "To sum up, the article shows that a small garden can change a neighbourhood." }
+          ]
+        },
+        {
+          "x": "Quel club choisiriez-vous parmi les quatre, et pourquoi ?",
+          "en": "Which of the four clubs would you choose, and why?",
+          "s": "Claire",
+          "hints": ["Je choisirais le club ... parce que ...", "La cotisation ...", "Les horaires ..."],
+          "model": [
+            { "x": "Je choisirais le club de randonnée.", "en": "I would choose the hiking club." },
+            { "x": "La cotisation n'est pas chère, et j'aime marcher le dimanche en prenant mon temps.", "en": "The fee isn't expensive, and I like walking on Sundays, taking my time." },
+            { "x": "Le club de cyclisme, c'est trop rapide pour moi !", "en": "The cycling club is too fast for me!" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-16-w1",
+      "title": "Summary and opinion",
+      "prompt": "Summarise the article « Courir pour une cause » (text 2) in about 100 words, in the third person and in your own words. Then give your opinion in a second paragraph: would you run for a cause? 180 to 220 words in all.",
+      "minWords": 180,
+      "maxWords": 240,
+      "plan": ["Summary, first sentence: what the article is about (l'article parle de).", "The main ideas, one sentence each: why these runs are growing, how runners find sponsors, what the pupils say.", "Join them: d'abord, ensuite, de plus, enfin. Report: l'auteur explique que, selon ...", "Second paragraph: your opinion (personnellement, je pense que).", "One example from your life, and a last sentence.", "Reread: no copied sentence, the gérondif right, agreement."],
+      "checks": [
+        { "label": "At least 180 words", "type": "minWords", "n": 180 },
+        { "label": "A summary phrase: l'article parle de, il s'agit de", "type": "regex", "pattern": "parle de|parle d['’]|parle du|parle des|il s['’]agit", "flags": "i" },
+        { "label": "Report the author: explique que, montre que, selon", "type": "regex", "pattern": "explique|montre|souligne|selon|d['’]apr[èe]s", "flags": "i" },
+        { "label": "Your opinion: personnellement, je pense", "type": "regex", "pattern": "personnellement|je pense|je trouve|[àa] mon avis|je crois", "flags": "i" },
+        { "label": "A gérondif: en courant", "type": "regex", "pattern": "(?<!\\p{L})en\\s+(?:(?:me|te|se|nous|vous)\\s+|(?:m|t|s)['’])?\\p{L}+ant(?!\\p{L})", "flags": "iu" }
+      ],
+      "model": "L'article parle des courses solidaires, qui sont de plus en plus nombreuses en France. Le principe est simple : chaque coureur trouve des parrains, qui donnent de l'argent pour chaque kilomètre. D'abord, l'auteur explique que n'importe qui peut participer. Ensuite, il souligne que les gens aiment aider les autres en faisant du sport, et que les réseaux sociaux les aident à trouver des parrains. Enfin, l'article présente une professeure de Dole et deux de ses élèves. Selon eux, on court plus loin en courant ensemble, et on apprend à finir ce qu'on a commencé. Personnellement, je pense que ces courses sont une très bonne idée. Je ne suis pas une grande sportive, mais l'année dernière, j'ai marché dix kilomètres pour une association qui aide les enfants malades. Mes collègues m'ont parrainée, et chacun a donné un peu. En marchant avec cinq cents autres personnes, je me suis sentie utile, et j'ai oublié la pluie. Je crois aussi que ces courses changent les gens : on commence pour une cause, et on continue pour soi. Mais il faut que l'argent aille vraiment à la cause : avant de courir, il vaut mieux bien connaître l'association. Je recommencerai l'année prochaine, et cette fois, je courrai !"
+    },
+    {
+      "id": "b1-16-w2",
+      "title": "I've joined a club",
+      "prompt": "Write an email to a French friend (tu): you've joined a club. Say which one, how you chose it, what you do while you train, what you've learnt by doing it, and invite your friend to come and try. 160 to 200 words.",
+      "minWords": 160,
+      "maxWords": 220,
+      "plan": ["A greeting, and the news: which club, since when.", "How you chose it: the fee, the times, the level.", "What you do while you train: en courant, en nageant.", "What you've learnt by doing it.", "An invitation: when and where.", "A friendly close."],
+      "checks": [
+        { "label": "At least 160 words", "type": "minWords", "n": 160 },
+        { "label": "A greeting", "type": "regex", "pattern": "(?<!\\p{L})(?:salut|cher|ch[èe]re|coucou|bonjour)(?!\\p{L})", "flags": "iu" },
+        { "label": "A gérondif: en courant, en nageant", "type": "regex", "pattern": "(?<!\\p{L})en\\s+(?:(?:me|te|se|nous|vous)\\s+|(?:m|t|s)['’])?\\p{L}+ant(?!\\p{L})", "flags": "iu" },
+        { "label": "An invitation", "type": "regex", "pattern": "viens|venir|essayer|essaie|essaye|ça te dit|ça te dirait|tu veux", "flags": "i" },
+        { "label": "A friendly close", "type": "regex", "pattern": "bises|t['’]embrasse|[àa] bient[ôo]t|amicalement|amiti[ée]s", "flags": "i" }
+      ],
+      "model": "Salut Paul ! Grande nouvelle : depuis janvier, je fais partie d'un club d'aviron ! Tu sais que je cherchais un sport depuis longtemps. J'ai regardé plusieurs clubs sur internet. Le club de course à pied était moins cher, mais les entraînements commençaient à sept heures du matin, et ce n'est pas pour moi. Le club d'aviron s'entraîne le samedi matin et le mercredi soir, et il accepte les débutants. La cotisation coûte cent cinquante euros par an, mais les bateaux sont fournis. Nous ramons à quatre, sur la rivière, et en ramant, on ne pense à rien d'autre. On longe la rive jusqu'à l'écluse, puis on revient en passant sous les ponts de la vieille ville. J'ai appris beaucoup de choses en faisant ce sport. D'abord, j'ai appris à écouter les autres : si chacun rame à son rythme, le bateau tourne en rond ! Ensuite, j'ai compris que je pouvais me lever tôt le samedi. Tu veux essayer ? Le club organise une matinée pour les débutants le 12 avril. Viens avec moi, et on prendra un café après ! Grosses bises, Julie"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "How did he find the flat?", "x": "Il a trouvé cet appartement en lisant les petites annonces.", "options": ["By reading the small ads", "While he was reading a novel", "Before reading the ads"], "answer": 0, "why": "En lisant = by reading.", "lesson": "b1-16-l1" },
+    { "kind": "choose", "q": "Which is right?", "options": ["en fesant", "en faisant", "en faissant"], "answer": 1, "why": "Faire: en faisant.", "lesson": "b1-16-l1" },
+    { "kind": "choose", "q": "The phone rang as she went in. Which is right?", "options": ["En entrant, le téléphone a sonné.", "Quand elle est entrée, le téléphone a sonné.", "En étant entrée, le téléphone a sonné."], "answer": 1, "why": "Two subjects: quand.", "lesson": "b1-16-l1" },
+    { "kind": "gap", "q": "Elle s'est fait mal au dos ___ son vélo. (porter)", "x": "en portant", "en": "She hurt her back carrying her bike.", "why": "Nous portons: en portant.", "lesson": "b1-16-l1" },
+    { "kind": "gap", "q": "Il est parti sans rien dire, tout ___ que nous l'attendions. (savoir)", "x": "en sachant", "en": "He left without a word, although he knew we were waiting for him.", "why": "Savoir: en sachant.", "lesson": "b1-16-l1" },
+    { "kind": "type", "en": "She sings while she cooks.", "x": "Elle chante en cuisinant.", "alts": ["Elle chante en faisant la cuisine."], "why": "While: en + -ant.", "lesson": "b1-16-l1" },
+    { "kind": "type", "en": "By training every day, he got better.", "x": "En s'entraînant tous les jours, il a fait des progrès.", "alts": ["En s'entraînant tous les jours, il s'est amélioré.", "En s'entraînant chaque jour, il a fait des progrès.", "En s'entraînant tous les jours, il est devenu meilleur."], "why": "By: en s'entraînant, with the pronoun.", "lesson": "b1-16-l1" },
+    { "kind": "fix", "bad": "Je suis lisant le journal.", "x": "Je lis le journal.", "alts": ["Je suis en train de lire le journal."], "en": "I'm reading the paper.", "why": "I am reading = je lis.", "lesson": "b1-16-l1" },
+    { "kind": "choose", "q": "Who is the notice for?", "x": "Les clients ayant une carte du club ont droit à une réduction.", "options": ["Customers who want a card", "Customers who have a club card", "Customers who lost their card"], "answer": 1, "why": "Ayant = qui ont.", "lesson": "b1-16-l2" },
+    { "kind": "choose", "q": "Where did they go?", "x": "Ils ont pris un raccourci à travers champs.", "options": ["Around the fields", "Away from the fields", "Across the fields"], "answer": 2, "why": "À travers = across, through.", "lesson": "b1-16-l2" },
+    { "kind": "gap", "q": "Le bus 5 passe ___ le centre-ville.", "x": "par", "en": "The number 5 bus goes via the town centre.", "why": "Passer par.", "lesson": "b1-16-l2" },
+    { "kind": "gap", "q": "Elle se promène deux fois ___ jour avec son chien.", "x": "par", "en": "She goes for a walk twice a day with her dog.", "why": "Par jour = a day.", "lesson": "b1-16-l2" },
+    { "kind": "type", "en": "We went along the river on foot.", "x": "Nous avons longé la rivière à pied.", "alts": ["On a longé la rivière à pied.", "Nous sommes allés à pied le long de la rivière.", "Nous avons marché le long de la rivière."], "why": "Longer = to go along; à pied.", "lesson": "b1-16-l2" },
+    { "kind": "type", "en": "She crossed the street without looking.", "x": "Elle a traversé la rue sans regarder.", "why": "Traverser la rue.", "lesson": "b1-16-l2" },
+    { "kind": "fix", "bad": "Je me suis inscrit pour un cours de natation.", "x": "Je me suis inscrit à un cours de natation.", "alts": ["Je me suis inscrite à un cours de natation."], "en": "I've signed up for a swimming class.", "why": "S'inscrire à.", "lesson": "b1-16-l2" },
+    { "kind": "choose", "q": "Which sentence is right?", "options": ["Le roman s'agit d'une famille.", "Le roman parle d'une famille.", "Le roman il s'agit d'une famille."], "answer": 1, "why": "With a noun subject: parle de.", "lesson": "b1-16-l3" },
+    { "kind": "choose", "q": "What does the documentary do?", "x": "Le documentaire aborde la question de l'eau.", "options": ["It deals with the question of water.", "It answers every question about water.", "It is filmed under water."], "answer": 0, "why": "Aborder = to deal with.", "lesson": "b1-16-l3" },
+    { "kind": "gap", "q": "Dans ce livre, il ___ d'un voyage en Afrique.", "x": "s'agit", "en": "This book is about a journey in Africa.", "why": "Il s'agit de = it is about.", "lesson": "b1-16-l3" },
+    { "kind": "gap", "q": "Pour ___, l'auteur pense que le sport est utile. (to sum up)", "x": "résumer", "en": "To sum up, the author thinks sport is useful.", "why": "Pour résumer.", "lesson": "b1-16-l3" },
+    { "kind": "type", "en": "According to the article, most people run alone.", "x": "D'après l'article, la plupart des gens courent seuls.", "alts": ["Selon l'article, la plupart des gens courent seuls."], "why": "D'après or selon; la plupart des gens + plural verb.", "lesson": "b1-16-l3" },
+    { "kind": "type", "en": "The author shows that the town has changed.", "x": "L'auteur montre que la ville a changé.", "why": "L'auteur montre que.", "lesson": "b1-16-l3" },
+    { "kind": "fix", "bad": "L'article s'agit des clubs de sport.", "x": "L'article parle des clubs de sport.", "alts": ["Dans cet article, il s'agit des clubs de sport.", "Dans l'article, il s'agit des clubs de sport."], "en": "The article is about sports clubs.", "why": "Il s'agit de takes only il.", "lesson": "b1-16-l3" }
+  ]
+}

@@ -1,0 +1,880 @@
+{
+ "id": "b1-18",
+ "band": "B1",
+ "n": 18,
+ "title": "B1 checkpoint: the open day",
+ "goal": "Bring the band together: the passive, zou, verb groups, er and joining words in longer texts, and a practice paper in the shape of the Staatsexamen I.",
+ "canDo": [
+  "Use the passive, zou and groups of two and three verbs correctly in a longer text",
+  "Use er and the joining words in long sentences",
+  "Do the four parts of a practice paper in the shape of the Staatsexamen I",
+  "Tell the story of a year in the past, with what had happened before and what would come"
+ ],
+ "paper": {
+  "title": "The B1 practice paper",
+  "note": "These steps look back over B1. They are shaped like the Staatsexamen NT2, programme I: reading, listening, writing and speaking, each passed on its own. All the texts are our own. The real exam is on a computer and timed, and the desk has no timers, so do the official practice exams too before the day. Speaking and free writing need a person to listen or read: a teacher, a language buddy or a taalcafé at the library.",
+  "parts": [
+   ["Reading", "four texts with questions", "texts", "b1-18-t1"],
+   ["Reading", "a report in the local paper", "texts", "b1-18-t2"],
+   ["Reading", "eight notices: the fourth exercise of the lesson", "lesson", "b1-18-l3"],
+   ["Listening", "five fragments, each heard once", "hear", "b1-18-h1"],
+   ["Writing", "eight sentences to finish: Finish the sentence in the lesson", "lesson", "b1-18-l2"],
+   ["Writing", "a short message", "write", "b1-18-w1"],
+   ["Writing", "a short text", "write", "b1-18-w2"],
+   ["Speaking", "four short and four middle questions", "talk", "b1-18-k1"],
+   ["Speaking", "eight situations, one answer each", "scene", "b1-18-sc1"]
+  ]
+ },
+ "lessons": [
+  {
+   "id": "b1-18-l1",
+   "title": "The passive, zou and verb groups, all together",
+   "canDo": "Use the passive, zou and groups of two and three verbs in long sentences.",
+   "intro": "No new grammar: the verb forms of the band in long sentences, as the exam marks them, with words for an open day.",
+   "words": [
+    {"x": "de open dag", "en": "open day"},
+    {"x": "de opkomst", "en": "turnout"},
+    {"x": "het lint", "en": "ribbon"},
+    {"x": "doorknippen (knipte door, doorgeknipt)", "en": "to cut (through)"},
+    {"x": "de schaar (scharen)", "en": "scissors"},
+    {"x": "onthullen", "en": "to unveil, to reveal"},
+    {"x": "het uithangbord", "en": "shop sign"},
+    {"x": "de vlag", "en": "flag"},
+    {"x": "de kraam (kramen)", "en": "stall"},
+    {"x": "de proeverij", "en": "tasting"},
+    {"x": "het welkomstwoord", "en": "word of welcome"},
+    {"x": "de muzikant (muzikanten)", "en": "musician"},
+    {"x": "het concert (concerten)", "en": "concert"},
+    {"x": "de cello (cello's)", "en": "cello"},
+    {"x": "de viool (violen)", "en": "violin"},
+    {"x": "de strijkstok", "en": "bow (for strings)"},
+    {"x": "zomers", "en": "summery"},
+    {"x": "de gastenlijst", "en": "guest list"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "The passive"},
+    {"t": "table", "head": ["Tense", "Dutch", "English"], "rows": [
+     ["Present", "De werkplaats wordt geopend.", "The workshop is being opened."],
+     ["Past", "Het lint werd doorgeknipt.", "The ribbon was cut."],
+     ["Perfect", "De vergunning is verleend.", "The permit has been granted."],
+     ["Past perfect", "De stoelen waren al buiten gezet.", "The chairs had already been put outside."],
+     ["With a modal", "Er moet nog veel worden opgeruimd.", "A lot still has to be tidied up."],
+     ["No subject", "Er wordt gedanst.", "There's dancing."]
+    ], "targetCols": [1]},
+    {"t": "p", "html": "The perfect and the past perfect passive have no <i>geworden</i>: <i>is verleend</i>, <i>was verleend</i>."},
+    {"t": "h", "text": "Zou"},
+    {"t": "table", "head": ["Use", "Dutch", "English"], "rows": [
+     ["Not real", "Als ik geen werkplaats had, zou ik dit missen.", "If I didn't have a workshop, I'd miss this."],
+     ["Advice", "Ik zou het doen.", "I'd do it."],
+     ["A reported future", "Ze zei dat ze zou komen.", "She said she would come."],
+     ["Polite", "Zou u even willen wachten?", "Would you mind waiting a moment?"]
+    ], "targetCols": [1]},
+    {"t": "p", "html": "After <i>als</i>, the simple past: <i>Als ik tijd had, zou ik komen.</i> In speech you also hear <i>Als ik tijd zou hebben</i>; write the first."},
+    {"t": "h", "text": "Three verbs at the end"},
+    {"t": "p", "html": "In a subclause the finite verb comes first, then the infinitives. With a modal, <i>laten, zien, horen</i> or <i>blijven</i>, the perfect uses the infinitive, not the participle."},
+    {"t": "ex", "items": [
+     {"x": "dat we het nooit hadden kunnen doen zonder jullie", "en": "that we could never have done it without you"},
+     {"x": "dat Erik heeft willen spelen", "en": "that Erik wanted to play"},
+     {"x": "dat ik de lessenaar heb laten maken", "en": "that I had the music stand mended"},
+     {"x": "dat Lida de hele dag is blijven helpen", "en": "that Lida stayed to help all day"},
+     {"x": "Ik heb hem nog nooit zo horen spelen.", "en": "I've never heard him play like that."}
+    ]},
+    {"t": "h", "text": "What came before"},
+    {"t": "p", "html": "The past perfect for what had already happened: <i>Toen de gasten kwamen, hadden we alles al klaargezet.</i> (When the guests came, we had already got everything ready.)"},
+    {"t": "h", "text": "Words for an open day"},
+    {"t": "ex", "items": [
+     {"x": "Er was een grote opkomst.", "en": "There was a big turnout."},
+     {"x": "Willemien knipte het lint door met een oude schaar.", "en": "Willemien cut the ribbon with an old pair of scissors."},
+     {"x": "Om elf uur werd het nieuwe uithangbord onthuld.", "en": "At eleven the new shop sign was unveiled."},
+     {"x": "Bij de kraam van Ruben was een proeverij van kaas.", "en": "At Ruben's stall there was a cheese tasting."},
+     {"x": "Joost hield een kort welkomstwoord.", "en": "Joost gave a short word of welcome."},
+     {"x": "Een muzikant speelde cello bij de open deur.", "en": "A musician played the cello by the open door."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>dat we het niet hadden gekund doen</i> is wrong: <i>dat we het niet hadden kunnen doen.</i><br><i>De vergunning is verleend geworden</i> is wrong: <i>De vergunning is verleend.</i>"}
+   ],
+   "rules": [
+    "Passive: wordt or werd + participle; is or was + participle, without geworden",
+    "zou + infinitive: not real, advice, a reported future, politeness",
+    "Als + simple past, then zou: Als ik tijd had, zou ik komen",
+    "Three verbs at the end: hadden kunnen doen, heeft willen spelen, heb laten maken",
+    "Past perfect for what came before: hadden ... al klaargezet"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "What happened at eleven?", "x": "Om elf uur werd het lint doorgeknipt.", "options": ["The ribbon was hung up.", "The ribbon was bought.", "The ribbon was cut."], "answer": 2, "why": "Werd doorgeknipt = was cut."},
+     {"q": "\"The permit has been granted\": which one?", "options": ["De vergunning is verleend geworden.", "De vergunning is verleend.", "De vergunning heeft verleend."], "answer": 1, "why": "The perfect passive: is + participle, no geworden."},
+     {"q": "Is she coming?", "x": "Als ik tijd had, zou ik komen.", "options": ["Yes, certainly.", "Probably not: she has no time.", "Yes, if it doesn't rain."], "answer": 1, "why": "Als ik tijd had = if I had time: she hasn't."},
+     {"q": "What did Ruben say?", "x": "Ruben zei dat hij een kraam met kaas zou meenemen.", "options": ["He had sold all his cheese.", "He didn't like cheese.", "He would bring a cheese stall."], "answer": 2, "why": "Zou meenemen = would bring."},
+     {"q": "\"that we could never have done it\": which one?", "options": ["dat we het nooit hadden gekund doen", "dat we het nooit hadden kunnen doen", "dat we het nooit kunnen hadden doen"], "answer": 1, "why": "A modal in the perfect: the infinitive, kunnen."},
+     {"q": "What had they done before the guests came?", "x": "Toen de gasten kwamen, hadden we alles al klaargezet.", "options": ["They had gone home.", "They had eaten.", "They had got everything ready."], "answer": 2, "why": "Hadden klaargezet = had got ready."},
+     {"q": "Who mended the music stand?", "x": "Erik heeft de lessenaar laten maken.", "options": ["someone else, for Erik", "Erik himself", "nobody knows"], "answer": 0, "why": "Laten maken = to have something made."},
+     {"q": "You want to ask a guest politely to wait a moment. What do you say?", "options": ["Wacht even!", "Zou u even willen wachten?", "U zou wachten."], "answer": 1, "why": "Zou u ... willen? = would you mind ...?"}
+    ]},
+    {"kind": "gap", "title": "Verb forms", "help": "Put the verb in brackets in the right form.", "items": [
+     {"q": "De werkplaats ___ zaterdag om elf uur geopend. (worden)", "x": "wordt", "en": "The workshop is being opened on Saturday at eleven.", "why": "The passive in the present: wordt."},
+     {"q": "Gisteren ___ het nieuwe uithangbord onthuld. (worden)", "x": "werd", "en": "Yesterday the new shop sign was unveiled.", "why": "The passive in the past: werd."},
+     {"q": "De vergunning is in mei ___. (verlenen)", "x": "verleend", "en": "The permit was granted in May.", "why": "Verlenen: no ge- after ver-."},
+     {"q": "Er moet nog veel worden ___. (opruimen)", "x": "opgeruimd", "en": "A lot still has to be tidied up.", "why": "A separable verb: ge- in the middle."},
+     {"q": "Als ik meer ruimte ___, zou ik een grotere werkbank kopen. (hebben)", "x": "had", "en": "If I had more space, I'd buy a bigger workbench.", "why": "After als, for what isn't real: the simple past."},
+     {"q": "Erik zei dat hij om vier uur ___ spelen. (zullen)", "x": "zou", "en": "Erik said that he would play at four.", "why": "A reported future: zou."},
+     {"q": "Gisteren hebben we tot laat ___ werken. (moeten)", "x": "moeten", "en": "Yesterday we had to work until late.", "why": "A modal in the perfect: the infinitive."},
+     {"q": "Ik heb hem nog nooit zo mooi ___ spelen. (horen)", "x": "horen", "en": "I've never heard him play so beautifully.", "why": "Horen + infinitive in the perfect: heb ... horen spelen."},
+     {"q": "Lida is de hele dag ___ helpen. (blijven)", "x": "blijven", "en": "Lida stayed to help all day.", "why": "Blijven + infinitive in the perfect: is blijven helpen."},
+     {"q": "Toen de gasten kwamen, ___ we de koffie al gezet. (hebben)", "x": "hadden", "en": "When the guests came, we had already made the coffee.", "why": "What came before: the past perfect."}
+    ]},
+    {"kind": "fix", "title": "Find the mistake", "help": "Each sentence has one mistake. Put it right.", "items": [
+     {"bad": "De vergunning is gisteren verleend geworden.", "x": "De vergunning is gisteren verleend.", "alts": ["De vergunning werd gisteren verleend."], "en": "The permit was granted yesterday.", "why": "The perfect passive has no geworden."},
+     {"bad": "Ik weet dat we het zonder jullie niet hadden gekund doen.", "x": "Ik weet dat we het zonder jullie niet hadden kunnen doen.", "en": "I know that we couldn't have done it without you.", "why": "A modal in the perfect: kunnen."},
+     {"bad": "Erik heeft de lessenaar laten gemaakt.", "x": "Erik heeft de lessenaar laten maken.", "en": "Erik had the music stand mended.", "why": "After laten: the infinitive."},
+     {"bad": "Als ik geld had, ik zou een eigen werkplaats kopen.", "x": "Als ik geld had, zou ik een eigen werkplaats kopen.", "en": "If I had money, I'd buy a workshop of my own.", "why": "A subclause first, then the verb."},
+     {"bad": "Mila zei dat ze om negen uur zal komen, maar ze kwam pas om tien uur.", "x": "Mila zei dat ze om negen uur zou komen, maar ze kwam pas om tien uur.", "en": "Mila said she would come at nine, but she didn't come until ten.", "why": "A reported future after zei: zou."},
+     {"bad": "Het lint wordt gisteren doorgeknipt.", "x": "Het lint werd gisteren doorgeknipt.", "alts": ["Het lint is gisteren doorgeknipt."], "en": "The ribbon was cut yesterday.", "why": "Gisteren: the past, werd."},
+     {"bad": "Nadat we alles hadden opgeruimd, we gingen naar huis.", "x": "Nadat we alles hadden opgeruimd, gingen we naar huis.", "en": "After we had tidied everything up, we went home.", "why": "A subclause first, then the verb."},
+     {"bad": "We hebben de hele dag moeten gewerkt.", "x": "We hebben de hele dag moeten werken.", "alts": ["Wij hebben de hele dag moeten werken."], "en": "We had to work all day.", "why": "After a modal: the infinitive."},
+     {"bad": "Zou u even wil wachten?", "x": "Zou u even willen wachten?", "en": "Would you mind waiting a moment?", "why": "After zou: the infinitive, willen."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "The workshop is opened at eleven.", "x": "De werkplaats wordt om elf uur geopend.", "alts": ["Om elf uur wordt de werkplaats geopend.", "De werkplaats gaat om elf uur open.", "Om elf uur gaat de werkplaats open."], "why": "The passive: wordt + participle."},
+     {"en": "The ribbon was cut by Willemien.", "x": "Het lint werd door Willemien doorgeknipt.", "alts": ["Het lint is door Willemien doorgeknipt.", "Het lint werd doorgeknipt door Willemien.", "Het lint is doorgeknipt door Willemien."], "why": "Door for the person who does it."},
+     {"en": "If I lived by the sea, I'd swim every day.", "x": "Als ik aan zee woonde, zou ik elke dag zwemmen.", "alts": ["Als ik aan de zee woonde, zou ik elke dag zwemmen.", "Als ik bij de zee woonde, zou ik elke dag zwemmen.", "Ik zou elke dag zwemmen als ik aan zee woonde.", "Ik zou elke dag zwemmen als ik aan de zee woonde.", "Als ik aan zee woonde, zou ik iedere dag zwemmen.", "Als ik aan zee zou wonen, zou ik elke dag zwemmen."], "why": "Als + simple past, then zou."},
+     {"en": "She said she would come at ten.", "x": "Ze zei dat ze om tien uur zou komen.", "alts": ["Zij zei dat ze om tien uur zou komen.", "Ze zei dat ze om tien uur kwam.", "Ze zei dat zij om tien uur zou komen."], "why": "A reported future: zou."},
+     {"en": "I've never heard him sing.", "x": "Ik heb hem nog nooit horen zingen.", "alts": ["Ik heb hem nooit horen zingen."], "why": "Horen + infinitive in the perfect."},
+     {"en": "I'd do it. (advice)", "x": "Ik zou het doen.", "alts": ["Ik zou het wel doen.", "Als ik jou was, zou ik het doen.", "Ik zou het gewoon doen."], "why": "Advice: zou + infinitive."},
+     {"en": "We had already put the chairs outside.", "x": "We hadden de stoelen al buiten gezet.", "alts": ["Wij hadden de stoelen al buiten gezet.", "We hadden de stoelen al buitengezet.", "We hadden de stoelen al naar buiten gezet.", "We hadden de stoelen al buiten neergezet."], "why": "What came before: the past perfect."},
+     {"en": "A lot still has to be tidied up.", "x": "Er moet nog veel worden opgeruimd.", "alts": ["Er moet nog veel opgeruimd worden."], "why": "The passive with a modal, with er."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about an event you went to: what was done there, and what you would do differently if you organised it.", "checks": [
+      {"label": "The passive: werd, werden, wordt", "type": "regex", "pattern": "\\b(werd|werden|wordt|worden)\\b"},
+      {"label": "zou: what you would do", "type": "regex", "pattern": "\\b(zou|zouden)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Vorige maand werd in ons dorp een markt georganiseerd. Er werden oude spullen verkocht, en er werd muziek gemaakt op het plein. Het was gezellig, maar er waren te weinig stoelen. Als ik de markt organiseerde, zou ik meer bankjes neerzetten."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-18-l2",
+   "title": "Er and joining words in long sentences; Finish the sentence",
+   "canDo": "Use er and the joining words in long sentences, and do the sentence task of the exam.",
+   "intro": "No new grammar: er and the joining words in long sentences, and the sentence task of the exam. Then words for staying with someone and coming back.",
+   "words": [
+    {"x": "logeren", "en": "to stay (as a guest)"},
+    {"x": "de logeerkamer", "en": "spare room"},
+    {"x": "de logé (logés)", "en": "guest (who stays the night)"},
+    {"x": "afwisselen (wisselde af, afgewisseld)", "en": "to alternate"},
+    {"x": "de afwisseling", "en": "variety, change"},
+    {"x": "voorgoed", "en": "for good"},
+    {"x": "permanent", "en": "permanent"},
+    {"x": "zich vestigen", "en": "to settle"},
+    {"x": "terugkeren (keerde terug, is teruggekeerd)", "en": "to return"},
+    {"x": "het heimwee", "en": "homesickness"},
+    {"x": "vertrouwd", "en": "familiar"},
+    {"x": "het gemis", "en": "loss, absence, missing someone"},
+    {"x": "het weerzien", "en": "reunion"},
+    {"x": "de overtocht", "en": "crossing"},
+    {"x": "het vakantiehuisje", "en": "holiday cottage"},
+    {"x": "toekomstig", "en": "future"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Er in all its uses"},
+    {"t": "table", "head": ["Use", "Dutch", "English"], "rows": [
+     ["A new subject", "Er waren meer dan honderd gasten.", "There were more than a hundred guests."],
+     ["With a number", "Er werden er drie verkocht.", "Three (of them) were sold."],
+     ["With a preposition", "We hadden er niet op gerekend.", "We hadn't counted on it."],
+     ["Pointing to a clause", "Ik verheug me erop dat Lida terugkomt.", "I'm looking forward to Lida coming back."],
+     ["A passive without a subject", "Er wordt gedanst.", "There's dancing."],
+     ["A place", "Ik woon er al vijftig jaar.", "I've lived there for fifty years."]
+    ], "targetCols": [1]},
+    {"t": "p", "html": "One <i>er</i> can do two of these at once: <i>Er wordt veel over gepraat</i> (people talk about it a lot). With a number on its own you need a second <i>er</i>: <i>Er werden er drie verkocht.</i>"},
+    {"t": "h", "text": "Joining words"},
+    {"t": "list", "items": [
+     "The verbs go last after <i>omdat, hoewel, zodat, doordat, terwijl, nadat, voordat, toen, als, of, dat</i>, and after <i>die, dat, wat, waar, waardoor</i>.",
+     "The verb comes next after <i>daarom, daardoor, toch, bovendien, daarnaast, ten slotte</i>.",
+     "No change after <i>en, maar, want, of</i>. After <i>dus</i> both orders are right."
+    ]},
+    {"t": "h", "text": "The sentence task"},
+    {"t": "p", "html": "In the exam you finish a sentence with the words in brackets: every verb in its place and in the right form, in the tense the sentence needs."},
+    {"t": "ex", "items": [
+     {"x": "Lida blijft de zomer in Deventer, omdat ze bij haar zus wil zijn.", "en": "Lida is staying in Deventer for the summer because she wants to be with her sister."},
+     {"x": "Hoewel het de hele ochtend regende, kwamen er veel mensen.", "en": "Although it rained all morning, a lot of people came."},
+     {"x": "Nadat Erik had gespeeld, bleef het even stil.", "en": "After Erik had played, it was quiet for a moment."}
+    ]},
+    {"t": "list", "items": [
+     "Check the tense: a story in the past keeps the past in the clause.",
+     "A clause first, then the verb: <i>Hoewel het regende, kwamen er ...</i>",
+     "A number on its own needs <i>er</i>: <i>Ik heb er twee.</i>"
+    ]},
+    {"t": "h", "text": "Staying and coming back"},
+    {"t": "ex", "items": [
+     {"x": "Lida komt elke zomer logeren.", "en": "Lida comes to stay every summer."},
+     {"x": "Ze slaapt in de logeerkamer.", "en": "She sleeps in the spare room."},
+     {"x": "Ze wisselt de zomers in Deventer af met de winters op het eiland.", "en": "She alternates summers in Deventer with winters on the island."},
+     {"x": "Soms heeft ze heimwee naar het eiland.", "en": "Sometimes she's homesick for the island."},
+     {"x": "De overtocht naar het eiland gaat met de boot.", "en": "The crossing to the island is by boat."},
+     {"x": "Het weerzien was mooi.", "en": "The reunion was lovely."}
+    ]},
+    {"t": "list", "items": [
+     "<i>heimwee hebben naar</i>: to be homesick for",
+     "<i>komen logeren</i>: to come to stay",
+     "<i>voor de zomer</i>: for the summer",
+     "<i>zich thuis voelen</i>: to feel at home"
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Er werden drie verkocht</i> is wrong: <i>Er werden er drie verkocht.</i><br><i>heimwee voor het eiland</i> is wrong: <i>heimwee naar het eiland.</i>"}
+   ],
+   "rules": [
+    "er with a new subject, with a number (er ... er drie), with a preposition, in a passive without subject",
+    "Verbs last after omdat, hoewel, zodat, nadat, toen, als, dat and the relatives",
+    "Verb next after daarom, toch, bovendien, daarnaast, and after a clause that comes first",
+    "heimwee hebben naar = to be homesick for"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "How many were sold?", "x": "Er werden er drie verkocht.", "options": ["two", "three", "all of them"], "answer": 1, "why": "Er werden er drie verkocht = three were sold."},
+     {"q": "\"Although it rained, a lot of people came\": which one?", "options": ["Hoewel het regende, er kwamen veel mensen.", "Hoewel het regende, kwamen er veel mensen.", "Hoewel regende het, kwamen er veel mensen."], "answer": 1, "why": "Verb last after hoewel, then the verb of the main clause."},
+     {"q": "What is Lida looking forward to?", "x": "Lida verheugt zich erop dat ze elke zomer terugkomt.", "options": ["coming back every summer", "going home to the island", "the open day"], "answer": 0, "why": "Erop points to the dat clause."},
+     {"q": "Where does Lida sleep?", "x": "Als Lida komt logeren, slaapt ze in de logeerkamer.", "options": ["in the attic", "in a hotel", "in the spare room"], "answer": 2, "why": "De logeerkamer = spare room."},
+     {"q": "What does she miss?", "x": "Soms heeft ze heimwee naar het eiland.", "options": ["the island", "her sister", "the workshop"], "answer": 0, "why": "Heimwee naar = homesick for."},
+     {"q": "\"I'm homesick for the island\": which one?", "options": ["Ik heb heimwee voor het eiland.", "Ik heb heimwee naar het eiland.", "Ik ben heimwee naar het eiland."], "answer": 1, "why": "Heimwee hebben naar."},
+     {"q": "Where does her brother live now?", "x": "Mijn broer heeft zich voorgoed in Canada gevestigd.", "options": ["in Canada, for good", "in Canada, for a year", "back at home"], "answer": 0, "why": "Voorgoed = for good."},
+     {"q": "Where does she spend the summers?", "x": "Ze wisselt de zomers in Deventer af met de winters op het eiland.", "options": ["on the island", "somewhere different each year", "in Deventer"], "answer": 2, "why": "De zomers in Deventer."}
+    ]},
+    {"kind": "gap", "title": "Finish the sentence", "help": "Practice paper, writing. Write the rest of the sentence with the words in brackets, in the right order and form.", "items": [
+     {"q": "Lida blijft de zomer in Deventer, omdat ___. (ze, willen, bij haar zus, zijn)", "x": "ze bij haar zus wil zijn", "alts": ["ze bij haar zus zijn wil"], "en": "Lida is staying in Deventer for the summer because she wants to be with her sister.", "why": "Verb last after omdat, the modal first."},
+     {"q": "Hoewel ___, kwamen er veel mensen naar de markt. (het, de hele ochtend, regenen)", "x": "het de hele ochtend regende", "en": "Although it rained all morning, a lot of people came to the market.", "why": "Verb last after hoewel, in the past."},
+     {"q": "Erik speelde voor de hele steeg, nadat ___. (hij, twee jaar, voor niemand, spelen)", "x": "hij twee jaar voor niemand had gespeeld", "alts": ["hij twee jaar voor niemand gespeeld had"], "en": "Erik played for the whole lane, after he had played for nobody for two years.", "why": "What came before: the past perfect, verbs last."},
+     {"q": "De werkplaats kon blijven, doordat ___. (de gemeente, de vergunning, verlenen)", "x": "de gemeente de vergunning had verleend", "alts": ["de gemeente de vergunning verleend had", "de gemeente de vergunning verleende"], "en": "The workshop could stay because the gemeente had granted the permit.", "why": "Verbs last after doordat."},
+     {"q": "Ik weet niet of ___. (Kees, de brief, al, openmaken)", "x": "Kees de brief al heeft opengemaakt", "alts": ["Kees de brief al opengemaakt heeft"], "en": "I don't know if Kees has opened the letter yet.", "why": "Verbs last after of; the separable verb stays whole."},
+     {"q": "Mila legde alles op tafel, zodat ___. (de bezoekers, alles, goed, kunnen, zien)", "x": "de bezoekers alles goed konden zien", "alts": ["de bezoekers alles goed zien konden"], "en": "Mila laid everything out on the table so that the visitors could see it all properly.", "why": "Verbs last after zodat, in the past."},
+     {"q": "Als ___, zou ik elke maand een Nederlands boek lezen. (ik, meer tijd, hebben)", "x": "ik meer tijd had", "en": "If I had more time, I'd read a Dutch book every month.", "why": "Als + simple past for what isn't real."},
+     {"q": "Op de inspraakavond zei Willemien dat ___. (ze, in haar huis, blijven)", "x": "ze in haar huis bleef", "alts": ["ze in haar huis zou blijven"], "en": "At the consultation evening Willemien said that she was staying in her house.", "why": "Reported speech after zei: the past."}
+    ]},
+    {"kind": "gap", "title": "Back again", "help": "Fill in the missing word.", "items": [
+     {"q": "Stoelen? Lotte heeft ___ twintig verkocht.", "x": "er", "en": "Chairs? Lotte sold twenty (of them).", "why": "A number on its own takes er."},
+     {"q": "___ was veel te zien in de steeg.", "x": "Er", "en": "There was a lot to see in the lane.", "why": "Er with an indefinite subject."},
+     {"q": "Daar heeft niemand ___ gedacht.", "x": "aan", "en": "Nobody thought of that.", "why": "Denken aan: daar ... aan."},
+     {"q": "Er wordt nog lang ___ gepraat.", "x": "over", "en": "People will talk about it for a long time.", "why": "Praten over: er ... over."},
+     {"q": "Die film ___ ik al gezien. (hebben)", "x": "heb", "en": "I've already seen that film.", "why": "An object first, then the verb, then the subject."},
+     {"q": "Wat hij zei, ___ ik niet. (begrijpen, past)", "x": "begreep", "en": "I didn't understand what he said.", "why": "A clause first, then the verb."},
+     {"q": "Ik heb de app gisteren ___. (updaten)", "x": "geüpdatet", "en": "I updated the app yesterday.", "why": "Updaten: geüpdatet, with a trema."},
+     {"q": "Ik heb het contract per 1 augustus ___. (opzeggen)", "x": "opgezegd", "en": "I've given notice on the contract for 1 August.", "why": "Opzeggen: ge- in the middle, opgezegd."}
+    ]},
+    {"kind": "type", "title": "Type the Dutch", "items": [
+     {"en": "Lida is coming to stay in the summer.", "x": "Lida komt in de zomer logeren.", "alts": ["In de zomer komt Lida logeren.", "Lida komt 's zomers logeren.", "Lida komt deze zomer logeren.", "Deze zomer komt Lida logeren."], "why": "Komen logeren = to come to stay."},
+     {"en": "She sleeps in the spare room.", "x": "Ze slaapt in de logeerkamer.", "alts": ["Zij slaapt in de logeerkamer."], "why": "De logeerkamer."},
+     {"en": "Are you homesick? (to a friend)", "x": "Heb je heimwee?", "alts": ["Heb jij heimwee?"], "why": "Heimwee hebben."},
+     {"en": "He has gone back to Zutphen.", "x": "Hij is naar Zutphen teruggekeerd.", "alts": ["Hij is teruggekeerd naar Zutphen.", "Hij is naar Zutphen teruggegaan.", "Hij is teruggegaan naar Zutphen."], "why": "Terugkeren takes zijn."},
+     {"en": "She has settled in Deventer for good.", "x": "Ze heeft zich voorgoed in Deventer gevestigd.", "alts": ["Zij heeft zich voorgoed in Deventer gevestigd.", "Ze heeft zich in Deventer voorgoed gevestigd."], "why": "Zich vestigen: heeft zich gevestigd."},
+     {"en": "There were three left.", "x": "Er waren er nog drie over.", "alts": ["Er waren er drie over.", "Er bleven er drie over.", "Er bleven er nog drie over."], "why": "A number on its own: a second er."},
+     {"en": "The reunion was lovely.", "x": "Het weerzien was mooi.", "alts": ["Het weerzien was prachtig.", "Het weerzien was heel mooi.", "Het weerzien was fijn.", "Het weerzien was heerlijk."], "why": "Het weerzien."},
+     {"en": "I feel at home here.", "x": "Ik voel me hier thuis.", "alts": ["Ik voel mij hier thuis.", "Hier voel ik me thuis.", "Hier voel ik mij thuis."], "why": "Zich thuis voelen."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about a place you go back to: where it is, when you go, and what you miss when you're not there. Use at least two joining words.", "checks": [
+      {"label": "Joining words: omdat, hoewel, als, terwijl", "type": "regex", "pattern": "\\b(omdat|hoewel|als|terwijl|zodat|doordat|nadat|toen|voordat)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Elke zomer ga ik terug naar het dorp van mijn grootouders aan de kust. Hoewel ik er niet ben geboren, voel ik me er thuis. Als ik in de stad ben, heb ik soms heimwee naar de stilte en de zee. Ik verheug me er nu al op dat ik er in augustus weer ben."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-18-l3",
+   "title": "The Staatsexamen I: how it works",
+   "canDo": "Know what each part of the Staatsexamen NT2 programme I asks, how to work, and the words of the exam.",
+   "intro": "The Staatsexamen NT2, programme I, tests B1 in four parts: reading, listening, writing and speaking. Here is what each part asks, how to work, and the words of the exam. The fourth set is practice paper reading.",
+   "words": [
+    {"x": "het staatsexamen", "en": "state examination"},
+    {"x": "de meerkeuzevraag (meerkeuzevragen)", "en": "multiple-choice question"},
+    {"x": "de opgave", "en": "task, exercise"},
+    {"x": "de beoordeling", "en": "assessment, marking"},
+    {"x": "de beoordelaar", "en": "assessor, marker"},
+    {"x": "voldoende", "en": "sufficient; a pass"},
+    {"x": "onvoldoende", "en": "insufficient; a fail"},
+    {"x": "de score (scores)", "en": "score"},
+    {"x": "het oefenexamen", "en": "practice exam"},
+    {"x": "de koptelefoon", "en": "headphones"},
+    {"x": "het toetsenbord", "en": "keyboard"},
+    {"x": "de leesvaardigheid", "en": "reading skill"},
+    {"x": "de luistervaardigheid", "en": "listening skill"},
+    {"x": "de schrijfvaardigheid", "en": "writing skill"},
+    {"x": "de spreekvaardigheid", "en": "speaking skill"},
+    {"x": "het examenonderdeel", "en": "part of the exam"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "The four parts"},
+    {"t": "table", "head": ["Part", "What you do"], "rows": [
+     ["Lezen (reading)", "several texts about work, study and daily life, with multiple-choice questions"],
+     ["Luisteren (listening)", "fragments of natural speech, some with video, each heard once, with multiple-choice questions"],
+     ["Schrijven (writing)", "finishing sentences, a short message, and short texts such as a note or a letter, typed"],
+     ["Spreken (speaking)", "short answers (one or two sentences) and middle ones (three to five sentences), recorded on the computer"]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "Each part is passed on its own, and the diploma needs all four. The exam is on a computer and timed. For reading and writing one approved paper dictionary is allowed. The rules change from time to time, so check on the official site of the Staatsexamens NT2 before the day."},
+    {"t": "h", "text": "What the markers look at"},
+    {"t": "list", "items": [
+     "<b>Reading and listening</b>: whether you chose the right answer.",
+     "<b>Writing</b>: whether you did everything the task asked, and your grammar: word order, verb forms, <i>er</i> and prepositions. Mistakes with <i>de</i> and <i>het</i> are not counted. In each sentence task, content and grammar score a point each.",
+     "<b>Speaking</b>: whether you answered the question, your words and sentences, your pronunciation, and how easily you speak."
+    ]},
+    {"t": "h", "text": "How to work"},
+    {"t": "list", "items": [
+     "<b>Reading</b>: read the question first, then find the paragraph it's about.",
+     "<b>Listening</b>: read the question and the options before the fragment starts, listen for the key word, choose and go on.",
+     "<b>Writing</b>: answer every point of the task in complete sentences. Then check verb second, verb last, t and d, er and het.",
+     "<b>Speaking</b>: answer the question you're asked, in full sentences, and give a reason with <i>omdat</i> or <i>want</i>. If you make a mistake, keep going."
+    ]},
+    {"t": "h", "text": "Exam words"},
+    {"t": "table", "head": ["Dutch", "English"], "rows": [
+     ["Ik doe in mei staatsexamen.", "I'm taking the state exam in May."],
+     ["Ik heb een voldoende gehaald.", "I got a pass."],
+     ["Ik ben voor alle onderdelen geslaagd.", "I've passed all the parts."],
+     ["Ik ben gezakt voor spreken.", "I failed speaking."],
+     ["Ik heb een oefenexamen gemaakt.", "I've done a practice exam."],
+     ["Hoe wordt dit beoordeeld?", "How is this marked?"]
+    ], "targetCols": [0]},
+    {"t": "ex", "items": [
+     {"x": "Lees eerst de vraag, en daarna de tekst.", "en": "Read the question first, and then the text."},
+     {"x": "Je hoort elk fragment maar één keer.", "en": "You hear each fragment only once."},
+     {"x": "De beoordelaar let op de inhoud en op de grammatica.", "en": "The marker looks at the content and the grammar."},
+     {"x": "Zet de koptelefoon op en test het geluid.", "en": "Put on the headphones and test the sound."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ik heb gepasst</i> is wrong: <i>Ik ben geslaagd</i> or <i>Ik heb een voldoende.</i><br><i>Ik neem het staatsexamen</i> is wrong: <i>Ik doe het staatsexamen.</i>"}
+   ],
+   "rules": [
+    "Four parts: lezen, luisteren, schrijven, spreken; each passed on its own",
+    "Listening: each fragment once. Read the question first",
+    "Speaking: short (one or two sentences) and middle (three to five)",
+    "Ik ben geslaagd. Ik ben gezakt. Ik heb een voldoende gehaald. Ik doe examen"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Read and pick", "items": [
+     {"q": "What did she get for reading?", "x": "Voor lezen heb ik een voldoende gehaald.", "options": ["a pass", "a fail", "no result yet"], "answer": 0, "why": "Een voldoende = a pass."},
+     {"q": "How do you answer in this part?", "x": "Bij luisteren krijgt u meerkeuzevragen.", "options": ["You write a short text.", "You choose an answer.", "You speak into a microphone."], "answer": 1, "why": "Meerkeuzevragen = multiple-choice questions."},
+     {"q": "\"I've passed!\": which one?", "options": ["Ik heb gepasst!", "Ik heb geslaagd!", "Ik ben geslaagd!"], "answer": 2, "why": "Slagen takes zijn."},
+     {"q": "What does he get for the listening part?", "x": "Voor luisteren krijg je een koptelefoon.", "options": ["headphones", "a keyboard", "a dictionary"], "answer": 0, "why": "De koptelefoon = headphones."},
+     {"q": "\"I'm taking the state exam in May\": which one?", "options": ["Ik neem het staatsexamen in mei.", "Ik doe in mei staatsexamen.", "Ik maak in mei een staatsexamen af."], "answer": 1, "why": "Examen doen."},
+     {"q": "Which part did she fail?", "x": "Ik ben alleen gezakt voor schrijven.", "options": ["reading", "speaking", "writing"], "answer": 2, "why": "Gezakt voor schrijven = failed writing."},
+     {"q": "What does she advise?", "x": "Maak eerst een paar oefenexamens, dan weet je wat je kunt verwachten.", "options": ["Do some practice exams first.", "Take the exam twice.", "Buy a dictionary."], "answer": 0, "why": "Oefenexamens = practice exams."},
+     {"q": "What does the marker look at?", "x": "De beoordelaar let op de inhoud, de woorden en de grammatica.", "options": ["only the spelling", "the content, the words and the grammar", "only the length of the text"], "answer": 1, "why": "De inhoud = the content."}
+    ]},
+    {"kind": "match", "title": "Match the pairs", "items": [
+     {"x": "de leesvaardigheid", "en": "reading skill"},
+     {"x": "de luistervaardigheid", "en": "listening skill"},
+     {"x": "de schrijfvaardigheid", "en": "writing skill"},
+     {"x": "de spreekvaardigheid", "en": "speaking skill"},
+     {"x": "de meerkeuzevraag", "en": "multiple-choice question"},
+     {"x": "het toetsenbord", "en": "keyboard"},
+     {"x": "de koptelefoon", "en": "headphones"},
+     {"x": "onvoldoende", "en": "a fail"}
+    ]},
+    {"kind": "gap", "title": "Exam words", "help": "Fill in the missing word.", "items": [
+     {"q": "Ik ___ in mei staatsexamen.", "x": "doe", "en": "I'm taking the state exam in May.", "why": "Examen doen."},
+     {"q": "Ze is voor alle vier de onderdelen ___. (slagen)", "x": "geslaagd", "en": "She passed all four parts.", "why": "Slagen: is geslaagd."},
+     {"q": "Hij is helaas ___ voor spreken. (zakken)", "x": "gezakt", "en": "Unfortunately he failed speaking.", "why": "Zakken: is gezakt."},
+     {"q": "Bij luisteren zet je een ___ op.", "x": "koptelefoon", "en": "In the listening part you put on headphones.", "why": "De koptelefoon = headphones."},
+     {"q": "Bij schrijven typ je je tekst op het ___.", "x": "toetsenbord", "en": "In the writing part you type your text on the keyboard.", "why": "Het toetsenbord = keyboard."},
+     {"q": "Je antwoorden worden door een ___ beoordeeld.", "x": "beoordelaar", "en": "Your answers are marked by a marker.", "why": "De beoordelaar = marker."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "help": "Write it in Dutch. Say je unless the sentence says otherwise.", "items": [
+     {"en": "The exam has four parts.", "x": "Het examen heeft vier onderdelen.", "alts": ["Het examen bestaat uit vier onderdelen.", "Het examen heeft vier examenonderdelen.", "Het examen bestaat uit vier examenonderdelen."], "why": "Het onderdeel, de onderdelen."},
+     {"en": "If you pass all four, you get the diploma.", "x": "Als je voor alle vier slaagt, krijg je het diploma.", "alts": ["Als je voor alle vier de onderdelen slaagt, krijg je het diploma.", "Als je voor alle vier geslaagd bent, krijg je het diploma.", "Je krijgt het diploma als je voor alle vier slaagt.", "Als je alle vier haalt, krijg je het diploma."], "why": "A clause first, then the verb: krijg je."},
+     {"en": "In the listening part you hear every fragment once.", "x": "Bij luisteren hoor je elk fragment één keer.", "alts": ["Bij luisteren hoor je elk fragment een keer.", "Bij het luisteren hoor je elk fragment één keer.", "Bij het luisteren hoor je elk fragment een keer.", "Bij luisteren hoor je ieder fragment één keer.", "Bij luisteren hoor je elk fragment maar één keer."], "why": "Bij luisteren first, then the verb."},
+     {"en": "Read the question first, then the text.", "x": "Lees eerst de vraag en dan de tekst.", "alts": ["Lees eerst de vraag, dan de tekst.", "Lees eerst de vraag en daarna de tekst.", "Lees eerst de vraag, daarna de tekst.", "Lees eerst de vraag en vervolgens de tekst."], "why": "An instruction: the verb first."},
+     {"en": "I've done three practice exams.", "x": "Ik heb drie oefenexamens gemaakt.", "alts": ["Ik heb drie oefenexamens gedaan."], "why": "Een oefenexamen maken."},
+     {"en": "He failed writing, but he passed listening.", "x": "Hij is gezakt voor schrijven, maar hij is geslaagd voor luisteren.", "alts": ["Hij is gezakt voor schrijven, maar geslaagd voor luisteren.", "Hij is voor schrijven gezakt, maar voor luisteren geslaagd.", "Hij is voor schrijven gezakt, maar hij is voor luisteren geslaagd.", "Hij is gezakt voor schrijven maar geslaagd voor luisteren."], "why": "Zakken and slagen take zijn."},
+     {"en": "In the speaking part your answers are recorded.", "x": "Bij spreken worden je antwoorden opgenomen.", "alts": ["Bij het spreken worden je antwoorden opgenomen.", "Bij spreken worden jouw antwoorden opgenomen.", "Bij spreken worden de antwoorden opgenomen.", "Bij het onderdeel spreken worden je antwoorden opgenomen."], "why": "The passive: worden + participle."},
+     {"en": "Check your text for mistakes before you finish.", "x": "Controleer je tekst op fouten voordat je klaar bent.", "alts": ["Controleer jouw tekst op fouten voordat je klaar bent.", "Controleer je tekst op fouten voor je klaar bent.", "Lees je tekst na op fouten voordat je klaar bent.", "Kijk je tekst na op fouten voordat je klaar bent."], "why": "Verb last after voordat."}
+    ]},
+    {"kind": "choose", "title": "Practice paper: notices", "help": "Practice paper, reading. Read each notice and pick the answer.", "items": [
+     {"q": "What may you not do here?", "x": "Fietsen niet tegen de ruit plaatsen.", "options": ["leave your bike against the window", "park a car here", "lock your bike here"], "answer": 0, "why": "Niet tegen de ruit = not against the window."},
+     {"q": "What do you do if it's urgent this week?", "x": "Deze week geen spreekuur. Voor spoed belt u de huisartsenpost.", "options": ["come to the practice", "ring the out-of-hours GP service", "wait until next week"], "answer": 1, "why": "Voor spoed = if it's urgent."},
+     {"q": "What's happening to Wednesday's lesson?", "x": "Wegens ziekte gaat de les van woensdag niet door.", "options": ["It's moved to another room.", "It starts later.", "It's cancelled."], "answer": 2, "why": "Gaat niet door = isn't going ahead."},
+     {"q": "What are you asked to do?", "x": "Graag uw schoenen uittrekken.", "options": ["take off your shoes", "clean your shoes", "leave your shoes outside the building"], "answer": 0, "why": "Uittrekken = to take off."},
+     {"q": "Until when can you unload here?", "x": "Laden en lossen alleen tot 11.00 uur.", "options": ["all day", "after 11.00", "until 11.00"], "answer": 2, "why": "Tot 11.00 uur = until 11.00."},
+     {"q": "When is the town hall closed?", "x": "Het gemeentehuis is op Hemelvaartsdag gesloten.", "options": ["every Thursday", "on Ascension Day", "all summer"], "answer": 1, "why": "Hemelvaartsdag = Ascension Day."},
+     {"q": "Where can you collect lost property?", "x": "Gevonden voorwerpen kunt u ophalen bij de balie.", "options": ["at the police station", "online", "at the desk"], "answer": 2, "why": "De balie = the desk."},
+     {"q": "Who is the room for?", "x": "Te huur: zonnige kamer voor student. Niet roken.", "options": ["a family", "a student", "a smoker"], "answer": 1, "why": "Voor student = for a student."}
+    ]},
+    {"kind": "personal", "title": "About you", "items": [
+     {"prompt": "Write three or four sentences about how you'll get ready for the exam: which part is hardest for you, what you'll do about it, and why.", "checks": [
+      {"label": "A part: lezen, luisteren, schrijven, spreken", "type": "regex", "pattern": "lezen|luisteren|schrijven|spreken|leesvaardigheid|luistervaardigheid|schrijfvaardigheid|spreekvaardigheid"},
+      {"label": "A reason with omdat or want", "type": "regex", "pattern": "\\b(omdat|want|daarom|doordat)\\b"},
+      {"type": "proof", "label": "the right forms"}
+     ], "model": "Voor mij is spreken het moeilijkste onderdeel, omdat ik nog vaak naar woorden zoek. Daarom praat ik elke week een uur met een taalmaatje in de bibliotheek. Ik maak ook de oefenexamens op internet. Als ik een fout maak, ga ik gewoon door."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-18-story",
+   "title": "The open day",
+   "band": "B1",
+   "recap": "In June the gemeente proposed to make the Appelstraat and the lane behind it low-traffic, with posts at both ends. The lane took sides. Clare wrote a letter to the local paper with a middle way, and Erik signed it with nine other neighbours. At the consultation evening a man said that Mrs Bos would be moving anyway; Willemien stood up and said that she was staying. Now the workshop is getting ready for its open day.",
+   "cast": [["Clare", "a furniture maker from Cork, runs Werkplaats Vos with Joost"], ["Willemien", "72, owns the narrow house in the Appelstraat"], ["Lida", "69, her sister from Terschelling"], ["Erik Bosman", "63, a cellist on the lane"], ["Mila", "19, a student of furniture making, works in the garage on Saturdays"], ["Daan", "34, a physics teacher who runs the Repair Café"], ["Kees", "85, the old cabinetmaker from Zutphen"]],
+   "paras": [
+    [
+     {"x": "Zaterdag 26 juni, de dag van de open dag, was warm en helder.", "en": "Saturday 26 June, the day of the open day, was warm and clear."},
+     {"x": "Die ochtend lag er een briefje in de bus, in een klein, netjes handschrift.", "en": "That morning there was a note in the letterbox, in small, neat handwriting."},
+     {"x": "Vandaag mogen de machines de hele dag aan. Erik", "en": "Today the machines may run all day. Erik"},
+     {"x": "Clare las het twee keer en lachte.", "en": "Clare read it twice and laughed."}
+    ],
+    [
+     {"x": "Om elf uur gingen de deuren open, en even later leek de halve stad door de steeg te lopen.", "en": "At eleven the doors opened, and soon half the town seemed to be walking down the lane."},
+     {"x": "Er kwamen klanten met stoelen die in januari door het water waren gegaan, en mensen van het Repair Café.", "en": "There were customers with chairs that had been through the water in January, and people from the Repair Café."},
+     {"x": "Wendy Prins, de mentor van Mila, kwam kijken, en Ingrid Meijer van de gemeente liep rond op sandalen, want ze was vrij.", "en": "Wendy Prins, Mila's mentor, came to have a look, and Ingrid Meijer from the gemeente walked round in sandals, because she was off duty."},
+     {"x": "Kees kwam uit Zutphen en Jannie uit Kampen, en Hanneke was bruin van de zon op haar boot.", "en": "Kees came from Zutphen and Jannie from Kampen, and Hanneke was brown from the sun on her boat."},
+     {"x": "Ruben had een kraam met kaas, en Lotte was al om negen uur uit Vlaanderen aangekomen, met een bestelwagen vol oude stoelen.", "en": "Ruben had a cheese stall, and Lotte had arrived from Flanders at nine already, with a van full of old chairs."}
+    ],
+    [
+     {"x": "Willemien knipte het lint door met de oude schaar van haar man.", "en": "Willemien cut the ribbon with her husband's old scissors."},
+     {"x": "Haar hand trilde niet.", "en": "Her hand didn't shake."},
+     {"x": "Daarna werd het uithangbord boven de garage onthuld.", "en": "Then the sign above the garage was unveiled."},
+     {"x": "Fenna had het zelf geschilderd: Werkplaats Vos, met in de hoek een klein rood kastje.", "en": "Fenna had painted it herself: Werkplaats Vos, with a little red cupboard in the corner."},
+     {"x": "Mila liet zien hoe je twee stukken hout zonder spijkers verbindt, en ze was helemaal niet verlegen meer.", "en": "Mila showed how you join two pieces of wood without nails, and she wasn't shy at all any more."},
+     {"x": "Daan legde met een plank en een gieter uit hoe hout werkt, en de kinderen mochten zelf het water gieten.", "en": "With a plank and a watering can Daan explained how wood moves, and the children were allowed to pour the water themselves."}
+    ],
+    [
+     {"x": "Om vier uur droeg Erik de lessenaar naar buiten en zette hem bij de open garagedeur.", "en": "At four Erik carried the music stand outside and put it by the open garage door."},
+     {"x": "Hij pakte zijn cello en zijn strijkstok, en de steeg werd stil.", "en": "He picked up his cello and his bow, and the lane went quiet."},
+     {"x": "Twee jaar lang had hij voor niemand gespeeld. Nu speelde hij voor iedereen.", "en": "For two years he had played for nobody. Now he played for everyone."},
+     {"x": "Lida luisterde met haar ogen dicht.", "en": "Lida listened with her eyes closed."},
+     {"x": "Toen het stuk uit was, zei ze tegen haar zus, zo hard dat iedereen het hoorde:", "en": "When the piece was over, she said to her sister, so loudly that everyone heard:"},
+     {"x": "Willemien, ik wil voortaan elke zomer bij jou komen logeren, in de logeerkamer. 's Winters ben ik op het eiland. Als jij dat goedvindt.", "en": "Willemien, from now on I want to come and stay with you every summer, in the spare room. In winter I'll be on the island. If that's all right with you.", "s": "Lida"},
+     {"x": "Die kamer is altijd van jou geweest.", "en": "That room has always been yours.", "s": "Willemien"},
+     {"x": "Iedereen klapte, en Erik speelde nog een stuk.", "en": "Everyone clapped, and Erik played another piece."}
+    ],
+    [
+     {"x": "Laat in de avond, toen de stoelen weer binnen stonden, zat Kees met Clare op het bankje bij de garage.", "en": "Late in the evening, when the chairs were back inside, Kees sat with Clare on the bench by the garage."},
+     {"x": "Ik moet je iets vertellen. Het waterschap heeft me een brief gestuurd, over mijn huis aan de rivier.", "en": "I have to tell you something. The water board has sent me a letter about my house by the river.", "s": "Kees"},
+     {"x": "En? Wat staat erin?", "en": "And? What does it say?", "s": "Clare"},
+     {"x": "Dat weet ik niet. Ik heb hem nog niet opengemaakt.", "en": "I don't know. I haven't opened it yet.", "s": "Kees"},
+     {"x": "Hij haalde de brief uit zijn binnenzak, keek ernaar en stopte hem weer terug.", "en": "He took the letter out of his inside pocket, looked at it and put it back again."}
+    ]
+   ],
+   "gloss": [
+    {"x": "het handschrift", "en": "handwriting"},
+    {"x": "aan mogen (machines)", "en": "to be allowed to run"},
+    {"x": "lijken te (leek te)", "en": "to seem to"},
+    {"x": "de sandaal (sandalen)", "en": "sandal"},
+    {"x": "vrij zijn", "en": "to be off (work)"},
+    {"x": "de bestelwagen", "en": "van"},
+    {"x": "verbinden (verbond, verbonden)", "en": "to join"},
+    {"x": "de gieter", "en": "watering can"},
+    {"x": "hout werkt", "en": "wood moves (it swells and shrinks)"},
+    {"x": "het stuk", "en": "here: piece (of music)"},
+    {"x": "uit zijn", "en": "to be over"},
+    {"x": "voortaan", "en": "from now on"},
+    {"x": "goedvinden (vond goed)", "en": "to be all right with, to agree to"},
+    {"x": "opendoen, openmaken (opengemaakt)", "en": "to open"},
+    {"x": "de binnenzak", "en": "inside pocket"},
+    {"x": "terugstoppen (stopte terug)", "en": "to put back"}
+   ],
+   "questions": [
+    {"q": "Waarom mochten de machines die dag de hele dag aan?", "en": "Why were the machines allowed to run all day that day?", "options": ["De gemeente had het gezegd.", "Erik had het in een briefje geschreven.", "Het was een feestdag."], "optionsEn": ["The gemeente had said so.", "Erik had written it in a note.", "It was a public holiday."], "answer": 1},
+    {"q": "Waarom liep Ingrid Meijer op sandalen?", "en": "Why was Ingrid Meijer wearing sandals?", "options": ["Ze was vrij.", "Haar voet deed pijn.", "Ze kwam van het strand."], "optionsEn": ["She was off duty.", "Her foot hurt.", "She had come from the beach."], "answer": 0},
+    {"q": "Waarmee kwam Lotte uit Vlaanderen?", "en": "What did Lotte come from Flanders with?", "options": ["met haar hond", "met een kraam met kaas", "met een bestelwagen vol oude stoelen"], "optionsEn": ["with her dog", "with a cheese stall", "with a van full of old chairs"], "answer": 2},
+    {"q": "Waarmee knipte Willemien het lint door?", "en": "What did Willemien cut the ribbon with?", "accept": ["met de oude schaar van haar man", "met de schaar van haar man", "de oude schaar van haar man", "de schaar van haar man", "met een oude schaar", "met de oude schaar", "met een schaar", "een schaar", "de schaar"]},
+    {"q": "Wat had Fenna gemaakt?", "en": "What had Fenna made?", "options": ["het uithangbord", "de lessenaar", "het lint"], "optionsEn": ["the sign", "the music stand", "the ribbon"], "answer": 0},
+    {"q": "Wat was er bijzonder aan het spelen van Erik?", "en": "What was special about Erik's playing?", "options": ["Hij speelde viool.", "Hij speelde voor het eerst in twee jaar voor anderen.", "Hij speelde samen met Lida."], "optionsEn": ["He played the violin.", "He played for other people for the first time in two years.", "He played together with Lida."], "answer": 1},
+    {"q": "Wat wil Lida voortaan doen?", "en": "What does Lida want to do from now on?", "options": ["voorgoed in Deventer wonen", "naar Zwolle verhuizen", "de zomers in Deventer en de winters op het eiland"], "optionsEn": ["live in Deventer for good", "move to Zwolle", "the summers in Deventer and the winters on the island"], "answer": 2},
+    {"q": "Klopt het dat Kees de brief van het waterschap al heeft gelezen?", "en": "Is it true that Kees has already read the letter from the water board?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 1}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-18-t1",
+   "title": "Practice paper: four texts",
+   "band": "B1",
+   "exam": true,
+   "paras": [
+    [
+     {"x": "Tekst 1: Werkzaamheden in uw straat", "en": "Text 1: Works in your street"},
+     {"x": "Beste bewoner,", "en": "Dear resident,"},
+     {"x": "Van maandag 5 juli tot en met vrijdag 30 juli wordt de riolering in uw straat vervangen.", "en": "From Monday 5 July to Friday 30 July the sewers in your street will be replaced."},
+     {"x": "Het werk wordt in opdracht van de gemeente gedaan door een aannemer.", "en": "The work is being done by a contractor for the gemeente."},
+     {"x": "Tijdens de werkzaamheden is de straat afgesloten voor auto's. Fietsers en voetgangers kunnen er wel langs.", "en": "During the works the street is closed to cars. Cyclists and pedestrians can still get through."}
+    ],
+    [
+     {"x": "U kunt uw auto in die weken parkeren op het parkeerterrein bij de sporthal.", "en": "In those weeks you can park your car in the car park by the sports hall."},
+     {"x": "De containers worden op de gewone dag geleegd, maar u moet ze aan het begin van de straat zetten.", "en": "The bins will be emptied on the usual day, but you have to put them at the start of the street."},
+     {"x": "Komt er bij u thuiszorg of een andere hulpverlener? Meld dat dan uiterlijk 28 juni bij de gemeente.", "en": "Do home care or other carers come to your house? Then tell the gemeente by 28 June at the latest."},
+     {"x": "Wij danken u voor uw begrip.", "en": "Thank you for your understanding."}
+    ],
+    [
+     {"x": "Tekst 2: Uw aanmelding voor de cursus", "en": "Text 2: Your application for the course"},
+     {"x": "Beste meneer Kowalski,", "en": "Dear Mr Kowalski,"},
+     {"x": "Bedankt voor uw aanmelding voor de cursus Nederlands op niveau B2.", "en": "Thank you for applying for the Dutch course at level B2."},
+     {"x": "Voordat de cursus begint, nodigen we u uit voor een intake. Tijdens dit gesprek maakt u een korte toets, zodat we weten in welke groep u past.", "en": "Before the course starts, we invite you for an intake. During this meeting you do a short test, so that we know which group suits you."},
+     {"x": "Het gesprek is op dinsdag 31 augustus om 10.00 uur.", "en": "The meeting is on Tuesday 31 August at 10.00."}
+    ],
+    [
+     {"x": "Neemt u alstublieft een geldig identiteitsbewijs mee.", "en": "Please bring valid proof of identity."},
+     {"x": "De cursus duurt twaalf weken, met twee lessen per week, op maandag- en woensdagavond.", "en": "The course lasts twelve weeks, with two lessons a week, on Monday and Wednesday evenings."},
+     {"x": "U betaalt pas na de intake, als duidelijk is in welke groep u komt.", "en": "You only pay after the intake, when it's clear which group you'll be in."},
+     {"x": "Kunt u niet op 31 augustus? Laat het ons dan zo snel mogelijk weten, dan maken we een nieuwe afspraak.", "en": "Can't you come on 31 August? Then let us know as soon as possible, and we'll make a new appointment."},
+     {"x": "Met vriendelijke groet, Annelies Verhoef, cursusadministratie", "en": "Kind regards, Annelies Verhoef, course office"}
+    ],
+    [
+     {"x": "Tekst 3: Een half jaar na het hoge water", "en": "Text 3: Six months after the high water"},
+     {"x": "In januari stond de IJssel bij Deventer hoger dan in jaren. In het Havenkwartier liepen kelders en pakhuizen onder water.", "en": "In January the IJssel at Deventer was higher than it had been for years. In the Havenkwartier cellars and warehouses were flooded."},
+     {"x": "Bewoners en vrijwilligers droegen die nacht meubels en papieren naar boven.", "en": "That night residents and volunteers carried furniture and papers upstairs."},
+     {"x": "Er vielen geen gewonden, maar de schade was groot.", "en": "No one was hurt, but the damage was great."}
+    ],
+    [
+     {"x": "Inmiddels zijn de meeste gebouwen weer droog en gerepareerd. Toch zijn nog niet alle bedrijven terug.", "en": "By now most of the buildings are dry again and repaired. Still, not all the businesses are back."},
+     {"x": "Een paar hebben elders een nieuwe plek gevonden. Zo zit een kleine meubelmakerij nu in een garage achter een woonhuis.", "en": "A few have found a new place elsewhere. A small furniture workshop, for example, is now in a garage behind a house."},
+     {"x": "Het waterschap onderzoekt hoe de stad zich beter kan beschermen.", "en": "The water board is looking into how the town can protect itself better."},
+     {"x": "Volgens een woordvoerder is er nog geen plan. Wel verwacht het waterschap dat hoog water vaker zal voorkomen.", "en": "According to a spokesperson there is no plan yet. But the water board does expect high water to happen more often."}
+    ],
+    [
+     {"x": "Tekst 4: Zo meldt u een probleem in de buurt", "en": "Text 4: How to report a problem in your area"},
+     {"x": "Ziet u een kapotte lantaarnpaal, een gat in de weg of afval op straat? Meld het dan met de app van de gemeente.", "en": "Do you see a broken street lamp, a hole in the road or rubbish in the street? Then report it with the gemeente's app."},
+     {"x": "Stap 1: Download de app en open hem. U hoeft niet in te loggen.", "en": "Step 1: Download the app and open it. You don't need to log in."},
+     {"x": "Stap 2: Kies het soort probleem, bijvoorbeeld Verlichting of Afval.", "en": "Step 2: Choose the kind of problem, for example Lighting or Rubbish."}
+    ],
+    [
+     {"x": "Stap 3: Maak een foto en geef op de kaart aan waar het probleem is.", "en": "Step 3: Take a photo and show on the map where the problem is."},
+     {"x": "Stap 4: Druk op Versturen. U krijgt een melding dat uw bericht is ontvangen.", "en": "Step 4: Press Send. You get a message that your report has been received."},
+     {"x": "Wilt u weten wat er met uw melding gebeurt? Vul dan ook uw e-mailadres in. U krijgt dan een bericht als het probleem is opgelost.", "en": "Would you like to know what happens to your report? Then fill in your email address too. You'll get a message when the problem has been solved."},
+     {"x": "Let op: bij gevaar belt u altijd 112.", "en": "Note: if there's danger, always ring 112."}
+    ]
+   ],
+   "gloss": [
+    {"x": "de riolering", "en": "sewers, drains"},
+    {"x": "in opdracht van", "en": "for, on behalf of"},
+    {"x": "de aannemer", "en": "building contractor"},
+    {"x": "de voetganger (voetgangers)", "en": "pedestrian"},
+    {"x": "de sporthal", "en": "sports hall"},
+    {"x": "legen", "en": "to empty"},
+    {"x": "de hulpverlener", "en": "carer, care worker"},
+    {"x": "de aanmelding", "en": "application, registration"},
+    {"x": "de intake", "en": "intake meeting"},
+    {"x": "de cursusadministratie", "en": "course office"},
+    {"x": "onder water lopen (liepen onder water)", "en": "to be flooded"},
+    {"x": "er vielen geen gewonden", "en": "no one was hurt"},
+    {"x": "elders", "en": "elsewhere"},
+    {"x": "de meubelmakerij", "en": "furniture workshop"},
+    {"x": "zich beschermen", "en": "to protect oneself"},
+    {"x": "de woordvoerder", "en": "spokesperson"},
+    {"x": "de lantaarnpaal", "en": "street lamp"},
+    {"x": "aangeven (gaf aan, aangegeven)", "en": "to show, to mark"},
+    {"x": "de verlichting", "en": "lighting"},
+    {"x": "het gevaar", "en": "danger"}
+   ],
+   "questions": [
+    {"q": "Tekst 1: Hoe lang duurt het werk aan de riolering?", "en": "Text 1: How long will the work on the sewers take?", "options": ["ongeveer een week", "ongeveer vier weken", "twee maanden"], "optionsEn": ["about a week", "about four weeks", "two months"], "answer": 1},
+    {"q": "Tekst 1: Wie kunnen er tijdens het werk door de straat?", "en": "Text 1: Who can get through the street during the work?", "options": ["alleen de auto's van bewoners", "niemand", "fietsers en voetgangers"], "optionsEn": ["only residents' cars", "nobody", "cyclists and pedestrians"], "answer": 2},
+    {"q": "Tekst 1: Wat moet u met uw container doen?", "en": "Text 1: What do you have to do with your bin?", "options": ["hem aan het begin van de straat zetten", "hem een dag later buiten zetten", "niets, alles blijft hetzelfde"], "optionsEn": ["put it at the start of the street", "put it out a day later", "nothing, everything stays the same"], "answer": 0},
+    {"q": "Tekst 1: Er komt thuiszorg bij u. Wat moet u doen?", "en": "Text 1: Home care comes to your house. What do you have to do?", "options": ["Niets.", "Het uiterlijk 28 juni aan de gemeente melden.", "De aannemer op 5 juli bellen."], "optionsEn": ["Nothing.", "Tell the gemeente by 28 June at the latest.", "Ring the contractor on 5 July."], "answer": 1},
+    {"q": "Tekst 2: Waarom is er een intake?", "en": "Text 2: Why is there an intake?", "options": ["om te betalen", "om de boeken op te halen", "om te zien in welke groep meneer Kowalski past"], "optionsEn": ["to pay", "to collect the books", "to see which group suits Mr Kowalski"], "answer": 2},
+    {"q": "Tekst 2: Wat moet meneer Kowalski meenemen?", "en": "Text 2: What does Mr Kowalski have to bring?", "options": ["een geldig identiteitsbewijs", "een pasfoto", "zijn diploma"], "optionsEn": ["valid proof of identity", "a passport photo", "his diploma"], "answer": 0},
+    {"q": "Tekst 2: Wanneer betaalt hij voor de cursus?", "en": "Text 2: When does he pay for the course?", "options": ["bij de aanmelding", "na de intake", "na de laatste les"], "optionsEn": ["when he applies", "after the intake", "after the last lesson"], "answer": 1},
+    {"q": "Tekst 2: Klopt het dat de lessen overdag zijn?", "en": "Text 2: Is it true that the lessons are in the daytime?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 1},
+    {"q": "Tekst 3: Wat deden bewoners en vrijwilligers in de nacht van het hoge water?", "en": "Text 3: What did residents and volunteers do on the night of the high water?", "options": ["Ze sliepen in het buurthuis.", "Ze droegen spullen naar boven.", "Ze gingen naar het waterschap."], "optionsEn": ["They slept in the community centre.", "They carried things upstairs.", "They went to the water board."], "answer": 1},
+    {"q": "Tekst 3: Klopt het dat er mensen gewond raakten?", "en": "Text 3: Is it true that people were hurt?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 1},
+    {"q": "Tekst 3: Waar zit de kleine meubelmakerij nu?", "en": "Text 3: Where is the small furniture workshop now?", "options": ["weer in het Havenkwartier", "in een nieuw pakhuis", "in een garage achter een woonhuis"], "optionsEn": ["back in the Havenkwartier", "in a new warehouse", "in a garage behind a house"], "answer": 2},
+    {"q": "Tekst 3: Wat verwacht het waterschap?", "en": "Text 3: What does the water board expect?", "options": ["dat hoog water vaker zal voorkomen", "dat er nooit meer hoog water komt", "dat de bedrijven snel terugkomen"], "optionsEn": ["that high water will happen more often", "that there will never be high water again", "that the businesses will soon come back"], "answer": 0},
+    {"q": "Tekst 4: Wat moet u eerst doen?", "en": "Text 4: What do you have to do first?", "options": ["inloggen", "de app downloaden", "de gemeente bellen"], "optionsEn": ["log in", "download the app", "ring the gemeente"], "answer": 1},
+    {"q": "Tekst 4: Hoe laat u zien waar het probleem is?", "en": "Text 4: How do you show where the problem is?", "options": ["in een e-mail", "met uw adres", "op de kaart"], "optionsEn": ["in an email", "with your address", "on the map"], "answer": 2},
+    {"q": "Tekst 4: Hoe hoort u dat het probleem is opgelost?", "en": "Text 4: How do you hear that the problem has been solved?", "options": ["U krijgt een bericht als u uw e-mailadres invult.", "U krijgt een brief.", "De gemeente belt u."], "optionsEn": ["You get a message if you fill in your email address.", "You get a letter.", "The gemeente rings you."], "answer": 0},
+    {"q": "Tekst 4: Wat doet u bij gevaar?", "en": "Text 4: What do you do if there's danger?", "accept": ["112 bellen", "bel 112", "ik bel 112", "u belt 112", "altijd 112 bellen", "112", "het alarmnummer bellen", "naar 112 bellen", "ik bel altijd 112"]}
+   ]
+  },
+  {
+   "id": "b1-18-t2",
+   "title": "Open day on the lane",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Volle steeg bij open dag Werkplaats Vos", "en": "Full lane at Werkplaats Vos open day"},
+     {"x": "Ruim 300 bezoekers kwamen afgelopen zaterdag naar de open dag van Werkplaats Vos, in een garage in de steeg achter de Appelstraat.", "en": "Over 300 visitors came to the Werkplaats Vos open day last Saturday, in a garage in the lane behind the Appelstraat."},
+     {"x": "De meubelmakerij moest in januari het pakhuis in het Havenkwartier verlaten, nadat het water van de IJssel naar binnen was gekomen.", "en": "The furniture workshop had to leave the warehouse in the Havenkwartier in January, after the water of the IJssel had come in."}
+    ],
+    [
+     {"x": "In januari stonden we met laarzen in het water, vertelt Joost Mulder, die de werkplaats samen met Clare Doyle leidt.", "en": "In January we were standing in the water in boots, says Joost Mulder, who runs the workshop with Clare Doyle."},
+     {"x": "Zonder de buren en het Repair Café hadden we het niet gered.", "en": "Without the neighbours and the Repair Café we wouldn't have made it."}
+    ],
+    [
+     {"x": "Om elf uur knipte buurvrouw Willemien Bos (72) het lint door.", "en": "At eleven the neighbour Willemien Bos (72) cut the ribbon."},
+     {"x": "Daarna konden de bezoekers zien hoe een oude stoel wordt gerestaureerd.", "en": "After that the visitors could see how an old chair is restored."},
+     {"x": "Mila Jansen (19), die voor meubelmaker leert, liet zien hoe je hout verbindt.", "en": "Mila Jansen (19), who is training to be a furniture maker, showed how you join wood."},
+     {"x": "Ik was eerst heel verlegen, zegt ze. Maar als ik over hout praat, vergeet ik dat.", "en": "I was very shy at first, she says. But when I talk about wood, I forget that."},
+     {"x": "Vanaf september loopt ze stage in de werkplaats.", "en": "From September she'll be doing her work placement in the workshop."}
+    ],
+    [
+     {"x": "Er was ook een proeverij van kaas, en een restauratrice uit Vlaanderen verkocht oude stoelen. Om twee uur waren ze allemaal weg.", "en": "There was also a cheese tasting, and a restorer from Flanders sold old chairs. By two o'clock they had all gone."}
+    ],
+    [
+     {"x": "Het hoogtepunt kwam om vier uur. Erik Bosman (63), die in de steeg woont, speelde cello bij de open garagedeur.", "en": "The high point came at four. Erik Bosman (63), who lives in the lane, played the cello by the open garage door."},
+     {"x": "Ik had al twee jaar niet voor publiek gespeeld, zegt hij. Maar dit leek me het goede moment.", "en": "I hadn't played in front of an audience for two years, he says. But this seemed to me the right moment."}
+    ],
+    [
+     {"x": "Over het plan om de steeg autoluw te maken, heeft de gemeente nog geen besluit genomen. Dat gebeurt na de zomer.", "en": "The gemeente hasn't yet taken a decision on the plan to make the lane low-traffic. That will happen after the summer."},
+     {"x": "De werkplaats hoopt dat bestelbussen tot elf uur mogen laden en lossen.", "en": "The workshop hopes that vans will be allowed to load and unload until eleven."}
+    ]
+   ],
+   "gloss": [
+    {"x": "ruim", "en": "over, more than"},
+    {"x": "afgelopen zaterdag", "en": "last Saturday"},
+    {"x": "verlaten (verliet, verlaten)", "en": "to leave"},
+    {"x": "naar binnen komen", "en": "to come in"},
+    {"x": "leiden", "en": "to run, to lead"},
+    {"x": "voor meubelmaker leren", "en": "to train as a furniture maker"},
+    {"x": "de restauratrice", "en": "restorer (a woman)"},
+    {"x": "het publiek", "en": "audience"},
+    {"x": "een besluit nemen", "en": "to take a decision"}
+   ],
+   "questions": [
+    {"q": "Hoeveel bezoekers kwamen er naar de open dag?", "en": "How many visitors came to the open day?", "options": ["ruim 100", "ruim 300", "ruim 1000"], "optionsEn": ["over 100", "over 300", "over 1000"], "answer": 1},
+    {"q": "Waarom moest de werkplaats het pakhuis verlaten?", "en": "Why did the workshop have to leave the warehouse?", "options": ["Het water van de IJssel was naar binnen gekomen.", "De huur was te hoog geworden.", "Het pakhuis was verkocht."], "optionsEn": ["The water of the IJssel had come in.", "The rent had become too high.", "The warehouse had been sold."], "answer": 0},
+    {"q": "Wat zegt Joost over de buren en het Repair Café?", "en": "What does Joost say about the neighbours and the Repair Café?", "options": ["Ze kwamen niet naar de open dag.", "Ze waren tegen de werkplaats.", "Zonder hen was het niet gelukt."], "optionsEn": ["They didn't come to the open day.", "They were against the workshop.", "Without them it wouldn't have worked out."], "answer": 2},
+    {"q": "Wat gaat Mila vanaf september doen?", "en": "What is Mila going to do from September?", "accept": ["stage lopen", "stage lopen in de werkplaats", "ze loopt stage", "ze gaat stage lopen", "stage", "een stage", "stage lopen bij Werkplaats Vos", "stage lopen in de werkplaats van Clare en Joost"]},
+    {"q": "Hoe lang had Erik niet voor publiek gespeeld?", "en": "How long had Erik not played in front of an audience?", "options": ["één jaar", "twee jaar", "veertig jaar"], "optionsEn": ["one year", "two years", "forty years"], "answer": 1},
+    {"q": "Klopt het dat de gemeente al een besluit over de steeg heeft genomen?", "en": "Is it true that the gemeente has already decided about the lane?", "options": ["Juist", "Onjuist", "Staat er niet"], "optionsEn": ["True", "False", "Not said"], "answer": 1},
+    {"q": "Wat was er om twee uur allemaal weg?", "en": "What had all gone by two o'clock?", "options": ["de oude stoelen uit Vlaanderen", "de kaas", "de bezoekers"], "optionsEn": ["the old chairs from Flanders", "the cheese", "the visitors"], "answer": 0}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-18-h1",
+   "title": "Practice paper: five fragments",
+   "band": "B1",
+   "kind": "paper",
+   "once": true,
+   "speakersNote": "five fragments: a voicemail from a dentist's practice, an announcement at the swimming pool, Joost and a neighbour at the open day, an interview with Daan, and an item on local radio",
+   "paras": [
+    [
+     {"x": "Goedemorgen, u spreekt met de assistente van de tandartspraktijk. Ik bel over uw afspraak van donderdag.", "en": "Good morning, this is the assistant at the dental practice. I'm ringing about your appointment on Thursday.", "s": "Assistente"},
+     {"x": "De tandarts is die dag helaas ziek. Kunt u ook maandagochtend om half negen? Wilt u ons even terugbellen? Dank u wel.", "en": "I'm afraid the dentist is ill that day. Could you come on Monday morning at half past eight instead? Would you ring us back? Thank you.", "s": "Assistente"}
+    ],
+    [
+     {"x": "Beste bezoekers, door een storing is het grote bad vanmiddag gesloten. Het kleine bad is wel open.", "en": "Dear visitors, because of a fault the big pool is closed this afternoon. The small pool is open.", "s": "Omroeper"},
+     {"x": "Heeft u vandaag een kaartje gekocht? Dan kunt u het binnen een maand nog een keer gebruiken. Laat het even zien bij de kassa.", "en": "Did you buy a ticket today? Then you can use it once more within a month. Just show it at the till.", "s": "Omroeper"}
+    ],
+    [
+     {"x": "Mooi werk, die stoelen. Ik heb thuis een oude stoel van mijn moeder. Er zit een poot los. Kunnen jullie die maken?", "en": "Lovely work, those chairs. I've got an old chair of my mother's at home. One leg is loose. Could you fix it?", "s": "Buurman"},
+     {"x": "Dat kan zeker. Brengt u hem maar langs, dan krijgt u een offerte.", "en": "We certainly can. Bring it round, and you'll get a quote.", "s": "Joost"},
+     {"x": "Kan dat op zaterdagochtend?", "en": "Can I do that on a Saturday morning?", "s": "Buurman"},
+     {"x": "Liever niet, dan staan de machines uit. Van dinsdag tot en met vrijdag is beter.", "en": "Better not, the machines are off then. Tuesday to Friday is better.", "s": "Joost"}
+    ],
+    [
+     {"x": "Daan, wat wordt er bij het Repair Café het vaakst gebracht?", "en": "Daan, what's brought to the Repair Café most often?", "s": "Interviewer"},
+     {"x": "Lampen en koffiezetapparaten. Maar sinds dit jaar ook stoelen en tafels, want nu hebben we een tafel voor hout.", "en": "Lamps and coffee machines. But since this year chairs and tables too, because now we have a table for wood.", "s": "Daan"},
+     {"x": "En hoeveel kunnen jullie repareren?", "en": "And how many can you repair?", "s": "Interviewer"},
+     {"x": "Ongeveer twee op de drie. De rest is echt kapot, of er zijn geen onderdelen meer.", "en": "About two out of three. The rest are really broken, or there are no parts any more.", "s": "Daan"}
+    ],
+    [
+     {"x": "En dan het nieuws uit de stad. Over een autoluwe Appelstraat is nog geen besluit genomen.", "en": "And now the news from town. No decision has yet been taken on a low-traffic Appelstraat.", "s": "Presentator"},
+     {"x": "Volgens de gemeente hebben ruim zestig bewoners de enquête ingevuld. De meeste zijn voor palen, maar willen meer tijd om te laden en te lossen.", "en": "According to the gemeente, over sixty residents filled in the survey. Most are for posts, but want more time for loading and unloading.", "s": "Presentator"},
+     {"x": "Na de zomer valt het besluit.", "en": "The decision will be made after the summer.", "s": "Presentator"}
+    ]
+   ],
+   "gloss": [
+    {"x": "de tandartspraktijk", "en": "dental practice"},
+    {"x": "het bad", "en": "pool (in a swimming pool)"},
+    {"x": "langsbrengen (bracht langs, langsgebracht)", "en": "to bring round"},
+    {"x": "uit staan", "en": "to be off"},
+    {"x": "twee op de drie", "en": "two out of three"},
+    {"x": "ruim", "en": "over, more than"},
+    {"x": "het besluit valt", "en": "the decision is made"}
+   ],
+   "questions": [
+    {"q": "Waarom belt de assistente?", "en": "Why is the assistant ringing?", "options": ["U bent uw afspraak vergeten.", "De tandarts is donderdag ziek.", "De praktijk gaat verhuizen."], "optionsEn": ["You forgot your appointment.", "The dentist is ill on Thursday.", "The practice is moving."], "answer": 1},
+    {"q": "Wat moet u doen?", "en": "What do you have to do?", "options": ["terugbellen", "een mail sturen", "donderdag langskomen"], "optionsEn": ["ring back", "send an email", "come by on Thursday"], "answer": 0},
+    {"q": "Wat is er vanmiddag dicht?", "en": "What is closed this afternoon?", "options": ["het kleine bad", "het hele zwembad", "het grote bad"], "optionsEn": ["the small pool", "the whole swimming pool", "the big pool"], "answer": 2},
+    {"q": "Wat kunt u met uw kaartje van vandaag doen?", "en": "What can you do with today's ticket?", "options": ["het geld terugvragen", "het binnen een maand nog een keer gebruiken", "het aan een vriend geven"], "optionsEn": ["ask for your money back", "use it once more within a month", "give it to a friend"], "answer": 1},
+    {"q": "Wat wil de buurman?", "en": "What does the neighbour want?", "options": ["een oude stoel laten maken", "een nieuwe stoel kopen", "bij de werkplaats komen werken"], "optionsEn": ["have an old chair fixed", "buy a new chair", "come and work at the workshop"], "answer": 0},
+    {"q": "Wanneer kan de buurman de stoel het best brengen?", "en": "When is it best for the neighbour to bring the chair?", "options": ["op zaterdagochtend", "op zondag", "van dinsdag tot en met vrijdag"], "optionsEn": ["on Saturday morning", "on Sunday", "from Tuesday to Friday"], "answer": 2},
+    {"q": "Wat wordt er bij het Repair Café het vaakst gebracht?", "en": "What is brought to the Repair Café most often?", "options": ["stoelen en tafels", "lampen en koffiezetapparaten", "fietsen"], "optionsEn": ["chairs and tables", "lamps and coffee machines", "bikes"], "answer": 1},
+    {"q": "Waarom brengen mensen sinds dit jaar ook stoelen?", "en": "Why have people been bringing chairs too since this year?", "options": ["Er is nu een tafel voor hout.", "Stoelen gaan vaker kapot.", "Daan heeft een nieuwe zaag."], "optionsEn": ["There's a table for wood now.", "Chairs break more often.", "Daan has a new saw."], "answer": 0},
+    {"q": "Wat willen de meeste bewoners volgens de gemeente?", "en": "What do most residents want, according to the gemeente?", "options": ["geen palen", "meer parkeerplaatsen", "palen, maar meer tijd om te laden en te lossen"], "optionsEn": ["no posts", "more parking spaces", "posts, but more time to load and unload"], "answer": 2},
+    {"q": "Wanneer valt het besluit over de Appelstraat?", "en": "When will the decision on the Appelstraat be made?", "options": ["volgende week", "na de zomer", "voor de zomer"], "optionsEn": ["next week", "after the summer", "before the summer"], "answer": 1}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-18-d1",
+   "title": "The whole band",
+   "lines": [
+    {"x": "De werkplaats wordt zaterdag om elf uur geopend.", "en": "The workshop is being opened on Saturday at eleven."},
+    {"x": "Het lint werd door Willemien doorgeknipt.", "en": "The ribbon was cut by Willemien."},
+    {"x": "De vergunning is in het voorjaar verleend.", "en": "The permit was granted in the spring."},
+    {"x": "Als ik meer tijd had, zou ik elke week komen helpen.", "en": "If I had more time, I'd come and help every week."},
+    {"x": "Erik zei dat hij om vier uur zou spelen.", "en": "Erik said that he would play at four."},
+    {"x": "Mila heeft de hele dag willen helpen.", "en": "Mila wanted to help all day."},
+    {"x": "Ik heb hem nog nooit zo mooi horen spelen.", "en": "I've never heard him play so beautifully."},
+    {"x": "Hoewel het warm was, bleef iedereen tot het einde.", "en": "Although it was warm, everyone stayed until the end."},
+    {"x": "Lida verheugt zich erop dat ze elke zomer terugkomt.", "en": "Lida is looking forward to coming back every summer."},
+    {"x": "De stoelen die door het water waren gegaan, stonden weer buiten.", "en": "The chairs that had been through the water were outside again."},
+    {"x": "Er werden er die dag twintig verkocht.", "en": "Twenty of them were sold that day."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-18-tr1",
+   "title": "Clare writes home",
+   "intro": "Clare writes to her mother in Cork, the day after the open day. Write it in Dutch. Lieve mam: Dear Mum. Verlenen: to grant. Voortaan: from now on. Komen logeren: to come and stay.",
+   "lines": [
+    {"en": "Dear Mum, it's been a strange year, but a good one.", "x": "Lieve mam, het was een vreemd jaar, maar een goed jaar.", "alts": ["Lieve mam, het is een vreemd jaar geweest, maar een goed jaar.", "Lieve mam, het was een vreemd jaar, maar wel een goed jaar.", "Lieve mam, het is een vreemd jaar geweest, maar wel een goed jaar.", "Lieve mam, het was een raar jaar, maar een goed jaar.", "Lieve mama, het was een vreemd jaar, maar een goed jaar."]},
+    {"en": "In January the water came into the warehouse, and we had to leave.", "x": "In januari kwam het water in het pakhuis, en we moesten weg.", "alts": ["In januari kwam het water het pakhuis in, en we moesten weg.", "In januari kwam het water in het pakhuis en we moesten weg.", "In januari kwam het water het pakhuis binnen, en we moesten weg.", "In januari kwam het water in het pakhuis, en wij moesten weg.", "In januari kwam het water in het pakhuis, en we moesten eruit.", "In januari kwam het water in het pakhuis, en we moesten vertrekken."]},
+    {"en": "Now we work in Willemien's garage, and the permit has been granted.", "x": "Nu werken we in de garage van Willemien, en de vergunning is verleend.", "alts": ["Nu werken we in Willemiens garage, en de vergunning is verleend.", "Nu werken we in de garage van Willemien en de vergunning is verleend.", "Nu werken wij in de garage van Willemien, en de vergunning is verleend.", "We werken nu in de garage van Willemien, en de vergunning is verleend.", "Nu werken we in de garage van Willemien, en we hebben de vergunning gekregen."]},
+    {"en": "I had been afraid that the neighbours would be against us.", "x": "Ik was bang geweest dat de buren tegen ons zouden zijn.", "alts": ["Ik was bang dat de buren tegen ons zouden zijn.", "Ik was eerst bang dat de buren tegen ons zouden zijn.", "Ik was bang geweest dat de buren tegen ons waren."]},
+    {"en": "But yesterday Erik played the cello in the lane, for everyone.", "x": "Maar gisteren speelde Erik cello in de steeg, voor iedereen.", "alts": ["Maar gisteren speelde Erik in de steeg cello, voor iedereen.", "Maar gisteren speelde Erik cello in de steeg voor iedereen.", "Maar gisteren speelde Erik in de steeg cello voor iedereen.", "Maar gisteren heeft Erik cello gespeeld in de steeg, voor iedereen.", "Maar gisteren heeft Erik in de steeg cello gespeeld, voor iedereen.", "Maar gisteren speelde Erik op de cello in de steeg, voor iedereen."]},
+    {"en": "Willemien is staying in her house, and from now on Lida will come and stay every summer.", "x": "Willemien blijft in haar huis, en Lida komt voortaan elke zomer logeren.", "alts": ["Willemien blijft in haar huis en Lida komt voortaan elke zomer logeren.", "Willemien blijft in haar huis, en voortaan komt Lida elke zomer logeren.", "Willemien blijft in haar huis, en Lida komt vanaf nu elke zomer logeren.", "Willemien blijft in haar huis, en Lida komt voortaan iedere zomer logeren.", "Willemien blijft in haar huis, en Lida komt voortaan elke zomer bij haar logeren."]},
+    {"en": "And Daan? I had never thought that I would be so happy here.", "x": "En Daan? Ik had nooit gedacht dat ik hier zo gelukkig zou worden.", "alts": ["En Daan? Ik had nooit gedacht dat ik hier zo gelukkig zou zijn.", "En Daan? Ik had nooit gedacht dat ik hier zo blij zou zijn.", "En Daan? Ik had nooit gedacht dat ik zo gelukkig zou worden hier."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-18-b1",
+   "title": "A year of Dutch",
+   "sents": [
+    {"x": "Een jaar geleden kon ik deze tekst nog niet schrijven.", "en": "A year ago I couldn't write this text yet."},
+    {"x": "De cursus was soms moeilijk, maar ik ben toch doorgegaan.", "en": "The course was sometimes hard, but I kept going all the same."},
+    {"x": "Elke dag heb ik een half uur geoefend, meestal 's ochtends voor mijn werk.", "en": "Every day I practised for half an hour, usually in the morning before work."},
+    {"x": "Als ik meer tijd had, zou ik elke maand een Nederlands boek lezen.", "en": "If I had more time, I'd read a Dutch book every month."},
+    {"x": "Nu lees ik vooral de krant.", "en": "Now I mostly read the paper."},
+    {"x": "Ik verheug me op het examen, en ik denk dat ik er klaar voor ben.", "en": "I'm looking forward to the exam, and I think I'm ready for it."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-18-sc1",
+   "title": "Eight situations",
+   "brief": "Practice for the speaking part. Eight situations, one answer each. Short ones want one or two sentences; Middle ones three to five. Say u to staff and strangers, je to friends.",
+   "turns": [
+    {"npc": "Uw afspraak is verzet naar donderdag, kwart over twee, in kamer veertien.", "npcEn": "Your appointment has been moved to Thursday, a quarter past two, in room fourteen.", "intent": "(Short) You're at the town hall and didn't catch all of it. Ask the employee to say it again.", "accept": ["Sorry, dat heb ik niet goed verstaan. Kunt u het herhalen?", "Pardon, hoe laat zei u? Kunt u dat nog een keer zeggen?", "Neemt u me niet kwalijk, wilt u dat herhalen?"], "free": true, "require": [
+     {"label": "ask her to say it again", "type": "regex", "pattern": "herhalen|nog een keer|nog eens|wat zei u|hoe laat zei u|pardon|verstaan|verstond|begreep|begrijp"},
+     {"type": "question", "label": "ask a question, with its question mark"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Klantenservice, goedemiddag. Waarmee kan ik u helpen?", "npcEn": "Customer service, good afternoon. How can I help you?", "intent": "(Middle) Complain: the table you ordered came yesterday with a big scratch on the top. Say what you want.", "accept": ["Goedemiddag. Gisteren is mijn tafel geleverd, maar er zit een grote kras in het blad. Ik ben daar niet blij mee. Ik wil graag een nieuwe tafel, of mijn geld terug.", "Goedemiddag, ik bel met een klacht. De tafel die ik heb besteld, is gisteren bezorgd met een kras erin. Kunt u een nieuwe sturen?"], "free": true, "require": [
+     {"label": "the table", "type": "regex", "pattern": "tafel"},
+     {"label": "what's wrong: een kras, beschadigd", "type": "regex", "pattern": "kras|beschadigd|kapot|schade|deuk"},
+     {"label": "what you want: a new one, your money back, a repair", "type": "regex", "pattern": "nieuwe|geld terug|terugbetal|ruilen|omruilen|repar|maken|oplossing|korting"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Ik twijfel of ik dat oude huis aan de rivier moet kopen. Wat zou jij doen?", "npcEn": "I'm not sure whether I should buy that old house by the river. What would you do?", "intent": "(Middle) Give your friend advice, with a reason.", "accept": ["Ik zou het eerst goed laten keuren. Oude huizen hebben vaak verborgen gebreken. En vraag of de kelder weleens nat is geweest, want het ligt aan de rivier.", "Als ik jou was, zou ik het niet meteen doen. Kijk eerst wat de verzekering betaalt bij hoog water. Daarna kun je beslissen."], "free": true, "require": [
+     {"label": "advice: ik zou, als ik jou was", "type": "regex", "pattern": "\\bzou\\b|als ik jou was|moet je|kun je beter|raad je"},
+     {"label": "a reason: want, omdat", "type": "regex", "pattern": "\\b(want|omdat|daarom|anders)\\b|kelder|water|verzeker"},
+     {"label": "say je to a friend", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Hoe werkt dat eigenlijk, een losse stoelpoot opnieuw lijmen?", "npcEn": "How does it work, actually, gluing a loose chair leg back?", "intent": "(Middle) Explain it in three steps, with eerst, daarna and ten slotte.", "accept": ["Eerst haal je de poot eruit en maak je de oude lijm schoon. Daarna doe je nieuwe lijm erop en zet je de poot vast met een klem. Ten slotte laat je de lijm een nacht drogen.", "Eerst wordt de oude lijm verwijderd. Daarna wordt de poot gelijmd en vastgezet. Ten slotte moet de lijm een nacht uitharden."], "free": true, "require": [
+     {"label": "eerst", "type": "regex", "pattern": "\\beerst\\b"},
+     {"label": "daarna, dan, vervolgens", "type": "regex", "pattern": "daarna|\\bdan\\b|vervolgens"},
+     {"label": "ten slotte, tot slot", "type": "regex", "pattern": "ten slotte|tot slot|als laatste|tenslotte"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Wat vindt u van het plan voor een autoluwe straat?", "npcEn": "What do you think of the plan for a low-traffic street?", "intent": "(Short) Give your opinion with a reason.", "accept": ["Ik ben ervoor, want dan wordt de straat veiliger voor kinderen.", "Volgens mij is het een goed plan, maar bestelbussen moeten er wel kunnen komen.", "Ik ben ertegen, omdat ik mijn auto nodig heb."], "free": true, "require": [
+     {"label": "your opinion", "type": "regex", "pattern": "\\bvind\\b|volgens mij|\\b(er)?voor\\b|\\b(er)?tegen\\b|\\beens\\b|naar mijn mening|goed plan|slecht plan"},
+     {"label": "a reason: want, omdat, maar", "type": "regex", "pattern": "\\b(want|omdat|maar|doordat|daarom)\\b"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Wat zei Mila net aan de telefoon?", "npcEn": "What did Mila just say on the phone?", "intent": "(Short) Pass it on: she said she would come at nine tomorrow.", "accept": ["Ze zei dat ze morgen om negen uur zou komen.", "Mila zei dat ze morgen om negen uur komt.", "Ze zegt dat ze morgen om negen uur komt."], "free": true, "require": [
+     {"label": "she said: ze zei, ze zegt", "type": "regex", "pattern": "\\bzei\\b|\\bzegt\\b"},
+     {"label": "at nine", "type": "regex", "pattern": "negen|\\b9\\b"},
+     {"label": "tomorrow", "type": "regex", "pattern": "morgen"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Tandartspraktijk, goedemorgen.", "npcEn": "Dental practice, good morning.", "intent": "(Short) Make an appointment for a check-up next week.", "accept": ["Goedemorgen, ik wil graag een afspraak maken voor een controle volgende week.", "Goedemorgen. Kan ik volgende week een afspraak maken voor een controle?"], "free": true, "require": [
+     {"label": "an appointment", "type": "regex", "pattern": "afspraak"},
+     {"label": "next week", "type": "regex", "pattern": "volgende week|maandag|dinsdag|woensdag|donderdag|vrijdag"},
+     {"label": "say u, not je", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(je|jij|jou|jouw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]},
+    {"npc": "Zo, alle stoelen staan weer binnen. Wat een dag.", "npcEn": "There, all the chairs are back inside. What a day.", "intent": "(Middle) Daan helped you with the chairs all day at the open day. Thank him, and say what it meant to you.", "accept": ["Dank je wel voor al je hulp vandaag. Je hebt de hele dag stoelen gesjouwd. Het betekent veel voor me dat je er was.", "Bedankt, Daan. Je hebt de hele dag stoelen gesjouwd. Ik vond het heel fijn dat je er was, en ik ben je echt dankbaar."], "free": true, "require": [
+     {"label": "thank him", "type": "regex", "pattern": "dank|bedankt"},
+     {"label": "what he did: de stoelen, je hulp", "type": "regex", "pattern": "stoel|hulp|geholpen|helpen|gesjouwd"},
+     {"label": "say je to a friend", "type": "regex", "pattern": "^(?![\\s\\S]*\\b(u|uw)\\b)"},
+     {"type": "proof", "label": "the right forms"}
+    ]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-18-k1",
+   "title": "B1 speaking practice",
+   "brief": "Practice for the speaking part. Short questions want one or two sentences; Middle ones three to five. Each question says which it is. Answer the question you're asked, in full sentences, with a reason.",
+   "prompts": [
+    {"role": "ask", "en": "You're at the town hall and didn't understand what the employee said. What do you say? (Short)", "hints": ["Sorry, ik heb het niet begrepen.", "Kunt u het herhalen?"], "model": [{"x": "Sorry, ik heb het niet goed begrepen. Kunt u het nog een keer zeggen?", "en": "Sorry, I didn't quite understand. Could you say it again?"}]},
+    {"x": "Kom je zaterdag ook naar het straatfeest?", "en": "Are you coming to the street party on Saturday too? Answer and give a reason. (Short)", "s": "Buurman", "hints": ["Ja, graag, want ...", "Nee, helaas, want ..."], "model": [{"x": "Nee, helaas, want zaterdag moet ik werken.", "en": "No, I'm afraid not, because I have to work on Saturday."}, {"x": "Maar ik kom 's avonds even langs.", "en": "But I'll drop by in the evening."}]},
+    {"x": "Hoe vaak sport u per week?", "en": "How often do you exercise a week? (Short)", "s": "Sanne", "hints": ["Ik sport ... keer per week.", "Ik fiets elke dag naar ..."], "model": [{"x": "Ik sport twee keer per week, en ik fiets elke dag naar mijn werk.", "en": "I exercise twice a week, and I cycle to work every day."}]},
+    {"role": "ask", "en": "A colleague asks what the manager said in the meeting. The manager said the meeting next week is cancelled. Pass it on in one sentence. (Short)", "hints": ["Ze zei dat ...", "gaat niet door"], "model": [{"x": "Ze zei dat het overleg van volgende week niet doorgaat.", "en": "She said that next week's meeting isn't going ahead."}]},
+    {"x": "Hoe heb je dit jaar Nederlands geleerd, en wat hielp het meest?", "en": "How did you learn Dutch this year, and what helped most? (Middle)", "s": "Daan", "hints": ["Ik heb elke dag ...", "Het meest hielp ...", "omdat ..."], "model": [{"x": "Ik heb elke dag een half uur geoefend, meestal met een cursus op de computer.", "en": "I practised for half an hour every day, usually with a course on the computer."}, {"x": "Daarnaast las ik elke week een artikel in de krant.", "en": "I also read an article in the paper every week."}, {"x": "Het meest hielp het praten met mijn buren, omdat ik dan echt moest luisteren.", "en": "What helped most was talking to my neighbours, because then I really had to listen."}]},
+    {"x": "Mijn vriendin wil een oud huis kopen. Wat zou jij haar aanraden?", "en": "My friend wants to buy an old house. What would you advise her? (Middle)", "s": "Lida", "hints": ["Ik zou ...", "Als ik haar was, ...", "want ..."], "model": [{"x": "Ik zou haar aanraden om het huis eerst goed te laten keuren.", "en": "I'd advise her to have the house properly surveyed first."}, {"x": "Bij een oud huis zijn de kosten vaak hoger dan je denkt.", "en": "With an old house the costs are often higher than you think."}, {"x": "Als ik haar was, zou ik ook met de buren praten, want die weten veel.", "en": "If I were her, I'd also talk to the neighbours, because they know a lot."}]},
+    {"x": "Moeten winkels op zondag open zijn? Geef je mening met twee redenen.", "en": "Should shops be open on Sundays? Give your opinion with two reasons. (Middle)", "s": "Joost", "hints": ["Ik vind dat ...", "Ten eerste ...", "Bovendien ...", "Aan de andere kant ..."], "model": [{"x": "Ik vind dat winkels op zondag open mogen zijn.", "en": "I think shops should be allowed to open on Sundays."}, {"x": "Ten eerste werken veel mensen door de week, en dan hebben ze geen tijd.", "en": "Firstly, a lot of people work during the week, and then they have no time."}, {"x": "Bovendien is het goed voor de winkels in het centrum.", "en": "What's more, it's good for the shops in the centre."}, {"x": "Aan de andere kant moet niemand op zondag hoeven werken als hij dat niet wil.", "en": "On the other hand, nobody should have to work on Sunday if they don't want to."}]},
+    {"x": "Vertel eens over een dag waarop iets misging. Wat had je daarvoor gedaan?", "en": "Tell me about a day when something went wrong. What had you done before? (Middle)", "s": "Willemien", "hints": ["Op een ochtend ...", "Ik had ... al ...", "Toen ..."], "model": [{"x": "Vorig jaar wilde ik op mijn verjaardag een taart bakken.", "en": "Last year I wanted to bake a cake on my birthday."}, {"x": "Ik had de avond ervoor alle boodschappen al gedaan.", "en": "I had done all the shopping the evening before."}, {"x": "Maar toen ik de oven aanzette, bleek hij kapot te zijn.", "en": "But when I switched the oven on, it turned out to be broken."}, {"x": "Uiteindelijk hebben we taart bij de bakker gehaald.", "en": "In the end we got a cake from the baker's."}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-18-w1",
+   "title": "Practice paper: a short message",
+   "prompt": "Practice paper, writing. You have an appointment at the town hall on Thursday morning, but you can't come. Write a short email: apologise, say why, and propose another day and time. Say u. 50 to 90 words.",
+   "minWords": 50,
+   "maxWords": 90,
+   "plan": ["Geachte mevrouw ... or Beste mevrouw ...,", "Your appointment, and that you can't come", "Why, with omdat or want", "Sorry", "Another day and time", "Met vriendelijke groet, your name"],
+   "checks": [
+    {"label": "At least 50 words", "type": "minWords", "n": 50},
+    {"label": "Say sorry: excuses, helaas, het spijt me", "type": "regex", "pattern": "excuses|sorry|helaas|spijt|jammer"},
+    {"label": "Why, with omdat or want", "type": "regex", "pattern": "\\b(omdat|want)\\b"},
+    {"label": "Another day and time", "type": "regex", "pattern": "maandag|dinsdag|woensdag|donderdag|vrijdag|volgende week|een andere dag|ander moment"},
+    {"label": "Say u: u, uw", "type": "regex", "pattern": "\\b(u|uw)\\b"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Geachte mevrouw De Vries, ik heb donderdag om 10.00 uur een afspraak met u op het gemeentehuis. Helaas kan ik niet komen, omdat mijn dochter ziek is en ik thuis moet blijven. Mijn excuses daarvoor. Zou ik volgende week dinsdag om 10.00 uur kunnen komen? Woensdagmiddag kan ook. Wilt u mij laten weten of dat past? Met vriendelijke groet, Tom Smeets"
+  },
+  {
+   "id": "b1-18-w2",
+   "title": "Practice paper: a short text",
+   "prompt": "Practice paper, writing. Write a short text for the newsletter of your club or neighbourhood about an event you organised or went to: what happened, what you thought of it and why, and what will happen next time. 100 to 150 words.",
+   "minWords": 100,
+   "maxWords": 150,
+   "plan": ["A title", "What the event was, when and where", "What happened", "What you thought of it, and why", "What will happen next time"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "What happened: the past", "type": "regex", "pattern": "\\b(was|waren|kwam|kwamen|werd|werden|speelde|speelden|had|hadden)\\b|\\bge\\w+[dtn]\\b"},
+    {"label": "What you thought: ik vond", "type": "regex", "pattern": "\\bvond\\b|volgens mij|\\bleuk|\\bmooi|gezellig|jammer"},
+    {"label": "Why: omdat, want", "type": "regex", "pattern": "\\b(omdat|want|doordat)\\b"},
+    {"label": "Next time: volgend jaar, de volgende keer", "type": "regex", "pattern": "volgend jaar|volgende keer|volgende maand|in de toekomst|\\bzal\\b|\\bgaan\\b|\\bwillen we\\b|\\bwordt\\b"},
+    {"type": "proof", "label": "the right forms"}
+   ],
+   "model": "Buurtfeest in de Molenstraat. Afgelopen zaterdag werd in onze straat voor het eerst een buurtfeest gehouden. Ik had het samen met twee buren georganiseerd. Om drie uur werden de tafels buiten gezet, en iedereen nam iets te eten mee. De kinderen speelden op straat, want er mochten die dag geen auto's door. 's Avonds speelde een buurman gitaar. Ik vond het een heel mooie dag, omdat ik buren heb leren kennen die ik nog nooit had gesproken. Er kwamen ongeveer zestig mensen, veel meer dan we hadden verwacht. Volgend jaar willen we het feest weer organiseren, maar dan met een kraam voor de kinderen. Als het regent, kunnen we naar het buurthuis."
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "\"The ribbon has been cut\": which one?", "options": ["Het lint is doorgeknipt geworden.", "Het lint is doorgeknipt.", "Het lint heeft doorgeknipt."], "answer": 1, "why": "The perfect passive: is + participle.", "lesson": "b1-18-l1"},
+  {"kind": "choose", "q": "Is Ingrid sure she'll come?", "x": "Ingrid zei dat ze misschien zou komen.", "options": ["Yes.", "She isn't coming.", "No, maybe."], "answer": 2, "why": "Misschien = maybe.", "lesson": "b1-18-l1"},
+  {"kind": "gap", "q": "De nieuwe stoelen ___ volgende week geleverd. (worden)", "x": "worden", "en": "The new chairs will be delivered next week.", "why": "More than one: worden.", "lesson": "b1-18-l1"},
+  {"kind": "gap", "q": "Ik heb mijn fiets bij de fietsenmaker laten ___. (repareren)", "x": "repareren", "en": "I had my bike repaired at the bike shop.", "why": "After laten: the infinitive.", "lesson": "b1-18-l1"},
+  {"kind": "type", "en": "If I were you, I'd buy it.", "x": "Als ik jou was, zou ik het kopen.", "alts": ["Ik zou het kopen als ik jou was.", "Als ik jou was, zou ik het wel kopen."], "why": "Als ik jou was, zou ik ...", "lesson": "b1-18-l1"},
+  {"kind": "type", "en": "The chairs had already been sold.", "x": "De stoelen waren al verkocht.", "alts": ["De stoelen waren allemaal al verkocht."], "why": "The past perfect passive: waren + participle.", "lesson": "b1-18-l1"},
+  {"kind": "fix", "bad": "Ik heb het niet gekund vinden.", "x": "Ik heb het niet kunnen vinden.", "en": "I couldn't find it.", "why": "A modal in the perfect: the infinitive.", "lesson": "b1-18-l1"},
+  {"kind": "order", "en": "We had never seen so many people.", "x": "We hadden nog nooit zoveel mensen gezien.", "alts": ["We hadden nog nooit zo veel mensen gezien."], "why": "The past perfect: hadden ... gezien.", "lesson": "b1-18-l1"},
+  {"kind": "choose", "q": "\"Although it was cold, a lot of people came\": which one?", "options": ["Hoewel het koud was, er kwamen veel mensen.", "Hoewel was het koud, kwamen er veel mensen.", "Hoewel het koud was, kwamen er veel mensen."], "answer": 2, "why": "A clause first, then the verb.", "lesson": "b1-18-l2"},
+  {"kind": "choose", "q": "How many are left?", "x": "Er zijn er nog twee over.", "options": ["none", "twelve", "two"], "answer": 2, "why": "Twee = two.", "lesson": "b1-18-l2"},
+  {"kind": "gap", "q": "Ik kon niet komen, omdat ___. (ik, moeten, werken)", "x": "ik moest werken", "en": "I couldn't come because I had to work.", "why": "Verb last after omdat, in the past.", "lesson": "b1-18-l2"},
+  {"kind": "gap", "q": "Ik verheug me ___ dat ik je weer zie.", "x": "erop", "en": "I'm looking forward to seeing you again.", "why": "Zich verheugen op: erop points to the dat clause.", "lesson": "b1-18-l2"},
+  {"kind": "fix", "bad": "Hij heeft heimwee voor Ierland.", "x": "Hij heeft heimwee naar Ierland.", "en": "He's homesick for Ireland.", "why": "Heimwee hebben naar.", "lesson": "b1-18-l2"},
+  {"kind": "type", "en": "She's coming to stay next week.", "x": "Ze komt volgende week logeren.", "alts": ["Volgende week komt ze logeren.", "Zij komt volgende week logeren.", "Volgende week komt zij logeren."], "why": "Komen logeren.", "lesson": "b1-18-l2"},
+  {"kind": "type", "en": "I've bought two.", "x": "Ik heb er twee gekocht.", "alts": ["Ik heb er al twee gekocht."], "why": "A number on its own takes er.", "lesson": "b1-18-l2"},
+  {"kind": "choose", "q": "You passed. What do you say?", "options": ["Ik ben geslaagd.", "Ik ben gezakt.", "Ik heb gepasst."], "answer": 0, "why": "Slagen = to pass.", "lesson": "b1-18-l3"},
+  {"kind": "choose", "q": "Which part of the exam is this?", "x": "Bij dit onderdeel zet je een koptelefoon op.", "options": ["writing", "listening", "reading"], "answer": 1, "why": "De koptelefoon = headphones: listening.", "lesson": "b1-18-l3"},
+  {"kind": "gap", "q": "Ik heb voor lezen een ___ gehaald.", "x": "voldoende", "en": "I got a pass for reading.", "why": "Een voldoende halen = to get a pass.", "lesson": "b1-18-l3"},
+  {"kind": "type", "en": "I'm doing a practice exam.", "x": "Ik maak een oefenexamen.", "alts": ["Ik doe een oefenexamen.", "Ik ben een oefenexamen aan het maken."], "why": "Een oefenexamen maken.", "lesson": "b1-18-l3"},
+  {"kind": "type", "en": "Which part is the hardest?", "x": "Welk onderdeel is het moeilijkst?", "alts": ["Welk onderdeel is het moeilijkste?", "Welk examenonderdeel is het moeilijkst?", "Welk deel is het moeilijkst?", "Welk onderdeel is het zwaarst?"], "why": "Het onderdeel: welk.", "lesson": "b1-18-l3"},
+  {"kind": "fix", "bad": "Zij heeft voor alle onderdelen geslaagd.", "x": "Zij is voor alle onderdelen geslaagd.", "alts": ["Ze is voor alle onderdelen geslaagd."], "en": "She has passed all the parts.", "why": "Slagen takes zijn.", "lesson": "b1-18-l3"},
+  {"kind": "choose", "q": "How many times do you hear each fragment?", "x": "Je hoort elk fragment maar één keer.", "options": ["once", "twice", "as often as you like"], "answer": 0, "why": "Eén keer = once.", "lesson": "b1-18-l3"}
+ ]
+}

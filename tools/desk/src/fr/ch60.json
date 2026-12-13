@@ -1,0 +1,1194 @@
+{
+  "id": "b2-14",
+  "band": "B2",
+  "n": 14,
+  "title": "She washed her hands, they spoke",
+  "goal": "Agree past participles in the hard cases: pronominal verbs with an object after them, verbs whose se means to each other, durations and prices, en, fait and laissé + infinitive; reread a text for agreement; the topic is school, exams and university.",
+  "canDo": [
+    "agree a pronominal verb when se is a direct object (elle s'est lavée) and not when an object follows or se means to each other (elle s'est lavé les mains, ils se sont parlé)",
+    "agree the pronominal verbs where se is no object with the subject: elle s'est souvenue, elles se sont tues",
+    "leave the participle unagreed after a duration or a price, en, fait + infinitive and an impersonal verb: les heures qu'il a dormi",
+    "reread a text for agreement in a set order",
+    "talk about school, exams, university and training",
+    "follow an interview on choosing a path and a talk heard once"
+  ],
+  "lessons": [
+    {
+      "id": "b2-14-l1",
+      "title": "She washed, she washed her hands",
+      "canDo": "agree the past participle of pronominal verbs",
+      "intro": "Pronominal verbs take être, but their past participle agrees like one with avoir: with a direct object placed before it. So ask what se is: the direct object, an indirect object (to each other, to herself), or no object at all.",
+      "words": [
+        { "x": "se taire", "en": "to be quiet, to say nothing" },
+        { "x": "s'apercevoir de", "en": "to notice" },
+        { "x": "se réjouir de", "en": "to be delighted at" },
+        { "x": "se succéder", "en": "to follow one another" },
+        { "x": "se plaire", "en": "to like each other, to like it (somewhere)" },
+        { "x": "se déplaire", "en": "to dislike it (somewhere)" },
+        { "x": "s'évanouir", "en": "to faint" },
+        { "x": "se repentir de", "en": "to repent of" },
+        { "x": "une règle d'accord", "en": "an agreement rule" },
+        { "x": "s'entraider", "en": "to help each other" },
+        { "x": "un complément d'objet indirect", "en": "an indirect object" },
+        { "x": "se brouiller", "en": "to fall out" },
+        { "x": "variable", "en": "variable, that changes" },
+        { "x": "se croiser", "en": "to pass each other, to meet by chance" },
+        { "x": "s'épauler", "en": "to support each other" },
+        { "x": "un pronom réfléchi", "en": "a reflexive pronoun" },
+        { "x": "se cogner", "en": "to bump oneself" },
+        { "x": "un piège", "en": "a trap" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "se as the object, or an object after the verb" },
+        { "t": "table", "head": ["French", "In English", "What se is"], "rows": [
+          ["Elle s'est lavée.", "She washed.", "the direct object: agree"],
+          ["Ils se sont levés à six heures.", "They got up at six.", "the direct object: agree"],
+          ["Elles se sont vues hier.", "They saw each other yesterday.", "the direct object: agree"],
+          ["Elle s'est lavé les mains.", "She washed her hands.", "to herself; les mains comes after: no agreement"],
+          ["Elle s'est cassé la hanche.", "She broke her hip.", "to herself; la hanche comes after: no agreement"],
+          ["Ils se sont acheté une maison.", "They bought themselves a house.", "for themselves; une maison comes after"],
+          ["les mains qu'elle s'est lavées", "the hands she washed", "que = les mains, before the verb: agree"],
+          ["la maison qu'ils se sont achetée", "the house they bought", "que = la maison, before the verb: agree"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "Put the sentence with avoir to find the object: <i>elle a lavé qui ?</i> Herself, so <i>lavée</i>. <i>Elle a lavé quoi ?</i> Her hands, which come after, so <i>lavé</i>. A body part takes <i>le, la, les</i>, not a possessive: <i>elle s'est cassé la hanche</i>." },
+        { "t": "h", "text": "se means to each other: never agree" },
+        { "t": "p", "html": "These verbs take <i>à</i> (<i>parler à quelqu'un</i>), so <i>se</i> is an indirect object and the participle never changes." },
+        { "t": "list", "items": [
+          "<i>ils se sont parlé</i>: they spoke to each other",
+          "<i>elles se sont téléphoné</i>: they phoned each other",
+          "<i>ils se sont souri</i>: they smiled at each other",
+          "<i>ils se sont plu</i>: they liked each other",
+          "<i>les mois se sont succédé</i>: the months followed one another",
+          "<i>ils se sont menti</i>: they lied to each other",
+          "<i>elles se sont écrit</i>: they wrote to each other",
+          "<i>elles se sont ressemblé</i>: they looked alike",
+          "<i>ils se sont dit bonjour, ils se sont demandé pourquoi</i>: they said hello, they wondered why"
+        ] },
+        { "t": "p", "html": "<i>Se rendre compte</i> never agrees either: <i>compte</i> is the object. <i>Elle s'est rendu compte de son erreur.</i>" },
+        { "t": "h", "text": "se is no object: agree with the subject" },
+        { "t": "p", "html": "Some verbs exist only with <i>se</i>, or <i>se</i> is not an object at all. The participle agrees with the subject." },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["Elle s'est souvenue de tout.", "She remembered everything."],
+          ["Ils se sont aperçus de l'erreur.", "They noticed the mistake."],
+          ["Elles se sont tues.", "They fell silent."],
+          ["Elles se sont moquées de lui.", "They made fun of him."],
+          ["Elle s'est réjouie de la nouvelle.", "She was delighted at the news."],
+          ["Elle s'est évanouie.", "She fainted."],
+          ["Ils se sont enfuis.", "They ran away."]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "<i>Se faire</i> + infinitive never agrees: <i>elle s'est fait opérer.</i>" },
+        { "t": "h", "text": "This unit's verbs" },
+        { "t": "table", "head": ["Verb", "Present", "Perfect", "Subjunctive"], "rows": [
+          ["se taire (to be quiet)", "je me tais, il se tait, nous nous taisons", "il s'est tu, elle s'est tue", "que je me taise"],
+          ["s'apercevoir de (to notice)", "je m'aperçois, nous nous apercevons, ils s'aperçoivent", "il s'est aperçu, elle s'est aperçue", "que je m'aperçoive"],
+          ["se moquer de (to make fun of)", "je me moque, nous nous moquons", "il s'est moqué, elles se sont moquées", "que je me moque"],
+          ["se réjouir de (to be delighted at)", "je me réjouis, nous nous réjouissons", "il s'est réjoui, elle s'est réjouie", "que je me réjouisse"],
+          ["laver (to wash)", "je lave, nous lavons", "j'ai lavé, elle s'est lavée, elle s'est lavé les mains", "que je lave"]
+        ], "targetCols": [1, 2, 3] },
+        { "t": "p", "html": "<i>S'apercevoir</i> goes like <i>recevoir</i>: <i>ç</i> before <i>o</i> and <i>u</i>. <i>Se réjouir</i> goes like <i>finir</i>, and takes <i>que</i> + subjunctive: <i>Je me réjouis que tu restes.</i>" },
+        { "t": "ex", "items": [
+          { "x": "Jeanne s'est cassé la hanche sur le verglas.", "en": "Jeanne broke her hip on the black ice." },
+          { "x": "Inès et Mathis se sont parlé pendant une heure.", "en": "Inès and Mathis talked to each other for an hour." },
+          { "x": "Quand Lucien est entré, elles se sont tues.", "en": "When Lucien came in, they fell silent." },
+          { "x": "Elle s'est rendu compte qu'il était déjà minuit.", "en": "She realised it was already midnight." },
+          { "x": "Les lettres qu'ils se sont écrites sont dans une boîte.", "en": "The letters they wrote to each other are in a box." },
+          { "x": "Les deux apprentis se sont entraidés tout l'hiver.", "en": "The two apprentices helped each other all winter." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Elle s'est lavée les mains</i> is wrong: <i>Elle s'est lavé les mains.</i><br><i>Ils se sont parlés</i> is wrong: <i>Ils se sont parlé.</i><br><i>Elle s'est rendue compte</i> is wrong: <i>Elle s'est rendu compte.</i>" }
+      ],
+      "rules": [
+        "se is the direct object: agree with it (elle s'est lavée)",
+        "A direct object after the verb: no agreement (elle s'est lavé les mains); before it: agree (les mains qu'elle s'est lavées)",
+        "se means to each other (parler à, plaire à, succéder à): never agree (ils se sont parlé)",
+        "se is no object (se souvenir, se taire, s'apercevoir, se moquer): agree with the subject (elles se sont tues)",
+        "se rendre compte and se faire + infinitive never agree"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Elle s'est ___ les mains avant de manger.", "options": ["lavée", "lavées", "lavé"], "answer": 2, "why": "Les mains comes after the verb: no agreement." },
+            { "q": "Ils se sont ___ pendant tout le dîner.", "options": ["parlé", "parlés", "parlée"], "answer": 0, "why": "Parler à: se means to each other, so no agreement." },
+            { "q": "Qu'est-ce qui lui est arrivé ?", "en": "What happened to her?", "x": "Elle s'est cassé le poignet en tombant.", "options": ["Elle a cassé la montre de quelqu'un.", "Elle a maintenant le poignet cassé.", "Elle a failli tomber dans la rue."], "optionsEn": ["She broke someone's watch.", "Her wrist is broken now.", "She nearly fell in the street."], "answer": 1, "why": "Se casser le poignet = to break one's wrist." },
+            { "q": "Qui a parlé à qui ?", "en": "Who spoke to whom?", "x": "Lucien et Jeanne se sont parlé toute la soirée.", "options": ["Ils ont parlé l'un à l'autre.", "Lucien a parlé seul, sans réponse.", "Jeanne a parlé de Lucien à une amie."], "optionsEn": ["They talked to each other.", "Lucien talked alone, with no answer.", "Jeanne talked about Lucien to a friend."], "answer": 0, "why": "Se parler = to speak to each other." },
+            { "q": "Quand Lucien est entré, elles se sont ___.", "options": ["tues", "tu", "tais"], "answer": 0, "why": "Se taire: se is no object, so agree with elles: tues." },
+            { "q": "Que s'est-il passé ?", "en": "What happened?", "x": "Les semaines se sont succédé sans nouvelles de Mathis.", "options": ["Mathis a écrit toutes les semaines.", "Mathis est revenu au bout d'une semaine.", "Des semaines ont passé, sans un mot."], "optionsEn": ["Mathis wrote every week.", "Mathis came back after a week.", "Weeks went by without a word."], "answer": 2, "why": "Se succéder = to follow one another." },
+            { "q": "La maison qu'ils se sont ___ est au bord du Doubs.", "options": ["acheté", "achetés", "achetée"], "answer": 2, "why": "Que = la maison, placed before the verb: achetée." },
+            { "q": "You want to say: she realised her mistake.", "options": ["Elle s'est rendue compte de son erreur.", "Elle s'est rendu compte de son erreur.", "Elle a réalisé son erreur."], "answer": 1, "why": "Se rendre compte never agrees; réaliser means to carry out." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Agree or not",
+          "help": "Write the past participle of the verb in brackets, agreed if it must be.",
+          "items": [
+            { "q": "Elle s'est ___ les cheveux ce matin. (laver)", "x": "lavé", "en": "She washed her hair this morning.", "why": "Les cheveux comes after: no agreement." },
+            { "q": "Inès et Nina se sont ___ très tôt. (lever)", "x": "levées", "en": "Inès and Nina got up very early.", "why": "Se is the direct object: agree with Inès et Nina." },
+            { "q": "Ils se sont ___ au téléphone hier soir. (parler)", "x": "parlé", "en": "They talked on the phone last night.", "why": "Parler à: no agreement." },
+            { "q": "Elle s'est ___ compte qu'il était tard. (rendre)", "x": "rendu", "en": "She realised it was late.", "why": "Se rendre compte never agrees." },
+            { "q": "Les deux femmes se sont ___ dès le premier jour. (plaire)", "x": "plu", "en": "The two women liked each other from the first day.", "why": "Plaire à: no agreement." },
+            { "q": "Quand le directeur est entré, elles se sont ___. (taire)", "x": "tues", "en": "When the head came in, they fell silent.", "why": "Se taire: agree with the subject." },
+            { "q": "Elle s'est ___ de son erreur trop tard. (apercevoir)", "x": "aperçue", "en": "She noticed her mistake too late.", "why": "S'apercevoir: agree with the subject, with ç before u." },
+            { "q": "Les lettres qu'ils se sont ___ sont dans une boîte. (écrire)", "x": "écrites", "en": "The letters they wrote to each other are in a box.", "why": "Que = les lettres, before the verb: écrites." },
+            { "q": "Ils se sont ___ dans la rue sans se dire bonjour. (croiser)", "x": "croisés", "en": "They passed each other in the street without saying hello.", "why": "Croiser quelqu'un: se is the direct object." },
+            { "q": "Jeanne s'est ___ contre la porte de l'atelier. (cogner)", "x": "cognée", "en": "Jeanne bumped into the workshop door.", "why": "No object after the verb: se is the object, cognée." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "She washed her hands.", "x": "Elle s'est lavé les mains.", "why": "Les mains comes after: lavé." },
+            { "en": "They spoke to each other on the phone.", "x": "Ils se sont parlé au téléphone.", "alts": ["Elles se sont parlé au téléphone.", "Ils se sont parlé par téléphone.", "Elles se sont parlé par téléphone."], "why": "Parler à: no agreement." },
+            { "en": "She realised it was late.", "x": "Elle s'est rendu compte qu'il était tard.", "alts": ["Elle s'est aperçue qu'il était tard."], "why": "Se rendre compte never agrees." },
+            { "en": "They fell silent. (two women)", "x": "Elles se sont tues.", "why": "Se taire: tues." },
+            { "en": "The months followed one another.", "x": "Les mois se sont succédé.", "why": "Succéder à: no agreement." },
+            { "en": "She broke her hip on the black ice.", "x": "Elle s'est cassé la hanche sur le verglas.", "alts": ["Elle s'est fracturé la hanche sur le verglas.", "Elle s'est cassé la hanche sur la glace."], "why": "La hanche comes after: cassé; la, not sa." },
+            { "en": "They liked each other straight away.", "x": "Ils se sont plu tout de suite.", "alts": ["Elles se sont plu tout de suite.", "Ils se sont plu immédiatement.", "Elles se sont plu immédiatement."], "why": "Plaire à: plu, no agreement." },
+            { "en": "She noticed the mistake.", "x": "Elle s'est aperçue de l'erreur.", "alts": ["Elle s'est rendu compte de l'erreur."], "why": "S'apercevoir de: aperçue." }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "items": [
+            { "x": "se taire", "en": "to be quiet" },
+            { "x": "s'apercevoir de", "en": "to notice" },
+            { "x": "se réjouir de", "en": "to be delighted at" },
+            { "x": "se succéder", "en": "to follow one another" },
+            { "x": "s'évanouir", "en": "to faint" },
+            { "x": "se brouiller", "en": "to fall out" },
+            { "x": "se croiser", "en": "to pass each other" },
+            { "x": "s'entraider", "en": "to help each other" }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Tell about a day when something went wrong: what you did to yourself, who you phoned or spoke to, what you noticed or realised. Use pronominal verbs in the perfect.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "A pronominal verb in the perfect: je me suis coupé, nous nous sommes parlé", "type": "regex", "pattern": "(?:^|[\\s'’])(?:me suis|t['’]es|s['’]est|se sont|nous nous sommes|vous vous [êe]tes)\\s", "flags": "iu" },
+                { "label": "noticed, realised, spoke, broke: aperçu, rendu compte, parlé, cassé", "type": "regex", "pattern": "aper[çc]u|rendu compte|parl[ée]|t[ée]l[ée]phon[ée]|cass[ée]|coup[ée]|cogn[ée]|bless[ée]", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Samedi dernier, je me suis levée tôt pour repeindre la cuisine. Vers midi, je me suis coupé le doigt avec un couteau, et je me suis assise par terre. Ma sœur et moi, nous nous sommes téléphoné, et elle est venue tout de suite. Le soir, je me suis rendu compte que j'avais peint la porte de la mauvaise couleur. Nous en avons ri pendant tout le dîner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-14-l2",
+      "title": "The hours he slept, the money it cost",
+      "canDo": "leave the participle unagreed where nothing is a direct object, and reread a text for agreement",
+      "intro": "With avoir, the participle agrees only with a direct object placed before it. A duration or a price is not a direct object, and neither are en, an infinitive after fait or an impersonal verb, so there is no agreement. The lesson ends with an order for rereading your own text.",
+      "words": [
+        { "x": "une rature", "en": "a crossing-out" },
+        { "x": "raturer", "en": "to cross out" },
+        { "x": "recopier", "en": "to copy out" },
+        { "x": "mettre au propre", "en": "to write out neatly" },
+        { "x": "un correcteur orthographique", "en": "a spell checker" },
+        { "x": "l'orthographe (f)", "en": "spelling" },
+        { "x": "la ponctuation", "en": "punctuation" },
+        { "x": "un point-virgule", "en": "a semicolon" },
+        { "x": "les deux-points (m)", "en": "a colon" },
+        { "x": "une majuscule", "en": "a capital letter" },
+        { "x": "une minuscule", "en": "a small letter" },
+        { "x": "un trait d'union", "en": "a hyphen" },
+        { "x": "un accent circonflexe", "en": "a circumflex" },
+        { "x": "une parenthèse", "en": "a bracket" },
+        { "x": "une faute d'accord", "en": "an agreement mistake" },
+        { "x": "une méthode de relecture", "en": "a way of checking a text" },
+        { "x": "étape par étape", "en": "step by step" },
+        { "x": "une coquille", "en": "a typo" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Durations and prices: no agreement" },
+        { "t": "table", "head": ["French", "In English"], "rows": [
+          ["les heures qu'il a dormi", "the hours he slept"],
+          ["les trois ans que ça a duré", "the three years it lasted"],
+          ["les vingt euros que ça a coûté", "the twenty euros it cost"],
+          ["les dix kilos que le colis a pesé", "the ten kilos the parcel weighed"],
+          ["les années qu'elle a vécu à Morteau", "the years she lived in Morteau"]
+        ], "targetCols": [0] },
+        { "t": "p", "html": "After <i>dormir, durer, coûter, valoir, peser, vivre</i>, the <i>que</i> stands for how long or how much, not for a direct object. With a real direct object, agree: <i>les risques qu'il a courus</i> (he ran those risks), <i>les années difficiles qu'elle a vécues</i> (she went through them). With a plain duration, this course writes <i>vécu</i>; <i>vécues</i> is also accepted." },
+        { "t": "h", "text": "en, fait, laissé, impersonal verbs" },
+        { "t": "list", "items": [
+          "<i>en</i> before the verb: <i>Des montres, j'en ai réparé cent.</i>",
+          "<i>fait</i> + infinitive: <i>les montres qu'il a fait réparer</i>",
+          "<i>laissé</i> + infinitive: <i>je les ai laissé partir</i> (<i>laissés</i> is also accepted)",
+          "impersonal verbs: <i>les efforts qu'il a fallu</i>, <i>la chaleur qu'il a fait</i>",
+          "<i>été</i>: <i>elles ont été</i>, never <i>étées</i>"
+        ] },
+        { "t": "h", "text": "Rereading for agreement" },
+        { "t": "list", "items": [
+          "1. Find each past participle.",
+          "2. Is it with être or avoir?",
+          "3. With être: a pronominal verb follows lesson 1; any other verb agrees with the subject (<i>elles sont parties</i>).",
+          "4. With avoir: is there a direct object before the verb (<i>que, le, la, les, l', me, te, nous, vous</i>)? Agree with it: <i>la lettre que j'ai écrite</i>. With <i>en</i>, <i>fait</i> + infinitive, a duration or an impersonal verb: no agreement.",
+          "5. Check the endings you hear (<i>mise, prise, faite, écrite</i>) and the ones you don't (<i>lavées</i>)."
+        ] },
+        { "t": "h", "text": "Writing words" },
+        { "t": "list", "items": [
+          "<i>l'orthographe (f), la ponctuation</i>: spelling, punctuation",
+          "<i>une majuscule, une minuscule</i>: a capital letter, a small letter",
+          "<i>un point-virgule, les deux-points (m), une parenthèse</i>: a semicolon, a colon, a bracket",
+          "<i>un trait d'union, un accent circonflexe</i>: a hyphen, a circumflex",
+          "<i>une faute d'accord, une coquille</i>: an agreement mistake, a typo",
+          "<i>une rature, raturer</i>: a crossing-out, to cross out",
+          "<i>recopier, mettre au propre</i>: to copy out, to write out neatly",
+          "<i>un correcteur orthographique</i>: a spell checker"
+        ] },
+        { "t": "ex", "items": [
+          { "x": "Il n'a pas compté les heures qu'il a dormi cette semaine : très peu.", "en": "He didn't count the hours he slept this week: very few." },
+          { "x": "Les cent euros que la réparation a coûté, le client les a payés sans discuter.", "en": "The hundred euros the repair cost, the customer paid without arguing." },
+          { "x": "Des pendules, Lucien en a réparé des centaines.", "en": "Clocks? Lucien has repaired hundreds." },
+          { "x": "Les pièces qu'il a fait venir de Suisse sont arrivées.", "en": "The parts he had sent from Switzerland have arrived." },
+          { "x": "Relis ta lettre étape par étape avant de la mettre au propre.", "en": "Reread your letter step by step before writing it out neatly." },
+          { "x": "Le correcteur orthographique n'a pas vu la faute d'accord.", "en": "The spell checker didn't see the agreement mistake." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Les heures qu'il a dormies</i> is wrong: <i>dormi.</i><br><i>Les montres qu'il a faites réparer</i> is wrong: <i>fait réparer.</i><br><i>J'en ai réparées</i> is wrong: <i>j'en ai réparé.</i>" }
+      ],
+      "rules": [
+        "With avoir, agree only with a direct object before the verb",
+        "A duration or a price (dormir, durer, coûter, peser, vivre): no agreement",
+        "en, fait + infinitive, an impersonal verb, été: no agreement; laissé + infinitive is written laissé",
+        "Reread in five steps: find, être or avoir, pronominal or not, object before, endings"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "Les heures qu'il a ___ ne lui ont pas suffi.", "options": ["dormies", "dormi", "dormis"], "answer": 1, "why": "A duration is not a direct object: dormi." },
+            { "q": "Les montres qu'il a ___ réparer sont prêtes.", "options": ["fait", "faites", "faits"], "answer": 0, "why": "Fait + infinitive never agrees." },
+            { "q": "Des pendules ? J'en ai ___ trois ce matin.", "options": ["réparées", "réparés", "réparé"], "answer": 2, "why": "No agreement with en." },
+            { "q": "Combien la réparation a-t-elle coûté ?", "en": "How much did the repair cost?", "x": "Les quatre-vingts euros que la réparation a coûté, il les a payés sans discuter.", "options": ["Quatre-vingts euros", "Il n'a rien payé du tout.", "On ne le sait pas."], "optionsEn": ["Eighty euros", "He paid nothing at all.", "We don't know."], "answer": 0, "why": "Les quatre-vingts euros que la réparation a coûté." },
+            { "q": "Qui a réparé les montres ?", "en": "Who repaired the watches?", "x": "Les montres qu'il a fait réparer sont revenues hier.", "options": ["Lui-même, pendant la nuit", "Personne : elles sont toujours cassées", "Une autre personne"], "optionsEn": ["He did, during the night", "Nobody: they're still broken", "Someone else"], "answer": 2, "why": "Faire réparer = to have repaired by someone." },
+            { "q": "Comment Théo relit-il son texte ?", "en": "How does Théo reread his text?", "x": "Théo relit son texte étape par étape, en cherchant d'abord chaque participe.", "options": ["Avec méthode, point par point", "Très vite, une seule fois", "Il demande à Nina de le relire"], "optionsEn": ["Methodically, point by point", "Very fast, just once", "He asks Nina to reread it"], "answer": 0, "why": "Étape par étape = step by step." },
+            { "q": "Les efforts qu'il a ___ pour finir ont été énormes. (falloir)", "options": ["fallu", "fallus", "fallait"], "answer": 0, "why": "An impersonal verb never agrees." },
+            { "q": "In writing: the letters I wrote", "options": ["les lettres que j'ai écrit", "les lettres que j'ai écrites", "les lettres que j'avais écrit"], "answer": 1, "why": "Que = les lettres, before avoir: écrites." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Agree or not",
+          "help": "Write the past participle of the verb in brackets, agreed if it must be. English in brackets gives a word to write.",
+          "items": [
+            { "q": "Les trois heures que le trajet a ___ m'ont semblé courtes. (durer)", "x": "duré", "en": "The three hours the journey lasted seemed short to me.", "why": "A duration: no agreement." },
+            { "q": "La lettre que Nina a ___ est sur la table. (écrire)", "x": "écrite", "en": "The letter Nina wrote is on the table.", "why": "Que = la lettre, before avoir: écrite." },
+            { "q": "Des fautes ? J'en ai ___ deux dans ta lettre. (trouver)", "x": "trouvé", "en": "Mistakes? I found two in your letter.", "why": "No agreement with en." },
+            { "q": "Les pièces qu'il a ___ venir de Suisse sont arrivées. (faire)", "x": "fait", "en": "The parts he had sent from Switzerland have arrived.", "why": "Fait + infinitive never agrees." },
+            { "q": "Tu te souviens de la chaleur qu'il a ___ l'été dernier ? (faire)", "x": "fait", "en": "Do you remember how hot it was last summer?", "why": "Il fait chaud is impersonal: no agreement." },
+            { "q": "Ces montres, je les ai ___ hier. (vendre)", "x": "vendues", "en": "I sold these watches yesterday.", "why": "Les = ces montres, before avoir: vendues." },
+            { "q": "Les années qu'elle a ___ à Morteau ont passé vite. (vivre)", "x": "vécu", "alts": ["vécues"], "en": "The years she lived in Morteau went by fast.", "why": "A plain duration: vécu; vécues is also accepted." },
+            { "q": "Elle a ___ sa lettre au propre avant de l'envoyer. (mettre)", "x": "mis", "en": "She wrote her letter out neatly before sending it.", "why": "The object sa lettre comes after: no agreement." },
+            { "q": "Mets une ___ au début de chaque phrase. (capital letter)", "x": "majuscule", "en": "Put a capital letter at the start of each sentence.", "why": "Une majuscule." },
+            { "q": "Tu as oublié le ___ dans « peut-être ». (hyphen)", "x": "trait d'union", "en": "You've forgotten the hyphen in peut-être.", "why": "Un trait d'union." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "the hours he slept", "x": "les heures qu'il a dormi", "why": "A duration: dormi." },
+            { "en": "the watches he had repaired (by someone else)", "x": "les montres qu'il a fait réparer", "why": "Fait + infinitive: no agreement." },
+            { "en": "Watches? I've sold ten.", "x": "Des montres ? J'en ai vendu dix.", "alts": ["Des montres, j'en ai vendu dix."], "why": "No agreement with en." },
+            { "en": "the letter she wrote", "x": "la lettre qu'elle a écrite", "why": "Que = la lettre, before avoir." },
+            { "en": "the twenty euros it cost", "x": "les vingt euros que ça a coûté", "alts": ["les vingt euros que cela a coûté", "les 20 euros que ça a coûté", "les 20 euros que cela a coûté"], "why": "A price: no agreement." },
+            { "en": "I let them leave.", "x": "Je les ai laissé partir.", "alts": ["Je les ai laissés partir.", "Je les ai laissées partir."], "why": "Laissé + infinitive is written laissé; laissés is also accepted." },
+            { "en": "Reread your text step by step. (to a friend)", "x": "Relis ton texte étape par étape.", "why": "Étape par étape." },
+            { "en": "There's an agreement mistake in this sentence.", "x": "Il y a une faute d'accord dans cette phrase.", "why": "Une faute d'accord." }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Théo's letter",
+          "help": "Théo applies for a summer course in restoring old clocks. One mistake in each line: put it right.",
+          "items": [
+            { "bad": "Madame, Monsieur, je vous écris au sujet de votre formation d'été en restauration de pendules ancienne.", "x": "Madame, Monsieur, je vous écris au sujet de votre formation d'été en restauration de pendules anciennes.", "en": "Dear Sir or Madam, I am writing about your summer course in restoring old clocks.", "why": "Pendules: feminine plural, anciennes." },
+            { "bad": "Les deux horlogers chez qui je travaille le samedi se sont rendus compte très vite que j'aimais les pendules.", "x": "Les deux horlogers chez qui je travaille le samedi se sont rendu compte très vite que j'aimais les pendules.", "en": "The two watchmakers I work for on Saturdays soon realised that I loved clocks.", "why": "Se rendre compte never agrees: rendu compte." },
+            { "bad": "Les pendules que j'ai réparé cette année venaient toutes de la région.", "x": "Les pendules que j'ai réparées cette année venaient toutes de la région.", "en": "The clocks I repaired this year all came from the region.", "why": "Que = les pendules, before avoir: réparées." },
+            { "bad": "Des pendules comtoises, j'en ai réparées une vingtaine.", "x": "Des pendules comtoises, j'en ai réparé une vingtaine.", "en": "Comtoise clocks, I've repaired about twenty.", "why": "No agreement with en." },
+            { "bad": "Les cadrans abîmés, je les ai faits repeindre par un spécialiste.", "x": "Les cadrans abîmés, je les ai fait repeindre par un spécialiste.", "en": "The damaged dials, I had repainted by a specialist.", "why": "Fait + infinitive never agrees." },
+            { "bad": "Les trois années que ma formation a durées m'ont passionné.", "x": "Les trois années que ma formation a duré m'ont passionné.", "en": "I loved the three years my training lasted.", "why": "A duration: no agreement." },
+            { "bad": "Monsieur Morel et moi, nous nous sommes parlés chaque soir de mes progrès.", "x": "Monsieur Morel et moi, nous nous sommes parlé chaque soir de mes progrès.", "en": "Monsieur Morel and I talked about my progress every evening.", "why": "Parler à: no agreement." },
+            { "bad": "Madame Roussel, qui s'est cassée la hanche en janvier, m'a appris à travailler seul.", "x": "Madame Roussel, qui s'est cassé la hanche en janvier, m'a appris à travailler seul.", "en": "Madame Roussel, who broke her hip in January, taught me to work alone.", "why": "La hanche comes after: cassé." },
+            { "bad": "Elle s'est réjoui de chacun de mes progrès, même depuis l'hôpital.", "x": "Elle s'est réjouie de chacun de mes progrès, même depuis l'hôpital.", "en": "She was delighted at every step I made, even from hospital.", "why": "Se réjouir: agree with the subject, réjouie." },
+            { "bad": "Selon d'anciens élèves, votre formation a ouvert une deuxième session en août, mais je n'ai pas pu le vérifier.", "x": "Selon d'anciens élèves, votre formation aurait ouvert une deuxième session en août, mais je n'ai pas pu le vérifier.", "en": "According to former students, your course has opened a second session in August, but I haven't been able to check.", "why": "Not confirmed: the conditional, aurait ouvert." },
+            { "bad": "Les heures qu'il m'a fallues pour remonter ma première pendule m'ont appris la patience.", "x": "Les heures qu'il m'a fallu pour remonter ma première pendule m'ont appris la patience.", "en": "The hours it took me to reassemble my first clock taught me patience.", "why": "Falloir is impersonal: fallu." },
+            { "bad": "Je vous remercie de l'attention que vous aurez porté à ma candidature. Théo Marchand", "x": "Je vous remercie de l'attention que vous aurez portée à ma candidature. Théo Marchand", "en": "Thank you for the attention you will give my application. Théo Marchand", "why": "Que = l'attention, before avoir: portée." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Tell about a repair or a piece of work you had done recently: how long it lasted, what it cost, what was changed. Then reread your sentences for agreement.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "A duration or a price: les trois jours que ça a duré, les cent euros que ça a coûté", "type": "regex", "pattern": "dur[ée]|co[ûu]t[ée]|pes[ée]", "flags": "iu" },
+                { "label": "fait + infinitive or en: je l'ai fait réparer, il en a changé deux", "type": "regex", "pattern": "fait\\s+\\p{L}+(?:er|ir|re)(?![\\p{L}])|(?:^|[\\s'’])en\\s+(?:ai|as|a|avons|avez|ont)\\s", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "Le mois dernier, j'ai fait réparer la vieille horloge de ma grand-mère. Les trois semaines que la réparation a duré m'ont semblé longues. Les deux cents euros qu'elle a coûté, je les ai payés sans discuter. Des pièces, l'horloger en a changé quatre. Maintenant, elle sonne de nouveau toutes les heures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-14-l3",
+      "title": "School, exams and university",
+      "canDo": "talk about school, exams, university and training",
+      "intro": "Words for the French school system after the collège, for exams and for university, with the false friends that catch English speakers.",
+      "words": [
+        { "x": "le baccalauréat", "en": "the baccalauréat (school-leaving exam)" },
+        { "x": "un bachelier / une bachelière", "en": "someone who has passed the bac" },
+        { "x": "une filière", "en": "a stream, a track" },
+        { "x": "une spécialité", "en": "a specialist subject" },
+        { "x": "un lycée professionnel", "en": "a vocational school" },
+        { "x": "la formation professionnelle", "en": "vocational training" },
+        { "x": "la formation continue", "en": "adult education, further training" },
+        { "x": "un partiel", "en": "a university exam (on part of the course)" },
+        { "x": "un relevé de notes", "en": "a transcript" },
+        { "x": "redoubler", "en": "to repeat a year" },
+        { "x": "le décrochage scolaire", "en": "dropping out of school" },
+        { "x": "bachoter", "en": "to cram" },
+        { "x": "un amphithéâtre", "en": "a lecture hall" },
+        { "x": "un cours magistral", "en": "a lecture" },
+        { "x": "les travaux pratiques (m)", "en": "practical classes" },
+        { "x": "un doctorat", "en": "a doctorate" },
+        { "x": "les frais de scolarité (m)", "en": "tuition fees" },
+        { "x": "un boursier / une boursière", "en": "a student on a grant" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "After the collège" },
+        { "t": "list", "items": [
+          "<i>le baccalauréat, le bac</i>: the exam at the end of the lycée",
+          "<i>un bachelier, une bachelière</i>: someone who has passed the bac",
+          "<i>une filière</i>: a stream (<i>générale, technologique, professionnelle</i>)",
+          "<i>une spécialité</i>: a subject you choose at the lycée",
+          "<i>un lycée professionnel</i>: a vocational school; <i>un CAP</i>: a vocational diploma",
+          "<i>un CFA</i>: a training centre for apprentices",
+          "<i>la formation professionnelle</i>: vocational training",
+          "<i>la formation continue</i>: training for adults in work"
+        ] },
+        { "t": "h", "text": "Exams" },
+        { "t": "list", "items": [
+          "<i>passer un examen</i>: to take an exam",
+          "<i>réussir un examen</i>: to pass it; <i>échouer à un examen</i>: to fail it",
+          "<i>les épreuves écrites et orales (f)</i>: the written and oral exams",
+          "<i>obtenir une mention</i>: to pass with distinction (<i>mention bien, très bien</i>)",
+          "<i>un partiel</i>: a university exam on part of the course",
+          "<i>un relevé de notes</i>: a transcript; <i>un bulletin scolaire</i>: a school report",
+          "<i>redoubler</i>: to repeat a year; <i>le redoublement</i>",
+          "<i>le décrochage scolaire</i>: dropping out; <i>bachoter</i>: to cram (spoken)"
+        ] },
+        { "t": "h", "text": "University" },
+        { "t": "list", "items": [
+          "<i>s'inscrire à l'université, à la fac</i>: to enrol at university",
+          "<i>un amphithéâtre, un amphi</i>: a lecture hall",
+          "<i>un cours magistral</i>: a lecture; <i>un TD</i>: a seminar class",
+          "<i>les travaux pratiques (m), les TP</i>: practical classes",
+          "<i>un doctorat, une thèse</i>: a doctorate, a doctoral thesis",
+          "<i>les frais de scolarité (m)</i>: tuition fees",
+          "<i>un boursier, une boursière</i>: a student on a grant",
+          "<i>Parcoursup</i>: the national website where pupils apply for higher education"
+        ] },
+        { "t": "h", "text": "False friends" },
+        { "t": "table", "head": ["French", "Means", "For the English word, say"], "rows": [
+          ["passer un examen", "to take an exam", "to pass: réussir"],
+          ["une faculté", "a faculty, a university", "the teaching staff: le corps enseignant"],
+          ["une lecture", "a reading", "a lecture: un cours magistral"],
+          ["le collège", "school for ages 11 to 15", "a college: une université, une école"],
+          ["une thèse", "a doctoral thesis", "an essay: une dissertation; a master's thesis: un mémoire"]
+        ], "targetCols": [0] },
+        { "t": "ex", "items": [
+          { "x": "Elle a eu son bac avec mention très bien.", "en": "She passed her bac with the highest distinction." },
+          { "x": "Il a choisi la filière professionnelle après le collège.", "en": "He chose the vocational stream after the collège." },
+          { "x": "Le lundi, j'ai un cours magistral dans un amphi de trois cents places.", "en": "On Mondays I have a lecture in a three-hundred-seat lecture hall." },
+          { "x": "Il a redoublé sa seconde, puis tout s'est bien passé.", "en": "He repeated his first year at the lycée, then everything went well." },
+          { "x": "En France, les frais de scolarité sont peu élevés dans les universités publiques.", "en": "In France, tuition fees are low at state universities." },
+          { "x": "Ma tante a repris ses études grâce à la formation continue.", "en": "My aunt went back to studying through adult education." }
+        ] },
+        { "t": "note", "html": "<b>Watch out.</b> <i>Un bachelier</i> has passed the bac; a bachelor's degree is <i>une licence</i>.<br><i>Il a échoué son examen</i> is wrong: <i>Il a échoué à son examen.</i>" }
+      ],
+      "rules": [
+        "passer un examen = to take it; réussir un examen = to pass it; échouer à un examen = to fail it",
+        "le collège: ages 11 to 15; le lycée: 15 to 18; l'université, la fac after the bac",
+        "un cours magistral = a lecture; une lecture = a reading",
+        "un bachelier has passed the bac; a bachelor's degree is une licence"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Read and pick",
+          "items": [
+            { "q": "A-t-il réussi ?", "en": "Did he pass?", "x": "Hier, Louis a passé l'épreuve écrite.", "options": ["Oui, avec une très bonne note.", "On ne le sait pas encore.", "Non, il a échoué à l'écrit."], "optionsEn": ["Yes, with a very good mark.", "We don't know yet.", "No, he failed the written paper."], "answer": 1, "why": "Passer un examen = to take it." },
+            { "q": "Que fait Léa l'année prochaine ?", "en": "What is Léa doing next year?", "x": "Léa redouble sa terminale.", "options": ["Elle entre à l'université.", "Elle quitte l'école.", "Elle refait la même année."], "optionsEn": ["She's going to university.", "She's leaving school.", "She's doing the same year again."], "answer": 2, "why": "Redoubler = to repeat a year." },
+            { "q": "Où a-t-elle cours le lundi ?", "en": "Where does she have classes on Mondays?", "x": "Le lundi, elle a un cours magistral dans un amphi de trois cents places.", "options": ["Dans une grande salle de la fac", "Dans un lycée professionnel", "Dans une petite salle, à dix élèves"], "optionsEn": ["In a big hall at the university", "In a vocational school", "In a small room, ten students"], "answer": 0, "why": "Un amphi = a lecture hall." },
+            { "q": "Tu as eu ton bac ? Oui, avec ___ bien.", "options": ["note", "mention", "notation"], "answer": 1, "why": "Avoir son bac avec mention bien." },
+            { "q": "You want to say: I passed my exam.", "options": ["J'ai passé mon examen.", "J'ai fait passer mon examen.", "J'ai réussi mon examen."], "answer": 2, "why": "To pass: réussir; passer = to take." },
+            { "q": "Il paie ses études grâce à une bourse : il est ___.", "options": ["boursier", "bachelier", "partiel"], "answer": 0, "why": "Un boursier has a grant; un bachelier has passed the bac." },
+            { "q": "Que prépare-t-il ?", "en": "What is he working on?", "x": "Il prépare un doctorat de chimie depuis trois ans.", "options": ["Une thèse de chimie", "Un examen de fin d'année", "Un concours d'entrée en lycée"], "optionsEn": ["A chemistry thesis", "An end-of-year exam", "A lycée entrance exam"], "answer": 0, "why": "Un doctorat: a doctorate, with a thesis." },
+            { "q": "Le ___ scolaire touche surtout les élèves en difficulté.", "options": ["bachotage", "baccalauréat", "décrochage"], "answer": 2, "why": "Le décrochage scolaire = dropping out." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "School words",
+          "help": "Write the missing word. English in brackets gives the meaning.",
+          "items": [
+            { "q": "Il a ___ son examen : il aura son diplôme en juillet. (passed)", "x": "réussi", "en": "He passed his exam: he'll get his diploma in July.", "why": "To pass: réussir." },
+            { "q": "Elle a échoué ___ son permis de conduire, la première fois.", "x": "à", "en": "She failed her driving test the first time.", "why": "Échouer à." },
+            { "q": "Après son bac, Lina s'est inscrite à la ___. (university, spoken)", "x": "fac", "alts": ["faculté"], "en": "After her bac, Lina enrolled at university.", "why": "La fac, short for la faculté." },
+            { "q": "Le professeur fait son cours ___ devant trois cents étudiants. (lecture)", "x": "magistral", "en": "The lecturer gives his lecture to three hundred students.", "why": "Un cours magistral = a lecture." },
+            { "q": "Il a dû ___ sa seconde : ses notes étaient trop faibles. (repeat)", "x": "redoubler", "en": "He had to repeat his first lycée year: his marks were too low.", "why": "Redoubler." },
+            { "q": "Elle a reçu son ___ de notes par courriel. (transcript)", "x": "relevé", "en": "She got her transcript by email.", "why": "Un relevé de notes." },
+            { "q": "Les ___ écrites ont lieu en juin. (exams)", "x": "épreuves", "en": "The written exams take place in June.", "why": "Les épreuves écrites." },
+            { "q": "Comme ses parents ont peu d'argent, il est ___. (on a grant)", "x": "boursier", "en": "As his parents have little money, he's on a grant.", "why": "Un boursier." },
+            { "q": "Il a choisi la ___ professionnelle après le collège. (stream)", "x": "filière", "en": "He chose the vocational stream after the collège.", "why": "Une filière." },
+            { "q": "À quarante ans, elle s'est formée grâce à la formation ___. (adult education)", "x": "continue", "en": "At forty she trained through adult education.", "why": "La formation continue." }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in French",
+          "items": [
+            { "en": "She passed her exam with distinction.", "x": "Elle a réussi son examen avec mention.", "alts": ["Elle a eu son examen avec mention.", "Elle a obtenu son examen avec mention.", "Elle a réussi son examen avec une mention.", "Elle a réussi à son examen avec mention."], "why": "Réussir = to pass." },
+            { "en": "He's taking an exam tomorrow.", "x": "Il passe un examen demain.", "alts": ["Demain, il passe un examen.", "Il va passer un examen demain."], "why": "Passer = to take." },
+            { "en": "I'm repeating the year.", "x": "Je redouble.", "alts": ["Je redouble mon année.", "Je redouble l'année."], "why": "Redoubler." },
+            { "en": "She has enrolled at university.", "x": "Elle s'est inscrite à l'université.", "alts": ["Elle s'est inscrite à la fac.", "Elle s'est inscrite en faculté.", "Elle s'est inscrite à la faculté."], "why": "S'inscrire: agree with elle, inscrite." },
+            { "en": "Tuition fees are high in England.", "x": "Les frais de scolarité sont élevés en Angleterre.", "alts": ["En Angleterre, les frais de scolarité sont élevés.", "Les frais de scolarité sont chers en Angleterre."], "why": "Les frais de scolarité: masculine plural." },
+            { "en": "He failed his exam.", "x": "Il a échoué à son examen.", "alts": ["Il a raté son examen.", "Il a échoué à l'examen."], "why": "Échouer à." },
+            { "en": "the written and oral exams", "x": "les épreuves écrites et orales", "why": "Une épreuve: feminine." },
+            { "en": "She's on a grant.", "x": "Elle est boursière.", "why": "No article after être for a status." }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            { "en": "He enrolled at university last year.", "x": "Il s'est inscrit à la fac l'an dernier.", "chips": ["il", "s'est", "inscrit", "à", "la", "fac", "l'an", "dernier"] },
+            { "en": "Lectures take place in a lecture hall.", "x": "Les cours magistraux ont lieu dans un amphithéâtre.", "chips": ["les", "cours", "magistraux", "ont", "lieu", "dans", "un", "amphithéâtre"] },
+            { "en": "She has decided to repeat the year.", "x": "Elle a décidé de redoubler.", "chips": ["elle", "a", "décidé", "de", "redoubler"] },
+            { "en": "The results will be published in July.", "x": "Les résultats seront publiés en juillet.", "chips": ["les", "résultats", "seront", "publiés", "en", "juillet"] },
+            { "en": "He revises for his exams on the train.", "x": "Il révise ses examens dans le train.", "chips": ["il", "révise", "ses", "examens", "dans", "le", "train"] },
+            { "en": "Spelling counts in the written exams.", "x": "L'orthographe compte dans les épreuves écrites.", "chips": ["l'orthographe", "compte", "dans", "les", "épreuves", "écrites"] }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "Write the missing word or words. These points come from earlier units.",
+          "items": [
+            { "q": "Selon nos informations, le directeur ___ démissionné hier. (avoir, not confirmed)", "x": "aurait", "en": "According to our information, the head reportedly resigned yesterday.", "why": "News not confirmed: the past conditional." },
+            { "q": "D'après la région, les travaux ___ deux ans. (durer, not confirmed)", "x": "dureraient", "en": "According to the region, the works would last two years.", "why": "News not confirmed: the conditional." },
+            { "q": "Un élève ___ deux prend le car chaque matin.", "x": "sur", "en": "One pupil in two takes the coach every morning.", "why": "Un sur deux." },
+            { "q": "Les frais d'inscription ont augmenté ___ 3 % en un an.", "x": "de", "en": "Registration fees have gone up by 3% in a year.", "why": "Augmenter de." },
+            { "q": "La moitié des élèves ___ en train. (venir)", "x": "viennent", "alts": ["vient"], "en": "Half the pupils come by train.", "why": "La moitié des + plural: the course writes the plural." },
+            { "q": "Elle a dit qu'elle ___ le lendemain. (venir)", "x": "viendrait", "en": "She said she would come the next day.", "why": "The future moves back to the conditional." },
+            { "q": "Il m'a demandé ___ je voulais faire après le bac.", "x": "ce que", "en": "He asked me what I wanted to do after the bac.", "why": "Qu'est-ce que becomes ce que." },
+            { "q": "Le proviseur a affirmé que les résultats ___ publiés avant juillet. (être, future perfect moved back)", "x": "auraient été", "en": "The head said the results would have been published by July.", "why": "The future perfect moves back to the past conditional." },
+            { "q": "Je suis content que tu ___ réussi ton examen. (avoir)", "x": "aies", "en": "I'm glad you passed your exam.", "why": "Past subjunctive after a feeling: aies réussi." },
+            { "q": "Bien qu'elle ___ échoué la première fois, elle a eu son permis. (avoir)", "x": "ait", "en": "Although she failed the first time, she got her licence.", "why": "Bien que + past subjunctive." },
+            { "q": "Les notes que le professeur nous a ___ étaient bonnes. (donner)", "x": "données", "en": "The marks the teacher gave us were good.", "why": "Que = les notes, before avoir: données." },
+            { "q": "Tes amis ? Je les ai ___ hier à la gare. (voir)", "x": "vus", "en": "Your friends? I saw them yesterday at the station.", "why": "Les = tes amis, before avoir: vus." }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Tell about your schooling or your studies: the exams that mattered, how you revised, and what you chose afterwards.",
+              "checks": [
+                { "label": "At least three sentences", "type": "minSentences", "n": 3 },
+                { "label": "School words: un examen, le bac, une épreuve, l'université", "type": "regex", "pattern": "examen|bac|dipl[ôo]me|universit|fac|lyc[ée]e|[ée]preuve|mention|concours|formation|[ée]tudes", "flags": "iu" },
+                { "label": "What you did: j'ai réussi, j'ai passé, je me suis inscrit", "type": "regex", "pattern": "j['’]ai (?:r[ée]ussi|pass[ée]|[ée]chou[ée]|eu|obtenu|choisi|fait|r[ée]vis[ée])|je me suis inscrite?", "flags": "iu" },
+                { "type": "proof", "label": "the right forms" }
+              ],
+              "model": "J'ai passé mes A-levels, l'équivalent anglais du bac, à dix-huit ans, en histoire, en français et en biologie. J'ai beaucoup révisé avec une amie, et nous nous sommes interrogées tous les soirs pendant un mois. J'ai réussi mes examens, mais pas avec les notes que j'avais espérées. Je me suis inscrite à l'université de Manchester, où j'ai fait des études de langues. Je ne regrette pas les heures que j'ai passées en bibliothèque."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b2-14-story",
+      "title": "Plus rien à décider",
+      "band": "B2",
+      "recap": "The rumour has been checked: the coaches during the works are certain, and Mathis has asked to come back.",
+      "cast": [
+        ["Mathis Jeunet", "a young watchmaker from a farm above Morteau, back from Switzerland"],
+        ["Inès Cuenot", "a young watchmaker trained at Morteau, at the shop from Tuesday to Thursday"],
+        ["Lucien", "the old watchmaker at 12, rue du Cadran"],
+        ["Jeanne", "Lucien's partner in the shop, 72"],
+        ["Théo", "Claire's son, 16, in his last year at the watchmaking school at Morteau"],
+        ["Nina", "teaches English in the evenings and reports for Julien's local radio"],
+        ["Maître Girod", "the notary in Besançon"]
+      ],
+      "paras": [
+        [
+          { "x": "Le mardi 4 avril, à huit heures et demie, Mathis a poussé la porte de l'atelier, son sac sur l'épaule, comme s'il était parti la veille.", "en": "On Tuesday 4 April, at half past eight, Mathis pushed open the workshop door, his bag on his shoulder, as if he had left the day before." },
+          { "x": "Il était encore à l'essai dans l'usine suisse, et il avait pu partir en une semaine.", "en": "He was still on trial at the Swiss factory, and had been able to leave within a week." },
+          { "x": "Son établi était exactement comme il l'avait laissé : Inès l'avait nettoyé tous les mardis, sans le dire à personne.", "en": "His bench was exactly as he had left it: Inès had cleaned it every Tuesday, without telling anyone." },
+          { "x": "Tu as pris ton temps.", "en": "You took your time.", "s": "Inès" },
+          { "x": "C'est tout ce qu'elle a dit.", "en": "That was all she said." },
+          { "x": "Lucien, lui, ne s'est pas levé. Il a cherché dans un tiroir une montre de femme des années soixante, arrêtée depuis des mois, et il l'a posée devant Mathis sans un mot.", "en": "Lucien didn't get up. He looked in a drawer for a lady's watch from the sixties, stopped for months, and put it down in front of Mathis without a word." },
+          { "x": "Chez Lucien, c'était un discours.", "en": "Coming from Lucien, that was a speech." }
+        ],
+        [
+          { "x": "La même semaine, Jeanne a terminé sa rééducation.", "en": "The same week, Jeanne finished her physiotherapy." },
+          { "x": "Le kiné lui a serré la main, lui a dit qu'elle s'était bien battue, et lui a conseillé de garder sa canne encore un peu.", "en": "The physio shook her hand, told her she had fought well, and advised her to keep her stick a little longer." },
+          { "x": "Le jeudi matin, elle est revenue à la boutique pour de bon.", "en": "On Thursday morning she came back to the shop for good." },
+          { "x": "Elle s'est installée près de la fenêtre, elle a donné des ordres à tout le monde pendant une heure, puis elle s'est endormie dans son fauteuil.", "en": "She settled by the window, gave everyone orders for an hour, then fell asleep in her armchair." },
+          { "x": "Personne n'en a parlé. Inès a seulement baissé le volume de la radio.", "en": "Nobody mentioned it. Inès just turned the radio down." }
+        ],
+        [
+          { "x": "Théo, lui, révisait ses examens de fin d'année dans le train, le matin en montant à Morteau, le soir en redescendant.", "en": "Théo, meanwhile, revised for his end-of-year exams on the train, in the morning on the way up to Morteau, in the evening on the way down." },
+          { "x": "Le soir, Nina corrigeait l'anglais de ses devoirs à la table de la cuisine de Claire.", "en": "In the evenings, Nina corrected the English in his homework at Claire's kitchen table." },
+          { "x": "Un samedi, à la boutique, elle l'a entendu expliquer à une cliente pourquoi sa montre retardait.", "en": "One Saturday, at the shop, she heard him explain to a customer why her watch was running slow." },
+          { "x": "Il parlait lentement, il choisissait ses mots, et il attendait que la dame ait compris avant de continuer.", "en": "He spoke slowly, chose his words, and waited until the lady had understood before going on." },
+          { "x": "Nina s'est rendu compte que les mois s'étaient succédé sans que Théo s'aperçoive à quel point il avait changé.", "en": "Nina realised that the months had gone by without Théo noticing how much he had changed." },
+          { "x": "Tu te rends compte que tu parles exactement comme Lucien ?", "en": "Do you realise you talk exactly like Lucien?", "s": "Nina" },
+          { "x": "Comme qui ?", "en": "Like who?", "s": "Théo" }
+        ],
+        [
+          { "x": "Le vendredi 7 avril, une grande enveloppe est arrivée de chez Maître Girod : le projet de statuts de la coopérative.", "en": "On Friday 7 April, a large envelope arrived from Maître Girod's office: the draft statutes of the cooperative." },
+          { "x": "Avec le retour de Mathis, la coopérative avait enfin les deux associés qui y travailleraient, comme le demandait la banque.", "en": "With Mathis back, the cooperative at last had the two working partners the bank had asked for." },
+          { "x": "Lucien a envoyé les statuts à Inès par courriel ; elle les a imprimés et les a lus deux fois pendant le week-end, article par article, un crayon à la main.", "en": "Lucien emailed the statutes to Inès; she printed them and read them twice over the weekend, clause by clause, pencil in hand." },
+          { "x": "Mathis s'est occupé des chiffres : le capital, les parts, les salaires des trois premières années.", "en": "Mathis dealt with the figures: the capital, the shares, the wages for the first three years." },
+          { "x": "Théo, trop jeune pour être associé, n'a lu qu'un article, celui qui permet à la coopérative de prendre un apprenti.", "en": "Théo, too young to be a partner, read only one clause, the one that allows the cooperative to take on an apprentice." },
+          { "x": "Il l'a relu trois fois, puis il s'est tu pendant un long moment.", "en": "He read it three times, then was silent for a long while." }
+        ],
+        [
+          { "x": "Un soir, après la fermeture, Lucien et Jeanne sont restés seuls à l'atelier.", "en": "One evening, after closing time, Lucien and Jeanne stayed on alone in the workshop." },
+          { "x": "Depuis qu'elle était revenue à Besançon, ils s'étaient parlé tous les jours, de montres, de clients, de factures.", "en": "Since she had come back to Besançon, they had talked to each other every day, about watches, customers, bills." },
+          { "x": "Ce soir-là, ils se sont aperçus qu'ils n'avaient plus rien à décider : les jeunes avaient tout repris, les clients, les prix, et même la clé du rideau de fer.", "en": "That evening they noticed they had nothing left to decide: the young ones had taken everything over, the customers, the prices, and even the key to the metal shutter." },
+          { "x": "Ça te fait peur ?", "en": "Does it frighten you?", "s": "Jeanne" },
+          { "x": "Un peu. Ça me repose aussi.", "en": "A little. It's restful too.", "s": "Lucien" }
+        ],
+        [
+          { "x": "Le même vendredi, en fin d'après-midi, Maître Girod a téléphoné : les statuts seraient prêts à signer en mai.", "en": "That same Friday, late in the afternoon, Maître Girod rang: the statutes would be ready to sign in May." },
+          { "x": "Lucien a raccroché, il a regardé tout le monde, et il a parlé plus longtemps que d'habitude.", "en": "Lucien hung up, looked at everyone, and spoke for longer than usual." },
+          { "x": "Mercredi prochain, j'ai soixante-seize ans. Je veux que vous soyez tous là. Tous. La région aussi, si elle veut.", "en": "Next Wednesday I'm seventy-six. I want you all to be here. All of you. The region too, if it likes.", "s": "Lucien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "pousser la porte", "en": "to push the door open" },
+        { "x": "être à l'essai", "en": "to be on trial (in a new job)" },
+        { "x": "serrer la main à quelqu'un", "en": "to shake someone's hand" },
+        { "x": "se battre", "en": "to fight" },
+        { "x": "pour de bon", "en": "for good" },
+        { "x": "baisser le volume", "en": "to turn the sound down" },
+        { "x": "retarder", "en": "here: to run slow (a watch)" },
+        { "x": "à quel point", "en": "how much, how (very)" },
+        { "x": "un projet de statuts", "en": "draft statutes" },
+        { "x": "un article", "en": "here: a clause" },
+        { "x": "reprendre", "en": "here: to take over" },
+        { "x": "un rideau de fer", "en": "a metal shutter" },
+        { "x": "reposer", "en": "to rest, to be restful" }
+      ],
+      "questions": [
+        { "q": "Comment Inès accueille-t-elle Mathis ?", "en": "How does Inès greet Mathis?", "options": ["Elle se met en colère et sort de l'atelier sans un mot.", "Elle lui dit seulement qu'il a pris son temps.", "Elle le serre longtemps dans ses bras."], "optionsEn": ["She gets angry and leaves the workshop without a word.", "She only tells him he took his time.", "She hugs him for a long time."], "answer": 1 },
+        { "q": "Que fait Lucien quand Mathis arrive ?", "en": "What does Lucien do when Mathis arrives?", "options": ["Il lui donne une montre à réparer.", "Il fait un long discours de bienvenue.", "Il lui demande pourquoi il est parti."], "optionsEn": ["He gives him a watch to repair.", "He makes a long welcome speech.", "He asks him why he left."], "answer": 0 },
+        { "q": "Que se passe-t-il le premier matin de Jeanne à la boutique ?", "en": "What happens on Jeanne's first morning back at the shop?", "options": ["Elle tombe en voulant ouvrir le rideau.", "Elle répare une montre toute seule.", "Elle s'endort dans son fauteuil."], "optionsEn": ["She falls trying to open the shutter.", "She repairs a watch all by herself.", "She falls asleep in her armchair."], "answer": 2 },
+        { "q": "Où Théo révise-t-il ses examens ?", "en": "Where does Théo revise for his exams?", "options": ["Dans le train", "À l'atelier, le samedi", "À la bibliothèque de l'école"], "optionsEn": ["On the train", "At the workshop, on Saturdays", "In the school library"], "answer": 0 },
+        { "q": "De quoi Nina se rend-elle compte ?", "en": "What does Nina realise?", "options": ["Théo ne fait plus de progrès en anglais.", "Théo parle aux clients comme Lucien.", "Théo voudrait partir travailler en Suisse."], "optionsEn": ["Théo is no longer making progress in English.", "Théo talks to customers like Lucien.", "Théo would like to go and work in Switzerland."], "answer": 1 },
+        { "q": "Quel article des statuts Théo lit-il ?", "en": "Which clause of the statutes does Théo read?", "options": ["Celui sur les salaires des trois premières années", "Celui sur la part de Lucien dans le capital", "Celui qui permet de prendre un apprenti"], "optionsEn": ["The one about the wages for the first three years", "The one about Lucien's share of the capital", "The one that allows them to take on an apprentice"], "answer": 2 },
+        { "q": "De quoi Lucien et Jeanne s'aperçoivent-ils, un soir ?", "en": "What do Lucien and Jeanne notice one evening?", "options": ["Ils n'ont plus rien à décider.", "Les clients ne viennent plus.", "La coopérative manque d'argent."], "optionsEn": ["They have nothing left to decide.", "Customers have stopped coming.", "The cooperative is short of money."], "answer": 0 },
+        { "q": "Quand Lucien aura-t-il soixante-seize ans ?", "en": "When will Lucien be seventy-six?", "accept": ["mercredi prochain", "le mercredi suivant", "mercredi", "le mercredi 12 avril", "le 12 avril", "mercredi 12 avril", "12 avril", "Il aura soixante-seize ans mercredi prochain.", "Mercredi prochain."] }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b2-14-t1",
+      "title": "Faut-il encore apprendre l'orthographe à l'école ?",
+      "band": "B2",
+      "paras": [
+        [
+          { "x": "Faut-il encore apprendre l'orthographe à l'école ?", "en": "Should spelling still be taught at school?" },
+          { "x": "Les téléphones et les ordinateurs corrigent nos fautes à notre place. Nous avons demandé à trois lecteurs si l'école doit continuer à en faire une priorité.", "en": "Phones and computers correct our mistakes for us. We asked three readers whether school should still make it a priority." }
+        ],
+        [
+          { "x": "Agathe, 44 ans, professeure des écoles, Dole", "en": "Agathe, 44, primary school teacher, Dole" },
+          { "x": "Chaque matin, mes élèves font une petite dictée de cinq lignes.", "en": "Every morning my pupils do a short five-line dictation." },
+          { "x": "Ce n'est pas pour les punir : c'est pour qu'ils apprennent à regarder les mots.", "en": "It isn't to punish them: it's so that they learn to look at words." },
+          { "x": "Depuis quelques années, je vois arriver des enfants qui écrivent comme ils parlent, parce qu'ils lisent surtout des messages sur un écran.", "en": "For some years I've seen children arrive who write the way they speak, because what they mostly read is messages on a screen." },
+          { "x": "Or l'orthographe française n'est pas un caprice.", "en": "Yet French spelling isn't a whim." },
+          { "x": "Quand un enfant se demande pourquoi on écrit « les fleurs qu'elle a cueillies », il se demande en fait qui fait quoi dans la phrase.", "en": "When a child wonders why you write \"les fleurs qu'elle a cueillies\", he is really wondering who is doing what in the sentence." },
+          { "x": "Bien écrire, c'est d'abord penser clairement. Je ne vois pas comment une machine pourrait faire ce travail à sa place.", "en": "Writing well is first of all thinking clearly. I don't see how a machine could do that work for him." }
+        ],
+        [
+          { "x": "Yannick, 52 ans, chargé de recrutement, Besançon", "en": "Yannick, 52, recruitment officer, Besançon" },
+          { "x": "Je lis environ deux cents candidatures par mois.", "en": "I read about two hundred applications a month." },
+          { "x": "Je vais être franc : une lettre pleine de fautes finit souvent en bas de la pile, même si le candidat est excellent.", "en": "I'll be frank: a letter full of mistakes often ends up at the bottom of the pile, even if the candidate is excellent." },
+          { "x": "Ce n'est pas juste, je le sais, mais c'est ainsi que les recruteurs travaillent quand ils ont peu de temps.", "en": "It isn't fair, I know, but that's how recruiters work when they're short of time." },
+          { "x": "Les jeunes me répondent qu'ils ont un correcteur orthographique.", "en": "Young people tell me they have a spell checker." },
+          { "x": "Il est utile, mais il laisse passer les fautes les plus graves : un participe mal accordé, un mot bien écrit mais mal choisi.", "en": "It's useful, but it lets the most serious mistakes through: a participle wrongly agreed, a word spelt correctly but badly chosen." },
+          { "x": "Je conseille toujours la même chose : relisez votre lettre à voix haute, le lendemain, et faites-la relire par quelqu'un.", "en": "I always give the same advice: reread your letter aloud the next day, and get someone else to reread it." }
+        ],
+        [
+          { "x": "Lou, 20 ans, étudiante, Lyon", "en": "Lou, 20, student, Lyon" },
+          { "x": "J'ai passé des heures, au collège, à apprendre les règles du participe avec les verbes pronominaux.", "en": "At the collège I spent hours learning the rules for participles with pronominal verbs." },
+          { "x": "Je les ai toutes oubliées depuis, et personne ne s'en est aperçu.", "en": "I've forgotten all of them since, and nobody has noticed." },
+          { "x": "Aujourd'hui, tout le monde écrit avec un correcteur, au travail comme à l'université.", "en": "Today everyone writes with a spell checker, at work as at university." },
+          { "x": "Je pense que l'école devrait passer moins de temps sur les exceptions et plus sur l'essentiel : construire un raisonnement, faire des phrases claires, savoir argumenter.", "en": "I think school should spend less time on the exceptions and more on what matters: building an argument, writing clear sentences, knowing how to argue a case." },
+          { "x": "Je reconnais qu'il faut connaître un minimum de règles pour comprendre ce que la machine propose.", "en": "I admit you need to know a minimum of rules to understand what the machine suggests." },
+          { "x": "Mes lettres de candidature, d'ailleurs, je les ai toujours fait relire par ma mère.", "en": "My application letters, by the way, I've always had my mother reread." },
+          { "x": "Mais le minimum, justement, pas tout.", "en": "But the minimum, precisely, not everything." }
+        ]
+      ],
+      "gloss": [
+        { "x": "un caprice", "en": "a whim" },
+        { "x": "cueillir", "en": "to pick (flowers, fruit)" },
+        { "x": "un chargé de recrutement / une chargée de recrutement", "en": "a recruitment officer" },
+        { "x": "franc / franche", "en": "frank" },
+        { "x": "une pile", "en": "a pile" },
+        { "x": "laisser passer", "en": "to let through" },
+        { "x": "un raisonnement", "en": "a line of reasoning" },
+        { "x": "justement", "en": "precisely" }
+      ],
+      "questions": [
+        { "q": "Qui pense que des fautes peuvent faire perdre un emploi ?", "en": "Who thinks mistakes can cost you a job?", "options": ["Agathe", "Yannick", "Lou"], "optionsEn": ["Agathe", "Yannick", "Lou"], "answer": 1 },
+        { "q": "Qui pense que l'école devrait enseigner moins de règles ?", "en": "Who thinks school should teach fewer rules?", "options": ["Agathe", "Yannick", "Lou"], "optionsEn": ["Agathe", "Yannick", "Lou"], "answer": 2 },
+        { "q": "Qui pense que bien écrire aide à penser clairement ?", "en": "Who thinks writing well helps you think clearly?", "options": ["Agathe", "Yannick", "Lou"], "optionsEn": ["Agathe", "Yannick", "Lou"], "answer": 0 },
+        { "q": "Qui pense que les machines ne voient pas toutes les fautes ?", "en": "Who thinks machines don't see all the mistakes?", "options": ["Agathe", "Yannick", "Lou"], "optionsEn": ["Agathe", "Yannick", "Lou"], "answer": 1 },
+        { "q": "Qui pense que les écrans ont changé la façon d'écrire des enfants ?", "en": "Who thinks screens have changed the way children write?", "options": ["Agathe", "Yannick", "Lou"], "optionsEn": ["Agathe", "Yannick", "Lou"], "answer": 0 },
+        { "q": "Qui pense avoir appris des règles pour rien ?", "en": "Who thinks they learnt rules for nothing?", "options": ["Agathe", "Yannick", "Lou"], "optionsEn": ["Agathe", "Yannick", "Lou"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "b2-14-t2",
+      "title": "Apprendre un métier : l'école ou l'atelier ?",
+      "band": "B2",
+      "exam": true,
+      "gaps": [
+        { "id": "A", "para": 3, "at": 3 },
+        { "id": "B", "para": 4, "at": 4 },
+        { "id": "C", "para": 5, "at": 2 }
+      ],
+      "paras": [
+        [
+          { "x": "Pendant longtemps, en France, on a envoyé dans les filières professionnelles les élèves qui avaient de mauvaises notes, comme si apprendre un métier était une punition.", "en": "For a long time in France, pupils with bad marks were sent into the vocational streams, as if learning a trade were a punishment." },
+          { "x": "Les choses ont commencé à changer.", "en": "Things have begun to change." },
+          { "x": "Depuis quelques années, le nombre d'apprentis a fortement augmenté, et de plus en plus de jeunes choisissent un métier manuel par goût, pas par défaut.", "en": "In recent years the number of apprentices has risen sharply, and more and more young people choose a manual trade because they like it, not for want of anything better." },
+          { "x": "Mais qu'apprend-on vraiment dans ces filières, et pourquoi tant de familles hésitent-elles encore ?", "en": "But what do you really learn in these streams, and why do so many families still hesitate?" }
+        ],
+        [
+          { "x": "Le lycée professionnel prépare en trois ans à un baccalauréat professionnel, en deux ans à un CAP.", "en": "The vocational school prepares pupils in three years for a vocational baccalauréat, in two years for a CAP." },
+          { "x": "On y suit encore des cours de français, de mathématiques ou d'histoire, mais une grande partie de la semaine se passe à l'atelier.", "en": "Pupils still take French, maths or history there, but much of the week is spent in the workshop." },
+          { "x": "Les élèves font aussi plusieurs stages en entreprise, qui leur permettent de découvrir le métier réel, avec ses horaires et ses clients.", "en": "Pupils also do several work placements, which let them discover the real job, with its hours and its customers." },
+          { "x": "Beaucoup de leurs professeurs ont eux-mêmes exercé le métier qu'ils enseignent.", "en": "Many of their teachers have themselves worked in the trade they teach." }
+        ],
+        [
+          { "x": "L'alternance va plus loin.", "en": "Work-study goes further." },
+          { "x": "L'apprenti signe un contrat avec un employeur et partage son temps entre l'entreprise et un centre de formation.", "en": "The apprentice signs a contract with an employer and divides his time between the firm and a training centre." },
+          { "x": "Il touche un salaire, qui dépend de son âge et de son année de formation, et il apprend auprès de professionnels qui lui transmettent des gestes qu'aucun livre ne décrit.", "en": "He is paid a wage, which depends on his age and his year of training, and he learns alongside professionals who pass on to him skills that no book describes." },
+          { "x": "Beaucoup sont ensuite embauchés par l'entreprise qui les a formés.", "en": "Many are then taken on by the firm that trained them." },
+          { "x": "Le rythme est exigeant : un apprenti n'a pas les longues vacances d'un lycéen.", "en": "The pace is demanding: an apprentice doesn't have a lycée pupil's long holidays." }
+        ],
+        [
+          { "x": "Clara, vingt-deux ans, a pris un chemin moins direct.", "en": "Clara, twenty-two, took a less direct route." },
+          { "x": "Bonne élève, elle s'était inscrite en droit après son bac, « parce que c'était ce qu'on attendait d'elle ».", "en": "A good pupil, she had enrolled in law after her bac, \"because that was what was expected of her\"." },
+          { "x": "Dans un amphithéâtre de quatre cents places, elle s'est vite sentie perdue, et elle a abandonné en deuxième année, comme beaucoup d'étudiants qui ne trouvent pas leur place à l'université.", "en": "In a four-hundred-seat lecture hall she soon felt lost, and she gave up in her second year, like many students who don't find their place at university." },
+          { "x": "Pour gagner sa vie, elle a servi dans un café, où un client ébéniste l'a invitée à passer un samedi dans son atelier.", "en": "To earn a living she waited tables in a café, where a customer who was a cabinetmaker invited her to spend a Saturday in his workshop." },
+          { "x": "Aujourd'hui, elle a son diplôme et répare des meubles anciens : « Je ne me suis jamais sentie aussi intelligente qu'avec un rabot dans les mains. »", "en": "Today she has her diploma and repairs antique furniture: \"I've never felt as intelligent as with a plane in my hands.\"" }
+        ],
+        [
+          { "x": "Il existe en France un vieux préjugé : les bons élèves font des études longues, les autres apprennent un métier.", "en": "There is an old prejudice in France: good pupils go on to long studies, the others learn a trade." },
+          { "x": "Les faits le contredisent depuis longtemps : certains artisans gagnent mieux leur vie que bien des diplômés, et ils trouvent du travail plus facilement.", "en": "The facts have long contradicted it: some craftsmen earn a better living than many graduates, and they find work more easily." },
+          { "x": "Dans les conseils de classe, on entend encore dire d'un élève : « Il n'a pas le niveau, il ira en pro. »", "en": "In staff meetings on pupils' progress, you still hear it said of a pupil: \"He isn't good enough, he'll go into a vocational stream.\"" },
+          { "x": "Et beaucoup de parents vivent l'orientation de leur enfant vers un métier manuel comme un échec personnel, même quand l'enfant en est heureux.", "en": "And many parents experience their child being steered into a manual trade as a personal failure, even when the child is happy about it." }
+        ],
+        [
+          { "x": "Les employeurs, eux, ne cachent pas leur inquiétude.", "en": "Employers, for their part, don't hide their concern." },
+          { "x": "Dans le bâtiment, la restauration ou la mécanique, beaucoup cherchent pendant des mois des personnes qualifiées.", "en": "In building, catering or mechanics, many look for qualified people for months." },
+          { "x": "Ce qu'ils demandent n'est pas seulement un diplôme : ils veulent des jeunes ponctuels, curieux, capables d'apprendre encore.", "en": "What they ask for isn't only a diploma: they want young people who are punctual, curious, able to go on learning." },
+          { "x": "« Un apprenti qui a envie, je le forme, résume un chef d'entreprise. Un diplômé qui n'a pas envie, je ne peux rien en faire. »", "en": "\"An apprentice who's keen, I'll train,\" sums up one company boss. \"A graduate who isn't keen, I can't do anything with.\"" }
+        ],
+        [
+          { "x": "Faut-il donc choisir entre l'école et l'atelier ?", "en": "So must we choose between school and the workshop?" },
+          { "x": "Sans doute pas : les meilleures formations professionnelles sont justement celles où l'on apprend aussi à lire, à écrire et à raisonner.", "en": "Probably not: the best vocational courses are precisely those where you also learn to read, to write and to reason." },
+          { "x": "Ce qui compte, c'est que le choix d'un métier soit un vrai choix, fait par le jeune lui-même, et qu'il ait le droit de changer de chemin, comme Clara.", "en": "What matters is that choosing a trade should be a real choice, made by the young person himself, and that he should have the right to change course, like Clara." },
+          { "x": "Une société qui méprise ceux qui fabriquent et réparent finit toujours par en manquer.", "en": "A society that looks down on those who make and repair always ends up short of them." }
+        ]
+      ],
+      "gloss": [
+        { "x": "par défaut", "en": "for want of anything better" },
+        { "x": "exercer un métier", "en": "to work in a trade" },
+        { "x": "abandonner", "en": "here: to give up (studies)" },
+        { "x": "un ébéniste / une ébéniste", "en": "a cabinetmaker" },
+        { "x": "l'ébénisterie (f)", "en": "cabinetmaking" },
+        { "x": "un rabot", "en": "a plane (tool)" },
+        { "x": "avoir la vie dure", "en": "to die hard" },
+        { "x": "un conseil de classe", "en": "a staff meeting on a class's progress" },
+        { "x": "en pro", "en": "spoken: into a vocational stream" },
+        { "x": "le bâtiment", "en": "here: the building trade" },
+        { "x": "mépriser", "en": "to look down on" }
+      ],
+      "questions": [
+        { "q": "Dans quel paragraphe l'auteur raconte-t-il le parcours d'une jeune femme ?", "en": "In which paragraph does the writer tell a young woman's story?", "options": ["Paragraphe 2", "Paragraphe 4", "Paragraphe 6", "Paragraphe 7"], "optionsEn": ["Paragraph 2", "Paragraph 4", "Paragraph 6", "Paragraph 7"], "answer": 1 },
+        { "q": "Dans quel paragraphe parle-t-on de ce que veulent les entreprises ?", "en": "In which paragraph is what firms want discussed?", "options": ["Paragraphe 1", "Paragraphe 3", "Paragraphe 5", "Paragraphe 6"], "optionsEn": ["Paragraph 1", "Paragraph 3", "Paragraph 5", "Paragraph 6"], "answer": 3 },
+        { "q": "Dans quel paragraphe explique-t-on comment l'apprenti partage son temps ?", "en": "In which paragraph is it explained how the apprentice divides his time?", "options": ["Paragraphe 3", "Paragraphe 2", "Paragraphe 7", "Paragraphe 4"], "optionsEn": ["Paragraph 3", "Paragraph 2", "Paragraph 7", "Paragraph 4"], "answer": 0 },
+        { "q": "Quelle phrase va dans le trou A ?", "en": "Which sentence goes in gap A?", "options": ["Pourtant, ce préjugé a la vie dure.", "Ceux qui l'ont choisie s'en sont rarement plaints.", "Les universités proposent aussi des cours en ligne, ouverts à tous.", "Trois mois plus tard, elle s'était inscrite en CAP d'ébénisterie."], "optionsEn": ["Yet this prejudice dies hard.", "Those who have chosen it have rarely complained.", "Universities also offer online courses, open to all.", "Three months later she had enrolled in a cabinetmaking CAP."], "answer": 1 },
+        { "q": "Quelle phrase va dans le trou B ?", "en": "Which sentence goes in gap B?", "options": ["Les universités proposent aussi des cours en ligne, ouverts à tous.", "Pourtant, ce préjugé a la vie dure.", "Trois mois plus tard, elle s'était inscrite en CAP d'ébénisterie.", "Ceux qui l'ont choisie s'en sont rarement plaints."], "optionsEn": ["Universities also offer online courses, open to all.", "Yet this prejudice dies hard.", "Three months later she had enrolled in a cabinetmaking CAP.", "Those who have chosen it have rarely complained."], "answer": 2 },
+        { "q": "Quelle phrase va dans le trou C ?", "en": "Which sentence goes in gap C?", "options": ["Trois mois plus tard, elle s'était inscrite en CAP d'ébénisterie.", "Ceux qui l'ont choisie s'en sont rarement plaints.", "Les universités proposent aussi des cours en ligne, ouverts à tous.", "Pourtant, ce préjugé a la vie dure."], "optionsEn": ["Three months later she had enrolled in a cabinetmaking CAP.", "Those who have chosen it have rarely complained.", "Universities also offer online courses, open to all.", "Yet this prejudice dies hard."], "answer": 3 },
+        { "q": "Qu'est-ce qui a fait changer Clara de chemin ?", "en": "What made Clara change course?", "options": ["Un professeur de droit", "Ses parents", "Un samedi dans un atelier", "Un stage dans une entreprise"], "optionsEn": ["A law lecturer", "Her parents", "A Saturday in a workshop", "A placement in a firm"], "answer": 2 },
+        { "q": "Quelle est l'attitude de l'auteur ?", "en": "What is the writer's attitude?", "options": ["Il pense que l'université ne sert à rien.", "Il est favorable aux filières professionnelles.", "Il trouve l'alternance trop dure pour les jeunes.", "Il n'a pas d'avis sur la question."], "optionsEn": ["He thinks university is useless.", "He is in favour of the vocational streams.", "He finds work-study too hard for young people.", "He has no opinion on the question."], "answer": 1 },
+        { "q": "Que peut-on comprendre à propos de certains parents ?", "en": "What can we tell about some parents?", "options": ["Ils voient encore la voie professionnelle comme un échec.", "Ils paient des cours privés à leurs enfants pour éviter le lycée professionnel.", "Ils préfèrent que leurs enfants travaillent tôt.", "Ils ne connaissent pas le baccalauréat professionnel."], "optionsEn": ["They still see the vocational path as a failure.", "They pay for private lessons for their children so as to avoid the vocational school.", "They prefer their children to start work early.", "They don't know about the vocational baccalauréat."], "answer": 0 },
+        { "q": "Quel mot du texte veut dire « arrêter ses études avant la fin » ?", "en": "Which word in the text means \"to stop one's studies before the end\"?", "options": ["un préjugé", "un échec", "abandonner", "une punition"], "optionsEn": ["un préjugé", "un échec", "abandonner", "une punition"], "answer": 2 }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b2-14-h1",
+      "title": "Choisir sa voie",
+      "band": "B2",
+      "kind": "interview",
+      "speakersNote": "Julien interviews a guidance counsellor at a lycée on the local radio.",
+      "paras": [
+        [
+          { "x": "Bonjour à tous. En ce moment, des milliers de lycéens attendent les réponses de Parcoursup, et beaucoup de familles s'inquiètent. Mon invité est Stéphane Billot, conseiller d'orientation dans un lycée de Besançon. Bonjour.", "en": "Hello, everyone. Right now thousands of lycée pupils are waiting for their Parcoursup answers, and many families are worried. My guest is Stéphane Billot, guidance counsellor at a lycée in Besançon. Good morning.", "s": "Julien" },
+          { "x": "Bonjour, Julien.", "en": "Good morning, Julien.", "s": "Invité" },
+          { "x": "On dit que les jeunes choisissent leur voie de plus en plus tôt. C'est vrai ?", "en": "People say young people choose their path earlier and earlier. Is that true?", "s": "Julien" },
+          { "x": "On leur demande de choisir tôt, ce n'est pas la même chose. À quinze ans, on choisit ses spécialités ; à dix-sept, on fait ses vœux pour l'université.", "en": "They're asked to choose early, which isn't the same thing. At fifteen you choose your specialist subjects; at seventeen you make your choices for university.", "s": "Invité" },
+          { "x": "Beaucoup d'élèves ne savent pas encore ce qu'ils aiment, et ils ont peur de se tromper pour toujours.", "en": "Many pupils don't yet know what they like, and they're afraid of getting it wrong for ever.", "s": "Invité" },
+          { "x": "Et Parcoursup n'arrange rien, j'imagine.", "en": "And Parcoursup doesn't help, I imagine.", "s": "Julien" },
+          { "x": "Le site lui-même n'est pas le problème. Le problème, c'est l'attente. Certains élèves regardent leur téléphone toutes les heures pendant des semaines.", "en": "The website itself isn't the problem. The problem is the waiting. Some pupils look at their phones every hour for weeks.", "s": "Invité" },
+          { "x": "Je leur dis toujours la même chose : une réponse négative ne dit rien de votre valeur, elle dit seulement qu'il y avait plus de candidats que de places.", "en": "I always tell them the same thing: a no says nothing about your worth, it only says there were more applicants than places.", "s": "Invité" }
+        ],
+        [
+          { "x": "Vous pouvez nous donner un exemple ?", "en": "Can you give us an example?", "s": "Julien" },
+          { "x": "Je pense à Hugo, un excellent élève. Il s'est inscrit en médecine, parce que ses parents étaient médecins.", "en": "I'm thinking of Hugo, an excellent pupil. He enrolled in medicine, because his parents were doctors.", "s": "Invité" },
+          { "x": "Au bout d'un an, il s'est rendu compte qu'il détestait les hôpitaux. Il n'osait pas le dire.", "en": "After a year he realised he hated hospitals. He didn't dare say so.", "s": "Invité" },
+          { "x": "Il est venu me voir en juin, nous nous sommes parlé pendant deux heures, et il est reparti avec une idée : l'informatique. Aujourd'hui, il est très heureux.", "en": "He came to see me in June, we talked for two hours, and he left with an idea: computing. Today he's very happy.", "s": "Invité" },
+          { "x": "Donc une année perdue.", "en": "So a year lost.", "s": "Julien" },
+          { "x": "Je ne dirais pas perdue. Il a appris quelque chose sur lui-même, et ça, aucun cours ne l'enseigne.", "en": "I wouldn't say lost. He learnt something about himself, and that, no course teaches.", "s": "Invité" }
+        ],
+        [
+          { "x": "Et les filières professionnelles ? Elles ont encore mauvaise réputation.", "en": "And the vocational streams? They still have a bad reputation.", "s": "Julien" },
+          { "x": "Chez certains parents, oui. Pas chez les élèves qui y sont.", "en": "With some parents, yes. Not with the pupils who are in them.", "s": "Invité" },
+          { "x": "J'ai suivi une élève, Chloé, qui voulait être coiffeuse depuis l'âge de douze ans. Ses professeurs la poussaient vers un bac général, parce qu'elle avait de bonnes notes.", "en": "I followed a pupil, Chloé, who had wanted to be a hairdresser since the age of twelve. Her teachers pushed her towards a general bac, because she had good marks.", "s": "Invité" },
+          { "x": "Elle a fini par faire un CAP, puis elle s'est aperçue qu'elle aimait aussi la gestion. Elle a ouvert son salon à vingt-quatre ans.", "en": "She ended up doing a CAP, then she found she also liked management. She opened her own salon at twenty-four.", "s": "Invité" },
+          { "x": "Ce que je dis aux familles, c'est qu'une voie professionnelle n'est pas une voie fermée.", "en": "What I tell families is that a vocational path isn't a closed path.", "s": "Invité" },
+          { "x": "Ses parents, d'ailleurs, ont mis du temps à l'accepter. Le jour de l'ouverture du salon, ils se sont rendu compte qu'ils avaient eu tort, et ils le lui ont dit.", "en": "Her parents, by the way, took a while to accept it. On the day the salon opened, they realised they had been wrong, and they told her so.", "s": "Invité" }
+        ],
+        [
+          { "x": "Vous parliez de la peur de se tromper. Que répondez-vous aux élèves qui ont peur ?", "en": "You were talking about the fear of getting it wrong. What do you say to pupils who are afraid?", "s": "Julien" },
+          { "x": "Que presque tout se rattrape. L'an dernier, j'ai reçu deux frères jumeaux qui s'étaient brouillés à cause de leur orientation.", "en": "That nearly everything can be put right. Last year I saw twin brothers who had fallen out over their choice of path.", "s": "Invité" },
+          { "x": "L'un voulait partir en apprentissage, l'autre trouvait ça stupide. Pendant six mois, ils ne se sont pas parlé.", "en": "One wanted to go into an apprenticeship, the other thought that was stupid. For six months they didn't speak to each other.", "s": "Invité" },
+          { "x": "Aujourd'hui, l'un est cuisinier, l'autre est en école d'ingénieurs, et ils se sont réconciliés autour d'un repas, que le premier avait préparé.", "en": "Today one is a cook, the other is at an engineering school, and they made it up over a meal the first one had cooked.", "s": "Invité" },
+          { "x": "Un dernier conseil aux parents qui nous écoutent ?", "en": "A last piece of advice for the parents listening?", "s": "Julien" },
+          { "x": "Écoutez votre enfant avant de lui répondre. Et souvenez-vous de ce que vous vouliez faire, vous, à dix-sept ans.", "en": "Listen to your child before you answer. And remember what you wanted to do yourselves, at seventeen.", "s": "Invité" },
+          { "x": "Merci, Stéphane Billot.", "en": "Thank you, Stéphane Billot.", "s": "Julien" }
+        ]
+      ],
+      "gloss": [
+        { "x": "faire ses vœux", "en": "here: to list one's choices (for higher education)" },
+        { "x": "l'informatique (f)", "en": "computing" },
+        { "x": "la réputation", "en": "reputation" },
+        { "x": "la gestion", "en": "management" },
+        { "x": "un salon", "en": "here: a hairdressing salon" },
+        { "x": "se rattraper", "en": "here: to be put right" },
+        { "x": "des jumeaux (m)", "en": "twins" },
+        { "x": "se réconcilier", "en": "to make it up" }
+      ],
+      "questions": [
+        { "q": "Selon le conseiller, quel est le problème des élèves ?", "en": "According to the counsellor, what is the pupils' problem?", "options": ["On leur demande de choisir avant de savoir ce qu'ils aiment.", "Ils choisissent trop tard et ne reçoivent pas de réponse de Parcoursup.", "Ils ne veulent pas aller à l'université."], "optionsEn": ["They're asked to choose before they know what they like.", "They choose too late and get no answer from Parcoursup.", "They don't want to go to university."], "answer": 0 },
+        { "q": "Pourquoi Hugo s'est-il inscrit en médecine ?", "en": "Why did Hugo enrol in medicine?", "options": ["Il voulait travailler dans un hôpital.", "Ses parents étaient médecins.", "Le conseiller le lui avait proposé."], "optionsEn": ["He wanted to work in a hospital.", "His parents were doctors.", "The counsellor had suggested it."], "answer": 1 },
+        { "q": "Qu'a fait Hugo en juin ?", "en": "What did Hugo do in June?", "options": ["Il a passé ses examens de médecine.", "Il s'est inscrit en informatique sans en parler.", "Il a longuement parlé avec le conseiller."], "optionsEn": ["He took his medical exams.", "He enrolled in computing without telling anyone.", "He had a long talk with the counsellor."], "answer": 2 },
+        { "q": "Que pense le conseiller de l'année d'Hugo en médecine ?", "en": "What does the counsellor think of Hugo's year in medicine?", "options": ["Elle lui a appris quelque chose sur lui-même.", "C'était une année perdue.", "Hugo aurait dû la finir avant de changer de voie."], "optionsEn": ["It taught him something about himself.", "It was a wasted year.", "Hugo should have finished it before changing path."], "answer": 0 },
+        { "q": "Pourquoi les professeurs de Chloé la poussaient-ils vers un bac général ?", "en": "Why did Chloé's teachers push her towards a general bac?", "options": ["Elle ne savait pas ce qu'elle voulait faire.", "Elle avait de bonnes notes.", "Ses parents le leur avaient demandé."], "optionsEn": ["She didn't know what she wanted to do.", "She had good marks.", "Her parents had asked them to."], "answer": 1 },
+        { "q": "Pourquoi les deux frères ne se sont-ils pas parlé pendant six mois ?", "en": "Why did the two brothers not speak to each other for six months?", "options": ["Ils n'étaient pas d'accord sur l'apprentissage.", "L'un avait pris la place de l'autre à l'école d'ingénieurs.", "L'un était parti travailler loin de chez eux."], "optionsEn": ["They disagreed about the apprenticeship.", "One had taken the other's place at the engineering school.", "One had gone to work far from home."], "answer": 0 },
+        { "q": "Que conseille-t-il aux parents ?", "en": "What does he advise parents?", "options": ["De choisir une filière à la place de leur enfant", "D'attendre les réponses de Parcoursup sans rien dire", "D'écouter leur enfant avant de répondre"], "optionsEn": ["To choose a stream for their child", "To wait for the Parcoursup answers without saying anything", "To listen to their child before answering"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "b2-14-h2",
+      "title": "Journée d'information sur l'examen",
+      "band": "B2",
+      "kind": "talk",
+      "once": true,
+      "speakersNote": "The head of the watchmaking school at Morteau opens the information day on the final exams.",
+      "paras": [
+        [
+          { "x": "Bonjour à toutes et à tous, et merci d'être venus si nombreux.", "en": "Good morning, everyone, and thank you for coming in such numbers.", "s": "Directrice" },
+          { "x": "Je suis la directrice de l'école, et je vais vous présenter l'organisation de l'examen final. Prenez des notes : la feuille ne sera distribuée qu'à la fin.", "en": "I'm the head of the school, and I'm going to set out how the final exam is organised. Take notes: the sheet will only be handed out at the end.", "s": "Directrice" }
+        ],
+        [
+          { "x": "Les épreuves écrites auront lieu le mardi 6 juin, ici, dans le grand atelier.", "en": "The written exams will take place on Tuesday 6 June, here, in the main workshop.", "s": "Directrice" },
+          { "x": "Il y en a deux : la technologie le matin, le dessin technique l'après-midi. Chacune dure quatre heures.", "en": "There are two: technology in the morning, technical drawing in the afternoon. Each lasts four hours.", "s": "Directrice" },
+          { "x": "Vous devrez être dans la salle à huit heures. Les portes seront fermées à huit heures et quart, et personne n'entrera après.", "en": "You will have to be in the room at eight. The doors will be closed at a quarter past eight, and nobody will be let in after that.", "s": "Directrice" }
+        ],
+        [
+          { "x": "L'épreuve pratique suivra, du lundi 12 au mercredi 14 juin. Elle dure trois jours.", "en": "The practical exam will follow, from Monday 12 to Wednesday 14 June. It lasts three days.", "s": "Directrice" },
+          { "x": "Vous travaillerez sur une montre que vous découvrirez le premier matin, et que vous devrez démonter, réparer et remonter.", "en": "You will work on a watch that you will see for the first time on the first morning, and which you will have to take apart, repair and put back together.", "s": "Directrice" },
+          { "x": "Vous apportez vos propres outils : votre loupe, vos tournevis et vos brucelles. L'école fournit les pièces et l'huile.", "en": "You bring your own tools: your eyeglass, your screwdrivers and your tweezers. The school supplies the parts and the oil.", "s": "Directrice" },
+          { "x": "Si un outil se casse pendant l'épreuve, levez la main : un surveillant vous en prêtera un autre.", "en": "If a tool breaks during the exam, put your hand up: an invigilator will lend you another.", "s": "Directrice" },
+          { "x": "Les téléphones sont interdits dans l'atelier, même éteints. Vous les laisserez à l'entrée.", "en": "Phones are not allowed in the workshop, even switched off. You will leave them at the entrance.", "s": "Directrice" }
+        ],
+        [
+          { "x": "Le jury sera composé de trois horlogers de la région et d'un professeur d'une autre école.", "en": "The panel will be made up of three watchmakers from the region and a teacher from another school.", "s": "Directrice" },
+          { "x": "Ils passeront à vos établis, ils vous poseront des questions, et ils regarderont autant votre méthode que le résultat.", "en": "They'll come round to your benches, they'll ask you questions, and they'll look at your method as much as the result.", "s": "Directrice" },
+          { "x": "Le dernier après-midi, chacun d'entre vous aura un entretien d'un quart d'heure avec le jury, pour expliquer ce qu'il a fait.", "en": "On the last afternoon, each of you will have a quarter-hour interview with the panel, to explain what you did.", "s": "Directrice" }
+        ],
+        [
+          { "x": "Les résultats seront en ligne le vendredi 7 juillet, à dix heures.", "en": "The results will be online on Friday 7 July, at ten o'clock.", "s": "Directrice" },
+          { "x": "Je sais que ces semaines vont être longues. Dormez, mangez, et ne passez pas vos nuits à réviser : une main qui tremble ne répare rien.", "en": "I know these weeks are going to be long. Sleep, eat, and don't spend your nights revising: a shaking hand repairs nothing.", "s": "Directrice" },
+          { "x": "Avez-vous des questions ?", "en": "Do you have any questions?", "s": "Directrice" }
+        ]
+      ],
+      "gloss": [
+        { "x": "le dessin technique", "en": "technical drawing" },
+        { "x": "démonter", "en": "to take apart" },
+        { "x": "remonter", "en": "here: to put back together" },
+        { "x": "une loupe", "en": "here: a watchmaker's eyeglass" },
+        { "x": "des brucelles (f)", "en": "watchmaker's tweezers" },
+        { "x": "fournir", "en": "to supply" },
+        { "x": "trembler", "en": "to shake" }
+      ],
+      "questions": [
+        { "q": "Les épreuves écrites auront lieu ______.", "en": "Gap: the written exams will take place ______.", "accept": ["le mardi 6 juin", "mardi 6 juin", "le 6 juin", "6 juin", "le mardi six juin", "le six juin"] },
+        { "q": "Chaque épreuve écrite dure ______.", "en": "Gap: each written exam lasts ______.", "accept": ["quatre heures", "4 heures", "4 h", "4h"] },
+        { "q": "Il faut être dans la salle à ______.", "en": "Gap: you must be in the room at ______.", "accept": ["huit heures", "8 heures", "8 h", "8h"] },
+        { "q": "L'épreuve pratique dure ______.", "en": "Gap: the practical exam lasts ______.", "accept": ["trois jours", "3 jours"] },
+        { "q": "Les candidats apportent leur loupe, leurs tournevis et leurs ______.", "en": "Gap: candidates bring their eyeglass, their screwdrivers and their ______.", "accept": ["brucelles"] },
+        { "q": "Les ______ sont interdits dans l'atelier.", "en": "Gap: ______ are not allowed in the workshop.", "accept": ["téléphones", "téléphones portables", "portables"] },
+        { "q": "Le jury compte trois horlogers et un ______ d'une autre école.", "en": "Gap: the panel has three watchmakers and a ______ from another school.", "accept": ["professeur", "prof", "professeure", "enseignant"] },
+        { "q": "Les résultats seront en ligne le ______.", "en": "Gap: the results will be online on ______.", "accept": ["vendredi 7 juillet", "7 juillet", "vendredi sept juillet", "sept juillet", "vendredi 7 juillet à dix heures", "vendredi 7 juillet à 10 h"] }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b2-14-d1",
+      "title": "The shop in April",
+      "lines": [
+        { "x": "Jeanne s'est cassé la hanche sur le verglas, en janvier.", "en": "Jeanne broke her hip on the black ice in January." },
+        { "x": "Inès et Mathis se sont parlé longtemps après la fermeture.", "en": "Inès and Mathis talked for a long time after closing." },
+        { "x": "Quand Lucien est entré, elles se sont tues.", "en": "When Lucien came in, they fell silent." },
+        { "x": "Elle s'est rendu compte que les mois s'étaient succédé très vite.", "en": "She realised that the months had followed one another very fast." },
+        { "x": "Les heures qu'il a dormi cette semaine ne lui ont pas suffi.", "en": "The hours he slept this week weren't enough for him." },
+        { "x": "Les montres qu'il a fait réparer sont revenues de Suisse.", "en": "The watches he had repaired have come back from Switzerland." },
+        { "x": "Des pendules, Lucien en a réparé des centaines dans sa vie.", "en": "Clocks? Lucien has repaired hundreds in his life." },
+        { "x": "La lettre que Théo a écrite est partie ce matin.", "en": "The letter Théo wrote went off this morning." },
+        { "x": "Elle s'est aperçue de son erreur et s'est excusée.", "en": "She noticed her mistake and apologised." },
+        { "x": "Inès et Samia se sont épaulées pendant tout l'hiver.", "en": "Inès and Samia supported each other all winter." }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b2-14-tr1",
+      "title": "Nina's note about Théo",
+      "intro": "Nina writes a note to herself about Théo. To follow one another: se succéder. To realise: se rendre compte. Customers: les clients. Few: peu nombreux, or say it with peu de.",
+      "lines": [
+        { "en": "The months have followed one another without his noticing.", "x": "Les mois se sont succédé sans qu'il s'en aperçoive.", "alts": ["Les mois se sont succédé sans qu'il s'en rende compte.", "Les mois se sont succédé sans qu'il le remarque."] },
+        { "en": "He has realised he likes talking to customers.", "x": "Il s'est rendu compte qu'il aimait parler aux clients.", "alts": ["Il s'est rendu compte qu'il aime parler aux clients.", "Il s'est aperçu qu'il aimait parler aux clients.", "Il s'est aperçu qu'il aime parler aux clients."] },
+        { "en": "He and Lucien have talked every evening.", "x": "Lucien et lui se sont parlé tous les soirs.", "alts": ["Lui et Lucien se sont parlé tous les soirs.", "Lucien et lui se sont parlé chaque soir.", "Lui et Lucien se sont parlé chaque soir."] },
+        { "en": "The hours he has slept are few.", "x": "Les heures qu'il a dormi sont peu nombreuses.", "alts": ["Il a dormi peu d'heures.", "Il n'a pas dormi beaucoup d'heures."] },
+        { "en": "The watches he has repaired are many.", "x": "Les montres qu'il a réparées sont nombreuses.", "alts": ["Il a réparé beaucoup de montres.", "Il a réparé de nombreuses montres."] },
+        { "en": "I'm delighted that he's staying in Besançon.", "x": "Je me réjouis qu'il reste à Besançon.", "alts": ["Je suis ravie qu'il reste à Besançon.", "Je suis très contente qu'il reste à Besançon."] }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b2-14-b1",
+      "title": "Jeanne tells Leïla about the winter",
+      "sents": [
+        { "x": "Je me suis cassé la hanche sur le verglas, juste devant la boutique.", "en": "I broke my hip on the black ice, right outside the shop." },
+        { "x": "Les premiers jours, je me suis tue : j'avais honte d'avoir besoin d'aide.", "en": "The first few days I said nothing: I was ashamed of needing help." },
+        { "x": "Puis je me suis aperçue que tout le monde m'avait aidée.", "en": "Then I noticed that everyone had helped me." },
+        { "x": "Samia s'est levée plus tôt pour passer me voir chaque matin.", "en": "Samia got up earlier so she could come and see me every morning." },
+        { "x": "Lucien et moi, nous nous sommes parlé tous les jours.", "en": "Lucien and I talked to each other every day." },
+        { "x": "Les semaines se sont succédé, et j'ai remarché.", "en": "The weeks went by, and I walked again." },
+        { "x": "Les montres qu'ils ont réparées pendant mon absence, je les ai toutes vérifiées.", "en": "The watches they repaired while I was away, I've checked every one." },
+        { "x": "Je me réjouis que les jeunes restent à la boutique.", "en": "I'm delighted the young ones are staying at the shop." }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b2-14-s1",
+      "title": "A debate at a parents' evening",
+      "brief": "At a parents' evening, a mother says a good pupil should never go into a vocational stream. You disagree. Say vous. Each time she objects, grant her a point (c'est vrai, je vous l'accorde), then answer back.",
+      "turns": [
+        {
+          "npc": "Ma fille a de très bonnes notes. Pour moi, un bon élève n'a rien à faire dans une filière professionnelle.",
+          "npcEn": "My daughter has very good marks. For me, a good pupil has no business in a vocational stream.",
+          "intent": "Grant her that long studies have value, but say a good pupil can also love a trade.",
+          "accept": ["C'est vrai, les études longues ont de la valeur. Mais un bon élève peut aussi aimer un métier manuel.", "Je vous l'accorde, l'université ouvre des portes. Pourtant, un bon élève peut choisir un métier par goût.", "Vous avez raison, les études sont importantes. Mais on peut être bon élève et avoir envie d'apprendre un métier."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|d['’]accord|c['’]est possible|certes|c['’]est juste|vous n['’]avez pas tort|je comprends", "flags": "iu", "label": "grant her a point: c'est vrai, je vous l'accorde" },
+            { "type": "regex", "pattern": "m[ée]tier|artisan|atelier|fili[èe]re professionnelle|apprentissage|manuel", "flags": "iu", "label": "a trade: un métier" },
+            { "type": "regex", "pattern": "mais|pourtant|cependant|toutefois|n[ée]anmoins", "flags": "iu", "label": "answer back: mais, pourtant" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Un métier manuel, à dix-sept ans ? Elle le regrettera toute sa vie.",
+          "npcEn": "A manual trade, at seventeen? She'll regret it all her life.",
+          "intent": "Grant that it is a big choice, but say she can always change her mind or study later.",
+          "accept": ["Je vous l'accorde, c'est un grand choix. Mais elle pourra toujours changer d'avis ou reprendre des études plus tard.", "C'est vrai, c'est une décision importante. Pourtant, rien n'est fermé : elle pourra faire des études plus tard.", "Vous avez raison, c'est jeune. Mais avec la formation continue, elle pourra toujours changer de voie."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|d['’]accord|certes|c['’]est juste|vous n['’]avez pas tort|je comprends", "flags": "iu", "label": "grant her a point" },
+            { "type": "regex", "pattern": "plus tard|changer|reprendre|formation continue|toujours", "flags": "iu", "label": "she can change later: plus tard, changer de voie" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Et le salaire ? Un artisan gagne moins qu'un ingénieur.",
+          "npcEn": "And the pay? A craftsman earns less than an engineer.",
+          "intent": "Grant that it is often true, but say some craftsmen earn well and find work easily.",
+          "accept": ["C'est souvent vrai. Mais certains artisans gagnent très bien leur vie, et ils trouvent du travail facilement.", "Je vous l'accorde. Pourtant, beaucoup d'entreprises manquent d'artisans, et elles les paient bien.", "Vous n'avez pas tort. Mais un bon artisan trouve du travail plus facilement que bien des diplômés."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est (?:souvent )?vrai|je vous l['’]accorde|vous avez raison|d['’]accord|certes|c['’]est juste|vous n['’]avez pas tort|je comprends", "flags": "iu", "label": "grant her a point" },
+            { "type": "regex", "pattern": "gagn|salaire|pay|paient|travail|emploi|embauch", "flags": "iu", "label": "pay or work: gagner sa vie, trouver du travail" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Les gens regardent de haut ceux qui travaillent de leurs mains. Je ne veux pas ça pour elle.",
+          "npcEn": "People look down on those who work with their hands. I don't want that for her.",
+          "intent": "Say you understand, but the prejudice is wrong, and what counts is that she chooses herself (il faut que, ce qui compte).",
+          "accept": ["Je comprends. Mais ce préjugé est injuste, et ce qui compte, c'est qu'elle choisisse elle-même.", "C'est vrai, ce préjugé existe. Pourtant, il faut qu'elle fasse son propre choix, pas celui des autres.", "Je vous l'accorde, certains pensent ainsi. Mais ce qui compte, c'est qu'elle soit heureuse dans son travail."],
+          "require": [
+            { "type": "regex", "pattern": "comprends|c['’]est vrai|je vous l['’]accorde|vous avez raison|certes|existe", "flags": "iu", "label": "say you understand" },
+            { "type": "regex", "pattern": "ce qui compte|il faut qu|l['’]essentiel|le plus important", "flags": "iu", "label": "what counts: ce qui compte, il faut qu'elle" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Elle ne sait pas ce qu'elle veut. Elle a dix-sept ans.",
+          "npcEn": "She doesn't know what she wants. She's seventeen.",
+          "intent": "Grant it, and suggest she does a placement or spends a day in a workshop before deciding (avant de).",
+          "accept": ["C'est vrai. Alors elle pourrait faire un stage dans un atelier avant de décider.", "Je vous l'accorde. Pourquoi ne pas lui proposer de passer une journée chez un artisan avant de choisir ?", "Vous avez raison, c'est jeune. Elle devrait faire un stage avant de prendre une décision."],
+          "require": [
+            { "type": "regex", "pattern": "c['’]est vrai|je vous l['’]accorde|vous avez raison|d['’]accord|certes|c['’]est juste|vous n['’]avez pas tort|je comprends", "flags": "iu", "label": "grant her a point" },
+            { "type": "regex", "pattern": "stage|journ[ée]e|atelier|essayer|d[ée]couvrir", "flags": "iu", "label": "a placement or a day in a workshop" },
+            { "type": "regex", "pattern": "avant d|avant qu", "flags": "iu", "label": "before deciding: avant de décider" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Un stage... Et si elle s'aperçoit qu'elle aime vraiment ça ?",
+          "npcEn": "A placement... And what if she finds she really likes it?",
+          "intent": "Say that then she will have found her way, and that you would be glad for her (je serais content que, il faudrait que).",
+          "accept": ["Alors elle aura trouvé sa voie, et je serais content qu'elle soit heureuse.", "Dans ce cas, elle se sera rendu compte de ce qu'elle aime, et il faudrait que vous l'aidiez.", "Alors elle aura trouvé son métier. Je serais heureuse qu'elle ait pu choisir."],
+          "require": [
+            { "type": "regex", "pattern": "trouv|rendu compte|aper[çc]u|choisi", "flags": "iu", "label": "she will have found: elle aura trouvé" },
+            { "type": "regex", "pattern": "content|contente|heureux|heureuse|ravi|ravie|il faudrait qu|il faut qu", "flags": "iu", "label": "glad or it would be right: je serais content que" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Bon. Je vais lui en parler ce soir. Merci de m'avoir écoutée.",
+          "npcEn": "All right. I'll talk to her about it tonight. Thank you for listening to me.",
+          "intent": "Say you're glad you talked, wish her daughter good luck, and say goodbye.",
+          "accept": ["Je suis content que nous nous soyons parlé. Bonne chance à votre fille. Au revoir, madame.", "Je suis contente que vous m'ayez écoutée aussi. Bon courage à votre fille, et bonne soirée.", "Merci à vous. Je souhaite bonne chance à votre fille. Bonsoir, madame."],
+          "require": [
+            { "type": "regex", "pattern": "content|contente|heureux|heureuse|ravi|ravie|merci", "flags": "iu", "label": "say you're glad: je suis content que" },
+            { "type": "regex", "pattern": "au revoir|bonne soir[ée]e|bonne journ[ée]e|bonsoir|[àa] bient[ôo]t|bon courage|bonne chance", "flags": "iu", "label": "wish her daughter luck and say goodbye" },
+            { "type": "regex", "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:tu|te|toi|ton|ta|tes|salut|coucou)(?![\\p{L}\\d]))", "flags": "iu", "label": "say vous, not tu" },
+            { "type": "proof", "label": "the right forms" }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b2-14-k1",
+      "title": "School, exams and training",
+      "brief": "The DELF B2 speaking paper starts with questions about you and ends with a monologue on a document. Answer in three or four sentences, the two minute talk in six to eight, the pictures in four or five, and the monologue in twelve to fifteen, with a plan.",
+      "prompts": [
+        {
+          "x": "Bonjour. Parlez-moi de votre scolarité et de vos études. Quels examens ont compté pour vous ?",
+          "en": "Hello. Tell me about your schooling and your studies. Which exams mattered to you?",
+          "s": "Claire",
+          "hints": ["J'ai fait mes études à ...", "L'examen le plus important, c'était ...", "Je me suis inscrit à ..."],
+          "model": [
+            { "x": "J'ai fait toute ma scolarité dans une petite ville du nord de l'Angleterre.", "en": "I did all my schooling in a small town in the north of England." },
+            { "x": "L'examen le plus important, pour moi, ce sont les A-levels, qui ressemblent un peu au bac.", "en": "The most important exam, for me, was A-levels, which are a bit like the bac." },
+            { "x": "Je me suis inscrit ensuite à l'université, où j'ai étudié la géographie pendant trois ans.", "en": "Then I enrolled at university, where I studied geography for three years." },
+            { "x": "Je me suis rendu compte assez tard que les langues me plaisaient plus que les cartes.", "en": "I realised rather late that I liked languages more than maps." }
+          ]
+        },
+        {
+          "x": "Racontez un examen qui s'est bien ou mal passé. Comment aviez-vous révisé ? Que s'est-il passé ?",
+          "en": "Tell about an exam that went well or badly. How had you revised? What happened?",
+          "s": "Julien",
+          "hints": ["J'avais révisé ...", "Le jour de l'examen, je me suis aperçu que ...", "Finalement, ..."],
+          "model": [
+            { "x": "À seize ans, j'ai passé un oral de français que je n'oublierai jamais.", "en": "At sixteen I took a French oral I'll never forget." },
+            { "x": "J'avais révisé pendant des semaines, avec des fiches que ma sœur m'avait faites.", "en": "I had revised for weeks, with revision cards my sister had made for me." },
+            { "x": "Le jour de l'examen, je me suis aperçu que j'avais oublié mes notes dans le bus.", "en": "On the day of the exam I noticed I had left my notes on the bus." },
+            { "x": "Je me suis tu pendant une longue minute, puis j'ai parlé de ce que je connaissais vraiment.", "en": "I said nothing for a long minute, then I talked about what I really knew." },
+            { "x": "J'ai eu une bonne note, et j'ai compris qu'on apprend mieux en parlant qu'en recopiant.", "en": "I got a good mark, and understood that you learn better by speaking than by copying out." }
+          ]
+        },
+        {
+          "x": "De quoi vous êtes-vous rendu compte trop tard, à l'école ? Qu'auriez-vous fait autrement ?",
+          "en": "What did you realise too late at school? What would you have done differently?",
+          "s": "Claire",
+          "hints": ["Je me suis rendu compte trop tard que ...", "Si j'avais su, ...", "J'aurais ..."],
+          "model": [
+            { "x": "Je me suis rendu compte trop tard que les professeurs étaient là pour nous aider.", "en": "I realised too late that the teachers were there to help us." },
+            { "x": "Je n'osais jamais poser de questions, de peur que les autres se moquent de moi.", "en": "I never dared ask questions, for fear the others would make fun of me." },
+            { "x": "Si j'avais su, j'aurais demandé de l'aide en mathématiques beaucoup plus tôt.", "en": "If I had known, I'd have asked for help in maths much sooner." },
+            { "x": "J'aurais aussi appris une deuxième langue, au lieu de choisir la plus facile.", "en": "I'd also have learnt a second language, instead of choosing the easiest one." }
+          ]
+        },
+        {
+          "x": "Parlez pendant deux minutes : un professeur qui a changé quelque chose pour vous.",
+          "en": "Speak for two minutes: a teacher who changed something for you.",
+          "s": "Julien",
+          "hints": ["Je pense à ...", "Elle nous a appris à ...", "Grâce à elle, ...", "Aujourd'hui encore, ..."],
+          "model": [
+            { "x": "Je pense à ma professeure d'histoire, Mme Hall, que j'ai eue pendant deux ans au lycée.", "en": "I'm thinking of my history teacher, Mrs Hall, whom I had for two years at secondary school." },
+            { "x": "Elle n'élevait jamais la voix, mais personne ne bavardait dans sa classe.", "en": "She never raised her voice, but nobody chatted in her class." },
+            { "x": "Elle ne nous donnait pas de dates à apprendre par cœur : elle nous donnait des documents, et nous devions trouver nous-mêmes ce qui s'était passé.", "en": "She didn't give us dates to learn by heart: she gave us documents, and we had to work out for ourselves what had happened." },
+            { "x": "Un jour, elle a rendu ma dissertation couverte de remarques au crayon, et j'ai cru qu'elle était mauvaise.", "en": "One day she gave back my essay covered in pencil comments, and I thought it was bad." },
+            { "x": "En fait, c'était la meilleure de la classe : elle écrivait autant parce qu'elle l'avait trouvée intéressante.", "en": "In fact it was the best in the class: she wrote so much because she had found it interesting." },
+            { "x": "Grâce à elle, je me suis rendu compte que j'aimais chercher et argumenter.", "en": "Thanks to her, I realised I liked researching and arguing a case." },
+            { "x": "Aujourd'hui encore, quand je lis un article, je me demande d'où viennent les chiffres.", "en": "Even today, when I read an article, I wonder where the figures come from." }
+          ]
+        },
+        {
+          "x": "L'orthographe doit-elle encore compter dans les examens ? Pourquoi ?",
+          "en": "Should spelling still count in exams? Why?",
+          "s": "Claire",
+          "hints": ["À mon avis, ...", "Il est vrai que ...", "Cependant, ..."],
+          "model": [
+            { "x": "À mon avis, l'orthographe doit compter, mais moins que les idées.", "en": "In my view spelling should count, but less than ideas." },
+            { "x": "Il est vrai qu'un texte plein de fautes est difficile à lire, et qu'il fait mauvaise impression.", "en": "It's true that a text full of mistakes is hard to read, and makes a bad impression." },
+            { "x": "Cependant, un élève qui a de bonnes idées ne devrait pas échouer à cause de quelques accords.", "en": "However, a pupil with good ideas shouldn't fail because of a few agreements." },
+            { "x": "Je compterais l'orthographe pour une petite partie de la note, par exemple un dixième.", "en": "I'd count spelling for a small part of the mark, for example a tenth." }
+          ]
+        },
+        {
+          "x": "Comparez les deux photos. Les deux façons d'apprendre : la théorie, la pratique, le coût, l'avenir. Laquelle conseilleriez-vous à un jeune de dix-huit ans, et pourquoi ?",
+          "en": "Picture 1: a big lecture hall, hundreds of students taking notes. Picture 2: an apprentice and a master at a workbench. Compare the two ways of learning: theory, practice, cost, the future. Which would you recommend to an 18-year-old, and why?",
+          "s": "Julien",
+          "hints": ["d'un côté", "en revanche", "ce qui compte"],
+          "model": [
+            { "x": "Sur la première photo, des centaines d'étudiants prennent des notes dans un amphithéâtre.", "en": "In the first photo, hundreds of students are taking notes in a lecture hall." },
+            { "x": "Sur la deuxième, un apprenti travaille à un établi, à côté d'un artisan qui lui montre un geste.", "en": "In the second, an apprentice is working at a bench, beside a craftsman who is showing him a movement." },
+            { "x": "D'un côté, l'université donne une culture large, mais on y est souvent seul au milieu de la foule.", "en": "On the one hand, university gives a broad education, but you're often alone in the crowd there." },
+            { "x": "En revanche, l'apprenti est payé, et il apprend auprès de quelqu'un qui le connaît.", "en": "On the other hand, the apprentice is paid, and learns from someone who knows him." },
+            { "x": "Ce qui compte, à mon avis, c'est le caractère du jeune : à un jeune qui aime faire, je conseillerais l'atelier.", "en": "What counts, in my view, is the young person's character: to a young person who likes doing things, I'd recommend the workshop." }
+          ]
+        },
+        {
+          "x": "Lisez ce document : « Bac pro : une voie qui ne fait plus honte ? Les inscriptions dans les lycées professionnels augmentent dans certaines régions. Les entreprises manquent d'artisans qualifiés. Mais beaucoup de parents rêvent encore d'études longues pour leurs enfants. » Présentez le problème, puis donnez votre point de vue avec un plan.",
+          "en": "Read this document: \"Vocational bac: a path no longer to be ashamed of? Enrolments at vocational schools are rising in some regions. Firms are short of qualified craftsmen. But many parents still dream of long studies for their children.\" Present the problem, then give your view with a plan.",
+          "s": "Claire",
+          "hints": ["Ce document parle de ...", "Je parlerai d'abord de ..., puis de ...", "Il est vrai que ..., mais ...", "Ce qui compte, c'est que ...", "Pour conclure, ..."],
+          "model": [
+            { "x": "Ce document parle des lycées professionnels, qui attirent de plus en plus d'élèves dans certaines régions.", "en": "This document is about vocational schools, which are attracting more and more pupils in some regions." },
+            { "x": "Les entreprises manquent d'artisans, mais beaucoup de parents préfèrent encore les études longues.", "en": "Firms are short of craftsmen, but many parents still prefer long studies." },
+            { "x": "Il pose donc une question : pourquoi une voie utile reste-t-elle moins respectée que l'université ?", "en": "So it raises a question: why does a useful path remain less respected than university?" },
+            { "x": "Je parlerai d'abord de ce que la voie professionnelle apporte, puis des raisons de cette méfiance, et enfin de ce qu'on pourrait changer.", "en": "I'll talk first about what the vocational path offers, then about the reasons for this distrust, and lastly about what could be changed." },
+            { "x": "D'abord, un bac professionnel donne un métier, des stages en entreprise et souvent un emploi rapide.", "en": "First, a vocational bac gives a trade, work placements and often a job quickly." },
+            { "x": "Les jeunes qui aiment travailler de leurs mains s'y épanouissent, et beaucoup gagnent bien leur vie.", "en": "Young people who like working with their hands flourish there, and many earn a good living." },
+            { "x": "Il est vrai que certains élèves s'y retrouvent par défaut, parce que leurs notes étaient faibles.", "en": "It's true that some pupils end up there for want of anything better, because their marks were low." },
+            { "x": "C'est de là que vient le préjugé : on confond un choix et un échec.", "en": "That's where the prejudice comes from: people confuse a choice with a failure." },
+            { "x": "Les parents ont aussi peur que leur enfant ne puisse plus changer de voie.", "en": "Parents are also afraid their child won't be able to change path any more." },
+            { "x": "Pourtant, on peut aujourd'hui passer d'un bac professionnel à des études supérieures, et la formation continue permet de reprendre des études à tout âge.", "en": "Yet today you can go on from a vocational bac to higher education, and adult education lets you go back to studying at any age." },
+            { "x": "À mon avis, il faudrait que les collèges fassent découvrir les métiers plus tôt, par des visites d'ateliers et des stages.", "en": "In my view, collèges ought to introduce pupils to trades earlier, through workshop visits and placements." },
+            { "x": "Il faudrait aussi que l'orientation soit un vrai choix, discuté avec l'élève, et non une sanction.", "en": "Choosing a path should also be a real choice, discussed with the pupil, and not a punishment." },
+            { "x": "Pour conclure, je pense que la voie professionnelle n'a pas à faire honte : ce qui fait honte, c'est de l'imposer à ceux qui n'en veulent pas, et de la refuser à ceux qui la désirent.", "en": "To conclude, I think the vocational path is nothing to be ashamed of: what is shameful is forcing it on those who don't want it, and refusing it to those who do." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b2-14-w1",
+      "title": "« Faut-il orienter les élèves plus tôt ? »",
+      "prompt": "An education website asks its readers: « Faut-il orienter les élèves plus tôt ? » Write a contribution to the debate (formal): your view, two arguments with examples, the other side, and a conclusion. Then reread your text for agreement with the five steps of lesson 2. 260 to 330 words.",
+      "minWords": 260,
+      "maxWords": 330,
+      "plan": ["The question, and your view in one sentence.", "First argument, with an example: Par exemple, ...", "Second argument: De plus, ...", "The other side: Il est vrai que ...", "Conclusion: Pour conclure, il faudrait que ...", "Check: nous, not on; ne in every negative; every participle reread in five steps."],
+      "checks": [
+        { "label": "At least 260 words", "type": "minWords", "n": 260 },
+        { "label": "Your view: à mon avis, je pense que", "type": "regex", "pattern": "[àa] mon avis|je pense|selon moi|je suis convaincue?|je crois", "flags": "iu" },
+        { "label": "An example: par exemple", "type": "regex", "pattern": "par exemple|notamment", "flags": "iu" },
+        { "label": "The other side: il est vrai que, cependant", "type": "regex", "pattern": "il est vrai|certes|cependant|pourtant|en revanche|je reconnais", "flags": "iu" },
+        { "label": "School words: une filière, l'orientation, le lycée", "type": "regex", "pattern": "fili[èe]re|orient|lyc[ée]e|coll[èe]ge|[ée]l[èe]ves?", "flags": "iu" },
+        { "label": "A participle agreed after que or a pronominal verb: qu'ils ont choisie, se sont rendu compte", "type": "regex", "pattern": "qu['’]\\p{L}+ (?:a|ont|avait|avaient|ai) \\p{L}+(?:é|i|u|is|it)(?:e|es|s)(?![\\p{L}])|(?:se sont|s['’]est|nous sommes) \\p{L}+", "flags": "iu" },
+        { "label": "A conclusion: pour conclure", "type": "regex", "pattern": "pour conclure|en conclusion|pour finir|en somme", "flags": "iu" }
+      ],
+      "model": "On demande aux élèves de choisir leur voie de plus en plus tôt : des spécialités à quinze ans, des études supérieures à dix-sept. Faut-il avancer encore ce moment ? À mon avis, non : il faut au contraire leur laisser plus de temps, et surtout le droit de changer. D'abord, à quatorze ou quinze ans, beaucoup d'élèves ne savent pas encore ce qu'ils aiment. Par exemple, une de mes amies a été orientée vers les sciences parce qu'elle avait de bonnes notes en mathématiques. Ce n'est qu'à vingt ans qu'elle s'est rendu compte qu'elle voulait être interprète, et les deux années qu'elle a perdues en licence de physique lui ont coûté cher. De plus, une orientation trop précoce dépend surtout du milieu familial. Les enfants dont les parents connaissent le système choisissent mieux et plus tôt ; les autres suivent les conseils qu'on leur a donnés en quelques minutes, à la fin d'un conseil de classe. Avancer l'orientation, ce serait donc renforcer les inégalités. Il est vrai que certains élèves ont besoin de savoir tôt où ils vont. Un adolescent qui rêve d'être horloger ou cuisinier perd son temps dans une filière générale, et il risque de décrocher. Pour lui, découvrir un métier à quatorze ans peut être une chance. Cependant, ce n'est pas l'âge du choix qui compte, mais sa qualité. Pour conclure, je pense qu'il faudrait que les collèges fassent découvrir les métiers et les études par des stages et des visites, sans obliger personne à décider trop vite. Il faudrait aussi que les passerelles entre les filières soient plus nombreuses, pour qu'une erreur à quinze ans ne décide pas d'une vie entière. Une erreur reconnue tôt vaut mieux qu'une vie entière passée dans un métier qu'on n'a pas choisi."
+    },
+    {
+      "id": "b2-14-w2",
+      "title": "A letter to a training centre",
+      "prompt": "You would like to follow a course of further training in a trade or a skill that interests you. Write to the head of a training centre (vous, formal): present yourself briefly, ask about the dates, the cost, the conditions and whether work-study is possible, and ask for an appointment. 250 to 300 words.",
+      "minWords": 250,
+      "maxWords": 300,
+      "plan": ["Who you are, and why you are writing.", "Your training and work so far, briefly.", "Your questions: dates, cost, conditions, work-study (Pourriez-vous ..., Serait-il possible de ...).", "A request for an appointment.", "Closing formula: Je vous prie d'agréer ...", "Check: vous throughout; inversion in formal questions; every participle reread."],
+      "checks": [
+        { "label": "At least 250 words", "type": "minWords", "n": 250 },
+        { "label": "A formal greeting: Madame la Directrice, Monsieur le Directeur", "type": "regex", "pattern": "madame la directrice|monsieur le directeur|madame, monsieur", "flags": "iu" },
+        { "label": "Training words: une formation, la formation continue", "type": "regex", "pattern": "formation", "flags": "iu" },
+        { "label": "A formal question: pourriez-vous, serait-il possible", "type": "regex", "pattern": "pourriez-vous|serait-il possible|auriez-vous|est-il possible|je souhaiterais savoir|je voudrais savoir", "flags": "iu" },
+        { "label": "The cost: le coût, les frais, le prix", "type": "regex", "pattern": "co[ûu]t|frais|prix|tarif|financ", "flags": "iu" },
+        { "label": "An appointment: un rendez-vous", "type": "regex", "pattern": "rendez-vous|rencontrer|entretien", "flags": "iu" },
+        { "label": "A formal close: je vous prie d'agréer", "type": "regex", "pattern": "agr[ée]er|salutations|veuillez", "flags": "iu" }
+      ],
+      "model": "Madame la Directrice, Je me permets de vous écrire au sujet de la formation en ébénisterie que votre centre propose aux adultes. J'ai trente-quatre ans et je travaille depuis dix ans comme comptable dans une entreprise de transport à Besançon. Mon travail est stable, mais je me suis rendu compte depuis quelque temps qu'il ne me suffisait plus. Le week-end, je restaure de vieux meubles, et les heures que j'ai passées dans mon garage depuis trois ans ont été les plus heureuses de ma semaine. Je souhaiterais aujourd'hui faire de cette passion un métier, et j'ai découvert votre formation sur votre site. J'aurais quelques questions à vous poser. Pourriez-vous m'indiquer les dates de la prochaine session et le nombre d'heures de cours par semaine ? Quel est le coût de la formation, et existe-t-il des aides pour les salariés qui changent de métier ? Faut-il avoir un diplôme ou une expérience particulière pour être admis ? Enfin, serait-il possible de suivre cette formation en alternance, en partageant mon temps entre votre centre et un atelier ? Un ébéniste de mon quartier, chez qui j'ai fait deux journées d'essai, serait prêt à m'accueillir. Je joins à cette lettre mon curriculum vitae et quelques photos des meubles que j'ai restaurés. Je serais très heureux de vous rencontrer, à la date qui vous conviendra, pour vous présenter mon projet plus en détail. Je suis disponible le mercredi après-midi et le samedi matin. Je vous remercie par avance de l'attention que vous porterez à ma demande, et je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées. Alexandre Morin"
+    }
+  ],
+  "test": [
+    { "kind": "choose", "q": "Elle s'est ___ le bras en tombant.", "options": ["cassé", "cassée", "cassés"], "answer": 0, "why": "Le bras comes after the verb: no agreement.", "lesson": "b2-14-l1" },
+    { "kind": "choose", "q": "Que s'est-il passé ?", "en": "What happened?", "x": "Ils se sont croisés devant la gare sans se dire bonjour.", "options": ["Ils ne se sont pas vus.", "Ils se sont vus, mais sans se parler.", "Ils ont pris le train ensemble jusqu'à Morteau."], "optionsEn": ["They didn't see each other.", "They saw each other, but didn't speak.", "They took the train together to Morteau."], "answer": 1, "why": "Se croiser = to pass each other.", "lesson": "b2-14-l1" },
+    { "kind": "gap", "q": "Elles se sont ___ pendant des heures. (téléphoner)", "x": "téléphoné", "en": "They phoned each other for hours.", "why": "Téléphoner à: no agreement.", "lesson": "b2-14-l1" },
+    { "kind": "gap", "q": "Elle s'est ___ de tout. (souvenir)", "x": "souvenue", "en": "She remembered everything.", "why": "Se souvenir: agree with the subject.", "lesson": "b2-14-l1" },
+    { "kind": "type", "en": "They fell silent. (two men)", "x": "Ils se sont tus.", "why": "Se taire: tus.", "lesson": "b2-14-l1" },
+    { "kind": "type", "en": "She realised her mistake.", "x": "Elle s'est rendu compte de son erreur.", "alts": ["Elle s'est aperçue de son erreur."], "why": "Se rendre compte never agrees.", "lesson": "b2-14-l1" },
+    { "kind": "fix", "bad": "Ils se sont souris en se croisant.", "x": "Ils se sont souri en se croisant.", "en": "They smiled at each other as they passed.", "why": "Sourire à: no agreement.", "lesson": "b2-14-l1" },
+    { "kind": "choose", "q": "Les deux heures que le film a ___ m'ont paru longues.", "options": ["durées", "durés", "duré"], "answer": 2, "why": "A duration: no agreement.", "lesson": "b2-14-l2" },
+    { "kind": "choose", "q": "Combien de montres a-t-il vendues ?", "en": "How many watches has he sold?", "x": "Des montres ? Il en a vendu douze cette semaine.", "options": ["Douze", "Aucune", "Une seule"], "optionsEn": ["Twelve", "None", "Just one"], "answer": 0, "why": "En = des montres: twelve of them.", "lesson": "b2-14-l2" },
+    { "kind": "gap", "q": "La robe qu'elle a ___ faire est magnifique. (faire)", "x": "fait", "en": "The dress she had made is beautiful.", "why": "Fait + infinitive never agrees.", "lesson": "b2-14-l2" },
+    { "kind": "gap", "q": "Les photos que tu as ___ sont très belles. (prendre)", "x": "prises", "en": "The photos you took are lovely.", "why": "Que = les photos, before avoir: prises.", "lesson": "b2-14-l2" },
+    { "kind": "type", "en": "the fifty euros it cost", "x": "les cinquante euros que ça a coûté", "alts": ["les cinquante euros que cela a coûté", "les 50 euros que ça a coûté", "les 50 euros que cela a coûté"], "why": "A price: no agreement.", "lesson": "b2-14-l2" },
+    { "kind": "type", "en": "Put a capital letter here.", "x": "Mets une majuscule ici.", "alts": ["Mettez une majuscule ici."], "why": "Une majuscule.", "lesson": "b2-14-l2" },
+    { "kind": "fix", "bad": "Les efforts qu'il a fallus étaient énormes.", "x": "Les efforts qu'il a fallu étaient énormes.", "en": "The effort it took was enormous.", "why": "Falloir is impersonal: fallu.", "lesson": "b2-14-l2" },
+    { "kind": "choose", "q": "A-t-elle réussi ?", "en": "Did she pass?", "x": "Elle a eu son bac avec mention très bien.", "options": ["Non, elle doit redoubler.", "Elle passe l'oral demain.", "Oui, très bien."], "optionsEn": ["No, she has to repeat the year.", "She takes the oral tomorrow.", "Yes, very well."], "answer": 2, "why": "Avoir son bac avec mention = to pass with distinction.", "lesson": "b2-14-l3" },
+    { "kind": "choose", "q": "You want to say: I have a lecture at nine.", "options": ["J'ai un cours magistral à neuf heures.", "J'ai une lecture à neuf heures.", "J'ai une conférence de classe à neuf heures."], "answer": 0, "why": "A lecture: un cours magistral; une lecture is a reading.", "lesson": "b2-14-l3" },
+    { "kind": "gap", "q": "Il a ___ à son examen et il devra le repasser. (failed)", "x": "échoué", "en": "He failed his exam and will have to retake it.", "why": "Échouer à.", "lesson": "b2-14-l3" },
+    { "kind": "gap", "q": "Les ___ de scolarité ont augmenté cette année. (fees)", "x": "frais", "en": "Tuition fees have gone up this year.", "why": "Les frais de scolarité.", "lesson": "b2-14-l3" },
+    { "kind": "type", "en": "He's taking his exam on Monday.", "x": "Il passe son examen lundi.", "alts": ["Lundi, il passe son examen.", "Il va passer son examen lundi."], "why": "Passer = to take.", "lesson": "b2-14-l3" },
+    { "kind": "type", "en": "She repeated a year.", "x": "Elle a redoublé.", "alts": ["Elle a redoublé une année.", "Elle a redoublé une classe."], "why": "Redoubler.", "lesson": "b2-14-l3" },
+    { "kind": "order", "en": "He chose the vocational stream.", "x": "Il a choisi la filière professionnelle.", "chips": ["il", "a", "choisi", "la", "filière", "professionnelle"], "lesson": "b2-14-l3" },
+    { "kind": "fix", "bad": "Il a échoué son examen de conduite.", "x": "Il a échoué à son examen de conduite.", "en": "He failed his driving test.", "why": "Échouer à.", "lesson": "b2-14-l3" }
+  ]
+}

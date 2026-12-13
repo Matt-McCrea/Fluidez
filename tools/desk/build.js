@@ -16,6 +16,7 @@ if (lang === 'ga') { const N = require('../ga/noun-info'); chapters.forEach(c =>
 // speakers: meta.json, then the casts of the outlines
 fs.readdirSync(src).filter(f => /^outline.*\.json$/.test(f)).forEach(f => { (JSON.parse(fs.readFileSync(src + f, 'utf8')).cast || []).forEach(p => { if (p.name && p.sex) { meta.speakers = meta.speakers || {}; if (!meta.speakers[p.name]) meta.speakers[p.name] = p.sex; } }); });
 { const un = new Set(); chapters.forEach(c => ['story', 'texts', 'hear'].forEach(k => (c[k] || []).forEach(t => t.paras.forEach(p => p.forEach(x => { if (x.s && !(meta.speakers || {})[x.s]) un.add(x.s + ' (' + c.id + ')'); }))))); if (un.size) console.log('speakers without a sex in meta.json: ' + [...un].join(', ')); }
+if (lang === 'ru' || lang === 'ar') { const RD = require('./lib-read'); if (lang === 'ru') RD.ruKeep(chapters, libs, RD.ruHomograph()); else RD.arKeep(chapters); }
 libs.forEach(c => chapters.push(c));
 const sizes = writeAll(meta.lang || lang, meta.name || lang, chapters, { course: meta.speakers ? { speakers: meta.speakers } : {} });
 console.log('built ' + (chapters.length - libs.length) + ' chapters' + (libs.length ? ' and ' + libs.length + ' library shelves' : '') + ' for ' + lang);

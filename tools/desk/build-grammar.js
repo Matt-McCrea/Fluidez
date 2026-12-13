@@ -94,6 +94,21 @@ if (lang === 'es') {
     let t = groups.find(x => x.title === g.title); if (!t) groups.push(t = { title: g.title, pages: [] });
     t.pages.splice(at && at.g === t ? at.i : t.pages.length, 0, p);
   }));
+  /* src/<lang>/page-extras.json {pageId:{tenses:[table ids], irr:[tabs]}}: the table ids a page covers and its "Irregular verbs" tabs, written from the conjugation tables
+   * by the language's own generator (nl: tools/nl/build-desk-irr.js), so the drill of the page has irregular verbs and forms are never typed twice. */
+  if (fs.existsSync(src + 'page-extras.json')) {
+    const X = readJson(src + 'page-extras.json');
+    Object.keys(X).forEach(id => {
+      const p = [].concat(...groups.map(g => g.pages)).find(q => q.id === id); if (!p) { errs.push('page-extras.json: no page ' + id); return; }
+      if (X[id].tenses) p.tenses = X[id].tenses;
+      if (X[id].irr && X[id].irr.length) {
+        const i = p.blocks.findIndex(b => b.t === 'h' && /^Irregular verbs/i.test(b.text || ''));
+        if (i >= 0) p.blocks.splice(i, p.blocks[i + 1] && p.blocks[i + 1].t === 'tabs' ? 2 : 1);
+        const at = p.blocks.length && p.blocks[p.blocks.length - 1].t === 'note' ? p.blocks.length - 1 : p.blocks.length;
+        p.blocks.splice(at, 0, { t: 'h', text: 'Irregular verbs' }, { t: 'tabs', tabs: X[id].irr });
+      }
+    });
+  }
   groups = groups.filter(g => g.pages.length);
 }
 /* tenses first */
