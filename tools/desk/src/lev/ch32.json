@@ -1,0 +1,2096 @@
+{
+  "id": "b1-04",
+  "band": "B1",
+  "n": 4,
+  "title": "Nobody, nothing, everybody",
+  "goal": "Say nobody, nothing and never in full (wala ḥada, wala + noun, lā ... wala, ʕumri mā) and everybody, anything and some (kull, ayy, baʕḍ); talk about searching for someone.",
+  "canDo": [
+    "Say nobody at all and not a single one",
+    "Say neither ... nor, and not even",
+    "Say every, all, the whole, any and some correctly",
+    "Say what you have never done and ask if someone ever has",
+    "Tell how a search went when nobody knew anything"
+  ],
+  "voices": [
+    {
+      "s": "Mona",
+      "dial": "egypt",
+      "variety": "Egyptian (Cairo): maḥaddish for nobody, fi for in",
+      "x": "في مَصْر؟ مَحَدِّش كان اسْتَنّى أُسْبوع! كُلّ النّاس كانوا لَقوه مِن زَمان.",
+      "tr": "fi maṣr? maḥaddish kān istanna usbūʕ! kull in-nās kānu laʔūh min zamān.",
+      "en": "In Egypt? Nobody would have waited a week! Everyone would have found him long ago.",
+      "amm": {"x": "بِمَصْر؟ وَلا حَدا كان اسْتَنّى أُسْبوع! كان كُلّ النّاس لَقوه مِن زَمان.", "tr": "bi-maṣr? wala ḥada kān istanna usbūʕ! kān kull in-nās laʔūh min zamān."},
+      "where": "story"
+    },
+    {
+      "s": "Mona",
+      "dial": "egypt",
+      "variety": "Egyptian (Cairo): li-waḥdaha for on her own, kānit for kānat",
+      "x": "كُنّا حَطّينا صورْتُه عَلى كُلّ مِكْروباص، وْخالْتي لِوَحْدَها كانِت لَقِتُه في يوم.",
+      "tr": "kunna ḥaṭṭēna ṣūrtu ʕala kull mikrōbāṣ, w-khālti li-waḥdaha kānit laʔitu fi yōm.",
+      "en": "We would have put his photo on every minibus, and my aunt on her own would have found him in a day.",
+      "amm": {"x": "كان حَطّينا صورْتُه عَلى كُلّ باص، وْخالْتي لَحالْها كانَت لَقَتُه بِيوم.", "tr": "kān ḥaṭṭēna ṣūrto ʕala kull bāṣ, w-khālti la-ḥālha kānat laʔato bi-yōm."},
+      "where": "story"
+    },
+    {
+      "s": "Mona",
+      "dial": "egypt",
+      "variety": "Egyptian (Cairo): di for this (a woman), ʕarūsa for bride",
+      "x": "دي لَقِت لِأَخويا عَروسة في أُسْبوع!",
+      "tr": "di laʔit li-ʔakhūya ʕarūsa fi usbūʕ!",
+      "en": "She found my brother a bride in a week!",
+      "amm": {"x": "هاي لَقَت لَأَخوي عَروس بِأُسْبوع!", "tr": "hāy laʔat la-ʔakhūy ʕarūs bi-ʔusbūʕ!"},
+      "where": "story"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "b1-04-l1",
+      "title": "Nobody at all: wala ḥada, wala + noun, lā ... wala",
+      "canDo": "Say nobody at all, not a single one, neither ... nor, and not even.",
+      "intro": "wala ḥada for nobody at all, wala with a noun for not a single, lā ... wala for neither ... nor, wala for not even, and mā, mish and wala side by side.",
+      "words": [
+        {"x": "مَزْبوط / مَزْبوطة", "tr": "mazbūṭ / mazbūṭa", "en": "right, correct; exactly! (m / f)", "msa": "مَضْبُوط"},
+        {"x": "جَواب / أَجْوِبة", "tr": "jawāb / ajwibe", "en": "answer / answers", "msa": "جَوَاب"},
+        {"x": "احْتِمال / احْتِمالات", "tr": "iḥtimāl / iḥtimālāt", "en": "chance, possibility / possibilities", "msa": "اِحْتِمَال"},
+        {"x": "دَليل", "tr": "dalīl", "en": "clue, proof; guide", "msa": "دَلِيل"},
+        {"x": "مَفْقود / مَفْقودة", "tr": "mafʔūd / mafʔūde", "en": "missing (m / f)", "msa": "مَفْقُود"},
+        {"x": "عَلامة", "tr": "ʕalāme", "en": "sign, mark; school mark", "msa": "عَلَامَة"},
+        {"x": "خيط / خيطان", "tr": "khēṭ / khīṭān", "en": "thread; a lead / threads", "msa": "خَيْط"},
+        {"x": "اسْتَسْلَم، بِسْتَسْلِم", "tr": "istaslam, bistaslim", "en": "to give up", "msa": "اِسْتَسْلَمَ"},
+        {"x": "يَأْس", "tr": "yaʔs", "en": "despair", "msa": "يَأْس"},
+        {"x": "قايْمة", "tr": "ʔāyme", "en": "list", "msa": "قَائِمَة"},
+        {"x": "بَحَث، بِبْحَث", "tr": "baḥas, bibḥas", "en": "to search, to look into (ʕan: for)", "msa": "بَحَثَ"},
+        {"x": "مَصْدَر / مَصادِر", "tr": "maṣdar / maṣādir", "en": "source / sources", "msa": "مَصْدَر"},
+        {"x": "شاهِد / شُهود", "tr": "shāhid / shuhūd", "en": "witness / witnesses", "msa": "شَاهِد"},
+        {"x": "تْواصَل، بِتْواصَل", "tr": "twāṣal, bitwāṣal", "en": "to get in touch (maʕ: with)", "msa": "تَوَاصَلَ"},
+        {"x": "إِعْلان", "tr": "iʕlān", "en": "advertisement; announcement", "msa": "إِعْلَان"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Nobody at all"},
+        {
+          "t": "p",
+          "html": "<b>حَدا</b> after <b>ما</b> is nobody: <b>ما شُفْت حَدا</b>. <b>وَلا حَدا</b> is nobody at all, and it can start a sentence with no <b>ما</b>: <b>وَلا حَدا إِجا</b>, nobody came. It is also a whole answer: <b>مين إِجا؟ وَلا حَدا.</b> The verb after it is singular, as for he. With <b>ما</b> before the verb it is just as right: <b>ما إِجا وَلا حَدا</b>; the two do not cancel out."
+        },
+        {
+          "t": "table",
+          "head": ["Arabic", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["وَلا حَدا إِجا.", "Nobody came."],
+            ["وَلا حَدا بِعْرِف.", "Nobody knows."],
+            ["ما إِجا وَلا حَدا.", "Nobody came at all."],
+            ["مين رَدّ؟ وَلا حَدا.", "Who answered? Nobody."],
+            ["ما حَدا رَدّ عَلَيّ.", "Nobody answered me."]
+          ]
+        },
+        {"t": "h", "text": "Not a single"},
+        {
+          "t": "p",
+          "html": "<b>وَلا</b> before a noun with no article is not a single, not one: <b>ما حَكى وَلا كِلْمة</b>, he didn't say a single word. The noun stays singular. <b>وَلا واحَد</b> is not one. Like <b>وَلا حَدا</b>, it can come first: <b>وَلا واحَد إِجا</b>."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {"x": "ما حَكى وَلا كِلْمة.", "tr": "mā ḥaka wala kilme.", "en": "He didn't say a single word."},
+            {"x": "ما مَعي وَلا دينار.", "tr": "mā maʕi wala dīnār.", "en": "I haven't got a single dinar on me."},
+            {"x": "ما رَنّ وَلا مَرّة.", "tr": "mā rann wala marra.", "en": "He didn't ring once."},
+            {"x": "وَلا واحَد مِنْهُم رَدّ.", "tr": "wala wāḥad minhum radd.", "en": "Not one of them answered."},
+            {"x": "ما في وَلا احْتِمال.", "tr": "mā fī wala iḥtimāl.", "en": "There isn't a single chance."}
+          ]
+        },
+        {"t": "h", "text": "Neither ... nor; not even"},
+        {
+          "t": "p",
+          "html": "<b>لا ... وَلا</b> is neither ... nor, with verbs, nouns or places. <b>لا</b> comes once, at the start, and <b>وَلا</b> before each thing after it. <b>وَلا</b> alone before a verb is not even, with a reproach in it: <b>وَلا قُلْتِلّي!</b>, you didn't even tell me!"
+        },
+        {
+          "t": "ex",
+          "items": [
+            {"x": "لا بِقْرا وَلا بِكْتِب.", "tr": "lā biʔra wala biktib.", "en": "He neither reads nor writes."},
+            {"x": "لا هون وَلا هُناك.", "tr": "lā hōn wala honāk.", "en": "Neither here nor there."},
+            {"x": "لا قَهْوة وَلا شاي، شُكْرا.", "tr": "lā ʔahwe wala shāy, shukran.", "en": "Neither coffee nor tea, thanks."},
+            {"x": "لا إِجا وَلا اتَّصَل.", "tr": "lā ija wala ittaṣal.", "en": "He neither came nor phoned."},
+            {"x": "وَلا سَأَلْت عَنّي!", "tr": "wala saʔalt ʕanni!", "en": "You didn't even ask about me! (to a man)"}
+          ]
+        },
+        {"t": "h", "text": "mā, mish and wala"},
+        {"t": "p", "html": "The whole system of not in one place:"},
+        {
+          "t": "table",
+          "head": ["Arabic", "English", "Rule"],
+          "targetCols": [0],
+          "rows": [
+            ["ما بَعْرِف.", "I don't know.", "mā before a verb"],
+            ["ما رُحْت.", "I didn't go.", "mā before the past"],
+            ["ما بِدّي. ما عِنْدي.", "I don't want to. I haven't got any.", "mā before biddi and ʕind-"],
+            ["مِش تَعْبان. مِش عارِف.", "I'm not tired. I don't know.", "mish before adjectives, nouns and participles"],
+            ["مِش لازِم. مِش رَح أَروح.", "No need. I'm not going to go.", "mish before lāzim, mumkin and raḥ"],
+            ["وَلا حَدا، وَلا إِشي، وَلا كِلْمة", "nobody, nothing, not a word", "wala for nobody, nothing, not a single"],
+            ["لا هون وَلا هُناك", "neither here nor there", "lā ... wala for neither ... nor"]
+          ]
+        },
+        {"t": "p", "html": "Some speakers add <b>ـش</b>: <b>ما بَعْرَفِش</b>, <b>ما فيش</b>. Understand it; say <b>ما بَعْرِف</b>, <b>ما في</b>."},
+        {
+          "t": "note",
+          "html": "<b>مِش حَدا إِجا</b> is wrong for nobody came: <b>وَلا حَدا إِجا</b>.<br><b>ما حَكى وَلا كِلْمات</b> is wrong: <b>ما حَكى وَلا كِلْمة</b>.<br><b>لا قَهْوة لا شاي</b> is wrong: <b>لا قَهْوة وَلا شاي</b>."
+        }
+      ],
+      "rules": [
+        "وَلا حَدا: nobody at all; it can start a sentence: وَلا حَدا إِجا",
+        "وَلا + a singular noun with no article: not a single: ما حَكى وَلا كِلْمة",
+        "لا ... وَلا: neither ... nor: لا بِقْرا وَلا بِكْتِب",
+        "وَلا before a verb: not even: وَلا قُلْتِلّي!",
+        "ما for verbs, biddi and ʕind-; مِش for the rest; وَلا for nobody and not a single"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {
+              "q": "Nobody came.",
+              "options": ["مِش حَدا إِجا.", "وَلا حَدا إِجا.", "حَدا ما إِجا."],
+              "optionsTr": ["mish ḥada ija.", "wala ḥada ija.", "ḥada mā ija."],
+              "answer": 1,
+              "why": "Nobody at all: wala ḥada."
+            },
+            {
+              "q": "What does she say about him?",
+              "x": "ما حَكى وَلا كِلْمة بِالسَّيّارة.",
+              "tr": "mā ḥaka wala kilme bis-sayyāra.",
+              "options": ["He talked a lot in the car.", "He said nothing at all in the car.", "He said only a little in the car."],
+              "answer": 1,
+              "why": "wala kilme = not a single word."
+            },
+            {
+              "q": "Neither coffee nor tea, thanks.",
+              "options": ["لا قَهْوة لا شاي، شُكْرا.", "مِش قَهْوة وَلا شاي، شُكْرا.", "لا قَهْوة وَلا شاي، شُكْرا."],
+              "optionsTr": ["lā ʔahwe lā shāy, shukran.", "mish ʔahwe wala shāy, shukran.", "lā ʔahwe wala shāy, shukran."],
+              "answer": 2,
+              "why": "Neither ... nor: lā ... wala."
+            },
+            {
+              "q": "What does he mean?",
+              "x": "لا بِقْرا وَلا بِكْتِب عَرَبي.",
+              "tr": "lā biʔra wala biktib ʕarabi.",
+              "options": ["He reads Arabic but can't write it.", "He can neither read nor write Arabic.", "He reads and writes a little Arabic."],
+              "answer": 1,
+              "why": "lā ... wala = neither ... nor."
+            },
+            {
+              "q": "Not one of them answered.",
+              "options": ["وَلا واحَد مِنْهُم رَدّ.", "مِش واحَد مِنْهُم رَدّ.", "واحَد مِنْهُم ما رَدّ."],
+              "optionsTr": ["wala wāḥad minhum radd.", "mish wāḥad minhum radd.", "wāḥad minhum mā radd."],
+              "answer": 0,
+              "why": "Not one: wala wāḥad."
+            },
+            {
+              "q": "Why is she upset?",
+              "x": "وَلا قُلْتِلّي إِنَّك مْسافِر!",
+              "tr": "wala ʔultilli innak msāfir!",
+              "options": ["He told her too late, at the door.", "He didn't even tell her he was going away.", "He told everyone except her mother."],
+              "answer": 1,
+              "why": "wala ʔultilli = you didn't even tell me."
+            },
+            {
+              "q": "I haven't got a single dinar on me.",
+              "options": ["مِش مَعي وَلا دينار.", "ما مَعي وَلا دينار.", "ما مَعي لا دينار."],
+              "optionsTr": ["mish maʕi wala dīnār.", "mā maʕi wala dīnār.", "mā maʕi lā dīnār."],
+              "answer": 1,
+              "why": "mā maʕi, then wala + the noun."
+            },
+            {
+              "q": "What happened?",
+              "x": "رَنّيت عَليه عَشْر مَرّات، وْما رَدّ وَلا مَرّة.",
+              "tr": "rannēt ʕalē ʕashr marrāt, w-mā radd wala marra.",
+              "options": ["He answered the tenth time.", "He didn't answer once.", "He rang her back ten times."],
+              "answer": 1,
+              "why": "mā radd wala marra = he didn't answer once."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the word",
+          "help": "Put in the word the English needs.",
+          "items": [
+            {"q": "___ حَدا بِعْرِف وين ساكِن.", "qTr": "___ ḥada biʕrif wēn sākin.", "x": "وَلا", "tr": "wala", "en": "Nobody knows where he lives.", "why": "Nobody at all: wala ḥada."},
+            {"q": "ما حَكى ___ كِلْمة.", "qTr": "mā ḥaka ___ kilme.", "x": "وَلا", "tr": "wala", "en": "He didn't say a single word.", "why": "Not a single: wala + noun."},
+            {"q": "___ هون وَلا هُناك.", "qTr": "___ hōn wala honāk.", "x": "لا", "tr": "lā", "en": "Neither here nor there.", "why": "Neither: lā."},
+            {"q": "لا إِجا ___ اتَّصَل.", "qTr": "lā ija ___ ittaṣal.", "x": "وَلا", "tr": "wala", "en": "He neither came nor phoned.", "why": "Nor: wala."},
+            {
+              "q": "أَنا ___ تَعْبانة، بَسّ نَعْسانة.",
+              "qTr": "ana ___ taʕbāne, bass naʕsāne.",
+              "x": "مِش",
+              "tr": "mish",
+              "en": "I'm not tired, just sleepy. (a woman speaking)",
+              "why": "Before an adjective: mish."
+            },
+            {"q": "___ عِنْدي وَلا فِكْرة.", "qTr": "___ ʕindi wala fikra.", "x": "ما", "tr": "mā", "en": "I haven't got the slightest idea.", "why": "Before ʕind-: mā."},
+            {
+              "q": "رَنّيت عَلى خَمْس ناس، وْ___ واحَد رَدّ.",
+              "qTr": "rannēt ʕala khams nās, w-___ wāḥad radd.",
+              "x": "وَلا",
+              "tr": "wala",
+              "en": "I rang five people, and not one answered.",
+              "why": "Not one: wala wāḥad."
+            },
+            {
+              "q": "سَأَلْنا بِالشّارِع، بَسّ ما في وَلا ___.",
+              "qTr": "saʔalna bish-shāriʕ, bass mā fī wala ___.",
+              "x": "شاهِد",
+              "tr": "shāhid",
+              "en": "We asked in the street, but there isn't a single witness.",
+              "why": "A witness: shāhid."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {
+              "en": "Nobody came.",
+              "x": "وَلا حَدا إِجا.",
+              "tr": "wala ḥada ija.",
+              "alts": ["ما إِجا وَلا حَدا.", "ما حَدا إِجا."],
+              "altsTr": ["mā ija wala ḥada.", "mā ḥada ija."],
+              "why": "wala ḥada + a singular verb."
+            },
+            {
+              "en": "He didn't say a single word.",
+              "x": "ما حَكى وَلا كِلْمة.",
+              "tr": "mā ḥaka wala kilme.",
+              "alts": ["ما قال وَلا كِلْمة."],
+              "altsTr": ["mā ʔāl wala kilme."],
+              "why": "wala + a singular noun."
+            },
+            {"en": "Neither here nor there.", "x": "لا هون وَلا هُناك.", "tr": "lā hōn wala honāk.", "why": "lā ... wala."},
+            {
+              "en": "I haven't got a single dinar on me.",
+              "x": "ما مَعي وَلا دينار.",
+              "tr": "mā maʕi wala dīnār.",
+              "alts": ["ما مَعي وَلا قِرْش."],
+              "altsTr": ["mā maʕi wala qirsh."],
+              "why": "mā maʕi, then wala + noun."
+            },
+            {
+              "en": "She neither came nor rang.",
+              "x": "لا إِجَت وَلا رَنَّت.",
+              "tr": "lā ijat wala rannat.",
+              "alts": ["لا إِجَت وَلا اتَّصْلَت."],
+              "altsTr": ["lā ijat wala ittaṣlat."],
+              "why": "lā ... wala with two verbs."
+            },
+            {"en": "You didn't even tell me! (to a woman)", "x": "وَلا قُلْتيلي!", "tr": "wala ʔultīli!", "alts": ["وَلا حَكيتيلي!"], "altsTr": ["wala ḥakētīli!"], "why": "Not even: wala + the verb."},
+            {
+              "en": "Not one of them answered.",
+              "x": "وَلا واحَد مِنْهُم رَدّ.",
+              "tr": "wala wāḥad minhum radd.",
+              "alts": ["ما رَدّ وَلا واحَد مِنْهُم.", "وَلا واحَد فيهُم رَدّ."],
+              "altsTr": ["mā radd wala wāḥad minhum.", "wala wāḥad fīhum radd."],
+              "why": "Not one: wala wāḥad."
+            },
+            {"en": "There isn't a single chance.", "x": "ما في وَلا احْتِمال.", "tr": "mā fī wala iḥtimāl.", "why": "mā fī, then wala + noun."}
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again: mā, mish and wala",
+          "help": "Each line has one mistake. Write it right.",
+          "items": [
+            {"bad": "أَنا ما تَعْبانة.", "badTr": "ana mā taʕbāne.", "x": "أَنا مِش تَعْبانة.", "tr": "ana mish taʕbāne.", "en": "I'm not tired. (a woman speaking)", "why": "Before an adjective: mish."},
+            {
+              "bad": "مِش رُحْت عَالسّوق مْبارِح.",
+              "badTr": "mish ruḥt ʕas-sūʔ mbāriḥ.",
+              "x": "ما رُحْت عَالسّوق مْبارِح.",
+              "tr": "mā ruḥt ʕas-sūʔ mbāriḥ.",
+              "en": "I didn't go to the market yesterday.",
+              "why": "Before the past: mā."
+            },
+            {
+              "bad": "مِش حَدا رَدّ عَالتَّلَفون.",
+              "badTr": "mish ḥada radd ʕat-talafōn.",
+              "x": "وَلا حَدا رَدّ عَالتَّلَفون.",
+              "tr": "wala ḥada radd ʕat-talafōn.",
+              "en": "Nobody answered the phone.",
+              "why": "Nobody at all: wala ḥada."
+            },
+            {
+              "bad": "لا شُفْتُه لا سْمِعْت عَنُّه.",
+              "badTr": "lā shufto lā smiʕt ʕanno.",
+              "x": "لا شُفْتُه وَلا سْمِعْت عَنُّه.",
+              "tr": "lā shufto wala smiʕt ʕanno.",
+              "en": "I neither saw him nor heard about him.",
+              "why": "Neither ... nor: lā ... wala."
+            },
+            {
+              "bad": "ما لازِم تيجي بُكْرة.",
+              "badTr": "mā lāzim tīji bukra.",
+              "x": "مِش لازِم تيجي بُكْرة.",
+              "tr": "mish lāzim tīji bukra.",
+              "en": "You don't have to come tomorrow. (to a man)",
+              "why": "Before lāzim: mish."
+            },
+            {
+              "bad": "أَنا ما عارِف وينُه.",
+              "badTr": "ana mā ʕārif wēno.",
+              "x": "أَنا مِش عارِف وينُه.",
+              "tr": "ana mish ʕārif wēno.",
+              "en": "I don't know where he is. (a man speaking)",
+              "why": "Before a participle: mish."
+            },
+            {
+              "bad": "ما حَكَت وَلا كِلْمات.",
+              "badTr": "mā ḥakat wala kalimāt.",
+              "x": "ما حَكَت وَلا كِلْمة.",
+              "tr": "mā ḥakat wala kilme.",
+              "en": "She didn't say a single word.",
+              "why": "After wala, a singular noun."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences about a time you looked for something and nobody could help: who you asked, what they said, and where it was.",
+              "checks": [
+                {"label": "nobody or not a single: wala", "type": "contains", "any": ["وَلا"]},
+                {"label": "you asked: saʔalt", "type": "contains", "any": ["سَأَلْت", "سْأَلْت"]},
+                {"label": "three sentences", "type": "minSentences", "n": 3}
+              ],
+              "model": "مَرّة ضَيَّعْت الْمُفْتاح بِلَنْدَن. سَأَلْت بِالْمَحَلّ وْبِالْقَهْوة، بَسّ وَلا حَدا شافُه. بَعْد ساعة لَقيتُه بِالشَّنْطة!",
+              "modelTr": "marra ḍayyaʕt il-muftāḥ bi-Landan. saʔalt bil-maḥall w-bil-ʔahwe, bass wala ḥada shāfo. baʕd sāʕa laʔēto bish-shanṭa!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-04-l2",
+      "title": "Everybody, anything, some: kull, ayy, baʕḍ",
+      "canDo": "Say every, all, the whole, any, some and else correctly.",
+      "intro": "The three meanings of kull, kull mīn for everyone who, ayy for any, baʕḍ for some, ghēr for else, and words for numbers, amounts and parts.",
+      "words": [
+        {"x": "مُجْتَمَع", "tr": "mujtamaʕ", "en": "society, community", "msa": "مُجْتَمَع"},
+        {"x": "غير", "tr": "ghēr", "en": "other than, else (ḥada ghēro = someone else)", "msa": "غَيْر"},
+        {"x": "مَطْرَح / مَطارِح", "tr": "maṭraḥ / maṭāriḥ", "en": "place, spot / places", "msa": "مَكَان"},
+        {"x": "خاصّ / خاصّة", "tr": "khāṣṣ / khāṣṣa", "en": "private; special (m / f)", "msa": "خَاصّ"},
+        {"x": "عامّ / عامّة", "tr": "ʕāmm / ʕāmme", "en": "public, general (m / f)", "msa": "عَامّ"},
+        {"x": "نوع / أَنْواع", "tr": "nōʕ / anwāʕ", "en": "kind, type / kinds", "msa": "نَوْع"},
+        {"x": "عَدَد", "tr": "ʕadad", "en": "number, count", "msa": "عَدَد"},
+        {"x": "كَمِّيّة", "tr": "kammiyye", "en": "quantity, amount", "msa": "كَمِّيَّة"},
+        {"x": "أَغْلَبِيّة", "tr": "aghlabiyye", "en": "majority, most", "msa": "أَغْلَبِيَّة"},
+        {"x": "عُموما", "tr": "ʕumūman", "en": "generally, in general", "msa": "عُمُومًا"},
+        {"x": "غالِبا", "tr": "ghāliban", "en": "usually, most likely", "msa": "غَالِبًا"},
+        {"x": "جُزْء / أَجْزاء", "tr": "juzʔ / ajzāʔ", "en": "part / parts", "msa": "جُزْء"},
+        {"x": "حِصّة", "tr": "ḥiṣṣa", "en": "share, portion; a lesson period at school", "msa": "حِصَّة"},
+        {"x": "عُضو / أَعْضاء", "tr": "ʕuḍu / aʕḍāʔ", "en": "member / members", "msa": "عُضْو"},
+        {"x": "زِيادة", "tr": "ziyāde", "en": "extra, more; too much", "msa": "زِيَادَة"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Every, all, the whole"},
+        {
+          "t": "p",
+          "html": "<b>كُلّ</b> changes its meaning with what comes after it. Before a noun with no article it is every, each. Before a plural with the article it is all the, and the verb is plural. Before a singular with the article it is the whole."
+        },
+        {
+          "t": "table",
+          "head": ["Arabic", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["كُلّ واحَد", "everyone, each one"],
+            ["كُلّ مَرّة", "every time"],
+            ["كُلّ إِشي", "everything"],
+            ["كُلّ النّاس", "all the people, everyone"],
+            ["كُلّ الشَّرايِط", "all the tapes"],
+            ["كُلّ الْيوم", "the whole day, all day"],
+            ["كُلّ الْبيت", "the whole house"]
+          ]
+        },
+        {
+          "t": "ex",
+          "items": [
+            {"x": "كُلّ واحَد إِلُه قُصّة.", "tr": "kull wāḥad ilo ʔuṣṣa.", "en": "Everyone has a story."},
+            {"x": "كُلّ النّاس سِمْعوا الْحَلْقة.", "tr": "kull in-nās simʕu il-ḥalʔa.", "en": "Everyone heard the episode."},
+            {"x": "قَعَدْت كُلّ الْيوم بِالْبيت.", "tr": "ʔaʕadt kull il-yōm bil-bēt.", "en": "I stayed at home the whole day."}
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<b>الْكُلّ</b> alone is everybody, with a plural verb: <b>الْكُلّ إِجوا</b>. <b>كُلّ مين</b> is everyone who, with a singular verb: <b>كُلّ مين رِكِب الْباص بِعْرِف أَبو طارِق</b>, everyone who rode the bus knows Abu Ṭāriq."
+        },
+        {"t": "h", "text": "Any"},
+        {
+          "t": "p",
+          "html": "<b>أَيّ</b> before a noun with no article is any, whichever: <b>أَيّ إِشي</b>, anything; <b>أَيّ واحَد</b>, anyone; <b>أَيّ وَقْت</b>, any time. <b>مِش أَيّ واحَد</b> is not just anyone. Alone, <b>أَيّ؟</b> is which?"
+        },
+        {
+          "t": "ex",
+          "items": [
+            {"x": "اسْأَلي أَيّ واحَد بِالشّارِع.", "tr": "isʔali ayy wāḥad bish-shāriʕ.", "en": "Ask anyone in the street. (to a woman)"},
+            {"x": "رِنّ عَلَيّ أَيّ وَقْت.", "tr": "rinn ʕalayy ayy waʔt.", "en": "Ring me any time. (to a man)"},
+            {"x": "هادا مِش أَيّ شَريط.", "tr": "hāda mish ayy sharīṭ.", "en": "This isn't just any tape."},
+            {"x": "أَيّ واحَد؟", "tr": "ayy wāḥad?", "en": "Which one?"}
+          ]
+        },
+        {"t": "h", "text": "Some, else"},
+        {
+          "t": "p",
+          "html": "<b>بَعْض</b> before a plural with the article is some: <b>بَعْض النّاس</b>, <b>بَعْض الْأَيّام</b>. After a verb it is each other: <b>بِنْحِبّ بَعْض</b>. <b>غير</b> is other than, else: <b>حَدا غيرُه</b>, someone else; <b>غير هيك</b>, apart from that."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {"x": "بَعْض النّاس ما بِحِبّوا الرّادْيو.", "tr": "baʕḍ in-nās mā biḥibbu ir-rādyo.", "en": "Some people don't like the radio."},
+            {"x": "بَعْض الْأَيّام بوصَل عَالْعِيادة السّاعة سَبْعة.", "tr": "baʕḍ il-ʔayyām bawṣal ʕal-ʕiyāde is-sāʕa sabʕa.", "en": "Some days I get to the clinic at seven."},
+            {"x": "مِش هادا. بِدّي واحَد غيرُه.", "tr": "mish hāda. biddi wāḥad ghēro.", "en": "Not this one. I want another one."},
+            {"x": "غير هيك، كُلّ إِشي تَمام.", "tr": "ghēr hēk, kull ishi tamām.", "en": "Apart from that, everything's fine."}
+          ]
+        },
+        {"t": "h", "text": "How many, how much, what kind"},
+        {
+          "t": "list",
+          "items": [
+            "<b>عَدَد</b> (ʕadad): a number of things you can count: <b>عَدَد الْمُسْتَمْعين</b>, the number of listeners",
+            "<b>كَمِّيّة</b> (kammiyye): an amount of what you don't count: <b>كَمِّيِّة الْمَيّ</b>",
+            "<b>أَغْلَبِيّة</b> (aghlabiyye): most, the majority: <b>أَغْلَبِيِّة النّاس</b>, most people",
+            "<b>جُزْء</b> / <b>أَجْزاء</b> (juzʔ / ajzāʔ): a part; <b>حِصّة</b> (ḥiṣṣa): a share, and a lesson period at school",
+            "<b>عُضو</b> / <b>أَعْضاء</b> (ʕuḍu / aʕḍāʔ): a member; <b>مُجْتَمَع</b> (mujtamaʕ): society, a community",
+            "<b>عُموما</b> (ʕumūman): in general; <b>غالِبا</b> (ghāliban): usually, most likely; <b>زِيادة</b> (ziyāde): extra, too much",
+            "<b>خاصّ</b> / <b>خاصّة</b>: private, special; <b>عامّ</b> / <b>عامّة</b>: public, general; <b>نوع</b> / <b>أَنْواع</b>: a kind; <b>مَطْرَح</b> / <b>مَطارِح</b>: a place, a spot"
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>كُلّ الْيوم</b> is wrong for every day: <b>كُلّ يوم</b>.<br><b>كُلّ النّاس سِمِع</b> is wrong: <b>كُلّ النّاس سِمْعوا</b>.<br><b>بَعْض ناس</b> is wrong: <b>بَعْض النّاس</b>.<br><b>أَيّ الْإِشي</b> is wrong: <b>أَيّ إِشي</b>."
+        }
+      ],
+      "rules": [
+        "كُلّ + a noun with no article: every: كُلّ مَرّة، كُلّ واحَد",
+        "كُلّ + a plural with the article: all the, with a plural verb: كُلّ النّاس سِمْعوا",
+        "كُلّ + a singular with the article: the whole: كُلّ الْيوم",
+        "أَيّ + a noun with no article: any: أَيّ إِشي؛ بَعْض + a plural with the article: some: بَعْض النّاس",
+        "كُلّ مين: everyone who; حَدا غيرُه: someone else; غير هيك: apart from that"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "every day", "options": ["كُلّ الْيوم", "كُلّ يوم", "أَيّ يوم"], "optionsTr": ["kull il-yōm", "kull yōm", "ayy yōm"], "answer": 1, "why": "Every: kull + a noun with no article."},
+            {
+              "q": "What does she mean?",
+              "x": "قَعَدْت كُلّ الْيوم بِالْعِيادة.",
+              "tr": "ʔaʕadt kull il-yōm bil-ʕiyāde.",
+              "options": ["She was at the clinic all day.", "She goes to the clinic every day.", "She was at the clinic for a moment."],
+              "answer": 0,
+              "why": "kull il-yōm = the whole day."
+            },
+            {
+              "q": "Everyone heard the episode.",
+              "options": ["كُلّ النّاس سِمِع الْحَلْقة.", "كُلّ ناس سِمْعوا الْحَلْقة.", "كُلّ النّاس سِمْعوا الْحَلْقة."],
+              "optionsTr": ["kull in-nās simiʕ il-ḥalʔa.", "kull nās simʕu il-ḥalʔa.", "kull in-nās simʕu il-ḥalʔa."],
+              "answer": 2,
+              "why": "kull + the article, and a plural verb."
+            },
+            {
+              "q": "Who knows Abu Ṭāriq?",
+              "x": "كُلّ مين رِكِب خَطّ سَبْعة بِعْرِف أَبو طارِق.",
+              "tr": "kull mīn rikib khaṭṭ sabʕa biʕrif Abu Ṭāriʔ.",
+              "options": ["only the people of Ṣweileh", "everyone who rode line seven", "nobody who rides line seven now"],
+              "answer": 1,
+              "why": "kull mīn = everyone who."
+            },
+            {
+              "q": "Some people don't like the radio.",
+              "options": ["بَعْض ناس ما بِحِبّوا الرّادْيو.", "بَعْض النّاس ما بِحِبّوا الرّادْيو.", "أَيّ النّاس ما بِحِبّوا الرّادْيو."],
+              "optionsTr": ["baʕḍ nās mā biḥibbu ir-rādyo.", "baʕḍ in-nās mā biḥibbu ir-rādyo.", "ayy in-nās mā biḥibbu ir-rādyo."],
+              "answer": 1,
+              "why": "Some: baʕḍ + a plural with the article."
+            },
+            {
+              "q": "What does he want?",
+              "x": "بِدّي حَدا غيرُه يِحْكي مَعي.",
+              "tr": "biddi ḥada ghēro yiḥki maʕi.",
+              "options": ["the same man to talk to him", "someone else to talk to him", "nobody to talk to him at all"],
+              "answer": 1,
+              "why": "ḥada ghēro = someone other than him."
+            },
+            {
+              "q": "Ring me any time. (to a woman)",
+              "options": ["رِنّي عَلَيّ أَيّ وَقْت.", "رِنّي عَلَيّ كُلّ الْوَقْت.", "رِنّي عَلَيّ بَعْض الْوَقْت."],
+              "optionsTr": ["rinni ʕalayy ayy waʔt.", "rinni ʕalayy kull il-waʔt.", "rinni ʕalayy baʕḍ il-waʔt."],
+              "answer": 0,
+              "why": "Any time: ayy waʔt."
+            },
+            {
+              "q": "What does she say about the tape?",
+              "x": "هادا مِش أَيّ شَريط. هادا صوت أَبوي.",
+              "tr": "hāda mish ayy sharīṭ. hāda ṣōt abūy.",
+              "options": ["Any tape at all will do for tonight.", "It isn't just any tape: it is her father.", "It is one of many tapes of her father."],
+              "answer": 1,
+              "why": "mish ayy sharīṭ = not just any tape."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the word",
+          "help": "Put in the word the English needs.",
+          "items": [
+            {"q": "___ النّاس سِمْعوا الْحَلْقة.", "qTr": "___ in-nās simʕu il-ḥalʔa.", "x": "كُلّ", "tr": "kull", "en": "Everyone heard the episode.", "why": "All the people: kull in-nās."},
+            {"q": "قَعَدْت ___ الْيوم بِالْبيت.", "qTr": "ʔaʕadt ___ il-yōm bil-bēt.", "x": "كُلّ", "tr": "kull", "en": "I stayed at home the whole day.", "why": "The whole day: kull il-yōm."},
+            {"q": "اسْأَلي ___ واحَد بِالشّارِع.", "qTr": "isʔali ___ wāḥad bish-shāriʕ.", "x": "أَيّ", "tr": "ayy", "en": "Ask anyone in the street. (to a woman)", "why": "Anyone: ayy wāḥad."},
+            {"q": "___ النّاس ما بِحِبّوا الرّادْيو.", "qTr": "___ in-nās mā biḥibbu ir-rādyo.", "x": "بَعْض", "tr": "baʕḍ", "en": "Some people don't like the radio.", "why": "Some: baʕḍ."},
+            {"q": "___ مين رِكِب الْباص بِعْرِفُه.", "qTr": "___ mīn rikib il-bāṣ biʕrifo.", "x": "كُلّ", "tr": "kull", "en": "Everyone who rode the bus knows him.", "why": "Everyone who: kull mīn."},
+            {"q": "مِش هادا. بِدّي واحَد ___.", "qTr": "mish hāda. biddi wāḥad ___.", "x": "غيرُه", "tr": "ghēro", "en": "Not this one. I want another one.", "why": "Another, other than it: ghēro."},
+            {
+              "q": "___ النّاس بِالْحارة بِحِبّوا أَبو جَميل.",
+              "qTr": "___ in-nās bil-ḥāra biḥibbu Abu Jamīl.",
+              "x": "أَغْلَبِيِّة",
+              "tr": "aghlabiyyit",
+              "en": "Most people in the neighbourhood love Abu Jamīl.",
+              "why": "Most, the majority: aghlabiyye, before a noun aghlabiyyit."
+            },
+            {
+              "q": "صار ___ الْمُسْتَمْعين أَكْتَر مِن أَلْف.",
+              "qTr": "ṣār ___ il-mustamʕīn aktar min alf.",
+              "x": "عَدَد",
+              "tr": "ʕadad",
+              "en": "The number of listeners has gone over a thousand.",
+              "why": "A number you count: ʕadad."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {
+              "en": "Everyone has a story.",
+              "x": "كُلّ واحَد إِلُه قُصّة.",
+              "tr": "kull wāḥad ilo ʔuṣṣa.",
+              "alts": ["كُلّ واحَد عِنْدُه قُصّة."],
+              "altsTr": ["kull wāḥad ʕindo ʔuṣṣa."],
+              "why": "Every one: kull wāḥad."
+            },
+            {"en": "All the tapes are in Jūd's room.", "x": "كُلّ الشَّرايِط بِغُرْفِة جود.", "tr": "kull ish-sharāyiṭ bi-ghurfit Jūd.", "why": "All the: kull + a plural with the article."},
+            {"en": "I worked the whole day.", "x": "اشْتَغَلْت كُلّ الْيوم.", "tr": "ishtaghalt kull il-yōm.", "why": "The whole day: kull il-yōm."},
+            {"en": "Ask anyone. (to a man)", "x": "اسْأَل أَيّ واحَد.", "tr": "isʔal ayy wāḥad.", "alts": ["اسْأَل أَيّ حَدا."], "altsTr": ["isʔal ayy ḥada."], "why": "Anyone: ayy wāḥad."},
+            {
+              "en": "Some people rang.",
+              "x": "بَعْض النّاس رَنّوا.",
+              "tr": "baʕḍ in-nās rannu.",
+              "alts": ["بَعْض النّاس اتَّصَلوا."],
+              "altsTr": ["baʕḍ in-nās ittaṣalu."],
+              "why": "Some: baʕḍ in-nās, plural verb."
+            },
+            {
+              "en": "Apart from that, everything is fine.",
+              "x": "غير هيك، كُلّ إِشي تَمام.",
+              "tr": "ghēr hēk, kull ishi tamām.",
+              "alts": ["غير هيك، كُلّ إِشي مْنيح."],
+              "altsTr": ["ghēr hēk, kull ishi mnīḥ."],
+              "why": "Apart from that: ghēr hēk."
+            },
+            {
+              "en": "Not just anyone can do it.",
+              "x": "مِش أَيّ واحَد بِقْدَر يِعْمَلْها.",
+              "tr": "mish ayy wāḥad biʔdar yiʕmalha.",
+              "alts": ["مِش أَيّ حَدا بِقْدَر يِعْمَلْها."],
+              "altsTr": ["mish ayy ḥada biʔdar yiʕmalha."],
+              "why": "Not just anyone: mish ayy wāḥad."
+            },
+            {
+              "en": "Everyone who came brought something.",
+              "x": "كُلّ مين إِجا جاب إِشي.",
+              "tr": "kull mīn ija jāb ishi.",
+              "alts": ["كُلّ مين إِجا جاب مَعُه إِشي."],
+              "altsTr": ["kull mīn ija jāb maʕo ishi."],
+              "why": "Everyone who: kull mīn + a singular verb."
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match",
+          "items": [
+            {"x": "غير", "tr": "ghēr", "en": "other than, else"},
+            {"x": "نوع", "tr": "nōʕ", "en": "kind"},
+            {"x": "عَدَد", "tr": "ʕadad", "en": "number"},
+            {"x": "جُزْء", "tr": "juzʔ", "en": "part"},
+            {"x": "عُضو", "tr": "ʕuḍu", "en": "member"},
+            {"x": "زِيادة", "tr": "ziyāde", "en": "too much"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences about the people where you work or study: what everyone does, what some people do, and something nobody does.",
+              "checks": [{"label": "every or all: kull", "type": "contains", "any": ["كُلّ"]},{"label": "some: baʕḍ", "type": "contains", "any": ["بَعْض"]},{"label": "three sentences", "type": "minSentences", "n": 3}],
+              "model": "بِالْعِيادة كُلّ واحَد بِشْرَب قَهْوة الصُّبْح. بَعْض الْمَرْضى بيجوا بَكّير، وْبِقْعُدوا مَع مُنى. بَسّ وَلا حَدا بِعْمَل تَمارينُه بِالْبيت!",
+              "modelTr": "bil-ʕiyāde kull wāḥad bishrab ʔahwe iṣ-ṣubḥ. baʕḍ il-marḍa bīju bakkīr, w-biʔʕudu maʕ Mona. bass wala ḥada biʕmal tamārīno bil-bēt!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-04-l3",
+      "title": "Never in my life: ʕumri mā; have you ever: ʕumrak",
+      "canDo": "Say what you have never done, and ask if someone ever has.",
+      "intro": "ʕumr- with an ending and mā for never in my life, ʕumr- with no mā for have you ever, the answers, and beside them mā ... abadan, lissa mā and wala marra.",
+      "words": [
+        {"x": "جَمَل / جْمال", "tr": "jamal / jmāl", "en": "camel / camels", "msa": "جَمَل"},
+        {"x": "طَيّارة / طَيّارات", "tr": "ṭayyāra / ṭayyārāt", "en": "plane; kite / planes", "msa": "طَائِرَة"},
+        {"x": "غَطَس، بِغْطُس", "tr": "ghaṭas, bighṭus", "en": "to dive (under water)", "msa": "غَطَسَ"},
+        {"x": "تْسَلَّق، بِتْسَلَّق", "tr": "tsallaʔ, bitsallaʔ", "en": "to climb", "msa": "تَسَلَّقَ"},
+        {"x": "حَيّة / حَيايا", "tr": "ḥayye / ḥayāya", "en": "snake / snakes", "msa": "حَيَّة"},
+        {"x": "خاطَر، بِخاطِر", "tr": "khāṭar, bikhāṭir", "en": "to take a risk", "msa": "خَاطَرَ"},
+        {"x": "مُغامَرة", "tr": "mughāmara", "en": "adventure", "msa": "مُغَامَرَة"},
+        {"x": "دَخَّن، بِدَخِّن", "tr": "dakhkhan, bidakhkhin", "en": "to smoke", "msa": "دَخَّنَ"},
+        {"x": "مْغارة", "tr": "mghāra", "en": "cave", "msa": "مَغَارَة"},
+        {"x": "سَطْح", "tr": "saṭḥ", "en": "flat roof", "msa": "سَطْح"},
+        {"x": "حَياة", "tr": "ḥayāt", "en": "life (bi-ḥayāti = in my life)", "msa": "حَيَاة"},
+        {"x": "جَزيرة", "tr": "jazīre", "en": "island", "msa": "جَزِيرَة"},
+        {"x": "رُخْصة", "tr": "rukhṣa", "en": "licence (rukhṣit siwāʔa = driving licence)", "msa": "رُخْصَة"},
+        {"x": "عَتْمة", "tr": "ʕatme", "en": "darkness, the dark", "msa": "عَتَمَة"},
+        {"x": "نِجْمة / نْجوم", "tr": "nijme / njūm", "en": "star / stars", "msa": "نَجْمَة"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Never in my life"},
+        {
+          "t": "p",
+          "html": "<b>عُمْر</b> is age, and life. With an ending, then <b>ما</b> and the past, it is never, never in my life: <b>عُمْري ما رْكِبْت جَمَل</b>, I've never ridden a camel. The ending is the person who has never done it, and the verb agrees with it."
+        },
+        {
+          "t": "table",
+          "head": ["Arabic", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["عُمْري ما ...", "I've never ..."],
+            ["عُمْرَك ما ...", "you've never ... (a man)"],
+            ["عُمْرِك ما ...", "you've never ... (a woman)"],
+            ["عُمْرُه ما ...", "he's never ..."],
+            ["عُمْرْها ما ...", "she's never ..."],
+            ["عُمْرْنا ما ...", "we've never ..."],
+            ["عُمْرْكُم ما ...", "you've never ... (two or more)"],
+            ["عُمْرْهُم ما ...", "they've never ..."]
+          ]
+        },
+        {
+          "t": "ex",
+          "items": [
+            {"x": "عُمْري ما رْكِبْت جَمَل.", "tr": "ʕumri mā rkibt jamal.", "en": "I've never ridden a camel."},
+            {"x": "عُمْرْها ما دَخَّنَت.", "tr": "ʕumrha mā dakhkhanat.", "en": "She has never smoked."},
+            {"x": "أَبوي عُمْرُه ما نِسي وِجْه زْبون.", "tr": "abūy ʕumro mā nisi wijh zbūn.", "en": "My father has never forgotten a customer's face."},
+            {"x": "عُمْرْنا ما نِمْنا عَالسَّطْح.", "tr": "ʕumrna mā nimna ʕas-saṭḥ.", "en": "We've never slept on the roof."}
+          ]
+        },
+        {"t": "p", "html": "With the b- present it is never as a habit, never ever: <b>عُمْري ما بَشْرَب قَهْوة بِاللّيل</b>, I never drink coffee at night."},
+        {"t": "h", "text": "Have you ever"},
+        {"t": "p", "html": "With no <b>ما</b>, <b>عُمْر</b> with an ending and the past asks have you ever: <b>عُمْرَك رْكِبْت طَيّارة؟</b>, have you ever flown? (to a man). The answers:"},
+        {
+          "t": "list",
+          "items": ["<b>آه، مَرّة وَحْدة</b>: yes, once", "<b>آه، أَكْتَر مِن مَرّة</b>: yes, more than once", "<b>لا، عُمْري ما رْكِبْت</b>: no, never", "<b>لا، وَلا مَرّة</b>: no, not once"]
+        },
+        {
+          "t": "ex",
+          "items": [
+            {"x": "عُمْرَك رْكِبْت طَيّارة؟", "tr": "ʕumrak rkibt ṭayyāra?", "en": "Have you ever flown? (to a man)"},
+            {"x": "عُمْرِك غَطَسْتي بِالْبَحَر؟", "tr": "ʕumrik ghaṭasti bil-baḥar?", "en": "Have you ever dived in the sea? (to a woman)"},
+            {"x": "عُمْرْكُم نِمْتوا بِمْغارة؟", "tr": "ʕumrkum nimtu bi-mghāra?", "en": "Have you ever slept in a cave? (to two or more)"}
+          ]
+        },
+        {"t": "h", "text": "Never, not at all, not yet, not once"},
+        {
+          "t": "p",
+          "html": "<b>عُمْري ما</b> is never in my life. <b>ما ... أَبَدا</b> is not at all, never as a habit. <b>لِسّا ما</b> is not yet, for what may still happen. <b>وَلا مَرّة</b> is not once."
+        },
+        {
+          "t": "table",
+          "head": ["Arabic", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["عُمْري ما سُقْت سَيّارة.", "I've never driven a car in my life."],
+            ["ما بَسوق أَبَدا.", "I don't drive at all."],
+            ["لِسّا ما سُقْت بِعَمّان.", "I haven't driven in Amman yet."],
+            ["ما سُقْت وَلا مَرّة.", "I haven't driven once."]
+          ]
+        },
+        {"t": "h", "text": "Adventures"},
+        {
+          "t": "p",
+          "html": "Words for what people have and have not done: <b>مُغامَرة</b>, an adventure; <b>خاطَر</b> (khāṭar), to take a risk; <b>تْسَلَّق</b> (tsallaʔ), to climb; <b>غَطَس</b> (ghaṭas), to dive. <b>رُخْصِة سِواقة</b> is a driving licence."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {"x": "عُمْرُه ما تْسَلَّق جَبَل.", "tr": "ʕumro mā tsallaʔ jabal.", "en": "He has never climbed a mountain."},
+            {"x": "خاطَرْت كْتير بِحَياتي.", "tr": "khāṭart ktīr bi-ḥayāti.", "en": "I've taken a lot of risks in my life."},
+            {"x": "شُفْنا حَيّة بِالْمْغارة.", "tr": "shufna ḥayye bil-mghāra.", "en": "We saw a snake in the cave."},
+            {"x": "بِاللّيل عَالسَّطْح، بِتْشوف كُلّ النّْجوم.", "tr": "bil-lēl ʕas-saṭḥ, bitshūf kull in-njūm.", "en": "At night on the roof, you see all the stars."}
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>عُمْري ما بَرْكَب جَمَل</b> is wrong for I've never ridden a camel: <b>عُمْري ما رْكِبْت جَمَل</b>.<br><b>عُمْري رْكِبْت جَمَل</b> is wrong for I've never ridden a camel: <b>عُمْري ما رْكِبْت جَمَل</b>.<br><b>عُمْري ما رِكِب</b> is wrong for he's never ridden: <b>عُمْرُه ما رِكِب</b>."
+        }
+      ],
+      "rules": [
+        "عُمْر + an ending + ما + the past: never (in my life): عُمْري ما رْكِبْت جَمَل",
+        "With the b- present: never, as a habit: عُمْري ما بَشْرَب قَهْوة بِاللّيل",
+        "عُمْر + an ending + the past, no ما: have you ever?: عُمْرَك رْكِبْت طَيّارة؟",
+        "ما ... أَبَدا: not at all; لِسّا ما: not yet; وَلا مَرّة: not once"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {
+              "q": "I've never ridden a camel.",
+              "options": ["عُمْري ما بَرْكَب جَمَل.", "عُمْري رْكِبْت جَمَل.", "عُمْري ما رْكِبْت جَمَل."],
+              "optionsTr": ["ʕumri mā barkab jamal.", "ʕumri rkibt jamal.", "ʕumri mā rkibt jamal."],
+              "answer": 2,
+              "why": "Never: ʕumri mā + the past."
+            },
+            {
+              "q": "What does he ask?",
+              "x": "عُمْرِك رْكِبْتي طَيّارة؟",
+              "tr": "ʕumrik rkibti ṭayyāra?",
+              "options": ["whether she has ever flown", "whether she flies every week", "when she is flying next"],
+              "answer": 0,
+              "why": "ʕumrik + the past, no mā = have you ever."
+            },
+            {
+              "q": "She has never smoked.",
+              "options": ["عُمْرْها ما دَخَّنَت.", "عُمْري ما دَخَّنْت.", "عُمْرُه ما دَخَّن."],
+              "optionsTr": ["ʕumrha mā dakhkhanat.", "ʕumri mā dakhkhant.", "ʕumro mā dakhkhan."],
+              "answer": 0,
+              "why": "She: ʕumrha, dakhkhanat."
+            },
+            {
+              "q": "What does she say?",
+              "x": "ما بَشْرَب قَهْوة أَبَدا.",
+              "tr": "mā bashrab ʔahwe abadan.",
+              "options": ["She never drinks coffee.", "She hasn't had coffee yet today.", "She drank coffee only once."],
+              "answer": 0,
+              "why": "mā ... abadan = not at all, never."
+            },
+            {
+              "q": "We haven't been to Aqaba yet.",
+              "options": ["لِسّا ما رُحْنا عَالْعَقَبة.", "عُمْرْنا رُحْنا عَالْعَقَبة.", "وَلا مَرّة بِنْروح عَالْعَقَبة."],
+              "optionsTr": ["lissa mā ruḥna ʕal-ʕAʔabe.", "ʕumrna ruḥna ʕal-ʕAʔabe.", "wala marra binrūḥ ʕal-ʕAʔabe."],
+              "answer": 0,
+              "why": "Not yet: lissa mā."
+            },
+            {
+              "q": "What does he mean?",
+              "x": "أَبوي عُمْرُه ما نِسي وِجْه زْبون.",
+              "tr": "abūy ʕumro mā nisi wijh zbūn.",
+              "options": ["His father often forgets customers.", "His father has never forgotten a customer.", "His father has only one customer."],
+              "answer": 1,
+              "why": "ʕumro mā nisi = he has never forgotten."
+            },
+            {
+              "q": "Have you ever dived? (to a man)",
+              "options": ["عُمْرَك ما غَطَسْت.", "عُمْرَك غَطَسْت؟", "عُمْرِك غَطَسْتي؟"],
+              "optionsTr": ["ʕumrak mā ghaṭast.", "ʕumrak ghaṭast?", "ʕumrik ghaṭasti?"],
+              "answer": 1,
+              "why": "Have you ever: ʕumrak + the past, no mā; to a man."
+            },
+            {
+              "q": "How often has she been to Irbid?",
+              "x": "رُحْت عَلى إِرْبِد مَرّة وَحْدة بِحَياتي.",
+              "tr": "ruḥt ʕala Irbid marra waḥde bi-ḥayāti.",
+              "options": ["never", "once in her life", "every year"],
+              "answer": 1,
+              "why": "marra waḥde bi-ḥayāti = once in my life."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the word",
+          "help": "Put in the word the English needs.",
+          "items": [
+            {"q": "عُمْري ___ رْكِبْت جَمَل.", "qTr": "ʕumri ___ rkibt jamal.", "x": "ما", "tr": "mā", "en": "I've never ridden a camel.", "why": "Never: ʕumri mā."},
+            {"q": "___ رْكِبْت طَيّارة؟", "qTr": "___ rkibt ṭayyāra?", "x": "عُمْرَك", "tr": "ʕumrak", "en": "Have you ever flown? (to a man)", "why": "Have you ever, to a man: ʕumrak."},
+            {"q": "جود ___ ما شافَت جَمَل.", "qTr": "Jūd ___ mā shāfat jamal.", "x": "عُمْرْها", "tr": "ʕumrha", "en": "Jūd has never seen a camel.", "why": "She: ʕumrha."},
+            {"q": "ما بَشْرَب قَهْوة ___.", "qTr": "mā bashrab ʔahwe ___.", "x": "أَبَدا", "tr": "abadan", "en": "I never drink coffee.", "why": "Not at all: mā ... abadan."},
+            {
+              "q": "___ ما سُقْت بِعَمّان، بَسّ رَح أَسوق.",
+              "qTr": "___ mā suʔt bi-ʕammān, bass raḥ asūʔ.",
+              "x": "لِسّا",
+              "tr": "lissa",
+              "en": "I haven't driven in Amman yet, but I will.",
+              "why": "Not yet: lissa mā."
+            },
+            {"q": "لا، وَلا ___.", "qTr": "lā, wala ___.", "x": "مَرّة", "tr": "marra", "en": "No, not once.", "why": "Not once: wala marra."},
+            {"q": "عُمْرُه ما ___ بِحَياتُه.", "qTr": "ʕumro mā ___ bi-ḥayāto.", "x": "دَخَّن", "tr": "dakhkhan", "en": "He has never smoked in his life.", "why": "He smoked: dakhkhan."},
+            {
+              "q": "بِاللّيل طْلِعْنا عَالسَّطْح وْشُفْنا ___.",
+              "qTr": "bil-lēl ṭliʕna ʕas-saṭḥ w-shufna ___.",
+              "x": "النّْجوم",
+              "tr": "in-njūm",
+              "en": "At night we went up on the roof and saw the stars.",
+              "why": "The stars: in-njūm."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "I've never been on a plane.", "x": "عُمْري ما رْكِبْت طَيّارة.", "tr": "ʕumri mā rkibt ṭayyāra.", "why": "ʕumri mā + the past."},
+            {
+              "en": "Have you ever flown? (to a woman)",
+              "x": "عُمْرِك رْكِبْتي طَيّارة؟",
+              "tr": "ʕumrik rkibti ṭayyāra?",
+              "alts": ["عُمْرِك سافَرْتي بِالطَّيّارة؟"],
+              "altsTr": ["ʕumrik sāfarti biṭ-ṭayyāra?"],
+              "why": "To a woman: ʕumrik, rkibti."
+            },
+            {"en": "She has never smoked.", "x": "عُمْرْها ما دَخَّنَت.", "tr": "ʕumrha mā dakhkhanat.", "why": "She: ʕumrha, dakhkhanat."},
+            {"en": "We've never slept in a cave.", "x": "عُمْرْنا ما نِمْنا بِمْغارة.", "tr": "ʕumrna mā nimna bi-mghāra.", "why": "We: ʕumrna, nimna."},
+            {"en": "No, not once.", "x": "لا، وَلا مَرّة.", "tr": "lā, wala marra.", "alts": ["لَأ، وَلا مَرّة."], "altsTr": ["laʔ, wala marra."], "why": "Not once: wala marra."},
+            {
+              "en": "I haven't got a driving licence yet.",
+              "x": "لِسّا ما عِنْدي رُخْصِة سِواقة.",
+              "tr": "lissa mā ʕindi rukhṣit siwāʔa.",
+              "alts": ["لِسّا ما مَعي رُخْصِة سِواقة."],
+              "altsTr": ["lissa mā maʕi rukhṣit siwāʔa."],
+              "why": "Not yet: lissa mā."
+            },
+            {"en": "He has never climbed a mountain.", "x": "عُمْرُه ما تْسَلَّق جَبَل.", "tr": "ʕumro mā tsallaʔ jabal.", "why": "He: ʕumro, tsallaʔ."},
+            {"en": "Yes, once in my life.", "x": "آه، مَرّة وَحْدة بِحَياتي.", "tr": "ā, marra waḥde bi-ḥayāti.", "why": "Once: marra waḥde."}
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match",
+          "items": [
+            {"x": "جَمَل", "tr": "jamal", "en": "camel"},
+            {"x": "مْغارة", "tr": "mghāra", "en": "cave"},
+            {"x": "جَزيرة", "tr": "jazīre", "en": "island"},
+            {"x": "عَتْمة", "tr": "ʕatme", "en": "the dark"},
+            {"x": "سَطْح", "tr": "saṭḥ", "en": "flat roof"},
+            {"x": "حَيّة", "tr": "ḥayye", "en": "snake"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences: two things you have never done, and one thing you have done once.",
+              "checks": [{"label": "never: ʕumri mā", "type": "contains", "any": ["عُمْري"]},{"label": "once: marra", "type": "contains", "any": ["مَرّة"]},{"label": "three sentences", "type": "minSentences", "n": 3}],
+              "model": "عُمْري ما رْكِبْت جَمَل، وْعُمْري ما تْسَلَّقْت جَبَل. بَسّ غَطَسْت بِالْبَحَر مَرّة وَحْدة، بِالْعَقَبة. كانَت أَحْلى مُغامَرة بِحَياتي.",
+              "modelTr": "ʕumri mā rkibt jamal, w-ʕumri mā tsallaʔt jabal. bass ghaṭast bil-baḥar marra waḥde, bil-ʕAʔabe. kānat aḥla mughāmara bi-ḥayāti."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-04-s",
+      "title": "Not a single answer",
+      "band": "B1",
+      "recap": "On Thursday ʕAwni, Jamāl and Ziyād sang their old team song in the studio around the cup, and Abu Ṭāriq sang with them in his car. Afterwards he could not find the key, which was in his hand. That night a short message came to the station's page from a woman in Irbid: «I know ʕImād.»",
+      "cast": [
+        ["Ṭāriq", "a sound engineer, who makes Line 7"],
+        ["Emma", "a physiotherapist from Bristol, on the team on Wednesdays"],
+        ["Jūd", "Ṭāriq's daughter, who keeps the table of the tapes"],
+        ["Abu Ṭāriq", "Ṭāriq's father, who drove bus seven and recorded the tapes"],
+        ["Umm Ṭāriq", "Ṭāriq's mother"],
+        ["Mona", "the receptionist at Emma's clinic, from Cairo"],
+        ["Manār", "Ṭāriq's manager at the station"],
+        ["Asmāʔ", "a woman in Irbid"]
+      ],
+      "paras": [
+        [
+          {
+            "x": "يوم السَّبْت بِاللّيل، إيمّا وْجود قَعَدوا مَع طارِق بِالِاسْتودْيو.",
+            "tr": "yōm is-sabt bil-lēl, Ēmma w-Jūd ʔaʕadu maʕ Ṭāriʔ bil-istūdyo.",
+            "en": "On Saturday evening, Emma and Jūd sat with Ṭāriq in the studio."
+          },
+          {
+            "x": "تَلات أَسابيع عَالْهَوا، وْخَلَص: الشَّرايِط السَّهْلة خِلْصَت.",
+            "tr": "talāt asābīʕ ʕal-hawa, w-khalaṣ: ish-sharāyiṭ is-sahle khilṣat.",
+            "en": "Three weeks on air, and that was that: the easy tapes were used up."
+          },
+          {
+            "x": "ضَلّ شَريط سِتّة وْعِشْرين: الطّالِب اللّي كان عِنْدُه امْتِحان، وْكَلْب الْجيران مَسَك بَنْطَلونُه.",
+            "tr": "ḍall sharīṭ sitte w-ʕishrīn: iṭ-ṭālib illi kān ʕindo imtiḥān, w-kalb il-jīrān masak banṭalōno.",
+            "en": "That left tape twenty six: the student who had an exam, and the neighbours' dog grabbed his trousers."
+          },
+          {
+            "x": "الْخَميس الْماضي، وِصْلَت رِسالة قَصيرة مِن إِرْبِد: «أَنا بَعْرِف عِماد.» وْبَسّ.",
+            "tr": "il-khamīs il-māḍi, wiṣlat risāle ʔaṣīre min Irbid: «ana baʕrif ʕImād.» w-bass.",
+            "en": "Last Thursday a short message had come from Irbid: «I know ʕImād.» And that was all."
+          },
+          {"x": "طارِق كَتَب لَلْمَرة تَلات مَرّات. وَلا جَواب.", "tr": "Ṭāriʔ katab lal-mara talāt marrāt. wala jawāb.", "en": "Ṭāriq wrote to the woman three times. Not a single answer."},
+          {
+            "x": "ما عِنْدْها وَلا صورة وَلا اسْم عَالصَّفْحة. ما في أَيّ خيط.",
+            "tr": "mā ʕindha wala ṣūra wala ism ʕaṣ-ṣafḥa. mā fī ayy khēṭ.",
+            "en": "She hasn't got a photo or a name on her page. There's no lead at all.",
+            "s": "Ṭāriq"
+          },
+          {"x": "إيمّا كانَت مِتْأَكّْدة إِنُّه في حَدا بِعْرِفُه.", "tr": "Ēmma kānat mitʔakkde inno fī ḥada biʕrifo.", "en": "Emma was sure that someone knew him."},
+          {
+            "x": "طَيِّب، لا تِسْتَسْلِم. بَحُطّ الشَّريط عَلى صَفْحِة الْمَحَطّة، وْكُلّ مين بِسْمَعُه بِقْدَر يْساعِد.",
+            "tr": "ṭayyib, la tistaslim. baḥuṭṭ ish-sharīṭ ʕala ṣafḥit il-maḥaṭṭa, w-kull mīn bismaʕo biʔdar ysāʕid.",
+            "en": "OK, don't give up. I'll put the tape on the station's page, and everyone who hears it can help.",
+            "s": "Emma"
+          },
+          {"x": "وْأَنا بَعْمَل قايْمة بِكُلّ عِماد بَلاقيه!", "tr": "w-ʔana baʕmal ʔāyme bi-kull ʕImād balāʔīh!", "en": "And I'll make a list of every ʕImād I find!", "s": "Jūd"},
+          {
+            "x": "وْأَنا بَقْرا اسْمُه عَالْهَوا يوم الْخَميس. يِمْكِن حَدا بِسْمَع.",
+            "tr": "w-ʔana baʔra ismo ʕal-hawa yōm il-khamīs. yimkin ḥada bismaʕ.",
+            "en": "And I'll read his name on air on Thursday. Maybe someone will hear.",
+            "s": "Ṭāriq"
+          }
+        ],
+        [
+          {
+            "x": "جود اشْتَغْلَت كُلّ يوم بَعْد الْمَدْرَسة. لَقَت تْنَعْشَر واحَد اسْمُه عِماد.",
+            "tr": "Jūd ishtaghlat kull yōm baʕd il-madrase. laʔat tnaʕshar wāḥad ismo ʕImād.",
+            "en": "Jūd worked every day after school. She found twelve people called ʕImād."
+          },
+          {
+            "x": "سَأْلَت كُلّ صاحْباتْها، وْدَوَّرَت عَالصَّفْحة، وْحَتّى سَأْلَت أُسْتاذ الرِّياضة.",
+            "tr": "saʔlat kull ṣāḥbātha, w-dawwarat ʕaṣ-ṣafḥa, w-ḥatta saʔlat ustāz ir-riyāḍa.",
+            "en": "She asked all her friends, searched the page, and even asked the sport teacher."
+          },
+          {"x": "وْكُلّ يوم كانَت تِشْطُب واحَد.", "tr": "w-kull yōm kānat tishṭub wāḥad.", "en": "And every day she crossed one out."},
+          {
+            "x": "هادا عُمْرُه سِتّ سْنين. هادا عُمْرُه ما رِكِب باص. وْهادا لا طالِب وَلا مِن إِرْبِد!",
+            "tr": "hāda ʕumro sitt snīn. hāda ʕumro mā rikib bāṣ. w-hāda lā ṭālib wala min Irbid!",
+            "en": "This one's six. This one has never been on a bus. And this one is neither a student nor from Irbid!",
+            "s": "Jūd"
+          },
+          {"x": "يوم الْأَرْبِعا، ما ضَلّ وَلا واحَد عَالْقايْمة.", "tr": "yōm il-ʔarbiʕa, mā ḍall wala wāḥad ʕal-ʔāyme.", "en": "By Wednesday, there wasn't a single one left on the list."}
+        ],
+        [
+          {
+            "x": "بِاللّيل، طارِق شَغَّل الشَّريط لَأَبوه عَالْبَلْكون.",
+            "tr": "bil-lēl, Ṭāriʔ shaghghal ish-sharīṭ la-ʔabū ʕal-balkōn.",
+            "en": "That night, Ṭāriq played the tape to his father on the balcony."
+          },
+          {"x": "عُمْري ما نْسيت وِجْه راكِب، يا طارِق.", "tr": "ʕumri mā nsīt wijh rākib, yā Ṭārig.", "en": "I've never forgotten a passenger's face, Ṭāriq.", "s": "Abu Ṭāriq"},
+          {"x": "الْكَلْب بَتْذَكَّرُه. بَسّ الْوَلَد...", "tr": "il-kalb batzakkaro. bass il-walad...", "en": "The dog I remember. But the boy...", "s": "Abu Ṭāriq"},
+          {"x": "سِكِت شْوَيّ، وْبَعْدين ضِحِك.", "tr": "sikit shwayy, w-baʕdēn ḍiḥik.", "en": "He was quiet for a moment, and then he laughed."},
+          {"x": "وَلا إِشي. كَإِنّي عُمْري ما شُفْتُه.", "tr": "wala ishi. kaʔinni ʕumri mā shufto.", "en": "Nothing. As if I'd never seen him in my life.", "s": "Abu Ṭāriq"},
+          {"x": "قالْها بِسُرْعة، زَيّ نُكْتة. طارِق ضِحِك مَعُه.", "tr": "ʔālha bi-surʕa, zayy nukte. Ṭāriʔ ḍiḥik maʕo.", "en": "He said it quickly, like a joke. Ṭāriq laughed with him."},
+          {
+            "x": "إِمّ طارِق، اللّي كانَت جاية بِالشّاي، ما ضِحْكَت. حَطَّت الشّاي، وْما حَكَت وَلا كِلْمة.",
+            "tr": "Imm Ṭāriʔ, illi kānat jāye bish-shāy, mā ḍiḥkat. ḥaṭṭat ish-shāy, w-mā ḥakat wala kilme.",
+            "en": "Umm Ṭāriq, who was coming with the tea, didn't laugh. She put the tea down and didn't say a word."
+          }
+        ],
+        [
+          {
+            "x": "جود كانَت قاعْدة جَنْب سِتّْها، وْسَأْلَت مَرّة تانْية عَن الصّورة اللّي بِقَهْوِة يَزَن.",
+            "tr": "Jūd kānat ʔāʕde janb sittha, w-saʔlat marra tānye ʕan iṣ-ṣūra illi bi-ʔahwit Yazan.",
+            "en": "Jūd was sitting next to her grandmother, and asked again about the photo in Yazan's café."
+          },
+          {
+            "x": "يا سِتّي، الصَّبِيّة اللّي شَعْرْها طَويل، وَرا بِالْباص... مين هِيِّ؟",
+            "tr": "yā sitti, iṣ-ṣabiyye illi shaʕrha ṭawīl, wara bil-bāṣ... mīn hiyye?",
+            "en": "Grandma, the young woman with long hair, at the back of the bus... who is she?",
+            "s": "Jūd"
+          },
+          {"x": "وَلا حَدا، يا حَبيبْتي. اشْرَبي الشّاي.", "tr": "wala ḥada, yā ḥabībti. ishrabi ish-shāy.", "en": "Nobody, darling. Drink your tea.", "s": "Umm Ṭāriq"},
+          {
+            "x": "وْقامَت عَالْمَطْبَخ، مَع إِنُّه ما في إِشي بِالْمَطْبَخ.",
+            "tr": "w-ʔāmat ʕal-maṭbakh, maʕ inno mā fī ishi bil-maṭbakh.",
+            "en": "And she got up and went to the kitchen, though there was nothing to do in the kitchen."
+          }
+        ],
+        [
+          {
+            "x": "يوم الْأَحَد بِالْعِيادة، مُنى كانَت تِسْتَنّى الْغَلّاية، وْإيمّا حَكَتِلْها عَن عِماد.",
+            "tr": "yōm il-ʔaḥad bil-ʕiyāde, Mona kānat tistanna il-ghallāye, w-ʔĒmma ḥakatilha ʕan ʕImād.",
+            "en": "On Sunday at the clinic, Mona was waiting for the kettle, and Emma told her about ʕImād."
+          },
+          {
+            "s": "Mona",
+            "dial": "egypt",
+            "x": "في مَصْر؟ مَحَدِّش كان اسْتَنّى أُسْبوع! كُلّ النّاس كانوا لَقوه مِن زَمان.",
+            "tr": "fi maṣr? maḥaddish kān istanna usbūʕ! kull in-nās kānu laʔūh min zamān.",
+            "en": "In Egypt? Nobody would have waited a week! Everyone would have found him long ago.",
+            "amm": {"x": "بِمَصْر؟ وَلا حَدا كان اسْتَنّى أُسْبوع! كان كُلّ النّاس لَقوه مِن زَمان.", "tr": "bi-maṣr? wala ḥada kān istanna usbūʕ! kān kull in-nās laʔūh min zamān."}
+          },
+          {"x": "وْشو كان عْمِلْتوا بِمَصْر؟", "tr": "w-shū kān ʕmiltu bi-maṣr?", "en": "And what would you have done in Egypt?", "s": "Emma"},
+          {
+            "s": "Mona",
+            "dial": "egypt",
+            "x": "كُنّا حَطّينا صورْتُه عَلى كُلّ مِكْروباص، وْخالْتي لِوَحْدَها كانِت لَقِتُه في يوم.",
+            "tr": "kunna ḥaṭṭēna ṣūrtu ʕala kull mikrōbāṣ, w-khālti li-waḥdaha kānit laʔitu fi yōm.",
+            "en": "We would have put his photo on every minibus, and my aunt on her own would have found him in a day.",
+            "amm": {"x": "كان حَطّينا صورْتُه عَلى كُلّ باص، وْخالْتي لَحالْها كانَت لَقَتُه بِيوم.", "tr": "kān ḥaṭṭēna ṣūrto ʕala kull bāṣ, w-khālti la-ḥālha kānat laʔato bi-yōm."}
+          },
+          {
+            "s": "Mona",
+            "dial": "egypt",
+            "x": "دي لَقِت لِأَخويا عَروسة في أُسْبوع!",
+            "tr": "di laʔit li-ʔakhūya ʕarūsa fi usbūʕ!",
+            "en": "She found my brother a bride in a week!",
+            "amm": {"x": "هاي لَقَت لَأَخوي عَروس بِأُسْبوع!", "tr": "hāy laʔat la-ʔakhūy ʕarūs bi-ʔusbūʕ!"}
+          },
+          {
+            "x": "إيمّا ما فِهْمَت كُلّ الْكَلام، بَسّ فِهْمَت الْعَروس، وْضِحْكَت كْتير.",
+            "tr": "Ēmma mā fihmat kull il-kalām, bass fihmat il-ʕarūs, w-ḍiḥkat ktīr.",
+            "en": "Emma didn't understand everything, but she understood the bride, and laughed a lot."
+          }
+        ],
+        [
+          {
+            "x": "يوم الْخَميس السّاعة سَبْعة، طارِق شَغَّل شَريط سِتّة وْعِشْرين عَالْهَوا.",
+            "tr": "yōm il-khamīs is-sāʕa sabʕa, Ṭāriʔ shaghghal sharīṭ sitte w-ʕishrīn ʕal-hawa.",
+            "en": "On Thursday at seven, Ṭāriq played tape twenty six on air."
+          },
+          {
+            "x": "لَأَوَّل مَرّة، الْكُرْسي اللّي جَنْب الْمايْك كان فاضي. مَنار قالَت: «ماشي، بَسّ مَرّة وَحْدة.»",
+            "tr": "la-ʔawwal marra, il-kursi illi janb il-māyk kān fāḍi. Manār ʔālat: «māshi, bass marra waḥde.»",
+            "en": "For the first time, the chair next to the microphone was empty. Manār had said: «All right, but just this once.»"
+          },
+          {
+            "x": "إِذا حَدا بِعْرِف عِماد، طالِب مِن جَنْب إِرْبِد سَنِة واحَد وْتِسْعين، يِتِّصِل فينا.",
+            "tr": "iza ḥada biʕrif ʕImād, ṭālib min janb Irbid sanit wāḥad w-tisʕīn, yittiṣil fīna.",
+            "en": "If anyone knows ʕImād, a student from near Irbid in 1991, please call us.",
+            "s": "Ṭāriq"
+          },
+          {
+            "x": "بَعْد الْحَلْقة، التَّلَفون ما رَنّ وَلا مَرّة. وَلا حَدا.",
+            "tr": "baʕd il-ḥalʔa, it-talafōn mā rann wala marra. wala ḥada.",
+            "en": "After the episode, the phone didn't ring once. Nobody."
+          },
+          {
+            "x": "مَنار فَتْحَت الْباب وْقالَت: «شُفْت؟ وَلا حَدا. الْأُسْبوع الْجاي بِدّي راكِب بِالِاسْتودْيو.»",
+            "tr": "Manār fatḥat il-bāb w-ʔālat: «shuft? wala ḥada. il-ʔusbūʕ il-jāy biddi rākib bil-istūdyo.»",
+            "en": "Manār opened the door and said: «See? Nobody. Next week I want a passenger in the studio.»"
+          },
+          {
+            "x": "طارِق كان بِدُّه يْسَكِّر الِاسْتودْيو، لَمّا وِصْلَت رِسالة صوتِيّة.",
+            "tr": "Ṭāriʔ kān biddo ysakkir il-istūdyo, lamma wiṣlat risāle ṣōtiyye.",
+            "en": "Ṭāriq was about to close the studio when a voice message came."
+          },
+          {
+            "x": "أَنا أَسْماء، اللّي كَتَبْتِلْكُم مِن إِرْبِد. أَنا بَعْرِف عِماد.",
+            "tr": "ana Asmāʔ, illi katabtilkum min Irbid. ana baʕrif ʕImād.",
+            "en": "I'm Asmāʔ, who wrote to you from Irbid. I know ʕImād.",
+            "s": "Asmāʔ"
+          },
+          {"x": "بَسّ عِماد مِش طالِب مِن زَمان.", "tr": "bass ʕImād mish ṭālib min zamān.", "en": "But ʕImād hasn't been a student for a long time.", "s": "Asmāʔ"},
+          {
+            "x": "طارِق سِمِع الرِّسالة تَلات مَرّات، وْرَنّ عَلى إيمّا.",
+            "tr": "Ṭāriʔ simiʕ ir-risāle talāt marrāt, w-rann ʕala Ēmma.",
+            "en": "Ṭāriq listened to the message three times, and rang Emma."
+          }
+        ]
+      ],
+      "gloss": [
+        {"x": "السَّهْلة", "tr": "is-sahle", "en": "the easy (ones)"},
+        {"x": "خِلْصَت", "tr": "khilṣat", "en": "ran out, were used up"},
+        {"x": "الِامْتِحان", "tr": "il-imtiḥān", "en": "the exam"},
+        {"x": "الْجيران", "tr": "il-jīrān", "en": "the neighbours (jār)"},
+        {"x": "صَفْحِة الْمَحَطّة", "tr": "ṣafḥit il-maḥaṭṭa", "en": "the station's page (online)"},
+        {"x": "تِشْطُب", "tr": "tishṭub", "en": "cross out"},
+        {"x": "راكِب", "tr": "rākib", "en": "a passenger"},
+        {"x": "سِكِت", "tr": "sikit", "en": "he went quiet"},
+        {"x": "كَإِنّي", "tr": "kaʔinni", "en": "as if I"},
+        {"x": "بِسُرْعة", "tr": "bi-surʕa", "en": "quickly"},
+        {"x": "نُكْتة", "tr": "nukte", "en": "a joke"},
+        {"x": "مَع إِنُّه", "tr": "maʕ inno", "en": "even though"},
+        {"x": "الْغَلّاية", "tr": "il-ghallāye", "en": "the kettle"},
+        {"x": "مَحَدِّش", "tr": "maḥaddish", "en": "nobody (Egyptian; in Amman wala ḥada)"},
+        {"x": "مِكْروباص", "tr": "mikrōbāṣ", "en": "minibus (Egyptian)"},
+        {"x": "لِوَحْدَها", "tr": "li-waḥdaha", "en": "on her own (Egyptian; in Amman la-ḥālha)"},
+        {"x": "دي", "tr": "di", "en": "this, she (Egyptian; in Amman hāy)"},
+        {"x": "يْسَكِّر", "tr": "ysakkir", "en": "close"},
+        {"x": "رِسالة صوتِيّة", "tr": "risāle ṣōtiyye", "en": "a voice message"}
+      ],
+      "questions": [
+        {
+          "q": "What happened after the message from Irbid?",
+          "options": ["The woman rang the studio every day.", "The woman never answered Ṭāriq.", "The woman sent a photo of ʕImād."],
+          "answer": 1
+        },
+        {"q": "What did Emma offer to do?", "options": ["put the tape on the station's page", "drive to Irbid on her day off", "ask Abu Ṭāriq about the woman"], "answer": 0},
+        {"q": "How many people called ʕImād did Jūd find?", "options": ["four", "twelve", "twenty"], "answer": 1},
+        {"q": "What did Abu Ṭāriq remember from tape twenty six?", "options": ["the boy's face", "the dog", "the boy's family"], "answer": 1},
+        {
+          "q": "Why did Umm Ṭāriq not laugh, most likely?",
+          "options": ["She was worried that he had forgotten a face.", "She did not hear what he said.", "She does not like Ṭāriq's programme."],
+          "answer": 0
+        },
+        {
+          "q": "What did Umm Ṭāriq do when Jūd asked about the young woman?",
+          "options": ["She told Jūd the woman's name.", "She said «nobody» and went to the kitchen.", "She showed Jūd another old photo."],
+          "answer": 1
+        },
+        {"q": "Who, says Mona, would have found ʕImād in a day?", "options": ["her aunt", "her brother", "the police in Cairo"], "answer": 0},
+        {"q": "What was different about Thursday's episode?", "options": ["There was no passenger in the studio.", "Abu Ṭāriq came to the studio.", "It went out at eight."], "answer": 0},
+        {"q": "What did the voice message say about ʕImād?", "options": ["He is still a student.", "He has not been a student for a long time.", "He has moved to Amman."], "answer": 1}
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-04-t1",
+      "title": "The station's page: who knows ʕImād?",
+      "band": "B1",
+      "paras": [
+        [
+          {"x": "مين بِعْرِف عِماد؟", "tr": "mīn biʕrif ʕImād?", "en": "Who knows ʕImād?", "s": "Ṭāriq"},
+          {
+            "x": "بِشَريط سِتّة وْعِشْرين، مِن سَنِة واحَد وْتِسْعين، في طالِب اسْمُه عِماد، مِن بَلَد جَنْب إِرْبِد.",
+            "tr": "bi-sharīṭ sitte w-ʕishrīn, min sanit wāḥad w-tisʕīn, fī ṭālib ismo ʕImād, min balad janb Irbid.",
+            "en": "On tape twenty six, from 1991, there's a student called ʕImād, from a town near Irbid.",
+            "s": "Ṭāriq"
+          },
+          {
+            "x": "هادا كُلّ اللّي بِنِعْرِفُه: كان عِنْدُه امْتِحان السّاعة تَمانْية، وْكَلْب الْجيران مَسَك بَنْطَلونُه، وْرِجِع عَالْبيت يْغَيِّر.",
+            "tr": "hāda kull illi biniʕrifo: kān ʕindo imtiḥān is-sāʕa tamānye, w-kalb il-jīrān masak banṭalōno, w-rijiʕ ʕal-bēt yghayyir.",
+            "en": "That's all we know: he had an exam at eight, the neighbours' dog grabbed his trousers, and he went back home to change.",
+            "s": "Ṭāriq"
+          },
+          {
+            "x": "شو ما بِنِعْرِف؟ كُلّ إِشي تاني: اسْم عيلْتُه، شو دَرَس، وين صار.",
+            "tr": "shū mā biniʕrif? kull ishi tāni: ism ʕēlto, shū daras, wēn ṣār.",
+            "en": "What don't we know? Everything else: his family name, what he studied, where he ended up.",
+            "s": "Ṭāriq"
+          },
+          {
+            "x": "إِذا بِتِعْرِفوا أَيّ إِشي، احْكولْنا، حَتّى لَو إِشي زْغير. اسْمَعوا الشَّريط هون.",
+            "tr": "iza bitiʕrifu ayy ishi, iḥkūlna, ḥatta law ishi zghīr. ismaʕu ish-sharīṭ hōn.",
+            "en": "If you know anything at all, tell us, even if it's something small. Listen to the tape here.",
+            "s": "Ṭāriq"
+          }
+        ],
+        [
+          {
+            "x": "سْمِعْت الشَّريط مَرّْتين. وَلا حَدا بِعيلْتي بِعْرِف طالِب اسْمُه عِماد، بَسّ الْقُصّة بِتْجَنِّن!",
+            "tr": "smiʕt ish-sharīṭ marrtēn. wala ḥada bi-ʕēlti biʕrif ṭālib ismo ʕImād, bass il-ʔuṣṣa bitjannin!",
+            "en": "I listened to the tape twice. Nobody in my family knows a student called ʕImād, but the story is wonderful!",
+            "s": "Tamāra"
+          },
+          {
+            "x": "بَعَتّ الشَّريط لَكُلّ صاحْباتي بِالْجامْعة. يِمْكِن وَحْدة مِنْهُم أَبوها مِن إِرْبِد.",
+            "tr": "baʕatt ish-sharīṭ la-kull ṣāḥbāti bil-jāmʕa. yimkin waḥde minhum abūha min Irbid.",
+            "en": "I sent the tape to all my friends at university. Maybe one of them has a father from Irbid.",
+            "s": "Tamāra"
+          }
+        ],
+        [
+          {
+            "x": "أَنا مِن إِرْبِد. بَعْرِف عِماد الْحَدّاد، وْعِماد اللّي بِبيع خُضْرة. بَسّ وَلا واحَد فيهُم دَرَس بِالْجامْعة.",
+            "tr": "ana min Irbid. baʕrif ʕImād il-ḥaddād, w-ʕImād illi bibīʕ khuḍra. bass wala wāḥad fīhum daras bil-jāmʕa.",
+            "en": "I'm from Irbid. I know ʕImād the blacksmith, and ʕImād who sells vegetables. But not one of them studied at university.",
+            "s": "Abu Ḥasan"
+          },
+          {
+            "x": "وْكُلّ واحَد فيهُم عُمْرُه كْبير. بَسّ بَسْأَل أَخوي، هُوِّ بِعْرِف كُلّ النّاس بِالْبَلَد.",
+            "tr": "w-kull wāḥad fīhum ʕumro kbīr. bass basʔal akhūy, huwwe biʕrif kull in-nās bil-balad.",
+            "en": "And each of them is old. But I'll ask my brother; he knows everyone in town.",
+            "s": "Abu Ḥasan"
+          }
+        ],
+        [
+          {
+            "x": "شو هالْبَرْنامِج؟ نُصّ إِرْبِد اسْمُه عِماد! ضَيَّعْتوا وَقْتْكُم.",
+            "tr": "shū hal-barnāmij? nuṣṣ Irbid ismo ʕImād! ḍayyaʕtu waʔtkum.",
+            "en": "What sort of programme is this? Half of Irbid is called ʕImād! You're wasting your time.",
+            "s": "Mājid"
+          },
+          {
+            "x": "يا ماجِد، إِحْنا ما بِدّْنا أَيّ عِماد. بِدّْنا عِماد تَبَع الْكَلْب!",
+            "tr": "yā Mājid, iḥna mā biddna ayy ʕImād. biddna ʕImād tabaʕ il-kalb!",
+            "en": "Mājid, we don't want just any ʕImād. We want the ʕImād with the dog!",
+            "s": "Manār"
+          },
+          {
+            "x": "وْإِذا ما بِتِقْدَر تْساعِد، عَالْأَقَلّ لا تِحْكي هيك.",
+            "tr": "w-ʔiza mā bitiʔdar tsāʕid, ʕal-ʔaʔall la tiḥki hēk.",
+            "en": "And if you can't help, at least don't talk like that.",
+            "s": "Manār"
+          },
+          {
+            "x": "طَيِّب، طَيِّب. خالي اسْمُه عِماد، بَسّ عُمْرُه ما دَرَس.",
+            "tr": "ṭayyib, ṭayyib. khāli ismo ʕImād, bass ʕumro mā daras.",
+            "en": "OK, OK. My uncle is called ʕImād, but he never studied.",
+            "s": "Mājid"
+          }
+        ],
+        [
+          {
+            "x": "أَنا بَعْرِف قُصِّة كَلْب! خالي كان عِنْدُه كَلْب بِالْحِصْن، جَنْب إِرْبِد، وْكُلّ الْوْلاد كانوا يْخافوا مِنُّه.",
+            "tr": "ana baʕrif ʔuṣṣit kalb! khāli kān ʕindo kalb bil-Ḥiṣn, janb Irbid, w-kull il-wlād kānu ykhāfu minno.",
+            "en": "I know a dog story! My uncle had a dog in al-Ḥuṣn, near Irbid, and all the children were afraid of it.",
+            "s": "Wafāʔ"
+          },
+          {
+            "x": "بَسّ خالي ما بِتْذَكَّر وَلا اسْم. رَح يِسْأَل بَعْض الْجيران الْقُدام.",
+            "tr": "bass khāli mā bitzakkar wala ism. raḥ yisʔal baʕḍ il-jīrān il-ʔudām.",
+            "en": "But my uncle doesn't remember a single name. He's going to ask some of the old neighbours.",
+            "s": "Wafāʔ"
+          }
+        ],
+        [
+          {
+            "x": "أَنا عُمْري ما رْكِبْت خَطّ سَبْعة، بَسّ بَعْرِف كُلّ النّاس بِالْحارة. وَلا واحَد اسْمُه عِماد!",
+            "tr": "ana ʕumri mā rkibt khaṭṭ sabʕa, bass baʕrif kull in-nās bil-ḥāra. wala wāḥad ismo ʕImād!",
+            "en": "I've never ridden line seven, but I know everyone in the neighbourhood. Not one is called ʕImād!",
+            "s": "Imm Ḥusām"
+          },
+          {
+            "x": "بَسّ بَسْأَل إِمّ رَنْد. أَهِلْها مِن إِرْبِد، وْهِيِّ بِتِعْرِف كُلّ إِشي.",
+            "tr": "bass basʔal Imm Rand. ahilha min Irbid, w-hiyye bitiʕrif kull ishi.",
+            "en": "But I'll ask Imm Rand. Her family is from Irbid, and she knows everything.",
+            "s": "Imm Ḥusām"
+          }
+        ],
+        [
+          {
+            "x": "يِسْلَموا كُلّْكُم. وْلَلْمَرة اللّي كَتْبَتِلْنا مِن إِرْبِد الْخَميس الْماضي: رُدّي عَلينا، لَو سَمَحْتي!",
+            "tr": "yislamu kullkum. w-lal-mara illi katbatilna min Irbid il-khamīs il-māḍi: ruddi ʕalēna, law samaḥti!",
+            "en": "Thank you, all of you. And to the woman who wrote to us from Irbid last Thursday: please answer us!",
+            "s": "Ṭāriq"
+          }
+        ]
+      ],
+      "gloss": [
+        {"x": "اسْم عيلْتُه", "tr": "ism ʕēlto", "en": "his family name"},
+        {"x": "وين صار", "tr": "wēn ṣār", "en": "where he ended up"},
+        {"x": "احْكولْنا", "tr": "iḥkūlna", "en": "tell us (to two or more)"},
+        {"x": "حَتّى لَو", "tr": "ḥatta law", "en": "even if"},
+        {"x": "بِتْجَنِّن", "tr": "bitjannin", "en": "is wonderful (it drives you mad)"},
+        {"x": "الْحَدّاد", "tr": "il-ḥaddād", "en": "the blacksmith"},
+        {"x": "هالْبَرْنامِج", "tr": "hal-barnāmij", "en": "this programme"},
+        {"x": "ضَيَّعْتوا وَقْتْكُم", "tr": "ḍayyaʕtu waʔtkum", "en": "you've wasted your time"},
+        {"x": "تَبَع الْكَلْب", "tr": "tabaʕ il-kalb", "en": "with the dog, the dog one"},
+        {"x": "الْحِصْن", "tr": "il-Ḥiṣn", "en": "al-Ḥuṣn, a town near Irbid"},
+        {"x": "الْقُدام", "tr": "il-ʔudām", "en": "the old (ones), of long ago"}
+      ],
+      "questions": [
+        {"q": "What does the station know about ʕImād?", "options": ["his family name and what he studied", "his first name, his exam and the dog", "where he lives now"], "answer": 1},
+        {"q": "What does Ṭāriq ask people to do?", "options": ["tell them anything they know", "come to the studio on Thursday", "ring ʕImād's family in Irbid"], "answer": 0},
+        {"q": "Why can't Abu Ḥasan help?", "options": ["He has never been to Irbid.", "Neither man he knows went to university.", "He knows nobody called ʕImād."], "answer": 1},
+        {"q": "What does Mājid think?", "options": ["The programme is wasting its time.", "The programme should go to Irbid.", "The tape is too short to help."], "answer": 0},
+        {"q": "What does Manār mean?", "options": ["Any ʕImād from Irbid will do.", "They want one particular ʕImād.", "They have already found him."], "answer": 1},
+        {"q": "What will Wafāʔ's uncle do?", "options": ["ring the station himself", "ask some of the old neighbours", "bring his dog to the studio"], "answer": 1},
+        {"q": "Who does Ṭāriq want an answer from?", "options": ["Mājid, who was rude", "the woman from Irbid", "Wafāʔ's uncle in al-Ḥuṣn"], "answer": 1}
+      ]
+    },
+    {
+      "id": "b1-04-t2",
+      "title": "Jūd's list (a photo of her notebook)",
+      "band": "B1",
+      "paras": [
+        [
+          {
+            "x": "قايْمِة عِماد: كُلّ واحَد اسْمُه عِماد لَقيتُه، وْليش مِش هُوِّ.",
+            "tr": "ʔāymit ʕImād: kull wāḥad ismo ʕImād laʔēto, w-lēsh mish huwwe.",
+            "en": "The ʕImād list: everyone called ʕImād I found, and why it isn't him.",
+            "s": "Jūd"
+          }
+        ],
+        [
+          {
+            "x": "عِماد، ابْن جيرانّا. عُمْرُه سِتّ سْنين. وْبِخاف مِن الْكْلاب كَمان. مِش هُوِّ!",
+            "tr": "ʕImād, ibn jīrānna. ʕumro sitt snīn. w-bikhāf min il-klāb kamān. mish huwwe!",
+            "en": "ʕImād, our neighbours' son. He's six. And he's scared of dogs too. Not him!",
+            "s": "Jūd"
+          },
+          {
+            "x": "أُسْتاذ عِماد، أُسْتاذ الرِّياضة بِمَدْرَسْتي. لا مِن إِرْبِد وَلا بِحِبّ الْكْلاب.",
+            "tr": "ustāz ʕImād, ustāz ir-riyāḍa bi-madrasti. lā min Irbid wala biḥibb il-klāb.",
+            "en": "Mr ʕImād, the sport teacher at my school. He's neither from Irbid nor fond of dogs.",
+            "s": "Jūd"
+          },
+          {
+            "x": "عِماد، صاحِب بابا مِن الشُّغْل. بابا بِقول عُمْرُه ما رِكِب باص بِحَياتُه.",
+            "tr": "ʕImād, ṣāḥib bāba min ish-shughl. bāba biʔūl ʕumro mā rikib bāṣ bi-ḥayāto.",
+            "en": "ʕImād, Dad's friend from work. Dad says he's never been on a bus in his life.",
+            "s": "Jūd"
+          },
+          {
+            "x": "عِماد عَالصَّفْحة، مِن إِرْبِد! بَسّ عُمْرُه تَلاتين سَنة. سَنِة واحَد وْتِسْعين ما كان مولود. كَتَبْتِلُّه، وْرَدّ بِسُرْعة: «مِش أَنا. بَسّ الْقُصّة حِلْوة!»",
+            "tr": "ʕImād ʕaṣ-ṣafḥa, min Irbid! bass ʕumro talātīn sane. sanit wāḥad w-tisʕīn mā kān mōlūd. katabtillo, w-radd bi-surʕa: «mish ana. bass il-ʔuṣṣa ḥilwe!»",
+            "en": "ʕImād on the page, from Irbid! But he's thirty. In 1991 he wasn't born. I wrote to him, and he answered quickly: «Not me. But it's a lovely story!»",
+            "s": "Jūd"
+          },
+          {
+            "x": "عِماد، دُكْتور أَسْنان سِتّي. ماما سَأْلَتُه: هُوِّ مِن الْعَقَبة، مِش مِن إِرْبِد.",
+            "tr": "ʕImād, duktōr asnān sitti. māma saʔlato: huwwe min il-ʕAʔabe, mish min Irbid.",
+            "en": "ʕImād, Grandma's dentist. Mum asked him: he's from Aqaba, not from Irbid.",
+            "s": "Jūd"
+          },
+          {
+            "x": "عِماد الْحَدّاد وْعِماد اللّي بِبيع خُضْرة، مِن تَعْليق أَبو حَسَن. وَلا واحَد فيهُم دَرَس بِالْجامْعة.",
+            "tr": "ʕImād il-ḥaddād w-ʕImād illi bibīʕ khuḍra, min taʕlīʔ Abu Ḥasan. wala wāḥad fīhum daras bil-jāmʕa.",
+            "en": "ʕImād the blacksmith and ʕImād who sells vegetables, from Abu Ḥasan's comment. Not one of them studied at university.",
+            "s": "Jūd"
+          },
+          {
+            "x": "عِماد اللّي كَتَب عَالصَّفْحة: «أَنا عِماد وْأَنا طالِب!» بَسّ هُوِّ طالِب هَسّا، مِش سَنِة واحَد وْتِسْعين. ضِحِكْت كْتير.",
+            "tr": "ʕImād illi katab ʕaṣ-ṣafḥa: «ana ʕImād w-ʔana ṭālib!» bass huwwe ṭālib hassa, mish sanit wāḥad w-tisʕīn. ḍiḥikt ktīr.",
+            "en": "The ʕImād who wrote on the page: «I'm ʕImād and I'm a student!» But he's a student now, not in 1991. I laughed a lot.",
+            "s": "Jūd"
+          },
+          {
+            "x": "عِماد، ابْن عَمّ يَزَن. هُوِّ مِن السَّلْط، وْعُمْرُه ما راح عَلى إِرْبِد. يَزَن سَأَلُه عَالتَّلَفون عَشاني.",
+            "tr": "ʕImād, ibn ʕamm Yazan. huwwe min is-Salṭ, w-ʕumro mā rāḥ ʕala Irbid. Yazan saʔalo ʕat-talafōn ʕashāni.",
+            "en": "ʕImād, Yazan's cousin. He's from as-Salt, and he's never been to Irbid. Yazan asked him on the phone for me.",
+            "s": "Jūd"
+          },
+          {
+            "x": "عِمادين بِصَفّي. كُلّ واحَد عُمْرُه تِسْع سْنين، زَيّي. وْوَلا واحَد فيهُم بِعْرِف وين إِرْبِد!",
+            "tr": "ʕImādēn bi-ṣaffi. kull wāḥad ʕumro tisʕ snīn, zayyi. w-wala wāḥad fīhum biʕrif wēn Irbid!",
+            "en": "Two ʕImāds in my class. Each one is nine, like me. And not one of them knows where Irbid is!",
+            "s": "Jūd"
+          },
+          {
+            "x": "عِماد، الزَّلَمة اللّي بِالْفُرْن جَنْب الدُّوّار. لا طالِب وَلا مِن إِرْبِد، بَسّ الْكَعْك تَبَعُه أَطْيَب كَعْك بِعَمّان.",
+            "tr": "ʕImād, iz-zalame illi bil-furn janb id-duwwār. lā ṭālib wala min Irbid, bass il-kaʕk tabaʕo aṭyab kaʕk bi-ʕammān.",
+            "en": "ʕImād, the man at the bakery by the circle. Neither a student nor from Irbid, but his kaʕk is the best kaʕk in Amman.",
+            "s": "Jūd"
+          }
+        ],
+        [
+          {"x": "خَلَص. وَلا واحَد. بَسّ أَنا ما بَسْتَسْلِم!", "tr": "khalaṣ. wala wāḥad. bass ana mā bastaslim!", "en": "That's it. Not one. But I'm not giving up!", "s": "Jūd"},
+          {
+            "x": "سَأَلْت كُلّ الْعيلة، وْكُلّ صاحْباتي، وْبَعْض الْجيران. هَسّا بَسْأَل أَيّ واحَد بَشوفُه بِالشّارِع.",
+            "tr": "saʔalt kull il-ʕēle, w-kull ṣāḥbāti, w-baʕḍ il-jīrān. hassa basʔal ayy wāḥad bashūfo bish-shāriʕ.",
+            "en": "I've asked the whole family, all my friends and some of the neighbours. Now I'm asking anyone I see in the street.",
+            "s": "Jūd"
+          },
+          {
+            "x": "بابا ضِحِك: «بِدِّك تْلاقي كُلّ عِماد بِالْأُرْدُن؟» ماما قالَت: «كَمّْلي!»",
+            "tr": "bāba ḍiḥik: «biddik tlāʔi kull ʕImād bil-ʔurdun?» māma ʔālat: «kammli!»",
+            "en": "Dad laughed: «Do you want to find every ʕImād in Jordan?» Mum said: «Keep going!»",
+            "s": "Jūd"
+          },
+          {
+            "x": "مُلاحَظة: الْمَرة تَبَعِت إِرْبِد لِسّا ما رَدَّت. وْسِتّي ما بِدّْها تِحْكيلي مين الصَّبِيّة اللّي بِالصّورة.",
+            "tr": "mulāḥaẓa: il-mara tabaʕit Irbid lissa mā raddat. w-sitti mā biddha tiḥkīli mīn iṣ-ṣabiyye illi biṣ-ṣūra.",
+            "en": "Note: the woman from Irbid still hasn't answered. And Grandma won't tell me who the young woman in the photo is.",
+            "s": "Jūd"
+          }
+        ]
+      ],
+      "gloss": [
+        {"x": "جيرانّا", "tr": "jīrānna", "en": "our neighbours"},
+        {"x": "مولود", "tr": "mōlūd", "en": "born"},
+        {"x": "دُكْتور أَسْنان", "tr": "duktōr asnān", "en": "a dentist"},
+        {"x": "تَعْليق", "tr": "taʕlīʔ", "en": "a comment"},
+        {"x": "ابْن عَمّ يَزَن", "tr": "ibn ʕamm Yazan", "en": "Yazan's cousin (his father's brother's son)"},
+        {"x": "عِمادين", "tr": "ʕImādēn", "en": "two ʕImāds"},
+        {"x": "الزَّلَمة", "tr": "iz-zalame", "en": "the man"},
+        {"x": "أَطْيَب", "tr": "aṭyab", "en": "the tastiest, the best"},
+        {"x": "مُلاحَظة", "tr": "mulāḥaẓa", "en": "a note, a remark"},
+        {"x": "تَبَعِت إِرْبِد", "tr": "tabaʕit Irbid", "en": "from Irbid, the Irbid one"}
+      ],
+      "questions": [
+        {"q": "How many people called ʕImād are on Jūd's list?", "options": ["ten", "twelve", "fourteen"], "answer": 1},
+        {"q": "Why isn't the sport teacher the right man?", "options": ["He is too young.", "He isn't from Irbid.", "He has never been on a bus."], "answer": 1},
+        {"q": "Why isn't the ʕImād from the page the right man?", "options": ["He is from Aqaba.", "He wasn't born in 1991.", "He never went to university."], "answer": 1},
+        {"q": "What does Dad say about his friend ʕImād?", "options": ["He has never been on a bus.", "He went to Irbid once.", "He was a student in 1991."], "answer": 0},
+        {"q": "Which ʕImād is from as-Salt?", "options": ["Grandma's dentist", "Yazan's cousin", "the man at the bakery"], "answer": 1},
+        {"q": "What does Jūd like about the man at the bakery?", "options": ["his dog", "his kaʕk", "his stories"], "answer": 1},
+        {"q": "What else does Jūd want to know?", "options": ["who the young woman in the photo is", "where her grandfather's bus is now", "why Ṭāriq laughed with his father"], "answer": 0}
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-04-h1",
+      "title": "A voice message from Irbid",
+      "band": "B1",
+      "kind": "message",
+      "speakersNote": "A voice message to the station on Thursday night: Asmāʔ",
+      "paras": [
+        [
+          {
+            "x": "مَسا الْخير. أَنا أَسْماء، مُمَرِّضة بِمُسْتَشْفى بِإِرْبِد.",
+            "tr": "masa il-khēr. ana Asmāʔ, mumarriḍa bi-mustashfa bi-ʔIrbid.",
+            "en": "Good evening. I'm Asmāʔ, a nurse at a hospital in Irbid.",
+            "s": "Asmāʔ"
+          },
+          {
+            "x": "أَنا اللّي بَعَتِّلْكُم الْخَميس الْماضي، وْبَعْدين ما رَدّيت عَلى وَلا رِسالة. سامْحوني.",
+            "tr": "ana illi baʕattilkum il-khamīs il-māḍi, w-baʕdēn mā raddēt ʕala wala risāle. sāmḥūni.",
+            "en": "I'm the one who wrote to you last Thursday, and then I didn't answer a single message. Forgive me.",
+            "s": "Asmāʔ"
+          },
+          {
+            "x": "كان عِنْدي شُغْل كْتير، وْما كُنْت مِتْأَكّْدة إِنّي بِدّي أَحْكي.",
+            "tr": "kān ʕindi shughl ktīr, w-mā kunt mitʔakkde inni biddi aḥki.",
+            "en": "I had a lot of work, and I wasn't sure I wanted to talk.",
+            "s": "Asmāʔ"
+          }
+        ],
+        [
+          {
+            "x": "إِمّي بِتِسْمَع بَرْنامِجْكُم كُلّ خَميس عَالْجَوّال. هِيِّ قالَتِلّي: اسْمَعي هادا الشَّريط.",
+            "tr": "immi bitismaʕ barnāmijkum kull khamīs ʕal-jawwāl. hiyye ʔālatilli: ismaʕi hāda ish-sharīṭ.",
+            "en": "My mother listens to your programme every Thursday on her phone. She said to me: listen to this tape.",
+            "s": "Asmāʔ"
+          },
+          {
+            "x": "أَوَّل ما سْمِعْت قُصِّة الْكَلْب، عْرِفْت. ما في حَدا بِحْكيها هيك غيرُه.",
+            "tr": "awwal ma smiʕt ʔuṣṣit il-kalb, ʕrift. mā fī ḥada biḥkīha hēk ghēro.",
+            "en": "As soon as I heard the dog story, I knew. Nobody tells it like that but him.",
+            "s": "Asmāʔ"
+          },
+          {
+            "x": "هُوِّ لِسّا بِحْكيها لَحَدّ الْيوم، كُلّ ما حَدا بِتْأَخَّر الصُّبْح.",
+            "tr": "huwwe lissa biḥkīha la-ḥadd il-yōm, kull ma ḥada bitʔakhkhar iṣ-ṣubḥ.",
+            "en": "He still tells it to this day, every time someone is late in the morning.",
+            "s": "Asmāʔ"
+          }
+        ],
+        [
+          {
+            "x": "عِماد مِش طالِب مِن زَمان. بَشوفُه كُلّ يوم، الصُّبْح بَكّير، عِنْد باب غُرَف الْعَمَلِيّات.",
+            "tr": "ʕImād mish ṭālib min zamān. bashūfo kull yōm, iṣ-ṣubḥ bakkīr, ʕind bāb ghuraf il-ʕamaliyyāt.",
+            "en": "ʕImād hasn't been a student for a long time. I see him every day, early in the morning, at the door of the operating rooms.",
+            "s": "Asmāʔ"
+          },
+          {
+            "x": "وْكُلّ الْمُمَرِّضات بِعْرِفوا: ما حَدا بِحْكي مَعُه قَبْل ما يِشْرَب قَهْوِتُه.",
+            "tr": "w-kull il-mumarriḍāt biʕrifu: mā ḥada biḥki maʕo ʔabl ma yishrab ʔahwito.",
+            "en": "And all the nurses know: nobody talks to him before he has drunk his coffee.",
+            "s": "Asmāʔ"
+          }
+        ],
+        [
+          {
+            "x": "بَسّ ما بَعْرِف إِذا بِدُّه يِسْمَع صوتُه لَمّا كان شَبّ. بَعْض النّاس بِنْبِسْطوا، وْبَعْض النّاس بِزْعَلوا.",
+            "tr": "bass mā baʕrif iza biddo yismaʕ ṣōto lamma kān shabb. baʕḍ in-nās binbisṭu, w-baʕḍ in-nās bizʕalu.",
+            "en": "But I don't know if he wants to hear his voice from when he was young. Some people are pleased, and some people get upset.",
+            "s": "Asmāʔ"
+          },
+          {
+            "x": "عَشان هيك، مِش رَح أَحْكي أَكْتَر قَبْل ما أَسْأَلُه. هادا حَقُّه.",
+            "tr": "ʕashān hēk, mish raḥ aḥki aktar ʔabl ma asʔalo. hāda ḥaʔʔo.",
+            "en": "That's why I won't say any more before I ask him. That's his right.",
+            "s": "Asmāʔ"
+          },
+          {
+            "x": "إِذا قال آه، بَعْطيه نُمْرِة الْمَحَطّة. وْإِذا قال لا، خَلَص: وَلا حَدا رَح يِعْرِف إِشي مِنّي.",
+            "tr": "iza ʔāl ā, baʕṭīh numrit il-maḥaṭṭa. w-ʔiza ʔāl lā, khalaṣ: wala ḥada raḥ yiʕrif ishi minni.",
+            "en": "If he says yes, I'll give him the station's number. And if he says no, that's it: nobody will hear anything from me.",
+            "s": "Asmāʔ"
+          }
+        ],
+        [
+          {
+            "x": "وْشُكْرا عَالْبَرْنامِج. إِمّي بِتْقول: يا ريت كُلّ الشّوفيرِيّة زَيّ أَبو طارِق.",
+            "tr": "w-shukran ʕal-barnāmij. immi bitʔūl: yā rēt kull ish-shōfēriyye zayy Abu Ṭāriʔ.",
+            "en": "And thank you for the programme. My mother says: if only all drivers were like Abu Ṭāriq.",
+            "s": "Asmāʔ"
+          },
+          {
+            "x": "آه، وْشَغْلة أَخيرة: عِماد لِسّا ما بِعْرِف إِنّي بَعَتِّلْكُم. ما قُلْتِلُّه وَلا كِلْمة.",
+            "tr": "ā, w-shaghle akhīre: ʕImād lissa mā biʕrif inni baʕattilkum. mā ʔultillo wala kilme.",
+            "en": "Oh, and one last thing: ʕImād doesn't know yet that I've written to you. I haven't told him a single word.",
+            "s": "Asmāʔ"
+          }
+        ]
+      ],
+      "gloss": [
+        {"x": "بَعَتِّلْكُم", "tr": "baʕattilkum", "en": "I sent you, I wrote to you"},
+        {"x": "سامْحوني", "tr": "sāmḥūni", "en": "forgive me (to two or more)"},
+        {"x": "غُرَف الْعَمَلِيّات", "tr": "ghuraf il-ʕamaliyyāt", "en": "the operating rooms"},
+        {"x": "قَهْوِتُه", "tr": "ʔahwito", "en": "his coffee"},
+        {"x": "شَبّ", "tr": "shabb", "en": "a young man"},
+        {"x": "حَقُّه", "tr": "ḥaʔʔo", "en": "his right"},
+        {"x": "الشّوفيرِيّة", "tr": "ish-shōfēriyye", "en": "drivers"}
+      ],
+      "questions": [
+        {"q": "Who is Asmāʔ?", "options": ["a doctor in Amman", "a nurse in Irbid", "ʕImād's sister"], "answer": 1},
+        {
+          "q": "Why didn't she answer the station's messages?",
+          "options": ["She was busy and unsure about talking.", "She had lost her phone that week.", "Her mother told her not to answer."],
+          "answer": 0
+        },
+        {"q": "How did she come to hear the tape?", "options": ["Her mother told her to listen to it.", "ʕImād played it to her at work.", "She heard it in a taxi in Irbid."], "answer": 0},
+        {"q": "How did she know it was ʕImād?", "options": ["from his voice and his name", "from the way he tells the dog story", "from a photo on the station's page"], "answer": 1},
+        {"q": "What is ʕImād's job now, most likely?", "options": ["a nurse", "a surgeon", "a teacher"], "answer": 1},
+        {"q": "Why won't she say more yet?", "options": ["She wants to ask him first.", "She doesn't know any more.", "The station hasn't rung her."], "answer": 0},
+        {"q": "What does her mother wish?", "options": ["that all drivers were like Abu Ṭāriq", "that the programme were on every day", "that ʕImād would ring the station"], "answer": 0},
+        {"q": "What does «wala kilme» mean in her last line?", "options": ["only a few words", "not a single word", "every word"], "answer": 1}
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-04-d",
+      "title": "Nobody, never",
+      "lines": [
+        {"x": "وَلا حَدا بِعْرِف وين ساكِن.", "tr": "wala ḥada biʕrif wēn sākin.", "en": "Nobody knows where he lives."},
+        {"x": "ما حَكَت وَلا كِلْمة عَالْعَشا.", "tr": "mā ḥakat wala kilme ʕal-ʕasha.", "en": "She didn't say a single word at dinner."},
+        {"x": "لا رَدّ عَالتَّلَفون وَلا عَالرَّسايِل.", "tr": "lā radd ʕat-talafōn wala ʕar-rasāyil.", "en": "He answered neither the phone nor the messages."},
+        {"x": "كُلّ النّاس سِمْعوا الْحَلْقة إِلّا أَنا.", "tr": "kull in-nās simʕu il-ḥalʔa illa ana.", "en": "Everyone heard the episode except me."},
+        {"x": "قَعَدْنا كُلّ الْيوم بِالِاسْتودْيو.", "tr": "ʔaʕadna kull il-yōm bil-istūdyo.", "en": "We sat in the studio the whole day."},
+        {"x": "اسْأَل أَيّ واحَد بِالسّوق.", "tr": "isʔal ayy wāḥad bis-sūʔ.", "en": "Ask anyone at the market. (to a man)"},
+        {"x": "بَعْض النّاس رَنّوا، بَسّ وَلا واحَد مِن إِرْبِد.", "tr": "baʕḍ in-nās rannu, bass wala wāḥad min Irbid.", "en": "Some people rang, but not one was from Irbid."},
+        {"x": "عُمْري ما شُفْت حَيّة.", "tr": "ʕumri mā shuft ḥayye.", "en": "I've never seen a snake."},
+        {"x": "عُمْرِك نِمْتي عَالسَّطْح؟", "tr": "ʕumrik nimti ʕas-saṭḥ?", "en": "Have you ever slept on the roof? (to a woman)"},
+        {"x": "مَزْبوط، ما في وَلا خيط.", "tr": "mazbūṭ, mā fī wala khēṭ.", "en": "Exactly, there isn't a single lead."}
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-04-tr",
+      "title": "A quiet week",
+      "intro": "Ṭāriq's message to Manār after a quiet week on Line 7.",
+      "lines": [
+        {
+          "en": "Nobody knows him, and not one person has called.",
+          "x": "وَلا حَدا بِعْرِفُه، وْوَلا واحَد اتَّصَل.",
+          "tr": "wala ḥada biʕrifo, w-wala wāḥad ittaṣal.",
+          "alts": ["وَلا حَدا بِعْرِفُه، وْوَلا واحَد رَنّ.", "ما حَدا بِعْرِفُه، وْوَلا واحَد اتَّصَل.", "وَلا حَدا بِعْرِفُه، وْما اتَّصَل وَلا واحَد."],
+          "altsTr": ["wala ḥada biʕrifo, w-wala wāḥad rann.", "mā ḥada biʕrifo, w-wala wāḥad ittaṣal.", "wala ḥada biʕrifo, w-mā ittaṣal wala wāḥad."]
+        },
+        {
+          "en": "I've never seen the programme so quiet.",
+          "x": "عُمْري ما شُفْت الْبَرْنامِج هادي هيك.",
+          "tr": "ʕumri mā shuft il-barnāmij hādi hēk.",
+          "alts": ["عُمْري ما شُفْت الْبَرْنامِج ساكِت هيك."],
+          "altsTr": ["ʕumri mā shuft il-barnāmij sākit hēk."]
+        },
+        {
+          "en": "Some people rang, but none of them is from Irbid.",
+          "x": "بَعْض النّاس رَنّوا، بَسّ وَلا واحَد فيهُم مِن إِرْبِد.",
+          "tr": "baʕḍ in-nās rannu, bass wala wāḥad fīhum min Irbid.",
+          "alts": ["بَعْض النّاس رَنّوا، بَسّ وَلا واحَد مِنْهُم مِن إِرْبِد.", "بَعْض النّاس اتَّصَلوا، بَسّ وَلا واحَد فيهُم مِن إِرْبِد."],
+          "altsTr": ["baʕḍ in-nās rannu, bass wala wāḥad minhum min Irbid.", "baʕḍ in-nās ittaṣalu, bass wala wāḥad fīhum min Irbid."]
+        },
+        {
+          "en": "Everyone who rode bus 7 in 1991 knows that driver.",
+          "x": "كُلّ مين رِكِب باص سَبْعة سَنِة واحَد وْتِسْعين بِعْرِف هَداك الشّوفير.",
+          "tr": "kull mīn rikib bāṣ sabʕa sanit wāḥad w-tisʕīn biʕrif hadāk ish-shōfēr.",
+          "alts": ["كُلّ مين رِكِب خَطّ سَبْعة سَنِة واحَد وْتِسْعين بِعْرِف هَداك الشّوفير.", "كُلّ مين رِكِب باص سَبْعة سَنِة واحَد وْتِسْعين بِعْرِف الشّوفير هَداك."],
+          "altsTr": ["kull mīn rikib khaṭṭ sabʕa sanit wāḥad w-tisʕīn biʕrif hadāk ish-shōfēr.", "kull mīn rikib bāṣ sabʕa sanit wāḥad w-tisʕīn biʕrif ish-shōfēr hadāk."]
+        },
+        {
+          "en": "But neither the driver nor his son remembers the student.",
+          "x": "بَسّ لا الشّوفير وَلا ابْنُه بِتْذَكَّروا الطّالِب.",
+          "tr": "bass lā ish-shōfēr wala ibno bitzakkaru iṭ-ṭālib.",
+          "alts": ["بَسّ لا الشّوفير وَلا ابْنُه بِتْذَكَّر الطّالِب."],
+          "altsTr": ["bass lā ish-shōfēr wala ibno bitzakkar iṭ-ṭālib."]
+        },
+        {
+          "en": "If only that woman from Irbid would answer!",
+          "x": "يا ريت هَديك الْمَرة مِن إِرْبِد تْرُدّ!",
+          "tr": "yā rēt hadīk il-mara min Irbid trudd!",
+          "alts": ["يا ريت الْمَرة اللّي مِن إِرْبِد تْرُدّ!", "يا ريت هَديك الْمَرة تَبَعِت إِرْبِد تْرُدّ!"],
+          "altsTr": ["yā rēt il-mara illi min Irbid trudd!", "yā rēt hadīk il-mara tabaʕit Irbid trudd!"]
+        }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-04-b",
+      "title": "Lūlu again",
+      "sents": [
+        {
+          "x": "مَسا الْخير لَكُلّ الْعَمارة. لولو ضاعَت مَرّة تانْية!",
+          "tr": "masa il-khēr la-kull il-ʕamāra. Lūlu ḍāʕat marra tānye!",
+          "en": "Good evening, everyone in the building. Lūlu is lost again!"
+        },
+        {"x": "سَأَلْت كُلّ واحَد بِالشّارِع، وَلا حَدا شافْها.", "tr": "saʔalt kull wāḥad bish-shāriʕ, wala ḥada shāfha.", "en": "I asked everyone in the street; nobody had seen her."},
+        {
+          "x": "رُحْت عَلى كُلّ الْبْيوت، وْوَلا واحَد فَتَح الْباب.",
+          "tr": "ruḥt ʕala kull il-byūt, w-wala wāḥad fataḥ il-bāb.",
+          "en": "I went to every house, and not one person opened the door."
+        },
+        {"x": "عُمْري ما شُفْت الْعَمارة فاضْية هيك.", "tr": "ʕumri mā shuft il-ʕamāra fāḍye hēk.", "en": "I've never seen the building so empty."},
+        {"x": "بَعْض النّاس بِقولوا إِنّْها راحَت عَالْحَديقة.", "tr": "baʕḍ in-nās biʔūlu innha rāḥat ʕal-ḥadīʔa.", "en": "Some people say she went to the park."},
+        {
+          "x": "بَسّ لولو عُمْرْها ما طِلْعَت مِن الْعَمارة لَحالْها.",
+          "tr": "bass Lūlu ʕumrha mā ṭilʕat min il-ʕamāra la-ḥālha.",
+          "en": "But Lūlu has never gone out of the building on her own."
+        },
+        {"x": "رَنْد ما نامَت، وْما أَكْلَت وَلا إِشي.", "tr": "Rand mā nāmat, w-mā aklat wala ishi.", "en": "Rand hasn't slept, and hasn't eaten a thing."},
+        {
+          "x": "إِذا حَدا بِشوف بِسّة بيضا وِجْهْها أَسْوَد، يِحْكيلي، أَيّ وَقْت.",
+          "tr": "iza ḥada bishūf bisse bēḍa wijhha aswad, yiḥkīli, ayy waʔt.",
+          "en": "If anyone sees a white cat with a black face, please tell me, any time."
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-04-sc",
+      "title": "Emma rings Irbid",
+      "speaker": "Asmāʔ",
+      "brief": "You are Emma. On Friday morning you ring Asmāʔ, the nurse in Irbid who sent the voice message. She is careful and polite. Answer as yourself, a woman, and talk to her as to a woman.",
+      "turns": [
+        {
+          "npc": "أَلو، مَرْحَبا. مين مَعي؟",
+          "npcEn": "Hello? Who's speaking?",
+          "tr": "alo, marḥaba. mīn maʕi?",
+          "intent": "Say who you are: Emma, from the Line 7 team.",
+          "accept": ["أَنا إيمّا، مِن فَريق خَطّ سَبْعة.", "مَرْحَبا، أَنا إيمّا. بَشْتْغِل مَع طارِق بِبَرْنامِج خَطّ سَبْعة.", "صَباح الْخير، أَنا إيمّا مِن بَرْنامِج خَطّ سَبْعة."],
+          "acceptTr": ["ana Ēmma, min farīʔ khaṭṭ sabʕa.", "marḥaba, ana Ēmma. bashtghil maʕ Ṭāriʔ bi-barnāmij khaṭṭ sabʕa.", "ṣabāḥ il-khēr, ana Ēmma min barnāmij khaṭṭ sabʕa."],
+          "require": [{"label": "your name: Ēmma", "type": "contains", "any": ["إيمّا"]},{"label": "Line 7: khaṭṭ sabʕa", "type": "contains", "any": ["سَبْعة"]}],
+          "free": true
+        },
+        {
+          "npc": "آه، أَهْلين يا إيمّا! سْمِعْتوا رِسالْتي؟",
+          "npcEn": "Oh, hello Emma! Did you hear my message?",
+          "tr": "ā, ahlēn yā Ēmma! smiʕtu risālti?",
+          "intent": "Say yes, everyone at the station heard it; before her message, nobody at all had rung.",
+          "accept": [
+            "آه، كُلّ النّاس بِالْمَحَطّة سِمْعوها. قَبْل رِسالْتِك، وَلا حَدا رَنّ.",
+            "آه، الْكُلّ سِمْعوها. قَبْل رِسالْتِك ما رَنّ وَلا حَدا.",
+            "آه، كُلّ واحَد بِالْمَحَطّة سِمِعْها. وَلا حَدا رَنّ قَبْلِك."
+          ],
+          "acceptTr": [
+            "ā, kull in-nās bil-maḥaṭṭa simʕūha. ʔabl risāltik, wala ḥada rann.",
+            "ā, il-kull simʕūha. ʔabl risāltik mā rann wala ḥada.",
+            "ā, kull wāḥad bil-maḥaṭṭa simiʕha. wala ḥada rann ʔablik."
+          ],
+          "require": [{"label": "everyone: kull", "type": "contains", "any": ["كُلّ", "الْكُلّ"]},{"label": "nobody: wala ḥada", "type": "contains", "any": ["وَلا"]}],
+          "free": true
+        },
+        {
+          "npc": "وَلا حَدا؟ يا حَرام! طَيِّب، شو بِدِّك تِعْرِفي؟",
+          "npcEn": "Nobody? Oh dear! All right, what do you want to know?",
+          "tr": "wala ḥada? yā ḥarām! ṭayyib, shū biddik tiʕrifi?",
+          "intent": "Ask her if ʕImād knows anything about the programme.",
+          "accept": ["عِماد بِعْرِف إِشي عَن الْبَرْنامِج؟", "حَكيتي لَعِماد عَن الْبَرْنامِج؟", "عِماد بِعْرِف عَن الْبَرْنامِج وِالشَّريط؟"],
+          "acceptTr": ["ʕImād biʕrif ishi ʕan il-barnāmij?", "ḥakēti la-ʕImād ʕan il-barnāmij?", "ʕImād biʕrif ʕan il-barnāmij w-ish-sharīṭ?"],
+          "require": [{"label": "ʕImād", "type": "contains", "any": ["عِماد", "لَعِماد"]},{"label": "the programme or the tape", "type": "contains", "any": ["الْبَرْنامِج", "بَرْنامِج", "الشَّريط"]}],
+          "free": true
+        },
+        {
+          "npc": "لا، لِسّا. ما قُلْتِلُّه وَلا كِلْمة.",
+          "npcEn": "No, not yet. I haven't told him a single word.",
+          "tr": "lā, lissa. mā ʔultillo wala kilme.",
+          "intent": "Ask if anyone else at the hospital knows.",
+          "accept": ["وْفي حَدا تاني بِالْمُسْتَشْفى بِعْرِف؟", "في حَدا غيرِك بِالْمُسْتَشْفى بِعْرِف؟", "حَدا بِالْمُسْتَشْفى بِعْرِف عَن الشَّريط؟"],
+          "acceptTr": ["w-fī ḥada tāni bil-mustashfa biʕrif?", "fī ḥada ghērik bil-mustashfa biʕrif?", "ḥada bil-mustashfa biʕrif ʕan ish-sharīṭ?"],
+          "require": [{"label": "someone: ḥada", "type": "contains", "any": ["حَدا"]},{"label": "the hospital: il-mustashfa", "type": "contains", "any": ["الْمُسْتَشْفى", "بِالْمُسْتَشْفى", "مُسْتَشْفى"]}],
+          "free": true
+        },
+        {
+          "npc": "وَلا حَدا. أَنا ما بَحْكي عَن النّاس.",
+          "npcEn": "Nobody. I don't talk about people.",
+          "tr": "wala ḥada. ana mā baḥki ʕan in-nās.",
+          "intent": "Say she's right: nobody should know before he does. Ask what she can tell you.",
+          "accept": [
+            "مَزْبوط، وَلا حَدا لازِم يِعْرِف قَبْلُه. شو بِتِقْدَري تْقوليلي؟",
+            "مَعِك حَقّ، وَلا حَدا لازِم يِعْرِف قَبْلُه. شو بِتِقْدَري تِحْكيلي؟",
+            "مَزْبوط. وَلا حَدا لازِم يِعْرِف قَبْل عِماد. شو بِتِقْدَري تِحْكيلي؟"
+          ],
+          "acceptTr": [
+            "mazbūṭ, wala ḥada lāzim yiʕrif ʔablo. shū bitiʔdari tʔūlīli?",
+            "maʕik ḥaʔʔ, wala ḥada lāzim yiʕrif ʔablo. shū bitiʔdari tiḥkīli?",
+            "mazbūṭ. wala ḥada lāzim yiʕrif ʔabl ʕImād. shū bitiʔdari tiḥkīli?"
+          ],
+          "require": [{"label": "nobody: wala ḥada", "type": "contains", "any": ["وَلا"]},{"label": "you can, to a woman: bitiʔdari", "type": "contains", "any": ["بِتِقْدَري", "تِقْدَري"]}],
+          "free": true
+        },
+        {
+          "npc": "وَلا إِشي هَسّا. بِدّي أَسْأَلُه أَوَّل. هادا حَقُّه.",
+          "npcEn": "Nothing for now. I want to ask him first. That's his right.",
+          "tr": "wala ishi hassa. biddi asʔalo awwal. hāda ḥaʔʔo.",
+          "intent": "Ask her to give him the station's number: he can ring any time.",
+          "accept": [
+            "مُمْكِن تِعْطيه نُمْرِة الْمَحَطّة؟ بِقْدَر يْرِنّ أَيّ وَقْت.",
+            "طَيِّب، اعْطيه نُمْرِة الْمَحَطّة، لَو سَمَحْتي. يْرِنّ عَلينا أَيّ وَقْت.",
+            "مُمْكِن تِعْطيه نُمْرِة الْمَحَطّة؟ يِتِّصِل فينا أَيّ وَقْت."
+          ],
+          "acceptTr": [
+            "mumkin tiʕṭīh numrit il-maḥaṭṭa? biʔdar yrinn ayy waʔt.",
+            "ṭayyib, iʕṭīh numrit il-maḥaṭṭa, law samaḥti. yrinn ʕalēna ayy waʔt.",
+            "mumkin tiʕṭīh numrit il-maḥaṭṭa? yittiṣil fīna ayy waʔt."
+          ],
+          "require": [{"label": "give him, to a woman: tiʕṭīh, iʕṭīh", "type": "contains", "any": ["تِعْطيه", "اعْطيه"]},{"label": "any time: ayy waʔt", "type": "contains", "any": ["أَيّ"]}],
+          "free": true
+        },
+        {
+          "npc": "أَكيد. وْإِذا قال آه، هُوِّ بِرِنّ عَليكُم.",
+          "npcEn": "Of course. And if he says yes, he'll ring you.",
+          "tr": "akīd. w-ʔiza ʔāl ā, huwwe birinn ʕalēkum.",
+          "intent": "Thank her and say goodbye.",
+          "accept": ["يِسْلَموا يا أَسْماء! مَع السَّلامة.", "شُكْرا كْتير يا أَسْماء. مَع السَّلامة.", "يِسْلَموا كْتير. بِنِسْتَنّى، مَع السَّلامة."],
+          "acceptTr": ["yislamu yā Asmāʔ! maʕ is-salāme.", "shukran ktīr yā Asmāʔ. maʕ is-salāme.", "yislamu ktīr. binistanna, maʕ is-salāme."],
+          "require": [{"label": "thanks", "type": "contains", "any": ["شُكْرا", "يِسْلَموا", "يِسْلَمو"]},{"label": "goodbye: maʕ is-salāme", "type": "contains", "any": ["السَّلامة", "باي"]}],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-04-k",
+      "title": "Never, ever, everyone",
+      "brief": "Answer Jūd, Khālid, Līna and Umm Ṭāriq, give Hāla a short talk, then do the role play with Imm Rand. Say what you have never done, who does what, and how a search went. Two or three sentences each, more for the talk.",
+      "prompts": [
+        {
+          "x": "إيمّا، شو إِشي عُمْرِك ما عْمِلْتيه، وْبِدِّك تِعْمَليه؟",
+          "tr": "Ēmma, shū ishi ʕumrik mā ʕmiltīh, w-biddik tiʕmalīh?",
+          "en": "Emma, what's something you've never done and would like to do? (to a woman)",
+          "s": "Jūd",
+          "hints": ["عُمْري ما ...", "بِدّي ..."],
+          "hintsTr": ["ʕumri mā ...", "biddi ..."],
+          "model": [
+            {
+              "x": "عُمْري ما رْكِبْت جَمَل. بِدّي أَرْكَب جَمَل بِوادي رَمّ، وْأَنام بَرّا تَحْت النّْجوم.",
+              "tr": "ʕumri mā rkibt jamal. biddi arkab jamal bi-Wādi Ramm, w-ʔanām barra taḥt in-njūm.",
+              "en": "I've never ridden a camel. I want to ride a camel in Wadi Rum, and sleep outside under the stars."
+            }
+          ],
+          "model2": [
+            {
+              "x": "عُمْري ما غَطَسْت بِالْبَحَر. يِمْكِن بِالصّيف بَجَرِّب بِالْعَقَبة.",
+              "tr": "ʕumri mā ghaṭast bil-baḥar. yimkin biṣ-ṣēf bajarrib bil-ʕAʔabe.",
+              "en": "I've never dived in the sea. Maybe in the summer I'll try in Aqaba."
+            }
+          ]
+        },
+        {
+          "x": "عُمْرِك ضِعْتي بِمَدينة؟ شو صار؟",
+          "tr": "ʕumrik ḍiʕti bi-madīne? shū ṣār?",
+          "en": "Have you ever got lost in a city? What happened? (to a woman)",
+          "s": "Khālid",
+          "hints": ["آه، مَرّة ...", "لا، عُمْري ما ..."],
+          "hintsTr": ["ā, marra ...", "lā, ʕumri mā ..."],
+          "model": [
+            {
+              "x": "آه، مَرّة ضِعْت بِلَنْدَن. سَأَلْت ناس كْتير، بَسّ وَلا حَدا عِرِف الشّارِع. بِالْآخِر رْكِبْت تَكْسي.",
+              "tr": "ā, marra ḍiʕt bi-Landan. saʔalt nās ktīr, bass wala ḥada ʕirif ish-shāriʕ. bil-ʔākhir rkibt taksi.",
+              "en": "Yes, once I got lost in London. I asked lots of people, but nobody knew the street. In the end I took a taxi."
+            }
+          ],
+          "model2": [
+            {
+              "x": "لا، وَلا مَرّة. بَسّ أَوَّل يوم بِعَمّان كُنْت ضايْعة شْوَيّ، لَإِنّي ما كُنْت بَعْرِف وَلا دُوّار.",
+              "tr": "lā, wala marra. bass awwal yōm bi-ʕammān kunt ḍāyʕa shwayy, laʔinni mā kunt baʕrif wala duwwār.",
+              "en": "No, not once. But on my first day in Amman I was a bit lost, because I didn't know a single circle."
+            }
+          ]
+        },
+        {
+          "x": "بِعيلْتِك، كُلّ النّاس بِحْكوا نَفْس اللُّغة؟ مين بِحْكي شو؟",
+          "tr": "bi-ʕēltik, kull in-nās biḥku nafs il-lugha? mīn biḥki shū?",
+          "en": "In your family, does everyone speak the same language? Who speaks what? (to a woman)",
+          "s": "Līna",
+          "hints": ["كُلّ واحَد ...", "بَعْض ...", "وَلا حَدا ..."],
+          "hintsTr": ["kull wāḥad ...", "baʕḍ ...", "wala ḥada ..."],
+          "model": [
+            {
+              "x": "كُلّ النّاس بِعيلْتي بِحْكوا إِنْجْليزي. أَخوي توم بِحْكي فَرَنْساوي شْوَيّ، بَسّ وَلا حَدا غيري بِحْكي عَرَبي.",
+              "tr": "kull in-nās bi-ʕēlti biḥku inglīzi. akhūy Tōm biḥki faransāwi shwayy, bass wala ḥada ghēri biḥki ʕarabi.",
+              "en": "Everyone in my family speaks English. My brother Tom speaks a little French, but nobody except me speaks Arabic."
+            }
+          ],
+          "model2": [
+            {
+              "x": "كُلّ واحَد بِعيلْتي بِحْكي إِنْجْليزي بَسّ. إِمّي بِتِحْكي شْوَيّ عَرَبي هَسّا، لَإِنّي بَعَلِّمْها عالتَّلَفون!",
+              "tr": "kull wāḥad bi-ʕēlti biḥki inglīzi bass. immi bitiḥki shwayy ʕarabi hassa, laʔinni baʕallimha ʕat-talafōn!",
+              "en": "Everyone in my family speaks only English. My mother speaks a little Arabic now, because I teach her on the phone!"
+            }
+          ]
+        },
+        {
+          "x": "في أَكِل عُمْرِك ما بِتاكْليه؟ ليش؟",
+          "tr": "fī akil ʕumrik mā bitāklīh? lēsh?",
+          "en": "Is there any food you never eat? Why not? (to a woman)",
+          "s": "Umm Ṭāriq",
+          "hints": ["عُمْري ما باكُل ...", "لَإِنّي ..."],
+          "hintsTr": ["ʕumri mā bākul ...", "laʔinni ..."],
+          "model": [
+            {
+              "x": "عُمْري ما باكُل فَلافِل الصُّبْح. بَحِبّْها، بَسّ بِتْخَلّيني نَعْسانة كُلّ الْيوم!",
+              "tr": "ʕumri mā bākul falāfil iṣ-ṣubḥ. baḥibbha, bass bitkhallīni naʕsāne kull il-yōm!",
+              "en": "I never eat falafel in the morning. I love it, but it makes me sleepy all day!"
+            }
+          ],
+          "model2": [
+            {
+              "x": "لا يا خالْتو، باكُل أَيّ إِشي. بَسّ عُمْري ما أَكَلْت بِالْإيد زَيّكُم. لِسّا بَتْعَلَّم!",
+              "tr": "lā yā khālto, bākul ayy ishi. bass ʕumri mā akalt bil-ʔīd zayykum. lissa batʕallam!",
+              "en": "No, khālto, I eat anything. But I've never eaten with my hand like you. I'm still learning!"
+            }
+          ]
+        },
+        {
+          "x": "احْكيلْنا عَن مَرّة دَوَّرْتي فيها عَلى إِشي، وْوَلا حَدا قِدِر يْساعْدِك. كيف خِلْصَت الْقُصّة؟ وْشو كان عْمِلْتي غير هيك؟",
+          "tr": "iḥkīlna ʕan marra dawwarti fīha ʕala ishi, w-wala ḥada ʔidir ysāʕdik. kīf khilṣat il-ʔuṣṣa? w-shū kān ʕmilti ghēr hēk?",
+          "en": "Monologue: tell us about a time you looked for something and nobody could help you. How did it end? And what would you have done differently? (to a woman)",
+          "s": "Hāla",
+          "hints": ["مَرّة ضَيَّعْت ...", "سَأَلْت كُلّ ...، بَسّ وَلا حَدا ...", "لَو ...، كان ..."],
+          "hintsTr": ["marra ḍayyaʕt ...", "saʔalt kull ..., bass wala ḥada ...", "law ..., kān ..."],
+          "model": [
+            {
+              "x": "مَرّة بِبْريسْتول ضَيَّعْت ساعِة أَبوي الْقَديمة. دَوَّرْت بِكُلّ الْبيت، وْسَأَلْت كُلّ الْعيلة، بَسّ وَلا حَدا شافْها. بَعْد شَهْر، إِمّي لَقَتْها بِالسَّيّارة، تَحْت الْكُرْسي. لَو دَوَّرْت بِالسَّيّارة مِن الْأَوَّل، كان لَقيتْها بِيوم. وْمِن يومْها، كُلّ ما بَضَيِّع إِشي، بَدَوِّر بِالسَّيّارة أَوَّل!",
+              "tr": "marra bi-Brīstōl ḍayyaʕt sāʕit abūy il-ʔadīme. dawwart bi-kull il-bēt, w-saʔalt kull il-ʕēle, bass wala ḥada shāfha. baʕd shahr, immi laʔatha bis-sayyāra, taḥt il-kursi. law dawwart bis-sayyāra min il-ʔawwal, kān laʔētha bi-yōm. w-min yōmha, kull ma baḍayyiʕ ishi, badawwir bis-sayyāra awwal!",
+              "en": "Once in Bristol I lost my father's old watch. I looked all over the house and asked the whole family, but nobody had seen it. A month later my mother found it in the car, under the seat. If I had looked in the car from the start, I would have found it in a day. And since then, every time I lose something, I look in the car first!"
+            }
+          ],
+          "model2": [
+            {
+              "x": "قَبْل سَنْتين ضَيَّعْت شَنْطْتي بِالْمَطار. سَأَلْت كُلّ واحَد هُناك، وَلا حَدا عِرِف إِشي. بَعْد أُسْبوع، رَنّوا عَلَيّ: الشَّنْطة راحَت عَلى روما! كان لازِم أَكْتُب اسْمي عَليها. هَسّا كُلّ شَنْطة إِلْها اسْمي وْنُمِرْتي.",
+              "tr": "ʔabl santēn ḍayyaʕt shanṭti bil-maṭār. saʔalt kull wāḥad honāk, wala ḥada ʕirif ishi. baʕd usbūʕ, rannu ʕalayy: ish-shanṭa rāḥat ʕala Rōma! kān lāzim aktub ismi ʕalēha. hassa kull shanṭa ilha ismi w-numirti.",
+              "en": "Two years ago I lost my bag at the airport. I asked everyone there; nobody knew anything. A week later they rang me: the bag had gone to Rome! I should have written my name on it. Now every bag has my name and my number."
+            }
+          ]
+        },
+        {
+          "x": "إيمّا، شُفْتي لولو؟ بِسِّتْنا ضاعَت مَرّة تانْية!",
+          "tr": "Ēmma, shufti Lūlu? bissitna ḍāʕat marra tānye!",
+          "en": "Role play: Imm Rand, a neighbour: Emma, have you seen Lūlu? Our cat is lost again! Say nobody you know has seen her, and offer to help in two ways.",
+          "s": "Imm Rand",
+          "hints": ["لا، وَلا حَدا ...", "بِدِّك أَ...؟", "مُمْكِن ..."],
+          "hintsTr": ["lā, wala ḥada ...", "biddik a...?", "mumkin ..."],
+          "model": [
+            {
+              "x": "لا وَاللَّه، وَلا حَدا بِالْعَمارة شافْها. بِدِّك أَسْأَل يَزَن بِالْقَهْوة؟ وْمُمْكِن أَحُطّ صورِتْها عَلى صَفْحِة الْحارة.",
+              "tr": "lā walla, wala ḥada bil-ʕamāra shāfha. biddik asʔal Yazan bil-ʔahwe? w-mumkin aḥuṭṭ ṣūritha ʕala ṣafḥit il-ḥāra.",
+              "en": "No, honestly, nobody in the building has seen her. Do you want me to ask Yazan at the café? And I could put her photo on the neighbourhood page."
+            }
+          ],
+          "model2": [
+            {
+              "x": "يا حَرام! لا، ما شُفِتْها، وَلا حَدا حَكالي إِشي. بَدَوِّر مَعِك بِالشّارِع هَسّا، وْبَسْأَل كُلّ واحَد بَشوفُه.",
+              "tr": "yā ḥarām! lā, mā shufitha, wala ḥada ḥakāli ishi. badawwir maʕik bish-shāriʕ hassa, w-basʔal kull wāḥad bashūfo.",
+              "en": "Oh no! No, I haven't seen her, and nobody has told me anything. I'll look with you in the street now, and ask everyone I see."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-04-w1",
+      "title": "A reply to the appeal",
+      "prompt": "Reply to Ṭāriq's post about ʕImād: you never rode bus 7, but your uncle did. Say what he remembers, and what nobody in your family knows.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["مَرْحَبا طارِق، يِسْلَموا عَالْبَرْنامِج.", "أَنا عُمْري ما رْكِبْت خَطّ سَبْعة، بَسّ خالي ...", "هُوِّ بِتْذَكَّر ...", "بَسّ وَلا حَدا بِالْعيلة ...", "إِذا بِدّْكُم ..."],
+      "checks": [
+        {"label": "never: ʕumri mā", "type": "contains", "any": ["عُمْري"]},
+        {"label": "nobody or not a single: wala", "type": "contains", "any": ["وَلا"]},
+        {"label": "your uncle: khāli or ʕammi", "type": "contains", "any": ["خالي", "عَمّي"]}
+      ],
+      "model": "مَرْحَبا طارِق، يِسْلَموا عَالْبَرْنامِج. أَنا عُمْري ما رْكِبْت خَطّ سَبْعة، لَإِنّي كُنْت ساكْنة بِالزَّرْقا. بَسّ خالي كان يِرْكَبُه كُلّ يوم عَالْجامْعة، مِن سَنِة تِسْعين لَسَنِة أَرْبَعة وْتِسْعين. مْبارِح سْمِعْنا الشَّريط مَع بَعْض. خالي بِتْذَكَّر الشّوفير مْنيح، وْبِقول إِنُّه كان دايْما يِسْتَنّى الطّالِب اللّي بِتْأَخَّر. بَسّ ما بِتْذَكَّر وَلا طالِب اسْمُه عِماد. سَأَلْنا كُلّ الْعيلة، وَلا حَدا بِعْرِف إِشي عَن قُصّة الْكَلْب. خالي بِقول إِنُّه كان في كْتير شَباب مِن إِرْبِد بِالْباص، وْبَعْضْهُم كانوا يْناموا كُلّ الطَّريق. إِذا بِدّْكُم، خالي جاهِز يِحْكي عَالْهَوا. بَتْمَنّالْكُم كُلّ الْخير!",
+      "modelTr": "marḥaba Ṭāriʔ, yislamu ʕal-barnāmij. ana ʕumri mā rkibt khaṭṭ sabʕa, laʔinni kunt sākne biz-Zarʔa. bass khāli kān yirkabo kull yōm ʕal-jāmʕa, min sanit tisʕīn la-sanit arbaʕa w-tisʕīn. mbāriḥ smiʕna ish-sharīṭ maʕ baʕḍ. khāli bitzakkar ish-shōfēr mnīḥ, w-biʔūl inno kān dāyman yistanna iṭ-ṭālib illi bitʔakhkhar. bass mā bitzakkar wala ṭālib ismo ʕImād. saʔalna kull il-ʕēle, wala ḥada biʕrif ishi ʕan ʔuṣṣit il-kalb. khāli biʔūl inno kān fī ktīr shabāb min Irbid bil-bāṣ, w-baʕḍhum kānu ynāmu kull iṭ-ṭarīʔ. iza biddkum, khāli jāhiz yiḥki ʕal-hawa. batmannālkum kull il-khēr!"
+    },
+    {
+      "id": "b1-04-w2",
+      "title": "Never in my life",
+      "prompt": "Write a post for a page called «Never in my life»: three things you have never done, one thing you finally did, and why.",
+      "minWords": 100,
+      "maxWords": 150,
+      "plan": ["عُمْري ما ...", "وْعُمْري ما ...", "وْلا مَرّة ...", "بَسّ بِالْآخِر ...", "لَإِنّي ...", "وْأَنْتو؟ عُمْرْكُم ...؟"],
+      "checks": [
+        {"label": "never: ʕumri mā", "type": "contains", "any": ["عُمْري"]},
+        {"label": "in the end, finally: bil-ʔākhir", "type": "contains", "any": ["بِالْآخِر", "أَخيرا", "أَخيرًا"]},
+        {"label": "because: laʔinn- or ʕashān", "type": "contains", "any": ["لَإِنّي", "لَإِنُّه", "لَإِنّْها", "عَشان"]}
+      ],
+      "model": "عُمْري ما دَخَّنْت، وَلا سيجارة وَحْدة، لَإِنُّه أَبوي كان يْدَخِّن وْكان دايْما تَعْبان. وْعُمْري ما رْكِبْت جَمَل، مَع إِنّي ساكْنة بِالْأُرْدُن صارْلي سِتّ أَشْهُر تَقْريبا. وْعُمْري ما نِمْت بِمْغارة، وْمِش رَح أَنام، لَإِنّي بَخاف مِن الْحَيايا! بَسّ في إِشي كُنْت بَخاف مِنُّه كُلّ حَياتي: الْغَطْس. عُمْري ما غَطَسْت تَحْت الْمَيّ، وَلا مَرّة، حَتّى بِالْبِرْكة. الشَّهْر الْماضي بِالْعَقَبة، صاحْبْتي قالَتِلّي: «يا إيمّا، إِذا ما جَرَّبْتي هَسّا، عُمْرِك ما رَح تْجَرّْبي.» وْبِالْآخِر غَطَسْت! صاحْبْتي مَسْكَت إيدي كُلّ الْوَقْت تَحْت الْمَيّ. شُفْت سَمَك بِكُلّ الْأَلْوان، وْنْسيت الْخوف. كانَت أَحْلى مُغامَرة بِحَياتي. هَسّا بِدّي أَرْجَع عَالْعَقَبة كُلّ صيف، وْيِمْكِن آخُد رُخْصِة غَطْس كَمان. وْأَنْتو؟ شو إِشي عُمْرْكُم ما عِمِلْتوه؟",
+      "modelTr": "ʕumri mā dakhkhant, wala sījāra waḥde, laʔinno abūy kān ydakhkhin w-kān dāyman taʕbān. w-ʕumri mā rkibt jamal, maʕ inni sākne bil-ʔurdun ṣārli sitt ashhur taʔrīban. w-ʕumri mā nimt bi-mghāra, w-mish raḥ anām, laʔinni bakhāf min il-ḥayāya! bass fī ishi kunt bakhāf minno kull ḥayāti: il-ghaṭs. ʕumri mā ghaṭast taḥt il-mayy, wala marra, ḥatta bil-birke. ish-shahr il-māḍi bil-ʕAʔabe, ṣāḥbti ʔālatilli: «yā Ēmma, iza mā jarrabti hassa, ʕumrik mā raḥ tjarrbi.» w-bil-ʔākhir ghaṭast! ṣāḥbti maskat īdi kull il-waʔt taḥt il-mayy. shuft samak bi-kull il-ʔalwān, w-nsīt il-khōf. kānat aḥla mughāmara bi-ḥayāti. hassa biddi arjaʕ ʕal-ʕAʔabe kull ṣēf, w-yimkin ākhud rukhṣit ghaṭs kamān. w-ʔintu? shū ishi ʕumrkum mā ʕmiltūh?"
+    }
+  ],
+  "test": [
+    {
+      "lesson": "b1-04-l1",
+      "kind": "choose",
+      "q": "Nobody rang.",
+      "options": ["مِش حَدا رَنّ.", "وَلا حَدا رَنّ.", "حَدا ما رَنّ."],
+      "optionsTr": ["mish ḥada rann.", "wala ḥada rann.", "ḥada mā rann."],
+      "answer": 1,
+      "why": "Nobody at all: wala ḥada."
+    },
+    {
+      "lesson": "b1-04-l1",
+      "kind": "gap",
+      "q": "ما في ___ مَحَلّ مَفْتوح.",
+      "qTr": "mā fī ___ maḥall maftūḥ.",
+      "x": "وَلا",
+      "tr": "wala",
+      "en": "There isn't a single shop open.",
+      "why": "Not a single: wala + noun."
+    },
+    {
+      "lesson": "b1-04-l1",
+      "kind": "type",
+      "en": "She neither rang nor sent a message.",
+      "x": "لا رَنَّت وَلا بَعْتَت مَسِج.",
+      "tr": "lā rannat wala baʕtat masej.",
+      "alts": ["لا رَنَّت وَلا بَعْتَت رِسالة.", "لا اتَّصْلَت وَلا بَعْتَت مَسِج."],
+      "altsTr": ["lā rannat wala baʕtat risāle.", "lā ittaṣlat wala baʕtat masej."],
+      "why": "lā ... wala with two verbs."
+    },
+    {
+      "lesson": "b1-04-l1",
+      "kind": "fix",
+      "bad": "مِش حَدا بِعْرِف الْجَواب.",
+      "badTr": "mish ḥada biʕrif il-jawāb.",
+      "x": "وَلا حَدا بِعْرِف الْجَواب.",
+      "tr": "wala ḥada biʕrif il-jawāb.",
+      "en": "Nobody knows the answer.",
+      "why": "Nobody: wala ḥada, not mish ḥada."
+    },
+    {
+      "lesson": "b1-04-l1",
+      "kind": "choose",
+      "q": "What does she say?",
+      "x": "ما عِنْدي وَلا فِكْرة مين بَعَت الرِّسالة.",
+      "tr": "mā ʕindi wala fikra mīn baʕat ir-risāle.",
+      "options": ["She knows who sent the message.", "She has no idea who sent the message.", "She sent the message herself."],
+      "answer": 1,
+      "why": "mā ʕindi wala fikra = I haven't the slightest idea."
+    },
+    {"lesson": "b1-04-l1", "kind": "order", "en": "I neither saw him nor heard him.", "x": "لا شُفْتُه وَلا سْمِعْتُه", "tr": "lā shufto wala smiʕto"},
+    {
+      "lesson": "b1-04-l1",
+      "kind": "type",
+      "en": "You didn't even ring me! (to a man)",
+      "x": "وَلا رَنّيت عَلَيّ!",
+      "tr": "wala rannēt ʕalayy!",
+      "alts": ["وَلا اتَّصَلْت فِيّ!"],
+      "altsTr": ["wala ittaṣalt fiyyi!"],
+      "why": "Not even: wala + the verb."
+    },
+    {
+      "lesson": "b1-04-l1",
+      "kind": "gap",
+      "q": "أَنا ___ عارْفة وين ساكْنة.",
+      "qTr": "ana ___ ʕārfe wēn sākne.",
+      "x": "مِش",
+      "tr": "mish",
+      "en": "I don't know where she lives. (a woman speaking)",
+      "why": "Before a participle: mish."
+    },
+    {
+      "lesson": "b1-04-l2",
+      "kind": "choose",
+      "q": "all day",
+      "options": ["كُلّ يوم", "كُلّ الْيوم", "أَيّ يوم"],
+      "optionsTr": ["kull yōm", "kull il-yōm", "ayy yōm"],
+      "answer": 1,
+      "why": "The whole day: kull il-yōm."
+    },
+    {
+      "lesson": "b1-04-l2",
+      "kind": "gap",
+      "q": "___ مين رِكِب مَعُه بِحِبُّه.",
+      "qTr": "___ mīn rikib maʕo biḥibbo.",
+      "x": "كُلّ",
+      "tr": "kull",
+      "en": "Everyone who rode with him loves him.",
+      "why": "Everyone who: kull mīn."
+    },
+    {
+      "lesson": "b1-04-l2",
+      "kind": "type",
+      "en": "Some people don't sleep at all.",
+      "x": "بَعْض النّاس ما بِناموا أَبَدا.",
+      "tr": "baʕḍ in-nās mā bināmu abadan.",
+      "why": "Some: baʕḍ in-nās, with a plural verb."
+    },
+    {
+      "lesson": "b1-04-l2",
+      "kind": "fix",
+      "bad": "كُلّ النّاس رَنّ عَالْمَحَطّة.",
+      "badTr": "kull in-nās rann ʕal-maḥaṭṭa.",
+      "x": "كُلّ النّاس رَنّوا عَالْمَحَطّة.",
+      "tr": "kull in-nās rannu ʕal-maḥaṭṭa.",
+      "en": "Everyone rang the station.",
+      "why": "kull in-nās takes a plural verb."
+    },
+    {
+      "lesson": "b1-04-l2",
+      "kind": "choose",
+      "q": "What does she want?",
+      "x": "بِدّي أَيّ إِشي بارِد، مِش ضَروري عَصير.",
+      "tr": "biddi ayy ishi bārid, mish ḍarūri ʕaṣīr.",
+      "options": ["anything cold, not necessarily juice", "only cold juice, nothing else", "nothing at all, thank you"],
+      "answer": 0,
+      "why": "ayy ishi = anything."
+    },
+    {"lesson": "b1-04-l2", "kind": "order", "en": "Ask someone else, not me. (to a man)", "x": "اسْأَل حَدا غيري", "tr": "isʔal ḥada ghēri"},
+    {"lesson": "b1-04-l2", "kind": "type", "en": "I cleaned the whole house.", "x": "نَضَّفْت كُلّ الْبيت.", "tr": "naḍḍaft kull il-bēt.", "why": "The whole house: kull il-bēt."},
+    {
+      "lesson": "b1-04-l2",
+      "kind": "choose",
+      "q": "Most people listen in the car.",
+      "options": ["أَغْلَبِيِّة النّاس بِسْمَعوا بِالسَّيّارة.", "بَعْض ناس بِسْمَعوا بِالسَّيّارة.", "كُلّ ناس بِسْمَعوا بِالسَّيّارة."],
+      "optionsTr": ["aghlabiyyit in-nās bismaʕu bis-sayyāra.", "baʕḍ nās bismaʕu bis-sayyāra.", "kull nās bismaʕu bis-sayyāra."],
+      "answer": 0,
+      "why": "Most: aghlabiyyit in-nās."
+    },
+    {
+      "lesson": "b1-04-l3",
+      "kind": "choose",
+      "q": "Have you ever slept in the desert? (to a man)",
+      "options": ["عُمْرَك نِمْت بِالصَّحْرا؟", "عُمْرَك ما نِمْت بِالصَّحْرا.", "عُمْرِك نِمْتي بِالصَّحْرا؟"],
+      "optionsTr": ["ʕumrak nimt biṣ-ṣaḥra?", "ʕumrak mā nimt biṣ-ṣaḥra.", "ʕumrik nimti biṣ-ṣaḥra?"],
+      "answer": 0,
+      "why": "Have you ever, to a man: ʕumrak + the past, no mā."
+    },
+    {
+      "lesson": "b1-04-l3",
+      "kind": "gap",
+      "q": "عُمْري ما ___ بِحَياتي.",
+      "qTr": "ʕumri mā ___ bi-ḥayāti.",
+      "x": "دَخَّنْت",
+      "tr": "dakhkhant",
+      "en": "I've never smoked in my life.",
+      "why": "I smoked: dakhkhant."
+    },
+    {"lesson": "b1-04-l3", "kind": "type", "en": "They have never seen the sea.", "x": "عُمْرْهُم ما شافوا الْبَحَر.", "tr": "ʕumrhum mā shāfu il-baḥar.", "why": "They: ʕumrhum, shāfu."},
+    {
+      "lesson": "b1-04-l3",
+      "kind": "fix",
+      "bad": "عُمْرْها ما شُفْت حَيّة.",
+      "badTr": "ʕumrha mā shuft ḥayye.",
+      "x": "عُمْرْها ما شافَت حَيّة.",
+      "tr": "ʕumrha mā shāfat ḥayye.",
+      "en": "She has never seen a snake.",
+      "why": "She: ʕumrha, so the verb is shāfat."
+    },
+    {
+      "lesson": "b1-04-l3",
+      "kind": "choose",
+      "q": "What has he never done?",
+      "x": "عُمْرُه ما سافَر بَرّا الْأُرْدُن.",
+      "tr": "ʕumro mā sāfar barra il-ʔurdun.",
+      "options": ["travelled outside Jordan", "travelled inside Jordan", "lived in Amman"],
+      "answer": 0,
+      "why": "ʕumro mā sāfar barra = he has never travelled outside."
+    },
+    {"lesson": "b1-04-l3", "kind": "order", "en": "My mother has never seen snow.", "x": "إِمّي عُمْرْها ما شافَت تَلْج", "tr": "immi ʕumrha mā shāfat talj"},
+    {
+      "lesson": "b1-04-l3",
+      "kind": "type",
+      "en": "Have you ever been to Irbid? (to a woman)",
+      "x": "عُمْرِك رُحْتي عَلى إِرْبِد؟",
+      "tr": "ʕumrik ruḥti ʕala Irbid?",
+      "alts": ["عُمْرِك زُرْتي إِرْبِد؟"],
+      "altsTr": ["ʕumrik zurti Irbid?"],
+      "why": "Have you ever, to a woman: ʕumrik + ruḥti."
+    }
+  ]
+}

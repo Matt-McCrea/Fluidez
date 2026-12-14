@@ -35,8 +35,9 @@ function addSuffix(stem, suf, form, S) {
   const i = lastV(stem);
   if (i < 1 || i !== stem.length - 2 || 'āīūēō'.includes(stem[i])) return stem + suf;
   const body = stem.slice(0, i) + stem.slice(i + 1);
+  if (/(.)\1\1/.test(body)) return stem + suf;                                                                          // sabbib + i: sabbibi, not sabbbi (ʔarriri, ḥallili)
   if (['II', 'III', 'Iq', 'IIq', 'VII'].includes(form) || (form === 'I' && /^ā/.test(S))) return body + suf;
-  if (form === 'VIII') return body.replace(/(.)(.)$/, 'i$1$2') + suf;
+  if (form === 'VIII') return (/[aiueoāīūēō][^aiueoāīūēō]{2}$/.test(body) ? body : body.replace(/(.)(.)$/, 'i$1$2')) + suf;   // qtiriḥ + i: qtirḥi (the vowel is already there), never qtiirḥi
   return stem + suf;
 }
 

@@ -1,0 +1,835 @@
+{
+  "id": "b1-06",
+  "band": "B1",
+  "n": 6,
+  "title": "Maybe, must",
+  "goal": "Guess and work things out with bijūz, yimkin, mumkin, lāzim ykūn, akīd and iẓ-ẓāhir; follow clues to a person; talk about forgetting.",
+  "canDo": [
+    "Say what may be so or may have happened",
+    "Say what must be so and what must have happened",
+    "Say what is certain, impossible and apparent",
+    "Put clues together and say who someone probably is",
+    "Talk about losing things and forgetting, gently"
+  ],
+  "voices": [
+    {"s": "Khālid's grandmother", "dial": "irbid", "variety": "rural north Jordanian: g for ق, č for k in some words", "x": "وْچيفْها إيمّا؟", "tr": "w-čīfha Ēmma?", "en": "And how's Emma?", "amm": {"x": "وْكيفْها إيمّا؟", "tr": "w-kīfha Ēmma?"}, "where": "hear"},
+    {"s": "Khālid's grandmother", "dial": "irbid", "variety": "rural north Jordanian: č for k in some words", "x": "هَداك الْوَلَد إِجا عَالْبَلَد مَع چَلْبُه!", "tr": "hadāk il-walad ija ʕal-balad maʕ čalbo!", "en": "That boy came to the village with his dog!", "amm": {"x": "هَداك الْوَلَد إِجا عَالْبَلَد مَع كَلْبُه!", "tr": "hadāk il-walad ija ʕal-balad maʕ kalbo!"}, "where": "hear"},
+    {"s": "Khālid's grandmother", "dial": "irbid", "variety": "rural north Jordanian: g for ق, č for k in some words", "x": "قال: هادا مِن نَفْس الْچَلْب اللّي مَسَك بَنْطَلوني!", "tr": "gāl: hāda min nafs il-čalb illi masak banṭalōni!", "en": "He said: this one comes from the same dog that grabbed my trousers!", "amm": {"x": "قال: هادا مِن نَفْس الْكَلْب اللّي مَسَك بَنْطَلوني!", "tr": "ʔāl: hāda min nafs il-kalb illi masak banṭalōni!"}, "where": "hear"}
+  ],
+  "lessons": [
+    {
+      "id": "b1-06-l1",
+      "title": "Maybe: bijūz, yimkin, mumkin",
+      "canDo": "Say what may be so, what may happen and what may have happened.",
+      "intro": "Three ways to say maybe: bijūz and mumkin with ykūn or the present with no b- for now and later, and with the past for what may have happened; yimkin in front of any sentence. Then the forms of ykūn, how sure you are, and words for where someone comes from.",
+      "words": [
+        {"x": "بِجوز", "tr": "bijūz", "en": "maybe, it may be; it's allowed", "msa": "يَجُوز"},
+        {"x": "مُحْتَمَل / مُحْتَمَلة", "tr": "muḥtamal / muḥtamale", "en": "likely, possible (m / f)", "msa": "مُحْتَمَل"},
+        {"x": "حَوالي", "tr": "ḥawāli", "en": "about, roughly", "msa": "حَوَالَيْ"},
+        {"x": "شَكّ، بِشِكّ", "tr": "shakk, bishikk", "en": "to doubt (fi: someone, something)", "msa": "شَكَّ"},
+        {"x": "جَرّاح", "tr": "jarrāḥ", "en": "surgeon", "msa": "جَرَّاح"},
+        {"x": "طِبّ", "tr": "ṭibb", "en": "medicine (the subject)", "msa": "طِبّ"},
+        {"x": "اخْتِصاص", "tr": "ikhtiṣāṣ", "en": "speciality, field", "msa": "اِخْتِصَاص"},
+        {"x": "تْخَصَّص، بِتْخَصَّص", "tr": "tkhaṣṣaṣ, bitkhaṣṣaṣ", "en": "to specialise (bi-: in)", "msa": "تَخَصَّصَ"},
+        {"x": "بَلْدة", "tr": "balde", "en": "small town", "msa": "بَلْدَة"},
+        {"x": "قَرْية / قُرى", "tr": "ʔarye / ʔura", "en": "village / villages", "msa": "قَرْيَة"},
+        {"x": "مُخْتار", "tr": "mukhtār", "en": "village headman, mukhtar", "msa": "مُخْتَار"},
+        {"x": "عَشيرة / عَشايِر", "tr": "ʕashīre / ʕashāyir", "en": "clan, tribe / clans", "msa": "عَشِيرَة"},
+        {"x": "أَصْل", "tr": "aṣl", "en": "origin (aṣlo min: he's originally from)", "msa": "أَصْل"},
+        {"x": "جَدّ / جْدود", "tr": "jadd / jdūd", "en": "grandfather; forefather / forefathers", "msa": "جَدّ"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "bijūz"},
+        {"t": "p", "html": "<b>بِجوز</b> (bijūz) is it may be, maybe. For now or later it takes the present with no b-: <b>بِجوز يْكون بِإِرْبِد</b>, he may be in Irbid; <b>بِجوز ييجي بُكْرة</b>, he may come tomorrow. For what may have happened it takes the past: <b>بِجوز نِسي</b>, he may have forgotten. Before a whole sentence, <b>بِجوز إِنُّه</b>: it may be that. It's written <b>بِجوز</b>, with no ي after the ب."},
+        {"t": "table", "head": ["Arabic", "English"], "targetCols": [0], "rows": [
+          ["بِجوز يْكون بِإِرْبِد.", "He may be in Irbid."],
+          ["بِجوز تْكون تَعْبانة.", "She may be tired."],
+          ["بِجوز ييجي عَالْعَشا.", "He may come to dinner."],
+          ["بِجوز نِسي الْمَوْعِد.", "He may have forgotten the appointment."],
+          ["بِجوز إِنُّه ما سِمِع التَّلَفون.", "It may be that he didn't hear the phone."]
+        ]},
+        {"t": "h", "text": "Maybe not, and not allowed"},
+        {"t": "p", "html": "Maybe not is <b>بِجوز ما</b>: <b>بِجوز ما ييجي</b>, he may not come; <b>بِجوز ما سِمِع</b>, he may not have heard. <b>ما بِجوز</b>, with <b>ما</b> first, means it isn't right, it isn't allowed: <b>ما بِجوز تِحْكي هيك عَن أَبوك</b>, you mustn't talk like that about your father."},
+        {"t": "h", "text": "The present of kān"},
+        {"t": "p", "html": "With no b-, the present of <b>كان</b> is <b>يْكون</b>. It comes after <b>بِجوز</b>, <b>مُمْكِن</b> and <b>لازِم</b>, and changes with the person. With b-, <b>بِكون</b> is will be or usually is: <b>بِكون بِالْبيت السّاعة سِتّة</b>, he's usually home at six."},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["أَكون", "akūn", "I"],
+          ["تْكون", "tkūn", "you (to a man); she"],
+          ["تْكوني", "tkūni", "you (to a woman)"],
+          ["يْكون", "ykūn", "he"],
+          ["نْكون", "nkūn", "we"],
+          ["تْكونوا", "tkūnu", "you (to two or more)"],
+          ["يْكونوا", "ykūnu", "they"]
+        ]},
+        {"t": "h", "text": "yimkin and mumkin"},
+        {"t": "p", "html": "<b>يِمْكِن</b> (yimkin) is maybe, in front of any sentence; the sentence keeps its own verb: <b>يِمْكِن راح عَالسّوق</b>, maybe he's gone to the market; <b>يِمْكِن ييجي بُكْرة</b>, maybe he'll come tomorrow. Alone, <b>يِمْكِن!</b> is maybe! <b>مُمْكِن يْكون</b> is he could be: <b>مُمْكِن يْكون غَلْطان</b>, he could be wrong."},
+        {"t": "ex", "items": [
+          {"x": "يِمْكِن راح عَالسّوق مَع إِمّي.", "tr": "yimkin rāḥ ʕas-sūʔ maʕ immi.", "en": "Maybe he's gone to the market with my mother."},
+          {"x": "يِمْكِن تيجي مَعْنا يوم الْجُمْعة.", "tr": "yimkin tīji maʕna yōm il-jumʕa.", "en": "Maybe she'll come with us on Friday."},
+          {"x": "مُمْكِن تْكوني غَلْطانة.", "tr": "mumkin tkūni ghalṭāne.", "en": "You could be wrong. (to a woman)"},
+          {"x": "مُمْكِن يْكونوا بِالِاسْتودْيو هَسّا.", "tr": "mumkin ykūnu bil-istūdyo hassa.", "en": "They could be in the studio now."}
+        ]},
+        {"t": "h", "text": "How sure"},
+        {"t": "list", "items": [
+          "<b>بَلْكي</b> (balki): perhaps",
+          "<b>بِجوز</b> (bijūz): it may be",
+          "<b>يِمْكِن</b> (yimkin): maybe",
+          "<b>مُمْكِن</b> (mumkin): it could be",
+          "<b>غالِبا</b> (ghāliban): most likely",
+          "<b>أَكيد</b> (akīd): certainly"
+        ]},
+        {"t": "p", "html": "<b>في احْتِمال كْبير إِنُّه</b> is there's a good chance that. <b>مُحْتَمَل</b> (muḥtamal) is likely: <b>مِن الْمُحْتَمَل إِنُّه ييجي</b>, it's likely he'll come. <b>حَوالي</b> (ḥawāli) is about, roughly: <b>عُمْرُه حَوالي خَمْسين</b>. <b>شَكّ، بِشِكّ</b> (shakk, bishikk) is to doubt, with <b>في</b>: <b>بَشِكّ فيه</b>, I doubt it; <b>ما في شَكّ</b>, there's no doubt."},
+        {"t": "h", "text": "Where people come from"},
+        {"t": "list", "items": [
+          "<b>أَصْل</b> (aṣl): origin: <b>أَصْلُه مِن إِرْبِد</b>, he's originally from Irbid; <b>أَصِلْها مِن السَّلْط</b>, she's originally from as-Salt",
+          "<b>قَرْية</b> / <b>قُرى</b> (ʔarye / ʔura): village / villages; written with ق, said with ʔ in Amman",
+          "<b>بَلْدة</b> (balde): a small town; <b>بَلَد</b> is a town or a village, and also a country",
+          "<b>مُخْتار</b> (mukhtār): the headman of a village",
+          "<b>عَشيرة</b> / <b>عَشايِر</b> (ʕashīre / ʕashāyir): clan / clans",
+          "<b>جَدّ</b> / <b>جْدود</b> (jadd / jdūd): grandfather; forefathers: <b>أَرْض الْجْدود</b>, the land of our forefathers"
+        ]},
+        {"t": "h", "text": "Doctors"},
+        {"t": "list", "items": [
+          "<b>طِبّ</b> (ṭibb): medicine, the subject: <b>دَرَس طِبّ بِعَمّان</b>",
+          "<b>جَرّاح</b> (jarrāḥ): a surgeon",
+          "<b>اخْتِصاص</b> (ikhtiṣāṣ): a speciality: <b>شو اخْتِصاصُه؟</b>, what's his speciality?",
+          "<b>تْخَصَّص بِـ</b> (tkhaṣṣaṣ bi-): to specialise in: <b>تْخَصَّص بِالْعْيون</b>, he specialised in eyes"
+        ]},
+        {"t": "note", "html": "<b>بِجوز بِكون بِالْبيت</b> is wrong for he may be at home: after <b>بِجوز</b>, no b-: <b>بِجوز يْكون بِالْبيت</b>.<br><b>ما بِجوز ييجي</b> is he isn't allowed to come. For he may not come, say <b>بِجوز ما ييجي</b>."}
+      ],
+      "rules": [
+        "بِجوز + the present with no b-: بِجوز يْكون بِإِرْبِد; بِجوز + the past: بِجوز نِسي",
+        "بِجوز ما: maybe not; ما بِجوز: it isn't right, it isn't allowed",
+        "يْكون after بِجوز، مُمْكِن، لازِم; بِكون: will be, is usually",
+        "يِمْكِن in front of any sentence; مُمْكِن يْكون: he could be"
+      ],
+      "sets": [
+        {"kind": "choose", "title": "What do you say?", "items": [
+          {"q": "He may be in Irbid.", "options": ["بِجوز بِكون بِإِرْبِد.", "كان لازِم يْكون بِإِرْبِد.", "بِجوز يْكون بِإِرْبِد."], "optionsTr": ["bijūz bikūn bi-ʔIrbid.", "kān lāzim ykūn bi-ʔIrbid.", "bijūz ykūn bi-ʔIrbid."], "answer": 2, "why": "A guess about now: bijūz ykūn, with no b-."},
+          {"q": "Why hasn't she answered, in his view?", "x": "ليش ما رَدَّت؟ بِجوز نِسْيَت جَوّالْها بِالْبيت.", "tr": "lēsh mā raddat? bijūz nisyat jawwālha bil-bēt.", "options": ["She may have left her phone at home.", "She is cross with him and won't answer.", "Her phone is broken, he is sure of it."], "answer": 0, "why": "bijūz nisyat = she may have forgotten."},
+          {"q": "You mustn't talk like that. (to a man)", "options": ["بِجوز ما تِحْكي هيك.", "ما بِجوز تِحْكي هيك.", "بِجوز تِحْكي هيك."], "optionsTr": ["bijūz mā tiḥki hēk.", "mā bijūz tiḥki hēk.", "bijūz tiḥki hēk."], "answer": 1, "why": "It isn't right: mā bijūz."},
+          {"q": "What does he say about his brother?", "x": "بِجوز ما ييجي الْيوم، هُوِّ تَعْبان شْوَيّ.", "tr": "bijūz mā yīji il-yōm, huwwe taʕbān shwayy.", "options": ["He isn't allowed to come today.", "He came today, a little tired.", "He may not come today."], "answer": 2, "why": "bijūz mā yīji = he may not come."},
+          {"q": "They could be in the studio.", "options": ["مُمْكِن يْكونوا بِالِاسْتودْيو.", "مُمْكِن بِكونوا بِالِاسْتودْيو.", "مُمْكِن نْكون بِالِاسْتودْيو."], "optionsTr": ["mumkin ykūnu bil-istūdyo.", "mumkin bikūnu bil-istūdyo.", "mumkin nkūn bil-istūdyo."], "answer": 0, "why": "They: ykūnu, with no b-."},
+          {"q": "How old is he?", "x": "عُمْرُه حَوالي سِتّين سَنة، مِش أَكْتَر.", "tr": "ʕumro ḥawāli sittīn sane, mish aktar.", "options": ["exactly sixty", "well over sixty", "about sixty"], "answer": 2, "why": "ḥawāli = about."},
+          {"q": "Jūd asks if you're coming on Thursday. You aren't sure. What do you say?", "options": ["أَكيد!", "يِمْكِن!", "مُسْتَحيل!"], "optionsTr": ["akīd!", "yimkin!", "mustaḥīl!"], "answer": 1, "why": "Maybe!: yimkin!"},
+          {"q": "Where is his family from?", "x": "أَصْلُه مِن قَرْية جَنْب إِرْبِد، بَسّ ساكِن بِعَمّان.", "tr": "aṣlo min ʔarye janb Irbid, bass sākin bi-ʕammān.", "options": ["a village near Irbid", "a small town near Amman", "Amman itself"], "answer": 0, "why": "aṣlo min ʔarye = he's from a village originally."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "___ يْكون بِالشُّغْل هَسّا.", "qTr": "___ ykūn bish-shughl hassa.", "x": "بِجوز", "tr": "bijūz", "alts": ["يِمْكِن", "مُمْكِن"], "altsTr": ["yimkin", "mumkin"], "en": "He may be at work now.", "why": "He may be: bijūz ykūn."},
+          {"q": "بِجوز ___ تَعْبانة.", "qTr": "bijūz ___ taʕbāne.", "x": "تْكون", "tr": "tkūn", "en": "She may be tired.", "why": "She: tkūn."},
+          {"q": "بِجوز ___ الْمَوْعِد.", "qTr": "bijūz ___ il-mawʕid.", "x": "نِسي", "tr": "nisi", "en": "He may have forgotten the appointment.", "why": "May have: bijūz + the past."},
+          {"q": "___ بِجوز تِحْكي هيك عَن جارْتَك.", "qTr": "___ bijūz tiḥki hēk ʕan jārtak.", "x": "ما", "tr": "mā", "en": "You mustn't talk like that about your neighbour.", "why": "It isn't right: mā bijūz."},
+          {"q": "مُمْكِن ___ غَلْطانة.", "qTr": "mumkin ___ ghalṭāne.", "x": "تْكوني", "tr": "tkūni", "en": "You could be wrong. (to a woman)", "why": "To a woman: tkūni."},
+          {"q": "عُمْرُه ___ خَمْسة وْخَمْسين سَنة.", "qTr": "ʕumro ___ khamse w-khamsīn sane.", "x": "حَوالي", "tr": "ḥawāli", "en": "He's about fifty five.", "why": "About: ḥawāli."},
+          {"q": "___ مِن قَرْية جَنْب الْعَقَبة.", "qTr": "___ min ʔarye janb il-ʕAʔabe.", "x": "أَصْلُه", "tr": "aṣlo", "en": "He's originally from a village near Aqaba.", "why": "Originally from: aṣlo min."},
+          {"q": "دَرَس ___ بِعَمّان، وْهَسّا جَرّاح.", "qTr": "daras ___ bi-ʕammān, w-hassa jarrāḥ.", "x": "طِبّ", "tr": "ṭibb", "en": "He studied medicine in Amman, and now he's a surgeon.", "why": "Medicine: ṭibb."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "He may be in Irbid.", "x": "بِجوز يْكون بِإِرْبِد.", "tr": "bijūz ykūn bi-ʔIrbid.", "alts": ["يِمْكِن يْكون بِإِرْبِد.", "مُمْكِن يْكون بِإِرْبِد.", "يِمْكِن بِإِرْبِد."], "altsTr": ["yimkin ykūn bi-ʔIrbid.", "mumkin ykūn bi-ʔIrbid.", "yimkin bi-ʔIrbid."], "why": "bijūz ykūn + a place."},
+          {"en": "She may have forgotten.", "x": "بِجوز نِسْيَت.", "tr": "bijūz nisyat.", "alts": ["يِمْكِن نِسْيَت.", "بِجوز تْكون نِسْيَت."], "altsTr": ["yimkin nisyat.", "bijūz tkūn nisyat."], "why": "May have: bijūz + the past."},
+          {"en": "Maybe he'll come tomorrow.", "x": "يِمْكِن ييجي بُكْرة.", "tr": "yimkin yīji bukra.", "alts": ["بِجوز ييجي بُكْرة.", "يِمْكِن بيجي بُكْرة.", "يِمْكِن رَح ييجي بُكْرة.", "مُمْكِن ييجي بُكْرة."], "altsTr": ["bijūz yīji bukra.", "yimkin bīji bukra.", "yimkin raḥ yīji bukra.", "mumkin yīji bukra."], "why": "yimkin in front of the sentence."},
+          {"en": "You could be wrong. (to a man)", "x": "مُمْكِن تْكون غَلْطان.", "tr": "mumkin tkūn ghalṭān.", "alts": ["بِجوز تْكون غَلْطان.", "يِمْكِن تْكون غَلْطان.", "يِمْكِن غَلْطان."], "altsTr": ["bijūz tkūn ghalṭān.", "yimkin tkūn ghalṭān.", "yimkin ghalṭān."], "why": "To a man: tkūn ghalṭān."},
+          {"en": "You mustn't say that. (to a man)", "x": "ما بِجوز تْقول هيك.", "tr": "mā bijūz tʔūl hēk.", "alts": ["ما بِجوز تِحْكي هيك."], "altsTr": ["mā bijūz tiḥki hēk."], "why": "It isn't right: mā bijūz."},
+          {"en": "He may not have heard the phone.", "x": "بِجوز ما سِمِع التَّلَفون.", "tr": "bijūz mā simiʕ it-talafōn.", "alts": ["يِمْكِن ما سِمِع التَّلَفون.", "بِجوز ما سِمِع الْجَوّال.", "يِمْكِن ما سِمِع الْجَوّال."], "altsTr": ["yimkin mā simiʕ it-talafōn.", "bijūz mā simiʕ il-jawwāl.", "yimkin mā simiʕ il-jawwāl."], "why": "Maybe not: bijūz mā."},
+          {"en": "There's a good chance he's at home.", "x": "في احْتِمال كْبير إِنُّه بِالْبيت.", "tr": "fī iḥtimāl kbīr inno bil-bēt.", "alts": ["في احْتِمال كْبير يْكون بِالْبيت.", "في احْتِمال كْبير إِنُّه يْكون بِالْبيت."], "altsTr": ["fī iḥtimāl kbīr ykūn bil-bēt.", "fī iḥtimāl kbīr inno ykūn bil-bēt."], "why": "fī iḥtimāl kbīr inno."},
+          {"en": "He's originally from a small town.", "x": "أَصْلُه مِن بَلْدة زْغيرة.", "tr": "aṣlo min balde zghīre.", "why": "Originally from: aṣlo min."}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {"prompt": "Write three sentences about two people you know: where they may be right now and what they may be doing.", "checks": [
+            {"label": "maybe: bijūz, yimkin or mumkin", "type": "contains", "any": ["بِجوز", "يِمْكِن", "مُمْكِن"]},
+            {"label": "may be: ykūn, tkūn", "type": "contains", "any": ["يْكون", "تْكون", "يْكونوا", "أَكون"]},
+            {"label": "three sentences", "type": "minSentences", "n": 3}
+          ], "model": "أَخوي توم بِجوز يْكون بِالشُّغْل هَسّا. يِمْكِن رايِح عَالْبيت بِالْباص. وْأُخْتي كيت مُمْكِن تْكون نايْمة، لَإِنّْها بِتِسْهَر كْتير.", "modelTr": "akhūy Tōm bijūz ykūn bish-shughl hassa. yimkin rāyiḥ ʕal-bēt bil-bāṣ. w-ʔukhti Kēt mumkin tkūn nāyme, laʔinnha bitishar ktīr."}
+        ]}
+      ]
+    },
+    {
+      "id": "b1-06-l2",
+      "title": "He must be: lāzim ykūn, akīd, iẓ-ẓāhir",
+      "canDo": "Say what must be so, what must have happened, what can't be, and what seems to be so.",
+      "intro": "lāzim ykūn for what must be so and what must have happened; mish maʕʔūl and mustaḥīl for it can't be; akīd, iẓ-ẓāhir, mbayyin and shikl- for surely, apparently and it looks as if; and words for working things out.",
+      "words": [
+        {"x": "ظاهِر", "tr": "ẓāhir", "en": "apparent (iẓ-ẓāhir: apparently)", "msa": "ظَاهِر"},
+        {"x": "مَنْطِقي / مَنْطِقِيّة", "tr": "manṭiʔi / manṭiʔiyye", "en": "logical (m / f)", "msa": "مَنْطِقِيّ"},
+        {"x": "خَمَّن، بِخَمِّن", "tr": "khamman, bikhammin", "en": "to guess", "msa": "خَمَّنَ"},
+        {"x": "ظَنّ، بِظُنّ", "tr": "ẓann, biẓunn", "en": "to think, to suppose", "msa": "ظَنَّ"},
+        {"x": "غَلَط", "tr": "ghalaṭ", "en": "wrong; a mistake", "msa": "غَلَط"},
+        {"x": "حَقيقة", "tr": "ḥaʔīʔa", "en": "truth (bil-ḥaʔīʔa: actually)", "msa": "حَقِيقَة"},
+        {"x": "اكْتَشَف، بِكْتْشِف", "tr": "iktashaf, biktshif", "en": "to discover, to find out", "msa": "اِكْتَشَفَ"},
+        {"x": "لاحَظ، بِلاحِظ", "tr": "lāḥaẓ, bilāḥiẓ", "en": "to notice", "msa": "لَاحَظَ"},
+        {"x": "اعْتَرَف، بِعْتْرِف", "tr": "iʕtaraf, biʕtrif", "en": "to admit (bi-: something)", "msa": "اِعْتَرَفَ"},
+        {"x": "فَرَض، بِفْرِض", "tr": "faraḍ, bifriḍ", "en": "to suppose, to assume", "msa": "فَرَضَ"},
+        {"x": "لُغْز / أَلْغاز", "tr": "lughz / alghāz", "en": "puzzle, riddle / puzzles", "msa": "لُغْز"},
+        {"x": "سِرّي / سِرِّيّة", "tr": "sirri / sirriyye", "en": "secret (m / f)", "msa": "سِرِّيّ"},
+        {"x": "غامِض / غامْضة", "tr": "ghāmiḍ / ghāmḍa", "en": "mysterious, unclear (m / f)", "msa": "غَامِض"},
+        {"x": "تَحْليل / تَحاليل", "tr": "taḥlīl / taḥālīl", "en": "analysis; a lab test / tests", "msa": "تَحْلِيل"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "He must be"},
+        {"t": "p", "html": "<b>لازِم</b> is must for what you have to do, and also for what you work out: <b>لازِم يْكون نايِم</b>, he must be asleep. After it comes <b>يْكون</b> in the right person, then an adjective, a noun, a place or a participle: <b>لازِم تْكون هِيِّ</b>, it must be her; <b>لازِم يْكونوا بِالسّوق</b>, they must be at the market."},
+        {"t": "table", "head": ["Arabic", "English"], "targetCols": [0], "rows": [
+          ["لازِم يْكون نايِم.", "He must be asleep."],
+          ["لازِم تْكون تَعْبانة.", "She must be tired."],
+          ["لازِم يْكون هُوِّ.", "It must be him."],
+          ["لازِم يْكونوا بِالسّوق.", "They must be at the market."],
+          ["لازِم تْكون مِتْأَكِّد.", "You must be sure. (to a man)"]
+        ]},
+        {"t": "h", "text": "He must have"},
+        {"t": "p", "html": "For what must have happened, <b>لازِم</b> + <b>يْكون</b> + the past: <b>لازِم يْكون نِسي</b>, he must have forgotten. People also say <b>لازِم نِسي</b>, with no <b>يْكون</b>; both are right."},
+        {"t": "ex", "items": [
+          {"x": "لازِم يْكونوا طِلْعوا بَكّير.", "tr": "lāzim ykūnu ṭilʕu bakkīr.", "en": "They must have left early."},
+          {"x": "لازِم تْكوني نْسيتي الْمَوْعِد.", "tr": "lāzim tkūni nsīti il-mawʕid.", "en": "You must have forgotten the appointment. (to a woman)"},
+          {"x": "لازِم أَكون حَطّيتْهُم بِالسَّيّارة.", "tr": "lāzim akūn ḥaṭṭēthum bis-sayyāra.", "en": "I must have left them in the car."}
+        ]},
+        {"t": "h", "text": "It can't be"},
+        {"t": "p", "html": "<b>مِش لازِم يْكون</b> means he doesn't have to be. For it can't be, say <b>مِش مَعْقول</b> or <b>مُسْتَحيل</b>, with <b>يْكون</b>: <b>مِش مَعْقول يْكون هُوِّ</b>, it can't be him; <b>مُسْتَحيل يْكون نِسي</b>, he can't have forgotten."},
+        {"t": "ex", "items": [
+          {"x": "مِش مَعْقول يْكون هُوِّ، هادا عُمْرُه تَلاتين سَنة.", "tr": "mish maʕʔūl ykūn huwwe, hāda ʕumro talātīn sane.", "en": "It can't be him; this one is thirty."},
+          {"x": "مُسْتَحيل تْكون نايْمة، هَسّا حَكَت مَعي.", "tr": "mustaḥīl tkūn nāyme, hassa ḥakat maʕi.", "en": "She can't be asleep; she's just talked to me."},
+          {"x": "مِش لازِم تْكوني بِالْعِيادة بُكْرة.", "tr": "mish lāzim tkūni bil-ʕiyāde bukra.", "en": "You don't have to be at the clinic tomorrow. (to a woman)"}
+        ]},
+        {"t": "h", "text": "Surely, apparently, it looks as if"},
+        {"t": "list", "items": [
+          "<b>أَكيد</b> + a sentence: surely, certainly: <b>أَكيد عِرِف</b>, he surely knew",
+          "<b>الظّاهِر إِنُّه</b> (iẓ-ẓāhir inno): apparently, it seems that: <b>الظّاهِر إِنُّه طِلِع بَكّير</b>",
+          "<b>مْبَيِّن</b> (mbayyin), from <b>بَيَّن</b>: it shows, it seems: <b>مْبَيِّن عَليه تَعْبان</b>, he looks tired",
+          "<b>شِكْل</b> with an ending and a verb: it looks as if: <b>شِكْلُه نِسي</b>, it looks as if he forgot; <b>شِكِلْها مِش جاية</b>, it looks as if she isn't coming"
+        ]},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["شِكْلي", "shikli", "it looks as if I"],
+          ["شِكْلَك", "shiklak", "it looks as if you (to a man)"],
+          ["شِكْلِك", "shiklik", "it looks as if you (to a woman)"],
+          ["شِكْلُه", "shiklo", "it looks as if he"],
+          ["شِكِلْها", "shikilha", "it looks as if she"],
+          ["شِكِلْنا", "shikilna", "it looks as if we"],
+          ["شِكِلْكُم", "shikilkum", "it looks as if you (two or more)"],
+          ["شِكِلْهُم", "shikilhum", "it looks as if they"]
+        ]},
+        {"t": "h", "text": "Working it out"},
+        {"t": "list", "items": [
+          "<b>ظَنّ، بِظُنّ</b> (ẓann, biẓunn): to think, to suppose: <b>بَظُنّ إِنُّه هُوِّ</b>, I think it's him; <b>ظَنّيت</b> is I thought, often for something that turned out wrong: <b>ظَنّيتَك طالِب</b>, I thought you were a student",
+          "<b>خَمَّن، بِخَمِّن</b> (khamman, bikhammin): to guess: <b>خَمِّن!</b>, guess! (to a man); <b>خَمِّني!</b> to a woman",
+          "<b>فَرَض، بِفْرِض</b> (faraḍ, bifriḍ): to suppose: <b>خَلّينا نِفْرِض إِنُّه هُوِّ</b>, let's suppose it's him",
+          "<b>غَلَط</b> (ghalaṭ): wrong; a mistake: <b>هادا غَلَط</b>; <b>مَزْبوط</b>: right",
+          "<b>مَنْطِقي</b> (manṭiʔi): logical: <b>كَلامَك مَنْطِقي</b>, what you say is logical",
+          "<b>حَقيقة</b> (ḥaʔīʔa): the truth; <b>بِالْحَقيقة</b>: actually, in fact",
+          "<b>لاحَظ</b> (lāḥaẓ): to notice; <b>اكْتَشَف</b> (iktashaf): to find out; <b>اعْتَرَف بِـ</b> (iʕtaraf bi-): to admit",
+          "<b>لُغْز</b> / <b>أَلْغاز</b>: a puzzle; <b>غامِض</b>: mysterious; <b>سِرّي</b>: secret; <b>تَحْليل</b> / <b>تَحاليل</b>: an analysis, a lab test"
+        ]},
+        {"t": "ex", "items": [
+          {"x": "لاحَظْت إِنُّه ما أَكَل إِشي.", "tr": "lāḥaẓt inno mā akal ishi.", "en": "I noticed he didn't eat anything."},
+          {"x": "اكْتَشَفْنا إِنُّه أَصْلُه مِن السَّلْط.", "tr": "iktashafna inno aṣlo min is-Salṭ.", "en": "We found out he's originally from as-Salt."},
+          {"x": "اعْتَرَف بِالْغَلَط، وْقال: الْحَقّ عَلَيّ.", "tr": "iʕtaraf bil-ghalaṭ, w-ʔāl: il-ḥaʔʔ ʕalayy.", "en": "He admitted the mistake and said: it's my fault."}
+        ]},
+        {"t": "note", "html": "<b>لازِم بِكون نايِم</b> is wrong for he must be asleep: no b- after <b>لازِم</b>: <b>لازِم يْكون نايِم</b>.<br><b>مِش لازِم يْكون هُوِّ</b> is it needn't be him. For it can't be him: <b>مِش مَعْقول يْكون هُوِّ</b>."}
+      ],
+      "rules": [
+        "لازِم يْكون + an adjective, a noun, a place: he must be",
+        "لازِم يْكون + the past: he must have",
+        "مِش مَعْقول يْكون، مُسْتَحيل يْكون: it can't be; مِش لازِم: doesn't have to",
+        "أَكيد + a sentence; الظّاهِر إِنُّه; شِكْلُه + a verb"
+      ],
+      "sets": [
+        {"kind": "choose", "title": "What do you say?", "items": [
+          {"q": "He must be asleep.", "options": ["لازِم بِكون نايِم.", "لازِم يْكون نايِم.", "لازِم ينام."], "optionsTr": ["lāzim bikūn nāyim.", "lāzim ykūn nāyim.", "lāzim ynām."], "answer": 1, "why": "Working it out: lāzim ykūn, with no b-."},
+          {"q": "What does she think has happened?", "x": "الْباب مْسَكَّر، وْما حَدا رَدّ. لازِم يْكونوا طِلْعوا.", "tr": "il-bāb msakkar, w-mā ḥada radd. lāzim ykūnu ṭilʕu.", "options": ["They have to go out now.", "They didn't go out today.", "They must have gone out."], "answer": 2, "why": "lāzim ykūnu ṭilʕu = they must have gone out."},
+          {"q": "It can't be him.", "options": ["مِش مَعْقول يْكون هُوِّ.", "مِش لازِم يْكون هُوِّ.", "لازِم ما يْكون هُوِّ."], "optionsTr": ["mish maʕʔūl ykūn huwwe.", "mish lāzim ykūn huwwe.", "lāzim mā ykūn huwwe."], "answer": 0, "why": "It can't be: mish maʕʔūl."},
+          {"q": "What does she say about Ṭāriq?", "x": "شِكْلُه نِسي الْمَوْعِد.", "tr": "shiklo nisi il-mawʕid.", "options": ["He moved the appointment to Sunday.", "It looks as if he forgot the appointment.", "He remembered the appointment just in time."], "answer": 1, "why": "shiklo nisi = it looks as if he forgot."},
+          {"q": "Apparently he left early.", "options": ["لازِم يِطْلَع بَكّير.", "أَكيد بِطْلَع بَكّير.", "الظّاهِر إِنُّه طِلِع بَكّير."], "optionsTr": ["lāzim yiṭlaʕ bakkīr.", "akīd biṭlaʕ bakkīr.", "iẓ-ẓāhir inno ṭiliʕ bakkīr."], "answer": 2, "why": "Apparently: iẓ-ẓāhir inno."},
+          {"q": "How does Abu Jamīl look today?", "x": "مْبَيِّن عَليه تَعْبان الْيوم.", "tr": "mbayyin ʕalē taʕbān il-yōm.", "options": ["tired", "happy", "cross"], "answer": 0, "why": "mbayyin ʕalē taʕbān = he looks tired."},
+          {"q": "I thought he was a student.", "options": ["بَظُنّ إِنُّه طالِب.", "ظَنّيت إِنُّه طالِب.", "لازِم يْكون طالِب."], "optionsTr": ["baẓunn inno ṭālib.", "ẓannēt inno ṭālib.", "lāzim ykūn ṭālib."], "answer": 1, "why": "I thought: ẓannēt."},
+          {"q": "What does he say about his sister?", "x": "أَكيد عِرْفَت، كُلّ الْعيلة بِتِعْرِف.", "tr": "akīd ʕirfat, kull il-ʕēle bitiʕrif.", "options": ["She may not know.", "She surely knew.", "She didn't know at all."], "answer": 1, "why": "akīd ʕirfat = she surely knew."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "لازِم ___ نايِم.", "qTr": "lāzim ___ nāyim.", "x": "يْكون", "tr": "ykūn", "en": "He must be asleep.", "why": "He: ykūn."},
+          {"q": "لازِم ___ نْسيتي.", "qTr": "lāzim ___ nsīti.", "x": "تْكوني", "tr": "tkūni", "en": "You must have forgotten. (to a woman)", "why": "To a woman: tkūni."},
+          {"q": "مِش ___ يْكون هُوِّ.", "qTr": "mish ___ ykūn huwwe.", "x": "مَعْقول", "tr": "maʕʔūl", "en": "It can't be him.", "why": "It can't be: mish maʕʔūl."},
+          {"q": "___ إِنُّه طِلِع بَكّير.", "qTr": "___ inno ṭiliʕ bakkīr.", "x": "الظّاهِر", "tr": "iẓ-ẓāhir", "alts": ["مْبَيِّن"], "altsTr": ["mbayyin"], "en": "Apparently he left early.", "why": "Apparently: iẓ-ẓāhir inno."},
+          {"q": "___ نِسي جَوّالُه.", "qTr": "___ nisi jawwālo.", "x": "شِكْلُه", "tr": "shiklo", "en": "It looks as if he forgot his phone.", "why": "It looks as if he: shiklo."},
+          {"q": "___ إِنُّه هُوِّ، بَسّ مِش مِتْأَكِّد.", "qTr": "___ inno huwwe, bass mish mitʔakkid.", "x": "بَظُنّ", "tr": "baẓunn", "alts": ["بَفْتْكِر"], "altsTr": ["baftkir"], "en": "I think it's him, but I'm not sure.", "why": "I think: baẓunn."},
+          {"q": "كَلامِك ___، يا جود.", "qTr": "kalāmik ___, yā Jūd.", "x": "مَنْطِقي", "tr": "manṭiʔi", "en": "What you say is logical, Jūd.", "why": "kalām is masculine: manṭiʔi."},
+          {"q": "هادا الْجَواب ___. جَرِّب مَرّة تانْية.", "qTr": "hāda il-jawāb ___. jarrib marra tānye.", "x": "غَلَط", "tr": "ghalaṭ", "en": "That answer is wrong. Try again.", "why": "Wrong: ghalaṭ."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "He must be asleep.", "x": "لازِم يْكون نايِم.", "tr": "lāzim ykūn nāyim.", "why": "lāzim ykūn + nāyim."},
+          {"en": "She must be at the market.", "x": "لازِم تْكون بِالسّوق.", "tr": "lāzim tkūn bis-sūʔ.", "why": "She: tkūn."},
+          {"en": "He must have forgotten.", "x": "لازِم يْكون نِسي.", "tr": "lāzim ykūn nisi.", "alts": ["لازِم نِسي."], "altsTr": ["lāzim nisi."], "why": "Must have: lāzim ykūn + the past."},
+          {"en": "It can't be her.", "x": "مِش مَعْقول تْكون هِيِّ.", "tr": "mish maʕʔūl tkūn hiyye.", "alts": ["مُسْتَحيل تْكون هِيِّ."], "altsTr": ["mustaḥīl tkūn hiyye."], "why": "It can't be: mish maʕʔūl."},
+          {"en": "Apparently he left early.", "x": "الظّاهِر إِنُّه طِلِع بَكّير.", "tr": "iẓ-ẓāhir inno ṭiliʕ bakkīr.", "alts": ["الظّاهِر طِلِع بَكّير.", "الظّاهِر إِنُّه راح بَكّير.", "مْبَيِّن إِنُّه طِلِع بَكّير."], "altsTr": ["iẓ-ẓāhir ṭiliʕ bakkīr.", "iẓ-ẓāhir inno rāḥ bakkīr.", "mbayyin inno ṭiliʕ bakkīr."], "why": "Apparently: iẓ-ẓāhir inno."},
+          {"en": "It looks as if she isn't coming.", "x": "شِكِلْها مِش جاية.", "tr": "shikilha mish jāye.", "alts": ["شِكِلْها ما رَح تيجي.", "الظّاهِر إِنّْها مِش جاية."], "altsTr": ["shikilha mā raḥ tīji.", "iẓ-ẓāhir innha mish jāye."], "why": "It looks as if she: shikilha."},
+          {"en": "I thought you were Ṭāriq's sister. (to a woman)", "x": "ظَنّيتِك أُخْت طارِق.", "tr": "ẓannētik ukht Ṭāriʔ.", "alts": ["ظَنّيت إِنِّك أُخْت طارِق."], "altsTr": ["ẓannēt innik ukht Ṭāriʔ."], "why": "I thought you were: ẓannētik."},
+          {"en": "Guess! (to a man)", "x": "خَمِّن!", "tr": "khammin!", "why": "The order to a man: khammin."}
+        ]},
+        {"kind": "fix", "title": "Back again: the verb after bijūz and lāzim ykūn, and the person", "help": "Each line has one mistake. Write it right.", "items": [
+          {"bad": "بِجوز بِكون بِالشُّغْل.", "badTr": "bijūz bikūn bish-shughl.", "x": "بِجوز يْكون بِالشُّغْل.", "tr": "bijūz ykūn bish-shughl.", "en": "He may be at work.", "why": "After bijūz, no b-: ykūn."},
+          {"bad": "لازِم بِتْكون تَعْبانة.", "badTr": "lāzim bitkūn taʕbāne.", "x": "لازِم تْكون تَعْبانة.", "tr": "lāzim tkūn taʕbāne.", "en": "She must be tired.", "why": "After lāzim, no b-: tkūn."},
+          {"bad": "إيمّا بِجوز يْكون بِالْعِيادة.", "badTr": "Ēmma bijūz ykūn bil-ʕiyāde.", "x": "إيمّا بِجوز تْكون بِالْعِيادة.", "tr": "Ēmma bijūz tkūn bil-ʕiyāde.", "en": "Emma may be at the clinic.", "why": "Emma is a woman: tkūn."},
+          {"bad": "طارِق لازِم تْكون بِالِاسْتودْيو.", "badTr": "Ṭāriʔ lāzim tkūn bil-istūdyo.", "x": "طارِق لازِم يْكون بِالِاسْتودْيو.", "tr": "Ṭāriʔ lāzim ykūn bil-istūdyo.", "en": "Ṭāriq must be in the studio.", "why": "Ṭāriq is a man: ykūn."},
+          {"bad": "يا جود، لازِم تْكون نْسيتي.", "badTr": "yā Jūd, lāzim tkūn nsīti.", "x": "يا جود، لازِم تْكوني نْسيتي.", "tr": "yā Jūd, lāzim tkūni nsīti.", "en": "Jūd, you must have forgotten.", "why": "To a girl: tkūni."},
+          {"bad": "أَبو جَميل يِفْتَح الْبَسْطة كُلّ يوم السّاعة سِتّة.", "badTr": "Abu Jamīl yiftaḥ il-basṭa kull yōm is-sāʕa sitte.", "x": "أَبو جَميل بِفْتَح الْبَسْطة كُلّ يوم السّاعة سِتّة.", "tr": "Abu Jamīl biftaḥ il-basṭa kull yōm is-sāʕa sitte.", "en": "Abu Jamīl opens the stall every day at six.", "why": "A habit, with no helper: the b- present."},
+          {"bad": "إِمّ طارِق تِشْتْري مِن أَبو جَميل كُلّ أُسْبوع.", "badTr": "Imm Ṭāriʔ tishtri min Abu Jamīl kull usbūʕ.", "x": "إِمّ طارِق بِتِشْتْري مِن أَبو جَميل كُلّ أُسْبوع.", "tr": "Imm Ṭāriʔ bitishtri min Abu Jamīl kull usbūʕ.", "en": "Umm Ṭāriq buys from Abu Jamīl every week.", "why": "A habit: the b- present."}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {"prompt": "Think of a stranger you saw today, or an old photo of someone you don't know. Write three sentences: who they must be, what they may do, and what they look like.", "checks": [
+            {"label": "must be: lāzim", "type": "contains", "any": ["لازِم"]},
+            {"label": "may be or looks: bijūz, yimkin, shikl-", "type": "contains", "any": ["بِجوز", "يِمْكِن", "شِكْلُه", "شِكِلْها", "شِكِلْهُم", "مْبَيِّن"]},
+            {"label": "three sentences", "type": "minSentences", "n": 3}
+          ], "model": "بِالصّورة في سِتّ كْبيرة جَنْب باص قَديم. لازِم تْكون سِتّ واحَد مِن صْحابي. شِكِلْها مَبْسوطة، وْبِجوز تْكون رايْحة عَالسّوق.", "modelTr": "biṣ-ṣūra fī sitt kbīre janb bāṣ ʔadīm. lāzim tkūn sitt wāḥad min ṣḥābi. shikilha mabsūṭa, w-bijūz tkūn rāyḥa ʕas-sūʔ."}
+        ]}
+      ]
+    },
+    {
+      "id": "b1-06-l3",
+      "title": "Where did I put my keys? Forgetting and finding",
+      "canDo": "Say where things are and where you found them, talk about memory and forgetting, and say kind things to someone who forgets.",
+      "intro": "Words for losing things and forgetting: pockets, drawers and the fridge, memory, getting muddled, and what people say to someone who has forgotten something.",
+      "words": [
+        {"x": "ذاكِرة", "tr": "zākira", "en": "memory (the ability to remember)", "msa": "ذَاكِرَة"},
+        {"x": "نِسْيان", "tr": "nisyān", "en": "forgetfulness, forgetting", "msa": "نِسْيَان"},
+        {"x": "نَسّى، بِنَسّي", "tr": "nassa, binassi", "en": "to make (someone) forget", "msa": "أَنْسَى"},
+        {"x": "جِزْدان / جَزادين", "tr": "jizdān / jazādīn", "en": "wallet, purse / wallets", "msa": "مَحْفَظَة"},
+        {"x": "جارور / جَوارير", "tr": "jārūr / jawārīr", "en": "drawer / drawers", "msa": "جَارُور"},
+        {"x": "تَلّاجة", "tr": "tallāje", "en": "fridge", "msa": "ثَلَّاجَة"},
+        {"x": "جيبة / جْياب", "tr": "jēbe / jyāb", "en": "pocket / pockets", "msa": "جَيْب"},
+        {"x": "قِلِق، بِقْلَق", "tr": "ʔiliʔ, biʔlaʔ", "en": "to worry (ʕala: about)", "msa": "قَلِقَ"},
+        {"x": "دايِخ / دايْخة", "tr": "dāyikh / dāykha", "en": "dizzy (m / f)", "msa": "دَائِخ"},
+        {"x": "مِتْلَخْبِط / مِتْلَخْبِطة", "tr": "mitlakhbiṭ / mitlakhbiṭa", "en": "muddled, confused (m / f)", "msa": "مُرْتَبِك"},
+        {"x": "تْلَخْبَط، بِتْلَخْبَط", "tr": "tlakhbaṭ, bitlakhbaṭ", "en": "to get muddled", "msa": "اِرْتَبَكَ"},
+        {"x": "ضايِع / ضايْعة", "tr": "ḍāyiʕ / ḍāyʕa", "en": "lost, missing (m / f)", "msa": "ضَائِع"},
+        {"x": "غَفْلة", "tr": "ghafle", "en": "a moment off guard (ʕala ghafle: out of the blue, without noticing)", "msa": "غَفْلَة"},
+        {"x": "قَلَم / أَقْلام", "tr": "ʔalam / aʔlām", "en": "pen / pens", "msa": "قَلَم"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Losing things and finding them"},
+        {"t": "p", "html": "Losing and finding uses <b>نِسي</b> (to forget, to leave behind), <b>حَطّ</b> (to put), <b>دَوَّر عَلى</b> (to look for), <b>لَقى</b> (to find), <b>ضاع</b> (to get lost) and <b>ضَيَّع</b> (to lose). A thing that is lost is <b>ضايِع</b> / <b>ضايْعة</b>: <b>الْمُفْتاح ضايِع</b>, the key is missing."},
+        {"t": "list", "items": [
+          "<b>بِالْجيبة</b> (bil-jēbe): in the pocket; <b>جيبة</b> / <b>جْياب</b>: pocket / pockets; <b>بِجيبْتي</b>: in my pocket",
+          "<b>بِالْجارور</b> (bil-jārūr): in the drawer; <b>جارور</b> / <b>جَوارير</b>",
+          "<b>بِالتَّلّاجة</b> (bit-tallāje): in the fridge",
+          "<b>بِالْجِزْدان</b> (bil-jizdān): in the wallet, in the purse; <b>جِزْدان</b> / <b>جَزادين</b>",
+          "<b>قَلَم</b> / <b>أَقْلام</b> (ʔalam / aʔlām): pen / pens"
+        ]},
+        {"t": "ex", "items": [
+          {"x": "وين حَطّيت الْمَفاتيح؟ دَوَّرْت بِكُلّ مَحَلّ.", "tr": "wēn ḥaṭṭēt il-mafātīḥ? dawwart bi-kull maḥall.", "en": "Where did I put the keys? I've looked everywhere."},
+          {"x": "الْجِزْدان ضايِع، بَسّ الْمَصاري بِجيبْتي.", "tr": "il-jizdān ḍāyiʕ, bass il-maṣāri bi-jēbti.", "en": "The wallet is missing, but the money is in my pocket."},
+          {"x": "لَقيت الْقَلَم بِالْجارور.", "tr": "laʔēt il-ʔalam bil-jārūr.", "en": "I found the pen in the drawer."},
+          {"x": "الْمُفْتاح كان بِالتَّلّاجة، جَنْب اللَّبَن!", "tr": "il-muftāḥ kān bit-tallāje, janb il-laban!", "en": "The key was in the fridge, next to the laban!"}
+        ]},
+        {"t": "h", "text": "Memory and forgetting"},
+        {"t": "list", "items": [
+          "<b>ذاكِرة</b> (zākira): memory, the ability to remember: <b>ذاكِرْتُه مِش زَيّ أَوَّل</b>, his memory isn't what it was; <b>ذاكِرْتي قَوِيّة</b>, I have a good memory",
+          "<b>ذِكْرى</b> (zikra): a memory of something; <b>ذِكْرَيات</b>: memories",
+          "<b>نِسْيان</b> (nisyān): forgetting, forgetfulness",
+          "<b>تْلَخْبَط</b> (tlakhbaṭ): to get muddled; <b>مِتْلَخْبِط</b> / <b>مِتْلَخْبِطة</b>: muddled",
+          "<b>دايِخ</b> / <b>دايْخة</b> (dāyikh / dāykha): dizzy",
+          "<b>عَلى غَفْلة</b> (ʕala ghafle): out of the blue; without noticing: <b>رَنّ التَّلَفون عَلى غَفْلة</b>",
+          "<b>قِلِق عَلى</b> (ʔiliʔ ʕala): to worry about; <b>قَلْقان</b> / <b>قَلْقانة</b>: worried"
+        ]},
+        {"t": "h", "text": "It made me forget"},
+        {"t": "p", "html": "<b>نَسّى، بِنَسّي</b> (nassa, binassi) is to make someone forget: <b>الشُّغْل نَسّاني</b>, work made me forget. The person who forgets is the ending; what is forgotten comes after: <b>الْحَكي مَعَك نَسّاني الْمَوْعِد</b>, talking to you made me forget the appointment."},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["نَسّاني", "nassāni", "it made me forget"],
+          ["نَسّاك", "nassāk", "it made you forget (a man)"],
+          ["نَسّاكي", "nassāki", "it made you forget (a woman)"],
+          ["نَسّاه", "nassāh", "it made him forget"],
+          ["نَسّاها", "nassāha", "it made her forget"],
+          ["نَسّانا", "nassāna", "it made us forget"]
+        ]},
+        {"t": "h", "text": "Saying it gently"},
+        {"t": "list", "items": [
+          "<b>مَعْليش</b> (maʕlēsh): never mind",
+          "<b>كُلّْنا بِنِنْسى</b> (kullna bininsa): we all forget",
+          "<b>صارَت مَعي كَمان</b> (ṣārat maʕi kamān): it's happened to me too",
+          "<b>لا تِقْلَق</b> / <b>لا تِقْلَقي</b> (la tiʔlaʔ / la tiʔlaʔi): don't worry (to a man / to a woman)"
+        ]},
+        {"t": "note", "html": "<b>ذِكْرى</b> is wrong for his memory isn't good: <b>ذاكِرْتُه مِش مْنيحة</b>.<br><b>نِسيني</b> is wrong for it made me forget: <b>نَسّاني</b>.<br><b>هُوِّ ضايِع</b> is he's lost, on the way somewhere. For he's confused, say <b>هُوِّ مِتْلَخْبِط</b>."}
+      ],
+      "rules": [
+        "ضايِع: lost; ضاع: it got lost; ضَيَّع: he lost it",
+        "ذاكِرة: the ability to remember; ذِكْرى: a memory of something",
+        "نَسّاني: it made me forget"
+      ],
+      "sets": [
+        {"kind": "choose", "title": "What do you say?", "items": [
+          {"q": "Where did I put my keys?", "options": ["وين حَطّيتي مَفاتيحي؟", "وين حَطّيت مَفاتيحي؟", "وين لَقيت مَفاتيحي؟"], "optionsTr": ["wēn ḥaṭṭēti mafātīḥi?", "wēn ḥaṭṭēt mafātīḥi?", "wēn laʔēt mafātīḥi?"], "answer": 1, "why": "I put: ḥaṭṭēt."},
+          {"q": "Where were the keys?", "x": "لَقينا الْمَفاتيح بِالتَّلّاجة، جَنْب اللَّبَن.", "tr": "laʔēna il-mafātīḥ bit-tallāje, janb il-laban.", "options": ["in the fridge", "in his jacket pocket", "in the kitchen drawer"], "answer": 0, "why": "bit-tallāje = in the fridge."},
+          {"q": "It made me forget.", "options": ["نِسيني.", "نْسيت.", "نَسّاني."], "optionsTr": ["nisīni.", "nsīt.", "nassāni."], "answer": 2, "why": "Made me forget: nassāni."},
+          {"q": "What does she say about her father?", "x": "ذاكِرْتُه مِش زَيّ أَوَّل.", "tr": "zākirto mish zayy awwal.", "options": ["He has no memories of the old days.", "His memory isn't what it used to be.", "His memory is better than before."], "answer": 1, "why": "zākira = memory, the ability."},
+          {"q": "Don't worry, we all forget. (to a woman)", "options": ["لا تِقْلَقي، كُلّْنا بِنِنْسى.", "لا تِقْلَق، كُلّْنا بِنِنْسى.", "لا تِقْلَقي، كُلّْنا نْسينا."], "optionsTr": ["la tiʔlaʔi, kullna bininsa.", "la tiʔlaʔ, kullna bininsa.", "la tiʔlaʔi, kullna nsīna."], "answer": 0, "why": "To a woman: la tiʔlaʔi; we all forget: bininsa."},
+          {"q": "How does she feel?", "x": "أَنا دايْخة شْوَيّ، بِدّي أَقْعُد.", "tr": "ana dāykha shwayy, biddi aʔʕud.", "options": ["very hungry", "a bit cold", "a bit dizzy"], "answer": 2, "why": "dāykha = dizzy."},
+          {"q": "He's confused today.", "options": ["هُوِّ ضايِع الْيوم.", "هُوِّ مِتْلَخْبِط الْيوم.", "هُوِّ نِسْيان الْيوم."], "optionsTr": ["huwwe ḍāyiʕ il-yōm.", "huwwe mitlakhbiṭ il-yōm.", "huwwe nisyān il-yōm."], "answer": 1, "why": "Confused: mitlakhbiṭ."},
+          {"q": "What happened to the wallet?", "x": "الْجِزْدان ضايِع مِن مْبارِح.", "tr": "il-jizdān ḍāyiʕ min mbāriḥ.", "options": ["It has been missing since yesterday.", "He bought it yesterday.", "It was in the fridge yesterday."], "answer": 0, "why": "ḍāyiʕ min mbāriḥ = missing since yesterday."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "دَوَّرْت بِكُلّ الْجْياب، وِالْمُفْتاح ___.", "qTr": "dawwart bi-kull il-jyāb, w-il-muftāḥ ___.", "x": "ضايِع", "tr": "ḍāyiʕ", "en": "I've looked in all the pockets, and the key is missing.", "why": "Missing: ḍāyiʕ (muftāḥ is masculine)."},
+          {"q": "حَطّيت الْمَفاتيح ___.", "qTr": "ḥaṭṭēt il-mafātīḥ ___.", "x": "بِالْجيبة", "tr": "bil-jēbe", "alts": ["بِجيبْتي"], "altsTr": ["bi-jēbti"], "en": "I put the keys in my pocket.", "why": "In the pocket: bil-jēbe."},
+          {"q": "الشُّغْل ___ عيد ميلادْها.", "qTr": "ish-shughl ___ ʕīd mīlādha.", "x": "نَسّاني", "tr": "nassāni", "en": "Work made me forget her birthday.", "why": "Made me forget: nassāni."},
+          {"q": "___ مِش زَيّ أَوَّل.", "qTr": "___ mish zayy awwal.", "x": "ذاكِرْتي", "tr": "zākirti", "en": "My memory isn't what it was.", "why": "My memory: zākirti."},
+          {"q": "لا ___ يا إِمّ طارِق، بِنْلاقيهُم.", "qTr": "la ___ yā Imm Ṭāriʔ, binlāʔīhum.", "x": "تِقْلَقي", "tr": "tiʔlaʔi", "en": "Don't worry, Umm Ṭāriq, we'll find them.", "why": "To a woman: la tiʔlaʔi."},
+          {"q": "كُلّْنا ___، يا عَمّي.", "qTr": "kullna ___, yā ʕammi.", "x": "بِنِنْسى", "tr": "bininsa", "en": "We all forget, uncle.", "why": "We forget: bininsa."},
+          {"q": "رَنّ التَّلَفون عَلى ___، وْصْحيت.", "qTr": "rann it-talafōn ʕala ___, w-ṣḥīt.", "x": "غَفْلة", "tr": "ghafle", "en": "The phone rang out of the blue, and I woke up.", "why": "Out of the blue: ʕala ghafle."},
+          {"q": "أَنا ___ عَلى أَبوي، صارْلُه أُسْبوع تَعْبان.", "qTr": "ana ___ ʕala abūy, ṣārlo usbūʕ taʕbān.", "x": "قَلْقانة", "tr": "ʔalʔāne", "alts": ["قَلْقان"], "altsTr": ["ʔalʔān"], "en": "I'm worried about my father; he's been unwell for a week. (a woman speaking)", "why": "Worried, a woman: ʔalʔāne."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "Where did I put the keys?", "x": "وين حَطّيت الْمَفاتيح؟", "tr": "wēn ḥaṭṭēt il-mafātīḥ?", "why": "I put: ḥaṭṭēt."},
+          {"en": "The wallet is in the drawer.", "x": "الْجِزْدان بِالْجارور.", "tr": "il-jizdān bil-jārūr.", "why": "In the drawer: bil-jārūr."},
+          {"en": "I found them in the fridge!", "x": "لَقيتْهُم بِالتَّلّاجة!", "tr": "laʔēthum bit-tallāje!", "why": "I found them: laʔēthum."},
+          {"en": "Never mind, we all forget.", "x": "مَعْليش، كُلّْنا بِنِنْسى.", "tr": "maʕlēsh, kullna bininsa.", "why": "We all forget: kullna bininsa."},
+          {"en": "Work made me forget the appointment.", "x": "الشُّغْل نَسّاني الْمَوْعِد.", "tr": "ish-shughl nassāni il-mawʕid.", "why": "Made me forget: nassāni."},
+          {"en": "Don't worry. (to a man)", "x": "لا تِقْلَق.", "tr": "la tiʔlaʔ.", "why": "To a man: la tiʔlaʔ."},
+          {"en": "She's a bit muddled today.", "x": "هِيِّ مِتْلَخْبِطة شْوَيّ الْيوم.", "tr": "hiyye mitlakhbiṭa shwayy il-yōm.", "alts": ["هِيِّ الْيوم مِتْلَخْبِطة شْوَيّ."], "altsTr": ["hiyye il-yōm mitlakhbiṭa shwayy."], "why": "For a woman: mitlakhbiṭa."},
+          {"en": "It's happened to me too.", "x": "صارَت مَعي كَمان.", "tr": "ṣārat maʕi kamān.", "alts": ["صار مَعي كَمان."], "altsTr": ["ṣār maʕi kamān."], "why": "ṣārat maʕi = it happened to me."}
+        ]},
+        {"kind": "match", "title": "Match", "items": [
+          {"x": "ذاكِرة", "tr": "zākira", "en": "memory"},
+          {"x": "نِسْيان", "tr": "nisyān", "en": "forgetting"},
+          {"x": "جِزْدان", "tr": "jizdān", "en": "wallet"},
+          {"x": "جارور", "tr": "jārūr", "en": "drawer"},
+          {"x": "تَلّاجة", "tr": "tallāje", "en": "fridge"},
+          {"x": "جيبة", "tr": "jēbe", "en": "pocket"}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {"prompt": "Write three or four sentences: what you always lose, where you usually find it, and the strangest place you ever found something.", "checks": [
+            {"label": "losing or forgetting", "type": "contains", "any": ["بَضَيِّع", "ضَيَّعْت", "بَنْسى", "نْسيت", "ضايِع", "ضايْعة", "ضاع", "ضاعَت"]},
+            {"label": "finding: laʔēt, balāʔi", "type": "contains", "any": ["لَقيت", "لَقيتُه", "لَقيتْها", "لَقيتْهُم", "بَلاقي", "بَلاقيه", "بَلاقيها", "بَلاقيهُم"]},
+            {"label": "three sentences", "type": "minSentences", "n": 3}
+          ], "model": "أَنا دايْما بَضَيِّع مَفاتيحي. بَدَوِّر عَليهُم بِكُلّ مَحَلّ، وْبِالْآخِر بَلاقيهُم بِجيبْتي. مَرّة لَقيت جَوّالي بِالتَّلّاجة! كُنْت تَعْبانة كْتير، وْحَطّيتُه جَنْب الْحَليب عَلى غَفْلة.", "modelTr": "ana dāyman baḍayyiʕ mafātīḥi. badawwir ʕalēhum bi-kull maḥall, w-bil-ʔākhir balāʔīhum bi-jēbti. marra laʔēt jawwāli bit-tallāje! kunt taʕbāne ktīr, w-ḥaṭṭēto janb il-ḥalīb ʕala ghafle."}
+        ]}
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-06-s",
+      "title": "Three things, no more",
+      "band": "B1",
+      "recap": "Emma's residence permit was running out, and after a week of queues and stamps it was renewed, with Khālid's help. Ṭāriq tried to mend tape forty at the studio, and it snapped again. There is one man left in il-balad who mends old cassettes, Abu Ghāzi, and his shop has been shut for months. From Irbid, since Asmāʔ's voice message, not a word.",
+      "cast": [["Asmāʔ", "a nurse at a hospital in Irbid"], ["Ṭāriq", "a sound engineer at a radio station"], ["Emma", "a physiotherapist from Bristol"], ["Jūd", "Ṭāriq's daughter, who keeps the table of the tapes"], ["Abu Ṭāriq", "Ṭāriq's father, who drove bus seven and recorded the tapes"], ["Umm Ṭāriq", "Ṭāriq's mother"], ["Hāla", "Ṭāriq's wife, Jūd's mother"], ["Khālid", "Emma's colleague at the clinic, from Irbid"], ["Secretary", "a secretary at a hospital in Irbid"]],
+      "paras": [
+        [
+          {"x": "يوم السَّبْت بِاللّيل، وِصْلَت رِسالة جْديدة مِن أَسْماء.", "tr": "yōm is-sabt bil-lēl, wiṣlat risāle jdīde min Asmāʔ.", "en": "On Saturday night a new message came from Asmāʔ."},
+          {"x": "سَأَلْتُه. ضِحِك، وْما قال آه، وْما قال لا. قال: خَلّيني أَفَكِّر.", "tr": "saʔalto. ḍiḥik, w-mā ʔāl ā, w-mā ʔāl lā. ʔāl: khallīni afakkir.", "en": "I asked him. He laughed, and didn't say yes, and didn't say no. He said: let me think.", "s": "Asmāʔ"},
+          {"x": "بَسّ قالّي: احْكيلْهُم تَلات شَغْلات، مِش أَكْتَر.", "tr": "bass ʔalli: iḥkīlhum talāt shaghlāt, mish aktar.", "en": "But he told me: tell them three things, no more.", "s": "Asmāʔ"},
+          {"x": "واحَد: عُمْرُه حَوالي خَمْسة وْخَمْسين. تْنين: دُكْتور بِالْمُسْتَشْفى عِنّا. تْلاتة: آه، لِسّا بِحْكي قُصِّة الْكَلْب.", "tr": "wāḥad: ʕumro ḥawāli khamse w-khamsīn. tnēn: duktōr bil-mustashfa ʕinna. tlāte: ā, lissa biḥki ʔuṣṣit il-kalb.", "en": "One: he's about fifty five. Two: he's a doctor at our hospital. Three: yes, he still tells the dog story.", "s": "Asmāʔ"},
+          {"x": "طارِق قَرا الرِّسالة لَإيمّا عَالتَّلَفون مَرّْتين.", "tr": "Ṭāriʔ ʔara ir-risāle la-ʔĒmma ʕat-talafōn marrtēn.", "en": "Ṭāriq read the message to Emma over the phone twice."}
+        ],
+        [
+          {"x": "يوم الْأَحَد الصُّبْح، أَبو طارِق ما لَقى مَفاتيح السَّيّارة.", "tr": "yōm il-ʔaḥad iṣ-ṣubḥ, Abu Ṭāriʔ mā laʔa mafātīḥ is-sayyāra.", "en": "On Sunday morning, Abu Ṭāriq couldn't find the car keys."},
+          {"x": "إيمّا اسْتَنَّت عَالدَّرَج، وِالْكُلّ دَوَّروا: بِالْمَطْبَخ، بِالصّالون، بِالْجَوارير.", "tr": "Ēmma istannat ʕad-daraj, w-il-kull dawwaru: bil-maṭbakh, biṣ-ṣālōn, bil-jawārīr.", "en": "Emma waited on the stairs, and everyone looked: in the kitchen, in the sitting room, in the drawers."},
+          {"x": "بِالْآخِر لَقاهُم بِجيبِة الْجاكيت، اللّي دَوَّر فيها مَرّْتين.", "tr": "bil-ʔākhir laʔāhum bi-jēbit il-jākēt, illi dawwar fīha marrtēn.", "en": "In the end he found them in his jacket pocket, which he had searched twice."},
+          {"x": "شِكِلْهُم الْمَفاتيح بِلْعَبوا مَعي، يا بِنْتي!", "tr": "shikilhum il-mafātīḥ bilʕabu maʕi, yā binti!", "en": "It looks as if the keys are playing games with me, my girl!", "s": "Abu Ṭāriq"},
+          {"x": "إيمّا ضِحْكَت. بَسّ بِالطَّريق، أَبو طارِق ما حَكى وَلا كِلْمة.", "tr": "Ēmma ḍiḥkat. bass biṭ-ṭarīʔ, Abu Ṭāriʔ mā ḥaka wala kilme.", "en": "Emma laughed. But on the way, Abu Ṭāriq didn't say a single word."}
+        ],
+        [
+          {"x": "يوم الْأَحَد بِاللّيل، إيمّا وْطارِق وْجود قَعَدوا بِغُرْفِة جود، وِالْجَدْوَل قُدّامْهُم.", "tr": "yōm il-ʔaḥad bil-lēl, Ēmma w-Ṭāriʔ w-Jūd ʔaʕadu bi-ghurfit Jūd, w-il-jadwal ʔuddāmhum.", "en": "On Sunday evening, Emma, Ṭāriq and Jūd sat in Jūd's room with the table in front of them."},
+          {"x": "الشَّريط مِن سَنِة واحَد وْتِسْعين. إِذا كان عُمْرُه عِشْرين وَقِتْها، هَسّا عُمْرُه خَمْسة وْخَمْسين. لازِم يْكون هُوِّ!", "tr": "ish-sharīṭ min sanit wāḥad w-tisʕīn. iza kān ʕumro ʕishrīn waʔitha, hassa ʕumro khamse w-khamsīn. lāzim ykūn huwwe!", "en": "The tape is from 1991. If he was twenty then, now he's fifty five. It must be him!", "s": "Jūd"},
+          {"x": "بِجوز يْكون غيرُه. إِرْبِد كْبيرة، وْفيها دَكاتْرة كْتير.", "tr": "bijūz ykūn ghēro. Irbid kbīre, w-fīha dakātra ktīr.", "en": "It may be someone else. Irbid is big, and it has a lot of doctors.", "s": "Ṭāriq"},
+          {"x": "بَسّ قَدّيش دُكْتور بِإِرْبِد اسْمُه عِماد، وْعُمْرُه خَمْسة وْخَمْسين، وْبِحْكي قُصِّة كَلْب؟", "tr": "bass ʔaddēsh duktōr bi-ʔIrbid ismo ʕImād, w-ʕumro khamse w-khamsīn, w-biḥki ʔuṣṣit kalb?", "en": "But how many doctors in Irbid are called ʕImād, are fifty five, and tell a story about a dog?", "s": "Emma"},
+          {"x": "وْأَسْماء بِتْشوفُه كُلّ يوم الصُّبْح عَلى باب غُرَف الْعَمَلِيّات. الظّاهِر إِنُّه جَرّاح.", "tr": "w-ʔAsmāʔ bitshūfo kull yōm iṣ-ṣubḥ ʕala bāb ghuraf il-ʕamaliyyāt. iẓ-ẓāhir inno jarrāḥ.", "en": "And Asmāʔ sees him every morning at the door of the operating rooms. Apparently he's a surgeon.", "s": "Emma"},
+          {"x": "مِش لازِم. بِجوز يْكون دُكْتور عادي، وْبِسْتَنّى الْقَهْوة هُناك!", "tr": "mish lāzim. bijūz ykūn duktōr ʕādi, w-bistanna il-ʔahwe honāk!", "en": "Not necessarily. He may be an ordinary doctor who waits there for his coffee!", "s": "Ṭāriq"},
+          {"x": "جود كَتْبَت بِالْجَدْوَل، جَنْب نُمْرة سِتّة وْعِشْرين: «عِماد. خَمْسة وْخَمْسين: أَكيد. جَرّاح: بِجوز.»", "tr": "Jūd katbat bil-jadwal, janb numra sitte w-ʕishrīn: «ʕImād. khamse w-khamsīn: akīd. jarrāḥ: bijūz.»", "en": "Jūd wrote in the table, next to number twenty six: «ʕImād. Fifty five: certain. Surgeon: maybe.»"},
+          {"x": "بَسّ لِسّا ما بِنِعْرِف مِن أَيّ قَرْية أَصْلُه.", "tr": "bass lissa mā biniʕrif min ayy ʔarye aṣlo.", "en": "But we still don't know which village he's from.", "s": "Ṭāriq"},
+          {"x": "أَنا بَعْرِف مين بِتِعْرِف: سِتّ خالِد! بِتِعْرِف كُلّ عيلة بِعِشْرين قَرْية.", "tr": "ana baʕrif mīn bitiʕrif: sitt Khālid! bitiʕrif kull ʕēle bi-ʕishrīn ʔarye.", "en": "I know who'd know: Khālid's grandmother! She knows every family in twenty villages.", "s": "Emma"}
+        ],
+        [
+          {"x": "يوم التَّلاتا، خالِد وَصَّل إيمّا عَالْبيت بَعْد الشُّغْل، وْرَنّ عَلى سِتُّه مِن السَّيّارة.", "tr": "yōm it-talāta, Khālid waṣṣal Ēmma ʕal-bēt baʕd ish-shughl, w-rann ʕala sitto min is-sayyāra.", "en": "On Tuesday, Khālid drove Emma home after work and rang his grandmother from the car."},
+          {"x": "السِّتّ ما سَأْلَت عَن اسْم الْعيلة وَلا عَن الْعُمْر. أَوَّل ما سِمْعَت «الْكَلْب»، ضِحْكَت.", "tr": "is-sitt mā saʔlat ʕan ism il-ʕēle wala ʕan il-ʕumr. awwal ma simʕat «il-kalb», ḍiḥkat.", "en": "The old lady didn't ask about the family name or the age. As soon as she heard «the dog», she laughed."},
+          {"x": "بِتِعْرِف الْعيلة مِن زَمان، وْعِنْدْهُم ابْن جَرّاح بِإِرْبِد.", "tr": "bitiʕrif il-ʕēle min zamān, w-ʕindhum ibn jarrāḥ bi-ʔIrbid.", "en": "She has known the family for ages, and they have a son who is a surgeon in Irbid."},
+          {"x": "وْيوم الْأَرْبِعا، السّاعة سِتّة الصُّبْح، رَنَّت عَلى خالِد مَرّة تانْية، وْمَعْها أَخْبار جْديدة.", "tr": "w-yōm il-ʔarbiʕa, is-sāʕa sitte iṣ-ṣubḥ, rannat ʕala Khālid marra tānye, w-maʕha akhbār jdīde.", "en": "And on Wednesday, at six in the morning, she rang Khālid again, with new news."}
+        ],
+        [
+          {"x": "بِنَفْس الصُّبْح، أَبو طارِق كان رايِح مَع إِمّ طارِق وْإيمّا عَالسّوق، زَيّ كُلّ أُسْبوع.", "tr": "bi-nafs iṣ-ṣubḥ, Abu Ṭāriʔ kān rāyiḥ maʕ Imm Ṭāriʔ w-ʔĒmma ʕas-sūʔ, zayy kull usbūʕ.", "en": "That same morning, Abu Ṭāriq was going to the market with Umm Ṭāriq and Emma, as every week."},
+          {"x": "وِالْمَفاتيح ضاعَت مَرّة تانْية.", "tr": "w-il-mafātīḥ ḍāʕat marra tānye.", "en": "And the keys got lost again."},
+          {"x": "جود كانَت نازْلة عَالْمَدْرَسة، وْفَتْحَت التَّلّاجة عَشان تاخُد لَبَن.", "tr": "Jūd kānat nāzle ʕal-madrase, w-fatḥat it-tallāje ʕashān tākhud laban.", "en": "Jūd was on her way down to school, and she opened the fridge to take a laban."},
+          {"x": "سِتّي! الْمَفاتيح بِالتَّلّاجة، جَنْب اللَّبَن!", "tr": "sitti! il-mafātīḥ bit-tallāje, janb il-laban!", "en": "Grandma! The keys are in the fridge, next to the laban!", "s": "Jūd"},
+          {"x": "وْضِحْكَت، ضِحْكَت كْتير. بَعْدين شافَت وِجْه سِتّْها، وْسِكْتَت.", "tr": "w-ḍiḥkat, ḍiḥkat ktīr. baʕdēn shāfat wijh sittha, w-siktat.", "en": "And she laughed, laughed a lot. Then she saw her grandmother's face, and fell silent."},
+          {"x": "أَبو طارِق أَخَد الْمَفاتيح، وْقال بِصوت واطي: «يِسْلَموا يا جود.» وْنِزِل عَالسَّيّارة.", "tr": "Abu Ṭāriʔ akhad il-mafātīḥ, w-ʔāl bi-ṣōt wāṭi: «yislamu yā Jūd.» w-nizil ʕas-sayyāra.", "en": "Abu Ṭāriq took the keys and said quietly: «Thank you, Jūd.» And he went down to the car."}
+        ],
+        [
+          {"x": "بِالْمَطْبَخ، إِمّ طارِق وْهالة حَكوا بِصوت واطي.", "tr": "bil-maṭbakh, Imm Ṭāriʔ w-Hāla ḥaku bi-ṣōt wāṭi.", "en": "In the kitchen, Umm Ṭāriq and Hāla talked in low voices."},
+          {"x": "بِجوز يْكون تَعْبان، يا هالة. ما بِنام مْنيح هالْأَيّام.", "tr": "bijūz ykūn taʕbān, yā Hāla. mā binām mnīḥ hal-ʔayyām.", "en": "He may be tired, Hāla. He isn't sleeping well these days.", "s": "Umm Ṭāriq"},
+          {"x": "يا خالْتي، مَرّْتين بِأُسْبوع! لازِم يْروح عَالدُّكْتور.", "tr": "yā khālti, marrtēn bi-ʔusbūʕ! lāzim yrūḥ ʕad-duktōr.", "en": "Auntie, twice in a week! He has to go to the doctor.", "s": "Hāla"},
+          {"x": "دُكْتور؟ عَشان مَفاتيح؟ كُلّْنا بِنِنْسى!", "tr": "duktōr? ʕashān mafātīḥ? kullna bininsa!", "en": "A doctor? Over some keys? We all forget!", "s": "Umm Ṭāriq"},
+          {"x": "بِالتَّلّاجة، يا خالْتي. مِش بِالْجيبة.", "tr": "bit-tallāje, yā khālti. mish bil-jēbe.", "en": "In the fridge, auntie. Not in a pocket.", "s": "Hāla"},
+          {"x": "إِمّ طارِق ما رَدَّت. فَتْحَت الْمَيّ، وْغَسْلَت فِنْجان نْضيف.", "tr": "Imm Ṭāriʔ mā raddat. fatḥat il-mayy, w-ghaslat finjān nḍīf.", "en": "Umm Ṭāriq didn't answer. She turned on the tap and washed a clean cup."}
+        ],
+        [
+          {"x": "يوم الْخَميس الصُّبْح، طارِق كان لَحالُه بِالْمَحَطّة لَمّا رَنّ التَّلَفون.", "tr": "yōm il-khamīs iṣ-ṣubḥ, Ṭāriʔ kān la-ḥālo bil-maḥaṭṭa lamma rann it-talafōn.", "en": "On Thursday morning, Ṭāriq was alone at the station when the phone rang."},
+          {"x": "صَباح الْخير. أَنا مِن مَكْتَب الدُّكْتور عِماد، بِمُسْتَشْفى بِإِرْبِد.", "tr": "ṣabāḥ il-khēr. ana min maktab id-duktōr ʕImād, bi-mustashfa bi-ʔIrbid.", "en": "Good morning. I'm calling from Dr ʕImād's office, at a hospital in Irbid.", "s": "Secretary"},
+          {"x": "الدُّكْتور عِماد بِدُّه يِحْكي مَعْكُم.", "tr": "id-duktōr ʕImād biddo yiḥki maʕkum.", "en": "Dr ʕImād would like to talk to you.", "s": "Secretary"},
+          {"x": "طارِق قام عَن الْكُرْسي، وِالْقَلَم وِقِع مِن إيدُه.", "tr": "Ṭāriʔ ʔām ʕan il-kursi, w-il-ʔalam wiʔiʕ min īdo.", "en": "Ṭāriq got up from his chair, and the pen fell from his hand."}
+        ]
+      ],
+      "gloss": [
+        {"x": "خَلّيني أَفَكِّر", "tr": "khallīni afakkir", "en": "let me think"},
+        {"x": "تَلات شَغْلات", "tr": "talāt shaghlāt", "en": "three things"},
+        {"x": "عِنّا", "tr": "ʕinna", "en": "at our place, here at ours"},
+        {"x": "دَوَّر فيها", "tr": "dawwar fīha", "en": "he searched it"},
+        {"x": "بِلْعَبوا مَعي", "tr": "bilʕabu maʕi", "en": "are playing games with me"},
+        {"x": "وَقِتْها", "tr": "waʔitha", "en": "then, at that time"},
+        {"x": "غيرُه", "tr": "ghēro", "en": "someone else"},
+        {"x": "دَكاتْرة", "tr": "dakātra", "en": "doctors (duktōr)"},
+        {"x": "غُرَف الْعَمَلِيّات", "tr": "ghuraf il-ʕamaliyyāt", "en": "the operating rooms"},
+        {"x": "سِتّ خالِد", "tr": "sitt Khālid", "en": "Khālid's grandmother"},
+        {"x": "سِتُّه", "tr": "sitto", "en": "his grandmother"},
+        {"x": "السِّتّ", "tr": "is-sitt", "en": "the old lady"},
+        {"x": "نازْلة عَالْمَدْرَسة", "tr": "nāzle ʕal-madrase", "en": "on her way down to school"},
+        {"x": "سِكْتَت", "tr": "siktat", "en": "she fell silent"},
+        {"x": "يا خالْتي", "tr": "yā khālti", "en": "auntie (here: to her mother in law)"},
+        {"x": "فَتْحَت الْمَيّ", "tr": "fatḥat il-mayy", "en": "she turned on the tap"},
+        {"x": "لَحالُه", "tr": "la-ḥālo", "en": "on his own"},
+        {"x": "قام عَن الْكُرْسي", "tr": "ʔām ʕan il-kursi", "en": "he got up from the chair"}
+      ],
+      "questions": [
+        {"q": "What did ʕImād say when Asmāʔ asked him?", "options": ["Yes, straight away.", "Let me think.", "No, never."], "answer": 1},
+        {"q": "How old is the doctor Asmāʔ knows?", "options": ["about thirty", "exactly fifty", "about fifty five"], "answer": 2},
+        {"q": "Where were Abu Ṭāriq's keys on Sunday?", "options": ["in his jacket pocket", "in the car", "in the fridge"], "answer": 0},
+        {"q": "Why does Ṭāriq say it may be someone else?", "options": ["Asmāʔ gave the wrong age.", "Irbid is big and has a lot of doctors.", "The tape is from another year."], "answer": 1},
+        {"q": "Why does Emma think he is a surgeon?", "options": ["Khālid's grandmother told her on Sunday.", "He told the dog story on the radio.", "Asmāʔ sees him every morning at the door of the operating rooms."], "answer": 2},
+        {"q": "Who does Emma think can help?", "options": ["Khālid's grandmother", "Manār", "Abu Ṭāriq"], "answer": 0},
+        {"q": "Why did Jūd stop laughing?", "options": ["She was late for school.", "She saw her grandmother's face.", "Her grandfather was cross with her."], "answer": 1},
+        {"q": "What do Umm Ṭāriq and Hāla disagree about?", "options": ["who should drive to the market", "whether to tell Jūd", "whether Abu Ṭāriq should see a doctor"], "answer": 2},
+        {"q": "Who rang the station on Thursday morning?", "options": ["a secretary from Dr ʕImād's office", "Asmāʔ", "Khālid's grandmother"], "answer": 0}
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-06-t1",
+      "title": "A chat at midnight: Emma and Ṭāriq",
+      "band": "B1",
+      "paras": [
+        [
+          {"x": "صاحْية؟", "tr": "ṣāḥye?", "en": "Are you awake?", "s": "Ṭāriq"},
+          {"x": "آه. بَفَكِّر بِعِماد. وْإِنْتَ؟", "tr": "ā. bafakkir bi-ʕImād. w-ʔinta?", "en": "Yes. I'm thinking about ʕImād. And you?", "s": "Emma"},
+          {"x": "أَنا كَمان. خَلّينا نْشوف التّْلات شَغْلات مَرّة كَمان.", "tr": "ana kamān. khallīna nshūf it-tlāt shaghlāt marra kamān.", "en": "Me too. Let's go over the three things once more.", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "أَوَّل إِشي، الْعُمْر. إِذا كان طالِب سَنِة واحَد وْتِسْعين، هَسّا عُمْرُه حَوالي خَمْسة وْخَمْسين. مَنْطِقي.", "tr": "awwal ishi, il-ʕumr. iza kān ṭālib sanit wāḥad w-tisʕīn, hassa ʕumro ḥawāli khamse w-khamsīn. manṭiʔi.", "en": "First, the age. If he was a student in 1991, he's about fifty five now. That's logical.", "s": "Emma"},
+          {"x": "تاني إِشي، دُكْتور. وْأَسْماء بِتْشوفُه عَلى باب الْعَمَلِيّات. الظّاهِر إِنُّه جَرّاح، حَتّى لَو ما قالَت.", "tr": "tāni ishi, duktōr. w-ʔAsmāʔ bitshūfo ʕala bāb il-ʕamaliyyāt. iẓ-ẓāhir inno jarrāḥ, ḥatta law mā ʔālat.", "en": "Second, a doctor. And Asmāʔ sees him at the door of the operating rooms. Apparently he's a surgeon, even if she didn't say so.", "s": "Emma"},
+          {"x": "وْتالِت إِشي، الْكَلْب. هادا أَحْلى دَليل! مِش مَعْقول يْكون في دُكْتورين بِإِرْبِد بِحْكوا نَفْس الْقُصّة.", "tr": "w-tālit ishi, il-kalb. hāda aḥla dalīl! mish maʕʔūl ykūn fī duktōrēn bi-ʔIrbid biḥku nafs il-ʔuṣṣa.", "en": "And third, the dog. That's the best clue! There can't be two doctors in Irbid who tell the same story.", "s": "Ṭāriq"},
+          {"x": "وْلاحِظ: أَسْماء قالَت «لِسّا بِحْكيها». يَعْني الْقُصّة مَعْروفة بِالْمُسْتَشْفى، وْكُلّ الْمُمَرِّضات سِمْعوها.", "tr": "w-lāḥiẓ: Asmāʔ ʔālat «lissa biḥkīha». yaʕni il-ʔuṣṣa maʕrūfe bil-mustashfa, w-kull il-mumarriḍāt simʕūha.", "en": "And notice: Asmāʔ said «he still tells it». So the story is known at the hospital, and all the nurses have heard it.", "s": "Emma"}
+        ],
+        [
+          {"x": "طَيِّب، خَلّيني أَفْرِض إِنُّه مِش هُوِّ. شو بِنِخْسَر؟", "tr": "ṭayyib, khallīni afriḍ inno mish huwwe. shū binikhsar?", "en": "OK, let me suppose it isn't him. What do we lose?", "s": "Emma"},
+          {"x": "مَنار! إِذا جِبْنا عِماد الْغَلَط عَالْهَوا، مَنار ما رَح تْسامِحْني أَبَدا.", "tr": "Manār! iza jibna ʕImād il-ghalaṭ ʕal-hawa, Manār mā raḥ tsāmiḥni abadan.", "en": "Manār! If we put the wrong ʕImād on air, Manār will never forgive me.", "s": "Ṭāriq"},
+          {"x": "وْإِنْتي بِتِعْرِفي مَنار: لَمّا بِتِزْعَل، بِتْضَلّ زَعْلانة أُسْبوع كامِل!", "tr": "w-ʔinti bitiʕrifi Manār: lamma bitizʕal, bitḍall zaʕlāne usbūʕ kāmil!", "en": "And you know Manār: when she's cross, she stays cross for a whole week!", "s": "Ṭāriq"},
+          {"x": "بَسّ أَنا مِتْأَكّْدة، يا طارِق. أَسْماء عِرْفَت الْقُصّة قَبْل ما تِسْمَع اسْمُه.", "tr": "bass ana mitʔakkde, yā Ṭāriʔ. Asmāʔ ʕirfat il-ʔuṣṣa ʔabl ma tismaʕ ismo.", "en": "But I'm sure, Ṭāriq. Asmāʔ knew the story before she heard his name.", "s": "Emma"}
+        ],
+        [
+          {"x": "شو نِسْأَلْها هَسّا؟ مِن أَيّ قَرْية أَصْلُه؟", "tr": "shū nisʔalha hassa? min ayy ʔarye aṣlo?", "en": "What do we ask her now? Which village he's from?", "s": "Emma"},
+          {"x": "لا، ما بِجوز. قال تَلات شَغْلات، مِش أَرْبَعة. خَلّيه يْفَكِّر.", "tr": "lā, mā bijūz. ʔāl talāt shaghlāt, mish arbaʕa. khallīh yfakkir.", "en": "No, that's not right. He said three things, not four. Let him think.", "s": "Ṭāriq"},
+          {"x": "مَعَك حَقّ. بُكْرة بَحْكي مَع خالِد عَن سِتُّه.", "tr": "maʕak ḥaʔʔ. bukra baḥki maʕ Khālid ʕan sitto.", "en": "You're right. Tomorrow I'll talk to Khālid about his grandmother.", "s": "Emma"},
+          {"x": "خالِد دايْما بِقول إِنّْها بِتِعْرِف كُلّ عيلة بِالشَّمال، وْمين اتْجَوَّز مين، وْمين ابْن مين.", "tr": "Khālid dāyman biʔūl innha bitiʕrif kull ʕēle bish-shamāl, w-mīn itjawwaz mīn, w-mīn ibn mīn.", "en": "Khālid always says she knows every family in the north, and who married whom, and whose son is whose.", "s": "Emma"},
+          {"x": "فِكْرة مْنيحة. بَسّ لا تْقولي لَحَدا تاني، خَلّيها سِرِّيّة لَهَسّا.", "tr": "fikra mnīḥa. bass la tʔūli la-ḥada tāni, khallīha sirriyye la-hassa.", "en": "Good idea. But don't tell anyone else; keep it secret for now.", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "وْأَبوي؟ بِنِحْكيلُه؟", "tr": "w-ʔabūy? biniḥkīlo?", "en": "And my father? Do we tell him?", "s": "Ṭāriq"},
+          {"x": "مِش هَسّا. لَمّا نْكون مِتْأَكّْدين. هالْأُسْبوع شِكْلُه تَعْبان شْوَيّ.", "tr": "mish hassa. lamma nkūn mitʔakkdīn. hal-ʔusbūʕ shiklo taʕbān shwayy.", "en": "Not now. When we're sure. This week he looks a bit tired.", "s": "Emma"},
+          {"x": "آه. الْيوم الصُّبْح ضاعَت الْمَفاتيح. لَقاها بِجيبْتُه.", "tr": "ā. il-yōm iṣ-ṣubḥ ḍāʕat il-mafātīḥ. laʔāha bi-jēbto.", "en": "Yes. This morning the keys went missing. He found them in his pocket.", "s": "Ṭāriq"},
+          {"x": "آه، كُنْت مَعُه بِالسَّيّارة، وْما حَكى وَلا كِلْمة. بَسّ كُلّْنا بِنِنْسى، يا طارِق. صارَت مَعي مِية مَرّة.", "tr": "ā, kunt maʕo bis-sayyāra, w-mā ḥaka wala kilme. bass kullna bininsa, yā Ṭāriʔ. ṣārat maʕi mīt marra.", "en": "Yes, I was with him in the car, and he didn't say a word. But we all forget, Ṭāriq. It's happened to me a hundred times.", "s": "Emma"}
+        ],
+        [
+          {"x": "مَعْليش. وْإِنْتي؟ شو رَأْيِك بِالْآخِر: هُوِّ وِلّا مِش هُوِّ؟", "tr": "maʕlēsh. w-ʔinti? shū raʔyik bil-ʔākhir: huwwe willa mish huwwe?", "en": "Never mind. And you? What do you think, in the end: is it him or not?", "s": "Ṭāriq"}
+        ]
+      ],
+      "gloss": [
+        {"x": "صاحْية؟", "tr": "ṣāḥye?", "en": "are you awake? (to a woman)"},
+        {"x": "الْعُمْر", "tr": "il-ʕumr", "en": "the age"},
+        {"x": "دُكْتورين", "tr": "duktōrēn", "en": "two doctors"},
+        {"x": "شو بِنِخْسَر؟", "tr": "shū binikhsar?", "en": "what do we lose?"},
+        {"x": "عِماد الْغَلَط", "tr": "ʕImād il-ghalaṭ", "en": "the wrong ʕImād"},
+        {"x": "ما رَح تْسامِحْني", "tr": "mā raḥ tsāmiḥni", "en": "she won't forgive me"},
+        {"x": "خَلّيه يْفَكِّر", "tr": "khallīh yfakkir", "en": "let him think"},
+        {"x": "بِنِحْكيلُه؟", "tr": "biniḥkīlo?", "en": "do we tell him?"},
+        {"x": "مِية مَرّة", "tr": "mīt marra", "en": "a hundred times"}
+      ],
+      "questions": [
+        {"q": "Why are they still awake?", "options": ["They are thinking about ʕImād.", "They are waiting for Asmāʔ to ring.", "They are working at the studio."], "answer": 0},
+        {"q": "Which clue does Ṭāriq like best?", "options": ["the age", "the dog story", "the hospital"], "answer": 1},
+        {"q": "What does Emma suppose, to test their idea?", "options": ["that Asmāʔ is ʕImād's sister", "that ʕImād will ring tomorrow", "that the doctor isn't ʕImād"], "answer": 2},
+        {"q": "What does Ṭāriq fear if they bring the wrong man?", "options": ["Manār will never forgive him.", "The listeners will stop ringing.", "Asmāʔ will be cross."], "answer": 0},
+        {"q": "Why does Emma feel sure?", "options": ["Asmāʔ sent a photo of him.", "Asmāʔ knew the story before she heard his name.", "Khālid's grandmother has already said so."], "answer": 1},
+        {"q": "Why won't Ṭāriq ask Asmāʔ about the village?", "options": ["He doesn't have her number.", "Asmāʔ doesn't know the village.", "ʕImād allowed only three things."], "answer": 2},
+        {"q": "Why don't they tell Abu Ṭāriq yet?", "options": ["They want to be sure first, and he seems tired.", "He doesn't like the programme any more.", "Umm Ṭāriq asked them not to."], "answer": 0}
+      ]
+    },
+    {
+      "id": "b1-06-t2",
+      "title": "A voice note from Khālid, Wednesday at half past six",
+      "band": "B1",
+      "paras": [
+        [
+          {"x": "صَباح الْخير يا إيمّا، سوري عَالصُّبْح بَكّير.", "tr": "ṣabāḥ il-khēr yā Ēmma, sōri ʕaṣ-ṣubḥ bakkīr.", "en": "Good morning, Emma, sorry it's so early.", "s": "Khālid"},
+          {"x": "سِتّي رَنَّت عَلَيّ السّاعة سِتّة، قَبْل حَتّى ما تِشْرَب قَهْوِتْها. ما نامَت طول اللّيل، كانَت تْفَكِّر بِالْعيلة.", "tr": "sitti rannat ʕalayy is-sāʕa sitte, ʔabl ḥatta ma tishrab ʔahwitha. mā nāmat ṭūl il-lēl, kānat tfakkir bil-ʕēle.", "en": "My grandmother rang me at six, before she'd even had her coffee. She didn't sleep all night; she was thinking about the family.", "s": "Khālid"},
+          {"x": "لَمّا شُفْت اسْمْها عَالتَّلَفون السّاعة سِتّة، قْلِقْت. ظَنّيت إِنُّه صار إِشي!", "tr": "lamma shuft ismha ʕat-talafōn is-sāʕa sitte, ʔliʔt. ẓannēt inno ṣār ishi!", "en": "When I saw her name on the phone at six, I got worried. I thought something had happened!", "s": "Khālid"},
+          {"x": "وِالصُّبْح بَكّير سَأْلَت مَرْت الْمُخْتار، بِنْت عَمّْها. هادي بِتِعْرِف أَكْتَر مِن الْمُخْتار حالُه!", "tr": "w-iṣ-ṣubḥ bakkīr saʔlat mart il-mukhtār, bint ʕammha. hādi bitiʕrif aktar min il-mukhtār ḥālo!", "en": "And early this morning she asked the mukhtar's wife, her cousin. That woman knows more than the mukhtar himself!", "s": "Khālid"}
+        ],
+        [
+          {"x": "اسْمَعي شو قالَتِلّي. أَصْل الْعيلة مِن قَرْية زْغيرة جَنْب بَلْدِة سِتّي.", "tr": "ismaʕi shū ʔālatilli. aṣl il-ʕēle min ʔarye zghīre janb baldit sitti.", "en": "Listen to what she told me. The family is originally from a small village next to my grandmother's town.", "s": "Khālid"},
+          {"x": "كانوا ساكْنين بِالْبيت اللّي جَنْب الْمَدْرَسة الْقَديمة. أَبوه كان فَلّاح، وْعِنْدُه زَتون.", "tr": "kānu sāknīn bil-bēt illi janb il-madrase il-ʔadīme. abū kān fallāḥ, w-ʕindo zatūn.", "en": "They lived in the house next to the old school. His father was a farmer, and had olive trees.", "s": "Khālid"},
+          {"x": "هُوِّ الِابْن الْكْبير، وْعِنْدُه تَلات خَوات. وْإِمُّه كان بِدّْها إِيّاه يْصير دُكْتور مِن لَمّا كان زْغير.", "tr": "huwwe il-ibn il-kbīr, w-ʕindo talāt khawāt. w-ʔimmo kān biddha iyyāh yṣīr duktōr min lamma kān zghīr.", "en": "He's the eldest son, and he has three sisters. And his mother wanted him to be a doctor from when he was small.", "s": "Khālid"}
+        ],
+        [
+          {"x": "راح عَلى عَمّان يِدْرُس طِبّ، وْسَكَن عِنْد خالُه بِصْويلِح. صْويلِح، يا إيمّا! زَيّ الشَّريط.", "tr": "rāḥ ʕala ʕammān yidrus ṭibb, w-sakan ʕind khālo bi-Ṣwēliḥ. Ṣwēliḥ, yā Ēmma! zayy ish-sharīṭ.", "en": "He went to Amman to study medicine, and lived with his uncle in Ṣweileh. Ṣweileh, Emma! Like the tape.", "s": "Khālid"},
+          {"x": "يَعْني لازِم يْكون هُوِّ الطّالِب اللّي سَجَّلُه أَبو طارِق بِالْباص.", "tr": "yaʕni lāzim ykūn huwwe iṭ-ṭālib illi sajjalo Abu Ṭāriʔ bil-bāṣ.", "en": "So he must be the student Abu Ṭāriq recorded on the bus.", "s": "Khālid"},
+          {"x": "بَعْدين تْخَصَّص، وْرِجِع عَلى إِرْبِد. وْلِسّا كُلّ عيد بيجي عَالْقَرْية، وْبِزور قَبْر إِمُّه.", "tr": "baʕdēn tkhaṣṣaṣ, w-rijiʕ ʕala Irbid. w-lissa kull ʕīd bīji ʕal-ʔarye, w-bizūr ʔabr immo.", "en": "Then he specialised, and came back to Irbid. And he still comes to the village every feast, and visits his mother's grave.", "s": "Khālid"},
+          {"x": "شو اخْتِصاصُه؟ سِتّي ما بِتِعْرِف، بَسّ بِتْقول: جَرّاح كْبير. وْإِمُّه ماتَت مِن عِشْرين سَنة، وْهُوِّ لِسّا ما نِسيها.", "tr": "shū ikhtiṣāṣo? sitti mā bitiʕrif, bass bitʔūl: jarrāḥ kbīr. w-ʔimmo mātat min ʕishrīn sane, w-huwwe lissa mā nisīha.", "en": "His speciality? My grandmother doesn't know; she just says: a big surgeon. And his mother died twenty years ago, and he still hasn't forgotten her.", "s": "Khālid"},
+          {"x": "عَشيرْتُه كْبيرة، وْنُصّ الْقَرْية قَرايْبُه. بَسّ هُوِّ، قالَت مَرْت الْمُخْتار، أَطْيَب واحَد فيهُم.", "tr": "ʕashīrto kbīre, w-nuṣṣ il-ʔarye ʔarāybo. bass huwwe, ʔālat mart il-mukhtār, aṭyab wāḥad fīhum.", "en": "His clan is big, and half the village are his relatives. But he, said the mukhtar's wife, is the kindest of them all.", "s": "Khālid"}
+        ],
+        [
+          {"x": "اسْمُه الْكامِل؟ ما قالَتُه. قالَت: «عيب. هادا اسْمُه، خَلّيه يِحْكيه هُوِّ.»", "tr": "ismo il-kāmil? mā ʔālato. ʔālat: «ʕēb. hāda ismo, khallīh yiḥkīh huwwe.»", "en": "His full name? She didn't say it. She said: «That's not done. It's his name; let him say it himself.»", "s": "Khālid"},
+          {"x": "بَسّ أَنا بَعْرِف سِتّي: إِذا قالَت هُوِّ، يَعْني هُوِّ. عُمْرْها ما غِلْطَت بِعيلة.", "tr": "bass ana baʕrif sitti: iza ʔālat huwwe, yaʕni huwwe. ʕumrha mā ghilṭat bi-ʕēle.", "en": "But I know my grandmother: if she says it's him, it's him. She's never once been wrong about a family.", "s": "Khālid"},
+          {"x": "مَرّة عِرْفَت زَلَمة مِن صوتُه بَسّ، عَالتَّلَفون، وْقالَتِلُّه: إِنْتَ ابْن فْلان!", "tr": "marra ʕirfat zalame min ṣōto bass, ʕat-talafōn, w-ʔālatillo: inta ibn flān!", "en": "Once she knew a man just from his voice, on the phone, and told him: you're so and so's son!", "s": "Khālid"},
+          {"x": "آه، وْشَغْلة أَخيرة: بِدّْها تِعْزِمِك عَلى مَنْسَف. بِتْقول: «الْبِنْت اللّي بِتْدَوِّر عَلى ناس الشَّريط، لازِم تِتْغَدّى عِنْدي!» أَنا حَكيت. يَلّا، بَشوفِك بِالْعِيادة.", "tr": "ā, w-shaghle akhīre: biddha tiʕzimik ʕala mansaf. bitʔūl: «il-bint illi bitdawwir ʕala nās ish-sharīṭ, lāzim titghadda ʕindi!» ana ḥakēt. yalla, bashūfik bil-ʕiyāde.", "en": "Oh, and one last thing: she wants to invite you to a mansaf. She says: «The girl who's looking for the people on the tape must have lunch at mine!» I've told you. Right, see you at the clinic.", "s": "Khālid"}
+        ]
+      ],
+      "gloss": [
+        {"x": "سوري", "tr": "sōri", "en": "sorry"},
+        {"x": "قَهْوِتْها", "tr": "ʔahwitha", "en": "her coffee"},
+        {"x": "طول اللّيل", "tr": "ṭūl il-lēl", "en": "all night"},
+        {"x": "مَرْت الْمُخْتار", "tr": "mart il-mukhtār", "en": "the mukhtar's wife"},
+        {"x": "بِنْت عَمّْها", "tr": "bint ʕammha", "en": "her cousin (her father's brother's daughter)"},
+        {"x": "حالُه", "tr": "ḥālo", "en": "himself"},
+        {"x": "فَلّاح", "tr": "fallāḥ", "en": "a farmer"},
+        {"x": "بِدّْها إِيّاه يْصير", "tr": "biddha iyyāh yṣīr", "en": "she wanted him to become"},
+        {"x": "قَبْر إِمُّه", "tr": "ʔabr immo", "en": "his mother's grave"},
+        {"x": "قَرايْبُه", "tr": "ʔarāybo", "en": "his relatives"},
+        {"x": "أَطْيَب واحَد", "tr": "aṭyab wāḥad", "en": "the kindest one"},
+        {"x": "ابْن فْلان", "tr": "ibn flān", "en": "so and so's son"},
+        {"x": "مَنْسَف", "tr": "mansaf", "en": "mansaf (lamb and rice with dried yoghurt sauce)"}
+      ],
+      "questions": [
+        {"q": "When did Khālid's grandmother ring him?", "options": ["late at night", "at six in the morning", "after her coffee"], "answer": 1},
+        {"q": "Who did she ask about the family?", "options": ["the mukhtar's wife, her cousin", "ʕImād's sisters", "Asmāʔ's mother"], "answer": 0},
+        {"q": "Where did the family live?", "options": ["in Ṣweileh, near the bus stop", "in the middle of Irbid", "next to the old school in the village"], "answer": 2},
+        {"q": "Where did he live while he studied in Amman?", "options": ["with his uncle in Ṣweileh", "at the university", "with his sisters"], "answer": 0},
+        {"q": "Why is Ṣweileh important to Khālid?", "options": ["Khālid's grandmother lives there now.", "It's where the tape was recorded.", "ʕImād works there now."], "answer": 1},
+        {"q": "Why won't the grandmother say his full name?", "options": ["She has forgotten it.", "The mukhtar's wife told her not to.", "She thinks he should say it himself."], "answer": 2},
+        {"q": "What does the grandmother want to do for Emma?", "options": ["teach her to cook", "invite her to a mansaf", "take her to the village school"], "answer": 1}
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-06-h1",
+      "title": "Khālid rings his grandmother",
+      "band": "B1",
+      "kind": "conversation",
+      "speakersNote": "Tuesday evening, in Khālid's car: he rings his grandmother on speaker, and Emma listens and asks two questions",
+      "paras": [
+        [
+          {"x": "أَلو، يا سِتّي! كيفِك؟ أَنا بِالسَّيّارة، وْإيمّا مَعي.", "tr": "alo, yā sitti! kīfik? ana bis-sayyāra, w-ʔĒmma maʕi.", "en": "Hello, Grandma! How are you? I'm in the car, and Emma's with me.", "s": "Khālid"},
+          {"x": "أَهْلين يا حَبيبي! أَكَلْتوا؟", "tr": "ahlēn yā ḥabībi! akaltu?", "en": "Hello, my dear! Have you eaten?", "s": "Khālid's grandmother"},
+          {"s": "Khālid's grandmother", "dial": "irbid", "x": "وْچيفْها إيمّا؟", "tr": "w-čīfha Ēmma?", "en": "And how's Emma?", "amm": {"x": "وْكيفْها إيمّا؟", "tr": "w-kīfha Ēmma?"}},
+          {"x": "مْنيحة، يا خالْتو، الْحَمْدِ لِلَّه.", "tr": "mnīḥa, yā khālto, il-ḥamdi lilla.", "en": "I'm well, auntie, thank God.", "s": "Emma"}
+        ],
+        [
+          {"x": "سِتّي، بِدّي أَسْأَلِك عَن وَلَد كان طالِب بِعَمّان سَنِة واحَد وْتِسْعين. اسْمُه عِماد.", "tr": "sitti, biddi asʔalik ʕan walad kān ṭālib bi-ʕammān sanit wāḥad w-tisʕīn. ismo ʕImād.", "en": "Grandma, I want to ask you about a boy who was a student in Amman in 1991. His name's ʕImād.", "s": "Khālid"},
+          {"x": "عِماد؟ في مِية عِماد عِنّا يا وَلَد!", "tr": "ʕImād? fī mīt ʕImād ʕinna yā walad!", "en": "ʕImād? There are a hundred ʕImāds round here, boy!", "s": "Khālid's grandmother"},
+          {"x": "هادا كان عِنْدُه امْتِحان، وْكَلْب الْجيران مَسَك بَنْطَلونُه.", "tr": "hāda kān ʕindo imtiḥān, w-kalb il-jīrān masak banṭalōno.", "en": "This one had an exam, and the neighbours' dog grabbed his trousers.", "s": "Khālid"}
+        ],
+        [
+          {"x": "هِيه! الْكَلْب! هَلْقيت عْرِفْتُه.", "tr": "hī! il-kalb! halgēt ʕrifto.", "en": "Oh! The dog! Now I know who he is.", "s": "Khālid's grandmother"},
+          {"x": "إِمُّه، اللَّه يِرْحَمْها، كانَت الْمْعَلّْمة بِمَدْرَسِة الْبَنات. عَلَّمَت إِمَّك، يا خالِد!", "tr": "immo, alla yirḥamha, kānat il-mʕallme bi-madrasit il-banāt. ʕallamat immak, yā Khālid!", "en": "His mother, God rest her, was the teacher at the girls' school. She taught your mother, Khālid!", "s": "Khālid's grandmother"},
+          {"x": "وْبِالصّيف، رِجِع الْوَلَد مِن عَمّان.", "tr": "w-biṣ-ṣēf, rijiʕ il-walad min ʕammān.", "en": "And in the summer, the boy came back from Amman.", "s": "Khālid's grandmother"},
+          {"s": "Khālid's grandmother", "dial": "irbid", "x": "هَداك الْوَلَد إِجا عَالْبَلَد مَع چَلْبُه!", "tr": "hadāk il-walad ija ʕal-balad maʕ čalbo!", "en": "That boy came to the village with his dog!", "amm": {"x": "هَداك الْوَلَد إِجا عَالْبَلَد مَع كَلْبُه!", "tr": "hadāk il-walad ija ʕal-balad maʕ kalbo!"}},
+          {"x": "كَلْب زْغير، قَدّ إيدي.", "tr": "kalb zghīr, gadd īdi.", "en": "A little dog, the size of my hand.", "s": "Khālid's grandmother"},
+          {"s": "Khālid's grandmother", "dial": "irbid", "x": "قال: هادا مِن نَفْس الْچَلْب اللّي مَسَك بَنْطَلوني!", "tr": "gāl: hāda min nafs il-čalb illi masak banṭalōni!", "en": "He said: this one comes from the same dog that grabbed my trousers!", "amm": {"x": "قال: هادا مِن نَفْس الْكَلْب اللّي مَسَك بَنْطَلوني!", "tr": "ʔāl: hāda min nafs il-kalb illi masak banṭalōni!"}},
+          {"x": "إِمُّه زِعْلَت كْتير. بَسّ الْكَلْب ضَلّ عِنْدْهُم سْنين، وِالْبَلَد كُلّْها كانَت تْسَمّيه: كَلْب عِماد.", "tr": "immo ziʕlat ktīr. bass il-kalb ḍall ʕindhum snīn, w-il-balad kullha kānat tsammīh: kalb ʕImād.", "en": "His mother was very cross. But the dog stayed with them for years, and the whole village used to call it: ʕImād's dog.", "s": "Khālid's grandmother"}
+        ],
+        [
+          {"x": "يا خالْتو، وْهَسّا شو بِشْتْغِل؟", "tr": "yā khālto, w-hassa shū bishtghil?", "en": "Auntie, and what does he do now?", "s": "Emma"},
+          {"x": "دَرَس طِبّ، وْهَلْقيت جَرّاح بِإِرْبِد. كُلّ النّاس بِتِعْرِفُه. ابْن الْمْعَلّْمة صار دُكْتور كْبير!", "tr": "daras ṭibb, w-halgēt jarrāḥ bi-ʔIrbid. kull in-nās bitiʕrifo. ibn il-mʕallme ṣār duktōr kbīr!", "en": "He studied medicine, and now he's a surgeon in Irbid. Everyone knows him. The teacher's son has become a great doctor!", "s": "Khālid's grandmother"},
+          {"x": "بَسّ يا خالْتو، بِجوز يْكون واحَد تاني؟", "tr": "bass yā khālto, bijūz ykūn wāḥad tāni?", "en": "But auntie, could it be someone else?", "s": "Emma"},
+          {"x": "بِجوز؟ لا يا بِنْتي، ما بِجوز تِحْكي هيك! أَنا سِتّ خالِد!", "tr": "bijūz? lā yā binti, mā bijūz tiḥki hēk! ana sitt Khālid!", "en": "Could it? No, my girl, you mustn't say that! I'm Khālid's grandmother!", "s": "Khālid's grandmother"},
+          {"x": "مين غيرُه رِجِع عَالْبَلَد مَع كَلْب، وْحَكى قُصّْتُه لَكُلّ واحَد؟", "tr": "mīn ghēro rijiʕ ʕal-balad maʕ kalb, w-ḥaka guṣṣto la-kull wāḥad?", "en": "Who else came back to the village with a dog, and told his story to everyone?", "s": "Khālid's grandmother"}
+        ],
+        [
+          {"x": "يِسْلَموا يا سِتّي. بَقُلِّك بَعْدين شو صار.", "tr": "yislamu yā sitti. bagullik baʕdēn shū ṣār.", "en": "Thank you, Grandma. I'll tell you later what happened.", "s": "Khālid"},
+          {"x": "وْسَلِّم عَلى إِمَّك، وْقُلّْها: الْمْعَلّْمة اللّي عَلَّمَتْها، ابْنْها عَالرّادْيو!", "tr": "w-sallim ʕala immak, w-gullha: il-mʕallme illi ʕallamatha, ibnha ʕar-rādyo!", "en": "And give my love to your mother, and tell her: the teacher who taught her, her son is on the radio!", "s": "Khālid's grandmother"}
+        ]
+      ],
+      "gloss": [
+        {"x": "هَلْقيت", "tr": "halgēt", "en": "now (in the north; in Amman hassa)"},
+        {"x": "امْتِحان", "tr": "imtiḥān", "en": "an exam"},
+        {"x": "مَدْرَسِة الْبَنات", "tr": "madrasit il-banāt", "en": "the girls' school"},
+        {"x": "قَدّ إيدي", "tr": "gadd īdi", "en": "the size of my hand"},
+        {"x": "مِن نَفْس الْكَلْب", "tr": "min nafs il-kalb", "en": "from the same dog (one of its puppies)"},
+        {"x": "زِعْلَت", "tr": "ziʕlat", "en": "she was cross"},
+        {"x": "تْسَمّيه", "tr": "tsammīh", "en": "call it"},
+        {"x": "الْبَلَد", "tr": "il-balad", "en": "here: the village"},
+        {"x": "بِتِعْرِفُه", "tr": "bitiʕrifo", "en": "know him"}
+      ],
+      "questions": [
+        {"q": "What does the grandmother ask first?", "options": ["who is in the car", "whether they have eaten", "where they are going"], "answer": 1},
+        {"q": "When does she remember the boy?", "options": ["when Khālid says the name ʕImād", "when Emma says hello", "when Khālid mentions the dog"], "answer": 2},
+        {"q": "Who was the boy's mother?", "options": ["the teacher at the girls' school", "the mukhtar's wife", "Khālid's aunt"], "answer": 0},
+        {"q": "What did the boy bring home one summer?", "options": ["new trousers from Amman", "a little dog", "a photo of the bus"], "answer": 1},
+        {"q": "What does «mā bijūz tiḥki hēk» mean here?", "options": ["Maybe you'll say it later.", "It may be that you're right.", "You mustn't say that."], "answer": 2},
+        {"q": "Why is she sure the surgeon is the boy on the tape?", "options": ["Khālid told her his family name.", "Only the teacher's son came home with a puppy of the dog that grabbed his trousers, and he became a surgeon.", "She has heard the tape on the radio."], "answer": 1},
+        {"q": "What does she never say?", "options": ["the surgeon's family name", "where the boy studied", "what happened to the dog"], "answer": 0},
+        {"q": "What does she want Khālid to tell his mother?", "options": ["that she should come to the village", "that her old teacher's son is on the radio", "that the dog is still alive"], "answer": 1}
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-06-d",
+      "title": "Maybe, must",
+      "lines": [
+        {"x": "بِجوز يْكون لِسّا ساكِن بِإِرْبِد.", "tr": "bijūz ykūn lissa sākin bi-ʔIrbid.", "en": "He may still live in Irbid."},
+        {"x": "بِجوز نِسي، ما في شَكّ إِنُّه تَعْبان.", "tr": "bijūz nisi, mā fī shakk inno taʕbān.", "en": "He may have forgotten; there's no doubt he's tired."},
+        {"x": "الْباب مْسَكَّر، لازِم يْكون نايِم.", "tr": "il-bāb msakkar, lāzim ykūn nāyim.", "en": "The door is shut; he must be asleep."},
+        {"x": "لازِم يْكون نِسي الْمَفاتيح بِالسَّيّارة.", "tr": "lāzim ykūn nisi il-mafātīḥ bis-sayyāra.", "en": "He must have left the keys in the car."},
+        {"x": "الظّاهِر إِنُّه صار جَرّاح كْبير.", "tr": "iẓ-ẓāhir inno ṣār jarrāḥ kbīr.", "en": "Apparently he has become a great surgeon."},
+        {"x": "مِش مَعْقول يْكون عِماد تاني.", "tr": "mish maʕʔūl ykūn ʕImād tāni.", "en": "It can't be another ʕImād."},
+        {"x": "ذاكِرْتُه مِش مْنيحة هالْأَيّام.", "tr": "zākirto mish mnīḥa hal-ʔayyām.", "en": "His memory isn't good these days."},
+        {"x": "الْمَفاتيح كانَت بِالتَّلّاجة، جَنْب اللَّبَن.", "tr": "il-mafātīḥ kānat bit-tallāje, janb il-laban.", "en": "The keys were in the fridge, next to the laban."},
+        {"x": "دَوَّرْت بِكُلّ الْجْياب، وْما لَقيت إِشي.", "tr": "dawwart bi-kull il-jyāb, w-mā laʔēt ishi.", "en": "I looked in all the pockets and found nothing."},
+        {"x": "شِكِلْها مِش جاية، بِجوز تْكون تَعْبانة.", "tr": "shikilha mish jāye, bijūz tkūn taʕbāne.", "en": "It looks as if she isn't coming; she may be tired."}
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-06-tr",
+      "title": "A message to Manār",
+      "intro": "Ṭāriq's message to Manār on Monday morning, about the surgeon in Irbid.",
+      "lines": [
+        {"en": "He must be a doctor now.", "x": "لازِم يْكون دُكْتور هَسّا.", "tr": "lāzim ykūn duktōr hassa.", "alts": ["هَسّا لازِم يْكون دُكْتور."], "altsTr": ["hassa lāzim ykūn duktōr."]},
+        {"en": "He may still live in Irbid.", "x": "بِجوز يْكون لِسّا ساكِن بِإِرْبِد.", "tr": "bijūz ykūn lissa sākin bi-ʔIrbid.", "alts": ["بِجوز لِسّا يْكون ساكِن بِإِرْبِد.", "يِمْكِن لِسّا ساكِن بِإِرْبِد.", "بِجوز يْكون لِسّا عايِش بِإِرْبِد."], "altsTr": ["bijūz lissa ykūn sākin bi-ʔIrbid.", "yimkin lissa sākin bi-ʔIrbid.", "bijūz ykūn lissa ʕāyish bi-ʔIrbid."]},
+        {"en": "Apparently his family is from a village near Irbid.", "x": "الظّاهِر إِنُّه عيلْتُه مِن قَرْية جَنْب إِرْبِد.", "tr": "iẓ-ẓāhir inno ʕēlto min ʔarye janb Irbid.", "alts": ["الظّاهِر إِنُّه أَصْل عيلْتُه مِن قَرْية جَنْب إِرْبِد.", "الظّاهِر عيلْتُه مِن قَرْية جَنْب إِرْبِد.", "الظّاهِر إِنُّه عيلْتُه مِن قَرْية قَريبة مِن إِرْبِد."], "altsTr": ["iẓ-ẓāhir inno aṣl ʕēlto min ʔarye janb Irbid.", "iẓ-ẓāhir ʕēlto min ʔarye janb Irbid.", "iẓ-ẓāhir inno ʕēlto min ʔarye ʔarībe min Irbid."]},
+        {"en": "It can't be another ʕImād.", "x": "مِش مَعْقول يْكون عِماد تاني.", "tr": "mish maʕʔūl ykūn ʕImād tāni.", "alts": ["مُسْتَحيل يْكون عِماد تاني."], "altsTr": ["mustaḥīl ykūn ʕImād tāni."]},
+        {"en": "The dog story must be his.", "x": "قُصِّة الْكَلْب لازِم تْكون قُصّْتُه.", "tr": "ʔuṣṣit il-kalb lāzim tkūn ʔuṣṣto.", "alts": ["لازِم تْكون قُصِّة الْكَلْب قُصّْتُه."], "altsTr": ["lāzim tkūn ʔuṣṣit il-kalb ʔuṣṣto."]},
+        {"en": "Maybe he will call tomorrow.", "x": "يِمْكِن يِتِّصِل بُكْرة.", "tr": "yimkin yittiṣil bukra.", "alts": ["يِمْكِن يْرِنّ بُكْرة.", "بِجوز يِتِّصِل بُكْرة.", "بِجوز يْرِنّ بُكْرة.", "يِمْكِن بِتِّصِل بُكْرة.", "يِمْكِن بِرِنّ بُكْرة.", "يِمْكِن يْرِنّ عَلينا بُكْرة."], "altsTr": ["yimkin yrinn bukra.", "bijūz yittiṣil bukra.", "bijūz yrinn bukra.", "yimkin bittiṣil bukra.", "yimkin birinn bukra.", "yimkin yrinn ʕalēna bukra."]}
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-06-b",
+      "title": "Where's your father?",
+      "sents": [
+        {"x": "يا حُسام، أَبوك مِش بِالْبيت.", "tr": "yā Ḥusām, abūk mish bil-bēt.", "en": "Ḥusām, your father isn't at home."},
+        {"x": "السَّيّارة مِش قُدّام الْبيت، يَعْني لازِم يْكون راح عَالسّوق.", "tr": "is-sayyāra mish ʔuddām il-bēt, yaʕni lāzim ykūn rāḥ ʕas-sūʔ.", "en": "The car isn't in front of the house, so he must have gone to the market."},
+        {"x": "رَنّيت عَليه مَرّْتين، وْجَوّالُه رَنّ هون بِالْمَطْبَخ.", "tr": "rannēt ʕalē marrtēn, w-jawwālo rann hōn bil-maṭbakh.", "en": "I rang him twice, and his phone rang here in the kitchen."},
+        {"x": "بِجوز يْكون نِسي جَوّالُه.", "tr": "bijūz ykūn nisi jawwālo.", "en": "He may have forgotten his phone."},
+        {"x": "الظّاهِر إِنُّه طِلِع بَكّير، لَإِنُّه ما أَكَل.", "tr": "iẓ-ẓāhir inno ṭiliʕ bakkīr, laʔinno mā akal.", "en": "Apparently he left early, because he didn't eat."},
+        {"x": "يِمْكِن راح يْجيب خُضْرة، لَإِنُّه التَّلّاجة فاضْية.", "tr": "yimkin rāḥ yjīb khuḍra, laʔinno it-tallāje fāḍye.", "en": "Maybe he's gone to get vegetables, because the fridge is empty."},
+        {"x": "أَكيد رَح يِرْجَع عَالْغَدا.", "tr": "akīd raḥ yirjaʕ ʕal-ghada.", "en": "He'll surely be back for lunch."},
+        {"x": "بَسّ أَنا قَلْقانة شْوَيّ.", "tr": "bass ana ʔalʔāne shwayy.", "en": "But I'm a bit worried."},
+        {"x": "إِذا شُفْتُه بِالسّوق، قُلُّه يْرِنّ عَلَيّ.", "tr": "iza shufto bis-sūʔ, ʔullo yrinn ʕalayy.", "en": "If you see him at the market, tell him to ring me."},
+        {"x": "وْلا تِنْسى تْجيب خُبْز وْحَليب مَعَك، يا حَبيبي!", "tr": "w-la tinsa tjīb khubz w-ḥalīb maʕak, yā ḥabībi!", "en": "And don't forget to bring bread and milk with you, love!"}
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-06-sc",
+      "title": "In the kitchen with Hāla",
+      "speaker": "Hāla",
+      "brief": "You are Emma, in Umm Ṭāriq's kitchen on Wednesday morning, after Jūd found the keys in the fridge. Hāla is worried and careful, and speaks quietly. Answer as yourself, a woman, and talk to her as to a woman.",
+      "turns": [
+        {"npc": "إيمّا، شُفْتي شو صار؟ الْمَفاتيح كانَت بِالتَّلّاجة.", "npcEn": "Emma, did you see what happened? The keys were in the fridge.", "tr": "Ēmma, shufti shū ṣār? il-mafātīḥ kānat bit-tallāje.", "intent": "Say yes, you saw: Jūd found them next to the laban.", "accept": ["آه، شُفْت. جود لَقَتْهُم جَنْب اللَّبَن.", "آه، جود لَقَت الْمَفاتيح جَنْب اللَّبَن.", "شُفْت، يا هالة. كانوا جَنْب اللَّبَن، وْجود لَقَتْهُم."], "acceptTr": ["ā, shuft. Jūd laʔathum janb il-laban.", "ā, Jūd laʔat il-mafātīḥ janb il-laban.", "shuft, yā Hāla. kānu janb il-laban, w-Jūd laʔathum."], "require": [
+          {"label": "Jūd found them: laʔat", "type": "contains", "any": ["لَقَتْهُم", "لَقَت", "لَقَتْها", "لاقَتْهُم"]},
+          {"label": "next to the laban", "type": "contains", "any": ["اللَّبَن", "لَبَن"]}
+        ], "free": true},
+        {"npc": "هاي تاني مَرّة بِأُسْبوع. صارَت قَبْل هيك؟", "npcEn": "That's the second time in a week. Has it happened before?", "tr": "hāy tāni marra bi-ʔusbūʕ. ṣārat ʔabl hēk?", "intent": "Say yes: on Sunday he couldn't find them, and they were in his jacket pocket.", "accept": ["آه، يوم الْأَحَد ما لَقاهُم، وْكانوا بِجيبِة الْجاكيت.", "يوم الْأَحَد كَمان. كانوا بِجيبْتُه.", "آه، صارَت يوم الْأَحَد. لَقاهُم بِجيبِة الْجاكيت."], "acceptTr": ["ā, yōm il-ʔaḥad mā laʔāhum, w-kānu bi-jēbit il-jākēt.", "yōm il-ʔaḥad kamān. kānu bi-jēbto.", "ā, ṣārat yōm il-ʔaḥad. laʔāhum bi-jēbit il-jākēt."], "require": [
+          {"label": "Sunday: il-ʔaḥad", "type": "contains", "any": ["الْأَحَد", "أَحَد"]},
+          {"label": "the pocket: jēbe", "type": "contains", "any": ["بِجيبِة", "بِجيبْتُه", "جيبْتُه", "الْجيبة", "بِالْجيبة", "جيبة"]}
+        ], "free": true},
+        {"npc": "شو بِتْفَكّْري؟ شو مُمْكِن يْكون؟", "npcEn": "What do you think? What could it be?", "tr": "shū bitfakkri? shū mumkin ykūn?", "intent": "Say what it may be: he may be tired, or he may have a lot on his mind.", "accept": ["بِجوز يْكون تَعْبان بَسّ.", "يِمْكِن يْكون تَعْبان، أَو بِفَكِّر بِشَغْلات كْتير.", "بِجوز يْكون تَعْبان، أَو بالُه مَشْغول."], "acceptTr": ["bijūz ykūn taʕbān bass.", "yimkin ykūn taʕbān, aw bifakkir bi-shaghlāt ktīr.", "bijūz ykūn taʕbān, aw bālo mashghūl."], "require": [
+          {"label": "maybe: bijūz or yimkin", "type": "contains", "any": ["بِجوز", "يِمْكِن"]},
+          {"label": "he may be: ykūn", "type": "contains", "any": ["يْكون"]}
+        ], "free": true},
+        {"npc": "إِمّ طارِق بِتْقول إِنُّه ما بِنام مْنيح.", "npcEn": "Umm Ṭāriq says he isn't sleeping well.", "tr": "Imm Ṭāriʔ bitʔūl inno mā binām mnīḥ.", "intent": "Say that then he must be tired.", "accept": ["إِذا هيك، لازِم يْكون تَعْبان.", "لازِم يْكون تَعْبان، إِذا ما بِنام مْنيح.", "يَعْني لازِم يْكون تَعْبان كْتير."], "acceptTr": ["iza hēk, lāzim ykūn taʕbān.", "lāzim ykūn taʕbān, iza mā binām mnīḥ.", "yaʕni lāzim ykūn taʕbān ktīr."], "require": [
+          {"label": "must be: lāzim ykūn", "type": "contains", "any": ["لازِم"]},
+          {"label": "ykūn", "type": "contains", "any": ["يْكون"]}
+        ], "free": true},
+        {"npc": "بِدّي أَحْكي لَطارِق. شو رَأْيِك؟", "npcEn": "I want to tell Ṭāriq. What do you think?", "tr": "biddi aḥki la-Ṭāriʔ. shū raʔyik?", "intent": "Say she's right, she should tell him, but calmly.", "accept": ["مَعِك حَقّ. احْكيلُه، بَسّ بِالرّاحة.", "مَعِك حَقّ، لازِم تِحْكيلُه. بَسّ شْوَيّ شْوَيّ.", "آه، احْكيلُه يا هالة، بَسّ بِالرّاحة."], "acceptTr": ["maʕik ḥaʔʔ. iḥkīlo, bass bir-rāḥa.", "maʕik ḥaʔʔ, lāzim tiḥkīlo. bass shwayy shwayy.", "ā, iḥkīlo yā Hāla, bass bir-rāḥa."], "require": [
+          {"label": "to Hāla: maʕik or iḥkīlo", "type": "contains", "any": ["مَعِك", "احْكيلُه", "تِحْكيلُه", "احْكي"]}
+        ], "free": true},
+        {"npc": "وِالدُّكْتور؟ أَبو طارِق ما بِحِبّ الدَّكاتْرة. بِجوز يِزْعَل.", "npcEn": "And the doctor? Abu Ṭāriq doesn't like doctors. He may get upset.", "tr": "w-id-duktōr? Abu Ṭāriʔ mā biḥibb id-dakātra. bijūz yizʕal.", "intent": "Say she could tell him it's for his blood pressure, a normal visit.", "accept": ["مُمْكِن تْقولي إِنُّه عَشان الضَّغْط، زِيارة عادِيّة.", "قوليلُه إِنُّه عَشان الضَّغْط بَسّ.", "مُمْكِن تْقوليلُه إِنُّه لازِم يْشوف الضَّغْط، إِشي عادي."], "acceptTr": ["mumkin tʔūli inno ʕashān iḍ-ḍaghṭ, ziyāra ʕādiyye.", "ʔūlīlo inno ʕashān iḍ-ḍaghṭ bass.", "mumkin tʔūlīlo inno lāzim yshūf iḍ-ḍaghṭ, ishi ʕādi."], "require": [
+          {"label": "you say, to a woman: tʔūli, ʔūli", "type": "contains", "any": ["تْقولي", "قولي", "قوليلُه", "تْقوليلُه", "تِحْكي", "احْكي"]},
+          {"label": "blood pressure: ḍaghṭ", "type": "contains", "any": ["الضَّغْط", "ضَغْط"]}
+        ], "free": true},
+        {"npc": "ماشي. خَلّينا نِسْتَنّى أُسْبوع وْنْشوف.", "npcEn": "All right. Let's wait a week and see.", "tr": "māshi. khallīna nistanna usbūʕ w-nshūf.", "intent": "Agree, and say you'll tell her if you notice anything.", "accept": ["ماشي. وْإِذا لاحَظْت إِشي، بَقُلِّك.", "ماشي يا هالة. إِذا لاحَظْت إِشي، بَحْكيلِك.", "تَمام. وْإِذا لاحَظْت أَيّ إِشي، رَح أَقُلِّك."], "acceptTr": ["māshi. w-ʔiza lāḥaẓt ishi, baʔullik.", "māshi yā Hāla. iza lāḥaẓt ishi, baḥkīlik.", "tamām. w-ʔiza lāḥaẓt ayy ishi, raḥ aʔullik."], "require": [
+          {"label": "notice: lāḥaẓt", "type": "contains", "any": ["لاحَظْت", "بَلاحِظ"]},
+          {"label": "tell you, to a woman", "type": "contains", "any": ["بَقُلِّك", "أَقُلِّك", "بَحْكيلِك", "أَحْكيلِك"]}
+        ], "free": true}
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-06-k",
+      "title": "Guessing and working things out",
+      "brief": "Answer Jūd, Yazan, Umm Ṭāriq and Hāla, give Līna a short talk, then do the role play with Khālid. Guess with bijūz, yimkin and mumkin, work things out with lāzim ykūn, and say why. Two or three sentences each, more for the talk.",
+      "prompts": [
+        {"x": "إيمّا، إِذا صاحْبْتِك ما إِجَت عَالْعَشا، وْما رَدَّت عَالتَّلَفون، شو بِجوز يْكون صار؟", "tr": "Ēmma, iza ṣāḥbtik mā ijat ʕal-ʕasha, w-mā raddat ʕat-talafōn, shū bijūz ykūn ṣār?", "en": "Emma, if your friend didn't come to dinner and didn't answer the phone, what may have happened? (to a woman)", "s": "Jūd", "hints": ["بِجوز تْكون ...", "يِمْكِن ...", "لازِم تْكون ..."], "hintsTr": ["bijūz tkūn ...", "yimkin ...", "lāzim tkūn ..."], "model": [{"x": "بِجوز تْكون نِسْيَت الْمَوْعِد، أَو يِمْكِن جَوّالْها فاضي. وْإِذا ما رَدَّت لَبُكْرة، لازِم أَروح عَلى بيتْها.", "tr": "bijūz tkūn nisyat il-mawʕid, aw yimkin jawwālha fāḍi. w-ʔiza mā raddat la-bukra, lāzim arūḥ ʕala bētha.", "en": "She may have forgotten, or maybe her phone is flat. And if she hasn't answered by tomorrow, I must go to her house."}], "model2": [{"x": "يِمْكِن صار عِنْدْها شُغْل بِآخِر دَقيقة. لازِم تْكون تَعْبانة كْتير، لَإِنّْها بِتِشْتْغِل لَنُصّ اللّيل.", "tr": "yimkin ṣār ʕindha shughl bi-ʔākhir daʔīʔa. lāzim tkūn taʕbāne ktīr, laʔinnha bitishtghil la-nuṣṣ il-lēl.", "en": "Maybe she had work at the last minute. She must be very tired, because she works until midnight."}]},
+        {"x": "شوفي الزَّلَمة اللّي قاعِد جَنْبْنا. شو بِجوز يْكون شُغْلُه؟ وْليش بِتْظُنّي هيك؟", "tr": "shūfi iz-zalame illi ʔāʕid janbna. shū bijūz ykūn shughlo? w-lēsh bitẓunni hēk?", "en": "Look at the man sitting next to us. What might his job be? And why do you think so? (to a woman)", "s": "Yazan", "hints": ["بِجوز يْكون ...، لَإِنُّه ...", "شِكْلُه ..."], "hintsTr": ["bijūz ykūn ..., laʔinno ...", "shiklo ..."], "model": [{"x": "بِجوز يْكون مْعَلِّم، لَإِنُّه بِصَحِّح أَوْراق كْتير بِقَلَم أَحْمَر. وْشِكْلُه تَعْبان، يِمْكِن سِهِر اللّيل كُلُّه.", "tr": "bijūz ykūn mʕallim, laʔinno biṣaḥḥiḥ awrāʔ ktīr bi-ʔalam aḥmar. w-shiklo taʕbān, yimkin sihir il-lēl kullo.", "en": "He might be a teacher, because he's marking a lot of papers with a red pen. And he looks tired; maybe he stayed up all night."}], "model2": [{"x": "لازِم يْكون شوفير تَكْسي. الْمَفاتيح بِإيدُه، وْكُلّ شْوَيّ بِطَلِّع عَالشّارِع.", "tr": "lāzim ykūn shōfēr taksi. il-mafātīḥ bi-ʔīdo, w-kull shwayy biṭalliʕ ʕash-shāriʕ.", "en": "He must be a taxi driver. The keys are in his hand, and every so often he looks out at the street."}]},
+        {"x": "شو بِتِنْسي دايْما؟ وْوين بِتْلاقيه بِالْعادة؟", "tr": "shū bitinsi dāyman? w-wēn bitlāʔīh bil-ʕāde?", "en": "What do you always forget? And where do you usually find it? (to a woman)", "s": "Umm Ṭāriq", "hints": ["دايْما بَنْسى ...", "بِالْآخِر بَلاقيه ..."], "hintsTr": ["dāyman bansa ...", "bil-ʔākhir balāʔīh ..."], "model": [{"x": "دايْما بَنْسى جَوّالي. بَدَوِّر عَليه بِكُلّ الْبيت، وْبِالْآخِر بَلاقيه بِجيبِة الْجاكيت.", "tr": "dāyman bansa jawwāli. badawwir ʕalē bi-kull il-bēt, w-bil-ʔākhir balāʔīh bi-jēbit il-jākēt.", "en": "I always forget my phone. I look for it all over the house, and in the end I find it in my jacket pocket."}], "model2": [{"x": "بَنْسى الْأَقْلام. عِنْدي عَشْر أَقْلام، وْما بَلاقي وَلا واحَد. غالِبا بِكونوا بِالْجارور تَبَع الْمَطْبَخ.", "tr": "bansa il-ʔaʔlām. ʕindi ʕashr aʔlām, w-mā balāʔi wala wāḥad. ghāliban bikūnu bil-jārūr tabaʕ il-maṭbakh.", "en": "I forget pens. I've got ten pens, and I can't find a single one. They're usually in the kitchen drawer."}]},
+        {"x": "مين بِعيلْتِك ذاكِرْتُه أَقْوى؟ أَعْطيني مَثَل.", "tr": "mīn bi-ʕēltik zākirto aʔwa? aʕṭīni matal.", "en": "Who in your family has the best memory? Give me an example. (to a woman)", "s": "Hāla", "hints": ["أَقْوى ذاكِرة عِنْد ...", "مَثَلا، ..."], "hintsTr": ["aʔwa zākira ʕind ...", "matalan, ..."], "model": [{"x": "أَقْوى ذاكِرة عِنْد سِتّي. مَثَلا، بِتْذَكَّر عيد ميلاد كُلّ واحَد بِالْعيلة، حَتّى وْلاد وْلادْها.", "tr": "aʔwa zākira ʕind sitti. matalan, bitzakkar ʕīd mīlād kull wāḥad bil-ʕēle, ḥatta wlād wlādha.", "en": "My grandmother has the best memory. For example, she remembers everyone's birthday in the family, even her grandchildren's."}], "model2": [{"x": "أَخوي توم. مَرّة قَرا رَقَم تَلَفون مَرّة وَحْدة، وْبَعْد سَنة لِسّا كان بِتْذَكَّرُه!", "tr": "akhūy Tōm. marra ʔara raʔam talafōn marra waḥde, w-baʕd sane lissa kān bitzakkaro!", "en": "My brother Tom. Once he read a phone number once, and a year later he still remembered it!"}]},
+        {"x": "احْكيلي عَن لُغْز بِحَياتِك أَو بِعيلْتِك: انْحَلّ وِلّا لِسّا؟ شو خَمَّنوا النّاس، وْليش؟", "tr": "iḥkīli ʕan lughz bi-ḥayātik aw bi-ʕēltik: inḥall willa lissa? shū khammanu in-nās, w-lēsh?", "en": "Monologue: tell me about a mystery in your life or your family. Was it solved, or not yet? What did people guess, and why? (to a woman)", "s": "Līna", "hints": ["بِعيلْتي في لُغْز ...", "بَعْض النّاس قالوا: بِجوز ...، لَإِنُّه ...", "بِالْآخِر ..."], "hintsTr": ["bi-ʕēlti fī lughz ...", "baʕḍ in-nās ʔālu: bijūz ..., laʔinno ...", "bil-ʔākhir ..."], "model": [{"x": "بِعيلْتي في لُغْز زْغير. جِدّي كان عِنْدُه ساعة قَديمة، وْلَمّا مات، ما حَدا لَقاها. بَعْض النّاس قالوا: بِجوز يْكون باعْها، لَإِنُّه كان مِحْتاج مَصاري. أَبوي قال: لازِم تْكون عِنْد عَمّي. بِالْآخِر، بَعْد عَشْر سْنين، إِمّي لَقَتْها بِجيبِة جاكيت قَديم إِلُه!", "tr": "bi-ʕēlti fī lughz zghīr. jiddi kān ʕindo sāʕa ʔadīme, w-lamma māt, mā ḥada laʔāha. baʕḍ in-nās ʔālu: bijūz ykūn bāʕha, laʔinno kān miḥtāj maṣāri. abūy ʔāl: lāzim tkūn ʕind ʕammi. bil-ʔākhir, baʕd ʕashr snīn, immi laʔatha bi-jēbit jākēt ʔadīm ilo!", "en": "There's a small mystery in my family. My grandfather had an old watch, and when he died nobody found it. Some people said: he may have sold it, because he needed money. My father said: it must be at my uncle's. In the end, ten years later, my mother found it in the pocket of an old jacket of his!"}], "model2": [{"x": "لِسّا في لُغْز ما انْحَلّ. بِبيتْنا الْقَديم كان في صورِة سِتّ ما حَدا بِعْرِفْها. أُخْتي بِتْظُنّ إِنّْها سِتّ أَبوي. أَنا بَظُنّ إِنّْها كانَت صاحْبِة إِمّي. يِمْكِن ما رَح نِعْرِف أَبَدا.", "tr": "lissa fī lughz mā inḥall. bi-bētna il-ʔadīm kān fī ṣūrit sitt mā ḥada biʕrifha. ukhti bitẓunn innha sitt abūy. ana baẓunn innha kānat ṣāḥbit immi. yimkin mā raḥ niʕrif abadan.", "en": "There's still a mystery that hasn't been solved. In our old house there was a photo of a woman nobody knew. My sister thinks she was my father's grandmother. I think she was a friend of my mother's. Maybe we'll never know."}]},
+        {"x": "الْعِيادة ضَلَّت مَفْتوحة مْبارِح بِاللّيل! مين بِجوز يْكون نِسي الْباب؟", "tr": "il-ʕiyāde ḍallat maftūḥa mbāriḥ bil-lēl! mīn bijūz ykūn nisi il-bāb?", "en": "Role play: Khālid, a colleague: The clinic was left open last night! Who might have forgotten the door? Guess together who it was, and say what to do now.", "s": "Khālid", "hints": ["بِجوز يْكون ...، لَإِنُّه ...", "لازِم نِحْكي مَع ..."], "hintsTr": ["bijūz ykūn ..., laʔinno ...", "lāzim niḥki maʕ ..."], "model": [{"x": "بِجوز تْكون مُنى، لَإِنّْها آخِر وَحْدة طِلْعَت. بَسّ مُسْتَحيل تِنْسى، هِيِّ دايْما بِتْسَكِّر. يِمْكِن الْمُفْتاح خَرْبان. لازِم نِحْكي مَع الدُّكْتورة لَمى الْيوم.", "tr": "bijūz tkūn Mona, laʔinnha ākhir waḥde ṭilʕat. bass mustaḥīl tinsa, hiyye dāyman bitsakkir. yimkin il-muftāḥ kharbān. lāzim niḥki maʕ id-duktōra Lama il-yōm.", "en": "It may be Mona, because she was the last to leave. But she can't have forgotten; she always locks up. Maybe the key is broken. We must talk to Dr Lama today."}], "model2": [{"x": "شِكْلُه حَدا مِن الْمَرْضى رِجِع وْما سَكَّر الْباب. لازِم يْكون صار بَعْد السّاعة سِتّة. خَلّينا نِسْأَل مُنى أَوَّل، وْبَعْدين نْغَيِّر الْمُفْتاح.", "tr": "shiklo ḥada min il-marḍa rijiʕ w-mā sakkar il-bāb. lāzim ykūn ṣār baʕd is-sāʕa sitte. khallīna nisʔal Mona awwal, w-baʕdēn nghayyir il-muftāḥ.", "en": "It looks as if one of the patients came back and didn't shut the door. It must have happened after six. Let's ask Mona first, and then change the key."}]}
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-06-w1",
+      "title": "A reply to Ṭāriq",
+      "prompt": "Reply to Ṭāriq's last message in the chat: say who you think the surgeon is, give two reasons why he must be ʕImād, and one reason he may not be.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["بِصَراحة، أَنا بَظُنّ ...", "لازِم يْكون هُوِّ، لَإِنُّه ...", "وْكَمان ...", "بَسّ بِجوز ...، لَإِنُّه ...", "خَلّينا ..."],
+      "checks": [
+        {"label": "must be: lāzim", "type": "contains", "any": ["لازِم"]},
+        {"label": "may be: bijūz or yimkin", "type": "contains", "any": ["بِجوز", "يِمْكِن"]},
+        {"label": "a reason: laʔinno, ʕashān", "type": "contains", "any": ["لَإِنُّه", "لَإِنّْها", "لَإِنّي", "عَشان"]}
+      ],
+      "model": "بِصَراحة يا طارِق، أَنا بَظُنّ إِنُّه هُوِّ. لازِم يْكون عِماد تَبَعْنا، لَسَبَبين. أَوَّل إِشي، الْعُمْر: إِذا كان طالِب سَنِة واحَد وْتِسْعين، هَسّا عُمْرُه حَوالي خَمْسة وْخَمْسين، زَيّ ما قالَت أَسْماء. وْتاني إِشي، قُصِّة الْكَلْب: مِش مَعْقول يْكون في دُكْتورين بِإِرْبِد بِحْكوا نَفْس الْقُصّة! وِالظّاهِر إِنُّه جَرّاح، لَإِنّْها بِتْشوفُه كُلّ يوم عَلى باب الْعَمَلِيّات. بَسّ بِجوز يْكون غيرُه، لَإِنّْها ما قالَت اسْم عيلْتُه، وْإِحْنا ما شُفْنا صورْتُه. خَلّينا نِسْتَنّى شْوَيّ، وْنْشوف شو بِتْقول سِتّ خالِد. هِيِّ بِتِعْرِف كُلّ الْعِيَل هُناك. وْلَمّا نْكون مِتْأَكّْدين، بِنِحْكي لَأَبوك.",
+      "modelTr": "bi-ṣarāḥa yā Ṭāriʔ, ana baẓunn inno huwwe. lāzim ykūn ʕImād tabaʕna, la-sababēn. awwal ishi, il-ʕumr: iza kān ṭālib sanit wāḥad w-tisʕīn, hassa ʕumro ḥawāli khamse w-khamsīn, zayy ma ʔālat Asmāʔ. w-tāni ishi, ʔuṣṣit il-kalb: mish maʕʔūl ykūn fī duktōrēn bi-ʔIrbid biḥku nafs il-ʔuṣṣa! w-iẓ-ẓāhir inno jarrāḥ, laʔinnha bitshūfo kull yōm ʕala bāb il-ʕamaliyyāt. bass bijūz ykūn ghēro, laʔinnha mā ʔālat ism ʕēlto, w-ʔiḥna mā shufna ṣūrto. khallīna nistanna shwayy, w-nshūf shū bitʔūl sitt Khālid. hiyye bitiʕrif kull il-ʕiyal honāk. w-lamma nkūn mitʔakkdīn, biniḥki la-ʔabūk."
+    },
+    {
+      "id": "b1-06-w2",
+      "title": "Something strange at home",
+      "prompt": "Write a post for a group of friends: something strange happened at home (a missing thing, a noise, a note). Give three guesses and ask your friends to guess too.",
+      "minWords": 100,
+      "maxWords": 150,
+      "plan": ["يا جَماعة، صار مَعي إِشي غَريب!", "مْبارِح ...", "عِنْدي تَلات احْتِمالات.", "أَوَّل إِشي، بِجوز ...", "تاني إِشي، يِمْكِن ...", "تالِت إِشي، لازِم ...", "إِنْتو شو رَأْيْكُم؟ خَمّْنوا!"],
+      "checks": [
+        {"label": "guesses: bijūz, yimkin, mumkin", "type": "contains", "any": ["بِجوز", "يِمْكِن", "مُمْكِن"]},
+        {"label": "must or surely: lāzim, akīd, iẓ-ẓāhir, shikl-", "type": "contains", "any": ["لازِم", "أَكيد", "الظّاهِر", "شِكْلُه", "شِكِلْها", "شِكْلي"]},
+        {"label": "ask your friends: khammnu, raʔykum", "type": "contains", "any": ["خَمّْنوا", "رَأْيْكُم"]}
+      ],
+      "model": "يا جَماعة، صار مَعي إِشي غَريب! مْبارِح بِاللّيل، السّاعة تِنْتين، سْمِعْت صوت بِالْمَطْبَخ، زَيّ حَدا بِفْتَح وْبِسَكِّر جارور. ما قُمْت، لَإِنّي كُنْت نَعْسانة كْتير. الصُّبْح لَقيت الْجارور مَفْتوح، وِالْأَقْلام كُلّْها عَالطّاوْلة. وِالْأَغْرَب: حَدا أَكَل نُصّ الْكَعْك اللّي كان بِالتَّلّاجة! عِنْدي تَلات احْتِمالات. أَوَّل إِشي، بِجوز يْكون أَخوي، لَإِنُّه عِنْدُه مُفْتاح، وْبِحِبّ الْكَعْك كْتير. تاني إِشي، يِمْكِن أَنا قُمْت بِاللّيل وْأَكَلْت، وْما بَتْذَكَّر إِشي! بَسّ أَنا ما بَحِبّ الْكَعْك. تالِت إِشي، لازِم يْكون في حَدا بِالْبيت مِن غير ما أَعْرِف. لا، مِش مَعْقول، الْباب كان مْسَكَّر! بَسّ الْأَقْلام؟ ليش حَدا بِدُّه يْطَلِّع كُلّ أَقْلامي مِن الْجارور؟ لُغْز. إِنْتو شو رَأْيْكُم؟ خَمّْنوا، يا جَماعة!",
+      "modelTr": "yā jamāʕa, ṣār maʕi ishi gharīb! mbāriḥ bil-lēl, is-sāʕa tintēn, smiʕt ṣōt bil-maṭbakh, zayy ḥada biftaḥ w-bisakkir jārūr. mā ʔumt, laʔinni kunt naʕsāne ktīr. iṣ-ṣubḥ laʔēt il-jārūr maftūḥ, w-il-ʔaʔlām kullha ʕaṭ-ṭāwla. w-il-ʔaghrab: ḥada akal nuṣṣ il-kaʕk illi kān bit-tallāje! ʕindi talāt iḥtimālāt. awwal ishi, bijūz ykūn akhūy, laʔinno ʕindo muftāḥ, w-biḥibb il-kaʕk ktīr. tāni ishi, yimkin ana ʔumt bil-lēl w-ʔakalt, w-mā batzakkar ishi! bass ana mā baḥibb il-kaʕk. tālit ishi, lāzim ykūn fī ḥada bil-bēt min ghēr ma aʕrif. lā, mish maʕʔūl, il-bāb kān msakkar! bass il-ʔaʔlām? lēsh ḥada biddo yṭalliʕ kull aʔlāmi min il-jārūr? lughz. intu shū raʔykum? khammnu, yā jamāʕa!"
+    }
+  ],
+  "test": [
+    {"lesson": "b1-06-l1", "kind": "choose", "q": "She may be at the clinic.", "options": ["بِجوز يْكون بِالْعِيادة.", "بِجوز بِتْكون بِالْعِيادة.", "بِجوز تْكون بِالْعِيادة."], "optionsTr": ["bijūz ykūn bil-ʕiyāde.", "bijūz bitkūn bil-ʕiyāde.", "bijūz tkūn bil-ʕiyāde."], "answer": 2, "why": "She: tkūn, with no b-."},
+    {"lesson": "b1-06-l1", "kind": "gap", "q": "بِجوز ___ عَالْعُرْس يوم الْجُمْعة.", "qTr": "bijūz ___ ʕal-ʕurs yōm il-jumʕa.", "x": "ييجوا", "tr": "yīju", "en": "They may come to the wedding on Friday.", "why": "They come: yīju, with no b-."},
+    {"lesson": "b1-06-l1", "kind": "type", "en": "She may not have heard.", "x": "بِجوز ما سِمْعَت.", "tr": "bijūz mā simʕat.", "alts": ["يِمْكِن ما سِمْعَت."], "altsTr": ["yimkin mā simʕat."], "why": "Maybe not: bijūz mā + the past."},
+    {"lesson": "b1-06-l1", "kind": "choose", "q": "What does her mother say?", "x": "ما بِجوز تْروحي لَحالِك بِاللّيل.", "tr": "mā bijūz trūḥi la-ḥālik bil-lēl.", "options": ["She may go alone at night.", "She mustn't go alone at night.", "She might not go out tonight."], "answer": 1, "why": "mā bijūz = it isn't allowed."},
+    {"lesson": "b1-06-l1", "kind": "fix", "bad": "بِجوز بِتِّصِل بُكْرة.", "badTr": "bijūz bittiṣil bukra.", "x": "بِجوز يِتِّصِل بُكْرة.", "tr": "bijūz yittiṣil bukra.", "en": "He may call tomorrow.", "why": "After bijūz, no b-."},
+    {"lesson": "b1-06-l1", "kind": "order", "en": "She's originally from a small town near Irbid.", "x": "أَصِلْها مِن بَلْدة زْغيرة جَنْب إِرْبِد", "tr": "aṣilha min balde zghīre janb Irbid"},
+    {"lesson": "b1-06-l1", "kind": "type", "en": "Maybe she's at home.", "x": "يِمْكِن تْكون بِالْبيت.", "tr": "yimkin tkūn bil-bēt.", "alts": ["يِمْكِن هِيِّ بِالْبيت.", "بِجوز تْكون بِالْبيت.", "مُمْكِن تْكون بِالْبيت.", "يِمْكِن بِالْبيت."], "altsTr": ["yimkin hiyye bil-bēt.", "bijūz tkūn bil-bēt.", "mumkin tkūn bil-bēt.", "yimkin bil-bēt."], "why": "Maybe she is: yimkin tkūn."},
+    {"lesson": "b1-06-l2", "kind": "choose", "q": "They must be at the market.", "options": ["لازِم يْروحوا عَالسّوق.", "لازِم يْكونوا بِالسّوق.", "لازِم بِكونوا بِالسّوق."], "optionsTr": ["lāzim yrūḥu ʕas-sūʔ.", "lāzim ykūnu bis-sūʔ.", "lāzim bikūnu bis-sūʔ."], "answer": 1, "why": "Working it out: lāzim ykūnu."},
+    {"lesson": "b1-06-l2", "kind": "gap", "q": "مُسْتَحيل ___ هُوِّ، هادا عُمْرُه عِشْرين.", "qTr": "mustaḥīl ___ huwwe, hāda ʕumro ʕishrīn.", "x": "يْكون", "tr": "ykūn", "en": "It can't be him; this one is twenty.", "why": "It can't be: mustaḥīl ykūn."},
+    {"lesson": "b1-06-l2", "kind": "type", "en": "She must have forgotten.", "x": "لازِم تْكون نِسْيَت.", "tr": "lāzim tkūn nisyat.", "alts": ["لازِم نِسْيَت."], "altsTr": ["lāzim nisyat."], "why": "Must have: lāzim tkūn + the past."},
+    {"lesson": "b1-06-l2", "kind": "choose", "q": "What does it look like?", "x": "شِكِلْهُم مِش جايين الْيوم.", "tr": "shikilhum mish jāyīn il-yōm.", "options": ["They came early today.", "They're coming with friends.", "They aren't coming today."], "answer": 2, "why": "shikilhum mish jāyīn = it looks as if they aren't coming."},
+    {"lesson": "b1-06-l2", "kind": "fix", "bad": "مِش لازِم تْكون هِيِّ، هِيِّ بِالْعَقَبة هالْأُسْبوع!", "badTr": "mish lāzim tkūn hiyye, hiyye bil-ʕAʔabe hal-ʔusbūʕ!", "x": "مِش مَعْقول تْكون هِيِّ، هِيِّ بِالْعَقَبة هالْأُسْبوع!", "tr": "mish maʕʔūl tkūn hiyye, hiyye bil-ʕAʔabe hal-ʔusbūʕ!", "alts": ["مُسْتَحيل تْكون هِيِّ، هِيِّ بِالْعَقَبة هالْأُسْبوع!"], "altsTr": ["mustaḥīl tkūn hiyye, hiyye bil-ʕAʔabe hal-ʔusbūʕ!"], "en": "It can't be her; she's in Aqaba this week!", "why": "It can't be: mish maʕʔūl, not mish lāzim."},
+    {"lesson": "b1-06-l2", "kind": "order", "en": "Apparently he didn't sleep well.", "x": "الظّاهِر إِنُّه ما نام مْنيح", "tr": "iẓ-ẓāhir inno mā nām mnīḥ"},
+    {"lesson": "b1-06-l2", "kind": "type", "en": "I thought you were asleep. (to a man)", "x": "ظَنّيتَك نايِم.", "tr": "ẓannētak nāyim.", "alts": ["ظَنّيت إِنَّك نايِم."], "altsTr": ["ẓannēt innak nāyim."], "why": "I thought you were: ẓannētak."},
+    {"lesson": "b1-06-l2", "kind": "choose", "q": "Surely she knew.", "options": ["أَكيد عِرْفَت.", "لازِم تِعْرِف.", "بِجوز ما عِرْفَت."], "optionsTr": ["akīd ʕirfat.", "lāzim tiʕrif.", "bijūz mā ʕirfat."], "answer": 0, "why": "Surely: akīd + the past."},
+    {"lesson": "b1-06-l3", "kind": "choose", "q": "I found my wallet in the drawer.", "options": ["ضَيَّعْت جِزْداني بِالْجارور.", "حَطّيت جِزْداني بِالتَّلّاجة.", "لَقيت جِزْداني بِالْجارور."], "optionsTr": ["ḍayyaʕt jizdāni bil-jārūr.", "ḥaṭṭēt jizdāni bit-tallāje.", "laʔēt jizdāni bil-jārūr."], "answer": 2, "why": "I found: laʔēt; in the drawer: bil-jārūr."},
+    {"lesson": "b1-06-l3", "kind": "gap", "q": "النَّضّارات كانَت ___، جَنْب الْحَليب!", "qTr": "in-naḍḍārāt kānat ___, janb il-ḥalīb!", "x": "بِالتَّلّاجة", "tr": "bit-tallāje", "en": "The glasses were in the fridge, next to the milk!", "why": "In the fridge: bit-tallāje."},
+    {"lesson": "b1-06-l3", "kind": "type", "en": "Don't worry, we all forget. (to a man)", "x": "لا تِقْلَق، كُلّْنا بِنِنْسى.", "tr": "la tiʔlaʔ, kullna bininsa.", "alts": ["مَعْليش، كُلّْنا بِنِنْسى."], "altsTr": ["maʕlēsh, kullna bininsa."], "why": "To a man: la tiʔlaʔ."},
+    {"lesson": "b1-06-l3", "kind": "choose", "q": "Why did she forget where the pen is?", "x": "مِن التَّعَب، نْسيت وين حَطّيت الْقَلَم.", "tr": "min it-taʕab, nsīt wēn ḥaṭṭēt il-ʔalam.", "options": ["because she's tired", "because she was in a hurry", "because someone moved it"], "answer": 0, "why": "min it-taʕab = from tiredness."},
+    {"lesson": "b1-06-l3", "kind": "fix", "bad": "الْحَكي مَعِك نِسيني الْوَقْت.", "badTr": "il-ḥaki maʕik nisīni il-waʔt.", "x": "الْحَكي مَعِك نَسّاني الْوَقْت.", "tr": "il-ḥaki maʕik nassāni il-waʔt.", "en": "Talking to you made me forget the time. (to a woman)", "why": "Made me forget: nassāni."},
+    {"lesson": "b1-06-l3", "kind": "order", "en": "My grandmother's memory is better than mine.", "x": "ذاكِرِة سِتّي أَحْسَن مِن ذاكِرْتي", "tr": "zākirit sitti aḥsan min zākirti"},
+    {"lesson": "b1-06-l3", "kind": "choose", "q": "She's a bit dizzy.", "options": ["هِيِّ دايِخ شْوَيّ.", "هِيِّ دايْخة شْوَيّ.", "هِيِّ ضايْعة شْوَيّ."], "optionsTr": ["hiyye dāyikh shwayy.", "hiyye dāykha shwayy.", "hiyye ḍāyʕa shwayy."], "answer": 1, "why": "For a woman: dāykha."}
+  ]
+}

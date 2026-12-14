@@ -1,0 +1,894 @@
+{
+  "id": "b1-14",
+  "band": "B1",
+  "n": 14,
+  "title": "Friends and family",
+  "goal": "Talk about friendship, engagements and weddings as people live them, and about quarrels and making up; follow a family argument and take part without taking sides.",
+  "canDo": ["Talk about friends and what friendship needs (ṣadāʔa, ʕishra, wiʔif maʕ)", "Describe a wedding: the henna night, the procession, the dabke, the hall", "Say what went wrong between two people and how they made up", "Calm someone and help two people make up (hadda, ṣulḥa, rāḍa)", "Follow a family argument and say who wants what"],
+  "voices": [],
+  "lessons": [
+    {
+      "id": "b1-14-l1",
+      "title": "Friends",
+      "canDo": "Talk about friends and what friendship needs, say what went wrong between friends, and say how close you are.",
+      "intro": "The words for friends and what holds them together: friendship, years of closeness, loyalty and frankness; what breaks them (betrayal, jealousy, drifting apart); and the ways of saying how close a friend is.",
+      "words": [
+        {"x": "صَداقة", "tr": "ṣadāʔa", "en": "friendship", "msa": "صَداقَة"},
+        {"x": "عِشْرة", "tr": "ʕishra", "en": "long closeness, years of friendship (ʕishrit ʕumr: a lifelong friendship)", "msa": "عِشْرَة"},
+        {"x": "رْفيق، رِفْقات", "tr": "rfīʔ, rifʔāt", "en": "companion, friend; friends (the ones you grew up with)", "msa": "رَفيق"},
+        {"x": "وَفي، وَفِيّة", "tr": "wafi, wafiyye", "en": "loyal (m, f)", "msa": "وَفِيّ"},
+        {"x": "خان، بِخون", "tr": "khān, bikhūn", "en": "to betray", "msa": "خانَ"},
+        {"x": "خِيانة", "tr": "khiyāne", "en": "betrayal", "msa": "خِيانَة"},
+        {"x": "وِقِف، بوقَف", "tr": "wiʔif, būʔaf", "en": "to stand; to stand by (maʕ: someone)", "msa": "وَقَفَ"},
+        {"x": "غار، بِغار", "tr": "ghār, bighār", "en": "to be jealous (min: of a rival; ʕala: over someone you love)", "msa": "غارَ"},
+        {"x": "غَيْران، غَيْرانة", "tr": "ghayrān, ghayrāne", "en": "jealous (m, f)", "msa": "غَيور"},
+        {"x": "بَعَّد، بِبَعِّد", "tr": "baʕʕad, bibaʕʕid", "en": "to move away, to drift apart (ʕan: from)", "msa": "اِبْتَعَدَ"},
+        {"x": "جَمْعة", "tr": "jamʕa", "en": "a gathering (of friends, of family)", "msa": "تَجَمُّع"},
+        {"x": "صَريح، صَريحة", "tr": "ṣarīḥ, ṣarīḥa", "en": "frank, open (m, f)", "msa": "صَريح"},
+        {"x": "تْفاهَم، بِتْفاهَم", "tr": "tfāham, bitfāham", "en": "to understand each other", "msa": "تَفاهَمَ"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Friend words"},
+        {"t": "p", "html": "<b>صاحْبي</b> (ṣāḥbi), my friend, and <b>صَديق</b> (ṣadīq), friend, are both in use; ṣāḥbi is the word of every day: <b>هاي صاحْبْتي هالة</b> (hāy ṣāḥbti Hāla), this is my friend Hāla. The thing itself, friendship, is <b>صَداقة</b> (ṣadāʔa): <b>صَداقِتْنا مِن زَمان</b> (ṣadāʔitna min zamān), our friendship goes back a long way."},
+        {"t": "p", "html": "<b>عِشْرة</b> (ʕishra) is more than friendship: it is the years you have spent together. <b>بيني وْبينْها عِشْرِة عُمْر</b> (bēni w-bēnha ʕishrit ʕumr), she and I go back a lifetime. Mind the vowels: <b>عَشَرة</b> (ʕashara) is ten."},
+        {"t": "p", "html": "<b>رْفيق</b> (rfīʔ), plural <b>رِفْقات</b> (rifʔāt), is a companion: the friends you grew up with and walked to school with. <b>رِفْقاتي مِن الْمَدْرَسة</b> (rifʔāti min il-madrase), my friends from school. A <b>جَمْعة</b> (jamʕa) is a gathering of friends or family: <b>كانَت جَمْعة حِلْوة</b> (kānat jamʕa ḥilwe), it was a lovely get-together."},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["وَفي، وَفِيّة", "wafi, wafiyye", "loyal"],
+          ["صَريح، صَريحة", "ṣarīḥ, ṣarīḥa", "frank, open"],
+          ["وِقِف مَعي", "wiʔif maʕi", "he stood by me"],
+          ["بوقَف مَعَك", "būʔaf maʕak", "I stand by you (to a man)"],
+          ["تْفاهَمْنا", "tfāhamna", "we understood each other"],
+          ["خان صاحْبُه", "khān ṣāḥbo", "he betrayed his friend"],
+          ["بَعَّد عَنّي", "baʕʕad ʕanni", "he drew away from me"]
+        ]},
+        {"t": "h", "text": "When it goes wrong"},
+        {"t": "p", "html": "<b>غار</b> (ghār, present bighār) is to be jealous. Of a rival, someone who has what you want, it takes <b>مِن</b> (min): <b>بِتْغار مِن أُخْتْها</b> (bitghār min ukhtha), she is jealous of her sister. Over someone you love and are afraid to lose, it takes <b>عَلى</b> (ʕala): <b>بِغار عَليها</b> (bighār ʕalēha), he is jealous over her. The adjective is <b>غَيْران</b> (ghayrān), <b>غَيْرانة</b> (ghayrāne)."},
+        {"t": "p", "html": "A friend who betrays <b>خان</b> (khān, present bikhūn); the betrayal is <b>خِيانة</b> (khiyāne). Friends who slowly stop seeing each other <b>بَعَّدوا عَن بَعْض</b> (baʕʕadu ʕan baʕḍ), drifted apart. With <b>عُمْري ما</b> (ʕumri mā): <b>عُمْري ما خُنْت صاحِب</b> (ʕumri mā khunt ṣāḥib), I have never betrayed a friend."},
+        {"t": "ex", "items": [
+          {"x": "وِقْفَت مَعي لَمّا كُنْت بِالْمُسْتَشْفى.", "tr": "wiʔfat maʕi lamma kunt bil-mustashfa.", "en": "She stood by me when I was in hospital."},
+          {"x": "صاحْبي مِن زَمان، زَيّ أَخوي.", "tr": "ṣāḥbi min zamān, zayy akhūy.", "en": "He's a friend from way back, like a brother to me."},
+          {"x": "بَعَّدْنا عَن بَعْض لَمّا سافَرَت.", "tr": "baʕʕadna ʕan baʕḍ lamma sāfarat.", "en": "We drifted apart when she went abroad."},
+          {"x": "هِيِّ صَريحة، بِتِحْكيلَك الْحَقيقة بِوِجْهَك.", "tr": "hiyye ṣarīḥa, bitiḥkīlak il-ḥaʔīʔa bi-wijhak.", "en": "She's frank; she tells you the truth to your face."}
+        ]},
+        {"t": "h", "text": "How close?"},
+        {"t": "list", "items": ["<b>قَريب مِن قَلْبي</b> (ʔarīb min ʔalbi), <b>قَريبة مِن قَلْبي</b> (ʔarībe min ʔalbi), close to my heart", "<b>صاحْبي مِن زَمان</b> (ṣāḥbi min zamān), a friend from way back", "<b>زَيّ أَخوي</b> (zayy akhūy), <b>زَيّ أُخْتي</b> (zayy ukhti), like a brother, like a sister", "<b>عِشْرِة عُمْر</b> (ʕishrit ʕumr), a lifelong friendship", "<b>بِنِتْفاهَم مِن غير حَكي</b> (binitfāham min ghēr ḥaki), we understand each other without words"]},
+        {"t": "note", "html": "<b>هِيِّ صَداقْتي</b> for she's my friend: <b>هِيِّ صاحْبْتي</b>; ṣadāʔa is the friendship, not the friend.<br><b>بِتْغار عَلى أُخْتْها</b> for she's jealous of her sister: <b>بِتْغار مِن أُخْتْها</b>; ʕala is for someone you love."}
+      ],
+      "rules": ["ṣāḥbi, ṣāḥbti (صاحْبْتي) is the friend of every day; ṣadāʔa (صَداقة) is friendship", "wiʔif maʕ (وِقِف مَعي): stood by; the present is būʔaf maʕ", "ghār min (غار مِن): jealous of a rival; ghār ʕala (غار عَلى): jealous over someone you love", "baʕʕad ʕan (بَعَّد عَن): drew away from; tfāham (تْفاهَم): understood each other, present binitfāham"],
+      "sets": [
+        {"kind": "choose", "title": "What does it mean?", "items": [
+          {"q": "What did Hāla do?", "x": "هالة وِقْفَت مَعي لَمّا كُنْت مَريضة.", "tr": "Hāla wiʔfat maʕi lamma kunt marīḍa.", "options": ["she stood by me when I was ill", "she stood next to me at the doctor's", "she stopped visiting me when I was ill"], "answer": 0, "why": "wiʔfat maʕi = she stood by me."},
+          {"q": "What is the speaker saying about Sāra?", "x": "سارة بِتْغار مِن أُخْتْها الزّْغيرة.", "tr": "Sāra bitghār min ukhtha iz-zghīre.", "options": ["Sāra is jealous of her little sister", "Sāra looks after her little sister", "Sāra is proud of her little sister"], "answer": 0, "why": "ghār min = jealous of."},
+          {"q": "What happened?", "x": "بَعَّدْنا عَن بَعْض لَمّا سافَرَت.", "tr": "baʕʕadna ʕan baʕḍ lamma sāfarat.", "options": ["we drifted apart when she went abroad", "we made up when she came back", "we went abroad together"], "answer": 0, "why": "baʕʕadna ʕan baʕḍ = we drifted apart."},
+          {"q": "What does the speaker mean?", "x": "بيني وْبينُه عِشْرِة عُمْر.", "tr": "bēni w-bēno ʕishrit ʕumr.", "options": ["we have been close all our lives", "we met ten years ago", "we live ten minutes apart"], "answer": 0, "why": "ʕishra is years of closeness; ʕashara is ten."},
+          {"q": "What are they like?", "x": "إِحْنا بِنِتْفاهَم مِن غير حَكي.", "tr": "iḥna binitfāham min ghēr ḥaki.", "options": ["they understand each other without words", "they don't speak to each other", "they argue all the time"], "answer": 0, "why": "binitfāham = we understand each other."},
+          {"q": "He's very loyal.", "options": ["هُوِّ كْتير وَفي.", "هُوِّ كْتير صَريح.", "هُوِّ كْتير غَيْران."], "optionsTr": ["huwwe ktīr wafi.", "huwwe ktīr ṣarīḥ.", "huwwe ktīr ghayrān."], "answer": 0, "why": "Loyal: wafi; ṣarīḥ is frank, ghayrān jealous."},
+          {"q": "She betrayed her friend.", "options": ["خانَت صاحْبِتْها.", "خافَت مِن صاحْبِتْها.", "زارَت صاحْبِتْها."], "optionsTr": ["khānat ṣāḥbitha.", "khāfat min ṣāḥbitha.", "zārat ṣāḥbitha."], "answer": 0, "why": "khān, khānat = betrayed; khāf = was afraid."},
+          {"q": "a gathering of friends", "options": ["جَمْعِة رِفْقات", "عِشْرِة رِفْقات", "خِيانِة رِفْقات"], "optionsTr": ["jamʕit rifʔāt", "ʕishrit rifʔāt", "khiyānit rifʔāt"], "answer": 0, "why": "A gathering: jamʕa."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "صاحْبي ___ مَعي لَمّا كُنْت بِالْمُسْتَشْفى.", "qTr": "ṣāḥbi ___ maʕi lamma kunt bil-mustashfa.", "x": "وِقِف", "tr": "wiʔif", "en": "My friend stood by me when I was in hospital.", "why": "Stood by: wiʔif maʕ."},
+          {"q": "رولا ___ مِن أُخْتْها.", "qTr": "Rūla ___ min ukhtha.", "x": "غَيْرانة", "tr": "ghayrāne", "en": "Rūla is jealous of her sister.", "why": "A woman: ghayrāne, with min for a rival."},
+          {"q": "بَعْد الْجامْعة ___ عَن بَعْض.", "qTr": "baʕd il-jāmʕa ___ ʕan baʕḍ.", "x": "بَعَّدْنا", "tr": "baʕʕadna", "en": "After university we drifted apart.", "why": "We drifted apart: baʕʕadna, with the doubled ʕ."},
+          {"q": "هالة ___، بِتِحْكيلَك كُلّ إِشي بِوِجْهَك.", "qTr": "Hāla ___, bitiḥkīlak kull ishi bi-wijhak.", "x": "صَريحة", "tr": "ṣarīḥa", "en": "Hāla is frank; she tells you everything to your face.", "why": "A woman: ṣarīḥa."},
+          {"q": "عُمْرُه ما ___ صاحْبُه.", "qTr": "ʕumro mā ___ ṣāḥbo.", "x": "خان", "tr": "khān", "en": "He has never betrayed his friend.", "why": "ʕumro mā + past = never; betrayed: khān."},
+          {"q": "___ أَصْعَب إِشي بين الرِّفْقات.", "qTr": "___ aṣʕab ishi bēn ir-rifʔāt.", "x": "الْخِيانة", "tr": "il-khiyāne", "en": "Betrayal is the hardest thing between friends.", "why": "Betrayal: khiyāne."},
+          {"q": "كانَت ___ حِلْوة، كُلّ الرِّفْقات إِجوا.", "qTr": "kānat ___ ḥilwe, kull ir-rifʔāt iju.", "x": "جَمْعة", "tr": "jamʕa", "en": "It was a lovely gathering; all the friends came.", "why": "A gathering: jamʕa."},
+          {"q": "أَنا وْهالة ___ مِن أَوَّل يوم.", "qTr": "ana w-Hāla ___ min awwal yōm.", "x": "تْفاهَمْنا", "tr": "tfāhamna", "en": "Hāla and I understood each other from the first day.", "why": "We understood each other: tfāhamna."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "He stood by me.", "x": "وِقِف مَعي.", "tr": "wiʔif maʕi.", "why": "Stood by: wiʔif maʕ."},
+          {"en": "She's jealous of her friend.", "x": "بِتْغار مِن صاحْبِتْها.", "tr": "bitghār min ṣāḥbitha.", "alts": ["هِيِّ غَيْرانة مِن صاحْبِتْها."], "altsTr": ["hiyye ghayrāne min ṣāḥbitha."], "why": "Of a rival: ghār min."},
+          {"en": "We drifted apart.", "x": "بَعَّدْنا عَن بَعْض.", "tr": "baʕʕadna ʕan baʕḍ.", "why": "baʕʕad ʕan."},
+          {"en": "Hāla and I go back a lifetime.", "x": "بيني وْبين هالة عِشْرِة عُمْر.", "tr": "bēni w-bēn Hāla ʕishrit ʕumr.", "why": "A lifelong friendship: ʕishrit ʕumr."},
+          {"en": "He's loyal and frank.", "x": "هُوِّ وَفي وْصَريح.", "tr": "huwwe wafi w-ṣarīḥ.", "why": "wafi, ṣarīḥ."},
+          {"en": "She's close to my heart.", "x": "هِيِّ قَريبة مِن قَلْبي.", "tr": "hiyye ʔarībe min ʔalbi.", "why": "A woman: ʔarībe."},
+          {"en": "We understand each other.", "x": "إِحْنا بِنِتْفاهَم.", "tr": "iḥna binitfāham.", "alts": ["بِنِتْفاهَم."], "altsTr": ["binitfāham."], "why": "We: binitfāham."},
+          {"en": "He's like a brother to me.", "x": "هُوِّ زَيّ أَخوي.", "tr": "huwwe zayy akhūy.", "alts": ["زَيّ أَخوي."], "altsTr": ["zayy akhūy."], "why": "Like: zayy."}
+        ]},
+        {"kind": "match", "title": "Match", "items": [
+          {"x": "صَداقة", "tr": "ṣadāʔa", "en": "friendship"},
+          {"x": "عِشْرة", "tr": "ʕishra", "en": "years of closeness"},
+          {"x": "خِيانة", "tr": "khiyāne", "en": "betrayal"},
+          {"x": "جَمْعة", "tr": "jamʕa", "en": "a gathering"},
+          {"x": "غَيْران", "tr": "ghayrān", "en": "jealous"},
+          {"x": "وَفي", "tr": "wafi", "en": "loyal"}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {
+            "prompt": "Write about your best friend in three sentences: how long you have known each other, what he or she is like, and a time he or she stood by you.",
+            "checks": [
+              {"label": "what your friend is like: wafi, ṣarīḥ", "type": "contains", "any": ["وَفي", "وَفِيّة", "صَريح", "صَريحة"]},
+              {"label": "stood by: wiʔif maʕ", "type": "contains", "any": ["وِقِف", "وِقْفَت", "بوقَف", "بْتوقَف"]},
+              {"label": "three sentences", "type": "minSentences", "n": 3}
+            ],
+            "model": "صاحْبْتي سارة مِن زَمان، مِن الْمَدْرَسة، وْبيني وْبينْها عِشْرِة عُمْر. هِيِّ وَفِيّة وْصَريحة، وْبِنِتْفاهَم مِن غير حَكي. لَمّا خْسِرْت شُغْلي، وِقْفَت مَعي، وْكانَت تِحْكي مَعي كُلّ يوم.",
+            "modelTr": "ṣāḥbti Sāra min zamān, min il-madrase, w-bēni w-bēnha ʕishrit ʕumr. hiyye wafiyye w-ṣarīḥa, w-binitfāham min ghēr ḥaki. lamma khsirt shughli, wiʔfat maʕi, w-kānat tiḥki maʕi kull yōm."
+          }
+        ]}
+      ]
+    },
+    {
+      "id": "b1-14-l2",
+      "title": "Engagements and weddings",
+      "canDo": "Describe a Jordanian wedding as people live it: the contract, the henna night, the procession, the dabke and the hall; and give the right wish.",
+      "intro": "How a wedding goes in Amman after the khuṭbe and the jāha: the contract, the gift and the furniture, the henna night, the procession with drums, the hall, the dabke and the ululations, and what to say to the families.",
+      "words": [
+        {"x": "كَتْب الْكِتاب", "tr": "katb il-kitāb", "en": "the marriage contract (signed before the wedding)", "msa": "عَقْد الْقِران"},
+        {"x": "مَهْر", "tr": "mahr", "en": "bride gift (agreed by the families)", "msa": "مَهْر"},
+        {"x": "عَفْش", "tr": "ʕafsh", "en": "furniture (of a home)", "msa": "أَثاث"},
+        {"x": "حِنّة", "tr": "ḥinne", "en": "henna; the henna night", "msa": "حِنَّاء"},
+        {"x": "زَفّة", "tr": "zaffe", "en": "wedding procession", "msa": "زَفَّة"},
+        {"x": "قاعة", "tr": "ʔāʕa", "en": "hall (for weddings)", "msa": "قاعَة"},
+        {"x": "دَبْكة", "tr": "dabke", "en": "dabke (the line dance)", "msa": "دَبْكَة"},
+        {"x": "رَقَص، بِرْقُص", "tr": "raʔaṣ, birʔuṣ", "en": "to dance", "msa": "رَقَصَ"},
+        {"x": "زَغْرودة، زَغاريد", "tr": "zaghrūde, zaghārīd", "en": "ululation, ululations", "msa": "زَغْرودَة"},
+        {"x": "زَغْرَت، بِزَغْرِت", "tr": "zaghrat, bizaghrit", "en": "to ululate", "msa": "زَغْرَدَ"},
+        {"x": "الْعِرْسان", "tr": "il-ʕirsān", "en": "the bride and groom, the couple", "msa": "الْعَروسان"},
+        {"x": "بَدْلة", "tr": "badle", "en": "suit", "msa": "بَدْلَة"},
+        {"x": "طَرْحة", "tr": "ṭarḥa", "en": "veil (of a bride)", "msa": "طَرْحَة"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "From the jāha to the hall"},
+        {"t": "p", "html": "After the <b>جاهة</b> (jāha) the families agree on the <b>مَهْر</b> (mahr), the groom's gift to the bride, and on the <b>عَفْش</b> (ʕafsh), the furniture of the new home. Then comes <b>كَتْب الْكِتاب</b> (katb il-kitāb), the marriage contract, often at home with the two families. From that day the couple are married on paper; the wedding, <b>الْعُرْس</b> (il-ʕurs), can come months later."},
+        {"t": "p", "html": "The night before the wedding is the <b>حِنّة</b> (ḥinne), the henna night: the bride, her friends and the women of the family, songs and henna on the hands. On the night itself the groom comes with the <b>زَفّة</b> (zaffe), a procession with drums and singing, to the <b>قاعة</b> (ʔāʕa), the hall. There people dance <b>دَبْكة</b> (dabke) in a line, holding hands, and the women ululate: <b>زَغْرَتَت</b> (zaghratat), she ululated. One ululation is a <b>زَغْرودة</b> (zaghrūde), many are <b>زَغاريد</b> (zaghārīd)."},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["الْعُرْس", "il-ʕurs", "the wedding"],
+          ["الْعِرْسان", "il-ʕirsān", "the bride and groom"],
+          ["الْعَريس", "il-ʕarīs", "the groom"],
+          ["الْعَروس", "il-ʕarūs", "the bride"],
+          ["بَدْلِة الْعَريس", "badlit il-ʕarīs", "the groom's suit"],
+          ["طَرْحِة الْعَروس", "ṭarḥit il-ʕarūs", "the bride's veil"],
+          ["رَقَصوا دَبْكة", "raʔaṣu dabke", "they danced dabke"]
+        ]},
+        {"t": "h", "text": "What to say"},
+        {"t": "p", "html": "To the families: <b>مَبْروك</b> (mabrūk), and they answer <b>اللَّه يْبارِك فيك</b> (alla ybārik fīk). Before a wedding, or at an engagement, there is a second wish: <b>اللَّه يْتَمِّم عَلى خير</b> (alla ytammim ʕala khēr), may it all go well; the answer is amen, or <b>اللَّه يْبارِك فيك</b> (alla ybārik fīk; to a woman fīki). And to the young people still single: <b>عُقْبالَك</b> (ʕuʔbālak; to a woman ʕuʔbālik)."},
+        {"t": "ex", "items": [
+          {"x": "صار الْعُرْس بِالْقاعة، وِالْحِنّة بِالْبيت.", "tr": "ṣār il-ʕurs bil-ʔāʕa, w-il-ḥinne bil-bēt.", "en": "The wedding was in the hall, and the henna night at home."},
+          {"x": "رَقَصْنا دَبْكة لَنُصّ اللّيل.", "tr": "raʔaṣna dabke la-nuṣṣ il-lēl.", "en": "We danced dabke until midnight."},
+          {"x": "إِمّ الْعَروس زَغْرَتَت أَوَّل وَحْدة.", "tr": "Imm il-ʕarūs zaghratat awwal waḥde.", "en": "The bride's mother was the first to ululate."},
+          {"x": "كَتَبوا الْكِتاب، بَسّ الْعُرْس بَعْد شَهْرين.", "tr": "katabu il-kitāb, bass il-ʕurs baʕd shahrēn.", "en": "They've signed the contract, but the wedding is in two months."}
+        ]},
+        {"t": "note", "html": "<b>الْعِرْسان كان حِلو</b> for the wedding was lovely: <b>الْعُرْس كان حِلو</b>; il-ʕirsān are the couple.<br><b>لِعِبْنا دَبْكة</b> for we danced dabke: <b>رَقَصْنا دَبْكة</b>; dabke is danced, not played."}
+      ],
+      "rules": ["before the wedding: katb il-kitāb (كَتْب الْكِتاب), the mahr (مَهْر) and the ʕafsh (عَفْش)", "the henna night (الْحِنّة), then the procession (الزَّفّة) to the hall (الْقاعة)", "dabke is danced: raʔaṣna dabke (رَقَصْنا دَبْكة); she ululated: zaghratat (زَغْرَتَت)", "il-ʕurs (الْعُرْس) the wedding, il-ʕirsān (الْعِرْسان) the couple, il-ʕarūs (الْعَروس) the bride", "wishes: mabrūk (مَبْروك); before it: alla ytammim ʕala khēr (اللَّه يْتَمِّم عَلى خير)"],
+      "sets": [
+        {"kind": "choose", "title": "What does it mean?", "items": [
+          {"q": "When was the henna night?", "x": "الْحِنّة كانَت يوم الْجُمْعة بِاللّيل.", "tr": "il-ḥinne kānat yōm il-jumʕa bil-lēl.", "options": ["on Friday night", "on Saturday night", "on Friday morning"], "answer": 0, "why": "yōm il-jumʕa bil-lēl = on Friday night."},
+          {"q": "What did the groom wear?", "x": "الْعَريس لَبَس بَدْلة سودا.", "tr": "il-ʕarīs labas badle sōda.", "options": ["a black suit", "a black veil", "a white suit"], "answer": 0, "why": "badle sōda = a black suit."},
+          {"q": "What did they do?", "x": "رَقَصوا دَبْكة لَنُصّ اللّيل.", "tr": "raʔaṣu dabke la-nuṣṣ il-lēl.", "options": ["they danced dabke until midnight", "they sang until midnight", "they ate until midnight"], "answer": 0, "why": "raʔaṣu = they danced."},
+          {"q": "What did the bride's mother do when the procession arrived?", "x": "إِمّ الْعَروس زَغْرَتَت لَمّا وِصْلَت الزَّفّة.", "tr": "Imm il-ʕarūs zaghratat lamma wiṣlat iz-zaffe.", "options": ["she ululated", "she cried", "she danced"], "answer": 0, "why": "zaghratat = she ululated."},
+          {"q": "Where are they now?", "x": "كَتَبوا الْكِتاب، بَسّ الْعُرْس بَعْد شَهْرين.", "tr": "katabu il-kitāb, bass il-ʕurs baʕd shahrēn.", "options": ["married on paper; the wedding is in two months", "engaged; the contract is in two months", "married two months ago"], "answer": 0, "why": "katb il-kitāb is the contract; the wedding comes later."},
+          {"q": "the furniture of the new home", "options": ["الْعَفْش", "الْمَهْر", "الطَّرْحة"], "optionsTr": ["il-ʕafsh", "il-mahr", "iṭ-ṭarḥa"], "answer": 0, "why": "ʕafsh = furniture; mahr = the bride gift; ṭarḥa = the veil."},
+          {"q": "What do you say to the groom's family before the wedding?", "options": ["اللَّه يْتَمِّم عَلى خير.", "عَظَّم اللَّه أَجْرْكُم.", "الْحَمْدِ لِلَّه عَالسَّلامة."], "optionsTr": ["alla ytammim ʕala khēr.", "ʕaẓẓam alla ajrkum.", "il-ḥamdi lilla ʕas-salāme."], "answer": 0, "why": "ʕaẓẓam alla ajrakum is for a death; il-ḥamdi lilla ʕas-salāme for someone back safe."},
+          {"q": "The wedding was in the hall.", "options": ["صار الْعُرْس بِالْقاعة.", "صار الْعَريس بِالْقاعة.", "صارَت الْحِنّة بِالْقاعة."], "optionsTr": ["ṣār il-ʕurs bil-ʔāʕa.", "ṣār il-ʕarīs bil-ʔāʕa.", "ṣārat il-ḥinne bil-ʔāʕa."], "answer": 0, "why": "The wedding: il-ʕurs."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "اللّيلة ___ الْعَروس مَع صاحْباتْها.", "qTr": "il-lēle ___ il-ʕarūs maʕ ṣāḥbātha.", "x": "حِنِّة", "tr": "ḥinnit", "en": "Tonight is the bride's henna night with her friends.", "why": "The henna night of the bride: ḥinnit il-ʕarūs."},
+          {"q": "إِجَت ___ مَع الطّْبول.", "qTr": "ijat ___ maʕ iṭ-ṭbūl.", "x": "الزَّفّة", "tr": "iz-zaffe", "en": "The procession came with the drums.", "why": "The procession: iz-zaffe."},
+          {"q": "كُلّ النّاس ___ دَبْكة.", "qTr": "kull in-nās ___ dabke.", "x": "رَقَصوا", "tr": "raʔaṣu", "en": "Everyone danced dabke.", "why": "kull in-nās takes they: raʔaṣu."},
+          {"q": "الْعَروس لَبْسَت ___ بيضا.", "qTr": "il-ʕarūs labsat ___ bēḍa.", "x": "طَرْحة", "tr": "ṭarḥa", "en": "The bride wore a white veil.", "why": "A veil: ṭarḥa."},
+          {"q": "سِتّي ___ أَحْلى زَغْرودة.", "qTr": "sitti ___ aḥla zaghrūde.", "x": "زَغْرَتَت", "tr": "zaghratat", "en": "My grandmother gave the best ululation.", "why": "She ululated: zaghratat."},
+          {"q": "___ الْعُرْس قَريبة مِن الدُّوّار السّابِع.", "qTr": "___ il-ʕurs ʔarībe min id-duwwār is-sābiʕ.", "x": "قاعِة", "tr": "ʔāʕit", "en": "The wedding hall is near the seventh circle.", "why": "The hall of the wedding: ʔāʕit il-ʕurs."},
+          {"q": "___ وِالْعَفْش عَلى أَهْل الْعَريس.", "qTr": "___ w-il-ʕafsh ʕala ahl il-ʕarīs.", "x": "الْمَهْر", "tr": "il-mahr", "en": "The bride gift and the furniture are for the groom's family to pay.", "why": "The bride gift: il-mahr."},
+          {"q": "بَيان وْحُسام أَحْلى ___ شُفْتْهُم.", "qTr": "Bayān w-Ḥusām aḥla ___ shufthum.", "x": "عِرْسان", "tr": "ʕirsān", "en": "Bayān and Ḥusām are the loveliest couple I've seen.", "why": "The couple: ʕirsān."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "We danced dabke.", "x": "رَقَصْنا دَبْكة.", "tr": "raʔaṣna dabke.", "why": "Danced: raʔaṣ."},
+          {"en": "The wedding was in the hall.", "x": "صار الْعُرْس بِالْقاعة.", "tr": "ṣār il-ʕurs bil-ʔāʕa.", "alts": ["كان الْعُرْس بِالْقاعة.", "الْعُرْس كان بِالْقاعة."], "altsTr": ["kān il-ʕurs bil-ʔāʕa.", "il-ʕurs kān bil-ʔāʕa."], "why": "The wedding: il-ʕurs; ṣār or kān."},
+          {"en": "The henna night is on Friday.", "x": "الْحِنّة يوم الْجُمْعة.", "tr": "il-ḥinne yōm il-jumʕa.", "why": "The henna night: il-ḥinne."},
+          {"en": "The groom wore a suit.", "x": "الْعَريس لَبَس بَدْلة.", "tr": "il-ʕarīs labas badle.", "why": "Wore: labas."},
+          {"en": "May it all go well.", "x": "اللَّه يْتَمِّم عَلى خير.", "tr": "alla ytammim ʕala khēr.", "why": "The wish before a wedding."},
+          {"en": "The women ululated.", "x": "النِّسْوان زَغْرَتوا.", "tr": "in-niswān zaghratu.", "alts": ["السِّتّات زَغْرَتوا."], "altsTr": ["is-sittāt zaghratu."], "why": "They ululated: zaghratu."},
+          {"en": "They signed the marriage contract.", "x": "كَتَبوا الْكِتاب.", "tr": "katabu il-kitāb.", "why": "The contract: katb il-kitāb."},
+          {"en": "The bride's veil was white.", "x": "طَرْحِة الْعَروس كانَت بيضا.", "tr": "ṭarḥit il-ʕarūs kānat bēḍa.", "why": "ṭarḥa becomes ṭarḥit before il-ʕarūs."}
+        ]},
+        {"kind": "match", "title": "Match", "items": [
+          {"x": "زَفّة", "tr": "zaffe", "en": "procession"},
+          {"x": "عَفْش", "tr": "ʕafsh", "en": "furniture"},
+          {"x": "مَهْر", "tr": "mahr", "en": "bride gift"},
+          {"x": "قاعة", "tr": "ʔāʕa", "en": "hall"},
+          {"x": "طَرْحة", "tr": "ṭarḥa", "en": "veil"},
+          {"x": "بَدْلة", "tr": "badle", "en": "suit"}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {
+            "prompt": "Describe a wedding you went to in three sentences: where it was, what the couple wore, and what people did.",
+            "checks": [
+              {"label": "a wedding word", "type": "contains", "any": ["عُرْس", "الْعُرْس", "الْعِرْسان", "قاعة", "زَفّة", "دَبْكة", "الْعَروس", "الْعَريس"]},
+              {"label": "something in the past: raʔaṣ, labas, ṣār", "type": "contains", "any": ["رَقَصْنا", "رَقَصوا", "رَقَصْت", "لَبْسَت", "لَبَس", "صار", "كان"]},
+              {"label": "three sentences", "type": "minSentences", "n": 3}
+            ],
+            "model": "رُحْت عَلى عُرْس بِنْت خالْتي بِبْريسْتول السَّنة الْماضْية. صار الْعُرْس بِقاعة كْبيرة، وِالْعَروس لَبْسَت طَرْحة طَويلة، وِالْعَريس بَدْلة سودا. ما كان في دَبْكة، بَسّ رَقَصْنا لَنُصّ اللّيل.",
+            "modelTr": "ruḥt ʕala ʕurs bint khālti bi-Brīstōl is-sane il-māḍye. ṣār il-ʕurs bi-ʔāʕa kbīre, w-il-ʕarūs labsat ṭarḥa ṭawīle, w-il-ʕarīs badle sōda. mā kān fī dabke, bass raʔaṣna la-nuṣṣ il-lēl."
+          }
+        ]}
+      ]
+    },
+    {
+      "id": "b1-14-l3",
+      "title": "Quarrels and making up",
+      "canDo": "Say what went wrong between two people and how they made up; calm someone down and help two people make up.",
+      "intro": "A row and its end: the words for a quarrel, for not speaking, for anger and hurt; then the ways people calm each other and make up in Amman: a hug, a kiss on the head, a box of sweets. And advice to a friend, with lāzim, bijūz, ʕashān and yā rēt.",
+      "words": [
+        {"x": "خْناقة", "tr": "khnāʔa", "en": "a row, a quarrel", "msa": "شِجار"},
+        {"x": "صُلْحة", "tr": "ṣulḥa", "en": "making up, reconciliation", "msa": "صُلْح"},
+        {"x": "قاطَع، بِقاطِع", "tr": "ʔāṭaʕ, biʔāṭiʕ", "en": "to stop speaking to; to boycott", "msa": "قاطَعَ"},
+        {"x": "عَنيد، عَنيدة", "tr": "ʕanīd, ʕanīde", "en": "stubborn (m, f)", "msa": "عَنيد"},
+        {"x": "غَضْبان، غَضْبانة", "tr": "ghaḍbān, ghaḍbāne", "en": "angry (m, f)", "msa": "غاضِب"},
+        {"x": "إِهانة", "tr": "ihāne", "en": "an insult", "msa": "إِهانَة"},
+        {"x": "عَزّ، بِعِزّ", "tr": "ʕazz, biʕizz", "en": "to be dear; to hurt (ʕazz ʕalayy: it hurt me, from someone dear)", "msa": "عَزَّ"},
+        {"x": "هَدّى، بِهَدّي", "tr": "hadda, bihaddi", "en": "to calm (someone) down", "msa": "هَدَّأَ"},
+        {"x": "طَبْطَب، بِطَبْطِب", "tr": "ṭabṭab, biṭabṭib", "en": "to pat, to comfort (ʕala)", "msa": "رَبَّتَ"},
+        {"x": "ضَمّ، بِضُمّ", "tr": "ḍamm, biḍumm", "en": "to hug", "msa": "عانَقَ"},
+        {"x": "باس، بِبوس", "tr": "bās, bibūs", "en": "to kiss", "msa": "قَبَّلَ"},
+        {"x": "راضى، بِراضي", "tr": "rāḍa, birāḍi", "en": "to make up with, to win back (someone)", "msa": "صالَحَ"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "A row"},
+        {"t": "p", "html": "A row is a <b>خْناقة</b> (khnāʔa): <b>صارَت خْناقة</b> (ṣārat khnāʔa), a row broke out. The verb: <b>تْخانَقوا</b> (tkhānaʔu), they had a row. After a row people often stop speaking: <b>قاطَع</b> (ʔāṭaʕ, present biʔāṭiʕ). <b>قاطَعَت أَخوها</b> (ʔāṭaʕat akhūha), she stopped speaking to her brother. Someone who will not give in is <b>عَنيد</b> (ʕanīd), <b>عَنيدة</b> (ʕanīde)."},
+        {"t": "p", "html": "Upset, angry, hurt: <b>زَعْلان</b> (zaʕlān) is upset, hurt, and is the word you will hear most; <b>غَضْبان</b> (ghaḍbān) is angry, now; <b>عَصَبي</b> (ʕaṣabi) is someone who gets angry easily. A hard word is an <b>إِهانة</b> (ihāne), an insult. When it hurts more because of who said it, people say <b>عَزّ عَلَيّ</b> (ʕazz ʕalayy): <b>عَزّ عَلَيّ مِنَّك</b> (ʕazz ʕalayy minnak), it hurt me, coming from you. ʕazz is also to be dear: the hurt is big because the person is dear."},
+        {"t": "h", "text": "Calming and making up"},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["هَدّي حالَك", "haddi ḥālak", "calm down (to a man)"],
+          ["هَدّي حالِك", "haddi ḥālik", "calm down (to a woman)"],
+          ["هَدّوا حالْكُم", "haddu ḥālkum", "calm down (to two or more)"],
+          ["طَبْطَب عَليها", "ṭabṭab ʕalēha", "he patted her, comforted her"],
+          ["ضَمّْها", "ḍammha", "he hugged her"],
+          ["باس راسُه", "bās rāso", "he kissed his head (sorry, respect)"],
+          ["راضاها", "rāḍāha", "he made up with her, won her back"],
+          ["تْصالَحوا", "tṣālaḥu", "they made up"]
+        ]},
+        {"t": "p", "html": "<b>صُلْحة</b> (ṣulḥa) is making up, and in Amman it often comes with something sweet: a box of knāfe, a tray of sweets. <b>راضى</b> (rāḍa) is what the one in the wrong does: he goes to the other and wins her back: <b>راح راضاها</b> (rāḥ rāḍāha). It takes the person straight, with no maʕ. Take care: <b>رِضي</b> (riḍi) is to agree, another verb. To kiss someone's head, <b>باس راسُه</b> (bās rāso), is to say sorry to an older person, or to honour them."},
+        {"t": "h", "text": "Advice to a friend"},
+        {"t": "p", "html": "After lāzim, bijūz, ʕashān and yā rēt the verb is the present with no b-: <b>لازِم تْراضيه</b> (lāzim trāḍīh), you have to make up with him; <b>بِجوز يْكون زَعْلان</b> (bijūz ykūn zaʕlān), maybe he's upset; <b>عَشان تِرْتاحي</b> (ʕashān tirtāḥi), so you can rest easy; <b>يا ريت تِحْكي مَعُه</b> (yā rēt tiḥki maʕo), I wish you'd talk to him."},
+        {"t": "ex", "items": [
+          {"x": "صارَت خْناقة بين طارِق وْلينا عَالْعَشا.", "tr": "ṣārat khnāʔa bēn Ṭāriʔ w-Līna ʕal-ʕasha.", "en": "A row broke out between Ṭāriq and Līna at dinner."},
+          {"x": "قاطَعوا بَعْض تَلات تِيّام.", "tr": "ʔāṭaʕu baʕḍ talāt tiyyām.", "en": "They didn't speak to each other for three days."},
+          {"x": "راحَت عِنْدُه بِعُلْبِة حِلو، وْتْصالَحوا.", "tr": "rāḥat ʕindo bi-ʕulbit ḥilu, w-tṣālaḥu.", "en": "She went to him with a box of sweets, and they made up."},
+          {"x": "ضَمَّتُه وْطَبْطَبَت عَليه.", "tr": "ḍammato w-ṭabṭabat ʕalē.", "en": "She hugged him and patted him."}
+        ]},
+        {"t": "note", "html": "<b>راضى مَع أُخْتُه</b> for he made up with his sister: <b>راضى أُخْتُه</b>, with no maʕ.<br><b>هَدّي حالَك</b> said to Līna: to a woman it is haddi ḥālik, with -ik."}
+      ],
+      "rules": ["ṣārat khnāʔa (صارَت خْناقة): a row broke out; ʔāṭaʕ (قاطَع): stopped speaking to; zaʕlān upset, ghaḍbān (غَضْبان) angry now", "ʕazz ʕalayy minnak (عَزّ عَلَيّ مِنَّك): it hurt me, coming from you", "calm down: haddi ḥālak to a man, haddi ḥālik (هَدّي حالِك) to a woman, haddu ḥālkum to two or more", "rāḍa (راضى) + the person, with no maʕ: rāḥ rāḍāha; making up is ṣulḥa (صُلْحة)", "lāzim, bijūz, ʕashān, yā rēt + the present with no b-: lāzim trāḍīh (لازِم تْراضيه)"],
+      "sets": [
+        {"kind": "choose", "title": "What does it mean?", "items": [
+          {"q": "What happened at dinner?", "x": "صارَت خْناقة عَالْعَشا، وْلينا قامَت وْراحَت.", "tr": "ṣārat khnāʔa ʕal-ʕasha, w-Līna ʔāmat w-rāḥat.", "options": ["a row broke out, and Līna got up and left", "Līna made up with everyone", "Līna cooked dinner and left"], "answer": 0, "why": "ṣārat khnāʔa = a row broke out; ʔāmat w-rāḥat = she got up and left."},
+          {"q": "What did she do?", "x": "قاطَعَت أَخوها أُسْبوع.", "tr": "ʔāṭaʕat akhūha usbūʕ.", "options": ["she didn't speak to her brother for a week", "she stayed with her brother for a week", "she rang her brother every day for a week"], "answer": 0, "why": "ʔāṭaʕ = stopped speaking to."},
+          {"q": "What does Līna mean?", "x": "عَزّ عَلَيّ مِنَّك يا طارِق.", "tr": "ʕazz ʕalayy minnak yā Ṭāriʔ.", "options": ["it hurt me, coming from you, Ṭāriq", "you are dear to me, Ṭāriq", "I'm angry with everyone, Ṭāriq"], "answer": 0, "why": "ʕazz ʕalayy minnak = it hurt me, from you of all people."},
+          {"q": "What did she do?", "x": "ضَمَّت أِمّْها وْباسَت إيدْها.", "tr": "ḍammat immha w-bāsat īdha.", "options": ["she hugged her mother and kissed her hand", "she helped her mother and held her hand", "she rang her mother and said sorry"], "answer": 0, "why": "ḍammat = she hugged; bāsat = she kissed."},
+          {"q": "What is the advice?", "x": "لا تْكوني عَنيدة، احْكي مَعُه.", "tr": "la tkūni ʕanīde, iḥki maʕo.", "options": ["don't be stubborn, talk to him", "don't be angry, leave him", "don't be jealous, forget him"], "answer": 0, "why": "ʕanīde = stubborn."},
+          {"q": "Calm down. (to a woman)", "options": ["هَدّي حالِك.", "هَدّي حالَك.", "هَدّوا حالْكُم."], "optionsTr": ["haddi ḥālik.", "haddi ḥālak.", "haddu ḥālkum."], "answer": 0, "why": "To a woman: ḥālik; ḥālak is to a man, ḥālkum to two or more."},
+          {"q": "He made up with his sister.", "options": ["راضى أُخْتُه.", "راضى مَع أُخْتُه.", "رِضي أُخْتُه."], "optionsTr": ["rāḍa ukhto.", "rāḍa maʕ ukhto.", "riḍi ukhto."], "answer": 0, "why": "rāḍa takes the person with no maʕ; riḍi is to agree."},
+          {"q": "He kissed his grandfather's head.", "options": ["باس راس جِدُّه.", "بَسّ راس جِدُّه.", "باس إيد جِدُّه."], "optionsTr": ["bās rās jiddo.", "bass rās jiddo.", "bās īd jiddo."], "answer": 0, "why": "Kissed: bās; his head: rāso, rās jiddo."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "صارَت ___ كْبيرة بينْهُم.", "qTr": "ṣārat ___ kbīre bēnhum.", "x": "خْناقة", "tr": "khnāʔa", "en": "A big row broke out between them.", "why": "A row: khnāʔa."},
+          {"q": "لينا ___ طارِق تَلات تِيّام.", "qTr": "Līna ___ Ṭāriʔ talāt tiyyām.", "x": "قاطَعَت", "tr": "ʔāṭaʕat", "en": "Līna didn't speak to Ṭāriq for three days.", "why": "She stopped speaking to: ʔāṭaʕat."},
+          {"q": "طارِق راح عِنْد أُخْتُه عَشان ___.", "qTr": "Ṭāriʔ rāḥ ʕind ukhto ʕashān ___.", "x": "يْراضيها", "tr": "yrāḍīha", "en": "Ṭāriq went to his sister to make up with her.", "why": "ʕashān + the present with no b-; rāḍa + her."},
+          {"q": "يا لينا، ___ حالِك وِاحْكي مَعي.", "qTr": "yā Līna, ___ ḥālik w-iḥki maʕi.", "x": "هَدّي", "tr": "haddi", "en": "Līna, calm down and talk to me.", "why": "Calm down: haddi ḥālik."},
+          {"q": "اللّي حَكاه كان ___، مِش نُكْتة.", "qTr": "illi ḥakā kān ___, mish nukte.", "x": "إِهانة", "tr": "ihāne", "en": "What he said was an insult, not a joke.", "why": "An insult: ihāne."},
+          {"q": "أَبوه ___ عَليه وْقال: وَلا يْهِمَّك.", "qTr": "abū ___ ʕalē w-ʔāl: wala yhimmak.", "x": "طَبْطَب", "tr": "ṭabṭab", "en": "His father patted him and said: never mind.", "why": "Patted: ṭabṭab ʕala."},
+          {"q": "ليش إِنْتَ ___ هيك؟ احْكي مَعْها.", "qTr": "lēsh inta ___ hēk? iḥki maʕha.", "x": "عَنيد", "tr": "ʕanīd", "en": "Why are you so stubborn? Talk to her.", "why": "A man: ʕanīd."},
+          {"q": "___ عَلَيّ مِنَّك، إِنْتَ أَخوي.", "qTr": "___ ʕalayy minnak, inta akhūy.", "x": "عَزّ", "tr": "ʕazz", "en": "It hurt me, coming from you; you're my brother.", "why": "ʕazz ʕalayy = it hurt me."}
+        ]},
+        {"kind": "fix", "title": "Back again: calming, sorry and advice", "help": "Each line has one mistake. Write it right.", "items": [
+          {"bad": "يا لينا، هَدّي حالَك.", "badTr": "yā Līna, haddi ḥālak.", "x": "يا لينا، هَدّي حالِك.", "tr": "yā Līna, haddi ḥālik.", "en": "Līna, calm down.", "why": "To a woman: ḥālik."},
+          {"bad": "يا إيمّا، سامِحْني.", "badTr": "yā Ēmma, sāmiḥni.", "x": "يا إيمّا، سامْحيني.", "tr": "yā Ēmma, sāmḥīni.", "en": "Emma, forgive me.", "why": "To a woman: sāmḥīni."},
+          {"bad": "لازِم بِتْراضيه.", "badTr": "lāzim bitrāḍīh.", "x": "لازِم تْراضيه.", "tr": "lāzim trāḍīh.", "en": "You have to make up with him. (to a woman)", "why": "After lāzim: the present with no b-."},
+          {"bad": "بِجوز بِكون زَعْلان.", "badTr": "bijūz bikūn zaʕlān.", "x": "بِجوز يْكون زَعْلان.", "tr": "bijūz ykūn zaʕlān.", "en": "Maybe he's upset.", "why": "After bijūz: ykūn, with no b-."},
+          {"bad": "احْكي مَعُه عَشان بِتِرْتاحي.", "badTr": "iḥki maʕo ʕashān bitirtāḥi.", "x": "احْكي مَعُه عَشان تِرْتاحي.", "tr": "iḥki maʕo ʕashān tirtāḥi.", "en": "Talk to him so you can rest easy. (to a woman)", "why": "After ʕashān: no b-."},
+          {"bad": "يا شَباب، هَدّي حالَك.", "badTr": "yā shabāb, haddi ḥālak.", "x": "يا شَباب، هَدّوا حالْكُم.", "tr": "yā shabāb, haddu ḥālkum.", "en": "Guys, calm down.", "why": "To two or more: haddu ḥālkum."},
+          {"bad": "يا ريت بِتْسامْحيني.", "badTr": "yā rēt bitsāmḥīni.", "x": "يا ريت تْسامْحيني.", "tr": "yā rēt tsāmḥīni.", "en": "I wish you'd forgive me. (to a woman)", "why": "After yā rēt: no b-."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "A row broke out.", "x": "صارَت خْناقة.", "tr": "ṣārat khnāʔa.", "why": "ṣārat khnāʔa."},
+          {"en": "She stopped speaking to her brother.", "x": "قاطَعَت أَخوها.", "tr": "ʔāṭaʕat akhūha.", "why": "ʔāṭaʕ + the person."},
+          {"en": "He went and made up with her.", "x": "راح راضاها.", "tr": "rāḥ rāḍāha.", "alts": ["راح وْراضاها."], "altsTr": ["rāḥ w-rāḍāha."], "why": "rāḍa + her: rāḍāha."},
+          {"en": "It hurt me, coming from you. (to a man)", "x": "عَزّ عَلَيّ مِنَّك.", "tr": "ʕazz ʕalayy minnak.", "why": "ʕazz ʕalayy."},
+          {"en": "She hugged him.", "x": "ضَمَّتُه.", "tr": "ḍammato.", "why": "ḍammat + him."},
+          {"en": "He kissed his father's head.", "x": "باس راس أَبوه.", "tr": "bās rās abū.", "why": "bās rās."},
+          {"en": "Don't be stubborn. (to a woman)", "x": "لا تْكوني عَنيدة.", "tr": "la tkūni ʕanīde.", "why": "A woman: ʕanīde."},
+          {"en": "They made up.", "x": "تْصالَحوا.", "tr": "tṣālaḥu.", "why": "tṣālaḥ, A2."}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {
+            "prompt": "Tell in three or four sentences about a row you saw or had: who, what about, and how they made up.",
+            "checks": [
+              {"label": "a quarrel word", "type": "contains", "any": ["خْناقة", "تْخانَقوا", "تْخانَقْنا", "قاطَع", "قاطَعَت", "زَعْلان", "زَعْلانة", "غَضْبان", "عَنيد"]},
+              {"label": "a making-up word", "type": "contains", "any": ["صُلْحة", "تْصالَحوا", "تْصالَحْنا", "راضى", "ضَمّ", "باس", "سامَح"]},
+              {"label": "three sentences", "type": "minSentences", "n": 3}
+            ],
+            "model": "مْبارِح صارَت خْناقة بين أَخوي وْأُخْتي عَلى السَّيّارة. أَخوي كان غَضْبان، وْأُخْتي قاطَعَتُه وْما رَدَّت عَليه. الْيوم الصُّبْح راح عِنْدْها بِعُلْبِة حِلو، وْباس راسْها. ضِحْكَت، وْتْصالَحوا.",
+            "modelTr": "mbāriḥ ṣārat khnāʔa bēn akhūy w-ʔukhti ʕala is-sayyāra. akhūy kān ghaḍbān, w-ʔukhti ʔāṭaʕato w-mā raddat ʕalē. il-yōm iṣ-ṣubḥ rāḥ ʕindha bi-ʕulbit ḥilu, w-bās rāsha. ḍiḥkat, w-tṣālaḥu."
+          }
+        ]}
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-14-s",
+      "title": "A wedding, a row and a plate of knāfe",
+      "band": "B1",
+      "recap": "Line 7 is safe until the summer: Jūd's video went round Amman, and Suhā's restaurant, Bāsim's knāfe shop in Ṣweileh, Abu Fawzi's shirts and Yazan's café now pay for the Thursday slot. Abu Ṭāriq watched the video eleven times. And since the jāha, Imm Ḥusām has one subject on the stairs: Ḥusām's wedding to Bayān, in nīsān.",
+      "cast": [
+        ["Ḥusām", "Imm Ḥusām's son, the groom"],
+        ["Bayān", "the bride, a nurse"],
+        ["Bāsim", "the knāfe shop in Ṣweileh"]
+      ],
+      "paras": [
+        [
+          {"x": "عُرْس حُسام عَبّى الْبِناية أُسْبوع كامِل.", "tr": "ʕurs Ḥusām ʕabba il-bināye usbūʕ kāmil.", "en": "Ḥusām's wedding filled the building for a whole week."},
+          {"x": "كان في كَراسي عَالدَّرَج، وْطْبول تَحْت الْبِناية، وْريحِة حِلو بِكُلّ طابِق.", "tr": "kān fī karāsi ʕad-daraj, w-ṭbūl taḥt il-bināye, w-rīḥit ḥilu bi-kull ṭābiʔ.", "en": "There were chairs on the stairs, drums at the bottom of the building, and the smell of sweets on every floor."},
+          {"x": "يوم الْأَرْبِعا صارَت خْناقة بين إِمّ حُسام وْإِمّ طارِق عَلى طاوْلات الْحِنّة.", "tr": "yōm il-ʔarbiʕa ṣārat khnāʔa bēn Imm Ḥusām w-ʔImm Ṭāriʔ ʕala ṭāwlāt il-ḥinne.", "en": "On Wednesday a row broke out between Imm Ḥusām and Umm Ṭāriq over the tables for the henna night."},
+          {"x": "إِمّ حُسام كانَت بِدّْها الطّاوْلات عَالسَّطْح، وْإِمّ طارِق قالَت: لا، بِالْبيت، عَشان الْبَرْد.", "tr": "Imm Ḥusām kānat biddha iṭ-ṭāwlāt ʕas-saṭḥ, w-ʔImm Ṭāriʔ ʔālat: lā, bil-bēt, ʕashān il-bard.", "en": "Imm Ḥusām wanted the tables on the roof, and Umm Ṭāriq said: no, in the flat, because of the cold."},
+          {"x": "ساعة كامْلة ما حَكوا مَع بَعْض.", "tr": "sāʕa kāmle mā ḥaku maʕ baʕḍ.", "en": "For a whole hour they didn't speak to each other."},
+          {"x": "بَعْدين إِجَت إِمّ طارِق بِصِنِيِّة حِلو، وْإِمّ حُسام ضَمَّتْها، وْتْصالَحوا.", "tr": "baʕdēn ijat Imm Ṭāriʔ bi-ṣiniyyit ḥilu, w-ʔImm Ḥusām ḍammatha, w-tṣālaḥu.", "en": "Then Umm Ṭāriq came with a tray of sweets, Imm Ḥusām hugged her, and they made up."},
+          {"x": "وِالْحِنّة صارَت عَالسَّطْح.", "tr": "w-il-ḥinne ṣārat ʕas-saṭḥ.", "en": "And the henna night was on the roof."}
+        ],
+        [
+          {"x": "ليلِة الْحِنّة، بَيان قَعْدَت بِالنُّصّ، وْإيديها مَلْيانة حِنّة.", "tr": "lēlit il-ḥinne, Bayān ʔaʕdat bin-nuṣṣ, w-ʔīdēha malyāne ḥinne.", "en": "On the henna night Bayān sat in the middle, her hands covered in henna."},
+          {"x": "هالة حاوَلَت تْعَلِّم إيمّا تْزَغْرِت.", "tr": "Hāla ḥāwalat tʕallim Ēmma tzaghrit.", "en": "Hāla tried to teach Emma to ululate."},
+          {"x": "إيمّا زَغْرَتَت، وْكُلّ النِّسْوان سَكَتوا.", "tr": "Ēmma zaghratat, w-kull in-niswān sakatu.", "en": "Emma ululated, and all the women went quiet."},
+          {"x": "بَيان ضِحْكَت وْضِحْكَت، وْقالَت:", "tr": "Bayān ḍiḥkat w-ḍiḥkat, w-ʔālat:", "en": "Bayān laughed and laughed, and said:"},
+          {"x": "«يا إيمّا، هاي مِش زَغْرودة، هاي بِسّة زَعْلانة!»", "tr": "«yā Ēmma, hāy mish zaghrūde, hāy bisse zaʕlāne!»", "en": "«Emma, that's not an ululation, that's an upset cat!»", "s": "Bayān"},
+          {"x": "«حَرّْكي لْسانِك أَسْرَع. ماشي حالِك!»", "tr": "«ḥarrki lsānik asraʕ. māshi ḥālik!»", "en": "«Move your tongue faster. You're getting there!»", "s": "Hāla"},
+          {"x": "بِآخِر اللّيل، زَغْرودِة إيمّا صارَت أَحْسَن شْوَيّ. شْوَيّ كْتير.", "tr": "bi-ʔākhir il-lēl, zaghrūdit Ēmma ṣārat aḥsan shwayy. shwayy ktīr.", "en": "By the end of the night Emma's ululation was a little better. A very little."}
+        ],
+        [
+          {"x": "تاني ليلة، إِجَت الزَّفّة عَالْقاعة، قاعِة الْياسَمين جَنْب الدُّوّار السّابِع.", "tr": "tāni lēle, ijat iz-zaffe ʕal-ʔāʕa, ʔāʕit il-Yāsamīn janb id-duwwār is-sābiʕ.", "en": "The next night the procession came to the hall, the Jasmine Hall by the seventh circle."},
+          {"x": "حُسام كان لابِس بَدْلة سودا، وْبَيان بِطَرْحة طَويلة بيضا.", "tr": "Ḥusām kān lābis badle sōda, w-Bayān bi-ṭarḥa ṭawīle bēḍa.", "en": "Ḥusām was wearing a black suit, and Bayān a long white veil."},
+          {"x": "بَعْد الْعَشا، الْكُلّ رَقَصوا دَبْكة.", "tr": "baʕd il-ʕasha, il-kull raʔaṣu dabke.", "en": "After dinner everyone danced dabke."},
+          {"x": "إيمّا كانَت بِالصَّفّ بين هالة وْبَيان، ماسْكة إيد هالة وْإيد بَيان.", "tr": "Ēmma kānat biṣ-ṣaff bēn Hāla w-Bayān, māske īd Hāla w-ʔīd Bayān.", "en": "Emma was in the line between Hāla and Bayān, holding Hāla's hand and Bayān's."},
+          {"x": "خالِد، اللّي إِجا مَع طارِق، كان آخِر واحَد بِالصَّفّ.", "tr": "Khālid, illi ija maʕ Ṭāriʔ, kān ākhir wāḥad biṣ-ṣaff.", "en": "Khālid, who had come with Ṭāriq, was the last one in the line."},
+          {"x": "كان بِرْقُص، وْعْيونُه عَلى إيمّا.", "tr": "kān birʔuṣ, w-ʕyūno ʕala Ēmma.", "en": "He was dancing, with his eyes on Emma."},
+          {"x": "«يا إيمّا، هَالشَّبّ ما بِشيل عْيونُه عَنِّك.»", "tr": "«yā Ēmma, hash-shabb mā bishīl ʕyūno ʕannik.»", "en": "«Emma, that young man can't take his eyes off you.»", "s": "Hāla"},
+          {"x": "«هُوِّ زَميل، بَسّ.»", "tr": "«huwwe zamīl, bass.»", "en": "«He's a colleague, that's all.»", "s": "Emma"},
+          {"x": "«طَيِّب. زَميل.»", "tr": "«ṭayyib. zamīl.»", "en": "«Right. A colleague.»", "s": "Hāla"}
+        ],
+        [
+          {"x": "بِنُصّ الْعُرْس، أَبو طارِق مَسَك إيد حُسام، وْقال:", "tr": "bi-nuṣṣ il-ʕurs, Abu Ṭāriʔ masak īd Ḥusām, w-ʔāl:", "en": "In the middle of the wedding, Abu Ṭāriq took Ḥusām's hand and said:"},
+          {"x": "«مَبْروك يا طارِق، يا حَبيبي. أَنا فَخور فيك.»", "tr": "«mabrūk yā Ṭārig, yā ḥabībi. ana fakhūr fīk.»", "en": "«Congratulations, Ṭāriq, my dear. I'm proud of you.»", "s": "Abu Ṭāriq"},
+          {"x": "طارِق كان واقِف جَنْبُه، وْما حَكى وَلا كِلْمة.", "tr": "Ṭāriʔ kān wāʔif janbo, w-mā ḥaka wala kilme.", "en": "Ṭāriq was standing next to him and didn't say a word."},
+          {"x": "حُسام باس راسُه وْقال:", "tr": "Ḥusām bās rāso w-ʔāl:", "en": "Ḥusām kissed his head and said:"},
+          {"x": "«اللَّه يْبارِك فيك يا عَمّي، وْيْخَلّيك إِلْنا.»", "tr": "«alla ybārik fīk yā ʕammi, w-ykhallīk ilna.»", "en": "«God bless you, uncle, and keep you with us.»", "s": "Ḥusām"},
+          {"x": "وْما حَدا قال إِشي، وَلا حَتّى طارِق.", "tr": "w-mā ḥada ʔāl ishi, wala ḥatta Ṭāriʔ.", "en": "And nobody said anything, not even Ṭāriq."},
+          {"x": "إِمّ طارِق مَسْحَت عْيونْها، وْرِجْعَت عَالصَّفّ.", "tr": "Imm Ṭāriʔ masḥat ʕyūnha, w-rijʕat ʕaṣ-ṣaff.", "en": "Umm Ṭāriq wiped her eyes and went back to the line."}
+        ],
+        [
+          {"x": "يوم الْأَحَد، عَالْعَشا عِنْد إِمّ طارِق، طارِق حَكى لَلينا قُدّام الْكُلّ:", "tr": "yōm il-ʔaḥad, ʕal-ʕasha ʕind Imm Ṭāriʔ, Ṭāriʔ ḥaka la-Līna ʔuddām il-kull:", "en": "On Sunday, at dinner at Umm Ṭāriq's, Ṭāriq said to Līna in front of everyone:"},
+          {"x": "«لازِم تاخْدي دُبَي. هاي حَياتِك إِنْتي.»", "tr": "«lāzim tākhdi Dubay. hāy ḥayātik inti.»", "en": "«You should take Dubai. It's your life.»", "s": "Ṭāriq"},
+          {"x": "«كيف بِدّْها تْسافِر هَسّا، وْأَبوها هيك؟»", "tr": "«kīf biddha tsāfir hassa, w-ʔabūha hēk?»", "en": "«How can she go now, with her father like this?»", "s": "Umm Ṭāriq"},
+          {"x": "أَبو طارِق كان بِالصّالون، وْما سِمِع إِشي.", "tr": "Abu Ṭāriʔ kān biṣ-ṣālōn, w-mā simiʕ ishi.", "en": "Abu Ṭāriq was in the sitting room and heard nothing."},
+          {"x": "لينا حَطَّت الْمَعْلَقة عَالصَّحْن.", "tr": "Līna ḥaṭṭat il-maʕlaʔa ʕaṣ-ṣaḥn.", "en": "Līna put her spoon down on the plate."},
+          {"x": "«إِنْتَ بِتْقول روحي، وْإِنْتي بِتْقولي خَلّيكي. وْما حَدا فيكُم سَأَلْني شو أَنا بِدّي.»", "tr": "«inta bitʔūl rūḥi, w-ʔinti bitʔūli khallīki. w-mā ḥada fīkum saʔalni shū ana biddi.»", "en": "«You say go, and you say stay. And not one of you has asked me what I want.»", "s": "Līna"},
+          {"x": "قامَت، وْأَخْدَت جاكيتْها، وْراحَت.", "tr": "ʔāmat, w-ʔakhdat jākētha, w-rāḥat.", "en": "She got up, took her jacket and left."},
+          {"x": "بَعْد شْوَيّ، إِجا أَبو طارِق عَالْمَطْبَخ.", "tr": "baʕd shwayy, ija Abu Ṭāriʔ ʕal-maṭbakh.", "en": "A little later Abu Ṭāriq came into the kitchen."},
+          {"x": "«لينا راحَت؟ بَكّير!»", "tr": "«Līna rāḥat? bakkīr!»", "en": "«Līna's gone? It's early!»", "s": "Abu Ṭāriq"}
+        ],
+        [
+          {"x": "تَلات تِيّام، لينا وْطارِق ما حَكوا مَع بَعْض.", "tr": "talāt tiyyām, Līna w-Ṭāriʔ mā ḥaku maʕ baʕḍ.", "en": "For three days Līna and Ṭāriq didn't speak to each other."},
+          {"x": "طارِق كان عَنيد، وْلينا أَعْنَد مِنُّه.", "tr": "Ṭāriʔ kān ʕanīd, w-Līna aʕnad minno.", "en": "Ṭāriq was stubborn, and Līna more stubborn than him."},
+          {"x": "أَبو طارِق ما فِهِم الْخْناقة، بَسّ فِهِم إِنُّه في إِشي غَلَط.", "tr": "Abu Ṭāriʔ mā fihim il-khnāʔa, bass fihim inno fī ishi ghalaṭ.", "en": "Abu Ṭāriq hadn't followed the row, but he understood that something was wrong."},
+          {"x": "سَأَل طارِق لَحالُه:", "tr": "saʔal Ṭāriʔ la-ḥālo:", "en": "He asked Ṭāriq on his own:"},
+          {"x": "«يابا، ليش أُخْتَك ما بِتْرُدّ عَليك؟»", "tr": "«yāba, lēsh ukhtak mā bitrudd ʕalēk?»", "en": "«Son, why isn't your sister answering you?»", "s": "Abu Ṭāriq"},
+          {"x": "وْتاني يوم سَأَل لينا بِالتَّلَفون:", "tr": "w-tāni yōm saʔal Līna bit-talafōn:", "en": "And the next day he asked Līna on the phone:"},
+          {"x": "«يابا، ليش أَخوكي ما بِرُدّ عَليكي؟»", "tr": "«yāba, lēsh akhūki mā birudd ʕalēki?»", "en": "«My girl, why isn't your brother answering you?»", "s": "Abu Ṭāriq"},
+          {"x": "لينا ما عِرْفَت شو تْقول.", "tr": "Līna mā ʕirfat shū tʔūl.", "en": "Līna didn't know what to say."},
+          {"x": "وْكُلّ ليلة، رَنَّت عَلى إيمّا وْحَكَت ساعة.", "tr": "w-kull lēle, rannat ʕala Ēmma w-ḥakat sāʕa.", "en": "And every night she rang Emma and talked for an hour."}
+        ],
+        [
+          {"x": "رابِع يوم، السّاعة تْنَعْش، طارِق راح عَلى مَحَلّ باسِم بِصْويلِح.", "tr": "rābiʕ yōm, is-sāʕa tnaʕsh, Ṭāriʔ rāḥ ʕala maḥall Bāsim bi-Ṣwēliḥ.", "en": "On the fourth day, at twelve, Ṭāriq went to Bāsim's shop in Ṣweileh."},
+          {"x": "«صَحْن واحَد؟ لَمين؟»", "tr": "«ṣaḥn wāḥad? la-mīn?»", "en": "«One plate? Who for?»", "s": "Bāsim"},
+          {"x": "«لَأُخْتي.»", "tr": "«la-ʔukhti.»", "en": "«For my sister.»", "s": "Ṭāriq"},
+          {"x": "«فْهِمْت. صُلْحة؟ إِذا هيك، الصَّحْن الْكْبير، وْعَلَيّ.»", "tr": "«fhimt. ṣulḥa? iza hēk, iṣ-ṣaḥn il-kbīr, w-ʕalayy.»", "en": "«I get it. Making up? In that case, the big plate, and it's on me.»", "s": "Bāsim"},
+          {"x": "السّاعة وَحْدة، كان طارِق قُدّام باب الصَّيْدَلِيّة اللّي بِتِشْتْغِل فيها لينا، وِالصَّحْن بِإيدُه.", "tr": "is-sāʕa waḥde, kān Ṭāriʔ ʔuddām bāb iṣ-ṣaydaliyye illi bitishtghil fīha Līna, w-iṣ-ṣaḥn bi-ʔīdo.", "en": "At one, Ṭāriq was outside the door of the pharmacy where Līna works, the plate in his hand."},
+          {"x": "لينا طِلْعَت، وْشافَتُه، وْشافَت الصَّحْن، وْضِحْكَت قَبْل ما يِحْكي وَلا كِلْمة.", "tr": "Līna ṭilʕat, w-shāfato, w-shāfat iṣ-ṣaḥn, w-ḍiḥkat ʔabl ma yiḥki wala kilme.", "en": "Līna came out, saw him, saw the plate, and laughed before he had said a word."},
+          {"x": "«يَعْني ما في صُلْحة بَلا كْنافة؟»", "tr": "«yaʕni mā fī ṣulḥa bala knāfe?»", "en": "«So there's no making up without knāfe?»", "s": "Līna"},
+          {"x": "«وَلا خْناقة بَلا صُلْحة.»", "tr": "«wala khnāʔa bala ṣulḥa.»", "en": "«And no row without making up.»", "s": "Ṭāriq"},
+          {"x": "قَعَدوا عَالدَّرَج قُدّام الصَّيْدَلِيّة، وْأَكَلوا الصَّحْن كُلُّه.", "tr": "ʔaʕadu ʕad-daraj ʔuddām iṣ-ṣaydaliyye, w-ʔakalu iṣ-ṣaḥn kullo.", "en": "They sat on the steps outside the pharmacy and ate the whole plate."}
+        ]
+      ],
+      "gloss": [
+        {"x": "عَبّى", "tr": "ʕabba", "en": "filled"},
+        {"x": "طْبول", "tr": "ṭbūl", "en": "drums"},
+        {"x": "طابِق", "tr": "ṭābiʔ", "en": "floor (of a building)"},
+        {"x": "إيديها مَلْيانة حِنّة", "tr": "īdēha malyāne ḥinne", "en": "her hands covered in henna"},
+        {"x": "بِسّة", "tr": "bisse", "en": "cat"},
+        {"x": "حَرّْكي لْسانِك", "tr": "ḥarrki lsānik", "en": "move your tongue (to a woman)"},
+        {"x": "ماشي حالِك", "tr": "māshi ḥālik", "en": "you're doing all right (to a woman)"},
+        {"x": "الصَّفّ", "tr": "iṣ-ṣaff", "en": "the line"},
+        {"x": "ماسْكة", "tr": "māske", "en": "holding (a woman)"},
+        {"x": "ما بِشيل عْيونُه عَنِّك", "tr": "mā bishīl ʕyūno ʕannik", "en": "he can't take his eyes off you"},
+        {"x": "يْخَلّيك إِلْنا", "tr": "ykhallīk ilna", "en": "keep you with us (a wish for an older person)"},
+        {"x": "مَسْحَت", "tr": "masḥat", "en": "she wiped"},
+        {"x": "أَعْنَد مِنُّه", "tr": "aʕnad minno", "en": "more stubborn than him"},
+        {"x": "يابا", "tr": "yāba", "en": "a father to his son or daughter: my boy, my girl"},
+        {"x": "عَلَيّ", "tr": "ʕalayy", "en": "on me (I'm paying)"},
+        {"x": "بَلا", "tr": "bala", "en": "without"}
+      ],
+      "questions": [
+        {"q": "عَلى شو كانَت الْخْناقة بين إِمّ حُسام وْإِمّ طارِق؟", "qTr": "ʕala shū kānat il-khnāʔa bēn Imm Ḥusām w-ʔImm Ṭāriʔ?", "en": "What was the row between Imm Ḥusām and Umm Ṭāriq about?", "options": ["عَالْكَراسي عَالدَّرَج", "عَلى طاوْلات الْحِنّة", "عَلى صِنِيِّة الْحِلو"], "optionsTr": ["ʕal-karāsi ʕad-daraj", "ʕala ṭāwlāt il-ḥinne", "ʕala ṣiniyyit il-ḥilu"], "optionsEn": ["the chairs on the stairs", "the tables for the henna night", "the tray of sweets"], "answer": 1},
+        {"q": "كيف تْصالَحوا؟", "qTr": "kīf tṣālaḥu?", "en": "How did they make up?", "options": ["إِمّ طارِق إِجَت بِصِنِيِّة حِلو", "إِمّ حُسام نَزَّلَت الطّاوْلات", "أَبو طارِق هَدّاهُم"], "optionsTr": ["Imm Ṭāriʔ ijat bi-ṣiniyyit ḥilu", "Imm Ḥusām nazzalat iṭ-ṭāwlāt", "Abu Ṭāriʔ haddāhum"], "optionsEn": ["Umm Ṭāriq came with a tray of sweets", "Imm Ḥusām brought the tables down", "Abu Ṭāriq calmed them down"], "answer": 0},
+        {"q": "ليش ضِحْكَت بَيان بِالْحِنّة؟", "qTr": "lēsh ḍiḥkat Bayān bil-ḥinne?", "en": "Why did Bayān laugh at the henna night?", "options": ["زَغْرودِة إيمّا كانَت زَيّ بِسّة زَعْلانة", "إيمّا لَبْسَت طَرْحة", "هالة نِسْيَت الْحِنّة"], "optionsTr": ["zaghrūdit Ēmma kānat zayy bisse zaʕlāne", "Ēmma labsat ṭarḥa", "Hāla nisyat il-ḥinne"], "optionsEn": ["Emma's ululation was like an upset cat", "Emma wore a veil", "Hāla forgot the henna"], "answer": 0},
+        {"q": "وين كانَت إيمّا بِالدَّبْكة؟", "qTr": "wēn kānat Ēmma bid-dabke?", "en": "Where was Emma in the dabke?", "options": ["آخِر وَحْدة بِالصَّفّ", "بين هالة وْبَيان", "جَنْب خالِد"], "optionsTr": ["ākhir waḥde biṣ-ṣaff", "bēn Hāla w-Bayān", "janb Khālid"], "optionsEn": ["the last one in the line", "between Hāla and Bayān", "next to Khālid"], "answer": 1},
+        {"q": "هالة شو قالَت عَن خالِد؟", "qTr": "Hāla shū ʔālat ʕan Khālid?", "en": "What did Hāla say about Khālid?", "options": ["بِطَلَّع عَلى إيمّا كُلّ الْوَقْت", "ما بِعْرِف يِرْقُص", "بِدُّه يْروح بَكّير"], "optionsTr": ["biṭallaʕ ʕala Ēmma kull il-waʔt", "mā biʕrif yirʔuṣ", "biddo yrūḥ bakkīr"], "optionsEn": ["he's looking at Emma all the time", "he can't dance", "he wants to leave early"], "answer": 0},
+        {"q": "أَبو طارِق مَسَك إيد مين؟", "qTr": "Abu Ṭāriʔ masak īd mīn?", "en": "Whose hand did Abu Ṭāriq take?", "options": ["إيد طارِق", "إيد حُسام", "إيد بَيان"], "optionsTr": ["īd Ṭāriʔ", "īd Ḥusām", "īd Bayān"], "optionsEn": ["Ṭāriq's", "Ḥusām's", "Bayān's"], "answer": 1},
+        {"q": "ليش حُسام ما قال «أَنا مِش طارِق»؟", "qTr": "lēsh Ḥusām mā ʔāl «ana mish Ṭāriʔ»?", "en": "Why didn't Ḥusām say «I'm not Ṭāriq»?", "options": ["ما سِمِع مْنيح", "ما بِدُّه يْزَعِّل أَبو طارِق", "ما بِعْرِف أَبو طارِق"], "optionsTr": ["mā simiʕ mnīḥ", "mā biddo yzaʕʕil Abu Ṭāriʔ", "mā biʕrif Abu Ṭāriʔ"], "optionsEn": ["he didn't hear well", "he didn't want to upset Abu Ṭāriq", "he doesn't know Abu Ṭāriq"], "answer": 1},
+        {"q": "شو بِدّْها إِمّ طارِق؟", "qTr": "shū biddha Imm Ṭāriʔ?", "en": "What does Umm Ṭāriq want?", "options": ["لينا تْروح عَلى دُبَي", "لينا تْضَلّ هون عَشان أَبوها", "لينا تِسْأَل طارِق"], "optionsTr": ["Līna trūḥ ʕala Dubay", "Līna tḍall hōn ʕashān abūha", "Līna tisʔal Ṭāriʔ"], "optionsEn": ["Līna to go to Dubai", "Līna to stay here because of her father", "Līna to ask Ṭāriq"], "answer": 1},
+        {"q": "ليش زِعْلَت لينا؟", "qTr": "lēsh ziʕlat Līna?", "en": "Why was Līna upset?", "options": ["ما حَدا سَأَلْها شو بِدّْها", "طارِق بِدُّه ياخُد شُغْلْها", "أَبوها زِعِل مِنْها"], "optionsTr": ["mā ḥada saʔalha shū biddha", "Ṭāriʔ biddo yākhud shughlha", "abūha ziʕil minha"], "optionsEn": ["nobody asked her what she wanted", "Ṭāriq wants to take her job", "her father was upset with her"], "answer": 0},
+        {"q": "شو صار رابِع يوم؟", "qTr": "shū ṣār rābiʕ yōm?", "en": "What happened on the fourth day?", "options": ["طارِق راح عِنْد لينا بِكْنافة، وْضِحْكَت", "لينا رَنَّت عَلى طارِق وْحَكَت ساعة", "أَبو طارِق راضى وْلادُه"], "optionsTr": ["Ṭāriʔ rāḥ ʕind Līna bi-knāfe, w-ḍiḥkat", "Līna rannat ʕala Ṭāriʔ w-ḥakat sāʕa", "Abu Ṭāriʔ rāḍa wlādo"], "optionsEn": ["Ṭāriq went to Līna with knāfe, and she laughed", "Līna rang Ṭāriq and talked for an hour", "Abu Ṭāriq made up with his children"], "answer": 0}
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-14-t1",
+      "title": "The wedding card",
+      "band": "B1",
+      "paras": [
+        [
+          {"x": "هادا كَرْت الْعُرْس اللّي وِصِل لَكُلّ بيت بِالْبِناية. عَلى الْكَرْت وَرْدة زْغيرة وِاسْمين: حُسام وْبَيان.", "tr": "hāda kart il-ʕurs illi wiṣil la-kull bēt bil-bināye. ʕala il-kart warde zghīre w-ismēn: Ḥusām w-Bayān.", "en": "This is the wedding card that came to every flat in the building. On the card, a small rose and two names: Ḥusām and Bayān."},
+          {"x": "أَوَّل سَطْر بِالْفُصْحى، زَيّ كُلّ كُروت الْأَعْراس.", "tr": "awwal saṭr bil-fuṣḥa, zayy kull kurūt il-ʔaʕrās.", "en": "The first line is in Standard, like every wedding card."}
+        ],
+        [
+          {"x": "يَتَشَرَّفُ السَّيِّدُ أَبو حُسام وَالسَّيِّدَةُ أُمُّ حُسام بِدَعْوَتِكُمْ لِحُضورِ حَفْلِ زِفافِ نَجْلِهِما حُسام عَلى الْآنِسَةِ بَيان.", "tr": "yatasharrafu s-sayyidu abū ḥusām wa s-sayyidatu ummu ḥusām bi-daʕwatikum li-ḥuḍūri ḥafli zifāfi najlihimā ḥusām ʕalā l-ʔānisati bayān.", "en": "Mr Abu Ḥusām and Mrs Umm Ḥusām have the honour of inviting you to the wedding of their son Ḥusām to Miss Bayān.", "fusha": true}
+        ],
+        [
+          {"x": "يَعْني: أَبو حُسام وْإِمّ حُسام بِعْزِموكُم عَلى عُرْس حُسام وْبَيان.", "tr": "yaʕni: Abu Ḥusām w-ʔImm Ḥusām biʕzimūkum ʕala ʕurs Ḥusām w-Bayān.", "en": "That is: Abu Ḥusām and Imm Ḥusām invite you to Ḥusām and Bayān's wedding."},
+          {"x": "الْحِنّة عَالسَّطْح زَيّ زَمان، وِالْعُرْس بِالْقاعة زَيّ هَالْأَيّام.", "tr": "il-ḥinne ʕas-saṭḥ zayy zamān, w-il-ʕurs bil-ʔāʕa zayy hal-ʔayyām.", "en": "The henna night on the roof, as in the old days, and the wedding in a hall, as people do now."},
+          {"x": "الْحِنّة: يوم الْجُمْعة، عَشَرة نيسان، السّاعة سَبْعة بِاللّيل، عَلى سَطْح الْبِناية.", "tr": "il-ḥinne: yōm il-jumʕa, ʕashara nīsān, is-sāʕa sabʕa bil-lēl, ʕala saṭḥ il-bināye.", "en": "The henna night: Friday the tenth of April, at seven in the evening, on the roof of the building."},
+          {"x": "الْعُرْس: يوم السَّبْت، حْدَعْش نيسان، السّاعة تَمانْية، بِقاعِة الْياسَمين، جَنْب الدُّوّار السّابِع.", "tr": "il-ʕurs: yōm is-sabt, ḥdaʕsh nīsān, is-sāʕa tamānye, bi-ʔāʕit il-Yāsamīn, janb id-duwwār is-sābiʕ.", "en": "The wedding: Saturday the eleventh of April, at eight, at the Jasmine Hall by the seventh circle."},
+          {"x": "الزَّفّة السّاعة تَمانْية وْنُصّ، وِالْعَشا بَعْد الزَّفّة، وْصَحْتين.", "tr": "iz-zaffe is-sāʕa tamānye w-nuṣṣ, w-il-ʕasha baʕd iz-zaffe, w-ṣaḥtēn.", "en": "The procession at half past eight, dinner after the procession, and enjoy your meal."},
+          {"x": "وْتَحْت، بِخَطّ زْغير، سَطْر تاني بِالْفُصْحى:", "tr": "w-taḥt, bi-khaṭṭ zghīr, saṭr tāni bil-fuṣḥa:", "en": "And at the bottom, in small letters, another line in Standard:"}
+        ],
+        [
+          {"x": "جَنَّةُ الْأَطْفالِ مَنازِلُهُمْ.", "tr": "jannatu l-aṭfāli manāziluhum.", "en": "Children's paradise is their homes.", "fusha": true}
+        ],
+        [
+          {"x": "وْهادا يَعْني بِالْعَمّاني: لا تْجيبوا الْوْلاد الزّْغار.", "tr": "w-hāda yaʕni bil-ʕammāni: la tjību il-wlād iz-zghār.", "en": "And in Amman talk that means: don't bring small children."},
+          {"x": "وْبِآخِر الْكَرْت، تَلَفون أَبو حُسام وْتَلَفون إِمّ حُسام، عَشان اللّي بِدُّه يِسْأَل عَن الطَّريق.", "tr": "w-bi-ʔākhir il-kart, talafōn Abu Ḥusām w-talafōn Imm Ḥusām, ʕashān illi biddo yisʔal ʕan iṭ-ṭarīʔ.", "en": "And at the end of the card, Abu Ḥusām's number and Imm Ḥusām's, for anyone who wants to ask the way."},
+          {"x": "وْمَع كَرْت إيمّا، وَرَقة زْغيرة بِخَطّ إِمّ حُسام:", "tr": "w-maʕ kart Ēmma, waraʔa zghīre bi-khaṭṭ Imm Ḥusām:", "en": "And with Emma's card, a small note in Imm Ḥusām's hand:"},
+          {"x": "«يا إيمّا حَبيبْتي، إِنْتي مِش ضيفة، إِنْتي مِن الْبيت.", "tr": "«yā Ēmma ḥabībti, inti mish ḍēfe, inti min il-bēt.", "en": "«Emma, my dear, you're not a guest, you're family.", "s": "Imm Ḥusām"},
+          {"x": "بِدّي مِنِّك تيجي يوم الْجُمْعة السّاعة أَرْبَعة، عَشان نْرَتِّب الطّاوْلات عَالسَّطْح.", "tr": "biddi minnik tīji yōm il-jumʕa is-sāʕa arbaʕa, ʕashān nrattib iṭ-ṭāwlāt ʕas-saṭḥ.", "en": "I'd like you to come on Friday at four, so we can set out the tables on the roof.", "s": "Imm Ḥusām"},
+          {"x": "وْإِمّ طارِق جاية كَمان. بَسّ قوليلْها: هَالْمَرّة أَنا صاحْبِة الْعُرْس!", "tr": "w-ʔImm Ṭāriʔ jāye kamān. bass ʔūlīlha: hal-marra ana ṣāḥbit il-ʕurs!", "en": "Umm Ṭāriq is coming too. But tell her: this time it's my wedding!", "s": "Imm Ḥusām"},
+          {"x": "وْجود؟ جود مِنّا وْفينا، مِش مِن الْوْلاد.", "tr": "w-Jūd? Jūd minna w-fīna, mish min il-wlād.", "en": "And Jūd? Jūd is one of us, not one of the children.", "s": "Imm Ḥusām"},
+          {"x": "وْلا تْجيبي هِدِيّة، حُضورِك بِكَفّي. بَسّ إِذا بِدِّك، بَيان بِدّْها طَنْجَرة كْبيرة!", "tr": "w-la tjībi hidiyye, ḥuḍūrik bikaffi. bass iza biddik, Bayān biddha ṭanjara kbīre!", "en": "And don't bring a present, your coming is enough. But if you want to, Bayān would like a big pot!", "s": "Imm Ḥusām"},
+          {"x": "وْبَعْد الْعُرْس، كُلّ الْجيران مَعْزومين عِنْدي يوم الْأَحَد الصُّبْح عَلى قَهْوة وْحِلو.", "tr": "w-baʕd il-ʕurs, kull il-jīrān maʕzūmīn ʕindi yōm il-ʔaḥad iṣ-ṣubḥ ʕala ʔahwe w-ḥilu.", "en": "And after the wedding, all the neighbours are invited to my place on Sunday morning for coffee and sweets.", "s": "Imm Ḥusām"},
+          {"x": "وِالْبِسي إِشي مُريح، عَشان رَح نِرْقُص دَبْكة لَنُصّ اللّيل!", "tr": "w-ilbisi ishi murīḥ, ʕashān raḥ nirʔuṣ dabke la-nuṣṣ il-lēl!", "en": "And wear something comfortable, because we're going to dance dabke till midnight!", "s": "Imm Ḥusām"},
+          {"x": "إِمّ حُسام»", "tr": "Imm Ḥusām»", "en": "Imm Ḥusām»", "s": "Imm Ḥusām"},
+          {"x": "إيمّا حَطَّت الْكَرْت عَالتَّلّاجة، وْقَرَت الْوَرَقة مَرّْتين، وْضِحْكَت.", "tr": "Ēmma ḥaṭṭat il-kart ʕat-tallāje, w-ʔarat il-waraʔa marrtēn, w-ḍiḥkat.", "en": "Emma put the card on the fridge, read the note twice, and laughed."}
+        ]
+      ],
+      "gloss": [
+        {"x": "كُروت الْأَعْراس", "tr": "kurūt il-ʔaʕrās", "en": "wedding cards"},
+        {"x": "بِعْزِموكُم", "tr": "biʕzimūkum", "en": "they invite you (all)"},
+        {"x": "بِخَطّ زْغير", "tr": "bi-khaṭṭ zghīr", "en": "in small writing"},
+        {"x": "بِالْعَمّاني", "tr": "bil-ʕammāni", "en": "in Amman talk"},
+        {"x": "ضيفة", "tr": "ḍēfe", "en": "a guest (a woman)"},
+        {"x": "صاحْبِة الْعُرْس", "tr": "ṣāḥbit il-ʕurs", "en": "the one whose wedding it is, the host"},
+        {"x": "مِنّا وْفينا", "tr": "minna w-fīna", "en": "one of us"},
+        {"x": "حُضورِك بِكَفّي", "tr": "ḥuḍūrik bikaffi", "en": "your coming is enough"}
+      ],
+      "questions": [
+        {"q": "إيمْتى الْحِنّة؟", "qTr": "ēmta il-ḥinne?", "en": "When is the henna night?", "options": ["الْجُمْعة عَشَرة نيسان، السّاعة سَبْعة", "السَّبْت حْدَعْش نيسان، السّاعة تَمانْية", "الْجُمْعة عَشَرة نيسان، السّاعة أَرْبَعة"], "optionsTr": ["il-jumʕa ʕashara nīsān, is-sāʕa sabʕa", "is-sabt ḥdaʕsh nīsān, is-sāʕa tamānye", "il-jumʕa ʕashara nīsān, is-sāʕa arbaʕa"], "optionsEn": ["Friday the tenth of April, at seven", "Saturday the eleventh of April, at eight", "Friday the tenth of April, at four"], "answer": 0},
+        {"q": "وين الْعُرْس؟", "qTr": "wēn il-ʕurs?", "en": "Where is the wedding?", "options": ["عَلى سَطْح الْبِناية", "بِقاعِة الْياسَمين", "بِبيت أَبو حُسام"], "optionsTr": ["ʕala saṭḥ il-bināye", "bi-ʔāʕit il-Yāsamīn", "bi-bēt Abu Ḥusām"], "optionsEn": ["on the roof of the building", "at the Jasmine Hall", "at Abu Ḥusām's house"], "answer": 1},
+        {"q": "شو بِدّْهُم أَهْل الْعُرْس مِن النّاس اللّي عِنْدْهُم وْلاد زْغار؟", "qTr": "shū biddhum ahl il-ʕurs min in-nās illi ʕindhum wlād zghār?", "en": "What do the families want from people with small children?", "options": ["يْجيبوهُم مَعْهُم", "ما يْجيبوهُم", "يْجيبوهُم عَالْحِنّة بَسّ"], "optionsTr": ["yjībūhum maʕhum", "mā yjībūhum", "yjībūhum ʕal-ḥinne bass"], "optionsEn": ["to bring them along", "not to bring them", "to bring them to the henna night only"], "answer": 1},
+        {"q": "ليش إِمّ حُسام بِدّْها إيمّا يوم الْجُمْعة السّاعة أَرْبَعة؟", "qTr": "lēsh Imm Ḥusām biddha Ēmma yōm il-jumʕa is-sāʕa arbaʕa?", "en": "Why does Imm Ḥusām want Emma on Friday at four?", "options": ["عَشان تْرَتِّب الطّاوْلات", "عَشان تِتْعَلَّم تْزَغْرِت", "عَشان تْحُطّ حِنّة"], "optionsTr": ["ʕashān trattib iṭ-ṭāwlāt", "ʕashān titʕallam tzaghrit", "ʕashān tḥuṭṭ ḥinne"], "optionsEn": ["to set out the tables", "to learn to ululate", "to put on henna"], "answer": 0},
+        {"q": "إِمّ حُسام كَتَبَت «هَالْمَرّة أَنا صاحْبِة الْعُرْس». شو بِتِفْهَم مِنْها؟", "qTr": "Imm Ḥusām katabat «hal-marra ana ṣāḥbit il-ʕurs». shū bitifham minha?", "en": "Imm Ḥusām wrote «this time it's my wedding». What do you understand from it?", "options": ["بِدّْها تْقَرِّر هِيِّ، مِش إِمّ طارِق", "زَعْلانة مِن إيمّا", "إِمّ طارِق مِش مَعْزومة"], "optionsTr": ["biddha tʔarrir hiyye, mish Imm Ṭāriʔ", "zaʕlāne min Ēmma", "Imm Ṭāriʔ mish maʕzūme"], "optionsEn": ["she wants to decide herself, not Umm Ṭāriq", "she's upset with Emma", "Umm Ṭāriq isn't invited"], "answer": 0},
+        {"q": "جود مَعْزومة؟", "qTr": "Jūd maʕzūme?", "en": "Is Jūd invited?", "options": ["آه، إِمّ حُسام بِتِقول إِنّْها مِنْهُم", "لا، عَشان هِيِّ زْغيرة", "ما بِنِعْرِف"], "optionsTr": ["ā, Imm Ḥusām bitiʔūl innha minhum", "lā, ʕashān hiyye zghīre", "mā biniʕrif"], "optionsEn": ["yes, Imm Ḥusām says she's one of them", "no, because she's young", "we don't know"], "answer": 0},
+        {"q": "شو لازِم تِلْبِس إيمّا؟", "qTr": "shū lāzim tilbis Ēmma?", "en": "What should Emma wear?", "options": ["إِشي مُريح، عَشان الدَّبْكة", "بَدْلة سودا", "طَرْحة بيضا"], "optionsTr": ["ishi murīḥ, ʕashān id-dabke", "badle sōda", "ṭarḥa bēḍa"], "optionsEn": ["something comfortable, for the dabke", "a black suit", "a white veil"], "answer": 0}
+      ]
+    },
+    {
+      "id": "b1-14-t2",
+      "title": "Messages after the knāfe",
+      "band": "B1",
+      "paras": [
+        [
+          {"x": "شُكْرا عَالْكْنافة. كانَت لِسّا سُخْنة.", "tr": "shukran ʕal-knāfe. kānat lissa sukhne.", "en": "Thanks for the knāfe. It was still hot.", "s": "Līna"},
+          {"x": "باسِم قال الصَّحْن الْكْبير عَليه. بَسّ الصُّلْحة عَلَيّ.", "tr": "Bāsim ʔāl iṣ-ṣaḥn il-kbīr ʕalē. bass iṣ-ṣulḥa ʕalayy.", "en": "Bāsim said the big plate was on him. But the making up is on me.", "s": "Ṭāriq"},
+          {"x": "طَيِّب. بِدّي أَحْكيلَك شو اللّي عَزّ عَلَيّ.", "tr": "ṭayyib. biddi aḥkīlak shū illi ʕazz ʕalayy.", "en": "OK. I want to tell you what hurt me.", "s": "Līna"},
+          {"x": "مِش دُبَي. إِنّْكُم حَكيتوا عَنّي وْأَنا قاعْدة قُدّامْكُم، كَإِنّي مِش مَوْجودة.", "tr": "mish Dubay. innkum ḥakētu ʕanni w-ʔana ʔāʕde ʔuddāmkum, kaʔinni mish mawjūde.", "en": "Not Dubai. That you talked about me while I was sitting in front of you, as if I wasn't there.", "s": "Līna"},
+          {"x": "مَعِك حَقّ. كان لازِم أَسْأَلِك أَوَّل إِشي.", "tr": "maʕik ḥaʔʔ. kān lāzim asʔalik awwal ishi.", "en": "You're right. I should have asked you first.", "s": "Ṭāriq"},
+          {"x": "أَنا خُفْت تْضَيّْعي الْفُرْصة، وْتِنْدَمي بَعْدين.", "tr": "ana khuft tḍayyʕi il-furṣa, w-tindami baʕdēn.", "en": "I was afraid you'd waste the chance and regret it later.", "s": "Ṭāriq"},
+          {"x": "إِنْتي أَشْطَر وَحْدة بِالْعيلة، وِالْكُلّ بِعْرِفوا هادا.", "tr": "inti ashṭar waḥde bil-ʕēle, w-il-kull biʕrifu hāda.", "en": "You're the cleverest one in the family, and everyone knows it.", "s": "Ṭāriq"},
+          {"x": "وْأَنا خايْفة أَروح، وْبابا هيك.", "tr": "w-ʔana khāyfe arūḥ, w-bāba hēk.", "en": "And I'm afraid to go, with Dad like this.", "s": "Līna"},
+          {"x": "بابا عِنْدُه ماما، وْعِنْدُه أَنا وْهالة وْجود. وْمِش رَح يْكون لَحالُه وَلا يوم.", "tr": "bāba ʕindo māma, w-ʕindo ana w-Hāla w-Jūd. w-mish raḥ ykūn la-ḥālo wala yōm.", "en": "Dad has Mum, and he has me, Hāla and Jūd. He won't be alone a single day.", "s": "Ṭāriq"},
+          {"x": "بَعْرِف. بَسّ أَنا كَمان بِدّي أَكون جَنْبُه، مِش عَالتَّلَفون.", "tr": "baʕrif. bass ana kamān biddi akūn janbo, mish ʕat-talafōn.", "en": "I know. But I want to be near him too, not on the phone.", "s": "Līna"},
+          {"x": "طَيِّب. شو لازِم أَعْمَل عَشان تِرْتاحي؟", "tr": "ṭayyib. shū lāzim aʕmal ʕashān tirtāḥi?", "en": "OK. What do I need to do so you can rest easy?", "s": "Ṭāriq"},
+          {"x": "وَلا إِشي. اسْمَعْني بَسّ، وْلا تِحْكي عَنّي قُدّام حَدا.", "tr": "wala ishi. ismaʕni bass, w-la tiḥki ʕanni ʔuddām ḥada.", "en": "Nothing. Just listen to me, and don't talk about me in front of anyone.", "s": "Līna"},
+          {"x": "وَعْد.", "tr": "waʕd.", "en": "Promise.", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "يا ريت ما حَكيت قُدّام الْكُلّ.", "tr": "yā rēt mā ḥakēt ʔuddām il-kull.", "en": "I wish I hadn't said it in front of everyone.", "s": "Ṭāriq"},
+          {"x": "وْيا ريت ما قُمْت وْرُحْت. ماما بَكَت، صَحّ؟", "tr": "w-yā rēt mā ʔumt w-ruḥt. māma bakat, ṣaḥḥ?", "en": "And I wish I hadn't got up and left. Mum cried, didn't she?", "s": "Līna"},
+          {"x": "شْوَيّ. وْبابا سَأَلْني ليش ما بِتْرُدّي عَلَيّ.", "tr": "shwayy. w-bāba saʔalni lēsh mā bitruddi ʕalayy.", "en": "A bit. And Dad asked me why you weren't answering me.", "s": "Ṭāriq"},
+          {"x": "وْسَأَلْني نَفْس السُّؤال عَنَّك! ما فِهِم الْخْناقة، بَسّ فِهِم إِنّا زَعْلانين.", "tr": "w-saʔalni nafs is-suʔāl ʕannak! mā fihim il-khnāʔa, bass fihim inna zaʕlānīn.", "en": "And he asked me the same question about you! He didn't follow the row, but he understood we were upset.", "s": "Līna"},
+          {"x": "وْأَنا قُلْتِلُّه إِنِّك مَشْغولة بِالشُّغْل. ما بِدّي أَزَعّْلُه.", "tr": "w-ʔana ʔultillo innik mashghūle bish-shughl. mā biddi azaʕʕlo.", "en": "And I told him you were busy with work. I didn't want to upset him.", "s": "Ṭāriq"},
+          {"x": "وْأَنا قُلْتِلُّه نَفْس الْكَلام!", "tr": "w-ʔana ʔultillo nafs il-kalām!", "en": "And I told him the same thing!", "s": "Līna"},
+          {"x": "شو بِنْقول لَماما؟", "tr": "shū binʔūl la-māma?", "en": "What do we tell Mum?", "s": "Ṭāriq"},
+          {"x": "قُلّْها إِنّا تْصالَحْنا، وْإِنّي لِسّا ما قَرَّرْت.", "tr": "ʔullha inna tṣālaḥna, w-ʔinni lissa mā ʔarrart.", "en": "Tell her we've made up, and that I haven't decided yet.", "s": "Līna"},
+          {"x": "وْرَح أَقَرِّر أَنا، بَعْد ما أَسْمَع مِن الْكُلّ. حَتّى مِنَّك.", "tr": "w-raḥ aʔarrir ana, baʕd ma asmaʕ min il-kull. ḥatta minnak.", "en": "And I'll decide myself, after I've heard everyone. Even you.", "s": "Līna"},
+          {"x": "وْإِذا قَرَّرْتي دُبَي، أَنا أَوَّل واحَد بَوَصّْلِك عَالْمَطار.", "tr": "w-ʔiza ʔarrarti Dubay, ana awwal wāḥad bawaṣṣlik ʕal-maṭār.", "en": "And if you decide on Dubai, I'll be the first to take you to the airport.", "s": "Ṭāriq"},
+          {"x": "وْإِذا قَرَّرْت أَضَلّ؟", "tr": "w-ʔiza ʔarrart aḍall?", "en": "And if I decide to stay?", "s": "Līna"},
+          {"x": "بَجيبْلِك كْنافة كُلّ يوم خَميس، وْبِنِسْمَع الْبَرْنامِج مَع بابا.", "tr": "bajīblik knāfe kull yōm khamīs, w-binismaʕ il-barnāmij maʕ bāba.", "en": "I'll bring you knāfe every Thursday, and we'll listen to the programme with Dad.", "s": "Ṭāriq"},
+          {"x": "اتَّفَقْنا. وِالصُّلْحة الْجاية عَلَيّ كَمان.", "tr": "ittafaʔna. w-iṣ-ṣulḥa il-jāye ʕalayy kamān.", "en": "Deal. And the next making up is on me too.", "s": "Ṭāriq"},
+          {"x": "لا، الْخْناقة الْجاية ما رَح تْصير.", "tr": "lā, il-khnāʔa il-jāye mā raḥ tṣīr.", "en": "No, there won't be a next row.", "s": "Līna"},
+          {"x": "إِن شاء اللَّه. بَسّ باسِم قَالّي: إِحْنا جاهْزين لَكُلّ صُلْحة!", "tr": "in shāʔ alla. bass Bāsim ʔalli: iḥna jāhzīn la-kull ṣulḥa!", "en": "God willing. But Bāsim told me: we're ready for every making up!", "s": "Ṭāriq"},
+          {"x": "قُلُّه: الصَّحْن الْجاي عَلَيّ أَنا.", "tr": "ʔullo: iṣ-ṣaḥn il-jāy ʕalayy ana.", "en": "Tell him: the next plate's on me.", "s": "Līna"}
+        ]
+      ],
+      "gloss": [
+        {"x": "سُخْنة", "tr": "sukhne", "en": "hot (a thing, f)"},
+        {"x": "كَإِنّي مِش مَوْجودة", "tr": "kaʔinni mish mawjūde", "en": "as if I weren't there"},
+        {"x": "تْضَيّْعي الْفُرْصة", "tr": "tḍayyʕi il-furṣa", "en": "you (a woman) waste the chance"},
+        {"x": "تِنْدَمي", "tr": "tindami", "en": "you (a woman) regret"},
+        {"x": "اتَّفَقْنا", "tr": "ittafaʔna", "en": "agreed, deal"},
+        {"x": "جاهْزين", "tr": "jāhzīn", "en": "ready (we)"},
+        {"x": "بَوَصّْلِك", "tr": "bawaṣṣlik", "en": "I take you (a woman)"}
+      ],
+      "questions": [
+        {"q": "شو اللّي عَزّ عَلى لينا؟", "qTr": "shū illi ʕazz ʕala Līna?", "en": "What hurt Līna?", "options": ["حَكوا عَنْها وْهِيِّ قاعْدة قُدّامْهُم", "طارِق ما جاب كْنافة", "أَبوها ما سَأَلْها"], "optionsTr": ["ḥaku ʕanha w-hiyye ʔāʕde ʔuddāmhum", "Ṭāriʔ mā jāb knāfe", "abūha mā saʔalha"], "optionsEn": ["they talked about her while she sat in front of them", "Ṭāriq didn't bring knāfe", "her father didn't ask her"], "answer": 0},
+        {"q": "ليش طارِق حَكى عَن دُبَي؟", "qTr": "lēsh Ṭāriʔ ḥaka ʕan Dubay?", "en": "Why did Ṭāriq talk about Dubai?", "options": ["خاف تْضَيِّع الْفُرْصة وْتِنْدَم", "بِدُّه ياخُد شُغْلْها", "إِمُّه طَلْبَت مِنُّه"], "optionsTr": ["khāf tḍayyiʕ il-furṣa w-tindam", "biddo yākhud shughlha", "immo ṭalbat minno"], "optionsEn": ["he was afraid she'd waste the chance and regret it", "he wants her job", "his mother asked him to"], "answer": 0},
+        {"q": "لينا مِن شو خايْفة؟", "qTr": "Līna min shū khāyfe?", "en": "What is Līna afraid of?", "options": ["تْروح وْأَبوها هيك", "تْضَلّ بِعَمّان", "تِحْكي مَع إِمّْها"], "optionsTr": ["trūḥ w-ʔabūha hēk", "tḍall bi-ʕammān", "tiḥki maʕ immha"], "optionsEn": ["going with her father like this", "staying in Amman", "talking to her mother"], "answer": 0},
+        {"q": "شو صار لَإِمّ طارِق بَعْد ما راحَت لينا؟", "qTr": "shū ṣār la-ʔImm Ṭāriʔ baʕd ma rāḥat Līna?", "en": "What happened to Umm Ṭāriq after Līna left?", "options": ["بَكَت شْوَيّ", "راحَت وَراها", "رَنَّت عَلى أَبو طارِق"], "optionsTr": ["bakat shwayy", "rāḥat warāha", "rannat ʕala Abu Ṭāriʔ"], "optionsEn": ["she cried a bit", "she went after her", "she rang Abu Ṭāriq"], "answer": 0},
+        {"q": "شو رَح يْقول طارِق لَإِمُّه؟", "qTr": "shū raḥ yʔūl Ṭāriʔ la-ʔimmo?", "en": "What will Ṭāriq tell his mother?", "options": ["تْصالَحوا، وْلينا لِسّا ما قَرَّرَت", "لينا رَح تْسافِر", "لينا رَح تْضَلّ"], "optionsTr": ["tṣālaḥu, w-Līna lissa mā ʔarrarat", "Līna raḥ tsāfir", "Līna raḥ tḍall"], "optionsEn": ["they've made up, and Līna hasn't decided yet", "Līna will go", "Līna will stay"], "answer": 0},
+        {"q": "مين رَح يْقَرِّر؟", "qTr": "mīn raḥ yʔarrir?", "en": "Who will decide?", "options": ["لينا لَحالْها، بَعْد ما تِسْمَع مِن الْكُلّ", "إِمّ طارِق", "طارِق وْهالة"], "optionsTr": ["Līna la-ḥālha, baʕd ma tismaʕ min il-kull", "Imm Ṭāriʔ", "Ṭāriʔ w-Hāla"], "optionsEn": ["Līna herself, after hearing everyone", "Umm Ṭāriq", "Ṭāriq and Hāla"], "answer": 0}
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-14-h1",
+      "title": "Dubai, at the Sunday table",
+      "band": "B1",
+      "kind": "talk",
+      "once": true,
+      "speakersNote": "Sunday dinner at Umm Ṭāriq's, after the wedding: Ṭāriq, Umm Ṭāriq, Hāla and Līna. Abu Ṭāriq is in the sitting room.",
+      "paras": [
+        [
+          {"x": "لينا، أَنا بَحْكي بِصَراحة: لازِم تاخْدي دُبَي.", "tr": "Līna, ana baḥki bi-ṣarāḥa: lāzim tākhdi Dubay.", "en": "Līna, I'll be frank: you should take Dubai.", "s": "Ṭāriq"},
+          {"x": "فُرْصة زَيّ هاي ما بِتيجي مَرّْتين. هاي حَياتِك إِنْتي.", "tr": "furṣa zayy hāy mā bitīji marrtēn. hāy ḥayātik inti.", "en": "A chance like this doesn't come twice. It's your life.", "s": "Ṭāriq"},
+          {"x": "شو هَالْحَكي يا طارِق؟ كيف بِدّْها تْسافِر هَسّا، وْأَبوها هيك؟", "tr": "shū hal-ḥaki yā Ṭāriʔ? kīf biddha tsāfir hassa, w-ʔabūha hēk?", "en": "What kind of talk is that, Ṭāriq? How can she go now, with her father like this?", "s": "Umm Ṭāriq"},
+          {"x": "يَمّا، أَنا هون، وْهالة هون. ما رَح نِتْرُكُه.", "tr": "yamma, ana hōn, w-Hāla hōn. mā raḥ nitruko.", "en": "Mum, I'm here, and Hāla's here. We won't leave him.", "s": "Ṭāriq"},
+          {"x": "إِنْتَ كُلّ يوم بِالِاسْتودْيو، وْهالة عِنْدْها بيت وْبِنْت. أَنا بَعْرِف مين بِضَلّ.", "tr": "inta kull yōm bil-ʔistūdyo, w-Hāla ʕindha bēt w-bint. ana baʕrif mīn biḍall.", "en": "You're at the studio every day, and Hāla has a home and a daughter. I know who stays.", "s": "Umm Ṭāriq"},
+          {"x": "يَمّا، الطَّيّارة لَدُبَي ساعْتين وْنُصّ. بِتيجي كُلّ شَهْر.", "tr": "yamma, iṭ-ṭayyāra la-Dubay sāʕtēn w-nuṣṣ. bitīji kull shahr.", "en": "Mum, the plane to Dubai is two and a half hours. She can come every month.", "s": "Ṭāriq"},
+          {"x": "كُلّ شَهْر! وْإِذا صار إِشي لَأَبوك بِنُصّ اللّيل؟", "tr": "kull shahr! w-ʔiza ṣār ishi la-ʔabūk bi-nuṣṣ il-lēl?", "en": "Every month! And if something happens to your father in the middle of the night?", "s": "Umm Ṭāriq"},
+          {"x": "إِحْنا هون يَمّا. هادا اللّي بَحْكيه.", "tr": "iḥna hōn yamma. hāda illi baḥkīh.", "en": "We're here, Mum. That's what I'm saying.", "s": "Ṭāriq"},
+          {"x": "وْإِنْتَ شو بِتِعْرِف عَن اللّيل؟ أَنا اللّي بَقوم.", "tr": "w-ʔinta shū bitiʕrif ʕan il-lēl? ana illi baʔūm.", "en": "And what do you know about the nights? I'm the one who gets up.", "s": "Umm Ṭāriq"},
+          {"x": "يا بِنْتي، أَنا بَخاف عَليكي، مِش أَكْتَر.", "tr": "yā binti, ana bakhāf ʕalēki, mish aktar.", "en": "My girl, I worry about you, that's all.", "s": "Umm Ṭāriq"},
+          {"x": "وْأَنا بَخاف عَليها تِنْدَم.", "tr": "w-ʔana bakhāf ʕalēha tindam.", "en": "And I'm afraid she'll regret it.", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "لينا، بِدّي أَسْأَلِك سُؤال واحَد بَسّ: إِنْتي مَبْسوطة بِشُغْلِك هون؟", "tr": "Līna, biddi asʔalik suʔāl wāḥad bass: inti mabsūṭa bi-shughlik hōn?", "en": "Līna, I just want to ask you one question: are you happy in your job here?", "s": "Hāla"},
+          {"x": "مَبْسوطة... بَسّ بِدّي أَتْعَلَّم إِشي جْديد.", "tr": "mabsūṭa... bass biddi atʕallam ishi jdīd.", "en": "Happy... but I want to learn something new.", "s": "Līna"},
+          {"x": "سامْعة يَمّا؟ بِدّْها تِتْعَلَّم!", "tr": "sāmʕa yamma? biddha titʕallam!", "en": "Hear that, Mum? She wants to learn!", "s": "Ṭāriq"},
+          {"x": "بِتِتْعَلَّم هون كَمان. الشِّرْكة كْبيرة.", "tr": "bititʕallam hōn kamān. ish-shirke kbīre.", "en": "She can learn here too. The company's big.", "s": "Umm Ṭāriq"},
+          {"x": "وْسُؤال تاني: لَو ما كان في حَدا بِسْتَنّاكي هون، كان رُحْتي؟", "tr": "w-suʔāl tāni: law mā kān fī ḥada bistannāki hōn, kān ruḥti?", "en": "And another question: if nobody were waiting for you here, would you have gone?", "s": "Hāla"},
+          {"x": "ما بَعْرِف.", "tr": "mā baʕrif.", "en": "I don't know.", "s": "Līna"},
+          {"x": "في حَدا بِسْتَنّاها: أَبوها.", "tr": "fī ḥada bistannāha: abūha.", "en": "There is someone waiting for her: her father.", "s": "Umm Ṭāriq"},
+          {"x": "وْأَبوها، لَو فِهِم، كان قال: روحي.", "tr": "w-ʔabūha, law fihim, kān ʔāl: rūḥi.", "en": "And her father, if he understood, would say: go.", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "خَلَص! إِنْتَ بِتْقول روحي، وْإِنْتي بِتْقولي خَلّيكي.", "tr": "khalaṣ! inta bitʔūl rūḥi, w-ʔinti bitʔūli khallīki.", "en": "Enough! You say go, and you say stay.", "s": "Līna"},
+          {"x": "وْما حَدا فيكُم سَأَلْني شو أَنا بِدّي.", "tr": "w-mā ḥada fīkum saʔalni shū ana biddi.", "en": "And not one of you has asked me what I want.", "s": "Līna"},
+          {"x": "وْإِنْتَ يا طارِق... عَزّ عَلَيّ مِنَّك إِنْتَ.", "tr": "w-ʔinta yā Ṭāriʔ... ʕazz ʕalayy minnak inta.", "en": "And you, Ṭāriq... from you of all people, that hurt.", "s": "Līna"}
+        ]
+      ],
+      "gloss": [
+        {"x": "بِصَراحة", "tr": "bi-ṣarāḥa", "en": "frankly"},
+        {"x": "مِش أَكْتَر", "tr": "mish aktar", "en": "that's all"},
+        {"x": "بِسْتَنّاكي", "tr": "bistannāki", "en": "he's waiting for you (a woman)"}
+      ],
+      "questions": [
+        {"q": "شو رَأْي طارِق؟", "qTr": "shū raʔy Ṭāriʔ?", "en": "What is Ṭāriq's view?", "options": ["لينا لازِم تاخُد دُبَي", "لينا لازِم تْضَلّ هون", "لينا لازِم تِسْأَل أَبوها"], "optionsTr": ["Līna lāzim tākhud Dubay", "Līna lāzim tḍall hōn", "Līna lāzim tisʔal abūha"], "optionsEn": ["Līna should take Dubai", "Līna should stay here", "Līna should ask her father"], "answer": 0},
+        {"q": "ليش إِمّ طارِق مِش مْوافْقة عَالسَّفَر؟", "qTr": "lēsh Imm Ṭāriʔ mish mwāfʔa ʕas-safar?", "en": "Why doesn't Umm Ṭāriq agree to her going?", "options": ["عَشان أَبو لينا هيك", "عَشان دُبَي بْعيدة كْتير", "عَشان الشُّغْل بِدُبَي صَعْب"], "optionsTr": ["ʕashān abu Līna hēk", "ʕashān Dubay bʕīde ktīr", "ʕashān ish-shughl bi-Dubay ṣaʕb"], "optionsEn": ["because of how Līna's father is", "because Dubai is very far", "because the work in Dubai is hard"], "answer": 0},
+        {"q": "شو قال طارِق عَن أَبوه؟", "qTr": "shū ʔāl Ṭāriʔ ʕan abū?", "en": "What did Ṭāriq say about his father?", "options": ["هُوِّ وْهالة هون، وْما رَح يِتْرُكوه", "لازِم يْروح مَع لينا", "ما بِحْتاج حَدا"], "optionsTr": ["huwwe w-Hāla hōn, w-mā raḥ yitrukūh", "lāzim yrūḥ maʕ Līna", "mā biḥtāj ḥada"], "optionsEn": ["he and Hāla are here, and they won't leave him", "he must go with Līna", "he doesn't need anyone"], "answer": 0},
+        {"q": "إِمّ طارِق شو قالَت عَن طارِق وْهالة؟", "qTr": "Imm Ṭāriʔ shū ʔālat ʕan Ṭāriʔ w-Hāla?", "en": "What did Umm Ṭāriq say about Ṭāriq and Hāla?", "options": ["طارِق كُلّ يوم بِالِاسْتودْيو، وْهالة عِنْدْها بيت وْبِنْت", "طارِق وْهالة رَح يْسافْروا", "طارِق وْهالة رَح يْضَلّوا مَع أَبوهُم"], "optionsTr": ["Ṭāriʔ kull yōm bil-ʔistūdyo, w-Hāla ʕindha bēt w-bint", "Ṭāriʔ w-Hāla raḥ ysāfru", "Ṭāriʔ w-Hāla raḥ yḍallu maʕ abūhum"], "optionsEn": ["Ṭāriq is at the studio every day, and Hāla has a home and a daughter", "Ṭāriq and Hāla will go away", "Ṭāriq and Hāla will stay with their father"], "answer": 0},
+        {"q": "هالة كَم سُؤال سَأَلَت لينا؟", "qTr": "Hāla kam suʔāl saʔalat Līna?", "en": "How many questions did Hāla ask Līna?", "options": ["سُؤال واحَد", "سُؤالين", "وَلا سُؤال"], "optionsTr": ["suʔāl wāḥad", "suʔālēn", "wala suʔāl"], "optionsEn": ["one", "two", "none"], "answer": 1},
+        {"q": "لينا مَبْسوطة بِشُغْلْها؟", "qTr": "Līna mabsūṭa bi-shughlha?", "en": "Is Līna happy in her job?", "options": ["آه، بَسّ بِدّْها تِتْعَلَّم إِشي جْديد", "لا، بِدّْها تِتْرُك الشِّرْكة", "ما حَكَت"], "optionsTr": ["ā, bass biddha titʕallam ishi jdīd", "lā, biddha titruk ish-shirke", "mā ḥakat"], "optionsEn": ["yes, but she wants to learn something new", "no, she wants to leave the company", "she didn't say"], "answer": 0},
+        {"q": "إِمّ طارِق بِتِقول في حَدا بِسْتَنّى لينا. مين؟", "qTr": "Imm Ṭāriʔ bitiʔūl fī ḥada bistanna Līna. mīn?", "en": "Umm Ṭāriq says someone is waiting for Līna. Who?", "options": ["أَبوها", "هالة", "شُغْلْها بِدُبَي"], "optionsTr": ["abūha", "Hāla", "shughlha bi-Dubay"], "optionsEn": ["her father", "Hāla", "her job in Dubai"], "answer": 0},
+        {"q": "هالة ما قالَت رَأْيْها. بَسّ هِيِّ مَع مين؟ وْليش؟", "qTr": "Hāla mā ʔālat raʔyha. bass hiyye maʕ mīn? w-lēsh?", "en": "Hāla didn't give her view. But whose side is she on, and why?", "options": ["مَع لينا: سَأَلَتْها هِيِّ شو بِدّْها", "مَع إِمّ طارِق: بِدّْها لينا تْضَلّ", "مَع طارِق: بِدّْها لينا تْروح"], "optionsTr": ["maʕ Līna: saʔalatha hiyye shū biddha", "maʕ Imm Ṭāriʔ: biddha Līna tḍall", "maʕ Ṭāriʔ: biddha Līna trūḥ"], "optionsEn": ["Līna's: she asked Līna herself what she wants", "Umm Ṭāriq's: she wants Līna to stay", "Ṭāriq's: she wants Līna to go"], "answer": 0},
+        {"q": "لينا قالَت لَطارِق «عَزّ عَلَيّ مِنَّك إِنْتَ». شو قَصْدْها؟", "qTr": "Līna ʔālat la-Ṭāriʔ «ʕazz ʕalayy minnak inta». shū ʔaṣdha?", "en": "Līna told Ṭāriq «ʕazz ʕalayy minnak inta». What does she mean?", "options": ["زِعْلَت أَكْتَر لَأِنُّه هُوِّ أَخوها وْقَريب مِنْها", "مِش زَعْلانة مِنُّه", "بِدّْها مِنُّه يْروح مَعْها عَلى دُبَي"], "optionsTr": ["ziʕlat aktar laʔinno huwwe akhūha w-ʔarīb minha", "mish zaʕlāne minno", "biddha minno yrūḥ maʕha ʕala Dubay"], "optionsEn": ["it hurt more because he's her brother and close to her", "she isn't upset with him", "she wants him to go to Dubai with her"], "answer": 0}
+      ]
+    }
+  ],
+  "dictation": [
+    {"id": "b1-14-d", "title": "Friends, a wedding and a row", "lines": [
+      {"x": "صَداقِتْنا مِن زَمان، وْهِيِّ وِقْفَت مَعي بِكُلّ إِشي.", "tr": "ṣadāʔitna min zamān, w-hiyye wiʔfat maʕi bi-kull ishi.", "en": "Our friendship goes back a long way, and she has stood by me in everything."},
+      {"x": "الْحِنّة كانَت بِالْبيت، وِالْعُرْس بِالْقاعة.", "tr": "il-ḥinne kānat bil-bēt, w-il-ʕurs bil-ʔāʕa.", "en": "The henna night was at home, and the wedding in the hall."},
+      {"x": "إِجَت الزَّفّة، وِالْكُلّ رَقَصوا دَبْكة.", "tr": "ijat iz-zaffe, w-il-kull raʔaṣu dabke.", "en": "The procession came, and everyone danced dabke."},
+      {"x": "الْعِرْسان كانوا مَبْسوطين كْتير.", "tr": "il-ʕirsān kānu mabsūṭīn ktīr.", "en": "The bride and groom were very happy."},
+      {"x": "صارَت خْناقة كْبيرة عَالْعَشا.", "tr": "ṣārat khnāʔa kbīre ʕal-ʕasha.", "en": "A big row broke out at dinner."},
+      {"x": "قاطَعَت أَخوها تَلات تِيّام.", "tr": "ʔāṭaʕat akhūha talāt tiyyām.", "en": "She didn't speak to her brother for three days."},
+      {"x": "راح عِنْدْها وْراضاها.", "tr": "rāḥ ʕindha w-rāḍāha.", "en": "He went to her and made up with her."},
+      {"x": "يا لينا، هَدّي حالِك وِاحْكي مَعي.", "tr": "yā Līna, haddi ḥālik w-iḥki maʕi.", "en": "Līna, calm down and talk to me."},
+      {"x": "باس راس أَبوه، وْقال: سامِحْني يابا.", "tr": "bās rās abū, w-ʔāl: sāmiḥni yāba.", "en": "He kissed his father's head and said: forgive me, Dad."},
+      {"x": "بَعْد الصُّلْحة، أَكَلْنا كْنافة مَع بَعْض.", "tr": "baʕd iṣ-ṣulḥa, akalna knāfe maʕ baʕḍ.", "en": "After making up, we ate knāfe together."}
+    ]}
+  ],
+  "translate": [
+    {"id": "b1-14-tr", "title": "A friend, a wedding, a row", "intro": "Put these lines into Ammani Arabic. The friend in the first line can be a man or a woman.", "lines": [
+      {"en": "My best friend stood by me when I lost my job.", "x": "أَحْسَن صاحْبة إِلي وِقْفَت مَعي لَمّا خْسِرْت شُغْلي.", "tr": "aḥsan ṣāḥbe ili wiʔfat maʕi lamma khsirt shughli.", "alts": ["أَحْسَن صاحِب إِلي وِقِف مَعي لَمّا خْسِرْت شُغْلي.", "صاحْبْتي وِقْفَت مَعي لَمّا خْسِرْت شُغْلي."], "altsTr": ["aḥsan ṣāḥib ili wiʔif maʕi lamma khsirt shughli.", "ṣāḥbti wiʔfat maʕi lamma khsirt shughli."]},
+      {"en": "At the wedding we danced dabke until midnight.", "x": "بِالْعُرْس رَقَصْنا دَبْكة لَنُصّ اللّيل.", "tr": "bil-ʕurs raʔaṣna dabke la-nuṣṣ il-lēl.", "alts": ["رَقَصْنا دَبْكة بِالْعُرْس لَنُصّ اللّيل."], "altsTr": ["raʔaṣna dabke bil-ʕurs la-nuṣṣ il-lēl."]},
+      {"en": "My brother and my sister had a row.", "x": "أَخوي وْأُخْتي تْخانَقوا.", "tr": "akhūy w-ʔukhti tkhānaʔu.", "alts": ["صارَت خْناقة بين أَخوي وْأُخْتي."], "altsTr": ["ṣārat khnāʔa bēn akhūy w-ʔukhti."]},
+      {"en": "They stopped speaking for three days.", "x": "وْقاطَعوا بَعْض تَلات تِيّام.", "tr": "w-ʔāṭaʕu baʕḍ talāt tiyyām.", "alts": ["وْما حَكوا مَع بَعْض تَلات تِيّام."], "altsTr": ["w-mā ḥaku maʕ baʕḍ talāt tiyyām."]},
+      {"en": "Then he went to her with sweets.", "x": "بَعْدين راح عِنْدْها بِحِلو.", "tr": "baʕdēn rāḥ ʕindha bi-ḥilu.", "alts": ["بَعْدين راح عَليها بِحِلو."], "altsTr": ["baʕdēn rāḥ ʕalēha bi-ḥilu."]},
+      {"en": "And they made up.", "x": "وْتْصالَحوا.", "tr": "w-tṣālaḥu.", "alts": ["وْراضاها."], "altsTr": ["w-rāḍāha."]}
+    ]}
+  ],
+  "back": [
+    {"id": "b1-14-b", "title": "Sorry about yesterday", "sents": [
+      {"x": "يا سارة، أَنا آسْفة عَلى مْبارِح.", "tr": "yā Sāra, ana āsfe ʕala mbāriḥ.", "en": "Sāra, I'm sorry about yesterday."},
+      {"x": "ما كان قَصْدي الْحَكي اللّي حَكيتُه.", "tr": "mā kān ʔaṣdi il-ḥaki illi ḥakēto.", "en": "I didn't mean what I said."},
+      {"x": "كُنْت تَعْبانة وْعَصَبِيّة، بَسّ هادا مِش سَبَب.", "tr": "kunt taʕbāne w-ʕaṣabiyye, bass hāda mish sabab.", "en": "I was tired and on edge, but that's no excuse."},
+      {"x": "لَمّا قُمْتي وْرُحْتي، عَزّ عَلَيّ كْتير.", "tr": "lamma ʔumti w-ruḥti, ʕazz ʕalayy ktīr.", "en": "When you got up and left, it really hurt me."},
+      {"x": "إِنْتي أَقْرَب صاحْبة إِلي، وِالْعِشْرة اللّي بيناتْنا أَكْبَر مِن خْناقة.", "tr": "inti aʔrab ṣāḥbe ili, w-il-ʕishra illi bēnātna akbar min khnāʔa.", "en": "You're my closest friend, and what we have is bigger than a row."},
+      {"x": "بَعْرِف إِنِّك زَعْلانة، وْمَعِك حَقّ.", "tr": "baʕrif innik zaʕlāne, w-maʕik ḥaʔʔ.", "en": "I know you're upset, and you're right."},
+      {"x": "يا ريت ما حَكيت هيك. ما بِدّي أَخْسَرِك عَشان كِلْمة.", "tr": "yā rēt mā ḥakēt hēk. mā biddi akhsarik ʕashān kilme.", "en": "I wish I hadn't said that. I don't want to lose you over a word."},
+      {"x": "خَلّينا نْشوف بَعْض بِالْقَهْوة يوم السَّبْت، وْنِتْصالَح.", "tr": "khallīna nshūf baʕḍ bil-ʔahwe yōm is-sabt, w-nitṣālaḥ.", "en": "Let's meet at the café on Saturday and make up."},
+      {"x": "الْقَهْوة عَلَيّ، وِالْكْنافة كَمان.", "tr": "il-ʔahwe ʕalayy, w-il-knāfe kamān.", "en": "The coffee's on me, and the knāfe too."},
+      {"x": "رُدّي عَلَيّ، اللَّه يْخَلّيكي.", "tr": "ruddi ʕalayy, alla ykhallīki.", "en": "Answer me, please."}
+    ]}
+  ],
+  "scenes": [
+    {"id": "b1-14-sc", "title": "Līna, after the row", "speaker": "Līna", "brief": "You are Emma. It is Sunday night, after the family dinner; Līna has come to your flat, angry, then sad. Calm her down, ask what she wants herself, and help her towards making up with Ṭāriq. Talk to her as to a woman (inti).", "turns": [
+      {
+        "npc": "إيمّا! مِش قادْرة، بِدّي أَكْسِر إِشي!",
+        "npcEn": "Emma! I can't take it, I want to break something!",
+        "tr": "Ēmma! mish ʔādre, biddi aksir ishi!",
+        "intent": "Calm her down and ask what happened.",
+        "accept": ["هَدّي حالِك يا لينا، شو صار؟", "يا لينا، هَدّي حالِك وِاحْكيلي."],
+        "acceptTr": ["haddi ḥālik yā Līna, shū ṣār?", "yā Līna, haddi ḥālik w-iḥkīli."],
+        "require": [
+          {"label": "calm down, to a woman: haddi ḥālik", "type": "contains", "any": ["هَدّي حالِك", "هَدّي"]}
+        ],
+        "free": true
+      },
+      {
+        "npc": "طارِق حَكى عَنّي قُدّام الْكُلّ، وْماما ما خَلَّتْني أَحْكي.",
+        "npcEn": "Ṭāriq talked about me in front of everyone, and Mum didn't let me speak.",
+        "tr": "Ṭāriʔ ḥaka ʕanni ʔuddām il-kull, w-māma mā khallatni aḥki.",
+        "intent": "Say you understand, and ask what hurt her most.",
+        "accept": ["مَعِك حَقّ. شو اللّي عَزّ عَليكي أَكْتَر؟", "بَفْهَمِك. شو أَكْتَر إِشي زَعَّلِك؟"],
+        "acceptTr": ["maʕik ḥaʔʔ. shū illi ʕazz ʕalēki aktar?", "bafhamik. shū aktar ishi zaʕʕalik?"],
+        "require": [
+          {"label": "what hurt: ʕazz ʕalēki or zaʕʕalik", "type": "contains", "any": ["عَزّ", "زَعَّلِك", "زَعْلانة"]}
+        ],
+        "free": true
+      },
+      {
+        "npc": "إِنُّه ما حَدا سَأَلْني شو أَنا بِدّي. وَلا حَدا.",
+        "npcEn": "That nobody asked me what I want. Not one person.",
+        "tr": "inno mā ḥada saʔalni shū ana biddi. wala ḥada.",
+        "intent": "Ask her what she wants herself.",
+        "accept": ["طَيِّب، وْإِنْتي شو بِدِّك؟", "وْإِنْتي يا لينا، شو بِدِّك إِنْتي؟"],
+        "acceptTr": ["ṭayyib, w-ʔinti shū biddik?", "w-ʔinti yā Līna, shū biddik inti?"],
+        "require": [
+          {"label": "what do you want, to a woman: biddik", "type": "contains", "any": ["بِدِّك"]}
+        ],
+        "free": true
+      },
+      {
+        "npc": "ما بَعْرِف. وَاللَّه ما بَعْرِف. بِدّي دُبَي، وْبِدّي أَضَلّ جَنْب بابا.",
+        "npcEn": "I don't know. Honestly, I don't. I want Dubai, and I want to stay near Dad.",
+        "tr": "mā baʕrif. walla mā baʕrif. biddi Dubay, w-biddi aḍall janb bāba.",
+        "intent": "Tell her it's normal not to know yet, and that the decision is hers.",
+        "accept": ["عادي ما تِعْرَفي هَسّا. إِنْتي رَح تْقَرِّري، مِش حَدا تاني.", "ما في مُشْكِلة، لِسّا في وَقْت. الْقَرار إِلِك."],
+        "acceptTr": ["ʕādi mā tiʕrafi hassa. inti raḥ tʔarriri, mish ḥada tāni.", "mā fī mushkile, lissa fī waʔt. il-qarār ilik."],
+        "require": [
+          {"label": "you (a woman): tʔarriri, tiʕrafi, ilik", "type": "contains", "any": ["تْقَرِّري", "تِعْرَفي", "إِلِك", "إِنْتي"]}
+        ],
+        "free": true
+      },
+      {
+        "npc": "طَيِّب، وْطارِق؟ ما بِدّي أَشوفُه.",
+        "npcEn": "Fine, and Ṭāriq? I don't want to see him.",
+        "tr": "ṭayyib, w-Ṭāriʔ? mā biddi ashūfo.",
+        "intent": "Tell her she should talk to Ṭāriq; maybe he's upset too.",
+        "accept": ["لازِم تِحْكي مَعُه يا لينا.", "بِجوز يْكون زَعْلان كَمان. احْكي مَعُه."],
+        "acceptTr": ["lāzim tiḥki maʕo yā Līna.", "bijūz ykūn zaʕlān kamān. iḥki maʕo."],
+        "require": [
+          {"label": "talk to him: iḥki maʕo or lāzim tiḥki", "type": "contains", "any": ["احْكي", "تِحْكي"]}
+        ],
+        "free": true
+      },
+      {
+        "npc": "لا! هُوِّ اللّي غِلِط، هُوِّ لازِم ييجي أَوَّل.",
+        "npcEn": "No! He's the one who was wrong, he has to come first.",
+        "tr": "lā! huwwe illi ghiliṭ, huwwe lāzim yīji awwal.",
+        "intent": "Say that they are both stubborn, and both love each other.",
+        "accept": ["إِنْتو التّْنين عَنيدين، وِالتّْنين بِتْحِبّوا بَعْض.", "إِنْتي عَنيدة، وْهُوِّ عَنيد، بَسّ بِتْحِبّوا بَعْض كْتير."],
+        "acceptTr": ["intu it-tnēn ʕanīdīn, w-it-tnēn bitḥibbu baʕḍ.", "inti ʕanīde, w-huwwe ʕanīd, bass bitḥibbu baʕḍ ktīr."],
+        "require": [
+          {"label": "stubborn: ʕanīd, ʕanīde, ʕanīdīn", "type": "contains", "any": ["عَنيد", "عَنيدة", "عَنيدين"]}
+        ],
+        "free": true
+      },
+      {
+        "npc": "يِمْكِن. بَسّ إِذا إِجا، شو بَعْمَل؟",
+        "npcEn": "Maybe. But if he comes, what do I do?",
+        "tr": "yimkin. bass iza ija, shū baʕmal?",
+        "intent": "Tell her to listen to him and make up.",
+        "accept": ["اسْمَعي مِنُّه، وْتْصالَحوا.", "اسْمَعيه، وْراضيه، وْخَلَصْنا."],
+        "acceptTr": ["ismaʕi minno, w-tṣālaḥu.", "ismaʕīh, w-rāḍīh, w-khalaṣna."],
+        "require": [
+          {"label": "a making-up word: tṣālaḥ, rāḍa, ṣulḥa", "type": "contains", "any": ["تْصالَحوا", "راضيه", "صُلْحة", "سامْحيه"]}
+        ],
+        "free": true
+      },
+      {
+        "npc": "إِذا إِجا بِكْنافة مِن عِنْد باسِم، بَسامْحُه.",
+        "npcEn": "If he comes with knāfe from Bāsim's, I'll forgive him.",
+        "tr": "iza ija bi-knāfe min ʕind Bāsim, basāmḥo.",
+        "intent": "Laugh, promise to tell nobody, and say goodnight.",
+        "accept": ["ما رَح أَحْكي لَحَدا! تِصْبَحي عَلى خير.", "وَلا كِلْمة لَحَدا. يَلّا، تِصْبَحي عَلى خير يا لينا."],
+        "acceptTr": ["mā raḥ aḥki la-ḥada! tiṣbaḥi ʕala khēr.", "wala kilme la-ḥada. yalla, tiṣbaḥi ʕala khēr yā Līna."],
+        "require": [
+          {"label": "goodnight to a woman: tiṣbaḥi ʕala khēr", "type": "contains", "any": ["تِصْبَحي"]}
+        ],
+        "free": true
+      }
+    ]}
+  ],
+  "talk": [
+    {"id": "b1-14-k", "title": "Friends and family", "brief": "Answer Khālid, Imm Ḥusām, Umm Ṭāriq and Jūd, give Līna a short talk, help Yazan, then answer Ṭāriq with your view. Two or three sentences each, more for the talk.", "prompts": [
+      {
+        "x": "إيمّا، احْكيلي عَن أَحْسَن صاحْبة إِلِك. كيف تْعَرَّفْتوا عَلى بَعْض؟",
+        "tr": "Ēmma, iḥkīli ʕan aḥsan ṣāḥbe ilik. kīf tʕarraftu ʕala baʕḍ?",
+        "en": "Emma, tell me about your best friend. How did you meet? (to a woman)",
+        "s": "Khālid",
+        "hints": ["صاحْبْتي مِن زَمان", "بيني وْبينْها عِشْرِة عُمْر", "تْعَرَّفْنا بِالْمَدْرَسة"],
+        "hintsTr": ["ṣāḥbti min zamān", "bēni w-bēnha ʕishrit ʕumr", "tʕarrafna bil-madrase"],
+        "model": [
+          {"x": "أَحْسَن صاحْبة إِلي اسْمْها سارة. تْعَرَّفْنا بِالْمَدْرَسة، لَمّا كان عُمْرْنا عَشْر سْنين، وْصار بيني وْبينْها عِشْرِة عُمْر. هِيِّ صَريحة وْوَفِيّة، وْبِتِحْكيلي الْحَقيقة حَتّى لَمّا ما بِدّي أَسْمَعْها.", "tr": "aḥsan ṣāḥbe ili ismha Sāra. tʕarrafna bil-madrase, lamma kān ʕumrna ʕashr snīn, w-ṣār bēni w-bēnha ʕishrit ʕumr. hiyye ṣarīḥa w-wafiyye, w-bitiḥkīli il-ḥaʔīʔa ḥatta lamma mā biddi asmaʕha.", "en": "My best friend is called Sāra. We met at school when we were ten, and now we go back a lifetime. She's frank and loyal, and she tells me the truth even when I don't want to hear it."}
+        ],
+        "model2": [
+          {"x": "صاحْبي الْقَريب مِن قَلْبي اسْمُه توم. تْعَرَّفْنا بِالْجامْعة، وْقَعَدْنا سَنة بِنَفْس الْبيت. لِسّا بِنِتْفاهَم مِن غير حَكي.", "tr": "ṣāḥbi il-ʔarīb min ʔalbi ismo Tōm. tʕarrafna bil-jāmʕa, w-ʔaʕadna sane bi-nafs il-bēt. lissa binitfāham min ghēr ḥaki.", "en": "The friend closest to my heart is called Tom. We met at university and lived a year in the same house. We still understand each other without words."}
+        ]
+      },
+      {
+        "x": "إيمّا، شو أَحْلى عُرْس رُحْتي عَليه؟ احْكيلي شو صار.",
+        "tr": "Ēmma, shū aḥla ʕurs ruḥti ʕalē? iḥkīli shū ṣār.",
+        "en": "Emma, what's the best wedding you've been to? Tell me what happened. (to a woman)",
+        "s": "Imm Ḥusām",
+        "hints": ["صار الْعُرْس بِالْقاعة", "رَقَصْنا لَنُصّ اللّيل"],
+        "hintsTr": ["ṣār il-ʕurs bil-ʔāʕa", "raʔaṣna la-nuṣṣ il-lēl"],
+        "model": [
+          {"x": "أَحْلى عُرْس عُرْس حُسام، أَكيد! بَسّ بِبْريطانْيا رُحْت عَلى عُرْس بِنْت خالْتي. صار الْعُرْس بِقاعة جَنْب الْبَحَر، وِالْعَروس ما لَبْسَت طَرْحة. ما كان في زَفّة وَلا دَبْكة، بَسّ رَقَصْنا لَنُصّ اللّيل.", "tr": "aḥla ʕurs ʕurs Ḥusām, akīd! bass bi-Brīṭānya ruḥt ʕala ʕurs bint khālti. ṣār il-ʕurs bi-ʔāʕa janb il-baḥar, w-il-ʕarūs mā labsat ṭarḥa. mā kān fī zaffe wala dabke, bass raʔaṣna la-nuṣṣ il-lēl.", "en": "The best wedding is Ḥusām's, of course! But in Britain I went to my cousin's wedding. It was in a hall by the sea, and the bride didn't wear a veil. There was no procession and no dabke, but we danced until midnight."}
+        ],
+        "model2": [
+          {"x": "عُرْس حُسام وْبَيان! الزَّفّة كانَت حِلْوة كْتير، وْأَنا رَقَصْت دَبْكة بين هالة وْبَيان، وْحاوَلْت أَزَغْرِت.", "tr": "ʕurs Ḥusām w-Bayān! iz-zaffe kānat ḥilwe ktīr, w-ʔana raʔaṣt dabke bēn Hāla w-Bayān, w-ḥāwalt azaghrit.", "en": "Ḥusām and Bayān's! The procession was lovely, and I danced dabke between Hāla and Bayān, and I tried to ululate."}
+        ]
+      },
+      {
+        "x": "بِعيلْتِك، كيف بِتْصير الصُّلْحة بَعْد الْخْناقة؟",
+        "tr": "bi-ʕēltik, kīf bitṣīr iṣ-ṣulḥa baʕd il-khnāʔa?",
+        "en": "In your family, how do people make up after a row? (to a woman)",
+        "s": "Umm Ṭāriq",
+        "hints": ["لَمّا تْصير خْناقة، ...", "ما حَدا بِقول آسِف، بَسّ..."],
+        "hintsTr": ["lamma tṣīr khnāʔa, ...", "mā ḥada biʔūl āsif, bass..."],
+        "model": [
+          {"x": "بِعيلْتي ما في كْنافة، بَسّ في شاي! لَمّا تْصير خْناقة، كُلّ واحَد بِروح عَلى غُرْفْتُه. بَعْد ساعة، حَدا بِعْمَل شاي لَكُلّ الْعيلة، وْهاي هِيِّ الصُّلْحة. ما حَدا بِقول آسِف، بَسّ الْكُلّ بِفْهَموا.", "tr": "bi-ʕēlti mā fī knāfe, bass fī shāy! lamma tṣīr khnāʔa, kull wāḥad birūḥ ʕala ghurfto. baʕd sāʕa, ḥada biʕmal shāy la-kull il-ʕēle, w-hāy hiyye iṣ-ṣulḥa. mā ḥada biʔūl āsif, bass il-kull bifhamu.", "en": "In my family there's no knāfe, but there's tea! When there's a row, everyone goes to their room. An hour later someone makes tea for the whole family, and that is the making up. Nobody says sorry, but everyone understands."}
+        ],
+        "model2": [
+          {"x": "إِمّي بِتْضُمّ الْكُلّ، وْبِتْقول: خَلَص، خَلَصْنا. وْأَبوي بِطَبْطِب عَلى كَتْفَك، وْما بِحْكي وَلا كِلْمة.", "tr": "immi bitḍumm il-kull, w-bitʔūl: khalaṣ, khalaṣna. w-ʔabūy biṭabṭib ʕala katfak, w-mā biḥki wala kilme.", "en": "My mum hugs everyone and says: that's it, it's over. And my dad pats you on the shoulder and doesn't say a word."}
+        ]
+      },
+      {
+        "x": "إيمّا، شو لازِم يْكون الصّاحِب الْمْنيح؟",
+        "tr": "Ēmma, shū lāzim ykūn iṣ-ṣāḥib il-mnīḥ?",
+        "en": "Emma, what does a good friend have to be like? (to a woman)",
+        "s": "Jūd",
+        "hints": ["لازِم يْكون وَفي", "لازِم يوقَف مَعَك"],
+        "hintsTr": ["lāzim ykūn wafi", "lāzim yūʔaf maʕak"],
+        "model": [
+          {"x": "الصّاحِب الْمْنيح لازِم يْكون وَفي وْصَريح. لازِم يوقَف مَعَك لَمّا تْكون تَعْبان، وْيِحْكيلَك الْحَقيقة حَتّى لَمّا تْكون صَعْبة. وْما لازِم يْكون غَيْران مِنَّك.", "tr": "iṣ-ṣāḥib il-mnīḥ lāzim ykūn wafi w-ṣarīḥ. lāzim yūʔaf maʕak lamma tkūn taʕbān, w-yiḥkīlak il-ḥaʔīʔa ḥatta lamma tkūn ṣaʕbe. w-mā lāzim ykūn ghayrān minnak.", "en": "A good friend has to be loyal and frank. He has to stand by you when you're down, and tell you the truth even when it's hard. And he mustn't be jealous of you."}
+        ],
+        "model2": [
+          {"x": "الصّاحْبة الْمْنيحة بِتِسْمَعِك، وْبِتِضْحَك مَعِك، وْعُمْرْها ما بِتْخونِك.", "tr": "iṣ-ṣāḥbe il-mnīḥa bitismaʕik, w-bitiḍḥak maʕik, w-ʕumrha mā bitkhūnik.", "en": "A good friend listens to you, laughs with you, and never betrays you."}
+        ]
+      },
+      {
+        "x": "إيمّا، احْكيلي عَن صَداقة تْغَيَّرَت أَو خِلْصَت. ليش؟ وْشو تْعَلَّمْتي؟",
+        "tr": "Ēmma, iḥkīli ʕan ṣadāʔa tghayyarat aw khilṣat. lēsh? w-shū tʕallamti?",
+        "en": "Monologue: tell me about a friendship that changed or ended: why, and what you learned. (to a woman)",
+        "s": "Līna",
+        "hints": ["كان عِنْدي صاحْبة...", "بَعَّدْنا عَن بَعْض", "تْعَلَّمْت إِنُّه..."],
+        "hintsTr": ["kān ʕindi ṣāḥbe...", "baʕʕadna ʕan baʕḍ", "tʕallamt inno..."],
+        "model": [
+          {"x": "كان عِنْدي صاحْبة اسْمْها لوسي. كُنّا زَيّ أُخْتين، وْكُنّا نِتْفاهَم مِن غير حَكي. بَعْد الْجامْعة، هِيِّ سافْرَت عَلى لَنْدَن، وْأَنا ضَلّيت بِبْريسْتول. أَوَّل سَنة كُنّا نِحْكي كُلّ أُسْبوع، بَعْدين كُلّ شَهْر، وْبَعْدين بَعَّدْنا عَن بَعْض. ما صارَت خْناقة وَلا خِيانة، بَسّ كُلّ وَحْدة راحَت بِطَريق. تْعَلَّمْت إِنُّه الصَّداقة بِدّْها شُغْل، مِش بَسّ حُبّ.", "tr": "kān ʕindi ṣāḥbe ismha Lūsi. kunna zayy ukhtēn, w-kunna nitfāham min ghēr ḥaki. baʕd il-jāmʕa, hiyye sāfrat ʕala Landan, w-ʔana ḍallēt bi-Brīstōl. awwal sane kunna niḥki kull usbūʕ, baʕdēn kull shahr, w-baʕdēn baʕʕadna ʕan baʕḍ. mā ṣārat khnāʔa wala khiyāne, bass kull waḥde rāḥat bi-ṭarīʔ. tʕallamt inno iṣ-ṣadāʔa biddha shughl, mish bass ḥubb.", "en": "I had a friend called Lucy. We were like two sisters, and we understood each other without words. After university she went to London and I stayed in Bristol. The first year we talked every week, then every month, and then we drifted apart. There was no row and no betrayal; we each just went our own way. I learned that friendship needs work, not just love."}
+        ],
+        "model2": [
+          {"x": "كان عِنْدي صاحِب بِالْمَدْرَسة، بَسّ صار غَيْران مِنّي لَمّا نْجَحْت وْهُوِّ لا. بَطَّل يِحْكي مَعي. تْعَلَّمْت إِنُّه الصّاحِب الْحَقيقي بِفْرَح إِلَك.", "tr": "kān ʕindi ṣāḥib bil-madrase, bass ṣār ghayrān minni lamma njaḥt w-huwwe lā. baṭṭal yiḥki maʕi. tʕallamt inno iṣ-ṣāḥib il-ḥaʔīʔi bifraḥ ilak.", "en": "I had a friend at school, but he got jealous of me when I passed and he didn't. He stopped talking to me. I learned that a real friend is happy for you."}
+        ]
+      },
+      {
+        "x": "ريم قاطَعَتْني مِن أُسْبوع، وْأَنا مِش عارِف ليش. شو أَعْمَل؟",
+        "tr": "Rīm ʔāṭaʕatni min usbūʕ, w-ʔana mish ʕārif lēsh. shū aʕmal?",
+        "en": "Role play: Yazan and Rīm, two friends of yours, have stopped speaking. Yazan says: Rīm hasn't spoken to me for a week, and I don't know why. What should I do? Help him make up with her.",
+        "s": "Yazan",
+        "hints": ["بِجوز تْكون زَعْلانة مِن...", "لازِم تِحْكي مَعْها", "روح عِنْدْها"],
+        "hintsTr": ["bijūz tkūn zaʕlāne min...", "lāzim tiḥki maʕha", "rūḥ ʕindha"],
+        "model": [
+          {"x": "بِجوز تْكون زَعْلانة مِن إِشي حَكيتُه. لازِم تِحْكي مَعْها، مِش تِسْتَنّى. روح عِنْدْها، وِاسْأَلْها شو صار، وْإِذا غْلِطْت، اعْتِذِر مِنْها. وْخُد مَعَك إِشي حِلو!", "tr": "bijūz tkūn zaʕlāne min ishi ḥakēto. lāzim tiḥki maʕha, mish tistanna. rūḥ ʕindha, w-isʔalha shū ṣār, w-ʔiza ghliṭt, iʕtizir minha. w-khud maʕak ishi ḥilu!", "en": "Maybe she's upset about something you said. You have to talk to her, not wait. Go to her, ask her what happened, and if you were wrong, say sorry. And take something sweet with you!"}
+        ],
+        "model2": [
+          {"x": "يا يَزَن، هَدّي حالَك. أَنا بَحْكي مَع ريم أَوَّل، وْبَعْدين بِتِلْتَقوا عِنْدي بِالْقَهْوة.", "tr": "yā Yazan, haddi ḥālak. ana baḥki maʕ Rīm awwal, w-baʕdēn bitiltaʔu ʕindi bil-ʔahwe.", "en": "Yazan, calm down. I'll talk to Rīm first, and then you two can meet at my place over coffee."}
+        ]
+      },
+      {
+        "x": "إيمّا، بِرَأْيِك، الْعيلة لازِم تْقَرِّر الْأَشْيا الْكْبيرة مَع بَعْض، وِلّا كُلّ واحَد لَحالُه؟",
+        "tr": "Ēmma, bi-raʔyik, il-ʕēle lāzim tʔarrir il-ʔashya il-kbīre maʕ baʕḍ, willa kull wāḥad la-ḥālo?",
+        "en": "Emma, in your view, should a family decide big things together, or each person alone? Argue your view. (to a woman)",
+        "s": "Ṭāriq",
+        "hints": ["بِرَأْيي، ...", "بَسّ بَعْد ما يِسْمَع مِن أَهْلُه"],
+        "hintsTr": ["bi-raʔyi, ...", "bass baʕd ma yismaʕ min ahlo"],
+        "model": [
+          {"x": "بِرَأْيي، كُلّ واحَد لازِم يْقَرِّر لَحالُه، بَسّ بَعْد ما يِسْمَع مِن أَهْلُه. الْعيلة بِتِعْرِف إِشي كْتير، وْبِتْحِبَّك، بَسّ هِيِّ مِش رَح تْعيش حَياتَك. أَنا قَرَّرْت آجي عَلى عَمّان لَحالي، وْأَهْلي خافوا، بَسّ قالوا: إِذا هادا اللّي بِدِّك، إِحْنا مَعِك.", "tr": "bi-raʔyi, kull wāḥad lāzim yʔarrir la-ḥālo, bass baʕd ma yismaʕ min ahlo. il-ʕēle bitiʕrif ishi ktīr, w-bitḥibbak, bass hiyye mish raḥ tʕīsh ḥayātak. ana ʔarrart āji ʕala ʕammān la-ḥāli, w-ʔahli khāfu, bass ʔālu: iza hāda illi biddik, iḥna maʕik.", "en": "In my view each person should decide alone, but after hearing their family. The family knows a lot, and loves you, but it won't live your life. I decided to come to Amman on my own, and my parents were afraid, but they said: if this is what you want, we're with you."}
+        ],
+        "model2": [
+          {"x": "الْعيلة لازِم تِحْكي مَع بَعْض، بَسّ الْقَرار لَصاحْبُه. هون بِعَمّان الْعيلة بِتْقَرِّر أَكْتَر، وْبِبْريطانْيا كُلّ واحَد لَحالُه.", "tr": "il-ʕēle lāzim tiḥki maʕ baʕḍ, bass il-qarār la-ṣāḥbo. hōn bi-ʕammān il-ʕēle bitʔarrir aktar, w-bi-Brīṭānya kull wāḥad la-ḥālo.", "en": "A family should talk together, but the decision belongs to the person. Here in Amman the family decides more, and in Britain each person on their own."}
+        ]
+      }
+    ]}
+  ],
+  "writing": [
+    {
+      "id": "b1-14-w1",
+      "title": "Yes to the wedding",
+      "prompt": "Reply to the wedding card as Emma, in a message to Imm Ḥusām: say yes, congratulate her with the right phrases, ask what to wear, and offer to help.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["مَبْروك يا إِمّ حُسام! اللَّه يْتَمِّم عَلى خير.", "أَكيد جاية عَالْحِنّة وْعَالْعُرْس.", "يوم الْجُمْعة السّاعة أَرْبَعة أَنا عِنْدِك.", "بَسّ عِنْدي سُؤال: شو بَلْبِس؟"],
+      "checks": [
+        {"label": "congratulations: mabrūk, alla ytammim ʕala khēr", "type": "contains", "any": ["مَبْروك", "يْتَمِّم"]},
+        {"label": "what to wear: albis, balbis", "type": "contains", "any": ["بَلْبِس", "أَلْبِس"]},
+        {"label": "help: asāʕdik, bsāʕdik", "type": "contains", "any": ["أَساعْدِك", "بَساعْدِك", "أَساعِد", "مُساعَدة"]}
+      ],
+      "model": "مَبْروك يا إِمّ حُسام! أَلْف مَبْروك، وَاللَّه يْتَمِّم عَلى خير. الْكَرْت كْتير حِلو، وْحَطّيتُه عَالتَّلّاجة. أَكيد جاية عَالْحِنّة يوم الْجُمْعة وْعَالْعُرْس يوم السَّبْت. وْيوم الْجُمْعة السّاعة أَرْبَعة أَنا عِنْدِك، وْرَح أَساعْدِك بِالطّاوْلات وِالْكَراسي، وْإِذا بِدِّك إِشي مِن السّوق، أَنا بَجيبُه. بَسّ عِنْدي سُؤال: شو بَلْبِس؟ بِالْحِنّة إِشي عادي، وِلّا لازِم فُسْتان؟ وْبِالْقاعة؟ ما عِنْدي فُسْتان طَويل. بِتْروحي مَعي عَالسّوق يوم الْأَرْبِعا؟ وْإِذا بِدِّك، بَجيب مَعي جود، هِيِّ بِدّْها تِتْعَلَّم الدَّبْكة مِن بَيان. وِالزَّغاريد؟ هالة رَح تْعَلِّمْني، بَسّ أَكيد رَح تِضْحَك عَلَيّ! وْسَلِّميلي عَلى بَيان، وْقوليلْها مَبْروك مِن قَلْبي.",
+      "modelTr": "mabrūk yā Imm Ḥusām! alf mabrūk, w-alla ytammim ʕala khēr. il-kart ktīr ḥilu, w-ḥaṭṭēto ʕat-tallāje. akīd jāye ʕal-ḥinne yōm il-jumʕa w-ʕal-ʕurs yōm is-sabt. w-yōm il-jumʕa is-sāʕa arbaʕa ana ʕindik, w-raḥ asāʕdik biṭ-ṭāwlāt w-il-karāsi, w-ʔiza biddik ishi min is-sūʔ, ana bajību. bass ʕindi suʔāl: shū balbis? bil-ḥinne ishi ʕādi, willa lāzim fustān? w-bil-ʔāʕa? mā ʕindi fustān ṭawīl. bitrūḥi maʕi ʕas-sūʔ yōm il-ʔarbiʕa? w-ʔiza biddik, bajīb maʕi Jūd, hiyye biddha titʕallam id-dabke min Bayān. w-iz-zaghārīd? Hāla raḥ tʕallimni, bass akīd raḥ tiḍḥak ʕalayy! w-sallimīli ʕala Bayān, w-ʔūlīlha mabrūk min ʔalbi."
+    },
+    {
+      "id": "b1-14-w2",
+      "title": "After the row",
+      "prompt": "Write a message to a friend after a quarrel: what happened, what you regret, and what you hope.",
+      "minWords": 100,
+      "maxWords": 150,
+      "plan": ["أَنا آسْفة عَلى اللّي صار.", "يا ريت ما حَكيت هيك.", "كان لازِم أَسْأَلِك ليش.", "خَلّينا نِتْصالَح."],
+      "checks": [
+        {"label": "a quarrel word", "type": "contains", "any": ["خْناقة", "تْخانَقْنا", "زِعِلْت", "زَعْلانة", "قاطَع"]},
+        {"label": "regret: yā rēt or kān lāzim", "type": "contains", "any": ["يا ريت", "كان لازِم"]},
+        {"label": "a making-up word", "type": "contains", "any": ["صُلْحة", "نِتْصالَح", "تْسامْحيني", "سامْحيني", "تْسامِحْني", "سامِحْني"]}
+      ],
+      "model": "يا سارة، صارْلي يومين بَفَكِّر بِالْخْناقة. أَنا آسْفة. لَمّا حَكيتيلي إِنِّك مِش جاية عَلى عيد ميلادي، زِعِلْت كْتير، وْحَكيت حَكي ما كان لازِم أَحْكيه. يا ريت ما حَكيت هيك. إِنْتي مِش بَسّ صاحْبْتي، إِنْتي أَقْرَب وَحْدة لَقَلْبي، وْبيني وْبينِك عِشْرِة عُمْر. كان لازِم أَسْأَلِك ليش، بَدَل ما أَزْعَل. مْبارِح عْرِفْت مِن أُخْتِك إِنُّه إِمِّك مَريضة، وْإِنِّك كُنْتي مَعْها بِالْمُسْتَشْفى. عَزّ عَلَيّ إِنّي ما كُنْت جَنْبِك. إِنْتي وِقِفْتي مَعي لَمّا خْسِرْت شُغْلي، وْأَنا ما وِقِفْت مَعِك لَمّا كُنْتي مِحْتاجِتْني. بَعْرِف إِنِّك عَنيدة، بَسّ أَنا أَعْنَد مِنِّك، وْهاي مُشْكِلِتْنا! يا ريت تْسامْحيني، وْخَلّينا نِتْصالَح. لَمّا تِرْجَعي عَلى بْريسْتول، الْقَهْوة عَلَيّ، وِالْكيك كَمان. وْإِذا بِدِّك، بَجيكي وْبَبوس راسِك، زَيّ ما بِعْمَلوا بِعَمّان!",
+      "modelTr": "yā Sāra, ṣārli yōmēn bafakkir bil-khnāʔa. ana āsfe. lamma ḥakētīli innik mish jāye ʕala ʕīd mīlādi, ziʕilt ktīr, w-ḥakēt ḥaki mā kān lāzim aḥkīh. yā rēt mā ḥakēt hēk. inti mish bass ṣāḥbti, inti aʔrab waḥde la-ʔalbi, w-bēni w-bēnik ʕishrit ʕumr. kān lāzim asʔalik lēsh, badal ma azʕal. mbāriḥ ʕrift min ukhtik inno immik marīḍa, w-ʔinnik kunti maʕha bil-mustashfa. ʕazz ʕalayy inni mā kunt janbik. inti wiʔifti maʕi lamma khsirt shughli, w-ʔana mā wiʔift maʕik lamma kunti miḥtājitni. baʕrif innik ʕanīde, bass ana aʕnad minnik, w-hāy mushkilitna! yā rēt tsāmḥīni, w-khallīna nitṣālaḥ. lamma tirjaʕi ʕala Brīstōl, il-ʔahwe ʕalayy, w-il-kēk kamān. w-ʔiza biddik, bajīki w-babūs rāsik, zayy ma biʕmalu bi-ʕammān!"
+    }
+  ],
+  "test": [
+    {"lesson": "b1-14-l1", "kind": "choose", "q": "She stood by me.", "options": ["وِقْفَت مَعي.", "بَعَّدَت عَنّي.", "خانَتْني."], "optionsTr": ["wiʔfat maʕi.", "baʕʕadat ʕanni.", "khānatni."], "answer": 0, "why": "Stood by: wiʔif maʕ; baʕʕadat ʕanni = she drew away; khānatni = she betrayed me."},
+    {"lesson": "b1-14-l1", "kind": "gap", "q": "هُوِّ ___ مِن أَخوه الْكْبير.", "qTr": "huwwe ___ min akhū il-kbīr.", "x": "غَيْران", "tr": "ghayrān", "en": "He's jealous of his big brother.", "why": "Jealous of a rival: ghayrān min."},
+    {"lesson": "b1-14-l1", "kind": "type", "en": "We drifted apart after university.", "x": "بَعَّدْنا عَن بَعْض بَعْد الْجامْعة.", "tr": "baʕʕadna ʕan baʕḍ baʕd il-jāmʕa.", "why": "baʕʕad ʕan; baʕd = after."},
+    {"lesson": "b1-14-l1", "kind": "fix", "bad": "هِيِّ صَداقْتي مِن الْمَدْرَسة.", "badTr": "hiyye ṣadāʔti min il-madrase.", "x": "هِيِّ صاحْبْتي مِن الْمَدْرَسة.", "tr": "hiyye ṣāḥbti min il-madrase.", "en": "She's my friend from school.", "why": "ṣadāʔa is friendship; the friend is ṣāḥbti."},
+    {"lesson": "b1-14-l1", "kind": "choose", "q": "What does the speaker mean?", "x": "بيني وْبين سارة عِشْرِة عُمْر.", "tr": "bēni w-bēn Sāra ʕishrit ʕumr.", "options": ["Sāra and I have been close all our lives", "I've known Sāra for ten years", "Sāra lives ten minutes from me"], "answer": 0, "why": "ʕishrit ʕumr = a lifelong friendship."},
+    {"lesson": "b1-14-l1", "kind": "order", "en": "A good friend is loyal and frank", "x": "الصّاحِب الْمْنيح وَفي وْصَريح", "tr": "iṣ-ṣāḥib il-mnīḥ wafi w-ṣarīḥ"},
+    {"lesson": "b1-14-l1", "kind": "type", "en": "We understood each other from the first day.", "x": "تْفاهَمْنا مِن أَوَّل يوم.", "tr": "tfāhamna min awwal yōm.", "why": "tfāham: we tfāhamna."},
+    {"lesson": "b1-14-l2", "kind": "choose", "q": "We danced dabke.", "options": ["رَقَصْنا دَبْكة.", "لِعِبْنا دَبْكة.", "غَنّينا دَبْكة."], "optionsTr": ["raʔaṣna dabke.", "liʕibna dabke.", "ghannēna dabke."], "answer": 0, "why": "Dabke is danced: raʔaṣna."},
+    {"lesson": "b1-14-l2", "kind": "gap", "q": "الْعَروس لَبْسَت ___ طَويلة.", "qTr": "il-ʕarūs labsat ___ ṭawīle.", "x": "طَرْحة", "tr": "ṭarḥa", "en": "The bride wore a long veil.", "why": "The veil: ṭarḥa."},
+    {"lesson": "b1-14-l2", "kind": "type", "en": "The procession came at half past eight.", "x": "إِجَت الزَّفّة السّاعة تَمانْية وْنُصّ.", "tr": "ijat iz-zaffe is-sāʕa tamānye w-nuṣṣ.", "alts": ["الزَّفّة إِجَت السّاعة تَمانْية وْنُصّ."], "altsTr": ["iz-zaffe ijat is-sāʕa tamānye w-nuṣṣ."], "why": "The procession: iz-zaffe."},
+    {"lesson": "b1-14-l2", "kind": "fix", "bad": "الْعِرْسان كان بِالْقاعة.", "badTr": "il-ʕirsān kān bil-ʔāʕa.", "x": "الْعُرْس كان بِالْقاعة.", "tr": "il-ʕurs kān bil-ʔāʕa.", "en": "The wedding was in the hall.", "why": "The wedding is il-ʕurs; il-ʕirsān are the couple."},
+    {"lesson": "b1-14-l2", "kind": "choose", "q": "What do you say to the groom's mother before the wedding?", "options": ["اللَّه يْتَمِّم عَلى خير.", "عَظَّم اللَّه أَجْرِك.", "الْحَمْدِ لِلَّه عَالسَّلامة."], "optionsTr": ["alla ytammim ʕala khēr.", "ʕaẓẓam alla ajrik.", "il-ḥamdi lilla ʕas-salāme."], "answer": 0, "why": "Before a wedding: alla ytammim ʕala khēr."},
+    {"lesson": "b1-14-l2", "kind": "order", "en": "The women ululated when the bride arrived", "x": "النِّسْوان زَغْرَتوا لَمّا وِصْلَت الْعَروس", "tr": "in-niswān zaghratu lamma wiṣlat il-ʕarūs"},
+    {"lesson": "b1-14-l2", "kind": "type", "en": "The groom wore a black suit.", "x": "الْعَريس لَبَس بَدْلة سودا.", "tr": "il-ʕarīs labas badle sōda.", "why": "Wore: labas; a black suit: badle sōda."},
+    {"lesson": "b1-14-l3", "kind": "choose", "q": "She stopped speaking to him.", "options": ["قاطَعَتُه.", "راضَتُه.", "ضَمَّتُه."], "optionsTr": ["ʔāṭaʕato.", "rāḍato.", "ḍammato."], "answer": 0, "why": "ʔāṭaʕ = stopped speaking to; rāḍa = made up with; ḍamm = hugged."},
+    {"lesson": "b1-14-l3", "kind": "gap", "q": "يا عَمّو، هَدّي ___، ما صار إِشي.", "qTr": "yā ʕammo, haddi ___, mā ṣār ishi.", "x": "حالَك", "tr": "ḥālak", "en": "Uncle, calm down, it's nothing.", "why": "To a man: ḥālak."},
+    {"lesson": "b1-14-l3", "kind": "type", "en": "A row broke out at the wedding.", "x": "صارَت خْناقة بِالْعُرْس.", "tr": "ṣārat khnāʔa bil-ʕurs.", "why": "ṣārat khnāʔa."},
+    {"lesson": "b1-14-l3", "kind": "fix", "bad": "لازِم بِتْراضي أَخوك.", "badTr": "lāzim bitrāḍi akhūk.", "x": "لازِم تْراضي أَخوك.", "tr": "lāzim trāḍi akhūk.", "en": "You have to make up with your brother. (to a man)", "why": "After lāzim: no b-."},
+    {"lesson": "b1-14-l3", "kind": "choose", "q": "Why did he kiss his grandmother's head?", "x": "باس راس سِتُّه وْقال: سامْحيني يا سِتّي.", "tr": "bās rās sitto w-ʔāl: sāmḥīni yā sitti.", "options": ["to say sorry", "to say goodbye", "to wake her up"], "answer": 0, "why": "bās rāsha + sāmḥīni: to say sorry."},
+    {"lesson": "b1-14-l3", "kind": "order", "en": "He hugged his sister and kissed her head", "x": "ضَمّ أُخْتُه وْباس راسْها", "tr": "ḍamm ukhto w-bās rāsha"},
+    {"lesson": "b1-14-l3", "kind": "type", "en": "Don't be angry. (to a woman)", "x": "لا تْكوني غَضْبانة.", "tr": "la tkūni ghaḍbāne.", "alts": ["لا تْكوني زَعْلانة."], "altsTr": ["la tkūni zaʕlāne."], "why": "A woman: ghaḍbāne."},
+    {"lesson": "b1-14-l3", "kind": "gap", "q": "إِمّْها ___ عَليها لَحَدّ ما نامَت.", "qTr": "immha ___ ʕalēha la-ḥadd ma nāmat.", "x": "طَبْطَبَت", "tr": "ṭabṭabat", "en": "Her mother patted her until she fell asleep.", "why": "She patted: ṭabṭabat ʕala."}
+  ]
+}

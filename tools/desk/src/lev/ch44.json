@@ -1,0 +1,834 @@
+{
+ "id": "b1-16",
+ "band": "B1",
+ "n": 16,
+ "title": "Standard Arabic around you",
+ "goal": "Read the Standard Arabic of signs, forms, letters and headlines for meaning, hear how Ammanis read it aloud, and say in Ammani what it means; talk about a hospital visit and a hard family decision with care.",
+ "canDo": ["Read signs, notices and forms in Standard and say in Ammani what they ask (yurjā, yumnaʕ, lā + verb)","Match the common Standard words and forms to Ammani (sa- = raḥ, lam = mā + past, laysa = mish, alladhī = illi, hunāka = fī)","Hear a Standard headline or letter read aloud and pass it on in Ammani","Talk with a hospital desk about tests, care and follow up","Take part in a family decision and say what you think with care"],
+ "voices": [],
+ "lessons": [
+  {
+   "id": "b1-16-l1",
+   "title": "Signs and notices: reading Standard",
+   "canDo": "Read signs and notices in Standard Arabic and say in Ammani what they mean.",
+   "intro": "Amman's walls speak Standard Arabic: signs in hospitals, offices and lifts, forms and notices. Learn the Standard words you meet most, read a sign aloud the way Ammanis do, and then say what it means in Ammani, as people do for the person next to them.",
+   "words": [
+    {"x":"يافْطة / يافْطات","tr":"yāfṭa / yāfṭāt","en":"sign, notice / signs","msa":"لَافِتَة"},
+    {"x":"تَعْليمات","tr":"taʕlīmāt","en":"instructions","msa":"تَعْلِيمَات"},
+    {"x":"مَمَرّ / مَمَرّات","tr":"mamarr / mamarrāt","en":"corridor / corridors","msa":"مَمَرّ"},
+    {"x":"إِدارة","tr":"idāra","en":"the management, administration","msa":"إِدَارَة"},
+    {"x":"تَدْخين","tr":"tadkhīn","en":"smoking","msa":"تَدْخِين"},
+    {"x":"اسْتِعْلامات","tr":"istiʕlāmāt","en":"information desk, enquiries","msa":"اِسْتِعْلَامَات"},
+    {"x":"دُخول","tr":"dukhūl","en":"entry, way in","msa":"دُخُول"},
+    {"x":"خُروج","tr":"khurūj","en":"exit, way out","msa":"خُرُوج"},
+    {"x":"مَصْعَد / مَصاعِد","tr":"maṣʕad / maṣāʕid","en":"lift / lifts","msa":"مِصْعَد"},
+    {"x":"انْتِباه","tr":"intibāh","en":"attention (on signs: caution)","msa":"اِنْتِبَاه"},
+    {"x":"عَبّى، بِعَبّي","tr":"ʕabba, biʕabbi","en":"to fill in (a form); to fill","msa":"مَلَأَ"},
+    {"x":"فُصْحى","tr":"fuṣḥa","en":"Standard Arabic","msa":"فُصْحَى"},
+    {"x":"عامِّيّة","tr":"ʕāmmiyye","en":"dialect, spoken Arabic","msa":"عَامِّيَّة"},
+    {"x":"قَواعِد","tr":"ʔawāʕid","en":"grammar; rules","msa":"قَوَاعِد"}
+   ],
+   "blocks": [
+    {"t":"h","text":"Two Arabics on one wall"},
+    {"t":"p","html":"Signs, forms, letters and the news are in Standard Arabic, <b>الْفُصْحى</b> (il-fuṣḥa). People speak <b>الْعامِّيّة</b> (il-ʕāmmiyye), here Ammani. Nobody speaks the sign: they read it, and then say what it means. Ask <b>شو مَكْتوب؟</b> (shū maktūb?), what does it say?, and the answer often ends with <b>يَعْني بِالْعامِّيّة</b> (yaʕni bil-ʕāmmiyye), that is, in plain Ammani."},
+    {"t":"h","text":"The Standard words to swap"},
+    {"t":"p","html":"A few little words mark a line as Standard. When you see one, you are reading, not listening. Understand it, and in your own speech say the Ammani word."},
+    {"t":"table","head":["Standard (on the sign)","Ammani (what you say)","English"],"targetCols":[1],"rows":[["هٰذا / هٰذِهِ","هادا / هاي","this (m / f)"],["الَّذي / الَّتي","اللّي","who, which, that"],["هُناكَ","في","there is"],["لَدى / لَدَيْنا","عِنْد / عِنْدْنا","at, with / we have"],["لَيْسَ","مِش","is not"],["فَقَطْ","بَسّ","only"],["أَيْضًا","كَمان","also, too"],["ماذا / لِماذا / أَيْنَ","شو / ليش / وين","what / why / where"]]},
+    {"t":"h","text":"Verbs on signs and in notices"},
+    {"t":"p","html":"Standard puts the time on the verb with small words: <b>سَـ</b> or <b>سَوْفَ</b> for will, <b>لَمْ</b> for did not, <b>لَنْ</b> for will not. Ammani says <b>رَح</b>, <b>ما</b> with the past, and <b>مِش رَح</b>. Signs ask with <b>يُرْجى</b> (please) and forbid with <b>يُمْنَعُ</b> or <b>لا</b> and a verb. For he no longer drives you will hear <b>بَطَّل يْسوق</b>, and some people say <b>ما عاد يْسوق</b>."},
+    {
+     "t": "table",
+     "head": ["Standard (on the sign)","Ammani (what you say)","English"],
+     "targetCols": [1],
+     "rows": [["سَيَفْتَحُ الْمَكْتَبُ السّاعَةَ التّاسِعَةَ","الْمَكْتَب رَح يِفْتَح السّاعة تِسْعة","The office will open at nine."],["لَمْ يَحْضُرِ الطَّبيبُ","الدُّكْتور ما إِجا","The doctor did not come."],["لَنْ يَحْضُرَ الطَّبيبُ الْيَوْمَ","الدُّكْتور مِش رَح ييجي الْيوم","The doctor will not come today."],["لَمْ يَعُدْ يَقودُ","بَطَّل يْسوق","He no longer drives."],["لا تَلْمَسْ","لا تِلْمِس","Do not touch."],["يُرْجى الْهُدوءُ","بَلاش صوت، لَو سَمَحْتو","Quiet, please."],["يُرْجى الِانْتِظارُ","اسْتَنّوا، لَو سَمَحْتو","Please wait."],["يُمْنَعُ التَّدْخينُ","مَمْنوع التَّدْخين","No smoking."]]
+    },
+    {"t":"h","text":"Reading a sign aloud"},
+    {"t":"p","html":"When Ammanis read Standard aloud, they keep <b>ق</b> as q, and most of them drop the endings: <b>يُمْنَعُ التَّدْخينُ</b> comes out as yumnaʕ it-tadkhīn. Many say <b>ث</b> as s and <b>ذ</b> as z, as in the words that came into Ammani from Standard, like <b>ذاكِرة</b> (zākira). Then they say what it means: <b>يَعْني مَمْنوع التَّدْخين</b>. In your own speech the department is <b>الْقِسِم</b> (il-ʔisim), with ʔ; read from the sign it is al-qism, with q."},
+    {"t":"list","items":["<b>دُخول</b> (dukhūl): way in; <b>خُروج</b> (khurūj): way out","<b>اسْتِعْلامات</b> (istiʕlāmāt): information, the desk where you ask","<b>انْتِباه</b> (intibāh): caution, look out","<b>الْإِدارة</b> (il-ʔidāra): the management, the people in charge","<b>مَمَرّ</b> (mamarr): a corridor; <b>مَصْعَد</b> (maṣʕad): a lift","<b>تَعْليمات</b> (taʕlīmāt): instructions","<b>عَبّي الِاسْتِمارة</b> (ʕabbi il-istimāra): fill in the form (to a man or a woman)"]},
+    {
+     "t": "ex",
+     "items": [
+      {"x":"شو مَكْتوب عَالْيافْطة؟ مَكْتوب «مَمْنوع التَّدْخين».","tr":"shū maktūb ʕal-yāfṭa? maktūb «mamnūʕ it-tadkhīn».","en":"What does the sign say? It says «no smoking»."},
+      {"x":"الْيافْطة بِتْقول إِنُّه الْمَصْعَد لَلْمَرْضى بَسّ.","tr":"il-yāfṭa bitʔūl inno il-maṣʕad lal-marḍa bass.","en":"The sign says that the lift is for patients only."},
+      {"x":"الِاسْتِعْلامات جَنْب الْباب، عَالْيَمين.","tr":"il-istiʕlāmāt janb il-bāb, ʕal-yamīn.","en":"The information desk is next to the door, on the right."},
+      {"x":"ما في مَصْعَد، لازِم نِطْلَع عَالدَّرَج.","tr":"mā fī maṣʕad, lāzim niṭlaʕ ʕad-daraj.","en":"There's no lift, we have to go up the stairs."},
+      {"x":"التَّعْليمات عَالْباب، بَسّ كُلّْها فُصْحى.","tr":"it-taʕlīmāt ʕal-bāb, bass kullha fuṣḥa.","en":"The instructions are on the door, but they're all in Standard."},
+      {"x":"عَبّيت الِاسْتِمارة، بَسّ ما فْهِمْت كُلّ الْكَلِمات.","tr":"ʕabbēt il-istimāra, bass mā fhimt kull il-kalimāt.","en":"I filled in the form, but I didn't understand all the words."}
+     ]
+    },
+    {"t":"note","html":"<b>هادا الْقِسِم الَّذي بِتْدَوِّر عَليه</b> is wrong in speech: <b>هادا الْقِسِم اللّي بِتْدَوِّر عَليه</b>.<br><b>لَيْسَ في مَصْعَد</b> is wrong in speech: <b>ما في مَصْعَد</b>."}
+   ],
+   "rules": ["Standard little words and their Ammani: هٰذا هادا، الَّذي اللّي، هُناكَ في، لَيْسَ مِش، فَقَطْ بَسّ، أَيْضًا كَمان","Standard verbs: سَـ and سَوْفَ are رَح; لَمْ is ما with the past; لَنْ is مِش رَح","On signs: يُرْجى asks (please), يُمْنَعُ forbids; in Ammani مَمْنوع","Read a sign aloud with q, then say what it means with يَعْني"],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "What does it say?",
+     "items": [
+      {"q":"What does the sign mean?","x":"يُمْنَعُ التَّدْخينُ","tr":"yumnaʕu t-tadkhīn","fusha":true,"options":["Smoking is allowed here.","No smoking.","Smoking area outside."],"answer":1,"why":"يُمْنَعُ = it is forbidden; in Ammani مَمْنوع التَّدْخين."},
+      {"q":"Who may use the lift?","x":"الْمِصْعَدُ لِلْمَرْضى وَكِبارِ السِّنِّ فَقَطْ","tr":"al-miṣʕadu li-l-marḍā wa-kibāri s-sinni faqaṭ","fusha":true,"options":["only patients and older people","patients and their companions","everyone except patients and their families"],"answer":0,"why":"فَقَطْ = بَسّ, only; كِبارُ السِّنِّ are older people."},
+      {"q":"How do you say it in Ammani?","x":"لَمْ يَحْضُرِ الطَّبيبُ الْيَوْمَ","tr":"lam yaḥḍuri ṭ-ṭabību l-yawm","fusha":true,"options":["الدُّكْتور مِش رَح ييجي الْيوم.","الدُّكْتور إِجا الْيوم.","الدُّكْتور ما إِجا الْيوم."],"optionsTr":["id-duktōr mish raḥ yīji il-yōm.","id-duktōr ija il-yōm.","id-duktōr mā ija il-yōm."],"answer":2,"why":"لَمْ with a verb = did not: ما إِجا."},
+      {"q":"What will happen?","x":"سَيُغْلَقُ الْمُخْتَبَرُ السّاعَةَ الثّالِثَةَ","tr":"sa-yughlaqu l-mukhtabaru s-sāʕata th-thālitha","fusha":true,"options":["The lab closed at three.","The lab will close at three.","The lab opens at three every afternoon."],"answer":1,"why":"سَـ = will: الْمُخْتَبَر رَح يْسَكِّر السّاعة تْلاتة."},
+      {"q":"Where is the emergency department?","x":"قِسْمُ الطَّوارِئِ: الْمَدْخَلُ الْخَلْفِيُّ","tr":"qismu ṭ-ṭawāriʔ: al-madkhalu l-khalfiyy","fusha":true,"options":["on the second floor","next to the information desk","at the back entrance"],"answer":2,"why":"الْمَدْخَلُ الْخَلْفِيُّ = the back entrance, the door at the back."},
+      {"q":"Quiet, please. (to a room full of people, in Ammani)","options":["بَلاش صوت، لَو سَمَحْتو.","يُرْجى الْهُدوءُ.","بَلاش صوت، لَو سَمَحْتي."],"optionsTr":["balāsh ṣōt, law samaḥtu.","yurjā l-hudūʔ.","balāsh ṣōt, law samaḥti."],"answer":0,"why":"To several people: سَمَحْتو. يُرْجى الْهُدوءُ is the sign, not speech."},
+      {"q":"What does the notice say?","x":"لَنْ تُقْبَلَ الطَّلَباتُ بَعْدَ يَوْمِ الْخَميسِ","tr":"lan tuqbala ṭ-ṭalabātu baʕda yawmi l-khamīs","fusha":true,"options":["Forms will not be taken after Thursday.","Forms were not taken on Thursday.","Forms are taken only on Thursday mornings."],"answer":0,"why":"لَنْ = will not: مِش رَح يِقْبَلوا الطَّلَبات بَعْد الْخَميس."},
+      {"q":"Which line is Ammani?","options":["هٰذا هُوَ الْقِسْمُ الَّذي تَبْحَثُ عَنْهُ.","هٰذا الْقِسِم اللّي بِتْدَوِّر عَليه.","هادا الْقِسِم اللّي بِتْدَوِّر عَليه."],"optionsTr":["hādhā huwa l-qismu lladhī tabḥathu ʕanh.","hādha il-ʔisim illi bitdawwir ʕalē.","hāda il-ʔisim illi bitdawwir ʕalē."],"answer":2,"why":"هادا and اللّي are Ammani; هٰذا and الَّذي are Standard."}
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Swap the Standard word",
+     "help": "Put in the Ammani word the English needs.",
+     "items": [
+      {"q":"___ الْقِسِم اللّي بِتْدَوِّر عَليه.","qTr":"___ il-ʔisim illi bitdawwir ʕalē.","x":"هادا","tr":"hāda","en":"This is the department you're looking for.","why":"Standard هٰذا, Ammani هادا."},
+      {"q":"الدُّكْتور ___ إِجا الْيوم.","qTr":"id-duktōr ___ ija il-yōm.","x":"ما","tr":"mā","en":"The doctor didn't come today.","why":"Standard لَمْ يَحْضُرْ, Ammani ما إِجا."},
+      {"q":"الْمَكْتَب ___ يِفْتَح السّاعة تِسْعة.","qTr":"il-maktab ___ yiftaḥ is-sāʕa tisʕa.","x":"رَح","tr":"raḥ","en":"The office will open at nine.","why":"Standard سَيَفْتَحُ, Ammani رَح يِفْتَح."},
+      {"q":"الْمَريضة ___ بِالْغُرْفة نايْمة.","qTr":"il-marīḍa ___ bil-ghurfe nāyme.","x":"اللّي","tr":"illi","en":"The patient who is in the room is asleep.","why":"الَّتي in Standard; اللّي in Ammani, for a man or a woman."},
+      {"q":"___ مَصْعَد هون؟","qTr":"___ maṣʕad hōn?","x":"في","tr":"fī","en":"Is there a lift here?","why":"Standard هُناكَ, Ammani في."},
+      {"q":"عِنْدْنا مَوْعِد ___.","qTr":"ʕindna mawʕid ___.","x":"كَمان","tr":"kamān","en":"We have an appointment too.","why":"Standard أَيْضًا, Ammani كَمان."},
+      {"q":"الدُّكْتور ___ ييجي بُكْرة.","qTr":"id-duktōr ___ yīji bukra.","x":"مِش رَح","tr":"mish raḥ","en":"The doctor won't come tomorrow.","why":"Standard لَنْ, Ammani مِش رَح."},
+      {"q":"___ التَّدْخين بِالْمُسْتَشْفى.","qTr":"___ it-tadkhīn bil-mustashfa.","x":"مَمْنوع","tr":"mamnūʕ","en":"Smoking isn't allowed in the hospital.","why":"يُمْنَعُ on the sign, مَمْنوع in speech."}
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Ammani",
+     "items": [
+      {"en":"No smoking.","x":"مَمْنوع التَّدْخين.","tr":"mamnūʕ it-tadkhīn.","alts":["التَّدْخين مَمْنوع."],"altsTr":["it-tadkhīn mamnūʕ."],"why":"يُمْنَعُ التَّدْخينُ on the sign; مَمْنوع in speech."},
+      {"en":"The lift is for patients only.","x":"الْمَصْعَد لَلْمَرْضى بَسّ.","tr":"il-maṣʕad lal-marḍa bass.","alts":["الْمَصْعَد بَسّ لَلْمَرْضى."],"altsTr":["il-maṣʕad bass lal-marḍa."],"why":"فَقَطْ on the sign, بَسّ in speech."},
+      {"en":"The doctor didn't come.","x":"الدُّكْتور ما إِجا.","tr":"id-duktōr mā ija.","alts":["ما إِجا الدُّكْتور."],"altsTr":["mā ija id-duktōr."],"why":"لَمْ يَحْضُرْ on the paper, ما إِجا in speech."},
+      {"en":"Where is the information desk?","x":"وين الِاسْتِعْلامات؟","tr":"wēn il-istiʕlāmāt?","alts":["وين الِاسْتِعْلامات، لَو سَمَحْت؟"],"altsTr":["wēn il-istiʕlāmāt, law samaḥt?"],"why":"Where: وين."},
+      {"en":"What does the sign say?","x":"شو مَكْتوب عَالْيافْطة؟","tr":"shū maktūb ʕal-yāfṭa?","alts":["شو مَكْتوب عَلى الْيافْطة؟"],"altsTr":["shū maktūb ʕala il-yāfṭa?"],"why":"What does it say: شو مَكْتوب."},
+      {"en":"The corridor on the right, then the lift.","x":"الْمَمَرّ اللّي عَالْيَمين، وْبَعْدين الْمَصْعَد.","tr":"il-mamarr illi ʕal-yamīn, w-baʕdēn il-maṣʕad.","alts":["الْمَمَرّ عَالْيَمين، وْبَعْدين الْمَصْعَد."],"altsTr":["il-mamarr ʕal-yamīn, w-baʕdēn il-maṣʕad."],"why":"The corridor that is on the right: الْمَمَرّ اللّي عَالْيَمين."},
+      {"en":"I filled in the form.","x":"عَبّيت الِاسْتِمارة.","tr":"ʕabbēt il-istimāra.","alts":["أَنا عَبّيت الِاسْتِمارة."],"altsTr":["ana ʕabbēt il-istimāra."],"why":"I filled in: عَبّيت."},
+      {"en":"The signs are in Standard, but people speak dialect.","x":"الْيافْطات بِالْفُصْحى، بَسّ النّاس بِحْكوا بِالْعامِّيّة.","tr":"il-yāfṭāt bil-fuṣḥa, bass in-nās biḥku bil-ʕāmmiyye.","alts":["الْيافْطات مَكْتوبة بِالْفُصْحى، بَسّ النّاس بِحْكوا بِالْعامِّيّة."],"altsTr":["il-yāfṭāt maktūbe bil-fuṣḥa, bass in-nās biḥku bil-ʕāmmiyye."],"why":"In Standard: بِالْفُصْحى; in dialect: بِالْعامِّيّة."}
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again: Standard to Ammani",
+     "help": "Each line is Standard, from a sign, a form or a letter. Write what it means as you would say it in Ammani.",
+     "items": [
+      {"bad":"لَمْ يَحْضُرِ الطَّبيبُ.","badTr":"lam yaḥḍuri ṭ-ṭabīb.","x":"الدُّكْتور ما إِجا.","tr":"id-duktōr mā ija.","en":"The doctor didn't come.","why":"لَمْ with a verb: ما with the past.","alts":["ما إِجا الدُّكْتور."],"altsTr":["mā ija id-duktōr."]},
+      {"bad":"سَيَفْتَحُ الْمَكْتَبُ غَدًا.","badTr":"sa-yaftaḥu l-maktabu ghadan.","x":"الْمَكْتَب رَح يِفْتَح بُكْرة.","tr":"il-maktab raḥ yiftaḥ bukra.","en":"The office will open tomorrow.","why":"سَـ: رَح; غَدًا: بُكْرة.","alts":["رَح يِفْتَح الْمَكْتَب بُكْرة."],"altsTr":["raḥ yiftaḥ il-maktab bukra."]},
+      {"bad":"لَيْسَ هُناكَ مِصْعَدٌ.","badTr":"laysa hunāka miṣʕad.","x":"ما في مَصْعَد.","tr":"mā fī maṣʕad.","en":"There is no lift.","why":"لَيْسَ هُناكَ: ما في.","alts":["ما في مَصْعَد هون."],"altsTr":["mā fī maṣʕad hōn."]},
+      {"bad":"يُرْجى الْهُدوءُ.","badTr":"yurjā l-hudūʔ.","x":"بَلاش صوت، لَو سَمَحْتو.","tr":"balāsh ṣōt, law samaḥtu.","en":"Quiet, please.","why":"يُرْجى: لَو سَمَحْتو; a quiet room: بَلاش صوت.","alts":["بَلاش صوت لَو سَمَحْتو."],"altsTr":["balāsh ṣōt law samaḥtu."]},
+      {"bad":"يُمْنَعُ التَّدْخينُ.","badTr":"yumnaʕu t-tadkhīn.","x":"مَمْنوع التَّدْخين.","tr":"mamnūʕ it-tadkhīn.","en":"No smoking.","why":"يُمْنَعُ: مَمْنوع.","alts":["التَّدْخين مَمْنوع."],"altsTr":["it-tadkhīn mamnūʕ."]},
+      {"bad":"لا تَلْمَسْ.","badTr":"lā talmas.","x":"لا تِلْمِس.","tr":"la tilmis.","en":"Don't touch.","why":"Don't, in Ammani: لا with the you form, تِلْمِس.","alts":["ما تِلْمِس."],"altsTr":["ma tilmis."]},
+      {"bad":"لَنْ يَحْضُرَ الطَّبيبُ.","badTr":"lan yaḥḍura ṭ-ṭabīb.","x":"الدُّكْتور مِش رَح ييجي.","tr":"id-duktōr mish raḥ yīji.","en":"The doctor won't come.","why":"لَنْ: مِش رَح.","alts":["مِش رَح ييجي الدُّكْتور."],"altsTr":["mish raḥ yīji id-duktōr."]},
+      {"bad":"الْمَوْعِدُ يَوْمَ الْأَحَدِ فَقَطْ.","badTr":"al-mawʕidu yawma l-aḥadi faqaṭ.","x":"الْمَوْعِد يوم الْأَحَد بَسّ.","tr":"il-mawʕid yōm il-ʔaḥad bass.","en":"The appointment is only on Sunday.","why":"فَقَطْ: بَسّ.","alts":["الْمَوْعِد بَسّ يوم الْأَحَد."],"altsTr":["il-mawʕid bass yōm il-ʔaḥad."]},
+      {"bad":"لَمْ يَعُدْ يَقودُ السَّيّارَةَ.","badTr":"lam yaʕud yaqūdu s-sayyāra.","x":"بَطَّل يْسوق السَّيّارة.","tr":"baṭṭal ysūʔ is-sayyāra.","en":"He doesn't drive the car any more.","why":"لَمْ يَعُدْ: بَطَّل, or ما عاد.","alts":["ما عاد يْسوق السَّيّارة.","بَطَّل يْسوق."],"altsTr":["mā ʕād ysūʔ is-sayyāra.","baṭṭal ysūʔ."]},
+      {"bad":"الْمَريضَةُ الَّتي في الْغُرْفَةِ نائِمَةٌ.","badTr":"al-marīḍatu llatī fi l-ghurfati nāʔima.","x":"الْمَريضة اللّي بِالْغُرْفة نايْمة.","tr":"il-marīḍa illi bil-ghurfe nāyme.","en":"The patient who is in the room is asleep.","why":"الَّتي: اللّي; نائِمَةٌ: نايْمة.","alts":["الْمَريضة اللّي بِالْغُرْفة نايْمة هَسّا."],"altsTr":["il-marīḍa illi bil-ghurfe nāyme hassa."]}
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a sign or a form you met in Arabic: where it was, what it said, and what it means in Ammani.",
+       "checks": [{"label":"sign or form words: yāfṭa, istimāra, maktūb","type":"contains","any":["يافْطة","الْيافْطة","يافْطات","اسْتِمارة","الِاسْتِمارة","مَكْتوب","مَكْتوبة"]},{"label":"what it means: yaʕni","type":"contains","any":["يَعْني"]},{"label":"three sentences","type":"minSentences","n":3}],
+       "model": "بِالْمُسْتَشْفى شُفْت يافْطة جَنْب الْمَصْعَد. كان مَكْتوب عَليها إِنُّه الْمَصْعَد لَلْمَرْضى وْكْبار السِّنّ بَسّ. يَعْني أَنا لازِم أَطْلَع عَالدَّرَج! وْبَعْدين عَبّيت اسْتِمارة بِالِاسْتِقْبال، وْسَأَلْت عَن كَم كِلْمة.",
+       "modelTr": "bil-mustashfa shuft yāfṭa janb il-maṣʕad. kān maktūb ʕalēha inno il-maṣʕad lal-marḍa w-kbār is-sinn bass. yaʕni ana lāzim aṭlaʕ ʕad-daraj! w-baʕdēn ʕabbēt istimāra bil-istiʔbāl, w-saʔalt ʕan kam kilme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-16-l2",
+   "title": "Lost on the way to as-Salt; at the hospital",
+   "canDo": "Say that someone lost their way, talk with a hospital about tests, results and follow up, and speak about a person's memory with care.",
+   "intro": "Getting lost on a road you know, and a day at the hospital: the reception, the companion, the tests, the diagnosis and the follow up. And the gentle way Ammanis talk about someone whose memory is not what it was, in his hearing and out of it.",
+   "words": [
+    {"x":"تاه، بِتوه","tr":"tāh, bitūh","en":"to lose one's way, to wander","msa":"تَاهَ"},
+    {"x":"فُحوصات","tr":"fuḥūṣāt","en":"medical tests, checks","msa":"فُحُوص"},
+    {"x":"مُخْتَبَر / مُخْتَبَرات","tr":"mukhtabar / mukhtabarāt","en":"laboratory / laboratories","msa":"مُخْتَبَر"},
+    {"x":"تَشْخيص","tr":"tashkhīṣ","en":"diagnosis","msa":"تَشْخِيص"},
+    {"x":"مُتابَعة","tr":"mutābaʕa","en":"follow up","msa":"مُتَابَعَة"},
+    {"x":"رِعاية","tr":"riʕāye","en":"care","msa":"رِعَايَة"},
+    {"x":"راعى، بِراعي","tr":"rāʕa, birāʕi","en":"to look after; to be considerate of","msa":"رَاعَى"},
+    {"x":"اخْتِصاصي / اخْتِصاصِيّة","tr":"ikhtiṣāṣi / ikhtiṣāṣiyye","en":"specialist (doctor) (m / f)","msa":"أَخِصَّائِيّ"},
+    {"x":"مْرافِق / مْرافْقة","tr":"mrāfiʔ / mrāfʔa","en":"companion (of a patient) (m / f)","msa":"مُرَافِق"},
+    {"x":"اسْتِقْبال","tr":"istiʔbāl","en":"reception (desk)","msa":"اِسْتِقْبَال"},
+    {"x":"دْماغ","tr":"dmāgh","en":"brain","msa":"دِمَاغ"},
+    {"x":"عَقْل","tr":"ʕaʔl","en":"mind","msa":"عَقْل"}
+   ],
+   "blocks": [
+    {"t":"h","text":"Lost on the way"},
+    {"t":"p","html":"To lose your way is <b>تاه</b> (tāh, present bitūh): <b>تُهْت</b>, I got lost; <b>تاه بِالطَّريق</b>, he lost his way. Ammanis also say <b>ضاع عَلَيّ الطَّريق</b>, the road got lost on me: the road does the verb, and the person comes after <b>عَلى</b>. Both are gentle; neither blames anyone."},
+    {"t":"table","head":["Arabic","Latin","English"],"targetCols":[0],"rows":[["تُهْت","tuht","I got lost, you got lost (to a man)"],["تاه","tāh","he got lost"],["تاهَت","tāhat","she got lost"],["تُهْنا","tuhna","we got lost"],["بِتوه","bitūh","he gets lost"],["ضاع عَلَيّ الطَّريق","ḍāʕ ʕalayy iṭ-ṭarīʔ","I lost my way"],["ضاع عَليه الطَّريق","ḍāʕ ʕalē iṭ-ṭarīʔ","he lost his way"],["ضاع عَليها الطَّريق","ḍāʕ ʕalēha iṭ-ṭarīʔ","she lost her way"]]},
+    {"t":"h","text":"At the hospital"},
+    {"t":"p","html":"You start at <b>الِاسْتِقْبال</b> (il-istiʔbāl), the reception desk, with the patient and the <b>مْرافِق</b> (mrāfiʔ), the person who comes with them: <b>إِنْتي الْمْرافْقة؟</b>, are you the companion? The <b>اخْتِصاصي</b> (ikhtiṣāṣi) asks for <b>فُحوصات</b> (fuḥūṣāt), tests, done in the <b>مُخْتَبَر</b> (mukhtabar). Then comes the <b>تَشْخيص</b> (tashkhīṣ), and later a <b>مَوْعِد مُتابَعة</b> (mawʕid mutābaʕa), a follow up appointment."},
+    {
+     "t": "ex",
+     "items": [
+      {"x":"عِنْدُه فُحوصات يوم الْإِتْنين بِالْمُخْتَبَر.","tr":"ʕindo fuḥūṣāt yōm il-ʔitnēn bil-mukhtabar.","en":"He has tests on Monday at the lab."},
+      {"x":"مين الْمْرافِق؟ أَنا، مَرْتُه.","tr":"mīn il-mrāfiʔ? ana, marto.","en":"Who is the companion? I am, his wife."},
+      {"x":"الِاخْتِصاصي حَكى مَعُه أَوَّل، وْبَعْدين مَعْنا.","tr":"il-ikhtiṣāṣi ḥaka maʕo awwal, w-baʕdēn maʕna.","en":"The specialist talked to him first, and then to us."},
+      {"x":"النَّتيجة بُكْرة، وْمَوْعِد الْمُتابَعة بَعْد شَهْرين.","tr":"in-natīje bukra, w-mawʕid il-mutābaʕa baʕd shahrēn.","en":"The result is tomorrow, and the follow up appointment is in two months."},
+      {"x":"التَّشْخيص مِش سِهْل، بِدُّه وَقْت.","tr":"it-tashkhīṣ mish sihl, biddo waʔt.","en":"The diagnosis isn't easy, it takes time."},
+      {"x":"الدُّكْتور طَلَب صورة لَلدّْماغ.","tr":"id-duktōr ṭalab ṣūra lad-dmāgh.","en":"The doctor asked for a scan of the brain."}
+     ]
+    },
+    {"t":"h","text":"Talking about care"},
+    {"t":"p","html":"When someone's memory grows weaker, people speak gently, the person first and the trouble softly. <b>راعى</b> (rāʕa, present birāʕi) is to look after someone and be considerate of them; the noun is <b>رِعاية</b> (riʕāye), care. <b>عَقْل</b> (ʕaʔl) is the mind, and <b>دْماغ</b> (dmāgh) the brain."},
+    {"t":"list","items":["<b>صارْلُه فَتْرة بِنْسى</b> (ṣārlo fatra binsa): he has been forgetting things for a while","<b>مِش زَيّ أَوَّل</b> (mish zayy awwal): not like before","<b>بِدُّه شْوَيِّة رِعاية</b> (biddo shwayyit riʕāye): he needs a little care","<b>لازِم نْراعيه</b> (lāzim nrāʕīh): we have to look after him, be gentle with him","<b>عَقْلُه صاحي</b> (ʕaʔlo ṣāḥi): his mind is clear","<b>اللّه يَعْطيكُم الصَّبْر</b> (alla yaʕṭīkum iṣ-ṣabr): God give you patience, to the family"]},
+    {"t":"note","html":"<b>خِسِرْت الطَّريق</b> is wrong for I lost my way: <b>تُهْت</b> or <b>ضاع عَلَيّ الطَّريق</b>.<br><b>هِيِّ الْمْرافِق</b> is wrong for a woman: <b>هِيِّ الْمْرافْقة</b>."}
+   ],
+   "rules": ["To lose your way: تاه (بِتوه): تُهْت، تاه، تاهَت; or ضاع عَلَيّ الطَّريق, with the person after عَلى","At the hospital: الِاسْتِقْبال، الْمْرافِق، الِاخْتِصاصي، الْفُحوصات، الْمُخْتَبَر، التَّشْخيص، مَوْعِد الْمُتابَعة","Care: راعى (بِراعي) and رِعاية; عَقْلُه صاحي, his mind is clear; to the family: اللّه يَعْطيكُم الصَّبْر"],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "What do you say?",
+     "items": [
+      {"q":"I lost my way.","options":["ضاع عَلَيّ الطَّريق.","ضِعْت الطَّريق عَلَيّ.","خِسِرْت الطَّريق."],"optionsTr":["ḍāʕ ʕalayy iṭ-ṭarīʔ.","ḍiʕt iṭ-ṭarīʔ ʕalayy.","khisirt iṭ-ṭarīʔ."],"answer":0,"why":"The road got lost on me: ضاع عَلَيّ الطَّريق."},
+      {"q":"Who is she?","x":"أَنا الْمْرافْقة، بِنْتُه.","tr":"ana il-mrāfʔa, binto.","options":["the specialist","his daughter, who came with him","the woman at the reception desk"],"answer":1,"why":"الْمْرافْقة: the woman who comes with the patient."},
+      {"q":"What did the doctor ask for?","x":"الِاخْتِصاصي طَلَب فُحوصات بِالْمُخْتَبَر يوم الْإِتْنين.","tr":"il-ikhtiṣāṣi ṭalab fuḥūṣāt bil-mukhtabar yōm il-ʔitnēn.","options":["a new appointment on Monday","the results on Monday","tests at the lab on Monday"],"answer":2,"why":"فُحوصات بِالْمُخْتَبَر: tests at the lab."},
+      {"q":"He has been forgetting things for a while. (said gently)","options":["هُوِّ مِش زَيّ النّاس.","صارْلُه فَتْرة بِنْسى.","صارْلُه فَتْرة نايِم."],"optionsTr":["huwwe mish zayy in-nās.","ṣārlo fatra binsa.","ṣārlo fatra nāyim."],"answer":1,"why":"صارْلُه فَتْرة بِنْسى: gentle, and about what happens, not about the man."},
+      {"q":"What do you say to the family?","options":["اللّه يَعْطيكُم الصَّبْر.","اللّه يْخَلّيكُم.","مَبْروك، اللّه يْخَلّيكُم."],"optionsTr":["alla yaʕṭīkum iṣ-ṣabr.","alla ykhallīkum.","mabrūk, alla ykhallīkum."],"answer":0,"why":"To a family in a hard time: اللّه يَعْطيكُم الصَّبْر."},
+      {"q":"What does she say about her father?","x":"أَبوي عَقْلُه صاحي، بَسّ بِتوه بِالطَّريق.","tr":"abūy ʕaʔlo ṣāḥi, bass bitūh biṭ-ṭarīʔ.","options":["His mind is clear, but he gets lost on the road.","He forgets everything now, even the names of his children.","He drives well, but he gets tired."],"answer":0,"why":"عَقْلُه صاحي: his mind is clear; بِتوه: he gets lost."},
+      {"q":"When is the follow up?","x":"النَّتايِج بَعْد يومين، وِالْمُتابَعة بِسِتّة تَمّوز.","tr":"in-natāyij baʕd yōmēn, w-il-mutābaʕa bi-sitte tammūz.","options":["in two days","on the sixth of June","on the sixth of July"],"answer":2,"why":"الْمُتابَعة بِسِتّة تَمّوز: the follow up is on the sixth of July."},
+      {"q":"Are you the companion? (to a man)","options":["إِنْتِ الْمْرافْقة؟","إِنْتَ الْمْرافِق؟","إِنْتَ الِاخْتِصاصي؟"],"optionsTr":["inti il-mrāfʔa?","inta il-mrāfiʔ?","inta il-ikhtiṣāṣi?"],"answer":1,"why":"To a man: إِنْتَ الْمْرافِق؟"}
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Put in the word",
+     "help": "Put in the word the English needs.",
+     "items": [
+      {"q":"جارْنا ___ بِالطَّريق مْبارِح.","qTr":"jārna ___ biṭ-ṭarīʔ mbāriḥ.","x":"تاه","tr":"tāh","en":"Our neighbour lost his way yesterday.","why":"He got lost: تاه."},
+      {"q":"إِحْنا ___ بِإِرْبِد، ما لَقينا الْفُنْدُق.","qTr":"iḥna ___ bi-ʔIrbid, mā laʔēna il-funduʔ.","x":"تُهْنا","tr":"tuhna","en":"We got lost in Irbid, we couldn't find the hotel.","why":"We got lost: تُهْنا."},
+      {"q":"ضاع ___ الطَّريق، وْما عِرْفَت وين هِيِّ.","qTr":"ḍāʕ ___ iṭ-ṭarīʔ, w-mā ʕirfat wēn hiyye.","x":"عَليها","tr":"ʕalēha","en":"She lost her way, and didn't know where she was.","why":"The person after عَلى: عَليها, on her."},
+      {"q":"لازِم تْروح عَالْ___ أَوَّل، وْبَعْدين عَالدُّكْتور.","qTr":"lāzim trūḥ ʕal-___ awwal, w-baʕdēn ʕad-duktōr.","x":"اسْتِقْبال","tr":"istiʔbāl","en":"You have to go to reception first, and then to the doctor.","why":"Reception: الِاسْتِقْبال."},
+      {"q":"الدُّكْتور بَعَتْنا عَالْ___ نَعْمَل تَحاليل.","qTr":"id-duktōr baʕatna ʕal-___ naʕmal taḥālīl.","x":"مُخْتَبَر","tr":"mukhtabar","en":"The doctor sent us to the lab to have tests done.","why":"The lab: الْمُخْتَبَر."},
+      {"q":"مَوْعِد الْ___ بَعْد شَهْرين.","qTr":"mawʕid il-___ baʕd shahrēn.","x":"مُتابَعة","tr":"mutābaʕa","en":"The follow up appointment is in two months.","why":"Follow up: مُتابَعة."},
+      {"q":"سِتّي بِدّْها شْوَيِّة ___، مِش أَكْتَر.","qTr":"sitti biddha shwayyit ___, mish aktar.","x":"رِعاية","tr":"riʕāye","en":"My grandmother needs a little care, nothing more.","why":"Care: رِعاية."},
+      {"q":"سيدي عُمْرُه تِسْعين، بَسّ ___ صاحي.","qTr":"sīdi ʕumro tisʕīn, bass ___ ṣāḥi.","x":"عَقْلُه","tr":"ʕaʔlo","en":"My grandfather is ninety, but his mind is clear.","why":"His mind: عَقْلُه."}
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "items": [
+      {"en":"I got lost on the way.","x":"تُهْت بِالطَّريق.","tr":"tuht biṭ-ṭarīʔ.","alts":["ضاع عَلَيّ الطَّريق."],"altsTr":["ḍāʕ ʕalayy iṭ-ṭarīʔ."],"why":"I got lost: تُهْت."},
+      {"en":"He lost his way.","x":"ضاع عَليه الطَّريق.","tr":"ḍāʕ ʕalē iṭ-ṭarīʔ.","alts":["تاه بِالطَّريق.","تاه."],"altsTr":["tāh biṭ-ṭarīʔ.","tāh."],"why":"The road got lost on him: ضاع عَليه الطَّريق."},
+      {"en":"He has tests at the lab tomorrow.","x":"عِنْدُه فُحوصات بِالْمُخْتَبَر بُكْرة.","tr":"ʕindo fuḥūṣāt bil-mukhtabar bukra.","alts":["بُكْرة عِنْدُه فُحوصات بِالْمُخْتَبَر."],"altsTr":["bukra ʕindo fuḥūṣāt bil-mukhtabar."],"why":"He has: عِنْدُه; tests: فُحوصات."},
+      {"en":"Where is reception, please? (to a man)","x":"وين الِاسْتِقْبال، لَو سَمَحْت؟","tr":"wēn il-istiʔbāl, law samaḥt?","alts":["لَو سَمَحْت، وين الِاسْتِقْبال؟"],"altsTr":["law samaḥt, wēn il-istiʔbāl?"],"why":"Reception: الِاسْتِقْبال."},
+      {"en":"I'm the companion, his wife. (a woman speaking)","x":"أَنا الْمْرافْقة، مَرْتُه.","tr":"ana il-mrāfʔa, marto.","alts":["أَنا مَرْتُه، الْمْرافْقة."],"altsTr":["ana marto, il-mrāfʔa."],"why":"A woman: الْمْرافْقة."},
+      {"en":"The follow up appointment is in a month.","x":"مَوْعِد الْمُتابَعة بَعْد شَهْر.","tr":"mawʕid il-mutābaʕa baʕd shahr.","alts":["الْمُتابَعة بَعْد شَهْر."],"altsTr":["il-mutābaʕa baʕd shahr."],"why":"A follow up appointment: مَوْعِد مُتابَعة."},
+      {"en":"We have to look after him.","x":"لازِم نْراعيه.","tr":"lāzim nrāʕīh.","alts":["لازِم نْراعيه شْوَيّ."],"altsTr":["lāzim nrāʕīh shwayy."],"why":"To look after: راعى; we: نْراعي, with him: نْراعيه."},
+      {"en":"God give you patience. (to the family)","x":"اللّه يَعْطيكُم الصَّبْر.","tr":"alla yaʕṭīkum iṣ-ṣabr.","alts":["اللّه يَعْطيكُم الصَّبْر يا رَبّ."],"altsTr":["alla yaʕṭīkum iṣ-ṣabr yā rabb."],"why":"To several people: يَعْطيكُم."}
+     ]
+    },
+    {"kind":"match","title":"Match","items":[{"x":"فُحوصات","tr":"fuḥūṣāt","en":"medical tests"},{"x":"مُخْتَبَر","tr":"mukhtabar","en":"laboratory"},{"x":"تَشْخيص","tr":"tashkhīṣ","en":"diagnosis"},{"x":"مُتابَعة","tr":"mutābaʕa","en":"follow up"},{"x":"رِعاية","tr":"riʕāye","en":"care"},{"x":"اسْتِقْبال","tr":"istiʔbāl","en":"reception desk"},{"x":"اخْتِصاصي","tr":"ikhtiṣāṣi","en":"specialist"},{"x":"عَقْل","tr":"ʕaʔl","en":"mind"}]},
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a time you, or someone you know, got lost or went to a hospital: where, what happened, and who helped.",
+       "checks": [{"label":"getting lost or the hospital: tuht, ḍāʕ, mustashfa, fuḥūṣāt","type":"contains","any":["تُهْت","تاه","تاهَت","تُهْنا","ضاع","مُسْتَشْفى","الْمُسْتَشْفى","فُحوصات","الْفُحوصات","مُخْتَبَر","الْمُخْتَبَر"]},{"label":"the past: a past verb","type":"contains","any":["كان","كانَت","رُحْت","راح","راحَت","ساعَدْني","ساعَدَتْني","لَقيت","صار"]},{"label":"three sentences","type":"minSentences","n":3}],
+       "model": "مَرّة تُهْت بِعَمّان، بِأَوَّل أُسْبوع. كان الْجَوّال مِش شَغّال، وْكُلّ الشَّوارِع زَيّ بَعْض. سَأَلْت سِتّ كْبيرة بِالسِّنّ، وْمَشَت مَعي حَتّى الْبيت! مِن يومْها ما بَطْلَع بَلا خَريطة.",
+       "modelTr": "marra tuht bi-ʕammān, bi-ʔawwal usbūʕ. kān il-jawwāl mish shaghghāl, w-kull ish-shawāriʕ zayy baʕḍ. saʔalt sitt kbīre bis-sinn, w-mashat maʕi ḥatta il-bēt! min yōmha mā baṭlaʕ bala kharīṭa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-16-l3",
+   "title": "Standard on paper: letters and contracts",
+   "canDo": "Read an official letter or contract in Standard for its offer, conditions and dates, and talk about it in Ammani.",
+   "intro": "Letters, contracts and emails from offices are in Standard, and the talk about them is Ammani. Learn the set phrases of a letter, the words of a contract (clauses, conditions, extension, approval in writing, cancellation), and how to pass on what a letter asks you to do.",
+   "words": [
+    {"x":"بَنْد / بْنود","tr":"band / bnūd","en":"clause / clauses","msa":"بَنْد"},
+    {"x":"شَرْط / شُروط","tr":"sharṭ / shurūṭ","en":"condition / conditions","msa":"شَرْط"},
+    {"x":"مَدَّد، بِمَدِّد","tr":"maddad, bimaddid","en":"to extend","msa":"مَدَّدَ"},
+    {"x":"تَمْديد","tr":"tamdīd","en":"extension","msa":"تَمْدِيد"},
+    {"x":"خَطّي / خَطِّيّة","tr":"khaṭṭi / khaṭṭiyye","en":"written, in writing (m / f)","msa":"خَطِّيّ"},
+    {"x":"تَحِيّة","tr":"taḥiyye","en":"greeting (in a letter)","msa":"تَحِيَّة"},
+    {"x":"إِجْراءات","tr":"ijrāʔāt","en":"procedures","msa":"إِجْرَاءَات"},
+    {"x":"لَغى، بِلْغي","tr":"lagha, bilghi","en":"to cancel","msa":"أَلْغَى"},
+    {"x":"إِلْغاء","tr":"ilghāʔ","en":"cancellation","msa":"إِلْغَاء"},
+    {"x":"الْتَزَم، بِلْتْزِم","tr":"iltazam, biltzim","en":"to commit (bi-: to), to keep to","msa":"اِلْتَزَمَ"},
+    {"x":"الْتِزام","tr":"iltizām","en":"commitment","msa":"اِلْتِزَام"},
+    {"x":"مُخْلِص / مُخْلِصة","tr":"mukhliṣ / mukhliṣa","en":"sincere (m / f)","msa":"مُخْلِص"}
+   ],
+   "blocks": [
+    {"t":"h","text":"A letter in Standard"},
+    {"t":"p","html":"An official letter opens with a greeting, <b>تَحِيَّةً طَيِّبَةً وَبَعْدُ</b>, greetings, and then. It closes with <b>وَتَفَضَّلوا بِقَبولِ فائِقِ الِاحْتِرامِ</b>, yours faithfully, and the writer's name comes after <b>الْمُخْلِصُ</b> or <b>الْمُخْلِصَةُ</b>, the sincere one. In between come set phrases. Read them with q, as Standard; when you tell someone about the letter, say it in Ammani with ʔ: the contract on the page is al-ʕaqd, in your mouth <b>الْعَقْد</b> (il-ʕaʔd)."},
+    {
+     "t": "table",
+     "head": ["Standard (the letter)","Ammani (what you say)","English"],
+     "targetCols": [1],
+     "rows": [
+      ["نَوَدُّ أَنْ نُعْلِمَكُمْ بِأَنَّ","بِقولوا إِنُّه","we would like to inform you that"],
+      ["يَسُرُّنا أَنْ نَعْرِضَ عَلَيْكِ","عِنْدْهُم عَرْض إِلِك","we are pleased to offer you"],
+      ["تَمْديدُ الْعَقْدِ لِمُدَّةِ سَنَةٍ","بِدّْهُم يْمَدّْدوا الْعَقْد سَنة","extending the contract for a year"],
+      ["بِنَفْسِ الشُّروطِ","بِنَفْس الشُّروط","on the same conditions"],
+      ["بِاسْتِثْناءِ الْبَنْدِ التّالي","غير بَنْد واحَد","except for the following clause"],
+      ["يُرْجى إِرْسالُ مُوافَقَتِكُمُ الْخَطِّيَّةِ","بِدّْهُم مْوافَقة خَطِّيّة","please send your written approval"],
+      ["وَفي حالِ عَدَمِ الرَّدِّ يُعْتَبَرُ الْعَرْضُ مُلْغًى","إِذا ما رَدّيت، بِلْغوا الْعَرْض","if there is no reply, the offer is cancelled"]
+     ]
+    },
+    {"t":"h","text":"Passing it on"},
+    {"t":"p","html":"To tell someone what a letter says, use <b>بِقولوا إِنُّه</b> (biʔūlu inno), they say that. To say what they want from you, use <b>بِدّْهُم مِنّي</b> (biddhum minni) and the verb with no b-: <b>بِدّْهُم مِنّي أَوَقِّع</b>, they want me to sign. <b>وَقَّع</b> (waʔʔaʕ) is to drop, and also to sign; the sentence shows which: <b>وَقِّع هون</b> (waʔʔiʕ hōn), sign here, to a man; <b>وَقّْعي هون</b> (waʔʔʕi hōn), to a woman. To someone you don't know, or someone older, write <b>حَضِرْتِك</b> (ḥaḍirtik), the polite you, to a woman."},
+    {"t":"h","text":"Contract words"},
+    {"t":"table","head":["Arabic","Latin","English"],"targetCols":[0],"rows":[["مَدَّدوا الْعَقْد","maddadu il-ʕaʔd","they extended the contract"],["تَمْديد سَنة","tamdīd sane","a year's extension"],["الْتَزَمْت بِالشُّروط","iltazamt bish-shurūṭ","I kept to the conditions"],["بِلْتْزِم بِكُلّ الْبْنود","biltzim bi-kull il-bnūd","he keeps to all the clauses"],["لَغوا الِاجْتِماع","laghu il-ijtimāʕ","they cancelled the meeting"],["إِلْغاء الْعَرْض","ilghāʔ il-ʕarḍ","cancelling the offer"],["مْوافَقة خَطِّيّة","mwāfaʔa khaṭṭiyye","written approval"],["الْإِجْراءات","il-ʔijrāʔāt","the procedures"]]},
+    {
+     "t": "ex",
+     "items": [
+      {"x":"الشِّرْكة مَدَّدَت عَقْدي سَنة كَمان.","tr":"ish-shirke maddadat ʕaʔdi sane kamān.","en":"The company extended my contract for another year."},
+      {"x":"بِدّْهُم مِنّي أَوَقِّع وْأَبْعَت نُسْخة.","tr":"biddhum minni awaʔʔiʕ w-ʔabʕat nuskha.","en":"They want me to sign and send a copy."},
+      {"x":"في بَنْد جْديد بِالْعَقْد، اقْراه مْنيح.","tr":"fī band jdīd bil-ʕaʔd, iʔrāh mnīḥ.","en":"There's a new clause in the contract, read it carefully."},
+      {"x":"إِذا ما رَدّيت قَبْل الْخَميس، بِلْغوا الْعَرْض.","tr":"iza mā raddēt ʔabl il-khamīs, bilghu il-ʕarḍ.","en":"If you don't reply before Thursday, they cancel the offer."},
+      {"x":"الْإِجْراءات طَويلة، بَسّ لازِم نِلْتْزِم فيها.","tr":"il-ʔijrāʔāt ṭawīle, bass lāzim niltzim fīha.","en":"The procedures are long, but we have to keep to them."},
+      {"x":"شُكْرا كْتير، رَح أَرُدّ عَلى حَضِرْتِك بُكْرة.","tr":"shukran ktīr, raḥ arudd ʕala ḥaḍirtik bukra.","en":"Thank you very much, I'll reply to you tomorrow. (polite, to a woman)"}
+     ]
+    },
+    {"t":"note","html":"<b>بِدّْهُم مِنّي بَوَقِّع</b> is wrong: <b>بِدّْهُم مِنّي أَوَقِّع</b>.<br><b>سَوْفَ أَرُدّ عَلى حَضِرْتِك</b> is wrong in speech: <b>رَح أَرُدّ عَلى حَضِرْتِك</b>."}
+   ],
+   "rules": ["A letter in Standard: تَحِيَّةً طَيِّبَةً وَبَعْدُ to open, الْمُخْلِصُ or الْمُخْلِصَةُ before the name to close","Contract words: بَنْد، شَرْط، تَمْديد، مْوافَقة خَطِّيّة، إِلْغاء، الْتِزام","Pass it on: بِقولوا إِنُّه; بِدّْهُم مِنّي أَوَقِّع, with no b- on the verb","وَقَّع is to sign as well as to drop: وَقِّع هون، sign here"],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "What does the letter say?",
+     "items": [
+      {"q":"What do they offer?","x":"يَسُرُّنا أَنْ نَعْرِضَ عَلَيْكِ تَمْديدَ الْعَقْدِ لِمُدَّةِ سَنَةٍ","tr":"yasurrunā an naʕriḍa ʕalayki tamdīda l-ʕaqdi li-muddati sana","fusha":true,"options":["a new job at another clinic for two years","a year's extension of the contract","a year's leave"],"answer":1,"why":"تَمْديدُ الْعَقْدِ لِمُدَّةِ سَنَةٍ: extending the contract for a year."},
+      {"q":"What do they want?","x":"يُرْجى إِرْسالُ مُوافَقَتِكُمُ الْخَطِّيَّةِ","tr":"yurjā irsālu muwāfaqatikumu l-khaṭṭiyya","fusha":true,"options":["your approval in writing","your answer by phone","a copy of your passport and your ID card"],"answer":0,"why":"الْمُوافَقَةُ الْخَطِّيَّةُ: approval in writing."},
+      {"q":"What happens if you don't reply?","x":"وَفي حالِ عَدَمِ الرَّدِّ يُعْتَبَرُ الْعَرْضُ مُلْغًى","tr":"wa-fī ḥāli ʕadami r-raddi yuʕtabaru l-ʕarḍu mulghan","fusha":true,"options":["They wait another month.","They ring you.","The offer is cancelled."],"answer":2,"why":"مُلْغًى: cancelled; in Ammani بِلْغوا الْعَرْض."},
+      {"q":"They want me to sign.","options":["بِدّْهُم مِنّي أَوَقِّع.","بِدّْهُم مِنّي بَوَقِّع.","بِدّْهُم مِنّي وَقَّعْت."],"optionsTr":["biddhum minni awaʔʔiʕ.","biddhum minni bawaʔʔiʕ.","biddhum minni waʔʔaʕt."],"answer":0,"why":"After بِدّْهُم مِنّي, the verb has no b-: أَوَقِّع."},
+      {"q":"What does the man at the desk want?","x":"وَقِّع هون وْهون، لَو سَمَحْت.","tr":"waʔʔiʕ hōn w-hōn, law samaḥt.","options":["He wants you to drop something.","He wants you to sign in two places.","He wants you to wait here until your name is called."],"answer":1,"why":"وَقِّع هون: sign here; the paper shows it's not to drop."},
+      {"q":"They cancelled the meeting.","options":["مَدَّدوا الِاجْتِماع.","الْتَزَموا بِالِاجْتِماع.","لَغوا الِاجْتِماع."],"optionsTr":["maddadu il-ijtimāʕ.","iltazamu bil-ijtimāʕ.","laghu il-ijtimāʕ."],"answer":2,"why":"To cancel: لَغى; they cancelled: لَغوا."},
+      {"q":"I'll reply to you tomorrow. (polite, to an older woman)","options":["رَح أَرُدّ عَليكي بُكْرة يا حَبيبْتي.","رَح أَرُدّ عَلى حَضِرْتِك بُكْرة.","سَوْفَ أَرُدُّ عَلَيْكِ غَدًا."],"optionsTr":["raḥ arudd ʕalēki bukra yā ḥabībti.","raḥ arudd ʕala ḥaḍirtik bukra.","sawfa aruddu ʕalayki ghadan."],"answer":1,"why":"Polite and Ammani: رَح أَرُدّ عَلى حَضِرْتِك."},
+      {"q":"Who signed the letter?","x":"الْمُخْلِصَةُ، الدُّكْتورَةُ لَمى","tr":"al-mukhliṣa, ad-duktūratu Lamā","fusha":true,"options":["Duktōra Lama, the writer","a woman Duktōra Lama is writing to","Duktōra Lama's secretary"],"answer":0,"why":"الْمُخْلِصَةُ before the name: the woman who wrote the letter."}
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Put in the word",
+     "help": "Put in the word the English needs.",
+     "items": [
+      {"q":"الشِّرْكة ___ عَقْدي سَنة كَمان.","qTr":"ish-shirke ___ ʕaʔdi sane kamān.","x":"مَدَّدَت","tr":"maddadat","en":"The company extended my contract for another year.","why":"She extended (shirke is feminine): مَدَّدَت."},
+      {"q":"في ___ جْديد بِالْعَقْد.","qTr":"fī ___ jdīd bil-ʕaʔd.","x":"بَنْد","tr":"band","en":"There's a new clause in the contract.","why":"A clause: بَنْد."},
+      {"q":"الْعَقْد بِنَفْس الْ___، غير بَنْد واحَد.","qTr":"il-ʕaʔd bi-nafs il-___, ghēr band wāḥad.","x":"شُروط","tr":"shurūṭ","en":"The contract is on the same conditions, except for one clause.","why":"Conditions: شُروط."},
+      {"q":"بِدّْهُم مْوافَقة ___ قَبْل آخِر الشَّهْر.","qTr":"biddhum mwāfaʔa ___ ʔabl ākhir ish-shahr.","x":"خَطِّيّة","tr":"khaṭṭiyye","en":"They want written approval before the end of the month.","why":"مْوافَقة is feminine: خَطِّيّة."},
+      {"q":"إِذا ما رَدّيت، ___ الْعَرْض.","qTr":"iza mā raddēt, ___ il-ʕarḍ.","x":"بِلْغوا","tr":"bilghu","en":"If you don't reply, they cancel the offer.","why":"They cancel: بِلْغوا."},
+      {"q":"بِدّْهُم مِنّي ___ هون.","qTr":"biddhum minni ___ hōn.","x":"أَوَقِّع","tr":"awaʔʔiʕ","en":"They want me to sign here.","why":"After بِدّْهُم مِنّي: أَوَقِّع, no b-."},
+      {"q":"الْ___ تَبَع الْإِقامة طَويلة كْتير.","qTr":"il-___ tabaʕ il-iqāme ṭawīle ktīr.","x":"إِجْراءات","tr":"ijrāʔāt","en":"The residence permit procedures are very long.","why":"Procedures: إِجْراءات."},
+      {"q":"هِيِّ دايْما ___ بِالْمَواعيد.","qTr":"hiyye dāyman ___ bil-mawāʕīd.","x":"بِتِلْتْزِم","tr":"bitiltzim","en":"She always keeps to appointments.","why":"She keeps to: بِتِلْتْزِم بِـ."}
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "items": [
+      {"en":"They extended the contract for a year.","x":"مَدَّدوا الْعَقْد سَنة.","tr":"maddadu il-ʕaʔd sane.","alts":["مَدَّدوا الْعَقْد سَنة كَمان."],"altsTr":["maddadu il-ʕaʔd sane kamān."],"why":"They extended: مَدَّدوا."},
+      {"en":"They want me to sign and send a copy.","x":"بِدّْهُم مِنّي أَوَقِّع وْأَبْعَت نُسْخة.","tr":"biddhum minni awaʔʔiʕ w-ʔabʕat nuskha.","alts":["بِدّْهُم أَوَقِّع وْأَبْعَت نُسْخة."],"altsTr":["biddhum awaʔʔiʕ w-ʔabʕat nuskha."],"why":"No b- after بِدّْهُم مِنّي: أَوَقِّع، أَبْعَت."},
+      {"en":"The letter says that the conditions are the same.","x":"الرِّسالة بِتْقول إِنُّه الشُّروط نَفْسْها.","tr":"ir-risāle bitʔūl inno ish-shurūṭ nafsha.","alts":["بِقولوا إِنُّه الشُّروط نَفْسْها."],"altsTr":["biʔūlu inno ish-shurūṭ nafsha."],"why":"The letter says that: الرِّسالة بِتْقول إِنُّه."},
+      {"en":"Sign here, please. (to a woman)","x":"وَقّْعي هون، لَو سَمَحْتي.","tr":"waʔʔʕi hōn, law samaḥti.","alts":["لَو سَمَحْتي، وَقّْعي هون."],"altsTr":["law samaḥti, waʔʔʕi hōn."],"why":"To a woman: وَقّْعي."},
+      {"en":"They cancelled the offer.","x":"لَغوا الْعَرْض.","tr":"laghu il-ʕarḍ.","alts":["الشِّرْكة لَغَت الْعَرْض."],"altsTr":["ish-shirke laghat il-ʕarḍ."],"why":"They cancelled: لَغوا."},
+      {"en":"They want written approval.","x":"بِدّْهُم مْوافَقة خَطِّيّة.","tr":"biddhum mwāfaʔa khaṭṭiyye.","alts":["بِدّْهُم مْوافَقة مَكْتوبة."],"altsTr":["biddhum mwāfaʔa maktūbe."],"why":"In writing: خَطِّيّة, after a feminine noun."},
+      {"en":"I kept to all the conditions.","x":"الْتَزَمْت بِكُلّ الشُّروط.","tr":"iltazamt bi-kull ish-shurūṭ.","alts":["أَنا الْتَزَمْت بِكُلّ الشُّروط."],"altsTr":["ana iltazamt bi-kull ish-shurūṭ."],"why":"To keep to: الْتَزَم بِـ."},
+      {"en":"I'll reply to you tomorrow. (polite, to a woman)","x":"رَح أَرُدّ عَلى حَضِرْتِك بُكْرة.","tr":"raḥ arudd ʕala ḥaḍirtik bukra.","alts":["بُكْرة رَح أَرُدّ عَلى حَضِرْتِك."],"altsTr":["bukra raḥ arudd ʕala ḥaḍirtik."],"why":"Polite you: حَضِرْتِك; will: رَح."}
+     ]
+    },
+    {"kind":"match","title":"Match","items":[{"x":"بَنْد","tr":"band","en":"clause"},{"x":"شَرْط","tr":"sharṭ","en":"condition"},{"x":"تَمْديد","tr":"tamdīd","en":"extension"},{"x":"إِلْغاء","tr":"ilghāʔ","en":"cancellation"},{"x":"الْتِزام","tr":"iltizām","en":"commitment"},{"x":"إِجْراءات","tr":"ijrāʔāt","en":"procedures"},{"x":"تَحِيّة","tr":"taḥiyye","en":"greeting in a letter"},{"x":"خَطّي","tr":"khaṭṭi","en":"in writing"}]},
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a contract or an official letter you once had: what it offered or asked, one condition, and what you did.",
+       "checks": [{"label":"contract words: ʕaʔd, sharṭ, band, risāle","type":"contains","any":["عَقْد","الْعَقْد","عَقْدي","شَرْط","شُروط","الشُّروط","بَنْد","رِسالة","الرِّسالة"]},{"label":"what they wanted: biddhum, biʔūlu inno","type":"contains","any":["بِدّْهُم","بِقولوا","كان بِدّْهُم","قالوا"]},{"label":"three sentences","type":"minSentences","n":3}],
+       "model": "قَبْل سَنْتين إِجاني عَقْد مِن شِرْكة بِلَنْدَن. الشُّروط كانَت مْنيحة، بَسّ في بَنْد ما كان مْنيح: كان بِدّْهُم أَشْتْغِل يوم السَّبْت. سَأَلْتْهُم، وْلَغوا الْبَنْد. وَقَّعْت الْعَقْد، وْبَعَتْت نُسْخة لَلشِّرْكة.",
+       "modelTr": "ʔabl santēn ijāni ʕaʔd min shirke bi-Landan. ish-shurūṭ kānat mnīḥa, bass fī band mā kān mnīḥ: kān biddhum ashtghil yōm is-sabt. saʔalthum, w-laghu il-band. waʔʔaʕt il-ʕaʔd, w-baʕatt nuskha lash-shirke."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-16-s",
+   "title": "The last stop",
+   "band": "B1",
+   "recap": "Line 7 found new listeners, and Abu Ṭāriq's tapes still play on Thursdays at seven. Lately he forgets things: Duktōr Hishām has seen him and spoken of tests. Emma's contract at the clinic ends in the summer, and on the way back from the south Khālid asked her, lightly, whether she would still be here next year.",
+   "cast": [["Abu Ṭāriq","Nabīl, who drove bus seven and recorded the tapes"],["Umm Ṭāriq","Rula, his wife"],["Ṭāriq","their son, a sound engineer at a radio station"],["Līna","their daughter, a pharmacist"],["Hāla","Ṭāriq's wife"],["Jūd","Ṭāriq and Hāla's daughter, nine"],["Khālid","Emma's colleague at the clinic"],["Emma","a physiotherapist from Bristol, who rents the flat downstairs"],["Duktōr Hishām","Abu Ṭāriq's doctor"],["Duktōra Lama","the manager of Emma's clinic"]],
+   "paras": [
+    [
+     {"x":"آخِر سَبْت بِنيسان، أَبو طارِق أَخَد السَّيّارة الصُّبْح وْراح عَالسَّلْط يِشْتْري زَتون.","tr":"ākhir sabt bi-nīsān, Abu Ṭāriʔ akhad is-sayyāra iṣ-ṣubḥ w-rāḥ ʕas-Salṭ yishtri zatūn.","en":"On the last Saturday of April, Abu Ṭāriq took the car in the morning and went to as-Salt to buy olives."},
+     {"x":"طَريق ساقُه أَلْف مَرّة.","tr":"ṭarīʔ sāʔo alf marra.","en":"A road he had driven a thousand times."},
+     {"x":"السّاعة وَحْدة رَنّ عَلى إِمّ طارِق مِن مَحَطِّة بَنْزين جَنْب مادَبا.","tr":"is-sāʕa waḥde rann ʕala Imm Ṭāriʔ min maḥaṭṭit banzīn janb Mādaba.","en":"At one o'clock he rang Umm Ṭāriq from a petrol station near Madaba."},
+     {"x":"رُلى، وَاللّه ما بَعْرِف كيف وْصِلْت هون.","tr":"Rula, walla mā baʕrif kīf wṣilt hōn.","en":"Rula, I swear I don't know how I got here.","s":"Abu Ṭāriq"},
+     {"x":"الزَّلَمة صاحِب الْمَحَطّة بِقول إِنّي جَنْب مادَبا.","tr":"iz-zalame ṣāḥib il-maḥaṭṭa bigūl inni janb Mādaba.","en":"The man who owns the station says I'm near Madaba.","s":"Abu Ṭāriq"}
+    ],
+    [
+     {"x":"إِمّ طارِق رَنَّت عَلى طارِق، وْطارِق رَنّ عَلى خالِد، لَإِنُّه خالِد ما بِشْتْغِل يوم السَّبْت.","tr":"Imm Ṭāriʔ rannat ʕala Ṭāriʔ, w-Ṭāriʔ rann ʕala Khālid, laʔinno Khālid mā bishtghil yōm is-sabt.","en":"Umm Ṭāriq rang Ṭāriq, and Ṭāriq rang Khālid, because Khālid doesn't work on Saturdays."},
+     {"x":"إيمّا كانَت بِالْعِيادة لَلسّاعة سِتّة، وْما عِرْفَت إِشي لَلْمَسا.","tr":"Ēmma kānat bil-ʕiyāde las-sāʕa sitte, w-mā ʕirfat ishi lal-masa.","en":"Emma was at the clinic until six, and knew nothing until the evening."},
+     {"x":"لَقوه قاعِد عَلى كُرْسي قُدّام الْمَحَطّة، وْمَعُه شاي.","tr":"laʔūh ʔāʕid ʕala kursi ʔuddām il-maḥaṭṭa, w-maʕo shāy.","en":"They found him sitting on a chair in front of the station, with a tea."},
+     {"x":"صاحِب الْمَحَطّة عِمِلُّه الشّاي، وْما سَأَلُه وَلا إِشي.","tr":"ṣāḥib il-maḥaṭṭa ʕimillo ish-shāy, w-mā saʔalo wala ishi.","en":"The owner of the station had made him the tea, and hadn't asked him anything at all."},
+     {"x":"أَبو طارِق كان هادي، بَسّ خَجْلان شْوَيّ.","tr":"Abu Ṭāriʔ kān hādi, bass khajlān shwayy.","en":"Abu Ṭāriq was calm, but a little embarrassed."},
+     {"x":"ضاع عَلَيّ الطَّريق يا ابْني. عُمْري ما تُهْت عَلى هالطَّريق.","tr":"ḍāʕ ʕalayy iṭ-ṭarīg yā ibni. ʕumri mā tuht ʕala haṭ-ṭarīg.","en":"I lost my way, son. I've never got lost on this road in my life.","s":"Abu Ṭāriq"}
+    ],
+    [
+     {"x":"طارِق ساق سَيّارِة أَبوه، وْخالِد إِجا وَراهُم بِسَيّارْتُه.","tr":"Ṭāriʔ sāʔ sayyārit abū, w-Khālid ija warāhum bi-sayyārto.","en":"Ṭāriq drove his father's car, and Khālid came behind them in his own."},
+     {"x":"بِالطَّريق، أَبو طارِق طَلَب شَرايْطُه.","tr":"biṭ-ṭarīʔ, Abu Ṭāriʔ ṭalab sharāyṭo.","en":"On the way, Abu Ṭāriq asked for his tapes."},
+     {"x":"طارِق شَغَّل الشَّريط خَمْسة مِن جَوّالُه، وْأَبوه غَنّى مَع الْفَريق.","tr":"Ṭāriʔ shaghghal ish-sharīṭ khamse min jawwālo, w-ʔabū ghanna maʕ il-farīʔ.","en":"Ṭāriq played tape five from his phone, and his father sang along with the team."},
+     {"x":"وْعَلى الدَّرَج، قَبْل ما يِدْخُل الْبيت، وِقِف.","tr":"w-ʕala id-daraj, ʔabl ma yidkhul il-bēt, wiʔif.","en":"And on the stairs, before he went into the house, he stopped."},
+     {"x":"وِالزَّتون؟ نْسيت الزَّتون.","tr":"w-iz-zatūn? nsīt iz-zatūn.","en":"And the olives? I forgot the olives.","s":"Abu Ṭāriq"}
+    ],
+    [
+     {"x":"يوم الْإِتْنين، الدُّكْتور هِشام بَعَتُه عَالْمُسْتَشْفى يِعْمَل فُحوصات.","tr":"yōm il-ʔitnēn, id-duktōr Hishām baʕato ʕal-mustashfa yiʕmal fuḥūṣāt.","en":"On Monday, Duktōr Hishām sent him to the hospital for tests."},
+     {"x":"طارِق ساق، وْأَبوه كان ساكِت كُلّ الطَّريق.","tr":"Ṭāriʔ sāʔ, w-ʔabū kān sākit kull iṭ-ṭarīʔ.","en":"Ṭāriq drove, and his father was silent the whole way."},
+     {"x":"إيمّا راحَت مَعْهُم، لَإِنُّه دَوامْها كان السّاعة تْنَعْش.","tr":"Ēmma rāḥat maʕhum, laʔinno dawāmha kān is-sāʕa tnaʕsh.","en":"Emma went with them, because her work started at twelve."},
+     {"x":"بِالْمُسْتَشْفى كُلّ إِشي كان بِالْفُصْحى: الْيافْطات، وِالِاسْتِمارات، وْمَمَرّات طَويلة ما بِتِخْلَص.","tr":"bil-mustashfa kull ishi kān bil-fuṣḥa: il-yāfṭāt, w-il-istimārāt, w-mamarrāt ṭawīle mā bitikhlaṣ.","en":"At the hospital everything was in Standard Arabic: the signs, the forms, and long corridors that never ended."},
+     {"x":"إِمّ طارِق وِقْفَت قُدّام يافْطة كْبيرة.","tr":"Imm Ṭāriʔ wiʔfat ʔuddām yāfṭa kbīre.","en":"Umm Ṭāriq stopped in front of a big sign."},
+     {"x":"شو مَكْتوب هون يا إيمّا؟","tr":"shū maktūb hōn yā Ēmma?","en":"What does it say here, Emma?","s":"Umm Ṭāriq"},
+     {"x":"إيمّا قَرَت الْيافْطة بِالْفُصْحى، بِصوت عالي:","tr":"Ēmma ʔarat il-yāfṭa bil-fuṣḥa, bi-ṣōt ʕāli:","en":"Emma read the sign in Standard, out loud:"},
+     {"x":"قِسْمُ الْأَعْصابِ، الطّابِقُ الثّالِثُ. يُرْجى الْهُدوءُ.","tr":"qismu l-aʕṣābi, aṭ-ṭābiqu th-thālith. yurjā l-hudūʔ.","en":"Department of Neurology, third floor. Please keep quiet.","s":"Emma","fusha":true},
+     {"x":"وْبَعْدين حَكَتْها بِالْعامِّيّة:","tr":"w-baʕdēn ḥakatha bil-ʕāmmiyye:","en":"And then she said it in Ammani:"},
+     {"x":"قِسِم الْأَعْصاب بِالطّابِق التّالِت. يَعْني: بَلاش صوت!","tr":"ʔisim il-ʔaʕṣāb biṭ-ṭābiʔ it-tālit. yaʕni: balāsh ṣōt!","en":"The nerves department is on the third floor. That means: no noise!","s":"Emma"},
+     {"x":"إِمّ طارِق ضِحْكَت، أَوَّل مَرّة هَداك الْيوم.","tr":"Imm Ṭāriʔ ḍiḥkat, awwal marra hadāk il-yōm.","en":"Umm Ṭāriq laughed, for the first time that day."},
+     {"x":"صِرْتي تِقْري زَيّ مُذيعِة الْأَخْبار!","tr":"ṣirti tiʔri zayy muzīʕit il-ʔakhbār!","en":"You read like a newsreader now!","s":"Umm Ṭāriq"}
+    ],
+    [
+     {"x":"يوم التَّلاتا رِجْعوا عَالنَّتايِج، إِمّ طارِق وْطارِق مَعُه.","tr":"yōm it-talāta rijʕu ʕan-natāyij, Imm Ṭāriʔ w-Ṭāriʔ maʕo.","en":"On Tuesday they went back for the results, Umm Ṭāriq and Ṭāriq with him."},
+     {"x":"الدُّكْتور هِشام حَكى مَع أَبو طارِق أَوَّل، مِش مَعْهُم.","tr":"id-duktōr Hishām ḥaka maʕ Abu Ṭāriʔ awwal, mish maʕhum.","en":"Duktōr Hishām talked to Abu Ṭāriq first, not to them."},
+     {"x":"يا أَبو طارِق، ذاكِرْتَك مِش زَيّ أَوَّل، وْرَح تِنْسى أَكْتَر شْوَيّ شْوَيّ.","tr":"yā Abu Ṭāriʔ, zākirtak mish zayy awwal, w-raḥ tinsa aktar shwayy shwayy.","en":"Abu Ṭāriq, your memory isn't what it was, and you will forget more, little by little.","s":"Duktōr Hishām"},
+     {"x":"الْعِلاج بِساعِد، بَسّ الْأَهَمّ الرِّعاية، وْإِنَّك ما تْضَلّ لَحالَك.","tr":"il-ʕilāj bisāʕid, bass il-ʔahamm ir-riʕāye, w-ʔinnak mā tḍall la-ḥālak.","en":"The treatment helps, but the most important thing is care, and that you're not left on your own.","s":"Duktōr Hishām"},
+     {"x":"مَوْعِد الْمُتابَعة بِسِتّة تَمّوز.","tr":"mawʕid il-mutābaʕa bi-sitte tammūz.","en":"The follow up appointment is on the sixth of July.","s":"Duktōr Hishām"},
+     {"x":"يَعْني بَنْسى. ماشي. بَسّ الْقُصَص الْقَديمة ما بَنْساها.","tr":"yaʕni bansa. māshi. bass il-guṣaṣ il-gadīme mā bansāha.","en":"So I forget. Fine. But the old stories, I don't forget them.","s":"Abu Ṭāriq"},
+     {"x":"وْهادا مْنيح كْتير، يا أَبو طارِق. الشَّرايِط بِتْساعِد.","tr":"w-hāda mnīḥ ktīr, yā Abu Ṭāriʔ. ish-sharāyiṭ bitsāʕid.","en":"And that's very good, Abu Ṭāriq. The tapes help.","s":"Duktōr Hishām"}
+    ],
+    [
+     {"x":"بِاللّيل كُلّ الْعيلة كانَت عَالطّاوْلة، وْكان في قَرار ما حَدا بِدُّه ياخْدُه.","tr":"bil-lēl kull il-ʕēle kānat ʕaṭ-ṭāwla, w-kān fī qarār mā ḥada biddo yākhdo.","en":"That night the whole family was at the table, and there was a decision nobody wanted to make."},
+     {"x":"طارِق هُوِّ اللّي حَكى.","tr":"Ṭāriʔ huwwe illi ḥaka.","en":"It was Ṭāriq who said it."},
+     {"x":"يابا، أَحْسَن تْبَطِّل تْسوق. مِش عَشان عُمْرَك، عَشان الطَّريق وِالنّاس.","tr":"yāba, aḥsan tbaṭṭil tsūʔ. mish ʕashān ʕumrak, ʕashān iṭ-ṭarīʔ w-in-nās.","en":"Dad, it's better if you stop driving. Not because of your age, because of the road and the people on it.","s":"Ṭāriq"},
+     {"x":"لينا بَكَت. هالة ما حَكَت وَلا كِلْمة، بَسّ مَسْكَت إيد جود.","tr":"Līna bakat. Hāla mā ḥakat wala kilme, bass maskat īd Jūd.","en":"Līna cried. Hāla didn't say a word, she just held Jūd's hand."},
+     {"x":"أَبو طارِق سَكَت شْوَيّ، وْبَعْدين طَلَّع الْمَفاتيح مِن جيبْتُه وْحَطّْهُم عَالطّاوْلة.","tr":"Abu Ṭāriʔ sakat shwayy, w-baʕdēn ṭallaʕ il-mafātīḥ min jēbto w-ḥaṭṭhum ʕaṭ-ṭāwla.","en":"Abu Ṭāriq was quiet for a moment, and then he took the keys out of his pocket and put them on the table."},
+     {"x":"خَلَص. الْباص وِصِل الْمَحَطّة الْأَخيرة.","tr":"khalaṣ. il-bāṣ wiṣil il-maḥaṭṭa il-ʔakhīre.","en":"That's it. The bus has reached the last stop.","s":"Abu Ṭāriq"},
+     {"x":"جود قامَت وْباسَت راسُه.","tr":"Jūd ʔāmat w-bāsat rāso.","en":"Jūd got up and kissed his head."}
+    ],
+    [
+     {"x":"يوم الْخَميس، الدُّكْتورة لَمى أَعْطَت إيمّا رِسالة بِالْفُصْحى.","tr":"yōm il-khamīs, id-duktōra Lama aʕṭat Ēmma risāle bil-fuṣḥa.","en":"On Thursday, Duktōra Lama gave Emma a letter in Standard Arabic."},
+     {"x":"السّاعة تْلاتة، خالِد وَصَّلْها عَالْبيت.","tr":"is-sāʕa tlāte, Khālid waṣṣalha ʕal-bēt.","en":"At three, Khālid drove her home."},
+     {"x":"عِنْد الْباب الْأَخْضَر وِقِف شْوَيّ، وْقال:","tr":"ʕind il-bāb il-ʔakhḍar wiʔif shwayy, w-ʔāl:","en":"At the green gate he stopped for a moment, and said:"},
+     {"x":"إيمّا... أَنا بَتْمَنّى تْضَلّي. زَيّ صاحِب، يَعْني.","tr":"Ēmma... ana batmanna tḍalli. zayy ṣāḥib, yaʕni.","en":"Emma... I hope you stay. As a friend, I mean.","s":"Khālid"},
+     {"x":"هَسّا، عَالْأَقَلّ.","tr":"hassa, ʕal-ʔaʔall.","en":"For now, at least.","s":"Khālid"},
+     {"x":"إيمّا ما جاوَبَت. بَسّ ضِحْكَت.","tr":"Ēmma mā jāwabat. bass ḍiḥkat.","en":"Emma didn't answer. She just smiled."},
+     {"x":"وِالسّاعة سَبْعة، إِمّ طارِق أَعْطَت أَبو طارِق الْمُفْتاح.","tr":"w-is-sāʕa sabʕa, Imm Ṭāriʔ aʕṭat Abu Ṭāriʔ il-muftāḥ.","en":"And at seven, Umm Ṭāriq gave Abu Ṭāriq the key."},
+     {"x":"لَلرّادْيو بَسّ، يا نَبيل.","tr":"lar-rādyo bass, yā Nabīl.","en":"For the radio only, Nabīl.","s":"Umm Ṭāriq"},
+     {"x":"السَّيّارة ما تْحَرَّكَت. بَسّ الرّادْيو اشْتَغَل.","tr":"is-sayyāra mā tḥarrakat. bass ir-rādyo ishtaghal.","en":"The car didn't move. But the radio came on."}
+    ]
+   ],
+   "gloss": [{"x":"مَحَطِّة بَنْزين","tr":"maḥaṭṭit banzīn","en":"petrol station"},{"x":"مادَبا","tr":"Mādaba","en":"Madaba, a town south of Amman"},{"x":"هالطَّريق","tr":"haṭ-ṭarīʔ","en":"this road"},{"x":"شَغَّل الشَّريط","tr":"shaghghal ish-sharīṭ","en":"he played the tape"},{"x":"قِسِم الْأَعْصاب","tr":"ʔisim il-ʔaʕṣāb","en":"the department of neurology (the nerves department)"},{"x":"هَداك الْيوم","tr":"hadāk il-yōm","en":"that day"},{"x":"شْوَيّ شْوَيّ","tr":"shwayy shwayy","en":"little by little"},{"x":"الْمَحَطّة الْأَخيرة","tr":"il-maḥaṭṭa il-ʔakhīre","en":"the last stop"},{"x":"زَيّ صاحِب","tr":"zayy ṣāḥib","en":"as a friend"}],
+   "questions": [
+    {"q":"ليش أَبو طارِق راح عَالسَّلْط؟","qTr":"lēsh Abu Ṭāriʔ rāḥ ʕas-Salṭ?","en":"Why did Abu Ṭāriq go to as-Salt?","options":["عَشان يْزور صاحْبُه","عَشان يِشْتْري زَتون","عَشان يْسَجِّل شَريط"],"optionsTr":["ʕashān yzūr ṣāḥbo","ʕashān yishtri zatūn","ʕashān ysajjil sharīṭ"],"optionsEn":["to visit his friend","to buy olives","to record a tape"],"answer":1},
+    {"q":"وين كان لَمّا رَنّ عَلى إِمّ طارِق؟","qTr":"wēn kān lamma rann ʕala Imm Ṭāriʔ?","en":"Where was he when he rang Umm Ṭāriq?","options":["بِمَحَطِّة بَنْزين جَنْب مادَبا","بِسوق الزَّتون بِنُصّ السَّلْط","عَالطَّريق لَإِرْبِد"],"optionsTr":["bi-maḥaṭṭit banzīn janb Mādaba","bi-sūʔ iz-zatūn bi-nuṣṣ is-Salṭ","ʕaṭ-ṭarīʔ la-ʔIrbid"],"optionsEn":["at a petrol station near Madaba","at the olive market in the middle of as-Salt","on the road to Irbid"],"answer":0},
+    {"q":"ليش خالِد قِدِر ييجي؟","qTr":"lēsh Khālid ʔidir yīji?","en":"Why could Khālid come?","options":["لَإِنُّه كان بِمادَبا","لَإِنّ إيمّا رَنَّت عَليه مِن الْعِيادة وْطَلْبَت مِنُّه","لَإِنُّه ما بِشْتْغِل يوم السَّبْت"],"optionsTr":["laʔinno kān bi-Mādaba","laʔinn Ēmma rannat ʕalē min il-ʕiyāde w-ṭalbat minno","laʔinno mā bishtghil yōm is-sabt"],"optionsEn":["because he was in Madaba","because Emma rang him from the clinic and asked him","because he doesn't work on Saturdays"],"answer":2},
+    {"q":"كيف كان أَبو طارِق لَمّا لَقوه؟","qTr":"kīf kān Abu Ṭāriʔ lamma laʔūh?","en":"How was Abu Ṭāriq when they found him?","options":["خايِف كْتير، وْزَعْلان مِن الْكُلّ","هادي، بَسّ خَجْلان شْوَيّ","تَعْبان وْنايِم"],"optionsTr":["khāyif ktīr, w-zaʕlān min il-kull","hādi, bass khajlān shwayy","taʕbān w-nāyim"],"optionsEn":["very scared, and angry with everyone","calm, but a little embarrassed","tired and asleep"],"answer":1},
+    {"q":"شو نِسي أَبو طارِق؟","qTr":"shū nisi Abu Ṭāriʔ?","en":"What did Abu Ṭāriq forget?","options":["جَوّالُه وْشَرايْطُه","الْمُفْتاح","الزَّتون"],"optionsTr":["jawwālo w-sharāyṭo","il-muftāḥ","iz-zatūn"],"optionsEn":["his phone and his tapes","the key","the olives"],"answer":2},
+    {"q":"ليش إِمّ طارِق ضِحْكَت بِالْمُسْتَشْفى؟","qTr":"lēsh Imm Ṭāriʔ ḍiḥkat bil-mustashfa?","en":"Why did Umm Ṭāriq laugh at the hospital?","options":["لَإِنّ إيمّا قَرَت الْيافْطة زَيّ مُذيعِة الْأَخْبار","لَإِنّ الدُّكْتور حَكى نُكْتة","لَإِنّ أَبو طارِق غَنّى أُغْنِيّة مِن الشَّرايِط بِالْمَمَرّ"],"optionsTr":["laʔinn Ēmma ʔarat il-yāfṭa zayy muzīʕit il-ʔakhbār","laʔinn id-duktōr ḥaka nukte","laʔinn Abu Ṭāriʔ ghanna ughniyye min ish-sharāyiṭ bil-mamarr"],"optionsEn":["because Emma read the sign like a newsreader","because the doctor told a joke","because Abu Ṭāriq sang a song from the tapes in the corridor"],"answer":0},
+    {"q":"مَع مين حَكى الدُّكْتور هِشام أَوَّل؟","qTr":"maʕ mīn ḥaka id-duktōr Hishām awwal?","en":"Who did Duktōr Hishām talk to first?","options":["مَع إِمّ طارِق","مَع طارِق، بَرّا بِالْمَمَرّ","مَع أَبو طارِق نَفْسُه"],"optionsTr":["maʕ Imm Ṭāriʔ","maʕ Ṭāriʔ, barra bil-mamarr","maʕ Abu Ṭāriʔ nafso"],"optionsEn":["with Umm Ṭāriq","with Ṭāriq, outside in the corridor","with Abu Ṭāriq himself"],"answer":2},
+    {"q":"مين حَطّ الْمَفاتيح عَالطّاوْلة؟","qTr":"mīn ḥaṭṭ il-mafātīḥ ʕaṭ-ṭāwla?","en":"Who put the keys on the table?","options":["طارِق، بَعْد الْعَشا","أَبو طارِق نَفْسُه","إِمّ طارِق"],"optionsTr":["Ṭāriʔ, baʕd il-ʕasha","Abu Ṭāriʔ nafso","Imm Ṭāriʔ"],"optionsEn":["Ṭāriq, after dinner","Abu Ṭāriq himself","Umm Ṭāriq"],"answer":1},
+    {"q":"شو بِعْمَل أَبو طارِق بِالْمُفْتاح يوم الْخَميس؟","qTr":"shū biʕmal Abu Ṭāriʔ bil-muftāḥ yōm il-khamīs?","en":"What does Abu Ṭāriq do with the key on Thursday?","options":["بِسوق لَلسَّلْط يِشْتْري الزَّتون","بِشَغِّل الرّادْيو بِالسَّيّارة بَسّ","بْيَعْطيه لَخالِد"],"optionsTr":["bisūʔ las-Salṭ yishtri iz-zatūn","bishaghghil ir-rādyo bis-sayyāra bass","byaʕṭīh la-Khālid"],"optionsEn":["he drives to as-Salt to buy the olives","he only turns on the radio in the car","he gives it to Khālid"],"answer":1}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-16-t1",
+   "title": "Signs and a form at the hospital",
+   "band": "B1",
+   "paras": [
+    [{"x":"يوم الْإِتْنين كُنْت مَع إِمّ طارِق وْأَبو طارِق بِالْمُسْتَشْفى.","tr":"yōm il-ʔitnēn kunt maʕ Imm Ṭāriʔ w-Abu Ṭāriʔ bil-mustashfa.","en":"On Monday I was at the hospital with Umm Ṭāriq and Abu Ṭāriq.","s":"Emma"},{"x":"الْيافْطات كُلّْها بِالْفُصْحى، وْإِمّ طارِق ما بِتْحِبّ تِقْرا الْخَطّ الزّْغير.","tr":"il-yāfṭāt kullha bil-fuṣḥa, w-ʔImm Ṭāriʔ mā bitḥibb tiʔra il-khaṭṭ iz-zghīr.","en":"The signs are all in Standard, and Umm Ṭāriq doesn't like reading small writing.","s":"Emma"},{"x":"عَشان هيك قَريتْهُم إِلْها كُلّْهُم.","tr":"ʕashān hēk ʔarēthum ilha kullhum.","en":"So I read them all to her.","s":"Emma"}],
+    [{"x":"صَوَّرْت الْيافْطات بِالْمُسْتَشْفى، وْكَتَبْت تَحْت كُلّ وَحْدة شو يَعْني بِالْعامِّيّة.","tr":"ṣawwart il-yāfṭāt bil-mustashfa, w-katabt taḥt kull waḥde shū yaʕni bil-ʕāmmiyye.","en":"I took photos of the signs at the hospital, and under each one I wrote what it means in Ammani.","s":"Emma"}],
+    [{"x":"الِاسْتِعْلاماتُ: يَمينَ الْمَدْخَلِ الرَّئيسِيِّ","tr":"al-istiʕlāmāt: yamīna l-madkhali r-raʔīsiyy","en":"Information: to the right of the main entrance","fusha":true},{"x":"الِاسْتِعْلامات عَالْيَمين، أَوَّل ما تِدْخُل مِن الْباب الْكْبير.","tr":"il-istiʕlāmāt ʕal-yamīn, awwal ma tidkhul min il-bāb il-kbīr.","en":"The information desk is on the right, as soon as you go in by the big door.","s":"Emma"}],
+    [{"x":"مَواعيدُ الزِّيارَةِ: مِنَ السّاعَةِ الرّابِعَةِ حَتّى السّابِعَةِ مَساءً","tr":"mawāʕīdu z-ziyārati: mina s-sāʕati r-rābiʕati ḥattā s-sābiʕati masāʔan","en":"Visiting hours: from four o'clock until seven in the evening","fusha":true},{"x":"يَعْني الزِّيارة مِن أَرْبَعة لَسَبْعة الْمَسا.","tr":"yaʕni iz-ziyāra min arbaʕa la-sabʕa il-masa.","en":"So visits are from four to seven in the evening.","s":"Emma"}],
+    [{"x":"الْمُخْتَبَرُ وَالْعِياداتُ: الطّابِقُ الثّاني","tr":"al-mukhtabaru wa-l-ʕiyādāt: aṭ-ṭābiqu th-thānī","en":"Laboratory and clinics: second floor","fusha":true},{"x":"الْمُخْتَبَر وِالْعِيادات بِالطّابِق التّاني.","tr":"il-mukhtabar w-il-ʕiyādāt biṭ-ṭābiʔ it-tāni.","en":"The lab and the clinics are on the second floor.","s":"Emma"}],
+    [{"x":"قِسْمُ الطَّوارِئِ: الدُّخولُ مِنَ الْبابِ الْخَلْفِيِّ","tr":"qismu ṭ-ṭawāriʔ: ad-dukhūlu mina l-bābi l-khalfiyy","en":"Emergency department: entry by the back door","fusha":true},{"x":"الطَّوارِئ: بِتِدْخُل مِن الْباب اللّي وَرا.","tr":"iṭ-ṭawāriʔ: bitidkhul min il-bāb illi wara.","en":"Emergency: you go in by the door at the back.","s":"Emma"}],
+    [{"x":"الْمَصاعِدُ لِلْمَرْضى وَكِبارِ السِّنِّ فَقَطْ","tr":"al-maṣāʕidu li-l-marḍā wa-kibāri s-sinni faqaṭ","en":"The lifts are for patients and older people only","fusha":true},{"x":"الْمَصاعِد لَلْمَرْضى وْكْبار السِّنّ بَسّ. يَعْني أَنا عَالدَّرَج!","tr":"il-maṣāʕid lal-marḍa w-kbār is-sinn bass. yaʕni ana ʕad-daraj!","en":"The lifts are only for patients and older people. So I take the stairs!","s":"Emma"}],
+    [{"x":"يُمْنَعُ التَّدْخينُ في جَميعِ مَرافِقِ الْمُسْتَشْفى","tr":"yumnaʕu t-tadkhīnu fī jamīʕi marāfiqi l-mustashfā","en":"Smoking is forbidden in all parts of the hospital","fusha":true},{"x":"مَمْنوع التَّدْخين بِكُلّ الْمُسْتَشْفى، وْبَرّا كَمان.","tr":"mamnūʕ it-tadkhīn bi-kull il-mustashfa, w-barra kamān.","en":"No smoking anywhere in the hospital, and outside too.","s":"Emma"}],
+    [{"x":"انْتِباه: الْأَرْضِيَّةُ مُبْتَلَّةٌ","tr":"intibāh: al-arḍiyyatu mubtalla","en":"Caution: wet floor","fusha":true},{"x":"انْتِبْهوا، الْأَرْض مَبْلولة.","tr":"intibhu, il-ʔarḍ mablūle.","en":"Careful, the floor is wet.","s":"Emma"}],
+    [{"x":"يُرْجى إِغْلاقُ الْهاتِفِ داخِلَ الْعِياداتِ","tr":"yurjā ighlāqu l-hātifi dākhila l-ʕiyādāt","en":"Please switch off your phone inside the clinics","fusha":true},{"x":"يَعْني سَكّْروا الْجَوّالات جُوّة الْعِيادات. وْهاي أَصْعَب يافْطة عَلى لينا!","tr":"yaʕni sakkru il-jawwālāt juwwa il-ʕiyādāt. w-hāy aṣʕab yāfṭa ʕala Līna!","en":"That means turn off your phones inside the clinics. And that's the hardest sign for Līna!","s":"Emma"}],
+    [{"x":"وْهاي الِاسْتِمارة اللّي عَبّيناها بِالِاسْتِقْبال.","tr":"w-hāy il-istimāra illi ʕabbēnāha bil-istiʔbāl.","en":"And this is the form we filled in at reception.","s":"Emma"}],
+    [
+     {"x":"اسْتِمارَةُ تَسْجيلِ مَريضٍ","tr":"istimāratu tasjīli marīḍ","en":"Patient registration form","fusha":true},
+     {"x":"الِاسْمُ الْكامِلُ، وَتاريخُ الْميلادِ، وَالرَّقْمُ الْوَطَنِيُّ: كَما في الْهُوِيَّةِ الشَّخْصِيَّةِ","tr":"al-ismu l-kāmil, wa-tārīkhu l-mīlād, wa-r-raqmu l-waṭaniyy: kamā fi l-huwiyyati sh-shakhṣiyya","en":"Full name, date of birth and national number: as on the identity card","fusha":true},
+     {"x":"اسْمُ الْمُرافِقِ وَصِلَتُهُ بِالْمَريضِ","tr":"ismu l-murāfiqi wa-ṣilatuhu bi-l-marīḍ","en":"Name of the companion and relation to the patient","fusha":true},
+     {"x":"رَقْمُ هاتِفٍ لِلطَّوارِئِ","tr":"raqmu hātifin li-ṭ-ṭawāriʔ","en":"A phone number for emergencies","fusha":true},
+     {"x":"تَوْقيعُ الْمَريضِ أَوِ الْمُرافِقِ","tr":"tawqīʕu l-marīḍi awi l-murāfiq","en":"Signature of the patient or the companion","fusha":true}
+    ],
+    [
+     {"x":"تاريخ الْميلاد وِالرَّقَم الْوَطَني؟ مِن وين بَجيبْهُم؟","tr":"tārīkh il-mīlād w-ir-raʔam il-waṭani? min wēn bajībhum?","en":"Date of birth and national number? Where do I get those from?","s":"Emma"},
+     {"x":"كُلُّه عَالْهَوِيّة. خُدي، هاي هَوِيّْتُه.","tr":"kullo ʕal-hawiyye. khudi, hāy hawiyyto.","en":"It's all on the ID card. Here, this is his card.","s":"Umm Ṭāriq"},
+     {"x":"وِاسْم الْمْرافِق؟","tr":"w-ism il-mrāfiʔ?","en":"And the companion's name?","s":"Emma"},
+     {"x":"أَنا، رُلى، مَرْتُه. وِاكْتُبي لَلطَّوارِئ رَقَم طارِق، ابْنُه.","tr":"ana, Rula, marto. w-iktubi laṭ-ṭawāriʔ raʔam Ṭāriʔ, ibno.","en":"Me, Rula, his wife. And for emergencies write Ṭāriq's number, his son.","s":"Umm Ṭāriq"},
+     {"x":"وْهون التَّوْقيع.","tr":"w-hōn it-tawʔīʕ.","en":"And the signature goes here.","s":"Emma"},
+     {"x":"هاتي، أَنا بَوَقِّع. صارْلي عُمْر بَوَقِّع عَنُّه!","tr":"hāti, ana bawaʔʔiʕ. ṣārli ʕumr bawaʔʔiʕ ʕanno!","en":"Give it here, I'll sign. I've been signing for him for a lifetime!","s":"Umm Ṭāriq"},
+     {"x":"هيك خَلَصْنا. هَسّا وين الْمُخْتَبَر؟","tr":"hēk khalaṣna. hassa wēn il-mukhtabar?","en":"That's it, done. Now where's the lab?","s":"Emma"},
+     {"x":"إِنْتي قُلْتيلي قَبْل شْوَيّ: الطّابِق التّاني. شايْفة؟ أَنا بَسْمَع مْنيح!","tr":"inti ʔultīli ʔabl shwayy: iṭ-ṭābiʔ it-tāni. shāyfe? ana basmaʕ mnīḥ!","en":"You told me a minute ago: the second floor. You see? I listen well!","s":"Umm Ṭāriq"}
+    ]
+   ],
+   "gloss": [{"x":"الرَّقَم الْوَطَني","tr":"ir-raʔam il-waṭani","en":"the national number (on a Jordanian ID card)"},{"x":"مَبْلولة","tr":"mablūle","en":"wet"},{"x":"صارْلي عُمْر","tr":"ṣārli ʕumr","en":"I've been ... for ages, for a lifetime"},{"x":"مِن وين بَجيبْهُم","tr":"min wēn bajībhum","en":"where do I get them from"}],
+   "questions": [
+    {"q":"إيمْتى الزِّيارة؟","qTr":"ēmta iz-ziyāra?","en":"When are visiting hours?","options":["مِن تِسْعة الصُّبْح لَأَرْبَعة الْمَسا","مِن أَرْبَعة لَسَبْعة الْمَسا","كُلّ الْيوم"],"optionsTr":["min tisʕa iṣ-ṣubḥ la-ʔarbaʕa il-masa","min arbaʕa la-sabʕa il-masa","kull il-yōm"],"optionsEn":["from nine in the morning until four in the afternoon","from four to seven in the evening","all day"],"answer":1},
+    {"q":"وين الْمُخْتَبَر؟","qTr":"wēn il-mukhtabar?","en":"Where is the lab?","options":["جَنْب الطَّوارِئ","بِالطّابِق الْأَوَّل","بِالطّابِق التّاني"],"optionsTr":["janb iṭ-ṭawāriʔ","biṭ-ṭābiʔ il-ʔawwal","biṭ-ṭābiʔ it-tāni"],"optionsEn":["next to the emergency department","on the first floor","on the second floor"],"answer":2},
+    {"q":"مين مَسْموح يِطْلَع بِالْمَصْعَد؟","qTr":"mīn masmūḥ yiṭlaʕ bil-maṣʕad?","en":"Who is allowed to go up in the lift?","options":["الْمَرْضى وْكْبار السِّنّ","كُلّ النّاس","الْمَرْضى وِالْمْرافْقين وْكُلّ اللّي مَعْهُم"],"optionsTr":["il-marḍa w-kbār is-sinn","kull in-nās","il-marḍa w-il-mrāfʔīn w-kull illi maʕhum"],"optionsEn":["patients and older people","everyone","patients, companions and everyone with them"],"answer":0},
+    {"q":"مِن وين بِتِدْخُل عَالطَّوارِئ؟","qTr":"min wēn bitidkhul ʕaṭ-ṭawāriʔ?","en":"Where do you go in to the emergency department?","options":["مِن الْباب الرَّئيسي","مِن الْباب اللّي وَرا","مِن جَنْب الِاسْتِعْلامات"],"optionsTr":["min il-bāb ir-raʔīsi","min il-bāb illi wara","min janb il-istiʕlāmāt"],"optionsEn":["by the main door","by the door at the back","from beside the information desk"],"answer":1},
+    {"q":"مين رَقَمُه لَلطَّوارِئ؟","qTr":"mīn raʔamo laṭ-ṭawāriʔ?","en":"Whose number is for emergencies?","options":["رَقَم إِمّ طارِق","رَقَم إيمّا","رَقَم طارِق"],"optionsTr":["raʔam Imm Ṭāriʔ","raʔam Ēmma","raʔam Ṭāriʔ"],"optionsEn":["Umm Ṭāriq's number","Emma's number","Ṭāriq's number"],"answer":2},
+    {"q":"ليش إِمّ طارِق قالَت «صارْلي عُمْر بَوَقِّع عَنُّه»؟","qTr":"lēsh Imm Ṭāriʔ ʔālat «ṣārli ʕumr bawaʔʔiʕ ʕanno»?","en":"Why did Umm Ṭāriq say «I've been signing for him for a lifetime»?","options":["لَإِنّ الدُّكْتور طَلَب مِنْها","لَإِنّْها مِن زَمان بِتِعْمَل أَوْراقُه","لَإِنّ إيمّا لِسّا ما بِتِعْرِف تِكْتُب عَرَبي مْنيح"],"optionsTr":["laʔinn id-duktōr ṭalab minha","laʔinnha min zamān bitiʕmal awrāʔo","laʔinn Ēmma lissa mā bitiʕrif tiktub ʕarabi mnīḥ"],"optionsEn":["because the doctor asked her to","because she has done his papers for years","because Emma still can't write Arabic well"],"answer":1}
+   ]
+  },
+  {
+   "id": "b1-16-t2",
+   "title": "Duktōra Lama's letter",
+   "band": "B1",
+   "paras": [
+    [{"x":"لينا، شوفي هالرِّسالة مِن الدُّكْتورة لَمى. كُلّْها فُصْحى.","tr":"Līna, shūfi har-risāle min id-duktōra Lama. kullha fuṣḥa.","en":"Līna, look at this letter from Duktōra Lama. It's all in Standard.","s":"Emma"}],
+    [
+     {"x":"الْآنِسَةُ إيمّا الْمُحْتَرَمَةُ،","tr":"al-ānisatu Ēmmā l-muḥtarama,","en":"Dear Ms Emma,","fusha":true},
+     {"x":"تَحِيَّةً طَيِّبَةً وَبَعْدُ،","tr":"taḥiyyatan ṭayyibatan wa-baʕd,","en":"Greetings,","fusha":true},
+     {"x":"يَسُرُّنا أَنْ نَعْرِضَ عَلَيْكِ تَمْديدَ عَقْدِكِ مَعَ الْعِيادَةِ لِمُدَّةِ سَنَةٍ، مِنَ الْأَوَّلِ مِنْ تَمّوزَ حَتّى الثَّلاثينَ مِنْ حَزيرانَ مِنَ الْعامِ الْقادِمِ.","tr":"yasurrunā an naʕriḍa ʕalayki tamdīda ʕaqdiki maʕa l-ʕiyādati li-muddati sana, mina l-awwali min tammūza ḥattā th-thalāthīna min ḥazīrāna mina l-ʕāmi l-qādim.","en":"We are pleased to offer you an extension of your contract with the clinic for one year, from the first of July until the thirtieth of June next year.","fusha":true},
+     {"x":"وَيَكونُ التَّمْديدُ بِنَفْسِ الشُّروطِ، بِاسْتِثْناءِ الْبَنْدِ التّالي:","tr":"wa-yakūnu t-tamdīdu bi-nafsi sh-shurūṭ, bi-stithnāʔi l-bandi t-tālī:","en":"The extension is on the same conditions, except for the following clause:","fusha":true},
+     {"x":"تَلْتَزِمينَ بِتَدْريبِ زَميلَةٍ جَديدَةٍ مِنْ تَمّوزَ حَتّى أَيْلولَ، بِما في ذٰلِكَ أَيّامُ الْأَرْبِعاءِ عِنْدَ الْحاجَةِ.","tr":"taltazimīna bi-tadrībi zamīlatin jadīdatin min tammūza ḥattā aylūl, bi-mā fī dhālika ayyāmu l-arbiʕāʔi ʕinda l-ḥāja.","en":"You commit to training a new colleague from July to September, including Wednesdays when needed.","fusha":true},
+     {"x":"يُرْجى إِرْسالُ مُوافَقَتِكِ الْخَطِّيَّةِ قَبْلَ الرّابِعَ عَشَرَ مِنْ أَيّارَ، ثُمَّ تَوْقيعُ الْعَقْدِ وَإِرْسالُ نُسْخَةٍ مِنْهُ قَبْلَ الْأَوَّلِ مِنْ حَزيرانَ.","tr":"yurjā irsālu muwāfaqatiki l-khaṭṭiyyati qabla r-rābiʕa ʕashara min ayyār, thumma tawqīʕu l-ʕaqdi wa-irsālu nuskhatin minhu qabla l-awwali min ḥazīrān.","en":"Please send your written approval before the fourteenth of May, then sign the contract and send a copy of it before the first of June.","fusha":true},
+     {"x":"وَفي حالِ عَدَمِ الرَّدِّ يُعْتَبَرُ الْعَرْضُ مُلْغًى.","tr":"wa-fī ḥāli ʕadami r-raddi yuʕtabaru l-ʕarḍu mulghan.","en":"If there is no reply, the offer will be considered cancelled.","fusha":true},
+     {"x":"وَتَفَضَّلي بِقَبولِ فائِقِ الِاحْتِرامِ،","tr":"wa-tafaḍḍalī bi-qabūli fāʔiqi l-iḥtirām,","en":"Yours faithfully,","fusha":true},
+     {"x":"الْمُخْلِصَةُ، الدُّكْتورَةُ لَمى، مُديرَةُ الْعِيادَةِ","tr":"al-mukhliṣa, ad-duktūratu Lamā, mudīratu l-ʕiyāda","en":"Sincerely, Duktōra Lama, manager of the clinic","fusha":true}
+    ],
+    [
+     {"x":"طَيِّب، بِقولوا إِنّْهُم بِدّْهُم يْمَدِّدوا عَقْدِك سَنة، بِنَفْس الشُّروط.","tr":"ṭayyib, biʔūlu innhum biddhum ymaddidu ʕaʔdik sane, bi-nafs ish-shurūṭ.","en":"OK, they say they want to extend your contract for a year, on the same conditions.","s":"Līna"},
+     {"x":"وْبِدّْهُم مْوافَقْتِك الْخَطِّيّة، يَعْني رِسالة مِنِّك، مِش تَلَفون.","tr":"w-biddhum mwāfaʔtik il-khaṭṭiyye, yaʕni risāle minnik, mish talafōn.","en":"And they want your written approval, that is, a letter from you, not a phone call.","s":"Līna"},
+     {"x":"وْبَعْدين بِتْوَقِّعي الْعَقْد وْبِتِبْعَتي نُسْخة قَبْل أَوَّل حَزيران.","tr":"w-baʕdēn bitwaʔʔiʕi il-ʕaʔd w-bitibʕati nuskha ʔabl awwal ḥazīrān.","en":"And then you sign the contract and send a copy before the first of June.","s":"Līna"},
+     {"x":"وْشو يَعْني «الْمُخْلِصة» تَحْت؟","tr":"w-shū yaʕni «il-mukhliṣa» taḥt?","en":"And what does «al-mukhliṣa» at the bottom mean?","s":"Emma"},
+     {"x":"يَعْني اللّي كَتَبَت الرِّسالة. هيك بِتِخْلَص الرَّسايِل بِالْفُصْحى.","tr":"yaʕni illi katabat ir-risāle. hēk bitikhlaṣ ir-rasāyil bil-fuṣḥa.","en":"It means the woman who wrote the letter. That's how letters end in Standard.","s":"Līna"},
+     {"x":"غير بَنْد واحَد. شو يَعْني هادا الْبَنْد؟","tr":"ghēr band wāḥad. shū yaʕni hāda il-band?","en":"Except one clause. What does this clause mean?","s":"Emma"},
+     {"x":"يَعْني إِنْتي الْمَسْؤولة عَن تَدْريب زَميلة جْديدة، مِن تَمّوز لَأيلول.","tr":"yaʕni inti il-masʔūle ʕan tadrīb zamīle jdīde, min tammūz la-ʔēlūl.","en":"It means you're responsible for training a new colleague, from July to September.","s":"Līna"},
+     {"x":"وْحَتّى يوم الْأَرْبِعا، إِذا احْتاجوكي.","tr":"w-ḥatta yōm il-ʔarbiʕa, iza iḥtājūki.","en":"Even on Wednesdays, if they need you.","s":"Līna"},
+     {"x":"الْأَرْبِعا؟ بَسّ الْأَرْبِعا يوم الِاسْتودْيو!","tr":"il-ʔarbiʕa? bass il-ʔarbiʕa yōm il-istūdyo!","en":"Wednesday? But Wednesday is studio day!","s":"Emma"},
+     {"x":"اسْأَليها. يِمْكِن تِقْبَل يوم تاني.","tr":"isʔalīha. yimkin tiʔbal yōm tāni.","en":"Ask her. Maybe she'll accept another day.","s":"Līna"},
+     {"x":"بَسّ إِذا ما رَدّيتي قَبْل أَرْبَعْتَعْش أَيّار، بِلْغوا الْعَرْض.","tr":"bass iza mā raddēti ʔabl arbaʕtaʕsh ayyār, bilghu il-ʕarḍ.","en":"But if you don't reply before the fourteenth of May, they cancel the offer.","s":"Līna"},
+     {"x":"بِلْغوه؟! هيك؟","tr":"bilghūh?! hēk?","en":"They cancel it?! Just like that?","s":"Emma"},
+     {"x":"هيك الْفُصْحى، حَبيبْتي. بَسّ الدُّكْتورة لَمى بِتْحِبِّك، ما رَح تِلْغي إِشي.","tr":"hēk il-fuṣḥa, ḥabībti. bass id-duktōra Lama bitḥibbik, mā raḥ tilghi ishi.","en":"That's Standard Arabic for you, my dear. But Duktōra Lama likes you, she won't cancel anything.","s":"Līna"},
+     {"x":"شوفي حالْنا: إِنْتي عِنْدِك رِسالة بِالْفُصْحى، وْأَنا عِنْدي عَرْض مِن دُبَي، وْوَلا وَحْدة فينا عارْفة شو بِدّْها.","tr":"shūfi ḥālna: inti ʕindik risāle bil-fuṣḥa, w-ʔana ʕindi ʕarḍ min Dubay, w-wala waḥde fīna ʕārfe shū biddha.","en":"Look at us: you have a letter in Standard, I have an offer from Dubai, and neither of us knows what she wants.","s":"Līna"}
+    ]
+   ],
+   "gloss": [{"x":"الْمَسْؤولة عَن","tr":"il-masʔūle ʕan","en":"the one responsible for (a woman)"},{"x":"احْتاجوكي","tr":"iḥtājūki","en":"they needed you (a woman)"},{"x":"هيك؟","tr":"hēk?","en":"just like that?"},{"x":"وَلا وَحْدة فينا","tr":"wala waḥde fīna","en":"neither of us (women)"}],
+   "questions": [
+    {"q":"قَدّيش التَّمْديد؟","qTr":"ʔaddēsh it-tamdīd?","en":"How long is the extension?","options":["سِتّ أَشْهُر","سَنة","سَنْتين"],"optionsTr":["sitt ashhur","sane","santēn"],"optionsEn":["six months","a year","two years"],"answer":1},
+    {"q":"شو الْإِشي الْجْديد بِالْعَقْد؟","qTr":"shū il-ʔishi il-jdīd bil-ʕaʔd?","en":"What is new in the contract?","options":["راتِب أَعْلى","شُغْل يوم الْجُمْعة، لَمّا الْعِيادة مْسَكّْرة","تَدْريب زَميلة جْديدة"],"optionsTr":["rātib aʕla","shughl yōm il-jumʕa, lamma il-ʕiyāde msakkra","tadrīb zamīle jdīde"],"optionsEn":["a higher salary","work on Fridays, when the clinic is closed","training a new colleague"],"answer":2},
+    {"q":"ليش الْأَرْبِعا مُشْكِلة لَإيمّا؟","qTr":"lēsh il-ʔarbiʕa mushkile la-ʔĒmma?","en":"Why is Wednesday a problem for Emma?","options":["لَإِنُّه يوم الِاسْتودْيو","لَإِنّ الْعِيادة مْسَكّْرة","لَإِنّْها بِتْروح عَالْمُسْتَشْفى"],"optionsTr":["laʔinno yōm il-istūdyo","laʔinn il-ʕiyāde msakkra","laʔinnha bitrūḥ ʕal-mustashfa"],"optionsEn":["because it's studio day","because the clinic is closed","because she goes to the hospital"],"answer":0},
+    {"q":"لَإيمْتى لازِم تِبْعَت مْوافَقة خَطِّيّة؟","qTr":"la-ʔēmta lāzim tibʕat mwāfaʔa khaṭṭiyye?","en":"By when must she send written approval?","options":["قَبْل أَوَّل يوم بِحَزيران","قَبْل أَرْبَعْتَعْش أَيّار","قَبْل أَوَّل تَمّوز"],"optionsTr":["ʔabl awwal yōm bi-ḥazīrān","ʔabl arbaʕtaʕsh ayyār","ʔabl awwal tammūz"],"optionsEn":["before the first day of June","before the fourteenth of May","before the first of July"],"answer":1},
+    {"q":"شو بِصير إِذا ما رَدَّت؟","qTr":"shū biṣīr iza mā raddat?","en":"What happens if she doesn't reply?","options":["بِلْغوا الْعَرْض","بِمَدِّدوا الْعَقْد لَحالُه","بِبْعَتولْها رِسالة تانْية"],"optionsTr":["bilghu il-ʕarḍ","bimaddidu il-ʕaʔd la-ḥālo","bibʕatūlha risāle tānye"],"optionsEn":["they cancel the offer","they extend the contract anyway","they send her another letter"],"answer":0},
+    {"q":"شو بِتِقْصِد لينا بِآخِر كَلامْها؟","qTr":"shū bitiʔṣid Līna bi-ʔākhir kalāmha?","en":"What does Līna mean at the end?","options":["إِنّْها ما بِتِفْهَم رَسايِل الْفُصْحى أَبَدا","إِنّْها رَح تْروح عَلى دُبَي أَكيد","إِنّ الِاتْنين عِنْدْهُم قَرار صَعْب"],"optionsTr":["innha mā bitifham rasāyil il-fuṣḥa abadan","innha raḥ trūḥ ʕala Dubay akīd","inn il-itnēn ʕindhum qarār ṣaʕb"],"optionsEn":["that she doesn't understand Standard letters at all","that she will certainly go to Dubai","that both of them face a hard decision"],"answer":2}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-16-h1",
+   "title": "The seven o'clock news",
+   "band": "B1",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "The news in Standard on Ṭāriq's station, then Manār and Ṭāriq in the studio",
+   "paras": [
+    [
+     {"x":"أَطْلَقَتْ إِدارَةُ السَّيْرِ الْيَوْمَ حَمْلَةً جَديدَةً لِلسَّلامَةِ عَلى الطُّرُقِ بِعُنْوانِ «الطَّريقُ لِلْجَميعِ».","tr":"aṭlaqat idāratu s-sayri l-yawma ḥamlatan jadīdatan li-s-salāmati ʕala ṭ-ṭuruqi bi-ʕunwāni «aṭ-ṭarīqu li-l-jamīʕ».","en":"The traffic department today launched a new road safety campaign called «The road is for everyone».","s":"Newsreader","fusha":true},
+     {"x":"وَتَتَوَجَّهُ الْحَمْلَةُ إِلى السّائِقينَ مِنْ كِبارِ السِّنِّ وَعائِلاتِهِمْ.","tr":"wa-tatawajjahu l-ḥamlatu ilā s-sāʔiqīna min kibāri s-sinni wa-ʕāʔilātihim.","en":"The campaign is aimed at older drivers and their families.","s":"Newsreader","fusha":true},
+     {"x":"وَقالَتِ الْإِدارَةُ إِنَّ الْعُمْرَ وَحْدَهُ لَيْسَ سَبَبًا لِلتَّوَقُّفِ عَنِ الْقِيادَةِ.","tr":"wa-qālati l-idāratu inna l-ʕumra waḥdahu laysa sababan li-t-tawaqqufi ʕani l-qiyāda.","en":"The department said that age alone is not a reason to stop driving.","s":"Newsreader","fusha":true},
+     {"x":"وَنَصَحَتِ الْعائِلاتِ بِالْحَديثِ بِهُدوءٍ وَاحْتِرامٍ، وَبِفَحْصِ النَّظَرِ وَالذّاكِرَةِ كُلَّ عامٍ.","tr":"wa-naṣaḥati l-ʕāʔilāti bi-l-ḥadīthi bi-hudūʔin wa-ḥtirām, wa-bi-faḥṣi n-naẓari wa-dh-dhākirati kulla ʕām.","en":"It advised families to talk calmly and with respect, and to have eyesight and memory checked every year.","s":"Newsreader","fusha":true},
+     {"x":"وَقالَ رَجُلٌ في الثّامِنَةِ وَالسَّبْعينَ إِنَّهُ لَمْ يَعُدْ يَقودُ مُنْذُ عامَيْنِ، وَإِنَّ أَوْلادَهُ يوصِلونَهُ إِلى كُلِّ مَكانٍ.","tr":"wa-qāla rajulun fi th-thāminati wa-s-sabʕīna innahu lam yaʕud yaqūdu mundhu ʕāmayn, wa-inna awlādahu yūṣilūnahu ilā kulli makān.","en":"A man of seventy eight said that he has not driven for two years, and that his children take him everywhere.","s":"Newsreader","fusha":true},
+     {"x":"وَأَضافَ: «صِرْنا نَتَحَدَّثُ أَكْثَرَ في السَّيّارَةِ».","tr":"wa-aḍāf: «ṣirnā nataḥaddathu akthara fi s-sayyāra».","en":"He added: «We talk more in the car now».","s":"Newsreader","fusha":true}
+    ],
+    [
+     {"x":"طارِق، إِنْتَ ساكِت. شو رَأْيَك بِالْخَبَر؟","tr":"Ṭāriʔ, inta sākit. shū raʔyak bil-khabar?","en":"Ṭāriq, you're quiet. What do you think of the news item?","s":"Manār"},
+     {"x":"هالْخَبَر كان قَريب مِنّا كْتير هالْأُسْبوع.","tr":"hal-khabar kān ʔarīb minna ktīr hal-usbūʕ.","en":"That item was very close to us this week.","s":"Ṭāriq"},
+     {"x":"بَعْرِف. وْما رَح نِحْكي عَن حَدا.","tr":"baʕrif. w-mā raḥ niḥki ʕan ḥada.","en":"I know. And we won't talk about anyone.","s":"Manār"},
+     {"x":"أَصْعَب إِشي إِنَّك تْقول «خَلَص» لَواحَد بِتْحِبُّه.","tr":"aṣʕab ishi innak tʔūl «khalaṣ» la-wāḥad bitḥibbo.","en":"The hardest thing is saying «that's it» to someone you love.","s":"Ṭāriq"},
+     {"x":"صَحّ. بَسّ الْقُصّة مِش قُصِّة عُمْر، الْقُصّة قُصِّة طَريق وْناس.","tr":"ṣaḥḥ. bass il-ʔuṣṣa mish ʔuṣṣit ʕumr, il-ʔuṣṣa ʔuṣṣit ṭarīʔ w-nās.","en":"True. But it isn't a question of age, it's a question of the road and the people on it.","s":"Manār"},
+     {"x":"وْأَحْسَن إِشي إِذا الْقَرار طِلِع مِنُّه هُوِّ، مِش مِنّا.","tr":"w-ʔaḥsan ishi iza il-qarār ṭiliʕ minno huwwe, mish minna.","en":"And the best thing is if the decision comes from him, not from us.","s":"Ṭāriq"},
+     {"x":"وِالْإِدارة نَصْحَت إِنّ الْعيلة تِحْكي بِهُدوء وِاحْتِرام.","tr":"w-il-ʔidāra naṣḥat inn il-ʕēle tiḥki bi-hudūʔ w-iḥtirām.","en":"And the department advised that the family should talk calmly and with respect.","s":"Manār"},
+     {"x":"مَعْها حَقّ. الْحَكي بِهُدوء أَصْعَب مِن الْقَرار نَفْسُه.","tr":"maʕha ḥaʔʔ. il-ḥaki bi-hudūʔ aṣʕab min il-qarār nafso.","en":"It's right. Talking calmly is harder than the decision itself.","s":"Ṭāriq"},
+     {"x":"وْبَعْدين لازِم حَدا ياخْدُه عَالسّوق، عَالدُّكْتور، عَلى كُلّ مَحَلّ. الْعيلة كُلّْها لازِم تْساعِد.","tr":"w-baʕdēn lāzim ḥada yākhdo ʕas-sūʔ, ʕad-duktōr, ʕala kull maḥall. il-ʕēle kullha lāzim tsāʕid.","en":"And then someone has to take him to the market, to the doctor, everywhere. The whole family has to help.","s":"Manār"},
+     {"x":"وِالزَّلَمة اللّي بِالْخَبَر قال إِنّْهُم صاروا يِحْكوا أَكْتَر بِالسَّيّارة.","tr":"w-iz-zalame illi bil-khabar ʔāl innhum ṣāru yiḥku aktar bis-sayyāra.","en":"And the man in the news said they talk more in the car now.","s":"Manār"},
+     {"x":"وَاللّه حِلْوة هاي. السَّيّارة بِتْوَقِّف، بَسّ الْقُصَص ما بِتْوَقِّف.","tr":"walla ḥilwe hāy. is-sayyāra bitwaʔʔif, bass il-ʔuṣaṣ mā bitwaʔʔif.","en":"That's a nice one. The car stops, but the stories don't stop.","s":"Ṭāriq"}
+    ]
+   ],
+   "gloss": [{"x":"حَمْلة","tr":"ḥamle","en":"campaign"},{"x":"إِدارِة السَّيْر","tr":"idārit is-sēr","en":"the traffic department"},{"x":"قَريب مِنّا","tr":"ʔarīb minna","en":"close to us"},{"x":"قُصِّة عُمْر","tr":"ʔuṣṣit ʕumr","en":"a question of age"}],
+   "questions": [
+    {"q":"شو اسْم الْحَمْلة؟","qTr":"shū ism il-ḥamle?","en":"What is the campaign called?","options":["«سوق بِهُدوء، وِارْجَع عَالْبيت»","«الطَّريق لَلْكُلّ»","«الْعيلة أَوَّل»"],"optionsTr":["«sūʔ bi-hudūʔ, w-irjaʕ ʕal-bēt»","«iṭ-ṭarīʔ lal-kull»","«il-ʕēle awwal»"],"optionsEn":["«Drive calmly, and come back home»","«The road is for everyone»","«Family first»"],"answer":1},
+    {"q":"لَمين الْحَمْلة؟","qTr":"la-mīn il-ḥamle?","en":"Who is the campaign for?","options":["لَلشَّباب اللّي بِسوقوا بِسُرْعة بِاللّيل جُوّة الْمَدينة","لَلْكْبار بِالسِّنّ اللّي بِسوقوا، وْلَعيلاتْهُم","لَشوفيرِيِّة الْباصات"],"optionsTr":["lash-shabāb illi bisūʔu bi-surʕa bil-lēl juwwa il-madīne","lal-kbār bis-sinn illi bisūʔu, w-la-ʕēlāthum","la-shōfēriyyit il-bāṣāt"],"optionsEn":["for young people who drive too fast in the city at night","for older people who drive, and their families","for bus drivers"],"answer":1},
+    {"q":"شو قالَت الْإِدارة عَن الْعُمْر؟","qTr":"shū ʔālat il-ʔidāra ʕan il-ʕumr?","en":"What did the department say about age?","options":["بَعْد السَّبْعين كُلّ واحَد لازِم يْبَطِّل يْسوق، خَلَص","الْعُمْر أَهَمّ إِشي","الْعُمْر لَحالُه مِش سَبَب عَشان الْواحَد يْبَطِّل يْسوق"],"optionsTr":["baʕd is-sabʕīn kull wāḥad lāzim ybaṭṭil ysūʔ, khalaṣ","il-ʕumr ahamm ishi","il-ʕumr la-ḥālo mish sabab ʕashān il-wāḥad ybaṭṭil ysūʔ"],"optionsEn":["after seventy everyone has to stop driving, full stop","age is the most important thing","age alone is not a reason to stop driving"],"answer":2},
+    {"q":"شو نَصْحَت الْعيلات؟","qTr":"shū naṣḥat il-ʕēlāt?","en":"What did it advise families to do?","options":["يِحْكوا بِهُدوء، وْيِفْحَصوا الذّاكِرة كُلّ سَنة","ياخْدوا الْمَفاتيح عَلى طول، بَلا حَكي كْتير","يْبيعوا السَّيّارة وْيِرْكَبوا الْباص مَعُه"],"optionsTr":["yiḥku bi-hudūʔ, w-yifḥaṣu iz-zākira kull sane","yākhdu il-mafātīḥ ʕala ṭūl, bala ḥaki ktīr","ybīʕu is-sayyāra w-yirkabu il-bāṣ maʕo"],"optionsEn":["talk calmly, and check memory every year","take the keys straight away, without much talk","sell the car and ride the bus with him"],"answer":0},
+    {"q":"قَدّيش عُمْر الزَّلَمة اللّي بِالْخَبَر؟","qTr":"ʔaddēsh ʕumr iz-zalame illi bil-khabar?","en":"How old is the man in the news?","options":["سَبْعة وْتَمانين","تَمانْية وْسَبْعين","سَبْعة وْسَبْعين"],"optionsTr":["sabʕa w-tamānīn","tamānye w-sabʕīn","sabʕa w-sabʕīn"],"optionsEn":["eighty seven","seventy eight","seventy seven"],"answer":1},
+    {"q":"الْمُذيع قال «لَمْ يَعُدْ يَقودُ». كيف بِنْقول هادا بِالْعامِّيّة؟","qTr":"il-muzīʕ ʔāl «lam yaʕud yaqūdu». kīf binʔūl hāda bil-ʕāmmiyye?","en":"The newsreader said «lam yaʕud yaqūd». How do we say that in Ammani?","options":["ما ساق وَلا مَرّة","رَح يِرْجَع يْسوق بَعْد سَنة","بَطَّل يْسوق"],"optionsTr":["mā sāʔ wala marra","raḥ yirjaʕ ysūʔ baʕd sane","baṭṭal ysūʔ"],"optionsEn":["he never drove once","he will drive again in a year","he doesn't drive any more"],"answer":2},
+    {"q":"شو بِقْصِد طارِق لَمّا قال إِنّ الْخَبَر كان قَريب مِنْهُم؟","qTr":"shū biʔṣid Ṭāriʔ lamma ʔāl inn il-khabar kān ʔarīb minhum?","en":"What does Ṭāriq mean when he says the news item was close to them?","options":["إِنّ الْحَمْلة بَلَّشَت جَنْب الْمَحَطّة","إِنّ نَفْس الْإِشي صار بِعيلْتُه","إِنُّه شاف الزَّلَمة بِالشّارِع"],"optionsTr":["inn il-ḥamle ballashat janb il-maḥaṭṭa","inn nafs il-ʔishi ṣār bi-ʕēlto","inno shāf iz-zalame bish-shāriʕ"],"optionsEn":["that the campaign started near the station","that the same thing happened in his family","that he saw the man in the street"],"answer":1},
+    {"q":"شو أَحْسَن إِشي، حَسَب طارِق؟","qTr":"shū aḥsan ishi, ḥasab Ṭāriʔ?","en":"What is the best thing, according to Ṭāriq?","options":["إِنّ الشَّخْص نَفْسُه ياخُد الْقَرار","إِنّ الدُّكْتور ياخُد الْقَرار","إِنّ الْعيلة تِسْتَنّى وْما تِحْكي مَعُه إِشي"],"optionsTr":["inn ish-shakhṣ nafso yākhud il-qarār","inn id-duktōr yākhud il-qarār","inn il-ʕēle tistanna w-mā tiḥki maʕo ishi"],"optionsEn":["that the person himself makes the decision","that the doctor makes the decision","that the family waits and says nothing to him"],"answer":0}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-16-d",
+   "title": "Standard Arabic around you",
+   "lines": [
+    {"x":"قِسِم الطَّوارِئ وَرا الْمُسْتَشْفى.","tr":"ʔisim iṭ-ṭawāriʔ wara il-mustashfa.","en":"The emergency department is behind the hospital."},
+    {"x":"مَمْنوع التَّدْخين بِكُلّ الْمَمَرّات.","tr":"mamnūʕ it-tadkhīn bi-kull il-mamarrāt.","en":"No smoking in any of the corridors."},
+    {"x":"ضاع عَليه الطَّريق وْهُوِّ راجِع مِن السَّلْط.","tr":"ḍāʕ ʕalē iṭ-ṭarīʔ w-huwwe rājiʕ min is-Salṭ.","en":"He lost his way on his way back from as-Salt."},
+    {"x":"الدُّكْتور طَلَب فُحوصات وْتَحاليل بِالْمُخْتَبَر.","tr":"id-duktōr ṭalab fuḥūṣāt w-taḥālīl bil-mukhtabar.","en":"The doctor asked for checks and tests at the lab."},
+    {"x":"عِنْدُه مَوْعِد مُتابَعة بِسِتّة تَمّوز.","tr":"ʕindo mawʕid mutābaʕa bi-sitte tammūz.","en":"He has a follow up appointment on the sixth of July."},
+    {"x":"عَقْلُه صاحي، بَسّ صارْلُه فَتْرة بِنْسى.","tr":"ʕaʔlo ṣāḥi, bass ṣārlo fatra binsa.","en":"His mind is clear, but he's been forgetting things for a while."},
+    {"x":"عَبّيت الِاسْتِمارة مِن الْهَوِيّة.","tr":"ʕabbēt il-istimāra min il-hawiyye.","en":"I filled in the form from the ID card."},
+    {"x":"وَقّْعي هون، لَو سَمَحْتي.","tr":"waʔʔʕi hōn, law samaḥti.","en":"Sign here, please. (to a woman)"},
+    {"x":"بِدّْهُم مْوافَقة خَطِّيّة قَبْل آخِر الشَّهْر.","tr":"biddhum mwāfaʔa khaṭṭiyye ʔabl ākhir ish-shahr.","en":"They want written approval before the end of the month."},
+    {"x":"مَدَّدوا الْعَقْد سَنة بِنَفْس الشُّروط.","tr":"maddadu il-ʕaʔd sane bi-nafs ish-shurūṭ.","en":"They extended the contract for a year on the same conditions."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-16-tr",
+   "title": "A hard month",
+   "intro": "A young man writes to a friend about his month.",
+   "lines": [
+    {"en":"My grandfather lost his way when he was going to as-Salt, and we went to bring him home.","x":"سيدي ضاع عَليه الطَّريق وْهُوِّ رايِح عَالسَّلْط، وْرُحْنا نْجيبُه عَالْبيت.","tr":"sīdi ḍāʕ ʕalē iṭ-ṭarīʔ w-huwwe rāyiḥ ʕas-Salṭ, w-ruḥna njību ʕal-bēt.","alts":["سيدي تاه وْهُوِّ رايِح عَالسَّلْط، وْرُحْنا نْجيبُه عَالْبيت.","جِدّي ضاع عَليه الطَّريق وْهُوِّ رايِح عَالسَّلْط، وْرُحْنا نْجيبُه عَالْبيت."],"altsTr":["sīdi tāh w-huwwe rāyiḥ ʕas-Salṭ, w-ruḥna njību ʕal-bēt.","jiddi ḍāʕ ʕalē iṭ-ṭarīʔ w-huwwe rāyiḥ ʕas-Salṭ, w-ruḥna njību ʕal-bēt."]},
+    {"en":"He was calm, but a little embarrassed.","x":"كان هادي، بَسّ خَجْلان شْوَيّ.","tr":"kān hādi, bass khajlān shwayy.","alts":["هُوِّ كان هادي، بَسّ خَجْلان شْوَيّ.","كان هادي، بَسّ كان خَجْلان شْوَيّ."],"altsTr":["huwwe kān hādi, bass khajlān shwayy.","kān hādi, bass kān khajlān shwayy."]},
+    {"en":"The doctor sent him for tests and gave us a follow up appointment.","x":"الدُّكْتور بَعَتُه يِعْمَل فُحوصات، وْأَعْطانا مَوْعِد مُتابَعة.","tr":"id-duktōr baʕato yiʕmal fuḥūṣāt, w-ʔaʕṭāna mawʕid mutābaʕa.","alts":["الدُّكْتور بَعَتُه عَالْفُحوصات، وْأَعْطانا مَوْعِد مُتابَعة.","الدُّكْتور بَعَتُه يِعْمَل تَحاليل، وْأَعْطانا مَوْعِد مُتابَعة."],"altsTr":["id-duktōr baʕato ʕal-fuḥūṣāt, w-ʔaʕṭāna mawʕid mutābaʕa.","id-duktōr baʕato yiʕmal taḥālīl, w-ʔaʕṭāna mawʕid mutābaʕa."]},
+    {"en":"Now my father takes him everywhere.","x":"هَسّا أَبوي بْياخْدُه عَلى كُلّ مَحَلّ.","tr":"hassa abūy byākhdo ʕala kull maḥall.","alts":["هَسّا أَبوي بْياخْدُه كُلّ مَحَلّ.","هَسّا أَبوي بْياخْدُه عَلى كُلّ مَكان."],"altsTr":["hassa abūy byākhdo kull maḥall.","hassa abūy byākhdo ʕala kull makān."]},
+    {"en":"And I got a letter from the company.","x":"وْأَنا إِجَتْني رِسالة مِن الشِّرْكة.","tr":"w-ʔana ijatni risāle min ish-shirke.","alts":["وْأَنا وِصْلَتْني رِسالة مِن الشِّرْكة.","وْإِجَتْني رِسالة مِن الشِّرْكة."],"altsTr":["w-ʔana wiṣlatni risāle min ish-shirke.","w-ʔijatni risāle min ish-shirke."]},
+    {"en":"It says that I have to sign the contract and send a copy before the first of June.","x":"بِتْقول إِنّي لازِم أَوَقِّع الْعَقْد وْأَبْعَت نُسْخة قَبْل أَوَّل حَزيران.","tr":"bitʔūl inni lāzim awaʔʔiʕ il-ʕaʔd w-ʔabʕat nuskha ʔabl awwal ḥazīrān.","alts":["الرِّسالة بِتْقول إِنّي لازِم أَوَقِّع الْعَقْد وْأَبْعَت نُسْخة قَبْل أَوَّل حَزيران.","بِتْقول إِنّي لازِم أَوَقِّع الْعَقْد وْأَبْعَت نُسْخة قَبْل أَوَّل شَهْر سِتّة."],"altsTr":["ir-risāle bitʔūl inni lāzim awaʔʔiʕ il-ʕaʔd w-ʔabʕat nuskha ʔabl awwal ḥazīrān.","bitʔūl inni lāzim awaʔʔiʕ il-ʕaʔd w-ʔabʕat nuskha ʔabl awwal shahr sitte."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-16-b",
+   "title": "A message to Salwa",
+   "sents": [
+    {"x":"يا سَلْوى، الْيوم رُحْت عَالْعِيادة اللّي حَكيتِلِّك عَنْها.","tr":"yā Salwa, il-yōm ruḥt ʕal-ʕiyāde illi ḥakētillik ʕanha.","en":"Salwa, today I went to the clinic I told you about."},
+    {"x":"عَالْباب في يافْطة مَكْتوب عَليها إِنُّه مَمْنوع الدُّخول بَلا مَوْعِد.","tr":"ʕal-bāb fī yāfṭa maktūb ʕalēha inno mamnūʕ id-dukhūl bala mawʕid.","en":"On the door there's a sign that says no entry without an appointment."},
+    {"x":"يَعْني لازِم تِتِّصْلي أَوَّل، وْبَعْدين تيجي.","tr":"yaʕni lāzim tittiṣli awwal, w-baʕdēn tīji.","en":"It means you have to phone first, and then come. (to a woman)"},
+    {"x":"أَنا ما كُنْت عارْفة، وِاسْتَنّيت بَرّا نُصّ ساعة.","tr":"ana mā kunt ʕārfe, w-istannēt barra nuṣṣ sāʕa.","en":"I didn't know, and I waited outside for half an hour."},
+    {"x":"وْكَمان إِجَتْني رِسالة مِن الشِّرْكة.","tr":"w-kamān ijatni risāle min ish-shirke.","en":"And I also got a letter from the company."},
+    {"x":"بِقولوا إِنّْهُم رَح يْمَدِّدوا عَقْدي سَنة، بِنَفْس الشُّروط.","tr":"biʔūlu innhum raḥ ymaddidu ʕaʔdi sane, bi-nafs ish-shurūṭ.","en":"They say they're going to extend my contract for a year, on the same conditions."},
+    {"x":"بَسّ بِدّْهُم مْوافَقة خَطِّيّة قَبْل آخِر الشَّهْر.","tr":"bass biddhum mwāfaʔa khaṭṭiyye ʔabl ākhir ish-shahr.","en":"But they want written approval before the end of the month."},
+    {"x":"شو رَأْيِك؟ أَوَقِّع؟","tr":"shū raʔyik? awaʔʔiʕ?","en":"What do you think? Should I sign? (to a woman)"},
+    {"x":"رَح أَكْتُبْلْهُم بُكْرة، وْبَحْكيلِك شو صار.","tr":"raḥ aktublhum bukra, w-baḥkīlik shū ṣār.","en":"I'll write to them tomorrow, and tell you what happened."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-16-sc",
+   "title": "At reception",
+   "speaker": "Hospital receptionist",
+   "brief": "You are Emma, at the hospital reception on Monday morning with Umm Ṭāriq and Abu Ṭāriq. The receptionist, a busy, kind woman of about thirty five, talks to you as inti. Answer as Emma, a woman; when she asks, say a sign in Ammani for Umm Ṭāriq.",
+   "turns": [
+    {
+     "npc": "صَباح الْخير. تْفَضَّلي، كيف بَقْدَر أَساعْدِك؟",
+     "npcEn": "Good morning. Go ahead, how can I help you?",
+     "tr": "ṣabāḥ il-khēr. tfaḍḍali, kīf baʔdar asāʕdik?",
+     "intent": "Say good morning, and that Abu Ṭāriq has tests with Duktōr Hishām at nine.",
+     "accept": ["صَباح النّور. عِنْدُه فُحوصات مَع الدُّكْتور هِشام السّاعة تِسْعة.","صَباح النّور. أَبو طارِق عِنْدُه فُحوصات السّاعة تِسْعة، مَع الدُّكْتور هِشام.","صَباح النّور. جينا عَشان الْفُحوصات، السّاعة تِسْعة مَع الدُّكْتور هِشام."],
+     "acceptTr": ["ṣabāḥ in-nūr. ʕindo fuḥūṣāt maʕ id-duktōr Hishām is-sāʕa tisʕa.","ṣabāḥ in-nūr. Abu Ṭāriʔ ʕindo fuḥūṣāt is-sāʕa tisʕa, maʕ id-duktōr Hishām.","ṣabāḥ in-nūr. jīna ʕashān il-fuḥūṣāt, is-sāʕa tisʕa maʕ id-duktōr Hishām."],
+     "require": [{"label":"tests: fuḥūṣāt","type":"contains","any":["فُحوصات","الْفُحوصات","تَحاليل"]},{"label":"nine: tisʕa","type":"contains","any":["تِسْعة"]}],
+     "free": true
+    },
+    {"npc":"شو اسْم الْمَريض؟ وْمين الْمْرافِق؟","npcEn":"What's the patient's name? And who is the companion?","tr":"shū ism il-marīḍ? w-mīn il-mrāfiʔ?","intent":"Give his name, Nabīl, and say his wife is with him, and you too.","accept":["اسْمُه نَبيل. مَرْتُه مَعُه، وْأَنا كَمان.","نَبيل. وِالْمْرافْقة مَرْتُه، وْأَنا مَعْهُم.","اسْمُه نَبيل، وْأَنا وْمَرْتُه الْمْرافْقين."],"acceptTr":["ismo Nabīl. marto maʕo, w-ʔana kamān.","Nabīl. w-il-mrāfʔa marto, w-ʔana maʕhum.","ismo Nabīl, w-ʔana w-marto il-mrāfʔīn."],"require":[{"label":"his name: Nabīl","type":"contains","any":["نَبيل"]},{"label":"his wife: marto","type":"contains","any":["مَرْتُه"]}],"free":true},
+    {
+     "npc": "طَيِّب. عَبّي هالِاسْتِمارة: تاريخ الْميلاد، وِالرَّقَم الْوَطَني، وْرَقَم لَلطَّوارِئ.",
+     "npcEn": "OK. Fill in this form: date of birth, national number, and a number for emergencies.",
+     "tr": "ṭayyib. ʕabbi hal-istimāra: tārīkh il-mīlād, w-ir-raʔam il-waṭani, w-raʔam laṭ-ṭawāriʔ.",
+     "intent": "Say you'll fill it in from his ID card, and that the emergency number is his son Ṭāriq's.",
+     "accept": ["ماشي، بَعَبّيها مِن الْهَوِيّة. وْرَقَم الطَّوارِئ رَقَم طارِق، ابْنُه.","تَمام. كُلّ إِشي عَالْهَوِيّة، وْرَقَم الطَّوارِئ رَقَم ابْنُه طارِق.","ماشي، مِن الْهَوِيّة. وْرَقَم الطَّوارِئ لَطارِق، ابْنُه."],
+     "acceptTr": ["māshi, baʕabbīha min il-hawiyye. w-raʔam iṭ-ṭawāriʔ raʔam Ṭāriʔ, ibno.","tamām. kull ishi ʕal-hawiyye, w-raʔam iṭ-ṭawāriʔ raʔam ibno Ṭāriʔ.","māshi, min il-hawiyye. w-raʔam iṭ-ṭawāriʔ la-Ṭāriʔ, ibno."],
+     "require": [{"label":"the ID card: hawiyye","type":"contains","any":["الْهَوِيّة","هَوِيّة","هَوِيِّتُه"]},{"label":"his son: ibno, Ṭāriq","type":"contains","any":["ابْنُه","طارِق","لَطارِق"]}],
+     "free": true
+    },
+    {"npc":"شُكْرا. الْفُحوصات بِالْمُخْتَبَر.","npcEn":"Thanks. The tests are at the lab.","tr":"shukran. il-fuḥūṣāt bil-mukhtabar.","intent":"Ask where the lab is, and whether there's a lift.","accept":["وين الْمُخْتَبَر؟ وْفي مَصْعَد؟","لَو سَمَحْتي، وين الْمُخْتَبَر؟ في مَصْعَد؟","الْمُخْتَبَر وين؟ وْفي مَصْعَد هون؟"],"acceptTr":["wēn il-mukhtabar? w-fī maṣʕad?","law samaḥti, wēn il-mukhtabar? fī maṣʕad?","il-mukhtabar wēn? w-fī maṣʕad hōn?"],"require":[{"label":"where: wēn","type":"contains","any":["وين"]},{"label":"a lift: maṣʕad","type":"contains","any":["مَصْعَد","الْمَصْعَد"]}],"free":true},
+    {
+     "npc": "بِالطّابِق التّاني. الْمَصْعَد هون عَالْيَمين، بَسّ شوفي الْيافْطة.",
+     "npcEn": "On the second floor. The lift is here on the right, but look at the sign.",
+     "tr": "biṭ-ṭābiʔ it-tāni. il-maṣʕad hōn ʕal-yamīn, bass shūfi il-yāfṭa.",
+     "intent": "The sign says «al-maṣʕadu li-l-marḍā wa-kibāri s-sinni faqaṭ». Tell Umm Ṭāriq in Ammani what it means.",
+     "accept": ["يا إِمّ طارِق، الْمَصْعَد لَلْمَرْضى وْكْبار السِّنّ بَسّ. يَعْني إِنْتو بِالْمَصْعَد، وْأَنا عَالدَّرَج.","مَكْتوب إِنُّه الْمَصْعَد بَسّ لَلْمَرْضى وْكْبار السِّنّ.","يَعْني الْمَصْعَد لَلْمَرْضى وْكْبار السِّنّ بَسّ."],
+     "acceptTr": ["yā Imm Ṭāriʔ, il-maṣʕad lal-marḍa w-kbār is-sinn bass. yaʕni intu bil-maṣʕad, w-ʔana ʕad-daraj.","maktūb inno il-maṣʕad bass lal-marḍa w-kbār is-sinn.","yaʕni il-maṣʕad lal-marḍa w-kbār is-sinn bass."],
+     "require": [{"label":"only: bass","type":"contains","any":["بَسّ"]},{"label":"patients: il-marḍa","type":"contains","any":["لَلْمَرْضى","الْمَرْضى","مَرْضى"]}],
+     "free": true
+    },
+    {"npc":"تَمام. بِدِّك إِشي تاني؟","npcEn":"Right. Do you need anything else?","tr":"tamām. biddik ishi tāni?","intent":"Ask when the results will be ready.","accept":["آه، إيمْتى النَّتايِج؟","إيمْتى بِتِطْلَع النَّتايِج؟","لَو سَمَحْتي، إيمْتى النَّتايِج بِتْكون جاهْزة؟"],"acceptTr":["ā, ēmta in-natāyij?","ēmta bitiṭlaʕ in-natāyij?","law samaḥti, ēmta in-natāyij bitkūn jāhze?"],"require":[{"label":"the results: in-natāyij","type":"contains","any":["النَّتايِج","نَتايِج","النَّتيجة","نَتيجة"]},{"label":"when: ēmta","type":"contains","any":["إيمْتى"]}],"free":true},
+    {
+     "npc": "النَّتايِج بُكْرة. الدُّكْتور هِشام بِشوفْكُم بُكْرة السّاعة عَشَرة.",
+     "npcEn": "The results are tomorrow. Duktōr Hishām will see you tomorrow at ten.",
+     "tr": "in-natāyij bukra. id-duktōr Hishām bishūfkum bukra is-sāʕa ʕashara.",
+     "intent": "Repeat the time to check it (tomorrow at ten), and ask her to write the appointment down for you.",
+     "accept": ["يَعْني بُكْرة السّاعة عَشَرة؟ مُمْكِن تِكْتُبيلي الْمَوْعِد؟","بُكْرة السّاعة عَشَرة، صَحّ؟ لَو سَمَحْتي اكْتُبيلي الْمَوْعِد.","السّاعة عَشَرة بُكْرة؟ مُمْكِن تِكْتُبيلي ياه عَلى وَرَقة؟"],
+     "acceptTr": ["yaʕni bukra is-sāʕa ʕashara? mumkin tiktubīli il-mawʕid?","bukra is-sāʕa ʕashara, ṣaḥḥ? law samaḥti iktubīli il-mawʕid.","is-sāʕa ʕashara bukra? mumkin tiktubīli yāh ʕala waraʔa?"],
+     "require": [{"label":"ten: ʕashara","type":"contains","any":["عَشَرة","عَشْرة"]},{"label":"write it: tiktubīli, iktubīli","type":"contains","any":["تِكْتُبيلي","اكْتُبيلي","تِكْتُبي","اكْتُبي"]}],
+     "free": true
+    },
+    {"npc":"أَكيد، هاي الْوَرَقة. اللّه يْطَمِّنْكُم عَليه.","npcEn":"Of course, here's the paper. May God give you good news about him.","tr":"akīd, hāy il-waraʔa. alla yṭamminkum ʕalē.","intent":"Thank her and wish her well at her work.","accept":["شُكْرا كْتير. يَعْطيكي الْعافْية.","اللّه يْخَلّيكي، شُكْرا. يَعْطيكي الْعافْية.","يِسْلَموا إيديكي. يَعْطيكي الْعافْية."],"acceptTr":["shukran ktīr. yaʕṭīki il-ʕāfye.","alla ykhallīki, shukran. yaʕṭīki il-ʕāfye.","yislamu īdēki. yaʕṭīki il-ʕāfye."],"require":[{"label":"thanks or yaʕṭīki il-ʕāfye","type":"contains","any":["شُكْرا","يَعْطيكي","الْعافْية","يْخَلّيكي","يِسْلَموا"]}],"free":true}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-16-k",
+   "title": "Standard Arabic and hard decisions",
+   "brief": "Answer Khālid, Hāla, Umm Ṭāriq and Jūd, give Līna a short talk, do the role play with a clerk, then answer Manār. Read Standard for its meaning and say it in Ammani; speak about illness and family with care. Three or four sentences each, more for the talk.",
+   "prompts": [
+    {
+     "x": "إيمّا، شو الْفُصْحى اللّي بِتْشوفيها بِيوم واحَد بِعَمّان؟ اقْري يافْطة وْقوليلي شو يَعْني.",
+     "tr": "Ēmma, shū il-fuṣḥa illi bitshūfīha bi-yōm wāḥad bi-ʕammān? iʔri yāfṭa w-ʔūlīli shū yaʕni.",
+     "en": "Emma, what Standard Arabic do you see in one day in Amman? Read a sign and tell me what it means. (to a woman)",
+     "s": "Khālid",
+     "hints": ["الصُّبْح بَشوف ...","مَكْتوب «...»، يَعْني ...","وْبِالْعِيادة ..."],
+     "hintsTr": ["iṣ-ṣubḥ bashūf ...","maktūb «...», yaʕni ...","w-bil-ʕiyāde ..."],
+     "model": [
+      {
+       "x": "الصُّبْح بَشوف الْفُصْحى بِكُلّ مَحَلّ: عَالْيافْطات، بِالْأَخْبار، عَالِاسْتِمارات. جَنْب الْعِيادة في يافْطة مَكْتوب عَليها «مَمْنوع الْوُقوف». يَعْني ما بِتِقْدَر تْوَقِّف السَّيّارة هون. وْبِالْعِيادة كُلّ الْأَوْراق فُصْحى، بَسّ النّاس بِحْكوا عامِّيّة.",
+       "tr": "iṣ-ṣubḥ bashūf il-fuṣḥa bi-kull maḥall: ʕal-yāfṭāt, bil-ʔakhbār, ʕal-istimārāt. janb il-ʕiyāde fī yāfṭa maktūb ʕalēha «mamnūʕ il-wuʔūf». yaʕni mā bitiʔdar twaʔʔif is-sayyāra hōn. w-bil-ʕiyāde kull il-ʔawrāʔ fuṣḥa, bass in-nās biḥku ʕāmmiyye.",
+       "en": "In the morning I see Standard everywhere: on signs, in the news, on forms. Next to the clinic there's a sign that says «no stopping». It means you can't stop your car here. And at the clinic all the papers are in Standard, but people speak dialect."
+      }
+     ]
+    },
+    {
+     "x": "احْكيلي عَن زِيارة لَلْمُسْتَشْفى وِلّا لَلدُّكْتور. شو صار؟",
+     "tr": "iḥkīli ʕan ziyāra lal-mustashfa willa lad-duktōr. shū ṣār?",
+     "en": "Tell me about a visit to a hospital or a doctor. What happened? (to a woman)",
+     "s": "Hāla",
+     "hints": ["مَرّة رُحْت ...","الدُّكْتور طَلَب ...","وْبِالْآخِر ..."],
+     "hintsTr": ["marra ruḥt ...","id-duktōr ṭalab ...","w-bil-ʔākhir ..."],
+     "model": [
+      {
+       "x": "قَبْل سَنْتين رُحْت مَع أُخْتي عَالْمُسْتَشْفى بِبْريسْتول، لَإِنّْها وِقْعَت عَالدَّرَج. أَنا كُنْت الْمْرافْقة. الدُّكْتور طَلَب صورة لَإيدْها، وِاسْتَنَّيْنا ساعْتين بِالْمَمَرّ. وْبِالْآخِر التَّشْخيص كان مْنيح: ما في كَسِر، بَسّ لازِم تِرْتاح أُسْبوع.",
+       "tr": "ʔabl santēn ruḥt maʕ ukhti ʕal-mustashfa bi-Brīstōl, laʔinnha wiʔʕat ʕad-daraj. ana kunt il-mrāfʔa. id-duktōr ṭalab ṣūra la-ʔīdha, w-istannēna sāʕtēn bil-mamarr. w-bil-ʔākhir it-tashkhīṣ kān mnīḥ: mā fī kasir, bass lāzim tirtāḥ usbūʕ.",
+       "en": "Two years ago I went with my sister to the hospital in Bristol, because she fell on the stairs. I was the companion. The doctor asked for an X-ray of her arm, and we waited two hours in the corridor. In the end the diagnosis was good: nothing broken, she just had to rest for a week."
+      }
+     ]
+    },
+    {
+     "x": "إيمّا، بِعيلْتِك، كيف بِتاخْدوا قَرار كْبير؟ مين بِحْكي، وْمين بِقَرِّر؟",
+     "tr": "Ēmma, bi-ʕēltik, kīf bitākhdu qarār kbīr? mīn biḥki, w-mīn biʔarrir?",
+     "en": "Emma, in your family, how do you make a big decision? Who speaks, and who decides? (to a woman)",
+     "s": "Umm Ṭāriq",
+     "hints": ["بِعيلْتي ...","أَبوي بِحْكي ...، وْإِمّي ...","بِالْآخِر ..."],
+     "hintsTr": ["bi-ʕēlti ...","abūy biḥki ..., w-ʔimmi ...","bil-ʔākhir ..."],
+     "model": [{"x":"بِعيلْتي بِنِحْكي كْتير، بَسّ عَالتَّلَفون، لَإِنُّه كُلّ واحَد بِمَدينة. أَبوي بِحِبّ يِحْكي أَوَّل، وْإِمّي بِتِسْمَع لَلْآخِر. وْبِالْآخِر إِمّي بِتْقول جُمْلة وَحْدة، وْهاي بِتْكون الْقَرار!","tr":"bi-ʕēlti biniḥki ktīr, bass ʕat-talafōn, laʔinno kull wāḥad bi-madīne. abūy biḥibb yiḥki awwal, w-ʔimmi bitismaʕ lal-ʔākhir. w-bil-ʔākhir immi bitʔūl jumle waḥde, w-hāy bitkūn il-qarār!","en":"In my family we talk a lot, but on the phone, because everyone is in a different city. My father likes to talk first, and my mother listens to the end. And in the end my mother says one sentence, and that's the decision!"}]
+    },
+    {
+     "x": "إيمّا، شو الْفَرْق بين الْفُصْحى وِالْعامِّيّة؟ الْمْعَلّْمة بِتْقول الْفُصْحى أَحْلى!",
+     "tr": "Ēmma, shū il-farʔ bēn il-fuṣḥa w-il-ʕāmmiyye? il-mʕallme bitʔūl il-fuṣḥa aḥla!",
+     "en": "Emma, what's the difference between Standard Arabic and dialect? My teacher says Standard is nicer! (to a woman)",
+     "s": "Jūd",
+     "hints": ["الْفُصْحى لَلْ...، وِالْعامِّيّة لَلْ...","يَعْني، ...","أَنا بَحِبّ ..."],
+     "hintsTr": ["il-fuṣḥa lal-..., w-il-ʕāmmiyye lal-...","yaʕni, ...","ana baḥibb ..."],
+     "model": [
+      {
+       "x": "الْفُصْحى لَلْكُتُب وِالْأَخْبار وِالرَّسايِل، وِالْعامِّيّة لَلْبيت وِالشّارِع. بِالْفُصْحى بِتْقولي «لَدَيْنا»، وْبِالْعامِّيّة «عِنْدْنا». الْمْعَلّْمة مَعْها حَقّ، الْفُصْحى حِلْوة. بَسّ أَنا بَحِبّ الْعامِّيّة أَكْتَر، لَإِنّْها لُغِة جِدِّك وْقُصَصُه.",
+       "tr": "il-fuṣḥa lal-kutub w-il-ʔakhbār w-ir-rasāyil, w-il-ʕāmmiyye lal-bēt w-ish-shāriʕ. bil-fuṣḥa bitʔūli «ladaynā», w-bil-ʕāmmiyye «ʕindna». il-mʕallme maʕha ḥaʔʔ, il-fuṣḥa ḥilwe. bass ana baḥibb il-ʕāmmiyye aktar, laʔinnha lughit jiddik w-ʔuṣaṣo.",
+       "en": "Standard is for books, the news and letters, and dialect is for home and the street. In Standard you say «ladaynā», and in dialect «ʕindna». Your teacher is right, Standard is beautiful. But I like dialect more, because it's your grandpa's language, and his stories."
+      }
+     ]
+    },
+    {
+     "x": "إيمّا، إيمْتى لازِم الْواحَد الْكْبير بِالسِّنّ يْبَطِّل يْسوق؟ وْمين لازِم يْقَرِّر؟",
+     "tr": "Ēmma, ēmta lāzim il-wāḥad il-kbīr bis-sinn ybaṭṭil ysūʔ? w-mīn lāzim yʔarrir?",
+     "en": "Monologue: Emma, when should an older person stop driving? And who should decide? Speak with care and give reasons. (to a woman)",
+     "s": "Līna",
+     "hints": ["بِصَراحة، بَفْتْكِر إِنُّه ...","الْعُمْر لَحالُه مِش ...","الْأَحْسَن إِنُّه ...","لَإِنُّه ..."],
+     "hintsTr": ["bi-ṣarāḥa, baftkir inno ...","il-ʕumr la-ḥālo mish ...","il-ʔaḥsan inno ...","laʔinno ..."],
+     "model": [
+      {
+       "x": "بِصَراحة، بَفْتْكِر إِنُّه الْعُمْر لَحالُه مِش سَبَب. في ناس عُمْرْهُم تَمانين وْبِسوقوا أَحْسَن مِن الشَّباب. الْمُهِمّ الْعْيون وِالذّاكِرة، وْهاي لازِم الدُّكْتور يِفْحَصْها كُلّ سَنة. وِالْأَحْسَن إِنُّه الْقَرار يِطْلَع مِنُّه هُوِّ، لَإِنُّه هيك بِحِسّ إِنُّه لِسّا صاحِب حَياتُه. بَسّ إِذا في خَطَر عَالنّاس، لازِم الْعيلة تِحْكي مَعُه، بِهُدوء وِاحْتِرام. وْبَعْدين لازِم نِسْأَل حالْنا: مين رَح ياخْدُه عَالسّوق وْعَالْجامِع؟ إِذا أَخَدْنا الْمَفاتيح، لازِم نِعْطيه وَقْتْنا.",
+       "tr": "bi-ṣarāḥa, baftkir inno il-ʕumr la-ḥālo mish sabab. fī nās ʕumrhum tamānīn w-bisūʔu aḥsan min ish-shabāb. il-muhimm il-ʕyūn w-iz-zākira, w-hāy lāzim id-duktōr yifḥaṣha kull sane. w-il-ʔaḥsan inno il-qarār yiṭlaʕ minno huwwe, laʔinno hēk biḥiss inno lissa ṣāḥib ḥayāto. bass iza fī khaṭar ʕan-nās, lāzim il-ʕēle tiḥki maʕo, bi-hudūʔ w-iḥtirām. w-baʕdēn lāzim nisʔal ḥālna: mīn raḥ yākhdo ʕas-sūʔ w-ʕal-jāmiʕ? iza akhadna il-mafātīḥ, lāzim niʕṭī waʔtna.",
+       "en": "Honestly, I think age alone is not a reason. There are people of eighty who drive better than young people. What matters is the eyes and the memory, and a doctor should check those every year. And it's best if the decision comes from him, because that way he feels he is still in charge of his life. But if there's a danger to people, the family has to talk to him, calmly and with respect. And then we have to ask ourselves: who will take him to the market and the mosque? If we take the keys, we have to give him our time."
+      }
+     ]
+    },
+    {
+     "x": "تْفَضَّلي، عَبّي هالِاسْتِمارة. الِاسْم، تاريخ الْميلاد، الْجِنْسِيّة، وِالْعِنْوان. في إِشي مِش واضِح؟",
+     "tr": "tfaḍḍali, ʕabbi hal-istimāra. il-ism, tārīkh il-mīlād, il-jinsiyye, w-il-ʕinwān. fī ishi mish wāḍiḥ?",
+     "en": "Role play: a clerk at an office window: Here you are, fill in this form. Name, date of birth, nationality and address. Is anything unclear? Ask what each part means and fill it in aloud.",
+     "s": "Clerk",
+     "hints": ["لَو سَمَحْت، شو يَعْني «...»؟","اسْمي ...، وْتاريخ ميلادي ...","وِالْعِنْوان ..."],
+     "hintsTr": ["law samaḥt, shū yaʕni «...»?","ismi ..., w-tārīkh mīlādi ...","w-il-ʕinwān ..."],
+     "model": [
+      {
+       "x": "لَو سَمَحْت، شو يَعْني «الْجِنْسِيّة»؟ آه، يَعْني مِن وين أَنا. طَيِّب: اسْمي إيمّا، جِنْسِيّْتي بْريطانِيّة. تاريخ ميلادي مَكْتوب بِالْجَواز، لَحْظة... هون. وِالْعِنْوان: جَبَل عَمّان، جَنْب الدُّوّار التّاني. وين بَوَقِّع؟",
+       "tr": "law samaḥt, shū yaʕni «il-jinsiyye»? ā, yaʕni min wēn ana. ṭayyib: ismi Ēmma, jinsiyyti Brīṭāniyye. tārīkh mīlādi maktūb bil-jawāz, laḥẓa... hōn. w-il-ʕinwān: Jabal ʕammān, janb id-duwwār it-tāni. wēn bawaʔʔiʕ?",
+       "en": "Excuse me, what does «nationality» mean? Ah, it means where I'm from. OK: my name is Emma, my nationality is British. My date of birth is written in my passport, one moment... here. And the address: Jabal Amman, near the second circle. Where do I sign?"
+      }
+     ]
+    },
+    {
+     "x": "إيمّا، الْواحَد اللّي بِتْعَلَّم عَرَبي عامِّي، لازِم يِتْعَلَّم يِقْرا فُصْحى كَمان؟ شو رَأْيِك؟",
+     "tr": "Ēmma, il-wāḥad illi bitʕallam ʕarabi ʕāmmi, lāzim yitʕallam yiʔra fuṣḥa kamān? shū raʔyik?",
+     "en": "Emma, should someone learning spoken Arabic learn to read Standard too? What do you think? Argue your view. (to a woman)",
+     "s": "Manār",
+     "hints": ["أَنا بَفْتْكِر إِنُّه ...","لَإِنُّه بِالشّارِع ...، بَسّ عَالْيافْطات ...","إِذا ..."],
+     "hintsTr": ["ana baftkir inno ...","laʔinno bish-shāriʕ ..., bass ʕal-yāfṭāt ...","iza ..."],
+     "model": [
+      {
+       "x": "أَنا بَفْتْكِر إِنُّه لازِم، بَسّ مِش بِالْأَوَّل. بِالْأَوَّل الْعامِّيّة، لَإِنّْها لُغِة النّاس. بَسّ بِالْمُسْتَشْفى، بِالْبَنْك، بِالرَّسايِل، كُلّ إِشي فُصْحى. إِذا ما بِتِقْرا الْيافْطات، بِتْضيع. أَنا هالْأُسْبوع قَريت رِسالِة شُغْل كُلّْها فُصْحى، وْفْهِمْتْها مَع صاحْبْتي.",
+       "tr": "ana baftkir inno lāzim, bass mish bil-ʔawwal. bil-ʔawwal il-ʕāmmiyye, laʔinnha lughit in-nās. bass bil-mustashfa, bil-bank, bir-rasāyil, kull ishi fuṣḥa. iza mā bitiʔra il-yāfṭāt, bitḍīʕ. ana hal-usbūʕ ʔarēt risālit shughl kullha fuṣḥa, w-fhimtha maʕ ṣāḥbti.",
+       "en": "I think they should, but not at the start. First dialect, because it's people's language. But at the hospital, at the bank, in letters, everything is in Standard. If you can't read the signs, you get lost. This week I read a work letter all in Standard, and I understood it with a friend."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-16-w1",
+   "title": "A reply to Duktōra Lama",
+   "prompt": "Write Emma's reply to Duktōra Lama's letter, in polite Ammani with ḥaḍirtik: thank her for the offer, say you agree to the conditions, ask whether you can train the new colleague on Saturdays instead of Wednesdays, and say you will send your written answer before the fourteenth of May.",
+   "minWords": 80,
+   "maxWords": 130,
+   "plan": ["دُكْتورة لَمى، مَسا الْخير.","شُكْرا لَحَضِرْتِك عَلى ...","مْوافْقة عَلى ...، بَسّ عِنْدي سُؤال عَن ...","مُمْكِن ... بَدَل ...؟ لَإِنُّه ...","رَح أَبْعَت ... قَبْل ..."],
+   "checks": [{"label":"polite you: ḥaḍirtik","type":"contains","any":["حَضِرْتِك","لَحَضِرْتِك"]},{"label":"thanks: shukran","type":"contains","any":["شُكْرا","مَمْنونِة","مَمْنونة"]},{"label":"contract words: band, sharṭ, shurūṭ, ʕaʔd","type":"contains","any":["بَنْد","الْبَنْد","شَرْط","شُروط","الشُّروط","الْعَقْد","عَقْدي"]}],
+   "model": "دُكْتورة لَمى، مَسا الْخير. شُكْرا كْتير لَحَضِرْتِك عَلى الْعَرْض وْعَلى الرِّسالة. أَنا مَبْسوطة بِالْعِيادة، وْبِدّي أَضَلّ سَنة كَمان. أَنا مْوافْقة عَلى الشُّروط، بَسّ عِنْدي سُؤال عَن بَنْد التَّدْريب. يوم الْأَرْبِعا أَنا بِالِاسْتودْيو مَع خَطّ سَبْعة، مِن زَمان. مُمْكِن أَعْمَل تَدْريب الزَّميلة الْجْديدة يوم السَّبْت بَدَل الْأَرْبِعا؟ يوم السَّبْت أَنا بِالْعِيادة مِن تَمانْية لَسِتّة، وْعِنْدي وَقْت بين الْمَرْضى. إِذا مِش مُمْكِن، بِنِحْكي وْبِنْلاقي حَلّ. أَنا بَحِبّ أَساعِد الزَّميلة الْجْديدة، وْإِذا في إِجْراءات لازِم أَعْمَلْها قَبْل، خَبّْريني لَو سَمَحْتي. رَح أَبْعَتْلِك جَوابي الْخَطّي قَبْل أَرْبَعْتَعْش أَيّار. وْشُكْرا مَرّة تانْية.",
+   "modelTr": "duktōra Lama, masa il-khēr. shukran ktīr la-ḥaḍirtik ʕala il-ʕarḍ w-ʕala ir-risāle. ana mabsūṭa bil-ʕiyāde, w-biddi aḍall sane kamān. ana mwāfʔa ʕala ish-shurūṭ, bass ʕindi suʔāl ʕan band it-tadrīb. yōm il-ʔarbiʕa ana bil-istūdyo maʕ khaṭṭ sabʕa, min zamān. mumkin aʕmal tadrīb iz-zamīle il-jdīde yōm is-sabt badal il-ʔarbiʕa? yōm is-sabt ana bil-ʕiyāde min tamānye la-sitte, w-ʕindi waʔt bēn il-marḍa. iza mish mumkin, biniḥki w-binlāʔi ḥall. ana baḥibb asāʕid iz-zamīle il-jdīde, w-ʔiza fī ijrāʔāt lāzim aʕmalha ʔabl, khabbrīni law samaḥti. raḥ abʕatlik jawābi il-khaṭṭi ʔabl arbaʕtaʕsh ayyār. w-shukran marra tānye."
+  },
+  {
+   "id": "b1-16-w2",
+   "title": "A hard decision",
+   "prompt": "Write to a friend about a hard decision in a family (yours, or one you know): an old grandmother who lives alone. Say what happened, what each person said, and what you think now.",
+   "minWords": 120,
+   "maxWords": 180,
+   "plan": ["مَرْحَبا ...، بِدّي أَحْكيلِك عَن ...","سِتّي عُمْرْها ...، وْصارْلْها فَتْرة ...","أَبوي قال إِنُّه ...، وْإِمّي قالَت ...","وْسِتّي نَفْسْها ...","أَنا بَفْتْكِر إِنُّه ...، لَإِنُّه ..."],
+   "checks": [{"label":"reporting: ʔāl, ʔālat, ʔālu","type":"contains","any":["قال","قالَت","قالوا"]},{"label":"your view: baftkir","type":"contains","any":["بَفْتْكِر","رَأيي","بِرَأيي"]},{"label":"decide: ʔarār, ʔarrar","type":"contains","any":["قَرار","الْقَرار","قَرَّر","قَرَّرَت","قَرَّروا"]}],
+   "model": "مَرْحَبا سارة، بِدّي أَحْكيلِك عَن إِشي صَعْب صار بِعيلِة صاحْبْتي. سِتِّتْها عُمْرْها تِسْعة وْتَمانين، وْساكْنة لَحالْها بِبيتْها بِالْقَرْية. صارْلْها فَتْرة بِتِنْسى، وْمَرّة نِسْيَت الْغاز شَغّال. أَبو صاحْبْتي قال إِنُّه لازِم تيجي تِسْكُن عِنْدْهُم بِعَمّان. إِمّْها قالَت إِنُّه الْبيت زْغير، بَسّ رَح يْدَبّْروا حالْهُم. وِالْوْلاد قالوا إِنّْهُم بِحِبّوا سِتِّتْهُم تْكون قَريبة. بَسّ السِّتّ نَفْسْها قالَت: «هادا بيتي، وْهون جوزي اللّه يِرْحَمُه.» صاحْبْتي حَكَتِلّي إِنّ الْبيت كان ساكِت كْتير هَداك الْأُسْبوع، وْكُلّ واحَد كان خايِف يِحْكي أَوَّل. بِالْآخِر ما حَدا قَرَّر عَنْها. هِيِّ قَرَّرَت تْضَلّ بِبيتْها، وْبِنْت جيرانْها بِتيجي كُلّ يوم تِقْعُد مَعْها. وْإِذا صار إِشي، الْقَرْية مِش بْعيدة، وْأَبوها بِروح عَليها كُلّ جُمْعة. أَنا بَفْتْكِر إِنُّه هادا أَحْسَن قَرار، لَإِنُّه الْقَرار طِلِع مِنْها هِيِّ، وْهِيِّ مِش لَحالْها. بَسّ أَنا كَمان خايْفة عَليها شْوَيّ.",
+   "modelTr": "marḥaba Sāra, biddi aḥkīlik ʕan ishi ṣaʕb ṣār bi-ʕēlit ṣāḥbti. sittitha ʕumrha tisʕa w-tamānīn, w-sākne la-ḥālha bi-bētha bil-ʔarye. ṣārlha fatra bitinsa, w-marra nisyat il-ghāz shaghghāl. abu ṣāḥbti ʔāl inno lāzim tīji tiskun ʕindhum bi-ʕammān. immha ʔālat inno il-bēt zghīr, bass raḥ ydabbru ḥālhum. w-il-wlād ʔālu innhum biḥibbu sittithum tkūn ʔarībe. bass is-sitt nafsha ʔālat: «hāda bēti, w-hōn jōzi alla yirḥamo.» ṣāḥbti ḥakatilli inn il-bēt kān sākit ktīr hadāk il-ʔusbūʕ, w-kull wāḥad kān khāyif yiḥki awwal. bil-ʔākhir mā ḥada ʔarrar ʕanha. hiyye ʔarrarat tḍall bi-bētha, w-bint jīrānha bitīji kull yōm tiʔʕud maʕha. w-ʔiza ṣār ishi, il-ʔarye mish bʕīde, w-ʔabūha birūḥ ʕalēha kull jumʕa. ana baftkir inno hāda aḥsan qarār, laʔinno il-qarār ṭiliʕ minha hiyye, w-hiyye mish la-ḥālha. bass ana kamān khāyfe ʕalēha shwayy."
+  }
+ ],
+ "test": [
+  {"lesson":"b1-16-l1","kind":"choose","q":"What does the sign mean?","x":"يُرْجى عَدَمُ التَّدْخينِ","tr":"yurjā ʕadamu t-tadkhīn","fusha":true,"options":["Smoking area.","Please do not smoke.","Please smoke outside only."],"answer":1,"why":"يُرْجى عَدَمُ = please don't; in Ammani مَمْنوع التَّدْخين."},
+  {"lesson":"b1-16-l1","kind":"gap","q":"الدُّكْتور ___ ييجي الْيوم، بِقولوا تَعْبان.","qTr":"id-duktōr ___ yīji il-yōm, biʔūlu taʕbān.","x":"مِش رَح","tr":"mish raḥ","en":"The doctor won't come today, they say he's ill.","why":"Standard لَنْ يَحْضُرَ, Ammani مِش رَح ييجي."},
+  {"lesson":"b1-16-l1","kind":"type","en":"The lab will close at three.","x":"الْمُخْتَبَر رَح يْسَكِّر السّاعة تْلاتة.","tr":"il-mukhtabar raḥ ysakkir is-sāʕa tlāte.","alts":["رَح يْسَكِّر الْمُخْتَبَر السّاعة تْلاتة."],"altsTr":["raḥ ysakkir il-mukhtabar is-sāʕa tlāte."],"why":"سَيُغْلَقُ on the sign, رَح يْسَكِّر in speech."},
+  {"lesson":"b1-16-l1","kind":"fix","bad":"سَوْفَ أَحْضُرُ غَدًا.","badTr":"sawfa aḥḍuru ghadan.","x":"رَح آجي بُكْرة.","tr":"raḥ āji bukra.","en":"I'll come tomorrow.","why":"In your own speech: رَح آجي بُكْرة, not the Standard.","alts":["بُكْرة رَح آجي."],"altsTr":["bukra raḥ āji."]},
+  {"lesson":"b1-16-l1","kind":"choose","q":"Say it in Ammani.","x":"لَيْسَ هُناكَ مِصْعَدٌ","tr":"laysa hunāka miṣʕad","fusha":true,"options":["في مَصْعَد بَسّ.","مِش مَصْعَد.","ما في مَصْعَد."],"optionsTr":["fī maṣʕad bass.","mish maṣʕad.","mā fī maṣʕad."],"answer":2,"why":"لَيْسَ هُناكَ = there isn't: ما في."},
+  {"lesson":"b1-16-l1","kind":"order","en":"The sign says that the lift is for patients only.","x":"الْيافْطة بِتْقول إِنُّه الْمَصْعَد لَلْمَرْضى بَسّ","tr":"il-yāfṭa bitʔūl inno il-maṣʕad lal-marḍa bass"},
+  {"lesson":"b1-16-l1","kind":"type","en":"Where is the way out?","x":"وين الْخُروج؟","tr":"wēn il-khurūj?","alts":["وين الْخُروج، لَو سَمَحْت؟"],"altsTr":["wēn il-khurūj, law samaḥt?"],"why":"The way out: الْخُروج."},
+  {"lesson":"b1-16-l2","kind":"choose","q":"We got lost in Irbid.","options":["تاهوا بِإِرْبِد مْبارِح.","تُهْنا بِإِرْبِد.","تُهْت بِإِرْبِد."],"optionsTr":["tāhu bi-ʔIrbid mbāriḥ.","tuhna bi-ʔIrbid.","tuht bi-ʔIrbid."],"answer":1,"why":"We got lost: تُهْنا."},
+  {"lesson":"b1-16-l2","kind":"gap","q":"ضاع ___ الطَّريق، وْرَنّ عَلَيّ.","qTr":"ḍāʕ ___ iṭ-ṭarīʔ, w-rann ʕalayy.","x":"عَليه","tr":"ʕalē","en":"He lost his way, and rang me.","why":"The person after عَلى: عَليه, on him."},
+  {"lesson":"b1-16-l2","kind":"type","en":"Who is the companion?","x":"مين الْمْرافِق؟","tr":"mīn il-mrāfiʔ?","alts":["مين الْمْرافْقة؟"],"altsTr":["mīn il-mrāfʔa?"],"why":"The companion: الْمْرافِق, or الْمْرافْقة for a woman."},
+  {"lesson":"b1-16-l2","kind":"fix","bad":"اللّه يَعْطيك الصَّبْر يا خالْتي.","badTr":"alla yaʕṭīk iṣ-ṣabr yā khālti.","x":"اللّه يَعْطيكي الصَّبْر يا خالْتي.","tr":"alla yaʕṭīki iṣ-ṣabr yā khālti.","en":"God give you patience, auntie.","why":"To a woman: يَعْطيكي.","alts":["اللّه يَعْطيكي الصَّبْر."],"altsTr":["alla yaʕṭīki iṣ-ṣabr."]},
+  {"lesson":"b1-16-l2","kind":"choose","q":"What did the specialist ask for?","x":"الِاخْتِصاصِيّة طَلْبَت تَحاليل وْصورة لَلدّْماغ.","tr":"il-ikhtiṣāṣiyye ṭalbat taḥālīl w-ṣūra lad-dmāgh.","options":["a new appointment with the family","rest and a little care","tests and a scan of the brain"],"answer":2,"why":"تَحاليل: tests; صورة لَلدّْماغ: a scan of the brain."},
+  {"lesson":"b1-16-l2","kind":"order","en":"His mind is clear, but he forgets.","x":"عَقْلُه صاحي بَسّ بِنْسى","tr":"ʕaʔlo ṣāḥi bass binsa"},
+  {"lesson":"b1-16-l2","kind":"gap","q":"الْ___ قال إِنّ التَّشْخيص بِدُّه وَقْت.","qTr":"il-___ ʔāl inn it-tashkhīṣ biddo waʔt.","x":"اخْتِصاصي","tr":"ikhtiṣāṣi","en":"The specialist said the diagnosis will take time.","why":"The specialist: الِاخْتِصاصي."},
+  {"lesson":"b1-16-l2","kind":"type","en":"We have to look after her.","x":"لازِم نْراعيها.","tr":"lāzim nrāʕīha.","alts":["لازِم نْراعيها شْوَيّ."],"altsTr":["lāzim nrāʕīha shwayy."],"why":"We look after: نْراعي; her: نْراعيها."},
+  {"lesson":"b1-16-l3","kind":"choose","q":"What does the letter say?","x":"نَوَدُّ أَنْ نُعْلِمَكُمْ بِإِلْغاءِ الِاجْتِماعِ","tr":"nawaddu an nuʕlimakum bi-ilghāʔi l-ijtimāʕ","fusha":true,"options":["The meeting has been moved to Sunday.","The meeting has been cancelled.","The meeting is tomorrow."],"answer":1,"why":"إِلْغاء: cancellation; in Ammani لَغوا الِاجْتِماع."},
+  {"lesson":"b1-16-l3","kind":"gap","q":"بِدّْهُم مِنّي ___ نُسْخة مِن الْعَقْد.","qTr":"biddhum minni ___ nuskha min il-ʕaʔd.","x":"أَبْعَت","tr":"abʕat","en":"They want me to send a copy of the contract.","why":"After بِدّْهُم مِنّي, no b-: أَبْعَت."},
+  {"lesson":"b1-16-l3","kind":"type","en":"They extended my contract.","x":"مَدَّدوا عَقْدي.","tr":"maddadu ʕaʔdi.","alts":["الشِّرْكة مَدَّدَت عَقْدي."],"altsTr":["ish-shirke maddadat ʕaʔdi."],"why":"They extended: مَدَّدوا."},
+  {"lesson":"b1-16-l3","kind":"fix","bad":"بِدّْهُم مِنّي بَبْعَت الْمْوافَقة.","badTr":"biddhum minni babʕat il-mwāfaʔa.","x":"بِدّْهُم مِنّي أَبْعَت الْمْوافَقة.","tr":"biddhum minni abʕat il-mwāfaʔa.","en":"They want me to send the approval.","why":"After بِدّْهُم مِنّي: the verb with no b-.","alts":["بِدّْهُم أَبْعَت الْمْوافَقة."],"altsTr":["biddhum abʕat il-mwāfaʔa."]},
+  {"lesson":"b1-16-l3","kind":"choose","q":"Thank you, I'll reply to you on Sunday. (polite, to the woman who runs the clinic)","options":["شُكْرا، رَح أَرُدّ عَلى حَضِرْتَك يوم الْأَحَد.","شُكْرا، رَح تْرُدّي عَلَيّ يوم الْأَحَد.","شُكْرا، رَح أَرُدّ عَلى حَضِرْتِك يوم الْأَحَد."],"optionsTr":["shukran, raḥ arudd ʕala ḥaḍirtak yōm il-ʔaḥad.","shukran, raḥ truddi ʕalayy yōm il-ʔaḥad.","shukran, raḥ arudd ʕala ḥaḍirtik yōm il-ʔaḥad."],"answer":2,"why":"Polite, to a woman: حَضِرْتِك."},
+  {"lesson":"b1-16-l3","kind":"order","en":"There are two new clauses in the contract.","x":"في بَنْدين جْداد بِالْعَقْد","tr":"fī bandēn jdād bil-ʕaʔd"},
+  {"lesson":"b1-16-l3","kind":"type","en":"If you don't reply before Thursday, they cancel the offer. (to a woman)","x":"إِذا ما رَدّيتي قَبْل الْخَميس، بِلْغوا الْعَرْض.","tr":"iza mā raddēti ʔabl il-khamīs, bilghu il-ʕarḍ.","alts":["بِلْغوا الْعَرْض إِذا ما رَدّيتي قَبْل الْخَميس."],"altsTr":["bilghu il-ʕarḍ iza mā raddēti ʔabl il-khamīs."],"why":"To a woman: رَدّيتي; they cancel: بِلْغوا."}
+ ]
+}

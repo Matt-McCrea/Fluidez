@@ -195,10 +195,14 @@ function levLine(s, where, out, err) {
   if (s.dial && DIALV.test(s.dial)) {                                                                  /* exempt from the Ammani-only rules, still read by the reader */
     levMarks(x, where, out);
     if (!str(s.tr)) out.push(where + ': no tr on ' + x.slice(0, 40));
-    else if (!LEVREAD.matches(x.replace(/[.,;:!?؟،؛…"«»()]/g, ' ').replace(/\s+/g, ' ').trim(), s.tr.replace(/[.,;:!?؟،؛…"«»()]/g, ' ').replace(/\s+/g, ' ').trim())) out.push(where + ': tr does not read as the letters (' + s.dial + '): ' + x.slice(0, 40) + ' / ' + s.tr.slice(0, 40));
+    else if (!LEVREAD.matches(x.replace(/[.,;:!?؟،؛…"«»()]/g, ' ').replace(/\s+/g, ' ').trim(), s.tr.replace(/[.,;:!?؟،؛…"«»()]/g, ' ').replace(/\s+/g, ' ').trim(), { egy: s.dial === 'egypt' })) out.push(where + ': tr does not read as the letters (' + s.dial + '): ' + x.slice(0, 40) + ' / ' + s.tr.slice(0, 40));
     if (!s.amm || !str(s.amm.x) || !str(s.amm.tr)) out.push(where + ': a ' + s.dial + ' line needs amm: { x, tr }, the same in Ammani: ' + x.slice(0, 40));
     else levLine({ x: s.amm.x, tr: s.amm.tr, s: s.s || s.speaker }, where + ' amm', out, err);
     return;
+  }
+  if (s.dial === 'egy' && str(s.x) && str(s.tr)) {                                                    /* the Egyptian hear lines: x and tr, read with ج as g, plus lev and en */
+    levMarks(x, where, out);
+    if (!LEVREAD.matches(x.replace(/[.,;:!?؟،؛…"«»()]/g, ' ').replace(/\s+/g, ' ').trim(), s.tr.replace(/[.,;:!?؟،؛…"«»()]/g, ' ').replace(/\s+/g, ' ').trim(), { egy: true })) out.push(where + ': tr does not read as the letters (egy): ' + x.slice(0, 40) + ' / ' + s.tr.slice(0, 40));
   }
   if (s.dial) return;
   if (s.fusha) { arCheck(x, where, out); return; }
@@ -207,7 +211,7 @@ function levLine(s, where, out, err) {
   if (!str(s.tr)) e('no tr on ' + x.slice(0, 40));
   else if (!LEVREAD.matches(x.replace(/[.,;:!?؟،؛…"«»()]/g, ' ').replace(/\s+/g, ' ').trim(), s.tr.replace(/[.,;:!?؟،؛…"«»()]/g, ' ').replace(/\s+/g, ' ').trim())) e('tr does not read as the letters: ' + x.slice(0, 40) + ' / ' + s.tr.slice(0, 40));
   if (str(s.tr)) {
-    const spk = s.s || s.speaker, q = spk ? LEV_Q[spk] : null, gs = s.tr.toLowerCase().split(/[\s\-]+/).some(w => { const n = LEVREAD.normTr(w); return /(^|[^g])g(?!h)/.test(n.replace(/gh/g, '')) && !LEVLEX.gcores.some(c => c.length > 3 && n.includes(c)); });   /* a loan with g in the lexicon is not a speaker's g */
+    const spk = s.s || s.speaker, q = spk ? LEV_Q[spk] : null, gs = s.tr.toLowerCase().split(/[\s\-]+/).some(w => { const n = LEVREAD.normTr(w); return /(^|[^g])g(?!h)/.test(n.replace(/gh/g, '')) && !LEVLEX.gcores.some(c => c.length > 3 && n.includes(c)) && !/ing$/.test(n); });   /* English -ing: mīting */   /* a loan with g in the lexicon is not a speaker's g */
     if (gs && spk && q && q === 'ʔ') e('g in tr, but ' + spk + ' says ʔ: ' + s.tr.slice(0, 40));
     if (gs && !spk) { /* no speaker: a model for the learner, who says ʔ */ e('g in tr of a line with no speaker (the learner says ʔ): ' + s.tr.slice(0, 40)); }
     s.tr.split(/[\s\-]+/).forEach(w => { const n = LEVREAD.normTr(w); if (/q/.test(n) && !LEVLEX.qtr.has(n)) e('q in tr outside the learned words: ' + w); });
@@ -221,14 +225,15 @@ function levChapter(ch) {
   const out = [], seen = {}, items = [];
   const add = (o, w) => { if (o) items.push([o, w]); };
   eachSent(ch, (s, w) => add(s, w));
-  (ch.scenes || []).forEach(sc => (sc.turns || []).forEach(t => add({ x: t.npc, tr: t.tr, s: sc.speaker, fusha: t.fusha }, 'scene ' + sc.id)));
+  (ch.scenes || []).forEach(sc => (sc.turns || []).forEach(t => add({ x: t.npc, tr: t.tr, s: sc.speaker, fusha: t.fusha, dial: t.dial, amm: t.amm, lev: t.lev, en: t.npcEn }, 'scene ' + sc.id)));
   (ch.translate || []).forEach(t => (t.lines || []).forEach(l => add(l, 'translate ' + t.id)));
   ch.lessons.forEach(l => { (l.words || []).forEach(x => add(x, 'lesson ' + l.id + ' word')); (function walk(bs) { (bs || []).forEach(b => { if (b.t === 'ex') b.items.forEach(i => add(i, 'lesson ' + l.id + ' example')); if (b.t === 'tabs') b.tabs.forEach(t => walk(t.blocks)); }); })(l.blocks); (l.sets || []).forEach(st => { if (st.kind === 'type' || st.kind === 'order') st.items.forEach(i => add(i, 'lesson ' + l.id + ' ' + st.kind)); }); });
   (ch.test || []).forEach((t, i) => { if (t.kind === 'type') add(t, 'test ' + i); (t.options || []).forEach((o, k) => { if (/[ء-ي]/.test(o)) { if (!Array.isArray(t.optionsTr) || !str(t.optionsTr[k])) out.push('test ' + i + ': an Arabic option needs optionsTr (' + o.slice(0, 20) + ')'); else add({ x: o, tr: t.optionsTr[k], fusha: t.fusha }, 'test ' + i + ' option'); } }); });
   /* a letters lesson types in Arabic letters only: every type and gap item says script: true (PLAN, Typed answers: script only) */
   ch.lessons.forEach(l => { if (/^Letters\b/.test(l.title || '')) (l.sets || []).forEach(st => { if (st.kind === 'type' || st.kind === 'gap') st.items.forEach((i, k) => { if (!i.script) out.push('lesson ' + l.id + ' ' + st.kind + ' ' + (k + 1) + ': a letters lesson item must say script: true'); }); }); });
-  eachSent(ch, (s, w) => { if (s && /^(bedu|karak)$/.test(s.dial) && /^(A1|A2)$/.test(ch.band)) out.push(w + ': dial: ' + s.dial + ' is recognition from B1'); });
-  eachSent(ch, (s, w) => { if (s && s.dial && DIALV.test(s.dial) && ch.band === 'A1') out.push(w + ': a dialect voice (dial: ' + s.dial + ') is recognition from A2, not in A1'); });
+  items.forEach(([s, w]) => { if (s && /^(bedu|karak)$/.test(s.dial) && /^(A1|A2)$/.test(ch.band)) out.push(w + ': dial: ' + s.dial + ' is recognition from B1'); });
+  items.forEach(([s, w]) => { if (/^scene /.test(w) && s && s.dial === 'egy') out.push(w + ': dial egy belongs in a dialect hear piece; a scene turn uses dial: egypt with amm'); });
+  items.forEach(([s, w]) => { if (s && s.dial && DIALV.test(s.dial) && ch.band === 'A1') out.push(w + ': a dialect voice (dial: ' + s.dial + ') is recognition from A2, not in A1'); });
   items.forEach(([s, w]) => {
     levLine(s, w, out, E);
     if (s && str(s.x) && str(s.tr) && !s.fusha && !s.dial) { const k = line(s.x); if (seen[k] && seen[k] !== s.tr) out.push(w + ': the same line with two readings (' + seen[k] + ' / ' + s.tr + ')'); seen[k] = s.tr; }

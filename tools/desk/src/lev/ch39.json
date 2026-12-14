@@ -1,0 +1,849 @@
+{
+  "id": "b1-11",
+  "band": "B1",
+  "n": 11,
+  "title": "Food and hospitality",
+  "goal": "Follow and give a recipe, play host and guest by Ammani rules (inviting, insisting, refusing, praising the food) and talk about mansaf, maqlūbe and makdūs.",
+  "canDo": [
+    "Give a recipe in orders, step by step, with the cooking verbs",
+    "Describe mansaf and how it is eaten",
+    "Insist as a host and refuse as a guest, and know when no means yes",
+    "Praise the food and thank the cook with the fixed phrases (yislamu īdēki, dāyme)",
+    "Follow a recipe told in the kitchen, with questions in Ammani"
+  ],
+  "voices": [
+    {"s": "Nisrīn", "dial": "syria", "variety": "Damascus Syrian, quoted from her father: hallaʔ for now, ʕam before the verb, mni- for we", "x": "هَلَّق ما عَم نِلْحَق، بُكْرة مِنْكَمِّل.", "tr": "hallaʔ mā ʕam nilḥaʔ, bukra minkammil.", "en": "We can't get it done now; we'll carry on tomorrow.", "amm": {"x": "هَسّا ما بِنِلْحَق، بُكْرة بِنْكَمِّل.", "tr": "hassa mā binilḥaʔ, bukra binkammil."}, "where": "story, text 1"}
+  ],
+  "lessons": [
+    {
+      "id": "b1-11-l1",
+      "title": "Makdūs: a recipe in orders",
+      "canDo": "Give and follow a recipe in orders, with the cooking verbs, quantities and the steps in order.",
+      "intro": "How a recipe is told in Amman: in orders, or with the b- present of you or we. The cooking verbs, the orders of verbs ending in a vowel and of doubled verbs, orders with it and them, and quantities.",
+      "words": [
+        {"x": "شَوى، بِشْوي", "tr": "shawa, bishwi", "en": "to grill, to roast", "msa": "شَوَى"},
+        {"x": "سَلَق، بِسْلُق", "tr": "salaʔ, bisluʔ", "en": "to boil (vegetables, meat, eggs)", "msa": "سَلَقَ"},
+        {"x": "فَوَّر، بِفَوِّر", "tr": "fawwar, bifawwir", "en": "to bring to the boil", "msa": "غَلَّى"},
+        {"x": "حَشى، بِحْشي", "tr": "ḥasha, biḥshi", "en": "to stuff", "msa": "حَشَا"},
+        {"x": "كَبَس، بِكْبِس", "tr": "kabas, bikbis", "en": "to press; to pickle", "msa": "كَبَسَ"},
+        {"x": "فَرَم، بِفْرُم", "tr": "faram, bifrum", "en": "to chop fine, to mince", "msa": "فَرَمَ"},
+        {"x": "رَشّ، بِرُشّ", "tr": "rashsh, birushsh", "en": "to sprinkle", "msa": "رَشَّ"},
+        {"x": "عَجين", "tr": "ʕajīn", "en": "dough", "msa": "عَجِين"},
+        {"x": "طَنْجَرة / طَناجِر", "tr": "ṭanjara / ṭanājir", "en": "cooking pot / pots", "msa": "قِدْر"},
+        {"x": "صِنِيّة / صَواني", "tr": "ṣiniyye / ṣawāni", "en": "round tray, baking tray / trays", "msa": "صِينِيَّة"},
+        {"x": "كَمّون", "tr": "kammūn", "en": "cumin", "msa": "كَمُّون"},
+        {"x": "بِتِنْجان", "tr": "bitinjān", "en": "aubergines (one: bitinjāne)", "msa": "بَاذِنْجَان"},
+        {"x": "جوز", "tr": "jōz", "en": "walnuts", "msa": "جَوْز"},
+        {"x": "مَرَقة", "tr": "maraʔa", "en": "broth, stock", "msa": "مَرَق"},
+        {"x": "مَكْدوس", "tr": "makdūs", "en": "makdūs (small aubergines stuffed and kept in oil)", "msa": "مَكْدُوس"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "A recipe in orders"},
+        {"t": "p", "html": "A recipe in Amman is told in orders, to the person who is listening: <b>اسْلُقي الْبِتِنْجان</b> (isluʔi il-bitinjān), boil the aubergines, to a woman. The orders are made as in A1: take the present for you and drop bit-. If what is left starts with two consonants together, put i- in front: <b>بِتِسْلُق</b>, <b>اسْلُق</b> (sluʔ, isluʔ). If it starts with a consonant and a vowel (fawwir, rushsh, ḥuṭṭ), there is no i-."},
+        {"t": "table", "head": ["a man", "Latin", "a woman", "Latin", "two or more", "Latin"], "targetCols": [0, 2, 4], "rows": [
+          ["اسْلُق", "isluʔ", "اسْلُقي", "isluʔi", "اسْلُقوا", "isluʔu"],
+          ["اكْبِس", "ikbis", "اكْبِسي", "ikbisi", "اكْبِسوا", "ikbisu"],
+          ["افْرُم", "ifrum", "افْرُمي", "ifrumi", "افْرُموا", "ifrumu"],
+          ["فَوِّر", "fawwir", "فَوّْري", "fawwri", "فَوّْروا", "fawwru"],
+          ["قَطِّع", "ʔaṭṭiʕ", "قَطّْعي", "ʔaṭṭʕi", "قَطّْعوا", "ʔaṭṭʕu"]
+        ]},
+        {"t": "h", "text": "Verbs ending in a vowel, and doubled verbs"},
+        {"t": "p", "html": "Verbs ending in a vowel (A2 5) have one order for a man and a woman, and -u for two or more: <b>اشْوي</b> (ishwi), grill, to a man or a woman; <b>اشْووا</b> (ishwu) to two or more. Doubled verbs (A2 6) keep the doubled letter: <b>رُشّ</b> (rushsh), <b>رُشّي</b> (rushshi), <b>رُشّوا</b> (rushshu), as <b>حُطّ</b>, <b>حُطّي</b>, <b>حُطّوا</b>. Not to do it: <b>لا</b> and the present with no b-: <b>لا تِسْلُقيه كْتير</b>, don't boil it too long."},
+        {"t": "table", "head": ["a man", "Latin", "a woman", "Latin", "two or more", "Latin"], "targetCols": [0, 2, 4], "rows": [
+          ["اشْوي", "ishwi", "اشْوي", "ishwi", "اشْووا", "ishwu"],
+          ["احْشي", "iḥshi", "احْشي", "iḥshi", "احْشوا", "iḥshu"],
+          ["اقْلي", "iʔli", "اقْلي", "iʔli", "اقْلوا", "iʔlu"],
+          ["غَطّي", "ghaṭṭi", "غَطّي", "ghaṭṭi", "غَطّوا", "ghaṭṭu"],
+          ["رُشّ", "rushsh", "رُشّي", "rushshi", "رُشّوا", "rushshu"]
+        ]},
+        {"t": "h", "text": "Boil it, stuff them"},
+        {"t": "p", "html": "The object endings go on the order. After a consonant, -o is it (a masculine thing) and -ha her or it (a feminine thing): <b>اسْلُقُه</b> (isluʔo), boil it, to a man. After the -i of a woman and the -u of two or more, the vowel is long and it takes -h: <b>اسْلُقيه</b> (isluʔīh), <b>اسْلُقوه</b> (isluʔūh). <b>بِتِنْجان</b>, <b>بَصَل</b>, <b>رُزّ</b> and <b>جوز</b> are masculine (it: -o, -h); <b>بَنْدورة</b>, <b>لَحْمة</b> and <b>بَطاطا</b> are feminine (-ha)."},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["اسْلُقُه", "isluʔo", "boil it (to a man)"],
+          ["اسْلُقيه", "isluʔīh", "boil it (to a woman)"],
+          ["اسْلُقوه", "isluʔūh", "boil it (to two or more)"],
+          ["احْشيه", "iḥshīh", "stuff it (to a man or a woman)"],
+          ["احْشيها", "iḥshīha", "stuff her, stuff it (a feminine thing)"],
+          ["رُشُّه", "rushsho", "sprinkle it (to a man)"],
+          ["خَلّيه يِنْشَف", "khallīh yinshaf", "let it dry (to a man or a woman)"],
+          ["غَطّوه", "ghaṭṭūh", "cover it (to two or more)"]
+        ]},
+        {"t": "h", "text": "You do, we do"},
+        {"t": "p", "html": "Many people tell a recipe with the b- present: of you, <b>بِتِسْلُق الْبِتِنْجان، وْبَعْدين بِتْحُطُّه بِصِنِيّة</b> (you boil the aubergines, then you put them on a tray), or of we, <b>بِنِسْلُق</b>, <b>بِنْرُشّ</b>. Both are right; keep one all through the recipe."},
+        {"t": "ex", "items": [
+          {"x": "بِتِسْلُق الْبَطاطا، وْبَعْدين بِتْقَطِّعْها.", "tr": "bitisluʔ il-baṭāṭa, w-baʕdēn bitʔaṭṭiʕha.", "en": "You boil the potatoes, then you cut them up."},
+          {"x": "بِنِفْرُم الْبَصَل، وْبِنِقْليه بِشْوَيّ زيت.", "tr": "binifrum il-baṣal, w-biniʔlīh bi-shwayy zēt.", "en": "We chop the onions fine and fry them in a little oil."},
+          {"x": "بِنْرُشّ الْكَمّون آخِر إِشي.", "tr": "binrushsh il-kammūn ākhir ishi.", "en": "We sprinkle the cumin on last."}
+        ]},
+        {"t": "h", "text": "How much, and when"},
+        {"t": "list", "items": [
+          "<b>شْوَيّ</b> (shwayy) a little; <b>حَبّة</b> (ḥabbe) one; <b>مَعْلَقة</b> (maʕlaʔa) a spoon; <b>كُبّاية</b> (kubbāye) a glass; <b>نُصّ كيلو</b> (nuṣṣ kīlo) half a kilo",
+          "Two: <b>مَعْلَقْتين</b> (maʕlaʔtēn), <b>كُبّايْتين</b> (kubbāytēn), <b>حَبّْتين</b> (ḥabbtēn), as <b>ساعْتين</b> (A1 8)",
+          "<b>قَبْل ما</b> and <b>بَعْد ما</b> with the present, no b- (b1-02): <b>بَعْد ما تِسْلُقيه، خَلّيه يِنْشَف</b>, after you boil it, let it dry",
+          "<b>لَحَتّى</b> with the present, no b-: <b>فَوّْري الْمَيّ لَحَتّى تِغْلى</b>, heat the water until it boils",
+          "<b>خَلّيه</b> with the present, no b-: <b>خَلّيه يِبْرُد</b>, let it cool"
+        ]},
+        {"t": "note", "html": "<b>سَلْق الْبِتِنْجان</b> for boil the aubergines: <b>اسْلُقي الْبِتِنْجان</b>.<br><b>اسْلُق الْبِتِنْجان</b> to a woman: <b>اسْلُقي الْبِتِنْجان</b>.<br><b>اسْلُقيه</b> written isluʔī: isluʔīh, with the -h."}
+      ],
+      "rules": [
+        "A recipe: orders (اسْلُقي، احْشيه) or the b- present of you or we (بِتِسْلُق، بِنِسْلُق)",
+        "Orders: drop bit-; i- before two consonants (اسْلُق، اكْبِس); no i- before a consonant and a vowel (فَوِّر، رُشّ، حُطّ)",
+        "Verbs ending in a vowel: one order for a man and a woman (اشْوي), -u for two or more (اشْووا)",
+        "it after -i and -u: -h (اسْلُقيه، غَطّوه); after a consonant: -o (اسْلُقُه)",
+        "قَبْل ما، بَعْد ما، لَحَتّى، خَلّيه + the present with no b-"
+      ],
+      "sets": [
+        {"kind": "choose", "title": "What do you say?", "items": [
+          {"q": "Boil the aubergines. (to a woman)", "options": ["سَلْق الْبِتِنْجان.", "اسْلُقي الْبِتِنْجان.", "اسْلُق الْبِتِنْجان."], "optionsTr": ["salʔ il-bitinjān.", "isluʔi il-bitinjān.", "isluʔ il-bitinjān."], "answer": 1, "why": "To a woman: isluʔi; salʔ is a noun, not an order."},
+          {"q": "What do you do before stuffing it?", "x": "قَبْل ما تِحْشيه، خَلّيه يِنْشَف ليلة كامْلة.", "tr": "ʔabl ma tiḥshīh, khallīh yinshaf lēle kāmle.", "options": ["boil it a second time", "stuff it at once", "let it dry for a whole night"], "answer": 2, "why": "khallīh yinshaf lēle kāmle = let it dry a whole night."},
+          {"q": "Stuff it with walnuts. (to two or more)", "options": ["احْشوه جوز.", "احْشيه جوز.", "بِحْشوه جوز."], "optionsTr": ["iḥshūh jōz.", "iḥshīh jōz.", "biḥshūh jōz."], "answer": 0, "why": "To two or more: iḥshu, and it: iḥshūh."},
+          {"q": "What does she tell you to do with the cumin?", "x": "رُشّي شْوَيّ كَمّون عَالْبيض.", "tr": "rushshi shwayy kammūn ʕal-bēḍ.", "options": ["boil it with the eggs", "sprinkle a little on the eggs", "leave it out of the eggs"], "answer": 1, "why": "rushshi = sprinkle (to a woman)."},
+          {"q": "Grill the meat. (to a man)", "options": ["شَوى اللَّحْمة.", "اشْوي اللَّحْمة.", "اشْويه اللَّحْمة."], "optionsTr": ["shawa il-laḥme.", "ishwi il-laḥme.", "ishwīh il-laḥme."], "answer": 1, "why": "Grill: ishwi; shawa is he grilled."},
+          {"q": "How much sugar?", "x": "حُطّ مَعْلَقْتين سُكَّر، مِش أَكْتَر.", "tr": "ḥuṭṭ maʕlaʔtēn sukkar, mish aktar.", "options": ["two glasses", "as much as you like", "two spoons"], "answer": 2, "why": "maʕlaʔtēn = two spoons."},
+          {"q": "Bring the water to the boil, then put the rice in. (to a woman)", "options": ["فَوِّر الْمَيّ، وْبَعْدين حُطّ الرُّزّ.", "فَوّْري الْمَيّ، وْبَعْدين حُطّ الرُّزّ.", "فَوّْري الْمَيّ، وْبَعْدين حُطّي الرُّزّ."], "optionsTr": ["fawwir il-mayy, w-baʕdēn ḥuṭṭ ir-ruzz.", "fawwri il-mayy, w-baʕdēn ḥuṭṭ ir-ruzz.", "fawwri il-mayy, w-baʕdēn ḥuṭṭi ir-ruzz."], "answer": 2, "why": "To a woman both times: fawwri, ḥuṭṭi."},
+          {"q": "What do they do with the aubergines?", "x": "بِنِسْلُق الْبِتِنْجان، وْبَعْدين بِنِكْبِسُه بِالطَّنْجَرة.", "tr": "binisluʔ il-bitinjān, w-baʕdēn binikbiso biṭ-ṭanjara.", "options": ["They boil them, then press them in a pot.", "They grill them, then cover them with oil.", "They stuff them, then put them in the oven."], "answer": 0, "why": "binisluʔ = we boil; binikbiso = we press it."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "___ الْبِتِنْجان خَمْس دَقايِق.", "qTr": "___ il-bitinjān khams daʔāyiʔ.", "x": "اسْلُقي", "tr": "isluʔi", "en": "Boil the aubergines for five minutes. (to a woman)", "why": "To a woman: isluʔi."},
+          {"q": "بَعْد ما تِسْلُقيه، خَلّيه ___.", "qTr": "baʕd ma tisluʔīh, khallīh ___.", "x": "يِنْشَف", "tr": "yinshaf", "en": "After you boil it, let it dry.", "why": "After khallīh, the present with no b-."},
+          {"q": "___ الْجوز وِالْفِلْفِل.", "qTr": "___ il-jōz w-il-filfil.", "x": "افْرُمي", "tr": "ifrumi", "en": "Chop the walnuts and the pepper fine. (to a woman)", "why": "Chop fine: ifrumi."},
+          {"q": "بِنِسْلُق الْبِتِنْجان، وْبَعْدين ___ بِطَنْجَرة.", "qTr": "binisluʔ il-bitinjān, w-baʕdēn ___ bi-ṭanjara.", "x": "بِنِكْبِسُه", "tr": "binikbiso", "en": "We boil the aubergines, then we press them in a pot.", "why": "We press it: binikbiso."},
+          {"q": "___ الْمَيّ، وْبَعْدين حُطّي الرُّزّ.", "qTr": "___ il-mayy, w-baʕdēn ḥuṭṭi ir-ruzz.", "x": "فَوّْري", "tr": "fawwri", "en": "Bring the water to the boil, then put the rice in. (to a woman)", "why": "To a woman: fawwri."},
+          {"q": "___ اللَّحْمة بِالْفُرْن.", "qTr": "___ il-laḥme bil-furn.", "x": "اشْوي", "tr": "ishwi", "en": "Roast the meat in the oven. (to a man)", "why": "Roast: ishwi, to a man or a woman."},
+          {"q": "___ شْوَيّ مِلِح عَالْبيض.", "qTr": "___ shwayy mileḥ ʕal-bēḍ.", "x": "رُشّي", "tr": "rushshi", "en": "Sprinkle a little salt on the eggs. (to a woman)", "why": "A doubled verb: rushshi."},
+          {"q": "لا ___ الْبِتِنْجان أَكْتَر مِن خَمْس دَقايِق.", "qTr": "lā ___ il-bitinjān aktar min khams daʔāyiʔ.", "x": "تِسْلُقي", "tr": "tisluʔi", "en": "Don't boil the aubergines for more than five minutes. (to a woman)", "why": "Don't: la and the present with no b-."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "Boil the potatoes. (to a woman)", "x": "اسْلُقي الْبَطاطا.", "tr": "isluʔi il-baṭāṭa.", "alts": ["بِتِسْلُقي الْبَطاطا."], "altsTr": ["bitisluʔi il-baṭāṭa."], "why": "To a woman: isluʔi."},
+          {"en": "Stuff them with walnuts and pepper. (to a woman)", "x": "احْشيه جوز وْفِلْفِل.", "tr": "iḥshīh jōz w-filfil.", "alts": ["احْشيه بِجوز وْفِلْفِل.", "احْشيهُم جوز وْفِلْفِل."], "altsTr": ["iḥshīh bi-jōz w-filfil.", "iḥshīhum jōz w-filfil."], "why": "bitinjān is masculine: iḥshīh."},
+          {"en": "Bring the water to the boil. (to a man)", "x": "فَوِّر الْمَيّ.", "tr": "fawwir il-mayy.", "why": "No i- before fawwir."},
+          {"en": "Chop the onions fine. (to two or more)", "x": "افْرُموا الْبَصَل.", "tr": "ifrumu il-baṣal.", "why": "To two or more: ifrumu."},
+          {"en": "Sprinkle a little cumin. (to a woman)", "x": "رُشّي شْوَيّ كَمّون.", "tr": "rushshi shwayy kammūn.", "why": "A doubled verb: rushshi."},
+          {"en": "Let it dry until the morning.", "x": "خَلّيه يِنْشَف لَلصُّبْح.", "tr": "khallīh yinshaf laṣ-ṣubḥ.", "alts": ["خَلّيه يِنْشَف لَحَتّى الصُّبْح."], "altsTr": ["khallīh yinshaf la-ḥatta iṣ-ṣubḥ."], "why": "khallīh + the present with no b-."},
+          {"en": "We grill the meat, then we cut it up.", "x": "بِنِشْوي اللَّحْمة، وْبَعْدين بِنْقَطِّعْها.", "tr": "binishwi il-laḥme, w-baʕdēn binʔaṭṭiʕha.", "alts": ["بِنِشْوي اللَّحْمة، بَعْدين بِنْقَطِّعْها."], "altsTr": ["binishwi il-laḥme, baʕdēn binʔaṭṭiʕha."], "why": "We: binishwi; it, the meat: -ha."},
+          {"en": "Cover it with olive oil. (to a woman)", "x": "غَطّيه بِزيت زَتون.", "tr": "ghaṭṭīh bi-zēt zatūn.", "why": "ghaṭṭi + -h."}
+        ]},
+        {"kind": "gap", "title": "Back again: orders with it, and two of a measure", "help": "Put in the order with it, or two of the measure.", "items": [
+          {"q": "الْبِتِنْجان؟ ___ خَمْس دَقايِق.", "qTr": "il-bitinjān? ___ khams daʔāyiʔ.", "x": "اسْلُقيه", "tr": "isluʔīh", "en": "The aubergines? Boil them for five minutes. (to a woman)", "why": "isluʔi + -h."},
+          {"q": "الْفِلْفِل؟ ___ وْحُطُّه بِالْعَجين.", "qTr": "il-filfil? ___ w-ḥuṭṭo bil-ʕajīn.", "x": "افْرُمُه", "tr": "ifrumo", "en": "The pepper? Chop it fine and put it in the dough. (to a man)", "why": "After a consonant: -o."},
+          {"q": "حُطّي ___ سُكَّر بَسّ.", "qTr": "ḥuṭṭi ___ sukkar bass.", "x": "مَعْلَقْتين", "tr": "maʕlaʔtēn", "en": "Put in just two spoons of sugar. (to a woman)", "why": "Two spoons: maʕlaʔtēn."},
+          {"q": "الْجوز؟ ___ فوق الْعَجين.", "qTr": "il-jōz? ___ fōʔ il-ʕajīn.", "x": "رُشّوه", "tr": "rushshūh", "en": "The walnuts? Sprinkle them over the dough. (to two or more)", "why": "rushshu + -h."},
+          {"q": "الْبَصَل؟ ___ بِشْوَيّ زيت.", "qTr": "il-baṣal? ___ bi-shwayy zēt.", "x": "اقْليه", "tr": "iʔlīh", "en": "The onions? Fry them in a little oil. (to a woman)", "why": "iʔli + -h."},
+          {"q": "اشْرَبي ___ مَيّ قَبْل الْغَدا.", "qTr": "ishrabi ___ mayy ʔabl il-ghada.", "x": "كُبّايْتين", "tr": "kubbāytēn", "en": "Drink two glasses of water before lunch. (to a woman)", "why": "Two glasses: kubbāytēn."},
+          {"q": "الْمَكْدوس؟ ___ بِزيت زَتون.", "qTr": "il-makdūs? ___ bi-zēt zatūn.", "x": "غَطّوه", "tr": "ghaṭṭūh", "en": "The makdūs? Cover it with olive oil. (to two or more)", "why": "ghaṭṭu + -h."},
+          {"q": "الْبَنْدورة؟ ___ وْحُطّيها بِالسَّلَطة.", "qTr": "il-bandōra? ___ w-ḥuṭṭīha bis-salaṭa.", "x": "قَطّْعيها", "tr": "ʔaṭṭʕīha", "en": "The tomatoes? Cut them up and put them in the salad. (to a woman)", "why": "bandōra is feminine: -ha."}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {"prompt": "Write the start of a recipe you know as three orders to a friend (a woman), with one quantity.", "checks": [
+            {"label": "an order to a woman", "type": "contains", "any": ["حُطّي", "اسْلُقي", "افْرُمي", "اقْلي", "قَطّْعي", "رُشّي", "فَوّْري", "اشْوي", "احْشي", "غَطّي", "خَلّيه", "خَلّيها", "حُطّيه", "حُطّيها", "اقْليه", "قَطّْعيه", "قَطّْعيها"]},
+            {"label": "a quantity", "type": "contains", "any": ["شْوَيّ", "مَعْلَقة", "مَعْلَقْتين", "كُبّاية", "كُبّايْتين", "كيلو", "حَبّة", "حَبّْتين"]},
+            {"label": "three sentences", "type": "minSentences", "n": 3}
+          ], "model": "قَطّْعي شْوَيّ بَصَل، وِاقْليه بِشْوَيّ زيت. بَعْد ما يْصير دَهَبي، حُطّي عَليه بَنْدورة وْمَعْلَقة مِلِح. بَعْدين حُطّي الْبيض، وْغَطّي الطَّنْجَرة.", "modelTr": "ʔaṭṭʕi shwayy baṣal, w-iʔlīh bi-shwayy zēt. baʕd ma yṣīr dahabi, ḥuṭṭi ʕalē bandōra w-maʕlaʔa mileḥ. baʕdēn ḥuṭṭi il-bēḍ, w-ghaṭṭi iṭ-ṭanjara."}
+        ]}
+      ]
+    },
+    {
+      "id": "b1-11-l2",
+      "title": "Mansaf: the dish and the table",
+      "canDo": "Say what mansaf is, how it is eaten and when, and how bitter coffee is served.",
+      "intro": "Mansaf and how it is eaten, bitter coffee after the meal, and the words for a generous host and a mean one.",
+      "words": [
+        {"x": "مَنْسَف", "tr": "mansaf", "en": "mansaf (lamb in dried yoghurt sauce on rice)", "msa": "مِنْسَف"},
+        {"x": "جَميد", "tr": "jamīd", "en": "dried yoghurt (for mansaf)", "msa": "لَبَن مُجَفَّف"},
+        {"x": "شْراك", "tr": "shrāk", "en": "thin flat bread", "msa": "خُبْز رَقِيق"},
+        {"x": "لوز", "tr": "lōz", "en": "almonds", "msa": "لَوْز"},
+        {"x": "صْنوبَر", "tr": "ṣnōbar", "en": "pine nuts", "msa": "صَنَوْبَر"},
+        {"x": "خَروف / خِرْفان", "tr": "kharūf / khirfān", "en": "sheep, lamb / sheep", "msa": "خَرُوف"},
+        {"x": "ضِيافة", "tr": "ḍiyāfe", "en": "hospitality", "msa": "ضِيَافَة"},
+        {"x": "كَرَم", "tr": "karam", "en": "generosity", "msa": "كَرَم"},
+        {"x": "كَريم / كَريمة", "tr": "karīm / karīme", "en": "generous (m / f)", "msa": "كَرِيم"},
+        {"x": "بَخيل / بَخيلة", "tr": "bakhīl / bakhīle", "en": "stingy, mean (m / f)", "msa": "بَخِيل"},
+        {"x": "دَلّة", "tr": "dalle", "en": "coffee pot (for Arabic coffee)", "msa": "دَلَّة"},
+        {"x": "صَبّ، بِصُبّ", "tr": "ṣabb, biṣubb", "en": "to pour", "msa": "صَبَّ"},
+        {"x": "دَسِم / دَسْمة", "tr": "dasim / dasme", "en": "rich, fatty (of food) (m / f)", "msa": "دَسِم"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Mansaf"},
+        {"t": "p", "html": "<b>مَنْسَف</b> (mansaf) is lamb, <b>لَحْمِة خَروف</b> (laḥmit kharūf), cooked in <b>جَميد</b> (jamīd), dried yoghurt melted into a sauce. It comes on a big round tray, <b>صِنِيّة</b>: thin bread, <b>شْراك</b> (shrāk), at the bottom, rice on it, the meat on top, then fried almonds, <b>لوز</b> (lōz), and pine nuts, <b>صْنوبَر</b> (ṣnōbar). The jamīd comes in a bowl too, and the host pours it over again and again."},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["شْراك", "shrāk", "1. thin bread, at the bottom of the tray"],
+          ["شْوَيّ جَميد", "shwayy jamīd", "2. a little jamīd, sprinkled on the bread"],
+          ["رُزّ", "ruzz", "3. rice"],
+          ["لَحْمِة خَروف", "laḥmit kharūf", "4. lamb, on top of the rice"],
+          ["لوز وْصْنوبَر", "lōz w-ṣnōbar", "5. almonds and pine nuts, fried, on top"],
+          ["جَميد بِزِبْدِيّة", "jamīd bi-zibdiyye", "6. more jamīd in a bowl, for pouring"]
+        ]},
+        {"t": "ex", "items": [
+          {"x": "الْمَنْسَف بِنْأَكِل بِالْإيد الْيَمين.", "tr": "il-mansaf binʔakil bil-ʔīd il-yamīn.", "en": "Mansaf is eaten with the right hand."},
+          {"x": "النّاس بِوَقْفوا حَوالين الصِّنِيّة، وْكُلّ واحَد بْياكُل مِن قُدّامُه.", "tr": "in-nās biwaʔfu ḥawālēn iṣ-ṣiniyye, w-kull wāḥad byākul min ʔuddāmo.", "en": "People stand round the tray, and everyone eats from the part in front of them."},
+          {"x": "لَلضّيوف في مَعالِق، بَسّ الْعادة بِالْإيد.", "tr": "laḍ-ḍyūf fī maʕāliʔ, bass il-ʕāde bil-ʔīd.", "en": "There are spoons for guests, but the custom is the hand."},
+          {"x": "الْمَنْسَف أَكْلِة الْمْناسَبات: الْأَعْراس، وِالْجاهات، وِالضّيف الْغالي.", "tr": "il-mansaf aklit il-mnāsabāt: il-ʔaʕrās, w-il-jāhāt, w-iḍ-ḍēf il-ghāli.", "en": "Mansaf is the dish for occasions: weddings, jāhas, and a dear guest."}
+        ]},
+        {"t": "p", "html": "Beside it, the dishes of the house: <b>مَقْلوبة</b> (A1), turned over onto the tray, and <b>مَكْدوس</b>, which every family keeps in jars in its own way."},
+        {"t": "h", "text": "Coffee after the meal"},
+        {"t": "p", "html": "After mansaf comes bitter coffee, <b>قَهْوة سادة</b> (ʔahwe sāda), poured from a <b>دَلّة</b> (dalle) into a small cup, a little at a time: to pour is <b>صَبّ، بِصُبّ</b> (ṣabb, biṣubb), and pour me is <b>صُبِّلّي</b> (ṣubbilli). You drink it and hand the cup back, and it is filled again. When you have had enough, you shake the cup from side to side: <b>هَزّ الْفِنْجان</b> (hazz il-finjān). Saying <b>لا، شُكْرا</b> without shaking it gets you another cup."},
+        {"t": "ex", "items": [
+          {"x": "شِرِب فِنْجانين، وْبَعْدين هَزّ الْفِنْجان.", "tr": "shirib finjānēn, w-baʕdēn hazz il-finjān.", "en": "He drank two cups, then shook the cup."},
+          {"x": "صُبِّلّي شْوَيّ كَمان، لَو سَمَحْت.", "tr": "ṣubbilli shwayy kamān, law samaḥt.", "en": "Pour me a little more, please. (to a man)"}
+        ]},
+        {"t": "h", "text": "Generous and mean"},
+        {"t": "p", "html": "<b>ضِيافة</b> (ḍiyāfe) is hospitality, and <b>كَرَم</b> (karam) the generosity that goes with it. <b>كَريم</b> / <b>كَريمة</b> (karīm / karīme) is high praise; <b>بَخيل</b> / <b>بَخيلة</b> (bakhīl / bakhīle), stingy, is about the worst thing you can say of a host."},
+        {"t": "ex", "items": [
+          {"x": "الْأُرْدُنِيّين مَعْروفين بِالْكَرَم.", "tr": "il-ʔurduniyyīn maʕrūfīn bil-karam.", "en": "Jordanians are known for their generosity."},
+          {"x": "إِمّ طارِق كَريمة كْتير: ما حَدا بِطْلَع مِن عِنْدْها جوعان.", "tr": "Imm Ṭāriʔ karīme ktīr: mā ḥada biṭlaʕ min ʕindha jūʕān.", "en": "Umm Ṭāriq is very generous: nobody leaves her house hungry."},
+          {"x": "عيب تْكون بَخيل مَع الضّيوف.", "tr": "ʕēb tkūn bakhīl maʕ iḍ-ḍyūf.", "en": "It's shameful to be mean with guests."}
+        ]},
+        {"t": "h", "text": "Saying how food is"},
+        {"t": "list", "items": [
+          "<b>دَسِم</b> / <b>دَسْمة</b> (dasim / dasme): rich, fatty: <b>الْمَنْسَف دَسِم</b>",
+          "<b>زاكي</b>, <b>طَيِّب</b> (A1): tasty; <b>أَطْيَب</b>: tastier, the tastiest: <b>أَطْيَب مَنْسَف أَكَلْتُه</b>",
+          "<b>حامي</b>, <b>مالِح</b> (A2): very hot, salty: <b>الْجَميد مالِح شْوَيّ</b>"
+        ]},
+        {"t": "note", "html": "<b>الْمَنْسَف دَسْمة</b>: <b>الْمَنْسَف دَسِم</b>.<br><b>إِنْتي كَريم</b>: <b>إِنْتي كَريمة</b>."}
+      ],
+      "rules": [
+        "مَنْسَف: لَحْمِة خَروف بِالْجَميد، عَالرُّزّ وِالشّْراك، وْفوقُه لوز وْصْنوبَر",
+        "It is eaten with the right hand, round the tray; the jamīd is poured over again and again",
+        "قَهْوة سادة from the دَلّة: shake the cup when you have had enough",
+        "كَريم / كَريمة: generous; بَخيل / بَخيلة: stingy; الْكَرَم، الضِّيافة"
+      ],
+      "sets": [
+        {"kind": "choose", "title": "What do you say?", "items": [
+          {"q": "What does his shaking the cup mean?", "x": "شِرِب الْقَهْوة، وْهَزّ الْفِنْجان.", "tr": "shirib il-ʔahwe, w-hazz il-finjān.", "options": ["He wants more coffee.", "He has had enough coffee.", "The coffee is too bitter."], "answer": 1, "why": "hazz il-finjān = no more, thank you."},
+          {"q": "Mansaf is eaten with the right hand.", "options": ["الْمَنْسَف بِناكُل بِالْإيد الْيَمين.", "الْمَنْسَف أَكَل بِالْإيد الْيَمين.", "الْمَنْسَف بِنْأَكِل بِالْإيد الْيَمين."], "optionsTr": ["il-mansaf binākul bil-ʔīd il-yamīn.", "il-mansaf akal bil-ʔīd il-yamīn.", "il-mansaf binʔakil bil-ʔīd il-yamīn."], "answer": 2, "why": "It is eaten: binʔakil (b1-05)."},
+          {"q": "What does she say about her father?", "x": "أَبوي كان كَريم كْتير. بيتُه كان مَفْتوح لَلْكُلّ.", "tr": "abūy kān karīm ktīr. bēto kān maftūḥ lal-kull.", "options": ["He was very generous.", "He was very rich.", "He was a little mean."], "answer": 0, "why": "karīm = generous; his house was open to all."},
+          {"q": "She's very generous.", "options": ["هِيِّ كَريم كْتير.", "هِيِّ بَخيلة كْتير.", "هِيِّ كَريمة كْتير."], "optionsTr": ["hiyye karīm ktīr.", "hiyye bakhīle ktīr.", "hiyye karīme ktīr."], "answer": 2, "why": "For a woman: karīme."},
+          {"q": "What is wrong with the mansaf?", "x": "الْمَنْسَف طَيِّب، بَسّ دَسِم شْوَيّ.", "tr": "il-mansaf ṭayyib, bass dasim shwayy.", "options": ["It's a bit rich.", "It's a bit salty.", "It's cold."], "answer": 0, "why": "dasim = rich, fatty."},
+          {"q": "Bitter coffee, please. (to a man)", "options": ["شاي سادة، لَو سَمَحْت.", "قَهْوة سادة، لَو سَمَحْت.", "قَهْوة حِلْوة، لَو سَمَحْت."], "optionsTr": ["shāy sāda, law samaḥt.", "ʔahwe sāda, law samaḥt.", "ʔahwe ḥilwe, law samaḥt."], "answer": 1, "why": "Bitter coffee: ʔahwe sāda."},
+          {"q": "What goes on top?", "x": "فوق اللَّحْمة بِنْحُطّ لوز وْصْنوبَر.", "tr": "fōʔ il-laḥme binḥuṭṭ lōz w-ṣnōbar.", "options": ["rice and bread", "walnuts and pepper", "almonds and pine nuts"], "answer": 2, "why": "lōz w-ṣnōbar = almonds and pine nuts."},
+          {"q": "When is mansaf made?", "x": "الْمَنْسَف لَلْجاهات، وِالْأَعْراس، وِالضّيف الْغالي.", "tr": "il-mansaf lal-jāhāt, w-il-ʔaʕrās, w-iḍ-ḍēf il-ghāli.", "options": ["for big occasions and dear guests", "every morning for breakfast", "only in winter, at home"], "answer": 0, "why": "jāhāt, aʕrās = jāhas, weddings."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "الْمَنْسَف لَحْمِة خَروف بِالْ___.", "qTr": "il-mansaf laḥmit kharūf bil-___.", "x": "جَميد", "tr": "jamīd", "en": "Mansaf is lamb in jamīd.", "why": "Dried yoghurt: jamīd."},
+          {"q": "بِالْآخِر بِنْحُطّ اللّوز وِالـ___ فوق.", "qTr": "bil-ʔākhir binḥuṭṭ il-lōz w-il-___ fōʔ.", "x": "صْنوبَر", "tr": "ṣnōbar", "en": "At the end we put the almonds and the pine nuts on top.", "why": "Pine nuts: ṣnōbar."},
+          {"q": "تَحْت الرُّزّ في ___.", "qTr": "taḥt ir-ruzz fī ___.", "x": "شْراك", "tr": "shrāk", "en": "Under the rice there's thin bread.", "why": "Thin bread: shrāk."},
+          {"q": "نِسْرين ___ كْتير: الطّاوْلة كانَت مَلْيانة.", "qTr": "Nisrīn ___ ktīr: iṭ-ṭāwla kānat malyāne.", "x": "كَريمة", "tr": "karīme", "en": "Nisrīn is very generous: the table was full.", "why": "For a woman: karīme."},
+          {"q": "عيب تْكون ___ مَع الضّيوف.", "qTr": "ʕēb tkūn ___ maʕ iḍ-ḍyūf.", "x": "بَخيل", "tr": "bakhīl", "en": "It's shameful to be mean with guests.", "why": "Mean: bakhīl."},
+          {"q": "لَمّا تْخَلِّص، ___ الْفِنْجان.", "qTr": "lamma tkhalliṣ, ___ il-finjān.", "x": "هِزّ", "tr": "hizz", "en": "When you've finished, shake the cup. (to a man)", "why": "The order of hazz: hizz."},
+          {"q": "صَبّ الْقَهْوة مِن الـ___.", "qTr": "ṣabb il-ʔahwe min il-___.", "x": "دَلّة", "tr": "dalle", "en": "He poured the coffee from the pot.", "why": "The coffee pot: dalle."},
+          {"q": "الْأُرْدُنِيّين مَعْروفين بِالْ___.", "qTr": "il-ʔurduniyyīn maʕrūfīn bil-___.", "x": "كَرَم", "tr": "karam", "en": "Jordanians are known for their generosity.", "why": "Generosity: karam."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "Mansaf is lamb in jamīd.", "x": "الْمَنْسَف لَحْمِة خَروف بِالْجَميد.", "tr": "il-mansaf laḥmit kharūf bil-jamīd.", "alts": ["الْمَنْسَف لَحْمة بِالْجَميد."], "altsTr": ["il-mansaf laḥme bil-jamīd."], "why": "Lamb: laḥmit kharūf."},
+          {"en": "Shake the cup when you've had enough. (to a man)", "x": "هِزّ الْفِنْجان لَمّا تِشْبَع.", "tr": "hizz il-finjān lamma tishbaʕ.", "alts": ["لَمّا تِشْبَع، هِزّ الْفِنْجان."], "altsTr": ["lamma tishbaʕ, hizz il-finjān."], "why": "lamma + the present with no b-."},
+          {"en": "She is very generous.", "x": "هِيِّ كَريمة كْتير.", "tr": "hiyye karīme ktīr.", "alts": ["كَريمة كْتير."], "altsTr": ["karīme ktīr."], "why": "For a woman: karīme."},
+          {"en": "The food is a bit rich.", "x": "الْأَكِل دَسِم شْوَيّ.", "tr": "il-ʔakil dasim shwayy.", "why": "Rich: dasim."},
+          {"en": "Pour me a little coffee, please. (to a man)", "x": "صُبِّلّي شْوَيّ قَهْوة، لَو سَمَحْت.", "tr": "ṣubbilli shwayy ʔahwe, law samaḥt.", "alts": ["صُبِّلّي شْوَيّ قَهْوة، إِذا بِتْريد."], "altsTr": ["ṣubbilli shwayy ʔahwe, iza bitrīd."], "why": "ṣubb + -illi: ṣubbilli."},
+          {"en": "Mansaf is eaten with the right hand.", "x": "الْمَنْسَف بِنْأَكِل بِالْإيد الْيَمين.", "tr": "il-mansaf binʔakil bil-ʔīd il-yamīn.", "alts": ["بِناكُل الْمَنْسَف بِالْإيد الْيَمين."], "altsTr": ["binākul il-mansaf bil-ʔīd il-yamīn."], "why": "It is eaten: binʔakil."},
+          {"en": "Don't be mean! (to a man)", "x": "لا تْكون بَخيل!", "tr": "lā tkūn bakhīl!", "why": "Don't be: la tkūn."},
+          {"en": "Put the almonds and the pine nuts on top. (to a woman)", "x": "حُطّي اللّوز وِالصّْنوبَر فوق.", "tr": "ḥuṭṭi il-lōz w-iṣ-ṣnōbar fōʔ.", "why": "To a woman: ḥuṭṭi."}
+        ]},
+        {"kind": "match", "title": "Match", "items": [
+          {"x": "جَميد", "tr": "jamīd", "en": "dried yoghurt"},
+          {"x": "شْراك", "tr": "shrāk", "en": "thin flat bread"},
+          {"x": "دَلّة", "tr": "dalle", "en": "coffee pot"},
+          {"x": "ضِيافة", "tr": "ḍiyāfe", "en": "hospitality"},
+          {"x": "كَرَم", "tr": "karam", "en": "generosity"},
+          {"x": "دَسِم", "tr": "dasim", "en": "rich, fatty"}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {"prompt": "Write three sentences about a dish your family makes for an occasion: what is in it, when you eat it, and how.", "checks": [
+            {"label": "an occasion", "type": "contains", "any": ["الْعيد", "بِالْعيد", "عُرْس", "بِالْأَعْراس", "الْمْناسَبات", "بِالْمْناسَبات", "عَزيمة", "الْجُمْعة"]},
+            {"label": "three sentences", "type": "minSentences", "n": 3}
+          ], "model": "بِالْعيد، إِمّي بِتِشْوي جاجة كْبيرة بِالْفُرْن، مَع بَطاطا وْخُضْرة. كُلّ الْعيلة بِتيجي عَلى بيت أَهْلي. بِناكُل مَع بَعْض عَلى طاوْلة كْبيرة، وْبِنِحْكي لَلْمَسا.", "modelTr": "bil-ʕīd, immi bitishwi jāje kbīre bil-furn, maʕ baṭāṭa w-khuḍra. kull il-ʕēle bitīji ʕala bēt ahli. binākul maʕ baʕḍ ʕala ṭāwla kbīre, w-biniḥki lal-masa."}
+        ]}
+      ]
+    },
+    {
+      "id": "b1-11-l3",
+      "title": "Insisting and refusing",
+      "canDo": "Insist as a host, refuse twice and accept as a guest, and thank and answer with the fixed phrases.",
+      "intro": "The table talk of an Ammani house in full: how the host insists, how the guest refuses and gives in, and the thanks and their answers.",
+      "words": [
+        {"x": "أَصَرّ، بِصِرّ", "tr": "aṣarr, biṣirr", "en": "to insist (ʕala: on)", "msa": "أَصَرَّ"},
+        {"x": "إِصْرار", "tr": "iṣrār", "en": "insistence", "msa": "إِصْرَار"},
+        {"x": "شِبِع، بِشْبَع", "tr": "shibiʕ, bishbaʕ", "en": "to be full (after eating)", "msa": "شَبِعَ"},
+        {"x": "جاهِز / جاهْزة", "tr": "jāhiz / jāhze", "en": "ready (m / f): il-ʔakil jāhiz", "msa": "جَاهِز"},
+        {"x": "تَكَلُّف", "tr": "takalluf", "en": "ceremony, fuss (bala takalluf: make yourself at home)", "msa": "تَكَلُّف"},
+        {"x": "تْعَذَّب، بِتْعَذَّب", "tr": "tʕazzab, bitʕazzab", "en": "to go to trouble", "msa": "تَعِبَ"},
+        {"x": "غَلَّب، بِغَلِّب", "tr": "ghallab, bighallib", "en": "to put someone out, to trouble", "msa": "أَزْعَجَ"},
+        {"x": "غَلَبة", "tr": "ghalabe", "en": "bother, trouble (for a host)", "msa": "إِزْعَاج"},
+        {"x": "شَهِيّة", "tr": "shahiyye", "en": "appetite", "msa": "شَهِيَّة"},
+        {"x": "دايْمة", "tr": "dāyme", "en": "said to the host after a meal (may your table always be full)", "msa": "دَائِمَة"},
+        {"x": "طَعْمى، بِطَعْمي", "tr": "ṭaʕma, biṭaʕmi", "en": "to feed; to give a taste of", "msa": "أَطْعَمَ"},
+        {"x": "مَعْزوم / مَعْزومة", "tr": "maʕzūm / maʕzūme", "en": "invited (m / f)", "msa": "مَدْعُوّ"},
+        {"x": "بَرَكة", "tr": "baraka", "en": "blessing; plenty", "msa": "بَرَكَة"},
+        {"x": "قَعْدة", "tr": "ʔaʕde", "en": "a get-together, a sitting", "msa": "جَلْسَة"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Offer, refuse, insist, accept"},
+        {"t": "p", "html": "A1 began it: the host offers, the guest says no. In full, the guest says no twice and yes the third time, and the host goes on until the third time."},
+        {"t": "table", "head": ["", "Arabic", "Latin", "English"], "targetCols": [1], "rows": [
+          ["The host offers", "كُلي كَمان!", "kuli kamān!", "Have some more! (to a woman)"],
+          ["The guest says no", "يِسْلَموا إيديكي، شْبِعْت.", "yislamu īdēki, shbiʕt.", "Thank you, I'm full."],
+          ["The host insists", "عيب عَليكي! ما أَكَلْتي إِشي.", "ʕēb ʕalēki! mā akalti ishi.", "Come on! You haven't eaten a thing."],
+          ["The guest says no again", "وَاللَّه شْبِعْت، ما في مَحَلّ.", "walla shbiʕt, mā fī maḥall.", "Honestly, I'm full, there's no room."],
+          ["The host insists again", "وَاللَّه لَتاكْلي! عَشاني.", "walla la-tākli! ʕashāni.", "By God you'll eat! For my sake."],
+          ["The guest gives in", "طَيِّب، بَسّ شْوَيّ.", "ṭayyib, bass shwayy.", "All right, just a little."]
+        ]},
+        {"t": "h", "text": "The host insists"},
+        {"t": "list", "items": [
+          "<b>وَاللَّه لَتاكُل</b> / <b>لَتاكْلي</b> / <b>لَتاكْلوا</b> (walla la-tākul): by God you'll eat; <b>لَ</b> and the present with no b-, as <b>وَاللَّه لَتيجي</b>, by God you'll come",
+          "<b>عيب عَليك</b> / <b>عَليكي</b> (ʕēb ʕalēk): come on, that's not done; <b>عَشاني</b> (b1-03): for my sake",
+          "<b>بَلا تَكَلُّف</b> (bala takalluf): no ceremony, help yourself; <b>الْبيت بيتَك</b> (A1)",
+          "<b>لا تِخْجَل</b> / <b>لا تِخْجَلي</b> (la tikhjal): don't be shy; <b>خَجْلان</b> / <b>خَجْلانة</b>: shy",
+          "<b>أَصَرّ عَلى</b> (aṣarr ʕala) + the present with no b-: <b>أَصَرَّت عَلَيّ آكُل</b>, she insisted I eat; or <b>إِنّ</b>: <b>أَصَرَّت إِنّي آكُل</b>. <b>إِصْرار</b>: insistence"
+        ]},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["أَصَرّيت", "aṣarrēt", "I insisted, you insisted (to a man)"],
+          ["أَصَرّيتي", "aṣarrēti", "you insisted (to a woman)"],
+          ["أَصَرّ", "aṣarr", "he insisted"],
+          ["أَصَرَّت", "aṣarrat", "she insisted"],
+          ["أَصَرّينا", "aṣarrēna", "we insisted"],
+          ["أَصَرّوا", "aṣarru", "they insisted"],
+          ["بِصِرّ", "biṣirr", "he insists"],
+          ["بِتْصِرّي", "bitṣirri", "you insist (to a woman)"]
+        ]},
+        {"t": "h", "text": "The guest refuses"},
+        {"t": "p", "html": "<b>شِبِع</b> (shibiʕ) is to get full; the past says how you are now: <b>شْبِعْت</b> (shbiʕt), I'm full, whoever the host is. <b>شَبْعان</b> / <b>شَبْعانة</b> (A1) says the same. Add <b>الْحَمْدِ لِلَّه</b>, <b>يِسْلَموا إيديكي</b>, or <b>ما في مَحَلّ</b> (mā fī maḥall), there's no room. <b>ما عِنْدي شَهِيّة</b>: I've no appetite."},
+        {"t": "ex", "items": [
+          {"x": "الْحَمْدِ لِلَّه، شْبِعْت.", "tr": "il-ḥamdi lilla, shbiʕt.", "en": "Thank God, I'm full."},
+          {"x": "شْبِعْتي؟ ما أَكَلْتي إِشي!", "tr": "shbiʕti? mā akalti ishi!", "en": "You're full? You haven't eaten anything! (to a woman)"},
+          {"x": "الْوْلاد شِبْعوا، وْراحوا يِلْعَبوا.", "tr": "il-wlād shibʕu, w-rāḥu yilʕabu.", "en": "The children had eaten their fill and went off to play."}
+        ]},
+        {"t": "h", "text": "Thanks and their answers"},
+        {"t": "table", "head": ["You say", "Latin", "The answer", "Latin", "English"], "targetCols": [0, 2], "rows": [
+          ["يِسْلَموا إيديكي", "yislamu īdēki", "اللَّه يْسَلّْمِك", "alla ysallmik", "thanks to the cook (to a woman)"],
+          ["دايْمة", "dāyme", "بِوْجودَك / بِوْجودِك", "bi-wjūdak / bi-wjūdik", "may your table always be full; with you here"],
+          ["تْعَذَّبْتي", "tʕazzabti", "وَلَو، وَلا غَلَبة", "walaw, wala ghalabe", "you went to trouble (to a woman); not at all"],
+          ["غَلَّبْناكُم", "ghallabnākum", "وَلا غَلَبة، الْبيت بيتْكُم", "wala ghalabe, il-bēt bētkum", "we've put you out; no trouble at all"],
+          ["صَحْتين", "ṣaḥtēn", "عَلى قَلْبَك / قَلْبِك", "ʕala ʔalbak / ʔalbik", "enjoy your meal (A1)"]
+        ]},
+        {"t": "p", "html": "<b>دايْمة</b> is short for <b>سُفْرة دايْمة</b> (sufra dāyme), said at the end of the meal; the host answers <b>بِوْجودَك</b> (bi-wjūdak), with you here, or <b>بِوْجودْكُم</b> to two or more."},
+        {"t": "h", "text": "Round the table"},
+        {"t": "list", "items": [
+          "<b>إِنْتي مَعْزومة</b> (inti maʕzūme): you're invited; <b>مَعْزومين</b> to two or more",
+          "<b>طَعْمينا!</b> (ṭaʕmīna!): give us a taste! <b>طَعْميه مِن الْمَكْدوس</b>: give him some makdūs",
+          "<b>الْأَكِل قَليل، بَسّ فيه بَرَكة</b>: there isn't much food, but it goes a long way",
+          "<b>كانَت قَعْدة حِلْوة</b> (kānat ʔaʕde ḥilwe): it was a lovely get-together"
+        ]},
+        {"t": "note", "html": "<b>يِسْلَموا إيديك</b> to a woman: <b>يِسْلَموا إيديكي</b>.<br><b>وَاللَّه بِتاكُل</b> for by God you'll eat: <b>وَاللَّه لَتاكُل</b>.<br><b>أَصَرَّت عَلَيّ باكُل</b>: <b>أَصَرَّت عَلَيّ آكُل</b>."}
+      ],
+      "rules": [
+        "The guest says no twice and yes the third time; the host goes on until then",
+        "وَاللَّه لَتاكُل (لَتاكْلي، لَتاكْلوا): لَ + the present with no b-",
+        "أَصَرّ عَلى + the present with no b-: أَصَرَّت عَلَيّ آكُل",
+        "شْبِعْت: I'm full, whoever the host is",
+        "يِسْلَموا إيديكي، اللَّه يْسَلّْمِك؛ دايْمة، بِوْجودَك؛ تْعَذَّبْتي، وَلا غَلَبة"
+      ],
+      "sets": [
+        {"kind": "choose", "title": "What do you say?", "items": [
+          {"q": "The meal is over. What do you say to the host?", "options": ["صَحْتين!", "دايْمة!", "عَلى قَلْبَك!"], "optionsTr": ["ṣaḥtēn!", "dāyme!", "ʕala ʔalbak!"], "answer": 1, "why": "At the end of a meal: dāyme."},
+          {"q": "What happened?", "x": "أَصَرَّت عَلَيّ آكُل مَرّة تانْية، وْما قْدِرْت أَقول لا.", "tr": "aṣarrat ʕalayy ākul marra tānye, w-mā ʔdirt aʔūl lā.", "options": ["She wouldn't let me eat any more.", "I insisted that she eat again.", "She insisted I eat again, and I couldn't say no."], "answer": 2, "why": "aṣarrat ʕalayy ākul = she insisted I eat."},
+          {"q": "By God you'll eat! (to a woman)", "options": ["وَاللَّه لَتاكْلي!", "وَاللَّه لَتاكُل!", "وَاللَّه بِتاكْلي!"], "optionsTr": ["walla la-tākli!", "walla la-tākul!", "walla bitākli!"], "answer": 0, "why": "la- and the present with no b-; to a woman: tākli."},
+          {"q": "What is she telling him?", "x": "لا تِخْجَل، كُل! الْبيت بيتَك.", "tr": "lā tikhjal, kul! il-bēt bētak.", "options": ["Don't eat too much, there isn't enough.", "Don't be shy, eat! Make yourself at home.", "Don't be late, the food is ready."], "answer": 1, "why": "la tikhjal = don't be shy."},
+          {"q": "A woman guest says yislamu īdēki. The cook answers:", "options": ["دايْمة.", "عيب عَليكي.", "اللَّه يْسَلّْمِك."], "optionsTr": ["dāyme.", "ʕēb ʕalēki.", "alla ysallmik."], "answer": 2, "why": "The answer to yislamu: alla ysallmik."},
+          {"q": "Why is she saying no?", "x": "وَاللَّه شْبِعْت، ما في مَحَلّ.", "tr": "walla shbiʕt, mā fī maḥall.", "options": ["She is full: there's no room left.", "There's no room at the table.", "She doesn't like the food."], "answer": 0, "why": "shbiʕt = I'm full; mā fī maḥall = no room."},
+          {"q": "We've put you to a lot of trouble.", "options": ["تْعَذَّبْنا كْتير.", "غَلَّبْناكُم كْتير.", "ما في غَلَبة."], "optionsTr": ["tʕazzabna ktīr.", "ghallabnākum ktīr.", "mā fī ghalabe."], "answer": 1, "why": "We've put you out: ghallabnākum."},
+          {"q": "What does she want?", "x": "طَعْمينا مِن مَكْدوسِك!", "tr": "ṭaʕmīna min makdūsik!", "options": ["to taste the makdūs", "the recipe for the makdūs", "to buy a jar of makdūs"], "answer": 0, "why": "ṭaʕmīna = give us a taste."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "وَاللَّه لَـ___! ما أَكَلْت إِشي.", "qTr": "walla la-___! mā akalt ishi.", "x": "تاكُل", "tr": "tākul", "en": "By God you'll eat! You haven't eaten anything. (to a man)", "why": "la- and the present with no b-."},
+          {"q": "وَاللَّه ___، يِسْلَموا إيديكي.", "qTr": "walla ___, yislamu īdēki.", "x": "شْبِعْت", "tr": "shbiʕt", "en": "Honestly, I'm full, thank you.", "alts": ["شَبْعان", "شَبْعانة"], "altsTr": ["shabʕān", "shabʕāne"], "why": "I'm full: shbiʕt."},
+          {"q": "إِمّ طارِق ___ عَلَيّ آكُل مَرّة تانْية.", "qTr": "Imm Ṭāriʔ ___ ʕalayy ākul marra tānye.", "x": "أَصَرَّت", "tr": "aṣarrat", "en": "Umm Ṭāriq insisted I eat again.", "why": "She insisted: aṣarrat."},
+          {"q": "كُلوا، ___ تَكَلُّف!", "qTr": "kulu, ___ takalluf!", "x": "بَلا", "tr": "bala", "en": "Eat, no ceremony! (to two or more)", "why": "bala takalluf."},
+          {"q": "سُفْرة ___!", "qTr": "sufra ___!", "x": "دايْمة", "tr": "dāyme", "en": "May your table always be full!", "why": "sufra dāyme."},
+          {"q": "___ كْتير الْيوم، يا خالْتو.", "qTr": "___ ktīr il-yōm, yā khālto.", "x": "تْعَذَّبْتي", "tr": "tʕazzabti", "en": "You went to a lot of trouble today, auntie.", "why": "To a woman: tʕazzabti."},
+          {"q": "لا، ___ غَلَبة!", "qTr": "lā, ___ ghalabe!", "x": "وَلا", "tr": "wala", "en": "No, no trouble at all!", "why": "wala ghalabe."},
+          {"q": "إِنْتي ___ عِنّا يوم الْجُمْعة.", "qTr": "inti ___ ʕinna yōm il-jumʕa.", "x": "مَعْزومة", "tr": "maʕzūme", "en": "You're invited to our place on Friday. (to a woman)", "why": "For a woman: maʕzūme."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "By God you'll eat! (to two or more)", "x": "وَاللَّه لَتاكْلوا!", "tr": "walla la-tāklu!", "why": "To two or more: tāklu."},
+          {"en": "I'm full, thank you. (to a woman who cooked)", "x": "شْبِعْت، يِسْلَموا إيديكي.", "tr": "shbiʕt, yislamu īdēki.", "alts": ["يِسْلَموا إيديكي، شْبِعْت.", "أَنا شْبِعْت، يِسْلَموا إيديكي.", "الْحَمْدِ لِلَّه شْبِعْت، يِسْلَموا إيديكي."], "altsTr": ["yislamu īdēki, shbiʕt.", "ana shbiʕt, yislamu īdēki.", "il-ḥamdi lilla shbiʕt, yislamu īdēki."], "why": "shbiʕt; to a woman: īdēki."},
+          {"en": "She insisted that we stay for dinner.", "x": "أَصَرَّت إِنّا نْضَلّ عَالْعَشا.", "tr": "aṣarrat inna nḍall ʕal-ʕasha.", "alts": ["أَصَرَّت عَلينا نْضَلّ عَالْعَشا.", "أَصَرَّت نْضَلّ عَالْعَشا."], "altsTr": ["aṣarrat ʕalēna nḍall ʕal-ʕasha.", "aṣarrat nḍall ʕal-ʕasha."], "why": "aṣarr + the present with no b-."},
+          {"en": "Don't be shy, eat! (to a woman)", "x": "لا تِخْجَلي، كُلي!", "tr": "lā tikhjali, kuli!", "alts": ["لا تْكوني خَجْلانة، كُلي!"], "altsTr": ["lā tkūni khajlāne, kuli!"], "why": "To a woman: la tikhjali, kuli."},
+          {"en": "You went to a lot of trouble. (to two or more)", "x": "تْعَذَّبْتوا كْتير.", "tr": "tʕazzabtu ktīr.", "why": "To two or more: tʕazzabtu."},
+          {"en": "No trouble at all.", "x": "وَلا غَلَبة.", "tr": "wala ghalabe.", "alts": ["وَلَو، وَلا غَلَبة."], "altsTr": ["walaw, wala ghalabe."], "why": "wala ghalabe."},
+          {"en": "We've put you out. (to two or more)", "x": "غَلَّبْناكُم.", "tr": "ghallabnākum.", "why": "ghallabna + -kum."},
+          {"en": "For my sake, just a little. (to a woman)", "x": "عَشاني، بَسّ شْوَيّ.", "tr": "ʕashāni, bass shwayy.", "alts": ["بَسّ شْوَيّ، عَشاني."], "altsTr": ["bass shwayy, ʕashāni."], "why": "ʕashāni = for my sake."}
+        ]},
+        {"kind": "fix", "title": "One mistake", "help": "Each line has one mistake. Write it right.", "items": [
+          {"bad": "يِسْلَموا إيديك يا خالْتو.", "badTr": "yislamu īdēk yā khālto.", "x": "يِسْلَموا إيديكي يا خالْتو.", "tr": "yislamu īdēki yā khālto.", "en": "Thank you for the food, auntie.", "why": "To a woman: īdēki."},
+          {"bad": "وَاللَّه بِتاكُل!", "badTr": "walla bitākul!", "x": "وَاللَّه لَتاكُل!", "tr": "walla la-tākul!", "en": "By God you'll eat! (to a man)", "why": "la- and the present with no b-."},
+          {"bad": "أَصَرَّت عَلَيّ باكُل كَمان.", "badTr": "aṣarrat ʕalayy bākul kamān.", "x": "أَصَرَّت عَلَيّ آكُل كَمان.", "tr": "aṣarrat ʕalayy ākul kamān.", "en": "She insisted I eat more.", "why": "After aṣarr ʕala, no b-."},
+          {"bad": "إِنْتي مَعْزوم عَالْعَشا.", "badTr": "inti maʕzūm ʕal-ʕasha.", "x": "إِنْتي مَعْزومة عَالْعَشا.", "tr": "inti maʕzūme ʕal-ʕasha.", "en": "You're invited to dinner. (to a woman)", "why": "For a woman: maʕzūme."},
+          {"bad": "تْعَذَّبْت كْتير يا خالْتو!", "badTr": "tʕazzabt ktīr yā khālto!", "x": "تْعَذَّبْتي كْتير يا خالْتو!", "tr": "tʕazzabti ktīr yā khālto!", "en": "You went to a lot of trouble, auntie!", "why": "To a woman: tʕazzabti."},
+          {"bad": "أَنا شَبْعان، يِسْلَموا إيديكي.", "badTr": "ana shabʕān, yislamu īdēki.", "x": "أَنا شَبْعانة، يِسْلَموا إيديكي.", "tr": "ana shabʕāne, yislamu īdēki.", "en": "I'm full, thank you. (a woman speaking)", "why": "A woman says shabʕāne."}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {"prompt": "Write a short exchange at a table: the host (a woman) offers and insists twice; you refuse twice and say yes the third time.", "checks": [
+            {"label": "the host insists", "type": "contains", "any": ["وَاللَّه", "عيب", "عَشاني", "لَتاكْلي", "لَتاكُل"]},
+            {"label": "you refuse", "type": "contains", "any": ["شْبِعْت", "شَبْعانة", "شَبْعان", "مَحَلّ"]},
+            {"label": "you give in", "type": "contains", "any": ["طَيِّب", "ماشي", "شْوَيّ", "عَشانِك"]},
+            {"label": "four sentences", "type": "minSentences", "n": 4}
+          ], "model": "هِيِّ: كُلي كَمان! أَنا: يِسْلَموا إيديكي، شْبِعْت. هِيِّ: عيب عَليكي، ما أَكَلْتي إِشي! أَنا: وَاللَّه شْبِعْت، ما في مَحَلّ. هِيِّ: وَاللَّه لَتاكْلي، عَشاني. أَنا: طَيِّب، بَسّ شْوَيّ.", "modelTr": "hiyye: kuli kamān! ana: yislamu īdēki, shbiʕt. hiyye: ʕēb ʕalēki, mā akalti ishi! ana: walla shbiʕt, mā fī maḥall. hiyye: walla la-tākli, ʕashāni. ana: ṭayyib, bass shwayy."}
+        ]}
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-11-s",
+      "title": "Forty jars and a pair of scissors",
+      "band": "B1",
+      "recap": "In Ṣweileh, Abu Salīm's tailor's shop by the mosque is a phone shop now. The old man next door told Emma and Ṭāriq that Abu Salīm died eight years ago, and gave them the number of his daughter, Nisrīn, who sews at home. On the phone Nisrīn was quiet for a long time, then said: my father used to talk about that driver. Come to us. She asked them to lunch on Friday.",
+      "cast": [["Nisrīn", "Abu Salīm's daughter, a seamstress"], ["Emma", "a physiotherapist from Bristol"], ["Ṭāriq", "a sound engineer, who makes Line 7"], ["Jūd", "Ṭāriq's daughter"], ["Umm Ṭāriq", "Ṭāriq's mother"], ["Abu Ṭāriq", "Ṭāriq's father, who drove bus seven"]],
+      "paras": [
+        [
+          {"x": "يوم الْجُمْعة السّاعة وَحْدة، إيمّا وْطارِق وْجود وْإِمّ طارِق طِلْعوا عَلى صْويلِح، عَلى بيت نِسْرين.", "tr": "yōm il-jumʕa is-sāʕa waḥde, Ēmma w-Ṭāriʔ w-Jūd w-ʔImm Ṭāriʔ ṭilʕu ʕala Ṣwēliḥ, ʕala bēt Nisrīn.", "en": "On Friday at one, Emma, Ṭāriq, Jūd and Umm Ṭāriq went up to Ṣweileh, to Nisrīn's."},
+          {"x": "إِمّ طارِق قالَت إِنّْها جاية عَشان تْشوف الطَّبْخ الشّامي، وْبَسّ.", "tr": "Imm Ṭāriʔ ʔālat innha jāye ʕashān tshūf iṭ-ṭabkh ish-shāmi, w-bass.", "en": "Umm Ṭāriq said she was only coming to see Damascus cooking, that's all."},
+          {"x": "نِسْرين ساكْنة بِشَقّة زْغيرة. جَنْب الشُّبّاك في ماكينِة خِياطة، وْعَليها فُسْتان أَبْيَض.", "tr": "Nisrīn sākne bi-shaʔʔa zghīre. janb ish-shubbāk fī mākīnit khiyāṭa, w-ʕalēha fustān abyaḍ.", "en": "Nisrīn lives in a small flat. By the window there's a sewing machine, with a white dress on it."},
+          {"x": "الطّاوْلة كانَت مَلْيانة: كُبّة، وْمَحْشي، وْسَلَطة، وْبِالْوَسَط صَحْن مَكْدوس كْبير.", "tr": "iṭ-ṭāwla kānat malyāne: kubbe, w-maḥshi, w-salaṭa, w-bil-wasaṭ ṣaḥn makdūs kbīr.", "en": "The table was full: kubbe, stuffed vegetables, salad, and in the middle a big plate of makdūs."},
+          {"x": "أَهْلا وْسَهْلا! تْفَضَّلوا، الْبيت بيتْكُم، وْبَلا تَكَلُّف.", "tr": "ahla w-sahla! tfaḍḍalu, il-bēt bētkum, w-bala takalluf.", "en": "Welcome! Come in, make yourselves at home, no ceremony.", "s": "Nisrīn"}
+        ],
+        [
+          {"x": "نِسْرين حَطَّت كُبّة بِصَحْن إِمّ طارِق.", "tr": "Nisrīn ḥaṭṭat kubbe bi-ṣaḥn Imm Ṭāriʔ.", "en": "Nisrīn put a kubbe on Umm Ṭāriq's plate."},
+          {"x": "يِسْلَموا إيديكي يا بِنْتي، بَسّ أَنا مِش جوعانة.", "tr": "yislamu īdēki yā binti, bass ana mish jūʕāne.", "en": "Thank you, dear, but I'm not hungry.", "s": "Umm Ṭāriq"},
+          {"x": "عيب يا خالْتو! ما أَكَلْتي إِشي.", "tr": "ʕēb yā khālto! mā akalti ishi.", "en": "Come on, auntie! You haven't eaten anything.", "s": "Nisrīn"},
+          {"x": "وَاللَّه شْبِعْت.", "tr": "walla shbiʕt.", "en": "Honestly, I'm full.", "s": "Umm Ṭāriq"},
+          {"x": "وَاللَّه لَتاكْلي! عَشاني، بَسّ وَحْدة.", "tr": "walla la-tākli! ʕashāni, bass waḥde.", "en": "By God you'll eat! For my sake, just one.", "s": "Nisrīn"},
+          {"x": "الْمَرّة التّالْتة، إِمّ طارِق أَكَلَت. وْبَعْدين أَكَلَت كَمان وَحْدة.", "tr": "il-marra it-tālte, Imm Ṭāriʔ akalat. w-baʕdēn akalat kamān waḥde.", "en": "The third time, Umm Ṭāriq ate. And then she ate another one."},
+          {"x": "جود ما قالَت لا وَلا مَرّة. أَكَلَت مِن كُلّ صَحْن.", "tr": "Jūd mā ʔālat lā wala marra. akalat min kull ṣaḥn.", "en": "Jūd didn't say no once. She ate from every plate."},
+          {"x": "بِنْتي ما بِتِعْرِف قَواعِد الضِّيافة.", "tr": "binti mā bitiʕrif ʔawāʕid iḍ-ḍiyāfe.", "en": "My daughter doesn't know the rules of hospitality.", "s": "Ṭāriq"},
+          {"x": "بَعْرِف قاعْدة وَحْدة: الْأَكِل الطَّيِّب ما بِنْرَفِض.", "tr": "baʕrif ʔāʕde waḥde: il-ʔakil iṭ-ṭayyib mā binrafiḍ.", "en": "I know one rule: good food isn't refused.", "s": "Jūd"}
+        ],
+        [
+          {"x": "إيمّا داقَت الْمَكْدوس، وْما حَكَت وَلا كِلْمة.", "tr": "Ēmma dāʔat il-makdūs, w-mā ḥakat wala kilme.", "en": "Emma tasted the makdūs and didn't say a word."},
+          {"x": "هادا أَطْيَب مَكْدوس أَكَلْتُه بِحَياتي!", "tr": "hāda aṭyab makdūs akalto bi-ḥayāti!", "en": "This is the best makdūs I've ever eaten!", "s": "Emma"},
+          {"x": "هادا مَكْدوس أَبوي، اللَّه يِرْحَمُه. كُلّ خَريف كان يِكْبِس أَرْبْعين بِتِنْجانة زْغيرة.", "tr": "hāda makdūs abūy, alla yirḥamo. kull kharīf kān yikbis arbʕīn bitinjāne zghīre.", "en": "This is my father's makdūs, God rest him. Every autumn he used to pickle forty small aubergines.", "s": "Nisrīn"},
+          {"x": "وْكُلّ مَرْطَبان كان إِلُه قُصّة: هادا مِن سَنِة الْعُرْس، وْهادا مِن سَنِة التَّلْجة الْكْبيرة.", "tr": "w-kull marṭabān kān ilo ʔuṣṣa: hāda min sanit il-ʕurs, w-hāda min sanit it-talje il-kbīre.", "en": "And every jar had its story: this one from the year of the wedding, that one from the year of the big snow.", "s": "Nisrīn"},
+          {"x": "كُنّا نِشْتْغِل لَنُصّ اللّيل، وْهُوِّ يِحْكي، وْبِالْآخِر يْقول:", "tr": "kunna nishtghil la-nuṣṣ il-lēl, w-huwwe yiḥki, w-bil-ʔākhir yʔūl:", "en": "We used to work until midnight, with him talking, and in the end he'd say:", "s": "Nisrīn"},
+          {"s": "Nisrīn", "dial": "syria", "x": "هَلَّق ما عَم نِلْحَق، بُكْرة مِنْكَمِّل.", "tr": "hallaʔ mā ʕam nilḥaʔ, bukra minkammil.", "en": "We can't get it done now; we'll carry on tomorrow.", "amm": {"x": "هَسّا ما بِنِلْحَق، بُكْرة بِنْكَمِّل.", "tr": "hassa mā binilḥaʔ, bukra binkammil."}},
+          {"x": "إيمّا طَلْعَت دَفْتَرْها، وْنِسْرين قالَتِلْها الطَّريقة خَطْوة خَطْوة.", "tr": "Ēmma ṭalʕat daftarha, w-Nisrīn ʔālatilha iṭ-ṭarīʔa khaṭwe khaṭwe.", "en": "Emma took out her notebook, and Nisrīn told her the recipe step by step."},
+          {"x": "اسْلُقي الْبِتِنْجان خَمْس دَقايِق، وْبَعْدين خَلّيه يِنْشَف ليلة كامْلة.", "tr": "isluʔi il-bitinjān khams daʔāyiʔ, w-baʕdēn khallīh yinshaf lēle kāmle.", "en": "Boil the aubergines for five minutes, then let them dry for a whole night.", "s": "Nisrīn"},
+          {"x": "لا، أَنا بَسْلُقُه أَقَلّ، عَشان ما يْصير طَري كْتير.", "tr": "lā, ana basluʔo aʔall, ʕashān mā yṣīr ṭari ktīr.", "en": "No, I boil it for less, so that it doesn't get too soft.", "s": "Umm Ṭāriq"},
+          {"x": "وْبَعْدين احْشيه جوز وْفِلْفِل أَحْمَر وْتوم.", "tr": "w-baʕdēn iḥshīh jōz w-filfil aḥmar w-tōm.", "en": "And then stuff it with walnuts, red pepper and garlic.", "s": "Nisrīn"},
+          {"x": "توم؟ إِحْنا ما بِنْحُطّ توم بِالْمَكْدوس.", "tr": "tōm? iḥna mā binḥuṭṭ tōm bil-makdūs.", "en": "Garlic? We don't put garlic in makdūs.", "s": "Umm Ṭāriq"},
+          {"x": "أَبوي كان يْقول: الْمَكْدوس بَلا توم، زَيّ الْخَيّاط بَلا مَقَصّ.", "tr": "abūy kān yʔūl: il-makdūs bala tōm, zayy il-khayyāṭ bala maʔaṣṣ.", "en": "My father used to say: makdūs without garlic is like a tailor without scissors.", "s": "Nisrīn"},
+          {"x": "إيمّا كَتْبَت كُلّ خَطْوة، وْإِمّ طارِق ناقَشَت كُلّ خَطْوة.", "tr": "Ēmma katbat kull khaṭwe, w-ʔImm Ṭāriʔ nāʔashat kull khaṭwe.", "en": "Emma wrote down every step, and Umm Ṭāriq argued with every step."}
+        ],
+        [
+          {"x": "بَعْد الْقَهْوة، نِسْرين جابَت صُرِّة قُماش زْغيرة، وْحَطَّتْها عَالطّاوْلة.", "tr": "baʕd il-ʔahwe, Nisrīn jābat ṣurrit ʔumāsh zghīre, w-ḥaṭṭatha ʕaṭ-ṭāwla.", "en": "After the coffee, Nisrīn brought a small cloth bundle and put it on the table."},
+          {"x": "أَبوي كان يْقول إِنُّه الشّوفير كان يِسْأَلُه كُلّ يوم عَن فُسْتان الْعَروس: خَلَّصْتُه وِلّا لِسّا؟", "tr": "abūy kān yʔūl inno ish-shōfēr kān yisʔalo kull yōm ʕan fustān il-ʕarūs: khallaṣto willa lissa?", "en": "My father used to say the driver asked him every day about the bride's dress: have you finished it or not yet?", "s": "Nisrīn"},
+          {"x": "فَتْحَت الصُّرّة شْوَيّ شْوَيّ. جُوّة كان في مَقَصّ طَويل وْأَسْوَد، وْعَليه حَرْفين مِن اسْمُه.", "tr": "fatḥat iṣ-ṣurra shwayy shwayy. juwwa kān fī maʔaṣṣ ṭawīl w-ʔaswad, w-ʕalē ḥarfēn min ismo.", "en": "She opened the bundle slowly. Inside there was a pair of scissors, long and black, with two letters of his name on them."},
+          {"x": "هادا مَقَصّ أَبوي. كُلّ عُمْرُه وْهُوِّ بِقُصّ فيه.", "tr": "hāda maʔaṣṣ abūy. kull ʕumro w-huwwe biʔuṣṣ fī.", "en": "These are my father's scissors. He cut with them all his life.", "s": "Nisrīn"},
+          {"x": "مُمْكِن أَمْسِكُه؟", "tr": "mumkin amsiko?", "en": "Can I hold them?", "s": "Jūd"},
+          {"x": "امْسِكيه، بَسّ ديري بالِك. لِسّا بِقُصّ.", "tr": "imsikīh, bass dīri bālik. lissa biʔuṣṣ.", "en": "Hold them, but be careful. They still cut.", "s": "Nisrīn"},
+          {"x": "نِسْرين، بِتِقْدَري تْجيبيه عَالِاسْتودْيو يوم الْخَميس؟", "tr": "Nisrīn, bitiʔdari tjībīh ʕal-istūdyo yōm il-khamīs?", "en": "Nisrīn, could you bring them to the studio on Thursday?", "s": "Ṭāriq"},
+          {"x": "بَجيبُه. أَبوي كان يْحِبّ يِحْكي، خَلّي الْمَقَصّ يِحْكي عَنُّه.", "tr": "bajību. abūy kān yḥibb yiḥki, khalli il-maʔaṣṣ yiḥki ʕanno.", "en": "I'll bring them. My father loved to talk; let the scissors talk for him.", "s": "Nisrīn"}
+        ],
+        [
+          {"x": "عَالْباب، إِمّ طارِق مِسْكَت إيد نِسْرين.", "tr": "ʕal-bāb, Imm Ṭāriʔ miskat īd Nisrīn.", "en": "At the door, Umm Ṭāriq took Nisrīn's hand."},
+          {"x": "الْجُمْعة الْجاية إِنْتي مَعْزومة عِنّا، عَالْمَنْسَف.", "tr": "il-jumʕa il-jāye inti maʕzūme ʕinna, ʕal-mansaf.", "en": "Next Friday you're invited to our place, for mansaf.", "s": "Umm Ṭāriq"},
+          {"x": "لا يا خالْتو، ما في داعي، تْعَذَّبْتوا لَهون.", "tr": "lā yā khālto, mā fī dāʕi, tʕazzabtu la-hōn.", "en": "No, auntie, there's no need, you've come all this way.", "s": "Nisrīn"},
+          {"x": "وَاللَّه لَتيجي! السّاعة تِنْتين، عِنْد الْبَوّابة الْخَضْرا.", "tr": "walla la-tīji! is-sāʕa tintēn, ʕind il-bawwābe il-khaḍra.", "en": "By God you'll come! Two o'clock, at the green gate.", "s": "Umm Ṭāriq"},
+          {"x": "بِالسَّيّارة، إِمّ طارِق كانَت ساكْتة شْوَيّ، وْبَعْدين قالَت:", "tr": "bis-sayyāra, Imm Ṭāriʔ kānat sākte shwayy, w-baʕdēn ʔālat:", "en": "In the car, Umm Ṭāriq was quiet for a while, and then she said:"},
+          {"x": "الْمَكْدوس طَيِّب، ما بَقول لا. بَسّ خَلّيها تْشوف الْمَنْسَف تَبَعي.", "tr": "il-makdūs ṭayyib, mā baʔūl lā. bass khallīha tshūf il-mansaf tabaʕi.", "en": "The makdūs is good, I won't say it isn't. But let her see my mansaf.", "s": "Umm Ṭāriq"}
+        ],
+        [
+          {"x": "يوم الْخَميس السّاعة سَبْعة، نِسْرين كانَت بِالِاسْتودْيو، وِالْمَقَصّ قُدّامْها عَالطّاوْلة.", "tr": "yōm il-khamīs is-sāʕa sabʕa, Nisrīn kānat bil-istūdyo, w-il-maʔaṣṣ ʔuddāmha ʕaṭ-ṭāwla.", "en": "On Thursday at seven, Nisrīn was in the studio, with the scissors in front of her on the table."},
+          {"x": "حَكَت عَن أَبوها: كيف إِجا مِن الشّام، وْكيف كان يْغَنّي وْهُوِّ بِخَيِّط.", "tr": "ḥakat ʕan abūha: kīf ija min ish-Shām, w-kīf kān yghanni w-huwwe bikhayyiṭ.", "en": "She talked about her father: how he came from Damascus, and how he used to sing as he sewed."},
+          {"x": "بِآخِر الْحَلْقة، مِسْكَت الْمَقَصّ، وْقَصَّت مَرّة وَحْدة قُدّام الْمايْك.", "tr": "bi-ʔākhir il-ḥalʔa, miskat il-maʔaṣṣ, w-ʔaṣṣat marra waḥde ʔuddām il-māyk.", "en": "At the end of the episode, she picked up the scissors and snapped them once in front of the microphone."},
+          {"x": "أَبو طارِق كان بِسَيّارْتُه قُدّام الْبَوّابة الْخَضْرا، زَيّ كُلّ خَميس. لَمّا سِمِع صوت الْمَقَصّ، عَلّى الرّادْيو.", "tr": "Abu Ṭāriʔ kān bi-sayyārto ʔuddām il-bawwābe il-khaḍra, zayy kull khamīs. lamma simiʕ ṣōt il-maʔaṣṣ, ʕalla ir-rādyo.", "en": "Abu Ṭāriq was in his car in front of the green gate, as every Thursday. When he heard the sound of the scissors, he turned the radio up."},
+          {"x": "تَلَفون الْمَحَطّة ضَلّ يْرِنّ لَنُصّ اللّيل: النّاس بِدّْهُم يِسْمَعوا الْمَقَصّ مَرّة تانْية.", "tr": "talafōn il-maḥaṭṭa ḍall yrinn la-nuṣṣ il-lēl: in-nās biddhum yismaʕu il-maʔaṣṣ marra tānye.", "en": "The station's phone kept ringing until midnight: people wanted to hear the scissors again."}
+        ],
+        [
+          {"x": "يوم الْجُمْعة، نِسْرين إِجَت عَالْمَنْسَف، وْجابَت مَعْها مَرْطَبان مَكْدوس.", "tr": "yōm il-jumʕa, Nisrīn ijat ʕal-mansaf, w-jābat maʕha marṭabān makdūs.", "en": "On Friday, Nisrīn came for the mansaf and brought a jar of makdūs with her."},
+          {"x": "يا نَبيل، هاي نِسْرين، بِنْت أَبو سَليم.", "tr": "yā Nabīl, hāy Nisrīn, bint Abu Salīm.", "en": "Nabīl, this is Nisrīn, Abu Salīm's daughter.", "s": "Umm Ṭāriq"},
+          {"x": "بَعْد الْغَدا، أَبو طارِق وْنِسْرين حَكوا ساعة كامْلة عَن صْويلِح بِالتِّسْعينات.", "tr": "baʕd il-ghada, Abu Ṭāriʔ w-Nisrīn ḥaku sāʕa kāmle ʕan Ṣwēliḥ bit-tisʕīnāt.", "en": "After lunch, Abu Ṭāriq and Nisrīn talked for a whole hour about Ṣweileh in the nineties."},
+          {"x": "تْذَكَّر اسْم إِمام الْجامِع، الشّيخ يوسِف، وْسِعْر الْفُسْتان عِنْد أَبوها، خَمِسْطَعْشَر دينار.", "tr": "tzakkar ism imām il-jāmiʕ, ish-shēkh Yūsif, w-siʕr il-fustān ʕind abūha, khamisṭaʕshar dīnār.", "en": "He remembered the name of the mosque's imam, Shēkh Yūsif, and the price of a dress at her father's, fifteen dinars."},
+          {"x": "وْسَيّارِةْ أَبوكي كانَت زَرْقا، وْكان يِغْسِلْها كُلّ جُمْعة قُدّام الْمَحَلّ.", "tr": "w-sayyārit abūki kānat zarga, w-kān yighsilha kull jumʕa guddām il-maḥall.", "en": "And your father's car was blue, and he washed it every Friday in front of the shop.", "s": "Abu Ṭāriq"},
+          {"x": "عَمّو، إِنْتَ بِتِتْذَكَّر كُلّ إِشي!", "tr": "ʕammo, inta bititzakkar kull ishi!", "en": "Uncle, you remember everything!", "s": "Nisrīn"},
+          {"x": "بَعْد شْوَيّ، أَبو طارِق مال عَلى إِمّ طارِق، وْسَأَلْها بِصوت واطي:", "tr": "baʕd shwayy, Abu Ṭāriʔ māl ʕala Imm Ṭāriʔ, w-saʔalha bi-ṣōt wāṭi:", "en": "A little later, Abu Ṭāriq leaned towards Umm Ṭāriq and asked her quietly:"},
+          {"x": "يا رُلى، مين هاي الصَّبِيّة؟ شو اسْمْها؟", "tr": "yā Rula, mīn hāy iṣ-ṣabiyye? shū ismha?", "en": "Rula, who's this young woman? What's her name?", "s": "Abu Ṭāriq"},
+          {"x": "نِسْرين، يا نَبيل. بِنْت أَبو سَليم. قُلْتِلَّك قَبْل ساعة.", "tr": "Nisrīn, yā Nabīl. bint Abu Salīm. ʔultillak ʔabl sāʕa.", "en": "Nisrīn, Nabīl. Abu Salīm's daughter. I told you an hour ago.", "s": "Umm Ṭāriq"},
+          {"x": "أَبو طارِق ما حَكى إِشي. نِسْرين هَزَّت الْفِنْجان، وْحَطَّتُه عَالصِّنِيّة.", "tr": "Abu Ṭāriʔ mā ḥaka ishi. Nisrīn hazzat il-finjān, w-ḥaṭṭato ʕaṣ-ṣiniyye.", "en": "Abu Ṭāriq said nothing. Nisrīn shook her cup and put it on the tray."}
+        ]
+      ],
+      "gloss": [
+        {"x": "الطَّبْخ الشّامي", "tr": "iṭ-ṭabkh ish-shāmi", "en": "Damascus cooking (ish-Shām: Damascus, Syria)"},
+        {"x": "ماكينِة خِياطة", "tr": "mākīnit khiyāṭa", "en": "a sewing machine"},
+        {"x": "الشُّبّاك", "tr": "ish-shubbāk", "en": "the window"},
+        {"x": "كُبّة", "tr": "kubbe", "en": "kubbe (fried balls of cracked wheat and meat)"},
+        {"x": "مَحْشي", "tr": "maḥshi", "en": "stuffed vegetables (from ḥasha)"},
+        {"x": "قَواعِد / قاعْدة", "tr": "ʔawāʕid / ʔāʕde", "en": "rules / a rule"},
+        {"x": "داقَت", "tr": "dāʔat", "en": "she tasted"},
+        {"x": "مَرْطَبان", "tr": "marṭabān", "en": "a jar"},
+        {"x": "التَّلْجة", "tr": "it-talje", "en": "the snow"},
+        {"x": "هَلَّق ما عَم نِلْحَق", "tr": "hallaʔ mā ʕam nilḥaʔ", "en": "we can't get it done now (Syrian; in Amman hassa mā binilḥaʔ)"},
+        {"x": "مِنْكَمِّل", "tr": "minkammil", "en": "we'll carry on (Syrian; in Amman binkammil)"},
+        {"x": "دَفْتَرْها", "tr": "daftarha", "en": "her notebook"},
+        {"x": "طَري", "tr": "ṭari", "en": "soft"},
+        {"x": "توم", "tr": "tōm", "en": "garlic"},
+        {"x": "الْخَيّاط", "tr": "il-khayyāṭ", "en": "the tailor"},
+        {"x": "مَقَصّ", "tr": "maʔaṣṣ", "en": "scissors"},
+        {"x": "صُرِّة قُماش", "tr": "ṣurrit ʔumāsh", "en": "a cloth bundle"},
+        {"x": "ديري بالِك", "tr": "dīri bālik", "en": "be careful (to a woman)"},
+        {"x": "ما في داعي", "tr": "mā fī dāʕi", "en": "there's no need"},
+        {"x": "عَلّى الرّادْيو", "tr": "ʕalla ir-rādyo", "en": "he turned the radio up"},
+        {"x": "بِالتِّسْعينات", "tr": "bit-tisʕīnāt", "en": "in the nineties"},
+        {"x": "إِمام الْجامِع", "tr": "imām il-jāmiʕ", "en": "the imam of the mosque"},
+        {"x": "مال عَلى", "tr": "māl ʕala", "en": "he leaned towards"},
+        {"x": "بِصوت واطي", "tr": "bi-ṣōt wāṭi", "en": "in a low voice"}
+      ],
+      "questions": [
+        {"q": "وين كان الْغَدا يوم الْجُمْعة الْأَوَّل؟", "qTr": "wēn kān il-ghada yōm il-jumʕa il-ʔawwal?", "en": "Where was lunch on the first Friday?", "options": ["بِمَطْعَم بِصْويلِح", "بِبيت نِسْرين", "عِنْد إِمّ طارِق"], "optionsTr": ["bi-maṭʕam bi-Ṣwēliḥ", "bi-bēt Nisrīn", "ʕind Imm Ṭāriʔ"], "optionsEn": ["at a restaurant in Ṣweileh", "at Nisrīn's home", "at Umm Ṭāriq's"], "answer": 1},
+        {"q": "كَم مَرّة قالَت إِمّ طارِق لا؟", "qTr": "kam marra ʔālat Imm Ṭāriʔ lā?", "en": "How many times did Umm Ṭāriq say no?", "options": ["مَرّْتين", "مَرّة وَحْدة", "وَلا مَرّة"], "optionsTr": ["marrtēn", "marra waḥde", "wala marra"], "optionsEn": ["twice", "once", "not once"], "answer": 0},
+        {"q": "وْجود، شو عِمْلَت؟", "qTr": "w-Jūd, shū ʕimlat?", "en": "And Jūd, what did she do?", "options": ["قالَت لا تَلات مَرّات.", "ما أَكَلَت إِشي.", "أَكَلَت مِن كُلّ صَحْن."], "optionsTr": ["ʔālat lā talāt marrāt.", "mā akalat ishi.", "akalat min kull ṣaḥn."], "optionsEn": ["She said no three times.", "She didn't eat anything.", "She ate from every plate."], "answer": 2},
+        {"q": "مين كان يِكْبِس الْمَكْدوس كُلّ خَريف؟", "qTr": "mīn kān yikbis il-makdūs kull kharīf?", "en": "Who used to pickle the makdūs every autumn?", "options": ["أَبو نِسْرين", "إِمّ طارِق", "إِمّ نِسْرين"], "optionsTr": ["abu Nisrīn", "Imm Ṭāriʔ", "imm Nisrīn"], "optionsEn": ["Nisrīn's father", "Umm Ṭāriq", "Nisrīn's mother"], "answer": 0},
+        {"q": "ليش إِمّ طارِق ناقَشَت كُلّ خَطْوة؟", "qTr": "lēsh Imm Ṭāriʔ nāʔashat kull khaṭwe?", "en": "Why did Umm Ṭāriq argue with every step?", "options": ["لَإِنّْها ما حَبَّت الْمَكْدوس", "لَإِنّْها بِتِعْمَلُه بِطَريقِتْها", "لَإِنّْها كانَت بِدّْها تْروح"], "optionsTr": ["laʔinnha mā ḥabbat il-makdūs", "laʔinnha bitiʕmalo bi-ṭarīʔitha", "laʔinnha kānat biddha trūḥ"], "optionsEn": ["because she didn't like the makdūs", "because she makes it her own way", "because she wanted to leave"], "answer": 1},
+        {"q": "شو كان جُوّة الصُّرّة؟", "qTr": "shū kān juwwa iṣ-ṣurra?", "en": "What was inside the bundle?", "options": ["فُسْتان أَبْيَض", "صُوَر قَديمة", "مَقَصّ أَبوها"], "optionsTr": ["fustān abyaḍ", "ṣuwar ʔadīme", "maʔaṣṣ abūha"], "optionsEn": ["a white dress", "old photos", "her father's scissors"], "answer": 2},
+        {"q": "شو عِمْلَت نِسْرين بِآخِر الْحَلْقة؟", "qTr": "shū ʕimlat Nisrīn bi-ʔākhir il-ḥalʔa?", "en": "What did Nisrīn do at the end of the episode?", "options": ["قَصَّت بِالْمَقَصّ قُدّام الْمايْك", "غَنَّت أُغْنِيِّة أَبوها", "قالَت طَريقِةْ الْمَكْدوس"], "optionsTr": ["ʔaṣṣat bil-maʔaṣṣ ʔuddām il-māyk", "ghannat ughniyyit abūha", "ʔālat ṭarīʔit il-makdūs"], "optionsEn": ["She snapped the scissors in front of the microphone.", "She sang her father's song.", "She gave the makdūs recipe."], "answer": 0},
+        {"q": "شو تْذَكَّر أَبو طارِق؟", "qTr": "shū tzakkar Abu Ṭāriʔ?", "en": "What did Abu Ṭāriq remember?", "options": ["اسْم نِسْرين", "اسْم الْإِمام وْسِعْر الْفُسْتان", "الطَّريق عَالسَّلْط"], "optionsTr": ["ism Nisrīn", "ism il-ʔimām w-siʕr il-fustān", "iṭ-ṭarīʔ ʕas-Salṭ"], "optionsEn": ["Nisrīn's name", "the imam's name and the price of a dress", "the road to as-Salt"], "answer": 1},
+        {"q": "شو نِسي أَبو طارِق؟", "qTr": "shū nisi Abu Ṭāriʔ?", "en": "What did Abu Ṭāriq forget?", "options": ["لون السَّيّارة", "اسْم الْإِمام", "اسْم نِسْرين"], "optionsTr": ["lōn is-sayyāra", "ism il-ʔimām", "ism Nisrīn"], "optionsEn": ["the colour of the car", "the imam's name", "Nisrīn's name"], "answer": 2}
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-11-t1",
+      "title": "Nisrīn's voice note: the makdūs",
+      "band": "B1",
+      "paras": [
+        [
+          {"x": "صَباح الْخير يا إيمّا. هاي طَريقِةْ الْمَكْدوس، زَيّ ما وَعَدْتِك.", "tr": "ṣabāḥ il-khēr yā Ēmma. hāy ṭarīʔit il-makdūs, zayy ma waʕadtik.", "en": "Good morning, Emma. Here's how to make the makdūs, as I promised.", "s": "Nisrīn"},
+          {"x": "جيبي بِتِنْجان زْغير، أَرْبْعين حَبّة، زَيّ ما كان يِعْمَل أَبوي.", "tr": "jībi bitinjān zghīr, arbʕīn ḥabbe, zayy ma kān yiʕmal abūy.", "en": "Get small aubergines, forty of them, as my father used to.", "s": "Nisrīn"},
+          {"x": "لازِم يْكون جْديد، مِن السّوق بِنَفْس الْيوم، وْكُلّ الْحَبّات زْغار.", "tr": "lāzim ykūn jdīd, min is-sūʔ bi-nafs il-yōm, w-kull il-ḥabbāt zghār.", "en": "They must be fresh, from the market that same day, and all of them small.", "s": "Nisrīn"},
+          {"x": "اغْسِليه مْنيح. بَعْدين حُطّي مَيّ بِطَنْجَرة كْبيرة، وْفَوّْريها.", "tr": "ighsilīh mnīḥ. baʕdēn ḥuṭṭi mayy bi-ṭanjara kbīre, w-fawwrīha.", "en": "Wash them well. Then put water in a big pot and bring it to the boil.", "s": "Nisrīn"},
+          {"x": "بَعْد ما تِغْلى الْمَيّ، اسْلُقي الْبِتِنْجان خَمْس دَقايِق، مِش أَكْتَر.", "tr": "baʕd ma tighla il-mayy, isluʔi il-bitinjān khams daʔāyiʔ, mish aktar.", "en": "Once the water boils, boil the aubergines for five minutes, no more.", "s": "Nisrīn"},
+          {"x": "إِمّ طارِق بِتْقول خَمْس دَقايِق كْتير. أَنا بَقول خَمْسة، وْهِيِّ بِتْقول تْلاتة. جَرّْبي الِاتْنين، وْقوليلي مين أَطْيَب.", "tr": "Imm Ṭāriʔ bitʔūl khams daʔāyiʔ ktīr. ana baʔūl khamse, w-hiyye bitʔūl tlāte. jarrbi il-itnēn, w-ʔūlīli mīn aṭyab.", "en": "Umm Ṭāriq says five minutes is too long. I say five, she says three. Try both, and tell me which is tastier.", "s": "Nisrīn"},
+          {"x": "حُطّيه بِمَصْفاية، وِاكْبِسيه بِإِشي تْقيل، وْخَلّيه يِنْشَف لَلصُّبْح.", "tr": "ḥuṭṭīh bi-maṣfāye, w-ikbisīh bi-ʔishi tʔīl, w-khallīh yinshaf laṣ-ṣubḥ.", "en": "Put them in a colander, press them under something heavy, and let them dry until the morning.", "s": "Nisrīn"},
+          {"x": "أَنا بَحُطّ فوقُه طَنْجَرة مَلْيانة مَيّ. أَبوي كان يْحُطّ ماكينِة الْخِياطة الْقَديمة!", "tr": "ana baḥuṭṭ fōʔo ṭanjara malyāne mayy. abūy kān yḥuṭṭ mākīnit il-khiyāṭa il-ʔadīme!", "en": "I put a pot full of water on top. My father used to put the old sewing machine!", "s": "Nisrīn"}
+        ],
+        [
+          {"x": "الصُّبْح، افْرُمي الْجوز وِالْفِلْفِل الْأَحْمَر وِالتّوم، وْرُشّي شْوَيّ مِلِح.", "tr": "iṣ-ṣubḥ, ifrumi il-jōz w-il-filfil il-ʔaḥmar w-it-tōm, w-rushshi shwayy mileḥ.", "en": "In the morning, chop the walnuts, the red pepper and the garlic fine, and sprinkle on a little salt.", "s": "Nisrīn"},
+          {"x": "إِذا بِتْحِبّي الْفِلْفِل، حُطّي زْيادة. أَبوي كان يْحُطّ كْتير.", "tr": "iza bitḥibbi il-filfil, ḥuṭṭi zyāde. abūy kān yḥuṭṭ ktīr.", "en": "If you like pepper, put in extra. My father used to put in a lot.", "s": "Nisrīn"},
+          {"x": "افْتَحي كُلّ بِتِنْجانة مِن جَنْب، وِاحْشيها بِمَعْلَقة.", "tr": "iftaḥi kull bitinjāne min janb, w-iḥshīha bi-maʕlaʔa.", "en": "Open each aubergine along one side and stuff it with a spoon.", "s": "Nisrīn"},
+          {"x": "حُطّي بِكُلّ وَحْدة مَعْلَقة زْغيرة بَسّ، مِش أَكْتَر.", "tr": "ḥuṭṭi bi-kull waḥde maʕlaʔa zghīre bass, mish aktar.", "en": "Put just one small spoonful in each one, no more.", "s": "Nisrīn"},
+          {"x": "حُطّيهُم بِالْمَرْطَبان وَحْدة جَنْب التّانْية، وْغَطّيهُم بِزيت زَتون.", "tr": "ḥuṭṭīhum bil-marṭabān waḥde janb it-tānye, w-ghaṭṭīhum bi-zēt zatūn.", "en": "Put them in the jar one next to the other, and cover them with olive oil.", "s": "Nisrīn"},
+          {"x": "الزّيت لازِم يْغَطّي كُلّ الْبِتِنْجان، وْحُطّي الْمَرْطَبان بِمَحَلّ بارِد، مِش بِالشَّمْس.", "tr": "iz-zēt lāzim yghaṭṭi kull il-bitinjān, w-ḥuṭṭi il-marṭabān bi-maḥall bārid, mish bish-shams.", "en": "The oil must cover all the aubergines, and put the jar somewhere cool, not in the sun.", "s": "Nisrīn"},
+          {"x": "وِاسْتَنّي أُسْبوعين قَبْل ما تاكْليه. أَبوي كان يْقول: الْمَكْدوس بِدُّه صَبْر.", "tr": "w-istanni usbūʕēn ʔabl ma tāklīh. abūy kān yʔūl: il-makdūs biddo ṣabr.", "en": "And wait two weeks before you eat it. My father used to say: makdūs needs patience.", "s": "Nisrīn"}
+        ],
+        [
+          {"x": "وْلَمّا كُنّا نِتْعَب بِاللّيل، وِالْبِتِنْجان لِسّا عَالطّاوْلة، كان يْقول:", "tr": "w-lamma kunna nitʕab bil-lēl, w-il-bitinjān lissa ʕaṭ-ṭāwla, kān yʔūl:", "en": "And when we got tired at night, with the aubergines still on the table, he would say:", "s": "Nisrīn"},
+          {"s": "Nisrīn", "dial": "syria", "x": "هَلَّق ما عَم نِلْحَق، بُكْرة مِنْكَمِّل.", "tr": "hallaʔ mā ʕam nilḥaʔ, bukra minkammil.", "en": "We can't get it done now; we'll carry on tomorrow.", "amm": {"x": "هَسّا ما بِنِلْحَق، بُكْرة بِنْكَمِّل.", "tr": "hassa mā binilḥaʔ, bukra binkammil."}},
+          {"x": "وْتاني يوم كان يِصْحى قَبْلي، وْيْكَمِّل لَحالُه.", "tr": "w-tāni yōm kān yiṣḥa ʔabli, w-ykammil la-ḥālo.", "en": "And the next day he'd be up before me and carry on by himself.", "s": "Nisrīn"},
+          {"x": "وْلَمّا كُنْت أَصْحى، كانَت كُلّ الْمَرْطَبانات جاهْزة عَالطّاوْلة، وْهُوِّ يِشْرَب قَهْوْتُه وْيْغَنّي.", "tr": "w-lamma kunt aṣḥa, kānat kull il-marṭabānāt jāhze ʕaṭ-ṭāwla, w-huwwe yishrab ʔahwto w-yghanni.", "en": "And when I woke up, all the jars were ready on the table, and he'd be drinking his coffee and singing.", "s": "Nisrīn"},
+          {"x": "حُطّي توم، وْلا تْقولي لَإِمّ طارِق!", "tr": "ḥuṭṭi tōm, w-lā tʔūli la-ʔImm Ṭāriʔ!", "en": "Put garlic in, and don't tell Umm Ṭāriq!", "s": "Nisrīn"},
+          {"x": "وْبَعْدين خَلّي إِمّ طارِق تْدوق، وْشوفي شو بِتْقول.", "tr": "w-baʕdēn khalli Imm Ṭāriʔ tdūʔ, w-shūfi shū bitʔūl.", "en": "And then let Umm Ṭāriq taste it, and see what she says.", "s": "Nisrīn"},
+          {"x": "هِيِّ شاطْرة بِالْمَنْسَف، بَسّ بِالْمَكْدوس أَنا الْأَشْطَر!", "tr": "hiyye shāṭra bil-mansaf, bass bil-makdūs ana il-ʔashṭar!", "en": "She's good at mansaf, but at makdūs I'm the best!", "s": "Nisrīn"},
+          {"x": "الْمَقَصّ جاهِز لَلْخَميس، لَفّيتُه بِنَفْس الْقُماش.", "tr": "il-maʔaṣṣ jāhiz lal-khamīs, laffēto bi-nafs il-ʔumāsh.", "en": "The scissors are ready for Thursday; I've wrapped them in the same cloth.", "s": "Nisrīn"},
+          {"x": "وْإِذا ما زَبَط مَعِك الْمَكْدوس، رِنّي عَلَيّ. سَلّْميلي عَالْكُلّ.", "tr": "w-ʔiza mā zabaṭ maʕik il-makdūs, rinni ʕalayy. sallmīli ʕal-kull.", "en": "And if the makdūs doesn't work out for you, ring me. Give everyone my regards.", "s": "Nisrīn"},
+          {"x": "مَع السَّلامة، وْبَسْتَنّى صورِة الْمَرْطَبانات!", "tr": "maʕ is-salāme, w-bastanna ṣūrit il-marṭabānāt!", "en": "Bye, and I'm waiting for a photo of the jars!", "s": "Nisrīn"}
+        ]
+      ],
+      "gloss": [
+        {"x": "وَعَدْتِك", "tr": "waʕadtik", "en": "I promised you"},
+        {"x": "اغْسِليه", "tr": "ighsilīh", "en": "wash them (to a woman)"},
+        {"x": "مَصْفاية", "tr": "maṣfāye", "en": "a colander"},
+        {"x": "مِن جَنْب", "tr": "min janb", "en": "along one side"},
+        {"x": "مَرْطَبان", "tr": "marṭabān", "en": "a jar"},
+        {"x": "توم", "tr": "tōm", "en": "garlic"},
+        {"x": "هَلَّق ما عَم نِلْحَق، بُكْرة مِنْكَمِّل", "tr": "hallaʔ mā ʕam nilḥaʔ, bukra minkammil", "en": "Syrian for hassa mā binilḥaʔ, bukra binkammil"},
+        {"x": "يِصْحى", "tr": "yiṣḥa", "en": "wake up"},
+        {"x": "لَحالُه", "tr": "la-ḥālo", "en": "by himself"},
+        {"x": "جاهِز", "tr": "jāhiz", "en": "ready"},
+        {"x": "لَفّيتُه", "tr": "laffēto", "en": "I wrapped it"},
+        {"x": "زَبَط مَعِك", "tr": "zabaṭ maʕik", "en": "it worked out for you"},
+        {"x": "ماكينِة الْخِياطة", "tr": "mākīnit il-khiyāṭa", "en": "the sewing machine"}
+      ],
+      "questions": [
+        {"q": "قَدّيش لازِم تِسْلُقي الْبِتِنْجان؟", "qTr": "ʔaddēsh lāzim tisluʔi il-bitinjān?", "en": "How long should you boil the aubergines?", "options": ["عَشْر دَقايِق", "خَمْس دَقايِق", "ساعة"], "optionsTr": ["ʕashr daʔāyiʔ", "khams daʔāyiʔ", "sāʕa"], "optionsEn": ["ten minutes", "five minutes", "an hour"], "answer": 1},
+        {"q": "شو بِتِعْمَلي بِالْبِتِنْجان بَعْد ما تِسْلُقيه؟", "qTr": "shū bitiʕmali bil-bitinjān baʕd ma tisluʔīh?", "en": "What do you do with the aubergines after boiling them?", "options": ["بِتِحْشيه عَلى طول", "بِتْحُطّيه بِالتَّلّاجة", "بِتِكْبِسيه بِإِشي تْقيل لَلصُّبْح"], "optionsTr": ["bitiḥshīh ʕala ṭūl", "bitḥuṭṭīh bit-tallāje", "bitikbisīh bi-ʔishi tʔīl laṣ-ṣubḥ"], "optionsEn": ["You stuff them straight away.", "You put them in the fridge.", "You press them under something heavy until the morning."], "answer": 2},
+        {"q": "شو بِتِحْشي الْبِتِنْجان؟", "qTr": "shū bitiḥshi il-bitinjān?", "en": "What do you stuff the aubergines with?", "options": ["جوز وْفِلْفِل وْتوم", "رُزّ وْلَحْمة", "جِبْنة وْزَتون"], "optionsTr": ["jōz w-filfil w-tōm", "ruzz w-laḥme", "jibne w-zatūn"], "optionsEn": ["walnuts, pepper and garlic", "rice and meat", "cheese and olives"], "answer": 0},
+        {"q": "ليش لازِم إيمّا ما تْقول لَإِمّ طارِق عَن التّوم؟", "qTr": "lēsh lāzim Ēmma mā tʔūl la-ʔImm Ṭāriʔ ʕan it-tōm?", "en": "Why mustn't Emma tell Umm Ṭāriq about the garlic?", "options": ["لَإِنُّه الطَّريقة سِرّ", "لَإِنُّه إِمّ طارِق زَعْلانة مِن نِسْرين", "لَإِنُّه إِمّ طارِق ما بِتْحُطّ توم بِالْمَكْدوس"], "optionsTr": ["laʔinno iṭ-ṭarīʔa sirr", "laʔinno Imm Ṭāriʔ zaʕlāne min Nisrīn", "laʔinno Imm Ṭāriʔ mā bitḥuṭṭ tōm bil-makdūs"], "optionsEn": ["because the recipe is a secret", "because Umm Ṭāriq is cross with Nisrīn", "because Umm Ṭāriq doesn't put garlic in makdūs"], "answer": 2},
+        {"q": "إيمْتى بِتْصيري تِقْدَري تاكْلي الْمَكْدوس؟", "qTr": "ēmta bitṣīri tiʔdari tākli il-makdūs?", "en": "When can you start eating the makdūs?", "options": ["بَعْد أُسْبوعين", "تاني يوم الصُّبْح", "بَعْد يوم الْخَميس"], "optionsTr": ["baʕd usbūʕēn", "tāni yōm iṣ-ṣubḥ", "baʕd yōm il-khamīs"], "optionsEn": ["after two weeks", "the next morning", "after Thursday"], "answer": 0},
+        {"q": "أَبوها لَمّا قال «بُكْرة مِنْكَمِّل»، شو كان يِقْصِد؟", "qTr": "abūha lamma ʔāl «bukra minkammil», shū kān yiʔṣid?", "en": "When her father said «bukra minkammil», what did he mean?", "options": ["بُكْرة ما في شُغْل", "بُكْرة بِنْكَمِّل", "بُكْرة بِنِشْتْري بِتِنْجان"], "optionsTr": ["bukra mā fī shughl", "bukra binkammil", "bukra binishtri bitinjān"], "optionsEn": ["tomorrow there's no work", "we'll carry on tomorrow", "tomorrow we'll buy aubergines"], "answer": 1},
+        {"q": "شو بِنِعْرِف عَن أَبوها مِن الرِّسالة؟", "qTr": "shū biniʕrif ʕan abūha min ir-risāle?", "en": "What do we learn about her father from the message?", "options": ["كان يْخَلّيها تِشْتْغِل لَحالْها", "ما كان يْحِبّ الْمَكْدوس", "كان يِتْعَب، بَسّ يْكَمِّل الشُّغْل الصُّبْح بَكّير"], "optionsTr": ["kān ykhallīha tishtghil la-ḥālha", "mā kān yḥibb il-makdūs", "kān yitʕab, bass ykammil ish-shughl iṣ-ṣubḥ bakkīr"], "optionsEn": ["He left her to work by herself.", "He didn't like makdūs.", "He got tired, but he finished the work early in the morning."], "answer": 2}
+      ]
+    },
+    {
+      "id": "b1-11-t2",
+      "title": "The family group, after the mansaf",
+      "band": "B1",
+      "paras": [
+        [
+          {"x": "هاي الصِّنِيّة قَبْل ما نِبْدَأ. وْهاي بَعْد عَشْر دَقايِق!", "tr": "hāy iṣ-ṣiniyye ʔabl ma nibdaʔ. w-hāy baʕd ʕashr daʔāyiʔ!", "en": "This is the tray before we started. And this is it ten minutes later!", "s": "Līna"},
+          {"x": "يِسْلَموا إيديكي يا ماما! أَطْيَب مَنْسَف بِعَمّان.", "tr": "yislamu īdēki yā māma! aṭyab mansaf bi-ʕammān.", "en": "Thank you, Mum! The best mansaf in Amman.", "s": "Līna"},
+          {"x": "وِالْمَنْسَف كان أَطْيَب مِن كُلّ سَنة.", "tr": "w-il-mansaf kān aṭyab min kull sane.", "en": "And the mansaf was better than every year.", "s": "Ṭāriq"},
+          {"x": "بِدّي الطَّريقة يا ماما، خَطْوة خَطْوة!", "tr": "biddi iṭ-ṭarīʔa yā māma, khaṭwe khaṭwe!", "en": "I want the recipe, Mum, step by step!", "s": "Līna"},
+          {"x": "تَعالي يوم الْخَميس، وْبَعَلّْمِك.", "tr": "taʕāli yōm il-khamīs, w-baʕallmik.", "en": "Come on Thursday, and I'll teach you.", "s": "Umm Ṭāriq"},
+          {"x": "دايْمة يا خالْتي! وْعِنْدي سُؤال: مين أَكَل أَكْتَر؟ أَنا شُفْت طارِق واقِف عِنْد الصِّنِيّة لَآخِر حَبِّةْ رُزّ.", "tr": "dāyme yā khālti! w-ʕindi suʔāl: mīn akal aktar? ana shuft Ṭāriʔ wāʔif ʕind iṣ-ṣiniyye la-ʔākhir ḥabbit ruzz.", "en": "Thank you, auntie! And I have a question: who ate the most? I saw Ṭāriq standing at the tray until the last grain of rice.", "s": "Hāla"},
+          {"x": "أَنا؟ جود أَكَلَت أَكْتَر مِنّي!", "tr": "ana? Jūd akalat aktar minni!", "en": "Me? Jūd ate more than me!", "s": "Ṭāriq"},
+          {"x": "مِش صَحّ! أَنا أَكَلْت لوز وْصْنوبَر بَسّ. جِدّو أَكَل أَكْتَر مِن الْكُلّ.", "tr": "mish ṣaḥḥ! ana akalt lōz w-ṣnōbar bass. jiddo akal aktar min il-kull.", "en": "Not true! I only ate almonds and pine nuts. Grandpa ate more than anyone.", "s": "Jūd"},
+          {"x": "جود، إِنْتي أَكَلْتي كُلّ الصّْنوبَر اللّي عَالصِّنِيّة! أَنا شُفْتِك.", "tr": "Jūd, inti akalti kull iṣ-ṣnōbar illi ʕaṣ-ṣiniyye! ana shuftik.", "en": "Jūd, you ate all the pine nuts on the tray! I saw you.", "s": "Līna"},
+          {"x": "وْإيمّا وين؟ ما حَكَت وَلا كِلْمة هون.", "tr": "w-ʔĒmma wēn? mā ḥakat wala kilme hōn.", "en": "And where's Emma? She hasn't said a word here.", "s": "Ṭāriq"},
+          {"x": "أَكيد لِسّا شَبْعانة!", "tr": "akīd lissa shabʕāne!", "en": "She must still be full!", "s": "Hāla"},
+          {"x": "وْهاي صورِة جِدّو وْنِسْرين بَعْد الْغَدا، بِحْكوا عَن صْويلِح.", "tr": "w-hāy ṣūrit jiddo w-Nisrīn baʕd il-ghada, biḥku ʕan Ṣwēliḥ.", "en": "And here's a photo of Grandpa and Nisrīn after lunch, talking about Ṣweileh.", "s": "Līna"},
+          {"x": "حِلْوة الصّورة! جِدّو مَبْسوط كْتير فيها.", "tr": "ḥilwe iṣ-ṣūra! jiddo mabsūṭ ktīr fīha.", "en": "Lovely photo! Grandpa looks very happy in it.", "s": "Hāla"}
+        ],
+        [
+          {"x": "الْمَنْسَف كان طَيِّب. بَسّ الْجَميد كان قَليل.", "tr": "il-mansaf kān ṭayyib. bass il-jamīd kān galīl.", "en": "The mansaf was good. But there wasn't much jamīd.", "s": "Abu Ṭāriq"},
+          {"x": "قَليل؟ إِنْتَ صَبّيت الْجَميد خَمْس مَرّات!", "tr": "ʔalīl? inta ṣabbēt il-jamīd khams marrāt!", "en": "Not much? You poured the jamīd over five times!", "s": "Umm Ṭāriq"},
+          {"x": "كُلّ مَرّة شْوَيّ بَسّ.", "tr": "kull marra shwayy bass.", "en": "Just a little each time.", "s": "Abu Ṭāriq"},
+          {"x": "الْمَرّة الْجاية بَحُطّ الْجَميد كُلُّه قُدّامَك، وْبِتْصُبّ لَحالَك.", "tr": "il-marra il-jāye baḥuṭṭ il-jamīd kullo ʔuddāmak, w-bitṣubb la-ḥālak.", "en": "Next time I'll put all the jamīd in front of you, and you can pour it yourself.", "s": "Umm Ṭāriq"},
+          {"x": "وْهاي رِسالة مِن نِسْرين، بَعَتَتْها هَسّا:", "tr": "w-hāy risāle min Nisrīn, baʕatatha hassa:", "en": "And here's a message from Nisrīn, she's just sent it:", "s": "Umm Ṭāriq"},
+          {"x": "يا خالْتو، يِسْلَموا إيديكي عَالْمَنْسَف وْعَالْقَعْدة الْحِلْوة. سُفْرة دايْمة.", "tr": "yā khālto, yislamu īdēki ʕal-mansaf w-ʕal-ʔaʕde il-ḥilwe. sufra dāyme.", "en": "Auntie, thank you for the mansaf and for the lovely afternoon. May your table always be full.", "s": "Nisrīn"},
+          {"x": "مِن زَمان ما حَسّيت حالي بين أَهْلي هيك.", "tr": "min zamān mā ḥassēt ḥāli bēn ahli hēk.", "en": "It's a long time since I felt so much among family.", "s": "Nisrīn"},
+          {"x": "وْعَمّو أَبو طارِق حَكالي عَن أَبوي إِشي ما كُنْت بَعْرِفُه: كان يِرْكَب مَعُه عَالْعَبْدَلي يِشْتْري خيطان.", "tr": "w-ʕammo Abu Ṭāriʔ ḥakāli ʕan abūy ishi mā kunt baʕrifo: kān yirkab maʕo ʕal-ʕAbdali yishtri khīṭān.", "en": "And Uncle Abu Ṭāriq told me something about my father I didn't know: he used to ride with him to Abdali to buy thread.", "s": "Nisrīn"},
+          {"x": "اللَّه يْخَلّيلْكُم إِيّاه.", "tr": "alla ykhallīlkum iyyāh.", "en": "May God keep him for you.", "s": "Nisrīn"},
+          {"x": "وِالْمَكْدوس اللّي جِبْتُه، خَلّوه لَعَمّو، هُوِّ حَبُّه أَكْتَر مِن الْكُلّ.", "tr": "w-il-makdūs illi jibto, khallūh la-ʕammo, huwwe ḥabbo aktar min il-kull.", "en": "And the makdūs I brought, keep it for Uncle, he liked it more than anyone.", "s": "Nisrīn"},
+          {"x": "وْأَنا رَدّيت عَليها: بِوْجودِك يا بِنْتي، وِالْبيت بيتِك.", "tr": "w-ʔana raddēt ʕalēha: bi-wjūdik yā binti, w-il-bēt bētik.", "en": "And I answered her: with you here, dear, and this is your home.", "s": "Umm Ṭāriq"},
+          {"x": "وْلِسّا ما حَدا جاوَب عَلى سُؤالي: مين أَكَل أَكْتَر؟", "tr": "w-lissa mā ḥada jāwab ʕala suʔāli: mīn akal aktar?", "en": "And still nobody has answered my question: who ate the most?", "s": "Hāla"},
+          {"x": "أَنا. وْبُكْرة باكُل الْباقي.", "tr": "ana. w-bukra bākul il-bāgi.", "en": "Me. And tomorrow I'll eat the rest.", "s": "Abu Ṭāriq"},
+          {"x": "ما في باقي. بَعَتْناه لَلْجيران!", "tr": "mā fī bāʔi. baʕatnāh lal-jīrān!", "en": "There isn't any left. We sent it to the neighbours!", "s": "Umm Ṭāriq"}
+        ]
+      ],
+      "gloss": [
+        {"x": "واقِف", "tr": "wāʔif", "en": "standing"},
+        {"x": "لَآخِر حَبِّةْ رُزّ", "tr": "la-ʔākhir ḥabbit ruzz", "en": "until the last grain of rice"},
+        {"x": "حَسّيت حالي", "tr": "ḥassēt ḥāli", "en": "I felt (myself to be)"},
+        {"x": "خيطان", "tr": "khīṭān", "en": "thread"},
+        {"x": "اللَّه يْخَلّيلْكُم إِيّاه", "tr": "alla ykhallīlkum iyyāh", "en": "may God keep him for you"},
+        {"x": "رَدّيت عَليها", "tr": "raddēt ʕalēha", "en": "I answered her"},
+        {"x": "جاوَب", "tr": "jāwab", "en": "answered"},
+        {"x": "الْباقي", "tr": "il-bāʔi", "en": "the rest, what is left (Abu Ṭāriq: il-bāgi)"}
+      ],
+      "questions": [
+        {"q": "مين بَعَت صورِة الصِّنِيّة؟", "qTr": "mīn baʕat ṣūrit iṣ-ṣiniyye?", "en": "Who sent the photo of the tray?", "options": ["هالة", "لينا", "جود"], "optionsTr": ["Hāla", "Līna", "Jūd"], "optionsEn": ["Hāla", "Līna", "Jūd"], "answer": 1},
+        {"q": "شو سَأْلَت هالة؟", "qTr": "shū saʔlat Hāla?", "en": "What did Hāla ask?", "options": ["مين طَبَخ الْمَنْسَف", "إيمْتى الْعَزيمة الْجاية", "مين أَكَل أَكْتَر"], "optionsTr": ["mīn ṭabakh il-mansaf", "ēmta il-ʕazīme il-jāye", "mīn akal aktar"], "optionsEn": ["who cooked the mansaf", "when the next invitation is", "who ate the most"], "answer": 2},
+        {"q": "حَسَب جود، مين أَكَل أَكْتَر؟", "qTr": "ḥasab Jūd, mīn akal aktar?", "en": "According to Jūd, who ate the most?", "options": ["جِدّْها", "أَبوها", "هِيِّ"], "optionsTr": ["jiddha", "abūha", "hiyye"], "optionsEn": ["her grandfather", "her father", "she did"], "answer": 0},
+        {"q": "إِمّ طارِق مْوافْقة إِنُّه الْجَميد كان قَليل؟", "qTr": "Imm Ṭāriʔ mwāfʔa inno il-jamīd kān ʔalīl?", "en": "Does Umm Ṭāriq agree that there wasn't much jamīd?", "options": ["آه، كان قَليل كْتير.", "لا: هُوِّ صَبّ الْجَميد خَمْس مَرّات.", "ما رَدَّت عَليه."], "optionsTr": ["ā, kān ʔalīl ktīr.", "lā: huwwe ṣabb il-jamīd khams marrāt.", "mā raddat ʕalē."], "optionsEn": ["Yes, there was very little.", "No: he poured the jamīd five times.", "She didn't answer him."], "answer": 1},
+        {"q": "شو حَكى أَبو طارِق لَنِسْرين عَن أَبوها؟", "qTr": "shū ḥaka Abu Ṭāriʔ la-Nisrīn ʕan abūha?", "en": "What did Abu Ṭāriq tell Nisrīn about her father?", "options": ["إِنُّه كان يْسوق سَيّارة زَرْقا عَالسَّلْط", "إِنُّه كان يِطْبُخ مَنْسَف كُلّ جُمْعة", "إِنُّه كان يِرْكَب مَعُه عَالْعَبْدَلي يِشْتْري خيطان"], "optionsTr": ["inno kān ysūʔ sayyāra zarʔa ʕas-Salṭ", "inno kān yiṭbukh mansaf kull jumʕa", "inno kān yirkab maʕo ʕal-ʕAbdali yishtri khīṭān"], "optionsEn": ["that he drove a blue car to as-Salt", "that he cooked mansaf every Friday", "that he rode with him to Abdali to buy thread"], "answer": 2},
+        {"q": "شو رَدَّت إِمّ طارِق عَلى «سُفْرة دايْمة»؟", "qTr": "shū raddat Imm Ṭāriʔ ʕala «sufra dāyme»?", "en": "What did Umm Ṭāriq answer to «sufra dāyme»?", "options": ["بِوْجودِك", "عَلى قَلْبِك", "يِسْلَموا إيديكي"], "optionsTr": ["bi-wjūdik", "ʕala ʔalbik", "yislamu īdēki"], "optionsEn": ["with you here", "and to you", "thank you for the food"], "answer": 0}
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-11-h1",
+      "title": "Mansaf for twenty",
+      "band": "B1",
+      "kind": "talk",
+      "once": true,
+      "speakersNote": "In Umm Ṭāriq's kitchen, the day before the mansaf: Umm Ṭāriq, Emma and Abu Ṭāriq",
+      "paras": [
+        [
+          {"x": "يا إِمّ طارِق، بِدّي أَتْعَلَّم أَعْمَل مَنْسَف. شو أَوَّل إِشي؟", "tr": "yā Imm Ṭāriʔ, biddi atʕallam aʕmal mansaf. shū awwal ishi?", "en": "Umm Ṭāriq, I want to learn to make mansaf. What's the first thing?", "s": "Emma"},
+          {"x": "أَوَّل إِشي، الْجَميد. بَنَقِّعُه مِن اللّيل بِمَيّ سُخْنة، لَحَتّى يْصير طَري.", "tr": "awwal ishi, il-jamīd. banaʔʔiʕo min il-lēl bi-mayy sukhne, la-ḥatta yṣīr ṭari.", "en": "The first thing is the jamīd. I soak it overnight in warm water, until it goes soft.", "s": "Umm Ṭāriq"},
+          {"x": "لَعِشْرين واحَد، بِدِّك خَمْس حَبّات جَميد، وْسِتّ كيلو لَحْمِة خَروف، وْأَرْبَع كيلو رُزّ.", "tr": "la-ʕishrīn wāḥad, biddik khams ḥabbāt jamīd, w-sitt kīlo laḥmit kharūf, w-ʔarbaʕ kīlo ruzz.", "en": "For twenty people, you need five balls of jamīd, six kilos of lamb and four kilos of rice.", "s": "Umm Ṭāriq"},
+          {"x": "عِشْرين؟ بُكْرة رَح نْكون عَشَرة بَسّ!", "tr": "ʕishrīn? bukra raḥ nkūn ʕashara bass!", "en": "Twenty? Tomorrow there'll only be ten of us!", "s": "Emma"},
+          {"x": "أَنا ما بَعْرِف أَعْمَل مَنْسَف لَأَقَلّ مِن عِشْرين. وِاللّي بِضَلّ، بِنِبْعَتُه لَلْجيران.", "tr": "ana mā baʕrif aʕmal mansaf la-ʔaʔall min ʕishrīn. w-illi biḍall, binibʕato lal-jīrān.", "en": "I don't know how to make mansaf for fewer than twenty. And whatever's left, we send to the neighbours.", "s": "Umm Ṭāriq"}
+        ],
+        [
+          {"x": "بَعْدين بَسْلُق اللَّحْمة، وْبَشيل الرَّغْوة اللّي بِتِطْلَع فوق.", "tr": "baʕdēn basluʔ il-laḥme, w-bashīl ir-raghwe illi bitiṭlaʕ fōʔ.", "en": "Then I boil the meat and take off the foam that comes up to the top.", "s": "Umm Ṭāriq"},
+          {"x": "وِالْجَميد بَحُطُّه بِطَنْجَرة عَالنّار، وْبَضَلّ أَحَرّْكُه لَحَتّى يْفَوِّر.", "tr": "w-il-jamīd baḥuṭṭo bi-ṭanjara ʕan-nār, w-baḍall aḥarrko la-ḥatta yfawwir.", "en": "And I put the jamīd in a pot on the heat and keep stirring it until it comes to the boil.", "s": "Umm Ṭāriq"},
+          {"x": "هون الْمُهِمّ: حَرّْكي، وْلا تْوَقّْفي. إِذا وَقَّفْتي، بِتْخَرّْبي الْجَميد.", "tr": "hōn il-muhimm: ḥarrki, w-lā twaʔʔfi. iza waʔʔafti, bitkharrbi il-jamīd.", "en": "This is the important part: stir, and don't stop. If you stop, you'll spoil the jamīd.", "s": "Umm Ṭāriq"},
+          {"x": "بَعْدين بَحُطّ اللَّحْمة بِالْجَميد، وْبَخَلّيها عَالنّار ساعة.", "tr": "baʕdēn baḥuṭṭ il-laḥme bil-jamīd, w-bakhallīha ʕan-nār sāʕa.", "en": "Then I put the meat in the jamīd and leave it on the heat for an hour.", "s": "Umm Ṭāriq"}
+        ],
+        [
+          {"x": "إِمّي، اللَّه يِرْحَمْها، كانَت تْحُطّ جَميد أَقَلّ مِن هيك.", "tr": "immi, alla yirḥamha, kānat tḥuṭṭ jamīd agall min hēk.", "en": "My mother, God rest her, used to put in less jamīd than that.", "s": "Abu Ṭāriq"},
+          {"x": "وْأَنا بَحُطّ أَكْتَر. هيك تْعَلَّمْت مِن إِمّي.", "tr": "w-ʔana baḥuṭṭ aktar. hēk tʕallamt min immi.", "en": "And I put in more. That's how I learnt from my mother.", "s": "Umm Ṭāriq"},
+          {"x": "مَنْسَف إِمّي كان أَخَفّ.", "tr": "mansaf immi kān akhaff.", "en": "My mother's mansaf was lighter.", "s": "Abu Ṭāriq"},
+          {"x": "يا نَبيل، صارْلَك أَكْتَر مِن تَلاتين سَنة بِتاكُل مَنْسَفي، وْكُلّ مَرّة بِتْقول: زيدي الْجَميد يا رُلى.", "tr": "yā Nabīl, ṣārlak aktar min talātīn sane bitākul mansafi, w-kull marra bitʔūl: zīdi il-jamīd yā Rula.", "en": "Nabīl, you've been eating my mansaf for more than thirty years, and every time you say: more jamīd, Rula.", "s": "Umm Ṭāriq"},
+          {"x": "شايْفة يا إيمّا؟ سَكَت.", "tr": "shāyfe yā Ēmma? sakat.", "en": "See, Emma? He's gone quiet.", "s": "Umm Ṭāriq"}
+        ],
+        [
+          {"x": "بِالْآخِر الصِّنِيّة: أَوَّل إِشي الشّْراك، وْبِنْرُشّ عَليه شْوَيّ جَميد. بَعْدين الرُّزّ، وْفوقُه اللَّحْمة، وْبَعْدين اللّوز وِالصّْنوبَر.", "tr": "bil-ʔākhir iṣ-ṣiniyye: awwal ishi ish-shrāk, w-binrushsh ʕalē shwayy jamīd. baʕdēn ir-ruzz, w-fōʔo il-laḥme, w-baʕdēn il-lōz w-iṣ-ṣnōbar.", "en": "Last, the tray: first the thin bread, and we sprinkle a little jamīd on it. Then the rice, the meat on top of it, and then the almonds and pine nuts.", "s": "Umm Ṭāriq"},
+          {"x": "وْأَنا شو بَجيب بُكْرة؟", "tr": "w-ʔana shū bajīb bukra?", "en": "And what shall I bring tomorrow?", "s": "Emma"},
+          {"x": "وَلا إِشي. وْبُكْرة بَلا تَكَلُّف: مِش رَح نْحُطّ صَحْن وْمَعْلَقة لَكُلّ واحَد. كُلّْنا عَالصِّنِيّة، بِالْإيد، زَيّ الْعيلة.", "tr": "wala ishi. w-bukra bala takalluf: mish raḥ nḥuṭṭ ṣaḥn w-maʕlaʔa la-kull wāḥad. kullna ʕaṣ-ṣiniyye, bil-ʔīd, zayy il-ʕēle.", "en": "Nothing. And tomorrow, no ceremony: we won't put out a plate and spoon for everyone. All of us round the tray, with our hands, like family.", "s": "Umm Ṭāriq"},
+          {"x": "وْحُطّي جَميد زْيادة بِالزِّبْدِيّة. لَلضّيوف.", "tr": "w-ḥuṭṭi jamīd zyāde biz-zibdiyye. laḍ-ḍyūf.", "en": "And put extra jamīd in the bowl. For the guests.", "s": "Abu Ṭāriq"},
+          {"x": "لَلضّيوف، ها؟", "tr": "laḍ-ḍyūf, hā?", "en": "For the guests, eh?", "s": "Umm Ṭāriq"}
+        ]
+      ],
+      "gloss": [
+        {"x": "بَنَقِّعُه", "tr": "banaʔʔiʕo", "en": "I soak it"},
+        {"x": "سُخْنة", "tr": "sukhne", "en": "warm"},
+        {"x": "حَبّات جَميد", "tr": "ḥabbāt jamīd", "en": "balls of jamīd (it is sold dried, in balls)"},
+        {"x": "الرَّغْوة", "tr": "ir-raghwe", "en": "the foam"},
+        {"x": "عَالنّار", "tr": "ʕan-nār", "en": "on the heat (nār: fire)"},
+        {"x": "أَحَرّْكُه", "tr": "aḥarrko", "en": "stir it"},
+        {"x": "بِتْخَرّْبي", "tr": "bitkharrbi", "en": "you spoil (to a woman)"},
+        {"x": "الزِّبْدِيّة", "tr": "iz-zibdiyye", "en": "the bowl"}
+      ],
+      "questions": [
+        {"q": "لَكَم واحَد بِتِعْمَل إِمّ طارِق الْمَنْسَف؟", "qTr": "la-kam wāḥad bitiʕmal Imm Ṭāriʔ il-mansaf?", "en": "How many people does Umm Ṭāriq make mansaf for?", "options": ["لَعَشَرة", "لَعِشْرين", "لَأَرْبْعين"], "optionsTr": ["la-ʕashara", "la-ʕishrīn", "la-ʔarbʕīn"], "optionsEn": ["for ten", "for twenty", "for forty"], "answer": 1},
+        {"q": "وِاللّي بِضَلّ مِن الْمَنْسَف، وين بِروح؟", "qTr": "w-illi biḍall min il-mansaf, wēn birūḥ?", "en": "And what's left of the mansaf, where does it go?", "options": ["لَلْجيران", "عَالتَّلّاجة لَلْجُمْعة الْجاية", "لَبيت لينا"], "optionsTr": ["lal-jīrān", "ʕat-tallāje lal-jumʕa il-jāye", "la-bēt Līna"], "optionsEn": ["to the neighbours", "into the fridge for next Friday", "to Līna's"], "answer": 0},
+        {"q": "شو لازِم تِعْمَلي وِالْجَميد عَالنّار؟", "qTr": "shū lāzim tiʕmali w-il-jamīd ʕan-nār?", "en": "What must you do while the jamīd is on the heat?", "options": ["تْسَكّْري الطَّنْجَرة", "تْحُطّي مَيّ بارْدة", "تْحَرّْكيه وْما تْوَقّْفي"], "optionsTr": ["tsakkri iṭ-ṭanjara", "tḥuṭṭi mayy bārde", "tḥarrkīh w-mā twaʔʔfi"], "optionsEn": ["put the lid on the pot", "add cold water", "stir it and not stop"], "answer": 2},
+        {"q": "إِمّ أَبو طارِق، كَم جَميد كانَت تْحُطّ؟", "qTr": "imm Abu Ṭāriʔ, kam jamīd kānat tḥuṭṭ?", "en": "Abu Ṭāriq's mother: how much jamīd did she use to put in?", "options": ["أَكْتَر مِن إِمّ طارِق", "أَقَلّ مِن إِمّ طارِق", "نَفْس إِمّ طارِق"], "optionsTr": ["aktar min Imm Ṭāriʔ", "aʔall min Imm Ṭāriʔ", "nafs Imm Ṭāriʔ"], "optionsEn": ["more than Umm Ṭāriq", "less than Umm Ṭāriq", "the same as Umm Ṭāriq"], "answer": 1},
+        {"q": "مَنْسَف مين بِحِبّ أَبو طارِق أَكْتَر؟", "qTr": "mansaf mīn biḥibb Abu Ṭāriʔ aktar?", "en": "Whose mansaf does Abu Ṭāriq like better?", "options": ["مَنْسَف إِمّ طارِق", "مَنْسَف إِمُّه", "ما بِحِبّ الْمَنْسَف"], "optionsTr": ["mansaf Imm Ṭāriʔ", "mansaf immo", "mā biḥibb il-mansaf"], "optionsEn": ["Umm Ṭāriq's", "his mother's", "He doesn't like mansaf."], "answer": 0},
+        {"q": "كيف بِنِعْرِف؟", "qTr": "kīf biniʕrif?", "en": "How do we know?", "options": ["قال إِنُّه مَنْسَف إِمُّه أَخَفّ.", "كُلّ مَرّة بِطْلُب جَميد زْيادة، وْما رَدّ عَليها.", "أَكَل قَليل مِن الْمَنْسَف."], "optionsTr": ["ʔāl inno mansaf immo akhaff.", "kull marra biṭlub jamīd zyāde, w-mā radd ʕalēha.", "akal ʔalīl min il-mansaf."], "optionsEn": ["He said his mother's mansaf was lighter.", "He asks for more jamīd every time, and he had no answer for her.", "He ate little of the mansaf."], "answer": 1},
+        {"q": "شو يَعْني «بَلا تَكَلُّف» هون؟", "qTr": "shū yaʕni «bala takalluf» hōn?", "en": "What does «bala takalluf» mean here?", "options": ["أَكِل كْتير وْغالي", "كُلّ واحَد بِجيب أَكْلُه", "عادي، زَيّ الْعيلة، بَلا صَحْن لَكُلّ واحَد"], "optionsTr": ["akil ktīr w-ghāli", "kull wāḥad bijīb aklo", "ʕādi, zayy il-ʕēle, bala ṣaḥn la-kull wāḥad"], "optionsEn": ["a lot of expensive food", "everyone brings their own food", "simply, like family, without a plate for everyone"], "answer": 2},
+        {"q": "شو أَوَّل إِشي بِالصِّنِيّة؟", "qTr": "shū awwal ishi biṣ-ṣiniyye?", "en": "What goes on the tray first?", "options": ["الشّْراك", "الرُّزّ", "اللَّحْمة"], "optionsTr": ["ish-shrāk", "ir-ruzz", "il-laḥme"], "optionsEn": ["the thin bread", "the rice", "the meat"], "answer": 0}
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-11-d",
+      "title": "At the table",
+      "lines": [
+        {"x": "اسْلُقي الْبِتِنْجان خَمْس دَقايِق.", "tr": "isluʔi il-bitinjān khams daʔāyiʔ.", "en": "Boil the aubergines for five minutes. (to a woman)"},
+        {"x": "احْشيه جوز وْفِلْفِل.", "tr": "iḥshīh jōz w-filfil.", "en": "Stuff it with walnuts and pepper."},
+        {"x": "اقْلي الْبَصَل بِشْوَيّ زيت.", "tr": "iʔli il-baṣal bi-shwayy zēt.", "en": "Fry the onions in a little oil."},
+        {"x": "اكْبِسيه بِالطَّنْجَرة لَلصُّبْح.", "tr": "ikbisīh biṭ-ṭanjara laṣ-ṣubḥ.", "en": "Press it in the pot until the morning. (to a woman)"},
+        {"x": "وَاللَّه لَتاكُل، ما أَكَلْت إِشي!", "tr": "walla la-tākul, mā akalt ishi!", "en": "By God you'll eat, you haven't eaten anything! (to a man)"},
+        {"x": "كُلوا، بَلا تَكَلُّف.", "tr": "kulu, bala takalluf.", "en": "Eat, no ceremony. (to two or more)"},
+        {"x": "شْبِعْت، يِسْلَموا إيديكي.", "tr": "shbiʕt, yislamu īdēki.", "en": "I'm full, thank you. (to a woman)"},
+        {"x": "خَلَّصْنا الْأَكِل، وْقُلْنا سُفْرة دايْمة.", "tr": "khallaṣna il-ʔakil, w-ʔulna sufra dāyme.", "en": "We finished eating and said sufra dāyme."},
+        {"x": "الْمَنْسَف لَحْمة وْجَميد وْرُزّ عَالشّْراك.", "tr": "il-mansaf laḥme w-jamīd w-ruzz ʕash-shrāk.", "en": "Mansaf is meat, jamīd and rice on thin bread."},
+        {"x": "شِرِب فِنْجانين، وْهَزّ الْفِنْجان.", "tr": "shirib finjānēn, w-hazz il-finjān.", "en": "He drank two cups and shook the cup."}
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-11-tr",
+      "title": "The makdūs, and Friday",
+      "intro": "Nisrīn's note to Emma after the lunch. The orders are to Emma, a woman.",
+      "lines": [
+        {"en": "Boil the aubergines for five minutes, then let them dry.", "x": "اسْلُقي الْبِتِنْجان خَمْس دَقايِق، وْبَعْدين خَلّيه يِنْشَف.", "tr": "isluʔi il-bitinjān khams daʔāyiʔ, w-baʕdēn khallīh yinshaf.", "alts": ["اسْلُقي الْبِتِنْجان خَمْس دَقايِق، وْبَعْدين خَلّيهُم يِنْشَفوا.", "اسْلُقي الْبِتِنْجان خَمْس دَقايِق، بَعْدين خَلّيه يِنْشَف."], "altsTr": ["isluʔi il-bitinjān khams daʔāyiʔ, w-baʕdēn khallīhum yinshafu.", "isluʔi il-bitinjān khams daʔāyiʔ, baʕdēn khallīh yinshaf."]},
+        {"en": "Stuff them with walnuts and pepper,", "x": "احْشيه جوز وْفِلْفِل،", "tr": "iḥshīh jōz w-filfil,", "alts": ["احْشيه بِجوز وْفِلْفِل،", "احْشيهُم جوز وْفِلْفِل،"], "altsTr": ["iḥshīh bi-jōz w-filfil,", "iḥshīhum jōz w-filfil,"]},
+        {"en": "press them in a pot and cover them with olive oil.", "x": "اكْبِسيه بِطَنْجَرة، وْغَطّيه بِزيت زَتون.", "tr": "ikbisīh bi-ṭanjara, w-ghaṭṭīh bi-zēt zatūn.", "alts": ["اكْبِسيهُم بِطَنْجَرة، وْغَطّيهُم بِزيت زَتون.", "اكْبِسيه بِالطَّنْجَرة، وْغَطّيه بِزيت الزَّتون."], "altsTr": ["ikbisīhum bi-ṭanjara, w-ghaṭṭīhum bi-zēt zatūn.", "ikbisīh biṭ-ṭanjara, w-ghaṭṭīh bi-zēt iz-zatūn."]},
+        {"en": "When we finished eating, we said dāyme,", "x": "لَمّا خَلَّصْنا أَكِل، قُلْنا دايْمة،", "tr": "lamma khallaṣna akil, ʔulna dāyme,", "alts": ["لَمّا خَلَّصْنا الْأَكِل، قُلْنا دايْمة،", "بَعْد ما خَلَّصْنا أَكِل، قُلْنا دايْمة،", "لَمّا خَلَّصْنا أَكِل، قُلْنا سُفْرة دايْمة،"], "altsTr": ["lamma khallaṣna il-ʔakil, ʔulna dāyme,", "baʕd ma khallaṣna akil, ʔulna dāyme,", "lamma khallaṣna akil, ʔulna sufra dāyme,"]},
+        {"en": "and she insisted that we drink coffee.", "x": "وْهِيِّ أَصَرَّت إِنّا نِشْرَب قَهْوة.", "tr": "w-hiyye aṣarrat inna nishrab ʔahwe.", "alts": ["وْأَصَرَّت إِنّا نِشْرَب قَهْوة.", "وْأَصَرَّت عَلينا نِشْرَب قَهْوة.", "وْهِيِّ أَصَرَّت عَلينا نِشْرَب قَهْوة."], "altsTr": ["w-ʔaṣarrat inna nishrab ʔahwe.", "w-ʔaṣarrat ʕalēna nishrab ʔahwe.", "w-hiyye aṣarrat ʕalēna nishrab ʔahwe."]},
+        {"en": "Next Friday you're invited to our place, no ceremony.", "x": "الْجُمْعة الْجاية إِنْتي مَعْزومة عِنّا، بَلا تَكَلُّف.", "tr": "il-jumʕa il-jāye inti maʕzūme ʕinna, bala takalluf.", "alts": ["إِنْتي مَعْزومة عِنّا الْجُمْعة الْجاية، بَلا تَكَلُّف.", "الْجُمْعة الْجاية إِنْتي مَعْزومة عِنْدْنا، بَلا تَكَلُّف."], "altsTr": ["inti maʕzūme ʕinna il-jumʕa il-jāye, bala takalluf.", "il-jumʕa il-jāye inti maʕzūme ʕindna, bala takalluf."]}
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-11-b",
+      "title": "Thank your mother from me",
+      "sents": [
+        {"x": "يا حَبيبْتي، الْعَشا مْبارِح كان كْتير حِلو.", "tr": "yā ḥabībti, il-ʕasha mbāriḥ kān ktīr ḥilu.", "en": "My dear, dinner yesterday was lovely."},
+        {"x": "إِمِّك أَصَرَّت عَلينا ناكُل تَلات مَرّات!", "tr": "immik aṣarrat ʕalēna nākul talāt marrāt!", "en": "Your mother insisted we eat three times!"},
+        {"x": "أَنا قُلْت شْبِعْت مَرّْتين، وْبِالْآخِر أَكَلْت صَحْن كامِل كَمان.", "tr": "ana ʔult shbiʕt marrtēn, w-bil-ʔākhir akalt ṣaḥn kāmil kamān.", "en": "I said I was full twice, and in the end I ate another whole plate."},
+        {"x": "الْمَقْلوبة كانَت زاكْية كْتير، وِالسَّلَطة كَمان.", "tr": "il-maʔlūbe kānat zākye ktīr, w-is-salaṭa kamān.", "en": "The maqlūbe was really tasty, and the salad too."},
+          {"x": "وْأَبوكي حَكالي عَن شُغْلُه بِالْعَقَبة، وْضْحِكْنا كْتير.", "tr": "w-ʔabūki ḥakāli ʕan shughlo bil-ʕAʔabe, w-ḍḥikna ktīr.", "en": "And your father told me about his work in Aqaba, and we laughed a lot."},
+        {"x": "سَلّْميلي عَليها كْتير، وْقوليلْها يِسْلَموا إيديها.", "tr": "sallmīli ʕalēha ktīr, w-ʔūlīlha yislamu īdēha.", "en": "Give her my best, and tell her thank you for the food."},
+        {"x": "الْمَرّة الْجاية إِنْتو مَعْزومين عِنّا.", "tr": "il-marra il-jāye intu maʕzūmīn ʕinna.", "en": "Next time you're all invited to our place."},
+          {"x": "أَنا ما بَعْرِف أَطْبُخ زَيّ إِمِّك، بَسّ بَعْمَل إِشي زاكي.", "tr": "ana mā baʕrif aṭbukh zayy immik, bass baʕmal ishi zāki.", "en": "I can't cook like your mother, but I'll make something tasty."},
+        {"x": "بَلا تَكَلُّف: بَعْمَل إِشي بَسيط، وْبِنِقْعُد مَع بَعْض.", "tr": "bala takalluf: baʕmal ishi basīṭ, w-biniʔʕud maʕ baʕḍ.", "en": "No ceremony: I'll make something simple, and we'll sit together."},
+        {"x": "وْبِدّي أَتْعَلَّم مِن إِمِّك طَريقِةْ الْمَقْلوبة!", "tr": "w-biddi atʕallam min immik ṭarīʔit il-maʔlūbe!", "en": "And I want to learn your mother's way of making maqlūbe!"}
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-11-sc",
+      "title": "At Nisrīn's table",
+      "speaker": "Nisrīn",
+      "brief": "You are Emma, a guest at Nisrīn's lunch in Ṣweileh. Nisrīn is forty five, warm and insistent. Answer as yourself, a woman, and talk to her as to a woman. Remember the rules: say no twice, yes the third time.",
+      "turns": [
+        {"npc": "أَهْلا وْسَهْلا يا إيمّا! تْفَضَّلي، الْبيت بيتِك.", "npcEn": "Welcome, Emma! Come in, make yourself at home.", "tr": "ahla w-sahla yā Ēmma! tfaḍḍali, il-bēt bētik.", "intent": "Answer her welcome and thank her for the invitation.", "accept": ["أَهْلين فيكي! يِسْلَموا عَالْعَزيمة.", "أَهْلين فيكي يا نِسْرين، شُكْرا عَالْعَزيمة.", "أَهْلين فيكي، يِسْلَموا إيديكي عَالْعَزيمة."], "acceptTr": ["ahlēn fīki! yislamu ʕal-ʕazīme.", "ahlēn fīki yā Nisrīn, shukran ʕal-ʕazīme.", "ahlēn fīki, yislamu īdēki ʕal-ʕazīme."], "require": [
+          {"label": "the reply to a welcome, to a woman: ahlēn fīki", "type": "contains", "any": ["فيكي"]},
+          {"label": "thanks", "type": "contains", "any": ["يِسْلَموا", "يِسْلَمو", "شُكْرا"]}
+        ], "free": true},
+        {"npc": "اقْعُدي هون، جَنْبي. هاي كُبّة، وْهادا مَحْشي. صَحْتين!", "npcEn": "Sit here, next to me. This is kubbe, and these are stuffed vegetables. Enjoy!", "tr": "iʔʕudi hōn, janbi. hāy kubbe, w-hāda maḥshi. ṣaḥtēn!", "intent": "Give the answer to ṣaḥtēn.", "accept": ["عَلى قَلْبِك.", "عَلى قَلْبِك يا نِسْرين.", "عَلى قَلْبِك، يِسْلَموا."], "acceptTr": ["ʕala ʔalbik.", "ʕala ʔalbik yā Nisrīn.", "ʕala ʔalbik, yislamu."], "require": [
+          {"label": "the answer to ṣaḥtēn, to a woman: ʕala ʔalbik", "type": "contains", "any": ["قَلْبِك"]}
+        ], "free": true},
+        {"npc": "خُدي كَمان كُبّة! ما أَكَلْتي إِشي.", "npcEn": "Have another kubbe! You haven't eaten anything.", "tr": "khudi kamān kubbe! mā akalti ishi.", "intent": "Say no politely: thank her for the food and say you're full.", "accept": ["يِسْلَموا إيديكي، أَنا شْبِعْت.", "يِسْلَموا إيديكي، شَبْعانة.", "لا، يِسْلَموا إيديكي، أَكَلْت كْتير وْشْبِعْت."], "acceptTr": ["yislamu īdēki, ana shbiʕt.", "yislamu īdēki, shabʕāne.", "lā, yislamu īdēki, akalt ktīr w-shbiʕt."], "require": [
+          {"label": "thanks to the cook, to a woman: yislamu īdēki", "type": "contains", "any": ["إيديكي"]},
+          {"label": "I'm full: shbiʕt or shabʕāne", "type": "contains", "any": ["شْبِعْت", "شَبْعانة"]}
+        ], "free": true},
+        {"npc": "وَاللَّه لَتاكْلي! عيب عَليكي.", "npcEn": "By God you'll eat! Come on.", "tr": "walla la-tākli! ʕēb ʕalēki.", "intent": "Say no a second time: swear you're full, there's no room.", "accept": ["وَاللَّه شْبِعْت، ما في مَحَلّ.", "وَاللَّه شَبْعانة، ما في مَحَلّ.", "وَاللَّه ما في مَحَلّ، شْبِعْت."], "acceptTr": ["walla shbiʕt, mā fī maḥall.", "walla shabʕāne, mā fī maḥall.", "walla mā fī maḥall, shbiʕt."], "require": [
+          {"label": "honestly: walla", "type": "contains", "any": ["وَاللَّه", "وَاللَّهِ"]},
+          {"label": "full, or no room", "type": "contains", "any": ["شْبِعْت", "شَبْعانة", "مَحَلّ"]}
+        ], "free": true},
+        {"npc": "بَسّ وَحْدة، عَشاني!", "npcEn": "Just one, for my sake!", "tr": "bass waḥde, ʕashāni!", "intent": "Give in the third time: all right, just one, for her sake.", "accept": ["طَيِّب، بَسّ وَحْدة، عَشانِك.", "ماشي، عَشانِك، بَسّ وَحْدة.", "طَيِّب، عَشانِك بَسّ."], "acceptTr": ["ṭayyib, bass waḥde, ʕashānik.", "māshi, ʕashānik, bass waḥde.", "ṭayyib, ʕashānik bass."], "require": [
+          {"label": "yes: ṭayyib or māshi", "type": "contains", "any": ["طَيِّب", "ماشي"]},
+          {"label": "for your sake, to a woman: ʕashānik", "type": "contains", "any": ["عَشانِك"]}
+        ], "free": true},
+        {"npc": "صَحْتين! وْكيف الْمَكْدوس؟", "npcEn": "Enjoy! And how's the makdūs?", "tr": "ṣaḥtēn! w-kīf il-makdūs?", "intent": "Praise the makdūs and ask who taught her to make it.", "accept": ["أَطْيَب مَكْدوس أَكَلْتُه! مين عَلَّمِك؟", "زاكي كْتير! مين عَلَّمِك تِعْمَليه؟", "طَيِّب كْتير. مين عَلَّمِك الطَّريقة؟"], "acceptTr": ["aṭyab makdūs akalto! mīn ʕallamik?", "zāki ktīr! mīn ʕallamik tiʕmalīh?", "ṭayyib ktīr. mīn ʕallamik iṭ-ṭarīʔa?"], "require": [
+          {"label": "praise", "type": "contains", "any": ["أَطْيَب", "زاكي", "طَيِّب", "حِلو"]},
+          {"label": "who: mīn", "type": "contains", "any": ["مين"]}
+        ], "free": true},
+        {"npc": "أَبوي، اللَّه يِرْحَمُه. اسْتَنّي، بَجيب الْقَهْوة.", "npcEn": "My father, God rest him. Wait, I'll bring the coffee.", "tr": "abūy, alla yirḥamo. istanni, bajīb il-ʔahwe.", "intent": "Say God rest him, and tell her she went to a lot of trouble.", "accept": ["اللَّه يِرْحَمُه. تْعَذَّبْتي كْتير الْيوم.", "اللَّه يِرْحَمُه يا نِسْرين. تْعَذَّبْتي كْتير.", "اللَّه يِرْحَمُه، وْيِسْلَموا إيديكي. تْعَذَّبْتي."], "acceptTr": ["alla yirḥamo. tʕazzabti ktīr il-yōm.", "alla yirḥamo yā Nisrīn. tʕazzabti ktīr.", "alla yirḥamo, w-yislamu īdēki. tʕazzabti."], "require": [
+          {"label": "God rest him: alla yirḥamo", "type": "contains", "any": ["يِرْحَمُه", "يِرْحَمو"]},
+          {"label": "you went to trouble, to a woman: tʕazzabti", "type": "contains", "any": ["تْعَذَّبْتي"]}
+        ], "free": true},
+        {"npc": "وَلَو، وَلا غَلَبة. فِنْجان كَمان؟", "npcEn": "Not at all, no trouble. Another cup?", "tr": "walaw, wala ghalabe. finjān kamān?", "intent": "You have shaken the cup: say no thank you, that's enough, and end the meal with dāyme.", "accept": ["لا، يِسْلَموا، بِكَفّي. سُفْرة دايْمة!", "خَلَص، يِسْلَموا. دايْمة يا نِسْرين!", "لا شُكْرا، خَلَص. سُفْرة دايْمة."], "acceptTr": ["lā, yislamu, bikaffi. sufra dāyme!", "khalaṣ, yislamu. dāyme yā Nisrīn!", "lā shukran, khalaṣ. sufra dāyme."], "require": [
+          {"label": "dāyme", "type": "contains", "any": ["دايْمة", "دايمِة"]},
+          {"label": "no more, thanks", "type": "contains", "any": ["يِسْلَموا", "شُكْرا", "خَلَص", "بِكَفّي"]}
+        ], "free": true}
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-11-k",
+      "title": "Food and guests",
+      "brief": "Answer Khālid, Umm Ṭāriq and Jūd, give Nisrīn a short talk, play host to Līna, then answer Ṭāriq's question with your view. Give recipes in orders; two or three sentences each, more for the talk.",
+      "prompts": [
+        {"x": "إيمّا، كيف بِتِطْبُخي طَبْخة مِن بَلَدِك؟ احْكيلي خَطْوة خَطْوة.", "tr": "Ēmma, kīf bitiṭbukhi ṭabkha min baladik? iḥkīli khaṭwe khaṭwe.", "en": "Emma, how do you cook a dish from your country? Tell me step by step. (to a woman) Give it to Khālid in orders.", "s": "Khālid", "hints": ["أَوَّل إِشي، ...", "بَعْد ما ...، ...", "بِالْآخِر، ..."], "hintsTr": ["awwal ishi, ...", "baʕd ma ..., ...", "bil-ʔākhir, ..."], "model": [{"x": "أَوَّل إِشي، قَطِّع بَصَل وْبَطاطا وْبَنْدورة. اقْلي الْبَصَل بِشْوَيّ زيت. بَعْد ما يْصير دَهَبي، حُطّ الْخُضْرة وْمَيّ، وْخَلّيها تِغْلى نُصّ ساعة. بِالْآخِر، حُطّ مِلِح وْفِلْفِل.", "tr": "awwal ishi, ʔaṭṭiʕ baṣal w-baṭāṭa w-bandōra. iʔli il-baṣal bi-shwayy zēt. baʕd ma yṣīr dahabi, ḥuṭṭ il-khuḍra w-mayy, w-khallīha tighla nuṣṣ sāʕa. bil-ʔākhir, ḥuṭṭ mileḥ w-filfil.", "en": "First, cut up onions, potatoes and tomatoes. Fry the onions in a little oil. Once they're golden, add the vegetables and water, and let it boil for half an hour. At the end, add salt and pepper."}], "model2": [{"x": "بِتْقَطِّع تُفّاح، وْبِتْحُطُّه بِصِنِيّة، وْبِتْرُشّ عَليه سُكَّر. بَعْدين بِتْحُطّ فوقُه عَجين، وْبِتْحُطّ الصِّنِيّة بِالْفُرْن نُصّ ساعة.", "tr": "bitʔaṭṭiʕ tuffāḥ, w-bitḥuṭṭo bi-ṣiniyye, w-bitrushsh ʕalē sukkar. baʕdēn bitḥuṭṭ fōʔo ʕajīn, w-bitḥuṭṭ iṣ-ṣiniyye bil-furn nuṣṣ sāʕa.", "en": "You cut up apples, put them on a tray and sprinkle sugar on them. Then you put dough on top and put the tray in the oven for half an hour."}]},
+        {"x": "شو الطَّبْخة اللّي بِتِطْبُخوها بِالْمْناسَبات عِنْدْكُم؟", "tr": "shū iṭ-ṭabkha illi bitiṭbukhūha bil-mnāsabāt ʕindkum?", "en": "What's the dish you cook for special occasions in your family?", "s": "Umm Ṭāriq", "hints": ["بِالْعيد، ...", "كُلّ الْعيلة ..."], "hintsTr": ["bil-ʕīd, ...", "kull il-ʕēle ..."], "model": [{"x": "بِالْعيد، إِمّي بِتِشْوي جاجة كْبيرة بِالْفُرْن، مَع بَطاطا وْخُضْرة. كُلّ الْعيلة بِتيجي، وْبِناكُل مَع بَعْض لَلْمَسا.", "tr": "bil-ʕīd, immi bitishwi jāje kbīre bil-furn, maʕ baṭāṭa w-khuḍra. kull il-ʕēle bitīji, w-binākul maʕ baʕḍ lal-masa.", "en": "At Christmas, my mother roasts a big chicken in the oven, with potatoes and vegetables. The whole family comes, and we eat together until the evening."}], "model2": [{"x": "عِنّا ما في مَنْسَف! بِالْأَعْراس في أَكِل كْتير عَلى طاوْلة كْبيرة، وْكُلّ واحَد بْياخُد اللّي بِدُّه.", "tr": "ʕinna mā fī mansaf! bil-ʔaʕrās fī akil ktīr ʕala ṭāwla kbīre, w-kull wāḥad byākhud illi biddo.", "en": "We don't have mansaf! At weddings there's lots of food on a big table, and everyone takes what they want."}]},
+        {"x": "إيمّا، شو أَطْيَب أَكِل أَكَلْتيه بِالْأُرْدُن؟", "tr": "Ēmma, shū aṭyab akil akaltīh bil-ʔurdun?", "en": "Emma, what's the tastiest food you've eaten in Jordan? (to a woman)", "s": "Jūd", "hints": ["أَطْيَب أَكِل أَكَلْتُه ...", "لَإِنُّه ..."], "hintsTr": ["aṭyab akil akalto ...", "laʔinno ..."], "model": [{"x": "أَطْيَب أَكِل أَكَلْتُه كان مَقْلوبِةْ سِتِّك! لَإِنّْها طَيّْبة، وْلَإِنّي أَكَلْتْها مَع كُلّ الْعيلة.", "tr": "aṭyab akil akalto kān maʔlūbit sittik! laʔinnha ṭayybe, w-laʔinni akaltha maʕ kull il-ʕēle.", "en": "The tastiest food I've eaten was your grandma's maqlūbe! Because it's delicious, and because I ate it with the whole family."}], "model2": [{"x": "مَنْسَف سِتِّك، أَكيد. بَسّ لا تْقولي لَجِدِّك إِنّي حَطّيت جَميد زْيادة!", "tr": "mansaf sittik, akīd. bass lā tʔūli la-jiddik inni ḥaṭṭēt jamīd zyāde!", "en": "Your grandma's mansaf, of course. But don't tell your grandpa I put extra jamīd on!"}]},
+        {"x": "احْكيلي: كيف بِكون الضّيف الْمْنيح وْصاحِب الْبيت الْمْنيح بِبَلَدِك؟ وْشو اسْتَغْرَبْتي هون بِعَمّان؟", "tr": "iḥkīli: kīf bikūn iḍ-ḍēf il-mnīḥ w-ṣāḥib il-bēt il-mnīḥ bi-baladik? w-shū istaghrabti hōn bi-ʕammān?", "en": "Monologue: tell me what a good guest and a good host are like in your country, and what surprised you here in Amman. (to a woman)", "s": "Nisrīn", "hints": ["عِنّا، الضّيف الْمْنيح ...", "وْصاحِب الْبيت ...", "بِعَمّان اسْتَغْرَبْت إِنُّه ..."], "hintsTr": ["ʕinna, iḍ-ḍēf il-mnīḥ ...", "w-ṣāḥib il-bēt ...", "bi-ʕammān istaghrabt inno ..."], "model": [{"x": "عِنّا بِبْريطانْيا، الضّيف الْمْنيح بيجي عَالْوَقْت، وْبِجيب هِدِيّة زْغيرة. وْصاحِب الْبيت بِسْأَل مَرّة وَحْدة: بِدَّك كَمان؟ إِذا قُلْت لا، خَلَص. بِعَمّان اسْتَغْرَبْت إِنُّه لازِم أَقول لا مَرّْتين! أَوَّل مَرّة قُلْت لا، وْما حَدا صَدَّقْني. هَسّا بَعْرِف: الضِّيافة هون إِصْرار، وْأَنا بَحِبّْها.", "tr": "ʕinna bi-Brīṭānya, iḍ-ḍēf il-mnīḥ bīji ʕal-waʔt, w-bijīb hidiyye zghīre. w-ṣāḥib il-bēt bisʔal marra waḥde: biddak kamān? iza ʔult lā, khalaṣ. bi-ʕammān istaghrabt inno lāzim aʔūl lā marrtēn! awwal marra ʔult lā, w-mā ḥada ṣaddaʔni. hassa baʕrif: iḍ-ḍiyāfe hōn iṣrār, w-ʔana baḥibbha.", "en": "Where I'm from, in Britain, a good guest comes on time and brings a small present. And the host asks once: do you want more? If you say no, that's it. In Amman I was surprised that I have to say no twice! The first time I said no, nobody believed me. Now I know: hospitality here is insisting, and I love it."}], "model2": [{"x": "بِبَلَدي، إِذا الضّيف قال لا، صاحِب الْبيت ما بِسْأَل مَرّة تانْية. هون، لا مِش لا! أَوَّل مَرّة ضَلّيت جوعانة، لَإِنّي قُلْت شْبِعْت. هَسّا بَقول لا مَرّْتين، وْبَعْدين باكُل.", "tr": "bi-baladi, iza iḍ-ḍēf ʔāl lā, ṣāḥib il-bēt mā bisʔal marra tānye. hōn, lā mish lā! awwal marra ḍallēt jūʕāne, laʔinni ʔult shbiʕt. hassa baʔūl lā marrtēn, w-baʕdēn bākul.", "en": "In my country, if the guest says no, the host doesn't ask again. Here, no isn't no! The first time I stayed hungry, because I said I was full. Now I say no twice, and then I eat."}]},
+        {"x": "لا، يِسْلَموا إيديكي يا إيمّا، أَنا شَبْعانة.", "tr": "lā, yislamu īdēki yā Ēmma, ana shabʕāne.", "en": "Role play: Līna is having dinner at your flat on Tuesday, and you are the host. She says: No, thank you, Emma, I'm full. Insist politely, three times.", "s": "Līna", "hints": ["وَاللَّه لَتاكْلي!", "عيب عَليكي، ...", "عَشاني، بَسّ ..."], "hintsTr": ["walla la-tākli!", "ʕēb ʕalēki, ...", "ʕashāni, bass ..."], "model": [{"x": "وَاللَّه لَتاكْلي! ما أَكَلْتي إِشي. عيب عَليكي، إِنْتي ضيفة. طَيِّب، عَشاني، بَسّ شْوَيّ مِن الْمَقْلوبة. أَنا طَبَخْتْها عَشانِك!", "tr": "walla la-tākli! mā akalti ishi. ʕēb ʕalēki, inti ḍēfe. ṭayyib, ʕashāni, bass shwayy min il-maʔlūbe. ana ṭabakhtha ʕashānik!", "en": "By God you'll eat! You haven't eaten a thing. Come on, you're a guest. All right, for my sake, just a little of the maqlūbe. I cooked it for you!"}], "model2": [{"x": "شَبْعانة؟ مِش مَعْقول! كُلي كَمان شْوَيّ، بَلا تَكَلُّف. وَاللَّه لَتاكْلي. خَلَص، بَسّ هاي الْمَعْلَقة، عَشاني.", "tr": "shabʕāne? mish maʕʔūl! kuli kamān shwayy, bala takalluf. walla la-tākli. khalaṣ, bass hāy il-maʕlaʔa, ʕashāni.", "en": "Full? I don't believe it! Have a little more, no ceremony. By God you'll eat. Fine, just this spoonful, for my sake."}]},
+        {"x": "إيمّا، عَلى رَأْيِك، الْكَرَم واجِب، وِلّا إِشي بِتِعْمَليه لَإِنِّك بِتْحِبّيه؟ احْكيلي عَن مَرّة شُفْتي فيها كَرَم.", "tr": "Ēmma, ʕala raʔyik, il-karam wājib, willa ishi bitiʕmalīh laʔinnik bitḥibbīh? iḥkīli ʕan marra shufti fīha karam.", "en": "Emma, in your opinion, is generosity a duty, or something you do because you like doing it? Tell me about a time you saw real generosity. (to a woman)", "s": "Ṭāriq", "hints": ["عَلى رَأْيي، ...", "لَإِنُّه ...", "مَرّة، ..."], "hintsTr": ["ʕala raʔyi, ...", "laʔinno ...", "marra, ..."], "model": [{"x": "عَلى رَأْيي، الْكَرَم مِش واجِب بَسّ. إِذا عْمِلْتُه لَإِنُّه واجِب، الضّيف بِحِسّ. مَرّة، إِمَّك طَبَخَت لَعِشْرين واحَد، وْكانَت تَعْبانة، بَسّ ضَلَّت تِضْحَك طول الْيوم. هادا كَرَم.", "tr": "ʕala raʔyi, il-karam mish wājib bass. iza ʕmilto laʔinno wājib, iḍ-ḍēf biḥiss. marra, immak ṭabakhat la-ʕishrīn wāḥad, w-kānat taʕbāne, bass ḍallat tiḍḥak ṭūl il-yōm. hāda karam.", "en": "In my opinion, generosity isn't just a duty. If you do it because it's a duty, the guest can feel it. Once your mother cooked for twenty people, and she was tired, but she kept laughing all day. That's generosity."}], "model2": [{"x": "عَلى رَأْيي هُوِّ الِاتْنين. واجِب، لَإِنُّه الضّيف ما لازِم يِطْلَع جوعان. بَسّ لَمّا نِسْرين فَتْحَت بيتْها لَإِلْنا، كانَت مَبْسوطة، مِش بَسّ بِتِعْمَل واجِب.", "tr": "ʕala raʔyi huwwe il-itnēn. wājib, laʔinno iḍ-ḍēf mā lāzim yiṭlaʕ jūʕān. bass lamma Nisrīn fatḥat bētha la-ʔilna, kānat mabsūṭa, mish bass bitiʕmal wājib.", "en": "In my opinion it's both. A duty, because a guest mustn't leave hungry. But when Nisrīn opened her home to us, she was happy, not just doing her duty."}]}
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-11-w1",
+      "title": "A reply in the family group",
+      "prompt": "Reply in the family group after the mansaf: thank Umm Ṭāriq with the right phrases, praise two dishes, and offer to bring dessert next time.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["يِسْلَموا إيديكي يا إِمّ طارِق! سُفْرة دايْمة.", "الْمَنْسَف كان ...", "وِالْمَكْدوس ...", "تْعَذَّبْتي ...", "الْمَرّة الْجاية أَنا بَجيب ...", "وْجَواب سُؤال هالة: ..."],
+      "checks": [
+        {"label": "thanks to the cook: yislamu or dāyme", "type": "contains", "any": ["يِسْلَموا", "يِسْلَمو", "دايْمة"]},
+        {"label": "praise", "type": "contains", "any": ["أَطْيَب", "زاكي", "زاكْية", "طَيِّب", "طَيّْبة"]},
+        {"label": "I'll bring", "type": "contains", "any": ["بَجيب", "أَجيب", "بْجيب"]}
+      ],
+      "model": "يِسْلَموا إيديكي يا إِمّ طارِق! سُفْرة دايْمة. الْمَنْسَف كان أَطْيَب مَنْسَف أَكَلْتُه بِحَياتي، وِالْجَميد كان مَزْبوط، مِش قَليل، شو ما قال أَبو طارِق! وِالْمَكْدوس تَبَع نِسْرين كان زاكي كْتير مَع الرُّزّ. تْعَذَّبْتي كْتير، مِن الصُّبْح وْإِنْتي بِالْمَطْبَخ، وْما خَلّيتينا نْساعْدِك وَلا مَرّة. الْمَرّة الْجاية أَنا بَجيب الْحِلو، وْما بَقْبَل لا. وْشُكْرا لَأَبو طارِق عَالْقُصَص عَن صْويلِح، كانَت أَحْلى مِن الْأَكِل. وْيا جود، الصّْنوبَر اللّي أَكَلْتيه كان إِلي! وْيا خالْتو، عَلّْميني الْمَنْسَف، بِدّي أَعْمَلُه لَأَهْلي بِبْريطانْيا، بَسّ بِجَميد زْيادة! وْجَواب سُؤال هالة: أَنا أَكَلْت أَكْتَر مِن الْكُلّ، بَسّ ما حَدا شافْني!",
+      "modelTr": "yislamu īdēki yā Imm Ṭāriʔ! sufra dāyme. il-mansaf kān aṭyab mansaf akalto bi-ḥayāti, w-il-jamīd kān mazbūṭ, mish ʔalīl, shū ma ʔāl Abu Ṭāriʔ! w-il-makdūs tabaʕ Nisrīn kān zāki ktīr maʕ ir-ruzz. tʕazzabti ktīr, min iṣ-ṣubḥ w-ʔinti bil-maṭbakh, w-mā khallētīna nsāʕdik wala marra. il-marra il-jāye ana bajīb il-ḥilu, w-mā baʔbal lā. w-shukran la-ʔAbu Ṭāriʔ ʕal-ʔuṣaṣ ʕan Ṣwēliḥ, kānat aḥla min il-ʔakil. w-yā Jūd, iṣ-ṣnōbar illi akaltīh kān ili! w-yā khālto, ʕallmīni il-mansaf, biddi aʕmalo la-ʔahli bi-Brīṭānya, bass bi-jamīd zyāde! w-jawāb suʔāl Hāla: ana akalt aktar min il-kull, bass mā ḥada shāfni!"
+    },
+    {
+      "id": "b1-11-w2",
+      "title": "A recipe in a voice note",
+      "prompt": "Write the script of a voice note to a friend (a woman) with a recipe you know: the things she needs, the steps in orders, and a tip or two.",
+      "minWords": 120,
+      "maxWords": 160,
+      "plan": ["أَهْلين يا ...! هاي الطَّريقة اللّي وَعَدْتِك فيها.", "بِدِّك ...", "أَوَّل إِشي، ...", "بَعْد ما ...، ...", "لا ...", "وْهاي نَصيحة: ...", "وْإِذا ما زَبَط مَعِك، رِنّي عَلَيّ."],
+      "checks": [
+        {"label": "an order to a woman", "type": "contains", "any": ["حُطّي", "اسْلُقي", "افْرُمي", "اقْلي", "قَطّْعي", "رُشّي", "فَوّْري", "اشْوي", "احْشي", "غَطّي", "خَلّيه", "خَلّيها", "حُطّيه", "حُطّيها", "اقْليه", "قَطّْعيه", "قَطّْعيها", "اكْسِري"]},
+        {"label": "a quantity", "type": "contains", "any": ["شْوَيّ", "مَعْلَقة", "مَعْلَقْتين", "كُبّاية", "كُبّايْتين", "كيلو", "حَبّة", "حَبّات", "حَبّْتين"]},
+        {"label": "before or after: ʔabl ma, baʕd ma", "type": "contains", "any": ["قَبْل ما", "بَعْد ما"]}
+      ],
+      "model": "أَهْلين يا لينا، كيفِك؟ هاي الطَّريقة اللّي وَعَدْتِك فيها، بيض بِالْبَنْدورة زَيّ ما بَعْمَلُه. بِدِّك أَرْبَع بيضات، وْتَلات حَبّات بَنْدورة، وْشْوَيّ بَصَل، وْزيت زَتون. إِذا ما عِنْدِك بَنْدورة جْديدة، بِتِقْدَري تْحُطّي بَنْدورة مِن الْعُلْبة. أَوَّل إِشي، افْرُمي الْبَصَل، وِاقْليه بِمَعْلَقْتين زيت لَحَتّى يْصير دَهَبي. بَعْدين قَطّْعي الْبَنْدورة وْحُطّيها مَع الْبَصَل. حُطّي مَعْلَقة مِلِح زْغيرة، وْرُشّي شْوَيّ كَمّون وْفِلْفِل، وْخَلّيها تِغْلى عَشْر دَقايِق. بَعْد ما تْصير الْبَنْدورة طَرِيّة، اكْسِري الْبيض فوقْها، وْغَطّي الطَّنْجَرة. لا تْحَرّْكي الْبيض! خَلّي الطَّنْجَرة عَالنّار خَمْس دَقايِق بَسّ. أَنا بَعْمَلْها كُلّ جُمْعة الصُّبْح، وْكُلّ الْعيلة بِتِصْحى عَلى ريحِتْها. وْهاي نَصيحة مِن إِمّي: قَبْل ما تاكْليها، رُشّي عَليها شْوَيّ زيت زَتون، وْكُليها مَع خُبْز حامي، بِالْإيد. وْإِذا ما زَبَطَت مَعِك، رِنّي عَلَيّ، أَو تَعالي لَعِنْدي يوم الثَّلاثا وْبِنِعْمَلْها مَع بَعْض.",
+      "modelTr": "ahlēn yā Līna, kīfik? hāy iṭ-ṭarīʔa illi waʕadtik fīha, bēḍ bil-bandōra zayy ma baʕmalo. biddik arbaʕ bēḍāt, w-talāt ḥabbāt bandōra, w-shwayy baṣal, w-zēt zatūn. iza mā ʕindik bandōra jdīde, bitiʔdari tḥuṭṭi bandōra min il-ʕulbe. awwal ishi, ifrumi il-baṣal, w-iʔlīh bi-maʕlaʔtēn zēt la-ḥatta yṣīr dahabi. baʕdēn ʔaṭṭʕi il-bandōra w-ḥuṭṭīha maʕ il-baṣal. ḥuṭṭi maʕlaʔa mileḥ zghīre, w-rushshi shwayy kammūn w-filfil, w-khallīha tighla ʕashr daʔāyiʔ. baʕd ma tṣīr il-bandōra ṭariyye, iksiri il-bēḍ fōʔha, w-ghaṭṭi iṭ-ṭanjara. lā tḥarrki il-bēḍ! khalli iṭ-ṭanjara ʕan-nār khams daʔāyiʔ bass. ana baʕmalha kull jumʕa iṣ-ṣubḥ, w-kull il-ʕēle bitiṣḥa ʕala rīḥitha. w-hāy naṣīḥa min immi: ʔabl ma tāklīha, rushshi ʕalēha shwayy zēt zatūn, w-kulīha maʕ khubz ḥāmi, bil-ʔīd. w-ʔiza mā zabaṭat maʕik, rinni ʕalayy, aw taʕāli la-ʕindi yōm it-talāta w-biniʕmalha maʕ baʕḍ."
+    }
+  ],
+  "test": [
+    {"lesson": "b1-11-l1", "kind": "choose", "q": "Chop the walnuts fine. (to a woman)", "options": ["افْرُم الْجوز.", "افْرُمي الْجوز.", "فَرَمَت الْجوز."], "optionsTr": ["ifrum il-jōz.", "ifrumi il-jōz.", "faramat il-jōz."], "answer": 1, "why": "To a woman: ifrumi."},
+    {"lesson": "b1-11-l1", "kind": "gap", "q": "بَعْد ما تِسْلُقي الْبيض، ___ يِبْرُد.", "qTr": "baʕd ma tisluʔi il-bēḍ, ___ yibrud.", "x": "خَلّيه", "tr": "khallīh", "en": "After you boil the eggs, let them cool.", "why": "Let it: khallīh."},
+    {"lesson": "b1-11-l1", "kind": "type", "en": "Grill the aubergines in the oven. (to two or more)", "x": "اشْووا الْبِتِنْجان بِالْفُرْن.", "tr": "ishwu il-bitinjān bil-furn.", "alts": ["بِتِشْووا الْبِتِنْجان بِالْفُرْن."], "altsTr": ["bitishwu il-bitinjān bil-furn."], "why": "To two or more: ishwu."},
+    {"lesson": "b1-11-l1", "kind": "fix", "bad": "يا هالة، اسْلُق الْبَطاطا عَشْر دَقايِق.", "badTr": "yā Hāla, isluʔ il-baṭāṭa ʕashr daʔāyiʔ.", "x": "يا هالة، اسْلُقي الْبَطاطا عَشْر دَقايِق.", "tr": "yā Hāla, isluʔi il-baṭāṭa ʕashr daʔāyiʔ.", "en": "Hāla, boil the potatoes for ten minutes.", "why": "To a woman: isluʔi."},
+    {"lesson": "b1-11-l1", "kind": "choose", "q": "What does he do with the meat?", "x": "بِنْقَطِّع اللَّحْمة، وْبِنْرُشّ عَليها كَمّون، وْبِنِشْويها.", "tr": "binʔaṭṭiʕ il-laḥme, w-binrushsh ʕalēha kammūn, w-binishwīha.", "options": ["They boil it, then fry it.", "They cut it up, sprinkle cumin on it and grill it.", "They stuff it with rice and walnuts."], "answer": 1, "why": "binrushsh = we sprinkle; binishwīha = we grill it."},
+    {"lesson": "b1-11-l1", "kind": "type", "en": "Sprinkle a little salt on it. (to a man)", "x": "رُشّ عَليه شْوَيّ مِلِح.", "tr": "rushsh ʕalē shwayy mileḥ.", "alts": ["رُشّ شْوَيّ مِلِح عَليه."], "altsTr": ["rushsh shwayy mileḥ ʕalē."], "why": "To a man: rushsh."},
+    {"lesson": "b1-11-l1", "kind": "order", "en": "Put two spoons of sugar in the dough. (to a woman)", "x": "حُطّي مَعْلَقْتين سُكَّر بِالْعَجين", "tr": "ḥuṭṭi maʕlaʔtēn sukkar bil-ʕajīn"},
+    {"lesson": "b1-11-l1", "kind": "gap", "q": "الطَّنْجَرة؟ ___ وْخَلّيها عَشْر دَقايِق.", "qTr": "iṭ-ṭanjara? ___ w-khallīha ʕashr daʔāyiʔ.", "x": "غَطّيها", "tr": "ghaṭṭīha", "en": "The pot? Cover it and leave it for ten minutes. (to a woman)", "why": "ṭanjara is feminine: ghaṭṭīha."},
+    {"lesson": "b1-11-l2", "kind": "choose", "q": "What does she say about the coffee?", "x": "قُلْتِلُّه لا شُكْرا، بَسّ ما هَزّيت الْفِنْجان، وْصَبّْلي كَمان.", "tr": "ʔultillo lā shukran, bass mā hazzēt il-finjān, w-ṣabbli kamān.", "options": ["She shook the cup and he stopped.", "She didn't shake the cup, so he poured more.", "She asked for sugar in her coffee."], "answer": 1, "why": "mā hazzēt il-finjān = I didn't shake the cup."},
+    {"lesson": "b1-11-l2", "kind": "type", "en": "There are almonds and pine nuts on the rice.", "x": "في لوز وْصْنوبَر عَالرُّزّ.", "tr": "fī lōz w-ṣnōbar ʕar-ruzz.", "alts": ["عَالرُّزّ في لوز وْصْنوبَر."], "altsTr": ["ʕar-ruzz fī lōz w-ṣnōbar."], "why": "Almonds: lōz; pine nuts: ṣnōbar."},
+    {"lesson": "b1-11-l2", "kind": "gap", "q": "أَبو سَليم كان ___ كْتير: بيتُه كان مَفْتوح لَلْكُلّ.", "qTr": "Abu Salīm kān ___ ktīr: bēto kān maftūḥ lal-kull.", "x": "كَريم", "tr": "karīm", "en": "Abu Salīm was very generous: his house was open to everyone.", "why": "Generous: karīm."},
+    {"lesson": "b1-11-l2", "kind": "fix", "bad": "الْجَميد دَسْمة شْوَيّ.", "badTr": "il-jamīd dasme shwayy.", "x": "الْجَميد دَسِم شْوَيّ.", "tr": "il-jamīd dasim shwayy.", "en": "The jamīd is a bit rich.", "why": "jamīd is masculine: dasim."},
+    {"lesson": "b1-11-l2", "kind": "choose", "q": "Your grandmother is very generous. (to a woman)", "options": ["سِتِّك كَريم كْتير.", "سِتِّك بَخيلة كْتير.", "سِتِّك كَريمة كْتير."], "optionsTr": ["sittik karīm ktīr.", "sittik bakhīle ktīr.", "sittik karīme ktīr."], "answer": 2, "why": "For a woman: karīme."},
+    {"lesson": "b1-11-l2", "kind": "order", "en": "The host pours the coffee from the pot.", "x": "صاحِب الْبيت بِصُبّ الْقَهْوة مِن الدَّلّة", "tr": "ṣāḥib il-bēt biṣubb il-ʔahwe min id-dalle"},
+    {"lesson": "b1-11-l2", "kind": "type", "en": "Mansaf is the dish for occasions.", "x": "الْمَنْسَف أَكْلِة الْمْناسَبات.", "tr": "il-mansaf aklit il-mnāsabāt.", "alts": ["الْمَنْسَف أَكْلة لَلْمْناسَبات."], "altsTr": ["il-mansaf akle lal-mnāsabāt."], "why": "Occasions: mnāsabāt."},
+    {"lesson": "b1-11-l3", "kind": "choose", "q": "By God you'll come on Friday! (to two or more)", "options": ["وَاللَّه بِتيجوا يوم الْجُمْعة!", "وَاللَّه لَتيجوا يوم الْجُمْعة!", "وَاللَّه لَتيجي يوم الْجُمْعة!"], "optionsTr": ["walla bitīju yōm il-jumʕa!", "walla la-tīju yōm il-jumʕa!", "walla la-tīji yōm il-jumʕa!"], "answer": 1, "why": "la- and the present with no b-; to two or more: tīju."},
+    {"lesson": "b1-11-l3", "kind": "gap", "q": "خالْتي ___ عَلينا نْضَلّ لَلْعَشا.", "qTr": "khālti ___ ʕalēna nḍall lal-ʕasha.", "x": "أَصَرَّت", "tr": "aṣarrat", "en": "My aunt insisted we stay for dinner.", "why": "She insisted: aṣarrat."},
+    {"lesson": "b1-11-l3", "kind": "type", "en": "We're full, thank you. (to a woman who cooked)", "x": "شْبِعْنا، يِسْلَموا إيديكي.", "tr": "shbiʕna, yislamu īdēki.", "alts": ["يِسْلَموا إيديكي، شْبِعْنا.", "الْحَمْدِ لِلَّه شْبِعْنا، يِسْلَموا إيديكي."], "altsTr": ["yislamu īdēki, shbiʕna.", "il-ḥamdi lilla shbiʕna, yislamu īdēki."], "why": "We're full: shbiʕna."},
+    {"lesson": "b1-11-l3", "kind": "fix", "bad": "إِنْتو مَعْزوم عِنّا يوم الْخَميس.", "badTr": "intu maʕzūm ʕinna yōm il-khamīs.", "x": "إِنْتو مَعْزومين عِنّا يوم الْخَميس.", "tr": "intu maʕzūmīn ʕinna yōm il-khamīs.", "en": "You're invited to our place on Thursday. (to two or more)", "why": "To two or more: maʕzūmīn."},
+    {"lesson": "b1-11-l3", "kind": "choose", "q": "What is the guest saying?", "x": "ما عِنْدي شَهِيّة الْيوم، سامْحيني.", "tr": "mā ʕindi shahiyye il-yōm, sāmḥīni.", "options": ["She has no appetite today.", "She has no time today.", "She doesn't like the food."], "answer": 0, "why": "shahiyye = appetite."},
+    {"lesson": "b1-11-l3", "kind": "order", "en": "No trouble at all, make yourself at home. (to a man)", "x": "وَلا غَلَبة الْبيت بيتَك", "tr": "wala ghalabe il-bēt bētak"},
+    {"lesson": "b1-11-l3", "kind": "type", "en": "You went to a lot of trouble today. (to a woman)", "x": "تْعَذَّبْتي كْتير الْيوم.", "tr": "tʕazzabti ktīr il-yōm.", "alts": ["الْيوم تْعَذَّبْتي كْتير."], "altsTr": ["il-yōm tʕazzabti ktīr."], "why": "To a woman: tʕazzabti."}
+  ]
+}

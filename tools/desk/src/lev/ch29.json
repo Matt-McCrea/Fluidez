@@ -1,0 +1,822 @@
+{
+  "id": "b1-01",
+  "band": "B1",
+  "n": 1,
+  "title": "If only",
+  "goal": "Say what you regret and what would have happened otherwise, with law, kān lāzim and yā rēt; talk about a radio programme.",
+  "canDo": [
+    "Say what would have happened if things had gone another way, and what would be different now",
+    "Say what you should have done and what you could have done",
+    "Wish things were different, now and in the past",
+    "Say what you fancy and what crossed your mind",
+    "Follow a short radio trailer and say what a programme is about"
+  ],
+  "voices": [
+    {"s": "Mona", "dial": "egypt", "variety": "Egyptian (Cairo): da for this, ha- for would and will, fi for in", "x": "لَو دَه كان في مَصْر، كُلّ النّاس كانوا هَيِسْمَعوه!", "tr": "law da kān fi maṣr, kull in-nās kānu hayismaʕūh!", "en": "If this were in Egypt, everyone would listen to it!", "amm": {"x": "لَو هادا كان بِمَصْر، كان كُلّ النّاس سِمْعوه!", "tr": "law hāda kān bi-maṣr, kān kull in-nās simʕūh!"}, "where": "story"},
+    {"s": "Mona", "dial": "egypt", "variety": "Egyptian (Cairo): ʕāyiz, ʕāyza for want, dilwaʔti for now", "x": "أَنا عايْزة أَسْمَع الْحَلْقة كُلَّها دِلْوَقْتي!", "tr": "ana ʕāyza asmaʕ il-ḥalʔa kullaha dilwaʔti!", "en": "I want to hear the whole episode now!", "amm": {"x": "أَنا بِدّي أَسْمَع الْحَلْقة كُلّْها هَسّا!", "tr": "ana biddi asmaʕ il-ḥalʔa kullha hassa!"}, "where": "story"}
+  ],
+  "lessons": [
+    {
+      "id": "b1-01-l1",
+      "title": "If I had known: law, kān lāzim, kān mumkin",
+      "canDo": "Say what would have happened, what you should have done and what you could have done.",
+      "intro": "More on law with kān for what did not happen: a past if with a result now, law mā for if it weren't for, kān lāzim and kān mumkin for should have and could have, if I were you, and the verb to regret.",
+      "words": [
+        {"x": "نِدِم، بِنْدَم", "tr": "nidim, bindam", "en": "to regret (ʕala: something)", "msa": "نَدِمَ"},
+        {"x": "نَدْمان / نَدْمانة", "tr": "nadmān / nadmāne", "en": "sorry, regretting (m / f)", "msa": "نَادِم"},
+        {"x": "نَدَم", "tr": "nadam", "en": "regret", "msa": "نَدَم"},
+        {"x": "فُرْصة / فُرَص", "tr": "furṣa / furaṣ", "en": "chance, opportunity / chances", "msa": "فُرْصَة"},
+        {"x": "ضَيَّع، بِضَيِّع", "tr": "ḍayyaʕ, biḍayyiʕ", "en": "to lose; to waste, to miss (a chance, time)", "msa": "ضَيَّعَ"},
+        {"x": "ضاع، بِضيع", "tr": "ḍāʕ, biḍīʕ", "en": "to get lost; to be wasted", "msa": "ضَاعَ"},
+        {"x": "خِسِر، بِخْسَر", "tr": "khisir, bikhsar", "en": "to lose (a game, money)", "msa": "خَسِرَ"},
+        {"x": "كِسِب، بِكْسَب", "tr": "kisib, biksab", "en": "to gain, to win; to earn", "msa": "كَسَبَ"},
+        {"x": "رَفَض، بِرْفُض", "tr": "rafaḍ, birfuḍ", "en": "to refuse, to turn down", "msa": "رَفَضَ"},
+        {"x": "وَدَّع، بِوَدِّع", "tr": "waddaʕ, biwaddiʕ", "en": "to say goodbye to", "msa": "وَدَّعَ"},
+        {"x": "عَوَّض، بِعَوِّض", "tr": "ʕawwaḍ, biʕawwiḍ", "en": "to make up for", "msa": "عَوَّضَ"},
+        {"x": "صَحَّح، بِصَحِّح", "tr": "ṣaḥḥaḥ, biṣaḥḥiḥ", "en": "to correct, to put right", "msa": "صَحَّحَ"},
+        {"x": "ضَمير", "tr": "ḍamīr", "en": "conscience", "msa": "ضَمِير"},
+        {"x": "شَجاعة", "tr": "shajāʕa", "en": "courage", "msa": "شَجَاعَة"},
+        {"x": "عَتَب", "tr": "ʕatab", "en": "reproach, being a little hurt with someone", "msa": "عِتَاب"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "If I had known"},
+        {"t": "p", "html": "<b>لَو</b> with <b>كان</b> is for what did not happen: <b>لَو عْرِفْت، كان جيت</b>, if I had known, I would have come. The if has the past; the result has <b>كان</b> and the past. Many people in Amman say <b>كُنْت</b> instead of <b>كان</b>, in the same person as the verb: <b>لَو شُفْتَك، كُنْت سَلَّمْت عَليك</b>. The course writes <b>كان</b> and accepts both."},
+        {"t": "table", "head": ["Arabic", "English"], "targetCols": [0], "rows": [
+          ["لَو عْرِفْت، كان جيت.", "If I had known, I would have come."],
+          ["لَو سْمِعْتُه، كان فْهِمْت.", "If I had heard him, I would have understood."],
+          ["لَو ما رَفَضْت، كان كْسِبْت مَصاري.", "If I hadn't said no, I would have earned money."],
+          ["لَو لْعِبْتوا مْنيح، ما كان خْسِرْتوا.", "If you had played well, you wouldn't have lost."]
+        ]},
+        {"t": "h", "text": "Then, and now"},
+        {"t": "p", "html": "When the if is in the past and the result is now, the result has <b>كُنْت</b> (or <b>كان</b>, <b>كانَت</b>, <b>كُنّا</b>) with an adjective, a participle or a place, and no second past: <b>لَو نِمْت بَكّير، ما كُنْت تَعْبانة هَسّا</b>, if I had slept early, I wouldn't be tired now."},
+        {"t": "ex", "items": [
+          {"x": "لَو أَكَلْت، ما كُنْت جوعان هَسّا.", "tr": "law akalt, mā kunt jūʕān hassa.", "en": "If I had eaten, I wouldn't be hungry now."},
+          {"x": "لَو سْمِعْتي الْحَلْقة، كُنْتي فاهْمة الْقُصّة.", "tr": "law smiʕti il-ḥalʔa, kunti fāhme il-ʔuṣṣa.", "en": "If you had heard the episode, you would understand the story. (to a woman)"},
+          {"x": "لَو رِكِبْنا تَكْسي، كُنّا هَسّا بِالْبيت.", "tr": "law rikibna taksi, kunna hassa bil-bēt.", "en": "If we had taken a taxi, we would be home now."}
+        ]},
+        {"t": "h", "text": "If it weren't for"},
+        {"t": "p", "html": "<b>لَو ما</b> is if not. Before a person or a noun it means if it weren't for, but for: <b>لَو ما سِتّي، كانَت الصُّوَر الْقَديمة بِالزّْبالة</b>. Before a verb it takes the past: <b>لَو ما رَنّ التَّلَفون، كان نِمْت</b>. <b>لولا</b> means the same. With a pronoun: <b>لَو ما إِنْتي</b>, <b>لَو ما هُوِّ</b>."},
+        {"t": "ex", "items": [
+          {"x": "لَو ما إِنْتي، ما كُنْت هون.", "tr": "law mā inti, mā kunt hōn.", "en": "If it weren't for you, I wouldn't be here. (to a woman)"},
+          {"x": "لَو ما إِمّي، ما كان تْعَلَّمْت أَطْبُخ.", "tr": "law mā immi, mā kān tʕallamt aṭbukh.", "en": "If it weren't for my mother, I wouldn't have learnt to cook."},
+          {"x": "لَو ما رَنّ التَّلَفون، كان نِمْت.", "tr": "law mā rann it-talafōn, kān nimt.", "en": "If the phone hadn't rung, I would have slept."},
+          {"x": "لَو ما الشَّرايِط، ما كان في بَرْنامِج.", "tr": "law mā ish-sharāyiṭ, mā kān fī barnāmij.", "en": "If it weren't for the tapes, there wouldn't be a programme."}
+        ]},
+        {"t": "h", "text": "Should have, could have"},
+        {"t": "p", "html": "<b>لازِم</b> and <b>مُمْكِن</b> take the present with no b-. Put <b>كان</b> in front and they go into the past: <b>كان لازِم أَسْأَلُه</b>, I should have asked him; <b>كان مُمْكِن نْسَجِّل</b>, we could have recorded. <b>ما كان لازِم</b> is shouldn't have. They stay the same for every person; the verb after them changes."},
+        {"t": "table", "head": ["Arabic", "English"], "targetCols": [0], "rows": [
+          ["كان لازِم أَسْأَلُه وين ساكِن.", "I should have asked him where he lives."],
+          ["كان لازِم تْقولي.", "You should have said. (to a woman)"],
+          ["ما كان لازِم أَقول هيك.", "I shouldn't have said that."],
+          ["كان مُمْكِن نْسَجِّل مَرّة تانْية.", "We could have recorded again."],
+          ["كان مُمْكِن يِخْسَروا كُلّ إِشي.", "They could have lost everything."]
+        ]},
+        {"t": "h", "text": "If I were you"},
+        {"t": "p", "html": "<b>لَو أَنا مَكانَك</b> (law ana makānak), if I were you, to a man; <b>مَكانِك</b> to a woman, <b>مَكانْكُم</b> to two or more. What you would do comes in the present with b-, with or without <b>كان</b> in front: <b>لَو أَنا مَكانِك، بَرْفُض</b>, if I were you, I'd say no."},
+        {"t": "ex", "items": [
+          {"x": "لَو أَنا مَكانَك، بَحْكي مَعُه.", "tr": "law ana makānak, baḥki maʕo.", "en": "If I were you, I'd talk to him. (to a man)"},
+          {"x": "لَو أَنا مَكانِك، ما بَضَيِّع الْفُرْصة.", "tr": "law ana makānik, mā baḍayyiʕ il-furṣa.", "en": "If I were you, I wouldn't miss the chance. (to a woman)"},
+          {"x": "لَو أَنا مَكانْكُم، بَصَحِّح الْغَلَط هَسّا.", "tr": "law ana makānkum, baṣaḥḥiḥ il-ghalaṭ hassa.", "en": "If I were you, I'd put the mistake right now. (to two or more)"}
+        ]},
+        {"t": "h", "text": "Regret"},
+        {"t": "p", "html": "<b>نِدِم</b> (nidim), to regret, takes <b>عَلى</b> and a thing, or <b>إِنّي</b>, <b>إِنُّه</b> and a sentence: <b>نْدِمْت عَلى كُلّ كِلْمة</b>, I regretted every word; <b>نْدِمْت إِنّي ما سَأَلْتُه</b>, I regretted not asking him. <b>نَدْمان</b> / <b>نَدْمانة</b> (nadmān / nadmāne): regretting now; <b>نَدَم</b> (nadam): regret. <b>عَتَب</b> (ʕatab) is milder: <b>عَتَبي عَليك</b>, I'm a little hurt with you."},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["نْدِمْت", "ndimt", "I regretted, you regretted (to a man)"],
+          ["نْدِمْتي", "ndimti", "you regretted (to a woman)"],
+          ["نِدِم", "nidim", "he regretted"],
+          ["نِدْمَت", "nidmat", "she regretted"],
+          ["نْدِمْنا", "ndimna", "we regretted"],
+          ["نْدِمْتوا", "ndimtu", "you regretted (to two or more)"],
+          ["نِدْموا", "nidmu", "they regretted"],
+          ["بَنْدَم", "bandam", "I regret"],
+          ["بِتِنْدَم", "bitindam", "you regret (to a man); she regrets"],
+          ["بِتِنْدَمي", "bitindami", "you regret (to a woman)"],
+          ["بِنْدَم", "bindam", "he regrets"],
+          ["بِنِنْدَم", "binindam", "we regret"],
+          ["بِتِنْدَموا", "bitindamu", "you regret (to two or more)"],
+          ["بِنْدَموا", "bindamu", "they regret"]
+        ]},
+        {"t": "note", "html": "<b>كان لازِم بَسْأَلُه</b> is wrong for I should have asked him: <b>كان لازِم أَسْأَلُه</b>, with no b-.<br><b>لَو عْرِفْت، رَح آجي</b> is wrong for if I had known, I would have come: <b>رَح</b> is for what will happen. Say <b>لَو عْرِفْت، كان جيت</b>."}
+      ],
+      "rules": [
+        "لَو + the past, كان + the past: لَو عْرِفْت، كان جيت (كُنْت جيت is heard too)",
+        "A past if and a result now: كُنْت + an adjective or a place: لَو نِمْت، ما كُنْت تَعْبانة هَسّا",
+        "لَو ما + a person or a noun: if it weren't for; لَو ما + the past: if it hadn't",
+        "كان لازِم and كان مُمْكِن + the present with no b-: كان لازِم أَسْأَلُه",
+        "لَو أَنا مَكانَك (مَكانِك، مَكانْكُم) + the present with b-: if I were you"
+      ],
+      "sets": [
+        {"kind": "choose", "title": "What do you say?", "items": [
+          {"q": "If I had known, I would have come.", "options": ["لَو بَعْرِف، كان جيت.", "لَو عْرِفْت، كان جيت.", "لَو عْرِفْت، رَح آجي."], "optionsTr": ["law baʕrif, kān jīt.", "law ʕrift, kān jīt.", "law ʕrift, raḥ āji."], "answer": 1, "why": "The if in the past: law ʕrift; the result: kān jīt."},
+          {"q": "What does she regret?", "x": "نْدِمْت إِنّي ما سَجَّلْت صوت سِتّي.", "tr": "ndimt inni mā sajjalt ṣōt sitti.", "options": ["that she didn't record her grandmother's voice", "that she put her grandmother's songs on the radio", "that her grandmother never rang her on Fridays"], "answer": 0, "why": "ndimt inni mā sajjalt = I regret that I didn't record."},
+          {"q": "I should have asked him.", "options": ["كان لازِم بَسْأَلُه.", "لازِم أَسْأَلُه.", "كان لازِم أَسْأَلُه."], "optionsTr": ["kān lāzim basʔalo.", "lāzim asʔalo.", "kān lāzim asʔalo."], "answer": 2, "why": "Should have: kān lāzim, then the present with no b-."},
+          {"q": "What does he mean?", "x": "لَو ما إِمّي، ما كُنْت هون.", "tr": "law mā immi, mā kunt hōn.", "options": ["My mother isn't here with me now.", "Thanks to my mother, I am here.", "I came here alone, without my mother."], "answer": 1, "why": "law mā immi = if it weren't for my mother."},
+          {"q": "We could have recorded again.", "options": ["كان مُمْكِن نْسَجِّل مَرّة تانْية.", "مُمْكِن سَجَّلْنا مَرّة تانْية.", "كان مُمْكِن بِنْسَجِّل مَرّة تانْية."], "optionsTr": ["kān mumkin nsajjil marra tānye.", "mumkin sajjalna marra tānye.", "kān mumkin binsajjil marra tānye."], "answer": 0, "why": "Could have: kān mumkin, then the present with no b-."},
+          {"q": "Why is she tired?", "x": "لَو نِمْت بَكّير مْبارِح، ما كُنْت تَعْبانة هَسّا.", "tr": "law nimt bakkīr mbāriḥ, mā kunt taʕbāne hassa.", "options": ["She is ill.", "She had too much coffee.", "She went to bed late."], "answer": 2, "why": "law nimt bakkīr = if I had slept early: she didn't."},
+          {"q": "If I were you, I'd say no. (to a woman)", "options": ["لَو أَنا مَكانَك، بَرْفُض.", "لَو أَنا مَكانِك، بَرْفُض.", "لَو إِنْتي مَكاني، بَرْفُض."], "optionsTr": ["law ana makānak, barfuḍ.", "law ana makānik, barfuḍ.", "law inti makāni, barfuḍ."], "answer": 1, "why": "To a woman: makānik."},
+          {"q": "What happened to the chance?", "x": "كان عِنْدُه فُرْصِة شُغْل بِالْعَقَبة، بَسّ ضَيَّعْها.", "tr": "kān ʕindo furṣit shughl bil-ʕAʔabe, bass ḍayyaʕha.", "options": ["He took it.", "He gave it to his brother.", "He missed it."], "answer": 2, "why": "ḍayyaʕha = he missed it, he let it go."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "___ عْرِفْت، كان جيت.", "qTr": "___ ʕrift, kān jīt.", "x": "لَو", "tr": "law", "en": "If I had known, I would have come.", "why": "Not so, in the past: law."},
+          {"q": "كان ___ أَسْأَلُه وين ساكِن.", "qTr": "kān ___ asʔalo wēn sākin.", "x": "لازِم", "tr": "lāzim", "en": "I should have asked him where he lives.", "why": "Should have: kān lāzim."},
+          {"q": "كان ___ نْسَجِّل مَرّة تانْية، بَسّ ما كان في وَقْت.", "qTr": "kān ___ nsajjil marra tānye, bass mā kān fī waʔt.", "x": "مُمْكِن", "tr": "mumkin", "en": "We could have recorded again, but there wasn't time.", "why": "Could have: kān mumkin."},
+          {"q": "لَو ___ سِتّي، كانَت الصُّوَر الْقَديمة بِالزّْبالة.", "qTr": "law ___ sitti, kānat iṣ-ṣuwar il-ʔadīme biz-zbāle.", "x": "ما", "tr": "mā", "en": "If it weren't for my grandmother, the old photos would be in the bin.", "why": "If it weren't for: law mā."},
+          {"q": "ما كان ___ أَقول هيك.", "qTr": "mā kān ___ aʔūl hēk.", "x": "لازِم", "tr": "lāzim", "en": "I shouldn't have said that.", "why": "Shouldn't have: mā kān lāzim."},
+          {"q": "لَو أَنا ___، بَحْكي مَعُه.", "qTr": "law ana ___, baḥki maʕo.", "x": "مَكانَك", "tr": "makānak", "alts": ["مَكانِك", "مَكانْكُم"], "altsTr": ["makānik", "makānkum"], "en": "If I were you, I'd talk to him.", "why": "If I were you: law ana makānak (makānik to a woman)."},
+          {"q": "لَو ___، ما كُنْت جوعان هَسّا.", "qTr": "law ___, mā kunt jūʕān hassa.", "x": "أَكَلْت", "tr": "akalt", "en": "If I had eaten, I wouldn't be hungry now.", "why": "The if in the past: akalt."},
+          {"q": "لَو لْعِبْنا مْنيح، ما كان ___.", "qTr": "law lʕibna mnīḥ, mā kān ___.", "x": "خْسِرْنا", "tr": "khsirna", "en": "If we had played well, we wouldn't have lost.", "why": "We lost: khsirna."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "If I had known, I would have told you. (to a man)", "x": "لَو عْرِفْت، كان قُلْتِلَّك.", "tr": "law ʕrift, kān ʔultillak.", "alts": ["لَو عْرِفْت، كُنْت قُلْتِلَّك.", "لَو عْرِفْت، كان حَكيتْلَك."], "altsTr": ["law ʕrift, kunt ʔultillak.", "law ʕrift, kān ḥakētlak."], "why": "law + the past, kān + the past."},
+          {"en": "I should have asked him.", "x": "كان لازِم أَسْأَلُه.", "tr": "kān lāzim asʔalo.", "why": "kān lāzim + the present with no b-."},
+          {"en": "You should have said, Emma!", "x": "كان لازِم تْقولي، يا إيمّا!", "tr": "kān lāzim tʔūli, yā Ēmma!", "why": "To a woman: tʔūli."},
+          {"en": "We could have recorded again.", "x": "كان مُمْكِن نْسَجِّل مَرّة تانْية.", "tr": "kān mumkin nsajjil marra tānye.", "alts": ["كان مُمْكِن نْسَجِّل كَمان مَرّة."], "altsTr": ["kān mumkin nsajjil kamān marra."], "why": "kān mumkin + nsajjil."},
+          {"en": "I shouldn't have said that.", "x": "ما كان لازِم أَقول هيك.", "tr": "mā kān lāzim aʔūl hēk.", "alts": ["ما كان لازِم أَحْكي هيك."], "altsTr": ["mā kān lāzim aḥki hēk."], "why": "Shouldn't have: mā kān lāzim."},
+          {"en": "If it weren't for my mother, I wouldn't be here.", "x": "لَو ما إِمّي، ما كُنْت هون.", "tr": "law mā immi, mā kunt hōn.", "why": "law mā + a person; kunt for now."},
+          {"en": "If I were you, I'd say no. (to a man)", "x": "لَو أَنا مَكانَك، بَرْفُض.", "tr": "law ana makānak, barfuḍ.", "alts": ["لَو أَنا مَكانَك، كان بَرْفُض.", "لَو كُنْت مَكانَك، بَرْفُض."], "altsTr": ["law ana makānak, kān barfuḍ.", "law kunt makānak, barfuḍ."], "why": "law ana makānak + barfuḍ."},
+          {"en": "If I had slept early, I wouldn't be tired now. (a woman speaking)", "x": "لَو نِمْت بَكّير، ما كُنْت تَعْبانة هَسّا.", "tr": "law nimt bakkīr, mā kunt taʕbāne hassa.", "alts": ["لَو نِمْت بَدْري، ما كُنْت تَعْبانة هَسّا."], "altsTr": ["law nimt badri, mā kunt taʕbāne hassa."], "why": "A result now: mā kunt taʕbāne."}
+        ]},
+        {"kind": "fix", "title": "Back again: لَو and إِذا, and the verb after لازِم", "help": "Each line has one mistake. Write it right.", "items": [
+          {"bad": "إِذا جيت مْبارِح، كان شُفْت جود.", "badTr": "iza jīt mbāriḥ, kān shuft Jūd.", "x": "لَو جيت مْبارِح، كان شُفْت جود.", "tr": "law jīt mbāriḥ, kān shuft Jūd.", "en": "If you had come yesterday, you would have seen Jūd.", "why": "It didn't happen: law, not iza."},
+          {"bad": "إِذا عْرِفْت إِنُّه مَريض، كان زُرْتُه.", "badTr": "iza ʕrift inno marīḍ, kān zurto.", "x": "لَو عْرِفْت إِنُّه مَريض، كان زُرْتُه.", "tr": "law ʕrift inno marīḍ, kān zurto.", "en": "If I had known he was ill, I would have visited him.", "why": "It didn't happen: law, not iza."},
+          {"bad": "كان لازِم بَسْأَلُه.", "badTr": "kān lāzim basʔalo.", "x": "كان لازِم أَسْأَلُه.", "tr": "kān lāzim asʔalo.", "en": "I should have asked him.", "why": "After lāzim, no b-."},
+          {"bad": "كان مُمْكِن بِنِرْكَب الْباص.", "badTr": "kān mumkin binirkab il-bāṣ.", "x": "كان مُمْكِن نِرْكَب الْباص.", "tr": "kān mumkin nirkab il-bāṣ.", "en": "We could have taken the bus.", "why": "After mumkin, no b-."},
+          {"bad": "لازِم بِتْروحي عَالْعِيادة.", "badTr": "lāzim bitrūḥi ʕal-ʕiyāde.", "x": "لازِم تْروحي عَالْعِيادة.", "tr": "lāzim trūḥi ʕal-ʕiyāde.", "en": "You have to go to the clinic. (to a woman)", "why": "After lāzim, no b-."},
+          {"bad": "مُمْكِن بَسْأَلَك سُؤال؟", "badTr": "mumkin basʔalak suʔāl?", "x": "مُمْكِن أَسْأَلَك سُؤال؟", "tr": "mumkin asʔalak suʔāl?", "en": "Can I ask you a question? (to a man)", "why": "After mumkin, no b-."},
+          {"bad": "مِش قُلْت هيك.", "badTr": "mish ʔult hēk.", "x": "ما قُلْت هيك.", "tr": "mā ʔult hēk.", "en": "I didn't say that.", "why": "Before a past verb: mā, not mish."}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {"prompt": "Write three sentences about something you regret: what happened, what you should have done, and what would have been different.", "checks": [
+            {"label": "if: law", "type": "contains", "any": ["لَو"]},
+            {"label": "should have or would have: kān", "type": "contains", "any": ["كان", "كُنْت"]},
+            {"label": "three sentences", "type": "minSentences", "n": 3}
+          ], "model": "قَبْل خَمْس سْنين كان عِنْدي فُرْصة أَشْتْغِل بِعَمّان، بَسّ رَفَضْت. كان لازِم أَقول آه. لَو قُلْت آه، كان تْعَلَّمْت عَرَبي مِن زَمان.", "modelTr": "ʔabl khams snīn kān ʕindi furṣa ashtghil bi-ʕammān, bass rafaḍt. kān lāzim aʔūl ā. law ʔult ā, kān tʕallamt ʕarabi min zamān."}
+        ]}
+      ]
+    },
+    {
+      "id": "b1-01-l2",
+      "title": "If only: yā rēt; wishes and what crosses your mind",
+      "canDo": "Wish things were different, wish someone well, and say what you fancy and what crossed your mind.",
+      "intro": "yā rēt for if only and I hope, with the past, the present and kān, and with endings; tmanna for wishing someone well; khsāra and yā ḥarām; and ʕala bāli for what you fancy and what crossed your mind.",
+      "words": [
+        {"x": "بال", "tr": "bāl", "en": "mind", "msa": "بَال"},
+        {"x": "تْمَنّى، بِتْمَنّى", "tr": "tmanna, bitmanna", "en": "to wish, to hope (la: for someone)", "msa": "تَمَنَّى"},
+        {"x": "أُمْنِيّة", "tr": "umniyye", "en": "a wish", "msa": "أُمْنِيَّة"},
+        {"x": "خْسارة", "tr": "khsāra", "en": "a pity; a loss", "msa": "خَسَارَة"},
+        {"x": "كِبِر، بِكْبَر", "tr": "kibir, bikbar", "en": "to grow up, to get older; to get bigger", "msa": "كَبِرَ"},
+        {"x": "ذِكْرَيات", "tr": "zikrayāt", "en": "memories (of the past)", "msa": "ذِكْرَيَات"},
+        {"x": "ذِكْرى", "tr": "zikra", "en": "a memory; a keepsake", "msa": "ذِكْرَى"},
+        {"x": "صِغَر", "tr": "ṣighar", "en": "childhood, being young (min ṣighari: since I was small)", "msa": "صِغَر"},
+        {"x": "شيخ / شْيوخ", "tr": "shēkh / shyūkh", "en": "old man; sheikh / old men", "msa": "شَيْخ"},
+        {"x": "نَصيب", "tr": "naṣīb", "en": "fate, one's lot; share", "msa": "نَصِيب"},
+        {"x": "حَنين", "tr": "ḥanīn", "en": "longing, nostalgia", "msa": "حَنِين"},
+        {"x": "تْخَيَّل، بِتْخَيَّل", "tr": "tkhayyal, bitkhayyal", "en": "to imagine", "msa": "تَخَيَّلَ"},
+        {"x": "خَيال", "tr": "khayāl", "en": "imagination", "msa": "خَيَال"},
+        {"x": "حَسْرة", "tr": "ḥasra", "en": "sorrow, regret (yā ḥasra: alas)", "msa": "حَسْرَة"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "If only it had"},
+        {"t": "p", "html": "With the past, <b>يا ريت</b> (also written <b>ياريت</b>) wishes for what did not happen: <b>يا ريت سَجَّلْت صوتُه</b>, if only I had recorded his voice. With <b>ما</b> and the past it wishes away what did happen: <b>يا ريت ما قُلْت هيك</b>, I wish I hadn't said that."},
+        {"t": "table", "head": ["Arabic", "English"], "targetCols": [0], "rows": [
+          ["يا ريت سَجَّلْت صوت سِتّي.", "If only I had recorded my grandmother's voice."],
+          ["يا ريت سْمِعْت الْحَلْقة.", "I wish I had heard the episode."],
+          ["يا ريت ما رَفَضْت الشُّغْل.", "I wish I hadn't turned the job down."],
+          ["يا ريت ما ضَيَّعْنا الْفُرْصة.", "If only we hadn't missed the chance."]
+        ]},
+        {"t": "h", "text": "I hope; if only it were"},
+        {"t": "p", "html": "With the present and no b-, <b>يا ريت</b> wishes for now or later: <b>يا ريت تيجي</b>, I hope you come; <b>يا ريت تِضْحَك مَرّة</b>, if only she would laugh for once. With <b>كان</b>, it says how you wish things were, now or then: <b>يا ريت كان هون</b>, if only he were here. <b>كان</b> changes with the person: <b>يا ريت كُنْتي مَعْنا</b>."},
+        {"t": "ex", "items": [
+          {"x": "يا ريت تيجي مَعْنا يوم الْخَميس.", "tr": "yā rēt tīji maʕna yōm il-khamīs.", "en": "I hope you come with us on Thursday. (to a man)"},
+          {"x": "يا ريت أَبوي يِسْمَع الْبَرْنامِج.", "tr": "yā rēt abūy yismaʕ il-barnāmij.", "en": "I hope my father hears the programme."},
+          {"x": "يا ريت كان الْبَحَر قَريب.", "tr": "yā rēt kān il-baḥar ʔarīb.", "en": "If only the sea were near."},
+          {"x": "يا ريت كُنْتي مَعْنا مْبارِح.", "tr": "yā rēt kunti maʕna mbāriḥ.", "en": "I wish you had been with us yesterday. (to a woman)"}
+        ]},
+        {"t": "h", "text": "With endings"},
+        {"t": "p", "html": "<b>يا ريت</b> can take an ending for the person who wishes or is wished for: <b>يا ريتْني</b> (yā rētni), if only I. Use them with a past verb or a place: <b>يا ريتَك جيت</b>, I wish you had come; <b>يا ريتْني مَعْكُم</b>, I wish I were with you. Plain <b>يا ريت</b> is always right; the endings are how many people in Amman say it."},
+        {"t": "table", "head": ["Arabic", "English"], "targetCols": [0], "rows": [
+          ["يا ريتْني", "if only I"],
+          ["يا ريتَك", "if only you (a man)"],
+          ["يا ريتِك", "if only you (a woman)"],
+          ["يا ريتُه", "if only he"],
+          ["يا ريتْها", "if only she"],
+          ["يا ريتْكُم", "if only you (two or more)"]
+        ]},
+        {"t": "h", "text": "Wishing someone well"},
+        {"t": "p", "html": "<b>تْمَنّى</b> (tmanna), to wish, to hope, takes the present with no b-: <b>بَتْمَنّى تِرْجَعي بِالسَّلامة</b>, I hope you come back safely. For the person you wish something for, <b>لَ</b>: <b>بَتْمَنّالَك كُلّ الْخير</b>, I wish you all the best (to a man), <b>بَتْمَنّالِك</b> to a woman, <b>بَتْمَنّالْكُم</b> to two or more. A wish is <b>أُمْنِيّة</b> (umniyye)."},
+        {"t": "h", "text": "A pity, poor thing, alas"},
+        {"t": "list", "items": [
+          "<b>خْسارة</b> (khsāra): what a pity; a loss: <b>خْسارة إِنَّك ما جيت</b>, what a pity you didn't come",
+          "<b>يا حَرام</b> (yā ḥarām): poor thing, for a person or an animal",
+          "<b>يا حَسْرة</b> (yā ḥasra): alas, for good things that are gone: <b>يا حَسْرة عَلى هَديك الْأَيّام</b>",
+          "<b>ذِكْرَيات</b> (zikrayāt): memories; <b>ذِكْرى</b> (zikra): one memory, or a keepsake; <b>حَنين</b> (ḥanīn): the longing for them",
+          "<b>نَصيب</b> (naṣīb): what life gives you: <b>هادا نَصيبي</b>, that's my lot",
+          "<b>كِبِر</b> (kibir): to grow up: <b>لَمّا كْبِرْت، فْهِمْت أَبوي</b>; <b>مِن صِغَري</b> (min ṣighari): since I was small"
+        ]},
+        {"t": "h", "text": "On my mind"},
+        {"t": "p", "html": "<b>بال</b> (bāl) is the mind. <b>عَلى بالي</b> is I feel like, I'd love: <b>عَلى بالي قَهْوة</b>, I feel like a coffee; <b>عَلى بالِك تيجي؟</b>, do you fancy coming? (to a woman). <b>كان عَلى بالي</b> is I'd been meaning to. <b>خَطَر عَبالي</b> (khaṭar ʕa-bāli) is it crossed my mind, and <b>ما خَطَر عَبالي</b>, it never occurred to me. <b>تْخَيَّل</b> (tkhayyal) is to imagine: <b>تْخَيَّلي!</b>, imagine! (to a woman)."},
+        {"t": "ex", "items": [
+          {"x": "عَلى بالي أَسْمَع أُغْنِيّة قَديمة.", "tr": "ʕala bāli asmaʕ ughniyye ʔadīme.", "en": "I feel like listening to an old song."},
+          {"x": "كان عَلى بالي أَزورِك مِن زَمان.", "tr": "kān ʕala bāli azūrik min zamān.", "en": "I'd been meaning to visit you for ages. (to a woman)"},
+          {"x": "خَطَر عَبالي أَرِنّ عَليك.", "tr": "khaṭar ʕa-bāli arinn ʕalēk.", "en": "It crossed my mind to ring you. (to a man)"},
+          {"x": "ما خَطَر عَبالي إِنُّه صوتُه عَالشَّريط.", "tr": "mā khaṭar ʕa-bāli inno ṣōto ʕash-sharīṭ.", "en": "It never occurred to me that his voice was on the tape."}
+        ]},
+        {"t": "note", "html": "<b>يا ريت بِتيجي</b> is wrong for I hope you come: after <b>يا ريت</b>, no b-: <b>يا ريت تيجي</b>.<br><b>عَلى بالي</b> is not I remember: it is I feel like.<br><b>يا حَرام</b> is for a person; for a thing, a lost chance or a broken cup, say <b>خْسارة</b>."}
+      ],
+      "rules": [
+        "يا ريت + the past: if only it had; يا ريت ما + the past: I wish it hadn't",
+        "يا ريت + the present with no b-: I hope; يا ريت كان: if only it were",
+        "يا ريتْني، يا ريتَك، يا ريتِك ...: the same, with the person in the ending",
+        "تْمَنّى + the present with no b-; بَتْمَنّالَك: I wish you",
+        "عَلى بالي: I feel like; خَطَر عَبالي: it crossed my mind"
+      ],
+      "sets": [
+        {"kind": "choose", "title": "What do you say?", "items": [
+          {"q": "If only I had recorded his voice.", "options": ["يا ريت بَسَجِّل صوتُه.", "يا ريت سَجَّلْت صوتُه.", "يا ريت ما سَجَّلْت صوتُه."], "optionsTr": ["yā rēt basajjil ṣōto.", "yā rēt sajjalt ṣōto.", "yā rēt mā sajjalt ṣōto."], "answer": 1, "why": "For what did not happen: yā rēt + the past."},
+          {"q": "What does she wish?", "x": "يا ريت ما قُلْتِلُّه هيك.", "tr": "yā rēt mā ʔultillo hēk.", "options": ["that she hadn't said that to him", "that she had said it to him earlier", "that he hadn't said it to her at all"], "answer": 0, "why": "yā rēt mā ʔultillo = I wish I hadn't told him."},
+          {"q": "I hope you come on Thursday. (to a man)", "options": ["يا ريت بِتيجي يوم الْخَميس.", "يا ريت جيت يوم الْخَميس.", "يا ريت تيجي يوم الْخَميس."], "optionsTr": ["yā rēt bitīji yōm il-khamīs.", "yā rēt jīt yōm il-khamīs.", "yā rēt tīji yōm il-khamīs."], "answer": 2, "why": "For later: yā rēt + the present with no b-."},
+          {"q": "What does he feel like?", "x": "عَلى بالي كاسِة شاي.", "tr": "ʕala bāli kāsit shāy.", "options": ["going home early", "a glass of tea", "an old song on the radio"], "answer": 1, "why": "ʕala bāli = I feel like."},
+          {"q": "What a pity you didn't come! (to a woman)", "options": ["خْسارة إِنِّك ما جيتي!", "يا حَرام إِنِّك ما جيتي!", "يا ريت ما جيتي!"], "optionsTr": ["khsāra innik mā jīti!", "yā ḥarām innik mā jīti!", "yā rēt mā jīti!"], "answer": 0, "why": "What a pity: khsāra."},
+          {"q": "What does she mean?", "x": "ما خَطَر عَبالي إِنُّه صوت أَبوي عَالشَّريط.", "tr": "mā khaṭar ʕa-bāli inno ṣōt abūy ʕash-sharīṭ.", "options": ["She knew her father's voice was on the tape.", "She wanted her father to hear the tape too.", "She never thought her father was on the tape."], "answer": 2, "why": "mā khaṭar ʕa-bāli = it never occurred to me."},
+          {"q": "I wish you all the best. (to a man)", "options": ["بَتْمَنّالَك كُلّ الْخير.", "بَتْمَنّالِك كُلّ الْخير.", "يا ريت كُلّ الْخير."], "optionsTr": ["batmannālak kull il-khēr.", "batmannālik kull il-khēr.", "yā rēt kull il-khēr."], "answer": 0, "why": "To a man: batmannālak."},
+          {"q": "What does she say?", "x": "كان عَلى بالي أَزورِك مِن زَمان.", "tr": "kān ʕala bāli azūrik min zamān.", "options": ["She visited once, a long time ago.", "She had been meaning to visit for ages.", "She doesn't want to visit any more, ever."], "answer": 1, "why": "kān ʕala bāli = I'd been meaning to."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "يا ريت ___ صوت سِتّي.", "qTr": "yā rēt ___ ṣōt sitti.", "x": "سَجَّلْت", "tr": "sajjalt", "en": "If only I had recorded my grandmother's voice.", "why": "For what did not happen: the past."},
+          {"q": "يا ريت ___ قُلْت هيك.", "qTr": "yā rēt ___ ʔult hēk.", "x": "ما", "tr": "mā", "en": "I wish I hadn't said that.", "why": "I wish I hadn't: yā rēt mā."},
+          {"q": "يا ريت ___ مَعْنا يوم الْخَميس.", "qTr": "yā rēt ___ maʕna yōm il-khamīs.", "x": "تيجي", "tr": "tīji", "en": "I hope you come with us on Thursday. (to a man)", "why": "After yā rēt, the present with no b-."},
+          {"q": "___ عَلى بالي أَزورْكُم مِن زَمان.", "qTr": "___ ʕala bāli azūrkum min zamān.", "x": "كان", "tr": "kān", "en": "I'd been meaning to visit you for ages.", "why": "I'd been meaning to: kān ʕala bāli."},
+          {"q": "___ عَبالي إِنُّه هادا صوتُه.", "qTr": "___ ʕa-bāli inno hāda ṣōto.", "x": "خَطَر", "tr": "khaṭar", "en": "It crossed my mind that this was his voice.", "why": "It crossed my mind: khaṭar ʕa-bāli."},
+          {"q": "___ تِرْجَعي بِالسَّلامة.", "qTr": "___ tirjaʕi bis-salāme.", "x": "بَتْمَنّى", "tr": "batmanna", "alts": ["يا ريت"], "altsTr": ["yā rēt"], "en": "I hope you come back safely. (to a woman)", "why": "I hope: batmanna, with the present."},
+          {"q": "___ إِنَّك ما جيت!", "qTr": "___ innak mā jīt!", "x": "خْسارة", "tr": "khsāra", "en": "What a pity you didn't come!", "why": "What a pity: khsāra."},
+          {"q": "لَمّا ___، فْهِمْت أَبوي.", "qTr": "lamma ___, fhimt abūy.", "x": "كْبِرْت", "tr": "kbirt", "en": "When I grew up, I understood my father.", "why": "I grew up: kbirt."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "If only I had recorded his voice.", "x": "يا ريت سَجَّلْت صوتُه.", "tr": "yā rēt sajjalt ṣōto.", "alts": ["يا ريتْني سَجَّلْت صوتُه."], "altsTr": ["yā rētni sajjalt ṣōto."], "why": "yā rēt + the past."},
+          {"en": "I wish I hadn't said that.", "x": "يا ريت ما قُلْت هيك.", "tr": "yā rēt mā ʔult hēk.", "alts": ["يا ريتْني ما قُلْت هيك.", "يا ريت ما حَكيت هيك."], "altsTr": ["yā rētni mā ʔult hēk.", "yā rēt mā ḥakēt hēk."], "why": "yā rēt mā + the past."},
+          {"en": "I hope you come, Emma.", "x": "يا ريت تيجي، يا إيمّا.", "tr": "yā rēt tīji, yā Ēmma.", "alts": ["بَتْمَنّى تيجي، يا إيمّا."], "altsTr": ["batmanna tīji, yā Ēmma."], "why": "yā rēt + tīji, no b-."},
+          {"en": "If only he were here.", "x": "يا ريت كان هون.", "tr": "yā rēt kān hōn.", "alts": ["يا ريتُه هون."], "altsTr": ["yā rēto hōn."], "why": "How things should be now: yā rēt kān."},
+          {"en": "I feel like a coffee.", "x": "عَلى بالي قَهْوة.", "tr": "ʕala bāli ʔahwe.", "alts": ["عَلى بالي فِنْجان قَهْوة."], "altsTr": ["ʕala bāli finjān ʔahwe."], "why": "I feel like: ʕala bāli."},
+          {"en": "It never occurred to me.", "x": "ما خَطَر عَبالي.", "tr": "mā khaṭar ʕa-bāli.", "why": "mā khaṭar ʕa-bāli."},
+          {"en": "I wish you all the best. (to a woman)", "x": "بَتْمَنّالِك كُلّ الْخير.", "tr": "batmannālik kull il-khēr.", "why": "To a woman: batmannālik."},
+          {"en": "What a pity you didn't come! (to a man)", "x": "خْسارة إِنَّك ما جيت!", "tr": "khsāra innak mā jīt!", "why": "What a pity: khsāra; you didn't come: mā jīt."}
+        ]},
+        {"kind": "match", "title": "Match", "items": [
+          {"x": "بال", "tr": "bāl", "en": "mind"},
+          {"x": "أُمْنِيّة", "tr": "umniyye", "en": "a wish"},
+          {"x": "ذِكْرى", "tr": "zikra", "en": "a memory"},
+          {"x": "نَصيب", "tr": "naṣīb", "en": "fate"},
+          {"x": "حَنين", "tr": "ḥanīn", "en": "longing"},
+          {"x": "خَيال", "tr": "khayāl", "en": "imagination"}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {"prompt": "Write three wishes: one about the past with yā rēt, one about now or later, and one for a friend.", "checks": [
+            {"label": "if only: yā rēt", "type": "contains", "any": ["ريت", "ريتْني"]},
+            {"label": "a wish for someone: batmanna, batmannālak, batmannālik", "type": "contains", "any": ["بَتْمَنّى", "بَتْمَنّالَك", "بَتْمَنّالِك", "بَتْمَنّالْكُم"]},
+            {"label": "three sentences", "type": "minSentences", "n": 3}
+          ], "model": "يا ريت سْمِعْت كَلام إِمّي لَمّا كُنْت زْغيرة. يا ريت أَقْدَر أَزور عَمّان كُلّ سَنة. وْلَصاحْبْتي: بَتْمَنّالِك كُلّ الْخير بِشُغْلِك الْجْديد.", "modelTr": "yā rēt smiʕt kalām immi lamma kunt zghīre. yā rēt aʔdar azūr ʕammān kull sane. w-la-ṣāḥbti: batmannālik kull il-khēr bi-shughlik il-jdīd."}
+        ]}
+      ]
+    },
+    {
+      "id": "b1-01-l3",
+      "title": "On air: a weekly programme",
+      "canDo": "Talk about a radio programme: when it is on, who is in it and what you like in it.",
+      "intro": "The words of the radio: a segment, live, weekly, the presenter and the listeners, calls, songs and singers, and how a programme does well.",
+      "words": [
+        {"x": "أُغْنِيّة / أَغاني", "tr": "ughniyye / aghāni", "en": "song / songs", "msa": "أُغْنِيَة"},
+        {"x": "فَقْرة", "tr": "faʔra", "en": "segment (of a programme)", "msa": "فَقْرَة"},
+        {"x": "مُذيع / مُذيعة", "tr": "muzīʕ / muzīʕa", "en": "presenter, on the radio or television (m / f)", "msa": "مُذِيع"},
+        {"x": "مُسْتَمِع / مُسْتَمْعين", "tr": "mustamiʕ / mustamʕīn", "en": "listener / listeners", "msa": "مُسْتَمِع"},
+        {"x": "أُسْبوعي / أُسْبوعِيّة", "tr": "usbūʕi / usbūʕiyye", "en": "weekly (m / f)", "msa": "أُسْبُوعِيّ"},
+        {"x": "اتِّصال / اتِّصالات", "tr": "ittiṣāl / ittiṣālāt", "en": "call / calls", "msa": "اِتِّصَال"},
+        {"x": "مَشْهور / مَشْهورة", "tr": "mashhūr / mashhūra", "en": "famous (m / f)", "msa": "مَشْهُور"},
+        {"x": "نِجِح، بِنْجَح", "tr": "nijiḥ, binjaḥ", "en": "to succeed, to do well; to pass (an exam)", "msa": "نَجَحَ"},
+        {"x": "نَجاح", "tr": "najāḥ", "en": "success", "msa": "نَجَاح"},
+        {"x": "سَمّاعة / سَمّاعات", "tr": "sammāʕa / sammāʕāt", "en": "earphone / headphones", "msa": "سَمَّاعَة"},
+        {"x": "مْباشَرة", "tr": "mbāshara", "en": "live; straight away", "msa": "مُبَاشَرَة"},
+        {"x": "اسْتودْيو", "tr": "istūdyo", "en": "studio", "msa": "اِسْتُودْيُو"},
+        {"x": "مايْك", "tr": "māyk", "en": "microphone, mic", "msa": "مِيكْرُوفُون"},
+        {"x": "غَنّى، بِغَنّي", "tr": "ghanna, bighanni", "en": "to sing", "msa": "غَنَّى"},
+        {"x": "مُغَنّي / مُغَنِّيّة", "tr": "mughanni / mughanniyye", "en": "singer (m / f)", "msa": "مُغَنِّي"},
+        {"x": "موسيقى", "tr": "mūsīqa", "en": "music", "msa": "مُوسِيقَى"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "A programme on the radio"},
+        {"t": "p", "html": "A programme is <b>بَرْنامِج</b> and an episode <b>حَلْقة</b>; one part of an episode is a <b>فَقْرة</b> (faʔra), a segment. A programme that goes out every week is <b>أُسْبوعي</b> (usbūʕi): <b>بَرْنامِج أُسْبوعي</b>, <b>حَلْقة أُسْبوعِيّة</b>. It goes out <b>عَالْهَوا</b>, on air, and live is <b>عَالْهَوا مْباشَرة</b> (ʕal-hawa mbāshara). <b>مْباشَرة</b> is also straight away: <b>رَنّ عَلَيّ مْباشَرة</b>, he rang me straight away."},
+        {"t": "list", "items": [
+          "<b>مُذيع</b> / <b>مُذيعة</b> (muzīʕ / muzīʕa): the presenter",
+          "<b>مُسْتَمِع</b> / <b>مُسْتَمْعين</b> (mustamiʕ / mustamʕīn): a listener / listeners; the i drops before ـين",
+          "<b>ضيف</b> / <b>ضيفة</b>: a guest, on a programme as at home",
+          "<b>اتِّصال</b> / <b>اتِّصالات</b> (ittiṣāl / ittiṣālāt): a call; from <b>اتَّصَل</b>, to call",
+          "<b>اسْتودْيو</b> (istūdyo): a studio; after the article, <b>بِالِاسْتودْيو</b>, in the studio",
+          "<b>مايْك</b> (māyk): a microphone; <b>سَمّاعة</b> / <b>سَمّاعات</b> (sammāʕa / sammāʕāt): an earphone / headphones"
+        ]},
+        {"t": "h", "text": "Songs and singers"},
+        {"t": "table", "head": ["Arabic", "English"], "targetCols": [0], "rows": [
+          ["أُغْنِيّة / أَغاني", "song / songs"],
+          ["غَنّى، بِغَنّي", "to sing"],
+          ["مُغَنّي / مُغَنِّيّة", "singer (a man / a woman)"],
+          ["موسيقى", "music"],
+          ["مَشْهور / مَشْهورة", "famous"],
+          ["نِجِح، بِنْجَح", "to succeed, to do well; to pass (an exam)"],
+          ["نَجاح", "success"]
+        ]},
+        {"t": "p", "html": "<b>نِجِح</b> (nijiḥ) is said of people and of things: <b>الْحَلْقة نِجْحَت</b>, the episode did well; <b>نِجْحَت بِالْجامْعة</b>, she passed at university. With <b>بَحِبّ</b> and <b>عَلى بالي</b> you say what you like and what you fancy: <b>بَحِبّ الْأَغاني الْقَديمة</b>; <b>عَلى بالي أَسْمَع موسيقى</b>."},
+        {"t": "ex", "items": [
+          {"x": "الْبَرْنامِج بِطْلَع عَالْهَوا كُلّ خَميس السّاعة سَبْعة.", "tr": "il-barnāmij biṭlaʕ ʕal-hawa kull khamīs is-sāʕa sabʕa.", "en": "The programme goes out every Thursday at seven."},
+          {"x": "الْحَلْقة الْأولى نِجْحَت، وِالْمُسْتَمْعين بِدّْهُم كَمان.", "tr": "il-ḥalʔa il-ʔūla nijḥat, w-il-mustamʕīn biddhum kamān.", "en": "The first episode did well, and the listeners want more."},
+          {"x": "طارِق لابِس السَّمّاعات بِالِاسْتودْيو.", "tr": "Ṭāriʔ lābis is-sammāʕāt bil-istūdyo.", "en": "Ṭāriq is wearing the headphones in the studio."},
+          {"x": "بِآخِر فَقْرة، الْمُذيعة بِتْحُطّ أُغْنِيّة قَديمة.", "tr": "bi-ʔākhir faʔra, il-muzīʕa bitḥuṭṭ ughniyye ʔadīme.", "en": "In the last segment, the presenter puts on an old song."},
+          {"x": "إِمّي كانَت تْغَنّي بِالْمَطْبَخ.", "tr": "immi kānat tghanni bil-maṭbakh.", "en": "My mother used to sing in the kitchen."},
+          {"x": "هاي الْمُغَنِّيّة مَشْهورة بِكُلّ الْعالَم الْعَرَبي.", "tr": "hāy il-mughanniyye mashhūra bi-kull il-ʕālam il-ʕarabi.", "en": "This singer is famous all over the Arab world."}
+        ]}
+      ],
+      "rules": [
+        "A programme بَرْنامِج, an episode حَلْقة, a segment فَقْرة",
+        "عَالْهَوا: on air; عَالْهَوا مْباشَرة: live; مْباشَرة alone: straight away",
+        "مُسْتَمِع، مُسْتَمْعين: the i drops before ـين"
+      ],
+      "sets": [
+        {"kind": "choose", "title": "What do you say?", "items": [
+          {"q": "The programme goes out live every Thursday.", "options": ["الْبَرْنامِج بِطْلَع عَالْهَوا مْباشَرة كُلّ خَميس.", "الْبَرْنامِج بِطْلَع عَالرّادْيو كُلّ يوم السّاعة سَبْعة.", "الرّادْيو بِطْلَع مْباشَرة كُلّ خَميس."], "optionsTr": ["il-barnāmij biṭlaʕ ʕal-hawa mbāshara kull khamīs.", "il-barnāmij biṭlaʕ ʕar-rādyo kull yōm is-sāʕa sabʕa.", "ir-rādyo biṭlaʕ mbāshara kull khamīs."], "answer": 0, "why": "Live: ʕal-hawa mbāshara; every Thursday: kull khamīs."},
+          {"q": "Who is talking?", "x": "مَسا الْخير لَكُلّ الْمُسْتَمْعين! أَنا مَنار، وْمَعي بِالِاسْتودْيو طارِق.", "tr": "masa il-khēr la-kull il-mustamʕīn! ana Manār, w-maʕi bil-istūdyo Ṭāriʔ.", "options": ["a listener at home", "the presenter", "a famous singer"], "answer": 1, "why": "She greets the listeners from the studio: the presenter."},
+          {"q": "a weekly segment", "options": ["فَقْرة أُسْبوعي", "حَلْقة أُسْبوعِيّة", "فَقْرة أُسْبوعِيّة"], "optionsTr": ["faʔra usbūʕi", "ḥalʔa usbūʕiyye", "faʔra usbūʕiyye"], "answer": 2, "why": "faʔra is feminine: usbūʕiyye."},
+          {"q": "Why is there a weekly programme now?", "x": "الْحَلْقة الْأولى نِجْحَت كْتير، وْكان في مية اتِّصال بِليلة وَحْدة.", "tr": "il-ḥalʔa il-ʔūla nijḥat ktīr, w-kān fī mīt ittiṣāl bi-lēle waḥde.", "options": ["The first episode did very well.", "The station had nothing on Thursdays.", "A singer asked for it."], "answer": 0, "why": "nijḥat ktīr = it did very well; a hundred calls in one night."},
+          {"q": "What is Ṭāriq wearing?", "x": "طارِق لابِس السَّمّاعات، وْقاعِد جَنْب الْمايْك.", "tr": "Ṭāriʔ lābis is-sammāʕāt, w-ʔāʕid janb il-māyk.", "options": ["a microphone", "headphones", "a white shirt"], "answer": 1, "why": "lābis is-sammāʕāt = wearing the headphones."},
+          {"q": "My mother used to sing in the kitchen.", "options": ["إِمّي غَنَّت بِالْمَطْبَخ مَرّة وَحْدة.", "إِمّي كانَت تْغَنّي بِالْمَطْبَخ.", "إِمّي بِتْغَنّي بِالْمَطْبَخ."], "optionsTr": ["immi ghannat bil-maṭbakh marra waḥde.", "immi kānat tghanni bil-maṭbakh.", "immi bitghanni bil-maṭbakh."], "answer": 1, "why": "Used to: kānat + the present."},
+          {"q": "What does the singer want?", "x": "الْمُغَنِّيّة بِدّْها تِنْجَح بَرّا الْأُرْدُن كَمان.", "tr": "il-mughanniyye biddha tinjaḥ barra il-ʔurdun kamān.", "options": ["to sing only in Jordan, at weddings", "to stop singing and go home", "to do well outside Jordan too"], "answer": 2, "why": "tinjaḥ barra il-ʔurdun = do well outside Jordan."},
+          {"q": "I feel like listening to an old song.", "options": ["عَلى بالي أَسْمَع أُغْنِيّة قَديمة.", "خَطَر عَبالي أُغْنِيّة قَديمة كْتير.", "نْسيت أُغْنِيّة قَديمة."], "optionsTr": ["ʕala bāli asmaʕ ughniyye ʔadīme.", "khaṭar ʕa-bāli ughniyye ʔadīme ktīr.", "nsīt ughniyye ʔadīme."], "answer": 0, "why": "I feel like: ʕala bāli + the present."}
+        ]},
+        {"kind": "gap", "title": "Put in the word", "help": "Put in the word the English needs.", "items": [
+          {"q": "الْبَرْنامِج بِطْلَع عَالْهَوا ___.", "qTr": "il-barnāmij biṭlaʕ ʕal-hawa ___.", "x": "مْباشَرة", "tr": "mbāshara", "en": "The programme goes out live.", "why": "Live: mbāshara."},
+          {"q": "خَطّ سَبْعة بَرْنامِج ___: كُلّ خَميس.", "qTr": "khaṭṭ sabʕa barnāmij ___: kull khamīs.", "x": "أُسْبوعي", "tr": "usbūʕi", "en": "Line 7 is a weekly programme: every Thursday.", "why": "barnāmij is masculine: usbūʕi."},
+          {"q": "بِآخِر ___، بِنِسْمَع أُغْنِيّة قَديمة.", "qTr": "bi-ʔākhir ___, binismaʕ ughniyye ʔadīme.", "x": "فَقْرة", "tr": "faʔra", "en": "In the last segment, we hear an old song.", "why": "A segment: faʔra."},
+          {"q": "كْتير مِن ___ رَنّوا عَالْمَحَطّة.", "qTr": "ktīr min ___ rannu ʕal-maḥaṭṭa.", "x": "الْمُسْتَمْعين", "tr": "il-mustamʕīn", "en": "A lot of the listeners rang the station.", "why": "The listeners: il-mustamʕīn."},
+          {"q": "طارِق لابِس ___ بِالِاسْتودْيو.", "qTr": "Ṭāriʔ lābis ___ bil-istūdyo.", "x": "السَّمّاعات", "tr": "is-sammāʕāt", "en": "Ṭāriq is wearing the headphones in the studio.", "why": "Headphones: sammāʕāt."},
+          {"q": "الْحَلْقة الْأولى ___ كْتير.", "qTr": "il-ḥalʔa il-ʔūla ___ ktīr.", "x": "نِجْحَت", "tr": "nijḥat", "en": "The first episode did very well.", "why": "It did well: nijḥat (ḥalʔa is feminine)."},
+          {"q": "هاي الْمُغَنِّيّة ___ بِكُلّ الْعالَم الْعَرَبي.", "qTr": "hāy il-mughanniyye ___ bi-kull il-ʕālam il-ʕarabi.", "x": "مَشْهورة", "tr": "mashhūra", "en": "This singer is famous all over the Arab world.", "why": "Famous, for a woman: mashhūra."},
+          {"q": "إِمّي كانَت ___ بِالْمَطْبَخ كُلّ يوم.", "qTr": "immi kānat ___ bil-maṭbakh kull yōm.", "x": "تْغَنّي", "tr": "tghanni", "alts": ["بِتْغَنّي"], "altsTr": ["bitghanni"], "en": "My mother used to sing in the kitchen every day.", "why": "Used to: kānat + the present."}
+        ]},
+        {"kind": "type", "title": "Say it in Arabic", "items": [
+          {"en": "The programme is live every Thursday at seven.", "x": "الْبَرْنامِج عَالْهَوا مْباشَرة كُلّ خَميس السّاعة سَبْعة.", "tr": "il-barnāmij ʕal-hawa mbāshara kull khamīs is-sāʕa sabʕa.", "alts": ["الْبَرْنامِج بِطْلَع عَالْهَوا مْباشَرة كُلّ خَميس السّاعة سَبْعة."], "altsTr": ["il-barnāmij biṭlaʕ ʕal-hawa mbāshara kull khamīs is-sāʕa sabʕa."], "why": "Live: ʕal-hawa mbāshara."},
+          {"en": "The first episode did well.", "x": "الْحَلْقة الْأولى نِجْحَت.", "tr": "il-ḥalʔa il-ʔūla nijḥat.", "why": "nijḥat, for the episode."},
+          {"en": "I feel like listening to an old song.", "x": "عَلى بالي أَسْمَع أُغْنِيّة قَديمة.", "tr": "ʕala bāli asmaʕ ughniyye ʔadīme.", "why": "ʕala bāli + the present with no b-."},
+          {"en": "She's a famous singer.", "x": "هِيِّ مُغَنِّيّة مَشْهورة.", "tr": "hiyye mughanniyye mashhūra.", "why": "For a woman: mughanniyye mashhūra."},
+          {"en": "There were a lot of calls after the programme.", "x": "كان في اتِّصالات كْتير بَعْد الْبَرْنامِج.", "tr": "kān fī ittiṣālāt ktīr baʕd il-barnāmij.", "why": "Calls: ittiṣālāt."},
+          {"en": "Put on the headphones! (to a man)", "x": "حُطّ السَّمّاعات!", "tr": "ḥuṭṭ is-sammāʕāt!", "alts": ["الْبِس السَّمّاعات!"], "altsTr": ["ilbis is-sammāʕāt!"], "why": "Put on: ḥuṭṭ."},
+          {"en": "We recorded the episode in the studio.", "x": "سَجَّلْنا الْحَلْقة بِالِاسْتودْيو.", "tr": "sajjalna il-ḥalʔa bil-istūdyo.", "why": "In the studio: bil-istūdyo."},
+          {"en": "The listeners want more songs.", "x": "الْمُسْتَمْعين بِدّْهُم أَغاني أَكْتَر.", "tr": "il-mustamʕīn biddhum aghāni aktar.", "alts": ["الْمُسْتَمْعين بِدّْهُم كَمان أَغاني."], "altsTr": ["il-mustamʕīn biddhum kamān aghāni."], "why": "Songs: aghāni."}
+        ]},
+        {"kind": "match", "title": "Match", "items": [
+          {"x": "مُذيع", "tr": "muzīʕ", "en": "presenter"},
+          {"x": "مايْك", "tr": "māyk", "en": "microphone"},
+          {"x": "اسْتودْيو", "tr": "istūdyo", "en": "studio"},
+          {"x": "موسيقى", "tr": "mūsīqa", "en": "music"},
+          {"x": "نَجاح", "tr": "najāḥ", "en": "success"},
+          {"x": "اتِّصال", "tr": "ittiṣāl", "en": "call"}
+        ]},
+        {"kind": "personal", "title": "About you", "items": [
+          {"prompt": "Write three or four sentences about a programme you like: what it is, when it is on, and what you like in it.", "checks": [
+            {"label": "a programme: barnāmij", "type": "contains", "any": ["بَرْنامِج", "الْبَرْنامِج"]},
+            {"label": "when: kull, yōm, usbūʕi", "type": "contains", "any": ["كُلّ", "يوم", "أُسْبوعي"]},
+            {"label": "three sentences", "type": "minSentences", "n": 3}
+          ], "model": "بَحِبّ بَرْنامِج أُسْبوعي عَالرّادْيو بِبْريسْتول. بِطْلَع كُلّ يوم أَحَد الصُّبْح. الْمُذيعة بِتْحُطّ أَغاني قَديمة، وِالْمُسْتَمْعين بِرِنّوا يِحْكوا ذِكْرَياتْهُم. أَحْلى فَقْرة هِيِّ الْأَخيرة.", "modelTr": "baḥibb barnāmij usbūʕi ʕar-rādyo bi-Brīstōl. biṭlaʕ kull yōm aḥad iṣ-ṣubḥ. il-muzīʕa bitḥuṭṭ aghāni ʔadīme, w-il-mustamʕīn birinnu yiḥku zikrayāthum. aḥla faʔra hiyye il-ʔakhīre."}
+        ]}
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-01-s",
+      "title": "Every Thursday at seven",
+      "band": "B1",
+      "recap": "On Monday Ṭāriq and Manār recorded the first episode of Line 7 at Suhā's restaurant: Imm Rāmi told the story of her bag, with Abu Ṭāriq beside her holding red roses. It went out on Thursday at seven. Abu Ṭāriq heard it alone in his car, then came up and told the family about the old man from Ṣweileh in 1988, who said nobody listens to the old and then stopped coming. That night the station's phone did not stop.",
+      "cast": [["Ṭāriq", "a sound engineer at a radio station"], ["Manār", "Ṭāriq's manager at the station"], ["Jūd", "Ṭāriq's daughter, who keeps the table of the tapes"], ["Emma", "a physiotherapist from Bristol"], ["Umm Ṭāriq", "Ṭāriq's mother"], ["Abu Ṭāriq", "Ṭāriq's father, who drove bus seven and recorded the tapes"], ["Abu Jamīl", "a man with a vegetable stall at the market"], ["Mona", "the receptionist at Emma's clinic, from Cairo"]],
+      "paras": [
+        [
+          {"x": "يوم الْأَحَد الصُّبْح، مَنار رَنَّت عَلى طارِق، وْقالَتِلُّه ييجي عَالْمَكْتَب.", "tr": "yōm il-ʔaḥad iṣ-ṣubḥ, Manār rannat ʕala Ṭāriʔ, w-ʔālatillo yīji ʕal-maktab.", "en": "On Sunday morning, Manār rang Ṭāriq and told him to come to the office."},
+          {"x": "تَلَفون الْمَحَطّة ما وَقَّف مِن يوم الْخَميس. النّاس بِدّْهُم كَمان.", "tr": "talafōn il-maḥaṭṭa mā waʔʔaf min yōm il-khamīs. in-nās biddhum kamān.", "en": "The station's phone hasn't stopped since Thursday. People want more.", "s": "Manār"},
+          {"x": "بِدّي نِعْمَل خَطّ سَبْعة بَرْنامِج أُسْبوعي: كُلّ خَميس السّاعة سَبْعة، عَالْهَوا مْباشَرة.", "tr": "biddi niʕmal khaṭṭ sabʕa barnāmij usbūʕi: kull khamīs is-sāʕa sabʕa, ʕal-hawa mbāshara.", "en": "I want to make Line 7 a weekly programme: every Thursday at seven, live on air.", "s": "Manār"},
+          {"x": "بَسّ في شَرْط: كُلّ أُسْبوع شَريط، وِالرّاكِب اللّي عَليه، هون بِالِاسْتودْيو.", "tr": "bass fī sharṭ: kull usbūʕ sharīṭ, w-ir-rākib illi ʕalē, hōn bil-istūdyo.", "en": "But there's one condition: every week a tape, and the passenger on it, here in the studio.", "s": "Manār"},
+          {"x": "مَنار لِسّا ما خَلَّصَت الْجُمْلة، وْطارِق قال: آه!", "tr": "Manār lissa mā khallaṣat il-jumle, w-Ṭāriʔ ʔāl: ā!", "en": "Manār hadn't finished the sentence yet, and Ṭāriq said: yes!"},
+          {"x": "اسْتَنّى! لِسّا ما خَلَّصْت. كُلّ أُسْبوع راكِب جْديد، مِش بَسّ أَبوك.", "tr": "istanna! lissa mā khallaṣt. kull usbūʕ rākib jdīd, mish bass abūk.", "en": "Wait! I haven't finished. A new passenger every week, not just your father.", "s": "Manār"},
+          {"x": "وْطارِق قال آه مَرّة تانْية.", "tr": "w-Ṭāriʔ ʔāl ā marra tānye.", "en": "And Ṭāriq said yes again."},
+          {"x": "بَعْدين قَعَد بِالسَّيّارة قُدّام الْمَحَطّة، وْسَأَل حالُه: مِن وين رَح أَجيب راكِب كُلّ أُسْبوع؟", "tr": "baʕdēn ʔaʕad bis-sayyāra ʔuddām il-maḥaṭṭa, w-saʔal ḥālo: min wēn raḥ ajīb rākib kull usbūʕ?", "en": "Then he sat in the car in front of the station and asked himself: where am I going to find a passenger every week?"}
+        ],
+        [
+          {"x": "بِاللّيل عَالْعَشا، حَكى لَلْكُلّ.", "tr": "bil-lēl ʕal-ʕasha, ḥaka lal-kull.", "en": "At dinner that night, he told everyone."},
+          {"x": "أَنا عِنْدي الْجَدْوَل! كُلّ شَريط، وْسَنْتُه، وْمَوْقِفُه.", "tr": "ana ʕindi il-jadwal! kull sharīṭ, w-santo, w-mawʔifo.", "en": "I've got the table! Every tape, with its year and its stop.", "s": "Jūd"},
+          {"x": "وْأَنا يوم الْأَرْبِعا فاضْية. بَقْدَر أَدَوِّر عَالنّاس مَعَك.", "tr": "w-ʔana yōm il-ʔarbiʕa fāḍye. baʔdar adawwir ʕan-nās maʕak.", "en": "And I'm free on Wednesdays. I can look for the people with you.", "s": "Emma"},
+          {"x": "طارِق ضِحِك.", "tr": "Ṭāriʔ ḍiḥik.", "en": "Ṭāriq laughed."},
+          {"x": "صار عِنْدي فَريق!", "tr": "ṣār ʕindi farīʔ!", "en": "I've got a team now!", "s": "Ṭāriq"},
+          {"x": "وْجِدّو؟ شو رَح يْقول؟", "tr": "w-jiddo? shū raḥ yʔūl?", "en": "And Grandpa? What's he going to say?", "s": "Jūd"},
+          {"x": "جِدِّك شَغَّل الرّادْيو يوم الْخَميس، لَأَوَّل مَرّة بِحَياتُه!", "tr": "jiddik shaghghal ir-rādyo yōm il-khamīs, la-ʔawwal marra bi-ḥayāto!", "en": "Your grandpa turned the radio on on Thursday, for the first time in his life!", "s": "Umm Ṭāriq"},
+          {"x": "لَو ما إِنْتو التّْنين، كانَت الشَّرايِط لِسّا بِالْعُلْبة.", "tr": "law mā intu it-tnēn, kānat ish-sharāyiṭ lissa bil-ʕulbe.", "en": "If it weren't for you two, the tapes would still be in the box.", "s": "Umm Ṭāriq"}
+        ],
+        [
+          {"x": "بَعْد الْعَشا، إيمّا طِلْعَت عَالْبَلْكون. أَبو طارِق كان قاعِد هُناك، ساكِت.", "tr": "baʕd il-ʕasha, Ēmma ṭilʕat ʕal-balkōn. Abu Ṭāriʔ kān ʔāʕid honāk, sākit.", "en": "After dinner, Emma went out onto the balcony. Abu Ṭāriq was sitting there, quiet."},
+          {"x": "بِتِعْرِفي يا بِنْتي؟ الْخِتْيار تَبَع صْويلِح، بَفَكِّر فيه كُلّ يوم.", "tr": "bitiʕrifi yā binti? il-khityār tabaʕ Ṣwēliḥ, bafakkir fī kull yōm.", "en": "You know what, my girl? The old man from Ṣweileh, I think about him every day.", "s": "Abu Ṭāriq"},
+          {"x": "كان يِحْكيلي كُلّ يوم، بَسّ أَنا كُنْت مَشْغول بِالطَّريق.", "tr": "kān yiḥkīli kull yōm, bass ana kunt mashghūl biṭ-ṭarīg.", "en": "He used to talk to me every day, but I was busy with the road.", "s": "Abu Ṭāriq"},
+          {"x": "لَو سْمِعْتْلُه مْنيح، ما كان بَطَّل يِرْكَب مَعي.", "tr": "law smiʕtlo mnīḥ, mā kān baṭṭal yirkab maʕi.", "en": "If I had listened to him properly, he wouldn't have stopped riding with me.", "s": "Abu Ṭāriq"},
+          {"x": "كان لازِم أَسْأَلُه وين ساكِن. هَسّا ما بَعْرِف حَتّى اسْمُه.", "tr": "kān lāzim asʔalo wēn sākin. hassa mā baʕrif ḥatta ismo.", "en": "I should have asked him where he lived. Now I don't even know his name.", "s": "Abu Ṭāriq"},
+          {"x": "بَسّ لَو ما هُوِّ، ما كان في شَرايِط، وْما كان في خَطّ سَبْعة.", "tr": "bass law mā huwwe, mā kān fī sharāyiṭ, w-mā kān fī khaṭṭ sabʕa.", "en": "But if it weren't for him, there wouldn't be any tapes, and there wouldn't be a Line 7.", "s": "Emma"},
+          {"x": "أَبو طارِق ما حَكى إِشي، بَسّ ضِحِك شْوَيّ.", "tr": "Abu Ṭāriʔ mā ḥaka ishi, bass ḍiḥik shwayy.", "en": "Abu Ṭāriq didn't say anything, but he laughed a little."}
+        ],
+        [
+          {"x": "بِنَفْس اللّيلة، إِمّ إيمّا رَنَّت مِن بْريسْتول.", "tr": "bi-nafs il-lēle, imm Ēmma rannat min Brīstōl.", "en": "That same night, Emma's mother rang from Bristol."},
+          {"x": "قالَتِلْها: «يا ريت تِرْجَعي قَريب، يا حَبيبْتي.»", "tr": "ʔālatilha: «yā rēt tirjaʕi ʔarīb, yā ḥabībti.»", "en": "She said to her: «I hope you come back soon, darling.»"},
+          {"x": "إيمّا قالَت: «إِنْ شاء اللَّه.» وْسَكَّرَت التَّلَفون.", "tr": "Ēmma ʔālat: «in shāʔ alla.» w-sakkarat it-talafōn.", "en": "Emma said: «I hope so.» And she hung up."},
+          {"x": "قَعَدَت عَالتَّخْت، وْخَطَر عَبالْها إِشي ما خَطَر عَبالْها قَبْل: هِيِّ ما بِدّْها تِرْجَع.", "tr": "ʔaʕadat ʕat-takht, w-khaṭar ʕa-bālha ishi mā khaṭar ʕa-bālha ʔabl: hiyye mā biddha tirjaʕ.", "en": "She sat on the bed, and something crossed her mind that had never crossed it before: she doesn't want to go back."}
+        ],
+        [
+          {"x": "يوم الْأَرْبِعا الصُّبْح، إيمّا وْإِمّ طارِق راحوا عَالسّوق، زَيّ كُلّ أُسْبوع.", "tr": "yōm il-ʔarbiʕa iṣ-ṣubḥ, Ēmma w-ʔImm Ṭāriʔ rāḥu ʕas-sūʔ, zayy kull usbūʕ.", "en": "On Wednesday morning, Emma and Umm Ṭāriq went to the market, as they do every week."},
+          {"x": "إِمّ طارِق صارِلْها سْنين بِتِشْتْري مِن أَبو جَميل، وْما خَطَر عَبالْها إِنُّه صوتُه عَالشَّريط.", "tr": "Imm Ṭāriʔ ṣārilha snīn bitishtri min Abu Jamīl, w-mā khaṭar ʕa-bālha inno ṣōto ʕash-sharīṭ.", "en": "Umm Ṭāriq has been buying from Abu Jamīl for years, and it never occurred to her that his voice was on the tape."},
+          {"x": "عِنْد بَسْطِة أَبو جَميل، إيمّا شَغَّلَت شَريط خَمْسة وْتَلاتين عَالْجَوّال: صْويلِح، تَمانْية وْتَمانين.", "tr": "ʕind basṭit Abu Jamīl, Ēmma shaghghalat sharīṭ khamse w-talātīn ʕal-jawwāl: Ṣwēliḥ, tamānye w-tamānīn.", "en": "At Abu Jamīl's stall, Emma played tape thirty five on her phone: Ṣweileh, 1988."},
+          {"x": "صَباح الْخير! قَدّيش صارْلَك تِسْتَنّى؟", "tr": "ṣabāḥ il-khēr! gaddēsh ṣārlak tistanna?", "en": "Good morning! How long have you been waiting?", "s": "Young Abu Ṭāriq"},
+          {"x": "مِن السِّتّة! أَبوي بِدُّه أَشْتْغِل مَعُه بِالْبَسْطة، وْأَنا بِدّي أَروح عَالْكْويت.", "tr": "min is-sitte! abūy biddo ashtghil maʕo bil-basṭa, w-ʔana biddi arūḥ ʕal-Kwēt.", "en": "Since six! My father wants me to work with him at the stall, and I want to go to Kuwait.", "s": "Young Abu Jamīl"},
+          {"x": "أَبو جَميل كان حامِل بَنْدورة بِإيدُه، وْوَقَّف.", "tr": "Abu Jamīl kān ḥāmil bandōra bi-ʔīdo, w-waʔʔaf.", "en": "Abu Jamīl was holding tomatoes in his hand, and he stopped."},
+          {"x": "هادا صوتي!", "tr": "hāda ṣōti!", "en": "That's my voice!", "s": "Abu Jamīl"},
+          {"x": "حَطّ الْبَنْدورة، وْإِجا جَنْب إيمّا.", "tr": "ḥaṭṭ il-bandōra, w-ʔija janb Ēmma.", "en": "He put down the tomatoes and came over next to Emma."},
+          {"x": "تَمانْية وْتَمانين... كان عُمْري تْنين وْتَلاتين سَنة. كُنْت أَرْكَب الْباص كُلّ يوم السّاعة سِتّة.", "tr": "tamānye w-tamānīn... kān ʕumri tnēn w-talātīn sane. kunt arkab il-bāṣ kull yōm is-sāʕa sitte.", "en": "1988... I was thirty two. I used to take the bus every day at six.", "s": "Abu Jamīl"},
+          {"x": "لَو عْرِفْت إِنُّه بِسَجِّل، كان حَكيت أَقَلّ!", "tr": "law ʕrift inno bisajjil, kān ḥakēt aʔall!", "en": "If I had known he was recording, I would have talked less!", "s": "Abu Jamīl"},
+          {"x": "وْلَو حَكيت أَقَلّ، ما كان لَقيناك!", "tr": "w-law ḥakēt aʔall, mā kān laʔēnāk!", "en": "And if you had talked less, we wouldn't have found you!", "s": "Umm Ṭāriq"},
+          {"x": "وْسافَرْت عَالْكْويت؟", "tr": "w-sāfart ʕal-Kwēt?", "en": "And did you go to Kuwait?", "s": "Emma"},
+          {"x": "لا. ضَلّيت مَع أَبوي بِالْبَسْطة.", "tr": "lā. ḍallēt maʕ abūy bil-basṭa.", "en": "No. I stayed with my father at the stall.", "s": "Abu Jamīl"},
+          {"x": "نَدْمان؟", "tr": "nadmān?", "en": "Do you regret it?", "s": "Emma"},
+          {"x": "شْوَيّ... بَسّ هادا نَصيبي. وِالْبَسْطة كِبْرَت مَعي.", "tr": "shwayy... bass hāda naṣībi. w-il-basṭa kibrat maʕi.", "en": "A little... but that's my lot. And the stall grew with me.", "s": "Abu Jamīl"}
+        ],
+        [
+          {"x": "يوم السَّبْت بِالْعِيادة، إيمّا حَكَت لَمُنى عَن الْبَرْنامِج.", "tr": "yōm is-sabt bil-ʕiyāde, Ēmma ḥakat la-Mona ʕan il-barnāmij.", "en": "On Saturday at the clinic, Emma told Mona about the programme."},
+          {"s": "Mona", "dial": "egypt", "x": "لَو دَه كان في مَصْر، كُلّ النّاس كانوا هَيِسْمَعوه!", "tr": "law da kān fi maṣr, kull in-nās kānu hayismaʕūh!", "en": "If this were in Egypt, everyone would listen to it!", "amm": {"x": "لَو هادا كان بِمَصْر، كان كُلّ النّاس سِمْعوه!", "tr": "law hāda kān bi-maṣr, kān kull in-nās simʕūh!"}},
+          {"s": "Mona", "dial": "egypt", "x": "أَنا عايْزة أَسْمَع الْحَلْقة كُلَّها دِلْوَقْتي!", "tr": "ana ʕāyza asmaʕ il-ḥalʔa kullaha dilwaʔti!", "en": "I want to hear the whole episode now!", "amm": {"x": "أَنا بِدّي أَسْمَع الْحَلْقة كُلّْها هَسّا!", "tr": "ana biddi asmaʕ il-ḥalʔa kullha hassa!"}},
+          {"x": "إيمّا فِهْمَت نُصّ الْكَلام بَسّ، وْضِحْكَت.", "tr": "Ēmma fihmat nuṣṣ il-kalām bass, w-ḍiḥkat.", "en": "Emma understood only half of what she said, and laughed."},
+          {"x": "بِاللّيل، جود كَتْبَت بِالْجَدْوَل، جَنْب نُمْرة خَمْسة وْتَلاتين: أَبو جَميل.", "tr": "bil-lēl, Jūd katbat bil-jadwal, janb numra khamse w-talātīn: Abu Jamīl.", "en": "That night, Jūd wrote in the table, next to number thirty five: Abu Jamīl."}
+        ]
+      ],
+      "gloss": [
+        {"x": "الرّاكِب", "tr": "ir-rākib", "en": "the passenger (one of the rukkāb)"},
+        {"x": "سَأَل حالُه", "tr": "saʔal ḥālo", "en": "he asked himself"},
+        {"x": "سْمِعْتْلُه", "tr": "smiʕtlo", "en": "I listened to him (simiʕ la-)"},
+        {"x": "تِرْجَعي قَريب", "tr": "tirjaʕi ʔarīb", "en": "you come back soon (to a woman)"},
+        {"x": "حَبيبْتي", "tr": "ḥabībti", "en": "darling, my dear (to a woman)"},
+        {"x": "إِنْ شاء اللَّه", "tr": "in shāʔ alla", "en": "God willing; I hope so"},
+        {"x": "سَكَّرَت التَّلَفون", "tr": "sakkarat it-talafōn", "en": "she hung up"},
+        {"x": "بِنَفْس اللّيلة", "tr": "bi-nafs il-lēle", "en": "that same night"},
+        {"x": "بِحَياتُه", "tr": "bi-ḥayāto", "en": "in his life"},
+        {"x": "قَدّيش صارْلَك تِسْتَنّى؟", "tr": "gaddēsh ṣārlak tistanna?", "en": "how long have you been waiting? (ʔaddēsh, said with g)"},
+        {"x": "الْكْويت", "tr": "il-Kwēt", "en": "Kuwait"},
+        {"x": "بَسْطِة أَبو جَميل", "tr": "basṭit Abu Jamīl", "en": "Abu Jamīl's stall"},
+        {"x": "دَه", "tr": "da", "en": "this (Egyptian; in Amman hāda)"},
+        {"x": "هَيِسْمَعوه", "tr": "hayismaʕūh", "en": "they would listen to it (Egyptian)"},
+        {"x": "عايْزة", "tr": "ʕāyza", "en": "I want (Egyptian, a woman; in Amman biddi)"},
+        {"x": "دِلْوَقْتي", "tr": "dilwaʔti", "en": "now (Egyptian; in Amman hassa)"},
+        {"x": "نُصّ الْكَلام", "tr": "nuṣṣ il-kalām", "en": "half of what was said"}
+      ],
+      "questions": [
+        {"q": "What did Manār offer Ṭāriq?", "options": ["a programme every day", "a weekly programme, live", "a new job in another station"], "answer": 1},
+        {"q": "What was her condition?", "options": ["a tape and its passenger every week", "no more than ten minutes of tape", "Abu Ṭāriq in the studio every week"], "answer": 0},
+        {"q": "What did Emma offer?", "options": ["her phone", "her table of the tapes", "her Wednesdays"], "answer": 2},
+        {"q": "What does Abu Ṭāriq regret?", "options": ["that he sold his old bus to another driver", "that he didn't listen to the old man properly", "that he didn't record more tapes in those years"], "answer": 1},
+        {"q": "What did Emma understand after her mother's call?", "options": ["She doesn't want to go back.", "She wants to go back very soon.", "Her mother is ill in Bristol."], "answer": 0},
+        {"q": "How old was Abu Jamīl on tape thirty five?", "options": ["twenty five", "seventy", "thirty two"], "answer": 2},
+        {"q": "What did young Abu Jamīl want?", "options": ["to work with his father", "to go to Kuwait", "to drive a bus"], "answer": 1},
+        {"q": "Why does Umm Ṭāriq say they wouldn't have found him?", "options": ["Because his talk is how they found him.", "Because he never talks.", "Because the tape is too long for the radio."], "answer": 0},
+        {"q": "How much of Mona's Cairo Arabic did Emma understand?", "options": ["all of it", "nothing at all", "about half"], "answer": 2}
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-01-t1",
+      "title": "The station's page: Line 7, every Thursday",
+      "band": "B1",
+      "paras": [
+        [
+          {"x": "«خَطّ سَبْعة» صار بَرْنامِج أُسْبوعي! كُلّ خَميس السّاعة سَبْعة، عَالْهَوا مْباشَرة.", "tr": "«khaṭṭ sabʕa» ṣār barnāmij usbūʕi! kull khamīs is-sāʕa sabʕa, ʕal-hawa mbāshara.", "en": "«Line 7» is now a weekly programme! Every Thursday at seven, live on air.", "s": "Manār"},
+          {"x": "وِالْخَميس الْجاي: شَريط مِن سَنِة تَمانْية وْتَمانين، وْراكِب لِسّا بِشْتْغِل بِالسّوق!", "tr": "w-il-khamīs il-jāy: sharīṭ min sanit tamānye w-tamānīn, w-rākib lissa bishtghil bis-sūʔ!", "en": "And next Thursday: a tape from 1988, and a passenger who still works at the market!", "s": "Manār"},
+          {"x": "شُكْرا لَكُلّ اللّي رَنّوا. ما تْخَيَّلْنا إِنُّه النّاس رَح يْرِنّوا هيك.", "tr": "shukran la-kull illi rannu. mā tkhayyalna inno in-nās raḥ yrinnu hēk.", "en": "Thank you to everyone who rang. We never imagined people would ring like that.", "s": "Manār"},
+          {"x": "إِذا رْكِبْتوا خَطّ سَبْعة بين تَمانْية وْتَمانين وْأَلْفين وْتْلاتة، احْكولْنا.", "tr": "iza rkibtu khaṭṭ sabʕa bēn tamānye w-tamānīn w-ʔalfēn w-tlāte, iḥkūlna.", "en": "If you rode line seven between 1988 and 2003, tell us.", "s": "Manār"}
+        ],
+        [
+          {"x": "يا ريت سَجَّلْت صوت سِتّي. كانَت تِحْكي أَحْلى قُصَص، وْأَنا ما سَجَّلْت إِشي.", "tr": "yā rēt sajjalt ṣōt sitti. kānat tiḥki aḥla ʔuṣaṣ, w-ʔana mā sajjalt ishi.", "en": "If only I had recorded my grandmother's voice. She told the best stories, and I didn't record anything.", "s": "Ruba"},
+          {"x": "كان لازِم أَسْأَلْها عَن كُلّ إِشي. هَسّا ما في حَدا أَسْأَلُه.", "tr": "kān lāzim asʔalha ʕan kull ishi. hassa mā fī ḥada asʔalo.", "en": "I should have asked her about everything. Now there's nobody to ask.", "s": "Ruba"},
+          {"x": "يِسْلَموا يا مَنار! خالْتي عِنْدْها شَرايِط قَديمة كْتير. رَح أَسْأَلْها الْيوم.", "tr": "yislamu yā Manār! khālti ʕindha sharāyiṭ ʔadīme ktīr. raḥ asʔalha il-yōm.", "en": "Thank you, Manār! My aunt has a lot of old tapes. I'll ask her today.", "s": "Ruba"}
+        ],
+        [
+          {"x": "أَنا رِكِبْت خَطّ سَبْعة سَنِة تِسْعين، لَمّا كُنْت طالِب بِالْجامْعة.", "tr": "ana rikibt khaṭṭ sabʕa sanit tisʕīn, lamma kunt ṭālib bil-jāmʕa.", "en": "I rode line seven in 1990, when I was a student at the university.", "s": "Abu Hāni"},
+          {"x": "مَرّة ما كان مَعي مَصاري، وِالشّوفير قالّي: «اطْلَع، بَلاش!»", "tr": "marra mā kān maʕi maṣāri, w-ish-shōfēr ʔalli: «iṭlaʕ, balāsh!»", "en": "Once I had no money on me, and the driver said: «Get on, it's free!»", "s": "Abu Hāni"},
+          {"x": "وْأَنا ما قُلْتِلُّه شُكْرا. كان لازِم أَقُلُّه. يا ريت يِسْمَعْني هَسّا: شُكْرا يا أَبو طارِق!", "tr": "w-ʔana mā ʔultillo shukran. kān lāzim aʔullo. yā rēt yismaʕni hassa: shukran yā Abu Ṭāriʔ!", "en": "And I didn't say thank you to him. I should have. I hope he hears me now: thank you, Abu Ṭāriq!", "s": "Abu Hāni"}
+        ],
+        [
+          {"x": "أَنا قُلْت لَإِمّ طارِق مِن أَوَّل يوم: هادا الْبَرْنامِج رَح يِنْجَح!", "tr": "ana ʔult la-ʔImm Ṭāriʔ min awwal yōm: hāda il-barnāmij raḥ yinjaḥ!", "en": "I told Umm Ṭāriq from the first day: this programme is going to do well!", "s": "Imm Ḥusām"},
+          {"x": "وْإِذا بِدّْكُم ضيفة لَلْحَلْقة الْجاية، أَنا جاهْزة.", "tr": "w-ʔiza biddkum ḍēfe lal-ḥalʔa il-jāye, ana jāhze.", "en": "And if you want a guest for the next episode, I'm ready.", "s": "Imm Ḥusām"}
+        ],
+        [
+          {"x": "أَنا كَمان كُنْت أَرْكَب مَعُه كُلّ جُمْعة مَع الْفَريق، وْما كان ياخُد مِنّا مَصاري. كان لازِم نِعْمَلُّه حَفْلة!", "tr": "ana kamān kunt arkab maʕo kull jumʕa maʕ il-farīʔ, w-mā kān yākhud minna maṣāri. kān lāzim niʕmallo ḥafle!", "en": "I used to ride with him every Friday with the team too, and he never took money from us. We should have thrown him a party!", "s": "ʕAwni"}
+        ],
+        [
+          {"x": "جود ما نامَت مِن الْفَرْحة. هَسّا بِدّْها تْصير مُذيعة!", "tr": "Jūd mā nāmat min il-farḥa. hassa biddha tṣīr muzīʕa!", "en": "Jūd couldn't sleep for joy. Now she wants to be a presenter!", "s": "Hāla"}
+        ],
+        [
+          {"x": "خْسارة إِنُّه بَسّ مَرّة بِالْأُسْبوع! يا ريت كان كُلّ يوم. وْلِسّا بِدّي شَريط مِن إِرْبِد!", "tr": "khsāra inno bass marra bil-ʔusbūʕ! yā rēt kān kull yōm. w-lissa biddi sharīṭ min Irbid!", "en": "What a pity it's only once a week! If only it were every day. And I still want a tape from Irbid!", "s": "Khālid"}
+        ],
+        [
+          {"x": "أَبوي ما بِشَغِّل الرّادْيو إِلّا يوم الْخَميس السّاعة سَبْعة. وْبِقْعُد بِالسَّيّارة قَبْل سَبْعة بِرُبْع ساعة!", "tr": "abūy mā bishaghghil ir-rādyo illa yōm il-khamīs is-sāʕa sabʕa. w-biʔʕud bis-sayyāra ʔabl sabʕa bi-rubʕ sāʕa!", "en": "My father doesn't turn the radio on except on Thursdays at seven. And he sits in the car a quarter of an hour before seven!", "s": "Līna"}
+        ],
+        [
+          {"x": "يِسْلَموا كُلّْكُم! يا أَبو هاني، رِنّ عَلينا. بِدّْنا قُصّْتَك عَالْهَوا.", "tr": "yislamu kullkum! yā Abu Hāni, rinn ʕalēna. biddna ʔuṣṣtak ʕal-hawa.", "en": "Thank you, all of you! Abu Hāni, ring us. We want your story on air.", "s": "Manār"},
+          {"x": "أَكيد بَرِنّ! وْيا ريت أَبو طارِق يْكون بِالِاسْتودْيو. بِدّي أَقُلُّه شُكْرا عَالْهَوا.", "tr": "akīd barinn! w-yā rēt Abu Ṭāriʔ ykūn bil-istūdyo. biddi aʔullo shukran ʕal-hawa.", "en": "Of course I'll ring! And I hope Abu Ṭāriq will be in the studio. I want to say thank you to him on air.", "s": "Abu Hāni"},
+          {"x": "وْيا رُبى، يِمْكِن حَدا بِالْعيلة عِنْدُه صوت سِتِّك عَلى شَريط قَديم. اسْأَلي!", "tr": "w-yā Ruba, yimkin ḥada bil-ʕēle ʕindo ṣōt sittik ʕala sharīṭ ʔadīm. isʔali!", "en": "And Ruba, maybe someone in the family has your grandmother's voice on an old tape. Ask!", "s": "Manār"}
+        ]
+      ],
+      "gloss": [
+        {"x": "راكِب", "tr": "rākib", "en": "a passenger"},
+        {"x": "ما تْخَيَّلْنا", "tr": "mā tkhayyalna", "en": "we never imagined"},
+        {"x": "احْكولْنا", "tr": "iḥkūlna", "en": "tell us (to two or more)"},
+        {"x": "قُصَص", "tr": "ʔuṣaṣ", "en": "stories (ʔuṣṣa)"},
+        {"x": "ما في حَدا أَسْأَلُه", "tr": "mā fī ḥada asʔalo", "en": "there's nobody to ask"},
+        {"x": "سَنِة تِسْعين", "tr": "sanit tisʕīn", "en": "in 1990"},
+        {"x": "بَلاش", "tr": "balāsh", "en": "free, for nothing"},
+        {"x": "بِشَغِّل", "tr": "bishaghghil", "en": "turns on"},
+        {"x": "حَفْلة", "tr": "ḥafle", "en": "a party"},
+        {"x": "مِن الْفَرْحة", "tr": "min il-farḥa", "en": "for joy"}
+      ],
+      "questions": [
+        {"q": "What is new about Line 7?", "options": ["It is on the radio every day now.", "It is a weekly programme now.", "It has a new presenter from Irbid."], "answer": 1},
+        {"q": "Who does Manār want to hear from?", "options": ["people who rode line seven between 1988 and 2003", "people who drive the buses of Amman today, on any line", "young singers from Amman"], "answer": 0},
+        {"q": "What does Ruba regret?", "options": ["that she sold her grandmother's old radio and all her tapes", "that she never visited her grandmother on Fridays", "that she never recorded her grandmother's stories"], "answer": 2},
+        {"q": "What happened to Abu Hāni in 1990?", "options": ["The driver let him ride for free.", "He lost his bag and his money on the bus.", "He missed the last bus to the university."], "answer": 0},
+        {"q": "What does Imm Ḥusām say about herself?", "options": ["She has a tape too.", "She is ready to be a guest.", "She never listens to the radio."], "answer": 1},
+        {"q": "Why is Līna's comment funny?", "options": ["Her father hates the radio and never listens.", "Her father only turns the radio on for Line 7.", "Her father wants to present the programme."], "answer": 1},
+        {"q": "What does Manār ask Abu Hāni to do?", "options": ["to send a photo", "to come to the market", "to ring the station"], "answer": 2}
+      ]
+    },
+    {
+      "id": "b1-01-t2",
+      "title": "A voice note from Abu Jamīl to Umm Ṭāriq",
+      "band": "B1",
+      "paras": [
+        [
+          {"x": "يا إِمّ طارِق، مَسا الْخير. أَنا أَبو جَميل، تَبَع الْبَسْطة.", "tr": "yā Imm Ṭāriʔ, masa il-khēr. ana Abu Jamīl, tabaʕ il-basṭa.", "en": "Umm Ṭāriq, good evening. It's Abu Jamīl, from the stall.", "s": "Abu Jamīl"},
+          {"x": "صارْلي مِن الصُّبْح بَفَكِّر بِالشَّريط، وْبِصوتي لَمّا كُنْت شَبّ.", "tr": "ṣārli min iṣ-ṣubḥ bafakkir bish-sharīṭ, w-bi-ṣōti lamma kunt shabb.", "en": "Since this morning I've been thinking about the tape, and about my voice as a young man.", "s": "Abu Jamīl"},
+          {"x": "لَمّا إيمّا شَغَّلَت الشَّريط، ما صَدَّقْت. هادا أَنا؟ هادا صوتي؟", "tr": "lamma Ēmma shaghghalat ish-sharīṭ, mā ṣaddaʔt. hāda ana? hāda ṣōti?", "en": "When Emma played the tape, I couldn't believe it. Is that me? Is that my voice?", "s": "Abu Jamīl"}
+        ],
+        [
+          {"x": "سَنِة تَمانْية وْتَمانين كان عُمْري تْنين وْتَلاتين سَنة، وِالشّوفير كان شَبّ، عُمْرُه خَمْسة وْعِشْرين.", "tr": "sanit tamānye w-tamānīn kān ʕumri tnēn w-talātīn sane, w-ish-shōfēr kān shabb, ʕumro khamse w-ʕishrīn.", "en": "In 1988 I was thirty two, and the driver was a young man, twenty five.", "s": "Abu Jamīl"},
+          {"x": "كُنْت أَرْكَب مَعُه كُلّ يوم السّاعة سِتّة الصُّبْح، عَالسّوق.", "tr": "kunt arkab maʕo kull yōm is-sāʕa sitte iṣ-ṣubḥ, ʕas-sūʔ.", "en": "I used to ride with him every day at six in the morning, to the market.", "s": "Abu Jamīl"},
+          {"x": "ما كان يِحْكي كْتير، بَسّ كان يِسْأَلْني كُلّ يوم: كيف أَبوك؟ كيف الْبَسْطة؟", "tr": "mā kān yiḥki ktīr, bass kān yisʔalni kull yōm: kīf abūk? kīf il-basṭa?", "en": "He didn't talk much, but every day he asked me: how's your father? How's the stall?", "s": "Abu Jamīl"},
+          {"x": "وْمَرّة، لَمّا أَبوي مِرِض، وَقَّف الْباص جَنْب السّوق، وْنِزِل ساعَدْني دَقيقْتين. تْخَيَّلي! وِالنّاس بِالْباص كانوا بِسْتَنّوا!", "tr": "w-marra, lamma abūy miriḍ, waʔʔaf il-bāṣ janb is-sūʔ, w-nizil sāʕadni daʔīʔtēn. tkhayyali! w-in-nās bil-bāṣ kānu bistannu!", "en": "And once, when my father was ill, he stopped the bus by the market and got off to help me for two minutes. Imagine! And the people on the bus were waiting!", "s": "Abu Jamīl"},
+          {"x": "أَبوي، اللَّه يِرْحَمُه، كان بِدُّه أَشْتْغِل مَعُه بِالْبَسْطة، وْأَنا كان بِدّي أَسافِر عَالْكْويت، زَيّ كْتير مِن الشَّباب وَقِتْها.", "tr": "abūy, alla yirḥamo, kān biddo ashtghil maʕo bil-basṭa, w-ʔana kān biddi asāfir ʕal-Kwēt, zayy ktīr min ish-shabāb waʔitha.", "en": "My father, God rest his soul, wanted me to work with him at the stall, and I wanted to go to Kuwait, like a lot of young men then.", "s": "Abu Jamīl"},
+          {"x": "كان عِنْدي فُرْصِة شُغْل هُناك، بَسّ رَفَضْت عَشان أَبوي.", "tr": "kān ʕindi furṣit shughl honāk, bass rafaḍt ʕashān abūy.", "en": "I had a chance of a job there, but I turned it down for my father's sake.", "s": "Abu Jamīl"}
+        ],
+        [
+          {"x": "كُلّ يوم كُنْت أَحْكي لَلشّوفير عَن الْكْويت. يا حَرام، كان يِسْمَع وْيِضْحَك.", "tr": "kull yōm kunt aḥki lash-shōfēr ʕan il-Kwēt. yā ḥarām, kān yismaʕ w-yiḍḥak.", "en": "Every day I used to talk to the driver about Kuwait. Poor man, he used to listen and laugh.", "s": "Abu Jamīl"},
+          {"x": "لَو عْرِفْت إِنُّه بِسَجِّل، كان حَكيت أَقَلّ. وْيِمْكِن كان حَكيت أَحْسَن!", "tr": "law ʕrift inno bisajjil, kān ḥakēt aʔall. w-yimkin kān ḥakēt aḥsan!", "en": "If I had known he was recording, I would have talked less. And maybe I would have talked better!", "s": "Abu Jamīl"},
+          {"x": "كان دايْما يِسْتَنّاني دَقيقة إِذا تْأَخَّرْت عَالْمَوْقِف. كان لازِم أَقُلُّه شُكْرا، وْما قُلْت.", "tr": "kān dāyman yistannāni daʔīʔa iza tʔakhkhart ʕal-mawʔif. kān lāzim aʔullo shukran, w-mā ʔult.", "en": "He always used to wait a minute for me if I was late at the stop. I should have said thank you to him, and I didn't.", "s": "Abu Jamīl"}
+        ],
+        [
+          {"x": "إيمّا سَأْلَتْني إِذا أَنا نَدْمان. يِمْكِن شْوَيّ.", "tr": "Ēmma saʔlatni iza ana nadmān. yimkin shwayy.", "en": "Emma asked me if I regret it. Maybe a little.", "s": "Abu Jamīl"},
+          {"x": "بَسّ كُلّ واحَد إِلُه نَصيب، وْأَنا نَصيبي هون، بِالسّوق. وْهون كِبْروا وْلادي.", "tr": "bass kull wāḥad ilo naṣīb, w-ʔana naṣībi hōn, bis-sūʔ. w-hōn kibru wlādi.", "en": "But everyone has his lot, and mine is here, at the market. And this is where my children grew up.", "s": "Abu Jamīl"},
+          {"x": "لَو رُحْت عَالْكْويت، يِمْكِن كان صار مَعي مَصاري أَكْتَر. بَسّ ما كان شُفْت أَبوي بِآخِر سْنينُه.", "tr": "law ruḥt ʕal-Kwēt, yimkin kān ṣār maʕi maṣāri aktar. bass mā kān shuft abūy bi-ʔākhir snīno.", "en": "If I had gone to Kuwait, maybe I would have had more money. But I wouldn't have seen my father in his last years.", "s": "Abu Jamīl"},
+          {"x": "قولي لَإيمّا: آه، باجي عَالِاسْتودْيو يوم الْخَميس. وْبَجيب مَعي بَنْدورة لَلْكُلّ!", "tr": "ʔūli la-ʔĒmma: ā, bāji ʕal-istūdyo yōm il-khamīs. w-bajīb maʕi bandōra lal-kull!", "en": "Tell Emma: yes, I'll come to the studio on Thursday. And I'll bring tomatoes for everyone!", "s": "Abu Jamīl"},
+          {"x": "إيمّا بِنْت حِلْوة، وْبِتِحْكي عَرَبي مْنيح. بَسّ أَنا ما بَعْرِف أَحْكي عَالرّادْيو. رَح أَحاوِل.", "tr": "Ēmma bint ḥilwe, w-bitiḥki ʕarabi mnīḥ. bass ana mā baʕrif aḥki ʕar-rādyo. raḥ aḥāwil.", "en": "Emma is a lovely girl, and she speaks good Arabic. But I don't know how to talk on the radio. I'll try.", "s": "Abu Jamīl"},
+          {"x": "وْسَلّْميلي عَلى أَبو طارِق. قوليلُه: أَبو جَميل لِسّا عايِش، وْلِسّا بِحْكي كْتير!", "tr": "w-sallmīli ʕala Abu Ṭāriʔ. ʔūlīlo: Abu Jamīl lissa ʕāyish, w-lissa biḥki ktīr!", "en": "And give my regards to Abu Ṭāriq. Tell him: Abu Jamīl is still alive, and still talks a lot!", "s": "Abu Jamīl"}
+        ]
+      ],
+      "gloss": [
+        {"x": "تَبَع الْبَسْطة", "tr": "tabaʕ il-basṭa", "en": "from the stall, the stall man"},
+        {"x": "شَبّ", "tr": "shabb", "en": "a young man"},
+        {"x": "وَقِتْها", "tr": "waʔitha", "en": "at that time, then"},
+        {"x": "اللَّه يِرْحَمُه", "tr": "alla yirḥamo", "en": "God rest his soul"},
+        {"x": "ما صَدَّقْت", "tr": "mā ṣaddaʔt", "en": "I couldn't believe it"},
+        {"x": "بِآخِر سْنينُه", "tr": "bi-ʔākhir snīno", "en": "in his last years"},
+        {"x": "يِسْتَنّاني", "tr": "yistannāni", "en": "wait for me"},
+        {"x": "إِلُه نَصيب", "tr": "ilo naṣīb", "en": "has his lot"}
+      ],
+      "questions": [
+        {"q": "How old was Abu Jamīl in 1988?", "options": ["twenty five", "thirty two", "forty"], "answer": 1},
+        {"q": "Where did he go on the bus every morning?", "options": ["to the university", "to the market", "to the airport"], "answer": 1},
+        {"q": "Why didn't he go to Kuwait?", "options": ["He stayed for his father's sake.", "There was no work there for him.", "He was ill for a long time."], "answer": 0},
+        {"q": "What did the driver do when Abu Jamīl talked about Kuwait?", "options": ["He told him to be quiet.", "He listened and laughed.", "He said he wanted to go too."], "answer": 1},
+        {"q": "What should Abu Jamīl have done?", "options": ["gone to Kuwait with his friends", "talked less", "thanked the driver"], "answer": 2},
+        {"q": "Does he regret staying?", "options": ["Not at all.", "A little, but he accepts it.", "Very much; he is sad every day."], "answer": 1},
+        {"q": "What will he do on Thursday?", "options": ["go to the studio, with tomatoes", "listen to the programme at home", "close his stall early"], "answer": 0}
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-01-h1",
+      "title": "The trailer for Line 7",
+      "band": "B1",
+      "kind": "talk",
+      "speakersNote": "A trailer on the station's radio: Manār and Ṭāriq",
+      "paras": [
+        [
+          {"x": "مَسا الْخير. أَنا مَنار، وْمَعي طارِق.", "tr": "masa il-khēr. ana Manār, w-maʕi Ṭāriʔ.", "en": "Good evening. I'm Manār, and with me is Ṭāriq.", "s": "Manār"},
+          {"x": "مَسا النّور.", "tr": "masa in-nūr.", "en": "Good evening.", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "قَبْل أَكَم يوم طْلِعْنا عَالْهَوا بِحَلْقة وَحْدة مِن خَطّ سَبْعة، وْبَعْدْها التَّلَفون ما وَقَّف لَنُصّ اللّيل.", "tr": "ʔabl akam yōm ṭliʕna ʕal-hawa bi-ḥalʔa waḥde min khaṭṭ sabʕa, w-baʕdha it-talafōn mā waʔʔaf la-nuṣṣ il-lēl.", "en": "A few days ago we went on air with one episode of Line 7, and after it the phone didn't stop until midnight.", "s": "Manār"},
+          {"x": "بِصَراحة، كان مُمْكِن نْوَقِّف بَعْد أَوَّل حَلْقة.", "tr": "bi-ṣarāḥa, kān mumkin nwaʔʔif baʕd awwal ḥalʔa.", "en": "To be honest, we could have stopped after the first episode.", "s": "Ṭāriq"},
+          {"x": "بَسّ إِنْتو ما خَلّيتونا! كُلّ واحَد رَنّ عَلينا كان عِنْدُه قُصّة عَن الْباص.", "tr": "bass intu mā khallētūna! kull wāḥad rann ʕalēna kān ʕindo ʔuṣṣa ʕan il-bāṣ.", "en": "But you didn't let us! Everyone who rang us had a story about the bus.", "s": "Ṭāriq"},
+          {"x": "أَنا كُنْت أَفَكِّر إِنُّه الشَّباب ما بِسْمَعوا قُصَص الْخِتْيارِيّة. بَسّ نُصّ الاتِّصالات كانَت مِن شَباب!", "tr": "ana kunt afakkir inno ish-shabāb mā bismaʕu ʔuṣaṣ il-khityāriyye. bass nuṣṣ il-ittiṣālāt kānat min shabāb!", "en": "I used to think young people don't listen to old people's stories. But half the calls were from young people!", "s": "Manār"},
+          {"x": "واحَد مِنْهُم قالّي: يا ريت جِدّي عايِش وْيِسْمَعْكُم.", "tr": "wāḥad minhum ʔalli: yā rēt jiddi ʕāyish w-yismaʕkum.", "en": "One of them said to me: I wish my grandfather were alive to hear you.", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "عَشان هيك، مِن هَسّا خَطّ سَبْعة بَرْنامِج أُسْبوعي: كُلّ خَميس السّاعة سَبْعة، عَالْهَوا مْباشَرة.", "tr": "ʕashān hēk, min hassa khaṭṭ sabʕa barnāmij usbūʕi: kull khamīs is-sāʕa sabʕa, ʕal-hawa mbāshara.", "en": "So from now on Line 7 is a weekly programme: every Thursday at seven, live on air.", "s": "Manār"},
+          {"x": "كُلّ حَلْقة فيها شَريط مِن شَرايِط أَبوي، وْراكِب مِن رُكّاب زَمان، هون مَعْنا بِالِاسْتودْيو.", "tr": "kull ḥalʔa fīha sharīṭ min sharāyiṭ abūy, w-rākib min rukkāb zamān, hōn maʕna bil-istūdyo.", "en": "Every episode has one of my father's tapes, and a passenger from the old days, here with us in the studio.", "s": "Ṭāriq"},
+          {"x": "وْفي فَقْرة جْديدة بِآخِر كُلّ حَلْقة: «يا ريت قُلْتِلُّه».", "tr": "w-fī faʔra jdīde bi-ʔākhir kull ḥalʔa: «yā rēt ʔultillo».", "en": "And there's a new segment at the end of every episode: «If only I had told him».", "s": "Manār"},
+          {"x": "إِنْتو بِتِحْكوا عَالْهَوا شو كان لازِم تْقولوا لَحَدا، وْما قُلْتوا.", "tr": "intu bitiḥku ʕal-hawa shū kān lāzim tʔūlu la-ḥada, w-mā ʔultu.", "en": "You tell us on air what you should have said to someone, and didn't.", "s": "Manār"}
+        ],
+        [
+          {"x": "إِذا رْكِبْت خَطّ سَبْعة بين تَمانْية وْتَمانين وْأَلْفين وْتْلاتة، رِنّ عَلينا.", "tr": "iza rkibt khaṭṭ sabʕa bēn tamānye w-tamānīn w-ʔalfēn w-tlāte, rinn ʕalēna.", "en": "If you rode line seven between 1988 and 2003, ring us.", "s": "Ṭāriq"},
+          {"x": "وْإِذا بِتِعْرِف حَدا رِكْبُه، قُلُّه يِسْمَعْنا.", "tr": "w-ʔiza bitiʕrif ḥada rikbo, ʔullo yismaʕna.", "en": "And if you know someone who rode it, tell him to listen to us.", "s": "Ṭāriq"},
+          {"x": "وْضيف الْخَميس الْجاي؟ لِسّا ما بِنِعْرِف. يِمْكِن إِنْتَ!", "tr": "w-ḍēf il-khamīs il-jāy? lissa mā biniʕrif. yimkin inta!", "en": "And next Thursday's guest? We don't know yet. Maybe it's you!", "s": "Manār"},
+          {"x": "وْإِذا ضَيَّعْتوا الْحَلْقة الْأولى، بِتْلاقوها عَلى صَفْحِة الْمَحَطّة.", "tr": "w-ʔiza ḍayyaʕtu il-ḥalʔa il-ʔūla, bitlāʔūha ʕala ṣafḥit il-maḥaṭṭa.", "en": "And if you missed the first episode, you'll find it on the station's page.", "s": "Manār"},
+          {"x": "وْأَبوي؟ ما بِحْكي كْتير. بَسّ كُلّ خَميس السّاعة سَبْعة، بِقْعُد بِالسَّيّارة وْبِسْمَع.", "tr": "w-ʔabūy? mā biḥki ktīr. bass kull khamīs is-sāʕa sabʕa, biʔʕud bis-sayyāra w-bismaʕ.", "en": "And my father? He doesn't say much. But every Thursday at seven, he sits in the car and listens.", "s": "Ṭāriq"},
+          {"x": "وْأَنا رَح أَكون الْمُذيعة، وْطارِق بِالِاسْتودْيو، مَع السَّمّاعات وِالْمايْك.", "tr": "w-ʔana raḥ akūn il-muzīʕa, w-Ṭāriʔ bil-istūdyo, maʕ is-sammāʕāt w-il-māyk.", "en": "And I'll be the presenter, with Ṭāriq in the studio, with the headphones and the microphone.", "s": "Manār"},
+          {"x": "خَطّ سَبْعة، كُلّ خَميس السّاعة سَبْعة. لا تْضَيّْعوه!", "tr": "khaṭṭ sabʕa, kull khamīs is-sāʕa sabʕa. la tḍayyʕūh!", "en": "Line 7, every Thursday at seven. Don't miss it!", "s": "Ṭāriq"}
+        ]
+      ],
+      "gloss": [
+        {"x": "ما خَلّيتونا", "tr": "mā khallētūna", "en": "you didn't let us"},
+        {"x": "رُكّاب زَمان", "tr": "rukkāb zamān", "en": "passengers from the old days"},
+        {"x": "رِكْبُه", "tr": "rikbo", "en": "rode it"},
+        {"x": "لا تْضَيّْعوه", "tr": "la tḍayyʕūh", "en": "don't miss it (to two or more)"},
+        {"x": "الْخِتْيارِيّة", "tr": "il-khityāriyye", "en": "old people"},
+        {"x": "صَفْحِة الْمَحَطّة", "tr": "ṣafḥit il-maḥaṭṭa", "en": "the station's page"}
+      ],
+      "questions": [
+        {"q": "When is Line 7 on?", "options": ["every Thursday at seven", "every Wednesday at seven", "every Thursday at midnight"], "answer": 0},
+        {"q": "What happened after the first episode?", "options": ["Nobody rang.", "The phone rang until midnight.", "The station stopped the programme."], "answer": 1},
+        {"q": "What does ʕal-hawa mbāshara mean here?", "options": ["recorded the day before", "live, as it happens", "out in the open air"], "answer": 1},
+        {"q": "Why didn't they stop after one episode?", "options": ["The listeners had their own stories about the bus.", "Manār wanted more old songs on the radio, every week.", "Abu Ṭāriq asked them to go on, every week."], "answer": 0},
+        {"q": "Who comes to the studio every week?", "options": ["a famous singer from the eighties", "a passenger from the old days", "a bus driver of today"], "answer": 1},
+        {"q": "What is the new segment about?", "options": ["the history of the buses of Amman", "old songs from the eighties", "things they should have said"], "answer": 2},
+        {"q": "Who should ring the station?", "options": ["people who rode line seven between 1988 and 2003", "people who drove buses in Amman before 2003, on any line", "anyone with an old radio at home"], "answer": 0},
+        {"q": "Who is next Thursday's guest?", "options": ["Imm Rāmi, again", "Abu Ṭāriq, with his tapes", "They don't know yet."], "answer": 2}
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-01-d",
+      "title": "If only",
+      "lines": [
+        {"x": "لَو عْرِفْت إِنُّه بِسَجِّل، كان حَكيت أَقَلّ.", "tr": "law ʕrift inno bisajjil, kān ḥakēt aʔall.", "en": "If I had known he was recording, I would have talked less."},
+        {"x": "لَو ما إِنْتي، ما كان في بَرْنامِج.", "tr": "law mā inti, mā kān fī barnāmij.", "en": "If it weren't for you, there wouldn't be a programme. (to a woman)"},
+        {"x": "كان لازِم أَسْأَلُه وين ساكِن.", "tr": "kān lāzim asʔalo wēn sākin.", "en": "I should have asked him where he lived."},
+        {"x": "كان مُمْكِن نْسَجِّل مَرّة تانْية.", "tr": "kān mumkin nsajjil marra tānye.", "en": "We could have recorded again."},
+        {"x": "يا ريت سَجَّلْت صوت سِتّي.", "tr": "yā rēt sajjalt ṣōt sitti.", "en": "If only I had recorded my grandmother's voice."},
+        {"x": "يا ريتْني مَعْكُم بِالِاسْتودْيو.", "tr": "yā rētni maʕkum bil-istūdyo.", "en": "I wish I were with you in the studio."},
+        {"x": "عَلى بالي أَسْمَع أُغْنِيّة قَديمة.", "tr": "ʕala bāli asmaʕ ughniyye ʔadīme.", "en": "I feel like listening to an old song."},
+        {"x": "بِآخِر فَقْرة، الْمُسْتَمْعين بِرِنّوا عَالْمَحَطّة.", "tr": "bi-ʔākhir faʔra, il-mustamʕīn birinnu ʕal-maḥaṭṭa.", "en": "In the last segment, the listeners ring the station."},
+        {"x": "ما خَطَر عَبالي إِنُّه هادا صوتُه.", "tr": "mā khaṭar ʕa-bāli inno hāda ṣōto.", "en": "It never occurred to me that this was his voice."},
+        {"x": "الْبَرْنامِج عَالْهَوا مْباشَرة كُلّ خَميس.", "tr": "il-barnāmij ʕal-hawa mbāshara kull khamīs.", "en": "The programme is live every Thursday."}
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-01-tr",
+      "title": "A message to the station",
+      "intro": "A listener's message to the station after the first episode of Line 7.",
+      "lines": [
+        {"en": "I used to take line seven to the university every morning in 1990.", "x": "كُنْت أَرْكَب خَطّ سَبْعة عَالْجامْعة كُلّ يوم الصُّبْح سَنِة تِسْعين.", "tr": "kunt arkab khaṭṭ sabʕa ʕal-jāmʕa kull yōm iṣ-ṣubḥ sanit tisʕīn.", "alts": ["سَنِة تِسْعين كُنْت أَرْكَب خَطّ سَبْعة عَالْجامْعة كُلّ يوم الصُّبْح.", "كُنْت بَرْكَب خَطّ سَبْعة عَالْجامْعة كُلّ يوم الصُّبْح سَنِة تِسْعين.", "كُنْت أَرْكَب خَطّ سَبْعة عَالْجامْعة كُلّ صُبْح سَنِة تِسْعين."], "altsTr": ["sanit tisʕīn kunt arkab khaṭṭ sabʕa ʕal-jāmʕa kull yōm iṣ-ṣubḥ.", "kunt barkab khaṭṭ sabʕa ʕal-jāmʕa kull yōm iṣ-ṣubḥ sanit tisʕīn.", "kunt arkab khaṭṭ sabʕa ʕal-jāmʕa kull ṣubḥ sanit tisʕīn."]},
+        {"en": "If I had known that the driver was recording, I would have told him my whole story.", "x": "لَو عْرِفْت إِنُّه الشّوفير بِسَجِّل، كان قُلْتِلُّه قُصّْتي كُلّْها.", "tr": "law ʕrift inno ish-shōfēr bisajjil, kān ʔultillo ʔuṣṣti kullha.", "alts": ["لَو عْرِفْت إِنُّه الشّوفير كان بِسَجِّل، كان قُلْتِلُّه قُصّْتي كُلّْها.", "لَو عْرِفْت إِنُّه الشّوفير بِسَجِّل، كان حَكيتْلُه قُصّْتي كُلّْها.", "لَو عْرِفْت إِنُّه الشّوفير بِسَجِّل، كُنْت قُلْتِلُّه قُصّْتي كُلّْها.", "لَو عْرِفْت إِنُّه الشّوفير بِسَجِّل، كان قُلْتِلُّه كُلّ قُصّْتي."], "altsTr": ["law ʕrift inno ish-shōfēr kān bisajjil, kān ʔultillo ʔuṣṣti kullha.", "law ʕrift inno ish-shōfēr bisajjil, kān ḥakētlo ʔuṣṣti kullha.", "law ʕrift inno ish-shōfēr bisajjil, kunt ʔultillo ʔuṣṣti kullha.", "law ʕrift inno ish-shōfēr bisajjil, kān ʔultillo kull ʔuṣṣti."]},
+        {"en": "I should have thanked him.", "x": "كان لازِم أَقُلُّه شُكْرا.", "tr": "kān lāzim aʔullo shukran."},
+        {"en": "If it weren't for my daughter, I would never have heard the programme.", "x": "لَو ما بِنْتي، ما كان سْمِعْت الْبَرْنامِج أَبَدا.", "tr": "law mā binti, mā kān smiʕt il-barnāmij abadan.", "alts": ["لَو ما بِنْتي، ما كُنْت سْمِعْت الْبَرْنامِج أَبَدا.", "لَو ما بِنْتي، ما كان سْمِعْت الْبَرْنامِج."], "altsTr": ["law mā binti, mā kunt smiʕt il-barnāmij abadan.", "law mā binti, mā kān smiʕt il-barnāmij."]},
+        {"en": "I wish my mother were alive and could hear it.", "x": "يا ريت إِمّي عايْشة وْتِسْمَعُه.", "tr": "yā rēt immi ʕāyshe w-tismaʕo.", "alts": ["يا ريت إِمّي كانَت عايْشة وْتِسْمَعُه.", "يا ريت كانَت إِمّي عايْشة وْتِسْمَعُه."], "altsTr": ["yā rēt immi kānat ʕāyshe w-tismaʕo.", "yā rēt kānat immi ʕāyshe w-tismaʕo."]},
+        {"en": "Thank you for the programme. I hope you stay on air for years.", "x": "شُكْرا عَالْبَرْنامِج. بَتْمَنّى تْضَلّوا عَالْهَوا سْنين.", "tr": "shukran ʕal-barnāmij. batmanna tḍallu ʕal-hawa snīn.", "alts": ["يِسْلَموا عَالْبَرْنامِج. بَتْمَنّى تْضَلّوا عَالْهَوا سْنين.", "شُكْرا عَالْبَرْنامِج. يا ريت تْضَلّوا عَالْهَوا سْنين."], "altsTr": ["yislamu ʕal-barnāmij. batmanna tḍallu ʕal-hawa snīn.", "shukran ʕal-barnāmij. yā rēt tḍallu ʕal-hawa snīn."]}
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-01-b",
+      "title": "My grandmother's voice",
+      "sents": [
+        {"x": "سِتّي ماتَت قَبْل خَمْس سْنين.", "tr": "sitti mātat ʔabl khams snīn.", "en": "My grandmother died five years ago."},
+        {"x": "لَمّا كُنْت زْغيرة، كُنْت أَنام عِنْدْها كُلّ جُمْعة.", "tr": "lamma kunt zghīre, kunt anām ʕindha kull jumʕa.", "en": "When I was small, I used to sleep at her house every Friday."},
+        {"x": "كانَت تِحْكي أَحْلى قُصَص عَن زَمان، وْتْغَنّيلي قَبْل النّوم.", "tr": "kānat tiḥki aḥla ʔuṣaṣ ʕan zamān, w-tghannīli ʔabl in-nōm.", "en": "She used to tell the best stories about the old days, and sing to me before I went to sleep."},
+        {"x": "بَسّ أَنا ما سَجَّلْت صوتْها أَبَدا. كان مُمْكِن أَسَجِّلْها بِالْجَوّال بِدَقيقة.", "tr": "bass ana mā sajjalt ṣōtha abadan. kān mumkin asajjilha bil-jawwāl bi-daʔīʔa.", "en": "But I never recorded her voice. I could have recorded her on my phone in a minute."},
+        {"x": "لَو سَجَّلْتُه، كان وْلادي هَسّا بِعْرِفوا صوتْها.", "tr": "law sajjalto, kān wlādi hassa biʕrifu ṣōtha.", "en": "If I had recorded it, my children would know her voice now."},
+        {"x": "كان لازِم أَسْأَلْها عَن طُفولِتْها، وْعَن أَهِلْها.", "tr": "kān lāzim asʔalha ʕan ṭufūlitha, w-ʕan ahilha.", "en": "I should have asked her about her childhood, and about her family."},
+        {"x": "هَسّا ما في حَدا أَسْأَلُه. عِنْدي صُوَرْها بَسّ، وِالصُّوَر ما بِتِحْكي.", "tr": "hassa mā fī ḥada asʔalo. ʕindi ṣuwarha bass, w-iṣ-ṣuwar mā bitiḥki.", "en": "Now there's nobody to ask. I only have her photos, and photos don't talk."},
+        {"x": "يا ريت أَسْمَع صوتْها مَرّة وَحْدة بَسّ.", "tr": "yā rēt asmaʕ ṣōtha marra waḥde bass.", "en": "If only I could hear her voice just once."},
+        {"x": "عَشان هيك، سَجّْلوا أَهْلْكُم هَسّا.", "tr": "ʕashān hēk, sajjlu ahlkum hassa.", "en": "So record your families now."}
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-01-sc",
+      "title": "At Abu Jamīl's stall",
+      "speaker": "Abu Jamīl",
+      "brief": "You are Emma, at Abu Jamīl's vegetable stall on Wednesday morning, with tape thirty five on your phone. Abu Jamīl is seventy, warm and a little shy. Answer as yourself, a woman, and talk to him as to a man.",
+      "turns": [
+        {"npc": "صَباح الْخير يا بِنْتي. مِن وين جِبْتي هادا الصّوت؟", "npcEn": "Good morning, my girl. Where did you get that voice from?", "tr": "ṣabāḥ il-khēr yā binti. min wēn jibti hāda iṣ-ṣōt?", "intent": "Say it's one of Abu Ṭāriq's tapes, tape thirty five.", "accept": ["مِن شَرايِط أَبو طارِق، شَريط خَمْسة وْتَلاتين.", "هادا شَريط خَمْسة وْتَلاتين، مِن شَرايِط أَبو طارِق.", "مِن شَريط خَمْسة وْتَلاتين، يا عَمّي. أَبو طارِق سَجَّلُه."], "acceptTr": ["min sharāyiṭ Abu Ṭāriʔ, sharīṭ khamse w-talātīn.", "hāda sharīṭ khamse w-talātīn, min sharāyiṭ Abu Ṭāriʔ.", "min sharīṭ khamse w-talātīn, yā ʕammi. Abu Ṭāriʔ sajjalo."], "require": [
+          {"label": "tape: sharīṭ", "type": "contains", "any": ["شَريط", "شَرايِط"]},
+          {"label": "thirty five: khamse w-talātīn", "type": "contains", "any": ["وْتَلاتين", "تَلاتين"]}
+        ], "free": true},
+        {"npc": "يا اللَّه... وْأَيّ سَنة؟", "npcEn": "Goodness... and which year?", "tr": "yā alla... w-ʔayy sane?", "intent": "Say it's from 1988, from Ṣweileh.", "accept": ["تَمانْية وْتَمانين، مِن صْويلِح.", "سَنِة تَمانْية وْتَمانين، بِصْويلِح.", "مِن سَنِة تَمانْية وْتَمانين، يا عَمّي. صْويلِح."], "acceptTr": ["tamānye w-tamānīn, min Ṣwēliḥ.", "sanit tamānye w-tamānīn, bi-Ṣwēliḥ.", "min sanit tamānye w-tamānīn, yā ʕammi. Ṣwēliḥ."], "require": [
+          {"label": "1988: tmānye w-tamānīn", "type": "contains", "any": ["وْتَمانين", "تَمانين"]}
+        ], "free": true},
+        {"npc": "تَمانْية وْتَمانين... كُنْت أَرْكَب مَعُه كُلّ يوم السّاعة سِتّة.", "npcEn": "1988... I used to ride with him every day at six.", "tr": "tamānye w-tamānīn... kunt arkab maʕo kull yōm is-sāʕa sitte.", "intent": "Ask him what he would have said if he had known Abu Ṭāriq was recording.", "accept": ["لَو عْرِفْت إِنُّه بِسَجِّل، شو كان حَكيت؟", "لَو عْرِفْت إِنُّه بِسَجِّل، شو كان قُلْت؟", "شو كان حَكيت لَو عْرِفْت إِنُّه بِسَجِّل؟", "يا عَمّي، لَو عْرِفْت إِنُّه أَبو طارِق بِسَجِّل، شو كان قُلْتِلُّه؟"], "acceptTr": ["law ʕrift inno bisajjil, shū kān ḥakēt?", "law ʕrift inno bisajjil, shū kān ʔult?", "shū kān ḥakēt law ʕrift inno bisajjil?", "yā ʕammi, law ʕrift inno Abu Ṭāriʔ bisajjil, shū kān ʔultillo?"], "require": [
+          {"label": "if: law", "type": "contains", "any": ["لَو"]},
+          {"label": "would have: kān", "type": "contains", "any": ["كان"]},
+          {"label": "you knew, to a man: ʕrift", "type": "contains", "any": ["عْرِفْت", "عارِف"]}
+        ], "free": true},
+        {"npc": "كان قُلْتِلُّه شُكْرا. كان يِسْتَنّاني كُلّ يوم، حَتّى لَو تْأَخَّرْت.", "npcEn": "I would have said thank you to him. He waited for me every day, even if I was late.", "tr": "kān ʔultillo shukran. kān yistannāni kull yōm, ḥatta law tʔakhkhart.", "intent": "Tell him he can still say it: invite him to the studio on Thursday.", "accept": ["لِسّا بِتِقْدَر تْقولُّه! تَعال عَالِاسْتودْيو يوم الْخَميس.", "تَعال عَالِاسْتودْيو يوم الْخَميس، وْقُلُّه شُكْرا عَالْهَوا.", "بِتِقْدَر تْقولُّه هَسّا. تَعال عَالْمَحَطّة يوم الْخَميس!"], "acceptTr": ["lissa bitiʔdar tʔullo! taʕāl ʕal-istūdyo yōm il-khamīs.", "taʕāl ʕal-istūdyo yōm il-khamīs, w-ʔullo shukran ʕal-hawa.", "bitiʔdar tʔullo hassa. taʕāl ʕal-maḥaṭṭa yōm il-khamīs!"], "require": [
+          {"label": "come, to a man: taʕāl", "type": "contains", "any": ["تَعال"]},
+          {"label": "the studio or the station", "type": "contains", "any": ["عَالِاسْتودْيو", "الِاسْتودْيو", "بِالِاسْتودْيو", "عَالْمَحَطّة", "الْمَحَطّة", "لَلْمَحَطّة"]}
+        ], "free": true},
+        {"npc": "أَنا؟ عَالرّادْيو؟ لا يا بِنْتي. كان لازِم حَدا يْقُلّي قَبْل. أَنا عِنْدي بَسْطة، مِش مايْك.", "npcEn": "Me? On the radio? No, my girl. Somebody should have told me before. I've got a stall, not a microphone.", "tr": "ana? ʕar-rādyo? lā yā binti. kān lāzim ḥada yʔulli ʔabl. ana ʕindi basṭa, mish māyk.", "intent": "Ask him again, politely: say you hope he comes, because Abu Ṭāriq would be very happy.", "accept": ["يا ريت تيجي، يا عَمّي. أَبو طارِق رَح يْكون مَبْسوط كْتير.", "بَتْمَنّى تيجي يا عَمّي، لَإِنُّه أَبو طارِق رَح يْكون مَبْسوط كْتير.", "يا عَمّي، يا ريت تيجي. أَبو طارِق رَح يِفْرَح كْتير."], "acceptTr": ["yā rēt tīji, yā ʕammi. Abu Ṭāriʔ raḥ ykūn mabsūṭ ktīr.", "batmanna tīji yā ʕammi, laʔinno Abu Ṭāriʔ raḥ ykūn mabsūṭ ktīr.", "yā ʕammi, yā rēt tīji. Abu Ṭāriʔ raḥ yifraḥ ktīr."], "require": [
+          {"label": "a wish: yā rēt or batmanna", "type": "contains", "any": ["ريت", "بَتْمَنّى"]},
+          {"label": "you come, to a man: tīji", "type": "contains", "any": ["تيجي"]}
+        ], "free": true},
+        {"npc": "عَشان أَبو طارِق... ماشي، باجي.", "npcEn": "For Abu Ṭāriq's sake... all right, I'll come.", "tr": "ʕashān Abu Ṭāriʔ... māshi, bāji.", "intent": "Thank him, and say Ṭāriq will ring him today.", "accept": ["يِسْلَموا يا عَمّي! طارِق رَح يْرِنّ عَليك الْيوم.", "شُكْرا كْتير! طارِق رَح يِتِّصِل فيك الْيوم.", "شُكْرا يا عَمّي. الْيوم طارِق رَح يْرِنّ عَليك."], "acceptTr": ["yislamu yā ʕammi! Ṭāriʔ raḥ yrinn ʕalēk il-yōm.", "shukran ktīr! Ṭāriʔ raḥ yittiṣil fīk il-yōm.", "shukran yā ʕammi. il-yōm Ṭāriʔ raḥ yrinn ʕalēk."], "require": [
+          {"label": "thanks", "type": "contains", "any": ["شُكْرا", "يِسْلَموا", "يِسْلَمو"]},
+          {"label": "Ṭāriq will: raḥ", "type": "contains", "any": ["رَح"]}
+        ], "free": true},
+        {"npc": "وْخُدي هاي الْبَنْدورة لَإِمّ طارِق. هِدِيّة.", "npcEn": "And take these tomatoes for Umm Ṭāriq. A present.", "tr": "w-khudi hāy il-bandōra la-ʔImm Ṭāriʔ. hidiyye.", "intent": "Thank him for the tomatoes and say goodbye.", "accept": ["يِسْلَموا إيديك يا عَمّي! مَع السَّلامة.", "شُكْرا يا عَمّي، يِسْلَموا. مَع السَّلامة.", "يِسْلَموا يا عَمّي! نْشوفَك يوم الْخَميس، مَع السَّلامة."], "acceptTr": ["yislamu īdēk yā ʕammi! maʕ is-salāme.", "shukran yā ʕammi, yislamu. maʕ is-salāme.", "yislamu yā ʕammi! nshūfak yōm il-khamīs, maʕ is-salāme."], "require": [
+          {"label": "thanks", "type": "contains", "any": ["شُكْرا", "يِسْلَموا", "يِسْلَمو"]},
+          {"label": "goodbye: maʕ is-salāme", "type": "contains", "any": ["السَّلامة", "باي"]}
+        ], "free": true}
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-01-k",
+      "title": "Regrets and wishes",
+      "brief": "Answer Jūd, Khālid, Umm Ṭāriq and Hāla, give Abu Ṭāriq a short talk, then do the role play with Yazan. Say what would have happened, what you should have done, and what you wish. Two or three sentences each, more for the talk.",
+      "prompts": [
+        {"x": "إيمّا، شو كان لازِم تِتْعَلَّمي لَمّا كُنْتي زْغيرة، وْما تْعَلَّمْتي؟", "tr": "Ēmma, shū kān lāzim titʕallami lamma kunti zghīre, w-mā tʕallamti?", "en": "Emma, what should you have learnt when you were small, and didn't? (to a woman)", "s": "Jūd", "hints": ["كان لازِم أَتْعَلَّم ...", "يا ريت تْعَلَّمْت ..."], "hintsTr": ["kān lāzim atʕallam ...", "yā rēt tʕallamt ..."], "model": [{"x": "كان لازِم أَتْعَلَّم موسيقى. إِمّي كانَت بِدّْها، بَسّ أَنا رَفَضْت. يا ريت سْمِعْت كَلامْها!", "tr": "kān lāzim atʕallam mūsīqa. immi kānat biddha, bass ana rafaḍt. yā rēt smiʕt kalāmha!", "en": "I should have learnt music. My mother wanted me to, but I refused. If only I had listened to her!"}], "model2": [{"x": "يا ريت تْعَلَّمْت أَسْبَح مْنيح. لَو تْعَلَّمْت، كان سَبَحْت بِالْعَقَبة كُلّ يوم.", "tr": "yā rēt tʕallamt asbaḥ mnīḥ. law tʕallamt, kān sabaḥt bil-ʕAʔabe kull yōm.", "en": "I wish I had learnt to swim properly. If I had, I would have swum every day in Aqaba."}]},
+        {"x": "احْكيلي عَن فُرْصة ضَيَّعْتيها. شو كان صار لَو أَخَدْتيها؟", "tr": "iḥkīli ʕan furṣa ḍayyaʕtīha. shū kān ṣār law akhadtīha?", "en": "Tell me about a chance you missed. What would have happened if you had taken it? (to a woman)", "s": "Khālid", "hints": ["مَرّة كان عِنْدي فُرْصة ...، بَسّ ...", "لَو ...، كان ..."], "hintsTr": ["marra kān ʕindi furṣa ..., bass ...", "law ..., kān ..."], "model": [{"x": "قَبْل خَمْس سْنين كان عِنْدي فُرْصة أَشْتْغِل بِلَنْدَن، بَسّ رَفَضْت. لَو رُحْت، ما كان جيت عَلى عَمّان. وَاللَّه مِش نَدْمانة!", "tr": "ʔabl khams snīn kān ʕindi furṣa ashtghil bi-Landan, bass rafaḍt. law ruḥt, mā kān jīt ʕala ʕammān. walla mish nadmāne!", "en": "Five years ago I had a chance to work in London, but I turned it down. If I had gone, I wouldn't have come to Amman. Honestly, I don't regret it!"}], "model2": [{"x": "مَرّة كان في فُرْصة أَتْعَلَّم أَسوق، بَسّ ضَيَّعْتْها. لَو تْعَلَّمْت، كان سُقْت هون بِعَمّان.", "tr": "marra kān fī furṣa atʕallam asūʔ, bass ḍayyaʕtha. law tʕallamt, kān suʔt hōn bi-ʕammān.", "en": "Once there was a chance to learn to drive, but I missed it. If I had learnt, I would have driven here in Amman."}]},
+        {"x": "شو كان لازِم تِعْمَلي الْأُسْبوع اللّي فات، وْما عِمِلْتيه؟", "tr": "shū kān lāzim tiʕmali il-ʔusbūʕ illi fāt, w-mā ʕimiltīh?", "en": "What should you have done last week, and didn't? (to a woman)", "s": "Umm Ṭāriq", "hints": ["كان لازِم ...", "ما كان لازِم ..."], "hintsTr": ["kān lāzim ...", "mā kān lāzim ..."], "model": [{"x": "كان لازِم أَرِنّ عَلى إِمّي. كانَت تَعْبانة، وْأَنا رَنّيت مَرّة وَحْدة بَسّ. وْما كان لازِم أَسْهَر لَلسّاعة وَحْدة كُلّ ليلة!", "tr": "kān lāzim arinn ʕala immi. kānat taʕbāne, w-ʔana rannēt marra waḥde bass. w-mā kān lāzim ashar las-sāʕa waḥde kull lēle!", "en": "I should have rung my mother. She was tired, and I only rang once. And I shouldn't have stayed up until one every night!"}], "model2": [{"x": "كان لازِم أَعْمَل تَماريني كُلّ يوم، زَيّ ما بَقول لَلْمَرْضى. وْما عِمِلْتْها أَبَدا!", "tr": "kān lāzim aʕmal tamārīni kull yōm, zayy ma baʔūl lal-marḍa. w-mā ʕimiltha abadan!", "en": "I should have done my exercises every day, as I tell my patients. And I never did them!"}]},
+        {"x": "إيمّا، رَح تِرْجَعي عَلى بْريسْتول بَعْد سَنة؟ لَو أَنا مَكانِك، بَضَلّ!", "tr": "Ēmma, raḥ tirjaʕi ʕala Brīstōl baʕd sane? law ana makānik, baḍall!", "en": "Emma, are you going back to Bristol after a year? If I were you, I'd stay! (to a woman)", "s": "Hāla", "hints": ["بِصَراحة، ...", "يا ريت أَقْدَر ..."], "hintsTr": ["bi-ṣarāḥa, ...", "yā rēt aʔdar ..."], "model": [{"x": "بِصَراحة، ما بَعْرِف. إِمّي بِدّْها أَرْجَع، بَسّ أَنا مَبْسوطة هون. يا ريت أَقْدَر أَضَلّ سَنة كَمان.", "tr": "bi-ṣarāḥa, mā baʕrif. immi biddha arjaʕ, bass ana mabsūṭa hōn. yā rēt aʔdar aḍall sane kamān.", "en": "Honestly, I don't know. My mother wants me to go back, but I'm happy here. I wish I could stay another year."}], "model2": [{"x": "لا، مِش رَح أَرْجَع هَسّا. لَو رْجِعْت، بَنْدَم. أَنا مَبْسوطة هون!", "tr": "lā, mish raḥ arjaʕ hassa. law rjiʕt, bandam. ana mabsūṭa hōn!", "en": "No, I'm not going back now. If I went back, I'd regret it. I'm happy here!"}]},
+        {"x": "احْكيلي عَن إِشي عِمِلْتيه وْمَبْسوطة إِنِّك عِمِلْتيه، وْإِشي نَدْمانة عَليه. ليش؟", "tr": "iḥkīli ʕan ishi ʕimiltīh w-mabsūṭa innik ʕimiltīh, w-ʔishi nadmāne ʕalē. lēsh?", "en": "Monologue: tell me about something you did and are glad you did, and something you regret. Why? (to a woman)", "s": "Abu Ṭāriq", "hints": ["أَنا مَبْسوطة إِنّي ...، لَإِنُّه ...", "بَسّ نَدْمانة إِنّي ...", "كان لازِم ..."], "hintsTr": ["ana mabsūṭa inni ..., laʔinno ...", "bass nadmāne inni ...", "kān lāzim ..."], "model": [{"x": "أَنا مَبْسوطة إِنّي جيت عَلى عَمّان. تْعَلَّمْت عَرَبي، وْصار عِنْدي عيلة تانْية هون. بَسّ نَدْمانة إِنّي ما زُرْت أَهْلي بِالصّيف. كان لازِم أَروح أَشوفْهُم.", "tr": "ana mabsūṭa inni jīt ʕala ʕammān. tʕallamt ʕarabi, w-ṣār ʕindi ʕēle tānye hōn. bass nadmāne inni mā zurt ahli biṣ-ṣēf. kān lāzim arūḥ ashūfhum.", "en": "I'm glad I came to Amman. I've learnt Arabic, and I've got a second family here. But I regret not visiting my family in the summer. I should have gone to see them."}], "model2": [{"x": "مَبْسوطة إِنّي دَرَسْت عِلاج طَبيعي. بَحِبّ شُغْلي كْتير. بَسّ نَدْمانة إِنّي ما تْعَلَّمْت عَرَبي بَكّير. لَو تْعَلَّمْت، كان فْهِمْت أَغاني جود مِن أَوَّل يوم!", "tr": "mabsūṭa inni darast ʕilāj ṭabīʕi. baḥibb shughli ktīr. bass nadmāne inni mā tʕallamt ʕarabi bakkīr. law tʕallamt, kān fhimt aghāni Jūd min awwal yōm!", "en": "I'm glad I studied physiotherapy. I love my work. But I regret not learning Arabic earlier. If I had, I would have understood Jūd's songs from the first day!"}]},
+        {"x": "رَفَضْت شُغْل بِفُنْدُق بِالْعَقَبة. الرّاتِب كان مْنيح، بَسّ بَعيد عَن أَهْلي. هَسّا نَدْمان.", "tr": "rafaḍt shughl bi-funduʔ bil-ʕAʔabe. ir-rātib kān mnīḥ, bass baʕīd ʕan ahli. hassa nadmān.", "en": "Role play: Yazan, a friend: I turned down a job at a hotel in Aqaba. The salary was good, but it's far from my family. Now I regret it. Say what you would have done, and what he could still do.", "s": "Yazan", "hints": ["لَو أَنا مَكانَك، ...", "لِسّا بِتِقْدَر ..."], "hintsTr": ["law ana makānak, ...", "lissa bitiʔdar ..."], "model": [{"x": "لَو أَنا مَكانَك، كان رُحْت. بَسّ لا تِزْعَل! لِسّا بِتِقْدَر تْرِنّ عَلى الْفُنْدُق وْتِسْأَل. يِمْكِن الشُّغْل لِسّا فاضي.", "tr": "law ana makānak, kān ruḥt. bass la tizʕal! lissa bitiʔdar trinn ʕala il-funduʔ w-tisʔal. yimkin ish-shughl lissa fāḍi.", "en": "If I were you, I would have gone. But don't be upset! You can still ring the hotel and ask. Maybe the job is still free."}], "model2": [{"x": "وَاللَّه، أَنا كَمان كان رَفَضْت. أَهْلَك أَهَمّ مِن الرّاتِب. وْبِتِقْدَر تْدَوِّر عَلى شُغْل بِعَمّان.", "tr": "walla, ana kamān kān rafaḍt. ahlak ahamm min ir-rātib. w-bitiʔdar tdawwir ʕala shughl bi-ʕammān.", "en": "Honestly, I would have said no too. Your family is more important than the salary. And you can look for a job in Amman."}]}
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-01-w1",
+      "title": "A reply to Manār",
+      "prompt": "Under Manār's post about the weekly Line 7, write a reply: say what you would have asked the driver if you had ridden line seven, and one thing you wish you had recorded in your own family.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["يِسْلَموا عَالْبَرْنامِج!", "لَو رْكِبْت خَطّ سَبْعة، كان سَأَلْت الشّوفير ...", "بِعيلْتي، ...", "يا ريت سَجَّلْت ...", "كان لازِم ...", "بَتْمَنّالْكُم ..."],
+      "checks": [
+        {"label": "if: law", "type": "contains", "any": ["لَو"]},
+        {"label": "would have or should have: kān", "type": "contains", "any": ["كان"]},
+        {"label": "a wish: yā rēt", "type": "contains", "any": ["ريت", "ريتْني"]}
+      ],
+      "model": "يِسْلَموا عَالْبَرْنامِج يا مَنار! سْمِعْت الْحَلْقة الْأولى بِالسَّيّارة، وْحَبّيتْها كْتير. بَعْد الْحَلْقة، رَنّيت عَلى إِمّي، وْحَكينا ساعة عَن سِتّي. أَنا ما رْكِبْت خَطّ سَبْعة أَبَدا، بَسّ لَو رْكِبْت، كان سَأَلْت الشّوفير: شو أَحْلى قُصّة سْمِعْتْها بِالْباص؟ وْكان طَلَبْت مِنُّه يْسَجِّلْني كَمان! بِعيلْتي، سِتّي كانَت تْغَنّي أَغاني قَديمة لَمّا كُنّا نْزورْها. يا ريت سَجَّلْت صوتْها. لَو سَجَّلْتْها، كان حَطّيت أَغانيها عَالْجَوّال، وْسْمِعْتْها بِالسَّيّارة. هَسّا بَعْرِف بَسّ أُغْنِيّة وَحْدة مِن أَغانيها، وْما بَعْرِف كُلّ الْكَلام. كان لازِم أَسَجِّلْها لَمّا كان في وَقْت. بَتْمَنّالْكُم كُلّ النَّجاح، وْبَسْتَنّى الْخَميس الْجاي! وْيِسْلَموا لَأَبو طارِق كَمان!",
+      "modelTr": "yislamu ʕal-barnāmij yā Manār! smiʕt il-ḥalʔa il-ʔūla bis-sayyāra, w-ḥabbētha ktīr. baʕd il-ḥalʔa, rannēt ʕala immi, w-ḥakēna sāʕa ʕan sitti. ana mā rkibt khaṭṭ sabʕa abadan, bass law rkibt, kān saʔalt ish-shōfēr: shū aḥla ʔuṣṣa smiʕtha bil-bāṣ? w-kān ṭalabt minno ysajjilni kamān! bi-ʕēlti, sitti kānat tghanni aghāni ʔadīme lamma kunna nzūrha. yā rēt sajjalt ṣōtha. law sajjaltha, kān ḥaṭṭēt aghānīha ʕal-jawwāl, w-smiʕtha bis-sayyāra. hassa baʕrif bass ughniyye waḥde min aghānīha, w-mā baʕrif kull il-kalām. kān lāzim asajjilha lamma kān fī waʔt. batmannālkum kull in-najāḥ, w-bastanna il-khamīs il-jāy! w-yislamu la-ʔAbu Ṭāriʔ kamān!"
+    },
+    {
+      "id": "b1-01-w2",
+      "title": "A voice note to an old friend",
+      "prompt": "Write the script of a voice note to an old friend: something you should have said to them years ago, what would be different now, and a wish for the future.",
+      "minWords": 100,
+      "maxWords": 150,
+      "plan": ["أَهْلين يا ...، كيفَك؟", "صارْلي زَمان بِدّي أَحْكيلَك ...", "قَبْل ... سْنين ...", "كان لازِم أَقولَّك ...", "لَو ...، كان ...", "يا ريت ...", "بَتْمَنّالَك ..."],
+      "checks": [
+        {"label": "should have: kān lāzim", "type": "contains", "any": ["لازِم"]},
+        {"label": "if: law", "type": "contains", "any": ["لَو"]},
+        {"label": "a wish: yā rēt or batmanna", "type": "contains", "any": ["ريت", "ريتْني", "بَتْمَنّى", "بَتْمَنّالَك", "بَتْمَنّالِك"]}
+      ],
+      "model": "أَهْلين يا صاحْبْتي، كيفِك؟ صارْلي زَمان بِدّي أَحْكيلِك إِشي. قَبْل عَشْر سْنين، لَمّا كُنّا بِالْجامْعة، كُنّا نِقْعُد بِالْقَهْوة جَنْب الْجامْعة كُلّ يوم، وْنِحْكي لَنُصّ اللّيل. إِنْتي ساعَدْتيني كْتير بِسَنة صَعْبة، وْأَنا ما قُلْتِلِّك شُكْرا. كان لازِم أَقُلِّك. وْلَمّا سافَرْتي، ما وَدَّعْتِك، لَإِنّي كُنْت زَعْلانة مِنِّك عَشان إِشي زْغير. هَسّا نَدْمانة. ما كان لازِم أَزْعَل مِنِّك عَشان إِشي زْغير هيك. لَو وَدَّعْتِك، كان ضَلّينا صْحاب، وْكان حَكينا كُلّ أُسْبوع. خْسارة السّْنين اللّي ضاعَت. هَسّا عِنْدي بِنْت زْغيرة، وْبَحْكيلْها عَنِّك. بَعْرِف إِنُّه صار زَمان، بَسّ يا ريت نِرْجَع نِحْكي زَيّ زَمان. أَنا هَسّا بِعَمّان، وْإِذا جيتي عَالْأُرْدُن، بِدّي أَشوفِك. بَتْمَنّالِك كُلّ الْخير، وْيا ريت أَسْمَع صوتِك قَريب.",
+      "modelTr": "ahlēn yā ṣāḥbti, kīfik? ṣārli zamān biddi aḥkīlik ishi. ʔabl ʕashr snīn, lamma kunna bil-jāmʕa, kunna niʔʕud bil-ʔahwe janb il-jāmʕa kull yōm, w-niḥki la-nuṣṣ il-lēl. inti sāʕadtīni ktīr bi-sane ṣaʕbe, w-ʔana mā ʔultillik shukran. kān lāzim aʔullik. w-lamma sāfarti, mā waddaʕtik, laʔinni kunt zaʕlāne minnik ʕashān ishi zghīr. hassa nadmāne. mā kān lāzim azʕal minnik ʕashān ishi zghīr hēk. law waddaʕtik, kān ḍallēna ṣḥāb, w-kān ḥakēna kull usbūʕ. khsāra is-snīn illi ḍāʕat. hassa ʕindi bint zghīre, w-baḥkīlha ʕannik. baʕrif inno ṣār zamān, bass yā rēt nirjaʕ niḥki zayy zamān. ana hassa bi-ʕammān, w-ʔiza jīti ʕal-ʔurdun, biddi ashūfik. batmannālik kull il-khēr, w-yā rēt asmaʕ ṣōtik ʔarīb."
+    }
+  ],
+  "test": [
+    {"lesson": "b1-01-l1", "kind": "choose", "q": "If I had heard him, I would have understood.", "options": ["إِذا بَسْمَعُه، كان فْهِمْت.", "لَو سْمِعْتُه، كان فْهِمْت.", "لَو سْمِعْتُه، رَح أَفْهَم."], "optionsTr": ["iza basmaʕo, kān fhimt.", "law smiʕto, kān fhimt.", "law smiʕto, raḥ afham."], "answer": 1, "why": "law + the past, kān + the past."},
+    {"lesson": "b1-01-l1", "kind": "gap", "q": "كان ___ نِرْكَب تَكْسي.", "qTr": "kān ___ nirkab taksi.", "x": "مُمْكِن", "tr": "mumkin", "en": "We could have taken a taxi.", "why": "Could have: kān mumkin."},
+    {"lesson": "b1-01-l1", "kind": "type", "en": "I should have said no.", "x": "كان لازِم أَقول لا.", "tr": "kān lāzim aʔūl lā.", "alts": ["كان لازِم أَرْفُض."], "altsTr": ["kān lāzim arfuḍ."], "why": "kān lāzim + the present with no b-."},
+    {"lesson": "b1-01-l1", "kind": "fix", "bad": "كان لازِم بِتْرِنّي عَلَيّ.", "badTr": "kān lāzim bitrinni ʕalayy.", "x": "كان لازِم تْرِنّي عَلَيّ.", "tr": "kān lāzim trinni ʕalayy.", "en": "You should have rung me. (to a woman)", "why": "After lāzim, no b-."},
+    {"lesson": "b1-01-l1", "kind": "choose", "q": "What does he say about his brother?", "x": "لَو ما أَخوي، كان خْسِرْت الْمَحَلّ.", "tr": "law mā akhūy, kān khsirt il-maḥall.", "options": ["His brother lost the shop last year.", "Thanks to his brother, he didn't lose the shop.", "He and his brother bought a shop together."], "answer": 1, "why": "law mā akhūy = if it weren't for my brother."},
+    {"lesson": "b1-01-l1", "kind": "type", "en": "If it weren't for you, I would have got lost. (to a man)", "x": "لَو ما إِنْتَ، كان ضِعْت.", "tr": "law mā inta, kān ḍiʕt.", "alts": ["لَو ما إِنْتَ، كُنْت ضِعْت."], "altsTr": ["law mā inta, kunt ḍiʕt."], "why": "law mā + a person; I got lost: ḍiʕt."},
+    {"lesson": "b1-01-l1", "kind": "order", "en": "If I were you, I'd take the chance. (to a woman)", "x": "لَو أَنا مَكانِك باخُد الْفُرْصة", "tr": "law ana makānik bākhud il-furṣa"},
+    {"lesson": "b1-01-l1", "kind": "choose", "q": "Why is he hungry?", "x": "لَو أَكَلْت الصُّبْح، ما كُنْت جوعان هَسّا.", "tr": "law akalt iṣ-ṣubḥ, mā kunt jūʕān hassa.", "options": ["He ate too much this morning.", "There's no food at home.", "He didn't eat this morning."], "answer": 2, "why": "law akalt iṣ-ṣubḥ = if I had eaten this morning: he didn't."},
+    {"lesson": "b1-01-l2", "kind": "choose", "q": "If only you were here. (to a woman)", "options": ["يا ريت كُنْتي هون.", "يا ريت بِتْكوني هون.", "يا ريت بِتْكون هون."], "optionsTr": ["yā rēt kunti hōn.", "yā rēt bitkūni hōn.", "yā rēt bitkūn hōn."], "answer": 0, "why": "If only it were: yā rēt + kān, here kunti."},
+    {"lesson": "b1-01-l2", "kind": "gap", "q": "يا ريت ما ___ الشَّريط.", "qTr": "yā rēt mā ___ ish-sharīṭ.", "x": "ضَيَّعْت", "tr": "ḍayyaʕt", "en": "I wish I hadn't lost the tape.", "why": "I lost: ḍayyaʕt."},
+    {"lesson": "b1-01-l2", "kind": "type", "en": "I hope you come back safely. (to a man)", "x": "بَتْمَنّى تِرْجَع بِالسَّلامة.", "tr": "batmanna tirjaʕ bis-salāme.", "alts": ["يا ريت تِرْجَع بِالسَّلامة."], "altsTr": ["yā rēt tirjaʕ bis-salāme."], "why": "batmanna + the present with no b-."},
+    {"lesson": "b1-01-l2", "kind": "fix", "bad": "يا ريت بِتيجي بُكْرة.", "badTr": "yā rēt bitīji bukra.", "x": "يا ريت تيجي بُكْرة.", "tr": "yā rēt tīji bukra.", "en": "I hope you come tomorrow. (to a man)", "why": "After yā rēt, no b-."},
+    {"lesson": "b1-01-l2", "kind": "choose", "q": "What does she remember?", "x": "لَمّا كُنْت زْغيرة، كانَت سِتّي تْغَنّيلي كُلّ ليلة.", "tr": "lamma kunt zghīre, kānat sitti tghannīli kull lēle.", "options": ["a song on the radio every night", "her grandmother's stories about the old days", "her grandmother singing to her at night"], "answer": 2, "why": "tghannīli kull lēle = sang to me every night."},
+    {"lesson": "b1-01-l2", "kind": "type", "en": "It crossed my mind to ring you. (to a woman)", "x": "خَطَر عَبالي أَرِنّ عَليكي.", "tr": "khaṭar ʕa-bāli arinn ʕalēki.", "alts": ["خَطَر عَبالي أَتِّصِل فيكي."], "altsTr": ["khaṭar ʕa-bāli attiṣil fīki."], "why": "It crossed my mind: khaṭar ʕa-bāli."},
+    {"lesson": "b1-01-l2", "kind": "order", "en": "I'd been meaning to visit you for ages. (to a man)", "x": "كان عَلى بالي أَزورَك مِن زَمان", "tr": "kān ʕala bāli azūrak min zamān"},
+    {"lesson": "b1-01-l3", "kind": "choose", "q": "The listeners rang until midnight.", "options": ["الْمُسْتَمْعين غَنّوا لَنُصّ اللّيل.", "الْمُسْتَمْعين رَنّوا لَنُصّ اللّيل.", "الْمُذيعة رَنَّت لَنُصّ اللّيل."], "optionsTr": ["il-mustamʕīn ghannu la-nuṣṣ il-lēl.", "il-mustamʕīn rannu la-nuṣṣ il-lēl.", "il-muzīʕa rannat la-nuṣṣ il-lēl."], "answer": 1, "why": "The listeners: il-mustamʕīn; rang: rannu."},
+    {"lesson": "b1-01-l3", "kind": "gap", "q": "الْمُغَنّي ___ أُغْنِيّة قَديمة عَالْهَوا.", "qTr": "il-mughanni ___ ughniyye ʔadīme ʕal-hawa.", "x": "غَنّى", "tr": "ghanna", "en": "The singer sang an old song on air.", "why": "He sang: ghanna."},
+    {"lesson": "b1-01-l3", "kind": "type", "en": "The programme has a new segment.", "x": "الْبَرْنامِج فيه فَقْرة جْديدة.", "tr": "il-barnāmij fī faʔra jdīde.", "alts": ["في فَقْرة جْديدة بِالْبَرْنامِج."], "altsTr": ["fī faʔra jdīde bil-barnāmij."], "why": "A segment: faʔra."},
+    {"lesson": "b1-01-l3", "kind": "choose", "q": "How did the episode go?", "x": "الْحَلْقة نِجْحَت، وْصار في اتِّصالات كْتير.", "tr": "il-ḥalʔa nijḥat, w-ṣār fī ittiṣālāt ktīr.", "options": ["Few people listened to it at all.", "It did well, with a lot of calls.", "It went out late, after midnight."], "answer": 1, "why": "nijḥat = it did well; ittiṣālāt = calls."},
+    {"lesson": "b1-01-l3", "kind": "type", "en": "Where are the headphones?", "x": "وين السَّمّاعات؟", "tr": "wēn is-sammāʕāt?", "why": "Headphones: is-sammāʕāt."},
+    {"lesson": "b1-01-l3", "kind": "order", "en": "The programme goes out live every Thursday.", "x": "الْبَرْنامِج بِطْلَع عَالْهَوا مْباشَرة كُلّ خَميس", "tr": "il-barnāmij biṭlaʕ ʕal-hawa mbāshara kull khamīs"},
+    {"lesson": "b1-01-l3", "kind": "fix", "bad": "سِتّي كانَت مُغَنّي مَشْهورة زَمان.", "badTr": "sitti kānat mughanni mashhūra zamān.", "x": "سِتّي كانَت مُغَنِّيّة مَشْهورة زَمان.", "tr": "sitti kānat mughanniyye mashhūra zamān.", "en": "My grandmother was a famous singer in the old days.", "why": "For a woman: mughanniyye."}
+  ]
+}

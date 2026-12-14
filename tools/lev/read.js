@@ -68,6 +68,8 @@ const consLong = (T, k) => { const t = T[k]; return !!t && (t.ch === 'ي' || t.c
 
 /* the pieces of a word: a list of arrays of alternatives */
 function pieces(word, loose) {
+  /* English -ing in loans, ميتنغ ميتينغ mīting, ماركتنغ: the غ is g, and the vowel before ng may or may not be written */
+  { const m = /^(.{2,}?)(ي?[ً-ْٰ]*ن[ً-ْٰ]*[غگ][ً-ْٰ]*)$/.exec(word.replace(/ـ/g, '')); if (m && m[1].replace(/[ً-ْٰ]/g, '').length >= 2 && /ن/.test(m[2]) && !/^(?:[اإأ]?لن|بن)[غگ]/.test(m[2])) return pieces(m[1], loose).concat([['ing', 'īng', 'eng', 'ng', 'ig']]); }
   if (/^[اإأ]نش(?:اءا|اء|اا|ا)ل{1,2}ه$/.test(word.replace(/[ً-ٰٟـ]/g, ''))) return [['in', 'inn', 'ʔin'], ['sha', 'shā', 'shāʔ', 'shaʔ', 'shāʔa'], ['lla', 'alla', 'ʔalla', 'allah', 'llah', 'lāh', 'lah', 'la', 'lla h']];
   const T = tokens(word), n = T.length, P = [];
   const loanK = loanIdx(T), loanG = loanK >= 0;   // إنكليزي, إنجليزي: ʔinglīzi, the ك or ج is said g in this loan
@@ -133,7 +135,7 @@ function pieces(word, loose) {
     } else if (ch === 'ه' && last && !t.v && !t.sh) P.push(['h', 'o', 'u', 'e', 'i', 'a', '']);
     else if (ch === 'ل' && artL(T, k) && nx && nx.ch === 'ا') P.push(['l'].concat(vowelAfter(['l'])));   // ʕa-l-imtiḥān: the lām of the article takes no vowel before the alif
     else if (loanG && k === loanK) P.push(vowelAfter(['g'].concat(CONS[ch])));
-    else if (CONS[ch]) P.push(vowelAfter(loose && ch === 'چ' ? CONS[ch].concat(['tsh', 'ts', 'tch', 'c', 'k']) : CONS[ch]));   // č (Irbid and rural k): typed ch, tsh, ts, c or k
+    else if (CONS[ch]) P.push(vowelAfter(loose && ch === 'چ' ? CONS[ch].concat(['tsh', 'ts', 'tch', 'c', 'k']) : GIMEL && ch === 'ج' ? ['g', 'j'] : CONS[ch]));   // č (Irbid and rural k): typed ch, tsh, ts, c or k
   }
   return P;
 }
@@ -146,8 +148,10 @@ const uniq = a => Array.from(new Set(a));
 
 function allPieces(x, loose) { let P = []; words(x).forEach(w => { P = P.concat(pieces(w, loose)); }); return P; }
 
+/* opts.egy: an Egyptian line (dial egypt, egy): ج is g as well as j. Nowhere else. */
+let GIMEL = false;
 function pattern(x, opts) {
-  const loose = opts && opts.loose, P = allPieces(x, loose);
+  const loose = opts && opts.loose; GIMEL = !!(opts && opts.egy); let P; try { P = allPieces(x, loose); } finally { GIMEL = false; }
   const src = P.map(alts => {
     if (loose) alts = alts.map(a => fold(a).replace(/(.)\1+/g, '$1'));
     const forms = uniq(alts).map(a => loose ? a.split('').map(c => esc(c) + '+').join('') : esc(a));

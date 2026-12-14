@@ -47,7 +47,7 @@ ok(run(['tools/desk/build-search.js', 'lev'], env).status === 0 && /DESK_SEARCH/
 /* ---- prefixes before the article, ي and و as consonants (PLAN, Vowel marks): the gate takes them, the reader reads them ---- */
 {
   const good = JSON.parse(fs.readFileSync(SAMPLE + '/ch01.json', 'utf8')), dir = SC + 'prefix'; fs.mkdirSync(dir, { recursive: true });
-  good.texts[0].paras.push([['بِالسَّلامة', 'bis-salāme'], ['عَالدَّرَج', 'ʕad-daraj'], ['وْالشَّقّة', 'wish-shaʔʔa'], ['بِالْبيت', 'bil-bēt'], ['بِاللَّيل', 'bil-lēl'], ['عِيادة', 'ʕiyāde'], ['الدَّوام', 'id-dawām'], ['إِنْشَالله', 'inshalla'], ['إِنْ شاءَ اللّه', 'in shāʔ alla'], ['الْإِسْتودْيو', 'il-istūdyo'], ['مْباشَرة', 'mbāshara']].map(([x, tr]) => ({ x, tr, en: 'x' })));
+  good.texts[0].paras.push([['بِالسَّلامة', 'bis-salāme'], ['عَالدَّرَج', 'ʕad-daraj'], ['وْالشَّقّة', 'wish-shaʔʔa'], ['بِالْبيت', 'bil-bēt'], ['بِاللَّيل', 'bil-lēl'], ['عِيادة', 'ʕiyāde'], ['الدَّوام', 'id-dawām'], ['إِنْشَالله', 'inshalla'], ['إِنْ شاءَ اللّه', 'in shāʔ alla'], ['الْإِسْتودْيو', 'il-istūdyo'], ['مْباشَرة', 'mbāshara'], ['مِيتينْغ', 'mīting']].map(([x, tr]) => ({ x, tr, en: 'x' })));
   fs.writeFileSync(dir + '/ch01.json', JSON.stringify(good)); fs.copyFileSync(SAMPLE + '/meta.json', dir + '/meta.json');
   const r = run(['tools/desk/gate.js', 'lev', '--text', '--sample'], { DESK_SRC: dir });
   ok(!/unmarked|does not read/.test(r.stdout), 'the gate takes a prefix before al- and a sun letter, bil-lēl, and ي و before a long vowel with no mark: ' + r.stdout.slice(0, 400));
@@ -82,9 +82,21 @@ ok(run(['tools/desk/build-search.js', 'lev'], env).status === 0 && /DESK_SEARCH/
     const oe = run(['tools/desk/gate.js', 'lev', '--text', '--sample'], { DESK_SRC: dir }).stdout;
     ok((c.hear || []).length && !/Egyptian lines belong|needs lev and en|dial must be egy/.test(oe), 'dial egy with lev and en passes in a dialect hear piece at B1: ' + (oe.match(/ERROR.*/g) || []).join(' | ').slice(0, 300));
   }
+  {
+    const sc = (name, band, turn) => { const c = JSON.parse(fs.readFileSync(SAMPLE + '/ch01.json', 'utf8')), dir = SC + name; fs.mkdirSync(dir, { recursive: true }); c.band = band; Object.assign(c.scenes[0].turns[0], turn); fs.writeFileSync(dir + '/ch01.json', JSON.stringify(c)); fs.copyFileSync(SAMPLE + '/meta.json', dir + '/meta.json'); return run(['tools/desk/gate.js', 'lev', '--text', '--sample'], { DESK_SRC: dir }).stdout; };
+    const eg = { npc: 'جَمَل كْبير.', tr: 'gamal kbīr.', dial: 'egypt', amm: { x: 'جَمَل كْبير.', tr: 'jamal kbīr.' } };
+    ok(!/needs amm|tr does not read|recognition from/.test(sc('dl-sc1', 'A2', eg)), 'a scene turn with dial egypt reads ج as g and carries amm');
+    ok(/needs amm/.test(sc('dl-sc2', 'A2', Object.assign({}, eg, { amm: undefined }))), 'a scene turn with dial needs amm');
+    ok(/recognition from A2/.test(sc('dl-sc3', 'A1', eg)), 'a scene turn with dial is refused in A1');
+    ok(/tr does not read as the letters/.test(sc('dl-sc4', 'A2', { npc: 'جَمَل كْبير.', tr: 'gamal kbīr.' })), 'ج as g is read only in a line marked egypt or egy');
+    ok(/belongs in a dialect hear piece/.test(sc('dl-sc5', 'B1', Object.assign({}, eg, { dial: 'egy' }))), 'dial egy is refused in a scene');
+  }
   const SY = require(R + 'tools/lev/say.js'), RD = require(R + 'tools/lev/read.js');
   ok(SY.say('čēf') === 'تْشَيْف' && RD.matches('چَلْب', 'čalb') && RD.matches('چَلْب', 'kalb', { loose: true }) && !RD.matches('كَلْب', 'čalb'), 'č: the reader reads چ, say.js spells it ت + ش');
   const vf = JSON.parse(fs.readFileSync(R + 'tools/lev/src/verbs.json', 'utf8')), hb = vf.find(v => v.x === 'حَبّ'), it = vf.find(v => v.x === 'اتَّصَل');
+  const triple = []; vf.forEach(v => ['past', 'subj', 'pres', 'imp'].forEach(t => Object.values(v[t] || {}).forEach(f => { if (/(.)\1\1/.test(f.replace(/sh|kh|gh/g, m => m[0].toUpperCase())) || /[aiu]{2,}/.test(f.replace(/[āīūēō]/g, '-'))) triple.push(v.tr + ' ' + f); })));
+  ok(!triple.length, 'no verb form has three of a letter or a doubled short vowel: ' + triple.slice(0, 5).join(', '));
+  ok(vf.find(v => v.tr === 'ʔarrar').pres.inti === 'bitʔarreri' && require(R + 'tools/lev/conj.js').conj({ past: 'iqtaraḥ', pres: 'biqtiriḥ', form: 'VIII' }).pres.inti === 'bitiqtirḥi', 'ʔarriri, not ʔarrri; qtirḥi, not qtiirḥi');
   const wz = vf.find(v => v.x === 'وَزَن'); ok(wz && wz.past.huwwe === 'wazan' && wz.pres.huwwe === 'būzin' && wz.pres.inta === 'bitūzin' && wz.imp.inta === 'ūzin', 'wazan gives būzin, bitūzin');
   const lexv = JSON.parse(fs.readFileSync(R + 'tools/lev/src/lexicon.json', 'utf8')); ok(lexv.filter(o => o.pos === 'verb' && o.prTr && !(o.pr && require(R + 'tools/lev/read.js').matches(o.pr, o.prTr))).length === 0, 'every verb present in the lexicon is read by the reader');
   ok(hb.pres.huwwe === 'biḥibb' && it.pres.inta === 'bittiṣil' && it.pres.inti === 'bittiṣli' && it.imp.inti === 'ittiṣli', 'ḥabb gives biḥibb and ittaṣal bittiṣil');
