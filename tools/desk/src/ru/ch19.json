@@ -1,0 +1,3457 @@
+{
+  "id": "a2-07",
+  "band": "A2",
+  "n": 7,
+  "title": "Dates and the time",
+  "goal": "Use ordinals in every case, say dates and years, tell the time in words, and talk about holidays and a life.",
+  "canDo": [
+    "say which floor, which flat, which time (first, second, tenth)",
+    "say the date and when something happened, with the year",
+    "tell the time in words: half past two, quarter to five",
+    "congratulate people on the main Russian holidays",
+    "tell a short life story with dates"
+  ],
+  "lessons": [
+    {
+      "id": "a2-07-l1",
+      "title": "First, second, third",
+      "canDo": "say which floor, which flat and which time, with ordinals in every case",
+      "intro": "Ordinals (поря́дковые числи́тельные) are first, second, third. They are adjectives and change like adjectives: на второ́м этаже́, в пя́той кварти́ре.",
+      "words": [
+        {
+          "x": "пе́рвый",
+          "en": "first"
+        },
+        {
+          "x": "второ́й",
+          "en": "second"
+        },
+        {
+          "x": "тре́тий (тре́тья, тре́тье, тре́тьи)",
+          "en": "third"
+        },
+        {
+          "x": "четвёртый",
+          "en": "fourth"
+        },
+        {
+          "x": "пя́тый",
+          "en": "fifth"
+        },
+        {
+          "x": "шесто́й",
+          "en": "sixth"
+        },
+        {
+          "x": "седьмо́й",
+          "en": "seventh"
+        },
+        {
+          "x": "восьмо́й",
+          "en": "eighth"
+        },
+        {
+          "x": "девя́тый",
+          "en": "ninth"
+        },
+        {
+          "x": "деся́тый",
+          "en": "tenth"
+        },
+        {
+          "x": "двадца́тый",
+          "en": "twentieth"
+        },
+        {
+          "x": "со́тый",
+          "en": "hundredth"
+        },
+        {
+          "x": "после́дний",
+          "en": "last"
+        },
+        {
+          "x": "сле́дующий",
+          "en": "next"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "1 to 10"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Number",
+            "Ordinal",
+            "English"
+          ],
+          "rows": [
+            [
+              "оди́н",
+              "пе́рвый",
+              "first"
+            ],
+            [
+              "два",
+              "второ́й",
+              "second"
+            ],
+            [
+              "три",
+              "тре́тий",
+              "third"
+            ],
+            [
+              "четы́ре",
+              "четвёртый",
+              "fourth"
+            ],
+            [
+              "пять",
+              "пя́тый",
+              "fifth"
+            ],
+            [
+              "шесть",
+              "шесто́й",
+              "sixth"
+            ],
+            [
+              "семь",
+              "седьмо́й",
+              "seventh"
+            ],
+            [
+              "во́семь",
+              "восьмо́й",
+              "eighth"
+            ],
+            [
+              "де́вять",
+              "девя́тый",
+              "ninth"
+            ],
+            [
+              "де́сять",
+              "деся́тый",
+              "tenth"
+            ]
+          ],
+          "targetCols": [
+            1
+          ]
+        },
+        {
+          "t": "h",
+          "text": "11 to 100"
+        },
+        {
+          "t": "p",
+          "html": "From 11 to 20 and 30, drop the ь of the number and add -ый: <i>оди́ннадцать, оди́ннадцатый; двена́дцать, двена́дцатый; пятна́дцать, пятна́дцатый; два́дцать, двадца́тый; три́дцать, тридца́тый</i>."
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>40</i>: сороково́й",
+            "<i>50</i>: пятидеся́тый",
+            "<i>60</i>: шестидеся́тый",
+            "<i>70</i>: семидеся́тый",
+            "<i>80</i>: восьмидеся́тый",
+            "<i>90</i>: девяно́стый",
+            "<i>100</i>: со́тый"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "In a number of two or more words only the last word is an ordinal: <i>два́дцать пе́рвый</i>, <i>сто пя́тый</i>, <i>в два́дцать пе́рвом до́ме</i>."
+        },
+        {
+          "t": "h",
+          "text": "Endings"
+        },
+        {
+          "t": "p",
+          "html": "Ordinals change like adjectives: <i>в пя́той кварти́ре, на пя́том этаже́</i>. With a stressed ending (<i>второ́й, шесто́й, седьмо́й, восьмо́й, сороково́й</i>) they go like <i>молодо́й</i>: <i>на второ́м этаже́, во второ́й раз</i>. <i>тре́тий</i> keeps ь in every form:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Case",
+            "Masculine, neuter",
+            "Feminine",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "тре́тий, тре́тье",
+              "тре́тья",
+              "тре́тьи"
+            ],
+            [
+              "Genitive",
+              "тре́тьего",
+              "тре́тьей",
+              "тре́тьих"
+            ],
+            [
+              "Dative",
+              "тре́тьему",
+              "тре́тьей",
+              "тре́тьим"
+            ],
+            [
+              "Accusative",
+              "as nominative or genitive",
+              "тре́тью",
+              "as nominative or genitive"
+            ],
+            [
+              "Instrumental",
+              "тре́тьим",
+              "тре́тьей",
+              "тре́тьими"
+            ],
+            [
+              "Prepositional",
+              "о тре́тьем",
+              "о тре́тьей",
+              "о тре́тьих"
+            ]
+          ],
+          "targetCols": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "t": "h",
+          "text": "In use"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>в пе́рвый раз</i>: for the first time",
+            "<i>во второ́й раз</i>: for the second time",
+            "<i>в после́дний раз</i>: for the last time",
+            "<i>на сле́дующей неде́ле</i>: next week",
+            "<i>Он пришёл пе́рвым.</i>: he came first",
+            "<i>восьмо́й я́щик</i>: the eighth drawer"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<i>после́дний</i> is soft, like <i>си́ний</i>: <i>в после́дней кварти́ре</i>. Russians count the ground floor as <i>пе́рвый эта́ж</i>, so one floor up is <i>на второ́м этаже́</i>. In notices flat and bus numbers are digits: <i>кварти́ра 3, авто́бус 12</i>."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "Э́мма живёт в тре́тьей кварти́ре.",
+              "en": "Emma lives in flat three."
+            },
+            {
+              "x": "Мы живём на пя́том этаже́.",
+              "en": "We live on the fourth floor."
+            },
+            {
+              "x": "Я в пе́рвый раз в То́мске.",
+              "en": "I'm in Tomsk for the first time."
+            },
+            {
+              "x": "Ти́ма у́чится в четвёртом кла́ссе.",
+              "en": "Tima is in the fourth class at school."
+            },
+            {
+              "x": "На сле́дующей неде́ле я е́ду в Омск.",
+              "en": "Next week I'm going to Omsk."
+            },
+            {
+              "x": "Э́то наш после́дний авто́бус.",
+              "en": "This is our last bus."
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <i>на тре́тем этаже́</i> is wrong: тре́тий keeps ь, <i>на тре́тьем этаже́</i>.<br><i>в двадца́том пе́рвом до́ме</i> is wrong: only the last word changes, <i>в два́дцать пе́рвом до́ме</i>."
+        }
+      ],
+      "rules": [
+        "Ordinals change like adjectives: на пя́том этаже́, в пя́той кварти́ре",
+        "тре́тий keeps ь: тре́тья, тре́тьего, в тре́тьей",
+        "Only the last word is an ordinal: два́дцать пе́рвый",
+        "The ground floor is пе́рвый эта́ж"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "help": "Pick the form that fits.",
+          "items": [
+            {
+              "q": "Ли́да жила́ в ___ кварти́ре.",
+              "en": "Lida lived in flat three.",
+              "options": [
+                "тре́тьей",
+                "тре́тьем",
+                "тре́тья"
+              ],
+              "answer": 0,
+              "why": "тре́тий keeps ь; feminine prepositional: тре́тьей."
+            },
+            {
+              "q": "Наш о́фис на ___ этаже́.",
+              "en": "Our office is on the first floor.",
+              "options": [
+                "второ́м",
+                "второ́й",
+                "второ́го"
+              ],
+              "answer": 0,
+              "why": "One floor up is второ́й эта́ж; на + prepositional: второ́м."
+            },
+            {
+              "q": "Я в Москве́ в ___ раз.",
+              "en": "I'm in Moscow for the first time.",
+              "options": [
+                "пе́рвом",
+                "пе́рвый",
+                "пе́рвого"
+              ],
+              "answer": 1,
+              "why": "в пе́рвый раз: в + accusative."
+            },
+            {
+              "q": "Он живёт в ___ до́ме.",
+              "en": "He lives in house number twenty-one.",
+              "options": [
+                "двадца́том пе́рвом",
+                "два́дцать пе́рвом",
+                "два́дцать пе́рвый"
+              ],
+              "answer": 1,
+              "why": "Only the last word changes."
+            },
+            {
+              "q": "Ти́ма у́чится в ___ кла́ссе.",
+              "en": "Tima is in the fourth class.",
+              "options": [
+                "четвёртом",
+                "четы́ре",
+                "четвёртой"
+              ],
+              "answer": 0,
+              "why": "класс is masculine: в четвёртом."
+            },
+            {
+              "q": "На ___ неде́ле я рабо́таю.",
+              "en": "Next week I'm working.",
+              "options": [
+                "сле́дующий",
+                "сле́дующей",
+                "сле́дующем"
+              ],
+              "answer": 1,
+              "why": "неде́ля is feminine: на сле́дующей неде́ле."
+            },
+            {
+              "x": "Ки́ра пришла́ пе́рвой.",
+              "q": "What does it mean?",
+              "options": [
+                "Kira came first.",
+                "Kira came on the first.",
+                "Kira came once."
+              ],
+              "answer": 0,
+              "why": "пе́рвой = first (a woman)."
+            },
+            {
+              "x": "Э́то мой после́дний день в То́мске.",
+              "q": "What does he mean?",
+              "options": [
+                "It's my last day in Tomsk.",
+                "It's my first day in Tomsk.",
+                "It's my next day in Tomsk."
+              ],
+              "answer": 0,
+              "why": "после́дний = last."
+            },
+            {
+              "x": "Мы живём на второ́м этаже́.",
+              "q": "Where do they live?",
+              "options": [
+                "one floor up from the ground",
+                "on the ground floor",
+                "two floors up"
+              ],
+              "answer": 0,
+              "why": "The ground floor is пе́рвый, so второ́й is one up."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Write the ordinal",
+          "help": "Write the number in brackets as an ordinal, in the form that fits.",
+          "items": [
+            {
+              "q": "Мы живём на ___ этаже́. (5)",
+              "x": "пя́том",
+              "en": "We live on the fourth floor.",
+              "why": "на + prepositional: пя́том."
+            },
+            {
+              "q": "Ключ лежа́л в ___ я́щике. (8)",
+              "x": "восьмо́м",
+              "en": "The key was in the eighth drawer.",
+              "why": "в + prepositional: восьмо́м."
+            },
+            {
+              "q": "Э́то моя́ ___ кни́га. (1)",
+              "x": "пе́рвая",
+              "en": "It's my first book.",
+              "why": "Feminine nominative: пе́рвая."
+            },
+            {
+              "q": "Мы ждём ___ авто́бус. (12)",
+              "x": "двена́дцатый",
+              "en": "We're waiting for the number twelve bus.",
+              "why": "Masculine accusative, a thing: двена́дцатый."
+            },
+            {
+              "q": "Ве́ра живёт во ___ кварти́ре. (2)",
+              "x": "второ́й",
+              "en": "Vera lives in flat two.",
+              "why": "Feminine prepositional: второ́й."
+            },
+            {
+              "q": "Сего́дня я в ___ раз в музе́е. (3)",
+              "x": "тре́тий",
+              "en": "Today I'm at the museum for the third time.",
+              "why": "в + accusative: тре́тий раз."
+            },
+            {
+              "q": "Мы говори́ли о ___ уро́ке. (6)",
+              "x": "шесто́м",
+              "en": "We talked about the sixth lesson.",
+              "why": "о + prepositional: шесто́м."
+            },
+            {
+              "q": "Позвони́ мне на ___ неде́ле. (next)",
+              "x": "сле́дующей",
+              "en": "Ring me next week.",
+              "why": "на сле́дующей неде́ле."
+            },
+            {
+              "q": "Э́то ___ ключ. (7)",
+              "x": "седьмо́й",
+              "en": "This is the seventh key.",
+              "why": "Masculine nominative: седьмо́й."
+            },
+            {
+              "q": "Они́ живу́т в ___ до́ме. (10)",
+              "x": "деся́том",
+              "en": "They live in house number ten.",
+              "why": "в + prepositional: деся́том."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Russian",
+          "help": "Type the Russian.",
+          "items": [
+            {
+              "en": "I live on the third floor.",
+              "x": "Я живу́ на четвёртом этаже́.",
+              "alts": [
+                "Живу́ на четвёртом этаже́.",
+                "Я живу́ на 4 этаже́."
+              ],
+              "why": "The ground floor is пе́рвый, so the third floor is на четвёртом этаже́."
+            },
+            {
+              "en": "Emma lives in flat three.",
+              "x": "Э́мма живёт в тре́тьей кварти́ре.",
+              "alts": [
+                "Э́мма живёт в кварти́ре но́мер три.",
+                "Э́мма живёт в кварти́ре 3."
+              ],
+              "why": "тре́тий keeps ь: в тре́тьей."
+            },
+            {
+              "en": "I'm in Tomsk for the first time.",
+              "x": "Я в То́мске в пе́рвый раз.",
+              "alts": [
+                "Я в пе́рвый раз в То́мске.",
+                "В То́мске я в пе́рвый раз.",
+                "Я впервы́е в То́мске."
+              ],
+              "why": "в пе́рвый раз = for the first time."
+            },
+            {
+              "en": "This is the last train to Omsk.",
+              "x": "Э́то после́дний по́езд в Омск.",
+              "alts": [
+                "Вот после́дний по́езд в Омск."
+              ],
+              "why": "после́дний = last."
+            },
+            {
+              "en": "Next week we're going to Moscow.",
+              "x": "На сле́дующей неде́ле мы е́дем в Москву́.",
+              "alts": [
+                "Мы е́дем в Москву́ на сле́дующей неде́ле.",
+                "На сле́дующей неде́ле е́дем в Москву́."
+              ],
+              "why": "на сле́дующей неде́ле = next week."
+            },
+            {
+              "en": "Tima came first.",
+              "x": "Ти́ма пришёл пе́рвым.",
+              "alts": [],
+              "why": "пришёл пе́рвым = came first."
+            },
+            {
+              "en": "We live in the second house.",
+              "x": "Мы живём во второ́м до́ме.",
+              "alts": [
+                "Мы живём в до́ме но́мер два.",
+                "Мы живём в до́ме 2."
+              ],
+              "why": "в + prepositional: во второ́м."
+            },
+            {
+              "en": "It's his twentieth birthday.",
+              "x": "Э́то его́ двадца́тый день рожде́ния.",
+              "alts": [
+                "У него́ двадца́тый день рожде́ния."
+              ],
+              "why": "два́дцать, двадца́тый."
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "help": "Match each ordinal with its English.",
+          "items": [
+            {
+              "x": "тре́тий",
+              "en": "third"
+            },
+            {
+              "x": "четвёртый",
+              "en": "fourth"
+            },
+            {
+              "x": "шесто́й",
+              "en": "sixth"
+            },
+            {
+              "x": "седьмо́й",
+              "en": "seventh"
+            },
+            {
+              "x": "восьмо́й",
+              "en": "eighth"
+            },
+            {
+              "x": "девя́тый",
+              "en": "ninth"
+            },
+            {
+              "x": "после́дний",
+              "en": "last"
+            },
+            {
+              "x": "сле́дующий",
+              "en": "next"
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences: which floor and which flat you live on, and when you were somewhere for the first time.",
+              "checks": [
+                {
+                  "label": "at least three sentences",
+                  "type": "minSentences",
+                  "n": 3
+                },
+                {
+                  "label": "на ... этаже́",
+                  "type": "regex",
+                  "pattern": "на\\s+[а-яё\\u0301]+\\s+этаж",
+                  "flags": "iu"
+                },
+                {
+                  "label": "в пе́рвый раз",
+                  "type": "contains",
+                  "any": [
+                    "в первый раз",
+                    "впервые"
+                  ]
+                }
+              ],
+              "model": "Я живу́ на четвёртом этаже́, в двена́дцатой кварти́ре. В на́шем до́ме де́вять этаже́й. Я была́ в Москве́ в пе́рвый раз в ма́е."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07-l2",
+      "title": "The first of May",
+      "canDo": "say the date, the year and the century, and congratulate people on holidays",
+      "intro": "The date is an ordinal and the month in the genitive: пе́рвое ма́я, the first of May. On a date the ordinal is genitive too. The year is an ordinal as well.",
+      "words": [
+        {
+          "x": "пра́здник (said without д)",
+          "en": "holiday, celebration"
+        },
+        {
+          "x": "Но́вый год",
+          "en": "New Year"
+        },
+        {
+          "x": "Рождество́",
+          "en": "Christmas"
+        },
+        {
+          "x": "Восьмо́е ма́рта",
+          "en": "8 March, Women's Day"
+        },
+        {
+          "x": "Ма́сленица",
+          "en": "Maslenitsa, pancake week"
+        },
+        {
+          "x": "да́та",
+          "en": "date"
+        },
+        {
+          "x": "век (pl века́)",
+          "en": "century"
+        },
+        {
+          "x": "юбиле́й",
+          "en": "big birthday, anniversary"
+        },
+        {
+          "x": "отмеча́ть / отме́тить (отме́чу, отме́тишь) + acc",
+          "en": "to celebrate; to mark"
+        },
+        {
+          "x": "поздравле́ние",
+          "en": "greetings, congratulations"
+        },
+        {
+          "x": "жени́ться (женю́сь, же́нишься) на + prep",
+          "en": "to marry (of a man)"
+        },
+        {
+          "x": "вы́йти за́муж (вы́йду, вы́йдешь; вы́шла) за + acc",
+          "en": "to marry (of a woman)"
+        },
+        {
+          "x": "умира́ть / умере́ть (умру́, умрёшь; у́мер, умерла́)",
+          "en": "to die"
+        },
+        {
+          "x": "ле́то",
+          "en": "summer"
+        },
+        {
+          "x": "о́сень (f)",
+          "en": "autumn"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "What's the date?"
+        },
+        {
+          "t": "p",
+          "html": "<i>Како́е сего́дня число́?</i> What's the date today? <i>Сего́дня пе́рвое ма́я.</i> The ordinal is neuter because <i>число́</i> is understood, and the month is in the genitive."
+        },
+        {
+          "t": "h",
+          "text": "On a date"
+        },
+        {
+          "t": "p",
+          "html": "On a date the ordinal goes into the genitive too, with no preposition: <i>пе́рвого ма́я</i>, on the first of May; <i>двена́дцатого ию́ля</i>; <i>тридца́того декабря́</i>."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Month",
+            "Genitive",
+            "Month",
+            "Genitive"
+          ],
+          "rows": [
+            [
+              "янва́рь",
+              "января́",
+              "ию́ль",
+              "ию́ля"
+            ],
+            [
+              "февра́ль",
+              "февраля́",
+              "а́вгуст",
+              "а́вгуста"
+            ],
+            [
+              "март",
+              "ма́рта",
+              "сентя́брь",
+              "сентября́"
+            ],
+            [
+              "апре́ль",
+              "апре́ля",
+              "октя́брь",
+              "октября́"
+            ],
+            [
+              "май",
+              "ма́я",
+              "ноя́брь",
+              "ноября́"
+            ],
+            [
+              "ию́нь",
+              "ию́ня",
+              "дека́брь",
+              "декабря́"
+            ]
+          ],
+          "targetCols": [
+            1,
+            3
+          ]
+        },
+        {
+          "t": "p",
+          "html": "In a month, with no day: <i>в ма́е, в ию́ле</i>."
+        },
+        {
+          "t": "h",
+          "text": "Years and centuries"
+        },
+        {
+          "t": "list",
+          "items": [
+            "In a year: в + prepositional with <i>году́</i>: <i>в две ты́сячи шесто́м году́</i>, in 2006",
+            "With a day: the genitive <i>го́да</i>: <i>двена́дцатого ию́ля ты́сяча девятьсо́т девяно́сто седьмо́го го́да</i>",
+            "Only the last word is an ordinal: <i>ты́сяча девятьсо́т девяно́сто седьмо́й</i>",
+            "In writing digits are normal: <i>в 1997 году́, 12 ию́ля 1997 го́да</i>",
+            "A century: <i>в двадца́том ве́ке, в девятна́дцатом ве́ке</i>"
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Holidays"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Holiday",
+            "Greeting",
+            "English"
+          ],
+          "rows": [
+            [
+              "Но́вый год",
+              "С Но́вым го́дом!",
+              "Happy New Year!"
+            ],
+            [
+              "Рождество́ (7 January)",
+              "С Рождество́м!",
+              "Happy Christmas!"
+            ],
+            [
+              "Восьмо́е ма́рта",
+              "С Восьмы́м ма́рта!",
+              "Happy Women's Day!"
+            ],
+            [
+              "день рожде́ния",
+              "С днём рожде́ния!",
+              "Happy birthday!"
+            ]
+          ],
+          "targetCols": [
+            0,
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<i>Ма́сленица</i> is the week of pancakes before Lent. A greeting is <b>с</b> + instrumental, as with <i>поздра́вить</i>: <i>Поздравля́ю вас с Но́вым го́дом!</i> A wish is in the genitive: <i>Сча́стья и здоро́вья!</i> (happiness and health)."
+        },
+        {
+          "t": "h",
+          "text": "A life"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Verb",
+            "Example",
+            "English"
+          ],
+          "rows": [
+            [
+              "роди́ться",
+              "Я родила́сь пя́того ма́рта.",
+              "I was born on the fifth of March."
+            ],
+            [
+              "жени́ться на + prep",
+              "Он жени́лся на Ната́ше.",
+              "He married Natasha."
+            ],
+            [
+              "вы́йти за́муж за + acc",
+              "Она́ вы́шла за́муж за Серге́я.",
+              "She married Sergey."
+            ],
+            [
+              "умере́ть",
+              "Де́душка у́мер в 1990 году́.",
+              "Grandad died in 1990."
+            ],
+            [
+              "отме́тить",
+              "Мы отме́тили ба́бушкин юбиле́й.",
+              "We celebrated Grandma's big birthday."
+            ]
+          ],
+          "targetCols": [
+            0,
+            1
+          ]
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "Сего́дня тре́тье ию́ня.",
+              "en": "Today is the third of June."
+            },
+            {
+              "x": "Мой день рожде́ния восьмо́го ноября́.",
+              "en": "My birthday is on the eighth of November."
+            },
+            {
+              "x": "Я родила́сь в ты́сяча девятьсо́т девяно́сто седьмо́м году́.",
+              "en": "I was born in 1997."
+            },
+            {
+              "x": "Э́тот дом постро́или в девятна́дцатом ве́ке.",
+              "en": "This house was built in the nineteenth century."
+            },
+            {
+              "x": "Ле́том мы отмеча́ем де́душкин юбиле́й.",
+              "en": "In summer we're celebrating Grandad's big birthday."
+            },
+            {
+              "x": "Пра́здник ко́нчился по́здно.",
+              "en": "The party ended late."
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <i>Сего́дня пе́рвый май</i> is wrong: <i>Сего́дня пе́рвое ма́я</i>.<br><i>в двена́дцатом ию́ле</i> is wrong for on 12 July: <i>двена́дцатого ию́ля</i>.<br><i>Она́ жени́лась</i> is wrong for a woman: <i>Она́ вы́шла за́муж</i>."
+        }
+      ],
+      "rules": [
+        "Сего́дня пе́рвое ма́я: neuter ordinal + month in the genitive",
+        "On a date: пе́рвого ма́я, двена́дцатого ию́ля",
+        "In a year: в ... году́: в две ты́сячи шесто́м году́",
+        "С Но́вым го́дом! С днём рожде́ния! с + instr",
+        "Он жени́лся на + prep; она́ вы́шла за́муж за + acc"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "help": "Pick the form that fits.",
+          "items": [
+            {
+              "q": "Сего́дня ___ ма́я.",
+              "en": "Today is the first of May.",
+              "options": [
+                "пе́рвый",
+                "пе́рвое",
+                "пе́рвого"
+              ],
+              "answer": 1,
+              "why": "The date: neuter ordinal, пе́рвое."
+            },
+            {
+              "q": "Ти́ма роди́лся ___ ию́ля.",
+              "en": "Tima was born on the twelfth of July.",
+              "options": [
+                "двена́дцатого",
+                "двена́дцатое",
+                "в двена́дцатом"
+              ],
+              "answer": 0,
+              "why": "On a date: the genitive, no preposition."
+            },
+            {
+              "q": "Я роди́лся в ты́сяча девятьсо́т восьмидеся́том ___.",
+              "en": "I was born in 1980.",
+              "options": [
+                "го́ду",
+                "году́",
+                "го́да"
+              ],
+              "answer": 1,
+              "why": "In a year: в ... году́."
+            },
+            {
+              "q": "___ Но́вым го́дом!",
+              "en": "Happy New Year!",
+              "options": [
+                "С",
+                "На",
+                "За"
+              ],
+              "answer": 0,
+              "why": "Greetings: с + instrumental."
+            },
+            {
+              "q": "Моя́ сестра́ ___ за́муж в ма́е.",
+              "en": "My sister got married in May.",
+              "options": [
+                "жени́лась",
+                "вы́шла",
+                "вы́шел"
+              ],
+              "answer": 1,
+              "why": "Of a woman: вы́йти за́муж."
+            },
+            {
+              "q": "Мой брат жени́лся ___ Ната́ше.",
+              "en": "My brother married Natasha.",
+              "options": [
+                "за",
+                "на",
+                "с"
+              ],
+              "answer": 1,
+              "why": "жени́ться на + prepositional."
+            },
+            {
+              "x": "Восьмо́го ма́рта мы поздравля́ем ма́му, сестру́ и ба́бушку.",
+              "q": "What happens on 8 March?",
+              "options": [
+                "Women get greetings.",
+                "People eat pancakes.",
+                "The New Year begins."
+              ],
+              "answer": 0,
+              "why": "Восьмо́е ма́рта: Women's Day."
+            },
+            {
+              "x": "Э́тот дом постро́или в девятна́дцатом ве́ке.",
+              "q": "When was the house built?",
+              "options": [
+                "in the 1800s",
+                "in the 1900s",
+                "nineteen years ago"
+              ],
+              "answer": 0,
+              "why": "девятна́дцатый век = the nineteenth century, the 1800s."
+            },
+            {
+              "x": "Её де́душка у́мер пя́того апре́ля.",
+              "q": "What happened on 5 April?",
+              "options": [
+                "Her grandfather died.",
+                "Her grandfather was born.",
+                "Her grandfather got married."
+              ],
+              "answer": 0,
+              "why": "у́мер = died."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Dates",
+          "help": "Write the number or word in brackets in the form that fits.",
+          "items": [
+            {
+              "q": "Сего́дня ___ сентября́. (1)",
+              "x": "пе́рвое",
+              "en": "Today is the first of September.",
+              "why": "The date: neuter, пе́рвое."
+            },
+            {
+              "q": "Мой день рожде́ния ___ ма́рта. (8)",
+              "x": "восьмо́го",
+              "en": "My birthday is on the eighth of March.",
+              "why": "On a date: genitive, восьмо́го."
+            },
+            {
+              "q": "Мы прие́хали в Томск двадца́того ___. (а́вгуст)",
+              "x": "а́вгуста",
+              "en": "We came to Tomsk on the twentieth of August.",
+              "why": "The month in the genitive."
+            },
+            {
+              "q": "Ба́бушка родила́сь в ___ ве́ке. (20)",
+              "x": "двадца́том",
+              "en": "Grandma was born in the twentieth century.",
+              "why": "в + prepositional: двадца́том ве́ке."
+            },
+            {
+              "q": "С ___ ма́рта! (8)",
+              "x": "Восьмы́м",
+              "en": "Happy Women's Day!",
+              "why": "с + instrumental: с Восьмы́м ма́рта."
+            },
+            {
+              "q": "С ___! (Рождество́)",
+              "x": "Рождество́м",
+              "en": "Happy Christmas!",
+              "why": "с + instrumental."
+            },
+            {
+              "q": "Мой брат жени́лся ___ О́льге в ма́е.",
+              "x": "на",
+              "en": "My brother married Olga in May.",
+              "why": "жени́ться на + prepositional."
+            },
+            {
+              "q": "Она́ вы́шла за́муж ___ Макси́ма.",
+              "x": "за",
+              "en": "She married Maxim.",
+              "why": "вы́йти за́муж за + accusative."
+            },
+            {
+              "q": "В ию́не мы ___ юбиле́й ма́мы. (отме́тить)",
+              "x": "отме́тили",
+              "en": "In June we celebrated Mum's big birthday.",
+              "why": "Past, we: отме́тили."
+            },
+            {
+              "q": "Её ба́бушка ___ в про́шлом году́. (умере́ть)",
+              "x": "умерла́",
+              "en": "Her grandmother died last year.",
+              "why": "Past, a woman: умерла́."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Russian",
+          "help": "Type the Russian. Numbers in words or digits.",
+          "items": [
+            {
+              "en": "What's the date today?",
+              "x": "Како́е сего́дня число́?",
+              "alts": [
+                "Како́е число́ сего́дня?"
+              ],
+              "why": "Како́е сего́дня число́?"
+            },
+            {
+              "en": "Today is the tenth of October.",
+              "x": "Сего́дня деся́тое октября́.",
+              "alts": [
+                "Сего́дня 10 октября́."
+              ],
+              "why": "Neuter ordinal + month in the genitive."
+            },
+            {
+              "en": "My birthday is on the second of June.",
+              "x": "Мой день рожде́ния второ́го ию́ня.",
+              "alts": [
+                "У меня́ день рожде́ния второ́го ию́ня.",
+                "Мой день рожде́ния 2 ию́ня.",
+                "У меня́ день рожде́ния 2 ию́ня."
+              ],
+              "why": "On a date: genitive."
+            },
+            {
+              "en": "I was born in 1995.",
+              "x": "Я роди́лся в ты́сяча девятьсо́т девяно́сто пя́том году́.",
+              "alts": [
+                "Я родила́сь в ты́сяча девятьсо́т девяно́сто пя́том году́.",
+                "Я роди́лся в 1995 году́.",
+                "Я родила́сь в 1995 году́."
+              ],
+              "why": "в ... году́, only the last word an ordinal."
+            },
+            {
+              "en": "Happy New Year! (to a friend)",
+              "x": "С Но́вым го́дом!",
+              "alts": [
+                "Поздравля́ю тебя́ с Но́вым го́дом!",
+                "Поздравля́ю с Но́вым го́дом!"
+              ],
+              "why": "с + instrumental."
+            },
+            {
+              "en": "My sister got married in August.",
+              "x": "Моя́ сестра́ вы́шла за́муж в а́вгусте.",
+              "alts": [
+                "Сестра́ вы́шла за́муж в а́вгусте.",
+                "В а́вгусте моя́ сестра́ вы́шла за́муж."
+              ],
+              "why": "Of a woman: вы́йти за́муж."
+            },
+            {
+              "en": "We celebrated Christmas at Grandma's.",
+              "x": "Мы отме́тили Рождество́ у ба́бушки.",
+              "alts": [
+                "Рождество́ мы отме́тили у ба́бушки.",
+                "Мы отмеча́ли Рождество́ у ба́бушки."
+              ],
+              "why": "отме́тить + accusative."
+            },
+            {
+              "en": "The house is from the nineteenth century.",
+              "x": "Э́то дом девятна́дцатого ве́ка.",
+              "alts": [
+                "Дом девятна́дцатого ве́ка.",
+                "Э́тот дом девятна́дцатого ве́ка.",
+                "Дом постро́или в девятна́дцатом ве́ке.",
+                "Э́тот дом постро́или в девятна́дцатом ве́ке.",
+                "Дом из девятна́дцатого ве́ка."
+              ],
+              "why": "девятна́дцатый век."
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "help": "Match each Russian word with its English.",
+          "items": [
+            {
+              "x": "пра́здник",
+              "en": "holiday"
+            },
+            {
+              "x": "Рождество́",
+              "en": "Christmas"
+            },
+            {
+              "x": "век",
+              "en": "century"
+            },
+            {
+              "x": "юбиле́й",
+              "en": "big birthday"
+            },
+            {
+              "x": "да́та",
+              "en": "date"
+            },
+            {
+              "x": "поздравле́ние",
+              "en": "congratulations"
+            },
+            {
+              "x": "ле́то",
+              "en": "summer"
+            },
+            {
+              "x": "о́сень",
+              "en": "autumn"
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three or four sentences: when your birthday is, how you celebrate it, and your favourite holiday.",
+              "checks": [
+                {
+                  "label": "at least three sentences",
+                  "type": "minSentences",
+                  "n": 3
+                },
+                {
+                  "label": "a date with the month (второ́го ию́ня)",
+                  "type": "contains",
+                  "any": [
+                    "января",
+                    "февраля",
+                    "марта",
+                    "апреля",
+                    "мая",
+                    "июня",
+                    "июля",
+                    "августа",
+                    "сентября",
+                    "октября",
+                    "ноября",
+                    "декабря"
+                  ]
+                },
+                {
+                  "label": "отмеча́ть or пра́здник",
+                  "type": "contains",
+                  "any": [
+                    "отмечаю",
+                    "отмечаем",
+                    "отметили",
+                    "отметил",
+                    "отметила",
+                    "праздник",
+                    "праздники"
+                  ]
+                }
+              ],
+              "model": "Мой день рожде́ния двена́дцатого октября́. Обы́чно я отмеча́ю его́ до́ма с друзья́ми. Мой люби́мый пра́здник Но́вый год. Мы встреча́ем его́ у роди́телей."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07-l3",
+      "title": "Half past two",
+      "canDo": "ask and tell the time in words, and say at what time",
+      "intro": "In speech the time is told in words, with утра́, дня, ве́чера, но́чи. Minutes past the hour count into the next hour: полови́на тре́тьего is half past two.",
+      "words": [
+        {
+          "x": "че́тверть (f)",
+          "en": "quarter"
+        },
+        {
+          "x": "полови́на",
+          "en": "half"
+        },
+        {
+          "x": "ро́вно",
+          "en": "exactly, sharp"
+        },
+        {
+          "x": "по́лдень (m)",
+          "en": "noon"
+        },
+        {
+          "x": "по́лночь (f)",
+          "en": "midnight"
+        },
+        {
+          "x": "секу́нда",
+          "en": "second"
+        },
+        {
+          "x": "полчаса́ (m)",
+          "en": "half an hour"
+        },
+        {
+          "x": "су́тки (pl; gen pl су́ток)",
+          "en": "day and night, 24 hours"
+        },
+        {
+          "x": "расписа́ние",
+          "en": "timetable"
+        },
+        {
+          "x": "буди́льник",
+          "en": "alarm clock"
+        },
+        {
+          "x": "выходны́е (pl, like an adjective)",
+          "en": "weekend"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "What time is it?"
+        },
+        {
+          "t": "p",
+          "html": "<i>Ско́лько вре́мени?</i> and <i>Кото́рый час?</i> both ask the time. In speech people use the twelve-hour clock:"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>семь часо́в утра́</i>: 7 a.m.",
+            "<i>три часа́ дня</i>: 3 p.m.",
+            "<i>де́вять часо́в ве́чера</i>: 9 p.m.",
+            "<i>два часа́ но́чи</i>: 2 a.m."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "The first half hour"
+        },
+        {
+          "t": "p",
+          "html": "Minutes past count into the next hour, with its ordinal in the genitive: <i>пять мину́т тре́тьего</i> is five minutes of the third hour, 2:05."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Time",
+            "Russian"
+          ],
+          "rows": [
+            [
+              "2:05",
+              "пять мину́т тре́тьего"
+            ],
+            [
+              "2:10",
+              "де́сять мину́т тре́тьего"
+            ],
+            [
+              "2:15",
+              "че́тверть тре́тьего"
+            ],
+            [
+              "2:20",
+              "два́дцать мину́т тре́тьего"
+            ],
+            [
+              "2:25",
+              "два́дцать пять мину́т тре́тьего"
+            ],
+            [
+              "2:30",
+              "полови́на тре́тьего"
+            ]
+          ],
+          "targetCols": [
+            1
+          ]
+        },
+        {
+          "t": "h",
+          "text": "The second half hour"
+        },
+        {
+          "t": "p",
+          "html": "<b>без</b> + genitive, then the coming hour: <i>без пяти́ три</i>, five to three."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Time",
+            "Russian"
+          ],
+          "rows": [
+            [
+              "2:35",
+              "без двадцати́ пяти́ три"
+            ],
+            [
+              "2:40",
+              "без двадцати́ три"
+            ],
+            [
+              "2:45",
+              "без че́тверти три"
+            ],
+            [
+              "2:50",
+              "без десяти́ три"
+            ],
+            [
+              "2:55",
+              "без пяти́ три"
+            ]
+          ],
+          "targetCols": [
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Learn the forms after без as words: <i>пяти́, десяти́, двадцати́, двадцати́ пяти́, че́тверти</i>."
+        },
+        {
+          "t": "h",
+          "text": "At what time"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>в пять мину́т тре́тьего, в че́тверть тре́тьего</i>: в + accusative",
+            "<i>в полови́не тре́тьего</i>: в + prepositional",
+            "<i>без че́тверти три</i>: no в before без",
+            "<i>в по́лдень, в по́лночь</i>: at noon, at midnight",
+            "<i>ро́вно в семь</i>: at seven sharp"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Timetables and announcements use the 24-hour clock in digits, read as numbers: <i>21:30</i>, два́дцать оди́н три́дцать. <i>че́рез полчаса́</i>: in half an hour. <i>су́тки</i>: a day and a night, 24 hours."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "Кото́рый час? Полови́на пя́того.",
+              "en": "What time is it? Half past four."
+            },
+            {
+              "x": "Уро́к начина́ется в че́тверть деся́того.",
+              "en": "The lesson begins at quarter past nine."
+            },
+            {
+              "x": "Я встаю́ ро́вно в семь утра́.",
+              "en": "I get up at seven sharp."
+            },
+            {
+              "x": "По́езд прихо́дит без двадцати́ семь.",
+              "en": "The train arrives at twenty to seven."
+            },
+            {
+              "x": "Мы обе́даем в по́лдень.",
+              "en": "We have lunch at noon."
+            },
+            {
+              "x": "Я позвоню́ тебе́ че́рез полчаса́.",
+              "en": "I'll ring you in half an hour."
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <i>полови́на второ́го</i> is 1:30, not 2:30: the half hour belongs to the next hour.<br><i>без че́тверти три</i> is 2:45; 3:15 is <i>че́тверть четвёртого</i>.<br><i>в без пяти́ три</i> is wrong: no в before без, <i>без пяти́ три</i>."
+        }
+      ],
+      "rules": [
+        "Past the hour: into the next hour. че́тверть тре́тьего (2:15), полови́на тре́тьего (2:30)",
+        "To the hour: без + genitive. без че́тверти три (2:45), без пяти́ три (2:55)",
+        "At: в че́тверть тре́тьего, в полови́не тре́тьего, без пяти́ три (no в)",
+        "утра́, дня, ве́чера, но́чи: семь часо́в утра́, три часа́ дня"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which time?",
+          "help": "Pick the Russian for the time.",
+          "items": [
+            {
+              "q": "4:30 = ___",
+              "en": "half past four",
+              "options": [
+                "полови́на четвёртого",
+                "полови́на пя́того",
+                "полови́на четырёх"
+              ],
+              "answer": 1,
+              "why": "The half hour belongs to the next hour: пя́того."
+            },
+            {
+              "q": "7:15 = ___",
+              "en": "quarter past seven",
+              "options": [
+                "че́тверть восьмо́го",
+                "че́тверть седьмо́го",
+                "без че́тверти семь"
+              ],
+              "answer": 0,
+              "why": "Past the hour: into the next hour, восьмо́го."
+            },
+            {
+              "q": "5:45 = ___",
+              "en": "quarter to six",
+              "options": [
+                "без че́тверти пять",
+                "че́тверть шесто́го",
+                "без че́тверти шесть"
+              ],
+              "answer": 2,
+              "why": "без че́тверти + the coming hour."
+            },
+            {
+              "q": "Фильм начина́ется ___ восьмо́го.",
+              "en": "The film begins at half past seven.",
+              "options": [
+                "в полови́не",
+                "в полови́ну",
+                "полови́на"
+              ],
+              "answer": 0,
+              "why": "At half past: в полови́не."
+            },
+            {
+              "q": "Встре́тимся ___ пяти́ шесть.",
+              "en": "Let's meet at five to six.",
+              "options": [
+                "в без",
+                "без",
+                "на без"
+              ],
+              "answer": 1,
+              "why": "No в before без."
+            },
+            {
+              "q": "Мы у́жинаем в во́семь ___.",
+              "en": "We have supper at eight in the evening.",
+              "options": [
+                "утра́",
+                "ве́чера",
+                "но́чи"
+              ],
+              "answer": 1,
+              "why": "Eight p.m.: во́семь ве́чера."
+            },
+            {
+              "x": "Сейча́с без десяти́ де́вять.",
+              "q": "What time is it?",
+              "options": [
+                "8:50",
+                "9:10",
+                "10:50"
+              ],
+              "answer": 0,
+              "why": "без десяти́ де́вять = ten to nine."
+            },
+            {
+              "x": "Магази́н открыва́ется ро́вно в де́вять.",
+              "q": "When does the shop open?",
+              "options": [
+                "at nine sharp",
+                "at about nine",
+                "at half past nine"
+              ],
+              "answer": 0,
+              "why": "ро́вно = exactly, sharp."
+            },
+            {
+              "x": "Я позвоню́ че́рез полчаса́.",
+              "q": "When will she ring?",
+              "options": [
+                "in half an hour",
+                "at half past",
+                "in an hour and a half"
+              ],
+              "answer": 0,
+              "why": "че́рез полчаса́ = in half an hour."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The time in words",
+          "help": "Write the time in words.",
+          "items": [
+            {
+              "q": "Сейча́с ___ тре́тьего. (2:30)",
+              "x": "полови́на",
+              "en": "It's half past two.",
+              "why": "2:30: полови́на тре́тьего."
+            },
+            {
+              "q": "Сейча́с че́тверть ___. (5:15)",
+              "x": "шесто́го",
+              "en": "It's quarter past five.",
+              "why": "Into the next hour: шесто́го."
+            },
+            {
+              "q": "Сейча́с без ___ семь. (6:45)",
+              "x": "че́тверти",
+              "en": "It's quarter to seven.",
+              "why": "без + genitive: че́тверти."
+            },
+            {
+              "q": "Сейча́с без ___ три. (2:55)",
+              "x": "пяти́",
+              "en": "It's five to three.",
+              "why": "без пяти́."
+            },
+            {
+              "q": "Сейча́с де́сять мину́т ___. (1:10)",
+              "x": "второ́го",
+              "en": "It's ten past one.",
+              "why": "Into the next hour: второ́го."
+            },
+            {
+              "q": "Я встаю́ в семь часо́в ___. (7 a.m.)",
+              "x": "утра́",
+              "en": "I get up at seven in the morning.",
+              "why": "утра́ for the morning."
+            },
+            {
+              "q": "Встре́тимся в ___. (12 noon)",
+              "x": "по́лдень",
+              "en": "Let's meet at noon.",
+              "why": "в по́лдень = at noon."
+            },
+            {
+              "q": "Уро́к начина́ется в ___ деся́того. (9:30)",
+              "x": "полови́не",
+              "en": "The lesson starts at half past nine.",
+              "why": "At half past: в полови́не."
+            },
+            {
+              "q": "По́езд прихо́дит без ___ де́вять. (8:40)",
+              "x": "двадцати́",
+              "en": "The train arrives at twenty to nine.",
+              "why": "без двадцати́."
+            },
+            {
+              "q": "Я ложу́сь спать в ___. (12 midnight)",
+              "x": "по́лночь",
+              "en": "I go to bed at midnight.",
+              "why": "в по́лночь = at midnight."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "Older points. Put the words in brackets in the form that fits.",
+          "items": [
+            {
+              "q": "Ки́ре о́чень ___ на́ши ста́рые о́кна. (нра́виться)",
+              "x": "нра́вятся",
+              "en": "Kira really likes our old windows.",
+              "why": "The verb agrees with о́кна: нра́вятся."
+            },
+            {
+              "q": "Ти́ме не нра́вится ___. (ры́ба)",
+              "x": "ры́ба",
+              "en": "Tima doesn't like fish.",
+              "why": "The thing liked is the subject: ры́ба."
+            },
+            {
+              "q": "На столе́ стоя́ло де́сять ___. (ча́шка)",
+              "x": "ча́шек",
+              "en": "There were ten cups on the table.",
+              "why": "After 5 to 20: the genitive plural, ча́шек."
+            },
+            {
+              "q": "Мы пригласи́ли ___ на пра́здник. (на́ши сосе́ди)",
+              "x": "на́ших сосе́дей",
+              "en": "We invited our neighbours to the party.",
+              "why": "People in the accusative plural: the genitive form."
+            },
+            {
+              "q": "Э́то пода́рок от ___. (мой ста́рый друг)",
+              "x": "моего́ ста́рого дру́га",
+              "en": "It's a present from my old friend.",
+              "why": "от + genitive: -ого."
+            },
+            {
+              "q": "Ти́ма взял ___ ключи́ и ушёл. (свой)",
+              "x": "свои́",
+              "en": "Tima took his keys and left.",
+              "why": "His own: свои́."
+            },
+            {
+              "q": "Мы не успе́ли на по́езд, потому́ что ___ на авто́бус. (опозда́ть)",
+              "x": "опозда́ли",
+              "en": "We missed the train because we were late for the bus.",
+              "why": "Past, we: опозда́ли, with на."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Russian",
+          "help": "Type the Russian, with the time in words.",
+          "items": [
+            {
+              "en": "What time is it?",
+              "x": "Кото́рый час?",
+              "alts": [
+                "Ско́лько вре́мени?",
+                "Ско́лько сейча́с вре́мени?",
+                "Кото́рый сейча́с час?"
+              ],
+              "why": "Кото́рый час? or Ско́лько вре́мени?"
+            },
+            {
+              "en": "It's half past four.",
+              "x": "Полови́на пя́того.",
+              "alts": [
+                "Сейча́с полови́на пя́того."
+              ],
+              "why": "4:30: полови́на пя́того."
+            },
+            {
+              "en": "It's quarter to eight.",
+              "x": "Без че́тверти во́семь.",
+              "alts": [
+                "Сейча́с без че́тверти во́семь."
+              ],
+              "why": "без че́тверти + the coming hour."
+            },
+            {
+              "en": "The lesson begins at quarter past ten.",
+              "x": "Уро́к начина́ется в че́тверть оди́ннадцатого.",
+              "alts": [
+                "Уро́к начина́ется в 10:15."
+              ],
+              "why": "в че́тверть + the next hour."
+            },
+            {
+              "en": "Let's meet at half past six.",
+              "x": "Дава́й встре́тимся в полови́не седьмо́го.",
+              "alts": [
+                "Дава́йте встре́тимся в полови́не седьмо́го.",
+                "Встре́тимся в полови́не седьмо́го."
+              ],
+              "why": "At half past: в полови́не."
+            },
+            {
+              "en": "I get up at six sharp.",
+              "x": "Я встаю́ ро́вно в шесть.",
+              "alts": [
+                "Я встаю́ ро́вно в шесть часо́в.",
+                "Встаю́ ро́вно в шесть.",
+                "Я встаю́ ро́вно в шесть утра́."
+              ],
+              "why": "ро́вно = sharp."
+            },
+            {
+              "en": "The train leaves at twenty to nine.",
+              "x": "По́езд ухо́дит без двадцати́ де́вять.",
+              "alts": [
+                "По́езд отхо́дит без двадцати́ де́вять.",
+                "По́езд уезжа́ет без двадцати́ де́вять.",
+                "По́езд отправля́ется без двадцати́ де́вять."
+              ],
+              "why": "No в before без."
+            },
+            {
+              "en": "I'll ring you in half an hour. (to a friend)",
+              "x": "Я позвоню́ тебе́ че́рез полчаса́.",
+              "alts": [
+                "Я тебе́ позвоню́ че́рез полчаса́.",
+                "Позвоню́ тебе́ че́рез полчаса́.",
+                "Я перезвоню́ тебе́ че́рез полчаса́."
+              ],
+              "why": "че́рез полчаса́ = in half an hour."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write four sentences about your weekday, with the times in words: when you get up, leave, have lunch and go to bed.",
+              "checks": [
+                {
+                  "label": "at least four sentences",
+                  "type": "minSentences",
+                  "n": 4
+                },
+                {
+                  "label": "a time in words (полови́на, че́тверть, без)",
+                  "type": "contains",
+                  "any": [
+                    "половина",
+                    "половине",
+                    "четверть",
+                    "без",
+                    "ровно"
+                  ]
+                },
+                {
+                  "label": "утра́, дня, ве́чера or но́чи",
+                  "type": "contains",
+                  "any": [
+                    "утра",
+                    "дня",
+                    "вечера",
+                    "ночи"
+                  ]
+                }
+              ],
+              "model": "Я встаю́ в полови́не седьмо́го утра́. Без че́тверти во́семь я выхожу́ из до́ма. Я обе́даю в час дня. Я ложу́сь спать в оди́ннадцать часо́в ве́чера."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-07-s1",
+      "title": "Tima is ten",
+      "band": "A2",
+      "recap": "On the phone Lida told Emma that key 8 hung behind the stove door of flat 3, and it was there before her time. The pharmacist Rybin had two cupboards made, like twins: one is now in the greenhouse; the other stood in the hall, and when the house was divided into flats it was given to the regional museum. But the museum wrote back: «Come, but we haven't got a cupboard like that.»",
+      "cast": [
+        [
+          "Ти́ма",
+          "Vera's son, ten today"
+        ],
+        [
+          "Ли́дия",
+          "Lida, a botanist from Omsk"
+        ],
+        [
+          "Ива́н Серге́евич",
+          "the head gardener"
+        ],
+        [
+          "Анто́н",
+          "a restorer, repairing the house"
+        ],
+        [
+          "Ки́ра",
+          "an architecture student, Anton's apprentice"
+        ],
+        [
+          "Э́мма",
+          "a botanist from Dublin"
+        ],
+        [
+          "Мари́на Евге́ньевна",
+          "a curator at the regional museum"
+        ]
+      ],
+      "paras": [
+        [
+          {
+            "x": "Двена́дцатого ию́ля Ти́ме испо́лнилось де́сять лет.",
+            "en": "On the twelfth of July Tima turned ten."
+          },
+          {
+            "x": "На пра́здник из О́мска прие́хала Ли́дия.",
+            "en": "Lidiya came from Omsk for the party."
+          },
+          {
+            "x": "По́езд пришёл без двадцати́ семь утра́, а Ива́н Серге́евич стоя́л на платфо́рме уже́ в шесть.",
+            "en": "The train came in at twenty to seven in the morning, but Ivan Sergeyevich was on the platform at six."
+          },
+          {
+            "x": "В рука́х у него́ бы́ли цветы́.",
+            "en": "He had flowers in his hands."
+          },
+          {
+            "x": "Ли́дия вы́шла из ваго́на, уви́дела его́ и засмея́лась.",
+            "en": "Lidiya got off the train, saw him and laughed."
+          }
+        ],
+        [
+          {
+            "x": "Во дворе́ стоя́л дли́нный стол, а на столе́ большо́й торт и де́сять свече́й.",
+            "en": "In the yard there was a long table, and on the table a big cake and ten candles."
+          },
+          {
+            "x": "Госте́й бы́ло мно́го: сосе́ди, Лев, Людми́ла и друзья́ Ти́мы из шко́лы.",
+            "en": "There were a lot of guests: the neighbours, Lev, Lyudmila and Tima's friends from school."
+          },
+          {
+            "x": "Анто́н подари́л Ти́ме коро́бку для ключе́й. В ней двена́дцать ма́леньких я́щиков.",
+            "en": "Anton gave Tima a box for his keys. It has twelve little drawers."
+          },
+          {
+            "x": "А Э́мма подари́ла ему́ кни́гу о замка́х и ключа́х.",
+            "en": "And Emma gave him a book about locks and keys."
+          },
+          {
+            "x": "Ти́ма сра́зу на́чал чита́ть.",
+            "en": "Tima started reading straight away."
+          },
+          {
+            "x": "Ти́ма, снача́ла торт, а пото́м кни́га!",
+            "en": "Tima, cake first, and then the book!",
+            "s": "Ни́на Па́вловна"
+          },
+          {
+            "x": "А Лев принёс большо́й пиро́г с я́блоками.",
+            "en": "And Lev brought a big apple pie."
+          }
+        ],
+        [
+          {
+            "x": "По́сле то́рта Ли́дия рассказа́ла о свое́й жи́зни.",
+            "en": "After the cake Lidiya talked about her life."
+          },
+          {
+            "x": "Я родила́сь в О́мске, пя́того ма́рта.",
+            "en": "I was born in Omsk, on the fifth of March.",
+            "s": "Ли́дия"
+          },
+          {
+            "x": "В девятна́дцать лет я прие́хала в Томск и поступи́ла в университе́т.",
+            "en": "At nineteen I came to Tomsk and got into the university.",
+            "s": "Ли́дия"
+          },
+          {
+            "x": "Пять лет я жила́ здесь, в тре́тьей кварти́ре.",
+            "en": "For five years I lived here, in flat three.",
+            "s": "Ли́дия"
+          },
+          {
+            "x": "А пе́рвого сентября́ я уе́хала в Омск. Мно́го лет наза́д.",
+            "en": "And on the first of September I left for Omsk. Many years ago.",
+            "s": "Ли́дия"
+          },
+          {
+            "x": "Она́ помолча́ла и сказа́ла про́сто:",
+            "en": "She was quiet for a moment and said simply:"
+          },
+          {
+            "x": "Я хочу́ верну́ться в Томск.",
+            "en": "I want to come back to Tomsk.",
+            "s": "Ли́дия"
+          },
+          {
+            "x": "Ива́н Серге́евич посмотре́л на неё и улыбну́лся.",
+            "en": "Ivan Sergeyevich looked at her and smiled."
+          }
+        ],
+        [
+          {
+            "x": "Все молча́ли. А Ки́ра в э́то вре́мя стоя́ла на стремя́нке у входно́й две́ри.",
+            "en": "Everyone was quiet. And Kira was standing on a stepladder by the front door."
+          },
+          {
+            "x": "Над две́рью под ста́рой кра́ской она́ нашла́ ци́фры.",
+            "en": "Above the door, under the old paint, she found some figures."
+          },
+          {
+            "x": "Смотри́те! Здесь да́та! Э́тому до́му сто с ли́шним лет!",
+            "en": "Look! There's a date here! This house is more than a hundred years old!",
+            "s": "Ки́ра"
+          }
+        ],
+        [
+          {
+            "x": "Ве́чером, в полови́не деся́того, у Э́ммы зазвони́л телефо́н.",
+            "en": "In the evening, at half past nine, Emma's phone rang."
+          },
+          {
+            "x": "Э́то была́ Мари́на Евге́ньевна из музе́я.",
+            "en": "It was Marina Evgenyevna from the museum."
+          },
+          {
+            "x": "Э́мма, я нашла́ ка́рточку ва́шего шка́фа!",
+            "en": "Emma, I've found your cupboard's index card!",
+            "s": "Мари́на Евге́ньевна"
+          },
+          {
+            "x": "Вы мо́жете прийти́ в четве́рг, в полови́не тре́тьего?",
+            "en": "Can you come on Thursday at half past two?",
+            "s": "Мари́на Евге́ньевна"
+          },
+          {
+            "x": "Да, коне́чно! Мы придём ро́вно в полови́не тре́тьего.",
+            "en": "Yes, of course! We'll be there at half past two sharp.",
+            "s": "Э́мма"
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "Ти́ме испо́лнилось де́сять лет",
+          "en": "Tima turned ten"
+        },
+        {
+          "x": "платфо́рма",
+          "en": "platform"
+        },
+        {
+          "x": "ваго́н, вы́шла из ваго́на",
+          "en": "carriage; got off the train"
+        },
+        {
+          "x": "засмея́лась",
+          "en": "laughed"
+        },
+        {
+          "x": "в рука́х у него́",
+          "en": "in his hands"
+        },
+        {
+          "x": "дли́нный",
+          "en": "long"
+        },
+        {
+          "x": "торт, по́сле то́рта",
+          "en": "cake, after the cake"
+        },
+        {
+          "x": "свеча́, де́сять свече́й",
+          "en": "candle, ten candles"
+        },
+        {
+          "x": "коро́бка для ключе́й",
+          "en": "a box for keys"
+        },
+        {
+          "x": "замо́к, о замка́х",
+          "en": "lock, about locks"
+        },
+        {
+          "x": "сра́зу на́чал",
+          "en": "started straight away"
+        },
+        {
+          "x": "жизнь, о жи́зни",
+          "en": "life, about life"
+        },
+        {
+          "x": "поступи́ла в университе́т",
+          "en": "got into the university"
+        },
+        {
+          "x": "помолча́ла",
+          "en": "was quiet for a moment"
+        },
+        {
+          "x": "про́сто",
+          "en": "simply"
+        },
+        {
+          "x": "верну́ться",
+          "en": "to come back"
+        },
+        {
+          "x": "стремя́нка",
+          "en": "stepladder"
+        },
+        {
+          "x": "входна́я дверь",
+          "en": "front door"
+        },
+        {
+          "x": "над две́рью",
+          "en": "above the door"
+        },
+        {
+          "x": "под ста́рой кра́ской",
+          "en": "under the old paint"
+        },
+        {
+          "x": "ци́фры",
+          "en": "figures, numbers"
+        },
+        {
+          "x": "смотри́те",
+          "en": "look (to several people)"
+        },
+        {
+          "x": "сто с ли́шним лет",
+          "en": "more than a hundred years"
+        },
+        {
+          "x": "зазвони́л",
+          "en": "began to ring"
+        },
+        {
+          "x": "ка́рточка",
+          "en": "index card"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When was Tima's birthday?",
+          "options": [
+            "on 12 July",
+            "on 1 September",
+            "on 5 March"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When did Lida's train come in?",
+          "options": [
+            "at six",
+            "at twenty to seven",
+            "at half past nine"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Anton give Tima?",
+          "options": [
+            "a book about locks",
+            "a box with twelve little drawers",
+            "ten candles"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old was Lida when she came to Tomsk?",
+          "options": [
+            "nineteen",
+            "twenty-four",
+            "five"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Lida want now?",
+          "options": [
+            "to come back to Tomsk",
+            "to sell her flat in Omsk",
+            "to see the museum"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Kira find above the front door?",
+          "options": [
+            "a key",
+            "a date under the paint",
+            "a carved flower"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When can Emma come to the museum? Write the time in Russian, in words.",
+          "accept": [
+            "в полови́не тре́тьего",
+            "полови́на тре́тьего",
+            "в четве́рг в полови́не тре́тьего",
+            "в 14:30",
+            "14:30",
+            "в 2:30"
+          ]
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-07-t1",
+      "title": "Tima's invitation",
+      "band": "A2",
+      "paras": [
+        [
+          {
+            "x": "Приглаше́ние",
+            "en": "Invitation"
+          },
+          {
+            "x": "Дорого́й друг!",
+            "en": "Dear friend,"
+          },
+          {
+            "x": "Двена́дцатого ию́ля мне исполня́ется де́сять лет.",
+            "en": "On the twelfth of July I'm turning ten."
+          },
+          {
+            "x": "Приглаша́ю тебя́ на мой день рожде́ния!",
+            "en": "I'm inviting you to my birthday party!"
+          }
+        ],
+        [
+          {
+            "x": "Когда́: двена́дцатого ию́ля, в два часа́ дня.",
+            "en": "When: the twelfth of July, at two in the afternoon."
+          },
+          {
+            "x": "Где: во дворе́ на́шего до́ма, Садо́вая у́лица, 8, вход со двора́.",
+            "en": "Where: in the yard of our house, 8 Garden Street, entrance from the yard."
+          },
+          {
+            "x": "Е́сли бу́дет дождь, мы бу́дем в кафе́ у Льва, на пе́рвом этаже́.",
+            "en": "If it rains, we'll be in Lev's cafe on the ground floor."
+          }
+        ],
+        [
+          {
+            "x": "Бу́дет торт, пиро́г с я́блоками, сок и игры́.",
+            "en": "There'll be a cake, apple pie, juice and games."
+          },
+          {
+            "x": "В три часа́ бу́дет зага́дка: кто пе́рвым найдёт во дворе́ ста́рый ключ?",
+            "en": "At three there'll be a puzzle: who will be the first to find an old key in the yard?"
+          },
+          {
+            "x": "Пода́рков не на́до.",
+            "en": "No presents, please."
+          },
+          {
+            "x": "Но е́сли у тебя́ есть ста́рый ключ, принеси́ его́! Я собира́ю ключи́.",
+            "en": "But if you have an old key, bring it! I collect keys."
+          }
+        ],
+        [
+          {
+            "x": "Пра́здник ко́нчится в шесть часо́в ве́чера.",
+            "en": "The party will end at six in the evening."
+          },
+          {
+            "x": "Роди́тели мо́гут прийти́ за детьми́ без че́тверти шесть и вы́пить с на́ми ча́ю.",
+            "en": "Parents can come for their children at quarter to six and have a cup of tea with us."
+          },
+          {
+            "x": "Позвони́ мне до пя́тницы, пожа́луйста: 8 913 555 12 07.",
+            "en": "Please ring me by Friday: 8 913 555 12 07."
+          },
+          {
+            "x": "Ти́ма, втора́я кварти́ра",
+            "en": "Tima, flat two"
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "приглаше́ние",
+          "en": "invitation"
+        },
+        {
+          "x": "мне исполня́ется де́сять лет",
+          "en": "I'm turning ten"
+        },
+        {
+          "x": "вход со двора́",
+          "en": "entrance from the yard"
+        },
+        {
+          "x": "торт",
+          "en": "cake"
+        },
+        {
+          "x": "игры́",
+          "en": "games"
+        },
+        {
+          "x": "зага́дка",
+          "en": "puzzle"
+        },
+        {
+          "x": "найдёт",
+          "en": "will find"
+        },
+        {
+          "x": "принеси́",
+          "en": "bring (to a friend)"
+        },
+        {
+          "x": "собира́ю ключи́",
+          "en": "I collect keys"
+        },
+        {
+          "x": "прийти́ за детьми́",
+          "en": "come to collect the children"
+        },
+        {
+          "x": "вы́пить ча́ю",
+          "en": "have a cup of tea"
+        },
+        {
+          "x": "до пя́тницы",
+          "en": "by Friday"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time does the party start?",
+          "options": [
+            "at two in the afternoon",
+            "at three",
+            "at six in the evening"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where will the party be if it rains?",
+          "options": [
+            "in Lev's cafe",
+            "in Tima's flat",
+            "at school"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What happens at three?",
+          "options": [
+            "a puzzle: who finds an old key first",
+            "the cake comes out",
+            "the parents come"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Tima ask guests to bring?",
+          "options": [
+            "presents",
+            "an old key, if they have one",
+            "a cake"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When can parents come for their children?",
+          "options": [
+            "at quarter to six",
+            "at six sharp",
+            "at half past five"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When does the party end? Write the time in Russian.",
+          "accept": [
+            "в шесть часо́в ве́чера",
+            "в шесть часо́в",
+            "в шесть",
+            "в 18:00",
+            "шесть часо́в ве́чера",
+            "в 6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07-t2",
+      "title": "Eighty years in Tomsk",
+      "band": "A2",
+      "paras": [
+        [
+          {
+            "x": "Вчера́ Валенти́не Степа́новне Ершо́вой испо́лнилось во́семьдесят лет.",
+            "en": "Yesterday Valentina Stepanovna Yershova turned eighty."
+          },
+          {
+            "x": "Мы поздравля́ем её с юбиле́ем!",
+            "en": "We congratulate her on her birthday!"
+          }
+        ],
+        [
+          {
+            "x": "Валенти́на Степа́новна родила́сь в дере́вне на Оби́ тре́тьего ма́рта 1946 го́да.",
+            "en": "Valentina Stepanovna was born in a village on the Ob on the third of March 1946."
+          },
+          {
+            "x": "В шко́лу она́ ходи́ла пешко́м, пять киломе́тров туда́ и пять обра́тно.",
+            "en": "She walked to school, five kilometres there and five back."
+          },
+          {
+            "x": "В 1963 году́ она́ прие́хала в Томск и ста́ла рабо́тать на по́чте.",
+            "en": "In 1963 she came to Tomsk and started working at the post office."
+          }
+        ],
+        [
+          {
+            "x": "В 1968 году́ она́ вы́шла за́муж за Алексе́я Ершо́ва, учи́теля исто́рии.",
+            "en": "In 1968 she married Aleksei Yershov, a history teacher."
+          },
+          {
+            "x": "У них два сы́на и дочь. Пе́рвый сын роди́лся в 1970 году́.",
+            "en": "They have two sons and a daughter. Their first son was born in 1970."
+          },
+          {
+            "x": "Три́дцать пять лет Валенти́на Степа́новна рабо́тала на почта́мте на проспе́кте Ле́нина.",
+            "en": "For thirty-five years Valentina Stepanovna worked at the main post office on Lenin Avenue."
+          }
+        ],
+        [
+          {
+            "x": "Её муж у́мер в 2010 году́.",
+            "en": "Her husband died in 2010."
+          },
+          {
+            "x": "Сейча́с у неё пять вну́ков и два пра́внука.",
+            "en": "Now she has five grandchildren and two great-grandchildren."
+          },
+          {
+            "x": "Ка́ждое воскресе́нье в по́лдень де́ти и вну́ки прихо́дят к ней на обе́д.",
+            "en": "Every Sunday at noon her children and grandchildren come to her for lunch."
+          },
+          {
+            "x": "Она́ говори́т: «Мой люби́мый пра́здник Ма́сленица. Я пеку́ сто блино́в!»",
+            "en": "She says: \"My favourite holiday is Maslenitsa. I make a hundred pancakes!\""
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "испо́лнилось во́семьдесят лет",
+          "en": "turned eighty"
+        },
+        {
+          "x": "дере́вня",
+          "en": "village"
+        },
+        {
+          "x": "на Оби́",
+          "en": "on the river Ob"
+        },
+        {
+          "x": "ходи́ла пешко́м",
+          "en": "walked"
+        },
+        {
+          "x": "киломе́тр",
+          "en": "kilometre"
+        },
+        {
+          "x": "туда́ и обра́тно",
+          "en": "there and back"
+        },
+        {
+          "x": "ста́ла рабо́тать",
+          "en": "started working"
+        },
+        {
+          "x": "учи́тель исто́рии",
+          "en": "history teacher"
+        },
+        {
+          "x": "почта́мт",
+          "en": "main post office"
+        },
+        {
+          "x": "проспе́кт",
+          "en": "avenue"
+        },
+        {
+          "x": "пра́внук",
+          "en": "great-grandson"
+        },
+        {
+          "x": "пеку́",
+          "en": "I bake, make"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How old is Valentina Stepanovna?",
+          "options": [
+            "eighty",
+            "sixty-three",
+            "seventy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where was she born?",
+          "options": [
+            "in Tomsk",
+            "in a village on the Ob",
+            "in Omsk"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did she get to school?",
+          "options": [
+            "on foot",
+            "by bus",
+            "by boat"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where did she work?",
+          "options": [
+            "at a school",
+            "at the post office",
+            "at a hospital"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When does her family get together?",
+          "options": [
+            "every Sunday at noon",
+            "every Saturday evening",
+            "only at Maslenitsa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "In which year did she get married? Write it in Russian, in words or digits.",
+          "accept": [
+            "в 1968 году́",
+            "1968",
+            "в ты́сяча девятьсо́т шестьдеся́т восьмо́м году́",
+            "ты́сяча девятьсо́т шестьдеся́т восьмо́й"
+          ]
+        }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-07-h1",
+      "title": "The train from Omsk",
+      "band": "A2",
+      "kind": "messages",
+      "speakersNote": "a message from Lida to Emma, then announcements at Tomsk station",
+      "paras": [
+        [
+          {
+            "x": "Э́мма, здра́вствуйте, э́то Ли́дия.",
+            "en": "Emma, hello, it's Lidiya.",
+            "s": "Ли́дия"
+          },
+          {
+            "x": "Мой по́езд прихо́дит в Томск двена́дцатого, в два́дцать мину́т седьмо́го утра́.",
+            "en": "My train arrives in Tomsk on the twelfth, at twenty past six in the morning.",
+            "s": "Ли́дия"
+          },
+          {
+            "x": "Ваго́н пя́тый. Пожа́луйста, не встреча́йте меня́ так ра́но, я возьму́ такси́.",
+            "en": "Carriage five. Please don't meet me so early, I'll take a taxi.",
+            "s": "Ли́дия"
+          },
+          {
+            "x": "И переда́йте Ива́ну: пусть спит!",
+            "en": "And tell Ivan: let him sleep!",
+            "s": "Ли́дия"
+          },
+          {
+            "x": "Я позвоню́ вам из такси́. Е́сли бу́дут вопро́сы, звони́те.",
+            "en": "I'll ring you from the taxi. If you have any questions, ring me.",
+            "s": "Ли́дия"
+          },
+          {
+            "x": "Я о́чень жду пра́здника! До свида́ния!",
+            "en": "I'm really looking forward to the party! Goodbye!",
+            "s": "Ли́дия"
+          }
+        ],
+        [
+          {
+            "x": "Внима́ние! По́езд из О́мска прибыва́ет на второ́й путь с опозда́нием на два́дцать мину́т.",
+            "en": "Attention please! The train from Omsk will arrive at platform two twenty minutes late.",
+            "s": "Ди́ктор"
+          },
+          {
+            "x": "Вре́мя прибы́тия: 6:40.",
+            "en": "Arrival time: 6:40.",
+            "s": "Ди́ктор"
+          },
+          {
+            "x": "Нумера́ция ваго́нов с головы́ по́езда.",
+            "en": "Carriages are numbered from the front of the train.",
+            "s": "Ди́ктор"
+          },
+          {
+            "x": "По́езд в Новосиби́рск отправля́ется в 7:15 с пе́рвого пути́.",
+            "en": "The train to Novosibirsk leaves at 7:15 from platform one.",
+            "s": "Ди́ктор"
+          },
+          {
+            "x": "Повторя́ю: по́езд из О́мска прибыва́ет в 6:40 на второ́й путь.",
+            "en": "I repeat: the train from Omsk arrives at 6:40 at platform two.",
+            "s": "Ди́ктор"
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "ваго́н",
+          "en": "carriage"
+        },
+        {
+          "x": "не встреча́йте меня́",
+          "en": "don't meet me"
+        },
+        {
+          "x": "пусть спит",
+          "en": "let him sleep"
+        },
+        {
+          "x": "внима́ние",
+          "en": "attention"
+        },
+        {
+          "x": "прибыва́ет",
+          "en": "arrives"
+        },
+        {
+          "x": "путь, на второ́й путь",
+          "en": "track, platform; to platform two"
+        },
+        {
+          "x": "с опозда́нием на два́дцать мину́т",
+          "en": "twenty minutes late"
+        },
+        {
+          "x": "вре́мя прибы́тия",
+          "en": "arrival time"
+        },
+        {
+          "x": "отправля́ется",
+          "en": "leaves, departs"
+        },
+        {
+          "x": "нумера́ция ваго́нов с головы́ по́езда",
+          "en": "carriages are numbered from the front of the train"
+        },
+        {
+          "x": "повторя́ю",
+          "en": "I repeat"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When does Lida say her train arrives?",
+          "options": [
+            "at twenty past six",
+            "at twenty to seven",
+            "at quarter past seven"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which carriage is Lida in?",
+          "options": [
+            "the fifth",
+            "the second",
+            "the twentieth"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Lida ask?",
+          "options": [
+            "Don't meet me so early, I'll take a taxi.",
+            "Meet me at the exit.",
+            "Bring Ivan with you."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How late is the train from Omsk?",
+          "options": [
+            "twenty minutes",
+            "ten minutes",
+            "an hour"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which platform does the train from Omsk come to?",
+          "options": [
+            "platform two",
+            "platform one",
+            "platform five"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When does the train to Novosibirsk leave?",
+          "options": [
+            "at 7:15",
+            "at 6:40",
+            "at 6:20"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When does Lida's train really arrive? Write the time in Russian.",
+          "accept": [
+            "без двадцати́ семь",
+            "без двадцати́ семь утра́",
+            "в 6:40",
+            "6:40",
+            "шесть со́рок",
+            "в шесть со́рок"
+          ]
+        }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-07-d1",
+      "title": "Dates and times",
+      "lines": [
+        {
+          "x": "Ти́ма роди́лся двена́дцатого ию́ля.",
+          "en": "Tima was born on the twelfth of July."
+        },
+        {
+          "x": "Пра́здник начался́ в два часа́ дня.",
+          "en": "The party began at two in the afternoon."
+        },
+        {
+          "x": "Ли́да прие́хала без двадцати́ семь утра́.",
+          "en": "Lida arrived at twenty to seven in the morning."
+        },
+        {
+          "x": "Ива́н Серге́евич пришёл на вокза́л в шесть утра́.",
+          "en": "Ivan Sergeyevich came to the station at six in the morning."
+        },
+        {
+          "x": "Ли́да жила́ в тре́тьей кварти́ре пять лет.",
+          "en": "Lida lived in flat three for five years."
+        },
+        {
+          "x": "Она́ уе́хала пе́рвого сентября́.",
+          "en": "She left on the first of September."
+        },
+        {
+          "x": "Ки́ра стоя́ла на стремя́нке у две́ри.",
+          "en": "Kira was standing on a stepladder by the door."
+        },
+        {
+          "x": "В полови́не деся́того зазвони́л телефо́н.",
+          "en": "At half past nine the phone rang."
+        },
+        {
+          "x": "Мы встре́тимся в четве́рг в полови́не тре́тьего.",
+          "en": "We'll meet on Thursday at half past two."
+        },
+        {
+          "x": "Э́тот дом постро́или в девятна́дцатом ве́ке.",
+          "en": "This house was built in the nineteenth century."
+        }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-07-tr1",
+      "title": "Lida's life",
+      "intro": "Lida tells the guests about her life at Tima's party.",
+      "lines": [
+        {
+          "en": "I was born in Omsk on the fifth of March.",
+          "x": "Я родила́сь в О́мске пя́того ма́рта.",
+          "alts": [
+            "Я родила́сь пя́того ма́рта в О́мске.",
+            "Я родила́сь в О́мске 5 ма́рта.",
+            "Родила́сь в О́мске пя́того ма́рта."
+          ]
+        },
+        {
+          "en": "At nineteen I came to Tomsk.",
+          "x": "В девятна́дцать лет я прие́хала в Томск.",
+          "alts": [
+            "Я прие́хала в Томск в девятна́дцать лет.",
+            "В девятна́дцать лет прие́хала в Томск."
+          ]
+        },
+        {
+          "en": "I studied at the university.",
+          "x": "Я учи́лась в университе́те.",
+          "alts": [
+            "Я учи́лась в университе́те здесь."
+          ]
+        },
+        {
+          "en": "For five years I lived in flat three.",
+          "x": "Пять лет я жила́ в тре́тьей кварти́ре.",
+          "alts": [
+            "Я жила́ в тре́тьей кварти́ре пять лет.",
+            "Пять лет я жила́ в кварти́ре но́мер три."
+          ]
+        },
+        {
+          "en": "On the first of September I left for Omsk.",
+          "x": "Пе́рвого сентября́ я уе́хала в Омск.",
+          "alts": [
+            "Я уе́хала в Омск пе́рвого сентября́.",
+            "1 сентября́ я уе́хала в Омск."
+          ]
+        },
+        {
+          "en": "I worked in Omsk for many years.",
+          "x": "Я мно́го лет рабо́тала в О́мске.",
+          "alts": [
+            "Мно́го лет я рабо́тала в О́мске.",
+            "Я рабо́тала в О́мске мно́го лет."
+          ]
+        },
+        {
+          "en": "And now I want to come back.",
+          "x": "А тепе́рь я хочу́ верну́ться.",
+          "alts": [
+            "А сейча́с я хочу́ верну́ться.",
+            "Тепе́рь я хочу́ верну́ться.",
+            "А тепе́рь я хочу́ верну́ться в Томск."
+          ]
+        }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-07-b1",
+      "title": "My birthday",
+      "sents": [
+        {
+          "x": "Двена́дцатого ию́ля мне испо́лнилось де́сять лет.",
+          "en": "On the twelfth of July I turned ten."
+        },
+        {
+          "x": "Ли́да прие́хала из О́мска ра́но у́тром.",
+          "en": "Lida came from Omsk early in the morning."
+        },
+        {
+          "x": "Го́сти пришли́ в два часа́ дня.",
+          "en": "The guests came at two in the afternoon."
+        },
+        {
+          "x": "Пе́рвым пришёл Лев с больши́м пирого́м.",
+          "en": "Lev came first, with a big pie."
+        },
+        {
+          "x": "В четы́ре часа́ ма́ма принесла́ торт.",
+          "en": "At four Mum brought the cake."
+        },
+        {
+          "x": "На нём бы́ло де́сять свече́й.",
+          "en": "There were ten candles on it."
+        },
+        {
+          "x": "Анто́н подари́л мне коро́бку для ключе́й.",
+          "en": "Anton gave me a box for my keys."
+        },
+        {
+          "x": "В ней двена́дцать ма́леньких я́щиков.",
+          "en": "It has twelve little drawers."
+        },
+        {
+          "x": "Э́мма подари́ла мне кни́гу о замка́х.",
+          "en": "Emma gave me a book about locks."
+        },
+        {
+          "x": "Э́то был о́чень весёлый день рожде́ния.",
+          "en": "It was a really fun birthday."
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-07-sc1",
+      "title": "When shall we meet?",
+      "brief": "Your friend Kira rings to arrange a meeting. Agree a day, a date, a time in words and a place. Use ты.",
+      "turns": [
+        {
+          "npc": "Приве́т! Дава́й встре́тимся на сле́дующей неде́ле. Когда́ тебе́ удо́бно?",
+          "npcEn": "Hi! Let's meet next week. When suits you?",
+          "intent": "Say hi, and suggest Wednesday.",
+          "accept": [
+            "Приве́т! Дава́й в сре́ду.",
+            "Приве́т! Мо́жет быть, в сре́ду?",
+            "Приве́т! Мне удо́бно в сре́ду."
+          ],
+          "require": [
+            {
+              "label": "say hi",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:при́?в[её]́?т|здра́?вству́?й)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            },
+            {
+              "label": "Wednesday",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:в[^\\p{L}\\p{M}\\d]+ср[её]́?ду́?|ср[её]́?да́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "В сре́ду? А како́е э́то число́?",
+          "npcEn": "Wednesday? What's the date then?",
+          "intent": "Say it's the fifteenth of October.",
+          "accept": [
+            "Пятна́дцатое октября́.",
+            "Э́то пятна́дцатое октября́.",
+            "Пятна́дцатого октября́."
+          ],
+          "require": [
+            {
+              "label": "the fifteenth",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:пя́?тна́?дца́?то́?[её]́?|пя́?тна́?дца́?то́?го́?|15)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            },
+            {
+              "label": "October",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:о́?ктя́?бря́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Хорошо́. Во ско́лько?",
+          "npcEn": "Fine. What time?",
+          "intent": "Suggest half past six in the evening.",
+          "accept": [
+            "В полови́не седьмо́го ве́чера.",
+            "Дава́й в полови́не седьмо́го.",
+            "В полови́не седьмо́го."
+          ],
+          "require": [
+            {
+              "label": "half past six",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:в[^\\p{L}\\p{M}\\d]+по́?ло́?ви́?н[её]́?[^\\p{L}\\p{M}\\d]+с[её]́?дьмо́?го́?|по́?ло́?ви́?на́?[^\\p{L}\\p{M}\\d]+с[её]́?дьмо́?го́?|18:30)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "А где?",
+          "npcEn": "And where?",
+          "intent": "Suggest Lev's cafe.",
+          "accept": [
+            "В кафе́ у Льва.",
+            "Дава́й в кафе́ у Льва.",
+            "Дава́й встре́тимся в кафе́ у Льва."
+          ],
+          "require": [
+            {
+              "label": "Lev's cafe",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ка́?ф[её]́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Ой, в полови́не седьмо́го я не могу́. У меня́ ле́кция, она́ конча́ется в семь.",
+          "npcEn": "Oh, I can't at half past six. I've got a lecture, it ends at seven.",
+          "intent": "Suggest quarter past seven instead.",
+          "accept": [
+            "Тогда́ в че́тверть восьмо́го?",
+            "Дава́й в че́тверть восьмо́го.",
+            "Хорошо́, тогда́ в че́тверть восьмо́го."
+          ],
+          "require": [
+            {
+              "label": "quarter past seven",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:в[^\\p{L}\\p{M}\\d]+ч[её]́?тв[её]́?рть[^\\p{L}\\p{M}\\d]+во́?сьмо́?го́?|ч[её]́?тв[её]́?рть[^\\p{L}\\p{M}\\d]+во́?сьмо́?го́?|19:15)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            },
+            {
+              "label": "use ты",
+              "type": "none",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:да́?ва́?йт[её]́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Отли́чно! Зна́чит, в сре́ду, в че́тверть восьмо́го, в кафе́.",
+          "npcEn": "Great! So Wednesday, quarter past seven, in the cafe.",
+          "intent": "Agree, and say see you then.",
+          "accept": [
+            "Да, договори́лись! До встре́чи!",
+            "Хорошо́! До встре́чи в сре́ду!",
+            "Отли́чно, до встре́чи!"
+          ],
+          "require": [
+            {
+              "label": "see you",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:до́?[^\\p{L}\\p{M}\\d]+встр[её]́?чи́?|по́?ка́?|до́?[^\\p{L}\\p{M}\\d]+ср[её]́?ды́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-07-k1",
+      "title": "Dates and holidays",
+      "brief": "Talk about dates, times and holidays, with the times in words. Say two or three sentences each time; in the last one, at least ten.",
+      "prompts": [
+        {
+          "x": "Како́е сего́дня число́?",
+          "en": "What's the date today?",
+          "s": "Ни́на Па́вловна",
+          "hints": [
+            "Сего́дня ...",
+            "За́втра ..."
+          ],
+          "model": [
+            {
+              "x": "Сего́дня два́дцать второ́е ма́я.",
+              "en": "Today is the twenty-second of May."
+            },
+            {
+              "x": "А за́втра суббо́та.",
+              "en": "And tomorrow is Saturday."
+            }
+          ]
+        },
+        {
+          "x": "Когда́ у тебя́ день рожде́ния?",
+          "en": "When's your birthday?",
+          "s": "Ти́ма",
+          "hints": [
+            "Мой день рожде́ния ...",
+            "Я обы́чно ..."
+          ],
+          "model": [
+            {
+              "x": "Мой день рожде́ния тре́тьего ноября́.",
+              "en": "My birthday is on the third of November."
+            },
+            {
+              "x": "Я обы́чно отмеча́ю его́ с друзья́ми в кафе́.",
+              "en": "I usually celebrate it with friends in a cafe."
+            }
+          ]
+        },
+        {
+          "x": "Извини́те, кото́рый час?",
+          "en": "Excuse me, what time is it?",
+          "s": "Оле́г Ви́кторович",
+          "hints": [
+            "Сейча́с ...",
+            "полови́на ..."
+          ],
+          "model": [
+            {
+              "x": "Сейча́с полови́на пя́того.",
+              "en": "It's half past four."
+            },
+            {
+              "x": "Ро́вно полови́на пя́того.",
+              "en": "Half past four exactly."
+            }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Congratulate a woman colleague on 8 March, and wish her happiness and health.",
+          "hints": [
+            "Поздравля́ю вас ...",
+            "Сча́стья ..."
+          ],
+          "model": [
+            {
+              "x": "Поздравля́ю вас с Восьмы́м ма́рта!",
+              "en": "Happy Women's Day!"
+            },
+            {
+              "x": "Сча́стья вам и здоро́вья!",
+              "en": "I wish you happiness and health!"
+            }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "At the station, ask when the next train to Omsk leaves, and which platform it goes from.",
+          "hints": [
+            "Скажи́те, пожа́луйста ...",
+            "сле́дующий по́езд"
+          ],
+          "model": [
+            {
+              "x": "Скажи́те, пожа́луйста, когда́ сле́дующий по́езд в Омск?",
+              "en": "Excuse me, when is the next train to Omsk?"
+            },
+            {
+              "x": "С како́го пути́?",
+              "en": "From which platform?"
+            }
+          ]
+        },
+        {
+          "x": "Расскажи́те о свое́й жи́зни. Когда́ и где вы родили́сь?",
+          "en": "Tell me about your life. When and where were you born?",
+          "s": "Ли́дия",
+          "hints": [
+            "Я роди́лся ... / Я родила́сь ...",
+            "в ... году́",
+            "В ... лет я ...",
+            "Сейча́с я ..."
+          ],
+          "model": [
+            {
+              "x": "Я родила́сь в Ду́блине.",
+              "en": "I was born in Dublin."
+            },
+            {
+              "x": "Мой день рожде́ния девя́того апре́ля.",
+              "en": "My birthday is on the ninth of April."
+            },
+            {
+              "x": "Я родила́сь в ты́сяча девятьсо́т девяно́сто седьмо́м году́.",
+              "en": "I was born in 1997."
+            },
+            {
+              "x": "В шко́лу я пошла́ в шесть лет.",
+              "en": "I started school at six."
+            },
+            {
+              "x": "В две ты́сячи пятна́дцатом году́ я поступи́ла в университе́т.",
+              "en": "In 2015 I went to university."
+            },
+            {
+              "x": "Я учи́лась там четы́ре го́да.",
+              "en": "I studied there for four years."
+            },
+            {
+              "x": "Пото́м я рабо́тала в саду́ в Ду́блине.",
+              "en": "Then I worked at a garden in Dublin."
+            },
+            {
+              "x": "В про́шлом году́ я в пе́рвый раз была́ в Росси́и.",
+              "en": "Last year I was in Russia for the first time."
+            },
+            {
+              "x": "Сейча́с я живу́ в То́мске и учу́ ру́сский язы́к.",
+              "en": "Now I live in Tomsk and I'm learning Russian."
+            },
+            {
+              "x": "Мой люби́мый пра́здник здесь Но́вый год.",
+              "en": "My favourite holiday here is New Year."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-07-w1",
+      "title": "A birthday card",
+      "prompt": "Write a birthday card to a friend, with a wish and an invitation: the date and the time in words. 30 to 50 words.",
+      "minWords": 30,
+      "maxWords": 50,
+      "plan": [
+        "Congratulate your friend.",
+        "A wish.",
+        "Invite them: the date, the time in words, the place."
+      ],
+      "checks": [
+        {
+          "label": "at least 30 words",
+          "type": "minWords",
+          "n": 30
+        },
+        {
+          "label": "С днём рожде́ния",
+          "type": "contains",
+          "any": [
+            "с днем рождения"
+          ]
+        },
+        {
+          "label": "a date (пя́того ма́я)",
+          "type": "contains",
+          "any": [
+            "января",
+            "февраля",
+            "марта",
+            "апреля",
+            "мая",
+            "июня",
+            "июля",
+            "августа",
+            "сентября",
+            "октября",
+            "ноября",
+            "декабря"
+          ]
+        },
+        {
+          "label": "a time in words (в полови́не, в че́тверть, без)",
+          "type": "contains",
+          "any": [
+            "в половине",
+            "в четверть",
+            "без",
+            "часов",
+            "часа",
+            "в час",
+            "ровно"
+          ]
+        }
+      ],
+      "model": "Дорога́я Ка́тя! Поздравля́ю тебя́ с днём рожде́ния! Сча́стья тебе́ и здоро́вья! В суббо́ту, пя́того ма́я, я приглаша́ю тебя́ в кафе́ у Льва на пе́рвом этаже́ на́шего до́ма. Приходи́ в полови́не седьмо́го ве́чера. Бу́дут друзья́, торт и му́зыка!"
+    },
+    {
+      "id": "a2-07-w2",
+      "title": "My life so far",
+      "prompt": "Write about your life so far, with at least five dates and years. 80 to 100 words.",
+      "minWords": 80,
+      "maxWords": 100,
+      "plan": [
+        "When and where you were born.",
+        "School and study.",
+        "Work and moves.",
+        "Family events.",
+        "Now, and a plan."
+      ],
+      "checks": [
+        {
+          "label": "at least 80 words",
+          "type": "minWords",
+          "n": 80
+        },
+        {
+          "label": "роди́лся or родила́сь",
+          "type": "contains",
+          "any": [
+            "родился",
+            "родилась"
+          ]
+        },
+        {
+          "label": "a year: в ... году́",
+          "type": "regex",
+          "pattern": "в\\s+[^.!?]{0,60}?году",
+          "flags": "iu"
+        },
+        {
+          "label": "a date with the month",
+          "type": "contains",
+          "any": [
+            "января",
+            "февраля",
+            "марта",
+            "апреля",
+            "мая",
+            "июня",
+            "июля",
+            "августа",
+            "сентября",
+            "октября",
+            "ноября",
+            "декабря"
+          ]
+        }
+      ],
+      "model": "Я родила́сь девя́того апре́ля 1995 го́да в Ко́рке, на ю́ге Ирла́ндии. В 2001 году́ я пошла́ в шко́лу. В 2013 году́ мы перее́хали в Ду́блин, и я поступи́ла в университе́т. Я учи́лась там четы́ре го́да. В 2017 году́ я ста́ла рабо́тать в библиоте́ке. Пя́того ию́ня 2020 го́да мой брат жени́лся, а в 2022 году́ у него́ родила́сь дочь, моя́ племя́нница. В про́шлом году́ я в пе́рвый раз была́ в Росси́и. Пе́рвого сентября́ я прие́хала в Томск учи́ть ру́сский язы́к. Здесь я живу́ на второ́м этаже́ ста́рого до́ма."
+    }
+  ],
+  "test": [
+    {
+      "kind": "choose",
+      "lesson": "a2-07-l1",
+      "q": "Мой брат живёт на ___ этаже́.",
+      "en": "My brother lives on the second floor.",
+      "options": [
+        "тре́тем",
+        "тре́тьем",
+        "тре́тий"
+      ],
+      "answer": 1,
+      "why": "Two floors up is тре́тий эта́ж, and тре́тий keeps ь: на тре́тьем."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-07-l1",
+      "q": "Я была́ в О́мске во ___ раз.",
+      "en": "I was in Omsk for the second time.",
+      "options": [
+        "второ́й",
+        "второ́м",
+        "второ́го"
+      ],
+      "answer": 0,
+      "why": "в + accusative: во второ́й раз."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-07-l1",
+      "q": "Мой брат прие́хал в Томск в ___ раз. (5)",
+      "x": "пя́тый",
+      "en": "My brother came to Tomsk for the fifth time.",
+      "why": "в + accusative: пя́тый раз."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-07-l1",
+      "q": "Ка́ссы на ___ этаже́. (1)",
+      "x": "пе́рвом",
+      "en": "The ticket offices are on the ground floor.",
+      "why": "The ground floor is пе́рвый: на пе́рвом этаже́."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-07-l1",
+      "en": "Our flat is on the first floor.",
+      "x": "На́ша кварти́ра на второ́м этаже́.",
+      "alts": [
+        "На́ша кварти́ра на 2 этаже́."
+      ],
+      "why": "One floor up is второ́й эта́ж: на второ́м этаже́."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-07-l1",
+      "en": "This is my last day at work.",
+      "x": "Э́то мой после́дний день на рабо́те.",
+      "alts": [
+        "Сего́дня мой после́дний день на рабо́те."
+      ],
+      "why": "после́дний = last."
+    },
+    {
+      "kind": "fix",
+      "lesson": "a2-07-l1",
+      "bad": "Он живёт в двадца́том пе́рвом до́ме.",
+      "x": "Он живёт в два́дцать пе́рвом до́ме.",
+      "alts": [
+        "Он живёт в до́ме 21.",
+        "Он живёт в до́ме но́мер два́дцать оди́н."
+      ],
+      "en": "He lives in house number twenty-one.",
+      "why": "Only the last word is an ordinal."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-07-l2",
+      "q": "Ве́ра родила́сь ___ а́вгуста.",
+      "en": "Vera was born on the second of August.",
+      "options": [
+        "второ́е",
+        "во второ́м",
+        "второ́го"
+      ],
+      "answer": 2,
+      "why": "On a date: genitive, второ́го."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-07-l2",
+      "q": "Мой оте́ц ___ на мое́й ма́ме в 1985 году́.",
+      "en": "My father married my mother in 1985.",
+      "options": [
+        "вы́шел за́муж",
+        "жени́лся",
+        "жени́лась"
+      ],
+      "answer": 1,
+      "why": "Of a man: жени́ться на + prepositional."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-07-l2",
+      "q": "Сего́дня ___ декабря́. (31)",
+      "x": "три́дцать пе́рвое",
+      "en": "Today is the thirty-first of December.",
+      "why": "Only the last word is an ordinal, neuter: три́дцать пе́рвое."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-07-l2",
+      "q": "Мы прие́хали в Росси́ю в две ты́сячи двадца́том ___.",
+      "x": "году́",
+      "en": "We came to Russia in 2020.",
+      "why": "In a year: в ... году́."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-07-l2",
+      "en": "Happy Christmas! (to a friend)",
+      "x": "С Рождество́м!",
+      "alts": [
+        "Поздравля́ю тебя́ с Рождество́м!",
+        "Поздравля́ю с Рождество́м!"
+      ],
+      "why": "с + instrumental."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-07-l2",
+      "en": "My grandmother was born on the first of January.",
+      "x": "Моя́ ба́бушка родила́сь пе́рвого января́.",
+      "alts": [
+        "Ба́бушка родила́сь пе́рвого января́.",
+        "Моя́ ба́бушка родила́сь 1 января́."
+      ],
+      "why": "On a date: пе́рвого января́."
+    },
+    {
+      "kind": "fix",
+      "lesson": "a2-07-l2",
+      "bad": "Сего́дня пе́рвый ию́нь.",
+      "x": "Сего́дня пе́рвое ию́ня.",
+      "alts": [
+        "Сего́дня 1 ию́ня."
+      ],
+      "en": "Today is the first of June.",
+      "why": "The date: пе́рвое + month in the genitive."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-07-l3",
+      "q": "8:30 = ___",
+      "en": "half past eight",
+      "options": [
+        "полови́на восьмо́го",
+        "полови́на девя́того",
+        "без полови́ны де́вять"
+      ],
+      "answer": 1,
+      "why": "Half past eight is in the ninth hour: девя́того."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-07-l3",
+      "x": "Магази́н закрыва́ется без че́тверти де́вять.",
+      "q": "When does the shop close?",
+      "options": [
+        "8:45",
+        "9:15",
+        "9:45"
+      ],
+      "answer": 0,
+      "why": "без че́тверти де́вять = quarter to nine."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-07-l3",
+      "q": "Мы обе́даем в ___ второ́го. (1:30)",
+      "x": "полови́не",
+      "en": "We have lunch at half past one.",
+      "why": "At half past: в полови́не."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-07-l3",
+      "q": "Сейча́с че́тверть ___. (3:15)",
+      "x": "четвёртого",
+      "en": "It's quarter past three.",
+      "why": "Into the next hour: четвёртого."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-07-l3",
+      "en": "The concert begins at quarter to seven.",
+      "x": "Конце́рт начина́ется без че́тверти семь.",
+      "alts": [
+        "Конце́рт начина́ется в 18:45."
+      ],
+      "why": "No в before без."
+    },
+    {
+      "kind": "fix",
+      "lesson": "a2-07-l3",
+      "bad": "Встре́тимся в без пяти́ шесть.",
+      "x": "Встре́тимся без пяти́ шесть.",
+      "alts": [
+        "Дава́й встре́тимся без пяти́ шесть."
+      ],
+      "en": "Let's meet at five to six.",
+      "why": "No в before без."
+    }
+  ]
+}

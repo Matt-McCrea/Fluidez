@@ -1,0 +1,3350 @@
+{
+  "id": "a2-14",
+  "band": "A2",
+  "n": 14,
+  "title": "He asked if I would come",
+  "goal": "Say why you do something with что́бы, report what people said and asked, and talk about learning a language.",
+  "canDo": [
+    "say why you came or what something is for (что́бы, прие́хал учи́ться)",
+    "report what someone said, asked and wanted to know",
+    "ask and answer about learning Russian",
+    "manage a language class: ask to repeat, ask what a word means"
+  ],
+  "lessons": [
+    {
+      "id": "a2-14-l1",
+      "title": "In order to",
+      "canDo": "say why you do something and what something is for",
+      "intro": "This lesson is about saying why: что́бы + infinitive (in order to), the infinitive alone after verbs of motion, and для + genitive (for). It also has the words for learning a language.",
+      "words": [
+        {
+          "x": "что́бы",
+          "en": "(in order) to, so that"
+        },
+        {
+          "x": "изуча́ть (изуча́ю) + acc",
+          "en": "to study (a subject)"
+        },
+        {
+          "x": "иностра́нный",
+          "en": "foreign"
+        },
+        {
+          "x": "грамма́тика",
+          "en": "grammar"
+        },
+        {
+          "x": "произноше́ние",
+          "en": "pronunciation"
+        },
+        {
+          "x": "ударе́ние",
+          "en": "stress (in a word)"
+        },
+        {
+          "x": "перево́д",
+          "en": "translation"
+        },
+        {
+          "x": "переводи́ть (перевожу́, перево́дишь) / перевести́ (переведу́, переведёшь; перевёл, перевела́) + acc с + gen на + acc",
+          "en": "to translate (from ... into)"
+        },
+        {
+          "x": "слова́рь (m; gen словаря́)",
+          "en": "dictionary"
+        },
+        {
+          "x": "упражне́ние",
+          "en": "exercise"
+        },
+        {
+          "x": "пра́вило",
+          "en": "rule"
+        },
+        {
+          "x": "повторя́ть / повтори́ть + acc",
+          "en": "to repeat; to revise"
+        },
+        {
+          "x": "запомина́ть / запо́мнить + acc",
+          "en": "to memorise, remember"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "что́бы + infinitive"
+        },
+        {
+          "t": "p",
+          "html": "<b>что́бы</b> + infinitive means (in order) to. Use it when the same person does both things. A comma always comes before <i>что́бы</i>."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Russian",
+            "English"
+          ],
+          "rows": [
+            [
+              "Я учу́ ру́сский, что́бы чита́ть Че́хова.",
+              "I'm learning Russian to read Chekhov."
+            ],
+            [
+              "Я взяла́ слова́рь, что́бы перевести́ письмо́.",
+              "I took a dictionary to translate the letter."
+            ],
+            [
+              "Э́мма повторя́ет слова́ ка́ждый ве́чер, что́бы их запо́мнить.",
+              "Emma revises words every evening to remember them."
+            ],
+            [
+              "Что́бы хорошо́ говори́ть, на́до мно́го говори́ть.",
+              "To speak well, you have to speak a lot."
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "h",
+          "text": "After verbs of motion"
+        },
+        {
+          "t": "p",
+          "html": "After <i>идти́, е́хать, прийти́, прие́хать, пойти́, пое́хать</i> and the like, the infinitive alone is enough. <i>что́бы</i> is also right."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "Я пришла́ показа́ть вам рису́нки.",
+              "en": "I've come to show you the drawings."
+            },
+            {
+              "x": "Он прие́хал в Томск учи́ться.",
+              "en": "He came to Tomsk to study."
+            },
+            {
+              "x": "Пойдём гуля́ть!",
+              "en": "Let's go for a walk!"
+            },
+            {
+              "x": "Мы пое́хали в Коже́вниково посмотре́ть шкаф.",
+              "en": "We went to Kozhevnikovo to see the cupboard."
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "для + genitive"
+        },
+        {
+          "t": "p",
+          "html": "<b>для</b> + genitive is for a person or a thing. It never comes before an infinitive."
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>слова́рь для студе́нтов</i>: a dictionary for students",
+            "<i>пра́вила для иностра́нцев</i>: rules for foreigners",
+            "<i>Э́то для тебя́.</i>: This is for you."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "What for? Why?"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Answer",
+            "English"
+          ],
+          "rows": [
+            [
+              "Заче́м ты у́чишь ру́сский?",
+              "Что́бы говори́ть с сосе́дями.",
+              "What are you learning Russian for? To talk to my neighbours."
+            ],
+            [
+              "Почему́ ты у́чишь ру́сский?",
+              "Потому́ что я живу́ в То́мске.",
+              "Why are you learning Russian? Because I live in Tomsk."
+            ]
+          ],
+          "targetCols": [
+            0,
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<i>заче́м</i> asks what for, and the answer has <i>что́бы</i>. <i>почему́</i> asks why, and the answer has <i>потому́ что</i>."
+        },
+        {
+          "t": "h",
+          "text": "Study, learn, translate"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>изуча́ть</i> + acc: to study a subject or a language (<i>изуча́ть ру́сский язы́к, исто́рию</i>)",
+            "<i>учи́ть</i> + acc: to learn, learn by heart (<i>учи́ть слова́</i>)",
+            "<i>учи́ться</i>: to be a student (<i>учи́ться в университе́те</i>)",
+            "<i>занима́ться</i>: to study, do your homework (<i>Я занима́юсь ка́ждый ве́чер.</i>)",
+            "<i>перевести́ с англи́йского на ру́сский</i>: to translate from English into Russian",
+            "<i>запо́мнить</i>: to remember, fix in your memory (<i>Я не могу́ запо́мнить э́то сло́во.</i>)"
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <i>Я пришла́ для показа́ть</i> is wrong: <i>Я пришла́ показа́ть</i>, or <i>Я пришла́, что́бы показа́ть</i>.<br><i>перевести́ из англи́йского в ру́сский</i> is wrong: <i>перевести́ с англи́йского на ру́сский</i>."
+        }
+      ],
+      "rules": [
+        "что́бы + infinitive, with a comma: Я учу́ ру́сский, что́бы чита́ть Че́хова",
+        "After a verb of motion the infinitive alone: Он прие́хал учи́ться",
+        "для + genitive, never + infinitive: слова́рь для студе́нтов",
+        "Заче́м? Что́бы ... Почему́? Потому́ что ...",
+        "перевести́ с англи́йского на ру́сский"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "help": "Pick the word that fits.",
+          "items": [
+            {
+              "q": "Я пришла́ ___ вам фотогра́фии.",
+              "en": "I've come to show you the photos.",
+              "options": [
+                "для показа́ть",
+                "показа́ть",
+                "что показа́ть"
+              ],
+              "answer": 1,
+              "why": "After a verb of motion: the infinitive alone."
+            },
+            {
+              "q": "Я взяла́ слова́рь, ___ перевести́ текст.",
+              "en": "I took a dictionary to translate the text.",
+              "options": [
+                "что",
+                "что́бы",
+                "для"
+              ],
+              "answer": 1,
+              "why": "In order to: что́бы + infinitive."
+            },
+            {
+              "q": "Э́тот уче́бник ___ студе́нтов.",
+              "en": "This textbook is for students.",
+              "options": [
+                "для",
+                "что́бы",
+                "за"
+              ],
+              "answer": 0,
+              "why": "For a person: для + genitive."
+            },
+            {
+              "q": "___ ты у́чишь неме́цкий? Что́бы рабо́тать в Берли́не.",
+              "en": "What are you learning German for? To work in Berlin.",
+              "options": [
+                "Почему́",
+                "Где",
+                "Заче́м"
+              ],
+              "answer": 2,
+              "why": "The answer has что́бы, so the question is заче́м."
+            },
+            {
+              "q": "Он перево́дит кни́гу с ру́сского ___ англи́йский.",
+              "en": "He's translating the book from Russian into English.",
+              "options": [
+                "в",
+                "на",
+                "к"
+              ],
+              "answer": 1,
+              "why": "Into a language: на + accusative."
+            },
+            {
+              "q": "Ки́ра ___ исто́рию архитекту́ры.",
+              "en": "Kira studies the history of architecture.",
+              "options": [
+                "изуча́ет",
+                "у́чится",
+                "занима́ет"
+              ],
+              "answer": 0,
+              "why": "To study a subject: изуча́ть + accusative."
+            },
+            {
+              "x": "Лев пое́хал на ры́нок купи́ть ры́бу.",
+              "q": "Why did Lev go to the market?",
+              "options": [
+                "to sell fish",
+                "to buy fish",
+                "to eat fish"
+              ],
+              "answer": 1,
+              "why": "купи́ть = to buy."
+            },
+            {
+              "x": "Ве́ра взяла́ о́тпуск, что́бы отдохну́ть.",
+              "q": "Why did Vera take time off?",
+              "options": [
+                "to rest",
+                "to study",
+                "to travel"
+              ],
+              "answer": 0,
+              "why": "отдохну́ть = to have a rest."
+            },
+            {
+              "x": "Э́мма повторя́ет слова́ ка́ждый ве́чер.",
+              "q": "What does Emma do every evening?",
+              "options": [
+                "She translates letters.",
+                "She revises words.",
+                "She reads Chekhov."
+              ],
+              "answer": 1,
+              "why": "повторя́ть = to revise."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Why and what for",
+          "help": "Write one word.",
+          "items": [
+            {
+              "q": "Я учу́ ру́сский, ___ чита́ть газе́ты.",
+              "x": "что́бы",
+              "en": "I'm learning Russian to read the papers.",
+              "why": "In order to: что́бы."
+            },
+            {
+              "q": "Э́то пода́рок ___ тебя́.",
+              "x": "для",
+              "en": "This present is for you.",
+              "why": "For a person: для + genitive."
+            },
+            {
+              "q": "___ ты пришла́? Что́бы помо́чь.",
+              "x": "Заче́м",
+              "en": "What have you come for? To help.",
+              "why": "The answer has что́бы: заче́м."
+            },
+            {
+              "q": "Он перево́дит пи́сьма с ру́сского ___ англи́йский.",
+              "x": "на",
+              "en": "He translates letters from Russian into English.",
+              "why": "Into a language: на."
+            },
+            {
+              "q": "Анто́н перевёл письмо́ ___ англи́йского.",
+              "x": "с",
+              "en": "Anton translated the letter from English.",
+              "why": "From a language: с + genitive."
+            },
+            {
+              "q": "Я не могу́ ___ э́то сло́во.",
+              "x": "запо́мнить",
+              "en": "I can't remember this word.",
+              "why": "To fix in your memory: запо́мнить."
+            },
+            {
+              "q": "Мы ___ ру́сский язы́к в университе́те.",
+              "x": "изуча́ем",
+              "en": "We study Russian at university.",
+              "why": "изуча́ть: изуча́ем."
+            },
+            {
+              "q": "Каки́е ___ на́до запо́мнить?",
+              "x": "пра́вила",
+              "en": "Which rules do you have to remember?",
+              "why": "Plural of пра́вило: пра́вила."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Russian",
+          "help": "Type the Russian.",
+          "items": [
+            {
+              "en": "I'm learning Russian to talk to my neighbours.",
+              "x": "Я учу́ ру́сский, что́бы говори́ть с сосе́дями.",
+              "alts": [
+                "Я изуча́ю ру́сский, что́бы говори́ть с сосе́дями.",
+                "Я учу́ ру́сский язы́к, что́бы говори́ть с сосе́дями.",
+                "Я изуча́ю ру́сский язы́к, что́бы говори́ть с сосе́дями.",
+                "Учу́ ру́сский, что́бы говори́ть с сосе́дями.",
+                "Я учу́ ру́сский, что́бы разгова́ривать с сосе́дями."
+              ],
+              "why": "что́бы + infinitive."
+            },
+            {
+              "en": "He came to Tomsk to study.",
+              "x": "Он прие́хал в Томск учи́ться.",
+              "alts": [
+                "Он прие́хал в Томск, что́бы учи́ться.",
+                "Он прие́хал учи́ться в Томск."
+              ],
+              "why": "After a verb of motion the infinitive alone is enough."
+            },
+            {
+              "en": "Let's go for a walk!",
+              "x": "Пойдём гуля́ть!",
+              "alts": [
+                "Дава́й пойдём гуля́ть!",
+                "Дава́йте пойдём гуля́ть!",
+                "Пойдёмте гуля́ть!"
+              ],
+              "why": "пойти́ + infinitive."
+            },
+            {
+              "en": "This is for you. (to a friend)",
+              "x": "Э́то для тебя́.",
+              "alts": [
+                "Э́то тебе́."
+              ],
+              "why": "для + genitive: для тебя́."
+            },
+            {
+              "en": "What are you learning Russian for? (to a friend)",
+              "x": "Заче́м ты у́чишь ру́сский?",
+              "alts": [
+                "Заче́м ты у́чишь ру́сский язы́к?",
+                "Заче́м ты изуча́ешь ру́сский?",
+                "Заче́м ты изуча́ешь ру́сский язы́к?"
+              ],
+              "why": "What for: заче́м."
+            },
+            {
+              "en": "Please translate this letter into Russian. (polite)",
+              "x": "Переведи́те, пожа́луйста, э́то письмо́ на ру́сский.",
+              "alts": [
+                "Переведи́те э́то письмо́ на ру́сский, пожа́луйста.",
+                "Пожа́луйста, переведи́те э́то письмо́ на ру́сский.",
+                "Переведи́те, пожа́луйста, э́то письмо́ на ру́сский язы́к.",
+                "Переведи́те э́то письмо́ на ру́сский язы́к, пожа́луйста.",
+                "Пожа́луйста, переведи́те э́то письмо́ на ру́сский язы́к."
+              ],
+              "why": "Into Russian: на ру́сский."
+            },
+            {
+              "en": "I can't remember this rule.",
+              "x": "Я не могу́ запо́мнить э́то пра́вило.",
+              "alts": [
+                "Не могу́ запо́мнить э́то пра́вило."
+              ],
+              "why": "запо́мнить = to fix in your memory."
+            },
+            {
+              "en": "We took a dictionary to translate the letter.",
+              "x": "Мы взя́ли слова́рь, что́бы перевести́ письмо́.",
+              "alts": [
+                "Что́бы перевести́ письмо́, мы взя́ли слова́рь."
+              ],
+              "why": "One result: perfective перевести́ after что́бы."
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "help": "Match each Russian word with its English.",
+          "items": [
+            {
+              "x": "слова́рь",
+              "en": "dictionary"
+            },
+            {
+              "x": "ударе́ние",
+              "en": "stress"
+            },
+            {
+              "x": "произноше́ние",
+              "en": "pronunciation"
+            },
+            {
+              "x": "упражне́ние",
+              "en": "exercise"
+            },
+            {
+              "x": "пра́вило",
+              "en": "rule"
+            },
+            {
+              "x": "перево́д",
+              "en": "translation"
+            },
+            {
+              "x": "грамма́тика",
+              "en": "grammar"
+            },
+            {
+              "x": "иностра́нный",
+              "en": "foreign"
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences: why you are learning Russian, and what you do to remember new words.",
+              "checks": [
+                {
+                  "label": "at least three sentences",
+                  "type": "minSentences",
+                  "n": 3
+                },
+                {
+                  "label": "что́бы + infinitive",
+                  "type": "contains",
+                  "any": [
+                    "чтобы"
+                  ]
+                }
+              ],
+              "model": "Я учу́ ру́сский, что́бы чита́ть ру́сские кни́ги. Ка́ждый ве́чер я повторя́ю но́вые слова́. Что́бы их запо́мнить, я пишу́ ка́ждое сло́во три ра́за."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-14-l2",
+      "title": "He said that, she asked whether",
+      "canDo": "report what someone said and asked",
+      "intro": "Reported speech (ко́свенная речь) tells what someone said or asked. Statements take что, yes or no questions take ли, and other questions keep their question word. The verb keeps the tense the person used.",
+      "words": [
+        {
+          "x": "ли",
+          "en": "whether, if"
+        },
+        {
+          "x": "пра́вда",
+          "en": "truth; is it true"
+        },
+        {
+          "x": "то́чно",
+          "en": "exactly, for sure"
+        },
+        {
+          "x": "наприме́р",
+          "en": "for example"
+        },
+        {
+          "x": "зна́чить (зна́чит)",
+          "en": "to mean"
+        },
+        {
+          "x": "проверя́ть / прове́рить + acc",
+          "en": "to check"
+        },
+        {
+          "x": "сомнева́ться (сомнева́юсь) в + prep",
+          "en": "to doubt"
+        },
+        {
+          "x": "сло́жный",
+          "en": "complicated"
+        },
+        {
+          "x": "просто́й",
+          "en": "simple"
+        },
+        {
+          "x": "тру́дный",
+          "en": "difficult"
+        },
+        {
+          "x": "поня́тный",
+          "en": "clear, easy to understand"
+        },
+        {
+          "x": "пра́вильно",
+          "en": "correctly; right"
+        },
+        {
+          "x": "непра́вильно",
+          "en": "wrongly; wrong"
+        },
+        {
+          "x": "ве́рно",
+          "en": "right, true"
+        },
+        {
+          "x": "наоборо́т",
+          "en": "the other way round; on the contrary"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "He said that"
+        },
+        {
+          "t": "p",
+          "html": "For a statement: <i>сказа́л</i>, a comma, <b>что</b>, then the words. Persons change as in English (I becomes he or she). The tense does not: English moves it back (will to would, is to was), Russian keeps the tense of the words spoken."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Said",
+            "Reported",
+            "English"
+          ],
+          "rows": [
+            [
+              "«Я приду́.»",
+              "Он сказа́л, что придёт.",
+              "He said he would come."
+            ],
+            [
+              "«У меня́ нет вре́мени.»",
+              "Она́ сказа́ла, что у неё нет вре́мени.",
+              "She said she had no time."
+            ],
+            [
+              "«Я был в музе́е.»",
+              "Он сказа́л, что был в музе́е.",
+              "He said he had been at the museum."
+            ],
+            [
+              "«Я вас жду.»",
+              "Она́ сказа́ла, что ждёт нас.",
+              "She said she was waiting for us."
+            ]
+          ],
+          "targetCols": [
+            0,
+            1
+          ]
+        },
+        {
+          "t": "h",
+          "text": "She asked whether"
+        },
+        {
+          "t": "p",
+          "html": "For a yes or no question: the word you ask about comes first, then <b>ли</b>. Usually that word is the verb. Never use <i>е́сли</i> for whether."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Asked",
+            "Reported",
+            "English"
+          ],
+          "rows": [
+            [
+              "«Ты придёшь?»",
+              "Он спроси́л, приду́ ли я.",
+              "He asked whether I would come."
+            ],
+            [
+              "«Ты зна́ешь Ли́ду?»",
+              "Она́ спроси́ла, зна́ю ли я Ли́ду.",
+              "She asked whether I knew Lida."
+            ],
+            [
+              "«Э́то оригина́л?»",
+              "Он спроси́л, оригина́л ли э́то.",
+              "He asked whether it was the original."
+            ],
+            [
+              "«Э́то пра́вда?»",
+              "Он спроси́л, пра́вда ли э́то.",
+              "He asked whether it was true."
+            ]
+          ],
+          "targetCols": [
+            0,
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The same <i>ли</i> comes after <i>не зна́ю, не по́мню, хочу́ знать</i>: <i>Не зна́ю, пове́рит ли он.</i> (I don't know whether he'll believe it.)"
+        },
+        {
+          "t": "h",
+          "text": "Questions with a question word"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Asked",
+            "Reported",
+            "English"
+          ],
+          "rows": [
+            [
+              "«Где вы живёте?»",
+              "Она́ спроси́ла, где я живу́.",
+              "She asked where I lived."
+            ],
+            [
+              "«Когда́ начина́ется уро́к?»",
+              "Он спроси́л, когда́ начина́ется уро́к.",
+              "He asked when the lesson began."
+            ],
+            [
+              "«Почему́ вы прие́хали в Томск?»",
+              "Он спроси́л, почему́ я прие́хала в Томск.",
+              "He asked why I had come to Tomsk."
+            ]
+          ],
+          "targetCols": [
+            0,
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A comma comes before <i>что</i>, before the word with <i>ли</i> and before the question word. Verbs that report: <i>сказа́ть, спроси́ть, отве́тить, узна́ть, объясни́ть, написа́ть, по́мнить, не знать</i>."
+        },
+        {
+          "t": "h",
+          "text": "Checking"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>Э́то пра́вда?</i>: Is it true?",
+            "<i>То́чно?</i>: Are you sure?",
+            "<i>Что зна́чит э́то сло́во?</i>: What does this word mean?",
+            "<i>Ве́рно. Пра́вильно.</i>: That's right.",
+            "<i>Непра́вильно.</i>: That's wrong.",
+            "<i>Я сомнева́юсь.</i>: I doubt it. <i>сомнева́ться в</i> + prepositional: <i>Я сомнева́юсь в э́том.</i>"
+          ]
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "Ки́ра сказа́ла, что за́втра не придёт.",
+              "en": "Kira said she wouldn't come tomorrow."
+            },
+            {
+              "x": "Ти́ма спроси́л, мо́жно ли взять Ке́кса на да́чу.",
+              "en": "Tima asked whether he could take Keks to the dacha."
+            },
+            {
+              "x": "Я не по́мню, где я оста́вила слова́рь.",
+              "en": "I don't remember where I left the dictionary."
+            },
+            {
+              "x": "Учи́тель объясни́л, что пра́вило о́чень просто́е.",
+              "en": "The teacher explained that the rule was very simple."
+            },
+            {
+              "x": "Э́то не тру́дно, наоборо́т, э́то о́чень про́сто.",
+              "en": "It's not hard; on the contrary, it's very easy."
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <i>Он спроси́л, е́сли я приду́</i> is wrong: <i>Он спроси́л, приду́ ли я</i>.<br><i>Он сказа́л, что он пришёл бы</i> is wrong for he said he would come: <i>Он сказа́л, что придёт</i>."
+        }
+      ],
+      "rules": [
+        "Он сказа́л, что придёт: the tense of the words spoken stays",
+        "Yes or no: the word asked about + ли: Он спроси́л, приду́ ли я",
+        "Question words stay: Она́ спроси́ла, где я живу́",
+        "Whether is ли, never е́сли"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "help": "Pick the words that fit.",
+          "items": [
+            {
+              "q": "Он спроси́л, ___ я.",
+              "en": "He asked whether I would come.",
+              "options": [
+                "е́сли приду́",
+                "приду́ ли",
+                "ли приду́"
+              ],
+              "answer": 1,
+              "why": "The verb first, then ли."
+            },
+            {
+              "q": "«Я бу́ду до́ма.» Ве́ра сказа́ла, что ___ до́ма.",
+              "en": "Vera said she would be at home.",
+              "options": [
+                "бу́дет",
+                "была́",
+                "бу́ду"
+              ],
+              "answer": 0,
+              "why": "The tense stays the future; the person changes: бу́дет."
+            },
+            {
+              "q": "Она́ спроси́ла, ___ я живу́.",
+              "en": "She asked where I lived.",
+              "options": [
+                "ли где",
+                "где",
+                "что где"
+              ],
+              "answer": 1,
+              "why": "A question word stays as it is."
+            },
+            {
+              "q": "Я не зна́ю, пра́вда ___ э́то.",
+              "en": "I don't know whether it's true.",
+              "options": [
+                "е́сли",
+                "что",
+                "ли"
+              ],
+              "answer": 2,
+              "why": "Whether is ли."
+            },
+            {
+              "q": "Ки́ра сказа́ла, ___ у неё нет вре́мени.",
+              "en": "Kira said she had no time.",
+              "options": [
+                "ли",
+                "что",
+                "чем"
+              ],
+              "answer": 1,
+              "why": "A statement: что."
+            },
+            {
+              "q": "«Я вас жду.» Она́ сказа́ла, что ___ нас.",
+              "en": "She said she was waiting for us.",
+              "options": [
+                "жду",
+                "ждёт",
+                "ждала́"
+              ],
+              "answer": 1,
+              "why": "Present stays present; I becomes she: ждёт."
+            },
+            {
+              "x": "Анто́н спроси́л, где ключ.",
+              "q": "What did Anton want to know?",
+              "options": [
+                "whether there was a key",
+                "where the key was",
+                "whose key it was"
+              ],
+              "answer": 1,
+              "why": "где = where."
+            },
+            {
+              "x": "Ве́ра сказа́ла, что придёт в семь.",
+              "q": "What did Vera say?",
+              "options": [
+                "She came at seven.",
+                "She would come at seven.",
+                "She comes at seven every day."
+              ],
+              "answer": 1,
+              "why": "придёт is the future: she would come."
+            },
+            {
+              "x": "Ти́ма спроси́л, мо́жно ли взять Ке́кса на да́чу.",
+              "q": "What did Tima ask?",
+              "options": [
+                "whether he could take Keks to the dacha",
+                "where Keks was",
+                "why Keks was at the dacha"
+              ],
+              "answer": 0,
+              "why": "мо́жно ли = whether it is allowed."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Reporting the words",
+          "help": "Write the missing word as it is reported.",
+          "items": [
+            {
+              "q": "«Я приду́.» Он сказа́л, что ___.",
+              "x": "придёт",
+              "en": "He said he would come.",
+              "why": "I becomes he; the future stays."
+            },
+            {
+              "q": "«Ты придёшь?» Она́ спроси́ла, ___ ли я.",
+              "x": "приду́",
+              "en": "She asked whether I would come.",
+              "why": "You becomes I: приду́."
+            },
+            {
+              "q": "«Я живу́ в То́мске.» Ки́ра сказа́ла, что ___ в То́мске.",
+              "x": "живёт",
+              "en": "Kira said she lived in Tomsk.",
+              "why": "The present stays: живёт."
+            },
+            {
+              "q": "«Где вы рабо́таете?» Он спроси́л, где я ___.",
+              "x": "рабо́таю",
+              "en": "He asked where I worked.",
+              "why": "You becomes I: рабо́таю."
+            },
+            {
+              "q": "«Мы опозда́ли.» Они́ сказа́ли, что ___.",
+              "x": "опозда́ли",
+              "en": "They said they had been late.",
+              "why": "The past stays: опозда́ли."
+            },
+            {
+              "q": "«Вы зна́ете Ли́ду?» Он спроси́л, ___ ли я Ли́ду.",
+              "x": "зна́ю",
+              "en": "He asked whether I knew Lida.",
+              "why": "The verb first, then ли."
+            },
+            {
+              "q": "«Я позвоню́ ве́чером.» Ма́ма написа́ла, что ___ ве́чером.",
+              "x": "позвони́т",
+              "en": "Mum wrote that she would ring in the evening.",
+              "why": "The future stays: позвони́т."
+            },
+            {
+              "q": "«Когда́ вы уезжа́ете?» Ве́ра спроси́ла, когда́ мы ___.",
+              "x": "уезжа́ем",
+              "en": "Vera asked when we were leaving.",
+              "why": "You becomes we: уезжа́ем."
+            },
+            {
+              "q": "«Э́то пра́вильно?» Я спроси́л, пра́вильно ___ э́то.",
+              "x": "ли",
+              "en": "I asked whether it was right.",
+              "why": "Whether: the word asked about, then ли."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Russian",
+          "help": "Type the Russian.",
+          "items": [
+            {
+              "en": "She said she would come at six.",
+              "x": "Она́ сказа́ла, что придёт в шесть.",
+              "alts": [
+                "Она́ сказа́ла, что придёт в шесть часо́в.",
+                "Она́ сказа́ла, что она́ придёт в шесть.",
+                "Она́ сказа́ла, что она́ придёт в шесть часо́в."
+              ],
+              "why": "The future stays: придёт."
+            },
+            {
+              "en": "He asked whether I lived here.",
+              "x": "Он спроси́л, живу́ ли я здесь.",
+              "alts": [
+                "Он спроси́л, живу́ ли я тут.",
+                "Он спроси́л меня́, живу́ ли я здесь."
+              ],
+              "why": "The verb first, then ли."
+            },
+            {
+              "en": "I don't know whether it's true.",
+              "x": "Я не зна́ю, пра́вда ли э́то.",
+              "alts": [
+                "Не зна́ю, пра́вда ли э́то."
+              ],
+              "why": "Whether: пра́вда ли."
+            },
+            {
+              "en": "She asked where I worked.",
+              "x": "Она́ спроси́ла, где я рабо́таю.",
+              "alts": [
+                "Она́ спроси́ла меня́, где я рабо́таю."
+              ],
+              "why": "The present stays: рабо́таю."
+            },
+            {
+              "en": "What does this word mean?",
+              "x": "Что зна́чит э́то сло́во?",
+              "alts": [
+                "Что э́то сло́во зна́чит?"
+              ],
+              "why": "зна́чить = to mean."
+            },
+            {
+              "en": "Anton said he had no time.",
+              "x": "Анто́н сказа́л, что у него́ нет вре́мени.",
+              "alts": [],
+              "why": "The present stays: у него́ нет."
+            },
+            {
+              "en": "Please check the translation. (polite)",
+              "x": "Прове́рьте, пожа́луйста, перево́д.",
+              "alts": [
+                "Прове́рьте перево́д, пожа́луйста.",
+                "Пожа́луйста, прове́рьте перево́д."
+              ],
+              "why": "One check: прове́рить, прове́рьте."
+            },
+            {
+              "en": "It's not difficult; on the contrary, it's very simple.",
+              "x": "Э́то не тру́дно, наоборо́т, э́то о́чень про́сто.",
+              "alts": [
+                "Э́то не тру́дно, наоборо́т, о́чень про́сто.",
+                "Не тру́дно, наоборо́т, о́чень про́сто."
+              ],
+              "why": "наоборо́т = on the contrary."
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match the pairs",
+          "help": "Match each Russian word with its English.",
+          "items": [
+            {
+              "x": "сло́жный",
+              "en": "complicated"
+            },
+            {
+              "x": "просто́й",
+              "en": "simple"
+            },
+            {
+              "x": "тру́дный",
+              "en": "difficult"
+            },
+            {
+              "x": "поня́тный",
+              "en": "clear"
+            },
+            {
+              "x": "то́чно",
+              "en": "exactly"
+            },
+            {
+              "x": "наприме́р",
+              "en": "for example"
+            },
+            {
+              "x": "наоборо́т",
+              "en": "on the contrary"
+            },
+            {
+              "x": "непра́вильно",
+              "en": "wrongly"
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three or four sentences about a conversation you had this week: what someone said, what they asked, and what you answered.",
+              "checks": [
+                {
+                  "label": "at least three sentences",
+                  "type": "minSentences",
+                  "n": 3
+                },
+                {
+                  "label": "what someone said (сказа́л, что ...)",
+                  "type": "contains",
+                  "any": [
+                    "сказал",
+                    "сказала",
+                    "сказали",
+                    "написал",
+                    "написала",
+                    "ответил",
+                    "ответила"
+                  ]
+                },
+                {
+                  "label": "a question reported with ли",
+                  "type": "contains",
+                  "any": [
+                    "ли"
+                  ]
+                }
+              ],
+              "model": "Вчера́ мне позвони́ла сестра́. Она́ спроси́ла, прие́ду ли я домо́й в декабре́. Я отве́тила, что ещё не зна́ю. Тогда́ она́ сказа́ла, что ма́ма о́чень ждёт."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-14-l3",
+      "title": "In class",
+      "canDo": "ask to repeat, ask what a word means and how it's spelt, and name languages",
+      "intro": "Phrases for a language class, and how to name languages: говори́ть по-ру́сски, but знать and изуча́ть ру́сский язы́к.",
+      "words": [
+        {
+          "x": "уро́к",
+          "en": "lesson"
+        },
+        {
+          "x": "заня́тие (pl заня́тия)",
+          "en": "class, lesson"
+        },
+        {
+          "x": "гру́ппа",
+          "en": "group, class"
+        },
+        {
+          "x": "вопро́с",
+          "en": "question"
+        },
+        {
+          "x": "отве́т",
+          "en": "answer"
+        },
+        {
+          "x": "оце́нка (gen pl оце́нок)",
+          "en": "mark, grade"
+        },
+        {
+          "x": "ку́рсы (pl)",
+          "en": "course, classes"
+        },
+        {
+          "x": "расслы́шать (расслы́шу, расслы́шишь) + acc",
+          "en": "to catch, hear clearly"
+        },
+        {
+          "x": "произноси́ть (произношу́, произно́сишь) / произнести́ (произнесу́, произнесёшь; произнёс, произнесла́) + acc",
+          "en": "to pronounce"
+        },
+        {
+          "x": "по-францу́зски",
+          "en": "in French"
+        },
+        {
+          "x": "по-неме́цки",
+          "en": "in German"
+        },
+        {
+          "x": "отли́чно",
+          "en": "excellent, very well"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Asking in class"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Russian",
+            "English"
+          ],
+          "rows": [
+            [
+              "Повтори́те, пожа́луйста.",
+              "Could you repeat that, please?"
+            ],
+            [
+              "Я не расслы́шала. Я не расслы́шал.",
+              "I didn't catch that. (a woman, a man)"
+            ],
+            [
+              "Говори́те ме́дленнее, пожа́луйста.",
+              "Please speak more slowly."
+            ],
+            [
+              "Как сказа́ть по-ру́сски ...?",
+              "How do you say ... in Russian?"
+            ],
+            [
+              "Как пи́шется э́то сло́во?",
+              "How is this word spelt?"
+            ],
+            [
+              "Как произно́сится э́то сло́во?",
+              "How is this word pronounced?"
+            ],
+            [
+              "Что зна́чит ...?",
+              "What does ... mean?"
+            ],
+            [
+              "Мо́жно вопро́с?",
+              "Can I ask a question?"
+            ],
+            [
+              "Я не поняла́ вопро́с. Я не по́нял вопро́с.",
+              "I didn't understand the question. (a woman, a man)"
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<i>Я не расслы́шала</i>: the words were not clear. <i>Я не поняла́</i>: you heard them, but did not understand."
+        },
+        {
+          "t": "h",
+          "text": "What the teacher says"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>Отве́тьте на вопро́с.</i>: Answer the question.",
+            "<i>Повтори́те за мной.</i>: Repeat after me.",
+            "<i>Прочита́йте текст.</i>: Read the text.",
+            "<i>Сде́лайте упражне́ние пять.</i>: Do exercise five.",
+            "<i>Отли́чно!</i>: Excellent!"
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Languages"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Language",
+            "With говори́ть, писа́ть, чита́ть, понима́ть",
+            "With знать, изуча́ть, учи́ть"
+          ],
+          "rows": [
+            [
+              "ру́сский язы́к",
+              "говори́ть по-ру́сски",
+              "знать ру́сский язы́к"
+            ],
+            [
+              "англи́йский язы́к",
+              "писа́ть по-англи́йски",
+              "изуча́ть англи́йский язы́к"
+            ],
+            [
+              "францу́зский язы́к",
+              "чита́ть по-францу́зски",
+              "учи́ть францу́зский язы́к"
+            ],
+            [
+              "неме́цкий язы́к",
+              "понима́ть по-неме́цки",
+              "знать неме́цкий язы́к"
+            ]
+          ],
+          "targetCols": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "t": "p",
+          "html": "In speech <i>язы́к</i> is often left out: <i>Я учу́ ру́сский. Он зна́ет неме́цкий.</i>"
+        },
+        {
+          "t": "h",
+          "text": "Marks and courses"
+        },
+        {
+          "t": "p",
+          "html": "Marks in Russia go from 1 to 5, and 5 is the top mark, called <i>пятёрка</i>. Homework is <i>дома́шнее зада́ние</i>. <i>ку́рсы</i> (a course) is a plural noun: <i>ку́рсы ру́сского языка́</i>, <i>на ку́рсах</i>."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "Я хожу́ на ку́рсы ру́сского языка́.",
+              "en": "I go to a Russian course."
+            },
+            {
+              "x": "У нас в гру́ппе во́семь челове́к.",
+              "en": "There are eight people in our group."
+            },
+            {
+              "x": "Заня́тия начина́ются в шесть часо́в ве́чера.",
+              "en": "Classes start at six in the evening."
+            },
+            {
+              "x": "Ки́ра сдала́ экза́мен на пятёрку.",
+              "en": "Kira got a five in the exam."
+            },
+            {
+              "x": "Он произнёс моё и́мя пра́вильно.",
+              "en": "He pronounced my name correctly."
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <i>Я зна́ю по-ру́сски</i> is wrong: <i>Я зна́ю ру́сский язы́к</i>, or <i>Я говорю́ по-ру́сски</i>.<br><i>Я изуча́ю по-ру́сски</i> is wrong: <i>Я изуча́ю ру́сский язы́к</i>.<br><i>спроси́ть вопро́с</i> is wrong: <i>зада́ть вопро́с</i>, or just <i>спроси́ть</i>."
+        }
+      ],
+      "rules": [
+        "Повтори́те, пожа́луйста. Я не расслы́шала.",
+        "говори́ть, писа́ть, чита́ть, понима́ть по-ру́сски",
+        "знать, изуча́ть, учи́ть ру́сский язы́к",
+        "ку́рсы is plural: на ку́рсах ру́сского языка́"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "help": "Pick the one that fits.",
+          "items": [
+            {
+              "q": "You didn't catch what the teacher said. What do you say? (a woman speaking)",
+              "options": [
+                "Я не расслы́шала. Повтори́те, пожа́луйста.",
+                "Я не зна́ю. Отве́тьте, пожа́луйста.",
+                "Я не по́мню. Скажи́те, пожа́луйста."
+              ],
+              "answer": 0,
+              "why": "расслы́шать = to hear clearly."
+            },
+            {
+              "q": "Я хорошо́ говорю́ ___.",
+              "en": "I speak German well.",
+              "options": [
+                "неме́цкий",
+                "по-неме́цки",
+                "по-неме́цкий"
+              ],
+              "answer": 1,
+              "why": "After говори́ть: по-неме́цки."
+            },
+            {
+              "q": "Я зна́ю ___.",
+              "en": "I know French.",
+              "options": [
+                "по-францу́зски",
+                "францу́зского языка́",
+                "францу́зский язы́к"
+              ],
+              "answer": 2,
+              "why": "After знать: the name of the language."
+            },
+            {
+              "q": "You want to know how a word is spelt. What do you ask?",
+              "options": [
+                "Как произно́сится э́то сло́во?",
+                "Как пи́шется э́то сло́во?",
+                "Что зна́чит э́то сло́во?"
+              ],
+              "answer": 1,
+              "why": "пи́шется = is written, is spelt."
+            },
+            {
+              "q": "У нас в ___ во́семь челове́к.",
+              "en": "There are eight people in our group.",
+              "options": [
+                "гру́ппе",
+                "гру́ппа",
+                "гру́ппу"
+              ],
+              "answer": 0,
+              "why": "Where: в + prepositional."
+            },
+            {
+              "q": "Отве́тьте ___ вопро́с.",
+              "en": "Answer the question.",
+              "options": [
+                "в",
+                "за",
+                "на"
+              ],
+              "answer": 2,
+              "why": "отве́тить на + accusative."
+            },
+            {
+              "x": "Заня́тия начина́ются в шесть часо́в ве́чера.",
+              "q": "When do classes start?",
+              "options": [
+                "at six in the morning",
+                "at six in the evening",
+                "at seven in the evening"
+              ],
+              "answer": 1,
+              "why": "ве́чера = in the evening."
+            },
+            {
+              "x": "Ки́ра сдала́ экза́мен на пятёрку.",
+              "q": "How did Kira do in the exam?",
+              "options": [
+                "She got the top mark.",
+                "She failed it.",
+                "She didn't take it."
+              ],
+              "answer": 0,
+              "why": "пятёрка is the top mark."
+            },
+            {
+              "x": "Извини́те, я не расслы́шал ва́ше и́мя.",
+              "q": "What's the problem?",
+              "options": [
+                "He didn't hear the name clearly.",
+                "He forgot the name.",
+                "He can't spell the name."
+              ],
+              "answer": 0,
+              "why": "не расслы́шал = didn't catch."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "In class",
+          "help": "Write one word.",
+          "items": [
+            {
+              "q": "Повтори́те, ___.",
+              "x": "пожа́луйста",
+              "en": "Repeat that, please.",
+              "why": "пожа́луйста = please."
+            },
+            {
+              "q": "Как ___ по-ру́сски «key»?",
+              "x": "сказа́ть",
+              "en": "How do you say \"key\" in Russian?",
+              "why": "Как сказа́ть по-ру́сски ...?"
+            },
+            {
+              "q": "Как ___ э́то сло́во? Че́рез «е» и́ли че́рез «и»?",
+              "x": "пи́шется",
+              "en": "How is this word spelt? With е or with и?",
+              "why": "пи́шется = is spelt."
+            },
+            {
+              "q": "Я не ___ вопро́с.",
+              "x": "по́нял",
+              "alts": [
+                "поняла́"
+              ],
+              "en": "I didn't understand the question. (a man speaking)",
+              "why": "A man: по́нял; a woman: поняла́."
+            },
+            {
+              "q": "В на́шей ___ во́семь студе́нтов.",
+              "x": "гру́ппе",
+              "en": "There are eight students in our group.",
+              "why": "Where: в + prepositional."
+            },
+            {
+              "q": "Она́ хорошо́ говори́т ___.",
+              "x": "по-неме́цки",
+              "en": "She speaks German well.",
+              "why": "After говори́ть: по-неме́цки."
+            },
+            {
+              "q": "Ты зна́ешь ___ язы́к?",
+              "x": "францу́зский",
+              "en": "Do you know French?",
+              "why": "знать + the name of the language."
+            },
+            {
+              "q": "Отве́тьте на ___, пожа́луйста.",
+              "x": "вопро́с",
+              "en": "Answer the question, please.",
+              "why": "отве́тить на вопро́с."
+            },
+            {
+              "q": "Он ___ моё и́мя пра́вильно.",
+              "x": "произнёс",
+              "en": "He pronounced my name correctly.",
+              "why": "произнести́: past произнёс."
+            }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "Each sentence has one mistake. Put it right.",
+          "items": [
+            {
+              "bad": "Э́то кни́га, кото́рая я чита́ю.",
+              "x": "Э́то кни́га, кото́рую я чита́ю.",
+              "en": "This is the book I'm reading.",
+              "why": "The object of чита́ть: кото́рую."
+            },
+            {
+              "bad": "Я до́лго ду́мала о что ты сказа́л.",
+              "x": "Я до́лго ду́мала о том, что ты сказа́л.",
+              "alts": [
+                "Я до́лго ду́мал о том, что ты сказа́л."
+              ],
+              "en": "I thought for a long time about what you said.",
+              "why": "о том, что: what you said."
+            },
+            {
+              "bad": "Откры́тие музе́й бу́дет в суббо́ту.",
+              "x": "Откры́тие музе́я бу́дет в суббо́ту.",
+              "en": "The opening of the museum will be on Saturday.",
+              "why": "After a noun in -ние the object is genitive."
+            },
+            {
+              "bad": "Ки́ра вошла́ в ко́мнате.",
+              "x": "Ки́ра вошла́ в ко́мнату.",
+              "en": "Kira went into the room.",
+              "why": "Into: в + accusative."
+            },
+            {
+              "bad": "Мы вы́шли авто́буса у шко́лы.",
+              "x": "Мы вы́шли из авто́буса у шко́лы.",
+              "en": "We got off the bus by the school.",
+              "why": "вы́йти из + genitive."
+            },
+            {
+              "bad": "Ти́ма весь день гуля́л в ле́се.",
+              "x": "Ти́ма весь день гуля́л в лесу́.",
+              "en": "Tima walked in the forest all day.",
+              "why": "In the forest: в лесу́."
+            },
+            {
+              "bad": "Мне на́до ка́ждый день повтори́ть слова́.",
+              "x": "Мне на́до ка́ждый день повторя́ть слова́.",
+              "en": "I have to revise words every day.",
+              "why": "Every day: imperfective."
+            },
+            {
+              "bad": "Мы име́ли за́втрак в семь.",
+              "x": "Мы поза́втракали в семь.",
+              "alts": [
+                "Мы за́втракали в семь.",
+                "В семь мы поза́втракали.",
+                "В семь мы за́втракали."
+              ],
+              "en": "We had breakfast at seven.",
+              "why": "The verb is the meal: за́втракать."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Russian",
+          "help": "Type the Russian.",
+          "items": [
+            {
+              "en": "Could you repeat that, please? I didn't catch it. (a woman speaking)",
+              "x": "Повтори́те, пожа́луйста, я не расслы́шала.",
+              "alts": [
+                "Повтори́те, пожа́луйста. Я не расслы́шала.",
+                "Я не расслы́шала, повтори́те, пожа́луйста.",
+                "Я не расслы́шала. Повтори́те, пожа́луйста."
+              ],
+              "why": "расслы́шать = to catch."
+            },
+            {
+              "en": "How is this word pronounced?",
+              "x": "Как произно́сится э́то сло́во?",
+              "alts": [],
+              "why": "произно́сится = is pronounced."
+            },
+            {
+              "en": "I speak French and a little German.",
+              "x": "Я говорю́ по-францу́зски и немно́го по-неме́цки.",
+              "alts": [
+                "Говорю́ по-францу́зски и немно́го по-неме́цки."
+              ],
+              "why": "After говори́ть: по-францу́зски."
+            },
+            {
+              "en": "Do you know English? (polite)",
+              "x": "Вы зна́ете англи́йский язы́к?",
+              "alts": [
+                "Вы зна́ете англи́йский?"
+              ],
+              "why": "After знать: the name of the language."
+            },
+            {
+              "en": "There are eight people in our group.",
+              "x": "В на́шей гру́ппе во́семь челове́к.",
+              "alts": [
+                "У нас в гру́ппе во́семь челове́к."
+              ],
+              "why": "челове́к after numbers."
+            },
+            {
+              "en": "Answer the question, please. (polite)",
+              "x": "Отве́тьте, пожа́луйста, на вопро́с.",
+              "alts": [
+                "Отве́тьте на вопро́с, пожа́луйста.",
+                "Пожа́луйста, отве́тьте на вопро́с."
+              ],
+              "why": "отве́тить на + accusative."
+            },
+            {
+              "en": "Excellent, that's right!",
+              "x": "Отли́чно, э́то пра́вильно!",
+              "alts": [
+                "Отли́чно, пра́вильно!",
+                "Отли́чно, ве́рно!",
+                "Отли́чно, э́то ве́рно!"
+              ],
+              "why": "отли́чно = excellent."
+            },
+            {
+              "en": "We have classes on Tuesdays and Thursdays.",
+              "x": "У нас заня́тия по вто́рникам и четверга́м.",
+              "alts": [
+                "Заня́тия у нас по вто́рникам и четверга́м.",
+                "У нас заня́тия по вто́рникам и по четверга́м.",
+                "Заня́тия у нас по вто́рникам и по четверга́м."
+              ],
+              "why": "Every Tuesday: по вто́рникам."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three questions you could ask in a Russian class, and one sentence about your class: how many people there are, or when you meet.",
+              "checks": [
+                {
+                  "label": "at least four sentences",
+                  "type": "minSentences",
+                  "n": 4
+                },
+                {
+                  "label": "a class question (Повтори́те, Как пи́шется, Что зна́чит)",
+                  "type": "contains",
+                  "any": [
+                    "повторите",
+                    "как сказать",
+                    "как пишется",
+                    "что значит",
+                    "как произносится",
+                    "можно вопрос"
+                  ]
+                },
+                {
+                  "label": "a question",
+                  "type": "question"
+                }
+              ],
+              "model": "Повтори́те, пожа́луйста. Как пи́шется сло́во «ударе́ние»? Что зна́чит «наоборо́т»? У нас в гру́ппе шесть челове́к, и заня́тия по суббо́там."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-14-s1",
+      "title": "The inspector's questions",
+      "band": "A2",
+      "recap": "In Kozhevnikovo key 8 opened drawer 8 of Rybin's twin cupboard. Inside were Rybin's own drawings of every window surround of the house, and a photograph of the house when it was new. The drawings went to the regional museum, and the cupboard stayed in the village. That night Anton asked one question: will the inspector believe it?",
+      "cast": [
+        [
+          "Э́мма",
+          "a botanist from Dublin"
+        ],
+        [
+          "Оле́г Ви́кторович",
+          "the city's heritage inspector"
+        ],
+        [
+          "Мари́на Евге́ньевна",
+          "a curator at the regional museum"
+        ],
+        [
+          "Ки́ра",
+          "an architecture student, Anton's apprentice"
+        ],
+        [
+          "Анто́н",
+          "a restorer, repairing the house"
+        ]
+      ],
+      "paras": [
+        [
+          {
+            "x": "Во вто́рник ро́вно в де́сять часо́в утра́ Оле́г Ви́кторович пришёл в музе́й.",
+            "en": "On Tuesday at exactly ten in the morning Oleg Viktorovich came to the museum."
+          },
+          {
+            "x": "Мари́на Евге́ньевна положи́ла рису́нки Ры́бина на дли́нный стол.",
+            "en": "Marina Evgenyevna laid Rybin's drawings out on a long table."
+          },
+          {
+            "x": "Э́мма, Ки́ра и Анто́н стоя́ли у окна́ и молча́ли.",
+            "en": "Emma, Kira and Anton stood by the window and said nothing."
+          },
+          {
+            "x": "Инспе́ктор до́лго смотре́л на ка́ждый рису́нок, с лу́пой и с фона́риком.",
+            "en": "The inspector looked at each drawing for a long time, with a magnifying glass and a torch."
+          },
+          {
+            "x": "Пото́м он на́чал спра́шивать.",
+            "en": "Then he began to ask questions."
+          }
+        ],
+        [
+          {
+            "x": "Снача́ла он спроси́л, где они́ нашли́ рису́нки.",
+            "en": "First he asked where they had found the drawings."
+          },
+          {
+            "x": "Э́мма рассказа́ла о шко́льном музе́е в Коже́вникове и о восьмо́м я́щике.",
+            "en": "Emma told him about the school museum in Kozhevnikovo and about the eighth drawer."
+          },
+          {
+            "x": "Он спроси́л, её ли э́то ключ.",
+            "en": "He asked whether the key was hers."
+          },
+          {
+            "x": "Э́мма отве́тила, что ключ ей дала́ Ли́да.",
+            "en": "Emma answered that Lida had given her the key."
+          },
+          {
+            "x": "Пото́м он спроси́л, почему́ она́ прие́хала в Томск.",
+            "en": "Then he asked why she had come to Tomsk."
+          },
+          {
+            "x": "Я бота́ник. Я прие́хала рабо́тать в ботани́ческом саду́.",
+            "en": "I'm a botanist. I came to work at the botanical garden.",
+            "s": "Э́мма"
+          },
+          {
+            "x": "Вы хорошо́ говори́те по-ру́сски. Вы изуча́ете ру́сский язы́к?",
+            "en": "You speak Russian well. Are you studying it?",
+            "s": "Оле́г Ви́кторович"
+          },
+          {
+            "x": "Да, два ра́за в неде́лю, в университе́те. У нас в гру́ппе во́семь челове́к.",
+            "en": "Yes, twice a week, at the university. There are eight of us in the group.",
+            "s": "Э́мма"
+          },
+          {
+            "x": "Грамма́тика поня́тная, а ударе́ние запо́мнить тру́дно.",
+            "en": "The grammar is clear, but the stress is hard to remember.",
+            "s": "Э́мма"
+          },
+          {
+            "x": "Пото́м Э́мма сказа́ла, что у́чит ру́сский, что́бы чита́ть ста́рые ка́рточки в музе́ях.",
+            "en": "Then Emma said she was learning Russian so that she could read the old cards in museums."
+          },
+          {
+            "x": "И тут инспе́ктор в пе́рвый раз улыбну́лся.",
+            "en": "And at that the inspector smiled for the first time."
+          }
+        ],
+        [
+          {
+            "x": "Оле́г Ви́кторович закры́л блокно́т.",
+            "en": "Oleg Viktorovich closed his notebook."
+          },
+          {
+            "x": "Рису́нки настоя́щие. Го́род запла́тит полови́ну.",
+            "en": "The drawings are genuine. The city will pay half.",
+            "s": "Оле́г Ви́кторович"
+          },
+          {
+            "x": "Ки́ра гро́мко засмея́лась, а Мари́на Евге́ньевна пожа́ла Анто́ну ру́ку.",
+            "en": "Kira laughed out loud, and Marina Evgenyevna shook Anton's hand."
+          },
+          {
+            "x": "Но нали́чники на́до поста́вить до пе́рвого сне́га. Кто бу́дет их ре́зать?",
+            "en": "But the surrounds have to be up before the first snow. Who is going to carve them?",
+            "s": "Оле́г Ви́кторович"
+          },
+          {
+            "x": "Все посмотре́ли на Анто́на.",
+            "en": "Everyone looked at Anton."
+          },
+          {
+            "x": "В конце́ а́вгуста он упа́л с ле́стницы, и пра́вая рука́ у него́ ещё боли́т.",
+            "en": "At the end of August he fell off the ladder, and his right hand still hurts."
+          },
+          {
+            "x": "Ки́ра хорошо́ рису́ет, но ре́жет ещё ме́дленно.",
+            "en": "Kira draws well, but she still carves slowly."
+          },
+          {
+            "x": "Анто́н отве́тил, что не зна́ет.",
+            "en": "Anton answered that he didn't know."
+          },
+          {
+            "x": "Я прие́ду посмотре́ть пе́рвого октября́.",
+            "en": "I'll come and have a look on the first of October.",
+            "s": "Оле́г Ви́кторович"
+          },
+          {
+            "x": "Инспе́ктор попроща́лся и ушёл.",
+            "en": "The inspector said goodbye and left."
+          }
+        ],
+        [
+          {
+            "x": "На у́лице Ки́ра спроси́ла Анто́на, успе́ют ли они́.",
+            "en": "Out in the street Kira asked Anton whether they would make it in time."
+          },
+          {
+            "x": "Анто́н посмотре́л на свою́ ру́ку и не отве́тил.",
+            "en": "Anton looked at his hand and didn't answer."
+          },
+          {
+            "x": "Ве́чером в тепли́це Ки́ра взяла́ нож и свой рису́нок се́верного окна́.",
+            "en": "In the evening in the greenhouse Kira took a knife and her own drawing of the north window."
+          },
+          {
+            "x": "Она́ сказа́ла, что бу́дет ре́зать ка́ждый ве́чер, что́бы успе́ть.",
+            "en": "She said she would carve every evening so as to be in time."
+          },
+          {
+            "x": "Ива́н Серге́евич стоя́л у две́ри и до́лго смотре́л на её ру́ки.",
+            "en": "Ivan Sergeyevich stood by the door and watched her hands for a long time."
+          },
+          {
+            "x": "Пото́м он ти́хо ушёл.",
+            "en": "Then he quietly left."
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "ро́вно",
+          "en": "exactly"
+        },
+        {
+          "x": "дли́нный",
+          "en": "long"
+        },
+        {
+          "x": "положи́ла",
+          "en": "laid, put"
+        },
+        {
+          "x": "лу́па, с лу́пой",
+          "en": "magnifying glass, with a magnifying glass"
+        },
+        {
+          "x": "фона́рик",
+          "en": "torch"
+        },
+        {
+          "x": "на́чал спра́шивать",
+          "en": "began to ask questions"
+        },
+        {
+          "x": "я́щик",
+          "en": "drawer"
+        },
+        {
+          "x": "бота́ник",
+          "en": "botanist"
+        },
+        {
+          "x": "в ботани́ческом саду́",
+          "en": "at the botanical garden"
+        },
+        {
+          "x": "ка́рточки",
+          "en": "index cards"
+        },
+        {
+          "x": "в пе́рвый раз",
+          "en": "for the first time"
+        },
+        {
+          "x": "блокно́т",
+          "en": "notebook"
+        },
+        {
+          "x": "настоя́щие",
+          "en": "real, genuine"
+        },
+        {
+          "x": "пожа́ла Анто́ну ру́ку",
+          "en": "shook Anton's hand"
+        },
+        {
+          "x": "поста́вить нали́чники",
+          "en": "to put up the window surrounds"
+        },
+        {
+          "x": "ле́стница",
+          "en": "ladder; stairs"
+        },
+        {
+          "x": "пра́вая",
+          "en": "right (not left)"
+        },
+        {
+          "x": "попроща́лся",
+          "en": "said goodbye"
+        },
+        {
+          "x": "успе́ют",
+          "en": "will make it in time"
+        },
+        {
+          "x": "тепли́ца",
+          "en": "greenhouse"
+        },
+        {
+          "x": "се́верного окна́",
+          "en": "of the north window"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did the inspector look at the drawings?",
+          "options": [
+            "at Anton's house",
+            "at the museum",
+            "in Kozhevnikovo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did he look at them with?",
+          "options": [
+            "Kira's copies",
+            "a camera",
+            "a magnifying glass and a torch"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who gave Emma the key?",
+          "options": [
+            "Lida",
+            "Galina Petrovna",
+            "Marina Evgenyevna"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Emma find hard in Russian?",
+          "options": [
+            "the grammar",
+            "remembering the stress",
+            "reading old cards"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is Emma learning Russian, she says?",
+          "options": [
+            "to work at the university",
+            "to talk to the inspector",
+            "to read old cards in museums"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did the inspector decide?",
+          "options": [
+            "The city will pay half.",
+            "The city will pay for everything.",
+            "Plain surrounds will go in."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Anton carve now?",
+          "options": [
+            "He has no wood.",
+            "His hand still hurts.",
+            "He is busy at the museum."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When will the inspector come again? Answer in Russian.",
+          "accept": [
+            "пе́рвого октября́",
+            "1 октября́",
+            "пе́рвое октября́"
+          ]
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-14-t1",
+      "title": "Russian for foreigners",
+      "band": "A2",
+      "paras": [
+        [
+          {
+            "x": "Ку́рсы ру́сского языка́ для иностра́нцев",
+            "en": "Russian courses for foreigners"
+          },
+          {
+            "x": "Центр ру́сского языка́ университе́та",
+            "en": "The University Russian Language Centre"
+          }
+        ],
+        [
+          {
+            "x": "Вы живёте в То́мске и хоти́те говори́ть по-ру́сски?",
+            "en": "Do you live in Tomsk and want to speak Russian?"
+          },
+          {
+            "x": "Вы прие́хали сюда́ учи́ться и́ли рабо́тать?",
+            "en": "Have you come here to study or to work?"
+          },
+          {
+            "x": "Приходи́те к нам!",
+            "en": "Come to us!"
+          }
+        ],
+        [
+          {
+            "x": "Гру́ппы у нас ма́ленькие: шесть, семь и́ли во́семь челове́к.",
+            "en": "Our groups are small: six, seven or eight people."
+          },
+          {
+            "x": "Заня́тия у́тром, с 9:30 до 12:30, и ве́чером, с 18:00 до 21:00, два и́ли три ра́за в неде́лю.",
+            "en": "Classes are in the morning, from 9:30 to 12:30, and in the evening, from 18:00 to 21:00, two or three times a week."
+          }
+        ],
+        [
+          {
+            "x": "На заня́тиях вы бу́дете говори́ть, чита́ть, писа́ть и слу́шать.",
+            "en": "In class you will speak, read, write and listen."
+          },
+          {
+            "x": "Мы мно́го рабо́таем над произноше́нием и ударе́нием.",
+            "en": "We work a lot on pronunciation and stress."
+          },
+          {
+            "x": "Грамма́тику мы изуча́ем на приме́рах, а не то́лько по пра́вилам.",
+            "en": "We study grammar through examples, not only through rules."
+          },
+          {
+            "x": "Ка́ждую пя́тницу у нас экску́рсия: музе́и, теа́тры, ста́рые деревя́нные дома́ То́мска.",
+            "en": "Every Friday we have an outing: museums, theatres, the old wooden houses of Tomsk."
+          },
+          {
+            "x": "Уче́бники и словари́ мо́жно взять в на́шей библиоте́ке.",
+            "en": "You can borrow textbooks and dictionaries from our library."
+          }
+        ],
+        [
+          {
+            "x": "Цена́: 9000 рубле́й в ме́сяц. Пе́рвое заня́тие беспла́тно.",
+            "en": "Price: 9,000 roubles a month. The first class is free."
+          },
+          {
+            "x": "Нача́ло заня́тий: 1 октября́.",
+            "en": "Classes begin on 1 October."
+          },
+          {
+            "x": "Что́бы записа́ться, позвони́те нам и́ли приходи́те в ко́мнату 214.",
+            "en": "To sign up, ring us or come to room 214."
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "иностра́нцев",
+          "en": "foreigners"
+        },
+        {
+          "x": "центр",
+          "en": "centre"
+        },
+        {
+          "x": "рабо́таем над произноше́нием",
+          "en": "we work on pronunciation"
+        },
+        {
+          "x": "на приме́рах",
+          "en": "through examples"
+        },
+        {
+          "x": "по пра́вилам",
+          "en": "through rules"
+        },
+        {
+          "x": "экску́рсия",
+          "en": "outing, guided tour"
+        },
+        {
+          "x": "деревя́нные",
+          "en": "wooden"
+        },
+        {
+          "x": "беспла́тно",
+          "en": "free (of charge)"
+        },
+        {
+          "x": "нача́ло заня́тий",
+          "en": "start of classes"
+        },
+        {
+          "x": "записа́ться",
+          "en": "to sign up"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many people are there in a group?",
+          "options": [
+            "six to eight",
+            "eight to ten",
+            "ten to twelve"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When are the evening classes?",
+          "options": [
+            "from 9:30 to 12:30",
+            "from 18:00 to 21:00",
+            "from 18:30 to 21:30"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What do the classes work on a lot?",
+          "options": [
+            "writing letters",
+            "grammar rules",
+            "pronunciation and stress"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What happens every Friday?",
+          "options": [
+            "an outing",
+            "an exam",
+            "a free class"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much does the first class cost?",
+          "options": [
+            "9,000 roubles",
+            "nothing",
+            "half price"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When do the classes begin? Answer in Russian.",
+          "accept": [
+            "пе́рвого октября́",
+            "1 октября́",
+            "пе́рвое октября́"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-14-t2",
+      "title": "Why Russian?",
+      "band": "A2",
+      "paras": [
+        [
+          {
+            "x": "Мы поговори́ли с иностра́нцами, кото́рые живу́т в То́мске.",
+            "en": "We talked to foreigners who live in Tomsk."
+          },
+          {
+            "x": "Мы спроси́ли, заче́м они́ у́чат ру́сский язы́к и что им тру́дно.",
+            "en": "We asked them why they are learning Russian and what they find hard."
+          }
+        ],
+        [
+          {
+            "x": "Ма́рко, инжене́р из Ита́лии:",
+            "en": "Marco, an engineer from Italy:"
+          },
+          {
+            "x": "«Я прие́хал в Томск рабо́тать. Ру́сский я учу́, что́бы говори́ть с колле́гами без перево́дчика.",
+            "en": "\"I came to Tomsk to work. I'm learning Russian so I can talk to my colleagues without an interpreter."
+          },
+          {
+            "x": "Мне тру́дно произноси́ть «ы». Колле́ги смею́тся: я говорю́ «ми́ло», а не «мы́ло».»",
+            "en": "I find ы hard to say. My colleagues laugh: I say 'nice' instead of 'soap'.\""
+          }
+        ],
+        [
+          {
+            "x": "Ли На, студе́нтка из Кита́я:",
+            "en": "Li Na, a student from China:"
+          },
+          {
+            "x": "«Я изуча́ю хи́мию, и все ле́кции у нас по-ру́сски.",
+            "en": "\"I study chemistry, and all our lectures are in Russian."
+          },
+          {
+            "x": "Грамма́тика для меня́ не о́чень сло́жная, а ударе́ние тру́дное.",
+            "en": "Grammar isn't very complicated for me, but stress is hard."
+          },
+          {
+            "x": "Ка́ждое но́вое сло́во я проверя́ю в словаре́.»",
+            "en": "I check every new word in the dictionary.\""
+          }
+        ],
+        [
+          {
+            "x": "Мэ́ри, пенсионе́рка из А́нглии:",
+            "en": "Mary, a pensioner from England:"
+          },
+          {
+            "x": "«Мой муж ру́сский. Мы живём в То́мске уже́ три го́да.",
+            "en": "\"My husband is Russian. We've lived in Tomsk for three years now."
+          },
+          {
+            "x": "Я учу́ ру́сский, что́бы понима́ть, что говоря́т его́ сёстры.",
+            "en": "I'm learning Russian so I can understand what his sisters are saying."
+          },
+          {
+            "x": "Они́ говоря́т о́чень бы́стро, и я всё вре́мя спра́шиваю, что зна́чит э́то сло́во.»",
+            "en": "They talk very fast, and I'm always asking what this or that word means.\""
+          }
+        ],
+        [
+          {
+            "x": "А вы заче́м у́чите ру́сский? Напиши́те нам!",
+            "en": "And what are you learning Russian for? Write and tell us!"
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "инжене́р",
+          "en": "engineer"
+        },
+        {
+          "x": "Ита́лия, из Ита́лии",
+          "en": "Italy, from Italy"
+        },
+        {
+          "x": "колле́гами",
+          "en": "colleagues"
+        },
+        {
+          "x": "без перево́дчика",
+          "en": "without an interpreter"
+        },
+        {
+          "x": "ми́ло",
+          "en": "nice, sweet"
+        },
+        {
+          "x": "мы́ло",
+          "en": "soap"
+        },
+        {
+          "x": "Кита́й, из Кита́я",
+          "en": "China, from China"
+        },
+        {
+          "x": "хи́мия",
+          "en": "chemistry"
+        },
+        {
+          "x": "пенсионе́рка",
+          "en": "pensioner (woman)"
+        },
+        {
+          "x": "А́нглия, из А́нглии",
+          "en": "England, from England"
+        },
+        {
+          "x": "муж",
+          "en": "husband"
+        },
+        {
+          "x": "всё вре́мя",
+          "en": "all the time"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Marco come to Tomsk?",
+          "options": [
+            "to study",
+            "to work",
+            "to see his wife"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Marco find hard?",
+          "options": [
+            "saying ы",
+            "the grammar",
+            "reading"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Li Na need good Russian?",
+          "options": [
+            "She wants to be a translator.",
+            "Her friends don't speak Chinese.",
+            "All her lectures are in Russian."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Li Na do with every new word?",
+          "options": [
+            "She writes it ten times.",
+            "She checks it in the dictionary.",
+            "She asks her teacher."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is Mary learning Russian?",
+          "options": [
+            "to understand her husband's sisters",
+            "to read Russian books",
+            "to work in Tomsk"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How long has Mary lived in Tomsk? Answer in Russian.",
+          "accept": [
+            "три го́да",
+            "уже́ три го́да",
+            "3 го́да"
+          ]
+        }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-14-h1",
+      "title": "What the inspector said",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Emma and Vera, in the yard",
+      "paras": [
+        [
+          {
+            "x": "Ну что, Э́мма? Я ви́дела Анто́на во дворе́, он тако́й гру́стный. Инспе́ктор сказа́л «нет»?",
+            "en": "Well, Emma? I saw Anton in the yard, he looks so sad. Did the inspector say no?",
+            "s": "Ве́ра"
+          },
+          {
+            "x": "Нет, наоборо́т! Он сказа́л, что рису́нки настоя́щие.",
+            "en": "No, the other way round! He said the drawings are genuine.",
+            "s": "Э́мма"
+          },
+          {
+            "x": "Пра́вда? А де́ньги?",
+            "en": "Really? And the money?",
+            "s": "Ве́ра"
+          },
+          {
+            "x": "Он сказа́л, что го́род запла́тит полови́ну.",
+            "en": "He said the city will pay half.",
+            "s": "Э́мма"
+          },
+          {
+            "x": "Так почему́ Анто́н тако́й гру́стный?",
+            "en": "So why is Anton so sad?",
+            "s": "Ве́ра"
+          },
+          {
+            "x": "Потому́ что инспе́ктор спроси́л, кто бу́дет ре́зать нали́чники. А у Анто́на ещё боли́т рука́.",
+            "en": "Because the inspector asked who's going to carve the surrounds. And Anton's hand still hurts.",
+            "s": "Э́мма"
+          },
+          {
+            "x": "Я зна́ю. Ему́ нельзя́ ре́зать ещё неде́лю.",
+            "en": "I know. He mustn't carve for another week.",
+            "s": "Ве́ра"
+          },
+          {
+            "x": "А о чём ещё спра́шивал инспе́ктор?",
+            "en": "And what else did the inspector ask about?",
+            "s": "Ве́ра"
+          },
+          {
+            "x": "Он спроси́л, почему́ я прие́хала в Томск и изуча́ю ли я ру́сский.",
+            "en": "He asked why I came to Tomsk and whether I'm studying Russian.",
+            "s": "Э́мма"
+          },
+          {
+            "x": "И что ты отве́тила?",
+            "en": "And what did you answer?",
+            "s": "Ве́ра"
+          },
+          {
+            "x": "Что я учу́ ру́сский, что́бы чита́ть ста́рые ка́рточки в музе́ях. И он улыбну́лся!",
+            "en": "That I'm learning Russian to read the old cards in museums. And he smiled!",
+            "s": "Э́мма"
+          },
+          {
+            "x": "Оле́г Ви́кторович улыбну́лся? Не ве́рю.",
+            "en": "Oleg Viktorovich smiled? I don't believe it.",
+            "s": "Ве́ра"
+          },
+          {
+            "x": "А в конце́ он сказа́л: «Я прие́ду посмотре́ть пе́рвого октября́».",
+            "en": "And at the end he said: \"I'll come and have a look on the first of October.\"",
+            "s": "Э́мма"
+          },
+          {
+            "x": "Он хо́чет уви́деть пе́рвый нали́чник с резьбо́й, как на рису́нке Ры́бина.",
+            "en": "He wants to see the first carved surround, like the one in Rybin's drawing.",
+            "s": "Э́мма"
+          },
+          {
+            "x": "Пе́рвого октября́? Но э́то че́рез две неде́ли!",
+            "en": "The first of October? But that's in two weeks!",
+            "s": "Ве́ра"
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "гру́стный",
+          "en": "sad"
+        },
+        {
+          "x": "настоя́щие",
+          "en": "real, genuine"
+        },
+        {
+          "x": "так",
+          "en": "so, then"
+        },
+        {
+          "x": "ка́рточки",
+          "en": "index cards"
+        },
+        {
+          "x": "в конце́",
+          "en": "at the end"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did Vera think at first?",
+          "options": [
+            "The inspector had said no.",
+            "The inspector hadn't come.",
+            "Anton was ill again."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did the inspector say about the drawings?",
+          "options": [
+            "They are copies.",
+            "They are too old.",
+            "They are genuine."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much will the city pay?",
+          "options": [
+            "half",
+            "everything",
+            "nothing"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why is Anton sad?",
+          "options": [
+            "The city won't pay.",
+            "Nobody can carve the surrounds yet.",
+            "He has lost the drawings."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much longer must Anton not carve?",
+          "options": [
+            "a day",
+            "a week",
+            "a month"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will the inspector want to see on the first of October?",
+          "options": [
+            "Rybin's photograph",
+            "the cupboard",
+            "the first carved surround"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How long is it until the first of October? Answer in Russian.",
+          "accept": [
+            "две неде́ли",
+            "че́рез две неде́ли",
+            "2 неде́ли"
+          ]
+        }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-14-d1",
+      "title": "At the museum",
+      "lines": [
+        {
+          "x": "Инспе́ктор спроси́л, где мы нашли́ рису́нки.",
+          "en": "The inspector asked where we had found the drawings."
+        },
+        {
+          "x": "Э́мма сказа́ла, что ключ ей дала́ Ли́да.",
+          "en": "Emma said that Lida had given her the key."
+        },
+        {
+          "x": "Он спроси́л, изуча́ет ли она́ ру́сский.",
+          "en": "He asked whether she was studying Russian."
+        },
+        {
+          "x": "Она́ у́чит ру́сский, что́бы чита́ть ста́рые ка́рточки.",
+          "en": "She is learning Russian to read the old cards."
+        },
+        {
+          "x": "Ей тру́дно запо́мнить ударе́ние.",
+          "en": "She finds the stress hard to remember."
+        },
+        {
+          "x": "Произноше́ние у неё хоро́шее.",
+          "en": "Her pronunciation is good."
+        },
+        {
+          "x": "Оле́г Ви́кторович прие́дет посмотре́ть пе́рвый нали́чник.",
+          "en": "Oleg Viktorovich will come to look at the first surround."
+        },
+        {
+          "x": "Анто́н не зна́ет, кто бу́дет ре́зать.",
+          "en": "Anton doesn't know who will carve."
+        },
+        {
+          "x": "Ки́ра спроси́ла, пра́вда ли э́то.",
+          "en": "Kira asked whether it was true."
+        },
+        {
+          "x": "Пото́м мы пошли́ в кафе́ пообе́дать.",
+          "en": "Then we went to the cafe to have lunch."
+        }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-14-tr1",
+      "title": "A message to Mum",
+      "intro": "Emma writes to her mother in Dublin about the inspector.",
+      "lines": [
+        {
+          "en": "Mum, today the inspector came to the museum.",
+          "x": "Ма́ма, сего́дня в музе́й пришёл инспе́ктор.",
+          "alts": [
+            "Ма́ма, сего́дня инспе́ктор пришёл в музе́й.",
+            "Ма́ма, инспе́ктор сего́дня пришёл в музе́й.",
+            "Ма́ма, сего́дня в музе́й приходи́л инспе́ктор.",
+            "Ма́ма, сего́дня инспе́ктор приходи́л в музе́й."
+          ]
+        },
+        {
+          "en": "He asked where we had found the drawings.",
+          "x": "Он спроси́л, где мы нашли́ рису́нки.",
+          "alts": [
+            "Он спроси́л, где мы нашли́ э́ти рису́нки."
+          ]
+        },
+        {
+          "en": "Then he asked why I had come to Tomsk.",
+          "x": "Пото́м он спроси́л, почему́ я прие́хала в Томск.",
+          "alts": [
+            "Пото́м он спроси́л, заче́м я прие́хала в Томск."
+          ]
+        },
+        {
+          "en": "I answered that I work at the garden.",
+          "x": "Я отве́тила, что рабо́таю в саду́.",
+          "alts": [
+            "Я отве́тила, что я рабо́таю в саду́."
+          ]
+        },
+        {
+          "en": "He asked whether I was studying Russian.",
+          "x": "Он спроси́л, изуча́ю ли я ру́сский.",
+          "alts": [
+            "Он спроси́л, учу́ ли я ру́сский.",
+            "Он спроси́л, изуча́ю ли я ру́сский язы́к.",
+            "Он спроси́л, учу́ ли я ру́сский язы́к."
+          ]
+        },
+        {
+          "en": "At the end he said that the city would pay half.",
+          "x": "В конце́ он сказа́л, что го́род запла́тит полови́ну.",
+          "alts": []
+        },
+        {
+          "en": "He'll come and have a look on the first of October.",
+          "x": "Он прие́дет посмотре́ть пе́рвого октября́.",
+          "alts": [
+            "Пе́рвого октября́ он прие́дет посмотре́ть.",
+            "Он придёт посмотре́ть пе́рвого октября́.",
+            "Пе́рвого октября́ он придёт посмотре́ть.",
+            "Он прие́дет пе́рвого октября́ посмотре́ть."
+          ]
+        }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-14-b1",
+      "title": "Kira at the dean's office",
+      "sents": [
+        {
+          "x": "Сего́дня я была́ в декана́те.",
+          "en": "Today I was at the dean's office."
+        },
+        {
+          "x": "Я спроси́ла секретаря́, мо́жно ли сдать экза́мен в декабре́.",
+          "en": "I asked the secretary whether I could take the exam in December."
+        },
+        {
+          "x": "Он спроси́л, почему́ я не могу́ сдать его́ в октябре́.",
+          "en": "He asked why I couldn't take it in October."
+        },
+        {
+          "x": "Я сказа́ла, что де́лаю нали́чники для ста́рого до́ма.",
+          "en": "I said that I was making window surrounds for an old house."
+        },
+        {
+          "x": "Секрета́рь отве́тил, что э́то его́ не интересу́ет.",
+          "en": "The secretary answered that it didn't interest him."
+        },
+        {
+          "x": "Тогда́ я показа́ла ему́ фотогра́фии рису́нков Ры́бина.",
+          "en": "Then I showed him photos of Rybin's drawings."
+        },
+        {
+          "x": "Он до́лго смотре́л на них и спроси́л, где э́тот дом.",
+          "en": "He looked at them for a long time and asked where the house was."
+        },
+        {
+          "x": "А пото́м сказа́л, что позвони́т мне в пя́тницу.",
+          "en": "And then he said he would ring me on Friday."
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-14-sc1",
+      "title": "The first class",
+      "brief": "It's your first evening on a Russian course. The teacher asks you about yourself. Answer her. Use вы.",
+      "turns": [
+        {
+          "npc": "До́брый ве́чер! Дава́йте познако́мимся. Как вас зову́т?",
+          "npcEn": "Good evening! Let's introduce ourselves. What's your name?",
+          "intent": "Say good evening and give your name.",
+          "accept": [
+            "До́брый ве́чер! Меня́ зову́т Э́мма.",
+            "Здра́вствуйте! Меня́ зову́т Э́мма.",
+            "До́брый ве́чер! Меня́ зову́т Джон."
+          ],
+          "require": [
+            {
+              "label": "say hello",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:до́?бры́?й[^\\p{L}\\p{M}\\d]+в[её]́?ч[её]́?р|здра́?вству́?йт[её]́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            },
+            {
+              "label": "your name: меня́ зову́т",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:м[её]́?ня́?[^\\p{L}\\p{M}\\d]+зо́?ву́?т|мо́?[её]́?[^\\p{L}\\p{M}\\d]+и́?мя́?|я́?|[эе]́?то́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            },
+            {
+              "label": "use вы",
+              "type": "none",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:при́?в[её]́?т|здра́?вству́?й)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "О́чень прия́тно. Заче́м вы у́чите ру́сский язы́к?",
+          "npcEn": "Nice to meet you. Why are you learning Russian?",
+          "intent": "Say you're learning it to talk to your neighbours and to read Russian books.",
+          "accept": [
+            "Я учу́ ру́сский, что́бы говори́ть с сосе́дями и чита́ть ру́сские кни́ги.",
+            "Что́бы говори́ть с сосе́дями и чита́ть ру́сские кни́ги.",
+            "Я изуча́ю ру́сский язы́к, что́бы говори́ть с сосе́дями и чита́ть кни́ги по-ру́сски."
+          ],
+          "require": [
+            {
+              "label": "что́бы",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:что́?бы́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            },
+            {
+              "label": "talk to your neighbours",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:с[^\\p{L}\\p{M}\\d]+со́?с[её]́?дя́?ми́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            },
+            {
+              "label": "read books",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:чи́?та́?ть)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Как давно́ вы у́чите ру́сский?",
+          "npcEn": "How long have you been learning Russian?",
+          "intent": "Say you've been learning it for a year.",
+          "accept": [
+            "Я учу́ ру́сский год.",
+            "Уже́ год.",
+            "Я учу́ ру́сский уже́ год.",
+            "Оди́н год."
+          ],
+          "require": [
+            {
+              "label": "a year",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:го́?д)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Что вам тру́дно в ру́сском языке́?",
+          "npcEn": "What do you find hard in Russian?",
+          "intent": "Say the stress, and the pronunciation too.",
+          "accept": [
+            "Ударе́ние. И произноше́ние то́же.",
+            "Ударе́ние и произноше́ние.",
+            "Ударе́ние, и ещё произноше́ние."
+          ],
+          "require": [
+            {
+              "label": "the stress",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:у́?да́?р[её]́?ни́?[её]́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            },
+            {
+              "label": "the pronunciation",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:про́?и́?зно́?ш[её]́?ни́?[её]́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Хорошо́. Тогда́ начнём с произноше́ния. Повторя́йте за мной: вы́ход, ры́ба, мы́ло.",
+          "npcEn": "Good. Then we'll start with pronunciation. Repeat after me: exit, fish, soap.",
+          "intent": "You didn't catch it. Ask her to repeat it, please.",
+          "accept": [
+            "Повтори́те, пожа́луйста. Я не расслы́шала.",
+            "Извини́те, я не расслы́шал. Повтори́те, пожа́луйста.",
+            "Повтори́те, пожа́луйста."
+          ],
+          "require": [
+            {
+              "label": "Повтори́те",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:по́?вто́?ри́?т[её]́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            },
+            {
+              "label": "use вы",
+              "type": "none",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:по́?вто́?ри́?)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "Вы́ход, ры́ба, мы́ло. А дома́шнее зада́ние: вы́учите э́ти слова́ наизу́сть.",
+          "npcEn": "Exit, fish, soap. And the homework: learn these words by heart.",
+          "intent": "Ask what наизу́сть means.",
+          "accept": [
+            "Что зна́чит «наизу́сть»?",
+            "Извини́те, что зна́чит «наизу́сть»?",
+            "А что зна́чит «наизу́сть»?"
+          ],
+          "require": [
+            {
+              "label": "Что зна́чит",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:что́?[^\\p{L}\\p{M}\\d]+зна́?чи́?т)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            },
+            {
+              "label": "наизу́сть",
+              "type": "regex",
+              "pattern": "(?<![\\p{L}\\p{M}\\d])(?:на́?и́?зу́?сть)(?![\\p{L}\\p{M}\\d])",
+              "flags": "iu"
+            }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-14-k1",
+      "title": "Learning Russian",
+      "brief": "Talk about learning Russian. Say two or three sentences each time; in the last two, at least ten.",
+      "prompts": [
+        {
+          "x": "Заче́м вы у́чите ру́сский язы́к?",
+          "en": "Why are you learning Russian?",
+          "s": "Ни́на Па́вловна",
+          "hints": [
+            "Я учу́ ру́сский, что́бы ...",
+            "Ещё я хочу́ ..."
+          ],
+          "model": [
+            {
+              "x": "Я учу́ ру́сский, что́бы говори́ть с друзья́ми.",
+              "en": "I'm learning Russian to talk to my friends."
+            },
+            {
+              "x": "Ещё я хочу́ чита́ть Че́хова по-ру́сски.",
+              "en": "I also want to read Chekhov in Russian."
+            }
+          ]
+        },
+        {
+          "x": "Что вам тру́дно в ру́сском языке́?",
+          "en": "What do you find hard in Russian?",
+          "s": "Ни́на Па́вловна",
+          "hints": [
+            "Мне тру́дно ...",
+            "А грамма́тика ..."
+          ],
+          "model": [
+            {
+              "x": "Мне тру́дно запо́мнить ударе́ние.",
+              "en": "I find the stress hard to remember."
+            },
+            {
+              "x": "А грамма́тика для меня́ поня́тная.",
+              "en": "But the grammar is clear to me."
+            }
+          ],
+          "model2": [
+            {
+              "x": "Мне тру́дно произноси́ть «ы».",
+              "en": "I find ы hard to say."
+            },
+            {
+              "x": "И я ча́сто забыва́ю слова́.",
+              "en": "And I often forget words."
+            }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Ask a teacher what the word нали́чник means and how it's spelt.",
+          "hints": [
+            "Скажи́те, пожа́луйста ...",
+            "Как пи́шется ...?"
+          ],
+          "model": [
+            {
+              "x": "Скажи́те, пожа́луйста, что зна́чит сло́во «нали́чник»?",
+              "en": "Excuse me, what does the word нали́чник mean?"
+            },
+            {
+              "x": "И как оно́ пи́шется?",
+              "en": "And how is it spelt?"
+            }
+          ]
+        },
+        {
+          "role": "ask",
+          "en": "Tell a friend what the teacher said: the exam is on Friday, and you need to revise the words and the rules.",
+          "hints": [
+            "Учи́тельница сказа́ла, что ...",
+            "на́до повтори́ть"
+          ],
+          "model": [
+            {
+              "x": "Учи́тельница сказа́ла, что экза́мен в пя́тницу.",
+              "en": "The teacher said the exam is on Friday."
+            },
+            {
+              "x": "Она́ сказа́ла, что на́до повтори́ть слова́ и пра́вила.",
+              "en": "She said we need to revise the words and the rules."
+            }
+          ]
+        },
+        {
+          "x": "Расскажи́те, как вы у́чите ру́сский язы́к.",
+          "en": "Tell me how you learn Russian.",
+          "s": "Ни́на Па́вловна",
+          "hints": [
+            "Я учу́ ру́сский ...",
+            "Я хожу́ на ку́рсы ...",
+            "что́бы",
+            "Учи́тельница сказа́ла, что ..."
+          ],
+          "model": [
+            {
+              "x": "Я учу́ ру́сский уже́ год.",
+              "en": "I've been learning Russian for a year."
+            },
+            {
+              "x": "Я хожу́ на ку́рсы два ра́за в неде́лю.",
+              "en": "I go to a course twice a week."
+            },
+            {
+              "x": "В на́шей гру́ппе шесть челове́к.",
+              "en": "There are six people in our group."
+            },
+            {
+              "x": "Я учу́ ру́сский, что́бы говори́ть с друзья́ми и чита́ть кни́ги.",
+              "en": "I'm learning Russian to talk to friends and read books."
+            },
+            {
+              "x": "Ка́ждый ве́чер я повторя́ю слова́.",
+              "en": "Every evening I revise words."
+            },
+            {
+              "x": "Что́бы запо́мнить сло́во, я пишу́ его́ три ра́за.",
+              "en": "To remember a word, I write it three times."
+            },
+            {
+              "x": "Грамма́тика для меня́ не о́чень сло́жная.",
+              "en": "The grammar isn't very complicated for me."
+            },
+            {
+              "x": "А ударе́ние запо́мнить тру́дно.",
+              "en": "But the stress is hard to remember."
+            },
+            {
+              "x": "Неда́вно я спроси́ла учи́тельницу, когда́ бу́дет экза́мен.",
+              "en": "Recently I asked the teacher when the exam would be."
+            },
+            {
+              "x": "Она́ отве́тила, что экза́мен бу́дет в декабре́.",
+              "en": "She answered that the exam would be in December."
+            }
+          ]
+        },
+        {
+          "x": "Расскажи́те, что бы́ло в э́той ча́сти исто́рии.",
+          "en": "Tell me what happened in this part of the story.",
+          "s": "Ни́на Па́вловна",
+          "hints": [
+            "Во вто́рник инспе́ктор ...",
+            "Он спроси́л, ...",
+            "Э́мма отве́тила, что ...",
+            "В конце́ он сказа́л, что ..."
+          ],
+          "model": [
+            {
+              "x": "Во вто́рник инспе́ктор пришёл в музе́й.",
+              "en": "On Tuesday the inspector came to the museum."
+            },
+            {
+              "x": "Он до́лго смотре́л на рису́нки Ры́бина.",
+              "en": "He looked at Rybin's drawings for a long time."
+            },
+            {
+              "x": "Он спроси́л, где они́ нашли́ рису́нки.",
+              "en": "He asked where they had found the drawings."
+            },
+            {
+              "x": "Пото́м он спроси́л Э́мму, её ли э́то ключ.",
+              "en": "Then he asked Emma whether the key was hers."
+            },
+            {
+              "x": "Э́мма отве́тила, что ключ ей дала́ Ли́да.",
+              "en": "Emma answered that Lida had given her the key."
+            },
+            {
+              "x": "Он спроси́л, почему́ она́ прие́хала в Томск и изуча́ет ли она́ ру́сский.",
+              "en": "He asked why she had come to Tomsk and whether she was studying Russian."
+            },
+            {
+              "x": "Э́мма сказа́ла, что у́чит ру́сский, что́бы чита́ть ста́рые ка́рточки в музе́ях.",
+              "en": "Emma said she was learning Russian to read old cards in museums."
+            },
+            {
+              "x": "Инспе́ктор сказа́л, что рису́нки настоя́щие и го́род запла́тит полови́ну.",
+              "en": "The inspector said that the drawings were genuine and the city would pay half."
+            },
+            {
+              "x": "Но он спроси́л, кто бу́дет ре́зать нали́чники.",
+              "en": "But he asked who was going to carve the surrounds."
+            },
+            {
+              "x": "У Анто́на ещё боли́т рука́, а Ки́ра ре́жет ме́дленно.",
+              "en": "Anton's hand still hurts, and Kira carves slowly."
+            },
+            {
+              "x": "Инспе́ктор сказа́л, что прие́дет посмотре́ть пе́рвого октября́.",
+              "en": "The inspector said he would come and have a look on the first of October."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-14-w1",
+      "title": "A form for a language course",
+      "prompt": "Fill in the \"About you\" box of a form for a Russian course: why you are learning Russian, what you find hard, and what you want to be able to do. 40 to 60 words.",
+      "minWords": 40,
+      "maxWords": 60,
+      "plan": [
+        "Who you are and where you live.",
+        "Why you are learning Russian, with что́бы.",
+        "What you find hard.",
+        "What you want to be able to do."
+      ],
+      "checks": [
+        {
+          "label": "at least 40 words",
+          "type": "minWords",
+          "n": 40
+        },
+        {
+          "label": "why, with что́бы",
+          "type": "contains",
+          "any": [
+            "чтобы"
+          ]
+        },
+        {
+          "label": "what is hard (тру́дно, сло́жно)",
+          "type": "contains",
+          "any": [
+            "трудно",
+            "трудный",
+            "трудная",
+            "трудное",
+            "сложно",
+            "сложный",
+            "сложная",
+            "сложное"
+          ]
+        },
+        {
+          "label": "what you want (хочу́)",
+          "type": "contains",
+          "any": [
+            "хочу",
+            "хотела бы",
+            "хотел бы"
+          ]
+        }
+      ],
+      "model": "Я живу́ в То́мске уже́ год и рабо́таю в ба́нке. Я учу́ ру́сский, что́бы говори́ть с колле́гами и чита́ть газе́ты. Я понима́ю, когда́ лю́ди говоря́т ме́дленно. Но мне тру́дно говори́ть по телефо́ну, и ударе́ние для меня́ о́чень тру́дное. Я хочу́ говори́ть без оши́бок и писа́ть пи́сьма по-ру́сски."
+    },
+    {
+      "id": "a2-14-w2",
+      "title": "What the teacher said",
+      "prompt": "Write a message to a friend about a conversation with a teacher or an official: what you asked and what they said. 70 to 90 words.",
+      "minWords": 70,
+      "maxWords": 90,
+      "plan": [
+        "Greet your friend.",
+        "Where you were and whom you spoke to.",
+        "What you asked, with ли or a question word.",
+        "What they said, with что.",
+        "What happens now."
+      ],
+      "checks": [
+        {
+          "label": "at least 70 words",
+          "type": "minWords",
+          "n": 70
+        },
+        {
+          "label": "what you asked (спроси́л, спроси́ла)",
+          "type": "contains",
+          "any": [
+            "спросил",
+            "спросила",
+            "спросили"
+          ]
+        },
+        {
+          "label": "what they said (сказа́л, что ...)",
+          "type": "contains",
+          "any": [
+            "сказал",
+            "сказала",
+            "сказали",
+            "ответил",
+            "ответила",
+            "ответили",
+            "объяснил",
+            "объяснила"
+          ]
+        },
+        {
+          "label": "a question reported with ли or a question word",
+          "type": "contains",
+          "any": [
+            "ли",
+            "где",
+            "когда",
+            "почему",
+            "зачем",
+            "как",
+            "сколько"
+          ]
+        }
+      ],
+      "model": "Приве́т, Ма́ша! Сего́дня по́сле уро́ка я говори́ла с на́шей учи́тельницей. Я спроси́ла, когда́ бу́дет экза́мен. Она́ сказа́ла, что экза́мен бу́дет в пя́тницу, в шесть часо́в. Пото́м я спроси́ла, бу́дет ли на экза́мене перево́д. Она́ отве́тила, что перево́да не бу́дет, но бу́дет текст и вопро́сы. Пото́м я спроси́ла, мо́жно ли взять на экза́мен слова́рь. Она́ сказа́ла, что нельзя́. Ещё она́ сказа́ла, что на́до повтори́ть все пра́вила и слова́ из пе́рвой ча́сти уче́бника. Дава́й занима́ться вме́сте в сре́ду ве́чером! Как ты ду́маешь?"
+    }
+  ],
+  "test": [
+    {
+      "kind": "choose",
+      "lesson": "a2-14-l1",
+      "q": "Ни́на Па́вловна пошла́ на по́чту ___ письмо́.",
+      "en": "Nina Pavlovna went to the post office to send a letter.",
+      "options": [
+        "отпра́вить",
+        "для отпра́вить",
+        "что отпра́вить"
+      ],
+      "answer": 0,
+      "why": "After a verb of motion: the infinitive alone."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-14-l1",
+      "q": "___ вы прие́хали в Росси́ю? Что́бы рабо́тать.",
+      "en": "What did you come to Russia for? To work.",
+      "options": [
+        "Заче́м",
+        "Почему́",
+        "Куда́"
+      ],
+      "answer": 0,
+      "why": "The answer has что́бы: заче́м."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-14-l1",
+      "q": "Я купи́ла слова́рь, ___ чита́ть ру́сские кни́ги.",
+      "x": "что́бы",
+      "en": "I bought a dictionary to read Russian books.",
+      "why": "In order to: что́бы."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-14-l1",
+      "q": "Ки́ра перевела́ текст с ру́сского ___ англи́йский.",
+      "x": "на",
+      "en": "Kira translated the text from Russian into English.",
+      "why": "Into a language: на + accusative."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-14-l1",
+      "en": "Lida came to Tomsk to live near her friends.",
+      "x": "Ли́да прие́хала в Томск жить ря́дом с друзья́ми.",
+      "alts": [
+        "Ли́да прие́хала в Томск, что́бы жить ря́дом с друзья́ми."
+      ],
+      "why": "After a verb of motion the infinitive alone is enough."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-14-l1",
+      "en": "These exercises are for students.",
+      "x": "Э́ти упражне́ния для студе́нтов.",
+      "alts": [],
+      "why": "для + genitive."
+    },
+    {
+      "kind": "fix",
+      "lesson": "a2-14-l1",
+      "bad": "Я пришёл для помо́чь тебе́.",
+      "x": "Я пришёл помо́чь тебе́.",
+      "alts": [
+        "Я пришёл, что́бы помо́чь тебе́.",
+        "Я пришла́ помо́чь тебе́.",
+        "Я пришёл тебе́ помо́чь.",
+        "Я пришла́ тебе́ помо́чь."
+      ],
+      "en": "I've come to help you.",
+      "why": "для never comes before an infinitive."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-14-l2",
+      "q": "Ма́ма спроси́ла, ___ я на Но́вый год.",
+      "en": "Mum asked whether I would come home for New Year.",
+      "options": [
+        "прие́ду ли домо́й",
+        "е́сли прие́ду домо́й",
+        "ли прие́ду домо́й"
+      ],
+      "answer": 0,
+      "why": "The verb first, then ли."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-14-l2",
+      "x": "Лев сказа́л, что кафе́ закры́то до понеде́льника.",
+      "q": "What did Lev say?",
+      "options": [
+        "The cafe would open on Monday.",
+        "The cafe was closed until Monday.",
+        "The cafe closes every Monday."
+      ],
+      "answer": 1,
+      "why": "до понеде́льника = until Monday."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-14-l2",
+      "q": "«Я ничего́ не понима́ю!» Ти́ма сказа́л, что ничего́ не ___.",
+      "x": "понима́ет",
+      "en": "Tima said he didn't understand anything.",
+      "why": "I becomes he; the present stays."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-14-l2",
+      "q": "Я не по́мню, закры́ла ___ я дверь.",
+      "x": "ли",
+      "en": "I don't remember whether I closed the door.",
+      "why": "Whether: the verb, then ли."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-14-l2",
+      "en": "She asked when the lesson began.",
+      "x": "Она́ спроси́ла, когда́ начина́ется уро́к.",
+      "alts": [
+        "Она́ спроси́ла, когда́ начина́ется заня́тие."
+      ],
+      "why": "The question word stays; the present stays."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-14-l2",
+      "en": "Vera said she would be late.",
+      "x": "Ве́ра сказа́ла, что опозда́ет.",
+      "alts": [
+        "Ве́ра сказа́ла, что она́ опозда́ет."
+      ],
+      "why": "The future stays: опозда́ет."
+    },
+    {
+      "kind": "fix",
+      "lesson": "a2-14-l2",
+      "bad": "Анто́н спроси́л, е́сли Ки́ра придёт.",
+      "x": "Анто́н спроси́л, придёт ли Ки́ра.",
+      "en": "Anton asked whether Kira would come.",
+      "why": "Whether is ли, never е́сли."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-14-l3",
+      "q": "You heard a word but don't know it. What do you ask?",
+      "options": [
+        "Что зна́чит э́то сло́во?",
+        "Как пи́шется э́то сло́во?",
+        "Где э́то сло́во?"
+      ],
+      "answer": 0,
+      "why": "зна́чить = to mean."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-14-l3",
+      "q": "Мой брат хорошо́ зна́ет ___.",
+      "en": "My brother knows German well.",
+      "options": [
+        "по-неме́цки",
+        "неме́цкий язы́к",
+        "неме́цкого языка́"
+      ],
+      "answer": 1,
+      "why": "After знать: the name of the language."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-14-l3",
+      "q": "Вы мо́жете говори́ть ме́дленнее? Я не ___.",
+      "x": "расслы́шала",
+      "alts": [
+        "расслы́шал"
+      ],
+      "en": "Could you speak more slowly? I didn't catch that.",
+      "why": "расслы́шать = to hear clearly."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-14-l3",
+      "q": "Моя́ сестра́ хорошо́ пи́шет ___.",
+      "x": "по-францу́зски",
+      "en": "My sister writes French well.",
+      "why": "After писа́ть: по-францу́зски."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-14-l3",
+      "en": "How is your surname pronounced? (polite)",
+      "x": "Как произно́сится ва́ша фами́лия?",
+      "alts": [],
+      "why": "произно́сится = is pronounced."
+    },
+    {
+      "kind": "fix",
+      "lesson": "a2-14-l3",
+      "bad": "Я изуча́ю по-ру́сски в университе́те.",
+      "x": "Я изуча́ю ру́сский язы́к в университе́те.",
+      "alts": [
+        "Я изуча́ю ру́сский в университе́те.",
+        "В университе́те я изуча́ю ру́сский язы́к."
+      ],
+      "en": "I study Russian at university.",
+      "why": "изуча́ть + the name of the language, no по-."
+    }
+  ]
+}

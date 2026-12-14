@@ -26,8 +26,9 @@ module.exports = ({ RU, eq, ROOT }) => {
   T('a1-01', 'privet kak dila', 'Приве́т! Как дела́?', null, true);
   eq(/may be right/.test(G('eto moy dom', { x: 'Где мой ключ?', tr: 'x' }).note), false, 'never "Yours may be right" from the Latin hints');
   // every Latin reading the desk prints (words lists, texts, sets, dictation, translation) typed back plainly is right
+  // (a line with Latin words left in it, as the case labels of A2 word entries 'с + instr', English in a B2 text or XIX, gets no reading: desk/core/sound.js put() skips it)
   const miss = []; let k = 0; const seen = new Set();
-  const tryIt = (x, tr, c) => { if (!x || !/[Ѐ-ӿ]{2}/.test(x)) return; x = x.replace(/ \([^()]*[a-z][^()]*\)/gi, ''); [].concat(tr || []).concat(M.lang.sound(x) || []).filter(Boolean).forEach(t => { const g = pl(t), key = x + '|' + g; if (seen.has(key)) return; seen.add(key); k++; M.at(c); if (!lat.match(g, { x })) miss.push(c.id + ': ' + g + ' for ' + x); }); };
+  const tryIt = (x, tr, c) => { if (!x || !/[Ѐ-ӿ]{2}/.test(x)) return; x = x.replace(/ \([^()]*[a-z][^()]*\)/gi, ''); if (/[a-z]{2}/i.test(x)) return; [].concat(tr || []).concat(M.lang.sound(x) || []).filter(Boolean).forEach(t => { const g = pl(t), key = x + '|' + g; if (seen.has(key)) return; seen.add(key); k++; M.at(c); if (!lat.match(g, { x })) miss.push(c.id + ': ' + g + ' for ' + x); }); };
   M.chapters.forEach(c => { LR.texts([c]).forEach(o => tryIt(o.t, null, c)); c.lessons.forEach(L => { (L.words || []).forEach(w => tryIt(w.x, w.tr, c)); (L.sets || []).forEach(s => (s.items || []).forEach(it => { if (/type|order/.test(s.kind)) tryIt(it.x, it.tr, c); else if (s.kind === 'gap') tryIt(it.x, null, c); })); });
     (c.translate || []).concat(c.dictation || []).forEach(t => (t.lines || []).forEach(it => tryIt(it.x, it.tr, c))); });
   eq(miss.slice(0, 6).join('; '), '', 'every printed Latin line is taken, ' + k + ' lines'); eq(k > 1500, true, 'enough printed lines tried');

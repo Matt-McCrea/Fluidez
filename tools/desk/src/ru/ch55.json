@@ -1,0 +1,4707 @@
+{
+ "id": "b2-07",
+ "band": "B2",
+ "n": 7,
+ "title": "Choosing the aspect",
+ "goal": "Choose the aspect where English gives no clue: a general fact against a result, an action undone, a polite invitation against an instruction, a warning, and the infinitive after verbs that allow only one aspect; talk about work, plans and rest.",
+ "canDo": [
+  "ask and say whether something ever happened (Вы бы́ли? Ты чита́л?) and whether its result still holds (Кто-то откры́л окно́ against Кто-то открыва́л окно́)",
+  "invite with the imperfective (Сади́тесь, Проходи́те) and instruct with the perfective (Ся́дьте сюда́)",
+  "warn with a negative perfective (Не упади́те! Не опозда́й!) and forbid with a negative imperfective (Не открыва́йте!)",
+  "use the right aspect after успе́ть, уста́ть, привы́кнуть, хва́тит, не сто́ит, нельзя́",
+  "talk about work, plans, overwork and rest, and about New Year"
+ ],
+ "lessons": [
+  {
+   "id": "b2-07-l1",
+   "title": "Did you ever? Fact, result and an action undone",
+   "canDo": "ask and say whether something ever happened, whether its result still holds, and whether a job is done",
+   "intro": "Ты чита́л «А́нну Каре́нину»? Кто-то открыва́л окно́? This lesson: the imperfective past for a fact and for an action undone, the perfective for a result that holds, the same choice in the future, and words for work, overtime and burnout.",
+   "words": [
+    {
+     "x": "плани́ровать / заплани́ровать (плани́рую, плани́руешь) + acc",
+     "en": "to plan"
+    },
+    {
+     "x": "намерева́ться + inf",
+     "en": "to intend"
+    },
+    {
+     "x": "отпра́шиваться / отпроси́ться (отпрошу́сь, отпро́сишься)",
+     "en": "to ask for time off"
+    },
+    {
+     "x": "отгу́л",
+     "en": "day off (in return for extra work)"
+    },
+    {
+     "x": "авра́л",
+     "en": "rush job, all hands to the pumps"
+    },
+    {
+     "x": "сверхуро́чный",
+     "en": "overtime (adj)"
+    },
+    {
+     "x": "перераба́тывать / перерабо́тать",
+     "en": "to overwork"
+    },
+    {
+     "x": "выгора́ть / вы́гореть (вы́горю, вы́горишь)",
+     "en": "to burn out"
+    },
+    {
+     "x": "выгора́ние",
+     "en": "burnout"
+    },
+    {
+     "x": "гра́фик",
+     "en": "schedule; chart"
+    },
+    {
+     "x": "отчёт",
+     "en": "report"
+    },
+    {
+     "x": "отчи́тываться / отчита́ться пе́ред + instr за + acc",
+     "en": "to report to (about)"
+    },
+    {
+     "x": "прогу́ливать / прогуля́ть + acc",
+     "en": "to skip (work, school)"
+    },
+    {
+     "x": "загру́женный (short загру́жен) + instr",
+     "en": "busy, loaded"
+    },
+    {
+     "x": "нагру́зка (gen pl нагру́зок)",
+     "en": "workload"
+    },
+    {
+     "x": "уси́ленно",
+     "en": "hard, intensively"
+    },
+    {
+     "x": "сро́чный",
+     "en": "urgent"
+    },
+    {
+     "x": "отпускно́й",
+     "en": "holiday (adj); отпускны́е: holiday pay"
+    },
+    {
+     "x": "дежу́рство",
+     "en": "duty, a shift on duty"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Did it happen, or is it done?"
+    },
+    {
+     "t": "p",
+     "html": "When you ask or say only whether something happened, at all or ever, use the imperfective: the result does not interest you. When the result matters now, use the perfective. English often says <i>have you read</i> for both, so the English is no help."
+    },
+    {
+     "t": "table",
+     "head": [
+      "A fact: imperfective",
+      "A result: perfective",
+      "English"
+     ],
+     "rows": [
+      [
+       "Вы чита́ли «А́нну Каре́нину»?",
+       "Я прочита́ла твою́ статью́.",
+       "Have you read Anna Karenina? / I've read your article (so we can talk about it)."
+      ],
+      [
+       "Ты когда́-нибу́дь был на Байка́ле?",
+       "Мы наконе́ц прие́хали на Байка́л.",
+       "Have you ever been to Baikal? / We've arrived at Baikal at last."
+      ],
+      [
+       "Кто стро́ил э́ту це́рковь?",
+       "Её постро́или в 1886 году́.",
+       "Who built this church? / It was built in 1886."
+      ],
+      [
+       "Ты звони́л ма́ме?",
+       "Ты позвони́л ма́ме?",
+       "Have you rung Mum? (both are fine)"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "When a thing was supposed to be done, both aspects can ask about it: <i>Ты звони́л ма́ме?</i> asks whether the call happened, <i>Ты позвони́л ма́ме?</i> whether it is done. <i>Кто стро́ил э́ту це́рковь?</i> asks who the builders were: the church is there, and that is not the question."
+    },
+    {
+     "t": "h",
+     "text": "An action undone"
+    },
+    {
+     "t": "p",
+     "html": "If an action was done and then undone, there and back, use the imperfective, even for one action. The perfective says that the result is still there."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Undone: imperfective",
+      "Still there: perfective",
+      "English"
+     ],
+     "rows": [
+      [
+       "Ко мне приходи́л Глеб.",
+       "Ко мне пришёл Глеб.",
+       "Gleb came to see me (and has gone). / Gleb has come to see me (he's here)."
+      ],
+      [
+       "Я открыва́ла окно́.",
+       "Я откры́ла окно́.",
+       "I had the window open (it's shut now). / I've opened the window (it's open)."
+      ],
+      [
+       "Кто брал мою́ ру́чку?",
+       "Кто взял мою́ ру́чку?",
+       "Who had my pen? (it's back) / Who's taken my pen? (it's gone)"
+      ],
+      [
+       "Ли́да приезжа́ла в Ирку́тск.",
+       "Ли́да прие́хала в Ирку́тск.",
+       "Lida came to Irkutsk (and went home). / Lida has come to Irkutsk (she's there)."
+      ],
+      [
+       "Мне дава́ли э́ту кни́гу почита́ть.",
+       "Мне да́ли э́ту кни́гу почита́ть.",
+       "I was lent this book (and gave it back). / I've been lent this book (I have it)."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The future: a habit or one result"
+    },
+    {
+     "t": "p",
+     "html": "In the future, a habit or an offer takes the imperfective, a promise of one result the perfective: <i>Я бу́ду звони́ть тебе́ ка́ждый ве́чер.</i> I'll ring you every evening. <i>Я позвоню́ тебе́ за́втра.</i> I'll ring you tomorrow. <i>бу́ду</i> never goes with a perfective."
+    },
+    {
+     "t": "h",
+     "text": "Reporting on work"
+    },
+    {
+     "t": "p",
+     "html": "At work the aspect tells your boss whether the job is done: <i>Отчёт сдала́.</i> The report is handed in. <i>Отчёт писа́ла.</i> I worked on the report: perhaps it isn't finished."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>гра́фик</i>: a schedule: <i>рабо́тать по гра́фику</i>; <i>дежу́рство</i>: a shift on duty: <i>У На́ди ночно́е дежу́рство.</i>",
+      "<i>отчёт</i>: a report; <i>сдать отчёт</i>: to hand it in; <i>отчита́ться пе́ред нача́льником за неде́лю</i>: to report to the boss on the week.",
+      "<i>авра́л</i>: a rush, all hands needed: <i>У меня́ авра́л.</i> I'm snowed under.",
+      "<i>сро́чный</i>: urgent; <i>нагру́зка</i>: workload; <i>загру́жен рабо́той</i>: busy with work.",
+      "<i>рабо́тать сверхуро́чно</i>: to work overtime; <i>уси́ленно</i>: hard, intensively.",
+      "<i>отпроси́ться</i>: to ask for time off; <i>отгу́л</i>: a day off for extra work; <i>отпускны́е</i>: holiday pay.",
+      "<i>перерабо́тать</i>: to overwork; <i>вы́гореть</i>: to burn out; <i>выгора́ние</i>: burnout.",
+      "<i>прогуля́ть</i>: to skip work or school; <i>плани́ровать</i>, <i>намерева́ться</i>: to plan, to intend."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Вы когда́-нибу́дь бы́ли на Байка́ле зимо́й?",
+       "en": "Have you ever been to Baikal in winter?"
+      },
+      {
+       "x": "Ко мне сего́дня приходи́л Ива́н Серге́евич, принёс мёд.",
+       "en": "Ivan Sergeyevich came round today and brought some honey."
+      },
+      {
+       "x": "Кто-то открыва́л окно́: в ко́мнате так хо́лодно!",
+       "en": "Someone has had the window open: it's so cold in the room!"
+      },
+      {
+       "x": "Отчёт я сдала́, тепе́рь могу́ отдохну́ть.",
+       "en": "I've handed in the report, now I can have a rest."
+      },
+      {
+       "x": "Всю неде́лю у нас авра́л, мы рабо́таем сверхуро́чно.",
+       "en": "We've been snowed under all week, we're working overtime."
+      },
+      {
+       "x": "Я отпроси́лась с рабо́ты и взяла́ отгу́л на пя́тницу.",
+       "en": "I got time off work and took Friday off."
+      },
+      {
+       "x": "Е́сли всё вре́мя перераба́тывать, мо́жно вы́гореть.",
+       "en": "If you overwork all the time, you can burn out."
+      },
+      {
+       "x": "Я бу́ду писа́ть тебе́ ка́ждую неде́лю, обеща́ю.",
+       "en": "I'll write to you every week, I promise."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Ты прочита́л «А́нну Каре́нину»?</i> to ask whether someone has ever read it is less natural: <i>Ты чита́л «А́нну Каре́нину»?</i><br><i>Ко мне пришёл Глеб, но уже́ ушёл</i> is wrong: the result was undone, <i>Ко мне приходи́л Глеб.</i><br><i>Я откры́л окно́</i> when it is shut now is wrong: <i>Я открыва́л окно́.</i>"
+    }
+   ],
+   "rules": [
+    "A fact, whether it ever happened: imperfective. Ты чита́л «А́нну Каре́нину»? Кто стро́ил э́ту це́рковь?",
+    "A result that holds now: perfective. Я прочита́ла твою́ статью́. Ко мне пришёл Глеб (he is here).",
+    "An action undone, there and back: imperfective, even once. Ко мне приходи́л Глеб. Я открыва́ла окно́ (it's shut now).",
+    "Future: a habit, imperfective (бу́ду звони́ть); one result, perfective (позвоню́). Never бу́ду with a perfective."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Ты когда́-нибу́дь ___ «А́нну Каре́нину»?",
+       "en": "Have you ever read Anna Karenina?",
+       "options": [
+        "чита́л",
+        "прочита́л",
+        "прочита́ешь"
+       ],
+       "answer": 0,
+       "why": "Whether it ever happened: the imperfective, чита́л."
+      },
+      {
+       "x": "Ко мне приходи́ла На́дя.",
+       "q": "Где сейча́с На́дя?",
+       "en": "Where is Nadya now?",
+       "options": [
+        "Она́ ещё у меня́.",
+        "Она́ уже́ ушла́.",
+        "Она́ ещё не пришла́."
+       ],
+       "optionsEn": [
+        "She's still at my place.",
+        "She's already left.",
+        "She hasn't come yet."
+       ],
+       "answer": 1,
+       "why": "приходи́ла: she came and went, the action was undone."
+      },
+      {
+       "x": "Я открыва́ла окно́.",
+       "q": "Како́е сейча́с окно́?",
+       "en": "What is the window like now?",
+       "options": [
+        "закры́тое",
+        "откры́тое",
+        "разби́тое"
+       ],
+       "optionsEn": [
+        "shut",
+        "open",
+        "broken"
+       ],
+       "answer": 0,
+       "why": "открыва́ла: it was opened and shut again."
+      },
+      {
+       "x": "Ко мне пришёл Ива́н Серге́евич.",
+       "q": "Где сейча́с Ива́н Серге́евич?",
+       "en": "Where is Ivan Sergeyevich now?",
+       "options": [
+        "Уже́ ушёл домо́й.",
+        "Ещё не пришёл.",
+        "Он здесь, у меня́."
+       ],
+       "optionsEn": [
+        "He's already gone home.",
+        "He hasn't come yet.",
+        "He's here, with me."
+       ],
+       "answer": 2,
+       "why": "пришёл: the result holds, he is here."
+      },
+      {
+       "q": "Кто ___ мою́ ру́чку? Её нет на столе́.",
+       "en": "Who's taken my pen? It's not on the desk.",
+       "options": [
+        "брал",
+        "берёт",
+        "взял"
+       ],
+       "answer": 2,
+       "why": "The pen is gone, the result holds: взял."
+      },
+      {
+       "q": "Отчёт я уже́ ___, мо́жно идти́ домо́й.",
+       "en": "I've handed in the report, I can go home.",
+       "options": [
+        "сдаю́",
+        "сдава́ла",
+        "сдала́"
+       ],
+       "answer": 2,
+       "why": "The job is done: сдала́."
+      },
+      {
+       "q": "Обеща́ю, я бу́ду ___ тебе́ ка́ждый ве́чер.",
+       "en": "I promise I'll ring you every evening.",
+       "options": [
+        "позвони́ть",
+        "звони́ть",
+        "позвоню́"
+       ],
+       "answer": 1,
+       "why": "A habit in the future: бу́ду + imperfective, звони́ть."
+      },
+      {
+       "x": "Отчёт я писа́ла всю неде́лю.",
+       "q": "Гото́в ли отчёт?",
+       "en": "Is the report ready?",
+       "options": [
+        "Да, он уже́ сдан.",
+        "Мо́жет быть, ещё нет.",
+        "Его́ никто́ не писа́л."
+       ],
+       "optionsEn": [
+        "Yes, it's already handed in.",
+        "Maybe not yet.",
+        "Nobody has written it."
+       ],
+       "answer": 1,
+       "why": "писа́ла: she worked on it, but it may not be finished."
+      },
+      {
+       "q": "Ли́да ___ в Ирку́тск в про́шлом году́, а пото́м верну́лась в Томск.",
+       "en": "Lida came to Irkutsk last year, and then went back to Tomsk.",
+       "options": [
+        "прие́хала",
+        "приезжа́ет",
+        "приезжа́ла"
+       ],
+       "answer": 2,
+       "why": "She came and went back: приезжа́ла."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fact, result or undone",
+     "help": "Put the verb in brackets in the aspect and form that fit.",
+     "items": [
+      {
+       "q": "Вы когда́-нибу́дь ___ на лы́жах? (ката́ться / поката́ться, past)",
+       "x": "ката́лись",
+       "en": "Have you ever skied?",
+       "why": "Whether it ever happened: imperfective."
+      },
+      {
+       "q": "Ты уже́ ___ кни́гу, кото́рую я тебе́ дала́? (чита́ть / прочита́ть, past)",
+       "x": "прочита́л",
+       "alts": [
+        "прочита́ла"
+       ],
+       "en": "Have you finished the book I gave you?",
+       "why": "уже́ and a known book: is it done? Perfective."
+      },
+      {
+       "q": "Кто-то ___ дверь: она́ откры́та. (открыва́ть / откры́ть, past)",
+       "x": "откры́л",
+       "en": "Someone has opened the door: it's open.",
+       "why": "The door is still open: perfective."
+      },
+      {
+       "q": "Ко мне ___ сосе́д, но уже́ ушёл. (приходи́ть / прийти́, past)",
+       "x": "приходи́л",
+       "en": "A neighbour came round, but he's already gone.",
+       "why": "He came and went: imperfective."
+      },
+      {
+       "q": "Мне ___ э́ту кни́гу на неде́лю, и я её уже́ верну́ла. (дава́ть / дать, past, they)",
+       "x": "дава́ли",
+       "en": "I was lent this book for a week, and I've already given it back.",
+       "why": "Lent and given back: imperfective."
+      },
+      {
+       "q": "Я ___ тебе́ за́втра у́тром. (звони́ть / позвони́ть, future)",
+       "x": "позвоню́",
+       "en": "I'll ring you tomorrow morning.",
+       "why": "One result in the future: perfective."
+      },
+      {
+       "q": "Ле́том я бу́ду ___ ка́ждый день. (пла́вать / попла́вать)",
+       "x": "пла́вать",
+       "en": "In the summer I'll swim every day.",
+       "why": "A habit, and after бу́ду: imperfective."
+      },
+      {
+       "q": "Отчёт я ___ вчера́, тепе́рь он у нача́льника. (сдава́ть / сдать, past, a woman)",
+       "x": "сдала́",
+       "en": "I handed the report in yesterday, now the boss has it.",
+       "why": "The job is done: perfective."
+      },
+      {
+       "q": "В про́шлом году́ он ча́сто ___ уро́ки. (прогу́ливать / прогуля́ть, past)",
+       "x": "прогу́ливал",
+       "en": "Last year he often skipped lessons.",
+       "why": "Often: a repeated action, imperfective."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "Type the Russian.",
+     "items": [
+      {
+       "en": "Have you ever been to Irkutsk?",
+       "x": "Вы когда́-нибу́дь бы́ли в Ирку́тске?",
+       "alts": [
+        "Ты когда́-нибу́дь был в Ирку́тске?",
+        "Ты когда́-нибу́дь была́ в Ирку́тске?",
+        "Вы бы́ли когда́-нибу́дь в Ирку́тске?"
+       ],
+       "why": "Whether it ever happened: бы́ли."
+      },
+      {
+       "en": "Have you read this book? (to a friend)",
+       "x": "Ты чита́л э́ту кни́гу?",
+       "alts": [
+        "Ты чита́ла э́ту кни́гу?",
+        "Ты э́ту кни́гу чита́л?",
+        "Ты э́ту кни́гу чита́ла?"
+       ],
+       "why": "Asking whether it ever happened: imperfective."
+      },
+      {
+       "en": "Someone came to see you (and left again).",
+       "x": "К тебе́ кто-то приходи́л.",
+       "alts": [
+        "К тебе́ приходи́л кто-то.",
+        "Кто-то к тебе́ приходи́л.",
+        "К вам кто-то приходи́л.",
+        "К вам приходи́л кто-то.",
+        "Кто-то к вам приходи́л."
+       ],
+       "why": "Came and went: приходи́л."
+      },
+      {
+       "en": "I've handed in the report.",
+       "x": "Я сдала́ отчёт.",
+       "alts": [
+        "Я сдал отчёт.",
+        "Отчёт я сдала́.",
+        "Отчёт я сдал."
+       ],
+       "why": "The job is done: perfective."
+      },
+      {
+       "en": "We're snowed under.",
+       "x": "У нас авра́л.",
+       "alts": [],
+       "why": "авра́л: a rush, all hands needed."
+      },
+      {
+       "en": "I'll ring you tomorrow.",
+       "x": "Я позвоню́ тебе́ за́втра.",
+       "alts": [
+        "Я тебе́ позвоню́ за́втра.",
+        "За́втра я тебе́ позвоню́.",
+        "Я позвоню́ вам за́втра.",
+        "Я вам позвоню́ за́втра.",
+        "За́втра я вам позвоню́.",
+        "За́втра позвоню́."
+       ],
+       "why": "One result in the future: perfective."
+      },
+      {
+       "en": "She works overtime.",
+       "x": "Она́ рабо́тает сверхуро́чно.",
+       "alts": [],
+       "why": "рабо́тать сверхуро́чно: to work overtime."
+      },
+      {
+       "en": "I took Friday off.",
+       "x": "Я взяла́ отгу́л на пя́тницу.",
+       "alts": [
+        "Я взял отгу́л на пя́тницу.",
+        "На пя́тницу я взяла́ отгу́л.",
+        "На пя́тницу я взял отгу́л."
+       ],
+       "why": "взять отгу́л: to take a day off for extra work."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "отгу́л",
+       "en": "day off in lieu"
+      },
+      {
+       "x": "авра́л",
+       "en": "rush job"
+      },
+      {
+       "x": "гра́фик",
+       "en": "schedule"
+      },
+      {
+       "x": "отчёт",
+       "en": "report"
+      },
+      {
+       "x": "нагру́зка",
+       "en": "workload"
+      },
+      {
+       "x": "выгора́ние",
+       "en": "burnout"
+      },
+      {
+       "x": "дежу́рство",
+       "en": "shift on duty"
+      },
+      {
+       "x": "сро́чный",
+       "en": "urgent"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write four or five sentences about your work or study this year: something you finished, something you worked on but have not finished, someone who came to see you and went, and one plan for next year.",
+       "checks": [
+        {
+         "label": "at least four sentences",
+         "type": "minSentences",
+         "n": 4
+        },
+        {
+         "label": "a verb in the past (-л, -ла, -ли)",
+         "type": "regex",
+         "pattern": "[а-яё]́?(?:л|ла́?|ли|ло)(?![а-яё])",
+         "flags": "iu"
+        },
+        {
+         "label": "a plan (бу́ду, плани́рую, хочу́)",
+         "type": "regex",
+         "pattern": "бу́?ду|плани́?рую|хочу́?|намерева́?юсь",
+         "flags": "iu"
+        }
+       ],
+       "model": "В э́том году́ я наконе́ц зако́нчила большу́ю статью́ о во́дорослях и сдала́ её в журна́л. Ещё я писа́ла отчёт для ста́нции, но пока́ не зако́нчила его́. В декабре́ у нас был авра́л, и я ча́сто рабо́тала сверхуро́чно. Неде́лю наза́д ко мне приезжа́ли друзья́ из То́мска. В сле́дующем году́ я бу́ду бо́льше отдыха́ть и ка́ждый день гуля́ть."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-07-l2",
+   "title": "Sit down, don't fall: aspect in commands; one aspect only",
+   "canDo": "invite with the imperfective and instruct with the perfective, warn with не + perfective, forbid with не + imperfective, and use the one aspect allowed after успе́ть, уста́ть, хва́тит, не сто́ит, нельзя́",
+   "intro": "Проходи́те, сади́тесь! Не упади́те! This lesson: aspect in invitations, requests, bans and warnings, the verbs that allow only one aspect after them, and words for guests and rest.",
+   "words": [
+    {
+     "x": "безде́льничать",
+     "en": "to laze about"
+    },
+    {
+     "x": "валя́ться",
+     "en": "to lie around"
+    },
+    {
+     "x": "высыпа́ться / вы́спаться (вы́сплюсь, вы́спишься)",
+     "en": "to get enough sleep"
+    },
+    {
+     "x": "передохну́ть (передохну́, передохнёшь)",
+     "en": "to take a breather"
+    },
+    {
+     "x": "расслабля́ться / рассла́биться (рассла́блюсь, рассла́бишься)",
+     "en": "to relax"
+    },
+    {
+     "x": "гости́ть (гощу́, гости́шь) у + gen",
+     "en": "to stay with (as a guest)"
+    },
+    {
+     "x": "гостеприи́мство",
+     "en": "hospitality"
+    },
+    {
+     "x": "развлече́ние",
+     "en": "entertainment"
+    },
+    {
+     "x": "развлека́ться / развле́чься (развлеку́сь, развлечёшься; past развлёкся, развлекла́сь)",
+     "en": "to have fun"
+    },
+    {
+     "x": "досу́г",
+     "en": "leisure, free time"
+    },
+    {
+     "x": "наслажда́ться / наслади́ться (наслажу́сь, наслади́шься) + instr",
+     "en": "to enjoy"
+    },
+    {
+     "x": "роня́ть / урони́ть (уроню́, уро́нишь) + acc",
+     "en": "to drop"
+    },
+    {
+     "x": "простужа́ться / простуди́ться (простужу́сь, просту́дишься)",
+     "en": "to catch a cold"
+    },
+    {
+     "x": "угоща́ться / угости́ться + instr",
+     "en": "to help oneself (to food)"
+    },
+    {
+     "x": "застрева́ть / застря́ть (застря́ну, застря́нешь)",
+     "en": "to get stuck"
+    },
+    {
+     "x": "переутомле́ние",
+     "en": "overtiredness"
+    },
+    {
+     "x": "бо́дрый",
+     "en": "lively, full of energy"
+    },
+    {
+     "x": "хва́тит + impf inf",
+     "en": "that's enough"
+    },
+    {
+     "x": "разучи́ться + impf inf",
+     "en": "to forget how to"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Invitation or instruction"
+    },
+    {
+     "t": "p",
+     "html": "The imperfective imperative invites, and asks for what is expected or already agreed: the host's words at the door. The perfective asks for one particular thing, and is polite with <i>пожа́луйста</i>. A host who says <i>Ся́дьте</i> instead of <i>Сади́тесь</i> sounds like a teacher or an official."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Imperfective: invite, go on",
+      "Perfective: one request",
+      "English"
+     ],
+     "rows": [
+      [
+       "Проходи́те!",
+       "Пройди́те, пожа́луйста, в зал.",
+       "Come in! / Please go through to the hall."
+      ],
+      [
+       "Сади́тесь!",
+       "Ся́дьте, пожа́луйста, сюда́.",
+       "Do sit down! / Please sit here."
+      ],
+      [
+       "Раздева́йтесь!",
+       "Сними́те, пожа́луйста, боти́нки.",
+       "Take your coat off! / Please take off your boots."
+      ],
+      [
+       "Бери́те, угоща́йтесь!",
+       "Возьми́те э́ту таре́лку.",
+       "Help yourselves! / Take this plate."
+      ],
+      [
+       "Ну, расска́зывай!",
+       "Расскажи́ мне об э́том за́втра.",
+       "Go on, tell me! / Tell me about it tomorrow."
+      ],
+      [
+       "Звони́ мне ка́ждый ве́чер.",
+       "Позвони́ мне за́втра.",
+       "Ring me every evening. / Ring me tomorrow."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Don't: a ban, or a warning"
+    },
+    {
+     "t": "p",
+     "html": "<i>не</i> with the imperfective forbids, or advises against: <i>Не открыва́йте окно́.</i> <i>не</i> with the perfective is only a warning about something that could happen by accident: <i>Не упади́те!</i> Mind you don't fall! <i>Смотри́, не урони́!</i> Careful, don't drop it!"
+    },
+    {
+     "t": "table",
+     "head": [
+      "A ban: не + imperfective",
+      "A warning: не + perfective",
+      "English"
+     ],
+     "rows": [
+      [
+       "Не открыва́йте окно́.",
+       "Не простуди́тесь!",
+       "Don't open the window. / Mind you don't catch cold!"
+      ],
+      [
+       "Не говори́ ей.",
+       "Не опозда́й!",
+       "Don't tell her. / Don't be late!"
+      ],
+      [
+       "Не ходи́ на лёд.",
+       "Не упади́!",
+       "Don't go on the ice. / Mind you don't fall!"
+      ],
+      [
+       "Не бери́ мою́ ча́шку.",
+       "Не урони́ ча́шку!",
+       "Don't take my cup. / Don't drop the cup!"
+      ],
+      [
+       "Не забыва́й нас.",
+       "Не забу́дь ключи́!",
+       "Don't forget us. / Don't forget your keys!"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "One aspect only"
+    },
+    {
+     "t": "p",
+     "html": "Some verbs allow only one aspect in the infinitive after them. <i>нельзя́</i> allows both, with two meanings: with the imperfective it is not allowed, with the perfective it is impossible. <i>Э́ту дверь нельзя́ открыва́ть.</i> You mustn't open this door. <i>Дверь нельзя́ откры́ть.</i> The door won't open."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Imperfective only after",
+      "Perfective only after"
+     ],
+     "rows": [
+      [
+       "начина́ть, конча́ть, продолжа́ть, перестава́ть: Он на́чал рабо́тать.",
+       "успе́ть: Я не успе́ла позвони́ть."
+      ],
+      [
+       "уста́ть, привы́кнуть, разучи́ться: Я уста́ла ждать.",
+       "уда́ться: Мне удало́сь вы́спаться."
+      ],
+      [
+       "хва́тит: Хва́тит спо́рить!",
+       "забы́ть (to forget to do): Я забы́ла купи́ть хлеб."
+      ],
+      [
+       "не сто́ит, не на́до: Не сто́ит туда́ ходи́ть.",
+       "нельзя́ (impossible): Дверь нельзя́ откры́ть, её занесло́ сне́гом."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Guests and rest"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>гости́ть у</i> + genitive: to stay with: <i>Ли́да гости́т у Тама́ры Ильи́ничны.</i> <i>гостеприи́мство</i>: hospitality.",
+      "<i>Угоща́йтесь!</i> Help yourselves! <i>угости́ться пирого́м</i>: to have some pie.",
+      "<i>безде́льничать</i>, <i>валя́ться на дива́не</i>: to laze about, to lie around on the sofa.",
+      "<i>вы́спаться</i>: to get a proper sleep; <i>передохну́ть</i>: to take a breather; <i>рассла́биться</i>: to relax.",
+      "<i>развлека́ться</i>: to have fun; <i>развлече́ния</i>: entertainment; <i>досу́г</i>: free time.",
+      "<i>наслажда́ться</i> + instrumental: to enjoy: <i>наслажда́ться тишино́й</i>.",
+      "<i>переутомле́ние</i>: overtiredness; <i>бо́дрый</i>: full of energy.",
+      "<i>застря́ть</i>: to get stuck: <i>Авто́бус застря́л в снегу́.</i>"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Проходи́те, раздева́йтесь, сади́тесь за стол!",
+       "en": "Come in, take your coats off, sit down at the table!"
+      },
+      {
+       "x": "Ся́дьте, пожа́луйста, побли́же к пе́чке.",
+       "en": "Please sit a bit closer to the stove."
+      },
+      {
+       "x": "Бери́те пироги́, угоща́йтесь!",
+       "en": "Have some pies, help yourselves!"
+      },
+      {
+       "x": "На крыльце́ ско́льзко, не упади́те!",
+       "en": "It's slippery on the porch, mind you don't fall!"
+      },
+      {
+       "x": "Не открыва́йте дверь в ба́ню, там ещё жа́рко.",
+       "en": "Don't open the door to the banya, it's still hot in there."
+      },
+      {
+       "x": "Хва́тит спо́рить, пора́ за стол.",
+       "en": "That's enough arguing, time to eat."
+      },
+      {
+       "x": "Я так и не успе́л вы́спаться.",
+       "en": "I never did manage to get a proper sleep."
+      },
+      {
+       "x": "Мы привы́кли рабо́тать в выходны́е и разучи́лись отдыха́ть.",
+       "en": "We've got used to working at weekends and forgotten how to rest."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Не упада́йте!</i> as a warning is wrong: a warning takes the perfective, <i>Не упади́те!</i><br><i>Не закро́йте дверь!</i> for don't close the door is wrong: a request not to do it takes the imperfective, <i>Не закрыва́йте дверь.</i><br><i>Я не успе́ла звони́ть</i> is wrong: after <i>успе́ть</i> the perfective, <i>не успе́ла позвони́ть</i>."
+    }
+   ],
+   "rules": [
+    "Invitations and the expected: imperfective. Проходи́те, сади́тесь! One request: perfective. Ся́дьте, пожа́луйста, сюда́.",
+    "не + imperfective forbids: Не открыва́йте окно́. не + perfective warns: Не упади́те! Не опозда́й!",
+    "Imperfective only after начина́ть, уста́ть, привы́кнуть, хва́тит, не сто́ит, не на́до: Хва́тит спо́рить!",
+    "Perfective only after успе́ть, уда́ться: Я не успе́ла позвони́ть. нельзя́ + perfective: it's impossible."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Проходи́те, ___!",
+       "en": "Come in, do sit down!",
+       "options": [
+        "сади́тесь",
+        "ся́дьте",
+        "сади́ться"
+       ],
+       "answer": 0,
+       "why": "A host's invitation: the imperfective, сади́тесь."
+      },
+      {
+       "q": "На у́лице ско́льзко, не ___!",
+       "en": "It's slippery outside, mind you don't fall!",
+       "options": [
+        "па́дайте",
+        "упади́те",
+        "упада́ть"
+       ],
+       "answer": 1,
+       "why": "A warning: не + perfective, упади́те."
+      },
+      {
+       "q": "Не ___ окно́, в ко́мнате хо́лодно.",
+       "en": "Don't open the window, it's cold in the room.",
+       "options": [
+        "откро́йте",
+        "откры́ть",
+        "открыва́йте"
+       ],
+       "answer": 2,
+       "why": "A request not to do it: не + imperfective."
+      },
+      {
+       "q": "Я не успе́ла ___ ма́ме.",
+       "en": "I didn't manage to ring Mum.",
+       "options": [
+        "позвони́ть",
+        "звони́ть",
+        "позвони́ла"
+       ],
+       "answer": 0,
+       "why": "After успе́ть: the perfective."
+      },
+      {
+       "q": "Хва́тит ___!",
+       "en": "That's enough arguing!",
+       "options": [
+        "поспо́рить",
+        "спорь",
+        "спо́рить"
+       ],
+       "answer": 2,
+       "why": "After хва́тит: the imperfective."
+      },
+      {
+       "x": "Не урони́ ча́шку!",
+       "q": "Что хо́чет сказа́ть челове́к?",
+       "en": "What does the person mean?",
+       "options": [
+        "Осторо́жно с ча́шкой!",
+        "Не бери́ э́ту ча́шку, она́ моя́.",
+        "Ча́шка уже́ упа́ла."
+       ],
+       "optionsEn": [
+        "Careful with that cup!",
+        "Don't take that cup, it's mine.",
+        "The cup has already fallen."
+       ],
+       "answer": 0,
+       "why": "не + perfective: a warning, mind you don't drop it."
+      },
+      {
+       "x": "Дверь нельзя́ откры́ть.",
+       "q": "Что случи́лось с две́рью?",
+       "en": "What has happened to the door?",
+       "options": [
+        "Её запрети́ли открыва́ть.",
+        "Она́ не открыва́ется.",
+        "Её забы́ли закры́ть."
+       ],
+       "optionsEn": [
+        "It's been forbidden to open it.",
+        "It won't open.",
+        "Someone forgot to shut it."
+       ],
+       "answer": 1,
+       "why": "нельзя́ + perfective: it is impossible."
+      },
+      {
+       "x": "Ну, расска́зывай!",
+       "q": "Что хо́чет сказа́ть челове́к?",
+       "en": "What does the person mean?",
+       "options": [
+        "Расскажи́ за́втра, сейча́с не́когда.",
+        "Я жду, начина́й.",
+        "Не на́до ничего́ расска́зывать."
+       ],
+       "optionsEn": [
+        "Tell me tomorrow, there's no time now.",
+        "I'm waiting, go on.",
+        "You don't need to tell me anything."
+       ],
+       "answer": 1,
+       "why": "The imperfective imperative: go on, as we agreed."
+      },
+      {
+       "q": "Мне наконе́ц удало́сь ___.",
+       "en": "I finally managed to get a proper sleep.",
+       "options": [
+        "высыпа́ться",
+        "высыпа́юсь",
+        "вы́спаться"
+       ],
+       "answer": 2,
+       "why": "After уда́ться: the perfective."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Which aspect?",
+     "help": "Put the verb in the aspect and form that fit.",
+     "items": [
+      {
+       "q": "___, раздева́йтесь, сади́тесь за стол! (проходи́ть / пройти́)",
+       "x": "Проходи́те",
+       "en": "Come in, take your coats off, sit down at the table!",
+       "why": "A host's invitation: imperfective."
+      },
+      {
+       "q": "___, пожа́луйста, дверь, ду́ет. (закрыва́ть / закры́ть)",
+       "x": "Закро́йте",
+       "en": "Please shut the door, there's a draught.",
+       "why": "One request: perfective."
+      },
+      {
+       "q": "Смотри́, не ___ ключи́! (забыва́ть / забы́ть)",
+       "x": "забу́дь",
+       "en": "Mind you don't forget your keys!",
+       "why": "A warning: не + perfective."
+      },
+      {
+       "q": "Не ___ туда́, там ско́льзко. (ходи́ть / сходи́ть)",
+       "x": "ходи́те",
+       "en": "Don't go there, it's slippery.",
+       "why": "Advice not to do it: не + imperfective."
+      },
+      {
+       "q": "Я уста́ла ___. (ждать / подожда́ть)",
+       "x": "ждать",
+       "en": "I'm tired of waiting.",
+       "why": "After уста́ть: the imperfective."
+      },
+      {
+       "q": "Ты успе́ешь ___ к обе́ду? (возвраща́ться / верну́ться)",
+       "x": "верну́ться",
+       "en": "Will you manage to be back by lunch?",
+       "why": "After успе́ть: the perfective."
+      },
+      {
+       "q": "Не сто́ит ___ об э́том. (говори́ть / сказа́ть)",
+       "x": "говори́ть",
+       "en": "It's not worth talking about it.",
+       "why": "After не сто́ит: the imperfective."
+      },
+      {
+       "q": "Оде́нься тепле́е, не ___! (простужа́ться / простуди́ться)",
+       "x": "простуди́сь",
+       "en": "Dress more warmly, mind you don't catch cold!",
+       "why": "A warning: не + perfective."
+      },
+      {
+       "q": "Мы привы́кли ___ ра́но. (встава́ть / встать)",
+       "x": "встава́ть",
+       "en": "We're used to getting up early.",
+       "why": "After привы́кнуть: the imperfective."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "Type the Russian.",
+     "items": [
+      {
+       "en": "Come in, take your coats off!",
+       "x": "Проходи́те, раздева́йтесь!",
+       "alts": [
+        "Проходи́те и раздева́йтесь!",
+        "Раздева́йтесь, проходи́те!"
+       ],
+       "why": "A host's invitation: imperfective."
+      },
+      {
+       "en": "Mind you don't fall!",
+       "x": "Не упади́те!",
+       "alts": [
+        "Не упади́!",
+        "Смотри́те, не упади́те!",
+        "Смотри́, не упади́!"
+       ],
+       "why": "A warning: не + perfective."
+      },
+      {
+       "en": "Don't open the window.",
+       "x": "Не открыва́йте окно́.",
+       "alts": [
+        "Не открыва́й окно́.",
+        "Окно́ не открыва́йте.",
+        "Окно́ не открыва́й."
+       ],
+       "why": "A ban: не + imperfective."
+      },
+      {
+       "en": "Stop arguing!",
+       "x": "Хва́тит спо́рить!",
+       "alts": [
+        "Переста́ньте спо́рить!",
+        "Переста́нь спо́рить!"
+       ],
+       "why": "After хва́тит: the imperfective."
+      },
+      {
+       "en": "I didn't manage to ring her.",
+       "x": "Я не успе́л ей позвони́ть.",
+       "alts": [
+        "Я не успе́ла ей позвони́ть.",
+        "Я не успе́л позвони́ть ей.",
+        "Я не успе́ла позвони́ть ей."
+       ],
+       "why": "After успе́ть: the perfective."
+      },
+      {
+       "en": "Help yourselves!",
+       "x": "Угоща́йтесь!",
+       "alts": [
+        "Бери́те, угоща́йтесь!"
+       ],
+       "why": "A host's invitation: imperfective."
+      },
+      {
+       "en": "It's not worth going there.",
+       "x": "Не сто́ит туда́ ходи́ть.",
+       "alts": [
+        "Туда́ не сто́ит ходи́ть.",
+        "Не сто́ит ходи́ть туда́."
+       ],
+       "why": "After не сто́ит: the imperfective."
+      },
+      {
+       "en": "I've forgotten how to relax.",
+       "x": "Я разучи́лся отдыха́ть.",
+       "alts": [
+        "Я разучи́лась отдыха́ть.",
+        "Я разучи́лся расслабля́ться.",
+        "Я разучи́лась расслабля́ться."
+       ],
+       "why": "After разучи́ться: the imperfective."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "House rules for New Year",
+     "help": "Tamara Ilyinichna's note for her New Year guests, pinned up by the stove. One mistake in each line: put it right.",
+     "items": [
+      {
+       "bad": "Дороги́е го́сти! Пройди́те в дом и чу́вствуйте себя́ как до́ма.",
+       "x": "Дороги́е го́сти! Проходи́те в дом и чу́вствуйте себя́ как до́ма.",
+       "en": "Dear guests! Come in and make yourselves at home.",
+       "why": "A host's invitation: the imperfective. Пройди́те sounds like an official."
+      },
+      {
+       "bad": "Раздева́йтесь и ся́дьте за стол, у́жин в семь.",
+       "x": "Раздева́йтесь и сади́тесь за стол, у́жин в семь.",
+       "en": "Take your coats off and sit down at the table, supper is at seven.",
+       "why": "An invitation: сади́тесь; ся́дьте sounds like an order."
+      },
+      {
+       "bad": "Я вам о́чень благода́рна для пода́рков.",
+       "x": "Я вам о́чень благода́рна за пода́рки.",
+       "en": "I'm very grateful to you for the presents.",
+       "why": "благода́рен за + accusative."
+      },
+      {
+       "bad": "На крыльце́ ско́льзко, не упада́йте!",
+       "x": "На крыльце́ ско́льзко, не упади́те!",
+       "en": "It's slippery on the porch, mind you don't fall!",
+       "why": "A warning: не + perfective."
+      },
+      {
+       "bad": "Не закро́йте дверь в ба́ню, пусть она́ прове́трится.",
+       "x": "Не закрыва́йте дверь в ба́ню, пусть она́ прове́трится.",
+       "en": "Don't shut the door to the banya, let it air.",
+       "why": "A request not to do it: не + imperfective."
+      },
+      {
+       "bad": "Е́сли вы не успе́ете возвраща́ться к по́лночи, позвони́те.",
+       "x": "Е́сли вы не успе́ете верну́ться к по́лночи, позвони́те.",
+       "en": "If you can't get back by midnight, ring me.",
+       "why": "After успе́ть: the perfective."
+      },
+      {
+       "bad": "В по́лночь я бу́ду откры́ть шампа́нское.",
+       "x": "В по́лночь я откро́ю шампа́нское.",
+       "alts": [
+        "В по́лночь я бу́ду открыва́ть шампа́нское."
+       ],
+       "en": "At midnight I'll open the champagne.",
+       "why": "бу́ду never goes with a perfective: я откро́ю."
+      },
+      {
+       "bad": "Е́сли кто-нибу́дь начнёт спо́рить о гости́нице, я скажу́: хва́тит поспо́рить!",
+       "x": "Е́сли кто-нибу́дь начнёт спо́рить о гости́нице, я скажу́: хва́тит спо́рить!",
+       "en": "If anybody starts arguing about the hotel, I'll say: that's enough arguing!",
+       "why": "After хва́тит: the imperfective."
+      },
+      {
+       "bad": "Е́сли вам не́кого с поговори́ть, приходи́те на ку́хню.",
+       "x": "Е́сли вам не́ с кем поговори́ть, приходи́те на ку́хню.",
+       "en": "If you've nobody to talk to, come to the kitchen.",
+       "why": "The preposition goes inside: не́ с кем."
+      },
+      {
+       "bad": "В про́шлом году́ мне была́ ску́чно одно́й, а в э́том нас бу́дет де́вять.",
+       "x": "В про́шлом году́ мне бы́ло ску́чно одно́й, а в э́том нас бу́дет де́вять.",
+       "en": "Last year I was bored on my own, but this year there'll be nine of us.",
+       "why": "No subject, so the past is neuter: бы́ло."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write four or five lines of advice for a guest coming to stay with you in winter: an invitation, a request, a warning and something not worth doing. Use imperatives of both aspects.",
+       "checks": [
+        {
+         "label": "at least four sentences",
+         "type": "minSentences",
+         "n": 4
+        },
+        {
+         "label": "an imperative (проходи́те, возьми́те, не забу́дьте ...)",
+         "type": "regex",
+         "pattern": "[а-яё]́?(?:йте|ите|и́те|ьте)(?![а-яё])",
+         "flags": "iu"
+        },
+        {
+         "label": "a warning or a ban with не (не забу́дьте, не опозда́йте, не ходи́те)",
+         "type": "regex",
+         "pattern": "(?<![а-яё])не [а-яё́]+(?:йте|ите|ьте|й|и́|ь)(?![а-яё])",
+         "flags": "iu"
+        }
+       ],
+       "model": "Проходи́те, раздева́йтесь и чу́вствуйте себя́ как до́ма! Ва́ша ко́мната наверху́, ключ на столе́. Пожа́луйста, закро́йте окно́, когда́ бу́дете уходи́ть. Зимо́й на ле́стнице ско́льзко, не упади́те. И не забу́дьте ша́пку: у нас ми́нус два́дцать. В магази́н у ста́нции не сто́ит ходи́ть, он почти́ всегда́ закры́т."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-07-l3",
+   "title": "New Year: plans and rest",
+   "canDo": "talk about New Year in Russia, wish people well before and after it, and say your plans for the year with the right aspect",
+   "intro": "С наступа́ющим! On the 31st the tree is up, the table is laid, and at midnight everyone makes a wish. This lesson: New Year and the January holidays in Russia, in order, and plans for the year with the right aspect.",
+   "words": [
+    {
+     "x": "наряжа́ть / наряди́ть (наряжу́, наря́дишь) + acc",
+     "en": "to decorate (a tree); to dress up"
+    },
+    {
+     "x": "гирля́нда",
+     "en": "string of lights, garland"
+    },
+    {
+     "x": "кура́нты (pl; gen кура́нтов)",
+     "en": "chiming clock"
+    },
+    {
+     "x": "хлопу́шка (gen pl хлопу́шек)",
+     "en": "party cracker"
+    },
+    {
+     "x": "мандари́н",
+     "en": "tangerine"
+    },
+    {
+     "x": "шампа́нское (an adjective used as a noun)",
+     "en": "champagne"
+    },
+    {
+     "x": "оливье́ (m, never changes)",
+     "en": "Russian salad"
+    },
+    {
+     "x": "холоде́ц (gen холодца́)",
+     "en": "meat in aspic"
+    },
+    {
+     "x": "засто́лье",
+     "en": "festive meal, feast"
+    },
+    {
+     "x": "зага́дывать / загада́ть + acc",
+     "en": "to make (a wish)"
+    },
+    {
+     "x": "сбыва́ться / сбы́ться (сбу́дется)",
+     "en": "to come true"
+    },
+    {
+     "x": "гада́ть / погада́ть",
+     "en": "to tell fortunes"
+    },
+    {
+     "x": "Свя́тки (pl; gen Свя́ток)",
+     "en": "Christmastide (7 to 19 January)"
+    },
+    {
+     "x": "ёлочный",
+     "en": "Christmas-tree (adj)"
+    },
+    {
+     "x": "про́воды (pl; gen про́водов)",
+     "en": "seeing off"
+    },
+    {
+     "x": "распако́вывать / распакова́ть (распаку́ю, распаку́ешь) + acc",
+     "en": "to unpack"
+    },
+    {
+     "x": "Снегу́рочка",
+     "en": "the Snow Maiden"
+    },
+    {
+     "x": "бенга́льский ого́нь (gen бенга́льского огня́)",
+     "en": "sparkler"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "New Year in Russia"
+    },
+    {
+     "t": "p",
+     "html": "New Year is the biggest family holiday in Russia: bigger than Christmas, which the Orthodox Church keeps on 7 January. Presents are put under the tree, and Дед Моро́з brings them with his granddaughter, <i>Снегу́рочка</i>. The country has official holidays from 1 to 8 January."
+    },
+    {
+     "t": "table",
+     "head": [
+      "When",
+      "What people do",
+      "English"
+     ],
+     "rows": [
+      [
+       "31 декабря́, днём",
+       "Наряжа́ют ёлку, ве́шают гирля́нды, гото́вят оливье́ и холоде́ц.",
+       "They decorate the tree, hang up lights, make Russian salad and meat in aspic."
+      ],
+      [
+       "31 декабря́, ве́чером",
+       "Садя́тся за стол и провожа́ют ста́рый год: пьют за всё хоро́шее, что в нём бы́ло.",
+       "They sit down to eat and see the old year out, drinking to all the good things in it."
+      ],
+      [
+       "В по́лночь",
+       "Под бой кура́нтов зага́дывают жела́ние и открыва́ют шампа́нское.",
+       "As the clock strikes twelve they make a wish and open the champagne."
+      ],
+      [
+       "По́сле полу́ночи",
+       "Выхо́дят на у́лицу, взрыва́ют хлопу́шки, зажига́ют бенга́льские огни́.",
+       "They go outside, set off party crackers and light sparklers."
+      ],
+      [
+       "1 января́",
+       "Распако́вывают пода́рки, доеда́ют сала́ты, хо́дят в го́сти.",
+       "They unpack presents, finish the salads and visit people."
+      ],
+      [
+       "7 января́",
+       "Рождество́. С 7 по 19 января́ Свя́тки: когда́-то в э́ти вечера́ де́вушки гада́ли.",
+       "Christmas. From 7 to 19 January, Christmastide: in the old days girls told fortunes on these evenings."
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>засто́лье</i>: a long festive meal; <i>про́воды ста́рого го́да</i>: seeing the old year out.",
+      "At midnight the clock on the Kremlin tower chimes on television: <i>бой кура́нтов</i>. While it strikes twelve you make a wish (<i>загада́ть жела́ние</i>) so that it comes true (<i>сбу́дется</i>).",
+      "<i>ёлочные игру́шки</i>: tree decorations; <i>мандари́ны</i>: the smell of New Year for most Russians.",
+      "Before the day you say <i>С наступа́ющим!</i>, on the day and after it <i>С Но́вым го́дом!</i> On 7 January: <i>С Рождество́м!</i>"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Plans for the year: a habit or a result"
+    },
+    {
+     "t": "p",
+     "html": "Plans for a new year show the aspect at work. A habit you mean to keep is imperfective, with <i>бу́ду</i>; one result you mean to reach is the perfective future."
+    },
+    {
+     "t": "table",
+     "head": [
+      "A habit: бу́ду + imperfective",
+      "One result: perfective",
+      "English"
+     ],
+     "rows": [
+      [
+       "В э́том году́ я бу́ду бо́льше гуля́ть.",
+       "В э́том году́ я зако́нчу диссерта́цию.",
+       "This year I'll walk more. / This year I'll finish my thesis."
+      ],
+      [
+       "Я бу́ду ка́ждый день чита́ть по-ру́сски.",
+       "Я прочита́ю «А́нну Каре́нину».",
+       "I'll read in Russian every day. / I'll read Anna Karenina."
+      ],
+      [
+       "Я бу́ду ложи́ться спать в оди́ннадцать.",
+       "Я вы́сплюсь в пра́здники.",
+       "I'll go to bed at eleven. / I'll catch up on sleep over the holidays."
+      ],
+      [
+       "Мы бу́дем ча́ще ходи́ть в го́сти.",
+       "Мы съе́здим к ба́бушке в Томск.",
+       "We'll visit people more often. / We'll go and see Grandma in Tomsk."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Три́дцать пе́рвого мы всей семьёй наряжа́ем ёлку.",
+       "en": "On the thirty-first the whole family decorates the tree."
+      },
+      {
+       "x": "Под бой кура́нтов не забу́дь загада́ть жела́ние!",
+       "en": "Don't forget to make a wish as the clock strikes twelve!"
+      },
+      {
+       "x": "Моё про́шлое жела́ние сбыло́сь.",
+       "en": "Last year's wish came true."
+      },
+      {
+       "x": "На столе́ оливье́, холоде́ц, мандари́ны и шампа́нское.",
+       "en": "On the table there's Russian salad, meat in aspic, tangerines and champagne."
+      },
+      {
+       "x": "По́сле засто́лья все пошли́ на у́лицу с бенга́льскими огня́ми.",
+       "en": "After the meal everyone went outside with sparklers."
+      },
+      {
+       "x": "Пе́рвого января́ мы до обе́да распако́вывали пода́рки.",
+       "en": "On the first of January we spent the morning unpacking presents."
+      },
+      {
+       "x": "В Свя́тки ба́бушка когда́-то гада́ла на жениха́.",
+       "en": "At Christmastide Grandma once told her fortune to see whom she'd marry."
+      },
+      {
+       "x": "С наступа́ющим! Пусть все жела́ния сбу́дутся!",
+       "en": "Happy New Year! May all your wishes come true!"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> Before the day, <i>С Но́вым го́дом!</i> is heard, but people mostly say <i>С наступа́ющим!</i><br><i>Я бу́ду зако́нчить</i> is wrong: <i>бу́ду</i> goes only with an imperfective infinitive, <i>я зако́нчу</i> or <i>я бу́ду зака́нчивать</i>.<br><i>оливье́</i> never changes: <i>без оливье́, с оливье́</i>."
+    }
+   ],
+   "rules": [
+    "New Year in order: наряжа́ть ёлку, проводи́ть ста́рый год, под бой кура́нтов загада́ть жела́ние, then хлопу́шки outside.",
+    "Before the day: С наступа́ющим! On and after it: С Но́вым го́дом! On 7 January: С Рождество́м!",
+    "Plans: a habit with бу́ду + imperfective (бу́ду гуля́ть), one result with the perfective (зако́нчу)."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Под бой кура́нтов на́до ___ жела́ние.",
+       "en": "As the clock strikes twelve you have to make a wish.",
+       "options": [
+        "загада́ть",
+        "сбы́ться",
+        "погада́ть"
+       ],
+       "answer": 0,
+       "why": "загада́ть жела́ние: to make a wish."
+      },
+      {
+       "q": "Тридца́того декабря́ друзья́ говоря́т друг дру́гу: «С ___!»",
+       "en": "On the thirtieth of December friends say to each other: \"Happy New Year!\"",
+       "options": [
+        "ста́рым Но́вым го́дом",
+        "наступа́ющим",
+        "Рождество́м"
+       ],
+       "answer": 1,
+       "why": "Before the day: С наступа́ющим!"
+      },
+      {
+       "x": "Жела́ние сбыло́сь.",
+       "q": "Что случи́лось?",
+       "en": "What happened?",
+       "options": [
+        "Я совсе́м забы́л своё жела́ние.",
+        "Всё вы́шло, как я хоте́л.",
+        "Я загада́л жела́ние."
+       ],
+       "optionsEn": [
+        "I completely forgot my wish.",
+        "It all turned out as I wanted.",
+        "I made a wish."
+       ],
+       "answer": 1,
+       "why": "сбы́ться: to come true."
+      },
+      {
+       "q": "Ёлку обы́чно ___ всей семьёй.",
+       "en": "The tree is usually decorated by the whole family.",
+       "options": [
+        "одева́ют",
+        "наряжа́ют",
+        "гото́вят"
+       ],
+       "answer": 1,
+       "why": "наряжа́ть ёлку: to decorate the tree."
+      },
+      {
+       "q": "Ни оди́н пра́здничный стол не обхо́дится без сала́та ___.",
+       "en": "No festive table is complete without Russian salad.",
+       "options": [
+        "холоде́ц",
+        "мандари́н",
+        "оливье́"
+       ],
+       "answer": 2,
+       "why": "сала́т оливье́: Russian salad; оливье́ never changes."
+      },
+      {
+       "x": "Мы провожа́ем ста́рый год.",
+       "q": "Что де́лают э́ти лю́ди?",
+       "en": "What are these people doing?",
+       "options": [
+        "Они́ ухо́дят из до́ма.",
+        "Пьют за уходя́щий год.",
+        "Они́ встреча́ют госте́й на вокза́ле."
+       ],
+       "optionsEn": [
+        "They're leaving home.",
+        "They're drinking to the year that is ending.",
+        "They're meeting guests at the station."
+       ],
+       "answer": 1,
+       "why": "проводи́ть ста́рый год: to see the old year out with a toast."
+      },
+      {
+       "q": "Пра́здники в Росси́и продолжа́ются до ___ января́.",
+       "en": "The holidays in Russia last until the eighth of January.",
+       "options": [
+        "восьмо́го",
+        "второ́го",
+        "девятна́дцатого"
+       ],
+       "answer": 0,
+       "why": "The official holidays run from 1 to 8 January."
+      },
+      {
+       "x": "В Свя́тки де́вушки гада́ли.",
+       "q": "Что де́лали де́вушки?",
+       "en": "What did the girls do?",
+       "options": [
+        "Пе́ли пе́сни у ёлки.",
+        "Гото́вили пра́здничный стол.",
+        "Узнава́ли бу́дущее."
+       ],
+       "optionsEn": [
+        "They sang songs round the tree.",
+        "They laid the festive table.",
+        "They tried to find out the future."
+       ],
+       "answer": 2,
+       "why": "гада́ть: to tell fortunes."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "New Year words",
+     "help": "Put the word in brackets in the form that fits.",
+     "items": [
+      {
+       "q": "Мы ___ ёлку три́дцать пе́рвого. (наряжа́ть)",
+       "x": "наряжа́ем",
+       "en": "We decorate the tree on the thirty-first.",
+       "why": "наряжа́ть: мы наряжа́ем."
+      },
+      {
+       "q": "Её жела́ние ___. (сбы́ться, past)",
+       "x": "сбыло́сь",
+       "en": "Her wish came true.",
+       "why": "жела́ние is neuter: сбыло́сь."
+      },
+      {
+       "q": "На столе́ бы́ло мно́го ___. (мандари́н)",
+       "x": "мандари́нов",
+       "en": "There were lots of tangerines on the table.",
+       "why": "мно́го + genitive plural: мандари́нов."
+      },
+      {
+       "q": "Де́ти взрыва́ют во дворе́ ___. (хлопу́шка, plural)",
+       "x": "хлопу́шки",
+       "en": "The children are setting off crackers in the yard.",
+       "why": "Accusative plural, inanimate: хлопу́шки."
+      },
+      {
+       "q": "В по́лночь все ___ жела́ние. (загада́ть, past)",
+       "x": "загада́ли",
+       "en": "At midnight everyone made a wish.",
+       "why": "загада́ть, past plural: загада́ли."
+      },
+      {
+       "q": "Я ещё не успе́ла ___ пода́рки. (распакова́ть)",
+       "x": "распакова́ть",
+       "en": "I haven't had time to unpack the presents yet.",
+       "why": "After успе́ть: the perfective."
+      },
+      {
+       "q": "Ста́рый год ___ с шампа́нским. (провожа́ть, they)",
+       "x": "провожа́ют",
+       "en": "The old year is seen out with champagne.",
+       "why": "провожа́ть, they: провожа́ют."
+      },
+      {
+       "q": "В Свя́тки де́вушки ___ на жениха́. (гада́ть, past)",
+       "x": "гада́ли",
+       "en": "At Christmastide girls told fortunes about whom they'd marry.",
+       "why": "гада́ть, past plural: гада́ли."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "Type the Russian.",
+     "items": [
+      {
+       "en": "Happy New Year! (before it comes)",
+       "x": "С наступа́ющим!",
+       "alts": [
+        "С наступа́ющим Но́вым го́дом!"
+       ],
+       "why": "Before the day: С наступа́ющим!"
+      },
+      {
+       "en": "Make a wish!",
+       "x": "Загада́й жела́ние!",
+       "alts": [
+        "Загада́йте жела́ние!"
+       ],
+       "why": "загада́ть жела́ние."
+      },
+      {
+       "en": "We decorated the tree together.",
+       "x": "Мы вме́сте наряди́ли ёлку.",
+       "alts": [
+        "Мы наряди́ли ёлку вме́сте.",
+        "Ёлку мы наряди́ли вме́сте."
+       ],
+       "why": "A result: наряди́ли."
+      },
+      {
+       "en": "This year I'll walk more.",
+       "x": "В э́том году́ я бу́ду бо́льше гуля́ть.",
+       "alts": [
+        "В э́том году́ я бу́ду гуля́ть бо́льше.",
+        "Я бу́ду бо́льше гуля́ть в э́том году́."
+       ],
+       "why": "A habit: бу́ду + imperfective."
+      },
+      {
+       "en": "This year I'll finish my thesis.",
+       "x": "В э́том году́ я зако́нчу диссерта́цию.",
+       "alts": [
+        "Я зако́нчу диссерта́цию в э́том году́.",
+        "В э́том году́ я зако́нчу свою́ диссерта́цию."
+       ],
+       "why": "One result: the perfective future."
+      },
+      {
+       "en": "May all your wishes come true!",
+       "x": "Пусть все жела́ния сбу́дутся!",
+       "alts": [
+        "Пусть все ва́ши жела́ния сбу́дутся!",
+        "Пусть все твои́ жела́ния сбу́дутся!"
+       ],
+       "why": "пусть + сбу́дутся."
+      },
+      {
+       "en": "There were tangerines and champagne on the table.",
+       "x": "На столе́ бы́ли мандари́ны и шампа́нское.",
+       "alts": [
+        "На столе́ стоя́ли мандари́ны и шампа́нское.",
+        "На столе́ бы́ло шампа́нское и мандари́ны."
+       ],
+       "why": "шампа́нское is an adjective used as a noun."
+      },
+      {
+       "en": "In Russia Christmas is on the seventh of January.",
+       "x": "В Росси́и Рождество́ седьмо́го января́.",
+       "alts": [
+        "Рождество́ в Росси́и седьмо́го января́.",
+        "В Росси́и Рождество́ 7 января́.",
+        "Рождество́ в Росси́и 7 января́.",
+        "В Росси́и Рождество́ отмеча́ют седьмо́го января́."
+       ],
+       "why": "The date in the genitive: седьмо́го января́."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Back again",
+     "help": "Points from earlier units. Put the word in brackets in the form that fits.",
+     "items": [
+      {
+       "q": "Вчера́ мне весь ве́чер не ___. (рабо́таться, past)",
+       "x": "рабо́талось",
+       "en": "Yesterday I couldn't get any work done all evening.",
+       "why": "No subject, past: neuter, рабо́талось."
+      },
+      {
+       "q": "Ей бы́ло ___ поговори́ть. (с + не́кого)",
+       "x": "не́ с кем",
+       "en": "She had nobody to talk to.",
+       "why": "The preposition goes inside: не́ с кем."
+      },
+      {
+       "q": "Нам ___ ночева́ть. (не́где, past)",
+       "x": "не́где бы́ло",
+       "alts": [
+        "бы́ло не́где"
+       ],
+       "en": "We had nowhere to spend the night.",
+       "why": "The past: бы́ло after не́где."
+      },
+      {
+       "q": "Тама́ра Ильи́нична была́ о́чень ___ пода́рком. (дово́льный)",
+       "x": "дово́льна",
+       "en": "Tamara Ilyinichna was very pleased with the present.",
+       "why": "With an object, the short form: дово́льна + instrumental."
+      },
+      {
+       "q": "___ письмо́, она́ запла́кала. (прочита́ть)",
+       "x": "Прочита́в",
+       "en": "Having read the letter, she burst into tears.",
+       "why": "A verbal adverb from a perfective: one action before another, прочита́в."
+      },
+      {
+       "q": "___ по на́бережной, мы говори́ли о рабо́те. (гуля́ть)",
+       "x": "Гуля́я",
+       "en": "Walking along the embankment, we talked about work.",
+       "why": "A verbal adverb from an imperfective: at the same time, гуля́я."
+      },
+      {
+       "q": "Он на́чал ___ ру́сский язы́к в шко́ле. (учи́ть / вы́учить)",
+       "x": "учи́ть",
+       "en": "He began learning Russian at school.",
+       "why": "After нача́ть: the imperfective."
+      },
+      {
+       "q": "Когда́ ты ___, позвони́ мне. (приезжа́ть / прие́хать, future)",
+       "x": "прие́дешь",
+       "en": "When you arrive, ring me.",
+       "why": "One action in the future after когда́: the perfective, прие́дешь."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write four or five sentences about New Year where you come from: what people do on the 31st, at midnight and on the 1st; then two plans for your year, one a habit and one a result.",
+       "checks": [
+        {
+         "label": "at least four sentences",
+         "type": "minSentences",
+         "n": 4
+        },
+        {
+         "label": "New Year (Но́вый год, по́лночь, ёлка ...)",
+         "type": "regex",
+         "pattern": "Но́?в(?:ый|ого|ом|ому|ым) го́?д|по́?лноч|полу́?ноч|ёлк|елк|шампа́?нск|жела́?ни",
+         "flags": "iu"
+        },
+        {
+         "label": "a plan with бу́ду or a perfective future",
+         "type": "regex",
+         "pattern": "бу́?ду|зако́?нчу|сде́?лаю|вы́?учу|напишу́?|прочита́?ю|съе́?зжу|научу́?сь",
+         "flags": "iu"
+        }
+       ],
+       "model": "В Ирла́ндии Но́вый год не тако́й большо́й пра́здник, как Рождество́. Три́дцать пе́рвого мно́гие иду́т в паб и́ли в го́сти к друзья́м. В по́лночь все обнима́ются и пою́т ста́рую шотла́ндскую пе́сню. Пе́рвого января́ все отдыха́ют, а второ́го уже́ иду́т на рабо́ту. В э́том году́ я бу́ду ка́ждый день чита́ть по-ру́сски и зако́нчу свою́ большу́ю статью́."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-07-s1",
+   "title": "Nine at the table",
+   "band": "B2",
+   "recap": "In December Emma couldn't sleep: Bair was in Ulan-Ude, and the article with its headline hung by Tamara's stove. Tamara taught her how to live through the winter. When the bay froze on the shortest day, Misha wanted to walk across the new ice; his mother and grandmother said no, and he slammed the door. That evening Lida rang: she and Ivan Sergeyevich were coming for New Year.",
+   "cast": [
+    [
+     "Э́мма",
+     "a botanist from Dublin, in her year at the station"
+    ],
+    [
+     "Тама́ра Ильи́нична",
+     "keeps the guesthouse where Emma lives"
+    ],
+    [
+     "На́дя",
+     "Tamara Ilyinichna's daughter, the nurse at the medical post"
+    ],
+    [
+     "Ми́ша",
+     "Nadya's son, sixteen"
+    ],
+    [
+     "Ли́да",
+     "Emma's old friend in Tomsk"
+    ],
+    [
+     "Ива́н Серге́евич",
+     "Lida's old friend from Tomsk, a gardener"
+    ],
+    [
+     "Баи́р Доржи́евич",
+     "the head of the station"
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "толка́ть",
+     "en": "to push"
+    },
+    {
+     "x": "запоте́ть",
+     "en": "to steam up"
+    },
+    {
+     "x": "черено́к",
+     "en": "cutting (of a plant)"
+    },
+    {
+     "x": "гера́нь",
+     "en": "geranium"
+    },
+    {
+     "x": "насторо́женно",
+     "en": "warily"
+    },
+    {
+     "x": "дыми́ть",
+     "en": "to smoke (of a stove)"
+    },
+    {
+     "x": "две́рца",
+     "en": "small door (of a stove)"
+    },
+    {
+     "x": "кирпи́ч",
+     "en": "brick"
+    },
+    {
+     "x": "провози́ться",
+     "en": "to spend a long time over a job"
+    },
+    {
+     "x": "са́жа",
+     "en": "soot"
+    },
+    {
+     "x": "пли́тка ча́я",
+     "en": "a brick of tea"
+    },
+    {
+     "x": "выходи́ть за́муж за + acc",
+     "en": "to marry (of a woman)"
+    },
+    {
+     "x": "уда́р",
+     "en": "stroke (of a clock)"
+    },
+    {
+     "x": "фа́ртук",
+     "en": "apron"
+    },
+    {
+     "x": "Го́рько!",
+     "en": "Kiss! (shouted to a couple at a wedding or an engagement)"
+    },
+    {
+     "x": "подхвати́ть",
+     "en": "to join in"
+    },
+    {
+     "x": "буди́ть",
+     "en": "to wake (someone)"
+    }
+   ],
+   "paras": [
+    [
+     {
+      "x": "Ли́да и Ива́н Серге́евич прие́хали два́дцать девя́того декабря́, в мете́ль, на три часа́ поздне́е, чем обеща́ли.",
+      "en": "Lida and Ivan Sergeyevich arrived on the twenty-ninth of December, in a snowstorm, three hours later than they had promised."
+     },
+     {
+      "x": "За Ирку́тском авто́бус застря́л в снегу́, и пассажи́ры це́лый час толка́ли его́ все вме́сте.",
+      "en": "Past Irkutsk the bus got stuck in the snow, and the passengers spent a whole hour pushing it all together."
+     },
+     {
+      "x": "Ли́да вошла́ пе́рвой, ма́ленькая, седа́я, в очка́х, кото́рые сра́зу запоте́ли.",
+      "en": "Lida came in first, small and grey-haired, in glasses that steamed up at once."
+     },
+     {
+      "x": "За ней Ива́н Серге́евич внёс коро́бку то́мского мёда и черено́к гера́ни, завёрнутый в шарф.",
+      "en": "Behind her Ivan Sergeyevich carried in a box of Tomsk honey and a geranium cutting wrapped in a scarf."
+     },
+     {
+      "x": "Тама́ра Ильи́нична приняла́ госте́й ве́жливо и насторо́женно, как принима́ла всех городски́х.",
+      "en": "Tamara Ilyinichna received the guests politely and warily, as she received everyone from the city."
+     },
+     {
+      "x": "Она́ напои́ла их ча́ем и показа́ла ко́мнату, но разгова́ривала с ни́ми о́чень пра́вильно и немно́го хо́лодно, как с чужи́ми.",
+      "en": "She gave them tea and showed them their room, but she talked to them very correctly and a little coldly, as if to strangers."
+     }
+    ],
+    [
+     {
+      "x": "В моро́зы печь у Тама́ры Ильи́ничны ста́ла дыми́ть.",
+      "en": "In the hard frosts Tamara Ilyinichna's stove had started smoking."
+     },
+     {
+      "x": "Ива́н Серге́евич ни о чём не спра́шивал.",
+      "en": "Ivan Sergeyevich didn't ask about anything."
+     },
+     {
+      "x": "На сле́дующее у́тро он снял с пе́чки две́рцу, загляну́л внутрь и сказа́л, что почи́нит печь за оди́н день, е́сли кто-нибу́дь найдёт ему́ два́дцать кирпиче́й.",
+      "en": "The next morning he took the door off the stove, looked inside and said he would mend the stove in a day if someone found him twenty bricks."
+     },
+     {
+      "x": "Кирпичи́ нашёл Ми́ша: они́ лежа́ли за сара́ем под сне́гом с тех пор, как дед стро́ил ба́ню.",
+      "en": "Misha found the bricks: they had been lying behind the shed under the snow ever since his grandfather built the banya."
+     },
+     {
+      "x": "Ива́н Серге́евич провози́лся не оди́н день, а два и весь был в са́же, но печь бо́льше не дыми́ла.",
+      "en": "Ivan Sergeyevich spent not one day but two on it and was covered in soot, but the stove didn't smoke any more."
+     },
+     {
+      "x": "Тама́ра Ильи́нична ничего́ ему́ не сказа́ла.",
+      "en": "Tamara Ilyinichna said nothing to him."
+     },
+     {
+      "x": "Но ве́чером Э́мма услы́шала, как она́ зовёт его́ к столу́: «Ива́н Серге́евич, у́жинать!», и го́лос у неё был совсе́м друго́й.",
+      "en": "But in the evening Emma heard her calling him to the table: \"Ivan Sergeyevich, supper!\", and her voice was quite different."
+     }
+    ],
+    [
+     {
+      "x": "Тридца́того Ли́да и Э́мма пошли́ гуля́ть по бе́регу.",
+      "en": "On the thirtieth Lida and Emma went for a walk along the shore."
+     },
+     {
+      "x": "Бу́хта уже́ замёрзла, лёд был тёмный и чи́стый, как стекло́, но выходи́ть на него́ бы́ло ещё нельзя́.",
+      "en": "The bay had frozen by now, and the ice was dark and clear as glass, but you still couldn't go out on it."
+     },
+     {
+      "x": "Ли́да спроси́ла про статью́: она́ прочита́ла её ещё в То́мске, в интерне́те.",
+      "en": "Lida asked about the article: she had read it back in Tomsk, on the internet."
+     },
+     {
+      "x": "Э́мма до́лго молча́ла, а пото́м рассказа́ла всё.",
+      "en": "Emma said nothing for a long time, and then told her everything."
+     },
+     {
+      "x": "Она́ сказа́ла журнали́стке, что для бу́хты есть риск, а в газе́те написа́ли, что оте́ль убьёт Байка́л.",
+      "en": "She had told the journalist that there was a risk for the bay, and the paper wrote that the hotel would kill Baikal."
+     },
+     {
+      "x": "И тепе́рь весь посёлок ду́мает, что она́ на его́ стороне́.",
+      "en": "And now the whole village thinks she is on its side."
+     },
+     {
+      "x": "Ли́да спроси́ла: «Ты им говори́ла, что э́то не так?»",
+      "en": "Lida asked: \"Have you told them that it isn't so?\""
+     },
+     {
+      "x": "Э́мма отве́тила не сра́зу: «Говори́ла... Но не всем».",
+      "en": "Emma didn't answer at once: \"I have... But not everyone.\""
+     }
+    ],
+    [
+     {
+      "x": "Ли́да останови́лась и попра́вила очки́.",
+      "en": "Lida stopped and set her glasses straight."
+     },
+     {
+      "x": "Пото́м она́ сказа́ла: «Пра́вду на́до говори́ть всем, да́же е́сли по́сле э́того тебя́ переста́нут люби́ть.",
+      "en": "Then she said: \"You have to tell everyone the truth, even if afterwards they stop liking you."
+     },
+     {
+      "x": "Евге́ния Ви́кторовна дала́ мне семена́, потому́ что я никогда́ не задава́ла вопро́сов, а я положи́ла их в я́щик и забы́ла о них на со́рок лет.",
+      "en": "Evgenia Viktorovna gave me the seeds because I never asked questions, and I put them in a drawer and forgot about them for forty years."
+     },
+     {
+      "x": "Со́рок лет, Э́мма. Не повторя́й мои́х оши́бок».",
+      "en": "Forty years, Emma. Don't repeat my mistakes.\""
+     },
+     {
+      "x": "Ве́чером из Ула́н-Удэ́ верну́лся Баи́р Доржи́евич.",
+      "en": "In the evening Bair Dorzhievich came back from Ulan-Ude."
+     },
+     {
+      "x": "Он привёз от ма́тери пли́тку ча́я: буря́ты ва́рят его́ с молоко́м и со́лью.",
+      "en": "He brought a brick of tea from his mother: the Buryats boil it with milk and salt."
+     },
+     {
+      "x": "За ча́ем он сказа́л Э́мме, что у него́ есть план на но́вый год: как то́лько лёд ста́нет кре́пким, они́ начну́т брать про́бы че́рез лёд.",
+      "en": "Over tea he told Emma that he had a plan for the new year: as soon as the ice was strong, they would start taking samples through the ice."
+     },
+     {
+      "x": "Ли́да посмотре́ла на Э́мму, но ничего́ не сказа́ла.",
+      "en": "Lida looked at Emma, but said nothing."
+     }
+    ],
+    [
+     {
+      "x": "Три́дцать пе́рвого за столо́м у Тама́ры Ильи́ничны сиде́ли де́вять челове́к.",
+      "en": "On the thirty-first there were nine people at Tamara Ilyinichna's table."
+     },
+     {
+      "x": "Хозя́йка, На́дя, Ми́ша, Баи́р Доржи́евич, Ли́да с Ива́ном Серге́евичем, Э́мма и сосе́ди: ста́рый рыба́к Григо́рий Степа́нович с жено́й Зинаи́дой Ива́новной.",
+      "en": "The hostess, Nadya, Misha, Bair Dorzhievich, Lida and Ivan Sergeyevich, Emma, and the neighbours: the old fisherman Grigory Stepanovich with his wife Zinaida Ivanovna."
+     },
+     {
+      "x": "На столе́ бы́ли оливье́, холоде́ц, солёные грибы́, пироги́ с капу́стой и мандари́ны, за кото́рыми На́дя накану́не посла́ла Э́мму в магази́н.",
+      "en": "On the table there were Olivier salad, holodets, salted mushrooms, cabbage pies and the tangerines that Nadya had sent Emma to the shop for the day before."
+     },
+     {
+      "x": "Ста́рый год провожа́ли до́лго, с пе́снями.",
+      "en": "They saw the old year out for a long time, with songs."
+     },
+     {
+      "x": "Пото́м Тама́ра Ильи́нична подняла́ рю́мку и сказа́ла тост за тех, кто в э́том году́ помо́г посёлку.",
+      "en": "Then Tamara Ilyinichna raised her glass and gave a toast to those who had helped the village this year."
+     },
+     {
+      "x": "Она́ посмотре́ла на Э́мму, и Э́мма опусти́ла глаза́.",
+      "en": "She looked at Emma, and Emma lowered her eyes."
+     }
+    ],
+    [
+     {
+      "x": "Когда́ по телеви́зору ста́ли бить кура́нты, Ива́н Серге́евич вдруг встал.",
+      "en": "When the Kremlin chimes began to strike on the television, Ivan Sergeyevich suddenly stood up."
+     },
+     {
+      "x": "Он был кра́сный, как помидо́р, и держа́л рю́мку так, как бу́дто боя́лся её урони́ть.",
+      "en": "He was as red as a tomato and held his glass as if he were afraid of dropping it."
+     },
+     {
+      "x": "Он сказа́л на всю ко́мнату: «Ли́да! Выходи́ за меня́ за́муж!»",
+      "en": "He said, for the whole room to hear: \"Lida! Marry me!\""
+     },
+     {
+      "x": "Все замолча́ли, то́лько кура́нты продолжа́ли бить.",
+      "en": "Everyone fell silent; only the chimes went on striking."
+     },
+     {
+      "x": "Ли́да сняла́ очки́, пото́м сно́ва наде́ла их, как бу́дто хоте́ла лу́чше его́ уви́деть, и на восьмо́м уда́ре сказа́ла: «Да».",
+      "en": "Lida took off her glasses, then put them on again, as if she wanted a better look at him, and on the eighth stroke she said: \"Yes.\""
+     },
+     {
+      "x": "Тама́ра Ильи́нична запла́кала в фа́ртук, а Григо́рий Степа́нович закрича́л: «Го́рько!», и все подхвати́ли.",
+      "en": "Tamara Ilyinichna cried into her apron, and Grigory Stepanovich shouted \"Gorko!\", and everyone joined in."
+     }
+    ],
+    [
+     {
+      "x": "Второ́го января́ Ми́ша уе́хал ра́но у́тром, на пе́рвом авто́бусе.",
+      "en": "On the second of January Misha left early in the morning, on the first bus."
+     },
+     {
+      "x": "Тама́ра Ильи́нична вста́ла, как всегда́, в семь и нашла́ на ку́хонном столе́ запи́ску.",
+      "en": "Tamara Ilyinichna got up at seven as always and found a note on the kitchen table."
+     },
+     {
+      "x": "«Ба́бушка, не серди́сь. Я уе́хал учи́ться. Ма́ма зна́ет».",
+      "en": "\"Granny, don't be angry. I've gone to study. Mum knows.\""
+     },
+     {
+      "x": "Она́ прочита́ла запи́ску два ра́за, положи́ла её обра́тно на стол, вы́терла ру́ки о фа́ртук и пошла́ буди́ть На́дю.",
+      "en": "She read the note twice, put it back on the table, wiped her hands on her apron and went to wake Nadya."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Почему́ Ли́да и Ива́н Серге́евич прие́хали так по́здно?",
+     "en": "Why did Lida and Ivan Sergeyevich arrive so late?",
+     "options": [
+      "Ива́н Серге́евич забы́л черено́к до́ма.",
+      "Они́ опозда́ли на по́езд в Ирку́тске.",
+      "Авто́бус застря́л в снегу́."
+     ],
+     "optionsEn": [
+      "Ivan Sergeyevich had left the cutting at home.",
+      "They missed the train in Irkutsk.",
+      "The bus got stuck in the snow."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Что сде́лал Ива́н Серге́евич в до́ме у Тама́ры Ильи́ничны?",
+     "en": "What did Ivan Sergeyevich do in Tamara Ilyinichna's house?",
+     "options": [
+      "посади́л гера́нь в горшо́к",
+      "почини́л печь",
+      "постро́ил но́вую ба́ню"
+     ],
+     "optionsEn": [
+      "planted the geranium in a pot",
+      "mended the stove",
+      "built a new banya"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что зна́чит, что го́лос у Тама́ры Ильи́ничны был «совсе́м друго́й»?",
+     "en": "What does it mean that Tamara Ilyinichna's voice was \"quite different\"?",
+     "options": [
+      "У неё заболе́ло го́рло.",
+      "Она́ на него́ рассерди́лась.",
+      "Она́ ста́ла его́ уважа́ть."
+     ],
+     "optionsEn": [
+      "Her throat had begun to hurt.",
+      "She was angry with him.",
+      "She had come to respect him."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Что Э́мма сказа́ла журнали́стке?",
+     "en": "What did Emma tell the journalist?",
+     "options": [
+      "что для бу́хты есть риск",
+      "что оте́ль убьёт Байка́л",
+      "что оте́ль ну́жно постро́ить"
+     ],
+     "optionsEn": [
+      "that there was a risk for the bay",
+      "that the hotel would kill Baikal",
+      "that the hotel should be built"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Что Ли́да расска́зывает Э́мме о семена́х?",
+     "en": "What does Lida tell Emma about the seeds?",
+     "options": [
+      "Она́ посади́ла их в О́мске.",
+      "Она́ забы́ла о них на со́рок лет.",
+      "Она́ ду́мала, что семена́ уже́ мёртвые."
+     ],
+     "optionsEn": [
+      "She planted them in Omsk.",
+      "She forgot about them for forty years.",
+      "She thought the seeds were already dead."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Како́й план был у Баи́ра Доржи́евича на но́вый год?",
+     "en": "What plan did Bair Dorzhievich have for the new year?",
+     "options": [
+      "написа́ть в газе́ту ещё одно́ письмо́",
+      "нача́ть брать про́бы че́рез лёд",
+      "пое́хать с Э́ммой к его́ ма́тери в Ула́н-Удэ́"
+     ],
+     "optionsEn": [
+      "write one more letter to the paper",
+      "start taking samples through the ice",
+      "go with Emma to his mother in Ulan-Ude"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "На како́м уда́ре кура́нтов Ли́да сказа́ла «да»?",
+     "en": "On which stroke of the chimes did Lida say \"yes\"?",
+     "options": [
+      "на двена́дцатом",
+      "на пе́рвом",
+      "на восьмо́м"
+     ],
+     "optionsEn": [
+      "on the twelfth",
+      "on the first",
+      "on the eighth"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Кто знал, что Ми́ша уе́дет?",
+     "en": "Who knew that Misha was going to leave?",
+     "options": [
+      "Тама́ра Ильи́нична",
+      "На́дя",
+      "Ива́н Серге́евич"
+     ],
+     "optionsEn": [
+      "Tamara Ilyinichna",
+      "Nadya",
+      "Ivan Sergeyevich"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-07-t1",
+   "title": "New Year messages on Emma's phone",
+   "band": "B2",
+   "gloss": [
+    {
+     "x": "С наступа́ющим!",
+     "en": "Happy New Year! (said before it comes)"
+    },
+    {
+     "x": "игру́шки",
+     "en": "here: Christmas tree decorations"
+    },
+    {
+     "x": "Дед Моро́з",
+     "en": "Grandfather Frost (who brings presents at New Year)"
+    },
+    {
+     "x": "отсыпа́ться",
+     "en": "to catch up on sleep"
+    },
+    {
+     "x": "морози́льник",
+     "en": "freezer"
+    },
+    {
+     "x": "по-буря́тски",
+     "en": "the Buryat way"
+    },
+    {
+     "x": "целу́ю",
+     "en": "love (at the end of a message; literally I kiss you)"
+    },
+    {
+     "x": "вы́ручи!",
+     "en": "help me out!"
+    },
+    {
+     "x": "ки́слый",
+     "en": "sour"
+    }
+   ],
+   "paras": [
+    [
+     {
+      "x": "Ве́ра: Э́мма, с наступа́ющим! Посыла́ю тебе́ на́шу ёлку.",
+      "en": "Vera: Emma, Happy New Year! I'm sending you our tree."
+     },
+     {
+      "x": "Её наряжа́л Ти́ма, сам, поэ́тому все игру́шки вися́т внизу́.",
+      "en": "Tima decorated it, all by himself, which is why all the decorations are hanging at the bottom."
+     },
+     {
+      "x": "Мы о́чень по тебе́ скуча́ем. Переда́й приве́т Ли́де и Ива́ну Серге́евичу: мы их провожа́ли на вокза́л, они́ везли́ тебе́ полчемода́на пода́рков.",
+      "en": "We miss you very much. Say hello to Lida and Ivan Sergeyevich: we saw them off at the station, they were taking you half a suitcase of presents."
+     },
+     {
+      "x": "Ти́ма тепе́рь ка́ждый ве́чер спра́шивает, когда́ ты прие́дешь, а я не зна́ю, что ему́ отвеча́ть.",
+      "en": "Tima asks every evening now when you're coming, and I don't know what to tell him."
+     }
+    ],
+    [
+     {
+      "x": "Ти́ма: Э́мма, я написа́л письмо́ Де́ду Моро́зу! Сам и без оши́бок!",
+      "en": "Tima: Emma, I've written a letter to Grandfather Frost! By myself and with no mistakes!"
+     },
+     {
+      "x": "А на Байка́ле есть Дед Моро́з? Он прихо́дит по льду?",
+      "en": "Is there a Grandfather Frost on Baikal? Does he come over the ice?"
+     }
+    ],
+    [
+     {
+      "x": "Ки́ра: Ура́! Я сдала́ все рису́нки!",
+      "en": "Kira: Hooray! I've handed in all my drawings!"
+     },
+     {
+      "x": "Три ме́сяца рисова́ла по ноча́м, и преподава́тель сказа́л, что э́то одна́ из лу́чших рабо́т на ку́рсе.",
+      "en": "I drew at night for three months, and the teacher said it's one of the best pieces of work in the year."
+     },
+     {
+      "x": "Тепе́рь два дня бу́ду отсыпа́ться. Не звони́ и не буди́!",
+      "en": "Now I'm going to catch up on sleep for two days. Don't ring and don't wake me!"
+     },
+     {
+      "x": "Ма́ма говори́т, что я похуде́ла на пять килогра́ммов, но э́то непра́вда, то́лько на три.",
+      "en": "Mum says I've lost five kilos, but that's not true, only three."
+     },
+     {
+      "x": "Шучу́, пиши́, но отве́чу то́лько в но́вом году́.",
+      "en": "Just kidding, do write, but I'll only answer in the new year."
+     }
+    ],
+    [
+     {
+      "x": "Баи́р Доржи́евич: Э́мма, здра́вствуйте. Я уже́ в авто́бусе, бу́ду ве́чером.",
+      "en": "Bair Dorzhievich: Hello, Emma. I'm on the bus already, I'll be there in the evening."
+     },
+     {
+      "x": "Доро́гу по́сле мете́ли расчи́стили, так что, наде́юсь, не застря́нем.",
+      "en": "They've cleared the road after the snowstorm, so I hope we won't get stuck."
+     },
+     {
+      "x": "Вы не переноси́ли про́бы из морози́льника? Е́сли переноси́ли, напиши́те, куда́.",
+      "en": "Did you move the samples out of the freezer? If you did, write and tell me where."
+     },
+     {
+      "x": "И, пожа́луйста, не открыва́йте его́ без меня́: там сейча́с всё лежи́т в пра́вильном поря́дке.",
+      "en": "And please don't open it without me: everything in there is in the right order now."
+     },
+     {
+      "x": "Везу́ от ма́мы чай, бу́дем пить по-буря́тски.",
+      "en": "I'm bringing tea from my mother, we'll drink it the Buryat way."
+     }
+    ],
+    [
+     {
+      "x": "Ка́тя: Э́ммочка, с наступа́ющим! Пусть в но́вом году́ всё сбу́дется!",
+      "en": "Katya: Emma darling, Happy New Year! May everything come true in the new year!"
+     },
+     {
+      "x": "Ты тепе́рь у нас звезда́: на́шу статью́ прочита́ли бо́льше ста ты́сяч челове́к.",
+      "en": "You're our star now: more than a hundred thousand people have read our article."
+     },
+     {
+      "x": "Говоря́т, у вас в посёлке тепе́рь все за приро́ду. Э́то же здо́рово!",
+      "en": "They say everyone in your village is for nature now. That's great, isn't it!"
+     },
+     {
+      "x": "Приезжа́й как-нибу́дь в Ирку́тск, схо́дим в кафе́. Целу́ю!",
+      "en": "Come to Irkutsk sometime, we'll go to a café. Love!"
+     }
+    ],
+    [
+     {
+      "x": "На́дя: Э́мма, вы́ручи! Я на дежу́рстве до восьми́, а у нас до́ма нет ни одного́ мандари́на.",
+      "en": "Nadya: Emma, help me out! I'm on duty till eight, and we haven't got a single tangerine at home."
+     },
+     {
+      "x": "Купи́, пожа́луйста, два килогра́мма. То́лько не бери́ ма́ленькие, они́ ки́слые. Де́ньги отда́м.",
+      "en": "Please buy two kilos. Only don't take the small ones, they're sour. I'll pay you back."
+     },
+     {
+      "x": "И не говори́ ма́ме, что я опя́ть взяла́ дежу́рство, она́ рассе́рдится.",
+      "en": "And don't tell Mum that I've taken a shift again, she'll be cross."
+     },
+     {
+      "x": "Мне сего́дня ещё к трём больны́м, домо́й приду́ по́здно.",
+      "en": "I've still got three patients to see today, I'll be home late."
+     }
+    ],
+    [
+     {
+      "x": "Э́мма: Уже́ купи́ла! Три килогра́мма, са́мых больши́х. А ма́ме не скажу́, обеща́ю.",
+      "en": "Emma: I've bought them already! Three kilos, the biggest ones. And I won't tell your mum, I promise."
+     },
+     {
+      "x": "Ли́да с Ива́ном Серге́евичем пеку́т с твое́й ма́мой пироги́, так что ве́чером бу́дет ве́село.",
+      "en": "Lida and Ivan Sergeyevich are baking pies with your mum, so it'll be fun this evening."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Почему́ все игру́шки на ёлке у Ве́ры вися́т внизу́?",
+     "en": "Why are all the decorations on Vera's tree hanging at the bottom?",
+     "options": [
+      "Ёлка о́чень высо́кая, до потолка́.",
+      "Ёлку наряжа́л Ти́ма.",
+      "Ве́ре бы́ло не́когда."
+     ],
+     "optionsEn": [
+      "The tree is very tall, up to the ceiling.",
+      "Tima decorated the tree.",
+      "Vera had no time."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "О чём спра́шивает Ти́ма?",
+     "en": "What does Tima ask?",
+     "options": [
+      "есть ли Дед Моро́з на Байка́ле",
+      "когда́ Э́мма прие́дет в Томск",
+      "ско́лько оши́бок в его́ письме́"
+     ],
+     "optionsEn": [
+      "whether there is a Grandfather Frost on Baikal",
+      "when Emma will come to Tomsk",
+      "how many mistakes there are in his letter"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Что сде́лала Ки́ра?",
+     "en": "What has Kira done?",
+     "options": [
+      "уе́хала на пра́здники домо́й",
+      "сдала́ все рису́нки",
+      "нарисова́ла ёлку для Ти́мы"
+     ],
+     "optionsEn": [
+      "gone home for the holidays",
+      "handed in all her drawings",
+      "drawn a tree for Tima"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Когда́ Ки́ра отве́тит Э́мме?",
+     "en": "When will Kira answer Emma?",
+     "options": [
+      "сего́дня ве́чером, по́сле рабо́ты",
+      "че́рез неде́лю",
+      "в но́вом году́"
+     ],
+     "optionsEn": [
+      "this evening, after work",
+      "in a week",
+      "in the new year"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Что Баи́р Доржи́евич про́сит не де́лать?",
+     "en": "What does Bair Dorzhievich ask Emma not to do?",
+     "options": [
+      "встреча́ть его́ на авто́бусной остано́вке",
+      "открыва́ть морози́льник",
+      "покупа́ть чай в магази́не"
+     ],
+     "optionsEn": [
+      "meet him at the bus stop",
+      "open the freezer",
+      "buy tea at the shop"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что мо́жно сказа́ть о сообще́нии Ка́ти?",
+     "en": "What can be said about Katya's message?",
+     "options": [
+      "Она́ пи́шет так, как бу́дто ничего́ не случи́лось.",
+      "Она́ извиня́ется за заголо́вок и за фотогра́фию в газе́те.",
+      "Она́ про́сит у Э́ммы ещё одно́ интервью́."
+     ],
+     "optionsEn": [
+      "She writes as if nothing had happened.",
+      "She apologises for the headline and the photo in the paper.",
+      "She asks Emma for another interview."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Что На́дя про́сит не говори́ть ма́ме?",
+     "en": "What does Nadya ask Emma not to tell her mother?",
+     "options": [
+      "что у неё нет де́нег на пода́рки",
+      "что она́ опя́ть на дежу́рстве",
+      "что мандари́ны ки́слые"
+     ],
+     "optionsEn": [
+      "that she has no money for presents",
+      "that she is on duty again",
+      "that the tangerines are sour"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ско́лько мандари́нов купи́ла Э́мма?",
+     "en": "How many tangerines did Emma buy?",
+     "options": [
+      "два килогра́мма",
+      "три килогра́мма",
+      "ни одного́"
+     ],
+     "optionsEn": [
+      "two kilos",
+      "three kilos",
+      "not one"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-07-t2",
+   "title": "\"Resting is a skill too\": an interview",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 2,
+     "at": 4
+    },
+    {
+     "id": "B",
+     "para": 4,
+     "at": 3
+    },
+    {
+     "id": "C",
+     "para": 6,
+     "at": 5
+    }
+   ],
+   "gloss": [
+    {
+     "x": "психотерапе́вт",
+     "en": "psychotherapist"
+    },
+    {
+     "x": "ана́лизы",
+     "en": "(medical) test results"
+    },
+    {
+     "x": "незаме́тно",
+     "en": "without anyone noticing"
+    },
+    {
+     "x": "при́знак",
+     "en": "sign, symptom"
+    },
+    {
+     "x": "раздраже́ние",
+     "en": "irritation"
+    },
+    {
+     "x": "злить",
+     "en": "to annoy, to make angry"
+    },
+    {
+     "x": "чу́вствовать вину́",
+     "en": "to feel guilty"
+    },
+    {
+     "x": "избавля́ться / изба́виться от + gen",
+     "en": "to get rid of"
+    },
+    {
+     "x": "нау́шники",
+     "en": "headphones"
+    },
+    {
+     "x": "сам по себе́",
+     "en": "on its own"
+    }
+   ],
+   "paras": [
+    [
+     {
+      "x": "Верони́ка Ла́пина рабо́тает психотерапе́втом в Ирку́тске уже́ пятна́дцать лет.",
+      "en": "Veronika Lapina has worked as a psychotherapist in Irkutsk for fifteen years."
+     },
+     {
+      "x": "Снача́ла она́ была́ обы́чным врачо́м в поликли́нике и заме́тила, что мно́гие пацие́нты прихо́дят к ней не с боле́знью, а с уста́лостью.",
+      "en": "At first she was an ordinary doctor in a clinic, and she noticed that many patients came to her not with an illness but with tiredness."
+     },
+     {
+      "x": "Они́ жа́ловались, что пло́хо спят, что у них всё боли́т и что им ничего́ не хо́чется, а ана́лизы у них бы́ли хоро́шие.",
+      "en": "They complained that they slept badly, that everything hurt and that they didn't feel like doing anything, but their test results were good."
+     },
+     {
+      "x": "Ей ста́ло интере́сно, почему́ здоро́вые лю́ди чу́вствуют себя́ больны́ми.",
+      "en": "She wanted to know why healthy people felt ill."
+     },
+     {
+      "x": "Тогда́ она́ пошла́ учи́ться ещё раз, и тепе́рь она́ занима́ется выгора́нием.",
+      "en": "So she went back to study, and now she works on burnout."
+     },
+     {
+      "x": "Пе́ред пра́здниками мы спроси́ли её, как отдыха́ть пра́вильно.",
+      "en": "Before the holidays we asked her how to rest properly."
+     },
+     {
+      "x": "Мы разгова́ривали в её кабине́те, где на столе́ нет ни компью́тера, ни телефо́на.",
+      "en": "We talked in her consulting room, where there is neither a computer nor a phone on the desk."
+     }
+    ],
+    [
+     {
+      "x": "Что тако́е выгора́ние?",
+      "en": "What is burnout?"
+     },
+     {
+      "x": "Э́то не про́сто уста́лость, кото́рая прохо́дит по́сле выходны́х.",
+      "en": "It isn't just tiredness that goes away after the weekend."
+     },
+     {
+      "x": "Э́то когда́ челове́к рабо́тал сли́шком мно́го и сли́шком до́лго, и у него́ ко́нчились си́лы.",
+      "en": "It's when a person has worked too much for too long and has run out of strength."
+     },
+     {
+      "x": "Ча́ще всего́ выгора́ют лу́чшие рабо́тники: те, кто всегда́ говори́т «да», берёт чужи́е зада́чи и отвеча́ет на пи́сьма в оди́ннадцать ве́чера.",
+      "en": "Most often it is the best workers who burn out: those who always say \"yes\", take on other people's tasks and answer emails at eleven at night."
+     },
+     {
+      "x": "Начина́ется всё незаме́тно: снача́ла челове́к про́сто пьёт бо́льше ко́фе и ре́же ви́дит друзе́й.",
+      "en": "It all starts without anyone noticing: at first a person simply drinks more coffee and sees friends less often."
+     },
+     {
+      "x": "Пото́м он перестаёт отдыха́ть да́же в о́тпуске.",
+      "en": "Then they stop resting even on holiday."
+     },
+     {
+      "x": "Он сиди́т на пля́же с телефо́ном и ка́ждый час проверя́ет, не написа́л ли нача́льник.",
+      "en": "They sit on the beach with the phone and check every hour whether the boss has written."
+     },
+     {
+      "x": "А когда́ он замеча́ет, что что-то не так, сил уже́ нет.",
+      "en": "And by the time they notice that something is wrong, there's no strength left."
+     }
+    ],
+    [
+     {
+      "x": "Как поня́ть, что э́то выгора́ние, а не плохо́е настрое́ние?",
+      "en": "How can you tell that it's burnout and not just a bad mood?"
+     },
+     {
+      "x": "Снача́ла страда́ет сон: челове́к ложи́тся по́здно, а встаёт уже́ уста́лым, и́ли спит по де́сять часо́в и всё равно́ не высыпа́ется.",
+      "en": "First, sleep suffers: a person goes to bed late and gets up already tired, or sleeps ten hours and still doesn't get enough sleep."
+     },
+     {
+      "x": "Пото́м прихо́дит раздраже́ние, и всё злит: колле́ги, де́ти, о́чередь в магази́не.",
+      "en": "Then comes irritation, and everything is annoying: colleagues, children, the queue in the shop."
+     },
+     {
+      "x": "И, наконе́ц, са́мое опа́сное: ничего́ не ра́дует.",
+      "en": "And finally, the most dangerous thing: nothing gives any joy."
+     },
+     {
+      "x": "Ра́ньше вы люби́ли рыба́лку и́ли теа́тр, а тепе́рь вам всё равно́.",
+      "en": "You used to love fishing or the theatre, and now you don't care."
+     },
+     {
+      "x": "Е́сли вы узна́ли себя́ хотя́ бы в двух при́знаках, не жди́те о́тпуска, а сходи́те к врачу́.",
+      "en": "If you recognised yourself in even two of these signs, don't wait for your holiday, go and see a doctor."
+     },
+     {
+      "x": "Я зна́ю э́ти при́знаки не по кни́гам.",
+      "en": "I don't know these signs from books."
+     }
+    ],
+    [
+     {
+      "x": "Почему́ нам так тру́дно отдыха́ть?",
+      "en": "Why do we find it so hard to rest?"
+     },
+     {
+      "x": "Мно́гие из нас вы́росли с мы́слью, что рабо́тать хорошо́, а отдыха́ть немно́го сты́дно.",
+      "en": "Many of us grew up with the idea that working is good and resting is a little shameful."
+     },
+     {
+      "x": "Когда́ тако́й челове́к ничего́ не де́лает, он чу́вствует вину́.",
+      "en": "When a person like that does nothing, they feel guilty."
+     },
+     {
+      "x": "Поэ́тому они́ беру́т ноутбу́к на да́чу и проверя́ют рабо́чую по́чту в суббо́ту ве́чером.",
+      "en": "So they take the laptop to the dacha and check their work email on Saturday evening."
+     },
+     {
+      "x": "Э́то привы́чка, и изба́виться от неё нелегко́.",
+      "en": "It's a habit, and it isn't easy to get rid of."
+     },
+     {
+      "x": "К тому́ же у нас лю́бят хвали́ть тех, кто рабо́тает без выходны́х: их ста́вят в приме́р и даю́т им пре́мии.",
+      "en": "Besides, we like to praise people who work without days off: they are held up as examples and given bonuses."
+     },
+     {
+      "x": "А о том, что они́ пото́м боле́ют, никто́ не говори́т.",
+      "en": "And nobody mentions that they fall ill afterwards."
+     }
+    ],
+    [
+     {
+      "x": "А дли́нные пра́здники помога́ют? Ведь в январе́ у нас отдыха́ет вся страна́.",
+      "en": "And do the long holidays help? After all, in January the whole country is off work."
+     },
+     {
+      "x": "Не всегда́.",
+      "en": "Not always."
+     },
+     {
+      "x": "Мно́гие пе́рвые три дня гото́вят, едя́т и хо́дят в го́сти, а пото́м до конца́ пра́здников лежа́т на дива́не пе́ред телеви́зором.",
+      "en": "Many people spend the first three days cooking, eating and visiting, and then lie on the sofa in front of the television until the holidays are over."
+     },
+     {
+      "x": "Тако́й о́тдых не возвраща́ет сил.",
+      "en": "Rest like that doesn't give you your strength back."
+     },
+     {
+      "x": "Пра́здники конча́ются, и челове́к прихо́дит на рабо́ту таки́м же уста́лым, каки́м был.",
+      "en": "The holidays end, and the person comes back to work just as tired as they were."
+     },
+     {
+      "x": "Ещё одна́ оши́бка: весь год терпе́ть и ждать о́тпуска, как пра́здника.",
+      "en": "Another mistake is to put up with everything all year and wait for the holiday as if it were a feast day."
+     },
+     {
+      "x": "За две неде́ли нельзя́ отдохну́ть за це́лый год.",
+      "en": "You can't rest for a whole year in two weeks."
+     },
+     {
+      "x": "Дли́нный о́тпуск хоро́ш, но сам по себе́ он выгора́ние не ле́чит.",
+      "en": "A long holiday is a good thing, but on its own it doesn't cure burnout."
+     }
+    ],
+    [
+     {
+      "x": "Что же де́лать?",
+      "en": "So what should you do?"
+     },
+     {
+      "x": "Отдыха́ть понемно́гу, но ка́ждый день.",
+      "en": "Rest a little at a time, but every day."
+     },
+     {
+      "x": "Для э́того не обяза́тельно уезжа́ть далеко́ и тра́тить мно́го де́нег.",
+      "en": "You don't have to go far or spend a lot of money for that."
+     },
+     {
+      "x": "Полчаса́ пешко́м по́сле рабо́ты, без нау́шников, даю́т бо́льше, чем три дня на дива́не.",
+      "en": "Half an hour on foot after work, without headphones, does more than three days on the sofa."
+     },
+     {
+      "x": "Обе́д без телефо́на, когда́ вы смо́трите в таре́лку и́ли в окно́, а не в экра́н, то́же о́тдых.",
+      "en": "Lunch without your phone, when you look at your plate or out of the window and not at a screen, is rest too."
+     },
+     {
+      "x": "Взро́слому челове́ку ну́жно спать не ме́ньше семи́ часо́в.",
+      "en": "An adult needs to sleep at least seven hours."
+     },
+     {
+      "x": "И не обеща́йте себе́ отдохну́ть пото́м, когда́ всё сде́лаете: всё вы не сде́лаете никогда́.",
+      "en": "And don't promise yourself a rest later, when you've done everything: you will never do everything."
+     },
+     {
+      "x": "Лу́чше отдыха́ть немно́го сего́дня, чем мно́го когда́-нибу́дь.",
+      "en": "Better to rest a little today than a lot some day."
+     }
+    ],
+    [
+     {
+      "x": "А как отдыха́ете вы са́ми?",
+      "en": "And how do you rest yourself?"
+     },
+     {
+      "x": "У меня́ одно́ пра́вило: по́сле восьми́ ве́чера я не рабо́таю.",
+      "en": "I have one rule: after eight in the evening I don't work."
+     },
+     {
+      "x": "Не отвеча́ю на пи́сьма, не чита́ю рабо́чие сообще́ния, не ду́маю о пацие́нтах.",
+      "en": "I don't answer emails, I don't read work messages, I don't think about patients."
+     },
+     {
+      "x": "В во́семь я кладу́ телефо́н в я́щик стола́ и до утра́ его́ не достаю́.",
+      "en": "At eight I put my phone in the desk drawer and don't take it out till morning."
+     },
+     {
+      "x": "Снача́ла бы́ло тру́дно: мне каза́лось, что без меня́ всё слома́ется.",
+      "en": "At first it was hard: it seemed to me that everything would fall apart without me."
+     },
+     {
+      "x": "Но ничего́ не слома́лось.",
+      "en": "But nothing fell apart."
+     },
+     {
+      "x": "Колле́ги снача́ла обижа́лись, а тепе́рь са́ми де́лают так же.",
+      "en": "My colleagues were hurt at first, and now they do the same."
+     },
+     {
+      "x": "Тепе́рь по вечера́м я гуля́ю с соба́кой, гото́влю и чита́ю рома́ны, а на рабо́ту прихожу́ с удово́льствием.",
+      "en": "Now in the evenings I walk the dog, cook and read novels, and I come to work gladly."
+     },
+     {
+      "x": "Попро́буйте и вы, хотя́ бы в пра́здники.",
+      "en": "You try it too, at least over the holidays."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "В како́м абза́це перечисля́ются при́знаки выгора́ния?",
+     "en": "In which paragraph are the signs of burnout listed?",
+     "options": [
+      "Абза́ц 2",
+      "Абза́ц 6",
+      "Абза́ц 3",
+      "Абза́ц 5"
+     ],
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 6",
+      "Paragraph 3",
+      "Paragraph 5"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "В како́м абза́це говори́тся о том, помога́ют ли дли́нные пра́здники?",
+     "en": "In which paragraph does she discuss whether the long holidays help?",
+     "options": [
+      "Абза́ц 5",
+      "Абза́ц 1",
+      "Абза́ц 7",
+      "Абза́ц 4"
+     ],
+     "optionsEn": [
+      "Paragraph 5",
+      "Paragraph 1",
+      "Paragraph 7",
+      "Paragraph 4"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Како́й абза́ц мо́жно назва́ть «По́сле восьми́ не рабо́таю»?",
+     "en": "Which paragraph could be called \"I don't work after eight\"?",
+     "options": [
+      "Абза́ц 6",
+      "Абза́ц 4",
+      "Абза́ц 2",
+      "Абза́ц 7"
+     ],
+     "optionsEn": [
+      "Paragraph 6",
+      "Paragraph 4",
+      "Paragraph 2",
+      "Paragraph 7"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Како́е предложе́ние стои́т на ме́сте про́пуска A?",
+     "en": "Which sentence goes in gap A?",
+     "options": [
+      "И, коне́чно, сон: без него́ не помо́жет ничего́.",
+      "Те, кто ничего́ не де́лает, не выгора́ют.",
+      "Ле́том мно́гие уезжа́ют на мо́ре, и биле́ты на самолёт лу́чше покупа́ть зара́нее.",
+      "Мно́гим ка́жется, что, е́сли они́ отдыха́ют, кто-то друго́й рабо́тает за них."
+     ],
+     "optionsEn": [
+      "And of course sleep: without it nothing will help.",
+      "Those who do nothing don't burn out.",
+      "In summer many people go to the seaside, and it's best to buy plane tickets in advance.",
+      "Many people feel that if they rest, someone else is working for them."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Како́е предложе́ние стои́т на ме́сте про́пуска B?",
+     "en": "Which sentence goes in gap B?",
+     "options": [
+      "Ле́том мно́гие уезжа́ют на мо́ре, и биле́ты на самолёт лу́чше покупа́ть зара́нее.",
+      "Те, кто ничего́ не де́лает, не выгора́ют.",
+      "Мно́гим ка́жется, что, е́сли они́ отдыха́ют, кто-то друго́й рабо́тает за них.",
+      "И, коне́чно, сон: без него́ не помо́жет ничего́."
+     ],
+     "optionsEn": [
+      "In summer many people go to the seaside, and it's best to buy plane tickets in advance.",
+      "Those who do nothing don't burn out.",
+      "Many people feel that if they rest, someone else is working for them.",
+      "And of course sleep: without it nothing will help."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Како́е предложе́ние стои́т на ме́сте про́пуска C?",
+     "en": "Which sentence goes in gap C?",
+     "options": [
+      "Мно́гим ка́жется, что, е́сли они́ отдыха́ют, кто-то друго́й рабо́тает за них.",
+      "И, коне́чно, сон: без него́ не помо́жет ничего́.",
+      "Те, кто ничего́ не де́лает, не выгора́ют.",
+      "Ле́том мно́гие уезжа́ют на мо́ре, и биле́ты на самолёт лу́чше покупа́ть зара́нее."
+     ],
+     "optionsEn": [
+      "Many people feel that if they rest, someone else is working for them.",
+      "And of course sleep: without it nothing will help.",
+      "Those who do nothing don't burn out.",
+      "In summer many people go to the seaside, and it's best to buy plane tickets in advance."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Како́е пра́вило у Верони́ки Ла́пиной?",
+     "en": "What rule does Veronika Lapina have?",
+     "options": [
+      "ка́ждый год брать о́тпуск в январе́",
+      "не рабо́тать по́сле восьми́ ве́чера",
+      "не пить ко́фе по́сле трёх часо́в дня",
+      "ложи́ться спать не по́зже десяти́"
+     ],
+     "optionsEn": [
+      "to take a holiday in January every year",
+      "not to work after eight in the evening",
+      "not to drink coffee after three in the afternoon",
+      "to go to bed no later than ten"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что ду́мает Верони́ка Ла́пина о дли́нных пра́здниках?",
+     "en": "What does Veronika Lapina think about the long holidays?",
+     "options": [
+      "Они́ лу́чше всего́ помога́ют от выгора́ния.",
+      "Без них нельзя́ отдохну́ть по-настоя́щему.",
+      "Они́ нужны́ то́лько тем, у кого́ есть де́ти.",
+      "Са́ми по себе́ они́ не помога́ют."
+     ],
+     "optionsEn": [
+      "They are the best help against burnout.",
+      "Without them you can't really rest.",
+      "Only people with children need them.",
+      "On their own they don't help."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Что мо́жно поня́ть о Верони́ке Ла́пиной, хотя́ об э́том пря́мо не говори́тся?",
+     "en": "What can we tell about Veronika Lapina, although it isn't said directly?",
+     "options": [
+      "Она́ ра́ньше рабо́тала в Москве́.",
+      "Она́ не лю́бит свою́ рабо́ту.",
+      "Она́ сама́ когда́-то вы́горела.",
+      "Она́ живёт одна́."
+     ],
+     "optionsEn": [
+      "She used to work in Moscow.",
+      "She doesn't like her work.",
+      "She once burned out herself.",
+      "She lives alone."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Како́е сло́во в те́ксте зна́чит «по́лная уста́лость от рабо́ты, когда́ ничего́ не хо́чется»?",
+     "en": "Which word in the text means \"complete exhaustion from work, when you don't feel like doing anything\"?",
+     "options": [
+      "раздраже́ние",
+      "выгора́ние",
+      "привы́чка",
+      "при́знак"
+     ],
+     "optionsEn": [
+      "раздраже́ние",
+      "выгора́ние",
+      "привы́чка",
+      "при́знак"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-07-h1",
+   "title": "Holiday announcements on the radio",
+   "band": "B2",
+   "kind": "messages",
+   "once": true,
+   "speakersNote": "A presenter and a newsreader on an Irkutsk radio station read announcements and adverts before the New Year holidays.",
+   "gloss": [
+    {
+     "x": "пригоди́ться",
+     "en": "to come in useful"
+    },
+    {
+     "x": "вы́йти на ли́нию",
+     "en": "to start running (of a bus)"
+    },
+    {
+     "x": "напрока́т",
+     "en": "for hire"
+    },
+    {
+     "x": "ледо́вая перепра́ва",
+     "en": "ice crossing (a road over the ice, opened officially)"
+    },
+    {
+     "x": "кру́глые су́тки",
+     "en": "round the clock"
+    },
+    {
+     "x": "МЧС",
+     "en": "the Ministry of Emergency Situations"
+    }
+   ],
+   "paras": [
+    [
+     {
+      "x": "Ирку́тское ра́дио. Друзья́, с наступа́ющим вас!",
+      "en": "Irkutsk Radio. Friends, a happy New Year to you all!",
+      "s": "Веду́щий"
+     },
+     {
+      "x": "Сего́дня три́дцать пе́рвое декабря́, и до Но́вого го́да оста́лось совсе́м немно́го.",
+      "en": "Today is the thirty-first of December, and there's very little time left until the New Year.",
+      "s": "Веду́щий"
+     },
+     {
+      "x": "Пе́ред новостя́ми не́сколько объявле́ний, кото́рые пригодя́тся вам в пра́здники.",
+      "en": "Before the news, a few announcements that will come in useful over the holidays.",
+      "s": "Веду́щий"
+     }
+    ],
+    [
+     {
+      "x": "Внима́ние пассажи́рам! С 1 по 8 января́ городски́е авто́бусы и трамва́и бу́дут ходи́ть по расписа́нию воскресе́нья.",
+      "en": "Attention, passengers! From 1 to 8 January the city's buses and trams will run on the Sunday timetable.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "1 января́ пе́рвые авто́бусы вы́йдут на ли́нию в 9:00, а не в 6:00, как обы́чно.",
+      "en": "On 1 January the first buses will start running at 9:00, not at 6:00 as usual.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "В нового́днюю ночь ночны́е авто́бусы бу́дут ходи́ть до 3:00.",
+      "en": "On New Year's night the night buses will run until 3:00.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Расписа́ние мо́жно посмотре́ть на са́йте городско́й администра́ции.",
+      "en": "The timetable can be found on the city administration's website.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Электри́чки в при́город бу́дут ходи́ть по обы́чному расписа́нию.",
+      "en": "Suburban trains will run on the normal timetable.",
+      "s": "Ди́ктор"
+     }
+    ],
+    [
+     {
+      "x": "А тепе́рь для тех, кто не лю́бит сиде́ть до́ма.",
+      "en": "And now for those who don't like sitting at home.",
+      "s": "Веду́щий"
+     },
+     {
+      "x": "Городско́й като́к на на́бережной 1 января́ рабо́тает с 12:00 до 22:00, и вход в э́тот день беспла́тный.",
+      "en": "On 1 January the city skating rink on the embankment is open from 12:00 to 22:00, and admission that day is free.",
+      "s": "Веду́щий"
+     },
+     {
+      "x": "Со 2 января́ вход бу́дет сто́ить 150 рубле́й, де́тям до семи́ лет беспла́тно.",
+      "en": "From 2 January admission will cost 150 roubles, free for children under seven.",
+      "s": "Веду́щий"
+     },
+     {
+      "x": "Коньки́ мо́жно взять напрока́т за 200 рубле́й в час.",
+      "en": "Skates can be hired for 200 roubles an hour.",
+      "s": "Веду́щий"
+     },
+     {
+      "x": "Ве́чером на катке́ игра́ет му́зыка, а в 19:00 начнётся нового́дняя дискоте́ка на льду.",
+      "en": "In the evening there's music at the rink, and at 19:00 a New Year disco on the ice will begin.",
+      "s": "Веду́щий"
+     }
+    ],
+    [
+     {
+      "x": "Нового́дняя пое́здка на лёд Байка́ла! Вы́езд 3 января́ в 8:00 от автовокза́ла.",
+      "en": "A New Year trip onto the ice of Baikal! Departure on 3 January at 8:00 from the bus station.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Вас ждут прогу́лка по прозра́чному льду, у́жин в буря́тской ю́рте и фотогра́фии, кото́рым не пове́рят ва́ши друзья́.",
+      "en": "A walk on clear ice, supper in a Buryat yurt and photographs your friends won't believe are waiting for you.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Обрати́те внима́ние: пое́здка состои́тся, то́лько е́сли к э́тому дню откро́ют официа́льную ледо́вую перепра́ву.",
+      "en": "Please note: the trip will go ahead only if the official ice crossing has been opened by that day.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Е́сли перепра́ву не откро́ют, вам верну́т всю сто́имость биле́та.",
+      "en": "If the crossing is not opened, you will get the full price of the ticket back.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Сто́имость пое́здки 3500 рубле́й, де́тям ски́дка. Запи́сывайтесь на на́шем са́йте до 2 января́.",
+      "en": "The trip costs 3,500 roubles, with a discount for children. Book on our website by 2 January.",
+      "s": "Ди́ктор"
+     }
+    ],
+    [
+     {
+      "x": "Забы́ли купи́ть мандари́ны? Ко́нчилось шампа́нское?",
+      "en": "Forgot to buy tangerines? Run out of champagne?",
+      "s": "Веду́щий"
+     },
+     {
+      "x": "Продукто́вый магази́н «Ёлочка» у Центра́льного ры́нка рабо́тает в пра́здники кру́глые су́тки, без выходны́х.",
+      "en": "The Yolochka food shop by the Central Market is open round the clock over the holidays, with no days off.",
+      "s": "Веду́щий"
+     },
+     {
+      "x": "Не успе́ли в магази́н? Позвони́те, и мы привезём зака́з домо́й.",
+      "en": "Didn't make it to the shop? Ring, and we'll bring your order to your home.",
+      "s": "Веду́щий"
+     },
+     {
+      "x": "А для пенсионе́ров с 8:00 до 12:00 ски́дка де́сять проце́нтов.",
+      "en": "And for pensioners there's a ten per cent discount from 8:00 to 12:00.",
+      "s": "Веду́щий"
+     }
+    ],
+    [
+     {
+      "x": "И ва́жное объявле́ние. МЧС напомина́ет: выходи́ть на лёд Байка́ла до откры́тия официа́льных перепра́в запрещено́.",
+      "en": "And an important announcement. The Ministry of Emergency Situations reminds you that going out on the ice of Baikal before the official crossings open is forbidden.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Лёд сейча́с то́нкий и неро́вный, под сне́гом его́ не ви́дно.",
+      "en": "The ice is thin and uneven at the moment, and under the snow you can't see it.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Е́сли вы ви́дите на льду люде́й и́ли маши́ну, звони́те 112.",
+      "en": "If you see people or a car on the ice, ring 112.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Ка́ждую зи́му на Байка́ле под лёд прова́ливаются маши́ны, и ча́ще всего́ там, где е́здить ещё нельзя́.",
+      "en": "Every winter cars fall through the ice on Baikal, and most often where driving is not yet allowed.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Пусть пра́здники бу́дут без ри́ска. Береги́те себя́!",
+      "en": "Let the holidays be free of risk. Take care of yourselves!",
+      "s": "Ди́ктор"
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Как бу́дут ходи́ть авто́бусы с 1 по 8 января́?",
+     "en": "How will the buses run from 1 to 8 January?",
+     "options": [
+      "как в обы́чные рабо́чие дни",
+      "по расписа́нию воскресе́нья",
+      "то́лько но́чью"
+     ],
+     "optionsEn": [
+      "as on ordinary working days",
+      "on the Sunday timetable",
+      "only at night"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Во ско́лько 1 января́ вы́йдут на ли́нию пе́рвые авто́бусы?",
+     "en": "At what time will the first buses start running on 1 January? Answer in Russian.",
+     "accept": [
+      "в 9:00",
+      "9:00",
+      "в 9",
+      "9",
+      "в де́вять",
+      "де́вять",
+      "в де́вять утра́",
+      "в де́вять часо́в",
+      "в де́вять часо́в утра́",
+      "в 9 утра́"
+     ]
+    },
+    {
+     "q": "Ско́лько сто́ит вход на като́к 1 января́?",
+     "en": "How much is admission to the rink on 1 January?",
+     "options": [
+      "две́сти рубле́й за час ката́ния",
+      "сто пятьдеся́т рубле́й",
+      "ничего́, вход беспла́тный"
+     ],
+     "optionsEn": [
+      "two hundred roubles an hour",
+      "a hundred and fifty roubles",
+      "nothing, admission is free"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Отку́да отправля́ется пое́здка на лёд Байка́ла?",
+     "en": "Where does the trip onto the Baikal ice leave from?",
+     "options": [
+      "от Центра́льного ры́нка",
+      "от автовокза́ла",
+      "от катка́ на на́бережной"
+     ],
+     "optionsEn": [
+      "from the Central Market",
+      "from the bus station",
+      "from the rink on the embankment"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что бу́дет с биле́том на пое́здку, е́сли перепра́ву не откро́ют?",
+     "en": "What happens to the ticket for the trip if the crossing is not opened?",
+     "options": [
+      "Пое́здка всё равно́ состои́тся.",
+      "Де́ньги верну́т.",
+      "Пое́здку перенесу́т на весну́."
+     ],
+     "optionsEn": [
+      "The trip will go ahead anyway.",
+      "The money will be returned.",
+      "The trip will be moved to the spring."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что мо́жно поня́ть из объявле́ния о пое́здке?",
+     "en": "What can be understood from the advert for the trip?",
+     "options": [
+      "Лёд на Байка́ле уже́ давно́ кре́пкий и безопа́сный.",
+      "Биле́тов на пое́здку уже́ не оста́лось.",
+      "Ещё не изве́стно, бу́дет ли пое́здка."
+     ],
+     "optionsEn": [
+      "The ice on Baikal has long been strong and safe.",
+      "There are no tickets left for the trip.",
+      "It isn't known yet whether the trip will happen."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Когда́ рабо́тает магази́н «Ёлочка»?",
+     "en": "When is the Yolochka shop open?",
+     "options": [
+      "кру́глые су́тки",
+      "до десяти́ ве́чера",
+      "то́лько в рабо́чие дни"
+     ],
+     "optionsEn": [
+      "round the clock",
+      "until ten in the evening",
+      "only on working days"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Куда́ звони́ть, е́сли вы ви́дите люде́й на льду?",
+     "en": "What number should you ring if you see people on the ice?",
+     "options": [
+      "103",
+      "112",
+      "01"
+     ],
+     "optionsEn": [
+      "103",
+      "112",
+      "01"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-07-h2",
+   "title": "The midday news",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "A newsreader on an Irkutsk radio station, on the last day of December.",
+   "gloss": [
+    {
+     "x": "толщина́",
+     "en": "thickness"
+    },
+    {
+     "x": "ледо́вая перепра́ва",
+     "en": "ice crossing (a road over the ice, opened officially)"
+    },
+    {
+     "x": "прове́рка",
+     "en": "check, inspection"
+    },
+    {
+     "x": "в одни́ ру́ки",
+     "en": "per person (when buying)"
+    },
+    {
+     "x": "разобра́ть биле́ты",
+     "en": "to snap up the tickets"
+    },
+    {
+     "x": "обмороже́ние",
+     "en": "frostbite"
+    },
+    {
+     "x": "перело́м",
+     "en": "fracture"
+    },
+    {
+     "x": "подо́шва",
+     "en": "sole (of a shoe)"
+    },
+    {
+     "x": "спиртно́е",
+     "en": "alcohol"
+    },
+    {
+     "x": "растира́ть",
+     "en": "to rub"
+    },
+    {
+     "x": "оса́дки",
+     "en": "rain or snow (in forecasts)"
+    }
+   ],
+   "paras": [
+    [
+     {
+      "x": "Ирку́тское ра́дио. До́брый день! В эфи́ре но́вости. Сейча́с 13:00.",
+      "en": "Irkutsk Radio. Good afternoon! Here is the news. It's one o'clock.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Сего́дня в вы́пуске: лёд на Байка́ле, рожде́ственский спекта́кль для дете́й и сове́ты враче́й.",
+      "en": "In this bulletin: the ice on Baikal, a Christmas play for children and doctors' advice.",
+      "s": "Ди́ктор"
+     }
+    ],
+    [
+     {
+      "x": "По да́нным сино́птиков, в э́том году́ Байка́л у посёлка Сосно́вый Мыс замёрз на две неде́ли ра́ньше, чем в про́шлом.",
+      "en": "According to the weather forecasters, this year Baikal froze by the village of Sosnovy Mys two weeks earlier than last year.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Толщина́ льда у бе́рега уже́ два́дцать сантиме́тров, но да́льше от бе́рега лёд ещё то́нкий.",
+      "en": "The ice by the shore is already twenty centimetres thick, but further from the shore it is still thin.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Как сообща́ет МЧС, официа́льная ледо́вая перепра́ва откро́ется то́лько по́сле прове́рки льда.",
+      "en": "As the Ministry of Emergency Situations reports, the official ice crossing will open only after the ice has been checked.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "По предвари́тельной информа́ции, прове́рки начну́тся в середи́не января́, но да́ту откры́тия перепра́вы пока́ не называ́ют.",
+      "en": "According to preliminary information, the checks will begin in mid-January, but no date has yet been given for the opening of the crossing.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "На да́нный моме́нт выходи́ть и выезжа́ть на лёд запрещено́.",
+      "en": "At the moment it is forbidden to go or drive out onto the ice.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Обы́чно Байка́л замерза́ет в январе́, а в бу́хтах и у берего́в ра́ньше.",
+      "en": "Baikal usually freezes in January, and earlier in the bays and along the shores.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Но на льду у Сосно́вого Мы́са уже́ ви́дели пе́рвых рыбако́в, и МЧС ещё раз напомина́ет, что э́то опа́сно.",
+      "en": "But the first fishermen have already been seen on the ice by Sosnovy Mys, and the Ministry of Emergency Situations reminds people once again that this is dangerous.",
+      "s": "Ди́ктор"
+     }
+    ],
+    [
+     {
+      "x": "Культу́ра. 7 января́ в 12:00 оди́н из теа́тров Ирку́тска пока́жет де́тям беспла́тный рожде́ственский спекта́кль «Снегу́рочка».",
+      "en": "Culture. On 7 January at 12:00 one of Irkutsk's theatres will put on a free Christmas performance of \"The Snow Maiden\" for children.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Биле́ты мо́жно бу́дет получи́ть в ка́ссе теа́тра с 3 января́, не бо́лее четырёх в одни́ ру́ки.",
+      "en": "Tickets can be collected from the theatre box office from 3 January, no more than four per person.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "По слова́м дире́ктора теа́тра, в про́шлом году́ все биле́ты разобра́ли за оди́н день, поэ́тому лу́чше не опа́здывать.",
+      "en": "According to the theatre's director, last year all the tickets were snapped up in one day, so it's best not to be late.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "По́сле спекта́кля Дед Моро́з и Снегу́рочка подаря́т ка́ждому ребёнку пода́рок.",
+      "en": "After the performance Grandfather Frost and the Snow Maiden will give every child a present.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Спекта́кль идёт час, без антра́кта, для дете́й от пяти́ лет.",
+      "en": "The play lasts an hour, with no interval, and is for children aged five and over.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Взро́слым биле́т не ну́жен, е́сли они́ прихо́дят с ребёнком.",
+      "en": "Adults don't need a ticket if they come with a child.",
+      "s": "Ди́ктор"
+     }
+    ],
+    [
+     {
+      "x": "Здоро́вье. Как сообща́ют врачи́ городски́х больни́ц, в пра́здники к ним ча́ще прихо́дят с обмороже́ниями и перело́мами рук.",
+      "en": "Health. As doctors at the city hospitals report, over the holidays more people come to them with frostbite and broken arms.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Ча́ще всего́ лю́ди па́дают ве́чером и но́чью, когда́ под сне́гом не ви́дно льда.",
+      "en": "Most often people fall in the evening and at night, when the ice can't be seen under the snow.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Врачи́ сове́туют не ходи́ть по льду в темноте́, носи́ть о́бувь с толсто́й подо́швой и не выходи́ть на моро́з по́сле спиртно́го.",
+      "en": "Doctors advise not walking on ice in the dark, wearing shoes with thick soles and not going out into the frost after drinking.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Пе́рвый при́знак обмороже́ния: ко́жа стано́вится бе́лой, и вы её почти́ не чу́вствуете.",
+      "en": "The first sign of frostbite is that the skin turns white and you can hardly feel it.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "В тако́м слу́чае на́до сра́зу идти́ в тепло́ и ни в ко́ем слу́чае не растира́ть ко́жу сне́гом.",
+      "en": "In that case you must go somewhere warm at once and on no account rub the skin with snow.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Е́сли вы всё-та́ки упа́ли и рука́ боли́т, не жди́те конца́ пра́здников: травмпу́нкты рабо́тают без выходны́х.",
+      "en": "If you have fallen after all and your arm hurts, don't wait for the end of the holidays: the casualty clinics are open every day.",
+      "s": "Ди́ктор"
+     }
+    ],
+    [
+     {
+      "x": "И пого́да. В нового́днюю ночь в Ирку́тске ми́нус два́дцать пять, без оса́дков, ве́тер сла́бый.",
+      "en": "And the weather. On New Year's night it will be minus twenty-five in Irkutsk, with no snow and a light wind.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "На э́том всё. Сле́дующий вы́пуск новосте́й в 14:00. Хоро́ших вам пра́здников!",
+      "en": "That's all. The next news bulletin is at two o'clock. Have a good holiday!",
+      "s": "Ди́ктор"
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "На ско́лько ра́ньше, чем в про́шлом году́, замёрз Байка́л у Сосно́вого Мы́са?",
+     "en": "How much earlier than last year did Baikal freeze by Sosnovy Mys?",
+     "options": [
+      "на неде́лю",
+      "на три неде́ли",
+      "на две неде́ли"
+     ],
+     "optionsEn": [
+      "by a week",
+      "by three weeks",
+      "by two weeks"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Мо́жно ли сейча́с выходи́ть на лёд?",
+     "en": "May people go out on the ice now?",
+     "options": [
+      "Да, у бе́рега мо́жно.",
+      "Нет, пока́ нельзя́.",
+      "То́лько днём и с МЧС."
+     ],
+     "optionsEn": [
+      "Yes, by the shore you may.",
+      "No, not yet.",
+      "Only by day and with the emergency service."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Когда́ откро́ют перепра́ву?",
+     "en": "When will the crossing be opened?",
+     "options": [
+      "в середи́не января́",
+      "по́сле прове́рки льда",
+      "сра́зу по́сле пра́здников"
+     ],
+     "optionsEn": [
+      "in mid-January",
+      "after the ice has been checked",
+      "straight after the holidays"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Изве́стно ли, когда́ и́менно откро́ется перепра́ва?",
+     "en": "Is it known exactly when the crossing will open?",
+     "options": [
+      "Да, в середи́не января́.",
+      "Нет, снача́ла лёд прове́рят.",
+      "Да, сра́зу по́сле Рождества́."
+     ],
+     "optionsEn": [
+      "Yes, in mid-January.",
+      "No, the ice will be checked first.",
+      "Yes, straight after Christmas."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что пока́жет теа́тр 7 января́?",
+     "en": "What will the theatre put on on 7 January?",
+     "options": [
+      "спекта́кль для дете́й",
+      "конце́рт рожде́ственских пе́сен для всей семьи́",
+      "фильм о зи́мнем Байка́ле"
+     ],
+     "optionsEn": [
+      "a play for children",
+      "a concert of Christmas songs for the whole family",
+      "a film about Baikal in winter"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Почему́ дире́ктор теа́тра сове́тует не опа́здывать?",
+     "en": "Why does the theatre's director advise not being late?",
+     "options": [
+      "Спекта́кль начнётся то́чно в 12:00.",
+      "Биле́ты бы́стро разбира́ют.",
+      "По́сле спекта́кля бу́дут пода́рки."
+     ],
+     "optionsEn": [
+      "The play will start at 12:00 sharp.",
+      "The tickets go quickly.",
+      "There will be presents after the play."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "С чем в пра́здники ча́ще прихо́дят в больни́цы?",
+     "en": "What do people come to hospital with more often over the holidays?",
+     "options": [
+      "с обмороже́ниями и перело́мами",
+      "с просту́дой и высо́кой температу́рой",
+      "с о́строй бо́лью в желу́дке по́сле пра́здничного стола́"
+     ],
+     "optionsEn": [
+      "with frostbite and fractures",
+      "with colds and a high temperature",
+      "with acute stomach pain after the festive meal"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Почему́ врачи́ говоря́т о темноте́?",
+     "en": "Why do the doctors mention the dark?",
+     "options": [
+      "Но́чью моро́з сильне́е, чем днём.",
+      "В темноте́ лёд не ви́ден.",
+      "Но́чью тру́дно вы́звать врача́."
+     ],
+     "optionsEn": [
+      "The frost is harder at night than by day.",
+      "In the dark you can't see the ice.",
+      "At night it's hard to call a doctor out."
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-07-d1",
+   "title": "Holidays and plans",
+   "lines": [
+    {
+     "x": "Проходи́те, раздева́йтесь, сади́тесь за стол.",
+     "en": "Come in, take your coats off, sit down at the table."
+    },
+    {
+     "x": "Вчера́ ко мне приходи́л Ива́н Серге́евич.",
+     "en": "Ivan Sergeyevich came to see me yesterday."
+    },
+    {
+     "x": "Не забу́дь загада́ть жела́ние под кура́нты.",
+     "en": "Don't forget to make a wish as the clock strikes."
+    },
+    {
+     "x": "В э́том году́ я бу́ду бо́льше гуля́ть.",
+     "en": "This year I'm going to walk more."
+    },
+    {
+     "x": "Я не успе́ла позвони́ть ма́ме до Но́вого го́да.",
+     "en": "I didn't manage to ring Mum before New Year."
+    },
+    {
+     "x": "Хва́тит спо́рить, сади́тесь есть.",
+     "en": "Stop arguing, sit down and eat."
+    },
+    {
+     "x": "Осторо́жно, на крыльце́ ско́льзко, не упади́те.",
+     "en": "Careful, the porch is slippery, don't fall."
+    },
+    {
+     "x": "Ты когда́-нибу́дь встреча́л Но́вый год на Байка́ле?",
+     "en": "Have you ever seen the New Year in on Baikal?"
+    },
+    {
+     "x": "Кто открыва́л окно́? В ко́мнате хо́лодно.",
+     "en": "Who's had the window open? It's cold in the room."
+    },
+    {
+     "x": "Пра́здники ко́нчились, пора́ на рабо́ту.",
+     "en": "The holidays are over, it's time to go back to work."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-07-tr1",
+   "title": "Lida's letter from Tomsk",
+   "intro": "After the holidays Lida writes to Emma from Tomsk. They say ты. Choose the aspect with care: a fact or a result, a habit or one time. Stove: печь; to smoke (of a stove): дыми́ть; the bay: бу́хта.",
+   "lines": [
+    {
+     "en": "Emma, my dear, we got home on the fifth, and the train was on time.",
+     "x": "Э́мма, дорога́я, мы верну́лись домо́й пя́того, и по́езд пришёл во́время.",
+     "alts": [
+      "Дорога́я Э́мма, мы верну́лись домо́й пя́того, и по́езд пришёл во́время.",
+      "Э́мма, дорога́я, мы прие́хали домо́й пя́того, по́езд пришёл во́время.",
+      "Дорога́я Э́мма, мы прие́хали домо́й пя́того, и по́езд пришёл во́время."
+     ]
+    },
+    {
+     "en": "Vanya tells everyone how he mended Tamara Ilyinichna's stove.",
+     "x": "Ва́ня всем расска́зывает, как он чини́л печь у Тама́ры Ильи́ничны.",
+     "alts": [
+      "Ва́ня всем расска́зывает, как он почини́л печь у Тама́ры Ильи́ничны.",
+      "Ва́ня всем расска́зывает, как чини́л печь Тама́ры Ильи́ничны.",
+      "Ва́ня всем расска́зывает, как он почини́л печь Тама́ры Ильи́ничны."
+     ]
+    },
+    {
+     "en": "Has the stove smoked even once since we left?",
+     "x": "Печь хоть раз дыми́ла по́сле на́шего отъе́зда?",
+     "alts": [
+      "С тех пор как мы уе́хали, печь хоть раз дыми́ла?",
+      "Печь хоть раз дыми́ла с тех пор, как мы уе́хали?",
+      "По́сле на́шего отъе́зда печь хоть раз дыми́ла?"
+     ]
+    },
+    {
+     "en": "I still can't believe that I said yes. At my age!",
+     "x": "Я до сих пор не ве́рю, что сказа́ла «да». В мои́ го́ды!",
+     "alts": [
+      "Я до сих пор не могу́ пове́рить, что сказа́ла «да». В мои́ го́ды!",
+      "Я всё ещё не ве́рю, что сказа́ла «да». В мои́ го́ды!",
+      "До сих пор не ве́рю, что я сказа́ла «да». В мои́ го́ды!"
+     ]
+    },
+    {
+     "en": "We haven't planned the wedding yet: Vanya wants it in the summer, in the garden.",
+     "x": "Сва́дьбу мы ещё не плани́ровали: Ва́ня хо́чет ле́том, в саду́.",
+     "alts": [
+      "Мы ещё не плани́ровали сва́дьбу: Ва́ня хо́чет ле́том, в саду́.",
+      "Сва́дьбу мы ещё не заплани́ровали: Ва́ня хо́чет ле́том, в саду́.",
+      "Мы ещё не плани́ровали сва́дьбу: Ва́ня хо́чет её ле́том, в саду́."
+     ]
+    },
+    {
+     "en": "Remember what I told you on the bay. Don't wait forty years.",
+     "x": "По́мни, что я тебе́ сказа́ла на бу́хте. Не жди со́рок лет.",
+     "alts": [
+      "По́мни, что я сказа́ла тебе́ на бу́хте. Не жди со́рок лет.",
+      "По́мни, о чём я тебе́ говори́ла на бу́хте. Не жди со́рок лет.",
+      "По́мни, что я тебе́ говори́ла на бу́хте. Не жди со́рок лет."
+     ]
+    },
+    {
+     "en": "Write to me when you've talked to people in the village. Hugs, Lida.",
+     "x": "Напиши́ мне, когда́ поговори́шь с людьми́ в посёлке. Обнима́ю, Ли́да.",
+     "alts": [
+      "Напиши́ мне, когда́ поговори́шь с людьми́ в посёлке. Обнима́ю тебя́, Ли́да.",
+      "Напиши́, когда́ поговори́шь с людьми́ в посёлке. Обнима́ю, Ли́да.",
+      "Напиши́ мне, когда́ ты поговори́шь с людьми́ в посёлке. Обнима́ю, Ли́да."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-07-b1",
+   "title": "Tamara's toast to the old year",
+   "sents": [
+    {
+     "x": "Дава́йте проводи́м ста́рый год.",
+     "en": "Let's see the old year out."
+    },
+    {
+     "x": "Он был нелёгкий, но мы его́ про́жили вме́сте.",
+     "en": "It wasn't an easy one, but we lived through it together."
+    },
+    {
+     "x": "Ле́том мы рабо́тали без выходны́х, а о́сенью мно́го спо́рили.",
+     "en": "In summer we worked without days off, and in autumn we argued a lot."
+    },
+    {
+     "x": "Не всё, что мы плани́ровали, получи́лось, но мно́гое мы успе́ли.",
+     "en": "Not everything we planned worked out, but we managed a lot."
+    },
+    {
+     "x": "В на́шем до́ме в э́том году́ бы́ло мно́го госте́й.",
+     "en": "There were a lot of guests in our house this year."
+    },
+    {
+     "x": "Одни́ приезжа́ли на неде́лю, а одна́ оста́лась у нас на це́лый год.",
+     "en": "Some came for a week, and one has stayed with us for a whole year."
+    },
+    {
+     "x": "Спаси́бо всем, кто помога́л, и всем, кто был ря́дом.",
+     "en": "Thank you to everyone who helped, and to everyone who was there."
+    },
+    {
+     "x": "Пусть всё плохо́е оста́нется в ста́ром году́.",
+     "en": "Let everything bad stay in the old year."
+    },
+    {
+     "x": "А всё хоро́шее пусть пойдёт с на́ми да́льше.",
+     "en": "And let everything good come on with us."
+    },
+    {
+     "x": "За ста́рый год!",
+     "en": "To the old year!"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-07-sc1",
+   "title": "A guest on New Year's Eve",
+   "brief": "On New Year's Eve you come to Tamara Ilyinichna's as a guest. She is older than you, so you say вы. Wish her a happy New Year and give her your present, ask where to sit, praise her cooking, say how long you are staying, and thank her when you leave.",
+   "turns": [
+    {
+     "npc": "Ой, проходи́те, проходи́те! Раздева́йтесь, ве́шалка вот здесь.",
+     "npcEn": "Oh, come in, come in! Take your coat off, the coat rack is just here.",
+     "intent": "Wish her a happy New Year and give her the honey you have brought.",
+     "accept": [
+      "С наступа́ющим! Э́то вам, мёд из То́мска.",
+      "С наступа́ющим Но́вым го́дом! Вот, э́то вам мёд.",
+      "Здра́вствуйте, с наступа́ющим! Возьми́те, пожа́луйста, э́то мёд, вам в пода́рок."
+     ],
+     "require": [
+      {
+       "label": "happy New Year (с наступа́ющим, с Но́вым го́дом)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:с[^\\p{L}\\p{M}\\d]+на́?сту́?па́?ю́?щи́?м|с[^\\p{L}\\p{M}\\d]+но́?вы́?м[^\\p{L}\\p{M}\\d]+го́?до́?м|с[^\\p{L}\\p{M}\\d]+пра́?здни́?ко́?м)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "the present (мёд, пода́рок, э́то вам)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:м[её]́?д|м[её]́?да́?|по́?да́?ро́?к|[эе]́?то́?[^\\p{L}\\p{M}\\d]+ва́?м|ва́?м)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "use вы",
+       "type": "none",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:при́?в[её]́?т|ты́?|т[её]́?бя́?|т[её]́?б[её]́?|во́?зьми́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Ну заче́м вы! Спаси́бо большо́е. Сапоги́ не снима́йте, у нас пол холо́дный.",
+     "npcEn": "Oh, you shouldn't have! Thank you very much. Don't bother taking your boots off, our floor is cold.",
+     "intent": "Say thank you, and ask where you should sit.",
+     "accept": [
+      "Спаси́бо. А куда́ мне сесть?",
+      "Спаси́бо! Куда́ мо́жно сесть?",
+      "Хорошо́, спаси́бо. Скажи́те, куда́ мне сади́ться?"
+     ],
+     "require": [
+      {
+       "label": "thank her",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:спа́?си́?бо́?|бла́?го́?да́?рю́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "where to sit (куда́ сесть, куда́ сади́ться)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ку́?да́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "a verb of sitting (сесть, сади́ться)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:с[её]́?сть|са́?ди́?ться́?|ся́?ду́?|са́?жу́?сь)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Сади́тесь вот сюда́, ря́дом с Григо́рием Степа́новичем. Угоща́йтесь! Вот оливье́, вот холоде́ц, а пироги́ сейча́с принесу́.",
+     "npcEn": "Sit here, next to Grigory Stepanovich. Help yourself! Here's the Olivier salad, here's the holodets, and I'll bring the pies in a moment.",
+     "intent": "Say everything looks delicious and ask whether she made the holodets herself.",
+     "accept": [
+      "Всё так вку́сно вы́глядит! А холоде́ц вы са́ми де́лали?",
+      "Как всё аппети́тно! Холоде́ц вы са́ми сде́лали?",
+      "Всё вы́глядит о́чень вку́сно. Вы са́ми гото́вили холоде́ц?"
+     ],
+     "require": [
+      {
+       "label": "praise (вку́сно, аппети́тно, краси́во)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:вку́?сно́?|вку́?сны́?й|а́?пп[её]́?ти́?тно́?|кра́?си́?во́?|за́?м[её]́?ча́?т[её]́?льно́?|чу́?д[её]́?сно́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "the holodets",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:хо́?ло́?д[её]́?ц|хо́?ло́?дца́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "yourself (са́ми)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:са́?ми́?|са́?ма́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Сама́, коне́чно, как же ина́че. Е́шьте, е́шьте, не стесня́йтесь. А вы к нам надо́лго?",
+     "npcEn": "Myself, of course, how else? Eat up, eat up, don't be shy. And are you staying with us long?",
+     "intent": "Say you are staying until the third, then going back to Irkutsk because you have to work.",
+     "accept": [
+      "До тре́тьего января́, а пото́м в Ирку́тск, на рабо́ту.",
+      "Я пробу́ду до тре́тьего, пото́м на́до возвраща́ться в Ирку́тск: рабо́та.",
+      "До тре́тьего. Пото́м верну́сь в Ирку́тск, мне на́до рабо́тать."
+     ],
+     "require": [
+      {
+       "label": "until the third (до тре́тьего)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:до́?[^\\p{L}\\p{M}\\d]+тр[её]́?ть[её]́?го́?|до́?[^\\p{L}\\p{M}\\d]+3)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "Irkutsk",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:и́?рку́?тск|и́?рку́?тск[её]́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "work (рабо́та, рабо́тать)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ра́?бо́?та́?|ра́?бо́?ту́?|ра́?бо́?та́?ть|ра́?бо́?ты́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Жаль, у нас тут так хорошо́ зимо́й. Ну ничего́, приезжа́йте ле́том, когда́ бу́хта откро́ется.",
+     "npcEn": "A pity, it's so lovely here in winter. Never mind, come in the summer, when the bay is open.",
+     "intent": "Say you will certainly come, and say you have never seen Baikal in summer.",
+     "accept": [
+      "Обяза́тельно прие́ду! Я никогда́ не ви́дел Байка́л ле́том.",
+      "Обяза́тельно. Я ещё ни ра́зу не была́ на Байка́ле ле́том.",
+      "Коне́чно, прие́ду. Я никогда́ не была́ здесь ле́том."
+     ],
+     "require": [
+      {
+       "label": "you'll come (прие́ду, обяза́тельно)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:при́?[её]́?ду́?|о́?бя́?за́?т[её]́?льно́?|ко́?н[её]́?чно́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "never (никогда́, ни ра́зу)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ни́?ко́?гда́?|ни́?[^\\p{L}\\p{M}\\d]+ра́?зу́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "summer (ле́том)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:л[её]́?то́?м|л[её]́?то́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Уже́ уходи́те? Осторо́жно, на крыльце́ ско́льзко. Не упади́те!",
+     "npcEn": "Leaving already? Careful, the porch is slippery. Don't fall!",
+     "intent": "Say you'll be careful, and thank her for the lovely evening.",
+     "accept": [
+      "Не упаду́, не волну́йтесь. Спаси́бо за чуде́сный ве́чер!",
+      "Бу́ду осторо́жен. Спаси́бо вам за прекра́сный ве́чер!",
+      "Хорошо́, я бу́ду осторо́жна. Большо́е спаси́бо за ве́чер!"
+     ],
+     "require": [
+      {
+       "label": "you'll be careful (осторо́жно, не упаду́)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:о́?сто́?ро́?ж[её]́?н|о́?сто́?ро́?жна́?|о́?сто́?ро́?жно́?|н[её]́?[^\\p{L}\\p{M}\\d]+у́?па́?ду́?|н[её]́?[^\\p{L}\\p{M}\\d]+во́?лну́?йт[её]́?сь)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "thanks for the evening",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:спа́?си́?бо́?|бла́?го́?да́?рю́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "the evening (ве́чер)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:в[её]́?ч[её]́?р|пра́?здни́?к|го́?ст[её]́?при́?и́?мство́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Вам спаси́бо, что пришли́. С Но́вым го́дом! Приходи́те ещё, мы вам всегда́ ра́ды.",
+     "npcEn": "Thank you for coming. Happy New Year! Come again, you're always welcome.",
+     "intent": "Wish her a happy New Year, wish her health, and say goodbye.",
+     "accept": [
+      "С Но́вым го́дом! Здоро́вья вам! До свида́ния!",
+      "И вас с Но́вым го́дом! Жела́ю вам здоро́вья. Всего́ до́брого!",
+      "С Но́вым го́дом, Тама́ра Ильи́нична! Здоро́вья и сча́стья! До свида́ния!"
+     ],
+     "require": [
+      {
+       "label": "happy New Year",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:с[^\\p{L}\\p{M}\\d]+но́?вы́?м[^\\p{L}\\p{M}\\d]+го́?до́?м|с[^\\p{L}\\p{M}\\d]+пра́?здни́?ко́?м|с[^\\p{L}\\p{M}\\d]+на́?сту́?пи́?вши́?м)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "health (здоро́вья)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:здо́?ро́?вья́?|здо́?ро́?вь[её]́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say goodbye",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:до́?[^\\p{L}\\p{M}\\d]+сви́?да́?ни́?я́?|вс[её]́?го́?[^\\p{L}\\p{M}\\d]+до́?бро́?го́?|до́?[^\\p{L}\\p{M}\\d]+встр[её]́?чи́?|вс[её]́?го́?[^\\p{L}\\p{M}\\d]+хо́?ро́?ш[её]́?го́?|спо́?ко́?йно́?й[^\\p{L}\\p{M}\\d]+но́?чи́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-07-k1",
+   "title": "Work, plans and rest",
+   "brief": "As in part 1 and part 3 of the ТРКИ-2 speaking paper: read a paragraph of the story aloud, answer two people, say four lines with feeling, discuss three questions, and compare two pictures.",
+   "prompts": [
+    {
+     "x": "Когда́ по телеви́зору ста́ли бить кура́нты, Ива́н Серге́евич вдруг встал. Он был кра́сный, как помидо́р, и держа́л рю́мку так, как бу́дто боя́лся её урони́ть. Он сказа́л на всю ко́мнату: «Ли́да! Выходи́ за меня́ за́муж!» Все замолча́ли, то́лько кура́нты продолжа́ли бить. Ли́да сняла́ очки́, пото́м сно́ва наде́ла их, как бу́дто хоте́ла лу́чше его́ уви́деть, и на восьмо́м уда́ре сказа́ла: «Да». Тама́ра Ильи́нична запла́кала в фа́ртук, а Григо́рий Степа́нович закрича́л: «Го́рько!», и все подхвати́ли.",
+     "en": "Read this paragraph of the story aloud, then play it and compare. (Ivan Sergeyevich speaks up under the chimes.)",
+     "model": [
+      {
+       "x": "Когда́ по телеви́зору ста́ли бить кура́нты, Ива́н Серге́евич вдруг встал.",
+       "en": "When the Kremlin chimes began to strike on the television, Ivan Sergeyevich suddenly stood up."
+      },
+      {
+       "x": "Он был кра́сный, как помидо́р, и держа́л рю́мку так, как бу́дто боя́лся её урони́ть.",
+       "en": "He was as red as a tomato and held his glass as if he were afraid of dropping it."
+      },
+      {
+       "x": "Он сказа́л на всю ко́мнату: «Ли́да! Выходи́ за меня́ за́муж!»",
+       "en": "He said, for the whole room to hear: \"Lida! Marry me!\""
+      },
+      {
+       "x": "Все замолча́ли, то́лько кура́нты продолжа́ли бить.",
+       "en": "Everyone fell silent; only the chimes went on striking."
+      },
+      {
+       "x": "Ли́да сняла́ очки́, пото́м сно́ва наде́ла их, как бу́дто хоте́ла лу́чше его́ уви́деть, и на восьмо́м уда́ре сказа́ла: «Да».",
+       "en": "Lida took off her glasses, then put them on again, as if she wanted a better look at him, and on the eighth stroke she said: \"Yes.\""
+      },
+      {
+       "x": "Тама́ра Ильи́нична запла́кала в фа́ртук, а Григо́рий Степа́нович закрича́л: «Го́рько!», и все подхвати́ли.",
+       "en": "Tamara Ilyinichna cried into her apron, and Grigory Stepanovich shouted \"Gorko!\", and everyone joined in."
+      }
+     ]
+    },
+    {
+     "x": "Пойду́ сего́дня на лёд, там уже́ ры́бу ло́вят.",
+     "en": "Warn Misha: \"I'm going out on the ice today, they're already fishing there.\"",
+     "s": "Ми́ша",
+     "hints": [
+      "Не ходи́! ...",
+      "Ты же по́мнишь, ...",
+      "Те рыбаки́ ...",
+      "Подожди́, пока́ ..."
+     ],
+     "model": [
+      {
+       "x": "Не ходи́! Лёд ещё то́нкий, его́ никто́ не проверя́л.",
+       "en": "Don't go! The ice is still thin, nobody has checked it."
+      },
+      {
+       "x": "Ты же по́мнишь, что говори́ла ба́бушка: прова́лишься, и никто́ не вы́тащит.",
+       "en": "You remember what Grandma said: you'll fall through and nobody will pull you out."
+      },
+      {
+       "x": "Те рыбаки́ то́же риску́ют, про́сто им пока́ везёт.",
+       "en": "Those fishermen are taking a risk too, they've just been lucky so far."
+      },
+      {
+       "x": "Подожди́, пока́ откро́ют перепра́ву, и пойдём вме́сте. И ба́бушку не пуга́й!",
+       "en": "Wait until they open the crossing, and we'll go together. And don't frighten your grandmother!"
+      }
+     ]
+    },
+    {
+     "x": "Вы то́чно сдади́те отчёт к пя́тнице?",
+     "en": "Give Bair Dorzhievich a guarantee: \"Will you definitely hand in the report by Friday?\"",
+     "s": "Баи́р Доржи́евич",
+     "hints": [
+      "Да, обяза́тельно ...",
+      "Я уже́ ...",
+      "За́втра я ...",
+      "Обеща́ю: ..."
+     ],
+     "model": [
+      {
+       "x": "Да, обяза́тельно сдам, не волну́йтесь.",
+       "en": "Yes, I'll definitely hand it in, don't worry."
+      },
+      {
+       "x": "Я уже́ написа́ла бо́льшую часть, оста́лись то́лько табли́цы.",
+       "en": "I've already written most of it, only the tables are left."
+      },
+      {
+       "x": "За́втра я сде́лаю табли́цы, а в четве́рг ещё раз всё прове́рю.",
+       "en": "Tomorrow I'll do the tables, and on Thursday I'll check everything once more."
+      },
+      {
+       "x": "Обеща́ю: в пя́тницу у́тром отчёт бу́дет у вас на столе́.",
+       "en": "I promise: on Friday morning the report will be on your desk."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say these four lines aloud: the first with displeasure, the second with joy, the third with surprise, the fourth with sadness. Then play them and compare.",
+     "hints": [
+      "Опя́ть рабо́тать в пра́здники!",
+      "Мы е́дем на Байка́л!",
+      "Ты уже́ всё сде́лал?",
+      "Пра́здники ко́нчились..."
+     ],
+     "model": [
+      {
+       "x": "Опя́ть рабо́тать в пра́здники!",
+       "en": "Working over the holidays again! (displeasure)"
+      },
+      {
+       "x": "Мы е́дем на Байка́л!",
+       "en": "We're going to Baikal! (joy)"
+      },
+      {
+       "x": "Ты уже́ всё сде́лал?",
+       "en": "You've done it all already? (surprise)"
+      },
+      {
+       "x": "Пра́здники ко́нчились...",
+       "en": "The holidays are over... (sadness)"
+      }
+     ]
+    },
+    {
+     "x": "Почему́ лю́ди так мно́го рабо́тают? И кто в э́том винова́т?",
+     "en": "Why do people work so much? And whose fault is it?",
+     "s": "Веду́щий",
+     "hints": [
+      "Во-пе́рвых, ...",
+      "Во-вторы́х, ...",
+      "Наприме́р, ...",
+      "Так что, по-мо́ему, ..."
+     ],
+     "model": [
+      {
+       "x": "Во-пе́рвых, винова́ты са́ми лю́ди: мно́гие не уме́ют говори́ть «нет».",
+       "en": "Firstly, people themselves are to blame: many can't say \"no\"."
+      },
+      {
+       "x": "Во-вторы́х, винова́ты работода́тели: они́ даю́т одному́ челове́ку рабо́ту, кото́рую должны́ де́лать два.",
+       "en": "Secondly, employers are to blame: they give one person work that two should be doing."
+      },
+      {
+       "x": "А ещё есть культу́ра: у нас до сих пор хва́лят тех, кто рабо́тает без выходны́х.",
+       "en": "And then there's the culture: we still praise people who work without days off."
+      },
+      {
+       "x": "Наприме́р, моя́ подру́га три го́да не была́ в о́тпуске, и все ду́мали, что э́то хорошо́.",
+       "en": "For example, a friend of mine didn't take a holiday for three years, and everyone thought that was good."
+      },
+      {
+       "x": "А пото́м она́ вы́горела и полго́да не могла́ рабо́тать.",
+       "en": "And then she burned out and couldn't work for six months."
+      },
+      {
+       "x": "Так что, по-мо́ему, винова́ты все, но реша́ть ка́ждый до́лжен сам.",
+       "en": "So in my view everyone is to blame, but each person has to decide for themselves."
+      },
+      {
+       "x": "Никто́ не ска́жет тебе́: «Хва́тит рабо́тать, иди́ домо́й», е́сли ты не ска́жешь э́то себе́ сам.",
+       "en": "Nobody will tell you \"That's enough work, go home\" if you don't tell yourself."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Потому́ что им на́до.",
+       "en": "Because they have to."
+      },
+      {
+       "x": "Де́ньги нужны́ всем.",
+       "en": "Everyone needs money."
+      }
+     ]
+    },
+    {
+     "x": "Что тако́е настоя́щий о́тдых: ничего́ не де́лать и́ли де́лать что-то друго́е?",
+     "en": "What is real rest: doing nothing, or doing something different?",
+     "s": "Веду́щий",
+     "hints": [
+      "С одно́й стороны́, ...",
+      "С друго́й стороны́, ...",
+      "Я, наприме́р, ...",
+      "В ито́ге ..."
+     ],
+     "model": [
+      {
+       "x": "С одно́й стороны́, иногда́ ну́жно про́сто ничего́ не де́лать: вы́спаться и поваля́ться на дива́не.",
+       "en": "On the one hand, sometimes you simply need to do nothing: catch up on sleep and lie about on the sofa."
+      },
+      {
+       "x": "Осо́бенно е́сли ты о́чень уста́л и у тебя́ совсе́м нет сил.",
+       "en": "Especially if you're very tired and have no strength at all."
+      },
+      {
+       "x": "С друго́й стороны́, по́сле двух дней на дива́не я обы́чно чу́вствую себя́ ещё ху́же.",
+       "en": "On the other hand, after two days on the sofa I usually feel even worse."
+      },
+      {
+       "x": "Мне гора́здо бо́льше помога́ет, когда́ я де́лаю что-то совсе́м друго́е.",
+       "en": "What helps me much more is doing something completely different."
+      },
+      {
+       "x": "Я, наприме́р, всю неде́лю рабо́таю за компью́тером, а в выходны́е хожу́ на лы́жах и́ли пеку́ хлеб.",
+       "en": "I, for example, work at a computer all week, and at the weekend I go skiing or bake bread."
+      },
+      {
+       "x": "Голова́ отдыха́ет, а ру́ки и но́ги рабо́тают.",
+       "en": "My head rests, and my arms and legs work."
+      },
+      {
+       "x": "В ито́ге, по-мо́ему, настоя́щий о́тдых не безде́лье, а переме́на.",
+       "en": "In the end, in my view, real rest isn't idleness but a change."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Лу́чше всего́ про́сто поспа́ть.",
+       "en": "The best thing is just to sleep."
+      }
+     ]
+    },
+    {
+     "x": "Сто́ит ли дава́ть себе́ нового́дние обеща́ния?",
+     "en": "Are New Year promises worth making?",
+     "s": "Веду́щий",
+     "hints": [
+      "Обы́чно ...",
+      "Почему́? Потому́ что ...",
+      "Е́сли уж обеща́ть, то ...",
+      "Я в э́том году́ ..."
+     ],
+     "model": [
+      {
+       "x": "Обы́чно нового́дние обеща́ния не выполня́ют: уже́ в феврале́ о них никто́ не по́мнит.",
+       "en": "New Year promises usually aren't kept: by February nobody remembers them."
+      },
+      {
+       "x": "Почему́? Потому́ что они́ сли́шком больши́е: «бу́ду бе́гать ка́ждый день», «вы́учу кита́йский».",
+       "en": "Why? Because they're too big: \"I'll run every day\", \"I'll learn Chinese\"."
+      },
+      {
+       "x": "Челове́к не мо́жет сра́зу измени́ть всю свою́ жизнь.",
+       "en": "A person can't change their whole life at once."
+      },
+      {
+       "x": "Е́сли уж обеща́ть, то что-нибу́дь ма́ленькое и конкре́тное.",
+       "en": "If you're going to make a promise, make it something small and concrete."
+      },
+      {
+       "x": "Наприме́р, не «бу́ду бо́льше гуля́ть», а «бу́ду гуля́ть полчаса́ по́сле рабо́ты».",
+       "en": "For example, not \"I'll walk more\" but \"I'll walk for half an hour after work\"."
+      },
+      {
+       "x": "Я в э́том году́ пообеща́ла себе́ звони́ть ба́бушке ка́ждое воскресе́нье, и пока́ получа́ется.",
+       "en": "This year I promised myself I'd ring my grandmother every Sunday, and so far it's working."
+      },
+      {
+       "x": "Так что сто́ит, но то́лько е́сли обеща́ние просто́е.",
+       "en": "So they're worth it, but only if the promise is a simple one."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Нет, их никто́ не выполня́ет.",
+       "en": "No, nobody keeps them."
+      }
+     ]
+    },
+    {
+     "x": "Сравни́те две карти́нки. Что, по-ва́шему, важне́е и почему́?",
+     "en": "Picture 1: a man at a laptop in an office at night, empty coffee cups, a calendar showing 31 December. Picture 2: a family skating on a frozen lake in the sun. Compare them: which matters more, in your view, and why?",
+     "s": "Веду́щий",
+     "hints": [
+      "на пе́рвой карти́нке",
+      "в отли́чие от",
+      "преиму́щество ... в том, что"
+     ],
+     "model": [
+      {
+       "x": "На пе́рвой карти́нке мужчи́на сиди́т но́чью в о́фисе за ноутбу́ком, а на календаре́ три́дцать пе́рвое декабря́.",
+       "en": "In the first picture a man is sitting at a laptop in an office at night, and the calendar says the thirty-first of December."
+      },
+      {
+       "x": "На столе́ пусты́е ча́шки: он, наве́рное, не успе́л сдать отчёт и тепе́рь рабо́тает в пра́здник.",
+       "en": "There are empty cups on the desk: he probably didn't manage to hand in a report and is now working on the holiday."
+      },
+      {
+       "x": "В отли́чие от него́, семья́ на второ́й карти́нке ката́ется на конька́х по льду о́зера, и све́тит со́лнце.",
+       "en": "Unlike him, the family in the second picture are skating on the ice of a lake, and the sun is shining."
+      },
+      {
+       "x": "Преиму́щество тако́го дня в том, что его́ до́лго бу́дут по́мнить и де́ти, и роди́тели.",
+       "en": "The advantage of a day like that is that both the children and the parents will remember it for a long time."
+      },
+      {
+       "x": "Рабо́ту мо́жно сде́лать и пото́м, а Но́вый год с семьёй уже́ не повтори́шь.",
+       "en": "The work can be done later, but you can't have New Year with your family again."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-07-w1",
+   "title": "A letter about the holidays",
+   "prompt": "Write to a friend (ты) about your New Year holidays, 150 to 200 words: what you planned, what you did and did not manage to do, who came and went (приезжа́л, приходи́л), and one plan for the new year. Choose each aspect with care.",
+   "minWords": 150,
+   "maxWords": 200,
+   "plan": [
+    "A greeting and a wish: Приве́т! С Но́вым го́дом!",
+    "What you planned: Я плани́ровала (плани́ровал) ...",
+    "Who came and went: Ко мне приезжа́ли ..., приходи́ли ...",
+    "How you saw the New Year in: под кура́нты, загада́ла жела́ние.",
+    "What you didn't manage: Я так и не успе́ла (успе́л) ...",
+    "A plan with бу́ду + imperfective, and an ending: Пиши́! Обнима́ю."
+   ],
+   "checks": [
+    {
+     "label": "a greeting (Приве́т, Дорого́й, Дорога́я)",
+     "type": "contains",
+     "any": [
+      "приве́т",
+      "дорого́й",
+      "дорога́я",
+      "здра́вствуй"
+     ]
+    },
+    {
+     "label": "a visit that is over (приезжа́л, приходи́л)",
+     "type": "regex",
+     "pattern": "приезжа́?л|приходи́?л|заходи́?л|заезжа́?л",
+     "flags": "iu"
+    },
+    {
+     "label": "what you managed or didn't (успе́ла, успе́л)",
+     "type": "regex",
+     "pattern": "успе́?л",
+     "flags": "iu"
+    },
+    {
+     "label": "a plan with бу́ду + imperfective",
+     "type": "regex",
+     "pattern": "бу́?ду(?:\\s+[а-яё́]+){0,2}?\\s+[а-яё́]+(?:ть|ться|ти)(?![а-яё́])",
+     "flags": "iu"
+    },
+    {
+     "label": "an ending (обнима́ю, пиши́, целу́ю)",
+     "type": "contains",
+     "any": [
+      "обнима́ю",
+      "пиши́",
+      "целу́ю",
+      "до встре́чи"
+     ]
+    }
+   ],
+   "model": "Приве́т, Ли́за! С Но́вым го́дом! Извини́, что так до́лго не писа́ла: пра́здники пролете́ли, как оди́н день. Я плани́ровала ничего́ не де́лать, вы́спаться и прочита́ть три рома́на. Прочита́ла полтора́. Остально́е вре́мя гото́вила, ходи́ла в го́сти и смотре́ла ста́рые фи́льмы. Зато́ у меня́ бы́ло мно́го госте́й. Тридца́того ко мне приезжа́ли роди́тели: они́ пожи́ли у меня́ три дня и уе́хали домо́й. Пото́м приходи́ли сосе́ди, и мы вме́сте наряжа́ли ёлку во дворе́. Но́вый год встреча́ли у дру́га на да́че: снег, костёр, шампа́нское под кура́нты. Я загада́ла жела́ние, но тебе́ не скажу́, а то не сбу́дется. Второ́го января́ мы ката́лись на конька́х, и я ни ра́зу не упа́ла! Тре́тьего ко мне заходи́л брат, и мы до но́чи игра́ли в ша́хматы. А вот позвони́ть тебе́ я так и не успе́ла, прости́. В но́вом году́ я бу́ду бо́льше гуля́ть и ме́ньше рабо́тать по вечера́м. Уже́ ви́дно, как э́то тру́дно: сего́дня пе́рвый рабо́чий день, а я уже́ уста́ла. Как прошли́ твои́ пра́здники? Ты е́здила к сестре́, как хоте́ла? Пиши́ всё подро́бно! Обнима́ю."
+  },
+  {
+   "id": "b2-07-w2",
+   "title": "Rules for guests",
+   "prompt": "You keep a small guesthouse. Write the rules that hang in the hall for your guests, 120 to 150 words, in a polite written style: invite with the imperfective, ban with не + imperfective, and warn with не + perfective.",
+   "minWords": 120,
+   "maxWords": 150,
+   "plan": [
+    "An address: Дороги́е го́сти!",
+    "An invitation: Чу́вствуйте себя́ как до́ма.",
+    "Times: breakfast, the banya, quiet hours.",
+    "Bans with не + imperfective: Не открыва́йте ..., не шуми́те ...",
+    "Warnings with не + perfective: Не забу́дьте ..., не опозда́йте ...",
+    "A good wish and your name."
+   ],
+   "checks": [
+    {
+     "label": "an address (Дороги́е го́сти, Уважа́емые го́сти)",
+     "type": "contains",
+     "any": [
+      "дороги́е го́сти",
+      "уважа́емые го́сти"
+     ]
+    },
+    {
+     "label": "an invitation (чу́вствуйте себя́, проходи́те, угоща́йтесь, заходи́те)",
+     "type": "contains",
+     "any": [
+      "чу́вствуйте",
+      "проходи́те",
+      "угоща́йтесь",
+      "заходи́те",
+      "приходи́те",
+      "располага́йтесь"
+     ]
+    },
+    {
+     "label": "a ban with не + imperfective (не открыва́йте, не шуми́те)",
+     "type": "contains",
+     "any": [
+      "не открыва́йте",
+      "не шуми́те",
+      "не кури́те",
+      "не тро́гайте",
+      "не выходи́те",
+      "не оставля́йте",
+      "не бери́те",
+      "не забыва́йте"
+     ]
+    },
+    {
+     "label": "a warning with не + perfective (не забу́дьте, не опозда́йте)",
+     "type": "contains",
+     "any": [
+      "не забу́дьте",
+      "не опозда́йте",
+      "не упади́те",
+      "не потеря́йте",
+      "не простуди́тесь",
+      "не замёрзните"
+     ]
+    },
+    {
+     "label": "пожа́луйста",
+     "type": "contains",
+     "any": [
+      "пожа́луйста"
+     ]
+    }
+   ],
+   "model": "Дороги́е го́сти! Мы ра́ды вас ви́деть. Чу́вствуйте себя́ как до́ма, но, пожа́луйста, по́мните на́ши пра́вила. За́втрак с восьми́ до десяти́. Е́сли вы уезжа́ете ра́но, скажи́те нам накану́не, и мы оста́вим вам бутербро́ды. Не тро́гайте, пожа́луйста, печь: её то́пит хозя́йка. Ба́ня рабо́тает по суббо́там, запи́сывайтесь у хозя́йки. Полоте́нца для ба́ни беспла́тные, но, пожа́луйста, не уноси́те их в ко́мнаты. Не забыва́йте выключа́ть свет и закрыва́ть дверь, когда́ ухо́дите: зимо́й дом бы́стро остыва́ет. По́сле десяти́ ве́чера не шуми́те: в до́ме де́ти и пожилы́е лю́ди. Не выходи́те на лёд бу́хты, пока́ администра́ция не разреши́т. Е́сли захоти́те на рыба́лку, сосе́д с удово́льствием возьмёт вас с собо́й. И, пожа́луйста, не опозда́йте на после́дний авто́бус: он ухо́дит в 18:40, а сле́дующий то́лько у́тром. Е́сли вам что-нибу́дь ну́жно, звони́те хозя́йке в любо́е вре́мя. Хоро́шего вам о́тдыха! Тама́ра Ильи́нична"
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "lesson": "b2-07-l1",
+   "q": "Ко мне ___ Глеб, но уже́ ушёл.",
+   "en": "Gleb came to see me, but he's already gone.",
+   "options": [
+    "пришёл",
+    "приходи́л",
+    "придёт"
+   ],
+   "answer": 1,
+   "why": "He came and left, so the result is undone: imperfective приходи́л."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-07-l1",
+   "q": "Вот твой отчёт: я его́ ___ и всё испра́вила.",
+   "en": "Here's your report: I've read it and corrected everything.",
+   "options": [
+    "бу́ду чита́ть",
+    "чита́ла",
+    "прочита́ла"
+   ],
+   "answer": 2,
+   "why": "One finished action followed by another, with a result: perfective прочита́ла."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-07-l1",
+   "x": "Кто-то брал мою́ ру́чку: она́ лежи́т не там.",
+   "q": "Что случи́лось с ру́чкой?",
+   "en": "What happened to the pen?",
+   "options": [
+    "Её взя́ли и пото́м положи́ли обра́тно.",
+    "Её нет на столе́.",
+    "Её никто́ не тро́гал."
+   ],
+   "optionsEn": [
+    "Someone took it and then put it back.",
+    "It isn't on the desk.",
+    "Nobody touched it."
+   ],
+   "answer": 0,
+   "why": "брал: taken and put back, the result is undone. The pen is there, just in the wrong place."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-07-l1",
+   "q": "Тепе́рь я ___ тебе́ ка́ждый ве́чер. (звони́ть)",
+   "x": "бу́ду звони́ть",
+   "en": "From now on I'll ring you every evening.",
+   "why": "A habit in the future: бу́ду + imperfective."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-07-l1",
+   "q": "Ми́ша два ра́за ___ к Баи́ру, но его́ не́ было до́ма. (заходи́ть)",
+   "x": "заходи́л",
+   "en": "Misha called in on Bair twice, but he wasn't at home.",
+   "why": "Repeated visits, there and back: imperfective заходи́л."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-07-l1",
+   "en": "Have you read my report yet? (to a friend, a man)",
+   "x": "Ты уже́ прочита́л мой отчёт?",
+   "alts": [
+    "Ты прочита́л мой отчёт?",
+    "Ты уже́ прочита́л мой докла́д?"
+   ],
+   "why": "The result matters now: perfective прочита́л."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-07-l1",
+   "bad": "Я бу́ду отве́тить на письмо́ ве́чером.",
+   "x": "Я отве́чу на письмо́ ве́чером.",
+   "en": "I'll answer the letter this evening.",
+   "why": "Never бу́ду with a perfective: one reply, so отве́чу."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-07-l2",
+   "q": "Проходи́те, ___! Чай уже́ на столе́.",
+   "en": "Come in, sit down! The tea's on the table.",
+   "options": [
+    "сади́тесь",
+    "ся́дьте",
+    "сади́ться"
+   ],
+   "answer": 0,
+   "why": "An invitation, what the guest is expected to do: imperfective сади́тесь."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-07-l2",
+   "q": "Осторо́жно, там ступе́нька, не ___!",
+   "en": "Careful, there's a step there, don't fall!",
+   "options": [
+    "па́дайте",
+    "упади́те",
+    "упа́сть"
+   ],
+   "answer": 1,
+   "why": "A warning: не + perfective, не упади́те."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-07-l2",
+   "q": "Я уста́ла ___ ка́ждый день в шесть.",
+   "en": "I'm tired of getting up at six every day.",
+   "options": [
+    "встать",
+    "встава́ть",
+    "вста́ну"
+   ],
+   "answer": 1,
+   "why": "After уста́ть only the imperfective infinitive: встава́ть."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-07-l2",
+   "q": "Мне так и не удало́сь ___ его́. (убежда́ть / убеди́ть)",
+   "x": "убеди́ть",
+   "en": "I never did manage to persuade him.",
+   "why": "After удало́сь only the perfective: убеди́ть."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-07-l2",
+   "q": "Хва́тит ___ телеви́зор, иди́ гуля́ть! (смотре́ть / посмотре́ть)",
+   "x": "смотре́ть",
+   "en": "That's enough television, go out for a walk!",
+   "why": "After хва́тит only the imperfective: смотре́ть."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-07-l2",
+   "en": "Careful, don't catch a cold! (to a friend)",
+   "x": "Осторо́жно, не простуди́сь!",
+   "alts": [
+    "Смотри́, не простуди́сь!",
+    "Смотри́ не простуди́сь!",
+    "Осторо́жно, смотри́ не простуди́сь!"
+   ],
+   "why": "A warning: не + perfective, не простуди́сь."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-07-l2",
+   "bad": "Мы не успе́ли покупа́ть биле́ты.",
+   "x": "Мы не успе́ли купи́ть биле́ты.",
+   "en": "We didn't manage to buy the tickets.",
+   "why": "After успе́ть only the perfective: купи́ть."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-07-l3",
+   "q": "Ёлку обы́чно ___ за не́сколько дней до Но́вого го́да.",
+   "en": "People usually decorate the tree a few days before New Year.",
+   "options": [
+    "провожа́ют",
+    "распако́вывают",
+    "наряжа́ют"
+   ],
+   "answer": 2,
+   "why": "наряжа́ть ёлку: to decorate the tree."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-07-l3",
+   "q": "Что говоря́т седьмо́го января́?",
+   "en": "What do people say on the seventh of January?",
+   "options": [
+    "С наступа́ющим!",
+    "С Рождество́м!",
+    "С днём рожде́ния!"
+   ],
+   "optionsEn": [
+    "Happy New Year! (before it)",
+    "Happy Christmas!",
+    "Happy birthday!"
+   ],
+   "answer": 1,
+   "why": "7 January is Christmas in the Russian Orthodox Church: С Рождество́м!"
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-07-l3",
+   "x": "Мы ве́рим, что на́ше жела́ние сбу́дется.",
+   "q": "Что зна́чит «сбу́дется»?",
+   "en": "What does «сбу́дется» mean?",
+   "options": [
+    "забу́дется до утра́",
+    "ста́нет пра́вдой",
+    "повтори́тся че́рез год"
+   ],
+   "optionsEn": [
+    "will be forgotten by morning",
+    "will come true",
+    "will happen again in a year"
+   ],
+   "answer": 1,
+   "why": "сбы́ться: to come true."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-07-l3",
+   "q": "Ста́рый год мы ___ ве́село, с пе́снями. (провожа́ть)",
+   "x": "провожа́ли",
+   "en": "We saw the old year out merrily, with songs.",
+   "why": "Past, мы: провожа́ли."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-07-l3",
+   "q": "За́втра я ___ все пода́рки, кото́рые нам присла́ли. (распакова́ть)",
+   "x": "распаку́ю",
+   "en": "Tomorrow I'll unpack all the presents people have sent us.",
+   "why": "One finished job in the future: perfective распаку́ю."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-07-l3",
+   "en": "Happy New Year! I wish you health and happiness. (to an older neighbour)",
+   "x": "С Но́вым го́дом! Жела́ю вам здоро́вья и сча́стья.",
+   "alts": [
+    "С Но́вым го́дом! Жела́ю здоро́вья и сча́стья.",
+    "С Но́вым го́дом! Жела́ю вам сча́стья и здоро́вья.",
+    "С Но́вым го́дом! Жела́ю вам здоро́вья и сча́стья!"
+   ],
+   "why": "жела́ть + dat of the person + gen of the wish: вам здоро́вья."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-07-l3",
+   "bad": "В но́вом году́ я бу́ду зако́нчить ремо́нт.",
+   "x": "В но́вом году́ я зако́нчу ремо́нт.",
+   "en": "In the new year I'll finish the repairs.",
+   "why": "One result in the future: the perfective future зако́нчу, never бу́ду + perfective."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-07-l3",
+   "bad": "До Но́вого го́да ещё два дня. С Но́вым го́дом!",
+   "x": "До Но́вого го́да ещё два дня. С наступа́ющим!",
+   "en": "Two more days till New Year. Happy New Year!",
+   "why": "Before the day: С наступа́ющим! С Но́вым го́дом! is said on the day and after."
+  }
+ ]
+}

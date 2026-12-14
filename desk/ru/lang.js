@@ -1,20 +1,56 @@
 /* DESK Russian adapter */
+/* verbs by bare infinitive, and the families of verbs of motion (stem идти, prefix при, ...), built from RU_VERBS the first time a table is asked for */
+var RU_IDX = null;
+function ruIdx() {
+  if (RU_IDX) return RU_IDX;
+  var by = {}, fam = {}, V = window.RU_VERBS || [];
+  V.forEach(function (x) { by[window.RU ? window.RU.strip(x.inf) : x.inf.replace(/́/g, '')] = x; if (x.stem && x.pre) (fam[x.stem] = fam[x.stem] || {})[x.pre] = (fam[x.stem][x.pre] || []).concat(x); });
+  return (RU_IDX = { by: by, fam: fam });
+}
 Desk.lang = Desk.lite({ conj: { tenses: function (v) {
-    var P = ['я', 'ты', 'он / она / оно', 'мы', 'вы', 'они'], inf = v.inf, pr = Array.isArray(v.pres) ? v.pres : null, fu = Array.isArray(v.fut) ? v.fut : null, pa = v.past || {}, im = v.imp || {};
+    var P = ['я', 'ты', 'он / она / оно', 'мы', 'вы', 'они'], inf = v.inf, pr = Array.isArray(v.pres) ? v.pres : null, fu = Array.isArray(v.fut) ? v.fut : null, pa = v.past || {}, im = v.imp || {}, pt = v.ptc || {}, ad = v.adv || {};
     function arr(a) { return a && a.some(Boolean) ? P.map(function (p, i) { return [p, a[i]]; }) : []; }
     var BUD = ['бу́ду', 'бу́дешь', 'бу́дет', 'бу́дем', 'бу́дете', 'бу́дут'];
     var asp = v.asp === 'p' ? 'perfective' : v.asp === 'i' ? 'imperfective' : 'both aspects';
-    return [{ id: 'pres', name: 'Present', te: 'настоящее время', rows: v.asp === 'p' ? [] : arr(pr) },
+    function bb(f) { return f ? f + ' бы' : ''; }
+    var X = ruIdx(), partner = v.pair ? X.by[v.pair] : null, I = v.asp === 'p' ? partner : v, Pf = v.asp === 'p' ? v : partner;
+    var out = [{ id: 'pres', name: 'Present', te: 'настоящее время', rows: v.asp === 'p' ? [] : arr(pr) },
       { id: 'past', name: 'Past (' + asp + ')', te: 'прошедшее время', rows: [['он (a man)', pa.m], ['она (a woman)', pa.f], ['оно (it)', pa.n], ['они, мы, вы (more than one)', pa.pl]] },
-      { id: 'fut', name: 'Future', te: 'будущее время', rows: fu ? arr(fu) : (v.asp === 'p' ? arr(pr) : P.map(function (p, i) { return [p, BUD[i] + ' ' + inf]; })) },
+      { id: 'fut', name: v.asp === 'p' ? 'Future (perfective, simple)' : 'Future (imperfective, бу́ду + infinitive)', te: 'будущее время', rows: fu ? arr(fu) : (v.asp === 'p' ? arr(pr) : P.map(function (p, i) { return [p, BUD[i] + ' ' + inf]; })) },
       { id: 'imp', name: 'Command', te: 'повелительное наклонение', rows: [['ты', im.sg], ['вы', im.pl]] },
-      { id: 'nonfinite', name: 'Other forms', te: 'другие формы', rows: [['infinitive', inf]].concat(v.pair ? [['aspect partner', v.pair]] : []) }];
+      { id: 'cond', name: 'Conditional (past + бы)', te: 'условное наклонение', rows: [['он (a man)', bb(pa.m)], ['она (a woman)', bb(pa.f)], ['оно (it)', bb(pa.n)], ['они, мы, вы (more than one)', bb(pa.pl)]] },
+      { id: 'pact', name: 'Active participles', te: 'действительные причастия', rows: [['who is doing it', pt.ap], ['who did it', pt.aa]] },
+      { id: 'ppass', name: 'Passive participles', te: 'страдательные причастия', rows: [['being done, long form', pt.pp], ['was done, long form', pt.ps]].concat(pt.sh ? [['was done, short form, он', pt.sh[0]], ['was done, short form, она', pt.sh[1]], ['was done, short form, оно', pt.sh[2]], ['was done, short form, они', pt.sh[3]]] : []) },
+      { id: 'adv', name: 'Verbal adverbs', te: 'деепричастия', rows: [['imperfective, while doing it', ad.i], ['perfective, after doing it', ad.p]] }];
+    /* the aspect partner, both ways: this verb and its partner side by side (read only, no drill) */
+    if (partner) {
+      var pa2 = function (x, k) { return x ? x.past[k] : ''; }, rows = [['imperfective, infinitive', I && I.inf], ['perfective, infinitive', Pf && Pf.inf],
+        ['imperfective, past (он)', pa2(I, 'm')], ['perfective, past (он)', pa2(Pf, 'm')],
+        ['imperfective, future (я)', I ? 'бу́ду ' + I.inf : ''], ['perfective, future (я)', Pf && Pf.fut ? Pf.fut[0] : ''],
+        ['imperfective, command (ты)', I && I.imp ? I.imp.sg : ''], ['perfective, command (ты)', Pf && Pf.imp ? Pf.imp.sg : '']];
+      out.push({ id: 'pair', ro: true, name: 'Aspect partner', te: 'видовая пара', rows: rows });
+    }
+    /* prefixed verbs of motion: every prefix on this verb's stem, imperfective then perfective */
+    if (v.stem) {
+      var PM = [['при', 'arriving, bringing'], ['у', 'leaving, taking away'], ['в', 'going in'], ['вы', 'going out'], ['по', 'setting off'], ['пере', 'across, moving over'], ['про', 'past, through'], ['под', 'up to, approaching'], ['от', 'away from'], ['до', 'as far as, reaching'], ['за', 'dropping in, behind'], ['об', 'round, avoiding'], ['с', 'down, off'], ['раз', 'apart, in different directions']], F = X.fam[v.stem] || {}, mrows = [];
+      PM.forEach(function (m) {
+        var vs = F[m[0]] || []; if (!vs.length) return;
+        var i = vs.filter(function (x) { return x.asp === 'i'; })[0], q = vs.filter(function (x) { return x.asp === 'p'; })[0];
+        mrows.push([m[0] + '- ' + m[1], [i && i.inf, q && q.inf].filter(Boolean).join(', ')]);
+      });
+      if (mrows.length) out.push({ id: 'motion', ro: true, name: 'Prefixed verbs of motion', te: 'приставочные глаголы движения', rows: mrows });
+    }
+    out.push({ id: 'nonfinite', name: 'Other forms', te: 'другие формы', rows: [['infinitive', inf]].concat(v.pair ? [['aspect partner', v.pair]] : []) });
+    return out;
   } }, code: 'ru', latin: true, audioFile: 'audio.js', audioSuffix: '|ru', name: 'Russian', bcp: 'ru-RU', app: 'russkiy', appName: 'Svobodno', glob: 'RU', text: window.RU, data: ['verbs.js', 'words.js', 'nouns.js'], arrayForms: true,
   accents: 'йцукенгшщзхъфывапролджэячсмитьбюё'.split(''), nearNote: 'Right, but look at the spelling',
   bare: function (s) { return String(s).normalize('NFC').replace(/\u0301/g, '').toLowerCase().replace(/ё/g, 'е'); },
   path: function (p, e) {
     if (p[0] === 'sg' || p[0] === 'pl') return ['nominative', 'genitive', 'dative', 'accusative', 'instrumental', 'prepositional'][p[1]] + (p[0] === 'pl' ? ' plural' : '');
-    var P = ['я', 'ты', 'он, она', 'мы', 'вы', 'они'], t = { pres: e.verb && e.verb.asp === 'p' ? 'future' : 'present', past: 'past', imp: 'command', fut: 'future' }[p[0]] || ''; return t + (typeof p[1] === 'number' ? ', ' + P[p[1]] : '');
+    var P = ['я', 'ты', 'он, она', 'мы', 'вы', 'они'];
+    if (p[0] === 'ptc') return { ap: 'present active participle', aa: 'past active participle', pp: 'present passive participle', ps: 'past passive participle', sh: 'past passive participle, short' }[p[1]] || 'participle';
+    if (p[0] === 'adv') return 'verbal adverb';
+    var t = { pres: e.verb && e.verb.asp === 'p' ? 'future' : 'present', past: 'past', imp: 'command', fut: 'future' }[p[0]] || ''; return t + (typeof p[1] === 'number' ? ', ' + P[p[1]] : '');
   },
   info: function (h) { var e = h.e, n = e.noun, v = e.verb; if (n) return { m: 'masculine', f: 'feminine', n: 'neuter' }[n.g] || 'noun'; if (v) return (v.asp === 'i' ? 'imperfective' : v.asp === 'p' ? 'perfective' : 'both aspects') + (v.pair ? ', pair ' + v.pair : ''); return ''; },
   table: function (e) {
@@ -282,3 +318,15 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
 })();
 /* "Пока́! (paká)": the reading in brackets is not said, so the recording of the line is still found */
 ['canSay', 'say', 'sayBtn'].forEach(function (k) { var f = Desk[k]; if (f) Desk[k] = function (x, a) { if (typeof x === 'string' && /[Ѐ-ӿ]/.test(x)) x = x.replace(/ \([^()Ѐ-ӿ]*[a-z][^()Ѐ-ӿ]*\)$/i, ''); return f(x, a); }; });
+/* Stress marks in what is read, by band (docs/russian/PLAN.md). The data keeps every mark; the desk hides them at display.
+   A2 and below: all marked. B1: only the words build.js lists in the chapter's keepStress (forms met fewer than 5 times in earlier units, and homographs).
+   B2: none. Lessons, tables, word lists and answers are never faded. A switch on the page shows them all, a tap shows one word. */
+Desk.lang.fadeLabel = 'Show stress marks';
+Desk.lang.fade = function (c, it, part) {
+  if (!/^(story|texts|hear)$/.test(part) || !c) return null;
+  function bare(w) { return String(w).normalize('NFC').replace(/[̀́]/g, ''); }
+  if (c.band === 'B2' || c.band === 'C1') return bare;
+  if (c.band !== 'B1') return null;
+  var keep = {}; (c.keepStress || []).forEach(function (k) { keep[k] = 1; });
+  return function (w) { var b = bare(w); return keep[b.toLowerCase()] ? w : b; };
+};

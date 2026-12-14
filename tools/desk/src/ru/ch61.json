@@ -1,0 +1,4586 @@
+{
+ "id": "b2-13",
+ "band": "B2",
+ "n": 13,
+ "title": "Figures",
+ "goal": "Read numbers aloud in every case, use дво́е, тро́е and о́ба, say fractions and percentages, and talk about statistics and the economy of a village that lives on its visitors.",
+ "canDo": [
+  "read any number aloud in the case the sentence needs (к двумста́м дома́м, с тремяста́ми двадцатью́ рубля́ми, о пяти́ про́бах)",
+  "use the collectives дво́е, тро́е, че́тверо and о́ба, о́бе where Russian needs them",
+  "say fractions, decimals and percentages (две тре́тьих, ноль це́лых три деся́тых, два с полови́ной проце́нта)",
+  "describe a change with на, в, с and до (вы́рос на пять проце́нтов, в два ра́за, с трёх до пяти́)",
+  "describe a table or a chart and say how sure a figure is"
+ ],
+ "lessons": [
+  {
+   "id": "b2-13-l1",
+   "title": "Every case aloud: numbers and collectives",
+   "canDo": "read any number aloud in the case the sentence needs, use дво́е, тро́е and о́ба, and say a sum aloud",
+   "intro": "In quick speech many people put only the last word of a long number in the right case. Radio, exams and careful speech decline every part. This lesson: numbers in all the cases, the hundreds, the collectives дво́е, тро́е, че́тверо, and о́ба, о́бе for both, and sums said aloud.",
+   "words": [
+    {
+     "x": "дво́е (gen двои́х)",
+     "en": "two (collective: of people, children, plural-only nouns)"
+    },
+    {
+     "x": "тро́е (gen трои́х)",
+     "en": "three (collective)"
+    },
+    {
+     "x": "че́тверо (gen четверы́х)",
+     "en": "four (collective)"
+    },
+    {
+     "x": "пя́теро (gen пятеры́х)",
+     "en": "five (collective)"
+    },
+    {
+     "x": "о́ба (m, n), о́бе (f) (gen обо́их, обе́их)",
+     "en": "both"
+    },
+    {
+     "x": "ноль (gen нуля́)",
+     "en": "zero, nought"
+    },
+    {
+     "x": "миллиа́рд",
+     "en": "billion (a thousand million)"
+    },
+    {
+     "x": "ты́сячный",
+     "en": "thousandth"
+    },
+    {
+     "x": "едини́ца",
+     "en": "one (the figure); unit; the lowest school mark"
+    },
+    {
+     "x": "скла́дывать / сложи́ть (сложу́, сло́жишь) + acc",
+     "en": "to add (up)"
+    },
+    {
+     "x": "вычита́ть / вы́честь (вы́чту, вы́чтешь; past вы́чел, вы́чла) + acc из + gen",
+     "en": "to subtract"
+    },
+    {
+     "x": "умножа́ть / умно́жить + acc на + acc",
+     "en": "to multiply"
+    },
+    {
+     "x": "дели́ть / раздели́ть (делю́, де́лишь) + acc на + acc",
+     "en": "to divide"
+    },
+    {
+     "x": "равня́ться + dat",
+     "en": "to equal"
+    },
+    {
+     "x": "насчи́тывать + acc",
+     "en": "to number, have in total"
+    },
+    {
+     "x": "округля́ть / округли́ть (округлю́, округли́шь) + acc",
+     "en": "to round (a figure)"
+    },
+    {
+     "x": "итого́",
+     "en": "in total (under a sum)"
+    },
+    {
+     "x": "приблизи́тельно",
+     "en": "approximately"
+    },
+    {
+     "x": "погре́шность (f)",
+     "en": "margin of error"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Every part of the number declines"
+    },
+    {
+     "t": "p",
+     "html": "You know the rule for the nominative and the inanimate accusative: after 2 to 4 the noun is genitive singular, after 5 and up genitive plural (<i>два до́ма, пять домо́в</i>). In every other case the noun is plural and simply takes the case of the number: <i>двух домо́в, двум дома́м, двумя́ дома́ми, о двух дома́х</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Case",
+      "2",
+      "5",
+      "40",
+      "200"
+     ],
+     "rows": [
+      [
+       "Nominative",
+       "два до́ма",
+       "пять домо́в",
+       "со́рок домо́в",
+       "две́сти домо́в"
+      ],
+      [
+       "Genitive (нет)",
+       "двух домо́в",
+       "пяти́ домо́в",
+       "сорока́ домо́в",
+       "двухсо́т домо́в"
+      ],
+      [
+       "Dative (к)",
+       "двум дома́м",
+       "пяти́ дома́м",
+       "сорока́ дома́м",
+       "двумста́м дома́м"
+      ],
+      [
+       "Instrumental (с)",
+       "двумя́ дома́ми",
+       "пятью́ дома́ми",
+       "сорока́ дома́ми",
+       "двумяста́ми дома́ми"
+      ],
+      [
+       "Prepositional (о)",
+       "о двух дома́х",
+       "о пяти́ дома́х",
+       "о сорока́ дома́х",
+       "о двухста́х дома́х"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>Со́рок, девяно́сто</i> and <i>сто</i> have one form for all the other cases: <i>сорока́, девяно́ста, ста</i>. In a long number every word declines: <i>с тремяста́ми двадцатью́ рубля́ми, о́коло ты́сячи двухсо́т пяти́десяти челове́к</i>. <i>Ты́сяча, миллио́н</i> and <i>миллиа́рд</i> are nouns: <i>с ты́сячей рубле́й, о́коло миллио́на тури́стов</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Genitive",
+      "Dative",
+      "Instrumental",
+      "Prepositional"
+     ],
+     "rows": [
+      [
+       "две́сти",
+       "двухсо́т",
+       "двумста́м",
+       "двумяста́ми",
+       "о двухста́х"
+      ],
+      [
+       "три́ста",
+       "трёхсо́т",
+       "трёмста́м",
+       "тремяста́ми",
+       "о трёхста́х"
+      ],
+      [
+       "четы́реста",
+       "четырёхсо́т",
+       "четырёмста́м",
+       "четырьмяста́ми",
+       "о четырёхста́х"
+      ],
+      [
+       "пятьсо́т",
+       "пятисо́т",
+       "пятиста́м",
+       "пятьюста́ми",
+       "о пятиста́х"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Письмо́ разосла́ли двумста́м жи́телям.",
+       "en": "The letter was sent to two hundred residents."
+      },
+      {
+       "x": "Э́мма взяла́ про́бы в двена́дцати то́чках.",
+       "en": "Emma took samples at twelve points."
+      },
+      {
+       "x": "В клу́бе бы́ло о́коло девяно́ста челове́к.",
+       "en": "There were about ninety people in the club."
+      },
+      {
+       "x": "Он прие́хал с тремяста́ми рубля́ми в карма́не.",
+       "en": "He arrived with three hundred roubles in his pocket."
+      },
+      {
+       "x": "Посёлок насчи́тывает сто со́рок два двора́.",
+       "en": "The village has a hundred and forty-two households."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Дво́е, тро́е: counting people as a group"
+    },
+    {
+     "t": "p",
+     "html": "The collectives <i>дво́е, тро́е, че́тверо, пя́теро</i> take the genitive plural. Use them for a group of people (<i>нас бы́ло тро́е</i>, there were three of us), with masculine nouns for people and with <i>де́ти</i> (<i>дво́е друзе́й, у неё дво́е дете́й</i>), and with nouns that have no singular (<i>дво́е су́ток</i>, two days and nights; <i>тро́е но́жниц</i>). In careful speech they are not used for women alone: <i>три сестры́</i>. They decline like plural adjectives: <i>двои́х, трои́х, четверы́х</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Case",
+      "Masculine and neuter",
+      "Feminine"
+     ],
+     "rows": [
+      [
+       "Nominative",
+       "о́ба бра́та",
+       "о́бе сестры́"
+      ],
+      [
+       "Genitive",
+       "обо́их бра́тьев",
+       "обе́их сестёр"
+      ],
+      [
+       "Dative",
+       "обо́им бра́тьям",
+       "обе́им сёстрам"
+      ],
+      [
+       "Instrumental",
+       "обо́ими бра́тьями",
+       "обе́ими сёстрами"
+      ],
+      [
+       "Prepositional",
+       "об обо́их бра́тьях",
+       "об обе́их сёстрах"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>О́ба, о́бе</i> mean both. Like <i>два, две</i>, they take the genitive singular in the nominative (<i>о́ба бра́та</i>); in the other cases the noun is plural, as in the table. <i>У обо́их</i>: both of them have."
+    },
+    {
+     "t": "h",
+     "text": "Sums aloud"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Два плюс три равно́ пяти́</i> (or <i>равня́ется пяти́</i>; in speech <i>бу́дет пять</i>).",
+      "<i>Де́сять ми́нус четы́ре равно́ шести́.</i>",
+      "<i>Три умно́жить на четы́ре равно́ двена́дцати.</i>",
+      "<i>Двена́дцать раздели́ть на три равно́ четырём.</i>",
+      "<i>ноль</i>: <i>с нуля́</i>, from scratch; <i>ни́же нуля́</i>, below zero."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Нас бы́ло тро́е: Э́мма, Ми́ша и Баи́р Доржи́евич.",
+       "en": "There were three of us: Emma, Misha and Bair Dorzhievich."
+      },
+      {
+       "x": "У обо́их бра́тьев свои́ ло́дки.",
+       "en": "Both brothers have their own boats."
+      },
+      {
+       "x": "Ско́лько бу́дет семь умно́жить на во́семь?",
+       "en": "What is seven times eight?"
+      },
+      {
+       "x": "Итого́: сто пятьдеся́т ты́сяч рубле́й.",
+       "en": "Total: a hundred and fifty thousand roubles."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Нас бы́ло три</i> is wrong: <i>нас бы́ло тро́е</i>.<br><i>О́ба сестры́</i> is wrong: <i>о́бе сестры́</i>, and <i>обе́их</i>, not <i>обо́их</i>, for women.<br><i>К две́сти дома́м</i> is wrong in careful speech: <i>к двумста́м дома́м</i>.<br><i>С пять рубля́ми</i> is wrong: <i>с пятью́ рубля́ми</i>."
+    }
+   ],
+   "rules": [
+    "In the nominative and inanimate accusative: 2 to 4 + gen sg, 5 and up + gen pl; in every other case the noun is plural and takes the number's case: двум дома́м, с пятью́ дома́ми",
+    "Со́рок, девяно́сто, сто: сорока́, девяно́ста, ста in every other case; the hundreds decline both halves: двухсо́т, двумста́м, двумяста́ми, о двухста́х",
+    "Collectives for a group of people, for children and for plural-only nouns: нас бы́ло тро́е, дво́е дете́й, дво́е су́ток",
+    "О́ба (m, n), о́бе (f); in the other cases обо́их, обе́их with a plural noun"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Письмо́ из администра́ции пришло́ ___ дома́м.",
+       "en": "The letter from the administration came to two hundred houses.",
+       "options": [
+        "две́сти",
+        "двумста́м",
+        "двухсо́т"
+       ],
+       "answer": 1,
+       "why": "Dative: двумста́м дома́м."
+      },
+      {
+       "q": "Нас бы́ло ___: я, Баи́р и Ми́ша.",
+       "en": "There were three of us: me, Bair and Misha.",
+       "options": [
+        "три",
+        "тро́е",
+        "тре́тьи"
+       ],
+       "answer": 1,
+       "why": "A group of people: нас бы́ло тро́е."
+      },
+      {
+       "q": "У ___ сестёр есть де́ти.",
+       "en": "Both sisters have children.",
+       "options": [
+        "о́бе",
+        "обо́их",
+        "обе́их"
+       ],
+       "answer": 2,
+       "why": "Feminine genitive: обе́их."
+      },
+      {
+       "q": "Он прие́хал с ___ рубля́ми в карма́не.",
+       "en": "He arrived with five hundred roubles in his pocket.",
+       "options": [
+        "пятьсо́т",
+        "пятиста́ми",
+        "пятьюста́ми"
+       ],
+       "answer": 2,
+       "why": "Instrumental of пятьсо́т: пятьюста́ми."
+      },
+      {
+       "x": "В посёлке живёт бо́лее четырёхсо́т челове́к.",
+       "q": "Ско́лько челове́к живёт в посёлке?",
+       "en": "How many people live in the village?",
+       "options": [
+        "ме́ньше четырёхсо́т",
+        "бо́льше четырёхсо́т",
+        "ро́вно четы́реста"
+       ],
+       "optionsEn": [
+        "fewer than four hundred",
+        "more than four hundred",
+        "exactly four hundred"
+       ],
+       "answer": 1,
+       "why": "бо́лее: more than."
+      },
+      {
+       "x": "Из десяти́ сотру́дников ста́нции тро́е живу́т в посёлке.",
+       "q": "Ско́лько сотру́дников живёт в посёлке?",
+       "en": "How many of the staff live in the village?",
+       "options": [
+        "три челове́ка",
+        "треть",
+        "трина́дцать челове́к"
+       ],
+       "optionsEn": [
+        "three people",
+        "a third",
+        "thirteen people"
+       ],
+       "answer": 0,
+       "why": "тро́е: three people."
+      },
+      {
+       "x": "Пять умно́жить на четы́ре равно́ двадцати́.",
+       "q": "Како́й здесь приме́р?",
+       "en": "Which sum is this?",
+       "options": [
+        "5 + 4 = 9",
+        "5 × 4 = 20",
+        "20 : 4 = 5"
+       ],
+       "optionsEn": [
+        "5 + 4 = 9",
+        "5 × 4 = 20",
+        "20 ÷ 4 = 5"
+       ],
+       "answer": 1,
+       "why": "умно́жить: to multiply."
+      },
+      {
+       "x": "О́ба отве́та непра́вильные.",
+       "q": "Что мы зна́ем об отве́тах?",
+       "en": "What do we know about the answers?",
+       "options": [
+        "Оди́н из двух отве́тов непра́вильный.",
+        "Два отве́та, и о́ба непра́вильные.",
+        "Все отве́ты пра́вильные."
+       ],
+       "optionsEn": [
+        "One of the two answers is wrong.",
+        "Two answers, and both are wrong.",
+        "All the answers are right."
+       ],
+       "answer": 1,
+       "why": "о́ба: both of the two."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Every part in its case",
+     "help": "Put the number in brackets in the case that fits. Write it in words.",
+     "items": [
+      {
+       "q": "Э́ти де́ньги пойду́т на ремо́нт ___ домо́в. (две́сти)",
+       "x": "двухсо́т",
+       "en": "This money will go on repairing two hundred houses.",
+       "why": "Genitive: двухсо́т."
+      },
+      {
+       "q": "Мы говори́ли о ___ про́бах. (пятьсо́т)",
+       "x": "пятиста́х",
+       "en": "We were talking about five hundred samples.",
+       "why": "Prepositional: о пятиста́х."
+      },
+      {
+       "q": "Посёлок насчи́тывает о́коло ___ дворо́в. (сто со́рок)",
+       "x": "ста сорока́",
+       "en": "The village has about a hundred and forty households.",
+       "why": "о́коло + genitive: both words decline, ста сорока́."
+      },
+      {
+       "q": "У сосе́дки ___ дете́й. (два)",
+       "x": "дво́е",
+       "en": "The neighbour has two children.",
+       "why": "Children are counted with the collective: дво́е дете́й."
+      },
+      {
+       "q": "Я вчера́ говори́ла с ___ бра́тьями. (о́ба)",
+       "x": "обо́ими",
+       "en": "Yesterday I spoke to both brothers.",
+       "why": "Instrumental: обо́ими."
+      },
+      {
+       "q": "Шестна́дцать раздели́ть на четы́ре равно́ ___. (четы́ре)",
+       "x": "четырём",
+       "en": "Sixteen divided by four is four.",
+       "why": "равно́ + dative: четырём."
+      },
+      {
+       "q": "Мы жда́ли авто́бус бо́лее ___ мину́т. (со́рок)",
+       "x": "сорока́",
+       "en": "We waited for the bus for more than forty minutes.",
+       "why": "бо́лее + genitive: сорока́."
+      },
+      {
+       "q": "Пиро́г сто́ит о́коло ___ рубле́й. (девяно́сто)",
+       "x": "девяно́ста",
+       "en": "A pie costs about ninety roubles.",
+       "why": "о́коло + genitive: девяно́ста."
+      },
+      {
+       "q": "Он вы́шел из до́ма с ___ рубля́ми. (три́ста два́дцать)",
+       "x": "тремяста́ми двадцатью́",
+       "en": "He left the house with three hundred and twenty roubles.",
+       "why": "Instrumental, every word: тремяста́ми двадцатью́."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "Answer in Russian. Write the numbers in words.",
+     "items": [
+      {
+       "en": "They have three children.",
+       "x": "У них тро́е дете́й.",
+       "alts": [
+        "У них три ребёнка."
+       ],
+       "why": "Children are counted with the collective: тро́е дете́й."
+      },
+      {
+       "en": "Both brothers live in Irkutsk.",
+       "x": "О́ба бра́та живу́т в Ирку́тске.",
+       "alts": [],
+       "why": "о́ба + genitive singular: о́ба бра́та."
+      },
+      {
+       "en": "She has two children.",
+       "x": "У неё дво́е дете́й.",
+       "alts": [
+        "У неё два ребёнка."
+       ],
+       "why": "дво́е дете́й."
+      },
+      {
+       "en": "Two plus three is five.",
+       "x": "Два плюс три равно́ пяти́.",
+       "alts": [
+        "Два плюс три равня́ется пяти́.",
+        "Два плюс три бу́дет пять."
+       ],
+       "why": "равно́ + dative: пяти́."
+      },
+      {
+       "en": "We were talking about two hundred houses.",
+       "x": "Мы говори́ли о двухста́х дома́х.",
+       "alts": [],
+       "why": "Prepositional: о двухста́х дома́х."
+      },
+      {
+       "en": "The village has about four hundred residents.",
+       "x": "В посёлке о́коло четырёхсо́т жи́телей.",
+       "alts": [
+        "В посёлке приме́рно четы́реста жи́телей.",
+        "В посёлке живёт о́коло четырёхсо́т челове́к.",
+        "В посёлке прожива́ет о́коло четырёхсо́т челове́к.",
+        "В посёлке о́коло четырёхсо́т челове́к."
+       ],
+       "why": "о́коло + genitive: четырёхсо́т."
+      },
+      {
+       "en": "Both sisters came.",
+       "x": "Пришли́ о́бе сестры́.",
+       "alts": [
+        "О́бе сестры́ пришли́."
+       ],
+       "why": "Feminine: о́бе сестры́."
+      },
+      {
+       "en": "We started from scratch.",
+       "x": "Мы на́чали с нуля́.",
+       "alts": [],
+       "why": "с нуля́: from scratch."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Number words",
+     "items": [
+      {
+       "x": "о́ба",
+       "en": "both"
+      },
+      {
+       "x": "погре́шность",
+       "en": "margin of error"
+      },
+      {
+       "x": "округли́ть",
+       "en": "to round (a figure)"
+      },
+      {
+       "x": "итого́",
+       "en": "in total"
+      },
+      {
+       "x": "приблизи́тельно",
+       "en": "approximately"
+      },
+      {
+       "x": "миллиа́рд",
+       "en": "billion"
+      },
+      {
+       "x": "вы́честь",
+       "en": "to subtract"
+      },
+      {
+       "x": "равня́ться",
+       "en": "to equal"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about your family, your class or your team: how many of you there are, who has what, and how far it is to somewhere. Use a collective (дво́е, тро́е) or о́ба, о́бе, and at least one number in a case other than the nominative.",
+       "checks": [
+        {
+         "label": "at least three sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "a collective or both (дво́е, тро́е, о́ба, о́бе)",
+         "type": "regex",
+         "pattern": "дво́?е|тро́?е|че́?тверо|пя́?теро|двои́?х|трои́?х|(?<![а-яё])о́?б[аеи]|обо́?и|обе́?и",
+         "flags": "iu"
+        },
+        {
+         "label": "a number in another case (двух, трёх, пяти́, двухсо́т)",
+         "type": "regex",
+         "pattern": "двух|трёх|четырёх|двум|трём|двумя́?|тремя́?|пяти́|пятью́|десяти́|двадцати́|сорока́|со́?т(?![а-яё])",
+         "flags": "iu"
+        }
+       ],
+       "model": "Нас в семье́ че́тверо: роди́тели, я и брат. О́ба мои́х роди́теля рабо́тают в шко́ле. У бра́та дво́е дете́й, и по выходны́м я игра́ю с обо́ими. От на́шего до́ма до шко́лы о́коло двухсо́т ме́тров."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-13-l2",
+   "title": "A third, two and a half per cent",
+   "canDo": "say fractions, decimals and percentages, and say how much a figure has changed with на, в, с and до",
+   "intro": "Reports, charts and the news are full of fractions and percentages. This lesson: fractions such as две тре́тьих, decimals written with a comma, the case of the noun after them, and the small words that say by how much and to what level a figure has changed.",
+   "words": [
+    {
+     "x": "треть (f; gen pl трете́й)",
+     "en": "third"
+    },
+    {
+     "x": "проце́нт",
+     "en": "per cent"
+    },
+    {
+     "x": "до́ля (gen pl доле́й)",
+     "en": "share, proportion"
+    },
+    {
+     "x": "пропо́рция",
+     "en": "proportion"
+    },
+    {
+     "x": "соотноше́ние",
+     "en": "ratio, relation"
+    },
+    {
+     "x": "вдво́е",
+     "en": "twice, two times (вдво́е бо́льше)"
+    },
+    {
+     "x": "втро́е",
+     "en": "three times"
+    },
+    {
+     "x": "удва́иваться / удво́иться",
+     "en": "to double"
+    },
+    {
+     "x": "превыша́ть / превы́сить (превы́шу, превы́сишь) + acc",
+     "en": "to exceed"
+    },
+    {
+     "x": "но́рма",
+     "en": "norm, permitted level"
+    },
+    {
+     "x": "допусти́мый",
+     "en": "permissible"
+    },
+    {
+     "x": "концентра́ция",
+     "en": "concentration"
+    },
+    {
+     "x": "показа́тель (m)",
+     "en": "indicator, figure"
+    },
+    {
+     "x": "сниже́ние",
+     "en": "fall, reduction"
+    },
+    {
+     "x": "паде́ние",
+     "en": "fall, drop"
+    },
+    {
+     "x": "увели́чиваться / увели́читься на + acc",
+     "en": "to increase (by)"
+    },
+    {
+     "x": "уменьша́ться / уме́ньшиться на + acc",
+     "en": "to decrease (by)"
+    },
+    {
+     "x": "сокраща́ться / сократи́ться (сокращу́сь, сократи́шься)",
+     "en": "to be cut, shrink"
+    },
+    {
+     "x": "достига́ть / дости́чь (дости́гну, дости́гнешь; past дости́г) + gen",
+     "en": "to reach"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Fractions"
+    },
+    {
+     "t": "p",
+     "html": "The top of a fraction is a cardinal in the feminine, agreeing with an understood <i>часть</i>; the bottom is an ordinal. With one on top the ordinal is feminine singular: <i>одна́ тре́тья</i>. With two and more it is genitive plural: <i>две тре́тьих, три пя́тых, пять деся́тых</i>. The thing counted is in the genitive: <i>две тре́тьих домо́в</i>, two thirds of the houses. In speech the nouns <i>треть</i> and <i>че́тверть</i> are more usual, and just as correct: <i>две тре́ти домо́в, три че́тверти пути́</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Written",
+      "Said",
+      "Everyday word"
+     ],
+     "rows": [
+      [
+       "1/2",
+       "одна́ втора́я",
+       "полови́на"
+      ],
+      [
+       "1/3",
+       "одна́ тре́тья",
+       "треть"
+      ],
+      [
+       "2/3",
+       "две тре́тьих",
+       "две тре́ти"
+      ],
+      [
+       "1/4",
+       "одна́ четвёртая",
+       "че́тверть"
+      ],
+      [
+       "3/4",
+       "три четвёртых",
+       "три че́тверти"
+      ],
+      [
+       "3/5",
+       "три пя́тых",
+       ""
+      ],
+      [
+       "1,5",
+       "одна́ це́лая пять деся́тых",
+       "полтора́ (полторы́ with a feminine noun)"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Decimals and per cent"
+    },
+    {
+     "t": "p",
+     "html": "Russian writes a comma, not a point: <i>2,5</i>. It is read <i>две це́лых пять деся́тых</i>, or in speech <i>два с полови́ной</i>; <i>0,3</i> is <i>ноль це́лых три деся́тых</i>. After a fraction or a decimal the noun is genitive singular: <i>два с полови́ной проце́нта, полтора́ проце́нта, 0,3 миллигра́мма</i>. After a whole number the usual rule holds: <i>два́дцать оди́н проце́нт, два́дцать два проце́нта, два́дцать пять проце́нтов</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Written",
+      "Said"
+     ],
+     "rows": [
+      [
+       "2,5 %",
+       "два с полови́ной проце́нта"
+      ],
+      [
+       "4,5 %",
+       "четы́ре с полови́ной проце́нта"
+      ],
+      [
+       "1,5 %",
+       "полтора́ проце́нта"
+      ],
+      [
+       "0,3",
+       "ноль це́лых три деся́тых"
+      ],
+      [
+       "0,25",
+       "ноль це́лых два́дцать пять со́тых"
+      ],
+      [
+       "21 %",
+       "два́дцать оди́н проце́нт"
+      ],
+      [
+       "98 %",
+       "девяно́сто во́семь проце́нтов"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How much it changed"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Preposition",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "на + acc",
+       "by (the difference)",
+       "Число́ госте́й вы́росло на пять проце́нтов."
+      ],
+      [
+       "до + gen",
+       "to (the new level)",
+       "Цена́ вы́росла до ста рубле́й."
+      ],
+      [
+       "с + gen до + gen",
+       "from ... to",
+       "Безрабо́тица сни́зилась с шести́ до четырёх проце́нтов."
+      ],
+      [
+       "в + acc ра́за",
+       "... times",
+       "Потребле́ние воды́ увели́чилось в два ра́за."
+      ],
+      [
+       "вдво́е, втро́е",
+       "twice, three times",
+       "Ле́том в посёлке вдво́е бо́льше люде́й."
+      ]
+     ],
+     "targetCols": [
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Over the norm: <i>превыша́ть</i> + accusative, <i>Концентра́ция фо́сфора превыша́ет но́рму в три ра́за</i>. Within it: <i>в преде́лах но́рмы</i>. The verbs of change: <i>увели́читься, уме́ньшиться, сократи́ться, удво́иться, дости́чь</i> + genitive (<i>дости́чь пяти́ проце́нтов</i>). The nouns: <i>рост</i> (a rise), <i>сниже́ние</i> (a fall, a cut), <i>паде́ние</i> (a sharp drop)."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Две тре́тьих домо́в стоя́т у са́мой воды́.",
+       "en": "Two thirds of the houses stand right by the water."
+      },
+      {
+       "x": "Тари́ф вы́рос на четы́ре с полови́ной проце́нта.",
+       "en": "The tariff has gone up by four and a half per cent."
+      },
+      {
+       "x": "В то́чке семь концентра́ция фо́сфора превыша́ет но́рму в три ра́за.",
+       "en": "At point seven the concentration of phosphorus is three times the norm."
+      },
+      {
+       "x": "В тре́тьей то́чке все показа́тели в преде́лах но́рмы.",
+       "en": "At the third point all the figures are within the norm."
+      },
+      {
+       "x": "За де́сять лет число́ гостевы́х домо́в удво́илось.",
+       "en": "In ten years the number of guesthouses has doubled."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Две тре́тьи домо́в</i> is wrong: <i>две тре́тьих</i> or <i>две тре́ти</i>.<br><i>Два с полови́ной проце́нтов</i> is wrong: <i>проце́нта</i>, the genitive singular after a fraction.<br><i>Вы́рос в пять проце́нтов</i> is wrong: <i>на пять проце́нтов</i>; <i>в</i> goes with <i>раз</i>: <i>в пять раз</i>.<br><i>2.5</i> with a point is English: <i>2,5</i>."
+    }
+   ],
+   "rules": [
+    "Fractions: a feminine cardinal over an ordinal, genitive plural after two and more: одна́ тре́тья, две тре́тьих; then the genitive: две тре́тьих домо́в",
+    "After a fraction or a decimal the noun is genitive singular: два с полови́ной проце́нта; Russian writes 2,5",
+    "на + acc for the difference, до + gen for the new level, с ... до for both, в ... ра́за or вдво́е for times",
+    "превыша́ть + acc: превыша́ет но́рму в три ра́за; within it: в преде́лах но́рмы"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Две ___ домо́в стоя́т у воды́.",
+       "en": "Two thirds of the houses stand by the water.",
+       "options": [
+        "тре́тьи",
+        "тре́тьих",
+        "тре́тьей"
+       ],
+       "answer": 1,
+       "why": "After две the ordinal is genitive plural: тре́тьих."
+      },
+      {
+       "q": "Це́ны вы́росли на два с полови́ной ___.",
+       "en": "Prices have risen by two and a half per cent.",
+       "options": [
+        "проце́нт",
+        "проце́нтов",
+        "проце́нта"
+       ],
+       "answer": 2,
+       "why": "After a fraction: genitive singular, проце́нта."
+      },
+      {
+       "q": "Число́ госте́й вы́росло ___ пять проце́нтов.",
+       "en": "The number of guests has grown by five per cent.",
+       "options": [
+        "в",
+        "на",
+        "до"
+       ],
+       "answer": 1,
+       "why": "The difference: на + accusative."
+      },
+      {
+       "q": "Ле́том воды́ расхо́дуется ___ бо́льше.",
+       "en": "In summer twice as much water is used.",
+       "options": [
+        "вдво́е",
+        "два́жды",
+        "дво́е"
+       ],
+       "answer": 0,
+       "why": "вдво́е бо́льше: twice as much."
+      },
+      {
+       "q": "Концентра́ция фо́сфора превыша́ет ___ в три ра́за.",
+       "en": "The concentration of phosphorus is three times the norm.",
+       "options": [
+        "но́рмой",
+        "но́рму",
+        "но́рмы"
+       ],
+       "answer": 1,
+       "why": "превыша́ть + accusative: но́рму."
+      },
+      {
+       "x": "Безрабо́тица сни́зилась с шести́ до четырёх проце́нтов.",
+       "q": "Что произошло́ с безрабо́тицей?",
+       "en": "What happened to unemployment?",
+       "options": [
+        "Она́ ста́ла ни́же на два проце́нта.",
+        "Она́ ста́ла ни́же на четы́ре проце́нта.",
+        "Она́ вы́росла на два проце́нта."
+       ],
+       "optionsEn": [
+        "It fell by two per cent.",
+        "It fell by four per cent.",
+        "It rose by two per cent."
+       ],
+       "answer": 0,
+       "why": "с шести́ до четырёх: from six to four, a fall of two."
+      },
+      {
+       "x": "Все показа́тели в преде́лах но́рмы.",
+       "q": "Что зна́чит э́та фра́за?",
+       "en": "What does this sentence mean?",
+       "options": [
+        "Всё в поря́дке.",
+        "Всё пло́хо.",
+        "Ещё ничего́ не изве́стно."
+       ],
+       "optionsEn": [
+        "Everything is fine.",
+        "Everything is bad.",
+        "Nothing is known yet."
+       ],
+       "answer": 0,
+       "why": "в преде́лах но́рмы: within the norm."
+      },
+      {
+       "x": "До́ля тури́зма в дохо́дах посёлка дости́гла полови́ны.",
+       "q": "Ско́лько даёт посёлку тури́зм?",
+       "en": "How much does tourism bring the village?",
+       "options": [
+        "полови́ну дохо́дов",
+        "треть дохо́дов",
+        "две тре́тьих дохо́дов"
+       ],
+       "optionsEn": [
+        "half of its income",
+        "a third of its income",
+        "two thirds of its income"
+       ],
+       "answer": 0,
+       "why": "дости́чь полови́ны: to reach a half."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fractions and change",
+     "help": "Put the word in brackets in the form that fits.",
+     "items": [
+      {
+       "q": "Две ___ жи́телей посёлка живу́т здесь кру́глый год. (тре́тий)",
+       "x": "тре́тьих",
+       "en": "Two thirds of the village's residents live here all year round.",
+       "why": "две тре́тьих: genitive plural."
+      },
+      {
+       "q": "Тари́ф вы́рос на четы́ре с полови́ной ___. (проце́нт)",
+       "x": "проце́нта",
+       "en": "The tariff has gone up by four and a half per cent.",
+       "why": "After a fraction: genitive singular."
+      },
+      {
+       "q": "Число́ госте́й увели́чилось ___ два ра́за. (в / на)",
+       "x": "в",
+       "en": "The number of guests has doubled.",
+       "why": "в два ра́за: two times."
+      },
+      {
+       "q": "Цена́ вы́росла ___ двухсо́т рубле́й. (до / на)",
+       "x": "до",
+       "en": "The price has risen to two hundred roubles.",
+       "why": "The new level: до + genitive."
+      },
+      {
+       "q": "Концентра́ция азо́та превы́сила ___ в полтора́ ра́за. (но́рма)",
+       "x": "но́рму",
+       "en": "The concentration of nitrogen was one and a half times the norm.",
+       "why": "превы́сить + accusative."
+      },
+      {
+       "q": "У́ровень воды́ ___ на де́сять сантиме́тров. (уме́ньшиться, past)",
+       "x": "уме́ньшился",
+       "en": "The water level has dropped by ten centimetres.",
+       "why": "у́ровень is masculine: уме́ньшился."
+      },
+      {
+       "q": "За де́сять лет число́ гостевы́х домо́в ___. (удво́иться, past)",
+       "x": "удво́илось",
+       "en": "In ten years the number of guesthouses has doubled.",
+       "why": "число́ is neuter: удво́илось."
+      },
+      {
+       "q": "Рост цен ___ пяти́ проце́нтов. (дости́чь, past)",
+       "x": "дости́г",
+       "en": "The rise in prices reached five per cent.",
+       "why": "Past masculine: дости́г, with the genitive."
+      },
+      {
+       "q": "Расхо́ды ___ на треть. (сократи́ться, past)",
+       "x": "сократи́лись",
+       "en": "Spending has been cut by a third.",
+       "why": "расхо́ды is plural: сократи́лись."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "Answer in Russian. Write the numbers in words.",
+     "items": [
+      {
+       "en": "Prices have risen by three per cent.",
+       "x": "Це́ны вы́росли на три проце́нта.",
+       "alts": [],
+       "why": "на + accusative: на три проце́нта."
+      },
+      {
+       "en": "Twice as many tourists come in summer.",
+       "x": "Ле́том приезжа́ет вдво́е бо́льше тури́стов.",
+       "alts": [
+        "Ле́том тури́стов приезжа́ет в два ра́за бо́льше.",
+        "Ле́том приезжа́ет в два ра́за бо́льше тури́стов.",
+        "Ле́том тури́стов приезжа́ет вдво́е бо́льше."
+       ],
+       "why": "вдво́е бо́льше or в два ра́за бо́льше."
+      },
+      {
+       "en": "The concentration is three times the norm.",
+       "x": "Концентра́ция превыша́ет но́рму в три ра́за.",
+       "alts": [
+        "Концентра́ция в три ра́за превыша́ет но́рму.",
+        "Концентра́ция в три ра́за вы́ше но́рмы."
+       ],
+       "why": "превыша́ть + accusative, в три ра́за."
+      },
+      {
+       "en": "Everything is within the norm.",
+       "x": "Всё в преде́лах но́рмы.",
+       "alts": [],
+       "why": "в преде́лах но́рмы."
+      },
+      {
+       "en": "Two and a half per cent.",
+       "x": "Два с полови́ной проце́нта.",
+       "alts": [
+        "Две це́лых пять деся́тых проце́нта."
+       ],
+       "why": "After a fraction: проце́нта."
+      },
+      {
+       "en": "Two thirds of the houses.",
+       "x": "Две тре́тьих домо́в.",
+       "alts": [
+        "Две тре́ти домо́в."
+       ],
+       "why": "две тре́тьих + genitive."
+      },
+      {
+       "en": "The number of guests fell from five hundred to three hundred.",
+       "x": "Число́ госте́й сократи́лось с пятисо́т до трёхсо́т.",
+       "alts": [
+        "Число́ госте́й уме́ньшилось с пятисо́т до трёхсо́т.",
+        "Число́ госте́й упа́ло с пятисо́т до трёхсо́т."
+       ],
+       "why": "с + genitive до + genitive."
+      },
+      {
+       "en": "Tourism's share is a third.",
+       "x": "До́ля тури́зма составля́ет треть.",
+       "alts": [
+        "До́ля тури́зма составля́ет одну́ треть.",
+        "До́ля тури́зма составля́ет одну́ тре́тью."
+       ],
+       "why": "составля́ть + accusative: треть."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Emma's notes",
+     "help": "Emma's first notes on her results, written fast. One mistake in each line: put it right.",
+     "items": [
+      {
+       "bad": "Две тре́тьи домо́в на берегу́ не име́ют очи́стки.",
+       "x": "Две тре́тьих домо́в на берегу́ не име́ют очи́стки.",
+       "alts": [
+        "Две тре́ти домо́в на берегу́ не име́ют очи́стки."
+       ],
+       "en": "Two thirds of the houses on the shore have no treatment.",
+       "why": "две тре́тьих, genitive plural."
+      },
+      {
+       "bad": "За год содержа́ние азо́та вы́росло на два с полови́ной проце́нтов.",
+       "x": "За год содержа́ние азо́та вы́росло на два с полови́ной проце́нта.",
+       "en": "Over the year the nitrogen content rose by two and a half per cent.",
+       "why": "After a fraction: проце́нта."
+      },
+      {
+       "bad": "По да́нным администра́ции, число́ госте́й за год вы́росло в пять проце́нтов.",
+       "x": "По да́нным администра́ции, число́ госте́й за год вы́росло на пять проце́нтов.",
+       "en": "According to the administration, the number of guests grew by five per cent in a year.",
+       "why": "The difference: на, not в."
+      },
+      {
+       "bad": "В то́чке 9 концентра́ция фо́сфора превыша́ет но́рму в 2.5 ра́за.",
+       "x": "В то́чке 9 концентра́ция фо́сфора превыша́ет но́рму в 2,5 ра́за.",
+       "en": "At point 9 the concentration of phosphorus is 2.5 times the norm.",
+       "why": "Russian writes a comma: 2,5."
+      },
+      {
+       "bad": "Нас бы́ло три: я, Баи́р Доржи́евич и Ми́ша.",
+       "x": "Нас бы́ло тро́е: я, Баи́р Доржи́евич и Ми́ша.",
+       "en": "There were three of us: me, Bair Dorzhievich and Misha.",
+       "why": "A group of people: тро́е."
+      },
+      {
+       "bad": "О́ба то́чки нахо́дятся у ста́рых гостевы́х домо́в.",
+       "x": "О́бе то́чки нахо́дятся у ста́рых гостевы́х домо́в.",
+       "en": "Both points are by the old guesthouses.",
+       "why": "то́чка is feminine: о́бе."
+      },
+      {
+       "bad": "Э́тот ана́лиз ну́жно доба́вить к две́сти про́бам из архи́ва ста́нции.",
+       "x": "Э́тот ана́лиз ну́жно доба́вить к двумста́м про́бам из архи́ва ста́нции.",
+       "en": "This analysis has to be added to the two hundred samples in the station's archive.",
+       "why": "Dative: к двумста́м."
+      },
+      {
+       "bad": "Все про́бы уже́ проанализи́ровались в лаборато́рии.",
+       "x": "Все про́бы уже́ проанализи́рованы в лаборато́рии.",
+       "en": "All the samples have already been analysed in the laboratory.",
+       "why": "A result: the short participle (B2 12)."
+      },
+      {
+       "bad": "По слова́м Баи́р Доржи́евич, ста́рые сто́ки иду́т пря́мо в бу́хту.",
+       "x": "По слова́м Баи́ра Доржи́евича, ста́рые сто́ки иду́т пря́мо в бу́хту.",
+       "en": "According to Bair Dorzhievich, the old outflows go straight into the bay.",
+       "why": "по слова́м + genitive (B2 12)."
+      },
+      {
+       "bad": "В то́чке 7 фо́сфор превыша́ет допусти́мого у́ровня в три ра́за.",
+       "x": "В то́чке 7 фо́сфор превыша́ет допусти́мый у́ровень в три ра́за.",
+       "en": "At point 7 phosphorus is three times the permissible level.",
+       "why": "превыша́ть + accusative, not genitive."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about figures from your town, school or work: use a fraction or a percentage, and say how a figure has changed (на, в ... ра́за, с ... до).",
+       "checks": [
+        {
+         "label": "at least three sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "a fraction or a percentage (треть, полови́на, проце́нт)",
+         "type": "regex",
+         "pattern": "проце́?нт|тре́?ть|тре́?ти|полови́?н|че́?тверт|тре́?тьих|деся́?тых|полтора́?",
+         "flags": "iu"
+        },
+        {
+         "label": "a change (вы́рос, уме́ньшился, в два ра́за, вдво́е)",
+         "type": "regex",
+         "pattern": "вы́?рос|увели́?чи|уме́?ньши|сократи́?|сни́?зи|удво́?и|упа́?л|ра́?за?(?![а-яё])|вдво́?е|втро́?е",
+         "flags": "iu"
+        }
+       ],
+       "model": "В на́шем го́роде о́коло ста ты́сяч жи́телей. За де́сять лет населе́ние уме́ньшилось на пять проце́нтов, потому́ что молодёжь уезжа́ет. Зато́ число́ тури́стов вы́росло вдво́е. Сейча́с тури́зм даёт го́роду почти́ треть дохо́дов."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-13-l3",
+   "title": "The bay in figures: statistics and the economy",
+   "canDo": "describe a table or a chart, say where a figure comes from and how sure it is, and talk about the economy and the water of a small place",
+   "intro": "A figure means little without its source, its year and its margin of error. This lesson: the phrases for describing a table or a chart, the ways of saying how sure a figure is, units read out in full, and the words for the economy and the water of a village that lives on its visitors.",
+   "words": [
+    {
+     "x": "стати́стика",
+     "en": "statistics"
+    },
+    {
+     "x": "диагра́мма",
+     "en": "chart, diagram"
+    },
+    {
+     "x": "тенде́нция к + dat",
+     "en": "trend, tendency (towards)"
+    },
+    {
+     "x": "дина́мика",
+     "en": "change over time, trend"
+    },
+    {
+     "x": "вы́борка",
+     "en": "sample (in statistics)"
+    },
+    {
+     "x": "сток (pl сто́ки)",
+     "en": "outflow, drain; waste water"
+    },
+    {
+     "x": "азо́т",
+     "en": "nitrogen"
+    },
+    {
+     "x": "фо́сфор",
+     "en": "phosphorus"
+    },
+    {
+     "x": "миллигра́мм (gen pl миллигра́ммов)",
+     "en": "milligram"
+    },
+    {
+     "x": "объём",
+     "en": "volume, amount"
+    },
+    {
+     "x": "кубоме́тр",
+     "en": "cubic metre"
+    },
+    {
+     "x": "пе́репись (f)",
+     "en": "census"
+    },
+    {
+     "x": "потребле́ние",
+     "en": "consumption"
+    },
+    {
+     "x": "годово́й",
+     "en": "annual, a year's"
+    },
+    {
+     "x": "опро́с",
+     "en": "survey, poll"
+    },
+    {
+     "x": "сброс",
+     "en": "discharge (of waste water)"
+    },
+    {
+     "x": "пло́тность (f)",
+     "en": "density (пло́тность населе́ния)"
+    },
+    {
+     "x": "приро́ст",
+     "en": "growth, increase"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Describing a table or a chart"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Russian",
+      "English"
+     ],
+     "rows": [
+      [
+       "По да́нным пе́реписи, в посёлке прожива́ет ...",
+       "According to the census, ... live in the village."
+      ],
+      [
+       "На диагра́мме ви́дно, что ...",
+       "The chart shows that ..."
+      ],
+      [
+       "Как сле́дует из табли́цы, ...",
+       "As follows from the table, ..."
+      ],
+      [
+       "Пик прихо́дится на ию́ль.",
+       "The peak falls in July."
+      ],
+      [
+       "До́ля тури́зма составля́ет полови́ну.",
+       "Tourism's share is a half."
+      ],
+      [
+       "В сре́днем ...",
+       "On average ..."
+      ],
+      [
+       "Наблюда́ется тенде́нция к ро́сту (к сниже́нию).",
+       "There is an upward (a downward) trend."
+      ],
+      [
+       "положи́тельная, отрица́тельная дина́мика",
+       "a rise, a fall over time"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How sure is the figure?"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>приблизи́тельно, о́коло</i> + genitive: <i>о́коло ста челове́к</i>.",
+      "<i>поря́дка</i> + genitive, of the order of: <i>поря́дка ста ты́сяч</i>.",
+      "<i>с погре́шностью в</i> + accusative: <i>с погре́шностью в пять проце́нтов</i>.",
+      "<i>по предвари́тельным да́нным</i>: according to preliminary figures (B2 12).",
+      "Never give a figure without its source and its year: <i>по да́нным администра́ции на пе́рвое января́</i>."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Units read in full"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Written",
+      "Said"
+     ],
+     "rows": [
+      [
+       "0,3 мг/л",
+       "ноль це́лых три деся́тых миллигра́мма на литр"
+      ],
+      [
+       "3 м³",
+       "три кубоме́тра"
+      ],
+      [
+       "5 тыс. руб.",
+       "пять ты́сяч рубле́й"
+      ],
+      [
+       "2 млн",
+       "два миллио́на"
+      ],
+      [
+       "7 млрд",
+       "семь миллиа́рдов"
+      ],
+      [
+       "420 чел.",
+       "четы́реста два́дцать челове́к"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The economy and the water of a small place"
+    },
+    {
+     "t": "p",
+     "html": "Money: <i>дохо́ды</i> and <i>расхо́ды</i> (B2 10), <i>до́ля тури́зма в дохо́дах</i>, <i>в сезо́н</i> and <i>вне сезо́на</i>. Water: <i>потребле́ние воды́</i>, consumption; <i>сто́чные во́ды</i>, waste water; <i>сброс сто́чных вод в о́зеро</i>, discharge into the lake; <i>очистны́е сооруже́ния</i>, a treatment plant. People: <i>пло́тность населе́ния</i>, <i>приро́ст населе́ния</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "По да́нным администра́ции, в посёлке прожива́ет четы́реста два́дцать челове́к.",
+       "en": "According to the administration, four hundred and twenty people live in the village."
+      },
+      {
+       "x": "На диагра́мме ви́дно, что пик прихо́дится на ию́ль и а́вгуст.",
+       "en": "The chart shows that the peak falls in July and August."
+      },
+      {
+       "x": "В сре́днем гость остаётся на три дня.",
+       "en": "On average a guest stays for three days."
+      },
+      {
+       "x": "Ле́том посёлок потребля́ет поря́дка ста двадцати́ кубоме́тров воды́ в день.",
+       "en": "In summer the village uses of the order of a hundred and twenty cubic metres of water a day."
+      },
+      {
+       "x": "Опро́с проводи́лся с погре́шностью в пять проце́нтов.",
+       "en": "The survey had a margin of error of five per cent."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>На сре́днем</i> is wrong: <i>в сре́днем</i>.<br><i>Поря́дка сто ты́сяч</i> is wrong: <i>поря́дка ста ты́сяч</i>.<br><i>Три кубоме́тров</i> is wrong: <i>три кубоме́тра</i>.<br><i>Два́дцать оди́н проце́нтов</i> is wrong: after a number ending in <i>оди́н</i>, the singular, <i>два́дцать оди́н проце́нт</i>."
+    }
+   ],
+   "rules": [
+    "Name the source: по да́нным + gen, как сле́дует из + gen, на диагра́мме ви́дно, что ...",
+    "Say how sure: приблизи́тельно, о́коло + gen, поря́дка + gen, с погре́шностью в + acc, по предвари́тельным да́нным",
+    "Read units in full: мг/л миллигра́мм на литр, м³ кубоме́тр, тыс. ты́сяч, млн миллио́нов",
+    "в сре́днем, on average; пик прихо́дится на + acc; тенде́нция к ро́сту"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "___ сре́днем оди́н гость тра́тит ты́сячу рубле́й в день.",
+       "en": "On average one guest spends a thousand roubles a day.",
+       "options": [
+        "В",
+        "На",
+        "По"
+       ],
+       "answer": 0,
+       "why": "в сре́днем: on average."
+      },
+      {
+       "q": "В посёлке живёт поря́дка ___ челове́к.",
+       "en": "Of the order of four hundred people live in the village.",
+       "options": [
+        "четы́реста",
+        "четырёхсо́т",
+        "четырьмяста́ми"
+       ],
+       "answer": 1,
+       "why": "поря́дка + genitive: четырёхсо́т."
+      },
+      {
+       "q": "За́втра привезу́т три ___ воды́.",
+       "en": "Three cubic metres of water will be brought tomorrow.",
+       "options": [
+        "кубоме́тра",
+        "кубоме́тров",
+        "кубоме́тр"
+       ],
+       "answer": 0,
+       "why": "After три: genitive singular."
+      },
+      {
+       "q": "Пик сезо́на ___ на ию́ль.",
+       "en": "The peak of the season falls in July.",
+       "options": [
+        "прихо́дит",
+        "прихо́дится",
+        "прихо́дят"
+       ],
+       "answer": 1,
+       "why": "прихо́дится на + accusative: falls in."
+      },
+      {
+       "q": "За год цена́ вы́росла на два́дцать оди́н ___.",
+       "en": "Over the year the price rose by twenty-one per cent.",
+       "options": [
+        "проце́нт",
+        "проце́нта",
+        "проце́нтов"
+       ],
+       "answer": 0,
+       "why": "A number ending in оди́н: the singular."
+      },
+      {
+       "x": "По предвари́тельным да́нным, число́ госте́й не измени́лось.",
+       "q": "Что мо́жно сказа́ть об э́тих да́нных?",
+       "en": "What can be said about these figures?",
+       "options": [
+        "Они́ оконча́тельные.",
+        "Они́ ещё мо́гут измени́ться.",
+        "Их никто́ никогда́ не проверя́л."
+       ],
+       "optionsEn": [
+        "They are final.",
+        "They may still change.",
+        "Nobody has ever checked them."
+       ],
+       "answer": 1,
+       "why": "предвари́тельный: not yet final."
+      },
+      {
+       "x": "Погре́шность опро́са составля́ет три проце́нта.",
+       "q": "Что э́то зна́чит?",
+       "en": "What does this mean?",
+       "options": [
+        "Ци́фры то́чны плюс-ми́нус три проце́нта.",
+        "Три проце́нта люде́й отказа́лись отвеча́ть на вопро́сы.",
+        "В отве́тах бы́ло три оши́бки."
+       ],
+       "optionsEn": [
+        "The figures are right to within three per cent either way.",
+        "Three per cent of people refused to answer the questions.",
+        "There were three mistakes in the answers."
+       ],
+       "answer": 0,
+       "why": "погре́шность: margin of error."
+      },
+      {
+       "x": "Как сле́дует из табли́цы, ле́том потребле́ние воды́ удва́ивается.",
+       "q": "Что пока́зывает табли́ца?",
+       "en": "What does the table show?",
+       "options": [
+        "Ле́том во́ду расхо́дуют вдво́е ме́ньше.",
+        "Ле́том во́ду расхо́дуют вдво́е бо́льше.",
+        "Зимо́й воды́ не хвата́ет."
+       ],
+       "optionsEn": [
+        "In summer half as much water is used.",
+        "In summer twice as much water is used.",
+        "In winter there isn't enough water."
+       ],
+       "answer": 1,
+       "why": "удва́иваться: to double."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Tables and charts",
+     "help": "Put the word in brackets in the form that fits.",
+     "items": [
+      {
+       "q": "По да́нным ___, в посёлке прожива́ет четы́реста два́дцать челове́к. (пе́репись)",
+       "x": "пе́реписи",
+       "en": "According to the census, four hundred and twenty people live in the village.",
+       "why": "по да́нным + genitive."
+      },
+      {
+       "q": "Наблюда́ется тенде́нция к ___. (рост)",
+       "x": "ро́сту",
+       "en": "There is an upward trend.",
+       "why": "тенде́нция к + dative."
+      },
+      {
+       "q": "Посёлок потребля́ет поря́дка ___ кубоме́тров воды́ в день. (сто)",
+       "x": "ста",
+       "en": "The village uses of the order of a hundred cubic metres of water a day.",
+       "why": "поря́дка + genitive: ста."
+      },
+      {
+       "q": "Как сле́дует из ___, ле́том госте́й в пять раз бо́льше. (диагра́мма)",
+       "x": "диагра́ммы",
+       "en": "As follows from the chart, there are five times as many guests in summer.",
+       "why": "как сле́дует из + genitive."
+      },
+      {
+       "q": "Сброс сто́чных ___ в о́зеро запрещён. (во́ды)",
+       "x": "вод",
+       "en": "Discharging waste water into the lake is forbidden.",
+       "why": "Genitive plural: сто́чных вод."
+      },
+      {
+       "q": "В вы́борку вошли́ три́ста ___. (семья́)",
+       "x": "семе́й",
+       "en": "Three hundred families were included in the sample.",
+       "why": "After три́ста: genitive plural, семе́й."
+      },
+      {
+       "q": "Годово́й приро́ст населе́ния соста́вил полтора́ ___. (проце́нт)",
+       "x": "проце́нта",
+       "en": "Annual population growth was one and a half per cent.",
+       "why": "After полтора́: genitive singular."
+      },
+      {
+       "q": "В ___ оди́н тури́ст тра́тит три ты́сячи рубле́й в день. (сре́днее)",
+       "x": "сре́днем",
+       "en": "On average one tourist spends three thousand roubles a day.",
+       "why": "в сре́днем."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "Answer in Russian. Write the numbers in words.",
+     "items": [
+      {
+       "en": "On average a guest stays for three days.",
+       "x": "В сре́днем гость остаётся на три дня.",
+       "alts": [
+        "В сре́днем гость остаётся три дня.",
+        "В сре́днем гость прожива́ет три дня."
+       ],
+       "why": "в сре́днем."
+      },
+      {
+       "en": "According to the census, four hundred and twenty people live in the village.",
+       "x": "По да́нным пе́реписи, в посёлке живёт четы́реста два́дцать челове́к.",
+       "alts": [
+        "По да́нным пе́реписи, в посёлке прожива́ет четы́реста два́дцать челове́к.",
+        "По да́нным пе́реписи, в посёлке живу́т четы́реста два́дцать челове́к.",
+        "По да́нным пе́реписи, в посёлке четы́реста два́дцать жи́телей."
+       ],
+       "why": "по да́нным пе́реписи."
+      },
+      {
+       "en": "The chart shows that the peak falls in August.",
+       "x": "На диагра́мме ви́дно, что пик прихо́дится на а́вгуст.",
+       "alts": [
+        "Из диагра́ммы ви́дно, что пик прихо́дится на а́вгуст.",
+        "Как сле́дует из диагра́ммы, пик прихо́дится на а́вгуст."
+       ],
+       "why": "пик прихо́дится на + accusative."
+      },
+      {
+       "en": "There is an upward trend.",
+       "x": "Наблюда́ется тенде́нция к ро́сту.",
+       "alts": [
+        "Есть тенде́нция к ро́сту."
+       ],
+       "why": "тенде́нция к ро́сту."
+      },
+      {
+       "en": "The village uses about a hundred cubic metres of water a day.",
+       "x": "Посёлок потребля́ет о́коло ста кубоме́тров воды́ в день.",
+       "alts": [
+        "Посёлок потребля́ет поря́дка ста кубоме́тров воды́ в день.",
+        "Посёлок расхо́дует о́коло ста кубоме́тров воды́ в день.",
+        "Посёлок потребля́ет приме́рно сто кубоме́тров воды́ в день."
+       ],
+       "why": "о́коло + genitive: ста кубоме́тров."
+      },
+      {
+       "en": "Waste water goes straight into the lake.",
+       "x": "Сто́чные во́ды иду́т пря́мо в о́зеро.",
+       "alts": [
+        "Сто́чные во́ды попада́ют пря́мо в о́зеро.",
+        "Сто́чные во́ды сбра́сываются пря́мо в о́зеро."
+       ],
+       "why": "сто́чные во́ды."
+      },
+      {
+       "en": "The margin of error is five per cent.",
+       "x": "Погре́шность составля́ет пять проце́нтов.",
+       "alts": [
+        "Погре́шность пять проце́нтов."
+       ],
+       "why": "составля́ть + accusative."
+      },
+      {
+       "en": "Tourism's share of the income is a half.",
+       "x": "До́ля тури́зма в дохо́дах составля́ет полови́ну.",
+       "alts": [
+        "До́ля тури́зма в дохо́дах составля́ет пятьдеся́т проце́нтов."
+       ],
+       "why": "до́ля ... в дохо́дах."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Back again",
+     "help": "Put the word in brackets in the form that fits.",
+     "items": [
+      {
+       "q": "___ слу́шаний назна́чено на ию́нь. (провести́, as a noun)",
+       "x": "Проведе́ние",
+       "en": "The hearing is set for June.",
+       "why": "The verbal noun of провести́ (B2 12)."
+      },
+      {
+       "q": "Да́нные на са́йте ___ раз в год. (обновля́ть)",
+       "x": "обновля́ются",
+       "en": "The figures on the site are updated once a year.",
+       "why": "A regular process: the passive in -ся (B2 12)."
+      },
+      {
+       "q": "Прошу́ ___ мне ко́пию табли́цы. (предоставля́ть / предоста́вить)",
+       "x": "предоста́вить",
+       "en": "I request a copy of the table.",
+       "why": "Official style: прошу́ + perfective infinitive (B2 11)."
+      },
+      {
+       "q": "___ плохо́й пого́ды вы́ход на ло́дке перенесён. (ввиду́ / благодаря́)",
+       "x": "Ввиду́",
+       "en": "In view of the bad weather, the boat trip has been postponed.",
+       "why": "A formal cause: ввиду́ + genitive (B2 10)."
+      },
+      {
+       "q": "Гостевы́е дома́, ___ до девяно́стых годо́в, не име́ют очи́стки. (постро́ить)",
+       "x": "постро́енные",
+       "en": "The guesthouses built before the nineties have no treatment.",
+       "why": "A past passive participle, agreeing with дома́ (B2 1)."
+      },
+      {
+       "q": "Пе́рвое ___ в две ты́сячи два́дцать восьмо́м году́ пришло́сь на суббо́ту. (апре́ль)",
+       "x": "апре́ля",
+       "en": "The first of April 2028 fell on a Saturday.",
+       "why": "The month after a date is genitive."
+      },
+      {
+       "q": "Баи́р Доржи́евич явля́ется ___ ста́нции. (руководи́тель)",
+       "x": "руководи́телем",
+       "en": "Bair Dorzhievich is the head of the station.",
+       "why": "явля́ться + instrumental (B2 11)."
+      },
+      {
+       "q": "В связи́ с ___ ро́стом числа́ госте́й посёлку нужна́ но́вая очи́стка. (бы́стрый)",
+       "x": "бы́стрым",
+       "en": "In connection with the rapid growth in the number of guests, the village needs new treatment.",
+       "why": "в связи́ с + instrumental (B2 10)."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about figures you know for your town or region: where they come from, what the trend is, and how sure they are.",
+       "checks": [
+        {
+         "label": "at least three sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "a source (по да́нным, как сле́дует из)",
+         "type": "regex",
+         "pattern": "по да́?нным|как сле́?дует|согла́?сно|по оце́?нк|по слова́?м",
+         "flags": "iu"
+        },
+        {
+         "label": "how sure or an average (о́коло, поря́дка, в сре́днем, тенде́нция)",
+         "type": "regex",
+         "pattern": "в сре́?днем|приблизи́?тельно|поря́?дка|о́?коло|приме́?рно|погре́?шност|тенде́?нци",
+         "flags": "iu"
+        }
+       ],
+       "model": "По да́нным пе́реписи, в на́шем го́роде прожива́ет поря́дка пяти́десяти ты́сяч челове́к. За де́сять лет населе́ние сократи́лось приблизи́тельно на шесть проце́нтов. В сре́днем семья́ тра́тит на кварти́ру о́коло тре́ти дохо́дов. Как сле́дует из э́тих цифр, молодёжь уезжа́ет, и тенде́нция пока́ не меня́ется."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-13-s1",
+   "title": "Figures aren't afraid of a month",
+   "band": "B2",
+   "recap": "At the end of March the answer came: the hearing would be held in the village club on 17 June. At the residents' meeting Gleb presented the project, a hundred and twenty jobs, sixty of them all year round; old Semyon Pavlovich asked who would check the treatment plant, and Gleb said honestly that he didn't know. That week the results of Emma's winter samples came, and at midnight Bair Dorzhievich told her to look at points seven and nine.",
+   "cast": [
+    [
+     "Э́мма",
+     "a botanist from Dublin, in her year at the station"
+    ],
+    [
+     "Баи́р Доржи́евич",
+     "the head of the station"
+    ],
+    [
+     "Секрета́рь",
+     "the secretary at the village administration"
+    ],
+    [
+     "На́дя",
+     "Tamara Ilyinichna's daughter, the nurse at the medical post"
+    ],
+    [
+     "Тама́ра Ильи́нична",
+     "keeps the guesthouse where Emma lives"
+    ],
+    [
+     "Ми́ша",
+     "Nadya's son, sixteen"
+    ],
+    [
+     "Глеб",
+     "the hotel company's project manager"
+    ],
+    [
+     "Ли́да",
+     "Emma's old friend in Tomsk"
+    ]
+   ],
+   "paras": [
+    [
+     {
+      "x": "В нача́ле апре́ля лёд в бу́хте посере́л и стал ры́хлым, как мо́крый са́хар.",
+      "en": "At the beginning of April the ice in the bay turned grey and grew loose, like wet sugar."
+     },
+     {
+      "x": "По ноча́м он треща́л и вздыха́л, а у прича́ла появи́лась у́зкая поло́ска чёрной воды́.",
+      "en": "At night it cracked and sighed, and by the pier a narrow strip of black water appeared."
+     },
+     {
+      "x": "На лёд уже́ никто́ не ходи́л, да́же ста́рые рыбаки́.",
+      "en": "Nobody went out onto the ice any more, not even the old fishermen."
+     },
+     {
+      "x": "Ледо́вую перепра́ву закры́ли ещё в конце́ ма́рта.",
+      "en": "The ice road had been closed at the end of March."
+     },
+     {
+      "x": "Э́мма почти́ неде́лю не выходи́ла из лаборато́рии: она́ сиде́ла над свои́ми ци́фрами.",
+      "en": "For almost a week Emma hardly left the laboratory: she sat over her figures."
+     }
+    ],
+    [
+     {
+      "x": "Зимо́й она́ взяла́ про́бы из лу́нок во льду в двена́дцати то́чках бу́хты.",
+      "en": "In winter she had taken samples through holes in the ice at twelve points in the bay."
+     },
+     {
+      "x": "Три то́чки из двена́дцати оказа́лись чи́стыми.",
+      "en": "Three points out of twelve turned out to be clean."
+     },
+     {
+      "x": "В остальны́х девяти́ азо́та и фо́сфора бы́ло бо́льше, чем должно́ быть, а в седьмо́й и девя́той концентра́ция фо́сфора превыша́ла но́рму в два с полови́ной, в три ра́за.",
+      "en": "At the other nine there was more nitrogen and phosphorus than there should be, and at the seventh and the ninth the concentration of phosphorus was two and a half to three times the norm."
+     },
+     {
+      "x": "А тре́тья то́чка, под са́мым мы́сом, где компа́ния хоте́ла стро́ить оте́ль, была́ в преде́лах но́рмы.",
+      "en": "And point three, right under the cape where the company wanted to build the hotel, was within the norm."
+     },
+     {
+      "x": "Э́мма прове́рила э́ту ци́фру три ра́за.",
+      "en": "Emma checked that figure three times."
+     }
+    ],
+    [
+     {
+      "x": "Ве́чером Баи́р Доржи́евич сел ря́дом с ней над ка́ртой бу́хты.",
+      "en": "In the evening Bair Dorzhievich sat down beside her over the map of the bay."
+     },
+     {
+      "x": "Он до́лго молча́л, а пото́м заговори́л, ме́дленно и не гля́дя на неё.",
+      "en": "He was silent for a long time, and then began to speak, slowly and without looking at her."
+     },
+     {
+      "x": "В седьмо́й и девя́той то́чках в бу́хту выхо́дят сто́ки пяти́ са́мых ста́рых гостевы́х домо́в.",
+      "en": "At points seven and nine the outflows of the five oldest guesthouses run into the bay."
+     },
+     {
+      "x": "Тру́бы к воде́ там проложи́ли давно́, когда́ никаки́х пра́вил ещё не́ было.",
+      "en": "The pipes to the water there were laid long ago, when there were no rules yet."
+     },
+     {
+      "x": "«Оди́н из э́тих пяти́ домо́в принадлежи́т Тама́ре Ильи́ничне», сказа́л он.",
+      "en": "\"One of those five houses is Tamara Ilyinichna's,\" he said."
+     },
+     {
+      "x": "Э́мма ничего́ не отве́тила: она́ жила́ в э́том до́ме с сентября́.",
+      "en": "Emma said nothing: she had been living in that house since September."
+     }
+    ],
+    [
+     {
+      "x": "На сле́дующий день она́ пошла́ в администра́цию и попроси́ла ци́фры по посёлку.",
+      "en": "The next day she went to the administration and asked for the figures for the village."
+     },
+     {
+      "x": "Секрета́рь, споко́йная же́нщина с очка́ми на цепо́чке, дала́ ей табли́цу и предупреди́ла, что не́которые ци́фры приблизи́тельные.",
+      "en": "The secretary, a calm woman with glasses on a chain, gave her a table and warned her that some of the figures were approximate."
+     },
+     {
+      "x": "Посёлок насчи́тывал сто со́рок два двора́ и четы́реста два́дцать жи́телей.",
+      "en": "The village numbered a hundred and forty-two households and four hundred and twenty residents."
+     },
+     {
+      "x": "Э́мма перепи́сывала ци́фры в тетра́дь, и с ка́ждой строко́й ей станови́лось всё ху́же.",
+      "en": "Emma copied the figures into her notebook, and with every line she felt worse."
+     },
+     {
+      "x": "У двух трете́й домо́в не́ было норма́льной очи́стки.",
+      "en": "Two thirds of the houses had no proper treatment."
+     },
+     {
+      "x": "Гостевы́е дома́ составля́ли треть всех домо́в, но ле́том, когда́ населе́ние посёлка удва́ивалось, они́ потребля́ли полови́ну всей воды́.",
+      "en": "The guesthouses made up a third of all the houses, but in summer, when the village's population doubled, they used half of all the water."
+     }
+    ],
+    [
+     {
+      "x": "Ве́чером На́дя сиде́ла с ма́терью на ку́хне над счета́ми гостево́го до́ма.",
+      "en": "In the evening Nadya sat with her mother in the kitchen over the guesthouse accounts."
+     },
+     {
+      "x": "Э́мма как бы ме́жду про́чим спроси́ла, когда́ у них са́мый большо́й дохо́д.",
+      "en": "Emma asked, as if in passing, when their income was biggest."
+     },
+     {
+      "x": "«Ию́ль и а́вгуст, коне́чно», отве́тила На́дя, не поднима́я головы́.",
+      "en": "\"July and August, of course,\" Nadya answered without raising her head."
+     },
+     {
+      "x": "«Две тре́ти всего́, что мы зараба́тываем за год. Е́сли ле́том тури́сты не прие́дут, зимо́й нам не́ на что бу́дет жить.»",
+      "en": "\"Two thirds of everything we earn in a year. If the tourists don't come in summer, we'll have nothing to live on in winter.\""
+     },
+     {
+      "x": "Она́ не спроси́ла, заче́м Э́мме э́то знать.",
+      "en": "She didn't ask why Emma wanted to know."
+     },
+     {
+      "x": "Тама́ра Ильи́нична счита́ла что-то на ста́ром калькуля́торе и молча́ла.",
+      "en": "Tamara Ilyinichna was adding something up on an old calculator and said nothing."
+     }
+    ],
+    [
+     {
+      "x": "В четве́рг Ми́ша принёс на ста́нцию ста́рую ка́рту посёлка из краеве́дческого кабине́та в шко́ле.",
+      "en": "On Thursday Misha brought an old map of the village to the station from the local history room at the school."
+     },
+     {
+      "x": "На ней от руки́ бы́ли нарисо́ваны все тру́бы, кото́рые шли к о́зеру.",
+      "en": "On it all the pipes that ran to the lake were drawn by hand."
+     },
+     {
+      "x": "Они́ сиде́ли над ней вдвоём весь ве́чер и счита́ли.",
+      "en": "The two of them sat over it all evening, counting."
+     },
+     {
+      "x": "Труб бы́ло оди́ннадцать, и пять из них выходи́ли в бу́хту и́менно там, где седьма́я и девя́тая то́чки.",
+      "en": "There were eleven pipes, and five of them came out into the bay exactly where points seven and nine are."
+     },
+     {
+      "x": "Ми́ша ни сло́ва не сказа́л ба́бушке, а Э́мма его́ об э́том и не проси́ла.",
+      "en": "Misha said not a word to his grandmother, and Emma didn't ask him to."
+     }
+    ],
+    [
+     {
+      "x": "В пя́тницу Э́мма пришла́ к Баи́ру Доржи́евичу с про́сьбой.",
+      "en": "On Friday Emma went to Bair Dorzhievich with a request."
+     },
+     {
+      "x": "«Да́йте мне ме́сяц. Когда́ бу́хта откро́ется, я возьму́ про́бы с ло́дки, и то́чек бу́дет вдво́е бо́льше.»",
+      "en": "\"Give me a month. When the bay opens, I'll take samples from the boat, and there will be twice as many points.\""
+     },
+     {
+      "x": "«Ци́фры должны́ быть таки́ми, что́бы в них никто́ не мог сомнева́ться.»",
+      "en": "\"The figures must be such that nobody can doubt them.\""
+     },
+     {
+      "x": "Баи́р Доржи́евич поду́мал и кивну́л.",
+      "en": "Bair Dorzhievich thought it over and nodded."
+     },
+     {
+      "x": "«Ци́фры не боя́тся ме́сяца», сказа́л он. «Лю́ди боя́тся цифр.»",
+      "en": "\"Figures aren't afraid of a month,\" he said. \"People are afraid of figures.\""
+     }
+    ],
+    [
+     {
+      "x": "В ту же ночь Э́мма откры́ла то́лстую па́пку, кото́рую Глеб оста́вил на ста́нции по́сле собра́ния, и прочита́ла прое́кт компа́нии страни́цу за страни́цей.",
+      "en": "That same night Emma opened the thick folder Gleb had left at the station after the meeting, and read the company's project page by page."
+     },
+     {
+      "x": "Очистны́е сооруже́ния должны́ бы́ли очища́ть девяно́сто во́семь проце́нтов: она́ всё пересчита́ла, и арифме́тика была́ ве́рной.",
+      "en": "The treatment plant was to remove ninety-eight per cent: she worked it all out again, and the arithmetic was right."
+     },
+     {
+      "x": "Но на сороково́й страни́це, в гра́фике рабо́т, очистны́е стоя́ли после́дними: четвёртый эта́п из четырёх.",
+      "en": "But on page forty, in the work schedule, the treatment plant came last: the fourth stage out of four."
+     },
+     {
+      "x": "Э́мма загну́ла у́гол страни́цы и до́лго не могла́ реши́ть, что с э́тим де́лать.",
+      "en": "Emma turned down the corner of the page and for a long time could not decide what to do about it."
+     },
+     {
+      "x": "Пото́м она́ написа́ла Ли́де: «Я никогда́ ра́ньше не боя́лась цифр. А тепе́рь бою́сь.»",
+      "en": "Then she wrote to Lida: \"I've never been afraid of figures before. And now I am.\""
+     },
+     {
+      "x": "Письмо́ она́ так и не отпра́вила.",
+      "en": "She never sent the letter."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "посере́ть (pf)",
+     "en": "to turn grey"
+    },
+    {
+     "x": "ры́хлый",
+     "en": "loose, crumbly"
+    },
+    {
+     "x": "поло́ска",
+     "en": "strip"
+    },
+    {
+     "x": "заговори́ть (pf)",
+     "en": "to begin to speak"
+    },
+    {
+     "x": "проложи́ть (pf)",
+     "en": "to lay (pipes, a road)"
+    },
+    {
+     "x": "цепо́чка",
+     "en": "(little) chain"
+    },
+    {
+     "x": "строка́ (instr строко́й)",
+     "en": "line (of writing)"
+    },
+    {
+     "x": "счета́ (pl)",
+     "en": "here: accounts"
+    },
+    {
+     "x": "как бы ме́жду про́чим",
+     "en": "as if in passing"
+    },
+    {
+     "x": "пересчита́ть (pf)",
+     "en": "to count again, check the sums"
+    },
+    {
+     "x": "эта́п",
+     "en": "stage"
+    },
+    {
+     "x": "загну́ть у́гол (pf)",
+     "en": "to turn down a corner"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Каки́м был лёд в бу́хте в нача́ле апре́ля?",
+     "en": "What was the ice in the bay like at the beginning of April?",
+     "options": [
+      "се́рым и ры́хлым",
+      "то́лстым и прозра́чным",
+      "его́ уже́ совсе́м не́ было"
+     ],
+     "optionsEn": [
+      "grey and loose",
+      "thick and clear",
+      "there was no ice left at all"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ско́лько то́чек из двена́дцати оказа́лись чи́стыми?",
+     "en": "How many points out of twelve turned out to be clean?",
+     "options": [
+      "де́вять",
+      "три",
+      "семь"
+     ],
+     "optionsEn": [
+      "nine",
+      "three",
+      "seven"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что Э́мма узна́ла о тре́тьей то́чке, под мы́сом?",
+     "en": "What did Emma find out about point three, under the cape?",
+     "options": [
+      "Там всё в преде́лах но́рмы.",
+      "Там фо́сфора бо́льше всего́.",
+      "Там про́бы взять не удало́сь."
+     ],
+     "optionsEn": [
+      "Everything there is within the norm.",
+      "There is most phosphorus there.",
+      "It wasn't possible to take samples there."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Отку́да в седьму́ю и девя́тую то́чки попада́ют сто́ки?",
+     "en": "Where does the waste water at points seven and nine come from?",
+     "options": [
+      "со строи́тельной площа́дки на мысу́",
+      "из пяти́ ста́рых домо́в",
+      "с ло́док у прича́ла"
+     ],
+     "optionsEn": [
+      "from the building site on the cape",
+      "from five old houses",
+      "from the boats by the pier"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ско́лько воды́ ле́том потребля́ют гостевы́е дома́?",
+     "en": "How much of the water do the guesthouses use in summer?",
+     "options": [
+      "треть",
+      "две тре́ти",
+      "полови́ну"
+     ],
+     "optionsEn": [
+      "a third",
+      "two thirds",
+      "half"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Почему́ ле́то так ва́жно для семьи́ На́ди?",
+     "en": "Why is summer so important for Nadya's family?",
+     "options": [
+      "Ле́то даёт две тре́тьих дохо́да.",
+      "Ле́том её зарпла́та в медпу́нкте вы́ше.",
+      "Ле́том це́ны в магази́не ни́же."
+     ],
+     "optionsEn": [
+      "Summer brings two thirds of the income.",
+      "In summer her pay at the medical post is higher.",
+      "In summer prices in the shop are lower."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Что Э́мма попроси́ла у Баи́ра Доржи́евича?",
+     "en": "What did Emma ask Bair Dorzhievich for?",
+     "options": [
+      "разреше́ние показа́ть ци́фры Гле́бу",
+      "ме́сяц на но́вые про́бы",
+      "ло́дку до Ирку́тска"
+     ],
+     "optionsEn": [
+      "permission to show the figures to Gleb",
+      "a month for new samples",
+      "the boat to get to Irkutsk"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что Э́мма нашла́ на сороково́й страни́це прое́кта?",
+     "en": "What did Emma find on page forty of the project?",
+     "options": [
+      "Очистны́е очища́ют то́лько полови́ну сто́ков.",
+      "Оте́ль бу́дет вдво́е бо́льше.",
+      "Очистны́е постро́ят в после́днюю о́чередь."
+     ],
+     "optionsEn": [
+      "The treatment plant cleans only half of the waste water.",
+      "The hotel will be twice as big.",
+      "The treatment plant will be built last."
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-13-t1",
+   "title": "Sosnovy Mys in figures",
+   "band": "B2",
+   "paras": [
+    [
+     {
+      "x": "Сосно́вый Мыс в ци́фрах",
+      "en": "Sosnovy Mys in figures"
+     },
+     {
+      "x": "На э́той страни́це администра́ция посёлка публику́ет основны́е ци́фры о жи́зни посёлка.",
+      "en": "On this page the village administration publishes the main figures on life in the village."
+     },
+     {
+      "x": "Да́нные обновля́ются раз в год, по состоя́нию на пе́рвое января́.",
+      "en": "The figures are updated once a year, as at the first of January."
+     }
+    ],
+    [
+     {
+      "x": "Населе́ние",
+      "en": "Population"
+     },
+     {
+      "x": "По да́нным пе́реписи населе́ния 2010 го́да, в посёлке прожива́ло 560 челове́к, а по да́нным пе́реписи 2020 го́да, 445.",
+      "en": "According to the 2010 census, 560 people lived in the village, and according to the 2020 census, 445."
+     },
+     {
+      "x": "Таки́м о́бразом, за де́сять лет населе́ние сократи́лось на 115 челове́к, то есть приблизи́тельно на пя́тую часть.",
+      "en": "So in ten years the population fell by 115 people, that is, by about a fifth."
+     },
+     {
+      "x": "На 1 января́ 2028 го́да, по да́нным похозя́йственного учёта, в посёлке прожива́ет 420 челове́к; бо́лее полови́ны из них ста́рше шести́десяти лет.",
+      "en": "As at 1 January 2028, according to the household register, 420 people live in the village; more than half of them are over sixty."
+     }
+    ],
+    [
+     {
+      "x": "Дворы́ и гостевы́е дома́",
+      "en": "Households and guesthouses"
+     },
+     {
+      "x": "Посёлок насчи́тывает 142 двора́.",
+      "en": "The village has 142 households."
+     },
+     {
+      "x": "Госте́й принима́ют 47 дворо́в, то есть ка́ждый тре́тий; в них 380 мест.",
+      "en": "47 households, that is, every third one, take in guests; they have 380 beds."
+     },
+     {
+      "x": "За де́сять лет число́ гостевы́х домо́в удво́илось.",
+      "en": "In ten years the number of guesthouses has doubled."
+     }
+    ],
+    [
+     {
+      "x": "Тури́зм",
+      "en": "Tourism"
+     },
+     {
+      "x": "В сезо́н 2027 го́да посёлок при́нял о́коло шести́ ты́сяч госте́й, из них две тре́тьих в ию́ле и а́вгусте.",
+      "en": "In the 2027 season the village received about six thousand guests, two thirds of them in July and August."
+     },
+     {
+      "x": "Бо́льше всего́ госте́й приезжа́ет из Ирку́тска, Новосиби́рска и Москвы́.",
+      "en": "Most guests come from Irkutsk, Novosibirsk and Moscow."
+     },
+     {
+      "x": "В сре́днем гость остаётся в посёлке на три дня.",
+      "en": "On average a guest stays in the village for three days."
+     },
+     {
+      "x": "По да́нным опро́са жи́телей, до́ля тури́зма в дохо́дах семе́й посёлка составля́ет о́коло полови́ны.",
+      "en": "According to a survey of residents, tourism's share of the income of the village's families is about a half."
+     }
+    ],
+    [
+     {
+      "x": "Рабо́та",
+      "en": "Work"
+     },
+     {
+      "x": "В посёлке рабо́тают шко́ла, медпу́нкт, магази́н, кафе́ и нау́чная ста́нция.",
+      "en": "The village has a school, a medical post, a shop, a café and a research station."
+     },
+     {
+      "x": "Кру́глый год в посёлке рабо́тают о́коло семи́десяти челове́к; ле́том ещё приблизи́тельно сто челове́к нахо́дят рабо́ту в тури́зме.",
+      "en": "About seventy people work in the village all year round; in summer roughly a hundred more find work in tourism."
+     }
+    ],
+    [
+     {
+      "x": "Вода́",
+      "en": "Water"
+     },
+     {
+      "x": "Посёлок берёт во́ду из о́зера.",
+      "en": "The village takes its water from the lake."
+     },
+     {
+      "x": "Зимо́й потребле́ние воды́ составля́ет в сре́днем 60 кубоме́тров в су́тки, ле́том 120, то есть вдво́е бо́льше.",
+      "en": "In winter water consumption is on average 60 cubic metres a day, in summer 120, that is, twice as much."
+     },
+     {
+      "x": "Ле́том о́коло полови́ны всей воды́ потребля́ют гостевы́е дома́.",
+      "en": "In summer about half of all the water is used by the guesthouses."
+     },
+     {
+      "x": "Очистны́е сооруже́ния есть у 48 дворо́в, приблизи́тельно у тре́ти; остальны́е по́льзуются вы́гребными я́мами.",
+      "en": "48 households, about a third, have treatment systems; the rest use cesspits."
+     }
+    ],
+    [
+     {
+      "x": "Табли́ца. Основны́е показа́тели, 2017 и 2027 го́ды",
+      "en": "Table. Main figures, 2017 and 2027"
+     },
+     {
+      "x": "Населе́ние на коне́ц го́да, чел.: 505 и 420.",
+      "en": "Population at the end of the year: 505 and 420."
+     },
+     {
+      "x": "Гостевы́е дома́: 23 и 47.",
+      "en": "Guesthouses: 23 and 47."
+     },
+     {
+      "x": "Места́ для госте́й: 180 и 380.",
+      "en": "Beds for guests: 180 and 380."
+     },
+     {
+      "x": "Госте́й за сезо́н, тыс.: 3,1 и 6,0.",
+      "en": "Guests a season, thousands: 3.1 and 6.0."
+     },
+     {
+      "x": "Потребле́ние воды́ ле́том, м³ в су́тки: 75 и 120.",
+      "en": "Water consumption in summer, m³ a day: 75 and 120."
+     }
+    ],
+    [
+     {
+      "x": "Да́нные о гостя́х приблизи́тельные: не все хозя́ева сообща́ют о свои́х гостя́х.",
+      "en": "The figures for guests are approximate: not all owners report their guests."
+     },
+     {
+      "x": "По оце́нке администра́ции, погре́шность мо́жет составля́ть до двадцати́ проце́нтов.",
+      "en": "The administration estimates that the margin of error may be up to twenty per cent."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "обновля́ться",
+     "en": "to be updated"
+    },
+    {
+     "x": "по состоя́нию на + acc",
+     "en": "as at (a date)"
+    },
+    {
+     "x": "похозя́йственный учёт",
+     "en": "household register (kept by a village)"
+    },
+    {
+     "x": "вы́гребная я́ма",
+     "en": "cesspit"
+    },
+    {
+     "x": "по оце́нке + gen",
+     "en": "here: by the estimate of"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Как измени́лось населе́ние посёлка с 2010 по 2020 год?",
+     "en": "How did the village's population change from 2010 to 2020?",
+     "options": [
+      "уме́ньшилось на пя́тую часть",
+      "вы́росло на пя́тую часть",
+      "уме́ньшилось почти́ в два ра́за"
+     ],
+     "optionsEn": [
+      "it fell by a fifth",
+      "it grew by a fifth",
+      "it fell by almost half"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Кака́я часть дворо́в принима́ет госте́й?",
+     "en": "What share of the households take in guests?",
+     "options": [
+      "полови́на",
+      "треть",
+      "две тре́ти"
+     ],
+     "optionsEn": [
+      "half",
+      "a third",
+      "two thirds"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Когда́ приезжа́ет бо́льшая часть госте́й?",
+     "en": "When do most of the guests come?",
+     "options": [
+      "в ию́ле и а́вгусте",
+      "зимо́й, на лёд",
+      "равноме́рно весь год"
+     ],
+     "optionsEn": [
+      "in July and August",
+      "in winter, for the ice",
+      "evenly all year round"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Во ско́лько раз ле́том растёт потребле́ние воды́?",
+     "en": "How many times does water consumption grow in summer?",
+     "options": [
+      "в полтора́ ра́за",
+      "в два ра́за",
+      "в три ра́за"
+     ],
+     "optionsEn": [
+      "one and a half times",
+      "two times",
+      "three times"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ско́лько дворо́в име́ют очистны́е сооруже́ния?",
+     "en": "How many households have treatment systems?",
+     "options": [
+      "со́рок семь",
+      "сто со́рок два",
+      "со́рок во́семь"
+     ],
+     "optionsEn": [
+      "forty-seven",
+      "a hundred and forty-two",
+      "forty-eight"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Наско́лько то́чны да́нные о гостя́х?",
+     "en": "How accurate are the figures for guests?",
+     "options": [
+      "Они́ то́чные: их ка́ждый год проверя́ет райо́н.",
+      "Оши́бка мо́жет быть до двадцати́ проце́нтов.",
+      "Их никто́ не счита́л."
+     ],
+     "optionsEn": [
+      "They are exact: the district checks them every year.",
+      "The error may be up to twenty per cent.",
+      "Nobody counted them."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ско́лько вре́мени в сре́днем гость прово́дит в посёлке?",
+     "en": "How long on average does a guest spend in the village?",
+     "options": [
+      "неде́лю",
+      "три дня",
+      "оди́н день"
+     ],
+     "optionsEn": [
+      "a week",
+      "three days",
+      "one day"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-13-t2",
+   "title": "How much the lake earns and how much it costs",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 1,
+     "at": 6
+    },
+    {
+     "id": "B",
+     "para": 4,
+     "at": 2
+    },
+    {
+     "id": "C",
+     "para": 6,
+     "at": 4
+    }
+   ],
+   "paras": [
+    [
+     {
+      "x": "Ка́ждое ле́то на берега́х Байка́ла стано́вится всё бо́льше госте́й, и ме́стные жи́тели зна́ют э́то без вся́кой стати́стики.",
+      "en": "Every summer there are more and more guests on the shores of Baikal, and local people know it without any statistics."
+     },
+     {
+      "x": "Но мы всё же попро́бовали посчита́ть.",
+      "en": "But we have tried to count all the same."
+     },
+     {
+      "x": "Ци́фры ни́же приблизи́тельные, но поря́док у них ве́рный.",
+      "en": "The figures below are approximate, but their order of magnitude is right."
+     },
+     {
+      "x": "Возьмём для приме́ра усло́вный посёлок на берегу́: четы́реста жи́телей, сто со́рок домо́в, ма́ленький прича́л и оди́н магази́н.",
+      "en": "Let us take as an example an imaginary village on the shore: four hundred residents, a hundred and forty houses, a small pier and one shop."
+     },
+     {
+      "x": "Де́сять лет наза́д сюда́ за сезо́н приезжа́ло о́коло трёх ты́сяч госте́й.",
+      "en": "Ten years ago about three thousand guests came here in a season."
+     },
+     {
+      "x": "В про́шлом году́ их бы́ло уже́ шесть ты́сяч.",
+      "en": "Last year there were already six thousand."
+     },
+     {
+      "x": "И тенде́нция к ро́сту пока́ не меня́ется: ка́ждый год появля́ются но́вые гостевы́е дома́, а к ста́рым пристра́ивают второ́й эта́ж.",
+      "en": "And the upward trend shows no sign of changing: every year new guesthouses appear, and old ones get a second floor."
+     }
+    ],
+    [
+     {
+      "x": "Куда́ иду́т де́ньги, кото́рые гость оставля́ет на берегу́?",
+      "en": "Where does the money a guest leaves on the shore go?"
+     },
+     {
+      "x": "В сре́днем оди́н гость тра́тит здесь о́коло трёх ты́сяч рубле́й в день.",
+      "en": "On average one guest spends about three thousand roubles a day here."
+     },
+     {
+      "x": "Приблизи́тельно полови́на э́той су́ммы прихо́дится на ночле́г, о́коло тре́ти на еду́ в кафе́ и в магази́не.",
+      "en": "About half of that sum goes on a bed for the night, about a third on food in the café and the shop."
+     },
+     {
+      "x": "Остально́е получа́ют хозя́ева ло́док, ги́ды и продавцы́ сувени́ров.",
+      "en": "The rest goes to boat owners, guides and souvenir sellers."
+     },
+     {
+      "x": "Бо́льше всего́ получа́ют те, у кого́ есть ко́мнаты для госте́й.",
+      "en": "Those who have rooms for guests earn the most."
+     },
+     {
+      "x": "Е́сли гость остаётся на три дня, посёлок зараба́тывает на нём о́коло девяти́ ты́сяч рубле́й, а за сезо́н, при шести́ ты́сячах госте́й, бо́лее пяти́десяти миллио́нов.",
+      "en": "If a guest stays three days, the village earns about nine thousand roubles from him, and over a season, with six thousand guests, more than fifty million."
+     }
+    ],
+    [
+     {
+      "x": "Ра́ньше бе́рег корми́ла ры́ба, но в 2017 году́ промы́шленный лов о́муля в Байка́ле запрети́ли.",
+      "en": "Fish used to feed the shore, but in 2017 commercial omul fishing in Baikal was banned."
+     },
+     {
+      "x": "Ры́бу ло́вят и сейча́с, но уже́ не на прода́жу, а для себя́ и для госте́й.",
+      "en": "People still fish, but no longer for sale: for themselves and for their guests."
+     },
+     {
+      "x": "Рабо́ты в посёлках ста́ло ме́ньше, и тури́зм постепе́нно стал гла́вным исто́чником дохо́да.",
+      "en": "There was less work in the villages, and tourism gradually became the main source of income."
+     },
+     {
+      "x": "Сего́дня до́ля тури́зма в дохо́дах таки́х посёлков дохо́дит до полови́ны.",
+      "en": "Today tourism's share of the income of such villages reaches a half."
+     },
+     {
+      "x": "А в не́которых се́мьях и бо́льше: две тре́тьих годово́го дохо́да они́ получа́ют за ию́ль и а́вгуст.",
+      "en": "And in some families it is more: they earn two thirds of their year's income in July and August."
+     },
+     {
+      "x": "Е́сли ле́то вы́далось дождли́вым и́ли холо́дным, зимо́й таки́е се́мьи живу́т в долг.",
+      "en": "If the summer turns out rainy or cold, such families live on credit in winter."
+     }
+    ],
+    [
+     {
+      "x": "Но у э́тих дохо́дов есть и обра́тная сторона́.",
+      "en": "But this income has another side."
+     },
+     {
+      "x": "Ле́том населе́ние посёлка удва́ивается, и вме́сте с ним вдво́е выраста́ет потребле́ние воды́, а зна́чит, и объём сто́чных вод.",
+      "en": "In summer the village's population doubles, and with it water consumption doubles too, which means the volume of waste water does as well."
+     },
+     {
+      "x": "Неочи́щенные сто́ки ухо́дят в зе́млю, а из земли́ ра́но и́ли по́здно попада́ют в о́зеро.",
+      "en": "Untreated waste water goes into the ground, and from the ground, sooner or later, it reaches the lake."
+     },
+     {
+      "x": "Мно́гие учёные свя́зывают с таки́ми сто́ками во́доросли, кото́рые с нача́ла 2010-х годо́в разраста́ются у берего́в Байка́ла там, где мно́го госте́й.",
+      "en": "Many scientists link such waste water with the algae that since the early 2010s have been spreading along Baikal's shores where there are many visitors."
+     },
+     {
+      "x": "Э́ти во́доросли гнию́т у бе́рега, и вода́ там теря́ет свою́ знамени́тую прозра́чность.",
+      "en": "These algae rot by the shore, and the water there loses its famous clarity."
+     }
+    ],
+    [
+     {
+      "x": "Осо́бая исто́рия: ста́рые гостевы́е дома́.",
+      "en": "A story of its own: the old guesthouses."
+     },
+     {
+      "x": "Бо́льшая их часть постро́ена до того́, как в 1999 году́ был при́нят зако́н об охра́не о́зера Байка́л.",
+      "en": "Most of them were built before the law on the protection of Lake Baikal was passed in 1999."
+     },
+     {
+      "x": "Мно́гие из них переде́ланы из обы́чных жилы́х домо́в: к ним пристро́или ко́мнаты, но тру́бы оста́лись ста́рые.",
+      "en": "Many of them were converted from ordinary houses: rooms were added on, but the pipes stayed the old ones."
+     },
+     {
+      "x": "Ремо́нт таки́х домо́в обы́чно начина́ют с того́, что ви́дят го́сти, с ко́мнат и душевы́х, а до труб де́ло дохо́дит в после́днюю о́чередь.",
+      "en": "Repairs to such houses usually begin with what the guests see, the rooms and showers, and the pipes come last."
+     },
+     {
+      "x": "В на́шем усло́вном посёлке у тре́ти таки́х домо́в нет никако́й очи́стки.",
+      "en": "In our imaginary village a third of such houses have no treatment at all."
+     },
+     {
+      "x": "Хозя́ева об э́том ча́сто да́же не зна́ют: трубу́ когда́-то проложи́л оте́ц и́ли дед.",
+      "en": "The owners often don't even know it: the pipe was laid long ago by a father or a grandfather."
+     }
+    ],
+    [
+     {
+      "x": "Ско́лько же сто́ит чистота́?",
+      "en": "So how much does cleanliness cost?"
+     },
+     {
+      "x": "Небольша́я очистна́я устано́вка для одного́ до́ма сто́ит от ста до трёхсо́т ты́сяч рубле́й.",
+      "en": "A small treatment unit for one house costs from a hundred to three hundred thousand roubles."
+     },
+     {
+      "x": "Для гостево́го до́ма на де́сять ко́мнат нужна́ устано́вка побо́льше, и цена́ вы́ше в два, в три ра́за.",
+      "en": "A ten-room guesthouse needs a bigger unit, and the price is two or three times higher."
+     },
+     {
+      "x": "Очистны́е сооруже́ния для це́лого посёлка обойду́тся в не́сколько деся́тков миллио́нов рубле́й.",
+      "en": "A treatment plant for a whole village would cost several tens of millions of roubles."
+     },
+     {
+      "x": "Часть де́нег мо́жет дать госуда́рство по специа́льным програ́ммам, но о́чередь на них дли́нная.",
+      "en": "Part of the money can come from the state through special programmes, but there is a long queue for them."
+     },
+     {
+      "x": "Е́сли раздели́ть всю су́мму на дома́ посёлка, на ка́ждый придётся по не́скольку сот ты́сяч рубле́й.",
+      "en": "If you divide the whole sum among the village's houses, each one comes to several hundred thousand roubles."
+     },
+     {
+      "x": "Но́вые больши́е гости́ницы стро́ят со́бственные очистны́е: без них прое́кт про́сто не пройдёт экологи́ческую эксперти́зу.",
+      "en": "New large hotels build their own treatment plants: without one a project simply will not pass the environmental review."
+     },
+     {
+      "x": "А вот кто до́лжен плати́ть за ста́рые дома́, хозя́ин, посёлок и́ли госуда́рство, пока́ не зна́ет никто́.",
+      "en": "But who should pay for the old houses, the owner, the village or the state, nobody yet knows."
+     }
+    ],
+    [
+     {
+      "x": "Ита́к, о́зеро зараба́тывает для посёлка деся́тки миллио́нов рубле́й в год.",
+      "en": "So the lake earns the village tens of millions of roubles a year."
+     },
+     {
+      "x": "Э́ту ци́фру мо́жно найти́, посчита́ть и показа́ть на диагра́мме.",
+      "en": "That figure can be found, counted and shown on a chart."
+     },
+     {
+      "x": "Но о́зеро и пла́тит за э́ти де́ньги: свое́й водо́й, свое́й ры́бой, свое́й прозра́чностью.",
+      "en": "But the lake also pays for this money: with its water, its fish, its clarity."
+     },
+     {
+      "x": "Второ́й ци́фры нет ни в одно́й табли́це.",
+      "en": "The second figure is in no table."
+     },
+     {
+      "x": "Э́то расхо́ды, кото́рых не ви́дит ни бухга́лтер, ни тури́ст.",
+      "en": "These are costs that neither an accountant nor a tourist sees."
+     },
+     {
+      "x": "Мы не про́тив госте́й: без них бе́рег опусте́ет.",
+      "en": "We are not against guests: without them the shore would empty."
+     },
+     {
+      "x": "Мы то́лько спра́шиваем, кто запла́тит по второ́му счёту, и когда́.",
+      "en": "We are only asking who will pay the second bill, and when."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "усло́вный",
+     "en": "imaginary, for the sake of argument"
+    },
+    {
+     "x": "поря́док",
+     "en": "here: order (of size)"
+    },
+    {
+     "x": "пристра́ивать / пристро́ить",
+     "en": "to build on, add"
+    },
+    {
+     "x": "промы́шленный лов",
+     "en": "commercial fishing"
+    },
+    {
+     "x": "вы́даться (pf)",
+     "en": "to turn out (of a summer, a day)"
+    },
+    {
+     "x": "в долг",
+     "en": "on credit"
+    },
+    {
+     "x": "неочи́щенный",
+     "en": "untreated"
+    },
+    {
+     "x": "зако́н об охра́не + gen",
+     "en": "law on the protection of"
+    },
+    {
+     "x": "переде́лать (pf) из + gen",
+     "en": "to convert from"
+    },
+    {
+     "x": "чистота́",
+     "en": "cleanliness"
+    },
+    {
+     "x": "устано́вка",
+     "en": "unit, installation"
+    },
+    {
+     "x": "обойти́сь в + acc (pf)",
+     "en": "to cost"
+    },
+    {
+     "x": "по не́скольку сот",
+     "en": "several hundred each"
+    },
+    {
+     "x": "экологи́ческая эксперти́за",
+     "en": "environmental review"
+    }
+   ],
+   "questions": [
+    {
+     "q": "В како́м абза́це перечисля́ется, на что гость тра́тит де́ньги?",
+     "en": "In which paragraph is it listed what a guest spends money on?",
+     "options": [
+      "Абза́ц 3",
+      "Абза́ц 2",
+      "Абза́ц 6",
+      "Абза́ц 5"
+     ],
+     "optionsEn": [
+      "Paragraph 3",
+      "Paragraph 2",
+      "Paragraph 6",
+      "Paragraph 5"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "В како́м абза́це опи́сываются ста́рые дома́?",
+     "en": "In which paragraph are the old houses described?",
+     "options": [
+      "Абза́ц 1",
+      "Абза́ц 4",
+      "Абза́ц 7",
+      "Абза́ц 5"
+     ],
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 4",
+      "Paragraph 7",
+      "Paragraph 5"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Како́й абза́ц мо́жно назва́ть «Цена́ чистоты́»?",
+     "en": "Which paragraph could be headed \"The price of cleanliness\"?",
+     "options": [
+      "Абза́ц 6",
+      "Абза́ц 3",
+      "Абза́ц 4",
+      "Абза́ц 2"
+     ],
+     "optionsEn": [
+      "Paragraph 6",
+      "Paragraph 3",
+      "Paragraph 4",
+      "Paragraph 2"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Како́е предложе́ние стои́т на ме́сте про́пуска A?",
+     "en": "Which sentence goes in gap A?",
+     "options": [
+      "Очистны́е сооруже́ния, рассчи́танные на зи́мнее населе́ние, ле́том про́сто не справля́ются.",
+      "Ины́ми слова́ми, за де́сять лет пото́к госте́й вы́рос вдво́е.",
+      "Зимо́й госте́й на берегу́ намно́го ме́ньше, чем ле́том.",
+      "Для посёлка в четы́реста челове́к э́то бюдже́т на мно́го лет вперёд."
+     ],
+     "optionsEn": [
+      "Treatment plants built for the winter population simply cannot cope in summer.",
+      "In other words, in ten years the flow of guests has doubled.",
+      "In winter there are far fewer guests on the shore than in summer.",
+      "For a village of four hundred people, that is its budget for many years ahead."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Како́е предложе́ние стои́т на ме́сте про́пуска B?",
+     "en": "Which sentence goes in gap B?",
+     "options": [
+      "Для посёлка в четы́реста челове́к э́то бюдже́т на мно́го лет вперёд.",
+      "Зимо́й госте́й на берегу́ намно́го ме́ньше, чем ле́том.",
+      "Ины́ми слова́ми, за де́сять лет пото́к госте́й вы́рос вдво́е.",
+      "Очистны́е сооруже́ния, рассчи́танные на зи́мнее населе́ние, ле́том про́сто не справля́ются."
+     ],
+     "optionsEn": [
+      "For a village of four hundred people, that is its budget for many years ahead.",
+      "In winter there are far fewer guests on the shore than in summer.",
+      "In other words, in ten years the flow of guests has doubled.",
+      "Treatment plants built for the winter population simply cannot cope in summer."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Како́е предложе́ние стои́т на ме́сте про́пуска C?",
+     "en": "Which sentence goes in gap C?",
+     "options": [
+      "Зимо́й госте́й на берегу́ намно́го ме́ньше, чем ле́том.",
+      "Для посёлка в четы́реста челове́к э́то бюдже́т на мно́го лет вперёд.",
+      "Очистны́е сооруже́ния, рассчи́танные на зи́мнее населе́ние, ле́том про́сто не справля́ются.",
+      "Ины́ми слова́ми, за де́сять лет пото́к госте́й вы́рос вдво́е."
+     ],
+     "optionsEn": [
+      "In winter there are far fewer guests on the shore than in summer.",
+      "For a village of four hundred people, that is its budget for many years ahead.",
+      "Treatment plants built for the winter population simply cannot cope in summer.",
+      "In other words, in ten years the flow of guests has doubled."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Во ско́лько раз ле́том растёт потребле́ние воды́?",
+     "en": "How many times does water consumption grow in summer?",
+     "options": [
+      "в полтора́ ра́за",
+      "в два ра́за",
+      "в три ра́за",
+      "в четы́ре ра́за"
+     ],
+     "optionsEn": [
+      "one and a half times",
+      "two times",
+      "three times",
+      "four times"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Как а́втор отно́сится к тури́зму?",
+     "en": "What is the author's attitude to tourism?",
+     "options": [
+      "Он про́тив тури́зма на берега́х Байка́ла.",
+      "Он за госте́й, но спра́шивает, кто пла́тит.",
+      "Он счита́ет, что тури́зм ничего́ не сто́ит о́зеру.",
+      "Он предлага́ет закры́ть все ста́рые гостевы́е дома́."
+     ],
+     "optionsEn": [
+      "He is against tourism on the shores of Baikal.",
+      "He is for guests, but asks who pays.",
+      "He thinks tourism costs the lake nothing.",
+      "He suggests closing all the old guesthouses."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что мо́жно поня́ть из статьи́, хотя́ пря́мо об э́том не ска́зано?",
+     "en": "What can be understood from the article, although it is not said directly?",
+     "options": [
+      "Ста́рые гостевы́е дома́ ско́ро закро́ются, потому́ что в них нет очи́стки.",
+      "Оте́ль со свои́ми очистны́ми мо́жет быть чи́ще ста́рых домо́в.",
+      "Госуда́рство уже́ заплати́ло за очистны́е сооруже́ния во всех посёлках.",
+      "Зимо́й посёлку де́ньги от тури́стов совсе́м не нужны́."
+     ],
+     "optionsEn": [
+      "The old guesthouses will soon close because they have no treatment.",
+      "A hotel with its own treatment plant may be cleaner than the old houses.",
+      "The state has already paid for treatment plants in every village.",
+      "In winter the village has no need of money from tourists at all."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Како́е сло́во в те́ксте зна́чит «часть от це́лого»?",
+     "en": "Which word in the text means \"a part of the whole\"?",
+     "options": [
+      "су́мма",
+      "до́ля",
+      "о́чередь",
+      "чистота́"
+     ],
+     "optionsEn": [
+      "су́мма",
+      "до́ля",
+      "о́чередь",
+      "чистота́"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-13-h1",
+   "title": "What a hotel means for a village",
+   "band": "B2",
+   "kind": "interview",
+   "once": true,
+   "speakersNote": "Katya's podcast for her Irkutsk news site: she interviews Pavel Ilyich, an economist from Irkutsk, about the hotel in Sosnovy Mys.",
+   "paras": [
+    [
+     {
+      "x": "Здра́вствуйте! Вы слу́шаете подка́ст на́шего са́йта, с ва́ми Ка́тя.",
+      "en": "Hello! You're listening to our site's podcast, and I'm Katya.",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "Сего́дня у нас в гостя́х экономи́ст из Ирку́тска Па́вел Ильи́ч Горбуно́в. Па́вел Ильи́ч, здра́вствуйте.",
+      "en": "Today our guest is Pavel Ilyich Gorbunov, an economist from Irkutsk. Hello, Pavel Ilyich.",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "Здра́вствуйте, Ка́тя. Спаси́бо, что пригласи́ли.",
+      "en": "Hello, Katya. Thank you for inviting me.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "Мы говори́м о гости́нице на сто номеро́в, кото́рую хотя́т постро́ить в посёлке Сосно́вый Мыс. В посёлке четы́реста два́дцать жи́телей. Что зна́чит така́я гости́ница для посёлка тако́го разме́ра?",
+      "en": "We're talking about the hundred-room hotel they want to build in the village of Sosnovy Mys. The village has four hundred and twenty residents. What does a hotel like that mean for a village of that size?",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "Для четырёхсо́т двадцати́ челове́к э́то о́чень мно́го. Сто номеро́в: э́то приме́рно две́сти госте́й одновреме́нно. То есть ле́том в посёлке бу́дет ещё полови́на посёлка.",
+      "en": "For four hundred and twenty people it's a great deal. A hundred rooms is about two hundred guests at once. So in summer there will be half a village more in the village.",
+      "s": "Экономи́ст"
+     }
+    ],
+    [
+     {
+      "x": "Начнём с рабо́ты. Компа́ния обеща́ет сто два́дцать рабо́чих мест.",
+      "en": "Let's start with work. The company promises a hundred and twenty jobs.",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "Да, шестьдеся́т кру́глый год и шестьдеся́т ле́том, из них три́дцать для ме́стных. По мои́м подсчётам, э́то реа́льно.",
+      "en": "Yes, sixty all year round and sixty in summer, thirty of them for local people. By my reckoning, that's realistic.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "Но обрати́те внима́ние: в посёлке не бо́лее ста пяти́десяти челове́к рабо́чего во́зраста. Три́дцать мест для ме́стных: э́то ка́ждый пя́тый из них.",
+      "en": "But note this: the village has no more than a hundred and fifty people of working age. Thirty jobs for local people is one in five of them.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "А каки́е э́то бу́дут места́?",
+      "en": "And what kind of jobs will they be?",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "В основно́м го́рничные, повара́, официа́нты, води́тели, охра́на. Зарпла́ты, скоре́е всего́, бу́дут сре́дние для о́бласти, но для посёлка э́то хоро́шие де́ньги.",
+      "en": "Mostly chambermaids, cooks, waiters, drivers, security. The pay will most likely be average for the region, but for the village that is good money.",
+      "s": "Экономи́ст"
+     }
+    ],
+    [
+     {
+      "x": "А нало́ги? Посёлок что-нибу́дь полу́чит?",
+      "en": "And taxes? Will the village get anything?",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "Полу́чит, но ме́ньше, чем ду́мают. Бо́льшая часть нало́гов пойдёт в райо́н и в о́бласть. Посёлку оста́нутся земе́льный нало́г и небольша́я до́ля нало́га с зарпла́т.",
+      "en": "It will, but less than people think. Most of the taxes will go to the district and the region. The village will keep the land tax and a small share of the tax on wages.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "А е́сли в проце́нтах? Наско́лько вы́растут дохо́ды райо́на?",
+      "en": "And in percentages? How much will the district's income grow?",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "По мои́м оце́нкам, бюдже́т райо́на вы́растет приблизи́тельно на полтора́ проце́нта. Э́то не так ма́ло, как ка́жется.",
+      "en": "By my estimate, the district budget will grow by about one and a half per cent. That's not as little as it seems.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "Полтора́ проце́нта...",
+      "en": "One and a half per cent...",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "Нет, извини́те, я оши́бся: на два с полови́ной. Полтора́ проце́нта получа́ется, е́сли гости́ница рабо́тает то́лько ле́том.",
+      "en": "No, sorry, I made a mistake: by two and a half. One and a half per cent is what you get if the hotel works only in summer.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "А компа́ния обеща́ет рабо́тать кру́глый год.",
+      "en": "And the company promises to work all year round.",
+      "s": "Ка́тя"
+     }
+    ],
+    [
+     {
+      "x": "Тепе́рь о сезо́не. Во мно́гих се́мьях посёлка две тре́тьих дохо́да прихо́дится на ию́ль и а́вгуст. Что изме́нит гости́ница?",
+      "en": "Now the season. In many of the village's families two thirds of the income falls in July and August. What will the hotel change?",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "Вот здесь она́ мо́жет помо́чь. Е́сли гости́ница рабо́тает и зимо́й, госте́й ста́нет бо́льше и в феврале́, и в ма́рте, когда́ лю́ди приезжа́ют на лёд.",
+      "en": "This is where it can help. If the hotel works in winter too, there will be more guests in February and March as well, when people come for the ice.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "Тогда́ и гостевы́е дома́ смо́гут зараба́тывать не два ме́сяца в году́, а пять и́ли шесть.",
+      "en": "Then the guesthouses too will be able to earn not for two months a year but for five or six.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "А го́сти не уйду́т из гостевы́х домо́в в гости́ницу?",
+      "en": "But won't guests leave the guesthouses for the hotel?",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "Часть уйдёт, э́то пра́вда. Но гости́ница привезёт в посёлок но́вых люде́й, кото́рые без неё сюда́ не прие́хали бы. И ка́ждому из них ну́жно где-то обе́дать, ката́ться на ло́дке, покупа́ть сувени́ры.",
+      "en": "Some will, that's true. But the hotel will bring new people to the village who would not have come here without it. And every one of them needs somewhere to have lunch, go out in a boat, buy souvenirs.",
+      "s": "Экономи́ст"
+     }
+    ],
+    [
+     {
+      "x": "Мне пи́шут слу́шатели: «Е́сли постро́ят оте́ль, мы смо́жем прода́ть дом доро́же?»",
+      "en": "Listeners write to me: \"If they build the hotel, will we be able to sell our house for more?\"",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "Как пра́вило, да. По мои́м наблюде́ниям, ря́дом с большо́й гости́ницей це́ны на дома́ и на зе́млю за не́сколько лет выраста́ют в полтора́, в два ра́за.",
+      "en": "As a rule, yes. In my observation, near a big hotel the prices of houses and land go up one and a half to two times in a few years.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "Но у э́того есть обра́тная сторона́: молоды́м се́мьям из посёлка ста́нет трудне́е купи́ть дом.",
+      "en": "But there's another side to it: it will be harder for young families from the village to buy a house.",
+      "s": "Экономи́ст"
+     }
+    ],
+    [
+     {
+      "x": "И после́дний вопро́с, о воде́. Гости́ница бу́дет брать из о́зера сто кубоме́тров воды́ в су́тки.",
+      "en": "And the last question, about water. The hotel will take a hundred cubic metres of water a day from the lake.",
+      "s": "Ка́тя"
+     },
+     {
+      "x": "Да, а весь посёлок ле́том потребля́ет о́коло ста двадцати́. Зна́чит, ле́том потребле́ние вы́растет почти́ вдво́е.",
+      "en": "Yes, and the whole village uses about a hundred and twenty in summer. So in summer consumption will almost double.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "Но вопро́с не в том, ско́лько воды́ возьму́т, а в том, како́й она́ вернётся в о́зеро.",
+      "en": "But the question isn't how much water they take, it's what state it comes back to the lake in.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "Е́сли очистны́е рабо́тают с пе́рвого дня, э́то одно́. Е́сли их постро́ят по́зже, э́то совсе́м друго́е.",
+      "en": "If the treatment plant works from the first day, that's one thing. If they build it later, that's something quite different.",
+      "s": "Экономи́ст"
+     },
+     {
+      "x": "Па́вел Ильи́ч, спаси́бо! Э́то был подка́ст на́шего са́йта. Пиши́те нам ва́ши вопро́сы.",
+      "en": "Pavel Ilyich, thank you! That was our site's podcast. Send us your questions.",
+      "s": "Ка́тя"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "подка́ст",
+     "en": "podcast"
+    },
+    {
+     "x": "одновреме́нно",
+     "en": "at the same time, at once"
+    },
+    {
+     "x": "по мои́м подсчётам",
+     "en": "by my reckoning"
+    },
+    {
+     "x": "рабо́чий во́зраст",
+     "en": "working age"
+    },
+    {
+     "x": "по мои́м наблюде́ниям",
+     "en": "in my observation"
+    },
+    {
+     "x": "обра́тная сторона́",
+     "en": "the other side, the downside"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ско́лько госте́й мо́жет быть в гости́нице одновреме́нно?",
+     "en": "How many guests can the hotel hold at once?",
+     "options": [
+      "о́коло ста",
+      "о́коло двухсо́т",
+      "о́коло четырёхсо́т"
+     ],
+     "optionsEn": [
+      "about a hundred",
+      "about two hundred",
+      "about four hundred"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Каку́ю часть люде́й рабо́чего во́зраста в посёлке мо́жет взять на рабо́ту оте́ль?",
+     "en": "What share of the village's people of working age could the hotel employ?",
+     "options": [
+      "ка́ждого пя́того",
+      "полови́ну",
+      "ка́ждого деся́того"
+     ],
+     "optionsEn": [
+      "one in five",
+      "half",
+      "one in ten"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Каки́е нало́ги оста́нутся посёлку?",
+     "en": "Which taxes will the village keep?",
+     "options": [
+      "все нало́ги гости́ницы и её госте́й",
+      "то́лько нало́г с при́были",
+      "земе́льный и часть нало́га с зарпла́т"
+     ],
+     "optionsEn": [
+      "all the taxes of the hotel and its guests",
+      "only the tax on profit",
+      "the land tax and part of the tax on wages"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "На ско́лько, в конце́ концо́в, по слова́м экономи́ста, вы́растет бюдже́т райо́на?",
+     "en": "In the end, by how much does the economist say the district budget will grow?",
+     "options": [
+      "на полтора́ проце́нта",
+      "на два с полови́ной проце́нта",
+      "на два́дцать пять проце́нтов в год"
+     ],
+     "optionsEn": [
+      "by one and a half per cent",
+      "by two and a half per cent",
+      "by twenty-five per cent a year"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Когда́ получа́ется полтора́ проце́нта?",
+     "en": "When does it come to one and a half per cent?",
+     "options": [
+      "е́сли гости́ница рабо́тает и ле́том, и зимо́й",
+      "е́сли гости́ница рабо́тает то́лько ле́том",
+      "е́сли гости́ницу не постро́ят"
+     ],
+     "optionsEn": [
+      "if the hotel works both summer and winter",
+      "if the hotel works only in summer",
+      "if the hotel isn't built"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Как гости́ница мо́жет помо́чь гостевы́м дома́м?",
+     "en": "How can the hotel help the guesthouses?",
+     "options": [
+      "Она́ бу́дет присыла́ть им свои́х госте́й.",
+      "Сезо́н ста́нет длинне́е.",
+      "Она́ запла́тит за их очистны́е."
+     ],
+     "optionsEn": [
+      "It will send them its guests.",
+      "The season will get longer.",
+      "It will pay for their treatment systems."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что, по слова́м экономи́ста, бу́дет с це́нами на дома́?",
+     "en": "What does the economist say will happen to house prices?",
+     "options": [
+      "Они́ упаду́т.",
+      "Они́, скоре́е всего́, вы́растут.",
+      "Они́ не изме́нятся, потому́ что дома́ ста́рые."
+     ],
+     "optionsEn": [
+      "They will fall.",
+      "They will most likely rise.",
+      "They won't change, because the houses are old."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что экономи́ст счита́ет гла́вным в вопро́се о воде́?",
+     "en": "What does the economist think is the main point about water?",
+     "options": [
+      "ско́лько воды́ возьмёт гости́ница",
+      "како́й вода́ вернётся в о́зеро",
+      "ско́лько сто́ит вода́ ле́том"
+     ],
+     "optionsEn": [
+      "how much water the hotel will take",
+      "what state the water comes back to the lake in",
+      "how much water costs in summer"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-13-h2",
+   "title": "The evening news",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "A newsreader on an Irkutsk radio station in the middle of April.",
+   "paras": [
+    [
+     {
+      "x": "До́брый ве́чер! В эфи́ре региона́льные но́вости.",
+      "en": "Good evening! Here is the regional news.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "По да́нным сино́птиков, лёд в ю́жной ча́сти Байка́ла в э́том году́ на́чал разруша́ться на во́семь дней ра́ньше, чем в сре́днем.",
+      "en": "According to the forecasters, the ice in the southern part of Baikal began to break up this year eight days earlier than on average.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Как сообща́ет пресс-слу́жба МЧС, все ледо́вые перепра́вы закры́ты. Спаса́тели ещё раз напомина́ют: выходи́ть на лёд сейча́с опа́сно для жи́зни.",
+      "en": "As the emergencies ministry's press office reports, all the ice roads are closed. The rescue service reminds everyone again: going out on the ice now is a danger to life.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "В про́шлом году́ лёд на ю́ге о́зера держа́лся до середи́ны ма́я.",
+      "en": "Last year the ice in the south of the lake held until the middle of May.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Рыбака́м и тури́стам рекоменду́ют дожда́ться, когда́ лёд на о́зере сойдёт по́лностью. На ю́ге Байка́ла э́то обы́чно происхо́дит в ма́е.",
+      "en": "Fishermen and tourists are advised to wait until the ice on the lake has gone completely. In the south of Baikal this usually happens in May.",
+      "s": "Ди́ктор"
+     }
+    ],
+    [
+     {
+      "x": "Тепе́рь о тури́зме. По да́нным региона́льной стати́стики, число́ тури́стов на побере́жье Байка́ла в про́шлом году́ вы́росло на семь проце́нтов.",
+      "en": "Now tourism. According to regional statistics, the number of tourists on the Baikal coast grew by seven per cent last year.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Две тре́тьих госте́й прие́хали с ию́ня по а́вгуст.",
+      "en": "Two thirds of the visitors came between June and August.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Сре́дняя продолжи́тельность пое́здки соста́вила три дня. Ча́ще всего́ тури́сты остана́вливаются в гостевы́х дома́х и на ба́зах о́тдыха.",
+      "en": "The average trip lasted three days. Tourists most often stay in guesthouses and holiday centres.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Растёт и зи́мний тури́зм: в феврале́ и ма́рте, когда́ лёд осо́бенно прозра́чен, на о́зеро приезжа́ет всё бо́льше люде́й.",
+      "en": "Winter tourism is growing too: in February and March, when the ice is especially clear, more and more people come to the lake.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Число́ зи́мних госте́й за год увели́чилось на двена́дцать проце́нтов.",
+      "en": "The number of winter visitors rose by twelve per cent in a year.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Бо́льше всего́ госте́й по-пре́жнему приезжа́ет из сосе́дних регио́нов.",
+      "en": "Most visitors still come from neighbouring regions.",
+      "s": "Ди́ктор"
+     }
+    ],
+    [
+     {
+      "x": "Учёные заверши́ли весе́нний подсчёт байка́льской не́рпы на льду.",
+      "en": "Scientists have finished the spring count of Baikal seals on the ice.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Подсчёт прово́дят ка́ждую весну́, когда́ са́мки с детёнышами нахо́дятся на льду.",
+      "en": "The count is made every spring, when the females and their pups are on the ice.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "По предвари́тельной информа́ции, число́ живо́тных по сравне́нию с про́шлым го́дом не измени́лось.",
+      "en": "According to preliminary information, the number of animals has not changed compared with last year.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Оконча́тельные да́нные учёные обеща́ют опубликова́ть о́сенью.",
+      "en": "The scientists promise to publish the final figures in the autumn.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Напо́мним, что не́рпа живёт то́лько в Байка́ле: бо́льше нигде́ в ми́ре её нет.",
+      "en": "We remind listeners that the nerpa lives only in Baikal: there are none anywhere else in the world.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Для не́рпы осо́бенно ва́жен кре́пкий лёд весно́й: и́менно на льду она́ выка́рмливает детёнышей.",
+      "en": "Firm ice in spring is especially important for the nerpa: it is on the ice that she feeds her pups.",
+      "s": "Ди́ктор"
+     }
+    ],
+    [
+     {
+      "x": "С пе́рвого октября́ в о́бласти повыша́ются тари́фы на во́ду.",
+      "en": "From the first of October water tariffs in the region go up.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Пла́та за холо́дную во́ду и водоотведе́ние вы́растет в сре́днем на четы́ре с полови́ной проце́нта.",
+      "en": "Charges for cold water and drainage will rise by four and a half per cent on average.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "На да́нный моме́нт други́х измене́ний в тари́фах не плани́руется.",
+      "en": "At the moment no other changes in tariffs are planned.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Для семе́й с невысо́ким дохо́дом сохраня́ются субси́дии на опла́ту коммуна́льных услу́г.",
+      "en": "Families on low incomes keep their subsidies for paying household bills.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "И но́вости культу́ры. В ма́йские пра́здники в Ирку́тске откро́ется студе́нческая вы́ставка деревя́нной архитекту́ры.",
+      "en": "And arts news. Over the May holidays a student exhibition of wooden architecture will open in Irkutsk.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Среди́ рабо́т есть чертежи́ ста́рых церкве́й на берегу́ Байка́ла. Вход свобо́дный.",
+      "en": "Among the works are drawings of old churches on the shore of Baikal. Admission is free.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "И о пого́де. За́втра на ю́ге Байка́ла о́блачно, без оса́дков, днём до плюс шести́, но́чью до ми́нус трёх, ве́тер се́верный.",
+      "en": "And the weather. Tomorrow in the south of Baikal it will be cloudy, with no rain or snow, up to plus six in the day and down to minus three at night, with a north wind.",
+      "s": "Ди́ктор"
+     },
+     {
+      "x": "Э́то бы́ли региона́льные но́вости. Всего́ до́брого!",
+      "en": "That was the regional news. Goodbye!",
+      "s": "Ди́ктор"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "разруша́ться",
+     "en": "to break up"
+    },
+    {
+     "x": "МЧС",
+     "en": "the Emergencies Ministry"
+    },
+    {
+     "x": "сойти́ (pf)",
+     "en": "here: to go (of ice)"
+    },
+    {
+     "x": "продолжи́тельность",
+     "en": "length, duration"
+    },
+    {
+     "x": "ба́за о́тдыха",
+     "en": "holiday centre"
+    },
+    {
+     "x": "подсчёт",
+     "en": "count"
+    },
+    {
+     "x": "са́мка",
+     "en": "female (animal)"
+    },
+    {
+     "x": "детёныш",
+     "en": "young (of an animal), pup"
+    },
+    {
+     "x": "выка́рмливать",
+     "en": "to feed, rear"
+    },
+    {
+     "x": "тари́ф",
+     "en": "tariff, rate"
+    },
+    {
+     "x": "водоотведе́ние",
+     "en": "drainage, sewerage"
+    },
+    {
+     "x": "субси́дия",
+     "en": "subsidy"
+    },
+    {
+     "x": "коммуна́льные услу́ги",
+     "en": "household utilities"
+    }
+   ],
+   "questions": [
+    {
+     "q": "На ско́лько дней ра́ньше обы́чного на́чал разруша́ться лёд?",
+     "en": "How many days earlier than usual did the ice begin to break up?",
+     "options": [
+      "на восемна́дцать",
+      "на во́семь",
+      "на четы́ре"
+     ],
+     "optionsEn": [
+      "by eighteen",
+      "by eight",
+      "by four"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "На ско́лько вы́росло число́ тури́стов на побере́жье?",
+     "en": "By how much did the number of tourists on the coast grow?",
+     "options": [
+      "на два с полови́ной проце́нта",
+      "в семь раз",
+      "на семь проце́нтов"
+     ],
+     "optionsEn": [
+      "by two and a half per cent",
+      "sevenfold",
+      "by seven per cent"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Что подсчи́тывали учёные?",
+     "en": "What were the scientists counting?",
+     "options": [
+      "о́муля в о́зере",
+      "не́рпу на льду",
+      "тури́стов на берегу́"
+     ],
+     "optionsEn": [
+      "omul in the lake",
+      "seals on the ice",
+      "tourists on the shore"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Измени́лось ли число́ не́рпы?",
+     "en": "Has the number of seals changed?",
+     "options": [
+      "Да, оно́ вы́росло почти́ вдво́е за год.",
+      "Нет, оно́ оста́лось таки́м же.",
+      "Да, оно́ сократи́лось на треть."
+     ],
+     "optionsEn": [
+      "Yes, it has almost doubled in a year.",
+      "No, it has stayed the same.",
+      "Yes, it has fallen by a third."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "С како́го числа́ меня́ются тари́фы на во́ду?",
+     "en": "From what date do water tariffs change?",
+     "options": [
+      "с пе́рвого ию́ня",
+      "с пе́рвого октября́",
+      "с пе́рвого января́"
+     ],
+     "optionsEn": [
+      "from the first of June",
+      "from the first of October",
+      "from the first of January"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "На ско́лько вы́растет пла́та за во́ду?",
+     "en": "By how much will the charge for water rise?",
+     "options": [
+      "на четы́ре проце́нта",
+      "на два с полови́ной проце́нта",
+      "на четы́ре с полови́ной проце́нта"
+     ],
+     "optionsEn": [
+      "by four per cent",
+      "by two and a half per cent",
+      "by four and a half per cent"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Мо́жно ли счита́ть ци́фры о не́рпе оконча́тельными?",
+     "en": "Can the figures for the seals be considered final?",
+     "options": [
+      "Да, учёные всё посчита́ли.",
+      "Нет, они́ пока́ предвари́тельные.",
+      "Да, их уже́ опубликова́ли."
+     ],
+     "optionsEn": [
+      "Yes, the scientists have counted everything.",
+      "No, they are preliminary for now.",
+      "Yes, they have already been published."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Что мо́жно поня́ть о сезо́нах на Байка́ле?",
+     "en": "What can be understood about the seasons on Baikal?",
+     "options": [
+      "Гла́вный сезо́н там ле́то.",
+      "Зимо́й тури́стов бо́льше, чем ле́том.",
+      "Весно́й приезжа́ет бо́льше всего́ госте́й."
+     ],
+     "optionsEn": [
+      "The main season there is summer.",
+      "There are more tourists in winter than in summer.",
+      "Most guests come in spring."
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-13-d1",
+   "title": "Numbers aloud",
+   "lines": [
+    {
+     "x": "Во́ду провели́ к двумста́м дома́м.",
+     "en": "Water has been brought to two hundred houses."
+    },
+    {
+     "x": "В клу́бе бы́ло о́коло девяно́ста челове́к.",
+     "en": "There were about ninety people in the club."
+    },
+    {
+     "x": "Нас бы́ло тро́е: Э́мма, Ми́ша и Баи́р Доржи́евич.",
+     "en": "There were three of us: Emma, Misha and Bair Dorzhievich."
+    },
+    {
+     "x": "У обо́их бра́тьев есть ло́дки.",
+     "en": "Both brothers have boats."
+    },
+    {
+     "x": "Две тре́тьих домо́в стоя́т у воды́.",
+     "en": "Two thirds of the houses stand by the water."
+    },
+    {
+     "x": "Тари́ф вы́растет на два с полови́ной проце́нта.",
+     "en": "The tariff will go up by two and a half per cent."
+    },
+    {
+     "x": "Концентра́ция фо́сфора превыша́ет но́рму в три ра́за.",
+     "en": "The concentration of phosphorus is three times the norm."
+    },
+    {
+     "x": "В сре́днем гость остаётся на три дня.",
+     "en": "On average a guest stays for three days."
+    },
+    {
+     "x": "Безрабо́тица сни́зилась с пяти́ до трёх проце́нтов.",
+     "en": "Unemployment fell from five to three per cent."
+    },
+    {
+     "x": "Э́мма взяла́ про́бы в двена́дцати то́чках.",
+     "en": "Emma took samples at twelve points."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-13-tr1",
+   "title": "Emma's results",
+   "intro": "Emma wrote up her results first in English for her old professor in Ireland, who asked how sure she was. Put them into Russian for Bair Dorzhievich. A woman is writing. Point: то́чка; the norm: но́рма; margin of error: погре́шность. Write the numbers in words.",
+   "lines": [
+    {
+     "en": "Results of the winter samples: the bay at Sosnovy Mys, January and February 2028.",
+     "x": "Результа́ты зи́мних проб: бу́хта посёлка Сосно́вый Мыс, янва́рь и февра́ль 2028 го́да.",
+     "alts": [
+      "Результа́ты зи́мних проб: бу́хта Сосно́вого Мы́са, янва́рь и февра́ль 2028 го́да.",
+      "Результа́ты зи́мних проб, бу́хта посёлка Сосно́вый Мыс, янва́рь и февра́ль 2028 го́да.",
+      "Результа́ты зи́мних проб: бу́хта у посёлка Сосно́вый Мыс, янва́рь и февра́ль 2028 го́да."
+     ]
+    },
+    {
+     "en": "The samples were taken through holes in the ice at twelve points.",
+     "x": "Про́бы бы́ли взя́ты из лу́нок во льду в двена́дцати то́чках.",
+     "alts": [
+      "Про́бы взя́ты из лу́нок во льду в двена́дцати то́чках.",
+      "Про́бы бра́ли из лу́нок во льду в двена́дцати то́чках.",
+      "Я взяла́ про́бы из лу́нок во льду в двена́дцати то́чках.",
+      "Про́бы бы́ли взя́ты че́рез лу́нки во льду в двена́дцати то́чках."
+     ]
+    },
+    {
+     "en": "Three points out of twelve are within the norm.",
+     "x": "Три то́чки из двена́дцати в преде́лах но́рмы.",
+     "alts": [
+      "Три то́чки из двена́дцати нахо́дятся в преде́лах но́рмы.",
+      "Три из двена́дцати то́чек в преде́лах но́рмы."
+     ]
+    },
+    {
+     "en": "At the other nine there is more nitrogen and phosphorus than the norm.",
+     "x": "В остальны́х девяти́ то́чках азо́та и фо́сфора бо́льше но́рмы.",
+     "alts": [
+      "В остальны́х девяти́ азо́та и фо́сфора бо́льше но́рмы.",
+      "В остальны́х девяти́ то́чках азо́та и фо́сфора бо́льше, чем но́рма.",
+      "В остальны́х девяти́ то́чках бо́льше азо́та и фо́сфора, чем допуска́ет но́рма."
+     ]
+    },
+    {
+     "en": "At points seven and nine the concentration of phosphorus is two and a half to three times the norm.",
+     "x": "В то́чках семь и де́вять концентра́ция фо́сфора превыша́ет но́рму в два с полови́ной, в три ра́за.",
+     "alts": [
+      "В седьмо́й и девя́той то́чках концентра́ция фо́сфора превыша́ет но́рму в два с полови́ной, в три ра́за.",
+      "В то́чках семь и де́вять концентра́ция фо́сфора превыша́ет но́рму в два с полови́ной и́ли в три ра́за.",
+      "В седьмо́й и девя́той то́чках концентра́ция фо́сфора в два с полови́ной, в три ра́за превыша́ет но́рму.",
+      "В то́чках семь и де́вять концентра́ция фо́сфора превыша́ет но́рму от двух с полови́ной до трёх раз."
+     ]
+    },
+    {
+     "en": "How sure am I? The margin of error of the analysis is about ten per cent.",
+     "x": "Наско́лько я уве́рена? Погре́шность ана́лиза составля́ет о́коло десяти́ проце́нтов.",
+     "alts": [
+      "Наско́лько я уве́рена? Погре́шность ана́лиза о́коло десяти́ проце́нтов.",
+      "Наско́лько я уве́рена? Погре́шность ана́лиза составля́ет приблизи́тельно де́сять проце́нтов."
+     ]
+    },
+    {
+     "en": "But twelve points are not enough: in May I will take samples again, at twice as many points.",
+     "x": "Но двена́дцати то́чек недоста́точно: в ма́е я сно́ва возьму́ про́бы, в два ра́за бо́льше то́чек.",
+     "alts": [
+      "Но двена́дцати то́чек ма́ло: в ма́е я сно́ва возьму́ про́бы, в два ра́за бо́льше то́чек.",
+      "Но двена́дцати то́чек недоста́точно: в ма́е я сно́ва возьму́ про́бы, вдво́е бо́льше то́чек.",
+      "Но двена́дцати то́чек недоста́точно: в ма́е я ещё раз возьму́ про́бы в два ра́за бо́льшем числе́ то́чек."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-13-b1",
+   "title": "Guests by month",
+   "sents": [
+    {
+     "x": "На диагра́мме пока́зано число́ госте́й посёлка Сосно́вый Мыс по ме́сяцам за 2027 год, по да́нным администра́ции.",
+     "en": "The chart shows the number of guests in the village of Sosnovy Mys by month for 2027, according to the administration."
+    },
+    {
+     "x": "С января́ по май приезжа́ло не бо́лее двухсо́т госте́й в ме́сяц.",
+     "en": "From January to May no more than two hundred guests came a month."
+    },
+    {
+     "x": "В ию́не их ста́ло вдво́е бо́льше, а пик пришёлся на ию́ль и а́вгуст: о́коло двух ты́сяч в ка́ждом ме́сяце.",
+     "en": "In June there were twice as many, and the peak came in July and August: about two thousand in each month."
+    },
+    {
+     "x": "В сентябре́ число́ госте́й сократи́лось в пять раз.",
+     "en": "In September the number of guests fell fivefold."
+    },
+    {
+     "x": "Ме́ньше всего́ госте́й бы́ло в ноябре́: о́коло ста.",
+     "en": "The fewest guests came in November: about a hundred."
+    },
+    {
+     "x": "Таки́м о́бразом, на два ле́тних ме́сяца прихо́дится две тре́тьих всех госте́й го́да.",
+     "en": "So the two summer months account for two thirds of all the year's guests."
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-13-sc1",
+   "title": "At the administration",
+   "brief": "You are Emma. You go to the village administration and ask the secretary for the village's figures: households, the year, guesthouses, treatment, a copy of the table, and how exact a figure is. Use вы.",
+   "turns": [
+    {
+     "npc": "До́брый день. Слу́шаю вас.",
+     "npcEn": "Good afternoon. How can I help?",
+     "intent": "Say hello and who you are, a scientist from the station, and ask for the village's figures: how many households and how many residents.",
+     "accept": [
+      "Здра́вствуйте. Я Э́мма Смит, нау́чный сотру́дник ста́нции. Мне нужны́ ци́фры по посёлку: ско́лько дворо́в и ско́лько жи́телей.",
+      "До́брый день! Я Э́мма, я рабо́таю на ста́нции. Скажи́те, пожа́луйста, ско́лько в посёлке дворо́в и ско́лько жи́телей?",
+      "Здра́вствуйте, я с нау́чной ста́нции. Мо́жно узна́ть, ско́лько в посёлке дворо́в и жи́телей?"
+     ],
+     "require": [
+      {
+       "label": "the station (ста́нция)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ста́?нци́?[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "households or residents (дворы́, жи́тели)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:дво́?р[\\p{L}\\p{M}]*|жи́?т[её]́?л[\\p{L}\\p{M}]*|ч[её]́?ло́?в[её]́?к[\\p{L}\\p{M}]*|на́?с[её]́?л[её]́?ни́?[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "use вы",
+       "type": "none",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ты́?|т[её]́?бя́?|т[её]́?б[её]́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Пожа́луйста. Посёлок насчи́тывает сто со́рок два двора́ и четы́реста два́дцать жи́телей. Что ещё?",
+     "npcEn": "Certainly. The village has a hundred and forty-two households and four hundred and twenty residents. Anything else?",
+     "intent": "Ask what year the figures are for and where they come from: the census or the administration's own count.",
+     "accept": [
+      "А за како́й год э́ти да́нные? Э́то по пе́реписи и́ли по ва́шему учёту?",
+      "Скажи́те, пожа́луйста, э́то да́нные како́го го́да? И отку́да они́: из пе́реписи?",
+      "Э́то ци́фры за како́й год? Они́ из пе́реписи и́ли ва́ши?"
+     ],
+     "require": [
+      {
+       "label": "the year (год)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:го́?д[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "the source (пе́репись, учёт, отку́да)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:п[её]́?р[её]́?пи́?с[\\p{L}\\p{M}]*|у́?ч[её]́?т[\\p{L}\\p{M}]*|о́?тку́?да́?[\\p{L}\\p{M}]*|и́?сто́?чни́?к[\\p{L}\\p{M}]*|ва́?ш[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "На пе́рвое января́ э́того го́да, по на́шему учёту. По пе́реписи двадца́того го́да бы́ло четы́реста со́рок пять.",
+     "npcEn": "As at the first of January this year, by our own count. At the 2020 census there were four hundred and forty-five.",
+     "intent": "Ask how many guesthouses there are in the village.",
+     "accept": [
+      "А ско́лько в посёлке гостевы́х домо́в?",
+      "Скажи́те, пожа́луйста, ско́лько у вас гостевы́х домо́в?",
+      "Поня́тно. А гостевы́х домо́в ско́лько?"
+     ],
+     "require": [
+      {
+       "label": "guesthouses (гостевы́е дома́)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:го́?ст[её]́?в[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "how many (ско́лько)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ско́?льк[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Со́рок семь, ка́ждый тре́тий двор. Ле́том нас стано́вится вдво́е бо́льше.",
+     "npcEn": "Forty-seven, every third household. In summer there are twice as many of us.",
+     "intent": "Ask how many houses have proper treatment of their waste water.",
+     "accept": [
+      "А у ско́льких домо́в есть очистны́е сооруже́ния?",
+      "Ско́лько домо́в име́ют норма́льную очи́стку сто́ков?",
+      "А ско́лько домо́в с очистны́ми?"
+     ],
+     "require": [
+      {
+       "label": "treatment (очи́стка, очистны́е)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:о́?чи́?стк[\\p{L}\\p{M}]*|о́?чи́?стн[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "how many (ско́лько)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ско́?льк[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Со́рок во́семь, приме́рно треть. Остальны́е две тре́ти по́льзуются я́мами. А заче́м вам?",
+     "npcEn": "Forty-eight, about a third. The other two thirds use cesspits. What do you need it for?",
+     "intent": "Explain that you are studying the water in the bay and need the figures for your work, and ask whether you may copy the table.",
+     "accept": [
+      "Я изуча́ю во́ду в бу́хте, и мне нужны́ э́ти ци́фры для рабо́ты. Мо́жно мне скопи́ровать табли́цу?",
+      "Для рабо́ты: я иссле́дую во́ду в бу́хте. Мо́жно сде́лать ко́пию табли́цы?",
+      "Я занима́юсь водо́й в бу́хте, э́то для рабо́ты. Мо́жно я сфотографи́рую табли́цу?"
+     ],
+     "require": [
+      {
+       "label": "the water or the bay (вода́, бу́хта)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:во́?д[\\p{L}\\p{M}]*|бу́?хт[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "a copy (ко́пия, скопи́ровать, сфотографи́ровать)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ко́?пи́?[\\p{L}\\p{M}]*|ско́?пи́?р[\\p{L}\\p{M}]*|сфо́?то́?гра́?фи́?р[\\p{L}\\p{M}]*|п[её]́?р[её]́?пи́?са́?ть[\\p{L}\\p{M}]*|п[её]́?р[её]́?пи́?шу́?[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Мо́жно, она́ всё равно́ есть на на́шем са́йте. То́лько укажи́те исто́чник.",
+     "npcEn": "You may, it's on our website anyway. Just give the source.",
+     "intent": "Promise to give the source, and ask whether the figure for guests is exact or approximate.",
+     "accept": [
+      "Коне́чно, я укажу́ исто́чник. А ци́фра по гостя́м то́чная и́ли приблизи́тельная?",
+      "Обяза́тельно укажу́. Скажи́те, а число́ госте́й то́чное и́ли вы его́ округли́ли?",
+      "Хорошо́, укажу́. А госте́й вы счита́ете то́чно и́ли приблизи́тельно?"
+     ],
+     "require": [
+      {
+       "label": "you'll give the source (укажу́)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:у́?ка́?жу́?[\\p{L}\\p{M}]*|и́?сто́?чни́?к[\\p{L}\\p{M}]*|со́?шлю́?сь[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "exact or approximate (то́чный, приблизи́тельный)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:то́?чн[\\p{L}\\p{M}]*|при́?бли́?зи́?т[её]́?льн[\\p{L}\\p{M}]*|о́?кру́?гл[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "Дома́ мы счита́ем то́чно. А вот госте́й нет: не все хозя́ева о них сообща́ют. Там оши́бка мо́жет быть до двадцати́ проце́нтов.",
+     "npcEn": "We count houses exactly. Guests, no: not all the owners report them. The error there can be up to twenty per cent.",
+     "intent": "Thank her, say you understand, and that you will write that the figure for guests is approximate.",
+     "accept": [
+      "Спаси́бо, поняла́. Я напишу́, что ци́фра по гостя́м приблизи́тельная.",
+      "Поня́тно, спаси́бо вам большо́е. Я так и напишу́: число́ госте́й приблизи́тельное.",
+      "Спаси́бо! Я укажу́, что да́нные о гостя́х приблизи́тельные."
+     ],
+     "require": [
+      {
+       "label": "thank her",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:спа́?си́?бо́?|бла́?го́?да́?рю́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "approximate (приблизи́тельно, о́коло)",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:при́?бли́?зи́?т[её]́?льн[\\p{L}\\p{M}]*|о́?ко́?ло́?[\\p{L}\\p{M}]*|по́?гр[её]́?шн[\\p{L}\\p{M}]*|н[её]́?то́?чн[\\p{L}\\p{M}]*|при́?м[её]́?рн[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-13-k1",
+   "title": "Figures and the economy",
+   "brief": "As in parts 1 and 3 of the ТРКИ-2 speaking paper: read a paragraph of the story aloud, answer two people, say four lines with feeling, discuss three questions, and describe two charts.",
+   "prompts": [
+    {
+     "x": "На сле́дующий день она́ пошла́ в администра́цию и попроси́ла ци́фры по посёлку. Секрета́рь, споко́йная же́нщина с очка́ми на цепо́чке, дала́ ей табли́цу и предупреди́ла, что не́которые ци́фры приблизи́тельные. Посёлок насчи́тывал сто со́рок два двора́ и четы́реста два́дцать жи́телей. Э́мма перепи́сывала ци́фры в тетра́дь, и с ка́ждой строко́й ей станови́лось всё ху́же. У двух трете́й домо́в не́ было норма́льной очи́стки. Гостевы́е дома́ составля́ли треть всех домо́в, но ле́том, когда́ населе́ние посёлка удва́ивалось, они́ потребля́ли полови́ну всей воды́.",
+     "en": "Read this paragraph of the story aloud. Then play it and compare: the stress marks appear.",
+     "model": [
+      {
+       "x": "На сле́дующий день она́ пошла́ в администра́цию и попроси́ла ци́фры по посёлку.",
+       "en": "The next day she went to the administration and asked for the figures for the village."
+      },
+      {
+       "x": "Секрета́рь, споко́йная же́нщина с очка́ми на цепо́чке, дала́ ей табли́цу и предупреди́ла, что не́которые ци́фры приблизи́тельные.",
+       "en": "The secretary, a calm woman with glasses on a chain, gave her a table and warned her that some of the figures were approximate."
+      },
+      {
+       "x": "Посёлок насчи́тывал сто со́рок два двора́ и четы́реста два́дцать жи́телей.",
+       "en": "The village numbered a hundred and forty-two households and four hundred and twenty residents."
+      },
+      {
+       "x": "Э́мма перепи́сывала ци́фры в тетра́дь, и с ка́ждой строко́й ей станови́лось всё ху́же.",
+       "en": "Emma copied the figures into her notebook, and with every line she felt worse."
+      },
+      {
+       "x": "У двух трете́й домо́в не́ было норма́льной очи́стки.",
+       "en": "Two thirds of the houses had no proper treatment."
+      },
+      {
+       "x": "Гостевы́е дома́ составля́ли треть всех домо́в, но ле́том, когда́ населе́ние посёлка удва́ивалось, они́ потребля́ли полови́ну всей воды́.",
+       "en": "The guesthouses made up a third of all the houses, but in summer, when the village's population doubled, they used half of all the water."
+      }
+     ]
+    },
+    {
+     "x": "Девяно́сто во́семь проце́нтов очи́стки. Лу́чше не быва́ет.",
+     "en": "Answer Gleb with doubt: \"Ninety-eight per cent treatment. It doesn't get better than that.\"",
+     "s": "Глеб",
+     "hints": [
+      "Возмо́жно, но ...",
+      "А когда́ ...?",
+      "Я не уве́рена, что ..."
+     ],
+     "model": [
+      {
+       "x": "Возмо́жно, но девяно́сто во́семь проце́нтов на бума́ге ещё не девяно́сто во́семь на де́ле.",
+       "en": "Maybe, but ninety-eight per cent on paper isn't yet ninety-eight in practice."
+      },
+      {
+       "x": "А когда́ очистны́е начну́т рабо́тать? С пе́рвого дня и́ли по́сле откры́тия?",
+       "en": "And when will the treatment plant start working? From the first day or after the opening?"
+      },
+      {
+       "x": "Я не уве́рена, что всё бу́дет так, как в прое́кте.",
+       "en": "I'm not sure everything will be as it is in the project."
+      },
+      {
+       "x": "Покажи́те мне, пожа́луйста, гра́фик рабо́т.",
+       "en": "Please show me the work schedule."
+      }
+     ]
+    },
+    {
+     "x": "А е́сли ба́бушка узна́ет, что я счита́л тру́бы?",
+     "en": "Reassure Misha: \"And what if Grandma finds out I was counting the pipes?\"",
+     "s": "Ми́ша",
+     "hints": [
+      "Не волну́йся, ...",
+      "Ты ничего́ плохо́го ...",
+      "Е́сли на́до, я сама́ ..."
+     ],
+     "model": [
+      {
+       "x": "Не волну́йся, ты ничего́ плохо́го не сде́лал.",
+       "en": "Don't worry, you haven't done anything wrong."
+      },
+      {
+       "x": "Ты про́сто помо́г мне счита́ть, э́то рабо́та, а не секре́т.",
+       "en": "You just helped me count, that's work, not a secret."
+      },
+      {
+       "x": "Е́сли на́до, я сама́ всё объясню́ ба́бушке.",
+       "en": "If need be, I'll explain everything to your grandmother myself."
+      },
+      {
+       "x": "И без неё никто́ ничего́ реша́ть не бу́дет, обеща́ю.",
+       "en": "And nobody is going to decide anything without her, I promise."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say these four lines aloud: the first with surprise, the second with fear, the third with relief, the fourth with irony. Then play them and compare.",
+     "hints": [
+      "В три ра́за вы́ше но́рмы?",
+      "А е́сли э́то на́ша труба́?",
+      "Тре́тья то́чка чи́стая!",
+      "Ну коне́чно, девяно́сто во́семь проце́нтов."
+     ],
+     "model": [
+      {
+       "x": "В три ра́за вы́ше но́рмы?",
+       "en": "Three times the norm? (surprise)"
+      },
+      {
+       "x": "А е́сли э́то на́ша труба́?",
+       "en": "And what if it's our pipe? (fear)"
+      },
+      {
+       "x": "Тре́тья то́чка чи́стая!",
+       "en": "Point three is clean! (relief)"
+      },
+      {
+       "x": "Ну коне́чно, девяно́сто во́семь проце́нтов.",
+       "en": "Oh, of course, ninety-eight per cent. (irony)"
+      }
+     ]
+    },
+    {
+     "x": "Говоря́т ли ци́фры пра́вду?",
+     "en": "Do figures tell the truth?",
+     "s": "Веду́щий",
+     "hints": [
+      "По-мо́ему, ...",
+      "Ци́фре ну́жен ...",
+      "Наприме́р, ...",
+      "Поэ́тому ..."
+     ],
+     "model": [
+      {
+       "x": "По-мо́ему, ци́фры са́ми по себе́ не врут, но их легко́ поня́ть непра́вильно.",
+       "en": "In my view, figures don't lie in themselves, but they are easy to misunderstand."
+      },
+      {
+       "x": "Ци́фре ну́жен исто́чник: кто её посчита́л и как.",
+       "en": "A figure needs a source: who counted it and how."
+      },
+      {
+       "x": "Ей ну́жен год, потому́ что за де́сять лет всё мо́жет измени́ться.",
+       "en": "It needs a year, because in ten years everything can change."
+      },
+      {
+       "x": "И нужна́ погре́шность: опро́с ста челове́к и опро́с ты́сячи не одно́ и то же.",
+       "en": "And it needs a margin of error: a survey of a hundred people and a survey of a thousand are not the same thing."
+      },
+      {
+       "x": "Наприме́р, в одно́м посёлке тури́стов ста́ло вдво́е бо́льше, но е́сли ра́ньше их бы́ло де́сять, а тепе́рь два́дцать, э́то почти́ ничего́ не зна́чит.",
+       "en": "For example, in one village there are twice as many tourists, but if there used to be ten and now there are twenty, that means almost nothing."
+      },
+      {
+       "x": "Поэ́тому я ве́рю ци́фрам, но всегда́ спра́шиваю, отку́да они́.",
+       "en": "So I trust figures, but I always ask where they come from."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ци́фры не врут.",
+       "en": "Figures don't lie."
+      },
+      {
+       "x": "Им на́до ве́рить.",
+       "en": "You have to believe them."
+      }
+     ]
+    },
+    {
+     "x": "Мо́жет ли посёлок жить то́лько тури́змом?",
+     "en": "Can a village live on tourism alone?",
+     "s": "Веду́щий",
+     "hints": [
+      "С одно́й стороны́, ...",
+      "С друго́й стороны́, ...",
+      "Кро́ме того́, ...",
+      "Поэ́тому, по-мо́ему, ..."
+     ],
+     "model": [
+      {
+       "x": "С одно́й стороны́, тури́зм даёт рабо́ту и де́ньги, осо́бенно там, где друго́й рабо́ты почти́ нет.",
+       "en": "On the one hand, tourism gives work and money, especially where there is almost no other work."
+      },
+      {
+       "x": "Во мно́гих посёлках на него́ прихо́дится до полови́ны дохо́дов.",
+       "en": "In many villages it accounts for up to half of all income."
+      },
+      {
+       "x": "С друго́й стороны́, сезо́н коро́ткий, два и́ли три ме́сяца, а жить ну́жно це́лый год.",
+       "en": "On the other hand, the season is short, two or three months, and you have to live all year."
+      },
+      {
+       "x": "Кро́ме того́, тури́сты до́рого обхо́дятся ме́сту: вода́, му́сор, шум.",
+       "en": "Besides, tourists cost a place dear: water, rubbish, noise."
+      },
+      {
+       "x": "Поэ́тому, по-мо́ему, посёлку нужны́ и други́е заня́тия: ры́ба, ремёсла, рабо́та, кото́рую мо́жно де́лать из до́ма.",
+       "en": "So, in my view, a village needs other occupations too: fish, crafts, work you can do from home."
+      },
+      {
+       "x": "Тури́зм хоро́ш, когда́ он одна́ из ног сту́ла, а не еди́нственная нога́.",
+       "en": "Tourism is good when it is one leg of the chair, not the only leg."
+      }
+     ],
+     "model2": [
+      {
+       "x": "А на что ещё жить?",
+       "en": "And what else is there to live on?"
+      },
+      {
+       "x": "Друго́й рабо́ты всё равно́ нет.",
+       "en": "There's no other work anyway."
+      }
+     ]
+    },
+    {
+     "x": "Кто до́лжен плати́ть за чи́стую во́ду: госуда́рство, би́знес и́ли ка́ждый дом?",
+     "en": "Who should pay for clean water: the state, business or each household?",
+     "s": "Веду́щий",
+     "hints": [
+      "Я ду́маю, ...",
+      "Госуда́рство ...",
+      "Би́знес ...",
+      "Справедли́вое пра́вило ..."
+     ],
+     "model": [
+      {
+       "x": "Я ду́маю, плати́ть должны́ все, но по-ра́зному.",
+       "en": "I think everyone should pay, but in different ways."
+      },
+      {
+       "x": "Госуда́рство должно́ стро́ить больши́е очистны́е для посёлков, потому́ что одному́ посёлку э́то не по си́лам.",
+       "en": "The state should build large treatment plants for villages, because one village can't manage it alone."
+      },
+      {
+       "x": "Би́знес до́лжен плати́ть за то, что сбра́сывает сам: е́сли гости́ница даёт полови́ну сто́ков, она́ и пла́тит полови́ну.",
+       "en": "Business should pay for what it discharges itself: if a hotel produces half the waste water, it pays half."
+      },
+      {
+       "x": "А ка́ждый дом пла́тит небольшу́ю су́мму в ме́сяц, как за свет.",
+       "en": "And each household pays a small sum a month, as it does for electricity."
+      },
+      {
+       "x": "Справедли́вое пра́вило просто́е: кто бо́льше по́льзуется водо́й, тот бо́льше и пла́тит.",
+       "en": "The fair rule is simple: whoever uses more water pays more."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Пусть пла́тит госуда́рство.",
+       "en": "Let the state pay."
+      }
+     ]
+    },
+    {
+     "x": "Опиши́те ка́ждую диагра́мму и скажи́те, как они́ свя́заны.",
+     "en": "Picture 1: a bar chart of guests in Sosnovy Mys by month, low all year and tall in July and August. Picture 2: a line chart of phosphorus at points one to twelve in the bay, with two peaks, at points seven and nine. Describe each chart and say how they are connected.",
+     "s": "Веду́щий",
+     "hints": [
+      "на пе́рвой диагра́мме ви́дно, что",
+      "в два ра́за",
+      "пик прихо́дится на"
+     ],
+     "model": [
+      {
+       "x": "На пе́рвой диагра́мме ви́дно, что бо́льше всего́ госте́й приезжа́ет в ию́ле и а́вгусте.",
+       "en": "The first chart shows that most guests come in July and August."
+      },
+      {
+       "x": "Пик прихо́дится на ию́ль: о́коло двух ты́сяч челове́к, в де́сять раз бо́льше, чем в ма́рте.",
+       "en": "The peak falls in July: about two thousand people, ten times as many as in March."
+      },
+      {
+       "x": "На второ́й диагра́мме мы ви́дим концентра́цию фо́сфора в двена́дцати то́чках бу́хты.",
+       "en": "In the second chart we see the concentration of phosphorus at twelve points in the bay."
+      },
+      {
+       "x": "У неё два пи́ка, в седьмо́й и девя́той то́чках, где фо́сфора в два с полови́ной, в три ра́за бо́льше но́рмы.",
+       "en": "It has two peaks, at points seven and nine, where there is two and a half to three times the norm of phosphorus."
+      },
+      {
+       "x": "Мне ка́жется, диагра́ммы свя́заны: ле́том люде́й в посёлке вдво́е бо́льше, зна́чит, и сто́ков бо́льше.",
+       "en": "I think the charts are connected: in summer there are twice as many people in the village, so there is more waste water too."
+      },
+      {
+       "x": "Но что́бы э́то доказа́ть, ну́жно сравни́ть ле́тние и зи́мние про́бы.",
+       "en": "But to prove it you would need to compare summer and winter samples."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-13-w1",
+   "title": "Describe a chart",
+   "prompt": "Exam task: describe the chart of guests in Sosnovy Mys by month in 2027 (January to May about 150 a month, June 400, July and August about 2,000 each, September 400, October to December about 100 a month), or a real chart or table you know, 120 to 160 words. Give the source and the year, the trend, the highest and the lowest figure, a comparison in times or per cent, and a careful conclusion.",
+   "minWords": 120,
+   "maxWords": 160,
+   "plan": [
+    "What the chart shows, with its source and year: На диагра́мме пока́зано ... по да́нным ...",
+    "The trend: С января́ по май ..., зате́м ...",
+    "The peak and the lowest point: Пик прихо́дится на ...; ме́ньше всего́ ...",
+    "A comparison: в ... раз бо́льше, на ... проце́нтов, вдво́е",
+    "A share: На ... прихо́дится две тре́тьих ...",
+    "A careful conclusion: Мо́жно предположи́ть, что ...; одна́ко да́нные приблизи́тельные."
+   ],
+   "checks": [
+    {
+     "label": "at least 120 words",
+     "type": "minWords",
+     "n": 120
+    },
+    {
+     "label": "the chart or table (диагра́мма, табли́ца)",
+     "type": "regex",
+     "pattern": "диагра́?мм|табли́?ц|гра́?фик",
+     "flags": "iu"
+    },
+    {
+     "label": "a comparison (в два ра́за, вдво́е, проце́нт)",
+     "type": "regex",
+     "pattern": "ра́?з(?:а)?(?![а-яё])|вдво́?е|втро́?е|проце́?нт",
+     "flags": "iu"
+    },
+    {
+     "label": "the highest or lowest (пик, бо́льше всего́, ме́ньше всего́)",
+     "type": "regex",
+     "pattern": "пик|бо́?льше всего́?|ме́?ньше всего́?|максима́?льн|минима́?льн",
+     "flags": "iu"
+    },
+    {
+     "label": "a careful conclusion (приблизи́тельно, мо́жно предположи́ть, возмо́жно)",
+     "type": "regex",
+     "pattern": "приблизи́?тельн|о́?коло|поря́?дка|предположи́?ть|возмо́?жно|ве́?роятно|погре́?шн",
+     "flags": "iu"
+    }
+   ],
+   "model": "На диагра́мме пока́зано число́ госте́й посёлка Сосно́вый Мыс по ме́сяцам за 2027 год, по да́нным администра́ции. С января́ по май госте́й бы́ло о́чень ма́ло, о́коло ста пяти́десяти в ме́сяц. В ию́не их ста́ло почти́ в три ра́за бо́льше, а пик пришёлся на ию́ль и а́вгуст: приблизи́тельно по две ты́сячи челове́к в ка́ждом ме́сяце. Э́то в трина́дцать раз бо́льше, чем зимо́й. В сентябре́ число́ госте́й сократи́лось в пять раз по сравне́нию с а́вгустом, а ме́ньше всего́ госте́й бы́ло с октября́ по дека́брь, о́коло ста в ме́сяц. Таки́м о́бразом, на два ле́тних ме́сяца прихо́дится две тре́тьих всех госте́й го́да. Мо́жно предположи́ть, что жизнь посёлка си́льно зави́сит от ле́та: е́сли ле́то бу́дет холо́дным и дождли́вым, посёлок потеря́ет бо́льшую часть дохо́дов. Одна́ко на́до по́мнить, что да́нные о гостя́х приблизи́тельные, и погре́шность мо́жет составля́ть до двадцати́ проце́нтов."
+  },
+  {
+   "id": "b2-13-w2",
+   "title": "Figures that will hurt",
+   "prompt": "Write a letter to a friend, 150 to 200 words: you have found figures that will hurt someone you like. Say what the figures show, why it is hard for you, and what you will do. Use ты.",
+   "minWords": 150,
+   "maxWords": 200,
+   "plan": [
+    "A greeting: Дорого́й ... ! / Дорога́я ... !",
+    "Why you are writing: Пишу́ тебе́, потому́ что ...",
+    "What the figures show, with numbers: Из ... то́лько ...; в ... ра́за бо́льше ...",
+    "Who will be hurt and why you like them",
+    "Why it is hard: Е́сли я ..., то ...; е́сли не ..., то ...",
+    "What you will do: Я реши́ла (реши́л) ...",
+    "Ask for advice and sign off: Как ты ду́маешь, ...? Обнима́ю, ..."
+   ],
+   "checks": [
+    {
+     "label": "at least 150 words",
+     "type": "minWords",
+     "n": 150
+    },
+    {
+     "label": "a greeting (Дорого́й, Приве́т)",
+     "type": "regex",
+     "pattern": "дорог|приве́?т|здра́?вствуй",
+     "flags": "iu"
+    },
+    {
+     "label": "figures (проце́нт, в три ра́за, треть, но́рма)",
+     "type": "regex",
+     "pattern": "проце́?нт|ра́?за?(?![а-яё])|но́?рм|ци́?фр|тре́?ть|тре́?тьих|полови́?н|\\d",
+     "flags": "iu"
+    },
+    {
+     "label": "what you will do (реши́ла, бу́ду, скажу́)",
+     "type": "regex",
+     "pattern": "реши́?л|бу́?ду|собира́?юсь|попро́?бую|скажу́?|расскажу́?|покажу́?",
+     "flags": "iu"
+    },
+    {
+     "label": "a closing (Обнима́ю, Пиши́, Твоя́, Твой)",
+     "type": "regex",
+     "pattern": "обнима́?ю|целу́?ю|пиши́?|твоя́?|твой|до встре́?чи",
+     "flags": "iu"
+    }
+   ],
+   "model": "Дорога́я Ки́ра! Пишу́ тебе́ по́здно но́чью, потому́ что не могу́ усну́ть. Ты зна́ешь, я всю зи́му брала́ про́бы в бу́хте. Тепе́рь результа́ты гото́вы, и они́ меня́ пуга́ют. Из двена́дцати то́чек чи́стые то́лько три. В двух то́чках фо́сфора в три ра́за бо́льше но́рмы, и и́менно там в бу́хту выхо́дят тру́бы ста́рых гостевы́х домо́в. Оди́н из э́тих домо́в тот, где я живу́. Хозя́йка корми́ла меня́ всю зи́му, а её дочь ста́ла мне подру́гой. Для них ле́то даёт две тре́тьих дохо́да за весь год. Е́сли я покажу́ ци́фры, все уви́дят, что винова́т не то́лько оте́ль, но и сам посёлок. Е́сли не покажу́, я переста́ну быть учёным. А ещё я бою́сь, что по́сле э́того мне в э́том до́ме бу́дет не́ с кем поговори́ть. Я реши́ла так: в ма́е я возьму́ про́бы ещё раз, в два ра́за бо́льше то́чек. Е́сли ци́фры подтвердя́тся, я сама́ всё расскажу́ хозя́йке, пре́жде чем об э́том узна́ет весь посёлок. Как ты ду́маешь, я права́? Ты всегда́ даёшь хоро́шие сове́ты. Обнима́ю тебя́. Твоя́ Э́мма."
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "lesson": "b2-13-l1",
+   "q": "Мы подошли́ к ___ дома́м у бе́рега.",
+   "en": "We walked up to the three houses by the shore.",
+   "options": [
+    "три",
+    "трём",
+    "трёх"
+   ],
+   "answer": 1,
+   "why": "к + dative: трём."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-13-l1",
+   "q": "Они́ жи́ли в пала́тке ___ су́ток.",
+   "en": "They lived in a tent for two days and nights.",
+   "options": [
+    "два",
+    "дво́е",
+    "двух"
+   ],
+   "answer": 1,
+   "why": "су́тки has no singular: дво́е су́ток."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-13-l1",
+   "x": "У обо́их сосе́дей есть ло́дки.",
+   "q": "У кого́ есть ло́дки?",
+   "en": "Who has boats?",
+   "options": [
+    "у одного́ сосе́да",
+    "у двух сосе́дей",
+    "ни у кого́"
+   ],
+   "optionsEn": [
+    "one neighbour",
+    "both neighbours",
+    "nobody"
+   ],
+   "answer": 1,
+   "why": "у обо́их: both of them have."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-13-l1",
+   "q": "Мы говори́ли о ___ рубля́х. (три́ста)",
+   "x": "трёхста́х",
+   "en": "We were talking about three hundred roubles.",
+   "why": "Prepositional: о трёхста́х."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-13-l1",
+   "q": "От посёлка до ста́нции о́коло ___ ме́тров. (девятьсо́т)",
+   "x": "девятисо́т",
+   "en": "It's about nine hundred metres from the village to the station.",
+   "why": "о́коло + genitive: девятисо́т."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-13-l1",
+   "en": "Both sisters work at the medical post.",
+   "x": "О́бе сестры́ рабо́тают в медпу́нкте.",
+   "alts": [],
+   "why": "Feminine: о́бе сестры́."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-13-l1",
+   "bad": "Анке́ту разда́ли две́сти гостя́м.",
+   "x": "Анке́ту разда́ли двумста́м гостя́м.",
+   "en": "The questionnaire was handed out to two hundred guests.",
+   "why": "Dative: двумста́м."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-13-l2",
+   "q": "Три ___ домо́в стоя́т на берегу́.",
+   "en": "Three fifths of the houses stand on the shore.",
+   "options": [
+    "пя́тые",
+    "пя́тых",
+    "пять"
+   ],
+   "answer": 1,
+   "why": "After три: genitive plural, пя́тых."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-13-l2",
+   "q": "Цена́ вы́росла ___ пятисо́т рубле́й.",
+   "en": "The price went up to five hundred roubles.",
+   "options": [
+    "до",
+    "на",
+    "в"
+   ],
+   "answer": 0,
+   "why": "The new level: до + genitive."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-13-l2",
+   "x": "Число́ госте́й увели́чилось втро́е.",
+   "q": "Как измени́лось число́ госте́й?",
+   "en": "How did the number of guests change?",
+   "options": [
+    "ста́ло в три ра́за бо́льше",
+    "ста́ло на три проце́нта бо́льше",
+    "ста́ло на треть ме́ньше"
+   ],
+   "optionsEn": [
+    "it became three times as large",
+    "it rose by three per cent",
+    "it fell by a third"
+   ],
+   "answer": 0,
+   "why": "втро́е: three times."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-13-l2",
+   "q": "Безрабо́тица в райо́не соста́вила полтора́ ___. (проце́нт)",
+   "x": "проце́нта",
+   "en": "Unemployment in the district was one and a half per cent.",
+   "why": "After полтора́: genitive singular."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-13-l2",
+   "q": "Расхо́ды на во́ду ___ на че́тверть. (увели́читься, past)",
+   "x": "увели́чились",
+   "en": "Spending on water went up by a quarter.",
+   "why": "расхо́ды is plural: увели́чились."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-13-l2",
+   "en": "Three fifths of the residents.",
+   "x": "Три пя́тых жи́телей.",
+   "alts": [],
+   "why": "три пя́тых + genitive."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-13-l2",
+   "bad": "Тари́ф вы́рос на полтора́ проце́нтов.",
+   "x": "Тари́ф вы́рос на полтора́ проце́нта.",
+   "en": "The tariff went up by one and a half per cent.",
+   "why": "After полтора́: проце́нта."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-13-l3",
+   "q": "Пик прода́ж прихо́дится ___ дека́брь.",
+   "en": "Sales peak in December.",
+   "options": [
+    "на",
+    "в",
+    "к"
+   ],
+   "answer": 0,
+   "why": "прихо́дится на + accusative."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-13-l3",
+   "q": "Гостевы́е дома́ ле́том потребля́ют поря́дка ___ кубоме́тров воды́ в су́тки.",
+   "en": "In summer the guesthouses use of the order of sixty cubic metres of water a day.",
+   "options": [
+    "шестьдеся́т",
+    "шести́десяти",
+    "шестью́десятью"
+   ],
+   "answer": 1,
+   "why": "поря́дка + genitive: шести́десяти."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-13-l3",
+   "x": "Как сле́дует из опро́са, две тре́тьих жи́телей за строи́тельство.",
+   "q": "Что показа́л опро́с?",
+   "en": "What did the survey show?",
+   "options": [
+    "Бо́льшая часть жи́телей за строи́тельство.",
+    "Бо́льшая часть жи́телей про́тив строи́тельства.",
+    "Жи́тели ещё не реши́ли."
+   ],
+   "optionsEn": [
+    "Most residents are for the building.",
+    "Most residents are against the building.",
+    "The residents haven't decided yet."
+   ],
+   "answer": 0,
+   "why": "две тре́тьих: most."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-13-l3",
+   "q": "Сброс сто́чных вод в о́зеро ___ на пять проце́нтов. (сократи́ться, past)",
+   "x": "сократи́лся",
+   "en": "The discharge of waste water into the lake fell by five per cent.",
+   "why": "сброс is masculine: сократи́лся."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-13-l3",
+   "q": "Как сле́дует из ___, пик прихо́дится на ию́ль. (табли́ца)",
+   "x": "табли́цы",
+   "en": "As follows from the table, the peak falls in July.",
+   "why": "как сле́дует из + genitive."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-13-l3",
+   "en": "On average a family spends a quarter of its income on food.",
+   "x": "В сре́днем семья́ тра́тит на еду́ че́тверть дохо́да.",
+   "alts": [
+    "В сре́днем семья́ тра́тит че́тверть дохо́да на еду́.",
+    "В сре́днем семья́ тра́тит на еду́ че́тверть свои́х дохо́дов.",
+    "В сре́днем семья́ тра́тит на пита́ние че́тверть дохо́да."
+   ],
+   "why": "в сре́днем; че́тверть + genitive."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-13-l3",
+   "bad": "На сре́днем тури́ст приезжа́ет на неде́лю.",
+   "x": "В сре́днем тури́ст приезжа́ет на неде́лю.",
+   "en": "On average a tourist comes for a week.",
+   "why": "в сре́днем, never на сре́днем."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-13-l3",
+   "bad": "В посёлке живёт поря́дка пятьсо́т челове́к.",
+   "x": "В посёлке живёт поря́дка пятисо́т челове́к.",
+   "en": "Of the order of five hundred people live in the village.",
+   "why": "поря́дка + genitive: пятисо́т."
+  }
+ ]
+}
