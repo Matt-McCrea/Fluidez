@@ -1,0 +1,244 @@
+{
+ "note": "Inputs to correct and cells accepted as an Amman difference. inputs: word -> {past, pres, form, cells, reason}; cells gives an irregular verb cell by cell. accept: \"word|tense.person\" -> reason. Every entry needs the native reader (signed: null until then).",
+ "inputs": {
+  "عمل": {
+   "pres": "biʕmal",
+   "reason": "ʕimil: Wiktionary has biʕmil; in Jordan a CiCiC verb with ʕ takes a in the present (biʕmal, bitiʕmal), as the pilot unit a1-05 teaches",
+   "signed": null
+  },
+  "إجا": {
+   "reason": "ija: irregular, the forms are Wiktionary's table with the Amman 'ija' and 'taʕāl' (no regular rule)",
+   "cells": {
+    "past": {
+     "ana": "jīt",
+     "inta": "jīt",
+     "inti": "jīti",
+     "huwwe": "ija",
+     "hiyye": "ijat",
+     "iḥna": "jīna",
+     "intu": "jītu",
+     "humme": "iju"
+    },
+    "pres": {
+     "ana": "bāji",
+     "inta": "bitīji",
+     "inti": "bitīji",
+     "huwwe": "bīji",
+     "hiyye": "bitīji",
+     "iḥna": "binīji",
+     "intu": "bitīju",
+     "humme": "bīju"
+    },
+    "subj": {
+     "ana": "āji",
+     "inta": "tīji",
+     "inti": "tīji",
+     "huwwe": "yīji",
+     "hiyye": "tīji",
+     "iḥna": "nīji",
+     "intu": "tīju",
+     "humme": "yīju"
+    },
+    "imp": {
+     "inta": "taʕāl",
+     "inti": "taʕāli",
+     "intu": "taʕālu"
+    }
+   }
+  },
+  "حب": {
+   "pres": "biḥibb",
+   "reason": "ḥabb: Wiktionary's present is its ana form baḥibb; the b- present of huwwe is biḥibb, as every Form I doubled verb (biḥibb, bitḥibb, bashidd)",
+   "signed": null
+  },
+  "اتصل": {
+   "pres": "bittiṣil",
+   "form": "VIII",
+   "reason": "ittaṣal: Form VIII with the t assimilated: bittiṣil (the prefix t and the stem t are one, as in Wiktionary's btittaṣel said fast), never ittaiṣli; i for a in the stem as in every CiCiC present of VIII (ittiṣil, ittiṣli)",
+   "signed": null,
+   "cells": {
+    "pres": {
+     "ana": "battiṣil",
+     "inta": "bittiṣil",
+     "inti": "bittiṣli",
+     "huwwe": "bittiṣil",
+     "hiyye": "bittiṣil",
+     "iḥna": "binittiṣil",
+     "intu": "bittiṣlu",
+     "humme": "bittiṣlu"
+    },
+    "subj": {
+     "ana": "attiṣil",
+     "inta": "tittiṣil",
+     "inti": "tittiṣli",
+     "huwwe": "yittiṣil",
+     "hiyye": "tittiṣil",
+     "iḥna": "nittiṣil",
+     "intu": "tittiṣlu",
+     "humme": "yittiṣlu"
+    },
+    "imp": {
+     "inta": "ittiṣil",
+     "inti": "ittiṣli",
+     "intu": "ittiṣlu"
+    }
+   }
+  },
+  "وزن": {
+   "pres": "būzin",
+   "reason": "wazan: an assimilated w- verb: Amman būzin, bitūzin, past wazan (never biwzin); the ana forms are given by hand",
+   "signed": null,
+   "cells": {
+    "pres": {
+     "ana": "būzin"
+    },
+    "subj": {
+     "ana": "ūzin"
+    },
+    "imp": {
+     "inta": "ūzin",
+     "inti": "ūzini",
+     "intu": "ūzinu"
+    }
+   }
+  }
+ },
+ "accept": {},
+ "signed": null,
+ "presFix": {
+  "غصب|ghaṣab": {
+   "prTr": "bighṣib",
+   "pr": "بِغْصِب",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "هدى|hadda": {
+   "prTr": "bihaddi",
+   "pr": "بِهَدّي",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "زبط|ẓabaṭ": {
+   "prTr": "bizbuṭ",
+   "pr": "بِزْبُط",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "زبط|ẓabbaṭ": {
+   "prTr": "bizabbiṭ",
+   "pr": "بِزَبِّط",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "بقى|baka": {
+   "prTr": "bibʔa",
+   "pr": "بِبْقى",
+   "reason": "baʔa, the ق said ʔ (Wiktionary's baka is the g or k reading)",
+   "signed": null,
+   "past": "baʔa"
+  },
+  "استغنى|istaghna": {
+   "prTr": "bistaghni",
+   "pr": "بِسْتَغْني",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "تعرض|tʕarraḍ": {
+   "prTr": "bitʕarraḍ",
+   "pr": "بِتْعَرَّض",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "راجع|rājaʕ": {
+   "prTr": "birājiʕ",
+   "pr": "بِراجِع",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "قضى|qaḍa": {
+   "prTr": "biʔḍi",
+   "pr": "بِقْضي",
+   "reason": "ʔaḍa, the ق said ʔ",
+   "signed": null,
+   "past": "ʔaḍa"
+  },
+  "قصد|ʔaṣad": {
+   "prTr": "biʔṣid",
+   "pr": "بِقْصِد",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "كورن|koran": {
+   "prTr": "bikōran",
+   "pr": "بِكَوْرَن",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "شتى|shatta": {
+   "prTr": "bishatti",
+   "pr": "بِشَتّي",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "فاصل|fāṣal": {
+   "prTr": "bifāṣel",
+   "pr": "بِفاصِل",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "انغلى|inghala": {
+   "prTr": "binghali",
+   "pr": "بِنْغَلي",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "التغى|iltagha": {
+   "prTr": "biltghi",
+   "pr": "بِلْتْغي",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "بعبش|baʕbash": {
+   "prTr": "bibaʕbish",
+   "pr": "بِبَعْبِش",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "تعالج|tʕālaj": {
+   "prTr": "bitʕālaj",
+   "pr": "بِتْعالَج",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "تتاوب|ttāwab": {
+   "prTr": "bittāwab",
+   "pr": "بِتْتاوَب",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "تطاوش|tṭāwash": {
+   "prTr": "bitṭāwash",
+   "pr": "بِتْطاوَش",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "تجعلك|tjaʕlak": {
+   "prTr": "bitjaʕlak",
+   "pr": "بِتْجَعْلَك",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "أنعم|ʔanʕam": {
+   "prTr": "binʕim",
+   "pr": "بِنْعِم",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  },
+  "أرجل|ʔargal": {
+   "prTr": "biʔargil",
+   "pr": "بِأَرْگِل",
+   "reason": "Wiktionary's present is the Jerusalem or a bare spelling the reader cannot read; the Amman b- present with its marks",
+   "signed": null
+  }
+ }
+}

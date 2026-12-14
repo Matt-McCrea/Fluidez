@@ -31,7 +31,7 @@
   var ENGLISH = /\b(from|who|what|where|when|why|how|the|to|is|are|you|and|have|has|with|for|of|it|we|they|she|his|her|my|your|in|on|at|was|were|will|would|that|this)\b/i;
   function isTargetText(x) {
     x = String(x || ''); if (!x.trim()) return false;
-    if (D.lang.code === 'ru' || D.lang.code === 'ar') return /[\u0400-\u04FF\u0600-\u06FF]/.test(x);
+    if (D.lang.code === 'ru' || D.lang.code === 'ar' || D.lang.code === 'lev') return /[\u0400-\u04FF\u0600-\u06FF]/.test(x);
     return !ENGLISH.test(x);
   }
 
@@ -471,7 +471,7 @@
     }
 
     /* Russian or Arabic written in Latin letters is compared with the line as it sounds */
-    function latin(v, line) { return /^(ru|ar)$/.test(D.lang.code) && /[a-z]/i.test(v) && !/[\u0400-\u04FF\u0620-\u064A]/.test(v); }
+    function latin(v, line) { return /^(ru|ar|lev)$/.test(D.lang.code) && /[a-z]/i.test(v) && !/[\u0400-\u04FF\u0620-\u064A]/.test(v); }
     function model(v, line) { return latin(v, line) && line.tr ? line.tr : line.x; }
     /* every word that was said has to be there: a pronoun that could be left out in a sentence of one's own cannot be left out here */
     function heard(g, v, line) { if (!g.ok || D.lang.dir === 'rtl' || /[A-Za-z]/.test(v) && /[^\u0000-\u024F]/.test(line.x)) return g; var n = toks(v).length; return [line.x].concat(line.alts || []).some(function (x) { return toks(x).length === n || fold(toks(x).join('')) === fold(toks(v).join('')); }) ? g : { ok: false, near: false, note: '' }; }
@@ -516,7 +516,7 @@
       row.appendChild(bNext); card2.appendChild(row); if (line.en) card2.appendChild(en);
       function check(bump) {
         if (!f.value.trim()) { fb.className = 'fb'; fb.textContent = 'Write what you heard first.'; return; }
-        var g = heard(D.grade(f.value, { x: line.x, alts: line.alts, tr: line.tr }), f.value, line), prev = st.got[i] || {}, tries = prev.tries || 0;
+        var g = heard(D.grade(f.value, { x: line.x, alts: line.alts, tr: line.tr, dict: 1 }), f.value, line), prev = st.got[i] || {}, tries = prev.tries || 0;
         if (bump && !g.ok) tries++;
         else if (!g.ok && !tries) tries = 1;
         var rec = { given: f.value, ok: g.ok, err: !!prev.err, tries: tries };
@@ -1316,7 +1316,7 @@
       return sets.every(function (l) { return l.length; }) && !sets.some(function (l) { return l.every(function (w) { return g.indexOf(w) >= 0; }); });
     }
     function accentFixes(given, acc) {
-      if (/^(ru|ar)$/.test(D.lang.code)) return [];   /* stress and vowel marks are not written by people */
+      if (/^(ru|ar|lev)$/.test(D.lang.code)) return [];   /* stress and vowel marks are not written by people */
       var seen = {}, out = [], pool = {};
       acc.forEach(function (a) { toks(a).forEach(function (w) { var k = fold(w); (pool[k] = pool[k] || {})[w.toLowerCase()] = w; }); });
       toks(given).forEach(function (g) {
@@ -1372,8 +1372,8 @@
         for (var j = 0; j + 1 < g.length; j++) { if (g[j] === g[j + 1] || code === 'es' && !SMALLES.test(g[j]) && !SMALLES.test(g[j + 1]) || code === 'ga' && j > 0 && !SMALLGA.test(g[j]) && !SMALLGA.test(g[j + 1])) continue; var h = g.slice(); h[j] = g[j + 1]; h[j + 1] = g[j]; if (A.some(function (a) { return a.join(' ') === h.join(' '); })) return true; }
         return false;
       })) return says('the words in their right order');
-      if (D.isEn && /^(ru|ar)$/.test(code)) { var lat = toks(given).filter(function (w) { return /^[a-z]+$/i.test(w) && D.isEn(w.toLowerCase()) && (code === 'ru' || !/^(man|in|an|ana|la|ma|min|ya|fi|hal|wa|bi|li|al|kam|ila|hiya|huwa|is|am|be|do|so|on|or|as|he|me|we)$/i.test(w)); })[0]; if (lat) return says('\u201C' + lat + '\u201D in ' + D.lang.name); }
-      if (D.isEn && !/^(ru|ar)$/.test(code)) {
+      if (D.isEn && /^(ru|ar|lev)$/.test(code)) { var lat = toks(given).filter(function (w) { return /^[a-z]+$/i.test(w) && D.isEn(w.toLowerCase()) && (code === 'ru' || !/^(man|in|an|ana|la|ma|min|ya|fi|hal|wa|bi|li|al|kam|ila|hiya|huwa|is|am|be|do|so|on|or|as|he|me|we)$/i.test(w)); })[0]; if (lat) return says('\u201C' + lat + '\u201D in ' + D.lang.name); }
+      if (D.isEn && !/^(ru|ar|lev)$/.test(code)) {
         var seen = acc.concat(t.npc || '', t.intent && D.lang.code ? (String(t.intent).match(/\p{Lu}\p{L}+/gu) || []) : []).join(' '), own = toks(seen).map(plain), en = toks(given).filter(function (w) { return own.indexOf(plain(w)) < 0 && D.isEn(w.toLowerCase()) && !(D.lang.known && D.lang.known(w)) && !(D.inCourse && D.inCourse(w)); })[0];
         if (en) return says('\u201C' + en + '\u201D in ' + D.lang.name);
       }
@@ -1425,9 +1425,9 @@
     }
     /* a word of the reply that is in no list: not a name, not in the models or the line before, and not mixed in from another alphabet */
     function oddWord(t, given) {
-      if (!D.known || !/^(es|fr|nl|ru|ar)$/.test(D.lang.code)) return ''; var own = {}; (t.accept || []).concat(t.npc || '').forEach(function (a) { toks(a).forEach(function (w) { own[fold(w)] = 1; }); });
+      if (!D.known || !/^(es|fr|nl|ru|ar|lev)$/.test(D.lang.code)) return ''; var own = {}; (t.accept || []).concat(t.npc || '').forEach(function (a) { toks(a).forEach(function (w) { own[fold(w)] = 1; }); });
       /* Russian and Arabic: a Latin word in a reply in the letters of the language (как tima, هٰذِهِ lady) */
-      if (/^(ru|ar)$/.test(D.lang.code)) { var SC = D.lang.code === 'ru' ? /[\u0400-\u04ff]/ : /[\u0600-\u06ff]/;
+      if (/^(ru|ar|lev)$/.test(D.lang.code)) { var SC = D.lang.code === 'ru' ? /[\u0400-\u04ff]/ : /[\u0600-\u06ff]/;
         return SC.test(given) ? toks(given).filter(function (w) { return !own[fold(w)] && w.length > 2 && /^[a-z]+$/.test(w); })[0] || '' : ''; }
       var ODD = { es: /w|sh|th|ck|ee|oo|[bcdfghjklmnpqrstvwxzñ]{4}|^[^aeiouyáéíóúü]+$/i, fr: /w|sh|th|ck|ee|oo|[bcdfghjklmnpqrstvwxzç]{4}|^[^aeiouyàâéèêëîïôûùü]+$/i, nl: /q|x|c[^h]|th|sh|[bcdfghjklmnpqrstvwxz]{5}|^[^aeiouy]+$/i }[D.lang.code];
       return toks(given).filter(function (w) { if (!ODD.test(w) && !D.isEn(w)) return false; var parts = w.split(/['\u2019-]/).filter(function (z) { return z.length > 2; }); return /^\p{Ll}/u.test(w) && w.length > 2 && !own[fold(w)] && !D.known(w) && !D.known(w.toLowerCase()) && parts.some(function (z) { return !own[fold(z)] && !D.known(z); }) && String(t.intent || '').toLowerCase().indexOf(w.toLowerCase()) < 0; })[0] || '';

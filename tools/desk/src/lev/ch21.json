@@ -1,0 +1,1167 @@
+{
+  "id": "a2-09",
+  "band": "A2",
+  "n": 9,
+  "title": "Use, wait, get happy: Forms VII, VIII and X",
+  "goal": "Recognise and use Forms VII, VIII and X in the common verbs, and sort out a problem with a phone company.",
+  "canDo": [
+    "Say what happened to something, with nobody named, with Form VII (inʔaṭaʕat il-kahraba)",
+    "Use the common Form VIII verbs (ikhtār, iḥtāj, ishtāʔ, ijtamaʕ) in every tense",
+    "Use the common Form X verbs (istaʕmal, istaʕjal, istaghrab) in every tense",
+    "Explain a problem at a phone company counter and ask for it to be fixed",
+    "Get the gist of a short Standard Arabic notice and talk about it in Ammani"
+  ],
+  "voices": [
+    {
+      "s": "Ḥasanēn",
+      "variety": "Egyptian (Cairo), on tape 33 ('99); recognition only. At A2 his lines are in words Cairo and Amman share; his Egyptian g for j (gamīl for jamīl) is named in the story gloss only.",
+      "x": "شُكْرا إِنَّك اسْتَنّيتْني، يا أُسْطى!",
+      "tr": "shukran innak istannētni, yā usṭa!",
+      "en": "Thank you for waiting for me, driver!",
+      "amm": {"x": "شُكْرا إِنَّك اسْتَنّيتْني، يا أُسْطى!", "tr": "shukran innak istannētni, yā usṭa!"},
+      "where": "story"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a2-09-l1",
+      "title": "Things go wrong: Form VII",
+      "canDo": "Say what happened to something, with nobody named.",
+      "intro": "Form VII verbs start with in-. They say what happens to something or someone, with nobody named: inkasar, it broke.",
+      "words": [
+        {"x": "انْبَسَط، بِنْبَسِط", "tr": "inbasaṭ, binbasiṭ", "en": "to have a good time, to enjoy oneself", "msa": "اِنْبَسَطَ"},
+        {"x": "انْشَغَل، بِنْشَغِل", "tr": "inshaghal, binshaghil", "en": "to get busy", "msa": "اِنْشَغَلَ"},
+        {"x": "انْصَدَم، بِنْصَدِم", "tr": "inṣadam, binṣadim", "en": "to be shocked", "msa": "اِنْصَدَمَ"},
+        {"x": "انْقَطَع، بِنْقَطِع", "tr": "inʔaṭaʕ, binʔaṭiʕ", "en": "to be cut off, to go off (of the power, a line)", "msa": "اِنْقَطَعَ"},
+        {"x": "انْكَسَر، بِنْكِسِر", "tr": "inkasar, binkisir", "en": "to break, to get broken (by itself)", "msa": "اِنْكَسَرَ"},
+        {"x": "كَسَر، بِكْسِر", "tr": "kasar, biksir", "en": "to break (something)", "msa": "كَسَرَ"},
+        {"x": "وِقِع، بوقَع", "tr": "wiʔiʕ, būʔaʕ", "en": "to fall", "msa": "وَقَعَ"},
+        {"x": "وَقَّع، بِوَقِّع", "tr": "waʔʔaʕ, biwaʔʔiʕ", "en": "to drop (something), to knock over", "msa": "أَوْقَعَ"},
+        {"x": "حَرَق، بِحْرِق", "tr": "ḥaraʔ, biḥriʔ", "en": "to burn", "msa": "حَرَقَ"},
+        {"x": "خَبَط، بِخْبُط", "tr": "khabaṭ, bikhbuṭ", "en": "to bang, to hit", "msa": "خَبَطَ"},
+        {"x": "طار، بِطير", "tr": "ṭār, biṭīr", "en": "to fly; to fly off", "msa": "طَارَ"},
+        {"x": "عاطِل / عاطْلة", "tr": "ʕāṭil / ʕāṭle", "en": "broken, out of order; bad (m / f)", "msa": "عاطِل"},
+        {"x": "شَغّال / شَغّالة", "tr": "shaghghāl / shaghghāle", "en": "working, in working order (m / f)", "msa": "شَغَّال"},
+        {"x": "كَهْرَبا", "tr": "kahraba", "en": "electricity, the power", "msa": "كَهْرَبَاء"},
+        {"x": "شاشة / شاشات", "tr": "shāshe / shāshāt", "en": "screen / screens", "msa": "شَاشَة"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Form"},
+        {"t": "p", "html": "Form VII is <b>in-</b> + the root: inCaCaC, present binCaCiC. It says what happens to something or someone, with nobody named: <b>انْقَطَعَت الْكَهْرَبا</b> (inʔaṭaʕat il-kahraba), the power went off."},
+        {"t": "table", "head": ["", "had a good time", "Latin", "has a good time", "Latin"], "targetCols": [1, 3], "rows": [
+          ["I", "انْبَسَطْت", "inbasaṭt", "بَنْبَسِط", "banbasiṭ"],
+          ["you (to a man)", "انْبَسَطْت", "inbasaṭt", "بِتِنْبَسِط", "bitinbasiṭ"],
+          ["you (to a woman)", "انْبَسَطْتي", "inbasaṭti", "بِتِنْبَسْطي", "bitinbasṭi"],
+          ["he", "انْبَسَط", "inbasaṭ", "بِنْبَسِط", "binbasiṭ"],
+          ["she", "انْبَسَطَت", "inbasaṭat", "بِتِنْبَسِط", "bitinbasiṭ"],
+          ["we", "انْبَسَطْنا", "inbasaṭna", "بِنِنْبَسِط", "bininbasiṭ"],
+          ["you (to two or more)", "انْبَسَطْتوا", "inbasaṭtu", "بِتِنْبَسْطوا", "bitinbasṭu"],
+          ["they", "انْبَسَطوا", "inbasaṭu", "بِنْبَسْطوا", "binbasṭu"]
+        ]},
+        {"t": "p", "html": "The i before the last letter drops before -i and -u: bitinbasṭi, binbasṭu. Without b-, after biddi, lāzim, raḥ and kān: anbasiṭ, tinbasiṭ, yinbasiṭ. Orders: <b>انْبَسِط</b> (inbasiṭ), <b>انْبَسْطي</b> (inbasṭi), <b>انْبَسْطوا</b> (inbasṭu): have a good time."},
+        {"t": "p", "html": "The participle starts with min- and works as an adjective: <b>مِنْبَسِط</b> (minbasiṭ), <b>مِنْبَسْطة</b> (minbasṭa), happy, enjoying yourself."},
+        {"t": "h", "text": "Someone does it, or it happens"},
+        {"t": "p", "html": "A Form VII verb has no object. When someone does it, use the Form I or Form II verb: <b>كَسَر</b> (kasar), to break something, against <b>انْكَسَر</b> (inkasar), to get broken. <b>وِقِع</b> (wiʔiʕ), to fall, is Form I but works the same way; <b>وَقَّع</b> (waʔʔaʕ), its Form II, is to drop something."},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["كَسَرْت الْجَوّال.", "kasart il-jawwāl.", "I broke the phone."],
+          ["الْجَوّال انْكَسَر.", "il-jawwāl inkasar.", "The phone broke."],
+          ["وَقَّعْت الْجَوّال.", "waʔʔaʕt il-jawwāl.", "I dropped the phone."],
+          ["الْجَوّال وِقِع.", "il-jawwāl wiʔiʕ.", "The phone fell."]
+        ]},
+        {"t": "p", "html": "wiʔiʕ in the past: wʔiʕt, wʔiʕti, wiʔiʕ, wiʔʕat, wʔiʕna, wʔiʕtu, wiʔʕu. Present: <b>بوقَع</b> (būʔaʕ), it falls; <b>بِتوقَع</b> (bitūʔaʕ), she falls."},
+        {"t": "h", "text": "When things go wrong"},
+        {"t": "list", "items": [
+          "<b>انْكَسَرَت الشّاشة</b> (inkasarat ish-shāshe): the screen broke",
+          "<b>وِقِع الْجَوّال وْصار عاطِل</b> (wiʔiʕ il-jawwāl w-ṣār ʕāṭil): the phone fell and stopped working",
+          "<b>عاطِل</b> (ʕāṭil), <b>عاطْلة</b> (ʕāṭle): broken, out of order; <b>شَغّال</b> (shaghghāl), <b>شَغّالة</b> (shaghghāle): working",
+          "<b>حَرَقْت الْأَكِل</b> (ḥaraʔt il-ʔakil): I burnt the food",
+          "<b>خَبَطْت رِجْلي بِالطّاوْلة</b> (khabaṭt rijli biṭ-ṭāwla): I banged my leg on the table",
+          "<b>طار الْوَرَق</b> (ṭār il-waraʔ): the papers flew off",
+          "<b>انْصَدَمْت</b> (inṣadamt): I was shocked; <b>انْشَغَلْت</b> (inshaghalt): I got busy"
+        ]},
+        {"t": "ex", "items": [
+          {"x": "انْقَطَعَت الْكَهْرَبا مْبارِح بِاللّيل، وْما شُفْنا إِشي.", "tr": "inʔaṭaʕat il-kahraba mbāriḥ bil-lēl, w-mā shufna ishi.", "en": "The power went off last night, and we couldn't see a thing."},
+          {"x": "الْجَوّال وِقِع عَالْأَرْض، وِالشّاشة انْكَسَرَت.", "tr": "il-jawwāl wiʔiʕ ʕal-ʔarḍ, w-ish-shāshe inkasarat.", "en": "The phone fell on the floor, and the screen broke."},
+          {"x": "انْبَسَطْنا كْتير بِالْعُرْس.", "tr": "inbasaṭna ktīr bil-ʕurs.", "en": "We had a great time at the wedding."},
+          {"x": "لَمّا سْمِعْت الْخَبَر، انْصَدَمْت.", "tr": "lamma smiʕt il-khabar, inṣadamt.", "en": "When I heard the news, I was shocked."},
+          {"x": "انْشَغَلْت بِالشُّغْل، وْنْسيت أَرِنّ عَلى إِمّي.", "tr": "inshaghalt bish-shughl, w-nsīt arinn ʕala immi.", "en": "I got busy with work and forgot to ring my mother."},
+          {"x": "جود وَقَّعَت الْقَهْوة عَالطّاوْلة.", "tr": "Jūd waʔʔaʕat il-ʔahwe ʕaṭ-ṭāwla.", "en": "Jūd knocked the coffee over on the table."},
+          {"x": "انْبَسْطي يا لينا، وْسَلّْمي عَالْكُلّ!", "tr": "inbasṭi yā Līna, w-sallmi ʕal-kull!", "en": "Have a good time, Līna, and say hello to everyone!"},
+          {"x": "الْغَسّالة عاطْلة، بَسّ الْحَنَفِيّة شَغّالة.", "tr": "il-ghassāle ʕāṭle, bass il-ḥanafiyye shaghghāle.", "en": "The washing machine is broken, but the tap works."}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>inkasart il-jawwāl</i> is wrong for I broke the phone: <i>kasart il-jawwāl</i>.<br><i>wʔiʕt il-jawwāl</i> is wrong for I dropped the phone: <i>waʔʔaʕt il-jawwāl</i>.<br><i>binbasaṭ</i> is wrong for he has a good time: <i>binbasiṭ</i>."}
+      ],
+      "rules": [
+        "Form VII: in- + the root: inbasaṭ, binbasiṭ; it happens, with nobody named",
+        "Past: inbasaṭt, inbasaṭti, inbasaṭ, inbasaṭat, inbasaṭna, inbasaṭtu, inbasaṭu",
+        "No object: il-jawwāl inkasar (it broke); kasart il-jawwāl (I broke it)",
+        "wiʔiʕ: to fall; waʔʔaʕ: to drop something"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "The power went off.", "options": ["قَطَعْت الْكَهْرَبا.", "انْقَطَع الْكَهْرَبا.", "انْقَطَعَت الْكَهْرَبا."], "optionsTr": ["ʔaṭaʕt il-kahraba.", "inʔaṭaʕ il-kahraba.", "inʔaṭaʕat il-kahraba."], "answer": 2, "why": "kahraba is feminine, and nobody is named: inʔaṭaʕat."},
+            {"q": "I broke the phone.", "options": ["انْكَسَرْت الْجَوّال.", "كَسَرْت الْجَوّال.", "انْكَسَر الْجَوّال."], "optionsTr": ["inkasart il-jawwāl.", "kasart il-jawwāl.", "inkasar il-jawwāl."], "answer": 1, "why": "With an object: kasart, Form I."},
+            {"q": "What happened to the phone?", "x": "وِقِع الْجَوّال عَالْأَرْض وْصار عاطِل.", "tr": "wiʔiʕ il-jawwāl ʕal-ʔarḍ w-ṣār ʕāṭil.", "options": ["It fell and stopped working.", "Someone sat on it.", "It fell, but it still works."], "answer": 0, "why": "wiʔiʕ = it fell; ṣār ʕāṭil = it stopped working."},
+            {"q": "Have a good time! (to a woman)", "options": ["انْبَسِط!", "انْبَسَطْتي!", "انْبَسْطي!"], "optionsTr": ["inbasiṭ!", "inbasaṭti!", "inbasṭi!"], "answer": 2, "why": "The order to a woman: inbasṭi."},
+            {"q": "Why didn't she ring anyone?", "x": "انْشَغَلْت بِالشُّغْل، وْما رَنّيت عَلى حَدا.", "tr": "inshaghalt bish-shughl, w-mā rannēt ʕala ḥada.", "options": ["The power went off.", "She got busy with work.", "Her phone broke."], "answer": 1, "why": "inshaghalt = I got busy."},
+            {"q": "We had a great time.", "options": ["انْبَسَطْنا كْتير.", "انْبَسَطوا كْتير.", "بِنِنْبَسِط كْتير."], "optionsTr": ["inbasaṭna ktīr.", "inbasaṭu ktīr.", "bininbasiṭ ktīr."], "answer": 0, "why": "We, in the past: inbasaṭna."},
+            {"q": "How did he feel?", "x": "لَمّا شاف الصّورة، انْصَدَم.", "tr": "lamma shāf iṣ-ṣūra, inṣadam.", "options": ["happy", "bored", "shocked"], "answer": 2, "why": "inṣadam = he was shocked."},
+            {"q": "I dropped the book.", "options": ["وْقِعْت الْكْتاب.", "وَقَّعْت الْكْتاب.", "الْكْتاب وَقَّع."], "optionsTr": ["wʔiʕt il-ktāb.", "waʔʔaʕt il-ktāb.", "il-ktāb waʔʔaʕ."], "answer": 1, "why": "To drop something: waʔʔaʕ."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the verb",
+          "help": "Put the verb in brackets in the right form.",
+          "items": [
+            {"q": "الْكَهْرَبا ___ مْبارِح. (انْقَطَع)", "qTr": "il-kahraba ___ mbāriḥ. (inʔaṭaʕ)", "x": "انْقَطَعَت", "tr": "inʔaṭaʕat", "en": "The power went off yesterday.", "why": "kahraba is feminine: inʔaṭaʕat."},
+            {"q": "___ كْتير بِالْعُرْس. (انْبَسَط، we)", "qTr": "___ ktīr bil-ʕurs. (inbasaṭ, we)", "x": "انْبَسَطْنا", "tr": "inbasaṭna", "en": "We had a great time at the wedding.", "why": "We: inbasaṭna."},
+            {"q": "الشّاشة ___ لَمّا وِقِع الْجَوّال. (انْكَسَر)", "qTr": "ish-shāshe ___ lamma wiʔiʕ il-jawwāl. (inkasar)", "x": "انْكَسَرَت", "tr": "inkasarat", "en": "The screen broke when the phone fell.", "why": "shāshe is feminine: inkasarat."},
+            {"q": "مين ___ الشُّبّاك؟ (كَسَر)", "qTr": "mīn ___ ish-shubbāk? (kasar)", "x": "كَسَر", "tr": "kasar", "en": "Who broke the window?", "why": "Someone broke it: kasar, Form I."},
+            {"q": "جود ___ الْكْتاب عَن الطّاوْلة. (وَقَّع)", "qTr": "Jūd ___ il-ktāb ʕan iṭ-ṭāwla. (waʔʔaʕ)", "x": "وَقَّعَت", "tr": "waʔʔaʕat", "en": "Jūd knocked the book off the table.", "why": "She: waʔʔaʕat."},
+            {"q": "بِالْعادة ___ يوم الْأَحَد، وْما بَحْكي مَع حَدا. (انْشَغَل، I)", "qTr": "bil-ʕāde ___ yōm il-ʔaḥad, w-mā baḥki maʕ ḥada. (inshaghal, I)", "x": "بَنْشَغِل", "tr": "banshaghil", "en": "I usually get busy on Sundays, and I don't talk to anyone.", "why": "A habit, I: banshaghil."},
+            {"q": "لَمّا سِمْعوا الْخَبَر، ___ . (انْصَدَم)", "qTr": "lamma simʕu il-khabar, ___ . (inṣadam)", "x": "انْصَدَموا", "tr": "inṣadamu", "en": "When they heard the news, they were shocked.", "why": "They: inṣadamu."},
+            {"q": "رَح ___ كْتير بِالْعَقَبة، يا إيمّا. (انْبَسَط)", "qTr": "raḥ ___ ktīr bil-ʕAʔabe, yā Ēmma. (inbasaṭ)", "x": "تِنْبَسْطي", "tr": "tinbasṭi", "en": "You'll have a great time in Aqaba, Emma.", "why": "After raḥ, no b-; to a woman: tinbasṭi."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "The power went off this morning.", "x": "انْقَطَعَت الْكَهْرَبا الصُّبْح.", "tr": "inʔaṭaʕat il-kahraba iṣ-ṣubḥ.", "alts": ["الصُّبْح انْقَطَعَت الْكَهْرَبا.", "الْكَهْرَبا انْقَطَعَت الصُّبْح.", "انْقَطَعَت الْكَهْرَبا الْيوم الصُّبْح.", "الْيوم الصُّبْح انْقَطَعَت الْكَهْرَبا."], "altsTr": ["iṣ-ṣubḥ inʔaṭaʕat il-kahraba.", "il-kahraba inʔaṭaʕat iṣ-ṣubḥ.", "inʔaṭaʕat il-kahraba il-yōm iṣ-ṣubḥ.", "il-yōm iṣ-ṣubḥ inʔaṭaʕat il-kahraba."], "why": "Nobody named: inʔaṭaʕat."},
+            {"en": "The phone fell and stopped working.", "x": "وِقِع الْجَوّال وْصار عاطِل.", "tr": "wiʔiʕ il-jawwāl w-ṣār ʕāṭil.", "alts": ["الْجَوّال وِقِع وْصار عاطِل.", "وِقِع الْموبايْل وْصار عاطِل.", "الْموبايْل وِقِع وْصار عاطِل.", "وِقِع التَّلَفون وْصار عاطِل."], "altsTr": ["il-jawwāl wiʔiʕ w-ṣār ʕāṭil.", "wiʔiʕ il-mōbāyl w-ṣār ʕāṭil.", "il-mōbāyl wiʔiʕ w-ṣār ʕāṭil.", "wiʔiʕ it-talafōn w-ṣār ʕāṭil."], "why": "It fell: wiʔiʕ."},
+            {"en": "We had a good time yesterday.", "x": "انْبَسَطْنا مْبارِح.", "tr": "inbasaṭna mbāriḥ.", "alts": ["مْبارِح انْبَسَطْنا."], "altsTr": ["mbāriḥ inbasaṭna."], "why": "We: inbasaṭna."},
+            {"en": "I broke the window.", "x": "كَسَرْت الشُّبّاك.", "tr": "kasart ish-shubbāk.", "why": "With an object: kasart."},
+            {"en": "Have a good time! (to two or more)", "x": "انْبَسْطوا!", "tr": "inbasṭu!", "why": "To two or more: inbasṭu."},
+            {"en": "I was shocked when I saw him.", "x": "انْصَدَمْت لَمّا شُفْتُه.", "tr": "inṣadamt lamma shufto.", "alts": ["لَمّا شُفْتُه انْصَدَمْت.", "لَمّا شُفْتُه، انْصَدَمْت."], "altsTr": ["lamma shufto inṣadamt.", "lamma shufto, inṣadamt."], "why": "I was shocked: inṣadamt."},
+            {"en": "The washing machine is broken.", "x": "الْغَسّالة عاطْلة.", "tr": "il-ghassāle ʕāṭle.", "why": "ghassāle is feminine: ʕāṭle."},
+            {"en": "She knocked over the coffee.", "x": "وَقَّعَت الْقَهْوة.", "tr": "waʔʔaʕat il-ʔahwe.", "alts": ["هِيِّ وَقَّعَت الْقَهْوة."], "altsTr": ["hiyye waʔʔaʕat il-ʔahwe."], "why": "To knock over: waʔʔaʕ."}
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            {"en": "The power went off at night.", "x": "انْقَطَعَت الْكَهْرَبا بِاللّيل", "tr": "inʔaṭaʕat il-kahraba bil-lēl"},
+            {"en": "We had a good time at the wedding.", "x": "انْبَسَطْنا بِالْعُرْس", "tr": "inbasaṭna bil-ʕurs"},
+            {"en": "The screen broke yesterday.", "x": "الشّاشة انْكَسَرَت مْبارِح", "tr": "ish-shāshe inkasarat mbāriḥ"},
+            {"en": "I dropped the phone on the floor.", "x": "وَقَّعْت الْجَوّال عَالْأَرْض", "tr": "waʔʔaʕt il-jawwāl ʕal-ʔarḍ"},
+            {"en": "Is the washing machine working?", "x": "الْغَسّالة شَغّالة؟", "tr": "il-ghassāle shaghghāle?"},
+            {"en": "When the phone fell, I was shocked.", "x": "لَمّا وِقِع الْجَوّال انْصَدَمْت", "tr": "lamma wiʔiʕ il-jawwāl inṣadamt"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences about a time something broke or went off at home: what happened, what you did, and how you felt.",
+              "checks": [
+                {"label": "what happened: inkasar, inʔaṭaʕat, wiʔiʕ", "type": "contains", "any": ["انْكَسَر", "انْكَسَرَت", "انْقَطَعَت", "انْقَطَع", "وِقِع", "وِقْعَت", "وَقَّعْت", "كَسَرْت", "عاطِل", "عاطْلة"]},
+                {"label": "how you felt: inṣadamt, inbasaṭt", "type": "contains", "any": ["انْصَدَمْت", "انْصَدَمْنا", "انْبَسَطْت", "انْبَسَطْنا", "انْشَغَلْت", "مِنْبَسِط", "مِنْبَسْطة"]},
+                {"label": "three sentences", "type": "minSentences", "n": 3}
+              ],
+              "model": "مَرّة انْقَطَعَت الْكَهْرَبا بِاللّيل، وْكُنْت بِالْبيت. وَقَّعْت الْجَوّال عَالْأَرْض، وِالشّاشة انْكَسَرَت. انْصَدَمْت، بَسّ الْجَوّال بَرْضُه شَغّال!",
+              "modelTr": "marra inʔaṭaʕat il-kahraba bil-lēl, w-kunt bil-bēt. waʔʔaʕt il-jawwāl ʕal-ʔarḍ, w-ish-shāshe inkasarat. inṣadamt, bass il-jawwāl barḍo shaghghāl!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-09-l2",
+      "title": "Choose, need, miss: Form VIII",
+      "canDo": "Use the common Form VIII verbs in every tense.",
+      "intro": "Form VIII puts t after the first letter of the root: ijtamaʕ, to meet. Hollow ones keep a long ā: ikhtār, to choose.",
+      "words": [
+        {"x": "اجْتَمَع، بِجْتْمِع", "tr": "ijtamaʕ, bijtmiʕ", "en": "to meet, to have a meeting", "msa": "اِجْتَمَعَ"},
+        {"x": "انْتَبَه، بِنْتْبِه", "tr": "intabah, bintbih", "en": "to notice; to pay attention, to look out", "msa": "اِنْتَبَهَ"},
+        {"x": "انْتَشَر، بِنْتْشِر", "tr": "intashar, bintshir", "en": "to spread", "msa": "اِنْتَشَرَ"},
+        {"x": "اخْتَفى، بِخْتْفي", "tr": "ikhtafa, bikhtfi", "en": "to disappear", "msa": "اِخْتَفَى"},
+        {"x": "ابْتَسَم، بِبْتْسِم", "tr": "ibtasam, bibtsim", "en": "to smile", "msa": "اِبْتَسَمَ"},
+        {"x": "ارْتاح، بِرْتاح", "tr": "irtāḥ, birtāḥ", "en": "to rest, to relax; to be comfortable", "msa": "اِرْتَاحَ"},
+        {"x": "اخْتار، بِخْتار", "tr": "ikhtār, bikhtār", "en": "to choose", "msa": "اِخْتَارَ"},
+        {"x": "احْتاج، بِحْتاج", "tr": "iḥtāj, biḥtāj", "en": "to need", "msa": "اِحْتَاجَ"},
+        {"x": "اشْتاق، بِشْتاق", "tr": "ishtāʔ, bishtāʔ", "en": "to miss (someone: la-)", "msa": "اِشْتَاقَ"},
+        {"x": "اتَّصَل، بِتِّصِل", "tr": "ittaṣal, bittiṣil", "en": "to phone, to get in touch (with: fī)", "msa": "اِتَّصَلَ"},
+        {"x": "اعْتَذَر، بِعْتْذِر", "tr": "iʕtazar, biʕtzir", "en": "to apologise (to: min)", "msa": "اِعْتَذَرَ"},
+        {"x": "اخْتَصَر، بِخْتْصِر", "tr": "ikhtaṣar, bikhtṣir", "en": "to shorten, to sum up", "msa": "اِخْتَصَرَ"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Form"},
+        {"t": "p", "html": "Form VIII puts <b>t</b> after the first letter of the root: iCtaCaC, present biCtCiC. <b>اجْتَمَع</b> (ijtamaʕ): to meet, to have a meeting."},
+        {"t": "table", "head": ["", "met", "Latin", "meets", "Latin"], "targetCols": [1, 3], "rows": [
+          ["I", "اجْتَمَعْت", "ijtamaʕt", "بَجْتْمِع", "bajtmiʕ"],
+          ["you (to a man)", "اجْتَمَعْت", "ijtamaʕt", "بِتِجْتْمِع", "bitijtmiʕ"],
+          ["you (to a woman)", "اجْتَمَعْتي", "ijtamaʕti", "بِتِجْتِمْعي", "bitijtimʕi"],
+          ["he", "اجْتَمَع", "ijtamaʕ", "بِجْتْمِع", "bijtmiʕ"],
+          ["she", "اجْتَمْعَت", "ijtamʕat", "بِتِجْتْمِع", "bitijtmiʕ"],
+          ["we", "اجْتَمَعْنا", "ijtamaʕna", "بِنِجْتْمِع", "binijtmiʕ"],
+          ["you (to two or more)", "اجْتَمَعْتوا", "ijtamaʕtu", "بِتِجْتِمْعوا", "bitijtimʕu"],
+          ["they", "اجْتَمَعوا", "ijtamaʕu", "بِجْتِمْعوا", "bijtimʕu"]
+        ]},
+        {"t": "p", "html": "The a before the last letter drops before -at: ijtamʕat, she met. Orders: <b>اجْتْمِع</b> (ijtmiʕ), <b>اجْتِمْعي</b> (ijtimʕi), <b>اجْتِمْعوا</b> (ijtimʕu). The same for <b>انْتَبَه</b> (intabah), to notice, to take care; <b>انْتَشَر</b> (intashar), to spread; <b>ابْتَسَم</b> (ibtasam), to smile; <b>اعْتَذَر</b> (iʕtazar), to apologise; <b>اخْتَصَر</b> (ikhtaṣar), to shorten."},
+        {"t": "h", "text": "Choose, need, rest, miss"},
+        {"t": "p", "html": "When the root has a long vowel in the middle, the ā stays: <b>اخْتار</b> (ikhtār), to choose."},
+        {"t": "table", "head": ["", "chose", "Latin", "chooses", "Latin"], "targetCols": [1, 3], "rows": [
+          ["I", "اخْتَرْت", "ikhtart", "بَخْتار", "bakhtār"],
+          ["you (to a man)", "اخْتَرْت", "ikhtart", "بِتِخْتار", "bitikhtār"],
+          ["you (to a woman)", "اخْتَرْتي", "ikhtarti", "بِتِخْتاري", "bitikhtāri"],
+          ["he", "اخْتار", "ikhtār", "بِخْتار", "bikhtār"],
+          ["she", "اخْتارَت", "ikhtārat", "بِتِخْتار", "bitikhtār"],
+          ["we", "اخْتَرْنا", "ikhtarna", "بِنِخْتار", "binikhtār"],
+          ["you (to two or more)", "اخْتَرْتوا", "ikhtartu", "بِتِخْتاروا", "bitikhtāru"],
+          ["they", "اخْتاروا", "ikhtāru", "بِخْتاروا", "bikhtāru"]
+        ]},
+        {"t": "p", "html": "The ā is short before -t, -ti, -na and -tu: ikhtart, iḥtajt, irtaḥt, ishtaʔt. The same for <b>احْتاج</b> (iḥtāj), to need; <b>ارْتاح</b> (irtāḥ), to rest; <b>اشْتاق</b> (ishtāʔ), to miss. iḥtāj takes its object straight after it: <b>بَحْتاج مُساعَدة</b> (baḥtāj musāʕade), I need help."},
+        {"t": "h", "text": "I miss you"},
+        {"t": "p", "html": "ishtāʔ takes la-: <b>اشْتَقْت لَجود</b> (ishtaʔt la-Jūd), I missed Jūd. With a pronoun (me, you, him, her), la- joins the verb as an ending, as in ʔultillo:"},
+        {"t": "list", "items": [
+          "<b>اشْتَقْتِلَّك</b> (ishtaʔtillak), <b>اشْتَقْتِلِّك</b> (ishtaʔtillik): I've missed you (to a man / a woman)",
+          "<b>بَشْتاقْلَك</b> (bashtāʔlak), <b>بَشْتاقْلِك</b> (bashtāʔlik): I miss you (to a man / a woman)",
+          "<b>اشْتَقْتِلُّه</b> (ishtaʔtillo): I've missed him; <b>اشْتَقْتِلْها</b> (ishtaʔtilha): I've missed her"
+        ]},
+        {"t": "h", "text": "Disappear, phone"},
+        {"t": "p", "html": "<b>اخْتَفى</b> (ikhtafa), to disappear, ends in a, like ḥaka: ikhtafēt, ikhtafēti, ikhtafa, ikhtafat; present bikhtfi. <b>اتَّصَل</b> (ittaṣal), to phone, has tt: ittaṣalt, ittaṣlat; present battiṣil, bittiṣil. The person you phone takes fī: <b>اتَّصَلْت فيك</b> (ittaṣalt fīk), I phoned you (to a man). ittaṣal ʕala is heard too."},
+        {"t": "ex", "items": [
+          {"x": "اجْتَمَعْنا مَع الْمُدير الصُّبْح.", "tr": "ijtamaʕna maʕ il-mudīr iṣ-ṣubḥ.", "en": "We had a meeting with the manager this morning."},
+          {"x": "شو اخْتَرْتي، الشّاي وِلّا الْقَهْوة؟", "tr": "shū ikhtarti, ish-shāy willa il-ʔahwe?", "en": "What did you choose, tea or coffee? (to a woman)"},
+          {"x": "بَحْتاج مُساعَدة، لَو سَمَحْت.", "tr": "baḥtāj musāʕade, law samaḥt.", "en": "I need help, please."},
+          {"x": "اشْتَقْتِلِّك يا إِمّي!", "tr": "ishtaʔtillik yā immi!", "en": "I've missed you, Mum!"},
+          {"x": "الْبِسّة اخْتَفَت قَبْل يومين.", "tr": "il-bisse ikhtafat ʔabl yōmēn.", "en": "The cat disappeared two days ago."},
+          {"x": "اتَّصَلْت فيك مْبارِح، بَسّ ما رَدّيت.", "tr": "ittaṣalt fīk mbāriḥ, bass mā raddēt.", "en": "I phoned you yesterday, but you didn't answer. (to a man)"},
+          {"x": "اقْعُد وِارْتاح شْوَيّ.", "tr": "iʔʕud w-irtāḥ shwayy.", "en": "Sit down and rest a little."},
+          {"x": "لَمّا شافْني، ابْتَسَم.", "tr": "lamma shāfni, ibtasam.", "en": "When he saw me, he smiled."},
+          {"x": "الْخَبَر انْتَشَر بِالْحارة.", "tr": "il-khabar intashar bil-ḥāra.", "en": "The news spread round the neighbourhood."}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>bikhtār</i> is wrong for I choose: <i>bakhtār</i>.<br><i>ikhtārt</i> is wrong for I chose: <i>ikhtart</i>.<br><i>baḥtāj la-musāʕade</i> is wrong: <i>baḥtāj musāʕade</i>."}
+      ],
+      "rules": [
+        "Form VIII: t after the first letter: ijtamaʕ, bijtmiʕ",
+        "Long ā: ikhtār, iḥtāj, irtāḥ, ishtāʔ; short a before -t: ikhtart, iḥtajt",
+        "ishtāʔ la-: ishtaʔtillak, bashtāʔlik; ittaṣal fī: ittaṣalt fīk",
+        "ikhtafa like ḥaka: ikhtafēt, ikhtafat, bikhtfi"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "What did you choose? (to a woman)", "options": ["شو اخْتارْتي؟", "شو اخْتَرْتي؟", "شو اخْتَرْت؟"], "optionsTr": ["shū ikhtārti?", "shū ikhtarti?", "shū ikhtart?"], "answer": 1, "why": "Short a before -ti: ikhtarti."},
+            {"q": "I need a new phone.", "options": ["بَحْتاج لَجَوّال جْديد.", "بِحْتاج جَوّال جْديد.", "بَحْتاج جَوّال جْديد."], "optionsTr": ["baḥtāj la-jawwāl jdīd.", "biḥtāj jawwāl jdīd.", "baḥtāj jawwāl jdīd."], "answer": 2, "why": "I need: baḥtāj, with no la-."},
+            {"q": "What did the boy do?", "x": "لَمّا شاف جِدُّه، ابْتَسَم.", "tr": "lamma shāf jiddo, ibtasam.", "options": ["He smiled.", "He cried.", "He ran away."], "answer": 0, "why": "ibtasam = he smiled."},
+            {"q": "Where's the cat?", "x": "مِن يوم الْجُمْعة الْبِسّة اخْتَفَت، وْما حَدا شافْها.", "tr": "min yōm il-jumʕa il-bisse ikhtafat, w-mā ḥada shāfha.", "options": ["at the neighbours'", "nobody knows: she has disappeared", "under the bed"], "answer": 1, "why": "ikhtafat = she disappeared; mā ḥada shāfha = nobody has seen her."},
+            {"q": "I've missed you! (to a woman)", "options": ["بَشْتاقْلَك!", "اشْتَقْتِلِّك!", "اشْتَقْتِلُّه!"], "optionsTr": ["bashtāʔlak!", "ishtaʔtillik!", "ishtaʔtillo!"], "answer": 1, "why": "To a woman: ishtaʔtillik."},
+            {"q": "What happened?", "x": "اجْتَمَعْنا مَع الْمُدير ساعْتين.", "tr": "ijtamaʕna maʕ il-mudīr sāʕtēn.", "options": ["There was a lot of traffic.", "The manager was ill.", "They had a two hour meeting with the manager."], "answer": 2, "why": "ijtamaʕna sāʕtēn = we met for two hours."},
+            {"q": "Look out! (to a man)", "options": ["انْتْبِه!", "انْتِبْهي!", "انْتَبَه!"], "optionsTr": ["intbih!", "intibhi!", "intabah!"], "answer": 0, "why": "The order to a man: intbih."},
+            {"q": "Who phoned whom?", "x": "اتَّصَلْت فيها مَرّْتين، بَسّ ما رَدَّت.", "tr": "ittaṣalt fīha marrtēn, bass mā raddat.", "options": ["She phoned him twice.", "He phoned her twice, and she didn't answer.", "They talked twice."], "answer": 1, "why": "ittaṣalt fīha = I phoned her; mā raddat = she didn't answer."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the verb",
+          "help": "Put the verb in brackets in the right form.",
+          "items": [
+            {"q": "شو ___ يا جود؟ (اخْتار)", "qTr": "shū ___ yā Jūd? (ikhtār)", "x": "اخْتَرْتي", "tr": "ikhtarti", "en": "What did you choose, Jūd?", "why": "To a woman, past: ikhtarti."},
+            {"q": "أَنا ___ مُساعَدة هَسّا. (احْتاج)", "qTr": "ana ___ musāʕade hassa. (iḥtāj)", "x": "بَحْتاج", "tr": "baḥtāj", "en": "I need help now.", "why": "I, present: baḥtāj."},
+            {"q": "الْبِسّة ___ . (اخْتَفى)", "qTr": "il-bisse ___ . (ikhtafa)", "x": "اخْتَفَت", "tr": "ikhtafat", "en": "The cat has disappeared.", "why": "She: ikhtafat."},
+            {"q": "___ لَإِمّي كْتير. (اشْتاق، I)", "qTr": "___ la-ʔimmi ktīr. (ishtāʔ, I)", "x": "اشْتَقْت", "tr": "ishtaʔt", "en": "I missed my mother a lot.", "why": "I, past: ishtaʔt, with a short a."},
+            {"q": "الْمُدير ___ مَع الْمُوَظَّفين كُلّ يوم أَحَد. (اجْتَمَع)", "qTr": "il-mudīr ___ maʕ il-muwaẓẓafīn kull yōm aḥad. (ijtamaʕ)", "x": "بِجْتْمِع", "tr": "bijtmiʕ", "en": "The manager meets the staff every Sunday.", "why": "A habit, he: bijtmiʕ."},
+            {"q": "لَمّا شافَت الصّورة، ___ . (ابْتَسَم)", "qTr": "lamma shāfat iṣ-ṣūra, ___ . (ibtasam)", "x": "ابْتَسْمَت", "tr": "ibtasmat", "en": "When she saw the photo, she smiled.", "why": "She: ibtasmat."},
+            {"q": "يا لينا، ___ ! في سَيّارة! (انْتَبَه)", "qTr": "yā Līna, ___ ! fī sayyāra! (intabah)", "x": "انْتِبْهي", "tr": "intibhi", "en": "Līna, look out! There's a car!", "why": "The order to a woman: intibhi."},
+            {"q": "الْمُوَظَّف ___ مِنّا. (اعْتَذَر)", "qTr": "il-muwaẓẓaf ___ minna. (iʕtazar)", "x": "اعْتَذَر", "tr": "iʕtazar", "en": "The clerk apologised to us.", "why": "He, past: iʕtazar."},
+            {"q": "لازِم ___ شْوَيّ بَعْد الشُّغْل. (ارْتاح)", "qTr": "lāzim ___ shwayy baʕd ish-shughl. (irtāḥ)", "x": "تِرْتاح", "tr": "tirtāḥ", "en": "You must rest a bit after work. (to a man)", "why": "After lāzim, no b-: tirtāḥ."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "We had a meeting this morning.", "x": "اجْتَمَعْنا الصُّبْح.", "tr": "ijtamaʕna iṣ-ṣubḥ.", "alts": ["الصُّبْح اجْتَمَعْنا.", "اجْتَمَعْنا الْيوم الصُّبْح.", "كان عِنّا اجْتِماع الصُّبْح."], "altsTr": ["iṣ-ṣubḥ ijtamaʕna.", "ijtamaʕna il-yōm iṣ-ṣubḥ.", "kān ʕinna ijtimāʕ iṣ-ṣubḥ."], "why": "We met: ijtamaʕna."},
+            {"en": "We need a new washing machine.", "x": "بِنِحْتاج غَسّالة جْديدة.", "tr": "biniḥtāj ghassāle jdīde.", "alts": ["إِحْنا بِنِحْتاج غَسّالة جْديدة."], "altsTr": ["iḥna biniḥtāj ghassāle jdīde."], "why": "We need: biniḥtāj, with no la-."},
+            {"en": "Rest a little! (to a woman)", "x": "ارْتاحي شْوَيّ!", "tr": "irtāḥi shwayy!", "why": "The order to a woman: irtāḥi."},
+            {"en": "I've missed you a lot. (to a man)", "x": "اشْتَقْتِلَّك كْتير.", "tr": "ishtaʔtillak ktīr.", "why": "To a man: ishtaʔtillak."},
+            {"en": "She chose the red bicycle.", "x": "اخْتارَت الْبِسْكْليت الْأَحْمَر.", "tr": "ikhtārat il-bisklēt il-ʔaḥmar.", "alts": ["هِيِّ اخْتارَت الْبِسْكْليت الْأَحْمَر."], "altsTr": ["hiyye ikhtārat il-bisklēt il-ʔaḥmar."], "why": "She chose: ikhtārat, with a long ā."},
+            {"en": "The photo has disappeared.", "x": "الصّورة اخْتَفَت.", "tr": "iṣ-ṣūra ikhtafat.", "alts": ["اخْتَفَت الصّورة."], "altsTr": ["ikhtafat iṣ-ṣūra."], "why": "ṣūra is feminine: ikhtafat."},
+            {"en": "He apologised and smiled.", "x": "اعْتَذَر وِابْتَسَم.", "tr": "iʕtazar w-ibtasam.", "why": "He: iʕtazar, ibtasam."},
+            {"en": "I phoned you yesterday. (to a woman)", "x": "اتَّصَلْت فيكي مْبارِح.", "tr": "ittaṣalt fīki mbāriḥ.", "alts": ["مْبارِح اتَّصَلْت فيكي.", "اتَّصَلْت عَليكي مْبارِح.", "رَنّيت عَليكي مْبارِح."], "altsTr": ["mbāriḥ ittaṣalt fīki.", "ittaṣalt ʕalēki mbāriḥ.", "rannēt ʕalēki mbāriḥ."], "why": "To a woman: fīki."}
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match",
+          "items": [
+            {"x": "اخْتار", "tr": "ikhtār", "en": "to choose"},
+            {"x": "احْتاج", "tr": "iḥtāj", "en": "to need"},
+            {"x": "اشْتاق", "tr": "ishtāʔ", "en": "to miss"},
+            {"x": "اخْتَفى", "tr": "ikhtafa", "en": "to disappear"},
+            {"x": "ابْتَسَم", "tr": "ibtasam", "en": "to smile"},
+            {"x": "اعْتَذَر", "tr": "iʕtazar", "en": "to apologise"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences: something you chose not long ago, something you need, and someone you miss.",
+              "checks": [
+                {"label": "I chose: ikhtart", "type": "contains", "any": ["اخْتَرْت", "اخْتَرْنا"]},
+                {"label": "I need: baḥtāj", "type": "contains", "any": ["بَحْتاج", "احْتَجْت", "بِنِحْتاج"]},
+                {"label": "I miss: bashtāʔ, ishtaʔt", "type": "contains", "any": ["بَشْتاق", "اشْتَقْت", "اشْتَقْتِلُّه", "اشْتَقْتِلْها", "بَشْتاقْلُه", "بَشْتاقْلْها"]}
+              ],
+              "model": "الْأُسْبوع الْماضي اخْتَرْت شَقّة جْديدة بِعَمّان. بَحْتاج طاوْلة وْكَراسي لَلْمَطْبَخ. وْبَشْتاق لَأُخْتي كْتير، هِيِّ بِبْريسْتول.",
+              "modelTr": "il-ʔusbūʕ il-māḍi ikhtart shaʔʔa jdīde bi-ʕammān. baḥtāj ṭāwla w-karāsi lal-maṭbakh. w-bashtāʔ la-ʔukhti ktīr, hiyye bi-Brīstōl."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-09-l3",
+      "title": "Use, rent, hurry: Form X",
+      "canDo": "Use the common Form X verbs in every tense.",
+      "intro": "Form X starts with ista-: istaʕmal, to use. Many Form X verbs mean to find something so, or to ask for or take something: istaghrab, to find strange; istaʔjar, to rent.",
+      "words": [
+        {"x": "اسْتَعْمَل، بِسْتَعْمِل", "tr": "istaʕmal, bistaʕmil", "en": "to use", "msa": "اِسْتَعْمَلَ"},
+        {"x": "اسْتَأْجَر، بِسْتَأْجِر", "tr": "istaʔjar, bistaʔjir", "en": "to rent (as a tenant)", "msa": "اِسْتَأْجَرَ"},
+        {"x": "اسْتَحى، بِسْتْحي", "tr": "istaḥa, bistḥi", "en": "to be shy, to be embarrassed", "msa": "اِسْتَحَى"},
+        {"x": "اسْتَغْرَب، بِسْتَغْرِب", "tr": "istaghrab, bistaghrib", "en": "to find strange, to be surprised", "msa": "اِسْتَغْرَبَ"},
+        {"x": "اسْتَعْجَل، بِسْتَعْجِل", "tr": "istaʕjal, bistaʕjil", "en": "to hurry, to rush", "msa": "اِسْتَعْجَلَ"},
+        {"x": "اسْتَفاد، بِسْتَفيد", "tr": "istafād, bistafīd", "en": "to benefit, to get something out of (from: min)", "msa": "اِسْتَفَادَ"},
+        {"x": "اسْتَقْبَل، بِسْتَقْبِل", "tr": "istaʔbal, bistaʔbil", "en": "to receive, to welcome (guests)", "msa": "اِسْتَقْبَلَ"},
+        {"x": "مَشْروع / مَشاريع", "tr": "mashrūʕ / mashārīʕ", "en": "project, plan / projects", "msa": "مَشْرُوع"},
+        {"x": "مَعْلومات", "tr": "maʕlūmāt", "en": "information", "msa": "مَعْلُومَات"},
+        {"x": "إِذْن", "tr": "izn", "en": "permission", "msa": "إِذْن"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Form"},
+        {"t": "p", "html": "Form X is <b>ista-</b> + the root: istaCCaC, present bistaCCiC. <b>اسْتَعْمَل</b> (istaʕmal): to use."},
+        {"t": "table", "head": ["", "used", "Latin", "uses", "Latin"], "targetCols": [1, 3], "rows": [
+          ["I", "اسْتَعْمَلْت", "istaʕmalt", "بَسْتَعْمِل", "bastaʕmil"],
+          ["you (to a man)", "اسْتَعْمَلْت", "istaʕmalt", "بِتِسْتَعْمِل", "bitistaʕmil"],
+          ["you (to a woman)", "اسْتَعْمَلْتي", "istaʕmalti", "بِتِسْتَعْمِلي", "bitistaʕmili"],
+          ["he", "اسْتَعْمَل", "istaʕmal", "بِسْتَعْمِل", "bistaʕmil"],
+          ["she", "اسْتَعْمَلَت", "istaʕmalat", "بِتِسْتَعْمِل", "bitistaʕmil"],
+          ["we", "اسْتَعْمَلْنا", "istaʕmalna", "بِنِسْتَعْمِل", "binistaʕmil"],
+          ["you (to two or more)", "اسْتَعْمَلْتوا", "istaʕmaltu", "بِتِسْتَعْمِلوا", "bitistaʕmilu"],
+          ["they", "اسْتَعْمَلوا", "istaʕmalu", "بِسْتَعْمِلوا", "bistaʕmilu"]
+        ]},
+        {"t": "p", "html": "Without b-: astaʕmil, tistaʕmil, yistaʕmil. Orders: <b>اسْتَعْمِل</b> (istaʕmil), <b>اسْتَعْمِلي</b> (istaʕmili), <b>اسْتَعْمِلوا</b> (istaʕmilu). Don't: <b>لا تِسْتَعْجِل</b> (la tistaʕjil), don't rush (to a man); <b>لا تِسْتَعْجِلي</b> (la tistaʕjili), to a woman."},
+        {"t": "h", "text": "The common Form X verbs"},
+        {"t": "list", "items": [
+          "<b>اسْتَغْرَب</b> (istaghrab): to find strange, to be surprised: <b>اسْتَغْرَبْت إِنُّه ما رَدّ</b> (istaghrabt inno mā radd), I was surprised he didn't answer",
+          "<b>اسْتَأْجَر</b> (istaʔjar): to rent, as a tenant: <b>اسْتَأْجَرْنا سَيّارة</b> (istaʔjarna sayyāra), we rented a car",
+          "<b>اسْتَعْجَل</b> (istaʕjal): to hurry, to rush",
+          "<b>اسْتَفاد</b> (istafād): to benefit (from: min); a short a before -t, ī in the present: istafadt, bistafīd",
+          "<b>اسْتَقْبَل</b> (istaʔbal): to receive, to welcome guests",
+          "<b>اسْتَحى</b> (istaḥa): to be shy; it ends in a, like ḥaka: istaḥēt, istaḥat, bistḥi; <b>لا تِسْتْحي</b> (la tistḥi), don't be shy, to a man or a woman",
+          "<b>اسْتَنّى</b> (istanna), to wait, is Form X too"
+        ]},
+        {"t": "h", "text": "At work"},
+        {"t": "list", "items": [
+          "<b>مَشْروع</b> (mashrūʕ), <b>مَشاريع</b> (mashārīʕ): a project, a plan; projects",
+          "<b>مَعْلومات</b> (maʕlūmāt): information",
+          "<b>إِذْن</b> (izn): permission; <b>بِالْإِذْن</b> (bil-ʔizn): excuse me, as you leave"
+        ]},
+        {"t": "ex", "items": [
+          {"x": "بَسْتَعْمِل الْجَوّال بِالشُّغْل بَسّ.", "tr": "bastaʕmil il-jawwāl bish-shughl bass.", "en": "I only use the phone at work."},
+          {"x": "اسْتَأْجَرْنا سَيّارة لَيومين.", "tr": "istaʔjarna sayyāra la-yōmēn.", "en": "We rented a car for two days."},
+          {"x": "لا تِسْتَعْجِل، في وَقْت!", "tr": "la tistaʕjil, fī waʔt!", "en": "Don't rush, there's time! (to a man)"},
+          {"x": "اسْتَغْرَبْت إِنُّه ما رَدّ عَلَيّ.", "tr": "istaghrabt inno mā radd ʕalayy.", "en": "I was surprised that he didn't answer me."},
+          {"x": "إِمّ طارِق اسْتَقْبَلَتْنا بِالْباب.", "tr": "Imm Ṭāriʔ istaʔbalatna bil-bāb.", "en": "Umm Ṭāriq welcomed us at the door."},
+          {"x": "تْفَضَّلي، كُلي! لا تِسْتْحي!", "tr": "tfaḍḍali, kuli! la tistḥi!", "en": "Here you are, eat! Don't be shy! (to a woman)"},
+          {"x": "اسْتَفَدْت كْتير مِن الْمَعْلومات.", "tr": "istafadt ktīr min il-maʕlūmāt.", "en": "The information was a great help to me."},
+          {"x": "لازِم تاخُد إِذْن مِن الْمُدير.", "tr": "lāzim tākhud izn min il-mudīr.", "en": "You have to get permission from the manager."}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>bistaʕmal</i> is wrong for he uses: <i>bistaʕmil</i>.<br><i>Abu Ṭāriʔ istaʔjar ish-shaʔʔa la-ʔĒmma</i> is wrong for he rented the flat to Emma: <i>ʔajjar ish-shaʔʔa la-ʔĒmma</i>."}
+      ],
+      "rules": [
+        "Form X: ista- + the root: istaʕmal, bistaʕmil",
+        "Orders: istaʕmil, istaʕmili; don't: la tistaʕjil, la tistaʕjili",
+        "istaḥa like ḥaka: istaḥēt, bistḥi; la tistḥi",
+        "istaʔjar: to rent, as a tenant; ʔajjar: to rent out"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "I use the phone every day.", "options": ["بِسْتَعْمَل الْجَوّال كُلّ يوم.", "بَسْتَعْمِل الْجَوّال كُلّ يوم.", "اسْتَعْمَلْت الْجَوّال كُلّ يوم."], "optionsTr": ["bistaʕmal il-jawwāl kull yōm.", "bastaʕmil il-jawwāl kull yōm.", "istaʕmalt il-jawwāl kull yōm."], "answer": 1, "why": "I, present: bastaʕmil."},
+            {"q": "Don't be shy! (to a woman)", "options": ["لا تِسْتْحي!", "لا اسْتَحَيْتي!", "ما بِتِسْتْحي!"], "optionsTr": ["la tistḥi!", "la istaḥēti!", "mā bitistḥi!"], "answer": 0, "why": "Don't: la + tistḥi, the same to a man or a woman."},
+            {"q": "What did they rent?", "x": "اسْتَأْجَروا شَقّة زْغيرة جَنْب الْجامْعة.", "tr": "istaʔjaru shaʔʔa zghīre janb il-jāmʕa.", "options": ["a car for the weekend", "a big house in as-Salt", "a small flat near the university"], "answer": 2, "why": "istaʔjaru shaʔʔa zghīre = they rented a small flat."},
+            {"q": "Why was she surprised?", "x": "اسْتَغْرَبَت إِنُّه الْمُدير ما إِجا الْيوم.", "tr": "istaghrabat inno il-mudīr mā ija il-yōm.", "options": ["The manager didn't come today.", "The manager came early.", "The manager was angry."], "answer": 0, "why": "mā ija = he didn't come."},
+            {"q": "Don't rush! (to a man)", "options": ["لا تِسْتَعْجِلي!", "لا اسْتَعْجَلْت!", "لا تِسْتَعْجِل!"], "optionsTr": ["la tistaʕjili!", "la istaʕjalt!", "la tistaʕjil!"], "answer": 2, "why": "To a man: la tistaʕjil."},
+            {"q": "Who welcomed them, and where?", "x": "إِمّ طارِق اسْتَقْبَلَتْهُم بِالْباب، وْجابَت قَهْوة.", "tr": "Imm Ṭāriʔ istaʔbalathum bil-bāb, w-jābat ʔahwe.", "options": ["Jūd, on the stairs", "Umm Ṭāriq, at the door", "Umm Ṭāriq, in the kitchen"], "answer": 1, "why": "istaʔbalathum bil-bāb = she welcomed them at the door."},
+            {"q": "The owner rents out the flat.", "options": ["صاحِب الْبيت بِأَجِّر الشَّقّة.", "صاحِب الْبيت بِسْتَأْجِر الشَّقّة.", "صاحِب الْبيت اسْتَأْجَر الشَّقّة."], "optionsTr": ["ṣāḥib il-bēt biʔajjir ish-shaʔʔa.", "ṣāḥib il-bēt bistaʔjir ish-shaʔʔa.", "ṣāḥib il-bēt istaʔjar ish-shaʔʔa."], "answer": 0, "why": "To rent out: ʔajjar; istaʔjar is the tenant's verb."},
+            {"q": "You are leaving a meeting early. What do you say?", "options": ["أَهْلا وْسَهْلا، لازِم أَروح.", "صَحْتين، لازِم أَروح.", "بِالْإِذْن، لازِم أَروح."], "optionsTr": ["ahla w-sahla, lāzim arūḥ.", "ṣaḥtēn, lāzim arūḥ.", "bil-ʔizn, lāzim arūḥ."], "answer": 2, "why": "As you leave: bil-ʔizn."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the verb",
+          "help": "Put the verb in brackets in the right form.",
+          "items": [
+            {"q": "إِحْنا ___ سَيّارة يوم الْجُمْعة. (اسْتَأْجَر)", "qTr": "iḥna ___ sayyāra yōm il-jumʕa. (istaʔjar)", "x": "اسْتَأْجَرْنا", "tr": "istaʔjarna", "en": "We rented a car on Friday.", "why": "We, past: istaʔjarna."},
+            {"q": "يا جود، لا ___ ! (اسْتَعْجَل)", "qTr": "yā Jūd, la ___ ! (istaʕjal)", "x": "تِسْتَعْجِلي", "tr": "tistaʕjili", "en": "Jūd, don't rush!", "why": "Don't, to a woman: la tistaʕjili."},
+            {"q": "هُوِّ ___ الْجَوّال بَسّ بِالشُّغْل. (اسْتَعْمَل)", "qTr": "huwwe ___ il-jawwāl bass bish-shughl. (istaʕmal)", "x": "بِسْتَعْمِل", "tr": "bistaʕmil", "en": "He uses the phone only at work.", "why": "He, present: bistaʕmil."},
+            {"q": "أَنا ___ إِنُّه ما رَنّ. (اسْتَغْرَب)", "qTr": "ana ___ inno mā rann. (istaghrab)", "x": "اسْتَغْرَبْت", "tr": "istaghrabt", "en": "I was surprised that he didn't ring.", "why": "I, past: istaghrabt."},
+            {"q": "إِمّي ___ الْجيران بِالصّالون. (اسْتَقْبَل)", "qTr": "immi ___ il-jīrān biṣ-ṣālōn. (istaʔbal)", "x": "اسْتَقْبَلَت", "tr": "istaʔbalat", "en": "My mother welcomed the neighbours in the sitting room.", "why": "She, past: istaʔbalat."},
+            {"q": "كُلي، لا ___ ! (اسْتَحى)", "qTr": "kuli, la ___ ! (istaḥa)", "x": "تِسْتْحي", "tr": "tistḥi", "en": "Eat, don't be shy!", "why": "Don't: la tistḥi."},
+            {"q": "___ كْتير مِن الشُّغْل هون. (اسْتَفاد، we)", "qTr": "___ ktīr min ish-shughl hōn. (istafād, we)", "x": "اسْتَفَدْنا", "tr": "istafadna", "en": "We got a lot out of working here.", "why": "We, past, short a: istafadna."},
+            {"q": "يا شَباب، ___ الْجَوّال بَعْد الْعَشا، مِش هَسّا! (اسْتَعْمَل)", "qTr": "yā shabāb, ___ il-jawwāl baʕd il-ʕasha, mish hassa! (istaʕmal)", "x": "اسْتَعْمِلوا", "tr": "istaʕmilu", "en": "Guys, use your phones after dinner, not now!", "why": "The order to two or more: istaʕmilu."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "I use the bus every day.", "x": "بَسْتَعْمِل الْباص كُلّ يوم.", "tr": "bastaʕmil il-bāṣ kull yōm.", "alts": ["كُلّ يوم بَسْتَعْمِل الْباص.", "بَرْكَب الْباص كُلّ يوم."], "altsTr": ["kull yōm bastaʕmil il-bāṣ.", "barkab il-bāṣ kull yōm."], "why": "I use: bastaʕmil."},
+            {"en": "We rented a flat in Jabal Amman.", "x": "اسْتَأْجَرْنا شَقّة بِجَبَل عَمّان.", "tr": "istaʔjarna shaʔʔa bi-Jabal ʕammān.", "why": "We rented: istaʔjarna."},
+            {"en": "Don't rush! (to a woman)", "x": "لا تِسْتَعْجِلي!", "tr": "la tistaʕjili!", "why": "To a woman: la tistaʕjili."},
+            {"en": "I found the food strange.", "x": "اسْتَغْرَبْت الْأَكِل.", "tr": "istaghrabt il-ʔakil.", "why": "To find strange: istaghrab."},
+            {"en": "Don't be shy! (to a man)", "x": "لا تِسْتْحي!", "tr": "la tistḥi!", "why": "Don't: la tistḥi."},
+            {"en": "She welcomed us at the door.", "x": "اسْتَقْبَلَتْنا بِالْباب.", "tr": "istaʔbalatna bil-bāb.", "alts": ["هِيِّ اسْتَقْبَلَتْنا بِالْباب."], "altsTr": ["hiyye istaʔbalatna bil-bāb."], "why": "She welcomed us: istaʔbalatna."},
+            {"en": "Do you use this phone? (to a man)", "x": "بِتِسْتَعْمِل هادا الْجَوّال؟", "tr": "bitistaʕmil hāda il-jawwāl?", "alts": ["بِتِسْتَعْمِل الْجَوّال هادا؟", "بِتِسْتَعْمِل هاد الْجَوّال؟"], "altsTr": ["bitistaʕmil il-jawwāl hāda?", "bitistaʕmil hād il-jawwāl?"], "why": "You, to a man: bitistaʕmil."},
+            {"en": "We need information about the project.", "x": "بِنِحْتاج مَعْلومات عَن الْمَشْروع.", "tr": "biniḥtāj maʕlūmāt ʕan il-mashrūʕ.", "alts": ["بِدْنا مَعْلومات عَن الْمَشْروع."], "altsTr": ["bidna maʕlūmāt ʕan il-mashrūʕ."], "why": "maʕlūmāt = information."}
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            {"en": "I use the phone at work.", "x": "بَسْتَعْمِل الْجَوّال بِالشُّغْل", "tr": "bastaʕmil il-jawwāl bish-shughl"},
+            {"en": "Don't rush, there's time.", "x": "لا تِسْتَعْجِل في وَقْت", "tr": "la tistaʕjil fī waʔt"},
+            {"en": "They rented a car for two days.", "x": "اسْتَأْجَروا سَيّارة لَيومين", "tr": "istaʔjaru sayyāra la-yōmēn"},
+            {"en": "I was surprised that the bus didn't come.", "x": "اسْتَغْرَبْت إِنُّه الْباص ما إِجا", "tr": "istaghrabt inno il-bāṣ mā ija"},
+            {"en": "We have a new project at work.", "x": "عِنّا مَشْروع جْديد بِالشُّغْل", "tr": "ʕinna mashrūʕ jdīd bish-shughl"},
+            {"en": "Umm Ṭāriq welcomed the neighbours.", "x": "إِمّ طارِق اسْتَقْبَلَت الْجيران", "tr": "Imm Ṭāriʔ istaʔbalat il-jīrān"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences: what you use every day, something you once rented, and something you found strange in a new place.",
+              "checks": [
+                {"label": "I use: bastaʕmil", "type": "contains", "any": ["بَسْتَعْمِل", "اسْتَعْمَلْت", "بِنِسْتَعْمِل"]},
+                {"label": "I rented: istaʔjart", "type": "contains", "any": ["اسْتَأْجَرْت", "اسْتَأْجَرْنا"]},
+                {"label": "I found strange: istaghrabt", "type": "contains", "any": ["اسْتَغْرَبْت", "اسْتَغْرَبْنا"]}
+              ],
+              "model": "بَسْتَعْمِل الْجَوّال وِالْباص كُلّ يوم. مَرّة اسْتَأْجَرْنا بيت زْغير بِالسَّلْط لَأُسْبوع. لَمّا وْصِلْت عَلى عَمّان، اسْتَغْرَبْت إِنُّه الْكُلّ بِشْرَبوا قَهْوة بِاللّيل.",
+              "modelTr": "bastaʕmil il-jawwāl w-il-bāṣ kull yōm. marra istaʔjarna bēt zghīr bis-Salṭ la-ʔusbūʕ. lamma wṣilt ʕala ʕammān, istaghrabt inno il-kull bishrabu ʔahwe bil-lēl."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-09-l4",
+      "title": "At the phone company",
+      "canDo": "Explain a problem at a phone company counter and ask for it to be fixed.",
+      "intro": "Words and phrases for sorting out a problem at a counter, and tabaʕ for whose with things: il-jawwāl tabaʕi, my phone.",
+      "words": [
+        {"x": "هَوِيّة", "tr": "hawiyye", "en": "ID card; identity", "msa": "هُوِيَّة"},
+        {"x": "أَوْراق", "tr": "awrāʔ", "en": "papers, documents", "msa": "أَوْراق"},
+        {"x": "نُسْخة / نُسَخ", "tr": "nuskha / nusakh", "en": "copy / copies", "msa": "نُسْخَة"},
+        {"x": "بِطاقة", "tr": "biṭāqa", "en": "card (formal, on forms and signs)", "msa": "بِطَاقَة"},
+        {"x": "مُشْكِلة / مَشاكِل", "tr": "mushkile / mashākil", "en": "problem / problems", "msa": "مُشْكِلَة"},
+        {"x": "حاجة / حاجات", "tr": "ḥāja / ḥājāt", "en": "thing, something you need / things", "msa": "حَاجَة"},
+        {"x": "شَحَن، بِشْحَن", "tr": "shaḥan, bishḥan", "en": "to charge (a phone); to top up", "msa": "شَحَنَ"},
+        {"x": "نُمْرة / نُمَر", "tr": "numra / numar", "en": "number; size / numbers", "msa": "رَقْم"},
+        {"x": "كَرْت / كَرْتات", "tr": "kart / kartāt", "en": "card; top-up card / cards", "msa": "بِطاقَة"},
+        {"x": "جِهاز / أَجْهِزة", "tr": "jihāz / ajhize", "en": "device, machine / devices", "msa": "جِهَاز"},
+        {"x": "لِلْأَسَف", "tr": "lil-ʔasaf", "en": "unfortunately", "msa": "لِلْأَسَف"},
+        {"x": "تَبَع", "tr": "tabaʕ", "en": "belonging to, of (tabaʕi = mine)", "msa": "تَبَع"},
+        {"x": "خَطّ / خْطوط", "tr": "khaṭṭ / khṭūṭ", "en": "line; bus route; phone line / lines", "msa": "خَطّ"},
+        {"x": "فاتورة / فَواتير", "tr": "fātūra / fawātīr", "en": "bill (for water, power, the phone) / bills", "msa": "فَاتُورَة"},
+        {"x": "جَواز / جَوازات", "tr": "jawāz / jawāzāt", "en": "passport / passports", "msa": "جَوَاز سَفَر"},
+        {"x": "شْريحة", "tr": "shrīḥa", "en": "SIM card; slice", "msa": "شَرِيحَة"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Saying what's wrong"},
+        {"t": "list", "items": [
+          "<b>عِنْدي مُشْكِلة بِالْجَوّال</b> (ʕindi mushkile bil-jawwāl): I've got a problem with my phone",
+          "<b>الْجَوّال ما بِمْشي</b> (il-jawwāl mā bimshi): the phone doesn't work",
+          "<b>شَحَنْت الْجَوّال، بَسّ ما بِشْتْغِل</b> (shaḥant il-jawwāl, bass mā bishtghil): I charged the phone, but it doesn't work",
+          "<b>الشّْريحة اخْتَفَت</b> (ish-shrīḥa ikhtafat): the SIM card has disappeared",
+          "<b>انْقَطَع الْخَطّ</b> (inʔaṭaʕ il-khaṭṭ): the line was cut off",
+          "<b>بِدّي شْريحة جْديدة</b> (biddi shrīḥa jdīde): I want a new SIM card"
+        ]},
+        {"t": "h", "text": "What the clerk says"},
+        {"t": "list", "items": [
+          "<b>مَعِك هَوِيّة؟</b> (maʕik hawiyye?): have you got an ID card? (to a woman)",
+          "<b>النُّمْرة بِاسْمِك؟</b> (in-numra b-ismik?): is the number in your name?",
+          "<b>بِدْنا نُسْخة مِن الْجَواز</b> (bidna nuskha min il-jawāz): we need a copy of the passport",
+          "<b>لِلْأَسَف، ما بِصير الْيوم</b> (lil-ʔasaf, mā biṣīr il-yōm): unfortunately, it can't be done today",
+          "<b>في حاجة تانْية؟</b> (fī ḥāja tānye?): anything else?",
+          "<b>تْفَضَّلي، هاي الْفاتورة</b> (tfaḍḍali, hāy il-fātūra): here you are, here's the bill"
+        ]},
+        {"t": "h", "text": "Papers and cards"},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["هَوِيّة", "hawiyye", "ID card"],
+          ["جَواز", "jawāz", "passport"],
+          ["نُسْخة مِن الْهَوِيّة", "nuskha min il-hawiyye", "a copy of the ID card"],
+          ["أَوْراق", "awrāʔ", "papers"],
+          ["شْريحة", "shrīḥa", "SIM card"],
+          ["كَرْت", "kart", "a card; a top-up card"],
+          ["فاتورة", "fātūra", "a bill"]
+        ]},
+        {"t": "p", "html": "Jordanians carry a hawiyye; a foreigner shows a jawāz. <b>بِطاقة</b> (biṭāqa) is the formal word for a card, on forms and signs; people say kart."},
+        {"t": "h", "text": "Whose: tabaʕ"},
+        {"t": "p", "html": "tabaʕ with an ending comes after a noun with il-: <b>الْجَوّال تَبَعي</b> (il-jawwāl tabaʕi), my phone. People use it for things, foreign words and long names; for home and family the ending on the noun is usual: bēti, immi."},
+        {"t": "table", "head": ["", "Arabic", "Latin", "English"], "targetCols": [1], "rows": [
+          ["my", "الْجَوّال تَبَعي", "il-jawwāl tabaʕi", "my phone"],
+          ["your (to a man)", "الْجَوّال تَبَعَك", "il-jawwāl tabaʕak", "your phone"],
+          ["your (to a woman)", "الْجَوّال تَبَعِك", "il-jawwāl tabaʕik", "your phone"],
+          ["his", "الْجَوّال تَبَعُه", "il-jawwāl tabaʕo", "his phone"],
+          ["her", "الْجَوّال تَبَعْها", "il-jawwāl tabaʕha", "her phone"],
+          ["our", "الْجَوّال تَبَعْنا", "il-jawwāl tabaʕna", "our phone"],
+          ["your (to two or more)", "الْجَوّال تَبَعْكُم", "il-jawwāl tabaʕkum", "your phone"],
+          ["their", "الْجَوّال تَبَعْهُم", "il-jawwāl tabaʕhum", "their phone"]
+        ]},
+        {"t": "p", "html": "With a noun: <b>الْخَطّ تَبَع الشِّرْكة</b> (il-khaṭṭ tabaʕ ish-shirke), the company's line."},
+        {"t": "ex", "items": [
+          {"x": "عِنْدي مُشْكِلة بِالْجَوّال: الشّاشة انْكَسَرَت.", "tr": "ʕindi mushkile bil-jawwāl: ish-shāshe inkasarat.", "en": "I've got a problem with my phone: the screen has broken."},
+          {"x": "لِلْأَسَف، الْجِهاز عاطِل الْيوم.", "tr": "lil-ʔasaf, il-jihāz ʕāṭil il-yōm.", "en": "Unfortunately, the machine is out of order today."},
+          {"x": "مَعِك هَوِيّة وِلّا جَواز؟", "tr": "maʕik hawiyye willa jawāz?", "en": "Have you got an ID card or a passport? (to a woman)"},
+          {"x": "النُّمْرة مِش بِاسْمي، بِاسْم أَبوي.", "tr": "in-numra mish b-ismi, b-ism abūy.", "en": "The number isn't in my name, it's in my father's."},
+          {"x": "فاتورِة الْكَهْرَبا غالْية كْتير هادا الشَّهْر.", "tr": "fātūrit il-kahraba ghālye ktīr hāda ish-shahr.", "en": "The electricity bill is very high this month."},
+          {"x": "الشّاحِن تَبَعَك عَالطّاوْلة، يا خالِد.", "tr": "ish-shāḥin tabaʕak ʕaṭ-ṭāwla, yā Khālid.", "en": "Your charger is on the table, Khālid."},
+          {"x": "في حاجة تانْية؟ لا، بَسّ هيك، شُكْرا.", "tr": "fī ḥāja tānye? la, bass hēk, shukran.", "en": "Anything else? No, that's all, thanks."}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>lil-ʔasaf</i> is wrong for I'm sorry: <i>āsif</i> or <i>āsfe</i>.<br><i>jawwāl tabaʕi</i> is wrong for my phone: <i>il-jawwāl tabaʕi</i>."}
+      ],
+      "rules": [
+        "At the counter: ʕindi mushkile bil-jawwāl; biddi shrīḥa jdīde",
+        "The clerk: maʕik hawiyye? in-numra b-ismik? fī ḥāja tānye?",
+        "tabaʕ + an ending after a noun with il-: il-jawwāl tabaʕi",
+        "lil-ʔasaf: unfortunately; sorry is āsif, āsfe"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "You have a problem with your phone. What do you say?", "options": ["أَنا مُشْكِلة بِالْجَوّال.", "عِنْدي مُشْكِلة بِالْجَوّال.", "في الْجَوّال عِنْدي."], "optionsTr": ["ana mushkile bil-jawwāl.", "ʕindi mushkile bil-jawwāl.", "fī il-jawwāl ʕindi."], "answer": 1, "why": "I have: ʕindi; a problem with: mushkile b-."},
+            {"q": "What does the clerk need?", "x": "لِلْأَسَف، لازِم نُسْخة مِن الْهَوِيّة.", "tr": "lil-ʔasaf, lāzim nuskha min il-hawiyye.", "options": ["the old SIM card", "the bill", "a copy of the ID card"], "answer": 2, "why": "nuskha min il-hawiyye = a copy of the ID card."},
+            {"q": "My phone (with tabaʕ)", "options": ["الْجَوّال تَبَعي", "جَوّال تَبَعي", "تَبَعي الْجَوّال"], "optionsTr": ["il-jawwāl tabaʕi", "jawwāl tabaʕi", "tabaʕi il-jawwāl"], "answer": 0, "why": "The noun with il-, then tabaʕ: il-jawwāl tabaʕi."},
+            {"q": "Whose name is the number in?", "x": "النُّمْرة مِش بِاسْمي، النُّمْرة بِاسْم أَخوي.", "tr": "in-numra mish b-ismi, in-numra b-ism akhūy.", "options": ["hers", "her husband's", "her brother's"], "answer": 2, "why": "b-ism akhūy = in my brother's name."},
+            {"q": "Anything else?", "options": ["في حاجة تاني؟", "في حاجة تانْية؟", "ما في حاجة؟"], "optionsTr": ["fī ḥāja tāni?", "fī ḥāja tānye?", "mā fī ḥāja?"], "answer": 1, "why": "ḥāja is feminine: tānye."},
+            {"q": "What's wrong with the phone?", "x": "شَحَنْت الْجَوّال، بَسّ ما بِشْتْغِل.", "tr": "shaḥant il-jawwāl, bass mā bishtghil.", "options": ["It's charged, but it doesn't work.", "It won't charge.", "The screen has broken."], "answer": 0, "why": "shaḥant = I charged; mā bishtghil = it doesn't work."},
+            {"q": "You step on someone's foot. What do you say? (a woman speaking)", "options": ["لِلْأَسَف!", "مُشْكِلة!", "آسْفة!"], "optionsTr": ["lil-ʔasaf!", "mushkile!", "āsfe!"], "answer": 2, "why": "Sorry, from a woman: āsfe; lil-ʔasaf is unfortunately."},
+            {"q": "What does she have to bring?", "x": "بُكْرة جيبي الْجَواز وْنُسْخة مِنُّه.", "tr": "bukra jībi il-jawāz w-nuskha minno.", "options": ["the passport and a copy of it", "the ID card only", "the bill and the old phone"], "answer": 0, "why": "il-jawāz w-nuskha minno = the passport and a copy of it."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Whose?",
+          "help": "Put in tabaʕ with the right ending.",
+          "items": [
+            {"q": "هادا الْجَوّال ___ ؟", "qTr": "hāda il-jawwāl ___ ?", "x": "تَبَعِك", "tr": "tabaʕik", "en": "Is this phone yours? (to a woman)", "why": "Yours, to a woman: tabaʕik."},
+            {"q": "الْكَرْت ___ بِالْبيت.", "qTr": "il-kart ___ bil-bēt.", "x": "تَبَعي", "tr": "tabaʕi", "en": "My card is at home.", "why": "Mine: tabaʕi."},
+            {"q": "الْخَطّ ___ ما بِمْشي.", "qTr": "il-khaṭṭ ___ mā bimshi.", "x": "تَبَعْهُم", "tr": "tabaʕhum", "en": "Their line doesn't work.", "why": "Theirs: tabaʕhum."},
+            {"q": "وين الشّاحِن ___ يا خالِد؟", "qTr": "wēn ish-shāḥin ___ yā Khālid?", "x": "تَبَعَك", "tr": "tabaʕak", "en": "Where's your charger, Khālid?", "why": "Yours, to a man: tabaʕak."},
+            {"q": "الْجِهاز ___ عاطِل.", "qTr": "il-jihāz ___ ʕāṭil.", "x": "تَبَعْنا", "tr": "tabaʕna", "en": "Our machine is broken.", "why": "Ours: tabaʕna."},
+            {"q": "الْجَواز هادا مِش تَبَعي، ___ .", "qTr": "il-jawāz hāda mish tabaʕi, ___ .", "x": "تَبَعُه", "tr": "tabaʕo", "en": "This passport isn't mine, it's his.", "why": "His: tabaʕo."},
+            {"q": "يا شَباب، الْخَطّ ___ شَغّال؟", "qTr": "yā shabāb, il-khaṭṭ ___ shaghghāl?", "x": "تَبَعْكُم", "tr": "tabaʕkum", "en": "Guys, is your line working?", "why": "Yours, to two or more: tabaʕkum."},
+            {"q": "مُنى بِتْدَوِّر عَلى الشّاحِن ___ .", "qTr": "Mona bitdawwir ʕala ish-shāḥin ___ .", "x": "تَبَعْها", "tr": "tabaʕha", "en": "Mona is looking for her charger.", "why": "Hers: tabaʕha."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "I've got a problem with my phone.", "x": "عِنْدي مُشْكِلة بِالْجَوّال.", "tr": "ʕindi mushkile bil-jawwāl.", "alts": ["عِنْدي مُشْكِلة بِجَوّالي.", "عِنْدي مُشْكِلة بِالْجَوّال تَبَعي.", "عِنْدي مُشْكِلة بِالْموبايْل.", "عِنْدي مُشْكِلة بِالتَّلَفون."], "altsTr": ["ʕindi mushkile bi-jawwāli.", "ʕindi mushkile bil-jawwāl tabaʕi.", "ʕindi mushkile bil-mōbāyl.", "ʕindi mushkile bit-talafōn."], "why": "A problem with: mushkile b-."},
+            {"en": "Is the number in your name? (to a man)", "x": "النُّمْرة بِاسْمَك؟", "tr": "in-numra b-ismak?", "why": "In your name, to a man: b-ismak."},
+            {"en": "I need a copy of my passport.", "x": "بَحْتاج نُسْخة مِن جَوازي.", "tr": "baḥtāj nuskha min jawāzi.", "alts": ["بَحْتاج نُسْخة مِن الْجَواز تَبَعي.", "بَحْتاج نُسْخة مِن الْجَواز."], "altsTr": ["baḥtāj nuskha min il-jawāz tabaʕi.", "baḥtāj nuskha min il-jawāz."], "why": "I need: baḥtāj; a copy of: nuskha min."},
+            {"en": "Unfortunately, the line was cut off.", "x": "لِلْأَسَف، انْقَطَع الْخَطّ.", "tr": "lil-ʔasaf, inʔaṭaʕ il-khaṭṭ.", "alts": ["لِلْأَسَف، الْخَطّ انْقَطَع.", "لِلْأَسَف انْقَطَع الْخَطّ."], "altsTr": ["lil-ʔasaf, il-khaṭṭ inʔaṭaʕ.", "lil-ʔasaf inʔaṭaʕ il-khaṭṭ."], "why": "Unfortunately: lil-ʔasaf."},
+            {"en": "The SIM card has disappeared.", "x": "الشّْريحة اخْتَفَت.", "tr": "ish-shrīḥa ikhtafat.", "alts": ["اخْتَفَت الشّْريحة."], "altsTr": ["ikhtafat ish-shrīḥa."], "why": "shrīḥa is feminine: ikhtafat."},
+            {"en": "Anything else?", "x": "في حاجة تانْية؟", "tr": "fī ḥāja tānye?", "alts": ["في إِشي تاني؟"], "altsTr": ["fī ishi tāni?"], "why": "ḥāja is feminine: tānye."},
+            {"en": "This charger is mine.", "x": "هادا الشّاحِن تَبَعي.", "tr": "hāda ish-shāḥin tabaʕi.", "alts": ["الشّاحِن هادا تَبَعي.", "هاد الشّاحِن تَبَعي."], "altsTr": ["ish-shāḥin hāda tabaʕi.", "hād ish-shāḥin tabaʕi."], "why": "Mine: tabaʕi."},
+            {"en": "I charged the phone, but it doesn't work.", "x": "شَحَنْت الْجَوّال، بَسّ ما بِشْتْغِل.", "tr": "shaḥant il-jawwāl, bass mā bishtghil.", "alts": ["شَحَنْت الْجَوّال، بَسّ ما بِمْشي.", "شَحَنْت الْجَوّال بَسّ ما بِشْتْغِل."], "altsTr": ["shaḥant il-jawwāl, bass mā bimshi.", "shaḥant il-jawwāl bass mā bishtghil."], "why": "I charged: shaḥant."}
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line.",
+          "items": [
+            {"bad": "مِش عِنْدي هَوِيّة.", "badTr": "mish ʕindi hawiyye.", "x": "ما عِنْدي هَوِيّة.", "tr": "mā ʕindi hawiyye.", "en": "I haven't got an ID card.", "why": "Not with ʕind-: mā."},
+            {"bad": "مِش في نُسْخة مِن الْجَواز.", "badTr": "mish fī nuskha min il-jawāz.", "x": "ما في نُسْخة مِن الْجَواز.", "tr": "mā fī nuskha min il-jawāz.", "en": "There's no copy of the passport.", "why": "There isn't: mā fī."},
+            {"bad": "يا إيمّا، عِنْدَك جَواز؟", "badTr": "yā Ēmma, ʕindak jawāz?", "x": "يا إيمّا، عِنْدِك جَواز؟", "tr": "yā Ēmma, ʕindik jawāz?", "en": "Emma, have you got a passport?", "why": "To a woman: ʕindik."},
+            {"bad": "الْمُوَظَّف قال لَإِلي إِنُّه في مُشْكِلة.", "badTr": "il-muwaẓẓaf ʔāl la-ʔili inno fī mushkile.", "x": "الْمُوَظَّف قالّي إِنُّه في مُشْكِلة.", "tr": "il-muwaẓẓaf ʔalli inno fī mushkile.", "en": "The clerk told me there was a problem.", "why": "He told me: ʔalli."},
+            {"bad": "شُفْت لينا وْقُلْتِلُّه إِنُّه الْجَوّال انْكَسَر.", "badTr": "shuft Līna w-ʔultillo inno il-jawwāl inkasar.", "x": "شُفْت لينا وْقُلْتِلْها إِنُّه الْجَوّال انْكَسَر.", "tr": "shuft Līna w-ʔultilha inno il-jawwāl inkasar.", "en": "I saw Līna and told her the phone had broken.", "why": "Told her: ʔultilha."},
+            {"bad": "سِتّي ما عِنْدُه جَوّال.", "badTr": "sitti mā ʕindo jawwāl.", "x": "سِتّي ما عِنْدْها جَوّال.", "tr": "sitti mā ʕindha jawwāl.", "en": "My grandmother hasn't got a mobile.", "why": "She: ʕindha."},
+            {"bad": "قالَتِلُّه إِنُّه لازِم نُسْخة.", "badTr": "ʔālatillo inno lāzim nuskha.", "x": "قالَتِلّي إِنُّه لازِم نُسْخة.", "tr": "ʔālatilli inno lāzim nuskha.", "en": "She told me a copy was needed.", "why": "She told me: ʔālatilli."},
+            {"bad": "يا شَباب، عِنْدِك أَوْراق؟", "badTr": "yā shabāb, ʕindik awrāʔ?", "x": "يا شَباب، عِنْدْكُم أَوْراق؟", "tr": "yā shabāb, ʕindkum awrāʔ?", "en": "Guys, have you got papers?", "why": "To two or more: ʕindkum."}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three or four lines to a clerk at a phone company: say what the problem is, what you need, and answer his question about your ID.",
+              "checks": [
+                {"label": "the problem: mushkile", "type": "contains", "any": ["مُشْكِلة"]},
+                {"label": "what you need: biddi, baḥtāj", "type": "contains", "any": ["بِدّي", "بَحْتاج"]},
+                {"label": "your ID: hawiyye or jawāz", "type": "contains", "any": ["هَوِيّة", "هَوِيّْتي", "جَوازي", "جَواز", "الْجَواز"]}
+              ],
+              "model": "مَرْحَبا. عِنْدي مُشْكِلة بِالْجَوّال: الشّاشة انْكَسَرَت، وِالشّْريحة اخْتَفَت. بِدّي شْريحة جْديدة، لَو سَمَحْت. ما عِنْدي هَوِيّة، أَنا أَجْنَبِيّة، بَسّ مَعي جَوازي وْنُسْخة مِنُّه.",
+              "modelTr": "marḥaba. ʕindi mushkile bil-jawwāl: ish-shāshe inkasarat, w-ish-shrīḥa ikhtafat. biddi shrīḥa jdīde, law samaḥt. mā ʕindi hawiyye, ana ajnabiyye, bass maʕi jawāzi w-nuskha minno."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-09-s",
+      "title": "Get ready!",
+      "band": "A2",
+      "recap": "Back in Amman, Emma and Jūd logged the nineteen tapes from as-Salt. On one, a student from near Irbid says č for k, just like Khālid's grandmother. Ṭāriq and his father quarrelled about the series and made up over coffee: one episode, only one, if Ṭāriq first finds one of the passengers and asks. At the door, Jūd said: Imm il-maʔlūbe!",
+      "cast": [["Khālid", "Emma's colleague at the clinic, from Irbid"], ["Ṭāriq", "Abu Ṭāriq's son, a sound engineer at a small radio station"], ["Manār", "Ṭāriq's manager at the radio station"], ["Līna", "Ṭāriq's sister"]],
+      "paras": [
+        [
+          {"x": "يوم الْأَحَد الصُّبْح، جَوّال إيمّا وِقِع عَلى أَرْض الْعِيادة.", "tr": "yōm il-ʔaḥad iṣ-ṣubḥ, jawwāl Ēmma wiʔiʕ ʕala arḍ il-ʕiyāde.", "en": "On Sunday morning, Emma's phone fell on the clinic floor."},
+          {"x": "الشّاشة انْكَسَرَت، وِالْجَوّال صار عاطِل.", "tr": "ish-shāshe inkasarat, w-il-jawwāl ṣār ʕāṭil.", "en": "The screen broke, and the phone stopped working."},
+          {"x": "وِالشّْريحة؟ اخْتَفَت!", "tr": "w-ish-shrīḥa? ikhtafat!", "en": "And the SIM card? It had disappeared!"},
+          {"x": "إيمّا انْصَدَمَت. كان لازِم تِتِّصِل في أَهْلْها بِبْريطانْيا، بَسّ كيف؟", "tr": "Ēmma inṣadamat. kān lāzim tittiṣil fī ahlha bi-Brīṭānya, bass kīf?", "en": "Emma was shocked. She had to phone her family in Britain, but how?"},
+          {"x": "وْعَالْجَوّال كانَت كُلّ صُوَر الشَّرايِط، وْجَدْوَل جود.", "tr": "w-ʕal-jawwāl kānat kull ṣuwar ish-sharāyiṭ, w-jadwal Jūd.", "en": "And on the phone were all the photos of the tapes, and Jūd's table."},
+          {"x": "يا حَرام! كُلّ الصُّوَر عَليه!", "tr": "yā ḥarām! kull iṣ-ṣuwar ʕalē!", "en": "Oh no! All the photos are on it!", "s": "Emma"},
+          {"x": "لا تْخافي. الْمَسا بَوَصّْلِك عَالشِّرْكة.", "tr": "la tkhāfi. il-masa bawaṣṣlik ʕash-shirke.", "en": "Don't worry. This evening I'll take you to the phone company.", "s": "Khālid"}
+        ],
+        [
+          {"x": "بِالْمَسا، الدّور بِالشِّرْكة كان طَويل كْتير.", "tr": "bil-masa, id-dōr bish-shirke kān ṭawīl ktīr.", "en": "In the evening, the queue at the company was very long."},
+          {"x": "خالِد حَكى قُصَص عَن سِتُّه بِإِرْبِد، وْإيمّا ضِحْكَت كْتير، وْنِسْيَت الْجَوّال.", "tr": "Khālid ḥaka ʔuṣaṣ ʕan sitto bi-ʔIrbid, w-ʔĒmma ḍiḥkat ktīr, w-nisyat il-jawwāl.", "en": "Khālid told stories about his grandmother in Irbid, and Emma laughed a lot and forgot about the phone."},
+          {"x": "الْمُوَظَّف احْتاج جَوازْها، وْنُسْخة مِن الْجَواز، وْصَبْر كْتير.", "tr": "il-muwaẓẓaf iḥtāj jawāzha, w-nuskha min il-jawāz, w-ṣabr ktīr.", "en": "The clerk needed her passport, a copy of the passport, and a lot of patience."},
+          {"x": "بِاللّيل كان مَعْها شْريحة جْديدة، بِنَفْس النُّمْرة.", "tr": "bil-lēl kān maʕha shrīḥa jdīde, bi-nafs in-numra.", "en": "By night she had a new SIM card, with the same number."},
+          {"x": "وِالْجَوّال الْجْديد رَح ييجي يوم الْخَميس.", "tr": "w-il-jawwāl il-jdīd raḥ yīji yōm il-khamīs.", "en": "And the new phone would come on Thursday."},
+          {"x": "لَيوم الْخَميس، اسْتَعْمَلَت جَوّال خالِد الْقَديم.", "tr": "la-yōm il-khamīs, istaʕmalat jawwāl Khālid il-ʔadīm.", "en": "Until Thursday, she used Khālid's old phone."}
+        ],
+        [
+          {"x": "يوم الْإِتْنين، طارِق اجْتَمَع مَع مَنار بِالرّادْيو.", "tr": "yōm il-ʔitnēn, Ṭāriʔ ijtamaʕ maʕ Manār bir-rādyo.", "en": "On Monday, Ṭāriq had a meeting with Manār at the radio station."},
+          {"x": "لازِم يِخْتاروا شَريط لَلْحَلْقة.", "tr": "lāzim yikhtāru sharīṭ lal-ḥalʔa.", "en": "They have to choose a tape for the episode."},
+          {"x": "طارِق سِمِع كُلّ الشَّرايِط، التِّسْعة وْتَلاتين.", "tr": "Ṭāriʔ simiʕ kull ish-sharāyiṭ, it-tisʕa w-talātīn.", "en": "Ṭāriq had listened to all the tapes, all thirty-nine."},
+          {"x": "وِاخْتار أَوَّل شَريط سِمْعوه: أَرْبَعة وْتِسْعين، الْعَبْدَلي.", "tr": "w-ikhtār awwal sharīṭ simʕūh: arbaʕa w-tisʕīn, il-ʕAbdali.", "en": "And he chose the first tape they heard: '94, Abdali."},
+          {"x": "السِّتّ اللّي بِتْعَلِّم الشّوفير كيف يِعْمَل الْمَقْلوبة، وْبِتِضْحَك.", "tr": "is-sitt illi bitʕallim ish-shōfēr kīf yiʕmal il-maʔlūbe, w-bitiḍḥak.", "en": "The woman who teaches the driver how to make maqlūbe, and laughs."},
+          {"x": "صوتْها قَوي، وْضِحْكِتْها أَحْلى!", "tr": "ṣōtha ʔawi, w-ḍiḥkitha aḥla!", "en": "Her voice is strong, and her laugh is even better!", "s": "Manār"},
+          {"x": "ماشي. بَسّ بِدّي السِّتّ نَفْسْها بِالْبَرْنامِج، أَوْ حَدا مِن عيلِتْها.", "tr": "māshi. bass biddi is-sitt nafsha bil-barnāmij, aw ḥada min ʕēlitha.", "en": "All right. But I want the woman herself on the programme, or someone from her family.", "s": "Manār"},
+          {"x": "وْهادا كَمان شَرْط أَبوي!", "tr": "w-hāda kamān sharṭ abūy!", "en": "And that's my father's condition too!", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "إيمّا بِتْحِبّ شَريط تاني: تْلاتة وْتَلاتين، تِسْعة وْتِسْعين، الْجامْعة.", "tr": "Ēmma bitḥibb sharīṭ tāni: tlāte w-talātīn, tisʕa w-tisʕīn, il-jāmʕa.", "en": "Emma likes another tape: thirty-three, '99, the university."},
+          {"x": "عَليه حَسَنين، عامِل مَصْري كان يِبْني عَمارات.", "tr": "ʕalē Ḥasanēn, ʕāmil maṣri kān yibni ʕamārāt.", "en": "On it is Ḥasanēn, an Egyptian worker who built blocks of flats."},
+          {"x": "بِشْكُر الشّوفير لَإِنُّه كان يِسْتَنّاه كُلّ يوم الصُّبْح.", "tr": "bishkur ish-shōfēr laʔinno kān yistannāh kull yōm iṣ-ṣubḥ.", "en": "He thanks the driver, because he waited for him every morning."},
+          {"x": "شُكْرا إِنَّك اسْتَنّيتْني، يا أُسْطى!", "tr": "shukran innak istannētni, yā usṭa!", "en": "Thank you for waiting for me, driver!", "s": "Ḥasanēn"},
+          {"x": "وَلَو يا حَسَنين! يَلّا، اطْلَع!", "tr": "walaw yā Ḥasanēn! yalla, iṭlaʕ!", "en": "Not at all, Ḥasanēn! Come on, get on!", "s": "Young Abu Ṭāriq"},
+          {"x": "إيمّا فِهْمَت كُلّ إِشي تَقْريبا، لَإِنُّه كَلِماتُه نَفْس كَلِماتْنا.", "tr": "Ēmma fihmat kull ishi taʔrīban, laʔinno kalimāto nafs kalimātna.", "en": "Emma understood almost everything, because his words are the same as ours."}
+        ],
+        [
+          {"x": "وْلينا اسْتَأْجَرَت شَقّة بِالْعَقَبة لَيوم الْجُمْعة وِالسَّبْت، وْبَعْتَت صورِة الْبَحَر.", "tr": "w-Līna istaʔjarat shaʔʔa bil-ʕAʔabe la-yōm il-jumʕa w-is-sabt, w-baʕtat ṣūrit il-baḥar.", "en": "And Līna rented a flat in Aqaba for Friday and Saturday, and sent a photo of the sea."},
+          {"x": "بَسّ أَنا بَشْتْغِل يوم السَّبْت!", "tr": "bass ana bashtghil yōm is-sabt!", "en": "But I work on Saturday!", "s": "Emma"},
+          {"x": "خُدي إِجازة! خَلَص، اسْتَأْجَرْت الشَّقّة!", "tr": "khudi ijāze! khalaṣ, istaʔjart ish-shaʔʔa!", "en": "Take a day off! That's it, I've rented the flat!", "s": "Līna"},
+          {"x": "إيمّا ابْتَسْمَت. هِيِّ اشْتاقَت لَلْبَحَر كْتير.", "tr": "Ēmma ibtasmat. hiyye ishtāʔat lal-baḥar ktīr.", "en": "Emma smiled. She had really missed the sea."}
+        ],
+        [
+          {"x": "يوم الْخَميس، الْجَوّال الْجْديد صار شَغّال، وِالصُّوَر رِجْعوا كَمان.", "tr": "yōm il-khamīs, il-jawwāl il-jdīd ṣār shaghghāl, w-iṣ-ṣuwar rijʕu kamān.", "en": "On Thursday, the new phone was working, and the photos were back too."},
+          {"x": "وْأَوَّل مَسِج كان مِن لينا:", "tr": "w-ʔawwal masej kān min Līna:", "en": "And the first message was from Līna:"},
+          {"x": "حَضّْري حالِك!", "tr": "ḥaḍḍri ḥālik!", "en": "Get ready!", "s": "Līna"}
+        ]
+      ],
+      "gloss": [
+        {"x": "يا حَرام", "tr": "yā ḥarām", "en": "oh no, what a shame"},
+        {"x": "جَدْوَل", "tr": "jadwal", "en": "a table, a list"},
+        {"x": "بِنَفْس النُّمْرة", "tr": "bi-nafs in-numra", "en": "with the same number (nafs: same)"},
+        {"x": "لَيوم الْخَميس", "tr": "la-yōm il-khamīs", "en": "until Thursday"},
+        {"x": "الْحَلْقة", "tr": "il-ḥalʔa", "en": "the episode"},
+        {"x": "سِمْعوه", "tr": "simʕūh", "en": "they heard it"},
+        {"x": "ضِحْكِتْها", "tr": "ḍiḥkitha", "en": "her laugh (ḍiḥke)"},
+        {"x": "نَفْسْها", "tr": "nafsha", "en": "herself"},
+        {"x": "الْبَرْنامِج", "tr": "il-barnāmij", "en": "the programme"},
+        {"x": "شَرْط", "tr": "sharṭ", "en": "condition"},
+        {"x": "مَصْري", "tr": "maṣri", "en": "Egyptian; Ḥasanēn is from Cairo, and in other words he says g for j (gamīl for jamīl)"},
+        {"x": "بِشْكُر", "tr": "bishkur", "en": "he thanks (shakar, bishkur)"},
+        {"x": "يِسْتَنّاه", "tr": "yistannāh", "en": "wait for him (istanna)"},
+        {"x": "إِنَّك", "tr": "innak", "en": "that you (to a man): shukran innak ..., thank you for ..."},
+        {"x": "أُسْطى", "tr": "usṭa", "en": "driver; what people call a driver or a craftsman"},
+        {"x": "اطْلَع", "tr": "iṭlaʕ", "en": "get on, come up (ṭiliʕ)"},
+        {"x": "الْعَقَبة", "tr": "il-ʕAʔabe", "en": "Aqaba, on the Red Sea"},
+        {"x": "الْبَحَر", "tr": "il-baḥar", "en": "the sea"},
+        {"x": "حَضّْري حالِك", "tr": "ḥaḍḍri ḥālik", "en": "get ready (to a woman)"}
+      ],
+      "questions": [
+        {"q": "Where did Emma's phone fall?", "options": ["in the street", "on the clinic floor", "at the café"], "answer": 1},
+        {"q": "What happened to the SIM card?", "options": ["It disappeared.", "It broke in two.", "It stayed in the phone."], "answer": 0},
+        {"q": "Who took Emma to the phone company?", "options": ["Ṭāriq", "Līna", "Khālid"], "answer": 2},
+        {"q": "What did the clerk need?", "options": ["her ID card and two photos", "her passport, a copy of it, and a lot of patience", "the old SIM card"], "answer": 1},
+        {"q": "Which tape did Ṭāriq choose for the episode?", "options": ["the first one they heard, '94 Abdali", "Ḥasanēn's tape, '99", "tape 37, as-Salt"], "answer": 0},
+        {"q": "What does Manār want?", "options": ["a series of ten episodes", "Abu Ṭāriq on the programme", "the woman herself, or someone from her family, on the programme"], "answer": 2},
+        {"q": "Why did Emma understand Ḥasanēn?", "options": ["He speaks slowly.", "His words are the same as the Ammani words.", "Khālid explained it to her."], "answer": 1},
+        {"q": "What does Līna want Emma to do?", "options": ["take a day off and come to Aqaba", "rent a flat in Amman", "buy a new phone"], "answer": 0}
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-09-t1",
+      "title": "From Khālid's old phone",
+      "band": "A2",
+      "paras": [
+        [
+          {"x": "صَباح الْخير! هاي أَنا، إيمّا، مِن جَوّالَك الْقَديم.", "tr": "ṣabāḥ il-khēr! hāy ana, Ēmma, min jawwālak il-ʔadīm.", "en": "Good morning! It's me, Emma, on your old phone.", "s": "Emma"},
+          {"x": "الشّْريحة الْجْديدة شَغّالة، وِالنُّمْرة نَفْس النُّمْرة.", "tr": "ish-shrīḥa il-jdīde shaghghāle, w-in-numra nafs in-numra.", "en": "The new SIM card works, and the number is the same.", "s": "Emma"}
+        ],
+        [
+          {"x": "صَباح النّور! مَبْروك! وْكيف الْجَوّال الْقَديم؟", "tr": "ṣabāḥ in-nūr! mabrūk! w-kīf il-jawwāl il-ʔadīm?", "en": "Morning! Congratulations! And how's the old phone?", "s": "Khālid"},
+          {"x": "قَديم كْتير، وِالشّاشة زْغيرة. بَسّ مِش مُشْكِلة: بَسْتَعْمِلُه لَلْمَسِجات بَسّ.", "tr": "ʔadīm ktīr, w-ish-shāshe zghīre. bass mish mushkile: bastaʕmilo lal-masejāt bass.", "en": "Very old, and the screen is small. But it's no problem: I only use it for messages.", "s": "Emma"},
+          {"x": "انْتِبْهي عَليه! أَنا بَشْتاقْلُه شْوَيّ.", "tr": "intibhi ʕalē! ana bashtāʔlo shwayy.", "en": "Look after it! I miss it a little.", "s": "Khālid"}
+        ],
+        [
+          {"x": "شُفْتي الْمُوَظَّف مْبارِح؟ قال لِلْأَسَف عَشْر مَرّات!", "tr": "shufti il-muwaẓẓaf mbāriḥ? ʔāl lil-ʔasaf ʕashr marrāt!", "en": "Did you see the clerk yesterday? He said unfortunately ten times!", "s": "Khālid"},
+          {"x": "وِلّا عِشْرين! وِابْتَسَم مَرّة وَحْدة بَسّ، لَمّا مْزَحْت مَعُه.", "tr": "willa ʕishrīn! w-ibtasam marra waḥde bass, lamma mzaḥt maʕo.", "en": "Or twenty! And he smiled only once, when you joked with him.", "s": "Emma"},
+          {"x": "طَبْعا، لَإِنّي ظَريف!", "tr": "ṭabʕan, laʔinni ẓarīf!", "en": "Of course, because I'm charming!", "s": "Khālid"},
+          {"x": "وْسِتَّك بِإِرْبِد؟ بِتِسْتَعْمِل جَوّال؟", "tr": "w-sittak bi-ʔIrbid? bitistaʕmil jawwāl?", "en": "And your grandmother in Irbid? Does she use a mobile?", "s": "Emma"},
+          {"x": "آه، وْبِتْرِنّ عَلَيّ كُلّ يوم الصُّبْح، قَبْل الشُّغْل!", "tr": "ā, w-bitrinn ʕalayy kull yōm iṣ-ṣubḥ, ʔabl ish-shughl!", "en": "Yes, and she rings me every morning, before work!", "s": "Khālid"}
+        ],
+        [
+          {"x": "وْقَدّيش احْتاج أَوْراق! الْجَواز، وْنُسْخة مِنُّه، وْصورة.", "tr": "w-ʔaddēsh iḥtāj awrāʔ! il-jawāz, w-nuskha minno, w-ṣūra.", "en": "And how many papers he needed! The passport, a copy of it, and a photo.", "s": "Emma"},
+          {"x": "هادا الْمُوَظَّف بِحِبّ الْأَوْراق أَكْتَر مِن النّاس!", "tr": "hāda il-muwaẓẓaf biḥibb il-ʔawrāʔ aktar min in-nās!", "en": "That clerk loves papers more than people!", "s": "Khālid"}
+        ],
+        [
+          {"x": "وْمُنى سَأْلَتْني ليش جَوّالي مَعِك!", "tr": "w-Mona saʔlatni lēsh jawwāli maʕik!", "en": "And Mona asked me why you've got my phone!", "s": "Khālid"},
+          {"x": "وْشو قُلْتِلْها؟", "tr": "w-shū ʔultilha?", "en": "And what did you tell her?", "s": "Emma"},
+          {"x": "قُلْتِلْها إِنُّه جَوّالِك انْكَسَر، وْأَنا قَلْبي كْبير.", "tr": "ʔultilha inno jawwālik inkasar, w-ʔana ʔalbi kbīr.", "en": "I told her your phone broke, and I've got a big heart.", "s": "Khālid"},
+          {"x": "وِابْتَسْمَت؟", "tr": "w-ibtasmat?", "en": "And did she smile?", "s": "Emma"},
+          {"x": "آه، وْقالَت: آه، أَكيد!", "tr": "ā, w-ʔālat: ā, akīd!", "en": "Yes, and she said: oh yes, of course!", "s": "Khālid"}
+        ],
+        [
+          {"x": "وْأَهْلِك بِبْريطانْيا؟ بِعْرِفوا إِنُّه جَوّالِك انْكَسَر؟", "tr": "w-ʔahlik bi-Brīṭānya? biʕrifu inno jawwālik inkasar?", "en": "And your family in Britain? Do they know your phone broke?", "s": "Khālid"},
+          {"x": "وْشو لازِم تْجيبي مَعِك يوم الْخَميس؟", "tr": "w-shū lāzim tjībi maʕik yōm il-khamīs?", "en": "And what do you have to take with you on Thursday?", "s": "Khālid"}
+        ]
+      ],
+      "gloss": [
+        {"x": "نَفْس النُّمْرة", "tr": "nafs in-numra", "en": "the same number (nafs: same)"},
+        {"x": "صَباح النّور", "tr": "ṣabāḥ in-nūr", "en": "good morning (the reply)"},
+        {"x": "مَبْروك", "tr": "mabrūk", "en": "congratulations"},
+        {"x": "بَسْتَعْمِلُه", "tr": "bastaʕmilo", "en": "I use it"},
+        {"x": "وِلّا", "tr": "willa", "en": "or"},
+        {"x": "لَإِنّي", "tr": "laʔinni", "en": "because I"},
+        {"x": "قَلْبي كْبير", "tr": "ʔalbi kbīr", "en": "I've got a big heart, I'm generous"},
+        {"x": "بِعْرِفوا", "tr": "biʕrifu", "en": "they know"}
+      ],
+      "questions": [
+        {"q": "What is Emma writing on?", "options": ["her new phone", "Khālid's old phone", "the clinic's computer"], "answer": 1},
+        {"q": "What does Emma use the old phone for?", "options": ["only for messages", "for photos and calls", "for the radio"], "answer": 0},
+        {"q": "What did the clerk keep saying?", "options": ["thank you", "please wait", "unfortunately"], "answer": 2},
+        {"q": "When did the clerk smile?", "options": ["when Emma paid", "when Khālid joked with him", "when they left"], "answer": 1},
+        {"q": "Which of these papers did the clerk not ask for?", "options": ["a photo", "a copy of the passport", "a bill"], "answer": 2},
+        {"q": "What did Mona ask Khālid?", "options": ["why Emma has his phone", "where Emma was yesterday", "if the clerk was nice"], "answer": 0},
+        {"q": "What does Khālid want to know at the end?", "options": ["when Emma is going to Aqaba", "if Emma's family knows, and what she must take on Thursday", "how much the new phone costs"], "answer": 1}
+      ]
+    },
+    {
+      "id": "a2-09-t2",
+      "title": "A notice on the wall",
+      "band": "A2",
+      "paras": [
+        [
+          {"x": "خالِد، شو مَكْتوب عَالْحيط؟", "tr": "Khālid, shū maktūb ʕal-ḥēṭ?", "en": "Khālid, what does it say on the wall?", "s": "Emma"},
+          {"x": "هادا إِعْلان مِن الشِّرْكة، بِالْفُصْحى. اسْمَعي:", "tr": "hāda iʕlān min ish-shirke, bil-fuṣḥa. ismaʕi:", "en": "That's a notice from the company, in Standard Arabic. Listen:", "s": "Khālid"}
+        ],
+        [
+          {"x": "إِعْلانٌ إِلى عُمَلائِنا الْكِرامِ", "tr": "iʕlānun ilā ʕumalāʔinā l-kirām", "en": "A notice to our valued customers", "fusha": true},
+          {"x": "تَنْقَطِعُ خِدْمَةُ الْهاتِفِ وَالْإِنْتَرْنِت يَوْمَ الْجُمُعَةِ الْقادِمِ، مِنَ السّاعَةِ ٦:٠٠ حَتّى السّاعَةِ ٩:٠٠ صَباحًا، بِسَبَبِ أَعْمالِ صِيانَةٍ.", "tr": "tanqaṭiʕu khidmatu l-hātifi wa l-internet yawma l-jumuʕati l-qādim, mina s-sāʕati s-sādisa ḥattā s-sāʕati t-tāsiʕa ṣabāḥan, bi-sababi aʕmāli ṣiyāna.", "en": "Phone and internet service will be cut off next Friday from 6.00 to 9.00 a.m., because of maintenance work.", "fusha": true},
+          {"x": "عَلى الْعُمَلاءِ الرّاغِبينَ في شَريحَةٍ جَديدَةٍ إِحْضارُ:", "tr": "ʕalā l-ʕumalāʔi r-rāghibīna fī sharīḥatin jadīdatin iḥḍāru:", "en": "Customers who would like a new SIM card must bring:", "fusha": true},
+          {"x": "١. بِطاقَةِ الْهُوِيَّةِ لِلْأُرْدُنِيّينَ، أَوْ جَوازِ السَّفَرِ لِغَيْرِ الْأُرْدُنِيّينَ.", "tr": "wāḥid: biṭāqati l-hawiyyati lil-ʔurduniyyīn, aw jawāzi s-safari li-ghayri l-ʔurduniyyīn.", "en": "1. An ID card for Jordanians, or a passport for non-Jordanians.", "fusha": true},
+          {"x": "٢. نُسْخَةٍ عَنِ الْهُوِيَّةِ أَوْ عَنْ جَوازِ السَّفَرِ.", "tr": "ithnān: nuskhatin ʕani l-hawiyyati aw ʕan jawāzi s-safar.", "en": "2. A copy of the ID card or the passport.", "fusha": true},
+          {"x": "يُرْجى الْحُضورُ قَبْلَ السّاعَةِ ٨:٠٠ مَساءً.", "tr": "yurjā l-ḥuḍūru qabla s-sāʕati th-thāmina masāʔan.", "en": "Please come before 8.00 p.m.", "fusha": true},
+          {"x": "ساعاتُ الْعَمَلِ: مِنَ السَّبْتِ إِلى الْخَميسِ، مِنَ السّاعَةِ ٩:٠٠ صَباحًا حَتّى السّاعَةِ ٩:٠٠ مَساءً.", "tr": "sāʕātu l-ʕamal: mina s-sabti ilā l-khamīs, mina s-sāʕati t-tāsiʕa ṣabāḥan ḥattā s-sāʕati t-tāsiʕa masāʔan.", "en": "Opening hours: Saturday to Thursday, from 9.00 a.m. to 9.00 p.m.", "fusha": true},
+          {"x": "تَعْتَذِرُ الشَّرِكَةُ عَنْ أَيِّ إِزْعاجٍ.", "tr": "taʕtadhiru sh-sharikatu ʕan ayyi izʕāj.", "en": "The company apologises for any inconvenience.", "fusha": true}
+        ],
+        [
+          {"x": "يَعْني يوم الْجُمْعة الصُّبْح ما في تَلَفون؟", "tr": "yaʕni yōm il-jumʕa iṣ-ṣubḥ mā fī talafōn?", "en": "So on Friday morning there's no phone?", "s": "Emma"},
+          {"x": "آه، الْخَطّ بِنْقَطِع مِن سِتّة لَتِسْعة.", "tr": "ā, il-khaṭṭ binʔaṭiʕ min sitte la-tisʕa.", "en": "Yes, the line is off from six to nine.", "s": "Khālid"},
+          {"x": "وِالشِّرْكة نَفْسْها ما بِتِفْتَح يوم الْجُمْعة.", "tr": "w-ish-shirke nafsha mā bitiftaḥ yōm il-jumʕa.", "en": "And the company itself doesn't open on Fridays.", "s": "Khālid"},
+          {"x": "وِالْأَجانِب بِجيبوا الْجَواز وْنُسْخة مِنُّه. وْإِنْتي مَعِك الْإِتْنين.", "tr": "w-il-ʔajānib bijību il-jawāz w-nuskha minno. w-ʔinti maʕik il-ʔitnēn.", "en": "And foreigners bring their passport and a copy of it. And you've got both.", "s": "Khālid"},
+          {"x": "وْبَعْدين؟", "tr": "w-baʕdēn?", "en": "And then?", "s": "Emma"},
+          {"x": "وْبَعْدين الشِّرْكة بِتْقول آسْفين، بَسّ ما بِتْقول لَمين!", "tr": "w-baʕdēn ish-shirke bitʔūl āsfīn, bass mā bitʔūl la-mīn!", "en": "And then the company says sorry, but it doesn't say to whom!", "s": "Khālid"}
+        ]
+      ],
+      "gloss": [
+        {"x": "إِعْلان", "tr": "iʕlān", "en": "a notice, an advert"},
+        {"x": "الْفُصْحى", "tr": "il-fuṣḥa", "en": "Standard Arabic"},
+        {"x": "عُمَلائِنا الْكِرامِ", "tr": "ʕumalāʔinā l-kirām", "en": "our valued customers (Standard; in Amman zabāyin)"},
+        {"x": "تَنْقَطِعُ", "tr": "tanqaṭiʕu", "en": "is cut off, goes off (Standard; in Amman binʔaṭiʕ)"},
+        {"x": "خِدْمَةُ الْهاتِفِ", "tr": "khidmatu l-hātif", "en": "phone service (Standard; hātif: telephone)"},
+        {"x": "الْإِنْتَرْنِت", "tr": "al-internet", "en": "the internet"},
+        {"x": "الْقادِمِ", "tr": "al-qādim", "en": "next, coming (Standard; in Amman il-jāy)"},
+        {"x": "صَباحًا، مَساءً", "tr": "ṣabāḥan, masāʔan", "en": "a.m., p.m. (Standard)"},
+        {"x": "بِسَبَبِ أَعْمالِ صِيانَةٍ", "tr": "bi-sababi aʕmāli ṣiyāna", "en": "because of maintenance work"},
+        {"x": "الرّاغِبينَ في", "tr": "ar-rāghibīna fī", "en": "who would like (Standard)"},
+        {"x": "إِحْضارُ", "tr": "iḥḍāru", "en": "bringing, to bring (Standard)"},
+        {"x": "جَوازِ السَّفَرِ", "tr": "jawāzi s-safar", "en": "passport, in full"},
+        {"x": "لِغَيْرِ الْأُرْدُنِيّينَ", "tr": "li-ghayri l-ʔurduniyyīn", "en": "for non-Jordanians"},
+        {"x": "يُرْجى الْحُضورُ", "tr": "yurjā l-ḥuḍūr", "en": "please come (Standard)"},
+        {"x": "ساعاتُ الْعَمَلِ", "tr": "sāʕātu l-ʕamal", "en": "opening hours, working hours"},
+        {"x": "إِزْعاجٍ", "tr": "izʕāj", "en": "trouble, inconvenience"},
+        {"x": "الْأَجانِب", "tr": "il-ʔajānib", "en": "foreigners (ajnabi)"},
+        {"x": "الْإِتْنين", "tr": "il-ʔitnēn", "en": "both, the two"},
+        {"x": "لَمين", "tr": "la-mīn", "en": "to whom"}
+      ],
+      "questions": [
+        {"q": "When will the phone service be cut off?", "options": ["next Friday, from six to nine in the morning", "next Thursday, all day", "every evening after eight"], "answer": 0},
+        {"q": "Why will it be cut off?", "options": ["The company is closing.", "There is maintenance work.", "The power will be off."], "answer": 1},
+        {"q": "What does a Jordanian bring for a new SIM card?", "options": ["a passport", "a bill", "an ID card and a copy of it"], "answer": 2},
+        {"q": "What does a foreigner bring?", "options": ["a passport and a copy of it", "an ID card", "a letter from work"], "answer": 0},
+        {"q": "By what time should customers come?", "options": ["before nine in the morning", "before eight in the evening", "before six in the evening"], "answer": 1},
+        {"q": "On which day is the company closed?", "options": ["Saturday", "Thursday", "Friday"], "answer": 2},
+        {"q": "What is Khālid's joke?", "options": ["The company says sorry, but doesn't say to whom.", "The notice is too long to read.", "The clerk wrote the notice himself."], "answer": 0}
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-09-h1",
+      "title": "At the counter",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Emma and Khālid at the phone company on Sunday evening, with the clerk, Ḥamza",
+      "paras": [
+        [
+          {"x": "طَيِّب، خَلَّصْنا الشّْريحة. وْهَسّا الْجَوّال الْجْديد. شوفي وِاخْتاري.", "tr": "ṭayyib, khallaṣna ish-shrīḥa. w-hassa il-jawwāl il-jdīd. shūfi w-ikhtāri.", "en": "Right, we've done the SIM card. And now the new phone. Have a look and choose.", "s": "Ḥamza"},
+          {"x": "هادا الْأَزْرَق، اللّي جَنْب الشُّبّاك.", "tr": "hāda il-ʔazraʔ, illi janb ish-shubbāk.", "en": "This blue one, by the window.", "s": "Emma"},
+          {"x": "اخْتَرْتي حِلو! بَسّ لِلْأَسَف، الْأَزْرَق ما في مِنُّه الْيوم.", "tr": "ikhtarti ḥilu! bass lil-ʔasaf, il-ʔazraʔ mā fī minno il-yōm.", "en": "Good choice! But unfortunately, we haven't got the blue one today.", "s": "Ḥamza"}
+        ],
+        [
+          {"x": "يَعْني لازِم تِسْتَنّى؟ لَإيمْتى؟", "tr": "yaʕni lāzim tistanna? la-ʔēmta?", "en": "So she has to wait? Until when?", "s": "Khālid"},
+          {"x": "لَحْظة، بَحْكي مَع الْفَرْع التّاني.", "tr": "laḥẓa, baḥki maʕ il-farʕ it-tāni.", "en": "One moment, I'll speak to the other branch.", "s": "Ḥamza"},
+          {"x": "طَيِّب: في واحَد أَزْرَق بِصْويلِح، وْبيجي لَهون يوم الْخَميس.", "tr": "ṭayyib: fī wāḥad azraʔ bi-Ṣwēliḥ, w-bīji la-hōn yōm il-khamīs.", "en": "Right: there's a blue one in Ṣweileh, and it'll come here on Thursday.", "s": "Ḥamza"}
+        ],
+        [
+          {"x": "يوم الْخَميس؟ وْلَيوم الْخَميس، شو بَسْتَعْمِل؟", "tr": "yōm il-khamīs? w-la-yōm il-khamīs, shū bastaʕmil?", "en": "Thursday? And until Thursday, what do I use?", "s": "Emma"},
+          {"x": "اسْتَعْمِلي جَوّالي الْقَديم! بِالْبيت، بِالْخَزانة.", "tr": "istaʕmili jawwāli il-ʔadīm! bil-bēt, bil-khazāne.", "en": "Use my old phone! It's at home, in the cupboard.", "s": "Khālid"},
+          {"x": "فِكْرة حِلْوة. حُطّي الشّْريحة فيه، وْخَلَص.", "tr": "fikra ḥilwe. ḥuṭṭi ish-shrīḥa fī, w-khalaṣ.", "en": "Good idea. Put the SIM card in it, and that's it.", "s": "Ḥamza"}
+        ],
+        [
+          {"x": "وِالصُّوَر؟ كُلّ الصُّوَر عَالْجَوّال اللّي انْكَسَر.", "tr": "w-iṣ-ṣuwar? kull iṣ-ṣuwar ʕal-jawwāl illi inkasar.", "en": "And the photos? All the photos are on the phone that broke.", "s": "Emma"},
+          {"x": "زَميلي بِعْرِف يْصَلِّح هيك إِشي. يوم الْخَميس، جيبيه مَعِك، وْبِحاوِل يِنْقُلْهُم.", "tr": "zamīli biʕrif yṣalliḥ hēk ishi. yōm il-khamīs, jībīh maʕik, w-biḥāwil yinʔulhum.", "en": "My colleague knows how to fix that kind of thing. On Thursday, bring it with you, and he'll try to move them.", "s": "Ḥamza"},
+          {"x": "أَكيد! يِسْلَموا إيديك.", "tr": "akīd! yislamu īdēk.", "en": "Of course! Thank you so much.", "s": "Emma"}
+        ],
+        [
+          {"x": "شُفْتي يا إيمّا؟ ابْتَسَم! أَوَّل مَرّة الْيوم.", "tr": "shufti yā Ēmma? ibtasam! awwal marra il-yōm.", "en": "See, Emma? He smiled! The first time today.", "s": "Khālid"},
+          {"x": "سْمِعْتَك يا أُسْتاذ!", "tr": "smiʕtak yā ustāz!", "en": "I heard you, sir!", "s": "Ḥamza"}
+        ]
+      ],
+      "gloss": [
+        {"x": "خَلَّصْنا", "tr": "khallaṣna", "en": "we've finished, we've done"},
+        {"x": "ما في مِنُّه", "tr": "mā fī minno", "en": "there aren't any of it"},
+        {"x": "لَإيمْتى", "tr": "la-ʔēmta", "en": "until when"},
+        {"x": "الْفَرْع", "tr": "il-farʕ", "en": "the branch (of a company)"},
+        {"x": "بيجي", "tr": "bīji", "en": "it comes, it'll come (ija)"},
+        {"x": "زَميلي", "tr": "zamīli", "en": "my colleague"},
+        {"x": "هيك إِشي", "tr": "hēk ishi", "en": "that kind of thing"},
+        {"x": "جيبيه", "tr": "jībīh", "en": "bring it (to a woman)"},
+        {"x": "يِنْقُلْهُم", "tr": "yinʔulhum", "en": "move them, copy them (naʔal, binʔul)"},
+        {"x": "يا أُسْتاذ", "tr": "yā ustāz", "en": "sir (to a man you don't know)"}
+      ],
+      "questions": [
+        {"q": "What have they already done when the conversation starts?", "options": ["the new phone", "the SIM card", "the photos"], "answer": 1},
+        {"q": "Which phone does Emma choose?", "options": ["the blue one by the window", "a black one", "Khālid's old one"], "answer": 0},
+        {"q": "Why can't she take it today?", "options": ["She has no passport with her.", "The shop is closing.", "They haven't got the blue one today."], "answer": 2},
+        {"q": "When will the new phone come?", "options": ["in an hour", "on Thursday", "next week"], "answer": 1},
+        {"q": "What will Emma use until then?", "options": ["Khālid's old phone", "Līna's phone", "no phone at all"], "answer": 0},
+        {"q": "What should Emma bring on Thursday?", "options": ["her passport", "Khālid", "her broken phone"], "answer": 2},
+        {"q": "Why does Khālid say: awwal marra il-yōm?", "options": ["It's Emma's first new phone.", "The clerk hasn't smiled all day.", "It's his first time at the company."], "answer": 1}
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-09-d",
+      "title": "Things go wrong",
+      "lines": [
+        {"x": "انْقَطَعَت الْكَهْرَبا لَمّا كُنّا نِتْعَشّى.", "tr": "inʔaṭaʕat il-kahraba lamma kunna nitʕashsha.", "en": "The power went off when we were having dinner."},
+        {"x": "وِقِع الْجَوّال، وِانْكَسَرَت الشّاشة.", "tr": "wiʔiʕ il-jawwāl, w-inkasarat ish-shāshe.", "en": "The phone fell, and the screen broke."},
+        {"x": "انْبَسَطْنا كْتير بِالْعُرْس يوم الْخَميس.", "tr": "inbasaṭna ktīr bil-ʕurs yōm il-khamīs.", "en": "We had a great time at the wedding on Thursday."},
+        {"x": "اخْتَرْت جَوّال جْديد، بَسّ لِسّا ما إِجا.", "tr": "ikhtart jawwāl jdīd, bass lissa mā ija.", "en": "I chose a new phone, but it hasn't come yet."},
+        {"x": "بَحْتاج نُسْخة مِن الْهَوِيّة، لَو سَمَحْت.", "tr": "baḥtāj nuskha min il-hawiyye, law samaḥt.", "en": "I need a copy of the ID card, please."},
+        {"x": "لِلْأَسَف، الْخَطّ انْقَطَع مَرّة تانْية.", "tr": "lil-ʔasaf, il-khaṭṭ inʔaṭaʕ marra tānye.", "en": "Unfortunately, the line went off again."},
+        {"x": "بَسْتَعْمِل جَوّال خالِد لَيوم الْخَميس.", "tr": "bastaʕmil jawwāl Khālid la-yōm il-khamīs.", "en": "I'm using Khālid's phone until Thursday."},
+        {"x": "لا تِسْتَعْجِلي يا إيمّا، في وَقْت.", "tr": "la tistaʕjili yā Ēmma, fī waʔt.", "en": "Don't rush, Emma, there's time."},
+        {"x": "الْمُوَظَّف اعْتَذَر مِنّا، وِابْتَسَم.", "tr": "il-muwaẓẓaf iʕtazar minna, w-ibtasam.", "en": "The clerk apologised to us, and smiled."},
+        {"x": "اتَّصَلْت فيها، بَسّ ما رَدَّت.", "tr": "ittaṣalt fīha, bass mā raddat.", "en": "I phoned her, but she didn't answer."}
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-09-tr",
+      "title": "A day at the phone company",
+      "intro": "A message to a friend about your phone.",
+      "lines": [
+        {"en": "Yesterday the power went off, and my phone fell and stopped working.", "x": "مْبارِح انْقَطَعَت الْكَهْرَبا، وْوِقِع جَوّالي وْصار عاطِل.", "tr": "mbāriḥ inʔaṭaʕat il-kahraba, w-wiʔiʕ jawwāli w-ṣār ʕāṭil.", "alts": ["مْبارِح انْقَطَعَت الْكَهْرَبا، وِالْجَوّال تَبَعي وِقِع وْصار عاطِل.", "انْقَطَعَت الْكَهْرَبا مْبارِح، وْوِقِع جَوّالي وْصار عاطِل.", "مْبارِح انْقَطَعَت الْكَهْرَبا، وْجَوّالي وِقِع وْصار عاطِل.", "مْبارِح انْقَطَعَت الْكَهْرَبا، وْوِقِع الْموبايْل تَبَعي وْصار عاطِل."], "altsTr": ["mbāriḥ inʔaṭaʕat il-kahraba, w-il-jawwāl tabaʕi wiʔiʕ w-ṣār ʕāṭil.", "inʔaṭaʕat il-kahraba mbāriḥ, w-wiʔiʕ jawwāli w-ṣār ʕāṭil.", "mbāriḥ inʔaṭaʕat il-kahraba, w-jawwāli wiʔiʕ w-ṣār ʕāṭil.", "mbāriḥ inʔaṭaʕat il-kahraba, w-wiʔiʕ il-mōbāyl tabaʕi w-ṣār ʕāṭil."]},
+        {"en": "Today I went to the company.", "x": "الْيوم رُحْت عَالشِّرْكة.", "tr": "il-yōm ruḥt ʕash-shirke.", "alts": ["رُحْت عَالشِّرْكة الْيوم.", "الْيوم رُحْت عَلى الشِّرْكة."], "altsTr": ["ruḥt ʕash-shirke il-yōm.", "il-yōm ruḥt ʕala ish-shirke."]},
+        {"en": "I needed my ID card and a copy of it.", "x": "احْتَجْت هَوِيّْتي وْنُسْخة مِنْها.", "tr": "iḥtajt hawiyyti w-nuskha minha.", "alts": ["احْتَجْت الْهَوِيّة وْنُسْخة مِنْها.", "احْتَجْت الْهَوِيّة تَبَعْتي وْنُسْخة مِنْها."], "altsTr": ["iḥtajt il-hawiyye w-nuskha minha.", "iḥtajt il-hawiyye tabaʕti w-nuskha minha."]},
+        {"en": "The clerk was nice.", "x": "الْمُوَظَّف كان لَطيف.", "tr": "il-muwaẓẓaf kān laṭīf.", "alts": ["كان الْمُوَظَّف لَطيف.", "الْمُوَظَّف كان مْنيح."], "altsTr": ["kān il-muwaẓẓaf laṭīf.", "il-muwaẓẓaf kān mnīḥ."]},
+        {"en": "He apologised, and told me I could use a new SIM card.", "x": "اعْتَذَر، وْقالّي إِنُّه بَقْدَر أَسْتَعْمِل شْريحة جْديدة.", "tr": "iʕtazar, w-ʔalli inno baʔdar astaʕmil shrīḥa jdīde.", "alts": ["اعْتَذَر وْقالّي إِنُّه بَقْدَر أَسْتَعْمِل شْريحة جْديدة.", "اعْتَذَر، وْقالّي إِنُّه مُمْكِن أَسْتَعْمِل شْريحة جْديدة.", "اعْتَذَر، وْقالّي بَقْدَر أَسْتَعْمِل شْريحة جْديدة."], "altsTr": ["iʕtazar w-ʔalli inno baʔdar astaʕmil shrīḥa jdīde.", "iʕtazar, w-ʔalli inno mumkin astaʕmil shrīḥa jdīde.", "iʕtazar, w-ʔalli baʔdar astaʕmil shrīḥa jdīde."]},
+        {"en": "I was surprised: it took ten minutes.", "x": "اسْتَغْرَبْت: أَخَد عَشْر دَقايِق.", "tr": "istaghrabt: akhad ʕashr daʔāyiʔ.", "alts": ["اسْتَغْرَبْت، أَخَد عَشْر دَقايِق.", "اسْتَغْرَبْت: كُلّ إِشي أَخَد عَشْر دَقايِق."], "altsTr": ["istaghrabt, akhad ʕashr daʔāyiʔ.", "istaghrabt: kull ishi akhad ʕashr daʔāyiʔ."]}
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-09-b",
+      "title": "The notice, in Ammani",
+      "sents": [
+        {"x": "يوم الْجُمْعة الصُّبْح، الْخَطّ رَح يِنْقَطِع.", "tr": "yōm il-jumʕa iṣ-ṣubḥ, il-khaṭṭ raḥ yinʔaṭiʕ.", "en": "On Friday morning, the line will be cut off."},
+        {"x": "مِن السّاعة سِتّة لَتِسْعة ما في تَلَفون.", "tr": "min is-sāʕa sitte la-tisʕa mā fī talafōn.", "en": "From six to nine there's no phone."},
+        {"x": "اللّي بِدُّه شْريحة جْديدة، لازِم يْجيب هَوِيّْتُه.", "tr": "illi biddo shrīḥa jdīde, lāzim yjīb hawiyyto.", "en": "Anyone who wants a new SIM card has to bring their ID card."},
+        {"x": "وِالْأَجانِب بِجيبوا الْجَواز.", "tr": "w-il-ʔajānib bijību il-jawāz.", "en": "And foreigners bring their passport."},
+        {"x": "وْلازِم نُسْخة مِن الْهَوِيّة أَوْ مِن الْجَواز.", "tr": "w-lāzim nuskha min il-hawiyye aw min il-jawāz.", "en": "And a copy of the ID card or the passport is needed."},
+        {"x": "اللّي عِنْدُه مُشْكِلة، لازِم ييجي قَبْل السّاعة تَمانْية بِاللّيل.", "tr": "illi ʕindo mushkile, lāzim yīji ʔabl is-sāʕa tamānye bil-lēl.", "en": "Anyone with a problem has to come before eight in the evening."},
+        {"x": "الشِّرْكة بِتِفْتَح مِن السَّبْت لَلْخَميس، مِن تِسْعة الصُّبْح لَتِسْعة بِاللّيل.", "tr": "ish-shirke bitiftaḥ min is-sabt lal-khamīs, min tisʕa iṣ-ṣubḥ la-tisʕa bil-lēl.", "en": "The company is open from Saturday to Thursday, from nine in the morning to nine at night."},
+        {"x": "وِالشِّرْكة بِتْقول: إِحْنا آسْفين!", "tr": "w-ish-shirke bitʔūl: iḥna āsfīn!", "en": "And the company says: we're sorry!"}
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-09-sc",
+      "title": "At the counter",
+      "speaker": "Ḥamza",
+      "brief": "You are Emma, at the phone company on Sunday evening. Your phone fell this morning, the screen broke and the SIM card has disappeared. Talk to the clerk, a young man.",
+      "turns": [
+        {
+          "npc": "مَسا الْخير! تْفَضَّلي، شو الْمُشْكِلة؟",
+          "npcEn": "Good evening! Go ahead, what's the problem?",
+          "tr": "masa il-khēr! tfaḍḍali, shū il-mushkile?",
+          "intent": "Say good evening, and say your phone fell and the screen broke.",
+          "accept": ["مَسا النّور. الْجَوّال تَبَعي وِقِع، وِالشّاشة انْكَسَرَت.", "مَسا الْخير. وِقِع جَوّالي، وِالشّاشة انْكَسَرَت.", "مَسا النّور! عِنْدي مُشْكِلة: الْجَوّال وِقِع وِانْكَسَرَت الشّاشة."],
+          "acceptTr": ["masa in-nūr. il-jawwāl tabaʕi wiʔiʕ, w-ish-shāshe inkasarat.", "masa il-khēr. wiʔiʕ jawwāli, w-ish-shāshe inkasarat.", "masa in-nūr! ʕindi mushkile: il-jawwāl wiʔiʕ w-inkasarat ish-shāshe."],
+          "require": [
+            {"label": "the phone: jawwāl", "type": "contains", "any": ["الْجَوّال", "جَوّالي", "جَوّال", "الْموبايْل", "موبايْلي", "التَّلَفون", "تَلَفوني"]},
+            {"label": "it fell or broke: wiʔiʕ, inkasar", "type": "contains", "any": ["وِقِع", "انْكَسَر", "انْكَسَرَت", "وِانْكَسَرَت", "وِانْكَسَر"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "يا حَرام! إيمْتى صار هيك؟",
+          "npcEn": "Oh dear! When did that happen?",
+          "tr": "yā ḥarām! ēmta ṣār hēk?",
+          "intent": "Say it was this morning at the clinic, and the SIM card disappeared too.",
+          "accept": ["الْيوم الصُّبْح بِالْعِيادة. الشّْريحة كَمان اخْتَفَت.", "الصُّبْح، بِالْعِيادة. وِالشّْريحة اخْتَفَت كَمان.", "الْيوم الصُّبْح. وْكَمان الشّْريحة اخْتَفَت."],
+          "acceptTr": ["il-yōm iṣ-ṣubḥ bil-ʕiyāde. ish-shrīḥa kamān ikhtafat.", "iṣ-ṣubḥ, bil-ʕiyāde. w-ish-shrīḥa ikhtafat kamān.", "il-yōm iṣ-ṣubḥ. w-kamān ish-shrīḥa ikhtafat."],
+          "require": [
+            {"label": "when: iṣ-ṣubḥ", "type": "contains", "any": ["الصُّبْح", "الْيوم"]},
+            {"label": "it disappeared: ikhtafat", "type": "contains", "any": ["اخْتَفَت"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "مَعِك هَوِيّة؟",
+          "npcEn": "Have you got an ID card?",
+          "tr": "maʕik hawiyye?",
+          "intent": "Say you're a foreigner, but you have your passport.",
+          "accept": ["أَنا أَجْنَبِيّة، بَسّ مَعي جَوازي.", "لا، أَنا أَجْنَبِيّة. هادا جَوازي.", "ما عِنْدي هَوِيّة، أَنا أَجْنَبِيّة. بَسّ مَعي الْجَواز."],
+          "acceptTr": ["ana ajnabiyye, bass maʕi jawāzi.", "la, ana ajnabiyye. hāda jawāzi.", "mā ʕindi hawiyye, ana ajnabiyye. bass maʕi il-jawāz."],
+          "require": [
+            {"label": "a foreigner, a woman speaking: ajnabiyye", "type": "contains", "any": ["أَجْنَبِيّة"]},
+            {"label": "passport: jawāz", "type": "contains", "any": ["جَوازي", "الْجَواز", "جَواز"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "النُّمْرة بِاسْمِك؟",
+          "npcEn": "Is the number in your name?",
+          "tr": "in-numra b-ismik?",
+          "intent": "Say yes, the number is in your name.",
+          "accept": ["آه، النُّمْرة بِاسْمي.", "آه، بِاسْمي.", "أَكيد، النُّمْرة بِاسْمي."],
+          "acceptTr": ["ā, in-numra b-ismi.", "ā, b-ismi.", "akīd, in-numra b-ismi."],
+          "require": [
+            {"label": "in my name: b-ismi", "type": "contains", "any": ["بِاسْمي"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "تَمام. بِدْنا نُسْخة مِن الْجَواز.",
+          "npcEn": "Fine. We need a copy of the passport.",
+          "tr": "tamām. bidna nuskha min il-jawāz.",
+          "intent": "Say you've got a copy, and give it to him.",
+          "accept": ["مَعي نُسْخة. تْفَضَّل.", "تْفَضَّل، هاي النُّسْخة.", "آه، مَعي نُسْخة مِن الْجَواز. تْفَضَّل."],
+          "acceptTr": ["maʕi nuskha. tfaḍḍal.", "tfaḍḍal, hāy in-nuskha.", "ā, maʕi nuskha min il-jawāz. tfaḍḍal."],
+          "require": [
+            {"label": "a copy: nuskha", "type": "contains", "any": ["نُسْخة", "النُّسْخة"]},
+            {"label": "here you are, to a man: tfaḍḍal", "type": "contains", "any": ["تْفَضَّل"]},
+            {"label": "to a man: tfaḍḍal, not tfaḍḍali", "type": "none", "any": ["تْفَضَّلي"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "هاي الشّْريحة الْجْديدة. بَعْد ساعة بِتِمْشي.",
+          "npcEn": "Here's the new SIM card. In an hour it'll work.",
+          "tr": "hāy ish-shrīḥa il-jdīde. baʕd sāʕa bitimshi.",
+          "intent": "Thank him, and ask if you can use it in your friend's old phone (use tabaʕ).",
+          "accept": ["يِسْلَموا! مُمْكِن أَسْتَعْمِلْها بِالْجَوّال الْقَديم تَبَع صاحْبي؟", "شُكْرا! بَقْدَر أَسْتَعْمِلْها بِالْجَوّال تَبَع صاحْبي؟", "شُكْرا كْتير. مُمْكِن أَسْتَعْمِل الشّْريحة بِجَوّال قَديم تَبَع صاحْبي؟"],
+          "acceptTr": ["yislamu! mumkin astaʕmilha bil-jawwāl il-ʔadīm tabaʕ ṣāḥbi?", "shukran! baʔdar astaʕmilha bil-jawwāl tabaʕ ṣāḥbi?", "shukran ktīr. mumkin astaʕmil ish-shrīḥa bi-jawwāl ʔadīm tabaʕ ṣāḥbi?"],
+          "require": [
+            {"label": "thanks", "type": "contains", "any": ["يِسْلَموا", "شُكْرا"]},
+            {"label": "use: astaʕmil", "type": "contains", "any": ["أَسْتَعْمِلْها", "أَسْتَعْمِل", "بَسْتَعْمِلْها", "بَسْتَعْمِل"]},
+            {"label": "whose: tabaʕ", "type": "contains", "any": ["تَبَع"]},
+            {"label": "a question", "type": "question"}
+          ],
+          "free": true
+        },
+        {
+          "npc": "أَكيد. في حاجة تانْية؟",
+          "npcEn": "Of course. Anything else?",
+          "tr": "akīd. fī ḥāja tānye?",
+          "intent": "Say no, that's all; thank him and say goodbye as you leave.",
+          "accept": ["لا، بَسّ هيك. شُكْرا! بِالْإِذْن.", "لا، شُكْرا. يَعْطيك الْعافْية! بِالْإِذْن.", "لا، يِسْلَموا. مَع السَّلامة."],
+          "acceptTr": ["la, bass hēk. shukran! bil-ʔizn.", "la, shukran. yaʕṭīk il-ʕāfye! bil-ʔizn.", "la, yislamu. maʕ is-salāme."],
+          "require": [
+            {"label": "thanks", "type": "contains", "any": ["شُكْرا", "يِسْلَموا", "يَعْطيك"]},
+            {"label": "goodbye: bil-ʔizn, maʕ is-salāme", "type": "contains", "any": ["بِالْإِذْن", "السَّلامة", "باي"]}
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-09-k",
+      "title": "Problems and fixing them",
+      "brief": "Answer Khālid, Līna, Umm Ṭāriq, Mona and Jūd about things that break, papers and waiting, then sort out a problem with Ḥamza, the clerk at the phone company. Use Form VII, VIII and X verbs. Two or three sentences each.",
+      "prompts": [
+        {
+          "x": "إيمْتى آخِر مَرّة انْكَسَر إِشي تَبَعِك؟ شو عْمِلْتي؟",
+          "tr": "ēmta ākhir marra inkasar ishi tabaʕik? shū ʕmilti?",
+          "en": "When did something of yours last break? What did you do? (to a woman)",
+          "s": "Khālid",
+          "hints": ["الْأُسْبوع الْماضي انْكَسَر ...", "وَقَّعْت ...", "رُحْت ..."],
+          "hintsTr": ["il-ʔusbūʕ il-māḍi inkasar ...", "waʔʔaʕt ...", "ruḥt ..."],
+          "model": [{"x": "الْأُسْبوع الْماضي وَقَّعْت الشّاحِن بِالْمَيّ، وْصار عاطِل. رُحْت عَالسّوق وِاشْتَريت واحَد جْديد.", "tr": "il-ʔusbūʕ il-māḍi waʔʔaʕt ish-shāḥin bil-mayy, w-ṣār ʕāṭil. ruḥt ʕas-sūʔ w-ishtarēt wāḥad jdīd.", "en": "Last week I dropped the charger in water, and it stopped working. I went to the market and bought a new one."}],
+          "model2": [{"x": "مْبارِح انْكَسَر الشُّبّاك تَبَع الْمَطْبَخ. اتَّصَلْت في أَخوي، وْإِجا وْصَلَّحُه.", "tr": "mbāriḥ inkasar ish-shubbāk tabaʕ il-maṭbakh. ittaṣalt fī akhūy, w-ʔija w-ṣallaḥo.", "en": "Yesterday the kitchen window broke. I phoned my brother, and he came and fixed it."}]
+        },
+        {
+          "x": "لَشو بِتِسْتَعْمِلي الْجَوّال؟ لَلْمَسِجات؟ وِالصُّوَر؟",
+          "tr": "la-shū bitistaʕmili il-jawwāl? lal-masejāt? w-iṣ-ṣuwar?",
+          "en": "What do you use your phone for? Messages? Photos? (to a woman)",
+          "s": "Līna",
+          "hints": ["بَسْتَعْمِلُه لَ...", "ما بَسْتَعْمِلُه لَ..."],
+          "hintsTr": ["bastaʕmilo la-...", "mā bastaʕmilo la-..."],
+          "model": [{"x": "بَسْتَعْمِلُه لَلْمَسِجات وِالصُّوَر. وْبِالشُّغْل بَسْتَعْمِلُه لَلْمَواعيد.", "tr": "bastaʕmilo lal-masejāt w-iṣ-ṣuwar. w-bish-shughl bastaʕmilo lal-mawāʕīd.", "en": "I use it for messages and photos. And at work I use it for appointments."}],
+          "model2": [{"x": "بَسْتَعْمِلُه بَسّ لَلْحَكي مَع أَهْلي بِبْريطانْيا، كُلّ يوم بِاللّيل.", "tr": "bastaʕmilo bass lal-ḥaki maʕ ahli bi-Brīṭānya, kull yōm bil-lēl.", "en": "I only use it for talking to my family in Britain, every day at night."}]
+        },
+        {
+          "x": "شو الْأَوْراق اللّي دايْما بِتِحْتاجيها، وْما بِتْلاقيها؟",
+          "tr": "shū il-ʔawrāʔ illi dāyman bitiḥtājīha, w-mā bitlāʔīha?",
+          "en": "Which papers do you always need and never find? (to a woman)",
+          "s": "Umm Ṭāriq",
+          "hints": ["دايْما بَحْتاج ...", "وْما بَلاقي ..."],
+          "hintsTr": ["dāyman baḥtāj ...", "w-mā balāʔi ..."],
+          "model": [{"x": "دايْما بَحْتاج نُسْخة مِن الْجَواز، وْما بَلاقيها! مَرّة اسْتَنّيت ساعة بِالشِّرْكة عَشانْها.", "tr": "dāyman baḥtāj nuskha min il-jawāz, w-mā balāʔīha! marra istannēt sāʕa bish-shirke ʕashānha.", "en": "I always need a copy of my passport, and I can never find it! Once I waited an hour at the company because of it."}],
+          "model2": [{"x": "فاتورِة الْكَهْرَبا! بَحْتاجْها كُلّ شَهْر، وْما بَعْرِف وين بَحُطّْها.", "tr": "fātūrit il-kahraba! baḥtājha kull shahr, w-mā baʕrif wēn baḥuṭṭha.", "en": "The electricity bill! I need it every month, and I don't know where I put it."}]
+        },
+        {
+          "x": "إيمْتى اسْتَنّيتي إِشي مُدّة طَويلة؟ احْكيلي.",
+          "tr": "ēmta istannēti ishi mudde ṭawīle? iḥkīli.",
+          "en": "When did you wait a long time for something? Tell me. (to a woman)",
+          "s": "Mona",
+          "hints": ["مَرّة اسْتَنّيت ...", "بِالْآخِر ..."],
+          "hintsTr": ["marra istannēt ...", "bil-ʔākhir ..."],
+          "model": [{"x": "مَرّة اسْتَنّيت الْباص ساعة بِالْبَرْد. بِالْآخِر أَخَدْت تَكْسي، وِالْباص إِجا وَرايّ!", "tr": "marra istannēt il-bāṣ sāʕa bil-bard. bil-ʔākhir akhadt taksi, w-il-bāṣ ija warāyy!", "en": "Once I waited an hour for the bus in the cold. In the end I took a taxi, and the bus came right behind me!"}],
+          "model2": [{"x": "اسْتَنّيت الْجَواز الْجْديد شَهْر. انْشَغَلْت كْتير، وْبِالْآخِر إِجا.", "tr": "istannēt il-jawāz il-jdīd shahr. inshaghalt ktīr, w-bil-ʔākhir ija.", "en": "I waited a month for my new passport. I got very busy, and in the end it came."}]
+        },
+        {
+          "x": "إِنْتي بِتِسْتَعْجِلي، وِلّا بِتاخْدي وَقْتِك؟",
+          "tr": "inti bitistaʕjili, willa bitākhdi waʔtik?",
+          "en": "Do you rush, or do you take your time? (to a woman)",
+          "s": "Jūd",
+          "hints": ["أَنا دايْما بَسْتَعْجِل ...", "أَنا باخُد وَقْتي ..."],
+          "hintsTr": ["ana dāyman bastaʕjil ...", "ana bākhud waʔti ..."],
+          "model": [{"x": "أَنا دايْما بَسْتَعْجِل، وْبَنْسى أَشْيا. مْبارِح نْسيت الشّاحِن بِالْبيت!", "tr": "ana dāyman bastaʕjil, w-bansa ashya. mbāriḥ nsīt ish-shāḥin bil-bēt!", "en": "I always rush, and I forget things. Yesterday I forgot the charger at home!"}],
+          "model2": [{"x": "باخُد وَقْتي. ما بَحِبّ أَسْتَعْجِل، بِالشُّغْل وَلا بِالْبيت.", "tr": "bākhud waʔti. mā baḥibb astaʕjil, bish-shughl wala bil-bēt.", "en": "I take my time. I don't like to rush, at work or at home."}]
+        },
+        {
+          "x": "أَهْلين، تْفَضَّلي. شو الْمُشْكِلة؟",
+          "tr": "ahlēn, tfaḍḍali. shū il-mushkile?",
+          "en": "Role play: your SIM card stopped working. Explain to the clerk (a man), and insist politely that you need it today.",
+          "s": "Ḥamza",
+          "hints": ["الشّْريحة ما بِتِمْشي ...", "بَحْتاجْها الْيوم ...", "لَو سَمَحْت، حاوِل ..."],
+          "hintsTr": ["ish-shrīḥa mā bitimshi ...", "baḥtājha il-yōm ...", "law samaḥt, ḥāwil ..."],
+          "model": [{"x": "مَرْحَبا. شَحَنْت الْجَوّال، بَسّ الشّْريحة ما بِتِمْشي. بِدّي شْريحة جْديدة الْيوم، لَو سَمَحْت. بَحْتاج الْجَوّال بِالشُّغْل بُكْرة الصُّبْح.", "tr": "marḥaba. shaḥant il-jawwāl, bass ish-shrīḥa mā bitimshi. biddi shrīḥa jdīde il-yōm, law samaḥt. baḥtāj il-jawwāl bish-shughl bukra iṣ-ṣubḥ.", "en": "Hello. I charged the phone, but the SIM card doesn't work. I want a new SIM card today, please. I need the phone at work tomorrow morning."}],
+          "model2": [{"x": "بَعْرِف إِنُّه في دور، بَسّ لَو سَمَحْت، حاوِل! مَعي الْجَواز وْنُسْخة مِنُّه.", "tr": "baʕrif inno fī dōr, bass law samaḥt, ḥāwil! maʕi il-jawāz w-nuskha minno.", "en": "I know there's a queue, but please, try! I've got my passport and a copy of it."}]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-09-w1",
+      "title": "Reply to Khālid",
+      "prompt": "In the chat, Khālid asks if your family in Britain knows your phone broke, and what you have to take with you on Thursday. Reply as Emma: say you'll tell your family today and how they can reach you this week, say what you have to take on Thursday, and thank him for the phone.",
+      "minWords": 50,
+      "maxWords": 80,
+      "plan": ["Say hello to Khālid", "Your family: lissa mā khabbarthum ...", "How to reach you: in-numra nafs in-numra ...", "Thursday: lāzim ajīb ...", "Thank him: yislamu ʕal-jawwāl", "Say goodbye"],
+      "checks": [
+        {"label": "your family: ahli", "type": "contains", "any": ["أَهْلي"]},
+        {"label": "the phone: jawwāl", "type": "contains", "any": ["جَوّالَك", "الْجَوّال", "جَوّال", "جَوّالي"]},
+        {"label": "Thursday: il-khamīs", "type": "contains", "any": ["الْخَميس"]},
+        {"label": "thanks: yislamu, shukran", "type": "contains", "any": ["يِسْلَموا", "شُكْرا"]}
+      ],
+      "model": "أَهْلين خالِد! لِسّا ما خَبَّرْت أَهْلي، بَسّ الْيوم بِاللّيل بَحْكي مَعْهُم. النُّمْرة نَفْس النُّمْرة، فَبِقْدَروا يْرِنّوا عَلَيّ عَلى جَوّالَك الْقَديم. يوم الْخَميس لازِم أَجيب الْجَواز، وِالْوَرَقة تَبَع الْجَوّال الْجْديد، وِالْجَوّال الْقَديم عَشان الصُّوَر. بَسْتَعْمِل جَوّالَك كُلّ يوم، وْهُوِّ شَغّال مْنيح! بَسّ بَشْتاق لَصُوَر الشَّرايِط كْتير، وْزَميل حَمْزة رَح يْحاوِل يِنْقُلْهُم. مُمْكِن تْوَصِّلْني يوم الْخَميس كَمان؟ يِسْلَموا كْتير. وْقول لَمُنى: قَلْبَك كْبير!",
+      "modelTr": "ahlēn Khālid! lissa mā khabbart ahli, bass il-yōm bil-lēl baḥki maʕhum. in-numra nafs in-numra, fa-biʔdaru yrinnu ʕalayy ʕala jawwālak il-ʔadīm. yōm il-khamīs lāzim ajīb il-jawāz, w-il-waraʔa tabaʕ il-jawwāl il-jdīd, w-il-jawwāl il-ʔadīm ʕashān iṣ-ṣuwar. bastaʕmil jawwālak kull yōm, w-huwwe shaghghāl mnīḥ! bass bashtāʔ la-ṣuwar ish-sharāyiṭ ktīr, w-zamīl Ḥamza raḥ yḥāwil yinʔulhum. mumkin twaṣṣilni yōm il-khamīs kamān? yislamu ktīr. w-ʔūl la-Mona: ʔalbak kbīr!"
+    },
+    {
+      "id": "a2-09-w2",
+      "title": "A day when everything went wrong",
+      "prompt": "Write about a day when everything went wrong: what broke or went off, what you did, who helped you, and how the day ended.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["Which day: yōm ... il-māḍi", "What went off or broke: inʔaṭaʕat, inkasar, waʔʔaʕt ...", "How you felt: inṣadamt", "What you did: ittaṣalt, istaʕmalt, iḥtajt ...", "Who helped you", "How it ended: bil-ʔākhir ..."],
+      "checks": [
+        {"label": "something went wrong: Form VII", "type": "contains", "any": ["انْقَطَعَت", "انْقَطَع", "انْكَسَر", "انْكَسَرَت", "وِانْكَسَرَت", "وِانْكَسَر", "انْصَدَمْت", "انْشَغَلْت"]},
+        {"label": "a Form VIII or X verb", "type": "contains", "any": ["اتَّصَلْت", "اسْتَعْمَلْت", "وِاسْتَعْمَلْت", "احْتَجْت", "اخْتَرْت", "اسْتَنّيت", "اسْتَغْرَبْت", "ارْتَحْت", "انْبَسَطْنا", "وِانْبَسَطْنا"]},
+        {"label": "in the end: bil-ʔākhir", "type": "contains", "any": ["بِالْآخِر"]},
+        {"label": "at least six sentences", "type": "minSentences", "n": 6}
+      ],
+      "model": "يوم الْأَرْبِعا الْماضي كان يوم صَعْب كْتير. الصُّبْح انْقَطَعَت الْكَهْرَبا، وْما شْرِبْت قَهْوة. بَعْدين وَقَّعْت الْجَوّال عَالدَّرَج، وِانْكَسَرَت الشّاشة. انْصَدَمْت! بَعْدين بِالْباص خَبَطْت رِجْلي بِالْباب، وْوْصِلْت عَالشُّغْل السّاعة عَشَرة. الْمُدير اسْتَغْرَب، بَسّ ما قال إِشي. بَعْد الشُّغْل كان لازِم أَتِّصِل في إِمّي، بَسّ الْجَوّال كان عاطِل. رُحْت عَلى جارْتي، وِاسْتَعْمَلْت تَلَفونْها. وْبِالْمَسا الْغَسّالة كَمان صارَت عاطْلة، وْصار في مَيّ عَالْأَرْض. اتَّصَلْت في أَخوي، وْإِجا وْصَلَّحْها. بِالْآخِر تْعَشّينا مَع بَعْض، وْأَخوي حَكى قُصَص عَن الْغَسّالة، وِانْبَسَطْنا كْتير. كان يوم صَعْب، بَسّ آخْرُه كان حِلو كْتير!",
+      "modelTr": "yōm il-ʔarbiʕa il-māḍi kān yōm ṣaʕb ktīr. iṣ-ṣubḥ inʔaṭaʕat il-kahraba, w-mā shribt ʔahwe. baʕdēn waʔʔaʕt il-jawwāl ʕad-daraj, w-inkasarat ish-shāshe. inṣadamt! baʕdēn bil-bāṣ khabaṭt rijli bil-bāb, w-wṣilt ʕash-shughl is-sāʕa ʕashara. il-mudīr istaghrab, bass mā ʔāl ishi. baʕd ish-shughl kān lāzim attiṣil fī immi, bass il-jawwāl kān ʕāṭil. ruḥt ʕala jārti, w-istaʕmalt talafōnha. w-bil-masa il-ghassāle kamān ṣārat ʕāṭle, w-ṣār fī mayy ʕal-ʔarḍ. ittaṣalt fī akhūy, w-ʔija w-ṣallaḥha. bil-ʔākhir tʕashshēna maʕ baʕḍ, w-ʔakhūy ḥaka ʔuṣaṣ ʕan il-ghassāle, w-inbasaṭna ktīr. kān yōm ṣaʕb, bass ākhro kān ḥilu ktīr!"
+    }
+  ],
+  "test": [
+    {"lesson": "a2-09-l1", "q": "The window broke.", "options": ["الشُّبّاك انْكَسَرَت.", "كَسَر الشُّبّاك.", "الشُّبّاك انْكَسَر."], "optionsTr": ["ish-shubbāk inkasarat.", "kasar ish-shubbāk.", "ish-shubbāk inkasar."], "answer": 2, "why": "shubbāk is masculine, and nobody is named: inkasar.", "kind": "choose"},
+    {"lesson": "a2-09-l1", "q": "شاشِة التَّلَفون ___ مْبارِح. (انْكَسَر)", "qTr": "shāshit it-talafōn ___ mbāriḥ. (inkasar)", "x": "انْكَسَرَت", "tr": "inkasarat", "en": "The phone's screen broke yesterday.", "why": "shāshe is feminine: inkasarat.", "kind": "gap"},
+    {"lesson": "a2-09-l1", "en": "We had a great time in Aqaba.", "x": "انْبَسَطْنا كْتير بِالْعَقَبة.", "tr": "inbasaṭna ktīr bil-ʕAʔabe.", "alts": ["بِالْعَقَبة انْبَسَطْنا كْتير."], "altsTr": ["bil-ʕAʔabe inbasaṭna ktīr."], "why": "We: inbasaṭna.", "kind": "type"},
+    {"lesson": "a2-09-l1", "bad": "الْجَوّال وَقَّع عَالْأَرْض.", "badTr": "il-jawwāl waʔʔaʕ ʕal-ʔarḍ.", "x": "الْجَوّال وِقِع عَالْأَرْض.", "tr": "il-jawwāl wiʔiʕ ʕal-ʔarḍ.", "en": "The phone fell on the floor.", "why": "It fell: wiʔiʕ; waʔʔaʕ is to drop something.", "kind": "fix"},
+    {"lesson": "a2-09-l1", "en": "The power went off in the whole neighbourhood.", "x": "انْقَطَعَت الْكَهْرَبا بِكُلّ الْحارة", "tr": "inʔaṭaʕat il-kahraba bi-kull il-ḥāra", "kind": "order"},
+    {"lesson": "a2-09-l2", "q": "Why is she happy?", "x": "اخْتاروها لَلْوَظيفة!", "tr": "ikhtārūha lal-waẓīfe!", "options": ["She found her cat.", "They chose her for the job.", "She rested all day."], "answer": 1, "why": "ikhtārūha = they chose her.", "kind": "choose"},
+    {"lesson": "a2-09-l2", "q": "إِنْتو شو ___ لَلْعَشا؟ (اخْتار)", "qTr": "intu shū ___ lal-ʕasha? (ikhtār)", "x": "اخْتَرْتوا", "tr": "ikhtartu", "en": "What did you choose for dinner? (to two or more)", "why": "To two or more, past: ikhtartu.", "kind": "gap"},
+    {"lesson": "a2-09-l2", "en": "I miss my family.", "x": "بَشْتاق لَأَهْلي.", "tr": "bashtāʔ la-ʔahli.", "alts": ["اشْتَقْت لَأَهْلي.", "بَشْتاق لَأَهْلي كْتير."], "altsTr": ["ishtaʔt la-ʔahli.", "bashtāʔ la-ʔahli ktīr."], "why": "ishtāʔ takes la-.", "kind": "type"},
+    {"lesson": "a2-09-l2", "bad": "جود بِتِحْتاج لَكْتاب جْديد.", "badTr": "Jūd bitiḥtāj la-ktāb jdīd.", "x": "جود بِتِحْتاج كْتاب جْديد.", "tr": "Jūd bitiḥtāj ktāb jdīd.", "en": "Jūd needs a new book.", "why": "iḥtāj takes no la-.", "kind": "fix"},
+    {"lesson": "a2-09-l2", "q": "I phoned you, but you didn't answer. (to a woman)", "options": ["اتَّصَلْت فيك، بَسّ ما رَدّيت.", "اتَّصَلْت فيكي، بَسّ ما رَدّيتي.", "اتَّصَلْت فيكي، بَسّ ما رَدّيت."], "optionsTr": ["ittaṣalt fīk, bass mā raddēt.", "ittaṣalt fīki, bass mā raddēti.", "ittaṣalt fīki, bass mā raddēt."], "answer": 1, "why": "To a woman: fīki, raddēti.", "kind": "choose"},
+    {"lesson": "a2-09-l3", "q": "Don't rush! (to two or more)", "options": ["لا تِسْتَعْجِلوا!", "لا تِسْتَعْجِل!", "لا تِسْتَعْجِلي!"], "optionsTr": ["la tistaʕjilu!", "la tistaʕjil!", "la tistaʕjili!"], "answer": 0, "why": "To two or more: la tistaʕjilu.", "kind": "choose"},
+    {"lesson": "a2-09-l3", "q": "مين ___ الشَّقّة اللّي فوق؟ (اسْتَأْجَر)", "qTr": "mīn ___ ish-shaʔʔa illi fōʔ? (istaʔjar)", "x": "اسْتَأْجَر", "tr": "istaʔjar", "en": "Who rented the flat upstairs?", "why": "He, past: istaʔjar.", "kind": "gap"},
+    {"lesson": "a2-09-l3", "en": "Do you use this charger? (to a woman)", "x": "بِتِسْتَعْمِلي هادا الشّاحِن؟", "tr": "bitistaʕmili hāda ish-shāḥin?", "alts": ["بِتِسْتَعْمِلي الشّاحِن هادا؟", "بِتِسْتَعْمِلي هاد الشّاحِن؟"], "altsTr": ["bitistaʕmili ish-shāḥin hāda?", "bitistaʕmili hād ish-shāḥin?"], "why": "You, to a woman: bitistaʕmili.", "kind": "type"},
+    {"lesson": "a2-09-l3", "bad": "هُوِّ بِسْتَعْمَل الْجَوّال كُلّ الْوَقْت.", "badTr": "huwwe bistaʕmal il-jawwāl kull il-waʔt.", "x": "هُوِّ بِسْتَعْمِل الْجَوّال كُلّ الْوَقْت.", "tr": "huwwe bistaʕmil il-jawwāl kull il-waʔt.", "en": "He uses his phone all the time.", "why": "Present: bistaʕmil, with i.", "kind": "fix"},
+    {"lesson": "a2-09-l3", "q": "What surprised him?", "x": "اسْتَغْرَب إِنُّه الْباص فاضي.", "tr": "istaghrab inno il-bāṣ fāḍi.", "options": ["The bus was full.", "The bus was empty.", "The bus was late."], "answer": 1, "why": "il-bāṣ fāḍi = the bus is empty.", "kind": "choose"},
+    {"lesson": "a2-09-l4", "q": "How long does the new SIM card take?", "x": "لِلْأَسَف، الشّْريحة الْجْديدة بِدّْها يومين.", "tr": "lil-ʔasaf, ish-shrīḥa il-jdīde biddha yōmēn.", "options": ["two hours", "one day", "two days"], "answer": 2, "why": "biddha yōmēn = it needs two days.", "kind": "choose"},
+    {"lesson": "a2-09-l4", "q": "خالِد بِدَوِّر عَلى الشّاحِن ___ .", "qTr": "Khālid bidawwir ʕala ish-shāḥin ___ .", "x": "تَبَعُه", "tr": "tabaʕo", "en": "Khālid is looking for his charger.", "why": "His: tabaʕo.", "kind": "gap"},
+    {"lesson": "a2-09-l4", "en": "Have you got an ID card? (to a man)", "x": "مَعَك هَوِيّة؟", "tr": "maʕak hawiyye?", "alts": ["عِنْدَك هَوِيّة؟"], "altsTr": ["ʕindak hawiyye?"], "why": "To a man: maʕak.", "kind": "type"},
+    {"lesson": "a2-09-l4", "en": "Unfortunately the machine is broken.", "x": "لِلْأَسَف الْجِهاز عاطِل", "tr": "lil-ʔasaf il-jihāz ʕāṭil", "kind": "order"},
+    {"lesson": "a2-09-l4", "en": "We need a copy of the bill.", "x": "بِدْنا نُسْخة مِن الْفاتورة.", "tr": "bidna nuskha min il-fātūra.", "alts": ["بِنِحْتاج نُسْخة مِن الْفاتورة."], "altsTr": ["biniḥtāj nuskha min il-fātūra."], "why": "A copy of: nuskha min.", "kind": "type"},
+    {"lesson": "a2-09-l4", "q": "Whose name is the number in?", "x": "النُّمْرة مِش بِاسْمُه، بِاسْم مَرْتُه.", "tr": "in-numra mish b-ismo, b-ism marto.", "options": ["his wife's", "his", "his brother's"], "answer": 0, "why": "b-ism marto = in his wife's name.", "kind": "choose"}
+  ]
+}

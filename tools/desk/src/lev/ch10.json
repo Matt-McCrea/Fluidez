@@ -1,0 +1,3765 @@
+{
+ "id": "a1-10",
+ "band": "A1",
+ "n": 10,
+ "title": "Yesterday",
+ "goal": "Say what you and others did and what happened.",
+ "canDo": [
+  "Say what you did, in every person, with the common verbs",
+  "Say when it happened: yesterday, last week, two days ago",
+  "Say who came and where people went",
+  "Ask what happened and tell it in a few sentences"
+ ],
+ "lessons": [
+  {
+   "id": "a1-10-1",
+   "title": "I wrote, you wrote",
+   "canDo": "Say what you and other people did.",
+   "intro": "Say what you and other people did. The past has no prefix and no b-: an ending goes after the verb.",
+   "words": [
+    {
+     "x": "مْبارِح",
+     "tr": "mbāriḥ",
+     "en": "yesterday"
+    },
+    {
+     "x": "أَوَّل مْبارِح",
+     "tr": "awwal mbāriḥ",
+     "en": "the day before yesterday"
+    },
+    {
+     "x": "الْأُسْبوع الْماضي",
+     "tr": "il-ʔusbūʕ il-māḍi",
+     "en": "last week"
+    },
+    {
+     "x": "قَبْل يومين",
+     "tr": "ʔabl yōmēn",
+     "en": "two days ago (ʔabl: ago, before)"
+    },
+    {
+     "x": "سِمِع، بِسْمَع",
+     "tr": "simiʕ, bismaʕ",
+     "en": "to hear, to listen"
+    },
+    {
+     "x": "اشْتَرى، بِشْتْري",
+     "tr": "ishtara, bishtri",
+     "en": "to buy"
+    },
+    {
+     "x": "لَقى، بِلاقي",
+     "tr": "laʔa, bilāʔi",
+     "en": "to find"
+    },
+    {
+     "x": "كَبّ، بِكِبّ",
+     "tr": "kabb, bikibb",
+     "en": "to throw away; to spill"
+    },
+    {
+     "x": "صَنْدوق",
+     "tr": "ṣandūʔ",
+     "en": "box"
+    },
+    {
+     "x": "غَبْرة",
+     "tr": "ghabra",
+     "en": "dust"
+    },
+    {
+     "x": "وَرَقة / وَرَق",
+     "tr": "waraʔa / waraʔ",
+     "en": "a sheet of paper / paper"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The past: an ending after the verb"
+    },
+    {
+     "t": "p",
+     "html": "<b>كَتَب</b> (katab) means he wrote: the first form of each verb is the past of he. For everyone else, add an ending."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "Arabic",
+      "Latin",
+      "English"
+     ],
+     "targetCols": [
+      1
+     ],
+     "rows": [
+      [
+       "ana",
+       "كَتَبْت",
+       "katabt",
+       "I wrote"
+      ],
+      [
+       "inta",
+       "كَتَبْت",
+       "katabt",
+       "you wrote (to a man)"
+      ],
+      [
+       "inti",
+       "كَتَبْتي",
+       "katabti",
+       "you wrote (to a woman)"
+      ],
+      [
+       "huwwe",
+       "كَتَب",
+       "katab",
+       "he wrote"
+      ],
+      [
+       "hiyye",
+       "كَتْبَت",
+       "katbat",
+       "she wrote"
+      ],
+      [
+       "iḥna",
+       "كَتَبْنا",
+       "katabna",
+       "we wrote"
+      ],
+      [
+       "intu",
+       "كَتَبْتوا",
+       "katabtu",
+       "you wrote (to two or more)"
+      ],
+      [
+       "humme",
+       "كَتَبوا",
+       "katabu",
+       "they wrote"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>-t</b>: I, and you to a man",
+      "<b>-ti</b>: you to a woman",
+      "no ending: he",
+      "<b>-at</b>: she",
+      "<b>-na</b>: we",
+      "<b>-tu</b>: you to two or more",
+      "<b>-u</b>: they"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "I wrote and you wrote (to a man) are the same: <b>كَتَبْت</b> (katabt). In verbs like katab, daras and fataḥ the second a drops before -at: <b>كَتْبَت</b> (katbat), <b>دَرْسَت</b> (darsat), <b>فَتْحَت</b> (fatḥat)."
+    },
+    {
+     "t": "h",
+     "text": "Verbs with i: shirib, shribt"
+    },
+    {
+     "t": "p",
+     "html": "When the past has i twice, as in <b>شِرِب</b> (shirib) and <b>فِهِم</b> (fihim), the first i drops before -t, -ti, -na and -tu, and the second before -at and -u."
+    },
+    {
+     "t": "table",
+     "head": [
+      "English",
+      "I",
+      "he",
+      "she",
+      "they",
+      "Latin"
+     ],
+     "targetCols": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rows": [
+      [
+       "drink",
+       "شْرِبْت",
+       "شِرِب",
+       "شِرْبَت",
+       "شِرْبوا",
+       "shribt, shirib, shirbat, shirbu"
+      ],
+      [
+       "understand",
+       "فْهِمْت",
+       "فِهِم",
+       "فِهْمَت",
+       "فِهْموا",
+       "fhimt, fihim, fihmat, fihmu"
+      ],
+      [
+       "know",
+       "عْرِفْت",
+       "عِرِف",
+       "عِرْفَت",
+       "عِرْفوا",
+       "ʕrift, ʕirif, ʕirfat, ʕirfu"
+      ],
+      [
+       "hear",
+       "سْمِعْت",
+       "سِمِع",
+       "سِمْعَت",
+       "سِمْعوا",
+       "smiʕt, simiʕ, simʕat, simʕu"
+      ],
+      [
+       "do",
+       "عْمِلْت",
+       "عِمِل",
+       "عِمْلَت",
+       "عِمْلوا",
+       "ʕmilt, ʕimil, ʕimlat, ʕimlu"
+      ],
+      [
+       "come back",
+       "رْجِعْت",
+       "رِجِع",
+       "رِجْعَت",
+       "رِجْعوا",
+       "rjiʕt, rijiʕ, rijʕat, rijʕu"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Verbs that end in a vowel: ishtarēt"
+    },
+    {
+     "t": "p",
+     "html": "When the past of he ends in -a, I and you take -ēt: <b>اشْتَرى</b> (ishtara), <b>اشْتَريت</b> (ishtarēt), I bought; <b>حَكى</b> (ḥaka), <b>حَكيت</b> (ḥakēt), I talked; <b>لَقى</b> (laʔa), <b>لَقيت</b> (laʔēt), I found. <b>كَبّ</b> (kabb), with a double letter, does the same: <b>كَبّيت</b> (kabbēt). <b>صِحي</b> (ṣiḥi), which ends in -i, gives <b>صْحيت</b> (ṣḥīt), I woke up."
+    },
+    {
+     "t": "list",
+     "items": [
+      "I, you, we: <i>ishtarēt, ishtarēti, ishtarēna, ishtarētu</i>",
+      "he, she, they: <i>ishtara, ishtarat, ishtaru</i>",
+      "<i>laʔa, laʔat, laʔu</i>; <i>kabb, kabbat, kabbu</i>"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "مْبارِح شْرِبْت قَهْوة مَع خالِد.",
+       "tr": "mbāriḥ shribt ʔahwe maʕ Khālid.",
+       "en": "Yesterday I drank coffee with Khālid."
+      },
+      {
+       "x": "وين اشْتَريتي الشّاي؟",
+       "tr": "wēn ishtarēti ish-shāy?",
+       "en": "Where did you buy the tea? (to a woman)"
+      },
+      {
+       "x": "الْأُسْبوع الْماضي دَرَسْنا كْتير.",
+       "tr": "il-ʔusbūʕ il-māḍi darasna ktīr.",
+       "en": "Last week we studied a lot."
+      },
+      {
+       "x": "شو عْمِلْتوا مْبارِح؟",
+       "tr": "shū ʕmiltu mbāriḥ?",
+       "en": "What did you do yesterday? (to two or more)"
+      },
+      {
+       "x": "سِمْعوا الرّادْيو بِاللّيل.",
+       "tr": "simʕu ir-rādyo bil-lēl.",
+       "en": "They listened to the radio at night."
+      },
+      {
+       "x": "إيمّا فِهْمَت الْمْعَلّْمة.",
+       "tr": "Ēmma fihmat il-mʕallme.",
+       "en": "Emma understood the teacher."
+      },
+      {
+       "x": "أَبو طارِق كَبّ الْوَرَق الْقَديم.",
+       "tr": "Abu Ṭāriʔ kabb il-waraʔ il-ʔadīm.",
+       "en": "Abu Ṭāriq threw away the old paper."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "note",
+     "html": "<i>humme katabtu</i> is wrong: <i>humme katabu</i>.<br><i>shiribt</i> is wrong: <i>shribt</i>.<br><i>mbāriḥ bashrab ʔahwe</i> is wrong for yesterday I drank coffee: <i>mbāriḥ shribt ʔahwe</i>."
+    }
+   ],
+   "rules": [
+    "Past endings: -t I and you (m), -ti you (f), none he, -at she, -na we, -tu you (pl), -u they",
+    "No b- in the past: mbāriḥ shribt",
+    "shirib: shribt, shribna, but shirbat, shirbu",
+    "Past of he in -a: ishtarēt, ḥakēt, laʔēt; and kabbēt"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Pick the right one",
+     "items": [
+      {
+       "q": "I wrote.",
+       "options": [
+        "كَتَبوا",
+        "كَتَبْت",
+        "كَتَب"
+       ],
+       "optionsTr": [
+        "katabu",
+        "katabt",
+        "katab"
+       ],
+       "answer": 1,
+       "why": "I = -t."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "What are you doing today? (to a woman)",
+        "What did they do yesterday?",
+        "What did you do yesterday? (to a woman)"
+       ],
+       "answer": 2,
+       "why": "ʕmilti = you did, to a woman.",
+       "x": "شو عْمِلْتي مْبارِح؟",
+       "tr": "shū ʕmilti mbāriḥ?"
+      },
+      {
+       "q": "She understood.",
+       "options": [
+        "فِهْمَت",
+        "فِهِم",
+        "فْهِمْت"
+       ],
+       "optionsTr": [
+        "fihmat",
+        "fihim",
+        "fhimt"
+       ],
+       "answer": 0,
+       "why": "She = -at: fihmat."
+      },
+      {
+       "q": "When did they study Arabic?",
+       "options": [
+        "yesterday",
+        "last week",
+        "two days ago"
+       ],
+       "answer": 1,
+       "why": "il-ʔusbūʕ il-māḍi = last week.",
+       "x": "دَرَسوا عَرَبي الْأُسْبوع الْماضي.",
+       "tr": "darasu ʕarabi il-ʔusbūʕ il-māḍi."
+      },
+      {
+       "q": "They listened to the radio.",
+       "options": [
+        "سْمِعْنا الرّادْيو",
+        "سْمِعْتوا الرّادْيو",
+        "سِمْعوا الرّادْيو"
+       ],
+       "optionsTr": [
+        "smiʕna ir-rādyo",
+        "smiʕtu ir-rādyo",
+        "simʕu ir-rādyo"
+       ],
+       "answer": 2,
+       "why": "They = -u: simʕu."
+      },
+      {
+       "q": "Who threw away the paper?",
+       "options": [
+        "Abu Ṭāriq",
+        "Umm Ṭāriq",
+        "Emma"
+       ],
+       "answer": 1,
+       "why": "kabbat = she threw away.",
+       "x": "إِمّ طارِق كَبَّت الْوَرَق، مِش أَبو طارِق.",
+       "tr": "Imm Ṭāriʔ kabbat il-waraʔ, mish Abu Ṭāriʔ."
+      },
+      {
+       "q": "I bought a box.",
+       "options": [
+        "اشْتَريت صَنْدوق",
+        "اشْتَرى صَنْدوق",
+        "بَشْتْري صَنْدوق"
+       ],
+       "optionsTr": [
+        "ishtarēt ṣandūʔ",
+        "ishtara ṣandūʔ",
+        "bashtri ṣandūʔ"
+       ],
+       "answer": 0,
+       "why": "I bought = ishtarēt."
+      },
+      {
+       "q": "What did Hāla do two days ago?",
+       "options": [
+        "She found an old chair.",
+        "She threw away a chair.",
+        "She bought a new chair."
+       ],
+       "answer": 2,
+       "why": "ishtarat = she bought.",
+       "x": "قَبْل يومين هالة اشْتَرَت كُرْسي جْديد.",
+       "tr": "ʔabl yōmēn Hāla ishtarat kursi jdīd."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Put the verb in the past",
+     "help": "Put the verb in brackets in the past.",
+     "items": [
+      {
+       "q": "أَنا ___ قَهْوة مْبارِح. (شِرِب)",
+       "qTr": "ana ___ ʔahwe mbāriḥ. (shirib)",
+       "x": "شْرِبْت",
+       "tr": "shribt",
+       "en": "I drank coffee yesterday.",
+       "why": "I = -t; the first i drops: shribt."
+      },
+      {
+       "q": "إيمّا ___ عَرَبي. (دَرَس)",
+       "qTr": "Ēmma ___ ʕarabi. (daras)",
+       "x": "دَرْسَت",
+       "tr": "darsat",
+       "en": "Emma studied Arabic.",
+       "why": "She = -at, and the second a drops: darsat."
+      },
+      {
+       "q": "إِحْنا ___ الْباب. (فَتَح)",
+       "qTr": "iḥna ___ il-bāb. (fataḥ)",
+       "x": "فَتَحْنا",
+       "tr": "fataḥna",
+       "en": "We opened the door.",
+       "why": "We = -na."
+      },
+      {
+       "q": "هُمِّ ___ الْحْساب. (دَفَع)",
+       "qTr": "humme ___ il-ḥsāb. (dafaʕ)",
+       "x": "دَفَعوا",
+       "tr": "dafaʕu",
+       "en": "They paid the bill.",
+       "why": "They = -u."
+      },
+      {
+       "q": "شو ___ يا جود؟ (اشْتَرى)",
+       "qTr": "shū ___ yā Jūd? (ishtara)",
+       "x": "اشْتَريتي",
+       "tr": "ishtarēti",
+       "en": "What did you buy, Jūd?",
+       "why": "You, to a girl: -ēti."
+      },
+      {
+       "q": "طارِق ___ الرّادْيو. (سِمِع)",
+       "qTr": "Ṭāriʔ ___ ir-rādyo. (simiʕ)",
+       "x": "سِمِع",
+       "tr": "simiʕ",
+       "en": "Ṭāriq listened to the radio.",
+       "why": "He = no ending."
+      },
+      {
+       "q": "إِنْتو ___ إيمّا؟ (فِهِم)",
+       "qTr": "intu ___ Ēmma? (fihim)",
+       "x": "فْهِمْتوا",
+       "tr": "fhimtu",
+       "en": "Did you understand Emma? (to two or more)",
+       "why": "You, to two or more: -tu; the first i drops."
+      },
+      {
+       "q": "أَنا ___ وَرَقة بِالصَّنْدوق. (لَقى)",
+       "qTr": "ana ___ waraʔa biṣ-ṣandūʔ. (laʔa)",
+       "x": "لَقيت",
+       "tr": "laʔēt",
+       "en": "I found a sheet of paper in the box.",
+       "why": "I = -ēt: laʔēt."
+      },
+      {
+       "q": "جود ___ الْمَيّ. (كَبّ)",
+       "qTr": "Jūd ___ il-mayy. (kabb)",
+       "x": "كَبَّت",
+       "tr": "kabbat",
+       "en": "Jūd spilled the water.",
+       "why": "She = -at: kabbat."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "items": [
+      {
+       "en": "Yesterday I drank tea.",
+       "x": "مْبارِح شْرِبْت شاي.",
+       "tr": "mbāriḥ shribt shāy.",
+       "alts": [
+        "شْرِبْت شاي مْبارِح.",
+        "أَنا شْرِبْت شاي مْبارِح."
+       ],
+       "altsTr": [
+        "shribt shāy mbāriḥ.",
+        "ana shribt shāy mbāriḥ."
+       ],
+       "why": "I = -t: shribt."
+      },
+      {
+       "en": "What did you do yesterday? (to a man)",
+       "x": "شو عْمِلْت مْبارِح؟",
+       "tr": "shū ʕmilt mbāriḥ?",
+       "alts": [
+        "مْبارِح شو عْمِلْت؟"
+       ],
+       "altsTr": [
+        "mbāriḥ shū ʕmilt?"
+       ],
+       "why": "You, to a man: -t."
+      },
+      {
+       "en": "She wrote a lot.",
+       "x": "كَتْبَت كْتير.",
+       "tr": "katbat ktīr.",
+       "alts": [
+        "هِيِّ كَتْبَت كْتير."
+       ],
+       "altsTr": [
+        "hiyye katbat ktīr."
+       ],
+       "why": "She = -at: katbat."
+      },
+      {
+       "en": "We opened the box.",
+       "x": "فَتَحْنا الصَّنْدوق.",
+       "tr": "fataḥna iṣ-ṣandūʔ.",
+       "alts": [
+        "إِحْنا فَتَحْنا الصَّنْدوق.",
+        "فَتَحْنا الْعُلْبة."
+       ],
+       "altsTr": [
+        "iḥna fataḥna iṣ-ṣandūʔ.",
+        "fataḥna il-ʕulbe."
+       ],
+       "why": "We = -na."
+      },
+      {
+       "en": "They understood.",
+       "x": "فِهْموا.",
+       "tr": "fihmu.",
+       "alts": [
+        "هُمِّ فِهْموا."
+       ],
+       "altsTr": [
+        "humme fihmu."
+       ],
+       "why": "They = -u: fihmu."
+      },
+      {
+       "en": "I bought a box last week.",
+       "x": "اشْتَريت صَنْدوق الْأُسْبوع الْماضي.",
+       "tr": "ishtarēt ṣandūʔ il-ʔusbūʕ il-māḍi.",
+       "alts": [
+        "الْأُسْبوع الْماضي اشْتَريت صَنْدوق."
+       ],
+       "altsTr": [
+        "il-ʔusbūʕ il-māḍi ishtarēt ṣandūʔ."
+       ],
+       "why": "I bought = ishtarēt."
+      },
+      {
+       "en": "Did you hear? (to a woman)",
+       "x": "سْمِعْتي؟",
+       "tr": "smiʕti?",
+       "alts": [
+        "إِنْتي سْمِعْتي؟"
+       ],
+       "altsTr": [
+        "inti smiʕti?"
+       ],
+       "why": "You, to a woman: -ti."
+      },
+      {
+       "en": "Abu Ṭāriq threw away the paper.",
+       "x": "أَبو طارِق كَبّ الْوَرَق.",
+       "tr": "Abu Ṭāriʔ kabb il-waraʔ.",
+       "why": "He = no ending: kabb."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the verbs",
+     "items": [
+      {
+       "x": "كَتَبْنا",
+       "tr": "katabna",
+       "en": "we wrote"
+      },
+      {
+       "x": "كَتْبَت",
+       "tr": "katbat",
+       "en": "she wrote"
+      },
+      {
+       "x": "كَتَبْتوا",
+       "tr": "katabtu",
+       "en": "you wrote (to two or more)"
+      },
+      {
+       "x": "شْرِبْتي",
+       "tr": "shribti",
+       "en": "you drank (to a woman)"
+      },
+      {
+       "x": "سِمْعوا",
+       "tr": "simʕu",
+       "en": "they heard"
+      },
+      {
+       "x": "لَقيت",
+       "tr": "laʔēt",
+       "en": "I found"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two lines: what you did yesterday, and something you bought last week.",
+       "checks": [
+        {
+         "label": "yesterday: mbāriḥ",
+         "type": "contains",
+         "any": [
+          "مْبارِح"
+         ]
+        },
+        {
+         "label": "I bought: ishtarēt",
+         "type": "contains",
+         "any": [
+          "اشْتَريت"
+         ]
+        }
+       ],
+       "model": "مْبارِح اشْتَغَلْت، وْبِاللّيل دَرَسْت عَرَبي. الْأُسْبوع الْماضي اشْتَريت كُرْسي جْديد.",
+       "modelTr": "mbāriḥ ishtaghalt, w-bil-lēl darast ʕarabi. il-ʔusbūʕ il-māḍi ishtarēt kursi jdīd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-2",
+   "title": "I went, he came",
+   "canDo": "Say where people went and who came, and ask what happened.",
+   "intro": "Say where you went, what you saw and who came, and ask what happened.",
+   "words": [
+    {
+     "x": "رُحْت / راح",
+     "tr": "ruḥt / rāḥ",
+     "en": "I went / he went"
+    },
+    {
+     "x": "شُفْت / شاف",
+     "tr": "shuft / shāf",
+     "en": "I saw / he saw"
+    },
+    {
+     "x": "نِمْت / نام",
+     "tr": "nimt / nām",
+     "en": "I slept / he slept"
+    },
+    {
+     "x": "قُلْت / قال",
+     "tr": "ʔult / ʔāl",
+     "en": "I said / he said"
+    },
+    {
+     "x": "جيت / جيتي",
+     "tr": "jīt / jīti",
+     "en": "I came, you came (to a man) / you came (to a woman)"
+    },
+    {
+     "x": "إِجا / إِجَت",
+     "tr": "ija / ijat",
+     "en": "he came / she came"
+    },
+    {
+     "x": "إِجوا",
+     "tr": "iju",
+     "en": "they came"
+    },
+    {
+     "x": "شو صار؟",
+     "tr": "shū ṣār?",
+     "en": "what happened?"
+    },
+    {
+     "x": "صار",
+     "tr": "ṣār",
+     "en": "it happened"
+    },
+    {
+     "x": "فَجْأة",
+     "tr": "fajʔa",
+     "en": "suddenly"
+    },
+    {
+     "x": "بِالْآخِر",
+     "tr": "bil-ʔākhir",
+     "en": "in the end, finally"
+    },
+    {
+     "x": "الْكُلّ",
+     "tr": "il-kull",
+     "en": "everyone"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Went, saw, slept"
+    },
+    {
+     "t": "p",
+     "html": "In <b>راح</b> (rāḥ), he went, the long ā stays for he, she and they. Before -t, -ti, -na and -tu it becomes a short u: <b>رُحْت</b> (ruḥt), I went."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "Arabic",
+      "Latin",
+      "English"
+     ],
+     "targetCols": [
+      1
+     ],
+     "rows": [
+      [
+       "ana",
+       "رُحْت",
+       "ruḥt",
+       "I went"
+      ],
+      [
+       "inta",
+       "رُحْت",
+       "ruḥt",
+       "you went (to a man)"
+      ],
+      [
+       "inti",
+       "رُحْتي",
+       "ruḥti",
+       "you went (to a woman)"
+      ],
+      [
+       "huwwe",
+       "راح",
+       "rāḥ",
+       "he went"
+      ],
+      [
+       "hiyye",
+       "راحَت",
+       "rāḥat",
+       "she went"
+      ],
+      [
+       "iḥna",
+       "رُحْنا",
+       "ruḥna",
+       "we went"
+      ],
+      [
+       "intu",
+       "رُحْتوا",
+       "ruḥtu",
+       "you went (to two or more)"
+      ],
+      [
+       "humme",
+       "راحوا",
+       "rāḥu",
+       "they went"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Verbs with ū in the present have u before these endings: <b>بِشوف</b> (bishūf), <b>شُفْت</b> (shuft); <b>بِقول</b> (biʔūl), <b>قُلْت</b> (ʔult). <b>نام</b> (nām) has ā in the present (<b>بِنام</b> (binām)) and i before them: <b>نِمْت</b> (nimt)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "English",
+      "I",
+      "he",
+      "she",
+      "Latin"
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ],
+     "rows": [
+      [
+       "see",
+       "شُفْت",
+       "شاف",
+       "شافَت",
+       "shuft, shāf, shāfat"
+      ],
+      [
+       "say",
+       "قُلْت",
+       "قال",
+       "قالَت",
+       "ʔult, ʔāl, ʔālat"
+      ],
+      [
+       "visit",
+       "زُرْت",
+       "زار",
+       "زارَت",
+       "zurt, zār, zārat"
+      ],
+      [
+       "get up",
+       "قُمْت",
+       "قام",
+       "قامَت",
+       "ʔumt, ʔām, ʔāmat"
+      ],
+      [
+       "sleep",
+       "نِمْت",
+       "نام",
+       "نامَت",
+       "nimt, nām, nāmat"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Came: ija"
+    },
+    {
+     "t": "p",
+     "html": "<b>إِجا</b> (ija), he came, has forms of its own."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "Arabic",
+      "Latin",
+      "English"
+     ],
+     "targetCols": [
+      1
+     ],
+     "rows": [
+      [
+       "ana",
+       "جيت",
+       "jīt",
+       "I came"
+      ],
+      [
+       "inta",
+       "جيت",
+       "jīt",
+       "you came (to a man)"
+      ],
+      [
+       "inti",
+       "جيتي",
+       "jīti",
+       "you came (to a woman)"
+      ],
+      [
+       "huwwe",
+       "إِجا",
+       "ija",
+       "he came"
+      ],
+      [
+       "hiyye",
+       "إِجَت",
+       "ijat",
+       "she came"
+      ],
+      [
+       "iḥna",
+       "جينا",
+       "jīna",
+       "we came"
+      ],
+      [
+       "intu",
+       "جيتوا",
+       "jītu",
+       "you came (to two or more)"
+      ],
+      [
+       "humme",
+       "إِجوا",
+       "iju",
+       "they came"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "What happened?"
+    },
+    {
+     "t": "p",
+     "html": "<b>شو صار؟</b> (shū ṣār?) is what happened? <b>صار</b> (ṣār) here means it happened. Answer in the past: <b>فَجْأة</b> (fajʔa) is suddenly and <b>بِالْآخِر</b> (bil-ʔākhir) in the end. With <b>الْكُلّ</b> (il-kull), everyone, the verb is usually plural: <b>الْكُلّ إِجوا</b> (il-kull iju), everyone came."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "مْبارِح رُحْت عَالسّوق.",
+       "tr": "mbāriḥ ruḥt ʕas-sūʔ.",
+       "en": "Yesterday I went to the market."
+      },
+      {
+       "x": "وين رُحْتي الْأُسْبوع الْماضي؟",
+       "tr": "wēn ruḥti il-ʔusbūʕ il-māḍi?",
+       "en": "Where did you go last week? (to a woman)"
+      },
+      {
+       "x": "شُفْت طارِق الصُّبْح.",
+       "tr": "shuft Ṭāriʔ iṣ-ṣubḥ.",
+       "en": "I saw Ṭāriq in the morning."
+      },
+      {
+       "x": "لينا إِجَت بِالتَّكْسي.",
+       "tr": "Līna ijat bit-taksi.",
+       "en": "Līna came by taxi."
+      },
+      {
+       "x": "خالِد وْمُنى إِجوا بَكّير.",
+       "tr": "Khālid w-Mona iju bakkīr.",
+       "en": "Khālid and Mona came early."
+      },
+      {
+       "x": "الْيوم جيت مِتْأَخّْرة.",
+       "tr": "il-yōm jīt mitʔakhkhre.",
+       "en": "Today I came late. (a woman speaking)"
+      },
+      {
+       "x": "نِمْت بَكّير، وْقُمْت السّاعة سِتّة.",
+       "tr": "nimt bakkīr, w-ʔumt is-sāʕa sitte.",
+       "en": "I went to sleep early, and got up at six."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "note",
+     "html": "<i>rāḥt</i> is wrong for I went: <i>ruḥt</i>.<br><i>ana ija</i> is wrong for I came: <i>ana jīt</i>.<br><i>humme ijat</i> is wrong for they came: <i>humme iju</i>."
+    }
+   ],
+   "rules": [
+    "rāḥ: ruḥt, ruḥti, ruḥna, ruḥtu, but rāḥ, rāḥat, rāḥu",
+    "ū in the present, u in the short past: shuft, ʔult; nām gives nimt",
+    "ija: jīt, jīti, ija, ijat, jīna, jītu, iju",
+    "shū ṣār? what happened? fajʔa suddenly, bil-ʔākhir in the end"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Pick the right one",
+     "items": [
+      {
+       "q": "I went to the clinic.",
+       "options": [
+        "راح عَالْعِيادة",
+        "بَروح عَالْعِيادة",
+        "رُحْت عَالْعِيادة"
+       ],
+       "optionsTr": [
+        "rāḥ ʕal-ʕiyāde",
+        "barūḥ ʕal-ʕiyāde",
+        "ruḥt ʕal-ʕiyāde"
+       ],
+       "answer": 2,
+       "why": "I went = ruḥt."
+      },
+      {
+       "q": "Who came yesterday?",
+       "options": [
+        "Khālid",
+        "Mona",
+        "Ṭāriq"
+       ],
+       "answer": 0,
+       "why": "ija = he came; the answer is Khālid.",
+       "x": "مين إِجا مْبارِح؟ خالِد.",
+       "tr": "mīn ija mbāriḥ? Khālid."
+      },
+      {
+       "q": "They came.",
+       "options": [
+        "إِجَت",
+        "إِجوا",
+        "جيتوا"
+       ],
+       "optionsTr": [
+        "ijat",
+        "iju",
+        "jītu"
+       ],
+       "answer": 1,
+       "why": "They came = iju."
+      },
+      {
+       "q": "Where did they go in the end?",
+       "options": [
+        "to the market",
+        "to the café",
+        "home"
+       ],
+       "answer": 1,
+       "why": "bil-ʔākhir = in the end: ʕal-ʔahwe, to the café.",
+       "x": "راحوا عَالسّوق، وْبِالْآخِر راحوا عَالْقَهْوة.",
+       "tr": "rāḥu ʕas-sūʔ, w-bil-ʔākhir rāḥu ʕal-ʔahwe."
+      },
+      {
+       "q": "Did you sleep well? (to a woman)",
+       "options": [
+        "نِمْتي مْنيح؟",
+        "نِمْت مْنيح؟",
+        "نامَت مْنيح؟"
+       ],
+       "optionsTr": [
+        "nimti mnīḥ?",
+        "nimt mnīḥ?",
+        "nāmat mnīḥ?"
+       ],
+       "answer": 0,
+       "why": "To a woman: -ti."
+      },
+      {
+       "q": "What happened suddenly?",
+       "options": [
+        "Abu Ṭāriq went.",
+        "Abu Ṭāriq slept.",
+        "Abu Ṭāriq came."
+       ],
+       "answer": 2,
+       "why": "ija = he came; fajʔa = suddenly.",
+       "x": "فَجْأة إِجا أَبو طارِق.",
+       "tr": "fajʔa ija Abu Ṭāriʔ."
+      },
+      {
+       "q": "You want to know what happened. What do you ask?",
+       "options": [
+        "وين راح؟",
+        "شو صار؟",
+        "مين قال؟"
+       ],
+       "optionsTr": [
+        "wēn rāḥ?",
+        "shū ṣār?",
+        "mīn ʔāl?"
+       ],
+       "answer": 1,
+       "why": "shū ṣār? = what happened?"
+      },
+      {
+       "q": "What did Hāla say?",
+       "options": [
+        "Everyone came.",
+        "Everyone went.",
+        "Nobody came."
+       ],
+       "answer": 0,
+       "why": "il-kull iju = everyone came.",
+       "x": "هالة قالَت: الْكُلّ إِجوا.",
+       "tr": "Hāla ʔālat: il-kull iju."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Put the verb in the past",
+     "help": "Put the verb in brackets in the past.",
+     "items": [
+      {
+       "q": "أَنا ___ عَالسّوق مْبارِح. (راح)",
+       "qTr": "ana ___ ʕas-sūʔ mbāriḥ. (rāḥ)",
+       "x": "رُحْت",
+       "tr": "ruḥt",
+       "en": "I went to the market yesterday.",
+       "why": "I = -t, with a short u: ruḥt."
+      },
+      {
+       "q": "هِيِّ ___ بِالتَّكْسي. (إِجا)",
+       "qTr": "hiyye ___ bit-taksi. (ija)",
+       "x": "إِجَت",
+       "tr": "ijat",
+       "en": "She came by taxi.",
+       "why": "She came = ijat."
+      },
+      {
+       "q": "إِحْنا ___ أَبو طارِق. (شاف)",
+       "qTr": "iḥna ___ Abu Ṭāriʔ. (shāf)",
+       "x": "شُفْنا",
+       "tr": "shufna",
+       "en": "We saw Abu Ṭāriq.",
+       "why": "We = -na, with a short u: shufna."
+      },
+      {
+       "q": "إِنْتي ___ بَكّير؟ (نام)",
+       "qTr": "inti ___ bakkīr? (nām)",
+       "x": "نِمْتي",
+       "tr": "nimti",
+       "en": "Did you go to sleep early? (to a woman)",
+       "why": "To a woman: -ti; nām has i: nimti."
+      },
+      {
+       "q": "هُمِّ ___ مِن إِرْبِد. (إِجا)",
+       "qTr": "humme ___ min Irbid. (ija)",
+       "x": "إِجوا",
+       "tr": "iju",
+       "en": "They came from Irbid.",
+       "why": "They came = iju."
+      },
+      {
+       "q": "أَنا ___ مِتْأَخِّر. (إِجا)",
+       "qTr": "ana ___ mitʔakhkhir. (ija)",
+       "x": "جيت",
+       "tr": "jīt",
+       "en": "I came late. (a man speaking)",
+       "why": "I came = jīt."
+      },
+      {
+       "q": "لينا ___ أَهْلْها. (زار)",
+       "qTr": "Līna ___ ahlha. (zār)",
+       "x": "زارَت",
+       "tr": "zārat",
+       "en": "Līna visited her parents.",
+       "why": "She = -at, and the ā stays: zārat."
+      },
+      {
+       "q": "شو ___ أَبو طارِق؟ (قال)",
+       "qTr": "shū ___ Abu Ṭāriʔ? (ʔāl)",
+       "x": "قال",
+       "tr": "ʔāl",
+       "en": "What did Abu Ṭāriq say?",
+       "why": "He = no ending: ʔāl."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "Yesterday I went to the market.",
+       "x": "مْبارِح رُحْت عَالسّوق",
+       "tr": "mbāriḥ ruḥt ʕas-sūʔ",
+       "alts": [
+        "رُحْت عَالسّوق مْبارِح"
+       ],
+       "altsTr": [
+        "ruḥt ʕas-sūʔ mbāriḥ"
+       ]
+      },
+      {
+       "en": "What happened yesterday?",
+       "x": "شو صار مْبارِح",
+       "tr": "shū ṣār mbāriḥ",
+       "alts": [
+        "مْبارِح شو صار"
+       ],
+       "altsTr": [
+        "mbāriḥ shū ṣār"
+       ]
+      },
+      {
+       "en": "Everyone came to the house.",
+       "x": "الْكُلّ إِجوا عَالْبيت",
+       "tr": "il-kull iju ʕal-bēt"
+      },
+      {
+       "en": "Suddenly Jūd came.",
+       "x": "فَجْأة إِجَت جود",
+       "tr": "fajʔa ijat Jūd",
+       "alts": [
+        "فَجْأة جود إِجَت"
+       ],
+       "altsTr": [
+        "fajʔa Jūd ijat"
+       ]
+      },
+      {
+       "en": "In the end we went home.",
+       "x": "بِالْآخِر رُحْنا عَالْبيت",
+       "tr": "bil-ʔākhir ruḥna ʕal-bēt",
+       "alts": [
+        "رُحْنا عَالْبيت بِالْآخِر"
+       ],
+       "altsTr": [
+        "ruḥna ʕal-bēt bil-ʔākhir"
+       ]
+      },
+      {
+       "en": "I saw Līna at the café.",
+       "x": "شُفْت لينا بِالْقَهْوة",
+       "tr": "shuft Līna bil-ʔahwe"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "items": [
+      {
+       "en": "I went to Irbid.",
+       "x": "رُحْت لَإِرْبِد.",
+       "tr": "ruḥt la-ʔIrbid.",
+       "alts": [
+        "أَنا رُحْت لَإِرْبِد."
+       ],
+       "altsTr": [
+        "ana ruḥt la-ʔIrbid."
+       ],
+       "why": "I went = ruḥt; to a city: la-."
+      },
+      {
+       "en": "She came yesterday.",
+       "x": "إِجَت مْبارِح.",
+       "tr": "ijat mbāriḥ.",
+       "alts": [
+        "هِيِّ إِجَت مْبارِح.",
+        "مْبارِح إِجَت."
+       ],
+       "altsTr": [
+        "hiyye ijat mbāriḥ.",
+        "mbāriḥ ijat."
+       ],
+       "why": "She came = ijat."
+      },
+      {
+       "en": "We saw the bus.",
+       "x": "شُفْنا الْباص.",
+       "tr": "shufna il-bāṣ.",
+       "alts": [
+        "إِحْنا شُفْنا الْباص."
+       ],
+       "altsTr": [
+        "iḥna shufna il-bāṣ."
+       ],
+       "why": "We = -na: shufna."
+      },
+      {
+       "en": "What happened?",
+       "x": "شو صار؟",
+       "tr": "shū ṣār?",
+       "why": "ṣār = it happened."
+      },
+      {
+       "en": "They came at night.",
+       "x": "إِجوا بِاللّيل.",
+       "tr": "iju bil-lēl.",
+       "alts": [
+        "هُمِّ إِجوا بِاللّيل.",
+        "بِاللّيل إِجوا."
+       ],
+       "altsTr": [
+        "humme iju bil-lēl.",
+        "bil-lēl iju."
+       ],
+       "why": "They came = iju."
+      },
+      {
+       "en": "Did you sleep well? (to a man)",
+       "x": "نِمْت مْنيح؟",
+       "tr": "nimt mnīḥ?",
+       "alts": [
+        "إِنْتَ نِمْت مْنيح؟"
+       ],
+       "altsTr": [
+        "inta nimt mnīḥ?"
+       ],
+       "why": "You, to a man: -t; nām has i."
+      },
+      {
+       "en": "Where did you go? (to two or more)",
+       "x": "وين رُحْتوا؟",
+       "tr": "wēn ruḥtu?",
+       "alts": [
+        "إِنْتو وين رُحْتوا؟"
+       ],
+       "altsTr": [
+        "intu wēn ruḥtu?"
+       ],
+       "why": "To two or more: -tu."
+      },
+      {
+       "en": "In the end everyone came.",
+       "x": "بِالْآخِر الْكُلّ إِجوا.",
+       "tr": "bil-ʔākhir il-kull iju.",
+       "alts": [
+        "الْكُلّ إِجوا بِالْآخِر."
+       ],
+       "altsTr": [
+        "il-kull iju bil-ʔākhir."
+       ],
+       "why": "il-kull with a plural verb: iju."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two lines: where you went last week, and who came to see you or who you saw.",
+       "checks": [
+        {
+         "label": "where you went: ruḥt",
+         "type": "contains",
+         "any": [
+          "رُحْت"
+         ]
+        },
+        {
+         "label": "who came or who you saw (ija, ijat, iju, shuft)",
+         "type": "contains",
+         "any": [
+          "إِجا",
+          "إِجَت",
+          "إِجوا",
+          "شُفْت"
+         ]
+        }
+       ],
+       "model": "الْأُسْبوع الْماضي رُحْت عَالسّوق مَع صاحْبي. يوم الْجُمْعة أُخْتي إِجَت عَالْبيت.",
+       "modelTr": "il-ʔusbūʕ il-māḍi ruḥt ʕas-sūʔ maʕ ṣāḥbi. yōm il-jumʕa ukhti ijat ʕal-bēt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-3",
+   "title": "Old tapes",
+   "canDo": "Tell what happened in order, and say what is in a box or a room.",
+   "intro": "Tell what happened in order, say what a box or a room is full of, and say what is written on something.",
+   "words": [
+    {
+     "x": "شَريط / شَرايِط",
+     "tr": "sharīṭ / sharāyiṭ",
+     "en": "tape / tapes (cassettes)"
+    },
+    {
+     "x": "أَوَّل إِشي",
+     "tr": "awwal ishi",
+     "en": "first, first of all"
+    },
+    {
+     "x": "إِشي",
+     "tr": "ishi",
+     "en": "thing; something"
+    },
+    {
+     "x": "مَلْيان / مَلْيانة",
+     "tr": "malyān / malyāne",
+     "en": "full (m / f)"
+    },
+    {
+     "x": "كيس",
+     "tr": "kīs",
+     "en": "bag"
+    },
+    {
+     "x": "عُلْبة",
+     "tr": "ʕulbe",
+     "en": "box, tin"
+    },
+    {
+     "x": "خَرْبان / خَرْبانة",
+     "tr": "kharbān / kharbāne",
+     "en": "broken, not working (m / f)"
+    },
+    {
+     "x": "مَكْتوب / مَكْتوبة",
+     "tr": "maktūb / maktūbe",
+     "en": "written (m / f)"
+    },
+    {
+     "x": "صوت",
+     "tr": "ṣōt",
+     "en": "voice; sound"
+    },
+    {
+     "x": "اسْم",
+     "tr": "ism",
+     "en": "name; before a noun: the name of"
+    },
+    {
+     "x": "زَمان",
+     "tr": "zamān",
+     "en": "long ago"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "First, then, in the end"
+    },
+    {
+     "t": "p",
+     "html": "Start with <b>أَوَّل إِشي</b> (awwal ishi), first, go on with <b>بَعْدين</b> (baʕdēn), then, and finish with <b>بِالْآخِر</b> (bil-ʔākhir), in the end. Each step is a sentence in the past."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Arabic",
+      "Latin",
+      "English"
+     ],
+     "targetCols": [
+      0
+     ],
+     "rows": [
+      [
+       "أَوَّل إِشي رُحْت عَالسّوق.",
+       "awwal ishi ruḥt ʕas-sūʔ.",
+       "First I went to the market."
+      ],
+      [
+       "بَعْدين اشْتَريت خُبْز وْجِبْنة.",
+       "baʕdēn ishtarēt khubz w-jibne.",
+       "Then I bought bread and cheese."
+      ],
+      [
+       "بَعْدين شُفْت لينا بِالْقَهْوة.",
+       "baʕdēn shuft Līna bil-ʔahwe.",
+       "Then I saw Līna at the café."
+      ],
+      [
+       "بِالْآخِر رْجِعْت عَالْبيت.",
+       "bil-ʔākhir rjiʕt ʕal-bēt.",
+       "In the end I went back home."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Full of, a box of"
+    },
+    {
+     "t": "p",
+     "html": "<b>مَلْيان</b> (malyān), full, is followed straight by what fills it, with no word for of: <b>الصَّنْدوق مَلْيان وَرَق</b> (iṣ-ṣandūʔ malyān waraʔ), the box is full of paper. After a feminine noun it is <b>مَلْيانة</b> (malyāne): <b>الْعُلْبة مَلْيانة شَرايِط</b> (il-ʕulbe malyāne sharāyiṭ), the box is full of tapes."
+    },
+    {
+     "t": "p",
+     "html": "For a box of or a bag of, put the two nouns together; ة becomes -it, as in ghurfit Ēmma: <b>عُلْبِة شاي</b> (ʕulbit shāy), a tin of tea; <b>كيس خُبْز</b> (kīs khubz), a bag of bread."
+    },
+    {
+     "t": "h",
+     "text": "Written, broken, long ago"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>شو مَكْتوب؟</b> (shū maktūb?): what does it say? <b>عَالْعُلْبة مَكْتوب: شَرايِط.</b> (ʕal-ʕulbe maktūb: sharāyiṭ.) On the box it says: tapes.",
+      "<b>خَرْبان</b> (kharbān), <b>خَرْبانة</b> (kharbāne): broken, not working: <b>رادْيو خَرْبان</b> (rādyo kharbān), a broken radio.",
+      "<b>زَمان</b> (zamān): long ago. <b>صورة مِن زَمان</b> (ṣūra min zamān), a photo from long ago.",
+      "<b>صوت</b> (ṣōt): a voice or a sound: <b>صوت إِمّ طارِق</b> (ṣōt Imm Ṭāriʔ), Umm Ṭāriq's voice; <b>صوت الرّادْيو</b> (ṣōt ir-rādyo), the sound of the radio.",
+      "<b>اسْم</b> (ism) before a noun is the name of: <b>اسْم الشّارِع</b> (ism ish-shāriʕ), the name of the street."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "الْكيس مَلْيان خُبْز.",
+       "tr": "il-kīs malyān khubz.",
+       "en": "The bag is full of bread."
+      },
+      {
+       "x": "الْغُرْفة مَلْيانة غَبْرة.",
+       "tr": "il-ghurfe malyāne ghabra.",
+       "en": "The room is full of dust."
+      },
+      {
+       "x": "شو مَكْتوب عَالْباب؟",
+       "tr": "shū maktūb ʕal-bāb?",
+       "en": "What does it say on the door?"
+      },
+      {
+       "x": "الرّادْيو الْقَديم خَرْبان.",
+       "tr": "ir-rādyo il-ʔadīm kharbān.",
+       "en": "The old radio is broken."
+      },
+      {
+       "x": "سْمِعْت صوت حِلو.",
+       "tr": "smiʕt ṣōt ḥilu.",
+       "en": "I heard a nice voice."
+      },
+      {
+       "x": "هادا شَريط مِن زَمان.",
+       "tr": "hāda sharīṭ min zamān.",
+       "en": "This is a tape from long ago."
+      },
+      {
+       "x": "بِالْآخِر لَقينا اسْم الشّارِع.",
+       "tr": "bil-ʔākhir laʔēna ism ish-shāriʕ.",
+       "en": "In the end we found the name of the street."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "note",
+     "html": "<i>malyān min waraʔ</i> is wrong: <i>malyān waraʔ</i>.<br><i>il-ʕulbe malyān</i> is wrong: <i>il-ʕulbe malyāne</i>.<br><i>ʕulbe shāy</i> is wrong: <i>ʕulbit shāy</i>."
+    }
+   ],
+   "rules": [
+    "In order: awwal ishi, baʕdēn, bil-ʔākhir",
+    "malyān + noun, no word for of: malyān waraʔ; after a feminine noun malyāne",
+    "A box of, a bag of: ʕulbit shāy, kīs khubz",
+    "shū maktūb? what does it say?"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Pick the right one",
+     "items": [
+      {
+       "q": "The box is full of paper.",
+       "options": [
+        "الصَّنْدوق مَلْيان مِن وَرَق",
+        "الصَّنْدوق مَلْيان وَرَق",
+        "الصَّنْدوق مَلْيانة وَرَق"
+       ],
+       "optionsTr": [
+        "iṣ-ṣandūʔ malyān min waraʔ",
+        "iṣ-ṣandūʔ malyān waraʔ",
+        "iṣ-ṣandūʔ malyāne waraʔ"
+       ],
+       "answer": 1,
+       "why": "No word for of; ṣandūʔ is masculine: malyān."
+      },
+      {
+       "q": "Where did Hāla go first?",
+       "options": [
+        "to the school",
+        "to the clinic",
+        "to the market"
+       ],
+       "answer": 2,
+       "why": "awwal ishi = first: ʕas-sūʔ, to the market.",
+       "x": "أَوَّل إِشي هالة راحَت عَالسّوق، وْبَعْدين راحَت عَالْمَدْرَسة.",
+       "tr": "awwal ishi Hāla rāḥat ʕas-sūʔ, w-baʕdēn rāḥat ʕal-madrase."
+      },
+      {
+       "q": "Which radio is broken?",
+       "options": [
+        "the old one",
+        "the new one",
+        "both"
+       ],
+       "answer": 0,
+       "why": "il-ʔadīm kharbān = the old one is broken.",
+       "x": "الرّادْيو الْقَديم خَرْبان، بَسّ الْجْديد مْنيح.",
+       "tr": "ir-rādyo il-ʔadīm kharbān, bass il-jdīd mnīḥ."
+      },
+      {
+       "q": "The bag is full.",
+       "options": [
+        "الْكيس مَلْيانة",
+        "الْكيس مَلْيانين",
+        "الْكيس مَلْيان"
+       ],
+       "optionsTr": [
+        "il-kīs malyāne",
+        "il-kīs malyānīn",
+        "il-kīs malyān"
+       ],
+       "answer": 2,
+       "why": "kīs is masculine: malyān."
+      },
+      {
+       "q": "What does it say on the tape?",
+       "options": [
+        "Amman",
+        "Irbid",
+        "as-Salt"
+       ],
+       "answer": 1,
+       "why": "maktūb = written: Irbid.",
+       "x": "عَالشَّريط مَكْتوب: إِرْبِد.",
+       "tr": "ʕash-sharīṭ maktūb: Irbid."
+      },
+      {
+       "q": "You want to know what it says on the box. What do you ask?",
+       "options": [
+        "شو لون الْعُلْبة؟",
+        "شو مَكْتوب عَالْعُلْبة؟",
+        "وين الْعُلْبة؟"
+       ],
+       "optionsTr": [
+        "shū lōn il-ʕulbe?",
+        "shū maktūb ʕal-ʕulbe?",
+        "wēn il-ʕulbe?"
+       ],
+       "answer": 1,
+       "why": "shū maktūb? = what does it say?"
+      },
+      {
+       "q": "First we opened the door.",
+       "options": [
+        "أَوَّل إِشي فَتَحْنا الْباب",
+        "بِالْآخِر فَتَحْنا الْباب",
+        "بَعْدين فَتَحْنا الْباب"
+       ],
+       "optionsTr": [
+        "awwal ishi fataḥna il-bāb",
+        "bil-ʔākhir fataḥna il-bāb",
+        "baʕdēn fataḥna il-bāb"
+       ],
+       "answer": 0,
+       "why": "awwal ishi = first."
+      },
+      {
+       "q": "Whose voice did she hear?",
+       "options": [
+        "Līna's",
+        "Jūd's",
+        "Hāla's"
+       ],
+       "answer": 1,
+       "why": "ṣōt Jūd = Jūd's voice.",
+       "x": "سِمْعَت صوت جود عَالدَّرَج.",
+       "tr": "simʕat ṣōt Jūd ʕad-daraj."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Put in the right form",
+     "help": "Put the word in brackets in the right form.",
+     "items": [
+      {
+       "q": "الْعُلْبة ___ شَرايِط. (مَلْيان)",
+       "qTr": "il-ʕulbe ___ sharāyiṭ. (malyān)",
+       "x": "مَلْيانة",
+       "tr": "malyāne",
+       "en": "The box is full of tapes.",
+       "why": "ʕulbe is feminine: malyāne."
+      },
+      {
+       "q": "الصَّنْدوق ___ وَرَق. (مَلْيان)",
+       "qTr": "iṣ-ṣandūʔ ___ waraʔ. (malyān)",
+       "x": "مَلْيان",
+       "tr": "malyān",
+       "en": "The box is full of paper.",
+       "why": "ṣandūʔ is masculine: malyān."
+      },
+      {
+       "q": "الْغُرْفة ___ غَبْرة. (مَلْيان)",
+       "qTr": "il-ghurfe ___ ghabra. (malyān)",
+       "x": "مَلْيانة",
+       "tr": "malyāne",
+       "en": "The room is full of dust.",
+       "why": "ghurfe is feminine: malyāne."
+      },
+      {
+       "q": "الرّادْيو ___. (خَرْبان)",
+       "qTr": "ir-rādyo ___. (kharbān)",
+       "x": "خَرْبان",
+       "tr": "kharbān",
+       "en": "The radio is broken.",
+       "why": "rādyo is masculine: kharbān."
+      },
+      {
+       "q": "السَّيّارة ___. (خَرْبان)",
+       "qTr": "is-sayyāra ___. (kharbān)",
+       "x": "خَرْبانة",
+       "tr": "kharbāne",
+       "en": "The car is broken.",
+       "why": "sayyāra is feminine: kharbāne."
+      },
+      {
+       "q": "الْوَرَقة ___ بِالْعَرَبي. (مَكْتوب)",
+       "qTr": "il-waraʔa ___ bil-ʕarabi. (maktūb)",
+       "x": "مَكْتوبة",
+       "tr": "maktūbe",
+       "en": "The sheet is written in Arabic.",
+       "why": "waraʔa is feminine: maktūbe."
+      },
+      {
+       "q": "الْكيس ___ خُبْز. (مَلْيان)",
+       "qTr": "il-kīs ___ khubz. (malyān)",
+       "x": "مَلْيان",
+       "tr": "malyān",
+       "en": "The bag is full of bread.",
+       "why": "kīs is masculine: malyān."
+      },
+      {
+       "q": "اسْم الشّارِع ___ هون. (مَكْتوب)",
+       "qTr": "ism ish-shāriʕ ___ hōn. (maktūb)",
+       "x": "مَكْتوب",
+       "tr": "maktūb",
+       "en": "The name of the street is written here.",
+       "why": "ism is masculine: maktūb."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "First I went to the market.",
+       "x": "أَوَّل إِشي رُحْت عَالسّوق",
+       "tr": "awwal ishi ruḥt ʕas-sūʔ"
+      },
+      {
+       "en": "Then I bought bread.",
+       "x": "بَعْدين اشْتَريت خُبْز",
+       "tr": "baʕdēn ishtarēt khubz"
+      },
+      {
+       "en": "In the end I went back home.",
+       "x": "بِالْآخِر رْجِعْت عَالْبيت",
+       "tr": "bil-ʔākhir rjiʕt ʕal-bēt",
+       "alts": [
+        "رْجِعْت عَالْبيت بِالْآخِر"
+       ],
+       "altsTr": [
+        "rjiʕt ʕal-bēt bil-ʔākhir"
+       ]
+      },
+      {
+       "en": "The bag is full of bread.",
+       "x": "الْكيس مَلْيان خُبْز",
+       "tr": "il-kīs malyān khubz"
+      },
+      {
+       "en": "What does it say on the box?",
+       "x": "شو مَكْتوب عَالْعُلْبة",
+       "tr": "shū maktūb ʕal-ʕulbe",
+       "alts": [
+        "عَالْعُلْبة شو مَكْتوب"
+       ],
+       "altsTr": [
+        "ʕal-ʕulbe shū maktūb"
+       ]
+      },
+      {
+       "en": "This is a tape from long ago.",
+       "x": "هادا شَريط مِن زَمان",
+       "tr": "hāda sharīṭ min zamān"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "items": [
+      {
+       "en": "a tin of tea",
+       "x": "عُلْبِة شاي",
+       "tr": "ʕulbit shāy",
+       "why": "Two nouns together: ʕulbe becomes ʕulbit."
+      },
+      {
+       "en": "The box is full of tapes.",
+       "x": "الْعُلْبة مَلْيانة شَرايِط.",
+       "tr": "il-ʕulbe malyāne sharāyiṭ.",
+       "alts": [
+        "الصَّنْدوق مَلْيان شَرايِط."
+       ],
+       "altsTr": [
+        "iṣ-ṣandūʔ malyān sharāyiṭ."
+       ],
+       "why": "No word for of; ʕulbe is feminine."
+      },
+      {
+       "en": "The radio is broken.",
+       "x": "الرّادْيو خَرْبان.",
+       "tr": "ir-rādyo kharbān.",
+       "why": "rādyo is masculine: kharbān."
+      },
+      {
+       "en": "What does it say?",
+       "x": "شو مَكْتوب؟",
+       "tr": "shū maktūb?",
+       "why": "shū maktūb? = what does it say?"
+      },
+      {
+       "en": "First we drank tea.",
+       "x": "أَوَّل إِشي شْرِبْنا شاي.",
+       "tr": "awwal ishi shribna shāy.",
+       "why": "awwal ishi = first; we drank = shribna."
+      },
+      {
+       "en": "In the end everyone went home.",
+       "x": "بِالْآخِر الْكُلّ راحوا عَالْبيت.",
+       "tr": "bil-ʔākhir il-kull rāḥu ʕal-bēt.",
+       "alts": [
+        "الْكُلّ راحوا عَالْبيت بِالْآخِر."
+       ],
+       "altsTr": [
+        "il-kull rāḥu ʕal-bēt bil-ʔākhir."
+       ],
+       "why": "il-kull with a plural verb: rāḥu."
+      },
+      {
+       "en": "I heard a nice voice.",
+       "x": "سْمِعْت صوت حِلو.",
+       "tr": "smiʕt ṣōt ḥilu.",
+       "why": "I heard = smiʕt."
+      },
+      {
+       "en": "a photo from long ago",
+       "x": "صورة مِن زَمان",
+       "tr": "ṣūra min zamān",
+       "why": "min zamān = from long ago."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three lines about this morning, in order: first, then, in the end.",
+       "checks": [
+        {
+         "label": "first: awwal ishi",
+         "type": "contains",
+         "any": [
+          "أَوَّل"
+         ]
+        },
+        {
+         "label": "then: baʕdēn",
+         "type": "contains",
+         "any": [
+          "بَعْدين"
+         ]
+        },
+        {
+         "label": "in the end: bil-ʔākhir",
+         "type": "contains",
+         "any": [
+          "بِالْآخِر"
+         ]
+        }
+       ],
+       "model": "أَوَّل إِشي صْحيت وْشْرِبْت قَهْوة. بَعْدين رُحْت عَالشُّغْل بِالْباص. بِالْآخِر شُفْت خالِد بِالْعِيادة.",
+       "modelTr": "awwal ishi ṣḥīt w-shribt ʔahwe. baʕdēn ruḥt ʕash-shughl bil-bāṣ. bil-ʔākhir shuft Khālid bil-ʕiyāde."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-10-s",
+   "title": "Old stuff",
+   "band": "A1",
+   "recap": "At Friday lunch Jūd asked her grandfather what was in the storeroom, and he said: old things. Now Jūd has a new bicycle and there is no room for it, so Abu Ṭāriq is emptying the storeroom on Friday at nine. Emma said she would help, and Līna is coming at ten: she wants to see the storeroom too. Everything in it is old stuff, says Abu Ṭāriq, and it is all going out.",
+   "cast": [
+    [
+     "Līna",
+     "Ṭāriq's sister, a pharmacist"
+    ],
+    [
+     "Jūd",
+     "Abu Ṭāriq's granddaughter, nine"
+    ]
+   ],
+   "paras": [
+    [
+     {
+      "x": "يوم الْجُمْعة السّاعة تِسْعة الصُّبْح، أَبو طارِق فَتَح الْمَخْزَن تَحْت الدَّرَج.",
+      "tr": "yōm il-jumʕa is-sāʕa tisʕa iṣ-ṣubḥ, Abu Ṭāriʔ fataḥ il-makhzan taḥt id-daraj.",
+      "en": "On Friday at nine in the morning, Abu Ṭāriq opened the storeroom under the stairs."
+     },
+     {
+      "x": "لينا إِجَت السّاعة عَشَرة، وْجود نِزْلَت مِن فوق.",
+      "tr": "Līna ijat is-sāʕa ʕashara, w-Jūd nizlat min fōʔ.",
+      "en": "Līna came at ten, and Jūd came down from upstairs."
+     },
+     {
+      "x": "الْمَخْزَن كان مَلْيان غَبْرة.",
+      "tr": "il-makhzan kān malyān ghabra.",
+      "en": "The storeroom was full of dust."
+     },
+     {
+      "x": "كان في كَراسي، وْكْياس وَرَق، وْرادْيو قَديم خَرْبان.",
+      "tr": "kān fī karāsi, w-kyās waraʔ, w-rādyo ʔadīm kharbān.",
+      "en": "There were chairs, bags of paper, and an old broken radio."
+     },
+     {
+      "x": "الْكُلّ حَمَلوا كُلّ إِشي لَبَرّا.",
+      "tr": "il-kull ḥamalu kull ishi la-barra.",
+      "en": "Everyone carried everything outside."
+     },
+     {
+      "x": "إيمّا حَمْلَت الْكَراسي، وْجود حَمْلَت الْكْياس.",
+      "tr": "Ēmma ḥamlat il-karāsi, w-Jūd ḥamlat il-kyās.",
+      "en": "Emma carried the chairs, and Jūd carried the bags."
+     },
+     {
+      "x": "يابا، هادا الرّادْيو قَديم كْتير!",
+      "tr": "yāba, hāda ir-rādyo ʔadīm ktīr!",
+      "en": "Dad, this radio is very old!",
+      "s": "Līna"
+     },
+     {
+      "x": "يَلّا، بِسُرْعة! هادا كُلُّه قَديم.",
+      "tr": "yalla, bi-surʕa! hāda kullo gadīm.",
+      "en": "Come on, quickly! This is all old.",
+      "s": "Abu Ṭāriq"
+     }
+    ],
+    [
+     {
+      "x": "وَرا صَنْدوق كْبير، إيمّا لَقَت عُلْبِة كُنْدَرة.",
+      "tr": "wara ṣandūʔ kbīr, Ēmma laʔat ʕulbit kundara.",
+      "en": "Behind a big box, Emma found a shoebox."
+     },
+     {
+      "x": "إيمّا فَتْحَت الْعُلْبة.",
+      "tr": "Ēmma fatḥat il-ʕulbe.",
+      "en": "Emma opened the box."
+     },
+     {
+      "x": "الْعُلْبة كانَت مَلْيانة شَرايِط.",
+      "tr": "il-ʕulbe kānat malyāne sharāyiṭ.",
+      "en": "The box was full of tapes."
+     },
+     {
+      "x": "عَلى كُلّ شَريط مَكْتوب سَنة وْمَحَطّة: الْعَبْدَلي، صْويلِح، السَّلْط.",
+      "tr": "ʕala kull sharīṭ maktūb sane w-maḥaṭṭa: il-ʕAbdali, Ṣwēliḥ, is-Salṭ.",
+      "en": "On every tape a year and a bus stop were written: Abdali, Ṣweileh, as-Salt."
+     },
+     {
+      "x": "لينا، تَعالي شوفي!",
+      "tr": "Līna, taʕāli shūfi!",
+      "en": "Līna, come and look!",
+      "s": "Emma"
+     },
+     {
+      "x": "يابا، شو هَدول؟",
+      "tr": "yāba, shū hadōl?",
+      "en": "Dad, what are these?",
+      "s": "Līna"
+     },
+     {
+      "x": "أَبو طارِق شاف الْعُلْبة، وْسَكَت شْوَيّ.",
+      "tr": "Abu Ṭāriʔ shāf il-ʕulbe, w-sakat shwayy.",
+      "en": "Abu Ṭāriq looked at the box, and was quiet for a moment."
+     },
+     {
+      "x": "إِشي قَديم. وَلا إِشي.",
+      "tr": "ishi gadīm. wala ishi.",
+      "en": "Old stuff. Nothing.",
+      "s": "Abu Ṭāriq"
+     },
+     {
+      "x": "أَخَد الْعُلْبة، وْحَطّْها بَرّا مَع الزّْبالة، وْطِلِع عَلى فوق.",
+      "tr": "akhad il-ʕulbe, w-ḥaṭṭha barra maʕ iz-zbāle, w-ṭiliʕ ʕala fōʔ.",
+      "en": "He took the box, put it outside with the rubbish, and went upstairs."
+     },
+     {
+      "x": "لينا شافَت إيمّا، وْإيمّا شافَت لينا.",
+      "tr": "Līna shāfat Ēmma, w-ʔĒmma shāfat Līna.",
+      "en": "Līna looked at Emma, and Emma looked at Līna."
+     },
+     {
+      "x": "جود سَكْتَت، بَسّ شافَت كُلّ إِشي.",
+      "tr": "Jūd saktat, bass shāfat kull ishi.",
+      "en": "Jūd said nothing, but she saw everything."
+     }
+    ],
+    [
+     {
+      "x": "بِاللّيل، الْبيت كان هادي.",
+      "tr": "bil-lēl, il-bēt kān hādi.",
+      "en": "At night the house was quiet."
+     },
+     {
+      "x": "جود نِزْلَت الدَّرَج لَوَحْدْها.",
+      "tr": "Jūd nizlat id-daraj la-waḥdha.",
+      "en": "Jūd came down the stairs alone."
+     },
+     {
+      "x": "أَخْدَت الْعُلْبة مِن الزّْبالة.",
+      "tr": "akhdat il-ʕulbe min iz-zbāle.",
+      "en": "She took the box out of the rubbish."
+     },
+     {
+      "x": "إيمّا شافَتْها مِن الشُّبّاك.",
+      "tr": "Ēmma shāfatha min ish-shubbāk.",
+      "en": "Emma saw her from the window."
+     },
+     {
+      "x": "جود شافَت إيمّا، وْضِحْكَت.",
+      "tr": "Jūd shāfat Ēmma, w-ḍiḥkat.",
+      "en": "Jūd saw Emma, and smiled."
+     },
+     {
+      "x": "بَعْدين طِلْعَت فوق، وْخَبَّتْها تَحْت تَخْتْها.",
+      "tr": "baʕdēn ṭilʕat fōʔ, w-khabbatha taḥt takhtha.",
+      "en": "Then she went up, and hid it under her bed."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "الْمَخْزَن",
+     "tr": "il-makhzan",
+     "en": "the storeroom"
+    },
+    {
+     "x": "كان / كانَت",
+     "tr": "kān / kānat",
+     "en": "was (m / f)"
+    },
+    {
+     "x": "كان في",
+     "tr": "kān fī",
+     "en": "there was, there were"
+    },
+    {
+     "x": "كَراسي",
+     "tr": "karāsi",
+     "en": "chairs"
+    },
+    {
+     "x": "كْياس",
+     "tr": "kyās",
+     "en": "bags"
+    },
+    {
+     "x": "حَمَلوا",
+     "tr": "ḥamalu",
+     "en": "they carried"
+    },
+    {
+     "x": "لَبَرّا",
+     "tr": "la-barra",
+     "en": "outside (to the outside)"
+    },
+    {
+     "x": "بِسُرْعة",
+     "tr": "bi-surʕa",
+     "en": "quickly"
+    },
+    {
+     "x": "كُلُّه",
+     "tr": "kullo",
+     "en": "all of it"
+    },
+    {
+     "x": "عُلْبِة كُنْدَرة",
+     "tr": "ʕulbit kundara",
+     "en": "a shoebox (kundara: shoes)"
+    },
+    {
+     "x": "مَحَطّة",
+     "tr": "maḥaṭṭa",
+     "en": "a bus stop, a station"
+    },
+    {
+     "x": "الْعَبْدَلي، صْويلِح",
+     "tr": "il-ʕAbdali, Ṣwēliḥ",
+     "en": "Abdali, Ṣweileh: parts of Amman"
+    },
+    {
+     "x": "تَعالي شوفي",
+     "tr": "taʕāli shūfi",
+     "en": "come and look (to a woman)"
+    },
+    {
+     "x": "يابا",
+     "tr": "yāba",
+     "en": "Dad (said to your father)"
+    },
+    {
+     "x": "سَكَت / سَكْتَت",
+     "tr": "sakat / saktat",
+     "en": "he / she was quiet, said nothing"
+    },
+    {
+     "x": "حَمْلَت",
+     "tr": "ḥamlat",
+     "en": "she carried"
+    },
+    {
+     "x": "وَلا إِشي",
+     "tr": "wala ishi",
+     "en": "nothing"
+    },
+    {
+     "x": "أَخَد / أَخْدَت",
+     "tr": "akhad / akhdat",
+     "en": "he took / she took"
+    },
+    {
+     "x": "حَطّْها",
+     "tr": "ḥaṭṭha",
+     "en": "he put it (f)"
+    },
+    {
+     "x": "الزّْبالة",
+     "tr": "iz-zbāle",
+     "en": "the rubbish"
+    },
+    {
+     "x": "لَوَحْدْها",
+     "tr": "la-waḥdha",
+     "en": "alone (of a girl or woman)"
+    },
+    {
+     "x": "شافَتْها",
+     "tr": "shāfatha",
+     "en": "she saw her"
+    },
+    {
+     "x": "ضِحْكَت",
+     "tr": "ḍiḥkat",
+     "en": "she smiled, she laughed"
+    },
+    {
+     "x": "خَبَّتْها",
+     "tr": "khabbatha",
+     "en": "she hid it (f)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who opened the storeroom, and when?",
+     "options": [
+      "Līna, at ten",
+      "Abu Ṭāriq, at nine",
+      "Jūd, at night"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When did Līna come?",
+     "options": [
+      "at ten",
+      "at night",
+      "at six"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was in the storeroom?",
+     "options": [
+      "a new bicycle",
+      "only tapes",
+      "chairs, bags of paper and an old radio"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Emma find behind a big box?",
+     "options": [
+      "a broken radio",
+      "a shoebox full of tapes",
+      "a bag of photos"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was written on every tape?",
+     "options": [
+      "a year and a bus stop",
+      "a name and a phone number",
+      "a price"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Abu Ṭāriq do with the box?",
+     "options": [
+      "He gave it to Jūd.",
+      "He took it upstairs.",
+      "He put it outside with the rubbish."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Jūd do at night?",
+     "options": [
+      "She took the box and hid it under her bed.",
+      "She played a tape.",
+      "She gave the box to Emma."
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-10-t1",
+   "title": "Līna's messages to Ṭāriq",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "طارِق، وينَك؟ إِحْنا بِالْمَخْزَن مَع بابا.",
+      "tr": "Ṭāriʔ, wēnak? iḥna bil-makhzan maʕ bāba.",
+      "en": "Ṭāriq, where are you? We're in the storeroom with Dad.",
+      "s": "Līna"
+     },
+     {
+      "x": "وْماما بِالْمَطْبَخ، بِتِطْبُخ لَلْكُلّ.",
+      "tr": "w-māma bil-maṭbakh, bitiṭbukh lal-kull.",
+      "en": "And Mum is in the kitchen, cooking for everyone.",
+      "s": "Līna"
+     },
+     {
+      "x": "بابا فَتَح الْمَخْزَن السّاعة تِسْعة. في غَبْرة كْتير!",
+      "tr": "bāba fataḥ il-makhzan is-sāʕa tisʕa. fī ghabra ktīr!",
+      "en": "Dad opened the storeroom at nine. There's a lot of dust!",
+      "s": "Līna"
+     },
+     {
+      "x": "كَبّينا كَراسي قَديمة وْرادْيو خَرْبان.",
+      "tr": "kabbēna karāsi ʔadīme w-rādyo kharbān.",
+      "en": "We threw away old chairs and a broken radio.",
+      "s": "Līna"
+     },
+     {
+      "x": "وْإيمّا لَقَت عُلْبة مَلْيانة شَرايِط، وَرا صَنْدوق كْبير! شوف الصّورة.",
+      "tr": "w-ʔĒmma laʔat ʕulbe malyāne sharāyiṭ, wara ṣandūʔ kbīr! shūf iṣ-ṣūra.",
+      "en": "And Emma found a box full of tapes, behind a big box! Look at the photo.",
+      "s": "Līna"
+     }
+    ],
+    [
+     {
+      "x": "أَنا بِالشُّغْل. شَرايِط؟ شو مَكْتوب عَالشَّرايِط؟",
+      "tr": "ana bish-shughl. sharāyiṭ? shū maktūb ʕash-sharāyiṭ?",
+      "en": "I'm at work. Tapes? What does it say on the tapes?",
+      "s": "Ṭāriq"
+     }
+    ],
+    [
+     {
+      "x": "سْنين، وْأَسامي مَحَطّات: الْعَبْدَلي، السَّلْط...",
+      "tr": "snīn, w-ʔasāmi maḥaṭṭāt: il-ʕAbdali, is-Salṭ...",
+      "en": "Years, and names of bus stops: Abdali, as-Salt...",
+      "s": "Līna"
+     }
+    ],
+    [
+     {
+      "x": "وْبابا؟ شو قال؟",
+      "tr": "w-bāba? shū ʔāl?",
+      "en": "And Dad? What did he say?",
+      "s": "Ṭāriq"
+     }
+    ],
+    [
+     {
+      "x": "قال: إِشي قَديم. وْحَطّ الْعُلْبة مَع الزّْبالة!",
+      "tr": "ʔāl: ishi ʔadīm. w-ḥaṭṭ il-ʕulbe maʕ iz-zbāle!",
+      "en": "He said: old stuff. And he put the box with the rubbish!",
+      "s": "Līna"
+     }
+    ],
+    [
+     {
+      "x": "مَعْقول؟!",
+      "tr": "maʕʔūl?!",
+      "en": "Really?!",
+      "s": "Ṭāriq"
+     }
+    ],
+    [
+     {
+      "x": "آه وَاللَّه. سوري، لازِم أَروح هَسّا. باي!",
+      "tr": "ā walla. sōri, lāzim arūḥ hassa. bāy!",
+      "en": "Yes, honestly. Sorry, I have to go now. Bye!",
+      "s": "Līna"
+     }
+    ],
+    [
+     {
+      "x": "طَيِّب. بَحْكي مَع إيمّا بِاللّيل.",
+      "tr": "ṭayyib. baḥki maʕ Ēmma bil-lēl.",
+      "en": "OK. I'll talk to Emma tonight.",
+      "s": "Ṭāriq"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "وينَك؟",
+     "tr": "wēnak?",
+     "en": "where are you? (to a man)"
+    },
+    {
+     "x": "بابا",
+     "tr": "bāba",
+     "en": "Dad"
+    },
+    {
+     "x": "شوف",
+     "tr": "shūf",
+     "en": "look (to a man)"
+    },
+    {
+     "x": "أَسامي",
+     "tr": "asāmi",
+     "en": "names"
+    },
+    {
+     "x": "مَحَطّات",
+     "tr": "maḥaṭṭāt",
+     "en": "bus stops, stations"
+    },
+    {
+     "x": "حَطّ",
+     "tr": "ḥaṭṭ",
+     "en": "he put"
+    },
+    {
+     "x": "الزّْبالة",
+     "tr": "iz-zbāle",
+     "en": "the rubbish"
+    },
+    {
+     "x": "وَاللَّه",
+     "tr": "walla",
+     "en": "honestly, really"
+    },
+    {
+     "x": "سوري",
+     "tr": "sōri",
+     "en": "sorry (English)"
+    },
+    {
+     "x": "باي",
+     "tr": "bāy",
+     "en": "bye (English)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "When did Abu Ṭāriq open the storeroom?",
+     "options": [
+      "at ten",
+      "at nine",
+      "at night"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did they throw away?",
+     "options": [
+      "old chairs and a broken radio",
+      "the tapes",
+      "a bag of photos"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Līna send Ṭāriq?",
+     "options": [
+      "a tape",
+      "a voice note",
+      "a photo of the box"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is written on the tapes?",
+     "options": [
+      "years and names of bus stops",
+      "names of songs",
+      "prices"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Abu Ṭāriq do with the box?",
+     "options": [
+      "He took it upstairs.",
+      "He put it with the rubbish.",
+      "He gave it to Ṭāriq."
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-10-t2",
+   "title": "Jūd's voice note: four labels",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "إيمّا! أَنا جود، بِغُرْفْتي. الْعُلْبة تَحْت تَخْتي.",
+      "tr": "Ēmma! ana Jūd, bi-ghurfti. il-ʕulbe taḥt takhti.",
+      "en": "Emma! It's Jūd, in my room. The box is under my bed.",
+      "s": "Jūd"
+     },
+     {
+      "x": "هادا سِرّ، ماشي؟",
+      "tr": "hāda sirr, māshi?",
+      "en": "It's a secret, OK?",
+      "s": "Jūd"
+     },
+     {
+      "x": "فَتَحْت الْعُلْبة، وْعَدّيت الشَّرايِط: في عِشْرين شَريط.",
+      "tr": "fataḥt il-ʕulbe, w-ʕaddēt ish-sharāyiṭ: fī ʕishrīn sharīṭ.",
+      "en": "I opened the box and counted the tapes: there are twenty tapes.",
+      "s": "Jūd"
+     },
+     {
+      "x": "الشَّرايِط سودا، وْكُلّ شَريط بِعُلْبة زْغيرة.",
+      "tr": "ish-sharāyiṭ sōda, w-kull sharīṭ bi-ʕulbe zghīre.",
+      "en": "The tapes are black, and every tape is in a small box.",
+      "s": "Jūd"
+     }
+    ],
+    [
+     {
+      "x": "عَالْأَوَّل مَكْتوب: أَرْبَعة وْتِسْعين، الْعَبْدَلي.",
+      "tr": "ʕal-ʔawwal maktūb: arbaʕa w-tisʕīn, il-ʕAbdali.",
+      "en": "On the first it says: 94, Abdali.",
+      "s": "Jūd"
+     },
+     {
+      "x": "عَالتّاني: سِتّة وْتِسْعين، صْويلِح.",
+      "tr": "ʕat-tāni: sitte w-tisʕīn, Ṣwēliḥ.",
+      "en": "On the second: 96, Ṣweileh.",
+      "s": "Jūd"
+     },
+     {
+      "x": "عَالتّالِت: تِسْعة وْتَمانين، السَّلْط.",
+      "tr": "ʕat-tālit: tisʕa w-tamānīn, is-Salṭ.",
+      "en": "On the third: 89, as-Salt.",
+      "s": "Jūd"
+     },
+     {
+      "x": "وْعَالْآخِر مَكْتوب بَسّ: السَّلْط، الْخَميس.",
+      "tr": "w-ʕal-ākhir maktūb bass: is-Salṭ, il-khamīs.",
+      "en": "And on the last it only says: as-Salt, Thursday.",
+      "s": "Jūd"
+     }
+    ],
+    [
+     {
+      "x": "الْخَطّ قَديم، وِالْوَرَق أَصْفَر.",
+      "tr": "il-khaṭṭ ʔadīm, w-il-waraʔ aṣfar.",
+      "en": "The handwriting is old, and the paper is yellow.",
+      "s": "Jūd"
+     },
+     {
+      "x": "مين كَتَب عَالشَّرايِط؟ جِدّو؟",
+      "tr": "mīn katab ʕash-sharāyiṭ? jiddo?",
+      "en": "Who wrote on the tapes? Grandpa?",
+      "s": "Jūd"
+     },
+     {
+      "x": "بِدّي أَسْمَع الشَّرايِط! بَسّ ما عِنّا مْسَجِّل.",
+      "tr": "biddi asmaʕ ish-sharāyiṭ! bass mā ʕinna msajjil.",
+      "en": "I want to listen to the tapes! But we haven't got a cassette player.",
+      "s": "Jūd"
+     },
+     {
+      "x": "يَلّا، تِصْبَحي عَلى خير!",
+      "tr": "yalla, tiṣbaḥi ʕala khēr!",
+      "en": "OK, good night!",
+      "s": "Jūd"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "سِرّ",
+     "tr": "sirr",
+     "en": "a secret"
+    },
+    {
+     "x": "عَدّيت",
+     "tr": "ʕaddēt",
+     "en": "I counted"
+    },
+    {
+     "x": "عَالْأَوَّل",
+     "tr": "ʕal-ʔawwal",
+     "en": "on the first (one)"
+    },
+    {
+     "x": "عَالْآخِر",
+     "tr": "ʕal-ākhir",
+     "en": "on the last (one)"
+    },
+    {
+     "x": "الْخَطّ",
+     "tr": "il-khaṭṭ",
+     "en": "the handwriting"
+    },
+    {
+     "x": "مْسَجِّل",
+     "tr": "msajjil",
+     "en": "a cassette player"
+    },
+    {
+     "x": "تِصْبَحي عَلى خير",
+     "tr": "tiṣbaḥi ʕala khēr",
+     "en": "good night (to a woman)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the box now?",
+     "options": [
+      "in the storeroom",
+      "under Jūd's bed",
+      "with the rubbish"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many tapes are there?",
+     "options": [
+      "twelve",
+      "ten",
+      "twenty"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the first tape say?",
+     "options": [
+      "94, Abdali",
+      "96, Ṣweileh",
+      "89, as-Salt"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the last tape say?",
+     "options": [
+      "Abdali, Friday",
+      "as-Salt, Thursday",
+      "nothing"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why can't Jūd listen to the tapes?",
+     "options": [
+      "The tapes are broken.",
+      "Her grandfather took them.",
+      "They haven't got a cassette player."
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-10-h1",
+   "title": "Hāla's long day",
+   "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Hāla tells her husband Ṭāriq about her day.",
+   "paras": [
+    [
+     {
+      "x": "هالة، مْبارِح رْجِعْتي مِتْأَخّْرة. شو صار؟",
+      "tr": "Hāla, mbāriḥ rjiʕti mitʔakhkhre. shū ṣār?",
+      "en": "Hāla, yesterday you came back late. What happened?",
+      "s": "Ṭāriq"
+     },
+     {
+      "x": "يا طارِق، يوم طَويل!",
+      "tr": "yā Ṭāriʔ, yōm ṭawīl!",
+      "en": "Oh Ṭāriq, a long day!",
+      "s": "Hāla"
+     },
+     {
+      "x": "أَوَّل إِشي رُحْت عَالصَّيْدَلِيّة، وْشُفْت لينا.",
+      "tr": "awwal ishi ruḥt ʕaṣ-ṣaydaliyye, w-shuft Līna.",
+      "en": "First I went to the pharmacy, and saw Līna.",
+      "s": "Hāla"
+     },
+     {
+      "x": "اشْتَريت دَوا لَأَبو طارِق، وْشْرِبْنا قَهْوة.",
+      "tr": "ishtarēt dawa la-ʔAbu Ṭāriʔ, w-shribna ʔahwe.",
+      "en": "I bought medicine for Abu Ṭāriq, and we had a coffee.",
+      "s": "Hāla"
+     },
+     {
+      "x": "بَعْدين رُحْت عَالْمَدْرَسة بِالْباص.",
+      "tr": "baʕdēn ruḥt ʕal-madrase bil-bāṣ.",
+      "en": "Then I went to school by bus.",
+      "s": "Hāla"
+     },
+     {
+      "x": "السّاعة عَشَرة إِجَت إِمّ سامي، وْحَكَت مَعي شْوَيّ.",
+      "tr": "is-sāʕa ʕashara ijat Imm Sāmi, w-ḥakat maʕi shwayy.",
+      "en": "At ten Sāmi's mother came, and talked with me a bit.",
+      "s": "Hāla"
+     }
+    ],
+    [
+     {
+      "x": "وْبَعْدين؟",
+      "tr": "w-baʕdēn?",
+      "en": "And then?",
+      "s": "Ṭāriq"
+     },
+     {
+      "x": "بَعْدين، فَجْأة، إِجَت بِسّة عَالصَّفّ!",
+      "tr": "baʕdēn, fajʔa, ijat bisse ʕaṣ-ṣaff!",
+      "en": "Then, suddenly, a cat came into the classroom!",
+      "s": "Hāla"
+     },
+     {
+      "x": "الْوْلاد ضِحْكوا كْتير.",
+      "tr": "il-wlād ḍiḥku ktīr.",
+      "en": "The children laughed a lot.",
+      "s": "Hāla"
+     },
+     {
+      "x": "وْشو صار بِالْآخِر؟",
+      "tr": "w-shū ṣār bil-ʔākhir?",
+      "en": "And what happened in the end?",
+      "s": "Ṭāriq"
+     },
+     {
+      "x": "بِالْآخِر الْمُديرة أَخْدَت الْبِسّة لَبَرّا.",
+      "tr": "bil-ʔākhir il-mudīre akhdat il-bisse la-barra.",
+      "en": "In the end the head teacher took the cat outside.",
+      "s": "Hāla"
+     },
+     {
+      "x": "وْبَعْد الْمَدْرَسة رُحْت عَالسّوق، وْرْجِعْت السّاعة سَبْعة.",
+      "tr": "w-baʕd il-madrase ruḥt ʕas-sūʔ, w-rjiʕt is-sāʕa sabʕa.",
+      "en": "And after school I went to the market, and came back at seven.",
+      "s": "Hāla"
+     },
+     {
+      "x": "يَعْطيكي الْعافْية يا هالة.",
+      "tr": "yaʕṭīki il-ʕāfye yā Hāla.",
+      "en": "Well done, Hāla, you must be tired.",
+      "s": "Ṭāriq"
+     },
+     {
+      "x": "اللَّه يْعافيك.",
+      "tr": "alla yʕāfīk.",
+      "en": "Thank you.",
+      "s": "Hāla"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "دَوا",
+     "tr": "dawa",
+     "en": "medicine"
+    },
+    {
+     "x": "مَعي",
+     "tr": "maʕi",
+     "en": "with me"
+    },
+    {
+     "x": "بِسّة",
+     "tr": "bisse",
+     "en": "a cat"
+    },
+    {
+     "x": "الصَّفّ",
+     "tr": "iṣ-ṣaff",
+     "en": "the classroom, the class"
+    },
+    {
+     "x": "ضِحْكوا",
+     "tr": "ḍiḥku",
+     "en": "they laughed"
+    },
+    {
+     "x": "الْمُديرة",
+     "tr": "il-mudīre",
+     "en": "the head teacher (a woman)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where did Hāla go first?",
+     "options": [
+      "to the school",
+      "to the pharmacy",
+      "to the market"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did she buy there?",
+     "options": [
+      "medicine for Abu Ṭāriq",
+      "coffee",
+      "bread"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did she go to school?",
+     "options": [
+      "by taxi",
+      "with Līna",
+      "by bus"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who came at ten?",
+     "options": [
+      "Līna",
+      "Sāmi's mother",
+      "Ṭāriq"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happened suddenly?",
+     "options": [
+      "A cat came into the classroom.",
+      "Sāmi's mother came back.",
+      "The bus came late."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened in the end?",
+     "options": [
+      "The children took the cat home.",
+      "Hāla took the cat home.",
+      "The head teacher took the cat outside."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When did Hāla come home?",
+     "options": [
+      "at seven",
+      "at ten",
+      "at six"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-10-d",
+   "title": "Yesterday and last week",
+   "lines": [
+    {
+     "x": "مْبارِح رُحْت عَالسّوق مَع لينا.",
+     "tr": "mbāriḥ ruḥt ʕas-sūʔ maʕ Līna.",
+     "en": "Yesterday I went to the market with Līna."
+    },
+    {
+     "x": "شو عْمِلْتي الْأُسْبوع الْماضي؟",
+     "tr": "shū ʕmilti il-ʔusbūʕ il-māḍi?",
+     "en": "What did you do last week? (to a woman)"
+    },
+    {
+     "x": "خالِد إِجا مِن إِرْبِد قَبْل يومين.",
+     "tr": "Khālid ija min Irbid ʔabl yōmēn.",
+     "en": "Khālid came from Irbid two days ago."
+    },
+    {
+     "x": "شْرِبْنا شاي وْحَكينا كْتير.",
+     "tr": "shribna shāy w-ḥakēna ktīr.",
+     "en": "We drank tea and talked a lot."
+    },
+    {
+     "x": "إيمّا كَتْبَت لَأَهْلْها مْبارِح.",
+     "tr": "Ēmma katbat la-ʔahlha mbāriḥ.",
+     "en": "Emma wrote to her family yesterday."
+    },
+    {
+     "x": "الْكُلّ إِجوا السّاعة تِسْعة.",
+     "tr": "il-kull iju is-sāʕa tisʕa.",
+     "en": "Everyone came at nine."
+    },
+    {
+     "x": "هِيِّ نامَت بَكّير، وْأَنا نِمْت مِتْأَخِّر.",
+     "tr": "hiyye nāmat bakkīr, w-ʔana nimt mitʔakhkhir.",
+     "en": "She went to sleep early, and I went to sleep late."
+    },
+    {
+     "x": "شو صار؟ لينا إِجَت فَجْأة.",
+     "tr": "shū ṣār? Līna ijat fajʔa.",
+     "en": "What happened? Līna came suddenly."
+    },
+    {
+     "x": "أَوَّل إِشي فَتَحْنا الشُّبّاك.",
+     "tr": "awwal ishi fataḥna ish-shubbāk.",
+     "en": "First we opened the window."
+    },
+    {
+     "x": "بِالْآخِر اشْتَروا رادْيو جْديد.",
+     "tr": "bil-ʔākhir ishtaru rādyo jdīd.",
+     "en": "In the end they bought a new radio."
+    },
+    {
+     "x": "سِمْعوا صوت حِلو بِالرّادْيو.",
+     "tr": "simʕu ṣōt ḥilu bir-rādyo.",
+     "en": "They heard a nice voice on the radio."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-10-tr",
+   "title": "Jūd's room",
+   "intro": "Hāla writes to Līna about last week.",
+   "lines": [
+    {
+     "en": "Last week Ṭāriq and I worked in Jūd's room.",
+     "x": "الْأُسْبوع الْماضي أَنا وْطارِق اشْتَغَلْنا بِغُرْفِة جود.",
+     "tr": "il-ʔusbūʕ il-māḍi ana w-Ṭāriʔ ishtaghalna bi-ghurfit Jūd.",
+     "alts": [
+      "الْأُسْبوع الْماضي اشْتَغَلْنا أَنا وْطارِق بِغُرْفِة جود."
+     ],
+     "altsTr": [
+      "il-ʔusbūʕ il-māḍi ishtaghalna ana w-Ṭāriʔ bi-ghurfit Jūd."
+     ]
+    },
+    {
+     "en": "First we opened an old box.",
+     "x": "أَوَّل إِشي فَتَحْنا صَنْدوق قَديم.",
+     "tr": "awwal ishi fataḥna ṣandūʔ ʔadīm.",
+     "alts": [
+      "أَوَّل إِشي فَتَحْنا عُلْبة قَديمة."
+     ],
+     "altsTr": [
+      "awwal ishi fataḥna ʕulbe ʔadīme."
+     ]
+    },
+    {
+     "en": "We found paper and dust in the box.",
+     "x": "لَقينا وَرَق وْغَبْرة بِالصَّنْدوق.",
+     "tr": "laʔēna waraʔ w-ghabra biṣ-ṣandūʔ.",
+     "alts": [
+      "لَقينا وَرَق وْغَبْرة بِالْعُلْبة."
+     ],
+     "altsTr": [
+      "laʔēna waraʔ w-ghabra bil-ʕulbe."
+     ]
+    },
+    {
+     "en": "We threw away the old paper.",
+     "x": "كَبّينا الْوَرَق الْقَديم.",
+     "tr": "kabbēna il-waraʔ il-ʔadīm."
+    },
+    {
+     "en": "Then Jūd found a photo of Ṭāriq from long ago.",
+     "x": "بَعْدين جود لَقَت صورة لَطارِق مِن زَمان.",
+     "tr": "baʕdēn Jūd laʔat ṣūra la-Ṭāriʔ min zamān.",
+     "alts": [
+      "بَعْدين جود لَقَت صورِة طارِق مِن زَمان."
+     ],
+     "altsTr": [
+      "baʕdēn Jūd laʔat ṣūrit Ṭāriʔ min zamān."
+     ]
+    },
+    {
+     "en": "In the end we bought Jūd a new bed.",
+     "x": "بِالْآخِر اشْتَرينا تَخْت جْديد لَجود.",
+     "tr": "bil-ʔākhir ishtarēna takht jdīd la-Jūd."
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-10-b",
+   "title": "A weekend in Irbid",
+   "sents": [
+    {
+     "x": "الْأُسْبوع الْماضي رُحْت لَإِرْبِد يوم الْخَميس.",
+     "tr": "il-ʔusbūʕ il-māḍi ruḥt la-ʔIrbid yōm il-khamīs.",
+     "en": "Last week I went to Irbid on Thursday."
+    },
+    {
+     "x": "زُرْت صاحْبْتي، وْنِمْت عِنْدْها.",
+     "tr": "zurt ṣāḥbti, w-nimt ʕindha.",
+     "en": "I visited my friend, and slept at her place."
+    },
+    {
+     "x": "صاحْبْتي مُمَرِّضة بِمُسْتَشْفى بِإِرْبِد.",
+     "tr": "ṣāḥbti mumarriḍa bi-mustashfa bi-ʔIrbid.",
+     "en": "My friend is a nurse at a hospital in Irbid."
+    },
+    {
+     "x": "يوم الْجُمْعة الصُّبْح رُحْنا عَالسّوق.",
+     "tr": "yōm il-jumʕa iṣ-ṣubḥ ruḥna ʕas-sūʔ.",
+     "en": "On Friday morning we went to the market."
+    },
+    {
+     "x": "بَعْدين أَهْلْها إِجوا عَالْغَدا.",
+     "tr": "baʕdēn ahlha iju ʕal-ghada.",
+     "en": "Then her family came for lunch."
+    },
+    {
+     "x": "إِمّْها طَبْخَت كْتير، وْأَكَلْنا كْتير!",
+     "tr": "immha ṭabkhat ktīr, w-ʔakalna ktīr!",
+     "en": "Her mother cooked a lot, and we ate a lot!"
+    },
+    {
+     "x": "بَعْدين شْرِبْنا قَهْوة، وْسْمِعْنا الرّادْيو.",
+     "tr": "baʕdēn shribna ʔahwe, w-smiʕna ir-rādyo.",
+     "en": "Then we drank coffee, and listened to the radio."
+    },
+    {
+     "x": "يوم السَّبْت رْجِعْت لَعَمّان بِالْباص.",
+     "tr": "yōm is-sabt rjiʕt la-ʕammān bil-bāṣ.",
+     "en": "On Saturday I came back to Amman by bus."
+    },
+    {
+     "x": "إِرْبِد حِلْوة، بَسّ عَمّان أَكْبَر.",
+     "tr": "Irbid ḥilwe, bass ʕammān akbar.",
+     "en": "Irbid is nice, but Amman is bigger."
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-10-sc",
+   "title": "Ṭāriq phones",
+   "speaker": "Ṭāriq",
+   "brief": "You are Emma. In the evening Ṭāriq phones you: he was at work all day and wants to know what happened in the storeroom. Talk to him as to a man.",
+   "turns": [
+    {
+     "npc": "مَرْحَبا إيمّا! أَنا طارِق. شو صار الْيوم بِالْمَخْزَن؟",
+     "npcEn": "Hello Emma! It's Ṭāriq. What happened in the storeroom today?",
+     "tr": "marḥaba Ēmma! ana Ṭāriʔ. shū ṣār il-yōm bil-makhzan?",
+     "intent": "Say hello, and say you opened the storeroom with Abu Ṭāriq in the morning.",
+     "accept": [
+      "أَهْلين طارِق! فَتَحْنا الْمَخْزَن مَع أَبو طارِق الصُّبْح.",
+      "مَرْحَبا طارِق! الصُّبْح فَتَحْنا الْمَخْزَن، أَنا وْأَبو طارِق.",
+      "أَهْلين! أَبو طارِق فَتَح الْمَخْزَن الصُّبْح، وْأَنا ساعَدْت."
+     ],
+     "acceptTr": [
+      "ahlēn Ṭāriʔ! fataḥna il-makhzan maʕ Abu Ṭāriʔ iṣ-ṣubḥ.",
+      "marḥaba Ṭāriʔ! iṣ-ṣubḥ fataḥna il-makhzan, ana w-ʔAbu Ṭāriʔ.",
+      "ahlēn! Abu Ṭāriʔ fataḥ il-makhzan iṣ-ṣubḥ, w-ʔana sāʕadt."
+     ],
+     "require": [
+      {
+       "label": "opened: fataḥna or fataḥ",
+       "type": "contains",
+       "any": [
+        "فَتَحْنا",
+        "فَتَح"
+       ]
+      },
+      {
+       "label": "the storeroom: il-makhzan",
+       "type": "contains",
+       "any": [
+        "مَخْزَن"
+       ]
+      },
+      {
+       "label": "in the morning: iṣ-ṣubḥ",
+       "type": "contains",
+       "any": [
+        "الصُّبْح"
+       ]
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "وْمين إِجا؟ لينا إِجَت؟",
+     "npcEn": "And who came? Did Līna come?",
+     "tr": "w-mīn ija? Līna ijat?",
+     "intent": "Say yes: Līna came at ten, and Jūd came too.",
+     "accept": [
+      "آه، لينا إِجَت السّاعة عَشَرة، وْجود كَمان.",
+      "آه، إِجَت السّاعة عَشَرة، وْجود نِزْلَت كَمان.",
+      "آه، لينا إِجَت السّاعة عَشَرة. وْجود إِجَت كَمان."
+     ],
+     "acceptTr": [
+      "ā, Līna ijat is-sāʕa ʕashara, w-Jūd kamān.",
+      "ā, ijat is-sāʕa ʕashara, w-Jūd nizlat kamān.",
+      "ā, Līna ijat is-sāʕa ʕashara. w-Jūd ijat kamān."
+     ],
+     "require": [
+      {
+       "label": "she came: ijat",
+       "type": "contains",
+       "any": [
+        "إِجَت"
+       ]
+      },
+      {
+       "label": "at ten: ʕashara",
+       "type": "contains",
+       "any": [
+        "عَشَرة"
+       ]
+      },
+      {
+       "label": "Jūd",
+       "type": "contains",
+       "any": [
+        "جود"
+       ]
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "طَيِّب. وْشو لَقيتوا بِالْمَخْزَن؟",
+     "npcEn": "OK. And what did you find in the storeroom?",
+     "tr": "ṭayyib. w-shū laʔētu bil-makhzan?",
+     "intent": "Say you found a box full of tapes.",
+     "accept": [
+      "لَقيت عُلْبة مَلْيانة شَرايِط.",
+      "لَقينا عُلْبة مَلْيانة شَرايِط قَديمة.",
+      "أَنا لَقيت صَنْدوق مَلْيان شَرايِط!"
+     ],
+     "acceptTr": [
+      "laʔēt ʕulbe malyāne sharāyiṭ.",
+      "laʔēna ʕulbe malyāne sharāyiṭ ʔadīme.",
+      "ana laʔēt ṣandūʔ malyān sharāyiṭ!"
+     ],
+     "require": [
+      {
+       "label": "found: laʔēt or laʔēna",
+       "type": "contains",
+       "any": [
+        "لَقيت",
+        "لَقينا"
+       ]
+      },
+      {
+       "label": "tapes: sharāyiṭ",
+       "type": "contains",
+       "any": [
+        "شَرايِط",
+        "شَريط"
+       ]
+      },
+      {
+       "label": "full: malyān, malyāne",
+       "type": "contains",
+       "any": [
+        "مَلْيان",
+        "مَلْيانة"
+       ]
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "شَرايِط؟! وْأَبوي شو قال؟",
+     "npcEn": "Tapes?! And what did my father say?",
+     "tr": "sharāyiṭ?! w-ʔabūy shū ʔāl?",
+     "intent": "Say he said it's old stuff, and he threw the box away.",
+     "accept": [
+      "قال: إِشي قَديم. وْكَبّ الْعُلْبة مَع الزّْبالة.",
+      "قال: إِشي قَديم، وَلا إِشي. وْبَعْدين كَبّ الْعُلْبة.",
+      "قال إِشي قَديم، وْكَبّ الْعُلْبة."
+     ],
+     "acceptTr": [
+      "ʔāl: ishi ʔadīm. w-kabb il-ʕulbe maʕ iz-zbāle.",
+      "ʔāl: ishi ʔadīm, wala ishi. w-baʕdēn kabb il-ʕulbe.",
+      "ʔāl ishi ʔadīm, w-kabb il-ʕulbe."
+     ],
+     "require": [
+      {
+       "label": "he said: ʔāl",
+       "type": "contains",
+       "any": [
+        "قال"
+       ]
+      },
+      {
+       "label": "old: ʔadīm",
+       "type": "contains",
+       "any": [
+        "قَديم"
+       ]
+      },
+      {
+       "label": "he threw it away: kabb",
+       "type": "contains",
+       "any": [
+        "كَبّ",
+        "وْكَبّ",
+        "حَطّ",
+        "وْحَطّ"
+       ]
+      }
+     ],
+     "free": true
+    },
+    {
+     "npc": "طَيِّب يا إيمّا، شُكْرا. يَعْطيكي الْعافْية!",
+     "npcEn": "OK Emma, thanks. Well done today, you must be tired!",
+     "tr": "ṭayyib yā Ēmma, shukran. yaʕṭīki il-ʕāfye!",
+     "intent": "Answer him, and say goodbye.",
+     "accept": [
+      "اللَّه يْعافيك! مَع السَّلامة.",
+      "اللَّه يْعافيك يا طارِق. مَع السَّلامة.",
+      "اللَّه يْعافيك! يَلّا، مَع السَّلامة."
+     ],
+     "acceptTr": [
+      "alla yʕāfīk! maʕ is-salāme.",
+      "alla yʕāfīk yā Ṭāriʔ. maʕ is-salāme.",
+      "alla yʕāfīk! yalla, maʕ is-salāme."
+     ],
+     "require": [
+      {
+       "label": "the reply: alla yʕāfīk",
+       "type": "contains",
+       "any": [
+        "يْعافيك"
+       ]
+      },
+      {
+       "label": "goodbye: maʕ is-salāme",
+       "type": "contains",
+       "any": [
+        "مَع السَّلامة"
+       ]
+      },
+      {
+       "label": "to a man: yʕāfīk, not yʕāfīki",
+       "type": "none",
+       "any": [
+        "يْعافيكي"
+       ]
+      }
+     ],
+     "free": true
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-10-k",
+   "title": "Yesterday, and a bad morning",
+   "brief": "Answer Līna and Khālid about yesterday and last week. Then you get to the café late, and Līna asks what happened: tell her. One or two sentences each are enough.",
+   "prompts": [
+    {
+     "x": "شو عْمِلْتي مْبارِح؟",
+     "tr": "shū ʕmilti mbāriḥ?",
+     "en": "What did you do yesterday? (to a woman)",
+     "s": "Līna",
+     "hints": [
+      "مْبارِح ..."
+     ],
+     "hintsTr": [
+      "mbāriḥ ..."
+     ],
+     "model": [
+      {
+       "x": "مْبارِح رُحْت عَالشُّغْل، وْبِاللّيل دَرَسْت عَرَبي.",
+       "tr": "mbāriḥ ruḥt ʕash-shughl, w-bil-lēl darast ʕarabi.",
+       "en": "Yesterday I went to work, and at night I studied Arabic."
+      }
+     ],
+     "model2": [
+      {
+       "x": "اشْتَغَلْت كْتير، وْبَعْدين نِمْت بَكّير.",
+       "tr": "ishtaghalt ktīr, w-baʕdēn nimt bakkīr.",
+       "en": "I worked a lot, and then I went to sleep early."
+      }
+     ]
+    },
+    {
+     "x": "وين رُحْت يوم الْجُمْعة؟",
+     "tr": "wēn ruḥt yōm il-jumʕa?",
+     "en": "Where did you go on Friday? (to a man)",
+     "s": "Khālid",
+     "hints": [
+      "رُحْت ..."
+     ],
+     "hintsTr": [
+      "ruḥt ..."
+     ],
+     "model": [
+      {
+       "x": "رُحْت عَالسّوق مَع أَهْلي.",
+       "tr": "ruḥt ʕas-sūʔ maʕ ahli.",
+       "en": "I went to the market with my family."
+      }
+     ],
+     "model2": [
+      {
+       "x": "زُرْت صاحْبي بِإِرْبِد.",
+       "tr": "zurt ṣāḥbi bi-ʔIrbid.",
+       "en": "I visited my friend in Irbid."
+      }
+     ]
+    },
+    {
+     "x": "مين شُفْتي الْأُسْبوع الْماضي؟",
+     "tr": "mīn shufti il-ʔusbūʕ il-māḍi?",
+     "en": "Who did you see last week? (to a woman)",
+     "s": "Līna",
+     "hints": [
+      "شُفْت ..."
+     ],
+     "hintsTr": [
+      "shuft ..."
+     ],
+     "model": [
+      {
+       "x": "شُفْت أُخْتي وْصاحْبْتي.",
+       "tr": "shuft ukhti w-ṣāḥbti.",
+       "en": "I saw my sister and my friend."
+      }
+     ],
+     "model2": [
+      {
+       "x": "شُفْت خالِد بِالْقَهْوة.",
+       "tr": "shuft Khālid bil-ʔahwe.",
+       "en": "I saw Khālid at the café."
+      }
+     ]
+    },
+    {
+     "x": "شو اشْتَريت الْأُسْبوع الْماضي؟",
+     "tr": "shū ishtarēt il-ʔusbūʕ il-māḍi?",
+     "en": "What did you buy last week? (to a man)",
+     "s": "Khālid",
+     "hints": [
+      "اشْتَريت ..."
+     ],
+     "hintsTr": [
+      "ishtarēt ..."
+     ],
+     "model": [
+      {
+       "x": "اشْتَريت كُرْسي جْديد لَلْبيت.",
+       "tr": "ishtarēt kursi jdīd lal-bēt.",
+       "en": "I bought a new chair for the house."
+      }
+     ],
+     "model2": [
+      {
+       "x": "اشْتَريت خُبْز وْجِبْنة وْشاي.",
+       "tr": "ishtarēt khubz w-jibne w-shāy.",
+       "en": "I bought bread, cheese and tea."
+      }
+     ]
+    },
+    {
+     "x": "إيمّا، إِنْتي مِتْأَخّْرة! شو صار؟",
+     "tr": "Ēmma, inti mitʔakhkhre! shū ṣār?",
+     "en": "Emma, you're late! What happened? (to a woman)",
+     "s": "Līna",
+     "hints": [
+      "صْحيت ..."
+     ],
+     "hintsTr": [
+      "ṣḥīt ..."
+     ],
+     "model": [
+      {
+       "x": "صْحيت مِتْأَخّْرة، وِالْباص راح.",
+       "tr": "ṣḥīt mitʔakhkhre, w-il-bāṣ rāḥ.",
+       "en": "I woke up late, and the bus left."
+      }
+     ],
+     "model2": [
+      {
+       "x": "نِمْت مِتْأَخّْرة مْبارِح، وْصْحيت السّاعة تِسْعة.",
+       "tr": "nimt mitʔakhkhre mbāriḥ, w-ṣḥīt is-sāʕa tisʕa.",
+       "en": "I went to sleep late yesterday, and woke up at nine."
+      }
+     ]
+    },
+    {
+     "x": "وْبَعْدين؟ شو عْمِلْتي؟",
+     "tr": "w-baʕdēn? shū ʕmilti?",
+     "en": "And then? What did you do? (to a woman)",
+     "s": "Līna",
+     "hints": [
+      "بَعْدين ...",
+      "بِالْآخِر ..."
+     ],
+     "hintsTr": [
+      "baʕdēn ...",
+      "bil-ʔākhir ..."
+     ],
+     "model": [
+      {
+       "x": "بَعْدين رُحْت بِالتَّكْسي.",
+       "tr": "baʕdēn ruḥt bit-taksi.",
+       "en": "Then I went by taxi."
+      }
+     ],
+     "model2": [
+      {
+       "x": "بِالْآخِر خالِد إِجا بِالسَّيّارة.",
+       "tr": "bil-ʔākhir Khālid ija bis-sayyāra.",
+       "en": "In the end Khālid came by car."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask Līna where she went yesterday.",
+     "hints": [
+      "وين ..."
+     ],
+     "hintsTr": [
+      "wēn ..."
+     ],
+     "model": [
+      {
+       "x": "وين رُحْتي مْبارِح؟",
+       "tr": "wēn ruḥti mbāriḥ?",
+       "en": "Where did you go yesterday? (to a woman)"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask Līna who came to the pharmacy this morning.",
+     "hints": [
+      "مين ..."
+     ],
+     "hintsTr": [
+      "mīn ..."
+     ],
+     "model": [
+      {
+       "x": "مين إِجا عَالصَّيْدَلِيّة الصُّبْح؟",
+       "tr": "mīn ija ʕaṣ-ṣaydaliyye iṣ-ṣubḥ?",
+       "en": "Who came to the pharmacy this morning?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-10-w1",
+   "title": "A reply to Līna",
+   "prompt": "In the evening Līna writes to you: \"Emma, I left at four. What happened after that? Did Dad say anything?\" Reply: say what you did after she left, and what you saw.",
+   "minWords": 30,
+   "maxWords": 80,
+   "plan": [
+    "Say hello to Līna",
+    "What you did after she left: baʕdēn ...",
+    "Where Abu Ṭāriq went",
+    "What you saw: shuft ...",
+    "In the end: bil-ʔākhir ..."
+   ],
+   "checks": [
+    {
+     "label": "what you did (ruḥt, rjiʕt, kabbēna ...)",
+     "type": "contains",
+     "any": [
+      "رُحْت",
+      "شُفْت",
+      "رْجِعْت",
+      "عْمِلْت",
+      "شْرِبْت",
+      "نِمْت",
+      "لَقيت",
+      "كَبّيت",
+      "اشْتَريت",
+      "كَبّينا",
+      "قُمْت",
+      "أَكَلْت",
+      "حَكيت",
+      "سْمِعْت",
+      "اشْتَغَلْت",
+      "كَتَبْت",
+      "جيت",
+      "زُرْت",
+      "دَرَسْت",
+      "صْحيت"
+     ]
+    },
+    {
+     "label": "what you saw: shuft",
+     "type": "contains",
+     "any": [
+      "شُفْت"
+     ]
+    },
+    {
+     "label": "then: baʕdēn",
+     "type": "contains",
+     "any": [
+      "بَعْدين"
+     ]
+    },
+    {
+     "label": "at least four sentences",
+     "type": "minSentences",
+     "n": 4
+    }
+   ],
+   "model": "أَهْلين يا لينا! بَعْدين كَبّينا الْوَرَق الْقَديم. أَبو طارِق طِلِع فوق، وْأَنا رْجِعْت عَلى شَقّْتي. شْرِبْت شاي، وْنِمْت شْوَيّ. الْعَصْر شُفْت أَبو طارِق عَالدَّرَج. قال: كُلّ إِشي تَمام. بِالْآخِر أَكَلْت مَع إِمّ طارِق.",
+   "modelTr": "ahlēn yā Līna! baʕdēn kabbēna il-waraʔ il-ʔadīm. Abu Ṭāriʔ ṭiliʕ fōʔ, w-ʔana rjiʕt ʕala shaʔʔti. shribt shāy, w-nimt shwayy. il-ʕaṣr shuft Abu Ṭāriʔ ʕad-daraj. ʔāl: kull ishi tamām. bil-ʔākhir akalt maʕ Imm Ṭāriʔ."
+  },
+  {
+   "id": "a1-10-w2",
+   "title": "My day yesterday",
+   "prompt": "Write what you did yesterday in six lines, in order.",
+   "minWords": 30,
+   "maxWords": 80,
+   "plan": [
+    "When you got up: ʔumt ...",
+    "First: awwal ishi ...",
+    "Then: baʕdēn ... (two or three things)",
+    "Who you saw or talked to",
+    "In the end: bil-ʔākhir ..."
+   ],
+   "checks": [
+    {
+     "label": "first: awwal ishi",
+     "type": "contains",
+     "any": [
+      "أَوَّل"
+     ]
+    },
+    {
+     "label": "then: baʕdēn",
+     "type": "contains",
+     "any": [
+      "بَعْدين"
+     ]
+    },
+    {
+     "label": "in the end: bil-ʔākhir",
+     "type": "contains",
+     "any": [
+      "بِالْآخِر"
+     ]
+    },
+    {
+     "label": "at least six sentences",
+     "type": "minSentences",
+     "n": 6
+    }
+   ],
+   "model": "مْبارِح قُمْت السّاعة سَبْعة. أَوَّل إِشي شْرِبْت قَهْوة وْأَكَلْت خُبْز وْجِبْنة. بَعْدين رُحْت عَالشُّغْل بِالْباص. اشْتَغَلْت كْتير، وْحَكيت مَع خالِد. الْعَصْر اشْتَريت شاي مِن السّوق. بِالْآخِر رْجِعْت عَالْبيت، وْنِمْت بَكّير.",
+   "modelTr": "mbāriḥ ʔumt is-sāʕa sabʕa. awwal ishi shribt ʔahwe w-ʔakalt khubz w-jibne. baʕdēn ruḥt ʕash-shughl bil-bāṣ. ishtaghalt ktīr, w-ḥakēt maʕ Khālid. il-ʕaṣr ishtarēt shāy min is-sūʔ. bil-ʔākhir rjiʕt ʕal-bēt, w-nimt bakkīr."
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "lesson": "a1-10-1",
+   "q": "We wrote.",
+   "options": [
+    "كَتَبوا",
+    "كَتَبْتوا",
+    "كَتَبْنا"
+   ],
+   "optionsTr": [
+    "katabu",
+    "katabtu",
+    "katabna"
+   ],
+   "answer": 2,
+   "why": "We = -na."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-1",
+   "q": "هِيِّ ___ قَهْوة. (شِرِب)",
+   "qTr": "hiyye ___ ʔahwe. (shirib)",
+   "x": "شِرْبَت",
+   "tr": "shirbat",
+   "en": "She drank coffee.",
+   "why": "She = -at, and the second i drops: shirbat."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-1",
+   "en": "What did you do yesterday? (to two or more)",
+   "x": "شو عْمِلْتوا مْبارِح؟",
+   "tr": "shū ʕmiltu mbāriḥ?",
+   "alts": [
+    "مْبارِح شو عْمِلْتوا؟"
+   ],
+   "altsTr": [
+    "mbāriḥ shū ʕmiltu?"
+   ],
+   "why": "To two or more: -tu."
+  },
+  {
+   "kind": "fix",
+   "lesson": "a1-10-1",
+   "bad": "مْبارِح بَشْرَب قَهْوة مَع لينا.",
+   "badTr": "mbāriḥ bashrab ʔahwe maʕ Līna.",
+   "x": "مْبارِح شْرِبْت قَهْوة مَع لينا.",
+   "tr": "mbāriḥ shribt ʔahwe maʕ Līna.",
+   "en": "Yesterday I drank coffee with Līna.",
+   "why": "Yesterday: the past, shribt, not the b- present."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-1",
+   "q": "When did they buy a box?",
+   "options": [
+    "yesterday",
+    "two days ago",
+    "last week"
+   ],
+   "answer": 1,
+   "why": "ʔabl yōmēn = two days ago.",
+   "x": "قَبْل يومين اشْتَروا صَنْدوق.",
+   "tr": "ʔabl yōmēn ishtaru ṣandūʔ."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-1",
+   "en": "I found a sheet of paper.",
+   "x": "لَقيت وَرَقة.",
+   "tr": "laʔēt waraʔa.",
+   "alts": [
+    "أَنا لَقيت وَرَقة."
+   ],
+   "altsTr": [
+    "ana laʔēt waraʔa."
+   ],
+   "why": "I found = laʔēt."
+  },
+  {
+   "kind": "fix",
+   "lesson": "a1-10-1",
+   "bad": "هُمِّ كَتَبْتوا كْتير.",
+   "badTr": "humme katabtu ktīr.",
+   "x": "هُمِّ كَتَبوا كْتير.",
+   "tr": "humme katabu ktīr.",
+   "en": "They wrote a lot.",
+   "why": "They = -u: katabu."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-2",
+   "q": "I went home.",
+   "options": [
+    "راح عَالْبيت",
+    "رُحْت عَالْبيت",
+    "رُحْنا عَالْبيت"
+   ],
+   "optionsTr": [
+    "rāḥ ʕal-bēt",
+    "ruḥt ʕal-bēt",
+    "ruḥna ʕal-bēt"
+   ],
+   "answer": 1,
+   "why": "I went = ruḥt."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-2",
+   "q": "أَنا ___ مْبارِح. (إِجا)",
+   "qTr": "ana ___ mbāriḥ. (ija)",
+   "x": "جيت",
+   "tr": "jīt",
+   "en": "I came yesterday.",
+   "why": "I came = jīt."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-2",
+   "en": "They came at ten.",
+   "x": "إِجوا السّاعة عَشَرة.",
+   "tr": "iju is-sāʕa ʕashara.",
+   "alts": [
+    "هُمِّ إِجوا السّاعة عَشَرة."
+   ],
+   "altsTr": [
+    "humme iju is-sāʕa ʕashara."
+   ],
+   "why": "They came = iju."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-2",
+   "q": "Who came suddenly?",
+   "options": [
+    "Mona",
+    "Ṭāriq",
+    "Khālid"
+   ],
+   "answer": 2,
+   "why": "fajʔa ija Khālid = suddenly Khālid came.",
+   "x": "فَجْأة إِجا خالِد، وْبِالْآخِر رُحْنا عَالْقَهْوة.",
+   "tr": "fajʔa ija Khālid, w-bil-ʔākhir ruḥna ʕal-ʔahwe."
+  },
+  {
+   "kind": "fix",
+   "lesson": "a1-10-2",
+   "bad": "أَنا راحَت عَالسّوق.",
+   "badTr": "ana rāḥat ʕas-sūʔ.",
+   "x": "أَنا رُحْت عَالسّوق.",
+   "tr": "ana ruḥt ʕas-sūʔ.",
+   "en": "I went to the market.",
+   "why": "I went = ruḥt; rāḥat is she went."
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-10-2",
+   "en": "Everyone saw the photo.",
+   "x": "الْكُلّ شافوا الصّورة",
+   "tr": "il-kull shāfu iṣ-ṣūra"
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-2",
+   "q": "You came late. (to a woman)",
+   "options": [
+    "جيت مِتْأَخّْرة",
+    "إِجَت مِتْأَخّْرة",
+    "جيتي مِتْأَخّْرة"
+   ],
+   "optionsTr": [
+    "jīt mitʔakhkhre",
+    "ijat mitʔakhkhre",
+    "jīti mitʔakhkhre"
+   ],
+   "answer": 2,
+   "why": "You, to a woman: jīti."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-3",
+   "q": "The room is full of dust.",
+   "options": [
+    "الْغُرْفة مَلْيان غَبْرة",
+    "الْغُرْفة مَلْيانة مِن غَبْرة",
+    "الْغُرْفة مَلْيانة غَبْرة"
+   ],
+   "optionsTr": [
+    "il-ghurfe malyān ghabra",
+    "il-ghurfe malyāne min ghabra",
+    "il-ghurfe malyāne ghabra"
+   ],
+   "answer": 2,
+   "why": "ghurfe is feminine: malyāne, with no word for of."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-3",
+   "q": "الْعُلْبة ___ وَرَق. (مَلْيان)",
+   "qTr": "il-ʕulbe ___ waraʔ. (malyān)",
+   "x": "مَلْيانة",
+   "tr": "malyāne",
+   "en": "The box is full of paper.",
+   "why": "ʕulbe is feminine: malyāne."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-3",
+   "en": "a bag of bread",
+   "x": "كيس خُبْز",
+   "tr": "kīs khubz",
+   "why": "Two nouns together: kīs khubz."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-3",
+   "q": "Where did they go after the market?",
+   "options": [
+    "to the café",
+    "home",
+    "to the clinic"
+   ],
+   "answer": 0,
+   "why": "baʕdēn ʕal-ʔahwe = then to the café.",
+   "x": "أَوَّل إِشي راحوا عَالسّوق، بَعْدين عَالْقَهْوة، وْبِالْآخِر عَالْبيت.",
+   "tr": "awwal ishi rāḥu ʕas-sūʔ, baʕdēn ʕal-ʔahwe, w-bil-ʔākhir ʕal-bēt."
+  },
+  {
+   "kind": "fix",
+   "lesson": "a1-10-3",
+   "bad": "الصَّنْدوق مَلْيان مِن شَرايِط.",
+   "badTr": "iṣ-ṣandūʔ malyān min sharāyiṭ.",
+   "x": "الصَّنْدوق مَلْيان شَرايِط.",
+   "tr": "iṣ-ṣandūʔ malyān sharāyiṭ.",
+   "en": "The box is full of tapes.",
+   "why": "No word for of after malyān."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-3",
+   "en": "What does it say on the door?",
+   "x": "شو مَكْتوب عَالْباب؟",
+   "tr": "shū maktūb ʕal-bāb?",
+   "alts": [
+    "شو مَكْتوب عَلى الْباب؟"
+   ],
+   "altsTr": [
+    "shū maktūb ʕala il-bāb?"
+   ],
+   "why": "shū maktūb? = what does it say?"
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-10-3",
+   "en": "The old radio is broken.",
+   "x": "الرّادْيو الْقَديم خَرْبان",
+   "tr": "ir-rādyo il-ʔadīm kharbān"
+  }
+ ]
+}

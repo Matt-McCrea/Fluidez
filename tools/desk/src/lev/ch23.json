@@ -1,0 +1,1005 @@
+{
+  "id": "a2-11",
+  "band": "A2",
+  "n": 11,
+  "title": "At the clinic",
+  "goal": "Name the body, say what hurts and how you feel, understand a doctor or a pharmacist, and look after someone who is ill.",
+  "canDo": [
+    "Name the parts of the body and say what hurts (rāsi biwajjiʕni)",
+    "Describe symptoms: a fever, a cold, a cough, tiredness",
+    "Understand what a doctor or pharmacist tells you to do and not to do",
+    "Ask how someone is and wish them well (il-ḥamdi lilla ʕas-salāme)",
+    "Get the gist of a Standard Arabic medicine leaflet and explain it in Ammani"
+  ],
+  "lessons": [
+    {
+      "id": "a2-11-l1",
+      "title": "The body",
+      "canDo": "Name the parts of the body, with my, your, his and her.",
+      "intro": "For your own body, people use the possessive endings, not il-: rāsi, my head; īdak, your hand. Most body words are masculine; īd, ijr, ʕēn, dēne and the words in -e are feminine.",
+      "words": [
+        {"x": "راس / روس", "tr": "rās / rūs", "en": "head / heads", "msa": "رَأْس"},
+        {"x": "ضَهْر", "tr": "ḍahr", "en": "back (of the body)", "msa": "ظَهْر"},
+        {"x": "بَطْن / بْطون", "tr": "baṭn / bṭūn", "en": "belly, stomach / bellies", "msa": "بَطْن"},
+        {"x": "إيد / إيدين", "tr": "īd / īdēn", "en": "hand; arm / hands"},
+        {"x": "كِتْف / كْتاف", "tr": "kitf / ktāf", "en": "shoulder / shoulders", "msa": "كِتْف"},
+        {"x": "رَقَبة", "tr": "raʔabe", "en": "neck", "msa": "رَقَبَة"},
+        {"x": "صِدْر", "tr": "ṣidr", "en": "chest", "msa": "صَدْر"},
+        {"x": "سِنّ / سْنان", "tr": "sinn / snān", "en": "tooth / teeth", "msa": "سِنّ"},
+        {"x": "تُمّ", "tr": "tumm", "en": "mouth"},
+        {"x": "لْسان", "tr": "lsān", "en": "tongue", "msa": "لِسَان"},
+        {"x": "إِجْر / إِجْرين", "tr": "ijr / ijrēn", "en": "foot; leg / feet", "msa": "رِجْل"},
+        {"x": "أَنْف", "tr": "anf", "en": "nose", "msa": "أَنْف"},
+        {"x": "دَمّ", "tr": "damm", "en": "blood", "msa": "دَم"},
+        {"x": "دينة", "tr": "dēne", "en": "ear", "msa": "أُذُن"},
+        {"x": "نَعْنَع", "tr": "naʕnaʕ", "en": "mint", "msa": "نَعْنَع"},
+        {"x": "لَمون", "tr": "lamūn", "en": "lemons", "msa": "لَيْمُون"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Body words with my"},
+        {"t": "p", "html": "For your own body, use the endings of bēti and bētak: <b>راسي</b> (rāsi), my head; <b>ضَهْرَك</b> (ḍahrak), your back (to a man)."},
+        {"t": "table", "head": ["Arabic", "Latin", "my ...", "Latin", "English"], "targetCols": [0, 2], "rows": [
+          ["راس", "rās", "راسي", "rāsi", "head"],
+          ["وِجْه", "wijh", "وِجْهي", "wijhi", "face"],
+          ["عين", "ʕēn", "عيني", "ʕēni", "eye (f)"],
+          ["دينة", "dēne", "دينْتي", "dēnti", "ear (f)"],
+          ["أَنْف", "anf", "أَنْفي", "anfi", "nose"],
+          ["تُمّ", "tumm", "تُمّي", "tummi", "mouth"],
+          ["سِنّ", "sinn", "سِنّي", "sinni", "tooth"],
+          ["لْسان", "lsān", "لْساني", "lsāni", "tongue"],
+          ["رَقَبة", "raʔabe", "رَقَبْتي", "raʔabti", "neck (f)"],
+          ["كِتْف", "kitf", "كِتْفي", "kitfi", "shoulder"],
+          ["صِدْر", "ṣidr", "صِدْري", "ṣidri", "chest"],
+          ["ضَهْر", "ḍahr", "ضَهْري", "ḍahri", "back"],
+          ["بَطْن", "baṭn", "بَطْني", "baṭni", "stomach, belly"],
+          ["إيد", "īd", "إيدي", "īdi", "hand; arm (f)"],
+          ["إِجْر", "ijr", "إِجْري", "ijri", "foot; leg (f)"],
+          ["رُكْبة", "rukbe", "رُكْبْتي", "rukbti", "knee (f)"]
+        ]},
+        {"t": "p", "html": "Before an ending, the -e of a feminine word is said -t: <b>رَقَبة</b> (raʔabe), <b>رَقَبْتي</b> (raʔabti), my neck; <b>دينة</b> (dēne), <b>دينْتي</b> (dēnti), my ear."},
+        {"t": "h", "text": "Your, his, her"},
+        {"t": "table", "head": ["", "head", "Latin", "neck", "Latin"], "targetCols": [1, 3], "rows": [
+          ["my", "راسي", "rāsi", "رَقَبْتي", "raʔabti"],
+          ["your (to a man)", "راسَك", "rāsak", "رَقَبْتَك", "raʔabtak"],
+          ["your (to a woman)", "راسِك", "rāsik", "رَقَبْتِك", "raʔabtik"],
+          ["his", "راسُه", "rāso", "رَقَبْتُه", "raʔabto"],
+          ["her", "راسْها", "rāsha", "رَقَبِتْها", "raʔabitha"]
+        ]},
+        {"t": "h", "text": "Two, and more than two"},
+        {"t": "p", "html": "Things that come in twos take -ēn: <b>إيدين</b> (īdēn), hands; <b>إِجْرين</b> (ijrēn), feet, legs. People use them for hands and feet in general. With an ending the n goes: <b>إيديك</b> (īdēk), your hands, as in yislamu īdēk. Any noun can take -ēn for two: <b>سِنّين</b> (sinnēn), two teeth."},
+        {"t": "list", "items": [
+          "<b>روس</b> (rūs): heads",
+          "<b>بْطون</b> (bṭūn): bellies",
+          "<b>كْتاف</b> (ktāf): shoulders",
+          "<b>سْنان</b> (snān): teeth"
+        ]},
+        {"t": "ex", "items": [
+          {"x": "حُطّ إيدَك عَلى صِدْرَك.", "tr": "ḥuṭṭ īdak ʕala ṣidrak.", "en": "Put your hand on your chest. (to a man)"},
+          {"x": "اغْسِلي إيديكي قَبْل الْأَكِل يا جود!", "tr": "ighsili īdēki ʔabl il-ʔakil yā Jūd!", "en": "Wash your hands before eating, Jūd!"},
+          {"x": "أَبو طارِق حَطّ إيدُه عَلى كِتْف طارِق.", "tr": "Abu Ṭāriʔ ḥaṭṭ īdo ʕala kitf Ṭāriʔ.", "en": "Abu Ṭāriq put his hand on Ṭāriq's shoulder."},
+          {"x": "الْوَلَد الزّْغير عِنْدُه سِنّين بَسّ.", "tr": "il-walad iz-zghīr ʕindo sinnēn bass.", "en": "The little boy only has two teeth."},
+          {"x": "جود وِقْعَت عَن الْبِسْكْليت، وْكان في دَمّ عَلى إيدْها.", "tr": "Jūd wiʔʕat ʕan il-bisklēt, w-kān fī damm ʕala īdha.", "en": "Jūd fell off her bike, and there was blood on her hand."},
+          {"x": "شاي بِنَعْنَع وْلَمون، لَو سَمَحْت.", "tr": "shāy bi-naʕnaʕ w-lamūn, law samaḥt.", "en": "Tea with mint and lemon, please."},
+          {"x": "إيمّا، شو في عَلى وِجْهِك؟", "tr": "Ēmma, shū fī ʕala wijhik?", "en": "Emma, what's that on your face?"}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>raʔabeti</i> is wrong: <i>raʔabti</i>.<br><i>ighsil il-īdēn</i> is wrong for wash your hands: <i>ighsil īdēk</i>."}
+      ],
+      "rules": [
+        "Your own body: the endings, not il- (rāsi, īdak, ḍahro)",
+        "Feminine: īd, ijr, ʕēn, dēne, and words in -e; before an ending -e is -t: raʔabti, dēnti",
+        "Two: -ēn (īdēn, ijrēn, sinnēn); with an ending: īdēk",
+        "Plurals: rūs, bṭūn, ktāf, snān"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "My neck.", "options": ["رَقَبْتُه", "الرَّقَبة", "رَقَبْتي"], "optionsTr": ["raʔabto", "ir-raʔabe", "raʔabti"], "answer": 2, "why": "my: raʔabti."},
+            {"q": "Open your mouth, please. (to a woman)", "options": ["افْتَحي تُمِّك، لَو سَمَحْتي.", "افْتَح تُمَّك، لَو سَمَحْت.", "افْتَحي التُّمّ، لَو سَمَحْتي."], "optionsTr": ["iftaḥi tummik, law samaḥti.", "iftaḥ tummak, law samaḥt.", "iftaḥi it-tumm, law samaḥti."], "answer": 0, "why": "To a woman: iftaḥi tummik."},
+            {"q": "How many teeth has the little girl got?", "x": "الْبِنْت الزّْغيرة عِنْدْها أَرْبَع سْنان.", "tr": "il-bint iz-zghīre ʕindha arbaʕ snān.", "options": ["two", "four", "ten"], "answer": 1, "why": "arbaʕ snān = four teeth."},
+            {"q": "His back.", "options": ["ضَهْري", "ضَهْرُه", "ضَهْرَك"], "optionsTr": ["ḍahri", "ḍahro", "ḍahrak"], "answer": 1, "why": "his: -o, ḍahro."},
+            {"q": "Where did Emma put her hand?", "x": "إيمّا حَطَّت إيدْها عَلى ضَهْر عَوْني.", "tr": "Ēmma ḥaṭṭat īdha ʕala ḍahr ʕAwni.", "options": ["on ʕAwni's knee", "on her own shoulder", "on ʕAwni's back"], "answer": 2, "why": "ʕala ḍahr ʕAwni = on ʕAwni's back."},
+            {"q": "My ear.", "options": ["عيني", "دينْتي", "أَنْفي"], "optionsTr": ["ʕēni", "dēnti", "anfi"], "answer": 1, "why": "dēne: dēnti."},
+            {"q": "What did the doctor ask Jūd to do?", "x": "الدُّكْتور قال لَجود: افْتَحي تُمِّك.", "tr": "id-duktōr ʔāl la-Jūd: iftaḥi tummik.", "options": ["open her mouth", "show him her hands", "close her eyes"], "answer": 0, "why": "iftaḥi tummik = open your mouth."},
+            {"q": "What's in the tea?", "x": "الشّاي بِنَعْنَع وْلَمون طَيِّب كْتير.", "tr": "ish-shāy bi-naʕnaʕ w-lamūn ṭayyib ktīr.", "options": ["sage and honey", "mint and lemon", "milk and sugar"], "answer": 1, "why": "naʕnaʕ = mint, lamūn = lemons."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the ending",
+          "help": "Put in the word in brackets with the right ending: my, your, his or her.",
+          "items": [
+            {"q": "اغْسِل ___ قَبْل الْأَكِل. (إيدين)", "qTr": "ighsil ___ ʔabl il-ʔakil. (īdēn)", "x": "إيديك", "tr": "īdēk", "en": "Wash your hands before food. (to a man)", "why": "Your hands: īdēk."},
+            {"q": "جود حَطَّت ___ بِإيدي. (إيد، هِيِّ)", "qTr": "Jūd ḥaṭṭat ___ bi-ʔīdi. (īd, hiyye)", "x": "إيدْها", "tr": "īdha", "en": "Jūd put her hand in mine.", "why": "Her hand: īdha."},
+            {"q": "طارِق حَطّ جود عَلى ___ . (كْتاف، هُوِّ)", "qTr": "Ṭāriʔ ḥaṭṭ Jūd ʕala ___ . (ktāf, huwwe)", "x": "كْتافُه", "tr": "ktāfo", "en": "Ṭāriq put Jūd on his shoulders.", "why": "His shoulders: ktāfo."},
+            {"q": "يا إيمّا، ___ أَحْمَر! (أَنْف، إِنْتي)", "qTr": "yā Ēmma, ___ aḥmar! (anf, inti)", "x": "أَنْفِك", "tr": "anfik", "en": "Emma, your nose is red!", "why": "To a woman: anfik."},
+            {"q": "الدُّكْتور شاف ___ وْلْسانُه. (تُمّ، هُوِّ)", "qTr": "id-duktōr shāf ___ w-lsāno. (tumm, huwwe)", "x": "تُمُّه", "tr": "tummo", "en": "The doctor looked at his mouth and his tongue.", "why": "His mouth: tummo."},
+            {"q": "حُطّ ___ عَلى راسَك. (إيد، إِنْتَ)", "qTr": "ḥuṭṭ ___ ʕala rāsak. (īd, inta)", "x": "إيدَك", "tr": "īdak", "en": "Put your hand on your head.", "why": "To a man: īdak."},
+            {"q": "إيمّا، شو في عَلى ___ ؟ (وِجْه، إِنْتي)", "qTr": "Ēmma, shū fī ʕala ___ ? (wijh, inti)", "x": "وِجْهِك", "tr": "wijhik", "en": "Emma, what's on your face?", "why": "To a woman: wijhik."},
+            {"q": "حُطّي الْمْخَدّة تَحْت ___ . (راس، إِنْتي)", "qTr": "ḥuṭṭi il-mkhadde taḥt ___ . (rās, inti)", "x": "راسِك", "tr": "rāsik", "en": "Put the pillow under your head. (to a woman)", "why": "To a woman: rāsik."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "Put your hand on your head. (to a man)", "x": "حُطّ إيدَك عَلى راسَك.", "tr": "ḥuṭṭ īdak ʕala rāsak.", "why": "To a man: īdak, rāsak."},
+            {"en": "Wash your hands. (to a woman)", "x": "اغْسِلي إيديكي.", "tr": "ighsili īdēki.", "why": "To a woman: ighsili, īdēki."},
+            {"en": "The little boy has two teeth.", "x": "الْوَلَد الزّْغير عِنْدُه سِنّين.", "tr": "il-walad iz-zghīr ʕindo sinnēn.", "why": "Two teeth: sinnēn."},
+            {"en": "My grandfather had a big nose.", "x": "جِدّي كان عِنْدُه أَنْف كْبير.", "tr": "jiddi kān ʕindo anf kbīr.", "alts": ["جِدّو كان عِنْدُه أَنْف كْبير.", "كان عِنْد جِدّي أَنْف كْبير."], "altsTr": ["jiddo kān ʕindo anf kbīr.", "kān ʕind jiddi anf kbīr."], "why": "He had: kān ʕindo."},
+            {"en": "Put your hand on your back. (to a woman)", "x": "حُطّي إيدِك عَلى ضَهْرِك.", "tr": "ḥuṭṭi īdik ʕala ḍahrik.", "why": "To a woman: ḥuṭṭi, īdik, ḍahrik."},
+            {"en": "Tea with mint and lemon, please.", "x": "شاي بِنَعْنَع وْلَمون، لَو سَمَحْت.", "tr": "shāy bi-naʕnaʕ w-lamūn, law samaḥt.", "alts": ["شاي بِنَعْنَع وْلَمون لَو سَمَحْت.", "لَو سَمَحْت، شاي بِنَعْنَع وْلَمون.", "شاي بِنَعْنَع وْلَمون، لَو سَمَحْتي."], "altsTr": ["shāy bi-naʕnaʕ w-lamūn law samaḥt.", "law samaḥt, shāy bi-naʕnaʕ w-lamūn.", "shāy bi-naʕnaʕ w-lamūn, law samaḥti."], "why": "with: bi-."},
+            {"en": "Open your mouth. (to a man)", "x": "افْتَح تُمَّك.", "tr": "iftaḥ tummak.", "why": "To a man: iftaḥ, tummak."},
+            {"en": "Abu Ṭāriq has big hands.", "x": "أَبو طارِق عِنْدُه إيدين كْبار.", "tr": "Abu Ṭāriʔ ʕindo īdēn kbār.", "alts": ["أَبو طارِق عِنْدُه إيدين كْبيرة.", "أَبو طارِق إيديه كْبار."], "altsTr": ["Abu Ṭāriʔ ʕindo īdēn kbīre.", "Abu Ṭāriʔ īdē kbār."], "why": "Hands: īdēn."}
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            {"en": "Put your hand on your shoulder. (to a man)", "x": "حُطّ إيدَك عَلى كِتْفَك", "tr": "ḥuṭṭ īdak ʕala kitfak"},
+            {"en": "The boy has a big nose.", "x": "الْوَلَد عِنْدُه أَنْف كْبير", "tr": "il-walad ʕindo anf kbīr"},
+            {"en": "Jūd has small hands.", "x": "جود عِنْدْها إيدين زْغار", "tr": "Jūd ʕindha īdēn zghār"},
+            {"en": "There's blood on my hand.", "x": "في دَمّ عَلى إيدي", "tr": "fī damm ʕala īdi"},
+            {"en": "Tea with mint, please.", "x": "شاي بِنَعْنَع لَو سَمَحْت", "tr": "shāy bi-naʕnaʕ law samaḥt"},
+            {"en": "My grandmother has white hair.", "x": "سِتّي عِنْدْها شَعْر أَبْيَض", "tr": "sitti ʕindha shaʕr abyaḍ"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three steps of a simple exercise for a man, with body words: put your hand on ..., and so on.",
+              "checks": [
+                {"label": "a body word with your: īdak, rāsak, ḍahrak ...", "type": "contains", "any": ["إيدَك", "راسَك", "ضَهْرَك", "صِدْرَك", "كِتْفَك", "بَطْنَك", "رَقَبْتَك", "إِجْرَك", "أَنْفَك", "تُمَّك", "رُكْبْتَك", "إيديك", "وِجْهَك"]},
+                {"label": "an order: ḥuṭṭ, iftaḥ, imsik", "type": "contains", "any": ["حُطّ", "وْحُطّ", "افْتَح", "امْسِك", "اغْسِل"]},
+                {"label": "three sentences", "type": "minSentences", "n": 3}
+              ],
+              "model": "حُطّ إيدَك عَلى راسَك. وْهَسّا حُطّ إيدَك الْيَمين عَلى كِتْفَك الشْمال. بَعْدين امْسِك رُكْبْتَك بِإيديك.",
+              "modelTr": "ḥuṭṭ īdak ʕala rāsak. w-hassa ḥuṭṭ īdak il-yamīn ʕala kitfak ish-shmāl. baʕdēn imsik rukbtak bi-ʔīdēk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-11-l2",
+      "title": "It hurts; I'm ill",
+      "canDo": "Say what hurts, describe a fever, a cold and a cough, and wish someone well.",
+      "intro": "What hurts is the subject, and wajjaʕ (to hurt) takes -ni, me: rāsi biwajjiʕni, my head hurts. A feminine part takes bitwajjiʕni.",
+      "words": [
+        {"x": "وَجَّع، بِوَجِّع", "tr": "wajjaʕ, biwajjiʕ", "en": "to hurt (someone)", "msa": "وَجَّعَ"},
+        {"x": "وَجَع، بوجَع", "tr": "wajaʕ, būjaʕ", "en": "to ache; wajaʕ: pain (noun)", "msa": "وَجِعَ"},
+        {"x": "سْخونة", "tr": "skhūne", "en": "fever", "msa": "سُخُونَة"},
+        {"x": "حَرارة", "tr": "ḥarāra", "en": "temperature; heat", "msa": "حَرَارَة"},
+        {"x": "رَشْح", "tr": "rashḥ", "en": "cold (illness)", "msa": "رَشْح"},
+        {"x": "قَحّ، بِقُحّ", "tr": "ʔaḥḥ, biʔuḥḥ", "en": "to cough"},
+        {"x": "عِرِق، بِعْرَق", "tr": "ʕiriʔ, biʕraʔ", "en": "to sweat", "msa": "عَرِقَ"},
+        {"x": "ضِعِف، بِضْعَف", "tr": "ḍiʕif, biḍʕaf", "en": "to get weak; to lose weight", "msa": "ضَعُفَ"},
+        {"x": "تَعْبان / تَعْبانة", "tr": "taʕbān / taʕbāne", "en": "tired; unwell (m / f)"},
+        {"x": "مْريض / مْريضة", "tr": "mrīḍ / mrīḍa", "en": "ill, sick (m / f)", "msa": "مَرِيض"},
+        {"x": "مِرِض، بِمْرَض", "tr": "miriḍ, bimraḍ", "en": "to fall ill", "msa": "مَرِضَ"},
+        {"x": "تِعِب، بِتْعَب", "tr": "tiʕib, bitʕab", "en": "to get tired", "msa": "تَعِبَ"},
+        {"x": "عَسَل", "tr": "ʕasal", "en": "honey", "msa": "عَسَل"},
+        {"x": "زَنْجَبيل", "tr": "zanjabīl", "en": "ginger", "msa": "زَنْجَبِيل"},
+        {"x": "صِحّة", "tr": "ṣiḥḥa", "en": "health", "msa": "صِحَّة"},
+        {"x": "سَلامْتَك / سَلامْتِك", "tr": "salāmtak / salāmtik", "en": "get well soon (to a man / to a woman)"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "What hurts"},
+        {"t": "p", "html": "<b>وَجَّع</b> (wajjaʕ) is to hurt someone. The part of the body comes first, and the verb ends in the person it hurts: <b>راسي بِوَجِّعْني</b> (rāsi biwajjiʕni), my head hurts. With a feminine part the verb starts bit-: <b>إيدي بِتْوَجِّعْني</b> (īdi bitwajjiʕni), my hand hurts."},
+        {"t": "table", "head": ["", "rās (m)", "Latin", "īd (f)", "Latin"], "targetCols": [1, 3], "rows": [
+          ["my", "راسي بِوَجِّعْني", "rāsi biwajjiʕni", "إيدي بِتْوَجِّعْني", "īdi bitwajjiʕni"],
+          ["your (to a man)", "راسَك بِوَجّْعَك", "rāsak biwajjʕak", "إيدَك بِتْوَجّْعَك", "īdak bitwajjʕak"],
+          ["your (to a woman)", "راسِك بِوَجّْعِك", "rāsik biwajjʕik", "إيدِك بِتْوَجّْعِك", "īdik bitwajjʕik"],
+          ["his", "راسُه بِوَجّْعُه", "rāso biwajjʕo", "إيدُه بِتْوَجّْعُه", "īdo bitwajjʕo"],
+          ["her", "راسْها بِوَجِّعْها", "rāsha biwajjiʕha", "إيدْها بِتْوَجِّعْها", "īdha bitwajjiʕha"]
+        ]},
+        {"t": "p", "html": "Plural things take bit- too: <b>سْناني بِتْوَجِّعْني</b> (snāni bitwajjiʕni), my teeth hurt. To ask: <b>شو بِوَجّْعَك؟</b> (shū biwajjʕak?), what hurts? <b>وين بِوَجّْعِك؟</b> (wēn biwajjʕik?), where does it hurt? (to a woman)"},
+        {"t": "p", "html": "The noun is <b>وَجَع</b> (wajaʕ), pain: <b>عِنْدي وَجَع بِضَهْري</b> (ʕindi wajaʕ bi-ḍahri), I've got a pain in my back; <b>وَجَع راس</b> (wajaʕ rās), a headache."},
+        {"t": "h", "text": "Symptoms"},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["عِنْدي سْخونة.", "ʕindi skhūne.", "I've got a fever."],
+          ["حَرارْتي عالْية.", "ḥarārti ʕālye.", "My temperature is high."],
+          ["عِنْدي رَشْح.", "ʕindi rashḥ.", "I've got a cold."],
+          ["صارْلي يومين بَقُحّ.", "ṣārli yōmēn baʔuḥḥ.", "I've been coughing for two days."],
+          ["عْرِقْت كْتير بِاللّيل.", "ʕriʔt ktīr bil-lēl.", "I sweated a lot in the night."],
+          ["أَنا تَعْبان / تَعْبانة.", "ana taʕbān / taʕbāne.", "I'm tired; I'm not well. (a man / a woman)"],
+          ["أَنا مْريض / مْريضة.", "ana mrīḍ / mrīḍa.", "I'm ill. (a man / a woman)"],
+          ["مْرِضْت مْبارِح.", "mriḍt mbāriḥ.", "I fell ill yesterday."],
+          ["تْعِبْت كْتير الْيوم.", "tʕibt ktīr il-yōm.", "I got very tired today."],
+          ["ضْعِفْتي!", "ḍʕifti!", "You've lost weight! (to a woman)"]
+        ]},
+        {"t": "h", "text": "Wishing well"},
+        {"t": "list", "items": [
+          "<b>سَلامْتَك / سَلامْتِك</b> (salāmtak / salāmtik): get well soon (to a man / a woman). The answer: <b>اللَّه يْسَلّْمَك / يْسَلّْمِك</b> (alla ysallmak / ysallmik).",
+          "<b>سَلامْتُه / سَلامِتْها</b> (salāmto / salāmitha): I hope he gets well, she gets well",
+          "<b>كيف صِحّْتَك؟</b> (kīf ṣiḥḥtak?): how's your health? (to a man; often to older people)",
+          "<b>عَسَل وْلَمون</b> (ʕasal w-lamūn): honey and lemon; <b>شاي بِزَنْجَبيل</b> (shāy bi-zanjabīl): ginger tea"
+        ]},
+        {"t": "ex", "items": [
+          {"x": "مِن الصُّبْح راسي بِوَجِّعْني.", "tr": "min iṣ-ṣubḥ rāsi biwajjiʕni.", "en": "My head has been hurting since this morning."},
+          {"x": "رَقَبْتي بِتْوَجِّعْني مِن الْمْخَدّة الْجْديدة.", "tr": "raʔabti bitwajjiʕni min il-mkhadde il-jdīde.", "en": "My neck hurts from the new pillow."},
+          {"x": "عَوْني ما إِجا الْيوم، رُكْبْتُه بِتْوَجّْعُه.", "tr": "ʕAwni mā ija il-yōm, rukbto bitwajjʕo.", "en": "ʕAwni didn't come today; his knee hurts."},
+          {"x": "جود عِنْدْها سْخونة، وْحَرارِتْها تِسْعة وْتَلاتين.", "tr": "Jūd ʕindha skhūne, w-ḥarāritha tisʕa w-talātīn.", "en": "Jūd has a fever, and her temperature is thirty nine."},
+          {"x": "صارْلُه يومين بِقُحّ، وْما بِنام بِاللّيل.", "tr": "ṣārlo yōmēn biʔuḥḥ, w-mā binām bil-lēl.", "en": "He's been coughing for two days, and he doesn't sleep at night."},
+          {"x": "إِذا بِتْقُحّي، اشْرَبي عَسَل وْلَمون.", "tr": "iza bitʔuḥḥi, ishrabi ʕasal w-lamūn.", "en": "If you're coughing, have honey and lemon. (to a woman)"},
+          {"x": "سَلامْتِك يا لينا! شو بِوَجّْعِك؟", "tr": "salāmtik yā Līna! shū biwajjʕik?", "en": "Get well soon, Līna! What hurts?"},
+          {"x": "تْعِبْت كْتير الْيوم، رَح أَنام بَكّير.", "tr": "tʕibt ktīr il-yōm, raḥ anām bakkīr.", "en": "I got very tired today; I'm going to bed early."}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>īdi biwajjiʕni</i> is wrong: <i>īdi bitwajjiʕni</i>.<br><i>ana wajaʕ</i> is wrong for I'm in pain: <i>ʕindi wajaʕ</i>."}
+      ],
+      "rules": [
+        "X biwajjiʕni: X hurts me; a feminine part or plural things: bitwajjiʕni",
+        "biwajjʕak, biwajjʕik, biwajjʕo, biwajjiʕha: you, him, her",
+        "ʕindi skhūne, ʕindi rashḥ, ʕindi wajaʕ bi-...; ḥarārti ʕālye",
+        "salāmtak / salāmtik; the answer: alla ysallmak / ysallmik"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "My hand hurts.", "options": ["إيدي بِوَجِّعْني.", "إيدي بِتْوَجِّعْني.", "إيدي وَجَع."], "optionsTr": ["īdi biwajjiʕni.", "īdi bitwajjiʕni.", "īdi wajaʕ."], "answer": 1, "why": "īd is feminine: bitwajjiʕni."},
+            {"q": "What hurts? (to a woman)", "options": ["شو بِوَجّْعِك؟", "شو بِوَجّْعَك؟", "شو بِوَجِّعْني؟"], "optionsTr": ["shū biwajjʕik?", "shū biwajjʕak?", "shū biwajjiʕni?"], "answer": 0, "why": "To a woman: biwajjʕik."},
+            {"q": "Where is the pain?", "x": "عِنْدي وَجَع بِبَطْني مِن الصُّبْح.", "tr": "ʕindi wajaʕ bi-baṭni min iṣ-ṣubḥ.", "options": ["in the back", "in the stomach", "in the head"], "answer": 1, "why": "bi-baṭni = in my stomach."},
+            {"q": "I've got a fever.", "options": ["أَنا سْخونة.", "سْخونْتي.", "عِنْدي سْخونة."], "optionsTr": ["ana skhūne.", "skhūnti.", "ʕindi skhūne."], "answer": 2, "why": "Have: ʕindi."},
+            {"q": "How long has the speaker been coughing?", "x": "صارْلي تَلات تِيّام بَقُحّ، وْما بَنام.", "tr": "ṣārli talāt tiyyām baʔuḥḥ, w-mā banām.", "options": ["three days", "three weeks", "since this morning"], "answer": 0, "why": "ṣārli talāt tiyyām = for three days."},
+            {"q": "Get well soon! (to a man)", "options": ["سَلامْتِك!", "الْحَمْدِ لِلَّه!", "سَلامْتَك!"], "optionsTr": ["salāmtik!", "il-ḥamdi lilla!", "salāmtak!"], "answer": 2, "why": "To a man: salāmtak."},
+            {"q": "Why didn't Jūd go to school?", "x": "جود تَعْبانة الْيوم، ما راحَت عَالْمَدْرَسة.", "tr": "Jūd taʕbāne il-yōm, mā rāḥat ʕal-madrase.", "options": ["She was late.", "She isn't well.", "There's no school today."], "answer": 1, "why": "taʕbāne = unwell, tired."},
+            {"q": "My teeth hurt.", "options": ["سْناني بِتْوَجِّعْني.", "سْناني بِوَجّْعَك.", "سْناني وَجَع."], "optionsTr": ["snāni bitwajjiʕni.", "snāni biwajjʕak.", "snāni wajaʕ."], "answer": 0, "why": "Plural things: bitwajjiʕni."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the verb",
+          "help": "Put in wajjaʕ in the right form.",
+          "items": [
+            {"q": "راسي ___ كُلّ يوم الصُّبْح.", "qTr": "rāsi ___ kull yōm iṣ-ṣubḥ.", "x": "بِوَجِّعْني", "tr": "biwajjiʕni", "en": "My head hurts every morning.", "why": "rās is masculine: biwajjiʕni."},
+            {"q": "رُكْبْتي ___ كْتير الْيوم.", "qTr": "rukbti ___ ktīr il-yōm.", "x": "بِتْوَجِّعْني", "tr": "bitwajjiʕni", "en": "My knee hurts a lot today.", "why": "rukbe is feminine: bitwajjiʕni."},
+            {"q": "شو ___ يا خالِد؟", "qTr": "shū ___ yā Khālid?", "x": "بِوَجّْعَك", "tr": "biwajjʕak", "en": "What hurts, Khālid?", "why": "To a man: biwajjʕak."},
+            {"q": "وين ___ يا جود؟", "qTr": "wēn ___ yā Jūd?", "x": "بِوَجّْعِك", "tr": "biwajjʕik", "en": "Where does it hurt, Jūd?", "why": "To a woman: biwajjʕik."},
+            {"q": "عَوْني ضَهْرُه ___ .", "qTr": "ʕAwni ḍahro ___ .", "x": "بِوَجّْعُه", "tr": "biwajjʕo", "en": "ʕAwni's back hurts.", "why": "ḍahr is masculine; him: biwajjʕo."},
+            {"q": "إِمّ طارِق إيدْها ___ .", "qTr": "Imm Ṭāriʔ īdha ___ .", "x": "بِتْوَجِّعْها", "tr": "bitwajjiʕha", "en": "Umm Ṭāriq's hand hurts.", "why": "īd is feminine; her: bitwajjiʕha."},
+            {"q": "سْناني ___ ، لازِم أَروح عَالدُّكْتور.", "qTr": "snāni ___ , lāzim arūḥ ʕad-duktōr.", "x": "بِتْوَجِّعْني", "tr": "bitwajjiʕni", "en": "My teeth hurt; I have to go to the dentist.", "why": "Plural things: bitwajjiʕni."},
+            {"q": "دينْتِك ___ ؟", "qTr": "dēntik ___ ?", "x": "بِتْوَجّْعِك", "tr": "bitwajjʕik", "en": "Does your ear hurt? (to a woman)", "why": "dēne is feminine; you (a woman): bitwajjʕik."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "My back hurts.", "x": "ضَهْري بِوَجِّعْني.", "tr": "ḍahri biwajjiʕni.", "alts": ["عِنْدي وَجَع بِضَهْري."], "altsTr": ["ʕindi wajaʕ bi-ḍahri."], "why": "ḍahr is masculine: biwajjiʕni."},
+            {"en": "Her hand hurts.", "x": "إيدْها بِتْوَجِّعْها.", "tr": "īdha bitwajjiʕha.", "why": "īd is feminine; her: bitwajjiʕha."},
+            {"en": "I've got a cold.", "x": "عِنْدي رَشْح.", "tr": "ʕindi rashḥ.", "alts": ["عِنْدي بَرْد."], "altsTr": ["ʕindi bard."], "why": "Have: ʕindi."},
+            {"en": "My temperature is high.", "x": "حَرارْتي عالْية.", "tr": "ḥarārti ʕālye.", "why": "ḥarāra is feminine: ʕālye."},
+            {"en": "I've been coughing for two days.", "x": "صارْلي يومين بَقُحّ.", "tr": "ṣārli yōmēn baʔuḥḥ.", "alts": ["بَقُحّ مِن يومين."], "altsTr": ["baʔuḥḥ min yōmēn."], "why": "For two days: ṣārli yōmēn."},
+            {"en": "I'm tired today. (a woman speaking)", "x": "أَنا تَعْبانة الْيوم.", "tr": "ana taʕbāne il-yōm.", "alts": ["الْيوم أَنا تَعْبانة.", "تَعْبانة الْيوم.", "الْيوم تَعْبانة."], "altsTr": ["il-yōm ana taʕbāne.", "taʕbāne il-yōm.", "il-yōm taʕbāne."], "why": "A woman: taʕbāne."},
+            {"en": "He fell ill yesterday.", "x": "مِرِض مْبارِح.", "tr": "miriḍ mbāriḥ.", "alts": ["مْبارِح مِرِض."], "altsTr": ["mbāriḥ miriḍ."], "why": "He fell ill: miriḍ."},
+            {"en": "Get well soon, Hāla!", "x": "سَلامْتِك يا هالة!", "tr": "salāmtik yā Hāla!", "why": "To a woman: salāmtik."}
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match",
+          "items": [
+            {"x": "سْخونة", "tr": "skhūne", "en": "fever"},
+            {"x": "رَشْح", "tr": "rashḥ", "en": "a cold"},
+            {"x": "تَعْبانة", "tr": "taʕbāne", "en": "unwell, tired (f)"},
+            {"x": "ضْعِفْت", "tr": "ḍʕift", "en": "I lost weight"},
+            {"x": "عْرِقْت", "tr": "ʕriʔt", "en": "I sweated"},
+            {"x": "سَلامْتِك", "tr": "salāmtik", "en": "get well soon (to a woman)"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "You are at the doctor's. Write two or three sentences: what hurts, for how long, and what else you have.",
+              "checks": [
+                {"label": "what hurts: biwajjiʕni, bitwajjiʕni, wajaʕ", "type": "contains", "any": ["بِوَجِّعْني", "بِتْوَجِّعْني", "وَجَع"]},
+                {"label": "for how long: ṣārli, min", "type": "contains", "any": ["صارْلي", "مِن"]},
+                {"label": "a symptom: skhūne, rashḥ, baʔuḥḥ ...", "type": "contains", "any": ["سْخونة", "رَشْح", "بَقُحّ", "حَرارة", "حَرارْتي", "بَرْد", "تَعْبان", "تَعْبانة"]}
+              ],
+              "model": "راسي بِوَجِّعْني، وْرَقَبْتي كَمان. صارْلي يومين هيك. وْعِنْدي سْخونة شْوَيّ، وْبَقُحّ بِاللّيل.",
+              "modelTr": "rāsi biwajjiʕni, w-raʔabti kamān. ṣārli yōmēn hēk. w-ʕindi skhūne shwayy, w-baʔuḥḥ bil-lēl."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-11-l3",
+      "title": "At the doctor's, the pharmacy and home",
+      "canDo": "Understand a doctor or a pharmacist, tell a patient what to do and not to do, and welcome someone back.",
+      "intro": "Words for the doctor's and the pharmacy, mamnūʕ and masmūḥ for not allowed and allowed, and the orders you give someone who is ill.",
+      "words": [
+        {"x": "فَحَص، بِفْحَص", "tr": "faḥaṣ, bifḥaṣ", "en": "to examine", "msa": "فَحَصَ"},
+        {"x": "طَبيب", "tr": "ṭabīb", "en": "doctor (formal)", "msa": "طَبِيب"},
+        {"x": "مَريض / مَريضة", "tr": "marīḍ / marīḍa", "en": "patient (m / f)", "msa": "مَرِيض"},
+        {"x": "مَرَض / أَمْراض", "tr": "maraḍ / amrāḍ", "en": "illness / illnesses", "msa": "مَرَض"},
+        {"x": "دَوا", "tr": "dawa", "en": "medicine", "msa": "دَوَاء"},
+        {"x": "قَنّينة / قَناني", "tr": "ʔannīne / ʔanāni", "en": "bottle / bottles", "msa": "قِنِّينَة"},
+        {"x": "مَمْنوع", "tr": "mamnūʕ", "en": "forbidden, not allowed", "msa": "مَمْنُوع"},
+        {"x": "مَسْموح", "tr": "masmūḥ", "en": "allowed", "msa": "مَسْمُوح"},
+        {"x": "طَبيعي / طَبيعِيّة", "tr": "ṭabīʕi / ṭabīʕiyye", "en": "normal, natural (m / f)", "msa": "طَبِيعِيّ"},
+        {"x": "مَعْلَقة / مَعالِق", "tr": "maʕlaʔa / maʕāliʔ", "en": "spoon / spoons", "msa": "مِلْعَقَة"},
+        {"x": "غِلي، بِغْلى", "tr": "ghili, bighla", "en": "to boil", "msa": "غَلَى"},
+        {"x": "شورَبة", "tr": "shōraba", "en": "soup"},
+        {"x": "مَوْعِد / مَواعيد", "tr": "mawʕid / mawāʕīd", "en": "appointment / appointments", "msa": "مَوْعِد"},
+        {"x": "مَرْهَم", "tr": "marham", "en": "ointment, cream", "msa": "مَرْهَم"},
+        {"x": "روشيتة", "tr": "rūshēta", "en": "prescription", "msa": "وَصْفَة طِبِّيَّة"},
+        {"x": "مَرَمِيّة", "tr": "maramiyye", "en": "sage", "msa": "مَرْيَمِيَّة"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "At the doctor's"},
+        {"t": "p", "html": "People say <b>دُكْتور</b> (duktōr); <b>طَبيب</b> (ṭabīb) is on signs and papers. A patient is <b>مَريض / مَريضة</b> (marīḍ / marīḍa); ill is mrīḍ / mrīḍa."},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["عِنْدي مَوْعِد عِنْد الدُّكْتور السّاعة أَرْبَعة.", "ʕindi mawʕid ʕind id-duktōr is-sāʕa arbaʕa.", "I've got a doctor's appointment at four."],
+          ["الدُّكْتور فَحَصْني.", "id-duktōr faḥaṣni.", "The doctor examined me."],
+          ["قال: كُلّ إِشي طَبيعي.", "ʔāl: kull ishi ṭabīʕi.", "He said: everything's normal."],
+          ["هادا مَرَض بَسيط.", "hāda maraḍ basīṭ.", "It's a minor illness."],
+          ["أَعْطاني روشيتة.", "aʕṭāni rūshēta.", "He gave me a prescription."]
+        ]},
+        {"t": "h", "text": "At the pharmacy"},
+        {"t": "p", "html": "A bottle of medicine is <b>قَنّينِة دَوا</b> (ʔannīnit dawa). A spoon of is <b>مَعْلَقِة</b> (maʕlaʔit): <b>مَعْلَقِة عَسَل</b> (maʕlaʔit ʕasal), a spoon of honey; two spoons, <b>مَعْلَقْتين</b> (maʕlaʔtēn)."},
+        {"t": "list", "items": [
+          "<b>خُد الدَّوا بَعْد الْأَكِل.</b> (khud id-dawa baʕd il-ʔakil.): take the medicine after food. (to a man)",
+          "<b>حَبّْتين بِالْيوم</b> (ḥabbtēn bil-yōm): two pills a day",
+          "<b>حُطّي الْمَرْهَم مَرّْتين بِالْيوم.</b> (ḥuṭṭi il-marham marrtēn bil-yōm.): put the cream on twice a day. (to a woman)",
+          "<b>مَمْنوع الْمِلِح.</b> (mamnūʕ il-mileḥ.): no salt.",
+          "<b>مَمْنوع تاكُل مِلِح.</b> (mamnūʕ tākul mileḥ.): you mustn't eat salt. (to a man)",
+          "<b>مَسْموح أَشْرَب قَهْوة؟</b> (masmūḥ ashrab ʔahwe?): am I allowed to drink coffee?"
+        ]},
+        {"t": "p", "html": "After mamnūʕ and masmūḥ the verb has no b-, as after lāzim."},
+        {"t": "h", "text": "Orders to a patient"},
+        {"t": "table", "head": ["to a man", "Latin", "to a woman", "Latin", "English"], "targetCols": [0, 2], "rows": [
+          ["خُد الدَّوا", "khud id-dawa", "خُدي الدَّوا", "khudi id-dawa", "take the medicine"],
+          ["اشْرَب مَيّ", "ishrab mayy", "اشْرَبي مَيّ", "ishrabi mayy", "drink water"],
+          ["ارْتاح", "irtāḥ", "ارْتاحي", "irtāḥi", "rest"],
+          ["نام بَكّير", "nām bakkīr", "نامي بَكّير", "nāmi bakkīr", "go to bed early"],
+          ["ضَلّ بِالتَّخْت", "ḍall bit-takht", "ضَلّي بِالتَّخْت", "ḍalli bit-takht", "stay in bed"],
+          ["لا تاكُل مِلِح", "la tākul mileḥ", "لا تاكْلي مِلِح", "la tākli mileḥ", "don't eat salt"],
+          ["لا تِطْلَع", "la tiṭlaʕ", "لا تِطْلَعي", "la tiṭlaʕi", "don't go out"]
+        ]},
+        {"t": "p", "html": "To two or more, -u: khudu, irtāḥu, la tāklu."},
+        {"t": "h", "text": "Home care"},
+        {"t": "p", "html": "Umm Ṭāriq's cures: <b>شاي بِمَرَمِيّة</b> (shāy bi-maramiyye), sage tea; <b>شورَبة</b> (shōraba), soup; honey and lemon. <b>الْمَيّ بِتِغْلي</b> (il-mayy bitighli): the water's boiling."},
+        {"t": "h", "text": "Welcome back"},
+        {"t": "p", "html": "When someone is better, or back from a trip: <b>الْحَمْدِ لِلَّه عَالسَّلامة</b> (il-ḥamdi lilla ʕas-salāme). The answer: <b>اللَّه يْسَلّْمَك</b> (alla ysallmak), to a woman <b>اللَّه يْسَلّْمِك</b> (alla ysallmik). While someone is still ill, say salāmtak."},
+        {"t": "ex", "items": [
+          {"x": "الدُّكْتور فَحَصْها، وْقال: رَشْح بَسّ.", "tr": "id-duktōr faḥaṣha, w-ʔāl: rashḥ bass.", "en": "The doctor examined her and said: just a cold."},
+          {"x": "عَوْني، مَمْنوع الْمِلِح! وِالْمَنْسَف مَرّة بِالشَّهْر.", "tr": "ʕAwni, mamnūʕ il-mileḥ! w-il-mansaf marra bish-shahr.", "en": "ʕAwni, no salt! And mansaf once a month."},
+          {"x": "خُدي مَعْلَقْتين مِن الدَّوا تَلات مَرّات بِالْيوم.", "tr": "khudi maʕlaʔtēn min id-dawa talāt marrāt bil-yōm.", "en": "Take two spoons of the medicine three times a day. (to a woman)"},
+          {"x": "الْمَيّ بِتِغْلي، حُطّي الْمَرَمِيّة.", "tr": "il-mayy bitighli, ḥuṭṭi il-maramiyye.", "en": "The water's boiling; put the sage in."},
+          {"x": "عِنْدِك مَوْعِد بُكْرة السّاعة تِسْعة، لا تِنْسي!", "tr": "ʕindik mawʕid bukra is-sāʕa tisʕa, la tinsi!", "en": "You've got an appointment tomorrow at nine; don't forget! (to a woman)"},
+          {"x": "الْحَمْدِ لِلَّه عَالسَّلامة يا إيمّا!", "tr": "il-ḥamdi lilla ʕas-salāme yā Ēmma!", "en": "Welcome back, Emma! Thank God you're well."},
+          {"x": "اللَّه يْسَلّْمِك يا خالْتو.", "tr": "alla ysallmik yā khālto.", "en": "Thank you, auntie. (to an older woman)"}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>mamnūʕ bitākul mileḥ</i> is wrong: <i>mamnūʕ tākul mileḥ</i>.<br><i>maʕlaʔa w-ʕasal</i> is wrong for a spoon of honey: <i>maʕlaʔit ʕasal</i>."}
+      ],
+      "rules": [
+        "duktōr in speech, ṭabīb on signs; marīḍ: a patient, mrīḍ: ill",
+        "mamnūʕ, masmūḥ + a noun, or + the present without b-: mamnūʕ tākul mileḥ",
+        "A spoon of: maʕlaʔit; two: maʕlaʔtēn; a bottle of: ʔannīnit",
+        "Orders to a woman in -i: khudi, irtāḥi, la tākli; to two or more in -u",
+        "Better or back: il-ḥamdi lilla ʕas-salāme; answer alla ysallmak / ysallmik"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "You mustn't eat salt. (to a man)", "options": ["مَسْموح تاكُل مِلِح.", "مَمْنوع تاكُل مِلِح.", "مَمْنوع بِتاكُل مِلِح."], "optionsTr": ["masmūḥ tākul mileḥ.", "mamnūʕ tākul mileḥ.", "mamnūʕ bitākul mileḥ."], "answer": 1, "why": "After mamnūʕ, no b-: tākul."},
+            {"q": "What did the doctor say?", "x": "الدُّكْتور فَحَصْني، وْقال: كُلّ إِشي طَبيعي.", "tr": "id-duktōr faḥaṣni, w-ʔāl: kull ishi ṭabīʕi.", "options": ["She has to go to hospital.", "Everything is normal.", "It's a serious illness."], "answer": 1, "why": "kull ishi ṭabīʕi = everything is normal."},
+            {"q": "A spoon of honey.", "options": ["عَسَل مَعْلَقة", "مَعْلَقة وْعَسَل", "مَعْلَقِة عَسَل"], "optionsTr": ["ʕasal maʕlaʔa", "maʕlaʔa w-ʕasal", "maʕlaʔit ʕasal"], "answer": 2, "why": "A spoon of: maʕlaʔit."},
+            {"q": "When is the appointment?", "x": "مَوْعِدَك عِنْد الدُّكْتور يوم الْأَحَد السّاعة أَرْبَعة.", "tr": "mawʕidak ʕind id-duktōr yōm il-ʔaḥad is-sāʕa arbaʕa.", "options": ["Sunday at four", "Saturday at four", "Sunday at two"], "answer": 0, "why": "yōm il-ʔaḥad = Sunday; is-sāʕa arbaʕa = at four."},
+            {"q": "Emma has been ill and is better now. What do you say to her?", "options": ["سَلامْتِك!", "مَع السَّلامة!", "الْحَمْدِ لِلَّه عَالسَّلامة!"], "optionsTr": ["salāmtik!", "maʕ is-salāme!", "il-ḥamdi lilla ʕas-salāme!"], "answer": 2, "why": "Better or back: il-ḥamdi lilla ʕas-salāme."},
+            {"q": "Stay in bed. (to a woman)", "options": ["ضَلّ بِالتَّخْت.", "ضَلّي بِالتَّخْت.", "ضَلّوا بِالتَّخْت."], "optionsTr": ["ḍall bit-takht.", "ḍalli bit-takht.", "ḍallu bit-takht."], "answer": 1, "why": "To a woman: ḍalli."},
+            {"q": "What is he allowed?", "x": "مَسْموح تِشْرَب قَهْوة، بَسّ مَمْنوع الْمِلِح.", "tr": "masmūḥ tishrab ʔahwe, bass mamnūʕ il-mileḥ.", "options": ["salt", "coffee", "coffee and salt"], "answer": 1, "why": "masmūḥ tishrab ʔahwe = you may drink coffee."},
+            {"q": "What did the pharmacist give him?", "x": "الصَّيْدَلي أَعْطاني قَنّينِة دَوا وْمَرْهَم.", "tr": "iṣ-ṣaydali aʕṭāni ʔannīnit dawa w-marham.", "options": ["pills and a prescription", "an appointment", "a bottle of medicine and a cream"], "answer": 2, "why": "ʔannīnit dawa = a bottle of medicine; marham = cream."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the word",
+          "help": "Put in mamnūʕ, masmūḥ, masmūḥa, maʕlaʔit, maʕlaʔtēn, ṭabīʕi or ṭabīʕiyye.",
+          "items": [
+            {"q": "حَرارْتِك ___ هَسّا، الْحَمْدِ لِلَّه.", "qTr": "ḥarārtik ___ hassa, il-ḥamdi lilla.", "x": "طَبيعِيّة", "tr": "ṭabīʕiyye", "en": "Your temperature is normal now, thank God. (to a woman)", "why": "ḥarāra is feminine: ṭabīʕiyye."},
+            {"q": "يا عَوْني، ___ الْمِلِح!", "qTr": "yā ʕAwni, ___ il-mileḥ!", "x": "مَمْنوع", "tr": "mamnūʕ", "en": "ʕAwni, no salt!", "why": "Not allowed: mamnūʕ."},
+            {"q": "خُد ___ مِن الدَّوا الصُّبْح وِالْمَسا.", "qTr": "khud ___ min id-dawa iṣ-ṣubḥ w-il-masa.", "x": "مَعْلَقْتين", "tr": "maʕlaʔtēn", "en": "Take two spoons of the medicine morning and evening.", "why": "Two spoons: maʕlaʔtēn."},
+            {"q": "الْمِشْوار ___ ، بَسّ مَمْنوع الْكورة.", "qTr": "il-mishwār ___ , bass mamnūʕ il-kōra.", "x": "مَسْموح", "tr": "masmūḥ", "en": "Walking is allowed, but no football.", "why": "Allowed: masmūḥ."},
+            {"q": "بِدّي ___ عَسَل بِالشّاي.", "qTr": "biddi ___ ʕasal bish-shāy.", "x": "مَعْلَقِة", "tr": "maʕlaʔit", "en": "I want a spoon of honey in my tea.", "why": "A spoon of: maʕlaʔit."},
+            {"q": "الْقَهْوة ___ ؟ لا، مَمْنوعة.", "qTr": "il-ʔahwe ___ ? la, mamnūʕa.", "x": "مَسْموحة", "tr": "masmūḥa", "en": "Is coffee allowed? No, it isn't.", "why": "ʔahwe is feminine: masmūḥa."},
+            {"q": "كُلّ إِشي ___ ، ما في إِشي.", "qTr": "kull ishi ___ , mā fī ishi.", "x": "طَبيعي", "tr": "ṭabīʕi", "en": "Everything's normal; there's nothing wrong.", "why": "ishi is masculine: ṭabīʕi."},
+            {"q": "___ تْسوق بَعْد هادا الدَّوا.", "qTr": "___ tsūʔ baʕd hāda id-dawa.", "x": "مَمْنوع", "tr": "mamnūʕ", "en": "You mustn't drive after this medicine.", "why": "Not allowed: mamnūʕ, then tsūʔ with no b-."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "The doctor examined her.", "x": "الدُّكْتور فَحَصْها.", "tr": "id-duktōr faḥaṣha.", "alts": ["فَحَصْها الدُّكْتور.", "الدُّكْتورة فَحَصِتْها."], "altsTr": ["faḥaṣha id-duktōr.", "id-duktōra faḥaṣitha."], "why": "examined her: faḥaṣha."},
+            {"en": "I've got an appointment at the doctor's tomorrow.", "x": "عِنْدي مَوْعِد عِنْد الدُّكْتور بُكْرة.", "tr": "ʕindi mawʕid ʕind id-duktōr bukra.", "alts": ["بُكْرة عِنْدي مَوْعِد عِنْد الدُّكْتور."], "altsTr": ["bukra ʕindi mawʕid ʕind id-duktōr."], "why": "Have: ʕindi; at the doctor's: ʕind id-duktōr."},
+            {"en": "Take the medicine after food. (to a man)", "x": "خُد الدَّوا بَعْد الْأَكِل.", "tr": "khud id-dawa baʕd il-ʔakil.", "why": "To a man: khud."},
+            {"en": "Drink a lot of water and go to bed early. (to a woman)", "x": "اشْرَبي مَيّ كْتير، وْنامي بَكّير.", "tr": "ishrabi mayy ktīr, w-nāmi bakkīr.", "alts": ["اشْرَبي مَيّ كْتير وْنامي بَكّير."], "altsTr": ["ishrabi mayy ktīr w-nāmi bakkīr."], "why": "To a woman: ishrabi, nāmi."},
+            {"en": "Salt is not allowed.", "x": "مَمْنوع الْمِلِح.", "tr": "mamnūʕ il-mileḥ.", "alts": ["الْمِلِح مَمْنوع."], "altsTr": ["il-mileḥ mamnūʕ."], "why": "Not allowed: mamnūʕ."},
+            {"en": "Two spoons of honey, three times a day.", "x": "مَعْلَقْتين عَسَل، تَلات مَرّات بِالْيوم.", "tr": "maʕlaʔtēn ʕasal, talāt marrāt bil-yōm.", "alts": ["مَعْلَقْتين عَسَل تَلات مَرّات بِالْيوم."], "altsTr": ["maʕlaʔtēn ʕasal talāt marrāt bil-yōm."], "why": "Two spoons: maʕlaʔtēn."},
+            {"en": "Welcome back, Emma! Thank God you're well.", "x": "الْحَمْدِ لِلَّه عَالسَّلامة يا إيمّا!", "tr": "il-ḥamdi lilla ʕas-salāme yā Ēmma!", "alts": ["الْحَمْدِ لِلَّه عَالسَّلامة، يا إيمّا!"], "altsTr": ["il-ḥamdi lilla ʕas-salāme, yā Ēmma!"], "why": "Better or back: il-ḥamdi lilla ʕas-salāme."},
+            {"en": "Don't eat sweets, Jūd!", "x": "لا تاكْلي حِلو يا جود!", "tr": "la tākli ḥilu yā Jūd!", "alts": ["يا جود، لا تاكْلي حِلو!"], "altsTr": ["yā Jūd, la tākli ḥilu!"], "why": "Don't, to a woman: la tākli."}
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line.",
+          "items": [
+            {"bad": "إيدي بِوَجِّعْني مِن مْبارِح.", "badTr": "īdi biwajjiʕni min mbāriḥ.", "x": "إيدي بِتْوَجِّعْني مِن مْبارِح.", "tr": "īdi bitwajjiʕni min mbāriḥ.", "en": "My hand has been hurting since yesterday.", "why": "īd is feminine: bitwajjiʕni."},
+            {"bad": "رَقَبْتي بِوَجِّعْني كْتير.", "badTr": "raʔabti biwajjiʕni ktīr.", "x": "رَقَبْتي بِتْوَجِّعْني كْتير.", "tr": "raʔabti bitwajjiʕni ktīr.", "en": "My neck really hurts.", "why": "raʔabe is feminine: bitwajjiʕni."},
+            {"bad": "حَرارْتُه عالي.", "badTr": "ḥarārto ʕāli.", "x": "حَرارْتُه عالْية.", "tr": "ḥarārto ʕālye.", "en": "His temperature is high.", "why": "ḥarāra is feminine: ʕālye."},
+            {"bad": "يا إيمّا، خُد الدَّوا بَعْد الْأَكِل.", "badTr": "yā Ēmma, khud id-dawa baʕd il-ʔakil.", "x": "يا إيمّا، خُدي الدَّوا بَعْد الْأَكِل.", "tr": "yā Ēmma, khudi id-dawa baʕd il-ʔakil.", "en": "Emma, take the medicine after food.", "why": "To a woman: khudi."},
+            {"bad": "يا خالْتو، لا تاكُل مِلِح!", "badTr": "yā khālto, la tākul mileḥ!", "x": "يا خالْتو، لا تاكْلي مِلِح!", "tr": "yā khālto, la tākli mileḥ!", "en": "Auntie, don't eat salt!", "why": "To a woman: la tākli."},
+            {"bad": "ارْتاح شْوَيّ يا لينا.", "badTr": "irtāḥ shwayy yā Līna.", "x": "ارْتاحي شْوَيّ يا لينا.", "tr": "irtāḥi shwayy yā Līna.", "en": "Rest a bit, Līna.", "why": "To a woman: irtāḥi."},
+            {"bad": "يا جود، كيفَك؟ لِسّا تَعْبانة؟", "badTr": "yā Jūd, kīfak? lissa taʕbāne?", "x": "يا جود، كيفِك؟ لِسّا تَعْبانة؟", "tr": "yā Jūd, kīfik? lissa taʕbāne?", "en": "Jūd, how are you? Still not well?", "why": "To a woman all through: kīfik."},
+            {"bad": "يا شَباب، اشْرَب مَيّ كْتير!", "badTr": "yā shabāb, ishrab mayy ktīr!", "x": "يا شَباب، اشْرَبوا مَيّ كْتير!", "tr": "yā shabāb, ishrabu mayy ktīr!", "en": "Guys, drink lots of water!", "why": "To two or more: ishrabu."}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "A friend (a woman) is ill. Write three sentences: what she should do, and what she mustn't do.",
+              "checks": [
+                {"label": "an order to a woman: ishrabi, nāmi, irtāḥi ...", "type": "contains", "any": ["اشْرَبي", "وِاشْرَبي", "نامي", "وْنامي", "ارْتاحي", "وِارْتاحي", "خُدي", "وْخُدي", "كُلي", "وْكُلي", "ضَلّي", "وْضَلّي"]},
+                {"label": "don't: la, or mamnūʕ", "type": "contains", "any": ["لا", "وْلا", "مَمْنوع"]},
+                {"label": "three sentences", "type": "minSentences", "n": 3}
+              ],
+              "model": "خُدي الدَّوا بَعْد الْأَكِل، وِاشْرَبي مَيّ كْتير. ضَلّي بِالتَّخْت، وْنامي بَكّير. وْلا تِطْلَعي مِن الْبيت بُكْرة!",
+              "modelTr": "khudi id-dawa baʕd il-ʔakil, w-ishrabi mayy ktīr. ḍalli bit-takht, w-nāmi bakkīr. w-la tiṭlaʕi min il-bēt bukra!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-11-s",
+      "title": "Imm Rāmi",
+      "band": "A2",
+      "recap": "Ṭāriq chose the '94 Abdali tape, the woman on the bus who tells the young driver how to make maqlūbe, for the first episode. Manār wants the woman herself or her family on the programme, and Abu Ṭāriq's condition is the same, but nobody knows who she is. Then Emma and Līna spent a weekend in Aqaba: sun, fish, a storm, and on the bus home a big company in Amman rang Līna: they want to interview her for a job.",
+      "cast": [["Emma", "a physiotherapist from Bristol"], ["Līna", "Ṭāriq's sister, a pharmacist"], ["Umm Ṭāriq", "Ṭāriq's mother, upstairs"], ["Jūd", "Ṭāriq's daughter, nine"], ["Imm Rāmi", "the woman on the '94 Abdali tape"], ["Young Abu Ṭāriq", "the driver of bus seven, on the tape"]],
+      "paras": [
+        [
+          {"x": "إيمّا رِجْعَت مِن الْعَقَبة مْريضة.", "tr": "Ēmma rijʕat min il-ʕaʔabe mrīḍa.", "en": "Emma came back from Aqaba ill."},
+          {"x": "كان عِنْدْها سْخونة، وْكان راسْها يْوَجِّعْها، وْطول اللّيل كانَت تْقُحّ.", "tr": "kān ʕindha skhūne, w-kān rāsha ywajjiʕha, w-ṭūl il-lēl kānat tʔuḥḥ.", "en": "She had a fever, her head hurt, and she coughed all night."},
+          {"x": "ضَلَّت بِالتَّخْت تَلات تِيّام.", "tr": "ḍallat bit-takht talāt tiyyām.", "en": "She stayed in bed for three days."}
+        ],
+        [
+          {"x": "أَوَّل يوم، لينا إِجَت مِن الصَّيْدَلِيّة مَع قَنّينِة دَوا.", "tr": "awwal yōm, Līna ijat min iṣ-ṣaydaliyye maʕ ʔannīnit dawa.", "en": "On the first day, Līna came from the pharmacy with a bottle of medicine."},
+          {"x": "قَرَت الْوَرَقة اللّي مَع الدَّوا، مَكْتوبة بِالْفُصْحى، وْضِحْكَت.", "tr": "ʔarat il-waraʔa illi maʕ id-dawa, maktūbe bil-fuṣḥa, w-ḍiḥkat.", "en": "She read the leaflet that came with the medicine, written in Standard Arabic, and laughed."},
+          {"x": "يُؤْخَذُ بَعْدَ الطَّعامِ.", "tr": "yuʔkhadhu baʕda ṭ-ṭaʕām.", "en": "To be taken after meals.", "s": "Līna", "fusha": true},
+          {"x": "يَعْني: خُديه بَعْد الْأَكِل! ليش ما بِكْتُبوا زَيّ النّاس؟", "tr": "yaʕni: khudīh baʕd il-ʔakil! lēsh mā biktubu zayy in-nās?", "en": "That means: take it after food! Why don't they write like normal people?", "s": "Līna"},
+          {"x": "إيمّا ضِحْكَت، وْقَحَّت.", "tr": "Ēmma ḍiḥkat, w-ʔaḥḥat.", "en": "Emma laughed, and coughed."}
+        ],
+        [
+          {"x": "كُلّ يوم، إِمّ طارِق كانَت تِنْزَل لَعِنْد إيمّا مَع شورَبة، وْشاي بِمَرَمِيّة، وْعَسَل.", "tr": "kull yōm, Imm Ṭāriʔ kānat tinzal la-ʕind Ēmma maʕ shōraba, w-shāy bi-maramiyye, w-ʕasal.", "en": "Every day, Umm Ṭāriq came down to Emma's with soup, sage tea and honey."},
+          {"x": "اشْرَبي وْكُلي، وْلا تِطْلَعي مِن التَّخْت!", "tr": "ishrabi w-kuli, w-la tiṭlaʕi min it-takht!", "en": "Drink and eat, and don't get out of bed!", "s": "Umm Ṭāriq"},
+          {"x": "لَو لَبَسْتي جاكيت بِالْباص، ما كان مْرِضْتي.", "tr": "law labasti jākēt bil-bāṣ, mā kān mriḍti.", "en": "If you had worn a jacket on the bus, you wouldn't have got ill.", "s": "Umm Ṭāriq"},
+          {"x": "بَسّ يا خالْتو، بِالْعَقَبة الدِّنْيا كانَت شوب!", "tr": "bass yā khālto, bil-ʕaʔabe id-dinya kānat shōb!", "en": "But auntie, it was hot in Aqaba!", "s": "Emma"},
+          {"x": "وْبِعَمّان؟ بَرْد! يا حَرام، ضْعِفْتي.", "tr": "w-bi-ʕammān? bard! yā ḥarām, ḍʕifti.", "en": "And in Amman? Cold! You poor thing, you've lost weight.", "s": "Umm Ṭāriq"}
+        ],
+        [
+          {"x": "خالِد كان يِبْعَت رِسالة كُلّ يوم الصُّبْح.", "tr": "Khālid kān yibʕat risāle kull yōm iṣ-ṣubḥ.", "en": "Khālid sent a message every morning."},
+          {"x": "صَباح الْخير! سَلامْتِك. حَرارْتِك نِزْلَت؟", "tr": "ṣabāḥ il-khēr! salāmtik. ḥarārtik nizlat?", "en": "Good morning! Get well soon. Has your temperature gone down?", "s": "Khālid"},
+          {"x": "وْمُنى كَتْبَت مِن الْعِيادة:", "tr": "w-Mona katbat min il-ʕiyāde:", "en": "And Mona wrote from the clinic:"},
+          {"x": "الْعِيادة هادْية كْتير بَلا إيمّا! وْعَوْني إِجا يوم الْإِتْنين، وْسَأَل عَنِّك.", "tr": "il-ʕiyāde hādye ktīr bala Ēmma! w-ʕAwni ija yōm il-ʔitnēn, w-saʔal ʕannik.", "en": "The clinic is very quiet without Emma! And ʕAwni came on Monday and asked after you.", "s": "Mona"}
+        ],
+        [
+          {"x": "بِاللّيلة التّالْتة، إيمّا كانَت تَعْبانة كْتير، وْما قِدْرَت تِقْرا.", "tr": "bil-lēle it-tālte, Ēmma kānat taʕbāne ktīr, w-mā ʔidrat tiʔra.", "en": "On the third evening, Emma was very tired, and couldn't read."},
+          {"x": "فَتْحَت عَالْجَوّال شَريط أَرْبَعة وْتِسْعين، الْعَبْدَلي، اللّي بَعَتُه طارِق: شَريط الْمَقْلوبة.", "tr": "fatḥat ʕal-jawwāl sharīṭ arbaʕa w-tisʕīn, il-ʕAbdali, illi baʕato Ṭāriʔ: sharīṭ il-maʔlūbe.", "en": "She put on the '94 Abdali tape on her phone, the one Ṭāriq had sent: the maqlūbe tape."},
+          {"x": "بِأَوَّل الشَّريط، تَحْت صوت الْباص، سِمْعَت إِشي جْديد.", "tr": "bi-ʔawwal ish-sharīṭ, taḥt ṣōt il-bāṣ, simʕat ishi jdīd.", "en": "At the start of the tape, under the noise of the bus, she heard something new."},
+          {"x": "صَباح الْخير يا إِمّ رامي! لَوين الْيوم؟", "tr": "ṣabāḥ il-khēr yā Imm Rāmi! la-wēn il-yōm?", "en": "Good morning, Imm Rāmi! Where to today?", "s": "Young Abu Ṭāriq"},
+          {"x": "عَلى صْويلِح، عِنْد بِنْتي. بِنْتي بِتِطْبُخ أَحْسَن مِنّي، بَسّ لا تْقُلِّلْها!", "tr": "ʕala Ṣwēliḥ, ʕind binti. binti bitiṭbukh aḥsan minni, bass la tʔullilha!", "en": "To Ṣweileh, to my daughter's. My daughter cooks better than me, but don't tell her!", "s": "Imm Rāmi"},
+          {"x": "وِالشّوفير ضِحِك، وْهِيِّ ضِحْكَت كَمان.", "tr": "w-ish-shōfēr ḍiḥik, w-hiyye ḍiḥkat kamān.", "en": "And the driver laughed, and she laughed too."},
+          {"x": "إِمّ رامي! الْمَرة اسْمْها إِمّ رامي!", "tr": "Imm Rāmi! il-mara ismha Imm Rāmi!", "en": "Imm Rāmi! The woman's name is Imm Rāmi!", "s": "Emma"},
+          {"x": "كَتْبَت الاسْم عَلى وَرَقة جَنْب التَّخْت، وْنامَت.", "tr": "katbat il-ism ʕala waraʔa janb it-takht, w-nāmat.", "en": "She wrote the name on a piece of paper next to the bed, and went to sleep."}
+        ],
+        [
+          {"x": "الصُّبْح، حَرارِة إيمّا كانَت طَبيعِيّة.", "tr": "iṣ-ṣubḥ, ḥarārit Ēmma kānat ṭabīʕiyye.", "en": "In the morning, Emma's temperature was normal."},
+          {"x": "جود نِزْلَت قَبْل الْمَدْرَسة، وْإيمّا كَتْبَت بِجَدْوَلْها:", "tr": "Jūd nizlat ʔabl il-madrase, w-ʔĒmma katbat bi-jadwalha:", "en": "Jūd came down before school, and Emma wrote in her table:"},
+          {"x": "أَرْبَعة: إِمّ رامي، وْعِنْدْها بِنْت بِصْويلِح.", "tr": "arbaʕa: Imm Rāmi, w-ʕindha bint bi-Ṣwēliḥ.", "en": "Four: Imm Rāmi, and she has a daughter in Ṣweileh.", "s": "Emma"},
+          {"x": "إِمّ رامي؟ لازِم نْقول لَبابا!", "tr": "Imm Rāmi? lāzim nʔūl la-bāba!", "en": "Imm Rāmi? We have to tell Dad!", "s": "Jūd"},
+          {"x": "وْإِمّ طارِق فاتَت مَع صَحْن شورَبة.", "tr": "w-ʔImm Ṭāriʔ fātat maʕ ṣaḥn shōraba.", "en": "And Umm Ṭāriq came in with a bowl of soup."},
+          {"x": "الْحَمْدِ لِلَّه عَالسَّلامة يا بِنْتي!", "tr": "il-ḥamdi lilla ʕas-salāme yā binti!", "en": "Thank God you're better, my girl!", "s": "Umm Ṭāriq"},
+          {"x": "اللَّه يْسَلّْمِك يا خالْتو. أَنا مْنيحة هَسّا، وَاللَّه.", "tr": "alla ysallmik yā khālto. ana mnīḥa hassa, walla.", "en": "Thank you, auntie. I'm fine now, honestly.", "s": "Emma"},
+          {"x": "مْنيح. كُلي الشّورَبة كَمان.", "tr": "mnīḥ. kuli ish-shōraba kamān.", "en": "Good. Eat the soup too.", "s": "Umm Ṭāriq"}
+        ]
+      ],
+      "gloss": [
+        {"x": "طول اللّيل", "tr": "ṭūl il-lēl", "en": "all night"},
+        {"x": "تِيّام", "tr": "tiyyām", "en": "days (after three to ten: talāt tiyyām)"},
+        {"x": "الْوَرَقة", "tr": "il-waraʔa", "en": "the paper; here: the leaflet"},
+        {"x": "يُؤْخَذُ بَعْدَ الطَّعامِ", "tr": "yuʔkhadhu baʕda ṭ-ṭaʕām", "en": "to be taken after meals (Standard)"},
+        {"x": "زَيّ النّاس", "tr": "zayy in-nās", "en": "like normal people"},
+        {"x": "تِنْزَل", "tr": "tinzal", "en": "come down (nizil, binzal)"},
+        {"x": "جاكيت", "tr": "jākēt", "en": "a jacket"},
+        {"x": "شوب", "tr": "shōb", "en": "hot (of the weather)"},
+        {"x": "يا حَرام", "tr": "yā ḥarām", "en": "poor thing"},
+        {"x": "رِسالة", "tr": "risāle", "en": "a message"},
+        {"x": "نِزْلَت", "tr": "nizlat", "en": "here: gone down"},
+        {"x": "بَلا", "tr": "bala", "en": "without"},
+        {"x": "عَنِّك", "tr": "ʕannik", "en": "about you (to a woman); saʔal ʕan: ask after"},
+        {"x": "قِدْرَت", "tr": "ʔidrat", "en": "she could (ʔidir, biʔdar)"},
+        {"x": "فَتْحَت", "tr": "fatḥat", "en": "here: she put on, played"},
+        {"x": "لَوين", "tr": "la-wēn", "en": "where to"},
+        {"x": "لا تْقُلِّلْها", "tr": "la tʔullilha", "en": "don't tell her"},
+        {"x": "جَدْوَل", "tr": "jadwal", "en": "a table, a list"},
+        {"x": "بابا", "tr": "bāba", "en": "Dad"},
+        {"x": "فاتَت", "tr": "fātat", "en": "she came in"}
+      ],
+      "questions": [
+        {"q": "What was wrong with Emma when she came back?", "options": ["She had a fever, a headache and a cough.", "She had hurt her leg.", "She had a stomach ache."], "answer": 0},
+        {"q": "What did Līna bring?", "options": ["soup", "a bottle of medicine", "honey"], "answer": 1},
+        {"q": "Why did Līna laugh?", "options": ["at Emma's cough", "at a message from Khālid", "at the Standard Arabic on the leaflet"], "answer": 2},
+        {"q": "What does Umm Ṭāriq think would have stopped Emma getting ill?", "options": ["a jacket on the bus", "not swimming in the sea", "staying in Amman"], "answer": 0},
+        {"q": "Who asked after Emma at the clinic?", "options": ["Khālid", "ʕAwni", "Ṭāriq"], "answer": 1},
+        {"q": "What did Emma hear at the start of the tape?", "options": ["the driver's name", "a new recipe", "the woman's name, Imm Rāmi"], "answer": 2},
+        {"q": "Where was Imm Rāmi going?", "options": ["to her daughter's in Ṣweileh", "to the market in Abdali", "to as-Salt"], "answer": 0},
+        {"q": "How was Emma the next morning?", "options": ["She still had a fever.", "Her temperature was normal.", "She went to work."], "answer": 1}
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-11-t1",
+      "title": "The family group: how's Emma?",
+      "band": "A2",
+      "paras": [
+        [
+          {"x": "صَباح الْخير يا إيمّا. كيفِك الْيوم؟ نِمْتي مْنيح؟", "tr": "ṣabāḥ il-khēr yā Ēmma. kīfik il-yōm? nimti mnīḥ?", "en": "Good morning, Emma. How are you today? Did you sleep well?", "s": "Umm Ṭāriq"},
+          {"x": "صَباح النّور يا خالْتو. لِسّا عِنْدي سْخونة، وْراسي بِوَجِّعْني.", "tr": "ṣabāḥ in-nūr yā khālto. lissa ʕindi skhūne, w-rāsi biwajjiʕni.", "en": "Good morning, auntie. I've still got a fever, and my head hurts.", "s": "Emma"}
+        ],
+        [
+          {"x": "سَلامْتِك يا بِنْتي! اشْرَبي شاي بِمَرَمِيّة، وْحُطّي فيه مَعْلَقْتين عَسَل.", "tr": "salāmtik yā binti! ishrabi shāy bi-maramiyye, w-ḥuṭṭi fī maʕlaʔtēn ʕasal.", "en": "Get well soon, my girl! Drink sage tea, and put two spoons of honey in it.", "s": "Umm Ṭāriq"},
+          {"x": "وْنامي بَكّير، وْلا تِطْلَعي بَرّا!", "tr": "w-nāmi bakkīr, w-la tiṭlaʕi barra!", "en": "And go to bed early, and don't go out!", "s": "Umm Ṭāriq"}
+        ],
+        [
+          {"x": "وِالدَّوا: مَعْلَقْتين تَلات مَرّات بِالْيوم، بَعْد الْأَكِل. مِش عَلى بَطْن فاضي!", "tr": "w-id-dawa: maʕlaʔtēn talāt marrāt bil-yōm, baʕd il-ʔakil. mish ʕala baṭn fāḍi!", "en": "And the medicine: two spoons three times a day, after food. Not on an empty stomach!", "s": "Līna"},
+          {"x": "وِاشْرَبي مَيّ كْتير. هادا كَلام صَيْدَلِيّة!", "tr": "w-ishrabi mayy ktīr. hāda kalām ṣaydaliyye!", "en": "And drink lots of water. That's a pharmacist talking!", "s": "Līna"}
+        ],
+        [
+          {"x": "بَسّ ما بِدّي آكُل إِشي.", "tr": "bass mā biddi ākul ishi.", "en": "But I don't want to eat anything.", "s": "Emma"},
+          {"x": "رَح أَجيبْلِك شورَبة عَالضُّهْر. لازِم تاكْلي!", "tr": "raḥ ajīblik shōraba ʕaḍ-ḍuhr. lāzim tākli!", "en": "I'll bring you soup at midday. You have to eat!", "s": "Umm Ṭāriq"}
+        ],
+        [
+          {"x": "إيمّا! رَسَمْتِلِّك صورة: إِنْتي بِالتَّخْت، وْسِتّي مَعْها طَنْجَرة شورَبة كْبيرة.", "tr": "Ēmma! rasamtillik ṣūra: inti bit-takht, w-sitti maʕha ṭanjara shōraba kbīre.", "en": "Emma! I've drawn you a picture: you in bed, and Grandma with a big pot of soup.", "s": "Jūd"},
+          {"x": "يا سَلام! حِلْوة كْتير يا جود. بَسّ ليش أَنْفي أَحْمَر؟", "tr": "yā salām! ḥilwe ktīr yā Jūd. bass lēsh anfi aḥmar?", "en": "How lovely! It's really nice, Jūd. But why is my nose red?", "s": "Emma"},
+          {"x": "لَإِنِّك مْريضة!", "tr": "laʔinnik mrīḍa!", "en": "Because you're ill!", "s": "Jūd"}
+        ],
+        [
+          {"x": "سَلامْتِك يا إيمّا. جود بِدّْها تِنْزَل لَعِنْدِك بَعْد الْمَدْرَسة، بَسّ قُلْتِلْها: لا، إيمّا لازِم تْنام.", "tr": "salāmtik yā Ēmma. Jūd biddha tinzal la-ʕindik baʕd il-madrase, bass ʔultilha: la, Ēmma lāzim tnām.", "en": "Get well soon, Emma. Jūd wants to come down to you after school, but I told her: no, Emma has to sleep.", "s": "Hāla"},
+          {"x": "بَسّ أَنا مِش مْريضة!", "tr": "bass ana mish mrīḍa!", "en": "But I'm not ill!", "s": "Jūd"},
+          {"x": "خَلّيها تيجي بُكْرة يا هالة.", "tr": "khallīha tīji bukra yā Hāla.", "en": "Let her come tomorrow, Hāla.", "s": "Emma"}
+        ],
+        [
+          {"x": "سَلامْتِك يا إيمّا. بَعَتِّلِّك شَريط الْمَقْلوبة عَالْجَوّال، إِذا بِدِّك تِسْمَعي.", "tr": "salāmtik yā Ēmma. baʕattillik sharīṭ il-maʔlūbe ʕal-jawwāl, iza biddik tismaʕi.", "en": "Get well soon, Emma. I've sent you the maqlūbe tape on your phone, if you want to listen.", "s": "Ṭāriq"},
+          {"x": "يِسْلَموا يا طارِق!", "tr": "yislamu yā Ṭāriʔ!", "en": "Thanks, Ṭāriq!", "s": "Emma"}
+        ]
+      ],
+      "gloss": [
+        {"x": "فيه", "tr": "fī", "en": "in it"},
+        {"x": "بَطْن فاضي", "tr": "baṭn fāḍi", "en": "an empty stomach"},
+        {"x": "كَلام", "tr": "kalām", "en": "words, talk"},
+        {"x": "عَالضُّهْر", "tr": "ʕaḍ-ḍuhr", "en": "at midday"},
+        {"x": "رَسَمْتِلِّك", "tr": "rasamtillik", "en": "I drew for you (rasam, birsum: draw)"},
+        {"x": "طَنْجَرة", "tr": "ṭanjara", "en": "a pot, a saucepan"},
+        {"x": "يا سَلام", "tr": "yā salām", "en": "how lovely"},
+        {"x": "لَإِنِّك", "tr": "laʔinnik", "en": "because you (to a woman)"},
+        {"x": "بَعَتِّلِّك", "tr": "baʕattillik", "en": "I've sent you (to a woman)"}
+      ],
+      "questions": [
+        {"q": "How is Emma this morning?", "options": ["She's much better and hungry.", "She still has a fever and a headache.", "She slept well and has no fever."], "answer": 1},
+        {"q": "What does Umm Ṭāriq tell her to drink?", "options": ["sage tea with two spoons of honey", "ginger tea with lemon", "coffee with honey"], "answer": 0},
+        {"q": "How must Emma take the medicine?", "options": ["before food, twice a day", "three times a day, after food", "at night only"], "answer": 1},
+        {"q": "What will Umm Ṭāriq bring at midday?", "options": ["bread", "medicine", "soup"], "answer": 2},
+        {"q": "What is in Jūd's picture?", "options": ["Emma in bed, and her grandmother with a big pot of soup", "Emma at the clinic", "the bus in Aqaba"], "answer": 0},
+        {"q": "What has Ṭāriq sent Emma?", "options": ["a photo of the studio", "the maqlūbe tape", "a message from Manār"], "answer": 1}
+      ]
+    },
+    {
+      "id": "a2-11-t2",
+      "title": "The leaflet",
+      "band": "A2",
+      "paras": [
+        [
+          {"x": "لينا، الْوَرَقة بِالْفُصْحى، وْفْهِمْت نُصّْها بَسّ. اقْريلي ياها!", "tr": "Līna, il-waraʔa bil-fuṣḥa, w-fhimt nuṣṣha bass. iʔrīli yāha!", "en": "Līna, the leaflet is in Standard Arabic, and I only understood half of it. Read it to me!", "s": "Emma"}
+        ],
+        [
+          {"x": "شَرابٌ لِلسُّعالِ", "tr": "sharābun lis-suʕāl", "en": "Cough syrup", "fusha": true},
+          {"x": "شَرابٌ لِعِلاجِ السُّعالِ وَالزُّكامِ.", "tr": "sharābun li-ʕilāji s-suʕāli wa z-zukām.", "en": "A syrup to treat coughs and colds.", "fusha": true},
+          {"x": "الْجُرْعَةُ لِلْكِبارِ: مِلْعَقَتانِ، ثَلاثَ مَرّاتٍ في الْيَوْمِ.", "tr": "al-jurʕatu lil-kibār: milʕaqatāni, thalātha marrātin fi l-yawm.", "en": "Dose for adults: two spoons, three times a day.", "fusha": true},
+          {"x": "الْأَطْفالُ مِنْ ٦ إِلى ١٢ سَنَةً: مِلْعَقَةٌ واحِدَةٌ، ثَلاثَ مَرّاتٍ في الْيَوْمِ.", "tr": "al-ʔaṭfālu min sitti ilā ithnatay ʕashrata sanatan: milʕaqatun wāḥidatun, thalātha marrātin fi l-yawm.", "en": "Children from 6 to 12: one spoon, three times a day.", "fusha": true},
+          {"x": "يُؤْخَذُ بَعْدَ الطَّعامِ.", "tr": "yuʔkhadhu baʕda ṭ-ṭaʕām.", "en": "To be taken after meals.", "fusha": true},
+          {"x": "لا يُعْطى لِلْأَطْفالِ دونَ السّادِسَةِ مِنَ الْعُمْرِ.", "tr": "lā yuʕṭā lil-ʔaṭfāli dūna s-sādisati mina l-ʕumr.", "en": "Not to be given to children under six.", "fusha": true},
+          {"x": "إِذا اسْتَمَرَّتِ الْحَرارَةُ أَكْثَرَ مِنْ ثَلاثَةِ أَيّامٍ، يُرْجى مُراجَعَةُ الطَّبيبِ.", "tr": "idhā stamarrati l-ḥarāratu akthara min thalāthati ayyām, yurjā murājaʕatu ṭ-ṭabīb.", "en": "If the fever lasts more than three days, please see a doctor.", "fusha": true},
+          {"x": "قَدْ يُسَبِّبُ النُّعاسَ، فَلا تَقُدِ السَّيّارَةَ بَعْدَ تَناوُلِهِ.", "tr": "qad yusabbibu n-nuʕās, fa-lā taqudi s-sayyārata baʕda tanāwulih.", "en": "It may cause drowsiness, so do not drive after taking it.", "fusha": true},
+          {"x": "يُحْفَظُ بَعيدًا عَنْ مُتَناوَلِ الْأَطْفالِ.", "tr": "yuḥfaẓu baʕīdan ʕan mutanāwali l-ʔaṭfāl.", "en": "Keep out of the reach of children.", "fusha": true}
+        ],
+        [
+          {"x": "يَعْني: الْكْبار بْياخْدوا مَعْلَقْتين، تَلات مَرّات بِالْيوم، بَعْد الْأَكِل.", "tr": "yaʕni: il-kbār byākhdu maʕlaʔtēn, talāt marrāt bil-yōm, baʕd il-ʔakil.", "en": "That means: adults take two spoons, three times a day, after food.", "s": "Līna"},
+          {"x": "وِالْأَطْفال؟", "tr": "w-il-ʔaṭfāl?", "en": "And children?", "s": "Emma"},
+          {"x": "مِن سِتّ سْنين، مَعْلَقة وَحْدة. وِاللّي أَزْغَر مِن سِتّ سْنين، مَمْنوع.", "tr": "min sitt snīn, maʕlaʔa waḥde. w-illi azghar min sitt snīn, mamnūʕ.", "en": "From six, one spoon. And for anyone younger than six, it's not allowed.", "s": "Līna"},
+          {"x": "وْإِذا ضَلَّت الْحَرارة؟", "tr": "w-ʔiza ḍallat il-ḥarāra?", "en": "And if the temperature stays high?", "s": "Emma"},
+          {"x": "إِذا ضَلَّت أَكْتَر مِن تَلات تِيّام، بِنْروح عَالدُّكْتور. وِالدَّوا بِجيب النّوم، فَلا تْسوقي!", "tr": "iza ḍallat aktar min talāt tiyyām, binrūḥ ʕad-duktōr. w-id-dawa bijīb in-nōm, fa-la tsūʔi!", "en": "If it stays more than three days, we go to the doctor. And the medicine makes you sleepy, so don't drive!", "s": "Līna"},
+          {"x": "ما عِنْدي سَيّارة!", "tr": "mā ʕindi sayyāra!", "en": "I haven't got a car!", "s": "Emma"},
+          {"x": "أَحْسَن. ماشي؟", "tr": "aḥsan. māshi?", "en": "All the better. OK?", "s": "Līna"},
+          {"x": "ماشي، يا دُكْتورة لينا.", "tr": "māshi, yā duktōra Līna.", "en": "OK, Doctor Līna.", "s": "Emma"},
+          {"x": "صَيْدَلِيّة، مِش دُكْتورة!", "tr": "ṣaydaliyye, mish duktōra!", "en": "Pharmacist, not doctor!", "s": "Līna"}
+        ]
+      ],
+      "gloss": [
+        {"x": "اقْريلي ياها", "tr": "iʔrīli yāha", "en": "read it to me (to a woman)"},
+        {"x": "شَرابٌ", "tr": "sharābun", "en": "a syrup (Standard)"},
+        {"x": "السُّعالِ", "tr": "as-suʕāl", "en": "coughing, a cough (Standard; in Amman people say biʔuḥḥ)"},
+        {"x": "الزُّكامِ", "tr": "az-zukām", "en": "a cold (Standard; in Amman rashḥ)"},
+        {"x": "الْجُرْعَةُ", "tr": "al-jurʕa", "en": "the dose"},
+        {"x": "مِلْعَقَتانِ", "tr": "milʕaqatāni", "en": "two spoons (Standard; in Amman maʕlaʔtēn)"},
+        {"x": "دونَ السّادِسَةِ", "tr": "dūna s-sādisa", "en": "under six"},
+        {"x": "اسْتَمَرَّتِ", "tr": "stamarrat", "en": "went on, lasted"},
+        {"x": "يُرْجى مُراجَعَةُ الطَّبيبِ", "tr": "yurjā murājaʕatu ṭ-ṭabīb", "en": "please see a doctor"},
+        {"x": "يُسَبِّبُ النُّعاسَ", "tr": "yusabbibu n-nuʕās", "en": "causes drowsiness"},
+        {"x": "مُتَناوَلِ", "tr": "mutanāwal", "en": "reach"},
+        {"x": "أَزْغَر", "tr": "azghar", "en": "younger, smaller"},
+        {"x": "بِجيب النّوم", "tr": "bijīb in-nōm", "en": "makes you sleepy (brings sleep)"},
+        {"x": "فَلا", "tr": "fa-la", "en": "so don't"}
+      ],
+      "questions": [
+        {"q": "What is the medicine for?", "options": ["a headache", "coughs and colds", "a stomach ache"], "answer": 1},
+        {"q": "How much do adults take?", "options": ["one spoon three times a day", "two spoons once a day", "two spoons three times a day"], "answer": 2},
+        {"q": "When do you take it?", "options": ["after meals", "before meals", "at night"], "answer": 0},
+        {"q": "Who must not take it?", "options": ["children under six", "children under twelve", "old people"], "answer": 0},
+        {"q": "When should you see a doctor?", "options": ["after one day", "if you feel sleepy", "if the fever lasts more than three days"], "answer": 2},
+        {"q": "Why does Līna say Emma mustn't drive?", "options": ["Emma has no licence.", "The medicine makes you sleepy.", "Emma has a fever."], "answer": 1},
+        {"q": "What is Līna's job, she says?", "options": ["doctor", "pharmacist", "nurse"], "answer": 1}
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-11-h1",
+      "title": "At Līna's pharmacy",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Līna at the pharmacy counter, with Abu Wāʔil, a father",
+      "paras": [
+        [
+          {"x": "مَسا الْخير، تْفَضَّل.", "tr": "masa il-khēr, tfaḍḍal.", "en": "Good evening, go ahead.", "s": "Līna"},
+          {"x": "مَسا النّور. ابْني عِنْدُه سْخونة مِن مْبارِح بِاللّيل. بِدّي دَوا، لَو سَمَحْتي.", "tr": "masa in-nūr. ibni ʕindo skhūne min mbāriḥ bil-lēl. biddi dawa, law samaḥti.", "en": "Good evening. My son has had a fever since last night. I'd like some medicine, please.", "s": "Abu Wāʔil"},
+          {"x": "سَلامْتُه! قَدّيش حَرارْتُه؟", "tr": "salāmto! ʔaddēsh ḥarārto?", "en": "I hope he gets well! What's his temperature?", "s": "Līna"},
+          {"x": "تِسْعة وْتَلاتين. وْما بِدُّه ياكُل إِشي، بَسّ بِنام.", "tr": "tisʕa w-talātīn. w-mā biddo yākul ishi, bass binām.", "en": "Thirty nine. And he doesn't want to eat anything; he just sleeps.", "s": "Abu Wāʔil"}
+        ],
+        [
+          {"x": "بِقُحّ؟ حَلْقُه بِوَجّْعُه؟", "tr": "biʔuḥḥ? ḥalʔo biwajjʕo?", "en": "Is he coughing? Does his throat hurt?", "s": "Līna"},
+          {"x": "لا، ما بِقُحّ. بَسّ راسُه بِوَجّْعُه شْوَيّ.", "tr": "la, mā biʔuḥḥ. bass rāso biwajjʕo shwayy.", "en": "No, he isn't coughing. His head hurts a bit, that's all.", "s": "Abu Wāʔil"},
+          {"x": "طَيِّب. خُد هادا: حَبّ لَلسّْخونة وِالْوَجَع. حَبّة كُلّ سِتّ ساعات، بَعْد الْأَكِل.", "tr": "ṭayyib. khud hāda: ḥabb las-skhūne w-il-wajaʕ. ḥabbe kull sitt sāʕāt, baʕd il-ʔakil.", "en": "All right. Take this: pills for fever and pain. One every six hours, after food.", "s": "Līna"}
+        ],
+        [
+          {"x": "حَبّ؟ بَسّ ابْني زْغير. عُمْرُه خَمْس سْنين.", "tr": "ḥabb? bass ibni zghīr. ʕumro khams snīn.", "en": "Pills? But my son is small. He's five.", "s": "Abu Wāʔil"},
+          {"x": "خَمْس سْنين؟ لا، لا! هادا لَلْكْبار بَسّ.", "tr": "khams snīn? la, la! hāda lal-kbār bass.", "en": "Five? No, no! This is only for adults.", "s": "Līna"},
+          {"x": "خُد هادا: دَوا لَلْأَطْفال، بِقَنّينة. مَعْلَقة زْغيرة، تَلات مَرّات بِالْيوم.", "tr": "khud hāda: dawa lal-ʔaṭfāl, bi-ʔannīne. maʕlaʔa zghīre, talāt marrāt bil-yōm.", "en": "Take this: a medicine for children, in a bottle. A small spoon, three times a day.", "s": "Līna"},
+          {"x": "مَعْلَقة زْغيرة، تَلات مَرّات. وْإِذا ما أَكَل؟", "tr": "maʕlaʔa zghīre, talāt marrāt. w-ʔiza mā akal?", "en": "A small spoon, three times. And if he doesn't eat?", "s": "Abu Wāʔil"},
+          {"x": "مِش مُشْكِلة. بَسّ لازِم يِشْرَب مَيّ كْتير، وْيِرْتاح. بُكْرة بَلاش مَدْرَسة.", "tr": "mish mushkile. bass lāzim yishrab mayy ktīr, w-yirtāḥ. bukra balāsh madrase.", "en": "That's no problem. But he has to drink lots of water and rest. No school tomorrow.", "s": "Līna"},
+          {"x": "بَلاش مَدْرَسة؟ هادا رَح يِنْبَسِط!", "tr": "balāsh madrase? hāda raḥ yinbasiṭ!", "en": "No school? He'll love that!", "s": "Abu Wāʔil"}
+        ],
+        [
+          {"x": "وْإِذا ضَلَّت السّْخونة أَكْتَر مِن يومين، خُدُه عَالدُّكْتور.", "tr": "w-ʔiza ḍallat is-skhūne aktar min yōmēn, khudo ʕad-duktōr.", "en": "And if the fever goes on more than two days, take him to the doctor.", "s": "Līna"},
+          {"x": "يِسْلَموا. قَدّيش؟", "tr": "yislamu. ʔaddēsh?", "en": "Thanks. How much is it?", "s": "Abu Wāʔil"},
+          {"x": "دينارين وْنُصّ. وْسَلامْتُه.", "tr": "dīnārēn w-nuṣṣ. w-salāmto.", "en": "Two and a half dinars. And I hope he gets well.", "s": "Līna"},
+          {"x": "اللَّه يْسَلّْمِك.", "tr": "alla ysallmik.", "en": "Thank you.", "s": "Abu Wāʔil"}
+        ]
+      ],
+      "gloss": [
+        {"x": "حَلْقُه", "tr": "ḥalʔo", "en": "his throat (ḥalʔ)"},
+        {"x": "حَبّ", "tr": "ḥabb", "en": "pills (ḥabbe: one pill)"},
+        {"x": "ساعات", "tr": "sāʕāt", "en": "hours"},
+        {"x": "لَلْكْبار", "tr": "lal-kbār", "en": "for adults"},
+        {"x": "مُشْكِلة", "tr": "mushkile", "en": "a problem"},
+        {"x": "بَلاش مَدْرَسة", "tr": "balāsh madrase", "en": "no school"},
+        {"x": "يِنْبَسِط", "tr": "yinbasiṭ", "en": "be pleased, enjoy it"},
+        {"x": "خُدُه", "tr": "khudo", "en": "take him"}
+      ],
+      "questions": [
+        {"q": "Why has the man come to the pharmacy?", "options": ["His son has a fever.", "His back hurts.", "His wife has a cough."], "answer": 0},
+        {"q": "What is the boy's temperature?", "options": ["thirty eight", "forty", "thirty nine"], "answer": 2},
+        {"q": "Does the boy have a cough?", "options": ["Yes, all night.", "No, but his head hurts a bit.", "No, but his throat hurts."], "answer": 1},
+        {"q": "What does Līna give him first?", "options": ["pills", "a cream", "a bottle of medicine"], "answer": 0},
+        {"q": "Why does Līna change the medicine?", "options": ["The pills are too dear.", "The boy is only five, and the pills are for adults.", "The man doesn't like pills."], "answer": 1},
+        {"q": "How often should the boy take the new medicine?", "options": ["twice a day", "every six hours", "three times a day"], "answer": 2},
+        {"q": "What does the father think of no school tomorrow?", "options": ["His son will be pleased.", "His son will be sad.", "It's a bad idea."], "answer": 0},
+        {"q": "When should they see a doctor?", "options": ["tomorrow morning", "if the fever goes on more than two days", "if the boy doesn't eat"], "answer": 1}
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-11-d",
+      "title": "Get well soon",
+      "lines": [
+        {"x": "راسي بِوَجِّعْني مِن الصُّبْح.", "tr": "rāsi biwajjiʕni min iṣ-ṣubḥ.", "en": "My head has been hurting since this morning."},
+        {"x": "إيدي بِتْوَجِّعْني كْتير.", "tr": "īdi bitwajjiʕni ktīr.", "en": "My hand hurts a lot."},
+        {"x": "رَقَبْتُه بِتْوَجّْعُه مِن مْبارِح.", "tr": "raʔabto bitwajjʕo min mbāriḥ.", "en": "His neck has been hurting since yesterday."},
+        {"x": "عِنْدْها سْخونة، وْحَرارِتْها عالْية.", "tr": "ʕindha skhūne, w-ḥarāritha ʕālye.", "en": "She has a fever, and her temperature is high."},
+        {"x": "صارْلي يومين بَقُحّ بِاللّيل.", "tr": "ṣārli yōmēn baʔuḥḥ bil-lēl.", "en": "I've been coughing at night for two days."},
+        {"x": "أَنا تَعْبانة، وْبِدّي أَنام.", "tr": "ana taʕbāne, w-biddi anām.", "en": "I'm tired, and I want to sleep."},
+        {"x": "مَمْنوع الْمِلِح، بَسّ الْمِشْوار مَسْموح.", "tr": "mamnūʕ il-mileḥ, bass il-mishwār masmūḥ.", "en": "No salt, but walking is allowed."},
+        {"x": "الدُّكْتور فَحَصْني، وْكُلّ إِشي طَبيعي.", "tr": "id-duktōr faḥaṣni, w-kull ishi ṭabīʕi.", "en": "The doctor examined me, and everything is normal."},
+        {"x": "خُدي مَعْلَقْتين بَعْد الْأَكِل.", "tr": "khudi maʕlaʔtēn baʕd il-ʔakil.", "en": "Take two spoons after food. (to a woman)"},
+        {"x": "الْحَمْدِ لِلَّه عَالسَّلامة يا خالْتو!", "tr": "il-ḥamdi lilla ʕas-salāme yā khālto!", "en": "Thank God you're better, auntie!"}
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-11-tr",
+      "title": "After the doctor's",
+      "intro": "A message to a friend after the doctor's. You are a woman.",
+      "lines": [
+        {"en": "I've had a fever since yesterday, and my head hurts.", "x": "عِنْدي سْخونة مِن مْبارِح، وْراسي بِوَجِّعْني.", "tr": "ʕindi skhūne min mbāriḥ, w-rāsi biwajjiʕni.", "alts": ["عِنْدي سْخونة مِن مْبارِح وْراسي بِوَجِّعْني.", "مِن مْبارِح عِنْدي سْخونة، وْراسي بِوَجِّعْني.", "عِنْدي حَرارة مِن مْبارِح، وْراسي بِوَجِّعْني.", "صارْلي مِن مْبارِح عِنْدي سْخونة، وْراسي بِوَجِّعْني."], "altsTr": ["ʕindi skhūne min mbāriḥ w-rāsi biwajjiʕni.", "min mbāriḥ ʕindi skhūne, w-rāsi biwajjiʕni.", "ʕindi ḥarāra min mbāriḥ, w-rāsi biwajjiʕni.", "ṣārli min mbāriḥ ʕindi skhūne, w-rāsi biwajjiʕni."]},
+        {"en": "The doctor examined me and said it was a cold, nothing serious.", "x": "الدُّكْتور فَحَصْني وْقال إِنُّه رَشْح، إِشي بَسيط.", "tr": "id-duktōr faḥaṣni w-ʔāl inno rashḥ, ishi basīṭ.", "alts": ["الدُّكْتور فَحَصْني، وْقال إِنُّه رَشْح، إِشي بَسيط.", "الدُّكْتور فَحَصْني وْقال: رَشْح، إِشي بَسيط.", "الدُّكْتور فَحَصْني وْقال إِنُّه بَرْد، إِشي بَسيط.", "الدُّكْتور فَحَصْني وْقال إِنُّه رَشْح، مِش إِشي كْبير.", "الدُّكْتورة فَحَصِتْني وْقالَت إِنُّه رَشْح، إِشي بَسيط."], "altsTr": ["id-duktōr faḥaṣni, w-ʔāl inno rashḥ, ishi basīṭ.", "id-duktōr faḥaṣni w-ʔāl: rashḥ, ishi basīṭ.", "id-duktōr faḥaṣni w-ʔāl inno bard, ishi basīṭ.", "id-duktōr faḥaṣni w-ʔāl inno rashḥ, mish ishi kbīr.", "id-duktōra faḥaṣitni w-ʔālat inno rashḥ, ishi basīṭ."]},
+        {"en": "He said: rest, drink a lot of water, and don't go to work for two days.", "x": "قال: ارْتاحي، اشْرَبي مَيّ كْتير، وْلا تْروحي عَالشُّغْل يومين.", "tr": "ʔāl: irtāḥi, ishrabi mayy ktīr, w-la trūḥi ʕash-shughl yōmēn.", "alts": ["قال: ارْتاحي، وِاشْرَبي مَيّ كْتير، وْلا تْروحي عَالشُّغْل يومين.", "قال: ارْتاحي، اشْرَبي مَيّ كْتير، وْلا تْروحي عَالشُّغْل لَمُدِّة يومين.", "قالّي: ارْتاحي، اشْرَبي مَيّ كْتير، وْلا تْروحي عَالشُّغْل يومين."], "altsTr": ["ʔāl: irtāḥi, w-ishrabi mayy ktīr, w-la trūḥi ʕash-shughl yōmēn.", "ʔāl: irtāḥi, ishrabi mayy ktīr, w-la trūḥi ʕash-shughl la-muddit yōmēn.", "ʔalli: irtāḥi, ishrabi mayy ktīr, w-la trūḥi ʕash-shughl yōmēn."]},
+        {"en": "The pharmacist gave me medicine; I have to take it after food.", "x": "الصَّيْدَلي أَعْطاني دَوا، وْلازِم آخْدُه بَعْد الْأَكِل.", "tr": "iṣ-ṣaydali aʕṭāni dawa, w-lāzim ākhdo baʕd il-ʔakil.", "alts": ["الصَّيْدَلي أَعْطاني دَوا، لازِم آخْدُه بَعْد الْأَكِل.", "الصَّيْدَلِيّة أَعْطَتْني دَوا، وْلازِم آخْدُه بَعْد الْأَكِل.", "الصَّيْدَلي أَعْطاني دَوا وْلازِم آخْدُه بَعْد الْأَكِل."], "altsTr": ["iṣ-ṣaydali aʕṭāni dawa, lāzim ākhdo baʕd il-ʔakil.", "iṣ-ṣaydaliyye aʕṭatni dawa, w-lāzim ākhdo baʕd il-ʔakil.", "iṣ-ṣaydali aʕṭāni dawa w-lāzim ākhdo baʕd il-ʔakil."]},
+        {"en": "I'll be back at work on Thursday.", "x": "رَح أَرْجَع عَالشُّغْل يوم الْخَميس.", "tr": "raḥ arjaʕ ʕash-shughl yōm il-khamīs.", "alts": ["بَرْجَع عَالشُّغْل يوم الْخَميس.", "يوم الْخَميس رَح أَرْجَع عَالشُّغْل.", "رَح أَرْجَع عَالشُّغْل الْخَميس."], "altsTr": ["barjaʕ ʕash-shughl yōm il-khamīs.", "yōm il-khamīs raḥ arjaʕ ʕash-shughl.", "raḥ arjaʕ ʕash-shughl il-khamīs."]}
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-11-b",
+      "title": "The leaflet, in Ammani",
+      "sents": [
+        {"x": "هادا دَوا إِذا بِتْقُحّ، وْإِذا عِنْدَك رَشْح.", "tr": "hāda dawa iza bitʔuḥḥ, w-ʔiza ʕindak rashḥ.", "en": "This medicine is for when you're coughing, or you've got a cold."},
+        {"x": "الْكْبار بْياخْدوا مَعْلَقْتين، تَلات مَرّات بِالْيوم، بَعْد الْأَكِل.", "tr": "il-kbār byākhdu maʕlaʔtēn, talāt marrāt bil-yōm, baʕd il-ʔakil.", "en": "Adults take two spoons, three times a day, after food."},
+        {"x": "وِالْأَطْفال مِن سِتّ سْنين بْياخْدوا مَعْلَقة وَحْدة، تَلات مَرّات بِالْيوم.", "tr": "w-il-ʔaṭfāl min sitt snīn byākhdu maʕlaʔa waḥde, talāt marrāt bil-yōm.", "en": "Children from six take one spoon, three times a day."},
+        {"x": "بَسّ مَمْنوع لَلْأَطْفال اللّي عُمْرْهُم أَقَلّ مِن سِتّ سْنين.", "tr": "bass mamnūʕ lal-ʔaṭfāl illi ʕumrhum aʔall min sitt snīn.", "en": "But it isn't allowed for children under six."},
+        {"x": "إِذا ضَلَّت الْحَرارة أَكْتَر مِن تَلات تِيّام، روح عَالدُّكْتور.", "tr": "iza ḍallat il-ḥarāra aktar min talāt tiyyām, rūḥ ʕad-duktōr.", "en": "If the fever goes on more than three days, go to the doctor."},
+        {"x": "وْهادا الدَّوا بِجيب النّوم، فَلا تْسوق بَعْدُه.", "tr": "w-hāda id-dawa bijīb in-nōm, fa-la tsūʔ baʕdo.", "en": "And this medicine makes you sleepy, so don't drive after it."},
+        {"x": "وْخَلّيه بْعيد عَن الْأَطْفال.", "tr": "w-khallīh bʕīd ʕan il-ʔaṭfāl.", "en": "And keep it away from children."}
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-11-sc",
+      "title": "At the pharmacy",
+      "speaker": "Imm Ghassān",
+      "brief": "You are Līna, at the pharmacy. An older woman comes in, worried. Talk to her as to a woman, and call her khālto.",
+      "turns": [
+        {
+          "npc": "مَسا الْخير يا بِنْتي. ضَهْري بِوَجِّعْني كْتير، وْما بَعْرِف شو أَعْمَل.",
+          "npcEn": "Good evening, dear. My back hurts a lot, and I don't know what to do.",
+          "tr": "masa il-khēr yā binti. ḍahri biwajjiʕni ktīr, w-mā baʕrif shū aʕmal.",
+          "intent": "Wish her well, and ask her where it hurts.",
+          "accept": ["سَلامْتِك يا خالْتو! وين بِوَجّْعِك؟", "سَلامْتِك! وين بِوَجّْعِك بِالضَّهْر؟", "مَسا النّور يا خالْتو، سَلامْتِك. وين بِوَجّْعِك؟"],
+          "acceptTr": ["salāmtik yā khālto! wēn biwajjʕik?", "salāmtik! wēn biwajjʕik biḍ-ḍahr?", "masa in-nūr yā khālto, salāmtik. wēn biwajjʕik?"],
+          "require": [
+            {"label": "get well soon: salāmtik", "type": "contains", "any": ["سَلامْتِك"]},
+            {"label": "where does it hurt you: biwajjʕik", "type": "contains", "any": ["بِوَجّْعِك", "بِتْوَجّْعِك"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "هون، تَحْت. وْرَقَبْتي كَمان بِتْوَجِّعْني.",
+          "npcEn": "Here, low down. And my neck hurts too.",
+          "tr": "hōn, taḥt. w-raʔabti kamān bitwajjiʕni.",
+          "intent": "Ask her since when.",
+          "accept": ["مِن إيمْتى يا خالْتو؟", "مِن إيمْتى بِوَجّْعِك؟", "صارْلِك قَدّيش هيك؟"],
+          "acceptTr": ["min ēmta yā khālto?", "min ēmta biwajjʕik?", "ṣārlik ʔaddēsh hēk?"],
+          "require": [
+            {"label": "since when: min ēmta, ṣārlik", "type": "contains", "any": ["إيمْتى", "صارْلِك"]},
+            {"label": "a question", "type": "question"}
+          ],
+          "free": true
+        },
+        {
+          "npc": "صارْلي أُسْبوع. وْما بَقْدَر أَنام مْنيح.",
+          "npcEn": "For a week. And I can't sleep well.",
+          "tr": "ṣārli usbūʕ. w-mā baʔdar anām mnīḥ.",
+          "intent": "Ask her if she has a fever.",
+          "accept": ["عِنْدِك سْخونة؟", "وْعِنْدِك سْخونة يا خالْتو؟", "حَرارْتِك عالْية؟"],
+          "acceptTr": ["ʕindik skhūne?", "w-ʕindik skhūne yā khālto?", "ḥarārtik ʕālye?"],
+          "require": [
+            {"label": "a fever: skhūne, ḥarāra", "type": "contains", "any": ["سْخونة", "حَرارة", "حَرارْتِك"]},
+            {"label": "a question", "type": "question"}
+          ],
+          "free": true
+        },
+        {
+          "npc": "لا، ما عِنْدي سْخونة. بَسّ تَعْبانة.",
+          "npcEn": "No, I haven't got a fever. I'm just tired.",
+          "tr": "la, mā ʕindi skhūne. bass taʕbāne.",
+          "intent": "Ask her what she has taken.",
+          "accept": ["شو أَخَدْتي؟", "أَخَدْتي دَوا؟", "شو أَخَدْتي لَلْوَجَع يا خالْتو؟"],
+          "acceptTr": ["shū akhadti?", "akhadti dawa?", "shū akhadti lal-wajaʕ yā khālto?"],
+          "require": [
+            {"label": "you took (to a woman): akhadti", "type": "contains", "any": ["أَخَدْتي"]},
+            {"label": "a question", "type": "question"}
+          ],
+          "free": true
+        },
+        {
+          "npc": "أَخَدْت حَبّْتين مْبارِح، وْما صار إِشي.",
+          "npcEn": "I took two pills yesterday, and nothing happened.",
+          "tr": "akhadt ḥabbtēn mbāriḥ, w-mā ṣār ishi.",
+          "intent": "Give her a cream for her back, and tell her to rest.",
+          "accept": ["خُدي هادا الْمَرْهَم، حُطّيه عَلى ضَهْرِك مَرّْتين بِالْيوم، وِارْتاحي.", "حُطّي مَرْهَم عَلى ضَهْرِك، وِارْتاحي شْوَيّ يا خالْتو.", "هادا مَرْهَم لَلضَّهْر. وْلازِم تِرْتاحي."],
+          "acceptTr": ["khudi hāda il-marham, ḥuṭṭīh ʕala ḍahrik marrtēn bil-yōm, w-irtāḥi.", "ḥuṭṭi marham ʕala ḍahrik, w-irtāḥi shwayy yā khālto.", "hāda marham laḍ-ḍahr. w-lāzim tirtāḥi."],
+          "require": [
+            {"label": "cream: marham", "type": "contains", "any": ["مَرْهَم", "الْمَرْهَم"]},
+            {"label": "rest (to a woman): irtāḥi, tirtāḥi", "type": "contains", "any": ["ارْتاحي", "وِارْتاحي", "تِرْتاحي"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "وْشو مَمْنوع؟",
+          "npcEn": "And what isn't allowed?",
+          "tr": "w-shū mamnūʕ?",
+          "intent": "Say she mustn't sit all day, and walking is allowed.",
+          "accept": ["مَمْنوع تِقْعُدي طول الْيوم، بَسّ الْمِشْوار مَسْموح.", "الْمِشْوار مَسْموح، بَسّ مَمْنوع تِقْعُدي طول الْيوم.", "مَمْنوع تِقْعُدي كْتير يا خالْتو، وِالْمِشْوار مَسْموح."],
+          "acceptTr": ["mamnūʕ tiʔʕudi ṭūl il-yōm, bass il-mishwār masmūḥ.", "il-mishwār masmūḥ, bass mamnūʕ tiʔʕudi ṭūl il-yōm.", "mamnūʕ tiʔʕudi ktīr yā khālto, w-il-mishwār masmūḥ."],
+          "require": [
+            {"label": "not allowed or allowed: mamnūʕ, masmūḥ", "type": "contains", "any": ["مَمْنوع", "مَسْموح"]},
+            {"label": "to a woman: tiʔʕudi", "type": "contains", "any": ["تِقْعُدي"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "يِسْلَموا يا بِنْتي، اللَّه يْعافيكي.",
+          "npcEn": "Thank you, dear, God give you health.",
+          "tr": "yislamu yā binti, alla yʕāfīki.",
+          "intent": "Say you're welcome, and wish her well.",
+          "accept": ["وَلَو يا خالْتو! سَلامْتِك.", "وَلَو! سَلامْتِك، وْإِذا ضَلّ الْوَجَع، روحي عَالدُّكْتور.", "وَلَو. سَلامْتِك يا خالْتو، مَع السَّلامة."],
+          "acceptTr": ["walaw yā khālto! salāmtik.", "walaw! salāmtik, w-ʔiza ḍall il-wajaʕ, rūḥi ʕad-duktōr.", "walaw. salāmtik yā khālto, maʕ is-salāme."],
+          "require": [
+            {"label": "you're welcome: walaw", "type": "contains", "any": ["وَلَو", "عَفْوا"]},
+            {"label": "get well soon: salāmtik", "type": "contains", "any": ["سَلامْتِك"]}
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-11-k",
+      "title": "Health",
+      "brief": "Answer Līna, Umm Ṭāriq, Khālid and Mona about being ill, then do the role play with Ṣāleḥ, the pharmacist. Two or three sentences each.",
+      "prompts": [
+        {
+          "x": "إيمْتى آخِر مَرّة مْرِضْتي؟ شو كان عِنْدِك؟",
+          "tr": "ēmta ākhir marra mriḍti? shū kān ʕindik?",
+          "en": "When were you last ill? What did you have? (to a woman)",
+          "s": "Līna",
+          "hints": ["مْرِضْت ...", "كان عِنْدي ..."],
+          "hintsTr": ["mriḍt ...", "kān ʕindi ..."],
+          "model": [{"x": "مْرِضْت الشِّتا الْماضي. كان عِنْدي رَشْح وْسْخونة، وْضَلّيت بِالتَّخْت يومين.", "tr": "mriḍt ish-shita il-māḍi. kān ʕindi rashḥ w-skhūne, w-ḍallēt bit-takht yōmēn.", "en": "I was ill last winter. I had a cold and a fever, and I stayed in bed for two days."}],
+          "model2": [{"x": "قَبْل شَهْر. كان عِنْدي وَجَع راس، وْكُنْت تَعْبانة كْتير.", "tr": "ʔabl shahr. kān ʕindi wajaʕ rās, w-kunt taʕbāne ktīr.", "en": "A month ago. I had a headache, and I was very tired."}]
+        },
+        {
+          "x": "إِذا عِنْدِك رَشْح، شو بِتِعْمَلي بِالْبيت؟",
+          "tr": "iza ʕindik rashḥ, shū bitiʕmali bil-bēt?",
+          "en": "If you've got a cold, what do you do at home? (to a woman)",
+          "s": "Umm Ṭāriq",
+          "hints": ["بَشْرَب ...", "بَنام ..."],
+          "hintsTr": ["bashrab ...", "banām ..."],
+          "model": [{"x": "بَشْرَب شاي بِعَسَل وْلَمون، وْبَنام بَكّير. وْما بَطْلَع مِن الْبيت.", "tr": "bashrab shāy bi-ʕasal w-lamūn, w-banām bakkīr. w-mā baṭlaʕ min il-bēt.", "en": "I drink tea with honey and lemon, and I go to bed early. And I don't go out."}],
+          "model2": [{"x": "بَعْمَل شورَبة، وْبَشْرَب مَيّ كْتير.", "tr": "baʕmal shōraba, w-bashrab mayy ktīr.", "en": "I make soup, and I drink lots of water."}]
+        },
+        {
+          "x": "شو بِوَجّْعِك بَعْد يوم شُغْل طَويل؟",
+          "tr": "shū biwajjʕik baʕd yōm shughl ṭawīl?",
+          "en": "What hurts after a long day at work? (to a woman)",
+          "s": "Khālid",
+          "hints": ["ضَهْري بِوَجِّعْني ...", "رَقَبْتي بِتْوَجِّعْني ..."],
+          "hintsTr": ["ḍahri biwajjiʕni ...", "raʔabti bitwajjiʕni ..."],
+          "model": [{"x": "ضَهْري بِوَجِّعْني، لَإِنّي بَشْتْغِل طول الْيوم. وْإِجْري كَمان بِتْوَجِّعْني.", "tr": "ḍahri biwajjiʕni, laʔinni bashtghil ṭūl il-yōm. w-ʔijri kamān bitwajjiʕni.", "en": "My back hurts, because I work all day. And my leg hurts too."}],
+          "model2": [{"x": "راسي بِوَجِّعْني، وْبَشْرَب قَهْوة كْتير!", "tr": "rāsi biwajjiʕni, w-bashrab ʔahwe ktīr!", "en": "My head hurts, and I drink a lot of coffee!"}]
+        },
+        {
+          "x": "إِذا مْرِضْتي، شو بِتْقول إِمِّك؟ شو لازِم تاكْلي وْتِشْرَبي؟",
+          "tr": "iza mriḍti, shū bitʔūl immik? shū lāzim tākli w-tishrabi?",
+          "en": "If you fall ill, what does your mother say you must eat and drink? (to a woman)",
+          "s": "Umm Ṭāriq",
+          "hints": ["إِمّي بِتْقول: ...", "لازِم ..."],
+          "hintsTr": ["immi bitʔūl: ...", "lāzim ..."],
+          "model": [{"x": "إِمّي بِتْقول: لازِم تِشْرَبي شاي بِعَسَل، وْتاكْلي شورَبِة جاج.", "tr": "immi bitʔūl: lāzim tishrabi shāy bi-ʕasal, w-tākli shōrabit jāj.", "en": "My mother says: you have to drink tea with honey and eat chicken soup."}],
+          "model2": [{"x": "بِتْقول: اشْرَبي مَيّ كْتير، وْلا تاكْلي حِلو.", "tr": "bitʔūl: ishrabi mayy ktīr, w-la tākli ḥilu.", "en": "She says: drink lots of water, and don't eat sweets."}]
+        },
+        {
+          "x": "بِبَلَدِك، الْمَوْعِد عِنْد الدُّكْتور بْياخُد وَقْت طَويل؟",
+          "tr": "bi-baladik, il-mawʕid ʕind id-duktōr byākhud waʔt ṭawīl?",
+          "en": "In your country, does it take long to get a doctor's appointment? (to a woman)",
+          "s": "Mona",
+          "hints": ["آه، أَحْيانا ...", "لا، بِالْعادة ..."],
+          "hintsTr": ["ā, aḥyānan ...", "la, bil-ʕāde ..."],
+          "model": [{"x": "آه، أَحْيانا لازِم أَسْتَنّى أُسْبوعين. بَسّ إِذا الْمَرَض صَعْب، بَروح عَالْمُسْتَشْفى.", "tr": "ā, aḥyānan lāzim astanna usbūʕēn. bass iza il-maraḍ ṣaʕb, barūḥ ʕal-mustashfa.", "en": "Yes, sometimes I have to wait two weeks. But if the illness is serious, I go to the hospital."}],
+          "model2": [{"x": "لا، بِالْعادة بَحْكي مَع الْعِيادة الصُّبْح، وْبَشوف الدُّكْتور بَعْد الضُّهْر.", "tr": "la, bil-ʕāde baḥki maʕ il-ʕiyāde iṣ-ṣubḥ, w-bashūf id-duktōr baʕd iḍ-ḍuhr.", "en": "No, I usually ring the surgery in the morning and see the doctor in the afternoon."}]
+        },
+        {
+          "x": "أَهْلين، تْفَضَّل. شو بِدَّك؟",
+          "tr": "ahlēn, tfaḍḍal. shū biddak?",
+          "en": "Role play: you are at the pharmacy (to a man). Your back hurts and you have a meeting tomorrow.",
+          "s": "Ṣāleḥ",
+          "hints": ["ضَهْري بِوَجِّعْني ...", "عِنْدي اجْتِماع بُكْرة ...", "بِدّي ..."],
+          "hintsTr": ["ḍahri biwajjiʕni ...", "ʕindi ijtimāʕ bukra ...", "biddi ..."],
+          "model": [{"x": "مَرْحَبا. ضَهْري بِوَجِّعْني مِن مْبارِح، وْعِنْدي اجْتِماع بُكْرة الصُّبْح. بِدّي دَوا لَلْوَجَع، لَو سَمَحْت.", "tr": "marḥaba. ḍahri biwajjiʕni min mbāriḥ, w-ʕindi ijtimāʕ bukra iṣ-ṣubḥ. biddi dawa lal-wajaʕ, law samaḥt.", "en": "Hello. My back has been hurting since yesterday, and I've got a meeting tomorrow morning. I'd like something for the pain, please."}],
+          "model2": [{"x": "عِنْدَك مَرْهَم لَلضَّهْر؟ ما بِدّي دَوا بِجيب النّوم، عِنْدي اجْتِماع بُكْرة.", "tr": "ʕindak marham laḍ-ḍahr? mā biddi dawa bijīb in-nōm, ʕindi ijtimāʕ bukra.", "en": "Have you got a cream for the back? I don't want a medicine that makes me sleepy; I've got a meeting tomorrow."}]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-11-w1",
+      "title": "Reply to the clinic manager",
+      "prompt": "The manager of the clinic has written to you: Mona says you're ill; how are you, and when will you be back? Reply: say you are ill, what you have, what the doctor said, and when you will be back.",
+      "minWords": 50,
+      "maxWords": 80,
+      "plan": ["Say hello", "You're ill: ana mrīḍa / mrīḍ", "What you have: ʕindi ..., rāsi biwajjiʕni", "What the doctor said: id-duktōr ʔāl ...", "When you'll be back: raḥ arjaʕ ...", "Say sorry about the appointments, and thank them"],
+      "checks": [
+        {"label": "ill: mrīḍ, mrīḍa, taʕbān", "type": "contains", "any": ["مْريض", "مْريضة", "تَعْبان", "تَعْبانة"]},
+        {"label": "what you have: skhūne, rashḥ, wajaʕ ...", "type": "contains", "any": ["سْخونة", "رَشْح", "وَجَع", "حَرارة", "بَرْد", "بِوَجِّعْني", "بِتْوَجِّعْني", "بَقُحّ"]},
+        {"label": "the doctor: duktōr", "type": "contains", "any": ["الدُّكْتور", "دُكْتور", "الدُّكْتورة", "دُكْتورة"]},
+        {"label": "when you'll be back: raḥ arjaʕ, barjaʕ", "type": "contains", "any": ["أَرْجَع", "بَرْجَع"]}
+      ],
+      "model": "مَرْحَبا، وْشُكْرا كْتير. أَنا مْريضة مِن تَلات تِيّام: عِنْدي سْخونة وْرَشْح، وْراسي بِوَجِّعْني. الدُّكْتور فَحَصْني، وْقال إِنُّه رَشْح بَسّ، بَسّ لازِم أَرْتاح يومين كَمان. أَعْطاني دَوا، وْأَنا بَشْرَب مَيّ كْتير، وِالْيوم أَحْسَن شْوَيّ. رَح أَرْجَع عَالْعِيادة يوم الْخَميس. آسْفة عَلى الْمَواعيد؛ مُنى بِتِقْدَر تْغَيِّرْها. إِذا في إِشي مُهِمّ، احْكيلي عَالْجَوّال. شُكْرا، وْسَلِّمْلي عَالْكُلّ.",
+      "modelTr": "marḥaba, w-shukran ktīr. ana mrīḍa min talāt tiyyām: ʕindi skhūne w-rashḥ, w-rāsi biwajjiʕni. id-duktōr faḥaṣni, w-ʔāl inno rashḥ bass, bass lāzim artāḥ yōmēn kamān. aʕṭāni dawa, w-ʔana bashrab mayy ktīr, w-il-yōm aḥsan shwayy. raḥ arjaʕ ʕal-ʕiyāde yōm il-khamīs. āsfe ʕala il-mawāʕīd; Mona bitiʔdar tghayyirha. iza fī ishi muhimm, iḥkīli ʕal-jawwāl. shukran, w-sallimli ʕal-kull."
+    },
+    {
+      "id": "a2-11-w2",
+      "title": "Ill away from home",
+      "prompt": "Write about a time you were ill away from home: where you were, what you had, who helped you and what they did.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["Where you were, and when: ʔabl ..., kunt bi-...", "What you had: kān ʕindi ...", "What was hard: mā kān ʕindi ..., mā kunt aʕrif ...", "Who helped and what they did: jābatilli ..., akhdatni ...", "What the doctor or pharmacist said", "How it ended"],
+      "checks": [
+        {"label": "you were ill: mriḍt, kunt mrīḍ / mrīḍa", "type": "contains", "any": ["مْرِضْت", "مْريضة", "مْريض", "تَعْبانة", "تَعْبان"]},
+        {"label": "a symptom: skhūne, rashḥ, wajaʕ ...", "type": "contains", "any": ["سْخونة", "رَشْح", "وَجَع", "حَرارة", "بَرْد", "يْوَجِّعْني", "بِوَجِّعْني", "تْوَجِّعْني", "بِتْوَجِّعْني", "أَقُحّ", "بَقُحّ"]},
+        {"label": "was, had: kān, kunt", "type": "contains", "any": ["كان", "كانَت", "كُنْت", "وْكان", "وْكانَت"]},
+        {"label": "at least six sentences", "type": "minSentences", "n": 6}
+      ],
+      "model": "قَبْل سِنْتين كُنْت بِلُبْنان مَع صاحْبْتي. الدِّنْيا كانَت بَرْد، وْما كان مَعي جاكيت. بِالْيوم التّالِت مْرِضْت: كان عِنْدي سْخونة وْرَشْح، وْكان راسي يْوَجِّعْني كْتير. ما كان مَعي دَوا، وْما كُنْت أَعْرِف وين الصَّيْدَلِيّة. صاحْبِة الْفُنْدُق كانَت مْنيحة كْتير، زَيّ إِمّي. جابَتِلّي شورَبة وْشاي بِعَسَل وْلَمون، وْأَخْدَتْني عَالصَّيْدَلِيّة. الصَّيْدَلي فَحَص حَرارْتي، وْكانَت عالْية. أَعْطاني دَوا، وْقال: ارْتاحي، وِاشْرَبي مَيّ كْتير. ضَلّيت بِالتَّخْت يومين، وْصاحْبْتي ضَلَّت مَعي طول الْوَقْت. بَعْد يومين، حَرارْتي صارَت طَبيعِيّة، وْطْلِعْنا مِن الْفُنْدُق. لولا صاحْبِة الْفُنْدُق، كان ضَلّيت مْريضة أُسْبوع!",
+      "modelTr": "ʔabl sintēn kunt bi-Lubnān maʕ ṣāḥbti. id-dinya kānat bard, w-mā kān maʕi jākēt. bil-yōm it-tālit mriḍt: kān ʕindi skhūne w-rashḥ, w-kān rāsi ywajjiʕni ktīr. mā kān maʕi dawa, w-mā kunt aʕrif wēn iṣ-ṣaydaliyye. ṣāḥbit il-funduʔ kānat mnīḥa ktīr, zayy immi. jābatilli shōraba w-shāy bi-ʕasal w-lamūn, w-ʔakhdatni ʕaṣ-ṣaydaliyye. iṣ-ṣaydali faḥaṣ ḥarārti, w-kānat ʕālye. aʕṭāni dawa, w-ʔāl: irtāḥi, w-ishrabi mayy ktīr. ḍallēt bit-takht yōmēn, w-ṣāḥbti ḍallat maʕi ṭūl il-waʔt. baʕd yōmēn, ḥarārti ṣārat ṭabīʕiyye, w-ṭliʕna min il-funduʔ. lōla ṣāḥbit il-funduʔ, kān ḍallēt mrīḍa usbūʕ!"
+    }
+  ],
+  "test": [
+    {"lesson": "a2-11-l1", "q": "Your neck. (to a woman)", "options": ["رَقَبْتَك", "رَقَبْتِك", "رَقَبْتي"], "optionsTr": ["raʔabtak", "raʔabtik", "raʔabti"], "answer": 1, "why": "To a woman: raʔabtik.", "kind": "choose"},
+    {"lesson": "a2-11-l1", "q": "جود حَطَّت إيدْها عَلى ___ . (عين، هِيِّ)", "qTr": "Jūd ḥaṭṭat īdha ʕala ___ . (ʕēn, hiyye)", "x": "عينْها", "tr": "ʕēnha", "en": "Jūd put her hand over her eye.", "why": "Her eye: ʕēnha.", "kind": "gap"},
+    {"lesson": "a2-11-l1", "en": "Put your hand on your knee. (to a woman)", "x": "حُطّي إيدِك عَلى رُكْبْتِك.", "tr": "ḥuṭṭi īdik ʕala rukbtik.", "why": "To a woman: ḥuṭṭi, īdik, rukbtik.", "kind": "type"},
+    {"lesson": "a2-11-l1", "bad": "حُطّ إيدَك عَلى الصِّدْر.", "badTr": "ḥuṭṭ īdak ʕala iṣ-ṣidr.", "x": "حُطّ إيدَك عَلى صِدْرَك.", "tr": "ḥuṭṭ īdak ʕala ṣidrak.", "en": "Put your hand on your chest.", "why": "Your own body: the ending, ṣidrak.", "kind": "fix"},
+    {"lesson": "a2-11-l1", "en": "Abu Ṭāriq put his hand on my shoulder.", "x": "أَبو طارِق حَطّ إيدُه عَلى كِتْفي", "tr": "Abu Ṭāriʔ ḥaṭṭ īdo ʕala kitfi", "kind": "order"},
+    {"lesson": "a2-11-l1", "q": "Who does Ṭāriq look like?", "x": "طارِق عِنْدُه أَنْف أَبوه، وْتُمّ إِمُّه.", "tr": "Ṭāriʔ ʕindo anf abū, w-tumm immo.", "options": ["his father's nose and his mother's mouth", "his mother's nose and his father's mouth", "his father's eyes"], "answer": 0, "why": "anf abū = his father's nose; tumm immo = his mother's mouth.", "kind": "choose"},
+    {"lesson": "a2-11-l1", "en": "Her eye is red.", "x": "عينْها حَمْرا.", "tr": "ʕēnha ḥamra.", "why": "ʕēn is feminine: ḥamra.", "kind": "type"},
+    {"lesson": "a2-11-l2", "q": "My neck hurts.", "options": ["رَقَبْتي بِوَجِّعْني.", "رَقَبْتي بِتْوَجّْعَك.", "رَقَبْتي بِتْوَجِّعْني."], "optionsTr": ["raʔabti biwajjiʕni.", "raʔabti bitwajjʕak.", "raʔabti bitwajjiʕni."], "answer": 2, "why": "raʔabe is feminine: bitwajjiʕni.", "kind": "choose"},
+    {"lesson": "a2-11-l2", "q": "سْنانُه ___ مِن مْبارِح. (وَجَّع)", "qTr": "snāno ___ min mbāriḥ. (wajjaʕ)", "x": "بِتْوَجّْعُه", "tr": "bitwajjʕo", "en": "His teeth have been hurting since yesterday.", "why": "Plural things: bit-; him: bitwajjʕo.", "kind": "gap"},
+    {"lesson": "a2-11-l2", "en": "I've had a cold for a week.", "x": "صارْلي أُسْبوع عِنْدي رَشْح.", "tr": "ṣārli usbūʕ ʕindi rashḥ.", "alts": ["عِنْدي رَشْح مِن أُسْبوع.", "صارْلي أُسْبوع عِنْدي بَرْد.", "عِنْدي بَرْد مِن أُسْبوع."], "altsTr": ["ʕindi rashḥ min usbūʕ.", "ṣārli usbūʕ ʕindi bard.", "ʕindi bard min usbūʕ."], "why": "For a week: ṣārli usbūʕ.", "kind": "type"},
+    {"lesson": "a2-11-l2", "bad": "إِجْري بِوَجِّعْني.", "badTr": "ijri biwajjiʕni.", "x": "إِجْري بِتْوَجِّعْني.", "tr": "ijri bitwajjiʕni.", "en": "My leg hurts.", "why": "ijr is feminine: bitwajjiʕni.", "kind": "fix"},
+    {"lesson": "a2-11-l2", "q": "What's wrong with him?", "x": "صارْلُه يومين بِقُحّ، وْحَرارْتُه عالْية.", "tr": "ṣārlo yōmēn biʔuḥḥ, w-ḥarārto ʕālye.", "options": ["a pain in his back", "a cough and a high temperature", "a headache"], "answer": 1, "why": "biʔuḥḥ = he's coughing; ḥarārto ʕālye = his temperature is high.", "kind": "choose"},
+    {"lesson": "a2-11-l2", "en": "Get well soon, Khālid!", "x": "سَلامْتَك يا خالِد!", "tr": "salāmtak yā Khālid!", "alts": ["سَلامْتَك، يا خالِد!"], "altsTr": ["salāmtak, yā Khālid!"], "why": "To a man: salāmtak.", "kind": "type"},
+    {"lesson": "a2-11-l2", "q": "Where does it hurt? (to a man)", "options": ["وين بِوَجّْعِك؟", "وين بِوَجّْعَك؟", "وين بِوَجِّعْني؟"], "optionsTr": ["wēn biwajjʕik?", "wēn biwajjʕak?", "wēn biwajjiʕni?"], "answer": 1, "why": "To a man: biwajjʕak.", "kind": "choose"},
+    {"lesson": "a2-11-l3", "q": "Take two spoons in the evening. (to a woman)", "options": ["خُد مَعْلَقْتين بِاللّيل.", "خُدي مَعْلَقْتين بِاللّيل.", "بِتاخْدي مَعْلَقْتين بِاللّيل."], "optionsTr": ["khud maʕlaʔtēn bil-lēl.", "khudi maʕlaʔtēn bil-lēl.", "bitākhdi maʕlaʔtēn bil-lēl."], "answer": 1, "why": "To a woman: khudi.", "kind": "choose"},
+    {"lesson": "a2-11-l3", "q": "___ تاكُل حِلو يا عَوْني!", "qTr": "___ tākul ḥilu yā ʕAwni!", "x": "مَمْنوع", "tr": "mamnūʕ", "en": "You mustn't eat sweets, ʕAwni!", "why": "Not allowed: mamnūʕ.", "kind": "gap"},
+    {"lesson": "a2-11-l3", "en": "The doctor examined Jūd and said it's a cold.", "x": "الدُّكْتور فَحَص جود وْقال إِنُّه رَشْح.", "tr": "id-duktōr faḥaṣ Jūd w-ʔāl inno rashḥ.", "alts": ["الدُّكْتور فَحَص جود، وْقال إِنُّه رَشْح.", "الدُّكْتور فَحَص جود وْقال: رَشْح.", "الدُّكْتور فَحَص جود وْقال إِنُّه بَرْد."], "altsTr": ["id-duktōr faḥaṣ Jūd, w-ʔāl inno rashḥ.", "id-duktōr faḥaṣ Jūd w-ʔāl: rashḥ.", "id-duktōr faḥaṣ Jūd w-ʔāl inno bard."], "why": "examined: faḥaṣ; said that: ʔāl inno.", "kind": "type"},
+    {"lesson": "a2-11-l3", "bad": "مَمْنوع بِتِشْرَب قَهْوة.", "badTr": "mamnūʕ bitishrab ʔahwe.", "x": "مَمْنوع تِشْرَب قَهْوة.", "tr": "mamnūʕ tishrab ʔahwe.", "en": "You mustn't drink coffee.", "why": "After mamnūʕ, no b-.", "kind": "fix"},
+    {"lesson": "a2-11-l3", "q": "When is the appointment?", "x": "عِنْدي مَوْعِد عِنْد الدُّكْتور بُكْرة السّاعة عَشَرة.", "tr": "ʕindi mawʕid ʕind id-duktōr bukra is-sāʕa ʕashara.", "options": ["today at ten", "tomorrow at ten", "tomorrow at two"], "answer": 1, "why": "bukra is-sāʕa ʕashara = tomorrow at ten.", "kind": "choose"},
+    {"lesson": "a2-11-l3", "en": "I have to take the medicine three times a day.", "x": "لازِم آخُد الدَّوا تَلات مَرّات بِالْيوم", "tr": "lāzim ākhud id-dawa talāt marrāt bil-yōm", "kind": "order"},
+    {"lesson": "a2-11-l3", "en": "Rest, and don't go out today. (to a woman)", "x": "ارْتاحي، وْلا تِطْلَعي الْيوم.", "tr": "irtāḥi, w-la tiṭlaʕi il-yōm.", "alts": ["ارْتاحي وْلا تِطْلَعي الْيوم.", "ارْتاحي، وِالْيوم لا تِطْلَعي."], "altsTr": ["irtāḥi w-la tiṭlaʕi il-yōm.", "irtāḥi, w-il-yōm la tiṭlaʕi."], "why": "To a woman: irtāḥi, la tiṭlaʕi.", "kind": "type"}
+  ]
+}

@@ -1,0 +1,210 @@
+# Points for the native Ammani reader
+
+One line per point: unit, place, what to decide. Added by the second reader of the pilots (14 Dec 2026).
+
+- a1-05, story para 1 lines 2 and 4 and gloss 2: ʕimil written bitiʕmal, baʕmal (Jordanian CiCiC to CCaC, as in the Salt grammar's yiʕmal); Wiktionary (Jerusalem) and lexicon w290 have biʕmil. Confirm, then fix the lexicon and conjugator to match.
+- a1-05, lesson 1 (words, tables) and every u-verb line: the course writes bidrus, biskun, biktub, biṭbukh, bitidrus; Wiktionary has bodros, boktob, btoktob and Al-Wer's Amman tables b(y)udrus. Say whether the course and conj.js should switch to bu-, btu- for u-stem verbs; either way read.js should accept budrus, btudrus in typed answers (today it refuses them).
+- a1-01, lesson 1 table and list, story para 2 line 7: walaw kept as the taught reply to shukran, with ʕafwan named in a list line only. How common is walaw for "you're welcome" in Amman against ʕafwan? read.js cannot read عفوا as ʕafwan (the silent alif rule takes it), so ʕafwan cannot be a marked line until that is fixed.
+- a1-01, hear para 3 line 4 and gloss 3: yā ḥabāyibi changed to yā ḥabāybi (حَبايْبي), the vowel dropped before -i. Confirm.
+- a1-05, lesson 3 (words 11 and 12, the lesson text, sets and test): yaʕṭīk, yaʕṭīki, yaʕṭīkum il-ʕāfye and alla yʕāfīk, yʕāfīki, yʕāfīkum judged right as written; confirm yaʕṭīki il-ʕāfye (not yiʕṭīki) is what Ammanis say.
+- a1-05, lesson 1 table and all plural lines: the present plural spelled ـوا (بِشْرَبوا) as CODA* does in every tense, like يِسْلَموا in a1-01; typed ـو is accepted. Confirm.
+- a1-05, lesson 1 (bitishrabi, bitiktubi, biktubu, bitishtighli, bishtighlu): kept; Amman keeps the stem vowel before -i and -u (Al-Wer's yudrusu, Wiktionary btoktobu) and Form VIII moves it (btištiḡli). Confirm biktubu against biktbu.
+- a1-05, poster and hear, and the lexicon generally: the article before ج written il- (il-jumʕa, il-jarīde), as Wiktionary does; say whether Ammanis say ij-jumʕa and whether the Latin should show it.
+- a1-05, lesson 2 note and story para 2 line 3: Abu Ṭāriq's mā baʕrafiš (a in the stem before -š); confirm the form, and how much third generation Ammanis use -š.
+- a1-01, lesson 1 words and table: ahla (not ahlan) as a greeting on its own, answered with ahlēn; confirm which Ammanis say.
+- a1-02, lesson 2 words and every line with شوفير: written shōfēr (read.js reads و as ō or ū, not u); the lexicon (Wiktionary) has shufēr. Say which Ammanis say; fix the lexicon or the reader to match. DECIDED (second reader a1-02 to a1-04): Ammanis say shofēr, as the course writes it; Wiktionary's shufēr is the same word in its u spelling, so the course stays; the lexicon may list shōfēr beside it.
+- a1-02, story para 2 and text 2: muhandis ṣōt b-rādyo for "a sound engineer at a (small) radio station"; confirm b-rādyo for a station, against b-izāʕa. Second reader of a1-02: rādyo zghīr (story 1.1, scene turn 3) can be heard as a small radio set; b-izāʕa zghīre would not be.
+- a1-02, story para 3 and text 1: Emma's job as bashtghil b-ʕiyāde, ʕilāj ṭabīʕi (physiotherapy, glossed, not in the lexicon); confirm. DECIDED: right; ʕilāj ṭabīʕi is the Jordanian name for physiotherapy.
+- a1-02, story para 4: Ṭāriq's yāba (يابا) to his father and w-ana min it-tnēn (I'm from both); confirm both are what an Ammani of 34 says. DECIDED: both right for an Ammani of 34.
+- a1-02, lesson 1 table: Brīṭāni / Brīṭāniyye and urduni / urduniyye, built from the place names with -i, -iyye (not in the lexicon); confirm the vowels. DECIDED: right as written.
+- a1-03, story paras 3 and 4, scene, and lexicon-add: the storeroom under the stairs as مَخْزَن makhzan (hand entry, not in Wiktionary); confirm Ammanis call it that, or say what they do say. DECIDED: makhzan is the ordinary Jordanian word for a house storeroom; keep (lexicon-add ok still for the native reader).
+- a1-03, lesson 2 (ة table, gap and order sets, test): no vowel before -i -ak -ik -o (shaʔʔti, ghurfto) and i before -ha -na -kum -hum (shaʔʔitha, shaʔʔitna, shaʔʔithum); confirm, and that jāra gives jārti. DECIDED: right, and jāra gives jārti (jāritha with -ha).
+- a1-03, lesson 3 list: "janb is said jamb", with the Latin kept as janb from the lexicon; confirm the sound and whether the Latin should show it. DECIDED: said jamb; the Latin keeps janb, as the lexicon, with the note.
+- a1-03, text 2: shaʔʔa lal-ʔajār (for rent) in Abu Ṭāriq's ad, against lil-ʔījār; say which an Ammani of 63 writes and says.
+- a1-03, lesson 3 table: ḍaww (light) as the everyday word for a light in a room, and sānye (one second) as the ث word; confirm. DECIDED: both right (ḍaww the light in a room, sānye a second).
+- a1-04, lesson 2 and every price line: qirsh written with q, as the lexicon's learned word (w879); say whether Ammanis say qirsh or ʔirsh for the piastre, and whether ʔirsh should be taught beside it.
+- a1-04, lesson 2: numbers 11 to 19 are taught alone and never put before a noun in this unit; confirm the -ar form before a noun in Amman (ḥdaʕshar dīnār, khamstaʕshar qirsh) before a later unit teaches it. DECIDED: before a noun the teens take -ar in Amman (ḥdaʕshar dīnār, khamstaʕshar qirsh); a later unit teaches it.
+- a1-04, lesson 1 (words, list, sets): aʕṭīni taught as the same to a man and a woman (the order aʕṭi has one form for both); confirm, and whether jībli is the commoner way to order in an Amman café. DECIDED: aʕṭīni is one form to a man and a woman (aʕṭūni to a group), as with every verb ending in a vowel; jībli is also common but not needed at A1.
+- a1-04, story and text 1: lōḥ (لوح) used for the café's menu board, as for a school blackboard; confirm against lōḥa or il-menyu.
+- a1-04, lesson 1 table and words: biddkum and biddhum written with dd, as the outline has them, beside bidna with one d; say how they are said.
+- a1-07, lesson 2 table and every comparative line: aṭwal, aʔṣar, ajdad, aʔdam, aṣʕab, ahda, aghla built on the aCCaC pattern (none in Wiktionary; akbar added to lexicon-add beside azghar); confirm each, and ajdad against aḥdath for newer. DECIDED (second reader a1-06 to a1-08): all right as written; ajdad is the everyday newer, aḥdath sounds Standard.
+- a1-07, lesson 3 (table text, sets, test) and back: plural things take the feminine colour (byūt bēḍa, il-byūt ṣafra); say whether Ammanis prefer the plural colour (bīḍ, ṣufr) with things, and whether to teach it beside it.
+- a1-07, lesson 2 table: min with endings minni, minnak, minnik, minno, minha, minna, minkum, minhum (doubled n before -ak, -ik, -o); confirm. DECIDED: right as written.
+- a1-07, story para 2 and text 1: Līna's English written نايس nāys, أوكي ōkē, سوري sōri; confirm the spelling, and that nāys is what an Ammani of 27 says. DECIDED: the spellings are the usual ones, and nāys is common from young Ammanis.
+- a1-07, text 2 and scene: a big old flat by the first circle at mītēn dīnār bish-shahr, and the ad ending iḥku maʕ Fāris; confirm the rent is plausible and the wording natural. DECIDED: 200 dinars a month is plausible for an old flat there, and the wording is natural for an ad written in dialect.
+- a1-06, lesson 1 (ʕa- and la- paragraph, Watch out): ʕa- given as the usual choice before il- (ʕal-ʕiyāde) and la- before a city (la-ʕammān), and barūḥ il-ʕiyāde with no preposition marked wrong; confirm Ammanis do not drop it, and whether lal-ʕiyāde is as common as ʕal-ʕiyāde.
+- a1-06, lesson 2 and translate: directions given as rūḥ / rūḥi shmāl, rūḥ dughri and bare yamīn; confirm, and say whether liff yamīn or khushsh yamīn is what a passenger says to a driver.
+- a1-06, lesson 3 and lexicon-add: hand entries duwwār (circle) and ūla; confirm il-ʔishāra il-ʔūla beside awwal ishāra, and the plural of duwwār. DECIDED: duwwār is the Amman word, plural dawāwīr; il-ʔishāra il-ʔūla and awwal ishāra are both everyday (lexicon-add ok still for the native reader).
+- a1-06, story para 3 and gloss: ʔuṣṣit kull wāḥad, ʔuṣṣto with the lexicon's ʔuṣṣa (قُصّة) for story; say whether Ammanis say ʔiṣṣa.
+- a1-06, hear: Jūd calls the taxi driver yā ʕammo, and Emma asks shaghghil il-ʕaddād; confirm both for an Amman taxi today. DECIDED: both are what people say in an Amman taxi.
+- a1-08, lesson 3 (table, sets, test) and every count: the short forms of three to ten before a plural noun as the lexicon has them (talāt, arbaʕ, khams, sitt, sabʕ, taman, tisʕ, ʕashr, no helping vowels written); confirm talāt against tlat, and say how Ammanis join them to a plural that starts with a vowel (tlatt iyyām, khamst ushhur), which the unit avoids and does not teach.
+- a1-08, lesson 1 table: his father and his brother written أَبوه, أَخوه and said abū, akhū, and abūki, akhūki to a woman; confirm. DECIDED: right as written.
+- a1-08, lesson 2, story, back, dictation: akhu as the word for a brother on its own (ʕindi akhu w-ʔukht, akhu zghīr), as the lexicon (Wiktionary) has it, against akh; confirm.
+- a1-08, lesson 3 and hear: sintēn (two years) and marrtēn (twice) as the duals of sane and marra; confirm. DECIDED: right (marratēn is also heard).
+- a1-08, story: Abu Ṭāriq's shaghlāt gadīme for old things (old stuff), and Emma as ḍēfe ʕindhum (their guest); say whether an Ammani of 63 says ighrāḍ gadīme instead, and whether Hāla's khalaṣ yā Imm Ṭāriʔ to her mother in law is too blunt (khalaṣ yā khālti?).
+- a1-09, lesson 3 and every hour line: one o'clock written is-sāʕa waḥde (وَحْدة), as ch02's waḥde and the lexicon's feminine of wāḥad; the outline had wiḥde. Confirm which Ammanis say. DECIDED (second reader a1-09 to a1-11): waḥde, as written.
+- a1-09, lesson 1 days: Wednesday written il-ʔarbiʕa (الْأَرْبِعا) from the lexicon; the outline had il-ʔarbaʕa. Say how Ammanis say it (il-arbʕa?) and fix the lexicon or the unit.
+- a1-09, lesson 1 and the story: il-ʔusbūʕ il-jāy and is-sane il-jāye written il- before ج, as the course writes il-jumʕa (see the a1-05 point); the outline had ij-jāy.
+- a1-09, story para 1 and gloss: bisklēt (بِسْكْليت) for bicycle, not in the lexicon; confirm the word and its vowels. DECIDED (second reader a1-09 to a1-11): bisklēt is the everyday Jordanian word; keep (lexicon-add for the native reader).
+- a1-09, lesson 2: ija's bare present for ana is avoided in the unit: conj.js gives īji (and b- present bīji), Wiktionary ʔāji (bāji). Decide, then fix conj.js or verb-fix.json. DECIDED (second reader a1-09 to a1-11): āji, bāji for ana; verb-fix.json already gives them and verbs.json is built from it (the bare conj.js command line still prints īji).
+- a1-09, lesson 1: mish raḥ taught for not going to, mā raḥ accepted in alts; say which an Ammani says first. DECIDED (second reader a1-09 to a1-11): both are everyday; mish raḥ stays taught, mā raḥ accepted.
+- a1-09, lesson 2 and scene: suggesting with biddak / biddik and the we form (biddik nishrab ʔahwe?) and yalla nrūḥ; confirm both are natural in Amman. DECIDED (second reader a1-09 to a1-11): both natural.
+- a1-10, lesson 1 (words, -ēt list), story and translate: lāʔa past written lāʔa, lāʔat, lāʔu for he, she, they (verbs.json), with laʔēt (لَقيت) for I; Wiktionary's table has laʔa, laʔat, laʔu. Confirm which Ammanis say. DECIDED (second reader a1-09 to a1-11): laʔa, laʔat, laʔu (لَقى, present bilāʔi), so the -ēt rule holds (laʔa, laʔēt); ch10 changed throughout.
+- a1-10, lesson 2 (What happened? paragraph, sets) and lesson 3: il-kull taught with a plural verb (il-kull iju, il-kull rāḥu); confirm, and whether il-kull ija is as common. Second reader: the lesson now says the verb is usually plural, so neither is called wrong; still open.
+- a1-10, story and lexicon-add: sharīṭ / sharāyiṭ added as a hand entry (not in Wiktionary); ʕulbit kundara for a shoebox; sakat, saktat (lexicon's sakat, boskot) for he, she was quiet; Abu Ṭāriq's ishi gadīm. wala ishi. for old stuff, nothing. Confirm each. DECIDED (second reader a1-09 to a1-11): all right as written (sharīṭ lexicon-add ok still for the native reader).
+- a1-10, text 2: Jūd reads hand labels '94, '96, '89 short as arbaʕa w-tisʕīn, sitte w-tisʕīn, tisʕa w-tamānīn; msajjil for a cassette player. Confirm. DECIDED (second reader a1-09 to a1-11): both right.
+- a1-10, hear and scene: yaʕṭīki il-ʕāfye said by Ṭāriq to Hāla back from school and to Emma after a day clearing the storeroom; confirm both fit the ruling (only to someone working). DECIDED (second reader a1-09 to a1-11): both fit (a day's work at school, a day's work clearing).
+- a1-11, lesson 2 (block, type alts): mā ... ishi accepted beside mā ... wala ishi for nothing, with wala ishi as the stronger (the outline called mā ... ishi wrong; ch05 has mā baʕmal ishi). Confirm both are everyday Ammani. DECIDED (second reader a1-09 to a1-11): both everyday.
+- a1-11, lesson 1: one and two pieces as ḥabbit bandōra, ḥabbtēn khyār; zahra for one cauliflower and zahrtēn for two; bandōra, baṭāṭa, zahra, khuḍra take the feminine (ghālye, rkhīṣa), khyār, baṣal, tuffāḥ, ruzz the masculine. Confirm, and whether count plurals (tuffāḥāt) should be taught later (the unit does not call them wrong). DECIDED (second reader a1-09 to a1-11): all right as written; count plurals can wait for A2. The block no longer says that words in -a or -e are feminine (dawa, ghada, ʕasha are not).
+- a1-11, lesson 3 table: shuftkum (I saw you, to two or more) with no helping vowel, as the outline has it, beside shufitha, shufithum; confirm against shuftikum.
+- a1-11, lesson 3: aʕṭīh la-Jūd, aʕṭīha la-Jūd for give it to Jūd; give it to me (aʕṭīni yyāh) is left out of A1. Confirm aʕṭīh (said aʕṭī) and the la- for the person. DECIDED (second reader a1-09 to a1-11): right.
+- a1-11, story and hear: the stallholder Abu Jamīl, 70, says sallmīli ʕalē / ʕalēha (give him / her my regards, to a woman), yā binti to Hāla, and Hāla calls him yā ʕammo; his rkibt bāṣo ʕishrīn sane for I rode his bus for twenty years (a plain past for a long habit). Confirm each. DECIDED (second reader a1-09 to a1-11): all natural.
+- a1-12, lesson 1: orders of verbs like ʔaʕad and katab taught as iʔʕud, iktub (conj.js, i- in place of biti-); say whether Ammanis say uʔʕud, uktub with u, and whether to accept it.
+- a1-12, lesson 2: yislamu īdēk / īdēki written يِسْلَموا إيدَيْكي with a long ī; confirm the vowel (īdēki or idēki) and that ʕala ʔalbak / ʕala ʔalbik is the reply to ṣaḥtēn in Amman. DECIDED (band reader A1): īdēk, īdēki with a long ī, now spelled إيديك, إيديكي (ē as a plain ي, as in every other word of the course); ʕala ʔalbak / ʕala ʔalbik is the usual reply to ṣaḥtēn.
+- a1-12, lesson 3: hidiyye (هِدِيّة) from the lexicon, where the outline had hdiyye; and biddi aʕzmak / aʕzmik / aʕzimkum; confirm both as said. DECIDED in part (band reader A1): biddi aʕzmak / aʕzmik / aʕzimkum right as written; hidiyye against hdiyye still open.
+- a1-12, text 1 and story: Jūd's mufājaʔa (surprise), Ṭāriq's khallūli ṣaḥn (save me a plate) and the family's yislamu īdēki when the maqlūbe is turned out; confirm natural. DECIDED (band reader A1): all natural.
+- A1, all units (band reader): the preposition before a noun is now written bi- in every unit (bi-ʕammān بِعَمّان, bi-madrase), as Wiktionary does and units 5 to 12 did; units 1 to 3 had b- (بْعَمّان). Confirm bi- is what an Ammani says in careful speech, and whether the Latin should ever show the bare b- of fast speech.
+- a1-03, text 2: Abu Ṭāriq's ad now writes shagga (ish-shagga) for the flat, as his other ق words in it (gadīm, biṭ-ṭābig, garīb); confirm a g speaker of 63 says shagga.
+- A2 lexicon hand entries (14 Dec), a2-05: kōra for football (the game) and for a ball; confirm, and whether ṭābe is the everyday word for a ball in Amman.
+- A2 lexicon hand entries, a2-16: sīnama (سينَما) for cinema; Wiktionary's example has sīnema. Confirm the vowels.
+- A2 lexicon hand entries, a2-16: maḥaṭṭa (مَحَطّة), plural maḥaṭṭāt, as Wiktionary has it, where the outline had mḥaṭṭa; say which an Ammani says.
+- A2 lexicon hand entries, a2-12: khibra (خِبْرة) with -a after r; confirm against khibre.
+- A2 lexicon hand entries, a2-12: ifṭār for the Ramadan meal at sunset; say whether fṭūr (the lexicon's breakfast) is as common for it in Amman.
+- A2 lexicon hand entries, a2-11: rūshēta (روشيتة) for a prescription; confirm, and whether waṣfe is said too.
+- A2 lexicon hand entries, a2-11: dēne (دينة) for ear in place of the outline's ʔudn (Standard); confirm, and give the plural (dinēn?), left out for now.
+- A2 lexicon hand entries, a2-15: iftakar, biftkir (baftkir: I think) for think, reckon and remember; confirm it is Ammani and the present's vowels. DECIDED (second reader a2-14 and a2-15): Ammani, baftkir inno as written.
+- A2 lexicon hand entries, a2-14: arbaʕmiyye, khamsmiyye, sittmiyye, sabaʕmiyye, tamanmiyye, tisaʕmiyye for 400 to 900; confirm each (khamsmiyye or khamismiyye, sabaʕ and tisaʕ with the helping a). DECIDED (second reader a2-14 and a2-15): right as written.
+- A2 lexicon hand entries, a2-14: zābiṭ (زابِط) with z, where Wiktionary writes ẓābeṭ; and zābiṭ maʕi for it fits me.
+- A2 lexicon hand entries, a2-14: ʔiyās (قِياس) for a clothes size; say whether maʔās or numra is more usual.
+- A2 lexicon hand entries, a2-12: ḥalawiyyāt (حَلَوِيّات) for sweets, where the outline had ḥilwayāt (heard more in Damascus); confirm, and whether ḥilu alone is the everyday word for something sweet.
+- A2 lexicon, a2-09: shrīḥa (the lexicon's slice) glossed as a SIM card; say whether Ammanis say shrīḥa, sharīḥa or khaṭṭ for it.
+- A2 lexicon hand entries, a2-02: nḍīf, nḍīfe with the plural nḍāf; confirm the plural.
+- A2 lexicon hand entries, a2-03: asmar, feminine samra, plural sumur; and ʕajūz (old woman), plural ʕajāyiz; confirm both.
+- A2 lexicon hand entries, a2-09: jawāz (passport), plural jawāzāt; and mōbāyl (موبايْل) spelled with ي; confirm.
+- A2 lexicon hand entries, a2-15: mitḍāyiʔ, feminine mitḍāyʔa, plural mitḍāyʔīn; confirm. DECIDED (second reader a2-14 and a2-15): right.
+- a2-01: kunt arūḥ (bare present) is the taught habit form, kunt barūḥ accepted as an alt everywhere; confirm both are natural in Amman and which to teach first.
+- a2-01: kān ʕindha, kān ʕindhum kept invariable (kān, not kānat or kānu); confirm.
+- a2-01: hadāk, hadīk, hadōlāk with msa ذٰلِكَ, تِلْكَ, أُولٰئِكَ (the lexicon has هَذَاكَ for hadāk); confirm the spellings هَداك, هَديك, هَدولاك.
+- a2-01: Hāla calls her father in law yā ʕammi; confirm this is usual.
+- a2-01: kaʕk bought in Abdali every Thursday as a family treat; confirm it rings true.
+- a2-01: il-kursi il-warrāni for the back seat of a bus; confirm (or il-maʔʕad il-warrāni).
+- a2-01: naʔal, yinʔul for copying tapes onto a laptop; confirm (or nasakh).
+- a2-01: baʕd il-ʕasha bi-yōmēn (بِيومين), switched from the writer's b-yōmēn by the band ruling (bi- for the preposition everywhere); confirm, or say if b-yōmēn is what Ammanis say.
+- a2-01: mōlāt (malls) and balkōn (balcony) as the words Ammanis use; confirm.
+- a2-02: spellings baʕdni, baʕidha (بَعِدْها), baʕidhum, and ṣārilha, ṣārilna, ṣārilkum, ṣārilhum; confirm.
+- a2-02: Abu Salīm's Syrian lines: ʕam before the b- present (ʕam baḥki, ʕam bitiḍḥak) and hallaʔ (هَلَّق); confirm they sound Damascene. DECIDED (second reader a2-02 to a2-04): they do.
+- a2-02: la-ʔibni (لَإِبْني) for "for my son"; confirm the spelling and the ʔ. DECIDED (second reader a2-02 to a2-04): right; ʔ after a prefix is the course convention.
+- a2-02: wisikh, būsakh (dirty, gets dirty) and mikyāj (make-up, ghasalat il-mikyāj); confirm usage.
+- a2-02: ashhur dropped from the word list (how a number joins a vowel-initial plural: tlatt ishhur?); kam shahr used for "a few months"; confirm.
+- a2-02: bitiʕmalīh (you f. do it); ighsili snānik for brush your teeth (or farshi snānik); ṣārat is-sāʕa for "it's already (nine)"; confirm. DECIDED (second reader a2-02 to a2-04): bitiʕmalīh and ṣārat is-sāʕa right; ighsili snānik still open.
+- a2-03: ḥadīʔa written حَديقة with ʔ in the Latin (WRITER-NOTES ruling); confirm.
+- a2-03: فيه for "in it, in him" said fī (il-bēt illi sakant fī); or fīh?
+- a2-03: ṣadīq / ṣadīqa with q or ʔ in Amman; and is it used beside ṣāḥib?
+- a2-03: habla written هَبْلا (like samra سَمْرا); or هَبْلة?
+- a2-03: shikilha ḥilu (masculine, agreeing with shikl) for "she looks nice"; or shikilha ḥilwe? DECIDED (second reader a2-02 to a2-04): shikilha ḥilu, agreeing with shikl. Band reader A2: a2-15's shaklha ṭayybe is now shikilha ṭayyib to match.
+- a2-03: bitiʕrifhum, bishūfha, bilāʔīha, la-lli (لَلّي) for "for whoever"; confirm forms and spelling.
+- a2-03: ʕalayy (عَلَيّ) for "on me"; confirm. DECIDED (second reader a2-02 to a2-04): right.
+- a2-03: the article on ṭawīl spelled الطَّوِيل (the reader drops the fatha in الطَّويل); confirm the reader rule or the spelling.
+- a2-04: fōys (فويس) for a voice note, plural fōysāt; or another word in Amman?
+- a2-04: ʔallak / ʔallik inno ... for "he says that ..." and ʔallik tjībi tnēn for "he says you should bring two"; natural? DECIDED (second reader a2-02 to a2-04): both natural; two kaʕk after kam waḥde is now tintēn (kaʕke is feminine).
+- a2-04: lāzim mā ajīb ishi for "I mustn't bring anything" (mā after lāzim); or mā lāzim? DECIDED (second reader a2-02 to a2-04): lāzim mā for mustn't; mish lāzim or mā lāzim is needn't.
+- a2-04: bi-khṣūṣ (بِخْصوص) written with i, outline had buṭlub/buzkur/bu-; we use bi- throughout; confirm.
+- a2-04: kalām fāḍi for "nonsense, idle talk"; natural? DECIDED (second reader a2-02 to a2-04): natural.
+- a2-04: yamma from a mother to her son (yā Ṭāriʔ, yamma) and from a son to his mother (ḥāḍir yamma); both normal? DECIDED (second reader a2-02 to a2-04): both normal.
+- a2-04: yāba from a father to his son; normal in Amman? DECIDED (second reader a2-02 to a2-04): normal.
+- a2-04: tāni yōm for "the next day"; or tāni yōm iṣ-ṣubḥ / il-yōm it-tāni? DECIDED (second reader a2-02 to a2-04): tāni yōm is everyday; tāni yōm iṣ-ṣubḥ for the next morning.
+- a2-04: ʕashān ir-rādyo for "for the radio"; the reader cannot read la + article + sun letter (لَلرّادْيو), so la-r-rādyo is avoided; which do speakers say?
+- a2-04: ʔūl la-Manār inno ... and bitʔūl inno abūy bisallim ʕalayy (said that, nested); natural?
+- a2-04: the outline's بِمْزَح for "I'm joking" reads bimzaḥ (he's joking); we teach bamzaḥ; confirm. DECIDED (second reader a2-02 to a2-04): bamzaḥ (I), bimzaḥ (he), as taught.
+- a2-04, lesson 2 and every line with قالَتِلّي: she told me written ʔālatilli (doubled l, as ʔultilli after a cluster); Wiktionary has ʔālat-ilha for her, which suggests ʔālatli for me. Say which an Ammani says. (Band reader A2: every unit now writes the same pattern, ʔālatilli, ʔālatillo, jābatilli, rannatilli; the question stays open.)
+- a2-03, lesson 3 (block, rules, Watch out): eyes take the feminine singular colour (ʕyūno zarʔa); say whether the plural colour (ʕyūno zurʔ) is as common, as for the a1-07 point.
+- a2-05: farīʔ said with ʔ in Amman (the lexicon has farīq; Abu Ṭāriq says farīg); confirm. DECIDED (second reader a2-05 to a2-07): farīʔ in plain lines, farīg from g speakers; a2-06 now writes farīʔ too.
+- a2-05: kull itnēn for "every Monday" (without yōm); natural, or kull yōm itnēn?
+- a2-05: rjiʕt mashi, w-rijiʕ ʔaʕad for "came back and sat"; natural?
+- a2-05: spellings of vowel-final verbs with endings: tinsāh, aʔrāh, ʔarētīh; and khadto against akhadto for "I took it". DECIDED in part (band reader A2): the object -h after a long vowel is shown in the Latin in every unit (tinsāh, aʔrāh, ʔarētīh, tistannāh, simʕūh); khadto against akhadto still open.
+- a2-05: bitūṣal (she arrives) and the forms of wiṣil (wiṣlat la-ʔĒmma risāle); confirm the present and the use.
+- a2-05: patients calling a woman physiotherapist duktōra; normal?
+- a2-05: wala girsh (ʕAwni to Abu Ṭāriq) and yiḍḥak shwayy for "smiling"; or is bibtisim more usual?
+- a2-06: lām ʕala for "blame for" left out (unsure of the preposition); ʕazz dropped (the lexicon says "love", the outline "be dear to"); radd for "give back" avoided; ḥilim fī or bi- not used. Confirm each.
+- a2-06: zakkaratni bi- (reminded me of) taught in lesson 3; natural with b-? DECIDED (second reader a2-05 to a2-07): natural, as a2-04 teaches it; spelled with ذ as in a2-04 and the lexicon; the error drilled is the English-led min.
+- a2-06: maʕak ḥagg (Abu Ṭāriq, g) and farīq in plain lines (the lexicon's q); say what an Ammani says. DECIDED (second reader a2-05 to a2-07): ḥagg from Abu Ṭāriq is right; farīʔ in plain lines (changed).
+- a2-06: istannāni for both "he waited for me" and the order "wait for me"; bastannāki; juwwāto for "inside it"; confirm.
+- a2-06: il-kās baʕdo ʕindi, alla yirḥamo, akhad il-kās for "won the cup", fī ṣūra ili, shuft ḥilm; natural?
+- a2-06: the msa gloss of ḍall given as ظَلَّ (the lexicon has ظِلّ, shade); check the lexicon entry.
+- a2-07: nāda past "I": conj gives nadēt, the outline nādēt; the unit avoids the first person. Which?
+- a2-07: safar (travel, verbal noun of sāfar) is not in the lexicon; used as is-safar. Add it? DECIDED (second reader a2-05 to a2-07): everyday Ammani, taught in the lesson 4 table; add it to lexicon-add.json (not done: tools were closed to the reader).
+- a2-07: khālti said by Emma to an older woman (Nawāl); zēt for olive oil (zēt min arḍ immi); mā biṣīr when pressing food on a guest; natural? DECIDED (second reader a2-05 to a2-07): all three natural.
+- a2-07: yṭalliʕ awwal bāṣ min il-ʕAbdali for "take the first bus out"; natural?
+- a2-07: the plural of qirsh written ʔrūsh in Emma's line (the lexicon has qrūš but the gate counts only qirsh as learned); which does an Ammani say for "ten qirsh"? DECIDED (second reader a2-05 to a2-07): ʔrūsh is the spoken plural, after the short count: ʕashr ʔrūsh (changed from ʕashar).
+- a2-07: read.js does not read il-ijtimāʕ (any spelling) or bi-smo (بِاسْمُه); the unit avoids both. Reader fix?
+- a2-07: labbas, bilabbis (the unit's bi- convention) against the lexicon's blabbis.
+- a2-07: rātib for a monthly salary (Wiktionary notes maʕāsh too); ʕarabi fuṣḥa (fuṣḥa not in the lexicon); il-khityāriyye for old people; mudīrit shirke (construct); confirm.
+- a2-08: ʕImād and Khālid's copy lines near Irbid: čēf ḥālak, čalb, čalbna barra, igʕud, gaddēsh, dagāyig, iṭ-ṭarīg; is č natural in all of these for a 1991 student from a village near Irbid, and is igʕud with g right? DECIDED (second reader a2-08 to a2-10): č natural in all of these for him; igʕud left open.
+- a2-08: imtiḥān (exam) is not in the lexicon; glossed in the story. khaṭīb / khaṭībe used for fiancé(e) (outline had khāṭib, not in the lexicon); zōj / zōje taught as careful speech beside jōz / mara. DECIDED (second reader a2-08 to a2-10): imtiḥān, khaṭīb / khaṭībe and zōj / zōje as careful speech are right.
+- a2-08: phrases to confirm: "mā ḍall illa arbʕīn"; "ʕallēt ṣōti" (I raised my voice); "ṣōto ilo, mish ili"; "tʕallaʔat bi-ʔĒmma"; "kull talāta" for every Tuesday; "hiyye bitʔullo yā ʕammi" (bitʔullo); yā khālto to an older woman stranger, yā ʕammo to an older man. DECIDED (second reader a2-08 to a2-10): all natural.
+- a2-09: ittaṣal fī (taught) against ittaṣal ʕala and ittaṣal b- (named as heard); which is the everyday Ammani choice? DECIDED (second reader a2-08 to a2-10): ittaṣal fī stays taught; ittaṣal ʕala is everyday too and is accepted.
+- a2-09: spellings ishtaʔtillak / ishtaʔtillik, bashtāʔlak / bashtāʔlik, ishtaʔtillo; and tabaʕ kept invariable (il-hawiyye tabaʕti appears only as an alt); confirm.
+- a2-09: ʕāṭil / ʕāṭle for a broken phone or machine; minbasiṭ / minbasṭa; akhad ʕashar daʔāyiʔ for "it took ten minutes"; khabaṭt rijli bil-bāb; mā biṣīr il-yōm; biʕrif yṣalliḥ hēk ishi; intbih / intibhi as orders; inṣadamat (story) against inṣadmat. DECIDED (second reader a2-08 to a2-10): ʕāṭil / ʕāṭle, minbasiṭ / minbasṭa, akhad (now ʕashr daʔāyiʔ), khabaṭt rijli bil-bāb, mā biṣīr il-yōm, biʕrif yṣalliḥ hēk ishi, intbih / intibhi are right; inṣadamat left open.
+- a2-09: read.js does not read la- with a sun-letter article (لَلشُّغْل lash-shughl); the unit avoids it. bil-ʔizn (بِالْإِذْن) is not in the lexicon, so the gate rejects it in checked lines; it stays in the list block, a choose item and the scene. Lexicon entry?
+- a2-09: la tistaʕjili (verbs.json) for the outline's la tistaʕjli; bikhbuṭ for the outline's بُخْبُط.
+- a2-10: kān left invariable in law results (law ijat, kān shāfatna) and law + now with kān + b- present (law ʕindi waʔt, kān basāfir; law il-baḥar ʔarīb, binrūḥ); confirm both are natural Ammani. DECIDED (second reader a2-08 to a2-10): both natural.
+- a2-10: sabaḥt, sabḥat, sabaḥna (outline has sbaḥt); [band reader A2: sabaḥt is right, a CaCaC verb keeps its vowels before -t as katabt does; the cluster is for CiCiC verbs, shribna, smiʕt] id-dinya bard / ḥarr / shōb with nouns, not bārde; bardān / bardāne for feeling cold; confirm. DECIDED (second reader a2-08 to a2-10): id-dinya bard / ḥarr / shōb and bardān / bardāne right; sabaḥt against sbaḥt left open.
+- a2-10: ish-shita for both winter and rain; il-ʕaʔabe with ʔ in Amman speech; bil-khārij for abroad; il-ḥaẓẓ maʕik / maʕkum for "you're lucky" (ḥaẓẓik ḥilu fails the gate, suffixed ḥaẓẓ not in the lexicon); confirm. DECIDED (second reader a2-08 to a2-10): ish-shita for rain and bil-khārij right; Aqaba now written il-ʕAʔabe in a2-09 and a2-10; its vowel and il-ḥaẓẓ maʕik left open.
+- a2-10: ʕashān waẓīfe (for a job), ʔabl bi-yōm (a day before), laʔēna, ʕāṣfit raml; law ʕazamik ʕal-ʕasha, bitrūḥi? with the b- present; balki + bare present; confirm. DECIDED (second reader a2-08 to a2-10): all natural.
+- a2-11: talāt tiyyām (tiyyām after three to ten) in speech and in the model text; confirm. DECIDED (band reader A2): right.
+- a2-11: wajjaʕ with the body part as subject (rāsi biwajjiʕni, īdi bitwajjiʕni, snāni bitwajjiʕni); the i dropped before a vowel ending (biwajjʕak, biwajjʕik, biwajjʕo, but biwajjiʕha); wajaʕ, būjaʕ listed from the outline but used only as the noun wajaʕ; confirm.
+- a2-11: ʔaḥḥ, biʔuḥḥ for cough (past ʔaḥḥat, ʔaḥḥēt); ḥabb / ḥabbe for pills; raʔabitha, ḥarāritha, salāmitha (vowel moved before -ha); confirm.
+- a2-11: law labasti jākēt, mā kān mriḍti (mā before invariable kān in the result); shāy bi-maramiyye; marham; rūshēta; mamnūʕ / masmūḥ + bare present (mamnūʕ tākul); confirm.
+- a2-12: participle spellings with endings ʕārfo, ʕārfito, ʕārifha, ʕārfitha, ʕārfīno; ṣāyim / ṣāyme (the conjugator gives ṣāyime); the participle with a noun object for "has made" (ʕāmle gaṭāyif); mistanni for waiting; sāmʕa ʕanha for "I've heard of her"; ṣāḥbito for the owner (f); confirm. DECIDED in part (second reader a2-11 to a2-13): the spellings are right (i drops before a vowel ending, stays before -ha: ʕārfo, ʕārifha, ṣāyme); the rest still open.
+- a2-12: ʕayyad ʕala for visiting someone at the feast (ʕayyadna ʕala sitti; ʕind given as an alternative); kull ʕām w-ʔinta / w-ʔinti / w-ʔintu bi-khēr with w-ʔinta bi-khēr as the answer; Ramaḍān karīm, alla akram; maʕ il-maghrib for "at sunset"; awāʕi in-nōm for pyjamas; kaʕk il-ʕīd; confirm.
+- a2-12: interview language: ʔaddam ʕala for apply for (ʔaddamt ʕala il-waẓīfe), tʔaddam for make progress, ṣārlik ʔaddēsh bitishtghili? (spelled bitishtighli, تِشْتِغْلي, in every unit as in a1-05 and the conjugator, not the outline's btishtghli), bitiḥki kam lugha?, lughti, khibrti, shakhṣiyyti hādye, mumkin asʔal ʕan id-dawām?; confirm.
+- a2-12 (tooling): read.js cannot read inglīzi as إِنْكْليزي or إِنْجْليزي (no g for ك or ج in loans), so the unit avoids the word English; la- + article + sun letter (لَلضُّهْر) also unreadable, avoided.
+- a2-13: knāfe (the outline has kunāfe); ʔiṭʕa / ʔiṭʕit knāfe with ʔ in the Latin though the lexicon has qiṭʕa (plural ʔuṭaʕ); Jabal il-Ḥusēn (or il-Ḥsēn) and ʕabdūn as written; confirm. DECIDED in part (second reader a2-11 to a2-13): knāfe is the Ammani word, kunāfe the Standard one; band reader A2: ʔiṭʕa with ʔ is the spoken form; the rest still open.
+- a2-13: "ktīr arkhaṣ" is not marked wrong, though bi-ktīr after the elative is what is taught; awṭa for lower; afḍal and aryaḥ as everyday elatives; anḍaf for cleaner (used once in the test); dammo khafīf / tʔīl; ḥasab il-yōm, ḥasab shū biddak; confirm.
+- a2-13: aklo mish ṭayyib zayyo for "not as good as"; sandwīshit falāfil; il-ʔāyme for the menu; numirtik, numritha, dēnitha (vowel moved before the ending); after plural things the feminine singular, with ghālyīn and ḥilwīn accepted as alternatives; confirm.
+- a2-13: the fruit seller calls Umm Ṭāriq "yā ukhti" (the outline has "ya khālti", odd from an older man); il-bāṣ mish ilik la-ḥālik; kull jumʕa kānat tiṭlaʕ min il-ʕAbdali; confirm. DECIDED in part (second reader a2-11 to a2-13): yā ukhti is right from an older man to a woman his age; the rest still open. The writers' ṣaḥnit ḥummuṣ is not in the unit; if it comes back, ṣaḥn is masculine: ṣaḥn ḥummuṣ.
+- a2-12: shōraba in construct written shōrabit (shōrabit ʕadas, as in a1 unit 9); say whether Ammanis say shōrbit ʕadas.
+- a2-15: mwāfiʔ / mwāfʔa for "I agree" (participle of wāfaʔ, not in the lexicon); ʕala sharṭ wāḥad; iswāra / il-ʔiswāra; maṭfi for a radio that is off; kazzab for lie (la tkazzib, bitkazzib) beside kizib, bikzab; ḥaʔʔ (حَقّ) with ʔ for "right" (maʕak ḥaʔʔ, il-ḥaʔʔ ʕalayy); friḥt (conj) against fraḥt, present bifraḥ; mustaḥīl + bare present (mustaḥīl arūḥ); abṣar for "who knows"; zaʕlān ʕalēk read as "sorry for you" (the lesson warns against it for "upset with you"); iftakar, biftkir beside fakkar for "think"; is-sōshal mīdya written السّوشَل (read.js refuses سوشال as sōshal); confirm. DECIDED in part (second reader a2-14 and a2-15): mwāfiʔ / mwāfʔa, ʕala sharṭ wāḥad, il-ʔiswāra, maṭfi, la tkazzib and bitkazzib beside kizib, ḥaʔʔ with ʔ, mustaḥīl + bare present, abṣar, zaʕlān ʕalē(k) for "sorry for", iftakar beside fakkar are all right; friḥt against fraḥt DECIDED (band reader A2): friḥt, a CiCiC verb starting with a cluster before -t as smiʕt and shribna do.
+- a2-15 (tooling): the gate's ث ذ ظ check takes only the lexicon's base forms, so conjugated forms of a learned verb fail (بنكذب, تكذب from kizib and kazzab); the unit keeps kazzab forms to the blocks and one gap item.
+- a2-14: mīt before a noun and -mīt for 300 to 900 before a noun (khamsmīt dīnār, tamanmīt dīnār; -miyye kept as alts); tlatmiyye / tlatt ālāf with tlat- against talāt; ʕashart ālāf; teens with -ar before a noun only (is-sāʕa tnaʕsh alone); akam for a few (baʕd akam yōm); zābiṭ / zābṭa maʕi for fit; fātūra for a shop receipt; baʕmallik khaṣm; ʕashānik arkhaṣ; lēra for a dinar (ʕashr lērāt); talāt danānīr; ʔaṭaʕ for cross a street (ʔṭaʕna ish-shāriʕ, ʔaṭʕat); ʕimilli khaṣm (translate); "fāṣal maʕ" left unmarked (the outline's trap, not used); "is-sāʕa tnaʕshar" used as a wrong option. DECIDED in part (second reader a2-14 and a2-15): mīt and -mīt before a noun, tlatmiyye, tlatt ālāf, ʕashart ālāf, -ar teens before a noun only, akam, baʕmallik khaṣm, ʕimilli khaṣm, ʕashānik, talāt danānīr and ʔaṭaʕ for cross are right; zābiṭ, fātūra and lēra still open. The second reader also changed kunāfe to knāfe (a2-13 ruling), and replaced purpose la- + verb (la-tbaddli) and ʔabl mā, which wait for B1.
+- a2-16: Abu Ṭāriq's "w-illi bīji ʕala bēti, ilo ḥagg ʕalayy" for "whoever comes into my home is owed my care"; confirm it sounds like an older Ammani man.
+- a2-16: mbayyin ʕalē taʕbān / mbayyin ʕalēha mabsūṭa for "he looks tired, she looks happy"; is mbayyin ʕalē the usual Ammani form, beside bayyin ʕalē?
+- a2-16: assar fī taught for "affect, move someone" (il-film assar fīna); assar ʕala is also heard and is not marked wrong anywhere; say which Ammanis prefer.
+- a2-16: istanna with a direct object (istannēto) and istanna ʕala (istannēt ʕalē) both heard; the unit uses only the first and marks neither wrong.
+- a2-16: ʕal-hawa for "on air", ṭiliʕ ʕal-hawa for "went out"; il-ḥalʔa raḥ tiṭlaʕ yōm il-khamīs; confirm for radio.
+- a2-16: "kān ḥāmil ward aḥmar" for "he was carrying red roses"; ward as a mass noun for roses or flowers.
+- a2-16 (tooling): the gate's g check reads the g of the loan inglīzi as a q word and rejects it in a ʔ speaker's line; the unit avoids the word. The ث check also fails inflected assar (assarat), so only the he forms appear.
+- A2, all units: bi-ʔīdi against bi-īdi for بِإيدي. DECIDED (band reader A2): bi-ʔīdi, bi-ʔīdo, as every ʔ after a prefix (w-ʔana, la-ʔimmi); ch23 changed.
+- b1-01: law + past with kān + past in the result (law ʕrift, kān jīt), kunt + past accepted; mā kān + past for the negative result (mā kān khsirna). Confirm both orders against kān mā.
+- b1-01: law mā + a person or noun for if it weren't for (law mā immi, law mā ish-sharāyiṭ), taught as the same as lōla (a2-10). Confirm law mā is natural beside lōla.
+- b1-01: yā rēt with endings: yā rētni maʕkum, yā rētak jīt, yā rēto hōn; the unit pairs them with a past verb or a place only, not with a present verb (the outline's yā rētni baʕrif clashed with yā rēt + bare present). Confirm yā rētni + present.
+- b1-01: ʕala bāli for I feel like (ʕala bāli ʔahwe), kān ʕala bāli for I'd been meaning to, khaṭar ʕa-bāli for it crossed my mind; the outline's ʕala bāli hāda ṣōti (I think that's my voice) was changed to hāda ṣōti! Confirm.
+- b1-01: faʔra for a segment (lexicon has faqara), muzīʕ / muzīʕa for presenter (outline mudīʕ), mustamʕīn, ughniyye (lexicon ʔughniye), mbāshara, istūdyo written بِالِسْتودْيو after the article. Confirm the spoken forms.
+- b1-01: min ṣighari for since I was small, and ṣārilha snīn bitishtri minno. Confirm.
+- b1-01: in shāʔ alla written إِنْ شاء اللَّه with tr in shāʔ alla (the reader rejects inshalla for any spelling tried). Confirm the respelling for the voice.
+- b1-01 (second reader): ʔarīb for soon (yā rēt tirjaʕi ʔarīb, glossed; yā rēt asmaʕ ṣōtik ʔarīb in a model): A1 and A2 use ʔarīb only for near. Confirm, or ʔarīban / ʕan ʔarīb.
+- b1-01 (second reader): yā rēt + the b- present (yā rēt bitīji, yā rētni baʕrif) for a wish against what is so; the unit marks yā rēt bitīji wrong for I hope you come. Confirm the line between the two.
+- b1-01 (second reader): yā ḥarām only for a person or an animal (the unit says khsāra for a thing). Confirm.
+- b1-04: ʕumri mā + the b- present for a habit (ʕumri mā bashrab ʔahwe bil-lēl, ʕumri mā bākul falāfil iṣ-ṣubḥ) beside ʕumri mā + past for never in my life. Confirm both, and ʕumrak + past with no mā for have you ever.
+- b1-04: ʕumr- endings written with no helping vowel: ʕumrha, ʕumrna, ʕumrkum, ʕumrhum. Confirm against ʕumurha.
+- b1-04: wala ḥada with mā before the verb as well (mā ija wala ḥada) taught as right, not a double negative. Confirm.
+- b1-04: ḥayye / ḥayāya for snake (outline's ʔafaz and ghani dropped: ʔafaz is qafaz in the lexicon, ghani not in it); mghāra for cave; saṭḥ / sṭūḥ; iḥtimāl for chance (outline's asar has ث and is not in the lexicon); rukhṣa (outline's ʕabar not in the lexicon). Confirm the plurals ḥayāya and sṭūḥ.
+- b1-04: shāhid / shuhūd (against shhūd), ʔāyme for list, aghlabiyyit in-nās, kull il-farīʔ style agreement: kull in-nās with a plural verb, kull mīn with a singular. Confirm.
+- b1-04: Mona's Egyptian lines (maḥaddish, li-waḥdaha, kānit laʔitu, di laʔit li-ʔakhūya ʕarūsa, mikrōbāṣ) and their Ammani versions (kān ḥaṭṭēna ... w-khālti la-ḥālha kānat laʔato bi-yōm). Confirm both, and kān + past for would have in Amman.
+- b1-04: the article before a hamzat wasl word (عَالِامْتِحان) does not read; the line was rephrased (kān ʕindo imtiḥān). The reader may need عَالِـ forms.
+- b1-02: wazan, present būzin (verbs.json) written, against the outline's biwzin. Confirm.
+- b1-02: furn plural afrān taught (the lexicon has frāne). Confirm which is Ammani.
+- b1-02: tlatt ashhur, arbaʕt ashhur, sitt ashhur, il-ʔashhur il-jāye; shuhūr mentioned as heard too. Confirm.
+- b1-02: lamma + bare present for one future event (lamma tūṣal) taught as the rule, lamma + b- for whenever; lamma bitūṣal not marked wrong. Confirm.
+- b1-02: baʕd ma + past also for the future (baʕd ma khallaṣti, taʕāli) and awwal ma khallaṣt for the future; bare present accepted. Confirm.
+- b1-02: bikhalliṣ used intransitively for ends (ʕaʔdi bikhalliṣ, il-ḥalʔa khallaṣat). Confirm.
+- b1-02: kaʕke / kaʕktēn; ʕaʔd / ʕuʔūd and ʕajale are not in the lexicon (gate passes; add if wanted). Confirm.
+- b1-02: Form II presents written with i (bijahhiz, birakkiz) against verbs.json e. Confirm.
+- b1-03: minshān taught beside ʕashān as equally Ammani; la- + bare present (la-ʔasallim) as the short form. Confirm the balance.
+- b1-03: ḥarake (not the outline's ḥaraka); ʔaṣad, biʔṣid (not biʔṣud), shū bitiʔṣid; khaff, bikhiff, ykhiff. Confirm.
+- b1-03: fakhūr bi- + noun, fakhūr fīk / fīki with an ending (the outline wanted fakhūr fī marked wrong; not done). Confirm.
+- b1-03: ʕaḍme / ʕḍām for bone / bones; ʕaḍal for muscle and muscles. Confirm.
+- b1-03: hand entries in lexicon-add.json (ok null): sabab, ḍaghṭ, khōf, ʔawwa biʔawwi, tamrīn / tamārīn, baṭal / abṭāl, hadaf / ahdāf, ḥakam. Confirm.
+- b1-03: sakkar ir-rādyo for turned off the radio (glossed); mātsh for a match. Confirm.
+- b1-03: invariable laʔinno before a pronoun or noun subject (laʔinno ana taʕbāne, laʔinno il-bāṣ mā ija) accepted beside laʔinni, laʔinnha. Confirm.
+- b1-03: spelling الْاحْتِرام il-iḥtirām (the reader refuses الِاحْتِرام); wajjaʕak, wajjaʕatak for hurt you. Confirm.

@@ -2,6 +2,8 @@
 // Shared writers for desk chapter data (used by build-es.js and build.js).
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const R = path.resolve(__dirname, '../..') + '/';
+/* DESK_OUT: write the desk data under another root (tests and samples), as <root>/desk/<lang>/data */
+const OUT = process.env.DESK_OUT ? path.resolve(process.env.DESK_OUT) + '/' : R;
 
 function counts(ch) {
   const n = { story: (ch.story || []).length, texts: (ch.texts || []).length, dictation: (ch.dictation || []).length, translate: (ch.translate || []).length,
@@ -18,7 +20,7 @@ function stepsOf(ch) {
   return out;
 }
 function writeAll(lang, name, chapters, extra) {
-  const dir = R + 'desk/' + lang + '/data/';
+  const dir = OUT + 'desk/' + lang + '/data/';
   fs.mkdirSync(dir + 'ch', { recursive: true });
   // remove stale chapter files
   fs.readdirSync(dir + 'ch').forEach(f => { if (/\.js$/.test(f)) fs.unlinkSync(dir + 'ch/' + f); });

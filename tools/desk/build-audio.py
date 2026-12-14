@@ -22,11 +22,12 @@ POOLS = {'es': _pair(['es-%s-%sNeural' % (c, f) for c, f, m in _es], ['es-%s-%sN
          'fr': _pair(['fr-FR-DeniseNeural', 'fr-FR-VivienneMultilingualNeural', 'fr-FR-YvetteNeural'], ['fr-FR-HenriNeural', 'fr-FR-RemyMultilingualNeural', 'fr-FR-YvesNeural']),
          'nl': _pair(['nl-NL-FennaNeural', 'nl-NL-ColetteNeural'], ['nl-NL-MaartenNeural']) + [('nl-NL-MaartenNeural', 'm', '-12Hz', '-15%'), ('nl-NL-MaartenNeural', 'm', '+10Hz', '-5%')],   # one male voice: two variants
          'ar': _pair(['ar-%s-%sNeural' % (c, f) for c, f, m in _ar], ['ar-%s-%sNeural' % (c, m) for c, f, m in _ar]),
+         'lev': _var('ar-JO-SanaNeural', 'ar-JO-TaimNeural'),   # the cast of the Levantine desk: two Jordanian voices, each at three pitches and paces
          'ga': _var('ga-IE-OrlaNeural', 'ga-IE-ColmNeural'), 'ru': _var('ru-RU-SvetlanaNeural', 'ru-RU-DmitryNeural')}
 POOL = POOLS[L]
 # role names (a man, a doctor, a seller) are not one person: they take a voice per piece, like a narrator
 GENERIC = {'es': {'Señor', 'Señora', 'Vendedor', 'Vendedora', 'Empleado', 'Empleada', 'Periodista', 'Policía', 'Hombre', 'Mujer', 'Recepcionista', 'Profesora', 'Profesor', 'Abuela', 'Abuelo', 'Enfermera', 'Inspector', 'Tío', 'Tía', 'Taxista', 'Gerente', 'Mesero', 'Mesera', 'Doctor', 'Doctora', 'Médico', 'Médica'},
-           'ga': {'Fear', 'Bean', 'Freastalaí', 'Dochtúir', 'Garda', 'Siopadóir', 'Cailín', 'Buachaill'}, 'ar': {'Doctor', 'Neighbour'}, 'fr': set(), 'nl': {'Presentator', 'Buurman', 'Buurvrouw', 'Omroeper', 'Omroepster', 'Chauffeur', 'Medewerker', 'Medewerkster'}, 'ru': set()}[L]
+           'ga': {'Fear', 'Bean', 'Freastalaí', 'Dochtúir', 'Garda', 'Siopadóir', 'Cailín', 'Buachaill'}, 'ar': {'Doctor', 'Neighbour'}, 'lev': {'Doctor', 'Neighbour'}, 'fr': set(), 'nl': {'Presentator', 'Buurman', 'Buurvrouw', 'Omroeper', 'Omroepster', 'Chauffeur', 'Medewerker', 'Medewerkster'}, 'ru': set()}[L]
 NARR = {'Narrator', 'Verteller', 'Narrateur', 'Narratrice', 'Narrador', 'Scéalaí', 'Рассказчик'}
 PLAN = '--plan' in sys.argv
 CL = os.path.join(ROOT, 'tools/desk/vendor', L); os.makedirs(CL, exist_ok=True)
@@ -36,13 +37,16 @@ def fnv(x):
     h = 0x811c9dc5
     for b in x.encode('utf-8'): h = ((h ^ b) * 0x01000193) & 0xffffffff
     return '%08x' % h
+SAY = {}   # Levantine: the text the voice is sent for a line (tools/lev/say.js from its tr); the clip key stays the line, with the respelling
+LOWER = {'lev': {'Abu Ṭāriq', 'Khālid'}}   # characters that take the lower male variant
 def spoken(x):
+    if L == 'lev' and x in SAY: return SAY[x]
     x = x.replace('*', '')
     if L == 'ru': x = unicodedata.normalize('NFC', unicodedata.normalize('NFD', x).replace('\u0301', ''))   # the voice reads stress marks as noise
     return x
 def clip(x, e):   # e = pool entry; base entries keep the old key so old clips are reused
     v, sx, pi, ra = e
-    k = x + '|' + v + ('|11' if L == 'ru' else '|10') + ('' if (pi, ra) == BASE else '|' + pi + '|' + ra)
+    k = (x + '|say|' + SAY[x] if L == 'lev' and x in SAY else x) + '|' + v + ('|11' if L == 'ru' else '|10') + ('' if (pi, ra) == BASE else '|' + pi + '|' + ra)
     return os.path.join(CL, hashlib.sha1(k.encode()).hexdigest()[:16] + '.mp3')
 def good(f): return os.path.exists(f) and os.path.getsize(f) > 1000
 async def one(x, e, alt, sem, st):
@@ -80,7 +84,7 @@ def assign(d):
     unknown = sorted(s for s in chars if sex(s) is None)
     voice, rank = {}, {'f': 0, 'm': 0}
     for s in sorted(chars, key=lambda s: (-cnt[s], s)):
-        g = sex(s) or 'f'; voice[s] = by[g][rank[g] % len(by[g])]; rank[g] += 1
+        g = sex(s) or 'f'; voice[s] = by[g][1] if s in LOWER.get(L, ()) and g == 'm' else by[g][rank[g] % len(by[g])]; rank[g] += 1
     def h(k): return int(hashlib.sha1(k.encode('utf-8')).hexdigest()[:12], 16)
     def pick(l):
         s = l['s']
@@ -97,7 +101,9 @@ async def main():
     if unknown: print('sex unknown, treated as f:', ', '.join(unknown))
     jobs = {}
     for c in d['chapters']:
-        for l in c['lines']: jobs.setdefault(l['x'], pick(l))
+        for l in c['lines']:
+            jobs.setdefault(l['x'], pick(l))
+            if l.get('say'): SAY[l['x']] = l['say']
     if PLAN:
         tag = lambda e: '%s %s %s' % (e[0].replace('Neural', ''), e[2], e[3])
         per = {}

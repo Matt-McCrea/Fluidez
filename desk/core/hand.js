@@ -20,16 +20,16 @@
       (H.add || []).forEach(function (w) { var e = { x: w[0], en: w[1], note: w[2] || '', r: 2000 }; i.list.push(e); add(w[0], { e: e }); var s = strip(w[0]); if (s !== w[0]) add(s, { e: e }); });
     };
     var lang = lite(o), all = lang.lookup;
-    if (/^(ru|ar)$/.test(o.code)) { var rekey = function (m) { var out = Object.create(null); Object.keys(m).forEach(function (k) { var x = key(k); out[x] = out[x] && Array.isArray(out[x][0]) ? out[x].concat(m[k]) : m[k]; }); return out; }; forms = rekey(forms); names = rekey(names); }
+    if (/^(ru|ar|lev)$/.test(o.code)) { var rekey = function (m) { var out = Object.create(null); Object.keys(m).forEach(function (k) { var x = key(k); out[x] = out[x] && Array.isArray(out[x][0]) ? out[x].concat(m[k]) : m[k]; }); return out; }; forms = rekey(forms); names = rekey(names); }
     function bareW(s) { return o.bare ? o.bare(s) : T.bare ? T.bare(s) : T.loose ? T.loose(s) : String(s).toLowerCase(); }
     function key(s) { return bareW(lang.fold(s)); }
     var strict = false;
-    var ART = { fr: /^(?:(?:le|la|les|un|une|des|du|de la) |(?:de )?l['’])/i, nl: /^(?:de\/het|het\/de|de|het|een|'t) /i, ga: /^(?:an t-|an |na )/i, ar: /^$/, ru: /^$/ }[o.code] || /^$/;
+    var ART = { fr: /^(?:(?:le|la|les|un|une|des|du|de la) |(?:de )?l['’])/i, nl: /^(?:de\/het|het\/de|de|het|een|'t) /i, ga: /^(?:an t-|an |na )/i, ar: /^$/, lev: /^$/, ru: /^$/ }[o.code] || /^$/;
     function strip(x) { return String(x).replace(/\s*\([^)]*\)/g, ' ').replace(/[.…?!]+$/, '').replace(/\s+/g, ' ').trim().replace(ART, ''); }
     /* "petit / petite", "un infirmier / une infirmière", "partir : parti / partie": each part is a form of the entry */
     function heads(x) { var h = String(x).replace(/\s*\([^)]*\)/g, ' ').split(/\s*[\/:]\s*/).map(strip).filter(Boolean); return h; }
     /* Arabic: the vowels inside the word count, the article and the case ending do not */
-    function core(s) { if (o.code !== 'ar') return low(s); return low(s).replace(/[\u0652\u0670\u0640]/g, '').replace(/^ال(.)\u0651?/, '$1').replace(/^[أإآٱ]/, function (c) { return c === 'ٱ' ? 'ا' : c; }).replace(/[\u064B-\u0650]+$/, '').replace(/([\u064B-\u0650])(\u0651)/g, '$2$1').replace(/\u0651?[\u064B-\u0650]*$/, '').replace(/[\u064B]ا$/, '').replace(/ا$/, function (c) { return /[\u064B]/.test(s) ? '' : c; }).replace(/[\u064B-\u0650]+$/, ''); }
+    function core(s) { if ((o.code !== 'ar' && o.code !== 'lev')) return low(s); return low(s).replace(/[\u0652\u0670\u0640]/g, '').replace(/^ال(.)\u0651?/, '$1').replace(/^[أإآٱ]/, function (c) { return c === 'ٱ' ? 'ا' : c; }).replace(/[\u064B-\u0650]+$/, '').replace(/([\u064B-\u0650])(\u0651)/g, '$2$1').replace(/\u0651?[\u064B-\u0650]*$/, '').replace(/[\u064B]ا$/, '').replace(/ا$/, function (c) { return /[\u064B]/.test(s) ? '' : c; }).replace(/[\u064B-\u0650]+$/, ''); }
     function low(s) { return String(s).toLowerCase().normalize('NFC').replace(/’/g, "'"); }
     var CW = null;
     function courseWords() { if (CW) return CW; var S = window.DESK_SEARCH; if (!S || !S.words) return []; return (CW = S.words.map(function (w) { return { x: w[0], en: w[1] }; })); }
@@ -106,14 +106,14 @@
       return unitWords().filter(function (g) { var n = strip(g.x).split(' ').length; return n > 1 && n < (forms[w] || forms[key(w)] ? 4 : 6) && !(forms[w] && /[.?!]$/.test(g.x)) && !/ \/ |:/.test(g.x) && re.test(low(g.x)) && !have.some(function (c) { return c.x === g.x; }); }).slice(0, 2).map(function (g) { return { x: g.x, en: g.en, info: 'From this unit' }; });
     }
     function cards(raw) {
-      var w = low(raw).replace(/[^\p{L}\p{M}'\-’ ]/gu, ''), cap = low(raw) !== String(raw).normalize('NFC').replace(/’/g, "'"), bare1 = key(w), out = [], nm = names[w] || names[bare1], f = forms[w] || (o.code === 'ru' || o.code === 'ar' ? forms[bare1] : null);
+      var w = low(raw).replace(/[^\p{L}\p{M}'\-’ ]/gu, ''), cap = low(raw) !== String(raw).normalize('NFC').replace(/’/g, "'"), bare1 = key(w), out = [], nm = names[w] || names[bare1], f = forms[w] || (o.code === 'ru' || (o.code === 'ar' || o.code === 'lev') ? forms[bare1] : null);
       if (!w) return [];
-      if (f && o.code === 'ar') f = f.slice().sort(function (a, b) { function m(c) { return heads(c[0]).some(function (x) { return core(x) === core(w); }) ? 0 : 1; } return m(a) - m(b); });
+      if (f && (o.code === 'ar' || o.code === 'lev')) f = f.slice().sort(function (a, b) { function m(c) { return heads(c[0]).some(function (x) { return core(x) === core(w); }) ? 0 : 1; } return m(a) - m(b); });
       if (f) f.forEach(function (c) { if (typeof c === 'string') out = out.concat(c === 'rest' ? own(w) : own(c)); else out.push({ x: c[0], en: c[1], info: c[2] || '' }); });
       else if (o.code === 'ga') out = irish(w, cap);
       else out = own(w);
       if (o.code === 'nl' && !out.length) { var nr = dutchNumber(w); if (nr) out = [{ x: w, en: nr, info: '' }]; }
-      if (o.code === 'ar' && !f) { if (!out.length || !out.some(function (c) { return c.hit === 0 || c.hit == null; })) { var more = arabic(w, bare1); if (more.length) out = more; } }
+      if ((o.code === 'ar' || o.code === 'lev') && !f) { if (!out.length || !out.some(function (c) { return c.hit === 0 || c.hit == null; })) { var more = arabic(w, bare1); if (more.length) out = more; } }
       else if (o.code !== 'ga' && !out.length && !f && o.prefixes) o.prefixes(bare1).some(function (p) { out = own(p); return out.length; });
       if (o.code !== 'ga' && !out.length && !f && o.base) { var b = o.base(w); if (b && b !== w) out = own(b); }
       if (!out.length && !f && /-/.test(w)) w.split('-').forEach(function (p) { if (p && p !== 't') out = out.concat((forms[p] ? forms[p].filter(function (c) { return typeof c !== 'string'; }).map(function (c) { return { x: c[0], en: c[1], info: c[2] || '' }; }) : own(p)).slice(0, 1)); });

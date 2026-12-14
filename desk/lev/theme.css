@@ -1,0 +1,61 @@
+/* Ṭalāqa (Amman) desk: a first theme, the Standard Arabic desk's layout in oxblood and terracotta, fonts shared by path with desk/ar. The look of its own comes with the pictures (look.js).
+   The Riad and Its Travels, from which this starts: Tin white paper, cobalt rail with a tile pilaster, a zellige band under the header and a dado along the foot,
+   and a captioned picture of a real place (look.js). Night is slate blue. Fonts are bundled (SIL Open Font License 1.1): Alegreya for Latin and
+   transliteration, Noto Naskh Arabic for Arabic, Reem Kufi for the unvowelled name only. */
+@font-face{font-family:'Alegreya';font-style:normal;font-weight:400 900;font-display:swap;src:url(../ar/fonts/Alegreya-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya';font-style:normal;font-weight:400 900;font-display:swap;src:url(../ar/fonts/Alegreya-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Noto Naskh Arabic';font-style:normal;font-weight:400 700;font-display:swap;src:url(../ar/fonts/NotoNaskhArabic-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Reem Kufi';font-style:normal;font-weight:400 700;font-display:swap;src:url(../ar/fonts/ReemKufi-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+:root{--bg:#F5F1E7;--paper:#FFFDF8;--side:#ECE5D4;--line:#DCD3C2;--ink:#1E1B1A;--muted:#575048;--accent:#8A3B2A;--accent-ink:#FFFFFF;--soft:#F3E6E0;--good:#1F6A3A;--goodbg:#E5F0E7;--bad:#B3261E;--badbg:#F7E9E4;--mark:#F6E5B3;--pick:#1F4E8C;--pickbg:#E3EAF3;--ctl:#8B8172;
+--head:"Alegreya",Georgia,serif;--body:"Alegreya",Georgia,serif;--read:"Noto Naskh Arabic","Alegreya",serif;--readsize:1.18rem;
+--rail:#5E2A2E;--rail-ink:#F4F0E6;--rail-muted:#CBD4E4;--zb:#1F4E8C;--zt:#2B8A8F;--zg:#2F7A5A;--zh:#C9922E;--zk:#1E1B1A;--zw:#F2EEE4;--look-w:208px}
+[data-theme=dark]{--bg:#1F2935;--paper:#273343;--side:#1A2330;--line:#3A4A60;--ink:#EEE8DC;--muted:#BDB7AC;--accent:#E8A890;--accent-ink:#0E1A14;--soft:#2D3E55;--good:#7BC59A;--goodbg:#1F3328;--bad:#F08A80;--badbg:#3A2A2E;--mark:#4D4526;--pick:#9DB8E8;--pickbg:#243652;--ctl:#7D8798;
+--rail:#4A2226;--rail-ink:#EEE8DC;--rail-muted:#C9D3E2;--zb:#3263A8;--zt:#3A9399;--zg:#34806A;--zh:#C29240;--zk:#151B24;--zw:#CFC8B8}
+body{font-size:1.0625rem}
+h1,h2,h3{font-weight:700}
+.continue{border-left:4px solid var(--zb)}.chcard,.unitrow,.sixwords{border-top:4px solid var(--zh)}
+.btn,.field,.levelcard,.chcard,.continue,.sixwords,.panel,.practice{border-radius:3px}
+.chcard{border-radius:3px}
+
+/* the rail: cobalt, with the tile pilaster down its edge */
+#rail{background:var(--rail);color:var(--rail-ink);border-right:0;padding-right:54px;--ink:var(--rail-ink);--muted:var(--rail-muted);--paper:#F4F0E6;--accent:#E8BE6A;--good:#A8E0BF;--line:rgba(244,240,230,.28);--ctl:#9FB3D4}
+#rail a{color:var(--rail-ink)}
+#rail .nav a.on{color:#4A1F22}#rail .nav a.on small,#rail .chnav .it.on{color:#3B4B66}
+#rail .chnav .it.on,#rail .chnav .it.on *{color:#4A1F22}
+#rail .tag{color:#E8BE6A}
+#rail .practice{background:transparent;border-color:var(--ctl);color:var(--rail-ink)}
+#rail .brand b{color:var(--rail-ink)}
+#rail .brand::before{content:"طلاقة" / "";font:400 2.1rem/1.35 "Reem Kufi",sans-serif;color:#E8BE6A}
+.look-rail{box-shadow:-2px 0 0 var(--zk),-5px 0 0 var(--zw),-6px 0 0 var(--zk)}
+.topbar{border-bottom:0;padding-bottom:26px}
+.look-top{box-shadow:0 -2px 0 var(--zk)}
+.look-foot{box-shadow:0 -1px 0 var(--zk)}
+.look-plate figcaption{font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0}
+.look-plate figcaption b{font-size:.875rem}
+
+/* the face of Home: a welcome in Arabic, no banner */
+.face{background:none;color:var(--ink);min-height:0;padding:0;margin:4px 0 14px;overflow:visible;flex-direction:row;align-items:baseline;justify-content:flex-start}
+.face::before,.face::after{display:none}
+body:not([data-part=home]) .face{display:none}
+.face .fname{display:none}
+.face .fhello{font:700 2.05rem/1.25 var(--head)}.face .fhello .tx{color:var(--zb);font-size:1.5rem}
+[data-theme=dark] .face .fhello .tx{color:#9DB8E8}
+
+.tx[dir=rtl]{font-size:1.28em;line-height:1.9;unicode-bidi:isolate}[lang=ar]:not(.tx):not(.field):not(.accentbar){unicode-bidi:isolate}.field[dir=rtl]{font-family:var(--read);font-size:var(--t5);text-align:right}.reading .tx[dir=rtl]{font-size:1.35em;line-height:2.15}.reading{--dir:rtl}
+.reading p,.reading.talkq{direction:rtl;text-align:right}.reading p>.muted,.reading .enline{direction:ltr;text-align:left}.reading .tr{direction:ltr;text-align:left}
+.set .q[dir=rtl],.exs li>div:first-child>.tx,.chips[dir=rtl]{text-align:right}.split .reading .para-en,.split .reading .btn{direction:ltr;text-align:left}
+
+/* Arabic in tables stands under its heading, at the left, in every table; what is Latin keeps the reading face */
+table.t td[dir=rtl]{text-align:left}.roombody p[dir=rtl],.roombody .marked,.sortcard p[dir=rtl]{max-width:none}.vtab .tr{font-family:var(--body);font-size:var(--t2);margin-inline-end:8px}
+
+/* Arabic has no italic: a slant bends letters and vowel marks. It stands out by its colour */
+[lang=ar],em [lang=ar],i [lang=ar],[lang=ar] em,[lang=ar] i{font-style:normal}i>[lang=ar],em>[lang=ar]{color:var(--accent)}
+.opt[lang=ar],.opt [lang=ar],.chip[lang=ar],.opt .tx[dir=rtl]{font-family:var(--read);font-size:var(--t5);line-height:1.7}.h1te,h1 .te[dir=rtl]{font-size:var(--t5);line-height:1.6}
+.words2{grid-template-columns:minmax(0,1fr)}
+
+/* round 3: the face of the desk on Home and Lessons, in the phone app's own pattern and colours (docs/app-themes.md) */
+/* a gap line of Arabic is one block under its English, not read across the page */
+.set li>.q[dir=rtl],.set li>.cue:has(+.q[dir=rtl]){max-width:560px}
+
+/* a line whose reading waits under it until it is tapped or held (sound.js, latinMode tap) */
+.sndtap{cursor:pointer}

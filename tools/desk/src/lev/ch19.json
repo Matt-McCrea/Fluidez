@@ -1,0 +1,1130 @@
+{
+  "id": "a2-07",
+  "band": "A2",
+  "n": 7,
+  "title": "Teach, try, help: Forms II and III",
+  "goal": "Use Form II and Form III verbs in every tense, use a verbal noun as a noun, and talk about a working day.",
+  "canDo": [
+    "Use Form II verbs in the past, the present and orders (ʕallam, biʕallim, ʕallim)",
+    "Make someone do something with a Form II verb (fihim, fahham: fahhimni)",
+    "Use Form III verbs (ḥāwal, biḥāwil) and ḥāwal with a second verb",
+    "Talk about a job, a company and a working day",
+    "Use a verbal noun as a noun (is-safar ṣaʕb, in-nōm bakkīr)"
+  ],
+  "voices": [
+    {"s": "Man in as-Salt", "variety": "as-Salt: g for ق, the same g as Abu Ṭāriq", "x": "أَهْلين! تْفَضَّلوا عَالْقَهْوة!", "tr": "ahlēn! tfaḍḍalu ʕal-gahwe!", "en": "Hello! Come and have coffee!", "amm": {"x": "أَهْلين! تْفَضَّلوا عَالْقَهْوة!", "tr": "ahlēn! tfaḍḍalu ʕal-ʔahwe!"}, "where": "story"},
+    {"s": "Nawāl", "variety": "as-Salt: g for ق", "x": "لا، لا! لا تْقومي! إِنْتي ضيفة. اقْعُدي!", "tr": "la, la! la tgūmi! inti ḍēfe. igʕudi!", "en": "No, no! Don't get up! You're a guest. Sit down!", "amm": {"x": "لا، لا! لا تْقومي! إِنْتي ضيفة. اقْعُدي!", "tr": "la, la! la tʔūmi! inti ḍēfe. iʔʕudi!"}, "where": "story"},
+    {"s": "Nawāl", "variety": "as-Salt: g for ق", "x": "نَبيل بِعْرِف الطَّريق، بَسّ هُوِّ دايْما بِنْسى!", "tr": "Nabīl biʕrif iṭ-ṭarīg, bass huwwe dāyman binsa!", "en": "Nabīl knows the way, but he always forgets!", "amm": {"x": "نَبيل بِعْرِف الطَّريق، بَسّ هُوِّ دايْما بِنْسى!", "tr": "Nabīl biʕrif iṭ-ṭarīʔ, bass huwwe dāyman binsa!"}, "where": "text 1"},
+    {"s": "Nawāl", "variety": "as-Salt: g for ق", "x": "بِالتِّسْعينات كان يْقوم قَبْل الْفَجْر، السّاعة أَرْبَعة وْنُصّ.", "tr": "bit-tisʕīnāt kān ygūm gabl il-fajr, is-sāʕa arbaʕa w-nuṣṣ.", "en": "In the nineties he used to get up before dawn, at half past four.", "amm": {"x": "بِالتِّسْعينات كان يْقوم قَبْل الْفَجْر، السّاعة أَرْبَعة وْنُصّ.", "tr": "bit-tisʕīnāt kān yʔūm ʔabl il-fajr, is-sāʕa arbaʕa w-nuṣṣ."}, "where": "hear"},
+    {"s": "Nawāl", "variety": "as-Salt: g for ق", "x": "وَلَو يا حَبيبْتي! يَلّا، الطَّريق طَويل.", "tr": "walaw yā ḥabībti! yalla, iṭ-ṭarīg ṭawīl.", "en": "Not at all, love! Off you go, it's a long way.", "amm": {"x": "وَلَو يا حَبيبْتي! يَلّا، الطَّريق طَويل.", "tr": "walaw yā ḥabībti! yalla, iṭ-ṭarīʔ ṭawīl."}, "where": "scene"}
+  ],
+  "lessons": [
+    {
+      "id": "a2-07-l1",
+      "title": "Form II: teach, try, change, finish",
+      "canDo": "Use Form II verbs in the past, the present and orders.",
+      "intro": "Form II verbs have a double letter in the middle: ʕallam, to teach; jarrab, to try. Every verb in this lesson changes like ʕallam.",
+      "words": [
+        {"x": "عَلَّم، بِعَلِّم", "tr": "ʕallam, biʕallim", "en": "to teach", "msa": "عَلَّمَ"},
+        {"x": "جَرَّب، بِجَرِّب", "tr": "jarrab, bijarrib", "en": "to try; to try on", "msa": "جَرَّبَ"},
+        {"x": "غَيَّر، بِغَيِّر", "tr": "ghayyar, bighayyir", "en": "to change (something)", "msa": "غَيَّرَ"},
+        {"x": "خَلَّص، بِخَلِّص", "tr": "khallaṣ, bikhalliṣ", "en": "to finish", "msa": "خَلَّصَ"},
+        {"x": "سَجَّل، بِسَجِّل", "tr": "sajjal, bisajjil", "en": "to record", "msa": "سَجَّلَ"},
+        {"x": "صَلَّح، بِصَلِّح", "tr": "ṣallaḥ, biṣalliḥ", "en": "to fix, to repair", "msa": "صَلَّحَ"},
+        {"x": "رَتَّب، بِرَتِّب", "tr": "rattab, birattib", "en": "to tidy, to arrange", "msa": "رَتَّبَ"},
+        {"x": "حَضَّر، بِحَضِّر", "tr": "ḥaḍḍar, biḥaḍḍir", "en": "to prepare, to get ready", "msa": "حَضَّرَ"},
+        {"x": "بَلَّش، بِبَلِّش", "tr": "ballash, biballish", "en": "to begin, to start"},
+        {"x": "كَمَّل، بِكَمِّل", "tr": "kammal, bikammil", "en": "to go on, to continue; to finish", "msa": "كَمَّلَ"},
+        {"x": "أَجَّل، بِأَجِّل", "tr": "ajjal, biʔajjil", "en": "to put off, to postpone", "msa": "أَجَّلَ"},
+        {"x": "قَرَّر، بِقَرِّر", "tr": "ʔarrar, biʔarrir", "en": "to decide", "msa": "قَرَّرَ"},
+        {"x": "سَهَّل، بِسَهِّل", "tr": "sahhal, bisahhil", "en": "to make easy", "msa": "سَهَّلَ"},
+        {"x": "بَرَّد، بِبَرِّد", "tr": "barrad, bibarrid", "en": "to cool down", "msa": "بَرَّدَ"},
+        {"x": "قَطَّع، بِقَطِّع", "tr": "ʔaṭṭaʕ, biʔaṭṭiʕ", "en": "to cut up", "msa": "قَطَّعَ"},
+        {"x": "زَيَّن، بِزَيِّن", "tr": "zayyan, bizayyin", "en": "to decorate", "msa": "زَيَّنَ"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Form"},
+        {"t": "p", "html": "A Form II verb has a double letter in the middle: <b>عَلَّم</b> (ʕallam), he taught. The present has i before the last letter: <b>بِعَلِّم</b> (biʕallim), he teaches. That i drops before the endings -i and -u: <b>بِتْعَلّْمي</b> (bitʕallmi), <b>بِعَلّْموا</b> (biʕallmu)."},
+        {"t": "table", "head": ["", "past", "Latin", "present", "Latin"], "targetCols": [1, 3], "rows": [
+          ["I", "عَلَّمْت", "ʕallamt", "بَعَلِّم", "baʕallim"],
+          ["you (to a man)", "عَلَّمْت", "ʕallamt", "بِتْعَلِّم", "bitʕallim"],
+          ["you (to a woman)", "عَلَّمْتي", "ʕallamti", "بِتْعَلّْمي", "bitʕallmi"],
+          ["he", "عَلَّم", "ʕallam", "بِعَلِّم", "biʕallim"],
+          ["she", "عَلَّمَت", "ʕallamat", "بِتْعَلِّم", "bitʕallim"],
+          ["we", "عَلَّمْنا", "ʕallamna", "بِنْعَلِّم", "binʕallim"],
+          ["you (to two or more)", "عَلَّمْتوا", "ʕallamtu", "بِتْعَلّْموا", "bitʕallmu"],
+          ["they", "عَلَّموا", "ʕallamu", "بِعَلّْموا", "biʕallmu"]
+        ]},
+        {"t": "p", "html": "Without b-, after biddi, lāzim, raḥ and kān: <b>أَعَلِّم</b> (aʕallim), <b>تْعَلِّم</b> (tʕallim), <b>تْعَلّْمي</b> (tʕallmi), <b>يْعَلِّم</b> (yʕallim)."},
+        {"t": "h", "text": "Orders"},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["عَلِّم / عَلّْمي / عَلّْموا", "ʕallim / ʕallmi / ʕallmu", "teach (to a man / a woman / two or more)"],
+          ["كَمِّل / كَمّْلي / كَمّْلوا", "kammil / kammli / kammlu", "go on (to a man / a woman / two or more)"],
+          ["جَرِّب / جَرّْبي / جَرّْبوا", "jarrib / jarrbi / jarrbu", "try (to a man / a woman / two or more)"],
+          ["رَتِّب / رَتّْبي / رَتّْبوا", "rattib / rattbi / rattbu", "tidy (to a man / a woman / two or more)"]
+        ]},
+        {"t": "p", "html": "Others of the same shape: <b>وَقِّف</b> (waʔʔif), stop; <b>نَزِّلْني هون</b> (nazzilni hōn), let me off here; <b>سَلَّم</b> (sallam), to greet; <b>خَبَّر</b> (khabbar), to let know."},
+        {"t": "h", "text": "With a second verb"},
+        {"t": "p", "html": "After ballash, kammal and ʔarrar the next verb has no b-, in the same person: <b>بَلَّشْت أَشْتْغِل</b> (ballasht ashtghil), I started working; <b>قَرَّرَت تْروح</b> (ʔarrarat trūḥ), she decided to go. After an order the second verb is an order too: <b>كَمِّل احْكي</b> (kammil iḥki), go on talking."},
+        {"t": "ex", "items": [
+          {"x": "أَبوي عَلَّمْني أَسوق.", "tr": "abūy ʕallamni asūʔ.", "en": "My father taught me to drive."},
+          {"x": "مين عَلَّمِك تِطْبُخي؟", "tr": "mīn ʕallamik tiṭbukhi?", "en": "Who taught you to cook? (to a woman)"},
+          {"x": "إِمّي بِتْحَضِّر الْعَشا، وْأَنا بَقَطِّع الْبَنْدورة.", "tr": "immi bitḥaḍḍir il-ʕasha, w-ʔana baʔaṭṭiʕ il-bandōra.", "en": "My mother is making dinner, and I'm cutting up the tomatoes."},
+          {"x": "ليش غَيَّرْتي لون الْحيط؟", "tr": "lēsh ghayyarti lōn il-ḥēṭ?", "en": "Why did you change the colour of the wall? (to a woman)"},
+          {"x": "أَجَّلْت الْمِشْوار لَبُكْرة.", "tr": "ajjalt il-mishwār la-bukra.", "en": "I put the errand off till tomorrow."},
+          {"x": "رَح أَصَلِّح الْمْسَجِّل بُكْرة.", "tr": "raḥ aṣalliḥ il-msajjil bukra.", "en": "I'm going to fix the cassette player tomorrow."},
+          {"x": "أَبو طارِق كان يْسَجِّل النّاس بِالْباص.", "tr": "Abu Ṭāriʔ kān ysajjil in-nās bil-bāṣ.", "en": "Abu Ṭāriq used to record people on the bus."},
+          {"x": "قَرَّرْت أَبْقى سَنة كَمان بِعَمّان.", "tr": "ʔarrart abʔa sane kamān bi-ʕammān.", "en": "I've decided to stay another year in Amman."}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>biʕallam</i> is wrong for he teaches: <i>biʕallim</i>.<br><i>ʕallamti</i> is wrong for she taught: <i>ʕallamat</i>.<br><i>ballasht bashtghil</i> is wrong: <i>ballasht ashtghil</i>."}
+      ],
+      "rules": [
+        "Form II: ʕallam, biʕallim; the i drops before -i and -u: bitʕallmi, biʕallmu",
+        "Without b-: aʕallim, tʕallim, yʕallim; orders: ʕallim, ʕallmi, ʕallmu",
+        "She taught: ʕallamat; you taught (to a woman): ʕallamti",
+        "ballash, kammal, ʔarrar + the present without b-: ballasht ashtghil"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "She taught me to cook.", "options": ["عَلَّمْتْني أَطْبُخ.", "عَلَّمَتْني بَطْبُخ.", "عَلَّمَتْني أَطْبُخ."], "optionsTr": ["ʕallamtni aṭbukh.", "ʕallamatni baṭbukh.", "ʕallamatni aṭbukh."], "answer": 2, "why": "She taught me: ʕallamatni; then aṭbukh, with no b-."},
+            {"q": "Go on, Hāla!", "options": ["كَمِّل يا هالة!", "كَمّْلي يا هالة!", "كَمّْلوا يا هالة!"], "optionsTr": ["kammil yā Hāla!", "kammli yā Hāla!", "kammlu yā Hāla!"], "answer": 1, "why": "To a woman: kammli."},
+            {"q": "When did she finish work?", "x": "خَلَّصَت الشُّغْل السّاعة سَبْعة، وْرِجْعَت عَالْبيت.", "tr": "khallaṣat ish-shughl is-sāʕa sabʕa, w-rijʕat ʕal-bēt.", "options": ["at seven", "at eight", "at six"], "answer": 0, "why": "khallaṣat = she finished; is-sāʕa sabʕa = at seven."},
+            {"q": "They're changing the colour of the door.", "options": ["بِغَيِّر لون الْباب.", "غَيَّروا لون الْباب.", "بِغَيّْروا لون الْباب."], "optionsTr": ["bighayyir lōn il-bāb.", "ghayyaru lōn il-bāb.", "bighayyru lōn il-bāb."], "answer": 2, "why": "They, present: bighayyru."},
+            {"q": "What hasn't Jūd done?", "x": "جود رَتَّبَت غُرْفِتْها، بَسّ ما مَسْحَت الْأَرْض.", "tr": "Jūd rattabat ghurfitha, bass mā masḥat il-ʔarḍ.", "options": ["tidied her room", "mopped the floor", "done both"], "answer": 1, "why": "mā masḥat il-ʔarḍ = she didn't mop the floor."},
+            {"q": "I've decided to stay.", "options": ["قَرَّرْت أَبْقى.", "قَرَّرْت بَبْقى.", "قَرَّر يِبْقى."], "optionsTr": ["ʔarrart abʔa.", "ʔarrart babʔa.", "ʔarrar yibʔa."], "answer": 0, "why": "ʔarrart + abʔa, with no b-."},
+            {"q": "Who is making the food?", "x": "إِمّي بِتْزَيِّن الْبيت لَلْعيد، وْأَبوي بِحَضِّر الْأَكِل.", "tr": "immi bitzayyin il-bēt lal-ʕīd, w-ʔabūy biḥaḍḍir il-ʔakil.", "options": ["her mother", "her grandmother", "her father"], "answer": 2, "why": "abūy biḥaḍḍir il-ʔakil = my father is making the food."},
+            {"q": "Try the coffee! (to a woman)", "options": ["جَرّْبي الْقَهْوة!", "جَرِّب الْقَهْوة!", "جَرَّبْتي الْقَهْوة!"], "optionsTr": ["jarrbi il-ʔahwe!", "jarrib il-ʔahwe!", "jarrabti il-ʔahwe!"], "answer": 0, "why": "To a woman: jarrbi."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the verb",
+          "help": "Put the verb in brackets in the right form.",
+          "items": [
+            {"q": "إِمّي ___ الْعَشا كُلّ يوم. (حَضَّر)", "qTr": "immi ___ il-ʕasha kull yōm. (ḥaḍḍar)", "x": "بِتْحَضِّر", "tr": "bitḥaḍḍir", "en": "My mother makes dinner every day.", "why": "She, present: bitḥaḍḍir."},
+            {"q": "يا إيمّا، ___ الْقُصّة! (كَمَّل)", "qTr": "yā Ēmma, ___ il-ʔuṣṣa! (kammal)", "x": "كَمّْلي", "tr": "kammli", "en": "Emma, go on with the story!", "why": "To a woman: kammli."},
+            {"q": "مْبارِح ___ الْمْسَجِّل. (صَلَّح)", "qTr": "mbāriḥ ___ il-msajjil. (ṣallaḥ)", "x": "صَلَّحْت", "tr": "ṣallaḥt", "en": "I fixed the cassette player yesterday.", "why": "I, past: ṣallaḥt."},
+            {"q": "الْوْلاد ___ غُرَفْهُم. (رَتَّب)", "qTr": "il-wlād ___ ghurafhum. (rattab)", "x": "رَتَّبوا", "tr": "rattabu", "en": "The children tidied their rooms.", "why": "They, past: rattabu."},
+            {"q": "لازِم ___ الشُّغْل قَبْل السّاعة خَمْسة. (خَلَّص)", "qTr": "lāzim ___ ish-shughl ʔabl is-sāʕa khamse. (khallaṣ)", "x": "أَخَلِّص", "tr": "akhalliṣ", "en": "I have to finish the work before five.", "why": "After lāzim, no b-: akhalliṣ."},
+            {"q": "هِيِّ ___ الْمَوْضوع. (غَيَّر)", "qTr": "hiyye ___ il-mawḍūʕ. (ghayyar)", "x": "غَيَّرَت", "tr": "ghayyarat", "en": "She changed the subject.", "why": "She, past: ghayyarat."},
+            {"q": "إِنْتو ___ تِسْكُنوا بِالسَّلْط؟ (قَرَّر)", "qTr": "intu ___ tiskunu bis-Salṭ? (ʔarrar)", "x": "قَرَّرْتوا", "tr": "ʔarrartu", "en": "Have you decided to live in as-Salt? (to two or more)", "why": "To two or more, past: ʔarrartu."},
+            {"q": "بُكْرة رَح ___ أَشْتْغِل بِالْعِيادة. (بَلَّش)", "qTr": "bukra raḥ ___ ashtghil bil-ʕiyāde. (ballash)", "x": "أَبَلِّش", "tr": "aballish", "en": "Tomorrow I'm going to start working at the clinic.", "why": "After raḥ, no b-: aballish."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "Who taught you Arabic? (to a woman)", "x": "مين عَلَّمِك عَرَبي؟", "tr": "mīn ʕallamik ʕarabi?", "alts": ["مين عَلَّمِك الْعَرَبي؟"], "altsTr": ["mīn ʕallamik il-ʕarabi?"], "why": "ʕallam + -ik: taught you (a woman)."},
+            {"en": "I finished at six.", "x": "خَلَّصْت السّاعة سِتّة.", "tr": "khallaṣt is-sāʕa sitte.", "alts": ["خَلَّصْت الشُّغْل السّاعة سِتّة.", "السّاعة سِتّة خَلَّصْت."], "altsTr": ["khallaṣt ish-shughl is-sāʕa sitte.", "is-sāʕa sitte khallaṣt."], "why": "I finished: khallaṣt."},
+            {"en": "She's preparing lunch.", "x": "بِتْحَضِّر الْغَدا.", "tr": "bitḥaḍḍir il-ghada.", "alts": ["هِيِّ بِتْحَضِّر الْغَدا."], "altsTr": ["hiyye bitḥaḍḍir il-ghada."], "why": "She, present: bitḥaḍḍir."},
+            {"en": "We decided to go to as-Salt.", "x": "قَرَّرْنا نْروح عَالسَّلْط.", "tr": "ʔarrarna nrūḥ ʕas-Salṭ.", "alts": ["قَرَّرْنا نْروح عَلى السَّلْط."], "altsTr": ["ʔarrarna nrūḥ ʕala is-Salṭ."], "why": "ʔarrarna + nrūḥ, with no b-."},
+            {"en": "Go on! (to two or more)", "x": "كَمّْلوا!", "tr": "kammlu!", "why": "To two or more: kammlu."},
+            {"en": "He started working at seven.", "x": "بَلَّش يِشْتْغِل السّاعة سَبْعة.", "tr": "ballash yishtghil is-sāʕa sabʕa.", "alts": ["السّاعة سَبْعة بَلَّش يِشْتْغِل."], "altsTr": ["is-sāʕa sabʕa ballash yishtghil."], "why": "ballash + yishtghil, with no b-."},
+            {"en": "I'm going to fix the door tomorrow.", "x": "رَح أَصَلِّح الْباب بُكْرة.", "tr": "raḥ aṣalliḥ il-bāb bukra.", "alts": ["بُكْرة رَح أَصَلِّح الْباب."], "altsTr": ["bukra raḥ aṣalliḥ il-bāb."], "why": "After raḥ: aṣalliḥ."},
+            {"en": "Did you try the maqlūbe? (to a man)", "x": "جَرَّبْت الْمَقْلوبة؟", "tr": "jarrabt il-maʔlūbe?", "alts": ["إِنْتَ جَرَّبْت الْمَقْلوبة؟"], "altsTr": ["inta jarrabt il-maʔlūbe?"], "why": "You (a man), past: jarrabt."}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences: something you finished this week, something you've decided to do, and who taught you something.",
+              "checks": [
+                {"label": "something you finished: khallaṣt", "type": "contains", "any": ["خَلَّصْت", "خَلَّصْنا"]},
+                {"label": "something you decided: ʔarrart", "type": "contains", "any": ["قَرَّرْت", "قَرَّرْنا"]},
+                {"label": "who taught you: ʕallamni, ʕallamatni", "type": "contains", "any": ["عَلَّمْني", "عَلَّمَتْني", "عَلَّموني"]}
+              ],
+              "model": "الْأُسْبوع هادا خَلَّصْت كْتاب طَويل. قَرَّرْت أَبَلِّش رِياضة كُلّ يوم. وْأَبوي عَلَّمْني أَسوق لَمّا كُنْت بِالْجامْعة.",
+              "modelTr": "il-ʔusbūʕ hāda khallaṣt ktāb ṭawīl. ʔarrart aballish riyāḍa kull yōm. w-ʔabūy ʕallamni asūʔ lamma kunt bil-jāmʕa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07-l2",
+      "title": "Form II: make someone do",
+      "canDo": "Make someone do something with a Form II verb.",
+      "intro": "Many Form II verbs mean make someone do something: fihim is to understand, fahham is to make someone understand, to explain to.",
+      "words": [
+        {"x": "فَهَّم، بِفَهِّم", "tr": "fahham, bifahhim", "en": "to explain to, to make understand", "msa": "فَهَّمَ"},
+        {"x": "عَرَّف، بِعَرِّف", "tr": "ʕarraf, biʕarrif", "en": "to introduce (to: ʕala)", "msa": "عَرَّفَ"},
+        {"x": "نَزَّل، بِنَزِّل", "tr": "nazzal, binazzil", "en": "to bring down, to lower", "msa": "نَزَّلَ"},
+        {"x": "طَلَّع، بِطَلِّع", "tr": "ṭallaʕ, biṭalliʕ", "en": "to take out, to bring up", "msa": "طَلَّعَ"},
+        {"x": "ضَحَّك، بِضَحِّك", "tr": "ḍaḥḥak, biḍaḥḥik", "en": "to make laugh", "msa": "ضَحَّكَ"},
+        {"x": "تَعَّب، بِتَعِّب", "tr": "taʕʕab, bitaʕʕib", "en": "to tire out", "msa": "تَعَّبَ"},
+        {"x": "زَعَّل، بِزَعِّل", "tr": "zaʕʕal, bizaʕʕil", "en": "to upset (someone)", "msa": "زَعَّلَ"},
+        {"x": "خَوَّف، بِخَوِّف", "tr": "khawwaf, bikhawwif", "en": "to frighten", "msa": "خَوَّفَ"},
+        {"x": "نَوَّم، بِنَوِّم", "tr": "nawwam, binawwim", "en": "to put to sleep", "msa": "نَوَّمَ"},
+        {"x": "وَصَّل، بِوَصِّل", "tr": "waṣṣal, biwaṣṣil", "en": "to take (someone somewhere), to give a lift; to deliver", "msa": "وَصَّلَ"},
+        {"x": "لَبَّس، بِلَبِّس", "tr": "labbas, bilabbis", "en": "to dress (someone)", "msa": "لَبَّسَ"},
+        {"x": "دَخَّل، بِدَخِّل", "tr": "dakhkhal, bidakhkhil", "en": "to bring in, to let in", "msa": "دَخَّلَ"},
+        {"x": "كَتَّر، بِكَتِّر", "tr": "kattar, bikattir", "en": "to increase, to give more"},
+        {"x": "حَمَّل، بِحَمِّل", "tr": "ḥammal, biḥammil", "en": "to load; to upload", "msa": "حَمَّلَ"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Pairs"},
+        {"t": "table", "head": ["Form I", "Latin", "Form II", "Latin", "English"], "targetCols": [0, 2], "rows": [
+          ["فِهِم", "fihim", "فَهَّم", "fahham", "understand: explain to"],
+          ["عِرِف", "ʕirif", "عَرَّف", "ʕarraf", "know: introduce (to: ʕala)"],
+          ["نِزِل", "nizil", "نَزَّل", "nazzal", "go down: bring down, lower"],
+          ["طِلِع", "ṭiliʕ", "طَلَّع", "ṭallaʕ", "go out, go up: take out, bring up"],
+          ["ضِحِك", "ḍiḥik", "ضَحَّك", "ḍaḥḥak", "laugh: make laugh"],
+          ["تِعِب", "tiʕib", "تَعَّب", "taʕʕab", "get tired: tire out"],
+          ["زِعِل", "ziʕil", "زَعَّل", "zaʕʕal", "get upset: upset (someone)"],
+          ["خاف", "khāf", "خَوَّف", "khawwaf", "be afraid: frighten"],
+          ["نام", "nām", "نَوَّم", "nawwam", "sleep: put to sleep"],
+          ["لَبَس", "labas", "لَبَّس", "labbas", "put on, wear: dress (someone)"]
+        ]},
+        {"t": "p", "html": "The object is an ending or a noun: <b>ضَحَّكْني</b> (ḍaḥḥakni), he made me laugh; <b>تَعَّبْتْني</b> (taʕʕabtni), you tired me out (to a man); <b>نَزِّل الصَّنْدوق</b> (nazzil iṣ-ṣandūʔ), bring the box down. Not every Form I verb has a pair like this: learn each one from the list."},
+        {"t": "h", "text": "Taking someone somewhere"},
+        {"t": "p", "html": "<b>وَصَّل</b> (waṣṣal) is to take someone somewhere, give a lift, or deliver: <b>وَصَّلْني عَالْعِيادة</b> (waṣṣalni ʕal-ʕiyāde), he gave me a lift to the clinic. To arrive is wiṣil, with no object: <b>وْصِلْت</b> (wṣilt), I arrived."},
+        {"t": "h", "text": "Explain to me"},
+        {"t": "list", "items": [
+          "<b>فَهِّمْني</b> (fahhimni): explain to me (to a man)",
+          "<b>فَهّْميني</b> (fahhmīni): explain to me (to a woman)",
+          "<b>فَهّْموني</b> (fahhmūni): explain to me (to two or more)",
+          "<b>عَرَّفْني عَلى لينا</b> (ʕarrafni ʕala Līna): he introduced me to Līna"
+        ]},
+        {"t": "p", "html": "Before -ni the order to a woman ends in a long ī: fahhmi + ni is <b>فَهّْميني</b> (fahhmīni)."},
+        {"t": "h", "text": "Four more"},
+        {"t": "list", "items": [
+          "<b>دَخّْلي الْغَسيل</b> (dakhkhli il-ghasīl): bring the washing in (to a woman)",
+          "<b>لَبَّسَت بِنْتْها</b> (labbasat bintha): she dressed her daughter",
+          "<b>اللَّه يْكَتِّر خيرَك</b> (alla ykattir khērak): thank you, to a man (word for word, God give you more good); to a woman <b>خيرِك</b> (khērik)",
+          "<b>حَمَّلْنا السَّيّارة</b> (ḥammalna is-sayyāra): we loaded the car"
+        ]},
+        {"t": "ex", "items": [
+          {"x": "فَهِّمْني، شو يَعْني هاي الْكِلْمة؟", "tr": "fahhimni, shū yaʕni hāy il-kilme?", "en": "Explain to me, what does this word mean? (to a man)"},
+          {"x": "خالِد بِضَحِّكْني كْتير.", "tr": "Khālid biḍaḥḥikni ktīr.", "en": "Khālid makes me laugh a lot."},
+          {"x": "الْأَطْفال تَعَّبوني الْيوم!", "tr": "il-ʔaṭfāl taʕʕabūni il-yōm!", "en": "The children have tired me out today!"},
+          {"x": "لينا عَرَّفَتْني عَلى صاحْبِتْها دانة.", "tr": "Līna ʕarrafatni ʕala ṣāḥbitha Dāna.", "en": "Līna introduced me to her friend Dāna."},
+          {"x": "طَلِّع الشَّرايِط مِن الْعُلْبة.", "tr": "ṭalliʕ ish-sharāyiṭ min il-ʕulbe.", "en": "Take the tapes out of the box. (to a man)"},
+          {"x": "الْقُصّة خَوَّفَت جود، وْما نامَت.", "tr": "il-ʔuṣṣa khawwafat Jūd, w-mā nāmat.", "en": "The story frightened Jūd, and she didn't sleep."},
+          {"x": "مين وَصَّلِك؟ وَصَّلْني خالِد.", "tr": "mīn waṣṣalik? waṣṣalni Khālid.", "en": "Who gave you a lift? Khālid did."}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>fihimni</i> is wrong for explain to me: <i>fahhimni</i>.<br><i>waṣṣalt ʕal-bēt</i> is wrong for I got home: <i>wṣilt ʕal-bēt</i>.<br><i>ʕarrafni Līna</i> is wrong: <i>ʕarrafni ʕala Līna</i>."}
+      ],
+      "rules": [
+        "Form II often means make someone do: fihim, fahham (explain to); ḍiḥik, ḍaḥḥak (make laugh)",
+        "The object is an ending or a noun: ḍaḥḥakni, nazzil iṣ-ṣandūʔ",
+        "waṣṣal: take someone, give a lift; wiṣil: arrive",
+        "ʕarraf ʕala: introduce to: ʕarrafni ʕala Līna"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "Explain to me, please. (to a woman)", "options": ["افْهَميني، لَو سَمَحْتي.", "فَهِّمْني، لَو سَمَحْتي.", "فَهّْميني، لَو سَمَحْتي."], "optionsTr": ["ifhamīni, law samaḥti.", "fahhimni, law samaḥti.", "fahhmīni, law samaḥti."], "answer": 2, "why": "Explain to: fahham; to a woman: fahhmīni."},
+            {"q": "What did Khālid do?", "x": "خالِد ضَحَّكْني كْتير الْيوم.", "tr": "Khālid ḍaḥḥakni ktīr il-yōm.", "options": ["He upset her.", "He made her laugh.", "He gave her a lift."], "answer": 1, "why": "ḍaḥḥakni = he made me laugh."},
+            {"q": "He gave me a lift home.", "options": ["وَصَّلْني عَالْبيت.", "وِصِل عَالْبيت.", "وْصِلْت عَالْبيت."], "optionsTr": ["waṣṣalni ʕal-bēt.", "wiṣil ʕal-bēt.", "wṣilt ʕal-bēt."], "answer": 0, "why": "Took me: waṣṣalni. wiṣil is arrived."},
+            {"q": "What did the cat do?", "x": "الْبِسّة خَوَّفَت الْوْلاد.", "tr": "il-bisse khawwafat il-wlād.", "options": ["It woke the children.", "It ran away from the children.", "It frightened the children."], "answer": 2, "why": "khawwafat = it frightened."},
+            {"q": "Bring the box down. (to a man)", "options": ["انْزَل الصَّنْدوق.", "نَزِّل الصَّنْدوق.", "نَزّْلي الصَّنْدوق."], "optionsTr": ["inzal iṣ-ṣandūʔ.", "nazzil iṣ-ṣandūʔ.", "nazzli iṣ-ṣandūʔ."], "answer": 1, "why": "Bring down: nazzil; to a man, no -i."},
+            {"q": "What did her sister do?", "x": "أُخْتي عَرَّفَتْني عَلى جوزْها.", "tr": "ukhti ʕarrafatni ʕala jōzha.", "options": ["She introduced her to her husband.", "She told her about her husband.", "She went out with her husband."], "answer": 0, "why": "ʕarrafatni ʕala = she introduced me to."},
+            {"q": "You've tired me out! (to a woman)", "options": ["تْعِبْت!", "تَعَّبْتْني!", "تَعَّبْتيني!"], "optionsTr": ["tʕibt!", "taʕʕabtni!", "taʕʕabtīni!"], "answer": 2, "why": "You (a woman) tired me: taʕʕabti + ni, taʕʕabtīni."},
+            {"q": "What does Hāla do at nine?", "x": "هالة بِتْنَوِّم جود السّاعة تِسْعة، وْبَعْدين بِتِقْرا.", "tr": "Hāla bitnawwim Jūd is-sāʕa tisʕa, w-baʕdēn bitiʔra.", "options": ["She puts Jūd to bed.", "She wakes Jūd up.", "She reads to Jūd."], "answer": 0, "why": "bitnawwim Jūd = she puts Jūd to sleep."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Make someone do",
+          "help": "Put in the Form II verb that comes from the verb in brackets.",
+          "items": [
+            {"q": "خالِد ___ النّاس. (ضِحِك)", "qTr": "Khālid ___ in-nās. (ḍiḥik)", "x": "بِضَحِّك", "tr": "biḍaḥḥik", "en": "Khālid makes people laugh.", "why": "Make laugh: ḍaḥḥak; he, present: biḍaḥḥik."},
+            {"q": "مين ___ عَلى لينا؟ (عِرِف)", "qTr": "mīn ___ ʕala Līna? (ʕirif)", "x": "عَرَّفِك", "tr": "ʕarrafik", "en": "Who introduced you to Līna? (to a woman)", "why": "ʕarraf + -ik: introduced you."},
+            {"q": "لَو سَمَحْت، ___ الْكُرْسي مِن فوق. (نِزِل)", "qTr": "law samaḥt, ___ il-kursi min fōʔ. (nizil)", "x": "نَزِّل", "tr": "nazzil", "en": "Please bring the chair down from upstairs. (to a man)", "why": "Bring down, to a man: nazzil."},
+            {"q": "يا جود، ___ الشَّرايِط مِن الصَّنْدوق! (طِلِع)", "qTr": "yā Jūd, ___ ish-sharāyiṭ min iṣ-ṣandūʔ! (ṭiliʕ)", "x": "طَلّْعي", "tr": "ṭallʕi", "en": "Jūd, take the tapes out of the box!", "why": "Take out, to a woman: ṭallʕi."},
+            {"q": "الشُّغْل الْيوم ___ كْتير. (تِعِب)", "qTr": "ish-shughl il-yōm ___ ktīr. (tiʕib)", "x": "تَعَّبْني", "tr": "taʕʕabni", "en": "Work tired me out a lot today.", "why": "It tired me: taʕʕabni."},
+            {"q": "لازِم ___ الْوْلاد بَكّير. (نام)", "qTr": "lāzim ___ il-wlād bakkīr. (nām)", "x": "أَنَوِّم", "tr": "anawwim", "en": "I have to put the children to bed early.", "why": "After lāzim, no b-: anawwim."},
+            {"q": "الْكَلْب ___ الْبِنْت. (خاف)", "qTr": "il-kalb ___ il-bint. (khāf)", "x": "خَوَّف", "tr": "khawwaf", "en": "The dog frightened the girl.", "why": "Frighten: khawwaf."},
+            {"q": "ما بَعْرِف شو يَعْني هادا. ___ يا خالِد! (فِهِم)", "qTr": "mā baʕrif shū yaʕni hāda. ___ yā Khālid! (fihim)", "x": "فَهِّمْني", "tr": "fahhimni", "en": "I don't know what this means. Explain it to me, Khālid!", "why": "Explain to me, to a man: fahhimni."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "Khālid gave me a lift to the clinic.", "x": "خالِد وَصَّلْني عَالْعِيادة.", "tr": "Khālid waṣṣalni ʕal-ʕiyāde.", "alts": ["وَصَّلْني خالِد عَالْعِيادة."], "altsTr": ["waṣṣalni Khālid ʕal-ʕiyāde."], "why": "Gave me a lift: waṣṣalni."},
+            {"en": "Explain to me! (to a man)", "x": "فَهِّمْني!", "tr": "fahhimni!", "why": "To a man: fahhimni."},
+            {"en": "She introduced me to her brother.", "x": "عَرَّفَتْني عَلى أَخوها.", "tr": "ʕarrafatni ʕala akhūha.", "why": "ʕarraf ʕala; she, with me: ʕarrafatni."},
+            {"en": "Don't upset your mother! (to a man)", "x": "لا تْزَعِّل إِمَّك!", "tr": "la tzaʕʕil immak!", "alts": ["ما تْزَعِّل إِمَّك!"], "altsTr": ["mā tzaʕʕil immak!"], "why": "Don't: la + the present without b-."},
+            {"en": "The children made me laugh.", "x": "الْوْلاد ضَحَّكوني.", "tr": "il-wlād ḍaḥḥakūni.", "alts": ["الْأَطْفال ضَحَّكوني."], "altsTr": ["il-ʔaṭfāl ḍaḥḥakūni."], "why": "They made me laugh: ḍaḥḥakūni."},
+            {"en": "Take the rubbish out. (to a woman)", "x": "طَلّْعي الزّْبالة.", "tr": "ṭallʕi iz-zbāle.", "why": "Take out, to a woman: ṭallʕi."},
+            {"en": "Who put Jūd to bed?", "x": "مين نَوَّم جود؟", "tr": "mīn nawwam Jūd?", "why": "Put to sleep: nawwam."},
+            {"en": "Can you take me to Abdali? (to a man)", "x": "مُمْكِن تْوَصِّلْني عَالْعَبْدَلي؟", "tr": "mumkin twaṣṣilni ʕal-ʕAbdali?", "alts": ["بِتِقْدَر تْوَصِّلْني عَالْعَبْدَلي؟"], "altsTr": ["bitiʔdar twaṣṣilni ʕal-ʕAbdali?"], "why": "After mumkin, no b-: twaṣṣilni."}
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match",
+          "items": [
+            {"x": "فَهِّمْني", "tr": "fahhimni", "en": "explain to me"},
+            {"x": "ضَحَّكْني", "tr": "ḍaḥḥakni", "en": "he made me laugh"},
+            {"x": "وَصَّلْني", "tr": "waṣṣalni", "en": "he gave me a lift"},
+            {"x": "نَزِّل", "tr": "nazzil", "en": "bring down"},
+            {"x": "خَوَّف", "tr": "khawwaf", "en": "to frighten"},
+            {"x": "عَرَّف عَلى", "tr": "ʕarraf ʕala", "en": "to introduce to"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences: who makes you laugh, who explains things to you, and who gives you a lift.",
+              "checks": [
+                {"label": "makes me laugh: biḍaḥḥikni", "type": "contains", "any": ["بِضَحِّكْني", "بِتْضَحِّكْني", "ضَحَّكْني", "ضَحَّكَتْني", "بِضَحّْكوني"]},
+                {"label": "explains to me: bifahhimni", "type": "contains", "any": ["بِفَهِّمْني", "بِتْفَهِّمْني", "فَهَّمْني", "فَهَّمَتْني", "بِفَهّْموني"]},
+                {"label": "gives me a lift: biwaṣṣilni", "type": "contains", "any": ["بِوَصِّلْني", "بِتْوَصِّلْني", "وَصَّلْني", "وَصَّلَتْني", "بِوَصّْلوني"]}
+              ],
+              "model": "خالِد بِضَحِّكْني كْتير بِالشُّغْل. مُنى دايْما بِتْفَهِّمْني الْكَلِمات الصَّعْبة. وْأَبو طارِق بِوَصِّلْني عَالْعِيادة الصُّبْح.",
+              "modelTr": "Khālid biḍaḥḥikni ktīr bish-shughl. Mona dāyman bitfahhimni il-kalimāt iṣ-ṣaʕbe. w-ʔAbu Ṭāriʔ biwaṣṣilni ʕal-ʕiyāde iṣ-ṣubḥ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07-l3",
+      "title": "Form III: try, meet, travel",
+      "canDo": "Use Form III verbs, and ḥāwal with a second verb.",
+      "intro": "Form III verbs have a long ā after the first letter: ḥāwal, to try; sāfar, to travel. Many of them are done with someone or to someone.",
+      "words": [
+        {"x": "حاوَل، بِحاوِل", "tr": "ḥāwal, biḥāwil", "en": "to try", "msa": "حَاوَلَ"},
+        {"x": "قابَل، بِقابِل", "tr": "ʔābal, biʔābil", "en": "to meet (someone); to interview", "msa": "قَابَلَ"},
+        {"x": "سافَر، بِسافِر", "tr": "sāfar, bisāfir", "en": "to travel", "msa": "سَافَرَ"},
+        {"x": "نادى، بِنادي", "tr": "nāda, binādi", "en": "to call (someone) over", "msa": "نَادَى"},
+        {"x": "عامَل، بِعامِل", "tr": "ʕāmal, biʕāmil", "en": "to treat (someone)", "msa": "عَامَلَ"},
+        {"x": "سامَح، بِسامِح", "tr": "sāmaḥ, bisāmiḥ", "en": "to forgive", "msa": "سَامَحَ"},
+        {"x": "صاحَب، بِصاحِب", "tr": "ṣāḥab, biṣāḥib", "en": "to make friends with", "msa": "صَاحَبَ"},
+        {"x": "حاكى، بِحاكي", "tr": "ḥāka, biḥāki", "en": "to talk to", "msa": "حَاكَى"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Form"},
+        {"t": "p", "html": "Past <b>حاوَل</b> (ḥāwal), he tried; present <b>بِحاوِل</b> (biḥāwil), he tries. As in Form II, the i before the last letter drops before -i and -u: <b>بِتْحاوْلي</b> (bitḥāwli), <b>بِحاوْلوا</b> (biḥāwlu)."},
+        {"t": "table", "head": ["", "past", "Latin", "present", "Latin"], "targetCols": [1, 3], "rows": [
+          ["I", "حاوَلْت", "ḥāwalt", "بَحاوِل", "baḥāwil"],
+          ["you (to a man)", "حاوَلْت", "ḥāwalt", "بِتْحاوِل", "bitḥāwil"],
+          ["you (to a woman)", "حاوَلْتي", "ḥāwalti", "بِتْحاوْلي", "bitḥāwli"],
+          ["he", "حاوَل", "ḥāwal", "بِحاوِل", "biḥāwil"],
+          ["she", "حاوَلَت", "ḥāwalat", "بِتْحاوِل", "bitḥāwil"],
+          ["we", "حاوَلْنا", "ḥāwalna", "بِنْحاوِل", "binḥāwil"],
+          ["you (to two or more)", "حاوَلْتوا", "ḥāwaltu", "بِتْحاوْلوا", "bitḥāwlu"],
+          ["they", "حاوَلوا", "ḥāwalu", "بِحاوْلوا", "biḥāwlu"]
+        ]},
+        {"t": "p", "html": "Without b-: <b>أَحاوِل</b> (aḥāwil), <b>تْحاوِل</b> (tḥāwil), <b>يْحاوِل</b> (yḥāwil). Orders: <b>حاوِل</b> (ḥāwil), <b>حاوْلي</b> (ḥāwli), <b>حاوْلوا</b> (ḥāwlu)."},
+        {"t": "h", "text": "Verbs of this kind"},
+        {"t": "list", "items": [
+          "<b>ساعَد، بِساعِد</b> (sāʕad, bisāʕid): to help",
+          "<b>جاوَب، بِجاوِب</b> (jāwab, bijāwib): to answer",
+          "<b>قابَل، بِقابِل</b> (ʔābal, biʔābil): to meet (someone), with no maʕ: <b>قابَلْت أَبوها</b> (ʔābalt abūha), I met her father",
+          "<b>عامَل، بِعامِل</b> (ʕāmal, biʕāmil): to treat: <b>بِعامِلْنا مْنيح</b> (biʕāmilna mnīḥ), he treats us well",
+          "<b>سامِحْني / سامْحيني</b> (sāmiḥni / sāmḥīni): forgive me, sorry (to a man / a woman)",
+          "<b>صاحَب، بِصاحِب</b> (ṣāḥab, biṣāḥib): to make friends with",
+          "<b>حاكى، بِحاكي</b> (ḥāka, biḥāki): to talk to (someone)"
+        ]},
+        {"t": "p", "html": "<b>نادى</b> (nāda) ends in a, like masha: <b>نادَت</b> (nādat), she called over; <b>بِنادي</b> (binādi), he calls over; order <b>نادي</b> (nādi, to a man or a woman), <b>نادوا</b> (nādu)."},
+        {"t": "h", "text": "Try to: ḥāwal"},
+        {"t": "p", "html": "After ḥāwal the next verb has no b-, in the same person: <b>حاوَلْت أَحْكي مَعُه</b> (ḥāwalt aḥki maʕo), I tried to talk to him; <b>حاوِل تيجي بَدْري</b> (ḥāwil tīji badri), try to come early (to a man)."},
+        {"t": "ex", "items": [
+          {"x": "حاوَلْت أَرِنّ عَليك، بَسّ موبايْلَك كان مْسَكَّر.", "tr": "ḥāwalt arinn ʕalēk, bass mōbāylak kān msakkar.", "en": "I tried to ring you, but your phone was off. (to a man)"},
+          {"x": "بِتْحاوْلي تِحْكي عَرَبي كُلّ يوم؟", "tr": "bitḥāwli tiḥki ʕarabi kull yōm?", "en": "Do you try to speak Arabic every day? (to a woman)"},
+          {"x": "سافَرْت عَلى بْريطانْيا الشَّهْر الْماضي.", "tr": "sāfart ʕala Brīṭānya ish-shahr il-māḍi.", "en": "I travelled to Britain last month."},
+          {"x": "الْمْعَلّْمة بِتْعامِل الْوْلاد مْنيح.", "tr": "il-mʕallme bitʕāmil il-wlād mnīḥ.", "en": "The teacher treats the children well."},
+          {"x": "سامْحيني، نْسيت!", "tr": "sāmḥīni, nsīt!", "en": "Sorry, I forgot! (to a woman)"},
+          {"x": "قابَلْنا أَهْل هالة بِالْعُرْس.", "tr": "ʔābalna ahl Hāla bil-ʕurs.", "en": "We met Hāla's parents at the wedding."},
+          {"x": "نادي أَخوكي، الْغَدا عَالطّاوْلة!", "tr": "nādi akhūki, il-ghada ʕaṭ-ṭāwla!", "en": "Call your brother, lunch is on the table! (to a woman)"},
+          {"x": "جود صاحَبَت كُلّ الْوْلاد بِالصَّفّ.", "tr": "Jūd ṣāḥabat kull il-wlād biṣ-ṣaff.", "en": "Jūd has made friends with all the children in her class."}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>ḥāwalt baḥki</i> is wrong: <i>ḥāwalt aḥki</i>.<br><i>ʔābalt maʕ abūha</i> is wrong for I met her father: <i>ʔābalt abūha</i>.<br><i>biḥāwal</i> is wrong for he tries: <i>biḥāwil</i>."}
+      ],
+      "rules": [
+        "Form III: ḥāwal, biḥāwil; bitḥāwli, biḥāwlu; orders ḥāwil, ḥāwli, ḥāwlu",
+        "ḥāwal + the present without b-: ḥāwalt aḥki maʕo",
+        "ʔābal takes no maʕ: ʔābalt abūha",
+        "nāda ends in a: nāda, nādat, binādi; order nādi, nādu"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "I tried to sleep.", "options": ["حاوَلْت بَنام.", "حاوَلْت أَنام.", "حاوَل يْنام."], "optionsTr": ["ḥāwalt banām.", "ḥāwalt anām.", "ḥāwal ynām."], "answer": 1, "why": "ḥāwalt + anām, with no b-."},
+            {"q": "Try to come early! (to a woman)", "options": ["حاوِل تيجي بَدْري!", "حاوْلي بِتيجي بَدْري!", "حاوْلي تيجي بَدْري!"], "optionsTr": ["ḥāwil tīji badri!", "ḥāwli bitīji badri!", "ḥāwli tīji badri!"], "answer": 2, "why": "To a woman: ḥāwli; then tīji, with no b-."},
+            {"q": "Why did she go to Britain?", "x": "سافَرَت عَلى بْريطانْيا تْشوف إِمّْها.", "tr": "sāfarat ʕala Brīṭānya tshūf immha.", "options": ["to see her mother", "for work", "to study"], "answer": 0, "why": "tshūf immha = to see her mother."},
+            {"q": "Sorry! (to a man)", "options": ["سامْحيني!", "سامِحْني!", "سَمَحْت!"], "optionsTr": ["sāmḥīni!", "sāmiḥni!", "samaḥt!"], "answer": 1, "why": "To a man: sāmiḥni."},
+            {"q": "Did she reach him?", "x": "حاوَلْت أَحْكي مَعُه، بَسّ ما جاوَب عَالتَّلَفون.", "tr": "ḥāwalt aḥki maʕo, bass mā jāwab ʕat-talafōn.", "options": ["Yes, they talked for an hour.", "She didn't try.", "No, he didn't answer the phone."], "answer": 2, "why": "mā jāwab = he didn't answer."},
+            {"q": "We met Līna's friend.", "options": ["قابَلْنا صاحْبِة لينا.", "قابَلْنا مَع صاحْبِة لينا.", "قابَلْت صاحْبِة لينا."], "optionsTr": ["ʔābalna ṣāḥbit Līna.", "ʔābalna maʕ ṣāḥbit Līna.", "ʔābalt ṣāḥbit Līna."], "answer": 0, "why": "We met: ʔābalna, with no maʕ."},
+            {"q": "What was the driver like with people?", "x": "الشّوفير كان يْعامِل كُلّ النّاس مْنيح.", "tr": "ish-shōfēr kān yʕāmil kull in-nās mnīḥ.", "options": ["He didn't talk to anyone.", "He treated everyone well.", "He was always late."], "answer": 1, "why": "kān yʕāmil kull in-nās mnīḥ = he treated everyone well."},
+            {"q": "Call the children. (to a woman)", "options": ["نادى الْوْلاد.", "نادوا الْوْلاد.", "نادي الْوْلاد."], "optionsTr": ["nāda il-wlād.", "nādu il-wlād.", "nādi il-wlād."], "answer": 2, "why": "To a woman: nādi, the same as to a man."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the verb",
+          "help": "Put the verb in brackets in the right form.",
+          "items": [
+            {"q": "إِمّي ___ تْنام بَكّير، بَسّ ما بِتِقْدَر. (حاوَل)", "qTr": "immi ___ tnām bakkīr, bass mā bitiʔdar. (ḥāwal)", "x": "بِتْحاوِل", "tr": "bitḥāwil", "en": "My mother tries to sleep early, but she can't.", "why": "She, present: bitḥāwil."},
+            {"q": "يا شَباب، ___ تيجوا السّاعة سَبْعة! (حاوَل)", "qTr": "yā shabāb, ___ tīju is-sāʕa sabʕa! (ḥāwal)", "x": "حاوْلوا", "tr": "ḥāwlu", "en": "Guys, try to come at seven!", "why": "To two or more: ḥāwlu."},
+            {"q": "مْبارِح ___ أَهْل هالة بِالسّوق. (قابَل)", "qTr": "mbāriḥ ___ ahl Hāla bis-sūʔ. (ʔābal)", "x": "قابَلْت", "tr": "ʔābalt", "en": "Yesterday I met Hāla's parents at the market.", "why": "I, past: ʔābalt."},
+            {"q": "جود ___ بِنْت جْديدة بِالْمَدْرَسة. (صاحَب)", "qTr": "Jūd ___ bint jdīde bil-madrase. (ṣāḥab)", "x": "صاحَبَت", "tr": "ṣāḥabat", "en": "Jūd made friends with a new girl at school.", "why": "She, past: ṣāḥabat."},
+            {"q": "___ يا مُنى، نْسيت! (سامَح)", "qTr": "___ yā Mona, nsīt! (sāmaḥ)", "x": "سامْحيني", "tr": "sāmḥīni", "en": "Sorry, Mona, I forgot!", "why": "To a woman: sāmḥīni."},
+            {"q": "إيمْتى رَح ___ عَلى بْريطانْيا؟ (سافَر)", "qTr": "ēmta raḥ ___ ʕala Brīṭānya? (sāfar)", "x": "تْسافْري", "tr": "tsāfri", "en": "When are you going to travel to Britain? (to a woman)", "why": "After raḥ, to a woman: tsāfri."},
+            {"q": "الْمْعَلّْمة ___ الْوْلاد. (نادى)", "qTr": "il-mʕallme ___ il-wlād. (nāda)", "x": "نادَت", "tr": "nādat", "en": "The teacher called the children over.", "why": "She, past: nādat."},
+            {"q": "هُمِّ ___ الْجيران مْنيح. (عامَل)", "qTr": "humme ___ il-jīrān mnīḥ. (ʕāmal)", "x": "بِعامْلوا", "tr": "biʕāmlu", "en": "They treat the neighbours well.", "why": "They, present: biʕāmlu."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "I tried to sleep, but I couldn't.", "x": "حاوَلْت أَنام، بَسّ ما قْدِرْت.", "tr": "ḥāwalt anām, bass mā ʔdirt.", "alts": ["حاوَلْت أَنام بَسّ ما قْدِرْت."], "altsTr": ["ḥāwalt anām bass mā ʔdirt."], "why": "ḥāwalt + anām, with no b-."},
+            {"en": "Sorry! (to a woman)", "x": "سامْحيني!", "tr": "sāmḥīni!", "why": "To a woman: sāmḥīni."},
+            {"en": "They travelled to Britain last week.", "x": "سافَروا عَلى بْريطانْيا الْأُسْبوع الْماضي.", "tr": "sāfaru ʕala Brīṭānya il-ʔusbūʕ il-māḍi.", "alts": ["الْأُسْبوع الْماضي سافَروا عَلى بْريطانْيا."], "altsTr": ["il-ʔusbūʕ il-māḍi sāfaru ʕala Brīṭānya."], "why": "They, past: sāfaru."},
+            {"en": "Try to come early! (to two or more)", "x": "حاوْلوا تيجوا بَدْري!", "tr": "ḥāwlu tīju badri!", "alts": ["حاوْلوا تيجوا بَكّير!"], "altsTr": ["ḥāwlu tīju bakkīr!"], "why": "To two or more: ḥāwlu tīju."},
+            {"en": "I met her brother yesterday.", "x": "قابَلْت أَخوها مْبارِح.", "tr": "ʔābalt akhūha mbāriḥ.", "alts": ["مْبارِح قابَلْت أَخوها."], "altsTr": ["mbāriḥ ʔābalt akhūha."], "why": "ʔābal, with no maʕ."},
+            {"en": "He treats people well.", "x": "بِعامِل النّاس مْنيح.", "tr": "biʕāmil in-nās mnīḥ.", "alts": ["هُوِّ بِعامِل النّاس مْنيح."], "altsTr": ["huwwe biʕāmil in-nās mnīḥ."], "why": "He, present: biʕāmil."},
+            {"en": "Call Jūd! (to a man)", "x": "نادي جود!", "tr": "nādi Jūd!", "why": "To a man: nādi."},
+            {"en": "She's trying to speak Arabic.", "x": "بِتْحاوِل تِحْكي عَرَبي.", "tr": "bitḥāwil tiḥki ʕarabi.", "alts": ["هِيِّ بِتْحاوِل تِحْكي عَرَبي."], "altsTr": ["hiyye bitḥāwil tiḥki ʕarabi."], "why": "bitḥāwil + tiḥki, with no b-."}
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            {"en": "I tried to talk to him.", "x": "حاوَلْت أَحْكي مَعُه", "tr": "ḥāwalt aḥki maʕo"},
+            {"en": "Sorry, I forgot. (to a man)", "x": "سامِحْني نْسيت", "tr": "sāmiḥni nsīt"},
+            {"en": "We met Hāla's parents at the wedding.", "x": "قابَلْنا أَهْل هالة بِالْعُرْس", "tr": "ʔābalna ahl Hāla bil-ʕurs"},
+            {"en": "Jūd made friends with a new girl.", "x": "جود صاحَبَت بِنْت جْديدة", "tr": "Jūd ṣāḥabat bint jdīde"},
+            {"en": "They treat the children well.", "x": "بِعامْلوا الْوْلاد مْنيح", "tr": "biʕāmlu il-wlād mnīḥ"},
+            {"en": "When did you travel? (to a woman)", "x": "إيمْتى سافَرْتي؟", "tr": "ēmta sāfarti?"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences: something you're trying to do this year, someone you met not long ago, and somewhere you travelled.",
+              "checks": [
+                {"label": "trying to: baḥāwil", "type": "contains", "any": ["بَحاوِل", "حاوَلْت", "بِنْحاوِل", "حاوَلْنا"]},
+                {"label": "met: ʔābalt", "type": "contains", "any": ["قابَلْت", "قابَلْنا"]},
+                {"label": "travelled: sāfart", "type": "contains", "any": ["سافَرْت", "سافَرْنا"]}
+              ],
+              "model": "السَّنة هاي بَحاوِل أَحْكي عَرَبي كُلّ يوم. الْأُسْبوع الْماضي قابَلْت صاحْبة جْديدة بِالشُّغْل. وِالشَّهْر الْماضي سافَرْت عَلى إِرْبِد مَع صاحْبي.",
+              "modelTr": "is-sane hāy baḥāwil aḥki ʕarabi kull yōm. il-ʔusbūʕ il-māḍi ʔābalt ṣāḥbe jdīde bish-shughl. w-ish-shahr il-māḍi sāfart ʕala Irbid maʕ ṣāḥbi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-07-l4",
+      "title": "A working day; the verbal noun",
+      "canDo": "Talk about a job and a working day, and use a verbal noun as a noun.",
+      "intro": "Words for work, and the verbal noun: the name of an action, like in-nōm, sleeping, or is-safar, travelling. It works like any other noun.",
+      "words": [
+        {"x": "مَكْتَب / مَكاتِب", "tr": "maktab / makātib", "en": "office; desk / offices", "msa": "مَكْتَب"},
+        {"x": "شِرْكة / شِرْكات", "tr": "shirke / shirkāt", "en": "company (a business) / companies", "msa": "شَرِكَة"},
+        {"x": "مُدير / مُديرة", "tr": "mudīr / mudīre", "en": "manager, director (m / f)", "msa": "مُدِير"},
+        {"x": "مُوَظَّف / مُوَظَّفين", "tr": "muwaẓẓaf / muwaẓẓafīn", "en": "employee / employees", "msa": "مُوَظَّف"},
+        {"x": "عامِل / عُمّال", "tr": "ʕāmil / ʕummāl", "en": "worker / workers", "msa": "عَامِل"},
+        {"x": "راتِب / رَواتِب", "tr": "rātib / rawātib", "en": "salary / salaries", "msa": "رَاتِب"},
+        {"x": "وَظيفة / وَظايِف", "tr": "waẓīfe / waẓāyif", "en": "job, post / jobs", "msa": "وَظِيفَة"},
+        {"x": "إِجازة", "tr": "ijāze", "en": "leave, time off, holiday", "msa": "إِجَازَة"},
+        {"x": "اجْتِماع / اجْتِماعات", "tr": "ijtimāʕ / ijtimāʕāt", "en": "meeting / meetings", "msa": "اِجْتِمَاع"},
+        {"x": "نوم", "tr": "nōm", "en": "sleep, sleeping"},
+        {"x": "أُسْتاذ / أُسْتاذة", "tr": "ustāz / ustāze", "en": "teacher (m / f)", "msa": "أُسْتَاذ"},
+        {"x": "مُساعَدة", "tr": "musāʕade", "en": "help", "msa": "مُسَاعَدَة"},
+        {"x": "تَجْرُبة / تَجارِب", "tr": "tajrube / tajārib", "en": "experience; experiment; try / experiences", "msa": "تَجْرِبَة"},
+        {"x": "تَعْليم", "tr": "taʕlīm", "en": "education; teaching", "msa": "تَعْلِيم"},
+        {"x": "تَسْجيل / تَسْجيلات", "tr": "tasjīl / tasjīlāt", "en": "recording; registration / recordings", "msa": "تَسْجِيل"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "At work"},
+        {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
+          ["بَشْتْغِل بِشِرْكة.", "bashtghil bi-shirke.", "I work for a company."],
+          ["عِنْدي اجْتِماع السّاعة عَشَرة.", "ʕindi ijtimāʕ is-sāʕa ʕashara.", "I have a meeting at ten."],
+          ["الْمُديرة بِمَكْتَبْها.", "il-mudīre bi-maktabha.", "The manager is in her office."],
+          ["أَخَدْت إِجازة أُسْبوع.", "akhadt ijāze usbūʕ.", "I took a week off."],
+          ["الرّاتِب مْنيح.", "ir-rātib mnīḥ.", "The salary is good."],
+          ["دَوامي مِن تِسْعة لَخَمْسة.", "dawāmi min tisʕa la-khamse.", "My hours are nine to five."]
+        ]},
+        {"t": "p", "html": "<b>راتِب</b> (rātib) is a monthly salary. <b>أُسْتاذ</b> (ustāz) is a teacher, and also a polite way to speak to a man you don't know: <b>يا أُسْتاذ</b> (yā ustāz)."},
+        {"t": "h", "text": "The verbal noun"},
+        {"t": "p", "html": "A verbal noun is the name of an action: <b>النّوم</b> (in-nōm), sleep, sleeping. It takes il-, an adjective and a construct like any noun: <b>نوم الْأَطْفال</b> (nōm il-ʔaṭfāl), the children's sleep."},
+        {"t": "table", "head": ["verb", "Latin", "verbal noun", "Latin", "English"], "targetCols": [0, 2], "rows": [
+          ["نام", "nām", "نوم", "nōm", "sleep, sleeping"],
+          ["اشْتَغَل", "ishtaghal", "شُغْل", "shughl", "work, working"],
+          ["أَكَل", "akal", "أَكِل", "akil", "food, eating"],
+          ["غَسَل", "ghasal", "غَسيل", "ghasīl", "washing"],
+          ["تِعِب", "tiʕib", "تَعَب", "taʕab", "effort, tiredness"],
+          ["سافَر", "sāfar", "سَفَر", "safar", "travel, travelling"],
+          ["ساعَد", "sāʕad", "مُساعَدة", "musāʕade", "help"],
+          ["عَلَّم", "ʕallam", "تَعْليم", "taʕlīm", "teaching, education"],
+          ["سَجَّل", "sajjal", "تَسْجيل", "tasjīl", "recording"],
+          ["جَرَّب", "jarrab", "تَجْرُبة", "tajrube", "try, experience"]
+        ]},
+        {"t": "p", "html": "Use it as the subject or the object of a sentence. For things in general it takes il-, where English has no the:"},
+        {"t": "list", "items": [
+          "<b>النّوم بَكّير مْنيح</b> (in-nōm bakkīr mnīḥ): going to bed early is good",
+          "<b>السَّفَر بِالْباص صَعْب</b> (is-safar bil-bāṣ ṣaʕb): travelling by bus is hard",
+          "<b>الْغَسيل عَلَيّ</b> (il-ghasīl ʕalayy): the washing is my job",
+          "<b>بَحِبّ الشُّغْل مَع النّاس</b> (baḥibb ish-shughl maʕ in-nās): I like working with people"
+        ]},
+        {"t": "ex", "items": [
+          {"x": "أَبوي كان يِشْتْغِل بِشِرْكة زْغيرة.", "tr": "abūy kān yishtghil bi-shirke zghīre.", "en": "My father used to work for a small company."},
+          {"x": "الْمُديرة لَطيفة، بَسّ الشُّغْل كْتير.", "tr": "il-mudīre laṭīfe, bass ish-shughl ktīr.", "en": "The manager is nice, but there's a lot of work."},
+          {"x": "الْمُوَظَّفين بِسْتَنّوا الرّاتِب آخِر الشَّهْر.", "tr": "il-muwaẓẓafīn bistannu ir-rātib ākhir ish-shahr.", "en": "The employees wait for their salary at the end of the month."},
+          {"x": "السَّفَر مَع الْأَطْفال صَعْب.", "tr": "is-safar maʕ il-ʔaṭfāl ṣaʕb.", "en": "Travelling with children is hard."},
+          {"x": "التَّسْجيل قَديم، بَسّ الصّوت مْنيح.", "tr": "it-tasjīl ʔadīm, bass iṣ-ṣōt mnīḥ.", "en": "The recording is old, but the sound is good."},
+          {"x": "شُكْرا عَالْمُساعَدة!", "tr": "shukran ʕal-musāʕade!", "en": "Thanks for the help!"},
+          {"x": "كانَت تَجْرُبة حِلْوة.", "tr": "kānat tajrube ḥilwe.", "en": "It was a good experience."}
+        ]},
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>safar ṣaʕb</i> is wrong for travelling is hard: <i>is-safar ṣaʕb</i>.<br><i>baḥibb shughl maʕ in-nās</i> is wrong: <i>baḥibb ish-shughl maʕ in-nās</i>."}
+      ],
+      "rules": [
+        "Work: shirke, maktab, mudīr, muwaẓẓaf, rātib (a monthly salary), ijāze, ijtimāʕ",
+        "A verbal noun is a noun: in-nōm, is-safar, il-ghasīl, it-taʕlīm",
+        "Things in general take il-: is-safar ṣaʕb, baḥibb ish-shughl"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "What does she have at ten?", "x": "عِنْدي اجْتِماع السّاعة عَشَرة، وْبَعْدين بَرْجَع عَالْبيت.", "tr": "ʕindi ijtimāʕ is-sāʕa ʕashara, w-baʕdēn barjaʕ ʕal-bēt.", "options": ["a day off", "a meeting", "lunch with the manager"], "answer": 1, "why": "ʕindi ijtimāʕ = I have a meeting."},
+            {"q": "Travelling by bus is hard.", "options": ["سَفَر بِالْباص صَعْب.", "سافَر بِالْباص صَعْب.", "السَّفَر بِالْباص صَعْب."], "optionsTr": ["safar bil-bāṣ ṣaʕb.", "sāfar bil-bāṣ ṣaʕb.", "is-safar bil-bāṣ ṣaʕb."], "answer": 2, "why": "In general: is-safar, with il-."},
+            {"q": "What did he do with his week off?", "x": "أَخَدْت إِجازة أُسْبوع، وْرُحْت عَلى بْريطانْيا.", "tr": "akhadt ijāze usbūʕ, w-ruḥt ʕala Brīṭānya.", "options": ["He went to Britain.", "He worked at home.", "He looked for a new job."], "answer": 0, "why": "ruḥt ʕala Brīṭānya = I went to Britain."},
+            {"q": "Thanks for the help!", "options": ["شُكْرا عَالتَّعْليم!", "شُكْرا عَالْمُساعَدة!", "شُكْرا عَالتَّسْجيل!"], "optionsTr": ["shukran ʕat-taʕlīm!", "shukran ʕal-musāʕade!", "shukran ʕat-tasjīl!"], "answer": 1, "why": "Help: musāʕade."},
+            {"q": "What's wrong with the job?", "x": "الرّاتِب مْنيح، بَسّ الْمُدير عَصَبي كْتير.", "tr": "ir-rātib mnīḥ, bass il-mudīr ʕaṣabi ktīr.", "options": ["The salary is low.", "The office is far.", "The manager gets angry easily."], "answer": 2, "why": "il-mudīr ʕaṣabi = the manager is touchy."},
+            {"q": "I like working with people.", "options": ["بَحِبّ الشُّغْل مَع النّاس.", "بَحِبّ شُغْل مَع النّاس.", "بَحِبّ بَشْتْغِل مَع النّاس."], "optionsTr": ["baḥibb ish-shughl maʕ in-nās.", "baḥibb shughl maʕ in-nās.", "baḥibb bashtghil maʕ in-nās."], "answer": 0, "why": "In general: ish-shughl, with il-."},
+            {"q": "How many workers does the company have?", "x": "الشِّرْكة فيها خَمْسين مُوَظَّف وْعِشْرين عامِل.", "tr": "ish-shirke fīha khamsīn muwaẓẓaf w-ʕishrīn ʕāmil.", "options": ["fifty", "twenty", "seventy"], "answer": 1, "why": "ʕishrīn ʕāmil = twenty workers."},
+            {"q": "Going to bed early is good.", "options": ["نام بَكّير مْنيح.", "النّوم بَكّير مْنيح.", "النّوم بَكّير مْنيحة."], "optionsTr": ["nām bakkīr mnīḥ.", "in-nōm bakkīr mnīḥ.", "in-nōm bakkīr mnīḥa."], "answer": 1, "why": "in-nōm is a masculine noun: mnīḥ."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the word",
+          "help": "Put in ijtimāʕ, ijāze, mudīr, maktab, ir-rātib, muwaẓẓaf, in-nōm or is-safar.",
+          "items": [
+            {"q": "عِنْدي ___ مَع الْمُديرة السّاعة عَشَرة.", "qTr": "ʕindi ___ maʕ il-mudīre is-sāʕa ʕashara.", "x": "اجْتِماع", "tr": "ijtimāʕ", "en": "I have a meeting with the manager at ten.", "why": "A meeting: ijtimāʕ."},
+            {"q": "أَخَدْت ___ أُسْبوع، وْسافَرْت.", "qTr": "akhadt ___ usbūʕ, w-sāfart.", "x": "إِجازة", "tr": "ijāze", "en": "I took a week off and travelled.", "why": "Time off: ijāze."},
+            {"q": "مين ___ الشِّرْكة؟", "qTr": "mīn ___ ish-shirke?", "x": "مُدير", "tr": "mudīr", "en": "Who's the manager of the company?", "why": "The manager of: mudīr, before the noun."},
+            {"q": "هادا ___ الْمُديرة، وْهادا مَكْتَبي.", "qTr": "hāda ___ il-mudīre, w-hāda maktabi.", "x": "مَكْتَب", "tr": "maktab", "en": "This is the manager's office, and this is my office.", "why": "Office: maktab."},
+            {"q": "___ مْنيح، بَسّ الشُّغْل كْتير.", "qTr": "___ mnīḥ, bass ish-shughl ktīr.", "x": "الرّاتِب", "tr": "ir-rātib", "en": "The salary is good, but there's a lot of work.", "why": "The salary: ir-rātib."},
+            {"q": "أَبوي ___ بِشِرْكة كْبيرة.", "qTr": "abūy ___ bi-shirke kbīre.", "x": "مُوَظَّف", "tr": "muwaẓẓaf", "en": "My father is an employee at a big company.", "why": "Employee: muwaẓẓaf."},
+            {"q": "___ بَكّير مْنيح لَلْأَطْفال.", "qTr": "___ bakkīr mnīḥ lal-ʔaṭfāl.", "x": "النّوم", "tr": "in-nōm", "en": "Going to bed early is good for children.", "why": "In general: in-nōm, with il-."},
+            {"q": "___ بِالْباص طَويل، بَسّ رْخيص.", "qTr": "___ bil-bāṣ ṭawīl, bass rkhīṣ.", "x": "السَّفَر", "tr": "is-safar", "en": "Travelling by bus is long, but cheap.", "why": "In general: is-safar, with il-."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "I work for a small company.", "x": "بَشْتْغِل بِشِرْكة زْغيرة.", "tr": "bashtghil bi-shirke zghīre.", "alts": ["أَنا بَشْتْغِل بِشِرْكة زْغيرة."], "altsTr": ["ana bashtghil bi-shirke zghīre."], "why": "A company: shirke."},
+            {"en": "I have a meeting at nine.", "x": "عِنْدي اجْتِماع السّاعة تِسْعة.", "tr": "ʕindi ijtimāʕ is-sāʕa tisʕa.", "alts": ["السّاعة تِسْعة عِنْدي اجْتِماع."], "altsTr": ["is-sāʕa tisʕa ʕindi ijtimāʕ."], "why": "I have a meeting: ʕindi ijtimāʕ."},
+            {"en": "The manager is very nice. (a woman)", "x": "الْمُديرة لَطيفة كْتير.", "tr": "il-mudīre laṭīfe ktīr.", "alts": ["الْمُديرة كْتير لَطيفة."], "altsTr": ["il-mudīre ktīr laṭīfe."], "why": "A woman: mudīre, laṭīfe."},
+            {"en": "Travelling is hard.", "x": "السَّفَر صَعْب.", "tr": "is-safar ṣaʕb.", "why": "In general: is-safar."},
+            {"en": "I like working with children.", "x": "بَحِبّ الشُّغْل مَع الْأَطْفال.", "tr": "baḥibb ish-shughl maʕ il-ʔaṭfāl.", "alts": ["بَحِبّ الشُّغْل مَع الْوْلاد."], "altsTr": ["baḥibb ish-shughl maʕ il-wlād."], "why": "In general: ish-shughl."},
+            {"en": "Thanks for the help.", "x": "شُكْرا عَالْمُساعَدة.", "tr": "shukran ʕal-musāʕade.", "alts": ["يِسْلَموا عَالْمُساعَدة.", "شُكْرا عَلى الْمُساعَدة."], "altsTr": ["yislamu ʕal-musāʕade.", "shukran ʕala il-musāʕade."], "why": "Help: musāʕade."},
+            {"en": "He took two days off.", "x": "أَخَد إِجازة يومين.", "tr": "akhad ijāze yōmēn.", "alts": ["أَخَد يومين إِجازة."], "altsTr": ["akhad yōmēn ijāze."], "why": "Time off: ijāze; two days: yōmēn."},
+            {"en": "The salary is good.", "x": "الرّاتِب مْنيح.", "tr": "ir-rātib mnīḥ.", "why": "rātib is masculine: mnīḥ."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Back again",
+          "help": "Put in the verb in brackets with the ending the English needs, or the order. These points come from earlier units.",
+          "items": [
+            {"q": "أُخْتي ___ أَسوق. (عَلَّم)", "qTr": "ukhti ___ asūʔ. (ʕallam)", "x": "عَلَّمَتْني", "tr": "ʕallamatni", "en": "My sister taught me to drive.", "why": "She taught me: ʕallamat + ni."},
+            {"q": "شُفْت طارِق؟ آه، ___ مْبارِح. (قابَل)", "qTr": "shuft Ṭāriʔ? ā, ___ mbāriḥ. (ʔābal)", "x": "قابَلْتُه", "tr": "ʔābalto", "en": "Did you see Ṭāriq? Yes, I met him yesterday.", "why": "I met him: ʔābalt + o."},
+            {"q": "هالة كانَت تَعْبانة، وْأَنا ___ عَالْبيت. (وَصَّل)", "qTr": "Hāla kānat taʕbāne, w-ʔana ___ ʕal-bēt. (waṣṣal)", "x": "وَصَّلِتْها", "tr": "waṣṣalitha", "en": "Hāla was tired, and I took her home.", "why": "I took her: waṣṣalt + ha, waṣṣalitha."},
+            {"q": "خالِد ___ كُلّْهُم بِقُصَصُه. (ضَحَّك)", "qTr": "Khālid ___ kullhum bi-ʔuṣaṣo. (ḍaḥḥak)", "x": "ضَحَّكْهُم", "tr": "ḍaḥḥakhum", "en": "Khālid made them all laugh with his stories.", "why": "He made them laugh: ḍaḥḥak + hum."},
+            {"q": "الْمْعَلّْمة ___ عَرَبي. (عَلَّم)", "qTr": "il-mʕallme ___ ʕarabi. (ʕallam)", "x": "عَلَّمَتْنا", "tr": "ʕallamatna", "en": "The teacher taught us Arabic.", "why": "She taught us: ʕallamat + na."},
+            {"q": "يا إيمّا، ___! بَسْمَعِك. (كَمَّل)", "qTr": "yā Ēmma, ___! basmaʕik. (kammal)", "x": "كَمّْلي", "tr": "kammli", "en": "Emma, go on! I'm listening.", "why": "To a woman: kammli."},
+            {"q": "يا طارِق، ___ تيجي بَكّير. (حاوَل)", "qTr": "yā Ṭāriʔ, ___ tīji bakkīr. (ḥāwal)", "x": "حاوِل", "tr": "ḥāwil", "en": "Ṭāriq, try to come early.", "why": "To a man: ḥāwil."},
+            {"q": "يا جود، ___ تْنامي بَكّير. (حاوَل)", "qTr": "yā Jūd, ___ tnāmi bakkīr. (ḥāwal)", "x": "حاوْلي", "tr": "ḥāwli", "en": "Jūd, try to go to sleep early.", "why": "To a woman: ḥāwli."},
+            {"q": "يا شَباب، ___ الشُّغْل وْرَوّْحوا. (خَلَّص)", "qTr": "yā shabāb, ___ ish-shughl w-rawwḥu. (khallaṣ)", "x": "خَلّْصوا", "tr": "khallṣu", "en": "Guys, finish the work and go home.", "why": "To two or more: khallṣu."}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three or four sentences about a job you have or had: where it is, your hours, the people, and what you like about it.",
+              "checks": [
+                {"label": "a work word: shirke, maktab, mudīr, dawām", "type": "contains", "any": ["بِعِيادة", "عِيادة", "الْعِيادة", "بِشِرْكة", "شِرْكة", "الشِّرْكة", "مَكْتَب", "الْمَكْتَب", "بِمَكْتَب", "مُدير", "الْمُدير", "مُديرة", "الْمُديرة", "مُوَظَّف", "الْمُوَظَّفين", "مُوَظَّفين", "الرّاتِب", "راتِب", "دَوامي", "الدَّوام"]},
+                {"label": "a verbal noun with il-: ish-shughl, is-safar", "type": "contains", "any": ["الشُّغْل", "السَّفَر", "النّوم", "التَّعْليم", "الْمُساعَدة", "الْغَسيل", "التَّعَب"]},
+                {"label": "three sentences", "type": "minSentences", "n": 3}
+              ],
+              "model": "بَشْتْغِل بِعِيادة زْغيرة بِعَمّان. دَوامي مِن تَمانْية لَأَرْبَعة. الْمُدير لَطيف، وْكُلّ الْمُوَظَّفين شَباب. بَحِبّ الشُّغْل مَع النّاس، بَسّ الرّاتِب مِش كْتير.",
+              "modelTr": "bashtghil bi-ʕiyāde zghīre bi-ʕammān. dawāmi min tamānye la-ʔarbaʕa. il-mudīr laṭīf, w-kull il-muwaẓẓafīn shabāb. baḥibb ish-shughl maʕ in-nās, bass ir-rātib mish ktīr."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-07-s",
+      "title": "The chest in as-Salt",
+      "band": "A2",
+      "recap": "ʕAwni, Emma's patient, brought in his photo of the 1990 team in front of bus seven, with the young driver in the middle. In the car Abu Ṭāriq told Emma, for the first time, why he recorded his passengers: everyone has a story, and he liked to listen. At home Jūd found a small old key on her grandfather's key ring. It's the key to my mother's chest in as-Salt, he said. On Friday we're going to as-Salt.",
+      "cast": [["Abu Ṭāriq", "Ṭāriq's father, who drove bus seven; from as-Salt"], ["Nawāl", "his older sister, seventy, who lives in as-Salt"], ["Ṭāriq", "Abu Ṭāriq's son"], ["Jūd", "Ṭāriq's daughter, nine"]],
+      "paras": [
+        [
+          {"x": "يوم الْجُمْعة الصُّبْح، أَبو طارِق ساق عَالسَّلْط، وْمَعُه إيمّا وْطارِق وْجود.", "tr": "yōm il-jumʕa iṣ-ṣubḥ, Abu Ṭāriʔ sāʔ ʕas-Salṭ, w-maʕo Ēmma w-Ṭāriʔ w-Jūd.", "en": "On Friday morning Abu Ṭāriq drove to as-Salt, with Emma, Ṭāriq and Jūd."},
+          {"x": "الْمُفْتاح الزّْغير كان مَع جود طول الطَّريق.", "tr": "il-muftāḥ iz-zghīr kān maʕ Jūd ṭūl iṭ-ṭarīʔ.", "en": "Jūd had the small key all the way."},
+          {"x": "قَبْل السَّلْط، وَقَّفوا عِنْد أَوَّل قَهْوة عَالطَّريق.", "tr": "ʔabl is-Salṭ, waʔʔafu ʕind awwal ʔahwe ʕaṭ-ṭarīʔ.", "en": "Before as-Salt, they stopped at the first café on the road."},
+          {"x": "أَهْلين! تْفَضَّلوا عَالْقَهْوة!", "tr": "ahlēn! tfaḍḍalu ʕal-gahwe!", "en": "Hello! Come and have coffee!", "s": "Man in as-Salt"},
+          {"x": "قَهْوِتْنا ما في زَيّْها!", "tr": "gahwitna mā fī zayyha!", "en": "There's no coffee like ours!", "s": "Man in as-Salt"},
+          {"x": "طارِق، هادا بِحْكي زَيّ أَبوك!", "tr": "Ṭāriʔ, hāda biḥki zayy abūk!", "en": "Ṭāriq, he talks like your dad!", "s": "Emma"},
+          {"x": "أَكيد. هون بِالسَّلْط الْكُلّ بِحْكوا هيك.", "tr": "akīd. hōn bis-Salṭ il-kull biḥku hēk.", "en": "Of course. Here in as-Salt everyone talks like that.", "s": "Ṭāriq"},
+          {"x": "وْبَعْد شْوَيّ، إيمّا سِمْعَت الصّوت نَفْسُه بِكُلّ كِلْمة.", "tr": "w-baʕd shwayy, Ēmma simʕat iṣ-ṣōt nafso bi-kull kilme.", "en": "And soon Emma heard the same sound in every word."},
+          {"x": "يَلّا، اشْرَبي يا إيمّا. الْقَهْوة هون أَطْيَب مِن عَمّان!", "tr": "yalla, ishrabi yā Ēmma. il-gahwe hōn aṭyab min ʕammān!", "en": "Go on, drink up, Emma. The coffee here is better than in Amman!", "s": "Abu Ṭāriq"}
+        ],
+        [
+          {"x": "نَوال، أُخْت أَبو طارِق الْكْبيرة، كانَت تِسْتَنّاهُم عَالْباب.", "tr": "Nawāl, ukht Abu Ṭāriʔ il-kbīre, kānat tistannāhum ʕal-bāb.", "en": "Nawāl, Abu Ṭāriq's older sister, was waiting for them at the door."},
+          {"x": "أَهْلين، أَهْلين يا حَبايْبي! فوتوا، فوتوا!", "tr": "ahlēn, ahlēn yā ḥabāybi! fūtu, fūtu!", "en": "Hello, hello, my dears! Come in, come in!", "s": "Nawāl"},
+          {"x": "وْإِنْتي إيمّا؟ يا أَهْلا وْسَهْلا! الْبيت بيتِك.", "tr": "w-ʔinti Ēmma? yā ahla w-sahla! il-bēt bētik.", "en": "And you're Emma? Welcome! Make yourself at home.", "s": "Nawāl"},
+          {"x": "نَوال حَضَّرَت مَنْسَف كْبير، وْما خَلَّت حَدا يْساعِدْها.", "tr": "Nawāl ḥaḍḍarat mansaf kbīr, w-mā khallat ḥada ysāʕidha.", "en": "Nawāl had made a big mansaf, and she didn't let anyone help her."},
+          {"x": "خَلّيني أَساعْدِك يا خالْتي.", "tr": "khallīni asāʕdik yā khālti.", "en": "Let me help you, auntie.", "s": "Emma"},
+          {"x": "لا، لا! لا تْقومي! إِنْتي ضيفة. اقْعُدي!", "tr": "la, la! la tgūmi! inti ḍēfe. igʕudi!", "en": "No, no! Don't get up! You're a guest. Sit down!", "s": "Nawāl"},
+          {"x": "وْبَعْد الْغَدا، الْكُلّ كانوا شَبْعانين.", "tr": "w-baʕd il-ghada, il-kull kānu shabʕānīn.", "en": "And after lunch everyone was full."}
+        ],
+        [
+          {"x": "أَبو طارِق أَخَد الْمُفْتاح الزّْغير، وْفات عَلى غُرْفْتُه الْقَديمة.", "tr": "Abu Ṭāriʔ akhad il-muftāḥ iz-zghīr, w-fāt ʕala ghurfto il-ʔadīme.", "en": "Abu Ṭāriq took the small key and went into his old room."},
+          {"x": "بِالْغُرْفة كان في صَنْدوق خَشَب كْبير: صَنْدوق إِمُّه.", "tr": "bil-ghurfe kān fī ṣandūʔ khashab kbīr: ṣandūʔ immo.", "en": "In the room there was a big wooden chest: his mother's chest."},
+          {"x": "حَطّ الْمُفْتاح، وْحاوَل يِفْتَح. الْمُفْتاح ما لَفّ.", "tr": "ḥaṭṭ il-muftāḥ, w-ḥāwal yiftaḥ. il-muftāḥ mā laff.", "en": "He put the key in and tried to open it. The key wouldn't turn."},
+          {"x": "خَلّيني أَجَرِّب يابا.", "tr": "khallīni ajarrib yāba.", "en": "Let me try, Dad.", "s": "Ṭāriq"},
+          {"x": "طارِق جَرَّب مَرّة، وْمَرّْتين، وْبِالْآخِر فَتَح الصَّنْدوق.", "tr": "Ṭāriʔ jarrab marra, w-marrtēn, w-bil-ʔākhir fataḥ iṣ-ṣandūʔ.", "en": "Ṭāriq tried once, twice, and in the end he opened the chest."},
+          {"x": "تَحْت أَواعي قَديمة، كان في عُلْبة.", "tr": "taḥt awāʕi ʔadīme, kān fī ʕulbe.", "en": "Under some old clothes there was a tin box."},
+          {"x": "جود فَتْحَت الْعُلْبة: شَرايِط! وْعَلى كُلّ شَريط نُمْرة.", "tr": "Jūd fatḥat il-ʕulbe: sharāyiṭ! w-ʕala kull sharīṭ numra.", "en": "Jūd opened the box: tapes! And on every tape, a number."},
+          {"x": "جود عَدَّتْهُم: تِسَعْتَعْش.", "tr": "Jūd ʕaddathum: tisaʕtaʕsh.", "en": "Jūd counted them: nineteen."},
+          {"x": "أَبو طارِق ما حَكى وَلا كِلْمة. قَعَد عَالتَّخْت، وِالْعُلْبة بِإيدُه.", "tr": "Abu Ṭāriʔ mā ḥaka wala kilme. ʔaʕad ʕat-takht, w-il-ʕulbe bi-ʔīdo.", "en": "Abu Ṭāriq didn't say a word. He sat down on the bed, with the box in his hand."}
+        ],
+        [
+          {"x": "عَالْقَهْوة، نَوال حَكَت لَإيمّا عَن أَخوها.", "tr": "ʕal-ʔahwe, Nawāl ḥakat la-ʔĒmma ʕan akhūha.", "en": "Over coffee, Nawāl told Emma about her brother."},
+          {"x": "كان يْقوم السّاعة أَرْبَعة وْنُصّ، وْيْحاوِل يِعْرِف اسْم كُلّ واحَد بِالْباص.", "tr": "kān ygūm is-sāʕa arbaʕa w-nuṣṣ, w-yḥāwil yiʕrif ism kull wāḥad bil-bāṣ.", "en": "He used to get up at half past four, and try to know the name of everyone on the bus.", "s": "Nawāl"},
+          {"x": "وْسَنِة أَلْفين وْتْلاتة، لَمّا تَرَك خَطّ سَبْعة، جاب هاي الْعُلْبة لَعِنْدي، وْقالّي: خَلّيهُم عِنْدِك.", "tr": "w-sanit alfēn w-tlāte, lamma tarak khaṭṭ sabʕa, jāb hāy il-ʕulbe la-ʕindi, w-galli: khallīhum ʕindik.", "en": "And in 2003, when he left line seven, he brought this box to my house and said: keep them for me.", "s": "Nawāl"},
+          {"x": "وْما سَأَلْتيه ليش؟", "tr": "w-mā saʔaltīh lēsh?", "en": "And didn't you ask him why?", "s": "Emma"},
+          {"x": "لَأ. أَخوي ما بِحِبّ الْكَلام الْكْتير.", "tr": "laʔ. akhūy mā biḥibb il-kalām il-ktīr.", "en": "No. My brother doesn't like a lot of talk.", "s": "Nawāl"}
+        ],
+        [
+          {"x": "بِالسَّيّارة، جود عَدَّت مَرّة تانْية.", "tr": "bis-sayyāra, Jūd ʕaddat marra tānye.", "en": "In the car, Jūd counted again."},
+          {"x": "عِشْرين بِالْبيت، وْتِسَعْتَعْش هون: تِسْعة وْتَلاتين.", "tr": "ʕishrīn bil-bēt, w-tisaʕtaʕsh hōn: tisʕa w-talātīn.", "en": "Twenty at home, and nineteen here: thirty nine.", "s": "Jūd"},
+          {"x": "بَسّ عَالْغَطا مَكْتوب أَرْبْعين. يا جِدّو، وين شَريط أَرْبْعين؟", "tr": "bass ʕal-ghaṭa maktūb arbʕīn. yā jiddo, wēn sharīṭ arbʕīn?", "en": "But on the lid it says forty. Grandpa, where's tape forty?", "s": "Jūd"},
+          {"x": "أَبو طارِق ساق، وْما جاوَب.", "tr": "Abu Ṭāriʔ sāʔ, w-mā jāwab.", "en": "Abu Ṭāriq drove on, and didn't answer."},
+          {"x": "وْإيمّا كانَت تْفَكِّر بِآخِر كَلام نَوال عَالْباب:", "tr": "w-ʔĒmma kānat tfakkir bi-ʔākhir kalām Nawāl ʕal-bāb:", "en": "And Emma was thinking of Nawāl's last words at the door:"},
+          {"x": "كانوا أَرْبْعين. واحَد ضَلّ مَعُه.", "tr": "kānu arbʕīn. wāḥad ḍall maʕo.", "en": "There were forty. One stayed with him.", "s": "Nawāl"}
+        ]
+      ],
+      "gloss": [
+        {"x": "طول الطَّريق", "tr": "ṭūl iṭ-ṭarīʔ", "en": "all the way"},
+        {"x": "وَقَّفوا", "tr": "waʔʔafu", "en": "they stopped (waʔʔaf, biwaʔʔif)"},
+        {"x": "قَهْوة", "tr": "gahwe", "en": "ʔahwe, coffee, said with g, as in as-Salt"},
+        {"x": "قَهْوِتْنا", "tr": "gahwitna", "en": "our coffee (ʔahwitna, said with g)"},
+        {"x": "ما في زَيّْها", "tr": "mā fī zayyha", "en": "there's nothing like it"},
+        {"x": "الصّوت نَفْسُه", "tr": "iṣ-ṣōt nafso", "en": "the same sound"},
+        {"x": "أَطْيَب", "tr": "aṭyab", "en": "tastier, better (ṭayyib)"},
+        {"x": "تِسْتَنّاهُم", "tr": "tistannāhum", "en": "wait for them (she)"},
+        {"x": "الْبيت بيتِك", "tr": "il-bēt bētik", "en": "make yourself at home (to a woman)"},
+        {"x": "مَنْسَف", "tr": "mansaf", "en": "mansaf: lamb cooked in yoghurt, served on rice"},
+        {"x": "خالْتي", "tr": "khālti", "en": "auntie: said to an older woman"},
+        {"x": "تْقومي، اقْعُدي", "tr": "tgūmi, igʕudi", "en": "tʔūmi, iʔʕudi, said with g"},
+        {"x": "شَبْعانين", "tr": "shabʕānīn", "en": "full (after eating, plural)"},
+        {"x": "صَنْدوق خَشَب", "tr": "ṣandūʔ khashab", "en": "a wooden chest"},
+        {"x": "إِمُّه", "tr": "immo", "en": "his mother"},
+        {"x": "لَفّ", "tr": "laff", "en": "turned"},
+        {"x": "يابا", "tr": "yāba", "en": "Dad (also what a father calls his child)"},
+        {"x": "نُمْرة", "tr": "numra", "en": "a number"},
+        {"x": "عَدَّتْهُم", "tr": "ʕaddathum", "en": "she counted them"},
+        {"x": "تِسَعْتَعْش", "tr": "tisaʕtaʕsh", "en": "nineteen"},
+        {"x": "بِإيدُه", "tr": "bi-ʔīdo", "en": "in his hand"},
+        {"x": "يْقوم", "tr": "ygūm", "en": "get up (ʔām, said with g)"},
+        {"x": "سَنِة أَلْفين وْتْلاتة", "tr": "sanit alfēn w-tlāte", "en": "in 2003"},
+        {"x": "لَعِنْدي", "tr": "la-ʕindi", "en": "to my place"},
+        {"x": "قالّي", "tr": "galli", "en": "he said to me (ʔalli, said with g)"},
+        {"x": "خَلّيهُم عِنْدِك", "tr": "khallīhum ʕindik", "en": "keep them at your place (to a woman)"},
+        {"x": "سَأَلْتيه", "tr": "saʔaltīh", "en": "you asked him (to a woman)"},
+        {"x": "غَطا", "tr": "ghaṭa", "en": "lid"},
+        {"x": "تْفَكِّر", "tr": "tfakkir", "en": "think (fakkar, bifakkir)"}
+      ],
+      "questions": [
+        {"q": "Who went to as-Salt?", "options": ["the whole family", "Abu Ṭāriq, Emma, Ṭāriq and Jūd", "Emma and Līna"], "answer": 1},
+        {"q": "What did Emma notice at the café?", "options": ["The coffee was cold.", "Nobody talked to them.", "The man talked like Abu Ṭāriq."], "answer": 2},
+        {"q": "What did Nawāl not let anyone do?", "options": ["help her with the food", "sit down", "eat more"], "answer": 0},
+        {"q": "Who opened the chest in the end?", "options": ["Abu Ṭāriq", "Nawāl", "Ṭāriq"], "answer": 2},
+        {"q": "What was under the old clothes?", "options": ["a tin box of tapes", "an old photo", "a cassette player"], "answer": 0},
+        {"q": "When did Abu Ṭāriq bring the box to Nawāl?", "options": ["when he retired", "when he left line seven, in 2003", "in 1988"], "answer": 1},
+        {"q": "What did Nawāl say at the door?", "options": ["Come back next Friday.", "There were twenty; the rest are lost.", "There were forty; one stayed with him."], "answer": 2}
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-07-t1",
+      "title": "A voice note from Nawāl",
+      "band": "A2",
+      "paras": [
+        [
+          {"x": "مَرْحَبا يا إيمّا، يا حَبيبْتي. أَنا نَوال، أُخْت نَبيل.", "tr": "marḥaba yā Ēmma, yā ḥabībti. ana Nawāl, ukht Nabīl.", "en": "Hello Emma, love. It's Nawāl, Nabīl's sister.", "s": "Nawāl"},
+          {"x": "طارِق قالّي إِنُّه رَح تيجي مَعْهُم يوم الْجُمْعة. يا أَهْلا وْسَهْلا!", "tr": "Ṭārig galli inno raḥ tīji maʕhum yōm il-jumʕa. yā ahla w-sahla!", "en": "Ṭāriq told me you're coming with them on Friday. You're very welcome!", "s": "Nawāl"},
+          {"x": "صارْلي زَمان بِدّي أَتْعَرَّف عَليكي.", "tr": "ṣārli zamān biddi atʕarraf ʕalēki.", "en": "I've wanted to meet you for a long time.", "s": "Nawāl"}
+        ],
+        [
+          {"x": "نَبيل بِعْرِف الطَّريق، بَسّ هُوِّ دايْما بِنْسى!", "tr": "Nabīl biʕrif iṭ-ṭarīg, bass huwwe dāyman binsa!", "en": "Nabīl knows the way, but he always forgets!", "s": "Nawāl"},
+          {"x": "الْبيت فوق الْجامِع الْكْبير، عَلى راس الدَّرَج.", "tr": "il-bēt fōg il-jāmiʕ il-kbīr, ʕala rās id-daraj.", "en": "The house is above the big mosque, at the top of the steps.", "s": "Nawāl"},
+          {"x": "الْبيت أَصْفَر، وِالْباب أَخْضَر وْقَديم.", "tr": "il-bēt aṣfar, w-il-bāb akhḍar w-gadīm.", "en": "The house is yellow, and the door is green and old.", "s": "Nawāl"},
+          {"x": "الْجيران كُلّْهُم بِعْرْفوني: اسْأَلوا عَن بيت نَوال.", "tr": "il-jīrān kullhum biʕrfūni: isʔalu ʕan bēt Nawāl.", "en": "All the neighbours know me: ask for Nawāl's house.", "s": "Nawāl"},
+          {"x": "الدَّرَج كْتير، بَسّ جود بِتْحِبّ تِطْلَع عَليه.", "tr": "id-daraj ktīr, bass Jūd bitḥibb tiṭlaʕ ʕalē.", "en": "There are a lot of steps, but Jūd loves climbing them.", "s": "Nawāl"}
+        ],
+        [
+          {"x": "رَح أَعْمَل مَنْسَف، وْحَضَّرْت كُلّ إِشي مِن الْيوم.", "tr": "raḥ aʕmal mansaf, w-ḥaḍḍart kull ishi min il-yōm.", "en": "I'm going to make mansaf, and I've already got everything ready today.", "s": "Nawāl"},
+          {"x": "مَنْسَف السَّلْط ما في زَيُّه بِالدِّنْيا!", "tr": "mansaf is-Salṭ mā fī zayyo bid-dinya!", "en": "There's no mansaf in the world like as-Salt's!", "s": "Nawāl"},
+          {"x": "ما عَزَمْت حَدا تاني: بَسّ إِحْنا، الْعيلة.", "tr": "mā ʕazamt ḥada tāni: bass iḥna, il-ʕēle.", "en": "I haven't invited anyone else: just us, the family.", "s": "Nawāl"},
+          {"x": "لا تْجيبوا إِشي! بَسّ تَعالوا جوعانين.", "tr": "la tjību ishi! bass taʕālu jūʕānīn.", "en": "Don't bring anything! Just come hungry.", "s": "Nawāl"},
+          {"x": "وْحاوْلوا تيجوا بَدْري، بِدّي أَقْعُد مَعْكُم شْوَيّ قَبْل الْغَدا.", "tr": "w-ḥāwlu tīju badri, biddi agʕud maʕkum shwayy gabl il-ghada.", "en": "And try to come early, I want to sit with you a bit before lunch.", "s": "Nawāl"},
+          {"x": "وْعِنْدي إِلِك هِدِيّة زْغيرة يا إيمّا.", "tr": "w-ʕindi ilik hidiyye zghīre yā Ēmma.", "en": "And I have a little present for you, Emma.", "s": "Nawāl"}
+        ],
+        [
+          {"x": "وْقولي لَنَبيل ما يِنْسى الْمُفْتاح الزّْغير. هُوِّ بِعْرِف ليش.", "tr": "w-gūli la-Nabīl mā yinsa il-muftāḥ iz-zghīr. huwwe biʕrif lēsh.", "en": "And tell Nabīl not to forget the small key. He knows why.", "s": "Nawāl"},
+          {"x": "وْسَلّْميلي عَلى إِمّ طارِق كْتير.", "tr": "w-sallmīli ʕala Imm Ṭārig ktīr.", "en": "And give my love to Umm Ṭāriq.", "s": "Nawāl"},
+          {"x": "يَلّا، بَسْتَنّاكُم. مَع السَّلامة.", "tr": "yalla, bastannākum. maʕ is-salāme.", "en": "Right, I'll be waiting for you. Bye.", "s": "Nawāl"}
+        ]
+      ],
+      "gloss": [
+        {"x": "قالّي", "tr": "galli", "en": "told me (ʔalli, said with g)"},
+        {"x": "أَتْعَرَّف عَليكي", "tr": "atʕarraf ʕalēki", "en": "meet you, get to know you (to a woman)"},
+        {"x": "الطَّريق", "tr": "iṭ-ṭarīg", "en": "the way (iṭ-ṭarīʔ, said with g)"},
+        {"x": "فوق", "tr": "fōg", "en": "above (fōʔ, said with g)"},
+        {"x": "الْجامِع", "tr": "il-jāmiʕ", "en": "the mosque"},
+        {"x": "عَلى راس الدَّرَج", "tr": "ʕala rās id-daraj", "en": "at the top of the steps"},
+        {"x": "قَديم", "tr": "gadīm", "en": "old (ʔadīm, said with g)"},
+        {"x": "مَنْسَف", "tr": "mansaf", "en": "mansaf: lamb cooked in yoghurt, served on rice"},
+        {"x": "ما في زَيُّه بِالدِّنْيا", "tr": "mā fī zayyo bid-dinya", "en": "there's nothing like it in the world"},
+        {"x": "جوعانين", "tr": "jūʕānīn", "en": "hungry (plural)"},
+        {"x": "أَقْعُد، قَبْل", "tr": "agʕud, gabl", "en": "aʔʕud (sit), ʔabl (before), said with g"},
+        {"x": "قولي", "tr": "gūli", "en": "tell (to a woman; ʔūli, said with g)"},
+        {"x": "بَسْتَنّاكُم", "tr": "bastannākum", "en": "I'm waiting for you (two or more)"}
+      ],
+      "questions": [
+        {"q": "Who told Nawāl that Emma is coming?", "options": ["Abu Ṭāriq", "Ṭāriq", "Umm Ṭāriq"], "answer": 1},
+        {"q": "Where is the house?", "options": ["next to the first café on the road", "behind the market", "above the big mosque, at the top of the steps"], "answer": 2},
+        {"q": "What colour is the door?", "options": ["green", "yellow", "red"], "answer": 0},
+        {"q": "What is Nawāl going to cook?", "options": ["maqlūbe", "mansaf", "soup"], "answer": 1},
+        {"q": "Who else has she invited?", "options": ["nobody, just the family", "her sister Suʕād", "the neighbours"], "answer": 0},
+        {"q": "What must Nabīl not forget?", "options": ["the tapes", "the bread", "the small key"], "answer": 2}
+      ]
+    },
+    {
+      "id": "a2-07-t2",
+      "title": "An old card in the box",
+      "band": "A2",
+      "paras": [
+        [
+          {"x": "بِاللّيل، جود لَقَت بِالْعُلْبة وَرَقة زْغيرة قَديمة، مَكْتوب عَليها:", "tr": "bil-lēl, Jūd laʔat bil-ʕulbe waraʔa zghīre ʔadīme, maktūb ʕalēha:", "en": "That night Jūd found a small old card in the box, with this written on it:"}
+        ],
+        [
+          {"x": "الْخَطُّ رَقْمُ ٧", "tr": "al-khaṭṭu raqmu sabʕa", "en": "Line no. 7", "fusha": true},
+          {"x": "مِنَ الْعَبْدَلِيِّ إِلَى صُوَيْلِحَ، وَبِالْعَكْسِ", "tr": "mina l-ʕabdaliyyi ilā ṣuwayliḥa, wa bil-ʕaks", "en": "From Abdali to Ṣweileh, and back", "fusha": true},
+          {"x": "الْمَحَطَّاتُ: الْعَبْدَلِيُّ، الْجَامِعَةُ الْأُرْدُنِيَّةُ، صُوَيْلِحُ", "tr": "al-maḥaṭṭāt: al-ʕabdaliyy, al-jāmiʕa al-ʔurduniyya, ṣuwayliḥ", "en": "Stops: Abdali, the University of Jordan, Ṣweileh", "fusha": true},
+          {"x": "أَوَّلُ حَافِلَةٍ مِنَ الْعَبْدَلِيِّ: ٥:٣٠ صَبَاحًا", "tr": "awwalu ḥāfilatin mina l-ʕabdaliyy: al-khāmisa wa n-niṣf ṣabāḥan", "en": "First bus from Abdali: 5.30 a.m.", "fusha": true},
+          {"x": "أَوَّلُ حَافِلَةٍ مِنْ صُوَيْلِحَ: ٦:٠٠ صَبَاحًا", "tr": "awwalu ḥāfilatin min ṣuwayliḥ: as-sādisa ṣabāḥan", "en": "First bus from Ṣweileh: 6.00 a.m.", "fusha": true},
+          {"x": "آخِرُ حَافِلَةٍ: ٩:٠٠ مَسَاءً", "tr": "ākhiru ḥāfilatin: at-tāsiʕa masāʔan", "en": "Last bus: 9.00 p.m.", "fusha": true},
+          {"x": "يَوْمَ الْجُمُعَةِ: مِنَ السَّاعَةِ ٨:٠٠ صَبَاحًا", "tr": "yawma l-jumuʕa: mina s-sāʕa ath-thāmina ṣabāḥan", "en": "Fridays: from 8.00 a.m.", "fusha": true},
+          {"x": "الْأُجْرَةُ: ١٠ قُرُوشٍ", "tr": "al-ʔujra: ʕasharatu qurūsh", "en": "Fare: 10 qirsh", "fusha": true},
+          {"x": "يُرْجَى عَدَمُ التَّدْخِينِ.", "tr": "yurjā ʕadamu t-tadkhīn.", "en": "No smoking, please.", "fusha": true}
+        ],
+        [
+          {"x": "إيمّا، شو مَكْتوب هون؟ هادا عَرَبي غَريب!", "tr": "Ēmma, shū maktūb hōn? hāda ʕarabi gharīb!", "en": "Emma, what does it say here? This is strange Arabic!", "s": "Jūd"},
+          {"x": "هادا عَرَبي فُصْحى، زَيّ الْجَرايِد. وْهادا كَرْت خَطّ سَبْعة، مِن زَمان.", "tr": "hāda ʕarabi fuṣḥa, zayy il-jarāyid. w-hāda kart khaṭṭ sabʕa, min zamān.", "en": "That's Standard Arabic, like in the newspapers. And this is a card for line seven, from long ago.", "s": "Ṭāriq"},
+          {"x": "أَوَّل باص مِن الْعَبْدَلي السّاعة خَمْسة وْنُصّ الصُّبْح!", "tr": "awwal bāṣ min il-ʕAbdali is-sāʕa khamse w-nuṣṣ iṣ-ṣubḥ!", "en": "The first bus from Abdali at half past five in the morning!", "s": "Emma"},
+          {"x": "خَمْسة وْنُصّ؟ أَنا بَصْحى السّاعة سِتّة وْنُصّ!", "tr": "khamse w-nuṣṣ? ana baṣḥa is-sāʕa sitte w-nuṣṣ!", "en": "Half past five? I get up at half past six!", "s": "Jūd"},
+          {"x": "وْآخِر باص السّاعة تِسْعة بِاللّيل.", "tr": "w-ʔākhir bāṣ is-sāʕa tisʕa bil-lēl.", "en": "And the last bus at nine at night.", "s": "Emma"},
+          {"x": "وْيوم الْجُمْعة كان الْباص يِمْشي بَرْضُه، مِن السّاعة تَمانْية.", "tr": "w-yōm il-jumʕa kān il-bāṣ yimshi barḍo, min is-sāʕa tamānye.", "en": "And on Fridays the bus ran too, from eight.", "s": "Ṭāriq"},
+          {"x": "وْقَدّيش كانَت التَّذْكَرة؟", "tr": "w-ʔaddēsh kānat it-tazkara?", "en": "And how much was a ticket?", "s": "Jūd"},
+          {"x": "عَشْر قْروش.", "tr": "ʕashr ʔrūsh.", "en": "Ten qirsh.", "s": "Emma"},
+          {"x": "بَسّ؟ هَسّا أَغْلى بِكْتير!", "tr": "bass? hassa aghla bi-ktīr!", "en": "That's all? It's much dearer now!", "s": "Jūd"},
+          {"x": "وْشوفي آخِر سَطْر. أَبوي ما كان يْخَلّي حَدا يْدَخِّن بِالْباص، أَبَدا.", "tr": "w-shūfi ākhir saṭr. abūy mā kān ykhalli ḥada ydakhkhin bil-bāṣ, abadan.", "en": "And look at the last line. My father never let anyone smoke on the bus, ever.", "s": "Ṭāriq"},
+          {"x": "وْهَسّا بَعْرِف ليش كان يِطْلَع مِن الْبيت السّاعة خَمْسة!", "tr": "w-hassa baʕrif lēsh kān yiṭlaʕ min il-bēt is-sāʕa khamse!", "en": "And now I know why he used to leave the house at five!", "s": "Emma"}
+        ]
+      ],
+      "gloss": [
+        {"x": "لَقَت", "tr": "laʔat", "en": "she found (laʔa, bilāʔi)"},
+        {"x": "وَرَقة", "tr": "waraʔa", "en": "here: a card"},
+        {"x": "الْخَطُّ رَقْمُ", "tr": "al-khaṭṭu raqmu", "en": "line number (Standard)"},
+        {"x": "وَبِالْعَكْسِ", "tr": "wa bil-ʕaks", "en": "and the other way, and back"},
+        {"x": "الْمَحَطَّاتُ", "tr": "al-maḥaṭṭāt", "en": "the stops (Standard; in Amman il-mawāʔif)"},
+        {"x": "الْجَامِعَةُ الْأُرْدُنِيَّةُ", "tr": "al-jāmiʕa al-ʔurduniyya", "en": "the University of Jordan"},
+        {"x": "حَافِلَةٍ", "tr": "ḥāfila", "en": "bus (Standard; in Amman bāṣ)"},
+        {"x": "صَبَاحًا، مَسَاءً", "tr": "ṣabāḥan, masāʔan", "en": "a.m., p.m. (Standard)"},
+        {"x": "الْأُجْرَةُ", "tr": "al-ʔujra", "en": "the fare"},
+        {"x": "قُرُوشٍ", "tr": "qurūsh", "en": "qirsh (plural; in Amman ʔrūsh)"},
+        {"x": "يُرْجَى عَدَمُ التَّدْخِينِ", "tr": "yurjā ʕadamu t-tadkhīn", "en": "please do not smoke (Standard)"},
+        {"x": "فُصْحى", "tr": "fuṣḥa", "en": "Standard Arabic"},
+        {"x": "كَرْت", "tr": "kart", "en": "a card"},
+        {"x": "يِمْشي", "tr": "yimshi", "en": "here: run (of a bus)"},
+        {"x": "قْروش", "tr": "ʔrūsh", "en": "qirsh (plural)"},
+        {"x": "أَغْلى بِكْتير", "tr": "aghla bi-ktīr", "en": "much dearer (ghāli)"},
+        {"x": "سَطْر", "tr": "saṭr", "en": "a line (of writing)"},
+        {"x": "يْدَخِّن", "tr": "ydakhkhin", "en": "smoke (dakhkhan, bidakhkhin)"}
+      ],
+      "questions": [
+        {"q": "Where did Jūd find the card?", "options": ["in the glove box", "in the tin box with the tapes", "at the café on the road"], "answer": 1},
+        {"q": "Which stops are on the card?", "options": ["Abdali, as-Salt, Ṣweileh", "the first circle, Abdali, the university", "Abdali, the University of Jordan, Ṣweileh"], "answer": 2},
+        {"q": "What time was the first bus from Ṣweileh?", "options": ["six", "half past five", "eight"], "answer": 0},
+        {"q": "When did the buses start on Fridays?", "options": ["at six", "at eight", "They didn't run on Fridays."], "answer": 1},
+        {"q": "How much was a ticket?", "options": ["a dinar", "fifty qirsh", "ten qirsh"], "answer": 2},
+        {"q": "What did Abu Ṭāriq never allow on his bus?", "options": ["smoking", "children on their own", "food"], "answer": 0},
+        {"q": "What does Emma understand at the end?", "options": ["why he kept the tapes", "why he left home so early", "why the box was in as-Salt"], "answer": 1}
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-07-h1",
+      "title": "Nawāl: his working day",
+      "band": "A2",
+      "kind": "talk",
+      "speakersNote": "Nawāl, telling Emma over coffee about her brother's working day on line seven in the nineties",
+      "paras": [
+        [
+          {"x": "اسْأَليني أَنا يا إيمّا! أَنا بَعْرِف أَخوي أَحْسَن مِن الْكُلّ.", "tr": "isʔalīni ana yā Ēmma! ana baʕrif akhūy aḥsan min il-kull.", "en": "Ask me, Emma! I know my brother better than anyone.", "s": "Nawāl"},
+          {"x": "بِالتِّسْعينات كان يْقوم قَبْل الْفَجْر، السّاعة أَرْبَعة وْنُصّ.", "tr": "bit-tisʕīnāt kān ygūm gabl il-fajr, is-sāʕa arbaʕa w-nuṣṣ.", "en": "In the nineties he used to get up before dawn, at half past four.", "s": "Nawāl"},
+          {"x": "وِالسّاعة خَمْسة وْنُصّ كان يْطَلِّع أَوَّل باص مِن الْعَبْدَلي.", "tr": "w-is-sāʕa khamse w-nuṣṣ kān yṭalliʕ awwal bāṣ min il-ʕAbdali.", "en": "And at half past five he used to take the first bus out of Abdali.", "s": "Nawāl"}
+        ],
+        [
+          {"x": "كان يِعْرِف اسْم كُلّ واحَد، وْيْنادي: يا أَبو حَسَن، يا إِمّ عَلي، يا أُسْتاذ!", "tr": "kān yiʕrif ism kull wāḥad, w-ynādi: yā Abu Ḥasan, yā Imm ʕAli, yā ustāz!", "en": "He knew everyone's name, and he'd call out: Abu Ḥasan! Imm ʕAli! Sir!", "s": "Nawāl"},
+          {"x": "وْكان يِحْكي مَع الشَّباب عَن الْكورة، وْمَع السِّتّات عَن الْأَكِل.", "tr": "w-kān yiḥki maʕ ish-shabāb ʕan il-kōra, w-maʕ is-sittāt ʕan il-ʔakil.", "en": "And he used to talk football with the young men, and food with the women.", "s": "Nawāl"},
+          {"x": "وِالْخِتْيارِيّة كان يْساعِدْهُم يِطْلَعوا عَالْباص.", "tr": "w-il-khityāriyye kān ysāʕidhum yiṭlaʕu ʕal-bāṣ.", "en": "And he used to help the old people get on the bus.", "s": "Nawāl"},
+          {"x": "وِالطُّلّاب اللّي ما مَعْهُم مَصاري، كان يْخَلّيهُم يِرْكَبوا بَلاش.", "tr": "w-iṭ-ṭullāb illi mā maʕhum maṣāri, kān ykhallīhum yirkabu balāsh.", "en": "And students who had no money, he used to let them ride for free.", "s": "Nawāl"},
+          {"x": "وِالْإِمّهات كانوا يِبْعَتوا وْلادْهُم الزّْغار مَعُه عَالْمَدْرَسة، لَحالْهُم.", "tr": "w-il-ʔimmahāt kānu yibʕatu wlādhum iz-zghār maʕo ʕal-madrase, la-ḥālhum.", "en": "And mothers used to send their small children to school with him, on their own.", "s": "Nawāl"}
+        ],
+        [
+          {"x": "كان يْرَوِّح السّاعة سَبْعة بِاللّيل، تَعْبان كْتير.", "tr": "kān yrawwiḥ is-sāʕa sabʕa bil-lēl, taʕbān ktīr.", "en": "He used to get home at seven in the evening, very tired.", "s": "Nawāl"},
+          {"x": "بَسّ ما كان يْزَعِّل حَدا أَبَدا.", "tr": "bass mā kān yzaʕʕil ḥada abadan.", "en": "But he never upset anyone.", "s": "Nawāl"},
+          {"x": "وْكان يْقول: النّاس مِش بَسّ رُكّاب. كُلّ واحَد عِنْدُه قُصّة.", "tr": "w-kān ygūl: in-nās mish bass rukkāb. kull wāḥad ʕindo guṣṣa.", "en": "And he used to say: people aren't just passengers. Everyone has a story.", "s": "Nawāl"}
+        ]
+      ],
+      "gloss": [
+        {"x": "اسْأَليني", "tr": "isʔalīni", "en": "ask me (to a woman)"},
+        {"x": "بِالتِّسْعينات", "tr": "bit-tisʕīnāt", "en": "in the nineties"},
+        {"x": "يْقوم قَبْل", "tr": "ygūm gabl", "en": "get up before (yʔūm ʔabl, said with g)"},
+        {"x": "الْفَجْر", "tr": "il-fajr", "en": "dawn"},
+        {"x": "يْطَلِّع أَوَّل باص", "tr": "yṭalliʕ awwal bāṣ", "en": "take the first bus out"},
+        {"x": "يا أُسْتاذ", "tr": "yā ustāz", "en": "here: sir"},
+        {"x": "الْكورة", "tr": "il-kōra", "en": "football"},
+        {"x": "السِّتّات", "tr": "is-sittāt", "en": "the women, the ladies"},
+        {"x": "الْخِتْيارِيّة", "tr": "il-khityāriyye", "en": "the old people"},
+        {"x": "الطُّلّاب", "tr": "iṭ-ṭullāb", "en": "the students"},
+        {"x": "مَصاري", "tr": "maṣāri", "en": "money"},
+        {"x": "الْإِمّهات", "tr": "il-ʔimmahāt", "en": "the mothers"},
+        {"x": "لَحالْهُم", "tr": "la-ḥālhum", "en": "on their own"},
+        {"x": "يْقول", "tr": "ygūl", "en": "say (yʔūl, said with g)"},
+        {"x": "رُكّاب", "tr": "rukkāb", "en": "passengers"},
+        {"x": "قُصّة", "tr": "guṣṣa", "en": "a story (ʔuṣṣa, said with g)"}
+      ],
+      "questions": [
+        {"q": "What time did he take the first bus out of Abdali?", "options": ["half past four", "half past five", "six"], "answer": 1},
+        {"q": "How did he speak to his passengers?", "options": ["He called each of them by name.", "He hardly spoke to them.", "He only spoke to the students."], "answer": 0},
+        {"q": "What did he do for the old people?", "options": ["He let them ride for free.", "He drove them home.", "He helped them get on the bus."], "answer": 2},
+        {"q": "What about students with no money?", "options": ["He made them get off.", "He let them ride for free.", "He lent them money."], "answer": 1},
+        {"q": "Why did mothers send their children with him on their own?", "options": ["They knew him and trusted him.", "There was no other bus.", "The school paid him."], "answer": 0},
+        {"q": "When did he get home?", "options": ["at five in the afternoon", "at nine at night", "at seven in the evening"], "answer": 2},
+        {"q": "What did he use to say about people?", "options": ["Passengers are always late.", "Everyone has a story.", "People talk too much."], "answer": 1}
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-07-d",
+      "title": "Teach, try, help",
+      "lines": [
+        {"x": "عَلَّمَتْني إِمّي أَطْبُخ.", "tr": "ʕallamatni immi aṭbukh.", "en": "My mother taught me to cook."},
+        {"x": "خَلَّصْت الشُّغْل السّاعة خَمْسة.", "tr": "khallaṣt ish-shughl is-sāʕa khamse.", "en": "I finished work at five."},
+        {"x": "بُكْرة رَح نْبَلِّش بَكّير.", "tr": "bukra raḥ nballish bakkīr.", "en": "Tomorrow we're going to start early."},
+        {"x": "كَمّْلي يا هالة، بَسْمَعِك.", "tr": "kammli yā Hāla, basmaʕik.", "en": "Go on, Hāla, I'm listening."},
+        {"x": "فَهِّمْني لَو سَمَحْت.", "tr": "fahhimni law samaḥt.", "en": "Explain it to me, please. (to a man)"},
+        {"x": "مين وَصَّلِك عَالْبيت؟", "tr": "mīn waṣṣalik ʕal-bēt?", "en": "Who gave you a lift home? (to a woman)"},
+        {"x": "حاوَلْنا نيجي بَدْري.", "tr": "ḥāwalna nīji badri.", "en": "We tried to come early."},
+        {"x": "قابَلْت الْمُديرة الْجْديدة الْيوم.", "tr": "ʔābalt il-mudīre il-jdīde il-yōm.", "en": "I met the new manager today."},
+        {"x": "عِنْدْها اجْتِماع بَعْد الضُّهْر.", "tr": "ʕindha ijtimāʕ baʕd iḍ-ḍuhr.", "en": "She has a meeting in the afternoon."},
+        {"x": "النّوم بَكّير صَعْب عَلَيّ.", "tr": "in-nōm bakkīr ṣaʕb ʕalayy.", "en": "Going to bed early is hard for me."}
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-07-tr",
+      "title": "My first job",
+      "intro": "A post about your first job.",
+      "lines": [
+        {"en": "My first job was in a small company.", "x": "شُغْلي الْأَوَّل كان بِشِرْكة زْغيرة.", "tr": "shughli il-ʔawwal kān bi-shirke zghīre.", "alts": ["أَوَّل شُغْل إِلي كان بِشِرْكة زْغيرة.", "شُغْلي الْأَوَّل كان بِشِرْكة صْغيرة."], "altsTr": ["awwal shughl ili kān bi-shirke zghīre.", "shughli il-ʔawwal kān bi-shirke ṣghīre."]},
+        {"en": "The manager taught me everything.", "x": "الْمُدير عَلَّمْني كُلّ إِشي.", "tr": "il-mudīr ʕallamni kull ishi.", "alts": ["الْمُديرة عَلَّمَتْني كُلّ إِشي.", "الْمُدير عَلَّمْني كُلّ شي."], "altsTr": ["il-mudīre ʕallamatni kull ishi.", "il-mudīr ʕallamni kull shī."]},
+        {"en": "I started at eight and finished at five.", "x": "كُنْت أَبَلِّش السّاعة تَمانْية، وْأَخَلِّص السّاعة خَمْسة.", "tr": "kunt aballish is-sāʕa tamānye, w-ʔakhalliṣ is-sāʕa khamse.", "alts": ["كُنْت أَبَلِّش السّاعة تَمانْية وْأَخَلِّص السّاعة خَمْسة.", "بَلَّشْت السّاعة تَمانْية، وْخَلَّصْت السّاعة خَمْسة.", "بَلَّشْت السّاعة تَمانْية وْخَلَّصْت السّاعة خَمْسة.", "كُنْت أَبَلِّش السّاعة تَمانْية، وْأَخَلِّص السّاعة خَمْسة.", "كُنْت بَبَلِّش السّاعة تَمانْية، وْبَخَلِّص السّاعة خَمْسة."], "altsTr": ["kunt aballish is-sāʕa tamānye w-ʔakhalliṣ is-sāʕa khamse.", "ballasht is-sāʕa tamānye, w-khallaṣt is-sāʕa khamse.", "ballasht is-sāʕa tamānye w-khallaṣt is-sāʕa khamse.", "kunt aballish is-sāʕa tamānye, w-ʔakhalliṣ is-sāʕa khamse.", "kunt baballish is-sāʕa tamānye, w-bakhalliṣ is-sāʕa khamse."]},
+        {"en": "I tried to learn the names of all the employees, and I decided to stay two years.", "x": "حاوَلْت أَعْرِف اسْم كُلّ مُوَظَّف، وْقَرَّرْت أَبْقى سِنْتين.", "tr": "ḥāwalt aʕrif ism kull muwaẓẓaf, w-ʔarrart abʔa sintēn.", "alts": ["حاوَلْت أَعْرِف اسْم كُلّ مُوَظَّف وْقَرَّرْت أَبْقى سِنْتين.", "حاوَلْت أَعْرِف أَسامي كُلّ الْمُوَظَّفين، وْقَرَّرْت أَبْقى سِنْتين.", "حاوَلْت أَعْرِف أَسامي كُلّ الْمُوَظَّفين وْقَرَّرْت أَبْقى سِنْتين."], "altsTr": ["ḥāwalt aʕrif ism kull muwaẓẓaf w-ʔarrart abʔa sintēn.", "ḥāwalt aʕrif asāmi kull il-muwaẓẓafīn, w-ʔarrart abʔa sintēn.", "ḥāwalt aʕrif asāmi kull il-muwaẓẓafīn w-ʔarrart abʔa sintēn."]},
+        {"en": "When I travelled, they gave me a week off.", "x": "لَمّا سافَرْت، أَعْطوني إِجازة أُسْبوع.", "tr": "lamma sāfart, aʕṭūni ijāze usbūʕ.", "alts": ["لَمّا سافَرْت أَعْطوني إِجازة أُسْبوع.", "لَمّا سافَرْت، عَطوني إِجازة أُسْبوع.", "أَعْطوني إِجازة أُسْبوع لَمّا سافَرْت."], "altsTr": ["lamma sāfart aʕṭūni ijāze usbūʕ.", "lamma sāfart, ʕaṭūni ijāze usbūʕ.", "aʕṭūni ijāze usbūʕ lamma sāfart."]}
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-07-b",
+      "title": "Nisrīn's working day",
+      "sents": [
+        {"x": "نِسْرين بِتِشْتْغِل بِشِرْكة زْغيرة بِعَمّان.", "tr": "Nisrīn bitishtghil bi-shirke zghīre bi-ʕammān.", "en": "Nisrīn works for a small company in Amman."},
+        {"x": "كُلّ يوم السّاعة تَمانْية بِتْحَضِّر الْمَكْتَب: بِتْرَتِّب الطّاوْلة، وْبِتِعْمَل قَهْوة.", "tr": "kull yōm is-sāʕa tamānye bitḥaḍḍir il-maktab: bitrattib iṭ-ṭāwla, w-bitiʕmal ʔahwe.", "en": "Every day at eight she gets the office ready: she tidies the desk and makes coffee."},
+        {"x": "الْمُدير بيجي السّاعة تِسْعة.", "tr": "il-mudīr bīji is-sāʕa tisʕa.", "en": "The manager comes at nine."},
+        {"x": "السّاعة عَشَرة عِنْدْهُم اجْتِماع، وِالْمُدير بِحْكي كْتير!", "tr": "is-sāʕa ʕashara ʕindhum ijtimāʕ, w-il-mudīr biḥki ktīr!", "en": "At ten they have a meeting, and the manager talks a lot!"},
+        {"x": "السّاعة وَحْدة بِتاكُل مَع صاحْبِتْها بِالْمَكْتَب.", "tr": "is-sāʕa waḥde bitākul maʕ ṣāḥbitha bil-maktab.", "en": "At one she eats with her friend in the office."},
+        {"x": "وْبِتْفَهِّم الْمُوَظَّفين الْجْداد الشُّغْل.", "tr": "w-bitfahhim il-muwaẓẓafīn il-jdād ish-shughl.", "en": "And she explains the work to the new employees."},
+        {"x": "بَعْدين نِسْرين بِتْحاوِل تْخَلِّص الشُّغْل قَبْل السّاعة أَرْبَعة.", "tr": "baʕdēn Nisrīn bitḥāwil tkhalliṣ ish-shughl ʔabl is-sāʕa arbaʕa.", "en": "Then Nisrīn tries to finish the work before four."},
+        {"x": "وْصاحْبِتْها بِالشُّغْل بِتْوَصِّلْها عَالْبيت بِسَيّارِتْها.", "tr": "w-ṣāḥbitha bish-shughl bitwaṣṣilha ʕal-bēt bi-sayyāritha.", "en": "And her friend from work gives her a lift home in her car."},
+        {"x": "نِسْرين بِتْقول: الشُّغْل مْنيح، بَسّ التَّعَب كْتير.", "tr": "Nisrīn bitʔūl: ish-shughl mnīḥ, bass it-taʕab ktīr.", "en": "Nisrīn says: the work is good, but it's very tiring."}
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-07-sc",
+      "title": "Lunch at Nawāl's",
+      "speaker": "Nawāl",
+      "brief": "You are Emma, at lunch at Nawāl's in as-Salt. She says g, like her brother. Talk to her as to a woman, and thank her for the food with yislamu īdēki.",
+      "turns": [
+        {
+          "npc": "أَهْلا وْسَهْلا يا إيمّا! الْبيت بيتِك.",
+          "npcEn": "Welcome, Emma! Make yourself at home.",
+          "tr": "ahla w-sahla yā Ēmma! il-bēt bētik.",
+          "intent": "Answer her welcome, and say her house is lovely.",
+          "accept": ["أَهْلين فيكي يا خالْتي! بيتِك حِلو كْتير.", "أَهْلين فيكي! الْبيت حِلو كْتير.", "أَهْلين فيكي يا خالْتي. بيتِك كْتير حِلو!"],
+          "acceptTr": ["ahlēn fīki yā khālti! bētik ḥilu ktīr.", "ahlēn fīki! il-bēt ḥilu ktīr.", "ahlēn fīki yā khālti. bētik ktīr ḥilu!"],
+          "require": [
+            {"label": "the reply to a welcome: ahlēn fīki", "type": "contains", "any": ["فيكي"]},
+            {"label": "to a woman: fīki, not fīk", "type": "none", "any": ["فيك"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "تْفَضَّلي، كُلي! لازِم تْجَرّْبي الْمَنْسَف. خُدي كَمان لَحْمة!",
+          "npcEn": "Go on, eat! You must try the mansaf. Have some more meat!",
+          "tr": "tfaḍḍali, kuli! lāzim tjarrbi il-mansaf. khudi kamān laḥme!",
+          "intent": "Thank her, and say you've eaten a lot and you're full.",
+          "accept": ["يِسْلَموا يا خالْتي، أَكَلْت كْتير وْأَنا شَبْعانة.", "شُكْرا كْتير، بَسّ أَنا شَبْعانة.", "يِسْلَموا، بَسّ شَبْعانة، أَكَلْت كْتير!"],
+          "acceptTr": ["yislamu yā khālti, akalt ktīr w-ʔana shabʕāne.", "shukran ktīr, bass ana shabʕāne.", "yislamu, bass shabʕāne, akalt ktīr!"],
+          "require": [
+            {"label": "full, a woman speaking: shabʕāne", "type": "contains", "any": ["شَبْعانة"]},
+            {"label": "thanks: yislamu, shukran", "type": "contains", "any": ["يِسْلَموا", "شُكْرا"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "لا، لا، ما بِصير! بَسّ شْوَيّ. إِنْتي ما أَكَلْتي إِشي!",
+          "npcEn": "No, no, that won't do! Just a little. You haven't eaten a thing!",
+          "tr": "la, la, mā biṣīr! bass shwayy. inti mā akalti ishi!",
+          "intent": "Take a little more, and thank her for the food with yislamu īdēki.",
+          "accept": ["طَيِّب، بَسّ شْوَيّ. يِسْلَموا إيديكي!", "ماشي، شْوَيّ كَمان. يِسْلَموا إيديكي، الْأَكِل زاكي كْتير.", "طَيِّب يا خالْتي. يِسْلَموا إيديكي!"],
+          "acceptTr": ["ṭayyib, bass shwayy. yislamu īdēki!", "māshi, shwayy kamān. yislamu īdēki, il-ʔakil zāki ktīr.", "ṭayyib yā khālti. yislamu īdēki!"],
+          "require": [
+            {"label": "thanks for the food: yislamu īdēki", "type": "contains", "any": ["إيديكي"]},
+            {"label": "to a woman: īdēki, not īdēk", "type": "none", "any": ["إيديك"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "صَحْتين! نَبيل قالّي إِنُّه إِنْتي بِتِشْتِغْلي بِعِيادة. شو بِتِعْمَلي هُناك؟",
+          "npcEn": "Enjoy it! Nabīl told me you work at a clinic. What do you do there?",
+          "tr": "ṣaḥtēn! Nabīl galli inno inti bitishtighli bi-ʕiyāde. shū bitiʕmali honāk?",
+          "intent": "Say what you do at the clinic: who you help and what you try to do. Use a Form II or III verb.",
+          "accept": ["بَساعِد النّاس يِمْشوا، وْبَعَلِّمْهُم رِياضة.", "بَحاوِل أَساعِد كُلّ واحَد يِمْشي مْنيح.", "بَعَلِّم النّاس رِياضة، وْبَساعِدْهُم يِمْشوا مْنيح."],
+          "acceptTr": ["basāʕid in-nās yimshu, w-baʕallimhum riyāḍa.", "baḥāwil asāʕid kull wāḥad yimshi mnīḥ.", "baʕallim in-nās riyāḍa, w-basāʕidhum yimshu mnīḥ."],
+          "require": [
+            {"label": "a Form II or III verb: basāʕid, baḥāwil, baʕallim", "type": "contains", "any": ["بَساعِد", "بَحاوِل", "بَعَلِّم", "بَعَلِّمْهُم", "بَساعِدْهُم", "بْساعِد", "بْحاوِل", "بْعَلِّم", "بِساعِد", "بِحاوِل"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "يا سَلام! وْبِتِحْكي عَرَبي مْنيح. مين عَلَّمِك؟",
+          "npcEn": "How lovely! And you speak good Arabic. Who taught you?",
+          "tr": "yā salām! w-bitiḥki ʕarabi mnīḥ. mīn ʕallamik?",
+          "intent": "Say who taught you: Umm Ṭāriq and Līna, and the people at the clinic.",
+          "accept": ["إِمّ طارِق وْلينا عَلَّموني، وِالنّاس بِالْعِيادة كَمان.", "عَلَّموني إِمّ طارِق وْلينا، وْكَمان النّاس بِالْعِيادة.", "إِمّ طارِق عَلَّمَتْني كْتير، وْلينا كَمان، وِالنّاس بِالْعِيادة."],
+          "acceptTr": ["Imm Ṭāriʔ w-Līna ʕallamūni, w-in-nās bil-ʕiyāde kamān.", "ʕallamūni Imm Ṭāriʔ w-Līna, w-kamān in-nās bil-ʕiyāde.", "Imm Ṭāriʔ ʕallamatni ktīr, w-Līna kamān, w-in-nās bil-ʕiyāde."],
+          "require": [
+            {"label": "taught me: ʕallamūni, ʕallamatni", "type": "contains", "any": ["عَلَّموني", "عَلَّمَتْني"]},
+            {"label": "Umm Ṭāriq", "type": "contains", "any": ["طارِق"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "خُدي هادا مَعِك: زيت مِن أَرْض إِمّي.",
+          "npcEn": "Take this with you: oil from my mother's land.",
+          "tr": "khudi hāda maʕik: zēt min arḍ immi.",
+          "intent": "Thank her, ask why she went to the trouble (lēsh taʕʕabti ḥālik?), and say you'll give some to Umm Ṭāriq.",
+          "accept": ["يِسْلَموا إيديكي! ليش تَعَّبْتي حالِك؟ رَح أَعْطي إِمّ طارِق شْوَيّ.", "شُكْرا كْتير يا خالْتي! ليش تَعَّبْتي حالِك؟ رَح أَعْطي شْوَيّ لَإِمّ طارِق.", "يِسْلَموا! ليش تَعَّبْتي حالِك؟ وْرَح أَعْطي إِمّ طارِق شْوَيّ."],
+          "acceptTr": ["yislamu īdēki! lēsh taʕʕabti ḥālik? raḥ aʕṭi Imm Ṭāriʔ shwayy.", "shukran ktīr yā khālti! lēsh taʕʕabti ḥālik? raḥ aʕṭi shwayy la-ʔImm Ṭāriʔ.", "yislamu! lēsh taʕʕabti ḥālik? w-raḥ aʕṭi Imm Ṭāriʔ shwayy."],
+          "require": [
+            {"label": "thanks: yislamu, shukran", "type": "contains", "any": ["يِسْلَموا", "شُكْرا"]},
+            {"label": "you went to the trouble: taʕʕabti", "type": "contains", "any": ["تَعَّبْتي"]},
+            {"label": "Umm Ṭāriq", "type": "contains", "any": ["طارِق"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "وَلَو يا حَبيبْتي! يَلّا، الطَّريق طَويل. سَلّْميلي عَلى إِمّ طارِق، وِارْجَعي زورينا!",
+          "npcEn": "Not at all, love! Off you go, it's a long way. Give my love to Umm Ṭāriq, and come and see us again!",
+          "tr": "walaw yā ḥabībti! yalla, iṭ-ṭarīg ṭawīl. sallmīli ʕala Imm Ṭārig, w-irjaʕi zūrīna!",
+          "intent": "Say you will, thank her for everything, and say goodbye.",
+          "accept": ["أَكيد، رَح أَرْجَع! شُكْرا عَلى كُلّ إِشي. مَع السَّلامة يا خالْتي.", "أَكيد! يِسْلَموا عَلى كُلّ إِشي، مَع السَّلامة.", "أَكيد! شُكْرا كْتير عَالْغَدا، وْمَع السَّلامة."],
+          "acceptTr": ["akīd, raḥ arjaʕ! shukran ʕala kull ishi. maʕ is-salāme yā khālti.", "akīd! yislamu ʕala kull ishi, maʕ is-salāme.", "akīd! shukran ktīr ʕal-ghada, w-maʕ is-salāme."],
+          "require": [
+            {"label": "thanks: shukran, yislamu", "type": "contains", "any": ["شُكْرا", "يِسْلَموا"]},
+            {"label": "goodbye: maʕ is-salāme", "type": "contains", "any": ["السَّلامة", "باي"]}
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-07-k",
+      "title": "Work",
+      "brief": "Answer Khālid, Mona, Līna, Hāla and Ṭāriq about work, then answer a manager (a man) at a job interview and ask him about the hours. Use Form II and III verbs and the work words. Two or three sentences each.",
+      "prompts": [
+        {
+          "x": "شو شُغْلِك؟ وْشو كان شُغْلِك الْأَوَّل؟",
+          "tr": "shū shughlik? w-shū kān shughlik il-ʔawwal?",
+          "en": "What's your job? And what was your first job? (to a woman)",
+          "s": "Khālid",
+          "hints": ["أَنا ...", "شُغْلي الْأَوَّل كان ..."],
+          "hintsTr": ["ana ...", "shughli il-ʔawwal kān ..."],
+          "model": [{"x": "أَنا مْعَلّْمة بِمَدْرَسة. شُغْلي الْأَوَّل كان بِقَهْوة زْغيرة، لَمّا كُنْت طالْبة.", "tr": "ana mʕallme bi-madrase. shughli il-ʔawwal kān bi-ʔahwe zghīre, lamma kunt ṭālbe.", "en": "I'm a teacher at a school. My first job was in a small café, when I was a student."}],
+          "model2": [{"x": "بَشْتْغِل بِشِرْكة كْبيرة. شُغْلي الْأَوَّل كان بِدُكّان أَبوي.", "tr": "bashtghil bi-shirke kbīre. shughli il-ʔawwal kān bi-dukkān abūy.", "en": "I work for a big company. My first job was in my father's shop."}]
+        },
+        {
+          "x": "احْكيلي عَن يوم شُغْل عادي، مِن الصُّبْح لَلْمَسا.",
+          "tr": "iḥkīli ʕan yōm shughl ʕādi, min iṣ-ṣubḥ lal-masa.",
+          "en": "Tell me about a normal working day, from morning to evening.",
+          "s": "Mona",
+          "hints": ["بَبَلِّش السّاعة ...", "بَخَلِّص السّاعة ..."],
+          "hintsTr": ["baballish is-sāʕa ...", "bakhalliṣ is-sāʕa ..."],
+          "model": [{"x": "بَصْحى السّاعة سَبْعة، وْبَبَلِّش الشُّغْل السّاعة تِسْعة. السّاعة عَشَرة عِنْدي اجْتِماع. بَخَلِّص السّاعة خَمْسة، وْبَرَوِّح عَالْبيت.", "tr": "baṣḥa is-sāʕa sabʕa, w-baballish ish-shughl is-sāʕa tisʕa. is-sāʕa ʕashara ʕindi ijtimāʕ. bakhalliṣ is-sāʕa khamse, w-barawwiḥ ʕal-bēt.", "en": "I get up at seven, and I start work at nine. At ten I have a meeting. I finish at five, and I go home."}],
+          "model2": [{"x": "بَبَلِّش بَكّير، السّاعة سَبْعة. بَحاوِل أَخَلِّص كُلّ إِشي قَبْل الْعَصْر.", "tr": "baballish bakkīr, is-sāʕa sabʕa. baḥāwil akhalliṣ kull ishi ʔabl il-ʕaṣr.", "en": "I start early, at seven. I try to finish everything before the late afternoon."}]
+        },
+        {
+          "x": "مين عَلَّمِك كْتير، بِالشُّغْل أَو بِالْمَدْرَسة؟",
+          "tr": "mīn ʕallamik ktīr, bish-shughl aw bil-madrase?",
+          "en": "Who taught you a lot, at work or at school? (to a woman)",
+          "s": "Līna",
+          "hints": ["... عَلَّمْني كْتير.", "... عَلَّمَتْني كْتير."],
+          "hintsTr": ["... ʕallamni ktīr.", "... ʕallamatni ktīr."],
+          "model": [{"x": "مُديرْتي الْأولى عَلَّمَتْني كْتير. كانَت تْفَهِّمْني كُلّ إِشي بِصَبْر.", "tr": "mudīrti il-ʔūla ʕallamatni ktīr. kānat tfahhimni kull ishi bi-ṣabr.", "en": "My first manager taught me a lot. She used to explain everything to me patiently."}],
+          "model2": [{"x": "أَبوي عَلَّمْني كْتير. عَلَّمْني أَسوق، وْأَصَلِّح السَّيّارة.", "tr": "abūy ʕallamni ktīr. ʕallamni asūʔ, w-ʔaṣalliḥ is-sayyāra.", "en": "My father taught me a lot. He taught me to drive, and to fix the car."}]
+        },
+        {
+          "x": "شو بِدِّك تْغَيّْري بِشُغْلِك؟",
+          "tr": "shū biddik tghayyri bi-shughlik?",
+          "en": "What would you like to change in your work? (to a woman)",
+          "s": "Hāla",
+          "hints": ["بِدّي أَغَيِّر ..."],
+          "hintsTr": ["biddi aghayyir ..."],
+          "model": [{"x": "بِدّي أَغَيِّر الدَّوام. بَبَلِّش بَكّير كْتير، وْبِدّي أَبَلِّش السّاعة تِسْعة.", "tr": "biddi aghayyir id-dawām. baballish bakkīr ktīr, w-biddi aballish is-sāʕa tisʕa.", "en": "I'd like to change the hours. I start very early, and I'd like to start at nine."}],
+          "model2": [{"x": "بِدّي أَغَيِّر الْمَكْتَب. مَكْتَبي زْغير، وْما في شُبّاك.", "tr": "biddi aghayyir il-maktab. maktabi zghīr, w-mā fī shubbāk.", "en": "I'd like to change offices. My office is small, and there's no window."}]
+        },
+        {
+          "x": "سافَرْتي مَرّة عَشان الشُّغْل؟ لَوين؟",
+          "tr": "sāfarti marra ʕashān ish-shughl? la-wēn?",
+          "en": "Have you ever travelled for work? Where to? (to a woman)",
+          "s": "Ṭāriq",
+          "hints": ["آه، سافَرْت عَلى ...", "لَأ، ما سافَرْت ..."],
+          "hintsTr": ["ā, sāfart ʕala ...", "laʔ, mā sāfart ..."],
+          "model": [{"x": "آه، سافَرْت عَلى لَنْدَن مَرّة، عَشان اجْتِماع كْبير. كان فيه تَعَب، بَسّ كان حِلو.", "tr": "ā, sāfart ʕala Landan marra, ʕashān ijtimāʕ kbīr. kān fī taʕab, bass kān ḥilu.", "en": "Yes, I travelled to London once, for a big meeting. It was tiring, but it was nice."}],
+          "model2": [{"x": "لَأ، ما سافَرْت أَبَدا عَشان الشُّغْل. بَشْتْغِل بِعَمّان بَسّ.", "tr": "laʔ, mā sāfart abadan ʕashān ish-shughl. bashtghil bi-ʕammān bass.", "en": "No, I've never travelled for work. I only work in Amman."}]
+        },
+        {
+          "x": "أَهْلين، تْفَضَّلي اقْعُدي. شو بِتِقْدَري تِعْمَلي؟",
+          "tr": "ahlēn, tfaḍḍali iʔʕudi. shū bitiʔdari tiʕmali?",
+          "en": "Hello, please sit down. What can you do? (say what you can do, then ask him about the hours)",
+          "s": "Manager",
+          "hints": ["بَقْدَر ...", "بَعْرِف ...", "شو الدَّوام، لَو سَمَحْت؟"],
+          "hintsTr": ["baʔdar ...", "baʕrif ...", "shū id-dawām, law samaḥt?"],
+          "model": [{"x": "بَحْكي عَرَبي شْوَيّ، وْبَقْدَر أَرَتِّب الْمَكْتَب وْأَساعِد الْمُدير. شو الدَّوام، لَو سَمَحْت؟", "tr": "baḥki ʕarabi shwayy, w-baʔdar arattib il-maktab w-ʔasāʕid il-mudīr. shū id-dawām, law samaḥt?", "en": "I speak a little Arabic, and I can keep the office in order and help the manager. What are the hours, please?"}],
+          "model2": [{"x": "بَعْرِف أَسوق، وْبَقْدَر أَساعِد بِالْمَكْتَب. الدَّوام مِن إيمْتى لَإيمْتى؟", "tr": "baʕrif asūʔ, w-baʔdar asāʕid bil-maktab. id-dawām min ēmta la-ʔēmta?", "en": "I can drive, and I can help in the office. What are the hours, from when till when?"}]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-07-w1",
+      "title": "Reply to Nawāl",
+      "prompt": "Reply to Nawāl's voice note: thank her, say who is coming with you and what you will bring, and ask what time to arrive.",
+      "minWords": 50,
+      "maxWords": 80,
+      "plan": ["Say hello to Nawāl", "Thank her: yislamu", "Who is coming: raḥ nīji ...", "What you will bring: raḥ ajīb ...", "Ask the time: is-sāʕa kam ...?", "Say goodbye"],
+      "checks": [
+        {"label": "thanks: yislamu, shukran", "type": "contains", "any": ["يِسْلَموا", "شُكْرا"]},
+        {"label": "who is coming: nīji, jāyīn", "type": "contains", "any": ["نيجي", "جايين", "جاي", "جاية", "بيجي", "بيجوا", "بِنيجي"]},
+        {"label": "what you'll bring: ajīb", "type": "contains", "any": ["أَجيب", "بَجيب", "نْجيب", "بِنْجيب"]},
+        {"label": "what time: kam, ēmta", "type": "contains", "any": ["كَم", "إيمْتى"]},
+        {"label": "a question", "type": "question"}
+      ],
+      "model": "مَرْحَبا يا خالْتي نَوال! يِسْلَموا عَالْفويس الْحِلو. رَح نيجي يوم الْجُمْعة: أَبو طارِق وْطارِق وْجود وْأَنا. جود كْتير مَبْسوطة، وْبِدّْها تِطْلَع الدَّرَج الطَّويل. بَعْرِف إِنُّه قُلْتي لا تْجيبوا إِشي، بَسّ أَنا رَح أَجيب حَلَوِيّات مِن عَمّان. إِمّ طارِق بِتْسَلِّم عَليكي كْتير. السّاعة كَم لازِم نوصَل؟ مُمْكِن نيجي السّاعة تْنَعْش؟ يَلّا، بَشوفِك يوم الْجُمْعة!",
+      "modelTr": "marḥaba yā khālti Nawāl! yislamu ʕal-fōys il-ḥilu. raḥ nīji yōm il-jumʕa: Abu Ṭāriʔ w-Ṭāriʔ w-Jūd w-ʔana. Jūd ktīr mabsūṭa, w-biddha tiṭlaʕ id-daraj iṭ-ṭawīl. baʕrif inno ʔulti la tjību ishi, bass ana raḥ ajīb ḥalawiyyāt min ʕammān. Imm Ṭāriʔ bitsallim ʕalēki ktīr. is-sāʕa kam lāzim nūṣal? mumkin nīji is-sāʕa tnaʕsh? yalla, bashūfik yōm il-jumʕa!"
+    },
+    {
+      "id": "a2-07-w2",
+      "title": "A working day in my family",
+      "prompt": "Describe the working day of someone in your family, now or in the past: when they got up, where they worked, what they did, and when they came home.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["Who and where: ... kān yishtghil bi-...", "The morning: kān yʔūm is-sāʕa ...", "The work: kān yballish ..., kān yṣalliḥ ...", "The people: il-mudīr ...", "The end of the day: kān ykhalliṣ is-sāʕa ...", "One thing they taught you: ʕallamni ..."],
+      "checks": [
+        {"label": "a Form II or III verb: yballish, ykhalliṣ, ysāʕid", "type": "contains", "any": ["يْبَلِّش", "يْخَلِّص", "يْصَلِّح", "يْعَلِّمْني", "يْعَلِّم", "يْحَضِّر", "يْرَتِّب", "يْساعِد", "يْحاوِل", "بِبَلِّش", "بِخَلِّص", "بِصَلِّح", "بِحَضِّر", "بِساعِد", "بِحاوِل", "بِتْبَلِّش", "بِتْخَلِّص", "بِتْحَضِّر", "بِتْساعِد", "بِتْحاوِل", "تْبَلِّش", "تْخَلِّص", "تْحَضِّر", "تْساعِد", "تْحاوِل", "بَلَّش", "خَلَّص", "ساعَد", "حاوَل", "عَلَّمْني", "عَلَّمَتْني"]},
+        {"label": "work: shughl, shirke, il-mudīr", "type": "contains", "any": ["الشُّغْل", "شُغْل", "شُغْلُه", "شُغْلْها", "الدَّوام", "دَوامُه", "بِشِرْكة", "شِرْكة", "الشِّرْكة", "الْمَكْتَب", "الْمُدير", "مُدير"]},
+        {"label": "a time: is-sāʕa", "type": "contains", "any": ["السّاعة"]},
+        {"label": "at least six sentences", "type": "minSentences", "n": 6}
+      ],
+      "model": "جِدّو كان يِشْتْغِل بِشِرْكة باصات بِبْريسْتول. كان يْقوم السّاعة خَمْسة الصُّبْح، وْيِشْرَب شاي، وْيْروح عَالشُّغْل بِالْبِسْكْليت. كان يْبَلِّش السّاعة سِتّة، وْيْصَلِّح الْباصات الْخَرْبانة. الْمُدير كان يْحِبُّه كْتير، لَإِنُّه كان شاطِر وْيِشْتْغِل بْسُرْعة. السّاعة أَرْبَعة كان يْخَلِّص، وْيِرْجَع عَالْبيت تَعْبان. بِالشِّتا كان الشُّغْل صَعْب كْتير، لَإِنُّه الْجَوّ بارِد. يوم السَّبْت كان ياخُد إِجازة، وْيِلْعَب مَعي بِالْحَديقة. بَعْد الْعَشا كان يْعَلِّمْني أَصَلِّح الْبِسْكْليت. ما كان يْحِبّ يِحْكي كْتير عَن الشُّغْل، بَسّ كان يْقول دايْما: الشُّغْل الْمْنيح بِدُّه صَبْر. وْهَسّا أَنا كَمان بَصَلِّح الْبِسْكْليت لَحالي، زَيّ جِدّو.",
+      "modelTr": "jiddo kān yishtghil bi-shirkit bāṣāt bi-Brīstōl. kān yʔūm is-sāʕa khamse iṣ-ṣubḥ, w-yishrab shāy, w-yrūḥ ʕash-shughl bil-bisklēt. kān yballish is-sāʕa sitte, w-yṣalliḥ il-bāṣāt il-kharbāne. il-mudīr kān yḥibbo ktīr, laʔinno kān shāṭir w-yishtghil bsurʕa. is-sāʕa arbaʕa kān ykhalliṣ, w-yirjaʕ ʕal-bēt taʕbān. bish-shita kān ish-shughl ṣaʕb ktīr, laʔinno il-jaww bārid. yōm is-sabt kān yākhud ijāze, w-yilʕab maʕi bil-ḥadīʔa. baʕd il-ʕasha kān yʕallimni aṣalliḥ il-bisklēt. mā kān yḥibb yiḥki ktīr ʕan ish-shughl, bass kān yʔūl dāyman: ish-shughl il-mnīḥ biddo ṣabr. w-hassa ana kamān baṣalliḥ il-bisklēt la-ḥāli, zayy jiddo."
+    }
+  ],
+  "test": [
+    {"lesson": "a2-07-l1", "kind": "choose", "q": "He's making dinner.", "options": ["بِحَضَّر الْعَشا.", "بِحَضِّر الْعَشا.", "حَضَّر الْعَشا."], "optionsTr": ["biḥaḍḍar il-ʕasha.", "biḥaḍḍir il-ʕasha.", "ḥaḍḍar il-ʕasha."], "answer": 1, "why": "Present: i before the last letter, biḥaḍḍir."},
+    {"lesson": "a2-07-l1", "kind": "gap", "q": "يا وْلاد، ___ الْغُرْفة! (رَتَّب)", "qTr": "yā wlād, ___ il-ghurfe! (rattab)", "x": "رَتّْبوا", "tr": "rattbu", "en": "Children, tidy the room!", "why": "To two or more: rattbu."},
+    {"lesson": "a2-07-l1", "kind": "type", "en": "She taught her daughter to cook.", "x": "عَلَّمَت بِنْتْها تِطْبُخ.", "tr": "ʕallamat bintha tiṭbukh.", "why": "She taught: ʕallamat; then tiṭbukh, with no b-."},
+    {"lesson": "a2-07-l1", "kind": "fix", "bad": "بَلَّشْت بَشْتْغِل السّاعة سَبْعة.", "badTr": "ballasht bashtghil is-sāʕa sabʕa.", "x": "بَلَّشْت أَشْتْغِل السّاعة سَبْعة.", "tr": "ballasht ashtghil is-sāʕa sabʕa.", "en": "I started working at seven.", "why": "After ballash, no b-: ashtghil."},
+    {"lesson": "a2-07-l1", "kind": "order", "en": "We decided to stay at home.", "x": "قَرَّرْنا نِبْقى بِالْبيت", "tr": "ʔarrarna nibʔa bil-bēt"},
+    {"lesson": "a2-07-l2", "kind": "choose", "q": "What did the friend do yesterday?", "x": "صاحْبي ضَحَّكْني كْتير مْبارِح.", "tr": "ṣāḥbi ḍaḥḥakni ktīr mbāriḥ.", "options": ["He upset me.", "He made me laugh a lot.", "He tired me out."], "answer": 1, "why": "ḍaḥḥakni = he made me laugh."},
+    {"lesson": "a2-07-l2", "kind": "gap", "q": "مين ___ عَالْعِيادة الْيوم؟ (وَصَّل)", "qTr": "mīn ___ ʕal-ʕiyāde il-yōm? (waṣṣal)", "x": "وَصَّلِك", "tr": "waṣṣalik", "en": "Who gave you a lift to the clinic today? (to a woman)", "why": "waṣṣal + -ik: took you (a woman)."},
+    {"lesson": "a2-07-l2", "kind": "type", "en": "Bring the chairs in. (to a man)", "x": "دَخِّل الْكَراسي.", "tr": "dakhkhil il-karāsi.", "why": "Bring in, to a man: dakhkhil."},
+    {"lesson": "a2-07-l2", "kind": "fix", "bad": "فِهِمْني، شو يَعْني هادا؟", "badTr": "fihimni, shū yaʕni hāda?", "x": "فَهِّمْني، شو يَعْني هادا؟", "tr": "fahhimni, shū yaʕni hāda?", "en": "Explain to me, what does this mean? (to a man)", "why": "Explain to me: fahhimni."},
+    {"lesson": "a2-07-l2", "kind": "order", "en": "She introduced me to her sister.", "x": "عَرَّفَتْني عَلى أُخْتْها", "tr": "ʕarrafatni ʕala ukhtha"},
+    {"lesson": "a2-07-l3", "kind": "choose", "q": "They tried to help.", "options": ["حاوَلوا بِساعْدوا.", "حاوَل يْساعِد.", "حاوَلوا يْساعْدوا."], "optionsTr": ["ḥāwalu bisāʕdu.", "ḥāwal ysāʕid.", "ḥāwalu ysāʕdu."], "answer": 2, "why": "ḥāwalu + ysāʕdu, with no b-."},
+    {"lesson": "a2-07-l3", "kind": "gap", "q": "___ يا خالِد، ما شُفْتَك! (سامَح)", "qTr": "___ yā Khālid, mā shuftak! (sāmaḥ)", "x": "سامِحْني", "tr": "sāmiḥni", "en": "Sorry, Khālid, I didn't see you!", "why": "To a man: sāmiḥni."},
+    {"lesson": "a2-07-l3", "kind": "type", "en": "I met the neighbours.", "x": "قابَلْت الْجيران.", "tr": "ʔābalt il-jīrān.", "why": "ʔābal, with no maʕ."},
+    {"lesson": "a2-07-l3", "kind": "fix", "bad": "قابَلْت مَع أَبوها مْبارِح.", "badTr": "ʔābalt maʕ abūha mbāriḥ.", "x": "قابَلْت أَبوها مْبارِح.", "tr": "ʔābalt abūha mbāriḥ.", "en": "I met her father yesterday.", "why": "ʔābal takes no maʕ."},
+    {"lesson": "a2-07-l3", "kind": "choose", "q": "Why is she saying sorry to Mona?", "x": "سامْحيني يا مُنى، نْسيت أَرِنّ عَليكي.", "tr": "sāmḥīni yā Mona, nsīt arinn ʕalēki.", "options": ["She forgot to ring her.", "She was late.", "She lost her phone."], "answer": 0, "why": "nsīt arinn ʕalēki = I forgot to ring you."},
+    {"lesson": "a2-07-l3", "kind": "order", "en": "Try to come at six. (to a woman)", "x": "حاوْلي تيجي السّاعة سِتّة", "tr": "ḥāwli tīji is-sāʕa sitte"},
+    {"lesson": "a2-07-l4", "kind": "choose", "q": "I have a meeting at eleven.", "options": ["عِنْدي إِجازة السّاعة حْدَعْش.", "عِنْدي اجْتِماع السّاعة حْدَعْش.", "عِنْدي مَكْتَب السّاعة حْدَعْش."], "optionsTr": ["ʕindi ijāze is-sāʕa ḥdaʕsh.", "ʕindi ijtimāʕ is-sāʕa ḥdaʕsh.", "ʕindi maktab is-sāʕa ḥdaʕsh."], "answer": 1, "why": "A meeting: ijtimāʕ."},
+    {"lesson": "a2-07-l4", "kind": "gap", "q": "___ حِلو، بَسّ الصّوت ضْعيف.", "qTr": "___ ḥilu, bass iṣ-ṣōt ḍʕīf.", "x": "التَّسْجيل", "tr": "it-tasjīl", "en": "The recording is nice, but the sound is weak.", "why": "The recording: it-tasjīl."},
+    {"lesson": "a2-07-l4", "kind": "type", "en": "My mother is the manager of a big company.", "x": "إِمّي مُديرِة شِرْكة كْبيرة.", "tr": "immi mudīrit shirke kbīre.", "alts": ["إِمّي مُديرة بِشِرْكة كْبيرة."], "altsTr": ["immi mudīre bi-shirke kbīre."], "why": "Manager of: mudīrit, before the noun."},
+    {"lesson": "a2-07-l4", "kind": "fix", "bad": "سَفَر مَع الْعيلة حِلو.", "badTr": "safar maʕ il-ʕēle ḥilu.", "x": "السَّفَر مَع الْعيلة حِلو.", "tr": "is-safar maʕ il-ʕēle ḥilu.", "en": "Travelling with the family is nice.", "why": "In general: is-safar, with il-."},
+    {"lesson": "a2-07-l4", "kind": "choose", "q": "How long was her leave?", "x": "أَخْدَت إِجازة أُسْبوعين، وْسافَرَت عَلى بْريطانْيا.", "tr": "akhdat ijāze usbūʕēn, w-sāfarat ʕala Brīṭānya.", "options": ["a week", "a month", "two weeks"], "answer": 2, "why": "usbūʕēn = two weeks."},
+    {"lesson": "a2-07-l4", "kind": "order", "en": "The employees have a meeting at nine.", "x": "الْمُوَظَّفين عِنْدْهُم اجْتِماع السّاعة تِسْعة", "tr": "il-muwaẓẓafīn ʕindhum ijtimāʕ is-sāʕa tisʕa"}
+  ]
+}

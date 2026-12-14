@@ -18,7 +18,7 @@
   function nfc(x) { return String(x).normalize('NFC').toLowerCase().replace(/[.!?\u00a1\u00bf]/g, '').trim(); }
   function bare(x) { return nfc(x).normalize('NFD').replace(/[\u0300-\u0302\u0308]/g, ''); }
   function formNote(C, r) {
-    var is = ' ("' + r.form + '" is a form of this verb)'; if (/^(ru|ar)$/.test(D.lang.code)) return is;
+    var is = ' ("' + r.form + '" is a form of this verb)'; if (/^(ru|ar|lev)$/.test(D.lang.code)) return is;
     var q = nfc(r.form), all = [r.inf]; try { C.tables(r.inf).forEach(function (t) { t.rows.forEach(function (w) { all = all.concat(String(w[1]).split(/\s*[,\/]\s*/)); }); }); } catch (e) { return is; }
     if (all.some(function (x) { return (' ' + nfc(x) + ' ').indexOf(' ' + q + ' ') >= 0 || D.lang.verbForms && D.lang.verbForms(x).some(function (z) { return nfc(z) === q; }); })) return is;
     var near = all.map(function (x) { return nfc(x).split(' ').filter(function (w) { return bare(w) === bare(q); })[0]; }).filter(Boolean)[0];

@@ -27,7 +27,7 @@
     }
   };
   Desk.lite = function (o) {
-    var T = o.text, idx = null, base = '../../' + o.app + '/data/';
+    var T = o.text, idx = null, base = o.dataBase || '../../' + o.app + '/data/';
     function bareW(s) { return o.bare ? o.bare(s) : T.bare ? T.bare(s) : T.loose ? T.loose(s) : String(s).toLowerCase(); }
     function fold(s) { s = String(s == null ? '' : s).replace(PUNCT, ' ').replace(/\s+/g, ' ').trim(); return (T.strip ? T.strip(s) : T.fold ? T.fold(s) : s).toLowerCase().replace(/[’‘`´ʼ]/g, "'"); }
     function looseAll(s) { return String(s).split(/\s+/).map(bareW).join(' '); }
@@ -79,7 +79,7 @@
     function build() {
       idx = { form: Object.create(null), list: [] };
       function add(form, ref) { if (!form) return; var k = bareW(fold(form)); (idx.form[k] = idx.form[k] || []).push(ref); }
-      (window[o.glob + '_VERBS'] || []).forEach(function (v) {
+      (window[(o.dataGlob || o.glob) + '_VERBS'] || []).forEach(function (v) {
         var head = v.v || v.inf, e = { x: head, en: /^to /.test(v.en) ? v.en : 'to ' + v.en, verb: v, r: v.r || v.rank || 9999 }; idx.list.push(e); add(head, { e: e });
         (function walk(node, path) {
           if (!node) return;
@@ -88,7 +88,7 @@
           Object.keys(node).forEach(function (k) { walk(node[k], path.concat(k)); });
         })(v.f || { pres: v.pres, past: v.past, imp: v.imp, fut: v.fut, ptc: v.ptc, adv: v.adv }, []);
       });
-      (window[o.glob + '_WORDS'] || []).forEach(function (w) { var x = w[o.code], e = { x: x, en: w.en, word: w, r: w.r || 9999 }; idx.list.push(e); add(x, { e: e }); x.split(' ').length === 2 && add(x.split(' ')[1], { e: e }); ['pl', 'f', 'fem', 'mpl', 'fpl', 'gs', 'dim'].forEach(function (k) { if (typeof w[k] === 'string') add(w[k], { e: e, path: [k] }); }); });
+      (window[(o.dataGlob || o.glob) + '_WORDS'] || []).forEach(function (w) { var x = w[o.code], e = { x: x, en: w.en, word: w, r: w.r || 9999 }; idx.list.push(e); add(x, { e: e }); x.split(' ').length === 2 && add(x.split(' ')[1], { e: e }); ['pl', 'f', 'fem', 'mpl', 'fpl', 'gs', 'dim'].forEach(function (k) { if (typeof w[k] === 'string') add(w[k], { e: e, path: [k] }); }); });
       if (o.extra) o.extra(idx, add);
       return idx;
     }

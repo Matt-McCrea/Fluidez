@@ -130,7 +130,7 @@
   /* the text of an option or a line: no Latin spelling in brackets beside Russian or Arabic letters; Arabic with its Latin beside it gives two */
   function views(s) {
     s = plain(s).replace(/_{2,}/g, ' ');
-    if (/^(ru|ar)$/.test(D.lang.code)) s = s.replace(/\(([^()]*)\)/g, function (m, x) { return /[A-Za-z]/.test(x) && !/[Ѐ-ӿ؀-ۿ]/.test(x) ? ' ' : m; });
+    if (/^(ru|ar|lev)$/.test(D.lang.code)) s = s.replace(/\(([^()]*)\)/g, function (m, x) { return /[A-Za-z]/.test(x) && !/[Ѐ-ӿ؀-ۿ]/.test(x) ? ' ' : m; });
     if (D.lang.code === 'ar' && /[؀-ۿ]/.test(s) && /[A-Za-z]/.test(s)) return [s.replace(/[A-Za-zÀ-ɏḀ-ỿʾʿ'-]+/g, ' '), s.replace(/[؀-ۿ]+/g, ' ')];
     return [s];
   }
@@ -169,7 +169,7 @@
   function mistakes(c) {
     if (!c) return []; var l = mistOf.get(c); if (l) return l; l = []; mistOf.set(c, l);
     function chooseIt(it) {
-      var o = it.options || [], a = typeof it.answer === 'number' ? it.answer : o.indexOf(it.answer); if (!it.why || o.length < 2 || !o[a] || (D.optLang ? D.optLang(o.map(String)) !== 'x' : /^(ru|ar)$/.test(D.lang.code) && !o.every(function (w) { return /[\u0400-\u04ff\u0600-\u06ff]/.test(w); }))) return;
+      var o = it.options || [], a = typeof it.answer === 'number' ? it.answer : o.indexOf(it.answer); if (!it.why || o.length < 2 || !o[a] || (D.optLang ? D.optLang(o.map(String)) !== 'x' : /^(ru|ar|lev)$/.test(D.lang.code) && !o.every(function (w) { return /[\u0400-\u04ff\u0600-\u06ff]/.test(w); }))) return;
       var q = String(it.q || ''), gap = /_{3,}/.test(q) ? q.replace(/^[^"“]*["“][^"”]*["”]:\s*/, '') : '';   /* the gap's sentence, without an English line before it */
       o.forEach(function (w, i) { if (i !== a) addPair(l, gap ? gap.replace(/_{3,}/, w) : w, gap ? gap.replace(/_{3,}/, o[a]) : o[a], it.why, 'choose'); });
     }
@@ -237,7 +237,7 @@
       for (k = 0; k < a1.length && a1[k] === b1[k]; k++); return 'Only an accent is off, and here it changes the word. Look at ' + ord(k) + '.';
     }
     /* only accents differ (the fold keeps them): say so, and where */
-    if (!/^(ru|ar)$/.test(D.lang.code)) { var na = toks(given), nb = forms.map(toks).filter(function (x) { return x.length === na.length && noAcc(x.join(' ')) === noAcc(na.join(' ')); })[0]; if (nb) { for (k = 0; k < na.length && na[k] === nb[k]; k++); return na.length === 1 ? 'Look at the accents.' : 'Look at the accents of ' + ord(k) + '.'; } }
+    if (!/^(ru|ar|lev)$/.test(D.lang.code)) { var na = toks(given), nb = forms.map(toks).filter(function (x) { return x.length === na.length && noAcc(x.join(' ')) === noAcc(na.join(' ')); })[0]; if (nb) { for (k = 0; k < na.length && na[k] === nb[k]; k++); return na.length === 1 ? 'Look at the accents.' : 'Look at the accents of ' + ord(k) + '.'; } }
     if (n === m && gf.slice().sort().join(' ') === tf.slice().sort().join(' ')) { for (k = 0; k < n && gf[k] === tf[k]; k++); return 'The model has another order. Start by looking at ' + at(k) + '.'; }
     if (n === 1 && m === 1) return midSlip(gt[0], tt[0]) ? 'Check the spelling.' : oneWord(gt[0], tt[0]) ? (D.lang.isVerb && D.lang.isVerb(tt[0]) ? 'Check the form of the verb.' : 'Check how it ends.') : slipOf(gt[0], tt[0]) ? 'Check the spelling.' : 'Not the word in the model.';
     var pairs = align(gf, tf), gm = {}, tm = {}, gx = [], tx = [];
@@ -329,10 +329,10 @@
   D.strictAcc = strictAcc;
   /* the accent is the point of a set when two of its answers differ by accents alone, and of a lesson when two or more wrong choices do, or its fix lines */
   function noAcc(x) { return noPunct(x).normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
-  function accSet(set) { if (/^(ru|ar)$/.test(D.lang.code)) return false; var m = {}; return (set.items || []).some(function (it) { var k = noAcc(it.x || ''), e = noPunct(it.x || ''); if (!k) return false; if (m[k] && m[k] !== e) return true; m[k] = e; return false; }); }
+  function accSet(set) { if (/^(ru|ar|lev)$/.test(D.lang.code)) return false; var m = {}; return (set.items || []).some(function (it) { var k = noAcc(it.x || ''), e = noPunct(it.x || ''); if (!k) return false; if (m[k] && m[k] !== e) return true; m[k] = e; return false; }); }
   var accOf = new WeakMap();
   function accLesson(L) {
-    if (!L || /^(ru|ar)$/.test(D.lang.code)) return false; if (accOf.has(L)) return accOf.get(L); var n = 0;
+    if (!L || /^(ru|ar|lev)$/.test(D.lang.code)) return false; if (accOf.has(L)) return accOf.get(L); var n = 0;
     (L.sets || []).forEach(function (S) { (S.items || []).forEach(function (it) { if (S.kind !== 'choose' || !it.options) return; var a = String(it.options[it.answer]); it.options.forEach(function (o) { if (String(o) !== a && noAcc(o) === noAcc(a) && noPunct(o) !== noPunct(a)) n++; }); }); });
     accOf.set(L, n >= 2); return n >= 2;
   }
@@ -354,7 +354,7 @@
   }
   /* typed answer result shared by type, gap and order. attempt: 1 first check, 2 or more second check (tests count as 2) */
   function typedResult(it, given, q, attempt, gap) {
-    var g = D.grade(given, { x: it.x, alts: it.alts, tr: it.tr, en: it.en });
+    var g = D.grade(given, { x: it.x, alts: it.alts, tr: it.tr, en: it.en, script: it.script, dict: it.dict });
     if (g.ok && strictAcc(it) && !allForms(it).some(function (f) { return noPunct(f).replace(/-/g, ' ') === noPunct(given).replace(/-/g, ' '); })) g = { ok: false, near: false, note: '' };
     if (g.ok && g.near && gap && D.lang.code === 'es' && D.lang.isVerb && D.lang.isVerb(it.x) && D.addedAccent(given, it.x)) g = { ok: false, near: false, note: 'No accent on that form.' };
     if (g.ok && g.near && nWords(it.x) <= 3 && D.lang.pairWord) { var pw = D.lang.pairWord(given, allForms(it)); if (pw) g = { ok: false, near: false, note: '\u201C' + pw + '\u201D is another word. Look at the long marks.' }; }

@@ -1,0 +1,3694 @@
+{
+ "id": "a1-01",
+ "band": "A1",
+ "n": 1,
+ "title": "Hello, I'm Emma",
+ "goal": "Greet people and answer them, say who you are and ask their name, to a man, a woman or a group; read the first fourteen letters.",
+ "canDo": [
+  "Greet someone at any time of day and answer a greeting",
+  "Ask how someone is and answer, as a man or a woman",
+  "Give your name and ask someone else's",
+  "Thank someone and say goodbye",
+  "Read short words in fourteen letters and hear long and short vowels"
+ ],
+ "lessons": [
+  {
+   "id": "a1-01-1",
+   "title": "Hello, how are you?",
+   "canDo": "Greet someone, ask how they are and answer.",
+   "intro": "Greet people and answer a greeting, ask how someone is and say how you are. Most greetings have a reply of their own, and how are you changes for a man, a woman or a group. The Latin letters show how each word sounds.",
+   "words": [
+    {
+     "x": "مَرْحَبا",
+     "tr": "marḥaba",
+     "en": "hello"
+    },
+    {
+     "x": "أَهْلا",
+     "tr": "ahla",
+     "en": "hi, welcome"
+    },
+    {
+     "x": "أَهْلين",
+     "tr": "ahlēn",
+     "en": "hi (the reply to ahla or marḥaba)"
+    },
+    {
+     "x": "مَرْحَبْتين",
+     "tr": "marḥabtēn",
+     "en": "hello to you (the reply to marḥaba)"
+    },
+    {
+     "x": "هَلا",
+     "tr": "hala",
+     "en": "hi (to friends and family)"
+    },
+    {
+     "x": "صَباح الْخير / صَباح النّور",
+     "tr": "ṣabāḥ il-khēr / ṣabāḥ in-nūr",
+     "en": "good morning / good morning (the reply)"
+    },
+    {
+     "x": "كيفَك / كيفِك / كيفْكُم",
+     "tr": "kīfak / kīfik / kīfkum",
+     "en": "how are you? (to a man / a woman / a group)"
+    },
+    {
+     "x": "مْنيح / مْنيحة",
+     "tr": "mnīḥ / mnīḥa",
+     "en": "fine, well (a man / a woman speaking)"
+    },
+    {
+     "x": "الْحَمْدِ لِلَّه",
+     "tr": "il-ḥamdi lilla",
+     "en": "fine, thank God"
+    },
+    {
+     "x": "تَمام",
+     "tr": "tamām",
+     "en": "fine, OK"
+    },
+    {
+     "x": "شُكْرا",
+     "tr": "shukran",
+     "en": "thank you"
+    },
+    {
+     "x": "يِسْلَموا",
+     "tr": "yislamu",
+     "en": "thanks (for something done for you)"
+    },
+    {
+     "x": "وَلَو",
+     "tr": "walaw",
+     "en": "you're welcome, not at all"
+    },
+    {
+     "x": "مَع السَّلامة",
+     "tr": "maʕ is-salāme",
+     "en": "goodbye"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "How to read the Latin"
+    },
+    {
+     "t": "p",
+     "html": "Each Latin letter is always the same sound. A line over a vowel means it's long: hold it about twice as long. A doubled letter is held too, like the two n's in <i>ten names</i>. <b>il-</b> (the) and <b>w-</b> (and) are joined to the next word with a hyphen."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Sign",
+      "How to say it",
+      "Word",
+      "Sounds like"
+     ],
+     "targetCols": [
+      2
+     ],
+     "rows": [
+      [
+       "a, i, u, e, o",
+       "short, as in cat, bit, put, pet, pot",
+       "كيفْكُم",
+       "kīfkum"
+      ],
+      [
+       "ā, ī, ū",
+       "the same, held long",
+       "تَمام",
+       "tamām"
+      ],
+      [
+       "ē, ō",
+       "like the ai in rain and the o in go, held, with no glide at the end",
+       "أَهْلين",
+       "ahlēn"
+      ],
+      [
+       "ʔ",
+       "the catch in the middle of uh-oh",
+       "لَأ",
+       "laʔ"
+      ],
+      [
+       "ḥ",
+       "a strong breath from the throat, as when you breathe on glass to clean it",
+       "مَرْحَبا",
+       "marḥaba"
+      ],
+      [
+       "h",
+       "an ordinary h",
+       "هَلا",
+       "hala"
+      ],
+      [
+       "ʕ",
+       "a squeeze deep in the throat, with your voice on",
+       "مَع",
+       "maʕ"
+      ],
+      [
+       "kh",
+       "the ch at the end of Scottish loch",
+       "الْخير",
+       "il-khēr"
+      ],
+      [
+       "sh",
+       "as in ship",
+       "شُكْرا",
+       "shukran"
+      ],
+      [
+       "ṣ, ṭ",
+       "s and t said heavier, with the back of the tongue raised",
+       "صَباح",
+       "ṣabāḥ"
+      ],
+      [
+       "a doubled letter",
+       "held a little longer",
+       "يَلّا",
+       "yalla"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Greetings and their replies"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Greeting",
+      "Sounds like",
+      "Reply",
+      "Sounds like"
+     ],
+     "targetCols": [
+      0,
+      2
+     ],
+     "rows": [
+      [
+       "مَرْحَبا",
+       "marḥaba",
+       "أَهْلين / مَرْحَبْتين",
+       "ahlēn / marḥabtēn"
+      ],
+      [
+       "أَهْلا",
+       "ahla",
+       "أَهْلين",
+       "ahlēn"
+      ],
+      [
+       "صَباح الْخير",
+       "ṣabāḥ il-khēr",
+       "صَباح النّور",
+       "ṣabāḥ in-nūr"
+      ],
+      [
+       "شُكْرا",
+       "shukran",
+       "وَلَو",
+       "walaw"
+      ],
+      [
+       "مَع السَّلامة",
+       "maʕ is-salāme",
+       "مَع السَّلامة",
+       "maʕ is-salāme"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>هَلا</b> hala: hi, to friends and family",
+      "<b>صَباح الْخير</b> ṣabāḥ il-khēr: good morning, until about midday",
+      "<b>يِسْلَموا</b> yislamu: thanks, for something someone has done for you, like carrying a bag",
+      "<b>وَلَو</b> walaw: you're welcome; many people also say ʕafwan",
+      "<b>يا</b> yā before a name when you speak to someone: <i>marḥaba yā Jūd</i>"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How are you?"
+    },
+    {
+     "t": "table",
+     "head": [
+      "To",
+      "Ask",
+      "Sounds like"
+     ],
+     "targetCols": [
+      1
+     ],
+     "rows": [
+      [
+       "a man",
+       "كيفَك؟",
+       "kīfak?"
+      ],
+      [
+       "a woman",
+       "كيفِك؟",
+       "kīfik?"
+      ],
+      [
+       "two or more people",
+       "كيفْكُم؟",
+       "kīfkum?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Fine changes with the person who answers: a man says <b>مْنيح</b> mnīḥ, a woman <b>مْنيحة</b> mnīḥa. <b>الْحَمْدِ لِلَّه</b> il-ḥamdi lilla (thank God) and <b>تَمام</b> tamām (fine, OK) are the same for everyone, and people often say two of them, then ask back."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "مَرْحَبا يا إِمّ طارِق! كيفِك؟",
+       "tr": "marḥaba yā Imm Ṭāriʔ! kīfik?",
+       "en": "Hello, Umm Ṭāriq! How are you?"
+      },
+      {
+       "x": "أَهْلين يا إيمّا. مْنيحة، الْحَمْدِ لِلَّه.",
+       "tr": "ahlēn yā Ēmma. mnīḥa, il-ḥamdi lilla.",
+       "en": "Hi, Emma. Fine, thank God."
+      },
+      {
+       "x": "صَباح الْخير يا طارِق. كيفَك؟",
+       "tr": "ṣabāḥ il-khēr yā Ṭāriʔ. kīfak?",
+       "en": "Good morning, Ṭāriq. How are you?"
+      },
+      {
+       "x": "صَباح النّور. تَمام، شُكْرا.",
+       "tr": "ṣabāḥ in-nūr. tamām, shukran.",
+       "en": "Good morning. Fine, thanks."
+      },
+      {
+       "x": "هَلا يا جود! كيفْكُم؟",
+       "tr": "hala yā Jūd! kīfkum?",
+       "en": "Hi, Jūd! How are you all?"
+      },
+      {
+       "x": "يِسْلَموا يا أَبو طارِق.",
+       "tr": "yislamu yā Abu Ṭāriʔ.",
+       "en": "Thanks, Abu Ṭāriq."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "Watch out:<br><i>kīfak</i> to a woman is wrong: <i>kīfik</i>.<br>A woman saying <i>mnīḥ</i> is wrong: <i>mnīḥa</i>.<br><i>marhaba</i> with a plain h is wrong: <i>marḥaba</i>."
+    }
+   ],
+   "rules": [
+    "Greeting and reply: marḥaba, ahlēn; ṣabāḥ il-khēr, ṣabāḥ in-nūr",
+    "How are you: kīfak (to a man), kīfik (to a woman), kīfkum (to a group)",
+    "Fine: mnīḥ (a man speaking), mnīḥa (a woman speaking); il-ḥamdi lilla and tamām for anyone",
+    "yā before a name: marḥaba yā Jūd"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which one fits?",
+     "items": [
+      {
+       "q": "Someone says ṣabāḥ il-khēr to you. What do you answer?",
+       "x": "صَباح الْخير",
+       "tr": "ṣabāḥ il-khēr",
+       "options": [
+        "مَع السَّلامة",
+        "صَباح النّور",
+        "يِسْلَموا"
+       ],
+       "optionsTr": [
+        "maʕ is-salāme",
+        "ṣabāḥ in-nūr",
+        "yislamu"
+       ],
+       "answer": 1,
+       "why": "The reply to ṣabāḥ il-khēr is ṣabāḥ in-nūr."
+      },
+      {
+       "q": "You meet Umm Ṭāriq on the steps. How do you ask how she is?",
+       "options": [
+        "كيفِك؟",
+        "كيفَك؟",
+        "كيفْكُم؟"
+       ],
+       "optionsTr": [
+        "kīfik?",
+        "kīfak?",
+        "kīfkum?"
+       ],
+       "answer": 0,
+       "why": "kīfik is for a woman."
+      },
+      {
+       "q": "Ṭāriq asks Emma how she is. What does she answer?",
+       "options": [
+        "مْنيح، شُكْرا.",
+        "كيفِك، شُكْرا.",
+        "مْنيحة، شُكْرا."
+       ],
+       "optionsTr": [
+        "mnīḥ, shukran.",
+        "kīfik, shukran.",
+        "mnīḥa, shukran."
+       ],
+       "answer": 2,
+       "why": "A woman says mnīḥa."
+      },
+      {
+       "q": "Someone says marḥaba. What do you answer?",
+       "x": "مَرْحَبا",
+       "tr": "marḥaba",
+       "options": [
+        "وَلَو",
+        "أَهْلين",
+        "شُكْرا"
+       ],
+       "optionsTr": [
+        "walaw",
+        "ahlēn",
+        "shukran"
+       ],
+       "answer": 1,
+       "why": "ahlēn or marḥabtēn answers marḥaba."
+      },
+      {
+       "q": "Abu Ṭāriq carries your suitcase up the steps. What do you say?",
+       "options": [
+        "يِسْلَموا",
+        "وَلَو",
+        "هَلا"
+       ],
+       "optionsTr": [
+        "yislamu",
+        "walaw",
+        "hala"
+       ],
+       "answer": 0,
+       "why": "yislamu thanks someone for something they have done for you."
+      },
+      {
+       "q": "You greet Ṭāriq, Hāla and Jūd together. How do you ask how they are?",
+       "options": [
+        "كيفَك؟",
+        "كيفِك؟",
+        "كيفْكُم؟"
+       ],
+       "optionsTr": [
+        "kīfak?",
+        "kīfik?",
+        "kīfkum?"
+       ],
+       "answer": 2,
+       "why": "kīfkum is for two or more people."
+      },
+      {
+       "q": "What does it mean?",
+       "x": "الْحَمْدِ لِلَّه",
+       "tr": "il-ḥamdi lilla",
+       "options": [
+        "fine, thank God",
+        "good morning",
+        "you're welcome"
+       ],
+       "answer": 0,
+       "why": "il-ḥamdi lilla: thank God, so: I am fine."
+      },
+      {
+       "q": "What does it mean?",
+       "x": "مَع السَّلامة",
+       "tr": "maʕ is-salāme",
+       "options": [
+        "thank you",
+        "goodbye",
+        "how are you?"
+       ],
+       "answer": 1,
+       "why": "maʕ is-salāme: goodbye."
+      },
+      {
+       "q": "Emma says this to Umm Ṭāriq. What does Umm Ṭāriq answer?",
+       "x": "شُكْرا",
+       "tr": "shukran",
+       "options": [
+        "صَباح النّور",
+        "كيفْكُم",
+        "وَلَو"
+       ],
+       "optionsTr": [
+        "ṣabāḥ in-nūr",
+        "kīfkum",
+        "walaw"
+       ],
+       "answer": 2,
+       "why": "walaw: you're welcome."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "items": [
+      {
+       "en": "Hello.",
+       "x": "مَرْحَبا",
+       "tr": "marḥaba",
+       "alts": [
+        "أَهْلا",
+        "هَلا"
+       ]
+      },
+      {
+       "en": "Good morning.",
+       "x": "صَباح الْخير",
+       "tr": "ṣabāḥ il-khēr"
+      },
+      {
+       "en": "Good morning. (the reply)",
+       "x": "صَباح النّور",
+       "tr": "ṣabāḥ in-nūr",
+       "why": "The reply takes in-nūr."
+      },
+      {
+       "en": "How are you? (to a woman)",
+       "x": "كيفِك؟",
+       "tr": "kīfik?",
+       "why": "kīfik for a woman."
+      },
+      {
+       "en": "How are you? (to two people)",
+       "x": "كيفْكُم؟",
+       "tr": "kīfkum?",
+       "why": "kīfkum for two or more people."
+      },
+      {
+       "en": "Fine, thank God. (a woman speaking)",
+       "x": "مْنيحة، الْحَمْدِ لِلَّه.",
+       "tr": "mnīḥa, il-ḥamdi lilla.",
+       "alts": [
+        "الْحَمْدِ لِلَّه، مْنيحة."
+       ],
+       "why": "A woman says mnīḥa."
+      },
+      {
+       "en": "Fine, thanks. (a man speaking)",
+       "x": "مْنيح، شُكْرا.",
+       "tr": "mnīḥ, shukran.",
+       "alts": [
+        "تَمام، شُكْرا."
+       ],
+       "why": "A man says mnīḥ."
+      },
+      {
+       "en": "Goodbye.",
+       "x": "مَع السَّلامة",
+       "tr": "maʕ is-salāme"
+      },
+      {
+       "en": "Thanks, Abu Ṭāriq. (he has carried your bag)",
+       "x": "يِسْلَموا يا أَبو طارِق.",
+       "tr": "yislamu yā Abu Ṭāriʔ.",
+       "alts": [
+        "شُكْرا يا أَبو طارِق."
+       ],
+       "why": "yislamu thanks someone for something they have done."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Finish the line",
+     "items": [
+      {
+       "q": "صَباح ___ يا جود.",
+       "x": "النّور",
+       "tr": "ṣabāḥ in-nūr yā Jūd.",
+       "en": "Good morning, Jūd. (the reply)",
+       "why": "The reply is ṣabāḥ in-nūr."
+      },
+      {
+       "q": "___ يا إِمّ طارِق؟",
+       "x": "كيفِك",
+       "tr": "kīfik yā Imm Ṭāriʔ?",
+       "en": "How are you, Umm Ṭāriq?",
+       "why": "kīfik for a woman."
+      },
+      {
+       "q": "مْنيحة، الْحَمْدِ ___.",
+       "x": "لِلَّه",
+       "tr": "mnīḥa, il-ḥamdi lilla.",
+       "en": "Fine, thank God. (a woman speaking)",
+       "why": "il-ḥamdi lilla: thank God."
+      },
+      {
+       "q": "مَع ___ يا إيمّا.",
+       "x": "السَّلامة",
+       "tr": "maʕ is-salāme yā Ēmma.",
+       "en": "Goodbye, Emma.",
+       "why": "maʕ is-salāme: goodbye."
+      },
+      {
+       "q": "أَهْلين يا طارِق. ___؟",
+       "x": "كيفَك",
+       "tr": "ahlēn yā Ṭāriʔ. kīfak?",
+       "en": "Hi, Ṭāriq. How are you?",
+       "why": "kīfak for a man."
+      },
+      {
+       "q": "___، الْحَمْدِ لِلَّه.",
+       "x": "مْنيح",
+       "tr": "mnīḥ, il-ḥamdi lilla.",
+       "en": "Fine, thank God. (a man speaking)",
+       "alts": [
+        "تَمام"
+       ],
+       "why": "A man says mnīḥ."
+      },
+      {
+       "q": "مَرْحَبا، ___؟",
+       "x": "كيفْكُم",
+       "tr": "marḥaba, kīfkum?",
+       "en": "Hello, how are you all?",
+       "why": "kīfkum for two or more people."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Umm Ṭāriq says: ṣabāḥ il-khēr, kīfik? Answer her as yourself: the reply to good morning, then how you are.",
+       "checks": [
+        {
+         "label": "the reply to good morning",
+         "type": "contains",
+         "any": [
+          "صَباح النّور"
+         ]
+        },
+        {
+         "label": "how you are",
+         "type": "contains",
+         "any": [
+          "مْنيحة",
+          "مْنيح",
+          "الْحَمْدِ لِلَّه",
+          "تَمام"
+         ]
+        }
+       ],
+       "model": "صَباح النّور. مْنيحة، الْحَمْدِ لِلَّه.",
+       "modelTr": "ṣabāḥ in-nūr. mnīḥa, il-ḥamdi lilla.",
+       "tr": "ṣabāḥ in-nūr. mnīḥa, il-ḥamdi lilla."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-01-2",
+   "title": "I'm Emma. And you?",
+   "canDo": "Say who you are, ask someone their name and ask back.",
+   "intro": "Say who you are, ask a name and ask back. There's no word for am, is or are in Arabic.",
+   "words": [
+    {
+     "x": "أَنا",
+     "tr": "ana",
+     "en": "I"
+    },
+    {
+     "x": "إِنْتَ / إِنْتي",
+     "tr": "inta / inti",
+     "en": "you (to a man / a woman)"
+    },
+    {
+     "x": "شو",
+     "tr": "shū",
+     "en": "what"
+    },
+    {
+     "x": "شو اسْمَك / شو اسْمِك",
+     "tr": "shū ismak / shū ismik",
+     "en": "what's your name? (to a man / a woman)"
+    },
+    {
+     "x": "اسْمي",
+     "tr": "ismi",
+     "en": "my name (is)"
+    },
+    {
+     "x": "وْإِنْتَ / وْإِنْتي",
+     "tr": "w-ʔinta / w-ʔinti",
+     "en": "and you? (to a man / a woman)"
+    },
+    {
+     "x": "مين",
+     "tr": "mīn",
+     "en": "who"
+    },
+    {
+     "x": "آه",
+     "tr": "ā",
+     "en": "yes"
+    },
+    {
+     "x": "لَأ",
+     "tr": "laʔ",
+     "en": "no"
+    },
+    {
+     "x": "أَهْلا وْسَهْلا",
+     "tr": "ahla w-sahla",
+     "en": "welcome"
+    },
+    {
+     "x": "تْشَرَّفْنا",
+     "tr": "tsharrafna",
+     "en": "nice to meet you"
+    },
+    {
+     "x": "كَمان",
+     "tr": "kamān",
+     "en": "too, also"
+    },
+    {
+     "x": "شْوَيّ",
+     "tr": "shwayy",
+     "en": "a little"
+    },
+    {
+     "x": "بَحْكي عَرَبي شْوَيّ",
+     "tr": "baḥki ʕarabi shwayy",
+     "en": "I speak a little Arabic"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "I and you"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Arabic",
+      "Sounds like",
+      "Means"
+     ],
+     "targetCols": [
+      0
+     ],
+     "rows": [
+      [
+       "أَنا",
+       "ana",
+       "I"
+      ],
+      [
+       "إِنْتَ",
+       "inta",
+       "you (to a man)"
+      ],
+      [
+       "إِنْتي",
+       "inti",
+       "you (to a woman)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "There's no word for am, is or are: put the two parts side by side. A question has the same words as a statement, and your voice goes up at the end."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "أَنا إيمّا.",
+       "tr": "ana Ēmma.",
+       "en": "I'm Emma."
+      },
+      {
+       "x": "إِنْتي جود؟",
+       "tr": "inti Jūd?",
+       "en": "Are you Jūd? (to a girl)"
+      },
+      {
+       "x": "آه، أَنا جود.",
+       "tr": "ā, ana Jūd.",
+       "en": "Yes, I'm Jūd."
+      },
+      {
+       "x": "إِنْتَ طارِق؟",
+       "tr": "inta Ṭāriʔ?",
+       "en": "Are you Ṭāriq?"
+      },
+      {
+       "x": "لَأ، أَنا نَبيل.",
+       "tr": "laʔ, ana Nabīl.",
+       "en": "No, I'm Nabīl."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Names"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>شو اسْمَك؟</b> shū ismak?: what's your name? (to a man)",
+      "<b>شو اسْمِك؟</b> shū ismik?: what's your name? (to a woman)",
+      "<b>اسْمي</b> ismi: my name is",
+      "<b>مين؟</b> mīn?: who?"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>اسْم</b> ism is name. The endings are the ones in kīfak and kīfik: <b>-ak</b> your (to a man), <b>-ik</b> your (to a woman); <b>-i</b> is my."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "شو اسْمِك؟",
+       "tr": "shū ismik?",
+       "en": "What's your name? (to a woman)"
+      },
+      {
+       "x": "اسْمي هالة.",
+       "tr": "ismi Hāla.",
+       "en": "My name is Hāla."
+      },
+      {
+       "x": "مين إِنْتَ؟",
+       "tr": "mīn inta?",
+       "en": "Who are you? (to a man)"
+      },
+      {
+       "x": "أَنا طارِق.",
+       "tr": "ana Ṭāriʔ.",
+       "en": "I'm Ṭāriq."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "And you?"
+    },
+    {
+     "t": "p",
+     "html": "To ask back, put <b>w-</b> (and) before inta or inti. After w- the catch ʔ is heard at the start of the word: <b>وْإِنْتَ؟</b> w-ʔinta? <b>وْإِنْتي؟</b> w-ʔinti? <b>كَمان</b> kamān is too."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "مْنيحة، الْحَمْدِ لِلَّه. وْإِنْتَ؟",
+       "tr": "mnīḥa, il-ḥamdi lilla. w-ʔinta?",
+       "en": "Fine, thank God. And you? (a woman speaking, to a man)"
+      },
+      {
+       "x": "وْأَنا كَمان مْنيح.",
+       "tr": "w-ʔana kamān mnīḥ.",
+       "en": "I'm fine too. (a man speaking)"
+      },
+      {
+       "x": "اسْمي جود. وْإِنْتي؟",
+       "tr": "ismi Jūd. w-ʔinti?",
+       "en": "My name is Jūd. And you? (to a woman)"
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Welcome, nice to meet you"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>أَهْلا وْسَهْلا</b> ahla w-sahla: welcome, to a guest or someone new",
+      "<b>تْشَرَّفْنا</b> tsharrafna: nice to meet you; the other person can say it back",
+      "<b>آه</b> ā: yes",
+      "<b>لَأ</b> laʔ: no",
+      "<b>بَحْكي عَرَبي شْوَيّ</b> baḥki ʕarabi shwayy: I speak a little Arabic"
+     ]
+    },
+    {
+     "t": "note",
+     "html": "Watch out:<br><i>shū ismak</i> to a woman is wrong: <i>shū ismik</i>.<br><i>inta</i> to a woman is wrong: <i>inti</i>.<br><i>la</i> for no is wrong: <i>laʔ</i>."
+    }
+   ],
+   "rules": [
+    "No word for am, is, are: ana Ēmma, I'm Emma",
+    "you: inta (to a man), inti (to a woman)",
+    "shū ismak? (to a man), shū ismik? (to a woman); ismi, my name",
+    "And you: w-ʔinta? (to a man), w-ʔinti? (to a woman)"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which one fits?",
+     "items": [
+      {
+       "q": "You want to ask Jūd her name. What do you say?",
+       "options": [
+        "شو اسْمَك؟",
+        "شو اسْمِك؟",
+        "مين إِنْتَ؟"
+       ],
+       "optionsTr": [
+        "shū ismak?",
+        "shū ismik?",
+        "mīn inta?"
+       ],
+       "answer": 1,
+       "why": "shū ismik for a woman or a girl."
+      },
+      {
+       "q": "What does it mean?",
+       "x": "وْأَنا كَمان مْنيحة.",
+       "tr": "w-ʔana kamān mnīḥa.",
+       "options": [
+        "I'm fine too.",
+        "I'm not fine.",
+        "Are you fine too?"
+       ],
+       "answer": 0,
+       "why": "kamān: too."
+      },
+      {
+       "q": "What does it mean?",
+       "x": "بَحْكي عَرَبي شْوَيّ.",
+       "tr": "baḥki ʕarabi shwayy.",
+       "options": [
+        "I speak Arabic very well.",
+        "Do you speak Arabic?",
+        "I speak a little Arabic."
+       ],
+       "answer": 2,
+       "why": "shwayy: a little."
+      },
+      {
+       "q": "Someone has just told you her name. What do you say?",
+       "options": [
+        "وَلَو",
+        "تْشَرَّفْنا",
+        "مَع السَّلامة"
+       ],
+       "optionsTr": [
+        "walaw",
+        "tsharrafna",
+        "maʕ is-salāme"
+       ],
+       "answer": 1,
+       "why": "tsharrafna: nice to meet you."
+      },
+      {
+       "q": "Who is asked?",
+       "x": "مين إِنْتي؟",
+       "tr": "mīn inti?",
+       "options": [
+        "a woman",
+        "a man",
+        "two people"
+       ],
+       "answer": 0,
+       "why": "inti is you, to a woman."
+      },
+      {
+       "q": "A new neighbour comes to your door. What do you say?",
+       "options": [
+        "صَباح النّور",
+        "يِسْلَموا",
+        "أَهْلا وْسَهْلا"
+       ],
+       "optionsTr": [
+        "ṣabāḥ in-nūr",
+        "yislamu",
+        "ahla w-sahla"
+       ],
+       "answer": 2,
+       "why": "ahla w-sahla: welcome."
+      },
+      {
+       "q": "What does Hāla ask?",
+       "x": "إِنْتَ طارِق؟",
+       "tr": "inta Ṭāriʔ?",
+       "options": [
+        "Where is Ṭāriq?",
+        "Are you Ṭāriq?",
+        "How is Ṭāriq?"
+       ],
+       "answer": 1,
+       "why": "inta Ṭāriʔ? Are you Ṭāriq?"
+      },
+      {
+       "q": "Someone asks you: inti Ēmma? You are Emma. What do you answer?",
+       "options": [
+        "لَأ، أَنا إيمّا.",
+        "آه، إِنْتي إيمّا.",
+        "آه، أَنا إيمّا."
+       ],
+       "optionsTr": [
+        "laʔ, ana Ēmma.",
+        "ā, inti Ēmma.",
+        "ā, ana Ēmma."
+       ],
+       "answer": 2,
+       "why": "ā: yes; ana: I."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "items": [
+      {
+       "en": "I'm Emma.",
+       "x": "أَنا إيمّا.",
+       "tr": "ana Ēmma.",
+       "alts": [
+        "اسْمي إيمّا."
+       ]
+      },
+      {
+       "en": "What's your name? (to a man)",
+       "x": "شو اسْمَك؟",
+       "tr": "shū ismak?",
+       "why": "ismak for a man."
+      },
+      {
+       "en": "What's your name? (to a woman)",
+       "x": "شو اسْمِك؟",
+       "tr": "shū ismik?",
+       "why": "ismik for a woman."
+      },
+      {
+       "en": "My name is Jūd.",
+       "x": "اسْمي جود.",
+       "tr": "ismi Jūd.",
+       "alts": [
+        "أَنا جود."
+       ]
+      },
+      {
+       "en": "And you? (to a woman)",
+       "x": "وْإِنْتي؟",
+       "tr": "w-ʔinti?",
+       "why": "inti for a woman."
+      },
+      {
+       "en": "Nice to meet you.",
+       "x": "تْشَرَّفْنا.",
+       "tr": "tsharrafna."
+      },
+      {
+       "en": "I speak a little Arabic.",
+       "x": "بَحْكي عَرَبي شْوَيّ.",
+       "tr": "baḥki ʕarabi shwayy.",
+       "alts": [
+        "بَحْكي شْوَيّ عَرَبي."
+       ]
+      },
+      {
+       "en": "Who are you? (to a man)",
+       "x": "مين إِنْتَ؟",
+       "tr": "mīn inta?",
+       "alts": [
+        "إِنْتَ مين؟"
+       ],
+       "why": "inta for a man."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "What's your name, Jūd?",
+       "x": "شو اسْمِك يا جود؟",
+       "tr": "shū ismik yā Jūd?",
+       "alts": [
+        "يا جود شو اسْمِك؟"
+       ]
+      },
+      {
+       "en": "I'm fine too. (a woman speaking)",
+       "x": "وْأَنا كَمان مْنيحة.",
+       "tr": "w-ʔana kamān mnīḥa.",
+       "alts": [
+        "وْأَنا مْنيحة كَمان."
+       ]
+      },
+      {
+       "en": "I speak a little Arabic.",
+       "x": "بَحْكي عَرَبي شْوَيّ.",
+       "tr": "baḥki ʕarabi shwayy.",
+       "alts": [
+        "بَحْكي شْوَيّ عَرَبي."
+       ]
+      },
+      {
+       "en": "Welcome, Emma!",
+       "x": "أَهْلا وْسَهْلا يا إيمّا!",
+       "tr": "ahla w-sahla yā Ēmma!"
+      },
+      {
+       "en": "My name is Hāla. And you? (to a man)",
+       "x": "اسْمي هالة. وْإِنْتَ؟",
+       "tr": "ismi Hāla. w-ʔinta?"
+      },
+      {
+       "en": "No, I'm Nabīl.",
+       "x": "لَأ، أَنا نَبيل.",
+       "tr": "laʔ, ana Nabīl."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "A woman says hello to you. Say hello back, give your name and ask hers.",
+       "checks": [
+        {
+         "label": "hello",
+         "type": "contains",
+         "any": [
+          "مَرْحَبا",
+          "أَهْلا",
+          "أَهْلين",
+          "مَرْحَبْتين",
+          "هَلا"
+         ]
+        },
+        {
+         "label": "your name",
+         "type": "contains",
+         "any": [
+          "اسْمي",
+          "أَنا"
+         ]
+        },
+        {
+         "label": "ask her name",
+         "type": "contains",
+         "any": [
+          "اسْمِك"
+         ]
+        }
+       ],
+       "model": "أَهْلين! اسْمي إيمّا. شو اسْمِك؟",
+       "modelTr": "ahlēn! ismi Ēmma. shū ismik?",
+       "tr": "ahlēn! ismi Ēmma. shū ismik?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-01-3",
+   "title": "Letters 1",
+   "canDo": "Read short words written with the first fourteen letters.",
+   "intro": "Fourteen letters and the vowel marks. Arabic is read from right to left, and most letters join the next one, so a letter has a shape at the start, in the middle and at the end of a word.",
+   "words": [
+    {
+     "x": "بيت",
+     "tr": "bēt",
+     "en": "house, home"
+    },
+    {
+     "x": "بِنْت",
+     "tr": "bint",
+     "en": "girl, daughter"
+    },
+    {
+     "x": "وين",
+     "tr": "wēn",
+     "en": "where"
+    },
+    {
+     "x": "مين",
+     "tr": "mīn",
+     "en": "who"
+    },
+    {
+     "x": "ليش",
+     "tr": "lēsh",
+     "en": "why"
+    },
+    {
+     "x": "كْبير",
+     "tr": "kbīr",
+     "en": "big"
+    },
+    {
+     "x": "كْتير",
+     "tr": "ktīr",
+     "en": "very, a lot"
+    },
+    {
+     "x": "دينار",
+     "tr": "dīnār",
+     "en": "dinar"
+    },
+    {
+     "x": "زيت",
+     "tr": "zēt",
+     "en": "oil"
+    },
+    {
+     "x": "مِش",
+     "tr": "mish",
+     "en": "not"
+    },
+    {
+     "x": "يوم",
+     "tr": "yōm",
+     "en": "day"
+    },
+    {
+     "x": "شو",
+     "tr": "shū",
+     "en": "what"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Right to left"
+    },
+    {
+     "t": "p",
+     "html": "Arabic is read from right to left, and most letters join the next letter in the word. Five letters never join to the letter after them: <b>ا د ر ز و</b>. That leaves a small gap inside a word: <b>دينار</b> dīnār is one word."
+    },
+    {
+     "t": "h",
+     "text": "Fourteen letters"
+    },
+    {
+     "t": "p",
+     "html": "The body of a letter stays the same when it joins; only the tail at the end of a word changes. The dots are part of the letter: how many there are, and where, tells you which letter it is."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Letter",
+      "Sound",
+      "Start",
+      "Middle",
+      "End",
+      "Word",
+      "Sounds like"
+     ],
+     "targetCols": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ],
+     "rows": [
+      [
+       "ا",
+       "ā",
+       "ا",
+       "ـا",
+       "ـا",
+       "كَمان",
+       "kamān"
+      ],
+      [
+       "ب",
+       "b",
+       "بـ",
+       "ـبـ",
+       "ـب",
+       "بيت",
+       "bēt"
+      ],
+      [
+       "ت",
+       "t",
+       "تـ",
+       "ـتـ",
+       "ـت",
+       "بِنْت",
+       "bint"
+      ],
+      [
+       "ن",
+       "n",
+       "نـ",
+       "ـنـ",
+       "ـن",
+       "وين",
+       "wēn"
+      ],
+      [
+       "ي",
+       "y, ī, ē",
+       "يـ",
+       "ـيـ",
+       "ـي",
+       "يوم",
+       "yōm"
+      ],
+      [
+       "و",
+       "w, ū, ō",
+       "و",
+       "ـو",
+       "ـو",
+       "شو",
+       "shū"
+      ],
+      [
+       "ر",
+       "r, rolled",
+       "ر",
+       "ـر",
+       "ـر",
+       "كْبير",
+       "kbīr"
+      ],
+      [
+       "ز",
+       "z",
+       "ز",
+       "ـز",
+       "ـز",
+       "زيت",
+       "zēt"
+      ],
+      [
+       "د",
+       "d",
+       "د",
+       "ـد",
+       "ـد",
+       "دينار",
+       "dīnār"
+      ],
+      [
+       "م",
+       "m",
+       "مـ",
+       "ـمـ",
+       "ـم",
+       "مين",
+       "mīn"
+      ],
+      [
+       "ل",
+       "l",
+       "لـ",
+       "ـلـ",
+       "ـل",
+       "ليش",
+       "lēsh"
+      ],
+      [
+       "س",
+       "s",
+       "سـ",
+       "ـسـ",
+       "ـس",
+       "اسْمي",
+       "ismi"
+      ],
+      [
+       "ش",
+       "sh",
+       "شـ",
+       "ـشـ",
+       "ـش",
+       "مِش",
+       "mish"
+      ],
+      [
+       "ك",
+       "k",
+       "كـ",
+       "ـكـ",
+       "ـك",
+       "كْتير",
+       "ktīr"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>ب ت ن ي</b> have the same body at the start or in the middle of a word: one dot below is b, two above t, one above n, two below y. <b>ر</b> r has no dot and <b>ز</b> z has one; <b>س</b> s has none and <b>ش</b> sh has three."
+    },
+    {
+     "t": "h",
+     "text": "Vowel marks"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Written",
+      "Read",
+      "The mark"
+     ],
+     "targetCols": [
+      0
+     ],
+     "rows": [
+      [
+       "بَ",
+       "ba",
+       "fatḥa, a short line above: a"
+      ],
+      [
+       "بِ",
+       "bi",
+       "kasra, a short line below: i or e"
+      ],
+      [
+       "بُ",
+       "bu",
+       "ḍamma, a small curl above: u or o"
+      ],
+      [
+       "بْ",
+       "b",
+       "sukūn, a small circle: no vowel"
+      ],
+      [
+       "با",
+       "bā",
+       "ا after a letter: long ā"
+      ],
+      [
+       "بي",
+       "bī, bē",
+       "ي after a letter: long ī or ē"
+      ],
+      [
+       "بو",
+       "bū, bō",
+       "و after a letter: long ū or ō"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Most Arabic you see in Amman, on phones and on signs, leaves the marks out; this course writes them so you can read every word. The Latin tells you which sound a mark or a long letter has here: <b>بيت</b> is bēt, <b>مين</b> is mīn."
+    },
+    {
+     "t": "p",
+     "html": "A word that starts with a vowel starts with ا. In ana, inta and inti it carries a hamza, a small sign for the start of the vowel: <b>أ</b> above for a, <b>إ</b> below for i, as in <b>أَنا</b> and <b>إِنْتي</b>. In <b>اسْمي</b> ismi the ا has no mark."
+    },
+    {
+     "t": "h",
+     "text": "Read these"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "بيت كْبير",
+       "tr": "bēt kbīr",
+       "en": "a big house"
+      },
+      {
+       "x": "مِش كْبير",
+       "tr": "mish kbīr",
+       "en": "not big"
+      },
+      {
+       "x": "كْبير كْتير",
+       "tr": "kbīr ktīr",
+       "en": "very big"
+      },
+      {
+       "x": "زيت كْتير",
+       "tr": "zēt ktīr",
+       "en": "a lot of oil"
+      },
+      {
+       "x": "وين بيتَك؟",
+       "tr": "wēn bētak?",
+       "en": "Where is your house? (to a man)"
+      },
+      {
+       "x": "ليش؟",
+       "tr": "lēsh?",
+       "en": "Why?"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "Watch out:<br><i>bīt</i> for بيت is wrong: <i>bēt</i>.<br>A gap after د ر ز و is not a space: دينار is one word, <i>dīnār</i>."
+    }
+   ],
+   "rules": [
+    "Read from right to left; ا د ر ز و never join to the next letter",
+    "ب one dot below, ت two above, ن one above, ي two below",
+    "Marks: fatḥa a, kasra i or e, ḍamma u or o, sukūn no vowel",
+    "Long vowels are letters: ا ā, ي ī or ē, و ū or ō"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "How do you read it?",
+     "items": [
+      {
+       "q": "How do you read this word?",
+       "x": "بِنْت",
+       "tr": "bint",
+       "options": [
+        "nint",
+        "bint",
+        "tint"
+       ],
+       "answer": 1,
+       "why": "One dot below is b, one dot above is n."
+      },
+      {
+       "q": "How do you read this word?",
+       "x": "زيت",
+       "tr": "zēt",
+       "options": [
+        "zēt",
+        "rēt",
+        "dēt"
+       ],
+       "answer": 0,
+       "why": "ز, with a dot, is z."
+      },
+      {
+       "q": "How do you read this word?",
+       "x": "مِش",
+       "tr": "mish",
+       "options": [
+        "mis",
+        "mash",
+        "mish"
+       ],
+       "answer": 2,
+       "why": "ش, with three dots, is sh; the line below is i."
+      },
+      {
+       "q": "How do you read this word?",
+       "x": "كْتير",
+       "tr": "ktīr",
+       "options": [
+        "kbīr",
+        "ktīr",
+        "knīr"
+       ],
+       "answer": 1,
+       "why": "Two dots above: t."
+      },
+      {
+       "q": "How do you read this word?",
+       "x": "دينار",
+       "tr": "dīnār",
+       "options": [
+        "dīnār",
+        "rīnār",
+        "dīnāz"
+       ],
+       "answer": 0,
+       "why": "د starts it and ر, with no dot, ends it."
+      },
+      {
+       "q": "How do you read this word?",
+       "x": "يوم",
+       "tr": "yōm",
+       "options": [
+        "bōm",
+        "nōm",
+        "yōm"
+       ],
+       "answer": 2,
+       "why": "Two dots below: y."
+      },
+      {
+       "q": "How do you read this word?",
+       "x": "كَمان",
+       "tr": "kamān",
+       "options": [
+        "lamān",
+        "kamān",
+        "kanān"
+       ],
+       "answer": 1,
+       "why": "ك, then م, then ا and ن."
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Which word is it?",
+     "items": [
+      {
+       "q": "Which one is bēt, house?",
+       "options": [
+        "نيت",
+        "بيت",
+        "تيت"
+       ],
+       "optionsTr": [
+        "nēt",
+        "bēt",
+        "tēt"
+       ],
+       "answer": 1,
+       "why": "b has one dot below."
+      },
+      {
+       "q": "Which one is lēsh, why?",
+       "options": [
+        "ليش",
+        "ليس",
+        "لين"
+       ],
+       "optionsTr": [
+        "lēsh",
+        "lēs",
+        "lēn"
+       ],
+       "answer": 0,
+       "why": "sh has three dots."
+      },
+      {
+       "q": "Which one is zēt, oil?",
+       "options": [
+        "ريت",
+        "ديت",
+        "زيت"
+       ],
+       "optionsTr": [
+        "rēt",
+        "dēt",
+        "zēt"
+       ],
+       "answer": 2,
+       "why": "z has one dot."
+      },
+      {
+       "q": "Which one is wēn, where?",
+       "options": [
+        "وين",
+        "دين",
+        "ويت"
+       ],
+       "optionsTr": [
+        "wēn",
+        "dēn",
+        "wēt"
+       ],
+       "answer": 0,
+       "why": "n has one dot above."
+      },
+      {
+       "q": "Which one is kbīr, big?",
+       "options": [
+        "كْتير",
+        "كْبير",
+        "كْنير"
+       ],
+       "optionsTr": [
+        "ktīr",
+        "kbīr",
+        "knīr"
+       ],
+       "answer": 1,
+       "why": "b has one dot below."
+      },
+      {
+       "q": "Which one is mīn, who?",
+       "options": [
+        "بين",
+        "تين",
+        "مين"
+       ],
+       "optionsTr": [
+        "bēn",
+        "tīn",
+        "mīn"
+       ],
+       "answer": 2,
+       "why": "m is a small round loop."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Put in the missing letter",
+     "help": "One letter is missing from each word. Type it in Arabic letters.",
+     "items": [
+      {
+       "q": "ب ي ___",
+       "x": "ت",
+       "tr": "bēt",
+       "en": "bēt, house",
+       "why": "bēt ends in t: two dots above.",
+       "script": true
+      },
+      {
+       "q": "___ ي ن ا ر",
+       "x": "د",
+       "tr": "dīnār",
+       "en": "dīnār, dinar",
+       "why": "dīnār starts with d.",
+       "script": true
+      },
+      {
+       "q": "ك ب ي ___",
+       "x": "ر",
+       "tr": "kbīr",
+       "en": "kbīr, big",
+       "why": "r has no dot; z has one.",
+       "script": true
+      },
+      {
+       "q": "م ي ___",
+       "x": "ن",
+       "tr": "mīn",
+       "en": "mīn, who",
+       "why": "n has one dot above.",
+       "script": true
+      },
+      {
+       "q": "ي ___ م",
+       "x": "و",
+       "tr": "yōm",
+       "en": "yōm, day",
+       "why": "و is the long ō.",
+       "script": true
+      },
+      {
+       "q": "___ ي ت",
+       "x": "ز",
+       "tr": "zēt",
+       "en": "zēt, oil",
+       "why": "z has one dot.",
+       "script": true
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Write the word",
+     "help": "Type it in Arabic letters. Vowel marks are never needed.",
+     "items": [
+      {
+       "en": "house (bēt)",
+       "x": "بيت",
+       "tr": "bēt",
+       "script": true
+      },
+      {
+       "en": "girl (bint)",
+       "x": "بِنْت",
+       "tr": "bint",
+       "script": true
+      },
+      {
+       "en": "where (wēn)",
+       "x": "وين",
+       "tr": "wēn",
+       "script": true
+      },
+      {
+       "en": "why (lēsh)",
+       "x": "ليش",
+       "tr": "lēsh",
+       "script": true
+      },
+      {
+       "en": "not (mish)",
+       "x": "مِش",
+       "tr": "mish",
+       "script": true
+      },
+      {
+       "en": "very (ktīr)",
+       "x": "كْتير",
+       "tr": "ktīr",
+       "script": true
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two words in Arabic letters for things or people in a home.",
+       "checks": [
+        {
+         "label": "a word from the lesson",
+         "type": "contains",
+         "any": [
+          "بيت",
+          "بِنْت",
+          "زيت"
+         ]
+        },
+        {
+         "label": "two words",
+         "type": "minWords",
+         "n": 2
+        }
+       ],
+       "model": "بيت، زيت",
+       "modelTr": "bēt, zēt",
+       "tr": "bēt, zēt"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-01-s",
+   "title": "The green gate",
+   "band": "A1",
+   "cast": [
+    [
+     "Emma",
+     "a physiotherapist from Bristol, in Amman for a year"
+    ],
+    [
+     "Umm Ṭāriq",
+     "Rula, who owns the house"
+    ],
+    [
+     "Abu Ṭāriq",
+     "Nabīl, her husband, a retired bus driver from as-Salt"
+    ],
+    [
+     "Jūd",
+     "their granddaughter, nine"
+    ]
+   ],
+   "paras": [
+    [
+     {
+      "x": "إيمّا بِجَبَل عَمّان، وْمَعْها شَنْطْتين.",
+      "tr": "Ēmma bi-Jabal ʕammān, w-maʕha shanṭtēn.",
+      "en": "Emma is in Jabal Amman, with two suitcases."
+     },
+     {
+      "x": "الْبيت كْبير، وِالْبَوّابة خَضْرا.",
+      "tr": "il-bēt kbīr, w-il-bawwābe khaḍra.",
+      "en": "The house is big, and the gate is green."
+     },
+     {
+      "x": "إِمّ طارِق عَالْبَوّابة.",
+      "tr": "Imm Ṭāriʔ ʕal-bawwābe.",
+      "en": "Umm Ṭāriq is at the gate."
+     }
+    ],
+    [
+     {
+      "x": "مَرْحَبا! إِنْتي إيمّا؟",
+      "tr": "marḥaba! inti Ēmma?",
+      "en": "Hello! Are you Emma?",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "آه، أَنا إيمّا. مَرْحَبا!",
+      "tr": "ā, ana Ēmma. marḥaba!",
+      "en": "Yes, I'm Emma. Hello!",
+      "s": "Emma"
+     },
+     {
+      "x": "أَهْلا وْسَهْلا يا إيمّا! أَنا إِمّ طارِق. كيفِك؟",
+      "tr": "ahla w-sahla yā Ēmma! ana Imm Ṭāriʔ. kīfik?",
+      "en": "Welcome, Emma! I'm Umm Ṭāriq. How are you?",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "مْنيحة، الْحَمْدِ لِلَّه. وْإِنْتي؟",
+      "tr": "mnīḥa, il-ḥamdi lilla. w-ʔinti?",
+      "en": "Fine, thank God. And you?",
+      "s": "Emma"
+     },
+     {
+      "x": "الْحَمْدِ لِلَّه. تْشَرَّفْنا يا حَبيبْتي.",
+      "tr": "il-ḥamdi lilla. tsharrafna yā ḥabībti.",
+      "en": "Fine, thank God. Nice to meet you, dear.",
+      "s": "Umm Ṭāriq"
+     }
+    ],
+    [
+     {
+      "x": "أَبو طارِق بْياخُد الشَّنْطْتين.",
+      "tr": "Abu Ṭāriʔ byākhud ish-shanṭtēn.",
+      "en": "Abu Ṭāriq takes the two suitcases."
+     },
+     {
+      "x": "يا هَلا، يا هَلا! قَهْوة؟",
+      "tr": "yā hala, yā hala! gahwe?",
+      "en": "Welcome, welcome! Coffee?",
+      "s": "Abu Ṭāriq"
+     },
+     {
+      "x": "إيمّا ما بِتِعْرِف هالْكِلْمة.",
+      "tr": "Ēmma mā bitiʕrif hal-kilme.",
+      "en": "Emma doesn't know this word."
+     },
+     {
+      "x": "شو؟",
+      "tr": "shū?",
+      "en": "What?",
+      "s": "Emma"
+     },
+     {
+      "x": "قَهْوة يا إيمّا، قَهْوة!",
+      "tr": "ʔahwe yā Ēmma, ʔahwe!",
+      "en": "Coffee, Emma, coffee!",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "آه! شُكْرا يا أَبو طارِق.",
+      "tr": "ā! shukran yā Abu Ṭāriʔ.",
+      "en": "Oh! Thank you, Abu Ṭāriq.",
+      "s": "Emma"
+     },
+     {
+      "x": "وَلَو يا بِنْتي. أَهْلا وْسَهْلا.",
+      "tr": "walaw yā binti. ahla w-sahla.",
+      "en": "Not at all, my dear. You're welcome here.",
+      "s": "Abu Ṭāriq"
+     }
+    ],
+    [
+     {
+      "x": "في بِنْت زْغيرة فوق.",
+      "tr": "fī bint zghīre fōʔ.",
+      "en": "There is a little girl upstairs."
+     },
+     {
+      "x": "مَرْحَبا! شو اسْمِك؟",
+      "tr": "marḥaba! shū ismik?",
+      "en": "Hello! What's your name?",
+      "s": "Jūd"
+     },
+     {
+      "x": "اسْمي إيمّا. وْإِنْتي، شو اسْمِك؟",
+      "tr": "ismi Ēmma. w-ʔinti, shū ismik?",
+      "en": "My name is Emma. And you, what's your name?",
+      "s": "Emma"
+     },
+     {
+      "x": "أَنا جود! هادا جِدّو، وْهاي سِتّي.",
+      "tr": "ana Jūd! hāda jiddo, w-hāy sitti.",
+      "en": "I'm Jūd! This is Grandpa, and this is Grandma.",
+      "s": "Jūd"
+     },
+     {
+      "x": "أَنا نَبيل، أَبو طارِق.",
+      "tr": "ana Nabīl, Abu Ṭārig.",
+      "en": "I'm Nabīl, Abu Ṭāriq.",
+      "s": "Abu Ṭāriq"
+     },
+     {
+      "x": "وْأَنا رُلى، إِمّ طارِق.",
+      "tr": "w-ʔana Rula, Imm Ṭāriʔ.",
+      "en": "And I'm Rula, Umm Ṭāriq.",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "تْشَرَّفْنا!",
+      "tr": "tsharrafna!",
+      "en": "Nice to meet you!",
+      "s": "Emma"
+     },
+     {
+      "x": "إِنْتي بِتِحْكي عَرَبي؟",
+      "tr": "inti bitiḥki ʕarabi?",
+      "en": "Do you speak Arabic?",
+      "s": "Jūd"
+     },
+     {
+      "x": "آه، بَحْكي عَرَبي شْوَيّ.",
+      "tr": "ā, baḥki ʕarabi shwayy.",
+      "en": "Yes, I speak a little Arabic.",
+      "s": "Emma"
+     },
+     {
+      "x": "جود بِتِضْحَك.",
+      "tr": "Jūd bitiḍḥak.",
+      "en": "Jūd laughs."
+     }
+    ],
+    [
+     {
+      "x": "تَحْت الدَّرَج في باب زْغير، مْسَكَّر.",
+      "tr": "taḥt id-daraj fī bāb zghīr, msakkar.",
+      "en": "Under the stairs there is a small door, locked."
+     },
+     {
+      "x": "شو هادا يا جود؟",
+      "tr": "shū hāda yā Jūd?",
+      "en": "What's this, Jūd?",
+      "s": "Emma"
+     },
+     {
+      "x": "هادا باب جِدّو. ما حَدا بِفوت.",
+      "tr": "hāda bāb jiddo. mā ḥada bifūt.",
+      "en": "That's Grandpa's door. Nobody goes in.",
+      "s": "Jūd"
+     },
+     {
+      "x": "ليش يا جود؟",
+      "tr": "lēsh yā Jūd?",
+      "en": "Why, Jūd?",
+      "s": "Emma"
+     },
+     {
+      "x": "ما بَعْرِف. هادا سِرّ.",
+      "tr": "mā baʕrif. hāda sirr.",
+      "en": "I don't know. It's a secret.",
+      "s": "Jūd"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "بِجَبَل عَمّان",
+     "tr": "bi-Jabal ʕammān",
+     "en": "in Jabal Amman, an old part of the city"
+    },
+    {
+     "x": "وْمَعْها شَنْطْتين",
+     "tr": "w-maʕha shanṭtēn",
+     "en": "and she has two suitcases with her"
+    },
+    {
+     "x": "الْبيت",
+     "tr": "il-bēt",
+     "en": "the house"
+    },
+    {
+     "x": "الْبَوّابة",
+     "tr": "il-bawwābe",
+     "en": "the gate"
+    },
+    {
+     "x": "خَضْرا",
+     "tr": "khaḍra",
+     "en": "green"
+    },
+    {
+     "x": "عَالْبَوّابة",
+     "tr": "ʕal-bawwābe",
+     "en": "at the gate"
+    },
+    {
+     "x": "حَبيبْتي",
+     "tr": "ḥabībti",
+     "en": "dear (to a woman or a girl)"
+    },
+    {
+     "x": "بْياخُد",
+     "tr": "byākhud",
+     "en": "takes"
+    },
+    {
+     "x": "يا هَلا",
+     "tr": "yā hala",
+     "en": "welcome"
+    },
+    {
+     "x": "قَهْوة",
+     "tr": "gahwe",
+     "en": "coffee: Abu Ṭāriq says g for this letter; most people in Amman say ʔahwe"
+    },
+    {
+     "x": "ما بِتِعْرِف",
+     "tr": "mā bitiʕrif",
+     "en": "doesn't know"
+    },
+    {
+     "x": "هالْكِلْمة",
+     "tr": "hal-kilme",
+     "en": "this word"
+    },
+    {
+     "x": "في",
+     "tr": "fī",
+     "en": "there is"
+    },
+    {
+     "x": "زْغير / زْغيرة",
+     "tr": "zghīr / zghīre",
+     "en": "small, little"
+    },
+    {
+     "x": "فوق",
+     "tr": "fōʔ",
+     "en": "upstairs"
+    },
+    {
+     "x": "هادا / هاي",
+     "tr": "hāda / hāy",
+     "en": "this (a man or a thing / a woman or a thing)"
+    },
+    {
+     "x": "جِدّو / سِتّي",
+     "tr": "jiddo / sitti",
+     "en": "grandpa / grandma"
+    },
+    {
+     "x": "تَحْت الدَّرَج",
+     "tr": "taḥt id-daraj",
+     "en": "under the stairs"
+    },
+    {
+     "x": "باب",
+     "tr": "bāb",
+     "en": "door"
+    },
+    {
+     "x": "مْسَكَّر",
+     "tr": "msakkar",
+     "en": "locked, closed"
+    },
+    {
+     "x": "ما حَدا بِفوت",
+     "tr": "mā ḥada bifūt",
+     "en": "nobody goes in"
+    },
+    {
+     "x": "يا بِنْتي",
+     "tr": "yā binti",
+     "en": "my dear (to a girl or a young woman; word for word, my daughter)"
+    },
+    {
+     "x": "بِتِحْكي",
+     "tr": "bitiḥki",
+     "en": "you speak (to a woman)"
+    },
+    {
+     "x": "بِتِضْحَك",
+     "tr": "bitiḍḥak",
+     "en": "laughs (she)"
+    },
+    {
+     "x": "ما بَعْرِف",
+     "tr": "mā baʕrif",
+     "en": "I don't know"
+    },
+    {
+     "x": "سِرّ",
+     "tr": "sirr",
+     "en": "a secret"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What colour is the gate?",
+     "options": [
+      "blue",
+      "green",
+      "white"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who greets Emma first?",
+     "options": [
+      "Umm Ṭāriq",
+      "Jūd",
+      "Abu Ṭāriq"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Abu Ṭāriq offer Emma?",
+     "options": [
+      "tea",
+      "water",
+      "coffee"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why doesn't Emma understand him at first?",
+     "options": [
+      "He speaks English.",
+      "He says the word with a g.",
+      "He speaks very fast."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who asks Emma her name?",
+     "options": [
+      "Jūd",
+      "Umm Ṭāriq",
+      "Abu Ṭāriq"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Whose is the small door under the stairs?",
+     "options": [
+      "Jūd's",
+      "Umm Ṭāriq's",
+      "Grandpa's"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-01-t1",
+   "title": "Messages from Umm Ṭāriq",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "مَرْحَبا يا إيمّا! أَنا إِمّ طارِق، صاحْبِة الْبيت.",
+      "tr": "marḥaba yā Ēmma! ana Imm Ṭāriʔ, ṣāḥbit il-bēt.",
+      "en": "Hello, Emma! I'm Umm Ṭāriq, the owner of the house.",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "أَهْلا وْسَهْلا فيكي بِعَمّان! كيفِك؟ وْكيف بْريسْتول؟",
+      "tr": "ahla w-sahla fīki bi-ʕammān! kīfik? w-kīf Brīstōl?",
+      "en": "Welcome to Amman! How are you? And how is Bristol?",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "الْبيت بِجَبَل عَمّان، وِالْبَوّابة خَضْرا.",
+      "tr": "il-bēt bi-Jabal ʕammān, w-il-bawwābe khaḍra.",
+      "en": "The house is in Jabal Amman, and the gate is green.",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "الشَّقّة تَحْت، وْإِحْنا فوق.",
+      "tr": "ish-shaʔʔa taḥt, w-ʔiḥna fōʔ.",
+      "en": "The flat is downstairs, and we're upstairs.",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "أَنا وْأَبو طارِق بِنِسْتَنّاكي عَالْبَوّابة.",
+      "tr": "ana w-ʔAbu Ṭāriʔ binistannāki ʕal-bawwābe.",
+      "en": "Abu Ṭāriq and I will wait for you at the gate.",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "جود، بِنْت طارِق، بِتْسَلِّم عَليكي كْتير. هِيِّ بِدّْها تْشوفِك!",
+      "tr": "Jūd, bint Ṭāriʔ, bitsallim ʕalēki ktīr. hiyye biddha tshūfik!",
+      "en": "Jūd, Ṭāriq's daughter, says a big hello. She wants to see you!",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "أَبو طارِق كَمان بِسَلِّم عَليكي.",
+      "tr": "Abu Ṭāriʔ kamān bisallim ʕalēki.",
+      "en": "Abu Ṭāriq says hello too.",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "أَنا بَطْبُخ كُلّ يوم، وِالْأَكِل كْتير.",
+      "tr": "ana baṭbukh kull yōm, w-il-ʔakil ktīr.",
+      "en": "I cook every day, and there's a lot of food.",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "يَلّا، مَع السَّلامة يا حَبيبْتي.",
+      "tr": "yalla, maʕ is-salāme yā ḥabībti.",
+      "en": "Right, goodbye, dear.",
+      "s": "Umm Ṭāriq"
+     }
+    ],
+    [
+     {
+      "x": "إيمّا، وين إِنْتي هَسّا؟ إِحْنا عَالْبَوّابة!",
+      "tr": "Ēmma, wēn inti hassa? iḥna ʕal-bawwābe!",
+      "en": "Emma, where are you now? We're at the gate!",
+      "s": "Umm Ṭāriq"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "صاحْبِة الْبيت",
+     "tr": "ṣāḥbit il-bēt",
+     "en": "the owner of the house"
+    },
+    {
+     "x": "فيكي",
+     "tr": "fīki",
+     "en": "you (to a woman), after ahla w-sahla"
+    },
+    {
+     "x": "بِعَمّان",
+     "tr": "bi-ʕammān",
+     "en": "in Amman"
+    },
+    {
+     "x": "كيف",
+     "tr": "kīf",
+     "en": "how"
+    },
+    {
+     "x": "بِجَبَل عَمّان",
+     "tr": "bi-Jabal ʕammān",
+     "en": "in Jabal Amman"
+    },
+    {
+     "x": "الْبَوّابة",
+     "tr": "il-bawwābe",
+     "en": "the gate"
+    },
+    {
+     "x": "خَضْرا",
+     "tr": "khaḍra",
+     "en": "green"
+    },
+    {
+     "x": "الشَّقّة",
+     "tr": "ish-shaʔʔa",
+     "en": "the flat"
+    },
+    {
+     "x": "تَحْت / فوق",
+     "tr": "taḥt / fōʔ",
+     "en": "downstairs / upstairs"
+    },
+    {
+     "x": "إِحْنا",
+     "tr": "iḥna",
+     "en": "we"
+    },
+    {
+     "x": "بِنِسْتَنّاكي",
+     "tr": "binistannāki",
+     "en": "we will wait for you (to a woman)"
+    },
+    {
+     "x": "عَالْبَوّابة",
+     "tr": "ʕal-bawwābe",
+     "en": "at the gate"
+    },
+    {
+     "x": "بِتْسَلِّم عَليكي",
+     "tr": "bitsallim ʕalēki",
+     "en": "says hello to you"
+    },
+    {
+     "x": "هِيِّ بِدّْها تْشوفِك",
+     "tr": "hiyye biddha tshūfik",
+     "en": "she wants to see you"
+    },
+    {
+     "x": "بَطْبُخ",
+     "tr": "baṭbukh",
+     "en": "I cook"
+    },
+    {
+     "x": "كُلّ يوم",
+     "tr": "kull yōm",
+     "en": "every day"
+    },
+    {
+     "x": "الْأَكِل",
+     "tr": "il-ʔakil",
+     "en": "the food"
+    },
+    {
+     "x": "يَلّا",
+     "tr": "yalla",
+     "en": "right then, OK"
+    },
+    {
+     "x": "حَبيبْتي",
+     "tr": "ḥabībti",
+     "en": "dear (to a woman)"
+    },
+    {
+     "x": "هَسّا",
+     "tr": "hassa",
+     "en": "now"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is Umm Ṭāriq?",
+     "options": [
+      "a teacher",
+      "the owner of the house",
+      "Ṭāriq's sister"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is the flat?",
+     "options": [
+      "downstairs",
+      "upstairs",
+      "next door"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who will wait for Emma at the gate?",
+     "options": [
+      "Jūd and her father",
+      "Umm Ṭāriq only",
+      "Umm Ṭāriq and Abu Ṭāriq"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Umm Ṭāriq do every day?",
+     "options": [
+      "She cooks.",
+      "She drives.",
+      "She goes to work."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is Jūd?",
+     "options": [
+      "Umm Ṭāriq's daughter",
+      "Ṭāriq's daughter",
+      "Emma's friend"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-01-t2",
+   "title": "The family group",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "ماما، بابا، سِتّي، جِدّو: هاي إيمّا!",
+      "tr": "māma, bāba, sitti, jiddo: hāy Ēmma!",
+      "en": "Mum, Dad, Grandma, Grandpa: this is Emma!",
+      "s": "Jūd"
+     },
+     {
+      "x": "مَرْحَبا! أَنا إيمّا، مِن بْريسْتول. شُكْرا يا جود!",
+      "tr": "marḥaba! ana Ēmma, min Brīstōl. shukran yā Jūd!",
+      "en": "Hello! I'm Emma, from Bristol. Thank you, Jūd!",
+      "s": "Emma"
+     },
+     {
+      "x": "بَحْكي عَرَبي شْوَيّ بَسّ.",
+      "tr": "baḥki ʕarabi shwayy bass.",
+      "en": "I only speak a little Arabic.",
+      "s": "Emma"
+     }
+    ],
+    [
+     {
+      "x": "يا هَلا يا هَلا! أَهْلين يا إيمّا.",
+      "tr": "yā hala yā hala! ahlēn yā Ēmma.",
+      "en": "Welcome, welcome! Hi, Emma.",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "مَرْحَبْتين! أَنا هالة، إِمّ جود. تْشَرَّفْنا!",
+      "tr": "marḥabtēn! ana Hāla, imm Jūd. tsharrafna!",
+      "en": "Hello! I'm Hāla, Jūd's mother. Nice to meet you!",
+      "s": "Hāla"
+     },
+     {
+      "x": "أَهْلا إيمّا! أَنا طارِق، أَبو جود. كيفِك؟",
+      "tr": "ahla Ēmma! ana Ṭāriʔ, abu Jūd. kīfik?",
+      "en": "Hi, Emma! I'm Ṭāriq, Jūd's father. How are you?",
+      "s": "Ṭāriq"
+     },
+     {
+      "x": "إِذا بِدِّك إِشي، إِحْنا فوق.",
+      "tr": "iza biddik ishi, iḥna fōʔ.",
+      "en": "If you need anything, we're upstairs.",
+      "s": "Ṭāriq"
+     },
+     {
+      "x": "أَهْلا وْسَهْلا يا بِنْتي.",
+      "tr": "ahla w-sahla yā binti.",
+      "en": "Welcome, my dear.",
+      "s": "Abu Ṭāriq"
+     }
+    ],
+    [
+     {
+      "x": "مْنيحة، الْحَمْدِ لِلَّه! يِسْلَموا يا طارِق، وْتْشَرَّفْنا يا هالة.",
+      "tr": "mnīḥa, il-ḥamdi lilla! yislamu yā Ṭāriʔ, w-tsharrafna yā Hāla.",
+      "en": "Fine, thank God! Thanks, Ṭāriq, and nice to meet you, Hāla.",
+      "s": "Emma"
+     },
+     {
+      "x": "إيمّا بِتِحْكي عَرَبي مْنيح!",
+      "tr": "Ēmma bitiḥki ʕarabi mnīḥ!",
+      "en": "Emma speaks Arabic well!",
+      "s": "Jūd"
+     },
+     {
+      "x": "شْوَيّ شْوَيّ يا جود!",
+      "tr": "shwayy shwayy yā Jūd!",
+      "en": "Little by little, Jūd!",
+      "s": "Emma"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ماما / بابا",
+     "tr": "māma / bāba",
+     "en": "Mum / Dad"
+    },
+    {
+     "x": "سِتّي / جِدّو",
+     "tr": "sitti / jiddo",
+     "en": "Grandma / Grandpa"
+    },
+    {
+     "x": "هاي",
+     "tr": "hāy",
+     "en": "this (a woman)"
+    },
+    {
+     "x": "مِن",
+     "tr": "min",
+     "en": "from"
+    },
+    {
+     "x": "بَسّ",
+     "tr": "bass",
+     "en": "only"
+    },
+    {
+     "x": "يا هَلا",
+     "tr": "yā hala",
+     "en": "welcome"
+    },
+    {
+     "x": "إِمّ جود / أَبو جود",
+     "tr": "imm Jūd / abu Jūd",
+     "en": "Jūd's mother / Jūd's father"
+    },
+    {
+     "x": "إِذا بِدِّك إِشي",
+     "tr": "iza biddik ishi",
+     "en": "if you need anything (to a woman)"
+    },
+    {
+     "x": "إِحْنا فوق",
+     "tr": "iḥna fōʔ",
+     "en": "we're upstairs"
+    },
+    {
+     "x": "يا بِنْتي",
+     "tr": "yā binti",
+     "en": "my dear (to a girl or a young woman; word for word, my daughter)"
+    },
+    {
+     "x": "بِتِحْكي",
+     "tr": "bitiḥki",
+     "en": "speaks (she)"
+    },
+    {
+     "x": "شْوَيّ شْوَيّ",
+     "tr": "shwayy shwayy",
+     "en": "little by little"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who adds Emma to the group?",
+     "options": [
+      "Ṭāriq",
+      "Jūd",
+      "Umm Ṭāriq"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is Emma from?",
+     "options": [
+      "Bristol",
+      "Amman",
+      "London"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is Hāla?",
+     "options": [
+      "Ṭāriq's sister",
+      "Emma's friend",
+      "Jūd's mother"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Ṭāriq tell Emma?",
+     "options": [
+      "He is at work.",
+      "They are upstairs.",
+      "He is very busy."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Jūd think of Emma's Arabic?",
+     "options": [
+      "It's good.",
+      "It's very bad.",
+      "She says nothing about it."
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-01-h1",
+   "title": "Three hellos on the stairs",
+   "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Emma meets Abu Ṭāriq, then Jūd; later Umm Ṭāriq greets her son and his wife.",
+   "paras": [
+    [
+     {
+      "x": "صَباح الْخير يا أَبو طارِق!",
+      "tr": "ṣabāḥ il-khēr yā Abu Ṭāriʔ!",
+      "en": "Good morning, Abu Ṭāriq!",
+      "s": "Emma"
+     },
+     {
+      "x": "صَباح النّور يا إيمّا. كيفِك؟",
+      "tr": "ṣabāḥ in-nūr yā Ēmma. kīfik?",
+      "en": "Good morning, Emma. How are you?",
+      "s": "Abu Ṭāriq"
+     },
+     {
+      "x": "مْنيحة، الْحَمْدِ لِلَّه. وْإِنْتَ؟",
+      "tr": "mnīḥa, il-ḥamdi lilla. w-ʔinta?",
+      "en": "Fine, thank God. And you?",
+      "s": "Emma"
+     },
+     {
+      "x": "تَمام، الْحَمْدِ لِلَّه.",
+      "tr": "tamām, il-ḥamdi lilla.",
+      "en": "Fine, thank God.",
+      "s": "Abu Ṭāriq"
+     },
+     {
+      "x": "وين جود؟",
+      "tr": "wēn Jūd?",
+      "en": "Where's Jūd?",
+      "s": "Emma"
+     },
+     {
+      "x": "جود فوق.",
+      "tr": "Jūd fōg.",
+      "en": "Jūd's upstairs.",
+      "s": "Abu Ṭāriq"
+     },
+     {
+      "x": "شُكْرا يا أَبو طارِق.",
+      "tr": "shukran yā Abu Ṭāriʔ.",
+      "en": "Thank you, Abu Ṭāriq.",
+      "s": "Emma"
+     }
+    ],
+    [
+     {
+      "x": "إيمّا! صَباح الْخير!",
+      "tr": "Ēmma! ṣabāḥ il-khēr!",
+      "en": "Emma! Good morning!",
+      "s": "Jūd"
+     },
+     {
+      "x": "صَباح النّور يا جود! كيفِك؟",
+      "tr": "ṣabāḥ in-nūr yā Jūd! kīfik?",
+      "en": "Good morning, Jūd! How are you?",
+      "s": "Emma"
+     },
+     {
+      "x": "مْنيحة كْتير! وْإِنْتي؟",
+      "tr": "mnīḥa ktīr! w-ʔinti?",
+      "en": "Very well! And you?",
+      "s": "Jūd"
+     },
+     {
+      "x": "تَمام، شُكْرا.",
+      "tr": "tamām, shukran.",
+      "en": "Fine, thanks.",
+      "s": "Emma"
+     },
+     {
+      "x": "مَع السَّلامة يا إيمّا!",
+      "tr": "maʕ is-salāme yā Ēmma!",
+      "en": "Bye, Emma!",
+      "s": "Jūd"
+     }
+    ],
+    [
+     {
+      "x": "مَرْحَبا يا طارِق، مَرْحَبا يا هالة! كيفْكُم؟",
+      "tr": "marḥaba yā Ṭāriʔ, marḥaba yā Hāla! kīfkum?",
+      "en": "Hello, Ṭāriq, hello, Hāla! How are you both?",
+      "s": "Umm Ṭāriq"
+     },
+     {
+      "x": "مَرْحَبْتين! الْحَمْدِ لِلَّه، تَمام.",
+      "tr": "marḥabtēn! il-ḥamdi lilla, tamām.",
+      "en": "Hello! Fine, thank God.",
+      "s": "Hāla"
+     },
+     {
+      "x": "مْنيح، الْحَمْدِ لِلَّه. وْإِنْتي يا ماما؟",
+      "tr": "mnīḥ, il-ḥamdi lilla. w-ʔinti yā māma?",
+      "en": "Fine, thank God. And you, Mum?",
+      "s": "Ṭāriq"
+     },
+     {
+      "x": "مْنيحة. أَهْلا وْسَهْلا يا حَبايْبي!",
+      "tr": "mnīḥa. ahla w-sahla yā ḥabāybi!",
+      "en": "Fine. Welcome, my dears!",
+      "s": "Umm Ṭāriq"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "وين",
+     "tr": "wēn",
+     "en": "where"
+    },
+    {
+     "x": "فوق",
+     "tr": "fōʔ",
+     "en": "upstairs: Abu Ṭāriq says fōg"
+    },
+    {
+     "x": "ماما",
+     "tr": "māma",
+     "en": "Mum"
+    },
+    {
+     "x": "يا حَبايْبي",
+     "tr": "yā ḥabāybi",
+     "en": "my dears"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who does Emma greet first?",
+     "options": [
+      "Jūd",
+      "Abu Ṭāriq",
+      "Umm Ṭāriq"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What time of day is it when Emma meets Abu Ṭāriq?",
+     "options": [
+      "evening",
+      "night",
+      "morning"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is Jūd?",
+     "options": [
+      "upstairs",
+      "at school",
+      "at the gate"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How is Jūd?",
+     "options": [
+      "not well",
+      "very well",
+      "tired"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who asks how two people are, both at once?",
+     "options": [
+      "Emma",
+      "Jūd",
+      "Umm Ṭāriq"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Emma asks Abu Ṭāriq how he is.",
+     "options": [
+      "True",
+      "False",
+      "Not said"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ṭāriq says he is tired.",
+     "options": [
+      "True",
+      "False",
+      "Not said"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-01-d",
+   "title": "Hello on the steps",
+   "lines": [
+    {
+     "x": "مَرْحَبا يا جود.",
+     "tr": "marḥaba yā Jūd.",
+     "en": "Hello, Jūd.",
+     "s": "Emma"
+    },
+    {
+     "x": "أَهْلين يا إيمّا، كيفِك؟",
+     "tr": "ahlēn yā Ēmma, kīfik?",
+     "en": "Hi, Emma, how are you?",
+     "s": "Jūd"
+    },
+    {
+     "x": "مْنيحة، الْحَمْدِ لِلَّه.",
+     "tr": "mnīḥa, il-ḥamdi lilla.",
+     "en": "Fine, thank God.",
+     "s": "Emma"
+    },
+    {
+     "x": "صَباح الْخير يا إِمّ طارِق.",
+     "tr": "ṣabāḥ il-khēr yā Imm Ṭāriʔ.",
+     "en": "Good morning, Umm Ṭāriq.",
+     "s": "Emma"
+    },
+    {
+     "x": "صَباح النّور يا إيمّا.",
+     "tr": "ṣabāḥ in-nūr yā Ēmma.",
+     "en": "Good morning, Emma.",
+     "s": "Umm Ṭāriq"
+    },
+    {
+     "x": "أَهْلا يا طارِق، كيفَك؟",
+     "tr": "ahla yā Ṭāriʔ, kīfak?",
+     "en": "Hi, Ṭāriq, how are you?",
+     "s": "Emma"
+    },
+    {
+     "x": "تَمام، شُكْرا. وْإِنْتي؟",
+     "tr": "tamām, shukran. w-ʔinti?",
+     "en": "Fine, thanks. And you?",
+     "s": "Ṭāriq"
+    },
+    {
+     "x": "أَنا هالة. شو اسْمِك؟",
+     "tr": "ana Hāla. shū ismik?",
+     "en": "I'm Hāla. What's your name?",
+     "s": "Hāla"
+    },
+    {
+     "x": "اسْمي إيمّا. تْشَرَّفْنا.",
+     "tr": "ismi Ēmma. tsharrafna.",
+     "en": "My name is Emma. Nice to meet you.",
+     "s": "Emma"
+    },
+    {
+     "x": "يِسْلَموا يا أَبو طارِق.",
+     "tr": "yislamu yā Abu Ṭāriʔ.",
+     "en": "Thanks, Abu Ṭāriq.",
+     "s": "Emma"
+    },
+    {
+     "x": "مَع السَّلامة يا جود.",
+     "tr": "maʕ is-salāme yā Jūd.",
+     "en": "Goodbye, Jūd.",
+     "s": "Emma"
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-01-tr",
+   "title": "At the gate",
+   "intro": "Hāla speaks first, then Emma, and so on.",
+   "lines": [
+    {
+     "en": "Hello! Are you Emma?",
+     "x": "مَرْحَبا! إِنْتي إيمّا؟",
+     "tr": "marḥaba! inti Ēmma?",
+     "alts": [
+      "أَهْلا! إِنْتي إيمّا؟",
+      "هَلا! إِنْتي إيمّا؟"
+     ]
+    },
+    {
+     "en": "Yes, I'm Emma. Hi!",
+     "x": "آه، أَنا إيمّا. أَهْلين!",
+     "tr": "ā, ana Ēmma. ahlēn!",
+     "alts": [
+      "آه، أَنا إيمّا. مَرْحَبا!",
+      "آه، أَنا إيمّا. مَرْحَبْتين!",
+      "آه، أَنا إيمّا. أَهْلا!",
+      "آه، اسْمي إيمّا. أَهْلين!",
+      "آه، اسْمي إيمّا. مَرْحَبا!"
+     ]
+    },
+    {
+     "en": "Welcome, Emma! My name is Hāla. How are you?",
+     "x": "أَهْلا وْسَهْلا يا إيمّا! اسْمي هالة. كيفِك؟",
+     "tr": "ahla w-sahla yā Ēmma! ismi Hāla. kīfik?",
+     "alts": [
+      "أَهْلا وْسَهْلا يا إيمّا! أَنا هالة. كيفِك؟"
+     ]
+    },
+    {
+     "en": "Fine, thank God. And you?",
+     "x": "مْنيحة، الْحَمْدِ لِلَّه. وْإِنْتي؟",
+     "tr": "mnīḥa, il-ḥamdi lilla. w-ʔinti?",
+     "alts": [
+      "الْحَمْدِ لِلَّه، مْنيحة. وْإِنْتي؟",
+      "مْنيحة، الْحَمْدِ لِلَّه. كيفِك إِنْتي؟"
+     ]
+    },
+    {
+     "en": "Fine, thanks. Nice to meet you.",
+     "x": "مْنيحة، شُكْرا. تْشَرَّفْنا.",
+     "tr": "mnīḥa, shukran. tsharrafna.",
+     "alts": [
+      "تَمام، شُكْرا. تْشَرَّفْنا."
+     ]
+    },
+    {
+     "en": "Me too, nice to meet you. I speak a little Arabic.",
+     "x": "وْأَنا كَمان، تْشَرَّفْنا. بَحْكي عَرَبي شْوَيّ.",
+     "tr": "w-ʔana kamān, tsharrafna. baḥki ʕarabi shwayy.",
+     "alts": [
+      "وْأَنا كَمان، تْشَرَّفْنا. بَحْكي شْوَيّ عَرَبي."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-01-b",
+   "title": "On the steps",
+   "sents": [
+    {
+     "x": "صَباح الْخير! إِنْتي إيمّا؟",
+     "tr": "ṣabāḥ il-khēr! inti Ēmma?",
+     "en": "Good morning! Are you Emma?",
+     "s": "Ṭāriq"
+    },
+    {
+     "x": "آه، أَنا إيمّا. وْإِنْتَ؟ شو اسْمَك؟",
+     "tr": "ā, ana Ēmma. w-ʔinta? shū ismak?",
+     "en": "Yes, I'm Emma. And you? What's your name?",
+     "s": "Emma"
+    },
+    {
+     "x": "اسْمي طارِق. أَهْلا وْسَهْلا!",
+     "tr": "ismi Ṭāriʔ. ahla w-sahla!",
+     "en": "My name is Ṭāriq. Welcome!",
+     "s": "Ṭāriq"
+    },
+    {
+     "x": "أَهْلين يا طارِق. تْشَرَّفْنا.",
+     "tr": "ahlēn yā Ṭāriʔ. tsharrafna.",
+     "en": "Hi, Ṭāriq. Nice to meet you.",
+     "s": "Emma"
+    },
+    {
+     "x": "تْشَرَّفْنا. كيفِك يا إيمّا؟",
+     "tr": "tsharrafna. kīfik yā Ēmma?",
+     "en": "Nice to meet you. How are you, Emma?",
+     "s": "Ṭāriq"
+    },
+    {
+     "x": "مْنيحة، الْحَمْدِ لِلَّه. بَحْكي عَرَبي شْوَيّ.",
+     "tr": "mnīḥa, il-ḥamdi lilla. baḥki ʕarabi shwayy.",
+     "en": "Fine, thank God. I speak a little Arabic.",
+     "s": "Emma"
+    },
+    {
+     "x": "شْوَيّ؟ لَأ، مْنيح كْتير!",
+     "tr": "shwayy? laʔ, mnīḥ ktīr!",
+     "en": "A little? No, very good!",
+     "s": "Ṭāriq"
+    },
+    {
+     "x": "شُكْرا يا طارِق. مَع السَّلامة.",
+     "tr": "shukran yā Ṭāriʔ. maʕ is-salāme.",
+     "en": "Thank you, Ṭāriq. Goodbye.",
+     "s": "Emma"
+    },
+    {
+     "x": "مَع السَّلامة يا إيمّا.",
+     "tr": "maʕ is-salāme yā Ēmma.",
+     "en": "Goodbye, Emma.",
+     "s": "Ṭāriq"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-01-sc",
+   "title": "At the green gate",
+   "speaker": "Umm Ṭāriq",
+   "brief": "You are Emma. You have just arrived at the green gate with your suitcases, and Umm Ṭāriq comes out. She is a woman: kīfik, w-ʔinti.",
+   "turns": [
+    {
+     "npc": "مَرْحَبا! إِنْتي إيمّا؟",
+     "npcEn": "Hello! Are you Emma?",
+     "tr": "marḥaba! inti Ēmma?",
+     "intent": "Say yes, greet her and give your name",
+     "accept": [
+      "آه، أَنا إيمّا. أَهْلين!",
+      "أَهْلين! آه، اسْمي إيمّا.",
+      "مَرْحَبْتين! آه، أَنا إيمّا."
+     ],
+     "acceptTr": [
+      "ā, ana Ēmma. ahlēn!",
+      "ahlēn! ā, ismi Ēmma.",
+      "marḥabtēn! ā, ana Ēmma."
+     ],
+     "require": [
+      {
+       "label": "yes",
+       "type": "contains",
+       "any": [
+        "آه"
+       ]
+      },
+      {
+       "label": "a greeting",
+       "type": "contains",
+       "any": [
+        "مَرْحَبا",
+        "أَهْلين",
+        "أَهْلا",
+        "هَلا",
+        "مَرْحَبْتين",
+        "صَباح الْخير"
+       ]
+      },
+      {
+       "label": "your name",
+       "type": "contains",
+       "any": [
+        "إيمّا"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "أَهْلا وْسَهْلا يا إيمّا! أَنا إِمّ طارِق. كيفِك؟",
+     "npcEn": "Welcome, Emma! I'm Umm Ṭāriq. How are you?",
+     "tr": "ahla w-sahla yā Ēmma! ana Imm Ṭāriʔ. kīfik?",
+     "intent": "Say how you are, and ask her back",
+     "accept": [
+      "مْنيحة، الْحَمْدِ لِلَّه. وْإِنْتي؟",
+      "الْحَمْدِ لِلَّه، مْنيحة. كيفِك إِنْتي؟",
+      "تَمام، شُكْرا. وْإِنْتي يا إِمّ طارِق؟"
+     ],
+     "acceptTr": [
+      "mnīḥa, il-ḥamdi lilla. w-ʔinti?",
+      "il-ḥamdi lilla, mnīḥa. kīfik inti?",
+      "tamām, shukran. w-ʔinti yā Imm Ṭāriʔ?"
+     ],
+     "require": [
+      {
+       "label": "how you are",
+       "type": "contains",
+       "any": [
+        "مْنيحة",
+        "الْحَمْدِ لِلَّه",
+        "تَمام"
+       ]
+      },
+      {
+       "label": "ask her back, to a woman",
+       "type": "contains",
+       "any": [
+        "وْإِنْتي",
+        "إِنْتي",
+        "كيفِك"
+       ]
+      },
+      {
+       "label": "mnīḥa: you are a woman",
+       "type": "none",
+       "any": [
+        "مْنيح"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "الْحَمْدِ لِلَّه. هادا أَبو طارِق، وْهاي جود.",
+     "npcEn": "Fine, thank God. This is Abu Ṭāriq, and this is Jūd.",
+     "tr": "il-ḥamdi lilla. hāda Abu Ṭāriʔ, w-hāy Jūd.",
+     "intent": "Greet Abu Ṭāriq and Jūd",
+     "accept": [
+      "مَرْحَبا يا أَبو طارِق! مَرْحَبا يا جود!",
+      "أَهْلين! كيفْكُم؟",
+      "هَلا يا جود! مَرْحَبا يا أَبو طارِق."
+     ],
+     "acceptTr": [
+      "marḥaba yā Abu Ṭāriʔ! marḥaba yā Jūd!",
+      "ahlēn! kīfkum?",
+      "hala yā Jūd! marḥaba yā Abu Ṭāriʔ."
+     ],
+     "require": [
+      {
+       "label": "a greeting",
+       "type": "contains",
+       "any": [
+        "مَرْحَبا",
+        "أَهْلين",
+        "أَهْلا",
+        "هَلا",
+        "مَرْحَبْتين",
+        "صَباح الْخير"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "بِتِحْكي عَرَبي؟",
+     "npcEn": "Do you speak Arabic?",
+     "tr": "bitiḥki ʕarabi?",
+     "intent": "Say yes, a little",
+     "accept": [
+      "آه، بَحْكي عَرَبي شْوَيّ.",
+      "شْوَيّ، شْوَيّ.",
+      "آه، شْوَيّ."
+     ],
+     "acceptTr": [
+      "ā, baḥki ʕarabi shwayy.",
+      "shwayy, shwayy.",
+      "ā, shwayy."
+     ],
+     "require": [
+      {
+       "label": "a little",
+       "type": "contains",
+       "any": [
+        "شْوَيّ"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "لَأ، بِتِحْكي مْنيح! تْشَرَّفْنا يا إيمّا.",
+     "npcEn": "No, you speak well! Nice to meet you, Emma.",
+     "tr": "laʔ, bitiḥki mnīḥ! tsharrafna yā Ēmma.",
+     "intent": "Thank her and say nice to meet you back",
+     "accept": [
+      "شُكْرا يا إِمّ طارِق! تْشَرَّفْنا.",
+      "يِسْلَموا! وْأَنا كَمان، تْشَرَّفْنا.",
+      "شُكْرا، تْشَرَّفْنا."
+     ],
+     "acceptTr": [
+      "shukran yā Imm Ṭāriʔ! tsharrafna.",
+      "yislamu! w-ʔana kamān, tsharrafna.",
+      "shukran, tsharrafna."
+     ],
+     "require": [
+      {
+       "label": "thank her",
+       "type": "contains",
+       "any": [
+        "شُكْرا",
+        "يِسْلَموا"
+       ]
+      },
+      {
+       "label": "nice to meet you",
+       "type": "contains",
+       "any": [
+        "تْشَرَّفْنا"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-01-k1",
+   "title": "Meeting the family",
+   "brief": "Answer as yourself: greet, say how you are and give your name. Where a question is to a man or to a woman, answer the one for you. Then greet a family: a man, a woman and everyone together.",
+   "prompts": [
+    {
+     "x": "مَرْحَبا!",
+     "tr": "marḥaba!",
+     "en": "Hello!",
+     "s": "Ṭāriq",
+     "hints": [
+      "أَهْلين",
+      "مَرْحَبْتين"
+     ],
+     "model": [
+      {
+       "x": "أَهْلين!",
+       "tr": "ahlēn!",
+       "en": "Hi!"
+      }
+     ],
+     "model2": [
+      {
+       "x": "مَرْحَبْتين!",
+       "tr": "marḥabtēn!",
+       "en": "Hello to you!"
+      }
+     ]
+    },
+    {
+     "x": "صَباح الْخير!",
+     "tr": "ṣabāḥ il-khēr!",
+     "en": "Good morning!",
+     "s": "Hāla",
+     "hints": [
+      "صَباح ..."
+     ],
+     "model": [
+      {
+       "x": "صَباح النّور!",
+       "tr": "ṣabāḥ in-nūr!",
+       "en": "Good morning! (the reply)"
+      }
+     ]
+    },
+    {
+     "x": "كيفَك؟",
+     "tr": "kīfak?",
+     "en": "How are you? (to a man)",
+     "s": "Hāla",
+     "hints": [
+      "مْنيح",
+      "الْحَمْدِ لِلَّه",
+      "وْإِنْتي"
+     ],
+     "model": [
+      {
+       "x": "مْنيح، الْحَمْدِ لِلَّه. وْإِنْتي؟",
+       "tr": "mnīḥ, il-ḥamdi lilla. w-ʔinti?",
+       "en": "Fine, thank God. And you? (a man speaking, to a woman)"
+      }
+     ]
+    },
+    {
+     "x": "كيفِك؟",
+     "tr": "kīfik?",
+     "en": "How are you? (to a woman)",
+     "s": "Ṭāriq",
+     "hints": [
+      "مْنيحة",
+      "الْحَمْدِ لِلَّه",
+      "وْإِنْتَ"
+     ],
+     "model": [
+      {
+       "x": "مْنيحة، الْحَمْدِ لِلَّه. وْإِنْتَ؟",
+       "tr": "mnīḥa, il-ḥamdi lilla. w-ʔinta?",
+       "en": "Fine, thank God. And you? (a woman speaking, to a man)"
+      }
+     ]
+    },
+    {
+     "x": "شو اسْمِك؟",
+     "tr": "shū ismik?",
+     "en": "What's your name? (to a woman)",
+     "s": "Umm Ṭāriq",
+     "hints": [
+      "اسْمي ...",
+      "وْإِنْتي"
+     ],
+     "model": [
+      {
+       "x": "اسْمي إيمّا. وْإِنْتي؟",
+       "tr": "ismi Ēmma. w-ʔinti?",
+       "en": "My name is Emma. And you?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Greet Abu Ṭāriq and ask how he is.",
+     "hints": [
+      "مَرْحَبا",
+      "كيفَك"
+     ],
+     "model": [
+      {
+       "x": "مَرْحَبا يا أَبو طارِق! كيفَك؟",
+       "tr": "marḥaba yā Abu Ṭāriʔ! kīfak?",
+       "en": "Hello, Abu Ṭāriq! How are you?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Greet Hāla and ask how she is.",
+     "hints": [
+      "مَرْحَبا",
+      "كيفِك"
+     ],
+     "model": [
+      {
+       "x": "مَرْحَبا يا هالة! كيفِك؟",
+       "tr": "marḥaba yā Hāla! kīfik?",
+       "en": "Hello, Hāla! How are you?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Greet the whole family and ask how they are.",
+     "hints": [
+      "مَرْحَبا",
+      "كيفْكُم"
+     ],
+     "model": [
+      {
+       "x": "مَرْحَبا! كيفْكُم؟",
+       "tr": "marḥaba! kīfkum?",
+       "en": "Hello! How are you all?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-01-w1",
+   "title": "A reply to Umm Ṭāriq",
+   "prompt": "Reply to Umm Ṭāriq's messages: greet her, say how you are, and thank her.",
+   "minWords": 10,
+   "maxWords": 60,
+   "plan": [
+    "A greeting, with her name",
+    "How you are",
+    "Thank you"
+   ],
+   "checks": [
+    {
+     "label": "a greeting",
+     "type": "contains",
+     "any": [
+      "مَرْحَبا",
+      "أَهْلين",
+      "أَهْلا",
+      "هَلا",
+      "مَرْحَبْتين",
+      "صَباح الْخير"
+     ]
+    },
+    {
+     "label": "how you are",
+     "type": "contains",
+     "any": [
+      "مْنيحة",
+      "مْنيح",
+      "الْحَمْدِ لِلَّه",
+      "تَمام"
+     ]
+    },
+    {
+     "label": "thank you",
+     "type": "contains",
+     "any": [
+      "شُكْرا",
+      "يِسْلَموا"
+     ]
+    },
+    {
+     "label": "At least 10 words",
+     "type": "minWords",
+     "n": 10
+    }
+   ],
+   "model": "مَرْحَبا يا إِمّ طارِق! أَنا مْنيحة، الْحَمْدِ لِلَّه. وْإِنْتي؟ شُكْرا كْتير! مَع السَّلامة.",
+   "modelTr": "marḥaba yā imm Ṭāriʔ! ana mnīḥa, il-ḥamdi lilla. w-ʔinti? shukran ktīr! maʕ is-salāme.",
+   "tr": "marḥaba yā Imm Ṭāriʔ! ana mnīḥa, il-ḥamdi lilla. w-ʔinti? shukran ktīr! maʕ is-salāme."
+  },
+  {
+   "id": "a1-01-w2",
+   "title": "Who I am",
+   "prompt": "Introduce yourself in the family group chat in four short lines: a greeting, your name, how you are, and goodbye.",
+   "minWords": 10,
+   "maxWords": 50,
+   "plan": [
+    "A greeting",
+    "Your name",
+    "How you are",
+    "Goodbye"
+   ],
+   "checks": [
+    {
+     "label": "Four short lines",
+     "type": "minSentences",
+     "n": 4
+    },
+    {
+     "label": "a greeting",
+     "type": "contains",
+     "any": [
+      "مَرْحَبا",
+      "أَهْلين",
+      "أَهْلا",
+      "هَلا",
+      "مَرْحَبْتين",
+      "صَباح الْخير"
+     ]
+    },
+    {
+     "label": "your name",
+     "type": "contains",
+     "any": [
+      "اسْمي",
+      "أَنا"
+     ]
+    },
+    {
+     "label": "how you are",
+     "type": "contains",
+     "any": [
+      "مْنيحة",
+      "مْنيح",
+      "الْحَمْدِ لِلَّه",
+      "تَمام"
+     ]
+    },
+    {
+     "label": "goodbye",
+     "type": "contains",
+     "any": [
+      "مَع السَّلامة"
+     ]
+    }
+   ],
+   "model": "مَرْحَبا! اسْمي إيمّا. أَنا مْنيحة، الْحَمْدِ لِلَّه. بَحْكي عَرَبي شْوَيّ. مَع السَّلامة!",
+   "modelTr": "marḥaba! ismi Ēmma. ana mnīḥa, il-ḥamdi lilla. baḥki ʕarabi shwayy. maʕ is-salāme!",
+   "tr": "marḥaba! ismi Ēmma. ana mnīḥa, il-ḥamdi lilla. baḥki ʕarabi shwayy. maʕ is-salāme!"
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "lesson": "a1-01-1",
+   "q": "A friend says marḥaba. Which reply fits?",
+   "x": "مَرْحَبا",
+   "tr": "marḥaba",
+   "options": [
+    "مَرْحَبْتين",
+    "صَباح النّور",
+    "وَلَو"
+   ],
+   "optionsTr": [
+    "marḥabtēn",
+    "ṣabāḥ in-nūr",
+    "walaw"
+   ],
+   "answer": 0,
+   "why": "marḥabtēn answers marḥaba."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-01-1",
+   "q": "You ask Hāla how she is. What do you say?",
+   "options": [
+    "كيفَك يا هالة؟",
+    "كيفِك يا هالة؟",
+    "كيفْكُم يا هالة؟"
+   ],
+   "optionsTr": [
+    "kīfak yā Hāla?",
+    "kīfik yā Hāla?",
+    "kīfkum yā Hāla?"
+   ],
+   "answer": 1,
+   "why": "kīfik for a woman."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-01-1",
+   "q": "Ṭāriq asks how you are. You are a woman. What do you answer?",
+   "options": [
+    "كيفِك، الْحَمْدِ لِلَّه.",
+    "مْنيح، الْحَمْدِ لِلَّه.",
+    "مْنيحة، الْحَمْدِ لِلَّه."
+   ],
+   "optionsTr": [
+    "kīfik, il-ḥamdi lilla.",
+    "mnīḥ, il-ḥamdi lilla.",
+    "mnīḥa, il-ḥamdi lilla."
+   ],
+   "answer": 2,
+   "why": "A woman says mnīḥa."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-01-1",
+   "en": "Good morning, Hāla. (the reply)",
+   "x": "صَباح النّور يا هالة.",
+   "tr": "ṣabāḥ in-nūr yā Hāla.",
+   "why": "The reply takes in-nūr."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-01-1",
+   "en": "Hi, Jūd! How are you all?",
+   "x": "هَلا يا جود! كيفْكُم؟",
+   "tr": "hala yā Jūd! kīfkum?",
+   "alts": [
+    "مَرْحَبا يا جود! كيفْكُم؟",
+    "أَهْلا يا جود! كيفْكُم؟"
+   ],
+   "why": "kīfkum for two or more people."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-01-1",
+   "q": "أَهْلين يا إيمّا. مْنيحة، ___ لِلَّه.",
+   "x": "الْحَمْدِ",
+   "tr": "ahlēn yā Ēmma. mnīḥa, il-ḥamdi lilla.",
+   "en": "Hi, Emma. Fine, thank God. (a woman speaking)",
+   "why": "il-ḥamdi lilla: thank God."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-01-1",
+   "q": "صَباح ___ يا هالة.",
+   "x": "الْخير",
+   "tr": "ṣabāḥ il-khēr yā Hāla.",
+   "en": "Good morning, Hāla. (you speak first)",
+   "why": "ṣabāḥ il-khēr comes first; ṣabāḥ in-nūr is the reply."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-01-2",
+   "q": "What does it mean?",
+   "x": "مين",
+   "tr": "mīn",
+   "options": [
+    "who",
+    "what",
+    "where"
+   ],
+   "answer": 0,
+   "why": "mīn: who."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-01-2",
+   "q": "What does he tell you?",
+   "x": "اسْمي طارِق.",
+   "tr": "ismi Ṭāriʔ.",
+   "options": [
+    "how he is",
+    "his name",
+    "where he lives"
+   ],
+   "answer": 1,
+   "why": "ismi: my name is."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-01-2",
+   "q": "A man sits down next to you in a café. How do you ask his name?",
+   "options": [
+    "شو اسْمِك؟",
+    "شو اسْمي؟",
+    "شو اسْمَك؟"
+   ],
+   "optionsTr": [
+    "shū ismik?",
+    "shū ismi?",
+    "shū ismak?"
+   ],
+   "answer": 2,
+   "why": "ismak for a man."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-01-2",
+   "en": "My name is Hāla. And you? (to a woman)",
+   "x": "اسْمي هالة. وْإِنْتي؟",
+   "tr": "ismi Hāla. w-ʔinti?",
+   "alts": [
+    "أَنا هالة. وْإِنْتي؟"
+   ],
+   "why": "inti for a woman."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-01-2",
+   "en": "No, I'm Jūd.",
+   "x": "لَأ، أَنا جود.",
+   "tr": "laʔ, ana Jūd.",
+   "alts": [
+    "لَأ، اسْمي جود."
+   ],
+   "why": "laʔ: no, with the catch at the end."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-01-2",
+   "q": "أَنا ___ مْنيحة.",
+   "x": "كَمان",
+   "tr": "ana kamān mnīḥa.",
+   "en": "I'm fine too. (a woman speaking)",
+   "why": "kamān: too."
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-01-2",
+   "en": "Welcome, Hāla! Nice to meet you.",
+   "x": "أَهْلا وْسَهْلا يا هالة! تْشَرَّفْنا.",
+   "tr": "ahla w-sahla yā Hāla! tsharrafna."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-01-3",
+   "q": "How do you read this word?",
+   "x": "ليش",
+   "tr": "lēsh",
+   "options": [
+    "nēsh",
+    "lēs",
+    "lēsh"
+   ],
+   "answer": 2,
+   "why": "ل is l, and ش, with three dots, is sh.",
+   "script": true
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-01-3",
+   "q": "Which one is mish, not?",
+   "options": [
+    "مِس",
+    "مِش",
+    "بِش"
+   ],
+   "optionsTr": [
+    "mis",
+    "mish",
+    "bish"
+   ],
+   "answer": 1,
+   "why": "sh has three dots.",
+   "script": true
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-01-3",
+   "q": "Which letter never joins to the letter after it?",
+   "options": [
+    "ب",
+    "ن",
+    "ر"
+   ],
+   "optionsTr": [
+    "b",
+    "n",
+    "r"
+   ],
+   "answer": 2,
+   "why": "ا د ر ز و never join to the next letter.",
+   "script": true
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-01-3",
+   "q": "ل ي ___",
+   "x": "ش",
+   "tr": "lēsh",
+   "en": "lēsh, why",
+   "why": "sh has three dots.",
+   "script": true
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-01-3",
+   "en": "day (yōm)",
+   "x": "يوم",
+   "tr": "yōm",
+   "script": true
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-01-3",
+   "en": "big (kbīr)",
+   "x": "كْبير",
+   "tr": "kbīr",
+   "script": true
+  }
+ ]
+}

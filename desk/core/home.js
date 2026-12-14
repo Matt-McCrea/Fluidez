@@ -57,7 +57,7 @@
   /* ---- home ---- */
   function link(href, text, cls) { var a = D.el('a', cls || '', text); a.href = href; return a; }
   /* the face of the desk, as on its phone app: the name (in both scripts where there are two), a word of welcome, the app's own pattern (theme.css) */
-  var FACE = { es: { hello: 'Bienvenida' }, ga: { hello: 'Fáilte' }, fr: { hello: 'Bienvenue' }, nl: { hello: 'Welkom' }, ru: { native: 'Свобо́дно', hello: 'Добро́ пожа́ловать' }, ar: { native: 'طَلَاقَة', hello: 'أَهْلًا' } };
+  var FACE = { es: { hello: 'Bienvenida' }, ga: { hello: 'Fáilte' }, fr: { hello: 'Bienvenue' }, nl: { hello: 'Welkom' }, ru: { native: 'Свобо́дно', hello: 'Добро́ пожа́ловать' }, ar: { native: 'طَلَاقَة', hello: 'أَهْلًا' }, lev: { native: 'طَلَاقَة', hello: 'أَهْلًا' } };
   function face(host) {
     var f = FACE[D.lang.code] || {}, b = D.el('div', 'face'), n = D.el('p', 'fname'); b.dataset.face = D.lang.code;
     n.appendChild(D.el('span', 'fbrand', D.brand())); if (f.native) { var s = D.el('span', 'fnative', f.native); s.lang = D.lang.bcp; s.dir = D.lang.dir; s.dataset.nosnd = '1'; n.appendChild(s); } b.appendChild(n);
@@ -321,7 +321,7 @@
     var ol = D.el('ol'); ['Point your phone camera at this square' + (ll ? '. It opens the app at your last lesson. You can also type ' : ', or type ') + bare, 'On an iPhone tap Share, then Add to Home Screen, so it opens like an app.'].forEach(function (x) { ol.appendChild(D.el('li', null, x)); });
     if (ll) { var lc = D.courseChapter(ll.ch), lt = lc && lc.lessons[ll.i - 1], li = D.el('li', null, 'Your last lesson' + (lt ? ' is ' + lt.title : '') + '. If the app is open already, tap the card at the top of the board, then Change place' + (D.lang.code === 'es' ? ' (Cambiar lugar)' : '') + ', and type this code: '); li.appendChild(D.el('b', 'code', ll.band + ' ' + ll.n + '.' + ll.i)); ol.appendChild(li); ol.appendChild(D.el('li', null, 'The code covers every lesson since your last code.')); }
     else ol.appendChild(D.el('li', null, 'Finish a lesson here and a code appears, so the phone knows what to practise.'));
-    if (/^(ru|ar)$/.test(D.lang.code)) ol.appendChild(D.el('li', null, 'Practise the letters there too: ' + (D.lang.code === 'ar' ? 'Script, then Letters.' : 'Letters.')));
+    if (/^(ru|ar|lev)$/.test(D.lang.code)) ol.appendChild(D.el('li', null, 'Practise the letters there too: ' + (D.lang.code === 'ar' ? 'Script, then Letters.' : 'Letters.')));
     sp.appendChild(ol); host.appendChild(sp);
     var a = D.el('a', 'btn', 'Open ' + pr.name + ' on this computer'); a.href = pr.url + (ll ? '#' + D.placeCode(ll) : ''); host.appendChild(a);
   });

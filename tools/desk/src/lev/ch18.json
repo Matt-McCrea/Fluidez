@@ -1,0 +1,996 @@
+{
+  "id": "a2-06",
+  "band": "A2",
+  "n": 6,
+  "title": "Love, put, answer",
+  "goal": "Use doubled verbs in every tense and the verbs that take a fixed preposition; talk about an old photo.",
+  "canDo": ["Use doubled verbs in the past, the present and orders (ḥaṭṭēt, biḥuṭṭ, ḥuṭṭ)", "Use verbs with their own preposition (dawwar ʕala, ḍiḥik ʕala, khāf min)", "Say istanna with no preposition, as Ammanis do (istannāni)", "Talk about an old photo and what you felt when you saw it", "Answer the phone and pass on regards"],
+  "voices": [],
+  "lessons": [
+    {
+      "id": "a2-06-l1",
+      "title": "Put, answer, stay: doubled verbs",
+      "canDo": "Use doubled verbs in the past, the present and orders.",
+      "intro": "Doubled verbs end in a double letter: ḥaṭṭ (put), radd (answer), ḍall (stay). ḥabb and kabb from A1 are verbs of this kind. The past adds -ēt, like ḥakēt; the present keeps the double.",
+      "words": [
+        {"x": "حَطّ، بِحُطّ", "tr": "ḥaṭṭ, biḥuṭṭ", "en": "to put", "msa": "حَطَّ"},
+        {"x": "رَدّ، بِرُدّ", "tr": "radd, birudd", "en": "to answer, to reply (to: ʕala)", "msa": "رَدَّ"},
+        {"x": "ضَلّ، بِضَلّ", "tr": "ḍall, biḍall", "en": "to stay; to keep on (doing)", "msa": "ظَلَّ"},
+        {"x": "حَسّ، بِحِسّ", "tr": "ḥass, biḥiss", "en": "to feel", "msa": "حَسَّ"},
+        {"x": "مَرّ، بِمُرّ", "tr": "marr, bimurr", "en": "to pass; to drop in (on: ʕala)", "msa": "مَرَّ"},
+        {"x": "لَفّ، بِلِفّ", "tr": "laff, biliff", "en": "to turn; to wrap", "msa": "لَفَّ"},
+        {"x": "عَدّ، بِعِدّ", "tr": "ʕadd, biʕidd", "en": "to count", "msa": "عَدَّ"},
+        {"x": "دَلّ، بِدِلّ", "tr": "dall, bidill", "en": "to show the way (to: ʕala)", "msa": "دَلَّ"},
+        {"x": "حَلّ، بِحِلّ", "tr": "ḥall, biḥill", "en": "to solve; to undo", "msa": "حَلَّ"},
+        {"x": "شَدّ، بِشِدّ", "tr": "shadd, bishidd", "en": "to pull; to tighten", "msa": "شَدَّ"},
+        {"x": "هَزّ، بِهِزّ", "tr": "hazz, bihizz", "en": "to shake", "msa": "هَزَّ"},
+        {"x": "نَطّ، بِنُطّ", "tr": "naṭṭ, binuṭṭ", "en": "to jump", "msa": "نَطَّ"},
+        {"x": "بَلّ، بِبِلّ", "tr": "ball, bibill", "en": "to make wet", "msa": "بَلَّ"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Past"},
+        {"t": "p", "html": "Before the endings for I, you and we, the past adds -ēt, as in <b>حَكيت</b> (ḥakēt). For he, she and they nothing new is added: <b>حَطّ</b> (ḥaṭṭ), <b>حَطَّت</b> (ḥaṭṭat), <b>حَطّوا</b> (ḥaṭṭu)."},
+        {
+          "t": "table",
+          "head": ["", "put", "Latin", "stay", "Latin"],
+          "targetCols": [1, 3],
+          "rows": [
+            ["I", "حَطّيت", "ḥaṭṭēt", "ضَلّيت", "ḍallēt"],
+            ["you (to a man)", "حَطّيت", "ḥaṭṭēt", "ضَلّيت", "ḍallēt"],
+            ["you (to a woman)", "حَطّيتي", "ḥaṭṭēti", "ضَلّيتي", "ḍallēti"],
+            ["he", "حَطّ", "ḥaṭṭ", "ضَلّ", "ḍall"],
+            ["she", "حَطَّت", "ḥaṭṭat", "ضَلَّت", "ḍallat"],
+            ["we", "حَطّينا", "ḥaṭṭēna", "ضَلّينا", "ḍallēna"],
+            ["you (to two or more)", "حَطّيتوا", "ḥaṭṭētu", "ضَلّيتوا", "ḍallētu"],
+            ["they", "حَطّوا", "ḥaṭṭu", "ضَلّوا", "ḍallu"]
+          ]
+        },
+        {"t": "h", "text": "Present"},
+        {"t": "p", "html": "The present keeps the double. The vowel after the first letter is u, i or a, and you learn it with the verb."},
+        {
+          "t": "table",
+          "head": ["vowel", "Arabic", "Latin", "English"],
+          "targetCols": [1],
+          "rows": [
+            ["u", "بِحُطّ، بِرُدّ، بِمُرّ، بِنُطّ", "biḥuṭṭ, birudd, bimurr, binuṭṭ", "puts, answers, passes, jumps"],
+            ["i", "بِحِبّ، بِحِسّ، بِلِفّ، بِعِدّ، بِدِلّ", "biḥibb, biḥiss, biliff, biʕidd, bidill", "loves, feels, turns, counts, shows the way"],
+            ["i", "بِحِلّ، بِشِدّ، بِهِزّ، بِبِلّ، بِرِنّ، بِكِبّ", "biḥill, bishidd, bihizz, bibill, birinn, bikibb", "solves, pulls, shakes, wets, rings, throws away"],
+            ["a", "بِضَلّ", "biḍall", "stays"]
+          ]
+        },
+        {
+          "t": "table",
+          "head": ["", "present", "Latin", "after biddi, raḥ, lāzim, kān", "Latin"],
+          "targetCols": [1, 3],
+          "rows": [
+            ["I", "بَحُطّ", "baḥuṭṭ", "أَحُطّ", "aḥuṭṭ"],
+            ["you (to a man)", "بِتْحُطّ", "bitḥuṭṭ", "تْحُطّ", "tḥuṭṭ"],
+            ["you (to a woman)", "بِتْحُطّي", "bitḥuṭṭi", "تْحُطّي", "tḥuṭṭi"],
+            ["he", "بِحُطّ", "biḥuṭṭ", "يْحُطّ", "yḥuṭṭ"],
+            ["she", "بِتْحُطّ", "bitḥuṭṭ", "تْحُطّ", "tḥuṭṭ"],
+            ["we", "بِنْحُطّ", "binḥuṭṭ", "نْحُطّ", "nḥuṭṭ"],
+            ["you (to two or more)", "بِتْحُطّوا", "bitḥuṭṭu", "تْحُطّوا", "tḥuṭṭu"],
+            ["they", "بِحُطّوا", "biḥuṭṭu", "يْحُطّوا", "yḥuṭṭu"]
+          ]
+        },
+        {"t": "p", "html": "The same with i and a: <b>بِدّي أَحِسّ</b> (biddi aḥiss), <b>رَح أَضَلّ</b> (raḥ aḍall), <b>كان يْحِبّ</b> (kān yḥibb)."},
+        {"t": "h", "text": "Orders"},
+        {
+          "t": "table",
+          "head": ["", "to a man / a woman / two or more", "Latin"],
+          "targetCols": [1],
+          "rows": [
+            ["put", "حُطّ / حُطّي / حُطّوا", "ḥuṭṭ / ḥuṭṭi / ḥuṭṭu"],
+            ["answer", "رُدّ / رُدّي / رُدّوا", "rudd / ruddi / ruddu"],
+            ["stay", "ضَلّ / ضَلّي / ضَلّوا", "ḍall / ḍalli / ḍallu"],
+            ["count", "عِدّ / عِدّي / عِدّوا", "ʕidd / ʕiddi / ʕiddu"],
+            ["turn", "لِفّ / لِفّي / لِفّوا", "liff / liffi / liffu"]
+          ]
+        },
+        {"t": "h", "text": "ḍall: stay, keep on"},
+        {"t": "p", "html": "<b>ضَلّيت بِالْبيت</b> (ḍallēt bil-bēt): I stayed at home. With a verb after it, ḍall means kept on, and the verb has no b-, as after kān: <b>ضَلّ يِحْكي ساعة</b> (ḍall yiḥki sāʕa), he kept talking for an hour. With b-, <b>ضَلّ بِحْكي</b> (ḍall biḥki), is heard too."},
+        {"t": "h", "text": "On the phone"},
+        {"t": "list", "items": ["<b>رُدّ عَالتَّلَفون!</b> (rudd ʕat-talafōn!): answer the phone! (to a man)", "<b>ما رَدّ عَلَيّ.</b> (mā radd ʕalayy.): he didn't answer me.", "<b>رَح أَرُدّ عَليك بَعْدين.</b> (raḥ arudd ʕalēk baʕdēn.): I'll get back to you later. (to a man)", "<b>رَنّيت عَليها مَرّْتين.</b> (rannēt ʕalēha marrtēn.): I rang her twice. rann is doubled too."]},
+        {
+          "t": "ex",
+          "items": [
+            {"x": "حَطّيت الصّورة عَالطّاوْلة.", "tr": "ḥaṭṭēt iṣ-ṣūra ʕaṭ-ṭāwla.", "en": "I put the photo on the table."},
+            {"x": "وين حَطّيتي الْمُفْتاح؟", "tr": "wēn ḥaṭṭēti il-muftāḥ?", "en": "Where did you put the key? (to a woman)"},
+            {"x": "رَنّيت عَليه مَرّْتين، وْما رَدّ.", "tr": "rannēt ʕalē marrtēn, w-mā radd.", "en": "I rang him twice, and he didn't answer."},
+            {"x": "ضَلَّت بِالْبيت كُلّ الْيوم.", "tr": "ḍallat bil-bēt kull il-yōm.", "en": "She stayed at home all day."},
+            {"x": "بَحِسّ إِنُّه الْبيت فاضي.", "tr": "baḥiss inno il-bēt fāḍi.", "en": "I feel that the house is empty."},
+            {"x": "جود عَدَّت الشَّرايِط مَرّة تانْية.", "tr": "Jūd ʕaddat ish-sharāyiṭ marra tānye.", "en": "Jūd counted the tapes again."},
+            {"x": "لِفّ يَمين عِنْد الْإِشارة.", "tr": "liff yamīn ʕind il-ʔishāra.", "en": "Turn right at the traffic lights."}
+          ]
+        },
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>ḥaṭṭt</i> is wrong for I put: <i>ḥaṭṭēt</i>.<br><i>biḥaṭṭ</i> is wrong: <i>biḥuṭṭ</i>.<br><i>raddni</i> is wrong for he answered me: <i>radd ʕalayy</i>."}
+      ],
+      "rules": ["Past: -ēt before the endings of I, you and we (ḥaṭṭēt, ḥaṭṭēti, ḥaṭṭēna); ḥaṭṭ, ḥaṭṭat, ḥaṭṭu", "Present: the double stays, and the vowel comes with the verb (biḥuṭṭ, biḥiss, biḍall)", "Orders: ḥuṭṭ, ḥuṭṭi, ḥuṭṭu", "ḍall + the present without b-: kept on (ḍall yiḥki)", "radd ʕala: answer someone"],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "I put the bag on the chair.", "options": ["بَحُطّ الْكيس عَالْكُرْسي.", "حَطّيت الْكيس عَالْكُرْسي.", "حَطَّت الْكيس عَالْكُرْسي."], "optionsTr": ["baḥuṭṭ il-kīs ʕal-kursi.", "ḥaṭṭēt il-kīs ʕal-kursi.", "ḥaṭṭat il-kīs ʕal-kursi."], "answer": 1, "why": "I put (past): ḥaṭṭēt."},
+            {"q": "What happened?", "x": "رَنّيت عَلى خالْتي تَلات مَرّات، وْما رَدَّت عَلَيّ.", "tr": "rannēt ʕala khālti talāt marrāt, w-mā raddat ʕalayy.", "options": ["My aunt rang three times.", "I didn't answer my aunt.", "My aunt didn't answer."], "answer": 2, "why": "mā raddat ʕalayy = she didn't answer me."},
+            {"q": "Answer the phone! (to a woman)", "options": ["رُدّي عَالتَّلَفون!", "رُدّ عَالتَّلَفون!", "رَدّيتي عَالتَّلَفون!"], "optionsTr": ["ruddi ʕat-talafōn!", "rudd ʕat-talafōn!", "raddēti ʕat-talafōn!"], "answer": 0, "why": "An order to a woman: ruddi."},
+            {"q": "How long did he talk on the phone?", "x": "ضَلّ يِحْكي عَالتَّلَفون ساعْتين.", "tr": "ḍall yiḥki ʕat-talafōn sāʕtēn.", "options": ["an hour", "two hours", "two minutes"], "answer": 1, "why": "ḍall yiḥki = he kept talking; sāʕtēn = two hours."},
+            {"q": "She stayed at her sister's.", "options": ["ضَلّيت عِنْد أُخْتْها.", "ضَلّ عِنْد أُخْتْها.", "ضَلَّت عِنْد أُخْتْها."], "optionsTr": ["ḍallēt ʕind ukhtha.", "ḍall ʕind ukhtha.", "ḍallat ʕind ukhtha."], "answer": 2, "why": "She stayed: ḍallat."},
+            {"q": "Where do you put the key? (to a man)", "options": ["وين بِتْحُطّ الْمُفْتاح؟", "وين بِتْحَطّ الْمُفْتاح؟", "وين بِتْحُطّي الْمُفْتاح؟"], "optionsTr": ["wēn bitḥuṭṭ il-muftāḥ?", "wēn bitḥaṭṭ il-muftāḥ?", "wēn bitḥuṭṭi il-muftāḥ?"], "answer": 0, "why": "The present of ḥaṭṭ has u; to a man: bitḥuṭṭ."},
+            {"q": "Where did the man go after he dropped in?", "x": "خالي مَرّ عَلَيّ الصُّبْح، وْبَعْدين راح عَالسّوق.", "tr": "khāli marr ʕalayy iṣ-ṣubḥ, w-baʕdēn rāḥ ʕas-sūʔ.", "options": ["to the clinic", "to the market", "home"], "answer": 1, "why": "baʕdēn rāḥ ʕas-sūʔ = then he went to the market."},
+            {"q": "What does Jūd do every night?", "x": "جود كُلّ ليلة بِتْعِدّ الشَّرايِط، وْبِتْحُطّْهُم بِالْعُلْبة.", "tr": "Jūd kull lēle bitʕidd ish-sharāyiṭ, w-bitḥuṭṭhum bil-ʕulbe.", "options": ["She counts the tapes and puts them in the box.", "She listens to one tape and writes about it.", "She takes every tape out of the box and listens to it."], "answer": 0, "why": "bitʕidd = she counts; bitḥuṭṭhum = she puts them."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the verb",
+          "help": "Put the verb in brackets in the right form.",
+          "items": [
+            {"q": "أَنا ___ الصّورة بِالْكْتاب مْبارِح. (حَطّ)", "qTr": "ana ___ iṣ-ṣūra bil-ktāb mbāriḥ. (ḥaṭṭ)", "x": "حَطّيت", "tr": "ḥaṭṭēt", "en": "I put the photo in the book yesterday.", "why": "I, past: ḥaṭṭēt."},
+            {"q": "هِيِّ ___ بِالْبيت مْبارِح. (ضَلّ)", "qTr": "hiyye ___ bil-bēt mbāriḥ. (ḍall)", "x": "ضَلَّت", "tr": "ḍallat", "en": "She stayed at home yesterday.", "why": "She, past: ḍallat."},
+            {"q": "هُوِّ دايْما ___ عَالتَّلَفون. (رَدّ)", "qTr": "huwwe dāyman ___ ʕat-talafōn. (radd)", "x": "بِرُدّ", "tr": "birudd", "en": "He always answers the phone.", "why": "He, present: birudd, with u."},
+            {"q": "يا جود، ___ الشَّرايِط! (عَدّ)", "qTr": "yā Jūd, ___ ish-sharāyiṭ! (ʕadd)", "x": "عِدّي", "tr": "ʕiddi", "en": "Jūd, count the tapes!", "why": "An order to a girl: ʕiddi."},
+            {"q": "إِحْنا ___ عَلى سِتّي بَعْد الْمَدْرَسة. (مَرّ)", "qTr": "iḥna ___ ʕala sitti baʕd il-madrase. (marr)", "x": "مَرّينا", "tr": "marrēna", "en": "We dropped in on Grandma after school.", "why": "We, past: marrēna."},
+            {"q": "أَنا لازِم ___ هون شْوَيّ. (ضَلّ)", "qTr": "ana lāzim ___ hōn shwayy. (ḍall)", "x": "أَضَلّ", "tr": "aḍall", "en": "I have to stay here a bit.", "why": "After lāzim, no b-: aḍall."},
+            {"q": "إِنْتو وين ___ الْمُفْتاح؟ (حَطّ)", "qTr": "intu wēn ___ il-muftāḥ? (ḥaṭṭ)", "x": "حَطّيتوا", "tr": "ḥaṭṭētu", "en": "Where did you put the key? (to two or more)", "why": "You (two or more), past: ḥaṭṭētu."},
+            {"q": "الْوْلاد ___ بِالْحَديقة كُلّ يوم. (نَطّ)", "qTr": "il-wlād ___ bil-ḥadīʔa kull yōm. (naṭṭ)", "x": "بِنُطّوا", "tr": "binuṭṭu", "en": "The children jump about in the park every day.", "why": "They, present: binuṭṭu."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "I put the key on the table.", "x": "حَطّيت الْمُفْتاح عَالطّاوْلة.", "tr": "ḥaṭṭēt il-muftāḥ ʕaṭ-ṭāwla.", "why": "I put: ḥaṭṭēt."},
+            {"en": "She didn't answer me.", "x": "ما رَدَّت عَلَيّ.", "tr": "mā raddat ʕalayy.", "why": "radd ʕala; she: raddat."},
+            {"en": "We stayed at home on Friday.", "x": "ضَلّينا بِالْبيت يوم الْجُمْعة.", "tr": "ḍallēna bil-bēt yōm il-jumʕa.", "alts": ["يوم الْجُمْعة ضَلّينا بِالْبيت."], "altsTr": ["yōm il-jumʕa ḍallēna bil-bēt."], "why": "We stayed: ḍallēna."},
+            {"en": "Turn left here. (to a woman)", "x": "لِفّي شْمال هون.", "tr": "liffi shmāl hōn.", "alts": ["هون لِفّي شْمال."], "altsTr": ["hōn liffi shmāl."], "why": "An order to a woman: liffi."},
+            {"en": "He kept talking for an hour.", "x": "ضَلّ يِحْكي ساعة.", "tr": "ḍall yiḥki sāʕa.", "alts": ["ضَلّ بِحْكي ساعة."], "altsTr": ["ḍall biḥki sāʕa."], "why": "ḍall + yiḥki: kept talking."},
+            {"en": "Where do you put the photos? (to a man)", "x": "وين بِتْحُطّ الصُّوَر؟", "tr": "wēn bitḥuṭṭ iṣ-ṣuwar?", "why": "To a man: bitḥuṭṭ."},
+            {"en": "I feel that the house is quiet.", "x": "بَحِسّ إِنُّه الْبيت هادي.", "tr": "baḥiss inno il-bēt hādi.", "why": "I feel that: baḥiss inno."},
+            {"en": "Answer the phone! (to two or more)", "x": "رُدّوا عَالتَّلَفون!", "tr": "ruddu ʕat-talafōn!", "why": "An order to two or more: ruddu."}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences: where you put your keys and your phone when you get home, and who always answers the phone at your place.",
+              "checks": [
+                {"label": "put: baḥuṭṭ, ḥaṭṭēt", "type": "contains", "any": ["بَحُطّ", "بَحُطُّه", "بَحُطّْها", "حَطّيت", "بِنْحُطّ"]},
+                {"label": "answer: birudd, bitrudd", "type": "contains", "any": ["بِرُدّ", "بِتْرُدّ", "بَرُدّ", "رَدّ", "بِرُدّوا"]},
+                {"label": "three sentences", "type": "minSentences", "n": 3}
+              ],
+              "model": "كُلّ يوم بَعْد الشُّغْل، بَحُطّ الْمُفْتاح عَالطّاوْلة جَنْب الْباب. التَّلَفون بَحُطُّه جَنْب التَّخْت. بِبيت أَهْلي، إِمّي دايْما بِتْرُدّ عَالتَّلَفون.",
+              "modelTr": "kull yōm baʕd ish-shughl, baḥuṭṭ il-muftāḥ ʕaṭ-ṭāwla janb il-bāb. it-talafōn baḥuṭṭo janb it-takht. bi-bēt ahli, immi dāyman bitrudd ʕat-talafōn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-06-l2",
+      "title": "Wait for, look for: verbs and their preposition",
+      "canDo": "Use istanna with no preposition, and verbs that take ʕala, min or maʕ.",
+      "intro": "Some verbs take a preposition where English has none, or none where English has one. Learn each verb with its preposition: dawwar ʕala, look for; istanna, wait for, with nothing after it.",
+      "words": [
+        {"x": "اسْتَنّى، بِسْتَنّى", "tr": "istanna, bistanna", "en": "to wait, to wait for (no preposition)"},
+        {"x": "دَوَّر، بِدَوِّر", "tr": "dawwar, bidawwir", "en": "to look for (ʕala); to turn", "msa": "دَوَّرَ"},
+        {"x": "ضِحِك، بِضْحَك", "tr": "ḍiḥik, biḍḥak", "en": "to laugh (at: ʕala)", "msa": "ضَحِكَ"},
+        {"x": "خاف، بِخاف", "tr": "khāf, bikhāf", "en": "to be afraid (of: min)", "msa": "خَافَ"},
+        {"x": "صَبَر، بِصْبُر", "tr": "ṣabar, biṣbur", "en": "to be patient (with: ʕala)", "msa": "صَبَرَ"},
+        {"x": "لام، بِلوم", "tr": "lām, bilūm", "en": "to blame", "msa": "لَامَ"},
+        {"x": "كَلْب / كْلاب", "tr": "kalb / klāb", "en": "dog / dogs", "msa": "كَلْب"},
+        {"x": "ضَرَب، بِضْرُب", "tr": "ḍarab, biḍrub", "en": "to hit", "msa": "ضَرَبَ"},
+        {"x": "مَسَك، بِمْسِك", "tr": "masak, bimsik", "en": "to hold, to grab", "msa": "مَسَكَ"},
+        {"x": "هَرَب، بِهْرُب", "tr": "harab, bihrub", "en": "to run away (from: min)", "msa": "هَرَبَ"},
+        {"x": "بِسّة / بْساس", "tr": "bisse / bsās", "en": "cat / cats"},
+        {"x": "حَيْوان / حَيْوانات", "tr": "ḥaywān / ḥaywānāt", "en": "animal / animals", "msa": "حَيَوَان"},
+        {"x": "صَرْصور / صَراصير", "tr": "ṣarṣūr / ṣarāṣīr", "en": "cockroach / cockroaches", "msa": "صُرْصُور"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "No preposition: istanna"},
+        {"t": "p", "html": "<b>اسْتَنّى</b> (istanna) is wait and wait for. The person or thing comes straight after it: <b>اسْتَنّيت الْباص</b> (istannēt il-bāṣ), I waited for the bus."},
+        {
+          "t": "table",
+          "head": ["", "past", "Latin", "present", "Latin"],
+          "targetCols": [1, 3],
+          "rows": [
+            ["I", "اسْتَنّيت", "istannēt", "بَسْتَنّى", "bastanna"],
+            ["you (to a man)", "اسْتَنّيت", "istannēt", "بِتِسْتَنّى", "bitistanna"],
+            ["you (to a woman)", "اسْتَنّيتي", "istannēti", "بِتِسْتَنّي", "bitistanni"],
+            ["he", "اسْتَنّى", "istanna", "بِسْتَنّى", "bistanna"],
+            ["she", "اسْتَنَّت", "istannat", "بِتِسْتَنّى", "bitistanna"],
+            ["we", "اسْتَنّينا", "istannēna", "بِنِسْتَنّى", "binistanna"],
+            ["you (to two or more)", "اسْتَنّيتوا", "istannētu", "بِتِسْتَنّوا", "bitistannu"],
+            ["they", "اسْتَنّوا", "istannu", "بِسْتَنّوا", "bistannu"]
+          ]
+        },
+        {"t": "p", "html": "Orders: <b>اسْتَنّى</b> (istanna), <b>اسْتَنّي</b> (istanni), <b>اسْتَنّوا</b> (istannu). With an ending, the last a is long: <b>اسْتَنّاني</b> (istannāni), he waited for me, or as an order, wait for me! (to a man); <b>بَسْتَنّاك</b> (bastannāk), I'm waiting for you (to a man); <b>اسْتَنّيتِك</b> (istannētik), I waited for you (to a woman)."},
+        {"t": "h", "text": "With ʕala"},
+        {
+          "t": "table",
+          "head": ["Arabic", "Latin", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["دَوَّر عَلى", "dawwar ʕala", "look for"],
+            ["ضِحِك عَلى", "ḍiḥik ʕala", "laugh at"],
+            ["رَدّ عَلى", "radd ʕala", "answer (someone)"],
+            ["مَرّ عَلى", "marr ʕala", "drop in on"],
+            ["دَلّ عَلى", "dall ʕala", "show the way to"],
+            ["صَبَر عَلى", "ṣabar ʕala", "be patient with"]
+          ]
+        },
+        {"t": "h", "text": "With min and maʕ"},
+        {
+          "t": "table",
+          "head": ["Arabic", "Latin", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["خاف مِن", "khāf min", "be afraid of"],
+            ["هَرَب مِن", "harab min", "run away from"],
+            ["حَكى مَع", "ḥaka maʕ", "talk to"],
+            ["قَعَد مَع", "ʔaʕad maʕ", "sit with"]
+          ]
+        },
+        {"t": "p", "html": "The endings of unit 3 go on the preposition: <b>دَوَّرْت عَليه</b> (dawwart ʕalē), I looked for it; <b>ضِحْكَت عَلَيّ</b> (ḍiḥkat ʕalayy), she laughed at me; <b>خِفْت مِنُّه</b> (khift minno), I was afraid of him."},
+        {
+          "t": "ex",
+          "items": [
+            {"x": "بَدَوِّر عَلى مُفْتاحي.", "tr": "badawwir ʕala muftāḥi.", "en": "I'm looking for my key."},
+            {"x": "اسْتَنّيت أَخوي ساعة قُدّام الْمَدْرَسة.", "tr": "istannēt akhūy sāʕa ʔuddām il-madrase.", "en": "I waited for my brother for an hour in front of the school."},
+            {"x": "جود بِتْخاف مِن الْكْلاب.", "tr": "Jūd bitkhāf min il-klāb.", "en": "Jūd is afraid of dogs."},
+            {"x": "كُلّ النّاس ضِحْكوا عَلَيّ.", "tr": "kull in-nās ḍiḥku ʕalayy.", "en": "Everyone laughed at me."},
+            {"x": "مُمْكِن تْدِلّْني عَلى الصَّيْدَلِيّة؟", "tr": "mumkin tdillni ʕala iṣ-ṣaydaliyye?", "en": "Can you show me the way to the pharmacy? (to a man)"},
+            {"x": "الْبِسّة هَرْبَت مِن الْكَلْب.", "tr": "il-bisse harbat min il-kalb.", "en": "The cat ran away from the dog."},
+            {"x": "يا إِمّي، اصْبُري عَلَيّ شْوَيّ!", "tr": "yā immi, iṣburi ʕalayy shwayy!", "en": "Mum, be patient with me a little!"},
+            {"x": "مَسَك الْبِسّة، وْحَطّْها بَرّا.", "tr": "masak il-bisse, w-ḥaṭṭha barra.", "en": "He grabbed the cat and put it outside."},
+            {"x": "لا تِضْرُب أَخوك!", "tr": "la tiḍrub akhūk!", "en": "Don't hit your brother! (to a boy)"},
+            {"x": "لا تْلومْني، ما كان عِنْدي وَقْت!", "tr": "la tlūmni, mā kān ʕindi waʔt!", "en": "Don't blame me, I didn't have time! (to a man)"}
+          ]
+        },
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>istannēt lal-bāṣ</i> is wrong: <i>istannēt il-bāṣ</i>.<br><i>dawwart il-muftāḥ</i> is wrong for I looked for the key: <i>dawwart ʕal-muftāḥ</i>.<br><i>bakhāf il-klāb</i> is wrong: <i>bakhāf min il-klāb</i>."}
+      ],
+      "rules": ["istanna (wait for) takes no preposition: istannēt il-bāṣ, istannāni", "With ʕala: dawwar, ḍiḥik, radd, marr, dall, ṣabar", "With min: khāf, harab; with maʕ: ḥaka, ʔaʕad", "Endings go on the preposition: dawwart ʕalē, khift minno"],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "I waited for the bus for half an hour.", "options": ["اسْتَنّيت لَلْباص نُصّ ساعة.", "اسْتَنّيت عَالْباص نُصّ ساعة.", "اسْتَنّيت الْباص نُصّ ساعة."], "optionsTr": ["istannēt lal-bāṣ nuṣṣ sāʕa.", "istannēt ʕal-bāṣ nuṣṣ sāʕa.", "istannēt il-bāṣ nuṣṣ sāʕa."], "answer": 2, "why": "istanna takes no preposition."},
+            {"q": "What is Hāla doing?", "x": "هالة بِتْدَوِّر عَلى نَضّاراتْها.", "tr": "Hāla bitdawwir ʕala naḍḍārātha.", "options": ["cleaning her glasses again", "looking for her glasses", "putting on her glasses"], "answer": 1, "why": "bitdawwir ʕala = she is looking for."},
+            {"q": "Are you afraid of cats? (to a woman)", "options": ["بِتْخافي مِن الْبْساس؟", "بِتْخاف مِن الْبْساس؟", "بِتْخافي عَالْبْساس؟"], "optionsTr": ["bitkhāfi min il-bsās?", "bitkhāf min il-bsās?", "bitkhāfi ʕal-bsās?"], "answer": 0, "why": "khāf min; to a woman: bitkhāfi."},
+            {"q": "What happened at school?", "x": "الْوْلاد بِالصَّفّ ضِحْكوا عَلَيّ الْيوم.", "tr": "il-wlād biṣ-ṣaff ḍiḥku ʕalayy il-yōm.", "options": ["I laughed at the children.", "The children laughed with me.", "The children laughed at me."], "answer": 2, "why": "ḍiḥku ʕalayy = they laughed at me; with me would be maʕi."},
+            {"q": "Can you show me the way to the clinic? (to a man)", "options": ["مُمْكِن تْدِلّْني الْعِيادة؟", "مُمْكِن تْدِلّْني عَالْعِيادة؟", "مُمْكِن تْدِلّيني عَالْعِيادة؟"], "optionsTr": ["mumkin tdillni il-ʕiyāde?", "mumkin tdillni ʕal-ʕiyāde?", "mumkin tdillīni ʕal-ʕiyāde?"], "answer": 1, "why": "dall ʕala; to a man: tdillni."},
+            {"q": "Who waited for whom?", "x": "إِمّي اسْتَنَّتْني بِالسَّيّارة.", "tr": "immi istannatni bis-sayyāra.", "options": ["My mother waited for me in the car.", "I waited for my mother in the car.", "My mother forgot me in the car again."], "answer": 0, "why": "istannatni = she waited for me."},
+            {"q": "The cat ran away from the dog.", "options": ["الْبِسّة هَرَب مِن الْكَلْب.", "الْبِسّة هَرْبَت عَالْكَلْب.", "الْبِسّة هَرْبَت مِن الْكَلْب."], "optionsTr": ["il-bisse harab min il-kalb.", "il-bisse harbat ʕal-kalb.", "il-bisse harbat min il-kalb."], "answer": 2, "why": "harab min (not ʕala); bisse is feminine: harbat."},
+            {"q": "What is she asking for?", "x": "مُمْكِن تِصْبُري عَلَيّ يومين؟", "tr": "mumkin tiṣburi ʕalayy yōmēn?", "options": ["to come back in two days", "two more days", "a phone call in two days"], "answer": 1, "why": "iṣbur ʕala = be patient with: she wants two more days."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the preposition",
+          "help": "Put in ʕala, min or maʕ.",
+          "items": [
+            {"q": "بَدَوِّر ___ نَضّاراتي.", "qTr": "badawwir ___ naḍḍārāti.", "x": "عَلى", "tr": "ʕala", "en": "I'm looking for my glasses.", "why": "dawwar ʕala."},
+            {"q": "جود بِتْخاف ___ الصَّراصير.", "qTr": "Jūd bitkhāf ___ iṣ-ṣarāṣīr.", "x": "مِن", "tr": "min", "en": "Jūd is afraid of cockroaches.", "why": "khāf min."},
+            {"q": "حَكيت ___ الدُّكْتورة مْبارِح.", "qTr": "ḥakēt ___ id-duktōra mbāriḥ.", "x": "مَع", "tr": "maʕ", "en": "I talked to the doctor yesterday.", "why": "ḥaka maʕ."},
+            {"q": "الْوْلاد ضِحْكوا ___ الْمْعَلِّم.", "qTr": "il-wlād ḍiḥku ___ il-mʕallim.", "x": "عَلى", "tr": "ʕala", "en": "The children laughed at the teacher.", "why": "ḍiḥik ʕala."},
+            {"q": "الْبِسّة هَرْبَت ___ الْوَلَد.", "qTr": "il-bisse harbat ___ il-walad.", "x": "مِن", "tr": "min", "en": "The cat ran away from the boy.", "why": "harab min."},
+            {"q": "مُمْكِن تْدِلّْني ___ الْجامْعة؟", "qTr": "mumkin tdillni ___ il-jāmʕa?", "x": "عَلى", "tr": "ʕala", "en": "Can you show me the way to the university?", "why": "dall ʕala."},
+            {"q": "قَعَدْت ___ سِتّي بَعْد الضُّهْر.", "qTr": "ʔaʕadt ___ sitti baʕd iḍ-ḍuhr.", "x": "مَع", "tr": "maʕ", "en": "I sat with my grandmother in the afternoon.", "why": "ʔaʕad maʕ."},
+            {"q": "مَرّينا ___ خالْتي بَعْد الْعِيادة.", "qTr": "marrēna ___ khālti baʕd il-ʕiyāde.", "x": "عَلى", "tr": "ʕala", "en": "We dropped in on my aunt after the clinic.", "why": "marr ʕala."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "I'm waiting for Ṭāriq.", "x": "بَسْتَنّى طارِق.", "tr": "bastanna Ṭāriʔ.", "alts": ["أَنا بَسْتَنّى طارِق."], "altsTr": ["ana bastanna Ṭāriʔ."], "why": "istanna: no preposition."},
+            {"en": "I'm looking for my phone.", "x": "بَدَوِّر عَلى تَلَفوني.", "tr": "badawwir ʕala talafōni.", "alts": ["بَدَوِّر عَلى موبايْلي."], "altsTr": ["badawwir ʕala mōbāyli."], "why": "dawwar ʕala."},
+            {"en": "We waited for the bus for an hour.", "x": "اسْتَنّينا الْباص ساعة.", "tr": "istannēna il-bāṣ sāʕa.", "why": "istanna + il-bāṣ, no preposition."},
+            {"en": "He's afraid of dogs.", "x": "بِخاف مِن الْكْلاب.", "tr": "bikhāf min il-klāb.", "alts": ["هُوِّ بِخاف مِن الْكْلاب."], "altsTr": ["huwwe bikhāf min il-klāb."], "why": "khāf min."},
+            {"en": "She laughed at me.", "x": "ضِحْكَت عَلَيّ.", "tr": "ḍiḥkat ʕalayy.", "why": "ḍiḥik ʕala; she: ḍiḥkat."},
+            {"en": "Can you show me the way to the market? (to a man)", "x": "مُمْكِن تْدِلّْني عَالسّوق؟", "tr": "mumkin tdillni ʕas-sūʔ?", "why": "dall ʕala; to a man: tdillni."},
+            {"en": "Wait for me! (to a woman)", "x": "اسْتَنّيني!", "tr": "istannīni!", "why": "To a woman: istanni, with -ni: istannīni."},
+            {"en": "I looked for it everywhere.", "x": "دَوَّرْت عَليه بِكُلّ مَكان.", "tr": "dawwart ʕalē bi-kull makān.", "alts": ["دَوَّرْت عَليها بِكُلّ مَكان."], "altsTr": ["dawwart ʕalēha bi-kull makān."], "why": "dawwar ʕala, with the ending on ʕala."}
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Put the words in order",
+          "items": [
+            {"en": "I waited for my friend at the café.", "x": "اسْتَنّيت صاحْبي بِالْقَهْوة", "tr": "istannēt ṣāḥbi bil-ʔahwe"},
+            {"en": "Jūd is afraid of cockroaches.", "x": "جود بِتْخاف مِن الصَّراصير", "tr": "Jūd bitkhāf min iṣ-ṣarāṣīr"},
+            {"en": "They laughed at my hair.", "x": "ضِحْكوا عَلى شَعْري", "tr": "ḍiḥku ʕala shaʕri"},
+            {"en": "Can you show me the way to the hospital?", "x": "مُمْكِن تْدِلّْني عَالْمُسْتَشْفى؟", "tr": "mumkin tdillni ʕal-mustashfa?"},
+            {"en": "The dog ran away from the children.", "x": "الْكَلْب هَرَب مِن الْوْلاد", "tr": "il-kalb harab min il-wlād"},
+            {"en": "Mum, wait for me!", "x": "يا إِمّي اسْتَنّيني!", "tr": "yā immi istannīni!"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences: what you are afraid of, what you are always looking for at home, and who you last waited for.",
+              "checks": [
+                {"label": "afraid of: bakhāf min", "type": "contains", "any": ["بَخاف", "خِفْت", "بْخاف"]},
+                {"label": "look for: badawwir ʕala", "type": "contains", "any": ["بَدَوِّر", "دَوَّرْت", "بْدَوِّر"]},
+                {"label": "wait for: istannēt, bastanna", "type": "contains", "any": ["اسْتَنّيت", "بَسْتَنّى"]}
+              ],
+              "model": "بَخاف مِن الصَّراصير كْتير. كُلّ يوم الصُّبْح بَدَوِّر عَلى مُفْتاحي. مْبارِح اسْتَنّيت صاحْبْتي ساعة بِالْقَهْوة.",
+              "modelTr": "bakhāf min iṣ-ṣarāṣīr ktīr. kull yōm iṣ-ṣubḥ badawwir ʕala muftāḥi. mbāriḥ istannēt ṣāḥbti sāʕa bil-ʔahwe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-06-l3",
+      "title": "An old photo: what it reminds you of",
+      "canDo": "Say what is in a photo, who is who, and what you felt when you saw it.",
+      "intro": "To talk about a photo: fī for what is in it, illi for who is who, kān and kān with the present for what was going on, and lamma shuft ... ḥassēt inno for what you felt.",
+      "words": [
+        {"x": "حيط / حيطان", "tr": "ḥēṭ / ḥīṭān", "en": "wall / walls", "msa": "حَائِط"},
+        {"x": "حِلْم / أَحْلام", "tr": "ḥilm / aḥlām", "en": "dream / dreams", "msa": "حُلْم"},
+        {"x": "حِلِم، بِحْلَم", "tr": "ḥilim, biḥlam", "en": "to dream", "msa": "حَلَمَ"},
+        {"x": "عادة / عادات", "tr": "ʕāde / ʕādāt", "en": "habit, custom / customs", "msa": "عَادَة"},
+        {"x": "ماضي", "tr": "māḍi", "en": "the past", "msa": "مَاضٍ"},
+        {"x": "أَمَل", "tr": "amal", "en": "hope", "msa": "أَمَل"},
+        {"x": "قَلْب / قْلوب", "tr": "ʔalb / ʔlūb", "en": "heart / hearts", "msa": "قَلْب"},
+        {"x": "كاس", "tr": "kās", "en": "cup (a trophy)", "msa": "كَأْس"},
+        {"x": "صَوَّر، بِصَوِّر", "tr": "ṣawwar, biṣawwir", "en": "to photograph, to take a picture", "msa": "صَوَّرَ"},
+        {"x": "عُرْس / أَعْراس", "tr": "ʕurs / aʕrās", "en": "wedding / weddings", "msa": "عُرْس"},
+        {"x": "عَريس", "tr": "ʕarīs", "en": "bridegroom", "msa": "عَرِيس"},
+        {"x": "عَروس", "tr": "ʕarūs", "en": "bride", "msa": "عَرُوس"},
+        {"x": "كابوس / كَوابيس", "tr": "kābūs / kawābīs", "en": "nightmare / nightmares", "msa": "كَابُوس"},
+        {"x": "فَريق", "tr": "farīʔ", "en": "team", "msa": "فَرِيق"},
+        {"x": "نادي / نَوادي", "tr": "nādi / nawādi", "en": "club / clubs", "msa": "نَادٍ"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "What is in the photo"},
+        {"t": "list", "items": ["<b>بِالصّورة في ...</b> (biṣ-ṣūra fī ...): in the photo there is ..., there are ...", "<b>الزَّلَمة اللّي جَنْب الْباص</b> (iz-zalame illi janb il-bāṣ): the man next to the bus", "<b>اللّي بِالنُّصّ</b> (illi bin-nuṣṣ): the one in the middle", "<b>هادا أَبوي، وْهاي إِمّي</b> (hāda abūy, w-hāy immi): this is my father, and this is my mother", "<b>الصّورة مِن سَنِة تِسْعين</b> (iṣ-ṣūra min sanit tisʕīn): the photo is from 1990", "<b>كانوا يِلْعَبوا كُلّ جُمْعة</b> (kānu yilʕabu kull jumʕa): they used to play every Friday"]},
+        {"t": "h", "text": "When I saw it, I felt"},
+        {"t": "p", "html": "For what a photo made you feel, use lamma with the past and <b>حَسّيت إِنُّه</b> (ḥassēt inno), I felt that: <b>لَمّا شُفْت الصّورة، حَسّيت إِنُّه أَبوي مَعي</b> (lamma shuft iṣ-ṣūra, ḥassēt inno abūy maʕi), when I saw the photo, I felt that my father was with me."},
+        {"t": "p", "html": "zakkar from unit 4 says reminded, with b- before the thing: <b>الصّورة ذَكَّرَتْني بِطُفولْتي</b> (iṣ-ṣūra zakkaratni bi-ṭufūlti), the photo reminded me of my childhood."},
+        {"t": "h", "text": "Words for memories"},
+        {
+          "t": "table",
+          "head": ["Arabic", "Latin", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["الصّورة عَالْحيط", "iṣ-ṣūra ʕal-ḥēṭ", "the photo on the wall"],
+            ["عادِتْنا كُلّ جُمْعة", "ʕāditna kull jumʕa", "our custom every Friday"],
+            ["بِالْماضي", "bil-māḍi", "in the past"],
+            ["عِنْدي أَمَل", "ʕindi amal", "I have hope"],
+            ["شُفْت حِلْم حِلو", "shuft ḥilm ḥilu", "I had a nice dream"],
+            ["مِن قَلْبي", "min ʔalbi", "with all my heart"]
+          ]
+        },
+        {
+          "t": "ex",
+          "items": [
+            {"x": "بِالصّورة في باص، وْقُدّامُه شَباب مَع كاس.", "tr": "biṣ-ṣūra fī bāṣ, w-ʔuddāmo shabāb maʕ kās.", "en": "In the photo there's a bus, and in front of it young men with a cup."},
+            {"x": "الشّابّ اللّي بِالنُّصّ هُوِّ الشّوفير.", "tr": "ish-shābb illi bin-nuṣṣ huwwe ish-shōfēr.", "en": "The young man in the middle is the driver."},
+            {"x": "هاي صورِة عُرْس أَهْلي: إِمّي الْعَروس، وْأَبوي الْعَريس.", "tr": "hāy ṣūrit ʕurs ahli: immi il-ʕarūs, w-ʔabūy il-ʕarīs.", "en": "This is a photo of my parents' wedding: my mother is the bride, and my father the groom."},
+            {"x": "كُلّ جُمْعة كانوا يِلْعَبوا كورة بِالنّادي.", "tr": "kull jumʕa kānu yilʕabu kōra bin-nādi.", "en": "Every Friday they used to play football at the club."},
+            {"x": "لَمّا شُفْت الصّورة، حَسّيت إِنُّه سِتّي مَعي.", "tr": "lamma shuft iṣ-ṣūra, ḥassēt inno sitti maʕi.", "en": "When I saw the photo, I felt that my grandmother was with me."},
+            {"x": "صَوَّرْت الصّورة الْقَديمة بِتَلَفوني.", "tr": "ṣawwart iṣ-ṣūra il-ʔadīme bi-talafōni.", "en": "I took a picture of the old photo with my phone."},
+            {"x": "مْبارِح حْلِمْت حِلْم غَريب.", "tr": "mbāriḥ ḥlimt ḥilm gharīb.", "en": "Last night I had a strange dream."},
+            {"x": "شُكْرا مِن قَلْبي!", "tr": "shukran min ʔalbi!", "en": "Thank you with all my heart!"}
+          ]
+        },
+        {"t": "h", "text": "Watch out"},
+        {"t": "note", "html": "<i>fōʔ il-ḥēṭ</i> is wrong for on the wall: <i>ʕal-ḥēṭ</i>.<br><i>zakkaratni min ṭufūlti</i> is wrong: <i>zakkaratni bi-ṭufūlti</i>."}
+      ],
+      "rules": ["In the photo: biṣ-ṣūra fī ...; who is who: illi (iz-zalame illi janb il-bāṣ)", "What was going on: kān, and kān with the present", "What you felt: lamma shuft iṣ-ṣūra, ḥassēt inno ...; zakkaratni b-", "On the wall: ʕal-ḥēṭ"],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {"q": "Who is in the middle of the photo?", "x": "اللّي بِالنُّصّ جِدّي، وِاللّي جَنْبُه أَخوه.", "tr": "illi bin-nuṣṣ jiddi, w-illi janbo akhū.", "options": ["my grandfather's brother", "my grandfather", "my grandfather's father"], "answer": 1, "why": "illi bin-nuṣṣ = the one in the middle: jiddi."},
+            {"q": "The photo is on the wall.", "options": ["الصّورة عَالْحيط.", "الصّورة فوق الْحيط.", "الصّورة بِالْحيط."], "optionsTr": ["iṣ-ṣūra ʕal-ḥēṭ.", "iṣ-ṣūra fōʔ il-ḥēṭ.", "iṣ-ṣūra bil-ḥēṭ."], "answer": 0, "why": "On the wall: ʕal-ḥēṭ."},
+            {"q": "What did she feel?", "x": "لَمّا شافَت صورِة عُرْسْها، حَسَّت إِنُّه الْعُرْس كان مْبارِح.", "tr": "lamma shāfat ṣūrit ʕursha, ḥassat inno il-ʕurs kān mbāriḥ.", "options": ["that her wedding was long ago", "that her wedding was yesterday", "that she wanted another wedding"], "answer": 1, "why": "ḥassat inno il-ʕurs kān mbāriḥ = she felt the wedding was yesterday."},
+            {"q": "Thank you with all my heart.", "options": ["شُكْرا عَلى قَلْبي.", "شُكْرا بِقَلْبي.", "شُكْرا مِن قَلْبي."], "optionsTr": ["shukran ʕala ʔalbi.", "shukran bi-ʔalbi.", "shukran min ʔalbi."], "answer": 2, "why": "With all my heart: min ʔalbi."},
+            {"q": "What was their custom?", "x": "عادِتْنا زَمان: كُلّ جُمْعة كُنّا نْروح عَلى دار سِتّي.", "tr": "ʕāditna zamān: kull jumʕa kunna nrūḥ ʕala dār sitti.", "options": ["going to Grandma's every Friday", "playing football every Friday", "going to a wedding every Friday"], "answer": 0, "why": "kunna nrūḥ ʕala dār sitti = we used to go to Grandma's."},
+            {"q": "When I saw the photo, I felt that my father was with me.", "options": ["إيمْتى شُفْت الصّورة، حَسّيت إِنُّه أَبوي مَعي.", "لَمّا شُفْت الصّورة، حَسّيت إِنُّه أَبوي مَعي.", "لَمّا شُفْت الصّورة، بَحِسّ إِنُّه أَبوي مَعي."], "optionsTr": ["ēmta shuft iṣ-ṣūra, ḥassēt inno abūy maʕi.", "lamma shuft iṣ-ṣūra, ḥassēt inno abūy maʕi.", "lamma shuft iṣ-ṣūra, baḥiss inno abūy maʕi."], "answer": 1, "why": "When, with the past: lamma; I felt: ḥassēt."},
+            {"q": "What did he dream?", "x": "حِلِم إِنُّه بِلْعَب مَع الْفَريق مَرّة تانْية.", "tr": "ḥilim inno bilʕab maʕ il-farīʔ marra tānye.", "options": ["that he was at a wedding with the whole team", "that a big dog was chasing him", "that he was playing football again"], "answer": 2, "why": "bilʕab maʕ il-farīʔ marra tānye = he's playing with the team again."},
+            {"q": "The photo reminded me of my childhood.", "options": ["الصّورة ذَكَّرَتْني بِطُفولْتي.", "الصّورة ذَكَّرَتْني مِن طُفولْتي.", "الصّورة ذَكَّرَتْني عَن طُفولْتي."], "optionsTr": ["iṣ-ṣūra zakkaratni bi-ṭufūlti.", "iṣ-ṣūra zakkaratni min ṭufūlti.", "iṣ-ṣūra zakkaratni ʕan ṭufūlti."], "answer": 0, "why": "zakkaratni = it reminded me, with b- before the thing."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the word",
+          "help": "Put in one of these: ʕal-ḥēṭ, illi, ḥassēt, ʔalbi, ʕurs, il-kās, ṣawwart, kābūs.",
+          "items": [
+            {"q": "الصّورة ___ بِالصّالون.", "qTr": "iṣ-ṣūra ___ biṣ-ṣālōn.", "x": "عَالْحيط", "tr": "ʕal-ḥēṭ", "en": "The photo is on the wall in the sitting room.", "why": "On the wall: ʕal-ḥēṭ."},
+            {"q": "الْوَلَد ___ جَنْب الْباص هُوِّ أَبوي.", "qTr": "il-walad ___ janb il-bāṣ huwwe abūy.", "x": "اللّي", "tr": "illi", "en": "The boy next to the bus is my father.", "why": "The one who: illi."},
+            {"q": "لَمّا شُفْت الصّورة، ___ إِنُّه أَبوي مَعي.", "qTr": "lamma shuft iṣ-ṣūra, ___ inno abūy maʕi.", "x": "حَسّيت", "tr": "ḥassēt", "en": "When I saw the photo, I felt that my father was with me.", "why": "I felt: ḥassēt."},
+            {"q": "شُكْرا مِن ___ !", "qTr": "shukran min ___ !", "x": "قَلْبي", "tr": "ʔalbi", "en": "Thank you with all my heart!", "why": "min ʔalbi."},
+            {"q": "هاي صورِة ___ أُخْتي: هِيِّ الْعَروس.", "qTr": "hāy ṣūrit ___ ukhti: hiyye il-ʕarūs.", "x": "عُرْس", "tr": "ʕurs", "en": "This is a photo of my sister's wedding: she's the bride.", "why": "wedding: ʕurs."},
+            {"q": "الْفَريق أَخَد ___ سَنِة تِسْعين.", "qTr": "il-farīʔ akhad ___ sanit tisʕīn.", "x": "الْكاس", "tr": "il-kās", "en": "The team won the cup in 1990.", "why": "akhad il-kās = won the cup."},
+            {"q": "___ الصّورة بِتَلَفوني.", "qTr": "___ iṣ-ṣūra bi-talafōni.", "x": "صَوَّرْت", "tr": "ṣawwart", "en": "I took a picture of the photo with my phone.", "why": "I photographed: ṣawwart."},
+            {"q": "مْبارِح شُفْت ___ : كان في كَلْب كْبير بِغُرْفْتي!", "qTr": "mbāriḥ shuft ___ : kān fī kalb kbīr bi-ghurfti!", "x": "كابوس", "tr": "kābūs", "en": "Last night I had a nightmare: there was a big dog in my room!", "why": "nightmare: kābūs."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "The photo is on the wall.", "x": "الصّورة عَالْحيط.", "tr": "iṣ-ṣūra ʕal-ḥēṭ.", "why": "On the wall: ʕal-ḥēṭ."},
+            {"en": "The man next to the bus is my grandfather.", "x": "الزَّلَمة اللّي جَنْب الْباص جِدّي.", "tr": "iz-zalame illi janb il-bāṣ jiddi.", "alts": ["الزَّلَمة اللّي جَنْب الْباص هُوِّ جِدّي.", "الزَّلَمة اللّي جَنْب الْباص جِدّو.", "الزَّلَمة اللّي جَنْب الْباص هُوِّ جِدّو."], "altsTr": ["iz-zalame illi janb il-bāṣ huwwe jiddi.", "iz-zalame illi janb il-bāṣ jiddo.", "iz-zalame illi janb il-bāṣ huwwe jiddo."], "why": "The man who: iz-zalame illi."},
+            {"en": "When I saw the photo, I felt that my mother was with me.", "x": "لَمّا شُفْت الصّورة، حَسّيت إِنُّه إِمّي مَعي.", "tr": "lamma shuft iṣ-ṣūra, ḥassēt inno immi maʕi.", "alts": ["لَمّا شُفْت الصّورة حَسّيت إِنُّه إِمّي مَعي.", "حَسّيت إِنُّه إِمّي مَعي لَمّا شُفْت الصّورة."], "altsTr": ["lamma shuft iṣ-ṣūra ḥassēt inno immi maʕi.", "ḥassēt inno immi maʕi lamma shuft iṣ-ṣūra."], "why": "lamma + the past; ḥassēt inno."},
+            {"en": "I took a picture of the photo with my phone.", "x": "صَوَّرْت الصّورة بِتَلَفوني.", "tr": "ṣawwart iṣ-ṣūra bi-talafōni.", "alts": ["صَوَّرْت الصّورة بِموبايْلي.", "صَوَّرْت الصّورة بِالتَّلَفون."], "altsTr": ["ṣawwart iṣ-ṣūra bi-mōbāyli.", "ṣawwart iṣ-ṣūra bit-talafōn."], "why": "I photographed: ṣawwart."},
+            {"en": "I had a strange dream.", "x": "شُفْت حِلْم غَريب.", "tr": "shuft ḥilm gharīb.", "alts": ["حْلِمْت حِلْم غَريب."], "altsTr": ["ḥlimt ḥilm gharīb."], "why": "shuft ḥilm or ḥlimt ḥilm."},
+            {"en": "The team used to play every Friday.", "x": "الْفَريق كان يِلْعَب كُلّ جُمْعة.", "tr": "il-farīʔ kān yilʕab kull jumʕa.", "alts": ["كُلّ جُمْعة الْفَريق كان يِلْعَب.", "الْفَريق كانوا يِلْعَبوا كُلّ جُمْعة.", "الْفَريق كان بِلْعَب كُلّ جُمْعة."], "altsTr": ["kull jumʕa il-farīʔ kān yilʕab.", "il-farīʔ kānu yilʕabu kull jumʕa.", "il-farīʔ kān bilʕab kull jumʕa."], "why": "A habit: kān yilʕab."},
+            {"en": "Thank you with all my heart.", "x": "شُكْرا مِن قَلْبي.", "tr": "shukran min ʔalbi.", "alts": ["يِسْلَموا مِن قَلْبي."], "altsTr": ["yislamu min ʔalbi."], "why": "min ʔalbi."},
+            {"en": "This is a photo of my parents' wedding.", "x": "هاي صورِة عُرْس أَهْلي.", "tr": "hāy ṣūrit ʕurs ahli.", "why": "ṣūrit ʕurs ahli: three nouns in a row, the first with -it."}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write about an old photo you have: what is in it, who is who, and what you felt when you saw it again.",
+              "checks": [
+                {"label": "in it there is: fī", "type": "contains", "any": ["في"]},
+                {"label": "who is who: illi", "type": "contains", "any": ["اللّي"]},
+                {"label": "I felt: ḥassēt", "type": "contains", "any": ["حَسّيت"]}
+              ],
+              "model": "عِنْدي صورة قَديمة عَالْحيط بِغُرْفْتي. بِالصّورة في جِدّي وْسِتّي قُدّام دارْهُم. الزَّلَمة اللّي جَنْب الشَّجَرة هُوِّ جِدّي. لَمّا شُفْت الصّورة مَرّة تانْية، حَسّيت إِنُّه جِدّي بَعْدُه مَعي.",
+              "modelTr": "ʕindi ṣūra ʔadīme ʕal-ḥēṭ bi-ghurfti. biṣ-ṣūra fī jiddi w-sitti ʔuddām dārhum. iz-zalame illi janb ish-shajara huwwe jiddi. lamma shuft iṣ-ṣūra marra tānye, ḥassēt inno jiddi baʕdo maʕi."
+            }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line.",
+          "items": [
+            {"bad": "مِش حَطّيت سُكَّر بِالشّاي.", "badTr": "mish ḥaṭṭēt sukkar bish-shāy.", "x": "ما حَطّيت سُكَّر بِالشّاي.", "tr": "mā ḥaṭṭēt sukkar bish-shāy.", "en": "I didn't put sugar in the tea.", "why": "Not with a verb: mā."},
+            {"bad": "الْأَكِل ما حِلو.", "badTr": "il-ʔakil mā ḥilu.", "x": "الْأَكِل مِش حِلو.", "tr": "il-ʔakil mish ḥilu.", "en": "The food isn't nice.", "why": "Not with an adjective: mish."},
+            {"bad": "مِش ضَلّيت بِالْبيت مْبارِح.", "badTr": "mish ḍallēt bil-bēt mbāriḥ.", "x": "ما ضَلّيت بِالْبيت مْبارِح.", "tr": "mā ḍallēt bil-bēt mbāriḥ.", "en": "I didn't stay at home yesterday.", "why": "Not with a verb: mā."},
+            {"bad": "رَنّيت عَليه، بَسّ مِش رَدّ.", "badTr": "rannēt ʕalē, bass mish radd.", "x": "رَنّيت عَليه، بَسّ ما رَدّ.", "tr": "rannēt ʕalē, bass mā radd.", "en": "I rang him, but he didn't answer.", "why": "Not with a verb: mā."},
+            {"bad": "إِمّي ما مَشْغولة الْيوم.", "badTr": "immi mā mashghūle il-yōm.", "x": "إِمّي مِش مَشْغولة الْيوم.", "tr": "immi mish mashghūle il-yōm.", "en": "My mother isn't busy today.", "why": "Not with an adjective: mish."},
+            {"bad": "الصُّوَر قَديم.", "badTr": "iṣ-ṣuwar ʔadīm.", "x": "الصُّوَر قَديمة.", "tr": "iṣ-ṣuwar ʔadīme.", "en": "The photos are old.", "why": "Plural things: the feminine, ʔadīme."},
+            {"bad": "الْبْيوت كانَت كْبير.", "badTr": "il-byūt kānat kbīr.", "x": "الْبْيوت كانَت كْبيرة.", "tr": "il-byūt kānat kbīre.", "alts": ["الْبْيوت كانوا كْبار."], "altsTr": ["il-byūt kānu kbār."], "en": "The houses were big.", "why": "Plural things: kānat kbīre or kānu kbār."},
+            {"bad": "الشَّرايِط الْقَديمة حِلو.", "badTr": "ish-sharāyiṭ il-ʔadīme ḥilu.", "x": "الشَّرايِط الْقَديمة حِلْوة.", "tr": "ish-sharāyiṭ il-ʔadīme ḥilwe.", "alts": ["الشَّرايِط الْقَديمة حِلْوين."], "altsTr": ["ish-sharāyiṭ il-ʔadīme ḥilwīn."], "en": "The old tapes are nice.", "why": "Plural things: ḥilwe or ḥilwīn."}
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-06-s",
+      "title": "The small key",
+      "band": "A2",
+      "recap": "Emma's new patient at the clinic is ʕAwni, 66, who played football for his neighbourhood team when he was young. When he saw Abu Ṭāriq through the window, he stood up: Nabīl is-Salṭi! Abu Ṭāriq used to drive the team to their matches on bus seven on Fridays. In the car Abu Ṭāriq said he didn't remember him, but he was smiling. The next morning ʕAwni wrote that he had a photo of the team with the driver, and would bring it on Monday.",
+      "cast": [
+        ["ʕAwni", "Emma's patient, 66, who played for his neighbourhood team"],
+        ["Abu Ṭāriq", "Ṭāriq's father, who drove bus seven"],
+        ["Līna", "Ṭāriq's sister"],
+        ["Jūd", "Ṭāriq's daughter, nine"]
+      ],
+      "paras": [
+        [
+          {"x": "يوم الْإِتْنين، عَوْني إِجا عَالْعِيادة السّاعة أَرْبَعة، وْمَعُه صورة قَديمة.", "tr": "yōm il-ʔitnēn, ʕAwni ija ʕal-ʕiyāde is-sāʕa arbaʕa, w-maʕo ṣūra ʔadīme.", "en": "On Monday, ʕAwni came to the clinic at four, with an old photo."},
+          {"x": "شوفي يا دُكْتورة! هادا فَريق حارِتْنا، سَنِة تِسْعين.", "tr": "shūfi yā duktōra! hāda farīʔ ḥāritna, sanit tisʕīn.", "en": "Look, doctor! This is our neighbourhood team, in 1990.", "s": "ʕAwni"},
+          {"x": "بِالصّورة في شَباب قُدّام باص سَبْعة، وْمَعْهُم كاس كْبير.", "tr": "biṣ-ṣūra fī shabāb ʔuddām bāṣ sabʕa, w-maʕhum kās kbīr.", "en": "In the photo there are young men in front of bus seven, with a big cup."},
+          {"x": "وْبِالنُّصّ الشّوفير الشّابّ، بِشَعْرُه كُلُّه.", "tr": "w-bin-nuṣṣ ish-shōfēr ish-shābb, bi-shaʕro kullo.", "en": "And in the middle the young driver, with all his hair."},
+          {"x": "إيمّا ضِحْكَت، وْصَوَّرَت الصّورة بِتَلَفونْها، وْبَعْتَتْها لَلْعيلة.", "tr": "Ēmma ḍiḥkat, w-ṣawwarat iṣ-ṣūra bi-talafōnha, w-baʕtatha lal-ʕēle.", "en": "Emma laughed, took a picture of the photo with her phone, and sent it to the family."},
+          {"x": "لينا رَدَّت بِعَشْر قْلوب.", "tr": "Līna raddat bi-ʕashr ʔlūb.", "en": "Līna answered with ten hearts."}
+        ],
+        [
+          {"x": "بِالْعادة أَبو طارِق بِسْتَنّى إيمّا بِالسَّيّارة.", "tr": "bil-ʕāde Abu Ṭāriʔ bistanna Ēmma bis-sayyāra.", "en": "Usually Abu Ṭāriq waits for Emma in the car."},
+          {"x": "بَسّ هَداك الْيوم، السّاعة خَمْسة، فات عَالْعِيادة لَأَوَّل مَرّة.", "tr": "bass hadāk il-yōm, is-sāʕa khamse, fāt ʕal-ʕiyāde la-ʔawwal marra.", "en": "But that day, at five, he came into the clinic for the first time."},
+          {"x": "عَوْني كان بَعْدُه هون، عِنْد مُنى. ضَلّ يِسْتَنّاه.", "tr": "ʕAwni kān baʕdo hōn, ʕind Mona. ḍall yistannāh.", "en": "ʕAwni was still there, at Mona's desk. He had stayed to wait for him."},
+          {"x": "لَمّا شافُه، قام وْقال:", "tr": "lamma shāfo, ʔām w-ʔāl:", "en": "When he saw him, he got up and said:"},
+          {"x": "يا نَبيل! تَعال شوف!", "tr": "yā Nabīl! taʕāl shūf!", "en": "Nabīl! Come and look!", "s": "ʕAwni"},
+          {"x": "الْخِتْيارِيّة قَعَدوا مَع بَعْض، وْعَدّوا الشَّباب بِالصّورة واحَد واحَد.", "tr": "il-khityāriyye ʔaʕadu maʕ baʕḍ, w-ʕaddu ish-shabāb biṣ-ṣūra wāḥad wāḥad.", "en": "The two old men sat together and counted the young men in the photo one by one."},
+          {"x": "ضِحْكوا كْتير، وْحَكوا عَن اللّي مات، وِاللّي بَعْدُه بِعَمّان.", "tr": "ḍiḥku ktīr, w-ḥaku ʕan illi māt, w-illi baʕdo bi-ʕammān.", "en": "They laughed a lot, and talked about the ones who had died, and the ones still in Amman."},
+          {"x": "مُنى جابَت شاي، وْضَلَّت تِسْمَع.", "tr": "Mona jābat shāy, w-ḍallat tismaʕ.", "en": "Mona brought tea, and stayed to listen."},
+          {"x": "كُنْت تِسْتَنّانا كُلّ جُمْعة عِنْد الْمَوْقِف، وْإِنْتَ زَعْلان!", "tr": "kunt tistannāna kull jumʕa ʕind il-mawgif, w-ʔinta zaʕlān!", "en": "You used to wait for us at the stop every Friday, and you were cross!", "s": "ʕAwni"},
+          {"x": "لَإِنُّه كُنْتوا دايْما مِتْأَخّْرين!", "tr": "laʔinno kuntu dāyman mitʔakhkhrīn!", "en": "Because you were always late!", "s": "Abu Ṭāriq"},
+          {"x": "وْضِحْكوا مَع بَعْض.", "tr": "w-ḍiḥku maʕ baʕḍ.", "en": "And they laughed together."},
+          {"x": "عَوْني راح، وْنِسي الصّورة عَلى طاوْلِة مُنى.", "tr": "ʕAwni rāḥ, w-nisi iṣ-ṣūra ʕala ṭāwlit Mona.", "en": "ʕAwni left, and forgot the photo on Mona's desk."}
+        ],
+        [
+          {"x": "بِالسَّيّارة، ما في رادْيو، زَيّ دايْما.", "tr": "bis-sayyāra, mā fī rādyo, zayy dāyman.", "en": "In the car, no radio, as always."},
+          {"x": "يا أَبو طارِق، ليش كُنْت تْسَجِّل النّاس بِالْباص؟", "tr": "yā Abu Ṭāriʔ, lēsh kunt tsajjil in-nās bil-bāṣ?", "en": "Abu Ṭāriq, why did you record the people on the bus?", "s": "Emma"},
+          {"x": "هاي الْمَرّة، رَدّ عَليها.", "tr": "hāy il-marra, radd ʕalēha.", "en": "This time, he answered her."},
+          {"x": "كُلّ واحَد عِنْدُه قُصّة، وْأَنا حَبّيت أَسْمَع.", "tr": "kull wāḥad ʕindo guṣṣa, w-ʔana ḥabbēt asmaʕ.", "en": "Everyone has a story, and I liked to listen.", "s": "Abu Ṭāriq"},
+          {"x": "وْبَعْدين ما حَكى وَلا كِلْمة.", "tr": "w-baʕdēn mā ḥaka wala kilme.", "en": "And after that he didn't say a word."},
+          {"x": "إيمّا كان بِدّْها تِسْأَل أَكْتَر، بَسّ ما سَأْلَت.", "tr": "Ēmma kān biddha tisʔal aktar, bass mā saʔlat.", "en": "Emma wanted to ask more, but she didn't."}
+        ],
+        [
+          {"x": "بِالْبيت، جود كانَت تِسْتَنّى إيمّا عَالدَّرَج.", "tr": "bil-bēt, Jūd kānat tistanna Ēmma ʕad-daraj.", "en": "At home, Jūd was waiting for Emma on the stairs."},
+          {"x": "إيمّا، تَعالي شوفي!", "tr": "Ēmma, taʕāli shūfi!", "en": "Emma, come and see!", "s": "Jūd"},
+          {"x": "جَنْب باب جِدّو، عَالْحيط، في مُفْتاح الْمَخْزَن، وْمَعُه مُفْتاح زْغير قَديم.", "tr": "janb bāb jiddo, ʕal-ḥēṭ, fī muftāḥ il-makhzan, w-maʕo muftāḥ zghīr ʔadīm.", "en": "Next to Grandpa's door, on the wall, there's the storeroom key, and with it a small old key."},
+          {"x": "هادا الْمُفْتاح الزّْغير ما بِفْتَح وَلا إِشي بِالْبيت. حَطّيتُه بِكُلّ باب، وْبِكُلّ خَزانة!", "tr": "hāda il-muftāḥ iz-zghīr mā biftaḥ wala ishi bil-bēt. ḥaṭṭēto bi-kull bāb, w-bi-kull khazāne!", "en": "This small key doesn't open anything in the house. I've put it in every door, and every cupboard!", "s": "Jūd"},
+          {"x": "أَبو طارِق فات، وْشاف الْمُفْتاح بِإيد جود.", "tr": "Abu Ṭāriʔ fāt, w-shāf il-muftāḥ bi-ʔīd Jūd.", "en": "Abu Ṭāriq came in, and saw the key in Jūd's hand."},
+          {"x": "أَخَدُه، وْمَسَكُه بِإيدُه، وْما حَكى وَلا كِلْمة.", "tr": "akhado, w-masako bi-ʔīdo, w-mā ḥaka wala kilme.", "en": "He took it, held it in his hand, and didn't say a word."},
+          {"x": "جِدّو، هادا مُفْتاح شو؟", "tr": "jiddo, hāda muftāḥ shū?", "en": "Grandpa, what's this key for?", "s": "Jūd"},
+          {"x": "بَعْد فَتْرة طَويلة، قال بِصوت واطي:", "tr": "baʕd fatra ṭawīle, ʔāl bi-ṣōt wāṭi:", "en": "After a long while, he said in a low voice:"},
+          {"x": "هادا مُفْتاح صَنْدوق إِمّي، بِالسَّلْط.", "tr": "hāda muftāḥ ṣandūg immi, bis-Salṭ.", "en": "This is the key to my mother's chest, in as-Salt.", "s": "Abu Ṭāriq"},
+          {"x": "يوم الْجُمْعة رَح نْروح عَالسَّلْط.", "tr": "yōm il-jumʕa raḥ nrūḥ ʕas-Salṭ.", "en": "On Friday we're going to as-Salt.", "s": "Abu Ṭāriq"},
+          {"x": "جود مِسْكَت إيد إيمّا، وْما حَكَت وَلا إِشي.", "tr": "Jūd miskat īd Ēmma, w-mā ḥakat wala ishi.", "en": "Jūd took Emma's hand, and said nothing."}
+        ]
+      ],
+      "gloss": [
+        {"x": "بِالنُّصّ", "tr": "bin-nuṣṣ", "en": "in the middle"},
+        {"x": "بِشَعْرُه كُلُّه", "tr": "bi-shaʕro kullo", "en": "with all his hair"},
+        {"x": "لَأَوَّل مَرّة", "tr": "la-ʔawwal marra", "en": "for the first time"},
+        {"x": "مات", "tr": "māt", "en": "he died (māt, bimūt)"},
+        {"x": "زَعْلان", "tr": "zaʕlān", "en": "cross, upset"},
+        {"x": "طاوْلِة", "tr": "ṭāwlit", "en": "the table of, the desk of"},
+        {"x": "تْسَجِّل", "tr": "tsajjil", "en": "record (sajjal, bisajjil)"},
+        {"x": "الْمَخْزَن", "tr": "il-makhzan", "en": "the storeroom"},
+        {"x": "بِإيد", "tr": "bi-ʔīd", "en": "in the hand of"},
+        {"x": "واطي", "tr": "wāṭi", "en": "low, quiet"},
+        {"x": "صَنْدوق", "tr": "ṣandūʔ", "en": "box; here, a wooden chest (ṣandūg in his voice)"}
+      ],
+      "questions": [
+        {"q": "What did ʕAwni bring to the clinic?", "options": ["a cup from 1990", "an old photo of his team", "a tape from the bus years"], "answer": 1},
+        {"q": "What is in the middle of the photo?", "options": ["the young driver", "a big cup and a ball", "ʕAwni and his brother"], "answer": 0},
+        {"q": "What did Emma do with the photo?", "options": ["She put it on the wall in the sitting room.", "She gave it to Abu Ṭāriq in the car.", "She sent a picture of it to the family."], "answer": 2},
+        {"q": "What was new about Abu Ṭāriq that day?", "options": ["He waited in the car.", "He came into the clinic.", "He turned on the radio in the car."], "answer": 1},
+        {"q": "Why was Abu Ṭāriq cross on Fridays?", "options": ["The team was always late.", "The team didn't pay.", "The team lost every match."], "answer": 0},
+        {"q": "Why did he record the people on the bus, he says?", "options": ["He wanted to make a programme for the radio.", "Someone at the radio station asked him to.", "He liked to listen to people's stories."], "answer": 2},
+        {"q": "What does the small key open?", "options": ["the storeroom under the stairs", "his mother's chest", "nothing at all: it's only an old key"], "answer": 1}
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-06-t1",
+      "title": "The family group: the team photo",
+      "band": "A2",
+      "paras": [
+        [
+          {"x": "هاي صورة جابْها عَوْني الْيوم عَالْعِيادة: فَريق حارْتُه، سَنِة تِسْعين.", "tr": "hāy ṣūra jābha ʕAwni il-yōm ʕal-ʕiyāde: farīʔ ḥārto, sanit tisʕīn.", "en": "Here's a photo ʕAwni brought to the clinic today: his neighbourhood team, in 1990.", "s": "Emma"}
+        ],
+        [
+          {"x": "يا سَلام! مين اللّي بِالنُّصّ؟ هادا بابا؟ ما عْرِفْتُه!", "tr": "yā salām! mīn illi bin-nuṣṣ? hāda bāba? mā ʕrifto!", "en": "Wow! Who's the one in the middle? Is that Dad? I didn't recognise him!", "s": "Līna"},
+          {"x": "آه! الشّوفير اللّي بِالنُّصّ هُوِّ أَبو طارِق.", "tr": "ā! ish-shōfēr illi bin-nuṣṣ huwwe Abu Ṭāriʔ.", "en": "Yes! The driver in the middle is Abu Ṭāriq.", "s": "Emma"}
+        ],
+        [
+          {"x": "وَاللَّه! شوفوا شَعْرُه! كان عِنْدُه شَعْر كْتير هَديك الْأَيّام، وْكان ضْعيف كَمان.", "tr": "walla! shūfu shaʕro! kān ʕindo shaʕr ktīr hadīk il-ʔayyām, w-kān ḍʕīf kamān.", "en": "Honestly! Look at his hair! He had a lot of hair in those days, and he was thin too.", "s": "Umm Ṭāriq"},
+          {"x": "جِدّو كان عِنْدُه شَعْر؟ ما بَصَدِّق!", "tr": "jiddo kān ʕindo shaʕr? mā baṣaddiʔ!", "en": "Grandpa had hair? I don't believe it!", "s": "Jūd"}
+        ],
+        [
+          {"x": "وْمين الزَّلَمة اللّي مَعُه الْكاس؟", "tr": "w-mīn iz-zalame illi maʕo il-kās?", "en": "And who's the man with the cup?", "s": "Līna"},
+          {"x": "عَوْني بِقول إِنُّه هُوِّ! كان يِلْعَب بِالنُّصّ.", "tr": "ʕAwni biʔūl inno huwwe! kān yilʕab bin-nuṣṣ.", "en": "ʕAwni says it's him! He used to play in the middle.", "s": "Emma"},
+          {"x": "وِالْوَلَد اللّي جَنْب الْباب؟", "tr": "w-il-walad illi janb il-bāb?", "en": "And the boy by the door?", "s": "Līna"},
+          {"x": "اسْمُه جَمال. عَوْني بِقول إِنُّه كان أَزْغَر مِن الْكُلّ.", "tr": "ismo Jamāl. ʕAwni biʔūl inno kān azghar min il-kull.", "en": "His name's Jamāl. ʕAwni says he was younger than everyone.", "s": "Emma"}
+        ],
+        [
+          {"x": "وين بابا؟ ليش ما بِرُدّ عَلينا؟", "tr": "wēn bāba? lēsh mā birudd ʕalēna?", "en": "Where's Dad? Why isn't he answering us?", "s": "Līna"},
+          {"x": "هُوِّ جَنْبي. شاف الصّورة، وْما حَكى وَلا كِلْمة، بَسّ ضَلّ يِضْحَك.", "tr": "huwwe janbi. shāf iṣ-ṣūra, w-mā ḥaka wala kilme, bass ḍall yiḍḥak.", "en": "He's next to me. He saw the photo and didn't say a word, but he kept laughing.", "s": "Umm Ṭāriq"},
+          {"x": "جِدّو، رُدّ عَلينا!", "tr": "jiddo, rudd ʕalēna!", "en": "Grandpa, answer us!", "s": "Jūd"}
+        ],
+        [
+          {"x": "يا إيمّا، قولي لَعَوْني: شُكْرا عَالصّورة!", "tr": "yā Ēmma, ʔūli la-ʕAwni: shukran ʕaṣ-ṣūra!", "en": "Emma, tell ʕAwni: thanks for the photo!", "s": "Līna"},
+          {"x": "أَكيد، رَح أَخَبّْرُه بُكْرة.", "tr": "akīd, raḥ akhabbro bukra.", "en": "Of course, I'll let him know tomorrow.", "s": "Emma"}
+        ],
+        [
+          {"x": "صورة حِلْوة كْتير. يا عَمّي، كُنْت حِلو!", "tr": "ṣūra ḥilwe ktīr. yā ʕammi, kunt ḥilu!", "en": "A really lovely photo. ʕammi, you were handsome!", "s": "Hāla"},
+          {"x": "بِدّي أَحُطّ هاي الصّورة عَالْحيط بِالْإِسْتودْيو!", "tr": "biddi aḥuṭṭ hāy iṣ-ṣūra ʕal-ḥēṭ bil-ʔistūdyo!", "en": "I want to put this photo on the wall at the studio!", "s": "Ṭāriq"},
+          {"x": "لَأ يا بابا! أَنا بِدّي أَحُطّْها جَنْب الشَّرايِط!", "tr": "laʔ yā bāba! ana biddi aḥuṭṭha janb ish-sharāyiṭ!", "en": "No, Dad! I want to put it next to the tapes!", "s": "Jūd"}
+        ]
+      ],
+      "gloss": [
+        {"x": "جابْها", "tr": "jābha", "en": "he brought it"},
+        {"x": "يا سَلام", "tr": "yā salām", "en": "wow, how lovely"},
+        {"x": "بابا", "tr": "bāba", "en": "Dad"},
+        {"x": "بِالنُّصّ", "tr": "bin-nuṣṣ", "en": "in the middle"},
+        {"x": "عَلينا", "tr": "ʕalēna", "en": "(to) us"},
+        {"x": "عَمّي", "tr": "ʕammi", "en": "what Hāla calls her husband's father"},
+        {"x": "الْإِسْتودْيو", "tr": "il-ʔistūdyo", "en": "the studio"}
+      ],
+      "questions": [
+        {"q": "Which year is the photo from?", "options": ["1988", "1990", "1994"], "answer": 1},
+        {"q": "Who is the driver in the middle?", "options": ["Abu Ṭāriq", "ʕAwni's brother", "Jamāl's father"], "answer": 0},
+        {"q": "What does Umm Ṭāriq notice?", "options": ["the old bus", "the big cup", "his hair"], "answer": 2},
+        {"q": "Who is the man with the cup, says ʕAwni?", "options": ["Jamāl, the youngest", "ʕAwni himself", "the young driver"], "answer": 1},
+        {"q": "What do we learn about Jamāl?", "options": ["He was the youngest.", "He drove the bus.", "He won the cup alone."], "answer": 0},
+        {"q": "What did Abu Ṭāriq do when he saw the photo?", "options": ["He wrote a long message in the group.", "He went to his room without a word.", "He said nothing, but kept laughing."], "answer": 2},
+        {"q": "What does Ṭāriq want to do?", "options": ["ring ʕAwni and thank him for the photo", "hang the photo at the studio", "take the photo to as-Salt on Friday"], "answer": 1}
+      ]
+    },
+    {
+      "id": "a2-06-t2",
+      "title": "A post: our team, 1990",
+      "band": "A2",
+      "paras": [
+        [
+          {"x": "يا شَباب، شوفوا شو لَقيت بِالْخَزانة!", "tr": "yā shabāb, shūfu shū laʔēt bil-khazāne!", "en": "Guys, look what I found in the cupboard!", "s": "ʕAwni"},
+          {"x": "فَريق حارِتْنا بِصْويلِح، سَنِة تِسْعين، قُدّام باص سَبْعة.", "tr": "farīʔ ḥāritna bi-Ṣwēliḥ, sanit tisʕīn, ʔuddām bāṣ sabʕa.", "en": "Our neighbourhood team in Ṣweileh, 1990, in front of bus seven.", "s": "ʕAwni"},
+          {"x": "هَداك الْيوم أَخَدْنا الْكاس! وِالْكاس بَعْدُه عِنْدي بِالْبيت.", "tr": "hadāk il-yōm akhadna il-kās! w-il-kās baʕdo ʕindi bil-bēt.", "en": "That day we won the cup! And the cup is still at my place.", "s": "ʕAwni"}
+        ],
+        [
+          {"x": "مِن الْيَمين: أَنا، وْجَنْبي زِياد، وْبَعْدين مَحْمود وْحاتِم.", "tr": "min il-yamīn: ana, w-janbi Ziyād, w-baʕdēn Maḥmūd w-Ḥātim.", "en": "From the right: me, and next to me Ziyād, and then Maḥmūd and Ḥātim.", "s": "ʕAwni"},
+          {"x": "مَحْمود مات قَبْل سِنْتين، اللَّه يِرْحَمُه.", "tr": "Maḥmūd māt ʔabl sintēn, alla yirḥamo.", "en": "Maḥmūd died two years ago, God rest his soul.", "s": "ʕAwni"},
+          {"x": "وْحاتِم صارْلُه عِشْرين سَنة بِالْكْويت.", "tr": "w-Ḥātim ṣārlo ʕishrīn sane bil-Kwēt.", "en": "And Ḥātim has been in Kuwait for twenty years.", "s": "ʕAwni"},
+          {"x": "وِالْوَلَد اللّي جَنْب الْباب جَمال. كان أَزْغَر مِن الْكُلّ، وْهَسّا عِنْدُه أَحْفاد!", "tr": "w-il-walad illi janb il-bāb Jamāl. kān azghar min il-kull, w-hassa ʕindo aḥfād!", "en": "And the boy by the door is Jamāl. He was younger than everyone, and now he has grandchildren!", "s": "ʕAwni"},
+          {"x": "كُلّ واحَد مِنّا هَسّا عِنْدُه وْلاد، بَسّ بَعْدْنا أَصْحاب.", "tr": "kull wāḥad minna hassa ʕindo wlād, bass baʕdna aṣḥāb.", "en": "Each of us has children now, but we're still friends.", "s": "ʕAwni"}
+        ],
+        [
+          {"x": "وِالشّوفير اللّي بِالنُّصّ هُوِّ نَبيل السَّلْطي، أَبو طارِق.", "tr": "w-ish-shōfēr illi bin-nuṣṣ huwwe Nabīl is-Salṭi, Abu Ṭāriʔ.", "en": "And the driver in the middle is Nabīl is-Salṭi, Abu Ṭāriq.", "s": "ʕAwni"},
+          {"x": "كُلّ جُمْعة كان يِسْتَنّانا عِنْد الْمَوْقِف السّاعة سَبْعة الصُّبْح، وْإِحْنا دايْما مِتْأَخّْرين.", "tr": "kull jumʕa kān yistannāna ʕind il-mawʔif is-sāʕa sabʕa iṣ-ṣubḥ, w-ʔiḥna dāyman mitʔakhkhrīn.", "en": "Every Friday he waited for us at the stop at seven in the morning, and we were always late.", "s": "ʕAwni"},
+          {"x": "كُنّا نِلْعَب بِالْمَلْعَب جَنْب الْجامْعة، وْكُنّا نِرْكَب باص سَبْعة مِن صْويلِح لَهُناك.", "tr": "kunna nilʕab bil-malʕab janb il-jāmʕa, w-kunna nirkab bāṣ sabʕa min Ṣwēliḥ la-honāk.", "en": "We used to play on the pitch next to the university, and we took bus seven there from Ṣweileh.", "s": "ʕAwni"},
+          {"x": "وْما كان ياخُد مِنّا وَلا قِرْش.", "tr": "w-mā kān yākhud minna wala qirsh.", "en": "And he never took a single qirsh from us.", "s": "ʕAwni"}
+        ],
+        [
+          {"x": "يا أَبو طارِق، ضَلّيت تِسْتَنّانا كُلّ جُمْعة، وْهَسّا إِحْنا بِنِسْتَنّاك!", "tr": "yā Abu Ṭāriʔ, ḍallēt tistannāna kull jumʕa, w-hassa iḥna binistannāk!", "en": "Abu Ṭāriq, you kept waiting for us every Friday, and now we're waiting for you!", "s": "ʕAwni"},
+          {"x": "تَعال اشْرَب قَهْوة مَعْنا. وْبُكْرة رَح أَجيبْلَك الصّورة.", "tr": "taʕāl ishrab ʔahwe maʕna. w-bukra raḥ ajīblak iṣ-ṣūra.", "en": "Come and have a coffee with us. And tomorrow I'll bring you the photo.", "s": "ʕAwni"}
+        ]
+      ],
+      "gloss": [
+        {"x": "أَخَدْنا الْكاس", "tr": "akhadna il-kās", "en": "we won the cup"},
+        {"x": "مات", "tr": "māt", "en": "he died"},
+        {"x": "قَبْل سِنْتين", "tr": "ʔabl sintēn", "en": "two years ago"},
+        {"x": "اللَّه يِرْحَمُه", "tr": "alla yirḥamo", "en": "God rest his soul (said of someone who has died)"},
+        {"x": "الْكْويت", "tr": "il-Kwēt", "en": "Kuwait"},
+        {"x": "أَحْفاد", "tr": "aḥfād", "en": "grandchildren"},
+        {"x": "السَّلْطي", "tr": "is-Salṭi", "en": "from as-Salt"}
+      ],
+      "questions": [
+        {"q": "Where did ʕAwni find the photo?", "options": ["at the clinic, on Mona's desk", "in the cupboard", "at the café on the corner"], "answer": 1},
+        {"q": "What happened on the day of the photo?", "options": ["They lost the match.", "They bought a bus.", "They won the cup."], "answer": 2},
+        {"q": "What does ʕAwni say about Maḥmūd?", "options": ["He has died.", "He lives in Kuwait.", "He has grandchildren."], "answer": 0},
+        {"q": "Where is Ḥātim now?", "options": ["in Ṣweileh", "in Kuwait", "in as-Salt"], "answer": 1},
+        {"q": "What did the driver never do?", "options": ["wait for them at the stop", "drive them on Fridays", "take money from them"], "answer": 2},
+        {"q": "Why did the driver have to wait every Friday?", "options": ["The team was always late.", "The bus always came very early.", "The pitch was closed in the morning."], "answer": 0},
+        {"q": "What does ʕAwni ask the driver to do?", "options": ["come for a coffee", "bring the old photo to the clinic", "drive them to a match again"], "answer": 0}
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-06-h1",
+      "title": "The year of the cup",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Abu Ṭāriq and ʕAwni at the clinic, looking at the team photo",
+      "paras": [
+        [
+          {"x": "شوف يا نَبيل، هاي صورِتْنا، سَنِة تِسْعين.", "tr": "shūf yā Nabīl, hāy ṣūritna, sanit tisʕīn.", "en": "Look, Nabīl, this is our photo, from 1990.", "s": "ʕAwni"},
+          {"x": "تِسْعين؟ لَأ، هاي واحَد وْتِسْعين. أَنا بَعْرِف.", "tr": "tisʕīn? laʔ, hāy wāḥad w-tisʕīn. ana baʕrif.", "en": "1990? No, this is 1991. I know.", "s": "Abu Ṭāriq"},
+          {"x": "لَأ يا زَلَمة! شوف وَرا الصّورة: مَكْتوب تِسْعين.", "tr": "laʔ yā zalame! shūf wara iṣ-ṣūra: maktūb tisʕīn.", "en": "No, man! Look on the back of the photo: it says 1990.", "s": "ʕAwni"},
+          {"x": "طَيِّب، طَيِّب. مَعَك حَقّ.", "tr": "ṭayyib, ṭayyib. maʕak ḥagg.", "en": "All right, all right. You're right.", "s": "Abu Ṭāriq"}
+        ],
+        [
+          {"x": "كُلّ جُمْعة كُنْت تِسْتَنّانا عِنْد الْمَوْقِف السّاعة سَبْعة، وْإِنْتَ زَعْلان.", "tr": "kull jumʕa kunt tistannāna ʕind il-mawgif is-sāʕa sabʕa, w-ʔinta zaʕlān.", "en": "Every Friday you waited for us at the stop at seven, and you were cross.", "s": "ʕAwni"},
+          {"x": "طَبْعا زَعْلان! كُنْتوا تيجوا السّاعة سَبْعة وْنُصّ!", "tr": "ṭabʕan zaʕlān! kuntu tīju is-sāʕa sabʕa w-nuṣṣ!", "en": "Of course I was cross! You used to come at half past seven!", "s": "Abu Ṭāriq"},
+          {"x": "وْكُلّ مَرّة كُنْت تْقول: هاي آخِر مَرّة بَسْتَنّاكُم!", "tr": "w-kull marra kunt tgūl: hāy ākhir marra bastannākum!", "en": "And every time you'd say: this is the last time I wait for you!", "s": "ʕAwni"},
+          {"x": "وِالْجُمْعة اللّي بَعْدْها كُنْت أَسْتَنّاكُم كَمان.", "tr": "w-il-jumʕa illi baʕdha kunt astannākum kamān.", "en": "And the Friday after, I waited for you again.", "s": "Abu Ṭāriq"}
+        ],
+        [
+          {"x": "وْمَحْمود، اللَّه يِرْحَمُه، كان يِقْعُد جَنْبي وْيِحْكي طول الطَّريق.", "tr": "w-Maḥmūd, alla yirḥamo, kān yigʕud janbi w-yiḥki ṭūl iṭ-ṭarīg.", "en": "And Maḥmūd, God rest his soul, used to sit next to me and talk all the way.", "s": "Abu Ṭāriq"},
+          {"x": "وْحاتِم كان دايْما يِنْسى الْكورة!", "tr": "w-Ḥātim kān dāyman yinsa il-kōra!", "en": "And Ḥātim always forgot the ball!", "s": "ʕAwni"},
+          {"x": "وْأَنا كُنْت أَرْجَع عَلى صْويلِح أَجيبْها.", "tr": "w-ʔana kunt arjaʕ ʕala Ṣwēliḥ ajībha.", "en": "And I used to go back to Ṣweileh to get it.", "s": "Abu Ṭāriq"}
+        ],
+        [
+          {"x": "هَديك الْأَيّام ما بِتِرْجَع يا نَبيل.", "tr": "hadīk il-ʔayyām mā bitirjaʕ yā Nabīl.", "en": "Those days won't come back, Nabīl.", "s": "ʕAwni"},
+          {"x": "لَأ، ما بِتِرْجَع. بَسّ ضَلَّت بِالْقَلْب.", "tr": "laʔ, mā bitirjaʕ. bass ḍallat bil-galb.", "en": "No, they won't. But they stayed in the heart.", "s": "Abu Ṭāriq"}
+        ]
+      ],
+      "gloss": [
+        {"x": "مَعَك حَقّ", "tr": "maʕak ḥaʔʔ", "en": "you're right (Abu Ṭāriq says ḥagg)"},
+        {"x": "زَعْلان", "tr": "zaʕlān", "en": "cross, upset"},
+        {"x": "اللّي بَعْدْها", "tr": "illi baʕdha", "en": "the one after it, the next one"},
+        {"x": "اللَّه يِرْحَمُه", "tr": "alla yirḥamo", "en": "God rest his soul"},
+        {"x": "طول الطَّريق", "tr": "ṭūl iṭ-ṭarīʔ", "en": "all the way"}
+      ],
+      "questions": [
+        {"q": "In which year did they take the photo?", "options": ["1991", "1990", "1994"], "answer": 1},
+        {"q": "How does ʕAwni show he is right?", "options": ["The year is written on the back.", "Mona at the clinic remembers the year.", "The year is on the cup in the photo."], "answer": 0},
+        {"q": "When did the team use to arrive at the stop?", "options": ["at seven in the morning", "at eight", "at half past seven"], "answer": 2},
+        {"q": "What does ʕAwni mean by w-ʔinta zaʕlān?", "options": ["He was sad because the team lost.", "He was annoyed: they were late.", "He was tired after a long week of work."], "answer": 1},
+        {"q": "Did Abu Ṭāriq really stop waiting for them?", "options": ["Yes, he stopped after the year of the cup.", "No, he waited again the next Friday.", "Yes, once he left without them at seven."], "answer": 1},
+        {"q": "What did Ḥātim always forget?", "options": ["the ball", "his ticket", "the time"], "answer": 0},
+        {"q": "Who used to sit next to the driver?", "options": ["ʕAwni, with the cup", "Jamāl, the youngest", "Maḥmūd"], "answer": 2}
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-06-d",
+      "title": "Put, wait, look for",
+      "lines": [
+        {"x": "حَطّيت الصّورة عَالْحيط بِالصّالون.", "tr": "ḥaṭṭēt iṣ-ṣūra ʕal-ḥēṭ biṣ-ṣālōn.", "en": "I put the photo on the wall in the sitting room."},
+        {"x": "وين بِتْحُطّي الْمُفْتاح؟", "tr": "wēn bitḥuṭṭi il-muftāḥ?", "en": "Where do you put the key? (to a woman)"},
+        {"x": "ضَلَّت بِالْعِيادة كُلّ الْيوم.", "tr": "ḍallat bil-ʕiyāde kull il-yōm.", "en": "She stayed at the clinic all day."},
+        {"x": "رَنّيت عَليه، بَسّ ما رَدّ عَلَيّ.", "tr": "rannēt ʕalē, bass mā radd ʕalayy.", "en": "I rang him, but he didn't answer me."},
+        {"x": "اسْتَنّيتَك ساعة قُدّام الْبيت!", "tr": "istannētak sāʕa ʔuddām il-bēt!", "en": "I waited for you for an hour in front of the house! (to a man)"},
+        {"x": "بَدَوِّر عَلى نَضّاراتي مِن الصُّبْح.", "tr": "badawwir ʕala naḍḍārāti min iṣ-ṣubḥ.", "en": "I've been looking for my glasses since this morning."},
+        {"x": "جود بِتْخاف مِن الصَّراصير.", "tr": "Jūd bitkhāf min iṣ-ṣarāṣīr.", "en": "Jūd is afraid of cockroaches."},
+        {"x": "الْكُلّ ضِحْكوا عَلى شَعْرُه بِالصّورة.", "tr": "il-kull ḍiḥku ʕala shaʕro biṣ-ṣūra.", "en": "Everyone laughed at his hair in the photo."},
+        {"x": "بِالصّورة في شَباب قُدّام باص سَبْعة.", "tr": "biṣ-ṣūra fī shabāb ʔuddām bāṣ sabʕa.", "en": "In the photo there are young men in front of bus seven."},
+        {"x": "لَمّا شُفْت الصّورة، حَسّيت إِنُّه أَبوي مَعي.", "tr": "lamma shuft iṣ-ṣūra, ḥassēt inno abūy maʕi.", "en": "When I saw the photo, I felt that my father was with me."}
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-06-tr",
+      "title": "The photo in the book",
+      "intro": "A message to a friend about an old family photo.",
+      "lines": [
+        {"en": "I looked for the photo for an hour.", "x": "دَوَّرْت عَلى الصّورة ساعة.", "tr": "dawwart ʕala iṣ-ṣūra sāʕa.", "alts": ["ضَلّيت أَدَوِّر عَلى الصّورة ساعة."], "altsTr": ["ḍallēt adawwir ʕala iṣ-ṣūra sāʕa."]},
+        {"en": "In the end I found it in a book; my mother had put it there.", "x": "بِالْآخِر لَقيتْها بِكْتاب؛ إِمّي حَطَّتْها هُناك.", "tr": "bil-ʔākhir laʔētha bi-ktāb; immi ḥaṭṭatha honāk.", "alts": ["بِالْآخِر لَقيتْها بِكْتاب، إِمّي حَطَّتْها هُناك.", "بِالْآخِر لَقيتْها بِكْتاب؛ إِمّي كانَت حَطَّتْها هُناك.", "بِالْآخِر لَقيتْها بِكْتاب؛ إِمّي حَطَّتْها فيه."], "altsTr": ["bil-ʔākhir laʔētha bi-ktāb, immi ḥaṭṭatha honāk.", "bil-ʔākhir laʔētha bi-ktāb; immi kānat ḥaṭṭatha honāk.", "bil-ʔākhir laʔētha bi-ktāb; immi ḥaṭṭatha fī."]},
+        {"en": "I waited for my brother and put it in his hand.", "x": "اسْتَنّيت أَخوي، وْحَطّيتْها بِإيدُه.", "tr": "istannēt akhūy, w-ḥaṭṭētha bi-ʔīdo.", "alts": ["اسْتَنّيت أَخوي وْحَطّيتْها بِإيدُه."], "altsTr": ["istannēt akhūy w-ḥaṭṭētha bi-ʔīdo."]},
+        {"en": "He laughed at my hair.", "x": "ضِحِك عَلى شَعْري.", "tr": "ḍiḥik ʕala shaʕri.", "alts": ["أَخوي ضِحِك عَلى شَعْري."], "altsTr": ["akhūy ḍiḥik ʕala shaʕri."]},
+        {"en": "He said that when he saw it, he felt he was still young.", "x": "قال إِنُّه لَمّا شافْها، حَسّ إِنُّه بَعْدُه شابّ.", "tr": "ʔāl inno lamma shāfha, ḥass inno baʕdo shābb.", "alts": ["قال إِنُّه لَمّا شافْها حَسّ إِنُّه بَعْدُه شابّ.", "قال إِنُّه حَسّ إِنُّه بَعْدُه شابّ لَمّا شافْها.", "قال إِنُّه لَمّا شافْها، حَسّ إِنُّه لِسّا شابّ."], "altsTr": ["ʔāl inno lamma shāfha ḥass inno baʕdo shābb.", "ʔāl inno ḥass inno baʕdo shābb lamma shāfha.", "ʔāl inno lamma shāfha, ḥass inno lissa shābb."]}
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-06-b",
+      "title": "The lost key",
+      "sents": [
+        {"x": "مْبارِح أُخْتي دَوَّرَت عَلى مُفْتاح الْبيت بِكُلّ مَكان.", "tr": "mbāriḥ ukhti dawwarat ʕala muftāḥ il-bēt bi-kull makān.", "en": "Yesterday my sister looked for the house key everywhere."},
+        {"x": "دَوَّرَت بِالْمَطْبَخ، وْبِالْحَمّام، وْتَحْت التَّخْت.", "tr": "dawwarat bil-maṭbakh, w-bil-ḥammām, w-taḥt it-takht.", "en": "She looked in the kitchen, in the bathroom and under the bed."},
+        {"x": "حَطَّت كيسْها عَالطّاوْلة، وْدَوَّرَت جُوّاتُه.", "tr": "ḥaṭṭat kīsha ʕaṭ-ṭāwla, w-dawwarat juwwāto.", "en": "She put her bag on the table and looked inside it."},
+        {"x": "عَدَّت مَفاتيحْها: واحَد، تْنين، تْلاتة، أَرْبَعة.", "tr": "ʕaddat mafātīḥha: wāḥad, tnēn, tlāte, arbaʕa.", "en": "She counted her keys: one, two, three, four."},
+        {"x": "بَسّ مُفْتاح الْبيت ما كان مَعْهُم.", "tr": "bass muftāḥ il-bēt mā kān maʕhum.", "en": "But the house key wasn't with them."},
+        {"x": "رَنَّت عَلى جوزْها مَرّْتين، وْما رَدّ.", "tr": "rannat ʕala jōzha marrtēn, w-mā radd.", "en": "She rang her husband twice, and he didn't answer."},
+        {"x": "ضَلَّت قُدّام الْباب، وِاسْتَنَّتُه ساعة.", "tr": "ḍallat ʔuddām il-bāb, w-istannato sāʕa.", "en": "She stayed in front of the door and waited for him for an hour."},
+        {"x": "لَمّا إِجا، ضِحِك عَليها: الْمُفْتاح كان بِالْباب!", "tr": "lamma ija, ḍiḥik ʕalēha: il-muftāḥ kān bil-bāb!", "en": "When he came, he laughed at her: the key was in the door!"},
+        {"x": "وْقال: كُلّ مَرّة بِتْدَوّْري عَالْمُفْتاح، وْهُوِّ قُدّامِك!", "tr": "w-ʔāl: kull marra bitdawwri ʕal-muftāḥ, w-huwwe ʔuddāmik!", "en": "And he said: every time you look for the key, and it's right in front of you!"}
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-06-sc",
+      "title": "Can I keep the photo?",
+      "speaker": "ʕAwni",
+      "brief": "You are Emma. ʕAwni forgot his team photo at the clinic. Ring him and ask if you can keep it for a week, talking to him as to a man.",
+      "turns": [
+        {
+          "npc": "أَلو؟ مين مَعي؟",
+          "npcEn": "Hello? Who's this?",
+          "tr": "alō? mīn maʕi?",
+          "intent": "Say hello, say you're Emma from the clinic, and ask how he is.",
+          "accept": ["مَرْحَبا يا عَمّو عَوْني، أَنا إيمّا مِن الْعِيادة. كيفَك؟", "أَهْلين، أَنا إيمّا، مِن الْعِيادة. كيفَك يا عَمّو؟", "مَرْحَبا، أَنا إيمّا. كيفَك؟"],
+          "acceptTr": ["marḥaba yā ʕammo ʕAwni, ana Ēmma min il-ʕiyāde. kīfak?", "ahlēn, ana Ēmma, min il-ʕiyāde. kīfak yā ʕammo?", "marḥaba, ana Ēmma. kīfak?"],
+          "require": [
+            {"label": "your name: Ēmma", "type": "contains", "any": ["إيمّا"]},
+            {"label": "how are you: kīfak", "type": "contains", "any": ["كيفَك"]},
+            {"label": "a question", "type": "question"}
+          ],
+          "free": true
+        },
+        {
+          "npc": "أَهْلين يا إيمّا! الْحَمْدِ لِلَّه. شو في؟ رُكْبْتي مْنيحة، وَاللَّه!",
+          "npcEn": "Hello, Emma! Fine, thank God. What's up? My knee's fine, honestly!",
+          "tr": "ahlēn yā Ēmma! il-ḥamdi lilla. shū fī? rukbti mnīḥa, walla!",
+          "intent": "Say he forgot the photo at the clinic, and that you put it in a book at home.",
+          "accept": ["نْسيت الصّورة بِالْعِيادة، وْأَنا حَطّيتْها بِكْتاب بِالْبيت.", "يا عَمّو، نْسيت الصّورة عِنْد مُنى. حَطّيتْها بِكْتاب بِالْبيت.", "الصّورة عِنْدي! نْسيتْها بِالْعِيادة، وْحَطّيتْها بِكْتاب بِالْبيت."],
+          "acceptTr": ["nsīt iṣ-ṣūra bil-ʕiyāde, w-ʔana ḥaṭṭētha bi-ktāb bil-bēt.", "yā ʕammo, nsīt iṣ-ṣūra ʕind Mona. ḥaṭṭētha bi-ktāb bil-bēt.", "iṣ-ṣūra ʕindi! nsītha bil-ʕiyāde, w-ḥaṭṭētha bi-ktāb bil-bēt."],
+          "require": [
+            {"label": "the photo: ṣūra", "type": "contains", "any": ["الصّورة", "صورة"]},
+            {"label": "I put it: ḥaṭṭēt, ḥaṭṭētha", "type": "contains", "any": ["حَطّيت", "حَطّيتْها"]},
+            {"label": "you forgot, to a man: nsīt", "type": "none", "any": ["نْسيتي"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "نْسيتْها؟ وَاللَّه أَنا بَنْسى كُلّ إِشي! طَيِّب، شو بِدِّك فيها؟",
+          "npcEn": "I forgot it? Honestly, I forget everything! All right, what do you want with it?",
+          "tr": "nsītha? walla ana bansa kull ishi! ṭayyib, shū biddik fīha?",
+          "intent": "Ask if you can keep it for a week.",
+          "accept": ["مُمْكِن تْضَلّ عِنْدي أُسْبوع؟", "مُمْكِن تْضَلّ عِنْدي أُسْبوع، إِذا بِتْريد؟", "مُمْكِن تْضَلّ الصّورة عِنْدي أُسْبوع؟"],
+          "acceptTr": ["mumkin tḍall ʕindi usbūʕ?", "mumkin tḍall ʕindi usbūʕ, iza bitrīd?", "mumkin tḍall iṣ-ṣūra ʕindi usbūʕ?"],
+          "require": [
+            {"label": "a week: usbūʕ", "type": "contains", "any": ["أُسْبوع"]},
+            {"label": "can: mumkin", "type": "contains", "any": ["مُمْكِن"]},
+            {"label": "a question", "type": "question"}
+          ],
+          "free": true
+        },
+        {
+          "npc": "أَكيد يا بِنْتي. بَسّ ليش؟ مين بِدُّه يْشوفْها؟",
+          "npcEn": "Of course, my girl. But why? Who wants to see it?",
+          "tr": "akīd yā binti. bass lēsh? mīn biddo yshūfha?",
+          "intent": "Say Abu Ṭāriq wants to put it on the wall for a week.",
+          "accept": ["أَبو طارِق بِدُّه يْحُطّْها عَالْحيط أُسْبوع.", "أَبو طارِق! بِدُّه يْحُطّ الصّورة عَالْحيط أُسْبوع.", "أَبو طارِق بِدُّه يْحُطّْها عَالْحيط بِالصّالون، أُسْبوع بَسّ."],
+          "acceptTr": ["Abu Ṭāriʔ biddo yḥuṭṭha ʕal-ḥēṭ usbūʕ.", "Abu Ṭāriʔ! biddo yḥuṭṭ iṣ-ṣūra ʕal-ḥēṭ usbūʕ.", "Abu Ṭāriʔ biddo yḥuṭṭha ʕal-ḥēṭ biṣ-ṣālōn, usbūʕ bass."],
+          "require": [
+            {"label": "Abu Ṭāriq", "type": "contains", "any": ["طارِق"]},
+            {"label": "to put, after biddo: yḥuṭṭ", "type": "contains", "any": ["يْحُطّ", "يْحُطّْها"]},
+            {"label": "on the wall: ʕal-ḥēṭ", "type": "contains", "any": ["عَالْحيط", "حيط", "الْحيط"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "وَاللَّه؟ نَبيل بِدُّه صورْتي عَالْحيط؟ ما بَصَدِّق! سَلّْميلي عَليه كْتير.",
+          "npcEn": "Really? Nabīl wants my photo on his wall? I don't believe it! Give him my best regards.",
+          "tr": "walla? Nabīl biddo ṣūrti ʕal-ḥēṭ? mā baṣaddiʔ! sallmīli ʕalē ktīr.",
+          "intent": "Say you will, and that he laughed at his own hair in the photo.",
+          "accept": ["أَكيد! وَاللَّه ضِحِك عَلى شَعْرُه بِالصّورة.", "رَح أَخَبّْرُه. ضِحِك كْتير عَلى شَعْرُه!", "طَبْعا! وْضِحِك عَلى شَعْرُه بِالصّورة."],
+          "acceptTr": ["akīd! walla ḍiḥik ʕala shaʕro biṣ-ṣūra.", "raḥ akhabbro. ḍiḥik ktīr ʕala shaʕro!", "ṭabʕan! w-ḍiḥik ʕala shaʕro biṣ-ṣūra."],
+          "require": [
+            {"label": "laughed: ḍiḥik", "type": "contains", "any": ["ضِحِك"]},
+            {"label": "at: ʕala", "type": "contains", "any": ["عَلى"]},
+            {"label": "his hair: shaʕro", "type": "contains", "any": ["شَعْرُه"]}
+          ],
+          "free": true
+        },
+        {
+          "npc": "طَبْعا! كان عِنْدُه شَعْر أَكْتَر مِنّي. طَيِّب، إيمْتى بِتْجيبيها؟",
+          "npcEn": "Of course! He had more hair than me. All right, when will you bring it back?",
+          "tr": "ṭabʕan! kān ʕindo shaʕr aktar minni. ṭayyib, ēmta bitjībīha?",
+          "intent": "Say you'll bring it on Monday next week, thank him and say goodbye.",
+          "accept": ["بَجيبْها يوم الْإِتْنين الْجاي. يِسْلَموا يا عَمّو! مَع السَّلامة.", "رَح أَجيبْها الْإِتْنين الْجاي، عَالْعِيادة. شُكْرا كْتير، مَع السَّلامة!", "الْإِتْنين الْجاي. شُكْرا يا عَمّو، مَع السَّلامة."],
+          "acceptTr": ["bajībha yōm il-ʔitnēn il-jāy. yislamu yā ʕammo! maʕ is-salāme.", "raḥ ajībha il-ʔitnēn il-jāy, ʕal-ʕiyāde. shukran ktīr, maʕ is-salāme!", "il-ʔitnēn il-jāy. shukran yā ʕammo, maʕ is-salāme."],
+          "require": [
+            {"label": "Monday: il-ʔitnēn", "type": "contains", "any": ["الْإِتْنين"]},
+            {"label": "thanks: shukran or yislamu", "type": "contains", "any": ["شُكْرا", "يِسْلَموا"]},
+            {"label": "goodbye: maʕ is-salāme", "type": "contains", "any": ["السَّلامة", "باي"]}
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-06-k",
+      "title": "Photos and memories",
+      "brief": "Answer Līna, Umm Ṭāriq, Jūd and Hāla about photos and memories, then ring Khālid, who is late. Use doubled verbs and verbs with their preposition. Two or three sentences each.",
+      "prompts": [
+        {
+          "x": "في صورة قَديمة بِتْحِبّيها؟ مين فيها، وْوين؟",
+          "tr": "fī ṣūra ʔadīme bitḥibbīha? mīn fīha, w-wēn?",
+          "en": "Is there an old photo you love? Who's in it, and where? (to a woman)",
+          "s": "Līna",
+          "hints": ["في صورة لَـ...", "بِالصّورة في ...", "اللّي بِالنُّصّ ..."],
+          "hintsTr": ["fī ṣūra la-...", "biṣ-ṣūra fī ...", "illi bin-nuṣṣ ..."],
+          "model": [
+            {"x": "آه، في صورة لَأَهْلي يوم عُرْسْهُم، بِحَديقة بِبْريسْتول. إِمّي الْعَروس، وْأَبوي الْعَريس، وِالْكُلّ بِضْحَكوا.", "tr": "ā, fī ṣūra la-ʔahli yōm ʕurshum, bi-ḥadīʔa bi-Brīstōl. immi il-ʕarūs, w-ʔabūy il-ʕarīs, w-il-kull biḍḥaku.", "en": "Yes, there's a photo of my parents on their wedding day, in a park in Bristol. My mother's the bride, my father's the groom, and everyone's laughing."}
+          ],
+          "model2": [
+            {"x": "في صورة إِلي مَع أَخوي توم بِالْحَديقة. كُنّا زْغار، وْكان مَعْنا كَلْب أَسْوَد.", "tr": "fī ṣūra ili maʕ akhūy Tōm bil-ḥadīʔa. kunna zghār, w-kān maʕna kalb aswad.", "en": "There's a photo of me with my brother Tom in the park. We were small, and we had a black dog with us."}
+          ]
+        },
+        {
+          "x": "وين بِتْحُطّي صُوَرِك الْقَديمة؟",
+          "tr": "wēn bitḥuṭṭi ṣuwarik il-ʔadīme?",
+          "en": "Where do you put your old photos? (to a woman)",
+          "s": "Umm Ṭāriq",
+          "hints": ["بَحُطّْها بِـ...", "في صورة عَالْحيط ..."],
+          "hintsTr": ["baḥuṭṭha bi-...", "fī ṣūra ʕal-ḥēṭ ..."],
+          "model": [
+            {"x": "بَحُطّْها بِصَنْدوق تَحْت التَّخْت، وْفي صورْتين عَالْحيط بِغُرْفْتي.", "tr": "baḥuṭṭha bi-ṣandūʔ taḥt it-takht, w-fī ṣūrtēn ʕal-ḥēṭ bi-ghurfti.", "en": "I put them in a box under the bed, and there are two photos on the wall in my room."}
+          ],
+          "model2": [
+            {"x": "كُلّْها بِتَلَفوني! بَسّ إِمّي بِتْحُطّ الصُّوَر الْقَديمة بِكْتاب كْبير.", "tr": "kullha bi-talafōni! bass immi bitḥuṭṭ iṣ-ṣuwar il-ʔadīme bi-ktāb kbīr.", "en": "They're all on my phone! But my mother puts the old photos in a big book."}
+          ]
+        },
+        {
+          "x": "مِن شو كُنْتي تْخافي لَمّا كُنْتي زْغيرة؟",
+          "tr": "min shū kunti tkhāfi lamma kunti zghīre?",
+          "en": "What were you afraid of when you were small? (to a woman)",
+          "s": "Jūd",
+          "hints": ["كُنْت أَخاف مِن ...", "لَمّا كُنْت زْغيرة ..."],
+          "hintsTr": ["kunt akhāf min ...", "lamma kunt zghīre ..."],
+          "model": [
+            {"x": "لَمّا كُنْت زْغيرة، كُنْت أَخاف مِن الْكْلاب. كان في كَلْب كْبير عِنْد جيرانّا.", "tr": "lamma kunt zghīre, kunt akhāf min il-klāb. kān fī kalb kbīr ʕind jīrānna.", "en": "When I was small, I was afraid of dogs. Our neighbours had a big dog."}
+          ],
+          "model2": [
+            {"x": "كُنْت أَخاف مِن اللّيل، وْكُنْت أَنام مَع أُخْتي كيت.", "tr": "kunt akhāf min il-lēl, w-kunt anām maʕ ukhti Kēt.", "en": "I was afraid of the night, and I used to sleep with my sister Kate."}
+          ]
+        },
+        {
+          "x": "شو دايْما بِتْدَوّْري عَليه بِالْبيت؟",
+          "tr": "shū dāyman bitdawwri ʕalē bil-bēt?",
+          "en": "What are you always looking for at home? (to a woman)",
+          "s": "Hāla",
+          "hints": ["دايْما بَدَوِّر عَلى ...", "بَحُطُّه ... وْبَنْساه"],
+          "hintsTr": ["dāyman badawwir ʕala ...", "baḥuṭṭo ... w-bansāh"],
+          "model": [
+            {"x": "دايْما بَدَوِّر عَلى مُفْتاحي! بَحُطُّه بِمَكان، وْبَنْساه.", "tr": "dāyman badawwir ʕala muftāḥi! baḥuṭṭo bi-makān, w-bansāh.", "en": "I'm always looking for my key! I put it somewhere, and I forget it."}
+          ],
+          "model2": [
+            {"x": "بَدَوِّر عَلى نَضّاراتي كُلّ يوم، وْهِيِّ عَلى راسي!", "tr": "badawwir ʕala naḍḍārāti kull yōm, w-hiyye ʕala rāsi!", "en": "I look for my glasses every day, and they're on my head!"}
+          ]
+        },
+        {
+          "x": "مَع مين بِتِضْحَكي كْتير؟",
+          "tr": "maʕ mīn bitiḍḥaki ktīr?",
+          "en": "Who do you laugh a lot with? (to a woman)",
+          "s": "Līna",
+          "hints": ["بَضْحَك كْتير مَع ...", "لَإِنُّه ..."],
+          "hintsTr": ["baḍḥak ktīr maʕ ...", "laʔinno ..."],
+          "model": [
+            {"x": "بَضْحَك كْتير مَع أُخْتي كيت، لَإِنُّه بِتْحِبّ تِمْزَح. وْبَضْحَك مَع جود كَمان!", "tr": "baḍḥak ktīr maʕ ukhti Kēt, laʔinno bitḥibb timzaḥ. w-baḍḥak maʕ Jūd kamān!", "en": "I laugh a lot with my sister Kate, because she loves to joke. And I laugh with Jūd too!"}
+          ],
+          "model2": [
+            {"x": "مَع صاحْبْتي بِبْريسْتول. لَمّا حَكينا مْبارِح، ضَلّينا نِضْحَك ساعة.", "tr": "maʕ ṣāḥbti bi-Brīstōl. lamma ḥakēna mbāriḥ, ḍallēna niḍḥak sāʕa.", "en": "With my friend in Bristol. When we talked yesterday, we kept laughing for an hour."}
+          ]
+        },
+        {
+          "x": "أَلو، أَهْلين يا إيمّا!",
+          "tr": "alō, ahlēn yā Ēmma!",
+          "en": "Hello, hi Emma! (Khālid is late, and you have been waiting for him at the café; ask him where he is)",
+          "s": "Khālid",
+          "hints": ["وينَك؟", "بَسْتَنّاك ...", "صارْلي ..."],
+          "hintsTr": ["wēnak?", "bastannāk ...", "ṣārli ..."],
+          "model": [
+            {"x": "يا خالِد، وينَك؟ صارْلي نُصّ ساعة بَسْتَنّاك بِالْقَهْوة!", "tr": "yā Khālid, wēnak? ṣārli nuṣṣ sāʕa bastannāk bil-ʔahwe!", "en": "Khālid, where are you? I've been waiting for you at the café for half an hour!"}
+          ],
+          "model2": [
+            {"x": "أَهْلين. أَنا بِالْقَهْوة، وْبَسْتَنّاك. إِنْتَ وين؟ مِتْأَخِّر كْتير!", "tr": "ahlēn. ana bil-ʔahwe, w-bastannāk. inta wēn? mitʔakhkhir ktīr!", "en": "Hi. I'm at the café, waiting for you. Where are you? You're very late!"}
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-06-w1",
+      "title": "Reply to ʕAwni",
+      "prompt": "ʕAwni posted his team photo and a message to the driver who used to wait for them. Reply as Emma: thank him for the photo, say where you put it, and say what Abu Ṭāriq said.",
+      "minWords": 50,
+      "maxWords": 80,
+      "plan": ["Thank ʕAwni for the photo", "Where you put it: ḥaṭṭētha ...", "What Abu Ṭāriq did and said", "A word about the team or the Fridays", "Say goodbye"],
+      "checks": [
+        {"label": "thanks: shukran or yislamu", "type": "contains", "any": ["شُكْرا", "يِسْلَموا"]},
+        {"label": "I put it: ḥaṭṭēt, ḥaṭṭētha", "type": "contains", "any": ["حَطّيت", "حَطّيتْها", "حَطّينا", "حَطّيناها"]},
+        {"label": "the photo: ṣūra", "type": "contains", "any": ["صورة", "الصّورة", "صورِة", "صورْتَك"]},
+        {"label": "Abu Ṭāriq", "type": "contains", "any": ["طارِق"]}
+      ],
+      "model": "يِسْلَموا يا عَمّو عَوْني عَالصّورة الْحِلْوة! حَطّيتْها عَالْحيط بِصالون إِمّ طارِق، جَنْب الشُّبّاك، وْكُلّ الْعيلة شافوها. أَبو طارِق ضَلّ يِضْحَك عَلى شَعْرُه، وْقال إِنُّه إِنْتو كُنْتوا دايْما مِتْأَخّْرين. بَسّ كُلّ ليلة بِقْعُد قُدّام الصّورة شْوَيّ، وْما بِحْكي. وْجود بِتِسْأَل عَن كُلّ واحَد بِالْفَريق: مين هادا؟ وْمين هادا؟ وَاللَّه الْفَريق كان حِلو! رَح أَجيبْلَك الصّورة يوم الْإِتْنين. مَع السَّلامة!",
+      "modelTr": "yislamu yā ʕammo ʕAwni ʕaṣ-ṣūra il-ḥilwe! ḥaṭṭētha ʕal-ḥēṭ bi-ṣālōn Imm Ṭāriʔ, janb ish-shubbāk, w-kull il-ʕēle shāfūha. Abu Ṭāriʔ ḍall yiḍḥak ʕala shaʕro, w-ʔāl inno intu kuntu dāyman mitʔakhkhrīn. bass kull lēle biʔʕud ʔuddām iṣ-ṣūra shwayy, w-mā biḥki. w-Jūd bitisʔal ʕan kull wāḥad bil-farīʔ: mīn hāda? w-mīn hāda? walla il-farīʔ kān ḥilu! raḥ ajīblak iṣ-ṣūra yōm il-ʔitnēn. maʕ is-salāme!"
+    },
+    {
+      "id": "a2-06-w2",
+      "title": "An old photo",
+      "prompt": "Describe an old photo of your family or friends: where it is, what is in it, who is who, what people used to do then, and what you felt when you saw it again.",
+      "minWords": 80,
+      "maxWords": 120,
+      "plan": ["Where the photo is: ʕal-ḥēṭ, bi-ktāb ...", "What is in it: biṣ-ṣūra fī ...", "Who is who: illi ...", "What people used to do: kānu ...", "What you felt: lamma shuft iṣ-ṣūra, ḥassēt inno ...", "One more thing you remember"],
+      "checks": [
+        {"label": "in it there is: fī", "type": "contains", "any": ["في"]},
+        {"label": "who is who: illi", "type": "contains", "any": ["اللّي"]},
+        {"label": "was, used to: kān", "type": "contains", "any": ["كان", "كانَت", "كانوا", "كُنّا", "كُنْت"]},
+        {"label": "I felt: ḥassēt", "type": "contains", "any": ["حَسّيت"]},
+        {"label": "at least six sentences", "type": "minSentences", "n": 6}
+      ],
+      "model": "عِنْدي صورة قَديمة بِكْتاب بِغُرْفْتي. الصّورة مِن يوم الْعيد، بِبيت سِتّي. بِالصّورة في كُلّ الْعيلة قُدّام طاوْلة كْبيرة، وْأَكِل كْتير عَالطّاوْلة. السِّتّ اللّي بِالنُّصّ هِيِّ سِتّي، وِالْوَلَد اللّي جَنْبْها أَخوي. أَنا الْبِنْت الزّْغيرة اللّي بِتِضْحَك. هَديك الْأَيّام كُنّا نْروح عَلى دار سِتّي كُلّ أَحَد، وْكانَت تِطْبُخ لَلْكُلّ، وْدايْما تِحْكي مَعْنا وْتِضْحَك. بَعْد الْأَكِل كُنّا نِلْعَب بِالْحَديقة، وِالْكْبار كانوا يِشْرَبوا شاي وْيِحْكوا. لَمّا شُفْت الصّورة مَرّة تانْية، حَسّيت إِنُّه سِتّي بَعِدْها مَعْنا. حَطّيت الصّورة عَالْحيط جَنْب تَخْتي، وْكُلّ يوم الصُّبْح بَشوفْها. بَحِبّ هاي الصّورة كْتير.",
+      "modelTr": "ʕindi ṣūra ʔadīme bi-ktāb bi-ghurfti. iṣ-ṣūra min yōm il-ʕīd, bi-bēt sitti. biṣ-ṣūra fī kull il-ʕēle ʔuddām ṭāwla kbīre, w-ʔakil ktīr ʕaṭ-ṭāwla. is-sitt illi bin-nuṣṣ hiyye sitti, w-il-walad illi janbha akhūy. ana il-bint iz-zghīre illi bitiḍḥak. hadīk il-ʔayyām kunna nrūḥ ʕala dār sitti kull aḥad, w-kānat tiṭbukh lal-kull, w-dāyman tiḥki maʕna w-tiḍḥak. baʕd il-ʔakil kunna nilʕab bil-ḥadīʔa, w-il-kbār kānu yishrabu shāy w-yiḥku. lamma shuft iṣ-ṣūra marra tānye, ḥassēt inno sitti baʕidha maʕna. ḥaṭṭēt iṣ-ṣūra ʕal-ḥēṭ janb takhti, w-kull yōm iṣ-ṣubḥ bashūfha. baḥibb hāy iṣ-ṣūra ktīr."
+    }
+  ],
+  "test": [
+    {"lesson": "a2-06-l1", "q": "She put the photo in the book.", "options": ["حَطّ الصّورة بِالْكْتاب.", "حَطَّت الصّورة بِالْكْتاب.", "حَطّيت الصّورة بِالْكْتاب."], "optionsTr": ["ḥaṭṭ iṣ-ṣūra bil-ktāb.", "ḥaṭṭat iṣ-ṣūra bil-ktāb.", "ḥaṭṭēt iṣ-ṣūra bil-ktāb."], "answer": 1, "why": "She put: ḥaṭṭat.", "kind": "choose"},
+    {"lesson": "a2-06-l1", "q": "إِحْنا ___ بِالْبيت كُلّ الْيوم. (ضَلّ)", "qTr": "iḥna ___ bil-bēt kull il-yōm. (ḍall)", "x": "ضَلّينا", "tr": "ḍallēna", "en": "We stayed at home all day.", "why": "We stayed: ḍallēna.", "kind": "gap"},
+    {"lesson": "a2-06-l1", "en": "Answer me! (to a woman)", "x": "رُدّي عَلَيّ!", "tr": "ruddi ʕalayy!", "why": "An order to a woman: ruddi; radd ʕala.", "kind": "type"},
+    {"lesson": "a2-06-l1", "bad": "هُوِّ بِحَطّ الْمُفْتاح هون.", "badTr": "huwwe biḥaṭṭ il-muftāḥ hōn.", "x": "هُوِّ بِحُطّ الْمُفْتاح هون.", "tr": "huwwe biḥuṭṭ il-muftāḥ hōn.", "en": "He puts the key here.", "why": "The present of ḥaṭṭ has u: biḥuṭṭ.", "kind": "fix"},
+    {"lesson": "a2-06-l1", "q": "What did the girls do?", "x": "الصَّبايا ضَلّوا يِحْكوا لَنُصّ اللّيل.", "tr": "iṣ-ṣabāya ḍallu yiḥku la-nuṣṣ il-lēl.", "options": ["They went home early.", "They talked on the phone for half an hour.", "They kept talking until midnight."], "answer": 2, "why": "ḍallu yiḥku = they kept talking; la-nuṣṣ il-lēl = until midnight.", "kind": "choose"},
+    {"lesson": "a2-06-l1", "en": "I rang her, but she didn't answer.", "x": "رَنّيت عَليها، بَسّ ما رَدَّت.", "tr": "rannēt ʕalēha, bass mā raddat.", "alts": ["رَنّيت عَليها بَسّ ما رَدَّت.", "رَنّيت عَليها، بَسّ ما رَدَّت عَلَيّ."], "altsTr": ["rannēt ʕalēha bass mā raddat.", "rannēt ʕalēha, bass mā raddat ʕalayy."], "why": "she didn't answer: mā raddat.", "kind": "type"},
+    {"lesson": "a2-06-l1", "en": "Turn right at the traffic lights.", "x": "لِفّ يَمين عِنْد الْإِشارة", "tr": "liff yamīn ʕind il-ʔishāra", "kind": "order"},
+    {"lesson": "a2-06-l2", "q": "I'm waiting for you. (to a man)", "options": ["بَسْتَنّى إِلَك.", "بَسْتَنّاك.", "بَسْتَنّاكي."], "optionsTr": ["bastanna ilak.", "bastannāk.", "bastannāki."], "answer": 1, "why": "istanna takes no preposition; to a man: bastannāk.", "kind": "choose"},
+    {"lesson": "a2-06-l2", "q": "الْبِسّة هَرْبَت ___ الْكَلْب.", "qTr": "il-bisse harbat ___ il-kalb.", "x": "مِن", "tr": "min", "en": "The cat ran away from the dog.", "why": "harab min.", "kind": "gap"},
+    {"lesson": "a2-06-l2", "en": "Who are you looking for? (to a woman)", "x": "عَلى مين بِتْدَوّْري؟", "tr": "ʕala mīn bitdawwri?", "alts": ["بِتْدَوّْري عَلى مين؟"], "altsTr": ["bitdawwri ʕala mīn?"], "why": "dawwar ʕala; to a woman: bitdawwri.", "kind": "type"},
+    {"lesson": "a2-06-l2", "bad": "اسْتَنّيت لَلْباص ساعة.", "badTr": "istannēt lal-bāṣ sāʕa.", "x": "اسْتَنّيت الْباص ساعة.", "tr": "istannēt il-bāṣ sāʕa.", "en": "I waited for the bus for an hour.", "why": "istanna takes no preposition.", "kind": "fix"},
+    {"lesson": "a2-06-l2", "q": "What is the boy afraid of?", "x": "ابْني ما بِخاف مِن الْكْلاب، بَسّ بِخاف مِن الْبْساس.", "tr": "ibni mā bikhāf min il-klāb, bass bikhāf min il-bsās.", "options": ["cats", "dogs", "cockroaches"], "answer": 0, "why": "bikhāf min il-bsās = he's afraid of cats.", "kind": "choose"},
+    {"lesson": "a2-06-l2", "en": "They laughed at me.", "x": "ضِحْكوا عَلَيّ.", "tr": "ḍiḥku ʕalayy.", "why": "ḍiḥik ʕala; they: ḍiḥku.", "kind": "type"},
+    {"lesson": "a2-06-l2", "en": "My mother waited for me at the door.", "x": "إِمّي اسْتَنَّتْني عِنْد الْباب", "tr": "immi istannatni ʕind il-bāb", "kind": "order"},
+    {"lesson": "a2-06-l3", "q": "The photos are on the wall in the sitting room.", "options": ["الصُّوَر فوق الْحيط بِالصّالون.", "الصُّوَر بِالْحيط بِالصّالون.", "الصُّوَر عَالْحيط بِالصّالون."], "optionsTr": ["iṣ-ṣuwar fōʔ il-ḥēṭ biṣ-ṣālōn.", "iṣ-ṣuwar bil-ḥēṭ biṣ-ṣālōn.", "iṣ-ṣuwar ʕal-ḥēṭ biṣ-ṣālōn."], "answer": 2, "why": "On the wall: ʕal-ḥēṭ.", "kind": "choose"},
+    {"lesson": "a2-06-l3", "q": "لَمّا شُفْت الصّورة، ___ إِنُّه سِتّي مَعي.", "qTr": "lamma shuft iṣ-ṣūra, ___ inno sitti maʕi.", "x": "حَسّيت", "tr": "ḥassēt", "en": "When I saw the photo, I felt that my grandmother was with me.", "why": "I felt: ḥassēt.", "kind": "gap"},
+    {"lesson": "a2-06-l3", "en": "The man next to the bus is my father.", "x": "الزَّلَمة اللّي جَنْب الْباص أَبوي.", "tr": "iz-zalame illi janb il-bāṣ abūy.", "alts": ["الزَّلَمة اللّي جَنْب الْباص هُوِّ أَبوي."], "altsTr": ["iz-zalame illi janb il-bāṣ huwwe abūy."], "why": "The man who: iz-zalame illi.", "kind": "type"},
+    {"lesson": "a2-06-l3", "q": "What did she take a picture of?", "x": "صَوَّرَت صورِة عُرْس أَهْلْها بِتَلَفونْها.", "tr": "ṣawwarat ṣūrit ʕurs ahlha bi-talafōnha.", "options": ["her parents' wedding photo", "her own wedding", "her parents' house in the old days"], "answer": 0, "why": "ṣūrit ʕurs ahlha = the photo of her parents' wedding.", "kind": "choose"},
+    {"lesson": "a2-06-l3", "bad": "الصّورة ذَكَّرَتْني مِن طُفولْتي.", "badTr": "iṣ-ṣūra zakkaratni min ṭufūlti.", "x": "الصّورة ذَكَّرَتْني بِطُفولْتي.", "tr": "iṣ-ṣūra zakkaratni bi-ṭufūlti.", "en": "The photo reminded me of my childhood.", "why": "zakkar takes b- before the thing.", "kind": "fix"},
+    {"lesson": "a2-06-l3", "en": "My brother's team won the cup.", "x": "فَريق أَخوي أَخَد الْكاس.", "tr": "farīʔ akhūy akhad il-kās.", "alts": ["فَريق أَخوي أَخَدوا الْكاس."], "altsTr": ["farīʔ akhūy akhadu il-kās."], "why": "akhad il-kās = won the cup.", "kind": "type"},
+    {"lesson": "a2-06-l3", "en": "I took a picture of my grandmother's old house.", "x": "صَوَّرْت دار سِتّي الْقَديمة", "tr": "ṣawwart dār sitti il-ʔadīme", "kind": "order"}
+  ]
+}
