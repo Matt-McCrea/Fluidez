@@ -4,14 +4,19 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     function rows(t) { var o = f[t]; return o ? P.filter(function (p) { return o[p[0]]; }).map(function (p) { return [p[1], o[p[0]]]; }) : []; }
     return [{ id: 'madi', name: 'Past', te: 'الماضي', rows: rows('madi') }, { id: 'mudari', name: 'Present', te: 'المضارع', rows: rows('mudari') },
       { id: 'amr', name: 'Command', te: 'الأمر', rows: rows('amr') }, { id: 'mansub', name: 'After أَن and لَن (subjunctive)', te: 'المنصوب', rows: rows('mansub') }, { id: 'majzum', name: 'After لَم (jussive)', te: 'المجزوم', rows: rows('majzum') },
-      { id: 'nonfinite', name: 'Other forms', te: 'صيغ أخرى', rows: [['verbal noun', v.ms]] }];
-  } }, code: 'ar', latin: true, audioFile: 'audio.js', audioSuffix: '|msa', name: 'Arabic', bcp: 'ar', dir: 'rtl', app: 'arabiya', appName: 'Ṭalāqa', glob: 'AR', text: window.AR,
+      { id: 'madi_m', name: 'Past, passive', te: 'الماضي المجهول', rows: rows('madi_m') }, { id: 'mudari_m', name: 'Present, passive', te: 'المضارع المجهول', rows: rows('mudari_m') },
+      { id: 'part', name: 'Participles and verbal noun', te: 'المشتقات', rows: [['participle (active)', v.ap], ['participle (passive)', v.pp], ['verbal noun', v.ms]].filter(function (r) { return r[1]; }) },
+      { id: 'nonfinite', name: 'Root', te: 'الجذر', ro: true, rows: [['root', v.root ? v.root.split('').join(' ') : '']].filter(function (r) { return r[1]; }) }];
+  } },
+  /* the participles and the verbal noun are looked up too: كَاتِب finds كَتَبَ */
+  extra: function (idx, add) { idx.list.forEach(function (e) { var v = e.verb; if (v) ['ap', 'pp', 'ms'].forEach(function (k) { if (v[k]) add(v[k], { e: e, path: [k] }); }); }); },
+  code: 'ar', latin: true, audioFile: 'audio.js', audioSuffix: '|msa', name: 'Arabic', bcp: 'ar', dir: 'rtl', app: 'arabiya', appName: 'Ṭalāqa', glob: 'AR', text: window.AR,
   accents: 'ء آ أ إ ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه ة و ؤ ي ئ ى ؟ ،'.split(' '), nearNote: 'Right, but look at the spelling',
   bare: function (s) { return window.AR.loose ? window.AR.loose(s) : window.AR.strip(s); },
   prefixes: function (k) { var out = []; [/^(?:و|ف)/, /^(?:ال)/, /^(?:وال|فال|بال|كال)/, /^(?:لل)/, /^(?:ب|ل|ك)/].forEach(function (r) { if (r.test(k) && k.replace(r, '').length > 1) out.push(k.replace(r, '')); }); [/(?:ي|ك|ه|ها|نا|كم|هم)$/].forEach(function (r) { if (r.test(k) && k.replace(r, '').length > 1) { out.push(k.replace(r, '')); out.push(k.replace(r, '') + 'ة'); if (/تي$|تك$|ته$|تها$|تنا$/.test(k)) out.push(k.replace(/ت(?:ي|ك|ه|ها|نا)$/, 'ة')); } }); return out; },
-  path: function (p) { var t = { madi: 'past', mudari: 'present', mansub: 'after أن, لن, كي', majzum: 'after لم', amr: 'command' }[p[0]] || '', per = { ana: 'I', anta: 'you (man)', anti: 'you (woman)', huwa: 'he', hiya: 'she', nahnu: 'we', antum: 'you all', hum: 'they' }[p[1]] || ''; return t + (per ? ', ' + per : ''); },
+  path: function (p) { var t = { madi: 'past', mudari: 'present', mansub: 'after أن, لن, كي', majzum: 'after لم', amr: 'command', madi_m: 'past passive', mudari_m: 'present passive', ap: 'active participle', pp: 'passive participle', ms: 'verbal noun' }[p[0]] || '', per = { ana: 'I', anta: 'you (man)', anti: 'you (woman)', huwa: 'he', hiya: 'she', nahnu: 'we', antum: 'you all', hum: 'they' }[p[1]] || ''; return t + (per ? ', ' + per : ''); },
   info: function (h) { var w = h.e.word, v = h.e.verb; return w ? [w.root ? 'root ' + w.root.split('').join(' ') : '', w.pl ? 'plural ' + w.pl : ''].filter(Boolean).join(', ') : v ? 'verb, form ' + ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][v.form] : ''; },
-  table: function (e, p) { var v = e.verb; if (!v || !v.f) return null; var t = p && v.f[p[0]] && typeof v.f[p[0]] === 'object' ? p[0] : 'mudari', f = v.f[t]; if (!f) return null; return { head: [{ madi: 'Past', mudari: 'Present' }[t] || t, ''], rows: [['ana', 'I'], ['anta', 'you (man)'], ['anti', 'you (woman)'], ['huwa', 'he'], ['hiya', 'she'], ['nahnu', 'we'], ['antum', 'you all'], ['hum', 'they']].filter(function (x) { return f[x[0]]; }).map(function (x) { return [x[1], f[x[0]]]; }) }; } });
+  table: function (e, p) { var v = e.verb; if (!v || !v.f) return null; var t = p && v.f[p[0]] && typeof v.f[p[0]] === 'object' ? p[0] : 'mudari', f = v.f[t]; if (!f) return null; return { head: [{ madi: 'Past', mudari: 'Present', madi_m: 'Past, passive', mudari_m: 'Present, passive', amr: 'Command', mansub: 'After أَن and لَن', majzum: 'After لَم' }[t] || t, ''], rows: [['ana', 'I'], ['anta', 'you (man)'], ['anti', 'you (woman)'], ['huwa', 'he'], ['hiya', 'she'], ['nahnu', 'we'], ['antum', 'you all'], ['hum', 'they']].filter(function (x) { return f[x[0]]; }).map(function (x) { return [x[1], f[x[0]]]; }) }; } });
 /* ---- Latin letters. The sounds typed plainly are right: no macrons, dots, ʿ or ʾ, with or without the last vowels of words
  * (khalf al-bayt, khalfa l-bayt), al- before a sun letter, ou oo o for u, ai ei for ay. The full spelling is then shown. ---- */
 (function () {
@@ -269,9 +274,26 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     });
     return fine ? '' : hit;
   }
+  /* a reply that is, word for word, a mistake the unit warns of gets its line, even where the loose match would take it: in Arabic letters
+   * with the very marks of the mistake (بُعْتُ for بِعْتُ), in Latin letters as the mistake reads (kanu l-atfalu for kāna l-aṭfālu).
+   * Not where the line's right form reads the same (lam yaqul), nor where a model has it */
+  function mtoks(s) { return String(s).normalize('NFC').split(/[\s.,;:!?،؛؟«»"()…\/]+/).map(function (w) { return w.replace(/[^ؠ-ٰٱ]/g, '').replace(/[ـْ]/g, ''); }).filter(Boolean); }
+  function ltoks(s) { return low(digits(String(s))).split(' ').map(typed).filter(Boolean); }
+  function within(g, b) { var i; for (i = 0; i + b.length <= g.length; i++) if (b.every(function (t, j) { return g[i + j] === t; })) return true; return false; }
+  function exact(given, it) {
+    var W = watches(), lat = latinOnly(given); if (!W.length || !lat && !(SCRIPT.test(given) && AR.hasMarks(given))) return '';
+    var g = lat ? ltoks(given) : mtoks(given), hit = ''; if (!g.length) return '';
+    function ways(x) { return !SCRIPT.test(x) ? (lat ? [ltoks(x)] : []) : lat ? [ltoks(AR.sentence(x)), ltoks(AR.translit(x))] : AR.hasMarks(x) ? [mtoks(x)] : []; }
+    var mk = [].concat.apply([], [it.x].concat(it.alts || []).filter(Boolean).map(ways)).concat(lat ? [].concat(it.tr || []).map(ltoks) : []);
+    W.forEach(function (w) { if (hit) return; var gk = [].concat.apply([], w.gx.map(ways));
+      w.bx.forEach(function (b) { ways(b).forEach(function (t) { if (hit || !t.length || gk.some(function (k) { return within(k, t); }) || !within(g, t) || mk.some(function (m) { return within(m, t); })) return; hit = w.say; }); });
+    });
+    return hit;
+  }
   Desk.lang.grade = (function (grade) { return function (given, it) {
     var r = grade(given, it);
     if (r.ok && SCRIPT.test(given) && AR.hasMarks(given)) { var kk = kaki(given, it); if (kk) return { ok: false, near: false, note: kk }; }
+    if (!/Arabic letters\./.test(r.note || '')) { var ex = exact(given, it); if (ex) return { ok: false, near: false, note: ex }; }
     if (r.ok || /Arabic letters\./.test(r.note || '')) return r;
     var w = watch(given, it); if (w) return { ok: false, near: false, note: w };
     if (SCRIPT.test(given) && !r.note) { var s = scriptNote(given, it); if (s) return { ok: false, near: false, note: s }; }
@@ -311,15 +333,18 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
   Desk.lang.letters = /^a1-0[123]-3$/;
   Desk.lang.keySounds = { 'ء': 'ʾ', 'آ': 'ʾā', 'أ': 'ʾa', 'إ': 'ʾi', 'ا': 'ā', 'ب': 'b', 'ت': 't', 'ث': 'th', 'ج': 'j', 'ح': 'ḥ', 'خ': 'kh', 'د': 'd', 'ذ': 'dh', 'ر': 'r', 'ز': 'z', 'س': 's', 'ش': 'sh', 'ص': 'ṣ', 'ض': 'ḍ', 'ط': 'ṭ', 'ظ': 'ẓ', 'ع': 'ʿ', 'غ': 'gh', 'ف': 'f', 'ق': 'q', 'ك': 'k', 'ل': 'l', 'م': 'm', 'ن': 'n', 'ه': 'h', 'ة': '-a', 'و': 'w ū', 'ؤ': 'ʾ', 'ي': 'y ī', 'ئ': 'ʾ', 'ى': '-ā' };
   Desk.lang.typeNote = 'Type Arabic letters or the Latin spelling. Lines, dots and the last vowels are never needed.';
+  Desk.lang.typeNoteScript = 'Type in Arabic letters. Vowel marks are never needed.';
 
   /* the writing lists and the replies of a conversation: a word they ask for may stand in plain Latin */
   /* say: one of these phrases stands in it, in either script, with or without wa, fa, bi, li, al before it. none: no phrase does (tools/lang-scenes) */
   var PART = "(?:w[aie]?|fa?)?(?:bi?|li?|ka|sa)?(?:[aeiu]?(?:l|sh|th|dh|[tdrzsn]))?";
+  /* a number may be typed in either digits (٠٧٩ or 079) */
+  function dg(s) { return String(s).replace(/[٠-٩]/g, function (d) { return String(d.charCodeAt(0) - 0x660); }); }
   function says(any, text) {
-    var at = AR.loose(String(text)).replace(/[^ؠ-ٱa-z ]/gi, ' ').split(/\s+/).filter(Boolean), lt = low(String(text).replace(/[3'’‘`´]/g, '').replace(/7/g, 'h').replace(/5/g, 'kh')).split(' ').filter(Boolean).map(typed);
+    var at = dg(AR.loose(String(text))).replace(/[^ؠ-ٱa-z0-9 ]/gi, ' ').split(/\s+/).filter(Boolean), lt = low(String(text).replace(/[3'’‘`´]/g, '').replace(/7/g, 'h').replace(/5/g, 'kh')).split(' ').filter(Boolean).map(typed);
     return any.some(function (x) {
       if (x === '؟') return /[?؟]/.test(text);
-      var a = AR.loose(x).split(/\s+/).filter(Boolean), short = a[0].replace('*', '').length < 3, i, n;
+      var a = dg(AR.loose(x)).split(/\s+/).filter(Boolean), short = a[0].replace('*', '').length < 3, i, n;
       function one(w, b, k) { var st = /\*$/.test(b); b = b.replace('*', ''); var m = k ? [w] : short ? [w, w.replace(/^[وف]/, '')] : [w, w.replace(/^[وف]/, ''), w.replace(/^[وف]?[بلكس]/, ''), w.replace(/^[وف]?[بك]?ال/, ''), w.replace(/^[وف]?لل/, '')]; return m.some(function (v) { return v === b || st && v.indexOf(b) === 0; }); }
       for (i = 0; i + a.length <= at.length; i++) if (a.every(function (b, k) { return one(at[i + k], b, k); })) return true;
       if (!lt.length) return false;
@@ -361,4 +386,24 @@ Desk.lang.check = function (c, text) {
   if (c.type !== 'question') return { pass: true, detail: '' };
   var t = ' ' + Desk.lang.fold(text) + ' ';
   return { pass: /[?؟]/.test(text) || / (و?(هل|بكم|كم|اين|متي|كيف|لماذا|ماذا)|hali?|bi-?kami?|kami?|ayna|mat[aā]|kayfa|lim[aā]dh[aā]|m[aā]dh[aā]) /.test(t), detail: '' };
+};
+/* Vowel marks in what is read, by band (docs/arabic/PLAN.md). The data keeps every mark; the desk strips them at display.
+   A2 and below: full. B1: helping (shadda only) except the words of this unit's and the last unit's word lists (chapter keepMarks, matched bare, with the usual
+   prefixes and pronoun endings off) and the text's own keep list. B2: bare. Lessons, tables, word lists, dictation, questions and tests are never faded.
+   A switch on the page shows every mark, a tap shows one word's. */
+Desk.lang.fadeLabel = 'Show vowel marks';
+Desk.lang.fade = function (c, it, part) {
+  var AR = window.AR; if (!/^(story|texts|hear)$/.test(part) || !c || !AR) return null;
+  if (c.band === 'B2' || c.band === 'C1') return function (w) { return AR.fade(w, 'bare'); };
+  if (c.band !== 'B1') return null;
+  var keep = {}; (c.keepMarks || []).concat(((it && it.keep) || []).map(function (w) { return AR.loose(w); })).forEach(function (k) { keep[k] = 1; });
+  function kept(w) {
+    var l = AR.loose(w).replace(/^([وف]?)لل/, '$1لال'), P = ['', 'و', 'ف'], Q = ['', 'ب', 'ل', 'ك', 'س'], S = ['', 'ه', 'ها', 'هم', 'هن', 'هما', 'ك', 'كم', 'كن', 'ني', 'نا', 'ي'], i, j, k, d, base, rest;
+    for (i = 0; i < P.length; i++) for (j = 0; j < Q.length; j++) for (d = 0; d < 2; d++) {
+      if (l.indexOf(P[i] + Q[j] + (d ? 'ال' : '')) !== 0) continue; base = l.slice((P[i] + Q[j] + (d ? 'ال' : '')).length);
+      for (k = 0; k < S.length; k++) { if (S[k] && (base.length - S[k].length < 2 || base.slice(-S[k].length) !== S[k])) continue; rest = S[k] ? base.slice(0, -S[k].length) : base; if (rest.length > 1 && (keep[rest] || (S[k] && rest.slice(-1) === 'ت' && keep[rest.slice(0, -1) + 'ه']))) return true; }
+    }
+    return false;
+  }
+  return function (w) { return kept(w) ? w : AR.fade(w, 'help'); };
 };

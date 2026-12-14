@@ -1,0 +1,3542 @@
+{
+  "id": "a2-11",
+  "band": "A2",
+  "n": 11,
+  "title": "At the clinic",
+  "goal": "Say when and where you were born, give your details at a clinic, say what is wrong, and follow a pharmacist's advice and the rules on a notice.",
+  "canDo": [
+    "say where and when you were born and what something is called",
+    "use يُوجَدُ, يُمْكِنُ, مَمْنُوع and مَسْمُوح on signs and in speech",
+    "say what is wrong and since when, and understand what the doctor asks",
+    "buy medicine and understand how often to take it"
+  ],
+  "lessons": [
+    {
+      "id": "a2-11-l1",
+      "title": "Where were you born?",
+      "canDo": "Say where and when you were born, what there is, what something is called, and what is allowed.",
+      "intro": "Four passive verbs learnt as words: وُلِدَ (was born), يُوجَدُ (there is), يُسَمَّى (is called), يُقَالُ (it is said). Then يُمْكِنُ أَنْ (it is possible to), and مَمْنُوع (forbidden) and مَسْمُوح (allowed), as on signs.",
+      "words": [
+        {
+          "x": "وُلِدَ، يُولَدُ",
+          "tr": "wulida, yūladu",
+          "en": "be born (passive)"
+        },
+        {
+          "x": "وُجِدَ، يُوجَدُ",
+          "tr": "wujida, yūjadu",
+          "en": "be found; there is (passive)"
+        },
+        {
+          "x": "سُمِّيَ، يُسَمَّى",
+          "tr": "summiya, yusammā",
+          "en": "be called, be named (passive)"
+        },
+        {
+          "x": "قِيلَ، يُقَالُ",
+          "tr": "qīla, yuqālu",
+          "en": "be said (passive)"
+        },
+        {
+          "x": "مَمْنُوع",
+          "tr": "mamnūʿ",
+          "en": "forbidden, not allowed"
+        },
+        {
+          "x": "مَسْمُوح",
+          "tr": "masmūḥ",
+          "en": "allowed"
+        },
+        {
+          "x": "عِيَادَة",
+          "tr": "ʿiyāda",
+          "en": "clinic, surgery"
+        },
+        {
+          "x": "مِيلَاد",
+          "tr": "mīlād",
+          "en": "birth"
+        },
+        {
+          "x": "لِقَاح",
+          "tr": "liqāḥ",
+          "en": "vaccine"
+        },
+        {
+          "x": "حَالَة",
+          "tr": "ḥāla",
+          "en": "case, state"
+        },
+        {
+          "x": "طَوَارِئ",
+          "tr": "ṭawāriʾ",
+          "en": "emergency department (pl.)"
+        },
+        {
+          "x": "إِسْعَاف",
+          "tr": "isʿāf",
+          "en": "first aid; ambulance service"
+        },
+        {
+          "x": "تَدْخِين",
+          "tr": "tadkhīn",
+          "en": "smoking"
+        },
+        {
+          "x": "دَوْر",
+          "pl": "أَدْوَار",
+          "tr": "dawr",
+          "en": "turn (in a queue); floor; role"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Born"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Person",
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "أَنَا",
+              "وُلِدْتُ",
+              "I was born"
+            ],
+            [
+              "أَنْتَ",
+              "وُلِدْتَ",
+              "you were born (to a man)"
+            ],
+            [
+              "أَنْتِ",
+              "وُلِدْتِ",
+              "you were born (to a woman)"
+            ],
+            [
+              "هُوَ",
+              "وُلِدَ",
+              "he was born"
+            ],
+            [
+              "هِيَ",
+              "وُلِدَتْ",
+              "she was born"
+            ],
+            [
+              "نَحْنُ",
+              "وُلِدْنَا",
+              "we were born"
+            ],
+            [
+              "أَنْتُمْ",
+              "وُلِدْتُمْ",
+              "you were born (to a group)"
+            ],
+            [
+              "هُمْ",
+              "وُلِدُوا",
+              "they were born"
+            ]
+          ],
+          "targetCols": [
+            0,
+            1
+          ]
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "وُلِدْتُ فِي إِرْبِدَ.",
+              "en": "I was born in Irbid."
+            },
+            {
+              "x": "أَيْنَ وُلِدْتِ يَا نُورَا؟",
+              "en": "Where were you born, Nora?"
+            },
+            {
+              "x": "وُلِدَتْ دِينَا فِي الْإِسْكَنْدَرِيَّةِ.",
+              "en": "Dina was born in Alexandria."
+            },
+            {
+              "x": "فِي أَيِّ سَنَةٍ وُلِدْتَ؟ وُلِدْتُ فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ.",
+              "en": "Which year were you born? I was born in 1990."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "html": "On a form: <b>تَارِيخُ الْمِيلَادِ</b>, date of birth; <b>مَكَانُ الْمِيلَادِ</b>, place of birth."
+        },
+        {
+          "t": "h",
+          "text": "There is: يُوجَدُ"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "يُوجَدُ دَوَاءٌ لِلسُّعَالِ.",
+              "There is a medicine for coughs."
+            ],
+            [
+              "لَا يُوجَدُ مَوْعِدٌ الْيَوْمَ.",
+              "There is no appointment today."
+            ],
+            [
+              "تُوجَدُ صَيْدَلِيَّةٌ قَرِيبَةٌ.",
+              "There is a pharmacy nearby."
+            ],
+            [
+              "هَلْ يُوجَدُ طَبِيبٌ هُنَا؟",
+              "Is there a doctor here?"
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<b>يُوجَدُ</b> is a more formal <b>هُنَاكَ</b>: on notices, forms and at reception. With a feminine noun or things in the plural, <b>تُوجَدُ</b>."
+        },
+        {
+          "t": "h",
+          "text": "Is called, it is said"
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "هٰذَا الْخُبْزُ يُسَمَّى كَعْكًا.",
+              "en": "This bread is called kaʿk."
+            },
+            {
+              "x": "هٰذِهِ الْمَنْطِقَةُ تُسَمَّى وَسَطَ الْبَلَدِ.",
+              "en": "This area is called downtown."
+            },
+            {
+              "x": "مَاذَا يُسَمَّى هٰذَا بِالْعَرَبِيَّةِ؟",
+              "en": "What is this called in Arabic?"
+            },
+            {
+              "x": "يُقَالُ إِنَّ الْعَسَلَ مُفِيدٌ لِلْحَلْقِ.",
+              "en": "People say honey is good for the throat."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The name after <b>يُسَمَّى</b> ends in -an: <b>كَعْكًا</b>. A feminine noun takes <b>تُسَمَّى</b>. <b>يُقَالُ إِنَّ</b> is a set phrase; to say who told you, use <b>أَخْبَرَنِي أَنَّ</b> (unit 3)."
+        },
+        {
+          "t": "h",
+          "text": "It is possible: يُمْكِنُ أَنْ"
+        },
+        {
+          "t": "p",
+          "html": "<b>يُمْكِنُ</b> never changes. The person is in the verb after <b>أَنْ</b>, in the subjunctive: <b>يُمْكِنُ أَنْ تَأْخُذَهُ</b>, <b>يُمْكِنُ أَنْ تَأْخُذِيهِ</b>."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "يُمْكِنُ أَنْ تَأْخُذَهُ بَعْدَ الْأَكْلِ.",
+              "en": "You can take it after food."
+            },
+            {
+              "x": "هَلْ يُمْكِنُ أَنْ أَرَى الطَّبِيبَ الْيَوْمَ؟",
+              "en": "Can I see the doctor today?"
+            },
+            {
+              "x": "لَا يُمْكِنُ أَنْ نَزُورَهُ بَعْدَ السَّاعَةِ الثَّامِنَةِ.",
+              "en": "We can't visit him after eight o'clock."
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Forbidden and allowed"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>التَّدْخِينُ مَمْنُوعٌ</i>: smoking is not allowed",
+            "<i>مَمْنُوعٌ التَّدْخِينُ</i>: no smoking (on a sign)",
+            "<i>مَمْنُوعٌ الْأَكْلُ فِي غُرْفَةِ الِانْتِظَارِ</i>: no eating in the waiting room",
+            "<i>الزِّيَارَةُ مَسْمُوحَةٌ حَتَّى السَّاعَةِ الثَّامِنَةِ</i>: visiting is allowed until eight o'clock",
+            "<i>مَسْمُوحٌ بِالْمَاءِ فَقَطْ</i>: water only",
+            "<i>قِسْمُ الطَّوَارِئِ</i>: the emergency department; <i>سَيَّارَةُ الْإِسْعَافِ</i>: the ambulance"
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <b>وَلَدْتُ فِي إِرْبِدَ</b> means I gave birth in Irbid. I was born: <b>وُلِدْتُ</b>.<br><b>يُوجَدُ صَيْدَلِيَّةٌ</b> is wrong: <b>تُوجَدُ صَيْدَلِيَّةٌ</b>.<br><b>يُسَمَّى كَعْكٌ</b> is wrong: <b>يُسَمَّى كَعْكًا</b>."
+        }
+      ],
+      "rules": [
+        "Born: وُلِدْتُ, وُلِدَ, وُلِدَتْ; أَيْنَ وُلِدْتَ؟",
+        "There is (formal): يُوجَدُ; with a feminine noun تُوجَدُ; not: لَا يُوجَدُ",
+        "Is called: يُسَمَّى, تُسَمَّى + the name in -an: يُسَمَّى كَعْكًا",
+        "Possible: يُمْكِنُ أَنْ + subjunctive: هَلْ يُمْكِنُ أَنْ أَرَى الطَّبِيبَ؟",
+        "Forbidden, allowed: مَمْنُوعٌ التَّدْخِينُ, الزِّيَارَةُ مَسْمُوحَةٌ"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "items": [
+            {
+              "q": "I was born in Irbid.",
+              "options": [
+                "وَلَدْتُ فِي إِرْبِدَ",
+                "وُلِدْتُ فِي إِرْبِدَ",
+                "يُولَدُ فِي إِرْبِدَ"
+              ],
+              "answer": 1,
+              "why": "I was born: وُلِدْتُ. وَلَدْتُ is I gave birth."
+            },
+            {
+              "q": "There is a pharmacy next to the clinic.",
+              "options": [
+                "يُوجَدُ صَيْدَلِيَّةٌ بِجَانِبِ الْعِيَادَةِ",
+                "وُجِدَتْ صَيْدَلِيَّةٌ بِجَانِبِ الْعِيَادَةِ",
+                "تُوجَدُ صَيْدَلِيَّةٌ بِجَانِبِ الْعِيَادَةِ"
+              ],
+              "answer": 2,
+              "why": "صَيْدَلِيَّة is feminine: تُوجَدُ."
+            },
+            {
+              "q": "This area is called downtown.",
+              "options": [
+                "هٰذِهِ الْمَنْطِقَةُ تُسَمَّى وَسَطَ الْبَلَدِ",
+                "هٰذِهِ الْمَنْطِقَةُ يُسَمَّى وَسَطَ الْبَلَدِ",
+                "هٰذِهِ الْمَنْطِقَةُ يُقَالُ وَسَطَ الْبَلَدِ"
+              ],
+              "answer": 0,
+              "why": "مَنْطِقَة is feminine: تُسَمَّى."
+            },
+            {
+              "q": "Can I see the doctor today?",
+              "options": [
+                "هَلْ أُمْكِنُ أَنْ أَرَى الطَّبِيبَ الْيَوْمَ؟",
+                "هَلْ يُمْكِنُ أَنْ أَرَى الطَّبِيبَ الْيَوْمَ؟",
+                "هَلْ يُمْكِنُ أَنَا أَرَى الطَّبِيبَ الْيَوْمَ؟"
+              ],
+              "answer": 1,
+              "why": "يُمْكِنُ never changes; the person is in أَرَى."
+            },
+            {
+              "q": "What does the sign say?",
+              "x": "مَمْنُوعٌ الْأَكْلُ فِي غُرْفَةِ الِانْتِظَارِ.",
+              "options": [
+                "You can eat in the waiting room.",
+                "Food is sold in the waiting room.",
+                "No eating in the waiting room."
+              ],
+              "answer": 2,
+              "why": "مَمْنُوعٌ الْأَكْلُ = no eating."
+            },
+            {
+              "q": "Where was the grandmother born?",
+              "x": "وُلِدَتْ جَدَّتِي فِي السَّلْطِ، وَنَشَأَتْ فِي عَمَّانَ.",
+              "options": [
+                "In as-Salt",
+                "In Amman",
+                "In Irbid"
+              ],
+              "answer": 0,
+              "why": "وُلِدَتْ فِي السَّلْطِ = she was born in as-Salt."
+            },
+            {
+              "q": "When can you see the doctor?",
+              "x": "لَا يُوجَدُ مَوْعِدٌ قَبْلَ يَوْمِ الْخَمِيسِ.",
+              "options": [
+                "Today",
+                "On Thursday or later",
+                "Before Thursday"
+              ],
+              "answer": 1,
+              "why": "No appointment before Thursday."
+            },
+            {
+              "q": "You want to ask: is there a doctor here who speaks English? What do you say?",
+              "options": [
+                "هَلْ يُوجَدُ طَبِيبٌ الَّذِي يَتَكَلَّمُ الْإِنْجِلِيزِيَّةَ؟",
+                "هَلْ تُوجَدُ طَبِيبٌ يَتَكَلَّمُ الْإِنْجِلِيزِيَّةَ؟",
+                "هَلْ يُوجَدُ طَبِيبٌ يَتَكَلَّمُ الْإِنْجِلِيزِيَّةَ؟"
+              ],
+              "answer": 2,
+              "why": "طَبِيب is masculine; no الَّذِي after an indefinite noun."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Born, there is, called",
+          "help": "Write the missing word. The word in brackets helps.",
+          "items": [
+            {
+              "q": "___ فِي لِيدْز. (وُلِدَ)",
+              "x": "وُلِدْتُ",
+              "en": "I was born in Leeds.",
+              "why": "I: وُلِدْتُ."
+            },
+            {
+              "q": "أَيْنَ ___ يَا يُوسُفُ؟ (وُلِدَ)",
+              "x": "وُلِدْتَ",
+              "en": "Where were you born, Yusuf?",
+              "why": "You, to a man: وُلِدْتَ."
+            },
+            {
+              "q": "___ أُخْتِي فِي الْإِسْكَنْدَرِيَّةِ. (وُلِدَ)",
+              "x": "وُلِدَتْ",
+              "en": "My sister was born in Alexandria.",
+              "why": "She: وُلِدَتْ."
+            },
+            {
+              "q": "___ صَيْدَلِيَّةٌ فِي أَسْفَلِ الدَّرَجِ. (يُوجَدُ)",
+              "x": "تُوجَدُ",
+              "en": "There is a pharmacy at the bottom of the steps.",
+              "why": "A feminine noun: تُوجَدُ."
+            },
+            {
+              "q": "لَا ___ مَوْعِدٌ يَوْمَ السَّبْتِ. (يُوجَدُ)",
+              "x": "يُوجَدُ",
+              "en": "There is no appointment on Saturday.",
+              "why": "مَوْعِد is masculine: يُوجَدُ."
+            },
+            {
+              "q": "هٰذَا الْخُبْزُ يُسَمَّى ___ . (كَعْك)",
+              "x": "كَعْكًا",
+              "en": "This bread is called kaʿk.",
+              "why": "After يُسَمَّى the name ends in -an."
+            },
+            {
+              "q": "هَلْ يُمْكِنُ أَنْ ___ الطَّبِيبَ الْيَوْمَ؟ (رَأَى)",
+              "x": "أَرَى",
+              "en": "Can I see the doctor today?",
+              "why": "After أَنْ, I: أَرَى."
+            },
+            {
+              "q": "يُمْكِنُ أَنْ ___ الدَّوَاءَ بَعْدَ الْأَكْلِ يَا دِينَا. (أَخَذَ)",
+              "x": "تَأْخُذِي",
+              "en": "You can take the medicine after food, Dina.",
+              "why": "After أَنْ the ن goes: تَأْخُذِي."
+            },
+            {
+              "q": "الزِّيَارَةُ ___ حَتَّى السَّاعَةِ الثَّامِنَةِ. (مَسْمُوح)",
+              "x": "مَسْمُوحَةٌ",
+              "en": "Visiting is allowed until eight o'clock.",
+              "why": "زِيَارَة is feminine: مَسْمُوحَةٌ."
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Build the sentence",
+          "items": [
+            {
+              "en": "I was born in a small village.",
+              "x": "وُلِدْتُ فِي قَرْيَةٍ صَغِيرَةٍ."
+            },
+            {
+              "en": "Smoking is not allowed in the clinic.",
+              "x": "التَّدْخِينُ مَمْنُوعٌ فِي الْعِيَادَةِ.",
+              "alts": [
+                "مَمْنُوعٌ التَّدْخِينُ فِي الْعِيَادَةِ.",
+                "فِي الْعِيَادَةِ التَّدْخِينُ مَمْنُوعٌ."
+              ]
+            },
+            {
+              "en": "Is there a pharmacy near here?",
+              "x": "هَلْ تُوجَدُ صَيْدَلِيَّةٌ قَرِيبَةٌ مِنْ هُنَا؟"
+            },
+            {
+              "en": "You can take it after food.",
+              "x": "يُمْكِنُ أَنْ تَأْخُذَهُ بَعْدَ الْأَكْلِ.",
+              "alts": [
+                "بَعْدَ الْأَكْلِ يُمْكِنُ أَنْ تَأْخُذَهُ."
+              ]
+            },
+            {
+              "en": "Which year was your mother born? (to a man)",
+              "x": "فِي أَيِّ سَنَةٍ وُلِدَتْ وَالِدَتُكَ؟"
+            },
+            {
+              "en": "There is no doctor at the clinic on Friday.",
+              "x": "لَا يُوجَدُ طَبِيبٌ فِي الْعِيَادَةِ يَوْمَ الْجُمُعَةِ.",
+              "alts": [
+                "يَوْمَ الْجُمُعَةِ لَا يُوجَدُ طَبِيبٌ فِي الْعِيَادَةِ."
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "help": "Type in Arabic letters. Vowel marks are never needed.",
+          "items": [
+            {
+              "en": "I was born in Amman.",
+              "x": "وُلِدْتُ فِي عَمَّانَ.",
+              "why": "I was born: وُلِدْتُ."
+            },
+            {
+              "en": "Where were you born? (to a woman)",
+              "x": "أَيْنَ وُلِدْتِ؟",
+              "why": "To a woman: وُلِدْتِ."
+            },
+            {
+              "en": "My brother was born in Alexandria.",
+              "x": "وُلِدَ أَخِي فِي الْإِسْكَنْدَرِيَّةِ.",
+              "alts": [
+                "أَخِي وُلِدَ فِي الْإِسْكَنْدَرِيَّةِ."
+              ],
+              "why": "He: وُلِدَ."
+            },
+            {
+              "en": "There is no appointment today.",
+              "x": "لَا يُوجَدُ مَوْعِدٌ الْيَوْمَ.",
+              "alts": [
+                "الْيَوْمَ لَا يُوجَدُ مَوْعِدٌ.",
+                "لَيْسَ هُنَاكَ مَوْعِدٌ الْيَوْمَ."
+              ],
+              "why": "Not: لَا يُوجَدُ."
+            },
+            {
+              "en": "There is a pharmacy at the bottom of the steps.",
+              "x": "تُوجَدُ صَيْدَلِيَّةٌ فِي أَسْفَلِ الدَّرَجِ.",
+              "alts": [
+                "فِي أَسْفَلِ الدَّرَجِ تُوجَدُ صَيْدَلِيَّةٌ.",
+                "هُنَاكَ صَيْدَلِيَّةٌ فِي أَسْفَلِ الدَّرَجِ.",
+                "فِي أَسْفَلِ الدَّرَجِ صَيْدَلِيَّةٌ."
+              ],
+              "why": "A feminine noun: تُوجَدُ."
+            },
+            {
+              "en": "Can I see the doctor today?",
+              "x": "هَلْ يُمْكِنُ أَنْ أَرَى الطَّبِيبَ الْيَوْمَ؟",
+              "alts": [
+                "هَلْ يُمْكِنُ أَنْ أَرَى الطَّبِيبَةَ الْيَوْمَ؟",
+                "هَلْ يُمْكِنُنِي أَنْ أَرَى الطَّبِيبَ الْيَوْمَ؟",
+                "هَلْ يُمْكِنُنِي أَنْ أَرَى الطَّبِيبَةَ الْيَوْمَ؟"
+              ],
+              "why": "يُمْكِنُ أَنْ + أَرَى."
+            },
+            {
+              "en": "Smoking is not allowed here.",
+              "x": "التَّدْخِينُ مَمْنُوعٌ هُنَا.",
+              "alts": [
+                "مَمْنُوعٌ التَّدْخِينُ هُنَا.",
+                "هُنَا التَّدْخِينُ مَمْنُوعٌ."
+              ],
+              "why": "مَمْنُوعٌ: not allowed."
+            },
+            {
+              "en": "What is this called in Arabic?",
+              "x": "مَاذَا يُسَمَّى هٰذَا بِالْعَرَبِيَّةِ؟",
+              "alts": [
+                "مَا اسْمُ هٰذَا بِالْعَرَبِيَّةِ؟",
+                "كَيْفَ يُسَمَّى هٰذَا بِالْعَرَبِيَّةِ؟"
+              ],
+              "why": "Is called: يُسَمَّى."
+            },
+            {
+              "en": "Visiting is allowed until eight o'clock.",
+              "x": "الزِّيَارَةُ مَسْمُوحَةٌ حَتَّى السَّاعَةِ الثَّامِنَةِ.",
+              "alts": [
+                "الزِّيَارَةُ مَسْمُوحَةٌ حَتَّى الثَّامِنَةِ."
+              ],
+              "why": "زِيَارَة is feminine: مَسْمُوحَةٌ."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write two or three sentences for a clinic: where and when you were born, where you live now, and one question for reception with هَلْ يُمْكِنُ أَنْ or هَلْ يُوجَدُ.",
+              "checks": [
+                {
+                  "label": "where you were born",
+                  "type": "contains",
+                  "any": [
+                    "وُلِدْتُ",
+                    "وَوُلِدْتُ"
+                  ]
+                },
+                {
+                  "label": "a question with يُمْكِنُ or يُوجَدُ",
+                  "type": "contains",
+                  "any": [
+                    "يُمْكِنُ",
+                    "يُوجَدُ",
+                    "تُوجَدُ",
+                    "يُمْكِنُنِي"
+                  ]
+                }
+              ],
+              "model": "وُلِدْتُ فِي مَانْشِسْتَر فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ. أَسْكُنُ الْآنَ فِي عَمَّانَ. هَلْ يُمْكِنُ أَنْ أَرَى الطَّبِيبَ الْيَوْمَ؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-11-l2",
+      "title": "What is wrong?",
+      "canDo": "Say what is wrong and since when, and understand what the doctor asks.",
+      "intro": "What is wrong: عِنْدِي + the illness, يُؤْلِمُنِي + the part of the body. Since when: مُنْذُ + a time. Then what the doctor asks and says.",
+      "words": [
+        {
+          "x": "سَعَلَ، يَسْعُلُ",
+          "tr": "saʿala, yasʿulu",
+          "en": "cough"
+        },
+        {
+          "x": "سُعَال",
+          "tr": "suʿāl",
+          "en": "a cough"
+        },
+        {
+          "x": "تَنَفَّسَ، يَتَنَفَّسُ",
+          "tr": "tanaffasa, yatanaffasu",
+          "en": "breathe (V)"
+        },
+        {
+          "x": "صَدْر",
+          "pl": "صُدُور",
+          "tr": "ṣadr",
+          "en": "chest"
+        },
+        {
+          "x": "حَلْق",
+          "pl": "حُلُوق",
+          "tr": "ḥalq",
+          "en": "throat"
+        },
+        {
+          "x": "حَسَاسِيَّة",
+          "tr": "ḥasāsiyya",
+          "en": "allergy"
+        },
+        {
+          "x": "زُكَام",
+          "tr": "zukām",
+          "en": "a cold (in the nose)"
+        },
+        {
+          "x": "فَحَصَ، يَفْحَصُ",
+          "tr": "faḥaṣa, yafḥaṣu",
+          "en": "examine, check"
+        },
+        {
+          "x": "فَحْص",
+          "pl": "فُحُوص",
+          "tr": "faḥṣ",
+          "en": "examination, check-up"
+        },
+        {
+          "x": "جُرْح",
+          "pl": "جُرُوح",
+          "tr": "jurḥ",
+          "en": "cut, wound"
+        },
+        {
+          "x": "كَتِف",
+          "pl": "أَكْتَاف",
+          "g": "f",
+          "tr": "katif",
+          "en": "shoulder"
+        },
+        {
+          "x": "رُكْبَة",
+          "pl": "رُكَب",
+          "tr": "rukba",
+          "en": "knee"
+        },
+        {
+          "x": "مَعِدَة",
+          "tr": "maʿida",
+          "en": "stomach"
+        },
+        {
+          "x": "ضَغْط",
+          "tr": "ḍaghṭ",
+          "en": "pressure; blood pressure"
+        },
+        {
+          "x": "نَفَس",
+          "pl": "أَنْفَاس",
+          "tr": "nafas",
+          "en": "breath"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "What is wrong"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "عِنْدِي سُعَالٌ.",
+              "I have a cough."
+            ],
+            [
+              "عِنْدِي زُكَامٌ.",
+              "I have a cold."
+            ],
+            [
+              "عِنْدِي حَسَاسِيَّةٌ مِنَ الْغُبَارِ.",
+              "I'm allergic to dust."
+            ],
+            [
+              "أَسْعُلُ فِي اللَّيْلِ.",
+              "I cough at night."
+            ],
+            [
+              "لَا أَتَنَفَّسُ جَيِّدًا.",
+              "I can't breathe properly."
+            ],
+            [
+              "يُؤْلِمُنِي صَدْرِي.",
+              "My chest hurts."
+            ],
+            [
+              "حَلْقِي يُؤْلِمُنِي.",
+              "My throat hurts."
+            ],
+            [
+              "تُؤْلِمُنِي رُكْبَتِي.",
+              "My knee hurts."
+            ],
+            [
+              "حَرَارَتِي مُرْتَفِعَةٌ.",
+              "I have a temperature."
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<b>يُؤْلِمُنِي</b> agrees with the part of the body, which can come before or after it: <b>يُؤْلِمُنِي صَدْرِي</b>, <b>تُؤْلِمُنِي مَعِدَتِي</b>. <b>كَتِف</b> is feminine: <b>تُؤْلِمُنِي كَتِفِي</b>. <b>مُرْتَفِع</b>: high."
+        },
+        {
+          "t": "h",
+          "text": "Since when"
+        },
+        {
+          "t": "p",
+          "html": "<b>مُنْذُ</b> + a time, with the present where English says I have had, I have been."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "عِنْدِي سُعَالٌ مُنْذُ أُسْبُوعَيْنِ.",
+              "en": "I've had a cough for two weeks."
+            },
+            {
+              "x": "أَسْعُلُ مُنْذُ يَوْمِ الْأَحَدِ.",
+              "en": "I've been coughing since Sunday."
+            },
+            {
+              "x": "حَلْقِي يُؤْلِمُنِي مُنْذُ ثَلَاثَةِ أَيَّامٍ.",
+              "en": "My throat has hurt for three days."
+            },
+            {
+              "x": "مُنْذُ مَتَى عِنْدَكَ هٰذَا السُّعَالُ؟",
+              "en": "How long have you had this cough? (to a man)"
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "The doctor"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "مَا الْمُشْكِلَةُ؟",
+              "What's the problem?"
+            ],
+            [
+              "هَلْ عِنْدَكَ حَسَاسِيَّةٌ مِنْ شَيْءٍ؟",
+              "Are you allergic to anything?"
+            ],
+            [
+              "سَأَفْحَصُ صَدْرَكَ.",
+              "I'll examine your chest."
+            ],
+            [
+              "خُذْ نَفَسًا عَمِيقًا.",
+              "Take a deep breath."
+            ],
+            [
+              "ضَغْطُكَ جَيِّدٌ.",
+              "Your blood pressure is fine."
+            ],
+            [
+              "يُمْكِنُ أَنْ تَكُونَ حَسَاسِيَّةً مِنَ الْغُبَارِ.",
+              "It may be an allergy to dust."
+            ],
+            [
+              "مَمْنُوعٌ عَلَيْكَ التَّدْخِينُ.",
+              "You mustn't smoke."
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The doctor speaks to a man here; to a woman: <b>عِنْدَكِ</b>, <b>صَدْرَكِ</b>, <b>خُذِي</b>, <b>عَلَيْكِ</b>. <b>عَمِيق</b>: deep."
+        },
+        {
+          "t": "h",
+          "text": "Three verbs"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Past",
+            "Present",
+            "I",
+            "English"
+          ],
+          "rows": [
+            [
+              "سَعَلَ",
+              "يَسْعُلُ",
+              "أَسْعُلُ",
+              "cough"
+            ],
+            [
+              "فَحَصَ",
+              "يَفْحَصُ",
+              "أَفْحَصُ",
+              "examine"
+            ],
+            [
+              "تَنَفَّسَ",
+              "يَتَنَفَّسُ",
+              "أَتَنَفَّسُ",
+              "breathe (V)"
+            ]
+          ],
+          "targetCols": [
+            1,
+            2
+          ]
+        },
+        {
+          "t": "h",
+          "text": "More words"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>غُبَار</i>: dust; <i>دَقِيق</i>: flour",
+            "<i>كِمَامَة</i>: mask (over the mouth)",
+            "<i>ضَغْطُ الدَّمِ</i>: blood pressure",
+            "<i>حَسَاسِيَّةٌ مِنْ</i>: an allergy to"
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <b>عِنْدِي حَسَاسِيَّةٌ لِلْغُبَارِ</b> is wrong: <b>عِنْدِي حَسَاسِيَّةٌ مِنَ الْغُبَارِ</b>.<br><b>صَدْرِي تُؤْلِمُنِي</b> is wrong: <b>صَدْرِي يُؤْلِمُنِي</b>.<br><b>أَسْعَلُ</b> is wrong: <b>أَسْعُلُ</b>."
+        }
+      ],
+      "rules": [
+        "What is wrong: عِنْدِي سُعَالٌ; يُؤْلِمُنِي صَدْرِي, تُؤْلِمُنِي رُكْبَتِي",
+        "Since when: مُنْذُ مَتَى؟ مُنْذُ أُسْبُوعَيْنِ, مُنْذُ يَوْمِ الْأَحَدِ",
+        "Allergic to: عِنْدِي حَسَاسِيَّةٌ مِنْ",
+        "سَعَلَ يَسْعُلُ, فَحَصَ يَفْحَصُ, تَنَفَّسَ يَتَنَفَّسُ"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "items": [
+            {
+              "q": "My chest hurts.",
+              "options": [
+                "تُؤْلِمُنِي صَدْرِي",
+                "يُؤْلِمُنِي صَدْرِي",
+                "أُؤْلِمُ صَدْرِي"
+              ],
+              "answer": 1,
+              "why": "صَدْر is masculine: يُؤْلِمُنِي."
+            },
+            {
+              "q": "I'm allergic to dust.",
+              "options": [
+                "عِنْدِي حَسَاسِيَّةٌ مِنَ الْغُبَارِ",
+                "عِنْدِي حَسَاسِيَّةٌ لِلْغُبَارِ",
+                "عِنْدِي حَسَاسِيَّةٌ عَلَى الْغُبَارِ"
+              ],
+              "answer": 0,
+              "why": "حَسَاسِيَّةٌ مِنْ."
+            },
+            {
+              "q": "You hear it. I cough at night.",
+              "options": [
+                "أَسْعَلُ فِي اللَّيْلِ",
+                "أُسْعِلُ فِي اللَّيْلِ",
+                "أَسْعُلُ فِي اللَّيْلِ"
+              ],
+              "answer": 2,
+              "why": "سَعَلَ, يَسْعُلُ: u in the present."
+            },
+            {
+              "q": "How long has this person had a cold?",
+              "x": "عِنْدِي زُكَامٌ مُنْذُ يَوْمِ السَّبْتِ.",
+              "options": [
+                "For a week",
+                "Since Saturday",
+                "Since yesterday"
+              ],
+              "answer": 1,
+              "why": "مُنْذُ يَوْمِ السَّبْتِ = since Saturday."
+            },
+            {
+              "q": "When does the knee hurt?",
+              "x": "تُؤْلِمُنِي رُكْبَتِي عِنْدَمَا أَنْزِلُ الدَّرَجَ.",
+              "options": [
+                "When going down the steps",
+                "In the morning",
+                "After football"
+              ],
+              "answer": 0,
+              "why": "أَنْزِلُ الدَّرَجَ = I go down the steps."
+            },
+            {
+              "q": "What does the doctor ask you to do?",
+              "x": "خُذْ نَفَسًا عَمِيقًا.",
+              "options": [
+                "Drink some water.",
+                "Lie down.",
+                "Take a deep breath."
+              ],
+              "answer": 2,
+              "why": "نَفَسًا عَمِيقًا = a deep breath."
+            },
+            {
+              "q": "What does the doctor think?",
+              "x": "يُمْكِنُ أَنْ تَكُونَ حَسَاسِيَّةً مِنَ الدَّقِيقِ.",
+              "options": [
+                "It's certainly a cold.",
+                "It may be an allergy to flour.",
+                "It's from smoking."
+              ],
+              "answer": 1,
+              "why": "يُمْكِنُ أَنْ تَكُونَ = it may be."
+            },
+            {
+              "q": "You want to ask a man: how long have you had this cough? What do you say?",
+              "options": [
+                "مُنْذُ مَتَى عِنْدَكَ هٰذَا السُّعَالُ؟",
+                "مَتَى عِنْدَكَ هٰذَا السُّعَالُ؟",
+                "كَمْ عِنْدَكَ هٰذَا السُّعَالُ؟"
+              ],
+              "answer": 0,
+              "why": "How long: مُنْذُ مَتَى."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "What hurts",
+          "help": "Write the missing word. The word in brackets helps.",
+          "items": [
+            {
+              "q": "___ مَعِدَتِي. (يُؤْلِمُنِي)",
+              "x": "تُؤْلِمُنِي",
+              "en": "My stomach hurts.",
+              "why": "مَعِدَة is feminine."
+            },
+            {
+              "q": "___ رَأْسِي. (يُؤْلِمُنِي)",
+              "x": "يُؤْلِمُنِي",
+              "en": "My head hurts.",
+              "why": "رَأْس is masculine."
+            },
+            {
+              "q": "تُؤْلِمُنِي ___ . (كَتِف)",
+              "x": "كَتِفِي",
+              "en": "My shoulder hurts.",
+              "why": "My: كَتِفِي."
+            },
+            {
+              "q": "عِنْدِي حَسَاسِيَّةٌ ___ الْحَلِيبِ.",
+              "x": "مِنَ",
+              "alts": [
+                "مِنْ"
+              ],
+              "en": "I'm allergic to milk.",
+              "why": "حَسَاسِيَّةٌ مِنْ."
+            },
+            {
+              "q": "أَنَا ___ فِي اللَّيْلِ. (سَعَلَ)",
+              "x": "أَسْعُلُ",
+              "en": "I cough at night.",
+              "why": "I, present: أَسْعُلُ."
+            },
+            {
+              "q": "الطَّبِيبَةُ ___ صَدْرَ الْوَلَدِ الْآنَ. (فَحَصَ)",
+              "x": "تَفْحَصُ",
+              "en": "The doctor is examining the boy's chest now.",
+              "why": "She, present: تَفْحَصُ."
+            },
+            {
+              "q": "لَا ___ جَيِّدًا فِي اللَّيْلِ. (تَنَفَّسَ)",
+              "x": "أَتَنَفَّسُ",
+              "en": "I can't breathe properly at night.",
+              "why": "I, present: أَتَنَفَّسُ."
+            },
+            {
+              "q": "عِنْدِي سُعَالٌ ___ أُسْبُوعَيْنِ.",
+              "x": "مُنْذُ",
+              "en": "I've had a cough for two weeks.",
+              "why": "For, since: مُنْذُ."
+            },
+            {
+              "q": "خُذِي ___ عَمِيقًا يَا نُورَا. (نَفَس)",
+              "x": "نَفَسًا",
+              "en": "Take a deep breath, Nora.",
+              "why": "The object ends in -an: نَفَسًا."
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "The body and the clinic",
+          "items": [
+            {
+              "x": "صَدْر",
+              "en": "chest"
+            },
+            {
+              "x": "حَلْق",
+              "en": "throat"
+            },
+            {
+              "x": "كَتِف",
+              "en": "shoulder"
+            },
+            {
+              "x": "رُكْبَة",
+              "en": "knee"
+            },
+            {
+              "x": "مَعِدَة",
+              "en": "stomach"
+            },
+            {
+              "x": "جُرْح",
+              "en": "cut"
+            },
+            {
+              "x": "زُكَام",
+              "en": "a cold"
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "help": "Type in Arabic letters. Vowel marks are never needed.",
+          "items": [
+            {
+              "en": "I've had a cough for a week.",
+              "x": "عِنْدِي سُعَالٌ مُنْذُ أُسْبُوعٍ.",
+              "alts": [
+                "أَسْعُلُ مُنْذُ أُسْبُوعٍ."
+              ],
+              "why": "مُنْذُ + a time."
+            },
+            {
+              "en": "My throat hurts.",
+              "x": "يُؤْلِمُنِي حَلْقِي.",
+              "alts": [
+                "حَلْقِي يُؤْلِمُنِي."
+              ],
+              "why": "حَلْق is masculine: يُؤْلِمُنِي."
+            },
+            {
+              "en": "My knee hurts.",
+              "x": "تُؤْلِمُنِي رُكْبَتِي.",
+              "alts": [
+                "رُكْبَتِي تُؤْلِمُنِي."
+              ],
+              "why": "رُكْبَة is feminine: تُؤْلِمُنِي."
+            },
+            {
+              "en": "I'm allergic to dust.",
+              "x": "عِنْدِي حَسَاسِيَّةٌ مِنَ الْغُبَارِ.",
+              "alts": [
+                "لَدَيَّ حَسَاسِيَّةٌ مِنَ الْغُبَارِ."
+              ],
+              "why": "حَسَاسِيَّةٌ مِنْ."
+            },
+            {
+              "en": "I can't breathe properly.",
+              "x": "لَا أَتَنَفَّسُ جَيِّدًا.",
+              "alts": [
+                "لَا أَتَنَفَّسُ بِشَكْلٍ جَيِّدٍ."
+              ],
+              "why": "I breathe: أَتَنَفَّسُ."
+            },
+            {
+              "en": "How long have you had this cough? (to a woman)",
+              "x": "مُنْذُ مَتَى عِنْدَكِ هٰذَا السُّعَالُ؟",
+              "alts": [
+                "مُنْذُ مَتَى تَسْعُلِينَ؟"
+              ],
+              "why": "To a woman: عِنْدَكِ."
+            },
+            {
+              "en": "The doctor examined my chest.",
+              "x": "فَحَصَ الطَّبِيبُ صَدْرِي.",
+              "alts": [
+                "الطَّبِيبُ فَحَصَ صَدْرِي.",
+                "فَحَصَتِ الطَّبِيبَةُ صَدْرِي.",
+                "الطَّبِيبَةُ فَحَصَتْ صَدْرِي."
+              ],
+              "why": "فَحَصَ: examined."
+            },
+            {
+              "en": "Are you allergic to anything? (to a man)",
+              "x": "هَلْ عِنْدَكَ حَسَاسِيَّةٌ مِنْ شَيْءٍ؟",
+              "alts": [
+                "هَلْ عِنْدَكَ حَسَاسِيَّةٌ مِنْ أَيِّ شَيْءٍ؟"
+              ],
+              "why": "To a man: عِنْدَكَ."
+            },
+            {
+              "en": "I have a cold and a temperature.",
+              "x": "عِنْدِي زُكَامٌ، وَحَرَارَتِي مُرْتَفِعَةٌ.",
+              "alts": [
+                "عِنْدِي زُكَامٌ وَحَرَارَةٌ.",
+                "عِنْدِي زُكَامٌ وَحَرَارَتِي مُرْتَفِعَةٌ."
+              ],
+              "why": "A temperature: حَرَارَتِي مُرْتَفِعَةٌ."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write two or three sentences for a doctor: what is wrong, since when, and whether you are allergic to anything.",
+              "checks": [
+                {
+                  "label": "what is wrong",
+                  "type": "contains",
+                  "any": [
+                    "عِنْدِي",
+                    "وَعِنْدِي",
+                    "يُؤْلِمُنِي",
+                    "تُؤْلِمُنِي",
+                    "وَيُؤْلِمُنِي",
+                    "وَتُؤْلِمُنِي",
+                    "أَسْعُلُ",
+                    "وَأَسْعُلُ"
+                  ]
+                },
+                {
+                  "label": "since when: مُنْذُ",
+                  "type": "contains",
+                  "any": [
+                    "مُنْذُ",
+                    "وَمُنْذُ"
+                  ]
+                }
+              ],
+              "model": "عِنْدِي زُكَامٌ مُنْذُ يَوْمِ الِاثْنَيْنِ. يُؤْلِمُنِي حَلْقِي، وَأَسْعُلُ فِي اللَّيْلِ. لَيْسَ عِنْدِي حَسَاسِيَّةٌ مِنْ أَيِّ شَيْءٍ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-11-l3",
+      "title": "At the pharmacy",
+      "canDo": "Ask a pharmacist for something and for advice, and understand how much to take and when.",
+      "intro": "Asking for medicine and advice, and the doses. نَصَحَ (advise) takes the person straight after it and بِـ before the thing.",
+      "words": [
+        {
+          "x": "صَيْدَلِيّ",
+          "pl": "صَيَادِلَة",
+          "tr": "ṣaydalī",
+          "en": "pharmacist"
+        },
+        {
+          "x": "نَصَحَ، يَنْصَحُ",
+          "tr": "naṣaḥa, yanṣaḥu",
+          "en": "advise (+ person, بِـ the thing)"
+        },
+        {
+          "x": "نَصِيحَة",
+          "pl": "نَصَائِح",
+          "tr": "naṣīḥa",
+          "en": "piece of advice"
+        },
+        {
+          "x": "شَرَاب",
+          "tr": "sharāb",
+          "en": "syrup; drink"
+        },
+        {
+          "x": "مَرْهَم",
+          "pl": "مَرَاهِم",
+          "tr": "marham",
+          "en": "ointment, cream"
+        },
+        {
+          "x": "حَبَّة",
+          "pl": "حُبُوب",
+          "tr": "ḥabba",
+          "en": "pill; grain"
+        },
+        {
+          "x": "جُرْعَة",
+          "pl": "جُرَع",
+          "tr": "jurʿa",
+          "en": "dose"
+        },
+        {
+          "x": "مُسَكِّن",
+          "tr": "musakkin",
+          "en": "painkiller"
+        },
+        {
+          "x": "ضِمَادَة",
+          "tr": "ḍimāda",
+          "en": "bandage"
+        },
+        {
+          "x": "رَاحَة",
+          "tr": "rāḥa",
+          "en": "rest"
+        },
+        {
+          "x": "شِفَاء",
+          "tr": "shifāʾ",
+          "en": "recovery, cure"
+        },
+        {
+          "x": "خَفِيف",
+          "tr": "khafīf",
+          "en": "light; mild"
+        },
+        {
+          "x": "يَوْمِيًّا",
+          "tr": "yawmiyyan",
+          "en": "daily, every day"
+        },
+        {
+          "x": "وَصْفَة طِبِّيَّة",
+          "tr": "waṣfa ṭibbiyya",
+          "en": "prescription"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Asking"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "هَلْ عِنْدَكَ شَيْءٌ لِلسُّعَالِ؟",
+              "Have you got something for a cough? (to a man)"
+            ],
+            [
+              "بِمَاذَا تَنْصَحُنِي؟",
+              "What do you recommend? (to a man)"
+            ],
+            [
+              "هَلْ أَحْتَاجُ إِلَى وَصْفَةٍ طِبِّيَّةٍ؟",
+              "Do I need a prescription?"
+            ],
+            [
+              "أُرِيدُ مَرْهَمًا لِجُرْحٍ صَغِيرٍ.",
+              "I'd like a cream for a small cut."
+            ],
+            [
+              "كَمْ مَرَّةً فِي الْيَوْمِ؟",
+              "How many times a day?"
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "A woman pharmacist is <b>صَيْدَلَانِيَّة</b>; <b>صَيْدَلِيَّة</b> is the pharmacy."
+        },
+        {
+          "t": "h",
+          "text": "Advise: نَصَحَ"
+        },
+        {
+          "t": "p",
+          "html": "<b>نَصَحَ</b> + the person + <b>بِـ</b> + the thing. With a verb: <b>أَنْ</b> + the subjunctive."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "أَنْصَحُكَ بِهٰذَا الشَّرَابِ.",
+              "en": "I recommend this syrup. (to a man)"
+            },
+            {
+              "x": "نَصَحَنِي الصَّيْدَلِيُّ بِالرَّاحَةِ.",
+              "en": "The pharmacist advised me to rest."
+            },
+            {
+              "x": "بِمَاذَا نَصَحَتْكِ الطَّبِيبَةُ؟",
+              "en": "What did the doctor advise you? (to a woman)"
+            },
+            {
+              "x": "أَنْصَحُكِ أَنْ تَشْرَبِي مَاءً كَثِيرًا.",
+              "en": "I advise you to drink a lot of water. (to a woman)"
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "How much and when"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "خُذْ حَبَّةً وَاحِدَةً ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ.",
+              "Take one pill three times a day. (to a man)"
+            ],
+            [
+              "خُذِي مِلْعَقَتَيْنِ بَعْدَ الْأَكْلِ.",
+              "Take two spoonfuls after food. (to a woman)"
+            ],
+            [
+              "خُذْهُ قَبْلَ أَنْ تَنَامَ.",
+              "Take it before you go to sleep. (to a man)"
+            ],
+            [
+              "لَا تَأْخُذْ أَكْثَرَ مِنْ أَرْبَعِ حَبَّاتٍ.",
+              "Don't take more than four pills. (to a man)"
+            ],
+            [
+              "لَا تَأْخُذِي هٰذَا الدَّوَاءَ مَعَ الْقَهْوَةِ.",
+              "Don't take this medicine with coffee. (to a woman)"
+            ],
+            [
+              "يُمْكِنُ أَنْ يُسَبِّبَ النَّوْمَ.",
+              "It may make you sleepy."
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<b>حَبَّة</b> and <b>مَرَّة</b> are feminine: <b>ثَلَاثُ حَبَّاتٍ</b>, <b>أَرْبَعَ مَرَّاتٍ</b> (unit 7). After <b>لَا</b> of an order the ن goes: <b>لَا تَأْخُذِي</b>. <b>سَبَّبَ</b> (II): cause."
+        },
+        {
+          "t": "h",
+          "text": "Wishing someone well"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>سَلَامَتُكَ</i>, <i>سَلَامَتُكِ</i>: get well soon (to a man, to a woman)",
+            "<i>شِفَاءً عَاجِلًا</i>: a quick recovery",
+            "<i>نَزْلَةُ بَرْدٍ</i>: a cold (the usual word at the pharmacy)"
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Shāmī and maṣrī"
+        },
+        {
+          "t": "table",
+          "head": [
+            "English",
+            "fuṣḥā",
+            "shāmī",
+            "maṣrī"
+          ],
+          "rows": [
+            [
+              "Do you have something for a cold?",
+              "هَلْ عِنْدَكَ دَوَاءٌ لِنَزْلَةِ الْبَرْدِ؟",
+              "في شي لَلرَّشْح؟",
+              "عَنْدَك حاجَة لِلْبَرْد؟"
+            ],
+            [
+              "I feel better today (a man speaking)",
+              "أَشْعُرُ بِتَحَسُّنٍ الْيَوْمَ",
+              "حاسِس حالي أَحْسَن اليَوْم",
+              "حاسِس إنّي أَحْسَن النَّهارْدَه"
+            ],
+            [
+              "It's an emergency",
+              "إِنَّهَا حَالَةٌ طَارِئَةٌ",
+              "هاي حالة طارْئة",
+              "دي حالَة طارْئَة"
+            ],
+            [
+              "Call an ambulance! (to a man)",
+              "اُطْلُبْ سَيَّارَةَ إِسْعَافٍ!",
+              "اِتّْصِل بالإسْعاف!",
+              "اُطْلُب الإسْعاف!"
+            ],
+            [
+              "Are you okay? (to a woman)",
+              "هَلْ أَنْتِ بِخَيْرٍ؟",
+              "إنْتي مْنيحة؟",
+              "إنْتي كْوَيِّسَة؟"
+            ]
+          ],
+          "targetCols": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <b>خُذْ ثَلَاثَةَ حَبَّاتٍ</b> is wrong: <b>خُذْ ثَلَاثَ حَبَّاتٍ</b>.<br><b>نَصَحَنِي لِهٰذَا الدَّوَاءِ</b> is wrong: <b>نَصَحَنِي بِهٰذَا الدَّوَاءِ</b>.<br><b>لَا تَأْخُذِينَ</b> is wrong: <b>لَا تَأْخُذِي</b>."
+        }
+      ],
+      "rules": [
+        "Advise: نَصَحَ + person + بِـ: أَنْصَحُكَ بِهٰذَا الشَّرَابِ",
+        "Doses: حَبَّةً وَاحِدَةً ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ; حَبَّة and مَرَّة are feminine",
+        "Orders: خُذْ, خُذِي; not: لَا تَأْخُذْ, لَا تَأْخُذِي",
+        "Get well: سَلَامَتُكَ, سَلَامَتُكِ, شِفَاءً عَاجِلًا"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "items": [
+            {
+              "q": "Take three pills a day. (to a man)",
+              "options": [
+                "خُذْ ثَلَاثَةَ حَبَّاتٍ فِي الْيَوْمِ",
+                "خُذْ ثَلَاثَ حَبَّاتٍ فِي الْيَوْمِ",
+                "خُذْ ثَلَاثَ حَبَّةً فِي الْيَوْمِ"
+              ],
+              "answer": 1,
+              "why": "حَبَّة is feminine: ثَلَاثَ, then the plural حَبَّاتٍ."
+            },
+            {
+              "q": "The pharmacist recommended this cream to me.",
+              "options": [
+                "نَصَحَنِي الصَّيْدَلِيُّ بِهٰذَا الْمَرْهَمِ",
+                "نَصَحَنِي الصَّيْدَلِيُّ لِهٰذَا الْمَرْهَمِ",
+                "نَصَحْتُ الصَّيْدَلِيَّ بِهٰذَا الْمَرْهَمِ"
+              ],
+              "answer": 0,
+              "why": "نَصَحَنِي + بِـ the thing."
+            },
+            {
+              "q": "Don't take it with coffee. (to a woman)",
+              "options": [
+                "لَا تَأْخُذِينَهُ مَعَ الْقَهْوَةِ",
+                "لَا تَأْخُذْهُ مَعَ الْقَهْوَةِ",
+                "لَا تَأْخُذِيهِ مَعَ الْقَهْوَةِ"
+              ],
+              "answer": 2,
+              "why": "To a woman, after لَا of an order: تَأْخُذِي, no ن."
+            },
+            {
+              "q": "How often do you take the pill?",
+              "x": "خُذْ حَبَّةً وَاحِدَةً مَرَّتَيْنِ فِي الْيَوْمِ بَعْدَ الْأَكْلِ.",
+              "options": [
+                "Once a day, after food",
+                "Twice a day, after food",
+                "Twice a day, before food"
+              ],
+              "answer": 1,
+              "why": "مَرَّتَيْنِ = twice; بَعْدَ الْأَكْلِ = after food."
+            },
+            {
+              "q": "What does the pharmacist say about the syrup?",
+              "x": "هٰذَا الشَّرَابُ خَفِيفٌ، وَيُمْكِنُ أَنْ يَأْخُذَهُ الْأَطْفَالُ.",
+              "options": [
+                "It's only for adults.",
+                "Children can take it.",
+                "It's too strong for children."
+              ],
+              "answer": 1,
+              "why": "يُمْكِنُ أَنْ يَأْخُذَهُ الْأَطْفَالُ = children can take it."
+            },
+            {
+              "q": "Does she need a prescription?",
+              "x": "لَا تَحْتَاجِينَ إِلَى وَصْفَةٍ طِبِّيَّةٍ لِهٰذَا الدَّوَاءِ.",
+              "options": [
+                "Yes, from her doctor.",
+                "Only for children.",
+                "No."
+              ],
+              "answer": 2,
+              "why": "لَا تَحْتَاجِينَ = you don't need."
+            },
+            {
+              "q": "What is said to Dina?",
+              "x": "سَلَامَتُكِ يَا دِينَا!",
+              "options": [
+                "Get well soon.",
+                "Welcome back.",
+                "Congratulations."
+              ],
+              "answer": 0,
+              "why": "سَلَامَتُكِ = get well soon."
+            },
+            {
+              "q": "You are at the pharmacy. You want to ask the pharmacist (a man) what he recommends. What do you say?",
+              "options": [
+                "لِمَاذَا تَنْصَحُنِي؟",
+                "بِمَاذَا أَنْصَحُكَ؟",
+                "بِمَاذَا تَنْصَحُنِي؟"
+              ],
+              "answer": 2,
+              "why": "بِمَاذَا: نَصَحَ takes بِـ."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Doses and advice",
+          "help": "Write the missing word. The word in brackets helps.",
+          "items": [
+            {
+              "q": "خُذْ ___ حَبَّاتٍ فِي الْيَوْمِ. (ثَلَاثَة)",
+              "x": "ثَلَاثَ",
+              "en": "Take three pills a day.",
+              "why": "حَبَّة is feminine: ثَلَاثَ."
+            },
+            {
+              "q": "خُذِي الشَّرَابَ أَرْبَعَ ___ فِي الْيَوْمِ. (مَرَّة)",
+              "x": "مَرَّاتٍ",
+              "en": "Take the syrup four times a day.",
+              "why": "After 3 to 10, the plural: مَرَّاتٍ."
+            },
+            {
+              "q": "نَصَحَنِي الطَّبِيبُ ___ . (الرَّاحَة)",
+              "x": "بِالرَّاحَةِ",
+              "en": "The doctor advised me to rest.",
+              "why": "نَصَحَ + person + بِـ."
+            },
+            {
+              "q": "لَا ___ أَكْثَرَ مِنْ حَبَّتَيْنِ يَا نُورَا. (أَخَذَ)",
+              "x": "تَأْخُذِي",
+              "en": "Don't take more than two pills, Nora.",
+              "why": "After لَا of an order the ن goes."
+            },
+            {
+              "q": "___ حَبَّةً قَبْلَ أَنْ تَنَامَ يَا سَامِي. (أَخَذَ)",
+              "x": "خُذْ",
+              "en": "Take a pill before you go to sleep, Sami.",
+              "why": "The order to a man: خُذْ."
+            },
+            {
+              "q": "قَبْلَ أَنْ ___ ، خُذِي الدَّوَاءَ. (نَامَ)",
+              "x": "تَنَامِي",
+              "en": "Before you go to sleep, take the medicine. (to a woman)",
+              "why": "After أَنْ the ن goes: تَنَامِي."
+            },
+            {
+              "q": "هَلْ عِنْدَكَ شَيْءٌ ___ ؟ (السُّعَال)",
+              "x": "لِلسُّعَالِ",
+              "en": "Have you got something for a cough? (to a man)",
+              "why": "For: لِـ; لِـ + الْ = لِلْ."
+            },
+            {
+              "q": "أَنْصَحُكَ ___ تَشْرَبَ مَاءً كَثِيرًا.",
+              "x": "أَنْ",
+              "en": "I advise you to drink a lot of water.",
+              "why": "أَنْ + the subjunctive."
+            },
+            {
+              "q": "اِشْتَرَيْتُ ___ لِلْجُرْحِ. (مَرْهَم)",
+              "x": "مَرْهَمًا",
+              "en": "I bought a cream for the cut.",
+              "why": "The object ends in -an: مَرْهَمًا."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "help": "Type in Arabic letters. Vowel marks are never needed.",
+          "items": [
+            {
+              "en": "Have you got something for a cough? (to a man)",
+              "x": "هَلْ عِنْدَكَ شَيْءٌ لِلسُّعَالِ؟",
+              "alts": [
+                "هَلْ عِنْدَكَ دَوَاءٌ لِلسُّعَالِ؟",
+                "هَلْ لَدَيْكَ شَيْءٌ لِلسُّعَالِ؟"
+              ],
+              "why": "For: لِـ."
+            },
+            {
+              "en": "Do I need a prescription?",
+              "x": "هَلْ أَحْتَاجُ إِلَى وَصْفَةٍ طِبِّيَّةٍ؟",
+              "why": "اِحْتَاجَ إِلَى."
+            },
+            {
+              "en": "Take one pill three times a day. (to a woman)",
+              "x": "خُذِي حَبَّةً وَاحِدَةً ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ.",
+              "alts": [
+                "خُذِي حَبَّةً ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ.",
+                "خُذِي حَبَّةً وَاحِدَةً ثَلَاثَ مَرَّاتٍ يَوْمِيًّا.",
+                "خُذِي حَبَّةً ثَلَاثَ مَرَّاتٍ يَوْمِيًّا."
+              ],
+              "why": "مَرَّة is feminine: ثَلَاثَ مَرَّاتٍ."
+            },
+            {
+              "en": "Don't take more than four pills a day. (to a man)",
+              "x": "لَا تَأْخُذْ أَكْثَرَ مِنْ أَرْبَعِ حَبَّاتٍ فِي الْيَوْمِ.",
+              "alts": [
+                "لَا تَأْخُذْ أَكْثَرَ مِنْ أَرْبَعِ حَبَّاتٍ يَوْمِيًّا."
+              ],
+              "why": "حَبَّة is feminine: أَرْبَعِ حَبَّاتٍ."
+            },
+            {
+              "en": "The pharmacist recommended this syrup to me.",
+              "x": "نَصَحَنِي الصَّيْدَلِيُّ بِهٰذَا الشَّرَابِ.",
+              "alts": [
+                "الصَّيْدَلِيُّ نَصَحَنِي بِهٰذَا الشَّرَابِ.",
+                "نَصَحَتْنِي الصَّيْدَلَانِيَّةُ بِهٰذَا الشَّرَابِ.",
+                "الصَّيْدَلَانِيَّةُ نَصَحَتْنِي بِهٰذَا الشَّرَابِ."
+              ],
+              "why": "نَصَحَنِي + بِـ."
+            },
+            {
+              "en": "What do you recommend? (to a woman)",
+              "x": "بِمَاذَا تَنْصَحِينَنِي؟",
+              "why": "To a woman: تَنْصَحِينَنِي."
+            },
+            {
+              "en": "Take the syrup after food. (to a man)",
+              "x": "خُذِ الشَّرَابَ بَعْدَ الْأَكْلِ.",
+              "alts": [
+                "بَعْدَ الْأَكْلِ خُذِ الشَّرَابَ."
+              ],
+              "why": "The order to a man: خُذْ."
+            },
+            {
+              "en": "I need rest.",
+              "x": "أَحْتَاجُ إِلَى الرَّاحَةِ.",
+              "alts": [
+                "أَحْتَاجُ إِلَى رَاحَةٍ.",
+                "أَنَا أَحْتَاجُ إِلَى الرَّاحَةِ."
+              ],
+              "why": "اِحْتَاجَ إِلَى."
+            },
+            {
+              "en": "Get well soon! (to a woman)",
+              "x": "سَلَامَتُكِ!",
+              "alts": [
+                "شِفَاءً عَاجِلًا!"
+              ],
+              "why": "To a woman: سَلَامَتُكِ."
+            }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "Each line has one mistake. Put it right.",
+          "items": [
+            {
+              "bad": "إِذَا كَانَ عِنْدَكَ سُعَالٌ، اِشْرَبْ مَاءً سَاخِنًا.",
+              "x": "إِذَا كَانَ عِنْدَكَ سُعَالٌ فَاشْرَبْ مَاءً سَاخِنًا.",
+              "alts": [
+                "إِذَا كَانَ عِنْدَكَ سُعَالٌ، فَاشْرَبْ مَاءً سَاخِنًا."
+              ],
+              "en": "If you have a cough, drink hot water.",
+              "why": "An order after إِذَا starts with فَـ."
+            },
+            {
+              "bad": "خُذِي الدَّوَاءَ قَبْلَ أَنْ تَنَامِينَ.",
+              "x": "خُذِي الدَّوَاءَ قَبْلَ أَنْ تَنَامِي.",
+              "en": "Take the medicine before you go to sleep.",
+              "why": "After أَنْ the ن goes."
+            },
+            {
+              "bad": "يَأْخُذُ جَدِّي ثَلَاثَةَ حَبَّاتٍ كُلَّ يَوْمٍ.",
+              "x": "يَأْخُذُ جَدِّي ثَلَاثَ حَبَّاتٍ كُلَّ يَوْمٍ.",
+              "alts": [
+                "جَدِّي يَأْخُذُ ثَلَاثَ حَبَّاتٍ كُلَّ يَوْمٍ."
+              ],
+              "en": "My grandfather takes three pills every day.",
+              "why": "حَبَّة is feminine: ثَلَاثَ."
+            },
+            {
+              "bad": "ذَهَبْتُ إِلَى الصَّيْدَلِيَّةِ الَّذِي فِي أَسْفَلِ الدَّرَجِ.",
+              "x": "ذَهَبْتُ إِلَى الصَّيْدَلِيَّةِ الَّتِي فِي أَسْفَلِ الدَّرَجِ.",
+              "en": "I went to the pharmacy at the bottom of the steps.",
+              "why": "صَيْدَلِيَّة is feminine: الَّتِي."
+            },
+            {
+              "bad": "الطَّبِيبَةُ جَدِيدَةُ لَطِيفَةٌ جِدًّا.",
+              "x": "الطَّبِيبَةُ الْجَدِيدَةُ لَطِيفَةٌ جِدًّا.",
+              "en": "The new doctor is very kind.",
+              "why": "The adjective of a noun with الْ takes الْ."
+            },
+            {
+              "bad": "وَصَلُوا الْأَطْفَالُ إِلَى الْعِيَادَةِ فِي الصَّبَاحِ.",
+              "x": "وَصَلَ الْأَطْفَالُ إِلَى الْعِيَادَةِ فِي الصَّبَاحِ.",
+              "alts": [
+                "الْأَطْفَالُ وَصَلُوا إِلَى الْعِيَادَةِ فِي الصَّبَاحِ."
+              ],
+              "en": "The children arrived at the clinic in the morning.",
+              "why": "A verb before its subject stays singular."
+            },
+            {
+              "bad": "إِذَا أَمْطَرَتْ غَدًا، سَنَبْقَى فِي الْبَيْتِ.",
+              "x": "إِذَا أَمْطَرَتْ غَدًا فَسَنَبْقَى فِي الْبَيْتِ.",
+              "alts": [
+                "إِذَا أَمْطَرَتْ غَدًا، فَسَنَبْقَى فِي الْبَيْتِ."
+              ],
+              "en": "If it rains tomorrow, we'll stay at home.",
+              "why": "Before سَـ after إِذَا: فَـ."
+            },
+            {
+              "bad": "الْبَابُ الْعِيَادَةِ مُغْلَقٌ.",
+              "x": "بَابُ الْعِيَادَةِ مُغْلَقٌ.",
+              "en": "The clinic door is closed.",
+              "why": "No الْ on the first noun of an iḍāfa."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write two or three sentences: what you take or drink when you have a cold or a cough, and how often.",
+              "checks": [
+                {
+                  "label": "what you take or drink",
+                  "type": "contains",
+                  "any": [
+                    "آخُذُ",
+                    "وَآخُذُ",
+                    "أَشْرَبُ",
+                    "وَأَشْرَبُ",
+                    "آكُلُ",
+                    "وَآكُلُ"
+                  ]
+                },
+                {
+                  "label": "how often",
+                  "type": "contains",
+                  "any": [
+                    "مَرَّاتٍ",
+                    "مَرَّةً",
+                    "مَرَّتَيْنِ",
+                    "يَوْمِيًّا",
+                    "كُلَّ",
+                    "وَكُلَّ"
+                  ]
+                }
+              ],
+              "model": "عِنْدَمَا يَكُونُ عِنْدِي زُكَامٌ، أَشْرَبُ شَايًا بِالْعَسَلِ ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ. لَا آخُذُ دَوَاءً، لٰكِنْ أَنَامُ كَثِيرًا."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-11-s1",
+      "title": "Flour",
+      "band": "A2",
+      "recap": "Musa gave Nora his old map of the hill, with a bakery on it, فُرْنُ خَلِيل, that nobody remembers. Huda let the room on the roof to Yusuf, a baker from Irbid who works nights. When the rain came through the roof, Yusuf's things went down to Hani's storeroom, and Yusuf now sleeps on Hani's sofa. In the storeroom Salma found a wall of boards painted like stone.",
+      "cast": [
+        [
+          "Yusuf",
+          "baker from Irbid, works nights"
+        ],
+        [
+          "Dina",
+          "nurse, from Alexandria"
+        ],
+        [
+          "Umm Yusuf",
+          "Yusuf's mother, in Irbid"
+        ]
+      ],
+      "paras": [
+        [
+          {
+            "x": "يَسْعُلُ يُوسُفُ مُنْذُ أُسْبُوعَيْنِ: فِي اللَّيْلِ فِي الْفُرْنِ، وَفِي الصَّبَاحِ عَلَى كَنَبَةِ هَانِي.",
+            "en": "Yusuf has been coughing for two weeks: at night in the bakery, and in the morning on Hani's sofa."
+          },
+          {
+            "x": "دِينَا مُمَرِّضَةٌ، وَهِيَ تَسْمَعُهُ مِنْ وَرَاءِ الْحَائِطِ.",
+            "en": "Dina is a nurse, and she hears him through the wall."
+          },
+          {
+            "x": "يَوْمَ الثُّلَاثَاءِ قَالَتْ لَهُ:",
+            "en": "On Tuesday she said to him:"
+          },
+          {
+            "x": "هٰذَا السُّعَالُ مِنَ الدَّقِيقِ. سَآخُذُكَ إِلَى الْعِيَادَةِ قَبْلَ عَمَلِي.",
+            "en": "That cough is from the flour. I'll take you to the clinic before work.",
+            "s": "Dina"
+          },
+          {
+            "x": "عِنْدَ بَابِ الْعِيَادَةِ سَأَلَتْهُ بِلَهْجَتِهَا الْمِصْرِيَّةِ:",
+            "en": "At the clinic door she asked him in her Egyptian Arabic:"
+          },
+          {
+            "x": "إنْتَ كْوَيِّس؟",
+            "en": "Are you all right?",
+            "s": "Dina",
+            "dial": "egy",
+            "msa": "هَلْ أَنْتَ بِخَيْرٍ؟"
+          },
+          {
+            "x": "أَنَا بِخَيْرٍ، لٰكِنْ لَا أُحِبُّ الْأَطِبَّاءَ.",
+            "en": "I'm fine, but I don't like doctors.",
+            "s": "Yusuf"
+          }
+        ],
+        [
+          {
+            "x": "فِي الِاسْتِقْبَالِ أَعْطَى يُوسُفُ اسْمَهُ وَتَارِيخَ مِيلَادِهِ، وَقَالَ:",
+            "en": "At reception Yusuf gave his name and date of birth, and said:"
+          },
+          {
+            "x": "وُلِدْتُ فِي إِرْبِدَ، وَنَشَأْتُ فِيهَا.",
+            "en": "I was born in Irbid, and I grew up there.",
+            "s": "Yusuf"
+          },
+          {
+            "x": "وَسَأَلَتْهُ الْمُوَظَّفَةُ عَنِ التَّأْمِينِ، فَأَعْطَاهَا بِطَاقَتَهُ.",
+            "en": "The receptionist asked him about insurance, and he gave her his card."
+          },
+          {
+            "x": "عَلَى الْحَائِطِ كَانَتْ هُنَاكَ لَافِتَةٌ: مَمْنُوعٌ التَّدْخِينُ، مَمْنُوعٌ الْأَكْلُ.",
+            "en": "On the wall there was a sign: No smoking, no eating."
+          },
+          {
+            "x": "نَظَرَ يُوسُفُ إِلَى كِيسٍ فِي يَدِهِ، وَسَأَلَ بِصَوْتٍ مُنْخَفِضٍ:",
+            "en": "Yusuf looked at a bag in his hand, and asked quietly:"
+          },
+          {
+            "x": "وَالْكَعْكُ؟ هَلِ الْكَعْكُ مَمْنُوعٌ أَيْضًا؟",
+            "en": "And kaʿk? Is kaʿk forbidden too?",
+            "s": "Yusuf"
+          },
+          {
+            "x": "نَعَمْ، الْكَعْكُ أَيْضًا.",
+            "en": "Yes, kaʿk too.",
+            "s": "Dina"
+          }
+        ],
+        [
+          {
+            "x": "فَحَصَتِ الطَّبِيبَةُ صَدْرَهُ، وَسَأَلَتْ:",
+            "en": "The doctor examined his chest, and asked:"
+          },
+          {
+            "x": "خُذْ نَفَسًا عَمِيقًا. هَلْ تَعْمَلُ مَعَ الدَّقِيقِ؟",
+            "en": "Take a deep breath. Do you work with flour?",
+            "s": "Doctor"
+          },
+          {
+            "x": "أَنَا خَبَّازٌ. أَعْمَلُ فِي اللَّيْلِ.",
+            "en": "I'm a baker. I work at night.",
+            "s": "Yusuf"
+          },
+          {
+            "x": "يُمْكِنُ أَنْ تَكُونَ حَسَاسِيَّةً مِنْ غُبَارِ الدَّقِيقِ. الْعَمَلُ بِدُونِ كِمَامَةٍ مَمْنُوعٌ عَلَيْكَ الْآنَ.",
+            "en": "It may be an allergy to flour dust. Working without a mask is forbidden for you now.",
+            "s": "Doctor"
+          },
+          {
+            "x": "هَلْ يُمْكِنُ أَنْ أَعْمَلَ اللَّيْلَةَ؟",
+            "en": "Can I work tonight?",
+            "s": "Yusuf"
+          },
+          {
+            "x": "نَعَمْ، لٰكِنْ مَعَ كِمَامَةٍ. وَإِذَا لَمْ تَتَنَفَّسْ جَيِّدًا فِي اللَّيْلِ، فَارْجِعْ إِلَيَّ.",
+            "en": "Yes, but with a mask. And if you can't breathe properly at night, come back to me.",
+            "s": "Doctor"
+          }
+        ],
+        [
+          {
+            "x": "فِي الصَّيْدَلِيَّةِ أَعْطَتْهُ الصَّيْدَلَانِيَّةُ شَرَابًا وَحُبُوبًا.",
+            "en": "At the pharmacy the pharmacist gave him a syrup and pills."
+          },
+          {
+            "x": "حَبَّةٌ وَاحِدَةٌ ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ، بَعْدَ الْأَكْلِ. وَأَنْصَحُكَ بِالشَّايِ بِالْعَسَلِ.",
+            "en": "One pill three times a day, after food. And I recommend tea with honey.",
+            "s": "Pharmacist"
+          },
+          {
+            "x": "كَتَبَتْ دِينَا الْجُرْعَةَ عَلَى الْعُلْبَةِ بِخَطٍّ كَبِيرٍ.",
+            "en": "Dina wrote the dose on the box in big letters."
+          },
+          {
+            "x": "لِأَنَّكَ لَا تَقْرَأُ الْأَوْرَاقَ الصَّغِيرَةَ! وَلَا تَأْكُلْ كُلَّ الْكَعْكِ وَحْدَكَ.",
+            "en": "Because you don't read the little leaflets! And don't eat all the kaʿk on your own.",
+            "s": "Dina"
+          }
+        ],
+        [
+          {
+            "x": "فِي الْمَسَاءِ اتَّصَلَتْ أُمُّ يُوسُفَ مِنْ إِرْبِدَ، وَأَخْبَرَهَا يُوسُفُ عَنِ الْعِيَادَةِ.",
+            "en": "In the evening Umm Yusuf phoned from Irbid, and Yusuf told her about the clinic."
+          },
+          {
+            "x": "كُنْتَ تَسْعُلُ هٰكَذَا عِنْدَمَا كُنْتَ صَغِيرًا! وَكُنْتُ أُعْطِيكَ الْعَسَلَ بِالْمِلْعَقَةِ.",
+            "en": "You used to cough like that when you were little! And I used to give you honey on a spoon.",
+            "s": "Umm Yusuf"
+          },
+          {
+            "x": "ثُمَّ سَأَلَتْهُ عَنِ الطَّعَامِ وَعَنِ الْعَمَلِ وَعَنِ الْجِيرَانِ.",
+            "en": "Then she asked him about food, work and the neighbours."
+          },
+          {
+            "x": "اِسْمَعْ يَا يُوسُفُ. هَلْ تَعْرِفُ مَنْ يَسْكُنُ فِي شَارِعِنَا؟ سَمِيرَةُ، بِنْتُ خَلِيلٍ الْخَبَّازِ.",
+            "en": "Listen, Yusuf. Do you know who lives in our street? Samira, the daughter of Khalil the baker.",
+            "s": "Umm Yusuf"
+          },
+          {
+            "x": "كَانَ عِنْدَ وَالِدِهَا فُرْنٌ عَلَى جَبَلِكُمْ.",
+            "en": "Her father had a bakery on your hill.",
+            "s": "Umm Yusuf"
+          },
+          {
+            "x": "جَلَسَ يُوسُفُ عَلَى الْكَنَبَةِ فَجْأَةً.",
+            "en": "Yusuf suddenly sat up on the sofa."
+          },
+          {
+            "x": "فُرْنُ خَلِيلٍ؟",
+            "en": "Khalil's bakery?",
+            "s": "Yusuf"
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "كَنَبَة",
+          "en": "sofa"
+        },
+        {
+          "x": "أَطِبَّاء",
+          "en": "doctors (plural of طَبِيب)"
+        },
+        {
+          "x": "مِنْ وَرَاءِ الْحَائِطِ",
+          "en": "through the wall"
+        },
+        {
+          "x": "دَقِيق",
+          "en": "flour"
+        },
+        {
+          "x": "لَهْجَة",
+          "en": "dialect, way of speaking"
+        },
+        {
+          "x": "إنْتَ كْوَيِّس؟",
+          "en": "Egyptian Arabic for هَلْ أَنْتَ بِخَيْرٍ؟ are you all right?"
+        },
+        {
+          "x": "الِاسْتِقْبَال",
+          "en": "reception"
+        },
+        {
+          "x": "التَّأْمِين",
+          "en": "insurance"
+        },
+        {
+          "x": "بِطَاقَة",
+          "en": "card"
+        },
+        {
+          "x": "لَافِتَة",
+          "en": "sign, notice"
+        },
+        {
+          "x": "كِيس",
+          "en": "bag"
+        },
+        {
+          "x": "بِصَوْتٍ مُنْخَفِضٍ",
+          "en": "quietly, in a low voice"
+        },
+        {
+          "x": "غُبَار",
+          "en": "dust"
+        },
+        {
+          "x": "كِمَامَة",
+          "en": "mask"
+        },
+        {
+          "x": "إِلَيَّ",
+          "en": "to me"
+        },
+        {
+          "x": "اللَّيْلَةَ",
+          "en": "tonight"
+        },
+        {
+          "x": "وَحْدَكَ",
+          "en": "on your own"
+        },
+        {
+          "x": "أَعْطَتْهُ",
+          "en": "she gave him"
+        },
+        {
+          "x": "بِخَطٍّ كَبِيرٍ",
+          "en": "in big letters"
+        },
+        {
+          "x": "الْأَوْرَاقُ الصَّغِيرَةُ",
+          "en": "the little papers (the leaflets in the box)"
+        },
+        {
+          "x": "هٰكَذَا",
+          "en": "like that"
+        },
+        {
+          "x": "سَمِيرَة",
+          "en": "Samira (a woman's name)",
+          "tr": "Samīra"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How long has Yusuf been coughing?",
+          "options": [
+            "For two days",
+            "For two weeks",
+            "Since the winter"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Dina think the cough is from?",
+          "options": [
+            "The flour",
+            "The rain on the roof",
+            "Smoking"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where was Yusuf born?",
+          "options": [
+            "In Amman",
+            "In as-Salt",
+            "In Irbid"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Yusuf ask when he sees the sign?",
+          "options": [
+            "Where he can smoke",
+            "Whether kaʿk is forbidden too",
+            "Whether water is allowed"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What must Yusuf not do now?",
+          "options": [
+            "Work at night",
+            "Eat bread",
+            "Work without a mask"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does Dina write the dose in big letters?",
+          "options": [
+            "Yusuf doesn't read the leaflets.",
+            "The pharmacist asked her to.",
+            "Yusuf's mother can't see well."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who lives in Umm Yusuf's street?",
+          "options": [
+            "Khalil the baker",
+            "A doctor from Amman",
+            "Khalil's daughter"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-11-t1",
+      "title": "On the clinic door",
+      "band": "A2",
+      "bare": true,
+      "paras": [
+        [
+          {
+            "x": "عِيَادَةُ الْجَبَلِ",
+            "en": "The Hill Clinic"
+          },
+          {
+            "x": "أَوْقَاتُ الْعَمَلِ: مِنَ السَّبْتِ إِلَى الْخَمِيسِ، مِنَ السَّاعَةِ الثَّامِنَةِ صَبَاحًا حَتَّى السَّاعَةِ الرَّابِعَةِ مَسَاءً.",
+            "en": "Opening hours: Saturday to Thursday, from eight in the morning until four in the afternoon."
+          },
+          {
+            "x": "يَوْمَ الْجُمُعَةِ الْعِيَادَةُ مُغْلَقَةٌ.",
+            "en": "On Friday the clinic is closed."
+          }
+        ],
+        [
+          {
+            "x": "فِي غُرْفَةِ الِانْتِظَارِ: مَمْنُوعٌ التَّدْخِينُ. مَمْنُوعٌ الْأَكْلُ. الْمَاءُ مَسْمُوحٌ.",
+            "en": "In the waiting room: no smoking. No eating. Water is allowed."
+          },
+          {
+            "x": "مِنْ فَضْلِكُمْ، اِنْتَظِرُوا دَوْرَكُمْ، وَلَا تَدْخُلُوا قَبْلَ أَنْ تَسْمَعُوا أَسْمَاءَكُمْ.",
+            "en": "Please wait your turn, and don't go in before you hear your names."
+          },
+          {
+            "x": "أَغْلِقُوا هَوَاتِفَكُمْ فِي غُرْفَةِ الطَّبِيبِ، وَلَا تَتْرُكُوا الْأَطْفَالَ وَحْدَهُمْ.",
+            "en": "Switch off your phones in the doctor's room, and don't leave children on their own."
+          }
+        ],
+        [
+          {
+            "x": "فُحُوصُ الدَّمِ: كُلَّ صَبَاحٍ مِنَ السَّاعَةِ الثَّامِنَةِ حَتَّى السَّاعَةِ الْعَاشِرَةِ.",
+            "en": "Blood tests: every morning from eight until ten."
+          },
+          {
+            "x": "مَمْنُوعٌ الْأَكْلُ قَبْلَ الْفَحْصِ، وَالْمَاءُ مَسْمُوحٌ.",
+            "en": "No eating before the test; water is allowed."
+          }
+        ],
+        [
+          {
+            "x": "لَا يُوجَدُ طَبِيبٌ فِي الْعِيَادَةِ فِي اللَّيْلِ.",
+            "en": "There is no doctor at the clinic at night."
+          },
+          {
+            "x": "فِي حَالَةِ الطَّوَارِئِ: اِتَّصِلُوا بِالْإِسْعَافِ عَلَى الرَّقْمِ ٩١١، أَوِ اذْهَبُوا إِلَى قِسْمِ الطَّوَارِئِ فِي الْمُسْتَشْفَى الْحُكُومِيِّ.",
+            "en": "In an emergency: call the ambulance on 911, or go to the emergency department at the public hospital."
+          }
+        ],
+        [
+          {
+            "x": "يَوْمُ اللِّقَاحَاتِ لِلْأَطْفَالِ: الْأَحَدُ الْأَوَّلُ مِنْ شَهْرِ نَيْسَانَ.",
+            "en": "Vaccine day for children: the first Sunday in April."
+          },
+          {
+            "x": "يُمْكِنُ أَنْ تَحْجِزُوا مَوْعِدًا فِي الِاسْتِقْبَالِ. أَحْضِرُوا دَفْتَرَ اللِّقَاحَاتِ.",
+            "en": "You can book an appointment at reception. Bring the vaccination book."
+          },
+          {
+            "x": "مَسْمُوحٌ لِشَخْصٍ وَاحِدٍ فَقَطْ أَنْ يَدْخُلَ مَعَ كُلِّ طِفْلٍ.",
+            "en": "Only one person may go in with each child."
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "أَوْقَاتُ الْعَمَلِ",
+          "en": "opening hours"
+        },
+        {
+          "x": "غُرْفَةُ الِانْتِظَارِ",
+          "en": "the waiting room"
+        },
+        {
+          "x": "أَغْلِقُوا",
+          "en": "switch off, close (to a group)"
+        },
+        {
+          "x": "لَا تَتْرُكُوا ... وَحْدَهُمْ",
+          "en": "don't leave ... on their own (to a group)"
+        },
+        {
+          "x": "فُحُوصُ الدَّمِ",
+          "en": "blood tests"
+        },
+        {
+          "x": "رَقْم",
+          "en": "number"
+        },
+        {
+          "x": "قِسْم",
+          "en": "department"
+        },
+        {
+          "x": "الْمُسْتَشْفَى الْحُكُومِيُّ",
+          "en": "the public hospital"
+        },
+        {
+          "x": "نَيْسَان",
+          "en": "April (the name used in Jordan)"
+        },
+        {
+          "x": "حَجَزَ، يَحْجِزُ",
+          "en": "book"
+        },
+        {
+          "x": "أَحْضِرُوا",
+          "en": "bring (to a group)"
+        },
+        {
+          "x": "دَفْتَرُ اللِّقَاحَاتِ",
+          "en": "the vaccination book"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is the clinic closed?",
+          "options": [
+            "Every evening after eight",
+            "On Friday",
+            "On Saturday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What may you have in the waiting room?",
+          "options": [
+            "Water",
+            "Food",
+            "Coffee"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When can you go in to the doctor?",
+          "options": [
+            "When you have paid",
+            "When the door is open",
+            "When you hear your name"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Is there a doctor at the clinic at night?",
+          "options": [
+            "Yes, one",
+            "No",
+            "Only on Fridays"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When is the vaccine day?",
+          "options": [
+            "Every Sunday in April",
+            "The first Saturday in April",
+            "The first Sunday in April"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How many people may go in with each child?",
+          "options": [
+            "One",
+            "Two",
+            "As many as they like"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What may you not do before a blood test?",
+          "options": [
+            "Drink water",
+            "Eat",
+            "Come before eight"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a2-11-t2",
+      "title": "In the box",
+      "band": "A2",
+      "bare": true,
+      "paras": [
+        [
+          {
+            "x": "شَرَابٌ خَفِيفٌ لِلسُّعَالِ",
+            "en": "A mild cough syrup"
+          },
+          {
+            "x": "لِلْكِبَارِ وَلِلْأَطْفَالِ فَوْقَ سِتِّ سَنَوَاتٍ.",
+            "en": "For adults and for children over six."
+          },
+          {
+            "x": "هٰذَا الشَّرَابُ لِلسُّعَالِ الْجَافِّ وَلِأَلَمِ الْحَلْقِ. فِيهِ عَسَلٌ وَلَيْمُونٌ.",
+            "en": "This syrup is for a dry cough and a sore throat. It has honey and lemon in it."
+          },
+          {
+            "x": "لَا تَحْتَاجُ إِلَى وَصْفَةٍ طِبِّيَّةٍ.",
+            "en": "You don't need a prescription."
+          }
+        ],
+        [
+          {
+            "x": "الْجُرْعَةُ",
+            "en": "The dose"
+          },
+          {
+            "x": "الْكِبَارُ: مِلْعَقَتَانِ ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ.",
+            "en": "Adults: two spoonfuls three times a day."
+          },
+          {
+            "x": "الْأَطْفَالُ مِنْ سِتِّ سَنَوَاتٍ إِلَى عَشْرِ سَنَوَاتٍ: مِلْعَقَةٌ وَاحِدَةٌ مَرَّتَيْنِ فِي الْيَوْمِ.",
+            "en": "Children from six to ten: one spoonful twice a day."
+          },
+          {
+            "x": "خُذِ الشَّرَابَ بَعْدَ الْأَكْلِ، وَلَا تَأْخُذْ أَكْثَرَ مِنْ سِتِّ مَلَاعِقَ فِي الْيَوْمِ.",
+            "en": "Take the syrup after food, and don't take more than six spoonfuls a day."
+          },
+          {
+            "x": "يُمْكِنُ أَنْ تَأْخُذَهُ مَعَ الْمَاءِ أَوِ الشَّايِ.",
+            "en": "You can take it with water or tea."
+          }
+        ],
+        [
+          {
+            "x": "مَمْنُوعٌ لِلْأَطْفَالِ تَحْتَ سِتِّ سَنَوَاتٍ.",
+            "en": "Not for children under six."
+          },
+          {
+            "x": "لَا تَأْخُذْهُ إِذَا كَانَتْ عِنْدَكَ حَسَاسِيَّةٌ مِنَ الْعَسَلِ.",
+            "en": "Don't take it if you are allergic to honey."
+          },
+          {
+            "x": "إِذَا كُنْتِ حَامِلًا، فَاسْأَلِي الطَّبِيبَ قَبْلَ أَنْ تَأْخُذِيهِ.",
+            "en": "If you are pregnant, ask the doctor before you take it."
+          },
+          {
+            "x": "يُمْكِنُ أَنْ يُسَبِّبَ النَّوْمَ، فَلَا تَقُدِ السَّيَّارَةَ بَعْدَ أَنْ تَأْخُذَهُ.",
+            "en": "It may make you sleepy, so don't drive after you take it."
+          },
+          {
+            "x": "إِذَا لَمْ يَتَوَقَّفِ السُّعَالُ بَعْدَ أُسْبُوعٍ، فَاذْهَبْ إِلَى الطَّبِيبِ.",
+            "en": "If the cough doesn't stop after a week, go to the doctor."
+          }
+        ],
+        [
+          {
+            "x": "يُحْفَظُ فِي مَكَانٍ بَارِدٍ، بَعِيدًا عَنِ الْأَطْفَالِ.",
+            "en": "Keep in a cool place, away from children."
+          },
+          {
+            "x": "لَا تَأْخُذْهُ بَعْدَ التَّارِيخِ الْمَكْتُوبِ عَلَى الْعُلْبَةِ.",
+            "en": "Don't take it after the date on the box."
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "الْكِبَار",
+          "en": "adults"
+        },
+        {
+          "x": "فَوْقَ",
+          "en": "over, above"
+        },
+        {
+          "x": "أَلَم",
+          "en": "pain"
+        },
+        {
+          "x": "مَلَاعِق",
+          "en": "spoonfuls, spoons (plural of مِلْعَقَة)"
+        },
+        {
+          "x": "قَادَ، يَقُودُ",
+          "en": "drive"
+        },
+        {
+          "x": "حَامِل",
+          "en": "pregnant"
+        },
+        {
+          "x": "تَوَقَّفَ، يَتَوَقَّفُ",
+          "en": "stop (V)"
+        },
+        {
+          "x": "يُحْفَظُ",
+          "en": "keep it, store it (it is kept)"
+        },
+        {
+          "x": "بَعِيدًا عَنْ",
+          "en": "away from"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the syrup for?",
+          "options": [
+            "A cold and a temperature",
+            "A dry cough and a sore throat",
+            "Stomach ache"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much do adults take?",
+          "options": [
+            "Two spoonfuls three times a day",
+            "One spoonful twice a day",
+            "Two spoonfuls twice a day"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much does an eight year old take?",
+          "options": [
+            "Nothing: it is not for children.",
+            "Two spoonfuls three times a day",
+            "One spoonful twice a day"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who should not take it?",
+          "options": [
+            "People who drink coffee",
+            "People allergic to honey",
+            "Adults over sixty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why shouldn't you drive after taking it?",
+          "options": [
+            "It may make you sleepy.",
+            "It may make you cough.",
+            "It must be taken in bed."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What should you do if the cough doesn't stop after a week?",
+          "options": [
+            "Take more syrup",
+            "Stop taking honey",
+            "Go to the doctor"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-11-h1",
+      "title": "Something for Salma",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Huda at the pharmacy, with the pharmacist",
+      "paras": [
+        [
+          {
+            "x": "مَسَاءُ الْخَيْرِ. أُرِيدُ الشَّرَابَ الَّذِي أَخَذَهُ جَارُنَا يُوسُفُ، لِلسُّعَالِ.",
+            "en": "Good evening. I'd like the syrup our neighbour Yusuf had, for a cough.",
+            "s": "Huda"
+          },
+          {
+            "x": "مَسَاءُ النُّورِ. لِمَنْ هُوَ؟",
+            "en": "Good evening. Who is it for?",
+            "s": "Pharmacist"
+          },
+          {
+            "x": "لِسَلْمَى، بِنْتِ ابْنِي. تَسْعُلُ فِي اللَّيْلِ مُنْذُ ثَلَاثَةِ أَيَّامٍ.",
+            "en": "For Salma, my son's daughter. She's been coughing at night for three days.",
+            "s": "Huda"
+          },
+          {
+            "x": "ذٰلِكَ الشَّرَابُ قَوِيٌّ، وَهُوَ لِلْكِبَارِ. أَنْصَحُكِ بِهٰذَا الشَّرَابِ الْخَفِيفِ، فَهُوَ لِلْأَطْفَالِ.",
+            "en": "That syrup is strong, and it's for adults. I recommend this mild syrup; it's for children.",
+            "s": "Pharmacist"
+          },
+          {
+            "x": "لٰكِنَّ يُوسُفَ يَقُولُ: الْقَوِيُّ أَحْسَنُ!",
+            "en": "But Yusuf says the strong one is better!",
+            "s": "Huda"
+          },
+          {
+            "x": "يُوسُفُ لَيْسَ طِفْلًا يَا سَيِّدَتِي.",
+            "en": "Yusuf isn't a child, madam.",
+            "s": "Pharmacist"
+          },
+          {
+            "x": "أَنْتِ عَلَى حَقٍّ. آخُذُ الْخَفِيفَ إِذَنْ. كَمْ مَرَّةً فِي الْيَوْمِ؟",
+            "en": "You're right. I'll take the mild one, then. How many times a day?",
+            "s": "Huda"
+          },
+          {
+            "x": "مِلْعَقَةٌ وَاحِدَةٌ مَرَّتَيْنِ فِي الْيَوْمِ: فِي الصَّبَاحِ، وَقَبْلَ أَنْ تَنَامَ.",
+            "en": "One spoonful twice a day: in the morning, and before she goes to sleep.",
+            "s": "Pharmacist"
+          },
+          {
+            "x": "وَعِنْدَهَا جُرْحٌ صَغِيرٌ فِي رُكْبَتِهَا. وَقَعَتْ عَلَى الدَّرَجِ.",
+            "en": "And she has a small cut on her knee. She fell on the steps.",
+            "s": "Huda"
+          },
+          {
+            "x": "ضَعِي هٰذَا الْمَرْهَمَ عَلَيْهِ مَرَّةً فِي الْيَوْمِ، وَضِمَادَةً صَغِيرَةً.",
+            "en": "Put this cream on it once a day, and a small bandage.",
+            "s": "Pharmacist"
+          },
+          {
+            "x": "شُكْرًا. كَمِ الْحِسَابُ؟",
+            "en": "Thank you. How much is that?",
+            "s": "Huda"
+          },
+          {
+            "x": "خَمْسَةُ دَنَانِيرَ. سَلَامَتُهَا!",
+            "en": "Five dinars. I hope she gets better soon!",
+            "s": "Pharmacist"
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "الْكِبَار",
+          "en": "adults"
+        },
+        {
+          "x": "قَوِيّ",
+          "en": "strong"
+        },
+        {
+          "x": "يَا سَيِّدَتِي",
+          "en": "madam"
+        },
+        {
+          "x": "أَنْتِ عَلَى حَقٍّ",
+          "en": "you're right (to a woman)"
+        },
+        {
+          "x": "وَقَعَ، يَقَعُ",
+          "en": "fall"
+        },
+        {
+          "x": "سَلَامَتُهَا",
+          "en": "I hope she gets better soon"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is the medicine for?",
+          "options": [
+            "Huda",
+            "Yusuf",
+            "Salma"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How long has Salma been coughing?",
+          "options": [
+            "For three days",
+            "For a week",
+            "Since yesterday"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Huda ask for first?",
+          "options": [
+            "A cream",
+            "The syrup Yusuf had",
+            "The mild syrup"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does the pharmacist recommend another syrup?",
+          "options": [
+            "They have none of the strong one left.",
+            "The strong one is for adults.",
+            "The strong one is too expensive."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which syrup does Huda buy?",
+          "options": [
+            "The mild one",
+            "The strong one",
+            "Both"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How often does Salma take it?",
+          "options": [
+            "Once a day",
+            "Three times a day",
+            "Twice a day"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What happened to Salma's knee?",
+          "options": [
+            "She fell off her bike.",
+            "She fell on the steps.",
+            "She hurt it playing football."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much does Huda pay?",
+          "options": [
+            "Five dinars",
+            "Four dinars",
+            "Ten dinars"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-11-d1",
+      "title": "Born, forbidden, doses",
+      "lines": [
+        {
+          "x": "وُلِدَتْ وَالِدَتِي فِي قَرْيَةٍ قَرِيبَةٍ مِنْ إِرْبِدَ.",
+          "en": "My mother was born in a village near Irbid."
+        },
+        {
+          "x": "أَيْنَ وُلِدْتَ، وَفِي أَيِّ سَنَةٍ؟",
+          "en": "Where were you born, and in which year? (to a man)"
+        },
+        {
+          "x": "هٰذَا الشَّارِعُ يُسَمَّى شَارِعَ الْمَدَارِسِ.",
+          "en": "This street is called School Street."
+        },
+        {
+          "x": "تُوجَدُ صَيْدَلِيَّةٌ فِي أَسْفَلِ الدَّرَجِ.",
+          "en": "There is a pharmacy at the bottom of the steps."
+        },
+        {
+          "x": "لَا يُوجَدُ طَبِيبٌ فِي الْعِيَادَةِ يَوْمَ الْجُمُعَةِ.",
+          "en": "There is no doctor at the clinic on Friday."
+        },
+        {
+          "x": "مَمْنُوعٌ التَّدْخِينُ فِي غُرْفَةِ الِانْتِظَارِ.",
+          "en": "No smoking in the waiting room."
+        },
+        {
+          "x": "عِنْدِي سُعَالٌ وَزُكَامٌ مُنْذُ يَوْمِ الْأَحَدِ.",
+          "en": "I've had a cough and a cold since Sunday."
+        },
+        {
+          "x": "تُؤْلِمُنِي رُكْبَتِي عِنْدَمَا أَصْعَدُ الدَّرَجَ.",
+          "en": "My knee hurts when I go up the steps."
+        },
+        {
+          "x": "فَحَصَتِ الطَّبِيبَةُ صَدْرِي وَحَلْقِي.",
+          "en": "The doctor examined my chest and throat."
+        },
+        {
+          "x": "خُذْ حَبَّةً وَاحِدَةً ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ.",
+          "en": "Take one pill three times a day. (to a man)"
+        },
+        {
+          "x": "نَصَحَنِي الصَّيْدَلِيُّ بِمَرْهَمٍ خَفِيفٍ.",
+          "en": "The pharmacist recommended a mild cream to me."
+        }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-11-tr1",
+      "title": "Dina writes home",
+      "intro": "Dina writes to her mother in Alexandria about the neighbour.",
+      "lines": [
+        {
+          "en": "Today I took our neighbour Yusuf to the clinic.",
+          "x": "الْيَوْمَ أَخَذْتُ جَارَنَا يُوسُفَ إِلَى الْعِيَادَةِ.",
+          "alts": [
+            "أَخَذْتُ جَارَنَا يُوسُفَ إِلَى الْعِيَادَةِ الْيَوْمَ."
+          ]
+        },
+        {
+          "en": "He has been coughing for two weeks.",
+          "x": "يَسْعُلُ مُنْذُ أُسْبُوعَيْنِ.",
+          "alts": [
+            "هُوَ يَسْعُلُ مُنْذُ أُسْبُوعَيْنِ.",
+            "عِنْدَهُ سُعَالٌ مُنْذُ أُسْبُوعَيْنِ."
+          ]
+        },
+        {
+          "en": "The doctor examined him: it may be an allergy to flour.",
+          "x": "فَحَصَتْهُ الطَّبِيبَةُ: يُمْكِنُ أَنْ تَكُونَ حَسَاسِيَّةً مِنَ الدَّقِيقِ.",
+          "alts": [
+            "فَحَصَتْهُ الطَّبِيبَةُ، وَيُمْكِنُ أَنْ تَكُونَ حَسَاسِيَّةً مِنَ الدَّقِيقِ.",
+            "فَحَصَهُ الطَّبِيبُ: يُمْكِنُ أَنْ تَكُونَ حَسَاسِيَّةً مِنَ الدَّقِيقِ.",
+            "فَحَصَهُ الطَّبِيبُ، وَيُمْكِنُ أَنْ تَكُونَ حَسَاسِيَّةً مِنَ الدَّقِيقِ."
+          ]
+        },
+        {
+          "en": "Working without a mask is forbidden for him now.",
+          "x": "الْعَمَلُ بِدُونِ كِمَامَةٍ مَمْنُوعٌ عَلَيْهِ الْآنَ.",
+          "alts": [
+            "الْآنَ الْعَمَلُ بِدُونِ كِمَامَةٍ مَمْنُوعٌ عَلَيْهِ.",
+            "مَمْنُوعٌ عَلَيْهِ الْعَمَلُ بِدُونِ كِمَامَةٍ الْآنَ."
+          ]
+        },
+        {
+          "en": "The pharmacist advised him to drink tea with honey.",
+          "x": "نَصَحَتْهُ الصَّيْدَلَانِيَّةُ أَنْ يَشْرَبَ الشَّايَ بِالْعَسَلِ.",
+          "alts": [
+            "نَصَحَتْهُ الصَّيْدَلَانِيَّةُ بِالشَّايِ بِالْعَسَلِ.",
+            "نَصَحَهُ الصَّيْدَلِيُّ أَنْ يَشْرَبَ الشَّايَ بِالْعَسَلِ.",
+            "نَصَحَهُ الصَّيْدَلِيُّ بِالشَّايِ بِالْعَسَلِ."
+          ]
+        },
+        {
+          "en": "He takes one pill three times a day, after food.",
+          "x": "يَأْخُذُ حَبَّةً وَاحِدَةً ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ، بَعْدَ الْأَكْلِ.",
+          "alts": [
+            "يَأْخُذُ حَبَّةً وَاحِدَةً ثَلَاثَ مَرَّاتٍ يَوْمِيًّا، بَعْدَ الْأَكْلِ.",
+            "يَأْخُذُ حَبَّةً ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ، بَعْدَ الْأَكْلِ."
+          ]
+        },
+        {
+          "en": "I wrote the dose on the box in big letters.",
+          "x": "كَتَبْتُ الْجُرْعَةَ عَلَى الْعُلْبَةِ بِخَطٍّ كَبِيرٍ."
+        }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-11-b1",
+      "title": "The last time I was ill",
+      "sents": [
+        {
+          "x": "فِي الشِّتَاءِ كَانَ عِنْدِي زُكَامٌ قَوِيٌّ.",
+          "en": "In the winter I had a bad cold."
+        },
+        {
+          "x": "كُنْتُ أَسْعُلُ فِي اللَّيْلِ، وَكَانَ حَلْقِي يُؤْلِمُنِي.",
+          "en": "I was coughing at night, and my throat hurt."
+        },
+        {
+          "x": "كَانَتْ حَرَارَتِي مُرْتَفِعَةً، وَلَمْ أَكُنْ أَنَامُ جَيِّدًا.",
+          "en": "I had a temperature, and I wasn't sleeping well."
+        },
+        {
+          "x": "بَعْدَ ثَلَاثَةِ أَيَّامٍ ذَهَبْتُ إِلَى الْعِيَادَةِ.",
+          "en": "After three days I went to the clinic."
+        },
+        {
+          "x": "فَحَصَ الطَّبِيبُ صَدْرِي، وَقَالَ: هٰذَا زُكَامٌ فَقَطْ، لٰكِنَّ الْعَمَلَ مَمْنُوعٌ عَلَيْكَ هٰذَا الْأُسْبُوعَ.",
+          "en": "The doctor examined my chest and said: It's only a cold, but you mustn't work this week."
+        },
+        {
+          "x": "نَصَحَنِي بِالرَّاحَةِ وَبِالشَّايِ بِالْعَسَلِ.",
+          "en": "He advised me to rest and to drink tea with honey."
+        },
+        {
+          "x": "أَخَذْتُ مُسَكِّنًا مَرَّتَيْنِ فِي الْيَوْمِ، وَنِمْتُ كَثِيرًا.",
+          "en": "I took a painkiller twice a day, and slept a lot."
+        },
+        {
+          "x": "بَعْدَ أُسْبُوعٍ رَجَعْتُ إِلَى الْعَمَلِ.",
+          "en": "After a week I went back to work."
+        },
+        {
+          "x": "وَالْآنَ أَشْرَبُ الشَّايَ بِالْعَسَلِ كُلَّ مَسَاءٍ.",
+          "en": "And now I drink tea with honey every evening."
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-11-sc1",
+      "title": "At a small clinic",
+      "speaker": "Doctor",
+      "brief": "You are Nora. At a small clinic the doctor takes your details herself, then asks what is wrong. Be polite: give your name, where and when you were born and your insurance, say what is wrong and since when, and ask if you can work tomorrow.",
+      "turns": [
+        {
+          "npc": "صَبَاحُ الْخَيْرِ. تَفَضَّلِي، اِجْلِسِي. مَا اسْمُكِ؟",
+          "npcEn": "Good morning. Come in, sit down. What's your name?",
+          "intent": "Say good morning back and give your name.",
+          "accept": [
+            "صَبَاحُ النُّورِ. اِسْمِي نُورَا.",
+            "صَبَاحُ النُّورِ، أَنَا نُورَا.",
+            "صَبَاحُ النُّورِ يَا دُكْتُورَةُ. اِسْمِي نُورَا."
+          ],
+          "require": [
+            {
+              "label": "say good morning",
+              "type": "say",
+              "any": [
+                "صَبَاحُ النُّورِ",
+                "صَبَاحُ الْخَيْرِ",
+                "صَبَاح"
+              ]
+            },
+            {
+              "label": "your name",
+              "type": "say",
+              "any": [
+                "اِسْمِي",
+                "نُورَا",
+                "نُورَة"
+              ]
+            },
+            {
+              "label": "it is your name",
+              "type": "none",
+              "any": [
+                "اِسْمُكِ",
+                "اِسْمُكَ"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "أَيْنَ وُلِدْتِ، وَفِي أَيِّ سَنَةٍ؟",
+          "npcEn": "Where were you born, and in which year?",
+          "intent": "Say you were born in Leeds, and the year.",
+          "accept": [
+            "وُلِدْتُ فِي لِيدْز، فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَسَبْعَةٍ وَتِسْعِينَ.",
+            "وُلِدْتُ فِي لِيدْز فِي بِرِيطَانِيَا، فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَسَبْعَةٍ وَتِسْعِينَ."
+          ],
+          "require": [
+            {
+              "label": "say you were born: وُلِدْتُ",
+              "type": "say",
+              "any": [
+                "وُلِدْتُ",
+                "مَوْلُود*",
+                "مِيلَادِي"
+              ]
+            },
+            {
+              "label": "the place",
+              "type": "say",
+              "any": [
+                "لِيدْز",
+                "لِيدز",
+                "بِرِيطَانِيَا",
+                "بْرِيطَانِيَا",
+                "إِنْجِلْتِرَا"
+              ]
+            },
+            {
+              "label": "the year",
+              "type": "say",
+              "any": [
+                "أَلْف*",
+                "عَام",
+                "سَنَة"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "هَلْ عِنْدَكِ تَأْمِينٌ صِحِّيٌّ؟",
+          "npcEn": "Do you have health insurance?",
+          "intent": "Say yes, you have insurance (تَأْمِين) from your work.",
+          "accept": [
+            "نَعَمْ، عِنْدِي تَأْمِينٌ مِنْ عَمَلِي.",
+            "نَعَمْ، عِنْدِي تَأْمِينٌ صِحِّيٌّ مِنَ الشَّرِكَةِ."
+          ],
+          "require": [
+            {
+              "label": "insurance",
+              "type": "say",
+              "any": [
+                "تَأْمِين*"
+              ]
+            },
+            {
+              "label": "you have it",
+              "type": "none",
+              "any": [
+                "لَيْسَ",
+                "لَا",
+                "مَا عِنْدِي"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "طَيِّبٌ. مَا الْمُشْكِلَةُ؟",
+          "npcEn": "Fine. What's the problem?",
+          "intent": "Say you have a cough and your chest hurts.",
+          "accept": [
+            "عِنْدِي سُعَالٌ، وَيُؤْلِمُنِي صَدْرِي.",
+            "عِنْدِي سُعَالٌ وَصَدْرِي يُؤْلِمُنِي.",
+            "أَسْعُلُ كَثِيرًا، وَيُؤْلِمُنِي صَدْرِي."
+          ],
+          "require": [
+            {
+              "label": "a cough",
+              "type": "say",
+              "any": [
+                "سُعَال*",
+                "أَسْعُلُ",
+                "كُحَّة"
+              ]
+            },
+            {
+              "label": "your chest hurts",
+              "type": "say",
+              "any": [
+                "صَدْر*"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "مُنْذُ مَتَى؟ وَهَلْ حَرَارَتُكِ مُرْتَفِعَةٌ؟",
+          "npcEn": "Since when? And do you have a temperature?",
+          "intent": "Say since Sunday, and that you don't have a temperature.",
+          "accept": [
+            "مُنْذُ يَوْمِ الْأَحَدِ. لَا، حَرَارَتِي لَيْسَتْ مُرْتَفِعَةً.",
+            "مُنْذُ يَوْمِ الْأَحَدِ، وَلَيْسَتْ عِنْدِي حَرَارَةٌ.",
+            "مُنْذُ الْأَحَدِ. لَا، لَيْسَ عِنْدِي حَرَارَةٌ."
+          ],
+          "require": [
+            {
+              "label": "since",
+              "type": "say",
+              "any": [
+                "مُنْذُ",
+                "مِنْ"
+              ]
+            },
+            {
+              "label": "Sunday",
+              "type": "say",
+              "any": [
+                "الْأَحَد"
+              ]
+            },
+            {
+              "label": "no temperature",
+              "type": "say",
+              "any": [
+                "لَا",
+                "لَيْسَ",
+                "لَيْسَتْ",
+                "مَا عِنْدِي",
+                "عَادِيَّة",
+                "طَبِيعِيَّة"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "خُذِي نَفَسًا عَمِيقًا. هٰذَا زُكَامٌ فَقَطْ. خُذِي مُسَكِّنًا، وَاشْرَبِي مَاءً كَثِيرًا.",
+          "npcEn": "Take a deep breath. It's only a cold. Take a painkiller, and drink a lot of water.",
+          "intent": "Ask if you can go to work tomorrow.",
+          "accept": [
+            "هَلْ يُمْكِنُ أَنْ أَذْهَبَ إِلَى الْعَمَلِ غَدًا؟",
+            "هَلْ يُمْكِنُ أَنْ أَعْمَلَ غَدًا؟",
+            "هَلْ يُمْكِنُنِي أَنْ أَعْمَلَ غَدًا؟"
+          ],
+          "require": [
+            {
+              "label": "ask if you can",
+              "type": "say",
+              "any": [
+                "يُمْكِن*",
+                "أَسْتَطِيعُ",
+                "مُمْكِن",
+                "أَقْدِرُ"
+              ]
+            },
+            {
+              "label": "work",
+              "type": "say",
+              "any": [
+                "عَمَل*",
+                "أَعْمَلَ",
+                "شُغْل*"
+              ]
+            },
+            {
+              "label": "tomorrow",
+              "type": "say",
+              "any": [
+                "غَدًا",
+                "الْغَد",
+                "بُكْرَة"
+              ]
+            },
+            {
+              "type": "question",
+              "label": "ask a question, with its question mark"
+            }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-11-k1",
+      "title": "Health",
+      "brief": "Talk about your health. Say two or three sentences each time. The questions are put to a man; to a woman they are وُلِدْتِ, تَفْعَلِينَ, عِنْدَكِ, رَأَيْتِ, عَمَلِكِ, تَنْصَحِينَ.",
+      "prompts": [
+        {
+          "x": "أَيْنَ وُلِدْتَ، وَفِي أَيِّ سَنَةٍ؟",
+          "en": "Where were you born, and in which year? (to a man)",
+          "s": "Dina",
+          "hints": [
+            "وُلِدْتُ فِي ...",
+            "فِي عَامِ ...",
+            "نَشَأْتُ فِي ..."
+          ],
+          "model": [
+            {
+              "x": "وُلِدْتُ فِي مَدِينَةٍ صَغِيرَةٍ فِي شَمَالِ إِنْجِلْتِرَا.",
+              "en": "I was born in a small town in the north of England."
+            },
+            {
+              "x": "وُلِدْتُ فِي عَامِ أَلْفَيْنِ، وَنَشَأْتُ هُنَاكَ.",
+              "en": "I was born in 2000, and I grew up there."
+            }
+          ]
+        },
+        {
+          "x": "مَاذَا تَفْعَلُ إِذَا كَانَ عِنْدَكَ زُكَامٌ؟",
+          "en": "What do you do if you have a cold? (to a man)",
+          "s": "Huda",
+          "hints": [
+            "إِذَا كَانَ عِنْدِي زُكَامٌ ...",
+            "أَشْرَبُ ...",
+            "أَنَامُ"
+          ],
+          "model": [
+            {
+              "x": "إِذَا كَانَ عِنْدِي زُكَامٌ، أَشْرَبُ شَايًا بِالْعَسَلِ وَأَنَامُ كَثِيرًا.",
+              "en": "If I have a cold, I drink tea with honey and sleep a lot."
+            },
+            {
+              "x": "لَا أَذْهَبُ إِلَى الطَّبِيبِ.",
+              "en": "I don't go to the doctor."
+            }
+          ]
+        },
+        {
+          "x": "مَتَى رَأَيْتَ الطَّبِيبَ آخِرَ مَرَّةٍ، وَلِمَاذَا؟",
+          "en": "When did you last see a doctor, and why? (to a man)",
+          "s": "Dina",
+          "hints": [
+            "رَأَيْتُ الطَّبِيبَ ...",
+            "كَانَ عِنْدِي ...",
+            "كَانَ ... يُؤْلِمُنِي"
+          ],
+          "model": [
+            {
+              "x": "رَأَيْتُ الطَّبِيبَ فِي الشِّتَاءِ.",
+              "en": "I saw the doctor in the winter."
+            },
+            {
+              "x": "كَانَ عِنْدِي سُعَالٌ مُنْذُ أُسْبُوعَيْنِ، وَكَانَ صَدْرِي يُؤْلِمُنِي.",
+              "en": "I'd had a cough for two weeks, and my chest hurt."
+            }
+          ]
+        },
+        {
+          "x": "مَا الْمَمْنُوعُ وَمَا الْمَسْمُوحُ فِي عَمَلِكَ؟",
+          "en": "What is forbidden and what is allowed at your work? (to a man)",
+          "s": "Huda",
+          "hints": [
+            "... مَمْنُوعٌ",
+            "... مَسْمُوحٌ",
+            "لٰكِنَّ"
+          ],
+          "model": [
+            {
+              "x": "فِي مَكْتَبِي التَّدْخِينُ مَمْنُوعٌ.",
+              "en": "In my office smoking isn't allowed."
+            },
+            {
+              "x": "الْقَهْوَةُ مَسْمُوحَةٌ، لٰكِنَّ الْأَكْلَ مَمْنُوعٌ فِي الْمَكْتَبِ.",
+              "en": "Coffee is allowed, but eating in the office isn't."
+            }
+          ]
+        },
+        {
+          "x": "بِمَاذَا تَنْصَحُ صَدِيقًا يَسْعُلُ كُلَّ لَيْلَةٍ؟",
+          "en": "What would you advise a friend who coughs every night? (to a man)",
+          "s": "Musa",
+          "hints": [
+            "أَنْصَحُهُ بِـ ...",
+            "أَنْصَحُهُ أَنْ ...",
+            "إِذَا ..."
+          ],
+          "model": [
+            {
+              "x": "أَنْصَحُهُ بِالرَّاحَةِ وَبِالشَّايِ بِالْعَسَلِ.",
+              "en": "I'd advise him to rest and have tea with honey."
+            },
+            {
+              "x": "وَإِذَا كَانَ السُّعَالُ قَوِيًّا، أَنْصَحُهُ أَنْ يَذْهَبَ إِلَى الطَّبِيبِ.",
+              "en": "And if the cough is bad, I'd advise him to go to the doctor."
+            }
+          ]
+        },
+        {
+          "x": "مَاذَا تَفْعَلُ فِي يَوْمٍ صِحِّيٍّ؟",
+          "en": "What do you do on a healthy day? (to a man)",
+          "s": "Huda",
+          "hints": [
+            "أَمْشِي ...",
+            "آكُلُ ...",
+            "أَنَامُ مُبَكِّرًا"
+          ],
+          "model": [
+            {
+              "x": "أَمْشِي سَاعَةً فِي الصَّبَاحِ، وَآكُلُ سَلَطَةً وَفَاكِهَةً.",
+              "en": "I walk for an hour in the morning, and eat salad and fruit."
+            },
+            {
+              "x": "لَا أَشْرَبُ قَهْوَةً بَعْدَ السَّاعَةِ الرَّابِعَةِ، وَأَنَامُ مُبَكِّرًا.",
+              "en": "I don't drink coffee after four o'clock, and I go to bed early."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-11-w1",
+      "title": "An appointment",
+      "prompt": "Write an email to a clinic: ask for an appointment this week, say what is wrong and since when, give where and when you were born and say you have insurance, and ask if you may eat before a blood test (تَحْلِيلُ الدَّمِ). Be polite. 60 to 90 words.",
+      "minWords": 60,
+      "maxWords": 100,
+      "plan": [
+        "Greet them: تَحِيَّةً طَيِّبَةً",
+        "Ask: أُرِيدُ مَوْعِدًا ...",
+        "What is wrong: عِنْدِي ... مُنْذُ ...",
+        "Your details: وُلِدْتُ فِي ..., عِنْدِي تَأْمِينٌ",
+        "Ask: هَلِ الْأَكْلُ مَسْمُوحٌ قَبْلَ ...؟",
+        "Close: مَعَ أَطْيَبِ التَّحِيَّاتِ"
+      ],
+      "checks": [
+        {
+          "label": "at least 60 words",
+          "type": "minWords",
+          "n": 60
+        },
+        {
+          "label": "ask for an appointment",
+          "type": "contains",
+          "any": [
+            "مَوْعِد",
+            "مَوْعِدًا",
+            "مَوْعِدٍ",
+            "مَوْعِدٌ",
+            "الْمَوْعِدَ"
+          ]
+        },
+        {
+          "label": "since when: مُنْذُ",
+          "type": "contains",
+          "any": [
+            "مُنْذُ",
+            "وَمُنْذُ"
+          ]
+        },
+        {
+          "label": "where you were born",
+          "type": "contains",
+          "any": [
+            "وُلِدْتُ",
+            "وَوُلِدْتُ",
+            "مِيلَادِي",
+            "الْمِيلَادِ"
+          ]
+        },
+        {
+          "label": "ask what is allowed",
+          "type": "contains",
+          "any": [
+            "مَسْمُوح",
+            "مَسْمُوحٌ",
+            "مَمْنُوع",
+            "مَمْنُوعٌ",
+            "يُمْكِنُ",
+            "وَيُمْكِنُ"
+          ]
+        },
+        {
+          "label": "a polite close",
+          "type": "contains",
+          "any": [
+            "التَّحِيَّاتِ",
+            "وَالتَّحِيَّاتِ",
+            "تَحِيَّاتِي",
+            "شُكْرًا",
+            "وَشُكْرًا"
+          ]
+        }
+      ],
+      "model": "تَحِيَّةً طَيِّبَةً، أُرِيدُ مَوْعِدًا مَعَ الطَّبِيبَةِ هٰذَا الْأُسْبُوعَ، إِذَا أَمْكَنَ. عِنْدِي سُعَالٌ مُنْذُ عَشَرَةِ أَيَّامٍ، وَيُؤْلِمُنِي حَلْقِي فِي الصَّبَاحِ، لٰكِنْ لَيْسَتْ عِنْدِي حَرَارَةٌ. يُمْكِنُ أَنْ آتِيَ فِي الصَّبَاحِ فَقَطْ، قَبْلَ عَمَلِي. اِسْمِي سَارَةُ، وَوُلِدْتُ فِي لَنْدَنَ فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ. عِنْدِي تَأْمِينٌ صِحِّيٌّ مِنْ عَمَلِي. سُؤَالٌ أَخِيرٌ: إِذَا احْتَجْتُ إِلَى تَحْلِيلِ دَمٍ، فَهَلِ الْأَكْلُ مَسْمُوحٌ قَبْلَهُ؟ شُكْرًا لَكُمْ. مَعَ أَطْيَبِ التَّحِيَّاتِ، سَارَةُ"
+    },
+    {
+      "id": "a2-11-w2",
+      "title": "Get well soon",
+      "prompt": "A friend is ill at home. Write a message: wish her well, give two pieces of advice, and offer to bring medicine from the pharmacy. 40 to 60 words.",
+      "minWords": 40,
+      "maxWords": 70,
+      "plan": [
+        "Greet your friend: عَزِيزَتِي",
+        "Wish her well: سَلَامَتُكِ",
+        "Two pieces of advice: اِشْرَبِي ..., نَامِي ...",
+        "Offer: هَلْ تُرِيدِينَ أَنْ أُحْضِرَ لَكِ ...؟",
+        "Close: شِفَاءً عَاجِلًا"
+      ],
+      "checks": [
+        {
+          "label": "at least 40 words",
+          "type": "minWords",
+          "n": 40
+        },
+        {
+          "label": "wish her well",
+          "type": "contains",
+          "any": [
+            "سَلَامَتُكِ",
+            "سَلَامَتُكَ",
+            "شِفَاءً",
+            "بِالشِّفَاءِ",
+            "الشِّفَاءُ"
+          ]
+        },
+        {
+          "label": "advice",
+          "type": "contains",
+          "any": [
+            "أَنْصَحُكِ",
+            "أَنْصَحُكَ",
+            "اِشْرَبِي",
+            "وَاشْرَبِي",
+            "نَامِي",
+            "وَنَامِي",
+            "خُذِي",
+            "وَخُذِي",
+            "اِشْرَبْ",
+            "وَاشْرَبْ",
+            "نَمْ",
+            "وَنَمْ",
+            "خُذْ",
+            "وَخُذْ"
+          ]
+        },
+        {
+          "label": "offer to bring medicine",
+          "type": "contains",
+          "any": [
+            "أُحْضِرَ",
+            "أُحْضِرُ",
+            "سَأُحْضِرُ",
+            "أَشْتَرِيَ",
+            "أَشْتَرِي",
+            "سَأَشْتَرِي",
+            "الصَّيْدَلِيَّةِ",
+            "بِالصَّيْدَلِيَّةِ"
+          ]
+        }
+      ],
+      "model": "عَزِيزَتِي سَوْسَنُ، سَلَامَتُكِ! سَمِعْتُ مِنْ أُخْتِكِ أَنَّكِ مَرِيضَةٌ مُنْذُ يَوْمِ السَّبْتِ. اِشْرَبِي شَايًا بِالْعَسَلِ، وَنَامِي كَثِيرًا، وَلَا تَذْهَبِي إِلَى الْعَمَلِ غَدًا. وَإِذَا كُنْتِ تَسْعُلِينَ كَثِيرًا، فَاذْهَبِي إِلَى الطَّبِيبِ. سَأَمُرُّ بِالصَّيْدَلِيَّةِ فِي الْمَسَاءِ. هَلْ تُرِيدِينَ أَنْ أُحْضِرَ لَكِ دَوَاءً لِلسُّعَالِ، أَوْ أَيَّ شَيْءٍ آخَرَ؟ شِفَاءً عَاجِلًا، سَارَةُ"
+    }
+  ],
+  "test": [
+    {
+      "kind": "choose",
+      "lesson": "a2-11-l1",
+      "q": "My mother was born in Alexandria.",
+      "options": [
+        "وَلَدَتْ وَالِدَتِي فِي الْإِسْكَنْدَرِيَّةِ",
+        "وُلِدَتْ وَالِدَتِي فِي الْإِسْكَنْدَرِيَّةِ",
+        "وُلِدَ وَالِدَتِي فِي الْإِسْكَنْدَرِيَّةِ"
+      ],
+      "answer": 1,
+      "why": "She was born: وُلِدَتْ."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-11-l1",
+      "q": "There's a clinic in our street.",
+      "options": [
+        "يُوجَدُ عِيَادَةٌ فِي شَارِعِنَا",
+        "وُجِدَتْ عِيَادَةٌ فِي شَارِعِنَا",
+        "تُوجَدُ عِيَادَةٌ فِي شَارِعِنَا"
+      ],
+      "answer": 2,
+      "why": "عِيَادَة is feminine: تُوجَدُ."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-11-l1",
+      "q": "A line from the story, without marks. What did Yusuf give at reception?",
+      "x": "في الاستقبال أعطى يوسف اسمه وتاريخ ميلاده، وقال:",
+      "options": [
+        "His name and date of birth",
+        "His name and phone number",
+        "His insurance card"
+      ],
+      "answer": 0,
+      "why": "تَارِيخُ مِيلَادِهِ = his date of birth."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-11-l1",
+      "q": "هٰذِهِ الصَّيْدَلِيَّةُ ___ صَيْدَلِيَّةَ الدَّرَجِ. (يُسَمَّى)",
+      "x": "تُسَمَّى",
+      "en": "This pharmacy is called the Steps Pharmacy.",
+      "why": "A feminine noun: تُسَمَّى."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-11-l1",
+      "q": "هَلْ يُمْكِنُ أَنْ ___ إِلَى الْعَمَلِ غَدًا؟ (ذَهَبَ)",
+      "x": "أَذْهَبَ",
+      "en": "Can I go to work tomorrow?",
+      "why": "After أَنْ, I: أَذْهَبَ."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-11-l1",
+      "en": "Eating is not allowed in the waiting room.",
+      "x": "الْأَكْلُ مَمْنُوعٌ فِي غُرْفَةِ الِانْتِظَارِ.",
+      "alts": [
+        "مَمْنُوعٌ الْأَكْلُ فِي غُرْفَةِ الِانْتِظَارِ.",
+        "فِي غُرْفَةِ الِانْتِظَارِ الْأَكْلُ مَمْنُوعٌ."
+      ],
+      "why": "مَمْنُوعٌ: not allowed."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-11-l1",
+      "en": "Where was your father born? (to a man)",
+      "x": "أَيْنَ وُلِدَ وَالِدُكَ؟",
+      "why": "He: وُلِدَ."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-11-l2",
+      "q": "My stomach hurts.",
+      "options": [
+        "يُؤْلِمُنِي مَعِدَتِي",
+        "أُؤْلِمُ مَعِدَتِي",
+        "تُؤْلِمُنِي مَعِدَتِي"
+      ],
+      "answer": 2,
+      "why": "مَعِدَة is feminine: تُؤْلِمُنِي."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-11-l2",
+      "q": "Why doesn't this person visit the grandmother much?",
+      "x": "عِنْدَ جَدَّتِي قِطَّةٌ، وَعِنْدِي حَسَاسِيَّةٌ مِنْهَا، لِذٰلِكَ لَا أَزُورُهَا كَثِيرًا.",
+      "options": [
+        "Because of an allergy to her cat",
+        "Because of the dust in her house",
+        "Because she lives far away"
+      ],
+      "answer": 0,
+      "why": "حَسَاسِيَّةٌ مِنْهَا = an allergy to it, the cat."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-11-l2",
+      "q": "A line from the story, without marks. What does the doctor think?",
+      "x": "يمكن أن تكون حساسية من غبار الدقيق.",
+      "options": [
+        "It's a cold from the rain.",
+        "It may be an allergy to flour dust.",
+        "It's from working at night."
+      ],
+      "answer": 1,
+      "why": "حَسَاسِيَّةٌ مِنْ غُبَارِ الدَّقِيقِ = an allergy to flour dust."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-11-l2",
+      "q": "___ كَتِفِي مُنْذُ أَمْسِ. (يُؤْلِمُنِي)",
+      "x": "تُؤْلِمُنِي",
+      "en": "My shoulder has hurt since yesterday.",
+      "why": "كَتِف is feminine."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-11-l2",
+      "q": "الطَّبِيبُ ___ صَدْرَ الْبِنْتِ الْآنَ. (فَحَصَ)",
+      "x": "يَفْحَصُ",
+      "en": "The doctor is examining the girl's chest now.",
+      "why": "He, present: يَفْحَصُ."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-11-l2",
+      "en": "I've had a cold since Saturday.",
+      "x": "عِنْدِي زُكَامٌ مُنْذُ يَوْمِ السَّبْتِ.",
+      "alts": [
+        "عِنْدِي زُكَامٌ مُنْذُ السَّبْتِ."
+      ],
+      "why": "مُنْذُ + a day."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-11-l2",
+      "en": "My shoulder hurts when I swim.",
+      "x": "تُؤْلِمُنِي كَتِفِي عِنْدَمَا أَسْبَحُ.",
+      "alts": [
+        "كَتِفِي تُؤْلِمُنِي عِنْدَمَا أَسْبَحُ.",
+        "عِنْدَمَا أَسْبَحُ تُؤْلِمُنِي كَتِفِي."
+      ],
+      "why": "كَتِف is feminine: تُؤْلِمُنِي."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-11-l3",
+      "q": "Take four pills a day. (to a woman)",
+      "options": [
+        "خُذِي أَرْبَعَةَ حَبَّاتٍ فِي الْيَوْمِ",
+        "خُذِي أَرْبَعَ حَبَّاتٍ فِي الْيَوْمِ",
+        "خُذْ أَرْبَعَ حَبَّاتٍ فِي الْيَوْمِ"
+      ],
+      "answer": 1,
+      "why": "To a woman: خُذِي; حَبَّة is feminine: أَرْبَعَ."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-11-l3",
+      "q": "When should you take this medicine?",
+      "x": "لَا تَأْخُذْ هٰذَا الدَّوَاءَ قَبْلَ أَنْ تَأْكُلَ.",
+      "options": [
+        "Only after you have eaten",
+        "Before you eat",
+        "Instead of a meal"
+      ],
+      "answer": 0,
+      "why": "Not before you eat."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-11-l3",
+      "q": "You want to ask a pharmacist (a woman) what she recommends. What do you say?",
+      "options": [
+        "بِمَاذَا تَنْصَحُنِي؟",
+        "لِمَاذَا تَنْصَحِينَنِي؟",
+        "بِمَاذَا تَنْصَحِينَنِي؟"
+      ],
+      "answer": 2,
+      "why": "To a woman: تَنْصَحِينَنِي; with بِـ."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-11-l3",
+      "q": "نَصَحَنَا الصَّيْدَلِيُّ ___ . (هٰذَا الْمَرْهَم)",
+      "x": "بِهٰذَا الْمَرْهَمِ",
+      "en": "The pharmacist recommended this cream to us.",
+      "why": "نَصَحَ + person + بِـ."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-11-l3",
+      "q": "لَا ___ الدَّوَاءَ مَعَ الْقَهْوَةِ يَا سَلْمَى. (أَخَذَ)",
+      "x": "تَأْخُذِي",
+      "en": "Don't take the medicine with coffee, Salma.",
+      "why": "After لَا of an order the ن goes."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-11-l3",
+      "en": "Take the syrup twice a day. (to a man)",
+      "x": "خُذِ الشَّرَابَ مَرَّتَيْنِ فِي الْيَوْمِ.",
+      "alts": [
+        "خُذِ الشَّرَابَ مَرَّتَيْنِ يَوْمِيًّا."
+      ],
+      "why": "Twice: مَرَّتَيْنِ."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-11-l3",
+      "en": "Do I need a prescription for this cream?",
+      "x": "هَلْ أَحْتَاجُ إِلَى وَصْفَةٍ طِبِّيَّةٍ لِهٰذَا الْمَرْهَمِ؟",
+      "why": "اِحْتَاجَ إِلَى."
+    }
+  ]
+}

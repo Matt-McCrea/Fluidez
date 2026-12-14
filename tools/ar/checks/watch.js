@@ -5,9 +5,13 @@ const path = require('path');
 module.exports = ({ AR, eq, ROOT }) => {
   const R = ROOT || path.resolve(__dirname, '../../..'), LR = require(R + '/tools/desk/lite-run.js'), M = LR.make('ar'), G = M.lang.grade, lat = M.lang.latin;
   const pl = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[ʿʾ]/g, '');
+  /* a mistake in long marks or last vowels only (lam yaqūl for lam yaqul, ikhtārtu for ikhtartu) reads in plain Latin as the right form does:
+   * no checker can tell them apart there, so it is tried in Arabic letters, with its marks, alone */
+  const key = s => pl(s).toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim();
+  const same = (a, gx) => gx.some(g => [AR.sentence(g), AR.translit(g)].some(z => key(z) === key(a)));
   const bad = []; let n = 0;
   M.chapters.forEach(c => { M.at(c); lat.watchLines(c).forEach(w => { if (!w.gx.length) return; const it = { x: w.gx[0], alts: w.gx.slice(1), tr: AR.sentence(w.gx[0]) };
-    w.bx.forEach(b => (/[ؠ-ي]/.test(b) ? [b, pl(AR.sentence(b))] : [pl(b)]).forEach(a => { n++; const r = G(a, it); if (r.ok || r.note !== w.say) bad.push(c.id + ' ' + a + ' => ' + (r.ok ? 'taken' : r.note)); })); }); });
+    w.bx.forEach(b => (/[ؠ-ي]/.test(b) ? [b].concat(same(pl(AR.sentence(b)), w.gx) ? [] : [pl(AR.sentence(b))]) : [pl(b)]).forEach(a => { n++; const r = G(a, it); if (r.ok || r.note !== w.say) bad.push(c.id + ' ' + a + ' => ' + (r.ok ? 'taken' : r.note)); })); }); });
   eq(bad.slice(0, 6).join('; '), '', 'every Watch out mistake gets its line, ' + n + ' answers'); eq(n > 40, true, 'enough Watch out mistakes tried');
   const item = (id, re) => { let out = null; const c = M.chapters.find(z => z.id === id); c.lessons.forEach(L => (L.sets || []).forEach(s => (s.items || []).forEach(it => { if (!out && /type|gap/.test(s.kind) && re.test(it.en || '')) out = it; }))); M.at(c); return out; };
   const T = (id, en, a, re) => { const it = item(id, en); if (!it) return eq('no item', '', id + ' ' + en); const r = G(a, it); eq(re === true ? r.ok : !r.ok && re.test(r.note), true, a + ' for ' + it.en + ': ' + r.ok + ' ' + r.note); return r; };

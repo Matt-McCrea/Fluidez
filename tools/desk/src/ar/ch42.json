@@ -1,0 +1,4118 @@
+{
+  "id": "b1-14",
+  "band": "B1",
+  "n": 14,
+  "title": "Eleven to ninety-nine",
+  "goal": "Use the numbers 11 to 99 with both genders and the counted noun, give dates, read the Hijri months, and travel by train in Egypt.",
+  "canDo": [
+    "count from 11 to 99 with masculine and feminine nouns, and ask how many with كَمْ",
+    "give a date and an age, and say the eleventh to the nineteenth",
+    "read dates in the Hijri calendar",
+    "buy a train ticket, read a timetable, and deal with a delay"
+  ],
+  "lessons": [
+    {
+      "id": "b1-14-l1",
+      "title": "Eleven to nineteen",
+      "canDo": "Count from eleven to nineteen with masculine and feminine nouns, and say the eleventh to the nineteenth.",
+      "intro": "From eleven to nineteen a number is two words, and the noun after it is singular with -an. The ten has the noun's gender; from thirteen the first word takes the opposite gender, as 3 to 10 do. The eleventh to the nineteenth are two words as well.",
+      "words": [
+        {
+          "x": "عَرَبَة",
+          "en": "(railway) carriage; cart"
+        },
+        {
+          "x": "رُكَّاب",
+          "en": "passengers (pl. of رَاكِب)"
+        },
+        {
+          "x": "مُفَتِّش",
+          "pl": "مُفَتِّشُون",
+          "en": "inspector"
+        },
+        {
+          "x": "شُبَّاك",
+          "pl": "شَبَابِيك",
+          "en": "(ticket) window"
+        },
+        {
+          "x": "جَدْوَل",
+          "pl": "جَدَاوِل",
+          "en": "timetable; table"
+        },
+        {
+          "x": "مَحْجُوز",
+          "en": "booked, reserved"
+        },
+        {
+          "x": "قِيَام",
+          "en": "departure (of a train)"
+        },
+        {
+          "x": "مُغَادَرَة",
+          "en": "departure, leaving"
+        },
+        {
+          "x": "تَأْخِير",
+          "en": "delay"
+        },
+        {
+          "x": "إِلْغَاء",
+          "en": "cancellation"
+        },
+        {
+          "x": "رَقْم الْمَقْعَدِ",
+          "en": "seat number"
+        },
+        {
+          "x": "إِيَاب",
+          "en": "return (journey)"
+        },
+        {
+          "x": "حَمَّال",
+          "pl": "حَمَّالُون",
+          "en": "porter"
+        },
+        {
+          "x": "صَالَة",
+          "en": "hall, lounge"
+        },
+        {
+          "x": "مُرَقَّم",
+          "en": "numbered"
+        },
+        {
+          "x": "قَاطِرَة",
+          "en": "locomotive"
+        },
+        {
+          "x": "مَقْصُورَة",
+          "en": "compartment"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Eleven and twelve"
+        },
+        {
+          "t": "table",
+          "head": [
+            "",
+            "with a masculine noun",
+            "with a feminine noun",
+            "English"
+          ],
+          "rows": [
+            [
+              "11",
+              "أَحَدَ عَشَرَ يَوْمًا",
+              "إِحْدَى عَشْرَةَ صُورَةً",
+              "eleven days, eleven photos"
+            ],
+            [
+              "12, as the subject",
+              "اِثْنَا عَشَرَ يَوْمًا",
+              "اِثْنَتَا عَشْرَةَ صُورَةً",
+              "twelve days, twelve photos"
+            ],
+            [
+              "12, after a preposition or as the object",
+              "اِثْنَيْ عَشَرَ يَوْمًا",
+              "اِثْنَتَيْ عَشْرَةَ صُورَةً",
+              "twelve days, twelve photos"
+            ]
+          ],
+          "targetCols": [
+            1,
+            2
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Both words end in -a and never change, except in twelve: <b>اِثْنَا</b>, <b>اِثْنَتَا</b> as the subject, <b>اِثْنَيْ</b>, <b>اِثْنَتَيْ</b> after a preposition and as the object, as in the dual. The noun after the number is singular and takes -an."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "فِي الْقِطَارِ أَحَدَ عَشَرَ رَاكِبًا فَقَطْ.",
+              "en": "There are only eleven passengers on the train."
+            },
+            {
+              "x": "لِلْقِطَارِ اثْنَتَا عَشْرَةَ عَرَبَةً.",
+              "en": "The train has twelve carriages."
+            },
+            {
+              "x": "رَجَعَ الْمُفَتِّشُ بَعْدَ اثْنَيْ عَشَرَ يَوْمًا.",
+              "en": "The inspector came back twelve days later."
+            },
+            {
+              "x": "حَجَزَتْ إِحْدَى عَشْرَةَ تَذْكِرَةً لِلْفَرِيقِ.",
+              "en": "She booked eleven tickets for the team."
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Thirteen to nineteen"
+        },
+        {
+          "t": "table",
+          "head": [
+            "",
+            "masculine noun: يَوْم",
+            "feminine noun: سَنَة"
+          ],
+          "rows": [
+            [
+              "13",
+              "ثَلَاثَةَ عَشَرَ يَوْمًا",
+              "ثَلَاثَ عَشْرَةَ سَنَةً"
+            ],
+            [
+              "14",
+              "أَرْبَعَةَ عَشَرَ يَوْمًا",
+              "أَرْبَعَ عَشْرَةَ سَنَةً"
+            ],
+            [
+              "15",
+              "خَمْسَةَ عَشَرَ يَوْمًا",
+              "خَمْسَ عَشْرَةَ سَنَةً"
+            ],
+            [
+              "16",
+              "سِتَّةَ عَشَرَ يَوْمًا",
+              "سِتَّ عَشْرَةَ سَنَةً"
+            ],
+            [
+              "17",
+              "سَبْعَةَ عَشَرَ يَوْمًا",
+              "سَبْعَ عَشْرَةَ سَنَةً"
+            ],
+            [
+              "18",
+              "ثَمَانِيَةَ عَشَرَ يَوْمًا",
+              "ثَمَانِيَ عَشْرَةَ سَنَةً"
+            ],
+            [
+              "19",
+              "تِسْعَةَ عَشَرَ يَوْمًا",
+              "تِسْعَ عَشْرَةَ سَنَةً"
+            ]
+          ],
+          "targetCols": [
+            1,
+            2
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The ten has the gender of the noun: <b>عَشَرَ</b> with a masculine noun, <b>عَشْرَةَ</b> with a feminine one. The first word takes the opposite gender: <b>ثَلَاثَةَ</b> with a masculine noun, <b>ثَلَاثَ</b> with a feminine one. Take the gender from the singular: <b>صُورَة</b> is feminine, so <b>خَمْسَ عَشْرَةَ صُورَةً</b>; <b>فِيلْم</b> is masculine, so <b>خَمْسَةَ عَشَرَ فِيلْمًا</b>. Feminine nouns can now be counted above ten as well."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "فِي الصُّنْدُوقِ ثَلَاثَةَ عَشَرَ فِيلْمًا.",
+              "en": "There are thirteen films in the box."
+            },
+            {
+              "x": "تَأَخَّرَ الْقِطَارُ خَمْسَ عَشْرَةَ دَقِيقَةً.",
+              "en": "The train was fifteen minutes late."
+            },
+            {
+              "x": "عُمْرُ أُخْتِي سَبْعَ عَشْرَةَ سَنَةً.",
+              "en": "My sister is seventeen."
+            },
+            {
+              "x": "فِي صَالَةِ الِانْتِظَارِ تِسْعَةَ عَشَرَ كُرْسِيًّا.",
+              "en": "There are nineteen chairs in the waiting room."
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "The eleventh to the nineteenth"
+        },
+        {
+          "t": "table",
+          "head": [
+            "after a masculine noun",
+            "after a feminine noun",
+            "English"
+          ],
+          "rows": [
+            [
+              "الْحَادِيَ عَشَرَ",
+              "الْحَادِيَةَ عَشْرَةَ",
+              "the eleventh"
+            ],
+            [
+              "الثَّانِيَ عَشَرَ",
+              "الثَّانِيَةَ عَشْرَةَ",
+              "the twelfth"
+            ],
+            [
+              "الثَّالِثَ عَشَرَ",
+              "الثَّالِثَةَ عَشْرَةَ",
+              "the thirteenth"
+            ],
+            [
+              "الرَّابِعَ عَشَرَ",
+              "الرَّابِعَةَ عَشْرَةَ",
+              "the fourteenth"
+            ],
+            [
+              "الْخَامِسَ عَشَرَ",
+              "الْخَامِسَةَ عَشْرَةَ",
+              "the fifteenth"
+            ],
+            [
+              "السَّادِسَ عَشَرَ",
+              "السَّادِسَةَ عَشْرَةَ",
+              "the sixteenth"
+            ],
+            [
+              "السَّابِعَ عَشَرَ",
+              "السَّابِعَةَ عَشْرَةَ",
+              "the seventeenth"
+            ],
+            [
+              "الثَّامِنَ عَشَرَ",
+              "الثَّامِنَةَ عَشْرَةَ",
+              "the eighteenth"
+            ],
+            [
+              "التَّاسِعَ عَشَرَ",
+              "التَّاسِعَةَ عَشْرَةَ",
+              "the nineteenth"
+            ]
+          ],
+          "targetCols": [
+            0,
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Like the other ordinals they come after the noun and agree with it. Both words end in -a, and here both have the noun's gender. <b>الْ</b> goes on the first word only."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "تَسْكُنُ خَالَتِي فِي الطَّابِقِ الْحَادِيَ عَشَرَ.",
+              "en": "My aunt lives on the eleventh floor."
+            },
+            {
+              "x": "الصُّورَةُ الثَّانِيَةَ عَشْرَةَ هِيَ الْأَجْمَلُ.",
+              "en": "The twelfth photo is the most beautiful."
+            },
+            {
+              "x": "هٰذِهِ زِيَارَتِي الرَّابِعَةَ عَشْرَةَ لِلْقَاهِرَةِ.",
+              "en": "This is my fourteenth visit to Cairo."
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <b>خَمْسَةَ عَشَرَ صُورَةً</b> is wrong: <b>خَمْسَ عَشْرَةَ صُورَةً</b>.<br><b>خَمْسَةَ عَشَرَ أَيَّامًا</b> is wrong: <b>خَمْسَةَ عَشَرَ يَوْمًا</b>.<br><b>بَعْدَ اثْنَا عَشَرَ يَوْمًا</b> is wrong: <b>بَعْدَ اثْنَيْ عَشَرَ يَوْمًا</b>."
+        }
+      ],
+      "rules": [
+        "11: أَحَدَ عَشَرَ (m), إِحْدَى عَشْرَةَ (f). 12: اِثْنَا عَشَرَ, اِثْنَتَا عَشْرَةَ; after a preposition or as the object اِثْنَيْ, اِثْنَتَيْ",
+        "13 to 19: the ten has the noun's gender, the first word the opposite: ثَلَاثَةَ عَشَرَ يَوْمًا, ثَلَاثَ عَشْرَةَ سَنَةً",
+        "After 11 to 99 the noun is singular with -an: خَمْسَ عَشْرَةَ صُورَةً, خَمْسَةَ عَشَرَ فِيلْمًا",
+        "11th to 19th after the noun, both words in its gender: الطَّابِقُ الْحَادِيَ عَشَرَ, الصُّورَةُ الْحَادِيَةَ عَشْرَةَ"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "items": [
+            {
+              "q": "fifteen photos",
+              "options": [
+                "خَمْسَةَ عَشَرَ صُورَةً",
+                "خَمْسَ عَشْرَةَ صُورَةً",
+                "خَمْسَ عَشْرَةَ صُوَرًا"
+              ],
+              "answer": 1,
+              "why": "صُورَة is feminine: خَمْسَ عَشْرَةَ, and the noun is singular."
+            },
+            {
+              "q": "twelve days later",
+              "options": [
+                "بَعْدَ اثْنَيْ عَشَرَ يَوْمًا",
+                "بَعْدَ اثْنَا عَشَرَ يَوْمًا",
+                "بَعْدَ اثْنَيْ عَشْرَةَ يَوْمًا"
+              ],
+              "answer": 0,
+              "why": "After بَعْدَ: اثْنَيْ; يَوْم is masculine: عَشَرَ."
+            },
+            {
+              "q": "eleven passengers",
+              "options": [
+                "إِحْدَى عَشْرَةَ رَاكِبًا",
+                "أَحَدَ عَشَرَ رُكَّابًا",
+                "أَحَدَ عَشَرَ رَاكِبًا"
+              ],
+              "answer": 2,
+              "why": "رَاكِب is masculine, and the noun is singular: أَحَدَ عَشَرَ رَاكِبًا."
+            },
+            {
+              "q": "the eleventh photo",
+              "options": [
+                "الصُّورَةُ الْحَادِيَةَ عَشْرَةَ",
+                "الصُّورَةُ الْحَادِيَ عَشَرَ",
+                "الْحَادِيَةَ عَشْرَةَ الصُّورَةُ"
+              ],
+              "answer": 0,
+              "why": "The ordinal follows the noun, in its gender."
+            },
+            {
+              "q": "How late was the train?",
+              "x": "تَأَخَّرَ الْقِطَارُ سَبْعَ عَشْرَةَ دَقِيقَةً.",
+              "options": [
+                "Seven minutes",
+                "Seventy minutes",
+                "Seventeen minutes"
+              ],
+              "answer": 2,
+              "why": "سَبْعَ عَشْرَةَ = seventeen."
+            },
+            {
+              "q": "How many chairs are in the waiting room?",
+              "x": "فِي صَالَةِ الِانْتِظَارِ سِتَّةَ عَشَرَ كُرْسِيًّا.",
+              "options": [
+                "Sixteen",
+                "Six",
+                "Sixty"
+              ],
+              "answer": 0,
+              "why": "سِتَّةَ عَشَرَ = sixteen."
+            },
+            {
+              "q": "Which floor do they live on?",
+              "x": "نَسْكُنُ فِي الطَّابِقِ الثَّالِثَ عَشَرَ.",
+              "options": [
+                "The third",
+                "The thirteenth",
+                "The thirtieth"
+              ],
+              "answer": 1,
+              "why": "الثَّالِثَ عَشَرَ = the thirteenth."
+            },
+            {
+              "q": "How long did they wait for the porter?",
+              "x": "اِنْتَظَرْنَا الْحَمَّالَ ثَمَانِيَ عَشْرَةَ دَقِيقَةً.",
+              "options": [
+                "Eight minutes",
+                "Eighteen minutes",
+                "Eighty minutes"
+              ],
+              "answer": 1,
+              "why": "ثَمَانِيَ عَشْرَةَ = eighteen."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "The number in words",
+          "help": "Write the number in brackets in words, in the right form for the noun.",
+          "items": [
+            {
+              "q": "فِي الْقِطَارِ ___ عَرَبَةً. (12)",
+              "x": "اثْنَتَا عَشْرَةَ",
+              "en": "The train has twelve carriages.",
+              "why": "عَرَبَة is feminine, and here 12 is the subject: اثْنَتَا عَشْرَةَ."
+            },
+            {
+              "q": "بَقِينَا فِي الْقَاهِرَةِ ___ يَوْمًا. (11)",
+              "x": "أَحَدَ عَشَرَ",
+              "en": "We stayed in Cairo for eleven days.",
+              "why": "يَوْم is masculine: أَحَدَ عَشَرَ."
+            },
+            {
+              "q": "عُمْرُ ابْنَتِي ___ سَنَةً. (14)",
+              "x": "أَرْبَعَ عَشْرَةَ",
+              "en": "My daughter is fourteen.",
+              "why": "سَنَة is feminine: أَرْبَعَ عَشْرَةَ."
+            },
+            {
+              "q": "فِي الصُّنْدُوقِ ___ فِيلْمًا. (13)",
+              "x": "ثَلَاثَةَ عَشَرَ",
+              "en": "There are thirteen films in the box.",
+              "why": "فِيلْم is masculine: ثَلَاثَةَ عَشَرَ."
+            },
+            {
+              "q": "اِشْتَرَيْنَا ___ تَذْكِرَةً لِلرِّحْلَةِ. (12)",
+              "x": "اثْنَتَيْ عَشْرَةَ",
+              "en": "We bought twelve tickets for the trip.",
+              "why": "The object: اثْنَتَيْ عَشْرَةَ."
+            },
+            {
+              "q": "تَأَخَّرَتِ الْحَافِلَةُ ___ دَقِيقَةً. (19)",
+              "x": "تِسْعَ عَشْرَةَ",
+              "en": "The bus was nineteen minutes late.",
+              "why": "دَقِيقَة is feminine: تِسْعَ عَشْرَةَ."
+            },
+            {
+              "q": "يَعْمَلُ فِي الْمَحَطَّةِ ___ حَمَّالًا. (15)",
+              "x": "خَمْسَةَ عَشَرَ",
+              "en": "Fifteen porters work at the station.",
+              "why": "حَمَّال is masculine: خَمْسَةَ عَشَرَ."
+            },
+            {
+              "q": "هٰذِهِ الصُّورَةُ ___ فِي الْأَلْبُومِ. (the 11th)",
+              "x": "الْحَادِيَةَ عَشْرَةَ",
+              "en": "This is the eleventh photo in the album.",
+              "why": "After a feminine noun: الْحَادِيَةَ عَشْرَةَ."
+            },
+            {
+              "q": "تَسْكُنُ عَمَّتِي فِي الطَّابِقِ ___. (the 12th)",
+              "x": "الثَّانِيَ عَشَرَ",
+              "en": "My aunt lives on the twelfth floor.",
+              "why": "طَابِق is masculine: الثَّانِيَ عَشَرَ."
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Build the sentence",
+          "items": [
+            {
+              "en": "The train has eleven carriages.",
+              "x": "لِلْقِطَارِ إِحْدَى عَشْرَةَ عَرَبَةً."
+            },
+            {
+              "en": "We waited fifteen minutes on the platform.",
+              "x": "اِنْتَظَرْنَا خَمْسَ عَشْرَةَ دَقِيقَةً عَلَى الرَّصِيفِ.",
+              "alts": [
+                "اِنْتَظَرْنَا عَلَى الرَّصِيفِ خَمْسَ عَشْرَةَ دَقِيقَةً."
+              ]
+            },
+            {
+              "en": "My seat is in the twelfth carriage.",
+              "x": "مَقْعَدِي فِي الْعَرَبَةِ الثَّانِيَةَ عَشْرَةَ."
+            },
+            {
+              "en": "Sixteen passengers got off at the first station.",
+              "x": "نَزَلَ سِتَّةَ عَشَرَ رَاكِبًا فِي الْمَحَطَّةِ الْأُولَى."
+            },
+            {
+              "en": "The inspector checked eighteen tickets.",
+              "x": "فَحَصَ الْمُفَتِّشُ ثَمَانِيَ عَشْرَةَ تَذْكِرَةً."
+            },
+            {
+              "en": "Our booking is for thirteen nights.",
+              "x": "حَجْزُنَا لِثَلَاثَ عَشْرَةَ لَيْلَةً."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "help": "Type in Arabic letters. Vowel marks are never needed. Write the numbers in words.",
+          "items": [
+            {
+              "en": "There are thirteen films in the box.",
+              "x": "فِي الصُّنْدُوقِ ثَلَاثَةَ عَشَرَ فِيلْمًا.",
+              "alts": [
+                "هُنَاكَ ثَلَاثَةَ عَشَرَ فِيلْمًا فِي الصُّنْدُوقِ.",
+                "فِي الصُّنْدُوقِ ثَلَاثَةَ عَشَرَ فِلْمًا."
+              ],
+              "why": "فِيلْم is masculine: ثَلَاثَةَ عَشَرَ فِيلْمًا."
+            },
+            {
+              "en": "The train was fifteen minutes late.",
+              "x": "تَأَخَّرَ الْقِطَارُ خَمْسَ عَشْرَةَ دَقِيقَةً.",
+              "alts": [
+                "الْقِطَارُ تَأَخَّرَ خَمْسَ عَشْرَةَ دَقِيقَةً."
+              ],
+              "why": "دَقِيقَة is feminine: خَمْسَ عَشْرَةَ."
+            },
+            {
+              "en": "We stayed in Alexandria for eleven days.",
+              "x": "بَقِينَا فِي الْإِسْكَنْدَرِيَّةِ أَحَدَ عَشَرَ يَوْمًا.",
+              "alts": [
+                "بَقِينَا أَحَدَ عَشَرَ يَوْمًا فِي الْإِسْكَنْدَرِيَّةِ.",
+                "أَقَمْنَا فِي الْإِسْكَنْدَرِيَّةِ أَحَدَ عَشَرَ يَوْمًا.",
+                "أَقَمْنَا أَحَدَ عَشَرَ يَوْمًا فِي الْإِسْكَنْدَرِيَّةِ."
+              ],
+              "why": "يَوْم is masculine: أَحَدَ عَشَرَ يَوْمًا."
+            },
+            {
+              "en": "My sister is seventeen.",
+              "x": "عُمْرُ أُخْتِي سَبْعَ عَشْرَةَ سَنَةً.",
+              "alts": [
+                "أُخْتِي عُمْرُهَا سَبْعَ عَشْرَةَ سَنَةً.",
+                "عُمْرُ أُخْتِي سَبْعَةَ عَشَرَ عَامًا.",
+                "أُخْتِي عُمْرُهَا سَبْعَةَ عَشَرَ عَامًا."
+              ],
+              "why": "سَنَة is feminine: سَبْعَ عَشْرَةَ سَنَةً."
+            },
+            {
+              "en": "I bought twelve tickets.",
+              "x": "اِشْتَرَيْتُ اثْنَتَيْ عَشْرَةَ تَذْكِرَةً.",
+              "alts": [
+                "أَنَا اشْتَرَيْتُ اثْنَتَيْ عَشْرَةَ تَذْكِرَةً."
+              ],
+              "why": "The object: اثْنَتَيْ عَشْرَةَ."
+            },
+            {
+              "en": "Our seats are in the eleventh carriage.",
+              "x": "مَقْعَدَانَا فِي الْعَرَبَةِ الْحَادِيَةَ عَشْرَةَ.",
+              "alts": [
+                "مَقَاعِدُنَا فِي الْعَرَبَةِ الْحَادِيَةَ عَشْرَةَ."
+              ],
+              "why": "عَرَبَة is feminine: الْحَادِيَةَ عَشْرَةَ."
+            },
+            {
+              "en": "The porter carried fourteen bags.",
+              "x": "حَمَلَ الْحَمَّالُ أَرْبَعَ عَشْرَةَ حَقِيبَةً.",
+              "alts": [
+                "الْحَمَّالُ حَمَلَ أَرْبَعَ عَشْرَةَ حَقِيبَةً."
+              ],
+              "why": "حَقِيبَة is feminine: أَرْبَعَ عَشْرَةَ."
+            },
+            {
+              "en": "There are nineteen people on the platform.",
+              "x": "عَلَى الرَّصِيفِ تِسْعَةَ عَشَرَ شَخْصًا.",
+              "alts": [
+                "هُنَاكَ تِسْعَةَ عَشَرَ شَخْصًا عَلَى الرَّصِيفِ."
+              ],
+              "why": "شَخْص is masculine: تِسْعَةَ عَشَرَ شَخْصًا."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three or four sentences with numbers from 11 to 19: someone's age, how many people work or study with you, and something you have eleven to nineteen of.",
+              "checks": [
+                {
+                  "label": "a number from 11 to 19: ... عَشَرَ or ... عَشْرَةَ",
+                  "type": "contains",
+                  "any": [
+                    "عَشَرَ",
+                    "عَشْرَةَ"
+                  ]
+                },
+                {
+                  "label": "at least 20 words",
+                  "type": "minWords",
+                  "n": 20
+                }
+              ],
+              "model": "عُمْرُ ابْنِ أَخِي ثَلَاثَ عَشْرَةَ سَنَةً، وَعُمْرُ بِنْتِ أُخْتِي سِتَّ عَشْرَةَ سَنَةً. فِي مَكْتَبِي أَحَدَ عَشَرَ زَمِيلًا، وَأَنَا الْوَحِيدَةُ الَّتِي تَتَعَلَّمُ الْعَرَبِيَّةَ. وَعَلَى مَكْتَبِي ثَمَانِيَةَ عَشَرَ كِتَابًا بِالْعَرَبِيَّةِ، لَمْ أَقْرَأْ مِنْهَا إِلَّا ثَلَاثَةً."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-14-l2",
+      "title": "Twenty to ninety-nine, كَمْ, dates and ages",
+      "canDo": "Count to ninety-nine, ask how many, give an age and a date, and read a Hijri date.",
+      "intro": "The tens end in ـُونَ as the subject and ـِينَ elsewhere. From twenty-one the unit comes first, then وَ and the ten, and the noun is singular with -an. Dates use an ordinal, مِنْ and the month. The Hijri months are here to read.",
+      "words": [
+        {
+          "x": "هِجْرِيّ",
+          "en": "Hijri (of the Islamic calendar)"
+        },
+        {
+          "x": "قَمَرِيّ",
+          "en": "lunar"
+        },
+        {
+          "x": "شَمْسِيّ",
+          "en": "solar"
+        },
+        {
+          "x": "مُحَرَّم",
+          "en": "Muharram (the first Hijri month)"
+        },
+        {
+          "x": "رَمَضَان",
+          "en": "Ramadan"
+        },
+        {
+          "x": "شَوَّال",
+          "en": "Shawwal (the month after Ramadan)"
+        },
+        {
+          "x": "سِجِلّ",
+          "pl": "سِجِلَّات",
+          "en": "register, record book"
+        },
+        {
+          "x": "دَوَّنَ، يُدَوِّنُ",
+          "en": "write down, note (II)"
+        },
+        {
+          "x": "مُعَادِل",
+          "en": "equivalent"
+        },
+        {
+          "x": "يُوَافِقُ",
+          "en": "falls on, corresponds to (a date in the other calendar)"
+        },
+        {
+          "x": "بِالتَّقْرِيبِ",
+          "en": "approximately"
+        },
+        {
+          "x": "هِلَال",
+          "pl": "أَهِلَّة",
+          "en": "crescent moon, new moon"
+        },
+        {
+          "x": "أُسْبُوعِيّ",
+          "en": "weekly"
+        },
+        {
+          "x": "عَشَرَات",
+          "en": "tens, dozens (of) (pl.)"
+        },
+        {
+          "x": "حَجْز",
+          "en": "booking, reservation"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "The tens"
+        },
+        {
+          "t": "table",
+          "head": [
+            "",
+            "as the subject",
+            "after a preposition, as the object"
+          ],
+          "rows": [
+            [
+              "20",
+              "عِشْرُونَ",
+              "عِشْرِينَ"
+            ],
+            [
+              "30",
+              "ثَلَاثُونَ",
+              "ثَلَاثِينَ"
+            ],
+            [
+              "40",
+              "أَرْبَعُونَ",
+              "أَرْبَعِينَ"
+            ],
+            [
+              "50",
+              "خَمْسُونَ",
+              "خَمْسِينَ"
+            ],
+            [
+              "60",
+              "سِتُّونَ",
+              "سِتِّينَ"
+            ],
+            [
+              "70",
+              "سَبْعُونَ",
+              "سَبْعِينَ"
+            ],
+            [
+              "80",
+              "ثَمَانُونَ",
+              "ثَمَانِينَ"
+            ],
+            [
+              "90",
+              "تِسْعُونَ",
+              "تِسْعِينَ"
+            ]
+          ],
+          "targetCols": [
+            1,
+            2
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The tens are the same with masculine and feminine nouns. ـُونَ and ـِينَ show in the letters, as in the masculine plural: <b>بَعْدَ عِشْرِينَ سَنَةً</b>, after twenty years."
+        },
+        {
+          "t": "h",
+          "text": "Twenty-one to ninety-nine"
+        },
+        {
+          "t": "table",
+          "head": [
+            "",
+            "masculine noun",
+            "feminine noun"
+          ],
+          "rows": [
+            [
+              "21",
+              "وَاحِدٌ وَعِشْرُونَ رَجُلًا",
+              "إِحْدَى وَعِشْرُونَ امْرَأَةً"
+            ],
+            [
+              "22",
+              "اِثْنَانِ وَعِشْرُونَ رَجُلًا",
+              "اِثْنَتَانِ وَعِشْرُونَ امْرَأَةً"
+            ],
+            [
+              "23",
+              "ثَلَاثَةٌ وَعِشْرُونَ رَجُلًا",
+              "ثَلَاثٌ وَعِشْرُونَ امْرَأَةً"
+            ],
+            [
+              "76",
+              "سِتَّةٌ وَسَبْعُونَ عَامًا",
+              "سِتٌّ وَسَبْعُونَ سَنَةً"
+            ],
+            [
+              "88",
+              "ثَمَانِيَةٌ وَثَمَانُونَ فِيلْمًا",
+              "ثَمَانٍ وَثَمَانُونَ صُورَةً"
+            ]
+          ],
+          "targetCols": [
+            1,
+            2
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The unit comes first, then <b>وَ</b>, then the ten. One and two agree with the noun; three to nine take the opposite gender, as on their own. The noun is singular with -an, as after eleven. After a preposition or as the object both parts change: <b>مَعَ ثَلَاثَةٍ وَعِشْرِينَ رَاكِبًا</b>, <b>اِشْتَرَيْنَا خَمْسَةً وَثَلَاثِينَ كِتَابًا</b>."
+        },
+        {
+          "t": "h",
+          "text": "How many, how old"
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "كَمْ صُورَةً اخْتَرْتُمْ؟ اِخْتَرْنَا سَبْعًا وَعِشْرِينَ صُورَةً.",
+              "en": "How many photos did you choose? We chose twenty-seven photos."
+            },
+            {
+              "x": "كَمْ فِيلْمًا فِي الصُّنْدُوقِ؟",
+              "en": "How many films are there in the box?"
+            },
+            {
+              "x": "كَمْ عُمْرُ جَدَّتِكِ؟ عُمْرُهَا سِتٌّ وَسَبْعُونَ سَنَةً.",
+              "en": "How old is your grandmother? (to a woman) She's seventy-six."
+            },
+            {
+              "x": "عُمْرُ جَدِّي خَمْسَةٌ وَثَمَانُونَ عَامًا.",
+              "en": "My grandfather is eighty-five."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "html": "After <b>كَمْ</b> the noun is singular with -an. For an age, <b>سَنَة</b> is feminine and <b>عَام</b> masculine, so the unit changes: <b>سِتٌّ وَسَبْعُونَ سَنَةً</b>, <b>سِتَّةٌ وَسَبْعُونَ عَامًا</b>."
+        },
+        {
+          "t": "h",
+          "text": "Dates"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>فِي الْحَادِيَ عَشَرَ مِنْ آبَ</i>: on the eleventh of August (in Jordan)",
+            "<i>فِي السَّابِعَ عَشَرَ مِنْ أَغُسْطُس</i>: on the seventeenth of August (in Egypt)",
+            "<i>فِي الْعِشْرِينَ مِنْ يُونْيُو</i>: on the twentieth of June",
+            "<i>فِي الثَّانِي وَالْعِشْرِينَ مِنْ أَبْرِيل</i>: on the twenty-second of April",
+            "<i>عَامَ أَلْفٍ وَتِسْعِمِئَةٍ وَأَرْبَعَةٍ وَسَبْعِينَ</i>: in 1974"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The day is an ordinal, then <b>مِنْ</b> and the month. From the twenty-first it is the ordinal of the unit, <b>وَ</b> and the ten: <b>الْحَادِي وَالْعِشْرُونَ</b>, <b>الثَّالِثُ وَالْعِشْرُونَ</b>; the twentieth and thirtieth are the tens with <b>الْ</b>. Jordan uses the Levantine months, Egypt the others. On a ticket a date is written in figures, <b>٢٢ / ٤ / ٢٠٢٧</b>, and read in words."
+        },
+        {
+          "t": "h",
+          "text": "The Hijri calendar"
+        },
+        {
+          "t": "table",
+          "head": [
+            "",
+            "Hijri month"
+          ],
+          "rows": [
+            [
+              "1",
+              "مُحَرَّم"
+            ],
+            [
+              "2",
+              "صَفَر"
+            ],
+            [
+              "3",
+              "رَبِيع الْأَوَّل"
+            ],
+            [
+              "4",
+              "رَبِيع الْآخِر"
+            ],
+            [
+              "5",
+              "جُمَادَى الْأُولَى"
+            ],
+            [
+              "6",
+              "جُمَادَى الْآخِرَة"
+            ],
+            [
+              "7",
+              "رَجَب"
+            ],
+            [
+              "8",
+              "شَعْبَان"
+            ],
+            [
+              "9",
+              "رَمَضَان"
+            ],
+            [
+              "10",
+              "شَوَّال"
+            ],
+            [
+              "11",
+              "ذُو الْقَعْدَة"
+            ],
+            [
+              "12",
+              "ذُو الْحِجَّة"
+            ]
+          ],
+          "targetCols": [
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "The Hijri calendar is lunar: each month begins with the new crescent, and the year is about eleven days shorter than the solar year, so Ramadan comes about eleven days earlier each year. Old receipts, newspapers and official letters give both dates, with <b>هـ</b> after a Hijri year and <b>م</b> after a Gregorian one: <b>١٧ أَغُسْطُس ١٩٧٤ م، الْمُوَافِق ٢٨ رَجَب ١٣٩٤ هـ</b>."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "يَبْدَأُ رَمَضَانُ مَعَ الْهِلَالِ.",
+              "en": "Ramadan begins with the new moon."
+            },
+            {
+              "x": "رَمَضَانُ شَهْرٌ قَمَرِيٌّ، فَلَا يَأْتِي فِي الْفَصْلِ نَفْسِهِ كُلَّ سَنَةٍ.",
+              "en": "Ramadan is a lunar month, so it doesn't come in the same season every year."
+            },
+            {
+              "x": "دَوَّنَ جَدِّي فِي سِجِلِّهِ التَّارِيخَيْنِ، الْهِجْرِيَّ وَالْمِيلَادِيَّ.",
+              "en": "My grandfather wrote both dates in his record book, the Hijri and the Gregorian."
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <b>عِشْرُونَ وَثَلَاثَةٌ</b> is wrong: <b>ثَلَاثَةٌ وَعِشْرُونَ</b>.<br><b>بَعْدَ عِشْرُونَ سَنَةً</b> is wrong: <b>بَعْدَ عِشْرِينَ سَنَةً</b>.<br><b>كَمْ صُوَرٍ</b> is wrong: <b>كَمْ صُورَةً</b>."
+        }
+      ],
+      "rules": [
+        "Tens: ـُونَ as the subject, ـِينَ after a preposition or as the object: بَعْدَ عِشْرِينَ سَنَةً",
+        "21 to 99: unit + وَ + ten; 3 to 9 opposite gender: ثَلَاثَةٌ وَعِشْرُونَ رَجُلًا, ثَلَاثٌ وَعِشْرُونَ امْرَأَةً",
+        "كَمْ + singular with -an: كَمْ صُورَةً؟ Age: عُمْرُهَا سِتٌّ وَسَبْعُونَ سَنَةً",
+        "Dates: فِي السَّابِعَ عَشَرَ مِنْ آبَ. Hijri year: هـ; Gregorian year: م"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "items": [
+            {
+              "q": "twenty-three men",
+              "options": [
+                "ثَلَاثٌ وَعِشْرُونَ رَجُلًا",
+                "ثَلَاثَةٌ وَعِشْرُونَ رَجُلًا",
+                "عِشْرُونَ وَثَلَاثَةُ رِجَالٍ"
+              ],
+              "answer": 1,
+              "why": "Unit first, opposite gender with a masculine noun, singular noun."
+            },
+            {
+              "q": "after thirty years",
+              "options": [
+                "بَعْدَ ثَلَاثِينَ سَنَةً",
+                "بَعْدَ ثَلَاثُونَ سَنَةً",
+                "بَعْدَ ثَلَاثِينَ سَنَوَاتٍ"
+              ],
+              "answer": 0,
+              "why": "After a preposition: ثَلَاثِينَ, then the singular سَنَةً."
+            },
+            {
+              "q": "How many films are there?",
+              "options": [
+                "كَمْ أَفْلَامٍ هُنَاكَ؟",
+                "كَمْ فِيلْمٌ هُنَاكَ؟",
+                "كَمْ فِيلْمًا هُنَاكَ؟"
+              ],
+              "answer": 2,
+              "why": "After كَمْ: singular with -an."
+            },
+            {
+              "q": "How old is the grandmother?",
+              "x": "عُمْرُ جَدَّتِي سِتٌّ وَسَبْعُونَ سَنَةً.",
+              "options": [
+                "Sixty-seven",
+                "Seventy-six",
+                "Seventy"
+              ],
+              "answer": 1,
+              "why": "سِتٌّ وَسَبْعُونَ = six and seventy."
+            },
+            {
+              "q": "When was the father born?",
+              "x": "وُلِدَ أَبِي فِي الْعِشْرِينَ مِنْ تَمُّوزَ.",
+              "options": [
+                "On the twentieth of July",
+                "On the second of July",
+                "On the twelfth of July"
+              ],
+              "answer": 0,
+              "why": "الْعِشْرِينَ = the twentieth; تَمُّوز = July."
+            },
+            {
+              "q": "When does Ramadan start this year?",
+              "x": "يَبْدَأُ رَمَضَانُ هٰذِهِ السَّنَةَ قَبْلَ مَوْعِدِهِ فِي السَّنَةِ الْمَاضِيَةِ بِأَحَدَ عَشَرَ يَوْمًا.",
+              "options": [
+                "Eleven days later than last year",
+                "On the same day as last year",
+                "Eleven days earlier than last year"
+              ],
+              "answer": 2,
+              "why": "قَبْلَ ... بِأَحَدَ عَشَرَ يَوْمًا = eleven days before."
+            },
+            {
+              "q": "What did the inspector write down?",
+              "x": "دَوَّنَ الْمُفَتِّشُ فِي سِجِلِّهِ أَرْبَعِينَ اسْمًا.",
+              "options": [
+                "Four names",
+                "Fourteen names",
+                "Forty names"
+              ],
+              "answer": 2,
+              "why": "أَرْبَعِينَ = forty."
+            },
+            {
+              "q": "You want to know how many tickets are booked. What do you ask?",
+              "options": [
+                "كَمْ تَذْكِرَةً مَحْجُوزَةً عِنْدَكُمْ؟",
+                "كَمْ تَذَاكِرُ مَحْجُوزَةٌ عِنْدَكُمْ؟",
+                "كَمِ التَّذْكِرَةُ الْمَحْجُوزَةُ عِنْدَكُمْ؟"
+              ],
+              "answer": 0,
+              "why": "كَمْ + singular with -an: كَمْ تَذْكِرَةً."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Numbers in words",
+          "help": "Write the number in brackets in words, in the right form. Where the brackets hold a noun, write the noun in the right form.",
+          "items": [
+            {
+              "q": "بَقِيَ فِي الْعَرَبَةِ ___ رَاكِبًا. (25)",
+              "x": "خَمْسَةٌ وَعِشْرُونَ",
+              "en": "Twenty-five passengers were left in the carriage.",
+              "why": "The subject: خَمْسَةٌ وَعِشْرُونَ; رَاكِب is masculine."
+            },
+            {
+              "q": "سَافَرْنَا مَعَ ___ طَالِبًا. (30)",
+              "x": "ثَلَاثِينَ",
+              "en": "We travelled with thirty students.",
+              "why": "After مَعَ: ثَلَاثِينَ."
+            },
+            {
+              "q": "عُمْرُ مُوسَى ___ سَنَةً. (75)",
+              "x": "خَمْسٌ وَسَبْعُونَ",
+              "en": "Musa is seventy-five.",
+              "why": "سَنَة is feminine: خَمْسٌ."
+            },
+            {
+              "q": "اِشْتَرَتِ الْمَدْرَسَةُ ___ تَذْكِرَةً. (42)",
+              "x": "اثْنَتَيْنِ وَأَرْبَعِينَ",
+              "en": "The school bought forty-two tickets.",
+              "why": "The object, a feminine noun: اثْنَتَيْنِ وَأَرْبَعِينَ."
+            },
+            {
+              "q": "كَمْ ___ فِي الدَّفْتَرِ؟ (صَفْحَة)",
+              "x": "صَفْحَةً",
+              "en": "How many pages are there in the notebook?",
+              "why": "After كَمْ: singular with -an."
+            },
+            {
+              "q": "فِي الصُّنْدُوقِ ___ فِيلْمًا. (43)",
+              "x": "ثَلَاثَةٌ وَأَرْبَعُونَ",
+              "en": "There are forty-three films in the box.",
+              "why": "فِيلْم is masculine: ثَلَاثَةٌ."
+            },
+            {
+              "q": "عِيدُ مِيلَادِي فِي ___ مِنْ آذَارَ. (the 21st)",
+              "x": "الْحَادِي وَالْعِشْرِينَ",
+              "en": "My birthday is on the twenty-first of March.",
+              "why": "After فِي: الْحَادِي وَالْعِشْرِينَ."
+            },
+            {
+              "q": "وَصَلَ الْقِطَارُ بَعْدَ ___ دَقِيقَةً. (50)",
+              "x": "خَمْسِينَ",
+              "en": "The train arrived fifty minutes later.",
+              "why": "After بَعْدَ: خَمْسِينَ."
+            },
+            {
+              "q": "وُلِدَتْ نَادِيَةُ عَامَ أَلْفٍ وَتِسْعِمِئَةٍ وَ___. (50)",
+              "x": "خَمْسِينَ",
+              "en": "Nadia was born in 1950.",
+              "why": "Inside the year, after عَامَ: خَمْسِينَ."
+            }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Put it right",
+          "help": "One mistake in each line.",
+          "items": [
+            {
+              "bad": "بَعْدَ عِشْرُونَ دَقِيقَةً وَصَلَ الْحَمَّالُ.",
+              "x": "بَعْدَ عِشْرِينَ دَقِيقَةً وَصَلَ الْحَمَّالُ.",
+              "alts": [
+                "وَصَلَ الْحَمَّالُ بَعْدَ عِشْرِينَ دَقِيقَةً."
+              ],
+              "en": "The porter came twenty minutes later.",
+              "why": "After بَعْدَ: عِشْرِينَ."
+            },
+            {
+              "bad": "فِي الْقِطَارِ عِشْرُونَ وَخَمْسَةٌ رَاكِبًا.",
+              "x": "فِي الْقِطَارِ خَمْسَةٌ وَعِشْرُونَ رَاكِبًا.",
+              "en": "There are twenty-five passengers on the train.",
+              "why": "The unit comes first."
+            },
+            {
+              "bad": "كَمْ أَيَّامٍ بَقِيتُمْ فِي الْقَاهِرَةِ؟",
+              "x": "كَمْ يَوْمًا بَقِيتُمْ فِي الْقَاهِرَةِ؟",
+              "en": "How many days did you stay in Cairo?",
+              "why": "After كَمْ: singular with -an."
+            },
+            {
+              "bad": "عِنْدَنَا ثَلَاثُونَ صُوَرًا لِلْمَعْرِضِ.",
+              "x": "عِنْدَنَا ثَلَاثُونَ صُورَةً لِلْمَعْرِضِ.",
+              "en": "We have thirty photos for the exhibition.",
+              "why": "After thirty the noun is singular."
+            },
+            {
+              "bad": "عُمْرُ جَدِّي ثَمَانُونَ سَنَوَاتٍ.",
+              "x": "عُمْرُ جَدِّي ثَمَانُونَ سَنَةً.",
+              "en": "My grandfather is eighty.",
+              "why": "After eighty the noun is singular: سَنَةً."
+            },
+            {
+              "bad": "قَرَأْتُ أَرْبَعُونَ صَفْحَةً أَمْسِ.",
+              "x": "قَرَأْتُ أَرْبَعِينَ صَفْحَةً أَمْسِ.",
+              "en": "I read forty pages yesterday.",
+              "why": "The object: أَرْبَعِينَ."
+            },
+            {
+              "bad": "فِي الصَّفِّ ثَلَاثَةٌ وَعِشْرُونَ طَالِبَةً.",
+              "x": "فِي الصَّفِّ ثَلَاثٌ وَعِشْرُونَ طَالِبَةً.",
+              "en": "There are twenty-three girls in the class.",
+              "why": "طَالِبَة is feminine: ثَلَاثٌ."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "help": "Type in Arabic letters. Vowel marks are never needed. Write the numbers in words.",
+          "items": [
+            {
+              "en": "How many photos did you choose? (to a woman)",
+              "x": "كَمْ صُورَةً اخْتَرْتِ؟",
+              "alts": [
+                "كَمْ صُورَةً اخْتَرْتِ أَنْتِ؟"
+              ],
+              "why": "كَمْ + صُورَةً; to a woman: اخْتَرْتِ."
+            },
+            {
+              "en": "We waited forty minutes.",
+              "x": "اِنْتَظَرْنَا أَرْبَعِينَ دَقِيقَةً.",
+              "alts": [
+                "نَحْنُ انْتَظَرْنَا أَرْبَعِينَ دَقِيقَةً."
+              ],
+              "why": "As an object of time: أَرْبَعِينَ."
+            },
+            {
+              "en": "My grandfather is eighty-two.",
+              "x": "عُمْرُ جَدِّي اثْنَانِ وَثَمَانُونَ عَامًا.",
+              "alts": [
+                "عُمْرُ جَدِّي اثْنَتَانِ وَثَمَانُونَ سَنَةً.",
+                "جَدِّي عُمْرُهُ اثْنَانِ وَثَمَانُونَ عَامًا.",
+                "جَدِّي عُمْرُهُ اثْنَتَانِ وَثَمَانُونَ سَنَةً."
+              ],
+              "why": "With عَام: اثْنَانِ; with سَنَة: اثْنَتَانِ."
+            },
+            {
+              "en": "There are twenty-one passengers in the carriage.",
+              "x": "فِي الْعَرَبَةِ وَاحِدٌ وَعِشْرُونَ رَاكِبًا.",
+              "alts": [
+                "هُنَاكَ وَاحِدٌ وَعِشْرُونَ رَاكِبًا فِي الْعَرَبَةِ."
+              ],
+              "why": "21 with a masculine noun: وَاحِدٌ وَعِشْرُونَ."
+            },
+            {
+              "en": "I was born on the seventeenth of August.",
+              "x": "وُلِدْتُ فِي السَّابِعَ عَشَرَ مِنْ آبَ.",
+              "alts": [
+                "وُلِدْتُ فِي السَّابِعَ عَشَرَ مِنْ أَغُسْطُس.",
+                "أَنَا وُلِدْتُ فِي السَّابِعَ عَشَرَ مِنْ آبَ.",
+                "أَنَا وُلِدْتُ فِي السَّابِعَ عَشَرَ مِنْ أَغُسْطُس."
+              ],
+              "why": "The day as an ordinal, then مِنْ and the month."
+            },
+            {
+              "en": "The notebook has sixty-four pages.",
+              "x": "فِي الدَّفْتَرِ أَرْبَعٌ وَسِتُّونَ صَفْحَةً.",
+              "alts": [
+                "لِلدَّفْتَرِ أَرْبَعٌ وَسِتُّونَ صَفْحَةً."
+              ],
+              "why": "صَفْحَة is feminine: أَرْبَعٌ."
+            },
+            {
+              "en": "We'll come back in thirty days.",
+              "x": "سَنَرْجِعُ بَعْدَ ثَلَاثِينَ يَوْمًا.",
+              "alts": [
+                "سَنَعُودُ بَعْدَ ثَلَاثِينَ يَوْمًا.",
+                "سَوْفَ نَرْجِعُ بَعْدَ ثَلَاثِينَ يَوْمًا.",
+                "سَوْفَ نَعُودُ بَعْدَ ثَلَاثِينَ يَوْمًا."
+              ],
+              "why": "After بَعْدَ: ثَلَاثِينَ."
+            },
+            {
+              "en": "Ramadan is a lunar month.",
+              "x": "رَمَضَانُ شَهْرٌ قَمَرِيٌّ.",
+              "alts": [
+                "شَهْرُ رَمَضَانَ شَهْرٌ قَمَرِيٌّ."
+              ],
+              "why": "قَمَرِيّ = lunar."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three or four sentences: your date of birth, the ages of two people in your family, and how many days are left until a date you are waiting for.",
+              "checks": [
+                {
+                  "label": "your birthday: وُلِدْتُ or عِيدُ مِيلَادِي",
+                  "type": "contains",
+                  "any": [
+                    "وُلِدْتُ",
+                    "وَوُلِدْتُ",
+                    "مِيلَادِي"
+                  ]
+                },
+                {
+                  "label": "a number from 20 to 99",
+                  "type": "contains",
+                  "any": [
+                    "عِشْرُونَ",
+                    "عِشْرِينَ",
+                    "وَعِشْرُونَ",
+                    "وَعِشْرِينَ",
+                    "ثَلَاثُونَ",
+                    "ثَلَاثِينَ",
+                    "وَثَلَاثُونَ",
+                    "وَثَلَاثِينَ",
+                    "أَرْبَعُونَ",
+                    "أَرْبَعِينَ",
+                    "وَأَرْبَعُونَ",
+                    "وَأَرْبَعِينَ",
+                    "خَمْسُونَ",
+                    "خَمْسِينَ",
+                    "وَخَمْسُونَ",
+                    "وَخَمْسِينَ",
+                    "سِتُّونَ",
+                    "سِتِّينَ",
+                    "وَسِتُّونَ",
+                    "وَسِتِّينَ",
+                    "سَبْعُونَ",
+                    "سَبْعِينَ",
+                    "وَسَبْعُونَ",
+                    "وَسَبْعِينَ",
+                    "ثَمَانُونَ",
+                    "ثَمَانِينَ",
+                    "وَثَمَانُونَ",
+                    "وَثَمَانِينَ",
+                    "تِسْعُونَ",
+                    "تِسْعِينَ",
+                    "وَتِسْعُونَ",
+                    "وَتِسْعِينَ"
+                  ]
+                },
+                {
+                  "label": "at least 20 words",
+                  "type": "minWords",
+                  "n": 20
+                }
+              ],
+              "model": "وُلِدْتُ فِي الثَّالِثِ وَالْعِشْرِينَ مِنْ تِشْرِينَ الثَّانِي. عُمْرُ أُمِّي اثْنَتَانِ وَسِتُّونَ سَنَةً، وَعُمْرُ أَخِي الصَّغِيرِ تِسْعٌ وَعِشْرُونَ سَنَةً. بَعْدَ سِتَّةٍ وَعِشْرِينَ يَوْمًا سَأُسَافِرُ إِلَى عَمَّانَ لِأَوَّلِ مَرَّةٍ، وَأَنَا أَعُدُّ الْأَيَّامَ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-14-l3",
+      "title": "The train to Alexandria",
+      "canDo": "Buy a train ticket, read a timetable, follow announcements, sort out a seat, and say what you see from the window.",
+      "intro": "Phrases for a train journey in Egypt: buying a ticket, the words of a timetable and of announcements, a problem with a seat, and what you see from the window between Cairo and Alexandria.",
+      "words": [
+        {
+          "x": "مُتَجَاوِر",
+          "en": "side by side, next to each other"
+        },
+        {
+          "x": "مُتَّجِه إِلَى",
+          "en": "bound for, heading for"
+        },
+        {
+          "x": "دِلْتَا",
+          "g": "f",
+          "en": "delta"
+        },
+        {
+          "x": "النِّيل",
+          "en": "the Nile"
+        },
+        {
+          "x": "تُرْعَة",
+          "pl": "تُرَع",
+          "en": "canal (in Egypt)"
+        },
+        {
+          "x": "نَهْر",
+          "pl": "أَنْهَار",
+          "en": "river"
+        },
+        {
+          "x": "ضِفَّة",
+          "pl": "ضِفَاف",
+          "en": "bank (of a river or canal)"
+        },
+        {
+          "x": "رِيف",
+          "pl": "أَرْيَاف",
+          "en": "countryside"
+        },
+        {
+          "x": "خُضْرَة",
+          "en": "greenery"
+        },
+        {
+          "x": "طَمْي",
+          "en": "silt (of the Nile)"
+        },
+        {
+          "x": "بُرْج",
+          "pl": "أَبْرَاج",
+          "en": "tower; بُرْجُ حَمَامٍ: dovecote"
+        },
+        {
+          "x": "قَصَب",
+          "en": "(sugar) cane"
+        },
+        {
+          "x": "نَخِيل",
+          "en": "palm trees (coll.)"
+        },
+        {
+          "x": "جَامُوسَة",
+          "pl": "جَوَامِيس",
+          "en": "water buffalo"
+        },
+        {
+          "x": "خِصْب",
+          "en": "fertility (of land)"
+        },
+        {
+          "x": "تَكْيِيف",
+          "en": "air conditioning"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "At the ticket window"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "تَذْكِرَتَانِ إِلَى الْإِسْكَنْدَرِيَّةِ، مِنْ فَضْلِكَ.",
+              "Two tickets to Alexandria, please."
+            ],
+            [
+              "ذَهَابًا فَقَطْ أَمْ ذَهَابًا وَإِيَابًا؟",
+              "One way or return?"
+            ],
+            [
+              "فِي الدَّرَجَةِ الْأُولَى أَمِ الثَّانِيَةِ؟",
+              "First class or second?"
+            ],
+            [
+              "أُرِيدُ مَقْعَدَيْنِ مُتَجَاوِرَيْنِ.",
+              "I'd like two seats next to each other."
+            ],
+            [
+              "بِكَمِ التَّذْكِرَةُ؟ بِخَمْسَةٍ وَتِسْعِينَ جُنَيْهًا.",
+              "How much is the ticket? Ninety-five pounds."
+            ],
+            [
+              "مِنْ أَيِّ رَصِيفٍ يَخْرُجُ الْقِطَارُ؟",
+              "Which platform does the train leave from?"
+            ],
+            [
+              "مَتَى يَصِلُ الْقِطَارُ إِلَى مَحَطَّةِ مِصْرَ؟",
+              "When does the train get to Misr station?"
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "On its own, <b>تَذْكِرَتَانِ</b> is the subject form; after <b>أُرِيدُ</b> it is the object: <b>أُرِيدُ تَذْكِرَتَيْنِ</b>. Egyptian money is the <b>جُنَيْه</b> (pl. <b>جُنَيْهَات</b>), a hundred piastres; above ten it is singular: <b>خَمْسَةَ عَشَرَ جُنَيْهًا</b>, <b>سِتُّونَ جُنَيْهًا</b>. The main station in Cairo is <b>مَحَطَّةُ رَمْسِيسَ</b>, the one in Alexandria <b>مَحَطَّةُ مِصْرَ</b>."
+        },
+        {
+          "t": "h",
+          "text": "A timetable"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>الْقِيَامُ</i>: departure",
+            "<i>الْوُصُولُ</i>: arrival",
+            "<i>رَقْمُ الْقِطَارِ</i>: train number",
+            "<i>الرَّصِيفُ</i>: platform",
+            "<i>الدَّرَجَةُ</i>: class",
+            "<i>مَا عَدَا يَوْمَ الْجُمُعَةِ</i>: except Fridays"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Timetables and tickets are printed without marks and with figures. <b>١٠:٣٠</b> is read <b>السَّاعَةُ الْعَاشِرَةُ وَالنِّصْفُ</b>."
+        },
+        {
+          "t": "h",
+          "text": "Announcements"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "يُرْجَى مِنَ السَّادَةِ الرُّكَّابِ ...",
+              "Passengers are requested ..."
+            ],
+            [
+              "الْقِطَارُ الْمُتَّجِهُ إِلَى الْإِسْكَنْدَرِيَّةِ",
+              "the train for Alexandria"
+            ],
+            [
+              "تَأَخَّرَ الْقِطَارُ عِشْرِينَ دَقِيقَةً.",
+              "The train is twenty minutes late."
+            ],
+            [
+              "أُلْغِيَ الْقِطَارُ.",
+              "The train has been cancelled."
+            ],
+            [
+              "نَعْتَذِرُ عَنِ التَّأْخِيرِ.",
+              "We apologise for the delay."
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<b>أُلْغِيَ</b> is a passive you only need to understand. With <b>تَأَخَّرَ</b> the time follows with -an: <b>تَأَخَّرَ سَاعَةً</b>, an hour late."
+        },
+        {
+          "t": "h",
+          "text": "A problem with a seat"
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "عَفْوًا، هٰذَا مَقْعَدِي، رَقْمُ ثَلَاثَةٍ وَعِشْرِينَ.",
+              "en": "Excuse me, this is my seat, number twenty-three."
+            },
+            {
+              "x": "هَلْ هٰذَا الْمَقْعَدُ فَارِغٌ؟",
+              "en": "Is this seat free?"
+            },
+            {
+              "x": "تَذْكِرَتُكَ لِيَوْمِ الْغَدِ.",
+              "en": "Your ticket is for tomorrow. (to a man)"
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "From the window"
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "بَيْنَ الْقَاهِرَةِ وَالْإِسْكَنْدَرِيَّةِ يَمُرُّ الْقِطَارُ فِي دِلْتَا النِّيلِ.",
+              "en": "Between Cairo and Alexandria the train goes through the Nile delta."
+            },
+            {
+              "x": "عَلَى ضِفَّةِ التُّرْعَةِ نَخِيلٌ وَجَوَامِيسُ.",
+              "en": "On the bank of the canal there are palm trees and water buffalo."
+            },
+            {
+              "x": "فِي الرِّيفِ حُقُولٌ خَضْرَاءُ وَقُرًى صَغِيرَةٌ.",
+              "en": "In the countryside there are green fields and small villages."
+            },
+            {
+              "x": "كَانَ طَمْيُ النِّيلِ سَبَبَ خِصْبِ الْأَرْضِ.",
+              "en": "The Nile's silt was what made the land fertile."
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <b>خَمْسَةَ عَشَرَ جُنَيْهَاتٍ</b> is wrong: <b>خَمْسَةَ عَشَرَ جُنَيْهًا</b>.<br><b>أُرِيدُ تَذْكِرَتَانِ</b> is wrong: <b>أُرِيدُ تَذْكِرَتَيْنِ</b>."
+        }
+      ],
+      "rules": [
+        "Buying: تَذْكِرَتَانِ إِلَى ...، مِنْ فَضْلِكَ; as the object أُرِيدُ تَذْكِرَتَيْنِ; ذَهَابًا فَقَطْ أَمْ ذَهَابًا وَإِيَابًا؟",
+        "Timetable: الْقِيَامُ, الْوُصُولُ, رَقْمُ الْقِطَارِ, الرَّصِيفُ. Late: تَأَخَّرَ الْقِطَارُ عِشْرِينَ دَقِيقَةً",
+        "Egypt: جُنَيْه, above ten جُنَيْهًا; مَحَطَّةُ رَمْسِيسَ in Cairo, مَحَطَّةُ مِصْرَ in Alexandria"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say?",
+          "items": [
+            {
+              "q": "You want two first-class tickets to Alexandria. What do you say?",
+              "options": [
+                "تَذْكِرَتَانِ إِلَى الْإِسْكَنْدَرِيَّةِ فِي الدَّرَجَةِ الْأُولَى، مِنْ فَضْلِكَ.",
+                "تَذْكِرَتَانِ مِنَ الْإِسْكَنْدَرِيَّةِ فِي الدَّرَجَةِ الْأُولَى، مِنْ فَضْلِكَ.",
+                "تَذْكِرَةٌ إِلَى الْإِسْكَنْدَرِيَّةِ فِي الدَّرَجَةِ الثَّانِيَةِ، مِنْ فَضْلِكَ."
+              ],
+              "answer": 0,
+              "why": "إِلَى = to; الدَّرَجَةُ الْأُولَى = first class."
+            },
+            {
+              "q": "Someone is sitting in your seat. What do you say?",
+              "options": [
+                "هَلْ هٰذَا الْمَقْعَدُ فَارِغٌ؟",
+                "عَفْوًا، هٰذَا مَقْعَدِي.",
+                "أُرِيدُ مَقْعَدَيْنِ مُتَجَاوِرَيْنِ."
+              ],
+              "answer": 1,
+              "why": "عَفْوًا، هٰذَا مَقْعَدِي = excuse me, this is my seat."
+            },
+            {
+              "q": "The clerk asks ذَهَابًا فَقَطْ أَمْ ذَهَابًا وَإِيَابًا؟ You are coming back on Sunday. What do you say?",
+              "options": [
+                "ذَهَابًا فَقَطْ.",
+                "فِي الدَّرَجَةِ الْأُولَى.",
+                "ذَهَابًا وَإِيَابًا، مِنْ فَضْلِكَ."
+              ],
+              "answer": 2,
+              "why": "A return: ذَهَابًا وَإِيَابًا."
+            },
+            {
+              "q": "What are passengers asked to do?",
+              "x": "يُرْجَى مِنَ السَّادَةِ الرُّكَّابِ الذَّهَابُ إِلَى الرَّصِيفِ رَقْمِ تِسْعَةٍ.",
+              "options": [
+                "Wait for the next train",
+                "Go to platform nine",
+                "Show their tickets"
+              ],
+              "answer": 1,
+              "why": "الذَّهَابُ إِلَى الرَّصِيفِ = going to the platform."
+            },
+            {
+              "q": "What has happened to the five o'clock train?",
+              "x": "أُلْغِيَ قِطَارُ السَّاعَةِ الْخَامِسَةِ إِلَى الْإِسْكَنْدَرِيَّةِ.",
+              "options": [
+                "It has been cancelled.",
+                "It is late.",
+                "It has changed platform."
+              ],
+              "answer": 0,
+              "why": "أُلْغِيَ = it has been cancelled."
+            },
+            {
+              "q": "How late is the train?",
+              "x": "تَأَخَّرَ الْقِطَارُ الْمُتَّجِهُ إِلَى الْقَاهِرَةِ خَمْسًا وَثَلَاثِينَ دَقِيقَةً.",
+              "options": [
+                "Thirty minutes",
+                "Fifty-three minutes",
+                "Thirty-five minutes"
+              ],
+              "answer": 2,
+              "why": "خَمْسًا وَثَلَاثِينَ = five and thirty."
+            },
+            {
+              "q": "What grows on the banks of the canal?",
+              "x": "عَلَى ضِفَّتَيِ التُّرْعَةِ نَخِيلٌ وَقَصَبٌ.",
+              "options": [
+                "Palm trees and cane",
+                "Wheat and rice",
+                "Orange trees and palms"
+              ],
+              "answer": 0,
+              "why": "نَخِيل = palm trees; قَصَب = cane."
+            },
+            {
+              "q": "How much is the ticket?",
+              "x": "التَّذْكِرَةُ بِخَمْسَةٍ وَتِسْعِينَ جُنَيْهًا.",
+              "options": [
+                "Fifty-nine pounds",
+                "Ninety-five pounds",
+                "Fifteen pounds"
+              ],
+              "answer": 1,
+              "why": "خَمْسَة وَتِسْعُونَ = five and ninety."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Words for the journey",
+          "help": "Write the word that fits. The English helps.",
+          "items": [
+            {
+              "q": "أُرِيدُ مَقْعَدَيْنِ ___، مِنْ فَضْلِكَ.",
+              "x": "مُتَجَاوِرَيْنِ",
+              "en": "I'd like two seats next to each other, please.",
+              "why": "The adjective follows the dual object: مُتَجَاوِرَيْنِ."
+            },
+            {
+              "q": "الْقِطَارُ ___ إِلَى الْإِسْكَنْدَرِيَّةِ عَلَى الرَّصِيفِ الْخَامِسِ.",
+              "x": "الْمُتَّجِهُ",
+              "en": "The train for Alexandria is on platform five.",
+              "why": "مُتَّجِه إِلَى = bound for."
+            },
+            {
+              "q": "اِشْتَرَيْتُ تَذْكِرَةَ ذَهَابٍ وَ___.",
+              "x": "إِيَابٍ",
+              "en": "I bought a return ticket.",
+              "why": "ذَهَاب وَإِيَاب = there and back."
+            },
+            {
+              "q": "مَرَّ الْقِطَارُ بِجَانِبِ ___ طَوِيلَةٍ.",
+              "x": "تُرْعَةٍ",
+              "en": "The train went past a long canal.",
+              "why": "تُرْعَة = canal."
+            },
+            {
+              "q": "كَانَتِ ___ تَشْرَبُ مِنَ النَّهْرِ.",
+              "x": "الْجَامُوسَةُ",
+              "en": "The water buffalo was drinking from the river.",
+              "why": "جَامُوسَة = water buffalo."
+            },
+            {
+              "q": "نَزَلْنَا مِنَ الْقِطَارِ فِي مَحَطَّةِ ___ فِي الْإِسْكَنْدَرِيَّةِ.",
+              "x": "مِصْرَ",
+              "en": "We got off the train at Misr station in Alexandria.",
+              "why": "The Alexandria station is مَحَطَّةُ مِصْرَ."
+            },
+            {
+              "q": "الْعَرَبَةُ حَارَّةٌ جِدًّا لِأَنَّ ___ لَا يَعْمَلُ.",
+              "x": "التَّكْيِيفَ",
+              "en": "The carriage is very hot, because the air conditioning isn't working.",
+              "why": "تَكْيِيف = air conditioning."
+            },
+            {
+              "q": "عَلَى ___ النَّهْرِ بُيُوتٌ قَدِيمَةٌ.",
+              "x": "ضِفَّةِ",
+              "alts": [
+                "ضِفَافِ"
+              ],
+              "en": "There are old houses on the river bank.",
+              "why": "ضِفَّة = bank (of a river)."
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "The delta",
+          "items": [
+            {
+              "x": "تُرْعَة",
+              "en": "a canal"
+            },
+            {
+              "x": "ضِفَّة",
+              "en": "a bank (of a river)"
+            },
+            {
+              "x": "جَامُوسَة",
+              "en": "a water buffalo"
+            },
+            {
+              "x": "نَخِيل",
+              "en": "palm trees"
+            },
+            {
+              "x": "قَصَب",
+              "en": "sugar cane"
+            },
+            {
+              "x": "رِيف",
+              "en": "the countryside"
+            },
+            {
+              "x": "بُرْجُ حَمَامٍ",
+              "en": "a dovecote"
+            },
+            {
+              "x": "طَمْي",
+              "en": "silt"
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Into Arabic: my father's trip",
+          "help": "One short story, line by line. Type in Arabic letters. Vowel marks are never needed. Numbers may be in words or figures.",
+          "items": [
+            {
+              "en": "Last year my father and I went to Alexandria by train.",
+              "x": "فِي السَّنَةِ الْمَاضِيَةِ سَافَرْتُ مَعَ أَبِي إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ.",
+              "alts": [
+                "سَافَرْتُ مَعَ أَبِي إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ فِي السَّنَةِ الْمَاضِيَةِ.",
+                "فِي السَّنَةِ الْمَاضِيَةِ ذَهَبْتُ مَعَ أَبِي إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ.",
+                "ذَهَبْتُ مَعَ أَبِي إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ فِي السَّنَةِ الْمَاضِيَةِ.",
+                "فِي الْعَامِ الْمَاضِي سَافَرْتُ مَعَ أَبِي إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ.",
+                "فِي السَّنَةِ الْمَاضِيَةِ سَافَرْتُ أَنَا وَأَبِي إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ.",
+                "فِي السَّنَةِ الْمَاضِيَةِ سَافَرْنَا أَنَا وَأَبِي إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ."
+              ],
+              "why": "بِالْقِطَارِ = by train."
+            },
+            {
+              "en": "At the window I asked for two seats next to each other.",
+              "x": "طَلَبْتُ عِنْدَ الشُّبَّاكِ مَقْعَدَيْنِ مُتَجَاوِرَيْنِ.",
+              "alts": [
+                "عِنْدَ الشُّبَّاكِ طَلَبْتُ مَقْعَدَيْنِ مُتَجَاوِرَيْنِ.",
+                "طَلَبْتُ مَقْعَدَيْنِ مُتَجَاوِرَيْنِ عِنْدَ الشُّبَّاكِ.",
+                "عِنْدَ الشُّبَّاكِ طَلَبْتُ مَقْعَدَيْنِ بِجَانِبِ بَعْضِهِمَا."
+              ],
+              "why": "The object, dual: مَقْعَدَيْنِ مُتَجَاوِرَيْنِ."
+            },
+            {
+              "en": "Each ticket cost ninety pounds.",
+              "x": "كَانَ ثَمَنُ كُلِّ تَذْكِرَةٍ تِسْعِينَ جُنَيْهًا.",
+              "alts": [
+                "ثَمَنُ كُلِّ تَذْكِرَةٍ تِسْعُونَ جُنَيْهًا.",
+                "كَانَتْ كُلُّ تَذْكِرَةٍ بِتِسْعِينَ جُنَيْهًا.",
+                "كُلُّ تَذْكِرَةٍ بِتِسْعِينَ جُنَيْهًا.",
+                "كَانَ ثَمَنُ كُلِّ تَذْكِرَةٍ ٩٠ جُنَيْهًا.",
+                "كَانَ ثَمَنُ كُلِّ تَذْكِرَةٍ 90 جُنَيْهًا."
+              ],
+              "why": "After كَانَ the price takes -ين: تِسْعِينَ جُنَيْهًا."
+            },
+            {
+              "en": "The train was thirty-five minutes late.",
+              "x": "تَأَخَّرَ الْقِطَارُ خَمْسًا وَثَلَاثِينَ دَقِيقَةً.",
+              "alts": [
+                "الْقِطَارُ تَأَخَّرَ خَمْسًا وَثَلَاثِينَ دَقِيقَةً.",
+                "تَأَخَّرَ الْقِطَارُ ٣٥ دَقِيقَةً.",
+                "تَأَخَّرَ الْقِطَارُ 35 دَقِيقَةً."
+              ],
+              "why": "دَقِيقَة is feminine: خَمْسًا; time after تَأَخَّرَ: -an and ـِينَ."
+            },
+            {
+              "en": "A man was sitting in my seat, but his ticket was for the next day.",
+              "x": "كَانَ رَجُلٌ يَجْلِسُ فِي مَقْعَدِي، لٰكِنَّ تَذْكِرَتَهُ كَانَتْ لِلْيَوْمِ التَّالِي.",
+              "alts": [
+                "كَانَ رَجُلٌ جَالِسًا فِي مَقْعَدِي، لٰكِنَّ تَذْكِرَتَهُ كَانَتْ لِلْيَوْمِ التَّالِي.",
+                "كَانَ رَجُلٌ يَجْلِسُ فِي مَقْعَدِي، وَلٰكِنَّ تَذْكِرَتَهُ كَانَتْ لِلْيَوْمِ التَّالِي.",
+                "كَانَ رَجُلٌ يَجْلِسُ فِي مَقْعَدِي، لٰكِنْ كَانَتْ تَذْكِرَتُهُ لِلْيَوْمِ التَّالِي.",
+                "كَانَ رَجُلٌ يَجْلِسُ فِي مَقْعَدِي، لٰكِنَّ تَذْكِرَتَهُ كَانَتْ لِلْيَوْمِ الثَّانِي."
+              ],
+              "why": "After لٰكِنَّ the noun takes -a: تَذْكِرَتَهُ."
+            },
+            {
+              "en": "From the window we saw canals, palm trees and green fields.",
+              "x": "مِنَ النَّافِذَةِ رَأَيْنَا تُرَعًا وَنَخِيلًا وَحُقُولًا خَضْرَاءَ.",
+              "alts": [
+                "رَأَيْنَا مِنَ النَّافِذَةِ تُرَعًا وَنَخِيلًا وَحُقُولًا خَضْرَاءَ.",
+                "مِنَ الشُّبَّاكِ رَأَيْنَا تُرَعًا وَنَخِيلًا وَحُقُولًا خَضْرَاءَ.",
+                "رَأَيْنَا مِنَ الشُّبَّاكِ تُرَعًا وَنَخِيلًا وَحُقُولًا خَضْرَاءَ."
+              ],
+              "why": "Objects with -an; وَ before each one."
+            },
+            {
+              "en": "We arrived at Misr station at a quarter past one.",
+              "x": "وَصَلْنَا إِلَى مَحَطَّةِ مِصْرَ فِي السَّاعَةِ الْوَاحِدَةِ وَالرُّبْعِ.",
+              "alts": [
+                "وَصَلْنَا مَحَطَّةَ مِصْرَ فِي السَّاعَةِ الْوَاحِدَةِ وَالرُّبْعِ.",
+                "فِي السَّاعَةِ الْوَاحِدَةِ وَالرُّبْعِ وَصَلْنَا إِلَى مَحَطَّةِ مِصْرَ.",
+                "وَصَلْنَا إِلَى مَحَطَّةِ مِصْرَ السَّاعَةَ الْوَاحِدَةَ وَالرُّبْعَ."
+              ],
+              "why": "وَصَلَ إِلَى; the time: السَّاعَةُ الْوَاحِدَةُ وَالرُّبْعُ."
+            }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line. These points come from earlier units.",
+          "items": [
+            {
+              "bad": "لَمْ يَبْقَ فِي الصُّنْدُوقِ إِلَّا فِيلْمًا وَاحِدًا.",
+              "x": "لَمْ يَبْقَ فِي الصُّنْدُوقِ إِلَّا فِيلْمٌ وَاحِدٌ.",
+              "en": "Only one film was left in the box.",
+              "why": "After a negative the noun keeps its own case; here it is the subject: no alif."
+            },
+            {
+              "bad": "وَصَلَ كُلُّ الرُّكَّابِ إِلَّا وَاحِدٌ.",
+              "x": "وَصَلَ كُلُّ الرُّكَّابِ إِلَّا وَاحِدًا.",
+              "en": "All the passengers arrived except one.",
+              "why": "Except, in a sentence with no negative: -an, وَاحِدًا."
+            },
+            {
+              "bad": "قَبْلَ يَقُومُ الْقِطَارُ اشْتَرَيْتُ الْمَاءَ.",
+              "x": "قَبْلَ قِيَامِ الْقِطَارِ اشْتَرَيْتُ الْمَاءَ.",
+              "alts": [
+                "قَبْلَ أَنْ يَقُومَ الْقِطَارُ اشْتَرَيْتُ الْمَاءَ.",
+                "اِشْتَرَيْتُ الْمَاءَ قَبْلَ قِيَامِ الْقِطَارِ.",
+                "اِشْتَرَيْتُ الْمَاءَ قَبْلَ أَنْ يَقُومَ الْقِطَارُ."
+              ],
+              "en": "I bought water before the train left.",
+              "why": "قَبْلَ + maṣdar, or قَبْلَ أَنْ + verb."
+            },
+            {
+              "bad": "أُرِيدُ تَذْكِرَتَانِ إِلَى أَسْوَانَ.",
+              "x": "أُرِيدُ تَذْكِرَتَيْنِ إِلَى أَسْوَانَ.",
+              "en": "I'd like two tickets to Aswan.",
+              "why": "The object: تَذْكِرَتَيْنِ."
+            },
+            {
+              "bad": "رَأَيْتُ ثَلَاثَةَ سَيِّدَاتٍ فِي الْعَرَبَةِ.",
+              "x": "رَأَيْتُ ثَلَاثَ سَيِّدَاتٍ فِي الْعَرَبَةِ.",
+              "en": "I saw three women in the carriage.",
+              "why": "سَيِّدَة is feminine: ثَلَاثَ."
+            },
+            {
+              "bad": "اِشْتَرَتِ الْمَدْرَسَةُ مِئَةَ تَذَاكِرَ.",
+              "x": "اِشْتَرَتِ الْمَدْرَسَةُ مِئَةَ تَذْكِرَةٍ.",
+              "en": "The school bought a hundred tickets.",
+              "why": "After مِئَة the noun is singular: تَذْكِرَةٍ."
+            },
+            {
+              "bad": "بَعْدَ الْوُصُولِ الْقِطَارِ نَزَلَ الْجَمِيعُ.",
+              "x": "بَعْدَ وُصُولِ الْقِطَارِ نَزَلَ الْجَمِيعُ.",
+              "en": "After the train arrived everyone got off.",
+              "why": "The maṣdar with its doer is an iḍāfa: no الْ on وُصُول."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three or four sentences about a train or bus journey you have made: from where to where, the ticket and its price, how long it took, and what you saw from the window.",
+              "checks": [
+                {
+                  "label": "the train or the bus",
+                  "type": "contains",
+                  "any": [
+                    "الْقِطَارَ",
+                    "الْقِطَارِ",
+                    "الْقِطَارُ",
+                    "بِالْقِطَارِ",
+                    "قِطَارٍ",
+                    "الْحَافِلَةَ",
+                    "الْحَافِلَةِ",
+                    "الْحَافِلَةُ",
+                    "بِالْحَافِلَةِ",
+                    "حَافِلَةٍ"
+                  ]
+                },
+                {
+                  "label": "a ticket: تَذْكِرَة",
+                  "type": "contains",
+                  "any": [
+                    "تَذْكِرَةَ",
+                    "تَذْكِرَةً",
+                    "تَذْكِرَةُ",
+                    "التَّذْكِرَةَ",
+                    "التَّذْكِرَةُ",
+                    "تَذْكِرَتِي",
+                    "تَذْكِرَتَيْنِ",
+                    "تَذَاكِرَ"
+                  ]
+                },
+                {
+                  "label": "at least 25 words",
+                  "type": "minWords",
+                  "n": 25
+                }
+              ],
+              "model": "فِي الصَّيْفِ الْمَاضِي سَافَرْتُ بِالْقِطَارِ مِنْ لَنْدَنَ إِلَى إِدِنْبُرَة. اِشْتَرَيْتُ تَذْكِرَةَ ذَهَابٍ وَإِيَابٍ بِخَمْسَةٍ وَسَبْعِينَ جُنَيْهًا إِسْتِرْلِينِيًّا. كَانَتِ الرِّحْلَةُ أَرْبَعَ سَاعَاتٍ وَنِصْفًا، وَمِنَ النَّافِذَةِ رَأَيْتُ حُقُولًا خَضْرَاءَ وَقُرًى صَغِيرَةً، ثُمَّ الْبَحْرَ قَبْلَ الْوُصُولِ بِسَاعَةٍ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b1-14-s1",
+      "title": "Page thirty-three",
+      "band": "B1",
+      "recap": "In as-Salt, Nora and Layla opened the trunk: drawings, letters from Ramzi, a chess set with one knight missing, and an envelope in Musa's hand, never sent, addressed only to the Corniche in Alexandria. In Alexandria Dina recorded her grandmother's life. Then Musa gave Nora the Alexandria notebook he had said he had lost, and asked her to read it to him.",
+      "cast": [
+        [
+          "Nora",
+          "engineer from Leeds, in Rana's survey office"
+        ],
+        [
+          "Musa",
+          "the old map maker, 75, at his sister Layla's in as-Salt"
+        ],
+        [
+          "Dina",
+          "nurse in Amman, from Alexandria"
+        ],
+        [
+          "Nadia",
+          "Dina's grandmother, the photographer, 76"
+        ],
+        [
+          "Ahmad",
+          "Dina's brother"
+        ]
+      ],
+      "keep": [
+        "مَطْوِيَّةٌ",
+        "يُصَحِّحُ",
+        "يَعُدُّهَا",
+        "رَكِبَتَا",
+        "تَعُدُّ",
+        "وَصَفَتْ"
+      ],
+      "gloss": [
+        {
+          "x": "يُصَحِّحُ",
+          "en": "corrects (II)"
+        },
+        {
+          "x": "مَطْوِيَّةٌ نِصْفَيْنِ",
+          "en": "folded in half"
+        },
+        {
+          "x": "خَتْم",
+          "en": "stamp (printed on paper)"
+        },
+        {
+          "x": "تَضَعُهُ",
+          "en": "she put it, she would put it"
+        },
+        {
+          "x": "رَكِبَتَا",
+          "en": "the two of them took (a train), dual of رَكِبَتْ"
+        },
+        {
+          "x": "بِأَدَبٍ",
+          "en": "politely"
+        },
+        {
+          "x": "أَسَابِيع",
+          "en": "weeks (plural of أُسْبُوع)"
+        },
+        {
+          "x": "طِفْلٌ عَلَى ظَهْرِهَا",
+          "en": "a child on its back"
+        },
+        {
+          "x": "مُدَّةً طَوِيلَةً",
+          "en": "for a long time"
+        },
+        {
+          "x": "لَمْ نُنْهِ",
+          "en": "we didn't finish (IV, after لَمْ)"
+        },
+        {
+          "x": "رُؤُوس",
+          "en": "heads (plural of رَأْس)"
+        }
+      ],
+      "paras": [
+        [
+          {
+            "x": "قَرَأَتْ نُورَا دَفْتَرَ الْإِسْكَنْدَرِيَّةِ لِمُوسَى عَلَى شُرْفَةِ لَيْلَى، صَفْحَةً بَعْدَ صَفْحَةٍ.",
+            "en": "Nora read the Alexandria notebook to Musa on Layla's balcony, page after page."
+          },
+          {
+            "x": "فِي الدَّفْتَرِ أَرْبَعٌ وَسِتُّونَ صَفْحَةً، وَعَلَيْهَا الْكُورْنِيشُ كُلُّهُ كَمَا كَانَ فِي صَيْفِ عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَأَرْبَعَةٍ وَسَبْعِينَ: مَقْهًى بَعْدَ مَقْهًى، وَتَحْتَ كُلِّ مَقْهًى سِعْرُ الشَّايِ فِيهِ.",
+            "en": "The notebook has sixty-four pages, and on them is the whole Corniche as it was in the summer of 1974: café after café, and under each café the price of tea there."
+          },
+          {
+            "x": "كَانَ مُوسَى يَسْمَعُ، وَأَحْيَانًا يُصَحِّحُ: «لَا، كَانَتْ فِي هٰذَا الْمَقْهَى أَرْبَعَ عَشْرَةَ طَاوِلَةً، لَا ثَلَاثَ عَشْرَةَ. رَمْزِي كَانَ يَعُدُّهَا كُلَّ مَسَاءٍ.»",
+            "en": "Musa listened, and now and then he corrected her: «No, this café had fourteen tables, not thirteen. Ramzi used to count them every evening.»"
+          },
+          {
+            "x": "وَفِي الصَّفْحَةِ الْعِشْرِينَ ضَحِكَ: «هُنَا شَرِبْنَا اثْنَيْ عَشَرَ كُوبًا مِنَ الشَّايِ فِي لَيْلَةٍ وَاحِدَةٍ، وَلَمْ نُنْهِ اللُّعْبَةَ.»",
+            "en": "And at page twenty he laughed: «Here we drank twelve cups of tea in one night, and didn't finish the game.»"
+          }
+        ],
+        [
+          {
+            "x": "فِي الصَّفْحَةِ الثَّالِثَةِ وَالثَّلَاثِينَ كَانَتْ صُورَةٌ مَطْوِيَّةٌ نِصْفَيْنِ.",
+            "en": "At page thirty-three there was a photo folded in half."
+          },
+          {
+            "x": "فَتَحَتْهَا نُورَا: شَابَّانِ وَطَاوِلَةٌ صَغِيرَةٌ وَالْبَحْرُ. كَانَتْ نُسْخَةً مِنَ الصُّورَةِ الْقَدِيمَةِ الَّتِي كَانَتْ فِي الْغُرْفَةِ عَلَى السَّطْحِ فِي عَمَّانَ.",
+            "en": "Nora opened it: two young men, a small table and the sea. It was a copy of the old photo that used to hang in the room on the roof in Amman."
+          },
+          {
+            "x": "الشَّابُّ عَلَى الْيَسَارِ يَضْحَكُ، وَالشَّابُّ عَلَى الْيَمِينِ يَنْظُرُ إِلَى شَيْءٍ خَارِجَ الصُّورَةِ.",
+            "en": "The young man on the left is laughing, and the young man on the right is looking at something outside the picture."
+          },
+          {
+            "x": "وَعَلَى ظَهْرِهَا خَتْمٌ بَاهِتٌ: «اِسْتُودْيُو نَادِيَة، الْإِسْكَنْدَرِيَّة، ١٩٧٤».",
+            "en": "And on its back a faded stamp: «Studio Nadia, Alexandria, 1974»."
+          },
+          {
+            "x": "«نَسِيتُ أَنَّهَا هُنَا»، قَالَ مُوسَى، وَلَمْ يَنْظُرْ إِلَى نُورَا.",
+            "en": "«I'd forgotten it was there», said Musa, and he didn't look at Nora."
+          }
+        ],
+        [
+          {
+            "x": "صَوَّرَتْ نُورَا الْخَتْمَ بِهَاتِفِهَا وَأَرْسَلَتِ الصُّورَةَ إِلَى دِينَا.",
+            "en": "Nora photographed the stamp with her phone and sent the picture to Dina."
+          },
+          {
+            "x": "بَعْدَ دَقِيقَةٍ وَاحِدَةٍ رَنَّ الْهَاتِفُ، وَكَانَ صَوْتُ دِينَا عَالِيًا جِدًّا:",
+            "en": "A minute later the phone rang, and Dina's voice was very loud:"
+          },
+          {
+            "x": "هٰذَا خَتْمُ جَدَّتِي! كَانَتْ تَضَعُهُ عَلَى ظَهْرِ كُلِّ صُورَةٍ تَخْرُجُ مِنَ الِاسْتُودْيُو. مِنْ أَيْنَ جَاءَتْ هٰذِهِ الصُّورَةُ؟",
+            "en": "That's my grandmother's stamp! She put it on the back of every photo that left the studio. Where did this photo come from?",
+            "s": "Dina"
+          },
+          {
+            "x": "نَظَرَتْ نُورَا إِلَى مُوسَى. كَانَ يَنْظُرُ إِلَى الْجِبَالِ، ثُمَّ طَلَبَ كُوبًا مِنَ الشَّايِ.",
+            "en": "Nora looked at Musa. He was looking at the hills; then he asked for a cup of tea."
+          },
+          {
+            "x": "سَأَحْكِي لَكِ كُلَّ شَيْءٍ عِنْدَمَا نَلْتَقِي.",
+            "en": "I'll tell you everything when we meet.",
+            "s": "Nora"
+          }
+        ],
+        [
+          {
+            "x": "بَعْدَ اثْنَيْ عَشَرَ يَوْمًا سَافَرَتْ نُورَا وَدِينَا بِالطَّائِرَةِ إِلَى الْقَاهِرَةِ، لِأَنَّ التَّذَاكِرَ إِلَيْهَا أَرْخَصُ، وَمِنْ مَحَطَّةِ رَمْسِيسَ رَكِبَتَا الْقِطَارَ إِلَى الْإِسْكَنْدَرِيَّةِ.",
+            "en": "Twelve days later Nora and Dina flew to Cairo, because tickets there are cheaper, and at Ramses station they took the train to Alexandria."
+          },
+          {
+            "x": "كَانَتِ الْمَحَطَّةُ مُزْدَحِمَةً جِدًّا، وَالْحَمَّالُونَ يَمْشُونَ بِسُرْعَةٍ بَيْنَ الْأَرْصِفَةِ وَعَلَى رُؤُوسِهِمْ حَقَائِبُ النَّاسِ.",
+            "en": "The station was very crowded, and porters walked fast between the platforms with people's bags on their heads."
+          },
+          {
+            "x": "تَأَخَّرَ الْقِطَارُ أَرْبَعِينَ دَقِيقَةً. وَفِي الْعَرَبَةِ الرَّابِعَةِ كَانَ رَجُلٌ يَجْلِسُ فِي مَقْعَدِ نُورَا، رَقْمِ ثَلَاثَةٍ وَعِشْرِينَ.",
+            "en": "The train was forty minutes late. And in carriage four a man was sitting in Nora's seat, number twenty-three."
+          },
+          {
+            "x": "«هٰذَا مَقْعَدِي»، قَالَ الرَّجُلُ بِأَدَبٍ، وَأَخْرَجَ تَذْكِرَتَهُ: الْعَرَبَةُ الرَّابِعَةُ، الْمَقْعَدُ ثَلَاثَةٌ وَعِشْرُونَ.",
+            "en": "«This is my seat», the man said politely, and took out his ticket: carriage four, seat twenty-three."
+          },
+          {
+            "x": "جَاءَ الْمُفَتِّشُ وَقَرَأَ التَّذْكِرَتَيْنِ، ثُمَّ ابْتَسَمَ: كَانَتْ تَذْكِرَةُ الرَّجُلِ لِيَوْمِ الْغَدِ.",
+            "en": "The inspector came and read the two tickets, then smiled: the man's ticket was for the next day."
+          },
+          {
+            "x": "فَانْتَقَلَ الرَّجُلُ إِلَى مَقْعَدٍ فَارِغٍ، وَاعْتَذَرَ ثَلَاثَ مَرَّاتٍ.",
+            "en": "So the man moved to an empty seat, and apologised three times."
+          }
+        ],
+        [
+          {
+            "x": "مَرَّ الْقِطَارُ فِي الدِّلْتَا: حُقُولٌ خَضْرَاءُ، وَتُرَعٌ، وَنَخِيلٌ، وَجَامُوسَةٌ فِي الْمَاءِ وَطِفْلٌ عَلَى ظَهْرِهَا.",
+            "en": "The train went through the delta: green fields, canals, palm trees, and a water buffalo in the water with a child on its back."
+          },
+          {
+            "x": "كَانَتْ نُورَا تَنْظُرُ مِنَ النَّافِذَةِ، وَكَانَتْ دِينَا تَعُدُّ صُوَرَ الْمَعْرِضِ عَلَى حَاسُوبِهَا.",
+            "en": "Nora was looking out of the window, and Dina was counting the photos for the exhibition on her computer."
+          },
+          {
+            "x": "عِنْدَنَا الْآنَ ثَمَانٍ وَثَمَانُونَ صُورَةً.",
+            "en": "We've got eighty-eight photos now.",
+            "s": "Dina"
+          },
+          {
+            "x": "وَكَمْ صُورَةً مِنْهَا لَهَا اسْمٌ وَتَارِيخٌ؟",
+            "en": "And how many of them have a name and a date?",
+            "s": "Nora"
+          },
+          {
+            "x": "إِحْدَى عَشْرَةَ فَقَطْ. وَالْمَعْرِضُ بَعْدَ سَبْعَةِ أَسَابِيعَ.",
+            "en": "Only eleven. And the exhibition is in seven weeks.",
+            "s": "Dina"
+          },
+          {
+            "x": "إِذَنْ عِنْدَنَا سَبْعَةٌ وَسَبْعُونَ سُؤَالًا.",
+            "en": "So we've got seventy-seven questions.",
+            "s": "Nora"
+          }
+        ],
+        [
+          {
+            "x": "فِي شَقَّةِ نَادِيَةَ فَتَحَ أَحْمَدُ صُنْدُوقَ عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَأَرْبَعَةٍ وَسَبْعِينَ. كَانَ فِيهِ ثَلَاثَةٌ وَأَرْبَعُونَ فِيلْمًا، وَعَلَى كُلِّ فِيلْمٍ رَقْمٌ صَغِيرٌ بِخَطِّ نَادِيَةَ.",
+            "en": "In Nadia's flat Ahmad opened the box for 1974. There were forty-three films in it, and on each film a small number in Nadia's hand."
+          },
+          {
+            "x": "وَصَفَتْ نُورَا الصُّورَةَ لِنَادِيَةَ: الشَّابَّيْنِ، وَالطَّاوِلَةَ، وَالْبَحْرَ خَلْفَهُمَا.",
+            "en": "Nora described the photo to Nadia: the two young men, the table, and the sea behind them."
+          },
+          {
+            "x": "سَمِعَتْ نَادِيَةُ، وَلَمْ تَقُلْ شَيْئًا مُدَّةً طَوِيلَةً. ثُمَّ قَالَتْ:",
+            "en": "Nadia listened, and said nothing for a long time. Then she said:"
+          },
+          {
+            "x": "يَا أَحْمَدُ، أَحْضِرْ لِي دَفْتَرَ الْإِيصَالَاتِ، دَفْتَرَ صَيْفِ أَرْبَعَةٍ وَسَبْعِينَ.",
+            "en": "Ahmad, bring me the receipt book, the one for the summer of seventy-four.",
+            "s": "Nadia"
+          }
+        ]
+      ],
+      "questions": [
+        {
+          "q": "مَاذَا رَسَمَ مُوسَى فِي دَفْتَرِ الْإِسْكَنْدَرِيَّةِ؟",
+          "en": "What did Musa draw in the Alexandria notebook?",
+          "options": [
+            "الْكُورْنِيشَ، مَقْهًى بَعْدَ مَقْهًى",
+            "مَحَطَّةَ مِصْرَ فِي الْإِسْكَنْدَرِيَّةِ",
+            "بُيُوتَ السَّلْطِ الْقَدِيمَةَ"
+          ],
+          "optionsEn": [
+            "The Corniche, café after café",
+            "Misr station in Alexandria",
+            "The old houses of as-Salt"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "فِي أَيِّ صَفْحَةٍ وَجَدَتْ نُورَا الصُّورَةَ؟",
+          "en": "On which page did Nora find the photo?",
+          "options": [
+            "فِي الصَّفْحَةِ الثَّالِثَةَ عَشْرَةَ",
+            "فِي الصَّفْحَةِ الثَّالِثَةِ وَالثَّلَاثِينَ",
+            "فِي الصَّفْحَةِ الْأَخِيرَةِ"
+          ],
+          "optionsEn": [
+            "Page thirteen",
+            "Page thirty-three",
+            "The last page"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "مَاذَا كَانَ عَلَى ظَهْرِ الصُّورَةِ؟",
+          "en": "What was on the back of the photo?",
+          "options": [
+            "سِعْرُ الصُّورَةِ",
+            "اسْمَا مُوسَى وَرَمْزِي",
+            "خَتْمُ اسْتُودْيُو نَادِيَةَ"
+          ],
+          "optionsEn": [
+            "The price of the photo",
+            "Musa's and Ramzi's names",
+            "The stamp of Studio Nadia"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "لِمَاذَا لَمْ يَنْظُرْ مُوسَى إِلَى نُورَا، فِي رَأْيِكَ؟",
+          "en": "Why didn't Musa look at Nora, do you think?",
+          "options": [
+            "لِأَنَّهُ كَانَ يَقْرَأُ",
+            "لِأَنَّهُ لَمْ يَقُلِ الْحَقِيقَةَ كُلَّهَا",
+            "لِأَنَّهُ كَانَ نَائِمًا"
+          ],
+          "optionsEn": [
+            "He was reading.",
+            "He wasn't telling the whole truth.",
+            "He was asleep."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "لِمَاذَا سَافَرَتْ نُورَا وَدِينَا إِلَى الْقَاهِرَةِ أَوَّلًا؟",
+          "en": "Why did Nora and Dina fly to Cairo first?",
+          "options": [
+            "لِأَنَّ التَّذَاكِرَ إِلَيْهَا أَرْخَصُ",
+            "لِأَنَّ نَادِيَةَ فِي الْقَاهِرَةِ",
+            "لِأَنَّهُمَا أَرَادَتَا رُؤْيَةَ النِّيلِ"
+          ],
+          "optionsEn": [
+            "Tickets there are cheaper.",
+            "Nadia is in Cairo.",
+            "They wanted to see the Nile."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "لِمَاذَا كَانَ الرَّجُلُ فِي مَقْعَدِ نُورَا؟",
+          "en": "Why was the man in Nora's seat?",
+          "options": [
+            "لِأَنَّهُ لَمْ يَشْتَرِ تَذْكِرَةً",
+            "لِأَنَّ مَقْعَدَهُ كَانَ مَكْسُورًا",
+            "لِأَنَّ تَذْكِرَتَهُ كَانَتْ لِيَوْمٍ آخَرَ"
+          ],
+          "optionsEn": [
+            "He hadn't bought a ticket.",
+            "His own seat was broken.",
+            "His ticket was for another day."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كَمْ صُورَةً لَهَا اسْمٌ وَتَارِيخٌ حَتَّى الْآنَ؟",
+          "en": "How many photos have a name and a date so far?",
+          "options": [
+            "ثَمَانٍ وَثَمَانُونَ",
+            "إِحْدَى عَشْرَةَ",
+            "ثَلَاثٌ وَثَلَاثُونَ"
+          ],
+          "optionsEn": [
+            "Eighty-eight",
+            "Eleven",
+            "Thirty-three"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كَمْ فِيلْمًا فِي صُنْدُوقِ عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَأَرْبَعَةٍ وَسَبْعِينَ؟",
+          "en": "How many films are there in the box for 1974? Answer in Arabic.",
+          "accept": [
+            "ثَلَاثَةٌ وَأَرْبَعُونَ",
+            "ثَلَاثَةٌ وَأَرْبَعُونَ فِيلْمًا",
+            "ثَلَاثَةٌ وَأَرْبَعُونَ فِلْمًا",
+            "فِيهِ ثَلَاثَةٌ وَأَرْبَعُونَ فِيلْمًا",
+            "٤٣",
+            "43",
+            "٤٣ فِيلْمًا",
+            "43 فِيلْمًا"
+          ]
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b1-14-t1",
+      "title": "Cairo to Alexandria: the timetable and two tickets",
+      "band": "B1",
+      "bare": true,
+      "gloss": [
+        {
+          "x": "بَنْهَا",
+          "en": "Benha, a town north of Cairo"
+        },
+        {
+          "x": "طَنْطَا",
+          "en": "Tanta, a city in the delta"
+        },
+        {
+          "x": "دَمَنْهُور",
+          "en": "Damanhour, a town in the delta"
+        },
+        {
+          "x": "مَجَّانًا",
+          "en": "free (of charge)"
+        },
+        {
+          "x": "عَلَى الْأَقَلِّ",
+          "en": "at least"
+        },
+        {
+          "x": "يُرَدُّ",
+          "en": "is given back"
+        }
+      ],
+      "paras": [
+        [
+          {
+            "x": "قِطَارَاتُ الْقَاهِرَةِ (مَحَطَّةُ رَمْسِيسَ) إِلَى الْإِسْكَنْدَرِيَّةِ (مَحَطَّةُ مِصْرَ)",
+            "en": "Trains from Cairo (Ramses station) to Alexandria (Misr station)"
+          },
+          {
+            "x": "الْجَدْوَلُ الْجَدِيدُ، مِنْ ١ أَبْرِيل ٢٠٢٧",
+            "en": "The new timetable, from 1 April 2027"
+          }
+        ],
+        [
+          {
+            "x": "رَقْمُ الْقِطَارِ ١٥: الْقِيَامُ ٦:٠٠، الْوُصُولُ ٨:٤٥، الرَّصِيفُ ٥. يَقِفُ فِي بَنْهَا وَطَنْطَا وَدَمَنْهُورَ.",
+            "en": "Train 15: departs 6:00, arrives 8:45, platform 5. Stops at Benha, Tanta and Damanhour."
+          },
+          {
+            "x": "رَقْمُ الْقِطَارِ ٢٧: الْقِيَامُ ١٠:٠٠، الْوُصُولُ ١٢:٣٠، الرَّصِيفُ ٨. يَقِفُ فِي طَنْطَا فَقَطْ.",
+            "en": "Train 27: departs 10:00, arrives 12:30, platform 8. Stops at Tanta only."
+          },
+          {
+            "x": "رَقْمُ الْقِطَارِ ٣٣: الْقِيَامُ ١٢:١٥، الْوُصُولُ ١٥:٠٠، الرَّصِيفُ ٣. يَقِفُ فِي طَنْطَا وَدَمَنْهُورَ.",
+            "en": "Train 33: departs 12:15, arrives 15:00, platform 3. Stops at Tanta and Damanhour."
+          },
+          {
+            "x": "رَقْمُ الْقِطَارِ ٤١: الْقِيَامُ ١٤:٣٠، الْوُصُولُ ١٨:١٠، الرَّصِيفُ ٦. يَقِفُ فِي كُلِّ الْمَحَطَّاتِ.",
+            "en": "Train 41: departs 14:30, arrives 18:10, platform 6. Stops at every station."
+          },
+          {
+            "x": "رَقْمُ الْقِطَارِ ٥٩: الْقِيَامُ ١٨:٠٠، الْوُصُولُ ٢٠:٣٠، الرَّصِيفُ ٨. يَقِفُ فِي طَنْطَا فَقَطْ.",
+            "en": "Train 59: departs 18:00, arrives 20:30, platform 8. Stops at Tanta only."
+          }
+        ],
+        [
+          {
+            "x": "الْأَسْعَارُ، ذَهَابًا فَقَطْ: الدَّرَجَةُ الْأُولَى ٩٥ جُنَيْهًا، الدَّرَجَةُ الثَّانِيَةُ ٦٠ جُنَيْهًا.",
+            "en": "Fares, one way: first class 95 pounds, second class 60 pounds."
+          },
+          {
+            "x": "الْأَطْفَالُ تَحْتَ أَرْبَعِ سَنَوَاتٍ مَجَّانًا، وَمِنْ أَرْبَعِ سَنَوَاتٍ إِلَى اثْنَتَيْ عَشْرَةَ سَنَةً بِنِصْفِ السِّعْرِ.",
+            "en": "Children under four travel free, and from four to twelve at half price."
+          },
+          {
+            "x": "الْقِطَارُ رَقْمُ ٣٣ لَا يَعْمَلُ يَوْمَ الْجُمُعَةِ.",
+            "en": "Train 33 does not run on Fridays."
+          },
+          {
+            "x": "يُرْجَى الْوُصُولُ إِلَى الرَّصِيفِ قَبْلَ قِيَامِ الْقِطَارِ بِخَمْسَ عَشْرَةَ دَقِيقَةً عَلَى الْأَقَلِّ.",
+            "en": "Please be on the platform at least fifteen minutes before the train leaves."
+          },
+          {
+            "x": "شُبَّاكُ التَّذَاكِرِ مَفْتُوحٌ كُلَّ يَوْمٍ مِنَ السَّاعَةِ ٥:٣٠ إِلَى السَّاعَةِ ٢٢:٠٠. لِكُلِّ رَاكِبٍ حَقِيبَتَانِ، وَالْحَقِيبَةُ الثَّالِثَةُ بِعَشَرَةِ جُنَيْهَاتٍ.",
+            "en": "The ticket window is open every day from 5:30 to 22:00. Each passenger may bring two bags; a third bag costs ten pounds."
+          },
+          {
+            "x": "يُمْكِنُ إِلْغَاءُ الْحَجْزِ حَتَّى سَاعَتَيْنِ قَبْلَ الْقِيَامِ، وَيُرَدُّ نِصْفُ ثَمَنِ التَّذْكِرَةِ. بَعْدَ ذٰلِكَ لَا يُرَدُّ شَيْءٌ.",
+            "en": "A booking can be cancelled up to two hours before departure, and half the fare is given back. After that nothing is given back."
+          }
+        ],
+        [
+          {
+            "x": "تَذْكِرَةُ قِطَارٍ. مِنْ: الْقَاهِرَة. إِلَى: الْإِسْكَنْدَرِيَّة. التَّارِيخُ: الْخَمِيس ٢٢ / ٤ / ٢٠٢٧. الْقِطَارُ: ٢٧. الْقِيَامُ: ١٠:٠٠.",
+            "en": "Train ticket. From: Cairo. To: Alexandria. Date: Thursday 22/4/2027. Train: 27. Departure: 10:00."
+          },
+          {
+            "x": "الْعَرَبَةُ: ٤. الْمَقْعَدُ: ٢٣. الدَّرَجَةُ: الْأُولَى. السِّعْرُ: ٩٥ جُنَيْهًا. الِاسْمُ: نُورَا.",
+            "en": "Carriage: 4. Seat: 23. Class: first. Fare: 95 pounds. Name: Nora."
+          }
+        ],
+        [
+          {
+            "x": "تَذْكِرَةُ قِطَارٍ. مِنْ: الْقَاهِرَة. إِلَى: الْإِسْكَنْدَرِيَّة. التَّارِيخُ: الْخَمِيس ٢٢ / ٤ / ٢٠٢٧. الْقِطَارُ: ٢٧. الْقِيَامُ: ١٠:٠٠.",
+            "en": "Train ticket. From: Cairo. To: Alexandria. Date: Thursday 22/4/2027. Train: 27. Departure: 10:00."
+          },
+          {
+            "x": "الْعَرَبَةُ: ٤. الْمَقْعَدُ: ٢٤. الدَّرَجَةُ: الْأُولَى. السِّعْرُ: ٩٥ جُنَيْهًا. الِاسْمُ: دِينَا.",
+            "en": "Carriage: 4. Seat: 24. Class: first. Fare: 95 pounds. Name: Dina."
+          }
+        ]
+      ],
+      "questions": [
+        {
+          "q": "أَيُّ قِطَارٍ لَا يَعْمَلُ يَوْمَ الْجُمُعَةِ؟",
+          "en": "Which train doesn't run on Fridays?",
+          "options": [
+            "رَقْمُ ثَلَاثَةٍ وَثَلَاثِينَ",
+            "رَقْمُ سَبْعَةٍ وَعِشْرِينَ",
+            "رَقْمُ خَمْسَةَ عَشَرَ"
+          ],
+          "optionsEn": [
+            "Number 33",
+            "Number 27",
+            "Number 15"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "أَيُّ قِطَارٍ يَقِفُ فِي كُلِّ الْمَحَطَّاتِ؟",
+          "en": "Which train stops at every station?",
+          "options": [
+            "رَقْمُ تِسْعَةٍ وَخَمْسِينَ",
+            "رَقْمُ وَاحِدٍ وَأَرْبَعِينَ",
+            "رَقْمُ ثَلَاثَةٍ وَثَلَاثِينَ"
+          ],
+          "optionsEn": [
+            "Number 59",
+            "Number 41",
+            "Number 33"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "مَتَى يَجِبُ أَنْ يَكُونَ الرَّاكِبُ عَلَى الرَّصِيفِ؟",
+          "en": "When should a passenger be on the platform?",
+          "options": [
+            "قَبْلَ الْقِيَامِ بِخَمْسِ دَقَائِقَ",
+            "قَبْلَ الْقِيَامِ بِسَاعَتَيْنِ",
+            "قَبْلَ الْقِيَامِ بِرُبْعِ سَاعَةٍ عَلَى الْأَقَلِّ"
+          ],
+          "optionsEn": [
+            "Five minutes before departure",
+            "Two hours before departure",
+            "At least a quarter of an hour before departure"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كَمْ تَدْفَعُ بِنْتٌ عُمْرُهَا عَشْرُ سَنَوَاتٍ؟",
+          "en": "How much does a ten-year-old girl pay?",
+          "options": [
+            "لَا شَيْءَ",
+            "نِصْفَ السِّعْرِ",
+            "السِّعْرَ كُلَّهُ"
+          ],
+          "optionsEn": [
+            "Nothing",
+            "Half price",
+            "The full fare"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "مَاذَا يَحْدُثُ إِذَا أَلْغَيْتَ الْحَجْزَ قَبْلَ الْقِيَامِ بِثَلَاثِ سَاعَاتٍ؟",
+          "en": "What happens if you cancel the booking three hours before departure?",
+          "options": [
+            "تَأْخُذُ نِصْفَ الثَّمَنِ",
+            "لَا تَأْخُذُ شَيْئًا",
+            "تَأْخُذُ الثَّمَنَ كُلَّهُ"
+          ],
+          "optionsEn": [
+            "You get half the fare back.",
+            "You get nothing back.",
+            "You get the whole fare back."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "فِي أَيِّ عَرَبَةٍ مَقْعَدَا نُورَا وَدِينَا؟",
+          "en": "Which carriage are Nora's and Dina's seats in?",
+          "options": [
+            "فِي الْعَرَبَةِ الرَّابِعَةَ عَشْرَةَ",
+            "فِي الْعَرَبَةِ الثَّانِيَةِ",
+            "فِي الْعَرَبَةِ الرَّابِعَةِ"
+          ],
+          "optionsEn": [
+            "Carriage fourteen",
+            "Carriage two",
+            "Carriage four"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كَمْ دَفَعَتَا لِلتَّذْكِرَتَيْنِ؟",
+          "en": "How much did they pay for the two tickets?",
+          "options": [
+            "خَمْسَةً وَتِسْعِينَ جُنَيْهًا",
+            "مِئَةً وَتِسْعِينَ جُنَيْهًا",
+            "مِئَةً وَعِشْرِينَ جُنَيْهًا"
+          ],
+          "optionsEn": [
+            "95 pounds",
+            "190 pounds",
+            "120 pounds"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "مَتَى يَصِلُ الْقِطَارُ رَقْمُ سَبْعَةٍ وَعِشْرِينَ إِلَى الْإِسْكَنْدَرِيَّةِ؟",
+          "en": "When does train 27 get to Alexandria?",
+          "options": [
+            "فِي السَّاعَةِ الْعَاشِرَةِ",
+            "فِي السَّاعَةِ الثَّانِيَةَ عَشْرَةَ وَالنِّصْفِ",
+            "فِي السَّاعَةِ الثَّالِثَةِ"
+          ],
+          "optionsEn": [
+            "At ten",
+            "At half past twelve",
+            "At three"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b1-14-t2",
+      "title": "An email from the train",
+      "band": "B1",
+      "keep": [
+        "تَعُدُّ",
+        "عَدَدْتُ",
+        "نَمُرُّ",
+        "يُلَوِّحُونَ"
+      ],
+      "gloss": [
+        {
+          "x": "بَيْنَمَا",
+          "en": "while"
+        },
+        {
+          "x": "لِلْمَرَّةِ الْعَاشِرَةِ",
+          "en": "for the tenth time"
+        },
+        {
+          "x": "حَقَائِب",
+          "en": "suitcases, bags (plural of حَقِيبَة)"
+        },
+        {
+          "x": "فِي آخِرِ لَحْظَةٍ",
+          "en": "at the last moment"
+        },
+        {
+          "x": "رَكَضْنَا",
+          "en": "we ran"
+        },
+        {
+          "x": "بَلَح",
+          "en": "dates (the fruit)"
+        },
+        {
+          "x": "يُلَوِّحُونَ",
+          "en": "they wave (II)"
+        },
+        {
+          "x": "أَحَرُّ",
+          "en": "hotter"
+        },
+        {
+          "x": "قَمْح",
+          "en": "wheat"
+        }
+      ],
+      "paras": [
+        [
+          {
+            "x": "صَبَاحُ الْخَيْرِ يَا رَنَا،",
+            "en": "Good morning, Rana,"
+          },
+          {
+            "x": "الْجَوُّ هُنَا أَحَرُّ مِنْ عَمَّانَ بِكَثِيرٍ!",
+            "en": "It's much hotter here than in Amman!"
+          }
+        ],
+        [
+          {
+            "x": "أَكْتُبُ لَكِ مِنَ الْقِطَارِ، بَيْنَمَا تَعُدُّ دِينَا الصُّوَرَ بِجَانِبِي لِلْمَرَّةِ الْعَاشِرَةِ.",
+            "en": "I'm writing to you from the train, while Dina counts the photos beside me for the tenth time."
+          },
+          {
+            "x": "مَحَطَّةُ رَمْسِيسَ مَدِينَةٌ صَغِيرَةٌ: فِيهَا أَرْصِفَةٌ كَثِيرَةٌ، وَعَشَرَاتُ الدَّكَاكِينِ، وَحَمَّالُونَ يَحْمِلُونَ ثَلَاثَ حَقَائِبَ مَعًا.",
+            "en": "Ramses station is a small town: lots of platforms, dozens of shops, and porters carrying three suitcases at once."
+          },
+          {
+            "x": "تَأَخَّرَ قِطَارُنَا أَرْبَعِينَ دَقِيقَةً، وَتَغَيَّرَ رَصِيفُهُ فِي آخِرِ لَحْظَةٍ، فَرَكَضْنَا مَعَ مِئَتَيْ رَاكِبٍ مِنْ رَصِيفٍ إِلَى رَصِيفٍ.",
+            "en": "Our train was forty minutes late, and its platform changed at the last moment, so we ran with two hundred passengers from one platform to another."
+          }
+        ],
+        [
+          {
+            "x": "وَفِي الْعَرَبَةِ وَجَدْنَا رَجُلًا فِي مَقْعَدِي. كَانَتْ تَذْكِرَتُهُ لِنَفْسِ الْعَرَبَةِ وَنَفْسِ الْمَقْعَدِ، لٰكِنْ لِيَوْمِ الْغَدِ!",
+            "en": "And in the carriage we found a man in my seat. His ticket was for the same carriage and the same seat, but for the next day!"
+          },
+          {
+            "x": "اِعْتَذَرَ كَثِيرًا، وَأَعْطَانَا كِيسًا مِنَ الْبَلَحِ، وَقَالَ إِنَّ ابْنَتَهُ سَتَتَزَوَّجُ فِي الْأُسْبُوعِ الْقَادِمِ، وَإِنَّهُ لَمْ يَعُدْ يَعْرِفُ الْأَيَّامَ.",
+            "en": "He apologised a lot, gave us a bag of dates, and said that his daughter is getting married next week and he no longer knows what day it is."
+          }
+        ],
+        [
+          {
+            "x": "الْآنَ نَمُرُّ فِي الدِّلْتَا. أَرَى مِنَ النَّافِذَةِ حُقُولَ قَمْحٍ وَتُرَعًا وَأَبْرَاجَ حَمَامٍ، وَالْخُضْرَةُ فِي كُلِّ مَكَانٍ.",
+            "en": "Now we're going through the delta. From the window I can see wheat fields, canals and dovecotes, and greenery everywhere."
+          },
+          {
+            "x": "وَفِي كُلِّ قَرْيَةٍ أَطْفَالٌ يُلَوِّحُونَ لِلْقِطَارِ. لَمْ أَرَ أَرْضًا خَضْرَاءَ مِثْلَهَا قَطُّ.",
+            "en": "And in every village there are children waving at the train. I have never seen land as green as this."
+          },
+          {
+            "x": "وَأَحْيَانًا أَرَى جَامُوسَةً فِي تُرْعَةٍ، وَلَا أَرَى مِنْهَا إِلَّا رَأْسَهَا.",
+            "en": "And now and then I see a water buffalo in a canal, and all I can see of it is its head."
+          }
+        ],
+        [
+          {
+            "x": "سَأَلْتُ دِينَا: كَمْ صُورَةً عِنْدَكِ لِلْمَعْرِضِ؟ قَالَتْ: ثَمَانٍ وَثَمَانُونَ، وَإِحْدَى عَشْرَةَ مِنْهَا فَقَطْ لَهَا اسْمٌ وَتَارِيخٌ.",
+            "en": "I asked Dina: how many photos have you got for the exhibition? She said: eighty-eight, and only eleven of them have a name and a date."
+          },
+          {
+            "x": "وَأَنَا عَدَدْتُ شَيْئًا آخَرَ: فِي دَفْتَرِ الْأُسْتَاذِ مُوسَى سَبْعَةٌ وَثَلَاثُونَ مَقْهًى عَلَى الْكُورْنِيشِ، وَرُبَّمَا بَقِيَ مِنْهَا الْيَوْمَ عَشَرَةٌ أَوْ أَقَلُّ.",
+            "en": "And I've counted something else: in Mr Musa's notebook there are thirty-seven cafés on the Corniche, and perhaps ten or fewer of them are left today."
+          }
+        ],
+        [
+          {
+            "x": "فِي شَقَّةِ جَدَّةِ دِينَا سَنَفْتَحُ صُنْدُوقَ عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَأَرْبَعَةٍ وَسَبْعِينَ، وَنَبْحَثُ فِيهِ عَنْ فِيلْمِ الصُّورَةِ. إِذَا وَجَدْنَاهُ، فَرُبَّمَا نَعْرِفُ يَوْمَ الصُّورَةِ وَمَنْ صَوَّرَهَا. تَقُولُ دِينَا إِنَّ جَدَّتَهَا كَتَبَتْ رَقْمًا عَلَى كُلِّ فِيلْمٍ، فَرُبَّمَا لَنْ نَبْحَثَ طَوِيلًا.",
+            "en": "At Dina's grandmother's flat we'll open the box for 1974 and look in it for the film of the photo. If we find it, perhaps we'll know the day of the photo and who took it. Dina says her grandmother wrote a number on every film, so perhaps we won't have to look for long."
+          },
+          {
+            "x": "سَأَرْجِعُ إِلَى الْمَكْتَبِ يَوْمَ الْأَحَدِ كَمَا اتَّفَقْنَا، وَمَعِي صُوَرٌ لِلْمَقَاهِي الَّتِي مَا زَالَتْ مَوْجُودَةً.",
+            "en": "I'll be back at the office on Sunday as we agreed, with photos of the cafés that are still there."
+          },
+          {
+            "x": "مَعَ تَحِيَّاتِي، نُورَا",
+            "en": "Best wishes, Nora"
+          }
+        ]
+      ],
+      "questions": [
+        {
+          "q": "مَاذَا كَانَتْ دِينَا تَفْعَلُ عِنْدَمَا كَتَبَتْ نُورَا الرِّسَالَةَ؟",
+          "en": "What was Dina doing when Nora wrote the email?",
+          "options": [
+            "كَانَتْ تَنَامُ",
+            "كَانَتْ تَعُدُّ الصُّوَرَ",
+            "كَانَتْ تَتَكَلَّمُ مَعَ الْمُفَتِّشِ"
+          ],
+          "optionsEn": [
+            "She was asleep.",
+            "She was counting the photos.",
+            "She was talking to the inspector."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "مَاذَا حَدَثَ فِي الْمَحَطَّةِ؟",
+          "en": "What happened at the station?",
+          "options": [
+            "تَغَيَّرَ الرَّصِيفُ فِي آخِرِ لَحْظَةٍ",
+            "أُلْغِيَ الْقِطَارُ",
+            "ضَاعَتْ حَقِيبَةُ دِينَا"
+          ],
+          "optionsEn": [
+            "The platform changed at the last moment.",
+            "The train was cancelled.",
+            "Dina's bag got lost."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "لِمَاذَا أَخْطَأَ الرَّجُلُ فِي الْيَوْمِ، فِي رَأْيِ نُورَا؟",
+          "en": "Why did the man get the day wrong, as Nora tells it?",
+          "options": [
+            "لِأَنَّهُ لَا يَقْرَأُ جَيِّدًا",
+            "لِأَنَّهُ مَشْغُولٌ بِعُرْسِ ابْنَتِهِ",
+            "لِأَنَّ الْمُفَتِّشَ أَعْطَاهُ تَذْكِرَةً خَطَأً"
+          ],
+          "optionsEn": [
+            "He can't read well.",
+            "He's busy with his daughter's wedding.",
+            "The inspector gave him the wrong ticket."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "مَاذَا تَرَى نُورَا مِنَ النَّافِذَةِ؟",
+          "en": "What does Nora see from the window?",
+          "options": [
+            "الْبَحْرَ وَالْكُورْنِيشَ",
+            "الصَّحْرَاءَ وَالْجِبَالَ",
+            "حُقُولَ قَمْحٍ وَتُرَعًا وَأَبْرَاجَ حَمَامٍ"
+          ],
+          "optionsEn": [
+            "The sea and the Corniche",
+            "The desert and the mountains",
+            "Wheat fields, canals and dovecotes"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "كَمْ مَقْهًى فِي دَفْتَرِ مُوسَى؟",
+          "en": "How many cafés are there in Musa's notebook?",
+          "options": [
+            "سَبْعَةٌ وَثَلَاثُونَ",
+            "أَرْبَعَةٌ وَسِتُّونَ",
+            "عَشَرَةٌ"
+          ],
+          "optionsEn": [
+            "Thirty-seven",
+            "Sixty-four",
+            "Ten"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "عَنْ مَاذَا سَتَبْحَثَانِ فِي صُنْدُوقِ نَادِيَةَ؟",
+          "en": "What will the two of them look for in Nadia's box?",
+          "options": [
+            "عَنْ دَفْتَرِ مُوسَى الْآخَرِ",
+            "عَنْ فِيلْمِ الصُّورَةِ",
+            "عَنْ خَتْمٍ جَدِيدٍ"
+          ],
+          "optionsEn": [
+            "Musa's other notebook",
+            "The film of the photo",
+            "A new stamp"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "مَتَى سَتَرْجِعُ نُورَا إِلَى الْمَكْتَبِ؟",
+          "en": "When will Nora be back at the office?",
+          "options": [
+            "يَوْمَ الْخَمِيسِ",
+            "يَوْمَ السَّبْتِ",
+            "يَوْمَ الْأَحَدِ"
+          ],
+          "optionsEn": [
+            "On Thursday",
+            "On Saturday",
+            "On Sunday"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b1-14-h1",
+      "title": "At Ramses station, and on the train",
+      "band": "B1",
+      "kind": "messages",
+      "once": true,
+      "speakersNote": "Announcements at Ramses station in Cairo, then on the train to Alexandria",
+      "gloss": [
+        {
+          "x": "السَّادَةُ الرُّكَّابُ",
+          "en": "ladies and gentlemen (passengers)"
+        },
+        {
+          "x": "تَنْبِيهٌ",
+          "en": "attention, a notice"
+        },
+        {
+          "x": "نَأْسَفُ",
+          "en": "we are sorry"
+        },
+        {
+          "x": "الِانْتِقَالُ",
+          "en": "moving (maṣdar of اِنْتَقَلَ)"
+        },
+        {
+          "x": "طَنْطَا",
+          "en": "Tanta, a city in the delta"
+        },
+        {
+          "x": "سَنْدَوِيتْشَات",
+          "en": "sandwiches"
+        }
+      ],
+      "paras": [
+        [
+          {
+            "x": "السَّادَةُ الرُّكَّابُ، صَبَاحُ الْخَيْرِ. قِطَارُ الْإِسْكَنْدَرِيَّةِ رَقْمُ سَبْعَةٍ وَعِشْرِينَ يَقُومُ فِي السَّاعَةِ الْعَاشِرَةِ مِنَ الرَّصِيفِ رَقْمِ ثَمَانِيَةٍ.",
+            "en": "Good morning, passengers. Alexandria train number twenty-seven leaves at ten o'clock from platform eight.",
+            "s": "Announcer"
+          },
+          {
+            "x": "نَرْجُو مِنَ الرُّكَّابِ الْوُقُوفَ خَلْفَ الْخَطِّ الْأَصْفَرِ.",
+            "en": "Passengers are asked to stand behind the yellow line.",
+            "s": "Announcer"
+          }
+        ],
+        [
+          {
+            "x": "تَنْبِيهٌ لِرُكَّابِ قِطَارِ الْإِسْكَنْدَرِيَّةِ: تَغَيَّرَ رَصِيفُ الْقِطَارِ. الْقِطَارُ رَقْمُ سَبْعَةٍ وَعِشْرِينَ يَقُومُ الْآنَ مِنَ الرَّصِيفِ رَقْمِ أَحَدَ عَشَرَ، لَا مِنَ الرَّصِيفِ رَقْمِ ثَمَانِيَةٍ. نُكَرِّرُ: الرَّصِيفُ رَقْمُ أَحَدَ عَشَرَ.",
+            "en": "Attention, passengers for the Alexandria train: the train's platform has changed. Train number twenty-seven now leaves from platform eleven, not platform eight. We repeat: platform eleven.",
+            "s": "Announcer"
+          },
+          {
+            "x": "وَنَأْسَفُ لِلتَّأْخِيرِ: سَيَقُومُ الْقِطَارُ بَعْدَ عِشْرِينَ دَقِيقَةً.",
+            "en": "And we are sorry for the delay: the train will leave in twenty minutes.",
+            "s": "Announcer"
+          }
+        ],
+        [
+          {
+            "x": "السَّادَةُ رُكَّابُ الْقِطَارِ رَقْمِ سَبْعَةٍ وَعِشْرِينَ، نَعْتَذِرُ مَرَّةً أُخْرَى. التَّأْخِيرُ أَرْبَعُونَ دَقِيقَةً، لَا عِشْرُونَ. يَقُومُ الْقِطَارُ فِي السَّاعَةِ الْعَاشِرَةِ وَأَرْبَعِينَ دَقِيقَةً، مِنَ الرَّصِيفِ رَقْمِ أَحَدَ عَشَرَ.",
+            "en": "Passengers on train number twenty-seven, we apologise again. The delay is forty minutes, not twenty. The train leaves at ten forty, from platform eleven.",
+            "s": "Announcer"
+          }
+        ],
+        [
+          {
+            "x": "أَهْلًا بِكُمْ فِي الْقِطَارِ الْمُتَّجِهِ إِلَى الْإِسْكَنْدَرِيَّةِ، وَنَعْتَذِرُ عَنِ التَّأْخِيرِ.",
+            "en": "Welcome aboard the train to Alexandria, and we apologise for the delay.",
+            "s": "Announcer"
+          },
+          {
+            "x": "رُكَّابُ الْعَرَبَةِ السَّادِسَةِ: التَّكْيِيفُ فِي هٰذِهِ الْعَرَبَةِ لَا يَعْمَلُ الْيَوْمَ. يُرْجَى الِانْتِقَالُ إِلَى الْعَرَبَةِ الثَّانِيَةَ عَشْرَةَ، فَفِيهَا مَقَاعِدُ فَارِغَةٌ.",
+            "en": "Passengers in carriage six: the air conditioning in this carriage isn't working today. Please move to carriage twelve, where there are empty seats.",
+            "s": "Announcer"
+          },
+          {
+            "x": "يَقِفُ الْقِطَارُ فِي طَنْطَا بَعْدَ سَاعَةٍ تَقْرِيبًا، ثُمَّ يُكْمِلُ إِلَى الْإِسْكَنْدَرِيَّةِ. نَصِلُ إِلَى مَحَطَّةِ مِصْرَ فِي السَّاعَةِ الْوَاحِدَةِ وَعَشْرِ دَقَائِقَ.",
+            "en": "The train stops at Tanta in about an hour, then goes on to Alexandria. We arrive at Misr station at ten past one.",
+            "s": "Announcer"
+          },
+          {
+            "x": "وَفِي الْعَرَبَةِ الثَّالِثَةِ مَقْهًى صَغِيرٌ، فِيهِ شَايٌ وَقَهْوَةٌ وَسَنْدَوِيتْشَاتٌ. رِحْلَةً سَعِيدَةً.",
+            "en": "And in carriage three there is a small café with tea, coffee and sandwiches. Have a good journey.",
+            "s": "Announcer"
+          },
+          {
+            "x": "وَنَرْجُو مِنْكُمْ أَنْ تَحْمِلُوا تَذَاكِرَكُمْ، فَالْمُفَتِّشُ يَمُرُّ بَعْدَ قَلِيلٍ.",
+            "en": "And please keep your tickets with you: the inspector will come round shortly.",
+            "s": "Announcer"
+          }
+        ]
+      ],
+      "questions": [
+        {
+          "q": "مِنْ أَيِّ رَصِيفٍ يَقُومُ الْقِطَارُ فِي النِّهَايَةِ؟",
+          "en": "Which platform does the train leave from in the end?",
+          "options": [
+            "مِنَ الرَّصِيفِ رَقْمِ ثَمَانِيَةٍ",
+            "مِنَ الرَّصِيفِ رَقْمِ أَحَدَ عَشَرَ",
+            "مِنَ الرَّصِيفِ رَقْمِ سَبْعَةٍ وَعِشْرِينَ"
+          ],
+          "optionsEn": [
+            "Platform eight",
+            "Platform eleven",
+            "Platform twenty-seven"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "كَمْ دَقِيقَةً تَأَخَّرَ الْقِطَارُ فِي النِّهَايَةِ؟",
+          "en": "How many minutes late was the train in the end? Answer in Arabic.",
+          "accept": [
+            "أَرْبَعِينَ",
+            "أَرْبَعُونَ",
+            "أَرْبَعِينَ دَقِيقَةً",
+            "أَرْبَعُونَ دَقِيقَةً",
+            "٤٠",
+            "40",
+            "٤٠ دَقِيقَةً",
+            "40 دَقِيقَةً"
+          ]
+        },
+        {
+          "q": "مَتَى يَقُومُ الْقِطَارُ الْآنَ؟",
+          "en": "When does the train leave now?",
+          "options": [
+            "فِي الْعَاشِرَةِ",
+            "فِي الْعَاشِرَةِ وَعِشْرِينَ دَقِيقَةً",
+            "فِي الْعَاشِرَةِ وَأَرْبَعِينَ دَقِيقَةً"
+          ],
+          "optionsEn": [
+            "At ten",
+            "At twenty past ten",
+            "At ten forty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "لِمَاذَا يَجِبُ أَنْ يَنْتَقِلَ رُكَّابُ الْعَرَبَةِ السَّادِسَةِ؟",
+          "en": "Why must the passengers in carriage six move?",
+          "options": [
+            "لِأَنَّ الْعَرَبَةَ مَحْجُوزَةٌ",
+            "لِأَنَّ التَّكْيِيفَ لَا يَعْمَلُ",
+            "لِأَنَّ الْعَرَبَةَ مُغْلَقَةٌ"
+          ],
+          "optionsEn": [
+            "The carriage is booked.",
+            "The air conditioning isn't working.",
+            "The carriage is closed."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "إِلَى أَيِّ عَرَبَةٍ يَنْتَقِلُونَ؟",
+          "en": "Which carriage do they move to?",
+          "options": [
+            "إِلَى الْعَرَبَةِ الثَّانِيَةِ",
+            "إِلَى الْعَرَبَةِ الثَّالِثَةِ",
+            "إِلَى الْعَرَبَةِ الثَّانِيَةَ عَشْرَةَ"
+          ],
+          "optionsEn": [
+            "Carriage two",
+            "Carriage three",
+            "Carriage twelve"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "أَيْنَ يَقِفُ الْقِطَارُ قَبْلَ الْإِسْكَنْدَرِيَّةِ؟",
+          "en": "Where does the train stop before Alexandria?",
+          "options": [
+            "فِي طَنْطَا",
+            "فِي كُلِّ الْمَحَطَّاتِ",
+            "لَا يَقِفُ فِي أَيِّ مَكَانٍ"
+          ],
+          "optionsEn": [
+            "At Tanta",
+            "At every station",
+            "It doesn't stop anywhere."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "مَتَى يَصِلُ الْقِطَارُ إِلَى مَحَطَّةِ مِصْرَ؟",
+          "en": "When does the train get to Misr station?",
+          "options": [
+            "فِي الثَّانِيَةَ عَشْرَةَ وَالنِّصْفِ",
+            "فِي الْوَاحِدَةِ وَعَشْرِ دَقَائِقَ",
+            "فِي الْوَاحِدَةِ وَالنِّصْفِ"
+          ],
+          "optionsEn": [
+            "At half past twelve",
+            "At ten past one",
+            "At half past one"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "أَيْنَ يَجِدُ الرُّكَّابُ الشَّايَ؟",
+          "en": "Where can passengers get tea?",
+          "options": [
+            "فِي الْعَرَبَةِ السَّادِسَةِ",
+            "فِي الْعَرَبَةِ الثَّالِثَةِ",
+            "فِي الْمَحَطَّةِ فَقَطْ"
+          ],
+          "optionsEn": [
+            "In carriage six",
+            "In carriage three",
+            "Only at the station"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b1-14-hd",
+      "title": "The wrong day, in the dialect of Cairo",
+      "band": "B1",
+      "kind": "dialect",
+      "speakersNote": "Dina, the man in Nora's seat and the inspector, in maṣrī; the fuṣḥā is beside each line",
+      "gloss": [
+        {
+          "x": "كام",
+          "en": "how many, what number (maṣrī for كَمْ)"
+        },
+        {
+          "x": "تَلاتَة",
+          "en": "three (maṣrī for ثَلَاثَة: the ث is said t)"
+        },
+        {
+          "x": "نِمْرَة",
+          "en": "number (maṣrī for رَقْم)"
+        },
+        {
+          "x": "النَّهارْدَه",
+          "en": "today (maṣrī for الْيَوْمَ)"
+        },
+        {
+          "x": "بُكْرَه",
+          "en": "tomorrow (maṣrī for غَدًا)"
+        },
+        {
+          "x": "بِتاعِة",
+          "en": "belonging to, for (maṣrī)"
+        },
+        {
+          "x": "دَه",
+          "en": "this (maṣrī for هٰذَا)"
+        },
+        {
+          "x": "خالِص",
+          "en": "very, really (maṣrī)"
+        }
+      ],
+      "paras": [
+        [
+          {
+            "x": "لَوْ سَمَحْت، دَه كُرْسي صاحْبِتي، نِمْرَة تَلاتَة وعِشْرين.",
+            "dial": "egy",
+            "msa": "مِنْ فَضْلِكَ، هٰذَا مَقْعَدُ صَدِيقَتِي، رَقْمُ ثَلَاثَةٍ وَعِشْرِينَ.",
+            "en": "Excuse me, this is my friend's seat, number twenty-three.",
+            "s": "Dina"
+          },
+          {
+            "x": "لأ يا هانِم، دَه كُرْسِيّي أنا. بُصّي: عَرَبِيَّة أَرْبَعَة، كُرْسي تَلاتَة وعِشْرين.",
+            "dial": "egy",
+            "msa": "لَا يَا سَيِّدَتِي، هٰذَا مَقْعَدِي أَنَا. اُنْظُرِي: الْعَرَبَةُ الرَّابِعَةُ، الْمَقْعَدُ ثَلَاثَةٌ وَعِشْرُونَ.",
+            "en": "No, madam, this is my seat. Look: carriage four, seat twenty-three.",
+            "s": "Passenger"
+          },
+          {
+            "x": "خير يا جَماعَة؟ التَّذاكِر لَوْ سَمَحْتوا.",
+            "dial": "egy",
+            "msa": "مَا الْأَمْرُ؟ التَّذَاكِرَ مِنْ فَضْلِكُمْ.",
+            "en": "What's the matter, everyone? Tickets, please.",
+            "s": "Inspector"
+          },
+          {
+            "x": "النَّهارْدَه كام في الشَّهْر يا أُسْتاذ؟",
+            "dial": "egy",
+            "msa": "مَا تَارِيخُ الْيَوْمِ يَا أُسْتَاذُ؟",
+            "en": "What's the date today, sir?",
+            "s": "Inspector"
+          },
+          {
+            "x": "اِتْنين وعِشْرين.",
+            "dial": "egy",
+            "msa": "الثَّانِي وَالْعِشْرُونَ.",
+            "en": "The twenty-second.",
+            "s": "Passenger"
+          },
+          {
+            "x": "وتَذْكَرْتَك بِتاعِة يوم تَلاتَة وعِشْرين. يَعْني بُكْرَه.",
+            "dial": "egy",
+            "msa": "وَتَذْكِرَتُكَ لِيَوْمِ الثَّالِثِ وَالْعِشْرِينَ، أَيْ لِلْغَدِ.",
+            "en": "And your ticket is for the twenty-third. That means tomorrow.",
+            "s": "Inspector"
+          },
+          {
+            "x": "يا خَبَر! آسِف خالِص يا جَماعَة.",
+            "dial": "egy",
+            "msa": "يَا إِلٰهِي! أَنَا آسِفٌ جِدًّا.",
+            "en": "Oh dear! I'm really sorry, everyone.",
+            "s": "Passenger"
+          },
+          {
+            "x": "وَلا يِهِمَّك. فيه كُرْسي فاضي هِناك.",
+            "dial": "egy",
+            "msa": "لَا عَلَيْكَ. يُوجَدُ مَقْعَدٌ فَارِغٌ هُنَاكَ.",
+            "en": "Never mind. There's an empty seat over there.",
+            "s": "Dina"
+          }
+        ]
+      ],
+      "questions": [
+        {
+          "q": "دِينَا تَقُولُ: نِمْرَة تَلاتَة وعِشْرين. مَا رَقْمُ الْمَقْعَدِ؟",
+          "en": "Dina says نِمْرَة تَلاتَة وعِشْرين. What is the seat number?",
+          "options": [
+            "ثَلَاثَةَ عَشَرَ",
+            "ثَلَاثَةٌ وَعِشْرُونَ",
+            "ثَلَاثُونَ"
+          ],
+          "optionsEn": [
+            "Thirteen",
+            "Twenty-three",
+            "Thirty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "فِي أَيِّ عَرَبَةٍ الْمَقْعَدُ؟",
+          "en": "Which carriage is the seat in?",
+          "options": [
+            "فِي الْعَرَبَةِ الرَّابِعَةِ",
+            "فِي الْعَرَبَةِ الثَّالِثَةِ",
+            "فِي الْعَرَبَةِ الثَّانِيَةِ"
+          ],
+          "optionsEn": [
+            "Carriage four",
+            "Carriage three",
+            "Carriage two"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "الْمُفَتِّشُ يَسْأَلُ: النَّهارْدَه كام في الشَّهْر؟ مَاذَا يُرِيدُ أَنْ يَعْرِفَ؟",
+          "en": "The inspector asks النَّهارْدَه كام في الشَّهْر؟ What does he want to know?",
+          "options": [
+            "ثَمَنَ التَّذْكِرَةِ",
+            "عَدَدَ الرُّكَّابِ",
+            "تَارِيخَ الْيَوْمِ"
+          ],
+          "optionsEn": [
+            "The price of the ticket",
+            "The number of passengers",
+            "Today's date"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "الْمُفَتِّشُ يَقُولُ: يَعْني بُكْرَه. مَا مَعْنَى بُكْرَه؟",
+          "en": "The inspector says يَعْني بُكْرَه. What does بُكْرَه mean?",
+          "options": [
+            "أَمْسِ",
+            "غَدًا",
+            "الْيَوْمَ"
+          ],
+          "optionsEn": [
+            "yesterday",
+            "tomorrow",
+            "today"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "مَاذَا يَقُولُ الرَّجُلُ فِي النِّهَايَةِ؟",
+          "en": "What does the man say at the end?",
+          "options": [
+            "إِنَّهُ آسِفٌ جِدًّا",
+            "إِنَّ الْمَقْعَدَ مَقْعَدُهُ",
+            "إِنَّهُ لَنْ يَنْتَقِلَ"
+          ],
+          "optionsEn": [
+            "He's very sorry.",
+            "The seat is his.",
+            "He won't move."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b1-14-d1",
+      "title": "Eleven to ninety-nine",
+      "lines": [
+        {
+          "x": "فِي الصَّفِّ أَحَدَ عَشَرَ طَالِبًا وَإِحْدَى عَشْرَةَ طَالِبَةً.",
+          "en": "There are eleven boys and eleven girls in the class."
+        },
+        {
+          "x": "اِنْتَظَرْنَا الْقِطَارَ خَمْسَ عَشْرَةَ دَقِيقَةً عَلَى الرَّصِيفِ.",
+          "en": "We waited fifteen minutes for the train on the platform."
+        },
+        {
+          "x": "رَجَعَ أَخِي مِنَ السَّفَرِ بَعْدَ اثْنَيْ عَشَرَ يَوْمًا.",
+          "en": "My brother came back from his trip twelve days later."
+        },
+        {
+          "x": "تَسْكُنُ عَمَّتِي فِي الطَّابِقِ الثَّالِثَ عَشَرَ.",
+          "en": "My aunt lives on the thirteenth floor."
+        },
+        {
+          "x": "عُمْرُ جَدِّي سِتَّةٌ وَسَبْعُونَ عَامًا.",
+          "en": "My grandfather is seventy-six."
+        },
+        {
+          "x": "كَانَ فِي الْعَرَبَةِ ثَلَاثَةٌ وَأَرْبَعُونَ رَاكِبًا.",
+          "en": "There were forty-three passengers in the carriage."
+        },
+        {
+          "x": "فِي الصُّنْدُوقِ ثَمَانٍ وَعِشْرُونَ صُورَةً قَدِيمَةً.",
+          "en": "There are twenty-eight old photos in the box."
+        },
+        {
+          "x": "كَمْ تَذْكِرَةً اشْتَرَيْتُمْ لِلرِّحْلَةِ؟",
+          "en": "How many tickets did you buy for the trip? (to a group)"
+        },
+        {
+          "x": "وُلِدَتْ أُخْتِي فِي التَّاسِعَ عَشَرَ مِنْ آذَارَ.",
+          "en": "My sister was born on the nineteenth of March."
+        },
+        {
+          "x": "يَصِلُ الْقِطَارُ فِي السَّاعَةِ الْحَادِيَةَ عَشْرَةَ.",
+          "en": "The train arrives at eleven o'clock."
+        },
+        {
+          "x": "بَقِيَ تِسْعَةٌ وَأَرْبَعُونَ يَوْمًا قَبْلَ الْمَعْرِضِ.",
+          "en": "There are forty-nine days left before the exhibition."
+        }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b1-14-tr1",
+      "title": "Dina's post",
+      "intro": "That evening Dina writes on the exhibition's page. Write the numbers in words, except the year.",
+      "lines": [
+        {
+          "en": "Today we came to Alexandria by train from Cairo.",
+          "x": "الْيَوْمَ وَصَلْنَا إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ مِنَ الْقَاهِرَةِ.",
+          "alts": [
+            "وَصَلْنَا الْيَوْمَ إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ مِنَ الْقَاهِرَةِ.",
+            "الْيَوْمَ جِئْنَا إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ مِنَ الْقَاهِرَةِ.",
+            "جِئْنَا الْيَوْمَ إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ مِنَ الْقَاهِرَةِ.",
+            "الْيَوْمَ وَصَلْنَا إِلَى الْإِسْكَنْدَرِيَّةِ مِنَ الْقَاهِرَةِ بِالْقِطَارِ.",
+            "وَصَلْنَا الْيَوْمَ مِنَ الْقَاهِرَةِ إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ.",
+            "الْيَوْمَ جِئْنَا مِنَ الْقَاهِرَةِ إِلَى الْإِسْكَنْدَرِيَّةِ بِالْقِطَارِ."
+          ]
+        },
+        {
+          "en": "So far there are eighty-eight photos in the exhibition.",
+          "x": "حَتَّى الْآنَ فِي الْمَعْرِضِ ثَمَانٍ وَثَمَانُونَ صُورَةً.",
+          "alts": [
+            "فِي الْمَعْرِضِ حَتَّى الْآنَ ثَمَانٍ وَثَمَانُونَ صُورَةً.",
+            "فِي الْمَعْرِضِ ثَمَانٍ وَثَمَانُونَ صُورَةً حَتَّى الْآنَ.",
+            "حَتَّى الْآنَ هُنَاكَ ثَمَانٍ وَثَمَانُونَ صُورَةً فِي الْمَعْرِضِ.",
+            "حَتَّى الْآنَ فِي الْمَعْرِضِ ٨٨ صُورَةً.",
+            "حَتَّى الْآنَ فِي الْمَعْرِضِ 88 صُورَةً."
+          ]
+        },
+        {
+          "en": "Only eleven of them have a name and a date.",
+          "x": "إِحْدَى عَشْرَةَ مِنْهَا فَقَطْ لَهَا اسْمٌ وَتَارِيخٌ.",
+          "alts": [
+            "إِحْدَى عَشْرَةَ صُورَةً مِنْهَا فَقَطْ لَهَا اسْمٌ وَتَارِيخٌ.",
+            "لِإِحْدَى عَشْرَةَ مِنْهَا فَقَطْ اسْمٌ وَتَارِيخٌ.",
+            "فَقَطْ إِحْدَى عَشْرَةَ مِنْهَا لَهَا اسْمٌ وَتَارِيخٌ.",
+            "إِحْدَى عَشْرَةَ صُورَةً فَقَطْ لَهَا اسْمٌ وَتَارِيخٌ."
+          ]
+        },
+        {
+          "en": "In my grandmother's box for 1974 there are forty-three films.",
+          "x": "فِي صُنْدُوقِ جَدَّتِي لِعَامِ ١٩٧٤ ثَلَاثَةٌ وَأَرْبَعُونَ فِيلْمًا.",
+          "alts": [
+            "فِي صُنْدُوقِ جَدَّتِي لِعَامِ 1974 ثَلَاثَةٌ وَأَرْبَعُونَ فِيلْمًا.",
+            "فِي صُنْدُوقِ جَدَّتِي لِسَنَةِ ١٩٧٤ ثَلَاثَةٌ وَأَرْبَعُونَ فِيلْمًا.",
+            "فِي صُنْدُوقِ جَدَّتِي لِسَنَةِ 1974 ثَلَاثَةٌ وَأَرْبَعُونَ فِيلْمًا.",
+            "فِي صُنْدُوقِ عَامِ ١٩٧٤ عِنْدَ جَدَّتِي ثَلَاثَةٌ وَأَرْبَعُونَ فِيلْمًا.",
+            "فِي صُنْدُوقِ جَدَّتِي لِعَامِ ١٩٧٤ ثَلَاثَةٌ وَأَرْبَعُونَ فِلْمًا.",
+            "فِي صُنْدُوقِ جَدَّتِي لِعَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَأَرْبَعَةٍ وَسَبْعِينَ ثَلَاثَةٌ وَأَرْبَعُونَ فِيلْمًا."
+          ]
+        },
+        {
+          "en": "The exhibition opens on the tenth of June.",
+          "x": "يُفْتَحُ الْمَعْرِضُ فِي الْعَاشِرِ مِنْ يُونْيُو.",
+          "alts": [
+            "يَفْتَحُ الْمَعْرِضُ أَبْوَابَهُ فِي الْعَاشِرِ مِنْ يُونْيُو.",
+            "الْمَعْرِضُ يُفْتَحُ فِي الْعَاشِرِ مِنْ يُونْيُو.",
+            "يُفْتَحُ الْمَعْرِضُ فِي الْعَاشِرِ مِنْ حَزِيرَانَ.",
+            "يُفْتَحُ الْمَعْرِضُ فِي الْعَاشِرِ مِنْ شَهْرِ يُونْيُو.",
+            "سَيُفْتَحُ الْمَعْرِضُ فِي الْعَاشِرِ مِنْ يُونْيُو."
+          ]
+        },
+        {
+          "en": "Forty-nine days are left, and we need your help!",
+          "x": "بَقِيَ تِسْعَةٌ وَأَرْبَعُونَ يَوْمًا، وَنَحْتَاجُ إِلَى مُسَاعَدَتِكُمْ!",
+          "alts": [
+            "بَقِيَ تِسْعَةٌ وَأَرْبَعُونَ يَوْمًا، وَنَحْنُ نَحْتَاجُ إِلَى مُسَاعَدَتِكُمْ!",
+            "بَقِيَ تِسْعَةٌ وَأَرْبَعُونَ يَوْمًا وَنَحْتَاجُ إِلَى مُسَاعَدَتِكُمْ.",
+            "بَقِيَ لَنَا تِسْعَةٌ وَأَرْبَعُونَ يَوْمًا، وَنَحْتَاجُ إِلَى مُسَاعَدَتِكُمْ!",
+            "بَقِيَ ٤٩ يَوْمًا، وَنَحْتَاجُ إِلَى مُسَاعَدَتِكُمْ!",
+            "بَقِيَ 49 يَوْمًا، وَنَحْتَاجُ إِلَى مُسَاعَدَتِكُمْ!"
+          ]
+        }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b1-14-b1",
+      "title": "One empty seat",
+      "sents": [
+        {
+          "x": "فِي الصَّيْفِ الْمَاضِي سَافَرْتُ مَعَ أُخْتِي بِالْقِطَارِ.",
+          "en": "Last summer I travelled by train with my sister."
+        },
+        {
+          "x": "اِشْتَرَيْتُ تَذْكِرَتَيْنِ بِسِتِّينَ جُنَيْهًا مِنْ شُبَّاكِ التَّذَاكِرِ.",
+          "en": "I bought two tickets for sixty pounds at the ticket window."
+        },
+        {
+          "x": "وَصَلْنَا إِلَى الرَّصِيفِ قَبْلَ قِيَامِ الْقِطَارِ بِرُبْعِ سَاعَةٍ.",
+          "en": "We got to the platform a quarter of an hour before the train left."
+        },
+        {
+          "x": "لٰكِنَّ الْقِطَارَ قَامَ بَعْدَ مَوْعِدِهِ بِعِشْرِينَ دَقِيقَةً.",
+          "en": "But the train left twenty minutes late."
+        },
+        {
+          "x": "كَانَ فِي عَرَبَتِنَا خَمْسَةٌ وَأَرْبَعُونَ رَاكِبًا، وَكَانَتْ كُلُّ الْمَقَاعِدِ مَشْغُولَةً إِلَّا مَقْعَدًا وَاحِدًا.",
+          "en": "There were forty-five passengers in our carriage, and every seat was taken except one."
+        },
+        {
+          "x": "جَلَسَتْ أُخْتِي فِيهِ، وَوَقَفْتُ أَنَا عِنْدَ النَّافِذَةِ ثَلَاثَ سَاعَاتٍ.",
+          "en": "My sister sat in it, and I stood at the window for three hours."
+        },
+        {
+          "x": "وَصَلْنَا فِي السَّاعَةِ الْحَادِيَةَ عَشْرَةَ لَيْلًا، وَفِي الْمَحَطَّةِ كَانَتْ أُمِّي تَنْتَظِرُنَا.",
+          "en": "We arrived at eleven at night, and my mother was waiting for us at the station."
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b1-14-sc1",
+      "title": "At the ticket window in Ramses station",
+      "speaker": "Clerk",
+      "brief": "You are at the ticket window in Ramses station in Cairo with a friend. Be polite, and say أَنْتَ to the clerk. Buy two tickets to Alexandria for today: first class, there and back, coming back on Sunday. Ask for seats side by side, the platform and the time, and the next train.",
+      "turns": [
+        {
+          "npc": "صَبَاحُ الْخَيْرِ. تَفَضَّلْ، أَيُّ خِدْمَةٍ؟",
+          "npcEn": "Good morning. Yes, how can I help?",
+          "intent": "Greet him, and ask for two tickets to Alexandria.",
+          "accept": [
+            "صَبَاحُ النُّورِ. أُرِيدُ تَذْكِرَتَيْنِ إِلَى الْإِسْكَنْدَرِيَّةِ مِنْ فَضْلِكَ.",
+            "صَبَاحُ النُّورِ، تَذْكِرَتَانِ إِلَى الْإِسْكَنْدَرِيَّةِ لَوْ سَمَحْتَ.",
+            "صَبَاحُ الْخَيْرِ. مِنْ فَضْلِكَ، نُرِيدُ تَذْكِرَتَيْنِ إِلَى الْإِسْكَنْدَرِيَّةِ."
+          ],
+          "require": [
+            {
+              "label": "greet him",
+              "type": "say",
+              "any": [
+                "مَرْحَبًا",
+                "أَهْلًا",
+                "أَهْلَا وَسَهْلَا",
+                "اَلسَّلَامُ عَلَيْكُمْ",
+                "صَبَاح",
+                "مَسَاء",
+                "أَلُو",
+                "هَلَا"
+              ]
+            },
+            {
+              "label": "two tickets: تَذْكِرَتَيْنِ",
+              "type": "say",
+              "any": [
+                "تَذْكِرَتَيْن",
+                "تَذْكِرَتَان"
+              ]
+            },
+            {
+              "label": "Alexandria",
+              "type": "say",
+              "any": [
+                "الْإِسْكَنْدَرِيَّة",
+                "إِسْكَنْدَرِيَّة",
+                "لِلْإِسْكَنْدَرِيَّة"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "لِلْيَوْمِ؟ الدَّرَجَةُ الْأُولَى أَمِ الثَّانِيَةُ؟",
+          "npcEn": "For today? First class or second?",
+          "intent": "Say yes, for today, first class.",
+          "accept": [
+            "نَعَمْ، لِلْيَوْمِ، الدَّرَجَةُ الْأُولَى مِنْ فَضْلِكَ.",
+            "نَعَمْ لِلْيَوْمِ. الْأُولَى لَوْ سَمَحْتَ.",
+            "لِلْيَوْمِ، فِي الدَّرَجَةِ الْأُولَى."
+          ],
+          "require": [
+            {
+              "label": "today",
+              "type": "say",
+              "any": [
+                "لِلْيَوْم",
+                "الْيَوْم"
+              ]
+            },
+            {
+              "label": "first class",
+              "type": "say",
+              "any": [
+                "الْأُولَى",
+                "أُولَى"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "ذَهَابًا فَقَطْ أَمْ ذَهَابًا وَإِيَابًا؟",
+          "npcEn": "One way or return?",
+          "intent": "Say there and back, and that you are coming back on Sunday.",
+          "accept": [
+            "ذَهَابًا وَإِيَابًا، وَنَرْجِعُ يَوْمَ الْأَحَدِ.",
+            "ذَهَابًا وَإِيَابًا مِنْ فَضْلِكَ. سَنَرْجِعُ يَوْمَ الْأَحَدِ.",
+            "ذَهَابًا وَإِيَابًا، وَالْإِيَابُ يَوْمَ الْأَحَدِ."
+          ],
+          "require": [
+            {
+              "label": "there and back",
+              "type": "say",
+              "any": [
+                "إِيَاب*",
+                "وَإِيَاب*",
+                "الْإِيَاب*",
+                "رُجُوع*"
+              ]
+            },
+            {
+              "label": "Sunday",
+              "type": "say",
+              "any": [
+                "الْأَحَد",
+                "أَحَد"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "التَّذْكِرَةُ ذَهَابًا وَإِيَابًا بِمِئَةٍ وَتِسْعِينَ جُنَيْهًا، فَالْمَجْمُوعُ ثَلَاثُمِئَةٍ وَثَمَانُونَ جُنَيْهًا.",
+          "npcEn": "A return ticket is a hundred and ninety pounds, so that's three hundred and eighty in all.",
+          "intent": "Say that's fine, and ask if you can sit side by side.",
+          "accept": [
+            "طَيِّبٌ. هَلْ يُمْكِنُ أَنْ نَجْلِسَ بِجَانِبِ بَعْضِنَا؟",
+            "حَسَنًا. هَلْ هُنَاكَ مَقْعَدَانِ مُتَجَاوِرَانِ؟",
+            "لَا بَأْسَ. مِنْ فَضْلِكَ، هَلْ يُمْكِنُ أَنْ تَكُونَ الْمَقَاعِدُ مُتَجَاوِرَةً؟"
+          ],
+          "require": [
+            {
+              "label": "that's fine",
+              "type": "say",
+              "any": [
+                "طَيِّب",
+                "حَسَنًا",
+                "لَا بَأْسَ",
+                "تَمَام",
+                "مُوَافِق",
+                "مُمْتَاز"
+              ]
+            },
+            {
+              "label": "side by side",
+              "type": "say",
+              "any": [
+                "بِجَانِب*",
+                "جَنْب*",
+                "مُتَجَاوِر*",
+                "مَعًا"
+              ]
+            },
+            {
+              "type": "question",
+              "label": "ask a question, with its question mark"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "طَبْعًا: الْعَرَبَةُ الثَّالِثَةُ، الْمَقْعَدَانِ سَبْعَةَ عَشَرَ وَثَمَانِيَةَ عَشَرَ.",
+          "npcEn": "Of course: carriage three, seats seventeen and eighteen.",
+          "intent": "Ask which platform the train leaves from, and at what time.",
+          "accept": [
+            "شُكْرًا. مِنْ أَيِّ رَصِيفٍ يَقُومُ الْقِطَارُ، وَفِي أَيِّ سَاعَةٍ؟",
+            "وَمِنْ أَيِّ رَصِيفٍ؟ وَمَتَى يَقُومُ الْقِطَارُ؟",
+            "مَا رَقْمُ الرَّصِيفِ، وَمَتَى الْقِيَامُ؟"
+          ],
+          "require": [
+            {
+              "label": "the platform",
+              "type": "say",
+              "any": [
+                "رَصِيف*",
+                "الرَّصِيف*"
+              ]
+            },
+            {
+              "label": "when: مَتَى or أَيِّ سَاعَةٍ",
+              "type": "say",
+              "any": [
+                "مَتَى",
+                "سَاعَة*",
+                "السَّاعَة*",
+                "وَقْت*"
+              ]
+            },
+            {
+              "type": "question",
+              "label": "ask a question, with its question mark"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "مِنَ الرَّصِيفِ رَقْمِ ثَلَاثَةٍ، فِي السَّاعَةِ الثَّانِيَةَ عَشْرَةَ وَالرُّبْعِ. بَقِيَتْ عِشْرُونَ دَقِيقَةً فَقَطْ.",
+          "npcEn": "From platform three, at a quarter past twelve. There are only twenty minutes left.",
+          "intent": "Ask when the next train is, in case you miss this one.",
+          "accept": [
+            "وَمَتَى الْقِطَارُ التَّالِي؟",
+            "وَإِذَا تَأَخَّرْنَا، مَتَى الْقِطَارُ التَّالِي؟",
+            "وَفِي أَيِّ سَاعَةٍ الْقِطَارُ الْقَادِمُ؟"
+          ],
+          "require": [
+            {
+              "label": "the next train",
+              "type": "say",
+              "any": [
+                "التَّالِي",
+                "تَالٍ",
+                "الْقَادِم",
+                "بَعْدَهُ"
+              ]
+            },
+            {
+              "type": "question",
+              "label": "ask a question, with its question mark"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "فِي السَّاعَةِ الثَّانِيَةِ وَالنِّصْفِ، مِنَ الرَّصِيفِ رَقْمِ سِتَّةٍ. لٰكِنَّهُ يَقِفُ فِي كُلِّ الْمَحَطَّاتِ!",
+          "npcEn": "At half past two, from platform six. But it stops at every station!",
+          "intent": "Pay, thank him and say goodbye.",
+          "accept": [
+            "إِذَنْ نُسْرِعُ! تَفَضَّلْ، ثَلَاثُمِئَةٍ وَثَمَانُونَ جُنَيْهًا. شُكْرًا، مَعَ السَّلَامَةِ.",
+            "تَفَضَّلْ. شُكْرًا جَزِيلًا، مَعَ السَّلَامَةِ!",
+            "شُكْرًا لَكَ. هٰذِهِ ثَلَاثُمِئَةٍ وَثَمَانُونَ. إِلَى اللِّقَاءِ."
+          ],
+          "require": [
+            {
+              "label": "pay",
+              "type": "say",
+              "any": [
+                "تَفَضَّل*",
+                "هٰذِهِ",
+                "هٰذَا",
+                "خُذْ",
+                "جُنَيْه*",
+                "ثَلَاثُمِئَة*"
+              ]
+            },
+            {
+              "label": "thank him",
+              "type": "say",
+              "any": [
+                "شُكْرًا",
+                "أَشْكُرُكَ",
+                "أَشْكُرُكِ",
+                "أَشْكُرُكُمْ",
+                "شُكْرٌ",
+                "مَشْكُور",
+                "مَشْكُورَة",
+                "مُتَشَكِّر"
+              ]
+            },
+            {
+              "label": "say goodbye",
+              "type": "say",
+              "any": [
+                "مَعَ السَّلَامَة",
+                "إِلَى اللِّقَاء",
+                "سَلَام",
+                "تُصْبِح* عَلَى خَيْر",
+                "أَرَاكَ",
+                "أَرَاكِ",
+                "أَرَاكُمْ",
+                "يَوْمًا سَعِيدًا",
+                "مَسَاءً سَعِيدًا",
+                "نَهَارُكَ سَعِيد",
+                "بَاي"
+              ]
+            }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b1-14-k1",
+      "title": "Trains, dates and numbers",
+      "brief": "An interview, a role play and two short talks. Say two or three sentences each time, and five or six for the last two. The questions are put to a man; to a woman they are مِيلَادِكِ, عَائِلَتِكِ, تَقْرَئِينَ, تَقْضِينَ, قِطَارُكِ, أَرَدْتِ, تُسَافِرِي, تَأْخُذِينَ, حَدِّثِينَا, صِفِي, لَكِ, قُولِي. Speech without the case endings is right too.",
+      "prompts": [
+        {
+          "x": "مَا تَارِيخُ مِيلَادِكَ، وَكَمْ عُمْرُ أَكْبَرِ شَخْصٍ وَأَصْغَرِ شَخْصٍ فِي عَائِلَتِكَ؟",
+          "en": "What is your date of birth, and how old are the oldest and the youngest people in your family? (to a man)",
+          "s": "Dina",
+          "hints": [
+            "وُلِدْتُ فِي ... مِنْ ...",
+            "عُمْرُ جَدِّي ... عَامًا",
+            "أَصْغَرُ شَخْصٍ ..."
+          ],
+          "model": [
+            {
+              "x": "وُلِدْتُ فِي الْخَامِسَ عَشَرَ مِنْ أَيْلُولَ.",
+              "en": "I was born on the fifteenth of September."
+            },
+            {
+              "x": "أَكْبَرُ شَخْصٍ فِي عَائِلَتِي جَدَّتِي، وَعُمْرُهَا تِسْعٌ وَثَمَانُونَ سَنَةً.",
+              "en": "The oldest person in my family is my grandmother, and she's eighty-nine."
+            },
+            {
+              "x": "وَأَصْغَرُ شَخْصٍ ابْنُ أَخِي، وَعُمْرُهُ أَحَدَ عَشَرَ شَهْرًا فَقَطْ.",
+              "en": "And the youngest is my brother's son, and he's only eleven months old."
+            }
+          ]
+        },
+        {
+          "x": "كَمْ كِتَابًا تَقْرَأُ فِي السَّنَةِ، وَكَمْ سَاعَةً تَقْضِي أَمَامَ الشَّاشَةِ فِي الْيَوْمِ؟",
+          "en": "How many books do you read in a year, and how many hours do you spend in front of a screen in a day? (to a man)",
+          "s": "Rana",
+          "hints": [
+            "أَقْرَأُ ... كِتَابًا",
+            "أَقْضِي ... سَاعَاتٍ",
+            "أَكْثَرَ مِنْ ..."
+          ],
+          "model": [
+            {
+              "x": "أَقْرَأُ خَمْسَةَ عَشَرَ كِتَابًا فِي السَّنَةِ تَقْرِيبًا، أَكْثَرُهَا فِي الصَّيْفِ.",
+              "en": "I read about fifteen books a year, most of them in the summer."
+            },
+            {
+              "x": "لٰكِنِّي أَقْضِي أَمَامَ الشَّاشَةِ تِسْعَ سَاعَاتٍ فِي الْيَوْمِ، بِسَبَبِ الْعَمَلِ.",
+              "en": "But I spend nine hours a day in front of a screen, because of work."
+            },
+            {
+              "x": "هٰذَا كَثِيرٌ جِدًّا، أَعْرِفُ!",
+              "en": "That's far too much, I know!"
+            }
+          ]
+        },
+        {
+          "x": "آسِفٌ، قِطَارُكَ أُلْغِيَ الْيَوْمَ.",
+          "en": "Role play. At the station the clerk tells you: Sorry, your train has been cancelled today. Ask why, ask about the next train and its platform, and ask whether your ticket is good for it.",
+          "s": "Clerk",
+          "hints": [
+            "لِمَاذَا ...؟",
+            "مَتَى الْقِطَارُ التَّالِي؟",
+            "مِنْ أَيِّ رَصِيفٍ ...؟",
+            "هَلْ تَذْكِرَتِي ...؟"
+          ],
+          "model": [
+            {
+              "x": "أُلْغِيَ؟ لِمَاذَا؟ مَاذَا حَدَثَ؟",
+              "en": "Cancelled? Why? What happened?"
+            },
+            {
+              "x": "وَمَتَى الْقِطَارُ التَّالِي، وَمِنْ أَيِّ رَصِيفٍ يَقُومُ؟",
+              "en": "And when is the next train, and which platform does it leave from?"
+            },
+            {
+              "x": "وَهَلْ أَسْتَطِيعُ أَنْ أَرْكَبَهُ بِنَفْسِ التَّذْكِرَةِ، أَمْ يَجِبُ أَنْ أَشْتَرِيَ تَذْكِرَةً جَدِيدَةً؟",
+              "en": "And can I take it with the same ticket, or must I buy a new one?"
+            }
+          ]
+        },
+        {
+          "x": "إِذَا أَرَدْتَ أَنْ تُسَافِرَ ثَلَاثَمِئَةِ كِيلُومِتْرٍ، هَلْ تَأْخُذُ الْقِطَارَ أَمِ الطَّائِرَةَ أَمِ السَّيَّارَةَ؟ لِمَاذَا؟",
+          "en": "If you wanted to travel three hundred kilometres, would you take the train, the plane or the car? Why? Give two reasons. (to a man)",
+          "s": "Ahmad",
+          "hints": [
+            "فِي رَأْيِي ...",
+            "أَوَّلًا ...",
+            "ثَانِيًا ...",
+            "أَرْخَصُ, أَسْرَعُ, أَرْيَحُ"
+          ],
+          "model": [
+            {
+              "x": "فِي رَأْيِي الْقِطَارُ أَحْسَنُ، لِسَبَبَيْنِ.",
+              "en": "In my opinion the train is best, for two reasons."
+            },
+            {
+              "x": "أَوَّلًا، هُوَ أَرْخَصُ مِنَ الطَّائِرَةِ، وَالْمَحَطَّةُ فِي وَسَطِ الْمَدِينَةِ.",
+              "en": "First, it's cheaper than the plane, and the station is in the middle of town."
+            },
+            {
+              "x": "ثَانِيًا، فِي الْقِطَارِ أَسْتَطِيعُ أَنْ أَقْرَأَ أَوْ أَعْمَلَ أَوْ أَنْظُرَ مِنَ النَّافِذَةِ.",
+              "en": "Second, on a train I can read or work or look out of the window."
+            },
+            {
+              "x": "السَّيَّارَةُ مُتْعِبَةٌ، وَفِي الطَّرِيقِ زَحْمَةٌ كَثِيرَةٌ.",
+              "en": "The car is tiring, and there's a lot of traffic on the road."
+            },
+            {
+              "x": "لٰكِنْ إِذَا كَانَ الْقِطَارُ مُتَأَخِّرًا سَاعَةً، أَنْدَمُ قَلِيلًا!",
+              "en": "But if the train is an hour late, I'm a bit sorry!"
+            }
+          ]
+        },
+        {
+          "x": "حَدِّثْنَا عَنْ رِحْلَةٍ حَدَثَتْ فِيهَا مُشْكِلَةٌ.",
+          "en": "Tell us about a journey where something went wrong. (to a man)",
+          "s": "Nadia",
+          "hints": [
+            "قَبْلَ ... سَنَوَاتٍ سَافَرْتُ ...",
+            "تَأَخَّرَ ..., أُلْغِيَ ..., ضَاعَتْ ...",
+            "فِي النِّهَايَةِ ..."
+          ],
+          "model": [
+            {
+              "x": "قَبْلَ ثَلَاثِ سَنَوَاتٍ سَافَرْتُ إِلَى إِسْكُتْلَنْدَا مَعَ صَدِيقٍ.",
+              "en": "Three years ago I travelled to Scotland with a friend."
+            },
+            {
+              "x": "تَأَخَّرَ قِطَارُنَا سَاعَتَيْنِ بِسَبَبِ الثَّلْجِ.",
+              "en": "Our train was two hours late because of the snow."
+            },
+            {
+              "x": "وَصَلْنَا فِي مُنْتَصَفِ اللَّيْلِ، وَكَانَ الْفُنْدُقُ مُغْلَقًا.",
+              "en": "We arrived at midnight, and the hotel was closed."
+            },
+            {
+              "x": "اِتَّصَلْنَا بِصَاحِبِ الْفُنْدُقِ إِحْدَى عَشْرَةَ مَرَّةً!",
+              "en": "We rang the hotel owner eleven times!"
+            },
+            {
+              "x": "فِي النِّهَايَةِ فَتَحَ الْبَابَ، وَأَعْطَانَا شَايًا حَارًّا.",
+              "en": "In the end he opened the door and gave us hot tea."
+            }
+          ]
+        },
+        {
+          "x": "صِفْ تَارِيخًا مِنَ السَّنَةِ مُهِمًّا لَكَ، وَقُلْ لِمَاذَا.",
+          "en": "Describe a date in the year that matters to you, and say why. (to a man)",
+          "s": "Musa",
+          "hints": [
+            "أَهَمُّ يَوْمٍ عِنْدِي ...",
+            "فِي هٰذَا الْيَوْمِ ...",
+            "كُلَّ سَنَةٍ ..."
+          ],
+          "model": [
+            {
+              "x": "أَهَمُّ يَوْمٍ فِي السَّنَةِ عِنْدِي هُوَ الثَّانِي عَشَرَ مِنْ أَيَّارَ.",
+              "en": "The most important day of the year for me is the twelfth of May."
+            },
+            {
+              "x": "فِي هٰذَا الْيَوْمِ، قَبْلَ اثْنَيْنِ وَعِشْرِينَ عَامًا، وُلِدَتِ ابْنَتِي الْكُبْرَى.",
+              "en": "On that day, twenty-two years ago, my elder daughter was born."
+            },
+            {
+              "x": "كُلَّ سَنَةٍ نَطْبُخُ أَكْلَتَهَا الْمُفَضَّلَةَ، وَيَأْتِي كُلُّ الْأَصْدِقَاءِ.",
+              "en": "Every year we cook her favourite dish, and all our friends come."
+            },
+            {
+              "x": "هِيَ الْآنَ تَسْكُنُ فِي بَلَدٍ آخَرَ، لٰكِنَّهَا تَرْجِعُ فِي هٰذَا الْيَوْمِ دَائِمًا.",
+              "en": "She lives in another country now, but she always comes back for that day."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-14-w1",
+      "title": "To the railway company",
+      "prompt": "Write an email to the railway company about a train that was ninety minutes late: the date and the train, what happened, what it cost you, and what you ask for. Use أَنْتُمْ. 100 to 150 words.",
+      "minWords": 100,
+      "maxWords": 150,
+      "plan": [
+        "Open: السَّادَةُ ... الْمُحْتَرَمُونَ، تَحِيَّةً طَيِّبَةً، وَبَعْدُ،",
+        "The date and the train: فِي ... مِنْ ... رَكِبْتُ الْقِطَارَ رَقْمَ ...",
+        "What happened: تَأَخَّرَ الْقِطَارُ تِسْعِينَ دَقِيقَةً, لَمْ يَعْمَلِ التَّكْيِيفُ",
+        "What it cost you: لِذٰلِكَ ...",
+        "Your request (compensation: تَعْوِيض): أَرْجُو أَنْ ...",
+        "Close: مَعَ الشُّكْرِ، وَتَفَضَّلُوا بِقَبُولِ الِاحْتِرَامِ"
+      ],
+      "checks": [
+        {
+          "label": "a formal opening",
+          "type": "contains",
+          "any": [
+            "تَحِيَّةً طَيِّبَةً",
+            "الْمُحْتَرَمُ",
+            "الْمُحْتَرَمُونَ",
+            "الْمُحْتَرَمِينَ",
+            "الْمُحْتَرَمَةُ"
+          ]
+        },
+        {
+          "label": "the train",
+          "type": "contains",
+          "any": [
+            "الْقِطَارَ",
+            "الْقِطَارُ",
+            "الْقِطَارِ",
+            "قِطَارَ",
+            "قِطَارُ",
+            "وَالْقِطَارُ"
+          ]
+        },
+        {
+          "label": "the delay: تَأَخَّرَ or تَأْخِير",
+          "type": "contains",
+          "any": [
+            "تَأَخَّرَ",
+            "وَتَأَخَّرَ",
+            "فَتَأَخَّرَ",
+            "تَأْخِيرٌ",
+            "تَأْخِيرٍ",
+            "التَّأْخِيرُ",
+            "التَّأْخِيرِ",
+            "التَّأْخِيرَ",
+            "لِلتَّأْخِيرِ",
+            "بِسَبَبِ"
+          ]
+        },
+        {
+          "label": "ninety",
+          "type": "contains",
+          "any": [
+            "تِسْعِينَ",
+            "تِسْعُونَ",
+            "بِتِسْعِينَ",
+            "وَتِسْعِينَ",
+            "وَتِسْعُونَ",
+            "٩٠",
+            "90"
+          ]
+        },
+        {
+          "label": "your request: أَرْجُو",
+          "type": "contains",
+          "any": [
+            "أَرْجُو",
+            "وَأَرْجُو",
+            "فَأَرْجُو",
+            "نَرْجُو",
+            "وَنَرْجُو"
+          ]
+        },
+        {
+          "label": "a formal close",
+          "type": "contains",
+          "any": [
+            "الشُّكْرِ",
+            "الِاحْتِرَامِ",
+            "وَتَفَضَّلُوا",
+            "التَّحِيَّاتِ"
+          ]
+        }
+      ],
+      "model": "السَّادَةُ الْمُحْتَرَمُونَ فِي شَرِكَةِ الْقِطَارَاتِ، تَحِيَّةً طَيِّبَةً، وَبَعْدُ، فِي الْخَامِسَ عَشَرَ مِنْ أَبْرِيل رَكِبْتُ الْقِطَارَ رَقْمَ تِسْعَةٍ وَخَمْسِينَ مِنَ الْقَاهِرَةِ إِلَى الْإِسْكَنْدَرِيَّةِ، فِي الدَّرَجَةِ الْأُولَى. كَانَ مَوْعِدُ الْقِيَامِ فِي السَّاعَةِ السَّادِسَةِ مَسَاءً، لٰكِنَّ الْقِطَارَ قَامَ فِي السَّابِعَةِ وَالنِّصْفِ، أَيْ بَعْدَ مَوْعِدِهِ بِتِسْعِينَ دَقِيقَةً. وَلَمْ يَقُلْ لَنَا أَحَدٌ شَيْئًا عَنْ سَبَبِ التَّأْخِيرِ. ثُمَّ لَمْ يَعْمَلِ التَّكْيِيفُ فِي الْعَرَبَةِ الرَّابِعَةَ عَشْرَةَ، وَكَانَ فِيهَا أَطْفَالٌ كَثِيرُونَ. بِسَبَبِ هٰذَا التَّأْخِيرِ لَمْ أَصِلْ إِلَى عَشَاءِ عِيدِ مِيلَادِ أُمِّي، وَدَفَعْتُ ثَمَانِينَ جُنَيْهًا لِسَيَّارَةِ أُجْرَةٍ مِنَ الْمَحَطَّةِ. دَفَعْتُ لِلتَّذْكِرَةِ خَمْسَةً وَتِسْعِينَ جُنَيْهًا، وَأَرْجُو أَنْ تَرُدُّوا لِي نِصْفَ ثَمَنِهَا عَلَى الْأَقَلِّ، وَأَنْ تُصْلِحُوا التَّكْيِيفَ قَبْلَ الصَّيْفِ. مَعَ الشُّكْرِ، وَتَفَضَّلُوا بِقَبُولِ الِاحْتِرَامِ."
+    },
+    {
+      "id": "b1-14-w2",
+      "title": "How was the trip?",
+      "prompt": "A friend writes: «How did your trip go?» Reply: the dates and times, how many of you there were, one problem and one good moment. 80 to 120 words.",
+      "minWords": 80,
+      "maxWords": 130,
+      "plan": [
+        "Greet your friend and thank him or her: مَرْحَبًا يَا ...، شُكْرًا عَلَى رِسَالَتِكَ",
+        "When you went and came back: سَافَرْنَا فِي ... مِنْ ..., رَجَعْنَا ...",
+        "How many of you: كُنَّا ... أَشْخَاصٍ",
+        "One problem: لٰكِنْ ...",
+        "One good moment: أَجْمَلُ لَحْظَةٍ ...",
+        "Close: مَعَ حُبِّي, إِلَى اللِّقَاءِ"
+      ],
+      "checks": [
+        {
+          "label": "greet your friend",
+          "type": "contains",
+          "any": [
+            "مَرْحَبًا",
+            "عَزِيزَتِي",
+            "عَزِيزِي",
+            "أَهْلًا",
+            "يَا"
+          ]
+        },
+        {
+          "label": "coming back: رَجَعْنَا, رَجَعْتُ",
+          "type": "contains",
+          "any": [
+            "رَجَعْنَا",
+            "وَرَجَعْنَا",
+            "فَرَجَعْنَا",
+            "رَجَعْتُ",
+            "وَرَجَعْتُ",
+            "عُدْنَا",
+            "وَعُدْنَا",
+            "عُدْتُ",
+            "وَعُدْتُ"
+          ]
+        },
+        {
+          "label": "a time: السَّاعَةِ",
+          "type": "contains",
+          "any": [
+            "السَّاعَةِ",
+            "سَاعَةٍ",
+            "سَاعَتَيْنِ",
+            "سَاعَاتٍ"
+          ]
+        },
+        {
+          "label": "how many of you: كُنَّا",
+          "type": "contains",
+          "any": [
+            "كُنَّا",
+            "وَكُنَّا",
+            "فَكُنَّا"
+          ]
+        },
+        {
+          "label": "a problem: لٰكِنْ, لٰكِنَّ, مُشْكِلَة",
+          "type": "contains",
+          "any": [
+            "لٰكِنْ",
+            "وَلٰكِنْ",
+            "لٰكِنَّ",
+            "وَلٰكِنَّ",
+            "مُشْكِلَةٌ",
+            "مُشْكِلَةً",
+            "الْمُشْكِلَةُ"
+          ]
+        }
+      ],
+      "model": "مَرْحَبًا يَا سَامِي، شُكْرًا عَلَى رِسَالَتِكَ! كَانَتِ الرِّحْلَةُ رَائِعَةً. سَافَرْنَا فِي الثَّانِي عَشَرَ مِنْ تَمُّوزَ، وَرَجَعْنَا بَعْدَ أَحَدَ عَشَرَ يَوْمًا. كُنَّا خَمْسَةَ أَشْخَاصٍ: أَنَا وَأُخْتِي وَأَوْلَادُهَا الثَّلَاثَةُ. قَامَتِ الطَّائِرَةُ فِي السَّاعَةِ السَّادِسَةِ صَبَاحًا، فَنِمْنَا فِي الْمَطَارِ! لٰكِنَّ الْمُشْكِلَةَ الْكَبِيرَةَ كَانَتْ فِي الْيَوْمِ الثَّالِثِ: ضَاعَتْ حَقِيبَةُ ابْنِ أُخْتِي، وَفِيهَا كُلُّ ثِيَابِهِ. وَجَدُوهَا بَعْدَ يَوْمَيْنِ فِي مَدِينَةٍ أُخْرَى. وَأَجْمَلُ لَحْظَةٍ؟ فِي الْمَسَاءِ الْأَخِيرِ صَعِدْنَا إِلَى قَلْعَةٍ قَدِيمَةٍ، وَرَأَيْنَا الشَّمْسَ تَغِيبُ فِي الْبَحْرِ. سَأُرْسِلُ لَكَ الصُّوَرَ: عِنْدِي مِئَتَانِ وَثَلَاثُونَ صُورَةً! وَأَنْتَ، مَتَى تُسَافِرُ؟ اُكْتُبْ لِي قَرِيبًا. مَعَ حُبِّي."
+    }
+  ],
+  "test": [
+    {
+      "kind": "choose",
+      "lesson": "b1-14-l1",
+      "q": "eighteen cars",
+      "options": [
+        "ثَمَانِيَةَ عَشَرَ سَيَّارَةً",
+        "ثَمَانِيَ عَشْرَةَ سَيَّارَاتٍ",
+        "ثَمَانِيَ عَشْرَةَ سَيَّارَةً"
+      ],
+      "answer": 2,
+      "why": "سَيَّارَة is feminine: ثَمَانِيَ عَشْرَةَ, and the noun is singular: سَيَّارَةً."
+    },
+    {
+      "kind": "choose",
+      "lesson": "b1-14-l1",
+      "q": "fourteen days",
+      "options": [
+        "أَرْبَعَةَ عَشَرَ يَوْمًا",
+        "أَرْبَعَ عَشْرَةَ يَوْمًا",
+        "أَرْبَعَةَ عَشَرَ أَيَّامٍ"
+      ],
+      "answer": 0,
+      "why": "يَوْم is masculine: أَرْبَعَةَ عَشَرَ, then يَوْمًا."
+    },
+    {
+      "kind": "choose",
+      "lesson": "b1-14-l1",
+      "q": "Which floor?",
+      "x": "تَسْكُنُ فِي الطَّابِقِ الثَّانِيَ عَشَرَ.",
+      "options": [
+        "The second",
+        "The twentieth",
+        "The twelfth"
+      ],
+      "answer": 2,
+      "why": "الثَّانِيَ عَشَرَ = the twelfth."
+    },
+    {
+      "kind": "gap",
+      "lesson": "b1-14-l1",
+      "q": "رَجَعَتْ بَعْدَ ___ عَشَرَ يَوْمًا. (اِثْنَا)",
+      "x": "اثْنَيْ",
+      "alts": [
+        "اِثْنَيْ"
+      ],
+      "en": "She came back twelve days later.",
+      "why": "After بَعْدَ: اثْنَيْ, the ي shows."
+    },
+    {
+      "kind": "gap",
+      "lesson": "b1-14-l1",
+      "q": "فِي الْعَرَبَةِ سِتَّ ___ رَاكِبَةً.",
+      "x": "عَشْرَةَ",
+      "en": "There are sixteen women passengers in the carriage.",
+      "why": "رَاكِبَة is feminine: سِتَّ عَشْرَةَ."
+    },
+    {
+      "kind": "type",
+      "lesson": "b1-14-l1",
+      "en": "The train was thirteen minutes late.",
+      "x": "تَأَخَّرَ الْقِطَارُ ثَلَاثَ عَشْرَةَ دَقِيقَةً.",
+      "alts": [
+        "الْقِطَارُ تَأَخَّرَ ثَلَاثَ عَشْرَةَ دَقِيقَةً.",
+        "تَأَخَّرَ الْقِطَارُ ١٣ دَقِيقَةً.",
+        "تَأَخَّرَ الْقِطَارُ 13 دَقِيقَةً."
+      ],
+      "why": "دَقِيقَة is feminine: ثَلَاثَ عَشْرَةَ."
+    },
+    {
+      "kind": "fix",
+      "lesson": "b1-14-l1",
+      "bad": "اِشْتَرَيْنَا أَحَدَ عَشَرَ تَذْكِرَةً.",
+      "x": "اِشْتَرَيْنَا إِحْدَى عَشْرَةَ تَذْكِرَةً.",
+      "en": "We bought eleven tickets.",
+      "why": "تَذْكِرَة is feminine: إِحْدَى عَشْرَةَ."
+    },
+    {
+      "kind": "order",
+      "lesson": "b1-14-l1",
+      "en": "The porter carried seventeen bags.",
+      "x": "حَمَلَ الْحَمَّالُ سَبْعَ عَشْرَةَ حَقِيبَةً."
+    },
+    {
+      "kind": "choose",
+      "lesson": "b1-14-l2",
+      "q": "There are twenty-three men in the hall.",
+      "options": [
+        "فِي الصَّالَةِ ثَلَاثٌ وَعِشْرُونَ رَجُلًا.",
+        "فِي الصَّالَةِ ثَلَاثَةٌ وَعِشْرُونَ رَجُلًا.",
+        "فِي الصَّالَةِ ثَلَاثَةٌ وَعِشْرُونَ رِجَالًا."
+      ],
+      "answer": 1,
+      "why": "رَجُل is masculine: ثَلَاثَةٌ, and the noun is singular: رَجُلًا."
+    },
+    {
+      "kind": "choose",
+      "lesson": "b1-14-l2",
+      "q": "How old is she?",
+      "x": "عُمْرُهَا سِتٌّ وَسَبْعُونَ سَنَةً.",
+      "options": [
+        "67",
+        "76",
+        "16"
+      ],
+      "answer": 1,
+      "why": "The unit comes first: سِتٌّ وَسَبْعُونَ = 76."
+    },
+    {
+      "kind": "choose",
+      "lesson": "b1-14-l2",
+      "q": "How many films are in the box?",
+      "options": [
+        "كَمْ فِيلْمٌ فِي الصُّنْدُوقِ؟",
+        "كَمْ أَفْلَامًا فِي الصُّنْدُوقِ؟",
+        "كَمْ فِيلْمًا فِي الصُّنْدُوقِ؟"
+      ],
+      "answer": 2,
+      "why": "After كَمْ: a singular noun with -an."
+    },
+    {
+      "kind": "gap",
+      "lesson": "b1-14-l2",
+      "q": "سَافَرْتُ بَعْدَ ___ سَنَةً. (عِشْرُونَ)",
+      "x": "عِشْرِينَ",
+      "en": "I travelled twenty years later.",
+      "why": "After بَعْدَ: عِشْرِينَ."
+    },
+    {
+      "kind": "gap",
+      "lesson": "b1-14-l2",
+      "q": "وُلِدَ جَدِّي فِي الْعَاشِرِ ___ شَوَّالٍ.",
+      "x": "مِنْ",
+      "en": "My grandfather was born on the tenth of Shawwal.",
+      "why": "The day, then مِنْ and the month."
+    },
+    {
+      "kind": "type",
+      "lesson": "b1-14-l2",
+      "en": "There are forty-five passengers in the carriage.",
+      "x": "فِي الْعَرَبَةِ خَمْسَةٌ وَأَرْبَعُونَ رَاكِبًا.",
+      "alts": [
+        "فِي الْعَرَبَةِ ٤٥ رَاكِبًا.",
+        "فِي الْعَرَبَةِ 45 رَاكِبًا.",
+        "هُنَاكَ خَمْسَةٌ وَأَرْبَعُونَ رَاكِبًا فِي الْعَرَبَةِ.",
+        "فِي الْعَرَبَةِ خَمْسَةٌ وَأَرْبَعُونَ مِنَ الرُّكَّابِ."
+      ],
+      "why": "رَاكِب is masculine: خَمْسَةٌ, then the unit, وَ, the ten."
+    },
+    {
+      "kind": "fix",
+      "lesson": "b1-14-l2",
+      "bad": "عِنْدِي ثَلَاثُونَ وَاثْنَانِ كِتَابًا.",
+      "x": "عِنْدِي اثْنَانِ وَثَلَاثُونَ كِتَابًا.",
+      "en": "I've got thirty-two books.",
+      "why": "The unit comes first: اثْنَانِ وَثَلَاثُونَ."
+    },
+    {
+      "kind": "choose",
+      "lesson": "b1-14-l3",
+      "q": "What's in the carriage?",
+      "x": "التَّكْيِيفُ فِي الْعَرَبَةِ لَا يَعْمَلُ.",
+      "options": [
+        "The heating is too high.",
+        "The air conditioning doesn't work.",
+        "The window won't open."
+      ],
+      "answer": 1,
+      "why": "تَكْيِيف = air conditioning."
+    },
+    {
+      "kind": "choose",
+      "lesson": "b1-14-l3",
+      "q": "two seats side by side",
+      "options": [
+        "مَقْعَدَانِ مُتَجَاوِرَانِ",
+        "مَقْعَدَانِ مُتَجَاوِرٌ",
+        "مَقْعَدَيْنِ مُتَجَاوِرَتَانِ"
+      ],
+      "answer": 0,
+      "why": "The dual: مَقْعَدَانِ, and the adjective too: مُتَجَاوِرَانِ."
+    },
+    {
+      "kind": "gap",
+      "lesson": "b1-14-l3",
+      "q": "هٰذَا الْقِطَارُ مُتَّجِهٌ ___ الْإِسْكَنْدَرِيَّةِ.",
+      "x": "إِلَى",
+      "en": "This train is heading for Alexandria.",
+      "why": "مُتَّجِهٌ إِلَى = heading for."
+    },
+    {
+      "kind": "type",
+      "lesson": "b1-14-l3",
+      "en": "From the window we saw palm trees and canals.",
+      "x": "رَأَيْنَا مِنَ النَّافِذَةِ نَخِيلًا وَتُرَعًا.",
+      "alts": [
+        "مِنَ النَّافِذَةِ رَأَيْنَا نَخِيلًا وَتُرَعًا.",
+        "رَأَيْنَا النَّخِيلَ وَالتُّرَعَ مِنَ النَّافِذَةِ.",
+        "رَأَيْنَا مِنَ النَّافِذَةِ النَّخِيلَ وَالتُّرَعَ.",
+        "رَأَيْنَا نَخِيلًا وَتُرَعًا مِنَ النَّافِذَةِ."
+      ],
+      "why": "تُرَع is the plural of تُرْعَة."
+    },
+    {
+      "kind": "type",
+      "lesson": "b1-14-l3",
+      "en": "The land in the delta is very fertile.",
+      "x": "الْأَرْضُ فِي الدِّلْتَا خِصْبَةٌ جِدًّا.",
+      "alts": [
+        "أَرْضُ الدِّلْتَا خِصْبَةٌ جِدًّا.",
+        "فِي الدِّلْتَا الْأَرْضُ خِصْبَةٌ جِدًّا."
+      ],
+      "why": "أَرْض is feminine: خِصْبَةٌ."
+    },
+    {
+      "kind": "fix",
+      "lesson": "b1-14-l3",
+      "bad": "كَانَتْ كُلُّ الْمَقَاعِدِ مَشْغُولَةً إِلَّا مَقْعَدٌ وَاحِدٌ.",
+      "x": "كَانَتْ كُلُّ الْمَقَاعِدِ مَشْغُولَةً إِلَّا مَقْعَدًا وَاحِدًا.",
+      "en": "Every seat was taken except one.",
+      "why": "After a full sentence, إِلَّا takes -an: مَقْعَدًا."
+    },
+    {
+      "kind": "order",
+      "lesson": "b1-14-l3",
+      "en": "We arrived a quarter of an hour before the train left.",
+      "x": "وَصَلْنَا قَبْلَ قِيَامِ الْقِطَارِ بِرُبْعِ سَاعَةٍ."
+    }
+  ]
+}

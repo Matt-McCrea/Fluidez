@@ -1,0 +1,3671 @@
+{
+  "id": "a2-08",
+  "band": "A2",
+  "n": 8,
+  "title": "Prices, years and months",
+  "goal": "Say big prices and years, use both sets of month names, and deal with a bank, the post office and bills.",
+  "canDo": [
+    "say and understand prices in hundreds and thousands",
+    "say a year: in 1975, in 2026",
+    "name the months in the Levantine and the international calendar",
+    "ask a bank about a loan and an account, send a parcel, pay a bill"
+  ],
+  "lessons": [
+    {
+      "id": "a2-08-l1",
+      "title": "Hundreds and thousands",
+      "canDo": "Say and understand prices in hundreds and thousands, and talk to a bank.",
+      "intro": "Hundreds and thousands, and the noun after them. After مِئَة and أَلْف the noun is singular, with the genitive ending.",
+      "words": [
+        {
+          "x": "قَرْض",
+          "pl": "قُرُوض",
+          "tr": "qarḍ",
+          "en": "loan"
+        },
+        {
+          "x": "رَصِيد",
+          "pl": "أَرْصِدَة",
+          "tr": "raṣīd",
+          "en": "balance (of an account)"
+        },
+        {
+          "x": "فَائِدَة",
+          "pl": "فَوَائِد",
+          "tr": "fāʾida",
+          "en": "interest (on money); benefit"
+        },
+        {
+          "x": "وَفَّرَ، يُوَفِّرُ",
+          "tr": "waffara, yuwaffiru",
+          "en": "save (money) (II)"
+        },
+        {
+          "x": "اِقْتَرَضَ، يَقْتَرِضُ مِنْ",
+          "tr": "iqtaraḍa, yaqtariḍu min",
+          "en": "borrow (money) from (VIII)"
+        },
+        {
+          "x": "سَحَبَ، يَسْحَبُ",
+          "tr": "saḥaba, yasḥabu",
+          "en": "withdraw (money)"
+        },
+        {
+          "x": "أَوْدَعَ، يُودِعُ",
+          "tr": "awdaʿa, yūdiʿu",
+          "en": "pay in, deposit (IV)"
+        },
+        {
+          "x": "قِرْش",
+          "pl": "قُرُوش",
+          "tr": "qirsh",
+          "en": "piastre (100 to the dinar)"
+        },
+        {
+          "x": "ضَمَان",
+          "tr": "ḍamān",
+          "en": "guarantee"
+        },
+        {
+          "x": "دَخْل",
+          "g": "m",
+          "tr": "dakhl",
+          "en": "income"
+        },
+        {
+          "x": "صَرَّاف آلِيّ",
+          "tr": "ṣarrāf ālī",
+          "en": "cash machine"
+        },
+        {
+          "x": "مُوَظَّف",
+          "pl": "مُوَظَّفُون",
+          "tr": "muwaẓẓaf",
+          "en": "employee, clerk"
+        },
+        {
+          "x": "مَصْرِف",
+          "pl": "مَصَارِف",
+          "tr": "maṣrif",
+          "en": "bank (formal)"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Hundreds"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Number",
+            "Arabic"
+          ],
+          "rows": [
+            [
+              "100",
+              "مِئَة"
+            ],
+            [
+              "200",
+              "مِئَتَانِ"
+            ],
+            [
+              "300",
+              "ثَلَاثُمِئَةٍ"
+            ],
+            [
+              "400",
+              "أَرْبَعُمِئَةٍ"
+            ],
+            [
+              "500",
+              "خَمْسُمِئَةٍ"
+            ],
+            [
+              "600",
+              "سِتُّمِئَةٍ"
+            ],
+            [
+              "700",
+              "سَبْعُمِئَةٍ"
+            ],
+            [
+              "800",
+              "ثَمَانِمِئَةٍ"
+            ],
+            [
+              "900",
+              "تِسْعُمِئَةٍ"
+            ]
+          ],
+          "targetCols": [
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "300 to 900 are one word: 3 to 9 without ة, then <b>مِئَة</b>. The first part takes the ending: <b>بِخَمْسِمِئَةِ دِينَارٍ</b>, for five hundred dinars. Many people write <b>مِائَة</b> with an alif; it is read the same."
+        },
+        {
+          "t": "h",
+          "text": "Thousands"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Number",
+            "Arabic"
+          ],
+          "rows": [
+            [
+              "1,000",
+              "أَلْف"
+            ],
+            [
+              "2,000",
+              "أَلْفَانِ"
+            ],
+            [
+              "3,000",
+              "ثَلَاثَةُ آلَافٍ"
+            ],
+            [
+              "5,000",
+              "خَمْسَةُ آلَافٍ"
+            ],
+            [
+              "10,000",
+              "عَشَرَةُ آلَافٍ"
+            ],
+            [
+              "15,000",
+              "خَمْسَةَ عَشَرَ أَلْفًا"
+            ],
+            [
+              "20,000",
+              "عِشْرُونَ أَلْفًا"
+            ]
+          ],
+          "targetCols": [
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "<b>أَلْف</b> is masculine, so 3 to 10 take the form with ة and the plural <b>آلَاف</b>. From 11,000 the rule for 11 to 99 applies: <b>أَلْفًا</b>."
+        },
+        {
+          "t": "h",
+          "text": "The noun after the number"
+        },
+        {
+          "t": "p",
+          "html": "After <b>مِئَة</b> and <b>أَلْف</b> the noun is singular, with the genitive ending. Big numbers go from the largest down, joined by <b>وَ</b>, and the noun follows the rule of the last part."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "مِئَةُ دِينَارٍ",
+              "en": "a hundred dinars"
+            },
+            {
+              "x": "ثَلَاثُمِئَةِ دِينَارٍ",
+              "en": "three hundred dinars"
+            },
+            {
+              "x": "خَمْسَةُ آلَافِ دِينَارٍ",
+              "en": "five thousand dinars"
+            },
+            {
+              "x": "أَلْفٌ وَخَمْسُمِئَةِ دِينَارٍ",
+              "en": "1,500 dinars (the last part is 500)"
+            },
+            {
+              "x": "أَرْبَعُمِئَةٍ وَخَمْسُونَ دِينَارًا",
+              "en": "450 dinars (the last part is 50)"
+            },
+            {
+              "x": "خَمْسَةَ عَشَرَ أَلْفَ دِينَارٍ",
+              "en": "15,000 dinars"
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Dinars and piastres"
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>دِينَار، دَنَانِير</i>: dinar, dinars",
+            "<i>قِرْش، قُرُوش</i>: piastre; a hundred piastres to the dinar",
+            "<i>دِينَارَانِ وَخَمْسُونَ قِرْشًا</i>: two dinars fifty",
+            "<i>نِصْفُ دِينَارٍ</i>: half a dinar"
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Prices on menus, receipts and bills are in digits: <b>٤٥٠ دِينَارًا</b>. Read them aloud in words."
+        },
+        {
+          "t": "h",
+          "text": "At the bank"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "أُرِيدُ أَنْ أَفْتَحَ حِسَابًا.",
+              "I'd like to open an account."
+            ],
+            [
+              "كَمْ رَصِيدِي؟",
+              "What's my balance?"
+            ],
+            [
+              "أَحْتَاجُ إِلَى قَرْضٍ.",
+              "I need a loan."
+            ],
+            [
+              "كَمِ الْفَائِدَةُ؟",
+              "What's the interest?"
+            ],
+            [
+              "وَفَّرْتُ أَرْبَعَةَ آلَافِ دِينَارٍ.",
+              "I've saved four thousand dinars."
+            ],
+            [
+              "سَحَبْتُ مِئَةَ دِينَارٍ مِنَ الصَّرَّافِ الْآلِيِّ.",
+              "I took a hundred dinars out of the cash machine."
+            ],
+            [
+              "أَوْدَعْتُ رَاتِبِي فِي الْحِسَابِ.",
+              "I paid my salary into the account."
+            ],
+            [
+              "اِقْتَرَضْتُ أَلْفَ دِينَارٍ مِنَ الْبَنْكِ.",
+              "I borrowed a thousand dinars from the bank."
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "People say <b>بَنْك</b>. <b>مَصْرِف</b> is the same thing on signs and in letters. <b>الصَّرَّافُ</b> alone also means the cash machine."
+        },
+        {
+          "t": "h",
+          "text": "Shāmī and maṣrī"
+        },
+        {
+          "t": "table",
+          "head": [
+            "English",
+            "fuṣḥā",
+            "shāmī",
+            "maṣrī"
+          ],
+          "rows": [
+            [
+              "Where can I change money?",
+              "أَيْنَ يُمْكِنُنِي تَصْرِيفُ الْعُمْلَةِ؟",
+              "وين فيني صَرِّف مَصاري؟",
+              "أَقْدَر أَغَيَّر فُلوس فين؟"
+            ],
+            [
+              "How long does it take?",
+              "كَمْ مِنَ الْوَقْتِ يَسْتَغْرِقُ؟",
+              "قَدّيش بْياخُد وَقْت؟",
+              "بياخُد قَدّ إيه؟"
+            ],
+            [
+              "Do you deliver?",
+              "هَلْ لَدَيْكُمْ تَوْصِيلٌ؟",
+              "في تَوْصيل؟",
+              "عَنْدُكو دِليفَري؟"
+            ],
+            [
+              "What's your best price?",
+              "مَا آخِرُ سِعْرٍ؟",
+              "شُو آخِر سِعِر؟",
+              "آخِر سِعْر كام؟"
+            ],
+            [
+              "Can you bring the price down a bit? (to a man)",
+              "هَلْ يُمْكِنُكَ أَنْ تُخَفِّضَ السِّعْرَ؟",
+              "فيك تْنَزِّل شْوَي؟",
+              "مُمْكِن تِنَزِّل شُوَيَّة؟"
+            ]
+          ],
+          "targetCols": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <b>ثَلَاثُمِئَةِ دَنَانِيرَ</b> is wrong: <b>ثَلَاثُمِئَةِ دِينَارٍ</b>.<br><b>ثَلَاثُ آلَافٍ</b> is wrong: <b>ثَلَاثَةُ آلَافٍ</b>.<br><b>خَمْسَةُ أَلْفٍ</b> is wrong: <b>خَمْسَةُ آلَافٍ</b>."
+        }
+      ],
+      "rules": [
+        "300 to 900: one word, ثَلَاثُمِئَةٍ, خَمْسُمِئَةٍ; the first part takes the ending",
+        "3,000 to 10,000: ثَلَاثَةُ آلَافٍ (أَلْف is masculine); from 11,000: أَلْفًا",
+        "After مِئَة and أَلْف: a singular genitive noun: مِئَةُ دِينَارٍ, خَمْسَةُ آلَافِ دِينَارٍ",
+        "The noun follows the last part: أَرْبَعُمِئَةٍ وَخَمْسُونَ دِينَارًا"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "items": [
+            {
+              "q": "three hundred dinars",
+              "options": [
+                "ثَلَاثُمِئَةِ دَنَانِيرَ",
+                "ثَلَاثُمِئَةِ دِينَارٍ",
+                "ثَلَاثَةُ مِئَةِ دِينَارٍ"
+              ],
+              "answer": 1,
+              "why": "After مِئَة the noun is singular: دِينَارٍ."
+            },
+            {
+              "q": "five thousand dinars",
+              "options": [
+                "خَمْسُ آلَافِ دِينَارٍ",
+                "خَمْسَةُ أَلْفِ دِينَارٍ",
+                "خَمْسَةُ آلَافِ دِينَارٍ"
+              ],
+              "answer": 2,
+              "why": "أَلْف is masculine, so خَمْسَةُ, with the plural آلَافِ."
+            },
+            {
+              "q": "1,500 dinars",
+              "options": [
+                "أَلْفٌ وَخَمْسُمِئَةِ دِينَارٍ",
+                "أَلْفٌ وَخَمْسُمِئَةِ دَنَانِيرَ",
+                "خَمْسُمِئَةٍ وَأَلْفُ دِينَارٍ"
+              ],
+              "answer": 0,
+              "why": "The largest first; after مِئَة, دِينَارٍ."
+            },
+            {
+              "q": "450 dinars",
+              "options": [
+                "أَرْبَعُمِئَةٍ وَخَمْسُونَ دِينَارٍ",
+                "أَرْبَعُمِئَةٍ وَخَمْسُونَ دِينَارًا",
+                "أَرْبَعُمِئَةٍ وَخَمْسُونَ دَنَانِيرَ"
+              ],
+              "answer": 1,
+              "why": "The last part is 50, so دِينَارًا, as after 11 to 99."
+            },
+            {
+              "q": "How much did she take out?",
+              "x": "سَحَبَتْ ثَلَاثَمِئَةِ دِينَارٍ مِنَ الصَّرَّافِ الْآلِيِّ.",
+              "options": [
+                "300 dinars",
+                "30 dinars",
+                "3,000 dinars"
+              ],
+              "answer": 0,
+              "why": "ثَلَاثَمِئَةِ = three hundred."
+            },
+            {
+              "q": "What does Sami need?",
+              "x": "يَحْتَاجُ سَامِي إِلَى قَرْضٍ لِسَيَّارَةٍ.",
+              "options": [
+                "A car for his work.",
+                "A loan for a car.",
+                "An account for his salary."
+              ],
+              "answer": 1,
+              "why": "قَرْض = loan."
+            },
+            {
+              "q": "How much is in the account?",
+              "x": "رَصِيدِي أَلْفَانِ وَخَمْسُونَ دِينَارًا.",
+              "options": [
+                "250 dinars",
+                "2,500 dinars",
+                "2,050 dinars"
+              ],
+              "answer": 2,
+              "why": "أَلْفَانِ وَخَمْسُونَ = 2,050."
+            },
+            {
+              "q": "You want to open an account. What do you say?",
+              "options": [
+                "أُرِيدُ أَنْ أَسْحَبَ حِسَابًا.",
+                "أُرِيدُ أَنْ أُوَفِّرَ حِسَابًا.",
+                "أُرِيدُ أَنْ أَفْتَحَ حِسَابًا."
+              ],
+              "answer": 2,
+              "why": "Open an account: فَتَحَ حِسَابًا."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Hundreds and thousands",
+          "help": "Write the missing word. The word or number in brackets helps.",
+          "items": [
+            {
+              "q": "دَفَعْتُ ___ دِينَارٍ. (300)",
+              "x": "ثَلَاثَمِئَةِ",
+              "alts": [
+                "ثَلَاثَمِائَةِ"
+              ],
+              "en": "I paid three hundred dinars.",
+              "why": "300 is one word: ثَلَاثَمِئَةِ."
+            },
+            {
+              "q": "فِي حِسَابِي ___ آلَافِ دِينَارٍ. (5)",
+              "x": "خَمْسَةُ",
+              "en": "I have five thousand dinars in my account.",
+              "why": "أَلْف is masculine: خَمْسَةُ."
+            },
+            {
+              "q": "الْقَرْضُ ___ دِينَارٍ. (1,000)",
+              "x": "أَلْفُ",
+              "en": "The loan is a thousand dinars.",
+              "why": "أَلْفُ + a singular noun."
+            },
+            {
+              "q": "وَفَّرَ يُوسُفُ أَرْبَعَةَ ___ دِينَارٍ. (أَلْف)",
+              "x": "آلَافِ",
+              "en": "Yusuf has saved four thousand dinars.",
+              "why": "After 3 to 10 the plural: آلَافِ."
+            },
+            {
+              "q": "السِّعْرُ ___ دِينَارٍ. (600)",
+              "x": "سِتُّمِئَةِ",
+              "alts": [
+                "سِتُّمِائَةِ"
+              ],
+              "en": "The price is six hundred dinars.",
+              "why": "600 is one word: سِتُّمِئَةِ."
+            },
+            {
+              "q": "سَحَبْتُ مِئَةَ ___ . (دِينَار)",
+              "x": "دِينَارٍ",
+              "en": "I took out a hundred dinars.",
+              "why": "After مِئَة a singular noun."
+            },
+            {
+              "q": "الْفُرْنُ بِعَشَرَةِ ___ دِينَارٍ. (أَلْف)",
+              "x": "آلَافِ",
+              "en": "The oven costs ten thousand dinars.",
+              "why": "After 3 to 10 the plural: آلَافِ."
+            },
+            {
+              "q": "الرَّاتِبُ ___ وَخَمْسُونَ دِينَارًا. (400)",
+              "x": "أَرْبَعُمِئَةٍ",
+              "alts": [
+                "أَرْبَعُمِائَةٍ"
+              ],
+              "en": "The salary is four hundred and fifty dinars.",
+              "why": "400 is one word: أَرْبَعُمِئَةٍ."
+            },
+            {
+              "q": "الدَّفْتَرُ بِدِينَارٍ وَخَمْسِينَ ___ . (قِرْش)",
+              "x": "قِرْشًا",
+              "en": "The notebook is one dinar fifty.",
+              "why": "After 50, the singular with -an: قِرْشًا."
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "At the bank",
+          "items": [
+            {
+              "x": "قَرْض",
+              "en": "loan"
+            },
+            {
+              "x": "رَصِيد",
+              "en": "balance"
+            },
+            {
+              "x": "فَائِدَة",
+              "en": "interest"
+            },
+            {
+              "x": "صَرَّاف آلِيّ",
+              "en": "cash machine"
+            },
+            {
+              "x": "ضَمَان",
+              "en": "guarantee"
+            },
+            {
+              "x": "دَخْل",
+              "en": "income"
+            },
+            {
+              "x": "مُوَظَّف",
+              "en": "clerk"
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "help": "Type in Arabic letters, numbers in words. Vowel marks are never needed.",
+          "items": [
+            {
+              "en": "I'd like to open an account.",
+              "x": "أُرِيدُ أَنْ أَفْتَحَ حِسَابًا.",
+              "alts": [
+                "أُرِيدُ فَتْحَ حِسَابٍ.",
+                "أَنَا أُرِيدُ أَنْ أَفْتَحَ حِسَابًا."
+              ],
+              "why": "فَتَحَ حِسَابًا: open an account."
+            },
+            {
+              "en": "I need a loan.",
+              "x": "أَحْتَاجُ إِلَى قَرْضٍ.",
+              "alts": [
+                "أَنَا أَحْتَاجُ إِلَى قَرْضٍ."
+              ],
+              "why": "اِحْتَاجَ إِلَى."
+            },
+            {
+              "en": "I've saved three thousand dinars.",
+              "x": "وَفَّرْتُ ثَلَاثَةَ آلَافِ دِينَارٍ.",
+              "why": "ثَلَاثَةَ آلَافِ + a singular noun."
+            },
+            {
+              "en": "The jacket is a hundred and fifty dinars.",
+              "x": "السُّتْرَةُ بِمِئَةٍ وَخَمْسِينَ دِينَارًا.",
+              "alts": [
+                "السُّتْرَةُ بِمِائَةٍ وَخَمْسِينَ دِينَارًا.",
+                "سِعْرُ السُّتْرَةِ مِئَةٌ وَخَمْسُونَ دِينَارًا.",
+                "سِعْرُ السُّتْرَةِ مِائَةٌ وَخَمْسُونَ دِينَارًا."
+              ],
+              "why": "The last part is 50: دِينَارًا."
+            },
+            {
+              "en": "I took four hundred dinars out of the cash machine.",
+              "x": "سَحَبْتُ أَرْبَعَمِئَةِ دِينَارٍ مِنَ الصَّرَّافِ الْآلِيِّ.",
+              "alts": [
+                "سَحَبْتُ أَرْبَعَمِئَةِ دِينَارٍ مِنَ الصَّرَّافِ.",
+                "سَحَبْتُ أَرْبَعَمِائَةِ دِينَارٍ مِنَ الصَّرَّافِ الْآلِيِّ.",
+                "سَحَبْتُ أَرْبَعَمِائَةِ دِينَارٍ مِنَ الصَّرَّافِ."
+              ],
+              "why": "سَحَبَ: take out money."
+            },
+            {
+              "en": "My salary is eight hundred dinars a month.",
+              "x": "رَاتِبِي ثَمَانِمِئَةِ دِينَارٍ فِي الشَّهْرِ.",
+              "alts": [
+                "رَاتِبِي ثَمَانِمِئَةِ دِينَارٍ كُلَّ شَهْرٍ.",
+                "رَاتِبِي ثَمَانِمِائَةِ دِينَارٍ فِي الشَّهْرِ.",
+                "رَاتِبِي ثَمَانِمِائَةِ دِينَارٍ كُلَّ شَهْرٍ."
+              ],
+              "why": "ثَمَانِمِئَةِ دِينَارٍ: a singular noun after مِئَة."
+            },
+            {
+              "en": "What's my balance?",
+              "x": "كَمْ رَصِيدِي؟",
+              "alts": [
+                "مَا رَصِيدِي؟"
+              ],
+              "why": "كَمْ asks how much."
+            },
+            {
+              "en": "I paid a thousand dinars into the bank.",
+              "x": "أَوْدَعْتُ أَلْفَ دِينَارٍ فِي الْبَنْكِ.",
+              "why": "أَوْدَعَ: pay in."
+            },
+            {
+              "en": "I borrowed a thousand dinars from my brother.",
+              "x": "اِقْتَرَضْتُ أَلْفَ دِينَارٍ مِنْ أَخِي.",
+              "why": "اِقْتَرَضَ مِنْ: borrow from."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences about money: the price of something you want, how much you save a month, and where you keep your money.",
+              "checks": [
+                {
+                  "label": "a price or an amount",
+                  "type": "contains",
+                  "any": [
+                    "دِينَار",
+                    "دِينَارًا",
+                    "دِينَارٍ",
+                    "دَنَانِيرَ",
+                    "جُنَيْه",
+                    "جُنَيْهًا",
+                    "جُنَيْهٍ",
+                    "مِئَة",
+                    "مِئَةِ",
+                    "مِئَةٍ",
+                    "مِائَة",
+                    "أَلْف",
+                    "أَلْفَ",
+                    "آلَافِ"
+                  ]
+                },
+                {
+                  "label": "how much you save",
+                  "type": "contains",
+                  "any": [
+                    "أُوَفِّرُ",
+                    "وَأُوَفِّرُ",
+                    "وَفَّرْتُ",
+                    "وَوَفَّرْتُ",
+                    "نُوَفِّرُ",
+                    "وَنُوَفِّرُ"
+                  ]
+                },
+                {
+                  "label": "where you keep it",
+                  "type": "contains",
+                  "any": [
+                    "الْبَنْكِ",
+                    "بَنْكٍ",
+                    "حِسَابِي",
+                    "حِسَابٍ",
+                    "صُنْدُوقٍ",
+                    "الْبَيْتِ",
+                    "الْمَصْرِفِ"
+                  ]
+                }
+              ],
+              "model": "أُرِيدُ دَرَّاجَةً جَدِيدَةً، وَهِيَ بِخَمْسِمِئَةِ جُنَيْهٍ. أُوَفِّرُ مِئَةَ جُنَيْهٍ كُلَّ شَهْرٍ. أَضَعُ الْمَالَ فِي حِسَابٍ فِي الْبَنْكِ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-08-l2",
+      "title": "In 1975: years and the Levantine months",
+      "canDo": "Say a year, and name the months as people do in Jordan.",
+      "intro": "A year is فِي عَامِ + the number, read from the thousands down. In Jordan, Syria and Lebanon the months have their own old names.",
+      "words": [
+        {
+          "x": "كَانُون الثَّانِي",
+          "tr": "kānūn ath-thānī",
+          "en": "January (Levant)"
+        },
+        {
+          "x": "شُبَاط",
+          "tr": "shubāṭ",
+          "en": "February (Levant)"
+        },
+        {
+          "x": "آذَار",
+          "tr": "ādhār",
+          "en": "March (Levant)"
+        },
+        {
+          "x": "نَيْسَان",
+          "tr": "naysān",
+          "en": "April (Levant)"
+        },
+        {
+          "x": "أَيَّار",
+          "tr": "ayyār",
+          "en": "May (Levant)"
+        },
+        {
+          "x": "حَزِيرَان",
+          "tr": "ḥazīrān",
+          "en": "June (Levant)"
+        },
+        {
+          "x": "تَمُّوز",
+          "tr": "tammūz",
+          "en": "July (Levant)"
+        },
+        {
+          "x": "آبْ",
+          "tr": "āb",
+          "en": "August (Levant)"
+        },
+        {
+          "x": "أَيْلُول",
+          "tr": "aylūl",
+          "en": "September (Levant)"
+        },
+        {
+          "x": "تِشْرِين الْأَوَّل",
+          "tr": "tishrīn al-awwal",
+          "en": "October (Levant)"
+        },
+        {
+          "x": "تِشْرِين الثَّانِي",
+          "tr": "tishrīn ath-thānī",
+          "en": "November (Levant)"
+        },
+        {
+          "x": "كَانُون الْأَوَّل",
+          "tr": "kānūn al-awwal",
+          "en": "December (Levant)"
+        },
+        {
+          "x": "تَقْوِيم",
+          "g": "m",
+          "tr": "taqwīm",
+          "en": "calendar"
+        },
+        {
+          "x": "سَنَوِيّ",
+          "tr": "sanawī",
+          "en": "yearly, annual"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Years"
+        },
+        {
+          "t": "p",
+          "html": "<b>فِي عَامِ</b> (in the year) + the number with the genitive ending. Read from the thousands down. Inside the tens the units come first, as in every Arabic number: 75 is <b>خَمْسَةٌ وَسَبْعُونَ</b>, so 1975 ends <b>وَخَمْسَةٍ وَسَبْعِينَ</b>."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Year",
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "١٩٧٥",
+              "فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَخَمْسَةٍ وَسَبْعِينَ",
+              "in 1975"
+            ],
+            [
+              "١٩٩٠",
+              "فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ",
+              "in 1990"
+            ],
+            [
+              "٢٠٠٠",
+              "فِي عَامِ أَلْفَيْنِ",
+              "in 2000"
+            ],
+            [
+              "٢٠١٠",
+              "فِي عَامِ أَلْفَيْنِ وَعَشَرَةٍ",
+              "in 2010"
+            ],
+            [
+              "٢٠٢٦",
+              "فِي عَامِ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ",
+              "in 2026"
+            ]
+          ],
+          "targetCols": [
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "People also say <b>فِي سَنَةِ</b>. Written down, a year is in digits: <b>١٩٧٥</b>."
+        },
+        {
+          "t": "h",
+          "text": "The months in Jordan"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "كَانُون الثَّانِي",
+              "January"
+            ],
+            [
+              "شُبَاط",
+              "February"
+            ],
+            [
+              "آذَار",
+              "March"
+            ],
+            [
+              "نَيْسَان",
+              "April"
+            ],
+            [
+              "أَيَّار",
+              "May"
+            ],
+            [
+              "حَزِيرَان",
+              "June"
+            ],
+            [
+              "تَمُّوز",
+              "July"
+            ],
+            [
+              "آبْ",
+              "August"
+            ],
+            [
+              "أَيْلُول",
+              "September"
+            ],
+            [
+              "تِشْرِين الْأَوَّل",
+              "October"
+            ],
+            [
+              "تِشْرِين الثَّانِي",
+              "November"
+            ],
+            [
+              "كَانُون الْأَوَّل",
+              "December"
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "These names are used in Jordan, Syria, Lebanon, Palestine and Iraq. There are two Tishrins and two Kanuns, the first and the second: <b>الْأَوَّل</b> and <b>الثَّانِي</b>. Newspapers and forms in Jordan often print both names: <b>آذَار (مَارِس)</b>."
+        },
+        {
+          "t": "h",
+          "text": "In a sentence"
+        },
+        {
+          "t": "p",
+          "html": "No <b>الْ</b>, and no -n: <b>فِي آذَارَ</b>, <b>فِي شَهْرِ آذَارَ</b>."
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "تَبْدَأُ الْمَدَارِسُ فِي أَيْلُولَ.",
+              "en": "Schools start in September."
+            },
+            {
+              "x": "الْجَوُّ بَارِدٌ فِي كَانُونَ الثَّانِي.",
+              "en": "It's cold in January."
+            },
+            {
+              "x": "فِي أَيِّ شَهْرٍ عِيدُ مِيلَادِكَ؟ فِي تَمُّوزَ.",
+              "en": "Which month is your birthday in? In July."
+            },
+            {
+              "x": "نَدْفَعُ الْإِيجَارَ فِي أَوَّلِ الشَّهْرِ.",
+              "en": "We pay the rent at the beginning of the month."
+            },
+            {
+              "x": "الْحَفْلَةُ السَّنَوِيَّةُ فِي آخِرِ شُبَاطَ.",
+              "en": "The yearly party is at the end of February."
+            }
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>فِي أَيِّ شَهْرٍ؟</i>: in which month?",
+            "<i>فِي أَوَّلِ الشَّهْرِ</i>: at the beginning of the month",
+            "<i>فِي آخِرِ الشَّهْرِ</i>: at the end of the month",
+            "<i>هٰذَا الشَّهْرَ</i>: this month"
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <b>فِي الْعَامِ أَلْفٍ</b> is wrong: <b>فِي عَامِ أَلْفٍ</b>.<br><b>فِي شَهْرِ الْآذَارِ</b> is wrong: <b>فِي شَهْرِ آذَارَ</b>.<br>1975 as <b>أَلْفٍ وَتِسْعِمِئَةٍ وَسَبْعِينَ وَخَمْسَةٍ</b> is wrong: <b>أَلْفٍ وَتِسْعِمِئَةٍ وَخَمْسَةٍ وَسَبْعِينَ</b>."
+        }
+      ],
+      "rules": [
+        "In a year: فِي عَامِ + the number, from the thousands down: فِي عَامِ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ",
+        "Units before tens: 75 is خَمْسَةٌ وَسَبْعُونَ",
+        "Levantine months: كَانُون الثَّانِي, شُبَاط, آذَار, نَيْسَان, أَيَّار, حَزِيرَان, تَمُّوز, آب, أَيْلُول, تِشْرِين الْأَوَّل, تِشْرِين الثَّانِي, كَانُون الْأَوَّل",
+        "No الْ on a month: فِي آذَارَ, فِي شَهْرِ آذَارَ"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "items": [
+            {
+              "q": "in 1990",
+              "options": [
+                "فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ",
+                "فِي الْعَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ",
+                "فِي عَامِ تِسْعِينَ وَتِسْعِمِئَةٍ وَأَلْفٍ"
+              ],
+              "answer": 0,
+              "why": "فِي عَامِ with no الْ, then the thousands first."
+            },
+            {
+              "q": "in 1975",
+              "options": [
+                "فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَسَبْعِينَ وَخَمْسَةٍ",
+                "فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَخَمْسَةٍ وَسَبْعِينَ",
+                "فِي عَامِ أَلْفٍ وَتِسْعَةٍ وَسَبْعِينَ وَخَمْسَةٍ"
+              ],
+              "answer": 1,
+              "why": "Units before tens: خَمْسَةٍ وَسَبْعِينَ."
+            },
+            {
+              "q": "in March (in Amman)",
+              "options": [
+                "فِي الْآذَارِ",
+                "فِي شَهْرِ الْآذَارِ",
+                "فِي آذَارَ"
+              ],
+              "answer": 2,
+              "why": "No الْ on a month."
+            },
+            {
+              "q": "When do schools start?",
+              "x": "تَبْدَأُ الْمَدَارِسُ فِي أَيْلُولَ.",
+              "options": [
+                "In September",
+                "In April",
+                "In July"
+              ],
+              "answer": 0,
+              "why": "أَيْلُول = September."
+            },
+            {
+              "q": "Which month is it?",
+              "x": "نَحْنُ الْآنَ فِي كَانُونَ الثَّانِي.",
+              "options": [
+                "December",
+                "January",
+                "November"
+              ],
+              "answer": 1,
+              "why": "كَانُون الثَّانِي = January."
+            },
+            {
+              "q": "When did Musa go to Cairo?",
+              "x": "سَافَرَ مُوسَى إِلَى الْقَاهِرَةِ فِي صَيْفِ عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَخَمْسَةٍ وَسَبْعِينَ.",
+              "options": [
+                "In the summer of 1957",
+                "In the winter of 1975",
+                "In the summer of 1975"
+              ],
+              "answer": 2,
+              "why": "صَيْف = summer; خَمْسَةٍ وَسَبْعِينَ = 75."
+            },
+            {
+              "q": "You want to ask a woman which month her birthday is in. What do you say?",
+              "options": [
+                "فِي أَيِّ عَامٍ عِيدُ مِيلَادِكِ؟",
+                "فِي أَيِّ يَوْمٍ عِيدُ مِيلَادِكِ؟",
+                "فِي أَيِّ شَهْرٍ عِيدُ مِيلَادِكِ؟"
+              ],
+              "answer": 2,
+              "why": "شَهْر = month."
+            },
+            {
+              "q": "October, as people say it in Amman",
+              "options": [
+                "تِشْرِين الثَّانِي",
+                "تِشْرِين الْأَوَّل",
+                "كَانُون الْأَوَّل"
+              ],
+              "answer": 1,
+              "why": "The first Tishrin is October, the second November."
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "title": "Build the sentence",
+          "items": [
+            {
+              "en": "Musa drew the map in 1975.",
+              "x": "رَسَمَ مُوسَى الْخَرِيطَةَ فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَخَمْسَةٍ وَسَبْعِينَ.",
+              "alts": [
+                "مُوسَى رَسَمَ الْخَرِيطَةَ فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَخَمْسَةٍ وَسَبْعِينَ.",
+                "فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَخَمْسَةٍ وَسَبْعِينَ رَسَمَ مُوسَى الْخَرِيطَةَ."
+              ]
+            },
+            {
+              "en": "My birthday is in May.",
+              "x": "عِيدُ مِيلَادِي فِي أَيَّارَ."
+            },
+            {
+              "en": "We pay the rent at the beginning of the month.",
+              "x": "نَدْفَعُ الْإِيجَارَ فِي أَوَّلِ الشَّهْرِ.",
+              "alts": [
+                "فِي أَوَّلِ الشَّهْرِ نَدْفَعُ الْإِيجَارَ."
+              ]
+            },
+            {
+              "en": "Which month do you travel in? (to a man)",
+              "x": "فِي أَيِّ شَهْرٍ تُسَافِرُ؟"
+            },
+            {
+              "en": "Schools start in September.",
+              "x": "تَبْدَأُ الْمَدَارِسُ فِي أَيْلُولَ.",
+              "alts": [
+                "الْمَدَارِسُ تَبْدَأُ فِي أَيْلُولَ.",
+                "فِي أَيْلُولَ تَبْدَأُ الْمَدَارِسُ."
+              ]
+            },
+            {
+              "en": "At the end of the month I have no money.",
+              "x": "فِي آخِرِ الشَّهْرِ لَيْسَ عِنْدِي مَالٌ.",
+              "alts": [
+                "لَيْسَ عِنْدِي مَالٌ فِي آخِرِ الشَّهْرِ."
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Months in Amman",
+          "items": [
+            {
+              "x": "كَانُون الثَّانِي",
+              "en": "January"
+            },
+            {
+              "x": "شُبَاط",
+              "en": "February"
+            },
+            {
+              "x": "آذَار",
+              "en": "March"
+            },
+            {
+              "x": "نَيْسَان",
+              "en": "April"
+            },
+            {
+              "x": "أَيَّار",
+              "en": "May"
+            },
+            {
+              "x": "حَزِيرَان",
+              "en": "June"
+            },
+            {
+              "x": "تَمُّوز",
+              "en": "July"
+            },
+            {
+              "x": "آبْ",
+              "en": "August"
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "help": "Type in Arabic letters, numbers in words. Vowel marks are never needed.",
+          "items": [
+            {
+              "en": "We moved to this flat in 2020.",
+              "x": "اِنْتَقَلْنَا إِلَى هٰذِهِ الشَّقَّةِ فِي عَامِ أَلْفَيْنِ وَعِشْرِينَ.",
+              "alts": [
+                "اِنْتَقَلْنَا إِلَى هٰذِهِ الشَّقَّةِ فِي سَنَةِ أَلْفَيْنِ وَعِشْرِينَ.",
+                "فِي عَامِ أَلْفَيْنِ وَعِشْرِينَ انْتَقَلْنَا إِلَى هٰذِهِ الشَّقَّةِ."
+              ],
+              "why": "فِي عَامِ + the year."
+            },
+            {
+              "en": "My birthday is in April.",
+              "x": "عِيدُ مِيلَادِي فِي نَيْسَانَ.",
+              "alts": [
+                "عِيدُ مِيلَادِي فِي أَبْرِيل.",
+                "عِيدُ مِيلَادِي فِي شَهْرِ نَيْسَانَ.",
+                "عِيدُ مِيلَادِي فِي شَهْرِ أَبْرِيل."
+              ],
+              "why": "April: نَيْسَان in Jordan."
+            },
+            {
+              "en": "It's cold in January.",
+              "x": "الْجَوُّ بَارِدٌ فِي كَانُونَ الثَّانِي.",
+              "alts": [
+                "الْجَوُّ بَارِدٌ فِي يَنَايِر.",
+                "فِي كَانُونَ الثَّانِي الْجَوُّ بَارِدٌ.",
+                "فِي يَنَايِر الْجَوُّ بَارِدٌ."
+              ],
+              "why": "January: كَانُون الثَّانِي."
+            },
+            {
+              "en": "Which month is your birthday in? (to a woman)",
+              "x": "فِي أَيِّ شَهْرٍ عِيدُ مِيلَادِكِ؟",
+              "why": "فِي أَيِّ شَهْرٍ؟ = in which month?"
+            },
+            {
+              "en": "We pay the bill at the end of the month.",
+              "x": "نَدْفَعُ الْفَاتُورَةَ فِي آخِرِ الشَّهْرِ.",
+              "alts": [
+                "نَدْفَعُ الْفَاتُورَةَ فِي نِهَايَةِ الشَّهْرِ.",
+                "فِي آخِرِ الشَّهْرِ نَدْفَعُ الْفَاتُورَةَ."
+              ],
+              "why": "فِي آخِرِ الشَّهْرِ = at the end of the month."
+            },
+            {
+              "en": "My father bought the house in 1990.",
+              "x": "اِشْتَرَى وَالِدِي الْبَيْتَ فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ.",
+              "alts": [
+                "وَالِدِي اشْتَرَى الْبَيْتَ فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ.",
+                "اِشْتَرَى أَبِي الْبَيْتَ فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ.",
+                "اِشْتَرَى وَالِدِي الْبَيْتَ فِي عَامِ أَلْفٍ وَتِسْعِمِائَةٍ وَتِسْعِينَ.",
+                "اِشْتَرَى وَالِدِي الْبَيْتَ فِي سَنَةِ أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ."
+              ],
+              "why": "From the thousands down: أَلْفٍ وَتِسْعِمِئَةٍ وَتِسْعِينَ."
+            },
+            {
+              "en": "The yearly holiday is in July.",
+              "x": "الْعُطْلَةُ السَّنَوِيَّةُ فِي تَمُّوزَ.",
+              "alts": [
+                "الْعُطْلَةُ السَّنَوِيَّةُ فِي يُولْيُو.",
+                "الْإِجَازَةُ السَّنَوِيَّةُ فِي تَمُّوزَ.",
+                "الْإِجَازَةُ السَّنَوِيَّةُ فِي يُولْيُو."
+              ],
+              "why": "سَنَوِيّ = yearly; July: تَمُّوز."
+            },
+            {
+              "en": "Where's the calendar?",
+              "x": "أَيْنَ التَّقْوِيمُ؟",
+              "why": "تَقْوِيم = calendar."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write three sentences with dates: the month of your birthday (both names), the year you started your work or your school, and the month you like most.",
+              "checks": [
+                {
+                  "label": "a month",
+                  "type": "contains",
+                  "any": [
+                    "كَانُون",
+                    "كَانُونَ",
+                    "شُبَاط",
+                    "شُبَاطَ",
+                    "آذَار",
+                    "آذَارَ",
+                    "نَيْسَان",
+                    "نَيْسَانَ",
+                    "أَيَّار",
+                    "أَيَّارَ",
+                    "حَزِيرَان",
+                    "حَزِيرَانَ",
+                    "تَمُّوز",
+                    "تَمُّوزَ",
+                    "آب",
+                    "آبَ",
+                    "أَيْلُول",
+                    "أَيْلُولَ",
+                    "تِشْرِين",
+                    "تِشْرِينَ",
+                    "يَنَايِر",
+                    "فِبْرَايِر",
+                    "مَارِس",
+                    "أَبْرِيل",
+                    "مَايُو",
+                    "يُونْيُو",
+                    "يُولْيُو",
+                    "أَغُسْطُس",
+                    "سِبْتَمْبِر",
+                    "أُكْتُوبَر",
+                    "نُوفَمْبِر",
+                    "دِيسَمْبِر"
+                  ]
+                },
+                {
+                  "label": "a year",
+                  "type": "contains",
+                  "any": [
+                    "عَامِ",
+                    "سَنَةِ",
+                    "أَلْفٍ",
+                    "أَلْفَيْنِ"
+                  ]
+                }
+              ],
+              "model": "عِيدُ مِيلَادِي فِي أَيْلُولَ، أَوْ سِبْتَمْبِر. بَدَأْتُ عَمَلِي فِي عَامِ أَلْفَيْنِ وَخَمْسَةَ عَشَرَ. أُحِبُّ شَهْرَ أَيَّارَ، لِأَنَّ الْجَوَّ جَمِيلٌ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-08-l3",
+      "title": "At the post office, and the other months",
+      "canDo": "Name the months as people do in Egypt, send a parcel and pay a bill.",
+      "intro": "The international names of the months, which Egypt and most Arab countries use, then the post office and bills. Both sets of months are right everywhere.",
+      "words": [
+        {
+          "x": "فِبْرَايِر",
+          "tr": "fibrāyir",
+          "en": "February"
+        },
+        {
+          "x": "أَبْرِيل",
+          "tr": "abrīl",
+          "en": "April"
+        },
+        {
+          "x": "يُونْيُو",
+          "tr": "yūnyū",
+          "en": "June"
+        },
+        {
+          "x": "أَغُسْطُس",
+          "tr": "aghusṭus",
+          "en": "August"
+        },
+        {
+          "x": "سِبْتَمْبِر",
+          "tr": "sibtambir",
+          "en": "September"
+        },
+        {
+          "x": "نُوفَمْبِر",
+          "tr": "nūfambir",
+          "en": "November"
+        },
+        {
+          "x": "طَرْد",
+          "pl": "طُرُود",
+          "tr": "ṭard",
+          "en": "parcel"
+        },
+        {
+          "x": "طَابَع",
+          "pl": "طَوَابِع",
+          "tr": "ṭābaʿ",
+          "en": "stamp"
+        },
+        {
+          "x": "ظَرْف",
+          "pl": "ظُرُوف",
+          "tr": "ẓarf",
+          "en": "envelope"
+        },
+        {
+          "x": "مُسْتَعْجِل",
+          "tr": "mustaʿjil",
+          "en": "urgent, express; in a hurry"
+        },
+        {
+          "x": "وَزْن",
+          "pl": "أَوْزَان",
+          "tr": "wazn",
+          "en": "weight"
+        },
+        {
+          "x": "غَرَامَة",
+          "tr": "gharāma",
+          "en": "fine (to pay)"
+        },
+        {
+          "x": "نَمُوذَج",
+          "pl": "نَمَاذِج",
+          "tr": "namūdhaj",
+          "en": "form; model"
+        },
+        {
+          "x": "مَكْتَب الْبَرِيدِ",
+          "tr": "maktab al-barīdi",
+          "en": "post office"
+        },
+        {
+          "x": "رَسْمِيّ",
+          "tr": "rasmī",
+          "en": "official, formal"
+        }
+      ],
+      "blocks": [
+        {
+          "t": "h",
+          "text": "The two sets of months"
+        },
+        {
+          "t": "table",
+          "head": [
+            "In Jordan",
+            "In Egypt",
+            "English"
+          ],
+          "rows": [
+            [
+              "كَانُون الثَّانِي",
+              "يَنَايِر",
+              "January"
+            ],
+            [
+              "شُبَاط",
+              "فِبْرَايِر",
+              "February"
+            ],
+            [
+              "آذَار",
+              "مَارِس",
+              "March"
+            ],
+            [
+              "نَيْسَان",
+              "أَبْرِيل",
+              "April"
+            ],
+            [
+              "أَيَّار",
+              "مَايُو",
+              "May"
+            ],
+            [
+              "حَزِيرَان",
+              "يُونْيُو",
+              "June"
+            ],
+            [
+              "تَمُّوز",
+              "يُولْيُو",
+              "July"
+            ],
+            [
+              "آبْ",
+              "أَغُسْطُس",
+              "August"
+            ],
+            [
+              "أَيْلُول",
+              "سِبْتَمْبِر",
+              "September"
+            ],
+            [
+              "تِشْرِين الْأَوَّل",
+              "أُكْتُوبَر",
+              "October"
+            ],
+            [
+              "تِشْرِين الثَّانِي",
+              "نُوفَمْبِر",
+              "November"
+            ],
+            [
+              "كَانُون الْأَوَّل",
+              "دِيسَمْبِر",
+              "December"
+            ]
+          ],
+          "targetCols": [
+            0,
+            1
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Texts from Jordan use the first set, texts from Egypt the second; people in Amman know both. The international names keep one form in a sentence: <b>فِي مَارِس</b>, <b>فِي شَهْرِ سِبْتَمْبِر</b>."
+        },
+        {
+          "t": "h",
+          "text": "At the post office"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Arabic",
+            "English"
+          ],
+          "rows": [
+            [
+              "أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ إِلَى إِرْبِدَ.",
+              "I'd like to send this parcel to Irbid."
+            ],
+            [
+              "كَمْ وَزْنُهُ؟",
+              "How much does it weigh?"
+            ],
+            [
+              "بِالْبَرِيدِ الْعَادِيِّ أَمْ بِالْبَرِيدِ الْمُسْتَعْجِلِ؟",
+              "By ordinary post or by express?"
+            ],
+            [
+              "أُرِيدُ ثَلَاثَةَ طَوَابِعَ وَظَرْفًا كَبِيرًا.",
+              "I'd like three stamps and a big envelope."
+            ],
+            [
+              "اِسْتَلَمْتُ طَرْدًا مِنْ أُمِّي.",
+              "I've received a parcel from my mother."
+            ],
+            [
+              "اِمْلَأِ النَّمُوذَجَ، مِنْ فَضْلِكَ.",
+              "Fill in the form, please. (to a man)"
+            ],
+            [
+              "اِمْلَئِي النَّمُوذَجَ، مِنْ فَضْلِكِ.",
+              "Fill in the form, please. (to a woman)"
+            ]
+          ],
+          "targetCols": [
+            0
+          ]
+        },
+        {
+          "t": "p",
+          "html": "Send to a place is <b>أَرْسَلَ إِلَى</b>. <b>عَادِيّ</b> means ordinary. <b>طَوَابِع</b> and the name <b>إِرْبِد</b> end in -a, with no n: <b>ثَلَاثَةُ طَوَابِعَ</b>, <b>إِلَى إِرْبِدَ</b>."
+        },
+        {
+          "t": "h",
+          "text": "Bills"
+        },
+        {
+          "t": "ex",
+          "items": [
+            {
+              "x": "وَصَلَتْ فَاتُورَةُ الْكَهْرَبَاءِ لِشَهْرِ آذَارَ.",
+              "en": "The electricity bill for March has come."
+            },
+            {
+              "x": "الْمَبْلَغُ سَبْعَةٌ وَثَلَاثُونَ دِينَارًا.",
+              "en": "The amount is thirty-seven dinars."
+            },
+            {
+              "x": "آخِرُ مَوْعِدٍ لِلدَّفْعِ نِهَايَةُ الشَّهْرِ.",
+              "en": "The last day to pay is the end of the month."
+            },
+            {
+              "x": "بَعْدَ ذٰلِكَ هُنَاكَ غَرَامَةٌ.",
+              "en": "After that there's a fine."
+            },
+            {
+              "x": "هٰذِهِ رِسَالَةٌ رَسْمِيَّةٌ مِنَ الْبَنْكِ.",
+              "en": "This is an official letter from the bank."
+            }
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "<i>كَمِ الْمَبْلَغُ؟</i>: what's the amount?",
+            "<i>آخِرُ مَوْعِدٍ لِلدَّفْعِ</i>: the last day to pay",
+            "<i>قَبْلَ نِهَايَةِ أَيْلُولَ</i>: before the end of September",
+            "<i>بَرِيدٌ مُسْتَعْجِلٌ</i>: express post"
+          ]
+        },
+        {
+          "t": "note",
+          "html": "<b>Watch out.</b> <b>ثَلَاثَةُ طَابَعٍ</b> is wrong: <b>ثَلَاثَةُ طَوَابِعَ</b>.<br><b>أَرْسَلْتُ الطَّرْدَ لِإِرْبِدَ</b> is speech: in writing, to a place takes <b>إِلَى</b>: <b>أَرْسَلْتُ الطَّرْدَ إِلَى إِرْبِدَ</b>.<br><b>سَبْعَةٌ وَثَلَاثُونَ دَنَانِيرَ</b> is wrong: <b>سَبْعَةٌ وَثَلَاثُونَ دِينَارًا</b>."
+        }
+      ],
+      "rules": [
+        "International months: يَنَايِر, فِبْرَايِر, مَارِس, أَبْرِيل, مَايُو, يُونْيُو, يُولْيُو, أَغُسْطُس, سِبْتَمْبِر, أُكْتُوبَر, نُوفَمْبِر, دِيسَمْبِر",
+        "Send to a place: أَرْسَلَ إِلَى",
+        "3 to 10 + plural: ثَلَاثَةُ طَوَابِعَ; 11 to 99 + singular: سَبْعَةٌ وَثَلَاثُونَ دِينَارًا",
+        "Fill in the form: اِمْلَأِ النَّمُوذَجَ, اِمْلَئِي النَّمُوذَجَ"
+      ],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "Which one is right?",
+          "items": [
+            {
+              "q": "March, as people say it in Cairo",
+              "options": [
+                "آذَار",
+                "مَارِس",
+                "مَايُو"
+              ],
+              "answer": 1,
+              "why": "مَارِس is March; آذَار is the Jordanian name."
+            },
+            {
+              "q": "three stamps",
+              "options": [
+                "ثَلَاثُ طَوَابِعَ",
+                "ثَلَاثَةُ طَابَعٍ",
+                "ثَلَاثَةُ طَوَابِعَ"
+              ],
+              "answer": 2,
+              "why": "طَابَع is masculine: ثَلَاثَةُ, with the plural."
+            },
+            {
+              "q": "I'd like to send this parcel to Irbid.",
+              "options": [
+                "أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ إِلَى إِرْبِدَ.",
+                "أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ فِي إِرْبِدَ.",
+                "أُرِيدُ أَنْ أَسْتَلِمَ هٰذَا الطَّرْدَ إِلَى إِرْبِدَ."
+              ],
+              "answer": 0,
+              "why": "Send to a place: أَرْسَلَ إِلَى."
+            },
+            {
+              "q": "What is the last day to pay?",
+              "x": "آخِرُ مَوْعِدٍ لِلدَّفْعِ نِهَايَةُ أَيْلُولَ.",
+              "options": [
+                "The beginning of September",
+                "The end of September",
+                "The end of August"
+              ],
+              "answer": 1,
+              "why": "نِهَايَةُ أَيْلُولَ = the end of September."
+            },
+            {
+              "q": "How much is the bill?",
+              "x": "الْمَبْلَغُ سَبْعَةٌ وَثَلَاثُونَ دِينَارًا.",
+              "options": [
+                "37 dinars",
+                "73 dinars",
+                "307 dinars"
+              ],
+              "answer": 0,
+              "why": "Units first: سَبْعَةٌ وَثَلَاثُونَ = 37."
+            },
+            {
+              "q": "What happens if you pay after the end of the month?",
+              "x": "بَعْدَ نِهَايَةِ الشَّهْرِ هُنَاكَ غَرَامَةٌ.",
+              "options": [
+                "They send another bill.",
+                "Nothing.",
+                "You pay a fine."
+              ],
+              "answer": 2,
+              "why": "غَرَامَة = a fine."
+            },
+            {
+              "q": "How does she want to send it?",
+              "x": "بِالْبَرِيدِ الْمُسْتَعْجِلِ، مِنْ فَضْلِكَ.",
+              "options": [
+                "By ordinary post",
+                "By express post",
+                "By hand"
+              ],
+              "answer": 1,
+              "why": "مُسْتَعْجِل = express."
+            },
+            {
+              "q": "You want a man at the counter to fill in a form. What do you say?",
+              "options": [
+                "اِسْحَبِ النَّمُوذَجَ، مِنْ فَضْلِكَ.",
+                "أَرْسِلِ النَّمُوذَجَ، مِنْ فَضْلِكَ.",
+                "اِمْلَأِ النَّمُوذَجَ، مِنْ فَضْلِكَ."
+              ],
+              "answer": 2,
+              "why": "Fill in: مَلَأَ, the order اِمْلَأْ."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Post and bills",
+          "help": "Write the missing word. The word in brackets helps.",
+          "items": [
+            {
+              "q": "أُرِيدُ ثَلَاثَةَ ___ . (طَابَع)",
+              "x": "طَوَابِعَ",
+              "en": "I'd like three stamps.",
+              "why": "After 3 to 10 the plural: طَوَابِعَ."
+            },
+            {
+              "q": "أَرْسَلْتُ الطَّرْدَ ___ إِرْبِدَ. (to)",
+              "x": "إِلَى",
+              "en": "I sent the parcel to Irbid.",
+              "why": "أَرْسَلَ إِلَى."
+            },
+            {
+              "q": "كَمْ ___ الطَّرْدِ؟ (weight)",
+              "x": "وَزْنُ",
+              "en": "How much does the parcel weigh?",
+              "why": "وَزْن = weight."
+            },
+            {
+              "q": "عِيدُ مِيلَادِي فِي ___ . (October, in Cairo)",
+              "x": "أُكْتُوبَر",
+              "en": "My birthday is in October.",
+              "why": "In Egypt: أُكْتُوبَر."
+            },
+            {
+              "q": "الْمَبْلَغُ عِشْرُونَ ___ . (دِينَار)",
+              "x": "دِينَارًا",
+              "en": "The amount is twenty dinars.",
+              "why": "After 11 to 99 the singular with -an."
+            },
+            {
+              "q": "هٰذِهِ رِسَالَةٌ ___ مِنَ الْبَنْكِ. (رَسْمِيّ)",
+              "x": "رَسْمِيَّةٌ",
+              "en": "This is an official letter from the bank.",
+              "why": "رِسَالَة is feminine: رَسْمِيَّةٌ."
+            },
+            {
+              "q": "___ النَّمُوذَجَ مِنْ فَضْلِكِ. (مَلَأَ, to a woman)",
+              "x": "اِمْلَئِي",
+              "en": "Fill in the form, please. (to a woman)",
+              "why": "The order to a woman: اِمْلَئِي."
+            },
+            {
+              "q": "اِشْتَرَيْتُ خَمْسَةَ ___ كَبِيرَةٍ. (ظَرْف)",
+              "x": "ظُرُوفٍ",
+              "en": "I bought five big envelopes.",
+              "why": "After 3 to 10 the plural: ظُرُوفٍ."
+            },
+            {
+              "q": "دَفَعْتُ ___ لِأَنِّي تَأَخَّرْتُ. (fine)",
+              "x": "غَرَامَةً",
+              "en": "I paid a fine because I was late.",
+              "why": "غَرَامَة = a fine; the object ends in -an."
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "help": "Type in Arabic letters, numbers in words. Vowel marks are never needed.",
+          "items": [
+            {
+              "en": "I'd like to send this parcel to Aqaba.",
+              "x": "أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ إِلَى الْعَقَبَةِ.",
+              "why": "أَرْسَلَ إِلَى."
+            },
+            {
+              "en": "How much does it weigh?",
+              "x": "كَمْ وَزْنُهُ؟",
+              "alts": [
+                "مَا وَزْنُهُ؟"
+              ],
+              "why": "وَزْنُهُ = its weight."
+            },
+            {
+              "en": "Express post, please.",
+              "x": "بَرِيدٌ مُسْتَعْجِلٌ، مِنْ فَضْلِكَ.",
+              "alts": [
+                "بِالْبَرِيدِ الْمُسْتَعْجِلِ، مِنْ فَضْلِكَ.",
+                "الْبَرِيدُ الْمُسْتَعْجِلُ، مِنْ فَضْلِكَ.",
+                "بَرِيدٌ مُسْتَعْجِلٌ، لَوْ سَمَحْتَ."
+              ],
+              "why": "مُسْتَعْجِل = express."
+            },
+            {
+              "en": "I'd like four stamps and an envelope.",
+              "x": "أُرِيدُ أَرْبَعَةَ طَوَابِعَ وَظَرْفًا.",
+              "alts": [
+                "أَحْتَاجُ إِلَى أَرْبَعَةِ طَوَابِعَ وَظَرْفٍ."
+              ],
+              "why": "أَرْبَعَةَ + the plural طَوَابِعَ."
+            },
+            {
+              "en": "The amount is thirty-five dinars.",
+              "x": "الْمَبْلَغُ خَمْسَةٌ وَثَلَاثُونَ دِينَارًا.",
+              "why": "Units first, then a singular with -an."
+            },
+            {
+              "en": "The last day to pay is the end of June.",
+              "x": "آخِرُ مَوْعِدٍ لِلدَّفْعِ نِهَايَةُ حَزِيرَانَ.",
+              "alts": [
+                "آخِرُ مَوْعِدٍ لِلدَّفْعِ نِهَايَةُ يُونْيُو.",
+                "آخِرُ يَوْمٍ لِلدَّفْعِ نِهَايَةُ حَزِيرَانَ.",
+                "آخِرُ يَوْمٍ لِلدَّفْعِ نِهَايَةُ يُونْيُو.",
+                "آخِرُ مَوْعِدٍ لِلدَّفْعِ آخِرُ حَزِيرَانَ.",
+                "آخِرُ مَوْعِدٍ لِلدَّفْعِ آخِرُ يُونْيُو."
+              ],
+              "why": "June: حَزِيرَان or يُونْيُو."
+            },
+            {
+              "en": "I received a parcel from my mother in November.",
+              "x": "اِسْتَلَمْتُ طَرْدًا مِنْ أُمِّي فِي تِشْرِينَ الثَّانِي.",
+              "alts": [
+                "اِسْتَلَمْتُ طَرْدًا مِنْ أُمِّي فِي نُوفَمْبِر.",
+                "اِسْتَلَمْتُ طَرْدًا مِنْ وَالِدَتِي فِي تِشْرِينَ الثَّانِي.",
+                "اِسْتَلَمْتُ طَرْدًا مِنْ وَالِدَتِي فِي نُوفَمْبِر.",
+                "فِي تِشْرِينَ الثَّانِي اسْتَلَمْتُ طَرْدًا مِنْ أُمِّي.",
+                "فِي نُوفَمْبِر اسْتَلَمْتُ طَرْدًا مِنْ أُمِّي."
+              ],
+              "why": "November: تِشْرِين الثَّانِي or نُوفَمْبِر."
+            },
+            {
+              "en": "Fill in the form, please. (to a man)",
+              "x": "اِمْلَأِ النَّمُوذَجَ، مِنْ فَضْلِكَ.",
+              "alts": [
+                "اِمْلَأِ النَّمُوذَجَ، لَوْ سَمَحْتَ."
+              ],
+              "why": "The order to a man: اِمْلَأْ."
+            }
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again",
+          "help": "One mistake in each line.",
+          "items": [
+            {
+              "bad": "اِشْتَرَيْتُ ثَلَاثَ قُمْصَانٍ.",
+              "x": "اِشْتَرَيْتُ ثَلَاثَةَ قُمْصَانٍ.",
+              "en": "I bought three shirts.",
+              "why": "قَمِيص is masculine: ثَلَاثَةَ."
+            },
+            {
+              "bad": "فِي الشَّقَّةِ أَرْبَعَةُ غُرَفٍ.",
+              "x": "فِي الشَّقَّةِ أَرْبَعُ غُرَفٍ.",
+              "en": "There are four rooms in the flat.",
+              "why": "غُرْفَة is feminine: أَرْبَعُ."
+            },
+            {
+              "bad": "لَمْ يَقُولْ شَيْئًا.",
+              "x": "لَمْ يَقُلْ شَيْئًا.",
+              "en": "He didn't say anything.",
+              "why": "After لَمْ the long vowel goes: يَقُلْ."
+            },
+            {
+              "bad": "لَمْ أَنَامْ أَمْسِ.",
+              "x": "لَمْ أَنَمْ أَمْسِ.",
+              "en": "I didn't sleep yesterday.",
+              "why": "After لَمْ: أَنَمْ."
+            },
+            {
+              "bad": "عِنْدِي صَدِيقٌ الَّذِي يَعْمَلُ فِي بَنْكٍ.",
+              "x": "عِنْدِي صَدِيقٌ يَعْمَلُ فِي بَنْكٍ.",
+              "en": "I have a friend who works in a bank.",
+              "why": "No الَّذِي after a noun without الْ."
+            },
+            {
+              "bad": "دَفَعْتُ عِشْرِينَ دَنَانِيرَ.",
+              "x": "دَفَعْتُ عِشْرِينَ دِينَارًا.",
+              "en": "I paid twenty dinars.",
+              "why": "After 11 to 99 a singular with -an."
+            },
+            {
+              "bad": "الْبَنْكُ قَرِيبٌ، لٰكِنَّهَا مُغْلَقٌ.",
+              "x": "الْبَنْكُ قَرِيبٌ، لٰكِنَّهُ مُغْلَقٌ.",
+              "en": "The bank is near, but it's closed.",
+              "why": "بَنْك is masculine: لٰكِنَّهُ."
+            },
+            {
+              "bad": "سَافَرْتُ مَعَ ثَلَاثَةِ صَدِيقَاتٍ.",
+              "x": "سَافَرْتُ مَعَ ثَلَاثِ صَدِيقَاتٍ.",
+              "en": "I travelled with three (women) friends.",
+              "why": "صَدِيقَة is feminine: ثَلَاثِ."
+            }
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {
+              "prompt": "Write two or three sentences about a parcel or a letter you sent: in which month, where to, and how much it cost.",
+              "checks": [
+                {
+                  "label": "sent",
+                  "type": "contains",
+                  "any": [
+                    "أَرْسَلْتُ",
+                    "وَأَرْسَلْتُ",
+                    "فَأَرْسَلْتُ"
+                  ]
+                },
+                {
+                  "label": "where to",
+                  "type": "contains",
+                  "any": [
+                    "إِلَى",
+                    "وَإِلَى"
+                  ]
+                },
+                {
+                  "label": "the price",
+                  "type": "contains",
+                  "any": [
+                    "دِينَار",
+                    "دِينَارًا",
+                    "دِينَارٍ",
+                    "دَنَانِيرَ",
+                    "جُنَيْه",
+                    "جُنَيْهًا",
+                    "جُنَيْهٍ",
+                    "جُنَيْهَاتٍ",
+                    "قِرْشًا",
+                    "بِكَمْ",
+                    "كَلَّفَ"
+                  ]
+                }
+              ],
+              "model": "أَرْسَلْتُ طَرْدًا إِلَى أُخْتِي فِي اسْكُتْلَنْدَا فِي كَانُونَ الْأَوَّلِ. كَانَ فِيهِ كِتَابَانِ وَهَدِيَّةٌ لِابْنِهَا. أَرْسَلْتُهُ بِالْبَرِيدِ الْمُسْتَعْجِلِ بِخَمْسَةَ عَشَرَ جُنَيْهًا."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "a2-08-s1",
+      "title": "The green door",
+      "band": "A2",
+      "recap": "Yusuf, a young baker from Irbid, lives in the room on Huda's roof and saves for an oven of his own. Dina helped him buy a jacket for the bank, and it came back brown. On Thursday at nine he was outside the bank with every paper he owns.",
+      "cast": [
+        [
+          "Yusuf",
+          "baker from Irbid, lives in the room on the roof"
+        ],
+        [
+          "Huda",
+          "owns the building"
+        ],
+        [
+          "Nora",
+          "engineer from Leeds, has Musa's map"
+        ],
+        [
+          "Musa",
+          "the old map maker, now in as-Salt"
+        ]
+      ],
+      "paras": [
+        [
+          {
+            "x": "يَوْمَ الْخَمِيسِ فِي السَّاعَةِ التَّاسِعَةِ دَخَلَ يُوسُفُ الْبَنْكَ، وَمَعَهُ كِيسٌ مِنَ الْأَوْرَاقِ.",
+            "en": "On Thursday at nine Yusuf went into the bank with a bag of papers."
+          },
+          {
+            "x": "كَانَتِ الْمُوَظَّفَةُ لَطِيفَةً جِدًّا.",
+            "en": "The clerk was very polite."
+          },
+          {
+            "x": "أُرِيدُ قَرْضًا لِفُرْنٍ صَغِيرٍ.",
+            "en": "I'd like a loan for a small bakery.",
+            "s": "Yusuf"
+          },
+          {
+            "x": "وَكَمْ يُكَلِّفُ الْفُرْنُ؟",
+            "en": "And how much does the bakery cost?",
+            "s": "Bank clerk"
+          },
+          {
+            "x": "فُرْنٌ مِنْ حَجَرٍ وَدُكَّانٌ صَغِيرٌ: أَكْثَرُ مِنْ خَمْسَةَ عَشَرَ أَلْفَ دِينَارٍ.",
+            "en": "A stone oven and a small shop: more than fifteen thousand dinars.",
+            "s": "Yusuf"
+          },
+          {
+            "x": "وَكَمْ وَفَّرْتَ؟",
+            "en": "And how much have you saved?",
+            "s": "Bank clerk"
+          },
+          {
+            "x": "أَرْبَعَةَ آلَافٍ وَثَلَاثَمِئَةِ دِينَارٍ، فِي سِتِّ سَنَوَاتٍ.",
+            "en": "Four thousand three hundred dinars, in six years.",
+            "s": "Yusuf"
+          },
+          {
+            "x": "وَمَا رَاتِبُكَ؟",
+            "en": "And what is your salary?",
+            "s": "Bank clerk"
+          },
+          {
+            "x": "أَرْبَعُمِئَةٍ وَخَمْسُونَ دِينَارًا فِي الشَّهْرِ.",
+            "en": "Four hundred and fifty dinars a month.",
+            "s": "Yusuf"
+          },
+          {
+            "x": "هَلْ عِنْدَكَ ضَمَانٌ؟ أَوْ مَكَانٌ لِلْفُرْنِ؟",
+            "en": "Do you have a guarantee? Or a place for the bakery?",
+            "s": "Bank clerk"
+          },
+          {
+            "x": "لَا.",
+            "en": "No.",
+            "s": "Yusuf"
+          }
+        ],
+        [
+          {
+            "x": "نَظَرَتِ الْمُوَظَّفَةُ إِلَى أَوْرَاقِهِ مُدَّةً طَوِيلَةً، ثُمَّ قَالَتْ بِلُطْفٍ:",
+            "en": "The clerk looked at his papers for a long time, then said kindly:"
+          },
+          {
+            "x": "آسِفَةٌ يَا أُسْتَاذُ يُوسُفُ. الْجَوَابُ الْيَوْمَ لَا.",
+            "en": "I'm sorry, Mr Yusuf. Today the answer is no.",
+            "s": "Bank clerk"
+          },
+          {
+            "x": "اِرْجِعْ عِنْدَمَا يَكُونُ عِنْدَكَ مَكَانٌ. وَحَتَّى ذٰلِكَ الْوَقْتِ، اِفْتَحْ عِنْدَنَا حِسَابَ تَوْفِيرٍ.",
+            "en": "Come back when you have a place. And until then, open a savings account with us.",
+            "s": "Bank clerk"
+          },
+          {
+            "x": "وَأَعْطَتْهُ نَمُوذَجًا.",
+            "en": "And she gave him a form."
+          }
+        ],
+        [
+          {
+            "x": "مَشَى يُوسُفُ إِلَى الْبَيْتِ مِنَ الطَّرِيقِ الطَّوِيلِ، فِي سُتْرَتِهِ الْبُنِّيَّةِ.",
+            "en": "Yusuf walked home the long way, in his brown jacket."
+          },
+          {
+            "x": "رَنَّ هَاتِفُهُ مَرَّتَيْنِ: أُمُّهُ مِنْ إِرْبِدَ. لَمْ يُجِبْ.",
+            "en": "His phone rang twice: his mother, from Irbid. He didn't answer."
+          },
+          {
+            "x": "عِنْدَ بَابِ الْبِنَايَةِ سَأَلَتْهُ هُدَى: كَيْفَ كَانَ يَوْمُكَ يَا يُوسُفُ؟",
+            "en": "At the door of the building Huda asked him: how was your day, Yusuf?"
+          },
+          {
+            "x": "الحَمْدِلله، تَمام.",
+            "dial": "lev",
+            "msa": "كُلُّ شَيْءٍ بِخَيْرٍ، الْحَمْدُ لِلّٰهِ.",
+            "en": "All good, thank God.",
+            "s": "Yusuf"
+          },
+          {
+            "x": "ثُمَّ صَعِدَ إِلَى السَّطْحِ بِسُرْعَةٍ. لَمْ يَقُلْ لَهَا شَيْئًا عَنِ الْبَنْكِ.",
+            "en": "Then he went up to the roof quickly. He didn't tell her anything about the bank."
+          }
+        ],
+        [
+          {
+            "x": "فِي نَفْسِ الْيَوْمِ بَعْدَ الظُّهْرِ اسْتَلَمَتْ نُورَا طَرْدًا فِي مَكْتَبِ الْبَرِيدِ، مِنْ مُوسَى فِي السَّلْطِ.",
+            "en": "The same afternoon Nora collected a parcel at the post office, from Musa in as-Salt."
+          },
+          {
+            "x": "فِي الطَّرْدِ دَفْتَرٌ قَدِيمٌ وَوَرَقَةٌ صَغِيرَةٌ: «هٰذَا دَفْتَرُ الْخَرِيطَةِ. فِيهِ صَفْحَةٌ لِكُلِّ نُزْهَةٍ. مُوسَى.»",
+            "en": "In the parcel there was an old notebook and a small note: \"This is the notebook of the map. It has a page for every walk. Musa.\""
+          }
+        ],
+        [
+          {
+            "x": "جَلَسَتْ نُورَا عَلَى الدَّرَجِ وَقَرَأَتْهُ.",
+            "en": "Nora sat down on the steps and read it."
+          },
+          {
+            "x": "عَلَى كُلِّ صَفْحَةٍ كَتَبَ مُوسَى الشَّهْرَ وَالسَّنَةَ، مِنْ آذَارَ إِلَى نُوفَمْبِر، فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَخَمْسَةٍ وَسَبْعِينَ.",
+            "en": "On every page Musa had written the month and the year, from March to November, in 1975."
+          },
+          {
+            "x": "حَتَّى حَزِيرَانَ كَتَبَ الْأَسْمَاءَ الشَّامِيَّةَ: آذَار، نَيْسَان، أَيَّار، حَزِيرَان.",
+            "en": "Until June he wrote the Levantine names: ādhār, naysān, ayyār, ḥazīrān."
+          },
+          {
+            "x": "وَبَعْدَ رِحْلَةٍ إِلَى الْقَاهِرَةِ فِي الصَّيْفِ كَتَبَ: يُولْيُو، أَغُسْطُس، سِبْتَمْبِر.",
+            "en": "And after a trip to Cairo in the summer he wrote: July, August, September."
+          },
+          {
+            "x": "تَحْتَ نَيْسَانَ سَطْرٌ وَاحِدٌ عَنْ فُرْنٍ:",
+            "en": "Under April there is one line about a bakery:"
+          },
+          {
+            "x": "«فُرْنُ خَلِيلٍ، الْبَابُ الْأَخْضَرُ تَحْتَ الدَّرَجِ.»",
+            "en": "\"Khalil's bakery, the green door under the steps.\""
+          },
+          {
+            "x": "نَظَرَتْ نُورَا حَوْلَهَا.",
+            "en": "Nora looked around her."
+          },
+          {
+            "x": "تَحْتَ الدَّرَجِ بَابٌ وَاحِدٌ فَقَطْ، وَهُوَ رَمَادِيٌّ. هٰذَا مَخْزَنُ هَانِي.",
+            "en": "There is only one door under the steps, and it is grey. That is Hani's storeroom."
+          },
+          {
+            "x": "لَيْسَ هُنَاكَ بَابٌ أَخْضَرُ تَحْتَ الدَّرَجِ.",
+            "en": "There is no green door under the steps."
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "يُكَلِّفُ",
+          "en": "costs"
+        },
+        {
+          "x": "حَجَر",
+          "en": "stone"
+        },
+        {
+          "x": "أَوْرَاق",
+          "en": "papers (plural of وَرَقَة)"
+        },
+        {
+          "x": "مُدَّةً طَوِيلَةً",
+          "en": "for a long time"
+        },
+        {
+          "x": "بِلُطْفٍ",
+          "en": "kindly, politely"
+        },
+        {
+          "x": "حِسَابُ تَوْفِيرٍ",
+          "en": "savings account (تَوْفِير: saving)"
+        },
+        {
+          "x": "لَمْ يُجِبْ",
+          "en": "he didn't answer"
+        },
+        {
+          "x": "الحَمْدِلله، تَمام",
+          "en": "all good, thank God (Amman Arabic; fuṣḥā كُلُّ شَيْءٍ بِخَيْرٍ، الْحَمْدُ لِلّٰهِ)"
+        },
+        {
+          "x": "بِسُرْعَةٍ",
+          "en": "quickly"
+        },
+        {
+          "x": "بَعْدَ الظُّهْرِ",
+          "en": "in the afternoon"
+        },
+        {
+          "x": "وَرَقَة",
+          "en": "sheet of paper; note"
+        },
+        {
+          "x": "صَفْحَة",
+          "en": "page"
+        },
+        {
+          "x": "نُزْهَة",
+          "en": "walk, outing"
+        },
+        {
+          "x": "شَامِيّ",
+          "en": "Levantine, of Syria and its neighbours"
+        },
+        {
+          "x": "الْقَاهِرَة",
+          "en": "Cairo"
+        },
+        {
+          "x": "سَطْر",
+          "en": "line (of writing)"
+        },
+        {
+          "x": "حَوْلَهَا",
+          "en": "around her"
+        },
+        {
+          "x": "فَقَطْ",
+          "en": "only"
+        },
+        {
+          "x": "مَخْزَن",
+          "en": "storeroom"
+        },
+        {
+          "x": "كِيس",
+          "en": "bag"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How was the clerk with Yusuf?",
+          "options": [
+            "In a hurry",
+            "Polite",
+            "Angry"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much do an oven and a shop cost?",
+          "options": [
+            "About 4,300 dinars",
+            "450 dinars",
+            "More than 15,000 dinars"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How long did it take Yusuf to save his money?",
+          "options": [
+            "Six years",
+            "Six months",
+            "Sixteen years"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did the clerk give Yusuf?",
+          "options": [
+            "A loan",
+            "A form",
+            "A letter for his mother"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Yusuf do when his mother phoned?",
+          "options": [
+            "He told her about the bank.",
+            "He said he was busy.",
+            "He didn't answer."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Yusuf tell Huda?",
+          "options": [
+            "That all was well.",
+            "That the bank said no.",
+            "That he was tired."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What changes in Musa's notebook after the trip to Cairo?",
+          "options": [
+            "The language",
+            "The names of the months",
+            "The handwriting"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What door is under the steps now?",
+          "options": [
+            "A green door",
+            "The grey door of Hani's storeroom",
+            "The door of Khalil's bakery"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "a2-08-t1",
+      "title": "Bills on the door",
+      "band": "A2",
+      "bare": true,
+      "paras": [
+        [
+          {
+            "x": "فَاتُورَةُ الْكَهْرَبَاءِ",
+            "en": "Electricity bill"
+          },
+          {
+            "x": "رَقْمُ الْحِسَابِ: ٢٠٤٨٧٣",
+            "en": "Account number: 204873"
+          },
+          {
+            "x": "الْعُنْوَانُ: جَبَلُ اللُّوَيْبْدَةِ، عَمَّانُ",
+            "en": "Address: Jabal al-Luwaybda, Amman"
+          },
+          {
+            "x": "الشَّهْرُ: شُبَاط (فِبْرَايِر) ٢٠٢٦",
+            "en": "Month: February 2026"
+          },
+          {
+            "x": "مَبْلَغُ شُبَاط: ٣٧ دِينَارًا وَ٥٠ قِرْشًا",
+            "en": "February amount: 37 dinars 50 piastres"
+          },
+          {
+            "x": "مِنَ الشَّهْرِ الْمَاضِي: ٣٢ دِينَارًا",
+            "en": "From last month: 32 dinars"
+          },
+          {
+            "x": "الْمَجْمُوعُ: ٦٩ دِينَارًا وَ٥٠ قِرْشًا",
+            "en": "Total: 69 dinars 50 piastres"
+          },
+          {
+            "x": "آخِرُ مَوْعِدٍ لِلدَّفْعِ: نِهَايَةُ آذَار (مَارِس)",
+            "en": "Last day to pay: end of March"
+          },
+          {
+            "x": "بَعْدَ هٰذَا الْمَوْعِدِ: غَرَامَةٌ، دِينَارَانِ",
+            "en": "After this date: a fine, two dinars"
+          },
+          {
+            "x": "الدَّفْعُ فِي الْبُنُوكِ وَفِي مَكَاتِبِ الْبَرِيدِ.",
+            "en": "Pay at banks and at post offices."
+          }
+        ],
+        [
+          {
+            "x": "فَاتُورَةُ الْمَاءِ",
+            "en": "Water bill"
+          },
+          {
+            "x": "الْبِنَايَةُ كُلُّهَا، ثَلَاثَةُ أَشْهُرٍ: كَانُون الْأَوَّل، كَانُون الثَّانِي، شُبَاط",
+            "en": "The whole building, three months: December, January, February"
+          },
+          {
+            "x": "الْمَبْلَغُ: ٣٦ دِينَارًا",
+            "en": "Amount: 36 dinars"
+          },
+          {
+            "x": "آخِرُ مَوْعِدٍ لِلدَّفْعِ: نِهَايَةُ آذَار",
+            "en": "Last day to pay: end of March"
+          }
+        ],
+        [
+          {
+            "x": "رِسَالَةٌ عَلَى الْهَاتِفِ مِنْ شَرِكَةِ الْكَهْرَبَاءِ:",
+            "en": "A message on the phone from the electricity company:"
+          },
+          {
+            "x": "تَذْكِيرٌ: لَمْ تَدْفَعُوا فَاتُورَةَ كَانُون الثَّانِي (يَنَايِر). الْمَبْلَغُ ٣٢ دِينَارًا. بَعْدَ نِهَايَةِ آذَار هُنَاكَ غَرَامَةٌ.",
+            "en": "Reminder: you have not paid the January bill. The amount is 32 dinars. After the end of March there is a fine."
+          }
+        ],
+        [
+          {
+            "x": "وَرَقَةٌ عَلَى بَابِ نُورَا:",
+            "en": "A note on Nora's door:"
+          },
+          {
+            "x": "نُورَا، فَاتُورَةُ الْمَاءِ لِكُلِّ الْبِنَايَةِ. عَلَى كُلِّ شَقَّةٍ سِتَّةُ دَنَانِيرَ. أَعْطِينِي الْمَبْلَغَ فِي أَوَّلِ الشَّهْرِ مَعَ الْإِيجَارِ. وَشُكْرًا يَا حَبِيبَتِي. هُدَى",
+            "en": "Nora, the water bill is for the whole building. Each flat pays six dinars. Give me the amount at the beginning of the month with the rent. Thank you, dear. Huda",
+            "s": "Huda"
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "كَهْرَبَاء",
+          "en": "electricity"
+        },
+        {
+          "x": "الشَّهْرُ الْمَاضِي",
+          "en": "last month"
+        },
+        {
+          "x": "الْمَجْمُوعُ",
+          "en": "the total"
+        },
+        {
+          "x": "بُنُوك",
+          "en": "banks (plural of بَنْك)"
+        },
+        {
+          "x": "مَكَاتِب",
+          "en": "offices (plural of مَكْتَب)"
+        },
+        {
+          "x": "أَشْهُر",
+          "en": "months (plural of شَهْر after 3 to 10)"
+        },
+        {
+          "x": "شَرِكَة",
+          "en": "company"
+        },
+        {
+          "x": "تَذْكِير",
+          "en": "reminder"
+        },
+        {
+          "x": "لَمْ تَدْفَعُوا",
+          "en": "you have not paid (to a group)"
+        },
+        {
+          "x": "وَرَقَة",
+          "en": "note, sheet of paper"
+        },
+        {
+          "x": "عَلَى كُلِّ شَقَّةٍ",
+          "en": "each flat pays"
+        },
+        {
+          "x": "أَعْطِينِي",
+          "en": "give me (to a woman)"
+        },
+        {
+          "x": "يَا حَبِيبَتِي",
+          "en": "dear (to a woman or a girl)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which month is the electricity bill for?",
+          "options": [
+            "January",
+            "February",
+            "March"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the total on the electricity bill?",
+          "options": [
+            "37 dinars 50",
+            "69 dinars 50",
+            "32 dinars"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What happens after the end of March?",
+          "options": [
+            "The water is cut off.",
+            "There is a two dinar fine.",
+            "The bill goes to Huda."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many months is the water bill for?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which bill has Nora not paid yet?",
+          "options": [
+            "The January electricity bill",
+            "The February water bill",
+            "The rent"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much does Nora pay for water?",
+          "options": [
+            "Twenty-four dinars",
+            "Six dinars",
+            "Two dinars"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When does Huda want the money?",
+          "options": [
+            "Today",
+            "At the end of the month",
+            "At the beginning of the month, with the rent"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a2-08-t2",
+      "title": "A dream and a savings account",
+      "band": "A2",
+      "paras": [
+        [
+          {
+            "x": "حُلْمٌ وَحِسَابُ تَوْفِيرٍ",
+            "en": "A dream and a savings account"
+          },
+          {
+            "x": "سَأَلْنَا ثَلَاثَةَ شَبَابٍ فِي عَمَّانَ: لِمَاذَا تُوَفِّرُونَ، وَكَمْ تُوَفِّرُونَ فِي الشَّهْرِ؟",
+            "en": "We asked three young people in Amman: why do you save, and how much do you save a month?"
+          }
+        ],
+        [
+          {
+            "x": "رَامِي، أَرْبَعَةٌ وَعِشْرُونَ عَامًا، يَعْمَلُ فِي مَحَلِّ هَوَاتِفَ فِي وَسَطِ الْبَلَدِ.",
+            "en": "Rami, twenty-four, works in a phone shop downtown."
+          },
+          {
+            "x": "«حُلْمِي سَيَّارَةٌ صَغِيرَةٌ. أُوَفِّرُ مِئَةً وَخَمْسِينَ دِينَارًا كُلَّ شَهْرٍ مُنْذُ عَامِ أَلْفَيْنِ وَأَرْبَعَةٍ وَعِشْرِينَ.»",
+            "en": "\"My dream is a small car. I've been saving a hundred and fifty dinars a month since 2024.\""
+          },
+          {
+            "x": "«فِي حِسَابِي الْآنَ ثَلَاثَةُ آلَافٍ وَسِتُّمِئَةِ دِينَارٍ، وَالسَّيَّارَةُ الَّتِي أُرِيدُهَا بِسِتَّةِ آلَافٍ.»",
+            "en": "\"There are three thousand six hundred dinars in my account now, and the car I want is six thousand.\""
+          },
+          {
+            "x": "«كَانَ وَالِدِي يُوَفِّرُ فِي صُنْدُوقٍ تَحْتَ السَّرِيرِ. أَنَا أُوَفِّرُ فِي الْبَنْكِ.»",
+            "en": "\"My father used to save in a box under the bed. I save in the bank.\""
+          }
+        ],
+        [
+          {
+            "x": "لِينَا، سَبْعَةٌ وَعِشْرُونَ عَامًا، مُعَلِّمَةٌ.",
+            "en": "Lina, twenty-seven, is a teacher."
+          },
+          {
+            "x": "«أُوَفِّرُ لِرِحْلَةٍ إِلَى الْيَابَانِ. عِنْدَمَا كُنْتُ طَالِبَةً، كُنْتُ أَقْرَأُ عَنِ الْيَابَانِ كُلَّ يَوْمٍ.»",
+            "en": "\"I'm saving for a trip to Japan. When I was a student, I used to read about Japan every day.\""
+          },
+          {
+            "x": "«الرِّحْلَةُ بِأَلْفَيْنِ وَخَمْسِمِئَةِ دِينَارٍ، وَأُوَفِّرُ مِئَةَ دِينَارٍ فِي الشَّهْرِ. سَأُسَافِرُ فِي نَيْسَانَ مِنَ الْعَامِ الْقَادِمِ.»",
+            "en": "\"The trip costs two thousand five hundred dinars, and I save a hundred dinars a month. I'll go in April next year.\""
+          }
+        ],
+        [
+          {
+            "x": "طَارِق، ثَلَاثُونَ عَامًا، مُهَنْدِسٌ، يَضْحَكُ:",
+            "en": "Tariq, thirty, an engineer, laughs:"
+          },
+          {
+            "x": "«أَنَا لَا أُوَفِّرُ. أَنَا أَدْفَعُ! اِقْتَرَضْتُ عَشَرَةَ آلَافِ دِينَارٍ مِنَ الْبَنْكِ فِي عَامِ أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ لِشَقَّةٍ صَغِيرَةٍ.»",
+            "en": "\"I don't save. I pay! I borrowed ten thousand dinars from the bank in 2025 for a small flat.\""
+          },
+          {
+            "x": "«الْآنَ أَدْفَعُ ثَلَاثَمِئَةِ دِينَارٍ كُلَّ شَهْرٍ، مَعَ الْفَائِدَةِ. حُلْمِي؟ آخِرُ شَهْرٍ مِنَ الْقَرْضِ!»",
+            "en": "\"Now I pay three hundred dinars every month, with the interest. My dream? The last month of the loan!\""
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "حُلْم",
+          "en": "dream"
+        },
+        {
+          "x": "شَبَاب",
+          "en": "young people (plural of شَابّ)"
+        },
+        {
+          "x": "رَامِي",
+          "en": "Rami (a man's name)",
+          "tr": "Rāmī"
+        },
+        {
+          "x": "مَحَلُّ هَوَاتِفَ",
+          "en": "phone shop (هَوَاتِف: plural of هَاتِف)"
+        },
+        {
+          "x": "وَسَطُ الْبَلَدِ",
+          "en": "downtown Amman"
+        },
+        {
+          "x": "لِينَا",
+          "en": "Lina (a woman's name)",
+          "tr": "Līnā"
+        },
+        {
+          "x": "الْيَابَان",
+          "en": "Japan"
+        },
+        {
+          "x": "الْعَامُ الْقَادِمُ",
+          "en": "next year"
+        },
+        {
+          "x": "طَارِق",
+          "en": "Tariq (a man's name)",
+          "tr": "Ṭāriq"
+        },
+        {
+          "x": "يَضْحَكُ",
+          "en": "laughs"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Rami saving for?",
+          "options": [
+            "A flat",
+            "A small car",
+            "A trip"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much does Rami save a month?",
+          "options": [
+            "150 dinars",
+            "100 dinars",
+            "300 dinars"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where did Rami's father keep his savings?",
+          "options": [
+            "In the bank",
+            "With a friend",
+            "In a box under the bed"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Lina use to do as a student?",
+          "options": [
+            "Read about Japan every day",
+            "Work in a shop",
+            "Travel every summer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When will Lina travel?",
+          "options": [
+            "This April",
+            "Next April",
+            "Next summer"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Tariq borrow the money for?",
+          "options": [
+            "A car",
+            "A trip",
+            "A flat"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Tariq's dream?",
+          "options": [
+            "To finish paying the loan",
+            "To save money",
+            "A bigger flat"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "a2-08-h1",
+      "title": "A parcel for Irbid",
+      "band": "A2",
+      "kind": "conversation",
+      "speakersNote": "Huda at the post office counter, and the clerk",
+      "paras": [
+        [
+          {
+            "x": "صَبَاحُ الْخَيْرِ يَا حَاجَّةُ. تَفَضَّلِي.",
+            "en": "Good morning, madam. Go ahead.",
+            "s": "Clerk"
+          },
+          {
+            "x": "صَبَاحُ النُّورِ. أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ إِلَى أُخْتِي فِي إِرْبِدَ.",
+            "en": "Good morning. I'd like to send this parcel to my sister in Irbid.",
+            "s": "Huda"
+          },
+          {
+            "x": "مَاذَا فِيهِ؟",
+            "en": "What's in it?",
+            "s": "Clerk"
+          },
+          {
+            "x": "مَلَابِسُ لِأَطْفَالِهَا وَبَعْضُ الْكُتُبِ.",
+            "en": "Clothes for her children and some books.",
+            "s": "Huda"
+          },
+          {
+            "x": "ضَعِيهِ هُنَا، مِنْ فَضْلِكِ. وَزْنُهُ ثَلَاثَةُ كِيلُوغْرَامَاتٍ.",
+            "en": "Put it here, please. It weighs three kilos.",
+            "s": "Clerk"
+          },
+          {
+            "x": "وَكَمِ السِّعْرُ؟",
+            "en": "And what's the price?",
+            "s": "Huda"
+          },
+          {
+            "x": "بِالْبَرِيدِ الْعَادِيِّ دِينَارَانِ وَخَمْسُونَ قِرْشًا. يَصِلُ بَعْدَ ثَلَاثَةِ أَيَّامٍ أَوْ أَرْبَعَةٍ.",
+            "en": "By ordinary post, two dinars fifty. It arrives in three or four days.",
+            "s": "Clerk"
+          },
+          {
+            "x": "أَرْبَعَةُ أَيَّامٍ؟ أُخْتِي تُرِيدُهُ قَبْلَ يَوْمِ السَّبْتِ.",
+            "en": "Four days? My sister wants it before Saturday.",
+            "s": "Huda"
+          },
+          {
+            "x": "فَالْأَحْسَنُ الْبَرِيدُ الْمُسْتَعْجِلُ. يَصِلُ غَدًا.",
+            "en": "Then express post is best. It arrives tomorrow.",
+            "s": "Clerk"
+          },
+          {
+            "x": "وَبِكَمْ؟",
+            "en": "And how much is that?",
+            "s": "Huda"
+          },
+          {
+            "x": "بِخَمْسَةِ دَنَانِيرَ.",
+            "en": "Five dinars.",
+            "s": "Clerk"
+          },
+          {
+            "x": "خَمْسَةُ دَنَانِيرَ! حَسَنًا، الْمُسْتَعْجِلُ. وَأُرِيدُ أَيْضًا خَمْسَةَ طَوَابِعَ.",
+            "en": "Five dinars! All right, express. And I'd also like five stamps.",
+            "s": "Huda"
+          },
+          {
+            "x": "الطَّابَعُ بِخَمْسِينَ قِرْشًا. الْمَجْمُوعُ سَبْعَةُ دَنَانِيرَ وَخَمْسُونَ قِرْشًا.",
+            "en": "A stamp is fifty piastres. That's seven dinars fifty in all.",
+            "s": "Clerk"
+          },
+          {
+            "x": "تَفَضَّلْ، عَشَرَةُ دَنَانِيرَ.",
+            "en": "Here you are, ten dinars.",
+            "s": "Huda"
+          },
+          {
+            "x": "وَهٰذَا الْبَاقِي. وَامْلَئِي هٰذَا النَّمُوذَجَ، مِنْ فَضْلِكِ. اُكْتُبِي الِاسْمَ وَالْعُنْوَانَ.",
+            "en": "And here's your change. And fill in this form, please. Write the name and the address.",
+            "s": "Clerk"
+          },
+          {
+            "x": "نَظَّارَتِي فِي الْبَيْتِ! هَلْ تَكْتُبُهُ أَنْتَ يَا ابْنِي؟",
+            "en": "My glasses are at home! Will you write it, son?",
+            "s": "Huda"
+          },
+          {
+            "x": "طَبْعًا يَا حَاجَّةُ.",
+            "en": "Of course, madam.",
+            "s": "Clerk"
+          }
+        ]
+      ],
+      "gloss": [
+        {
+          "x": "يَا حَاجَّةُ",
+          "en": "madam (to an older woman)"
+        },
+        {
+          "x": "كِيلُوغْرَام",
+          "en": "kilo"
+        },
+        {
+          "x": "عَادِيّ",
+          "en": "ordinary"
+        },
+        {
+          "x": "فَالْأَحْسَنُ",
+          "en": "then the best is"
+        },
+        {
+          "x": "الْمَجْمُوعُ",
+          "en": "in all, the total"
+        },
+        {
+          "x": "الْبَاقِي",
+          "en": "the change (money)"
+        },
+        {
+          "x": "نَظَّارَة",
+          "en": "glasses"
+        },
+        {
+          "x": "يَا ابْنِي",
+          "en": "son (to a younger man)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is the parcel for?",
+          "options": [
+            "Huda's daughter",
+            "Huda's sister",
+            "Yusuf's mother"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is in the parcel?",
+          "options": [
+            "Clothes and some books",
+            "Kaʿk and coffee",
+            "Papers for the bank"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much does it weigh?",
+          "options": [
+            "Two kilos",
+            "Five kilos",
+            "Three kilos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does Huda not want ordinary post?",
+          "options": [
+            "It is too expensive.",
+            "Her sister wants it before Saturday.",
+            "The parcel is too heavy."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the parcel by express post?",
+          "options": [
+            "Five dinars",
+            "Two dinars fifty",
+            "Seven dinars fifty"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much does Huda pay in all?",
+          "options": [
+            "Five dinars",
+            "Ten dinars",
+            "Seven dinars fifty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does the clerk fill in the form?",
+          "options": [
+            "Huda can't read.",
+            "Huda's glasses are at home.",
+            "Huda is in a hurry."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "a2-08-d1",
+      "title": "Prices, years and months",
+      "lines": [
+        {
+          "x": "الْكِتَابُ بِخَمْسَةِ دَنَانِيرَ وَخَمْسِينَ قِرْشًا.",
+          "en": "The book is five dinars fifty."
+        },
+        {
+          "x": "وَفَّرْتُ أَلْفًا وَخَمْسَمِئَةِ دِينَارٍ هٰذِهِ السَّنَةَ.",
+          "en": "I've saved one thousand five hundred dinars this year."
+        },
+        {
+          "x": "سَحَبَتْ هُدَى ثَلَاثَمِئَةِ دِينَارٍ مِنَ الصَّرَّافِ الْآلِيِّ.",
+          "en": "Huda took three hundred dinars out of the cash machine."
+        },
+        {
+          "x": "فِي حِسَابِي خَمْسَةُ آلَافِ دِينَارٍ.",
+          "en": "I have five thousand dinars in my account."
+        },
+        {
+          "x": "رَسَمَ مُوسَى الْخَرِيطَةَ فِي عَامِ أَلْفٍ وَتِسْعِمِئَةٍ وَخَمْسَةٍ وَسَبْعِينَ.",
+          "en": "Musa drew the map in 1975."
+        },
+        {
+          "x": "عِيدُ مِيلَادِي فِي آذَارَ.",
+          "en": "My birthday is in March."
+        },
+        {
+          "x": "فِي الْقَاهِرَةِ يَقُولُونَ سِبْتَمْبِر، وَفِي عَمَّانَ يَقُولُونَ أَيْلُول.",
+          "en": "In Cairo they say sibtambir, and in Amman they say aylūl."
+        },
+        {
+          "x": "أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ إِلَى إِرْبِدَ.",
+          "en": "I'd like to send this parcel to Irbid."
+        },
+        {
+          "x": "اِشْتَرَيْتُ أَرْبَعَةَ طَوَابِعَ وَظَرْفًا كَبِيرًا.",
+          "en": "I bought four stamps and a big envelope."
+        },
+        {
+          "x": "آخِرُ مَوْعِدٍ لِلدَّفْعِ نِهَايَةُ تِشْرِينَ الْأَوَّلِ.",
+          "en": "The last day to pay is the end of October."
+        },
+        {
+          "x": "أَحْتَاجُ إِلَى قَرْضٍ، لٰكِنَّ دَخْلِي قَلِيلٌ.",
+          "en": "I need a loan, but my income is small."
+        }
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "a2-08-tr1",
+      "title": "Yusuf writes to his mother",
+      "intro": "Yusuf writes his mother a message about the bank.",
+      "lines": [
+        {
+          "en": "Mum, I went to the bank on Thursday.",
+          "x": "يَا أُمِّي، ذَهَبْتُ إِلَى الْبَنْكِ يَوْمَ الْخَمِيسِ.",
+          "alts": [
+            "يَا أُمِّي، ذَهَبْتُ إِلَى الْبَنْكِ الْخَمِيسَ.",
+            "أُمِّي، ذَهَبْتُ إِلَى الْبَنْكِ يَوْمَ الْخَمِيسِ.",
+            "يَا أُمِّي، يَوْمَ الْخَمِيسِ ذَهَبْتُ إِلَى الْبَنْكِ."
+          ]
+        },
+        {
+          "en": "I need more than fifteen thousand dinars for an oven and a shop.",
+          "x": "أَحْتَاجُ إِلَى أَكْثَرَ مِنْ خَمْسَةَ عَشَرَ أَلْفَ دِينَارٍ لِفُرْنٍ وَدُكَّانٍ.",
+          "alts": [
+            "أَحْتَاجُ إِلَى أَكْثَرَ مِنْ خَمْسَةَ عَشَرَ أَلْفَ دِينَارٍ لِفُرْنٍ وَمَحَلٍّ.",
+            "لِفُرْنٍ وَدُكَّانٍ أَحْتَاجُ إِلَى أَكْثَرَ مِنْ خَمْسَةَ عَشَرَ أَلْفَ دِينَارٍ.",
+            "أَحْتَاجُ إِلَى أَكْثَرَ مِنْ 15000 دِينَارٍ لِفُرْنٍ وَدُكَّانٍ."
+          ]
+        },
+        {
+          "en": "I've saved four thousand three hundred dinars.",
+          "x": "وَفَّرْتُ أَرْبَعَةَ آلَافٍ وَثَلَاثَمِئَةِ دِينَارٍ.",
+          "alts": [
+            "وَفَّرْتُ أَرْبَعَةَ آلَافٍ وَثَلَاثَمِائَةِ دِينَارٍ.",
+            "وَفَّرْتُ 4300 دِينَارٍ.",
+            "وَفَّرْتُ ٤٣٠٠ دِينَارٍ."
+          ]
+        },
+        {
+          "en": "The clerk was polite, but the answer was no.",
+          "x": "كَانَتِ الْمُوَظَّفَةُ لَطِيفَةً، لٰكِنَّ الْجَوَابَ كَانَ لَا.",
+          "alts": [
+            "كَانَتِ الْمُوَظَّفَةُ لَطِيفَةً، لٰكِنْ كَانَ الْجَوَابُ لَا.",
+            "الْمُوَظَّفَةُ كَانَتْ لَطِيفَةً، لٰكِنَّ الْجَوَابَ كَانَ لَا.",
+            "الْمُوَظَّفَةُ كَانَتْ لَطِيفَةً، لٰكِنْ كَانَ الْجَوَابُ لَا."
+          ]
+        },
+        {
+          "en": "She said: come back when you have a place.",
+          "x": "قَالَتْ: اِرْجِعْ عِنْدَمَا يَكُونُ عِنْدَكَ مَكَانٌ.",
+          "alts": [
+            "قَالَتْ لِي: اِرْجِعْ عِنْدَمَا يَكُونُ عِنْدَكَ مَكَانٌ.",
+            "قَالَتِ الْمُوَظَّفَةُ: اِرْجِعْ عِنْدَمَا يَكُونُ عِنْدَكَ مَكَانٌ."
+          ]
+        },
+        {
+          "en": "Now I'll open a savings account and save every month.",
+          "x": "الْآنَ سَأَفْتَحُ حِسَابَ تَوْفِيرٍ وَسَأُوَفِّرُ كُلَّ شَهْرٍ.",
+          "alts": [
+            "الْآنَ سَأَفْتَحُ حِسَابَ تَوْفِيرٍ وَأُوَفِّرُ كُلَّ شَهْرٍ.",
+            "الْآنَ سَوْفَ أَفْتَحُ حِسَابَ تَوْفِيرٍ وَسَأُوَفِّرُ كُلَّ شَهْرٍ.",
+            "سَأَفْتَحُ الْآنَ حِسَابَ تَوْفِيرٍ وَسَأُوَفِّرُ كُلَّ شَهْرٍ."
+          ]
+        },
+        {
+          "en": "Don't worry about me.",
+          "x": "لَا تَقْلَقِي عَلَيَّ.",
+          "alts": [
+            "لَا تَقْلَقِي.",
+            "يَا أُمِّي، لَا تَقْلَقِي عَلَيَّ."
+          ]
+        }
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "a2-08-b1",
+      "title": "Paying the bills",
+      "sents": [
+        {
+          "x": "وَصَلَتْ فَاتُورَةُ الْكَهْرَبَاءِ لِشَهْرِ آذَارَ أَمْسِ.",
+          "en": "The electricity bill for March came yesterday."
+        },
+        {
+          "x": "الْمَبْلَغُ أَرْبَعُونَ دِينَارًا، وَآخِرُ مَوْعِدٍ لِلدَّفْعِ نِهَايَةُ نَيْسَانَ.",
+          "en": "The amount is forty dinars, and the last day to pay is the end of April."
+        },
+        {
+          "x": "فَاتُورَةُ الْمَاءِ أَقَلُّ: ثَمَانِيَةَ عَشَرَ دِينَارًا.",
+          "en": "The water bill is less: eighteen dinars."
+        },
+        {
+          "x": "دَفَعْتُ الْفَوَاتِيرَ فِي الْبَنْكِ، لِأَنِّي لَا أُرِيدُ غَرَامَةً.",
+          "en": "I paid the bills at the bank, because I don't want a fine."
+        },
+        {
+          "x": "ثُمَّ ذَهَبْتُ إِلَى مَكْتَبِ الْبَرِيدِ، وَأَرْسَلْتُ طَرْدًا إِلَى أُخْتِي فِي الْعَقَبَةِ.",
+          "en": "Then I went to the post office and sent a parcel to my sister in Aqaba."
+        },
+        {
+          "x": "أَرْسَلْتُهُ بِالْبَرِيدِ الْعَادِيِّ بِثَلَاثَةِ دَنَانِيرَ.",
+          "en": "I sent it by ordinary post for three dinars."
+        },
+        {
+          "x": "وَصَلَ الطَّرْدُ بَعْدَ ثَلَاثَةِ أَيَّامٍ، وَاتَّصَلَتْ أُخْتِي بِي فِي الْمَسَاءِ.",
+          "en": "The parcel arrived three days later, and my sister rang me in the evening."
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "a2-08-sc1",
+      "title": "At the bank counter",
+      "speaker": "Bank clerk",
+      "brief": "You are Nora, at a bank counter. Be formal: ask to open a savings account, give your work and your salary, ask about a loan and the interest, find out what papers you need, and thank the clerk.",
+      "turns": [
+        {
+          "npc": "صَبَاحُ الْخَيْرِ. كَيْفَ أَسْتَطِيعُ أَنْ أُسَاعِدَكِ؟",
+          "npcEn": "Good morning. How can I help you?",
+          "intent": "Say good morning, and that you'd like to open a savings account.",
+          "accept": [
+            "صَبَاحُ النُّورِ. أُرِيدُ أَنْ أَفْتَحَ حِسَابَ تَوْفِيرٍ، مِنْ فَضْلِكِ.",
+            "صَبَاحُ الْخَيْرِ. أُرِيدُ أَنْ أَفْتَحَ حِسَابَ تَوْفِيرٍ لَوْ سَمَحْتِ.",
+            "صَبَاحُ النُّورِ، أُرِيدُ فَتْحَ حِسَابِ تَوْفِيرٍ."
+          ],
+          "require": [
+            {
+              "label": "say good morning",
+              "type": "say",
+              "any": [
+                "صَبَاحُ النُّورِ",
+                "صَبَاحُ الْخَيْرِ",
+                "صَبَاح"
+              ]
+            },
+            {
+              "label": "an account",
+              "type": "say",
+              "any": [
+                "حِسَاب*"
+              ]
+            },
+            {
+              "label": "savings",
+              "type": "say",
+              "any": [
+                "تَوْفِير"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "بِكُلِّ سُرُورٍ. مَا عَمَلُكِ، وَكَمْ رَاتِبُكِ فِي الشَّهْرِ؟",
+          "npcEn": "With pleasure. What is your work, and what is your monthly salary?",
+          "intent": "Say you are an engineer and your salary is nine hundred dinars a month.",
+          "accept": [
+            "أَنَا مُهَنْدِسَةٌ، وَرَاتِبِي تِسْعُمِئَةِ دِينَارٍ فِي الشَّهْرِ.",
+            "أَعْمَلُ مُهَنْدِسَةً، وَرَاتِبِي تِسْعُمِئَةِ دِينَارٍ.",
+            "أَنَا مُهَنْدِسَةٌ. رَاتِبِي تِسْعُمِئَةِ دِينَارٍ كُلَّ شَهْرٍ."
+          ],
+          "require": [
+            {
+              "label": "your work",
+              "type": "say",
+              "any": [
+                "مُهَنْدِسَة"
+              ]
+            },
+            {
+              "label": "nine hundred",
+              "type": "say",
+              "any": [
+                "تِسْعُمِئَة",
+                "تِسْعُمِائَة",
+                "تِسْعِمِئَة",
+                "تِسْعِمِائَة",
+                "تِسْعُ مِئَة",
+                "تِسْعُ مِائَة",
+                "٩٠٠"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "شُكْرًا. سَأَفْتَحُ لَكِ الْحِسَابَ الْيَوْمَ. هَلْ تَحْتَاجِينَ إِلَى شَيْءٍ آخَرَ؟",
+          "npcEn": "Thank you. I'll open the account for you today. Do you need anything else?",
+          "intent": "Say you also need a loan of five thousand dinars for a car.",
+          "accept": [
+            "نَعَمْ، أَحْتَاجُ أَيْضًا إِلَى قَرْضٍ بِخَمْسَةِ آلَافِ دِينَارٍ لِسَيَّارَةٍ.",
+            "أَحْتَاجُ إِلَى قَرْضٍ لِسَيَّارَةٍ، خَمْسَةِ آلَافِ دِينَارٍ.",
+            "نَعَمْ، أُرِيدُ قَرْضًا بِخَمْسَةِ آلَافِ دِينَارٍ لِسَيَّارَةٍ."
+          ],
+          "require": [
+            {
+              "label": "a loan",
+              "type": "say",
+              "any": [
+                "قَرْض*"
+              ]
+            },
+            {
+              "label": "five thousand",
+              "type": "say",
+              "any": [
+                "خَمْسَةِ آلَاف",
+                "خَمْسَةُ آلَاف",
+                "خَمْسَةَ آلَاف",
+                "خَمْسَة آلَاف",
+                "٥٠٠٠"
+              ]
+            },
+            {
+              "label": "for a car",
+              "type": "say",
+              "any": [
+                "سَيَّارَة*"
+              ]
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "لِقَرْضٍ بِخَمْسَةِ آلَافِ دِينَارٍ تَدْفَعِينَ مِئَةً وَخَمْسِينَ دِينَارًا كُلَّ شَهْرٍ، مُدَّةَ ثَلَاثِ سَنَوَاتٍ.",
+          "npcEn": "For a loan of five thousand dinars you pay a hundred and fifty dinars a month, for three years.",
+          "intent": "Ask how much the interest is.",
+          "accept": [
+            "وَكَمِ الْفَائِدَةُ، مِنْ فَضْلِكِ؟",
+            "كَمِ الْفَائِدَةُ؟",
+            "مَا الْفَائِدَةُ عَلَى الْقَرْضِ؟"
+          ],
+          "require": [
+            {
+              "label": "the interest",
+              "type": "say",
+              "any": [
+                "فَائِدَة",
+                "فَوَائِد"
+              ]
+            },
+            {
+              "label": "how much",
+              "type": "say",
+              "any": [
+                "كَمْ",
+                "كَمِ",
+                "مَا",
+                "بِكَمْ"
+              ]
+            },
+            {
+              "type": "question",
+              "label": "ask a question, with its question mark"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "الْفَائِدَةُ كُلُّهَا أَرْبَعُمِئَةِ دِينَارٍ.",
+          "npcEn": "The interest is four hundred dinars in all.",
+          "intent": "Ask what papers you need.",
+          "accept": [
+            "وَمَا الْأَوْرَاقُ الَّتِي تَحْتَاجُونَ إِلَيْهَا؟",
+            "مَاذَا تَحْتَاجُونَ مِنِّي؟",
+            "أَيُّ أَوْرَاقٍ تَحْتَاجُونَ إِلَيْهَا؟"
+          ],
+          "require": [
+            {
+              "label": "ask what papers you need",
+              "type": "say",
+              "any": [
+                "أَوْرَاق",
+                "وَرَق*",
+                "وَثَائِق",
+                "مُسْتَنَدَات",
+                "تَحْتَاجُونَ",
+                "تَحْتَاجِينَ",
+                "أَحْتَاجُ",
+                "يَلْزَمُ"
+              ]
+            },
+            {
+              "type": "question",
+              "label": "ask a question, with its question mark"
+            }
+          ],
+          "free": true
+        },
+        {
+          "npc": "جَوَازُ سَفَرِكِ، وَرِسَالَةٌ مِنْ عَمَلِكِ عَنِ الرَّاتِبِ.",
+          "npcEn": "Your passport, and a letter from your work about your salary.",
+          "intent": "Thank her and say goodbye, formally.",
+          "accept": [
+            "شُكْرًا جَزِيلًا. مَعَ السَّلَامَةِ.",
+            "أَشْكُرُكِ. إِلَى اللِّقَاءِ.",
+            "شُكْرًا لَكِ. سَأُحْضِرُ الْأَوْرَاقَ غَدًا. مَعَ السَّلَامَةِ."
+          ],
+          "require": [
+            {
+              "label": "thank her",
+              "type": "say",
+              "any": [
+                "شُكْرًا",
+                "أَشْكُرُكَ",
+                "أَشْكُرُكِ",
+                "أَشْكُرُكُمْ",
+                "شُكْرٌ",
+                "مَشْكُور",
+                "مَشْكُورَة",
+                "مُتَشَكِّر"
+              ]
+            },
+            {
+              "label": "say goodbye",
+              "type": "say",
+              "any": [
+                "مَعَ السَّلَامَة",
+                "إِلَى اللِّقَاء",
+                "سَلَام",
+                "تُصْبِح* عَلَى خَيْر",
+                "أَرَاكَ",
+                "أَرَاكِ",
+                "أَرَاكُمْ",
+                "يَوْمًا سَعِيدًا",
+                "مَسَاءً سَعِيدًا",
+                "نَهَارُكَ سَعِيد",
+                "بَاي"
+              ]
+            }
+          ],
+          "free": true
+        }
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "a2-08-k1",
+      "title": "Money and dates",
+      "brief": "Talk about money and dates. Say two or three sentences each time. The questions are put to a man; to a woman they are عِيدُ مِيلَادِكِ, تُوَفِّرِينَ, مَدِينَتِكِ, أَرْسَلْتِ, تَدْفَعِينَ, اشْتَرَيْتِهِ.",
+      "prompts": [
+        {
+          "x": "فِي أَيِّ شَهْرٍ عِيدُ مِيلَادِكَ؟",
+          "en": "Which month is your birthday in? Give both names of the month. (to a man)",
+          "s": "Huda",
+          "hints": [
+            "عِيدُ مِيلَادِي فِي ...",
+            "أَوْ ..."
+          ],
+          "model": [
+            {
+              "x": "عِيدُ مِيلَادِي فِي تَمُّوزَ، أَوْ يُولْيُو.",
+              "en": "My birthday is in July: tammūz, or yūlyū."
+            },
+            {
+              "x": "الْجَوُّ حَارٌّ جِدًّا فِي هٰذَا الشَّهْرِ.",
+              "en": "It's very hot in that month."
+            }
+          ]
+        },
+        {
+          "x": "لِمَاذَا تُوَفِّرُ؟",
+          "en": "What are you saving for? (to a man)",
+          "s": "Yusuf",
+          "hints": [
+            "أُوَفِّرُ لِـ ...",
+            "كُلَّ شَهْرٍ",
+            "حُلْمِي ..."
+          ],
+          "model": [
+            {
+              "x": "أُوَفِّرُ لِرِحْلَةٍ إِلَى الْمَغْرِبِ.",
+              "en": "I'm saving for a trip to Morocco."
+            },
+            {
+              "x": "أُوَفِّرُ مِئَةَ جُنَيْهٍ كُلَّ شَهْرٍ.",
+              "en": "I save a hundred pounds a month."
+            }
+          ]
+        },
+        {
+          "x": "كَمْ إِيجَارُ شَقَّةٍ فِي مَدِينَتِكَ؟",
+          "en": "How much is the rent of a flat in your town? (to a man)",
+          "s": "Huda",
+          "hints": [
+            "الْإِيجَارُ ...",
+            "فِي الشَّهْرِ",
+            "غَالٍ"
+          ],
+          "model": [
+            {
+              "x": "إِيجَارُ شَقَّةٍ صَغِيرَةٍ فِي مَدِينَتِي ثَمَانِمِئَةِ جُنَيْهٍ فِي الشَّهْرِ.",
+              "en": "The rent of a small flat in my town is eight hundred pounds a month."
+            },
+            {
+              "x": "هٰذَا غَالٍ جِدًّا!",
+              "en": "That's very expensive!"
+            }
+          ]
+        },
+        {
+          "x": "مَتَى أَرْسَلْتَ طَرْدًا آخِرَ مَرَّةٍ، وَإِلَى أَيْنَ؟",
+          "en": "When did you last send a parcel, and where to? (to a man)",
+          "s": "Nora",
+          "hints": [
+            "أَرْسَلْتُ طَرْدًا فِي ...",
+            "إِلَى ...",
+            "كَانَ فِيهِ ..."
+          ],
+          "model": [
+            {
+              "x": "أَرْسَلْتُ طَرْدًا فِي كَانُونَ الْأَوَّلِ، إِلَى أُخْتِي فِي لَنْدَن.",
+              "en": "I sent a parcel in December, to my sister in London."
+            },
+            {
+              "x": "كَانَ فِيهِ هَدِيَّةٌ لِعِيدِ مِيلَادِهَا.",
+              "en": "There was a present for her birthday in it."
+            }
+          ]
+        },
+        {
+          "x": "أَيَّ فَوَاتِيرَ تَدْفَعُ، وَفِي أَيِّ شَهْرٍ هِيَ أَعْلَى؟",
+          "en": "Which bills do you pay, and in which month are they highest? (to a man)",
+          "s": "Huda",
+          "hints": [
+            "أَدْفَعُ فَاتُورَةَ ...",
+            "فِي كَانُونَ الثَّانِي",
+            "لِأَنَّ ..."
+          ],
+          "model": [
+            {
+              "x": "أَدْفَعُ فَاتُورَةَ الْكَهْرَبَاءِ وَفَاتُورَةَ الْمَاءِ وَالْإِيجَارَ.",
+              "en": "I pay the electricity bill, the water bill and the rent."
+            },
+            {
+              "x": "فِي كَانُونَ الثَّانِي فَاتُورَةُ الْكَهْرَبَاءِ أَعْلَى، لِأَنَّ الْجَوَّ بَارِدٌ.",
+              "en": "In January the electricity bill is higher, because it's cold."
+            }
+          ]
+        },
+        {
+          "x": "مَا هُوَ أَغْلَى شَيْءٍ اشْتَرَيْتَهُ؟",
+          "en": "What is the most expensive thing you've ever bought? (to a man)",
+          "s": "Yusuf",
+          "hints": [
+            "اِشْتَرَيْتُ ... فِي عَامِ ...",
+            "بِـ ... جُنَيْهٍ",
+            "وَفَّرْتُ ..."
+          ],
+          "model": [
+            {
+              "x": "اِشْتَرَيْتُ سَيَّارَةً فِي عَامِ أَلْفَيْنِ وَعِشْرِينَ بِسَبْعَةِ آلَافِ جُنَيْهٍ.",
+              "en": "I bought a car in 2020 for seven thousand pounds."
+            },
+            {
+              "x": "وَفَّرْتُ لَهَا سَنَتَيْنِ.",
+              "en": "I saved for it for two years."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-08-w1",
+      "title": "A letter to a bank",
+      "prompt": "Write a formal letter to a bank about a loan: who you are, what you need it for, how much, your income, and two questions. 70 to 100 words.",
+      "minWords": 70,
+      "maxWords": 110,
+      "plan": [
+        "Greet them: تَحِيَّةً طَيِّبَةً",
+        "Who you are: اِسْمِي ..., أَعْمَلُ ...",
+        "What for and how much: أَحْتَاجُ إِلَى قَرْضٍ لِـ ... بِـ ... دِينَارٍ",
+        "Your income: رَاتِبِي ...",
+        "Two questions: كَمِ الْفَائِدَةُ؟ مَا الْأَوْرَاقُ ...؟",
+        "Close: مَعَ أَطْيَبِ التَّحِيَّاتِ"
+      ],
+      "checks": [
+        {
+          "label": "at least 70 words",
+          "type": "minWords",
+          "n": 70
+        },
+        {
+          "label": "a loan",
+          "type": "contains",
+          "any": [
+            "قَرْض",
+            "قَرْضٍ",
+            "قَرْضًا",
+            "الْقَرْضِ",
+            "الْقَرْضُ",
+            "لِلْقَرْضِ"
+          ]
+        },
+        {
+          "label": "how much",
+          "type": "contains",
+          "any": [
+            "آلَافِ",
+            "آلَافٍ",
+            "أَلْف",
+            "أَلْفَ",
+            "مِئَة",
+            "مِئَةِ",
+            "مِائَةِ",
+            "دِينَارٍ",
+            "دِينَارًا",
+            "دَنَانِيرَ"
+          ]
+        },
+        {
+          "label": "your income",
+          "type": "contains",
+          "any": [
+            "رَاتِبِي",
+            "وَرَاتِبِي",
+            "دَخْلِي",
+            "وَدَخْلِي"
+          ]
+        },
+        {
+          "label": "a question",
+          "type": "question"
+        },
+        {
+          "label": "a formal close",
+          "type": "contains",
+          "any": [
+            "التَّحِيَّاتِ",
+            "وَالتَّحِيَّاتِ",
+            "تَحِيَّاتِي",
+            "وَشُكْرًا",
+            "شُكْرًا"
+          ]
+        }
+      ],
+      "model": "تَحِيَّةً طَيِّبَةً، اِسْمِي سَمِيرٌ، وَأَنَا مُعَلِّمٌ فِي مَدْرَسَةٍ فِي إِرْبِدَ. أَحْتَاجُ إِلَى قَرْضٍ لِسَيَّارَةٍ، لِأَنَّ الْمَدْرَسَةَ بَعِيدَةٌ عَنْ بَيْتِي. أَذْهَبُ إِلَيْهَا الْآنَ بِالْحَافِلَةِ، وَأَتَأَخَّرُ أَحْيَانًا عَنِ الدَّرْسِ الْأَوَّلِ. السَّيَّارَةُ بِثَمَانِيَةِ آلَافِ دِينَارٍ، وَوَفَّرْتُ ثَلَاثَةَ آلَافٍ، فَأَحْتَاجُ إِلَى خَمْسَةِ آلَافِ دِينَارٍ. رَاتِبِي سِتُّمِئَةِ دِينَارٍ فِي الشَّهْرِ، وَلَيْسَ عِنْدِي قَرْضٌ آخَرُ، وَعِنْدِي حِسَابٌ فِي بَنْكِكُمْ مُنْذُ عَامِ أَلْفَيْنِ وَعَشَرَةٍ. عِنْدِي سُؤَالَانِ: كَمِ الْفَائِدَةُ عَلَى الْقَرْضِ؟ وَمَا الْأَوْرَاقُ الَّتِي تَحْتَاجُونَ إِلَيْهَا؟ مَعَ أَطْيَبِ التَّحِيَّاتِ."
+    },
+    {
+      "id": "a2-08-w2",
+      "title": "My year",
+      "prompt": "A friend writes: «How's your year? When do you work most, and when is your holiday?» Reply: the months you work most, when your holiday is, and one plan with a year and a price. 50 to 80 words.",
+      "minWords": 50,
+      "maxWords": 90,
+      "plan": [
+        "Greet your friend: عَزِيزِي, عَزِيزَتِي",
+        "Busy months: أَعْمَلُ كَثِيرًا فِي ...",
+        "Holiday: إِجَازَتِي فِي ...",
+        "A plan: فِي عَامِ ... أُرِيدُ أَنْ ...; الرِّحْلَةُ بِـ ...",
+        "Close: مَعَ السَّلَامَةِ"
+      ],
+      "checks": [
+        {
+          "label": "at least 50 words",
+          "type": "minWords",
+          "n": 50
+        },
+        {
+          "label": "greet your friend",
+          "type": "contains",
+          "any": [
+            "عَزِيزِي",
+            "عَزِيزَتِي",
+            "مَرْحَبًا",
+            "يَا"
+          ]
+        },
+        {
+          "label": "a month",
+          "type": "contains",
+          "any": [
+            "كَانُونَ",
+            "كَانُون",
+            "شُبَاطَ",
+            "آذَارَ",
+            "نَيْسَانَ",
+            "أَيَّارَ",
+            "حَزِيرَانَ",
+            "تَمُّوزَ",
+            "آبَ",
+            "أَيْلُولَ",
+            "تِشْرِينَ",
+            "يَنَايِر",
+            "فِبْرَايِر",
+            "مَارِس",
+            "أَبْرِيل",
+            "مَايُو",
+            "يُونْيُو",
+            "يُولْيُو",
+            "أَغُسْطُس",
+            "سِبْتَمْبِر",
+            "أُكْتُوبَر",
+            "نُوفَمْبِر",
+            "دِيسَمْبِر"
+          ]
+        },
+        {
+          "label": "a year",
+          "type": "contains",
+          "any": [
+            "عَامِ",
+            "سَنَةِ",
+            "أَلْفَيْنِ"
+          ]
+        },
+        {
+          "label": "a price",
+          "type": "contains",
+          "any": [
+            "دِينَارٍ",
+            "دِينَارًا",
+            "دَنَانِيرَ",
+            "جُنَيْهٍ",
+            "جُنَيْهًا",
+            "جُنَيْهَاتٍ",
+            "بِكَمْ"
+          ]
+        }
+      ],
+      "model": "عَزِيزَتِي دِينَا، سَنَتِي جَيِّدَةٌ، شُكْرًا. أَعْمَلُ كَثِيرًا فِي تِشْرِينَ الثَّانِي وَكَانُونَ الْأَوَّلِ، لِأَنَّ النَّاسَ يَشْتَرُونَ الْهَدَايَا. إِجَازَتِي فِي آبَ، وَأَذْهَبُ كُلَّ سَنَةٍ إِلَى الْبَحْرِ فِي الْعَقَبَةِ مَعَ أُسْرَتِي. فِي عَامِ أَلْفَيْنِ وَسَبْعَةٍ وَعِشْرِينَ أُرِيدُ أَنْ أُسَافِرَ إِلَى الْمَغْرِبِ. الرِّحْلَةُ بِأَلْفٍ وَخَمْسِمِئَةِ دِينَارٍ، وَأُوَفِّرُ لَهَا مِنَ الْآنَ. وَأَنْتِ؟ مَتَى إِجَازَتُكِ؟ مَعَ السَّلَامَةِ."
+    }
+  ],
+  "test": [
+    {
+      "kind": "choose",
+      "lesson": "a2-08-l1",
+      "q": "seven hundred dinars",
+      "options": [
+        "سَبْعُمِئَةِ دِينَارٍ",
+        "سَبْعُمِئَةِ دَنَانِيرَ",
+        "سَبْعَةُ مِئَةِ دِينَارٍ"
+      ],
+      "answer": 0,
+      "why": "700 is one word, then a singular noun."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-08-l1",
+      "q": "eight thousand dinars",
+      "options": [
+        "ثَمَانِي آلَافِ دِينَارٍ",
+        "ثَمَانِيَةُ آلَافِ دِينَارٍ",
+        "ثَمَانِيَةُ أَلْفِ دِينَارٍ"
+      ],
+      "answer": 1,
+      "why": "أَلْف is masculine: ثَمَانِيَةُ, then آلَافِ."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-08-l1",
+      "q": "A line from the story, without marks. How much has Yusuf saved?",
+      "x": "أربعة آلاف وثلاثمئة دينار، في ست سنوات.",
+      "options": [
+        "3,400 dinars in four years",
+        "4,300 dinars in sixteen years",
+        "4,300 dinars in six years"
+      ],
+      "answer": 2,
+      "why": "أَرْبَعَةُ آلَافٍ وَثَلَاثُمِئَةٍ = 4,300; سِتّ = six."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-08-l1",
+      "q": "فِي الْبَنْكِ ___ آلَافِ دِينَارٍ. (3)",
+      "x": "ثَلَاثَةُ",
+      "en": "There are three thousand dinars in the bank.",
+      "why": "أَلْف is masculine: ثَلَاثَةُ."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-08-l1",
+      "en": "My salary is six hundred dinars.",
+      "x": "رَاتِبِي سِتُّمِئَةِ دِينَارٍ.",
+      "alts": [
+        "رَاتِبِي سِتُّمِائَةِ دِينَارٍ.",
+        "رَاتِبِي 600 دِينَارٍ.",
+        "رَاتِبِي ٦٠٠ دِينَارٍ."
+      ],
+      "why": "After مِئَة a singular noun."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-08-l1",
+      "en": "I borrowed a hundred dinars from Sami.",
+      "x": "اِقْتَرَضْتُ مِئَةَ دِينَارٍ مِنْ سَامِي.",
+      "alts": [
+        "اِقْتَرَضْتُ مِائَةَ دِينَارٍ مِنْ سَامِي.",
+        "اِقْتَرَضْتُ 100 دِينَارٍ مِنْ سَامِي.",
+        "اِقْتَرَضْتُ ١٠٠ دِينَارٍ مِنْ سَامِي."
+      ],
+      "why": "اِقْتَرَضَ مِنْ: borrow from."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-08-l2",
+      "q": "in 2010",
+      "options": [
+        "فِي الْعَامِ أَلْفَيْنِ وَعَشَرَةٍ",
+        "فِي عَامِ أَلْفَيْنِ وَعَشَرَةٍ",
+        "فِي عَامِ عَشَرَةٍ وَأَلْفَيْنِ"
+      ],
+      "answer": 1,
+      "why": "No الْ on عَامِ; the thousands first."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-08-l2",
+      "q": "When did they visit Aqaba?",
+      "x": "زُرْنَا الْعَقَبَةَ فِي شُبَاطَ.",
+      "options": [
+        "In February",
+        "In March",
+        "In May"
+      ],
+      "answer": 0,
+      "why": "شُبَاط = February."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-08-l2",
+      "q": "A line from the story, without marks. What is under April in Musa's notebook?",
+      "x": "تحت نيسان سطر واحد عن فرن:",
+      "options": [
+        "A drawing of a door",
+        "One line about a bakery",
+        "A line about a cinema"
+      ],
+      "answer": 1,
+      "why": "سَطْرٌ وَاحِدٌ عَنْ فُرْنٍ = one line about a bakery."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-08-l2",
+      "q": "عِيدُ مِيلَادِ سَلْمَى فِي ___ . (May, in Amman)",
+      "x": "أَيَّارَ",
+      "en": "Salma's birthday is in May.",
+      "why": "May in Jordan: أَيَّار."
+    },
+    {
+      "kind": "order",
+      "lesson": "a2-08-l2",
+      "en": "We went to as-Salt in April.",
+      "x": "ذَهَبْنَا إِلَى السَّلْطِ فِي نَيْسَانَ.",
+      "alts": [
+        "فِي نَيْسَانَ ذَهَبْنَا إِلَى السَّلْطِ."
+      ]
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-08-l2",
+      "en": "My brother bought a car in 2015.",
+      "x": "اِشْتَرَى أَخِي سَيَّارَةً فِي عَامِ أَلْفَيْنِ وَخَمْسَةَ عَشَرَ.",
+      "alts": [
+        "أَخِي اشْتَرَى سَيَّارَةً فِي عَامِ أَلْفَيْنِ وَخَمْسَةَ عَشَرَ.",
+        "اِشْتَرَى أَخِي سَيَّارَةً فِي سَنَةِ أَلْفَيْنِ وَخَمْسَةَ عَشَرَ.",
+        "فِي عَامِ أَلْفَيْنِ وَخَمْسَةَ عَشَرَ اشْتَرَى أَخِي سَيَّارَةً.",
+        "اِشْتَرَى أَخِي سَيَّارَةً فِي عَامِ 2015.",
+        "اِشْتَرَى أَخِي سَيَّارَةً فِي عَامِ ٢٠١٥."
+      ],
+      "why": "فِي عَامِ + the year from the thousands down."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-08-l2",
+      "en": "It's hot in July.",
+      "x": "الْجَوُّ حَارٌّ فِي تَمُّوزَ.",
+      "alts": [
+        "الْجَوُّ حَارٌّ فِي يُولْيُو.",
+        "فِي تَمُّوزَ الْجَوُّ حَارٌّ.",
+        "فِي يُولْيُو الْجَوُّ حَارٌّ."
+      ],
+      "why": "July: تَمُّوز or يُولْيُو."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-08-l3",
+      "q": "five stamps",
+      "options": [
+        "خَمْسُ طَوَابِعَ",
+        "خَمْسَةُ طَوَابِعَ",
+        "خَمْسَةُ طَابَعٍ"
+      ],
+      "answer": 1,
+      "why": "طَابَع is masculine: خَمْسَةُ, then the plural."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-08-l3",
+      "q": "How long did the parcel take?",
+      "x": "وَصَلَ الطَّرْدُ بِالْبَرِيدِ الْعَادِيِّ بَعْدَ أُسْبُوعٍ.",
+      "options": [
+        "A day",
+        "A month",
+        "A week"
+      ],
+      "answer": 2,
+      "why": "بَعْدَ أُسْبُوعٍ = after a week."
+    },
+    {
+      "kind": "choose",
+      "lesson": "a2-08-l3",
+      "q": "You're paying a bill and want to know how much it is. What do you ask?",
+      "options": [
+        "كَمِ الْمَبْلَغُ؟",
+        "كَمِ الْوَزْنُ؟",
+        "مَتَى الْمَبْلَغُ؟"
+      ],
+      "answer": 0,
+      "why": "مَبْلَغ = amount."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-08-l3",
+      "q": "أَرْسَلَتْ دِينَا رِسَالَةً ___ الْقَاهِرَةِ. (to)",
+      "x": "إِلَى",
+      "en": "Dina sent a letter to Cairo.",
+      "why": "أَرْسَلَ إِلَى."
+    },
+    {
+      "kind": "gap",
+      "lesson": "a2-08-l3",
+      "q": "الْفَاتُورَةُ تِسْعَةٌ وَعِشْرُونَ ___ . (دِينَار)",
+      "x": "دِينَارًا",
+      "en": "The bill is twenty-nine dinars.",
+      "why": "After 11 to 99 a singular with -an."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-08-l3",
+      "en": "I'd like to send this letter to Irbid.",
+      "x": "أُرِيدُ أَنْ أُرْسِلَ هٰذِهِ الرِّسَالَةَ إِلَى إِرْبِدَ.",
+      "why": "أَرْسَلَ إِلَى; رِسَالَة is feminine: هٰذِهِ."
+    },
+    {
+      "kind": "type",
+      "lesson": "a2-08-l3",
+      "en": "The water bill came in May.",
+      "x": "وَصَلَتْ فَاتُورَةُ الْمَاءِ فِي أَيَّارَ.",
+      "alts": [
+        "وَصَلَتْ فَاتُورَةُ الْمَاءِ فِي مَايُو.",
+        "فَاتُورَةُ الْمَاءِ وَصَلَتْ فِي أَيَّارَ.",
+        "فَاتُورَةُ الْمَاءِ وَصَلَتْ فِي مَايُو."
+      ],
+      "why": "فَاتُورَة is feminine: وَصَلَتْ."
+    },
+    {
+      "kind": "fix",
+      "lesson": "a2-08-l3",
+      "bad": "اِشْتَرَتْ هُدَى سِتَّ طَوَابِعَ.",
+      "x": "اِشْتَرَتْ هُدَى سِتَّةَ طَوَابِعَ.",
+      "en": "Huda bought six stamps.",
+      "why": "طَابَع is masculine: سِتَّةَ."
+    }
+  ]
+}

@@ -61,7 +61,7 @@ module.exports = ({ AR, eq, ROOT }) => {
   eq(order(vb.get('رَدَّ').f.amr.anta), order('رُدَّ'), 'order of رَدَّ');
   eq(vb.get('جَاءَ').f.amr.anta, 'تَعَالَ', 'come (to a man)');
   eq(vb.get('جَاءَ').f.amr.antum, 'تَعَالَوْا', 'come (all of you)');
-  V.forEach(v => ['madi', 'madi_m'].forEach(t => { const f = (v.f[t] || {}).antum; if (f) eq(/تُمْ$/.test(f), true, 'past ending ' + v.v + ' ' + f); }));
+  V.forEach(v => ['madi', 'madi_m'].forEach(t => { const f = (v.f[t] || {}).antum; if (f) eq(/تُ\u0651?مْ$|تّ\u064f?مْ$/.test(f), true, 'past ending ' + v.v + ' ' + f); }));
   // the article does not show a hamza on the desk: al-ab
   eq(AR.translit('الْأَب'), 'al-ab', 'al-ab');
   return `${n} possessives, ${jumu.length} plurals, ${afal.length} verb items held to the panel's rules`;

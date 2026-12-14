@@ -1,0 +1,1561 @@
+// Standard Arabic desk, B1 conversations (b1-01 to b1-18): what a reply must say, and replies that must pass (y) and must not (n)
+def WELL | بِخَيْر / خَيْر / اَلْحَمْدُ لِلّٰهِ / جَيِّد / جَيِّدَة / تَمَام / مَنِيح / مَنِيحَة / كُوَيِّس / حَالِي جَيِّد / عَلَى مَا يُرَام
+def THX | شُكْرًا / أَشْكُرُكَ / أَشْكُرُكِ / أَشْكُرُكُمْ / شُكْرٌ / مَشْكُور / مَشْكُورَة / مُتَشَكِّر
+def BYE | مَعَ السَّلَامَة / إِلَى اللِّقَاء / سَلَام / تُصْبِح* عَلَى خَيْر / أَرَاكَ / أَرَاكِ / أَرَاكُمْ / يَوْمًا سَعِيدًا / مَسَاءً سَعِيدًا / نَهَارُكَ سَعِيد / بَاي
+def YES | نَعَمْ / أَجَلْ / طَبْعًا / أَكِيد / بِالطَّبْعِ / بِالتَّأْكِيدِ / حَسَنًا / طَيِّب / مُمْتَاز / مُوَافِق / مُوَافِقَة / اِتَّفَقْنَا / تَمَام
+def NO | لَا / لَيْسَ / لَيْسَتْ / لَسْتُ / لَمْ / لَنْ / مِش / مُو / مَا فِي
+def HELLO | مَرْحَبًا / أَهْلًا / أَهْلَا وَسَهْلَا / اَلسَّلَامُ عَلَيْكُمْ / صَبَاح / مَسَاء / أَلُو / هَلَا
+def PLS | مِنْ فَضْلِكَ / مِنْ فَضْلَكْ / مِنْ فَضْلِكِ / مِنْ فَضْلِك / لَوْ سَمَحْتَ / لَوْ سَمَحْتِ / رَجَاءً
+# b1-01-sc1
+@ 1
+need answer his welcome | اللّٰهُ يُسَلِّمُكَ / يُسَلِّمُكَ / سَلَّمَكَ / شُكْرًا / أَشْكُرُكَ
+need ask how they are | كَيْفَ
+question
+y الله يسلمك. كيف حالك، وكيف العائلة؟
+y شكرا يا أبا سمير. كيف حالك؟ {وكيف حال العائلة؟|والعائلة؟}
+y الله يسلمك يا أبا سمير! كيف أنت وكيف العائلة؟
+y allah yusallimuk. kayfa haluk, wa kayf al-3a'ila?
+y shukran ya aba samir, kayf halak?
+n كيف حالك؟
+n الله يسلمك.
+n شكرا.
+@ 2
+need congratulate him: مَبْرُوكٌ | مَبْرُوك* / تَهَانِينَا / أُهَنِّئُكَ
+not it is happy news | يَرْحَم* / لِلْأَسَفِ
+y ألف مبروك!
+y مبروك! هذا خبر سار{.| جدا.}
+y ألف مبروك يا أبا سمير!
+y alf mabruk!
+y mabrouk ya aba samir
+n الله يرحمها.
+n للأسف!
+n شكرا يا أبا سمير.
+@ 3
+need God rest him: اللّٰهُ يَرْحَمُهُ | يَرْحَمُهُ / رَحِمَهُ
+not it is sad news | مَبْرُوك*
+y الله يرحمه.
+y للأسف! الله يرحمه{.|!}
+y هذا خبر محزن. رحمه الله.
+y allah yarhamuh
+y lil-asaf, rahimahu llah
+n مبروك!
+n هذا خبر محزن.
+n للأسف.
+@ 4
+need still: مَا زَالَ or لَا يَزَالُ | مَا زَال* / لَا يَزَال*
+need who | مَنْ / هَلْ
+question
+y من ما زال يسكن في البناية؟
+y ومن لا يزال يسكن في البناية{؟| يا أبا سمير؟}
+y هل ما زال كل الجيران يسكنون في البناية؟
+y man ma zala yaskunu fi l-binaya?
+y man la yazal yaskun fi al-binaya?
+n من يسكن في البناية؟
+n ما زال الجيران في البناية.
+n هل البناية قديمة؟
+@ 5
+need the café | مَقْهَى / كَافِيه
+need still: مَا زَالَ or لَا يَزَالُ | مَا زَال* / لَا يَزَال*
+question
+y وهل ما زال المقهى في الزاوية مفتوحا؟
+y هل ما زال المقهى القديم مفتوحا{؟| يا أبا سمير؟}
+y والمقهى القديم؟ هل لا يزال مفتوحا؟
+y wa hal ma zala l-maqha fi z-zawiya maftuhan?
+y hal la yazal al-maqha al-qadim maftuh?
+n هل المقهى مفتوح؟
+n ما زال المقهى مفتوحا.
+n هل ما زالت المكتبة مفتوحة؟
+@ 6
+need yes | $YES / بِكُلِّ سُرُور
+need never: قَطُّ | قَطُّ / أَبَدًا
+need coffee | قَهْوَة*
+y نعم، بكل سرور! ما شربت قهوة مثلها قط في الخارج.
+y طبعا! لم أجد قهوة مثلها قط في الخارج.
+y نعم! في الخارج ما وجدت قهوة مثلها {قط|أبدا}.
+y na3am, bi-kulli surur! ma sharibtu qahwa mithlaha qattu fi l-kharij
+y taban, lam ajid qahwa mithlaha qatt
+n نعم، بكل سرور!
+n لا، شكرا.
+n نعم! القهوة في الخارج لذيذة.
+@ 7
+need thank him | $THX
+need say goodbye | $BYE
+y شكرا! إلى اللقاء غدا.
+y شكرا يا أبا سمير، مع السلامة{!|.}
+y أشكرك. إلى اللقاء غدا في العاشرة.
+y shukran! ila l-liqa ghadan
+y ashkuruk ya aba samir, ma3a s-salama
+n شكرا!
+n إلى اللقاء غدا.
+n أهلا بك.
+# b1-02-sc1
+@ 1
+need thank him: شُكْرًا or أَشْكُرُكَ | $THX
+need the opportunity: الْفُرْصَة | فُرْصَة*
+y شكرا على هذه الفرصة.
+y شكرا جزيلا على هذه الفرصة{.| الجميلة.}
+y أشكرك على هذه الفرصة.
+y shukran 3ala hadhihi l-fursa
+y ashkuruka ala hadhihi al-fursa
+n شكرا جزيلا.
+n هذه فرصة جميلة.
+n أهلا وسهلا.
+@ 2
+need first: أَوَّلًا | أَوَّلًا
+need second: ثَانِيًا | ثَانِيًا
+need because: لِأَنَّ, لِأَنَّنِي, لِأَنِّي or بِسَبَبِ | لِأَنَّ* / لِأَنِّي / بِسَبَب*
+y أولا، لأنني أحب البيوت القديمة. ثانيا، لأن عندي خبرة في المسح.
+y أولا، لأني درست الهندسة. ثانيا، لأن مكتبكم قريب من بيتي.
+y أولا لأن العمل مهم لي، وثانيا لأنني أحب {إربد|المدينة}.
+y awwalan, li'anni uhibbu l-buyut al-qadima. thaniyan, li'anna 3indi khibra
+y awwalan, lianni darastu l-handasa. thaniyan, li-anna l-maktab qarib
+n أولا، لأنني أحب البيوت القديمة.
+n لأنني أحب البيوت القديمة، ولأن عندي خبرة.
+n ثانيا، لأن عندي خبرة.
+@ 3
+need had done: كُنْتُ قَدْ | كُنْتُ قَدْ / كُنْتُ
+y كنت قد درست الهندسة، ثم عملت ثلاث سنوات في شركة في عمان.
+y قبل ذلك كنت قد عملت في مكتب صغير في {لندن|إربد}.
+y كنت قد أنهيت دراستي في الجامعة، ثم عملت في البنك.
+y kuntu qad darastu l-handasa, thumma 3amiltu fi sharika
+y kuntu qad amiltu fi maktab saghir
+n درست الهندسة، ثم عملت في شركة.
+n أعمل في شركة في عمان.
+n سأعمل في مكتب صغير.
+@ 4
+need a strength: an adjective of character | صَبُور* / مُنَظَّم* / مُبْدِع* / دَقِيق* / مُتَحَمِّس* / مُجْتَهِد* / نَشِيط* / مَسْؤُول* / قُوَّتِي
+need a weakness: أَكْثَرَ مِنَ اللَّازِمِ, ضَعْفِي or لٰكِنْ | أَكْثَرَ مِنَ اللَّازِم / ضَعْفِي / لٰكِنْ / لٰكِنِّي / لٰكِنَّنِي / لٰكِنَّ
++ أَنَا مُبْدِعٌ، لٰكِنِّي أَحْيَانًا أَكُونُ دَقِيقًا أَكْثَرَ مِنَ اللَّازِمِ.
+y أنا شخص صبور ومنظم، لكن أحيانا أكون دقيقا أكثر من اللازم.
+y أنا مبدع، لكني أحيانا أتكلم أكثر من اللازم.
+y نقطة قوتي أنني مجتهد، ونقطة ضعفي أنني لا أحب الانتظار.
+y ana shakhs sabur wa munazzam, lakin ahyanan akunu daqiqan akthar min al-lazim
+y ana mubdi3, lakinni ata3ab bisur3a
+n أنا شخص صبور ومنظم.
+n أحيانا أتكلم أكثر من اللازم.
+n أنا أحب العمل.
+@ 5
+need yes: نَعَمْ | $YES / مُنَاسِب*
+need ask when it starts | مَتَى / أَيِّ سَاعَة
+question
+not it suits you | لَا / غَيْرُ مُنَاسِب*
+y نعم، هذا مناسب. متى يبدأ الدوام كل يوم؟
+y نعم، طبعا. ومتى يبدأ الدوام{؟| من فضلك؟}
+y نعم، مناسب جدا. في أي ساعة يبدأ العمل؟
+y na3am, hadha munasib. mata yabda'u d-dawam?
+y naam, taban. mata yabda al-dawam?
+n نعم، هذا مناسب.
+n متى يبدأ الدوام؟
+n لا، هذا غير مناسب. متى يبدأ الدوام؟
+@ 6
+need next month: الشَّهْرِ الْقَادِمِ | الشَّهْرِ الْقَادِم / الشَّهْرَ الْقَادِم / الشَّهْرِ الْمُقْبِل / الشَّهْرَ الْمُقْبِل / بَعْدَ شَهْر
+need your contract | عَقْد*
+need has ended: انْتَهَى | اِنْتَهَى / اِنْتَهَتْ / مُنْتَهٍ
+y أستطيع أن أبدأ في الشهر القادم، لأن عقدي قد انتهى.
+y في الشهر القادم، لأن عقدي انتهى {بالفعل|}.
+y الشهر القادم، لأن عقدي في الشركة انتهى.
+y astati3 an abda'a fi sh-shahr al-qadim, li'anna 3aqdi qad intaha
+y fi al-shahr al-qadim, li-anna aqdi intaha
+n أستطيع أن أبدأ غدا.
+n في الشهر القادم.
+n لأن عقدي انتهى.
+@ 7
+need thank him | $THX
+need glad to work with you: يُسْعِدُنِي | يُسْعِدُنِي / يَسُرُّنِي / سَعِيد* / بِكُلِّ سُرُور
+y شكرا جزيلا. يسعدني العمل معكم.
+y أشكرك. يسعدني أن أعمل معكم{.| في المكتب.}
+y شكرا. سأكون سعيدا بالعمل معكم.
+y shukran jazilan. yus3iduni l-3amal ma3akum
+y ashkuruk, yusiduni an a3mala maakum
+n شكرا جزيلا.
+n يسعدني العمل معكم.
+n شكرا. مع السلامة.
+@ 8
+need goodbye | $BYE
+y مع السلامة، وشكرا مرة أخرى.
+y إلى اللقاء، وشكرا{.| جزيلا.}
+y مع السلامة يا أستاذ.
+y ma3a s-salama, wa shukran
+y ila l-liqa
+n شكرا.
+n أهلا وسهلا.
+n بالتوفيق.
+# b1-03-sc1
+@ 1
+need in a meeting: فِي اجْتِمَاعٍ | اِجْتِمَاع* / مَشْغُول* / غَيْرُ مَوْجُود
+need who is speaking: مَنْ | مَنْ
+question
+y هو في اجتماع الآن. من يتكلم، من فضلك؟
+y آسف، الأستاذ وليد في اجتماع. من يتكلم{؟| من فضلك؟}
+y عفوا، هو مشغول الآن. من المتصل؟
+y huwa fi ijtima3 al-an. man yatakallam, min fadliki?
+y asif, al-ustadh walid fi ijtima. man yatakallam?
+n هو في اجتماع الآن.
+n من يتكلم؟
+n الأستاذ وليد هنا. من يتكلم؟
+@ 2
+need to a woman: تُرِيدِينَ | تُرِيدِينَ / تَتْرُكِي / تَرْغَبِينَ / تَوَدِّينَ
+need a message: رِسَالَةً | رِسَالَة*
+question
+y أهلا بك. هل تريدين أن تتركي رسالة؟
+y هل تريدين أن تتركي له رسالة{؟| يا أستاذة سناء؟}
+y هل تودين أن تتركي رسالة له؟
+y ahlan biki. hal turidina an tatruki risala?
+y hal turidin an tatruki lahu risala?
+n هل تريد أن تترك رسالة؟
+n أهلا بك يا أستاذة سناء.
+n هل تريدين أن تتصلي غدا؟
+@ 3
+need the contract: الْعَقْد | عَقْد*
+need the date: التَّارِيخ | تَارِيخ*
+need wrong | خَطَأ* / غَلَط*
+need a report: إِنَّ | إِنَّ / تَقُولِينَ / قُلْتِ
+question
+y تقولين إن العقد جاهز، لكن التاريخ فيه خطأ؟
+y تقولين إن العقد جاهز، وإن في التاريخ خطأ{؟| يا أستاذة؟}
+y قلت إن العقد جاهز لكن التاريخ خطأ؟
+y taqulina inna l-3aqda jahiz, lakinna t-tarikha fihi khata'?
+y taqulin inna al-aqd jahiz, lakin at-tarikh fihi khata?
+n العقد جاهز.
+n تقولين إن العقد جاهز؟
+n تقولين إن التاريخ صحيح؟
+@ 4
+need your number: رَقْم | رَقْم*
+question
+y طبعا. ما رقم هاتفك، من فضلك؟
+y ما رقمك{؟| من فضلك؟}
+y هل يمكن أن تعطيني رقمك؟
+y ma raqmuki?
+y ma raqm hatifik, min fadlik?
+n رقمي صفر سبعة تسعة.
+n ما اسمك؟
+n طبعا.
+@ 5
+need the number | 0793214567 / 079 321 4567 / 079 3214567 / صِفْر سَبْعَة تِسْعَة ثَلَاثَة / صِفْر سَبْعَة تِسْعَة ثَلَاثَة اثْنَان وَاحِد أَرْبَعَة خَمْسَة سِتَّة سَبْعَة
+y ٠٧٩٣٢١٤٥٦٧
+y 0793214567
+y {رقمك|الرقم} 079 321 4567؟
+y صفر سبعة تسعة ثلاثة اثنان واحد أربعة خمسة ستة سبعة.
+y sifr sab3a tis3a thalatha ithnan wahid arba3a khamsa sitta sab3a
+n 0793214576
+n رقمك صفر سبعة ثمانية؟
+n شكرا.
+@ 6
+need that he call: أَنْ يَتَّصِلَ | يَتَّصِل* / يُكَلِّم*
+need before five: الْخَامِسَة | الْخَامِسَة / خَمْس / ٥
+y نعم. طلبت أن يتصل بك قبل الخامسة.
+y نعم، تريدين أن يتصل بك قبل الساعة الخامسة{.|؟}
+y نعم، كتبت كل شيء: أن يتصل بك قبل الخامسة.
+y na3am. talabti an yattasila biki qabla l-khamisa
+y naam, turidin an yattasil biki qabl al-khamisa
+n نعم.
+n نعم، سيتصل بك غدا.
+n نعم، قبل الخامسة.
+@ 7
+need I'll pass it on: سَأُبَلِّغُهُ | أُبَلِّغ* / أُخْبِر* / أَقُولُ
+need goodbye | $BYE
+y سأبلغه حالا. مع السلامة.
+y عفوا، سأبلغه. إلى اللقاء{.| يا أستاذة.}
+y سأخبره بكل شيء. مع السلامة.
+y sa-uballighuhu halan. ma3a s-salama
+y sa-ukhbiruhu, ila l-liqa
+n مع السلامة.
+n سأبلغه حالا.
+n شكرا جزيلا.
+# b1-04-sc1
+@ 1
+need a greeting | أَهْلًا / مَرْحَبًا / اَلسَّلَامُ عَلَيْكُمْ / هَلَا
+need to both: بِكُمَا, رُؤْيَتِكُمَا, أَنْتُمَا | بِكُمَا / رُؤْيَتِكُمَا / أَنْتُمَا
+y أهلا! أنا سعيد جدا برؤيتكما!
+y مرحبا بكما! {كم أنا سعيد!|أنا سعيد جدا!}
+y أهلا وسهلا! أنتما هنا! أنا سعيد برؤيتكما.
+y ahlan! ana sa3id jiddan bi-ru'yatikuma
+y marhaban bikuma! ana sa3id jiddan
+n أهلا! أنا سعيد جدا!
+n مرحبا بكم!
+n أنا سعيد جدا برؤيتكما.
+@ 2
+need how are you: كَيْفَ | كَيْفَ
+need you two: حَالُكُمَا or أَنْتُمَا | حَالُكُمَا / أَنْتُمَا
+question
+y شكرا. كيف حالكما؟
+y شكرا! كيف أنتما{؟| يا صديقتي؟}
+y شكرا جزيلا. وكيف حالكما الآن؟
+y shukran. kayfa halukuma?
+y shukran! kayf antuma?
+n كيف حالك؟
+n شكرا.
+n كيف حالكم؟
+@ 3
+need you two, in the verb: تَفْعَلَانِ, تَعْمَلَانِ ... | تَفْعَلَانِ / تَعْمَلَانِ / فَعَلْتُمَا / عَمِلْتُمَا / كُنْتُمَا / تَشْتَغِلَانِ
+question
+y لماذا؟ ماذا تفعلان الآن؟
+y وماذا تعملان هذه الأيام{؟| يا صديقتي؟}
+y ماذا فعلتما في السنتين؟
+y madha taf3alani l-an?
+y wa madha ta3malan hadhihi l-ayyam?
+n ماذا تفعلين الآن؟
+n أنتما مشغولتان.
+n ماذا تفعلون الآن؟
+@ 4
+need say that's great | رَائِع* / مُمْتَاز* / جَمِيل* / مَبْرُوك*
+need you two work: تَعْمَلَانِ | تَعْمَلَانِ / تَشْتَغِلَانِ
+question
+y رائع! هل تعملان هناك كل يوم؟
+y ممتاز! هل تعملان كلتاكما في الدكان كل يوم{؟| أيضا؟}
+y مبروك! هل تعملان هناك كل يوم؟
+y ra'i3! hal ta3malani hunak kull yawm?
+y mumtaz, hal tamalan kull yawm?
+n رائع!
+n هل تعملان هناك كل يوم؟
+n رائع! هل تعملين هناك كل يوم؟
+@ 5
+need you two: أَدْعُوكُمَا, تَعَالَيَا ... | أَدْعُوكُمَا / تَعَالَيَا / تَأْتِيَا / تَزُورَانِي / تَزُورَانِنِي / أَدْعُوَكُمَا
+need dinner: الْعَشَاء | عَشَاء*
+y إذن أدعوكما إلى العشاء عندي!
+y تعاليا إلى العشاء عندي، من فضلكما{!|.}
+y أدعوكما إلى العشاء في بيتي.
+y idhan ad3ukuma ila l-3asha' 3indi!
+y ta3alaya ila al-asha indi
+n أدعوك إلى العشاء عندي!
+n تعاليا عندي!
+n أدعوكم إلى الغداء.
+@ 6
+need a day | سَبْت / الْأَحَد / الِاثْنَيْن / الثُّلَاثَاء / الْأَرْبِعَاء / الْخَمِيس / الْجُمُعَة / غَدًا / بَعْدَ غَد
+y ما رأيكما في يوم السبت؟
+y يوم السبت، في السابعة مساء؟
+y {يوم الخميس|غدا} في المساء؟
+y ma ra'yukuma fi yawm as-sabt?
+y yawm al-khamis, fi s-sab3a?
+n في السابعة مساء.
+n لا أعرف.
+n متى تريدان؟
+@ 7
+need to two: لَا تُحْضِرَا, تَعَالَيَا, أَنْتُمَا | تُحْضِرَا / تَعَالَيَا / أَنْتُمَا / تَجْلِبَا / تَأْتِيَا
+need nothing | شَيْئًا / لَا شَيْءَ / فَقَطْ
+not bring nothing | أَحْضِرَا
+y لا تحضرا شيئا! تعاليا فقط.
+y لا شيء! أنتما الهدية{.|!}
+y لا تحضرا أي شيء، تعاليا فقط.
+y la tuhdira shay'an! ta3alaya faqat
+y la shay', antuma l-hadiyya
+n أحضرا الحلوى، من فضلكما.
+n لا تحضري شيئا!
+n تعالي فقط.
+# b1-05-sc1
+@ 1
+need greet her | مَسَاء / أَهْلًا / مَرْحَبًا / اَلسَّلَامُ عَلَيْكُمْ
+need your name or who you are | اِسْمِي / أَنَا
+need Dina | دِينَا
+y مساء النور يا سيدتي. اسمي سام، وأعمل مع دينا، حفيدة نادية.
+y مساء النور. أنا صديق دينا، حفيدة نادية{.| المصورة.}
+y مساء الخير. اسمي جون، وأنا أساعد دينا حفيدة نادية.
+y masa an-nur ya sayyidati. ismi Sam, wa a3malu ma3a Dina, hafidat Nadia
+y masa al-khayr, ana sadiq dina
+n مساء النور. اسمي سام.
+n أعمل مع دينا.
+n مساء النور. أنا من بريطانيا.
+@ 2
+need she is well | بِخَيْر / اَلْحَمْدُ لِلّٰهِ / تُسَلِّمُ / جَيِّدَة / تَمَام
+need a photo | صُورَة*
+need of her and her sisters | أُخْتَيْكِ / أَخَوَاتِكِ / لَكِ
+y هي بخير، وتسلم عليك. عندي صورة قديمة لك ولأختيك.
+y بخير، الحمد لله. وجدت صورة قديمة لك ولأخواتك.
+y هي بخير. معي صورة قديمة لك مع {أختيك|أخواتك}.
+y hiya bikhayr. 3indi sura qadima laki wa li-ukhtayki
+y bi-khayr, al-hamdu lillah. wajadtu sura qadima laki
+n هي بخير.
+n عندي صورة قديمة لك.
+n هي مريضة. عندي صورة قديمة لك ولأختيك.
+@ 3
+need the year | أَلْف* / ١٩٧٥ / 1975 / خَمْسَة وَسَبْعِين / خَمْسَةٍ وَسَبْعِينَ / خَمْسٍ وَسَبْعِينَ
+need the Corniche | كُورْنِيش
+need laughing, for women: تَضْحَكْنَ, يَضْحَكْنَ | تَضْحَكْنَ / يَضْحَكْنَ / ضَاحِكَات*
+not for women | يَضْحَكُونَ / تَضْحَكُونَ
+y من عام ألف وتسعمئة وخمسة وسبعين، على الكورنيش، وأنتن تضحكن.
+y من سنة ١٩٧٥. أنتن على الكورنيش، وكلكن تضحكن.
+y من سنة 1975، على الكورنيش. الثلاث يضحكن في الصورة.
+y min 3am alf wa tis3imi'a wa khamsa wa sab3in, 3ala l-kurnish, wa antunna tadhakna
+y min sanat 1975, ala al-kurnish, wa antunna tadhakna
+n من سنة 1975، على الكورنيش.
+n على الكورنيش، وأنتن تضحكن.
+n من سنة 1975، على الكورنيش، وهم يضحكون.
+@ 4
+need do you agree: تُوَافِقْنَ, تُوَافِقِينَ, تَسْمَحْنَ, تَسْمَحِينَ | تُوَافِقْنَ / تُوَافِقِينَ / تَسْمَحْنَ / تَسْمَحِينَ / مُوَافِقَات / مُوَافِقَة / تَقْبَلْنَ / تَقْبَلِينَ
+need posting it | أَنْشُر* / نَشْر*
+question
+y هل توافقن على أن أنشرها على الإنترنت؟
+y من فضلك، هل توافقين أنت وأختاك على أن أنشرها على الإنترنت؟
+y أريد أن أنشرها على الإنترنت. هل تسمحن بذلك{؟| يا سيدتي؟}
+y hal tuwafiqna 3ala an anshuraha 3ala l-internet?
+y hal tasmahna bi-nashriha?
+n أريد أن أنشرها على الإنترنت.
+n هل توافقن؟
+n هل تحبين الصورة؟
+@ 5
+need people love the photos | يُحِبُّونَ / النَّاس / يُعْجِبُ / مُعْجَب*
+need an exhibition: مَعْرِض | مَعْرِض*
+y لأن الناس يحبون صور استوديو نادية القديمة، وربما يكون هناك معرض.
+y الناس يحبون الصور القديمة كثيرا. ونريد أن نعمل معرضا لصور نادية.
+y لأن مئات الناس يحبون هذه الصور، وربما نعمل معرضا{.| في عمان.}
+y li'anna n-nasa yuhibbuna s-suwar al-qadima, wa rubbama yakunu hunak ma3rid
+y an-nas yuhibbun as-suwar, wa nurid ma3ridan
+n لأن الناس يحبون الصور القديمة.
+n ربما يكون هناك معرض.
+n لأنها صورة جميلة.
+@ 6
+need you won't: لَنْ | لَنْ / لَا
+need the names | أَسْمَاء* / اسْمَكِ
+need the year and the place | السَّنَة / الْمَكَان / التَّارِيخ
+y طبعا. لن أكتب أسماءكن، سأكتب السنة والمكان فقط.
+y لا تخافي، لن أكتب الأسماء. السنة والمكان فقط.
+y أعدك. لن أكتب أسماءكن، فقط السنة والمكان{.|!}
+y taban. lan aktuba asma'akunna, sa-aktubu s-sana wal-makan faqat
+y lan aktub al-asma, faqat as-sana wal-makan
+n سأكتب أسماءكن تحت الصورة.
+n لن أكتب أسماءكن.
+n طبعا، السنة والمكان فقط.
+@ 7
+need thank her | $THX
+need pass on the greeting | أُبَلِّغ* / أَقُولُ / أُخْبِر* / سَلَامَكِ
+need say goodbye | $BYE
+y شكرا جزيلا يا سيدتي. سأبلغها. مع السلامة.
+y أشكرك كثيرا. سأقول لها. إلى اللقاء{.| يا سيدتي.}
+y شكرا لك. سأبلغ نادية سلامك. مع السلامة.
+y shukran jazilan ya sayyidati. sa-uballighuha. ma3a s-salama
+y ashkuruki, sa-aqulu laha. ila al-liqa
+n شكرا جزيلا. مع السلامة.
+n سأبلغها. مع السلامة.
+n شكرا. سأبلغها.
+# b1-06-sc1
+@ 1
+need greet him | صَبَاح / أَهْلًا / مَرْحَبًا / اَلسَّلَامُ عَلَيْكُمْ
+need the spring: النَّبْع | نَبْع*
+question
+y صباح النور يا عمي. من فضلك، أين الطريق إلى النبع القديم؟
+y صباح النور. كيف أصل إلى النبع القديم، من فضلك؟
+y صباح الخير. أبحث عن النبع القديم. أين هو{؟| يا عمي؟}
+y sabah an-nur. ayna t-tariq ila n-nab3 al-qadim?
+y sabah al-khayr, kayf asil ila al-nab al-qadim?
+n صباح النور. أين المطعم؟
+n أين النبع القديم؟
+n صباح النور. النبع القديم جميل.
+@ 2
+need left: الْيَسَار | يَسَار* / الشِّمَال
+need how far: بَعِيد, كَمْ | بَعِيد* / كَمْ / الْمَسَافَة
+question
+not left | الْيَمِين
+y حتى شجرة البلوط، ثم إلى اليسار؟ هل هو بعيد؟
+y يعني أمشي حتى البلوطة وأنحدر إلى اليسار. كم كيلومترا؟
+y إلى الشجرة ثم اليسار. هل النبع بعيد من هنا{؟| يا عمي؟}
+y hatta shajarat al-ballut, thumma ila l-yasar? hal huwa ba3id?
+y ila sh-shajara thumma al-yasar. kam kilometr?
+n حتى شجرة البلوط، ثم إلى اليمين؟ هل هو بعيد؟
+n حتى شجرة البلوط، ثم إلى اليسار.
+n هل هو بعيد؟
+@ 3
+need thank him | $THX
+need slowly: بِبُطْءٍ | بِبُطْء / بُطْء / بِهُدُوء / عَلَى مَهْل / بِحَذَر
+y شكرا على النصيحة. سأمشي ببطء.
+y شكرا، لن أنسى. سأمشي ببطء على المنحدر.
+y شكرا جزيلا. سأنتبه وأمشي {ببطء|بحذر}.
+y shukran 3ala n-nasiha. sa-amshi bi-but'
+y shukran, sa-amshi bibut
+n شكرا على النصيحة.
+n سأمشي ببطء.
+n شكرا. سأمشي بسرعة.
+@ 4
+need you didn't forget: لَمْ أَنْسَ | لَمْ أَنْسَ / أَنْسَ / أَنْسَهُ / مَا نَسِيتُ
+need two bottles: زُجَاجَتَانِ | زُجَاجَتَان* / زُجَاجَتَيْن*
+not you have it | نَسِيتُ الْمَاءَ / لَيْسَ مَعِي / زُجَاجَة وَاحِدَة
+y نعم، لم أنس الماء. معي زجاجتان.
+y نعم، معي زجاجتان من الماء. لم أنس{.|!}
+y طبعا، لم أنسه. عندي زجاجتان.
+y na3am, lam ansa l-ma'. ma3i zujajatan
+y naam, lam ansa, maai zujajatan min al-ma
+n لا، نسيت الماء.
+n نعم، معي زجاجة واحدة.
+n نعم، معي زجاجتان.
+@ 5
+need a notebook: دَفْتَر | دَفْتَر*
+need the year | أَلْف* / ١٩٧٦ / 1976 / سِتَّة وَسَبْعِين / سِتَّةٍ وَسَبْعِينَ / سِتٍّ وَسَبْعِينَ
+need a drawing or the bridge | جِسْر / رَسْم* / صُورَة*
+y معي دفتر قديم من عام ألف وتسعمئة وستة وسبعين، وفيه رسم للنبع والجسر.
+y عندي دفتر قديم من سنة ١٩٧٦، فيه رسم للنبع وللجسر.
+y لأن معي دفتر مساح من سنة 1976، وفيه صورة النبع والجسر.
+y ma3i daftar qadim min sanat 1976, fihi rasm lin-nab3 wal-jisr
+y indi daftar min sanat alf wa tisimia wa sitta wa sabin, fihi rasm
+n معي دفتر قديم فيه رسم للنبع.
+n من سنة 1976.
+n أحب المشي في الجبال.
+@ 6
+need thank him | $THX
+need you must go on: يَجِبُ أَنْ | يَجِبُ / لَازِم* / لَا أَسْتَطِيعُ / آسِف* / مَرَّةً ثَانِيَة / مَرَّةً أُخْرَى
+not you come | بِكُلِّ سُرُور / نَعَمْ
+y شكرا جزيلا، أنت كريم. لكن يجب أن أكمل قبل المساء.
+y أشكرك كثيرا، لكني آسف، يجب أن أمشي الآن قبل المساء.
+y شكرا يا عمي، مرة ثانية إن شاء الله. يجب أن أكمل الطريق.
+y shukran jazilan, anta karim. lakin yajibu an ukmila qabla l-masa'
+y ashkuruk, lakinni asif, yajib an amshi al-an
+n نعم، بكل سرور!
+n شكرا جزيلا، أنت كريم.
+n يجب أن أكمل قبل المساء.
+@ 7
+need visit him: أَزُورَكَ | أَزُور* / أَمُرّ* / أَرْجِعُ / زِيَارَت*
+need say goodbye | $BYE
+y أرجو أن أزورك في طريق الرجوع. مع السلامة.
+y إن شاء الله أمر عليك في طريق الرجوع. إلى اللقاء{.| يا عمي.}
+y سأزورك في طريق العودة. شكرا، مع السلامة.
+y arju an azuraka fi tariq ar-ruju3. ma3a s-salama
+y sa-azuruk fi tariq al-awda, ila l-liqa
+n مع السلامة.
+n سأزورك غدا.
+n شكرا يا عمي.
+# b1-07-sc1
+@ 1
+need greet her | صَبَاح / أَهْلًا / مَرْحَبًا / اَلسَّلَامُ عَلَيْكُمْ
+need an appointment: مَوْعِد | مَوْعِد*
+need the doctor | طَبِيب* / دُكْتُور*
+need at ten | الْعَاشِرَة / عَشْر
+y صباح النور. عندي موعد مع الطبيب الساعة العاشرة.
+y صباح النور. لي موعد مع الدكتور في العاشرة{.| من فضلك.}
+y صباح الخير، عندي موعد الساعة العاشرة مع الطبيب.
+y sabah an-nur. 3indi maw3id ma3a t-tabib as-sa3a l-3ashira
+y sabah al-khayr, indi mawid maa ad-duktur fi l-ashira
+n صباح النور. عندي موعد مع الطبيب.
+n عندي موعد مع الطبيب الساعة العاشرة.
+n صباح النور. أريد طبيبا الساعة العاشرة.
+@ 2
+need say you understand | أَفْهَمُ / فَهِمْتُ / لَا مُشْكِلَة / مَفْهُوم / لَا بَأْس / طَبْعًا
+need change the appointment | أُغَيِّر* / تُغَيِّرِي / آخَر / جَدِيد* / تَغْيِير*
+y أفهم. هل يمكن أن أغير الموعد؟
+y لا مشكلة. أريد أن أغير الموعد من فضلك.
+y فهمت. هل عندك موعد آخر{؟| من فضلك؟}
+y afham. hal yumkin an ughayyir al-maw3id?
+y fahimtu, hal 3indaki maw3id akhar?
+n هل الطبيب في المستشفى؟
+n أفهم.
+n أريد أن أغير الموعد.
+@ 3
+need you can't: لَا أَسْتَطِيعُ, لَا يُنَاسِبُنِي | لَا أَسْتَطِيعُ / لَا يُنَاسِبُنِي / لِلْأَسَف / آسِف* / لَا / غَيْرُ مُنَاسِب
+need a reason: لِأَنَّ, عِنْدِي عَمَلٌ | لِأَنِّي / لِأَنَّ* / عَمَل* / أَعْمَلُ / أَشْتَغِلُ
+not you can't | نَعَمْ / مُمْتَاز
+y للأسف لا أستطيع، لأني أعمل صباح الاثنين.
+y آسف، لا يناسبني. عندي عمل يوم الاثنين في الصباح.
+y لا، للأسف. أنا في العمل صباح الاثنين{.| كل أسبوع.}
+y lil-asaf la astati3, li'anni a3malu sabah al-ithnayn
+y asif, la yunasibuni. 3indi 3amal yawm al-ithnayn
+n نعم، يناسبني.
+n للأسف لا أستطيع.
+n أعمل صباح الاثنين.
+@ 4
+need accept | $YES / يُنَاسِبُنِي / مُنَاسِب*
+need Tuesday | الثُّلَاثَاء
+need at four | الرَّابِعَة / أَرْبَع
+not it suits you | لَا يُنَاسِبُنِي / لَا أَسْتَطِيعُ
+y نعم، الثلاثاء الساعة الرابعة مناسب جدا.
+y ممتاز، يناسبني يوم الثلاثاء في الرابعة.
+y نعم، الرابعة يوم الثلاثاء. شكرا{.| جزيلا.}
+y na3am, ath-thulatha' as-sa3a r-rabi3a munasib
+y mumtaz, yunasibuni yawm al-thulatha fi l-rabia
+n لا، الثلاثاء الساعة الرابعة لا يناسبني.
+n نعم، الثلاثاء مناسب.
+n نعم، الرابعة مناسبة.
+@ 5
+need your name: اسْمِي, أَنَا | اِسْمِي / أَنَا
+need your knee: رُكْبَتِي | رُكْبَت* / رُكْبَة*
+y اسمي دانيال جونز. الموعد بسبب ركبتي.
+y أنا سارة سميث، والموعد لركبتي.
+y اسمي توم براون. أنا هنا بسبب ألم في {ركبتي|الركبة}.
+y ismi Daniel Jones. al-maw3id bi-sabab rukbati
+y ana sara smith, wal-mawid li-rukbati
+n اسمي دانيال جونز.
+n الموعد بسبب ركبتي.
+n اسمي دانيال. الموعد بسبب رأسي.
+@ 6
+need bring: أُحْضِرُ, آخُذُ | أُحْضِر* / آخُذ* / أَحْمِل* / أَجْلِب*
+question
+y نعم، ماذا أحضر معي؟
+y ماذا يجب أن أحضر معي، من فضلك؟
+y هل أحضر شيئا معي{؟| يوم الثلاثاء؟}
+y na3am, madha uhdiru ma3i?
+y madha yajib an uhdir maai?
+n لا، شكرا.
+n سأحضر بطاقة التأمين.
+n متى الموعد؟
+@ 7
+need you won't forget: لَنْ أَنْسَى | أَنْسَى / أَنْسَاهَا / أَنْسَاهُ
+need the X-ray | أَشِعَّة*
+need the medicines or the card | أَدْوِيَة / بِطَاقَة* / تَأْمِين / قَائِمَة*
+y صورة الأشعة، وقائمة الأدوية، وبطاقة التأمين. لن أنسى.
+y الأشعة والأدوية وبطاقة التأمين. حسنا، لن أنسى{.|!}
+y حسنا: الأشعة، والقائمة، والبطاقة. لن أنساها.
+y surat al-ashi33a, wa qa'imat al-adwiya, wa bitaqat at-ta'min. lan ansa
+y al-ashia wal-adwiya wa bitaqat at-tamin, lan ansa
+n صورة الأشعة، وقائمة الأدوية، وبطاقة التأمين.
+n لن أنسى.
+n بطاقة التأمين. لن أنسى.
+@ 8
+need thank her | $THX
+need say goodbye | $BYE
+y شكرا جزيلا. مع السلامة.
+y أشكرك. إلى اللقاء{.| يوم الثلاثاء.}
+y شكرا لك على مساعدتك. مع السلامة.
+y shukran jazilan, ma3a s-salama
+y ashkuruki, ila l-liqa
+n شكرا جزيلا.
+n إلى اللقاء.
+n الثلاثاء الساعة الرابعة.
+# b1-08-sc1
+@ 1
+need how much: بِكَمْ or كَمْ سِعْرُ | بِكَمْ / سِعْر* / كَمْ / ثَمَن
+need the pomegranates: الرُّمَّانُ | رُمَّان*
+question
+y بكم الرمان؟
+y كم سعر الرمان{؟| من فضلك؟}
+y بكم الرمان من فضلك؟
+y bikam ar-rumman?
+y kam si3r ar-rumman?
+n الرمان جميل.
+n بكم العنب؟
+n أريد رمانا.
+@ 2
+need too dear: غَالٍ or كَثِيرٌ | غَالٍ / غَالِي / كَثِير / غَالِيَة
+need your last price: آخِرُ سِعْرٍ | آخِر* / أَقَلّ / تَخْفِيض / خَصْم
+question
+not dear | رَخِيص*
+y هذا غال جدا. آخر سعر؟
+y هذا كثير! ما آخر سعر{؟| يا عمي؟}
+y غال! آخر سعر؟
+y hadha ghalin jiddan. akhir si3r?
+y ghali! ma akhir sir?
+n هذا رخيص. آخر سعر؟
+n هذا غال جدا.
+n آخر سعر.
+@ 3
+need two: اثْنَتَيْنِ, هَاتَيْنِ | اِثْنَتَيْن / هَاتَيْن / رُمَّانَتَيْن / حَبَّتَيْن / اِثْنَتَانِ / هَاتَانِ / اِثْنَيْن
+not two | ثَلَاث* / وَاحِدَة
+y سآخذ اثنتين كبيرتين.
+y أريد هاتين الكبيرتين{.|، من فضلك.}
+y اخترت هاتين.
+y sa-akhudh ithnatayn kabiratayn
+y urid hatayn al-kabiratayn
+n سآخذ واحدة كبيرة.
+n سآخذ ثلاثا.
+n أريد الكبيرة.
+@ 4
+need thank him | $THX
+need every day | كُلَّ يَوْم / يَوْمِيًّا / دَائِمًا
+question
+y شكرا جزيلا! هل أنت هنا كل يوم؟
+y شكرا! هل تأتي إلى السوق كل يوم؟
+y أشكرك كثيرا. هل أنت هنا كل يوم{؟| يا عمي؟}
+y shukran jazilan! hal anta huna kull yawm?
+y ashkuruk, hal tati ila s-suq kull yawm?
+n شكرا جزيلا!
+n هل أنت هنا كل يوم؟
+n شكرا! هل الرمان من الغور؟
+@ 5
+need how much | بِكَمْ / سِعْر* / كَمْ
+need the honey: الْعَسَلُ | عَسَل*
+question
+y بكم العسل؟
+y كم سعر العسل{؟| من فضلك؟}
+y والعسل؟ بكم؟
+y bikam al-3asal?
+y wal-asal? bikam?
+n العسل من عجلون.
+n بكم الرمان؟
+n أريد العسل.
+@ 6
+need that's a lot | كَثِير / غَالٍ / غَالِي
+need I'll give you: أُعْطِيكَ | أُعْطِيك* / أَدْفَعُ
+need four: أَرْبَعَة | أَرْبَعَة* / ٤
+not four | خَمْسَة / ثَلَاثَة
+y هذا كثير. أعطيك أربعة دنانير.
+y كثير! أعطيك أربعة{.| دنانير.}
+y غال قليلا. أعطيك 4 دنانير.
+y hadha kathir. u3tika arba3at dananir
+y ghali, u3tik arba3a
+n هذا كثير. أعطيك خمسة دنانير.
+n أعطيك أربعة دنانير.
+n هذا كثير.
+@ 7
+need agree: طَيِّبٌ, حَسَنًا, مُوَافِقٌ | $YES / مُوَافِق*
+need you'll take it: سَآخُذُ | آخُذ* / أَشْتَرِي*
+not no | لَا
+y طيب، سآخذه.
+y موافق! سآخذ العلبة.
+y حسنا، سآخذها{.| يا عمي.}
+y tayyib, sa-akhudhuhu
+y muwafiq, sa-akhudh al-3ulba
+n لا، شكرا.
+n طيب.
+n سآخذه.
+@ 8
+need thank him | $THX
+need say goodbye | $BYE
+y تفضل. شكرا، مع السلامة!
+y شكرا جزيلا، إلى اللقاء{!|.}
+y تفضل. أشكرك، مع السلامة.
+y tafaddal. shukran, ma3a s-salama
+y shukran jazilan, ila l-liqa
+n تفضل.
+n شكرا جزيلا.
+n مع السلامة.
+# b1-09-sc1
+@ 1
+need sign up: أُسَجِّلَ, أَنْضَمَّ | أُسَجِّل* / أَنْضَمّ* / تَسْجِيل* / أَتَسَجَّل* / سَجِّلْنِي / أَشْتَرِك*
+need the course: دَوْرَة | دَوْرَة* / دَوْرَت* / دُرُوس
+y أريد أن أسجل في الدورة المسائية للعربية المكتوبة.
+y من فضلك، أريد أن أنضم إلى دورة العربية المكتوبة المسائية.
+y أود أن أسجل في دورة العربية المسائية{.| من فضلك.}
+y uridu an usajjila fi d-dawra l-masa'iyya lil-3arabiyya l-maktuba
+y awaddu an usajjil fi dawrat al-arabiyya al-masaiyya
+n أريد أن أتعلم العربية.
+n من فضلك، أين الدورة المسائية؟
+n أريد أن أسجل.
+@ 2
+need intermediate: مُتَوَسِّط | مُتَوَسِّط*
+not intermediate | مُبْتَدِئ* / مُتَقَدِّم*
+y مستواي متوسط. أتكلم قليلا، وأقرأ ببطء.
+y أنا في المستوى المتوسط، أتكلم قليلا وأقرأ ببطء.
+y مستواي متوسط{.| تقريبا.}
+y mustawaya mutawassit. atakallamu qalilan
+y ana fi l-mustawa l-mutawassit
+n أنا مبتدئ.
+n أتكلم قليلا، وأقرأ ببطء.
+n مستواي متقدم.
+@ 3
+need how much, or the fees | كَمْ / بِكَمْ / رُسُوم* / تَكْلِفَة / سِعْر* / ثَمَن
+question
+y كم رسوم الدورة؟
+y بكم الدورة{؟| من فضلك؟}
+y ما رسوم الدورة، من فضلك؟
+y kam rusum ad-dawra?
+y bikam ad-dawra?
+n متى الدورة؟
+n الرسوم كثيرة.
+n أين الدورة؟
+@ 4
+need documents: مُسْتَنَدَات, أَوْرَاق | مُسْتَنَدَات* / أَوْرَاق* / وَثَائِق
+question
+y ما المستندات التي يجب أن أحضرها؟
+y أي مستندات أحتاج{؟| من فضلك؟}
+y ماذا يجب أن أحضر من الأوراق؟
+y ma l-mustanadat allati yajibu an uhdiraha?
+y ayy mustanadat ahtaj?
+n هل الكتب مع الرسوم؟
+n عندي جواز سفر.
+n متى يبدأ الفصل؟
+@ 5
+need on Tuesdays: يَوْمَ الثُّلَاثَاءِ | الثُّلَاثَاء
+need I work: أَعْمَلُ | أَعْمَلُ / عَمَل* / أَشْتَغِلُ / مَشْغُول*
+need until seven | السَّابِعَة / سَبْع
+y عندي مشكلة: أعمل يوم الثلاثاء حتى السابعة.
+y لكن عندي مشكلة، فأنا أعمل حتى السابعة يوم الثلاثاء.
+y يوم الثلاثاء أعمل حتى الساعة السابعة{.| مساء.}
+y 3indi mushkila: a3malu yawm ath-thulatha' hatta s-sabi3a
+y yawm al-thulatha amal hatta as-saa as-sabia
+n عندي مشكلة.
+n أعمل حتى السابعة.
+n يوم الأحد أعمل حتى السابعة.
+@ 6
+need say that's fine | $YES / لَا بَأْس / شُكْرًا / جَيِّد
+need an exam: امْتِحَان | اِمْتِحَان* / اخْتِبَار*
+question
+y هذا ممتاز. هل هناك امتحان في النهاية؟
+y حسنا، شكرا. هل في نهاية الدورة امتحان؟
+y طيب. وهل هناك امتحان في آخر الفصل{؟| يا أستاذ؟}
+y hadha mumtaz. hal hunak imtihan fi n-nihaya?
+y hasanan, hal fi nihayat ad-dawra imtihan?
+n هذا ممتاز.
+n حسنا. هناك امتحان.
+n هل هناك كتب في الدورة؟
+@ 7
+need you'll fill it in: سَأَمْلَأُ | أَمْلَ* / أُعَبِّئ*
+need thank him | $THX
+need say goodbye | $BYE
+y سأملؤها الآن. شكرا جزيلا، مع السلامة.
+y حسنا، سأملأ الاستمارة الآن. أشكرك كثيرا، مع السلامة.
+y سأملؤها الآن. أشكرك، إلى اللقاء{.| يا أستاذ.}
+y sa-amla'uha l-an. shukran jazilan, ma3a s-salama
+y sa-amla al-istimara al-an, shukran, ila l-liqa
+n شكرا جزيلا، مع السلامة.
+n سأملؤها الآن.
+n سأملؤها غدا. مع السلامة.
+# b1-10-sc1
+@ 1
+need how much | كَمْ / بِكَمْ / سِعْر* / ثَمَن*
+need a ticket: تَذْكِرَة | تَذْكِرَة* / تَذْكِرَت* / تَذَاكِر / الدُّخُول
+question
+y كم سعر التذكرة؟
+y بكم التذكرة، من فضلك؟
+y كم ثمن التذكرة{؟| للكبار؟}
+y kam si3r at-tadhkira?
+y bikam at-tadhkira, min fadliki?
+n أريد تذكرة.
+n أين المتحف؟
+n كم عمر البيت؟
+@ 2
+need photography: التَّصْوِير | تَصْوِير* / أُصَوِّر* / صُوَر*
+question
+y هل يسمح بالتصوير؟
+y هل التصوير مسموح{؟| هنا؟}
+y هل يمكن أن أصور في البيت؟
+y hal yusmahu bit-taswir?
+y hal at-taswir masmuh?
+n التصوير جميل.
+n هل يسمح بالأكل؟
+n أين الحمام؟
+@ 3
+need a guide or a tour: مُرْشِد, جَوْلَة | مُرْشِد* / جَوْلَة* / دَلِيل
+question
+y هل عندكم جولة مع مرشد بالإنجليزية أو بالعربية؟
+y هل هناك مرشد بالعربية أو بالإنجليزية{؟| من فضلك؟}
+y هل يوجد مرشد يتكلم الإنجليزية؟
+y hal 3indakum jawla ma3a murshid bil-ingliziyya aw bil-3arabiyya?
+y hal hunak murshid bil-arabiyya?
+n أتكلم الإنجليزية والعربية.
+n هل البيت قديم؟
+n أريد جولة بالعربية.
+@ 4
+need in Arabic | الْعَرَبِيَّة / عَرَبِيّ*
+need when was it built: مَتَى بُنِيَ | بُنِيَ / بِنَاء* / بَنَوْا / عُمْر*
+question
+not in Arabic | الْإِنْجِلِيزِيَّة
+y أفضل الجولة بالعربية. متى بني البيت؟
+y أريد الجولة العربية، من فضلك. ومتى بني هذا البيت؟
+y بالعربية، من فضلك. متى بني البيت{؟| بالضبط؟}
+y ufaddilu l-jawla bil-3arabiyya. mata buniya l-bayt?
+y bil-arabiyya min fadliki. mata buniya al-bayt?
+n أفضل الجولة بالإنجليزية. متى بني البيت؟
+n أفضل الجولة بالعربية.
+n متى بني البيت؟
+@ 5
+need the stairs: الدَّرَج | دَرَج*
+question
+y أين الدرج إلى العلية؟
+y من فضلك، أين الدرج{؟| إلى العلية؟}
+y أين الدرج الذي يصعد إلى العلية؟
+y ayna d-daraj ila l-3illiyya?
+y min fadliki, ayn ad-daraj?
+n أين العلية؟
+n الدرج ضيق.
+n أين الحمام؟
+@ 6
+need my bag: حَقِيبَتِي | حَقِيبَت* / حَقِيبَة* / شَنْطَة* / شَنْطَت*
+need leave it | أَتْرُك* / أَضَع* / تَرْك*
+question
+y هل أستطيع أن أترك حقيبتي هنا؟
+y هل يمكن أن أترك حقيبتي عندك{؟| من فضلك؟}
+y أين أترك حقيبتي، من فضلك؟
+y hal astati3 an atruka haqibati huna?
+y hal yumkin an atruk haqibati 3indaki?
+n حقيبتي كبيرة.
+n هل أستطيع أن أصعد؟
+n أين حقيبتي؟
+@ 7
+need thank her | $THX
+need say goodbye | $BYE
+y شكرا جزيلا، مع السلامة.
+y أشكرك كثيرا. إلى اللقاء{.|!}
+y شكرا لك، يوما سعيدا.
+y shukran jazilan, ma3a s-salama
+y ashkuruki kathiran, ila l-liqa
+n شكرا جزيلا.
+n تفضلي.
+n مع السلامة.
+# b1-11-sc1
+@ 1
+need thank her | $THX
+need a bank | بَنْك* / مَصْرِف*
+need how long: مُنْذُ | مُنْذُ
+y شكرا. أعمل في بنك منذ خمس سنوات.
+y شكرا جزيلا. أنا موظف في بنك منذ سنوات.
+y شكرا لك. أعمل في البنك منذ {ست سنوات|سنتين}.
+y shukran. a3malu fi bank mundhu khams sanawat
+y shukran laki, ana muwazzaf fi l-bank mundhu sanawat
+n أعمل في بنك منذ خمس سنوات.
+n شكرا. أعمل في بنك.
+n شكرا. أعمل في مدرسة منذ خمس سنوات.
+@ 2
+need old buildings or heritage | قَدِيم* / التُّرَاث / تَارِيخِيّ* / آثَار
+need why: لِأَنِّي, لِأَنَّنِي | لِأَنِّي / لِأَنَّنِي / لِأَنَّ*
+need history | تَارِيخ*
+y أريد أن أعمل في تسجيل البيوت القديمة، لأني أحب التاريخ.
+y أتمنى أن أعمل في مجال التراث، لأنني أحب التاريخ.
+y أريد عملا مع المباني القديمة، لأني أحب التاريخ {كثيرا|جدا}.
+y uridu an a3mala ma3a l-mabani l-qadima, li'anni uhibbu t-tarikh
+y urid amal fi t-turath li-anni uhibb at-tarikh
+n أريد أن أعمل في بنك آخر.
+n أريد أن أعمل مع المباني القديمة.
+n لأني أحب التاريخ.
+@ 3
+need regret: نَدِمْتُ, أَنْدَمُ, or أَتَمَنَّى لَوْ | نَدِمْتُ / أَنْدَمُ / أَتَمَنَّى / لَيْتَنِي / نَادِم*
+need trade | تِجَارَة
+need history | تَارِيخ*
+y لا، درست التجارة، وأندم على أنني لم أدرس التاريخ.
+y للأسف لا. درست التجارة، وندمت على أنني لم أدرس التاريخ.
+y لا، درست التجارة. أتمنى لو درست التاريخ{.|!}
+y la, darastu t-tijara, wa andamu 3ala annani lam adrus at-tarikh
+y la, darast at-tijara. atamanna law darastu t-tarikh
+n نعم، درست التاريخ.
+n لا، درست التجارة.
+n أندم على أنني لم أدرس التاريخ.
+@ 4
+need how long | مُدَّة* / مُدَّت* / مَتَى / كَمْ شَهْر* / طُول*
+need the cost: كَمْ | كَمْ / تَكْلِفَت* / ثَمَن* / سِعْر* / بِكَمْ
+question
+y ما مدة الدورة؟ وكم تكلفتها؟
+y كم مدتها، وكم ثمنها{؟| من فضلك؟}
+y متى تنتهي الدورة، وكم تكلفتها؟
+y ma muddat ad-dawra? wa kam taklifatuha?
+y kam muddatuha, wa kam thamanuha?
+n ما مدة الدورة؟
+n كم تكلفتها؟
+n الدورة جيدة.
+@ 5
+need that is a lot | كَثِير / كَبِير / غَالِي* / غَالٍ
+need save: أَدَّخِرَ, سَأَدَّخِرُ | أَدَّخِر* / أُوَفِّر* / تَوْفِير / اِدِّخَار
+y هذا كثير لميزانيتي، لكني أنوي أن أدخر المال.
+y المبلغ كبير، لكني سأدخر كل شهر{.| من راتبي.}
+y هذا كثير، لكن أنوي أن أوفر المال.
+y hadha kathir li-mizaniyyati, lakinni anwi an addakhira l-mal
+y hadha ghali, lakin sa-addakhir kull shahr
+n هذا كثير لميزانيتي.
+n سأدخر المال.
+n هذا رخيص.
+@ 6
+need a plan: أَطْمَحُ, أَنْوِي or سَـ | أَطْمَحُ / أَنْوِي / سَأَبْحَثُ / سَأَعْمَلُ / أُرِيدُ / أَتَمَنَّى / خُطَّتِي / هَدَفِي
+need an office | مَكْتَب*
+y أطمح إلى أن أعمل في مكتب يسجل البيوت القديمة.
+y أنوي أن أبحث عن عمل في مكتب للتراث.
+y سأبحث عن عمل في مكتب يسجل المباني القديمة{.| في عمان.}
+y atmahu ila an a3mala fi maktab yusajjilu l-buyut al-qadima
+y anwi an abhatha an amal fi maktab lit-turath
+n أطمح إلى أن أعمل مع البيوت القديمة.
+n مكتب يسجل البيوت القديمة.
+n أعمل في بنك.
+@ 7
+need thank her | $THX
+need say goodbye | $BYE
+y شكرا جزيلا على مساعدتك. مع السلامة.
+y أشكرك كثيرا. إلى اللقاء{.| يا أستاذة.}
+y شكرا لك على وقتك. مع السلامة.
+y shukran jazilan 3ala musa3adatiki. ma3a s-salama
+y ashkuruki kathiran, ila l-liqa
+n شكرا جزيلا على مساعدتك.
+n إلى اللقاء.
+n سأرسل لك المعلومات.
+# b1-12-sc1
+@ 1
+need say yes | $YES / تَفَضَّلْ / بِكُلِّ سُرُور
+not yes | لَا / لَيْسَ عِنْدِي / مَشْغُول*
+y مساء النور. نعم، بكل سرور.
+y مساء الخير. طبعا، تفضل{.|!}
+y نعم، بكل سرور.
+y masa an-nur. na3am, bi-kulli surur
+y taban, tafaddal
+n لا، آسف، أنا مشغول.
+n مساء النور.
+n ليس عندي وقت.
+@ 2
+need how long: سَاعَة, سَاعَتَيْنِ | سَاعَت* / سَاعَة* / سَاعَات
+need when: الْمَسَاءِ, بَعْدَ, قَبْلَ | الْمَسَاء / مَسَاءً / بَعْدَ / قَبْلَ / اللَّيْل / الصَّبَاح
+y حوالي ساعتين في اليوم، في المساء بعد العمل.
+y نعم، ساعتين في اليوم تقريبا، وأكثر الوقت في المساء.
+y أستعملها ساعتين كل يوم، بعد رجوعي من العمل{.| في المساء.}
+y hawali sa3atayn fi l-yawm, fi l-masa' ba3da l-3amal
+y saatayn kull yawm, fi l-masa
+n نعم، كثيرا.
+n ساعتين في اليوم.
+n في المساء بعد العمل.
+@ 3
+need why: لِـ or لِأَنَّ | لِأَنَّ* / لِأَنِّي / لِلْكَلَام / لِلتَّوَاصُل / لِأَتَكَلَّم* / لِكَيْ / لِأَتَوَاصَل*
+need who: family or friends | عَائِلَت* / أَهْل* / أَصْدِقَائِي / أُسْرَت*
+need abroad | خَارِج*
+y أستعمل واتساب للكلام مع عائلتي في الخارج.
+y أستعمل تطبيقين، لأن عائلتي في الخارج.
+y واتساب وفيسبوك، للتواصل مع أهلي في الخارج{.| كل يوم.}
+y asta3milu whatsapp lil-kalam ma3a 3a'ilati fi l-kharij
+y astamil whatsapp li-anna ahli fi l-kharij
+n أستعمل واتساب.
+n أستعمل واتساب للكلام مع عائلتي.
+n عائلتي في الخارج.
+@ 4
+need fake: مُزَيَّف or غَيْرُ حَقِيقِيٍّ | مُزَيَّف* / غَيْرَ حَقِيقِيّ* / وَهْمِيّ* / مُزَوَّر*
+need an account: حِسَاب | حِسَاب*
+need in your name | بِاسْمِي / اسْمِي
+y نعم، فتح شخص حسابا مزيفا باسمي، فبلغت عنه.
+y نعم، مرة وجدت حسابا غير حقيقي باسمي، وبلغت عنه.
+y نعم، شخص مجهول فتح حسابا مزيفا باسمي{.| على فيسبوك.}
+y na3am, fataha shakhs hisaban muzayyafan bismi
+y naam, wajadtu hisab muzayyaf bismi, wa ballaghtu 3anhu
+n نعم، فتحت حسابا جديدا.
+n لا، أبدا.
+n نعم، شخص سرق هاتفي.
+@ 5
+need not post: لَا أَنْشُرُ | لَا أَنْشُرُ / لَمْ أَعُدْ / لَا أَضَعُ / لَا أُشَارِكُ
+need your children | أَطْفَال* / أَوْلَاد*
+need before: قَبْلَ | قَبْلَ
+y لا أنشر صور أطفالي، وأتأكد قبل مشاركة أي شيء.
+y لا أنشر صورا لأولادي، وقبل المشاركة أتأكد من المصدر.
+y لم أعد أنشر صور أطفالي، وأتأكد قبل أن أشارك{.| أي شيء.}
+y la anshuru suwar atfali, wa ata'akkadu qabla musharakat ayy shay'
+y la anshur suwar awladi, wa ataakkad qabl al-musharaka
+n أنشر صور أطفالي كل يوم.
+n لا أنشر صور أطفالي.
+n أتأكد قبل مشاركة أي شيء.
+@ 6
+need the source: مَصْدَر | مَصْدَر* / مَصَادِر
+need a verbal noun after قَبْلَ or بَدَلًا مِنْ | قَبْلَ / بَدَلًا
+y أن يتأكدوا من المصدر قبل مشاركة أي منشور، بدلا من تصديق كل شيء.
+y نصيحتي: تأكدوا من المصدر قبل المشاركة، ولا تصدقوا كل شيء.
+y قبل مشاركة أي منشور، ابحثوا عن مصدر موثوق{.|!}
+y an yata'akkadu mina l-masdar qabla musharakat ayy manshur
+y nasihati: ta'akkadu min al-masdar qabl al-musharaka
+n لا تستعملوا الإنترنت.
+n صدقوا كل شيء.
+n تأكدوا من المصدر.
+@ 7
+need you're welcome | عَفْوًا / أَهْلًا / لَا شُكْرَ / شُكْرًا / الْعَفْو
+need say goodbye | $BYE
+y عفوا. مع السلامة.
+y لا شكر على واجب. إلى اللقاء{.|!}
+y أهلا وسهلا. مع السلامة.
+y 3afwan, ma3a s-salama
+y afwan, ila l-liqa
+n مع السلامة.
+n عفوا.
+n تفضل.
+# b1-13-sc1
+@ 1
+need born: وُلِدْتِ | وُلِدْت* / مَوْلِد* / مِيلَاد*
+question
+y نعم، يسجل. أين ومتى ولدت؟
+y نعم يا جدتي. أين ولدت، وفي أي سنة؟
+y نعم. أولا، أين ولدت {ومتى|يا جدتي}؟
+y na3am, yusajjil. ayna wa mata wulidti?
+y naam ya jaddati. ayna wulidti, wa fi ayy sana?
+n نعم، يسجل.
+n أين تسكنين؟
+n ولدت في عمان.
+@ 2
+need remember or childhood | تَتَذَكَّرِين* / تَذَكَّر* / طُفُولَت* / الطُّفُولَة / صَغِيرَة
+question
+y وماذا تتذكرين من طفولتك؟
+y ما الذي تتذكرينه من طفولتك؟
+y حدثيني عن طفولتك. ماذا تتذكرين{؟| يا جدتي؟}
+y wa madha tatadhakkarina min tufulatiki?
+y ma lladhi tatadhakkarinahu min tufulatik?
+n كم عمرك؟
+n طفولتك جميلة.
+n أين عملت؟
+@ 3
+need work | عَمِلْت* / عَمَل* / تَعْمَلِين* / وَظِيفَت* / مِهْنَت*
+question
+y وماذا كان عملك؟
+y وأين عملت بعد ذلك؟
+y وماذا عملت في {حياتك|شبابك}؟
+y wa madha kana 3amaluki?
+y wa ayna 3amilti ba3da dhalik?
+n وأين درست؟
+n كان عملك صعبا.
+n ماذا تتذكرين؟
+@ 4
+need turning point | نُقْطَة* / نُقْطَت* / تَحَوُّل* / التَّحَوُّل*
+question
+y وما كانت نقطة التحول في حياتك؟
+y ما نقطة التحول في {حياتك|عمرك}؟
+y وهل كانت هناك نقطة تحول في حياتك؟
+y wa ma kanat nuqtat al-tahawwul fi hayatik?
+y ma nuqtatu t-tahawwuli fi hayatiki?
+n هل كانت حياتك صعبة؟
+n نقطة التحول.
+n متى تزوجت؟
+@ 5
+need regret | تَنْدَمِين* / نَدَم* / تَنْدَم*
+question
+y وهل تندمين على شيء؟
+y هل هناك شيء تندمين عليه؟
+y إذا سمحت، هل تندمين على {شيء|أي شيء}؟
+y wa hal tandamina 3ala shay'?
+y hal hunaka shay' tandamina 3alayh?
+n هل تحبين عمان؟
+n هل انتقلتم إلى عمان؟
+n أنا أندم على شيء واحد.
+@ 6
+need proud: فَخُورَة | فَخُور* / تَفْخَرِين* / تَفْتَخِرِين* / فَخْر*
+question
+y وبماذا أنت فخورة؟
+y وما الشيء الذي أنت فخورة به؟
+y وبماذا {تفخرين|تفتخرين}؟
+y wa bimadha anti fakhura?
+y bi-madha tafkharina?
+n وماذا تحبين؟
+n أنت فخورة.
+n هل تندمين على شيء؟
+@ 7
+need wonderful | رَائِع* / جَمِيل* / عَظِيم* / مُمْتَاز* / مُدْهِش* / مَا شَاءَ اللّٰه
+need you will write it | سَأَكْتُب* / أَكْتُب* / سَوْفَ / سَأُسَجِّل* / سَأُدَوِّن*
+need everything: كُلَّ | كُلَّ / كُلّ* / جَمِيع*
+y هذا رائع! سأكتب كل ما قلت.
+y رائع يا جدتي. سأكتب كل ما قلته.
+y هذا جميل جدا، وسأكتب كل {ما قلت|شيء}.
+y hadha ra'i3! sa'aktubu kulla ma qulti
+y ra'i3 ya jaddati, sa-aktub kull ma qultih
+n هذا رائع!
+n سأكتب كل ما قلت.
+n هذا رائع، شكرا يا جدتي.
+@ 8
+need promise you won't | لَنْ / لَا تَخَاف* / أَعِدُ* / حَاضِر / حَسَنًا / طَيِّب / وَعْد*
+need thank her | $THX
+y لن أكتبه، أعدك. شكرا يا جدتي.
+y حسنا! شكرا جزيلا على وقتك.
+y لا تخافي، لن أكتبه. أشكرك كثيرا{.| يا جدتي.}
+y lan aktubahu, a3iduki. shukran ya jaddati
+y hasanan, shukran jazilan 3ala waqtik
+n سأكتب عمرك.
+n لن أكتبه.
+n شكرا يا جدتي.
+# b1-14-sc1
+@ 1
+need greet him | $HELLO
+need two tickets: تَذْكِرَتَيْنِ | تَذْكِرَتَيْن / تَذْكِرَتَان
+need Alexandria | الْإِسْكَنْدَرِيَّة / إِسْكَنْدَرِيَّة / لِلْإِسْكَنْدَرِيَّة
+y صباح النور. أريد تذكرتين إلى الإسكندرية من فضلك.
+y صباح النور، تذكرتان إلى الإسكندرية لو سمحت.
+y صباح الخير. {من فضلك|لو سمحت}، نريد تذكرتين للإسكندرية.
+y sabah an-nur. uridu tadhkiratayni ila l-iskandariyya min fadlik
+y sabah al-khayr, tadhkiratayn ila l-iskandariyya law samaht
+n صباح النور. أريد تذكرة إلى الإسكندرية.
+n صباح الخير، تذكرتين إلى القاهرة.
+n أريد تذكرتين إلى الإسكندرية.
+@ 2
+need today | لِلْيَوْم / الْيَوْم
+need first class | الْأُولَى / أُولَى
+y نعم، لليوم، الدرجة الأولى من فضلك.
+y نعم لليوم. الأولى لو سمحت.
+y لليوم، في الدرجة الأولى{.| من فضلك.}
+y na3am, lil-yawm, ad-daraja al-ula min fadlik
+y naam lil-yawm, al-ula law samaht
+n الدرجة الثانية من فضلك.
+n لليوم.
+n غدا، الدرجة الأولى.
+@ 3
+need there and back | إِيَاب* / وَإِيَاب* / الْإِيَاب* / رُجُوع*
+need Sunday | الْأَحَد / أَحَد
+y ذهابا وإيابا، ونرجع يوم الأحد.
+y ذهابا وإيابا من فضلك. سنرجع يوم الأحد.
+y ذهابا وإيابا، {والإياب|والرجوع} يوم الأحد.
+y dhahaban wa iyaban, wa narji3u yawma l-ahad
+y dhahaban wa-iyaban min fadlik, sa-narji3 yawm al-ahad
+n ذهابا فقط.
+n ذهابا وإيابا.
+n نرجع يوم الأحد.
+@ 4
+need that's fine | طَيِّب / حَسَنًا / لَا بَأْسَ / تَمَام / مُوَافِق / مُمْتَاز
+need side by side | بِجَانِب* / جَنْب* / مُتَجَاوِر* / مَعًا
+question
+y طيب. هل يمكن أن نجلس بجانب بعضنا؟
+y حسنا، هل هناك مقعدان متجاوران؟
+y لا بأس. هل يمكن أن نجلس {معا|بجانب بعضنا}؟
+y tayyib. hal yumkinu an najlisa bi-janibi ba3dina?
+y hasanan, hal hunaka maq3adan mutajawiran?
+n طيب. شكرا.
+n هل يمكن أن نجلس بجانب بعضنا؟
+n طيب، نجلس بجانب بعضنا.
+@ 5
+need the platform | رَصِيف* / الرَّصِيف*
+need when: مَتَى or أَيِّ سَاعَةٍ | مَتَى / سَاعَة* / السَّاعَة* / وَقْت*
+question
+y شكرا. من أي رصيف يقوم القطار، وفي أي ساعة؟
+y ومن أي رصيف؟ ومتى يقوم القطار؟
+y ما رقم الرصيف، ومتى {القيام|يغادر القطار}؟
+y min ayyi rasif yaqumu l-qitar, wa fi ayyi sa3a?
+y wa min ayy rasif? wa mata yaqum al-qitar?
+n من أي رصيف؟
+n متى يقوم القطار؟
+n شكرا جزيلا.
+@ 6
+need the next train | التَّالِي / تَالٍ / الْقَادِم / بَعْدَهُ
+question
+y ومتى القطار التالي؟
+y وإذا تأخرنا، متى القطار التالي؟
+y وفي أي ساعة القطار {القادم|الذي بعده}؟
+y wa mata l-qitaru t-tali?
+y wa mata al-qitar al-qadim?
+n ومتى القطار؟
+n من أي رصيف؟
+n القطار التالي.
+@ 7
+need pay | تَفَضَّل* / هٰذِهِ / هٰذَا / خُذْ / جُنَيْه* / ثَلَاثُمِئَة*
+need thank him | $THX
+need say goodbye | $BYE
+y تفضل، ثلاثمئة وثمانون جنيها. شكرا، مع السلامة.
+y تفضل. شكرا جزيلا، مع السلامة!
+y شكرا لك. هذه ثلاثمئة وثمانون. {إلى اللقاء|مع السلامة}.
+y tafaddal. shukran jazilan, ma3a s-salama
+y tafaddal, shukran, ila l-liqa'
+n شكرا، مع السلامة.
+n تفضل. مع السلامة.
+n تفضل، شكرا.
+# b1-15-sc1
+@ 1
+need it was: كَانَتْ | كَانَت* / كَان*
+need strange | غَرِيب* / عَجِيب*
+y كانت سهرة غريبة جدا!
+y آه، كانت سهرة غريبة، غريبة جدا.
+y كانت حفلة {غريبة|عجيبة} جدا، صدقيني!
+y kanat sahratan gharibatan jiddan!
+y kanat sahra ghariba jiddan
+n كانت سهرة جميلة جدا.
+n سهرة غريبة.
+n كانت عادية.
+@ 2
+need was: كَانَ | كَان* / كُنَّا / كُنْت*
+need who was there | عَائِلَت* / الْعَائِلَة / عَمِّي / خَالِي / جَدَّتِي / جَدِّي / الْأَطْفَال / أَطْفَال / الْجَمِيع / أَقَارِب* / أَخِي / أُخْتِي / شَخْص* / النَّاس / كُلُّنَا
+y كانت العائلة كلها هناك. كان عمي يطبخ، وكان الأطفال يلعبون في الحديقة.
+y كنا عشرين شخصا. كانت جدتي تجلس في الصالة، وكنا نأكل.
+y كان الجميع هناك، وكنا {نأكل ونضحك|نأكل ونتكلم}.
+y kanat al-3a'ila kulluha hunak. kana 3ammi yatbukh
+y kunna 3ishrina shakhsan, wa kunna na'kul
+n كانت الحفلة جميلة.
+n العائلة كلها هناك.
+n أكلنا كثيرا.
+@ 3
+need while: بَيْنَمَا | بَيْنَمَا / عِنْدَمَا / لَمَّا
+need the bell | جَرَس* / الْجَرَس* / رَنّ* / دَقّ*
+y بينما كنا نأكل، رن جرس الباب.
+y بينما كنا نأكل الحلوى، رن الجرس فجأة.
+y فجأة، بينما كنا {على الطاولة|نأكل}، رن الجرس.
+y baynama kunna na'kulu, ranna jarasu l-bab
+y baynama kunna nakul, ranna al-jaras faj'atan
+n رن جرس الباب.
+n بينما كنا نأكل، ضحكنا.
+n كنا نأكل.
+@ 4
+need who came in | دَخَل* / جَاء* / وَصَل*
+need since: مُنْذُ | مُنْذُ
+need her brother | أَخ* / أَخُو / أَخَا
+y دخل رجل عجوز، وكان يلهث، وفي يده ورود. كان أخا جدتي، ولم يزرنا منذ ثلاثين سنة!
+y دخل رجل لاهث، وكان في يده ورد. هو أخو جدتي، ولم نره منذ ثلاثين سنة.
+y كان أخا جدتي! دخل وكان يلهث، وفي يده ورود. لم {يزرها|يزرنا} منذ ثلاثين عاما.
+y dakhala rajulun 3ajuz, wa kana yalhath. kana akha jaddati, wa lam yazurna mundhu thalathina sana
+y dakhal rajul lahith, huwa akhu jaddati, lam narahu mundhu thalathin sana
+n دخل رجل عجوز.
+n كان أخا جدتي.
+n دخل أخو جدتي.
+@ 5
+need a verb of saying | قَال* / هَمَس* / صَاح* / تَمْتَم* / صَرَخ*
+need sorry | آسِف* / سَامِحِين* / سَامِحْنِي / أَعْتَذِر* / الْمَعْذِرَة / سَامِح*
+y قال بصوت منخفض: «سامحيني يا أختي.»
+y همس: «أنا آسف يا أختي.»
+y وقف في الباب {وقال|وصاح}: «آسف يا أختي.»
+y qala bi-sawtin munkhafid: samihini ya ukhti
+y hamasa: ana asif ya ukhti
+n قال: مرحبا يا أختي.
+n أنا آسف يا أختي.
+n جلس ولم يتكلم.
+@ 6
+need when: لَمَّا | لَمَّا / عِنْدَمَا / حِينَ / حِينَمَا
+need hugged or cried | عَانَقَت* / حَضَنَت* / بَكَت / تَبْكِي / عَانَق* / حَضَن*
+y لما رأته، قامت وعانقته، وبكت.
+y لما رأته وقفت، وبكت كثيرا، ثم عانقته.
+y لما سمعت صوته، قامت من الكرسي وكانت {تبكي|تضحك وتبكي}.
+y lamma ra'athu, qamat wa 3anaqathu, wa bakat
+y lamma raathu waqafat wa bakat kathiran
+n قامت وعانقته.
+n لما رأته، جلست.
+n بكت كثيرا.
+@ 7
+need the end | النِّهَايَة / نِهَايَة / أَخِيرًا / وَأَخِيرًا
+need midnight | مُنْتَصَف*
+y في النهاية جلسا معا إلى منتصف الليل.
+y وفي النهاية جلسا يتكلمان حتى منتصف الليل.
+y في النهاية بقي عندنا حتى منتصف الليل، وكانت جدتي سعيدة {جدا|كثيرا}.
+y fi n-nihaya jalasa ma3an ila muntasafi l-layl
+y fi al-nihaya jalasa ma3an hatta muntasaf al-layl
+n جلسا معا إلى منتصف الليل.
+n في النهاية ذهب إلى بيته.
+n انتهت السهرة.
+@ 8
+need say you will | سَأَكْتُب* / أَكْتُب* / سَوْفَ / حَاضِر / إِنْ شَاءَ / أَكِيد / طَبْعًا
+need say goodbye | $BYE
+y فكرة جيدة، سأكتبها الليلة. مع السلامة!
+y حاضر! سأكتبها. إلى اللقاء.
+y سأكتبها اليوم. مع السلامة يا {غادة|حبيبتي}.
+y fikra jayyida, sa'aktubuha al-layla. ma3a s-salama!
+y hadir, sa-aktubuha. ila l-liqa'
+n مع السلامة.
+n سأكتبها الليلة.
+n فكرة جيدة.
+# b1-16-sc1
+@ 1
+need your view | رَأْيِي / نَظَرِي / أَظُنّ* / أَعْتَقِد* / أَرَى
+need your father has to know | يَعْرِف* / يَعْلَم* / أَخْبِرِي*
+y في رأيي لا بد أن يعرف أبوك.
+y أظن أن أباك يجب أن يعرف.
+y أعتقد أن أباك يجب أن {يعرف|يعرف الحقيقة}.
+y fi ra'yi la budda an ya3rifa abuki
+y azunnu anna abaki yajibu an ya3rif
+n لا أعرف.
+n أبوك يجب أن يعرف.
+n في رأيي لا تخبريه.
+@ 2
+need a reason: لِأَنَّ | لِأَنّ* / لِأَنِّي
+y لأنه سيعرف في النهاية.
+y لأن أباك يدفع للجامعة، ومن حقه أن يعرف.
+y لأن {السر|الأسرار} لا تبقى سرا طويلا.
+y li'annahu sa-ya3rifu fi n-nihaya
+y li-anna abaki yadfa3u lil-jami3a
+n لا أعرف.
+n سيعرف في النهاية.
+n هكذا.
+@ 3
+need partly agree | صَحِيح* / حَدّ* / مُحِقَّة / رُبَّمَا / مَعَكِ حَقّ / مَعِكِ حَقّ
+need but: لٰكِنْ | لٰكِنْ / وَلٰكِنْ / لٰكِنَّ* / وَلٰكِنَّ* / لكن / ولكن / لكن*
+y هذا صحيح إلى حد ما، ولكن سيغضب أبوك أكثر إذا عرف من غيرك.
+y صحيح، ولكن أخاك سيفهم يوما ما.
+y معك حق إلى حد ما، لكن الكذب على أبيك {أسوأ|أسوأ بكثير}.
+y hadha sahih ila haddin ma, wa lakin abuki sa-yaghdab akthar
+y sahih, lakinna akhaki sa-yafham yawman ma
+n صحيح.
+n لكن أباك سيغضب.
+n أخوك سيغضب منك.
+@ 4
+need no doubt | شَكّ*
+need angrier | أَكْثَر / أَسْوَأ / سَيَغْضَب* / يَغْضَب*
+y لا شك أنه سيغضب أكثر.
+y سيغضب أكثر بلا شك.
+y لا شك أن هذا {أسوأ بكثير|أسوأ}.
+y la shakka annahu sa-yaghdabu akthar
+y sa-yaghdab akthar bila shakk
+n سيغضب أكثر.
+n لا شك.
+n ربما لا يعرف.
+@ 5
+need you understand | أَفْهَم* / أَعْرِف / أَتَفَهَّم*
+need a feeling | مَشَاعِر* / خَوْف* / الْخَوْف / بِالْخَوْف / تَشْعُرِي* / تَخَافِي* / خَائِفَة / قَلَق* / قَلِقَة / نَارَيْن
+y أفهم مشاعرك. طبيعي أن تشعري بالخوف.
+y أفهمك. أنا أيضا كنت سأشعر بالخوف.
+y أعرف. لعلك تشعرين {كأنك بين نارين|بالخوف}.
+y afhamu masha3iraki. tabi3iyyun an tash3uri bil-khawf
+y afhamuki, min at-tabi3i an takhafi
+n لا تخافي.
+n أفهم.
+n الخوف طبيعي.
+@ 6
+need must | بُدّ / يَجِب* / عَلَيْه* / الْحَلّ* / الْوَسَط
+need her brother tells him | أَخُوكِ / أَخِيكِ / أَخَاكِ / بِنَفْسِه*
+y لا بد أن يخبره أخوك بنفسه، وأنت معه.
+y قولي لأخيك: لا بد أن تخبر أبانا أنت، وأنا سأكون معك.
+y ربما الحل في الوسط: يخبره أخوك، {وتجلسين بجانبه|وأنت معه}.
+y la budda an yukhbirahu akhuki bi-nafsihi, wa anti ma3ahu
+y yajib an yukhbirahu akhuki, wa anti ma3ahu
+n أخبريه أنت.
+n لا بد أن تخبريه أنت.
+n أخوك يخبره.
+@ 7
+need a hope | لَعَلّ* / أَتَمَنَّى / نَتَمَنَّى / آمُل* / إِنْ شَاءَ اللّٰه / أَرْجُو
+y بالضبط. لعل كل شيء يكون بخير.
+y أتمنى ذلك. لعل أباكما يفهم.
+y إن شاء الله. آمل أن يمر كل شيء {بهدوء|بخير}.
+y in sha'a llah, atamanna an yamurra kull shay' bi-hudu'
+y atamanna dhalik. la3alla abakuma yafham
+n بالضبط.
+n شكرا.
+n لا أعرف.
+@ 8
+need you're welcome | عَفْوًا / شُكْرَ / الْعَفْو / أَهْلًا
+need ask her to tell you | احْكِي / اِحْكِي / وَاحْكِي / أَخْبِرِينِي / وَأَخْبِرِينِي / قُولِي / اِتَّصِلِي
+y عفوا! واحكي لي ماذا يحدث.
+y لا شكر على واجب. اتصلي بي بعد ذلك واحكي لي.
+y عفوا يا نسرين. أخبريني ماذا {حدث|يحدث}.
+y 3afwan, akhbirini madha hadath
+y la shukra 3ala wajib. ittasili bi ba3da dhalik
+n عفوا.
+n أخبريني ماذا حدث.
+n مع السلامة.
+# b1-17-sc1
+@ 1
+need excuse me | $PLS
+need the station | مَحَطَّة* / مَحَطَّت* / الْمَحَطَّة*
+question
+y لو سمحت، كيف أصل إلى محطة رمسيس؟
+y من فضلك، أين محطة رمسيس؟
+y لو سمحت، كيف {أذهب|أمشي} إلى محطة رمسيس؟
+y law samahti, kayfa asilu ila mahattat ramsis?
+y min fadliki, ayna mahattat ramsis?
+n لو سمحت، أين رمسيس؟
+n لو سمحت، محطة رمسيس.
+n كيف أصل إلى محطة رمسيس؟
+@ 2
+need you didn't understand | لَمْ أَفْهَم* / لَا أَفْهَم* / مَا فَهِمْت*
+need again, or slowly | تُعِيدِي* / تُعِيدِين* / أَعِيدِي* / بِبُطْء / مَرَّةً أُخْرَى / مَرَّةً ثَانِيَة
+y عفوا، لم أفهم. هل يمكنك أن تعيدي ببطء؟
+y آسفة، لا أفهم. أعيدي من فضلك، ببطء.
+y آسف، لم أفهم. هل تعيدين {ببطء|مرة أخرى} من فضلك؟
+y 3afwan, lam afham. hal yumkinuki an tu3idi bi-but'?
+y asif, lam afham, a3idi min fadliki
+n فهمت، شكرا.
+n لم أفهم.
+n أعيدي من فضلك.
+@ 3
+need the traffic lights | إِشَارَة* / الْإِشَارَة* / إِشَارَت* / الْإِشَارَات
+need left | يَسَار* / الْيَسَار* / شِمَال
+question
+y يعني أمشي إلى الإشارة، ثم إلى اليسار؟
+y إلى الإشارة، ثم يسارا؟
+y أمشي حتى الإشارة، ثم {أذهب إلى اليسار|يسارا}؟
+y ya3ni amshi ila l-ishara, thumma ila l-yasar?
+y ila al-ishara, thumma yasaran?
+n إلى الإشارة، ثم يمينا؟
+n إلى اليسار؟
+n إلى الإشارة، ثم إلى اليسار.
+@ 4
+need where you are from: مِنْ | مِنْ
+need you are learning fuṣḥā | الْفُصْحَى / فُصْحَى / بِالْفُصْحَى
+y أنا من بريطانيا، وأتعلم الفصحى.
+y من إنجلترا، وأتعلم الفصحى في عمان.
+y أنا من أيرلندا، {وأدرس|وأتعلم} الفصحى.
+y ana min britaniya, wa ata3allamu l-fusha
+y min ingiltira, wa adrus al-fusha
+n أنا من بريطانيا.
+n أتعلم العربية.
+n أنا من إنجلترا، وأحب مصر.
+@ 5
+need thank her | $THX
+need a little: قَلِيلًا | قَلِيل* / بَعْضَ / شَيْئًا
+need from series | مُسَلْسَل* / الْمُسَلْسَلَات / أَفْلَام* / الْأَفْلَام / التِّلْفَاز
+y شكرا! أفهم قليلا، من المسلسلات المصرية.
+y شكرا جزيلا. أفهم المصرية قليلا من المسلسلات.
+y أشكرك. أفهم قليلا، لأني أشاهد المسلسلات {المصرية|المصرية كثيرا}.
+y shukran! afhamu qalilan, mina l-musalsalat al-misriyya
+y shukran jazilan, afham qalilan min al-musalsalat
+n شكرا! أفهم قليلا.
+n أفهم قليلا من المسلسلات.
+n شكرا، أحب المسلسلات المصرية.
+@ 6
+need a ticket | تَذْكِرَة* / تَذْكِرَت* / تَذَاكِر
+need Alexandria | الْإِسْكَنْدَرِيَّة / إِسْكَنْدَرِيَّة / لِلْإِسْكَنْدَرِيَّة
+question
+y هل أستطيع أن أشتري تذكرة إلى الإسكندرية في المحطة؟
+y هل يمكنني أن أشتري تذكرة إلى الإسكندرية هناك؟
+y هل أشتري تذكرة الإسكندرية {في المحطة|هناك}؟
+y hal astati3u an ashtariya tadhkiratan ila l-iskandariyya fi l-mahatta?
+y hal yumkinuni an ashtari tadhkira ila al-iskandariyya hunak?
+n أريد تذكرة إلى الإسكندرية.
+n هل أشتري تذكرة إلى القاهرة؟
+n هل المحطة قريبة؟
+@ 7
+need thank her | $THX
+y شكرا جزيلا!
+y أشكرك كثيرا، أنت لطيفة جدا.
+y شكرا جزيلا على {مساعدتك|المساعدة}.
+y shukran jazilan!
+y ashkuruki kathiran, anti latifa jiddan
+n مع السلامة.
+n حسنا.
+n أين المحطة؟
+@ 8
+need say goodbye | $BYE
+y مع السلامة!
+y شكرا، مع السلامة.
+y {إلى اللقاء|شكرا، إلى اللقاء}!
+y ma3a s-salama!
+y shukran, ila l-liqa'
+n شكرا.
+n أهلا.
+n عفوا.
+# b1-18-sc1
+@ 1
+need return the greeting | مَسَاء / مَرْحَبًا / أَهْلًا / تَشَرَّفْت* / تَشَرَّفْنَا / السَّلَامُ عَلَيْكُمْ
+need who you are: أَنَا or اسْمِي | أَنَا / اسْمِي / اِسْمِي / وَاسْمِي
+y مساء النور. تشرفت بلقائك، أنا نورا من عمان.
+y مساء النور يا سيدتي. اسمي سارة.
+y مساء النور. أنا {توم|سام}، من لندن. تشرفنا.
+y masa'u n-nur. tasharraftu bi-liqa'iki, ana Nura min 3amman
+y masa' an-nur ya sayyidati, ismi Sara
+n مساء النور.
+n أنا نورا.
+n شكرا جزيلا.
+@ 2
+need thank her | أَشْكُرُكِ / نَشْكُرُكِ / شُكْرًا / أَشْكُرُكُمْ / نَشْكُرُكُمْ
+need the invitation: دَعْوَة | دَعْوَة* / الدَّعْوَة* / دَعْوَت*
+need wonderful | رَائِع* / جَمِيل* / مُمْتَاز* / أَعْجَب*
+y أشكرك على الدعوة. المعرض رائع.
+y شكرا جزيلا على دعوتك، المعرض رائع جدا.
+y نشكرك على الدعوة الكريمة. {أعجبنا كثيرا|إنه رائع}.
+y ashkuruki 3ala d-da3wa. al-ma3rid ra'i3
+y shukran jazilan 3ala da3watiki, al-ma3rid ra'i3 jiddan
+n المعرض رائع.
+n شكرا على الدعوة.
+n شكرا، المعرض رائع.
+@ 3
+need a comparison: تَتَشَابَهُ, نَفْسُ, بَيْنَمَا, مِثْلُ, تَخْتَلِفُ, or a comparative | تَتَشَابَه* / تَخْتَلِف* / نَفْس* / بَيْنَمَا / مِثْل* / أَجْمَلُ / أَقْدَمُ / أَكْبَرُ / أَصْغَرُ / أَوْضَحُ / أَحْدَثُ / مُخْتَلِف*
+y تتشابه الصورتان في المكان، لكن الثانية ملونة.
+y البحر نفسه في الصورتين، بينما الناس مختلفون.
+y الصورتان من الكورنيش، لكن الأولى {أجمل|أقدم} في رأيي.
+y tatashabahu s-suratani fi l-makan, lakinna th-thaniya mulawwana
+y al-bahr nafsuhu fi as-suratayn, baynama an-nas mukhtalifun
+n الصورتان جميلتان.
+n هذه صورة قديمة.
+n أحب الصورتين.
+@ 4
+need who: مَنْ | مَنْ / مَنِ
+need the two young men | الشَّابَّان / شَابَّان / الشَّابَّيْن / الرَّجُلَان / الرَّجُلَيْن
+question
+y من الشابان في الصورة الحادية عشرة؟
+y من هذان الشابان في اللقطة {الحادية عشرة|الكبيرة}؟
+y نعم، من الشابان في الصورة رقم أحد عشر؟
+y man ash-shabban fi s-sura al-hadiya 3ashra?
+y man hadhani sh-shabbani fi l-laqta?
+n من المصور؟
+n الشابان من عمان.
+n هل الصورة قديمة؟
+@ 5
+need a photo: صُورَة | صُورَة* / صُورَت* / بِصُورَة* / الصُّورَة*
+need the past: كَانَ, كُنْتُ, كُنَّا, or a past verb | كَانَ / كَانَتْ / كُنْتُ / كُنَّا / صَوَّرَ / صَوَّرَتْ / صَوَّرَتْهُ / صَوَّرْتُ / ذَهَبْنَا / ذَهَبْتُ / أَخَذْتُ / أَخَذْنَا
+y نعم، عندي صورة مع أخي على الشاطئ. كان ذلك في الصيف قبل عشرين سنة.
+y تذكرني بصورة لجدي في حديقته. صورته أمي قبل وفاته بسنة.
+y نعم، بصورة لي مع صديقتي في الجامعة. كنا {نلعب الشطرنج|ندرس معا}.
+y na3am, 3indi sura ma3a akhi 3ala sh-shati'. kana dhalika fi s-sayf qabla 3ishrina sana
+y tudhakkiruni bi-sura li-jaddi fi hadiqatihi. sawwarathu ummi
+n نعم، الصورة جميلة.
+n لا، لا تذكرني بشيء.
+n كنت في الجامعة.
+@ 6
+need thanks: شُكْرًا | شُكْرًا / أَشْكُرُكِ / نَشْكُرُكِ / سُرُور*
+need the heat | حَارّ* / الْحَرّ* / أَحَرّ / الْجَوّ
+y شكرا، فكرة ممتازة! الجو حار فعلا.
+y شكرا جزيلا، الجو أحر من عمان.
+y بكل سرور، شكرا. الحر شديد {الليلة|جدا}.
+y shukran, fikra mumtaza! al-jaww harr fi3lan
+y shukran jazilan, al-jaww aharr min 3amman
+n شكرا.
+n الجو حار جدا.
+n لا، شكرا.
+@ 7
+need but: لٰكِنْ, لٰكِنَّ | لٰكِنْ / لٰكِنَّ* / وَلٰكِنْ / وَلٰكِنَّ* / لكن / ولكن / لكن*
+need why: لِأَنَّ | لِأَنّ* / لِأَنِّي
+y كنت أتمنى ذلك، لكن يجب أن أذهب مبكرا، لأن قطاري في الصباح.
+y نتمنى ذلك، لكننا مضطرون إلى الذهاب، لأن صديقتي مريضة.
+y أحب ذلك كثيرا، لكن يجب أن أرجع إلى الفندق، لأني {أسافر غدا|متعبة}.
+y kuntu atamanna dhalik, lakin yajibu an adhhaba mubakkiran, li'anna qitari fi s-sabah
+y uhibbu dhalik, lakin yajib an arji3 ila l-funduq, li-anni usafiru ghadan
+n نعم، سأبقى.
+n لا، يجب أن أذهب.
+n لكن يجب أن أذهب.
+@ 8
+need thanks | شُكْرًا / أَشْكُرُكِ / نَشْكُرُكِ
+need say goodbye | $BYE
+y شكرا لك على هذه الأمسية الجميلة. مع السلامة.
+y نشكرك مرة أخرى. إلى اللقاء!
+y شكرا جزيلا على كل شيء. {مع السلامة|إلى اللقاء}.
+y shukran laki 3ala hadhihi l-umsiya l-jamila. ma3a s-salama
+y nashkuruki marratan ukhra. ila l-liqa'
+n مع السلامة.
+n شكرا جزيلا.
+n أهلا بك.

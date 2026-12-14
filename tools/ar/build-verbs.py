@@ -2,9 +2,15 @@
 """Ṭalāqa verbs: conjugate tools/ar/src/verbs.json with Qutrub (GPL, run at
 build time only; only its output is shipped) into arabiya/data/verbs.js.
   tools/ar/vendor/venv/bin/python tools/ar/build-verbs.py
+Rows of src/verbs.json: [verb, vowel of the present (form I), meaning, verbal noun, {root, form, np, na, lex}].
+  np: no passive (the verb takes no object); na: no command; lex: keep the verbal noun as written (a lexical
+  masdar, not the pattern one). The verbal noun of forms II to X, the participles and the root type come from
+  morph.py, from the root and the form. Form I verbal nouns are data (Wiktionary's list).
 """
 import json, os, re, sys
 from libqutrub import conjugator
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import morph
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -33,13 +39,7 @@ OVERRIDES = {
     ('جَاءَ', 'amr'): {'anta': 'تَعَالَ', 'anti': 'تَعَالَيْ', 'antum': 'تَعَالَوْا', 'antunna': 'تَعَالَيْنَ', 'antuma': 'تَعَالَيَا'},
     ('سَأَلَ', 'amr'): {'anta': 'اِسْأَلْ', 'anti': 'اِسْأَلِي', 'antum': 'اِسْأَلُوا', 'antunna': 'اِسْأَلْنَ', 'antuma': 'اِسْأَلَا'},
 }
-NO_AMR = {'كَانَ', 'رَأَى', 'اِسْتَطَاعَ', 'مَاتَ', 'حَدَثَ', 'أَصْبَحَ', 'صَارَ', 'ظَهَرَ', 'سَقَطَ', 'اِحْتَاجَ', 'بَقِيَ', 'وَجَدَ', 'أَدْرَكَ'}
-NO_PASSIVE_TENSE = {'كَانَ', 'مَاتَ', 'نَامَ', 'جَاءَ', 'ذَهَبَ', 'خَرَجَ', 'دَخَلَ', 'جَلَسَ', 'رَجَعَ', 'عَادَ', 'وَصَلَ',
-                    'مَشَى', 'عَاشَ', 'قَامَ', 'نَزَلَ', 'صَعِدَ', 'ضَحِكَ', 'بَكَى', 'اِسْتَيْقَظَ', 'حَدَثَ', 'بَقِيَ',
-                    'أَصْبَحَ', 'صَارَ', 'خَافَ', 'سَقَطَ', 'ظَهَرَ', 'تَوَقَّفَ', 'اِنْتَقَلَ', 'تَغَيَّرَ', 'فَازَ',
-                    'رَكَضَ', 'سَبَحَ', 'رَقَصَ', 'سَافَرَ', 'تَكَلَّمَ', 'اِسْتَمَرَّ', 'اِنْتَشَرَ', 'تَطَوَّرَ', 'تَخَرَّجَ',
-                    'اِعْتَذَرَ', 'اِحْتَفَلَ', 'اِهْتَمَّ', 'اِسْتَطَاعَ'}
-
+NO_AMR = {'تَمَّ', 'أَمْكَنَ', 'وَجَبَ', 'قَلَّ', 'حَصَلَ', 'وَقَعَ', 'وَرَدَ', 'صَدَرَ', 'تَكَوَّنَ', 'تَوَفَّرَ', 'اِنْعَكَسَ', 'اِنْفَجَرَ', 'اِنْسَحَبَ', 'كَانَ', 'رَأَى', 'اِسْتَطَاعَ', 'مَاتَ', 'حَدَثَ', 'أَصْبَحَ', 'صَارَ', 'ظَهَرَ', 'سَقَطَ', 'اِحْتَاجَ', 'بَقِيَ', 'وَجَدَ', 'أَدْرَكَ'}
 DOUBLED = re.compile('[\u0651\u064e]{2}$')       # رَدَّ, أَحَبَّ, اِهْتَمَّ: the last two letters are one
 def double_fix(v, key, t, subj):
     """Doubled verbs: لَمْ يَرُدَّ, not يَرْدُدْ; رُدَّ, أَحِبَّ, اِهْتَمَّ, not اُرْدُدْ."""
@@ -58,27 +58,17 @@ def double_fix(v, key, t, subj):
 MARKS = re.compile('[ً-ٰٟ]')
 def bare(s): return MARKS.sub('', s)
 
-# form_of reads the shape; these look like another form
-FORM_FIX = {'اِنْتَظَرَ': 8, 'اِسْتَمَعَ': 8, 'اِنْتَقَلَ': 8, 'أَكَّدَ': 2, 'اِهْتَمَّ': 8, 'اِنْتَشَرَ': 8}
-def form_of(v, pv):
-    b = bare(v)
-    if pv: return 1
-    if b.startswith('است'): return 10
-    if b.startswith('ان'): return 7
-    if b.startswith('ا') and len(b) >= 5 and b[2] in 'تط' or b.startswith('اتّ') or b.startswith('ات'): return 8
-    if b.startswith('ت') and 'ّ' in v: return 5
-    if b.startswith('ت') and len(b) >= 4 and b[2] == 'ا': return 6
-    if b.startswith('أ'): return 4
-    if len(b) >= 3 and b[1] == 'ا': return 3
-    if 'ّ' in v: return 2
-    return 1
+TA = re.compile('تْت([\u064e\u064f\u0650])')           # hollow verbs whose last radical is tā': مُتُّ, not مُتْتُ
+YA = re.compile('^(.)\u064f(.\u0652)')                    # hollow yā passive, closed syllable: بِعْتُ, not بُعْتُ
 
 def main():
     rows = json.load(open(SRC, encoding='utf-8'))
     band, out, rank = 'A1', [], 0
     for row in rows:
         if len(row) == 1: band = row[0]; continue
-        v, pv, en, ms = row
+        v, pv, en, ms, x = row
+        root, form = morph.nr(tuple(x['root'])), x['form']
+        ty = morph.root_type(root)
         rank += 1
         r = conjugator.conjugate(v, PV[pv], True, True, True, True, True, True, False, True, display_format='DICT')
         if not r:
@@ -86,23 +76,34 @@ def main():
         f = {}
         for key, q in TENSES.items():
             if key == 'amr' and v in NO_AMR: continue
-            if key.endswith('_m') and v in NO_PASSIVE_TENSE: continue
+            if key.endswith('_m') and x.get('np'): continue
             d = r.get(q, {})
             t = {}
             for p, qp in PERSONS.items():
-                form = (d.get(qp) or '').strip()
-                if form: t[p] = form
+                form_ = (d.get(qp) or '').strip()
+                if form_: t[p] = form_
             t.update(OVERRIDES.get((v, key), {}))
             if key in ('madi', 'madi_m'):                  # the plural past ends in a silent m: كَتَبْتُمْ
-                t = {p: re.sub('تُم$', 'تُمْ', x) for p, x in t.items()}
+                t = {p: re.sub('تُم$', 'تُمْ', y) for p, y in t.items()}
+            if ty == 'hollow' and root[2] == 'ت' and key in ('madi', 'madi_m'):
+                t = {p: TA.sub('تّ\\1', y) for p, y in t.items()}
+            if key == 'madi_m' and form == 1 and ty == 'hollow' and root[1] == 'ي':
+                t = {p: YA.sub('\\1\u0650\\2', y) for p, y in t.items()}
             if DOUBLED.search(v) and key in ('majzum', 'amr'):
                 t = double_fix(v, key, t, r.get(TENSES['mansub'], {}))
-            if v == 'تَوَقَّعَ' and key == 'madi_m':   # Qutrub drops the wāw: تُقِّعَ for تُوُقِّعَ
-                t = {p: ('تُوُ' + x[2:]) if x.startswith('تُق') else x for p, x in t.items()}
+            if key == 'madi_m' and form in (5, 6) and root[0] == 'و':   # Qutrub drops the wāw: تُقِّعَ for تُوُقِّعَ
+                t = {p: ('تُوُ' + y[2:]) if y.startswith('تُ') and y[2:3] != 'و' else y for p, y in t.items()}
+            if x.get('fi'):                                          # fa'ila, doubled: مَسِسْتُ, ظَلِلْتُ
+                t = {p: re.sub('^(.)\u064e(.)\u064e(?=.\u0652)', '\\1\u064e\\2\u0650', y) if key == 'madi' else y for p, y in t.items()}
             if t: f[key] = t
-        out.append({'v': v, 'en': en, 'ms': ms, 'form': FORM_FIX.get(v, form_of(v, pv)), 'pv': pv or None, 'b': band, 'r': rank, 'f': f})
+        if form > 1 and not x.get('lex'): ms = morph.masdar(root, form)
+        ap, pp = morph.participles(root, form)
+        row = {'v': v, 'en': en, 'ms': ms, 'form': form, 'root': ''.join(root), 'ty': ty, 'pv': pv or None, 'b': band, 'r': rank, 'ap': ap}
+        if pp and not x.get('np'): row['pp'] = pp
+        row['f'] = f
+        out.append(row)
     head = ('/* Ṭalāqa verbs: generated by tools/ar/build-verbs.py from tools/ar/src/verbs.json.\n'
-            ' * Conjugations by Qutrub (Taha Zerrouki, GPL), used at build time only. Do not edit. */\n')
+            ' * Tenses by Qutrub (Taha Zerrouki, GPL), used at build time only; participles and verbal nouns by tools/ar/morph.py. Do not edit. */\n')
     body = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     js = head + '(function (root) {\n  var V = ' + body + ';\n  if (typeof module !== "undefined" && module.exports) module.exports = V;\n  else root.AR_VERBS = V;\n})(this);\n'
     open(OUT, 'w', encoding='utf-8').write(js)
