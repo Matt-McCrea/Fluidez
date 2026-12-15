@@ -1557,7 +1557,45 @@ window.ABC = (function () {
           if (ri === 0 && row.length === 1 && cfg.keyNote) { kn = cfg.rich(el('span', 'abc-keynote'), cfg.keyNote); kn.hidden = true; r.appendChild(kn); }
           kb.appendChild(r);
         });
+        /* The phone's own keyboard is the default: a plain text box. The letter keys stay behind a switch. */
+        var typeBox = el('div', 'abc-type'), box = document.createElement('input'), tnote = null, tog = null, hintLine = el('div', 'abc-keyhint');
+        box.type = 'text'; box.className = 'abc-input';
+        box.setAttribute('lang', cfg.lang || ''); if (cfg.rtl) box.setAttribute('dir', 'rtl');
+        box.setAttribute('inputmode', 'text'); box.setAttribute('autocapitalize', 'off'); box.setAttribute('autocorrect', 'off');
+        box.setAttribute('autocomplete', 'off'); box.setAttribute('spellcheck', 'false'); box.setAttribute('enterkeyhint', 'done');
+        box.setAttribute('aria-label', it.find ? 'Type the letter' : 'Type the word');
+        typeBox.appendChild(box);
+        hintLine.hidden = true; typeBox.appendChild(hintLine);
+        if (cfg.keyNote) typeBox.appendChild(cfg.rich(el('span', 'abc-keynote'), cfg.keyNote));
+        if (cfg.addKeyboard) { tnote = el('p', 'abc-keynote abc-addkb', cfg.addKeyboard); typeBox.appendChild(tnote); }
         stage.appendChild(kb);
+        stage.appendChild(typeBox);
+        tog = button('abc-keytog', 'Letter keys', function () { load().letterKeys = !load().letterKeys; save(); show(); });
+        tog.setAttribute('aria-pressed', 'false');
+        stage.appendChild(tog);
+        function show() {
+          var on = !!load().letterKeys;
+          kb.hidden = !on; typeBox.hidden = on; tog.setAttribute('aria-pressed', on ? 'true' : 'false'); tog.classList.toggle('on', on);
+          if (!on && !resolved) focusBox();
+        }
+        function focusBox() { try { box.focus({ preventScroll: true }); } catch (e) { try { box.focus(); } catch (e2) {} } }
+        function typed() {
+          if (box.composing) return;
+          var v = String(box.value || '');
+          box.value = '';
+          if (v.normalize) v = v.normalize('NFKC');
+          var odd = false;
+          v.split('').forEach(function (c) {
+            if (resolved) return;
+            var ch = cfg.keyChar({ key: c, code: '' });
+            if (!ch) { if (/[A-Za-z]/.test(c)) odd = true; return; }
+            press(ch, null);
+          });
+          if (odd && tnote) { tnote.classList.remove('flash'); void tnote.offsetWidth; tnote.classList.add('flash'); }
+        }
+        box.addEventListener('input', typed);
+        box.addEventListener('compositionstart', function () { box.composing = true; });
+        box.addEventListener('compositionend', function () { box.composing = false; typed(); });
         function draw() {
           if (it.target.length < 2) return;
           if (joined) { joined.textContent = it.target.slice(0, at).map(function (u) { return u.t; }).join(''); line.classList.toggle('empty', !at); return; }
@@ -1585,12 +1623,14 @@ window.ABC = (function () {
           if (k) { k.classList.remove('shake'); void k.offsetWidth; k.classList.add('shake', 'wrong'); setTimeout(function () { k.classList.remove('wrong'); }, 500); }
           var limit = it.find ? 2 : 4, want = byCh[cfg.keyOf(due.t)];
           if (slips >= (it.find ? 1 : 2) && want) want.classList.add('hint');
+          if (slips >= (it.find ? 1 : 2) && !load().letterKeys) { clear(hintLine); hintLine.appendChild(document.createTextNode('Look for ')); hintLine.appendChild(nat(due.t, 'abc-key-n')); hintLine.hidden = false; }
           if (slips >= limit) {
             if (it.find) resolve('wrong', [], it.ids, {});
             else { at = it.target.length; draw(); resolve('wrong', [], bad, {}); }
           }
         }
         draw();
+        show();
         keyFn = function (e) {
           var ch = cfg.keyChar(e);
           if (!ch) return;
