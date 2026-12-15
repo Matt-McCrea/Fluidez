@@ -36,7 +36,8 @@ function build() {
   const all = W.entries(), byBare = new Map(), out = [];
   for (const e of all) {
     if (e.alt) continue;
-    const head = e.head || e.word, trAll = cleanTr(e.tr); if (!trAll.length) continue;
+    const head = e.head || e.word; let trAll = cleanTr(e.tr); if (!trAll.length) continue;
+    if (!/[ظض]/.test(W.bare(head))) trAll = trAll.map(t => t.replace(/ẓ/g, 'z'));   /* ẓ for a ز: Ammani z */
     const hb = W.bare(head).replace(/[؟?!،]/g, '');
     let x = null, tr = trAll[0];                                         // the first Latin variant the letters can carry
     for (const t of trAll) { const m = R.markFrom(hb, t); if (m) { x = m; tr = t; break; } }
@@ -68,6 +69,8 @@ function build() {
   out.sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9));
   out.forEach((o, i) => { o.id = 'w' + (i + 1); });
   /* gate fields */
+  /* Wiktionary writes ẓ for a ز it hears emphatic (maẓbūṭ, ẓabaṭ): Ammani says z, and the reader only reads ẓ for ظ and ض */
+  out.forEach(o => { if (o.src === 'wikt' && !/[ظض]/.test(W.bare(o.x))) ['tr', 'prTr', 'plTr', 'fTr'].forEach(k => { if (o[k]) o[k] = o[k].replace(/ẓ/g, 'z'); }); if (o.trAlt && !/[ظض]/.test(W.bare(o.x))) o.trAlt = o.trAlt.map(t => t.replace(/ẓ/g, 'z')); });
   /* src/verb-fix.json presFix: a present the extract has in a spelling the reader cannot read, by bare headword|tr */
   out.forEach(o => { const pf = o.pos === 'verb' && PFIX[W.bare(o.x) + '|' + o.tr]; if (pf) { o.prTr = pf.prTr; o.pr = pf.pr; } });
   out.forEach(o => { o.gated = !o.unread && o.src === 'wikt' && R.matches(o.x, o.tr); if (o.src !== 'wikt') o.ok = o.ok || null; delete o.unread; });

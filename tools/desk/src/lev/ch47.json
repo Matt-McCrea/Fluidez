@@ -1,0 +1,910 @@
+{
+  "id": "b2-01",
+  "band": "B2",
+  "n": 1,
+  "title": "Making your case",
+  "goal": "Argue a point in a real discussion: state a view, give reasons in order, weigh both sides, concede part and keep the rest, using maʕ inn, ḥatta law and yā ... yā; talk about working from home and from the office.",
+  "canDo": ["State a view and support it with two or three reasons in order", "Weigh advantages and drawbacks and say which wins for you", "Concede part of a point and keep the rest (ṣaḥīḥ bass, maʕ inn, ḥatta law)", "Disagree with a reason and propose a compromise", "Discuss working from home: concentration, the commute, isolation, saving money"],
+  "voices": [
+    {"s": "Khālid's grandmother", "dial": "irbid", "variety": "rural northern Jordanian: č for k, -ič for your (to a woman)", "x": "چيف حالِچ يا بِنْتي؟ إِحْنا بِنِسْتَنّاكي عَالْمَنْسَف.", "tr": "čīf ḥālič yā binti? iḥna binistannāki ʕal-mansaf.", "en": "How are you, my girl? We're waiting for you for mansaf.", "amm": {"x": "كيف حالِك يا بِنْتي؟ إِحْنا بِنِسْتَنّاكي عَالْمَنْسَف.", "tr": "kīf ḥālik yā binti? iḥna binistannāki ʕal-mansaf."}, "where": "hear 2"}
+  ],
+  "lessons": [
+    {
+      "id": "b2-01-l1",
+      "title": "For me, on the other hand: building an argument",
+      "canDo": "Give a view, back it with reasons in order, weigh two sides, and ask for proof.",
+      "intro": "How Ammanis open a view and give reasons in order, weigh two sides, ask for proof and judge fairly; advantages and drawbacks; iʕtabar, aʔnaʕ and ʔāran; and aṣlan.",
+      "words": [
+        {"x": "ناحْية", "tr": "nāḥye", "en": "side, aspect", "msa": "نَاحِيَة"},
+        {"x": "وِجْهِة نَظَر", "tr": "wijhit naẓar", "en": "point of view", "msa": "وِجْهَة نَظَر"},
+        {"x": "أَقْنَع، بِقْنِع", "tr": "aʔnaʕ, biʔniʕ", "en": "to convince", "msa": "أَقْنَعَ"},
+        {"x": "مَنْطِق", "tr": "manṭiʔ", "en": "logic", "msa": "مَنْطِق"},
+        {"x": "اعْتَبَر، بِعْتْبِر", "tr": "iʕtabar, biʕtbir", "en": "to consider, to regard as", "msa": "اِعْتَبَرَ"},
+        {"x": "قارَن، بِقارِن", "tr": "ʔāran, biʔārin", "en": "to compare (bēn ... w-: between ... and)", "msa": "قَارَنَ"},
+        {"x": "ميزة / مَزايا", "tr": "mīze / mazāya", "en": "advantage / advantages", "msa": "مِيزَة"},
+        {"x": "سَلْبِيّة / سَلْبِيّات", "tr": "salbiyye / salbiyyāt", "en": "drawback / drawbacks", "msa": "سَلْبِيَّة"},
+        {"x": "إيجابي / إيجابِيّة", "tr": "ījābi / ījābiyye", "en": "positive (m / f)", "msa": "إِيجَابِيّ"},
+        {"x": "سَلْبي / سَلْبِيّة", "tr": "salbi / salbiyye", "en": "negative (m / f)", "msa": "سَلْبِيّ"},
+        {"x": "أَصْلا", "tr": "aṣlan", "en": "in fact, anyway; at all (with a negative)", "msa": "أَصْلًا"},
+        {"x": "مَوْضوعي / مَوْضوعِيّة", "tr": "mawḍūʕi / mawḍūʕiyye", "en": "objective, fair (m / f)", "msa": "مَوْضُوعِيّ"},
+        {"x": "قَضِيّة / قَضايا", "tr": "ʔaḍiyye / ʔaḍāya", "en": "issue, matter / issues", "msa": "قَضِيَّة"},
+        {"x": "بُرْهان", "tr": "burhān", "en": "proof", "msa": "بُرْهَان"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Opening a view"},
+        {"t": "p", "html": "Ammanis open a view with <b>بِالنِّسْبة إِلي</b> (bin-nisbe ili): as for me, for me. Before a noun it takes <b>لَـ</b>: <b>بِالنِّسْبة لَإِمّي</b>, for my mother. With a pronoun it takes <b>إِل</b> and the ending:"},
+        {
+          "t": "table",
+          "head": ["Arabic", "Latin", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["بِالنِّسْبة إِلي", "bin-nisbe ili", "for me"],
+            ["بِالنِّسْبة إِلَك", "bin-nisbe ilak", "for you (to a man)"],
+            ["بِالنِّسْبة إِلِك", "bin-nisbe ilik", "for you (to a woman)"],
+            ["بِالنِّسْبة إِلُه", "bin-nisbe ilo", "for him"],
+            ["بِالنِّسْبة إِلْها", "bin-nisbe ilha", "for her"],
+            ["بِالنِّسْبة إِلْنا", "bin-nisbe ilna", "for us"],
+            ["بِالنِّسْبة إِلْكُم", "bin-nisbe ilkum", "for you (to more than one)"],
+            ["بِالنِّسْبة إِلْهُم", "bin-nisbe ilhum", "for them"]
+          ]
+        },
+        {"t": "p", "html": "Use one opener, not two: <b>بِالنِّسْبة إِلي</b> or <b>عَلى رَأْيي</b> or <b>بَفَكِّر إِنّ</b>. To answer someone, agree with a part and go on with <b>صَحيح، بَسّ ...</b> (true, but ...); to disagree, give the reason straight away: <b>أَنا مِش مَعَك لَأِنّ ...</b>, I don't agree with you, because ... (to a woman <b>مَعِك</b>)."},
+        {"t": "h", "text": "Reasons in order, two sides"},
+        {"t": "p", "html": "Reasons come in order: <b>أَوَّل إِشي ... تاني إِشي ... وْآخِر إِشي ...</b>, first ..., second ..., and last .... Two sides are weighed with <b>مِن ناحْية ... وْمِن ناحْية تانْية ...</b>, on the one hand ..., on the other hand .... An argument in talk does not end with in conclusion: it ends with <b>يَعْني</b> (so, in short) or <b>بِالْآخِر</b>."},
+        {
+          "t": "ex",
+          "items": [
+            {"x": "بِالنِّسْبة إِلي، الشُّغْل مِن الْبيت أَحْسَن. أَوَّل إِشي ما في زَحْمة، تاني إِشي بَنام أَكْتَر، وْآخِر إِشي بَتْغَدّى بِالْبيت.", "tr": "bin-nisbe ili, ish-shughl min il-bēt aḥsan. awwal ishi mā fī zaḥme, tāni ishi banām aktar, w-ʔākhir ishi batghadda bil-bēt.", "en": "For me, working from home is better. First, there's no traffic; second, I sleep more; and last, I have lunch at home."},
+            {"x": "مِن ناحْية الْمَكْتَب قَريب، وْمِن ناحْية تانْية الْمَعاش قَليل.", "tr": "min nāḥye il-maktab ʔarīb, w-min nāḥye tānye il-maʕāsh ʔalīl.", "en": "On the one hand the office is near; on the other hand the pay is low."},
+            {"x": "صَحيح، بَسّ الطَّريق مِش كُلّ إِشي.", "tr": "ṣaḥīḥ, bass iṭ-ṭarīʔ mish kull ishi.", "en": "True, but the journey isn't everything."},
+            {"x": "أَنا مِش مَعَك لَأِنّ الْبيت فيه أَوْلاد وْإِزْعاج.", "tr": "ana mish maʕak laʔinn il-bēt fīh awlād w-ʔizʕāj.", "en": "I don't agree with you, because the house is full of children and noise."}
+          ]
+        },
+        {"t": "h", "text": "Proof, logic, fairness"},
+        {"t": "list", "items": ["<b>شو بُرْهانَك؟</b> (shū burhānak?): what's your proof? <b>شو دَليلَك؟</b> asks the same.", "<b>وين الْمَنْطِق؟</b> (wēn il-manṭiʔ?): where's the logic? <b>كَلامَك فيه مَنْطِق</b>: what you say makes sense.", "<b>إِذا بِدّْنا نْكون مَوْضوعِيّين</b> (iza biddna nkūn mawḍūʕiyyīn): if we're being objective, to be fair.", "<b>الْقَضِيّة مِش ... الْقَضِيّة ...</b> (il-ʔaḍiyye mish ... il-ʔaḍiyye ...): the issue isn't ..., it's ....", "<b>وِجْهِة نَظَر</b> (wijhit naẓar): a point of view: <b>هاي وِجْهِة نَظَرَك، وْأَنا عِنْدي وِجْهِة نَظَر تانْية</b>."]},
+        {"t": "p", "html": "<b>أَصْلا</b> (aṣlan) at the start of a sentence means in fact, anyway, in the first place: <b>أَصْلا أَنا جيت بَكّير</b>, I came early anyway. At the end, after a negative verb, it means at all: <b>ما بَحِبّ الشُّغْل مِن الْبيت أَصْلا</b>, I don't like working from home at all."},
+        {"t": "h", "text": "Advantages and drawbacks"},
+        {
+          "t": "table",
+          "head": ["Arabic", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["ميزة / مَزايا", "advantage / advantages"],
+            ["سَلْبِيّة / سَلْبِيّات", "drawback / drawbacks"],
+            ["نَتيجة إيجابِيّة", "a positive result"],
+            ["رَأْي سَلْبي", "a negative opinion"],
+            ["الْمَزايا كْتيرة", "there are many advantages"],
+            ["إِلُه مَزايا وْإِلُه سَلْبِيّات", "it has advantages and drawbacks"]
+          ]
+        },
+        {"t": "p", "html": "<b>إيجابي</b> and <b>سَلْبي</b> agree with their noun: <b>-ي</b> with a masculine noun, <b>-يّة</b> with a feminine one. <b>سَلْبِيّة</b> is both a drawback and the feminine of negative."},
+        {"t": "h", "text": "Consider, convince, compare"},
+        {"t": "p", "html": "<b>اعْتَبَر</b> (iʕtabar) takes a noun and what you regard it as: <b>بَعْتْبِر الشُّغْل مِن الْبيت راحة</b>, I regard working from home as a rest; or a sentence with <b>إِنّ</b>: <b>بَعْتْبِر إِنّ الْبيت أَحْسَن</b>. <b>أَقْنَع</b> (aʔnaʕ) is to convince someone; <b>اقْتَنَع</b> is to be convinced. <b>قارَن بين ... وْ...</b> is to compare: <b>قارِن بين الْبيت وِالْمَكْتَب</b>."},
+        {
+          "t": "table",
+          "head": ["Arabic", "Latin", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["أَقْنَعْتَك؟", "aʔnaʕtak?", "Did I convince you? (to a man)"],
+            ["أَقْنَعْتِك؟", "aʔnaʕtik?", "Did I convince you? (to a woman)"],
+            ["أَقْنَعْتْكُم؟", "aʔnaʕtkum?", "Did I convince you? (to more than one)"],
+            ["ما أَقْنَعْتْني.", "mā aʔnaʕtni.", "You didn't convince me. (to a man)"],
+            ["أَقْنَعْتيني.", "aʔnaʕtīni.", "You convinced me. (to a woman)"],
+            ["اقْتَنَعْت.", "iʔtanaʕt.", "I'm convinced."]
+          ]
+        },
+        {"t": "note", "html": "<b>بِالنِّسْبة إِلي عَلى رَأْيي</b> is wrong for in my view: <b>بِالنِّسْبة إِلي</b> or <b>عَلى رَأْيي</b>.<br><b>أَنا أَقْنَعْت</b> is wrong for I'm convinced: <b>أَنا اقْتَنَعْت</b>.<br><b>ميزات</b> is wrong for advantages: <b>مَزايا</b>."}
+      ],
+      "rules": ["بِالنِّسْبة إِلي / إِلَك / إِلِك: for me, for you; one opener, not two", "أَوَّل إِشي ... تاني إِشي ... وْآخِر إِشي: reasons in order", "مِن ناحْية ... وْمِن ناحْية تانْية: on the one hand ... on the other", "أَقْنَع: to convince someone; اقْتَنَع: to be convinced", "أَصْلا: at the start, in fact, anyway; at the end after a negative, at all"],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say? What does it mean?",
+          "items": [
+            {"q": "For me, the office is better.", "options": ["بِالنِّسْبة إِلي عَلى رَأْيي، الْمَكْتَب أَحْسَن.", "بِالنِّسْبة إِلي، الْمَكْتَب أَحْسَن.", "بِالنِّسْبة لَأَنا، الْمَكْتَب أَحْسَن."], "optionsTr": ["bin-nisbe ili ʕala raʔyi, il-maktab aḥsan.", "bin-nisbe ili, il-maktab aḥsan.", "bin-nisbe la-ʔana, il-maktab aḥsan."], "answer": 1, "why": "One opener: bin-nisbe ili, with il- and the ending."},
+            {"q": "شو بِقول؟", "qTr": "shū biʔūl?", "en": "What is he saying?", "x": "ما أَقْنَعْتْني، بَسّ كَلامَك فيه مَنْطِق.", "tr": "mā aʔnaʕtni, bass kalāmak fīh manṭiʔ.", "options": ["اقْتَنَع مِيّة بِالْمِيّة.", "لِسّا ما اقْتَنَع، بَسّ شايِف إِنُّه الْكَلام مَعْقول.", "شايِف إِنُّه الْكَلام كُلُّه غَلَط."], "optionsTr": ["iʔtanaʕ miyye bil-miyye.", "lissa mā iʔtanaʕ, bass shāyif inno il-kalām maʕʔūl.", "shāyif inno il-kalām kullo ghalaṭ."], "optionsEn": ["He's completely convinced.", "He isn't convinced yet, but he finds it reasonable.", "He thinks it's all wrong."], "answer": 1, "why": "mā aʔnaʕtni = you didn't convince me; fī manṭiʔ = it makes sense."},
+            {"q": "Did I convince you? (to a woman)", "options": ["أَقْنَعْتيني؟", "أَقْنَعْتِك؟", "اقْتَنَعْتِك؟"], "optionsTr": ["aʔnaʕtīni?", "aʔnaʕtik?", "iʔtanaʕtik?"], "answer": 1, "why": "I convinced you (a woman): aʔnaʕtik; aʔnaʕtīni is you convinced me."},
+            {"q": "بِحِبّ الشُّغْل مِن الْبيت؟", "qTr": "biḥibb ish-shughl min il-bēt?", "en": "Does he like working from home?", "x": "أَنا ما بَحِبّ الشُّغْل مِن الْبيت أَصْلا.", "tr": "ana mā baḥibb ish-shughl min il-bēt aṣlan.", "options": ["بِحِبُّه يومين بِالْأُسْبوع.", "آه، بِحِبُّه كْتير.", "لا، ما بِحِبُّه بِالْمَرّة."], "optionsTr": ["biḥibbo yōmēn bil-ʔusbūʕ.", "ā, biḥibbo ktīr.", "lā, mā biḥibbo bil-marra."], "optionsEn": ["He likes it two days a week.", "Yes, he likes it a lot.", "No, he doesn't like it at all."], "answer": 2, "why": "aṣlan with a negative: at all."},
+            {"q": "There are many advantages.", "options": ["الْميزات كْتيرة.", "الْميزة كْتيرة.", "الْمَزايا كْتيرة."], "optionsTr": ["il-mīzāt ktīre.", "il-mīze ktīre.", "il-mazāya ktīre."], "answer": 2, "why": "The plural of mīze is mazāya."},
+            {"q": "شو الْمُهِمّ بِالنِّسْبة إِلْها؟", "qTr": "shū il-muhimm bin-nisbe ilha?", "en": "What matters to her?", "x": "الْقَضِيّة مِش الْمَصاري، الْقَضِيّة الْوَقْت.", "tr": "il-ʔaḍiyye mish il-maṣāri, il-ʔaḍiyye il-waʔt.", "options": ["الْوَقْت", "الْمَصاري", "الْمَصاري وِالْوَقْت مَع بَعْض"], "optionsTr": ["il-waʔt", "il-maṣāri", "il-maṣāri w-il-waʔt maʕ baʕḍ"], "optionsEn": ["time", "money", "money and time together"], "answer": 0, "why": "il-ʔaḍiyye mish ... il-ʔaḍiyye ...: the issue isn't ..., it's ...."},
+            {"q": "Compare the house and the office. (to a man)", "options": ["قارِن مِن الْبيت لَلْمَكْتَب.", "قارِن بين الْبيت وِالْمَكْتَب.", "قارْني بين الْبيت وِالْمَكْتَب."], "optionsTr": ["ʔārin min il-bēt lal-maktab.", "ʔārin bēn il-bēt w-il-maktab.", "ʔārni bēn il-bēt w-il-maktab."], "answer": 1, "why": "ʔāran bēn ... w-...; to a man: ʔārin."},
+            {"q": "شو بِتْقول؟", "qTr": "shū bitʔūl?", "en": "What is she saying?", "x": "مَزْبوط، بَسّ الْقَضِيّة أَكْبَر مِن هيك.", "tr": "mazbūṭ, bass il-ʔaḍiyye akbar min hēk.", "options": ["إِنُّه غَلْطان مِن الْأَوَّل لَلْآخِر.", "إِنّْها ما فِهْمَت شو قال.", "إِنُّه مَعُه حَقّ، بَسّ في إِشي أَكْبَر."], "optionsTr": ["inno ghalṭān min il-ʔawwal lal-ʔākhir.", "innha mā fihmat shū ʔāl.", "inno maʕo ḥaʔʔ, bass fī ishi akbar."], "optionsEn": ["That he's wrong from start to finish.", "That she didn't understand what he said.", "That he's right, but there's something bigger."], "answer": 2, "why": "mazbūṭ = exactly: she agrees, then adds a but."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the word",
+          "help": "Put in the word the English needs.",
+          "items": [
+            {"q": "___ إِلي، الْبيت أَحْسَن مِن الْمَكْتَب.", "qTr": "___ ili, il-bēt aḥsan min il-maktab.", "x": "بِالنِّسْبة", "tr": "bin-nisbe", "en": "For me, home is better than the office.", "why": "For me: bin-nisbe ili."},
+            {"q": "مِن ناحْية الْمَكْتَب بْعيد، وْمِن ناحْية ___ الْمَعاش مْنيح.", "qTr": "min nāḥye il-maktab bʕīd, w-min nāḥye ___ il-maʕāsh mnīḥ.", "x": "تانْية", "tr": "tānye", "en": "On the one hand the office is far; on the other hand the pay is good.", "why": "On the other hand: min nāḥye tānye."},
+            {"q": "أَوَّل إِشي ما في زَحْمة، ___ إِشي بَنام أَكْتَر.", "qTr": "awwal ishi mā fī zaḥme, ___ ishi banām aktar.", "x": "تاني", "tr": "tāni", "en": "First, there's no traffic; second, I sleep more.", "why": "In order: awwal ishi, tāni ishi."},
+            {"q": "بِتْقول إِنُّه الْبيت أَحْسَن. شو ___؟", "qTr": "bitʔūl inno il-bēt aḥsan. shū ___?", "x": "بُرْهانَك", "tr": "burhānak", "en": "You say home is better. What's your proof? (to a man)", "why": "What's your proof: shū burhānak?"},
+            {"q": "ما بَحِبّ الِاجْتِماعات عَالشّاشة ___.", "qTr": "mā baḥibb il-ijtimāʕāt ʕash-shāshe ___.", "x": "أَصْلا", "tr": "aṣlan", "en": "I don't like meetings on screen at all.", "why": "With a negative, aṣlan is at all."},
+            {"q": "أَنا ___ الشُّغْل مِن الْبيت راحة.", "qTr": "ana ___ ish-shughl min il-bēt rāḥa.", "x": "بَعْتْبِر", "tr": "baʕtbir", "en": "I regard working from home as a rest.", "why": "I regard ... as: baʕtbir + noun + noun."},
+            {"q": "كُلّ إِشي إِلُه مَزايا وْ___.", "qTr": "kull ishi ilo mazāya w-___.", "x": "سَلْبِيّات", "tr": "salbiyyāt", "en": "Everything has advantages and drawbacks.", "why": "Drawbacks: salbiyyāt."},
+            {"q": "عِنْدي ___ زْغير قَبْل ما نْخَلِّص.", "qTr": "ʕindi ___ zghīr ʔabl ma nkhalliṣ.", "x": "سُؤال", "tr": "suʔāl", "en": "I have a little question before we finish.", "why": "A question: suʔāl."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "For me, the studio is more important.", "x": "بِالنِّسْبة إِلي، الِاسْتودْيو أَهَمّ.", "tr": "bin-nisbe ili, il-istūdyo ahamm.", "alts": ["عَلى رَأْيي، الِاسْتودْيو أَهَمّ."], "altsTr": ["ʕala raʔyi, il-istūdyo ahamm."], "why": "One opener: bin-nisbe ili."},
+            {"en": "On the one hand the office is near; on the other hand the pay is low.", "x": "مِن ناحْية الْمَكْتَب قَريب، وْمِن ناحْية تانْية الْمَعاش قَليل.", "tr": "min nāḥye il-maktab ʔarīb, w-min nāḥye tānye il-maʕāsh ʔalīl.", "why": "min nāḥye ... w-min nāḥye tānye ...."},
+            {"en": "Did I convince you? (to a man)", "x": "أَقْنَعْتَك؟", "tr": "aʔnaʕtak?", "why": "I convinced you: aʔnaʕtak."},
+            {"en": "I'm not convinced.", "x": "ما اقْتَنَعْت.", "tr": "mā iʔtanaʕt.", "alts": ["لِسّا ما اقْتَنَعْت."], "altsTr": ["lissa mā iʔtanaʕt."], "why": "To be convinced: iʔtanaʕ."},
+            {"en": "I have a question.", "x": "عِنْدي سُؤال.", "tr": "ʕindi suʔāl.", "why": "A question: suʔāl."},
+            {"en": "Exactly, but there's another thing.", "x": "مَزْبوط، بَسّ في إِشي تاني.", "tr": "mazbūṭ, bass fī ishi tāni.", "alts": ["مَزْبوط، بَسّ في كَمان إِشي."], "altsTr": ["mazbūṭ, bass fī kamān ishi."], "why": "Exactly: mazbūṭ."},
+            {"en": "If we're being objective, the drawbacks are few.", "x": "إِذا بِدّْنا نْكون مَوْضوعِيّين، السَّلْبِيّات قَليلة.", "tr": "iza biddna nkūn mawḍūʕiyyīn, is-salbiyyāt ʔalīle.", "why": "iza biddna nkūn mawḍūʕiyyīn: to be fair."},
+            {"en": "The issue isn't the money; the issue is the time.", "x": "الْقَضِيّة مِش الْمَصاري، الْقَضِيّة الْوَقْت.", "tr": "il-ʔaḍiyye mish il-maṣāri, il-ʔaḍiyye il-waʔt.", "why": "il-ʔaḍiyye mish ... il-ʔaḍiyye ...."}
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match",
+          "items": [
+            {"x": "ناحْية", "tr": "nāḥye", "en": "side, aspect"},
+            {"x": "مَنْطِق", "tr": "manṭiʔ", "en": "logic"},
+            {"x": "بُرْهان", "tr": "burhān", "en": "proof"},
+            {"x": "ميزة", "tr": "mīze", "en": "advantage"},
+            {"x": "وِجْهِة نَظَر", "tr": "wijhit naẓar", "en": "point of view"},
+            {"x": "قَضِيّة", "tr": "ʔaḍiyye", "en": "issue"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {"prompt": "Write three or four sentences on where you work or study best: your view with bin-nisbe ili, two reasons in order, and one drawback.", "checks": [{"label": "your view: bin-nisbe ili", "type": "contains", "any": ["بِالنِّسْبة"]}, {"label": "reasons in order: awwal ishi, tāni ishi", "type": "contains", "any": ["أَوَّل", "تاني"]}, {"label": "a drawback: salbiyye", "type": "contains", "any": ["سَلْبِيّة", "سَلْبِيّات", "سَلْبي"]}, {"label": "three sentences", "type": "minSentences", "n": 3}], "model": "بِالنِّسْبة إِلي، بَشْتْغِل أَحْسَن بِالْمَكْتَب. أَوَّل إِشي، بِالْبيت في إِزْعاج، وْما بَرَكِّز. تاني إِشي، بِالْمَكْتَب بَشوف النّاس وْبَحْكي مَعْهُم. بَسّ لِلْمَكْتَب سَلْبِيّة كْبيرة: الطَّريق طَويل.", "modelTr": "bin-nisbe ili, bashtghil aḥsan bil-maktab. awwal ishi, bil-bēt fī izʕāj, w-mā barakkiz. tāni ishi, bil-maktab bashūf in-nās w-baḥki maʕhum. bass lil-maktab salbiyye kbīre: iṭ-ṭarīʔ ṭawīl."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-01-l2",
+      "title": "Although, even if, either or: working from home",
+      "canDo": "Give way on a point inside one sentence, set two choices against each other, and talk about working from home.",
+      "intro": "maʕ inn (although) and bir-raghm min (in spite of), ḥatta law (even if), yā ... yā (either ... or), aw and willa for or, mish bass ... kamān, ʕala kull ḥāl, and the words of working from home.",
+      "words": [
+        {"x": "عَن بُعْد", "tr": "ʕan buʕd", "en": "remotely, from a distance", "msa": "عَنْ بُعْد"},
+        {"x": "مُواصَلات", "tr": "muwāṣalāt", "en": "the commute; transport", "msa": "مُوَاصَلَات"},
+        {"x": "تَرْكيز", "tr": "tarkīz", "en": "concentration", "msa": "تَرْكِيز"},
+        {"x": "إِنْتاج", "tr": "intāj", "en": "output, production", "msa": "إِنْتَاج"},
+        {"x": "إِنْتاجي / إِنْتاجِيّة", "tr": "intāji / intājiyye", "en": "productive (m / f)", "msa": "إِنْتَاجِيّ"},
+        {"x": "مُرونة", "tr": "murūne", "en": "flexibility", "msa": "مُرُونَة"},
+        {"x": "عُزْلة", "tr": "ʕuzle", "en": "isolation", "msa": "عُزْلَة"},
+        {"x": "انْضِباط", "tr": "inḍibāṭ", "en": "discipline", "msa": "اِنْضِبَاط"},
+        {"x": "إِشْراف", "tr": "ishrāf", "en": "supervision", "msa": "إِشْرَاف"},
+        {"x": "فَوْضى", "tr": "fawḍa", "en": "mess, chaos", "msa": "فَوْضَى"},
+        {"x": "تَوْفير", "tr": "tawfīr", "en": "saving", "msa": "تَوْفِير"},
+        {"x": "وَفَّر، بِوَفِّر", "tr": "waffar, biwaffir", "en": "to save (money, time)", "msa": "وَفَّرَ"},
+        {"x": "بيئة", "tr": "bīʔa", "en": "environment, surroundings", "msa": "بِيئَة"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Although: maʕ inn"},
+        {"t": "p", "html": "<b>مَع إِنّ</b> (maʕ inn) + a sentence is although. <b>إِنّ</b> takes the endings it takes after <b>قال</b>, or stays <b>إِنُّه</b> before a noun or a pronoun: <b>مَع إِنّْها تَعْبانة</b> and <b>مَع إِنُّه هِيِّ تَعْبانة</b> are both right."},
+        {
+          "t": "table",
+          "head": ["Arabic", "Latin", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["مَع إِنّي", "maʕ inni", "although I"],
+            ["مَع إِنَّك", "maʕ innak", "although you (to a man)"],
+            ["مَع إِنِّك", "maʕ innik", "although you (to a woman)"],
+            ["مَع إِنُّه", "maʕ inno", "although he; although"],
+            ["مَع إِنّْها", "maʕ innha", "although she"],
+            ["مَع إِنّْهُم", "maʕ innhum", "although they"]
+          ]
+        },
+        {
+          "t": "ex",
+          "items": [
+            {"x": "مَع إِنُّه الشُّغْل مِن الْبيت مُريح، بَشْتاق لَلزُّمَلا.", "tr": "maʕ inno ish-shughl min il-bēt murīḥ, bashtāʔ laz-zumala.", "en": "Although working from home is comfortable, I miss my colleagues."},
+            {"x": "مَع إِنّْها تَعْبانة، كَمَّلَت الشُّغْل.", "tr": "maʕ innha taʕbāne, kammalat ish-shughl.", "en": "Although she's tired, she carried on working."},
+            {"x": "بِالرَّغْم مِن الزَّحْمة، وْصِلْت بَكّير.", "tr": "bir-raghm min iz-zaḥme, wṣilt bakkīr.", "en": "In spite of the traffic, I arrived early."}
+          ]
+        },
+        {"t": "p", "html": "<b>بِالرَّغْم مِن</b> (bir-raghm min) + a noun is in spite of. It sounds a little careful; <b>مَع إِنّ</b> is the everyday one."},
+        {"t": "h", "text": "Even if: ḥatta law"},
+        {"t": "p", "html": "<b>حَتّى لَو</b> + the past is even if, for what may happen: a past form with a future meaning, as after <b>إِذا</b>. For what is not so, <b>حَتّى لَو</b> takes <b>كان</b> and the other half takes <b>كان</b> too."},
+        {
+          "t": "ex",
+          "items": [
+            {"x": "حَتّى لَو دَفَعولي أَكْتَر، ما بَشْتْغِل مِن الْبيت كُلّ الْأُسْبوع.", "tr": "ḥatta law dafaʕūli aktar, mā bashtghil min il-bēt kull il-ʔusbūʕ.", "en": "Even if they paid me more, I wouldn't work from home all week."},
+            {"x": "حَتّى لَو كُنْت غَني، كان اشْتَغَلْت.", "tr": "ḥatta law kunt ghani, kān ishtaghalt.", "en": "Even if I'd been rich, I would still have worked."}
+          ]
+        },
+        {"t": "list", "items": ["<b>إِذا</b> (iza): if, for what may happen", "<b>لَو</b> (law): if, for what is not so", "<b>حَتّى لَو</b> (ḥatta law): even if"]},
+        {"t": "h", "text": "Either ... or: yā ... yā"},
+        {"t": "p", "html": "<b>يا ... يا ...</b> is either ... or, before any verb form or noun; the second half takes <b>يا</b> too. <b>يا هيك يا هيك</b> is it's one or the other. <b>أَو</b> (aw) is or in statements and lists; <b>وِلّا</b> (willa) is or in questions."},
+        {
+          "t": "ex",
+          "items": [
+            {"x": "يا بِنِشْتْغِل مِن الْبيت يا بِنيجي كُلّ يوم، ما في إِشي بِالنُّصّ.", "tr": "yā binishtghil min il-bēt yā binīji kull yōm, mā fī ishi bin-nuṣṣ.", "en": "Either we work from home or we come in every day; there's nothing in between."},
+            {"x": "بَشْتْغِل مِن الْبيت يومين أَو تْلاتة بِالْأُسْبوع.", "tr": "bashtghil min il-bēt yōmēn aw tlāte bil-ʔusbūʕ.", "en": "I work from home two or three days a week."},
+            {"x": "بِالْبيت وِلّا بِالْمَكْتَب؟", "tr": "bil-bēt willa bil-maktab?", "en": "At home or at the office?"}
+          ]
+        },
+        {"t": "h", "text": "Not only ... but also; anyway"},
+        {"t": "p", "html": "<b>مِش بَسّ ... كَمان ...</b> is not only ... but also. <b>عَلى كُلّ حال</b> (ʕala kull ḥāl), anyway, in any case, leaves a point and moves on."},
+        {
+          "t": "ex",
+          "items": [
+            {"x": "مِش بَسّ بِتْوَفِّر مَصاري، كَمان بِتْوَفِّر وَقْت.", "tr": "mish bass bitwaffir maṣāri, kamān bitwaffir waʔt.", "en": "Not only does it save money, it also saves time."},
+            {"x": "عَلى كُلّ حال، خَلّينا نْشوف.", "tr": "ʕala kull ḥāl, khallīna nshūf.", "en": "Anyway, let's see."}
+          ]
+        },
+        {"t": "h", "text": "Working from home"},
+        {"t": "list", "items": ["<b>الشُّغْل مِن الْبيت</b> (ish-shughl min il-bēt): working from home, with the article", "<b>عَن بُعْد</b> (ʕan buʕd): remotely: <b>اجْتِماع عَن بُعْد</b>, a meeting on screen", "<b>الْمُواصَلات</b> (il-muwāṣalāt): the commute, getting to work", "<b>تَرْكيز</b> (tarkīz): concentration; <b>انْضِباط</b> (inḍibāṭ): discipline; <b>إِشْراف</b> (ishrāf): supervision", "<b>إِنْتاج</b> / <b>إِنْتاجي</b> (intāj / intāji): output / productive", "<b>مُرونة</b> (murūne): flexibility; <b>عُزْلة</b> (ʕuzle): isolation; <b>فَوْضى</b> (fawḍa): mess", "<b>تَوْفير</b> / <b>وَفَّر</b> (tawfīr / waffar): saving / to save", "<b>بيئِة شُغْل</b> (bīʔit shughl): a place to work, working surroundings"]},
+        {"t": "note", "html": "<b>شُغْل مِن بيت</b> is wrong for working from home: <b>الشُّغْل مِن الْبيت</b>.<br><b>حَتّى لَو بِدْفَعولي</b> is wrong for even if they pay me: <b>حَتّى لَو دَفَعولي</b>.<br><b>يا ... أَو</b> is wrong for either ... or: <b>يا ... يا</b>.<br><b>رَغْمَ أَنَّ</b> is Standard Arabic: <b>مَع إِنّ</b>."}
+      ],
+      "rules": ["مَع إِنّ + a sentence: although; بِالرَّغْم مِن + a noun: in spite of", "حَتّى لَو + the past: even if (it may happen); حَتّى لَو كان ... كان: for what is not so", "يا ... يا: either ... or; يا هيك يا هيك: one or the other", "أَو in statements, وِلّا in questions", "مِش بَسّ ... كَمان: not only ... but also; عَلى كُلّ حال: anyway"],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say? What does it mean?",
+          "items": [
+            {"q": "Although I'm tired, I'll come. (a woman speaking)", "options": ["مَع تَعْبانة، رَح آجي.", "مَع إِنّي تَعْبان، رَح آجي.", "مَع إِنّي تَعْبانة، رَح آجي."], "optionsTr": ["maʕ taʕbāne, raḥ āji.", "maʕ inni taʕbān, raḥ āji.", "maʕ inni taʕbāne, raḥ āji."], "answer": 2, "why": "maʕ inn + a sentence; a woman: taʕbāne."},
+            {"q": "بِتْرِك عَمّان إِذا دَفَعولُه أَكْتَر؟", "qTr": "bitrik ʕammān iza dafaʕūlo aktar?", "en": "Would he leave Amman if they paid him more?", "x": "حَتّى لَو دَفَعولي الضِّعْف، ما بَتْرِك عَمّان.", "tr": "ḥatta law dafaʕūli iḍ-ḍiʕf, mā batrik ʕammān.", "options": ["آه، إِذا الضِّعْف.", "لا، حَتّى لَو الضِّعْف.", "ما بِعْرِف لِسّا."], "optionsTr": ["ā, iza iḍ-ḍiʕf.", "lā, ḥatta law iḍ-ḍiʕf.", "mā biʕrif lissa."], "optionsEn": ["Yes, if it's double.", "No, not even for double.", "He doesn't know yet."], "answer": 1, "why": "ḥatta law = even if."},
+            {"q": "Either we work from home or we come in every day.", "options": ["يا بِنِشْتْغِل مِن الْبيت أَو بِنيجي كُلّ يوم.", "يا بِنِشْتْغِل مِن الْبيت يا بِنيجي كُلّ يوم.", "أَو بِنِشْتْغِل مِن الْبيت أَو بِنيجي كُلّ يوم."], "optionsTr": ["yā binishtghil min il-bēt aw binīji kull yōm.", "yā binishtghil min il-bēt yā binīji kull yōm.", "aw binishtghil min il-bēt aw binīji kull yōm."], "answer": 1, "why": "Either ... or: yā ... yā."},
+            {"q": "شو بِتْوَفِّر؟", "qTr": "shū bitwaffir?", "en": "What does it save?", "x": "مِش بَسّ بِتْوَفِّر مَصاري، كَمان بِتْوَفِّر وَقْت.", "tr": "mish bass bitwaffir maṣāri, kamān bitwaffir waʔt.", "options": ["مَصاري بَسّ", "وَقْت بَسّ", "مَصاري وْوَقْت"], "optionsTr": ["maṣāri bass", "waʔt bass", "maṣāri w-waʔt"], "optionsEn": ["only money", "only time", "money and time"], "answer": 2, "why": "mish bass ... kamān = not only ... but also."},
+            {"q": "In spite of the traffic, I arrived early.", "options": ["بِالرَّغْم مِن الزَّحْمة، وْصِلْت بَكّير.", "بِالرَّغْم الزَّحْمة، وْصِلْت بَكّير.", "حَتّى لَو الزَّحْمة، وْصِلْت بَكّير."], "optionsTr": ["bir-raghm min iz-zaḥme, wṣilt bakkīr.", "bir-raghm iz-zaḥme, wṣilt bakkīr.", "ḥatta law iz-zaḥme, wṣilt bakkīr."], "answer": 0, "why": "In spite of: bir-raghm min + a noun."},
+            {"q": "شو قَصْدُه بِـ«يا هيك يا هيك»؟", "qTr": "shū ʔaṣdo bi-«yā hēk yā hēk»?", "en": "What does he mean by «yā hēk yā hēk»?", "x": "يا بِنِجْتْمِع عَالشّاشة يا بِنِجْتْمِع بِالْمَكْتَب. يا هيك يا هيك.", "tr": "yā binijtmiʕ ʕash-shāshe yā binijtmiʕ bil-maktab. yā hēk yā hēk.", "options": ["بِدُّه الِاتْنين مَع بَعْض.", "لازِم نِخْتار وَحْدة مِن الِاتْنين.", "الِاتْنين مِش مُهِمّين."], "optionsTr": ["biddo il-itnēn maʕ baʕḍ.", "lāzim nikhtār waḥde min il-itnēn.", "il-itnēn mish muhimmīn."], "optionsEn": ["He wants both together.", "We have to choose one of the two.", "Neither matters."], "answer": 1, "why": "yā hēk yā hēk = it's one or the other."},
+            {"q": "Anyway, let's see.", "options": ["بِكُلّ حال، خَلّينا نْشوف.", "عَلى كُلّ حال، خَلّينا بِنْشوف.", "عَلى كُلّ حال، خَلّينا نْشوف."], "optionsTr": ["bi-kull ḥāl, khallīna nshūf.", "ʕala kull ḥāl, khallīna binshūf.", "ʕala kull ḥāl, khallīna nshūf."], "answer": 2, "why": "ʕala kull ḥāl; after khallīna, no b-."},
+            {"q": "بيتُه قَريب مِن الْمَكْتَب؟", "qTr": "bēto ʔarīb min il-maktab?", "en": "Is his home near the office?", "x": "مَع إِنُّه بيتُه بْعيد، بيجي أَوَّل واحَد عَالْمَكْتَب.", "tr": "maʕ inno bēto bʕīd, bīji awwal wāḥad ʕal-maktab.", "options": ["لا، بْعيد، بَسّ بيجي بَكّير.", "آه، وْعَشان هيك بيجي بَكّير.", "لا، وْعَشان هيك بيجي مِتْأَخِّر."], "optionsTr": ["lā, bʕīd, bass bīji bakkīr.", "ā, w-ʕashān hēk bīji bakkīr.", "lā, w-ʕashān hēk bīji mitʔakhkhir."], "optionsEn": ["No, it's far, but he comes early.", "Yes, and that's why he comes early.", "No, and that's why he comes late."], "answer": 0, "why": "maʕ inn = although: far, and yet first."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the word",
+          "help": "Put in the word the English needs.",
+          "items": [
+            {"q": "___ إِنّي ساكْنة جَنْب الْمَكْتَب، بِحِبّ أَشْتْغِل مِن الْبيت.", "qTr": "___ inni sākne janb il-maktab, baḥibb ashtghil min il-bēt.", "x": "مَع", "tr": "maʕ", "en": "Although I live next to the office, I like working from home. (a woman speaking)", "why": "Although: maʕ inn."},
+            {"q": "حَتّى ___ دَفَعولي أَكْتَر، ما بَتْرِك الِاسْتودْيو.", "qTr": "ḥatta ___ dafaʕūli aktar, mā batrik il-istūdyo.", "x": "لَو", "tr": "law", "en": "Even if they paid me more, I wouldn't leave the studio.", "why": "Even if: ḥatta law."},
+            {"q": "يا بِنيجي كُلّْنا، ___ ما حَدا بيجي.", "qTr": "yā binīji kullna, ___ mā ḥada bīji.", "x": "يا", "tr": "yā", "en": "Either we all come, or nobody comes.", "why": "The second half takes yā too."},
+            {"q": "بَشْتْغِل مِن الْبيت يوم ___ يومين بِالْأُسْبوع.", "qTr": "bashtghil min il-bēt yōm ___ yōmēn bil-ʔusbūʕ.", "x": "أَو", "tr": "aw", "en": "I work from home one or two days a week.", "why": "Or in a statement: aw."},
+            {"q": "بِالْبيت ما في ___، دايْما في حَدا بِحْكي.", "qTr": "bil-bēt mā fī ___, dāyman fī ḥada biḥki.", "x": "تَرْكيز", "tr": "tarkīz", "en": "At home there's no concentration; there's always someone talking.", "why": "Concentration: tarkīz."},
+            {"q": "الْمُواصَلات غالْية، وِالشُّغْل مِن الْبيت ___ مَصاري.", "qTr": "il-muwāṣalāt ghālye, w-ish-shughl min il-bēt ___ maṣāri.", "x": "بِوَفِّر", "tr": "biwaffir", "en": "The commute is expensive, and working from home saves money.", "why": "It saves: biwaffir."},
+            {"q": "الِاجْتِماع الْيوم ___، كُلّ واحَد مِن بيتُه.", "qTr": "il-ijtimāʕ il-yōm ___, kull wāḥad min bēto.", "x": "عَن بُعْد", "tr": "ʕan buʕd", "en": "Today's meeting is remote, everyone from their own home.", "why": "Remotely: ʕan buʕd."},
+            {"q": "بِالْبيت بِدَّك ___: ما حَدا بِشوفَك إِذا نِمْت لَلضُّهْر.", "qTr": "bil-bēt biddak ___: mā ḥada bishūfak iza nimt laḍ-ḍuhr.", "x": "انْضِباط", "tr": "inḍibāṭ", "en": "At home you need discipline: nobody sees you if you sleep till noon.", "why": "Discipline: inḍibāṭ."}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "Although she's tired, she carried on working.", "x": "مَع إِنّْها تَعْبانة، كَمَّلَت الشُّغْل.", "tr": "maʕ innha taʕbāne, kammalat ish-shughl.", "alts": ["مَع إِنُّه هِيِّ تَعْبانة، كَمَّلَت الشُّغْل.", "مَع إِنّْها تَعْبانة، كَمَّلَت شُغِلْها."], "altsTr": ["maʕ inno hiyye taʕbāne, kammalat ish-shughl.", "maʕ innha taʕbāne, kammalat shughilha."], "why": "maʕ innha + the rest of the sentence."},
+            {"en": "Even if it rains, we'll come.", "x": "حَتّى لَو شَتَّت، رَح نيجي.", "tr": "ḥatta law shattat, raḥ nīji.", "alts": ["حَتّى لَو شَتَّت، بِنيجي."], "altsTr": ["ḥatta law shattat, binīji."], "why": "ḥatta law + the past for what may happen."},
+            {"en": "Either you come with us or you stay at home. (to a man)", "x": "يا بِتيجي مَعْنا يا بِتْضَلّ بِالْبيت.", "tr": "yā bitīji maʕna yā bitḍall bil-bēt.", "why": "yā ... yā."},
+            {"en": "Not only is the commute long, it's also expensive.", "x": "مِش بَسّ الْمُواصَلات طَويلة، كَمان غالْية.", "tr": "mish bass il-muwāṣalāt ṭawīle, kamān ghālye.", "why": "mish bass ... kamān."},
+            {"en": "In spite of the noise, my concentration is good.", "x": "بِالرَّغْم مِن الْإِزْعاج، تَرْكيزي مْنيح.", "tr": "bir-raghm min il-ʔizʕāj, tarkīzi mnīḥ.", "alts": ["مَع إِنّ في إِزْعاج، تَرْكيزي مْنيح."], "altsTr": ["maʕ inn fī izʕāj, tarkīzi mnīḥ."], "why": "bir-raghm min + a noun."},
+            {"en": "We have a remote meeting tomorrow.", "x": "عِنّا اجْتِماع عَن بُعْد بُكْرة.", "tr": "ʕinna ijtimāʕ ʕan buʕd bukra.", "alts": ["بُكْرة عِنّا اجْتِماع عَن بُعْد."], "altsTr": ["bukra ʕinna ijtimāʕ ʕan buʕd."], "why": "Remotely: ʕan buʕd."},
+            {"en": "Anyway, it's one or the other.", "x": "عَلى كُلّ حال، يا هيك يا هيك.", "tr": "ʕala kull ḥāl, yā hēk yā hēk.", "why": "ʕala kull ḥāl; yā hēk yā hēk."},
+            {"en": "Working from home needs discipline.", "x": "الشُّغْل مِن الْبيت بِدُّه انْضِباط.", "tr": "ish-shughl min il-bēt biddo inḍibāṭ.", "alts": ["الشُّغْل مِن الْبيت بِحْتاج انْضِباط."], "altsTr": ["ish-shughl min il-bēt biḥtāj inḍibāṭ."], "why": "With the article: ish-shughl min il-bēt."}
+          ]
+        },
+        {
+          "kind": "match",
+          "title": "Match",
+          "items": [
+            {"x": "مُرونة", "tr": "murūne", "en": "flexibility"},
+            {"x": "عُزْلة", "tr": "ʕuzle", "en": "isolation"},
+            {"x": "فَوْضى", "tr": "fawḍa", "en": "mess"},
+            {"x": "إِشْراف", "tr": "ishrāf", "en": "supervision"},
+            {"x": "بيئة", "tr": "bīʔa", "en": "surroundings"},
+            {"x": "إِنْتاج", "tr": "intāj", "en": "output"}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {"prompt": "Write three or four sentences about working from home or from an office: one with maʕ inn, one with ḥatta law, and one with yā ... yā.", "checks": [{"label": "although: maʕ inn", "type": "contains", "any": ["إِنّ", "إِنُّه", "إِنّي", "إِنّْها", "إِنَّك", "إِنِّك"]}, {"label": "even if: ḥatta law", "type": "contains", "any": ["حَتّى"]}, {"label": "either or: yā ... yā", "type": "contains", "any": ["يا"]}, {"label": "three sentences", "type": "minSentences", "n": 3}], "model": "مَع إِنُّه الشُّغْل مِن الْبيت بِوَفِّر وَقْت، بَشْتاق لَلنّاس. حَتّى لَو دَفَعولي أَكْتَر، ما بَقْعُد بِالْبيت كُلّ الْأُسْبوع. يا بَطْلَع مِن الْبيت كُلّ يوم، يا بَزْهَق. عَلى كُلّ حال، يومين بِالْبيت مْنيح.", "modelTr": "maʕ inno ish-shughl min il-bēt biwaffir waʔt, bashtāʔ lan-nās. ḥatta law dafaʕūli aktar, mā baʔʕud bil-bēt kull il-ʔusbūʕ. yā baṭlaʕ min il-bēt kull yōm, yā bazhaʔ. ʕala kull ḥāl, yōmēn bil-bēt mnīḥ."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-01-l3",
+      "title": "Giving way and meeting halfway",
+      "canDo": "Concede a point, offer to give something up, agree on a compromise and sum up the deal.",
+      "intro": "Conceding a point, mustaʕidd and tnāzal ʕan, proposing a compromise and naming the sides, ittafaʔ maʕ and ʕala, ikhtalaf, a difference against a dispute, and summing up with yaʕni.",
+      "words": [
+        {"x": "اتَّفَق، بِتَّفِق", "tr": "ittafaʔ, bittafiʔ", "en": "to agree (maʕ: with someone; ʕala: on something)", "msa": "اِتَّفَقَ"},
+        {"x": "اتِّفاق", "tr": "ittifāʔ", "en": "agreement, deal", "msa": "اِتِّفَاق"},
+        {"x": "اخْتَلَف، بِخْتْلِف", "tr": "ikhtalaf, bikhtlif", "en": "to disagree, to differ (maʕ: with)", "msa": "اِخْتَلَفَ"},
+        {"x": "اخْتِلاف", "tr": "ikhtilāf", "en": "difference (of opinion)", "msa": "اِخْتِلَاف"},
+        {"x": "خِلاف", "tr": "khilāf", "en": "disagreement, dispute", "msa": "خِلَاف"},
+        {"x": "تْنازَل، بِتْنازَل", "tr": "tnāzal, bitnāzal", "en": "to give up, to concede (ʕan: something)", "msa": "تَنَازَلَ"},
+        {"x": "حَلّ وَسَط", "tr": "ḥall wasaṭ", "en": "compromise", "msa": "حَلّ وَسَط"},
+        {"x": "طَرَف / أَطْراف", "tr": "ṭaraf / aṭrāf", "en": "side, party / sides", "msa": "طَرَف"},
+        {"x": "مُسْتَعِدّ / مُسْتَعِدّة", "tr": "mustaʕidd / mustaʕidde", "en": "willing, ready (m / f)", "msa": "مُسْتَعِدّ"},
+        {"x": "مُبَرِّر", "tr": "mubarrir", "en": "justification", "msa": "مُبَرِّر"},
+        {"x": "مِتْحَيِّز / مِتْحَيّْزة", "tr": "mitḥayyiz / mitḥayyze", "en": "biased (m / f)", "msa": "مُتَحَيِّز"},
+        {"x": "تَسْوِيّة", "tr": "taswiyye", "en": "settlement", "msa": "تَسْوِيَة"}
+      ],
+      "blocks": [
+        {"t": "h", "text": "Conceding a point"},
+        {"t": "p", "html": "To agree with one point and keep the rest, say <b>مَعَك حَقّ بِهاي</b> (maʕak ḥaʔʔ bi-hāy), you're right about that, then <b>بَسّ ...</b>. To a woman <b>مَعِك</b>, to more than one <b>مَعْكُم</b>. The point itself takes <b>بِـ</b>: <b>مَعِك حَقّ بِالْمَصاري</b>, you're right about the money."},
+        {
+          "t": "ex",
+          "items": [
+            {"x": "مَعِك حَقّ بِهاي، بَسّ الْمَصاري مِش كُلّ إِشي.", "tr": "maʕik ḥaʔʔ bi-hāy, bass il-maṣāri mish kull ishi.", "en": "You're right about that, but money isn't everything. (to a woman)"},
+            {"x": "مَعْكُم حَقّ بِالطَّريق، بَسّ الْمَكْتَب فيه ناس.", "tr": "maʕkum ḥaʔʔ biṭ-ṭarīʔ, bass il-maktab fīh nās.", "en": "You're right about the journey, but the office has people in it. (to more than one)"}
+          ]
+        },
+        {"t": "h", "text": "Willing to give something up"},
+        {"t": "p", "html": "<b>مُسْتَعِدّ</b> + the bare present is willing to: <b>مُسْتَعِدّة</b> for a woman, <b>مُسْتَعِدّين</b> for more than one. <b>تْنازَل عَن</b> + a noun or the bare present is to give up something."},
+        {
+          "t": "table",
+          "head": ["Arabic", "Latin", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["أَنا مُسْتَعِدّ أَتْنازَل عَن يوم.", "ana mustaʕidd atnāzal ʕan yōm.", "I'm willing to give up a day. (a man)"],
+            ["أَنا مُسْتَعِدّة أَتْنازَل عَن يوم.", "ana mustaʕidde atnāzal ʕan yōm.", "I'm willing to give up a day. (a woman)"],
+            ["إِحْنا مُسْتَعِدّين نيجي التَّلاتا.", "iḥna mustaʕiddīn nīji it-talāta.", "We're willing to come in on Tuesday."],
+            ["تْنازَلْت عَن الْيوم التّاني.", "tnāzalt ʕan il-yōm it-tāni.", "I gave up the second day."],
+            ["تْنازَلَت عَن الْأَرْبِعا.", "tnāzalat ʕan il-ʔarbiʕa.", "She gave up Wednesday."],
+            ["بِتِتْنازَلي عَن يوم؟", "bititnāzali ʕan yōm?", "Will you give up a day? (to a woman)"]
+          ]
+        },
+        {"t": "h", "text": "Proposing, and naming the sides"},
+        {"t": "list", "items": ["<b>خَلّينا نْلاقي حَلّ وَسَط</b> (khallīna nlāʔi ḥall wasaṭ): let's find a compromise", "<b>شو رَأْيَك لَو ...</b> (shū raʔyak law ...): what do you think if ...", "<b>الطَّرَف التّاني</b> (iṭ-ṭaraf it-tāni): the other side; <b>الطَّرَفين</b>: both sides; <b>الْأَطْراف</b>: the parties", "<b>الْمَصْلَحة الْعامّة</b> (il-maṣlaḥa il-ʕāmme): the common good", "<b>تَسْوِيّة</b> (taswiyye): a settlement, in work and money talk"]},
+        {"t": "h", "text": "Agree with, agree on"},
+        {"t": "p", "html": "<b>اتَّفَق مَع</b> is to agree with someone; <b>اتَّفَق عَلى</b> is to agree on something; <b>اتَّفَقوا إِنّ ...</b> is they agreed that .... The deal is <b>اتِّفاق</b>: <b>هاد اتِّفاقْنا</b>. <b>اخْتَلَف مَع</b> is to disagree with someone. <b>اخْتِلاف</b> is a difference of opinion; <b>خِلاف</b> is a dispute."},
+        {
+          "t": "table",
+          "head": ["Arabic", "Latin", "English"],
+          "targetCols": [0],
+          "rows": [
+            ["اتَّفَقْت مَعَك.", "ittafaʔt maʕak.", "I agreed with you. (to a man)"],
+            ["اتَّفَقْنا عَلى يومين مِن الْبيت.", "ittafaʔna ʕala yōmēn min il-bēt.", "We agreed on two days from home."],
+            ["اتَّفَقوا إِنُّه الِاجْتِماع عَن بُعْد.", "ittafaʔu inno il-ijtimāʕ ʕan buʕd.", "They agreed that the meeting would be remote."],
+            ["اخْتَلَفْت مَعُه بِنُقْطة زْغيرة.", "ikhtalaft maʕo bi-nuʔṭa zghīre.", "I disagreed with him on a small point."],
+            ["في بينّا اخْتِلاف، بَسّ مِش خِلاف.", "fī bēnna ikhtilāf, bass mish khilāf.", "We have a difference of opinion, not a dispute."]
+          ]
+        },
+        {"t": "h", "text": "Justified, biased; sealing the deal"},
+        {"t": "p", "html": "<b>مُبَرِّر</b> (mubarrir) is a justification: <b>شو الْمُبَرِّر؟</b>, what's the justification? <b>مِتْحَيِّز لَـ</b> is biased towards someone: <b>إِنْتَ مِتْحَيِّز لَأُخْتَك!</b> In talk, a judge who is not fair is often just <b>مِش مَوْضوعي</b>. To close, sum up with <b>يَعْني</b>: <b>يَعْني اتَّفَقْنا؟</b>, so we're agreed? The answer is the same word: <b>اتَّفَقْنا</b>."},
+        {"t": "note", "html": "<b>اتَّفَقْت عَليك</b> is wrong for I agreed with you: <b>اتَّفَقْت مَعَك</b>.<br><b>تْنازَلْت الْيوم</b> is wrong for I gave up the day: <b>تْنازَلْت عَن الْيوم</b>.<br><b>مُسْتَعِدّ بَشْتْغِل</b> is wrong for I'm willing to work: <b>مُسْتَعِدّ أَشْتْغِل</b>."}
+      ],
+      "rules": ["مَعَك حَقّ بِهاي، بَسّ ...: you're right about that, but ...", "مُسْتَعِدّ + the bare present; تْنازَل عَن + a noun", "اتَّفَق مَع someone, عَلى something; اتِّفاق: a deal", "اخْتِلاف: a difference of opinion; خِلاف: a dispute", "يَعْني اتَّفَقْنا؟ اتَّفَقْنا: so we're agreed? Agreed."],
+      "sets": [
+        {
+          "kind": "choose",
+          "title": "What do you say? What does it mean?",
+          "items": [
+            {"q": "You're right about that, but ... (to a woman)", "options": ["مَعَك حَقّ بِهاي، بَسّ ...", "مَعِك حَقّ عَلى هاي، بَسّ ...", "مَعِك حَقّ بِهاي، بَسّ ..."], "optionsTr": ["maʕak ḥaʔʔ bi-hāy, bass ...", "maʕik ḥaʔʔ ʕala hāy, bass ...", "maʕik ḥaʔʔ bi-hāy, bass ..."], "answer": 2, "why": "To a woman: maʕik; the point takes bi-."},
+            {"q": "قَدّيش مُسْتَعِدّ يِتْنازَل؟", "qTr": "ʔaddēsh mustaʕidd yitnāzal?", "en": "How much is he willing to give up?", "x": "أَنا مُسْتَعِدّ أَتْنازَل عَن يوم، بَسّ مِش عَن يومين.", "tr": "ana mustaʕidd atnāzal ʕan yōm, bass mish ʕan yōmēn.", "options": ["عَن يومين", "عَن يوم واحَد", "وَلا يوم"], "optionsTr": ["ʕan yōmēn", "ʕan yōm wāḥad", "wala yōm"], "optionsEn": ["two days", "one day", "not a single day"], "answer": 1, "why": "atnāzal ʕan yōm = give up one day."},
+            {"q": "We agreed on two days from home.", "options": ["اتَّفَقْنا عَلى يومين مِن الْبيت.", "اتَّفَقْنا مَع يومين مِن الْبيت.", "اتَّفَقْنا بِيومين مِن الْبيت."], "optionsTr": ["ittafaʔna ʕala yōmēn min il-bēt.", "ittafaʔna maʕ yōmēn min il-bēt.", "ittafaʔna bi-yōmēn min il-bēt."], "answer": 0, "why": "Agree on something: ittafaʔ ʕala."},
+            {"q": "هُمِّ زَعْلانين مِن بَعْض؟", "qTr": "humme zaʕlānīn min baʕḍ?", "en": "Are they cross with each other?", "x": "في بينّا اخْتِلاف، بَسّ مِش خِلاف.", "tr": "fī bēnna ikhtilāf, bass mish khilāf.", "options": ["آه، وْما بِحْكوا مَع بَعْض.", "لا، رَأْيْهُم واحَد بِكُلّ إِشي.", "لا، بَسّ رَأْيْهُم مِش واحَد."], "optionsTr": ["ā, w-mā biḥku maʕ baʕḍ.", "lā, raʔyhum wāḥad bi-kull ishi.", "lā, bass raʔyhum mish wāḥad."], "optionsEn": ["Yes, and they don't talk to each other.", "No, they agree on everything.", "No, but they don't think the same."], "answer": 2, "why": "ikhtilāf = a difference of opinion; khilāf = a dispute."},
+            {"q": "Let's find a compromise.", "options": ["خَلّينا بِنْلاقي حَلّ وَسَط.", "خَلّينا نْلاقي حَلّ وَسَط.", "خَلّينا نْلاقي حَلّ بِالْوَسَط."], "optionsTr": ["khallīna binlāʔi ḥall wasaṭ.", "khallīna nlāʔi ḥall wasaṭ.", "khallīna nlāʔi ḥall bil-wasaṭ."], "answer": 1, "why": "After khallīna, no b-; a compromise: ḥall wasaṭ."},
+            {"q": "شو قَصْدُه؟", "qTr": "shū ʔaṣdo?", "en": "What does he mean?", "x": "يا هالة، إِنْتي مِتْحَيّْزة لَأَخوكي!", "tr": "yā Hāla, inti mitḥayyze la-ʔakhūki!", "options": ["إِنّْها زَعْلانة مِن أَخوها.", "إِنّْها مِش مَوْضوعِيّة، لَأِنُّه أَخوها.", "إِنّْها بِتْشوف أَخوها كُلّ يوم."], "optionsTr": ["innha zaʕlāne min akhūha.", "innha mish mawḍūʕiyye, laʔinno akhūha.", "innha bitshūf akhūha kull yōm."], "optionsEn": ["That she's cross with her brother.", "That she isn't fair, because he's her brother.", "That she sees her brother every day."], "answer": 1, "why": "mitḥayyze la- = biased towards."},
+            {"q": "I gave up the second day.", "options": ["تْنازَلْت الْيوم التّاني.", "تْنازَلْت لَلْيوم التّاني.", "تْنازَلْت عَن الْيوم التّاني."], "optionsTr": ["tnāzalt il-yōm it-tāni.", "tnāzalt lal-yōm it-tāni.", "tnāzalt ʕan il-yōm it-tāni."], "answer": 2, "why": "tnāzal ʕan + the thing given up."},
+            {"q": "شو بِدُّه يِعْرِف؟", "qTr": "shū biddo yiʕrif?", "en": "What does he want to know?", "x": "شو الْمُبَرِّر؟ الشُّغْل ماشي مْنيح هيك.", "tr": "shū il-mubarrir? ish-shughl māshi mnīḥ hēk.", "options": ["ليش بِدّْهُم يْغَيّْروا إِشي ماشي مْنيح.", "إيمْتى بِبَلِّش الشُّغْل.", "مين رَح يِشْتْغِل مِن الْبيت."], "optionsTr": ["lēsh biddhum yghayyru ishi māshi mnīḥ.", "ēmta biballish ish-shughl.", "mīn raḥ yishtghil min il-bēt."], "optionsEn": ["Why they want to change something that works well.", "When the work starts.", "Who will work from home."], "answer": 0, "why": "il-mubarrir = the justification."}
+          ]
+        },
+        {
+          "kind": "gap",
+          "title": "Put in the word",
+          "help": "Put in the word the English needs.",
+          "items": [
+            {"q": "اتَّفَقْت ___ مُدير الْقِسِم.", "qTr": "ittafaʔt ___ mudīr il-ʔisim.", "x": "مَع", "tr": "maʕ", "en": "I agreed with the head of department.", "why": "Agree with someone: maʕ."},
+            {"q": "اتَّفَقْنا ___ يوم الْأَحَد.", "qTr": "ittafaʔna ___ yōm il-ʔaḥad.", "x": "عَلى", "tr": "ʕala", "en": "We agreed on Sunday.", "why": "Agree on something: ʕala."},
+            {"q": "أَنا ___ أَتْنازَل عَن يوم.", "qTr": "ana ___ atnāzal ʕan yōm.", "x": "مُسْتَعِدّة", "tr": "mustaʕidde", "en": "I'm willing to give up a day. (a woman speaking)", "why": "A woman: mustaʕidde."},
+            {"q": "تْنازَلْت ___ الْيوم التّاني.", "qTr": "tnāzalt ___ il-yōm it-tāni.", "x": "عَن", "tr": "ʕan", "en": "I gave up the second day.", "why": "tnāzal ʕan."},
+            {"q": "خَلّينا نْلاقي حَلّ ___.", "qTr": "khallīna nlāʔi ḥall ___.", "x": "وَسَط", "tr": "wasaṭ", "en": "Let's find a compromise.", "why": "A compromise: ḥall wasaṭ."},
+            {"q": "الطَّرَف ___ ما وافَق.", "qTr": "iṭ-ṭaraf ___ mā wāfaʔ.", "x": "التّاني", "tr": "it-tāni", "en": "The other side didn't agree.", "why": "The other side: iṭ-ṭaraf it-tāni."},
+            {"q": "هاد مِش اخْتِلاف بَسّ، هاد ___.", "qTr": "hād mish ikhtilāf bass, hād ___.", "x": "خِلاف", "tr": "khilāf", "en": "That isn't just a difference of opinion; it's a dispute.", "why": "A dispute: khilāf."},
+            {"q": "يَعْني ___؟ اتَّفَقْنا.", "qTr": "yaʕni ___? ittafaʔna.", "x": "اتَّفَقْنا", "tr": "ittafaʔna", "en": "So we're agreed? Agreed.", "why": "yaʕni ittafaʔna?"}
+          ]
+        },
+        {
+          "kind": "type",
+          "title": "Say it in Arabic",
+          "items": [
+            {"en": "You're right about that, but money isn't everything. (to a man)", "x": "مَعَك حَقّ بِهاي، بَسّ الْمَصاري مِش كُلّ إِشي.", "tr": "maʕak ḥaʔʔ bi-hāy, bass il-maṣāri mish kull ishi.", "why": "To a man: maʕak."},
+            {"en": "I'm willing to give up a day. (a man speaking)", "x": "أَنا مُسْتَعِدّ أَتْنازَل عَن يوم.", "tr": "ana mustaʕidd atnāzal ʕan yōm.", "alts": ["مُسْتَعِدّ أَتْنازَل عَن يوم."], "altsTr": ["mustaʕidd atnāzal ʕan yōm."], "why": "mustaʕidd + the bare present."},
+            {"en": "We agreed on Sunday and Monday.", "x": "اتَّفَقْنا عَلى الْأَحَد وِالْإِتْنين.", "tr": "ittafaʔna ʕala il-ʔaḥad w-il-ʔitnēn.", "why": "Agree on: ittafaʔ ʕala."},
+            {"en": "I disagreed with him on a small point.", "x": "اخْتَلَفْت مَعُه بِنُقْطة زْغيرة.", "tr": "ikhtalaft maʕo bi-nuʔṭa zghīre.", "why": "ikhtalaf maʕ."},
+            {"en": "Both sides want a compromise.", "x": "الطَّرَفين بِدّْهُم حَلّ وَسَط.", "tr": "iṭ-ṭarafēn biddhum ḥall wasaṭ.", "alts": ["الطَّرَفين بِدّْهُم يْلاقوا حَلّ وَسَط."], "altsTr": ["iṭ-ṭarafēn biddhum ylāʔu ḥall wasaṭ."], "why": "Both sides: iṭ-ṭarafēn."},
+            {"en": "What's the justification?", "x": "شو الْمُبَرِّر؟", "tr": "shū il-mubarrir?", "why": "A justification: mubarrir."},
+            {"en": "You're biased! (to a woman)", "x": "إِنْتي مِتْحَيّْزة!", "tr": "inti mitḥayyze!", "alts": ["مِتْحَيّْزة!"], "altsTr": ["mitḥayyze!"], "why": "To a woman: mitḥayyze."},
+            {"en": "So we're agreed?", "x": "يَعْني اتَّفَقْنا؟", "tr": "yaʕni ittafaʔna?", "why": "yaʕni ittafaʔna?"}
+          ]
+        },
+        {
+          "kind": "fix",
+          "title": "Back again: you, to one or more; the verb after lāzim, mumkin, mustaʕidd and khallīna",
+          "help": "One mistake in each line.",
+          "items": [
+            {"bad": "مَعَك حَقّ يا مَنار.", "badTr": "maʕak ḥaʔʔ yā Manār.", "x": "مَعِك حَقّ يا مَنار.", "tr": "maʕik ḥaʔʔ yā Manār.", "en": "You're right, Manār.", "why": "To a woman: maʕik."},
+            {"bad": "بِالنِّسْبة إِلَك يا لينا، شو أَحْسَن؟", "badTr": "bin-nisbe ilak yā Līna, shū aḥsan?", "x": "بِالنِّسْبة إِلِك يا لينا، شو أَحْسَن؟", "tr": "bin-nisbe ilik yā Līna, shū aḥsan?", "en": "What's better for you, Līna?", "why": "To a woman: ilik."},
+            {"bad": "أَقْنَعْتَك يا جَماعة؟", "badTr": "aʔnaʕtak yā jamāʕa?", "x": "أَقْنَعْتْكُم يا جَماعة؟", "tr": "aʔnaʕtkum yā jamāʕa?", "en": "Did I convince you, everyone?", "why": "To more than one: aʔnaʕtkum."},
+            {"bad": "مَعِك حَقّ يا شَباب.", "badTr": "maʕik ḥaʔʔ yā shabāb.", "x": "مَعْكُم حَقّ يا شَباب.", "tr": "maʕkum ḥaʔʔ yā shabāb.", "en": "You're right, guys.", "why": "To more than one: maʕkum."},
+            {"bad": "يا هالة، إِنْتي مِتْحَيِّز لَأَخوكي!", "badTr": "yā Hāla, inti mitḥayyiz la-ʔakhūki!", "x": "يا هالة، إِنْتي مِتْحَيّْزة لَأَخوكي!", "tr": "yā Hāla, inti mitḥayyze la-ʔakhūki!", "en": "Hāla, you're biased towards your brother!", "why": "A woman: mitḥayyze."},
+            {"bad": "لازِم بِنْلاقي حَلّ وَسَط.", "badTr": "lāzim binlāʔi ḥall wasaṭ.", "x": "لازِم نْلاقي حَلّ وَسَط.", "tr": "lāzim nlāʔi ḥall wasaṭ.", "en": "We must find a compromise.", "why": "After lāzim, no b-."},
+            {"bad": "مُمْكِن بِتِشْتِغْلي مِن الْبيت يوم الْأَحَد؟", "badTr": "mumkin bitishtighli min il-bēt yōm il-ʔaḥad?", "x": "مُمْكِن تِشْتِغْلي مِن الْبيت يوم الْأَحَد؟", "tr": "mumkin tishtighli min il-bēt yōm il-ʔaḥad?", "en": "Could you work from home on Sunday? (to a woman)", "why": "After mumkin, no b-."},
+            {"bad": "أَنا مُسْتَعِدّ بَتْنازَل عَن يوم.", "badTr": "ana mustaʕidd batnāzal ʕan yōm.", "x": "أَنا مُسْتَعِدّ أَتْنازَل عَن يوم.", "tr": "ana mustaʕidd atnāzal ʕan yōm.", "en": "I'm willing to give up a day.", "why": "After mustaʕidd, no b-."},
+            {"bad": "خَلّينا بِنْشوف شو بِقول فُؤاد.", "badTr": "khallīna binshūf shū biʔūl Fuʔād.", "x": "خَلّينا نْشوف شو بِقول فُؤاد.", "tr": "khallīna nshūf shū biʔūl Fuʔād.", "en": "Let's see what Fuʔād says.", "why": "After khallīna, no b-."},
+            {"bad": "يا جَماعة، إِنْتو مُسْتَعِدّ تيجوا يوم الْخَميس؟", "badTr": "yā jamāʕa, intu mustaʕidd tīju yōm il-khamīs?", "x": "يا جَماعة، إِنْتو مُسْتَعِدّين تيجوا يوم الْخَميس؟", "tr": "yā jamāʕa, intu mustaʕiddīn tīju yōm il-khamīs?", "en": "Everyone, are you willing to come on Thursday?", "why": "More than one: mustaʕiddīn."},
+            {"bad": "يا لينا، بِتْوَفِّر كْتير لَمّا تِشْتِغْلي مِن الْبيت؟", "badTr": "yā Līna, bitwaffir ktīr lamma tishtighli min il-bēt?", "x": "يا لينا، بِتْوَفّْري كْتير لَمّا تِشْتِغْلي مِن الْبيت؟", "tr": "yā Līna, bitwaffri ktīr lamma tishtighli min il-bēt?", "en": "Līna, do you save a lot when you work from home?", "why": "To a woman: bitwaffri."},
+            {"bad": "إِنْتي اتَّفَقْت مَع مَنار؟", "badTr": "inti ittafaʔt maʕ Manār?", "x": "إِنْتي اتَّفَقْتي مَع مَنار؟", "tr": "inti ittafaʔti maʕ Manār?", "en": "Did you agree with Manār? (to a woman)", "why": "To a woman: ittafaʔti."}
+          ]
+        },
+        {
+          "kind": "personal",
+          "title": "About you",
+          "items": [
+            {"prompt": "Write three or four sentences about a disagreement you settled: what each side wanted, what you gave up, and what you agreed on.", "checks": [{"label": "gave up: tnāzal ʕan", "type": "contains", "any": ["تْنازَلْت", "تْنازَلْنا", "تْنازَل", "تْنازَلَت", "تْنازَلوا"]}, {"label": "agreed: ittafaʔ", "type": "contains", "any": ["اتَّفَقْنا", "اتَّفَقْت", "اتَّفَقوا", "اتِّفاق"]}, {"label": "three sentences", "type": "minSentences", "n": 3}], "model": "مَرّة اخْتَلَفْت مَع أَخوي عَلى السَّيّارة. هُوِّ كان بِدُّه ياخُدْها كُلّ يوم، وْأَنا كَمان. بِالْآخِر تْنازَلْت عَن يوم الْجُمْعة، وْهُوِّ تْنازَل عَن يوم السَّبْت. اتَّفَقْنا عَلى حَلّ وَسَط، وْما صار بينّا خِلاف.", "modelTr": "marra ikhtalaft maʕ akhūy ʕala is-sayyāra. huwwe kān biddo yākhudha kull yōm, w-ʔana kamān. bil-ʔākhir tnāzalt ʕan yōm il-jumʕa, w-huwwe tnāzal ʕan yōm is-sabt. ittafaʔna ʕala ḥall wasaṭ, w-mā ṣār bēnna khilāf."}
+          ]
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "b2-01-s",
+      "title": "Two days at home",
+      "band": "B2",
+      "recap": "Season one of Line 7 ended with tape forty: a young woman laughing on the last bus of 1990, who was Umm Ṭāriq as a student. Abu Ṭāriq no longer drives; on Thursdays at seven he sits in the parked car by the station's green gate with the radio on, and Umm Ṭāriq sits beside him. Emma stayed in Amman for a second year at Duktōra Lama's clinic. The station promised a second season in the autumn, made with the listeners' calls and stories.",
+      "cast": [
+        ["Manār", "Ṭāriq's manager and the presenter of Line 7"],
+        ["Fuʔād", "the station's owner"],
+        ["Ṭāriq", "a sound engineer, who makes Line 7"],
+        ["Emma", "a physiotherapist from Bristol, with a segment of her own on Line 7"],
+        ["Jūd", "Ṭāriq and Hāla's daughter"],
+        ["Hāla", "Ṭāriq's wife, a teacher"],
+        ["Līna", "Ṭāriq's sister, a pharmacist"],
+        ["Umm Ṭāriq", "Rula, Ṭāriq's mother"],
+        ["Abu Ṭāriq", "Nabīl, Ṭāriq's father, who drove bus seven"],
+        ["Khālid's grandmother", "a caller from the north"],
+        ["Abu Khaldūn", "a caller"],
+        ["Last caller", "an old man who will not give his name"]
+      ],
+      "paras": [
+        [
+          {"x": "بِأَوَّل تِشْرين الْأَوَّل، فُؤاد، صاحِب الْمَحَطّة، حَكى مَع مَنار: الْمَحَطّة لازِم تْوَفِّر.", "tr": "bi-ʔawwal tishrīn il-ʔawwal, Fuʔād, ṣāḥib il-maḥaṭṭa, ḥaka maʕ Manār: il-maḥaṭṭa lāzim twaffir.", "en": "At the start of October, Fuʔād, the station's owner, had a word with Manār: the station has to save money."},
+          {"x": "تاني يوم الصُّبْح، مَنار كَتْبَت خُطّة بِمَجْموعِة خَطّ سَبْعة:", "tr": "tāni yōm iṣ-ṣubḥ, Manār katbat khuṭṭa bi-majmūʕit khaṭṭ sabʕa:", "en": "The next morning, Manār wrote a plan in the Line 7 group:"},
+          {"x": "«التَّحْضير مِن الْبيت، وِالِاسْتودْيو بَسّ يوم الْأَرْبِعا وِالْخَميس.»", "tr": "«it-taḥḍīr min il-bēt, w-il-istūdyo bass yōm il-ʔarbiʕa w-il-khamīs.»", "en": "«Preparation from home, and the studio only on Wednesday and Thursday.»", "s": "Manār"},
+          {"x": "بَعْد رُبْع ساعة، وِصِل فويْس مِن طارِق، وْكان طولُه سَبْع دَقايِق.", "tr": "baʕd rubʕ sāʕa, wiṣil fōys min Ṭāriʔ, w-kān ṭūlo sabʕ daʔāyiʔ.", "en": "A quarter of an hour later a voice note came from Ṭāriq, and it was seven minutes long."},
+          {"x": "«أَوَّل إِشي، الشَّرايِط وِالْمْسَجِّل الْقَديم بِالْمَحَطّة، وْما بِطْلَعوا مِنْها.»", "tr": "«awwal ishi, ish-sharāyiṭ w-il-msajjil il-ʔadīm bil-maḥaṭṭa, w-mā biṭlaʕu minha.»", "en": "«First, the tapes and the old recorder are at the station, and they don't leave it.»", "s": "Ṭāriq"},
+          {"x": "«تاني إِشي، الْأَفْكار بِتيجي وْإِحْنا قاعْدين مَع بَعْض عَالطّاوْلة.»", "tr": "«tāni ishi, il-ʔafkār bitīji w-ʔiḥna ʔāʕdīn maʕ baʕḍ ʕaṭ-ṭāwla.»", "en": "«Second, the ideas come while we're sitting together at the table.»", "s": "Ṭāriq"},
+          {"x": "«وْآخِر إِشي، النّاس بيجوا عَلينا: أَبو جَميل بيجي كُلّ أَرْبِعا، وْمَعُه كيس بَنْدورة وْقُصّة.»", "tr": "«w-ʔākhir ishi, in-nās bīju ʕalēna: Abu Jamīl bīji kull arbiʕa, w-maʕo kīs bandōra w-ʔuṣṣa.»", "en": "«And last, people drop in on us: Abu Jamīl comes every Wednesday with a bag of tomatoes and a story.»", "s": "Ṭāriq"},
+          {"x": "إيمّا كَتْبَت رِسالة قْصيرة: «الشُّغْل مِن الْبيت إِلُه مَزايا، وِالِاسْتودْيو إِلُه مَزايا كَمان.»", "tr": "Ēmma katbat risāle ʔṣīre: «ish-shughl min il-bēt ilo mazāya, w-il-istūdyo ilo mazāya kamān.»", "en": "Emma wrote a short message: «Working from home has its advantages, and the studio has its advantages too.»"},
+          {"x": "وْجود كَتْبَت مِن تَلَفون هالة: «إِذا ما في حَدا بِالِاسْتودْيو، بَقْدَر أَعْمِل الْبَرْنامِج أَنا؟»", "tr": "w-Jūd katbat min talafōn Hāla: «iza mā fī ḥada bil-istūdyo, baʔdar aʕmil il-barnāmij ana?»", "en": "And Jūd wrote from Hāla's phone: «If there's nobody in the studio, can I do the programme?»"}
+        ],
+        [
+          {"x": "يوم الْأَحَد عَالْعَشا عِنْد إِمّ طارِق، الْمَوْضوع ما خِلِص.", "tr": "yōm il-ʔaḥad ʕal-ʕasha ʕind Imm Ṭāriʔ, il-mawḍūʕ mā khiliṣ.", "en": "On Sunday at dinner at Umm Ṭāriq's, the subject still wasn't closed."},
+          {"x": "طارِق رِجِع حَكى نَفْس الْأَسْباب، بَسّ بِصوت أَعْلى.", "tr": "Ṭāriʔ rijiʕ ḥaka nafs il-ʔasbāb, bass bi-ṣōt aʕla.", "en": "Ṭāriq gave the same reasons again, only louder."},
+          {"x": "لينا قالَت إِنُّه الشِّرْكة اللّي بِتِشْتْغِل فيها صارَت تْبيع دَوا عَالْإِنْتِرْنِت، وْهِيِّ صارَت تْرُدّ عَالزَّبايِن مِن الْبيت يومين بِالْأُسْبوع.", "tr": "Līna ʔālat inno ish-shirke illi bitishtghil fīha ṣārat tbīʕ dawa ʕal-ʔinternet, w-hiyye ṣārat trudd ʕaz-zabāyin min il-bēt yōmēn bil-ʔusbūʕ.", "en": "Līna said the company she works for has started selling medicine online, and she now answers the customers from home two days a week."},
+          {"x": "«بَحِبُّه وْما بَحِبُّه،» قالَت.", "tr": "«baḥibbo w-mā baḥibbo,» ʔālat.", "en": "«I love it and I don't,» she said.", "s": "Līna"},
+          {"x": "هالة قالَت: «أَنا مْعَلّْمة. ما بَقْدَر أَعَلِّم تَلاتين وَلَد مِن مَطْبَخي.»", "tr": "Hāla ʔālat: «ana mʕallme. mā baʔdar aʕallim talātīn walad min maṭbakhi.»", "en": "Hāla said: «I'm a teacher. I can't teach thirty children from my kitchen.»", "s": "Hāla"},
+          {"x": "إيمّا حاوَلَت تْشوف كُلّ طَرَف، وْصارَت، غَصْب عَنْها، الْحَكَم بين الْكُلّ.", "tr": "Ēmma ḥāwalat tshūf kull ṭaraf, w-ṣārat, ghaṣb ʕanha, il-ḥakam bēn il-kull.", "en": "Emma tried to see each side, and became, without wanting to, the referee between them all."},
+          {"x": "بَعْدين إِمّ طارِق حَكَت جُمْلة وَحْدة بَسّ، وْسَكْتوا الْكُلّ.", "tr": "baʕdēn Imm Ṭāriʔ ḥakat jumle waḥde bass, w-saktu il-kull.", "en": "Then Umm Ṭāriq said just one sentence, and everyone went quiet."},
+          {"x": "وْلينا قامَت غَسْلَت الصّْحون، بِدون ما حَدا يِطْلُب مِنْها.", "tr": "w-Līna ʔāmat ghaslat iṣ-ṣḥūn, bi-dūn ma ḥada yiṭlub minha.", "en": "And Līna got up and washed the dishes, without anyone asking her."}
+        ],
+        [
+          {"x": "يوم الْإِتْنين بِاللّيل، طارِق بَعَت فويْس تاني، بَسّ هالْمَرّة لَمَنار لَحالْها.", "tr": "yōm il-ʔitnēn bil-lēl, Ṭāriʔ baʕat fōys tāni, bass hal-marra la-Manār la-ḥālha.", "en": "On Monday night Ṭāriq sent another voice note, but this time to Manār alone."},
+          {"x": "قال إِنُّه فاهِمْها، وْإِنّْها مَعْها حَقّ بِالْمَصاري.", "tr": "ʔāl inno fāhimha, w-ʔinnha maʕha ḥaʔʔ bil-maṣāri.", "en": "He said he understood her, and that she was right about the money."},
+          {"x": "بَسّ الشَّرايِط وِالْأَجْهِزة بِالْمَحَطّة، وْيا بِنيجي كُلّْنا يا ما حَدا بيجي.", "tr": "bass ish-sharāyiṭ w-il-ʔajhize bil-maḥaṭṭa, w-yā binīji kullna yā mā ḥada bīji.", "en": "But the tapes and the machines are at the station, and either we all come in or nobody does."},
+          {"x": "وْبِالْآخِر قال: «خَلّينا نْلاقي حَلّ وَسَط.»", "tr": "w-bil-ʔākhir ʔāl: «khallīna nlāʔi ḥall wasaṭ.»", "en": "And at the end he said: «Let's find a compromise.»"}
+        ],
+        [
+          {"x": "يوم الْأَرْبِعا، إيمّا وْمَنار قَعَدوا عَلى طاوْلِة الْمَطْبَخ بِالْمَحَطّة، وْقُدّامْهُم وَرَقة فيها أَيّام الْأُسْبوع.", "tr": "yōm il-ʔarbiʕa, Ēmma w-Manār ʔaʕadu ʕala ṭāwlit il-maṭbakh bil-maḥaṭṭa, w-ʔuddāmhum waraʔa fīha ayyām il-ʔusbūʕ.", "en": "On Wednesday, Emma and Manār sat at the kitchen table at the station, with a sheet of paper in front of them and the days of the week on it."},
+          {"x": "بَعْد ساعة اتَّفَقوا: الْأَحَد وِالْإِتْنين مِن الْبيت، وْمِن التَّلاتا لَلْخَميس بِالِاسْتودْيو.", "tr": "baʕd sāʕa ittafaʔu: il-ʔaḥad w-il-ʔitnēn min il-bēt, w-min it-talāta lal-khamīs bil-istūdyo.", "en": "An hour later they agreed: Sunday and Monday from home, and Tuesday to Thursday in the studio."},
+          {"x": "يَعْني طارِق تْنازَل عَن يومين، وْمَنار تْنازَلَت عَن يوم.", "tr": "yaʕni Ṭāriʔ tnāzal ʕan yōmēn, w-Manār tnāzalat ʕan yōm.", "en": "So Ṭāriq gave up two days, and Manār gave up one."},
+          {"x": "وْأَبو جَميل؟ بيجي يوم الْأَرْبِعا، زَيّ كُلّ مَرّة.", "tr": "w-ʔAbu Jamīl? bīji yōm il-ʔarbiʕa, zayy kull marra.", "en": "And Abu Jamīl? He comes on Wednesday, as always."}
+        ],
+        [
+          {"x": "يوم الْخَميس السّاعة سَبْعة، رِجِع خَطّ سَبْعة عَالْهَوا، وْهالْمَرّة الِاتِّصالات هِيِّ الْبَرْنامِج.", "tr": "yōm il-khamīs is-sāʕa sabʕa, rijiʕ khaṭṭ sabʕa ʕal-hawa, w-hal-marra il-ittiṣālāt hiyye il-barnāmij.", "en": "On Thursday at seven, Line 7 came back on air, and this time the calls are the programme."},
+          {"x": "بَرّا، جَنْب الْبَوّابة الْخَضْرا، أَبو طارِق كان قاعِد بِالسَّيّارة الْواقْفة، وِالرّادْيو عالي، وْإِمّ طارِق جَنْبُه، زَيّ كُلّ خَميس مِن حَزيران.", "tr": "barra, janb il-bawwābe il-khaḍra, Abu Ṭāriʔ kān ʔāʕid bis-sayyāra il-wāʔfe, w-ir-rādyo ʕāli, w-ʔImm Ṭāriʔ janbo, zayy kull khamīs min ḥazīrān.", "en": "Outside, by the green gate, Abu Ṭāriq was sitting in the parked car with the radio up loud, and Umm Ṭāriq beside him, as every Thursday since June."},
+          {"x": "فَقْرِة إيمّا الْجْديدة اسْمْها «كِلْمِة الْأُسْبوع»: مُسْتَمِع بِعَلِّمْها كِلْمة، وْهِيِّ لازِم تِسْتَعْمِلْها عَالْهَوا.", "tr": "faʔrit Ēmma il-jdīde ismha «kilmit il-ʔusbūʕ»: mustamiʕ biʕallimha kilme, w-hiyye lāzim tistaʕmilha ʕal-hawa.", "en": "Emma's new segment is called «Word of the week»: a listener teaches her a word, and she has to use it on air."},
+          {"x": "أَوَّل وَحْدة اتَّصَلَت كانَت سِتّ خالِد، مِن الشَّمال.", "tr": "awwal waḥde ittaṣalat kānat sitt Khālid, min ish-shamāl.", "en": "The first caller was Khālid's grandmother, from the north."},
+          {"x": "«بِنْقول هَلْقيت يا بِنْتي، يَعْني هَسّا.»", "tr": "«bingūl halgēt yā binti, yaʕni hassa.»", "en": "«We say halgēt, my girl. It means now.»", "s": "Khālid's grandmother", "dial": "irbid", "amm": {"x": "«بِنْقول هَسّا يا بِنْتي.»", "tr": "«binʔūl hassa yā binti.»"}},
+          {"x": "«هَلْأيت؟»", "tr": "«halʔēt?»", "en": "«Halʔēt?»", "s": "Emma"},
+          {"x": "«خَلّيها هَسّا يا خالْتو، أَحْسَن!»", "tr": "«khallīha hassa yā khālto, aḥsan!»", "en": "«Better leave it at hassa, auntie!»", "s": "Manār"},
+          {"x": "بَسّ السِّتّ ما خَلَّت إيمّا تْروح لَحَدّ ما وَعْدَت تيجي عَالْمَنْسَف.", "tr": "bass is-sitt mā khallat Ēmma trūḥ la-ḥadd ma waʕdat tīji ʕal-mansaf.", "en": "But the old lady wouldn't let Emma go until she promised to come for mansaf."},
+          {"x": "بَعْدين مَنار سَأْلَت سُؤال الْأُسْبوع: «الشُّغْل مِن الْبيت، نِعْمة وِلّا نِقْمة؟»", "tr": "baʕdēn Manār saʔlat suʔāl il-ʔusbūʕ: «ish-shughl min il-bēt, niʕme willa niʔme?»", "en": "Then Manār asked the question of the week: «Working from home: a blessing or a curse?»"},
+          {"x": "ناس كْتير اتَّصَلوا، وْسَأَلوا إيمّا عَن رَأْيْها.", "tr": "nās ktīr ittaṣalu, w-saʔalu Ēmma ʕan raʔyha.", "en": "Lots of people rang, and they asked Emma what she thought."},
+          {"x": "إيمّا حَكَت عَن الْمَزايا وْعَن السَّلْبِيّات، وْما اخْتارَت.", "tr": "Ēmma ḥakat ʕan il-mazāya w-ʕan is-salbiyyāt, w-mā ikhtārat.", "en": "Emma talked about the advantages and the drawbacks, and didn't choose."},
+          {"x": "قام أَبو خَلْدون اتَّصَل وْقال: «إيمّا بِتِحْكي زَيّ الْحَكَم: شْوَيّ لَهون وْشْوَيّ لَهُناك.»", "tr": "ʔām Abu Khaldūn ittaṣal w-ʔāl: «Ēmma bitiḥki zayy il-ḥakam: shwayy la-hōn w-shwayy la-honāk.»", "en": "So Abu Khaldūn rang and said: «Emma talks like a referee: a bit for this side and a bit for that one.»"}
+        ],
+        [
+          {"x": "السّاعة تِسْعة إِلّا عَشْرة، اتَّصَل آخِر واحَد: زَلَمة كْبير، صوتُه عَبّى الِاسْتودْيو.", "tr": "is-sāʕa tisʕa illa ʕashra, ittaṣal ākhir wāḥad: zalame kbīr, ṣōto ʕabba il-istūdyo.", "en": "At ten to nine the last caller rang: an old man whose voice filled the studio."},
+          {"x": "ما قال اسْمُه.", "tr": "mā ʔāl ismo.", "en": "He didn't say his name."},
+          {"x": "«الِاسْم مِش مُهِمّ هَسّا. الْمُهِمّ الْقُصّة.»", "tr": "«il-ism mish muhimm hassa. il-muhimm il-ʔuṣṣa.»", "en": "«The name doesn't matter now. What matters is the story.»", "s": "Last caller"},
+          {"x": "«أَنا أَبو شَنَب، اللّي قاعِد وَرا الشّوفير بِالصّورة اللّي بِقَهْوِة يَزَن. وْعِنْدي الْقُصّة الْحَقيقِيّة تَبَعْت خَطّ سَبْعة.»", "tr": "«ana abu shanab, illi ʔāʕid wara ish-shōfēr biṣ-ṣūra illi bi-ʔahwit Yazan. w-ʕindi il-ʔuṣṣa il-ḥaʔīʔiyye tabaʕt khaṭṭ sabʕa.»", "en": "«I'm the man with the moustache, sitting behind the driver in the photo at Yazan's café. And I have the real story of line 7.»", "s": "Last caller"},
+          {"x": "وْبَعْدين انْقَطَع الْخَطّ.", "tr": "w-baʕdēn inʔaṭaʕ il-khaṭṭ.", "en": "And then the line went dead."},
+          {"x": "بِالسَّيّارة، أَبو طارِق قَرَّب مِن الرّادْيو.", "tr": "bis-sayyāra, Abu Ṭāriʔ ʔarrab min ir-rādyo.", "en": "In the car, Abu Ṭāriq leaned towards the radio."},
+          {"x": "«هادا الصّوت بَعْرِفُه. بَسّ مِن وين؟ قولي يا رُلى، مِن وين؟»", "tr": "«hāda iṣ-ṣōt baʕrifo. bass min wēn? gūli yā Rula, min wēn?»", "en": "«I know that voice. But from where? Tell me, Rula, from where?»", "s": "Abu Ṭāriq"},
+          {"x": "إِمّ طارِق ما جاوَبَت. ضَلَّت تْطَلِّع مِن الشُّبّاك.", "tr": "Imm Ṭāriʔ mā jāwabat. ḍallat tṭalliʕ min ish-shubbāk.", "en": "Umm Ṭāriq didn't answer. She kept looking out of the window."},
+          {"x": "وْبِالِاسْتودْيو، إيمّا كَتْبَت بِدَفْتَرْها كِلْمة وَحْدة: «شَنَب».", "tr": "w-bil-istūdyo, Ēmma katbat bi-daftarha kilme waḥde: «shanab».", "en": "And in the studio, Emma wrote one word in her notebook: «moustache»."}
+        ]
+      ],
+      "gloss": [
+        {"x": "مَجْموعِة", "tr": "majmūʕit", "en": "the group of (in a phone chat)"},
+        {"x": "التَّحْضير", "tr": "it-taḥḍīr", "en": "preparing, preparation (from ḥaḍḍar)"},
+        {"x": "الْأَفْكار", "tr": "il-ʔafkār", "en": "the ideas (one: fikra)"},
+        {"x": "دَوا", "tr": "dawa", "en": "medicine"},
+        {"x": "غَصْب عَنْها", "tr": "ghaṣb ʕanha", "en": "without meaning to, whether she liked it or not"},
+        {"x": "الصّْحون", "tr": "iṣ-ṣḥūn", "en": "the dishes (one: ṣaḥn)"},
+        {"x": "الْأَجْهِزة", "tr": "il-ʔajhize", "en": "the machines, the equipment"},
+        {"x": "الْبَوّابة", "tr": "il-bawwābe", "en": "the gate"},
+        {"x": "الْواقْفة", "tr": "il-wāʔfe", "en": "parked, standing (f)"},
+        {"x": "نِعْمة وِلّا نِقْمة", "tr": "niʕme willa niʔme", "en": "a blessing or a curse"},
+        {"x": "عَبّى", "tr": "ʕabba", "en": "filled"},
+        {"x": "أَبو شَنَب", "tr": "abu shanab", "en": "the man with the moustache"},
+        {"x": "الْحَقيقِيّة", "tr": "il-ḥaʔīʔiyye", "en": "real, true (f)"},
+        {"x": "تْطَلِّع", "tr": "tṭalliʕ", "en": "look (out, at)"},
+        {"x": "دَفْتَرْها", "tr": "daftarha", "en": "her notebook"}
+      ],
+      "questions": [
+        {"q": "شو طَلَب فُؤاد مِن مَنار؟", "qTr": "shū ṭalab Fuʔād min Manār?", "en": "What did Fuʔād ask Manār for?", "options": ["تِشْتْري مْسَجِّل جْديد", "تْوَفِّر مَصاري", "تْغَيِّر يوم الْبَرْنامِج"], "optionsTr": ["tishtri msajjil jdīd", "twaffir maṣāri", "tghayyir yōm il-barnāmij"], "optionsEn": ["to buy a new recorder", "to save money", "to change the day of the programme"], "answer": 1},
+        {"q": "كَم سَبَب حَكى طارِق بِأَوَّل فويْس؟", "qTr": "kam sabab ḥaka Ṭāriʔ bi-ʔawwal fōys?", "en": "How many reasons did Ṭāriq give in his first voice note?", "options": ["تَلات أَسْباب", "سَبَبين", "أَرْبَع أَسْباب"], "optionsTr": ["talāt asbāb", "sababēn", "arbaʕ asbāb"], "optionsEn": ["three reasons", "two reasons", "four reasons"], "answer": 0},
+        {"q": "شو بيجيب أَبو جَميل مَعُه كُلّ أَرْبِعا؟", "qTr": "shū bījīb Abu Jamīl maʕo kull arbiʕa?", "en": "What does Abu Jamīl bring with him every Wednesday?", "options": ["شَريط قَديم مِن بيتُه", "قَهْوة وْكَعِك لَلْكُلّ", "كيس بَنْدورة وْقُصّة"], "optionsTr": ["sharīṭ ʔadīm min bēto", "ʔahwe w-kaʕik lal-kull", "kīs bandōra w-ʔuṣṣa"], "optionsEn": ["an old tape from his house", "coffee and kaʕk for everyone", "a bag of tomatoes and a story"], "answer": 2},
+        {"q": "لينا بِتْحِبّ الشُّغْل مِن الْبيت؟", "qTr": "Līna bitḥibb ish-shughl min il-bēt?", "en": "Does Līna like working from home?", "options": ["بِتْحِبُّه وْما بِتْحِبُّه", "ما بِتْحِبُّه بِالْمَرّة", "بِتْحِبُّه أَكْتَر مِن الصَّيْدَلِيّة"], "optionsTr": ["bitḥibbo w-mā bitḥibbo", "mā bitḥibbo bil-marra", "bitḥibbo aktar min iṣ-ṣaydaliyye"], "optionsEn": ["She loves it and she doesn't.", "She doesn't like it at all.", "She likes it more than the pharmacy."], "answer": 0},
+        {"q": "ليش هالة ما بِتِقْدَر تِشْتْغِل مِن الْبيت؟", "qTr": "lēsh Hāla mā bitiʔdar tishtghil min il-bēt?", "en": "Why can't Hāla work from home?", "options": ["لَأِنّ الْمَطْبَخ زْغير وْما فيه طاوْلة", "لَأِنّْها مْعَلّْمة عِنْدْها صَفّ", "لَأِنّ بيتْها بَعيد عَن الْمَدْرَسة كْتير"], "optionsTr": ["laʔinn il-maṭbakh zghīr w-mā fīh ṭāwla", "laʔinnha mʕallme ʕindha ṣaff", "laʔinn bētha baʕīd ʕan il-madrase ktīr"], "optionsEn": ["Because the kitchen is small and has no table.", "Because she's a teacher with a class.", "Because her house is very far from the school."], "answer": 1},
+        {"q": "شو صار بَعْد ما حَكَت إِمّ طارِق جُمْلِتْها؟", "qTr": "shū ṣār baʕd ma ḥakat Imm Ṭāriʔ jumlitha?", "en": "What happened after Umm Ṭāriq said her sentence?", "options": ["الْكُلّ ضِحْكوا وْكَمَّلوا أَكِل", "الْكُلّ سَكْتوا", "طارِق زِعِل وْطِلِع مِن الْبيت"], "optionsTr": ["il-kull ḍiḥku w-kammalu akil", "il-kull saktu", "Ṭāriʔ ziʕil w-ṭiliʕ min il-bēt"], "optionsEn": ["Everyone laughed and went on eating.", "Everyone went quiet.", "Ṭāriq got upset and left the house."], "answer": 1},
+        {"q": "عَلى شو اتَّفَقوا إيمّا وْمَنار؟", "qTr": "ʕala shū ittafaʔu Ēmma w-Manār?", "en": "What did Emma and Manār agree on?", "options": ["يومين مِن الْبيت، وْتَلات أَيّام بِالِاسْتودْيو", "كُلّ الْأُسْبوع بِالِاسْتودْيو، وْلا يوم بِالْبيت", "تَلات أَيّام مِن الْبيت، وْيومين بِالِاسْتودْيو"], "optionsTr": ["yōmēn min il-bēt, w-talāt ayyām bil-istūdyo", "kull il-ʔusbūʕ bil-istūdyo, w-la yōm bil-bēt", "talāt ayyām min il-bēt, w-yōmēn bil-istūdyo"], "optionsEn": ["two days from home, and three days in the studio", "the whole week in the studio, and not one day at home", "three days from home, and two days in the studio"], "answer": 0},
+        {"q": "ليش أَبو خَلْدون قال إِنُّه إيمّا زَيّ الْحَكَم؟", "qTr": "lēsh Abu Khaldūn ʔāl inno Ēmma zayy il-ḥakam?", "en": "Why did Abu Khaldūn say Emma is like a referee?", "options": ["لَأِنّْها بِتْحِبّ تِحْضَر الْكورة كُلّ جُمْعة", "لَأِنّْها ما اخْتارَت طَرَف", "لَأِنّْها وَقَّفَت الِاتِّصال بِالنُّصّ"], "optionsTr": ["laʔinnha bitḥibb tiḥḍar il-kōra kull jumʕa", "laʔinnha mā ikhtārat ṭaraf", "laʔinnha waʔʔafat il-ittiṣāl bin-nuṣṣ"], "optionsEn": ["Because she likes watching football every Friday.", "Because she didn't pick a side.", "Because she stopped the call halfway."], "answer": 1},
+        {"q": "مين بِقول آخِر واحَد اتَّصَل إِنُّه هُوِّ؟", "qTr": "mīn biʔūl ākhir wāḥad ittaṣal inno huwwe?", "en": "Who does the last caller say he is?", "options": ["شوفير باص سَبْعة اللّي قَبْل أَبو طارِق", "صاحِب الْقَهْوة الْقَديم", "اللّي وَرا الشّوفير بِالصّورة"], "optionsTr": ["shōfēr bāṣ sabʕa illi ʔabl Abu Ṭāriʔ", "ṣāḥib il-ʔahwe il-ʔadīm", "illi wara ish-shōfēr biṣ-ṣūra"], "optionsEn": ["the driver of bus seven before Abu Ṭāriq", "the café's old owner", "the man behind the driver in the photo"], "answer": 2}
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "id": "b2-01-t1",
+      "title": "The Line 7 group",
+      "band": "B2",
+      "paras": [
+        [
+          {"x": "صَباح الْخير يا جَماعة. فُؤاد حَكى مَعي مْبارِح: الْمَصاريف لازِم تِنْزِل.", "tr": "ṣabāḥ il-khēr yā jamāʕa. Fuʔād ḥaka maʕi mbāriḥ: il-maṣārīf lāzim tinzil.", "en": "Good morning, everyone. Fuʔād spoke to me yesterday: costs have to come down.", "s": "Manār"},
+          {"x": "عَشان هيك عِنْدي اقْتِراح: التَّحْضير مِن الْبيت، وْبِنيجي عَالِاسْتودْيو بَسّ الْأَرْبِعا وِالْخَميس.", "tr": "ʕashān hēk ʕindi iʔtirāḥ: it-taḥḍīr min il-bēt, w-binīji ʕal-istūdyo bass il-ʔarbiʕa w-il-khamīs.", "en": "So I have a proposal: preparation from home, and we come in to the studio only on Wednesday and Thursday.", "s": "Manār"},
+          {"x": "بِهيك بِنْوَفِّر كَهْرَبا وْمُواصَلات، وْكُلّ واحَد بِشْتْغِل عَلى راحْتُه. شو رَأْيْكُم؟", "tr": "bi-hēk binwaffir kahraba w-muwāṣalāt, w-kull wāḥad bishtghil ʕala rāḥto. shū raʔykum?", "en": "That way we save electricity and travel, and everyone works in their own way. What do you think?", "s": "Manār"}
+        ],
+        [
+          {"x": "فويْس مِن طارِق، مَكْتوب:", "tr": "fōys min Ṭāriʔ, maktūb:", "en": "A voice note from Ṭāriq, written out:"},
+          {"x": "يا مَنار، أَنا مِش مَعِك، وْرَح أَقُلِّك ليش.", "tr": "yā Manār, ana mish maʕik, w-raḥ aʔullik lēsh.", "en": "Manār, I don't agree with you, and I'll tell you why.", "s": "Ṭāriq"},
+          {"x": "أَوَّل إِشي، الشَّرايِط وِالْمْسَجِّل بِالْمَحَطّة. يَعْني بِدِّك ياني آخُد أَرْبْعين شَريط عَالْبيت؟", "tr": "awwal ishi, ish-sharāyiṭ w-il-msajjil bil-maḥaṭṭa. yaʕni biddik yāni ākhud arbʕīn sharīṭ ʕal-bēt?", "en": "First, the tapes and the recorder are at the station. You mean you want me to take forty tapes home?", "s": "Ṭāriq"},
+          {"x": "تاني إِشي، الْبَرْنامِج بِنْعَمِل عَالطّاوْلة: واحَد بِحْكي، وِالتّاني بِزيد، وْبِتِطْلَع الْفِكْرة. مَع إِنُّه الْبيت أَحْسَن لَلتَّرْكيز، الْأَفْكار ما بِتيجي لَحالْها.", "tr": "tāni ishi, il-barnāmij binʕamil ʕaṭ-ṭāwla: wāḥad biḥki, w-it-tāni bizīd, w-bitiṭlaʕ il-fikra. maʕ inno il-bēt aḥsan lat-tarkīz, il-ʔafkār mā bitīji la-ḥālha.", "en": "Second, the programme gets made at the table: one person talks, the other adds, and the idea comes out. Although home is better for concentrating, ideas don't come on their own.", "s": "Ṭāriq"},
+          {"x": "وْآخِر إِشي، الْمَحَطّة مِش بَسّ مَكْتَب. أَبو جَميل بيجي كُلّ أَرْبِعا وْمَعُه كيس بَنْدورة، وْكُلّ يوم حَدا بِفوت وْمَعُه قُصّة. إِذا الْباب مْسَكَّر، مين رَح يِسْمَعْهُم؟", "tr": "w-ʔākhir ishi, il-maḥaṭṭa mish bass maktab. Abu Jamīl bīji kull arbiʕa w-maʕo kīs bandōra, w-kull yōm ḥada bifūt w-maʕo ʔuṣṣa. iza il-bāb msakkar, mīn raḥ yismaʕhum?", "en": "And last, the station isn't just an office. Abu Jamīl comes every Wednesday with a bag of tomatoes, and every day somebody drops in with a story. If the door is shut, who's going to hear them?", "s": "Ṭāriq"},
+          {"x": "حَتّى لَو وَفَّرْنا شْوَيّ مَصاري، رَح نِخْسَر الْبَرْنامِج.", "tr": "ḥatta law waffarna shwayy maṣāri, raḥ nikhsar il-barnāmij.", "en": "Even if we save a bit of money, we'll lose the programme.", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "مِن ناحْية، بِالْبيت بِنْرَكِّز أَكْتَر، وْبِنْوَفِّر وَقْت الطَّريق. وْمِن ناحْية تانْية، طارِق مَعُه حَقّ: الشَّرايِط ما بِتِطْلَع مِن الْمَحَطّة.", "tr": "min nāḥye, bil-bēt binrakkiz aktar, w-binwaffir waʔt iṭ-ṭarīʔ. w-min nāḥye tānye, Ṭāriʔ maʕo ḥaʔʔ: ish-sharāyiṭ mā bitiṭlaʕ min il-maḥaṭṭa.", "en": "On the one hand, at home we concentrate better, and we save the time on the road. On the other hand, Ṭāriq is right: the tapes don't leave the station.", "s": "Emma"},
+          {"x": "بِالنِّسْبة إِلي، بَقْدَر أَحَضِّر كِلْمِة الْأُسْبوع مِن الْبيت، بَسّ الشَّرايِط لازِم نِسْمَعْها مَع بَعْض.", "tr": "bin-nisbe ili, baʔdar aḥaḍḍir kilmit il-ʔusbūʕ min il-bēt, bass ish-sharāyiṭ lāzim nismaʕha maʕ baʕḍ.", "en": "For me, I can prepare the word of the week from home, but the tapes we have to listen to together.", "s": "Emma"},
+          {"x": "يَعْني يا هيك يا هيك؟ لا. خَلّينا نْلاقي حَلّ وَسَط.", "tr": "yaʕni yā hēk yā hēk? la. khallīna nlāʔi ḥall wasaṭ.", "en": "So it's one or the other? No. Let's find a compromise.", "s": "Emma"}
+        ],
+        [
+          {"x": "أَنا جود، مِن تَلَفون ماما. إِذا ما حَدا بِالِاسْتودْيو يوم الْأَحَد، بَقْدَر أَقْعُد أَنا عَالْمايْك؟", "tr": "ana Jūd, min talafōn māma. iza mā ḥada bil-istūdyo yōm il-ʔaḥad, baʔdar aʔʕud ana ʕal-māyk?", "en": "It's Jūd, on Mum's phone. If nobody's in the studio on Sunday, can I sit at the microphone?", "s": "Jūd"},
+          {"x": "سوري يا جَماعة، جود أَخَدَت تَلَفوني وْأَنا بَطْبُخ.", "tr": "sōri yā jamāʕa, Jūd akhadat talafōni w-ʔana baṭbukh.", "en": "Sorry, everyone, Jūd took my phone while I was cooking.", "s": "Hāla"}
+        ],
+        [
+          {"x": "يوم الْأَرْبِعا بِاللّيل:", "tr": "yōm il-ʔarbiʕa bil-lēl:", "en": "On Wednesday night:"},
+          {"x": "يا جَماعة، حَكيت مَع إيمّا الْيوم، وِاتَّفَقْنا عَلى حَلّ وَسَط.", "tr": "yā jamāʕa, ḥakēt maʕ Ēmma il-yōm, w-ittafaʔna ʕala ḥall wasaṭ.", "en": "Everyone, I talked to Emma today, and we agreed on a compromise.", "s": "Manār"},
+          {"x": "الْأَحَد وِالْإِتْنين تَحْضير مِن الْبيت، وْمِن التَّلاتا لَلْخَميس الْكُلّ بِالِاسْتودْيو.", "tr": "il-ʔaḥad w-il-ʔitnēn taḥḍīr min il-bēt, w-min it-talāta lal-khamīs il-kull bil-istūdyo.", "en": "Sunday and Monday, preparation from home, and from Tuesday to Thursday everyone in the studio.", "s": "Manār"},
+          {"x": "طارِق، إِنْتَ تْنازَلْت عَن يومين، وْأَنا تْنازَلْت عَن يوم. وْفُؤاد؟ مَبْسوط عَالْكَهْرَبا.", "tr": "Ṭāriʔ, inta tnāzalt ʕan yōmēn, w-ʔana tnāzalt ʕan yōm. w-Fuʔād? mabsūṭ ʕal-kahraba.", "en": "Ṭāriq, you've given up two days, and I've given up one. And Fuʔād? Happy about the electricity.", "s": "Manār"},
+          {"x": "وْيا جود، لا، ما حَدا بِقْعُد عَالْمايْك لَحالُه!", "tr": "w-yā Jūd, la, mā ḥada biʔʕud ʕal-māyk la-ḥālo!", "en": "And Jūd: no, nobody sits at the microphone alone!", "s": "Manār"},
+          {"x": "اتَّفَقْنا. بَسّ الْأَرْبِعا بِتْضَلّ لَأَبو جَميل.", "tr": "ittafaʔna. bass il-ʔarbiʕa bitḍall la-ʔAbu Jamīl.", "en": "Agreed. But Wednesday stays Abu Jamīl's.", "s": "Ṭāriq"}
+        ]
+      ],
+      "gloss": [
+        {"x": "الْمَصاريف", "tr": "il-maṣārīf", "en": "the costs, the expenses (one: maṣrūf)"},
+        {"x": "التَّحْضير", "tr": "it-taḥḍīr", "en": "preparing, preparation (from ḥaḍḍar)"},
+        {"x": "عَلى راحْتُه", "tr": "ʕala rāḥto", "en": "as suits him, in his own way"},
+        {"x": "بِزيد", "tr": "bizīd", "en": "he adds"},
+        {"x": "الْأَفْكار", "tr": "il-ʔafkār", "en": "the ideas (one: fikra)"},
+        {"x": "سوري", "tr": "sōri", "en": "sorry (from English)"}
+      ],
+      "questions": [
+        {"q": "شو اقْتَرَحَت مَنار بِأَوَّل رِسالة؟", "qTr": "shū iʔtaraḥat Manār bi-ʔawwal risāle?", "en": "What did Manār propose in her first message?", "options": ["يْغَيّْروا يوم الْبَرْنامِج لَيوم الْجُمْعة", "التَّحْضير مِن الْبيت", "يْبيعوا الْمْسَجِّل الْقَديم"], "optionsTr": ["yghayyru yōm il-barnāmij la-yōm il-jumʕa", "it-taḥḍīr min il-bēt", "ybīʕu il-msajjil il-ʔadīm"], "optionsEn": ["to move the programme to Friday", "preparing from home", "to sell the old recorder"], "answer": 1},
+        {"q": "شو بِتْوَفِّر الْمَحَطّة بِخُطِّة مَنار؟", "qTr": "shū bitwaffir il-maḥaṭṭa bi-khuṭṭit Manār?", "en": "What does the station save with Manār's plan?", "options": ["كَهْرَبا وْمُواصَلات", "شَرايِط وْأَجْهِزة جْديدة", "وَقْت الْبَرْنامِج"], "optionsTr": ["kahraba w-muwāṣalāt", "sharāyiṭ w-ʔajhize jdīde", "waʔt il-barnāmij"], "optionsEn": ["electricity and travel", "tapes and new machines", "airtime"], "answer": 0},
+        {"q": "شو بِقول طارِق عَن الْأَفْكار؟", "qTr": "shū biʔūl Ṭāriʔ ʕan il-ʔafkār?", "en": "What does Ṭāriq say about ideas?", "options": ["بِتيجي أَحْسَن لَمّا الْواحَد يْكون لَحالُه", "بِتيجي وْهُمِّ مَع بَعْض", "بِتيجي بَسّ يوم الْخَميس بِاللّيل"], "optionsTr": ["bitīji aḥsan lamma il-wāḥad ykūn la-ḥālo", "bitīji w-humme maʕ baʕḍ", "bitīji bass yōm il-khamīs bil-lēl"], "optionsEn": ["They come better when you're on your own.", "They come when they're together.", "They only come on Thursday night."], "answer": 1},
+        {"q": "حَسَب طارِق، شو رَح يْصير حَتّى لَو وَفَّروا مَصاري؟", "qTr": "ḥasab Ṭāriʔ, shū raḥ yṣīr ḥatta law waffaru maṣāri?", "en": "According to Ṭāriq, what will happen even if they save money?", "options": ["رَح يِخْسَروا الْبَرْنامِج", "فُؤاد رَح يِزْعَل مِنْهُم", "رَح يِشْتْروا مْسَجِّل جْديد"], "optionsTr": ["raḥ yikhsaru il-barnāmij", "Fuʔād raḥ yizʕal minhum", "raḥ yishtru msajjil jdīd"], "optionsEn": ["They'll lose the programme.", "Fuʔād will be cross with them.", "They'll buy a new recorder."], "answer": 0},
+        {"q": "شو رَأْي إيمّا؟", "qTr": "shū raʔy Ēmma?", "en": "What is Emma's view?", "options": ["طارِق غَلْطان، وِالْبيت أَحْسَن", "الْكُلّ لازِم يِشْتْغِل مِن الْبيت كُلّ الْأُسْبوع، حَتّى طارِق", "في مَزايا لَلطَّرَفين، وْلازِم حَلّ وَسَط"], "optionsTr": ["Ṭāriʔ ghalṭān, w-il-bēt aḥsan", "il-kull lāzim yishtghil min il-bēt kull il-ʔusbūʕ, ḥatta Ṭāriʔ", "fī mazāya lat-ṭarafēn, w-lāzim ḥall wasaṭ"], "optionsEn": ["Ṭāriq is wrong, and home is better.", "Everyone should work from home all week, even Ṭāriq.", "Both sides have advantages, and a compromise is needed."], "answer": 2},
+        {"q": "مين كَتَب الرِّسالة مِن تَلَفون هالة؟", "qTr": "mīn katab ir-risāle min talafōn Hāla?", "en": "Who wrote the message from Hāla's phone?", "options": ["لينا", "جود", "هالة"], "optionsTr": ["Līna", "Jūd", "Hāla"], "optionsEn": ["Līna", "Jūd", "Hāla"], "answer": 1},
+        {"q": "شو قَصْد طارِق بِـ«الْأَرْبِعا بِتْضَلّ لَأَبو جَميل»؟", "qTr": "shū ʔaṣd Ṭāriʔ bi-«il-ʔarbiʕa bitḍall la-ʔAbu Jamīl»?", "en": "What does Ṭāriq mean by «Wednesday stays Abu Jamīl's»?", "options": ["إِنُّه أَبو جَميل رَح يْصير يِشْتْغِل مَعْهُم بِالْمَحَطّة", "إِنُّه الْبَرْنامِج رَح يِطْلَع عَالْهَوا يوم الْأَرْبِعا", "إِنُّه أَبو جَميل رَح يْلاقي حَدا يوم الْأَرْبِعا"], "optionsTr": ["inno Abu Jamīl raḥ yṣīr yishtghil maʕhum bil-maḥaṭṭa", "inno il-barnāmij raḥ yiṭlaʕ ʕal-hawa yōm il-ʔarbiʕa", "inno Abu Jamīl raḥ ylāʔi ḥada yōm il-ʔarbiʕa"], "optionsEn": ["that Abu Jamīl will start working with them at the station", "that the programme will go out on Wednesday", "that Abu Jamīl will find someone there on Wednesday"], "answer": 2}
+      ]
+    },
+    {
+      "id": "b2-01-t2",
+      "title": "The station's notice",
+      "band": "B2",
+      "paras": [
+        [
+          {"x": "يوم السَّبْت، قَبْل أَوَّل حَلْقة بِخَمْس أَيّام، مَنار نَشْرَت هالْإِعْلان بِالْفُصْحى عَلى صَفْحِة الْمَحَطّة:", "tr": "yōm is-sabt, ʔabl awwal ḥalʔa bi-khams ayyām, Manār nashrat hal-ʔiʕlān bil-fuṣḥa ʕala ṣafḥit il-maḥaṭṭa:", "en": "On Saturday, five days before the first episode, Manār posted this notice in Standard Arabic on the station's page:"}
+        ],
+        [
+          {"x": "إِلى مُسْتَمِعينا الْأَعِزّاءِ", "tr": "ilā mustamiʕīnā l-aʕizzāʔ", "en": "To our dear listeners", "fusha": true},
+          {"x": "يَعودُ بَرْنامَجُ «خَطّ سَبْعَة» في مَوْسِمِهِ الثّاني، مَساءَ كُلِّ يَوْمِ خَميسٍ في السّاعَةِ السّابِعَةِ، عَلى الْهَواءِ مُباشَرَةً.", "tr": "yaʕūdu barnāmaju «khaṭṭ sabʕa» fī mawsimihi th-thānī, masāʔa kulli yawmi khamīsin fi s-sāʕati s-sābiʕati, ʕala l-hawāʔi mubāsharatan.", "en": "The programme «Line 7» returns for its second season, every Thursday evening at seven o'clock, live on air.", "fusha": true},
+          {"x": "وَفي هَذا الْمَوْسِمِ يَصْنَعُ الْمُسْتَمِعونَ الْبَرْنامَجَ: اتَّصِلوا بِنا، وَأَحْضِروا أَشْرِطَتَكُمُ الْقَديمَةَ وَقِصَصَكُمْ.", "tr": "wa fī hādhā l-mawsimi yaṣnaʕu l-mustamiʕūna l-barnāmaj: ittaṣilū binā, wa aḥḍirū ashriṭatakumu l-qadīmata wa qiṣaṣakum.", "en": "And this season the listeners make the programme: call us, and bring your old tapes and your stories.", "fusha": true},
+          {"x": "وَنُقَدِّمُ فِقْرَةً جَديدَةً بِعُنْوانِ «كَلِمَةُ الْأُسْبوعِ»، يُعَلِّمُ فيهَا أَحَدُ الْمُسْتَمِعينَ ضَيْفَتَنا الْإِنْجْليزِيَّةَ إيمّا كَلِمَةً مِنَ الْعامِّيَّةِ، وَعَلَيْها أَنْ تَسْتَعْمِلَها عَلى الْهَواءِ.", "tr": "wa nuqaddimu fiqratan jadīdatan bi-ʕunwāni «kalimatu l-usbūʕ», yuʕallimu fīhā aḥadu l-mustamiʕīna ḍayfatanā l-injlīziyyata Īmmā kalimatan mina l-ʕāmmiyyati, wa ʕalayhā an tastaʕmilahā ʕala l-hawāʔ.", "en": "And we present a new segment called «Word of the week», in which one of the listeners teaches our English guest Emma a word of everyday speech, and she has to use it on air.", "fusha": true},
+          {"x": "وَتَشْكُرُ إِدارَةُ الْمَحَطَّةِ الْمَحَلّاتِ الَّتي تَدْعَمُ الْبَرْنامَجَ: مَطْعَمَ سُهى في جَبَلِ الْحُسَيْنِ، وَكُنافَةَ باسِمٍ في صُوَيْلِحَ، وَقُمْصانَ أَبي فَوْزي في وَسَطِ الْبَلَدِ، وَمَقْهى يَزَنَ.", "tr": "wa tashkuru idāratu l-maḥaṭṭati l-maḥallāti llatī tadʕamu l-barnāmaj: maṭʕama Suhā fī jabali l-ḥusayn, wa kunāfata Bāsimin fī Ṣuwayliḥ, wa qumṣāna Abī Fawzī fī wasaṭi l-balad, wa maqhā Yazan.", "en": "The station's management thanks the shops that support the programme: Suhā's restaurant in Jabal al-Ḥusayn, Bāsim's knāfe in Ṣweileh, Abu Fawzi's shirts in the old town, and Yazan's café.", "fusha": true},
+          {"x": "تُقَدِّمُ الْبَرْنامَجَ مَنار، وَيُشْرِفُ عَلى الصَّوْتِ طارِق، وَيَسْتَمِرُّ ساعَتَيْنِ، مِنَ السّابِعَةِ حَتّى التّاسِعَةِ.", "tr": "tuqaddimu l-barnāmaja Manār, wa yushrifu ʕala ṣ-ṣawti Ṭāriq, wa yastamirru sāʕatayn, mina s-sābiʕati ḥatta t-tāsiʕa.", "en": "Manār presents the programme, Ṭāriq is in charge of the sound, and it runs for two hours, from seven to nine.", "fusha": true},
+          {"x": "لِلْمُشارَكَةِ، اتَّصِلوا بِالرَّقْمِ ٠٦ ٥٥٥ ٧٧٧٧ أَثْناءَ الْبَثِّ.", "tr": "lil-mushārakati, ittaṣilū bi-r-raqmi 06 555 7777 athnāʔa l-bathth.", "en": "To take part, call 06 555 7777 during the broadcast.", "fusha": true},
+          {"x": "مَعَكُمْ كُلَّ خَميسٍ، وَمَعَ قِصَصِكُمْ.", "tr": "maʕakum kulla khamīsin, wa maʕa qiṣaṣikum.", "en": "With you every Thursday, and with your stories.", "fusha": true}
+        ],
+        [
+          {"x": "وْتَحْت الْإِعْلان، أَبو خَلْدون كَتَب: «يَعْني بِالْعَرَبي: الْخَميس السّاعة سَبْعة، اتَّصِلوا وِاحْكوا! وْأَنا أَوَّل واحَد رَح يِتَّصِل.»", "tr": "w-taḥt il-ʔiʕlān, Abu Khaldūn katab: «yaʕni bil-ʕarabi: il-khamīs is-sāʕa sabʕa, ittaṣilu w-iḥku! w-ʔana awwal wāḥad raḥ yittaṣil.»", "en": "And under the notice, Abu Khaldūn wrote: «In plain Arabic: Thursday at seven, ring and talk! And I'll be the first to ring.»"},
+          {"x": "وْسُهى كَتْبَت: «شُكْرًا يا جَماعة! وِالْمَقْلوبة يوم الْجُمْعة بَسّ، زَيّ ما بِتِعْرِفوا، وْأَهْلا وْسَهْلا بِالْكُلّ.»", "tr": "w-Suhā katbat: «shukran yā jamāʕa! w-il-maʔlūbe yōm il-jumʕa bass, zayy ma bitiʕrifu, w-ʔahla w-sahla bil-kull.»", "en": "And Suhā wrote: «Thank you, everyone! And maʔlūbe on Fridays only, as you know, and everyone is welcome.»"},
+          {"x": "وْإيمّا كَتْبَت: «ضيفِتْكُم؟ أَنا ساكْنة بِبيت أَبو طارِق مِن أَكْتَر مِن سَنة، وْبَدْفَع أُجْرة كَمان!»", "tr": "w-ʔĒmma katbat: «ḍēfitkum? ana sākne bi-bēt Abu Ṭāriʔ min aktar min sane, w-badfaʕ ujra kamān!»", "en": "And Emma wrote: «Your guest? I've been living in Abu Ṭāriq's house for more than a year, and I pay rent too!»"},
+          {"x": "وْجود كَتْبَت مِن تَلَفون هالة: «وْأَنا؟ ما في اسْمي؟ أَنا اللّي بَعْرِف وين كُلّ شَريط!»", "tr": "w-Jūd katbat min talafōn Hāla: «w-ʔana? mā fī ismi? ana illi baʕrif wēn kull sharīṭ!»", "en": "And Jūd wrote from Hāla's phone: «And me? Isn't my name there? I'm the one who knows where every tape is!»"},
+          {"x": "وْأَبو فَوْزي كَتَب: «وْكُلّ مُسْتَمِع بيجي عَالْمَحَلّ وْبِقول خَطّ سَبْعة، إِلُه خَصْم عَالْقُمْصان!»", "tr": "w-ʔAbu Fawzi katab: «w-kull mustamiʕ bīji ʕal-maḥall w-biʔūl khaṭṭ sabʕa, ilo khaṣm ʕal-ʔumṣān!»", "en": "And Abu Fawzi wrote: «And every listener who comes into the shop and says Line 7 gets a discount on shirts!»"},
+          {"x": "وْمَنار رَدَّت: «مَزْبوط. وْهالْمَرّة التَّلَفون إِلْكُم. وْإِنْتي يا جود، اسْمِك مَكْتوب بِقَلْبي.»", "tr": "w-Manār raddat: «mazbūṭ. w-hal-marra it-talafōn ilkum. w-ʔinti yā Jūd, ismik maktūb bi-ʔalbi.»", "en": "And Manār replied: «Exactly. And this time the phone is yours. And you, Jūd, your name is written on my heart.»"}
+        ]
+      ],
+      "gloss": [
+        {"x": "مُسْتَمِعينا الْأَعِزّاءِ", "tr": "mustamiʕīnā l-aʕizzāʔ", "en": "Standard: our dear listeners"},
+        {"x": "يَعودُ", "tr": "yaʕūdu", "en": "Standard: returns (Amman: birjaʕ)"},
+        {"x": "عَلى الْهَواءِ مُباشَرَةً", "tr": "ʕala l-hawāʔi mubāsharatan", "en": "Standard: live on air (Amman: ʕal-hawa)"},
+        {"x": "يَصْنَعُ", "tr": "yaṣnaʕu", "en": "Standard: makes (Amman: biʕmal)"},
+        {"x": "أَحْضِروا", "tr": "aḥḍirū", "en": "Standard: bring (Amman: jību)"},
+        {"x": "الْعامِّيَّةِ", "tr": "l-ʕāmmiyya", "en": "Standard: everyday spoken Arabic"},
+        {"x": "عَلَيْها أَنْ", "tr": "ʕalayhā an", "en": "Standard: she must (Amman: lāzim)"},
+        {"x": "أَثْناءَ الْبَثِّ", "tr": "athnāʔa l-bathth", "en": "Standard: during the broadcast (Amman: w-iḥna ʕal-hawa)"},
+        {"x": "يُشْرِفُ عَلى", "tr": "yushrifu ʕalā", "en": "Standard: is in charge of"},
+        {"x": "يَسْتَمِرُّ", "tr": "yastamirru", "en": "Standard: lasts, goes on"},
+        {"x": "الْمَقْلوبة", "tr": "il-maʔlūbe", "en": "maʔlūbe, the upside-down rice dish"},
+        {"x": "ساكْنة", "tr": "sākne", "en": "living (f)"},
+        {"x": "خَصْم", "tr": "khaṣm", "en": "a discount"},
+        {"x": "الْقُمْصان", "tr": "il-ʔumṣān", "en": "the shirts (one: ʔamīṣ)"}
+      ],
+      "questions": [
+        {"q": "إيمْتى بِطْلَع خَطّ سَبْعة عَالْهَوا؟", "qTr": "ēmta biṭlaʕ khaṭṭ sabʕa ʕal-hawa?", "en": "When does Line 7 go out?", "options": ["كُلّ خَميس السّاعة سَبْعة", "كُلّ جُمْعة الصُّبْح بَعْد الْأَخْبار", "كُلّ يوم السّاعة تِسْعة"], "optionsTr": ["kull khamīs is-sāʕa sabʕa", "kull jumʕa iṣ-ṣubḥ baʕd il-ʔakhbār", "kull yōm is-sāʕa tisʕa"], "optionsEn": ["every Thursday at seven", "every Friday morning after the news", "every day at nine"], "answer": 0},
+        {"q": "شو الْجْديد بِهالْمَوْسِم؟", "qTr": "shū il-jdīd bi-hal-mōsim?", "en": "What is new this season?", "options": ["الْبَرْنامِج صار كُلُّه بِالْفُصْحى، مِن أَوَّلُه لَآخْرُه", "النّاس بِتِتِّصِل وْبِتِحْكي", "طارِق صار يْقَدِّم الْبَرْنامِج لَحالُه"], "optionsTr": ["il-barnāmij ṣār kullo bil-fuṣḥa, min awwalo la-ʔākhro", "in-nās bitittaṣil w-bitiḥki", "Ṭāriʔ ṣār yʔaddim il-barnāmij la-ḥālo"], "optionsEn": ["The whole programme is in Standard Arabic now, from start to finish.", "People ring in and talk.", "Ṭāriq presents the programme on his own now."], "answer": 1},
+        {"q": "شو بِتِعْمَل إيمّا بِفَقْرِتْها؟", "qTr": "shū bitiʕmal Ēmma bi-faʔritha?", "en": "What does Emma do in her segment?", "options": ["بِتْعَلِّم الْمُسْتَمِعين كِلْمة إِنْجْليزي كُلّ أُسْبوع", "بِتِقْرا أَخْبار الْأُسْبوع بِالْفُصْحى", "بِتِتْعَلَّم كِلْمة وْبِتِسْتَعْمِلْها"], "optionsTr": ["bitʕallim il-mustamiʕīn kilme inglīzi kull usbūʕ", "bitiʔra akhbār il-ʔusbūʕ bil-fuṣḥa", "bititʕallam kilme w-bitistaʕmilha"], "optionsEn": ["She teaches the listeners an English word every week.", "She reads the week's news in Standard Arabic.", "She learns a word and uses it."], "answer": 2},
+        {"q": "كَم مَحَلّ شَكَرَت الْمَحَطّة؟", "qTr": "kam maḥall shakarat il-maḥaṭṭa?", "en": "How many shops did the station thank?", "options": ["اتْنين", "أَرْبَعة", "سِتّة"], "optionsTr": ["tnēn", "arbaʕa", "sitte"], "optionsEn": ["two", "four", "six"], "answer": 1},
+        {"q": "وين مَطْعَم سُهى؟", "qTr": "wēn maṭʕam Suhā?", "en": "Where is Suhā's restaurant?", "options": ["بِصْويلِح", "بِوَسَط الْبَلَد", "بِجَبَل الْحُسين"], "optionsTr": ["bi-Ṣwēliḥ", "bi-wasaṭ il-balad", "bi-jabal il-Ḥusēn"], "optionsEn": ["in Ṣweileh", "in the old town", "in Jabal il-Ḥusēn"], "answer": 2},
+        {"q": "شو قَصْد أَبو خَلْدون بِـ«يَعْني بِالْعَرَبي»؟", "qTr": "shū ʔaṣd Abu Khaldūn bi-«yaʕni bil-ʕarabi»?", "en": "What does Abu Khaldūn mean by «in plain Arabic»?", "options": ["إِنُّه الْإِعْلان فيه غَلْطات كْتير", "إِنُّه بِقولُه بِالْحَكي الْعادي", "إِنُّه الْإِعْلان لازِم يِنْكِتِب بِالْإِنْجْليزي كَمان"], "optionsTr": ["inno il-ʔiʕlān fīh ghalṭāt ktīr", "inno biʔūlo bil-ḥaki il-ʕādi", "inno il-ʔiʕlān lāzim yinkitib bil-ʔinglīzi kamān"], "optionsEn": ["that the notice has a lot of mistakes", "that he is saying it in everyday speech", "that the notice should be written in English too"], "answer": 1},
+        {"q": "ليش إيمّا مِش مَبْسوطة بِكِلْمِة «ضيفِتْنا»؟", "qTr": "lēsh Ēmma mish mabsūṭa bi-kilmit «ḍēfitna»?", "en": "Why isn't Emma happy with the word «our guest»?", "options": ["لَأِنّ اسْمْها مِش مَكْتوب صَحّ بِالْإِعْلان", "لَأِنّْها ساكْنة هون، مِش ضيفة", "لَأِنّْها ما بِدّْها فَقْرة لَحالْها"], "optionsTr": ["laʔinn ismha mish maktūb ṣaḥḥ bil-ʔiʕlān", "laʔinnha sākne hōn, mish ḍēfe", "laʔinnha mā biddha faʔra la-ḥālha"], "optionsEn": ["because her name isn't spelled right in the notice", "because she lives here; she isn't a visitor", "because she doesn't want a segment of her own"], "answer": 1}
+      ]
+    }
+  ],
+  "hear": [
+    {
+      "id": "b2-01-h1",
+      "title": "Sunday dinner: home or office?",
+      "band": "B2",
+      "kind": "discussion",
+      "speakersNote": "Sunday dinner at Umm Ṭāriq's: Ṭāriq, Līna, Hāla, Emma and Umm Ṭāriq, and at the very end Abu Ṭāriq. Heard twice. Questions in Ammani; the English is behind the button.",
+      "paras": [
+        [
+          {"x": "يا جَماعة، بِدّي رَأْيْكُم بِصَراحة. مَنار بِدّْها نْحَضِّر الْبَرْنامِج مِن الْبيت، وْنيجي عَالِاسْتودْيو يومين بَسّ.", "tr": "yā jamāʕa, biddi raʔykum bi-ṣarāḥa. Manār biddha nḥaḍḍir il-barnāmij min il-bēt, w-nīji ʕal-istūdyo yōmēn bass.", "en": "Listen, everyone, I want your honest opinion. Manār wants us to prepare the programme from home, and come in to the studio only two days.", "s": "Ṭāriq"},
+          {"x": "وْشو الْمُشْكِلة؟ أَنا صارْلي شَهْر بَشْتْغِل مِن الْبيت يومين بِالْأُسْبوع.", "tr": "w-shū il-mushkile? ana ṣārli shahr bashtghil min il-bēt yōmēn bil-ʔusbūʕ.", "en": "So what's the problem? I've been working from home two days a week for a month.", "s": "Līna"},
+          {"x": "وْمَبْسوطة؟", "tr": "w-mabsūṭa?", "en": "And are you happy?", "s": "Ṭāriq"},
+          {"x": "مِن ناحْية، آه. بَوَفِّر ساعة الصُّبْح وْساعة الْمَسا، وْما في زَحْمة وَلا مُدير فوق راسي.", "tr": "min nāḥye, ā. bawaffir sāʕa iṣ-ṣubḥ w-sāʕa il-masa, w-mā fī zaḥme wala mudīr fōʔ rāsi.", "en": "On the one hand, yes. I save an hour in the morning and an hour in the evening, and there's no traffic and no manager standing over me.", "s": "Līna"},
+          {"x": "وْمِن ناحْية تانْية، بَعْد يومين بَصير أَحْكي مَع الْحيطان.", "tr": "w-min nāḥye tānye, baʕd yōmēn baṣīr aḥki maʕ il-ḥīṭān.", "en": "And on the other hand, after two days I start talking to the walls.", "s": "Līna"},
+          {"x": "عَشان هيك قُلْت لَلْمُدير: يا بَكون بِالْبيت كُلّ الْأُسْبوع، يا بِالصَّيْدَلِيّة كُلّ الْأُسْبوع. يا هيك يا هيك.", "tr": "ʕashān hēk ʔult lal-mudīr: yā bakūn bil-bēt kull il-ʔusbūʕ, yā biṣ-ṣaydaliyye kull il-ʔusbūʕ. yā hēk yā hēk.", "en": "That's why I said to the manager: either I'm at home all week, or at the pharmacy all week. One or the other.", "s": "Līna"},
+          {"x": "وْشو قال؟", "tr": "w-shū ʔāl?", "en": "And what did he say?", "s": "Hāla"},
+          {"x": "قال: يومين. وْخَلَص.", "tr": "ʔāl: yōmēn. w-khalaṣ.", "en": "He said: two days. End of story.", "s": "Līna"},
+          {"x": "مَزْبوط! يا بِنيجي كُلّْنا، يا ما حَدا بيجي.", "tr": "mazbūṭ! yā binīji kullna, yā mā ḥada bīji.", "en": "Exactly! Either we all come in, or nobody does.", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "بَسّ إِنْتَ ما بِتِشْتْغِل لَحالَك يا طارِق. أَنا بِسَنِة الْكورونا عَلَّمْت مِن الْبيت.", "tr": "bass inta mā bitishtghil la-ḥālak yā Ṭāriʔ. ana bi-sanit il-kōrōna ʕallamt min il-bēt.", "en": "But you don't work on your own, Ṭāriq. In the corona year I taught from home.", "s": "Hāla"},
+          {"x": "نُصّ الصَّفّ كان نايِم، وِالنُّصّ التّاني مْسَكِّر الْكاميرا.", "tr": "nuṣṣ iṣ-ṣaff kān nāyim, w-in-nuṣṣ it-tāni msakkir il-kāmīra.", "en": "Half the class was asleep, and the other half had the camera off.", "s": "Hāla"},
+          {"x": "ما بَقْدَر أَعَلِّم تَلاتين وَلَد مِن الْمَطْبَخ، حَتّى لَو دَفَعولي الضِّعْف.", "tr": "mā baʔdar aʕallim talātīn walad min il-maṭbakh, ḥatta law dafaʕūli iḍ-ḍiʕf.", "en": "I can't teach thirty children from the kitchen, even if they paid me double.", "s": "Hāla"},
+          {"x": "شُفْتوا؟ هالة مَعي.", "tr": "shuftu? Hāla maʕi.", "en": "See? Hāla's with me.", "s": "Ṭāriq"},
+          {"x": "أَنا مِش مَعَك وَلا مَعْها. أَنا مَع الْوْلاد.", "tr": "ana mish maʕak wala maʕha. ana maʕ il-wlād.", "en": "I'm not with you or with her. I'm with the children.", "s": "Hāla"},
+          {"x": "طَيِّب، وِالشَّرايِط يا طارِق؟ ما بِتِقْدَر تْجيبْها عَالْبيت؟", "tr": "ṭayyib, w-ish-sharāyiṭ yā Ṭāriʔ? mā bitiʔdar tjībha ʕal-bēt?", "en": "All right, and the tapes, Ṭāriq? Can't you bring them home?", "s": "Līna"},
+          {"x": "أَرْبْعين شَريط، وْمْسَجِّل عُمْرُه تَلاتين سَنة؟ لا يا حَبيبْتي.", "tr": "arbʕīn sharīṭ, w-msajjil ʕumro talātīn sane? la yā ḥabībti.", "en": "Forty tapes, and a recorder thirty years old? No, my dear.", "s": "Ṭāriq"},
+          {"x": "كُلوا، كُلوا، الْأَكِل بِرِد.", "tr": "kulu, kulu, il-ʔakil birid.", "en": "Eat, eat, the food's gone cold.", "s": "Umm Ṭāriq"},
+          {"x": "إيمّا، إِنْتي الْحَكَم. مين مَعُه حَقّ؟", "tr": "Ēmma, inti il-ḥakam. mīn maʕo ḥaʔʔ?", "en": "Emma, you're the referee. Who's right?", "s": "Ṭāriq"},
+          {"x": "أَنا؟ طَيِّب. صَحيح إِنُّه الْبيت بِوَفِّر وَقْت وْمَصاري، بَسّ الْعُزْلة صَعْبة.", "tr": "ana? ṭayyib. ṣaḥīḥ inno il-bēt biwaffir waʔt w-maṣāri, bass il-ʕuzle ṣaʕbe.", "en": "Me? All right. It's true that home saves time and money, but the isolation is hard.", "s": "Emma"},
+          {"x": "وْمَع إِنّي بَرَكِّز أَحْسَن لَحالي، بَشْتاق لَلنّاس. يَعْني كُلّ طَرَف إِلُه مَزايا.", "tr": "w-maʕ inni barakkiz aḥsan la-ḥāli, bashtāʔ lan-nās. yaʕni kull ṭaraf ilo mazāya.", "en": "And although I concentrate better on my own, I miss people. So each side has its advantages.", "s": "Emma"},
+          {"x": "يَعْني ما قُلْتي إِشي!", "tr": "yaʕni mā ʔulti ishi!", "en": "So you haven't said anything!", "s": "Līna"},
+          {"x": "قُلْت! قُلْت إِنُّه كُلّ طَرَف مَعُه حَقّ شْوَيّ.", "tr": "ʔult! ʔult inno kull ṭaraf maʕo ḥaʔʔ shwayy.", "en": "I did! I said each side is a little bit right.", "s": "Emma"},
+          {"x": "هاد اسْمُه ما قُلْتي إِشي.", "tr": "hād ismo mā ʔulti ishi.", "en": "That's what's called saying nothing.", "s": "Ṭāriq"}
+        ],
+        [
+          {"x": "وْإِنْتي يا خالْتو؟ شو رَأْيِك؟", "tr": "w-ʔinti yā khālto? shū raʔyik?", "en": "And you, auntie? What do you think?", "s": "Hāla"},
+          {"x": "أَنا؟ أَنا صارْلي تَلاتين سَنة بَشْتْغِل مِن الْبيت.", "tr": "ana? ana ṣārli talātīn sane bashtghil min il-bēt.", "en": "Me? I've been working from home for thirty years.", "s": "Umm Ṭāriq"},
+          {"x": "طَبْخ، وْغَسيل، وْوْلاد، وْطَلَبِيّات لَلنّاس. وْوَلا حَدا عُمْرُه قال عَنُّه شُغْل.", "tr": "ṭabkh, w-ghasīl, w-wlād, w-ṭalabiyyāt lan-nās. w-wala ḥada ʕumro ʔāl ʕanno shughl.", "en": "Cooking, washing, children, and orders for people. And nobody ever once called it work.", "s": "Umm Ṭāriq"},
+          {"x": "طَيِّب. أَنا بَغْسِل الصّْحون.", "tr": "ṭayyib. ana baghsil iṣ-ṣḥūn.", "en": "Right. I'll wash the dishes.", "s": "Līna"},
+          {"x": "وْأَنا بَنَشِّف.", "tr": "w-ʔana banashshif.", "en": "And I'll dry.", "s": "Abu Ṭāriq"},
+          {"x": "وْأَنا بَعْمَل الشّاي، زَيّ كُلّ مَرّة.", "tr": "w-ʔana baʕmal ish-shāy, zayy kull marra.", "en": "And I'll make the tea, as always.", "s": "Umm Ṭāriq"}
+        ]
+      ],
+      "gloss": [
+        {"x": "فوق راسي", "tr": "fōʔ rāsi", "en": "over me (word for word: above my head)"},
+        {"x": "الْكورونا", "tr": "il-kōrōna", "en": "corona, the pandemic"},
+        {"x": "مْسَكِّر الْكاميرا", "tr": "msakkir il-kāmīra", "en": "with the camera off"},
+        {"x": "الضِّعْف", "tr": "iḍ-ḍiʕf", "en": "double"},
+        {"x": "بِرِد", "tr": "birid", "en": "it has gone cold"},
+        {"x": "الْحيطان", "tr": "il-ḥīṭān", "en": "the walls (one: ḥēṭ)"},
+        {"x": "طَبْخ", "tr": "ṭabkh", "en": "cooking"},
+        {"x": "طَلَبِيّات", "tr": "ṭalabiyyāt", "en": "orders (of food, of goods)"},
+        {"x": "بَنَشِّف", "tr": "banashshif", "en": "I'll dry (the dishes)"}
+      ],
+      "questions": [
+        {"q": "مِن إيمْتى لينا بِتِشْتْغِل مِن الْبيت؟", "qTr": "min ēmta Līna bitishtghil min il-bēt?", "en": "How long has Līna been working from home?", "options": ["مِن شَهْر", "مِن سَنة", "مِن أُسْبوع"], "optionsTr": ["min shahr", "min sane", "min usbūʕ"], "optionsEn": ["for a month", "for a year", "for a week"], "answer": 0},
+        {"q": "قَدّيش بِتْوَفِّر لينا لَمّا تِشْتْغِل مِن الْبيت؟", "qTr": "ʔaddēsh bitwaffir Līna lamma tishtghil min il-bēt?", "en": "How much does Līna save when she works from home?", "options": ["مَصاري الْغَدا كُلّ يوم بِالْأُسْبوع", "ساعْتين بِالْيوم", "الْكَهْرَبا وِالْمَيّ"], "optionsTr": ["maṣāri il-ghada kull yōm bil-ʔusbūʕ", "sāʕtēn bil-yōm", "il-kahraba w-il-mayy"], "optionsEn": ["her lunch money every day of the week", "two hours a day", "electricity and water"], "answer": 1},
+        {"q": "شو قَصْد لينا بِـ«يا هيك يا هيك»؟", "qTr": "shū ʔaṣd Līna bi-«yā hēk yā hēk»?", "en": "What does Līna mean by «yā hēk yā hēk»?", "options": ["إِنّْها مَبْسوطة بِالْيومين، وْما بِدّْها تْغَيِّر إِشي", "إِنّْها بِدّْها تْغَيِّر الشُّغْل كُلُّه", "إِنّْها بِدّْها وَحْدة مِن الِاتْنين بَسّ"], "optionsTr": ["innha mabsūṭa bil-yōmēn, w-mā biddha tghayyir ishi", "innha biddha tghayyir ish-shughl kullo", "innha biddha waḥde min il-itnēn bass"], "optionsEn": ["that she's happy with the two days and doesn't want to change anything", "that she wants to change jobs altogether", "that she wants just one of the two"], "answer": 2},
+        {"q": "شو قال الْمُدير لَلينا؟", "qTr": "shū ʔāl il-mudīr la-Līna?", "en": "What did the manager say to Līna?", "options": ["يومين بَسّ", "كُلّ الْأُسْبوع بِالْبيت", "كُلّ الْأُسْبوع بِالصَّيْدَلِيّة"], "optionsTr": ["yōmēn bass", "kull il-ʔusbūʕ bil-bēt", "kull il-ʔusbūʕ biṣ-ṣaydaliyye"], "optionsEn": ["two days only", "the whole week at home", "the whole week at the pharmacy"], "answer": 0},
+        {"q": "شو بِتِفْهَم مِن قُصِّة هالة عَن سَنِة الْكورونا؟", "qTr": "shū bitifham min ʔuṣṣit Hāla ʕan sanit il-kōrōna?", "en": "What do you understand from Hāla's story about the corona year?", "options": ["إِنُّه الْوْلاد حَبّوا الدَّرْس أَكْتَر مِن الْمَدْرَسة", "إِنُّه ما حَدا كان مَعْها عَنْجَدّ", "إِنُّه الصَّفّ كان أَزْغَر"], "optionsTr": ["inno il-wlād ḥabbu id-dars aktar min il-madrase", "inno mā ḥada kān maʕha ʕanjadd", "inno iṣ-ṣaff kān azghar"], "optionsEn": ["that the children liked the lessons more than school", "that nobody was really with her", "that the class was smaller"], "answer": 1},
+        {"q": "شو قالَت لينا عَن رَأْي إيمّا؟", "qTr": "shū ʔālat Līna ʕan raʔy Ēmma?", "en": "What did Līna say about Emma's view?", "options": ["إِنُّه أَحْسَن رَأْي سِمْعَتُه", "إِنّْها مِتْحَيّْزة لَطارِق", "إِنّْها ما قالَت إِشي"], "optionsTr": ["inno aḥsan raʔy simʕato", "innha mitḥayyze la-Ṭāriʔ", "innha mā ʔālat ishi"], "optionsEn": ["that it's the best view she's heard", "that she's biased towards Ṭāriq", "that she didn't say anything"], "answer": 2},
+        {"q": "ليش سَكْتوا الْكُلّ بَعْد كَلام إِمّ طارِق؟", "qTr": "lēsh saktu il-kull baʕd kalām Imm Ṭāriʔ?", "en": "Why did everyone go quiet after Umm Ṭāriq spoke?", "options": ["لَأِنّْها زِعْلَت مِنْهُم وْقامَت عَالْمَطْبَخ تْجيب الْحِلْو", "لَأِنّ كَلامْها صَحيح، وْما حَدا فَكَّر فيه", "لَأِنّ الْأَكِل بِرِد"], "optionsTr": ["laʔinnha ziʕlat minhum w-ʔāmat ʕal-maṭbakh tjīb il-ḥilu", "laʔinn kalāmha ṣaḥīḥ, w-mā ḥada fakkar fīh", "laʔinn il-ʔakil birid"], "optionsEn": ["because she got cross with them and went to the kitchen to fetch dessert", "because she was right, and nobody had thought of it", "because the food had gone cold"], "answer": 1},
+        {"q": "مين قال إِنُّه بِنَشِّف الصّْحون؟", "qTr": "mīn ʔāl inno binashshif iṣ-ṣḥūn?", "en": "Who said he would dry the dishes?", "options": ["طارِق", "إيمّا", "أَبو طارِق"], "optionsTr": ["Ṭāriʔ", "Ēmma", "Abu Ṭāriʔ"], "optionsEn": ["Ṭāriq", "Emma", "Abu Ṭāriq"], "answer": 2}
+      ]
+    },
+    {
+      "id": "b2-01-h2",
+      "title": "Thursday at seven: the first night",
+      "band": "B2",
+      "kind": "talk",
+      "once": true,
+      "speakersNote": "The first night of season two, live: Manār presents, Emma has her segment, Khālid's grandmother rings from the north, then Abu Khaldūn and Tamāra, and at ten to nine a last caller. Heard once. Questions in Ammani; the English is behind the button.",
+      "paras": [
+        [
+          {"x": "مَسا الْخير يا جَماعة، وْأَهْلا وْسَهْلا بِالْمَوْسِم التّاني مِن خَطّ سَبْعة!", "tr": "masa il-khēr yā jamāʕa, w-ʔahla w-sahla bil-mōsim it-tāni min khaṭṭ sabʕa!", "en": "Good evening, everyone, and welcome to the second season of Line 7!", "s": "Manār"},
+          {"x": "بِالْمَوْسِم الْأَوَّل إِحْنا حْكينا وْإِنْتو سْمِعْتوا. هالْمَرّة إِنْتو بِتِحْكوا، وْإِحْنا بِنِسْمَع.", "tr": "bil-mōsim il-ʔawwal iḥna ḥkēna w-ʔintu smiʕtu. hal-marra intu bitiḥku, w-ʔiḥna binismaʕ.", "en": "In the first season we talked and you listened. This time you talk, and we listen.", "s": "Manār"},
+          {"x": "وِالْخْطوط مَفْتوحة مِن هَسّا لَلسّاعة تِسْعة.", "tr": "w-il-khṭūṭ maftūḥa min hassa las-sāʕa tisʕa.", "en": "And the lines are open from now until nine.", "s": "Manār"},
+          {"x": "وْمَعي بِالِاسْتودْيو إيمّا، بِفَقْرة جْديدة: كِلْمِة الْأُسْبوع. يا هَلا إيمّا!", "tr": "w-maʕi bil-istūdyo Ēmma, bi-faʔra jdīde: kilmit il-ʔusbūʕ. yā hala Ēmma!", "en": "And with me in the studio is Emma, with a new segment: Word of the week. Welcome, Emma!", "s": "Manār"},
+          {"x": "يا هَلا فيكي! أَنا جاهْزة. قولولي شو الْكِلْمة!", "tr": "yā hala fīki! ana jāhze. ʔūlūli shū il-kilme!", "en": "Hello to you! I'm ready. Tell me the word!", "s": "Emma"},
+          {"x": "أَوَّل اتِّصال مِن الشَّمال. تْفَضَّلي يا خالْتو، إِنْتي عَالْهَوا.", "tr": "awwal ittiṣāl min ish-shamāl. tfaḍḍali yā khālto, inti ʕal-hawa.", "en": "The first call is from the north. Go ahead, auntie, you're on air.", "s": "Manār"},
+          {"x": "چيف حالِچ يا بِنْتي؟ إِحْنا بِنِسْتَنّاكي عَالْمَنْسَف.", "tr": "čīf ḥālič yā binti? iḥna binistannāki ʕal-mansaf.", "en": "How are you, my girl? We're waiting for you for mansaf.", "s": "Khālid's grandmother", "dial": "irbid", "amm": {"x": "كيف حالِك يا بِنْتي؟ إِحْنا بِنِسْتَنّاكي عَالْمَنْسَف.", "tr": "kīf ḥālik yā binti? iḥna binistannāki ʕal-mansaf."}},
+          {"x": "كِلْمِتِچ الْيوم: هَلْقيت. يَعْني هَسّا.", "tr": "kilmitič il-yōm: halgēt. yaʕni hassa.", "en": "Your word today: halgēt. It means now.", "s": "Khālid's grandmother", "dial": "irbid", "amm": {"x": "كِلْمِتِك الْيوم: هَسّا.", "tr": "kilmitik il-yōm: hassa."}},
+          {"x": "هَلْأيت؟", "tr": "halʔēt?", "en": "Halʔēt?", "s": "Emma"},
+          {"x": "لا يا بِنْتي! هَلْقيت، هَلْقيت!", "tr": "la yā binti! halgēt, halgēt!", "en": "No, my girl! Halgēt, halgēt!", "s": "Khālid's grandmother", "dial": "irbid", "amm": {"x": "لا يا بِنْتي! هَسّا، هَسّا!", "tr": "la yā binti! hassa, hassa!"}},
+          {"x": "خَلّيها هَسّا يا خالْتو، أَحْسَن!", "tr": "khallīha hassa yā khālto, aḥsan!", "en": "Better leave it at hassa, auntie!", "s": "Manār"},
+          {"x": "طَيِّب: أَنا هَلْأيت بِالِاسْتودْيو، وْبَعْدين بَروح عَالْمَنْسَف. وَعْد!", "tr": "ṭayyib: ana halʔēt bil-istūdyo, w-baʕdēn barūḥ ʕal-mansaf. waʕd!", "en": "All right: I'm halʔēt in the studio, and then I'm going to the mansaf. A promise!", "s": "Emma"},
+          {"x": "يا سَلام! شُكْرًا يا خالْتو، وْسَلّْمي عَلى خالِد.", "tr": "yā salām! shukran yā khālto, w-sallmi ʕala Khālid.", "en": "Wonderful! Thank you, auntie, and say hello to Khālid.", "s": "Manār"}
+        ],
+        [
+          {"x": "وْهَسّا سُؤال الْأُسْبوع: الشُّغْل مِن الْبيت، نِعْمة وِلّا نِقْمة؟ إيمّا، شو رَأْيِك؟", "tr": "w-hassa suʔāl il-ʔusbūʕ: ish-shughl min il-bēt, niʕme willa niʔme? Ēmma, shū raʔyik?", "en": "And now the question of the week: working from home, a blessing or a curse? Emma, what do you think?", "s": "Manār"},
+          {"x": "مِن ناحْية، بِوَفِّر وَقْت وْمَصاري. وْمِن ناحْية تانْية، الْواحَد بِشْتاق لَلزُّمَلا. بِالنِّسْبة إِلي، يومين بِالْبيت أَحْسَن إِشي.", "tr": "min nāḥye, biwaffir waʔt w-maṣāri. w-min nāḥye tānye, il-wāḥad bishtāʔ laz-zumala. bin-nisbe ili, yōmēn bil-bēt aḥsan ishi.", "en": "On the one hand, it saves time and money. On the other hand, you miss your colleagues. For me, two days at home is best.", "s": "Emma"},
+          {"x": "مَعْنا أَبو خَلْدون. تْفَضَّل يا أَبو خَلْدون.", "tr": "maʕna Abu Khaldūn. tfaḍḍal yā Abu Khaldūn.", "en": "We have Abu Khaldūn. Go ahead, Abu Khaldūn.", "s": "Manār"},
+          {"x": "مَسا الْخير. بِصَراحة، إيمّا بِتِحْكي زَيّ الْحَكَم: شْوَيّ لَهون وْشْوَيّ لَهُناك! يا بِنْتي، اخْتاري!", "tr": "masa il-khēr. bi-ṣarāḥa, Ēmma bitiḥki zayy il-ḥakam: shwayy la-hōn w-shwayy la-honāk! yā binti, ikhtāri!", "en": "Good evening. Honestly, Emma talks like a referee: a bit for this side and a bit for that one! Pick one, my girl!", "s": "Abu Khaldūn"},
+          {"x": "وْأَنا مَع الْمَكْتَب، عَلى فِكْرة.", "tr": "w-ʔana maʕ il-maktab, ʕala fikra.", "en": "And I'm for the office, by the way.", "s": "Abu Khaldūn"},
+          {"x": "طَيِّب يا أَبو خَلْدون، بَخْتار: يومين بِالْبيت!", "tr": "ṭayyib yā Abu Khaldūn, bakhtār: yōmēn bil-bēt!", "en": "All right, Abu Khaldūn, I'll choose: two days at home!", "s": "Emma"},
+          {"x": "هاد مِش اخْتِيار يا بِنْتي، هاد حَلّ وَسَط!", "tr": "hād mish ikhtiyār yā binti, hād ḥall wasaṭ!", "en": "That's not choosing, my girl, that's a compromise!", "s": "Abu Khaldūn"},
+          {"x": "وْمَعْنا تَمارا، طالْبة بِالْجامْعة. تْفَضَّلي يا تَمارا.", "tr": "w-maʕna Tamāra, ṭālbe bil-jāmʕa. tfaḍḍali yā Tamāra.", "en": "And we have Tamāra, a university student. Go ahead, Tamāra.", "s": "Manār"},
+          {"x": "مَسا الْخير. أَنا مَع إيمّا: يومين بِالْبيت أَحْسَن إِشي. مَع إِنّي بَشْتاق لَصْحابي، بَوَفِّر ساعْتين بِالْباص كُلّ يوم، وْبَقْرا أَكْتَر.", "tr": "masa il-khēr. ana maʕ Ēmma: yōmēn bil-bēt aḥsan ishi. maʕ inni bashtāʔ la-ṣḥābi, bawaffir sāʕtēn bil-bāṣ kull yōm, w-baʔra aktar.", "en": "Good evening. I'm with Emma: two days at home is best. Although I miss my friends, I save two hours on the bus every day, and I read more.", "s": "Tamāra"},
+          {"x": "شُكْرًا يا تَمارا. صار عِنْد إيمّا فَريق!", "tr": "shukran yā Tamāra. ṣār ʕind Ēmma farīʔ!", "en": "Thank you, Tamāra. Now Emma has a team!", "s": "Manār"}
+        ],
+        [
+          {"x": "السّاعة تِسْعة إِلّا عَشْرة، وْمَعْنا آخِر اتِّصال. مَسا الْخير يا عَمّي، مين مَعْنا؟", "tr": "is-sāʕa tisʕa illa ʕashra, w-maʕna ākhir ittiṣāl. masa il-khēr yā ʕammi, mīn maʕna?", "en": "It's ten to nine, and we have one last call. Good evening, sir, who's this?", "s": "Manār"},
+          {"x": "الِاسْم مِش مُهِمّ هَسّا. الْمُهِمّ الْقُصّة.", "tr": "il-ism mish muhimm hassa. il-muhimm il-ʔuṣṣa.", "en": "The name doesn't matter now. What matters is the story.", "s": "Last caller"},
+          {"x": "شايْفين الصّورة اللّي بِقَهْوِة يَزَن؟ الزَّلَمة أَبو شَنَب اللّي وَرا الشّوفير؟ هادا أَنا.", "tr": "shāyfīn iṣ-ṣūra illi bi-ʔahwit Yazan? iz-zalame abu shanab illi wara ish-shōfēr? hāda ana.", "en": "You know the photo in Yazan's café? The man with the moustache behind the driver? That's me.", "s": "Last caller"},
+          {"x": "وْعِنْدي الْقُصّة الْحَقيقِيّة تَبَعْت خَطّ سَبْعة، الْقُصّة اللّي ما حَدا حَكاها. بِسَنِة", "tr": "w-ʕindi il-ʔuṣṣa il-ḥaʔīʔiyye tabaʕt khaṭṭ sabʕa, il-ʔuṣṣa illi mā ḥada ḥakāha. bi-sanit", "en": "And I have the real story of line 7, the story nobody has told. In the year", "s": "Last caller"},
+          {"x": "أَلو؟ يا عَمّي؟ أَلو؟ انْقَطَع الْخَطّ.", "tr": "alō? yā ʕammi? alō? inʔaṭaʕ il-khaṭṭ.", "en": "Hello? Sir? Hello? The line's gone dead.", "s": "Manār"},
+          {"x": "إِذا بِتِسْمَعْنا يا عَمّي، اتَّصِل كَمان مَرّة. إِحْنا هون كُلّ خَميس.", "tr": "iza bitismaʕna yā ʕammi, ittaṣil kamān marra. iḥna hōn kull khamīs.", "en": "If you can hear us, sir, call again. We're here every Thursday.", "s": "Manār"}
+        ]
+      ],
+      "gloss": [
+        {"x": "يا هَلا", "tr": "yā hala", "en": "hello, welcome (warm, Jordanian)"},
+        {"x": "هَلْقيت", "tr": "halgēt", "en": "northern and rural: now (Amman: hassa)"},
+        {"x": "نِعْمة وِلّا نِقْمة", "tr": "niʕme willa niʔme", "en": "a blessing or a curse"},
+        {"x": "اخْتاري", "tr": "ikhtāri", "en": "choose (to a woman)"},
+        {"x": "أَبو شَنَب", "tr": "abu shanab", "en": "the man with the moustache"},
+        {"x": "الْحَقيقِيّة", "tr": "il-ḥaʔīʔiyye", "en": "real, true (f)"},
+        {"x": "أَلو", "tr": "alō", "en": "hello (on the phone)"}
+      ],
+      "questions": [
+        {"q": "شو اسِم فَقْرِة إيمّا؟", "qTr": "shū isim faʔrit Ēmma?", "en": "What is Emma's segment called?", "options": ["كِلْمِة الْأُسْبوع", "سُؤال الْأُسْبوع", "قُصِّة الْأُسْبوع"], "optionsTr": ["kilmit il-ʔusbūʕ", "suʔāl il-ʔusbūʕ", "ʔuṣṣit il-ʔusbūʕ"], "optionsEn": ["Word of the week", "Question of the week", "Story of the week"], "answer": 0},
+        {"q": "شو مَعْنى الْكِلْمة اللّي عَلَّمَتْها السِّتّ لَإيمّا؟", "qTr": "shū maʕna il-kilme illi ʕallamatha is-sitt la-ʔĒmma?", "en": "What does the word the old lady taught Emma mean?", "options": ["بُكْرة", "هَسّا", "بَعْدين"], "optionsTr": ["bukra", "hassa", "baʕdēn"], "optionsEn": ["tomorrow", "now", "later"], "answer": 1},
+        {"q": "شو بِدّْها السِّتّ مِن إيمّا؟", "qTr": "shū biddha is-sitt min Ēmma?", "en": "What does the old lady want from Emma?", "options": ["تِحْكي مَع خالِد", "تِتْعَلَّم الطَّبْخ", "تيجي عَالْمَنْسَف"], "optionsTr": ["tiḥki maʕ Khālid", "titʕallam iṭ-ṭabkh", "tīji ʕal-mansaf"], "optionsEn": ["to talk to Khālid", "to learn to cook", "to come for mansaf"], "answer": 2},
+        {"q": "شو رَأْي إيمّا بِالشُّغْل مِن الْبيت؟", "qTr": "shū raʔy Ēmma bish-shughl min il-bēt?", "en": "What is Emma's view of working from home?", "options": ["كُلّ الْأُسْبوع بِالْبيت أَحْسَن إِشي", "ما بِتْحِبُّه بِالْمَرّة", "يومين بِالْبيت أَحْسَن إِشي"], "optionsTr": ["kull il-ʔusbūʕ bil-bēt aḥsan ishi", "mā bitḥibbo bil-marra", "yōmēn bil-bēt aḥsan ishi"], "optionsEn": ["The whole week at home is best.", "She doesn't like it at all.", "Two days at home is best."], "answer": 2},
+        {"q": "شو بِدّ أَبو خَلْدون مِن إيمّا؟", "qTr": "shū bidd Abu Khaldūn min Ēmma?", "en": "What does Abu Khaldūn want from Emma?", "options": ["تِسْكُت", "تِخْتار طَرَف", "تْروح عَالْمَكْتَب"], "optionsTr": ["tiskut", "tikhtār ṭaraf", "trūḥ ʕal-maktab"], "optionsEn": ["to be quiet", "to pick a side", "to go to the office"], "answer": 1},
+        {"q": "أَبو خَلْدون مَع مين؟", "qTr": "Abu Khaldūn maʕ mīn?", "en": "Whose side is Abu Khaldūn on?", "options": ["مَع الْمَكْتَب", "مَع الشُّغْل مِن الْبيت", "مِش مَع حَدا"], "optionsTr": ["maʕ il-maktab", "maʕ ish-shughl min il-bēt", "mish maʕ ḥada"], "optionsEn": ["the office", "working from home", "nobody's"], "answer": 0},
+        {"q": "مين آخِر واحَد اتَّصَل، حَسَب كَلامُه؟", "qTr": "mīn ākhir wāḥad ittaṣal, ḥasab kalāmo?", "en": "Who is the last caller, by his own account?", "options": ["واحَد مِن رُكّاب الْباص بِالصّورة", "شوفير الْباص اللّي بِالصّورة", "صاحِب الْقَهْوة اللّي فيها الصّورة"], "optionsTr": ["wāḥad min rukkāb il-bāṣ biṣ-ṣūra", "shōfēr il-bāṣ illi biṣ-ṣūra", "ṣāḥib il-ʔahwe illi fīha iṣ-ṣūra"], "optionsEn": ["one of the bus passengers in the photo", "the bus driver in the photo", "the owner of the café with the photo"], "answer": 0},
+        {"q": "شو صار بِالْآخِر؟", "qTr": "shū ṣār bil-ʔākhir?", "en": "What happened at the end?", "options": ["الزَّلَمة حَكى الْقُصّة كُلّْها", "انْقَطَع الْخَطّ", "مَنار سَكَّرَت الْخَطّ"], "optionsTr": ["iz-zalame ḥaka il-ʔuṣṣa kullha", "inʔaṭaʕ il-khaṭṭ", "Manār sakkarat il-khaṭṭ"], "optionsEn": ["The man told the whole story.", "The line went dead.", "Manār hung up."], "answer": 1}
+      ]
+    }
+  ],
+  "dictation": [
+    {
+      "id": "b2-01-d",
+      "title": "Making your case",
+      "lines": [
+        {"x": "بِالنِّسْبة إِلي، الشُّغْل مِن الْبيت أَحْسَن.", "tr": "bin-nisbe ili, ish-shughl min il-bēt aḥsan.", "en": "For me, working from home is better."},
+        {"x": "مِن ناحْية تانْية، بِنِشْتاق لَلزُّمَلا.", "tr": "min nāḥye tānye, binishtāʔ laz-zumala.", "en": "On the other hand, we miss our colleagues."},
+        {"x": "صَحيح بَسّ، الْمَصاري مِش كُلّ إِشي.", "tr": "ṣaḥīḥ bass, il-maṣāri mish kull ishi.", "en": "True, but money isn't everything."},
+        {"x": "مَع إِنُّه تَعْبان، كَمَّل الشُّغْل.", "tr": "maʕ inno taʕbān, kammal ish-shughl.", "en": "Although he's tired, he carried on working."},
+        {"x": "حَتّى لَو الطَّريق طَويل، بَروح عَالْمَكْتَب.", "tr": "ḥatta law iṭ-ṭarīʔ ṭawīl, barūḥ ʕal-maktab.", "en": "Even if the road is long, I go to the office."},
+        {"x": "يا بِنيجي كُلّْنا يا ما حَدا بيجي. يا هيك يا هيك.", "tr": "yā binīji kullna yā mā ḥada bīji. yā hēk yā hēk.", "en": "Either we all come or nobody comes. One or the other."},
+        {"x": "اتَّفَقْنا عَلى حَلّ وَسَط.", "tr": "ittafaʔna ʕala ḥall wasaṭ.", "en": "We agreed on a compromise."},
+        {"x": "أَنا مُسْتَعِدّ أَتْنازَل عَن يوم.", "tr": "ana mustaʕidd atnāzal ʕan yōm.", "en": "I'm willing to give up a day."},
+        {"x": "شو بُرْهانَك عَلى هالْحَكي؟", "tr": "shū burhānak ʕala hal-ḥaki?", "en": "What's your proof of that?"},
+        {"x": "عَلى كُلّ حال، الْقَرار مِش إِلي.", "tr": "ʕala kull ḥāl, il-qarār mish ili.", "en": "Anyway, the decision isn't mine."}
+      ]
+    }
+  ],
+  "translate": [
+    {
+      "id": "b2-01-tr",
+      "title": "A listener writes in",
+      "intro": "A listener's message to Line 7, after the question of the week.",
+      "lines": [
+        {"en": "Although working from home saves time, I miss my colleagues.", "x": "مَع إِنُّه الشُّغْل مِن الْبيت بِوَفِّر وَقْت، بَشْتاق لَلزُّمَلا.", "tr": "maʕ inno ish-shughl min il-bēt biwaffir waʔt, bashtāʔ laz-zumala.", "alts": ["مَع إِنُّه الشُّغْل مِن الْبيت بِوَفِّر وَقْت، بَشْتاق لَلزُّمَلا.", "مَع إِنّ الشُّغْل مِن الْبيت بِوَفِّر الْوَقْت، بَشْتاق لَلزُّمَلا."], "altsTr": ["maʕ inno ish-shughl min il-bēt biwaffir waʔt, bashtāʔ laz-zumala.", "maʕ inn ish-shughl min il-bēt biwaffir il-waʔt, bashtāʔ laz-zumala."]},
+        {"en": "On the one hand I concentrate better at home; on the other hand nobody sees what I do.", "x": "مِن ناحْية، بَرَكِّز أَحْسَن بِالْبيت، وْمِن ناحْية تانْية، ما حَدا بِشوف شو بَعْمَل.", "tr": "min nāḥye, barakkiz aḥsan bil-bēt, w-min nāḥye tānye, mā ḥada bishūf shū baʕmal.", "alts": ["مِن ناحْية، تَرْكيزي بِالْبيت أَحْسَن، وْمِن ناحْية تانْية، ما حَدا بِشوف شو بَعْمَل.", "مِن ناحْية، بِالْبيت بَرَكِّز أَحْسَن، وْمِن ناحْية تانْية، ما حَدا بِشوف شُغْلي."], "altsTr": ["min nāḥye, tarkīzi bil-bēt aḥsan, w-min nāḥye tānye, mā ḥada bishūf shū baʕmal.", "min nāḥye, bil-bēt barakkiz aḥsan, w-min nāḥye tānye, mā ḥada bishūf shughli."]},
+        {"en": "Even if they paid me more, I wouldn't work from home all week.", "x": "حَتّى لَو دَفَعولي أَكْتَر، ما بَشْتْغِل مِن الْبيت كُلّ الْأُسْبوع.", "tr": "ḥatta law dafaʕūli aktar, mā bashtghil min il-bēt kull il-ʔusbūʕ.", "alts": ["حَتّى لَو دَفَعولي أَكْتَر، ما رَح أَشْتْغِل مِن الْبيت كُلّ الْأُسْبوع.", "حَتّى لَو عْطوني أَكْتَر، ما بَشْتْغِل مِن الْبيت كُلّ الْأُسْبوع."], "altsTr": ["ḥatta law dafaʕūli aktar, mā raḥ ashtghil min il-bēt kull il-ʔusbūʕ.", "ḥatta law ʕṭūni aktar, mā bashtghil min il-bēt kull il-ʔusbūʕ."]},
+        {"en": "But my manager says it's either the whole week at home or the whole week at the office.", "x": "بَسّ مُديري بِقول يا كُلّ الْأُسْبوع بِالْبيت، يا كُلّ الْأُسْبوع بِالْمَكْتَب.", "tr": "bass mudīri biʔūl yā kull il-ʔusbūʕ bil-bēt, yā kull il-ʔusbūʕ bil-maktab.", "alts": ["بَسّ الْمُدير تَبَعي بِقول يا كُلّ الْأُسْبوع بِالْبيت، يا كُلّ الْأُسْبوع بِالْمَكْتَب.", "بَسّ مُديري بِقول يا الْأُسْبوع كُلُّه بِالْبيت، يا الْأُسْبوع كُلُّه بِالْمَكْتَب."], "altsTr": ["bass il-mudīr tabaʕi biʔūl yā kull il-ʔusbūʕ bil-bēt, yā kull il-ʔusbūʕ bil-maktab.", "bass mudīri biʔūl yā il-ʔusbūʕ kullo bil-bēt, yā il-ʔusbūʕ kullo bil-maktab."]},
+        {"en": "In the end we agreed on a compromise: two days at home and the rest at the office.", "x": "بِالْآخِر اتَّفَقْنا عَلى حَلّ وَسَط: يومين بِالْبيت، وِالْباقي بِالْمَكْتَب.", "tr": "bil-ʔākhir ittafaʔna ʕala ḥall wasaṭ: yōmēn bil-bēt, w-il-bāʔi bil-maktab.", "alts": ["بِالْآخِر اتَّفَقْنا عَلى حَلّ وَسَط: يومين مِن الْبيت، وِالْباقي بِالْمَكْتَب."], "altsTr": ["bil-ʔākhir ittafaʔna ʕala ḥall wasaṭ: yōmēn min il-bēt, w-il-bāʔi bil-maktab."]},
+        {"en": "Thank you for the question of the week!", "x": "شُكْرًا عَلى سُؤال الْأُسْبوع!", "tr": "shukran ʕala suʔāl il-ʔusbūʕ!", "alts": ["شُكْرًا كْتير عَلى سُؤال الْأُسْبوع!"], "altsTr": ["shukran ktīr ʕala suʔāl il-ʔusbūʕ!"]}
+      ]
+    }
+  ],
+  "back": [
+    {
+      "id": "b2-01-b",
+      "title": "Ṭāriq's voice note to Manār",
+      "sents": [
+        {"x": "مَنار، أَنا طارِق. فَكَّرْت كْتير مِن مْبارِح.", "tr": "Manār, ana Ṭāriʔ. fakkart ktīr min mbāriḥ.", "en": "Manār, it's Ṭāriq. I've thought a lot since yesterday."},
+        {"x": "أَنا فاهْمِك، وْمَعِك حَقّ بِالْمَصاري.", "tr": "ana fāhmik, w-maʕik ḥaʔʔ bil-maṣāri.", "en": "I understand you, and you're right about the money."},
+        {"x": "فُؤاد مِش رَح يِسْتَنّى، وْأَنا بَعْرِف.", "tr": "Fuʔād mish raḥ yistanna, w-ʔana baʕrif.", "en": "Fuʔād isn't going to wait, and I know it."},
+        {"x": "بَسّ الشَّرايِط وِالْأَجْهِزة بِالْمَحَطّة، وْما بِتِطْلَع مِنْها.", "tr": "bass ish-sharāyiṭ w-il-ʔajhize bil-maḥaṭṭa, w-mā bitiṭlaʕ minha.", "en": "But the tapes and the machines are at the station, and they don't leave it."},
+        {"x": "يا بِنيجي كُلّْنا، يا ما حَدا بيجي.", "tr": "yā binīji kullna, yā mā ḥada bīji.", "en": "Either we all come in, or nobody does."},
+        {"x": "مْبارِح عَالْعَشا، إِمّي قالَت جُمْلة خَلَّتْني أَفَكِّر.", "tr": "mbāriḥ ʕal-ʕasha, immi ʔālat jumle khallatni afakkir.", "en": "Yesterday at dinner, my mother said a sentence that made me think."},
+        {"x": "ما بَعْرِف إِذا أَقْنَعَتْني، بَسّ خَلَّتْني أَسْكُت.", "tr": "mā baʕrif iza aʔnaʕatni, bass khallatni askut.", "en": "I don't know if she convinced me, but she made me go quiet."},
+        {"x": "خَلّينا نْلاقي حَلّ وَسَط. أَنا مُسْتَعِدّ أَتْنازَل عَن يوم أَو يومين.", "tr": "khallīna nlāʔi ḥall wasaṭ. ana mustaʕidd atnāzal ʕan yōm aw yōmēn.", "en": "Let's find a compromise. I'm willing to give up a day or two."},
+        {"x": "وْبِصَراحة، أَنا مِش زَعْلان مِنِّك، وَلا مِن فُؤاد.", "tr": "w-bi-ṣarāḥa, ana mish zaʕlān minnik, wala min Fuʔād.", "en": "And honestly, I'm not cross with you, or with Fuʔād."},
+        {"x": "بَسّ الْأَرْبِعا لا. الْأَرْبِعا لَأَبو جَميل.", "tr": "bass il-ʔarbiʕa la. il-ʔarbiʕa la-ʔAbu Jamīl.", "en": "But not Wednesday. Wednesday is Abu Jamīl's."},
+        {"x": "اِحْكيلي بُكْرة، أَو تَعالي عَالْمَحَطّة يوم الْأَرْبِعا.", "tr": "iḥkīli bukra, aw taʕāli ʕal-maḥaṭṭa yōm il-ʔarbiʕa.", "en": "Call me tomorrow, or come to the station on Wednesday."}
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "b2-01-sc",
+      "title": "Manār's plan",
+      "speaker": "Manār",
+      "brief": "You are Emma. On Wednesday, at the kitchen table at the station, Manār shows you her plan to prepare the programme from home. Weigh it, argue, give a little and reach a deal. Talk to her as to a woman (inti); she talks to you the same way.",
+      "turns": [
+        {"npc": "تْفَضَّلي يا إيمّا. بِدّي رَأْيِك بِصَراحة بِخُطّْتي: التَّحْضير مِن الْبيت، وِالِاسْتودْيو بَسّ الْأَرْبِعا وِالْخَميس.", "npcEn": "Have a seat, Emma. I want your honest opinion of my plan: preparation from home, and the studio only on Wednesday and Thursday.", "tr": "tfaḍḍali yā Ēmma. biddi raʔyik bi-ṣarāḥa bi-khuṭṭti: it-taḥḍīr min il-bēt, w-il-istūdyo bass il-ʔarbiʕa w-il-khamīs.", "intent": "Weigh the plan: one advantage and one drawback.", "accept": ["بِالنِّسْبة إِلي، الْخُطّة إِلْها مَزايا وْسَلْبِيّات. مِن ناحْية بِنْوَفِّر مَصاري، وْمِن ناحْية تانْية بِنِشْتاق لَلْقَعْدة مَع بَعْض.", "مِن ناحْية، بِنْوَفِّر وَقْت الطَّريق. وْمِن ناحْية تانْية، الشَّرايِط كُلّْها بِالْمَحَطّة."], "acceptTr": ["bin-nisbe ili, il-khuṭṭa ilha mazāya w-salbiyyāt. min nāḥye binwaffir maṣāri, w-min nāḥye tānye binishtāʔ lal-ʔaʕde maʕ baʕḍ.", "min nāḥye, binwaffir waʔt iṭ-ṭarīʔ. w-min nāḥye tānye, ish-sharāyiṭ kullha bil-maḥaṭṭa."], "require": [{"label": "weighing: bin-nisbe ili, min nāḥye", "type": "contains", "any": ["بِالنِّسْبة", "ناحْية"]}], "free": true},
+        {"npc": "طَيِّب. وْلَو إِنْتي مَكاني، شو بِتِعْمَلي؟", "npcEn": "All right. And if you were in my place, what would you do?", "tr": "ṭayyib. w-law inti makāni, shū bitiʕmali?", "intent": "Say you would keep the studio more days, with two reasons in order.", "accept": ["أَوَّل إِشي، الشَّرايِط وِالْمْسَجِّل بِالْمَحَطّة. تاني إِشي، الْأَفْكار بِتيجي وْإِحْنا مَع بَعْض. عَشان هيك بَخَلّي الِاسْتودْيو أَكْتَر مِن يومين.", "كُنْت بَخَلّي الِاسْتودْيو تَلات أَيّام: أَوَّل إِشي عَشان الشَّرايِط، وْتاني إِشي عَشان النّاس اللّي بِتْفوت عَلينا."], "acceptTr": ["awwal ishi, ish-sharāyiṭ w-il-msajjil bil-maḥaṭṭa. tāni ishi, il-ʔafkār bitīji w-ʔiḥna maʕ baʕḍ. ʕashān hēk bakhalli il-istūdyo aktar min yōmēn.", "kunt bakhalli il-istūdyo talāt ayyām: awwal ishi ʕashān ish-sharāyiṭ, w-tāni ishi ʕashān in-nās illi bitfūt ʕalēna."], "require": [{"label": "reasons in order: awwal ishi, tāni ishi", "type": "contains", "any": ["أَوَّل", "تاني"]}], "free": true},
+        {"npc": "بَسّ فُؤاد قَرَّر وْخَلَص: لازِم نْوَفِّر الرُّبْع. شو بِدّي أَعْمِل؟", "npcEn": "But Fuʔād has decided, full stop: we have to save a quarter. What am I supposed to do?", "tr": "bass Fuʔād ʔarrar w-khalaṣ: lāzim nwaffir ir-rubʕ. shū biddi aʕmil?", "intent": "Grant her the point about money, but keep your view, with maʕ inn or ḥatta law.", "accept": ["مَعِك حَقّ بِهاي، بَسّ حَتّى لَو وَفَّرْنا، ما لازِم نِخْسَر الْبَرْنامِج.", "صَحيح، بَسّ مَع إِنّ الْمَصاري مُهِمّة، الْبَرْنامِج أَهَمّ."], "acceptTr": ["maʕik ḥaʔʔ bi-hāy, bass ḥatta law waffarna, mā lāzim nikhsar il-barnāmij.", "ṣaḥīḥ, bass maʕ inn il-maṣāri muhimme, il-barnāmij ahamm."], "require": [{"label": "granting the point: maʕik ḥaʔʔ, ṣaḥīḥ", "type": "contains", "any": ["مَعِك حَقّ", "صَحيح"]}, {"label": "although, even if: maʕ inn, ḥatta law", "type": "contains", "any": ["مَع إِنّ", "مَع إِنُّه", "حَتّى لَو"]}], "free": true},
+        {"npc": "يَعْني شو الْحَلّ؟", "npcEn": "So what's the solution?", "tr": "yaʕni shū il-ḥall?", "intent": "Propose a compromise.", "accept": ["خَلّينا نْلاقي حَلّ وَسَط: يومين مِن الْبيت، وِالْباقي بِالِاسْتودْيو.", "شو رَأْيِك بِحَلّ وَسَط؟ بِنِشْتْغِل مِن الْبيت يومين، وْبِنيجي تَلات أَيّام."], "acceptTr": ["khallīna nlāʔi ḥall wasaṭ: yōmēn min il-bēt, w-il-bāʔi bil-istūdyo.", "shū raʔyik bi-ḥall wasaṭ? binishtghil min il-bēt yōmēn, w-binīji talāt ayyām."], "require": [{"label": "a compromise: ḥall wasaṭ", "type": "contains", "any": ["حَلّ وَسَط"]}], "free": true},
+        {"npc": "أَيّ يومين؟", "npcEn": "Which two days?", "tr": "ayy yōmēn?", "intent": "Say Sunday and Monday from home, and the studio from Tuesday to Thursday.", "accept": ["الْأَحَد وِالْإِتْنين مِن الْبيت، وْمِن التَّلاتا لَلْخَميس بِالِاسْتودْيو.", "الْأَحَد وِالْإِتْنين بِالْبيت، وِالتَّلاتا وِالْأَرْبِعا وِالْخَميس بِالِاسْتودْيو."], "acceptTr": ["il-ʔaḥad w-il-ʔitnēn min il-bēt, w-min it-talāta lal-khamīs bil-istūdyo.", "il-ʔaḥad w-il-ʔitnēn bil-bēt, w-it-talāta w-il-ʔarbiʕa w-il-khamīs bil-istūdyo."], "require": [{"label": "the days: il-ʔaḥad, il-ʔitnēn", "type": "contains", "any": ["الْأَحَد", "الْإِتْنين"]}], "free": true},
+        {"npc": "وْطارِق؟ هُوِّ بِدُّه الْخَمْس أَيّام بِالِاسْتودْيو.", "npcEn": "And Ṭāriq? He wants all five days in the studio.", "tr": "w-Ṭāriʔ? huwwe biddo il-khams ayyām bil-istūdyo.", "intent": "Say Ṭāriq gives up two days and she gives up one.", "accept": ["طارِق بِتْنازَل عَن يومين، وْإِنْتي بِتِتْنازَلي عَن يوم.", "هُوِّ بِتْنازَل عَن يومين، وْإِنْتي عَن يوم. هيك الْكُلّ بِتْنازَل شْوَيّ."], "acceptTr": ["Ṭāriʔ bitnāzal ʕan yōmēn, w-ʔinti bititnāzali ʕan yōm.", "huwwe bitnāzal ʕan yōmēn, w-ʔinti ʕan yōm. hēk il-kull bitnāzal shwayy."], "require": [{"label": "giving up: tnāzal ʕan", "type": "contains", "any": ["بِتْنازَل", "بِتِتْنازَلي", "تْنازَل", "يِتْنازَل", "تِتْنازَلي"]}], "free": true},
+        {"npc": "وِالْمَصاري؟ فُؤاد بِدُّه أَرْقام.", "npcEn": "And the money? Fuʔād wants figures.", "tr": "w-il-maṣāri? Fuʔād biddo arʔām.", "intent": "Say that even if the studio is closed only two days, you save on electricity and travel.", "accept": ["حَتّى لَو سَكَّرْنا يومين بَسّ، بِنْوَفِّر كَهْرَبا وْمُواصَلات.", "حَتّى لَو الِاسْتودْيو مْسَكَّر يومين بَسّ، بِنْوَفِّر شْوَيّ مَصاري."], "acceptTr": ["ḥatta law sakkarna yōmēn bass, binwaffir kahraba w-muwāṣalāt.", "ḥatta law il-istūdyo msakkar yōmēn bass, binwaffir shwayy maṣāri."], "require": [{"label": "even if: ḥatta law", "type": "contains", "any": ["حَتّى لَو"]}, {"label": "saving: waffar", "type": "contains", "any": ["بِنْوَفِّر", "نْوَفِّر", "وَفَّرْنا", "تَوْفير"]}], "free": true},
+        {"npc": "ماشي. يَعْني شو اتَّفَقْنا؟", "npcEn": "Fine. So what have we agreed?", "tr": "māshi. yaʕni shū ittafaʔna?", "intent": "Sum up the deal, starting with yaʕni ittafaʔna.", "accept": ["يَعْني اتَّفَقْنا: الْأَحَد وِالْإِتْنين مِن الْبيت، وْمِن التَّلاتا لَلْخَميس بِالِاسْتودْيو.", "اتَّفَقْنا عَلى حَلّ وَسَط: يومين مِن الْبيت، وْتَلات أَيّام بِالِاسْتودْيو."], "acceptTr": ["yaʕni ittafaʔna: il-ʔaḥad w-il-ʔitnēn min il-bēt, w-min it-talāta lal-khamīs bil-istūdyo.", "ittafaʔna ʕala ḥall wasaṭ: yōmēn min il-bēt, w-talāt ayyām bil-istūdyo."], "require": [{"label": "agreed: ittafaʔna", "type": "contains", "any": ["اتَّفَقْنا"]}], "free": true}
+      ]
+    }
+  ],
+  "talk": [
+    {
+      "id": "b2-01-k",
+      "title": "Home or office",
+      "brief": "Answer Hāla and Līna about yourself, compare two pictures for Ṭāriq, give Manār a short talk, do the role play with Duktōra Lama, tell Hāla about a compromise, then argue with Ṭāriq. Answer in Ammani, four or five sentences each, more for the talk and the argument.",
+      "prompts": [
+        {"x": "وين بِتِشْتِغْلي أَو بِتِدْرُسي أَحْسَن؟ وْليش؟", "tr": "wēn bitishtighli aw bitidrusi aḥsan? w-lēsh?", "en": "Where do you work or study best? And why? (to a woman)", "s": "Hāla", "hints": ["بِالنِّسْبة إِلي ...", "أَوَّل إِشي ...", "وْتاني إِشي ...", "بَسّ ..."], "hintsTr": ["bin-nisbe ili ...", "awwal ishi ...", "w-tāni ishi ...", "bass ..."], "model": [{"x": "بِالنِّسْبة إِلي، بَشْتْغِل أَحْسَن بِالْمَكْتَب. أَوَّل إِشي، بِالْبيت كُلّ شْوَيّ في إِشي: الْمَطْبَخ، وِالتَّلَفون، وِالْغَسيل. تاني إِشي، بِالْمَكْتَب بَسْأَل الزُّمَلا لَمّا ما بَعْرِف إِشي. بَسّ بَقْرا أَحْسَن بِالْبيت، بِاللّيل، لَمّا الْكُلّ نايِم.", "tr": "bin-nisbe ili, bashtghil aḥsan bil-maktab. awwal ishi, bil-bēt kull shwayy fī ishi: il-maṭbakh, w-it-talafōn, w-il-ghasīl. tāni ishi, bil-maktab basʔal iz-zumala lamma mā baʕrif ishi. bass baʔra aḥsan bil-bēt, bil-lēl, lamma il-kull nāyim.", "en": "For me, I work better at the office. First, at home there's always something: the kitchen, the phone, the washing. Second, at the office I ask my colleagues when I don't know something. But I read better at home, at night, when everyone's asleep."}], "model2": [{"x": "أَنا بَدْرُس أَحْسَن بِالْمَكْتَبة. مَع إِنّْها بَعيدة عَن بيتي، هِيِّ هادْية، وْما حَدا بِحْكي مَعي. بِالْبيت أَخوي الزّْغير بِفوت عَلَيّ كُلّ شْوَيّ بِسُؤال، وْما بَقْدَر أَرَكِّز.", "tr": "ana badrus aḥsan bil-maktabe. maʕ innha baʕīde ʕan bēti, hiyye hādye, w-mā ḥada biḥki maʕi. bil-bēt akhūy iz-zghīr bifūt ʕalayy kull shwayy bi-suʔāl, w-mā baʔdar arakkiz.", "en": "I study better at the library. Although it's far from my house, it's quiet, and nobody talks to me. At home my little brother comes in every few minutes with a question, and I can't concentrate."}]},
+        {"x": "الطَّريق عَالشُّغْل أَو عَالْجامْعة: قَدّيش بِتِدْفَعي، وْكيف بِتْروحي؟", "tr": "iṭ-ṭarīʔ ʕash-shughl aw ʕal-jāmʕa: ʔaddēsh bitidfaʕi, w-kīf bitrūḥi?", "en": "Your journey to work or to university: how much do you pay, and how do you get there? (to a woman)", "s": "Līna", "hints": ["بَرْكَب ...", "بِالشَّهْر بَدْفَع ...", "مَع إِنُّه ...", "لَو بَشْتْغِل مِن الْبيت ..."], "hintsTr": ["barkab ...", "bish-shahr badfaʕ ...", "maʕ inno ...", "law bashtghil min il-bēt ..."], "model": [{"x": "بَرْكَب باصين رايِح وْباصين جاي، وْبِالشَّهْر بَدْفَع حَوالي أَرْبْعين دينار. مَع إِنُّه الْمَصاري مِش كْتير، الطَّريق بِتاخُد مِنّي ساعة الصُّبْح وْساعة الْمَسا. لَو بَشْتْغِل مِن الْبيت يومين، بَوَفِّر مَصاري وْبَنام أَكْتَر.", "tr": "barkab bāṣēn rāyiḥ w-bāṣēn jāy, w-bish-shahr badfaʕ ḥawāli arbʕīn dīnār. maʕ inno il-maṣāri mish ktīr, iṭ-ṭarīʔ bitākhud minni sāʕa iṣ-ṣubḥ w-sāʕa il-masa. law bashtghil min il-bēt yōmēn, bawaffir maṣāri w-banām aktar.", "en": "I take two buses there and two back, and I pay about forty dinars a month. Although it isn't much money, the road takes an hour of my morning and an hour of my evening. If I worked from home two days, I'd save money and sleep more."}]},
+        {"x": "شوفي هالصّورْتين: وَحْدة فيها طاوْلِة مَطْبَخ وْعَليها لابْتوب، وِالتّانْية مَكْتَب كْبير فيه ناس كْتير. قارْني بيناتْهُم: شو مَزايا كُلّ وَحْدة، وْشو سَلْبِيّاتْها؟", "tr": "shūfi haṣ-ṣūrtēn: waḥde fīha ṭāwlit maṭbakh w-ʕalēha lābtōb, w-it-tānye maktab kbīr fīh nās ktīr. ʔārni bēnāthum: shū mazāya kull waḥde, w-shū salbiyyātha?", "en": "Look at these two pictures: one has a kitchen table with a laptop on it, the other a big office with lots of people. Compare them: what are the advantages of each, and what are the drawbacks? (to a woman)", "s": "Ṭāriq", "hints": ["بِالصّورة الْأولى ...", "مِن ناحْية ...", "وْمِن ناحْية تانْية ...", "بِالنِّسْبة إِلي ..."], "hintsTr": ["biṣ-ṣūra il-ʔūla ...", "min nāḥye ...", "w-min nāḥye tānye ...", "bin-nisbe ili ..."], "model": [{"x": "بِالصّورة الْأولى في طاوْلِة مَطْبَخ وْلابْتوب. الْمِيزة إِنُّه ما في طَريق وَلا زَحْمة، وِالْواحَد بِشْتْغِل عَلى راحْتُه. بَسّ السَّلْبِيّة الْعُزْلة، وِالْمَطْبَخ مِش مَكْتَب. بِالصّورة التّانْية في ناس كْتير: مِن ناحْية بِتِسْأَل وْبِتِتْعَلَّم مِن غيرَك، وْمِن ناحْية تانْية في صوت وْفَوْضى، وِالتَّرْكيز صَعْب. بِالنِّسْبة إِلي، الْمَكْتَب أَحْسَن لَلْأَفْكار، وِالْمَطْبَخ أَحْسَن لَلشُّغْل الطَّويل.", "tr": "biṣ-ṣūra il-ʔūla fī ṭāwlit maṭbakh w-lābtōb. il-mīze inno mā fī ṭarīʔ wala zaḥme, w-il-wāḥad bishtghil ʕala rāḥto. bass is-salbiyye il-ʕuzle, w-il-maṭbakh mish maktab. biṣ-ṣūra it-tānye fī nās ktīr: min nāḥye bitisʔal w-bititʕallam min ghērak, w-min nāḥye tānye fī ṣōt w-fawḍa, w-it-tarkīz ṣaʕb. bin-nisbe ili, il-maktab aḥsan lal-ʔafkār, w-il-maṭbakh aḥsan lash-shughl iṭ-ṭawīl.", "en": "In the first picture there's a kitchen table and a laptop. The advantage is that there's no journey and no traffic, and you work in your own way. But the drawback is the isolation, and a kitchen isn't an office. In the second picture there are lots of people: on the one hand you ask and learn from others, and on the other hand there's noise and mess, and concentrating is hard. For me, the office is better for ideas, and the kitchen is better for long work."}]},
+        {"x": "لازِم الشِّرْكات تْخَلّي النّاس تِشْتْغِل مِن الْبيت إِذا بِدّْهُم؟ اِحْكيلْنا رَأْيِك، وْرَتّْبي أَسْبابِك.", "tr": "lāzim ish-shirkāt tkhalli in-nās tishtghil min il-bēt iza biddhum? iḥkīlna raʔyik, w-rattbi asbābik.", "en": "Monologue: should companies let people work from home if they want? Tell us your view, and put your reasons in order. (to a woman)", "s": "Manār", "hints": ["بِالنِّسْبة إِلي ...", "أَوَّل إِشي ... تاني إِشي ... وْآخِر إِشي ...", "صَحيح بَسّ ...", "عَشان هيك ..."], "hintsTr": ["bin-nisbe ili ...", "awwal ishi ... tāni ishi ... w-ʔākhir ishi ...", "ṣaḥīḥ bass ...", "ʕashān hēk ..."], "model": [{"x": "بِالنِّسْبة إِلي، آه، بَسّ مِش كُلّ الْأُسْبوع. أَوَّل إِشي، الشُّغْل مِن الْبيت بِوَفِّر عَالْمُوَظَّف مَصاري الْمُواصَلات، وْعَلى الشِّرْكة كَهْرَبا وْمَكاتِب. تاني إِشي، في ناس بِرَكّْزوا أَحْسَن لَحالْهُم، وْإِنْتاجْهُم بِزيد. وْآخِر إِشي، الْمُرونة مُهِمّة لَلنّاس اللّي عِنْدْهُم وْلاد. صَحيح إِنُّه في شُغْل لازِم يْكون بِالْمَكْتَب، وْصَحيح إِنُّه الْعُزْلة صَعْبة، بَسّ هاد مِش سَبَب نِمْنَع الْكُلّ. عَشان هيك بَشوف إِنُّه الْحَلّ الْوَسَط أَحْسَن: يومين بِالْبيت، وِالْباقي مَع الْفَريق.", "tr": "bin-nisbe ili, ā, bass mish kull il-ʔusbūʕ. awwal ishi, ish-shughl min il-bēt biwaffir ʕal-muwaẓẓaf maṣāri il-muwāṣalāt, w-ʕala ish-shirke kahraba w-makātib. tāni ishi, fī nās birakkzu aḥsan la-ḥālhum, w-ʔintājhum bizīd. w-ʔākhir ishi, il-murūne muhimme lan-nās illi ʕindhum wlād. ṣaḥīḥ inno fī shughl lāzim ykūn bil-maktab, w-ṣaḥīḥ inno il-ʕuzle ṣaʕbe, bass hād mish sabab nimnaʕ il-kull. ʕashān hēk bashūf inno il-ḥall il-wasaṭ aḥsan: yōmēn bil-bēt, w-il-bāʔi maʕ il-farīʔ.", "en": "For me, yes, but not the whole week. First, working from home saves the employee the cost of travel, and saves the company electricity and offices. Second, some people concentrate better on their own, and their output goes up. And last, flexibility matters for people who have children. It's true that some work has to be at the office, and it's true that isolation is hard, but that's no reason to stop everyone. That's why I think the compromise is best: two days at home, and the rest with the team."}]},
+        {"x": "إيمّا، هالشَّهْر الْكُلّ بِشْتْغِل سِتّ أَيّام، لَأِنّ نور بِإِجازة. وْهاد لَلْكُلّ، حَتّى إِنْتي يوم الْأَرْبِعا.", "tr": "Ēmma, hash-shahr il-kull bishtghil sitt ayyām, laʔinn Nūr bi-ʔijāze. w-hād lal-kull, ḥatta inti yōm il-ʔarbiʕa.", "en": "Role play: Duktōra Lama: Emma, this month everyone works six days, because Nūr is on leave. And that's for everyone, even you on Wednesdays. (to a woman) The complication: no exceptions. Grant her point, keep your Wednesday, and offer her something else.", "s": "Duktōra Lama", "hints": ["صَحيح يا دُكْتورة، بَسّ ...", "يوم الْأَرْبِعا ...", "أَنا مُسْتَعِدّة ...", "شو رَأْيِك لَو ...؟"], "hintsTr": ["ṣaḥīḥ yā duktōra, bass ...", "yōm il-ʔarbiʕa ...", "ana mustaʕidde ...", "shū raʔyik law ...?"], "model": [{"x": "صَحيح يا دُكْتورة، وْمَعِك حَقّ: الْعِيادة بِدّْها ناس هالشَّهْر. بَسّ يوم الْأَرْبِعا بَكون بِالْمَحَطّة، وِالْبَرْنامِج يوم الْخَميس. أَنا مُسْتَعِدّة أَشْتْغِل يوم التَّلاتا لَلْمَسا بَدَل الْأَرْبِعا، وْأَضَلّ لَآخِر مَريض كُلّ يوم. شو رَأْيِك؟ هيك بَشْتْغِل ساعات أَكْتَر، بَسّ مِش الْأَرْبِعا.", "tr": "ṣaḥīḥ yā duktōra, w-maʕik ḥaʔʔ: il-ʕiyāde biddha nās hash-shahr. bass yōm il-ʔarbiʕa bakūn bil-maḥaṭṭa, w-il-barnāmij yōm il-khamīs. ana mustaʕidde ashtghil yōm it-talāta lal-masa badal il-ʔarbiʕa, w-ʔaḍall la-ʔākhir marīḍ kull yōm. shū raʔyik? hēk bashtghil sāʕāt aktar, bass mish il-ʔarbiʕa.", "en": "True, doctor, and you're right: the clinic needs people this month. But on Wednesdays I'm at the station, and the programme is on Thursday. I'm willing to work on Tuesday until the evening instead of Wednesday, and stay until the last patient every day. What do you think? That way I work more hours, but not on Wednesday."}]},
+        {"x": "اِحْكيلي عَن مَرّة اخْتَلَفْتي فيها مَع حَدا، وْبِالْآخِر اتَّفَقْتوا عَلى حَلّ وَسَط.", "tr": "iḥkīli ʕan marra ikhtalafti fīha maʕ ḥada, w-bil-ʔākhir ittafaʔtu ʕala ḥall wasaṭ.", "en": "Tell me about a time you disagreed with someone and in the end you agreed on a compromise. (to a woman)", "s": "Hāla", "hints": ["مَرّة اخْتَلَفْت مَع ...", "هُوِّ كان بِدُّه ... وْأَنا ...", "بِالْآخِر تْنازَلْت عَن ...", "وِاتَّفَقْنا عَلى ..."], "hintsTr": ["marra ikhtalaft maʕ ...", "huwwe kān biddo ... w-ʔana ...", "bil-ʔākhir tnāzalt ʕan ...", "w-ittafaʔna ʕala ..."], "model": [{"x": "السَّنة الْماضْية اخْتَلَفْت مَع أُخْتي عَلى الْعيد: هِيِّ كان بِدّْها نْروح عَلى بيتْها، وْأَنا كان بِدّي إِمّي تيجي عِنْدي. كُلّ وَحْدة كانَت مِتْأَكّْدة إِنّْها مَعْها حَقّ. بِالْآخِر، أَنا تْنازَلْت عَن الْغَدا، وْهِيِّ تْنازَلَت عَن الْعَشا: الْغَدا عِنْدْها، وِالْعَشا عِنْدي. وْإِمّي؟ أَكَلَت مَرّْتين، وْكانَت أَكْتَر وَحْدة مَبْسوطة!", "tr": "is-sane il-māḍye ikhtalaft maʕ ukhti ʕala il-ʕīd: hiyye kān biddha nrūḥ ʕala bētha, w-ʔana kān biddi immi tīji ʕindi. kull waḥde kānat mitʔakkde innha maʕha ḥaʔʔ. bil-ʔākhir, ana tnāzalt ʕan il-ghada, w-hiyye tnāzalat ʕan il-ʕasha: il-ghada ʕindha, w-il-ʕasha ʕindi. w-ʔimmi? akalat marrtēn, w-kānat aktar waḥde mabsūṭa!", "en": "Last year I disagreed with my sister about the holiday: she wanted us to go to her house, and I wanted my mother to come to mine. Each of us was sure she was right. In the end, I gave up the lunch, and she gave up the dinner: lunch at hers, and dinner at mine. And my mother? She ate twice, and she was the happiest of all!"}]},
+        {"x": "أَنا بَقول إِنُّه بَعْد عِشْرين سَنة ما رَح يْضَلّ في مَكاتِب، وْكُلّ إِشي رَح يْصير عَن بُعْد. اقْنِعيني إِنّي غَلْطان!", "tr": "ana baʔūl inno baʕd ʕishrīn sane mā raḥ yḍall fī makātib, w-kull ishi raḥ yṣīr ʕan buʕd. iʔniʕīni inni ghalṭān!", "en": "Argue: I say that in twenty years there won't be any offices left, and everything will be done remotely. Convince me I'm wrong! (to a woman)", "s": "Ṭāriq", "hints": ["أَنا مِش مَعَك يا طارِق، لَأِنّ ...", "أَوَّل إِشي ...", "تاني إِشي ...", "صَحيح إِنُّه ... بَسّ ..."], "hintsTr": ["ana mish maʕak yā Ṭāriʔ, laʔinn ...", "awwal ishi ...", "tāni ishi ...", "ṣaḥīḥ inno ... bass ..."], "model": [{"x": "أَنا مِش مَعَك يا طارِق، لَأِنّ النّاس بِتِحْتاج بَعْض. أَوَّل إِشي، في شُغْل ما بِنْعَمِل عَن بُعْد: أَنا ما بَقْدَر أَعْمِل عِلاج طَبيعي عَالتَّلَفون! تاني إِشي، حَتّى لَو الشُّغْل بِنْعَمِل مِن الْبيت، الْأَفْكار بِتيجي لَمّا النّاس يِقْعُدوا مَع بَعْض، وْإِنْتَ أَوَّل واحَد قال هالْحَكي. صَحيح إِنُّه الْمَكاتِب رَح تْصير أَزْغَر، بَسّ ما رَح تِخْلَص. وْأَصْلا، وين رَح يْجيب أَبو جَميل الْبَنْدورة؟ عَالْبيت؟", "tr": "ana mish maʕak yā Ṭāriʔ, laʔinn in-nās bitiḥtāj baʕḍ. awwal ishi, fī shughl mā binʕamil ʕan buʕd: ana mā baʔdar aʕmil ʕilāj ṭabīʕi ʕat-talafōn! tāni ishi, ḥatta law ish-shughl binʕamil min il-bēt, il-ʔafkār bitīji lamma in-nās yiʔʕudu maʕ baʕḍ, w-ʔinta awwal wāḥad ʔāl hal-ḥaki. ṣaḥīḥ inno il-makātib raḥ tṣīr azghar, bass mā raḥ tikhlaṣ. w-ʔaṣlan, wēn raḥ yjīb Abu Jamīl il-bandōra? ʕal-bēt?", "en": "I don't agree with you, Ṭāriq, because people need each other. First, some work can't be done remotely: I can't do physiotherapy over the phone! Second, even if the work can be done from home, ideas come when people sit together, and you were the first to say so. It's true that offices will get smaller, but they won't disappear. And anyway, where's Abu Jamīl going to bring his tomatoes? To your house?"}]}
+      ]
+    }
+  ],
+  "writing": [
+    {"id": "b2-01-w1", "title": "Your reply in the group", "prompt": "Reply in the Line 7 group to Manār's proposal, in Ammani: give your view, two reasons in order, grant one point, and propose a compromise.", "minWords": 120, "maxWords": 180, "plan": ["بِالنِّسْبة إِلي ...", "أَوَّل إِشي ... تاني إِشي ...", "صَحيح بَسّ ... / حَتّى لَو ...", "خَلّينا نْلاقي حَلّ وَسَط: ..."], "checks": [{"label": "your view: bin-nisbe ili, ana mish maʕik", "type": "contains", "any": ["بِالنِّسْبة", "مِش مَعِك", "مَعِك"]}, {"label": "reasons in order: awwal ishi, tāni ishi", "type": "contains", "any": ["أَوَّل إِشي", "تاني إِشي"]}, {"label": "granting a point: ṣaḥīḥ, maʕik ḥaʔʔ, maʕ inn, ḥatta law", "type": "contains", "any": ["صَحيح", "مَعِك حَقّ", "مَع إِنّ", "مَع إِنُّه", "حَتّى لَو"]}, {"label": "a compromise: ḥall wasaṭ", "type": "contains", "any": ["حَلّ وَسَط"]}], "model": "صَباح النّور يا مَنار. بِالنِّسْبة إِلي، الْخُطّة إِلْها مَزايا، بَسّ أَنا مِش مَعِك بِكُلّ إِشي. أَوَّل إِشي، شُغْل الشَّرايِط ما بِنْعَمِل مِن الْبيت: الْمْسَجِّل بِالِاسْتودْيو، وِالشَّرايِط قَديمة وْما لازِم تِطْلَع مِن الْمَحَطّة. تاني إِشي، أَحْلى أَفْكار الْبَرْنامِج طِلْعَت وْإِحْنا قاعْدين عَلى طاوْلِة الْمَطْبَخ، مِش عَالتَّلَفون. صَحيح إِنُّه الْمَصاري مُهِمّة، وْمَعِك حَقّ إِنُّه فُؤاد ما رَح يِسْتَنّى، بَسّ حَتّى لَو وَفَّرْنا شْوَيّ، ما لازِم نِخْسَر الْقَعْدة مَع بَعْض. عَشان هيك خَلّينا نْلاقي حَلّ وَسَط: نْحَضِّر مِن الْبيت يومين، وْنيجي عَالِاسْتودْيو تَلات أَيّام. بِهيك بِنْوَفِّر كَهْرَبا وْمُواصَلات، وْبِنْضَلّ فَريق. وْكَمان، يومين بِالِاسْتودْيو مِش كْتير: الْحَلْقة بِدّْها يوم كامِل لَحالْها، وِالنّاس اللّي بِتْفوت عَلينا لازِم تْلاقي حَدا يِسْمَعْها. أَنا مُسْتَعِدّة أَتْنازَل عَن يوم، إِذا طارِق كَمان بِتْنازَل عَن يومين. وْأَبو جَميل؟ الْأَرْبِعا إِلُه، أَكيد. وْإِنْتو يا جَماعة، شو رَأْيْكُم؟", "modelTr": "ṣabāḥ in-nūr yā Manār. bin-nisbe ili, il-khuṭṭa ilha mazāya, bass ana mish maʕik bi-kull ishi. awwal ishi, shughl ish-sharāyiṭ mā binʕamil min il-bēt: il-msajjil bil-istūdyo, w-ish-sharāyiṭ ʔadīme w-mā lāzim tiṭlaʕ min il-maḥaṭṭa. tāni ishi, aḥla afkār il-barnāmij ṭilʕat w-ʔiḥna ʔāʕdīn ʕala ṭāwlit il-maṭbakh, mish ʕat-talafōn. ṣaḥīḥ inno il-maṣāri muhimme, w-maʕik ḥaʔʔ inno Fuʔād mā raḥ yistanna, bass ḥatta law waffarna shwayy, mā lāzim nikhsar il-ʔaʕde maʕ baʕḍ. ʕashān hēk khallīna nlāʔi ḥall wasaṭ: nḥaḍḍir min il-bēt yōmēn, w-nīji ʕal-istūdyo talāt ayyām. bi-hēk binwaffir kahraba w-muwāṣalāt, w-binḍall farīʔ. w-kamān, yōmēn bil-istūdyo mish ktīr: il-ḥalʔa biddha yōm kāmil la-ḥālha, w-in-nās illi bitfūt ʕalēna lāzim tlāʔi ḥada yismaʕha. ana mustaʕidde atnāzal ʕan yōm, iza Ṭāriʔ kamān bitnāzal ʕan yōmēn. w-ʔAbu Jamīl? il-ʔarbiʕa ilo, akīd. w-ʔintu yā jamāʕa, shū raʔykum?"},
+    {"id": "b2-01-w2", "title": "Blessing or curse?", "prompt": "Write a post for the station's page in Ammani: «ish-shughl min il-bēt: niʕme willa niʔme?» Give both sides with reasons, say which wins for you, and end with a question to the listeners.", "minWords": 180, "maxWords": 250, "essay": true, "plan": ["الشُّغْل مِن الْبيت: نِعْمة وِلّا نِقْمة؟", "مِن ناحْية ...", "وْمِن ناحْية تانْية ... أَوَّل إِشي ... تاني إِشي ...", "بِالنِّسْبة إِلي ... مَع إِنّ ...", "وْإِنْتو؟ ..."], "checks": [{"label": "both sides: min nāḥye ... w-min nāḥye tānye", "type": "contains", "any": ["مِن ناحْية تانْية"]}, {"label": "your view: bin-nisbe ili", "type": "contains", "any": ["بِالنِّسْبة"]}, {"label": "although, even if: maʕ inn, ḥatta law, bir-raghm min", "type": "contains", "any": ["مَع إِنّ", "مَع إِنُّه", "حَتّى لَو", "بِالرَّغْم"]}, {"label": "a question to the listeners", "type": "contains", "any": ["؟"]}], "model": "الشُّغْل مِن الْبيت: نِعْمة وِلّا نِقْمة؟ صارْلي سَنة بَشْتْغِل يومين بِالْأُسْبوع مِن الْبيت، وْبِصَراحة، الْجَواب مِش سِهِل. مِن ناحْية، الشُّغْل مِن الْبيت نِعْمة. بَوَفِّر مَصاري الْمُواصَلات، وْما بَضَلّ ساعة بِالزَّحْمة الصُّبْح. بَرَكِّز أَحْسَن، لَأِنّ ما حَدا بِفوت عَلَيّ كُلّ شْوَيّ بِسُؤال. وْفي مُرونة: إِذا ابْني مْريض، بَضَلّ جَنْبُه وْبَكَمِّل شُغْلي. وْبِالْبيت بَشْرَب قَهْوِتي عَلى راحْتي، وْما حَدا بِحْكيلي إِنّي مِتْأَخِّر. وْمِن ناحْية تانْية، في سَلْبِيّات. أَوَّل إِشي الْعُزْلة: بَعْد يومين بَحِسّ إِنّي بَحْكي مَع الْحيطان. تاني إِشي، الْبيت وِالشُّغْل بِصيروا نَفْس الْمَكان، وْما بَعْرِف إيمْتى بِخْلَص الشُّغْل. وْآخِر إِشي، الْمُدير ما بِشوف شو بَعْمَل، وْمَرّات بَحِسّ إِنُّه مِش مْصَدِّق إِنّي بَشْتْغِل. وْكَمان، الْكَهْرَبا وِالْإِنْتِرْنِت صاروا عَلَيّ أَنا، مِش عَالشِّرْكة. بِالنِّسْبة إِلي، الْجَواب مِش يا هيك يا هيك. يَعْني، مِن ناحْية بَحِبّ الْبيت الْهادي كْتير، وْمِن ناحْية تانْية بَحْتاج النّاس جَنْبي. مَع إِنُّه الْبيت أَحْسَن لَلتَّرْكيز، الشُّغْل مَع النّاس أَحْلى. عَشان هيك بَشوف إِنُّه الْحَلّ الْوَسَط هُوِّ الْأَحْسَن: يومين بِالْبيت، وِالْباقي بِالْمَكْتَب. حَتّى لَو عْطوني مَكْتَب بِالْبيت، ما بَتْرِك الزُّمَلا. وْبِالْآخِر، الْمُهِمّ إِنُّه الشُّغْل يِخْلَص، مِش وين نِشْتْغِل. وْإِنْتو؟ نِعْمة وِلّا نِقْمة؟ اكْتُبولْنا رَأْيْكُم تَحْت هالْمَنْشور، أَو اتَّصِلوا يوم الْخَميس السّاعة سَبْعة.", "modelTr": "ish-shughl min il-bēt: niʕme willa niʔme? ṣārli sane bashtghil yōmēn bil-ʔusbūʕ min il-bēt, w-bi-ṣarāḥa, il-jawāb mish sihil. min nāḥye, ish-shughl min il-bēt niʕme. bawaffir maṣāri il-muwāṣalāt, w-mā baḍall sāʕa biz-zaḥme iṣ-ṣubḥ. barakkiz aḥsan, laʔinn mā ḥada bifūt ʕalayy kull shwayy bi-suʔāl. w-fī murūne: iza ibni mrīḍ, baḍall janbo w-bakammil shughli. w-bil-bēt bashrab ʔahwiti ʕala rāḥti, w-mā ḥada biḥkīli inni mitʔakhkhir. w-min nāḥye tānye, fī salbiyyāt. awwal ishi il-ʕuzle: baʕd yōmēn baḥiss inni baḥki maʕ il-ḥīṭān. tāni ishi, il-bēt w-ish-shughl biṣīru nafs il-makān, w-mā baʕrif ēmta bikhlaṣ ish-shughl. w-ʔākhir ishi, il-mudīr mā bishūf shū baʕmal, w-marrāt baḥiss inno mish mṣaddiʔ inni bashtghil. w-kamān, il-kahraba w-il-ʔinternet ṣāru ʕalayy ana, mish ʕash-shirke. bin-nisbe ili, il-jawāb mish yā hēk yā hēk. yaʕni, min nāḥye baḥibb il-bēt il-hādi ktīr, w-min nāḥye tānye baḥtāj in-nās janbi. maʕ inno il-bēt aḥsan lat-tarkīz, ish-shughl maʕ in-nās aḥla. ʕashān hēk bashūf inno il-ḥall il-wasaṭ huwwe il-ʔaḥsan: yōmēn bil-bēt, w-il-bāʔi bil-maktab. ḥatta law ʕṭūni maktab bil-bēt, mā batrik iz-zumala. w-bil-ʔākhir, il-muhimm inno ish-shughl yikhlaṣ, mish wēn nishtghil. w-ʔintu? niʕme willa niʔme? iktubūlna raʔykum taḥt hal-manshūr, aw ittaṣilu yōm il-khamīs is-sāʕa sabʕa."}
+  ],
+  "test": [
+    {"lesson": "b2-01-l1", "kind": "choose", "q": "For me, the studio is better.", "options": ["بِالنِّسْبة إِلَك، الِاسْتودْيو أَحْسَن.", "بِالنِّسْبة إِلي، الِاسْتودْيو أَحْسَن.", "عَلى رَأْيي بَفَكِّر الِاسْتودْيو أَحْسَن."], "optionsTr": ["bin-nisbe ilak, il-istūdyo aḥsan.", "bin-nisbe ili, il-istūdyo aḥsan.", "ʕala raʔyi bafakkir il-istūdyo aḥsan."], "answer": 1, "why": "For me: bin-nisbe ili, on its own; not doubled with ʕala raʔyi and bafakkir."},
+    {"lesson": "b2-01-l1", "kind": "fix", "bad": "أَنا أَقْنَعْت، خَلَص، رَح آجي.", "badTr": "ana aʔnaʕt, khalaṣ, raḥ āji.", "x": "أَنا اقْتَنَعْت، خَلَص، رَح آجي.", "tr": "ana iʔtanaʕt, khalaṣ, raḥ āji.", "en": "I'm convinced, fine, I'll come.", "why": "I was convinced: iʔtanaʕt. aʔnaʕt means I convinced someone."},
+    {"lesson": "b2-01-l1", "kind": "type", "en": "Did you convince him? (to a woman)", "x": "أَقْنَعْتيه؟", "tr": "aʔnaʕtīh?", "alts": ["إِنْتي أَقْنَعْتيه؟"], "altsTr": ["inti aʔnaʕtīh?"], "why": "To a woman: aʔnaʕti, and with -h for him: aʔnaʕtīh."},
+    {"lesson": "b2-01-l1", "kind": "order", "en": "I consider this a chance.", "x": "بَعْتْبِر هاي فُرْصة", "tr": "baʕtbir hāy furṣa"},
+    {"lesson": "b2-01-l1", "kind": "choose", "q": "شو قَصْدُه؟", "qTr": "shū ʔaṣdo?", "en": "What does he mean?", "x": "أَصْلا أَنا ما كُنْت بِدّي آجي.", "tr": "aṣlan ana mā kunt biddi āji.", "options": ["إِنُّه وِصِل مِتْأَخِّر شْوَيّ", "إِنُّه كان بِدُّه ييجي بِأَيّ طَريقة", "إِنُّه مِن الْأَوَّل ما كان بِدُّه ييجي"], "optionsTr": ["inno wiṣil mitʔakhkhir shwayy", "inno kān biddo yīji bi-ʔayy ṭarīʔa", "inno min il-ʔawwal mā kān biddo yīji"], "optionsEn": ["that he arrived a bit late", "that he wanted to come whatever happened", "that he never wanted to come in the first place"], "answer": 2, "why": "aṣlan at the start: in the first place, anyway."},
+    {"lesson": "b2-01-l1", "kind": "gap", "q": "___ ناحْية، الْبيت أَرْخَص، وْمِن ناحْية تانْية أَبْعَد.", "qTr": "___ nāḥye, il-bēt arkhaṣ, w-min nāḥye tānye abʕad.", "x": "مِن", "tr": "min", "en": "On the one hand the house is cheaper, and on the other hand it's further away.", "why": "On the one hand: min nāḥye."},
+    {"lesson": "b2-01-l1", "kind": "type", "en": "Compare the two flats. (to a man)", "x": "قارِن بين الشَّقّْتين.", "tr": "ʔārin bēn ish-shaʔʔtēn.", "alts": ["قارِن بين الشَّقّْتين اللّي شُفْناهُم."], "altsTr": ["ʔārin bēn ish-shaʔʔtēn illi shufnāhum."], "why": "Compare: ʔārin bēn; to a man, the bare imperative."},
+    {"lesson": "b2-01-l2", "kind": "choose", "q": "Even if he says no, I'll ask him.", "options": ["حَتّى لَو بِقول لا، بَسْأَلُه.", "حَتّى لَو قال لا، بَسْأَلُه.", "إِذا قال لا، ما بَسْأَلُه."], "optionsTr": ["ḥatta law biʔūl la, basʔalo.", "ḥatta law ʔāl la, basʔalo.", "iza ʔāl la, mā basʔalo."], "answer": 1, "why": "Even if, for an open condition: ḥatta law + the past form."},
+    {"lesson": "b2-01-l2", "kind": "fix", "bad": "يا بِتيجي مَعي أَو بَروح لَحالي.", "badTr": "yā bitīji maʕi aw barūḥ la-ḥāli.", "x": "يا بِتيجي مَعي يا بَروح لَحالي.", "tr": "yā bitīji maʕi yā barūḥ la-ḥāli.", "en": "Either you come with me or I go alone. (to a man)", "why": "Either ... or: yā ... yā, never yā ... aw."},
+    {"lesson": "b2-01-l2", "kind": "order", "en": "Anyway, let's see what Manār says.", "x": "عَلى كُلّ حال خَلّينا نْشوف شو بِتْقول مَنار", "tr": "ʕala kull ḥāl khallīna nshūf shū bitʔūl Manār"},
+    {"lesson": "b2-01-l2", "kind": "gap", "q": "___ إِنُّه مَشْغول، رَدّ عَلَيّ.", "qTr": "___ inno mashghūl, radd ʕalayy.", "x": "مَع", "tr": "maʕ", "en": "Although he's busy, he answered me.", "why": "Although: maʕ inno + a sentence."},
+    {"lesson": "b2-01-l2", "kind": "choose", "q": "شو بِتْقول عَن الشُّغْل مِن الْبيت؟", "qTr": "shū bitʔūl ʕan ish-shughl min il-bēt?", "en": "What does she say about working from home?", "x": "بِالرَّغْم مِن الْعُزْلة، الْإِنْتاج أَحْسَن.", "tr": "bir-raghm min il-ʕuzle, il-ʔintāj aḥsan.", "options": ["إِنُّه الْإِنْتاج بِنْزَل كْتير لَمّا تْكون لَحالْها", "إِنّْها ما بِتْحِسّ بِالْعُزْلة", "إِنُّه الشُّغْل بِطْلَع أَحْسَن، مَع إِنّْها لَحالْها"], "optionsTr": ["inno il-ʔintāj binzal ktīr lamma tkūn la-ḥālha", "innha mā bitḥiss bil-ʕuzle", "inno ish-shughl biṭlaʕ aḥsan, maʕ innha la-ḥālha"], "optionsEn": ["that her output drops a lot when she's on her own", "that she doesn't feel isolated", "that the work comes out better, although she's on her own"], "answer": 2, "why": "bir-raghm min il-ʕuzle: in spite of the isolation."},
+    {"lesson": "b2-01-l2", "kind": "type", "en": "Even if it rains, I'll walk.", "x": "حَتّى لَو شَتَّت، بَمْشي.", "tr": "ḥatta law shattat, bamshi.", "alts": ["حَتّى لَو شَتَّت، رَح أَمْشي.", "حَتّى لَو نِزِل مَطَر، بَمْشي."], "altsTr": ["ḥatta law shattat, raḥ amshi.", "ḥatta law nizil maṭar, bamshi."], "why": "ḥatta law + the past form, with a future meaning."},
+    {"lesson": "b2-01-l2", "kind": "choose", "q": "Not only cheaper, but better too.", "options": ["مِش بَسّ أَرْخَص، كَمان أَحْسَن.", "مِش أَرْخَص وَلا أَحْسَن مِن الْباص.", "أَرْخَص بَسّ، مِش أَحْسَن."], "optionsTr": ["mish bass arkhaṣ, kamān aḥsan.", "mish arkhaṣ wala aḥsan min il-bāṣ.", "arkhaṣ bass, mish aḥsan."], "answer": 0, "why": "Not only ... but also: mish bass ..., kamān ..."},
+    {"lesson": "b2-01-l3", "kind": "choose", "q": "We agreed with Manār on Sunday.", "options": ["اتَّفَقْنا عَلى مَنار مَع الْأَحَد.", "اتَّفَقْنا لَمَنار بِالْأَحَد.", "اتَّفَقْنا مَع مَنار عَلى الْأَحَد."], "optionsTr": ["ittafaʔna ʕala Manār maʕ il-ʔaḥad.", "ittafaʔna la-Manār bil-ʔaḥad.", "ittafaʔna maʕ Manār ʕala il-ʔaḥad."], "answer": 2, "why": "ittafaʔ maʕ for the person, ʕala for the thing."},
+    {"lesson": "b2-01-l3", "kind": "fix", "bad": "تْنازَلَت الْيوم التّالِت.", "badTr": "tnāzalat il-yōm it-tālit.", "x": "تْنازَلَت عَن الْيوم التّالِت.", "tr": "tnāzalat ʕan il-yōm it-tālit.", "en": "She gave up the third day.", "why": "tnāzal takes ʕan: tnāzalat ʕan."},
+    {"lesson": "b2-01-l3", "kind": "order", "en": "So we've agreed on two days.", "x": "يَعْني اتَّفَقْنا عَلى يومين", "tr": "yaʕni ittafaʔna ʕala yōmēn"},
+    {"lesson": "b2-01-l3", "kind": "gap", "q": "لازِم ___ حَلّ وَسَط قَبْل الْخَميس.", "qTr": "lāzim ___ ḥall wasaṭ ʔabl il-khamīs.", "x": "نْلاقي", "tr": "nlāʔi", "en": "We have to find a compromise before Thursday.", "why": "After lāzim, the bare present: nlāʔi."},
+    {"lesson": "b2-01-l3", "kind": "type", "en": "I'm willing to work on Saturday. (a woman speaking)", "x": "أَنا مُسْتَعِدّة أَشْتْغِل يوم السَّبْت.", "tr": "ana mustaʕidde ashtghil yōm is-sabt.", "alts": ["مُسْتَعِدّة أَشْتْغِل يوم السَّبْت.", "أَنا مُسْتَعِدّة أَشْتْغِل السَّبْت."], "altsTr": ["mustaʕidde ashtghil yōm is-sabt.", "ana mustaʕidde ashtghil is-sabt."], "why": "A woman: mustaʕidde, then the bare present."},
+    {"lesson": "b2-01-l3", "kind": "choose", "q": "شو بِدُّه يْقول؟", "qTr": "shū biddo yʔūl?", "en": "What does he want to say?", "x": "التَّقْرير مِتْحَيِّز، ما حَكى غير عَن طَرَف واحَد.", "tr": "it-taʔrīr mitḥayyiz, mā ḥaka ghēr ʕan ṭaraf wāḥad.", "options": ["إِنُّه التَّقْرير طَويل كْتير وْمِش مَفْهوم", "إِنُّه التَّقْرير مِش مَوْضوعي", "إِنُّه التَّقْرير حَكى عَن الطَّرَفين"], "optionsTr": ["inno it-taʔrīr ṭawīl ktīr w-mish mafhūm", "inno it-taʔrīr mish mawḍūʕi", "inno it-taʔrīr ḥaka ʕan iṭ-ṭarafēn"], "optionsEn": ["that the report is very long and unclear", "that the report isn't fair", "that the report covered both sides"], "answer": 1, "why": "mitḥayyiz: biased, the opposite of mawḍūʕi."},
+    {"lesson": "b2-01-l3", "kind": "fix", "bad": "مَعَك حَقّ يا دُكْتورة.", "badTr": "maʕak ḥaʔʔ yā duktōra.", "x": "مَعِك حَقّ يا دُكْتورة.", "tr": "maʕik ḥaʔʔ yā duktōra.", "en": "You're right, doctor. (to a woman)", "why": "To a woman: maʕik."},
+    {"lesson": "b2-01-l3", "kind": "type", "en": "You convinced me. (to a group)", "x": "أَقْنَعْتوني.", "tr": "aʔnaʕtūni.", "alts": ["إِنْتو أَقْنَعْتوني."], "altsTr": ["intu aʔnaʕtūni."], "why": "To a group: aʔnaʕtu, and with -ni: aʔnaʕtūni."}
+  ]
+}

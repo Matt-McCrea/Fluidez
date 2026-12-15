@@ -312,3 +312,125 @@ One line per point: unit, place, what to decide. Added by the second reader of t
 - b1-18: smaller choices: sirr bēni w-bēnak / bēnik; bi-ʔiznak and ʕan iznak both accepted; min ḥaʔʔik tirfuḍi; ʕal-aghlab; maʔṭaʕ for a clip; khuṣūṣiyyit ʕēlti; mitʔakkde innkum raḥ tlāʔu ḥada yistāhil il-furṣa. Confirm. DECIDED (second reader b1-17 to b1-18): keep.
 - B1 band read: spellings made one with A1 and A2 (tlāte, tamānye, talāt, ʕashara, tisʕ before a noun; ʔalli for he said to me, as a2-04 teaches; bashtghil, bishtghil, yishtghil and the rest of ishtaghal's present as A1 writes them, though verbs.json gives bashtghel; id-duwwār; il-ʔarbiʕa; willa for or; ṭāwla; talafōn; il-baḥar; ē and ō with no mark on the letter before, عَليها, غير, بين, موسِم). Confirm bashtghil against bashtighil, which the B1 writers had used in 13 units.
 - B1 band read: the weekday dates in b1-13, b1-14, b1-16 and b1-18 (Sunday 1 āzār, Friday 10 nīsān, Thursday 25 ḥazīrān) fit 2026, when early āzār falls in Ramadan; no B1 line mentions fasting, and A2's Ramadan (a2-12) cannot sit in the same year. Leave the year unnamed, or move the dates.
+
+- Form VIII participles: mikhtlif / miʕtbir (as written) or mikhtalif / miʕtabir?
+- Form X present with endings: bitistaʔzini (as written) or bitistaʔzni?
+- mazbūṭ: the lexicon has مزبوط with tr maẓbūṭ; b2-01 writes مَزْبوط / mazbūṭ (the reader takes no ẓ for ز). Is maẓbūṭ مَظْبوط the Amman spelling and sound? DECIDED (second reader b2-01): the lexicon now has mazbūṭ; keep.
+- maʕ inno with any subject (maʕ inno taʕbāne) against maʕ innha taʕbāne: is the invariable inno heard in Amman, or only with the ending?
+- halgēt: is هَلْقيت (halgēt) the usual northern word for now, and does Emma's «halʔēt» land as a joke?
+- The b2-01 caller says Emma talks «zayy il-ḥakam» (a referee) where the outline has a lawyer (muḥāmi is not in the lexicon): natural, or say zayy il-muḥāmi? DECIDED (second reader b2-01): keep ḥakam, though mḥāmi is now in the lexicon: «shwayy la-hōn w-shwayy la-honāk», «she didn't pick a side» and Ṭāriq's «inti il-ḥakam» at dinner all describe a referee (a lawyer takes one side), and ḥakam is known from b1-03.
+- Emma's «ḍēfitkum?» quoting the Standard ḍayfatanā back in Ammani: ḍēfitkum or ḍēftkum?
+- b2-01: the order to a woman of aʔnaʕ: iʔniʕīni (اقْنِعيني, as conj.js gives) or aʔniʕīni (as aʕṭīni)? Now iʔniʕīni in Ṭāriq's talk prompt.
+- b2-01: tarak's present is bitrik, batrik (conj.js, now in b2-01); b1-13 and b1-14 wrote titruk, nitruko, yitruk. Which does Amman say?
+- b2-06: rent is written أَجار ajār (il-ʔajār), as the lexicon has it; the outline had ʔījār. Which does Amman say for a shop's rent?
+- b2-06: قَرْض (loan) is given as ʔarḍ, said like أَرْض (land). Natural, or do speakers keep qarḍ as a learned word?
+- b2-06: post dated cheques as shēkāt mʔajjale (B1's mʔajjal); or muʔajjale?
+- b2-06: «nlāʔi ḥall bi-nuṣṣ iṭ-ṭarīʔ» for meeting halfway; or «niltiʔi bi-nuṣṣ iṭ-ṭarīʔ», or both?
+- b2-06: «ʔaddēsh ʔāyil?» beside «ʔaddēsh ṭālib?» for an asking price: natural?
+- b2-06: Mona's Egyptian voice note (maḥaddish biyistanna, ʕandina, il-awwil, ish-shahr da, ʕumraha ma khāfit, ḥadd): please check as Cairene.
+- b2-06: the figures: a stone ground floor shop in Jabal Amman at 11,000 dinars a year, a 20,000 loan at eight per cent over five years at about 400 a month, FM at 25,000 a year. Realistic?
+- b2-06: FM is written إِف إِم (if im, il-ʔif im). Natural spelling and saying?
+- b2-06: nine thousand as تِسِعْت آلاف (tisiʕt ālāf), on the pattern of tlatt and khamst ālāf: right?
+- b2-06 (second reader): Abu Hāni's «ana ʕalayy dēn min sanit tisʕīn» for a favour owed since 1990 (dēn glossed «a debt»): natural, or would he say «ʕalayy jamīle»?
+- b2-06 (second reader): «iḥkīni bil-lēl» for «call me tonight» in Līna's voice note: natural?
+- b2-02: il-mafrūḍ inno + sentence and il-mafrūḍ + bare present (il-mafrūḍ aḥki maʕo) are used, but mafrūḍ is not in the lexicon; ʔarāri nihāʔi written with ʔ as the outline has it (the gate takes q only in qarār); naʔd bannāʔ (bannāʔ is "builder" in the lexicon), mumtann la-luṭfak, la tākhudha / tākhdīha ʕala shakhṣak / shakhṣik, ismi ʕal-bāb for "my own business", ana mish rāyḥa ʕashān il-maṣāri, shabb for a young man: all natural in Amman? Also fāhme ʕalēki beside fāhmitik.
+- b2-05: «tirmus shāy» for a flask of tea (not in the lexicon, glossed): the Ammani word?
+- b2-05: the spokesman as mutaḥaddis (the lexicon's form) and not mitḥaddis (the outline's): which do Ammanis say?
+- b2-05: iʕlām for «the media»; the lexicon has ʔiʕlām only as «information»: is il-ʔiʕlām the usual word for the media?
+- b2-05: stuck (f) as ʕālʔa (the outline) or ʕālʔe (the conjugator): which?
+- b2-05: ʔarḍ for a bank loan (qarḍ said with ʔ) beside sulfe: natural for a bank loan?
+- b2-05: it snows as tallajat (past), bittallij / ttallij (present, with id-dinya): right?
+- b2-05: Abu Ṭāriq's «nāshadat yaʕni bitgūllak: alla ykhallīk» and the ministry's appeal read on air: natural?
+- b2-05: «sāyig il-bāṣ» for the bus driver from Abu Ṭāriq (others sāyiʔ), avoiding shōfēr: natural, or would he say shōfēr?
+- b2-05: Jordan time is UTC+3 all year; Emma tells Kate the 7 pm programme is at four in Britain in January. Right? DECIDED (second reader b2-05 to b2-06): right (UTC+3 against GMT); keep.
+- b2-04: fluency is ṭalāʔa in the lexicon (Standard ṭalāqa): do educated Ammanis say ṭalāʔa or keep q here?
+- b2-04: izāʕa with z for ذ (il-ʔizāʕa il-maḥalliyye): natural on air, or would a presenter keep dh?
+- b2-04: ʕImād's Irbid line «čalb il-jīrān masakni min il-banṭalōn» avoids il-čalb / ič-čalb (the reader cannot take article + č): is čalb il-jīrān natural there?
+- b2-04: daʕm (support, noun) and maḥalli / maḥalliyye (local) added to lexicon-add.json, ok null: check.
+- b2-04: bi-ḥēs taught with the bare present (bi-ḥēs kull wāḥad yiḥki), biḥki marked wrong: is the b- present after bi-ḥēs really wrong in Amman speech, or only less careful?
+- b2-04: saqāfiyye is not a learned q word for the gate (only e.tr), so the feminine is taught in the English gloss and avoided in lines: add a form, or let the gate read fTr?
+- b2-04: «biddna yāki maʕna» (Samar), glossed: natural for an educated Ammani woman, or «biddna iyyāki»?
+- b2-03: the cat of proverbs is written ʔuṭṭ (lexicon has qoṭṭ, quṭaṭ): do Ammanis say ʔuṭṭ in «ghāb il-ʔuṭṭ» and «zakarna il-ʔuṭṭ ija ynuṭṭ»?
+- b2-03: glass is ʔizāz throughout (lexicon, B1); the outline and the proverb as often quoted have ʔazāz («illi bēto min ʔazāz»): which in Amman?
+- b2-03: ʕaqabe written ʕaʔabe in tr (obstacle): natural, or kept with q by educated speakers?
+- b2-03: jāy ʕa-bāli is shown only with men speaking and with masculine nouns or a verb: does jāy agree with the wished thing (jāye ʕa-bāli ʔahwe) or stay jāy?
+- b2-03: ṭawīlt ir-rūḥ and khafīft id-damm for a woman: natural, or ṭawīlit / ṭawīle ir-rūḥ?
+- b2-03: Mona's Egyptian sayings (il-ʔird fi ʕēn ummu ghazāl, il-markib illi fīha rayyisēn tighraʔ, iʕmil il-khēr w-irmīh il-baḥr, il-ʔirsh il-ʔabyaḍ yinfaʕ fi il-yōm il-ʔiswid, zayy il-ʔaṭrash fi iz-zaffa) and her Ammani renderings (il-markab masculine, iʕmal il-khēr w-irmīh bil-baḥar, il-qirsh il-ʔabyaḍ binfaʕ bil-yōm il-ʔaswad): check both sides.
+- b2-03: «ʕala sīrit X» for speaking of X, and «ija ykaḥḥilha ʕamāha» with the woman's form «ijat tkaḥḥilha ʕamatha»: natural?
+- b2-03: «il-amtāl mā bitinsa, hiyye illi bititzakkarna» (Abu Ṭāriq), with tzakkar: natural, or bitʔakkirna / btitzakkarna?
+- b2-03: the imperative of tmassak is written itmassak / itmassaki as conj.js gives it: do Ammanis say tmassak / tmassaki?
+- b2-03: «yā sitti» from Abu Munīr to an unknown woman caller, glossed madam: natural for a man of seventy four?
+- b2-02 (second read): "I spoke" is ḥkēt in ch48 (five times) and ḥakēt in conj.js and b2-04: which is the Ammani first person past of ḥaka? DECIDED (band reader B2): ḥakēt, as conj.js and 66 other lines; the ḥkēt and ḥkīt lines in b2-01, b2-02 and b1-17 and the writing model's ḥkītilna now read ḥakēt, ḥakētilna.
+- b2-03 (second read): «shū ma biṣīr, mā raḥ anhizim» is the wrong option beside «shū ma ṣār»: is the b- present after shū ma really wrong in Amman, or only less usual?
+- b2-03 (second read): "in it, of him" after a long vowel is written fīh (shū raʔyo fīh?, illi kānu yiḥku fīh), as -h is elsewhere: confirm. DECIDED (band reader B2): fīh, as WRITER-NOTES rules; applied through B2 (A2 and B1 still write fī for فيه in places, left for later).
+- b2-03 (second read): the personal model now says «in-nās illi bishbahu baʕḍ bilāʔu baʕḍ» (conj.js): natural, or bitshābahu?
+- b2-04 (second read): inkatab is listed in b1-05 with binkatib, conj.js gives binkitib; b2-04 now says «mā ḥada biktibha» instead: which present for it is written? DECIDED for the course (band reader B2): b1-05 teaches Form VII presents with a (binkatib, binḥaki, as Wiktionary binkateb); b2-13 and b2-14 now write بِنْكَتِب binkatib and بِنْحَكي binḥaki to match. conj.js gives binkitib and should follow b1-05 (a tools point); the native reader may still overrule both.
+- b2-10: ḥamāt is written ḥamāt (حَماة) through the unit, ḥamāti, ḥamāto, pl il-ḥamawāt; the lexicon has ḥamā: which does an Ammani say alone, ḥama or ḥamāt?
+- b2-10: ʔafshe (قَفْشة) for a quick funny line, and nahfe for a funny moment or a funny person (jiddo nahfe): both current in Amman, or Lebanese more than Ammani?
+- b2-10: naʔʔar ʕala for to keep on at someone, and ṭaʔṭaʔ ʕala for to tease: natural, and is ṭaʔṭaʔ mostly young people's?
+- b2-10: the outline's isthabal, sukhriye, mubālaghe, muharrij are written as the lexicon has them: istahbal, sukhriyye, mubālagha, mharrij; confirm.
+- b2-10: «khafīfit id-damm» for a woman with the person first (hiyye khafīfit id-damm) beside «dammha khafīf»: both natural? (compare the b2-03 point on khafīft id-damm.)
+- b2-10: Emma's quip «khaṭṭ sabʕa ṣḥūn» (Line 7 Plates) as a play on the programme's name: does it land for an Ammani ear?
+- b2-10: «ʕēb niʔullilha Jēn bass!» (Imm Ḥusām, on calling a guest by her first name only): natural, or «ʕēb ninādīha Jēn»?
+- b2-07: the outline's iqnāʕ, irhāq, murhaq are written as the lexicon has them, iʔnāʕ, irhāʔ, murhaʔ / murhaʔa (and mwāfaʔa as B1): do educated Ammanis keep q in these, especially irhāq?
+- b2-07: «ṣūrit rnīn» for an MRI (rnīn not in the lexicon): what do Ammani patients say, ṣūrit rnīn, rnīn maghnaṭīsi, or the English «MRI»?
+- b2-07: kābtin (كابْتِن, not in the lexicon), what young players call their coach: natural in Amman, or «kōtsh» / «yā mʕallim»?
+- b2-07: «law kunt maṭraḥak, mā kunt lʕibt / akhadt il-ibre» taught with kunt + past in the result, the b- present (mā balʕab) accepted as an alt: is the kunt + past result usual for a present unreal case?
+- b2-07: «ana mdabbra ḥāli» (Umm Ṭāriq, I'm managing): natural for a woman of her age, or «mdabbra ḥālī» / «ana māshye ḥāli»?
+- b2-07: nādi nahāri for a day club for older people: is it the term Ammanis use, or «nādi lal-kbār», «markaz nahāri»?
+- b2-07: Abu Ṭāriq's condition «il-gahwe sāda, mish turki»: is the contrast plain Arabic coffee against Turkish clear and natural to an Ammani of as-Salt?
+- b2-07: «yaʕṭīk ibre / yaʕṭīh il-ibre» with the a of yaʕṭi (as the lexicon and b2 units write it): natural, or yiʕṭīk?
+- b2-07: «ʔalbo binkisir» for it will break his heart (Jamāl): natural, or «ʔalbo raḥ yinkisir» / «binʔahar»?
+- b2-08: Layth (ليث) is written Lēs in Latin, Abu Lēs, as most Ammanis say it (added to lexicon-add.json as a name, learned for its ث): confirm, or Layth / Lēth?
+- b2-08: «il-ʔāyme il-ʔaṣīre» for the prize shortlist (glossed): natural, or the English «shortlist» / «il-ʔāyme in-nihāʔiyye»?
+- b2-08: «handasit ṣōt» for sound engineering, and takhaṣṣuṣ / takhaṣṣuṣāt for university majors: natural?
+- b2-08: «abūy kān biddo aṣīr mʕallim» (Abu Ṭāriq: my father wanted me to become a teacher), biddo + the bare present of the person meant with no «yāni»: natural, and is «biddi yāki tiʔnaʕī yidrus ṭibb» (Imm Layth to Emma) natural?
+- b2-08: jadd in narration and to others (jaddha, jaddo, jaddi), jiddo only to his face: confirm.
+- b2-08: «ʕalayy il-knāfe» (the knāfe's on me) and Abu Ṭāriq's «yā sitt il-kull» to his granddaughter: natural?
+- b2-09: «baḥtrim mashāʕrak» with the i of mashāʕir dropped before an ending (mashāʕrak, mashāʕrik): natural, or mashāʕirak?
+- b2-09: the -l- forms of ḥaka as taught: ḥakāli, ḥakētilli (you, a man, told me), ḥakētīli (you, a woman), ḥakatilha, ḥakatilli: confirm the spellings and the stress.
+- b2-09: Abu Fahd's Bedouin -aw endings written راحَوْ، رِجْعَوْ، جابَوْ (rāḥaw, rijʕaw, jābaw) without the final alif, as the reader needs: acceptable as a written form?
+- b2-09: Emma's «ana ʔāʕde hōn» for I'm staying (in Amman, for good): natural, or «ana ḍalle hōn» / «ana bāʔye»?
+- b2-09: after law, the person's own form in the result: «law sāfar, kunt raḥ akūn aghna» (the grandfather in a writing model) and «law ḍallat, kānat raḥ tkūn duktōra» taught beside the fixed «kān raḥ ykūn»; the test also accepts «kān raḥ tkūn»: is the invariable kān usual here?
+- b2-09: taḍḥye (as the lexicon has it) where the outline wrote taḍḥiye: which do Ammanis say?
+- b2-09: «kunt biddi adrus barra» with «kān biddi» accepted as an alt: is kān biddi the more usual for I wanted (and did not)?
+- b2-09: Ḥōrān Syrian for Abu Kinān: «ʕam ʔūl», «ṣarli», «mishān», «kill shi», «ijīt»: right for a man from Ḥōrān after twenty years in Amman, or too Damascene?
+- b2-11: mā ʕād taught as invariable before a present or fī (mā ʕād barkuḍ, mā ʕād ḥada yiʕrif jāro) beside conjugated baṭṭal: right, or do Ammanis also conjugate it (mā ʕudt)?
+- b2-11: full / fulle for the jasmine on the old house (the outline had yāsamīn, which is not in the lexicon): is full what grows by an old Amman door, or yāsamīn?
+- b2-11: Abu Ṭāriq keeps g in every ق word (gizāz, guddām, awaggif, dagīga, ḥugūl, gabl), though the outline asked for ʔ on a clear day: confirm. DECIDED (band reader B2): keep g; WRITER-NOTES rules that g speakers write g.
+- b2-11: ṣawwat with present biṣawwit (conj.js) where the lexicon has biṣawwet; «ṣawwatt lal-ʔif im» for I voted for FM: natural? DECIDED in part (band reader B2): biṣawwit and the lexicon's biṣawwet are the same form (Wiktionary e is the course i); the question of ṣawwatt lal-ʔif im stays.
+- b2-11: «mā bafṭur illa bil-maktab» for I only have breakfast at the office, and kumsari (glossed) for the old bus conductor: still the Ammani words?
+- b2-11: mawʔif for the rapid bus stop and maḥaṭṭa for its named stations: the split Ammanis make?
+- b2-11: the proverb «illi mā ilo ʔadīm mā ilo jdīd», and «il-jdīd mā biʔʕud maḥall il-ʔadīm, biʔʕud janbo»: natural as Abu Munīr says them?
+- b2-11: lexicon forms used where the outline differed: nafaʔ (nafaq), wājha (wājhe), biʔi (baʔi), mawʔif (mawʔaf), madīne (mdīne), the verb twassaʕ for tawassuʕ (not in the lexicon), «mish maʕʔūl» for «lā yuṭāq».
+- b2-13: w-ʔiza bi- + noun for and suddenly (w-ʔiza bi-ʔAbu Hāni wāʔif wara; w-ʔiza bi-Līna bitʔūl): natural in a told story, and with the b- present after it?
+- b2-13: ḥazzar / biḥazzir (Form II, imperative ḥazziru) for guess, beside the lexicon's ḥizir / biḥzir: which do Ammanis say to a room?
+- b2-13: ṣaydaliyye munāwbe and «il-munāwabe ʕalēna il-lēle» for a pharmacy on night duty: the Ammani way?
+- b2-13: dbīḥa written with د (دبيحة), and «iftitāḥ bala dbīḥa? mā bṣīr» from an older man: natural?
+- b2-13: alla yiftaḥ ʕalēk / ʕalēki with the reply «āmīn, w-ʕalēk»: the usual pair for a new shop?
+- b2-13: waṣfe taught beside A2's rūshēta: do Ammani pharmacists and customers both say waṣfe?
+- b2-13: Ṭāriq's fusha opening «al-ḥuḍūru l-karīm ... yusʕidunī wa yusharrifunī an uraḥḥiba bikum fi ftitāḥi ...»: would an Ammani at a family opening say it so, or with dialect endings?
+- b2-13: lexicon forms used where the outline differed: muʔaddime (muqaddame), maʔaṣṣ (miʔaṣṣ), ḥazziru (ḥazzru).
+- b2-12: mʔaddim for a radio host (the outline had muḍīf, not in the lexicon): is mʔaddim il-barnāmij what Ammanis say, or muḍīf / mudīʕ?
+- b2-12: nawwartna / nawwartīna said to a caller on air, not only to a guest in the room: natural?
+- b2-12: ʔāṭaʕ / «baʕtizir, baddi aʔāṭʕak» and «daʔīʔa, daʔīʔa» for cutting in: register and spelling.
+- b2-12: Imm Bāsim's Nablus line with ʔabil / baʕid: is it marked enough as Nabulsi for recognition?
+- b2-12: «salāmak biwṣal» (your greeting will be passed on) at the end of a call: natural for a host?
+- b2-12: ṣādʔa for an honest woman, and bi-shikl mukhtaṣar for briefly: check both.
+- b2-12: lexicon forms with ʔ used where the outline had q: taʕʔīb, muʔāṭaʕa, ikhtalaʔ, nuʔṭit niẓām. Do educated speakers say q in any of these on air?
+- b2-14: mrashshaḥ / mrashshaḥa (the lexicon's form) for nominated, against mrashsheḥ for has a cold: do Ammanis keep the two apart in speech, or say murashshaḥ for the shortlist?
+- b2-14: siyāʔ, itʔān / atʔan bitʔin, ṭalīʔ / ṭalīʔa written with ʔ for q (lexicon forms): do educated speakers say q in any of these (itqān, siyāq) even in Ammani?
+- b2-14: khalaṭ with present bikhluṭ and istamarr with bistamirr (conj.js) where verbs.json has bikhloṭ / bistamerr: which vowel do Ammanis use? DECIDED (band reader B2): no clash; verbs.json bikhloṭ and bistamerr are Wiktionary o and e for the course u and i.
+- b2-14: «inno il-jawāb ilha» beside «inn il-jawāb ilha» (both accepted in translate): is inno before a noun usual here? DECIDED (band reader B2): inno before a noun, as WRITER-NOTES rules; inn is kept only in accepted alternatives.
+- b2-14: «kull taʔkhīra fīha khīra» from Abu Munīr, and «ṭanjara w-laʔat ghaṭāha» teasing a pair: natural as he would say them?
+- b2-14: lajnit it-taḥkīm kept to the Standard statement only (taḥkīm is not in the lexicon); in Ammani lines il-lajne alone: is that how people speak of a jury?
+- b2-14: «il-ʔāʕa kullha mistanye», «ḍiḥke, yā Jūd...», «sugt abṭaʔ min ʕādti, ʕashān iṭ-ṭarīg tṭūl» in Abu Ṭāriq's telling: natural, and is ṭarīg feminine for him?
+- b2-12: mʔaddim / mʔaddme kept for the outline's muḍīf (presenter of a show): is mqaddim il-barnāmij what Ammanis say, with muḍīf only for a host at home?
+- b2-12: kizib with present bikzab (a2-04 list, conj.js) where the writer had bikzib: which vowel does Amman use in «mā baʔūl inno bikzab»?
+- b2-11: Abu Ṭāriq's «biniʕrif guṣṣit kull wāḥad», g in ʔuṣṣa as in his «guṣṣa» of A2: natural for a g speaker, or does ʔiṣṣa / ʔuṣṣa keep ʔ even for him? DECIDED (band reader B2): guṣṣa for him, as in A2 and by the g speaker rule.
+- b2-13 second read: ḥazzru (to a group, imperative as conj.js gives kammlu / istannu) used for the writer's ḥazziru; lexicon-add.json still glosses ḥazziru: which do Ammanis say? lexicon-add.json now glosses ḥazzru (band reader B2); the native question stays.
+- b2-13 second read: kubbāye used for the writer's kāse (untaught) in the toast: natural for a glass of juice at a shop opening?
+- b2-14 second read: aʕṭa with present byaʕṭi / bitaʕṭi and bare taʕṭi (A2 list) for the writers' ʕaṭa / tiʕṭi: is ʕaṭa / biʕṭi the more Ammani pair?
+- b2-14 second read: fuzna (B1-03 form) for the writers' fizna, and bakēt / bakēti for bkēt: check both.
+- b2-14 second read: mʔaddme for the writers' muḍīfe (untaught) in the lesson 2 neutral host items; «il-ʔāʕa kullha mistanniye» written مِسْتَنّية: spelling and form?
+- b2-14 second read: «inno Ēmma w-Khālid la-baʕḍ» (made for each other) for the writers' untaught bilbaʔu la-baʕḍ: natural?

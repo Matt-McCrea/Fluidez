@@ -48,7 +48,7 @@ function pastStems(P, S, form) {
   if (plainV) {
     const base = P.slice(0, -1);
     if (lc === 'i' && /^C[aiu]Ci$/.test(shape)) return { pre: base[0] + base.slice(2) + 'ī', f: base + 'yat', p: base + 'yu' };       // nisi: nsīt, nisyat, nisyu
-    return { pre: base.replace(/ā/g, 'a') + (lc === 'i' ? 'ī' : 'ē'), f: base + 'at', p: base + 'u' };                               // ḥaka: ḥakēt, ḥakat, ḥaku
+    return { pre: (form === 'I' ? base.replace(/ā/g, 'a') : base) + (lc === 'i' ? 'ī' : 'ē'), f: base + 'at', p: base + 'u' };   // Form I ḥaka: ḥakēt; derived tʕāfa keeps its ā: tʕāfēt                               // ḥaka: ḥakēt, ḥakat, ḥaku
   }
   if (form === 'I' && /^CāC$/.test(shape)) {                                                                                         // hollow: ruḥt, nimt, rāḥat
     const pv = (S.match(/[āīūēō]/) || ['ā'])[0];
@@ -102,12 +102,13 @@ function participle(P, S, form, kind) {
     if (/^.ā.$/.test(P)) m = P[0] + 'āyi' + P[2];
     else if (/[aiu]$/.test(P) && c.length === 2) m = c[0] + 'ā' + c[1] + 'i';
     else if (c.length === 3) m = c[0] + 'ā' + c[1] + 'i' + c[2];
-  } else if (['II', 'III', 'Iq', 'IIq', 'IV'].includes(form)) m = 'm' + (kind === 'cc' ? 'i' : '') + S.replace(new RegExp('[aeo](' + NC + '*)$'), 'i$1');
+  } else if (['II', 'III', 'Iq', 'IIq', 'IV'].includes(form)) m = 'm' + (kind === 'cc' ? (form === 'IV' ? 'u' : 'i') : '') +   // IV: munjiz, mutʔin (the learned participle)
+     S.replace(new RegExp('[aeo](' + NC + '*)$'), 'i$1');
   else m = 'mi' + S.replace(new RegExp('[aeo](' + NC + '*)$'), 'i$1');
   if (!m) return null;
   let f, pl;
   if (/[iu]$/.test(m)) { f = m.replace(/[iu]$/, 'iyye'); pl = m.replace(/[iu]$/, 'yīn'); }
-  else if (new RegExp('i(' + NC + ')$').test(m) && (/[^yʔ]i.$/.test(m) || /āyi.$/.test(m)))   /* ʕārif ʕārfe, ṣāyim ṣāyme: the i drops before a vowel ending */ { f = m.replace(new RegExp('i(' + NC + ')$'), '$1e'); pl = m.replace(new RegExp('i(' + NC + ')$'), '$1īn'); }
+  else if (new RegExp('i(' + NC + ')$').test(m) && (/[^yʔ]i.$/.test(m) || /āyi.$/.test(m) || form !== 'I' && /[^aiueoāīūēō]i.$/.test(m)))   /* derived forms: mʕaʔʔbe, mitnaʔʔle, mbayyne too */   /* ʕārif ʕārfe, ṣāyim ṣāyme: the i drops before a vowel ending */ { f = m.replace(new RegExp('i(' + NC + ')$'), '$1e'); pl = m.replace(new RegExp('i(' + NC + ')$'), '$1īn'); if (/(.)\1\1/.test(f)) { f = m + 'e'; pl = m + 'īn'; } }   /* mḥallil: mḥallile, not mḥalllle */
   else { f = m + 'e'; pl = m + 'īn'; }
   return { m: outern(m), f: outern(f), pl: outern(pl) };
 }

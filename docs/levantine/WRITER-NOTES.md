@@ -53,3 +53,20 @@ Rulings from the second reader (apply them; open points go to docs/levantine/NAT
 - 14 Dec, reader of b1-11 to 13: laʔinn, never li-ʔinn; hassa in Ammani lines (hallaʔ only in Syrian or Nablus dialect lines); khams daʔāyiʔ, ʕashr daʔāyiʔ; sitto; shubbāk; tāni yōm for "the next day" in the past, never bukra; internet is إِنْتِرْنِت; a word used in exercises must be in a lesson word list first (ṣabb was missed).
 - 14 Dec, reader of b1-14 to 16: Imm Ṭāriʔ (إِمّ), never ʔumm, in Arabic lines; biti- for the you/she prefix everywhere; -hum and -kum, never -hin; il-kull takes the plural verb (il-kull bisʔalu); Standard test items carry fusha: true; Līna works for a pharmacy chain, and the Dubai offer is from its Dubai branch; yā rēt alone is not a reaction to good news.
 - 14 Dec, reader of b1-17 and 18: msajjil (مْسَجِّل); g speakers say g in learned q words too (mawgif, garār); no yā rēt with a pronoun ending plus a b- present (yā rēt tshūfi); band-end tests cover the whole band; Rula's word on the tape is never written as an option.
+
+## From the B2 pilot (b2-01, 14 Dec)
+
+1. Step up in size: story 550 to 700 words, h1 350 to 500, h2 at least 270 (the pilot sat at the floors).
+2. biti- and bin- in every present, negatives and options included (mā bitiʔdar, binīji); baʕḍ, khams and sabʕ before a noun, tabaʕt, azghar, zghīr.
+3. Every verb form from conj.js (bitrik, batrik; ittafaʔu with a plural subject).
+4. Check every word in models, options and other speakers' lines against the word lists; gloss or drop what is not taught (the pilot had mablagh, ḥijje, ahāli, ʕālaj untaught).
+5. Talk prompts are marked Monologue:, Role play: (with a complication) and Argue:. Role plays fit Emma's week (Saturday shift; Wednesday off).
+6. Before a noun write inno (inno il-), not inn il-; accept maʕ inn as an alternative. No exam text at B2 (texts 2, as gate SZ has it). mazbūṭ with z; lawyer is mḥāmi.
+
+## From the B2 second reads
+
+- b2-05/b2-06: a word listed in a later lesson must not appear in an earlier one (ajār, mālik); keep inno before a noun in options too, and il-kull with a plural verb.
+- b2-02 to b2-04: object -h after a long vowel also with fī (fīh), tʔūlīh, iyyāh, biʔūlūh; aʔullak / aʔullik for "tell you"; check every studio day and weekday against B2-FACTS (studio Tuesday to Thursday).
+- b2-07 to b2-09: no word from a later unit's list in models (amān, jabar, mihne leaked back); Ammani and amm lines say shughl, honāk (هُناك), tzawwaj, mushkile, bitiwṣal, never shughul, hnāk, itjawwaz; the -h of yibnīh, khallāh, tʔūlīh shows in tr when x has ـيه / ـاه.
+- b2-10 to b2-12: biz-zabṭ and waṣfe leaked back from later lists; biti- also after w- (w-bitishtghil); inno before a noun in every option and hint; Imm Ṭāriʔ (إِمّ) in written posts too; kizib is bikzab; Fayrūz with فَيْروز; talk models carried most untaught words (khārūf, iʕāʔa, inglīzi, maktabe, warra).
+- b2-13/b2-14: no biyi- (بِيِـ) presents, no bt-/bn-; ʕirif goes tiʕrifu, niʕrif; sakat, fuzna, bakēt, aʕṭa (not ʕaṭa), ʔabl, ʔuddām, tumm, talāt before a noun; never invent a backstory (Hāla is a teacher, Tom is married): check A1-FACTS first.

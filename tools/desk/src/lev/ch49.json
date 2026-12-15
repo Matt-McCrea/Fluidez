@@ -1,0 +1,1061 @@
+{
+ "id": "b2-03",
+ "band": "B2",
+ "n": 3,
+ "title": "Proverbs and idioms",
+ "goal": "Understand and use the commonest Levantine proverbs and idioms, know when people say them and what they mean in the moment, answer a proverb with a proverb, and say whatever, wherever, whoever with the -ever words.",
+ "canDo": ["Understand six proverbs and say when an Ammani would use each", "Use ten idioms in the right moment (ija ʕal-wajaʕ, waʔʔaf bi-wijh, tʔīl id-damm, bala ṭūl sīre ...)", "Explain a proverb's meaning in plain Ammani (yaʕni ..., il-maʔṣūd inno ...)", "Say whatever, wherever, whoever, however much (shū ma, wēn ma, mīn ma, ʔaddēsh ma) with the right verb", "Recognise a few Egyptian sayings and give the Ammani sense"],
+ "voices": [
+  {"s":  "Nisrīn, in a comment, quoting her father", "variety":  "Damascus Syrian, for recognition", "line":  "هلق منشوف (hallaʔ minshūf) = now we'll see", "amman":  "هسا بنشوف (hassa binshūf)", "where":  "text 1"},
+  {"s":  "Mona, quoting her mother", "variety":  "Cairo Egyptian, for recognition", "line":  "أصل إحنا كمان عندنا مثل لكل حاجة (aṣl iḥna kamān ʕandina masal li-kull ḥāga) = we have a proverb for everything too", "amman":  "إحنا كمان عنا متل لكل إشي (iḥna kamān ʕinna matal la-kull ishi)", "where":  "story; Mona's voice note (hear 1)"}
+ ],
+ "lessons": [
+  {
+   "id": "b2-03-l1",
+   "title": "Every pot finds its lid: six proverbs",
+   "canDo": "Understand six proverbs, say when each is used, bring one in and explain it.",
+   "intro": "Older Ammanis answer half of life with a proverb. You will meet six of the commonest, how a proverb is brought into talk, and how to explain one. A proverb is quoted whole: one word changed, and someone corrects you at once.",
+   "words": [
+    {"x":  "مَتَل / أَمْتال", "tr":  "matal / amtāl", "en":  "proverb, saying / proverbs", "msa":  "مَثَل"},
+    {"x":  "غَطا", "tr":  "ghaṭa", "en":  "lid, cover", "msa":  "غِطَاء"},
+    {"x":  "فار / فيران", "tr":  "fār / fīrān", "en":  "mouse / mice", "msa":  "فَأْر"},
+    {"x":  "قُطّ", "tr":  "ʔuṭṭ", "en":  "cat (in proverbs and stories; the cat at home is bisse)", "msa":  "قِطّ"},
+    {"x":  "قِزاز", "tr":  "ʔizāz", "en":  "glass (the material)", "msa":  "زُجَاج"},
+    {"x":  "زوبَعة", "tr":  "zōbaʕa", "en":  "whirlwind, storm", "msa":  "زَوْبَعَة"},
+    {"x":  "حِكْمة", "tr":  "ḥikme", "en":  "wisdom; a wise saying", "msa":  "حِكْمَة"},
+    {"x":  "انْحَرَق، بِنْحَرِق", "tr":  "inḥaraʔ, binḥariʔ", "en":  "to get burnt", "msa":  "اِحْتَرَقَ"},
+    {"x":  "حَرْفِيّا", "tr":  "ḥarfiyyan", "en":  "literally, word for word", "msa":  "حَرْفِيًّا"},
+    {"x":  "مَقْصود", "tr":  "maʔṣūd", "en":  "meant (il-maʔṣūd: what is meant)", "msa":  "مَقْصُود"},
+    {"x":  "شَعْبي / شَعْبِيّة", "tr":  "shaʕbi / shaʕbiyye", "en":  "popular, folk (m / f)", "msa":  "شَعْبِيّ"},
+    {"x":  "زَيّ ما بِقولوا", "tr":  "zayy ma biʔūlu", "en":  "as they say", "msa":  "كَمَا يُقَال"}
+   ],
+   "blocks": [
+    {"t":  "h", "text":  "Six proverbs"},
+    {"t":  "p", "html":  "A <b>مَتَل</b> (matal), plural <b>أَمْتال</b>, is a proverb. It is quoted whole: the words are old, some are not everyday words at all, and none of them changes. <b>قُطّ</b> (ʔuṭṭ) is the cat of proverbs and stories; the cat at home is <b>بِسّة</b>. <b>مِتْل</b> stays in <b>الْحَكي مِش مِتْل الشّوف</b>, though in talk Ammanis say <b>زي</b>."},
+    {
+     "t": "table",
+     "head": ["Arabic", "Latin", "Word for word", "Said when"],
+     "targetCols": [0],
+     "rows": [
+      ["طَنْجَرة وْلَقَت غَطاها", "ṭanjara w-laʔat ghaṭāha", "a pot, and it found its lid", "of two people perfectly matched, half teasing; often of a couple"],
+      ["غاب الْقُطّ، إِلْعَب يا فار", "ghāb il-ʔuṭṭ, ilʕab yā fār", "the cat is away: play, mouse", "when the boss, the teacher or the parents are out"],
+      ["اللّي بيتُه مِن قِزاز ما بِرْمي النّاس بِالطّوب", "illi bēto min ʔizāz mā birmi in-nās biṭ-ṭūb", "whoever's house is glass doesn't throw bricks at people", "to someone who criticises what he does himself"],
+      ["إِذا كِتْروا الطَّبّاخين، بِتِنْحَرِق الطَّبْخة", "iza kitru iṭ-ṭabbākhīn, bitinḥariʔ iṭ-ṭabkha", "if the cooks are many, the dish burns", "when too many people give orders"],
+      ["الْحَكي مِش مِتْل الشّوف", "il-ḥaki mish mitl ish-shōf", "talk isn't like seeing", "when you won't believe it until you see it"],
+      ["زوبَعة في فِنْجان", "zōbaʕa fi finjān", "a whirlwind in a cup", "of a big fuss about nothing"]
+     ]
+    },
+    {"t":  "p", "html":  "Older people say the third with the old negative, <b>ما بِرْميش</b> (mā birmīsh). Understand it when you hear it; say <b>ما بِرْمي</b>."},
+    {"t":  "h", "text":  "Bringing a proverb in, explaining it"},
+    {"t":  "p", "html":  "A proverb comes in with <b>زي ما بِقولوا</b> (zayy ma biʔūlu), as they say; <b>قالوا زَمان</b> (ʔālu zamān), the old people said; <b>الْمَتَل بِقول</b> (il-matal biʔūl), the proverb says; or with a person: <b>سِتّي كانَت تْقول</b>, my grandmother used to say. Then it is explained: <b>يَعْني</b> ..., that is ...; <b>الْمَقْصود إِنُّه</b> ... (il-maʔṣūd inno), what is meant is ...; and when the words say one thing and mean another: <b>حَرْفِيّا</b> ..., <b>بس الْمَقْصود</b> ..., literally ..., but what is meant is ...."},
+    {
+     "t": "ex",
+     "items": [
+      {"x":  "زَيّ ما بِقولوا، إِذا كِتْروا الطَّبّاخين بِتِنْحَرِق الطَّبْخة.", "tr":  "zayy ma biʔūlu, iza kitru iṭ-ṭabbākhīn bitinḥariʔ iṭ-ṭabkha.", "en":  "As they say, too many cooks spoil the broth."},
+      {"x":  "قالوا زَمان: الْحَكي مِش مِتْل الشّوف. يَعْني لازِم أَشوف قَبْل ما أَصَدِّق.", "tr":  "ʔālu zamān: il-ḥaki mish mitl ish-shōf. yaʕni lāzim ashūf ʔabl ma aṣaddiʔ.", "en":  "The old people said: seeing is believing. That is, I have to see before I believe."},
+      {"x":  "حَرْفِيّا زوبَعة في فِنْجان، بَسّ الْمَقْصود إِنُّه الْمُشْكِلة زْغيرة وِالنّاس كَبَّروها.", "tr":  "ḥarfiyyan zōbaʕa fi finjān, bass il-maʔṣūd inno il-mushkile zghīre w-in-nās kabbarūha.", "en":  "Literally a whirlwind in a cup, but what is meant is that the problem is small and people blew it up."},
+      {"x":  "سِتّي كانَت تْقول عَن إِمّي وْأَبوي: طَنْجَرة وْلَقَت غَطاها.", "tr":  "sitti kānat tʔūl ʕan immi w-ʔabūy: ṭanjara w-laʔat ghaṭāha.", "en":  "My grandmother used to say of my mother and father: a pot that found its lid."},
+      {"x":  "الْمَتَل بِقول: غاب الْقُطّ، إِلْعَب يا فار. الْمُدير مْسافِر، وِالْمَكْتَب كُلُّه بِلْعَب.", "tr":  "il-matal biʔūl: ghāb il-ʔuṭṭ, ilʕab yā fār. il-mudīr msāfir, w-il-maktab kullo bilʕab.", "en":  "The proverb says: when the cat's away, the mice will play. The manager is away, and the whole office is playing."}
+     ]
+    },
+    {"t":  "h", "text":  "When not to"},
+    {"t":  "p", "html":  "An English proverb said word for word means nothing to an Ammani: <b>الْعَصْفور اللّي بِصْحى بَكّير بِلاقي الدّودة</b> gets a polite smile and a question. Use one of theirs, or explain yours with <b>الْمَقْصود إِنُّه</b>. <b>طَنْجَرة وْلَقَت غَطاها</b> said to a couple you hardly know can sound cheeky: keep it for family and friends."},
+    {"t":  "note", "html":  "<b>طَنْجَرة وْلَقَت غَطاءْها</b> is wrong: <b>طَنْجَرة وْلَقَت غَطاها</b>.<br><b>غاب الْبِسّة، إِلْعَب يا فار</b> is wrong: <b>غاب الْقُطّ، إِلْعَب يا فار</b>.<br><b>الْحَكي مِش زي الشّوف</b> is wrong: <b>الْحَكي مِش مِتْل الشّوف</b>."}
+   ],
+   "rules": ["طَنْجَرة وْلَقَت غَطاها and five more: quoted whole, never a word changed", "زي ما بِقولوا، قالوا زَمان، الْمَتَل بِقول: bringing a proverb in", "يَعْني، الْمَقْصود إِنُّه، حَرْفِيّا ... بس الْمَقْصود: explaining it", "قُطّ in proverbs, بِسّة at home"],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "What do you say? What does it mean?",
+     "items": [
+      {"q":  "Your two friends are perfectly matched. What do you say about them?", "options": ["طَنْجَرة وْلَقَت غَطاءْها.", "طَنْجَرة وْلَقَت غَطاها.", "غَطا وْلَقى طَنْجَرْتُه."], "optionsTr": ["ṭanjara w-laʔat ghaṭāʔha.", "ṭanjara w-laʔat ghaṭāha.", "ghaṭa w-laʔa ṭanjarto."], "answer": 1, "why":  "The proverb is fixed: ghaṭāha, with no hamza."},
+      {"q":  "The manager is away and the office is relaxing. The proverb?", "options": ["غابَت الْبِسّة، إِلْعَب يا فار.", "غاب الْفار، إِلْعَب يا قُطّ.", "غاب الْقُطّ، إِلْعَب يا فار."], "optionsTr": ["ghābat il-bisse, ilʕab yā fār.", "ghāb il-fār, ilʕab yā ʔuṭṭ.", "ghāb il-ʔuṭṭ, ilʕab yā fār."], "answer": 2, "why":  "In the proverb the cat is ʔuṭṭ, and it is the cat who goes."},
+      {"q":  "شو قَصْدُه؟", "qTr":  "shū ʔaṣdo?", "en":  "What does he mean?", "x":  "إِنْتَ بِتِحْكي عَنّي إِنّي مِتْأَخِّر؟ اللّي بيتُه مِن قِزاز ما بِرْمي النّاس بِالطّوب.", "tr":  "inta bitiḥki ʕanni inni mitʔakhkhir? illi bēto min ʔizāz mā birmi in-nās biṭ-ṭūb.", "options": ["إِنُّه بيتُه قَديم وْشَبابيكُه قِزاز", "إِنُّه اللّي بِحْكي كَمان بِتْأَخَّر", "إِنُّه رَح يِرْمي طوب عَالشُّبّاك"], "optionsTr": ["inno bēto ʔadīm w-shabābīko ʔizāz", "inno illi biḥki kamān bitʔakhkhar", "inno raḥ yirmi ṭūb ʕash-shubbāk"], "optionsEn": ["that his house is old with glass windows", "that the one talking is late too", "that he will throw a brick at the window"], "answer": 1, "why":  "Glass houses: you do it yourself, so don't criticise."},
+      {"q":  "شو بِتْقول؟", "qTr":  "shū bitʔūl?", "en":  "What is she saying?", "x":  "كُلّ هَالْحَكي عَالرِّسالة؟ زوبَعة في فِنْجان.", "tr":  "kull hal-ḥaki ʕar-risāle? zōbaʕa fi finjān.", "options": ["إِنُّه الْمَوْضوع كْبير وْخَطير", "إِنُّه النّاس كَبَّروا إِشي زْغير", "إِنُّه الْفِنْجان زْغير عَالْقَهْوة"], "optionsTr": ["inno il-mawḍūʕ kbīr w-khaṭīr", "inno in-nās kabbaru ishi zghīr", "inno il-finjān zghīr ʕal-ʔahwe"], "optionsEn": ["that the matter is big and serious", "that people have blown up something small", "that the cup is too small for the coffee"], "answer": 1, "why":  "A storm in a teacup: a big fuss about nothing."},
+      {"q":  "Your colleague won't believe the news until he sees it. He says:", "options": ["الْحَكي مِش مِتْل الشّوف.", "الْحَكي مِش زَيّ الشّوف.", "الشّوف مِش مِتْل الْحَكي."], "optionsTr": ["il-ḥaki mish mitl ish-shōf.", "il-ḥaki mish zayy ish-shōf.", "ish-shōf mish mitl il-ḥaki."], "answer": 0, "why":  "Fixed sayings keep their words: mitl, though talk says zayy."},
+      {"q":  "شو قَصْدْها؟", "qTr":  "shū ʔaṣdha?", "en":  "What does she mean?", "x":  "حَرْفِيّا الْقُطّ غاب، بَسّ الْمَقْصود إِنُّه الْمُدير مِش هون.", "tr":  "ḥarfiyyan il-ʔuṭṭ ghāb, bass il-maʔṣūd inno il-mudīr mish hōn.", "options": ["إِنُّه الْبِسّة ضاعَت", "إِنُّه الْمُدير مِش مَوْجود", "إِنُّه الْمُدير بِحِبّ الْبْساس"], "optionsTr": ["inno il-bisse ḍāʕat", "inno il-mudīr mish mawjūd", "inno il-mudīr biḥibb il-bsās"], "optionsEn": ["that the cat is lost", "that the manager isn't there", "that the manager likes cats"], "answer": 1, "why":  "ḥarfiyyan ..., bass il-maʔṣūd inno ...: literally ..., but what is meant is ...."}
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Put in the word",
+     "help": "Put in the word the English needs.",
+     "items": [
+      {"q":  "طَنْجَرة وْلَقَت ___.", "qTr":  "ṭanjara w-laʔat ___.", "x":  "غَطاها", "tr":  "ghaṭāha", "en":  "A pot that found its lid.", "why":  "The proverb is fixed: ghaṭāha."},
+      {"q":  "غاب ___، إِلْعَب يا فار.", "qTr":  "ghāb ___, ilʕab yā fār.", "x":  "الْقُطّ", "tr":  "il-ʔuṭṭ", "en":  "When the cat's away, the mice will play.", "why":  "In the proverb the cat is ʔuṭṭ, not bisse."},
+      {"q":  "اللّي بيتُه مِن ___ ما بِرْمي النّاس بِالطّوب.", "qTr":  "illi bēto min ___ mā birmi in-nās biṭ-ṭūb.", "x":  "قِزاز", "tr":  "ʔizāz", "en":  "People in glass houses shouldn't throw stones.", "why":  "Glass: ʔizāz."},
+      {"q":  "إِذا كِتْروا الطَّبّاخين، ___ الطَّبْخة.", "qTr":  "iza kitru iṭ-ṭabbākhīn, ___ iṭ-ṭabkha.", "x":  "بِتِنْحَرِق", "tr":  "bitinḥariʔ", "en":  "Too many cooks spoil the broth.", "why":  "The dish is feminine: bitinḥariʔ."},
+      {"q":  "الْحَكي مِش ___ الشّوف.", "qTr":  "il-ḥaki mish ___ ish-shōf.", "x":  "مِتْل", "tr":  "mitl", "en":  "Seeing is believing.", "why":  "The saying keeps mitl."},
+      {"q":  "حَرْفِيّا زوبَعة في فِنْجان، بَسّ ___ إِنُّه الْمُشْكِلة زْغيرة.", "qTr":  "ḥarfiyyan zōbaʕa fi finjān, bass ___ inno il-mushkile zghīre.", "x":  "الْمَقْصود", "tr":  "il-maʔṣūd", "en":  "Literally a whirlwind in a cup, but what is meant is that the problem is small.", "why":  "What is meant: il-maʔṣūd inno."}
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "items": [
+      {"en":  "As they say, a pot that found its lid.", "x":  "زَيّ ما بِقولوا، طَنْجَرة وْلَقَت غَطاها.", "tr":  "zayy ma biʔūlu, ṭanjara w-laʔat ghaṭāha.", "alts": ["طَنْجَرة وْلَقَت غَطاها، زَيّ ما بِقولوا."], "altsTr": ["ṭanjara w-laʔat ghaṭāha, zayy ma biʔūlu."], "why":  "zayy ma biʔūlu, then the proverb whole."},
+      {"en":  "The proverb says: when the cat's away, the mice will play.", "x":  "الْمَتَل بِقول: غاب الْقُطّ، إِلْعَب يا فار.", "tr":  "il-matal biʔūl: ghāb il-ʔuṭṭ, ilʕab yā fār.", "alts": ["الْمَتَل بِقول غاب الْقُطّ إِلْعَب يا فار."], "altsTr": ["il-matal biʔūl ghāb il-ʔuṭṭ ilʕab yā fār."], "why":  "il-matal biʔūl brings the proverb in."},
+      {"en":  "What is meant is that the problem is small.", "x":  "الْمَقْصود إِنُّه الْمُشْكِلة زْغيرة.", "tr":  "il-maʔṣūd inno il-mushkile zghīre.", "alts": ["يَعْني الْمُشْكِلة زْغيرة."], "altsTr": ["yaʕni il-mushkile zghīre."], "why":  "il-maʔṣūd inno + a sentence."},
+      {"en":  "Literally, the dish burns.", "x":  "حَرْفِيّا، الطَّبْخة بِتِنْحَرِق.", "tr":  "ḥarfiyyan, iṭ-ṭabkha bitinḥariʔ.", "alts": ["حَرْفِيّا الطَّبْخة بِتِنْحَرِق."], "altsTr": ["ḥarfiyyan iṭ-ṭabkha bitinḥariʔ."], "why":  "ṭabkha is feminine: bitinḥariʔ."},
+      {"en":  "The rice got burnt yesterday.", "x":  "الرُّزّ انْحَرَق مْبارِح.", "tr":  "ir-ruzz inḥaraʔ mbāriḥ.", "alts": ["انْحَرَق الرُّزّ مْبارِح.", "مْبارِح الرُّزّ انْحَرَق."], "altsTr": ["inḥaraʔ ir-ruzz mbāriḥ.", "mbāriḥ ir-ruzz inḥaraʔ."], "why":  "Got burnt: inḥaraʔ."},
+      {"en":  "My grandad used to say: seeing is believing.", "x":  "سيدي كان يْقول: الْحَكي مِش مِتْل الشّوف.", "tr":  "sīdi kān yʔūl: il-ḥaki mish mitl ish-shōf.", "alts": ["سيدي كان يْقول الْحَكي مِش مِتْل الشّوف."], "altsTr": ["sīdi kān yʔūl il-ḥaki mish mitl ish-shōf."], "why":  "kān yʔūl: used to say; the saying keeps mitl."}
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match",
+     "items": [
+      {"x":  "غَطا", "tr":  "ghaṭa", "en":  "lid"},
+      {"x":  "فار", "tr":  "fār", "en":  "mouse"},
+      {"x":  "قِزاز", "tr":  "ʔizāz", "en":  "glass"},
+      {"x":  "زوبَعة", "tr":  "zōbaʕa", "en":  "whirlwind"},
+      {"x":  "حِكْمة", "tr":  "ḥikme", "en":  "wisdom"},
+      {"x":  "حَرْفِيّا", "tr":  "ḥarfiyyan", "en":  "literally"},
+      {"x":  "شَعْبي", "tr":  "shaʕbi", "en":  "popular, folk"},
+      {"x":  "انْحَرَق", "tr":  "inḥaraʔ", "en":  "to get burnt"}
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a proverb from your own language: give it in Arabic words, explain it with il-maʔṣūd inno, and say which of the six Ammani proverbs is closest to it.",
+       "checks": [
+        {"label":  "explaining: il-maʔṣūd inno, yaʕni", "type":  "contains", "any": ["المقصود", "يعني"]},
+        {"label":  "one of the six proverbs", "type":  "contains", "any": ["طنجرة", "القط", "قزاز", "الطباخين", "الشوف", "زوبعة"]},
+        {"label":  "three sentences", "type":  "minSentences", "n": 3}
+       ],
+       "model": "عِنّا بِالْإِنْجْليزي مَتَل عَن الطُّيور اللّي بِتِشْبَه بَعْض. الْمَقْصود إِنُّه النّاس اللّي بِشْبَهوا بَعْض بِلاقوا بَعْض. أَقْرَب مَتَل عَمّاني إِلُه: طَنْجَرة وْلَقَت غَطاها.",
+       "modelTr": "ʕinna bil-ʔinglīzi matal ʕan iṭ-ṭuyūr illi bitishbah baʕḍ. il-maʔṣūd inno in-nās illi bishbahu baʕḍ bilāʔu baʕḍ. aʔrab matal ʕammāni ilo: ṭanjara w-laʔat ghaṭāha."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-03-l2",
+   "title": "Speak of the devil: idioms for the moment",
+   "canDo": "Use ten idioms in the right moment, with the person they agree with.",
+   "intro": "Idioms are shorter than proverbs and bend to the person: he came, she came, they came at just the right moment. Each has its moment, and two of them are rude in the wrong one.",
+   "words": [
+    {"x":  "كَحَّل، بِكَحِّل", "tr":  "kaḥḥal, bikaḥḥil", "en":  "to put kohl on (eyes)", "msa":  "كَحَّلَ"},
+    {"x":  "عَمى، بِعْمي", "tr":  "ʕama, biʕmi", "en":  "to blind", "msa":  "أَعْمَى"},
+    {"x":  "حَلال", "tr":  "ḥalāl", "en":  "what is right and decent (ibn il-ḥalāl: a good man)", "msa":  "حَلَال"},
+    {"x":  "بان، بِبان", "tr":  "bān, bibān", "en":  "to appear, to show", "msa":  "بَانَ"},
+    {"x":  "مَصير", "tr":  "maṣīr", "en":  "fate, what becomes of someone", "msa":  "مَصِير"},
+    {"x":  "حَقيقي / حَقيقِيّة", "tr":  "ḥaʔīʔi / ḥaʔīʔiyye", "en":  "real, true (m / f)", "msa":  "حَقِيقِيّ"},
+    {"x":  "وَرْطة", "tr":  "warṭa", "en":  "a fix, a mess one is in", "msa":  "وَرْطَة"},
+    {"x":  "تْوَرَّط، بِتْوَرَّط", "tr":  "twarraṭ, bitwarraṭ", "en":  "to get mixed up in, to get into a mess (bi-: in)", "msa":  "تَوَرَّطَ"},
+    {"x":  "طَويل الرّوح / طَويلة الرّوح", "tr":  "ṭawīl ir-rūḥ / ṭawīlt ir-rūḥ", "en":  "patient (m / f)", "msa":  "صَبُور"},
+    {"x":  "بَلا طول سيرة", "tr":  "bala ṭūl sīre", "en":  "to cut a long story short", "msa":  "بِاخْتِصَار"}
+   ],
+   "blocks": [
+    {"t":  "h", "text":  "Speak of the devil"},
+    {"t":  "p", "html":  "When the person you were just talking about walks in, there are two ways to say so. <b>ذَكَرْنا الْقُطّ إِجا يْنُطّ</b> (zakarna il-ʔuṭṭ ija ynuṭṭ), we mentioned the cat and he came jumping, is half teasing: for a friend, a brother, a colleague your age. <b>ابْن الْحَلال عِنْد ذِكْرُه بِبان</b> (ibn il-ḥalāl ʕind zikro bibān), the good man appears when he is mentioned, is kind: for an older guest, a neighbour, anyone you respect. To an older man, the cat is an insult."},
+    {
+     "t": "ex",
+     "items": [
+      {"x":  "أَهْلين يا عَمّو! ابْن الْحَلال عِنْد ذِكْرُه بِبان، هَسّا كُنّا نِحْكي عَنَّك.", "tr":  "ahlēn yā ʕammo! ibn il-ḥalāl ʕind zikro bibān, hassa kunna niḥki ʕannak.", "en":  "Hello, sir! Speak of the devil, we were just talking about you."},
+      {"x":  "ذَكَرْنا الْقُطّ إِجا يْنُطّ! وين كُنْت يا زَلَمة؟", "tr":  "zakarna il-ʔuṭṭ ija ynuṭṭ! wēn kunt yā zalame?", "en":  "Speak of the devil! Where were you, man?"}
+     ]
+    },
+    {"t":  "h", "text":  "Right on time, and worse than before"},
+    {"t":  "p", "html":  "<b>إِجا عَالْوَجَع</b> (ija ʕal-wajaʕ), he came onto the pain, is he came at exactly the right moment, just when he was needed. The verb agrees with the person:"},
+    {
+     "t": "table",
+     "head": ["Arabic", "Latin", "English"],
+     "targetCols": [0],
+     "rows": [
+      ["جيت عَالْوَجَع!", "jīt ʕal-wajaʕ!", "You came at just the right moment! (to a man)"],
+      ["جيتي عَالْوَجَع!", "jīti ʕal-wajaʕ!", "You came at just the right moment! (to a woman)"],
+      ["جيتوا عَالْوَجَع!", "jītu ʕal-wajaʕ!", "You came at just the right moment! (to more than one)"],
+      ["لينا إِجَت عَالْوَجَع.", "Līna ijat ʕal-wajaʕ.", "Līna came at just the right moment."],
+      ["وْلادُه إِجوا عَالْوَجَع.", "wlādo iju ʕal-wajaʕ.", "His children came at just the right moment."]
+     ]
+    },
+    {"t":  "p", "html":  "<b>إِجا يْكَحِّلْها عَماها</b> (ija ykaḥḥilha ʕamāha), he went to put kohl on her eyes and blinded her, is he tried to help and made it worse. For a woman: <b>إِجَت تْكَحِّلْها عَمَتْها</b>."},
+    {
+     "t": "ex",
+     "items": [
+      {"x":  "طارِق حاوَل يْصَلِّح الْمْسَجِّل، إِجا يْكَحِّلْها عَماها: هَسّا ما بِشْتْغِل أَبَدا.", "tr":  "Ṭāriʔ ḥāwal yṣalliḥ il-msajjil, ija ykaḥḥilha ʕamāha: hassa mā bishtghil abadan.", "en":  "Ṭāriq tried to fix the recorder and made it worse: now it doesn't work at all."},
+      {"x":  "حَكَت مَع جارِتْها عَشان تْصالِحْها، إِجَت تْكَحِّلْها عَمَتْها.", "tr":  "ḥakat maʕ jāritha ʕashān tṣāliḥha, ijat tkaḥḥilha ʕamatha.", "en":  "She talked to her neighbour to make up with her, and made it worse."}
+     ]
+    },
+    {"t":  "h", "text":  "Give an inch"},
+    {"t":  "p", "html":  "<b>فَتَحْنالُه، دَخَل بِحْمارُه</b> (fataḥnālo, dakhal bi-ḥmāro), we opened the door for him and he came in with his donkey: give him an inch and he takes a mile. Said of someone who takes more than he was offered."},
+    {
+     "t": "ex",
+     "items": [
+      {"x":  "قُلْنالُه يُقْعُد عِنّا يومين، وْصارْلُه شَهْر. فَتَحْنالُه، دَخَل بِحْمارُه.", "tr":  "ʔulnālo yuʔʕud ʕinna yōmēn, w-ṣārlo shahr. fataḥnālo, dakhal bi-ḥmāro.", "en":  "We told him to stay with us for two days, and it's been a month. Give him an inch and he takes a mile."}
+     ]
+    },
+    {"t":  "h", "text":  "For or against"},
+    {"t":  "p", "html":  "<b>وَقَّف بِوِجْه</b> (waʔʔaf bi-wijh), stood in the face of, is to stand up to someone: <b>وَقَّفَت بِوِجْه الْمُدير</b>, she stood up to the manager. <b>وَقَّف في صَفّ</b> (waʔʔaf fi ṣaff), stood in the row of, is the opposite, to take someone's side: <b>وَقَّفَت في صَفّي</b>, she took my side. Mix them and the story turns round."},
+    {
+     "t": "ex",
+     "items": [
+      {"x":  "لَمّا الْكُلّ كانوا ضِدّي، أُخْتي وَقَّفَت في صَفّي.", "tr":  "lamma il-kull kānu ḍiddi, ukhti waʔʔafat fi ṣaffi.", "en":  "When everyone was against me, my sister took my side."},
+      {"x":  "ما حَدا كان يِقْدَر يْوَقِّف بِوِجْه أَبوي.", "tr":  "mā ḥada kān yiʔdar ywaʔʔif bi-wijh abūy.", "en":  "Nobody could stand up to my father."}
+     ]
+    },
+    {"t":  "h", "text":  "People: heavy, light, long of spirit"},
+    {"t":  "p", "html":  "<b>تْقيل الدَّمّ</b> (tʔīl id-damm), heavy of blood, is tiresome, unfunny; <b>خَفيف الدَّمّ</b> (khafīf id-damm) is funny, good company. You know them already as <b>دَمُّه خَفيف</b> and <b>دَمّْها تْقيل</b>. Said to someone's face, tʔīl id-damm is an insult; said of a joke it is mild: <b>النُّكْتة تْقيلة</b>. <b>طويل الرّوح</b> (ṭawīl ir-rūḥ), long of spirit, is patient; for a woman, <b>طويلة الرّوح</b> (ṭawīlt ir-rūḥ)."},
+    {
+     "t": "table",
+     "head": ["Arabic", "Latin", "English"],
+     "targetCols": [0],
+     "rows": [
+      ["هُوِّ خَفيف الدَّمّ.", "huwwe khafīf id-damm.", "He's good company."],
+      ["هِيِّ خَفيفة الدَّمّ.", "hiyye khafīft id-damm.", "She's good company."],
+      ["دَمُّه تْقيل.", "dammo tʔīl.", "He's tiresome."],
+      ["دَمّْها تْقيل.", "dammha tʔīl.", "She's tiresome."],
+      ["دَمّْهُم خَفيف.", "dammhum khafīf.", "They're fun."],
+      ["إِمّي طَويلة الرّوح.", "immi ṭawīlt ir-rūḥ.", "My mother is patient."]
+     ]
+    },
+    {"t":  "h", "text":  "Stories and wishes"},
+    {"t":  "p", "html":  "<b>بَلا طول سيرة</b> (bala ṭūl sīre), without a long story, cuts a story short: it comes just before the end. <b>عَلى سيرة</b> ... (ʕala sīrit ...), on the talk of ..., is speaking of ...: <b>عَلى سيرة الْأَكِل، شو طَبَخْتي اليوم؟</b> <b>جاي عَبالي</b> (jāy ʕa-bāli), it's coming onto my mind, is I feel like, with a noun or with the bare present: <b>جاي عَبالي شاي</b>, <b>جاي عَبالي أَنام</b>. The person is the ending: <b>عَبالي</b>, <b>عَبالَك</b>, <b>عَبالُه</b>."},
+    {
+     "t": "ex",
+     "items": [
+      {"x":  "بَلا طول سيرة، ضَيَّعْنا الْباص وْرْجِعْنا مَشي.", "tr":  "bala ṭūl sīre, ḍayyaʕna il-bāṣ w-rjiʕna mashi.", "en":  "To cut a long story short, we missed the bus and walked back."},
+      {"x":  "عَلى سيرِة السَّفَر، إيمْتى راجِع أَخوك؟", "tr":  "ʕala sīrit is-safar, ēmta rājiʕ akhūk?", "en":  "Speaking of travel, when is your brother coming back?"},
+      {"x":  "وَاللَّه جاي عَبالي أَشْرَب قَهْوة.", "tr":  "walla jāy ʕa-bāli ashrab ʔahwe.", "en":  "I really feel like a coffee. (a man speaking)"}
+     ]
+    },
+    {"t":  "note", "html":  "<b>جاي عَبالي بَشْرَب قَهْوة</b> is wrong: <b>جاي عَبالي أَشْرَب قَهْوة</b>.<br><b>هي إِجا عَالْوَجَع</b> is wrong: <b>هي إِجَت عَالْوَجَع</b>.<br><b>ذَكَرْنا الْقُطّ إِجا يْنُطّ</b> to an older guest is wrong: <b>ابْن الْحَلال عِنْد ذِكْرُه بِبان</b>."}
+   ],
+   "rules": ["ذَكَرْنا الْقُطّ إِجا يْنُطّ for friends; ابْن الْحَلال عِنْد ذِكْرُه بِبان for elders", "إِجا / إِجَت / إِجوا / جيت عَالْوَجَع: at just the right moment", "إِجا يْكَحِّلْها عَماها: made it worse trying to help", "وَقَّف بِوِجْه: against; وَقَّف في صَفّ: for", "جاي عَبالي + a noun or the bare present: I feel like"],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "What do you say? What does it mean?",
+     "items": [
+      {"q":  "Your older neighbour walks in just as you mention him. You say:", "options": ["ذَكَرْنا الْقُطّ إِجا يْنُطّ!", "ابْن الْحَلال عِنْد ذِكْرُه بِبان!", "غاب الْقُطّ، إِلْعَب يا فار!"], "optionsTr": ["zakarna il-ʔuṭṭ ija ynuṭṭ!", "ibn il-ḥalāl ʕind zikro bibān!", "ghāb il-ʔuṭṭ, ilʕab yā fār!"], "answer": 1, "why":  "To an older man, the kind one; the cat would be rude."},
+      {"q":  "شو صار؟", "qTr":  "shū ṣār?", "en":  "What happened?", "x":  "حاوَل يْصَلِّح الْمْسَجِّل، إِجا يْكَحِّلْها عَماها.", "tr":  "ḥāwal yṣalliḥ il-msajjil, ija ykaḥḥilha ʕamāha.", "options": ["صَلَّحُه وْصار أَحْسَن", "خَرَّبُه أَكْتَر مِن قَبْل", "خَلّاه لَبُكْرة"], "optionsTr": ["ṣallaḥo w-ṣār aḥsan", "kharrabo aktar min ʔabl", "khallāh la-bukra"], "optionsEn": ["he fixed it and it got better", "he broke it more than before", "he left it for tomorrow"], "answer": 1, "why":  "He tried to help and made it worse."},
+      {"q":  "She took my side in the meeting.", "options": ["وَقَّفَت بِوِجْهي بِالِاجْتِماع.", "وَقَّفَت في صَفّي بِالِاجْتِماع.", "وَقَّفَت في صَفّ بِالِاجْتِماع."], "optionsTr": ["waʔʔafat bi-wijhi bil-ijtimāʕ.", "waʔʔafat fi ṣaffi bil-ijtimāʕ.", "waʔʔafat fi ṣaff bil-ijtimāʕ."], "answer": 1, "why":  "For: fi ṣaffi; bi-wijhi is against."},
+      {"q":  "شو رَأْيُه فيه؟", "qTr":  "shū raʔyo fīh?", "en":  "What does he think of him?", "x":  "وَاللَّه زَلَمة طَيِّب، بَسّ دَمُّه تْقيل شْوَيّ.", "tr":  "walla zalame ṭayyib, bass dammo tʔīl shwayy.", "options": ["إِنُّه بِضَحِّك كُلّ النّاس", "إِنُّه طَيِّب بَسّ الْقَعْدة مَعُه مِش حِلْوة", "إِنُّه عَصَبي وْبِصْرَخ"], "optionsTr": ["inno biḍaḥḥik kull in-nās", "inno ṭayyib bass il-ʔaʕde maʕo mish ḥilwe", "inno ʕaṣabi w-biṣrakh"], "optionsEn": ["that he makes everyone laugh", "that he's kind but not much fun to sit with", "that he's touchy and shouts"], "answer": 1, "why":  "dammo tʔīl: tiresome, no fun."},
+      {"q":  "I feel like a cup of coffee. (a man speaking)", "options": ["جاي عَبالي بَشْرَب فِنْجان قَهْوة.", "جاي عَبالي فِنْجان قَهْوة.", "جيت عَبالي فِنْجان قَهْوة."], "optionsTr": ["jāy ʕa-bāli bashrab finjān ʔahwe.", "jāy ʕa-bāli finjān ʔahwe.", "jīt ʕa-bāli finjān ʔahwe."], "answer": 1, "why":  "jāy ʕa-bāli + a noun, or the bare present: ashrab."},
+      {"q":  "شو بِدّْها تَعْمِل؟", "qTr":  "shū biddha taʕmil?", "en":  "What does she want to do?", "x":  "عَلى سيرِة السَّفَر، إيمْتى راجِع أَخوك؟", "tr":  "ʕala sīrit is-safar, ēmta rājiʕ akhūk?", "options": ["تِحْكي عَن مَوْضوع قَريب مِن اللّي كانوا يِحْكوا فيه", "تْسَكِّر مَوْضوع السَّفَر", "تْسافِر مَع أَخوه"], "optionsTr": ["tiḥki ʕan mawḍūʕ ʔarīb min illi kānu yiḥku fīh", "tsakkir mawḍūʕ is-safar", "tsāfir maʕ akhū"], "optionsEn": ["to talk about something close to what they were talking about", "to close the subject of travel", "to travel with his brother"], "answer": 0, "why":  "ʕala sīrit ...: speaking of ...."}
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Put in the word",
+     "help": "Put in the word the English needs.",
+     "items": [
+      {"q":  "ابْن الْحَلال عِنْد ذِكْرُه ___.", "qTr":  "ibn il-ḥalāl ʕind zikro ___.", "x":  "بِبان", "tr":  "bibān", "en":  "Speak of the devil. (said kindly)", "why":  "The saying is fixed: bibān."},
+      {"q":  "أَهْلين يا لينا! إِنْتي ___ عَالْوَجَع.", "qTr":  "ahlēn yā Līna! inti ___ ʕal-wajaʕ.", "x":  "جيتي", "tr":  "jīti", "en":  "Hello, Līna! You came at just the right moment.", "why":  "To a woman: jīti."},
+      {"q":  "حاوَلَت تْساعِد، إِجَت تْكَحِّلْها ___.", "qTr":  "ḥāwalat tsāʕid, ijat tkaḥḥilha ___.", "x":  "عَمَتْها", "tr":  "ʕamatha", "en":  "She tried to help and made it worse.", "why":  "For a woman: ijat tkaḥḥilha ʕamatha."},
+      {"q":  "أَخوي وَقَّف ___ صَفّي لَمّا الْكُلّ كانوا ضِدّي.", "qTr":  "akhūy waʔʔaf ___ ṣaffi lamma il-kull kānu ḍiddi.", "x":  "في", "tr":  "fi", "en":  "My brother took my side when everyone was against me.", "why":  "Take the side of: waʔʔaf fi ṣaff."},
+      {"q":  "الطُّلّاب وَقَّفوا ___ الْمُدير.", "qTr":  "iṭ-ṭullāb waʔʔafu ___ il-mudīr.", "x":  "بِوِجْه", "tr":  "bi-wijh", "en":  "The students stood up to the head.", "why":  "Stand up to: waʔʔaf bi-wijh."},
+      {"q":  "مَرْتُه ___ الرّوح، ما بِتِزْعَل أَبَدا.", "qTr":  "marto ___ ir-rūḥ, mā bitizʕal abadan.", "x":  "طويلة", "tr":  "ṭawīlt", "en":  "His wife is patient; she never gets upset.", "why":  "For a woman: ṭawīlt ir-rūḥ."}
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "items": [
+      {"en":  "Speak of the devil! (to a friend your age, half teasing)", "x":  "ذَكَرْنا الْقُطّ إِجا يْنُطّ!", "tr":  "zakarna il-ʔuṭṭ ija ynuṭṭ!", "alts": ["ذَكَرْنا الْقُطّ إِجا يْنُطّ."], "altsTr": ["zakarna il-ʔuṭṭ ija ynuṭṭ."], "why":  "Half teasing, for a friend: the cat."},
+      {"en":  "You came at just the right moment! (to more than one)", "x":  "جيتوا عَالْوَجَع!", "tr":  "jītu ʕal-wajaʕ!", "alts": ["إِنْتو جيتوا عَالْوَجَع!"], "altsTr": ["intu jītu ʕal-wajaʕ!"], "why":  "To more than one: jītu."},
+      {"en":  "He tried to help and made it worse.", "x":  "حاوَل يْساعِد، إِجا يْكَحِّلْها عَماها.", "tr":  "ḥāwal ysāʕid, ija ykaḥḥilha ʕamāha.", "alts": ["إِجا يْكَحِّلْها عَماها."], "altsTr": ["ija ykaḥḥilha ʕamāha."], "why":  "ija ykaḥḥilha ʕamāha, whole."},
+      {"en":  "My mother stood up to the landlord.", "x":  "إِمّي وَقَّفَت بِوِجْه صاحِب الْبيت.", "tr":  "immi waʔʔafat bi-wijh ṣāḥib il-bēt.", "alts": ["إِمّي وَقَّفَت بِوِجْه صاحِب الشَّقّة."], "altsTr": ["immi waʔʔafat bi-wijh ṣāḥib ish-shaʔʔa."], "why":  "Against: waʔʔaf bi-wijh; she: waʔʔafat."},
+      {"en":  "He's very good company.", "x":  "دَمُّه خَفيف كْتير.", "tr":  "dammo khafīf ktīr.", "alts": ["هُوِّ خَفيف الدَّمّ كْتير."], "altsTr": ["huwwe khafīf id-damm ktīr."], "why":  "dammo khafīf, or khafīf id-damm."},
+      {"en":  "Speaking of food, what did you cook? (to a woman)", "x":  "عَلى سيرِة الْأَكِل، شو طَبَخْتي؟", "tr":  "ʕala sīrit il-ʔakil, shū ṭabakhti?", "alts": ["عَلى سيرِة الْأَكِل، إِنْتي شو طَبَخْتي؟"], "altsTr": ["ʕala sīrit il-ʔakil, inti shū ṭabakhti?"], "why":  "Speaking of: ʕala sīrit."}
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match",
+     "items": [
+      {"x":  "كَحَّل", "tr":  "kaḥḥal", "en":  "to put kohl on"},
+      {"x":  "عَمى", "tr":  "ʕama", "en":  "to blind"},
+      {"x":  "بان", "tr":  "bān", "en":  "to appear"},
+      {"x":  "مَصير", "tr":  "maṣīr", "en":  "fate"},
+      {"x":  "حَقيقي", "tr":  "ḥaʔīʔi", "en":  "real, true"},
+      {"x":  "وَرْطة", "tr":  "warṭa", "en":  "a fix, a mess"},
+      {"x":  "تْوَرَّط", "tr":  "twarraṭ", "en":  "to get mixed up in"},
+      {"x":  "حَلال", "tr":  "ḥalāl", "en":  "right and decent"}
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about someone who came at just the right moment, or tried to help and made it worse. Use one idiom with the right person, and end with bala ṭūl sīre.",
+       "checks": [
+        {"label":  "an idiom: ija ʕal-wajaʕ, ija ykaḥḥilha", "type":  "contains", "any": ["إجا", "إجت", "إجوا", "جيت", "جيتي", "يكحلها", "تكحلها"]},
+        {"label":  "cutting it short: bala ṭūl sīre", "type":  "contains", "any": ["بلا طول سيرة"]},
+        {"label":  "three sentences", "type":  "minSentences", "n": 3}
+       ],
+       "model": "مَرّة كُنْت بِالسّوق وْمَعي أَغْراض تْقيلة، وْأَخوي وِقِف جَنْبي بِالسَّيّارة. وَاللَّه إِجا عَالْوَجَع! بَلا طول سيرة، وْصِلْنا عَالْبيت قَبْل الْمَطَر.",
+       "modelTr": "marra kunt bis-sūʔ w-maʕi aghrāḍ tʔīle, w-ʔakhūy wiʔif janbi bis-sayyāra. walla ija ʕal-wajaʕ! bala ṭūl sīre, wṣilna ʕal-bēt ʔabl il-maṭar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-03-l3",
+   "title": "Whatever happens: the -ever words",
+   "canDo": "Say whatever, wherever, whoever, however much with the right verb, and talk about holding on.",
+   "intro": "A question word with ma gives whatever, wherever, whoever. The sayings people live by are built on them: whatever happens, family is family.",
+   "words": [
+    {"x":  "تْمَسَّك، بِتْمَسَّك", "tr":  "tmassak, bitmassak", "en":  "to hold on (bi-: to)", "msa":  "تَمَسَّكَ"},
+    {"x":  "انْهَزَم، بِنْهِزِم", "tr":  "inhazam, binhizim", "en":  "to be beaten, to lose heart", "msa":  "اِنْهَزَمَ"},
+    {"x":  "تَحَدّي", "tr":  "taḥaddi", "en":  "challenge", "msa":  "تَحَدٍّ"},
+    {"x":  "عَقَبة", "tr":  "ʕaʔabe", "en":  "obstacle", "msa":  "عَقَبَة"},
+    {"x":  "مَعْنَوِيّات", "tr":  "maʕnawiyyāt", "en":  "morale, spirits", "msa":  "مَعْنَوِيَّات"},
+    {"x":  "إِرادة", "tr":  "irāde", "en":  "will, willpower", "msa":  "إِرَادَة"},
+    {"x":  "صَمَد، بِصْمُد", "tr":  "ṣamad, biṣmud", "en":  "to hold out, to hold on", "msa":  "صَمَدَ"},
+    {"x":  "يائِس / يائْسة", "tr":  "yāʔis / yāʔse", "en":  "desperate, without hope (m / f)", "msa":  "يَائِس"}
+   ],
+   "blocks": [
+    {"t":  "h", "text":  "Whatever, wherever, whoever"},
+    {"t":  "p", "html":  "A question word with <b>ما</b> makes an -ever word. This <b>ما</b> is short and unstressed, ma, as after a conjunction."},
+    {
+     "t": "table",
+     "head": ["Arabic", "Latin", "English"],
+     "targetCols": [0],
+     "rows": [
+      ["شو ما صار", "shū ma ṣār", "whatever happens, whatever happened"],
+      ["شو ما تْقول", "shū ma tʔūl", "whatever you say (to a man)"],
+      ["وين ما رُحْت", "wēn ma ruḥt", "wherever I go, wherever I went"],
+      ["مين ما كان", "mīn ma kān", "whoever it is"],
+      ["كيف ما كان", "kīf ma kān", "however it is, anyway"],
+      ["إيمْتى ما بِدَّك", "ēmta ma biddak", "whenever you like (to a man)"],
+      ["قَدّيش ما حاوَلْت", "ʔaddēsh ma ḥāwalt", "however much I tried"]
+     ]
+    },
+    {"t":  "p", "html":  "The verb: for one event, past or still to come, the past form, as after <b>إِذا</b>: <b>شو ما صار، رَح أَكَمِّل</b>, whatever happens, I'll carry on. For whatever may come, again and again, the bare present: <b>شو ما تْقول، ما رَح أَغَيِّر رَأْيي</b>, whatever you say, I won't change my mind. <b>بِدَّك</b> and <b>كان</b> stay as they are: <b>إيمْتى ما بِدَّك</b>, with nothing added. There is no whyever. A negative goes in the second half: <b>شو ما صار، ما رَح أَتْنازَل</b>."},
+    {
+     "t": "ex",
+     "items": [
+      {"x":  "شو ما صار، الْعيلة عيلة.", "tr":  "shū ma ṣār, il-ʕēle ʕēle.", "en":  "Whatever happens, family is family."},
+      {"x":  "وين ما رُحْت يا بابا، بَضَلّ بِنْتَك.", "tr":  "wēn ma ruḥt yā bāba, baḍall bintak.", "en":  "Wherever I go, Dad, I'll always be your daughter."},
+      {"x":  "مين ما كان عَالتَّلَفون، قُلُّه إِنّي مِش هون.", "tr":  "mīn ma kān ʕat-talafōn, ʔullo inni mish hōn.", "en":  "Whoever is on the phone, tell him I'm not here."},
+      {"x":  "قَدّيش ما حاوَلْت، ما قْدِرْت أَنام.", "tr":  "ʔaddēsh ma ḥāwalt, mā ʔdirt anām.", "en":  "However much I tried, I couldn't sleep."},
+      {"x":  "تَعال إيمْتى ما بِدَّك، الْبيت بيتَك.", "tr":  "taʕāl ēmta ma biddak, il-bēt bētak.", "en":  "Come whenever you like, make yourself at home."},
+      {"x":  "كيف ما كان، لازِم نْخَلِّص الْيوم.", "tr":  "kīf ma kān, lāzim nkhalliṣ il-yōm.", "en":  "Anyway, we have to finish today."}
+     ]
+    },
+    {"t":  "p", "html":  "English whatever as a shrug is not <b>شو ما</b> on its own: say <b>زي ما بِدَّك</b> (zayy ma biddak), as you like, or <b>خَلَص</b>, fine."},
+    {"t":  "h", "text":  "Words for grit"},
+    {"t":  "p", "html":  "The -ever sayings go with words for grit. <b>تْمَسَّك</b> (tmassak) takes bi-: <b>تْمَسَّك بِحِلْمُه</b>, he held on to his dream. <b>انْهَزَم</b> (inhazam) is to be beaten, to lose heart: <b>لا تِنْهِزِم</b>, don't give up. <b>صَمَد</b> (ṣamad) is to hold out. <b>إِرادة</b> is willpower; <b>تَحَدّي</b>, a challenge; <b>عَقَبة</b>, an obstacle. <b>مَعْنَوِيّات</b> (maʕnawiyyāt), morale, is plural in form and takes a feminine singular adjective: <b>مَعْنَوِيّاتُه عالية</b>, his spirits are high."},
+    {
+     "t": "ex",
+     "items": [
+      {"x":  "شو ما صار، اتْمَسَّكي بِحِلْمِك.", "tr":  "shū ma ṣār, itmassaki bi-ḥilmik.", "en":  "Whatever happens, hold on to your dream. (to a woman)"},
+      {"x":  "قَدّيش ما كانَت الْعَقَبات كْبيرة، صَمْدَت.", "tr":  "ʔaddēsh ma kānat il-ʕaʔabāt kbīre, ṣamdat.", "en":  "However big the obstacles were, she held out."},
+      {"x":  "لا تِنْهِزِم، هادا تَحَدّي، مِش آخِر الدِّنْيا.", "tr":  "la tinhizim, hāda taḥaddi, mish ākhir id-dinya.", "en":  "Don't lose heart; this is a challenge, not the end of the world."},
+      {"x":  "مَعْنَوِيّاتْها نازْلة، بَسّ إِرادِتْها قَوِيّة.", "tr":  "maʕnawiyyātha nāzle, bass irāditha ʔawiyye.", "en":  "Her spirits are low, but her will is strong."}
+     ]
+    },
+    {"t":  "note", "html":  "<b>تْمَسَّك حِلْمُه</b> is wrong: <b>تْمَسَّك بِحِلْمُه</b>.<br><b>شو ما بِصير، رَح أَكَمِّل</b> is wrong for whatever happens, I'll carry on: <b>شو ما صار، رَح أَكَمِّل</b>.<br><b>شو ما</b> alone is wrong for a shrug: <b>زي ما بِدَّك</b>."}
+   ],
+   "rules": ["شو ما، وين ما، مين ما، كيف ما، إيمْتى ما، قَدّيش ما: the -ever words, ma short", "One event: the past form (شو ما صار); whatever may come: the bare present (شو ما تْقول)", "إيمْتى ما بِدَّك: بِدَّك and كان unchanged", "تْمَسَّك ب: hold on to; مَعْنَوِيّاتُه عالية: a feminine adjective"],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "What do you say? What does it mean?",
+     "items": [
+      {"q":  "Whatever happens, I won't lose heart.", "options": ["شو ما بِصير، ما رَح أَنْهِزِم.", "شو ما صار، ما رَح أَنْهِزِم.", "شو صار، ما رَح أَنْهِزِم."], "optionsTr": ["shū ma biṣīr, mā raḥ anhizim.", "shū ma ṣār, mā raḥ anhizim.", "shū ṣār, mā raḥ anhizim."], "answer": 1, "why":  "One event: the past form, as after iza."},
+      {"q":  "شو قَصْدْها؟", "qTr":  "shū ʔaṣdha?", "en":  "What does she mean?", "x":  "وين ما رُحْت، بَضَلّ بِنْتَك يا بابا.", "tr":  "wēn ma ruḥt, baḍall bintak yā bāba.", "options": ["إِنّْها رَح تْضَلّ بِنْتُه شو ما صار", "إِنّْها مِش رَح تْسافِر", "إِنّْها بِدّْها تِعْرِف وين أَبوها"], "optionsTr": ["innha raḥ tḍall binto shū ma ṣār", "innha mish raḥ tsāfir", "innha biddha tiʕrif wēn abūha"], "optionsEn": ["that she'll always be his daughter, whatever happens", "that she isn't going to travel", "that she wants to know where her father is"], "answer": 0, "why":  "wēn ma ruḥt: wherever I go."},
+      {"q":  "شو صار مَعُه؟", "qTr":  "shū ṣār maʕo?", "en":  "What happened with him?", "x":  "قَدّيش ما حاوَل، ما قِدِر يِقْنِعْها.", "tr":  "ʔaddēsh ma ḥāwal, mā ʔidir yiʔniʕha.", "options": ["حاوَل مَرّة وَحْدة بَسّ", "حاوَل كْتير وْما اقْتَنَعَت", "ما حاوَل أَبَدا"], "optionsTr": ["ḥāwal marra waḥde bass", "ḥāwal ktīr w-mā iʔtanaʕat", "mā ḥāwal abadan"], "optionsEn": ["he tried just once", "he tried a lot and she wasn't convinced", "he didn't try at all"], "answer": 1, "why":  "ʔaddēsh ma ḥāwal: however much he tried."},
+      {"q":  "He held on to his dream.", "options": ["تْمَسَّك حِلْمُه.", "تْمَسَّك بِحِلْمُه.", "تْمَسَّك عَلى حِلْمُه."], "optionsTr": ["tmassak ḥilmo.", "tmassak bi-ḥilmo.", "tmassak ʕala ḥilmo."], "answer": 1, "why":  "tmassak takes bi-."},
+      {"q":  "كيف حالُه؟", "qTr":  "kīf ḥālo?", "en":  "How is he doing?", "x":  "مَعْنَوِيّاتُه عالْية، مَع إِنُّه في مَشاكِل.", "tr":  "maʕnawiyyāto ʕālye, maʕ inno fī mashākil.", "options": ["يائِس وْمِش عارِف شو يَعْمِل", "مَبْسوط وْمْكَمِّل، مَع إِنُّه في صُعوبة", "ما عِنْدُه وَلا مُشْكِلة"], "optionsTr": ["yāʔis w-mish ʕārif shū yaʕmil", "mabsūṭ w-mkammil, maʕ inno fī ṣuʕūbe", "mā ʕindo wala mushkile"], "optionsEn": ["desperate and doesn't know what to do", "happy and carrying on, although it's hard", "he has no problems at all"], "answer": 1, "why":  "maʕnawiyyāto ʕālye: his spirits are high."},
+      {"q":  "As you like. (a shrug, to a man)", "options": ["شو ما.", "زَيّ ما بِدَّك.", "وين ما بِدَّك."], "optionsTr": ["shū ma.", "zayy ma biddak.", "wēn ma biddak."], "answer": 1, "why":  "A shrug: zayy ma biddak; shū ma needs the rest of the sentence."}
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Put in the word",
+     "help": "Put in the word the English needs.",
+     "items": [
+      {"q":  "شو ما ___، الْعيلة عيلة.", "qTr":  "shū ma ___, il-ʕēle ʕēle.", "x":  "صار", "tr":  "ṣār", "en":  "Whatever happens, family is family.", "why":  "One event: the past form."},
+      {"q":  "___ ما رُحْت، بَضَلّ بِنْتَك.", "qTr":  "___ ma ruḥt, baḍall bintak.", "x":  "وين", "tr":  "wēn", "en":  "Wherever I go, I'll always be your daughter.", "why":  "Wherever: wēn ma."},
+      {"q":  "___ ما كان عَالْباب، قُلُّه أَنا نايِم.", "qTr":  "___ ma kān ʕal-bāb, ʔullo ana nāyim.", "x":  "مين", "tr":  "mīn", "en":  "Whoever is at the door, tell him I'm asleep.", "why":  "Whoever: mīn ma."},
+      {"q":  "قَدّيش ما ___، ما فْهِمْت الْمَتَل.", "qTr":  "ʔaddēsh ma ___, mā fhimt il-matal.", "x":  "حاوَلْت", "tr":  "ḥāwalt", "en":  "However much I tried, I didn't understand the proverb.", "why":  "However much I tried: ʔaddēsh ma ḥāwalt."},
+      {"q":  "لا ___، هادا بَسّ تَحَدّي.", "qTr":  "la ___, hāda bass taḥaddi.", "x":  "تِنْهِزِم", "tr":  "tinhizim", "en":  "Don't lose heart, it's only a challenge. (to a man)", "why":  "Don't: la + the bare present."},
+      {"q":  "مَعْنَوِيّاتْها ___ بَعْد الِامْتِحان.", "qTr":  "maʕnawiyyātha ___ baʕd il-imtiḥān.", "x":  "عالية", "tr":  "ʕālye", "en":  "Her spirits are high after the exam.", "why":  "maʕnawiyyāt takes a feminine singular: ʕālye."}
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "items": [
+      {"en":  "Whatever happens, I'll carry on.", "x":  "شو ما صار، رَح أَكَمِّل.", "tr":  "shū ma ṣār, raḥ akammil.", "alts": ["شو ما صار، بَكَمِّل."], "altsTr": ["shū ma ṣār, bakammil."], "why":  "One event: shū ma ṣār."},
+      {"en":  "Wherever you go, call me. (to a man)", "x":  "وين ما رُحْت، رِنّ عَلَيّ.", "tr":  "wēn ma ruḥt, rinn ʕalayy.", "alts": ["وين ما رُحْت، اتَّصِل فِيّي."], "altsTr": ["wēn ma ruḥt, ittaṣil fiyyi."], "why":  "Wherever you go: wēn ma ruḥt."},
+      {"en":  "Whoever it is, I don't want to see him.", "x":  "مين ما كان، ما بِدّي أَشوفُه.", "tr":  "mīn ma kān, mā biddi ashūfo.", "alts": ["مين ما كان، أَنا ما بِدّي أَشوفُه."], "altsTr": ["mīn ma kān, ana mā biddi ashūfo."], "why":  "mīn ma kān, then the negative."},
+      {"en":  "However much I tried, he didn't believe me.", "x":  "قَدّيش ما حاوَلْت، ما صَدَّقْني.", "tr":  "ʔaddēsh ma ḥāwalt, mā ṣaddaʔni.", "alts": ["قَدّيش ما حاوَلْت، هُوِّ ما صَدَّقْني."], "altsTr": ["ʔaddēsh ma ḥāwalt, huwwe mā ṣaddaʔni."], "why":  "ʔaddēsh ma ḥāwalt."},
+      {"en":  "Don't lose heart. (to a woman)", "x":  "لا تِنْهِزِمي.", "tr":  "la tinhizimi.", "alts": ["لا تِنْهِزِمي يا بِنْتي."], "altsTr": ["la tinhizimi yā binti."], "why":  "To a woman: la tinhizimi."},
+      {"en":  "She held on to her opinion.", "x":  "تْمَسَّكَت بِرَأْيْها.", "tr":  "tmassakat bi-raʔyha.", "alts": ["هِيِّ تْمَسَّكَت بِرَأْيْها."], "altsTr": ["hiyye tmassakat bi-raʔyha."], "why":  "tmassak bi-; she: tmassakat."}
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again: the idiom agrees with its person; plural things",
+     "help": "One mistake in each line.",
+     "items": [
+      {"bad":  "لينا إِجا عَالْوَجَع.", "badTr":  "Līna ija ʕal-wajaʕ.", "x":  "لينا إِجَت عَالْوَجَع.", "tr":  "Līna ijat ʕal-wajaʕ.", "en":  "Līna came at just the right moment.", "why":  "Līna: ijat."},
+      {"bad":  "يا جَماعة، إِجا عَالْوَجَع!", "badTr":  "yā jamāʕa, ija ʕal-wajaʕ!", "x":  "يا جَماعة، جيتوا عَالْوَجَع!", "tr":  "yā jamāʕa, jītu ʕal-wajaʕ!", "en":  "Everyone, you came at just the right moment!", "why":  "To more than one: jītu."},
+      {"bad":  "أَبو مُنير وْمَرْتُه إِجا عَالْوَجَع.", "badTr":  "Abu Munīr w-marto ija ʕal-wajaʕ.", "x":  "أَبو مُنير وْمَرْتُه إِجوا عَالْوَجَع.", "tr":  "Abu Munīr w-marto iju ʕal-wajaʕ.", "en":  "Abu Munīr and his wife came at just the right moment.", "why":  "Two people: iju."},
+      {"bad":  "الْمُدير دَمّْها تْقيل.", "badTr":  "il-mudīr dammha tʔīl.", "x":  "الْمُدير دَمُّه تْقيل.", "tr":  "il-mudīr dammo tʔīl.", "en":  "The manager is tiresome.", "why":  "He: dammo."},
+      {"bad":  "إِمّ حُسام دَمُّه خَفيف.", "badTr":  "Imm Ḥusām dammo khafīf.", "x":  "إِمّ حُسام دَمّْها خَفيف.", "tr":  "Imm Ḥusām dammha khafīf.", "en":  "Imm Ḥusām is good company.", "why":  "She: dammha."},
+      {"bad":  "وْلاد عَمّي دَمُّه تْقيل.", "badTr":  "wlād ʕammi dammo tʔīl.", "x":  "وْلاد عَمّي دَمّْهُم تْقيل.", "tr":  "wlād ʕammi dammhum tʔīl.", "en":  "My cousins are tiresome.", "why":  "They: dammhum."},
+      {"bad":  "هالة وَقَّف في صَفّي.", "badTr":  "Hāla waʔʔaf fi ṣaffi.", "x":  "هالة وَقَّفَت في صَفّي.", "tr":  "Hāla waʔʔafat fi ṣaffi.", "en":  "Hāla took my side.", "why":  "She: waʔʔafat."},
+      {"bad":  "طارِق وْلينا وَقَّفَت بِوِجْه الْمُدير.", "badTr":  "Ṭāriʔ w-Līna waʔʔafat bi-wijh il-mudīr.", "x":  "طارِق وْلينا وَقَّفوا بِوِجْه الْمُدير.", "tr":  "Ṭāriʔ w-Līna waʔʔafu bi-wijh il-mudīr.", "en":  "Ṭāriq and Līna stood up to the manager.", "why":  "Two people: waʔʔafu."},
+      {"bad":  "إِنْتي طَويل الرّوح يا إِمّي.", "badTr":  "inti ṭawīl ir-rūḥ yā immi.", "x":  "إِنْتي طَويلة الرّوح يا إِمّي.", "tr":  "inti ṭawīlt ir-rūḥ yā immi.", "en":  "You're so patient, Mum.", "why":  "A woman: ṭawīlt ir-rūḥ."},
+      {"bad":  "الْأَمْتال قَديمة وْحِلْوين.", "badTr":  "il-ʔamtāl ʔadīme w-ḥilwīn.", "x":  "الْأَمْتال قَديمة وْحِلْوة.", "tr":  "il-ʔamtāl ʔadīme w-ḥilwe.", "en":  "The proverbs are old and lovely.", "why":  "Plural things: feminine singular, the same all through the sentence."},
+      {"bad":  "الْأَسْئِلة كانَت صَعْبين.", "badTr":  "il-asʔile kānat ṣaʕbīn.", "x":  "الْأَسْئِلة كانَت صَعْبة.", "tr":  "il-ʔasʔile kānat ṣaʕbe.", "en":  "The questions were hard.", "why":  "Plural things: kānat ṣaʕbe."},
+      {"bad":  "مَعْنَوِيّاتُه عالي.", "badTr":  "maʕnawiyyāto ʕāli.", "x":  "مَعْنَوِيّاتُه عالْية.", "tr":  "maʕnawiyyāto ʕālye.", "en":  "His spirits are high.", "why":  "maʕnawiyyāt: ʕālye."}
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences to a friend who is about to give up on something: two -ever words, one word for grit, and a saying.",
+       "checks": [
+        {"label":  "-ever words: shū ma, wēn ma, ʔaddēsh ma, mīn ma", "type":  "contains", "any": ["شو ما", "وين ما", "قديش ما", "مين ما", "كيف ما", "إيمتى ما"]},
+        {"label":  "grit: tmassak, la tinhizim, irāde, ṣamad", "type":  "contains", "any": ["تمسك", "اتمسك", "اتمسكي", "تنهزم", "تنهزمي", "إرادة", "إرادتك", "صمد", "صمدت"]},
+        {"label":  "three sentences", "type":  "minSentences", "n": 3}
+       ],
+       "model": "أَنا عارِف إِنُّه الِامْتِحان صَعْب، بَسّ لا تِنْهِزِم. شو ما صار، إِنْتَ أَشْطَر واحَد بِالصَّفّ. اتْمَسَّك بِحِلْمَك!",
+       "modelTr": "ana ʕārif inno il-imtiḥān ṣaʕb, bass la tinhizim. shū ma ṣār, inta ashṭar wāḥad biṣ-ṣaff. itmassak bi-ḥilmak!"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-03-s",
+   "title": "A proverb for everything",
+   "band": "B2",
+   "recap": "In October Fuʔād cut the station's costs, and Line 7 is now prepared from home and made in the studio from Tuesday to Thursday. Manār traced the man who rang on the first night: Abu Munīr, seventy four, a retired shopkeeper from Jabal il-Ḥusēn, who says he was the young driver's best friend and the father of the tapes, though Ṭāriq cannot find his voice on a single one. His last voice note ended: «and tape forty? I was on the bus that night.» Līna has told her manager that she is leaving in the spring, without saying it is to open a pharmacy of her own; her father still does not know.",
+   "cast": [
+    ["Emma", "a physiotherapist from Bristol, with a segment of her own on Line 7, «the word of the week»"],
+    ["Manār", "the presenter of Line 7"],
+    ["Abu Munīr", "seventy four, a retired shopkeeper, who rings every Thursday"],
+    ["Tamāra", "a listener"],
+    ["Mona", "Emma's colleague at the clinic, from Egypt"],
+    ["Umm Ṭāriq", "Rula, Ṭāriq's mother"],
+    ["Abu Ṭāriq", "Nabīl, Ṭāriq's father, who drove the line 7 bus"],
+    ["Hāla", "Ṭāriq's wife"],
+    ["Jūd", "Ṭāriq and Hāla's daughter"],
+    ["Līna", "Ṭāriq's sister"],
+    ["Imm Ḥusām", "the neighbour across the stairs"]
+   ],
+   "paras": [
+    [
+     {"x":  "بِتِشْرين التّاني، «كِلْمِة الْأُسْبوع» صارَت «مَتَل الْأُسْبوع»، لَأِنُّه كُلّ مُسْتَمِع بِرِنّ عِنْدُه مَتَل.", "tr":  "bi-tishrīn it-tāni, «kilmit il-ʔusbūʕ» ṣārat «matal il-ʔusbūʕ», laʔinno kull mustamiʕ birinn ʕindo matal.", "en":  "In November, «the word of the week» became «the proverb of the week», because every listener who rings has a proverb."},
+     {"x":  "وِاللّي بِرِنّ كُلّ خَميس قَبْل الْكُلّ هُوِّ أَبو مُنير، صاحِب الصّوت الْكْبير مِن جَبَل الْحُسين.", "tr":  "w-illi birinn kull khamīs ʔabl il-kull huwwe Abu Munīr, ṣāḥib iṣ-ṣōt il-kbīr min Jabal il-Ḥusēn.", "en":  "And the one who rings every Thursday before anyone else is Abu Munīr, the man with the big voice from Jabal il-Ḥusēn."},
+     {"x":  "لِسّا ما إِجا عَالِاسْتودْيو. «لَمّا أَكون جاهِز،» بِقول. بَسّ هُوِّ جاهِز يْصَحِّح لَإيمّا كُلّ كِلْمة.", "tr":  "lissa mā ija ʕal-istūdyo. «lamma akūn jāhiz,» biʔūl. bass huwwe jāhiz yṣaḥḥiḥ la-ʔĒmma kull kilme.", "en":  "He still hasn't come to the studio. «When I'm ready,» he says. But he is ready to correct every word Emma says."},
+     {"x":  "كُلّ خَميس بِقول لَمَنار: «الْخَميس الْجاي أَكيد.» وْكُلّ خَميس بِضَلّ بِالْبيت، جَنْب الرّادْيو.", "tr":  "kull khamīs biʔūl la-Manār: «il-khamīs il-jāy akīd.» w-kull khamīs biḍall bil-bēt, janb ir-rādyo.", "en":  "Every Thursday he tells Manār: «Next Thursday for sure.» And every Thursday he stays at home, next to the radio."},
+     {"x":  "أَوَّل خَميس، رَنَّت تَمارا وْحَكَت عَن أَبوها وْإِمّْها: بِحْكوا مَع بَعْض بِنَفْس الْوَقْت، وْبِناموا مَع بَعْض قُدّام التِّلْفِزْيون.", "tr":  "awwal khamīs, rannat Tamāra w-ḥakat ʕan abūha w-ʔimmha: biḥku maʕ baʕḍ bi-nafs il-waʔt, w-bināmu maʕ baʕḍ ʔuddām it-tilfizyōn.", "en":  "The first Thursday, Tamāra rang and talked about her father and mother: they talk at the same time, and they fall asleep together in front of the television."},
+     {"x":  "إيمّا ضِحْكَت وْقالَت:", "tr":  "Ēmma ḍiḥkat w-ʔālat:", "en":  "Emma laughed and said:"},
+     {"x":  "«طَنْجَرة وْلَقَت غَطاءْها!»", "tr":  "«ṭanjara w-laʔat ghaṭāʔha!»", "en":  "«A pot that found its lid!»", "s":  "Emma"},
+     {"x":  "أَبو مُنير رَنّ بَعْد دَقيقة، وْضَلّ يِضْحَك نُصّ دَقيقة.", "tr":  "Abu Munīr rann baʕd daʔīʔa, w-ḍall yiḍḥak nuṣṣ daʔīʔa.", "en":  "Abu Munīr rang a minute later, and laughed for half a minute."},
+     {"x":  "«غَطاها يا بِنْتي، مِش غَطاءْها! الطَّنْجَرة ما بِتِحْكي فُصْحى!»", "tr":  "«ghaṭāha yā binti, mish ghaṭāʔha! iṭ-ṭanjara mā bitiḥki fuṣḥa!»", "en":  "«Ghaṭāha, my girl, not ghaṭāʔha! The pot doesn't speak Standard Arabic!»", "s":  "Abu Munīr"}
+    ],
+    [
+     {"x":  "تاني خَميس، إيمّا حَكَت مَتَل إِنْجْليزي، وْتَرْجَمَتُه حَرْفِيّا:", "tr":  "tāni khamīs, Ēmma ḥakat matal inglīzi, w-tarjamato ḥarfiyyan:", "en":  "The second Thursday, Emma told an English proverb and translated it word for word:"},
+     {"x":  "«الْعَصْفور اللّي بِصْحى بَكّير بِلاقي الدّودة.»", "tr":  "«il-ʕaṣfūr illi biṣḥa bakkīr bilāʔi id-dūde.»", "en":  "«The bird that wakes up early finds the worm.»", "s":  "Emma"},
+     {"x":  "مَنار كانَت ساكْتة. الْخَطّ كَمان كان ساكِت. بَعْدين رَنّ أَبو مُنير:", "tr":  "Manār kānat sākte. il-khaṭṭ kamān kān sākit. baʕdēn rann Abu Munīr:", "en":  "Manār was silent. The line was silent too. Then Abu Munīr rang:"},
+     {"x":  "«يا بِنْتي، سِتِّك ما كان عِنْدْها أَمْتال؟ خَلَص، عِنْدِك واجِب: سِتّ أَمْتال لَلْخَميس الْجاي، وْمِش حَرْفِيّا!»", "tr":  "«yā binti, sittik mā kān ʕindha amtāl? khalaṣ, ʕindik wājib: sitt amtāl lal-khamīs il-jāy, w-mish ḥarfiyyan!»", "en":  "«My girl, didn't your grandmother have any proverbs? Right, you've got homework: six proverbs for next Thursday, and not word for word!»", "s":  "Abu Munīr"},
+     {"x":  "إيمّا ضَلَّت الْأُسْبوع كُلُّه تِسْأَل النّاس عَن أَمْتال: الْمَرْضى بِالْعِيادة، وْصاحِب الْفُرْن، وْشوفير التَّكْسي.", "tr":  "Ēmma ḍallat il-ʔusbūʕ kullo tisʔal in-nās ʕan amtāl: il-marḍa bil-ʕiyāde, w-ṣāḥib il-furn, w-shōfēr it-taksi.", "en":  "Emma spent the whole week asking people for proverbs: the patients at the clinic, the baker, and the taxi driver."},
+     {"x":  "مَريض كْبير بِالْعِيادة، لَمّا قالَتِلُّه إِنُّه التَّمْرين رَح يْساعْدُه، تْطَلَّع عَليها وْقال: «الْحَكي مِش مِتْل الشّوف يا دُكْتورة.»", "tr":  "marīḍ kbīr bil-ʕiyāde, lamma ʔālatillo inno it-tamrīn raḥ ysāʕdo, tṭallaʕ ʕalēha w-ʔāl: «il-ḥaki mish mitl ish-shōf yā duktōra.»", "en":  "An old patient at the clinic, when she told him the exercise would help him, looked at her and said: «Seeing is believing, doctor.»"},
+     {"x":  "بَعْد أُسْبوع رِجِع، وْهُوِّ ماشي أَحْسَن، وْقال: «هَسّا شُفْت.»", "tr":  "baʕd usbūʕ rijiʕ, w-huwwe māshi aḥsan, w-ʔāl: «hassa shuft.»", "en":  "A week later he came back, walking better, and said: «Now I've seen.»"},
+     {"x":  "إيمّا كَتْبَت الْحِكاية بِدَفْتَرْها، وْكَتْبَت جَنْبْها: الْمَتَل صَحّ، وِالتَّمْرين كَمان.", "tr":  "Ēmma katbat il-ḥikāye bi-daftarha, w-katbat janbha: il-matal ṣaḥḥ, w-it-tamrīn kamān.", "en":  "Emma wrote the story in her notebook, and wrote beside it: the proverb is right, and so is the exercise."}
+    ],
+    [
+     {"x":  "يوم الْأَحَد بِالْعِيادة، مُنى سِمْعَت الْقُصّة وْضِحْكَت.", "tr":  "yōm il-ʔaḥad bil-ʕiyāde, Mona simʕat il-ʔuṣṣa w-ḍiḥkat.", "en":  "On Sunday at the clinic, Mona heard the story and laughed."},
+     {"x":  "مُنى مِن مَصْر، بَسّ صارِلْها سْنين بِعَمّان، وْبِتِحْكي عَمّاني. بَسّ لَمّا بِتِحْكي عَن إِمّْها، بِتِرْجَع مَصْرِيّة:", "tr":  "Mona min maṣr, bass ṣārilha snīn bi-ʕammān, w-bitiḥki ʕammāni. bass lamma bitiḥki ʕan immha, bitirjaʕ maṣriyye:", "en":  "Mona is from Egypt, but she has been in Amman for years and talks like an Ammani. But when she talks about her mother, she turns Egyptian again:"},
+     {"x":  "«أَصْل إِحْنا كَمان عَنْدِنا مَثَل لِكُلّ حاجة!»", "tr":  "«aṣl iḥna kamān ʕandina masal li-kull ḥāga!»", "en":  "«Well, we have a proverb for everything too!»", "s":  "Mona", "dial":  "egypt", "amm": {"x":  "إِحْنا كَمان عِنّا مَتَل لَكُلّ إِشي!", "tr":  "iḥna kamān ʕinna matal la-kull ishi!"}},
+     {"x":  "«وْإِمّي عِنْدْها مَتَل لَكُلّ يوم بِالْأُسْبوع. اسْتَنّي بَسّ.»", "tr":  "«w-ʔimmi ʕindha matal la-kull yōm bil-ʔusbūʕ. istanni bass.»", "en":  "«And my mother has a proverb for every day of the week. Just you wait.»", "s":  "Mona"},
+     {"x":  "وْبِاللّيل بَعْتَت لَإيمّا فويْس طَويل، فيه أَمْتال إِمّْها.", "tr":  "w-bil-lēl baʕtat la-ʔĒmma fōys ṭawīl, fīh amtāl immha.", "en":  "And that night she sent Emma a long voice note, with her mother's proverbs in it."}
+    ],
+    [
+     {"x":  "مَسا الْأَرْبِعا، الْمَطْبَخ عِنْد إِمّ طارِق كان مَلْيان.", "tr":  "masa il-ʔarbiʕa, il-maṭbakh ʕind Imm Ṭāriʔ kān malyān.", "en":  "On Wednesday evening, Umm Ṭāriq's kitchen was full."},
+     {"x":  "هالة وْإِمّ طارِق وْلينا كانوا واقْفين عِنْد الطَّنْجَرة، وْكُلّ وَحْدة عِنْدْها رَأْي بِالْمِلْح.", "tr":  "Hāla w-ʔImm Ṭāriʔ w-Līna kānu wāʔfīn ʕind iṭ-ṭanjara, w-kull waḥde ʕindha raʔy bil-milḥ.", "en":  "Hāla, Umm Ṭāriq and Līna were standing at the pot, and each of them had an opinion on the salt."},
+     {"x":  "هالة حَطَّت مِلْح، وْإِمّ طارِق حَطَّت مِلْح كَمان، وْلينا حَطَّت ليمون، وْما حَدا شاف التّانْية.", "tr":  "Hāla ḥaṭṭat milḥ, w-ʔImm Ṭāriʔ ḥaṭṭat milḥ kamān, w-Līna ḥaṭṭat lēmūn, w-mā ḥada shāf it-tānye.", "en":  "Hāla put in salt, Umm Ṭāriq put in salt too, and Līna put in lemon, and none of them saw the others."},
+     {"x":  "أَبو طارِق دَخَل، وْتْطَلَّع عَلى هالة، وْما لَقى اسْمْها.", "tr":  "Abu Ṭāriʔ dakhal, w-tṭallaʕ ʕala Hāla, w-mā laʔa ismha.", "en":  "Abu Ṭāriq came in, looked at Hāla, and couldn't find her name."},
+     {"x":  "«يا بِنْتي... في شاي؟»", "tr":  "«yā binti... fī shāy?»", "en":  "«My girl... is there any tea?»", "s":  "Abu Ṭāriq"},
+     {"x":  "هالة ابْتَسَمَت وْعِمْلَتْلُه شاي. جود تْطَلَّعَت عَلى إِمّْها وْسِتّْها وْعَمِّتْها عِنْد الطَّنْجَرة، وْبَلَّشَت:", "tr":  "Hāla ibtasamat w-ʕimlatlo shāy. Jūd tṭallaʕat ʕala immha w-sittha w-ʕammitha ʕind iṭ-ṭanjara, w-ballashat:", "en":  "Hāla smiled and made him tea. Jūd looked at her mother, her grandmother and her aunt at the pot, and began:"},
+     {"x":  "«إِذا كِتْروا الطَّبّاخين...»", "tr":  "«iza kitru iṭ-ṭabbākhīn...»", "en":  "«If there are too many cooks...»", "s":  "Jūd"},
+     {"x":  "«...بِتِنْحَرِق الطَّبْخة!»", "tr":  "«...bitinḥarig iṭ-ṭabkha!»", "en":  "«...the dish gets burnt!»", "s":  "Abu Ṭāriq"},
+     {"x":  "أَبو طارِق كَمَّل الْمَتَل قَبْل ما تْكَمّْلُه، وْضِحِك.", "tr":  "Abu Ṭāriʔ kammal il-matal ʔabl ma tkammlo, w-ḍiḥik.", "en":  "Abu Ṭāriq finished the proverb before she could, and laughed."},
+     {"x":  "«الْأَمْتال ما بِتِنْسى يا جود. هِيِّ اللّي بِتِتْذَكَّرْنا.»", "tr":  "«il-ʔamtāl mā bitinsa yā Jūd. hiyye illi bititzakkarna.»", "en":  "«Proverbs don't forget, Jūd. They're the ones who remember us.»", "s":  "Abu Ṭāriq"},
+     {"x":  "جود سِكْتَت، وْبَعْدين باسَت إيدُه.", "tr":  "Jūd siktat, w-baʕdēn bāsat īdo.", "en":  "Jūd said nothing, and then kissed his hand."},
+     {"x":  "وْبِاللّيل، الطَّبْخة كانَت مالْحة كْتير، وِالْكُلّ أَكَلوها وْضِحْكوا.", "tr":  "w-bil-lēl, iṭ-ṭabkha kānat mālḥa ktīr, w-il-kull akalūha w-ḍiḥku.", "en":  "And that night the dish was far too salty, and everyone ate it and laughed."}
+    ],
+    [
+     {"x":  "تالِت خَميس، أَبو مُنير كان مَبْسوط عَلى حالُه.", "tr":  "tālit khamīs, Abu Munīr kān mabsūṭ ʕala ḥālo.", "en":  "The third Thursday, Abu Munīr was pleased with himself."},
+     {"x":  "«ما حَدا بِغْلِبْني بِالْأَمْتال!»", "tr":  "«mā ḥada bighlibni bil-ʔamtāl!»", "en":  "«Nobody beats me at proverbs!»", "s":  "Abu Munīr"},
+     {"x":  "وْحَكى مَرّة كَمان إِنُّه كان أَعَزّ صاحِب لَلشّوفير، وْإِنُّه الشَّرايِط كُلّْها مِن راسُه.", "tr":  "w-ḥaka marra kamān inno kān aʕazz ṣāḥib lash-shōfēr, w-ʔinno ish-sharāyiṭ kullha min rāso.", "en":  "And he said once again that he was the driver's best friend, and that the tapes were all his idea."},
+     {"x":  "بَعْدين رَنَّت سِتّ مِن سَيّارة واقْفة جَنْب بَوّابة خَضْرا، وْما قالَت اسْمْها.", "tr":  "baʕdēn rannat sitt min sayyāra wāʔfe janb bawwābe khaḍra, w-mā ʔālat ismha.", "en":  "Then a woman rang from a car parked by a green gate, and didn't say her name."},
+     {"x":  "«الْحَكي مِش مِتْل الشّوف يا أَبو مُنير.»", "tr":  "«il-ḥaki mish mitl ish-shōf yā Abu Munīr.»", "en":  "«Talk isn't like seeing, Abu Munīr.»", "s":  "Listener in a car"},
+     {"x":  "أَبو مُنير رَدّ عَليها بِمَتَل، وْهِيِّ رَدَّت بِمَتَل تاني:", "tr":  "Abu Munīr radd ʕalēha bi-matal, w-hiyye raddat bi-matal tāni:", "en":  "Abu Munīr answered her with a proverb, and she answered with another:"},
+     {"x":  "«فَتَحْنالُه، دَخَل بِحْمارُه!»", "tr":  "«fataḥnālo, dakhal bi-ḥmāro!»", "en":  "«Give him an inch and he takes a mile!»", "s":  "Listener in a car"},
+     {"x":  "أَبو مُنير قال «زوبَعة في فِنْجان»، وْهِيِّ رَدَّت بْسُرْعة: «غاب الْقُطّ، إِلْعَب يا فار.»", "tr":  "Abu Munīr ʔāl «zōbaʕa fi finjān», w-hiyye raddat bsurʕa: «ghāb il-ʔuṭṭ, ilʕab yā fār.»", "en":  "Abu Munīr said «a storm in a teacup», and she answered at once: «when the cat's away, the mice will play.»"},
+     {"x":  "وْبَعْدين، لَأَوَّل مَرّة بِحَياتُه، أَبو مُنير سِكِت.", "tr":  "w-baʕdēn, la-ʔawwal marra bi-ḥayāto, Abu Munīr sikit.", "en":  "And then, for the first time in his life, Abu Munīr fell silent."},
+     {"x":  "«يا جَماعة، أَبو مُنير ساكِت! هاي أَوَّل مَرّة!» قالَت مَنار.", "tr":  "«yā jamāʕa, Abu Munīr sākit! hāy awwal marra!» ʔālat Manār.", "en":  "«Everyone, Abu Munīr is silent! That's a first!» said Manār."},
+     {"x":  "التَّحَدّي أَخَد الْفَقْرة كُلّْها. إيمّا كانَت تِكْتِب وْما تِفْهَم، وْمَنار ضِحْكَت لَحَدّ ما بَكَت.", "tr":  "it-taḥaddi akhad il-faʔra kullha. Ēmma kānat tiktib w-mā tifham, w-Manār ḍiḥkat la-ḥadd ma bakat.", "en":  "The duel took the whole segment. Emma was writing without understanding, and Manār laughed until she cried."},
+     {"x":  "الصُّبْح، صَفْحِة الْمَحَطّة كانَت مَلْيانة.", "tr":  "iṣ-ṣubḥ, ṣafḥit il-maḥaṭṭa kānat malyāne.", "en":  "By morning, the station's page was full of it."}
+    ],
+    [
+     {"x":  "بِالسَّيّارة، بَعْد الْبَرْنامِج، رَنّ تَلَفون إِمّ طارِق. كانَت إِمّ حُسام.", "tr":  "bis-sayyāra, baʕd il-barnāmij, rann talafōn Imm Ṭāriʔ. kānat Imm Ḥusām.", "en":  "In the car, after the programme, Umm Ṭāriq's phone rang. It was Imm Ḥusām."},
+     {"x":  "«عْرِفْت صوتِك! وْليش عُمْرِك ما رَدّيتي عَلَيّ بِمَتَل؟»", "tr":  "«ʕrift ṣōtik! w-lēsh ʕumrik mā raddēti ʕalayy bi-matal?»", "en":  "«I knew your voice! And why have you never answered me with a proverb?»", "s":  "Imm Ḥusām"},
+     {"x":  "«مَعِك بِدّي قَهْوة يا إِمّ حُسام، مِش أَمْتال.»", "tr":  "«maʕik biddi ʔahwe yā Imm Ḥusām, mish amtāl.»", "en":  "«With you I want coffee, Imm Ḥusām, not proverbs.»", "s":  "Umm Ṭāriq"},
+     {"x":  "وْسَكَّرَت التَّلَفون قَبْل ما تْكَمِّل إِمّ حُسام.", "tr":  "w-sakkarat it-talafōn ʔabl ma tkammil Imm Ḥusām.", "en":  "And she hung up before Imm Ḥusām could finish."},
+     {"x":  "أَبو طارِق كان ساكِت طول الطَّريق. بَعْدين سَأَل:", "tr":  "Abu Ṭāriʔ kān sākit ṭūl iṭ-ṭarīʔ. baʕdēn saʔal:", "en":  "Abu Ṭāriq was quiet all the way. Then he asked:"},
+     {"x":  "«مين هادا أَبو الصّوت الْكْبير؟ قال أَعَزّ صاحِب لَلشّوفير! أَنا الشّوفير، وْما بَعْرِفُه. قولي يا رُلى.»", "tr":  "«mīn hāda abu iṣ-ṣōt il-kbīr? gāl aʕazz ṣāḥib lash-shōfēr! ana ish-shōfēr, w-mā baʕrifo. gūli yā Rula.»", "en":  "«Who's that, the one with the big voice? Best friend of the driver, he said! I'm the driver, and I don't know him. Tell me, Rula.»", "s":  "Abu Ṭāriq"},
+     {"x":  "إِمّ طارِق تْطَلَّعَت مِن الشُّبّاك شْوَيّ. بَعْدين قالَت:", "tr":  "Imm Ṭāriʔ tṭallaʕat min ish-shubbāk shwayy. baʕdēn ʔālat:", "en":  "Umm Ṭāriq looked out of the window for a while. Then she said:"},
+     {"x":  "«أَبو مُنير. كان عَالْباص هَديك اللّيلة يا نَبيل. بَسّ نِزِل بَكّير.»", "tr":  "«Abu Munīr. kān ʕal-bāṣ hadīk il-lēle yā Nabīl. bass nizil bakkīr.»", "en":  "«Abu Munīr. He was on the bus that night, Nabīl. But he got off early.»", "s":  "Umm Ṭāriq"}
+    ]
+   ],
+   "gloss": [
+    {"x":  "كِلْمِة الْأُسْبوع", "tr":  "kilmit il-ʔusbūʕ", "en":  "the word of the week (Emma's segment)"},
+    {"x":  "غَطاءْها", "tr":  "ghaṭāʔha", "en":  "its lid, the Standard way of saying it; the proverb says ghaṭāha"},
+    {"x":  "الْعَصْفور", "tr":  "il-ʕaṣfūr", "en":  "the bird, the sparrow"},
+    {"x":  "الدّودة", "tr":  "id-dūde", "en":  "the worm"},
+    {"x":  "سِتِّك", "tr":  "sittik", "en":  "your grandmother (to a woman)"},
+    {"x":  "صارِلْها سْنين", "tr":  "ṣārilha snīn", "en":  "she has been ... for years"},
+    {"x":  "التَّمْرين", "tr":  "it-tamrīn", "en":  "the exercise"},
+    {"x":  "مالْحة", "tr":  "mālḥa", "en":  "salty"},
+    {"x":  "تْطَلَّع عَلى", "tr":  "tṭallaʕ ʕala", "en":  "looked at"},
+    {"x":  "باسَت إيدُه", "tr":  "bāsat īdo", "en":  "she kissed his hand (bās, bibūs)"},
+    {"x":  "مَبْسوط عَلى حالُه", "tr":  "mabsūṭ ʕala ḥālo", "en":  "pleased with himself"},
+    {"x":  "سِتّ", "tr":  "sitt", "en":  "a lady, a woman"},
+    {"x":  "بَوّابة", "tr":  "bawwābe", "en":  "gate"},
+    {"x":  "لَحَدّ ما بَكَت", "tr":  "la-ḥadd ma bakat", "en":  "until she cried"},
+    {"x":  "طول الطَّريق", "tr":  "ṭūl iṭ-ṭarīʔ", "en":  "all the way"},
+    {"x":  "أَبو الصّوت الْكْبير", "tr":  "abu iṣ-ṣōt il-kbīr", "en":  "the one with the big voice"}
+   ],
+   "questions": [
+    {"q":  "ليش ضِحِك أَبو مُنير نُصّ دَقيقة؟", "qTr":  "lēsh ḍiḥik Abu Munīr nuṣṣ daʔīʔa?", "en":  "Why did Abu Munīr laugh for half a minute?", "options": ["لَأِنُّه تَمارا حَكَت نُكْتة", "لَأِنُّه إيمّا غَيَّرَت كِلْمة بِالْمَتَل", "لَأِنُّه مَنار غِلْطَت بِاسْمُه"], "optionsTr": ["laʔinno Tamāra ḥakat nukte", "laʔinno Ēmma ghayyarat kilme bil-matal", "laʔinno Manār ghilṭat b-ismo"], "optionsEn": ["because Tamāra told a joke", "because Emma changed a word in the proverb", "because Manār got his name wrong"], "answer": 1},
+    {"q":  "شو قالَت مُنى عَن مَصْر؟", "qTr":  "shū ʔālat Mona ʕan maṣr?", "en":  "What did Mona say about Egypt?", "options": ["إِنُّه الْمَصْرِيّين ما بِحِبّوا الْأَمْتال", "إِنُّه عِنْدْهُم مَتَل لَكُلّ إِشي كَمان", "إِنُّه أَمْتالْهُم زَيّ أَمْتال عَمّان"], "optionsTr": ["inno il-maṣriyyīn mā biḥibbu il-ʔamtāl", "inno ʕindhum matal la-kull ishi kamān", "inno amtālhum zayy amtāl ʕammān"], "optionsEn": ["that Egyptians don't like proverbs", "that they have a proverb for everything too", "that their proverbs are exactly like Amman's"], "answer": 1},
+    {"q":  "شو كان صَعْب عَلى أَبو طارِق مَسا الْأَرْبِعا؟", "qTr":  "shū kān ṣaʕb ʕala Abu Ṭāriʔ masa il-ʔarbiʕa?", "en":  "What was hard for Abu Ṭāriq on Wednesday evening?", "options": ["يِتْذَكَّر اسْم هالة", "يْكَمِّل الْمَتَل", "يْلاقي الشّاي"], "optionsTr": ["yitzakkar ism Hāla", "ykammil il-matal", "ylāʔi ish-shāy"], "optionsEn": ["remembering Hāla's name", "finishing the proverb", "finding the tea"], "answer": 0},
+    {"q":  "مين كَمَّل الْمَتَل اللّي بَلَّشَتُه جود؟", "qTr":  "mīn kammal il-matal illi ballashato Jūd?", "en":  "Who finished the proverb Jūd began?", "options": ["إِمّ طارِق", "أَبو طارِق", "لينا"], "optionsTr": ["Imm Ṭāriʔ", "Abu Ṭāriʔ", "Līna"], "optionsEn": ["Umm Ṭāriq", "Abu Ṭāriq", "Līna"], "answer": 1},
+    {"q":  "مين السِّتّ اللّي رَنَّت مِن السَّيّارة؟", "qTr":  "mīn is-sitt illi rannat min is-sayyāra?", "en":  "Who was the woman who rang from the car?", "options": ["إِمّ حُسام", "تَمارا", "إِمّ طارِق"], "optionsTr": ["Imm Ḥusām", "Tamāra", "Imm Ṭāriʔ"], "optionsEn": ["Imm Ḥusām", "Tamāra", "Umm Ṭāriq"], "answer": 2},
+    {"q":  "ليش إِمّ حُسام زَعْلانة شْوَيّ؟", "qTr":  "lēsh Imm Ḥusām zaʕlāne shwayy?", "en":  "Why is Imm Ḥusām a little hurt?", "options": ["لَأِنُّه إِمّ طارِق عُمْرْها ما رَدَّت عَليها بِمَتَل", "لَأِنُّه ما سِمْعَت الْبَرْنامِج", "لَأِنُّه أَبو مُنير ما رَدّ عَليها"], "optionsTr": ["laʔinno Imm Ṭāriʔ ʕumrha mā raddat ʕalēha bi-matal", "laʔinno mā simʕat il-barnāmij", "laʔinno Abu Munīr mā radd ʕalēha"], "optionsEn": ["because Umm Ṭāriq has never answered her with a proverb", "because she didn't hear the programme", "because Abu Munīr didn't answer her"], "answer": 0},
+    {"q":  "شو عْرِفْنا عَن أَبو مُنير بِالْآخِر؟", "qTr":  "shū ʕrifna ʕan Abu Munīr bil-ʔākhir?", "en":  "What do we learn about Abu Munīr at the end?", "options": ["إِنُّه ما كان عَالْباص أَبَدا", "إِنُّه كان عَالْباص، بَسّ نِزِل بَكّير", "إِنُّه كان الشّوفير"], "optionsTr": ["inno mā kān ʕal-bāṣ abadan", "inno kān ʕal-bāṣ, bass nizil bakkīr", "inno kān ish-shōfēr"], "optionsEn": ["that he was never on the bus", "that he was on the bus, but got off early", "that he was the driver"], "answer": 1}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-03-t1",
+   "title": "The station's page, the morning after",
+   "band": "B2",
+   "paras": [
+    [
+     {"x":  "صَباح الْخير يا جَماعة. مْبارِح صار إِشي عُمْرُه ما صار عَلى خَطّ سَبْعة: في حَدا غَلَب أَبو مُنير بِالْأَمْتال!", "tr":  "ṣabāḥ il-khēr yā jamāʕa. mbāriḥ ṣār ishi ʕumro mā ṣār ʕala khaṭṭ sabʕa: fī ḥada ghalab Abu Munīr bil-ʔamtāl!", "en":  "Good morning, everyone. Last night something happened that has never happened on Line 7: someone beat Abu Munīr at proverbs!", "s":  "Manār"},
+     {"x":  "لَلّي ما سِمِع، هادا الْماتْش، مَتَل مَتَل:", "tr":  "lalli mā simiʕ, hāda il-mātsh, matal matal:", "en":  "For anyone who didn't hear it, here is the match, proverb by proverb:", "s":  "Manār"},
+     {"x":  "الْمُسْتَمْعة: الْحَكي مِش مِتْل الشّوف.", "tr":  "il-mustamʕa: il-ḥaki mish mitl ish-shōf.", "en":  "The listener: seeing is believing.", "s":  "Manār"},
+     {"x":  "أَبو مُنير: اللّي بيتُه مِن قِزاز ما بِرْمي النّاس بِالطّوب.", "tr":  "Abu Munīr: illi bēto min ʔizāz mā birmi in-nās biṭ-ṭūb.", "en":  "Abu Munīr: people in glass houses shouldn't throw stones.", "s":  "Manār"},
+     {"x":  "الْمُسْتَمْعة: فَتَحْنالُه، دَخَل بِحْمارُه.", "tr":  "il-mustamʕa: fataḥnālo, dakhal bi-ḥmāro.", "en":  "The listener: give him an inch and he takes a mile.", "s":  "Manār"},
+     {"x":  "أَبو مُنير: زوبَعة في فِنْجان!", "tr":  "Abu Munīr: zōbaʕa fi finjān!", "en":  "Abu Munīr: a storm in a teacup!", "s":  "Manār"},
+     {"x":  "الْمُسْتَمْعة: غاب الْقُطّ، إِلْعَب يا فار.", "tr":  "il-mustamʕa: ghāb il-ʔuṭṭ, ilʕab yā fār.", "en":  "The listener: when the cat's away, the mice will play.", "s":  "Manār"},
+     {"x":  "مين فاز؟ إِنْتو قولوا. وْإِذا بِتِعْرِفوا مين الْمُسْتَمْعة اللّي بِالسَّيّارة، ما تْقولوا!", "tr":  "mīn fāz? intu ʔūlu. w-ʔiza bitiʕrifu mīn il-mustamʕa illi bis-sayyāra, mā tʔūlu!", "en":  "Who won? You tell us. And if you know who the listener in the car is, don't tell!", "s":  "Manār"},
+     {"x":  "وْشُكْرا لَإيمّا، اللّي كَتْبَت كُلّ مَتَل، وْما فِهْمَت وَلا واحَد.", "tr":  "w-shukran la-ʔĒmma, illi katbat kull matal, w-mā fihmat wala wāḥad.", "en":  "And thanks to Emma, who wrote down every proverb and understood none of them.", "s":  "Manār"}
+    ],
+    [
+     {"x":  "أَبو خَلْدون: «غاب الْقُطّ، إِلْعَب يا فار»، يَعْني الْفيران بِتْحِبّ اللِّعِب، صَحّ؟", "tr":  "Abu Khaldūn: «ghāb il-ʔuṭṭ, ilʕab yā fār», yaʕni il-fīrān bitḥibb il-liʕib, ṣaḥḥ?", "en":  "Abu Khaldūn: «When the cat's away, the mice will play» means mice like playing, right?", "s":  "Abu Khaldūn"},
+     {"x":  "أَبو مُنير: لا يا أَبو خَلْدون! هاد حَرْفِيّا. الْمَقْصود إِنُّه لَمّا الْكْبير بِغيب، الزّْغار بِعْمَلوا اللّي بِدّْهُم إِيّاه.", "tr":  "Abu Munīr: la yā Abu Khaldūn! hād ḥarfiyyan. il-maʔṣūd inno lamma il-kbīr bighīb, iz-zghār biʕmalu illi biddhum iyyāh.", "en":  "Abu Munīr: No, Abu Khaldūn! That's the literal meaning. What is meant is that when the boss is away, the little ones do as they like.", "s":  "Abu Munīr"},
+     {"x":  "أَبو مُنير: وْأَنا مِش زَعْلان. كانَت زوبَعة في فِنْجان.", "tr":  "Abu Munīr: w-ʔana mish zaʕlān. kānat zōbaʕa fi finjān.", "en":  "Abu Munīr: And I'm not upset. It was a storm in a teacup.", "s":  "Abu Munīr"},
+     {"x":  "أَبو خَلْدون: طَيِّب، طَيِّب. بَسّ الْباص عُمْرُه ما كان يِمْشي يوم الْجُمْعة!", "tr":  "Abu Khaldūn: ṭayyib, ṭayyib. bass il-bāṣ ʕumro mā kān yimshi yōm il-jumʕa!", "en":  "Abu Khaldūn: All right, all right. But the bus never ran on Fridays!", "s":  "Abu Khaldūn"},
+     {"x":  "رُبى: سِتّي كانَت تْقول الْأَمْتال بِالْمَطْبَخ، وْأَنا كُنْت أَكْتُبْها عَلى وَرَقة. لِسّا عِنْدي الْوَرَقة.", "tr":  "Ruba: sitti kānat tʔūl il-ʔamtāl bil-maṭbakh, w-ʔana kunt aktubha ʕala waraʔa. lissa ʕindi il-waraʔa.", "en":  "Ruba: My grandmother used to say proverbs in the kitchen, and I used to write them on a sheet of paper. I still have the paper.", "s":  "Ruba"},
+     {"x":  "تَمارا: أَبوي وْإِمّي سِمْعوا الْحَلْقة مَع بَعْض، وْناموا مَع بَعْض قَبْل الْآخِر. طَنْجَرة وْلَقَت غَطاها، صَحّ يا إيمّا؟", "tr":  "Tamāra: abūy w-ʔimmi simʕu il-ḥalʔa maʕ baʕḍ, w-nāmu maʕ baʕḍ ʔabl il-ʔākhir. ṭanjara w-laʔat ghaṭāha, ṣaḥḥ yā Ēmma?", "en":  "Tamāra: My dad and mum listened to the episode together, and fell asleep together before the end. A pot that found its lid, right, Emma?", "s":  "Tamāra"},
+     {"x":  "نِسْرين: أَبوي، اللَّه يِرْحَمُه، كان يْقول لَكُلّ زْبون بِحْكي كْتير:", "tr":  "Nisrīn: abūy, alla yirḥamo, kān yʔūl la-kull zbūn biḥki ktīr:", "en":  "Nisrīn: My father, God rest him, used to say to every customer who talked too much:", "s":  "Nisrīn"},
+     {"x":  "«هَلَّق مِنْشوف.»", "tr":  "«hallaʔ minshūf.»", "en":  "«Now we'll see.»", "s":  "Nisrīn", "dial":  "syria", "amm": {"x":  "«هَسّا بِنْشوف.»", "tr":  "«hassa binshūf.»"}},
+     {"x":  "نِسْرين: وْأَنا بَقول لَأَبو مُنير: تَعال عَالِاسْتودْيو، وْهَسّا بِنْشوف.", "tr":  "Nisrīn: w-ʔana baʔūl la-ʔAbu Munīr: taʕāl ʕal-istūdyo, w-hassa binshūf.", "en":  "Nisrīn: And I say to Abu Munīr: come to the studio, and now we'll see.", "s":  "Nisrīn"},
+     {"x":  "إِمّ حُسام: وْأَنا؟ ليش ما حَدا بِعْطيني الْخَطّ؟ عِنْدي أَمْتال أَكْتَر مِن الْكُلّ. الْخَميس الْجاي أَنا جاية!", "tr":  "Imm Ḥusām: w-ʔana? lēsh mā ḥada biʕṭīni il-khaṭṭ? ʕindi amtāl aktar min il-kull. il-khamīs il-jāy ana jāye!", "en":  "Imm Ḥusām: And me? Why does nobody give me the line? I have more proverbs than anyone. Next Thursday I'm coming!", "s":  "Imm Ḥusām"},
+     {"x":  "مَنار: شو ما صار الْخَميس الْجاي، الْخَطّ مَفْتوح لَلْكُلّ. بَسّ يا أَبو مُنير، إيمْتى جاي عَالِاسْتودْيو؟", "tr":  "Manār: shū ma ṣār il-khamīs il-jāy, il-khaṭṭ maftūḥ lal-kull. bass yā Abu Munīr, ēmta jāy ʕal-istūdyo?", "en":  "Manār: Whatever happens next Thursday, the line is open to everyone. But, Abu Munīr, when are you coming to the studio?", "s":  "Manār"}
+    ]
+   ],
+   "gloss": [
+    {"x":  "الْماتْش", "tr":  "il-mātsh", "en":  "the match, the contest"},
+    {"x":  "الْمُسْتَمْعة", "tr":  "il-mustamʕa", "en":  "the listener (a woman)"},
+    {"x":  "اللِّعِب", "tr":  "il-liʕib", "en":  "playing"},
+    {"x":  "الزّْغار", "tr":  "iz-zghār", "en":  "the little ones"},
+    {"x":  "اللَّه يِرْحَمُه", "tr":  "alla yirḥamo", "en":  "God rest him (said of someone who has died)"},
+    {"x":  "مَفْتوح", "tr":  "maftūḥ", "en":  "open"}
+   ],
+   "questions": [
+    {"q":  "مين قال آخِر مَتَل بِالْماتْش؟", "qTr":  "mīn ʔāl ākhir matal bil-mātsh?", "en":  "Who said the last proverb in the match?", "options": ["أَبو مُنير", "الْمُسْتَمْعة", "مَنار"], "optionsTr": ["Abu Munīr", "il-mustamʕa", "Manār"], "optionsEn": ["Abu Munīr", "the listener", "Manār"], "answer": 1},
+    {"q":  "شو كانَت غَلْطِة أَبو خَلْدون؟", "qTr":  "shū kānat ghalṭit Abu Khaldūn?", "en":  "What was Abu Khaldūn's mistake?", "options": ["فِهِم الْمَتَل حَرْفِيّا", "غَيَّر كِلْمة بِالْمَتَل", "قال الْمَتَل لَحَدا كْبير"], "optionsTr": ["fihim il-matal ḥarfiyyan", "ghayyar kilme bil-matal", "ʔāl il-matal la-ḥada kbīr"], "optionsEn": ["he took the proverb literally", "he changed a word in the proverb", "he said the proverb to an older person"], "answer": 0},
+    {"q":  "كيف أَبو مُنير بِحِسّ بَعْد الْماتْش، زَيّ ما بِكْتِب؟", "qTr":  "kīf Abu Munīr biḥiss baʕd il-mātsh, zayy ma biktib?", "en":  "How does Abu Munīr say he feels after the match?", "options": ["زَعْلان كْتير", "مِش زَعْلان، وْبِقول إِنّْها زوبَعة في فِنْجان", "بِدُّه يْرِنّ عَالْمُسْتَمْعة"], "optionsTr": ["zaʕlān ktīr", "mish zaʕlān, w-biʔūl innha zōbaʕa fi finjān", "biddo yrinn ʕal-mustamʕa"], "optionsEn": ["very upset", "not upset; he calls it a storm in a teacup", "he wants to ring the listener"], "answer": 1},
+    {"q":  "شو الْمَقْصود بِكَلام أَبو نِسْرين، بِالْعَمّاني؟", "qTr":  "shū il-maʔṣūd bi-kalām abu Nisrīn, bil-ʕammāni?", "en":  "What do Nisrīn's father's words mean, in Ammani?", "options": ["هَسّا بِنْشوف", "الْحَكي مِش مِتْل الشّوف", "إيمْتى ما بِدَّك"], "optionsTr": ["hassa binshūf", "il-ḥaki mish mitl ish-shōf", "ēmta ma biddak"], "optionsEn": ["now we'll see", "seeing is believing", "whenever you like"], "answer": 0},
+    {"q":  "شو بِدّْها إِمّ حُسام؟", "qTr":  "shū biddha Imm Ḥusām?", "en":  "What does Imm Ḥusām want?", "options": ["تِسْمَع الْبَرْنامِج مِن السَّيّارة", "يْكون إِلْها دور عَالْخَطّ", "تِعْرِف مين الْمُسْتَمْعة"], "optionsTr": ["tismaʕ il-barnāmij min is-sayyāra", "ykūn ilha dōr ʕal-khaṭṭ", "tiʕrif mīn il-mustamʕa"], "optionsEn": ["to listen to the programme from the car", "to have a turn on the line", "to know who the listener is"], "answer": 1}
+   ]
+  },
+  {
+   "id": "b2-03-t2",
+   "title": "Emma's notebook",
+   "band": "B2",
+   "paras": [
+    [
+     {"x":  "أَمْتال، الْموسِم التّاني. كُلّ مَتَل، وْإيمْتى بِقولوه، وْمين صَحَّحْلي.", "tr":  "amtāl, il-mōsim it-tāni. kull matal, w-ʔēmta biʔūlūh, w-mīn ṣaḥḥaḥli.", "en":  "Proverbs, season two. Each proverb, when they say it, and who corrected me.", "s":  "Emma"},
+     {"x":  "واحَد: طَنْجَرة وْلَقَت غَطاها. لَتْنين زَيّ بَعْض بِالزَّبْط، وْبِالْأَكْتَر لَزوج وْمَرْتُه. أَنا قُلْت «غَطاءْها» عَالْهَوَا، وْأَبو مُنير ضِحِك نُصّ دَقيقة. غَطاها، بَلا هَمْزة!", "tr":  "wāḥad: ṭanjara w-laʔat ghaṭāha. la-tnēn zayy baʕḍ biz-zabṭ, w-bil-ʔaktar la-zōj w-marto. ana ʔult «ghaṭāʔha» ʕal-hawa, w-ʔAbu Munīr ḍiḥik nuṣṣ daʔīʔa. ghaṭāha, bala hamze!", "en":  "One: a pot that found its lid. For two people exactly alike, mostly for a husband and wife. I said «ghaṭāʔha» on air, and Abu Munīr laughed for half a minute. Ghaṭāha, no hamza!", "s":  "Emma"},
+     {"x":  "تْنين: غاب الْقُطّ، إِلْعَب يا فار. لَمّا الْمُدير مِش هون. الْقُطّ مِش الْبِسّة: مُنى صَحَّحَتْلي.", "tr":  "tnēn: ghāb il-ʔuṭṭ, ilʕab yā fār. lamma il-mudīr mish hōn. il-ʔuṭṭ mish il-bisse: Mona ṣaḥḥaḥatli.", "en":  "Two: when the cat's away, the mice will play. When the manager isn't there. The cat is ʔuṭṭ, not bisse: Mona corrected me.", "s":  "Emma"},
+     {"x":  "تْلاتة: اللّي بيتُه مِن قِزاز ما بِرْمي النّاس بِالطّوب. لَواحَد بِحْكي عَن غيرُه، وْهُوِّ زَيُّه.", "tr":  "tlāte: illi bēto min ʔizāz mā birmi in-nās biṭ-ṭūb. la-wāḥad biḥki ʕan ghēro, w-huwwe zayyo.", "en":  "Three: people in glass houses shouldn't throw stones. For someone who talks about others, when he is the same.", "s":  "Emma"},
+     {"x":  "أَرْبَعة: إِذا كِتْروا الطَّبّاخين، بِتِنْحَرِق الطَّبْخة. أَبو طارِق كَمَّلُه قَبْل جود، وْما نِسي وَلا كِلْمة.", "tr":  "arbaʕa: iza kitru iṭ-ṭabbākhīn, bitinḥariʔ iṭ-ṭabkha. Abu Ṭāriʔ kammalo ʔabl Jūd, w-mā nisi wala kilme.", "en":  "Four: too many cooks spoil the broth. Abu Ṭāriq finished it before Jūd, and didn't forget a single word.", "s":  "Emma"},
+     {"x":  "خَمْسة: الْحَكي مِش مِتْل الشّوف. مِتْل، مِش زَيّ: بِالْأَمْتال الْكَلام الْقَديم بِضَلّ.", "tr":  "khamse: il-ḥaki mish mitl ish-shōf. mitl, mish zayy: bil-ʔamtāl il-kalām il-ʔadīm biḍall.", "en":  "Five: seeing is believing. Mitl, not zayy: in proverbs the old words stay.", "s":  "Emma"},
+     {"x":  "سِتّة: زوبَعة في فِنْجان. لَمّا النّاس بِكَبّْروا إِشي زْغير. حَرْفِيّا الزّوبَعة ريح قَوِيّة، بَسّ الْمَقْصود إِنُّه الْمُشْكِلة مِش مُشْكِلة.", "tr":  "sitte: zōbaʕa fi finjān. lamma in-nās bikabbru ishi zghīr. ḥarfiyyan iz-zōbaʕa rīḥ ʔawiyye, bass il-maʔṣūd inno il-mushkile mish mushkile.", "en":  "Six: a storm in a teacup. When people blow up something small. Literally a zōbaʕa is a strong wind, but what is meant is that the problem is no problem.", "s":  "Emma"},
+     {"x":  "وْعِنْدي مَتَل سابِع مِن مُنى، مِش عَمّاني: الْقِرْد بِعين إِمُّه غَزال. قُلْتُه لَهالة عَن جود، وْضِحْكَت.", "tr":  "w-ʕindi matal sābiʕ min Mona, mish ʕammāni: il-ʔird bi-ʕēn immo ghazāl. ʔulto la-Hāla ʕan Jūd, w-ḍiḥkat.", "en":  "And I have a seventh from Mona, not an Ammani one: the monkey is a gazelle in its mother's eye. I said it to Hāla about Jūd, and she laughed.", "s":  "Emma"},
+     {"x":  "الْمَتَل ما بِتْغَيَّر، بَسّ «إِجا عَالْوَجَع» بِتْغَيَّر مَع الشَّخْص: إِجا، إِجَت، إِجوا، جيت، جيتي.", "tr":  "il-matal mā bitghayyar, bass «ija ʕal-wajaʕ» bitghayyar maʕ ish-shakhṣ: ija, ijat, iju, jīt, jīti.", "en":  "A proverb doesn't change, but «ija ʕal-wajaʕ» changes with the person: ija, ijat, iju, jīt, jīti.", "s":  "Emma"}
+    ],
+    [
+     {"x":  "أَحْلى كِلْمْتين بِهَالْدَفْتَر: «الْمَقْصود إِنُّه». لَمّا ما بَفْهَم، بَسْأَل: شو الْمَقْصود؟", "tr":  "aḥla kilmtēn bi-hal-daftar: «il-maʔṣūd inno». lamma mā bafham, basʔal: shū il-maʔṣūd?", "en":  "The two best words in this notebook: «il-maʔṣūd inno». When I don't understand, I ask: what is meant?", "s":  "Emma"},
+     {"x":  "وْبَعْد شو ما وْوين ما، الْفِعْل ماضي لَشَغْلة وَحْدة: شو ما صار، مِش شو ما بِصير.", "tr":  "w-baʕd shū ma w-wēn ma, il-fiʕl māḍi la-shaghle waḥde: shū ma ṣār, mish shū ma biṣīr.", "en":  "And after shū ma and wēn ma, the verb is past for a single thing: shū ma ṣār, not shū ma biṣīr.", "s":  "Emma"},
+     {"x":  "وْشو ما صار، ما رَح أَقول مَتَل إِنْجْليزي حَرْفِيّا مَرّة تانْية. وين ما رُحْت، هَالْدَفْتَر مَعي.", "tr":  "w-shū ma ṣār, mā raḥ aʔūl matal inglīzi ḥarfiyyan marra tānye. wēn ma ruḥt, hal-daftar maʕi.", "en":  "And whatever happens, I won't say an English proverb word for word ever again. Wherever I go, this notebook is with me.", "s":  "Emma"},
+     {"x":  "وْمِن أَبو مُنير: «بَلا طول سيرة». بِقولْها، وْبَعْدين بِحْكي نُصّ ساعة كَمان! وْسِتّي كانَت تْحِبّ الْأَمْتال؟ لازِم أَسْأَل إِمّي.", "tr":  "w-min Abu Munīr: «bala ṭūl sīre». biʔūlha, w-baʕdēn biḥki nuṣṣ sāʕa kamān! w-sitti kānat tḥibb il-ʔamtāl? lāzim asʔal immi.", "en":  "And from Abu Munīr: «to cut a long story short». He says it, and then talks for another half hour! And did my grandmother like proverbs? I must ask my mother.", "s":  "Emma"},
+     {"x":  "بَسّ في مَتَل ما فْهِمْتُه: «فَتَحْنالُه، دَخَل بِحْمارُه». مين الْحْمار؟ لازِم أَسْأَل أَبو مُنير. لا، لازِم أَسْأَل الْمُسْتَمْعة.", "tr":  "bass fī matal mā fhimto: «fataḥnālo, dakhal bi-ḥmāro». mīn il-ḥmār? lāzim asʔal Abu Munīr. la, lāzim asʔal il-mustamʕa.", "en":  "But there's one proverb I didn't understand: «we opened for him, he came in with his donkey». Who's the donkey? I have to ask Abu Munīr. No, I have to ask the listener.", "s":  "Emma"}
+    ]
+   ],
+   "gloss": [
+    {"x":  "صَحَّحْلي", "tr":  "ṣaḥḥaḥli", "en":  "corrected me (ṣaḥḥaḥ)"},
+    {"x":  "بِالزَّبْط", "tr":  "biz-zabṭ", "en":  "exactly"},
+    {"x":  "بِالْأَكْتَر", "tr":  "bil-ʔaktar", "en":  "mostly"},
+    {"x":  "هَمْزة", "tr":  "hamze", "en":  "hamza, the glottal stop letter"},
+    {"x":  "ريح", "tr":  "rīḥ", "en":  "wind"},
+    {"x":  "الدَّفْتَر", "tr":  "id-daftar", "en":  "the notebook"}
+   ],
+   "questions": [
+    {"q":  "لَمين بِقولوا «طَنْجَرة وْلَقَت غَطاها» بِالْأَكْتَر؟", "qTr":  "la-mīn biʔūlu «ṭanjara w-laʔat ghaṭāha» bil-ʔaktar?", "en":  "Who do people mostly say «a pot that found its lid» about?", "options": ["لَطَبّاخ شاطِر", "لَزوج وْمَرْتُه", "لَوَلَد زْغير"], "optionsTr": ["la-ṭabbākh shāṭir", "la-zōj w-marto", "la-walad zghīr"], "optionsEn": ["a good cook", "a husband and wife", "a small child"], "answer": 1},
+    {"q":  "مين صَحَّح لَإيمّا «الْقُطّ مِش الْبِسّة»؟", "qTr":  "mīn ṣaḥḥaḥ la-ʔĒmma «il-ʔuṭṭ mish il-bisse»?", "en":  "Who corrected Emma, «ʔuṭṭ, not bisse»?", "options": ["أَبو مُنير", "مُنى", "جود"], "optionsTr": ["Abu Munīr", "Mona", "Jūd"], "optionsEn": ["Abu Munīr", "Mona", "Jūd"], "answer": 1},
+    {"q":  "شو الْكِلْمْتين اللّي إيمّا بِتْحِبّْهُم أَكْتَر إِشي؟", "qTr":  "shū il-kilmtēn illi Ēmma bitḥibbhum aktar ishi?", "en":  "Which two words does Emma like best?", "options": ["«زَيّ ما بِقولوا»", "«الْمَقْصود إِنُّه»", "«بَلا طول سيرة»"], "optionsTr": ["«zayy ma biʔūlu»", "«il-maʔṣūd inno»", "«bala ṭūl sīre»"], "optionsEn": ["«as they say»", "«what is meant is»", "«to cut a long story short»"], "answer": 1},
+    {"q":  "شو وَعَدَت إيمّا حالْها؟", "qTr":  "shū waʕadat Ēmma ḥālha?", "en":  "What has Emma promised herself?", "options": ["تِحْكي مَتَل كُلّ يوم", "ما تْقول مَتَل إِنْجْليزي حَرْفِيّا مَرّة تانْية", "تِكْتِب دَفْتَر جْديد"], "optionsTr": ["tiḥki matal kull yōm", "mā tʔūl matal inglīzi ḥarfiyyan marra tānye", "tiktib daftar jdīd"], "optionsEn": ["to say a proverb every day", "never again to say an English proverb word for word", "to write a new notebook"], "answer": 1},
+    {"q":  "مين بِدّْها تِسْأَل إيمّا عَن «فَتَحْنالُه، دَخَل بِحْمارُه» بِالْآخِر؟", "qTr":  "mīn biddha tisʔal Ēmma ʕan «fataḥnālo, dakhal bi-ḥmāro» bil-ʔākhir?", "en":  "In the end, who does Emma want to ask about «fataḥnālo, dakhal bi-ḥmāro»?", "options": ["أَبو مُنير", "الْمُسْتَمْعة اللّي بِالسَّيّارة", "مُنى"], "optionsTr": ["Abu Munīr", "il-mustamʕa illi bis-sayyāra", "Mona"], "optionsEn": ["Abu Munīr", "the listener in the car", "Mona"], "answer": 1}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-03-h1",
+   "title": "Mona's voice note: her mother's sayings",
+   "band": "B2",
+   "kind": "message",
+   "speakersNote": "Mona's voice note to Emma on Sunday night: her mother's Egyptian sayings, each followed by Mona's own Ammani for it. Heard twice. Questions in Ammani; the English is behind the button.",
+   "paras": [
+    [
+     {"x":  "يا إيمّا، هاي مُنى. وَعَدْتِك بِأَمْتال إِمّي، وْهاي هِيِّ.", "tr":  "yā Ēmma, hāy Mona. waʕadtik bi-ʔamtāl immi, w-hāy hiyye.", "en":  "Emma, it's Mona. I promised you my mother's proverbs, and here they are.", "s":  "Mona"},
+     {"x":  "زَيّ ما قُلْتِلِّك بِالْعِيادة:", "tr":  "zayy ma ʔultillik bil-ʕiyāde:", "en":  "As I told you at the clinic:", "s":  "Mona"},
+     {"x":  "«أَصْل إِحْنا كَمان عَنْدِنا مَثَل لِكُلّ حاجة!»", "tr":  "«aṣl iḥna kamān ʕandina masal li-kull ḥāga!»", "en":  "«Well, we have a proverb for everything too!»", "s":  "Mona", "dial":  "egypt", "amm": {"x":  "إِحْنا كَمان عِنّا مَتَل لَكُلّ إِشي!", "tr":  "iḥna kamān ʕinna matal la-kull ishi!"}},
+     {"x":  "إِمّي بِتِحْكي مَصْري، أَكيد. عَشان هيك رَح أَقُلِّك كُلّ مَتَل زَيّ ما بِتْقولُه هِيِّ، وْبَعْدين بِالْعَمّاني.", "tr":  "immi bitiḥki maṣri, akīd. ʕashān hēk raḥ aʔullik kull matal zayy ma bitʔūlo hiyye, w-baʕdēn bil-ʕammāni.", "en":  "My mother speaks Egyptian, of course. So I'll say each proverb the way she says it, and then in Ammani.", "s":  "Mona"},
+     {"x":  "حَكيت مَع إِمّي الْيوم عَالْفيدْيو، وْحَكيتِلْها عَن أَبو مُنير وْعَن «غَطاءْها». ضِحْكَت لَحَدّ ما بَكَت، وْقالَت: هَالْبِنْت لازِم تِتْعَلَّم أَمْتال صَحّ.", "tr":  "ḥakēt maʕ immi il-yōm ʕal-fīdyo, w-ḥakētilha ʕan Abu Munīr w-ʕan «ghaṭāʔha». ḍiḥkat la-ḥadd ma bakat, w-ʔālat: hal-bint lāzim titʕallam amtāl ṣaḥḥ.", "en":  "I talked to my mother on video today, and told her about Abu Munīr and «ghaṭāʔha». She laughed until she cried, and said: this girl has to learn proper proverbs.", "s":  "Mona"},
+     {"x":  "وْعَلى فِكْرة، إِمّي بِتْحِبّ أَبو مُنير مِن حِكاياتي، وْبِتْقول إِنُّه زَيّ خالي تَمام: بِحْكي كْتير، وْعِنْدُه مَتَل لَكُلّ إِشي.", "tr":  "w-ʕala fikra, immi bitḥibb Abu Munīr min ḥikāyāti, w-bitʔūl inno zayy khāli tamām: biḥki ktīr, w-ʕindo matal la-kull ishi.", "en":  "And by the way, my mother loves Abu Munīr from my stories, and says he's exactly like my uncle: he talks a lot, and has a proverb for everything.", "s":  "Mona"}
+    ],
+    [
+     {"x":  "أَوَّل واحَد بِتْقولُه عَن أَخوي الزّْغير، وْهُوِّ مِش زْغير أَبَدا، عُمْرُه تَلاتين سَنة:", "tr":  "awwal wāḥad bitʔūlo ʕan akhūy iz-zghīr, w-huwwe mish zghīr abadan, ʕumro talātīn sane:", "en":  "The first she says about my little brother, who isn't little at all, he's thirty:", "s":  "Mona"},
+     {"x":  "«الْقِرْد في عين أُمُّه غَزال.»", "tr":  "«il-ʔird fi ʕēn ummu ghazāl.»", "en":  "«The monkey is a gazelle in its mother's eye.»", "s":  "Mona", "dial":  "egypt", "amm": {"x":  "«الْقِرْد بِعين إِمُّه غَزال.»", "tr":  "«il-ʔird bi-ʕēn immo ghazāl.»"}},
+     {"x":  "يَعْني كُلّ إِمّ بِتْشوف ابْنْها أَحْلى واحَد بِالدِّنْيا، حَتّى لَو كان قِرْد.", "tr":  "yaʕni kull imm bitshūf ibnha aḥla wāḥad bid-dinya, ḥatta law kān ʔird.", "en":  "That is, every mother sees her son as the most beautiful in the world, even if he's a monkey.", "s":  "Mona"},
+     {"x":  "وْأَنا بَقُلّْها: يا ماما، أَخوي مِش غَزال، أَخوي بِنام لَلضُّهُر!", "tr":  "w-ʔana baʔullha: yā māma, akhūy mish ghazāl, akhūy binām laḍ-ḍuhur!", "en":  "And I tell her: Mum, my brother isn't a gazelle, my brother sleeps till noon!", "s":  "Mona"}
+    ],
+    [
+     {"x":  "التّاني بِتْقولُه لَمّا الْكُلّ بِبيتْنا بِدّْهُم يْقَرِّروا مَع بَعْض:", "tr":  "it-tāni bitʔūlo lamma il-kull bi-bētna biddhum yʔarriru maʕ baʕḍ:", "en":  "The second she says when everyone in our house wants to decide at once:", "s":  "Mona"},
+     {"x":  "«الْمَرْكِب اللّي فيها رَيِّسين تِغْرَق.»", "tr":  "«il-markib illi fīha rayyisēn tighraʔ.»", "en":  "«A boat with two captains sinks.»", "s":  "Mona", "dial":  "egypt", "amm": {"x":  "«الْمَرْكَب اللّي فيه رَيِّسين بِغْرَق.»", "tr":  "«il-markab illi fīh rayyisēn bighraʔ.»"}},
+     {"x":  "يَعْني إِذا في تْنين، وْكُلّ واحَد بِقول إِشي، الشَّغْلة ما بِتِمْشي. وْبِعَمّان عِنْدْكُم مَتَل زَيُّه تَمام، بَسّ ما رَح أَقُلِّك إِيّاه: هادا واجْبِك!", "tr":  "yaʕni iza fī tnēn, w-kull wāḥad biʔūl ishi, ish-shaghle mā bitimshi. w-bi-ʕammān ʕindkum matal zayyo tamām, bass mā raḥ aʔullik iyyāh: hāda wājbik!", "en":  "That is, if there are two, and each says something different, things don't work. And in Amman you have a proverb just like it, but I won't tell you which: that's your homework!", "s":  "Mona"}
+    ],
+    [
+     {"x":  "التّالِت بِتْقولُه لَمّا حَدا بِعْمَل إِشي مْنيح وْما حَدا بِشْكُرُه:", "tr":  "it-tālit bitʔūlo lamma ḥada biʕmal ishi mnīḥ w-mā ḥada bishkuro:", "en":  "The third she says when someone does something good and nobody thanks him:", "s":  "Mona"},
+     {"x":  "«اعْمِل الْخير وِارْميه الْبَحْر.»", "tr":  "«iʕmil il-khēr w-irmīh il-baḥr.»", "en":  "«Do good and throw it in the sea.»", "s":  "Mona", "dial":  "egypt", "amm": {"x":  "«اعْمَل الْخير وِارْميه بِالْبَحَر.»", "tr":  "«iʕmal il-khēr w-irmīh bil-baḥar.»"}},
+     {"x":  "يَعْني اعْمَل الْمْنيح وِانْساه، وْلا تِسْتَنّى حَدا يْقُلَّك شُكْرا.", "tr":  "yaʕni iʕmal il-mnīḥ w-insāh, w-la tistanna ḥada yʔullak shukran.", "en":  "That is, do good and forget it, and don't wait for anyone to say thank you.", "s":  "Mona"},
+     {"x":  "وْإِمّي بِتِعْمَل هيك: بِتِطْبُخ لَكُلّ الْجيران، وْما حَدا بِقُلّْها شُكْرا، وْهِيِّ مَبْسوطة.", "tr":  "w-ʔimmi bitiʕmal hēk: bitiṭbukh la-kull il-jīrān, w-mā ḥada biʔullha shukran, w-hiyye mabsūṭa.", "en":  "And my mother does just that: she cooks for all the neighbours, nobody says thank you, and she's happy.", "s":  "Mona"}
+    ],
+    [
+     {"x":  "الرّابِع عَن الْمَصاري، وْإِمّي بِتْقولُه كُلّ أَوَّل شَهْر:", "tr":  "ir-rābiʕ ʕan il-maṣāri, w-ʔimmi bitʔūlo kull awwal shahr:", "en":  "The fourth is about money, and my mother says it at the start of every month:", "s":  "Mona"},
+     {"x":  "«الْقِرْش الْأَبْيَض يِنْفَع في الْيوم الْإِسْوِد.»", "tr":  "«il-ʔirsh il-ʔabyaḍ yinfaʕ fi il-yōm il-ʔiswid.»", "en":  "«The white piastre helps on the black day.»", "s":  "Mona", "dial":  "egypt", "amm": {"x":  "«الْقِرْش الْأَبْيَض بِنْفَع بِالْيوم الْأَسْوَد.»", "tr":  "«il-qirsh il-ʔabyaḍ binfaʕ bil-yōm il-ʔaswad.»"}},
+     {"x":  "يَعْني خَبّي شْوَيِّة مَصاري لَلْيوم الصَّعْب.", "tr":  "yaʕni khabbi shwayyit maṣāri lal-yōm iṣ-ṣaʕb.", "en":  "That is, put a little money aside for the hard day.", "s":  "Mona"},
+     {"x":  "وْهِيِّ بِتْخَبّي الْمَصاري بِعِلْبِة شاي قَديمة بِالْمَطْبَخ. أَنا بَعْرِف وين، بَسّ ما بَقول!", "tr":  "w-hiyye bitkhabbi il-maṣāri bi-ʕilbit shāy ʔadīme bil-maṭbakh. ana baʕrif wēn, bass mā baʔūl!", "en":  "And she hides the money in an old tea tin in the kitchen. I know where, but I'm not telling!", "s":  "Mona"}
+    ],
+    [
+     {"x":  "وِالْأَخير قالَتُه إِمّي عَنِّك، لَمّا حَكيتِلْها عَن أَوَّل شَهْر إِلِك بِعَمّان:", "tr":  "w-il-ʔakhīr ʔālato immi ʕannik, lamma ḥakētilha ʕan awwal shahr ilik bi-ʕammān:", "en":  "And she said the last one about you, when I told her about your first month in Amman:", "s":  "Mona"},
+     {"x":  "«زَيّ الْأَطْرَش في الزَّفّة.»", "tr":  "«zayy il-ʔaṭrash fi iz-zaffa.»", "en":  "«Like a deaf man at the wedding procession.»", "s":  "Mona", "dial":  "egypt", "amm": {"x":  "«زَيّ الْأَطْرَش بِالزَّفّة.»", "tr":  "«zayy il-ʔaṭrash biz-zaffe.»"}},
+     {"x":  "يَعْني كُلّ النّاس حَواليكي بِحْكوا وْبِضْحَكوا، وْإِنْتي مِش فاهْمة وَلا إِشي. لا تِزْعَلي! هَسّا إِنْتي بِتِفْهَمي أَمْتال كَمان.", "tr":  "yaʕni kull in-nās ḥawālēki biḥku w-biḍḥaku, w-ʔinti mish fāhme wala ishi. la tizʕali! hassa inti bitifhami amtāl kamān.", "en":  "That is, everyone around you is talking and laughing, and you understand nothing at all. Don't be upset! Now you understand proverbs too.", "s":  "Mona"},
+     {"x":  "وْإِذا عْرِفْتي الْمَتَل الْعَمّاني اللّي زَيّ مَتَل الْمَرْكَب، ابْعَتيلي فويْس!", "tr":  "w-ʔiza ʕrifti il-matal il-ʕammāni illi zayy matal il-markab, ibʕatīli fōys!", "en":  "And if you find the Ammani proverb that's like the boat one, send me a voice note!", "s":  "Mona"},
+     {"x":  "إِمّي بِتْسَلِّم عَليكي، وْبِتْقول: لَمّا تيجي عَلى مَصْر، بيتْها بيتِك. يَلّا، باي!", "tr":  "immi bitsallim ʕalēki, w-bitʔūl: lamma tīji ʕala maṣr, bētha bētik. yalla, bāy!", "en":  "My mother sends her love, and says: when you come to Egypt, her home is your home. Right, bye!", "s":  "Mona"}
+    ]
+   ],
+   "gloss": [
+    {"x":  "الْقِرْد", "tr":  "il-ʔird", "en":  "the monkey"},
+    {"x":  "غَزال", "tr":  "ghazāl", "en":  "gazelle"},
+    {"x":  "يْقَرِّروا", "tr":  "yʔarriru", "en":  "decide (they)"},
+    {"x":  "الْمَرْكَب", "tr":  "il-markab", "en":  "the boat (il-markib in Egyptian)"},
+    {"x":  "رَيِّسين", "tr":  "rayyisēn", "en":  "two captains"},
+    {"x":  "بِغْرَق", "tr":  "bighraʔ", "en":  "sinks"},
+    {"x":  "بِنْفَع", "tr":  "binfaʕ", "en":  "is of use, helps"},
+    {"x":  "الْأَطْرَش", "tr":  "il-ʔaṭrash", "en":  "the deaf man"},
+    {"x":  "حواليكي", "tr":  "ḥawālēki", "en":  "around you (to a woman)"}
+   ],
+   "questions": [
+    {"q":  "شو قَصْد مُنى بِأَوَّل جُمْلة مَصْرِيّة؟", "qTr":  "shū ʔaṣd Mona bi-ʔawwal jumle maṣriyye?", "en":  "What does Mona mean by her first Egyptian sentence?", "options": ["إِنُّه الْمَصْرِيّين كَمان عِنْدْهُم مَتَل لَكُلّ إِشي", "إِنُّه إِمّْها بِتْحِبّ كُلّ إِشي قَديم", "إِنُّه الْأَمْتال الْمَصْرِيّة أَحْسَن"], "optionsTr": ["inno il-maṣriyyīn kamān ʕindhum matal la-kull ishi", "inno immha bitḥibb kull ishi ʔadīm", "inno il-ʔamtāl il-maṣriyye aḥsan"], "optionsEn": ["that Egyptians too have a proverb for everything", "that her mother likes old things", "that Egyptian proverbs are better"], "answer": 0},
+    {"q":  "عَن مين بِتْقول إِمّْها «الْقِرْد في عين أُمُّه غَزال»؟", "qTr":  "ʕan mīn bitʔūl immha «il-ʔird fi ʕēn ummu ghazāl»?", "en":  "Who does her mother say «the monkey is a gazelle in its mother's eye» about?", "options": ["عَن مُنى", "عَن أَخو مُنى", "عَن إيمّا"], "optionsTr": ["ʕan Mona", "ʕan akhu Mona", "ʕan Ēmma"], "optionsEn": ["Mona", "Mona's brother", "Emma"], "answer": 1},
+    {"q":  "أَيّ مَتَل عَمّاني زَيّ «الْمَرْكِب اللّي فيها رَيِّسين تِغْرَق»؟", "qTr":  "ayy matal ʕammāni zayy «il-markib illi fīha rayyisēn tighraʔ»?", "en":  "Which Ammani proverb is like «a boat with two captains sinks»?", "options": ["زوبَعة في فِنْجان", "إِذا كِتْروا الطَّبّاخين، بِتِنْحَرِق الطَّبْخة", "الْحَكي مِش مِتْل الشّوف"], "optionsTr": ["zōbaʕa fi finjān", "iza kitru iṭ-ṭabbākhīn, bitinḥariʔ iṭ-ṭabkha", "il-ḥaki mish mitl ish-shōf"], "optionsEn": ["a storm in a teacup", "too many cooks spoil the broth", "seeing is believing"], "answer": 1},
+    {"q":  "شو الْمَقْصود لَمّا بِتْقول «اعْمِل الْخير وِارْميه الْبَحْر»؟", "qTr":  "shū il-maʔṣūd lamma bitʔūl «iʕmil il-khēr w-irmīh il-baḥr»?", "en":  "What is meant by «do good and throw it in the sea»?", "options": ["اعْمَل الْمْنيح وْلا تِسْتَنّى شُكْر", "لا تْروح عَالْبَحَر", "خَبّي مَصاري"], "optionsTr": ["iʕmal il-mnīḥ w-la tistanna shukr", "la trūḥ ʕal-baḥar", "khabbi maṣāri"], "optionsEn": ["do good and don't wait for thanks", "don't go to the sea", "put money aside"], "answer": 0},
+    {"q":  "ليش قالَت إِمّ مُنى «زَيّ الْأَطْرَش في الزَّفّة» عَن إيمّا؟", "qTr":  "lēsh ʔālat Imm Mona «zayy il-ʔaṭrash fi iz-zaffa» ʕan Ēmma?", "en":  "Why did Mona's mother say «like a deaf man at the wedding procession» about Emma?", "options": ["لَأِنُّه إيمّا ما بِتِسْمَع مْنيح", "لَأِنُّه إيمّا بِأَوَّل شَهْر ما كانَت فاهْمة وَلا إِشي", "لَأِنُّه إيمّا راحَت عَلى عِرْس"], "optionsTr": ["laʔinno Ēmma mā bitismaʕ mnīḥ", "laʔinno Ēmma bi-ʔawwal shahr mā kānat fāhme wala ishi", "laʔinno Ēmma rāḥat ʕala ʕirs"], "optionsEn": ["because Emma doesn't hear well", "because in her first month Emma understood nothing at all", "because Emma went to a wedding"], "answer": 1},
+    {"q":  "شو الْواجِب اللّي أَعْطَتُه مُنى لَإيمّا؟", "qTr":  "shū il-wājib illi aʕṭato Mona la-ʔĒmma?", "en":  "What homework did Mona give Emma?", "options": ["تْلاقي الْمَتَل الْعَمّاني اللّي زَيّ مَتَل الْمَرْكَب", "تِحْكي مَع إِمّْها", "تِتْعَلَّم مَصْري"], "optionsTr": ["tlāʔi il-matal il-ʕammāni illi zayy matal il-markab", "tiḥki maʕ immha", "titʕallam maṣri"], "optionsEn": ["find the Ammani proverb that is like the boat proverb", "talk to her mother", "learn Egyptian"], "answer": 0}
+   ]
+  },
+  {
+   "id": "b2-03-h2",
+   "title": "Thursday at seven: the duel",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "The third Thursday of November, live: Manār presents, Emma has her segment, Abu Munīr rings as always, and then a listener rings from a car. Heard once. Questions in Ammani; the English is behind the button.",
+   "paras": [
+    [
+     {"x":  "مَسا الْخير يا جَماعة، وْهاي فَقْرِة «مَتَل الْأُسْبوع» مَع إيمّا.", "tr":  "masa il-khēr yā jamāʕa, w-hāy faʔrit «matal il-ʔusbūʕ» maʕ Ēmma.", "en":  "Good evening, everyone, and here is «the proverb of the week» with Emma.", "s":  "Manār"},
+     {"x":  "مَسا النّور. الْيوم مَعي الْواجِب: سِتّ أَمْتال، وْمِش حَرْفِيّا!", "tr":  "masa in-nūr. il-yōm maʕi il-wājib: sitt amtāl, w-mish ḥarfiyyan!", "en":  "Good evening. Today I've got my homework: six proverbs, and not word for word!", "s":  "Emma"},
+     {"x":  "وْأَوَّل مُسْتَمِع عَالْخَطّ... طَبْعا. أَهْلين يا أَبو مُنير.", "tr":  "w-ʔawwal mustamiʕ ʕal-khaṭṭ... ṭabʕan. ahlēn yā Abu Munīr.", "en":  "And the first listener on the line... of course. Hello, Abu Munīr.", "s":  "Manār"},
+     {"x":  "مَسا الْخير يا مَنار، وْمَسا الْخير يا إيمّا. يَلّا، قوليلي أَوَّل مَتَل.", "tr":  "masa il-khēr yā Manār, w-masa il-khēr yā Ēmma. yalla, ʔūlīli awwal matal.", "en":  "Good evening, Manār, and good evening, Emma. Come on, tell me the first proverb.", "s":  "Abu Munīr"},
+     {"x":  "زوبَعة في فِنْجان. يَعْني النّاس بِكَبّْروا إِشي زْغير.", "tr":  "zōbaʕa fi finjān. yaʕni in-nās bikabbru ishi zghīr.", "en":  "A storm in a teacup. That is, people blow up something small.", "s":  "Emma"},
+     {"x":  "هيك! يا بِنْتي، الْمَتَل لازِم تِفْهَميه، مِش بَسّ تْقوليه.", "tr":  "hēk! yā binti, il-matal lāzim tifhamīh, mish bass tʔūlīh.", "en":  "That's it! My girl, a proverb has to be understood, not just said.", "s":  "Abu Munīr"},
+     {"x":  "صَحّ! وْكَمان واحَد؟", "tr":  "ṣaḥḥ! w-kamān wāḥad?", "en":  "Right! And another one?", "s":  "Abu Munīr"},
+     {"x":  "اللّي بيتُه مِن قِزاز... ما بِرْمي النّاس بِالطّوب!", "tr":  "illi bēto min ʔizāz... mā birmi in-nās biṭ-ṭūb!", "en":  "People in glass houses... shouldn't throw stones!", "s":  "Emma"},
+     {"x":  "وَاللَّه شاطْرة! شُفْتي؟ أَنا عَلَّمْتِك. أَنا كُنْت أَعَزّ صاحِب لَلشّوفير، وِالشَّرايِط كُلّْها مِن راسي.", "tr":  "walla shāṭra! shufti? ana ʕallamtik. ana kunt aʕazz ṣāḥib lash-shōfēr, w-ish-sharāyiṭ kullha min rāsi.", "en":  "Well done! See? I taught you. I was the driver's best friend, and the tapes were all my idea.", "s":  "Abu Munīr"},
+     {"x":  "وْأَنا اللّي قُلْت لَنَبيل يْسَجِّل الرُّكّاب.", "tr":  "w-ʔana illi ʔult la-Nabīl ysajjil ir-rukkāb.", "en":  "And I was the one who told Nabīl to record the passengers.", "s":  "Abu Munīr"}
+    ],
+    [
+     {"x":  "مَعْنا مُسْتَمْعة تانْية. تْفَضَّلي، إِنْتي عَالْهَوَا.", "tr":  "maʕna mustamʕa tānye. tfaḍḍali, inti ʕal-hawa.", "en":  "We have another listener. Go ahead, you're on air.", "s":  "Manār"},
+     {"x":  "مَسا الْخير. بِدّي أَحْكي مَع أَبو مُنير بَسّ.", "tr":  "masa il-khēr. biddi aḥki maʕ Abu Munīr bass.", "en":  "Good evening. I only want to talk to Abu Munīr.", "s":  "Listener in a car"},
+     {"x":  "أَهْلا فيكي. مُمْكِن نِعْرِف اسْمِك؟", "tr":  "ahla fīki. mumkin niʕrif ismik?", "en":  "Welcome. May we know your name?", "s":  "Manār"},
+     {"x":  "بَعْدين، بَعْدين.", "tr":  "baʕdēn, baʕdēn.", "en":  "Later, later.", "s":  "Listener in a car"},
+     {"x":  "يا أَبو مُنير، الْحَكي مِش مِتْل الشّوف. إِنْتَ بِتِحْكي كْتير. تَعال عَالِاسْتودْيو، وْخَلّينا نْشوفَك.", "tr":  "yā Abu Munīr, il-ḥaki mish mitl ish-shōf. inta bitiḥki ktīr. taʕāl ʕal-istūdyo, w-khallīna nshūfak.", "en":  "Abu Munīr, seeing is believing. You talk a lot. Come to the studio and let us see you.", "s":  "Listener in a car"},
+     {"x":  "ها! اللّي بيتُه مِن قِزاز ما بِرْمي النّاس بِالطّوب. إِنْتي كَمان بِتِحْكي مِن سَيّارة، وِاسْمِك ما قُلْتيه.", "tr":  "ha! illi bēto min ʔizāz mā birmi in-nās biṭ-ṭūb. inti kamān bitiḥki min sayyāra, w-ismik mā ʔultīh.", "en":  "Ha! People in glass houses shouldn't throw stones. You're talking from a car too, and you haven't said your name.", "s":  "Abu Munīr"},
+     {"x":  "اسْتَنّوا، اسْتَنّوا! شو يَعْني قِزاز؟", "tr":  "istannu, istannu! shū yaʕni ʔizāz?", "en":  "Wait, wait! What does ʔizāz mean?", "s":  "Emma"},
+     {"x":  "بَعْدين يا إيمّا، اكْتْبي بَسّ!", "tr":  "baʕdēn yā Ēmma, iktbi bass!", "en":  "Later, Emma, just write!", "s":  "Manār"},
+     {"x":  "فَتَحْنالُه، دَخَل بِحْمارُه. فَتَحْنالَك الْخَطّ دَقيقة، وْأَخَدْت الْفَقْرة كُلّْها.", "tr":  "fataḥnālo, dakhal bi-ḥmāro. fataḥnālak il-khaṭṭ daʔīʔa, w-ʔakhadt il-faʔra kullha.", "en":  "Give him an inch and he takes a mile. We opened the line for you for a minute, and you took the whole segment.", "s":  "Listener in a car"},
+     {"x":  "يا سِتّي، هاي زوبَعة في فِنْجان!", "tr":  "yā sitti, hāy zōbaʕa fi finjān!", "en":  "Madam, this is a storm in a teacup!", "s":  "Abu Munīr"},
+     {"x":  "وْغاب الْقُطّ، إِلْعَب يا فار: الشّوفير مِش عَالْخَطّ، وْإِنْتَ بِتِلْعَب.", "tr":  "w-ghāb il-ʔuṭṭ, ilʕab yā fār: ish-shōfēr mish ʕal-khaṭṭ, w-ʔinta bitilʕab.", "en":  "And when the cat's away, the mice will play: the driver isn't on the line, and you're playing.", "s":  "Listener in a car"}
+    ],
+    [
+     {"x":  "إِنْتي مين عَلَّمِك هَالْأَمْتال؟", "tr":  "inti mīn ʕallamik hal-ʔamtāl?", "en":  "Who taught you these proverbs?", "s":  "Abu Munīr"},
+     {"x":  "سِتّي، اللَّه يِرْحَمْها. وْإِنْتَ مين عَلَّمَك؟", "tr":  "sitti, alla yirḥamha. w-ʔinta mīn ʕallamak?", "en":  "My grandmother, God rest her. And who taught you?", "s":  "Listener in a car"},
+     {"x":  "أَنا؟ أَنا عَلَّمْت الْكُلّ!", "tr":  "ana? ana ʕallamt il-kull!", "en":  "Me? I taught everyone!", "s":  "Abu Munīr"},
+     {"x":  "أَكيد، عَلَّمْتْهُم الْحَكي!", "tr":  "akīd, ʕallamthum il-ḥaki!", "en":  "Sure, you taught them talk!", "s":  "Listener in a car"},
+     {"x":  "يا جَماعة، أَنا رَح أَبْكي مِن الضِّحْك.", "tr":  "yā jamāʕa, ana raḥ abki min iḍ-ḍiḥk.", "en":  "Everyone, I'm going to cry laughing.", "s":  "Manār"},
+     {"x":  "وَاللَّه ما حَدا غَلَبْني بِالْأَمْتال قَبْل الْيوم. مين إِنْتي؟", "tr":  "walla mā ḥada ghalabni bil-ʔamtāl ʔabl il-yōm. mīn inti?", "en":  "Honestly, nobody has ever beaten me at proverbs before today. Who are you?", "s":  "Abu Munīr"},
+     {"x":  "مِش مُهِمّ مين أَنا. أَنا قاعْدة بِسَيّارة واقْفة جَنْب بَوّابة خَضْرا، وِالرّادْيو عالي.", "tr":  "mish muhimm mīn ana. ana ʔāʕde bi-sayyāra wāʔfe janb bawwābe khaḍra, w-ir-rādyo ʕāli.", "en":  "Never mind who I am. I'm sitting in a car parked by a green gate, with the radio up loud.", "s":  "Listener in a car"},
+     {"x":  "وْجَنْبي واحَد بِعْرِف خَطّ سَبْعة أَحْسَن مِنَّك وْمِنّي. يَعْطيكي الْعافْية يا مَنار.", "tr":  "w-janbi wāḥad biʕrif khaṭṭ sabʕa aḥsan minnak w-minni. yaʕṭīki il-ʕāfye yā Manār.", "en":  "And next to me is someone who knows line 7 better than you and me. Thank you, Manār.", "s":  "Listener in a car"},
+     {"x":  "إِذا رِجْعَت هَالسِّتّ، أَنا ما بَحْكي!", "tr":  "iza rijʕat has-sitt, ana mā baḥki!", "en":  "If this lady comes back, I'm not talking!", "s":  "Abu Munīr"},
+     {"x":  "مَنار... أَنا كَتَبْت أَرْبَع أَمْتال، وْما فْهِمْت وَلا واحَد.", "tr":  "Manār... ana katabt arbaʕ amtāl, w-mā fhimt wala wāḥad.", "en":  "Manār... I wrote down four proverbs, and I didn't understand a single one.", "s":  "Emma"},
+     {"x":  "يا بِنْتي، الْواجِب الْجاي: افْهَمي الْأَرْبَعة!", "tr":  "yā binti, il-wājib il-jāy: ifhami il-ʔarbaʕa!", "en":  "My girl, next homework: understand the four!", "s":  "Abu Munīr"},
+     {"x":  "وَلا يْهِمِّك يا إيمّا. الْأُسْبوع الْجاي أَبو مُنير بِفَهِّمْنا كُلّ مَتَل.", "tr":  "wala yhimmik yā Ēmma. il-ʔusbūʕ il-jāy Abu Munīr bifahhimna kull matal.", "en":  "Never mind, Emma. Next week Abu Munīr will explain every proverb to us.", "s":  "Manār"}
+    ]
+   ],
+   "gloss": [
+    {"x":  "أَعَزّ صاحِب", "tr":  "aʕazz ṣāḥib", "en":  "best friend, dearest friend"},
+    {"x":  "مِن راسي", "tr":  "min rāsi", "en":  "my idea (word for word: from my head)"},
+    {"x":  "يا سِتّي", "tr":  "yā sitti", "en":  "here: madam (to a woman you don't know)"},
+    {"x":  "الضِّحْك", "tr":  "iḍ-ḍiḥk", "en":  "laughing, laughter"},
+    {"x":  "هَالسِّتّ", "tr":  "has-sitt", "en":  "this lady"},
+    {"x":  "وَلا يْهِمِّك", "tr":  "wala yhimmik", "en":  "never mind, don't worry (to a woman)"}
+   ],
+   "questions": [
+    {"q":  "شو قال أَبو مُنير عَن حالُه؟", "qTr":  "shū ʔāl Abu Munīr ʕan ḥālo?", "en":  "What did Abu Munīr say about himself?", "options": ["إِنُّه كان شوفير الْباص", "إِنُّه كان أَعَزّ صاحِب لَلشّوفير وِالشَّرايِط مِن راسُه", "إِنُّه ما بِعْرِف الْأَمْتال"], "optionsTr": ["inno kān shōfēr il-bāṣ", "inno kān aʕazz ṣāḥib lash-shōfēr w-ish-sharāyiṭ min rāso", "inno mā biʕrif il-ʔamtāl"], "optionsEn": ["that he was the bus driver", "that he was the driver's best friend and the tapes were his idea", "that he doesn't know proverbs"], "answer": 1},
+    {"q":  "ليش قالَتِلُّه الْمُسْتَمْعة «الْحَكي مِش مِتْل الشّوف»؟", "qTr":  "lēsh ʔālatillo il-mustamʕa «il-ḥaki mish mitl ish-shōf»?", "en":  "Why did the listener tell him «seeing is believing»?", "options": ["لَأِنُّه بِحْكي كْتير، وْبِدّْها تْشوفُه بِالِاسْتودْيو", "لَأِنُّه ما بِشوف مْنيح", "لَأِنُّه غِلِط بِالْمَتَل"], "optionsTr": ["laʔinno biḥki ktīr, w-biddha tshūfo bil-istūdyo", "laʔinno mā bishūf mnīḥ", "laʔinno ghiliṭ bil-matal"], "optionsEn": ["because he talks a lot, and she wants to see him in the studio", "because he can't see well", "because he got the proverb wrong"], "answer": 0},
+    {"q":  "كيف رَدّ عَليها أَبو مُنير؟", "qTr":  "kīf radd ʕalēha Abu Munīr?", "en":  "How did Abu Munīr answer her?", "options": ["قال إِنُّه جاي عَالِاسْتودْيو", "قال إِنّْها كَمان ما قالَت اسْمْها", "سِكِت"], "optionsTr": ["ʔāl inno jāy ʕal-istūdyo", "ʔāl innha kamān mā ʔālat ismha", "sikit"], "optionsEn": ["he said he was coming to the studio", "he said she hadn't given her name either", "he said nothing"], "answer": 1},
+    {"q":  "شو قَصْدْها لَمّا قالَت «فَتَحْنالُه، دَخَل بِحْمارُه»؟", "qTr":  "shū ʔaṣdha lamma ʔālat «fataḥnālo, dakhal bi-ḥmāro»?", "en":  "What did she mean by «fataḥnālo, dakhal bi-ḥmāro»?", "options": ["إِنُّه إِجا عَالِاسْتودْيو بِحْمار", "إِنُّه أَخَد الْفَقْرة كُلّْها بَعْد ما فَتَحولُه الْخَطّ دَقيقة", "إِنُّه الْخَطّ كان مْسَكَّر"], "optionsTr": ["inno ija ʕal-istūdyo bi-ḥmār", "inno akhad il-faʔra kullha baʕd ma fataḥūlo il-khaṭṭ daʔīʔa", "inno il-khaṭṭ kān msakkar"], "optionsEn": ["that he came to the studio on a donkey", "that he took the whole segment after they opened the line for him for a minute", "that the line was closed"], "answer": 1},
+    {"q":  "مين الْمُسْتَمْعة، وْمِن وين كانَت تْرِنّ؟", "qTr":  "mīn il-mustamʕa, w-min wēn kānat trinn?", "en":  "Who is the listener, and where was she ringing from?", "options": ["إِمّ حُسام، مِن بيتْها", "إِمّ طارِق، مِن سَيّارِة أَبو طارِق جَنْب بَوّابِة الْمَحَطّة", "مُنى، مِن الْعِيادة"], "optionsTr": ["Imm Ḥusām, min bētha", "Imm Ṭāriʔ, min sayyārit Abu Ṭāriʔ janb bawwābit il-maḥaṭṭa", "Mona, min il-ʕiyāde"], "optionsEn": ["Imm Ḥusām, from her home", "Umm Ṭāriq, from Abu Ṭāriq's car by the station's gate", "Mona, from the clinic"], "answer": 1},
+    {"q":  "شو قال أَبو مُنير بِالْآخِر؟", "qTr":  "shū ʔāl Abu Munīr bil-ʔākhir?", "en":  "What did Abu Munīr say at the end?", "options": ["إِنُّه بِدُّه يِتْعَرَّف عَليها", "إِنُّه إِذا رِجْعَت هَالسِّتّ، ما بِحْكي", "إِنُّه رَح يِبْعَت فويْس"], "optionsTr": ["inno biddo yitʕarraf ʕalēha", "inno iza rijʕat has-sitt, mā biḥki", "inno raḥ yibʕat fōys"], "optionsEn": ["that he wants to meet her", "that if this lady comes back, he won't talk", "that he will send a voice note"], "answer": 1}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-03-d",
+   "title": "Proverbs and idioms",
+   "lines": [
+    {"x":  "طَنْجَرة وْلَقَت غَطاها، قالَت سِتّي عَن سيدي.", "tr":  "ṭanjara w-laʔat ghaṭāha, ʔālat sitti ʕan sīdi.", "en":  "A pot that found its lid, my grandmother said of my grandfather."},
+    {"x":  "كُلّ هَالْحَكي عَلى رِسالة؟ هاي زوبَعة في فِنْجان.", "tr":  "kull hal-ḥaki ʕala risāle? hāy zōbaʕa fi finjān.", "en":  "All this talk over a message? This is a storm in a teacup."},
+    {"x":  "ما بَصَدِّق، الْحَكي مِش مِتْل الشّوف.", "tr":  "mā baṣaddiʔ, il-ḥaki mish mitl ish-shōf.", "en":  "I don't believe it; seeing is believing."},
+    {"x":  "جيت عَالْوَجَع يا عَمّو، تْفَضَّل.", "tr":  "jīt ʕal-wajaʕ yā ʕammo, tfaḍḍal.", "en":  "You came at just the right moment, sir, come in."},
+    {"x":  "لَمّا الْكُلّ كانوا ضِدّي، أَخوي وَقَّف في صَفّي.", "tr":  "lamma il-kull kānu ḍiddi, akhūy waʔʔaf fi ṣaffi.", "en":  "When everyone was against me, my brother took my side."},
+    {"x":  "بَلا طول سيرة، رْجِعْنا عَالْبيت بَعْد نُصّ اللّيل.", "tr":  "bala ṭūl sīre, rjiʕna ʕal-bēt baʕd nuṣṣ il-lēl.", "en":  "To cut a long story short, we got home after midnight."},
+    {"x":  "شو ما صار، رَح أَكَمِّل الْبَرْنامِج.", "tr":  "shū ma ṣār, raḥ akammil il-barnāmij.", "en":  "Whatever happens, I'll carry on with the programme."},
+    {"x":  "قَدّيش ما حاوَلْت، ضَلَّت الْأَمْتال صَعْبة عَلَيّ.", "tr":  "ʔaddēsh ma ḥāwalt, ḍallat il-ʔamtāl ṣaʕbe ʕalayy.", "en":  "However much I tried, the proverbs stayed hard for me."},
+    {"x":  "مين ما كان الْمُسْتَمِع، بِنْفْتَحْلُه الْخَطّ.", "tr":  "mīn ma kān il-mustamiʕ, binftaḥlo il-khaṭṭ.", "en":  "Whoever the listener is, we open the line for him."},
+    {"x":  "زَيّ ما بِقولوا، غاب الْقُطّ، إِلْعَب يا فار.", "tr":  "zayy ma biʔūlu, ghāb il-ʔuṭṭ, ilʕab yā fār.", "en":  "As they say, when the cat's away, the mice will play."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-03-tr",
+   "title": "A message to Jūd",
+   "intro": "Emma writes to Jūd, who has just rung her after the programme.",
+   "lines": [
+    {"en":  "Speak of the devil: we were just talking about you.", "x":  "ابْن الْحَلال عِنْد ذِكْرُه بِبان: هَسّا كُنّا نِحْكي عَنِّك.", "tr":  "ibn il-ḥalāl ʕind zikro bibān: hassa kunna niḥki ʕannik.", "alts": ["ذَكَرْنا الْقُطّ إِجا يْنُطّ: هَسّا كُنّا نِحْكي عَنِّك.", "ابْن الْحَلال عِنْد ذِكْرُه بِبان، كُنّا هَسّا نِحْكي عَنِّك."], "altsTr": ["zakarna il-ʔuṭṭ ija ynuṭṭ: hassa kunna niḥki ʕannik.", "ibn il-ḥalāl ʕind zikro bibān, kunna hassa niḥki ʕannik."]},
+    {"en":  "And you came at exactly the right moment.", "x":  "وْجيتي عَالْوَجَع.", "tr":  "w-jīti ʕal-wajaʕ.", "alts": ["وْإِنْتي جيتي عَالْوَجَع."], "altsTr": ["w-ʔinti jīti ʕal-wajaʕ."]},
+    {"en":  "My grandmother has a proverb for everything.", "x":  "سِتّي عِنْدْها مَتَل لَكُلّ إِشي.", "tr":  "sitti ʕindha matal la-kull ishi.", "alts": ["سِتّي إِلْها مَتَل لَكُلّ إِشي."], "altsTr": ["sitti ilha matal la-kull ishi."]},
+    {"en":  "She says talk isn't like seeing.", "x":  "بِتْقول الْحَكي مِش مِتْل الشّوف.", "tr":  "bitʔūl il-ḥaki mish mitl ish-shōf.", "alts": ["بِتْقول إِنُّه الْحَكي مِش مِتْل الشّوف."], "altsTr": ["bitʔūl inno il-ḥaki mish mitl ish-shōf."]},
+    {"en":  "Whatever happens, don't lose heart.", "x":  "شو ما صار، لا تِنْهِزِمي.", "tr":  "shū ma ṣār, la tinhizimi.", "alts": ["شو ما صار لا تِنْهِزِمي."], "altsTr": ["shū ma ṣār la tinhizimi."]},
+    {"en":  "To cut a long story short, he tried to help and made it worse.", "x":  "بَلا طول سيرة، حاوَل يْساعِد، إِجا يْكَحِّلْها عَماها.", "tr":  "bala ṭūl sīre, ḥāwal ysāʕid, ija ykaḥḥilha ʕamāha.", "alts": ["بَلا طول سيرة، إِجا يْكَحِّلْها عَماها."], "altsTr": ["bala ṭūl sīre, ija ykaḥḥilha ʕamāha."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-03-b",
+   "title": "A comment under the duel",
+   "sents": [
+    {"x":  "أَنا مِن زَمان بَسْمَع خَطّ سَبْعة، بَسّ هاي أَوَّل مَرّة بَكْتِب.", "tr":  "ana min zamān basmaʕ khaṭṭ sabʕa, bass hāy awwal marra baktib.", "en":  "I've listened to Line 7 for a long time, but this is the first time I've written."},
+    {"x":  "سِتّي، اللَّه يِرْحَمْها، كان عِنْدْها مَتَل لَكُلّ إِشي.", "tr":  "sitti, alla yirḥamha, kān ʕindha matal la-kull ishi.", "en":  "My grandmother, God rest her, had a proverb for everything."},
+    {"x":  "وْكانَت تْقول عَن سيدي: طَنْجَرة وْلَقَت غَطاها.", "tr":  "w-kānat tʔūl ʕan sīdi: ṭanjara w-laʔat ghaṭāha.", "en":  "And she used to say of my grandfather: a pot that found its lid."},
+    {"x":  "سيدي كان يِضْحَك وْيْقول: وْأَنا الْغَطا؟", "tr":  "sīdi kān yiḍḥak w-yʔūl: w-ʔana il-ghaṭa?", "en":  "My grandfather used to laugh and say: and I'm the lid?"},
+    {"x":  "عاشوا مَع بَعْض خَمْسين سَنة، وْعُمْرْهُم ما تِعْبوا مِن الْحَكي.", "tr":  "ʕāshu maʕ baʕḍ khamsīn sane, w-ʕumrhum mā tiʕbu min il-ḥaki.", "en":  "They lived together for fifty years, and never got tired of talking."},
+    {"x":  "لَمّا سْمِعْت الْمُسْتَمْعة اللّي بِالسَّيّارة مْبارِح، تْذَكَّرْت سِتّي.", "tr":  "lamma smiʕt il-mustamʕa illi bis-sayyāra mbāriḥ, tzakkart sitti.", "en":  "When I heard the listener in the car last night, I remembered my grandmother."},
+    {"x":  "نَفْس الصّوت الْهادي، وْنَفْس الضِّحْكة قَبْل كُلّ مَتَل.", "tr":  "nafs iṣ-ṣōt il-hādi, w-nafs iḍ-ḍiḥke ʔabl kull matal.", "en":  "The same calm voice, and the same laugh before every proverb."},
+    {"x":  "مين ما كانَت الْمُسْتَمْعة، هِيِّ اللّي فازَت، وْأَبو مُنير بِعْرِف.", "tr":  "mīn ma kānat il-mustamʕa, hiyye illi fāzat, w-ʔAbu Munīr biʕrif.", "en":  "Whoever the listener is, she won, and Abu Munīr knows it."},
+    {"x":  "يا مَنار، رَجِّعوها الْخَميس الْجاي، اللَّه يْخَلّيكي.", "tr":  "yā Manār, rajjiʕūha il-khamīs il-jāy, alla ykhallīki.", "en":  "Manār, bring her back next Thursday, please."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-03-sc",
+   "title": "The proverb of the week",
+   "speaker": "Abu Munīr",
+   "brief": "You are Emma, live in your segment. Abu Munīr is on the line, as every Thursday: seventy four, loud and delighted with himself. Talk to him as to an older man (inta, yā ʕammo); he calls you yā binti. Ask, explain in your own words, and take his corrections with a smile.",
+   "turns": [
+    {
+     "npc": "مَسا الْخير يا بِنْتي! الْيوم جِبْتْلِك مَتَل جْديد: إِجا يْكَحِّلْها عَماها.",
+     "npcEn": "Good evening, my girl! Today I've brought you a new one: he went to put kohl on her eyes and blinded her.",
+     "tr": "masa il-khēr yā binti! il-yōm jibtlik matal jdīd: ija ykaḥḥilha ʕamāha.",
+     "intent": "Greet him politely and ask what it means.",
+     "accept": ["مَسا النّور يا عَمّو! شو يَعْني هَالْمَتَل؟", "أَهْلين يا عَمّو. شو الْمَقْصود فيه؟"],
+     "acceptTr": ["masa in-nūr yā ʕammo! shū yaʕni hal-matal?", "ahlēn yā ʕammo. shū il-maʔṣūd fīh?"],
+     "require": [
+      {"label":  "address: yā ʕammo, ḥaḍirtak", "type":  "contains", "any": ["عمو", "حضرتك"]},
+      {"label":  "asking: shū yaʕni, shū il-maʔṣūd", "type":  "contains", "any": ["شو يعني", "المقصود", "شو معناه"]}
+     ],
+     "free": true
+    },
+    {
+     "npc": "يَعْني حَدا بِدُّه يْساعِد، وْبِخَرِّب الشَّغْلة أَكْتَر. هَسّا إِنْتي: شو يَعْني «إِجا عَالْوَجَع»؟",
+     "npcEn": "It means someone wants to help, and makes things worse. Now you: what does «ija ʕal-wajaʕ» mean?",
+     "tr": "yaʕni ḥada biddo ysāʕid, w-bikharrib ish-shaghle aktar. hassa inti: shū yaʕni «ija ʕal-wajaʕ»?",
+     "intent": "Explain it in your own words, with il-maʔṣūd inno or yaʕni.",
+     "accept": ["الْمَقْصود إِنُّه حَدا إِجا بِالْوَقْت الْمَزْبوط، لَمّا كُنّا بِحاجة إِلُه.", "يَعْني إِجا بِالْوَقْت الْمَزْبوط يا عَمّو."],
+     "acceptTr": ["il-maʔṣūd inno ḥada ija bil-waʔt il-mazbūṭ, lamma kunna bi-ḥāje ilo.", "yaʕni ija bil-waʔt il-mazbūṭ yā ʕammo."],
+     "require": [
+      {"label":  "explaining: il-maʔṣūd inno, yaʕni", "type":  "contains", "any": ["المقصود", "يعني"]},
+      {"label":  "the right time: il-waʔt", "type":  "contains", "any": ["الوقت", "وقت", "بالوقت"]}
+     ],
+     "free": true
+    },
+    {
+     "npc": "شاطْرة! بَسّ اسْتَنّي: قَبْل شْوَيّ قُلْتي عَالْهَوَا «غاب الْبِسّة، إِلْعَب يا فار». الْبِسّة؟! يا بِنْتي، الْقُطّ!",
+     "npcEn": "Well done! But wait: a minute ago you said on air «ghāb il-bisse, ilʕab yā fār». The bisse?! My girl, il-ʔuṭṭ!",
+     "tr": "shāṭra! bass istanni: ʔabl shwayy ʔulti ʕal-hawa «ghāb il-bisse, ilʕab yā fār». il-bisse?! yā binti, il-ʔuṭṭ!",
+     "intent": "Thank him and say the proverb back, whole and right.",
+     "accept": ["مَعَك حَقّ يا عَمّو، شُكْرا. غاب الْقُطّ، إِلْعَب يا فار.", "شُكْرا يا عَمّو! غاب الْقُطّ، إِلْعَب يا فار. الْقُطّ، مِش الْبِسّة."],
+     "acceptTr": ["maʕak ḥaʔʔ yā ʕammo, shukran. ghāb il-ʔuṭṭ, ilʕab yā fār.", "shukran yā ʕammo! ghāb il-ʔuṭṭ, ilʕab yā fār. il-ʔuṭṭ, mish il-bisse."],
+     "require": [
+      {"label":  "thanks: shukran, maʕak ḥaʔʔ", "type":  "contains", "any": ["شكرا", "يسلموا", "معك حق"]},
+      {"label":  "the proverb whole: ghāb il-ʔuṭṭ, ilʕab yā fār", "type":  "contains", "any": ["غاب القط"]}
+     ],
+     "free": true
+    },
+    {
+     "npc": "هيك! هَسّا اسْتَعْمْليه بِجُمْلة، عَن الْبَرْنامِج إِذا بِتِقْدَري.",
+     "npcEn": "That's it! Now use it in a sentence, about the programme if you can.",
+     "tr": "hēk! hassa istaʕmlīh bi-jumle, ʕan il-barnāmij iza bitiʔdari.",
+     "intent": "Use the proverb in a sentence about the programme.",
+     "accept": ["لَمّا مَنار بِتْروح، الْفَريق كُلُّه بِلْعَب: غاب الْقُطّ، إِلْعَب يا فار!", "طارِق مِش بِالِاسْتودْيو الْيوم، وْزَيّ ما بِقولوا: غاب الْقُطّ، إِلْعَب يا فار."],
+     "acceptTr": ["lamma Manār bitrūḥ, il-farīʔ kullo bilʕab: ghāb il-ʔuṭṭ, ilʕab yā fār!", "Ṭāriʔ mish bil-istūdyo il-yōm, w-zayy ma biʔūlu: ghāb il-ʔuṭṭ, ilʕab yā fār."],
+     "require": [
+      {"label":  "the proverb: ghāb il-ʔuṭṭ", "type":  "contains", "any": ["غاب القط"]}
+     ],
+     "free": true
+    },
+    {
+     "npc": "هَهَهَ، مَنار رَح تِزْعَل! بَسّ قوليلي: ليش بِتْحِبّي الْأَمْتال هَالْقَدّ؟",
+     "npcEn": "Ha, Manār will be cross! But tell me: why do you like proverbs so much?",
+     "tr": "hahaha, Manār raḥ tizʕal! bass ʔūlīli: lēsh bitḥibbi il-ʔamtāl hal-ʔadd?",
+     "intent": "Answer him with one -ever word.",
+     "accept": ["لَأِنُّه وين ما رُحْت بِعَمّان، النّاس بِحْكوا أَمْتال، وْبِدّي أَفْهَمْهُم.", "لَأِنُّه شو ما صار، في مَتَل إِلُه."],
+     "acceptTr": ["laʔinno wēn ma ruḥt bi-ʕammān, in-nās biḥku amtāl, w-biddi afhamhum.", "laʔinno shū ma ṣār, fī matal ilo."],
+     "require": [
+      {"label":  "an -ever word: wēn ma, shū ma, mīn ma, ʔaddēsh ma", "type":  "contains", "any": ["شو ما", "وين ما", "مين ما", "قديش ما", "كيف ما", "إيمتى ما"]}
+     ],
+     "free": true
+    },
+    {
+     "npc": "حِلو! إِلِك واجِب لَلْخَميس الْجاي: مَتَل إِنْجْليزي، بَسّ مِش حَرْفِيّا. بِدّي الْمَقْصود.",
+     "npcEn": "Nice! You've got homework for next Thursday: an English proverb, but not word for word. I want what it means.",
+     "tr": "ḥilu! ilik wājib lal-khamīs il-jāy: matal inglīzi, bass mish ḥarfiyyan. biddi il-maʔṣūd.",
+     "intent": "Promise him, and say it won't be word for word.",
+     "accept": ["أَكيد يا عَمّو، بَوْعِدَك. رَح أَقُلَّك الْمَقْصود، مِش حَرْفِيّا.", "ماشي يا عَمّو، بَوْعِدَك: الْمَقْصود بَسّ، مِش حَرْفِيّا."],
+     "acceptTr": ["akīd yā ʕammo, bawʕidak. raḥ aʔullak il-maʔṣūd, mish ḥarfiyyan.", "māshi yā ʕammo, bawʕidak: il-maʔṣūd bass, mish ḥarfiyyan."],
+     "require": [
+      {"label":  "a promise: bawʕidak, akīd, māshi", "type":  "contains", "any": ["بوعدك", "أكيد", "ماشي"]},
+      {"label":  "not word for word: mish ḥarfiyyan, il-maʔṣūd", "type":  "contains", "any": ["حرفيا", "المقصود"]}
+     ],
+     "free": true
+    },
+    {
+     "npc": "يَلّا يا بِنْتي، اللَّه مَعِك. وْسَلِّميلي عَلى أَبو طارِق.",
+     "npcEn": "Right, my girl, goodbye. And give my regards to Abu Ṭāriq.",
+     "tr": "yalla yā binti, alla maʕik. w-sallimīli ʕala Abu Ṭāriʔ.",
+     "intent": "Say goodbye, and invite him to the studio.",
+     "accept": ["مَع السَّلامة يا عَمّو، وْنِسْتَنّاك بِالِاسْتودْيو!", "مَع السَّلامة يا عَمّو. إيمْتى ما بِدَّك، الِاسْتودْيو مَفْتوح إِلَك."],
+     "acceptTr": ["maʕ is-salāme yā ʕammo, w-nistannāk bil-istūdyo!", "maʕ is-salāme yā ʕammo. ēmta ma biddak, il-istūdyo maftūḥ ilak."],
+     "require": [
+      {"label":  "goodbye: maʕ is-salāme, alla ysallmak", "type":  "contains", "any": ["مَع السَّلامة", "اللَّه يْسَلّْمَك"]},
+      {"label":  "the studio: il-istūdyo", "type":  "contains", "any": ["الاستوديو", "بالاستوديو"]}
+     ],
+     "free": true
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-03-k",
+   "title": "Sayings",
+   "brief": "Answer Hāla and Jūd about yourself, explain two proverbs for Manār and give her a short talk, do the role play with Abu Ḥusām, tell Jūd a story, then argue with Ṭāriq. Answer in Ammani, four or five sentences each, more for the talk and the argument.",
+   "prompts": [
+    {
+     "x": "شو الْمَتَل اللّي بِتْقوليه أَكْتَر إِشي بِلُغْتِك؟ وْإيمْتى؟",
+     "tr": "shū il-matal illi bitʔūlīh aktar ishi bi-lughtik? w-ʔēmta?",
+     "en": "Which proverb from your language do you say most? And when? (to a woman)",
+     "s": "Hāla",
+     "hints": ["بِلُغْتي في مَتَل ...", "حَرْفِيّا يَعْني ...", "بَسّ الْمَقْصود إِنُّه ...", "بَقولُه لَمّا ..."],
+     "hintsTr": ["bi-lughti fī matal ...", "ḥarfiyyan yaʕni ...", "bass il-maʔṣūd inno ...", "baʔūlo lamma ..."],
+     "model": [
+      {"x":  "بِلُغْتي في مَتَل: ما في إِشي بِبَلاش. الْمَقْصود إِنُّه إِذا حَدا عَطاك إِشي بِبَلاش، اسْأَل حالَك ليش. بَقولُه لَمّا بَشوف إِعْلان بِقول «بِبَلاش».", "tr":  "bi-lughti fī matal: mā fī ishi bi-balāsh. il-maʔṣūd inno iza ḥada ʕaṭāk ishi bi-balāsh, isʔal ḥālak lēsh. baʔūlo lamma bashūf iʕlān biʔūl «bi-balāsh».", "en":  "In my language there's a proverb: nothing is free. What is meant is that if someone gives you something for nothing, ask yourself why. I say it when I see an advert that says «free»."}
+     ]
+    },
+    {
+     "x": "في حَدا بِعيلْتِك كان يِحْكي بِالْأَمْتال؟",
+     "tr": "fī ḥada bi-ʕēltik kān yiḥki bil-ʔamtāl?",
+     "en": "Did anyone in your family speak in proverbs? (to a woman)",
+     "s": "Jūd",
+     "hints": ["سِتّي كانَت تْقول ...", "كان عِنْدُه مَتَل لَكُلّ إِشي", "أَنا كُنْت ...", "هَسّا ..."],
+     "hintsTr": ["sitti kānat tʔūl ...", "kān ʕindo matal la-kull ishi", "ana kunt ...", "hassa ..."],
+     "model": [
+      {"x":  "آ، سِتّي. كان عِنْدْها مَتَل لَكُلّ إِشي، زَيّ أَبو مُنير تَمام. أَنا كُنْت أَضْحَك عَليها، بَسّ هَسّا لَمّا بِصير إِشي صَعْب، بَسْمَع صوتْها.", "tr":  "ā, sitti. kān ʕindha matal la-kull ishi, zayy Abu Munīr tamām. ana kunt aḍḥak ʕalēha, bass hassa lamma biṣīr ishi ṣaʕb, basmaʕ ṣōtha.", "en":  "Yes, my grandmother. She had a proverb for everything, exactly like Abu Munīr. I used to laugh at her, but now when something hard happens, I hear her voice."}
+     ]
+    },
+    {
+     "x": "فَهِّميني مَتَلين مِن الْأَمْتال اللّي تْعَلَّمْتيهُم، وْقوليلي إيمْتى بِتْقوليهُم.",
+     "tr": "fahhimīni matalēn min il-ʔamtāl illi tʕallamtīhum, w-ʔūlīli ēmta bitʔūlīhum.",
+     "en": "Explain two of the unit's proverbs to me, and tell me when you would use each. (to a woman)",
+     "s": "Manār",
+     "hints": ["أَوَّل مَتَل ...", "حَرْفِيّا يَعْني ...", "بَسّ الْمَقْصود إِنُّه ...", "بَقولُه لَمّا ..."],
+     "hintsTr": ["awwal matal ...", "ḥarfiyyan yaʕni ...", "bass il-maʔṣūd inno ...", "baʔūlo lamma ..."],
+     "model": [
+      {"x":  "أَوَّل مَتَل: إِذا كِتْروا الطَّبّاخين، بِتِنْحَرِق الطَّبْخة. الْمَقْصود إِنُّه إِذا كُلّ واحَد بِقول إِشي، الشُّغْل ما بِمْشي؛ بَقولُه بِالشُّغْل. تاني مَتَل: زوبَعة في فِنْجان، يَعْني النّاس كَبَّروا إِشي زْغير؛ بَقولُه لَمّا حَدا بِزْعَل عَلى إِشي زْغير.", "tr":  "awwal matal: iza kitru iṭ-ṭabbākhīn, bitinḥariʔ iṭ-ṭabkha. il-maʔṣūd inno iza kull wāḥad biʔūl ishi, ish-shughl mā bimshi; baʔūlo bish-shughl. tāni matal: zōbaʕa fi finjān, yaʕni in-nās kabbaru ishi zghīr; baʔūlo lamma ḥada bizʕal ʕala ishi zghīr.", "en":  "First proverb: too many cooks spoil the broth. What is meant is that if everyone says something different, the work doesn't get done; I say it at work. Second: a storm in a teacup, that is, people have blown up something small; I say it when someone gets upset over something small."}
+     ]
+    },
+    {
+     "x": "ليش الْكْبار بِقولوا أَمْتال أَكْتَر مِن الشَّباب؟ احْكيلْنا شْوَيّ.",
+     "tr": "lēsh il-kbār biʔūlu amtāl aktar min ish-shabāb? iḥkīlna shwayy.",
+     "en": "Monologue: why do older people use proverbs more than young people? Give reasons. (to a woman)",
+     "s": "Manār",
+     "hints": ["أَوَّل إِشي ...", "تاني إِشي ...", "مَع إِنُّه ...", "عَلى رَأْيي ..."],
+     "hintsTr": ["awwal ishi ...", "tāni ishi ...", "maʕ inno ...", "ʕala raʔyi ..."],
+     "model": [
+      {"x":  "عَلى رَأْيي في سَبَبين. أَوَّل إِشي، الْكْبار سِمْعوا الْأَمْتال مِن أَهْلْهُم، وْكانوا يُقْعُدوا مَع بَعْض وْيِحْكوا ساعات. تاني إِشي، الْمَتَل بِقول بِكِلْمْتين إِشي بِدُّه جُمْلة طَويلة، وِالْكْبار بِحِبّوا الْكَلام الْقَصير اللّي فيه حِكْمة. بَسّ شو ما صار، لَمّا الشَّبّ بِكْبَر، بِصير يْقول أَمْتال أَبوه.", "tr":  "ʕala raʔyi fī sababēn. awwal ishi, il-kbār simʕu il-ʔamtāl min ahlhum, w-kānu yuʔʕudu maʕ baʕḍ w-yiḥku sāʕāt. tāni ishi, il-matal biʔūl bi-kilmtēn ishi biddo jumle ṭawīle, w-il-kbār biḥibbu il-kalām il-ʔaṣīr illi fīh ḥikme. bass shū ma ṣār, lamma ish-shabb bikbar, biṣīr yʔūl amtāl abū.", "en":  "In my view there are two reasons. First, older people heard proverbs from their parents, and used to sit together and talk for hours. Second, a proverb says in two words what needs a long sentence, and older people like short words with wisdom in them. But whatever happens, when a young man grows older, he starts saying his father's proverbs."}
+     ]
+    },
+    {
+     "x": "يا جارِتْنا، إِمّ حُسام مْسافْرة، وْزَيّ ما بِقولوا: غاب الْقُطّ...",
+     "tr": "yā jāritna, Imm Ḥusām msāfra, w-zayy ma biʔūlu: ghāb il-ʔuṭṭ...",
+     "en": "Role play: your neighbour Abu Ḥusām answers everything with a proverb, and says this one only half. Ask politely what he means, then answer him with one of yours. (to a woman)",
+     "s": "Abu Ḥusām",
+     "hints": ["عَفْوًا يا عَمّو، شو قَصْدَك؟", "آه، غاب الْقُطّ، إِلْعَب يا فار!", "يَعْني حَضِرْتَك ...", "بَسّ زَيّ ما بِقولوا ..."],
+     "hintsTr": ["ʕafwan yā ʕammo, shū ʔaṣdak?", "āh, ghāb il-ʔuṭṭ, ilʕab yā fār!", "yaʕni ḥaḍirtak ...", "bass zayy ma biʔūlu ..."],
+     "model": [
+      {"x":  "عَفْوًا يا عَمّو، شو قَصْدَك؟ آه، غاب الْقُطّ، إِلْعَب يا فار! بَسّ زَيّ ما بِقولوا، الْحَكي مِش مِتْل الشّوف: خَلّينا نْشوف إِذا بِتِقْدَر تِطْبُخ لَحالَك أُسْبوع كامِل!", "tr":  "ʕafwan yā ʕammo, shū ʔaṣdak? āh, ghāb il-ʔuṭṭ, ilʕab yā fār! bass zayy ma biʔūlu, il-ḥaki mish mitl ish-shōf: khallīna nshūf iza bitiʔdar tiṭbukh la-ḥālak usbūʕ kāmil!", "en":  "Sorry, sir, what do you mean? Oh, when the cat's away, the mice will play! But as they say, seeing is believing: let's see if you can cook for yourself for a whole week!"}
+     ]
+    },
+    {
+     "x": "احْكيلي قُصّة بِتِخْلَص هيك: «وْعَشان هيك بِقولوا ...»",
+     "tr": "iḥkīli ʔuṣṣa bitikhlaṣ hēk: «w-ʕashān hēk biʔūlu ...»",
+     "en": "Tell me a story that ends with «and that's why they say ...». (to a woman)",
+     "s": "Jūd",
+     "hints": ["مَرّة ...", "وْبَعْدين ...", "بَلا طول سيرة ...", "وْعَشان هيك بِقولوا ..."],
+     "hintsTr": ["marra ...", "w-baʕdēn ...", "bala ṭūl sīre ...", "w-ʕashān hēk biʔūlu ..."],
+     "model": [
+      {"x":  "مَرّة أَنا وْتَلات صاحْبات عِمِلْنا كيكة. كُلّ وَحْدة غَيَّرَت إِشي لَمّا التّانْية مِش شايْفة. بَلا طول سيرة، الْكيكة طِلْعَت سودا. وْعَشان هيك بِقولوا: إِذا كِتْروا الطَّبّاخين، بِتِنْحَرِق الطَّبْخة.", "tr":  "marra ana w-talāt ṣāḥbāt ʕimilna kēke. kull waḥde ghayyarat ishi lamma it-tānye mish shāyfe. bala ṭūl sīre, il-kēke ṭilʕat sōda. w-ʕashān hēk biʔūlu: iza kitru iṭ-ṭabbākhīn, bitinḥariʔ iṭ-ṭabkha.", "en":  "Once three friends and I made a cake. Each of us changed something when the others weren't looking. To cut a long story short, the cake came out black. And that's why they say: too many cooks spoil the broth."}
+     ]
+    },
+    {
+     "x": "الْأَمْتال بِتْخَلّي الْواحَد ما يْفَكِّر. بِتْقول الْمَتَل وْخَلَص، وْما بِتِسْأَل ليش. أِقْنِعيني إِنّي غَلْطان.",
+     "tr": "il-ʔamtāl bitkhalli il-wāḥad mā yfakkir. bitʔūl il-matal w-khalaṣ, w-mā bitisʔal lēsh. iʔniʕīni inni ghalṭān.",
+     "en": "Argue: proverbs are a way to stop thinking. Take a side, and convince me I'm wrong. (to a woman)",
+     "s": "Ṭāriq",
+     "hints": ["مَع إِنُّه ...", "صَحيح بَسّ ...", "أَوَّل إِشي ... تاني إِشي ...", "شو ما قُلْت ..."],
+     "hintsTr": ["maʕ inno ...", "ṣaḥīḥ bass ...", "awwal ishi ... tāni ishi ...", "shū ma ʔult ..."],
+     "model": [
+      {"x":  "صَحيح بَسّ مِش دايْما. أَوَّل إِشي، الْمَتَل بِتْقولُه بَعْد ما بِتْفَكِّر، عَشان تْلاقي الْكِلْمة الْمَزْبوطة. تاني إِشي، الْأَمْتال حِكْمِة ناس جَرَّبوا قَبْلْنا. وْشو ما قُلْت يا طارِق، إِنْتَ كَمان بِتْقول «بَلا طول سيرة» كُلّ يوم. أَقْنَعْتَك؟", "tr":  "ṣaḥīḥ bass mish dāyman. awwal ishi, il-matal bitʔūlo baʕd ma bitfakkir, ʕashān tlāʔi il-kilme il-mazbūṭa. tāni ishi, il-ʔamtāl ḥikmit nās jarrabu ʔablna. w-shū ma ʔult yā Ṭāriʔ, inta kamān bitʔūl «bala ṭūl sīre» kull yōm. aʔnaʕtak?", "en":  "True, but not always. First, you say a proverb after thinking, to find the right words. Second, proverbs are the wisdom of people who tried things before us. And whatever you say, Ṭāriq, you say «to cut a long story short» every day yourself. Have I convinced you?"}
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-03-w1",
+   "title": "Your reply on the station's page",
+   "prompt": "Reply on the station's page to Manār's post about the duel, in Ammani: your favourite proverb from the unit, why, and a story where it fits.",
+   "minWords": 120,
+   "maxWords": 180,
+   "plan": ["أحلى متل بالنسبة إلي ...", "لأنه ...", "حرفيا يعني ... بس المقصود إنه ...", "مرة ...", "وعشان هيك ..."],
+   "checks": [
+    {"label":  "a proverb from the unit", "type":  "contains", "any": ["طنجرة", "القط", "قزاز", "الطباخين", "الشوف", "زوبعة"]},
+    {"label":  "why: laʔinn", "type":  "contains", "any": ["لأنه", "لأن", "لأني"]},
+    {"label":  "explaining: il-maʔṣūd inno, yaʕni, ḥarfiyyan", "type":  "contains", "any": ["المقصود", "يعني", "حرفيا"]}
+   ],
+   "model": "صَباح الْخير يا مَنار، وْصَباح الْخير يا مُسْتَمْعِة السَّيّارة، مين ما كُنْتي. أَحْلى مَتَل بِالنِّسْبة إِلي: اللّي بيتُه مِن قِزاز ما بِرْمي النّاس بِالطّوب. حَرْفِيّا يَعْني إِذا بيتَك قِزاز، لا تِرْمي طوب عَلى النّاس، لَأِنّْهُم رَح يِرْموا عَليك. بَسّ الْمَقْصود إِنُّه اللّي عِنْدُه نَفْس الْغَلْطة ما لازِم يِحْكي عَن غيرُه. بَحِبُّه لَأِنُّه صَحيح، وْلَأِنُّه بِذَكِّرْني بِحالي. مَرّة كُنْت أَحْكي عَن زَميلي اللّي دايْما بيجي مِتْأَخِّر، وْأَنا كُنْت مِتْأَخّْرة عَشْر دَقايِق عَالِاجْتِماع. الْمُدير تْطَلَّع عَلَيّ وِابْتَسَم وْما حَكى وَلا كِلْمة. فْهِمْت كُلّ إِشي. مِن يومْها، قَبْل ما أَحْكي عَن حَدا، بَسْأَل حالي: بيتي مِن شو؟ وْهَسّا، كُلّ ما بَسْمَع حَدا بِحْكي عَن غيرُه، بَبْتْسِم وْبَقول بِقَلْبي: اللّي بيتُه مِن قِزاز. وْعَشان هيك بَحِبّ الْأَمْتال: بِتْقُلَّك الْحَقيقة بِكِلْمْتين، وْبِتْخَلّيك تِضْحَك عَلى حالَك. وْيا أَبو مُنير، لا تِزْعَل: زَيّ ما قُلْت، كانَت زوبَعة في فِنْجان.",
+   "modelTr": "ṣabāḥ il-khēr yā Manār, w-ṣabāḥ il-khēr yā mustamʕit is-sayyāra, mīn ma kunti. aḥla matal bin-nisbe ili: illi bēto min ʔizāz mā birmi in-nās biṭ-ṭūb. ḥarfiyyan yaʕni iza bētak ʔizāz, la tirmi ṭūb ʕala in-nās, laʔinnhum raḥ yirmu ʕalēk. bass il-maʔṣūd inno illi ʕindo nafs il-ghalṭa mā lāzim yiḥki ʕan ghēro. baḥibbo laʔinno ṣaḥīḥ, w-laʔinno bizakkirni bi-ḥāli. marra kunt aḥki ʕan zamīli illi dāyman bīji mitʔakhkhir, w-ʔana kunt mitʔakhkhre ʕashr daʔāyiʔ ʕal-ijtimāʕ. il-mudīr tṭallaʕ ʕalayy w-ibtasam w-mā ḥaka wala kilme. fhimt kull ishi. min yōmha, ʔabl ma aḥki ʕan ḥada, basʔal ḥāli: bēti min shū? w-hassa, kull ma basmaʕ ḥada biḥki ʕan ghēro, babtsim w-baʔūl bi-ʔalbi: illi bēto min ʔizāz. w-ʕashān hēk baḥibb il-ʔamtāl: bitʔullak il-ḥaʔīʔa bi-kilmtēn, w-bitkhallīk tiḍḥak ʕala ḥālak. w-yā Abu Munīr, la tizʕal: zayy ma ʔult, kānat zōbaʕa fi finjān."
+  },
+  {
+   "id": "b2-03-w2",
+   "title": "A message to a friend in a fix",
+   "prompt": "Write to a friend who has a problem, in Ammani: tell her you heard, use two proverbs or idioms, one -ever word and one word for grit, and offer help.",
+   "minWords": 150,
+   "maxWords": 220,
+   "plan": ["سمعت إنه ...", "زي ما بقولوا ...", "شو ما صار / قديش ما ...", "لا تنهزمي، تمسكي ب ...", "إذا بدك ..."],
+   "checks": [
+    {"label":  "a proverb or idiom", "type":  "contains", "any": ["طنجرة", "القط", "قزاز", "الطباخين", "الشوف", "زوبعة", "عالوجع", "يكحلها", "تكحلها", "بحماره", "بوجه", "صفك", "صفي", "الدم", "الروح", "طول سيرة"]},
+    {"label":  "an -ever word", "type":  "contains", "any": ["شو ما", "وين ما", "مين ما", "قديش ما", "كيف ما", "إيمتى ما"]},
+    {"label":  "grit: la tinhizimi, tmassaki, irāde, ṣamad", "type":  "contains", "any": ["تنهزمي", "تمسكي", "اتمسكي", "إرادة", "إرادتك", "صمدتي", "اصمدي", "معنوياتك"]}
+   ],
+   "model": "حَبيبْتي ريم، سْمِعْت مِن أُخْتِك إِنُّه صاحِب الشَّقّة بِدُّه مَصاري أَكْتَر كُلّ شَهْر، وْإِنُّه الْمُدير بِالشُّغْل كَمان مِش مَبْسوط مِنِّك هَالشَّهْر. وَاللَّه يا ريم، الْمَشاكِل كُلّْها إِجَت مَع بَعْض! بَسّ اسْمَعيني. أَوَّل إِشي، لا تِنْهِزِمي. إِنْتي أَقْوى وَحْدة بَعْرِفْها، وْمَعْنَوِيّاتِك لازِم تْضَلّ عالْية. قَدّيش ما كانَت الْعَقَبات صَعْبة، إِنْتي دايْما صَمَدْتي. تْذَكَّري السَّنة الْماضْية، لَمّا كُنْتي كُلّ ليلة بِالْمُسْتَشْفى مَع إِمِّك، وْما انْهَزَمْتي أَبَدا. تاني إِشي، زَيّ ما بِقولوا: الْحَكي مِش مِتْل الشّوف، وِالْمُدير ما شاف شُغْلِك كُلُّه. وْصاحِب الشَّقّة؟ مَرّة خَلّيتيه يْحُطّ سَيّارْتُه قُدّام بيتِك يوم، وْهَسّا بِحُطّْها كُلّ يوم. زَيّ ما بِقولوا: فَتَحْنالُه، دَخَل بِحْمارُه! لازِم تْوَقّْفي بِوِجْهُه، بِأَدَب، وْتِحْكيلُه إِنِّك بِتِدْفَعي دايْما بِالْوَقْت. وْشو ما صار، أَنا في صَفِّك. إِذا بِدِّك، بيجي مَعِك أَخوي عَلى صاحِب الشَّقّة، لَأِنُّه طَويل الرّوح وْبِعْرِف يِحْكي مَعُه. وْإِذا بِدِّك تِطْلَعي مِن الشَّقّة، بيتْنا مَفْتوح إِلِك إيمْتى ما بِدِّك. بَلا طول سيرة: إِنْتي مِش لَحالِك. احْكيني بِاللّيل. وْإِذا ما قْدِرْتي تْنامي، رِنّي عَلَيّ، شو ما كانَت السّاعة.",
+   "modelTr": "ḥabībti Rīm, smiʕt min ukhtik inno ṣāḥib ish-shaʔʔa biddo maṣāri aktar kull shahr, w-ʔinno il-mudīr bish-shughl kamān mish mabsūṭ minnik hash-shahr. walla yā Rīm, il-mashākil kullha ijat maʕ baʕḍ! bass ismaʕīni. awwal ishi, la tinhizimi. inti aʔwa waḥde baʕrifha, w-maʕnawiyyātik lāzim tḍall ʕālye. ʔaddēsh ma kānat il-ʕaʔabāt ṣaʕbe, inti dāyman ṣamadti. tzakkari is-sane il-māḍye, lamma kunti kull lēle bil-mustashfa maʕ immik, w-mā inhazamti abadan. tāni ishi, zayy ma biʔūlu: il-ḥaki mish mitl ish-shōf, w-il-mudīr mā shāf shughlik kullo. w-ṣāḥib ish-shaʔʔa? marra khallētīh yḥuṭṭ sayyārto ʔuddām bētik yōm, w-hassa biḥuṭṭha kull yōm. zayy ma biʔūlu: fataḥnālo, dakhal bi-ḥmāro! lāzim twaʔʔfi bi-wijho, bi-ʔadab, w-tiḥkīlo innik bitidfaʕi dāyman bil-waʔt. w-shū ma ṣār, ana fi ṣaffik. iza biddik, bīji maʕik akhūy ʕala ṣāḥib ish-shaʔʔa, laʔinno ṭawīl ir-rūḥ w-biʕrif yiḥki maʕo. w-ʔiza biddik tiṭlaʕi min ish-shaʔʔa, bētna maftūḥ ilik ēmta ma biddik. bala ṭūl sīre: inti mish la-ḥālik. iḥkīni bil-lēl. w-ʔiza mā ʔdirti tnāmi, rinni ʕalayy, shū ma kānat is-sāʕa."
+  }
+ ],
+ "test": [
+  {"lesson":  "b2-03-l1", "kind":  "fix", "bad":  "الْمُدير مْسافِر، وْزَيّ ما بِقولوا: غابَت الْبِسّة، إِلْعَب يا فار.", "badTr":  "il-mudīr msāfir, w-zayy ma biʔūlu: ghābat il-bisse, ilʕab yā fār.", "x":  "الْمُدير مْسافِر، وْزَيّ ما بِقولوا: غاب الْقُطّ، إِلْعَب يا فار.", "tr":  "il-mudīr msāfir, w-zayy ma biʔūlu: ghāb il-ʔuṭṭ, ilʕab yā fār.", "en":  "The manager is away, and as they say, when the cat's away, the mice will play.", "why":  "In the proverb the cat is ʔuṭṭ."},
+  {"lesson":  "b2-03-l1", "kind":  "type", "en":  "As they say, people in glass houses shouldn't throw stones.", "x":  "زَيّ ما بِقولوا، اللّي بيتُه مِن قِزاز ما بِرْمي النّاس بِالطّوب.", "tr":  "zayy ma biʔūlu, illi bēto min ʔizāz mā birmi in-nās biṭ-ṭūb.", "alts": ["اللّي بيتُه مِن قِزاز ما بِرْمي النّاس بِالطّوب، زَيّ ما بِقولوا."], "altsTr": ["illi bēto min ʔizāz mā birmi in-nās biṭ-ṭūb, zayy ma biʔūlu."], "why":  "zayy ma biʔūlu, then the proverb whole."},
+  {"lesson":  "b2-03-l1", "kind":  "order", "en":  "What is meant is that the manager is away.", "x":  "الْمَقْصود إِنُّه الْمُدير مْسافِر", "tr":  "il-maʔṣūd inno il-mudīr msāfir"},
+  {"lesson":  "b2-03-l1", "kind":  "choose", "q":  "شو قَصْدُه؟", "qTr":  "shū ʔaṣdo?", "en":  "What does he mean?", "x":  "بِتْقول إِنّي بَحْكي كْتير؟ اللّي بيتُه مِن قِزاز ما بِرْمي النّاس بِالطّوب.", "tr":  "bitʔūl inni baḥki ktīr? illi bēto min ʔizāz mā birmi in-nās biṭ-ṭūb.", "options": ["إِنُّه التّاني كَمان بِحْكي كْتير", "إِنُّه بيتُه فيه شَبابيك كْتير", "إِنُّه زَعْلان مِن الطّوب"], "optionsTr": ["inno it-tāni kamān biḥki ktīr", "inno bēto fīh shabābīk ktīr", "inno zaʕlān min iṭ-ṭūb"], "optionsEn": ["that the other man talks a lot too", "that his house has a lot of windows", "that he is cross about the bricks"], "answer": 0, "why":  "Glass houses: you do the same yourself."},
+  {"lesson":  "b2-03-l1", "kind":  "gap", "q":  "حَرْفِيّا زوبَعة في ___، بَسّ الْمَقْصود إِنُّه الْمَوْضوع بَسيط.", "qTr":  "ḥarfiyyan zōbaʕa fi ___, bass il-maʔṣūd inno il-mawḍūʕ basīṭ.", "x":  "فِنْجان", "tr":  "finjān", "en":  "Literally a whirlwind in a cup, but what is meant is that the matter is simple.", "why":  "zōbaʕa fi finjān."},
+  {"lesson":  "b2-03-l2", "kind":  "choose", "q":  "Your friend Fādi walks in just as you mention him. (half teasing)", "options": ["ابْن الْحَلال عِنْد ذِكْرُه بِبان!", "ذَكَرْنا الْقُطّ إِجا يْنُطّ!", "إِجا يْكَحِّلْها عَماها!"], "optionsTr": ["ibn il-ḥalāl ʕind zikro bibān!", "zakarna il-ʔuṭṭ ija ynuṭṭ!", "ija ykaḥḥilha ʕamāha!"], "answer": 1, "why":  "Half teasing, for a friend your age: the cat."},
+  {"lesson":  "b2-03-l2", "kind":  "fix", "bad":  "هالة إِجا عَالْوَجَع.", "badTr":  "Hāla ija ʕal-wajaʕ.", "x":  "هالة إِجَت عَالْوَجَع.", "tr":  "Hāla ijat ʕal-wajaʕ.", "en":  "Hāla came at just the right moment.", "why":  "She: ijat."},
+  {"lesson":  "b2-03-l2", "kind":  "type", "en":  "You came at just the right moment, Mum!", "x":  "جيتي عَالْوَجَع يا إِمّي!", "tr":  "jīti ʕal-wajaʕ yā immi!", "alts": ["إِنْتي جيتي عَالْوَجَع يا إِمّي!"], "altsTr": ["inti jīti ʕal-wajaʕ yā immi!"], "why":  "To a woman: jīti."},
+  {"lesson":  "b2-03-l2", "kind":  "order", "en":  "My brother stood up to the manager.", "x":  "أَخوي وَقَّف بِوِجْه الْمُدير", "tr":  "akhūy waʔʔaf bi-wijh il-mudīr"},
+  {"lesson":  "b2-03-l2", "kind":  "choose", "q":  "شو قَصْدْها؟", "qTr":  "shū ʔaṣdha?", "en":  "What does she mean?", "x":  "عَزَمْناه عَالْغَدا، وْجاب مَعُه خَمْس صْحابُه. فَتَحْنالُه، دَخَل بِحْمارُه.", "tr":  "ʕazamnāh ʕal-ghada, w-jāb maʕo khams ṣḥābo. fataḥnālo, dakhal bi-ḥmāro.", "options": ["إِنُّه أَخَد أَكْتَر مِن حَقُّه", "إِنُّه إِجا عَالْغَدا بِحْمار", "إِنُّه ما إِجا أَبَدا"], "optionsTr": ["inno akhad aktar min ḥaʔʔo", "inno ija ʕal-ghada bi-ḥmār", "inno mā ija abadan"], "optionsEn": ["that he took more than his share", "that he came to lunch on a donkey", "that he didn't come at all"], "answer": 0, "why":  "Give him an inch and he takes a mile."},
+  {"lesson":  "b2-03-l2", "kind":  "gap", "q":  "الْكُلّ كانوا ضِدّي، بَسّ أُخْتي وَقَّفَت في ___.", "qTr":  "il-kull kānu ḍiddi, bass ukhti waʔʔafat fi ___.", "x":  "صَفّي", "tr":  "ṣaffi", "en":  "Everyone was against me, but my sister took my side.", "why":  "For: waʔʔaf fi ṣaffi."},
+  {"lesson":  "b2-03-l2", "kind":  "type", "en":  "Their neighbour is very patient. (a woman)", "x":  "جارِتْهُم طَويلة الرّوح كْتير.", "tr":  "jārithum ṭawīlt ir-rūḥ ktīr.", "alts": ["جارِتْهُم كْتير طَويلة الرّوح."], "altsTr": ["jārithum ktīr ṭawīlt ir-rūḥ."], "why":  "A woman: ṭawīlt ir-rūḥ."},
+  {"lesson":  "b2-03-l3", "kind":  "choose", "q":  "However much he tried, he didn't sleep.", "options": ["قَدّيش حاوَل، ما نام.", "قَدّيش ما حاوَل، ما نام.", "قَدّيش ما بِحاوِل، ما نام."], "optionsTr": ["ʔaddēsh ḥāwal, mā nām.", "ʔaddēsh ma ḥāwal, mā nām.", "ʔaddēsh ma biḥāwil, mā nām."], "answer": 1, "why":  "However much: ʔaddēsh ma + the past form for what happened."},
+  {"lesson":  "b2-03-l3", "kind":  "fix", "bad":  "شو ما بِصير، رَح أَضَلّ أَحاوِل.", "badTr":  "shū ma biṣīr, raḥ aḍall aḥāwil.", "x":  "شو ما صار، رَح أَضَلّ أَحاوِل.", "tr":  "shū ma ṣār, raḥ aḍall aḥāwil.", "en":  "Whatever happens, I'll keep trying.", "why":  "One event: shū ma ṣār."},
+  {"lesson":  "b2-03-l3", "kind":  "type", "en":  "Whoever it is, tell him to wait. (to a man)", "x":  "مين ما كان، قُلُّه يِسْتَنّى.", "tr":  "mīn ma kān, ʔullo yistanna.", "alts": ["مين ما كان، قُلُّه يِسْتَنّى شْوَيّ."], "altsTr": ["mīn ma kān, ʔullo yistanna shwayy."], "why":  "mīn ma kān; kān stays."},
+  {"lesson":  "b2-03-l3", "kind":  "order", "en":  "Wherever I went, I took the notebook.", "x":  "وين ما رُحْت أَخَدْت الدَّفْتَر", "tr":  "wēn ma ruḥt akhadt id-daftar"},
+  {"lesson":  "b2-03-l3", "kind":  "choose", "q":  "شو بِنِعْرِف عَنْها؟", "qTr":  "shū biniʕrif ʕanha?", "en":  "What do we know about her?", "x":  "صَمْدَت لَلْآخِر، وْما انْهَزَمَت.", "tr":  "ṣamdat lal-ʔākhir, w-mā inhazamat.", "options": ["إِنّْها ضَلَّت قَوِيّة لَلْآخِر", "إِنّْها بَطَّلَت مِن الْأَوَّل", "إِنّْها كانَت يائْسة"], "optionsTr": ["innha ḍallat ʔawiyye lal-ʔākhir", "innha baṭṭalat min il-ʔawwal", "innha kānat yāʔse"], "optionsEn": ["that she stayed strong to the end", "that she gave up from the start", "that she was desperate"], "answer": 0, "why":  "ṣamdat: she held out; mā inhazamat: she didn't lose heart."},
+  {"lesson":  "b2-03-l3", "kind":  "gap", "q":  "تَعال ___ ما بِدَّك، بَسْتَنّاك.", "qTr":  "taʕāl ___ ma biddak, bastannāk.", "x":  "إيمْتى", "tr":  "ēmta", "en":  "Come whenever you like, I'll be waiting for you. (to a man)", "why":  "Whenever: ēmta ma biddak."},
+  {"lesson":  "b2-03-l3", "kind":  "type", "en":  "Hold on to your dream. (to a man)", "x":  "اتْمَسَّك بِحِلْمَك.", "tr":  "itmassak bi-ḥilmak.", "alts": ["تْمَسَّك بِحِلْمَك."], "altsTr": ["tmassak bi-ḥilmak."], "why":  "tmassak takes bi-."},
+  {"lesson":  "b2-03-l3", "kind":  "fix", "bad":  "الْأَمْتال حِلْوين.", "badTr":  "il-ʔamtāl ḥilwīn.", "x":  "الْأَمْتال حِلْوة.", "tr":  "il-ʔamtāl ḥilwe.", "en":  "The proverbs are lovely.", "why":  "Plural things: feminine singular."}
+ ]
+}
