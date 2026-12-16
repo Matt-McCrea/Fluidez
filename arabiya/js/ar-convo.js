@@ -13,18 +13,21 @@
  *
  * Before the board is open, or in Talk mode, the sound leads and the script is smaller above it.
  * In Script mode with the board open the script leads and the sound is under it.
+ * In the Ammani track (js/ar-track.js) the conversations are data/lev-convos.js, all in Ammani (no choice of variety), typed
+ * answers are judged by js/lev-check.js in either script, and the passes are kept in talaqa.lev.convos.
  *
  * TO REUSE FOR ANOTHER LANGUAGE: only the "language bits" below are Arabic specific.
  * ========================================================================== */
 window.ARConvo = (function () {
   var UI = window.UI, AR = window.AR, GC = window.ARCore;
-  var KEY = 'talaqa.convos';
+  var LEV = !!(window.ARTrack && window.ARTrack.lev());
+  var KEY = LEV ? 'talaqa.lev.convos' : 'talaqa.convos';
   var PASS_FRAC = 0.8;
   var HUE = '#e07a3f';
 
   // ---- the language bits (Arabic) ---------------------------------------------------------
   function SP() { return window.ARSpeak; }
-  function variety() { return SP().variety(); }
+  function variety() { return LEV ? 'amm' : SP().variety(); }
   function textOf(l, v) { return SP().textOf(l, v); }
   function trOf(l, v) { return SP().trOf(l, v); }
   function clip(l, v) { return SP().clip(l, v); }
@@ -173,6 +176,7 @@ window.ARConvo = (function () {
       return it;
     }
     it.play = 'type'; it.answer = text; it.accept = accepts(l, v); it.level = levelOf(c); it.trAnswer = tr;
+    if (LEV) { it.lev = true; it.acceptTr = [tr]; }       // either script, by the desk's rules
     return it;
   }
   /* The learner's lines of a conversation, in line order, as round items. */
@@ -325,7 +329,7 @@ window.ARConvo = (function () {
     });
   }
 
-  var VARIANTS = true;
+  var VARIANTS = !LEV;
   return { all: all, byId: byId, forThemes: forThemes, section: section, open: open, practise: practise, items: items,
     passes: passes, kindFor: kindFor, scriptLed: scriptLed, state: load, last: function () { return lastItem; },
     learnerLines: learnerLines, HUE: HUE, PASS_FRAC: PASS_FRAC, _reset: _reset };

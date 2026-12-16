@@ -62,6 +62,19 @@ eq(AR.joins('و'), false, 'waw non-joiner');
   });
 })(path.join(ROOT, 'arabiya'));
 
+// ---- the Ammani conversations (tools/lev/build-phone.js, data/lev-convos.js) ---------------------
+(function levConvos() {
+  const C = require(path.join(ROOT, 'arabiya/data/lev-convos.js')).AR_LEV_CONVOS, A = require(path.join(ROOT, 'arabiya/data/lev-audio.js')).AR_LEV_AUDIO;
+  const Rd = require(path.join(ROOT, 'arabiya/js/lev-read.js')), bad = [];
+  eq(C.length >= 20, true, 'Ammani conversations: ' + C.length);
+  C.forEach(c => {
+    if (c.lines.length < 5 || c.lines.length > 12 || c.lines.filter(l => l.who === c.you).length < 3 || !/^You \(/.test(c.roles[c.you])) bad.push(c.id + ' shape');
+    c.lines.forEach(l => { if (!/[ء-ي]/.test(l.amm) || !l.tr || !l.tr.amm || !Rd.matches(l.amm, l.tr.amm) || /[–—]/.test(l.en + l.tr.amm) || !A[l.amm + '|amm']) bad.push(c.id + ': ' + l.amm); });
+  });
+  eq(bad.slice(0, 3).join('; '), '', 'every Ammani conversation line has its Latin, reads as it, has a clip and no dash');
+  eq(/'\.\/data\/lev-convos\.js'/.test(fs.readFileSync(path.join(ROOT, 'arabiya/sw.js'), 'utf8')) && /AR_CONVOS = W\.AR_LEV_CONVOS/.test(fs.readFileSync(path.join(ROOT, 'arabiya/js/ar-track.js'), 'utf8')), true, 'the Ammani track plays its conversations');
+})();
+
 const checks = path.join(__dirname, 'ar', 'checks');
 if (fs.existsSync(checks)) fs.readdirSync(checks).filter(f => f.endsWith('.js')).sort().forEach(f => {
   const r = require(path.join(checks, f))({ AR, eq, ROOT });

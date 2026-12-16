@@ -108,16 +108,19 @@ langs.forEach(lang => {
 });
 
 /* ---- 2. Today, 60 days ------------------------------------------------------ */
-function today60(lang, perDay, rounds, p, seed, len) {
+/* Ṭalāqa's Ammani track has its own packs (data/packs-lev.js, PRACTICE_PACKS_LEV, Hoy lang lev): sections 2 and 3 run them beside packs.js */
+const PACKSETS = lang => lang === 'ar' ? [['packs.js', 'PRACTICE_PACKS', '', 'ar'], ['packs-lev.js', 'PRACTICE_PACKS_LEV', ' lev', 'lev']] : [['packs.js', 'PRACTICE_PACKS', '', lang]];
+function today60(lang, perDay, rounds, p, seed, len, ps) {
+  ps = ps || PACKSETS(lang)[0];
   let now = new Date(2026, 11, 7, 10).getTime(); const store = {}, r = rngOf(seed);
   class D2 extends Date { constructor(...a) { if (a.length) super(...a); else super(now); } static now() { return now; } }
   const M = {}; Object.getOwnPropertyNames(Math).forEach(k => { M[k] = Math[k]; }); M.random = rngOf(seed + 1);
   const c = { Date: D2, Math: M, console, addEventListener() {}, localStorage: { getItem: k => k in store ? store[k] : null, setItem: (k, v) => { store[k] = String(v); } } };
   c.window = c; vm.createContext(c);
-  vm.runInContext(fs.readFileSync(path.join(ROOT, APPS[lang].packs, 'packs.js'), 'utf8'), c);
+  vm.runInContext(fs.readFileSync(path.join(ROOT, APPS[lang].packs, ps[0]), 'utf8'), c);
   vm.runInContext(fs.readFileSync(path.join(ROOT, 'shared/hoy.js'), 'utf8'), c);
-  const H = c.Hoy.init({ ns: 'x.', lang, check: () => 'good' }); H.load(() => {}); const T = H._t;
-  const all = []; c.PRACTICE_PACKS.chapters.forEach(ch => ch.lessons.forEach(l => { if (l.items.length) all.push(l.id); }));
+  const H = c.Hoy.init({ ns: 'x.', lang: ps[3], packsVar: ps[1], check: () => 'good' }); H.load(() => {}); const T = H._t;
+  const all = []; c[ps[1]].chapters.forEach(ch => ch.lessons.forEach(l => { if (l.items.length) all.push(l.id); }));
   const asked = {}; const firstOn = {}, second = [], regAt = {}, firstRound = {}; let nRound = 0, firstN = 0, firstS = 0, clashes = 0; let idx = 0, missNext = 0, missN = 0, finAsked = 0, moved = 0, due0 = {}, days = 0, left = 1;
   const day = () => Math.floor((now - new Date(now).getTimezoneOffset() * 60000) / DAY);
   const play = () => {
@@ -152,10 +155,10 @@ function today60(lang, perDay, rounds, p, seed, len) {
   const slow = Object.keys(regAt).filter(id => T.byId(id).lesson.items.length && regAt[id] + 2 < nRound && !(firstRound[id] <= regAt[id] + 2));
   return { slow, share: firstS / firstN, clashes, lessons: Object.keys(T.state().lessons).length, tot, never: never / tot, missOk: missNext / Math.max(1, missN), finAsked, moved, left, extra };
 }
-langs.forEach(lang => {
+langs.forEach(lang => PACKSETS(lang).forEach(ps => {
   [[1, 2], [3, 12]].forEach(([perDay, rounds]) => {
     if (perDay * 60 > 200 && lang === 'es' && perDay === 1) return;
-    const o = today60(lang, perDay, rounds, 0.8, 11), n = `${lang}, ${perDay} lessons and up to ${rounds} rounds a day: `;
+    const o = today60(lang, perDay, rounds, 0.8, 11, 0, ps), n = `${lang}${ps[2]}, ${perDay} lessons and up to ${rounds} rounds a day: `;
     console.log(n + `${o.lessons} lessons, ${o.tot} questions, never asked ${(100 * o.never).toFixed(1)}%, misses asked the next day ${(100 * o.missOk).toFixed(0)}%, all finished ${o.extra} days after the last`);
     ok(o.never < 0.05, n + 'never asked ' + o.never); ok(o.missOk > 0.97, n + 'misses not asked the next day ' + o.missOk);
     ok(!o.finAsked, n + 'finished questions asked: ' + o.finAsked);
@@ -163,7 +166,7 @@ langs.forEach(lang => {
     ok(o.share >= 0.6, n + 'of the questions asked first, what the lessons teach: ' + o.share); ok(!o.slow.length, n + 'lessons not asked within three rounds of being taken in: ' + o.slow.slice(0, 5));
     ok(!o.clashes, n + 'questions whose answer stands in another of the round: ' + o.clashes); ok(!o.moved, n + 'days that should not move moved: ' + o.moved); ok(o.left === 0, n + 'questions that never end: ' + o.left);
   });
-});
+}));
 
 langs.forEach(lang => {      // one lesson and four rounds a day for 120 days, 80%: the queue does not only grow
   if (lang !== 'es' && lang !== 'ga') return;
@@ -173,42 +176,43 @@ langs.forEach(lang => {      // one lesson and four rounds a day for 120 days, 8
 });
 
 /* a whole unit taken in at once (the desk done, then the phone opened from the last lesson's code): one round on days 0, 1, 3, 8 */
-langs.forEach(lang => {
+langs.forEach(lang => PACKSETS(lang).forEach(ps => {
   let now = new Date(2026, 11, 7, 10).getTime(); const store = {}, r = rngOf(17);
   class D2 extends Date { constructor(...a) { if (a.length) super(...a); else super(now); } static now() { return now; } }
   const M = {}; Object.getOwnPropertyNames(Math).forEach(k => { M[k] = Math[k]; }); M.random = rngOf(18);
   const c = { Date: D2, Math: M, console, addEventListener() {}, localStorage: { getItem: k => k in store ? store[k] : null, setItem: (k, v) => { store[k] = String(v); } } };
   c.window = c; vm.createContext(c);
-  vm.runInContext(fs.readFileSync(path.join(ROOT, APPS[lang].packs, 'packs.js'), 'utf8'), c); vm.runInContext(fs.readFileSync(path.join(ROOT, 'shared/hoy.js'), 'utf8'), c);
+  vm.runInContext(fs.readFileSync(path.join(ROOT, APPS[lang].packs, ps[0]), 'utf8'), c); vm.runInContext(fs.readFileSync(path.join(ROOT, 'shared/hoy.js'), 'utf8'), c);
   let units = 0, missed = [], qs = 0, sq = 0; const start = now;
-  c.PRACTICE_PACKS.chapters.forEach((ch, ci) => {
-    const H = c.Hoy.init({ ns: 'u' + ci + '.', lang, check: () => 'good' }); H.load(() => {}); const T = H._t, seen = {}; now = start;
+  c[ps[1]].chapters.forEach((ch, ci) => {
+    const H = c.Hoy.init({ ns: 'u' + ci + '.', lang: ps[3], packsVar: ps[1], check: () => 'good' }); H.load(() => {}); const T = H._t, seen = {}; now = start;
     const last = ch.lessons[ch.lessons.length - 1]; T.setPosition(T.byId(last.id)); T.takeIn(H.position()); units++;
     [0, 1, 2, 5].forEach(d => { now += d * DAY; T.buildRound().forEach(row => { qs++; if (!row.it.v) sq++; seen[row.e.id] = 1; T.answered(row, r() < 0.8 ? 'good' : 'wrong', T.isTyped(row, T.optionsFor(row))); }); });
     ch.lessons.forEach(l => { if (l.items.length && !seen[l.id]) missed.push(l.id); });
   });
-  console.log(`${lang}, a unit at once, ${units} units, rounds on days 0, 1, 3, 8: ${(100 * sq / qs).toFixed(0)}% what the lessons teach, lessons never asked ${missed.length}`);
-  ok(!missed.length, lang + ': a unit at once, lessons not asked in four rounds: ' + missed.slice(0, 6)); ok(sq / qs >= 0.6, lang + ': a unit at once, what the lessons teach ' + sq / qs);
-});
+  const nm = lang + ps[2];
+  console.log(`${nm}, a unit at once, ${units} units, rounds on days 0, 1, 3, 8: ${(100 * sq / qs).toFixed(0)}% what the lessons teach, lessons never asked ${missed.length}`);
+  ok(!missed.length, nm + ': a unit at once, lessons not asked in four rounds: ' + missed.slice(0, 6)); ok(sq / qs >= 0.6, nm + ': a unit at once, what the lessons teach ' + sq / qs);
+}));
 
 /* ---- 3. the packs ----------------------------------------------------------- */
-langs.forEach(lang => {
-  const c = {}; c.window = c; vm.createContext(c); vm.runInContext(fs.readFileSync(path.join(ROOT, APPS[lang].packs, 'packs.js'), 'utf8'), c);
-  const once = {}, bareW = t => String(t).normalize('NFC').toLowerCase().replace(/[\u0300\u0301]/g, '').replace(/\s*\([^)]*\)/g, '').replace(/[.…!?¿¡]/g, '').replace(/^(el|la|los|las|un|una|le|les|l'|une|de|het|een|an|na)\s+/, '').trim();
-  c.PRACTICE_PACKS.chapters.forEach(ch => ch.lessons.forEach(l => {
-    ok(l.items.length <= 12, lang + ' ' + l.id + ': ' + l.items.length + ' questions');
-    ok(l.items.filter(i => i.v).length <= 4, lang + ' ' + l.id + ': more than four words');
-    ok(l.items.length < 8 || l.items.filter(i => !i.v).length >= l.items.length / 2, lang + ' ' + l.id + ': more words than what the lesson teaches');
-    ok(!l.items[0] || !l.items[0].v, lang + ' ' + l.id + ': a word first');
-    l.items.forEach(i => { const k = i.k === 'type' && String(i.x).split(/\s+/).length <= 3 && !/:/.test(i.q) ? 'w:' + bareW(i.x) : i.k + ':' + i.q + '|' + (i.x || i.a); ok(!once[k] || once[k] === l.id, lang + ' ' + l.id + ': given by ' + once[k] + ' too: ' + k); once[k] = once[k] || l.id; });
+langs.forEach(lang => PACKSETS(lang).forEach(ps => {
+  const c = {}; c.window = c; vm.createContext(c); vm.runInContext(fs.readFileSync(path.join(ROOT, APPS[lang].packs, ps[0]), 'utf8'), c);
+  const L = lang + ps[2], once = {}, bareW = t => String(t).normalize('NFC').toLowerCase().replace(/[\u0300\u0301]/g, '').replace(/\s*\([^)]*\)/g, '').replace(/[.…!?¿¡]/g, '').replace(/^(el|la|los|las|un|una|le|les|l'|une|de|het|een|an|na)\s+/, '').trim();
+  c[ps[1]].chapters.forEach(ch => ch.lessons.forEach(l => {
+    ok(l.items.length <= 12, L + ' ' + l.id + ': ' + l.items.length + ' questions');
+    ok(l.items.filter(i => i.v).length <= 4, L + ' ' + l.id + ': more than four words');
+    ok(l.items.length < 8 || l.items.filter(i => !i.v).length >= l.items.length / 2, L + ' ' + l.id + ': more words than what the lesson teaches');
+    ok(!l.items[0] || !l.items[0].v, L + ' ' + l.id + ': a word first');
+    l.items.forEach(i => { const k = i.k === 'type' && String(i.x).split(/\s+/).length <= 3 && !/:/.test(i.q) ? 'w:' + bareW(i.x) : i.k + ':' + i.q + '|' + (i.x || i.a); ok(!once[k] || once[k] === l.id, L + ' ' + l.id + ': given by ' + once[k] + ' too: ' + k); once[k] = once[k] || l.id; });
     l.items.forEach(i => {
       const a = String(i.x || i.a);
-      if (i.k === 'choose') ok((lang !== 'ru' || /[а-яё]/i.test(a)) && (lang !== 'ar' || /[ء-ي]/.test(a)) && !/(?<!\p{L})(the|you|she|they|because|someone|doesn't|isn't|don't)(?!\p{L})/iu.test(a), lang + ' ' + l.id + ': a choice asks for English: ' + i.q + ' => ' + a);
-      ok(!/\((m|f|n|pl)\)/.test(a), lang + ' ' + l.id + ': a noun with its tail: ' + a);
+      if (i.k === 'choose') ok((lang !== 'ru' || /[а-яё]/i.test(a)) && (lang !== 'ar' || /[ء-ي]/.test(a)) && !/(?<!\p{L})(the|you|she|they|because|someone|doesn't|isn't|don't)(?!\p{L})/iu.test(a), L + ' ' + l.id + ': a choice asks for English: ' + i.q + ' => ' + a);
+      ok(!/\((m|f|n|pl)\)/.test(a), L + ' ' + l.id + ': a noun with its tail: ' + a);
     });
   }));
   if (lang === 'es' || lang === 'ga') ok(c.PRACTICE_PACKS.chapters.some(ch => ch.lessons.some(l => (l.w || []).length)), lang + ': no words of lessons');
-});
+}));
 
 /* ---- 4. real rounds, 60 days -------------------------------------------------- */
 /* Ṭalāqa has two tracks (js/ar-track.js): Ammani, the default, and Standard, chosen in Settings (talaqa.prefs track 'msa') */

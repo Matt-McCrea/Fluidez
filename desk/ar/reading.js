@@ -51,6 +51,39 @@
     return false;
   };
 
+  /* the letters lessons (a1-01-3 to a1-03-3) for a learner who knows the script from the Levantine desk (A2 reached there, or its Letters 4 done):
+   * "You know these from spoken Arabic" and a short check from the lesson's own sets; the check done ticks the lesson. The full lesson stays one press away. */
+  function knowsLetters() { var st = levState(), p = lev('prog'); return st.a2 || !!(p.done && p.done['a1-04/lesson/a1-04-3']); }
+  function shortCheck(fn) {
+    return function (host, args) {
+      var c = args.ch, Ls = args.item, set = D.get('set', {});
+      if (!c || !Ls || !L.letters || !L.letters.test(Ls.id || '') || (set.lettersFull || {})[Ls.id] || !knowsLetters()) return fn(host, args);
+      if (D.stepHeader) D.stepHeader(host, c, 'lesson', Ls); else host.appendChild(D.el('h1', null, Ls.title));
+      var box = D.el('div', 'panel levlink');
+      box.appendChild(D.el('h2', null, 'You know these from spoken Arabic'));
+      box.appendChild(D.el('p', null, 'You learnt these letters in the spoken course, so here is a short check instead of the whole lesson. Standard Arabic reads every letter as written: ق is q, ث is th, ذ is dh, and every letter has its vowel.' + (/numbers/i.test(Ls.title) ? ' The numbers are said the Standard way too: wāḥid, ithnān, thalātha.' : '')));
+      box.appendChild(D.btn('Show the whole lesson', 'btn', function () { D.update('set', {}, function (o) { o.lettersFull = o.lettersFull || {}; o.lettersFull[Ls.id] = D.now(); }); D.reroute(); }));
+      host.appendChild(box);
+      var pick = [], sets = Ls.sets || [];
+      sets.forEach(function (s, i) {
+        if (s.kind === 'personal' || s.kind === 'order') return;
+        var n = s.kind === 'choose' ? (pick.length ? 3 : 4) : 3;
+        pick.push({ s: Object.assign({}, s, { items: (s.items || []).slice(0, n) }), i: i });
+      });
+      pick = pick.slice(0, 3);
+      var insts = [], sec = D.el('section'); sec.appendChild(D.el('h2', null, 'A short check')); host.appendChild(sec);
+      function check() {
+        var t = { open: 0, total: 0 }; insts.forEach(function (x) { var r = x.tally(); t.open += r.open + r.seen; t.total += r.total; });
+        if (t.total && !t.open && !D.isDone(c.id, 'lesson', Ls.id)) D.done(c.id, 'lesson', Ls.id);
+        return t;
+      }
+      pick.forEach(function (p) { var inst = D.setInst(c, p.s, c.id + '/' + Ls.id + '/known/' + p.i, { onState: check }); insts.push(inst); sec.appendChild(inst.node); });
+      host.appendChild(D.footer(c, 'lesson', Ls.id, { check: function () { var t = check(); return t.open ? { left: t.open, one: 'question is', what: 'questions are', word: 'not answered' } : null; } }));
+    };
+  }
+  var screen = D.screen;
+  D.screen = function (name, fn) { return screen.call(this, name, name === 'part:lesson' ? shortCheck(fn) : fn); };
+
   /* the look-up: the Amman word beside a Standard one, of the same kind (a verb for a verb: to see, he saw, I want) */
   var look = L.lookup;
   function amman(cards) {

@@ -14,8 +14,13 @@
  *   arabiya/data/lev-phrases.js window.AR_LEV_PHRASES: ʿIbārāt, the phrase bank with its Ammani column (tools/lev/src/phrases-amm.json) beside the
  *                               Fuṣḥā and Maṣrī ones of tools/ar/src/phrases.json; the speak first packs use the same ids.
  *   arabiya/data/lev-cards.js   window.AR_LEV_CARDS: one card for each tense, with its table and the irregular verb tabs.
+ *   arabiya/data/lev-convos.js  window.AR_LEV_CONVOS: Ḥiwārāt, conversations in the shape of data/conversations.js (the line in amm, its Latin in
+ *                               tr.amm): stretches of the dialogues the desk's units play in Hear, chosen in tools/lev/src/convos-amm.json.
  *   arabiya/data/lev-audio.js   window.AR_LEV_AUDIO: "<line>|amm" -> a clip of the Levantine desk where the same line exists (desk/lev/data/audio,
- *                               bundles on https://matt-mccrea.github.io/fluidez-audio-lev/). No audio file is added to the site.
+ *                               bundles on https://matt-mccrea.github.io/fluidez-audio-lev/), else the phone's own clip of it (tools/lev/src/phone-audio.json,
+ *                               made by tools/lev/build-word-audio.py with the desk's voices, bundles words-<hash>.bin in the same repo). No audio file
+ *                               is added to the site.
+ *   node tools/lev/build-phone.js --missing   prints the lines with no desk clip as JSON [{ x, tr, say }] (say: tools/lev/say.js), for build-word-audio.py
  * Every card of the track asks for the Arabic. Run after the desk units, build-rooms.js or the phrases change; then node tools/ar/bump-cache.js. */
 'use strict';
 const fs = require('fs'), vm = require('vm'), path = require('path');
@@ -64,8 +69,15 @@ const CLIPS = {};
     try { vm.runInNewContext(fs.readFileSync(dir + f, 'utf8'), ctx); } catch (e) { err('audio map ' + f + ': ' + e.message); }
   });
 })();
-const AUDIO = {};
-function clip(x, alsoAs) { const c = CLIPS[fnv(x)] || (alsoAs ? CLIPS[fnv(alsoAs)] : null); if (c) AUDIO[x + '|amm'] = c; return !!c; }
+/* the phone's own clips of the lines no desk piece has (tools/lev/build-word-audio.py); left out for --missing, so the list stays the same */
+const MISSING_MODE = process.argv.includes('--missing'), PHONE_MAP = __dirname + '/src/phone-audio.json';
+let nPhone = 0;
+if (!MISSING_MODE && fs.existsSync(PHONE_MAP)) {
+  const pm = JSON.parse(fs.readFileSync(PHONE_MAP, 'utf8'));
+  Object.keys(pm.clips).forEach(k => { const m = pm.clips[k]; if (!CLIPS[k]) { CLIPS[k] = AUDIO_BASE + pm.files[m[0]] + '#' + m[1] + ',' + m[2]; nPhone++; } });
+}
+const AUDIO = {}, MISS = {};
+function clip(x, alsoAs, tr) { const c = CLIPS[fnv(x)] || (alsoAs ? CLIPS[fnv(alsoAs)] : null); if (c) AUDIO[x + '|amm'] = c; else if (tr && !(x in MISS)) MISS[x] = tr; return !!c; }
 
 /* ---- WORDS ---- */
 const words = [], covered = new Set(); let skipped = 0;
@@ -124,7 +136,7 @@ LEX.filter(e => e.band in BI && e.gated !== false && e.x && e.tr && !/^-|-$/.tes
     push(o);
   });
 let wClips = 0;
-words.forEach(w => { if (clip(w.ar, w.full)) wClips++; delete w.full; Object.keys(w).forEach(k => w[k] === undefined && delete w[k]); });
+words.forEach(w => { if (clip(w.ar, w.full, w.tr)) wClips++; delete w.full; Object.keys(w).forEach(k => w[k] === undefined && delete w[k]); });
 
 /* ---- VERBS ---- */
 const rooms = (() => { const c = { window: {} }; vm.runInNewContext(fs.readFileSync(R + 'desk/lev/data-rooms.js', 'utf8'), c); return c.window.LEV_ROOMS; })();
@@ -167,7 +179,7 @@ function rowsOf(v, tense) {
   return c.map((x, i) => [PRON[i][0], tense === 'subj' ? BIDDI[i][0] + ' ' + BIDDI[i][1] : PRON[i][1] + ' ' + PRON[i][2], x[0] + ' ' + x[1]]);
 }
 function ex(list) {
-  return list.map(([s, t, en]) => { const x = mark(s, t); if (!x) { err('card example does not read: ' + s + ' | ' + t); return null; } clip(x); return { ar: x, tr: t, en }; }).filter(Boolean);
+  return list.map(([s, t, en]) => { const x = mark(s, t); if (!x) { err('card example does not read: ' + s + ' | ' + t); return null; } clip(x, null, t); return { ar: x, tr: t, en }; }).filter(Boolean);
 }
 const model = verbs.find(v => v.tr === 'shirib') || verbs.find(v => !v.irr && ['past', 'pres', 'subj', 'imp'].every(t => rowsOf(v, t)));
 const CARD_DEF = {
@@ -209,12 +221,40 @@ const phrases = []; let pClips = 0;
 BASE.forEach(p => {
   const a = AMM[p.id]; if (!a) { err('phrase ' + p.id + ': no Ammani line'); return; }
   const x = mark(a[0], a[1]); if (!x) { err('phrase ' + p.id + ': ' + a[0] + ' does not read as ' + a[1]); return; }
-  if (clip(x)) pClips++;
+  if (clip(x, null, a[1])) pClips++;
   const note = p.n && !/sh[āa]m[īi]|beirut|leban|syri|damascus/i.test(p.n) ? p.n : undefined;
   phrases.push({ id: p.id, en: p.en, amm: x, msa: p.msa, egy: p.egy, th: p.th, b: p.b, n: note,
     alt: { amm: [], msa: (p.alt && p.alt.msa) || [], egy: (p.alt && p.alt.egy) || [] }, tr: { amm: a[1], msa: p.tr.msa, egy: p.tr.egy } });
 });
 Object.keys(AMM).forEach(id => { if (!BASE.some(p => p.id === id)) err('phrases-amm.json: ' + id + ' is not a phrase'); });
+
+/* ---- CONVERSATIONS: stretches of the desk's Hear dialogues, the learner speaking for one of the two (src/convos-amm.json) ---- */
+const convos = []; let cClips = 0, cLines = 0;
+JSON.parse(fs.readFileSync(__dirname + '/src/convos-amm.json', 'utf8')).convos.forEach(d => {
+  const u = UNITS.find(x => x.id === d.u), h = u && (u.hear || [])[d.h], id = 'amm-' + d.u + (d.h ? '-' + d.h : ''), lab = 'conversation ' + id + ': ';
+  if (!h) { err(lab + 'no hear piece ' + d.h + ' in ' + d.u); return; }
+  const ls = h.paras.flat().slice(d.from, d.to + 1), who = [...new Set(ls.map(l => l.s))];
+  if (ls.length < 5 || ls.length > 12) err(lab + ls.length + ' lines (5 to 12)');
+  if (who.length !== 2 || who.indexOf(d.you) === -1) { err(lab + 'speakers ' + who.join(', ') + ', the learner ' + d.you); return; }
+  const other = who.find(s => s !== d.you), lines = ls.map(l => {
+    const x = String(l.x).trim(), tr = String(Array.isArray(l.tr) ? l.tr[0] : l.tr).trim(), en = String(l.en || '').trim();
+    if (!isAr(x) || !tr || !en || isAr(en)) err(lab + 'a line without its script, Latin or English: ' + x);
+    if (!Rd.matches(x, tr)) err(lab + x + ' does not read as ' + tr);
+    if (/[–—]/.test(en + tr)) err(lab + 'a dash: ' + en);
+    cLines++; if (clip(x, null, tr)) cClips++;
+    return { who: l.s === d.you ? 'a' : 'b', en, amm: x, tr: { amm: tr } };
+  });
+  if (lines.filter(l => l.who === 'a').length < 3) err(lab + 'the learner has fewer than three lines');
+  convos.push({ id, en: h.title, th: d.th, b: u.band, you: 'a', roles: { a: 'You (' + (d.as || d.you) + ')', b: other }, lines });
+});
+if (new Set(convos.map(c => c.id)).size !== convos.length) err('two conversations with one id');
+convos.forEach(c => { if (/[–—]/.test(c.en + JSON.stringify(c.roles))) err('conversation ' + c.id + ': a dash in its title or roles'); });
+
+if (MISSING_MODE) {   // the lines to record: no desk clip (the phone's own clips are not looked at)
+  const SAY = require('./say.js'), FIX = JSON.parse(fs.readFileSync(__dirname + '/src/say-fix.json', 'utf8'));
+  fs.writeSync(1, JSON.stringify(Object.keys(MISS).map(x => ({ x, tr: MISS[x], say: SAY.say(MISS[x], { fix: FIX, x }) }))));   // a pipe is not flushed by process.exit
+  process.exit(errs ? 1 : 0);
+}
 
 /* ---- the gate: every card asks for the Arabic, nothing shows a dash ---- */
 words.forEach(w => { if (!isAr(w.ar) || isAr(w.en)) err('word card does not ask for the Arabic: ' + w.ar + ' = ' + w.en); });
@@ -233,8 +273,10 @@ out('data/lev-words.js', 'Ṭalāqa Ammani words, from the Levantine desk\'s uni
 out('data/lev-verbs.js', 'Ṭalāqa Ammani verbs, from tools/lev/course-verbs.js and conj.js', { AR_LEV_VERBS: verbs, AR_LEV_IRREGULAR: IRR });
 out('data/lev-phrases.js', 'Ṭalāqa phrases with the Ammani column, from tools/lev/src/phrases-amm.json and tools/ar/src/phrases.json', { AR_LEV_PHRASES: phrases });
 out('data/lev-cards.js', 'Ṭalāqa Ammani tense cards', { AR_LEV_CARDS: CARDS });
-out('data/lev-audio.js', 'Ṭalāqa Ammani clips, reused from the Levantine desk (bundles at ' + AUDIO_BASE + ')', { AR_LEV_AUDIO: AUDIO });
+out('data/lev-convos.js', 'Ṭalāqa Ammani conversations, from the Hear dialogues of the Levantine desk (tools/lev/src/convos-amm.json)', { AR_LEV_CONVOS: convos });
+out('data/lev-audio.js', 'Ṭalāqa Ammani clips, from the Levantine desk and tools/lev/build-word-audio.py (bundles at ' + AUDIO_BASE + ')', { AR_LEV_AUDIO: AUDIO });
 const nIrr = verbs.filter(v => v.irr).length;
 console.log(`words ${words.length} (${nDesk} from the units, ${words.length - nDesk} more from the lexicon, ${skipped} list entries left out); ` +
   `verbs ${verbs.length} (${nIrr} irregular, ${vCells} forms, ${vMiss} without a table); phrases ${phrases.length}; cards ${Object.keys(CARDS).length}; ` +
-  `desk clips ${Object.keys(CLIPS).length}, reused ${Object.keys(AUDIO).length} (words ${wClips}, phrases ${pClips}); words without audio ${words.length - wClips}`);
+  `conversations ${convos.length} (${cLines} lines, ${cClips} with a clip); clips ${Object.keys(CLIPS).length - nPhone} of the desk and ${nPhone} of the phone, ` +
+  `used ${Object.keys(AUDIO).length} (words ${wClips}, phrases ${pClips}); without audio: words ${words.length - wClips}, phrases ${phrases.length - pClips}, lines in all ${Object.keys(MISS).length}`);

@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'tdc6cc4c6';
+var CACHE_VERSION = 't32e8066c';
 var CACHE_NAME = 'talaqa-' + CACHE_VERSION;
 /* Audio bundles are named by their content hash, so they never go stale: they live
  * in their own cache that a new version keeps, and nothing is downloaded twice. */
@@ -59,6 +59,7 @@ var ASSETS = [
   './data/lev-verbs.js',
   './data/lev-phrases.js',
   './data/lev-cards.js',
+  './data/lev-convos.js',
   './data/lev-audio.js',
   './js/lev-read.js',
   './js/lev-check.js',
