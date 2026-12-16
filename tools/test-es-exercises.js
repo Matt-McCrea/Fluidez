@@ -14,7 +14,7 @@ es.forEach(c => c.story.forEach(s => { if (/^(b2|c1)/.test(c.id)) ok(s.questions
 /* a pick of a B2 or C1 test of these units is not also in its lesson */
 es.filter(c => /^(b2-(0\d|1[0-2])|c1-(0\d|10))$/.test(c.id)).forEach(c => { const ks = new Set([].concat(...c.lessons.map(l => [].concat(...l.sets.filter(s => s.kind === 'choose').map(s => s.items.map(i => i.q + i.options[0])))))); c.test.forEach(t => t.kind === 'choose' && ok(!ks.has(t.q + t.options[0]), c.id + ': test repeats ' + t.q)); });
 /* a recap stands on the instalment after the one it tells: the first instalment of a desk has none, and no recap opens with a name its own pages bring in */
-['fr', 'nl', 'ru', 'ar', 'ga'].forEach(l => { const cs = chapters(l); ok(!cs[0].story[0].recap, l + ': the first instalment has a recap'); });
+['fr', 'nl', 'ru', 'ar', 'ga'].forEach(l => { const cs = chapters(l).filter(c => !c.bridge); ok(!cs[0].story[0].recap, l + ': the first instalment has a recap'); });
 const said = { fr: ['a1-08', 'line of towns'], ru: ['a1-11', 'took the letter home'], ar: ['a1-10', 'find Musa in'], ga: ['a1-12', 'comes to N'] };
 Object.keys(said).forEach(l => { const c = chapters(l).find(x => x.id === said[l][0]); ok(!String(c.story[0].recap || '').includes(said[l][1]), l + ' ' + c.id + ': the recap tells its own instalment'); });
 console.log(errors + ' problems'); process.exit(errors ? 1 : 0);

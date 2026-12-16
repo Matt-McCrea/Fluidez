@@ -340,3 +340,10 @@ From docs/levantine/research-levels.md; the units stay, these points move or are
 - Negation with -š (baʕrafiš, fīš, mafīš): taught for recognition (a speaker or two use it), accepted in typed answers, never asked for.
 - Levels: A1 to B2 here is ACTFL Novice High to Advanced Mid.
 - Frequency: lex.js now adds a final ة spelled ه in the Shami counts (264 more words with a count; numbers 3 to 10 and feminine nouns now in the bands).
+
+## The switch (15 Dec 2026, step 8 with the bridge of step 9)
+- Ṭalāqa's entries open `desk/lev/`: the phone app's Today names the Levantine desk (`desk: 'lev'` in arabiya's Hoy settings, read by shared/hoy.js); README lists both desks. The Standard desk is Ṭalāqa Fuṣḥā (title, manifest, brand) and stays at `desk/ar/`.
+- `desk/ar/reading.js`: someone new below Levantine A2 unit 1 (desk.lev.* in the browser) is told it is the reading course, with Open anyway and Go to spoken Arabic; existing desk.ar progress is never held back; everyone else sees the Honest note with a link back, and a learner from Levantine gets the bridge unit first (Skip it). The look-up adds "In Amman: ..." from `DESK_LOOKUP.amman` (build-lookup-lite.js ar, from the lexicon's msa field).
+- `desk/lev/fusha-card.js`: from Levantine A2, Home shows "Standard Arabic reading: next unit" with the suggested pace.
+- The bridge unit `tools/desk/src/ar/bridge.json` (a1-00, four lessons and a test of 12); build.js prepends it as optional and bridge, gate.js checks it as a short unit. The word swaps are the lexicon's msa field, with the Standard word for the sense set in `tools/lev/src/msa-fix.json` (applied by `lex.js build` and `lex.js msa`).
+- Still to do: the MSA A2 and B1 dialect tables and pieces in the lexicon's Ammani; "You know these from spoken Arabic" for the MSA A1 letters lessons; the Honest note on the MSA B2 home and checkpoint.

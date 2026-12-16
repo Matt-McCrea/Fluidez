@@ -124,7 +124,7 @@ async def main():
     print(L, len(jobs), 'lines', sum(len(x) for x in jobs), 'chars', flush=True)
     await asyncio.gather(*(one(x, e, alt(e), sem, st) for x, e in jobs.items()))
     # smaller files for the site: 32 kbit mono mp3 (Irish, the largest: 20 kbit AAC at 16 kHz, made with afconvert on a Mac); the 48 kbit originals stay in vendor/
-    AAC = L == 'ga'
+    AAC = L in ('ga', 'lev')   # lev bundles live in their own repo (fluidez-audio-lev), served by its GitHub Pages
     from concurrent.futures import ThreadPoolExecutor
     S32 = CL + ('-aac' if AAC else '-32'); os.makedirs(S32, exist_ok=True)
     def small(f): return os.path.join(S32, os.path.basename(f)[:-4] + '.aac') if AAC else os.path.join(S32, os.path.basename(f))

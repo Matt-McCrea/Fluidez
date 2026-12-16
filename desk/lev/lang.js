@@ -113,7 +113,7 @@
         if (v) { if (v.tr) add(v.tr, { e: e }); if (v.prTr) add(v.prTr, { e: e, path: ['pres'] }); }
       });
     },
-    code: 'lev', name: 'Arabic (Amman)', bcp: 'ar-JO', dir: 'rtl', app: 'arabiya', appName: 'Ṭalāqa', glob: 'AR', dataGlob: 'LEV', dataBase: 'data/', audioFile: 'audio.js', audioSuffix: '|lev', text: AR,
+    code: 'lev', name: 'Arabic (Amman)', bcp: 'ar-JO', dir: 'rtl', app: 'arabiya', appName: 'Ṭalāqa', glob: 'AR', dataGlob: 'LEV', dataBase: 'data/', audioFile: 'audio.js', audioBase: 'https://matt-mccrea.github.io/fluidez-audio-lev/', audioSuffix: '|lev', text: AR,
     accents: 'ʔ ʕ ḥ ṣ ḍ ṭ ẓ ā ē ī ō ū ء أ إ ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه ة و ؤ ي ئ ى ؟ ،'.split(' '), nearNote: 'Right, but look at the spelling',
     bare: function (s) { s = String(s); return isScript(s) ? AR.loose(s) : foldLatin(s).replace(/ /g, ''); },
     prefixes: function (k) {

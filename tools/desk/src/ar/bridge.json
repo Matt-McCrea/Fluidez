@@ -1,0 +1,443 @@
+{
+  "id": "a1-00",
+  "band": "A1",
+  "n": 0,
+  "title": "From spoken to Standard",
+  "goal": "For learners who speak the Arabic of Amman: read Standard Arabic aloud, and know what changes from the Arabic you speak.",
+  "canDo": [
+    "Read ق, ث, ذ and ظ as Standard Arabic says them, with ay, aw and every vowel",
+    "Hear and read the endings of nouns, and know why newsreaders sound different",
+    "Use the Standard present, future and negatives in place of b-, raḥ, mā and mish",
+    "Swap the commonest Amman words for their Standard words"
+  ],
+  "bridge": true,
+  "optional": true,
+  "lessons": [
+    {
+      "id": "a1-00-1",
+      "title": "Sounds and letters",
+      "te": "الْأَصْوَاتُ وَالْحُرُوفُ",
+      "canDo": "Read a Standard word as it is written: q, th, dh and ẓ, ay and aw, and every vowel.",
+      "intro": "Standard Arabic says every letter as it is written. Where Amman says ʔ for ق, t for ث and d for ذ, Standard says q, th and dh. You will read the same words both ways.",
+      "words": [
+        { "x": "قَهْوَة", "en": "coffee", "tr": "qahwa" },
+        { "x": "قَلْب", "en": "heart", "tr": "qalb" },
+        { "x": "ثَلَاثَة", "en": "three", "tr": "thalātha" },
+        { "x": "كَثِير", "en": "a lot, many", "tr": "kathīr" },
+        { "x": "هٰذَا", "en": "this (with a masculine noun)", "tr": "hādhā" },
+        { "x": "ظَلَّ، يَظَلُّ", "en": "to stay", "tr": "ẓalla, yaẓallu" },
+        { "x": "بَيْت", "en": "house", "tr": "bayt" },
+        { "x": "يَوْم", "en": "day", "tr": "yawm" },
+        { "x": "مَدْرَسَة", "en": "school", "tr": "madrasa" },
+        { "x": "وَقْت", "en": "time", "tr": "waqt" },
+        { "x": "قَرِيب", "en": "near", "tr": "qarīb" },
+        { "x": "كَبِير", "en": "big", "tr": "kabīr" },
+        { "x": "أَوْلَاد", "en": "children, boys", "tr": "awlād" },
+        { "x": "كُلّ", "en": "every, all", "tr": "kull" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Letters said as they are written" },
+        { "t": "p", "html": "In Amman, ق is mostly a catch in the throat, ʔ: <b>قَهْوة</b> (ʔahwe). Standard Arabic says a deep q, far back in the mouth: <b>قَهْوَة</b> (qahwa). ث, ذ and ظ are said with the tip of the tongue between the teeth: th as in <i>thin</i>, dh as the th of <i>this</i>, and ẓ, a heavy dh." },
+        { "t": "table", "head": ["Letter", "Amman", "How it sounds", "Standard", "How it sounds"], "rows": [
+          ["ق: ʔ in Amman, q in Standard", "قَهْوة", "ʔahwe", "قَهْوَة", "qahwa"],
+          ["ث: t in Amman, th in Standard", "تْلاتة", "tlāte", "ثَلَاثَة", "thalātha"],
+          ["ذ: d in Amman, dh in Standard", "هادا", "hāda", "هٰذَا", "hādhā"],
+          ["ظ: ḍ in Amman, ẓ in Standard", "ضَلّ", "ḍall", "ظَلَّ", "ẓalla"]
+        ], "targetCols": [1, 3] },
+        { "t": "p", "html": "Amman writes these words with ت, د and ض, as it says them. Standard keeps ث, ذ and ظ, so the spelling tells you the sound. Words that Amman takes from Standard keep the letter there too, said s and z: <b>ثَقافة</b> (saqāfe), culture." },
+        { "t": "h", "text": "ay and aw, -a and -at" },
+        { "t": "p", "html": "Where Amman says ē and ō, Standard says ay and aw: bēt is <b>بَيْت</b> (bayt), yōm is <b>يَوْم</b> (yawm). The ending ة is -e or -a in Amman and always -a in Standard. Before a word that owns it, ة is -at: <b>مَدْرَسَةُ سَلْمَى</b> (madrasatu Salmā), Salma's school." },
+        { "t": "table", "head": ["English", "Amman", "How it sounds", "Standard", "How it sounds"], "rows": [
+          ["house", "بيت", "bēt", "بَيْت", "bayt"],
+          ["day", "يوم", "yōm", "يَوْم", "yawm"],
+          ["voice", "صوت", "ṣōt", "صَوْت", "ṣawt"],
+          ["school", "مَدْرَسة", "madrase", "مَدْرَسَة", "madrasa"],
+          ["time", "وَقْت", "waʔt", "وَقْت", "waqt"]
+        ], "targetCols": [1, 3] },
+        { "t": "h", "text": "Every letter has its vowel" },
+        { "t": "p", "html": "Amman drops short vowels, so ktīr and tnēn begin with two consonants. Standard keeps them: <b>كَثِير</b> (kathīr), <b>اِثْنَانِ</b> (ithnāni). Every Standard text in this course carries its vowel marks, so you can read each word as it is said." },
+        { "t": "ex", "items": [
+          { "x": "هٰذَا بَيْتٌ كَبِيرٌ.", "en": "This is a big house.", "tr": "hādhā baytun kabīr." },
+          { "x": "أَشْرَبُ الْقَهْوَةَ كُلَّ يَوْمٍ.", "en": "I drink coffee every day.", "tr": "ashrabu l-qahwata kulla yawm." },
+          { "x": "عِنْدِي ثَلَاثَةُ أَوْلَادٍ.", "en": "I have three children.", "tr": "ʿindī thalāthatu awlād." },
+          { "x": "الْمَدْرَسَةُ قَرِيبَةٌ مِنَ الْبَيْتِ.", "en": "The school is near the house.", "tr": "al-madrasatu qarībatun mina l-bayt." },
+          { "x": "لَيْسَ عِنْدِي وَقْتٌ.", "en": "I don't have time.", "tr": "laysa ʿindī waqt." }
+        ] },
+        { "t": "note", "html": "This course writes ʿ for ع and ʾ for the hamza; the spoken course writes ʕ and ʔ. They are the same sounds.<br>Standard keeps ج as j everywhere, as Amman does." }
+      ],
+      "rules": [
+        "ق is q, ث th, ذ dh, ظ ẓ, as written",
+        "ē is ay and ō is aw: bayt, yawm",
+        "ة is -a, and -at before a word that owns it",
+        "Every letter has its vowel: kathīr, not ktīr"
+      ],
+      "sets": [
+        { "kind": "choose", "title": "How does Standard say it?", "items": [
+          { "q": "How does Standard Arabic say قَهْوَة (coffee)?", "options": ["qahwa", "ʔahwe", "gahwa"], "answer": 0, "why": "ق is q in Standard Arabic." },
+          { "q": "How does Standard Arabic say ثَلَاثَة (three)?", "options": ["tlāte", "thalātha", "salāsa"], "answer": 1, "why": "ث is th, every letter has its vowel, and ة is -a." },
+          { "q": "How does Standard Arabic say بَيْت (house)?", "options": ["bēt", "bīt", "bayt"], "answer": 2, "why": "Where Amman says ē, Standard says ay." },
+          { "q": "How does Standard Arabic say هٰذَا (this)?", "options": ["hādhā", "hāda", "hāza"], "answer": 0, "why": "ذ is dh, the th of this." },
+          { "q": "What does this mean?", "options": ["I make coffee every day.", "I drink coffee every morning.", "I drink coffee every day."], "answer": 2, "why": "أَشْرَبُ = I drink, كُلَّ يَوْمٍ = every day.", "x": "أَشْرَبُ الْقَهْوَةَ كُلَّ يَوْمٍ.", "tr": "ashrabu l-qahwata kulla yawm." },
+          { "q": "How does Standard Arabic say يَوْم (day)?", "options": ["yōm", "yūm", "yawm"], "answer": 2, "why": "Where Amman says ō, Standard says aw." },
+          { "q": "What does this mean?", "options": ["The school is far from the house.", "The school is near the house.", "The house is near the school."], "answer": 1, "why": "قَرِيبَةٌ مِنْ = near; the school comes first.", "x": "الْمَدْرَسَةُ قَرِيبَةٌ مِنَ الْبَيْتِ.", "tr": "al-madrasatu qarībatun mina l-bayt." },
+          { "q": "What does this mean?", "options": ["I have three children.", "I have two children.", "I have three brothers."], "answer": 0, "why": "ثَلَاثَةُ = three, أَوْلَادٍ = children.", "x": "عِنْدِي ثَلَاثَةُ أَوْلَادٍ.", "tr": "ʿindī thalāthatu awlād." }
+        ] },
+        { "kind": "match", "title": "Match the words", "items": [
+          { "x": "قَلْب", "en": "heart", "tr": "qalb" },
+          { "x": "ثَلَاثَة", "en": "three", "tr": "thalātha" },
+          { "x": "كَثِير", "en": "a lot, many", "tr": "kathīr" },
+          { "x": "وَقْت", "en": "time", "tr": "waqt" },
+          { "x": "ظَلَّ", "en": "to stay", "tr": "ẓalla" },
+          { "x": "مَدْرَسَة", "en": "school", "tr": "madrasa" }
+        ] },
+        { "kind": "gap", "title": "Put in the Standard word", "help": "Type Arabic letters. Vowel marks are optional.", "items": [
+          { "q": "أَشْرَبُ ___ كُلَّ يَوْمٍ.", "x": "الْقَهْوَةَ", "en": "I drink coffee every day.", "why": "Coffee is قَهْوَة; here with الْ.", "tr": "al-qahwata", "alts": ["قَهْوَةً"] },
+          { "q": "عِنْدِي ___ أَوْلَادٍ.", "x": "ثَلَاثَةُ", "en": "I have three children.", "why": "Three is ثَلَاثَة in Standard, written with ث.", "tr": "thalāthatu" },
+          { "q": "هٰذَا ___ كَبِيرٌ.", "x": "بَيْتٌ", "en": "This is a big house.", "why": "House is بَيْت, said bayt.", "tr": "baytun" },
+          { "q": "لَيْسَ عِنْدِي ___.", "x": "وَقْتٌ", "en": "I don't have time.", "why": "Time is وَقْت, said waqt.", "tr": "waqtun" },
+          { "q": "الْمَدْرَسَةُ ___ مِنَ الْبَيْتِ.", "x": "قَرِيبَةٌ", "en": "The school is near the house.", "why": "Near is قَرِيب; with a feminine noun, قَرِيبَة.", "tr": "qarībatun" },
+          { "q": "عِنْدِي وَقْتٌ ___.", "x": "كَثِيرٌ", "en": "I have a lot of time.", "why": "A lot is كَثِير in Standard, with ث and a vowel after the first letter.", "tr": "kathīrun" }
+        ] },
+        { "kind": "type", "title": "Say it in Standard Arabic", "help": "Type Arabic letters. Vowel marks are never needed.", "items": [
+          { "en": "This is a big house.", "x": "هٰذَا بَيْتٌ كَبِيرٌ.", "tr": "hādhā baytun kabīr.", "why": "This is هٰذَا, with ذ." },
+          { "en": "I have three children.", "x": "عِنْدِي ثَلَاثَةُ أَوْلَادٍ.", "tr": "ʿindī thalāthatu awlād.", "why": "Three is ثَلَاثَة, with ث." },
+          { "en": "I don't have time.", "x": "لَيْسَ عِنْدِي وَقْتٌ.", "tr": "laysa ʿindī waqt.", "alts": ["مَا عِنْدِي وَقْتٌ."], "why": "Time is وَقْت, with ق." },
+          { "en": "The school is near the house.", "x": "الْمَدْرَسَةُ قَرِيبَةٌ مِنَ الْبَيْتِ.", "tr": "al-madrasatu qarībatun mina l-bayt.", "why": "School is مَدْرَسَة, and near is قَرِيبَة with it." },
+          { "en": "I drink coffee every day.", "x": "أَشْرَبُ الْقَهْوَةَ كُلَّ يَوْمٍ.", "tr": "ashrabu l-qahwata kulla yawm.", "alts": ["أَشْرَبُ قَهْوَةً كُلَّ يَوْمٍ.", "كُلَّ يَوْمٍ أَشْرَبُ الْقَهْوَةَ.", "كُلَّ يَوْمٍ أَشْرَبُ قَهْوَةً."], "why": "Every day: كُلَّ يَوْمٍ." },
+          { "en": "This house is big.", "x": "هٰذَا الْبَيْتُ كَبِيرٌ.", "tr": "hādhā l-baytu kabīr.", "why": "This house: هٰذَا الْبَيْتُ, with الْ on the noun." }
+        ] },
+        { "kind": "personal", "title": "About you", "items": [
+          { "prompt": "Write two sentences in Standard Arabic about your home and your day: one with هٰذَا or عِنْدِي, one with كُلَّ يَوْمٍ.", "checks": [
+            { "label": "this, or I have", "type": "contains", "any": ["هذا", "عندي", "وعندي"] },
+            { "label": "every day", "type": "contains", "any": ["كل يوم"] }
+          ], "model": "هٰذَا بَيْتِي. أَشْرَبُ الْقَهْوَةَ كُلَّ يَوْمٍ." }
+        ] }
+      ]
+    },
+    {
+      "id": "a1-00-2",
+      "title": "Endings",
+      "te": "أَوَاخِرُ الْكَلِمَاتِ",
+      "canDo": "Read the endings of Standard nouns, and leave the last one off at a pause.",
+      "intro": "Standard Arabic puts a short vowel at the end of nouns, and n after it on a word without الْ. Amman never says them. You need them to read aloud, and they are why newsreaders sound different.",
+      "words": [
+        { "x": "كِتَاب", "en": "book", "tr": "kitāb" },
+        { "x": "طَالِب", "en": "student", "tr": "ṭālib" },
+        { "x": "جَدِيد", "en": "new", "tr": "jadīd" },
+        { "x": "الْأَخْبَار", "en": "the news", "tr": "al-akhbār" },
+        { "x": "مُذِيع", "en": "newsreader, presenter", "tr": "mudhīʿ" },
+        { "x": "صَدِيق", "en": "friend", "tr": "ṣadīq" },
+        { "x": "جَمِيل", "en": "beautiful", "tr": "jamīl" },
+        { "x": "رِسَالَة", "en": "letter, message", "tr": "risāla" },
+        { "x": "مَدِينَة", "en": "city", "tr": "madīna" },
+        { "x": "قَرَأَ، يَقْرَأُ", "en": "to read", "tr": "qaraʾa, yaqraʾu" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Three endings" },
+        { "t": "p", "html": "A Standard noun ends in -u, -a or -i, by its job in the sentence. Amman says <b>الْكْتاب</b> (il-ktāb) everywhere; Standard says al-kitābu, al-kitāba or al-kitābi." },
+        { "t": "table", "head": ["Ending", "When", "Example", "How it sounds"], "rows": [
+          ["-u", "the subject, and a word on its own", "الْكِتَابُ جَدِيدٌ.", "al-kitābu jadīd. The book is new."],
+          ["-a", "the object of a verb", "قَرَأْتُ الْكِتَابَ.", "qaraʾtu l-kitāb. I read the book."],
+          ["-i", "after فِي, مِنْ or عَلَى, and on the second of two nouns, as in Salma's school", "فِي الْكِتَابِ", "fī l-kitāb. in the book"]
+        ], "targetCols": [2] },
+        { "t": "h", "text": "Tanwīn: -un, -an, -in" },
+        { "t": "p", "html": "A word without الْ adds n after the ending: <b>كِتَابٌ</b> (kitābun), a book. The marks are doubled: ـٌ ـً ـٍ. With -an an alif is written too, unless the word ends in ة: <b>كِتَابًا</b> (kitāban), <b>رِسَالَةً</b> (risālatan)." },
+        { "t": "table", "head": ["", "with الْ", "How it sounds", "without الْ", "How it sounds"], "rows": [
+          ["subject", "الْكِتَابُ", "al-kitābu", "كِتَابٌ", "kitābun"],
+          ["object", "الْكِتَابَ", "al-kitāba", "كِتَابًا", "kitāban"],
+          ["after فِي", "الْكِتَابِ", "al-kitābi", "كِتَابٍ", "kitābin"]
+        ], "targetCols": [1, 3] },
+        { "t": "h", "text": "The pause" },
+        { "t": "p", "html": "At the end of a sentence, or wherever you stop for breath, the last ending is not said: <b>الْكِتَابُ جَدِيدٌ.</b> is read al-kitābu jadīd. ة at a pause is said -a: <b>مَدِينَة</b> (madīna). This is how most people read Standard aloud, and it sounds nearer to Amman than the full form." },
+        { "t": "h", "text": "Why newsreaders sound different" },
+        { "t": "p", "html": "A newsreader says every ending inside the sentence, with q, th and dh, and every short vowel. On the street in Amman you hear the same words with none of them: <b>الْكْتاب جْديد</b> (il-ktāb jdīd). The endings add no new words, and a mistake in one rarely stops people understanding you." },
+        { "t": "ex", "items": [
+          { "x": "الطَّالِبُ فِي الْمَدْرَسَةِ.", "en": "The student is at school.", "tr": "aṭ-ṭālibu fī l-madrasa." },
+          { "x": "قَرَأْتُ رِسَالَةً جَمِيلَةً.", "en": "I read a beautiful letter.", "tr": "qaraʾtu risālatan jamīla." },
+          { "x": "هٰذِهِ مَدِينَةٌ كَبِيرَةٌ.", "en": "This is a big city.", "tr": "hādhihi madīnatun kabīra." },
+          { "x": "صَدِيقِي طَالِبٌ جَدِيدٌ.", "en": "My friend is a new student.", "tr": "ṣadīqī ṭālibun jadīd." },
+          { "x": "يَقْرَأُ الْمُذِيعُ الْأَخْبَارَ.", "en": "The newsreader reads the news.", "tr": "yaqraʾu l-mudhīʿu l-akhbār." }
+        ] },
+        { "t": "note", "html": "With my, -ī, the ending is not heard: <b>صَدِيقِي</b> (ṣadīqī).<br>هٰذِهِ (hādhihi) is this with a feminine noun, هٰذَا with a masculine one." }
+      ],
+      "rules": [
+        "Subject -u, object -a, after فِي and of -i",
+        "Without الْ add n: kitābun, kitāban, kitābin",
+        "At a pause the last ending is not said",
+        "Newsreaders say every ending; nobody does in the street"
+      ],
+      "sets": [
+        { "kind": "choose", "title": "Which ending?", "items": [
+          { "q": "The book is new.", "options": ["الْكِتَابُ جَدِيدٌ.", "الْكِتَابَ جَدِيدٌ.", "الْكِتَابِ جَدِيدٌ."], "answer": 0, "why": "The subject ends in -u." },
+          { "q": "I read the book.", "options": ["قَرَأْتُ الْكِتَابُ.", "قَرَأْتُ الْكِتَابِ.", "قَرَأْتُ الْكِتَابَ."], "answer": 2, "why": "The object of a verb ends in -a." },
+          { "q": "in the city", "options": ["فِي الْمَدِينَةُ", "فِي الْمَدِينَةِ", "فِي الْمَدِينَةَ"], "answer": 1, "why": "After فِي the noun ends in -i." },
+          { "q": "a new student (the subject)", "options": ["طَالِبٌ جَدِيدٌ", "طَالِبًا جَدِيدًا", "طَالِبٍ جَدِيدٍ"], "answer": 0, "why": "The subject, without الْ: -un on the noun and on its adjective." },
+          { "q": "What does this mean?", "options": ["I wrote a beautiful letter.", "I read a beautiful letter.", "I read a long letter."], "answer": 1, "why": "قَرَأْتُ = I read; رِسَالَةً is the object, so -an.", "x": "قَرَأْتُ رِسَالَةً جَمِيلَةً.", "tr": "qaraʾtu risālatan jamīla." },
+          { "q": "Who did I hear the news from?", "options": ["from my teacher", "from the newsreader", "from my friend"], "answer": 2, "why": "صَدِيقِي = my friend.", "x": "سَمِعْتُ الْأَخْبَارَ مِنْ صَدِيقِي.", "tr": "samiʿtu l-akhbāra min ṣadīqī." },
+          { "q": "How is الْكِتَابُ جَدِيدٌ. read, with a pause at the end?", "options": ["al-kitābu jadīd", "al-kitāb jadīdun", "il-ktāb jdīd"], "answer": 0, "why": "At a pause only the last ending goes; il-ktāb jdīd is Amman." },
+          { "q": "What does this mean?", "options": ["This city is big.", "This is a big city.", "This is a beautiful city."], "answer": 1, "why": "No الْ on مَدِينَةٌ: a city. This city would be هٰذِهِ الْمَدِينَةُ.", "x": "هٰذِهِ مَدِينَةٌ كَبِيرَةٌ.", "tr": "hādhihi madīnatun kabīra." }
+        ] },
+        { "kind": "match", "title": "Match the form to its sound", "items": [
+          { "x": "كِتَابٌ", "en": "kitābun", "tr": "kitābun" },
+          { "x": "كِتَابًا", "en": "kitāban", "tr": "kitāban" },
+          { "x": "كِتَابٍ", "en": "kitābin", "tr": "kitābin" },
+          { "x": "الْكِتَابُ", "en": "al-kitābu", "tr": "al-kitābu" },
+          { "x": "الْكِتَابَ", "en": "al-kitāba", "tr": "al-kitāba" },
+          { "x": "الْكِتَابِ", "en": "al-kitābi", "tr": "al-kitābi" }
+        ] },
+        { "kind": "order", "title": "Put the words in order", "items": [
+          { "en": "The student is at school.", "x": "الطَّالِبُ فِي الْمَدْرَسَةِ", "tr": "aṭ-ṭālibu fī l-madrasa" },
+          { "en": "I read a beautiful letter.", "x": "قَرَأْتُ رِسَالَةً جَمِيلَةً", "tr": "qaraʾtu risālatan jamīla" },
+          { "en": "My friend is a new student.", "x": "صَدِيقِي طَالِبٌ جَدِيدٌ", "tr": "ṣadīqī ṭālibun jadīd" },
+          { "en": "This is a big city.", "x": "هٰذِهِ مَدِينَةٌ كَبِيرَةٌ", "tr": "hādhihi madīnatun kabīra" },
+          { "en": "The newsreader reads the news.", "x": "يَقْرَأُ الْمُذِيعُ الْأَخْبَارَ", "tr": "yaqraʾu l-mudhīʿu l-akhbār", "alts": ["الْمُذِيعُ يَقْرَأُ الْأَخْبَارَ"] },
+          { "en": "I heard the news from my friend.", "x": "سَمِعْتُ الْأَخْبَارَ مِنْ صَدِيقِي", "tr": "samiʿtu l-akhbāra min ṣadīqī" }
+        ] },
+        { "kind": "type", "title": "Say it in Standard Arabic", "help": "Type Arabic letters. Vowel marks are never needed.", "items": [
+          { "en": "The book is new.", "x": "الْكِتَابُ جَدِيدٌ.", "tr": "al-kitābu jadīd.", "why": "Book is كِتَاب, new is جَدِيد." },
+          { "en": "I read the book.", "x": "قَرَأْتُ الْكِتَابَ.", "tr": "qaraʾtu l-kitāb.", "why": "I read (in the past): قَرَأْتُ." },
+          { "en": "The student is in the city.", "x": "الطَّالِبُ فِي الْمَدِينَةِ.", "tr": "aṭ-ṭālibu fī l-madīna.", "why": "City is مَدِينَة; after فِي it ends in -i." },
+          { "en": "This is a beautiful letter.", "x": "هٰذِهِ رِسَالَةٌ جَمِيلَةٌ.", "tr": "hādhihi risālatun jamīla.", "why": "Letter is feminine, so هٰذِهِ and جَمِيلَة." },
+          { "en": "My friend is a newsreader.", "x": "صَدِيقِي مُذِيعٌ.", "tr": "ṣadīqī mudhīʿ.", "why": "My friend: صَدِيقِي." },
+          { "en": "The newsreader reads the news.", "x": "يَقْرَأُ الْمُذِيعُ الْأَخْبَارَ.", "tr": "yaqraʾu l-mudhīʿu l-akhbār.", "alts": ["الْمُذِيعُ يَقْرَأُ الْأَخْبَارَ."], "why": "He reads: يَقْرَأُ." }
+        ] },
+        { "kind": "personal", "title": "About you", "items": [
+          { "prompt": "Write two short sentences in Standard Arabic about a book or a city you like. Say the endings to yourself as you write.", "checks": [
+            { "label": "a book or a city", "type": "contains", "any": ["كتاب", "الكتاب", "كتابا", "مدينة", "المدينة", "مدينه", "المدينه"] },
+            { "label": "two sentences", "type": "minSentences", "n": 2 }
+          ], "model": "قَرَأْتُ كِتَابًا جَدِيدًا. الْكِتَابُ جَمِيلٌ." }
+        ] }
+      ]
+    },
+    {
+      "id": "a1-00-3",
+      "title": "The verb",
+      "te": "الْفِعْلُ",
+      "canDo": "Say I write, I will write, I don't, didn't and won't write in Standard Arabic.",
+      "intro": "The Standard verb has the letters of the Amman verb, but no b- in front and a vowel at the end. The future and the negatives use other small words: سَـ and سَوْفَ, لَا, لَمْ, لَنْ and لَيْسَ.",
+      "words": [
+        { "x": "كَتَبَ، يَكْتُبُ", "en": "to write", "tr": "kataba, yaktubu" },
+        { "x": "ذَهَبَ، يَذْهَبُ", "en": "to go", "tr": "dhahaba, yadhhabu" },
+        { "x": "سَـ", "en": "will (joined to the verb)", "tr": "sa-" },
+        { "x": "سَوْفَ", "en": "will", "tr": "sawfa" },
+        { "x": "لَا", "en": "not, does not (before a present verb)", "tr": "lā" },
+        { "x": "لَمْ", "en": "did not (before a present verb)", "tr": "lam" },
+        { "x": "لَنْ", "en": "will not", "tr": "lan" },
+        { "x": "لَيْسَ", "en": "is not", "tr": "laysa" },
+        { "x": "غَدًا", "en": "tomorrow", "tr": "ghadan" },
+        { "x": "أَمْسِ", "en": "yesterday", "tr": "amsi" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "No b-" },
+        { "t": "p", "html": "In Amman the present has b-: <b>بِكْتُب</b> (biktub), he writes. Standard has no b-, says a for the vowel of the prefix, and adds -u: <b>يَكْتُبُ</b> (yaktubu). The bare present you use after biddi is nearly the Standard form: <b>يِكْتُب</b> (yiktub)." },
+        { "t": "table", "head": ["Who", "Amman", "How it sounds", "Standard", "How it sounds"], "rows": [
+          ["I", "بَكْتُب", "baktub", "أَكْتُبُ", "aktubu"],
+          ["you (to a man)", "بِتِكْتُب", "bitiktub", "تَكْتُبُ", "taktubu"],
+          ["you (to a woman)", "بِتِكْتُبي", "bitiktubi", "تَكْتُبِينَ", "taktubīna"],
+          ["he", "بِكْتُب", "biktub", "يَكْتُبُ", "yaktubu"],
+          ["she", "بِتِكْتُب", "bitiktub", "تَكْتُبُ", "taktubu"],
+          ["we", "بِنِكْتُب", "biniktub", "نَكْتُبُ", "naktubu"],
+          ["they", "بِكْتُبوا", "biktubu", "يَكْتُبُونَ", "yaktubūna"]
+        ], "targetCols": [1, 3] },
+        { "t": "h", "text": "The future: sa- and sawfa" },
+        { "t": "p", "html": "raḥ becomes <b>سَـ</b> joined to the verb, or <b>سَوْفَ</b> before it: <b>سَأَكْتُبُ</b> (saʾaktubu) and <b>سَوْفَ أَكْتُبُ</b> (sawfa aktubu) both mean I will write." },
+        { "t": "h", "text": "Saying not" },
+        { "t": "table", "head": ["Amman", "How it sounds", "Standard", "How it sounds", "English"], "rows": [
+          ["ما بَكْتُب", "mā baktub", "لَا أَكْتُبُ", "lā aktubu", "I don't write"],
+          ["ما كَتَبْت", "mā katabt", "لَمْ أَكْتُبْ", "lam aktub", "I didn't write"],
+          ["مِش رَح أَكْتُب", "mish raḥ aktub", "لَنْ أَكْتُبَ", "lan aktuba", "I won't write"],
+          ["مِش هون", "mish hōn", "لَيْسَ هُنَا", "laysa hunā", "he isn't here"]
+        ], "targetCols": [0, 2] },
+        { "t": "p", "html": "لَمْ takes the present, not the past, and the verb loses its -u: <b>لَمْ أَكْتُبْ</b>. After لَنْ it ends in -a: <b>لَنْ أَكْتُبَ</b>. These are the moods of the verb, which the A1 and A2 units teach slowly; for now, read them." },
+        { "t": "h", "text": "Two people, and women" },
+        { "t": "p", "html": "Amman uses the plural for two people and for women: <b>كَتَبوا</b> (katabu). Standard has a form for two, <b>كَتَبَا</b> (katabā), they two wrote, and one for women, <b>كَتَبْنَ</b> (katabna). You will read them long before you need to use them." },
+        { "t": "ex", "items": [
+          { "x": "يَكْتُبُ سَامِي رِسَالَةً.", "en": "Sami is writing a letter.", "tr": "yaktubu Sāmī risāla." },
+          { "x": "سَأَذْهَبُ إِلَى الْمَدْرَسَةِ غَدًا.", "en": "I will go to school tomorrow.", "tr": "saʾadhhabu ilā l-madrasati ghadan." },
+          { "x": "لَمْ أَذْهَبْ إِلَى الْعَمَلِ أَمْسِ.", "en": "I didn't go to work yesterday.", "tr": "lam adhhab ilā l-ʿamali ams." },
+          { "x": "لَنْ أَكْتُبَ لَهُ.", "en": "I won't write to him.", "tr": "lan aktuba lah." },
+          { "x": "لَا أَعْرِفُ.", "en": "I don't know.", "tr": "lā aʿrif." }
+        ] },
+        { "t": "note", "html": "ما with a verb is Standard too, mostly in the past: <b>مَا كَتَبْتُ</b> (mā katabtu), I didn't write. لَمْ is what you will read most." }
+      ],
+      "rules": [
+        "No b-: biktub is يَكْتُبُ, baktub is أَكْتُبُ",
+        "raḥ is سَـ or سَوْفَ: سَأَكْتُبُ, سَوْفَ أَكْتُبُ",
+        "mā with the present is لَا; mā with the past is لَمْ + present",
+        "mish raḥ is لَنْ; mish is لَيْسَ"
+      ],
+      "sets": [
+        { "kind": "choose", "title": "Which is Standard?", "items": [
+          { "q": "He writes.", "options": ["بِكْتُب", "يَكْتُبُ", "بِيَكْتُبُ"], "answer": 1, "why": "No b- in Standard: yaktubu." },
+          { "q": "I will go tomorrow.", "options": ["رَح أَذْهَبُ غَدًا.", "سَأَذْهَبُ غَدًا.", "لَنْ أَذْهَبَ غَدًا."], "answer": 1, "why": "raḥ is سَـ in Standard." },
+          { "q": "I didn't write.", "options": ["لَمْ أَكْتُبْ.", "لَا أَكْتُبُ.", "لَنْ أَكْتُبَ."], "answer": 0, "why": "Not, in the past: لَمْ with the present form." },
+          { "q": "I won't go.", "options": ["لَا أَذْهَبُ.", "لَمْ أَذْهَبْ.", "لَنْ أَذْهَبَ."], "answer": 2, "why": "mish raḥ is لَنْ." },
+          { "q": "What does this mean?", "options": ["The manager isn't here.", "The manager wasn't here.", "The manager won't be here."], "answer": 0, "why": "لَيْسَ = is not, now.", "x": "لَيْسَ الْمُدِيرُ هُنَا.", "tr": "laysa l-mudīru hunā." },
+          { "q": "What does this mean?", "options": ["I'm not going to work today.", "I didn't go to work yesterday.", "I won't go to work tomorrow."], "answer": 1, "why": "لَمْ أَذْهَبْ = I didn't go; أَمْسِ = yesterday.", "x": "لَمْ أَذْهَبْ إِلَى الْعَمَلِ أَمْسِ.", "tr": "lam adhhab ilā l-ʿamali ams." },
+          { "q": "What does this mean?", "options": ["Sami wrote a letter.", "Sami is writing a letter.", "Sami will write a letter."], "answer": 2, "why": "سَوْفَ = will.", "x": "سَوْفَ يَكْتُبُ سَامِي رِسَالَةً.", "tr": "sawfa yaktubu Sāmī risāla." },
+          { "q": "They wrote. (two men)", "options": ["كَتَبُوا", "كَتَبَا", "كَتَبْنَ"], "answer": 1, "why": "Two people: -ā. كَتَبْنَ is women; كَتَبُوا is three men or more." }
+        ] },
+        { "kind": "gap", "title": "Put in the small word", "help": "Type Arabic letters. Vowel marks are optional.", "items": [
+          { "q": "___ أَكْتُبْ أَمْسِ.", "x": "لَمْ", "en": "I didn't write yesterday.", "why": "Not, in the past: لَمْ.", "tr": "lam" },
+          { "q": "___ أَذْهَبَ غَدًا.", "x": "لَنْ", "en": "I won't go tomorrow.", "why": "Not, in the future: لَنْ.", "tr": "lan" },
+          { "q": "___ أَعْرِفُ.", "x": "لَا", "en": "I don't know.", "why": "Not, with the present: لَا.", "tr": "lā" },
+          { "q": "___ الْمُدِيرُ هُنَا.", "x": "لَيْسَ", "en": "The manager isn't here.", "why": "Is not: لَيْسَ.", "tr": "laysa" },
+          { "q": "___ أَكْتُبُ لَهُ غَدًا.", "x": "سَوْفَ", "en": "I will write to him tomorrow.", "why": "Will, as a word before the verb: سَوْفَ.", "tr": "sawfa" },
+          { "q": "سَامِي ___ رِسَالَةً.", "x": "يَكْتُبُ", "en": "Sami is writing a letter.", "why": "He: يَـ, and no b-.", "tr": "yaktubu" }
+        ] },
+        { "kind": "match", "title": "Match the Standard to the Amman", "items": [
+          { "x": "يَكْتُبُ", "en": "biktub", "tr": "yaktubu" },
+          { "x": "نَكْتُبُ", "en": "biniktub", "tr": "naktubu" },
+          { "x": "سَوْفَ", "en": "raḥ", "tr": "sawfa" },
+          { "x": "لَا", "en": "mā, with the present", "tr": "lā" },
+          { "x": "لَمْ", "en": "mā, with the past", "tr": "lam" },
+          { "x": "لَنْ", "en": "mish raḥ", "tr": "lan" },
+          { "x": "لَيْسَ", "en": "mish", "tr": "laysa" }
+        ] },
+        { "kind": "type", "title": "Say it in Standard Arabic", "help": "Type Arabic letters. Vowel marks are never needed.", "items": [
+          { "en": "He writes a letter.", "x": "يَكْتُبُ رِسَالَةً.", "tr": "yaktubu risāla.", "alts": ["هُوَ يَكْتُبُ رِسَالَةً."], "why": "He writes: يَكْتُبُ, no b-." },
+          { "en": "I will go tomorrow.", "x": "سَأَذْهَبُ غَدًا.", "tr": "saʾadhhabu ghadan.", "alts": ["سَوْفَ أَذْهَبُ غَدًا.", "غَدًا سَأَذْهَبُ.", "غَدًا سَوْفَ أَذْهَبُ."], "why": "Will: سَـ or سَوْفَ." },
+          { "en": "I didn't go yesterday.", "x": "لَمْ أَذْهَبْ أَمْسِ.", "tr": "lam adhhab ams.", "alts": ["أَمْسِ لَمْ أَذْهَبْ."], "why": "Didn't: لَمْ with the present." },
+          { "en": "I won't write.", "x": "لَنْ أَكْتُبَ.", "tr": "lan aktub.", "why": "Won't: لَنْ." },
+          { "en": "We write.", "x": "نَكْتُبُ.", "tr": "naktub.", "alts": ["نَحْنُ نَكْتُبُ."], "why": "We: نَـ." },
+          { "en": "I don't know.", "x": "لَا أَعْرِفُ.", "tr": "lā aʿrif.", "alts": ["أَنَا لَا أَعْرِفُ."], "why": "Don't, with the present: لَا." }
+        ] },
+        { "kind": "personal", "title": "About you", "items": [
+          { "prompt": "Write two sentences in Standard Arabic: one thing you will do tomorrow, with سَوْفَ, and one thing you did not do yesterday, with لَمْ.", "checks": [
+            { "label": "will: sawfa", "type": "contains", "any": ["سوف"] },
+            { "label": "did not: lam", "type": "contains", "any": ["لم"] }
+          ], "model": "سَوْفَ أَذْهَبُ إِلَى الْمَدْرَسَةِ غَدًا. لَمْ أَكْتُبْ رِسَالَةً أَمْسِ." }
+        ] }
+      ]
+    },
+    {
+      "id": "a1-00-4",
+      "title": "Words that change",
+      "te": "كَلِمَاتٌ تَتَغَيَّرُ",
+      "canDo": "Use the Standard words for I want, see, we, this, what, why, where, now, thing, come and go.",
+      "intro": "Many everyday Amman words have a different word in Standard Arabic. These eleven are the commonest, and you will meet them in every Standard text.",
+      "words": [
+        { "x": "أَرَادَ، يُرِيدُ", "en": "to want (I want: urīdu)", "tr": "arāda, yurīdu" },
+        { "x": "رَأَى، يَرَى", "en": "to see", "tr": "raʾā, yarā" },
+        { "x": "نَحْنُ", "en": "we", "tr": "naḥnu" },
+        { "x": "مَاذَا", "en": "what (before a verb)", "tr": "mādhā" },
+        { "x": "مَا", "en": "what (before a noun)", "tr": "mā" },
+        { "x": "لِمَاذَا", "en": "why", "tr": "limādhā" },
+        { "x": "أَيْنَ", "en": "where", "tr": "ayna" },
+        { "x": "الْآنَ", "en": "now", "tr": "al-āna" },
+        { "x": "شَيْء", "en": "thing, something", "tr": "shayʾ" },
+        { "x": "جَاءَ، يَجِيءُ", "en": "to come", "tr": "jāʾa, yajīʾu" },
+        { "x": "هُنَا", "en": "here", "tr": "hunā" },
+        { "x": "أَيْضًا", "en": "also, too", "tr": "ayḍan" }
+      ],
+      "blocks": [
+        { "t": "h", "text": "Eleven swaps" },
+        { "t": "p", "html": "On the left, the word you say in Amman; on the right, the word Standard Arabic writes. The look-up of the spoken course gives the same pairs." },
+        { "t": "table", "head": ["English", "Amman", "How it sounds", "Standard", "How it sounds"], "rows": [
+          ["I want", "بِدّي", "biddi", "أُرِيدُ", "urīdu"],
+          ["to see", "شاف", "shāf", "رَأَى", "raʾā"],
+          ["we", "إِحْنا", "iḥna", "نَحْنُ", "naḥnu"],
+          ["this", "هادا", "hāda", "هٰذَا", "hādhā"],
+          ["what", "شو", "shū", "مَاذَا", "mādhā"],
+          ["why", "ليش", "lēsh", "لِمَاذَا", "limādhā"],
+          ["where", "وين", "wēn", "أَيْنَ", "ayna"],
+          ["now", "هَسّا", "hassa", "الْآنَ", "al-āna"],
+          ["thing", "إِشي", "ishi", "شَيْء", "shayʾ"],
+          ["to come", "إِجا", "ija", "جَاءَ", "jāʾa"],
+          ["to go", "راح", "rāḥ", "ذَهَبَ", "dhahaba"]
+        ], "targetCols": [1, 3] },
+        { "t": "p", "html": "Some Amman words are Standard words too, with a narrower use. <b>رَاحَ</b> (rāḥa) is in the dictionary, but people write <b>ذَهَبَ</b>; <b>شَافَ</b> is rare. When you write Standard, use the words on the right." },
+        { "t": "h", "text": "What: mādhā and mā" },
+        { "t": "p", "html": "Before a verb, what is <b>مَاذَا</b>: <b>مَاذَا تُرِيدُ؟</b> (mādhā turīdu?), what do you want? Before a noun it is <b>مَا</b>: <b>مَا اسْمُكَ؟</b> (mā smuk?), what is your name? The question word comes first." },
+        { "t": "h", "text": "Three more" },
+        { "t": "table", "head": ["English", "Amman", "How it sounds", "Standard", "How it sounds"], "rows": [
+          ["here", "هون", "hōn", "هُنَا", "hunā"],
+          ["also", "كَمان", "kamān", "أَيْضًا", "ayḍan"],
+          ["tomorrow", "بُكْرة", "bukra", "غَدًا", "ghadan"]
+        ], "targetCols": [1, 3] },
+        { "t": "ex", "items": [
+          { "x": "أُرِيدُ قَهْوَةً، مِنْ فَضْلِكَ.", "en": "I'd like a coffee, please.", "tr": "urīdu qahwatan, min faḍlik." },
+          { "x": "مَاذَا تُرِيدُ الْآنَ؟", "en": "What do you want now?", "tr": "mādhā turīdu l-ān?" },
+          { "x": "أَيْنَ الْمَدْرَسَةُ؟", "en": "Where is the school?", "tr": "ayna l-madrasa?" },
+          { "x": "لِمَاذَا جِئْتَ الْآنَ؟", "en": "Why have you come now?", "tr": "limādhā jiʾta l-ān?" },
+          { "x": "رَأَيْتُ سَامِي فِي السُّوقِ.", "en": "I saw Sami in the market.", "tr": "raʾaytu Sāmī fī s-sūq." },
+          { "x": "نَحْنُ مِنْ عَمَّانَ أَيْضًا.", "en": "We are from Amman too.", "tr": "naḥnu min ʿAmmāna ayḍā." }
+        ] },
+        { "t": "note", "html": "Click a word in any text of this course: where Amman has its own word, the look-up says In Amman, with the word and its sound." }
+      ],
+      "rules": [
+        "biddi is أُرِيدُ, shāf is رَأَى, iḥna is نَحْنُ, hāda is هٰذَا",
+        "shū is مَاذَا before a verb and مَا before a noun",
+        "lēsh is لِمَاذَا, wēn is أَيْنَ, hassa is الْآنَ",
+        "ishi is شَيْء, ija is جَاءَ, rāḥ is ذَهَبَ"
+      ],
+      "sets": [
+        { "kind": "choose", "title": "Which is Standard?", "items": [
+          { "q": "Where is the school?", "options": ["وين الْمَدْرَسَةُ؟", "أَيْنَ الْمَدْرَسَةُ؟", "مَاذَا الْمَدْرَسَةُ؟"], "answer": 1, "why": "wēn is أَيْنَ." },
+          { "q": "What do you want? (to a man)", "options": ["مَاذَا تُرِيدُ؟", "لِمَاذَا تُرِيدُ؟", "أَيْنَ تُرِيدُ؟"], "answer": 0, "why": "What, before a verb: مَاذَا." },
+          { "q": "We are from Amman.", "options": ["هُمْ مِنْ عَمَّانَ.", "أَنَا مِنْ عَمَّانَ.", "نَحْنُ مِنْ عَمَّانَ."], "answer": 2, "why": "iḥna is نَحْنُ." },
+          { "q": "What does this mean?", "options": ["I saw Sami in the market.", "I met Sami at the market.", "Sami saw me in the market."], "answer": 0, "why": "رَأَيْتُ = I saw.", "x": "رَأَيْتُ سَامِي فِي السُّوقِ.", "tr": "raʾaytu Sāmī fī s-sūq." },
+          { "q": "What does this mean?", "options": ["Where have you come from?", "Why have you come now?", "When did you come?"], "answer": 1, "why": "لِمَاذَا = why, جِئْتَ = you came, الْآنَ = now.", "x": "لِمَاذَا جِئْتَ الْآنَ؟", "tr": "limādhā jiʾta l-ān?" },
+          { "q": "now", "options": ["هَسّا", "الْيَوْمَ", "الْآنَ"], "answer": 2, "why": "hassa is الْآنَ. الْيَوْمَ is today." },
+          { "q": "What does this mean?", "options": ["I need something from the shop.", "I bought something at the market.", "I want something from the market."], "answer": 2, "why": "أُرِيدُ = I want, شَيْئًا = something.", "x": "أُرِيدُ شَيْئًا مِنَ السُّوقِ.", "tr": "urīdu shayʾan mina s-sūq." },
+          { "q": "This is my friend.", "options": ["هٰذَا صَدِيقِي.", "هادا صَدِيقِي.", "هُنَا صَدِيقِي."], "answer": 0, "why": "hāda is هٰذَا in Standard, with ذ." }
+        ] },
+        { "kind": "match", "title": "Match the Standard word to the Amman word", "items": [
+          { "x": "أُرِيدُ", "en": "biddi", "tr": "urīdu" },
+          { "x": "رَأَى", "en": "shāf", "tr": "raʾā" },
+          { "x": "نَحْنُ", "en": "iḥna", "tr": "naḥnu" },
+          { "x": "مَاذَا", "en": "shū", "tr": "mādhā" },
+          { "x": "لِمَاذَا", "en": "lēsh", "tr": "limādhā" },
+          { "x": "أَيْنَ", "en": "wēn", "tr": "ayna" },
+          { "x": "الْآنَ", "en": "hassa", "tr": "al-āna" },
+          { "x": "شَيْء", "en": "ishi", "tr": "shayʾ" }
+        ] },
+        { "kind": "gap", "title": "Put in the Standard word", "help": "Type Arabic letters. Vowel marks are optional.", "items": [
+          { "q": "___ تَسْكُنُ؟", "x": "أَيْنَ", "en": "Where do you live?", "why": "wēn is أَيْنَ.", "tr": "ayna" },
+          { "q": "___ قَهْوَةً، مِنْ فَضْلِكَ.", "x": "أُرِيدُ", "en": "I'd like a coffee, please.", "why": "biddi is أُرِيدُ.", "tr": "urīdu" },
+          { "q": "___ تَدْرُسُ الْعَرَبِيَّةَ؟", "x": "لِمَاذَا", "en": "Why are you studying Arabic?", "why": "lēsh is لِمَاذَا.", "tr": "limādhā" },
+          { "q": "___ مِنْ لَنْدَنَ.", "x": "نَحْنُ", "en": "We are from London.", "why": "iḥna is نَحْنُ.", "tr": "naḥnu" },
+          { "q": "أَيْنَ أَنْتَ ___؟", "x": "الْآنَ", "en": "Where are you now?", "why": "hassa is الْآنَ.", "tr": "al-āna" },
+          { "q": "___ تُرِيدُ؟", "x": "مَاذَا", "en": "What do you want?", "why": "What, before a verb: مَاذَا.", "tr": "mādhā" }
+        ] },
+        { "kind": "type", "title": "Say it in Standard Arabic", "help": "Type Arabic letters. Vowel marks are never needed.", "items": [
+          { "en": "Where is the school?", "x": "أَيْنَ الْمَدْرَسَةُ؟", "tr": "ayna l-madrasa?", "why": "Where: أَيْنَ." },
+          { "en": "What do you want? (to a man)", "x": "مَاذَا تُرِيدُ؟", "tr": "mādhā turīd?", "why": "What, before a verb: مَاذَا." },
+          { "en": "We are from Amman.", "x": "نَحْنُ مِنْ عَمَّانَ.", "tr": "naḥnu min ʿAmmān.", "why": "We: نَحْنُ." },
+          { "en": "I saw Sami in the market.", "x": "رَأَيْتُ سَامِي فِي السُّوقِ.", "tr": "raʾaytu Sāmī fī s-sūq.", "alts": ["رَأَيْتُ سَامِيًا فِي السُّوقِ."], "why": "I saw: رَأَيْتُ." },
+          { "en": "I want something.", "x": "أُرِيدُ شَيْئًا.", "tr": "urīdu shayʾā.", "why": "Something: شَيْئًا, the object." },
+          { "en": "Why are you here now? (to a man)", "x": "لِمَاذَا أَنْتَ هُنَا الْآنَ؟", "tr": "limādhā anta hunā l-ān?", "alts": ["لِمَاذَا أَنْتَ الْآنَ هُنَا؟"], "why": "Why: لِمَاذَا; here: هُنَا; now: الْآنَ." }
+        ] },
+        { "kind": "personal", "title": "About you", "items": [
+          { "prompt": "Write two questions in Standard Arabic to someone you have just met, with أَيْنَ, مَاذَا, مَا or لِمَاذَا.", "checks": [
+            { "label": "a Standard question word", "type": "contains", "any": ["أين", "ماذا", "لماذا", "ما"] },
+            { "label": "a question", "type": "question" }
+          ], "model": "أَيْنَ تَسْكُنُ؟ مَاذَا تَدْرُسُ؟" }
+        ] }
+      ]
+    }
+  ],
+  "story": [],
+  "texts": [],
+  "hear": [],
+  "dictation": [],
+  "translate": [],
+  "back": [],
+  "scenes": [],
+  "talk": [],
+  "writing": [],
+  "test": [
+    { "kind": "choose", "lesson": "a1-00-1", "q": "How does Standard Arabic say قَلْب (heart)?", "options": ["ʔalb", "galb", "qalb"], "answer": 2, "why": "ق is q in Standard Arabic." },
+    { "kind": "gap", "lesson": "a1-00-1", "q": "لَيْسَ عِنْدِي ___ الْيَوْمَ.", "x": "وَقْتٌ", "en": "I don't have time today.", "why": "Time is وَقْت, said waqt.", "tr": "waqtun" },
+    { "kind": "type", "lesson": "a1-00-1", "en": "This house is near the school.", "x": "هٰذَا الْبَيْتُ قَرِيبٌ مِنَ الْمَدْرَسَةِ.", "tr": "hādhā l-baytu qarībun mina l-madrasa.", "why": "This: هٰذَا; house: بَيْت; near: قَرِيب." },
+    { "kind": "choose", "lesson": "a1-00-2", "q": "in the book", "options": ["فِي الْكِتَابُ", "فِي الْكِتَابَ", "فِي الْكِتَابِ"], "answer": 2, "why": "After فِي the noun ends in -i." },
+    { "kind": "choose", "lesson": "a1-00-2", "q": "I read a new book.", "options": ["قَرَأْتُ كِتَابًا جَدِيدًا.", "قَرَأْتُ كِتَابٌ جَدِيدٌ.", "قَرَأْتُ كِتَابٍ جَدِيدٍ."], "answer": 0, "why": "The object, without الْ: -an." },
+    { "kind": "type", "lesson": "a1-00-2", "en": "My friend is a student.", "x": "صَدِيقِي طَالِبٌ.", "tr": "ṣadīqī ṭālib.", "why": "Friend: صَدِيق; student: طَالِب." },
+    { "kind": "choose", "lesson": "a1-00-3", "q": "Sami will write.", "options": ["رَح يِكْتُب سَامِي.", "سَيَكْتُبُ سَامِي.", "يَكْتُبُ سَامِي."], "answer": 1, "why": "Will: سَـ joined to the verb." },
+    { "kind": "gap", "lesson": "a1-00-3", "q": "___ أَذْهَبْ إِلَى الْمَدْرَسَةِ أَمْسِ.", "x": "لَمْ", "en": "I didn't go to school yesterday.", "why": "Not, in the past: لَمْ.", "tr": "lam" },
+    { "kind": "type", "lesson": "a1-00-3", "en": "I won't go to school tomorrow.", "x": "لَنْ أَذْهَبَ إِلَى الْمَدْرَسَةِ غَدًا.", "tr": "lan adhhaba ilā l-madrasati ghadā.", "alts": ["غَدًا لَنْ أَذْهَبَ إِلَى الْمَدْرَسَةِ."], "why": "Won't: لَنْ." },
+    { "kind": "choose", "lesson": "a1-00-4", "q": "Why?", "options": ["أَيْنَ؟", "لِمَاذَا؟", "مَاذَا؟"], "answer": 1, "why": "lēsh is لِمَاذَا." },
+    { "kind": "gap", "lesson": "a1-00-4", "q": "___ الْكِتَابُ؟", "x": "أَيْنَ", "en": "Where is the book?", "why": "wēn is أَيْنَ.", "tr": "ayna" },
+    { "kind": "type", "lesson": "a1-00-4", "en": "I saw the school.", "x": "رَأَيْتُ الْمَدْرَسَةَ.", "tr": "raʾaytu l-madrasa.", "why": "I saw: رَأَيْتُ." }
+  ]
+}

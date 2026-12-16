@@ -1,6 +1,7 @@
 /* node tools/desk/build-grammar.js <lang> [--lenient]
  * Writes desk/<lang>/data/grammar.js = window.DESK_GRAMMAR = {groups:[{title, pages:[...]}]}.
  * es: merges tools/desk/src/es/grammar-*.json ({groups:[{title,pages}]}), validates ids, see links, lesson ids, block types.
+ * lev: authored pages only (grammar.json and grammar-part-*.json; no phone cards); grammar-links.json {pageId:{keywords,lessons,level,see}} is merged into them.
  * fr nl ru ar ga: one page per card of the phone app (<app>/data/cards.js), plus tools/desk/src/<lang>/grammar-links.json
  *   {cardId:{keywords:[],lessons:[],level,group,see:[]}} when present.
  *   Authored pages in tools/desk/src/<lang>/grammar.json replace the card pages they name in replaces:[cardIds]; {t:'card',id,part} pulls card tables.
@@ -9,8 +10,8 @@
 'use strict';
 const fs = require('fs'), vm = require('vm'), path = require('path'), R = path.resolve(__dirname, '../..') + '/';
 const lang = process.argv[2], lenient = process.argv.includes('--lenient');
-const APP = { fr: ['francais', 'FR'], nl: ['nederlands', 'NL'], ru: ['russkiy', 'RU'], ar: ['arabiya', 'AR'], ga: ['gaeilge', 'GA'] };
-if (!lang || !(lang === 'es' || APP[lang])) { console.error('usage: node tools/desk/build-grammar.js <es|fr|nl|ru|ar|ga> [--lenient]'); process.exit(2); }
+const APP = { fr: ['francais', 'FR'], nl: ['nederlands', 'NL'], ru: ['russkiy', 'RU'], ar: ['arabiya', 'AR'], ga: ['gaeilge', 'GA'], lev: [null, null] };
+if (!lang || !(lang === 'es' || APP[lang])) { console.error('usage: node tools/desk/build-grammar.js <es|fr|nl|ru|ar|lev|ga> [--lenient]'); process.exit(2); }
 const src = R + 'tools/desk/src/' + lang + '/', outFile = R + 'desk/' + lang + '/data/grammar.js';
 const errs = [], warns = [];
 const BLOCKS = new Set(['h', 'p', 'table', 'ex', 'note', 'tabs', 'model', 'list', 'links']);
@@ -33,15 +34,16 @@ if (lang === 'es') {
     });
   });
 } else {
-  const [app, G] = APP[lang], c = {}; c.window = c; vm.runInNewContext(fs.readFileSync(R + app + '/data/cards.js', 'utf8'), c);
-  const cards = c[G + '_CARDS']; if (!cards) { console.error('no ' + G + '_CARDS'); process.exit(1); }
+  const [app, G] = APP[lang], c = {}; c.window = c; if (app) vm.runInNewContext(fs.readFileSync(R + app + '/data/cards.js', 'utf8'), c);
+  const cards = app ? c[G + '_CARDS'] : {}; if (!cards) { console.error('no ' + G + '_CARDS'); process.exit(1); }
   let links = {}; try { links = readJson(src + 'grammar-links.json'); } catch (e) { /* none yet */ }
   const MAP = {
     fr: { 'Verbs': ['groupes', 'accord', 'pronominaux', 'subjonctif'], 'Nouns, articles and adjectives': ['genre', 'partitif', 'adj'], 'Pronouns': ['pronoms', 'y-en'], 'Sentences': ['negation', 'questions', 'comparer', 'prepositions'], 'Numbers': ['nombres'] },
     nl: { 'Verbs': ['kofschip', 'scheid', 'modaal', 'wederkerend'], 'Nouns, adjectives and pronouns': ['dehet', 'adj', 'mv', 'dim', 'pron', 'ref', 'getallen'], 'Sentences': ['volgorde', 'bijzin', 'te', 'geen', 'er', 'verg'] },
     ru: { 'Verbs': ['vid', 'dvizhenie', 'sya', 'nravitsya'], 'Nouns, adjectives and pronouns': ['padezhi', 'genpl', 'chisla', 'prilag', 'poss', 'pronouns', 'kotoryy'], 'Sentences': ['net', 'time'], 'Sounds and spelling': ['stress'] },
     ar: { 'Verbs': ['persons', 'forms', 'weak', 'subject'], 'Sounds and script': ['harakat', 'article'], 'Words': ['root', 'plural', 'gender', 'mutabaqa', 'things', 'damair', 'numbers'], 'Sentences': ['nominal', 'idafa'], 'About the language': ['dialects'] },
-    ga: { 'Verbs': ['dep', 'copail'], 'Sounds and spelling': ['seimhiu', 'uru', 'prefix'], 'Sentences': ['freagair', 'ceist'], 'Nouns and prepositions': ['forainm', 'ginideach'], 'Numbers, time and dates': ['uimhreacha', 'clog', 'laethanta', 'fad'] }
+    ga: { 'Verbs': ['dep', 'copail'], 'Sounds and spelling': ['seimhiu', 'uru', 'prefix'], 'Sentences': ['freagair', 'ceist'], 'Nouns and prepositions': ['forainm', 'ginideach'], 'Numbers, time and dates': ['uimhreacha', 'clog', 'laethanta', 'fad'] },
+    lev: {}
   }[lang];
   const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const md = s => esc(s).replace(/\*([^*]+)\*/g, '<i>$1</i>');
@@ -94,6 +96,11 @@ if (lang === 'es') {
     let t = groups.find(x => x.title === g.title); if (!t) groups.push(t = { title: g.title, pages: [] });
     t.pages.splice(at && at.g === t ? at.i : t.pages.length, 0, p);
   }));
+  /* lev: the links of authored pages (lessons that teach them, see, more search words, level) are kept in grammar-links.json, apart from the text */
+  if (lang === 'lev') Object.keys(links).forEach(id => {
+    const p = [].concat(...groups.map(g => g.pages)).find(q => q.id === id), l = links[id]; if (!p) { errs.push('grammar-links.json: no page ' + id); return; }
+    ['lessons', 'see', 'keywords'].forEach(k => { if (l[k]) p[k] = [...new Set([].concat(p[k] || [], l[k]))]; }); if (l.level) p.level = l.level;
+  });
   /* src/<lang>/page-extras.json {pageId:{tenses:[table ids], irr:[tabs]}}: the table ids a page covers and its "Irregular verbs" tabs, written from the conjugation tables
    * by the language's own generator (nl: tools/nl/build-desk-irr.js), so the drill of the page has irregular verbs and forms are never typed twice. */
   if (fs.existsSync(src + 'page-extras.json')) {
@@ -132,7 +139,7 @@ function checkBlock(p, b, where) {
   if (b.t === 'list' && !Array.isArray(b.items)) errs.push(p.id + ': list without items');
 }
 /* search words a learner types: src/<lang>/search-keywords.json {pages:{pageId:[words]}, pairs:{pageId:['por/para']}}; a pair stands for "por y para", "por or para", "para vs por" and so on */
-const JOIN = { es: ['y', 'o', 'u', 'e'], fr: ['et', 'ou'], nl: ['en', 'of'], ru: ['и', 'или'], ar: ['و', 'أو'], ga: ['agus', 'nó'] }[lang].concat(['and', 'or', 'vs', 'versus', '']);
+const JOIN = { es: ['y', 'o', 'u', 'e'], fr: ['et', 'ou'], nl: ['en', 'of'], ru: ['и', 'или'], ar: ['و', 'أو'], lev: ['و', 'willa', 'aw'], ga: ['agus', 'nó'] }[lang].concat(['and', 'or', 'vs', 'versus', '']);
 if (fs.existsSync(src + 'search-keywords.json')) {
   const SK = readJson(src + 'search-keywords.json'), put = (id, list) => { const p = all.find(x => x.id === (alias[id] || id)); if (!p) { errs.push('search-keywords.json: no page ' + id); return; } p.keywords = [...new Set([].concat(p.keywords || [], list))]; };
   Object.keys(SK.pages || {}).forEach(id => put(id, SK.pages[id]));

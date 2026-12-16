@@ -202,7 +202,7 @@
         {"t": "table", "head": ["Arabic", "Latin", "English"], "targetCols": [0], "rows": [
           ["رِكِب الْباص مْبارِح.", "rikib il-bāṣ mbāriḥ.", "He took the bus yesterday."],
           ["كان يِرْكَب الْباص كُلّ يوم.", "kān yirkab il-bāṣ kull yōm.", "He used to take the bus every day."],
-          ["لِعْبْنا بِالْحَديقة يوم الْجُمْعة.", "lʕibna bil-ḥadīqa yōm il-jumʕa.", "We played in the park on Friday."],
+          ["لْعِبْنا بِالْحَديقة يوم الْجُمْعة.", "lʕibna bil-ḥadīqa yōm il-jumʕa.", "We played in the park on Friday."],
           ["كُنّا نِلْعَب بِالْحَديقة كُلّ جُمْعة.", "kunna nilʕab bil-ḥadīqa kull jumʕa.", "We used to play in the park every Friday."]
         ]},
         {"t": "p", "html": "A plain past with a length of time sums up a long habit: <b>رْكِبْت الْباص عِشْرين سَنة</b> (rkibt il-bāṣ ʕishrīn sane), I took the bus for twenty years."},
@@ -243,7 +243,7 @@
             {"q": "She used to drive.", "options": ["كان تْسوق.", "كانَت ساقَت.", "كانَت تْسوق."], "optionsTr": ["kān tsūʔ.", "kānat sāʔat.", "kānat tsūʔ."], "answer": 2, "why": "Both verbs for she: kānat tsūʔ."},
             {"q": "What did they use to do on Fridays?", "x": "كُلّ جُمْعة كُنّا نْروح عَلى دار سِتّي.", "tr": "kull jumʕa kunna nrūḥ ʕala dār sitti.", "options": ["go to their grandmother's house", "play football in the park", "go to the market with Dad"], "answer": 0, "why": "kunna nrūḥ = we used to go; dār sitti = Grandma's house."},
             {"q": "What was she doing at nine yesterday?", "x": "مْبارِح السّاعة تِسْعة كانَت تِطْبُخ.", "tr": "mbāriḥ is-sāʕa tisʕa kānat tiṭbukh.", "options": ["sleeping", "cooking", "driving"], "answer": 1, "why": "kānat tiṭbukh = she was cooking."},
-            {"q": "We used to play in the street.", "options": ["كُنّا يِلْعَبوا بِالشّارِع.", "لِعْبْنا بِالشّارِع مْبارِح.", "كُنّا نِلْعَب بِالشّارِع."], "optionsTr": ["kunna yilʕabu bish-shāriʕ.", "lʕibna bish-shāriʕ mbāriḥ.", "kunna nilʕab bish-shāriʕ."], "answer": 2, "why": "We used to: kunna nilʕab."},
+            {"q": "We used to play in the street.", "options": ["كُنّا يِلْعَبوا بِالشّارِع.", "لْعِبْنا بِالشّارِع مْبارِح.", "كُنّا نِلْعَب بِالشّارِع."], "optionsTr": ["kunna yilʕabu bish-shāriʕ.", "lʕibna bish-shāriʕ mbāriḥ.", "kunna nilʕab bish-shāriʕ."], "answer": 2, "why": "We used to: kunna nilʕab."},
             {"q": "How did Grandpa use to get around?", "x": "جِدّو ما كان يِرْكَب الْباص أَبَدا، كان يْروح عَالْحْمار!", "tr": "jiddo mā kān yirkab il-bāṣ abadan, kān yrūḥ ʕal-ḥmār!", "options": ["by bus", "on a donkey", "by taxi"], "answer": 1, "why": "ʕal-ḥmār = on the donkey."},
             {"q": "Yesterday I took the bus.", "options": ["مْبارِح رْكِبْت الْباص.", "مْبارِح كُنْت أَرْكَب الْباص.", "مْبارِح لازِم أَرْكَب الْباص."], "optionsTr": ["mbāriḥ rkibt il-bāṣ.", "mbāriḥ kunt arkab il-bāṣ.", "mbāriḥ lāzim arkab il-bāṣ."], "answer": 0, "why": "One event: the plain past, rkibt."},
             {"q": "I want to drive.", "options": ["بِدّي بَسوق.", "بِدّي أَسوق.", "كُنْت أَسوق."], "optionsTr": ["biddi basūʔ.", "biddi asūʔ.", "kunt asūʔ."], "answer": 1, "why": "After biddi, no b-: asūʔ."}

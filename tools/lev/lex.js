@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /* The lexicon (docs/levantine/PLAN.md, Checking item 2). Built from the Wiktionary South Levantine extract and the Shami counts, checked by its gate.
  *   node tools/lev/lex.js build            writes src/lexicon.json
+ *   node tools/lev/lex.js msa              applies src/msa-fix.json to src/lexicon.json (also part of build)
  *   node tools/lev/lex.js check            the gate: numbers, and errors (exit 1)
  *   node tools/lev/lex.js find <text>      by script, Latin (any common spelling) or English
  *   node tools/lev/lex.js wikt <word>      Wiktionary's own entries for a word, with the verb table
@@ -74,9 +75,19 @@ function build() {
   /* src/verb-fix.json presFix: a present the extract has in a spelling the reader cannot read, by bare headword|tr */
   out.forEach(o => { const pf = o.pos === 'verb' && PFIX[W.bare(o.x) + '|' + o.tr]; if (pf) { o.prTr = pf.prTr; o.pr = pf.pr; } });
   out.forEach(o => { o.gated = !o.unread && o.src === 'wikt' && R.matches(o.x, o.tr); if (o.src !== 'wikt') o.ok = o.ok || null; delete o.unread; });
+  msaFix(out);
   fs.writeFileSync(LEX, JSON.stringify(out));
   console.log('lexicon: ' + out.length + ' entries written to src/lexicon.json');
 }
+
+/* src/msa-fix.json: the Standard word for the same sense where the cognate is not what Standard says (biddi is urīdu, not a cognate); returns how many changed */
+const MSAFIX = path.join(SRC, 'msa-fix.json');
+function msaFix(L) {
+  const fx = fs.existsSync(MSAFIX) ? JSON.parse(fs.readFileSync(MSAFIX, 'utf8')).fix || {} : {}; let n = 0;
+  L.forEach(o => { const v = fx[o.x + '|' + o.tr + '|' + o.pos] || fx[o.x + '|' + o.tr]; const m = v && (typeof v === 'string' ? v : v.msa); if (m && o.msa !== m) { o.msa = m; n++; } });
+  return n;
+}
+function msaOnly() { const L = loadLex(), n = msaFix(L); fs.writeFileSync(LEX, JSON.stringify(L)); console.log('msa-fix: ' + n + ' entries changed in src/lexicon.json'); }
 
 /* the gate */
 function check() {
@@ -124,7 +135,7 @@ function wikt(q) {
 }
 const [cmd, ...rest] = process.argv.slice(2);
 if (require.main === module) {
-  if (cmd === 'build') build(); else if (cmd === 'check') check(); else if (cmd === 'find' && rest[0]) find(rest.join(' ')); else if (cmd === 'wikt' && rest[0]) wikt(rest.join(' '));
-  else { console.error('usage: node tools/lev/lex.js build | check [--warn] | find <text> | wikt <word>'); process.exit(2); }
+  if (cmd === 'build') build(); else if (cmd === 'msa') msaOnly(); else if (cmd === 'check') check(); else if (cmd === 'find' && rest[0]) find(rest.join(' ')); else if (cmd === 'wikt' && rest[0]) wikt(rest.join(' '));
+  else { console.error('usage: node tools/lev/lex.js build | msa | check [--warn] | find <text> | wikt <word>'); process.exit(2); }
 }
-module.exports = { build, loadLex, msaOf, fold };
+module.exports = { build, loadLex, msaOf, msaFix, fold };

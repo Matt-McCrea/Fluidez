@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'v48152309';
+var CACHE_VERSION = 'v378061a0';
 var CACHE_NAME = 'couramment-' + CACHE_VERSION;
 
 var ASSETS = [

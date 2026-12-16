@@ -42,7 +42,7 @@ function writeAll(lang, name, chapters, extra) {
     chapters: chapters.map(ch => Object.assign({ id: ch.id, band: ch.band, n: ch.n, title: ch.title, goal: ch.goal,
       lessons: (ch.lessons || []).map(l => Object.assign({ id: l.id, title: l.title }, l.te ? { te: l.te } : {})), counts: counts(ch), steps: ch.library ? [] : stepsOf(ch),
       storyIndex: (ch.story || []).map(t => ({ id: t.id, title: t.title, w: wordsOf(t) })), textIndex: (ch.texts || []).map(t => ({ id: t.id, title: t.title, w: wordsOf(t) })) },
-      ch.optional ? { optional: true } : {}, ch.library ? { library: true } : {})),
+      ch.optional ? { optional: true } : {}, ch.bridge ? { bridge: true } : {}, ch.library ? { library: true } : {})),
     v: h.digest('hex').slice(0, 8), audio: audio }, extra && extra.course || {});
   let src = 'window.DESK_COURSE = ' + JSON.stringify(course) + ';\n';
   if (extra && extra.aliases) src += 'window.DESK_ALIASES = ' + JSON.stringify(extra.aliases) + ';\n';

@@ -12,7 +12,7 @@ window.GameRound = window.Round.make({
     node: window.UI.ar, text: window.UI.arText,
     pFlag: 'pAr', oFlag: 'optAr', promptCls: 'is-ar', optCls: 'has-ar', spCls: 'sp-ar',
     sayText: function (item) { return item.sayAr || item.ar; },
-    variety: { msa: 'Fuṣḥā', lev: 'Shāmī', egy: 'Maṣrī' },
+    variety: { msa: 'Fuṣḥā', lev: 'Shāmī', amm: 'ʿAmmāni', egy: 'Maṣrī' },
     slip: function (typed, answer) {
       var S = { hamza: 'The hamza sits on a different seat.', marbuta: 'The ending is tāʾ marbūṭa, ة.',
         maqsura: 'The ending is alif maqṣūra, ى.', spelling: 'Check the spelling.' };

@@ -98,6 +98,7 @@ const mainNames = () => (byCls('arc-main')[0] ? byCls('arc-main')[0].all(n => n.
 const allText = () => STAGE.textContent;
 
 const store = {}, written = [], DOCL = {}, WINL = {}, HIST = [];
+store['talaqa.prefs'] = JSON.stringify({ track: 'msa' });   // this test drives the Standard track; tools/ar/checks/lev-phone.js drives the Ammani one
 const played = [];
 class AudioStub { constructor() { this.src = ''; } pause() {} setAttribute() {} play() { return Promise.resolve(); } }   // fetch records the clip
 /* clips are fetched from bundles and played through Web Audio: the fetch records the bundle */

@@ -12,6 +12,8 @@
  *          counts toward passing and never touches the SRS (gameround.js item.self)
  * Eight in ten of the auto-graded items passes the pack, which opens the next.
  * SRS ids are 'sp:<phrase id>:<variety>'. Progress is kept in talaqa.speak.
+ * In the Ammani track (js/ar-track.js) the varieties are amm (Ammani, the default), msa and egy, and progress is kept in
+ * talaqa.lev.speak, so the two tracks never share a pack.
  *
  * TO REUSE FOR ANOTHER LANGUAGE: only the "language bits" below are Arabic specific
  * (the text of a phrase in a variety, its transliteration, its clip, the variety
@@ -19,22 +21,29 @@
  * ========================================================================== */
 window.ARSpeak = (function () {
   var UI = window.UI, AR = window.AR, GC = window.ARCore;
-  var KEY = 'talaqa.speak';
+  var LEV = !!(window.ARTrack && window.ARTrack.lev());
+  var KEY = LEV ? 'talaqa.lev.speak' : 'talaqa.speak';
   var ROUND = 10, PASS_FRAC = 0.8;
   var HUE = '#e07a3f';
   var KINDS = ['pick', 'say', 'pick', 'build', 'pick', 'say', 'build', 'pick', 'build', 'pick'];
 
   // ---- the language bits (Arabic) ---------------------------------------------------------
   var NAME = { en: 'Speak', ar: 'تَكَلَّم', tr: 'Takallam' };
-  var VARIETY_KEY = 'talaqa.arcade';                    // the Ibarat sheet keeps the variety here, as .pv
+  var VARIETY_KEY = LEV ? 'talaqa.lev.arcade' : 'talaqa.arcade';      // the Ibarat sheet keeps the variety here, as .pv
   var VARIETIES = [['msa', 'Fuṣḥā'], ['lev', 'Shāmī'], ['egy', 'Maṣrī']];
-  var VARIETY_HELP = 'Shāmī is spoken in Syria, Lebanon, Jordan and Palestine. Maṣrī is Egyptian. Fuṣḥā is formal, for writing and news, and it is what the desk course teaches: if you follow that, choose it.';
+  var VARIETY_HELP = 'Shāmī is spoken in Syria, Lebanon, Jordan and Palestine. Maṣrī is Egyptian. Fuṣḥā is formal, for writing and news. On the desk, the main course teaches the shāmī of Amman and the reading course teaches fuṣḥā.';
   var DEFAULT_VARIETY = 'lev';
+  if (LEV) {
+    VARIETIES = [['amm', 'ʿAmmāni'], ['msa', 'Fuṣḥā'], ['egy', 'Maṣrī']];
+    VARIETY_HELP = 'ʿAmmāni is the spoken Arabic of Amman, what the Levantine desk teaches. Maṣrī is Egyptian. Fuṣḥā is formal, for writing and news.';
+    DEFAULT_VARIETY = 'amm';
+  }
+  function isVariety(v) { return VARIETIES.some(function (x) { return x[0] === v; }); }
   /* The variety to speak: the Ibarat sheet's choice. 'all' or nothing means shāmī. */
   function variety() {
     var v;
     try { v = (JSON.parse(localStorage.getItem(VARIETY_KEY)) || {}).pv; } catch (e) { v = null; }
-    return (v === 'msa' || v === 'lev' || v === 'egy') ? v : DEFAULT_VARIETY;
+    return isVariety(v) ? v : DEFAULT_VARIETY;
   }
   function setVariety(v) {
     var o;
@@ -319,6 +328,7 @@ window.ARSpeak = (function () {
 
   /* The Latin letters of the sound lines, explained. */
   var HOW = [['ā ī ū ē ō', 'long vowels'], ['ʿ', 'the letter ʿayn: the throat tightens, as if to say ah'], ['ʾ', 'a catch in the throat, as in uh-oh'], ['ḥ', 'a strong h, as when you breathe on glass'], ['kh', 'as in Scottish loch'], ['gh', 'a French r'], ['q', 'a k far back in the throat'], ['ṣ ḍ ṭ ẓ', 'heavy s, d, t, z: the tongue is low, the vowel dark'], ['sh, th, dh', 'as in she, think, this'], ['j', 'as in jam (Beirut: as in measure)']];
+  if (LEV) HOW = [['ā ī ū ē ō', 'long vowels'], ['ʕ', 'the letter ʿayn: the throat tightens, as if to say ah'], ['ʔ', 'a catch in the throat, as in uh-oh; in Amman most ق are said this way'], ['ḥ', 'a strong h, as when you breathe on glass'], ['kh', 'as in Scottish loch'], ['gh', 'a French r'], ['ṣ ḍ ṭ ẓ', 'heavy s, d, t, z: the tongue is low, the vowel dark'], ['sh', 'as in she'], ['j', 'as in jam'], ['e, o', 'the endings of ʔahwe and bēto: e as in bed, o as in more']];
   function howBox() {
     var d = el('details', 'sp-how');
     d.appendChild(el('summary', null, 'How to read the Latin letters'));

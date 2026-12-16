@@ -321,6 +321,7 @@ window.RUAbc = (function () {
     ],
     tileOk: function () { return true; }, joins: function () { return false; },
     keyboard: ROWS, keyOf: function (c) { c = c.toLowerCase(); return ONKB[c] ? c : null; }, keyChar: keyChar, sameKey: sameKey, typable: function () { return true; },
+    addKeyboard: 'To type Russian, add a Russian keyboard in your phone\'s settings (on iPhone: Settings, General, Keyboard, Keyboards).',
     keyNote: 'On a phone keyboard, hold е for ё and ь for ъ.',
     strokes: function (L, face) { return face.font === SCRIPT ? null : strokes(L, face.up); },
     shapes: shapes, shapeNote: function (L) { return (D.hand || {})[L.id] || ''; },

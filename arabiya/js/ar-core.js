@@ -60,6 +60,8 @@ window.ARCore = (function () {
 
 window.Profile = (function () {
   var KEY = 'talaqa.profile';
+  // each track has its own level (js/ar-track.js): talaqa.profile is the Standard one, talaqa.lev.profile the Ammani one
+  function key() { return window.ARTrack ? window.ARTrack.key(KEY) : KEY; }
   var BANDS = window.ARCore.BANDS;
   var EN = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper intermediate' };
   var LABEL = { A1: 'A1 · ' + EN.A1, A2: 'A2 · ' + EN.A2, B1: 'B1 · ' + EN.B1, B2: 'B2 · ' + EN.B2 };
@@ -67,10 +69,10 @@ window.Profile = (function () {
 
   function load() {
     if (mem) return mem;
-    try { mem = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { mem = {}; }
+    try { mem = JSON.parse(localStorage.getItem(key())) || {}; } catch (e) { mem = {}; }
     return mem;
   }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(mem || {})); } catch (e) {} }
+  function save() { try { localStorage.setItem(key(), JSON.stringify(mem || {})); } catch (e) {} }
 
   function current() { var b = load().band; return BANDS.indexOf(b) === -1 ? 'A1' : b; }
   function set(b) {

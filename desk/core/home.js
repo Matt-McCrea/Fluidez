@@ -57,7 +57,7 @@
   /* ---- home ---- */
   function link(href, text, cls) { var a = D.el('a', cls || '', text); a.href = href; return a; }
   /* the face of the desk, as on its phone app: the name (in both scripts where there are two), a word of welcome, the app's own pattern (theme.css) */
-  var FACE = { es: { hello: 'Bienvenida' }, ga: { hello: 'Fáilte' }, fr: { hello: 'Bienvenue' }, nl: { hello: 'Welkom' }, ru: { native: 'Свобо́дно', hello: 'Добро́ пожа́ловать' }, ar: { native: 'طَلَاقَة', hello: 'أَهْلًا' }, lev: { native: 'طَلَاقَة', hello: 'أَهْلًا' } };
+  var FACE = { es: { hello: 'Bienvenida' }, ga: { hello: 'Fáilte' }, fr: { hello: 'Bienvenue' }, nl: { hello: 'Welkom' }, ru: { native: 'Свобо́дно', hello: 'Добро́ пожа́ловать' }, ar: { native: 'طَلَاقَة فُصْحَى', hello: 'أَهْلًا' }, lev: { native: 'طَلَاقَة', hello: 'أَهْلًا' } };
   function face(host) {
     var f = FACE[D.lang.code] || {}, b = D.el('div', 'face'), n = D.el('p', 'fname'); b.dataset.face = D.lang.code;
     n.appendChild(D.el('span', 'fbrand', D.brand())); if (f.native) { var s = D.el('span', 'fnative', f.native); s.lang = D.lang.bcp; s.dir = D.lang.dir; s.dataset.nosnd = '1'; n.appendChild(s); } b.appendChild(n);
@@ -80,6 +80,8 @@
   function homeGrid(page) { page.classList.add('wide'); face(page); var g = D.el('div', 'homegrid'), m = D.el('div', 'homemain'); g.appendChild(m); page.appendChild(g); return { grid: g, main: m }; }
   D.screen('home', function (page) {
     var hg = homeGrid(page), host = hg.main;
+    /* a desk may put its own card first (D.lang.homeTop(host, fresh)), or say something before the course and stop there by returning true */
+    if (D.lang.homeTop && D.lang.homeTop(host, fresh())) return;
     if (fresh()) { welcome(host); sixWords(hg.grid, null); return; }
     var nx = D.nextStep(), done = Object.keys(D.get('prog', {}).done || {}).length; sixWords(hg.grid, nx);
     host.appendChild(D.el('h1', null, 'What to do next'));
@@ -91,7 +93,7 @@
       var t = tally(nx.c), te = testOf(nx.c), halfT = te && D.stepState(nx.c.id, te);
       if (te && t.d === t.t && nx.st.part !== 'test' && halfT !== 'done') { var tp = D.el('p', 'muted', 'The lessons of this unit are done. You can also '); tp.appendChild(link(D.stepHash(nx.c.id, te), halfT === 'half' ? 'take the test again' : 'take the test')); tp.appendChild(document.createTextNode(' and go on to the next unit.')); host.appendChild(tp); }
     } else courseDone(host);
-    dueBox(host); goOver(host); storyCard(host, nx);
+    dueBox(host); goOver(host); storyCard(host, nx); if (D.lang.homeMore) D.lang.homeMore(host, nx);   /* a desk's own card after the story (the Levantine desk: Standard Arabic reading) */
     if (nx) {
       var un = D.units(nx.c.band).filter(function (c) { return !c.optional; }), ln = 0, ld = 0;
       un.forEach(function (c) { var y = tally(c); ln += y.t; ld += y.d; });

@@ -24,6 +24,7 @@
  *
  *   ns        the app's localStorage prefix; progress lives in <ns>hoy
  *   lang      the desk's language code: position is read from desk.<lang>.prog
+ *   desk      the folder of the desk to name, when it is not desk/<lang>/ (Ṭalāqa: lev, the Levantine desk, the main Arabic course)
  *   check     function (given, { x, alts }) -> 'good' | 'near' | 'wrong' (or a boolean):
  *             the app's own typed-answer checker
  *   host      function returning the node the screens draw into
@@ -33,6 +34,8 @@
  *   speaker   optional function (text) -> a speaker button, or null
  *   foreign   the card's title in the language being learnt, small beside "Today"
  *   packsUrl  default 'data/packs.js'; sets window.PRACTICE_PACKS when it loads
+ *   packsVar  optional: the global the pack file sets, when it is not PRACTICE_PACKS (two courses in one app, each its own)
+ *   title     optional: the card's and the screens' title, when it is not Today
  *   top       optional function (title) -> node: the app's own back bar
  *   onOpen    called when the card is tapped, before the screen draws (push history)
  *   onExit    called by the back button and by Done
@@ -51,8 +54,10 @@
  * Plain browser JS. CSS classes are prefixed hoy-, colours come from the apps'
  * shared variables (--bg --panel --border --text --accent) and every rule uses
  * logical properties, so right-to-left text lays out correctly.
+ *
+ * Hoy.make() gives a second, separate Today (its own init, packs and store), for an app that follows two desks.
  * ========================================================================== */
-window.Hoy = (function () {
+window.Hoy = (function make() {
   var CFG = null, PACKS = null, loading = null, waiting = [], missing = false;
   var STEPS = [0, 1, 4, 12];         // days until a question comes back, by its step
   var ROUND = 10, LEARNT_GAP = 180, MANY = 30, LONG = 60;
@@ -71,7 +76,8 @@ window.Hoy = (function () {
       hint: 'Hint: ', order: 'Put the words in order', tapOrder: 'tap the words in order', enough: 'That is enough for now. More tomorrow, or go on as long as you like.', allDue: 'That was all for today.',
       deskAt: 'Do this lesson on a computer first:', deskFirst: 'These questions practise lessons you have done on a computer:', newLead: 'Then come back here and practise it. Here are its first words.', did1: 'I have done lesson 1', ofLesson: 'This lesson: '
   };
-  function T() { return STR; }
+  function T() { if (CFG && CFG.title) { var o = {}; for (var k in STR) o[k] = STR[k]; o.title = CFG.title; return o; } return STR; }
+  function packsVar() { return (CFG && CFG.packsVar) || 'PRACTICE_PACKS'; }
 
   /* ---- small helpers ------------------------------------------------------ */
   function today() { return Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5); }
@@ -158,14 +164,14 @@ window.Hoy = (function () {
   }
   function load(cb) {
     if (PACKS) { cb(true); return; }
-    if (typeof window !== 'undefined' && valid(window.PRACTICE_PACKS)) { PACKS = window.PRACTICE_PACKS; _flat = null; cb(true); return; }
+    if (typeof window !== 'undefined' && valid(window[packsVar()])) { PACKS = window[packsVar()]; _flat = null; cb(true); return; }
     if (missing) { cb(false); return; }
     waiting.push(cb);
     if (loading) return;
     loading = true;
     function finish(ok) {
       loading = false;
-      if (ok && valid(window.PRACTICE_PACKS)) { PACKS = window.PRACTICE_PACKS; _flat = null; } else { ok = false; missing = true; }
+      if (ok && valid(window[packsVar()])) { PACKS = window[packsVar()]; _flat = null; } else { ok = false; missing = true; }
       var w = waiting; waiting = [];
       w.forEach(function (f) { f(ok); });
     }
@@ -223,7 +229,7 @@ window.Hoy = (function () {
   function isNew() { return !!CFG && !!state().fresh && !position(); }
   // where the desk of this language is, as it is typed into a computer
   function deskUrl() {
-    try { return new URL('../desk/' + CFG.lang + '/', location.href.split('#')[0]).href.replace(/^https?:\/\//, ''); } catch (e) { return ''; }
+    try { return new URL('../desk/' + (CFG.desk || CFG.lang) + '/', location.href.split('#')[0]).href.replace(/^https?:\/\//, ''); } catch (e) { return ''; }
   }
   var linkOn = null, badLink = false;                // a link that named no lesson: the card says so once
   function linkCode() {
@@ -528,7 +534,7 @@ window.Hoy = (function () {
     if (it.k !== 'choose') {
       var mine = row.e.lesson.items || [], unit = [].concat.apply([], (row.e.chapter.lessons || []).map(function (l) { return l.items || []; }));
       /* A gap for one word: other forms of that word first. Not where "you" in the English could be two persons. */
-      var vague = /^(es|ar|ru)$/.test(CFG.lang) && /\byou\b/i.test(String(it.q || ''));
+      var vague = /^(es|ar|lev|ru)$/.test(CFG.lang) && /\byou\b/i.test(String(it.q || ''));
       if (it.k === 'gap' && n0 === 1 && !vague && !isFrag(it)) shuffle(tokensOf(CFG.lang === 'es' ? mine : unit)).forEach(function (w) { w = caseAs(w, ans); if (sameStem(ans, w) && banned.indexOf(normOpt(w)) === -1) add(w); });
       /* Then answers of the same kind (sameKind), the nearest in length. */
       function far(o) { var v = answerOf(o); return Math.abs(v.split(/\s+/).length - n0) * 8 + Math.abs(v.length - ans.length) + (o.k === it.k ? 0 : 6); }
@@ -1074,5 +1080,6 @@ window.Hoy = (function () {
           state: state, optionsFor: optionsFor, chipsOf: chipsOf, judge: judge, answerOf: answerOf, STEPS: STEPS, setPosition: setPosition, register: register,
           setPacks: function (p) { PACKS = p; _flat = null; _reached = null; }, finished: finished, itemKey: itemKey, byId: byId, dueLine: dueLine, clash: clash, pickNew: pickNew }
   };
+  api.make = make;
   return api;
 })();

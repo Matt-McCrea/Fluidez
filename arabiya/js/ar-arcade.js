@@ -11,9 +11,13 @@
  *   3. PROGRESS, the weekly check, the cards (AR_CARDS), settings.
  *   4. A service worker of its own that looks for updates whenever the app returns.
  * Everything keeps to localStorage keys that start `talaqa.`.
+ *   5. TWO TRACKS (js/ar-track.js): Ammani, the spoken Arabic of Amman, and Standard, the reading track. Settings switches;
+ *      the Ammani board has no grammar games of Standard Arabic, its Today follows the Levantine desk, and once the learner
+ *      is at Levantine A2 a second card follows the Standard Arabic desk (its own store, the Standard one, kept as it was).
  * ========================================================================== */
 (function () {
   var UI = window.UI, GS = window.GameScore, GI = window.ARItems, GC = window.ARCore, SH = window.Shelf;
+  var TK = window.ARTrack, LEV = !!(TK && TK.lev()), V0 = LEV ? 'amm' : 'msa';       // the track, and the variety its own lines are in
   SH.init({ lang: 'ar' });
 
   function el(tag, cls, text) {
@@ -102,7 +106,7 @@
   }
 
   /* ---- what the arcade remembers (talaqa.arcade) ------------------------------ */
-  var AKEY = 'talaqa.arcade';
+  var AKEY = LEV ? 'talaqa.lev.arcade' : 'talaqa.arcade';
   function loadArc() { try { return JSON.parse(localStorage.getItem(AKEY)) || {}; } catch (e) { return {}; } }
   function saveArc(o) { try { localStorage.setItem(AKEY, JSON.stringify(o)); } catch (e) {} }
 
@@ -119,6 +123,12 @@
     { key: 'mutabaqa', kind: 'mutabaqa', hue: '#7f8cf0', ar: 'مُطَابَقَة', tr: 'Muṭābaqa', en: 'Agreement', rule: 'Adjectives and verbs that match their noun' },
     { key: 'huruf', kind: 'huruf', hue: '#c9a227', ar: 'حُرُوف', tr: 'Ḥurūf', en: 'The script', rule: 'The letters and their shapes' }
   ];
+  if (LEV) {                                // the Ammani track: its own words, verbs and phrases, and no grammar games of Standard Arabic
+    GAMES[0].rule = 'A bit of everything: verbs, words and phrases';
+    GAMES[1].rule = 'The right form of the verb: the past, the b- present, after biddi, orders';
+    GAMES[2].rule = 'The words the desk teaches first, then the commonest';
+    GAMES[3].rule = 'Everyday phrases, whole: Ammani, Fuṣḥā or Maṣrī';
+  }
   function playable(g) { return GI.bankCount(g.kind) > 0; }
 
   /* ---- navigation: every back goes to the board, and the phone's back counts ------- */
@@ -185,6 +195,8 @@
     autoMoveUp();
     var o = { brand: brand(), level: band(), onLevel: function () { levelPicker(); }, above: SK ? SK.modeToggle() : null,
       hoy: hoyCard(), novice: GI.novice() || !open, cards: [guideNode()], rows: [] };
+    var mh = msaHoyCard();
+    if (mh) o.cards.push(mh);
     if (talk) talkHome(o); else if (open) scriptHome(o); else lettersHome(o);
     // someone new: a pack by sound or the first letters come first, Today (lesson 1 on the desk) after them
     o.playFirst = !!(window.Hoy && window.Hoy.isNew && window.Hoy.isNew());
@@ -213,11 +225,11 @@
   function scriptHome(o) {
     var mine = GI.levelGames(5).map(gameOfKind);
     o.play = { en: 'Play', foreign: native(GAMES[0].ar), hue: GAMES[0].hue, soon: !playable(GAMES[0]), on: function () { sheet(GAMES[0]); },
-      text: GI.novice() ? startLine() : 'A bit of everything', note: GI.novice() ? '' : 'Verbs, words, phrases and grammar' };
+      text: GI.novice() ? startLine() : 'A bit of everything', note: GI.novice() ? '' : LEV ? 'Verbs, words and phrases' : 'Verbs, words, phrases and grammar' };
     o.main = GAMES.slice(1, 4).map(function (g) { return tileOf(g); });
     if (window.ARConvo && window.ARConvo.all().length) o.main.push(convoTile());
     o.games = mine.map(function (g) { return tileOf(g, true); }).concat([lettersTile()]);
-    o.rows.push(SH.row('All games', GAMES.slice(4).filter(function (g) { return g.kind !== 'huruf'; }).length + ' grammar games', function () { allGames(); }));
+    if (!LEV) o.rows.push(SH.row('All games', GAMES.slice(4).filter(function (g) { return g.kind !== 'huruf'; }).length + ' grammar games', function () { allGames(); }));
     o.rows.push(SH.row('Progress', knownLine(), function () { progressPage(); }));
   }
   // the written side before that: the letters, by games or by lessons, and a way past for those who read them
@@ -318,7 +330,8 @@
   function welcome() {
     VIEW = 'welcome';
     var h = screen(), n = placementItems().length;
-    h.appendChild(SH.welcome({ name: 'Ṭalāqa', foreign: native('أَهْلًا'), lead: 'Practise Arabic with short games. Talk is for speaking, with the sound written in Latin letters. Script is for the letters, and then the word and grammar games. You can change between them at any time.',
+    h.appendChild(SH.welcome({ name: 'Ṭalāqa', foreign: native('أَهْلًا'), lead: LEV ? 'Practise the spoken Arabic of Amman with short games. Talk is for speaking, with the sound written in Latin letters. Script is for the letters, and then the word, verb and phrase games. You can change between them at any time.'
+        : 'Practise Arabic with short games. Talk is for speaking, with the sound written in Latin letters. Script is for the letters, and then the word and grammar games. You can change between them at any time.',
       isNew: 'Start at the beginning: first phrases by sound, and the letters a few at a time', levels: STARTS,
       on: function (b, isNew) { chooseLevel(b); if (!isNew && GC.bandIndex(b) > 0 && window.ARSpeak) window.ARSpeak.setMode('script'); board(); if (isNew && window.Hoy) window.Hoy.startAtFirst(function () { if (VIEW === 'board') board(); }); },
       test: n >= 6 ? { n: n, note: 'It is in Arabic letters. If you cannot read them, choose I am new', on: function () { placement(); } } : null }));
@@ -374,8 +387,9 @@
     });
     return out;
   }
-  var VARIETY_CHOICES = [['msa', 'Fuṣḥā', 'فُصْحَى'], ['lev', 'Shāmī', 'شَامِي'], ['egy', 'Maṣrī', 'مَصْرِي'], ['all', 'All three', null]];
-  function chosenVariety() { var v = loadArc().pv; return ['msa', 'lev', 'egy', 'all'].indexOf(v) !== -1 ? v : 'msa'; }
+  var VARIETY_CHOICES = LEV ? [['amm', 'ʿAmmāni', 'عَمّاني'], ['msa', 'Fuṣḥā', 'فُصْحَى'], ['egy', 'Maṣrī', 'مَصْرِي'], ['all', 'All three', null]]
+    : [['msa', 'Fuṣḥā', 'فُصْحَى'], ['lev', 'Shāmī', 'شَامِي'], ['egy', 'Maṣrī', 'مَصْرِي'], ['all', 'All three', null]];
+  function chosenVariety() { var v = loadArc().pv; return VARIETY_CHOICES.some(function (c) { return c[0] === v; }) ? v : V0; }
 
   function unitsFor(g) {
     if (!window.ARCheck) return [];
@@ -433,7 +447,7 @@
           });
           b.setAttribute('aria-pressed', pref.verbs.indexOf(v) !== -1 ? 'true' : 'false');
           b.appendChild(UI.ar(v, 'arc-vchip-ar'));
-          b.appendChild(el('span', 'arc-vchip-tr', window.AR && AR.translit ? AR.translit(v) : ''));
+          b.appendChild(el('span', 'arc-vchip-tr', LEV ? (verbInfo(v) || {}).tr || '' : window.AR && AR.translit ? AR.translit(v) : ''));
           b.appendChild(el('span', 'arc-vchip-en', verbEn(v)));
           verbsBox.appendChild(b);
         });
@@ -591,7 +605,7 @@
           tchips.appendChild(tby[id]);
         };
         tchip('', 'Commonest at your level');
-        themes.sort(function (a, b) { return a.label < b.label ? -1 : 1; }).forEach(function (t) { tchip(t.id, t.label); });
+        (LEV ? themes : themes.sort(function (a, b) { return a.label < b.label ? -1 : 1; })).forEach(function (t) { tchip(t.id, t.label); });     // the Ammani themes are the desk's units, in course order
         paintT();
         wrap.appendChild(tchips);
       }
@@ -651,7 +665,7 @@
     VIEW = 'wtest';
     SH.wordTest({ screen: screen, hue: g.hue, foreign: null, dir: 'rtl', live: function () { return VIEW === 'wtest'; },
       GI: GI, UI: UI, start: GI.bandStart(band()), fromStart: bandIx() > 0, text: function (e) { return e.ar; },
-      speaker: function (e) { return UI.speaker(e.ar, 'msa'); }, say: function (e) { if (window.AR.autoplay) window.AR.autoplay(e.ar, 'msa'); },
+      speaker: function (e) { return UI.speaker(e.ar, V0); }, say: function (e) { if (window.AR.autoplay) window.AR.autoplay(e.ar, V0); },
       store: { load: function () { return loadArc().wordTest || {}; }, save: function (o) { var a = loadArc(); a.wordTest = o; saveArc(a); } },
       sfx: function (k) { try { GS.sfx(k); } catch (e) {} }, done: redraw });
   }
@@ -749,7 +763,7 @@
     var cv = GI.coverage(null);
     wrap.appendChild(el('p', 'arc-sub', 'A word counts as known when you have typed it right, or got it right on two different days. Until then it is met: ' + GI.thousands(cv.met || 0) + ' met. ' + GI.thousands(G.list.length) + ' in all; ' + cv.text + '.'));
     wrap.appendChild(el('div', 'arc-group', 'By theme'));
-    GI.grindThemes().sort(function (a, b) { return a.label < b.label ? -1 : 1; }).forEach(function (t) {
+    (LEV ? GI.grindThemes() : GI.grindThemes().sort(function (a, b) { return a.label < b.label ? -1 : 1; })).forEach(function (t) {
       var c = GI.coverage(t.id).theme;
       var r = el('div', 'arc-drow');
       r.appendChild(el('span', 'arc-drow-k', t.label));
@@ -878,7 +892,7 @@
         var r = s.answer(v);
         if (!r) return null;
         r.node = UI.ar(w ? w.join('') : r.answer);
-        if (window.AR && AR.autoplay) AR.autoplay(r.answer, 'msa');
+        if (window.AR && AR.autoplay) AR.autoplay(r.answer, V0);
         return r;
       },
       next: function () { s.next(); drawCheck(s); }, stop: function () { s.stop(); drawCheck(s); } }));
@@ -969,7 +983,7 @@
     var h = screen();
     var BANDS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     var G = GI.phraseList(), S = window.SRS;
-    var v0 = chosenVariety(), v = v0 === 'all' ? 'msa' : v0;
+    var v0 = chosenVariety(), v = v0 === 'all' ? V0 : v0;
     function textOf(e) { return (e.raw[v] && String(e.raw[v]).trim()) || e.raw.msa; }
     var wrap = el('div', 'arc-stats arc-known');
     wrap.style.setProperty('--g', g.hue);
@@ -1091,6 +1105,7 @@
           row.forEach(function (cell, i) { tb.appendChild(UI.rich(el(i === 0 ? 'b' : 'span', 'arc-ct-c'), cell)); });
         });
         wrap.appendChild(tb);
+        if (c.model) wrap.appendChild(el('p', 'arc-sub', 'The verb in the table: ' + c.model));
       }
       if (c.ex && c.ex.length) {
         wrap.appendChild(el('div', 'arc-group', 'Examples'));
@@ -1099,10 +1114,10 @@
           var line = el('div', 'arc-ex-ar');
           line.setAttribute('dir', 'rtl');
           line.appendChild(UI.ar(ex.ar, 'big'));
-          var sp = UI.speaker(ex.ar, 'msa');
+          var sp = UI.speaker(ex.ar, c.v || 'msa');
           if (sp) line.appendChild(sp);
           e.appendChild(line);
-          e.appendChild(UI.tr(AR.translit(ex.ar), 'block'));
+          e.appendChild(UI.tr(ex.tr || AR.translit(ex.ar), 'block'));
           e.appendChild(UI.rich(el('div', 'arc-ex-en'), ex.en));
           wrap.appendChild(e);
         });
@@ -1165,6 +1180,16 @@
     rows.appendChild(SH.row('Your level', band(), function () { levelPicker(); }));
     if (window.Backup) rows.appendChild(SH.row('Backup', '', backupOpen));
     wrap.appendChild(rows);
+    if (TK) {                                 // the two tracks: each keeps its own progress, and switching reloads the app
+      wrap.appendChild(el('div', 'arc-group', 'Track'));
+      var tchips = el('div', 'arc-chips');
+      ['lev', 'msa'].forEach(function (t) {
+        var b = button('arc-chip' + (TK.track() === t ? ' on' : ''), TK.NAME[t], function () { TK.set(t); });
+        tchips.appendChild(b);
+      });
+      wrap.appendChild(tchips);
+      ['lev', 'msa'].forEach(function (t) { wrap.appendChild(el('p', 'arc-sub', TK.NAME[t] + ': ' + TK.NOTE[t])); });
+    }
     wrap.appendChild(el('div', 'arc-group', 'Vowel marks'));
     wrap.appendChild(el('p', 'arc-sub', 'Auto shows every mark on new words and fades them as you learn. Hold any faded word to see its marks.'));
     var chips = el('div', 'arc-chips'), by = {};
@@ -1184,7 +1209,8 @@
     wrap.appendChild(button('arc-chip', 'Show the Arabic keyboard guide again', function () {
       try { localStorage.removeItem('talaqa.kbd'); } catch (e) {}
     }));
-    wrap.appendChild(el('div', 'arc-foot', 'Verb forms: Qutrub (Taha Zerrouki). Word order: CAMeL Arabic frequency lists. Noto Naskh Arabic (OFL).'));
+    wrap.appendChild(el('div', 'arc-foot', LEV ? 'Words, verbs and phrases: the Levantine desk and its lexicon. Noto Naskh Arabic (OFL).'
+      : 'Verb forms: Qutrub (Taha Zerrouki). Word order: CAMeL Arabic frequency lists. Noto Naskh Arabic (OFL).'));
     h.appendChild(wrap);
   }
 
@@ -1308,10 +1334,21 @@
   var HOY_INIT = false;
   function hoyCard() {
     if (!window.Hoy) return null;
+    if (!HOY_INIT && LEV) {                   // the Ammani track: Today follows the Levantine desk, its own store and packs
+      HOY_INIT = true;
+      window.Hoy.init({
+        ns: 'talaqa.lev.', lang: 'lev', desk: 'lev', htmlLang: 'ar', foreign: 'اليوم', host: host,
+        packsUrl: 'data/packs-lev.js', packsVar: 'PRACTICE_PACKS_LEV',
+        check: function (given, o) { return window.LevCheck.grade(given, { x: o.x, alts: o.alts, tr: [levTr(o.x)].concat((o.alts || []).map(levTr)) }).ok ? 'good' : 'wrong'; },
+        level: band, tr: levTr, speaker: function (t) { return UI.speaker(t, 'amm'); },
+        onOpen: function () { pushView('hoy', function () { window.Hoy.open(host()); }); }, onExit: goBack,
+        top: function (t) { return topBar(t); }
+      });
+    }
     if (!HOY_INIT) {
       HOY_INIT = true;
       window.Hoy.init({
-        ns: 'talaqa.', lang: 'ar', htmlLang: 'ar', foreign: 'اليوم', host: host,
+        ns: 'talaqa.', lang: 'ar', desk: 'lev', htmlLang: 'ar', foreign: 'اليوم', host: host,
         check: function (given, o) { return window.AR.check(given, [o.x].concat(o.alts || [])); },
         level: band, tr: function (t) { return lettersKnown() ? null : window.AR.sentence(t); }, speaker: function (t) { return UI.speaker(t, 'msa'); },
         onOpen: function () { pushView('hoy', function () { window.Hoy.open(host()); }); }, onExit: goBack,
@@ -1319,6 +1356,29 @@
       });
     }
     return window.Hoy.card();
+  }
+  // a line's Latin in the Ammani track: from the packs, then the word list
+  function levTr(t) {
+    var m = (window.PRACTICE_PACKS_LEV && window.PRACTICE_PACKS_LEV.tr) || {};
+    return m[t] || GI.wordTr()[t] || null;
+  }
+  /* Once the learner is at Levantine A2, the Standard Arabic desk's packs join: a second Today, in the Standard store (talaqa.hoy),
+   * which a learner who switches back finds as it was. */
+  var HOY_MSA = null;
+  function msaHoyCard() {
+    if (!LEV || !window.Hoy || !window.Hoy.make || GC.bandIndex(band()) < 1) return null;
+    if (!HOY_MSA) {
+      HOY_MSA = window.Hoy.make();
+      HOY_MSA.init({
+        ns: 'talaqa.', lang: 'ar', htmlLang: 'ar', foreign: 'فُصْحَى', host: host, title: 'Standard reading',
+        check: function (given, o) { return window.AR.check(given, [o.x].concat(o.alts || [])); },
+        level: function () { return GC.BANDS[GC.bandIndex(band()) - 1] || 'A1'; }, tr: function (t) { return window.AR.sentence(t); },
+        speaker: function (t) { return UI.speaker(t, 'msa'); },
+        onOpen: function () { pushView('hoy', function () { HOY_MSA.open(host()); }); }, onExit: goBack,
+        top: function (t) { return topBar(t); }
+      });
+    }
+    return HOY_MSA.card();
   }
   /* The desk's link and QR code end in the place, #A1-1.1: the app opens on Today there. */
   function fromLink() {

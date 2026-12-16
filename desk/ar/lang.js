@@ -336,16 +336,16 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
   Desk.lang.typeNoteScript = 'Type in Arabic letters. Vowel marks are never needed.';
 
   /* the writing lists and the replies of a conversation: a word they ask for may stand in plain Latin */
-  /* say: one of these phrases stands in it, in either script, with or without wa, fa, bi, li, al before it. none: no phrase does (tools/lang-scenes) */
+  /* say: one of these phrases stands in it, in either script, with or without wa, fa, bi, li, al before it (li with al is lil-: للمبلغ has المبلغ*), a number with bi or li before it too; a word in ة with * takes its ت before an ending (رحلة* takes رحلتك). none: no phrase does (tools/lang-scenes) */
   var PART = "(?:w[aie]?|fa?)?(?:bi?|li?|ka|sa)?(?:[aeiu]?(?:l|sh|th|dh|[tdrzsn]))?";
-  /* a number may be typed in either digits (٠٧٩ or 079) */
+  /* a number may be typed in either digits (٠٧٩ or 079); % is في المئة */
   function dg(s) { return String(s).replace(/[٠-٩]/g, function (d) { return String(d.charCodeAt(0) - 0x660); }); }
   function says(any, text) {
-    var at = dg(AR.loose(String(text))).replace(/[^ؠ-ٱa-z0-9 ]/gi, ' ').split(/\s+/).filter(Boolean), lt = low(String(text).replace(/[3'’‘`´]/g, '').replace(/7/g, 'h').replace(/5/g, 'kh')).split(' ').filter(Boolean).map(typed);
+    var at = dg(AR.loose(String(text).replace(/[%٪]/g, ' المئة '))).replace(/[^ؠ-ٱa-z0-9 ]/gi, ' ').split(/\s+/).filter(Boolean), lt = low(String(text).replace(/[3'’‘`´]/g, '').replace(/7/g, 'h').replace(/5/g, 'kh')).split(' ').filter(Boolean).map(typed);
     return any.some(function (x) {
       if (x === '؟') return /[?؟]/.test(text);
-      var a = dg(AR.loose(x)).split(/\s+/).filter(Boolean), short = a[0].replace('*', '').length < 3, i, n;
-      function one(w, b, k) { var st = /\*$/.test(b); b = b.replace('*', ''); var m = k ? [w] : short ? [w, w.replace(/^[وف]/, '')] : [w, w.replace(/^[وف]/, ''), w.replace(/^[وف]?[بلكس]/, ''), w.replace(/^[وف]?[بك]?ال/, ''), w.replace(/^[وف]?لل/, '')]; return m.some(function (v) { return v === b || st && v.indexOf(b) === 0; }); }
+      var a = dg(AR.loose(x)).split(/\s+/).filter(Boolean), short = a[0].replace('*', '').length < 3, i, n, fem = AR.strip(x).split(/\s+/).filter(Boolean).map(function (w) { return /ة\*$/.test(w); });
+      function one(w, b, k) { var st = /\*$/.test(b); b = b.replace('*', ''); var m = k ? [w] : /^\d+$/.test(b) ? [w, w.replace(/^[وف]?[بلك]?/, '')] : short ? [w, w.replace(/^[وف]/, '')] : [w, w.replace(/^[وف]/, ''), w.replace(/^[وف]?[بلكس]/, ''), w.replace(/^[وف]?[بك]?ال/, ''), w.replace(/^[وف]?لل/, ''), w.replace(/^[وف]?لل/, 'ال')]; return m.some(function (v) { return v === b || st && (v.indexOf(b) === 0 || fem[k] && v.length > b.length && v.indexOf(b.slice(0, -1) + 'ت') === 0); }); }
       for (i = 0; i + a.length <= at.length; i++) if (a.every(function (b, k) { return one(at[i + k], b, k); })) return true;
       if (!lt.length) return false;
       return forms({ x: x.replace(/\*/g, '') }).some(function (f) {

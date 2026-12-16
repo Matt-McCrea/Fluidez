@@ -11,14 +11,27 @@
  * Every item carries its Arabic fully vowelled, plus `level` (how much of that
  * the screen shows, from ARCore) and the clip it plays (`say`, `promptSay`).
  * Banks may be empty or missing: every function degrades to null / 0.
+ *
+ * The Ammani track (js/ar-track.js) puts its own data in the same globals; here its ids carry the track (w:lev:, p:lev:,
+ * g:afal:lev|), its phrases are asked in amm (Ammani), msa or egy, its lines carry their Latin (tr), and what is typed is checked
+ * by the Levantine desk's rules (js/lev-check.js): Arabic or Latin letters.
  * ========================================================================== */
 window.ARItems = (function () {
   var AR = window.AR, GC = window.ARCore;
   var BANDS = GC.BANDS;
   var GAP_KINDS = ['afal', 'harakat', 'jidhr', 'jumu', 'damair', 'mutabaqa'];
   var GRAMMAR_KINDS = ['harakat', 'jidhr', 'jumu', 'damair', 'mutabaqa'];
-  var VARIETIES = ['msa', 'lev', 'egy'];
-  var RECENT_KEY = 'talaqa.recent', RECENT_KEEP = 80;
+  var LEV = !!(window.ARTrack && window.ARTrack.lev());
+  var VARIETIES = LEV ? ['amm', 'msa', 'egy'] : ['msa', 'lev', 'egy'];
+  var PRES = LEV ? 'lpres' : 'mudari';                // the present a learner starts with
+  var RECENT_KEY = LEV ? 'talaqa.lev.recent' : 'talaqa.recent', RECENT_KEEP = 80;
+  var WID = LEV ? 'w:lev:' : 'w:', PID = LEV ? 'p:lev:' : 'p:';
+  function levGrade(input, x, alts, trs) {
+    // without the checker (js/lev-check.js not loaded) a right answer in Arabic letters must still count, not every answer be wrong
+    if (!window.LevCheck) return AR.check(input, [x].concat(alts || []));
+    var r = window.LevCheck.grade(input, { x: x, alts: alts, tr: trs });
+    return r && r.ok ? 'good' : 'wrong';
+  }
 
   function rnd(rng) { return (rng || Math.random)(); }
   function pick(arr, rng) { return arr && arr.length ? arr[Math.floor(rnd(rng) * arr.length)] : null; }
@@ -58,7 +71,8 @@ window.ARItems = (function () {
   }
   /* WHERE THE DESK TEACHES IT: a tense, or a whole game, is not dealt unasked (and the game does not stand on the home) before
    * the learner's place has reached it (Round.past). Chosen by hand it always is. VERB_FROM: the verbs of the very start. */
-  var TENSE_FROM = { mudari: 'A1 5.1', la: 'A1 5.2', mustaqbal: 'A1 8.3', lan: 'A1 8.3', madi: 'A1 10.1', kana: 'A1 10.2', lam: 'A1 11.1', amr: 'A1 12.1', majhul: 'A2' };
+  var TENSE_FROM = { mudari: 'A1 5.1', la: 'A1 5.2', mustaqbal: 'A1 8.3', lan: 'A1 8.3', madi: 'A1 10.1', kana: 'A1 10.2', lam: 'A1 11.1', amr: 'A1 12.1', majhul: 'A2',
+    lpres: 'A1 5.1', limp: 'A1 6.2', lsubj: 'A1 9.1', lpast: 'A1 10.1' };     // the Ammani tenses, where the Levantine desk teaches them
   var GAME_FROM = { harakat: 'A1 1.3', mutabaqa: 'A1 2.2', damair: 'A1 4.1', jidhr: 'A1 7.3', jumu: 'A1 9.1' };
   var VERB_FROM = { '': 'A1 5.1' };
   function reached(from) { return !window.Round || window.Round.past(from, playerBand()); }
@@ -67,7 +81,7 @@ window.ARItems = (function () {
     return function (g) { var f = (g.k === 'afal' ? TENSE_FROM[g.t] : GAME_FROM[g.k]) || ''; return f in m ? m[f] : (m[f] = reached(f)); };
   }
   function easyVerb(g) {
-    if (g.t !== 'mudari' || g.b !== 'A1' || !presentForms(g)) return false;
+    if (g.t !== PRES || g.b !== 'A1' || !presentForms(g)) return false;
     if (VERB_FROM[g.v]) return reached(VERB_FROM[g.v]);
     return reached(VERB_FROM['']) && !isIrr(g);
   }
@@ -77,7 +91,7 @@ window.ARItems = (function () {
     var all = bank('afal');
     if (!FORMS || FORMS_N !== all.length) {
       FORMS = {}; FORMS_N = all.length;
-      all.forEach(function (r) { if (r.t === 'mudari') (FORMS[r.v] = FORMS[r.v] || []).push(r); });
+      all.forEach(function (r) { if (r.t === PRES) (FORMS[r.v] = FORMS[r.v] || []).push(r); });
     }
     return FORMS[v] || [];
   }
@@ -110,7 +124,7 @@ window.ARItems = (function () {
   }
   /* Two items can share a sentence (a bare gap, "this is ..."): the later ones carry i, their
    * answer, so each has its own card and its own place in the recent list. */
-  function gapKey(g) { return g.i ? g.q + '|' + g.i : g.q; }
+  function gapKey(g) { return (g.lv ? 'lev|' : '') + (g.i ? g.q + '|' + g.i : g.q); }
   function gapId(g) { return 'g:' + g.k + ':' + gapKey(g); }
   function bank(kind) { return bankIndex().by[kind] || []; }
 
@@ -150,12 +164,12 @@ window.ARItems = (function () {
   /* What plays after the answer: the whole sentence with the answer in it where
    * there is a clip for that, else the answer word. */
   function sayText(g) {
-    var full = g.q.replace(/___+/, g.a);
-    return (window.AR && AR.has && AR.has(full, 'msa')) ? full : g.a;
+    var full = g.q.replace(/___+/, g.a), v = g.lv ? 'amm' : 'msa';
+    return (window.AR && AR.has && AR.has(full, v)) ? full : g.a;
   }
   // where only the marks tell the choices apart, the answer is tapped: marks never count in what is typed
   function marksOnly(g) { return g.k === 'harakat' || g.o.some(function (o) { return o !== g.a && same(o, g.a); }); }
-  function optionsOf(g) { return (g.k === 'afal' && g.t === 'mudari' && playerBand() === 'A1' && presentForms(g)) || g.o; }
+  function optionsOf(g) { return (g.k === 'afal' && g.t === PRES && playerBand() === 'A1' && presentForms(g)) || g.o; }
   // a verb of a level the test vouches for is typed from the first time (its infinitive stands in the sentence)
   function vouched(g) { return g.k === 'afal' && bandIx(g.b) < creditIx() && !((stateOf(gapId(g)) || {}).consecMiss > 0); }
   function gapItem(g, forceChoose) {
@@ -164,7 +178,8 @@ window.ARItems = (function () {
       topic: g.k + ':' + (g.t || ''), id: id, prompt: g.q.replace(/___+/g, '＿＿＿'), pAr: true,
       level: gapLevel(g, id), answer: g.a, accept: [g.a].concat(g.x || []),
       options: shuffle(optionsOf(g).slice()), optAr: true, cue: g.c || null,
-      sub: null, peek: g.e || null, easy: novice() || (!g.c && answeredRight(id)), note: g.w || null, say: { t: sayText(g), v: 'msa' }, bonus: 20 };
+      sub: null, peek: g.e || null, easy: novice() || (!g.c && answeredRight(id)), note: g.w || null, say: { t: sayText(g), v: g.lv ? 'amm' : 'msa' }, bonus: 20,
+      lev: !!g.lv, acceptTr: g.tr ? [g.tr] : null, trAnswer: g.tr || null };
   }
   // opts.topics: t values to keep
   function gapPool(kind, opts) {
@@ -177,7 +192,7 @@ window.ARItems = (function () {
       var at = pool.filter(kind === 'afal' && novice() ? easyVerb : taughtRow());
       if (at.length) pool = at;
       else if (kind === 'afal' && novice()) {                   // the Verbs tile opened before the first verb lesson: the present
-        at = pool.filter(function (g) { return g.t === 'mudari' && g.b === 'A1' && presentForms(g) && (VERB_FROM[g.v] || !isIrr(g)); });
+        at = pool.filter(function (g) { return g.t === PRES && g.b === 'A1' && presentForms(g) && (VERB_FROM[g.v] || !isIrr(g)); });
         if (at.length) pool = at;
       }
     }
@@ -353,7 +368,8 @@ window.ARItems = (function () {
       if (!ar) return;
       if (seen[ar]) { seen[ar].en += '; ' + w.en; seen[ar].gl = glossSet(seen[ar].en); return; }   // a second meaning (pair; husband): the same card
       list.push(seen[ar] = { ar: ar, en: String(w.en), g: w.g || null, pl: w.pl || null, th: w.th || null, root: w.root || null,
-        b: w.b || 'A1', r: w.r || 1e9, pos: w.pos || 'x', h: w.h || null, id: 'w:' + ar, gl: glossSet(w.en), alt: w.alt || [] });
+        b: w.b || 'A1', r: w.r || 1e9, pos: w.pos || 'x', h: w.h || null, id: WID + ar, gl: glossSet(w.en), alt: w.alt || [],
+        tr: w.tr || null, plTr: w.plTr || null, pr: w.pr || null, prTr: w.prTr || null });
     });
     list.sort(function (a, b) { return a.r - b.r; });
     var byTheme = {}, byEn = {};
@@ -505,7 +521,8 @@ window.ARItems = (function () {
   function wordNote(e) {
     var bits = [];
     if (e.g) bits.push(e.ar + ', ' + (e.g === 'f' ? 'feminine' : 'masculine'));
-    if (e.pl) bits.push('plural ' + e.pl);
+    if (e.pl) bits.push('plural ' + e.pl + (e.plTr ? ' (' + e.plTr + ')' : ''));
+    if (e.pr) bits.push('present ' + e.pr + (e.prTr ? ' (' + e.prTr + ')' : ''));
     return bits.length ? bits.join(' · ') : null;
   }
   function helpMap(entries) {
@@ -514,9 +531,24 @@ window.ARItems = (function () {
     return any ? m : null;
   }
   function trMap(texts) {
-    var m = {};
-    texts.forEach(function (t) { m[t] = AR.translit(t); });
+    var m = {}, by = LEV ? wordTr() : null;
+    texts.forEach(function (t) { m[t] = by ? by[t] || '' : AR.translit(t); });
     return m;
+  }
+  // the Latin of each word of the list (the Ammani track: never computed from the marks)
+  var WTR = null, WTR_N = -1;
+  function wordTr() {
+    var L = wordList().list;
+    if (WTR && WTR_N === L.length) return WTR;
+    WTR = {}; WTR_N = L.length;
+    L.forEach(function (e) { if (e.tr) WTR[e.ar] = e.tr; });
+    return WTR;
+  }
+  // what a word card accepts: its own form, its alternatives, and the words with the same English
+  function wordAccept(e, G) {
+    var acc = [e.ar].concat(e.alt), trs = e.tr ? [e.tr] : [];
+    (G.byEn[e.en.toLowerCase()] || []).forEach(function (o) { if (o.ar !== e.ar) { acc.push(o.ar); if (o.tr) trs.push(o.tr); } });
+    return { acc: acc, trs: trs };
   }
   function wordItem(rung, rng, opts) {
     var p = grindPick(opts, rng, wordList());
@@ -524,10 +556,11 @@ window.ARItems = (function () {
     var e = p.e, G = p.G;
     var short = e.ar.split(/\s+/).length <= 3;
     var level = GC.wordLevel(e.id);
+    var V = LEV ? 'amm' : 'msa';
     var item = { kind: 'kalimat', cefr: e.b, bonus: 0, id: e.id, topic: null, note: wordNote(e), ar: e.ar,
       en: e.en, prompt: e.en, answer: e.ar, level: level, optAr: true, grind: p.mode, rank: e.rank + 1,
-      firstSight: p.mode === 'new', say: { t: e.ar, v: 'msa' },
-      trAnswer: (level !== 'bare' && GC.showTranslit(e.id, e.b)) ? AR.translit(e.ar) : null };
+      firstSight: p.mode === 'new', say: { t: e.ar, v: V }, lev: LEV,
+      trAnswer: LEV ? e.tr : (level !== 'bare' && GC.showTranslit(e.id, e.b)) ? AR.translit(e.ar) : null };
     var wrong = wordDistractors(e, G, rng);
     var known = answeredRight(e.id);
     if (wrong) {
@@ -536,16 +569,15 @@ window.ARItems = (function () {
       if (level !== 'bare' && GC.showTranslit(e.id, e.b)) item.optTr = trMap(item.options);
     }
     // one in five known words is heard instead of read: play it, pick the written word
-    if (known && wrong && window.AR.has(e.ar, 'msa') && rnd(rng) < 0.2) {
-      item.play = 'choose'; item.hear = true; item.prompt = ''; item.promptSay = { t: e.ar, v: 'msa' };
+    if (known && wrong && window.AR.has(e.ar, V) && rnd(rng) < 0.2) {
+      item.play = 'choose'; item.hear = true; item.prompt = ''; item.promptSay = { t: e.ar, v: V };
       item.sub = null; item.optTr = null;
       return item;
     }
     if (short && known) {
       item.play = 'type';
-      var acc = [e.ar].concat(e.alt);
-      (G.byEn[e.en.toLowerCase()] || []).forEach(function (o) { if (o.ar !== e.ar) acc.push(o.ar); });
-      item.accept = acc;
+      var wa = wordAccept(e, G);
+      item.accept = wa.acc; item.acceptTr = wa.trs;
       return item;
     }
     if (!wrong) return null;
@@ -574,7 +606,7 @@ window.ARItems = (function () {
       if (seen[id]) return;
       seen[id] = 1;
       var e = { raw: p, pid: id, en: p.en, th: p.th || 'ibarat', b: p.b || 'A1', note: p.n || null,
-        id: 'p:' + id, rank: list.length, alt: p.alt || {} };
+        id: PID + id, rank: list.length, alt: p.alt || {} };
       list.push(e);
       (byTheme[e.th] = byTheme[e.th] || []).push(e);
       (byEn[e.en.toLowerCase()] = byEn[e.en.toLowerCase()] || []).push(e);
@@ -582,6 +614,11 @@ window.ARItems = (function () {
     PL = { list: list, byTheme: byTheme, byEn: byEn, bandCap: true, n: src.length };
     PL_KEY = src;
     return PL;
+  }
+  function phraseAcceptTr(e, v) {
+    var out = [];
+    phraseList().list.forEach(function (o) { if (o === e || o.en.toLowerCase() === e.en.toLowerCase()) { var t = trOf(o.raw, v); if (t) out.push(t); } });
+    return out;
   }
   /* Every phrase that answers this card: its own, its alternatives, and those of any card with the same English (Round.ask). */
   function phraseAccept(e, v) {
@@ -616,7 +653,7 @@ window.ARItems = (function () {
   /* The variety to ask: the chooser's pick, or all three in turn. */
   function varietyFor(opts, st, rng) {
     var pv = opts && opts.pv;
-    if (pv === 'msa' || pv === 'lev' || pv === 'egy') return pv;
+    if (VARIETIES.indexOf(pv) !== -1) return pv;
     var holder = st || {};
     holder.pvTurn = (holder.pvTurn || 0);
     var v = VARIETIES[holder.pvTurn % 3];
@@ -645,6 +682,11 @@ window.ARItems = (function () {
       prompt: e.en, answer: text, accept: phraseAccept(e, v), level: GC.sentenceLevel(e.b), optAr: true,
       grind: p.mode, firstSight: p.mode === 'new', rank: e.rank + 1, noteOnRight: !!e.note,
       variety: v, others: others, say: { t: text, v: v } };
+    if (v === 'amm') {                // Ammani is typed in either script; its Latin is in the feedback whatever the level
+      item.lev = true;
+      item.acceptTr = phraseAcceptTr(e, v);
+      item.trAnswer = trOf(raw, v);
+    }
     /* Script fade: the sound sits under the Arabic until the phrase is known, then the Arabic stands alone. */
     var showTr = !known || talk;
     if (showTr) item.trAnswer = trOf(raw, v);
@@ -752,7 +794,10 @@ window.ARItems = (function () {
 
   // ---- grading -----------------------------------------------------------------------------------
   /* 'good' | 'near' (a hamza seat, ta marbuta or alif maqsura slip) | 'wrong'. Vowel marks never count. */
-  function grade(item, input) { return AR.check(input, item.accept || [item.answer]); }
+  function grade(item, input) {
+    if (item && item.lev) { var acc = item.accept || [item.answer]; return levGrade(input, acc[0], acc.slice(1), item.acceptTr || (item.trAnswer ? [item.trAnswer] : [])); }
+    return AR.check(input, item.accept || [item.answer]);
+  }
   // the words of a text without vowel marks, for the round's correction diff
   function words(s) { return AR.strip(s).split(' ').filter(Boolean); }
 
@@ -765,7 +810,7 @@ window.ARItems = (function () {
       if (!e.id || e.id.indexOf('g:') !== 0) return;
       if (kind && kind !== 'imir' && kind !== 'mixed' && e.kind !== kind) return;
       var g = bankIndex().byId[e.id];
-      if (!g || (start && !(g.k === 'afal' && g.t === 'mudari'))) return;
+      if (!g || (start && !(g.k === 'afal' && g.t === PRES))) return;
       out.push({ id: e.id, ok: e.ok || 0 });
     });
     return out;
@@ -779,6 +824,7 @@ window.ARItems = (function () {
   // ---- coverage, for the progress panel ---------------------------------------------------------------
   var MILESTONES = [100, 250, 500, 1000, 2000, 5000];
   function prettyTheme(id) {
+    if (LEV && window.AR_LEV_THEMES && window.AR_LEV_THEMES[id]) return window.AR_LEV_THEMES[id];   // the desk's units, by name
     var s = String(id || '').replace(/[_-]+/g, ' ');
     return s.charAt(0).toUpperCase() + s.slice(1);
   }
@@ -875,9 +921,9 @@ window.ARItems = (function () {
     return 0;
   }
   function wordTestGrade(e, input) {
-    var acc = [e.ar].concat(e.alt || []);
-    (wordList().byEn[e.en.toLowerCase()] || []).forEach(function (o) { if (o.ar !== e.ar) acc.push(o.ar); });
-    return AR.check(input, acc);
+    var wa = wordAccept(e, wordList());
+    if (LEV) return levGrade(input, wa.acc[0], wa.acc.slice(1), wa.trs);
+    return AR.check(input, wa.acc);
   }
   function wordTestRight(e) { if (window.SRS) window.SRS.learn(e.id); }
   function wordTestMiss(e) { if (window.SRS) window.SRS.enrol(e.id, 1); }
@@ -929,6 +975,6 @@ window.ARItems = (function () {
     bankCount: bankCount, bank: bank, gapPool: gapPool, isIrr: isIrr, topicsOf: topicsOf, gapId: gapId,
     coverage: coverage, phraseCoverage: phraseCoverage, mineReady: mineReady, verbsKnown: verbsKnown, gapCoverage: gapCoverage,
     grindThemes: grindThemes, grindList: wordList, phraseList: phraseList, prettyTheme: prettyTheme, thousands: thousands,
-    textOf: textOf, trOf: trOf
+    textOf: textOf, trOf: trOf, LEV: LEV, wordTr: wordTr
   };
 })();

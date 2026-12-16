@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 't222f65fb';
+var CACHE_VERSION = 'tdc6cc4c6';
 var CACHE_NAME = 'talaqa-' + CACHE_VERSION;
 /* Audio bundles are named by their content hash, so they never go stale: they live
  * in their own cache that a new version keeps, and nothing is downloaded twice. */
@@ -55,6 +55,14 @@ var ASSETS = [
   './data/gaps-jumu.js',
   './data/gaps-damair.js',
   './data/gaps-mutabaqa.js',
+  './data/lev-words.js',
+  './data/lev-verbs.js',
+  './data/lev-phrases.js',
+  './data/lev-cards.js',
+  './data/lev-audio.js',
+  './js/lev-read.js',
+  './js/lev-check.js',
+  './js/ar-track.js',
 
   './js/ar-items.js',
   '../shared/round.js',
@@ -118,7 +126,8 @@ self.addEventListener('fetch', function (event) {
   if (event.request.method !== 'GET') return;
   var url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.indexOf('/audio/') !== -1) {
+  // the clips: the app's own, and the Levantine desk's bundles the Ammani track reuses (/fluidez-audio-lev/)
+  if (url.pathname.indexOf('/audio/') !== -1 || url.pathname.indexOf('/fluidez-audio-lev/') === 0) {
     event.respondWith(caches.open(AUDIO_CACHE).then(function (cache) {
       return cache.match(event.request).then(function (hit) {
         return hit || fetch(event.request).then(function (res) {

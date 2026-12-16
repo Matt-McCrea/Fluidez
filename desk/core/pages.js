@@ -1342,15 +1342,15 @@
       for (i = 0; i < acc.length; i++) { gr = D.grade(given, { x: acc[i] }); if (gr.ok) return { ok: true, fix: fx.join(', ') }; if (fold(toks(given).join(' ')) === fold(toks(acc[i]).join(' ')) && !hardRe(given).test(gr.note || '')) return { ok: true, fix: fx.join(', ') }; }
       var req = t.require || [], bad = req.filter(function (q) { return !D.check(q, given).pass; });
       if (bad.length) return { ok: false, missing: bad };
-      /* what is said has to be what a model says where it is nearly a model: a "not" left out, my for your, a small word put before another word, a word of English */
+      /* what is said has to be what a model says where it is nearly a model: a "not" left out, my for your, a small word put before another word, a word of English. Arabic مَا that opens a question (مَا سِعْرُ ...؟) asks, it is no "not" */
       var code = D.lang.code, says = function (label) { return { ok: false, missing: [{ label: label }] }; };
       var NEG = { es: /^(no|ni|nunca|jamas|tampoco|sin)$/, fr: /^(pas|jamais|rien|personne|aucun|aucune|non|sans|ni|plus|guère)$/, nl: /^(niet|geen|nooit|niemand|niets|niks|nergens|nee|zonder)$/, ga: /^(ní|níl|níor|nár|gan|cha|chan|nílim|nílimid|níltear|níorbh)$/, ru: /^(не|нет|ни|нельзя|никогда|никто|ничего|без)$/, ar: /^(لا|ليس|ليست|لست|ليسوا|ما|لم|لن|بلا|بدون|غير|مش|مو)$/ }[code];
       var plain = function (w) { return /^(ga|ar)$/.test(code) ? fold(w) : fold(w).normalize('NFD').replace(code === 'ru' ? /\u0301/g : /[\u0300-\u036f]/g, '').normalize('NFC'); };
-      var ELID = { j: 'je', n: 'ne', m: 'me', t: 'te', s: 'se', d: 'de', l: 'le', qu: 'que', c: 'ce' }, clausesOf = function (x, whole) { return String(x).split(/[.?!\u00bf\u00a1;:,\u2026\u061f\u060c]+/).map(function (c) { return toks(!whole && (code === 'fr' || code === 'ga') ? c.replace(/['\u2019]/g, ' ') : c).map(plain).map(function (w) { return code === 'fr' && !whole && ELID[w] || w; }); }).filter(function (c) { return c.length; }); };
+      var ELID = { j: 'je', n: 'ne', m: 'me', t: 'te', s: 'se', d: 'de', l: 'le', qu: 'que', c: 'ce' }, clausesOf = function (x, whole) { var out = []; (String(x).match(/[^.?!\u2026\u061f]+[.?!\u2026\u061f]*/g) || []).forEach(function (s) { var q = /[?\u061f]/.test(s); s.split(/[.?!\u00bf\u00a1;:,\u2026\u061f\u060c]+/).forEach(function (c) { c = toks(!whole && (code === 'fr' || code === 'ga') ? c.replace(/['\u2019]/g, ' ') : c).map(plain).map(function (w) { return code === 'fr' && !whole && ELID[w] || w; }); if (q) c.q = 1; out.push(c); }); }); return out.filter(function (c) { return c.length; }); };
       var G = clausesOf(given), A = []; acc.forEach(function (a) { A = A.concat(clausesOf(a)); });
       var inOrder = function (a, b) { var k = 0, n = 0; b.forEach(function (w) { for (var j = k; j < a.length; j++) if (a[j] === w) { k = j + 1; n++; return; } }); return n; };
       if (NEG && acc.length) {
-        var neg = function (c) { return function (w) { return NEG.test(w) && !(code === 'fr' && /^(plus|personne|rien|jamais)$/.test(w) && c.indexOf('ne') < 0); }; }, turned = G.some(function (g) {
+        var neg = function (c) { return function (w) { return NEG.test(w) && !(code === 'fr' && /^(plus|personne|rien|jamais)$/.test(w) && c.indexOf('ne') < 0) && !(code === 'ar' && c.q && w === 'ما' && c[0] === w); }; }, turned = G.some(function (g) {
           if (g.length < 2 || g.some(neg(g))) return false;
           return A.some(function (a) {
             if (!a.some(neg(a))) return false; var b = a.filter(function (w) { return !neg(a)(w) && !(code === 'fr' && w === 'ne'); }), n = inOrder(g, b); if (b.length < 2 || n < Math.min(3, b.length) || n * 4 < b.length * 3) return false;
@@ -1385,7 +1385,7 @@
       /* what a grader says that names a mistake of form, in the letters of the reply */
       function hardRe(v) {
         var lat = !!(D.lang.latin && D.lang.latin.only(v)), W = /\b(?:is|are) wrong\b|Who is meant here/.source;   /* any note that names a fault: the lesson's Watch out, the wrong person */
-        return new RegExp({ ru: 'another form of the word|For more than one|For one thing|says who|' + (lat ? '' : 'check the pronoun|check how it ends|') + W, ar: 'is to a man|is he, |is this for a man|for a woman or a feminine|feminine: it ends|says who|' + W }[D.lang.code] || W);
+        return new RegExp({ ru: 'another form of the word|For more than one|For one thing|says who|' + (lat ? '' : 'check the pronoun|check how it ends|') + W, ar: 'is to a man|is he, |is this for a man|for a woman or a feminine|feminine: it ends|says who\\b|' + W }[D.lang.code] || W);
       }
       /* a reply that says the right thing with a known wrong form: a Watch out line of the unit, the writing check, or what the grader says of it beside
        * the nearest model, whole and clause by clause (another form of the word, the pronoun, -ka to a man). Such a note refuses it; a softer one is shown under it */
@@ -1394,7 +1394,9 @@
         /* Russian in Latin letters: the same checks on the Russian words it stands for */
         if (cy && cy !== v && !D.lang.latin.only(cy)) { var c2 = formWrong(cy, true); if (c2.hard) return c2; }
         /* the person named by the grader: not where one or more is the choice (agam, againn), nor in thanks and greetings (go raibh maith agat, agaibh) */
-        var HR = hardRe(v), HARD = { test: function (n) { return HR.test(n) && !(/Who is meant here/.test(n) && (/“[^”]*(?:\bus\b|more than one)[^”]*”\. Who/.test(n) || /go raibh (?:míle )?maith ag|slán ag|dia (?:duit|daoibh)/i.test(v))); } }, SOFT = /^(?:Not the model|The model|Not the word|Something is missing|The words are right|Look again|Right)/;
+        /* Arabic: nor where the word whose person is named stands in a model as it is (أُسَاعِدُهُ beside نُسَاعِدُهُ: I and we are both right there) */
+        var MW = {}; acc.forEach(function (a) { toks(a).forEach(function (w) { MW[fold(w)] = 1; }); });
+        var HR = hardRe(v), HARD = { test: function (n) { var q; return HR.test(n) && !(/Who is meant here/.test(n) && (/“[^”]*(?:\bus\b|more than one)[^”]*”\. Who/.test(n) || /go raibh (?:míle )?maith ag|slán ag|dia (?:duit|daoibh)/i.test(v))) && !(code === 'ar' && /says who\b/.test(n) && (q = /“([^”]+)”/.exec(n)) && MW[fold(q[1])]); } }, SOFT = /^(?:Not the model|The model|Not the word|Something is missing|The words are right|Look again|Right)/;
         var wo = D.watchOut && D.watchOut(v, acc); if (wo) return { hard: true, note: wo };
         /* the writing check: a flag the models do not have. The Irish one answers later: then the reply waits for it */
         var P = D.lang.proof, wait = null, flagOf = function (pa, ms) { pa = Array.isArray(pa) ? pa.filter(function (f) { return f.id !== 'spelling'; }) : pa; if (!Array.isArray(pa) || !pa.length) return '';   /* a word the course does not have is no fault of form in a free reply */ var least = ms.reduce(function (m, r) { return Math.min(m, Array.isArray(r) ? r.length : 0); }, Infinity); return !ms.length || pa.length > least ? '\u201C' + v.slice(pa[0].start, pa[0].end) + '\u201D: ' + pa[0].msg : ''; };

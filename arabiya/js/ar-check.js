@@ -12,7 +12,8 @@
  * SRS as ordinary taps.
  * ========================================================================== */
 window.ARCheck = (function () {
-  var KEY = 'talaqa.check';
+  var LEV = !!(window.ARTrack && window.ARTrack.lev());
+  var KEY = LEV ? 'talaqa.lev.check' : 'talaqa.check';              // each track has its own check (js/ar-track.js)
   var DAY = 86400000;
   var BANDS = window.ARCore.BANDS;
   var STATUS_LABEL = { dominado: 'got it', casi: 'nearly', aprender: 'to learn', sin: 'not tried' };
@@ -20,6 +21,11 @@ window.ARCheck = (function () {
   /* unit id -> { k: bank kind, t: topic filter or null for the whole kind, card: AR_CARDS key,
    * label: {ar, en} }. The order here is the order of the ladder inside a band. */
   var UNITS = [
+    /* the Ammani tenses (js/ar-track.js): only the Ammani track has rows for them, so only it shows them */
+    { id: 'lev:lpres', k: 'afal', t: 'lpres', card: 'lev-pres', label: { ar: 'بِـ', en: 'The b- present' } },
+    { id: 'lev:limp',  k: 'afal', t: 'limp',  card: 'lev-imp',  label: { ar: 'الْأَمِر', en: 'Orders' } },
+    { id: 'lev:lsubj', k: 'afal', t: 'lsubj', card: 'lev-subj', label: { ar: 'بِدّي', en: 'After biddi' } },
+    { id: 'lev:lpast', k: 'afal', t: 'lpast', card: 'lev-past', label: { ar: 'الْماضي', en: 'Past' } },
     { id: 'madi',      k: 'afal', t: 'madi',      card: 'madi',      label: { ar: 'الْمَاضِي', en: 'Past' } },
     { id: 'mudari',    k: 'afal', t: 'mudari',    card: 'mudari',    label: { ar: 'الْمُضَارِع', en: 'Present' } },
     { id: 'mustaqbal', k: 'afal', t: 'mustaqbal', card: 'mustaqbal', label: { ar: 'الْمُسْتَقْبَل', en: 'Future' } },
@@ -136,7 +142,7 @@ window.ARCheck = (function () {
     return miss <= 0 ? 'dominado' : miss === 1 ? 'casi' : 'aprender';
   }
   function recentQs() {
-    try { var r = JSON.parse(localStorage.getItem('talaqa.recent')); return Array.isArray(r) ? r : []; } catch (e) { return []; }
+    try { var r = JSON.parse(localStorage.getItem(LEV ? 'talaqa.lev.recent' : 'talaqa.recent')); return Array.isArray(r) ? r : []; } catch (e) { return []; }
   }
   /* Three items for a unit: at or below its usual band first, none dealt lately,
    * different verbs for afal. Short of that it widens rather than testing with fewer. */
@@ -147,8 +153,8 @@ window.ARCheck = (function () {
     var recent = recentQs(), ub = Math.max(unitBand(u), playerIx());
     function shuffle(a) { return window.ARCore.shuffle(a, rng); }
     var tiers = [
-      all.filter(function (x) { return bandIx(x.b) <= ub && recent.indexOf(x.i ? x.q + '|' + x.i : x.q) === -1; }),
-      all.filter(function (x) { return recent.indexOf(x.i ? x.q + '|' + x.i : x.q) === -1; }),
+      all.filter(function (x) { return bandIx(x.b) <= ub && recent.indexOf((x.lv ? 'lev|' : '') + (x.i ? x.q + '|' + x.i : x.q)) === -1; }),
+      all.filter(function (x) { return recent.indexOf((x.lv ? 'lev|' : '') + (x.i ? x.q + '|' + x.i : x.q)) === -1; }),
       all
     ];
     var out = [], seen = {};

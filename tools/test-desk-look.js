@@ -17,7 +17,7 @@ LANGS.forEach(l => {
   if (!has(l + '/look.js')) { console.log(l + ': no look.js yet (engine loaded, desk unchanged)'); ok(!/<script[^>]+src="look\.js"/.test(idx), l + ': index.html names a look.js that is not there'); return; }
   ok(/<script[^>]+src="look\.js"/.test(idx) && idx.indexOf('core/look.js') < idx.indexOf('"look.js"'), l + ': index.html loads look.js after core/look.js');
   let cfg = null; const win = { Desk: { look: { set: c => { cfg = c; } } } }; win.window = win;
-  try { vm.runInNewContext(rd(l + '/look.js'), win, { filename: l + '/look.js' }); } catch (e) { ok(false, l + ': look.js runs: ' + e.message); return; }
+  try { if (/<script[^>]+src="\.\.\/ar\/look\.js"/.test(idx) && l !== 'ar') vm.runInNewContext(rd('ar/look.js'), win, { filename: 'ar/look.js' }); win.Desk.look.cfg = cfg; vm.runInNewContext(rd(l + '/look.js'), win, { filename: l + '/look.js' }); } catch (e) { ok(false, l + ': look.js runs: ' + e.message); return; }
   ok(cfg && cfg.pieces && cfg.units && cfg.stories && cfg.texts && cfg.parts, l + ': look.js calls Desk.look.set with pieces, units, stories, texts and parts');
   if (!cfg) return;
   const cw = { window: {} }; cw.window = cw; vm.runInNewContext(rd(l + '/data/course.js'), cw); const course = cw.DESK_COURSE, P = cfg.pieces, used = {};

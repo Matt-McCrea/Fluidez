@@ -51,6 +51,7 @@ Matthew highlighted five pages in the review copy (tools/review, docs/desktop/RE
 - **Líofa:** 13 new grammar games, a card per topic, 3,540 words, 1,418 phrases, voices for phrases and A1 and A2 words.
 - **How made:** outline, one Opus writer for two or three units, machine checks (gate, verify.js), a second Opus reader against the Caighdeán 2017 and Ó Dónaill, three consistency passes, two learner walks and their fixes.
 - **Rebuild Irish:** build.js ga, build-grammar.js ga, build-search.js ga, build-packs.js ga, tools/ga/build-rooms.js, gate.js ga, check-models.js ga, build-audio.py ga (AAC 20 kbit), build.js ga again.
+- **Rebuild Levantine (lev):** gate.js lev, build.js lev, tools/desk/build-lookup-lev.js (the Verbs page and look-up: the units' verbs first, from tools/lev/course-verbs.js), tools/lev/make-grammar.js (grammar and search sources from the lessons), tools/lev/build-rooms.js (rooms data and the irregular tabs), build-grammar.js lev, build-search.js lev, tools/test-desk-lev.js.
 - **Alphabet games:** shared/abc.js with russkiy/js/ru-abc.js and arabiya/js/ar-abc.js; spec docs/alphabet-games.md; tools/test-abc.js.
 - **Open:** no human native reader; one pass of each reader only; the site is about 940 MB of 1 GB, so further voices need their own repo or re-encoding; the spoken quarter needs a partner; dialect accents cannot be voiced; An Gramadóir not used.
 

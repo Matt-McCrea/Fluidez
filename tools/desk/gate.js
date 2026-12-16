@@ -19,6 +19,8 @@ if (hasSrc) {
   fs.readdirSync(srcDir).filter(f => /^ch\d+\.json$/.test(f)).sort().forEach(f => {
     try { chapters.push(JSON.parse(fs.readFileSync(srcDir + f, 'utf8'))); } catch (e) { E(f + ' is not valid JSON: ' + e.message); }
   });
+  // the bridge unit (bridge.json, build.js): a short optional unit, lessons and a test only
+  if (fs.existsSync(srcDir + 'bridge.json')) { try { chapters.unshift(Object.assign(JSON.parse(fs.readFileSync(srcDir + 'bridge.json', 'utf8')), { bridge: true, optional: true })); } catch (e) { E('bridge.json is not valid JSON: ' + e.message); } }
   // reading shelves: library-*.json, each a list of chapters with library:true (checked lightly below)
   fs.readdirSync(srcDir).filter(f => /^library-.*\.json$/.test(f)).sort().forEach(f => {
     try { const a = JSON.parse(fs.readFileSync(srcDir + f, 'utf8')); (Array.isArray(a) ? a : [a]).forEach(c => chapters.push(c)); } catch (e) { E(f + ' is not valid JSON: ' + e.message); }
@@ -382,7 +384,11 @@ chapters.filter(ch => !ch.library).forEach(ch => {
   // no sentence twice in one test, and none that a lesson of the unit asks word for word (Irish and Arabic: still to be rewritten, so a warning)
   testFaults(ch).forEach(f => ((lang === 'ga' || lang === 'ar' || lang === 'lev') && f[0] === 'repeat' ? W : E)('test ' + f[1] + ' ' + f[2]));
   ch.lessons.filter(l => /^nw-/.test(l.id)).forEach(l => { if (ch.test.filter(t => t.lesson === l.id).length < 4) E('fewer than 4 test questions on ' + l.id); if (new Set(l.sets.map(s => s.kind)).size < 6) E(l.id + ' needs choose, match, type, order, gap and personal'); });
-  if (AUTHORED) {
+  if (AUTHORED && ch.bridge) {   /* a bridge unit: three to five lessons and a short test, nothing else; every Arabic word of its lessons vowelled */
+    minmax(ch.lessons.length, 3, 5, 'bridge lessons', true); minmax(ch.test.length, 8, 16, 'bridge test items', true);
+    ['story', 'texts', 'hear', 'dictation', 'translate', 'back', 'scenes', 'talk', 'writing'].forEach(k => { if ((ch[k] || []).length) E('a bridge unit has lessons and a test only, not ' + k); });
+    if (lang === 'ar') { const bad = []; ch.lessons.forEach(l => { l.words.forEach(x => arCheck(x.x, 'lesson ' + l.id + ' word', bad)); (l.blocks || []).forEach(b => (b.t === 'ex' ? b.items : []).forEach(i => arCheck(i.x, 'lesson ' + l.id + ' example', bad))); }); bad.slice(0, 15).forEach(b => E('vowels: ' + b)); }
+  } else if (AUTHORED) {
     const Z = SZ[ch.band] || SZ.A1, R2 = (n, r, what) => minmax(n, r[0], r[1], what, true);
     R2(ch.lessons.length, Z.lessons, 'lessons'); R2(ch.story.length, [1, 1], 'story instalments'); R2(ch.texts.length, Z.texts, 'texts');
     R2(ch.dictation.length, [1, 1], 'dictations'); R2(ch.translate.length, [1, 1], 'translate paragraphs'); R2(ch.back.length, [1, 1], 'back');
@@ -447,7 +453,7 @@ if (course) {
 const UNITS = { fr: { A2: 16, B1: 18, B2: 22 }, nl: { A2: 16, B1: 18, B2: 22 }, ru: { A2: 18, B1: 18, B2: 22 }, ar: { A2: 16, B1: 18, B2: 22 }, lev: { A2: 16, B1: 18, B2: 14 } }[lang];
 if (UNITS) { const have = {}; chapters.filter(c => !c.library).forEach(c => { have[c.band] = (have[c.band] || 0) + 1; }); const order = ['A2', 'B1', 'B2'];
   order.forEach((b, i) => { const later = order.slice(i + 1).some(x => have[x]); if ((have[b] || later) && (have[b] || 0) !== UNITS[b]) W(b + ' has ' + (have[b] || 0) + ' units, the plan says ' + UNITS[b]); }); }
-if (AUTHORED) { const want = 12; const a1 = chapters.filter(c => c.band === 'A1' && !c.library).length; if (chapters.length && a1 !== want) W('A1 has ' + a1 + ' chapters, spec says ' + want); }
+if (AUTHORED) { const want = 12; const a1 = chapters.filter(c => c.band === 'A1' && !c.library && !c.bridge).length; if (chapters.length && a1 !== want) W('A1 has ' + a1 + ' chapters, spec says ' + want); }
 
 console.log('gate ' + lang + ': ' + chapters.length + ' chapters from ' + source.replace(R, ''));
 warns.slice(0, 40).forEach(w => console.log('  warn: ' + w)); if (warns.length > 40) console.log('  ... ' + (warns.length - 40) + ' more warnings');

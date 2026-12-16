@@ -57,7 +57,8 @@ function world(lang, opt) {
   if (opt && opt.srsOnly) load(path.join(ROOT, (A.js || A.dir + '/js') + '/srs.js'));
   else {
     const html = fs.readFileSync(path.join(ROOT, A.dir, 'index.html'), 'utf8');
-    [...html.matchAll(/<script[^>]*src="([^"]+)"/g)].map(m => m[1]).filter(s => !/arcade|convo|audio|speak|voice|backup|perf|tensecheck|-check|-abc|shared\/abc|huruf|bukvy|lib\.bundle|cards|data\/abc/.test(s))
+    // the progress checks are left out, but not js/lev-check.js: it judges every typed answer of Ṭalāqa's Ammani track
+    [...html.matchAll(/<script[^>]*src="([^"]+)"/g)].map(m => m[1]).filter(s => !/arcade|convo|audio|speak|voice|backup|perf|tensecheck|(?<!lev)-check|-abc|shared\/abc|huruf|bukvy|lib\.bundle|cards|data\/abc/.test(s))
       .forEach(s => { try { load(path.join(ROOT, A.dir, s)); } catch (e) { if (/gameround|items|srs|hoy/.test(s)) throw e; } });
     ['RU', 'AR'].forEach(k => { if (sb[k] && !sb[k].has) sb[k].has = () => false; });      // the audio scripts are not loaded
   }
@@ -210,8 +211,9 @@ langs.forEach(lang => {
 });
 
 /* ---- 4. real rounds, 60 days -------------------------------------------------- */
-langs.forEach(lang => {
-  const w = world(lang, { seed: 5 }), { sb, A, GI, S } = w, r = rngOf(3), n = lang + ': ';
+/* Ṭalāqa has two tracks (js/ar-track.js): Ammani, the default, and Standard, chosen in Settings (talaqa.prefs track 'msa') */
+langs.flatMap(lang => lang === 'ar' ? [[lang, 'lev'], [lang, 'msa']] : [[lang, '']]).forEach(([lang, track]) => {
+  const w = world(lang, { seed: 5, store: track === 'msa' ? { 'talaqa.prefs': JSON.stringify({ track: 'msa' }) } : {} }), { sb, A, GI, S } = w, r = rngOf(3), n = lang + (track ? ' ' + track : '') + ': ';
   if (sb.Profile && sb.Profile.set) sb.Profile.set('A1');
   let cur = null; const lim = sb.GameScore.limitFor; sb.GameScore.limitFor = it => { cur = it; return lim(it); };
   const host = new El('div');
@@ -261,7 +263,7 @@ langs.forEach(lang => {
   ok(stat.missLater === 0, n + 'misses not due the next day: ' + stat.missLater);
   const l = stat.late.sort((a, b) => a - b), med = l[l.length >> 1], s = JSON.parse(w.store[A.ns + 'srs']);
   const over = Object.keys(s).filter(k => s[k] && !s[k].learnt && s[k].reps > 0 && s[k].due < S.today() - 14 && !/^[vpw]:/.test(k)).length;
-  console.log(`${lang}: 60 days, ${stat.asked} questions, ${stat.retry} once more, ${stat.misses} misses, due ones served ${l.length}, median ${med} days late, sentences over 14 days late ${over}`);
+  console.log(`${n}60 days, ${stat.asked} questions, ${stat.retry} once more, ${stat.misses} misses, due ones served ${l.length}, median ${med} days late, sentences over 14 days late ${over}`);
   ok(med <= 3, n + 'due items served a median of ' + med + ' days late'); ok(l.length > stat.asked * 0.25, n + 'few due items served: ' + l.length);
 });
 

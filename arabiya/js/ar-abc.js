@@ -366,6 +366,7 @@ window.ARAbc = (function () {
     ],
     tileOk: function (L) { return true; }, joins: AR.joins, joinedWord: joinedWord,
     keyboard: ROWS, keyOf: function (c) { c = plain(c); return ONKB[c] ? c : null; }, keyChar: keyChar, sameKey: sameKey, typable: function (b) { return !/[أإآ]/.test(b); },
+    addKeyboard: 'To type Arabic, add an Arabic keyboard in your phone\'s settings (on iPhone: Settings, General, Keyboard, Keyboards).',
     keyNote: 'On a phone keyboard, hold ا for أ إ آ.',
     strokes: function (L) { return LINES[L.id] || null; },
     shapes: shapes, shapeNote: shapeNote,

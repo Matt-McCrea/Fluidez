@@ -73,7 +73,7 @@ window.Desk = (function () {
   D.LEVELS = { A1: ['beginner', 'You know little or nothing. You will learn to introduce yourself, ask for things, say what you like and what happened.'], A2: ['elementary', 'You can manage simple exchanges. You will learn to tell a story about the past, compare, make plans and deal with everyday problems.'], B1: ['intermediate', 'You can hold a conversation on familiar things. You will learn to give opinions, argue, imagine and describe at length.'], B2: ['upper intermediate', 'You talk easily about most things. You will learn to build an argument, report, and write formally.'], C1: ['advanced', 'You are comfortable almost everywhere. You will learn irony, precision and an academic and critical voice.'] };
   D.levelText = function (b) { var l = D.lang && D.lang.levels; return l && l[b] || (D.LEVELS[b] || ['', ''])[1]; };
   D.levelName = function (b) { return b + (D.LEVELS[b] ? ' ' + D.LEVELS[b][0] : ''); };
-  D.unitName = function (c) { c = D.courseChapter(c.id) || c; if (c.library) return 'More reading'; if (!c.optional) return 'Unit ' + c.n; var k = 0; D.course().chapters.some(function (x) { if (x.optional && x.band === c.band) k++; return x.id === c.id; }); return 'Extra unit ' + k; };
+  D.unitName = function (c) { c = D.courseChapter(c.id) || c; if (c.library) return 'More reading'; if (c.bridge) return 'Bridge unit'; if (!c.optional) return 'Unit ' + c.n; var k = 0; D.course().chapters.some(function (x) { if (x.optional && x.band === c.band) k++; return x.id === c.id; }); return 'Extra unit ' + k; };
   D.units = function (band) { return D.course().chapters.filter(function (c) { return !c.library && (!band || c.band === band); }); };
   D.steps = function (chId) { var c = D.courseChapter(chId); return c && c.steps ? c.steps.map(function (s) { return { part: s[0], id: s[1], title: s[2], te: s[3] || '' }; }) : []; };
   D.stepHash = function (chId, st) { return '#/ch/' + chId + '/' + st.part + '/' + encodeURIComponent(st.id); };
@@ -382,7 +382,7 @@ window.Desk = (function () {
   D.audio = function (map, files) { Object.keys(map).forEach(function (k) { var m = map[k]; clips[k] = { file: files[m[0]], off: m[1], len: m[2] }; }); };
   D.hasAudio = function (x) { return !!clips[D.hash(x)]; };
   var player = null, playing = 0;
-  function bundle(file) { if (!bundles[file]) bundles[file] = fetch('audio/' + file).then(function (r) { if (!r.ok) throw new Error('audio ' + r.status); return r.arrayBuffer(); }).catch(function (e) { delete bundles[file]; throw e; }); return bundles[file]; }
+  function bundle(file) { if (!bundles[file]) bundles[file] = fetch((D.lang && D.lang.audioBase || 'audio/') + file).then(function (r) { if (!r.ok) throw new Error('audio ' + r.status); return r.arrayBuffer(); }).catch(function (e) { delete bundles[file]; throw e; }); return bundles[file]; }
   D.say = function (sent, rate) {
     var x = typeof sent === 'string' ? sent : sent.x, c = clips[D.hash(x)]; if (!c) return Promise.resolve(false);
     D.stopAudio(); var turn = playing;
@@ -581,7 +581,7 @@ window.Desk = (function () {
   };
 
   /* ---- left rail ---- */
-  D.brand = function () { return D.lang.code === 'es' ? 'Fluidez' : (D.lang.practice && D.lang.practice.name) || D.lang.name; };
+  D.brand = function () { return D.lang.code === 'es' ? 'Fluidez' : D.lang.brand || (D.lang.practice && D.lang.practice.name) || D.lang.name; };
   var NAV = [['#/', 'Home', '', 'What to do next'], ['#/lessons', 'Lessons', 'lessons', 'Every unit and lesson'], ['#/grammar', 'Grammar', 'grammar', 'Look up a tense or a rule'], ['#/verbs', 'Verbs', 'verbs', 'All the forms of a verb'], ['#/reading', 'Reading', 'reading', 'Stories and texts'], ['#/practice', 'Extra practice', 'practice', 'Exercises outside the units'], ['#/mywork', 'My work', 'mywork', 'Writing, words, notes, mistakes'], ['#/settings', 'Settings', 'settings', '']];
   function renderRail() {
     if (!railNode) return; D.clear(railNode); var p = D.parts();
