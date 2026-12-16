@@ -10,7 +10,7 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
   } },
   /* the participles and the verbal noun are looked up too: كَاتِب finds كَتَبَ */
   extra: function (idx, add) { idx.list.forEach(function (e) { var v = e.verb; if (v) ['ap', 'pp', 'ms'].forEach(function (k) { if (v[k]) add(v[k], { e: e, path: [k] }); }); }); },
-  code: 'ar', latin: true, audioFile: 'audio.js', audioSuffix: '|msa', name: 'Arabic', bcp: 'ar', dir: 'rtl', app: 'arabiya', appName: 'Ṭalāqa', glob: 'AR', text: window.AR,
+  code: 'ar', latin: true, audioFile: 'audio.js', audioBase: 'https://matt-mccrea.github.io/fluidez-audio-ar/', audioSuffix: '|msa', name: 'Arabic', bcp: 'ar', dir: 'rtl', app: 'arabiya', appName: 'Ṭalāqa', glob: 'AR', text: window.AR,
   accents: 'ء آ أ إ ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه ة و ؤ ي ئ ى ؟ ،'.split(' '), nearNote: 'Right, but look at the spelling',
   bare: function (s) { return window.AR.loose ? window.AR.loose(s) : window.AR.strip(s); },
   prefixes: function (k) { var out = []; [/^(?:و|ف)/, /^(?:ال)/, /^(?:وال|فال|بال|كال)/, /^(?:لل)/, /^(?:ب|ل|ك)/].forEach(function (r) { if (r.test(k) && k.replace(r, '').length > 1) out.push(k.replace(r, '')); }); [/(?:ي|ك|ه|ها|نا|كم|هم)$/].forEach(function (r) { if (r.test(k) && k.replace(r, '').length > 1) { out.push(k.replace(r, '')); out.push(k.replace(r, '') + 'ة'); if (/تي$|تك$|ته$|تها$|تنا$/.test(k)) out.push(k.replace(/ت(?:ي|ك|ه|ها|نا)$/, 'ة')); } }); return out; },

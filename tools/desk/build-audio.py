@@ -120,11 +120,11 @@ async def main():
                 if l['p'] not in ps: ps.append(l['p'])
             print('chapter', c['id'], 'narrators:', '; '.join('%s=%s' % (p, tag(pick({'x': '', 's': None, 'p': p}))) for p in ps[:8]))
         return
-    sem, st = asyncio.Semaphore(8 if L == 'ru' else 10 if L == 'ga' else 4), {'n': 0, 'fail': []}
+    sem, st = asyncio.Semaphore(8 if L == 'ru' else 10 if L in ('ga', 'nl') else 4), {'n': 0, 'fail': []}
     print(L, len(jobs), 'lines', sum(len(x) for x in jobs), 'chars', flush=True)
     await asyncio.gather(*(one(x, e, alt(e), sem, st) for x, e in jobs.items()))
     # smaller files for the site: 32 kbit mono mp3 (Irish, the largest: 20 kbit AAC at 16 kHz, made with afconvert on a Mac); the 48 kbit originals stay in vendor/
-    AAC = L in ('ga', 'lev')   # lev bundles live in their own repo (fluidez-audio-lev), served by its GitHub Pages
+    AAC = L in ('ga', 'lev', 'ar', 'fr', 'nl', 'ru')   # lev, ar, fr, nl, ru bundles live in their own repos (fluidez-audio-<lang>), served by GitHub Pages
     from concurrent.futures import ThreadPoolExecutor
     S32 = CL + ('-aac' if AAC else '-32'); os.makedirs(S32, exist_ok=True)
     def small(f): return os.path.join(S32, os.path.basename(f)[:-4] + '.aac') if AAC else os.path.join(S32, os.path.basename(f))

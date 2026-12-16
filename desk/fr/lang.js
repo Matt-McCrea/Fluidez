@@ -45,7 +45,7 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
       { id: 'fp', name: 'Near future (going to do)', te: 'futur proche', rows: near(NEAR.fp, false) }, { id: 'pr', name: 'Recent past (has just done)', te: 'passé récent', rows: near(NEAR.pr, true) },
       { id: 'ps', name: 'Past historic, for reading only', te: 'passé simple', ro: true, rows: rows('ps') }, { id: 'si', name: 'Imperfect subjunctive, for reading only', te: 'imparfait du subjonctif', ro: true, rows: rows('si', true) },
       { id: 'nonfinite', name: 'Other forms', te: 'formes non personnelles', rows: nf }];
-  } }, code: 'fr', name: 'French', bcp: 'fr-FR', app: 'francais', appName: 'Couramment', glob: 'FR', text: window.FR,
+  } }, code: 'fr', audioBase: 'https://matt-mccrea.github.io/fluidez-audio-fr/', name: 'French', bcp: 'fr-FR', app: 'francais', appName: 'Couramment', glob: 'FR', text: window.FR,
   accents: ['à', 'â', 'ç', 'é', 'è', 'ê', 'ë', 'î', 'ï', 'ô', 'ù', 'û', 'œ', '«', '»'],
   wordRe: /[\p{L}\p{M}]+(?:-[\p{L}\p{M}]+)*/gu,
   /* English heads: can and must take no to */
