@@ -86,7 +86,7 @@
           if (typeof node === 'string') { add(node.replace(/\{.*?\}/g, ''), { e: e, path: path }); return; }
           if (Array.isArray(node)) { if (o.arrayForms) { node.forEach(function (n, i) { walk(n, path.concat(i)); }); } else walk(node[0], path); return; }
           Object.keys(node).forEach(function (k) { walk(node[k], path.concat(k)); });
-        })(v.f || { pres: v.pres, past: v.past, imp: v.imp, fut: v.fut, ptc: v.ptc, adv: v.adv }, []);
+        })(v.f || (o.forms ? o.forms(v) : { pres: v.pres, past: v.past, imp: v.imp, fut: v.fut, ptc: v.ptc, adv: v.adv }), []);   /* o.forms(v): a language whose verb data has other fields (Greek) names what to index */
       });
       (window[(o.dataGlob || o.glob) + '_WORDS'] || []).forEach(function (w) { var x = w[o.code], e = { x: x, en: w.en, word: w, r: w.r || 9999 }; idx.list.push(e); add(x, { e: e }); x.split(' ').length === 2 && add(x.split(' ')[1], { e: e }); ['pl', 'f', 'fem', 'mpl', 'fpl', 'gs', 'dim'].forEach(function (k) { if (typeof w[k] === 'string') add(w[k], { e: e, path: [k] }); }); });
       if (o.extra) o.extra(idx, add);
@@ -177,6 +177,6 @@
       return hit;
     };
     return Object.assign({ code: o.code, conj: conj, name: o.name, dir: o.dir || 'ltr', bcp: o.bcp, practice: { url: '../../' + o.app + '/', name: o.appName, audio: { js: '../../' + o.app + '/data/' + (o.audioFile || 'word-audio.js'), glob: o.glob + (o.audioFile ? '_AUDIO' : '_WORD_AUDIO'), base: '../../' + o.app + '/', suffix: o.audioSuffix || '' } }, accents: o.accents || [], fold: fold, grade: grade, words: words, lookup: lookup, ready: load,
-      proof: o.proof ? function (t) { return idx ? o.proof(t, idx, { fold: fold, bare: bareW, words: words }) : load().then(function () { return o.proof(t, idx, { fold: fold, bare: bareW, words: words }); }); } : null, proofNote: o.proofNote || '', levels: o.levels || null, base: o.base || null }, lex);
+      proof: o.proof ? function (t) { return idx ? o.proof(t, idx, { fold: fold, bare: bareW, words: words }) : load().then(function () { return o.proof(t, idx, { fold: fold, bare: bareW, words: words }); }); } : null, proofNote: o.proofNote || '', levels: o.levels || null, base: o.base || null, audioBase: o.audioBase || undefined }, lex);   /* audioBase: the clips are served from their own repo (core.js bundle) */
   };
 })();
