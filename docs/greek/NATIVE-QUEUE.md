@@ -89,3 +89,22 @@ Appended by writers and second readers: unit, part, question.
 - l1, l3: «Κολύμπησες ποτέ στη θάλασσα τον Μάρτιο;» and «Ψώνισα ήδη.» given as the everyday form for have done (the perfect accepted in alts where written).
 - scene: «Ωραία! Ταξίδεψες;» for "Did you go away?" to a colleague after a weekend.
 - hear: announcement wording «Το πλοίο για τον Πειραιά, με αναχώρηση στις έξι, θα φύγει στις έξι και δέκα.» and «Πάρτε μαζί σας όλα τα πράγματά σας.»
+
+## a1-11
+- story and hear: «Πόσο πυρετό έχεις;» / «Πόσο πυρετό έχετε;» answered «Τριάντα οχτώ.» (not attested in Tatoeba).
+- story: «Πήγαινε στο φαρμακείο στη γωνία και μετά κρεβάτι, εντάξει;» (κρεβάτι alone for "then bed").
+- story and back: «Η πρώτη είναι κομμώτρια στη Φωκίωνος Νέγρη, νέα, ψηλή και ξανθή.»; «Ποιος ξέρει;» for "nobody knows why".
+- hear: «Παρακαλώ;» as a pharmacist's opening; «ένα κουτάλι τρεις φορές τη μέρα» for a syrup dose; «Δώδεκα ευρώ και πενήντα λεπτά.»
+- l2: «Πού πονάει;» for "where does it hurt?"; «Έχω κρύο» taught as wrong for "I have a cold"; «Πάρτε ένα χάπι τρεις φορές τη μέρα» (perfective imperative for a course of pills).
+- l3: «γκρίζα μαλλιά» for hair, «γκρι» said to be more usual for things; «Έχει γυαλιά» for "wears glasses" (φοράει accepted).
+- t1: «Ανοιχτά φαρμακεία την Κυριακή: δείτε στην πόρτα.» and «Όχι για παιδιά κάτω από 6 χρονών.» on a pharmacy door and a syrup label.
+- t2: «πήρε το καφενείο από τον παππού του» for taking over a business.
+
+## a1-12
+- l2 words and test: aorist of συγχωρώ written συγχώρεσα (outline), συγχώρησα accepted; the phone data (verbs.js) puts συγχώρησα first. Which should the course write?
+- l1: customs as written: red eggs dyed on Holy Thursday; Καλή Ανάσταση said on Holy Saturday before midnight, Χριστός Ανέστη from midnight on; «Στις δώδεκα όλοι παίρνουν φως για τη λαμπάδα τους.»
+- l3 and test: «Όταν θα έρθεις, θα φάμε» marked wrong (outline trap); it is heard in speech: right to mark it wrong at A1?
+- hear: «Πάλι η Ρένα; Το είπα και στην Ελένη: δεν την ήξερα.» and an old woman saying «Καλή Ανάσταση, κύριε Ντάνιελ» (κύριε + a foreign first name).
+- story: «Ο Στέλιος τους φιλάει όλους.» (Easter kisses after the service); «Στην πόρτα ο Ντάνιελ γυρίζει» for turning round.
+- scene: «αυγά από σοκολάτα» accepted beside «σοκολατένια αυγά»; «Για εσάς!» handing flowers to an older woman.
+- t1: kiosk notice lines «Μεγάλο Σάββατο: ανοιχτό έως τις 20:00.» and «Κυριακή: κλειστό.»

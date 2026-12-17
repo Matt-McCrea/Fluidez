@@ -53,7 +53,7 @@ Facts the written units fix. Append, never contradict.
 - Stelios cuts a βασιλόπιτα for his regulars; Daniel's piece has the φλουρί («Φέτος είσαι τυχερός»).
 - Rena bought a newspaper and a bottle of water at the kiosk every morning for years (Daniel now buys the same).
 - Beside the torn page there are a few words in very small handwriting. Stelios cannot read them (no glasses); Daniel can make out only a capital Β. Nobody reads the note yet (Eleni reads it in a1-04). Voula is not named in a1-02.
-- Stelios's prices (window list): water 0,50, milk 1,50, chocolate 1, newspaper 2,50, magazine 4, metro and bus ticket 1,20, map of Athens 5, postcard 0,50, pencil 0,80 euros; no bread ("the bakery is opposite"); open every day 6:00 to 23:00.
+- Stelios's prices (window list): water 0,50, milk 1,50, chocolate 1, newspaper 2,50, magazine 4, metro and bus ticket 1,20, map of Athens 5, postcard 0,50, pencil 0,80 euros; no bread ("the bakery is opposite"); open Monday to Saturday 5:00 to 22:00 (band reader: was every day 6:00 to 23:00, against a1-06).
 - Hear: Marina wants three metro tickets, Stelios has only two, she pays by card; Eleni buys three waters and a newspaper (4 euros); Aris buys three chocolates (3 euros) for himself and his friends Πέτρος and Ζωή. Eleni and Stelios say εσύ to each other.
 
 ## a1-03 At the street market
@@ -89,3 +89,21 @@ Facts the written units fix. Append, never contradict.
 - On the deck the wind blows the notebook open: inside the back cover a folded paper is glued. Daniel shows Marina («Μαρίνα, κοίτα!»); it is not opened in this unit (a1-11).
 - Timetable (text): Piraeus to Aegina 07:30, 09:00, 12:00, 17:00; Aegina to Piraeus 07:00 (not on Sundays), 10:30, 15:00, 18:00; crossing 1 h 15; passenger 10,50 euros, child 5 to 10 5,50, under 5 free, bicycle 2; be at the harbour 20 minutes before.
 - Not story people: Panos and the blog writer (text 2), the colleague of the scene, Ειρήνη and Τάσος of the writing models, the friend of the talk model (Hydra).
+
+## a1-11 What happened?
+- The Tuesday after Aegina: Daniel has been ill since Monday (temperature 38, cough, headache; no sore throat). Marina comes down in the morning, says it is a cold from the wind on the deck, sends him to the pharmacy on the corner and then to bed.
+- Pharmacy (hear): the pharmacist (εσείς) gives him a cough syrup, one spoonful three times a day, and pills for the temperature, one morning and one evening (also good for his head); 12,50 euros; "drink a lot of water".
+- At home he opens the folded paper from inside the notebook's back cover: the torn page, Rena's recipe for κουλουράκια της Λαμπρής, and at the bottom in small letters «Βούλα μου, συγγνώμη. Ρένα.» He shows it to Stelios the same afternoon; Marina hears about it the next day (translate). Eleni has not seen the page in this unit.
+- Stelios brings soup in the afternoon; he puts on his glasses to read (callback to a1-02). The three Voulas: a young hairdresser on Fokionos Negri, tall and blonde, talks a lot; a Voula on the fifth floor of a block opposite the kiosk, with glasses, always smiling; κυρία Βούλα at the bakery, small, grey-haired, very strict.
+- Monday (the day before): Eleni went to the bakery and asked about Rena; κυρία Βούλα said «Δεν την ήξερα.» Stelios says it is not true: many years ago Rena and Voula were friends, then they fell out; why, nobody knows («Ποιος ξέρει;»).
+- Not story people: Φαρμακείο Κυψέλης of text 1 (hours: Mon, Wed, Sat 08:00 to 14:30; Tue, Thu, Fri 08:00 to 14:00 and 17:30 to 21:00; Sunday closed); the shopkeepers of text 2 (κύριος Θανάσης the shoe mender, 70, from Crete; κυρία Δέσποινα the greengrocer, once a teacher; Μιχάλης of the café on the square, back from London last year); Νίκος of a lesson item; Νίκη and Άννα of the writing models; Σάρα of the talk model; the pharmacist of the scene (nine euros).
+
+## a1-12 Easter
+- Holy Week in April (no date). Holy Thursday: Daniel dyes red eggs with Marina and Aris; Aris dyes them but does not eat eggs; Daniel's hands go red. He says he will take Rena's page to the bakery on Saturday.
+- Holy Saturday morning, the bakery till: Daniel shows κυρία Βούλα the page. She first repeats that she did not know Rena (she told Eleni the same), reads the end («Βούλα μου, συγγνώμη. Ρένα.»), and says she did not tell the truth: they were friends from school, in Kypseli; they fell out forty years ago (story) over something small she does not remember, and never spoke again; the page never came. She asks to keep it and Daniel agrees. She calls him κύριε Ντάνιελ; εσείς both ways.
+- Midnight: the whole block and Stelios outside the neighbourhood church with candles; the priest says Χριστός Ανέστη; Stelios kisses them all. Eleni looks round for κυρία Βούλα; she is not there.
+- Easter Sunday: Eleni roasts lamb and has everyone to lunch; Aris beats Stelios at cracking eggs. The doorbell: κυρία Βούλα with a tin of κουλουράκια made from Rena's page: «Χριστός Ανέστη. Κουλουράκια. Για τη Ρένα.» Eleni cries, hugs her, opens the tin («Τα κουλουράκια της μαμάς μου!»); Aris brings one more chair.
+- Back (κυρία Βούλα): she and Rena were always together; one summer they went to the sea together, and Eleni's photo («Ρένα και Β.», a1-05) is from there; she has made Rena's biscuits; «Συγγνώμη και από μένα, Ρένα μου.»
+- Texts: Daniel's card to his parents in Leeds (Holy Saturday): they come to Athens in June, and he will take them to the taverna «Η Πλατεία». Eleni's message to Sofia (Sunday): a friend of her grandmother's came to the table; Eleni will tell her the whole story when Sofia comes in May. Stelios's kiosk notice: Holy Saturday open until 20:00, Sunday closed, Monday 07:00 to 14:00.
+- l2 example: Eleni's name day is 21 May (the real feast of Constantine and Helen).
+- Not story people: Νίκος and his grandparents (scene), Γιώργος (l2 items), Μαρία and Τομ (l3 card), Άννα and Έμιλι (w1), Κατερίνα (w2).

@@ -18,3 +18,4 @@
 
 ## From the A1 second readers
 - A `tr` word corrected by hand is corrected in every copy, bracketed sound lines in `q` and `en` included (grep the old spelling: isitíryo, tetrádhyo, peryodhikó were left in places); check a glide against the Wiktionary IPA before changing it (Κυριακή is Kiryakí, /cirʝaˈci/).
+- A gap right after τη(ν), στη(ν) or μη(ν) takes the final ν its keyed answer needs (Θέλω την ___ τσάντα, answer μπλε): the tools cannot see across the gap, so grep `τη ___` and `στη ___` by hand.

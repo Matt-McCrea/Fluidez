@@ -1,0 +1,3772 @@
+{
+ "id": "a1-04",
+ "band": "A1",
+ "n": 4,
+ "title": "The flat",
+ "goal": "Describe a flat, say where things are, and use a second verb pattern; the last unit with the sound line.",
+ "canDo": [
+  "describe a flat: rooms, size, old and new",
+  "say where something is with σε and ask if there is one",
+  "say you are hungry or thirsty and ask what languages someone speaks",
+  "say my and your, with the second accent where it is needed"
+ ],
+ "names": [
+  "Σαμ",
+  "ΕΝΟΙΚΙΑΖΕΤΑΙ"
+ ],
+ "lessons": [
+  {
+   "id": "a1-04-l1",
+   "title": "Do you speak Greek?",
+   "canDo": "say which languages you speak, say you’re hungry or thirsty, and use verbs like μιλάω and πάω",
+   "intro": "Verbs stressed on the ending, like μιλάω (I speak), and the short verb πάω (I go). Greek says hungry, thirsty and which languages you speak with these verbs.",
+   "words": [
+    {
+     "x": "μιλάω",
+     "en": "I speak, talk",
+     "tr": "miláo"
+    },
+    {
+     "x": "ρωτάω",
+     "en": "I ask",
+     "tr": "rotáo"
+    },
+    {
+     "x": "απαντάω",
+     "en": "I answer",
+     "tr": "apandáo"
+    },
+    {
+     "x": "πεινάω",
+     "en": "I’m hungry",
+     "tr": "pináo"
+    },
+    {
+     "x": "διψάω",
+     "en": "I’m thirsty",
+     "tr": "dhipsáo"
+    },
+    {
+     "x": "ξυπνάω",
+     "en": "I wake up",
+     "tr": "ksipnáo"
+    },
+    {
+     "x": "περνάω",
+     "en": "I pass, go past; I spend (time)",
+     "tr": "pernáo"
+    },
+    {
+     "x": "πάω",
+     "en": "I go",
+     "tr": "páo"
+    },
+    {
+     "x": "ξεχνάω",
+     "en": "I forget",
+     "tr": "ksekhnáo"
+    },
+    {
+     "x": "πουλάω",
+     "en": "I sell",
+     "tr": "pouláo"
+    },
+    {
+     "x": "γελάω",
+     "en": "I laugh",
+     "tr": "yeláo"
+    },
+    {
+     "x": "βοηθάω",
+     "en": "I help",
+     "tr": "voitháo"
+    },
+    {
+     "x": "τα ελληνικά",
+     "en": "Greek (the language)",
+     "tr": "ta eliniká"
+    },
+    {
+     "x": "τα αγγλικά",
+     "en": "English (the language)",
+     "tr": "ta angliká"
+    },
+    {
+     "x": "λίγο",
+     "en": "a little",
+     "tr": "lígho"
+    },
+    {
+     "x": "εκεί",
+     "en": "there",
+     "tr": "ekí"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "μιλάω: I speak"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Greek",
+      "Said",
+      "English"
+     ],
+     "targetCols": [
+      0
+     ],
+     "rows": [
+      [
+       "μιλάω",
+       "miláo",
+       "I speak"
+      ],
+      [
+       "μιλάς",
+       "milás",
+       "you speak (friend)"
+      ],
+      [
+       "μιλάει",
+       "milái",
+       "he, she, it speaks"
+      ],
+      [
+       "μιλάμε",
+       "miláme",
+       "we speak"
+      ],
+      [
+       "μιλάτε",
+       "miláte",
+       "you speak (polite, or several)"
+      ],
+      [
+       "μιλάνε",
+       "miláne",
+       "they speak (also μιλούν)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The stress is on the ending in every form. The he and she form ends in <b>-ει</b>, as γράφει does: <b>μιλάει</b>. Every verb in this lesson’s list goes the same way: <b>ρωτάω, ρωτάς, ρωτάει</b>; <b>γελάω, γελάς, γελάει</b>."
+    },
+    {
+     "t": "h",
+     "text": "πάω: I go"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Greek",
+      "Said",
+      "English"
+     ],
+     "targetCols": [
+      0
+     ],
+     "rows": [
+      [
+       "πάω",
+       "páo",
+       "I go"
+      ],
+      [
+       "πας",
+       "pas",
+       "you go (friend)"
+      ],
+      [
+       "πάει",
+       "pái",
+       "he, she, it goes"
+      ],
+      [
+       "πάμε",
+       "páme",
+       "we go"
+      ],
+      [
+       "πάτε",
+       "páte",
+       "you go (polite, or several)"
+      ],
+      [
+       "πάνε",
+       "páne",
+       "they go"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Πού πας;</b> (Poú pas?): Where are you going? (friend)",
+      "<b>Πάω σπίτι.</b> (Páo spíti.): I’m going home.",
+      "<b>Πάμε!</b> (Páme!): Let’s go!"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Hungry and thirsty"
+    },
+    {
+     "t": "p",
+     "html": "Greek uses a verb for these, not I am:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Πεινάω.</b> (Pináo.): I’m hungry.",
+      "<b>Διψάω.</b> (Dhipsáo.): I’m thirsty.",
+      "<b>Πεινάτε;</b> (Pináte?): Are you hungry? (polite)",
+      "<b>Δεν διψάς;</b> (Dhen dhipsás?): Aren’t you thirsty? (friend)"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Languages"
+    },
+    {
+     "t": "p",
+     "html": "A language is neuter plural and takes a small letter: <b>τα ελληνικά</b>, Greek; <b>τα αγγλικά</b>, English. After μιλάω there is no article. As the subject of a sentence it has one: <b>Τα ελληνικά είναι ωραία.</b> Greek is lovely."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Μιλάτε ελληνικά;</b> (Miláte eliniká?): Do you speak Greek? (polite)",
+      "<b>Μιλάω λίγο ελληνικά.</b> (Miláo lígho eliniká.): I speak a little Greek.",
+      "<b>Δεν μιλάω καλά αγγλικά.</b> (Dhen miláo kalá angliká.): I don’t speak English well."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Two more"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Περνάω καλά.</b> (Pernáo kalá.): I’m having a good time.",
+      "<b>Ο Στέλιος είναι εκεί.</b> (O Stélyos íne ekí.): Stelios is there.",
+      "<b>Η Μαρίνα είναι εδώ.</b> (I Marína íne edhó.): Marina is here."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Μιλάτε αγγλικά, κυρία Ελένη;",
+       "en": "Do you speak English, Mrs Eleni?",
+       "tr": "Miláte angliká, kiría Eléni?"
+      },
+      {
+       "x": "Ο Άρης ρωτάει και η Μαρίνα απαντάει.",
+       "en": "Aris asks and Marina answers.",
+       "tr": "O Áris rotái ke i Marína apandái."
+      },
+      {
+       "x": "Πεινάς; Όχι, αλλά διψάω.",
+       "en": "Are you hungry? No, but I’m thirsty.",
+       "tr": "Pinás? Óhi, alá dhipsáo."
+      },
+      {
+       "x": "Ο Στέλιος πουλάει καφέ και νερό.",
+       "en": "Stelios sells coffee and water.",
+       "tr": "O Stélyos poulái kafé ke neró."
+      },
+      {
+       "x": "Ο Ντάνιελ ξεχνάει την ώρα.",
+       "en": "Daniel forgets the time.",
+       "tr": "O Dányel ksekhnái tin óra."
+      },
+      {
+       "x": "Πού πάτε; Πάμε στη λαϊκή.",
+       "en": "Where are you going? We’re going to the street market.",
+       "tr": "Poú páte? Páme sti laïkí."
+      },
+      {
+       "x": "Περνάμε καλά εδώ.",
+       "en": "We’re having a good time here.",
+       "tr": "Pernáme kalá edhó."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out</b><br><i>Είμαι πεινασμένος</i> for I’m hungry: <i>Πεινάω.</i><br><i>Μιλάω τα ελληνικά</i>: <i>Μιλάω ελληνικά.</i><br><i>Μιλάω Ελληνικά</i>: <i>Μιλάω ελληνικά.</i>"
+    }
+   ],
+   "rules": [
+    "μιλάω, μιλάς, μιλάει, μιλάμε, μιλάτε, μιλάνε (μιλούν).",
+    "πάω, πας, πάει, πάμε, πάτε, πάνε. Πάμε! Let’s go!",
+    "Hungry and thirsty are verbs: Πεινάω. Διψάω.",
+    "Μιλάω ελληνικά: no article and a small letter."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which form?",
+     "help": "Choose the verb that fits.",
+     "items": [
+      {
+       "q": "Η Μαρίνα ___ ελληνικά και αγγλικά. (I Marína ___ eliniká ke angliká.)",
+       "en": "Marina speaks Greek and English.",
+       "options": [
+        "μιλάει (milái)",
+        "μιλάς (milás)",
+        "μιλάμε (miláme)"
+       ],
+       "answer": 0,
+       "why": "Η Μαρίνα, she: μιλάει."
+      },
+      {
+       "q": "Εσύ ___ πολύ! (Esí ___ polí!)",
+       "en": "You laugh a lot! (friend)",
+       "options": [
+        "γελάω (yeláo)",
+        "γελάς (yelás)",
+        "γελάνε (yeláne)"
+       ],
+       "answer": 1,
+       "why": "εσύ: γελάς."
+      },
+      {
+       "q": "Πού ___, κυρία Ελένη; (Poú ___, kiría Eléni?)",
+       "en": "Where are you going, Mrs Eleni?",
+       "options": [
+        "πας (pas)",
+        "πάει (pái)",
+        "πάτε (páte)"
+       ],
+       "answer": 2,
+       "why": "κυρία: polite, so πάτε."
+      },
+      {
+       "q": "Ο Άρης και η Μαρίνα ___ στη λαϊκή. (O Áris ke i Marína ___ sti laïkí.)",
+       "en": "Aris and Marina are going to the street market.",
+       "options": [
+        "πάμε (páme)",
+        "πάνε (páne)",
+        "πάει (pái)"
+       ],
+       "answer": 1,
+       "why": "Two people, they: πάνε."
+      },
+      {
+       "q": "___; Θέλεις ψωμί; (___? Thélis psomí?)",
+       "en": "Are you hungry? Would you like some bread? (friend)",
+       "options": [
+        "Πεινάς (Pinás)",
+        "Πεινάτε (Pináte)",
+        "Πεινάει (Pinái)"
+       ],
+       "answer": 0,
+       "why": "θέλεις, a friend: πεινάς."
+      },
+      {
+       "q": "Ο Στέλιος ___ καφέ και νερό. (O Stélyos ___ kafé ke neró.)",
+       "en": "Stelios sells coffee and water.",
+       "options": [
+        "πουλάω (pouláo)",
+        "πουλάς (poulás)",
+        "πουλάει (poulái)"
+       ],
+       "answer": 2,
+       "why": "Ο Στέλιος, he: πουλάει."
+      },
+      {
+       "q": "Δεν ___ καλά αγγλικά, συγγνώμη. (Dhen ___ kalá angliká, sighnómi.)",
+       "en": "I don’t speak English well, sorry.",
+       "options": [
+        "μιλάτε (miláte)",
+        "μιλάει (milái)",
+        "μιλάω (miláo)"
+       ],
+       "answer": 2,
+       "why": "I: μιλάω."
+      },
+      {
+       "q": "Η Ελένη ___ τον Ντάνιελ στην κουζίνα. (I Eléni ___ ton Dányel stin kouzína.)",
+       "en": "Eleni helps Daniel in the kitchen.",
+       "options": [
+        "βοηθάμε (voitháme)",
+        "βοηθάει (voithái)",
+        "βοηθάνε (voitháne)"
+       ],
+       "answer": 1,
+       "why": "Η Ελένη, she: βοηθάει."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Write the verb",
+     "help": "Write the verb in brackets in the right form.",
+     "items": [
+      {
+       "q": "Ο Άρης ___ πολύ. (γελάω)",
+       "x": "γελάει",
+       "en": "Aris laughs a lot. (O Áris ___ polí.)",
+       "why": "he: γελάει, with ει.",
+       "tr": "O Áris yelái polí."
+      },
+      {
+       "q": "Κυρία Ελένη, ___ αγγλικά; (μιλάω)",
+       "x": "μιλάτε",
+       "en": "Mrs Eleni, do you speak English? (Kiría Eléni, ___ angliká?)",
+       "why": "κυρία: polite, so μιλάτε.",
+       "tr": "Kiría Eléni, miláte angliká?"
+      },
+      {
+       "q": "Ο Ντάνιελ ___ το αλάτι. (ξεχνάω)",
+       "x": "ξεχνάει",
+       "en": "Daniel forgets the salt. (O Dányel ___ to aláti.)",
+       "why": "he: ξεχνάει.",
+       "tr": "O Dányel ksekhnái to aláti."
+      },
+      {
+       "q": "Πού ___, Άρη; (πάω)",
+       "x": "πας",
+       "en": "Where are you going, Aris? (Poú ___, Ári?)",
+       "why": "A child: εσύ, so πας.",
+       "tr": "Poú pas, Ári?"
+      },
+      {
+       "q": "Ο Στέλιος ___ και η Μαρίνα απαντάει. (ρωτάω)",
+       "x": "ρωτάει",
+       "en": "Stelios asks and Marina answers. (O Stélyos ___ ke i Marína apandái.)",
+       "why": "he: ρωτάει.",
+       "tr": "O Stélyos rotái ke i Marína apandái."
+      },
+      {
+       "q": "Ο Άρης και η Μαρίνα ___ καλά στη θάλασσα. (περνάω)",
+       "x": "περνάνε",
+       "en": "Aris and Marina are having a good time at the sea. (O Áris ke i Marína ___ kalá sti thálasa.)",
+       "why": "they: περνάνε (or περνούν).",
+       "tr": "O Áris ke i Marína pernáne kalá sti thálasa.",
+       "alts": [
+        "περνούν"
+       ]
+      },
+      {
+       "q": "Πεινάτε; Όχι, αλλά ___ λίγο. (διψάω)",
+       "x": "διψάω",
+       "en": "Are you hungry? No, but I’m a little thirsty. (Pináte? Óhi, alá ___ lígho.)",
+       "why": "I: διψάω.",
+       "tr": "Pináte? Óhi, alá dhipsáo lígho."
+      },
+      {
+       "q": "Η Μαρίνα ___ τον Άρη. (ξυπνάω)",
+       "x": "ξυπνάει",
+       "en": "Marina wakes Aris up. (I Marína ___ ton Ári.)",
+       "why": "she: ξυπνάει.",
+       "tr": "I Marína ksipnái ton Ári."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type it in Greek.",
+     "items": [
+      {
+       "en": "I’m hungry.",
+       "x": "Πεινάω.",
+       "alts": [
+        "Εγώ πεινάω."
+       ],
+       "tr": "Pináo."
+      },
+      {
+       "en": "Are you thirsty? (friend)",
+       "x": "Διψάς;",
+       "alts": [
+        "Εσύ διψάς;"
+       ],
+       "tr": "Dhipsás?"
+      },
+      {
+       "en": "Do you speak English? (polite)",
+       "x": "Μιλάτε αγγλικά;",
+       "alts": [
+        "Εσείς μιλάτε αγγλικά;"
+       ],
+       "tr": "Miláte angliká?"
+      },
+      {
+       "en": "I speak a little Greek.",
+       "x": "Μιλάω λίγο ελληνικά.",
+       "alts": [
+        "Εγώ μιλάω λίγο ελληνικά.",
+        "Μιλάω ελληνικά λίγο."
+       ],
+       "tr": "Miláo lígho eliniká."
+      },
+      {
+       "en": "Where are you going? (friend)",
+       "x": "Πού πας;",
+       "alts": [
+        "Εσύ πού πας;"
+       ],
+       "tr": "Poú pas?"
+      },
+      {
+       "en": "I’m going home.",
+       "x": "Πάω σπίτι.",
+       "alts": [
+        "Πάω στο σπίτι.",
+        "Πάω σπίτι μου.",
+        "Πάω στο σπίτι μου."
+       ],
+       "tr": "Páo spíti."
+      },
+      {
+       "en": "Eleni laughs.",
+       "x": "Η Ελένη γελάει.",
+       "alts": [
+        "Γελάει η Ελένη."
+       ],
+       "tr": "I Eléni yelái."
+      },
+      {
+       "en": "We’re having a good time.",
+       "x": "Περνάμε καλά.",
+       "alts": [
+        "Εμείς περνάμε καλά."
+       ],
+       "tr": "Pernáme kalá."
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and choose",
+     "help": "Choose the right answer.",
+     "items": [
+      {
+       "q": "You haven’t eaten all day. You say:",
+       "options": [
+        "Διψάω. (Dhipsáo.)",
+        "Πεινάω. (Pináo.)",
+        "Γελάω. (Yeláo.)"
+       ],
+       "answer": 1,
+       "why": "Πεινάω = I’m hungry."
+      },
+      {
+       "x": "Ο Στέλιος πουλάει καφέ.",
+       "q": "(O Stélyos poulái kafé.) What does Stelios do?",
+       "options": [
+        "He sells coffee.",
+        "He drinks coffee.",
+        "He makes coffee."
+       ],
+       "answer": 0,
+       "why": "πουλάει = he sells.",
+       "tr": "O Stélyos poulái kafé."
+      },
+      {
+       "q": "You’re leaving a party. You say you’re going home:",
+       "options": [
+        "Πάμε! (Páme!)",
+        "Πεινάω. (Pináo.)",
+        "Πάω σπίτι. (Páo spíti.)"
+       ],
+       "answer": 2,
+       "why": "Πάω σπίτι = I’m going home."
+      },
+      {
+       "x": "Ο Άρης ξυπνάει.",
+       "q": "(O Áris ksipnái.) What does Aris do?",
+       "options": [
+        "He wakes up.",
+        "He laughs.",
+        "He goes to sleep."
+       ],
+       "answer": 0,
+       "why": "ξυπνάει = he wakes up.",
+       "tr": "O Áris ksipnái."
+      },
+      {
+       "q": "You and a friend are leaving together, now. You say:",
+       "options": [
+        "Πάνε! (Páne!)",
+        "Πάμε! (Páme!)",
+        "Πας! (Pas!)"
+       ],
+       "answer": 1,
+       "why": "Πάμε! = Let’s go!"
+      },
+      {
+       "x": "Ο Μαρκ μιλάει λίγο ελληνικά.",
+       "q": "(O Mark milái lígho eliniká.) How much Greek does Mark speak?",
+       "options": [
+        "a little",
+        "a lot",
+        "none"
+       ],
+       "answer": 0,
+       "why": "λίγο = a little.",
+       "tr": "O Mark milái lígho eliniká."
+      },
+      {
+       "x": "Περνάμε καλά!",
+       "q": "(Pernáme kalá!) What does it mean?",
+       "options": [
+        "We’re going past!",
+        "We’re fine, thanks!",
+        "We’re having a good time!"
+       ],
+       "answer": 2,
+       "why": "Περνάω καλά = I’m having a good time.",
+       "tr": "Pernáme kalá!"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say which languages you speak and how well, and whether you’re hungry or thirsty now.",
+       "checks": [
+        {
+         "label": "μιλάω and a language",
+         "type": "contains",
+         "any": [
+          "μιλάω",
+          "μιλώ"
+         ]
+        },
+        {
+         "label": "a language (ελληνικά, αγγλικά ...)",
+         "type": "contains",
+         "any": [
+          "ελληνικά",
+          "αγγλικά",
+          "γαλλικά",
+          "γερμανικά",
+          "ισπανικά",
+          "ιταλικά"
+         ]
+        },
+        {
+         "label": "hungry or thirsty (πεινάω, διψάω)",
+         "type": "contains",
+         "any": [
+          "πεινάω",
+          "διψάω",
+          "πεινώ",
+          "διψώ"
+         ]
+        }
+       ],
+       "model": "Μιλάω αγγλικά και λίγο ελληνικά. Τώρα πεινάω, αλλά δεν διψάω."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-04-l2",
+   "title": "In the kitchen",
+   "canDo": "say where things are in a flat and ask if there is something",
+   "intro": "σε (in, at, to) joins the article: στον, στη(ν), στο. With it and υπάρχει (there is) you say where things are in a flat and ask if something is there.",
+   "words": [
+    {
+     "x": "το διαμέρισμα",
+     "en": "flat, apartment",
+     "tr": "to dhiamérizma"
+    },
+    {
+     "x": "η κουζίνα",
+     "en": "kitchen; cooker",
+     "tr": "i kouzína"
+    },
+    {
+     "x": "το μπάνιο",
+     "en": "bathroom",
+     "tr": "to bányo"
+    },
+    {
+     "x": "το δωμάτιο",
+     "en": "room",
+     "tr": "to dhomátio"
+    },
+    {
+     "x": "το σαλόνι",
+     "en": "living room",
+     "tr": "to salóni"
+    },
+    {
+     "x": "η κρεβατοκάμαρα",
+     "en": "bedroom",
+     "tr": "i krevatokámara"
+    },
+    {
+     "x": "το κρεβάτι",
+     "en": "bed",
+     "tr": "to kreváti"
+    },
+    {
+     "x": "το τραπέζι",
+     "en": "table",
+     "tr": "to trapézi"
+    },
+    {
+     "x": "η καρέκλα",
+     "en": "chair",
+     "tr": "i karékla"
+    },
+    {
+     "x": "το ψυγείο",
+     "en": "fridge",
+     "tr": "to psiyío"
+    },
+    {
+     "x": "το συρτάρι",
+     "en": "drawer",
+     "tr": "to sirtári"
+    },
+    {
+     "x": "το μπαλκόνι",
+     "en": "balcony",
+     "tr": "to balkóni"
+    },
+    {
+     "x": "ο φούρνος",
+     "en": "oven; bakery",
+     "tr": "o foúrnos"
+    },
+    {
+     "x": "η πόρτα",
+     "en": "door",
+     "tr": "i pórta"
+    },
+    {
+     "x": "υπάρχει",
+     "en": "there is",
+     "tr": "ipárhi"
+    },
+    {
+     "x": "σε",
+     "en": "in, at, to (στον, στη(ν), στο)",
+     "tr": "se"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "σε + the"
+    },
+    {
+     "t": "p",
+     "html": "<b>σε</b> joins the article that follows it: σε + τον = <b>στον</b>, σε + τη(ν) = <b>στη(ν)</b>, σε + το = <b>στο</b>. The same words say where something is and where you’re going."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Greek",
+      "Said",
+      "English"
+     ],
+     "targetCols": [
+      0
+     ],
+     "rows": [
+      [
+       "στον φούρνο",
+       "ston foúrno",
+       "at or to the bakery; in the oven"
+      ],
+      [
+       "στην κουζίνα",
+       "stin kouzína",
+       "in or to the kitchen"
+      ],
+      [
+       "στη λαϊκή",
+       "sti laïkí",
+       "at or to the street market"
+      ],
+      [
+       "στο μπαλκόνι",
+       "sto balkóni",
+       "on or to the balcony"
+      ],
+      [
+       "στο συρτάρι",
+       "sto sirtári",
+       "in the drawer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "στην keeps its ν before a vowel and before κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ, as την does: <b>στην Αθήνα</b>, <b>στην κουζίνα</b>, <b>στην πόρτα</b>, but <b>στη λαϊκή</b>, <b>στη θάλασσα</b>."
+    },
+    {
+     "t": "h",
+     "text": "Cities and countries"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>στην Αθήνα</b> (stin Athína): in Athens, to Athens",
+      "<b>στην Αγγλία</b> (stin Anglía): in England, to England",
+      "<b>στο Λονδίνο</b> (sto Londhíno): in London, to London",
+      "<b>Μένω στην Κυψέλη.</b> (Méno stin Kipséli.): I live in Kypseli."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Two words with two meanings"
+    },
+    {
+     "t": "p",
+     "html": "<b>η κουζίνα</b> is the kitchen and also the cooker. <b>ο φούρνος</b> is the oven and also the bakery. For a machine, <b>δουλεύει</b> means it works: <b>Η κουζίνα δεν δουλεύει.</b> The cooker doesn’t work."
+    },
+    {
+     "t": "h",
+     "text": "υπάρχει: there is"
+    },
+    {
+     "t": "p",
+     "html": "The thing that is there comes after <b>υπάρχει</b> unchanged, as in a dictionary: ο φούρνος, <b>Υπάρχει φούρνος.</b> It often has no article, or ένας, μία, ένα."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Υπάρχει φούρνος εδώ;</b> (Ipárhi foúrnos edhó?): Is there a bakery here?",
+      "<b>Στην κουζίνα υπάρχει ένα ψυγείο.</b> (Stin kouzína ipárhi éna psiyío.): There’s a fridge in the kitchen.",
+      "<b>Δεν υπάρχει αλάτι.</b> (Dhen ipárhi aláti.): There’s no salt."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Το τετράδιο είναι στο συρτάρι.",
+       "en": "The notebook is in the drawer.",
+       "tr": "To tetrádhio íne sto sirtári."
+      },
+      {
+       "x": "Ο Ντάνιελ είναι στο μπαλκόνι.",
+       "en": "Daniel is on the balcony.",
+       "tr": "O Dányel íne sto balkóni."
+      },
+      {
+       "x": "Το κρεβάτι είναι στην κρεβατοκάμαρα.",
+       "en": "The bed is in the bedroom.",
+       "tr": "To kreváti íne stin krevatokámara."
+      },
+      {
+       "x": "Πάω στο μπάνιο.",
+       "en": "I’m going to the bathroom.",
+       "tr": "Páo sto bányo."
+      },
+      {
+       "x": "Υπάρχει ένα τραπέζι στο σαλόνι.",
+       "en": "There’s a table in the living room.",
+       "tr": "Ipárhi éna trapézi sto salóni."
+      },
+      {
+       "x": "Η κουζίνα δεν δουλεύει.",
+       "en": "The cooker doesn’t work.",
+       "tr": "I kouzína dhen dhoulévi."
+      },
+      {
+       "x": "Μένω στο Λονδίνο, αλλά είμαι από την Αθήνα.",
+       "en": "I live in London, but I’m from Athens.",
+       "tr": "Méno sto Londhíno, alá íme apó tin Athína."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out</b><br><i>Σε το σπίτι</i>: <i>Στο σπίτι.</i><br><i>Στο Αθήνα</i>: <i>Στην Αθήνα.</i><br><i>Υπάρχει τον φούρνο</i>: <i>Υπάρχει φούρνος.</i>"
+    }
+   ],
+   "rules": [
+    "σε + τον = στον, σε + τη(ν) = στη(ν), σε + το = στο.",
+    "στον, στην, στο: in, at, on or to.",
+    "Υπάρχει + the thing, unchanged: Υπάρχει φούρνος. Δεν υπάρχει αλάτι.",
+    "η κουζίνα: kitchen, cooker. ο φούρνος: oven, bakery."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "στον, στην, στη or στο?",
+     "help": "Choose the word that fits.",
+     "items": [
+      {
+       "q": "Το τετράδιο είναι ___ συρτάρι. (To tetrádhio íne ___ sirtári.)",
+       "en": "The notebook is in the drawer.",
+       "options": [
+        "στο (sto)",
+        "στη (sti)",
+        "στον (ston)"
+       ],
+       "answer": 0,
+       "why": "το συρτάρι: στο."
+      },
+      {
+       "q": "Πάω ___ φούρνο. (Páo ___ foúrno.)",
+       "en": "I’m going to the bakery.",
+       "options": [
+        "στο (sto)",
+        "στον (ston)",
+        "στην (stin)"
+       ],
+       "answer": 1,
+       "why": "ο φούρνος: στον."
+      },
+      {
+       "q": "Η Μαρίνα είναι ___ κουζίνα. (I Marína íne ___ kouzína.)",
+       "en": "Marina is in the kitchen.",
+       "options": [
+        "στον (ston)",
+        "στο (sto)",
+        "στην (stin)"
+       ],
+       "answer": 2,
+       "why": "η κουζίνα: στην, with ν before κ."
+      },
+      {
+       "q": "Μένω ___ Αθήνα. (Méno ___ Athína.)",
+       "en": "I live in Athens.",
+       "options": [
+        "στην (stin)",
+        "στο (sto)",
+        "στον (ston)"
+       ],
+       "answer": 0,
+       "why": "η Αθήνα: στην."
+      },
+      {
+       "q": "Ο Άρης είναι ___ μπαλκόνι. (O Áris íne ___ balkóni.)",
+       "en": "Aris is on the balcony.",
+       "options": [
+        "στη (sti)",
+        "στο (sto)",
+        "στον (ston)"
+       ],
+       "answer": 1,
+       "why": "το μπαλκόνι: στο."
+      },
+      {
+       "q": "Το γάλα είναι ___ ψυγείο. (To ghála íne ___ psiyío.)",
+       "en": "The milk is in the fridge.",
+       "options": [
+        "στον (ston)",
+        "στη (sti)",
+        "στο (sto)"
+       ],
+       "answer": 2,
+       "why": "το ψυγείο: στο."
+      },
+      {
+       "q": "Είμαστε ___ λαϊκή. (Ímaste ___ laïkí.)",
+       "en": "We’re at the street market.",
+       "options": [
+        "στη (sti)",
+        "στον (ston)",
+        "στο (sto)"
+       ],
+       "answer": 0,
+       "why": "η λαϊκή: στη."
+      },
+      {
+       "q": "Το κρεβάτι είναι ___ κρεβατοκάμαρα. (To kreváti íne ___ krevatokámara.)",
+       "en": "The bed is in the bedroom.",
+       "options": [
+        "στον (ston)",
+        "στην (stin)",
+        "στο (sto)"
+       ],
+       "answer": 1,
+       "why": "η κρεβατοκάμαρα: στην, with ν before κ."
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "What does it mean?",
+     "help": "Read and choose.",
+     "items": [
+      {
+       "x": "η κρεβατοκάμαρα",
+       "q": "(i krevatokámara) What is it?",
+       "options": [
+        "bedroom",
+        "living room",
+        "bathroom"
+       ],
+       "answer": 0,
+       "why": "η κρεβατοκάμαρα = bedroom.",
+       "tr": "i krevatokámara"
+      },
+      {
+       "x": "το συρτάρι",
+       "q": "(to sirtári) What is it?",
+       "options": [
+        "chair",
+        "drawer",
+        "table"
+       ],
+       "answer": 1,
+       "why": "το συρτάρι = drawer.",
+       "tr": "to sirtári"
+      },
+      {
+       "x": "Η κουζίνα δεν δουλεύει.",
+       "q": "(I kouzína dhen dhoulévi.) What’s the problem?",
+       "options": [
+        "The fridge doesn’t work.",
+        "The door is old.",
+        "The cooker doesn’t work."
+       ],
+       "answer": 2,
+       "why": "η κουζίνα = the cooker; δεν δουλεύει = doesn’t work.",
+       "tr": "I kouzína dhen dhoulévi."
+      },
+      {
+       "x": "Υπάρχει φούρνος εδώ;",
+       "q": "(Ipárhi foúrnos edhó?) What does the speaker want to know?",
+       "options": [
+        "if there’s a bakery here",
+        "where the oven is",
+        "when the bakery opens"
+       ],
+       "answer": 0,
+       "why": "Υπάρχει ...; = Is there ...?",
+       "tr": "Ipárhi foúrnos edhó?"
+      },
+      {
+       "x": "Ο Άρης είναι στο μπαλκόνι.",
+       "q": "(O Áris íne sto balkóni.) Where is Aris?",
+       "options": [
+        "in the bedroom",
+        "on the balcony",
+        "at the bakery"
+       ],
+       "answer": 1,
+       "why": "στο μπαλκόνι = on the balcony.",
+       "tr": "O Áris íne sto balkóni."
+      },
+      {
+       "x": "Δεν υπάρχει καρέκλα στο σαλόνι.",
+       "q": "(Dhen ipárhi karékla sto salóni.) What isn’t in the living room?",
+       "options": [
+        "a table",
+        "a bed",
+        "a chair"
+       ],
+       "answer": 2,
+       "why": "η καρέκλα = chair.",
+       "tr": "Dhen ipárhi karékla sto salóni."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Where is it?",
+     "help": "Write στον, στην, στη or στο.",
+     "items": [
+      {
+       "q": "Το ψωμί είναι ___ τραπέζι.",
+       "x": "στο",
+       "en": "The bread is on the table. (To psomí íne ___ trapézi.)",
+       "why": "το τραπέζι: στο.",
+       "tr": "To psomí íne sto trapézi."
+      },
+      {
+       "q": "Η καρέκλα είναι ___ μπαλκόνι.",
+       "x": "στο",
+       "en": "The chair is on the balcony. (I karékla íne ___ balkóni.)",
+       "why": "το μπαλκόνι: στο.",
+       "tr": "I karékla íne sto balkóni."
+      },
+      {
+       "q": "Πάμε ___ σαλόνι;",
+       "x": "στο",
+       "en": "Shall we go to the living room? (Páme ___ salóni?)",
+       "why": "το σαλόνι: στο.",
+       "tr": "Páme sto salóni?"
+      },
+      {
+       "q": "Η Ελένη μένει ___ Κυψέλη.",
+       "x": "στην",
+       "alts": [
+        "στη"
+       ],
+       "en": "Eleni lives in Kypseli. (I Eléni méni ___ Kipséli.)",
+       "why": "η Κυψέλη: στην, with ν before κ.",
+       "tr": "I Eléni méni stin Kipséli."
+      },
+      {
+       "q": "Η Μαρίνα είναι ___ θάλασσα.",
+       "x": "στη",
+       "alts": [
+        "στην"
+       ],
+       "en": "Marina is at the sea. (I Marína íne ___ thálasa.)",
+       "why": "η θάλασσα: στη.",
+       "tr": "I Marína íne sti thálasa."
+      },
+      {
+       "q": "Ο Στέλιος πάει ___ φούρνο.",
+       "x": "στον",
+       "en": "Stelios is going to the bakery. (O Stélyos pái ___ foúrno.)",
+       "why": "ο φούρνος: στον.",
+       "tr": "O Stélyos pái ston foúrno."
+      },
+      {
+       "q": "Ο Άρης είναι ___ πόρτα.",
+       "x": "στην",
+       "alts": [
+        "στη"
+       ],
+       "en": "Aris is at the door. (O Áris íne ___ pórta.)",
+       "why": "η πόρτα: στην, with ν before π.",
+       "tr": "O Áris íne stin pórta."
+      },
+      {
+       "q": "Η μηχανή είναι ___ δρόμο.",
+       "x": "στον",
+       "en": "The motorbike is in the street. (I mikhaní íne ___ dhrómo.)",
+       "why": "ο δρόμος: στον.",
+       "tr": "I mikhaní íne ston dhrómo."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type it in Greek.",
+     "items": [
+      {
+       "en": "Is there a bakery here?",
+       "x": "Υπάρχει φούρνος εδώ;",
+       "alts": [
+        "Υπάρχει ένας φούρνος εδώ;",
+        "Εδώ υπάρχει φούρνος;",
+        "Υπάρχει εδώ φούρνος;"
+       ],
+       "tr": "Ipárhi foúrnos edhó?"
+      },
+      {
+       "en": "There’s no salt.",
+       "x": "Δεν υπάρχει αλάτι.",
+       "tr": "Dhen ipárhi aláti."
+      },
+      {
+       "en": "I’m in the kitchen.",
+       "x": "Είμαι στην κουζίνα.",
+       "alts": [
+        "Είμαι στη κουζίνα."
+       ],
+       "tr": "Íme stin kouzína."
+      },
+      {
+       "en": "The notebook is in the drawer.",
+       "x": "Το τετράδιο είναι στο συρτάρι.",
+       "alts": [
+        "Στο συρτάρι είναι το τετράδιο."
+       ],
+       "tr": "To tetrádhio íne sto sirtári."
+      },
+      {
+       "en": "I’m going to the bakery.",
+       "x": "Πάω στον φούρνο.",
+       "alts": [
+        "Πάω στο φούρνο."
+       ],
+       "tr": "Páo ston foúrno."
+      },
+      {
+       "en": "There’s a fridge in the kitchen.",
+       "x": "Στην κουζίνα υπάρχει ένα ψυγείο.",
+       "alts": [
+        "Υπάρχει ένα ψυγείο στην κουζίνα.",
+        "Στην κουζίνα υπάρχει ψυγείο.",
+        "Υπάρχει ψυγείο στην κουζίνα."
+       ],
+       "tr": "Stin kouzína ipárhi éna psiyío."
+      },
+      {
+       "en": "The bed is in the bedroom.",
+       "x": "Το κρεβάτι είναι στην κρεβατοκάμαρα.",
+       "alts": [
+        "Στην κρεβατοκάμαρα είναι το κρεβάτι."
+       ],
+       "tr": "To kreváti íne stin krevatokámara."
+      },
+      {
+       "en": "The cooker doesn’t work.",
+       "x": "Η κουζίνα δεν δουλεύει.",
+       "tr": "I kouzína dhen dhoulévi."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say what there is in your kitchen and one thing there isn’t.",
+       "checks": [
+        {
+         "label": "στην κουζίνα",
+         "type": "contains",
+         "any": [
+          "στην κουζίνα",
+          "στη κουζίνα"
+         ]
+        },
+        {
+         "label": "υπάρχει",
+         "type": "contains",
+         "any": [
+          "υπάρχει"
+         ]
+        },
+        {
+         "label": "one thing there isn’t (δεν υπάρχει)",
+         "type": "contains",
+         "any": [
+          "δεν υπάρχει"
+         ]
+        }
+       ],
+       "model": "Στην κουζίνα υπάρχει ένα τραπέζι και ένα ψυγείο. Δεν υπάρχει φούρνος."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-04-l3",
+   "title": "My old kitchen",
+   "canDo": "say what things are like, and say my and your",
+   "intro": "Adjectives change their ending to match their noun. μου (my) and σου (your) go after the noun, which keeps its article.",
+   "words": [
+    {
+     "x": "μεγάλος, μεγάλη, μεγάλο",
+     "en": "big",
+     "tr": "meghálos, megháli, meghálo"
+    },
+    {
+     "x": "μικρός, μικρή, μικρό",
+     "en": "small",
+     "tr": "mikrós, mikrí, mikró"
+    },
+    {
+     "x": "καλός, καλή, καλό",
+     "en": "good",
+     "tr": "kalós, kalí, kaló"
+    },
+    {
+     "x": "ωραίος, ωραία, ωραίο",
+     "en": "nice, lovely",
+     "tr": "oréos, oréa, oréo"
+    },
+    {
+     "x": "παλιός, παλιά, παλιό",
+     "en": "old (of things)",
+     "tr": "palyós, palyá, palyó"
+    },
+    {
+     "x": "καινούργιος, καινούργια, καινούργιο",
+     "en": "new (also καινούριος)",
+     "tr": "kenoúryos, kenoúrya, kenoúryo"
+    },
+    {
+     "x": "ζεστός, ζεστή, ζεστό",
+     "en": "hot, warm",
+     "tr": "zestós, zestí, zestó"
+    },
+    {
+     "x": "κρύος, κρύα, κρύο",
+     "en": "cold",
+     "tr": "kríos, kría, krío"
+    },
+    {
+     "x": "καθαρός, καθαρή, καθαρό",
+     "en": "clean",
+     "tr": "katharós, katharí, katharó"
+    },
+    {
+     "x": "ακριβός, ακριβή, ακριβό",
+     "en": "expensive",
+     "tr": "akrivós, akriví, akrivó"
+    },
+    {
+     "x": "φτηνός, φτηνή, φτηνό",
+     "en": "cheap (also φθηνός)",
+     "tr": "ftinós, ftiní, ftinó"
+    },
+    {
+     "x": "το τετράδιο",
+     "en": "notebook, exercise book",
+     "tr": "to tetrádhio"
+    },
+    {
+     "x": "η συνταγή",
+     "en": "recipe",
+     "tr": "i sindayí"
+    },
+    {
+     "x": "το αλάτι",
+     "en": "salt",
+     "tr": "to aláti"
+    },
+    {
+     "x": "μου",
+     "en": "my",
+     "tr": "mou"
+    },
+    {
+     "x": "σου",
+     "en": "your (friend)",
+     "tr": "sou"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Adjectives match the noun"
+    },
+    {
+     "t": "p",
+     "html": "An adjective has a masculine, a feminine and a neuter form, and takes the one of its noun. Most end in -ος, -η, -ο. After a vowel the feminine ends in -α: ωραίος, ωραία, ωραίο."
+    },
+    {
+     "t": "table",
+     "head": [
+      "with ο",
+      "with η",
+      "with το",
+      "English"
+     ],
+     "targetCols": [
+      0,
+      1,
+      2
+     ],
+     "rows": [
+      [
+       "μεγάλος (meghálos)",
+       "μεγάλη (megháli)",
+       "μεγάλο (meghálo)",
+       "big"
+      ],
+      [
+       "μικρός (mikrós)",
+       "μικρή (mikrí)",
+       "μικρό (mikró)",
+       "small"
+      ],
+      [
+       "καλός (kalós)",
+       "καλή (kalí)",
+       "καλό (kaló)",
+       "good"
+      ],
+      [
+       "ζεστός (zestós)",
+       "ζεστή (zestí)",
+       "ζεστό (zestó)",
+       "hot, warm"
+      ],
+      [
+       "καθαρός (katharós)",
+       "καθαρή (katharí)",
+       "καθαρό (katharó)",
+       "clean"
+      ],
+      [
+       "ακριβός (akrivós)",
+       "ακριβή (akriví)",
+       "ακριβό (akrivó)",
+       "expensive"
+      ],
+      [
+       "φτηνός (ftinós)",
+       "φτηνή (ftiní)",
+       "φτηνό (ftinó)",
+       "cheap"
+      ],
+      [
+       "ωραίος (oréos)",
+       "ωραία (oréa)",
+       "ωραίο (oréo)",
+       "nice, lovely"
+      ],
+      [
+       "παλιός (palyós)",
+       "παλιά (palyá)",
+       "παλιό (palyó)",
+       "old"
+      ],
+      [
+       "καινούργιος (kenoúryos)",
+       "καινούργια (kenoúrya)",
+       "καινούργιο (kenoúryo)",
+       "new"
+      ],
+      [
+       "κρύος (kríos)",
+       "κρύα (kría)",
+       "κρύο (krío)",
+       "cold"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Where the adjective goes"
+    },
+    {
+     "t": "p",
+     "html": "Between the article and the noun: <b>ο μεγάλος δρόμος</b>, <b>η παλιά κουζίνα</b>, <b>ένα μικρό δωμάτιο</b>. After είναι it matches too: <b>Η κουζίνα είναι μικρή.</b> As an object, a masculine adjective drops its ς, as the noun does: <b>Ψάχνω έναν καλό φούρνο.</b> I’m looking for a good bakery."
+    },
+    {
+     "t": "p",
+     "html": "<b>παλιός</b> is old for things, not people."
+    },
+    {
+     "t": "h",
+     "text": "my and your"
+    },
+    {
+     "t": "p",
+     "html": "<b>μου</b> (my) and <b>σου</b> (your, to a friend) go after the noun, and the noun keeps its article:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>το σπίτι μου</b> (to spíti mou): my house",
+      "<b>η κουζίνα σου</b> (i kouzína sou): your kitchen",
+      "<b>ο καφές μου</b> (o kafés mou): my coffee",
+      "<b>Το σπίτι σου είναι ωραίο.</b> (To spíti sou íne oréo.): Your house is lovely."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The second accent"
+    },
+    {
+     "t": "p",
+     "html": "A word stressed on the third syllable from the end takes a second accent on its last syllable before μου or σου: <b>το τετράδιό μου</b>, <b>το διαμέρισμά σου</b>, <b>το όνομά μου</b>. Other words don’t: <b>η κουζίνα μου</b>, <b>το σπίτι σου</b>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Η κουζίνα μου είναι μικρή, αλλά καθαρή.",
+       "en": "My kitchen is small but clean.",
+       "tr": "I kouzína mou íne mikrí, alá katharí."
+      },
+      {
+       "x": "Το διαμέρισμά σου είναι πολύ ωραίο!",
+       "en": "Your flat is very nice!",
+       "tr": "To dhiamérizmá sou íne polí oréo!"
+      },
+      {
+       "x": "Ο καφές μου είναι κρύος.",
+       "en": "My coffee is cold.",
+       "tr": "O kafés mou íne kríos."
+      },
+      {
+       "x": "Έχω ένα καινούργιο κρεβάτι.",
+       "en": "I have a new bed.",
+       "tr": "Ékho éna kenoúryo kreváti."
+      },
+      {
+       "x": "Πού είναι το τετράδιό μου;",
+       "en": "Where’s my notebook?",
+       "tr": "Poú íne to tetrádhió mou?"
+      },
+      {
+       "x": "Ψάχνω ένα φτηνό διαμέρισμα στην Αθήνα.",
+       "en": "I’m looking for a cheap flat in Athens.",
+       "tr": "Psákhno éna ftinó dhiamérizma stin Athína."
+      },
+      {
+       "x": "Η συνταγή σου είναι πολύ καλή.",
+       "en": "Your recipe is very good.",
+       "tr": "I sindayí sou íne polí kalí."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out</b><br><i>Η κουζίνα είναι μικρός</i>: <i>Η κουζίνα είναι μικρή.</i><br><i>Μου σπίτι</i>, <i>Σπίτι μου είναι μικρό</i>: <i>Το σπίτι μου είναι μικρό.</i><br><i>Το τετράδιο μου</i>: <i>Το τετράδιό μου.</i>"
+    }
+   ],
+   "rules": [
+    "Adjectives match the noun: ο μεγάλος, η μεγάλη, το μεγάλο; ωραίος, ωραία, ωραίο.",
+    "Article, adjective, noun: η παλιά κουζίνα. As an object: τον μεγάλο φούρνο.",
+    "μου, σου after the noun, which keeps its article: το σπίτι μου.",
+    "Stress third from the end: a second accent before μου, σου: το τετράδιό μου."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which ending?",
+     "help": "Choose the form that fits.",
+     "items": [
+      {
+       "q": "Η κουζίνα είναι ___. (I kouzína íne ___.)",
+       "en": "The kitchen is small.",
+       "options": [
+        "μικρός (mikrós)",
+        "μικρή (mikrí)",
+        "μικρό (mikró)"
+       ],
+       "answer": 1,
+       "why": "η κουζίνα: μικρή."
+      },
+      {
+       "q": "Το ψυγείο είναι ___. (To psiyío íne ___.)",
+       "en": "The fridge is old.",
+       "options": [
+        "παλιό (palyó)",
+        "παλιά (palyá)",
+        "παλιός (palyós)"
+       ],
+       "answer": 0,
+       "why": "το ψυγείο: παλιό."
+      },
+      {
+       "q": "Ο καφές είναι ___. (O kafés íne ___.)",
+       "en": "The coffee is cold.",
+       "options": [
+        "κρύα (kría)",
+        "κρύο (krío)",
+        "κρύος (kríos)"
+       ],
+       "answer": 2,
+       "why": "ο καφές: κρύος."
+      },
+      {
+       "q": "Η συνταγή είναι πολύ ___. (I sindayí íne polí ___.)",
+       "en": "The recipe is very good.",
+       "options": [
+        "καλή (kalí)",
+        "καλός (kalós)",
+        "καλό (kaló)"
+       ],
+       "answer": 0,
+       "why": "η συνταγή: καλή."
+      },
+      {
+       "q": "Έχω ένα ___ κρεβάτι. (Ékho éna ___ kreváti.)",
+       "en": "I have a new bed.",
+       "options": [
+        "καινούργια (kenoúrya)",
+        "καινούργιο (kenoúryo)",
+        "καινούργιος (kenoúryos)"
+       ],
+       "answer": 1,
+       "why": "το κρεβάτι: καινούργιο."
+      },
+      {
+       "q": "Ψάχνω έναν ___ φούρνο. (Psákhno énan ___ foúrno.)",
+       "en": "I’m looking for a good bakery.",
+       "options": [
+        "καλός (kalós)",
+        "καλή (kalí)",
+        "καλό (kaló)"
+       ],
+       "answer": 2,
+       "why": "An object, masculine: έναν καλό φούρνο, with no ς."
+      },
+      {
+       "q": "Η θάλασσα είναι ___. (I thálasa íne ___.)",
+       "en": "The sea is cold.",
+       "options": [
+        "κρύα (kría)",
+        "κρύος (kríos)",
+        "κρύο (krío)"
+       ],
+       "answer": 0,
+       "why": "η θάλασσα: κρύα, with α after the vowel."
+      },
+      {
+       "q": "Το διαμέρισμα είναι ___. (To dhiamérizma íne ___.)",
+       "en": "The flat is expensive.",
+       "options": [
+        "ακριβή (akriví)",
+        "ακριβός (akrivós)",
+        "ακριβό (akrivó)"
+       ],
+       "answer": 2,
+       "why": "το διαμέρισμα: ακριβό."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Make it agree",
+     "help": "Write the adjective in brackets in the right form.",
+     "items": [
+      {
+       "q": "Η καρέκλα είναι ___. (παλιός)",
+       "x": "παλιά",
+       "en": "The chair is old. (I karékla íne ___.)",
+       "why": "η καρέκλα: παλιά.",
+       "tr": "I karékla íne palyá."
+      },
+      {
+       "q": "Το μπάνιο είναι ___. (καθαρός)",
+       "x": "καθαρό",
+       "en": "The bathroom is clean. (To bányo íne ___.)",
+       "why": "το μπάνιο: καθαρό.",
+       "tr": "To bányo íne katharó."
+      },
+      {
+       "q": "Η κρεβατοκάμαρα είναι ___. (ζεστός)",
+       "x": "ζεστή",
+       "en": "The bedroom is warm. (I krevatokámara íne ___.)",
+       "why": "η κρεβατοκάμαρα: ζεστή.",
+       "tr": "I krevatokámara íne zestí."
+      },
+      {
+       "q": "Έχουμε μια ___ κουζίνα. (καινούργιος)",
+       "x": "καινούργια",
+       "en": "We have a new kitchen. (Ékhoume mya ___ kouzína.)",
+       "why": "η κουζίνα: καινούργια.",
+       "tr": "Ékhoume mya kenoúrya kouzína.",
+       "alts": [
+        "καινούρια"
+       ]
+      },
+      {
+       "q": "Θέλω ένα ___ ψωμί. (ζεστός)",
+       "x": "ζεστό",
+       "en": "I’d like a warm loaf of bread. (Thélo éna ___ psomí.)",
+       "why": "το ψωμί: ζεστό.",
+       "tr": "Thélo éna zestó psomí."
+      },
+      {
+       "q": "Η Αθήνα είναι ___. (ωραίος)",
+       "x": "ωραία",
+       "en": "Athens is lovely. (I Athína íne ___.)",
+       "why": "η Αθήνα: ωραία.",
+       "tr": "I Athína íne oréa."
+      },
+      {
+       "q": "Ψάχνω τον ___ χάρτη. (μεγάλος)",
+       "x": "μεγάλο",
+       "en": "I’m looking for the big map. (Psákhno ton ___ khárti.)",
+       "why": "An object, masculine: τον μεγάλο χάρτη.",
+       "tr": "Psákhno ton meghálo khárti."
+      },
+      {
+       "q": "Το διαμέρισμα είναι ___. (φτηνός)",
+       "x": "φτηνό",
+       "en": "The flat is cheap. (To dhiamérizma íne ___.)",
+       "why": "το διαμέρισμα: φτηνό.",
+       "tr": "To dhiamérizma íne ftinó.",
+       "alts": [
+        "φθηνό"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "What does it mean?",
+     "help": "Read and choose.",
+     "items": [
+      {
+       "x": "Το διαμέρισμά σου είναι ωραίο.",
+       "q": "(To dhiamérizmá sou íne oréo.) What does the speaker say?",
+       "options": [
+        "Your flat is nice.",
+        "My flat is nice.",
+        "The flat is old."
+       ],
+       "answer": 0,
+       "why": "σου = your.",
+       "tr": "To dhiamérizmá sou íne oréo."
+      },
+      {
+       "x": "Η συνταγή μου είναι παλιά.",
+       "q": "(I sindayí mou íne palyá.) What does the speaker say?",
+       "options": [
+        "My recipe is new.",
+        "My recipe is old.",
+        "Your recipe is old."
+       ],
+       "answer": 1,
+       "why": "μου = my; παλιά = old.",
+       "tr": "I sindayí mou íne palyá."
+      },
+      {
+       "x": "Ο καφές σου είναι κρύος.",
+       "q": "(O kafés sou íne kríos.) What does the speaker say?",
+       "options": [
+        "My coffee is hot.",
+        "Your tea is cold.",
+        "Your coffee is cold."
+       ],
+       "answer": 2,
+       "why": "σου = your; κρύος = cold.",
+       "tr": "O kafés sou íne kríos."
+      },
+      {
+       "x": "Ψάχνω ένα φτηνό δωμάτιο.",
+       "q": "(Psákhno éna ftinó dhomátio.) What is the speaker looking for?",
+       "options": [
+        "an expensive flat",
+        "a cheap room",
+        "a clean kitchen"
+       ],
+       "answer": 1,
+       "why": "φτηνό = cheap; δωμάτιο = room.",
+       "tr": "Psákhno éna ftinó dhomátio."
+      },
+      {
+       "x": "Η Αθήνα είναι μεγάλη και ζεστή.",
+       "q": "(I Athína íne megháli ke zestí.) What is Athens like?",
+       "options": [
+        "big and warm",
+        "small and cold",
+        "old and clean"
+       ],
+       "answer": 0,
+       "why": "μεγάλη = big; ζεστή = warm.",
+       "tr": "I Athína íne megháli ke zestí."
+      },
+      {
+       "x": "Το μπάνιο είναι καθαρό, αλλά μικρό.",
+       "q": "(To bányo íne katharó, alá mikró.) What is the bathroom like?",
+       "options": [
+        "big and new",
+        "small and cold",
+        "clean but small"
+       ],
+       "answer": 2,
+       "why": "καθαρό = clean; μικρό = small.",
+       "tr": "To bányo íne katharó, alá mikró."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type it in Greek.",
+     "items": [
+      {
+       "en": "My house is small but lovely.",
+       "x": "Το σπίτι μου είναι μικρό, αλλά ωραίο.",
+       "alts": [
+        "Το σπίτι μου είναι μικρό αλλά ωραίο.",
+        "Το σπίτι μου είναι μικρό, αλλά είναι ωραίο.",
+        "Το σπίτι μου είναι μικρό αλλά είναι ωραίο."
+       ],
+       "tr": "To spíti mou íne mikró, alá oréo."
+      },
+      {
+       "en": "Your flat is very nice. (friend)",
+       "x": "Το διαμέρισμά σου είναι πολύ ωραίο.",
+       "tr": "To dhiamérizmá sou íne polí oréo."
+      },
+      {
+       "en": "The coffee is cold.",
+       "x": "Ο καφές είναι κρύος.",
+       "tr": "O kafés íne kríos."
+      },
+      {
+       "en": "The kitchen is old, but the fridge is new.",
+       "x": "Η κουζίνα είναι παλιά, αλλά το ψυγείο είναι καινούργιο.",
+       "alts": [
+        "Η κουζίνα είναι παλιά αλλά το ψυγείο είναι καινούργιο.",
+        "Η κουζίνα είναι παλιά, αλλά το ψυγείο καινούργιο.",
+        "Η κουζίνα είναι παλιά αλλά το ψυγείο καινούργιο.",
+        "Η κουζίνα είναι παλιά, αλλά το ψυγείο είναι καινούριο.",
+        "Η κουζίνα είναι παλιά αλλά το ψυγείο είναι καινούριο.",
+        "Η κουζίνα είναι παλιά, αλλά το ψυγείο καινούριο.",
+        "Η κουζίνα είναι παλιά αλλά το ψυγείο καινούριο."
+       ],
+       "tr": "I kouzína íne palyá, alá to psiyío íne kenoúryo."
+      },
+      {
+       "en": "I have an old notebook.",
+       "x": "Έχω ένα παλιό τετράδιο.",
+       "tr": "Ékho éna palyó tetrádhio."
+      },
+      {
+       "en": "The bread is warm.",
+       "x": "Το ψωμί είναι ζεστό.",
+       "tr": "To psomí íne zestó."
+      },
+      {
+       "en": "My name is Daniel.",
+       "x": "Το όνομά μου είναι Ντάνιελ.",
+       "alts": [
+        "Με λένε Ντάνιελ."
+       ],
+       "tr": "To ónomá mou íne Dányel."
+      },
+      {
+       "en": "Is the flat expensive?",
+       "x": "Είναι ακριβό το διαμέρισμα;",
+       "alts": [
+        "Το διαμέρισμα είναι ακριβό;"
+       ],
+       "tr": "Íne akrivó to dhiamérizma?"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Describe your home with μου: one thing that is big or small and one that is old or new.",
+       "checks": [
+        {
+         "label": "μου (my)",
+         "type": "contains",
+         "any": [
+          "μου"
+         ]
+        },
+        {
+         "label": "big or small",
+         "type": "contains",
+         "any": [
+          "μεγάλο",
+          "μεγάλη",
+          "μεγάλος",
+          "μικρό",
+          "μικρή",
+          "μικρός"
+         ]
+        },
+        {
+         "label": "old or new",
+         "type": "contains",
+         "any": [
+          "παλιό",
+          "παλιά",
+          "παλιός",
+          "καινούργιο",
+          "καινούργια",
+          "καινούργιος",
+          "καινούριο",
+          "καινούρια",
+          "καινούριος"
+         ]
+        }
+       ],
+       "model": "Το σπίτι μου είναι μικρό, αλλά η κουζίνα μου είναι μεγάλη. Το ψυγείο είναι παλιό και το κρεβάτι μου είναι καινούργιο."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-04-s1",
+   "title": "Too much salt",
+   "band": "A1",
+   "recap": "At the λαϊκή with Marina, Daniel bought what Rena’s φασολάδα (bean soup) needs. The lemon seller knew Rena’s handwriting: years ago Rena came with a friend who always laughed. Daniel wrote one word in his sketchbook: φίλη (friend).",
+   "paras": [
+    [
+     {
+      "x": "Κυριακή βράδυ. Ο Ντάνιελ μαγειρεύει τη φασολάδα της Ρένας.",
+      "en": "Sunday evening. Daniel is cooking Rena’s bean soup.",
+      "tr": "Kiryakí vrádhi. O Dányel mayirévi ti fasoládha tis Rénas."
+     },
+     {
+      "x": "Διαβάζει τη συνταγή στο παλιό τετράδιο και βάζει αλάτι.",
+      "en": "He reads the recipe in the old notebook and puts in salt.",
+      "tr": "Dhyavázi ti sindayí sto palyó tetrádhio ke vázi aláti."
+     },
+     {
+      "x": "Μετά βάζει λίγο ακόμα. Και λίγο ακόμα.",
+      "en": "Then he puts in a little more. And a little more.",
+      "tr": "Metá vázi lígho akóma. Ke lígho akóma."
+     },
+     {
+      "x": "Ζωγραφίζει στο μπαλκόνι και ξεχνάει την κατσαρόλα.",
+      "en": "He draws on the balcony and forgets the pot.",
+      "tr": "Zoghrafízi sto balkóni ke ksekhnái tin katsaróla."
+     }
+    ],
+    [
+     {
+      "x": "Ωχ, όχι! Πολύ αλάτι! Και η κατσαρόλα είναι μαύρη!",
+      "en": "Oh no! Too much salt! And the pot is black!",
+      "s": "Ντάνιελ",
+      "tr": "Okh, óhi! Polí aláti! Ke i katsaróla íne mávri!"
+     }
+    ],
+    [
+     {
+      "x": "Ο Ντάνιελ ανεβαίνει στον τρίτο όροφο και χτυπάει το κουδούνι.",
+      "en": "Daniel goes up to the third floor and rings the bell.",
+      "tr": "O Dányel anevéni ston tríto órofo ke khtipái to koudhoúni."
+     },
+     {
+      "x": "Καλησπέρα, Ντάνιελ! Τι κάνετε;",
+      "en": "Good evening, Daniel! How are you?",
+      "s": "Ελένη",
+      "tr": "Kalispéra, Dányel! Ti kánete?"
+     },
+     {
+      "x": "Όχι πολύ καλά, κυρία Ελένη. Έχω ένα πρόβλημα στην κουζίνα.",
+      "en": "Not very well, Mrs Eleni. I have a problem in the kitchen.",
+      "s": "Ντάνιελ",
+      "tr": "Óhi polí kalá, kiría Eléni. Ékho éna próvlima stin kouzína."
+     },
+     {
+      "x": "Πάμε!",
+      "en": "Let’s go!",
+      "s": "Ελένη",
+      "tr": "Páme!"
+     }
+    ],
+    [
+     {
+      "x": "Κάτω, στην κουζίνα, η Ελένη βλέπει την κατσαρόλα και γελάει.",
+      "en": "Downstairs in the kitchen, Eleni sees the pot and laughs.",
+      "tr": "Káto, stin kouzína, i Eléni vlépi tin katsaróla ke yelái."
+     },
+     {
+      "x": "Πόσο αλάτι έχει μέσα;",
+      "en": "How much salt is in it?",
+      "s": "Ελένη",
+      "tr": "Póso aláti éhi mésa?"
+     },
+     {
+      "x": "Πολύ. Η συνταγή δεν λέει πόσο.",
+      "en": "A lot. The recipe doesn’t say how much.",
+      "s": "Ντάνιελ",
+      "tr": "Polí. I sindayí dhen léi póso."
+     },
+     {
+      "x": "Λέει. Εδώ, στη σελίδα: «λίγο αλάτι!»",
+      "en": "It does. Here, on the page: “a little salt!”",
+      "s": "Ελένη",
+      "tr": "Léi. Edhó, sti selídha: «lígho aláti!»"
+     }
+    ],
+    [
+     {
+      "x": "Λοιπόν, πεινάτε;",
+      "en": "So, are you hungry?",
+      "s": "Ελένη",
+      "tr": "Lipón, pináte?"
+     },
+     {
+      "x": "Πολύ!",
+      "en": "Very!",
+      "s": "Ντάνιελ",
+      "tr": "Polí!"
+     },
+     {
+      "x": "Η Ελένη φέρνει ψωμί και τυρί, και τρώνε στην παλιά κουζίνα.",
+      "en": "Eleni brings bread and cheese, and they eat in the old kitchen.",
+      "tr": "I Eléni férni psomí ke tirí, ke tróne stin palyá kouzína."
+     },
+     {
+      "x": "Το τραπέζι είναι παλιό, της μαμάς μου. Το ψυγείο είναι παλιό, αλλά δουλεύει. Η κουζίνα είναι καινούργια.",
+      "en": "The table is old, it was my mum’s. The fridge is old, but it works. The cooker is new.",
+      "s": "Ελένη",
+      "tr": "To trapézi íne palyó, tis mamás mou. To psiyío íne palyó, alá dhoulévi. I kouzína íne kenoúrya."
+     },
+     {
+      "x": "Καινούργια κουζίνα, μαύρη κατσαρόλα!",
+      "en": "A new cooker and a black pot!",
+      "s": "Ντάνιελ",
+      "tr": "Kenoúrya kouzína, mávri katsaróla!"
+     },
+     {
+      "x": "Η Ελένη γελάει ξανά.",
+      "en": "Eleni laughs again.",
+      "tr": "I Eléni yelái ksaná."
+     }
+    ],
+    [
+     {
+      "x": "Μετά ο Ντάνιελ ανοίγει το τετράδιο στην τελευταία σελίδα.",
+      "en": "Then Daniel opens the notebook at the last page.",
+      "tr": "Metá o Dányel aníyi to tetrádhio stin teleftéa selídha."
+     },
+     {
+      "x": "Κι εδώ, δίπλα στη σκισμένη σελίδα; Τι γράφει; Καταλαβαίνω μόνο ένα Β.",
+      "en": "And here, next to the torn page? What does it say? I can only make out a Β.",
+      "s": "Ντάνιελ",
+      "tr": "Ki edhó, dhípla sti skizméni selídha? Ti ghráfi? Katalavéno móno éna V."
+     },
+     {
+      "x": "Η Ελένη διαβάζει σιγά: «Για τη Βούλα, το Πάσχα.»",
+      "en": "Eleni reads slowly: “For Voula, at Easter.”",
+      "tr": "I Eléni dhyavázi sighá: «Ya ti Voúla, to Páskha.»"
+     },
+     {
+      "x": "Ποια είναι η Βούλα;",
+      "en": "Who is Voula?",
+      "s": "Ντάνιελ",
+      "tr": "Pya íne i Voúla?"
+     },
+     {
+      "x": "Δεν ξέρω. Δεν ξέρω καμία Βούλα.",
+      "en": "I don’t know. I don’t know any Voula.",
+      "s": "Ελένη",
+      "tr": "Dhen kséro. Dhen kséro kamía Voúla."
+     },
+     {
+      "x": "Ο Ντάνιελ θυμάται μια λέξη από τη λαϊκή: φίλη.",
+      "en": "Daniel remembers a word from the street market: φίλη, friend.",
+      "tr": "O Dányel thimáte mya léksi apó ti laïkí: fíli."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "Κυριακή βράδυ",
+     "en": "Sunday evening",
+     "tr": "Kiryakí vrádhi"
+    },
+    {
+     "x": "η φασολάδα",
+     "en": "bean soup",
+     "tr": "i fasoládha"
+    },
+    {
+     "x": "της Ρένας",
+     "en": "Rena’s",
+     "tr": "tis Rénas"
+    },
+    {
+     "x": "βάζει",
+     "en": "puts, puts in",
+     "tr": "vázi"
+    },
+    {
+     "x": "λίγο ακόμα",
+     "en": "a little more",
+     "tr": "lígho akóma"
+    },
+    {
+     "x": "η κατσαρόλα",
+     "en": "pot, saucepan",
+     "tr": "i katsaróla"
+    },
+    {
+     "x": "ωχ",
+     "en": "oh (when something goes wrong)",
+     "tr": "okh"
+    },
+    {
+     "x": "μαύρη",
+     "en": "black",
+     "tr": "mávri"
+    },
+    {
+     "x": "ανεβαίνει",
+     "en": "goes up",
+     "tr": "anevéni"
+    },
+    {
+     "x": "στον τρίτο όροφο",
+     "en": "to the third floor",
+     "tr": "ston tríto órofo"
+    },
+    {
+     "x": "χτυπάει το κουδούνι",
+     "en": "rings the bell",
+     "tr": "khtipái to koudhoúni"
+    },
+    {
+     "x": "το πρόβλημα",
+     "en": "problem",
+     "tr": "to próvlima"
+    },
+    {
+     "x": "κάτω",
+     "en": "downstairs, down",
+     "tr": "káto"
+    },
+    {
+     "x": "βλέπει",
+     "en": "sees",
+     "tr": "vlépi"
+    },
+    {
+     "x": "μέσα",
+     "en": "in it, inside",
+     "tr": "mésa"
+    },
+    {
+     "x": "λοιπόν",
+     "en": "so, well",
+     "tr": "lipón"
+    },
+    {
+     "x": "φέρνει",
+     "en": "brings",
+     "tr": "férni"
+    },
+    {
+     "x": "της μαμάς μου",
+     "en": "my mum’s",
+     "tr": "tis mamás mou"
+    },
+    {
+     "x": "ξανά",
+     "en": "again",
+     "tr": "ksaná"
+    },
+    {
+     "x": "ανοίγει",
+     "en": "opens",
+     "tr": "aníyi"
+    },
+    {
+     "x": "στην τελευταία σελίδα",
+     "en": "at the last page",
+     "tr": "stin teleftéa selídha"
+    },
+    {
+     "x": "δίπλα στη σκισμένη σελίδα",
+     "en": "next to the torn page",
+     "tr": "dhípla sti skizméni selídha"
+    },
+    {
+     "x": "Τι γράφει;",
+     "en": "What does it say?",
+     "tr": "Ti ghráfi?"
+    },
+    {
+     "x": "μόνο",
+     "en": "only",
+     "tr": "móno"
+    },
+    {
+     "x": "σιγά",
+     "en": "slowly",
+     "tr": "sighá"
+    },
+    {
+     "x": "Για τη Βούλα, το Πάσχα.",
+     "en": "For Voula, at Easter.",
+     "tr": "Ya ti Voúla, to Páskha."
+    },
+    {
+     "x": "καμία",
+     "en": "any (with δεν)",
+     "tr": "kamía"
+    },
+    {
+     "x": "θυμάται",
+     "en": "remembers",
+     "tr": "thimáte"
+    },
+    {
+     "x": "η λέξη",
+     "en": "word",
+     "tr": "i léksi"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What goes wrong with the soup?",
+     "options": [
+      "It has too much salt and burns.",
+      "It has no salt and goes cold.",
+      "It has no beans and no salt."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Daniel go for help?",
+     "options": [
+      "to Marina on the fourth floor",
+      "to Eleni on the third floor",
+      "to Stelios at the kiosk"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Rena write by the recipe? Answer in Greek.",
+     "accept": [
+      "λίγο αλάτι",
+      "λίγο αλάτι!",
+      "«λίγο αλάτι!»"
+     ]
+    },
+    {
+     "q": "What do Eleni and Daniel eat?",
+     "options": [
+      "bean soup",
+      "fish and salad",
+      "bread and cheese"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is new in the kitchen?",
+     "options": [
+      "the cooker",
+      "the fridge",
+      "the table"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is Voula?",
+     "options": [
+      "Rena’s sister",
+      "Eleni doesn’t know.",
+      "Eleni’s friend"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-04-t1",
+   "title": "A flat to let",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "ΕΝΟΙΚΙΑΖΕΤΑΙ",
+      "en": "To let",
+      "tr": "enikiázete"
+     }
+    ],
+    [
+     {
+      "x": "Κυψέλη, κοντά στη Φωκίωνος Νέγρη. Ήσυχος δρόμος.",
+      "en": "Kypseli, near Fokionos Negri. A quiet street.",
+      "tr": "Kipséli, kondá sti Fokíonos Néghri. Ísikhos dhrómos."
+     }
+    ],
+    [
+     {
+      "x": "Μικρό διαμέρισμα στον πέμπτο όροφο, 45 τ.μ.",
+      "en": "A small flat on the fifth floor, 45 square metres.",
+      "tr": "Mikró dhiamérizma ston pémpto órofo, 45 t.m."
+     },
+     {
+      "x": "Μία κρεβατοκάμαρα, σαλόνι, κουζίνα και μπάνιο.",
+      "en": "One bedroom, a living room, a kitchen and a bathroom.",
+      "tr": "Mía krevatokámara, salóni, kouzína ke bányo."
+     }
+    ],
+    [
+     {
+      "x": "Η κουζίνα είναι καινούργια. Το μπάνιο είναι παλιό, αλλά καθαρό.",
+      "en": "The kitchen is new. The bathroom is old, but clean.",
+      "tr": "I kouzína íne kenoúrya. To bányo íne palyó, alá katharó."
+     },
+     {
+      "x": "Μεγάλο μπαλκόνι με ωραία θέα.",
+      "en": "A big balcony with a lovely view.",
+      "tr": "Meghálo balkóni me oréa théa."
+     },
+     {
+      "x": "Με ψυγείο, κρεβάτι και τραπέζι.",
+      "en": "With a fridge, a bed and a table.",
+      "tr": "Me psiyío, kreváti ke trapézi."
+     },
+     {
+      "x": "Το διαμέρισμα είναι ζεστό τον χειμώνα.",
+      "en": "The flat is warm in winter.",
+      "tr": "To dhiamérizma íne zestó ton himóna."
+     }
+    ],
+    [
+     {
+      "x": "Περίπτερο στη γωνία, φούρνος απέναντι.",
+      "en": "A kiosk on the corner, a bakery across the street.",
+      "tr": "Períptero sti ghonía, foúrnos apénandi."
+     },
+     {
+      "x": "Για ένα άτομο ή για ένα ζευγάρι.",
+      "en": "For one person or a couple.",
+      "tr": "Ya éna átomo í ya éna zevghári."
+     }
+    ],
+    [
+     {
+      "x": "Ενοίκιο: 420 ευρώ τον μήνα.",
+      "en": "Rent: 420 euros a month.",
+      "tr": "Eníkio: 420 evró ton mína."
+     },
+     {
+      "x": "Πληροφορίες: κυρία Ελένη, τρίτος όροφος.",
+      "en": "Information: Mrs Eleni, third floor.",
+      "tr": "Pliroforíes: kiría Eléni, trítos órofos."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ΕΝΟΙΚΙΑΖΕΤΑΙ",
+     "en": "to let, for rent",
+     "tr": "enikiázete"
+    },
+    {
+     "x": "κοντά στη",
+     "en": "near",
+     "tr": "kondá sti"
+    },
+    {
+     "x": "ήσυχος",
+     "en": "quiet",
+     "tr": "ísikhos"
+    },
+    {
+     "x": "στον πέμπτο όροφο",
+     "en": "on the fifth floor",
+     "tr": "ston pémpto órofo"
+    },
+    {
+     "x": "τ.μ. (τετραγωνικά μέτρα)",
+     "en": "square metres",
+     "tr": "t.m. (tetraghoniká métra)"
+    },
+    {
+     "x": "με ωραία θέα",
+     "en": "with a lovely view",
+     "tr": "me oréa théa"
+    },
+    {
+     "x": "τον χειμώνα",
+     "en": "in winter",
+     "tr": "ton himóna"
+    },
+    {
+     "x": "στη γωνία",
+     "en": "on the corner",
+     "tr": "sti ghonía"
+    },
+    {
+     "x": "απέναντι",
+     "en": "across the street, opposite",
+     "tr": "apénandi"
+    },
+    {
+     "x": "το άτομο",
+     "en": "person",
+     "tr": "to átomo"
+    },
+    {
+     "x": "το ζευγάρι",
+     "en": "couple",
+     "tr": "to zevghári"
+    },
+    {
+     "x": "το ενοίκιο",
+     "en": "rent",
+     "tr": "to eníkio"
+    },
+    {
+     "x": "τον μήνα",
+     "en": "a month",
+     "tr": "ton mína"
+    },
+    {
+     "x": "οι πληροφορίες",
+     "en": "information",
+     "tr": "i pliroforíes"
+    },
+    {
+     "x": "τρίτος όροφος",
+     "en": "third floor",
+     "tr": "trítos órofos"
+    }
+   ],
+   "questions": [
+    {
+     "q": "The flat is on …",
+     "options": [
+      "the third floor",
+      "the fourth floor",
+      "the fifth floor"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "The flat has …",
+     "options": [
+      "one bedroom",
+      "two bedrooms",
+      "no living room"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The bathroom is …",
+     "options": [
+      "small and cold",
+      "new and big",
+      "old but clean"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "The balcony is …",
+     "options": [
+      "small, with no view",
+      "big, with a lovely view",
+      "new, with a table"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "The rent is …",
+     "options": [
+      "420 euros a month",
+      "45 euros a month",
+      "420 euros a week"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "To find out more, you ask …",
+     "options": [
+      "Stelios at the kiosk",
+      "Mrs Eleni on the third floor",
+      "the bakery on the corner"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-04-t2",
+   "title": "The Athens block of flats",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Στην Αθήνα, πολλοί άνθρωποι μένουν σε διαμέρισμα, σε μια πολυκατοικία.",
+      "en": "In Athens, many people live in a flat, in a block of flats.",
+      "tr": "Stin Athína, polí ánthropi ménoun se dhiamérizma, se mya polikatikía."
+     },
+     {
+      "x": "Στην Κυψέλη η πολυκατοικία είναι συνήθως παλιά, αλλά ωραία.",
+      "en": "In Kypseli the block of flats is usually old, but lovely.",
+      "tr": "Stin Kipséli i polikatikía íne siníthos palyá, alá oréa."
+     }
+    ],
+    [
+     {
+      "x": "Κάθε διαμέρισμα έχει μπαλκόνι.",
+      "en": "Every flat has a balcony.",
+      "tr": "Káthe dhiamérizma éhi balkóni."
+     },
+     {
+      "x": "Το μπαλκόνι είναι το δεύτερο σαλόνι του σπιτιού: εκεί τρώμε, πίνουμε καφέ και μιλάμε με τον γείτονα.",
+      "en": "The balcony is the home’s second living room: there we eat, drink coffee and talk to the neighbour.",
+      "tr": "To balkóni íne to dhéftero salóni tou spityoú: ekí tróme, pínoume kafé ke miláme me ton yítona."
+     },
+     {
+      "x": "Είναι μικρό, αλλά έχει πάντα ένα τραπέζι και μια καρέκλα.",
+      "en": "It’s small, but it always has a table and a chair.",
+      "tr": "Íne mikró, alá éhi pánda éna trapézi ke mya karékla."
+     }
+    ],
+    [
+     {
+      "x": "Κάτω, στον δρόμο, υπάρχει ένα περίπτερο.",
+      "en": "Down in the street there is a kiosk.",
+      "tr": "Káto, ston dhrómo, ipárhi éna períptero."
+     },
+     {
+      "x": "Εκεί αγοράζουμε εφημερίδα, νερό ή ένα εισιτήριο για το μετρό.",
+      "en": "There we buy a newspaper, water or a ticket for the metro.",
+      "tr": "Ekí aghorázoume efimerídha, neró í éna isitírio ya to metró."
+     },
+     {
+      "x": "Απέναντι υπάρχει ένας φούρνος, με ζεστό ψωμί κάθε πρωί.",
+      "en": "Across the street there is a bakery, with warm bread every morning.",
+      "tr": "Apénandi ipárhi énas foúrnos, me zestó psomí káthe proí."
+     }
+    ],
+    [
+     {
+      "x": "Στη σκάλα ρωτάμε: «Τι κάνετε;» Ο γείτονας απαντάει: «Καλά, ευχαριστώ!»",
+      "en": "On the stairs we ask: “How are you?” The neighbour answers: “Fine, thank you!”",
+      "tr": "Sti skála rotáme: «Ti kánete?» O yítonas apandái: «Kalá, efkharistó!»"
+     },
+     {
+      "x": "Ο γείτονας από τον πρώτο όροφο ξέρει το όνομά σου, και η γειτόνισσα από τον πέμπτο ξέρει τι μαγειρεύεις!",
+      "en": "The neighbour from the first floor knows your name, and the woman from the fifth knows what you’re cooking!",
+      "tr": "O yítonas apó ton próto órofo kséri to ónomá sou, ke i yitónisa apó ton pémpto kséri ti mayirévis!"
+     },
+     {
+      "x": "Η πολυκατοικία δεν είναι μόνο ένα σπίτι. Είναι μια μικρή γειτονιά.",
+      "en": "A block of flats is not just a home. It’s a small neighbourhood.",
+      "tr": "I polikatikía dhen íne móno éna spíti. Íne mya mikrí yitonyá."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "πολλοί άνθρωποι",
+     "en": "many people",
+     "tr": "polí ánthropi"
+    },
+    {
+     "x": "η πολυκατοικία",
+     "en": "block of flats",
+     "tr": "i polikatikía"
+    },
+    {
+     "x": "συνήθως",
+     "en": "usually",
+     "tr": "siníthos"
+    },
+    {
+     "x": "κάθε",
+     "en": "every",
+     "tr": "káthe"
+    },
+    {
+     "x": "το δεύτερο σαλόνι",
+     "en": "the second living room",
+     "tr": "to dhéftero salóni"
+    },
+    {
+     "x": "του σπιτιού",
+     "en": "of the home",
+     "tr": "tou spityoú"
+    },
+    {
+     "x": "ο γείτονας",
+     "en": "neighbour",
+     "tr": "o yítonas"
+    },
+    {
+     "x": "πάντα",
+     "en": "always",
+     "tr": "pánda"
+    },
+    {
+     "x": "από τον πρώτο όροφο",
+     "en": "from the first floor",
+     "tr": "apó ton próto órofo"
+    },
+    {
+     "x": "η γειτόνισσα",
+     "en": "neighbour (a woman)",
+     "tr": "i yitónisa"
+    },
+    {
+     "x": "από τον πέμπτο",
+     "en": "from the fifth (floor)",
+     "tr": "apó ton pémpto"
+    },
+    {
+     "x": "κάτω",
+     "en": "down, downstairs",
+     "tr": "káto"
+    },
+    {
+     "x": "απέναντι",
+     "en": "across the street, opposite",
+     "tr": "apénandi"
+    },
+    {
+     "x": "κάθε πρωί",
+     "en": "every morning",
+     "tr": "káthe proí"
+    },
+    {
+     "x": "στη σκάλα",
+     "en": "on the stairs",
+     "tr": "sti skála"
+    },
+    {
+     "x": "μόνο",
+     "en": "only, just",
+     "tr": "móno"
+    },
+    {
+     "x": "η γειτονιά",
+     "en": "neighbourhood",
+     "tr": "i yitonyá"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does every flat have, the article says?",
+     "options": [
+      "a big kitchen",
+      "a balcony",
+      "two bathrooms"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do people do on the balcony?",
+     "options": [
+      "sleep and work",
+      "cook and paint",
+      "eat, drink coffee and talk"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What can you buy at the kiosk?",
+     "options": [
+      "a newspaper, water or a metro ticket",
+      "bread and cheese",
+      "coffee and sweets"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is across the street? Answer in Greek.",
+     "accept": [
+      "φούρνος",
+      "ένας φούρνος",
+      "ο φούρνος",
+      "ένας φούρνος, με ζεστό ψωμί"
+     ]
+    },
+    {
+     "q": "What does the woman from the fifth floor know?",
+     "options": [
+      "what you’re cooking",
+      "where you work",
+      "how old you are"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is a block of flats, in the end?",
+     "options": [
+      "an old house",
+      "a small neighbourhood",
+      "a big shop"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-04-h1",
+   "title": "Two voice messages",
+   "band": "A1",
+   "kind": "messages",
+   "speakersNote": "Eleni leaves a message for Daniel, then Daniel for Marina",
+   "paras": [
+    [
+     {
+      "x": "Καλημέρα, Ντάνιελ, η Ελένη είμαι.",
+      "en": "Good morning, Daniel, it’s Eleni.",
+      "s": "Ελένη",
+      "tr": "Kaliméra, Dányel, i Eléni íme."
+     },
+     {
+      "x": "Τρία πράγματα για το διαμέρισμα.",
+      "en": "Three things about the flat.",
+      "s": "Ελένη",
+      "tr": "Tría prághmata ya to dhiamérizma."
+     },
+     {
+      "x": "Το ψυγείο είναι παλιό, αλλά δουλεύει καλά.",
+      "en": "The fridge is old, but it works well.",
+      "s": "Ελένη",
+      "tr": "To psiyío íne palyó, alá dhoulévi kalá."
+     },
+     {
+      "x": "Η κουζίνα είναι καινούργια και πολύ καλή.",
+      "en": "The cooker is new and very good.",
+      "s": "Ελένη",
+      "tr": "I kouzína íne kenoúrya ke polí kalí."
+     },
+     {
+      "x": "Η μπαλκονόπορτα είναι παλιά και δεν κλείνει καλά.",
+      "en": "The balcony door is old and doesn’t close well.",
+      "s": "Ελένη",
+      "tr": "I balkonóporta íne palyá ke dhen klíni kalá."
+     },
+     {
+      "x": "Αύριο το πρωί έρχεται ένας μάστορας.",
+      "en": "A repairman is coming tomorrow morning.",
+      "s": "Ελένη",
+      "tr": "Ávrio to proí érhete énas mástoras."
+     },
+     {
+      "x": "Γεια σας!",
+      "en": "Goodbye!",
+      "s": "Ελένη",
+      "tr": "Ya sas!"
+     }
+    ],
+    [
+     {
+      "x": "Γεια σου, Μαρίνα, ο Ντάνιελ είμαι.",
+      "en": "Hi, Marina, it’s Daniel.",
+      "s": "Ντάνιελ",
+      "tr": "Ya sou, Marína, o Dányel íme."
+     },
+     {
+      "x": "Ο φούρνος απέναντι είναι κλειστός.",
+      "en": "The bakery opposite is closed.",
+      "s": "Ντάνιελ",
+      "tr": "O foúrnos apénandi íne klistós."
+     },
+     {
+      "x": "Υπάρχει κι άλλος φούρνος εδώ; Πού;",
+      "en": "Is there another bakery round here? Where?",
+      "s": "Ντάνιελ",
+      "tr": "Ipárhi ki álos foúrnos edhó? Poú?"
+     },
+     {
+      "x": "Πεινάω και δεν έχω ψωμί.",
+      "en": "I’m hungry and I have no bread.",
+      "s": "Ντάνιελ",
+      "tr": "Pináo ke dhen ékho psomí."
+     },
+     {
+      "x": "Και κάτι ακόμα: μιλάνε αγγλικά εκεί;",
+      "en": "And one more thing: do they speak English there?",
+      "s": "Ντάνιελ",
+      "tr": "Ke káti akóma: miláne angliká ekí?"
+     },
+     {
+      "x": "Ευχαριστώ!",
+      "en": "Thanks!",
+      "s": "Ντάνιελ",
+      "tr": "Efkharistó!"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "η Ελένη είμαι",
+     "en": "it’s Eleni (on the phone)",
+     "tr": "i Eléni íme"
+    },
+    {
+     "x": "τα πράγματα",
+     "en": "things",
+     "tr": "ta prághmata"
+    },
+    {
+     "x": "η μπαλκονόπορτα",
+     "en": "balcony door",
+     "tr": "i balkonóporta"
+    },
+    {
+     "x": "δεν κλείνει",
+     "en": "doesn’t close",
+     "tr": "dhen klíni"
+    },
+    {
+     "x": "αύριο το πρωί",
+     "en": "tomorrow morning",
+     "tr": "ávrio to proí"
+    },
+    {
+     "x": "έρχεται",
+     "en": "is coming",
+     "tr": "érhete"
+    },
+    {
+     "x": "ο μάστορας",
+     "en": "repairman, workman",
+     "tr": "o mástoras"
+    },
+    {
+     "x": "απέναντι",
+     "en": "opposite, across the street",
+     "tr": "apénandi"
+    },
+    {
+     "x": "κλειστός",
+     "en": "closed",
+     "tr": "klistós"
+    },
+    {
+     "x": "κι άλλος",
+     "en": "another",
+     "tr": "ki álos"
+    },
+    {
+     "x": "κάτι ακόμα",
+     "en": "one more thing",
+     "tr": "káti akóma"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which is old, Eleni says?",
+     "options": [
+      "the fridge",
+      "the cooker",
+      "the bed"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which is new?",
+     "options": [
+      "the fridge",
+      "the balcony door",
+      "the cooker"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is wrong with the balcony door?",
+     "options": [
+      "It is new.",
+      "It doesn’t close well.",
+      "It won’t open."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who is coming tomorrow morning?",
+     "options": [
+      "Marina",
+      "a repairman",
+      "Stelios"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is wrong with the bakery opposite?",
+     "options": [
+      "It’s expensive.",
+      "It’s closed.",
+      "It has no bread."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Daniel want to know?",
+     "options": [
+      "if there’s another bakery nearby",
+      "where the kiosk is",
+      "when the market is"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why?",
+     "options": [
+      "He’s thirsty.",
+      "He’s hungry and has no bread.",
+      "He has no milk."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What else does Daniel ask?",
+     "options": [
+      "if Stelios is at the kiosk",
+      "if the bread is cheap",
+      "if they speak English there"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-04-d1",
+   "title": "In the flat",
+   "lines": [
+    {
+     "x": "Η Μαρίνα μιλάει λίγο αγγλικά.",
+     "en": "Marina speaks a little English.",
+     "tr": "I Marína milái lígho angliká."
+    },
+    {
+     "x": "Υπάρχει φούρνος εδώ;",
+     "en": "Is there a bakery here?",
+     "tr": "Ipárhi foúrnos edhó?"
+    },
+    {
+     "x": "Πεινάω και διψάω πολύ.",
+     "en": "I’m very hungry and thirsty.",
+     "tr": "Pináo ke dhipsáo polí.",
+     "s": "Ντάνιελ"
+    },
+    {
+     "x": "Η μικρή κουζίνα είναι καθαρή.",
+     "en": "The small kitchen is clean.",
+     "tr": "I mikrí kouzína íne katharí."
+    },
+    {
+     "x": "Ο Άρης ξυπνάει και πεινάει.",
+     "en": "Aris wakes up and is hungry.",
+     "tr": "O Áris ksipnái ke pinái."
+    },
+    {
+     "x": "Το τετράδιό μου είναι στο συρτάρι.",
+     "en": "My notebook is in the drawer.",
+     "tr": "To tetrádhió mou íne sto sirtári.",
+     "s": "Ντάνιελ"
+    },
+    {
+     "x": "Η Ελένη γελάει και βοηθάει τον Ντάνιελ.",
+     "en": "Eleni laughs and helps Daniel.",
+     "tr": "I Eléni yelái ke voithái ton Dányel."
+    },
+    {
+     "x": "Το διαμέρισμά σου είναι πολύ ωραίο.",
+     "en": "Your flat is very nice.",
+     "tr": "To dhiamérizmá sou íne polí oréo.",
+     "s": "Μαρίνα"
+    },
+    {
+     "x": "Η κρεβατοκάμαρα είναι μεγάλη και ζεστή.",
+     "en": "The bedroom is big and warm.",
+     "tr": "I krevatokámara íne megháli ke zestí."
+    },
+    {
+     "x": "Ο Άρης πάει στον φούρνο.",
+     "en": "Aris is going to the bakery.",
+     "tr": "O Áris pái ston foúrno."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-04-tr1",
+   "title": "Daniel’s flat",
+   "intro": "Daniel tells a friend about his flat.",
+   "lines": [
+    {
+     "en": "My flat is small, but it’s very nice.",
+     "x": "Το διαμέρισμά μου είναι μικρό, αλλά είναι πολύ ωραίο.",
+     "alts": [
+      "Το διαμέρισμά μου είναι μικρό, αλλά πολύ ωραίο.",
+      "Το διαμέρισμά μου είναι μικρό αλλά πολύ ωραίο.",
+      "Το διαμέρισμά μου είναι μικρό αλλά είναι πολύ ωραίο."
+     ],
+     "tr": "To dhiamérizmá mou íne mikró, alá íne polí oréo."
+    },
+    {
+     "en": "It has a bedroom, a living room, a kitchen and a bathroom.",
+     "x": "Έχει μια κρεβατοκάμαρα, ένα σαλόνι, μια κουζίνα και ένα μπάνιο.",
+     "alts": [
+      "Έχει κρεβατοκάμαρα, σαλόνι, κουζίνα και μπάνιο.",
+      "Υπάρχει μια κρεβατοκάμαρα, ένα σαλόνι, μια κουζίνα και ένα μπάνιο.",
+      "Το διαμέρισμα έχει μια κρεβατοκάμαρα, ένα σαλόνι, μια κουζίνα και ένα μπάνιο.",
+      "Έχει μία κρεβατοκάμαρα, ένα σαλόνι, μία κουζίνα και ένα μπάνιο.",
+      "Υπάρχει μία κρεβατοκάμαρα, ένα σαλόνι, μία κουζίνα και ένα μπάνιο.",
+      "Το διαμέρισμα έχει μία κρεβατοκάμαρα, ένα σαλόνι, μία κουζίνα και ένα μπάνιο."
+     ],
+     "tr": "Éhi mya krevatokámara, éna salóni, mya kouzína ke éna bányo."
+    },
+    {
+     "en": "The bedroom is big and warm, but the bathroom is small.",
+     "x": "Η κρεβατοκάμαρα είναι μεγάλη και ζεστή, αλλά το μπάνιο είναι μικρό.",
+     "alts": [
+      "Η κρεβατοκάμαρα είναι μεγάλη και ζεστή, αλλά το μπάνιο μικρό.",
+      "Η κρεβατοκάμαρα είναι μεγάλη και ζεστή αλλά το μπάνιο είναι μικρό."
+     ],
+     "tr": "I krevatokámara íne megháli ke zestí, alá to bányo íne mikró."
+    },
+    {
+     "en": "There’s an old table in the kitchen.",
+     "x": "Στην κουζίνα υπάρχει ένα παλιό τραπέζι.",
+     "alts": [
+      "Υπάρχει ένα παλιό τραπέζι στην κουζίνα.",
+      "Στην κουζίνα έχει ένα παλιό τραπέζι.",
+      "Έχει ένα παλιό τραπέζι στην κουζίνα."
+     ],
+     "tr": "Stin kouzína ipárhi éna palyó trapézi."
+    },
+    {
+     "en": "There’s still an old notebook in the drawer.",
+     "x": "Στο συρτάρι υπάρχει ακόμα ένα παλιό τετράδιο.",
+     "alts": [
+      "Υπάρχει ακόμα ένα παλιό τετράδιο στο συρτάρι.",
+      "Στο συρτάρι υπάρχει ένα παλιό τετράδιο ακόμα.",
+      "Στο συρτάρι είναι ακόμα ένα παλιό τετράδιο.",
+      "Στο συρτάρι υπάρχει ακόμη ένα παλιό τετράδιο.",
+      "Υπάρχει ακόμη ένα παλιό τετράδιο στο συρτάρι.",
+      "Στο συρτάρι υπάρχει ένα παλιό τετράδιο ακόμη.",
+      "Στο συρτάρι είναι ακόμη ένα παλιό τετράδιο."
+     ],
+     "tr": "Sto sirtári ipárhi akóma éna palyó tetrádhio."
+    },
+    {
+     "en": "The balcony is lovely: I draw there.",
+     "x": "Το μπαλκόνι είναι ωραίο: εκεί ζωγραφίζω.",
+     "alts": [
+      "Το μπαλκόνι είναι ωραίο. Εκεί ζωγραφίζω.",
+      "Το μπαλκόνι είναι ωραίο: ζωγραφίζω εκεί.",
+      "Το μπαλκόνι είναι ωραίο. Ζωγραφίζω εκεί.",
+      "Το μπαλκόνι είναι ωραίο, εκεί ζωγραφίζω.",
+      "Το μπαλκόνι είναι ωραίο, ζωγραφίζω εκεί."
+     ],
+     "tr": "To balkóni íne oréo: ekí zoghrafízo."
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-04-b1",
+   "title": "Eleni’s note for the new tenant",
+   "sents": [
+    {
+     "x": "Καλώς ήρθατε στο διαμέρισμα!",
+     "en": "Welcome to the flat!",
+     "s": "Ελένη",
+     "tr": "Kalós írthate sto dhiamérizma!"
+    },
+    {
+     "x": "Το κρεβάτι είναι καινούργιο και πολύ καλό.",
+     "en": "The bed is new and very good.",
+     "s": "Ελένη",
+     "tr": "To kreváti íne kenoúryo ke polí kaló."
+    },
+    {
+     "x": "Το μπάνιο είναι μικρό, αλλά καθαρό.",
+     "en": "The bathroom is small, but clean.",
+     "s": "Ελένη",
+     "tr": "To bányo íne mikró, alá katharó."
+    },
+    {
+     "x": "Στο ψυγείο υπάρχει γάλα και νερό.",
+     "en": "There’s milk and water in the fridge.",
+     "s": "Ελένη",
+     "tr": "Sto psiyío ipárhi ghála ke neró."
+    },
+    {
+     "x": "Υπάρχει φούρνος και περίπτερο εδώ, στον δρόμο.",
+     "en": "There’s a bakery and a kiosk here, in the street.",
+     "s": "Ελένη",
+     "tr": "Ipárhi foúrnos ke períptero edhó, ston dhrómo."
+    },
+    {
+     "x": "Ο φούρνος έχει πολύ καλό ψωμί.",
+     "en": "The bakery has very good bread.",
+     "s": "Ελένη",
+     "tr": "O foúrnos éhi polí kaló psomí."
+    },
+    {
+     "x": "Μένω στον τρίτο όροφο.",
+     "en": "I live on the third floor.",
+     "s": "Ελένη",
+     "tr": "Méno ston tríto órofo."
+    },
+    {
+     "x": "Καλή διαμονή! Ελένη",
+     "en": "Enjoy your stay! Eleni",
+     "s": "Ελένη",
+     "tr": "Kalí dhiamoní! Eléni"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-04-sc1",
+   "title": "At the neighbour’s door",
+   "brief": "Your cooker doesn’t work and you’re hungry. You ring an older neighbour’s bell. Use εσείς.",
+   "turns": [
+    {
+     "npc": "Καλησπέρα! Ναι;",
+     "npcEn": "Good evening! Yes?",
+     "intent": "Say good evening, sorry, and that your cooker doesn’t work.",
+     "accept": [
+      "Καλησπέρα σας! Συγγνώμη, η κουζίνα μου δεν δουλεύει.",
+      "Καλησπέρα. Συγγνώμη, η κουζίνα δεν δουλεύει.",
+      "Καλησπέρα σας. Συγγνώμη, αλλά η κουζίνα μου δεν δουλεύει."
+     ],
+     "require": [
+      {
+       "label": "good evening",
+       "type": "contains",
+       "any": [
+        "καλησπέρα",
+        "γεια σας"
+       ]
+      },
+      {
+       "label": "the cooker (κουζίνα)",
+       "type": "contains",
+       "any": [
+        "κουζίνα"
+       ]
+      },
+      {
+       "label": "doesn’t work (δεν δουλεύει)",
+       "type": "contains",
+       "any": [
+        "δεν δουλεύει"
+       ]
+      }
+     ],
+     "tr": "Kalispéra! Ne?"
+    },
+    {
+     "npc": "Α, κρίμα! Πεινάτε;",
+     "npcEn": "Oh, what a pity! Are you hungry?",
+     "intent": "Say yes, you’re very hungry.",
+     "accept": [
+      "Ναι, πεινάω πολύ.",
+      "Ναι, πεινάω.",
+      "Ναι, πολύ. Πεινάω πολύ!"
+     ],
+     "require": [
+      {
+       "label": "hungry (πεινάω)",
+       "type": "contains",
+       "any": [
+        "πεινάω",
+        "πεινώ"
+       ]
+      }
+     ],
+     "tr": "A, kríma! Pináte?"
+    },
+    {
+     "npc": "Μιλάτε ελληνικά;",
+     "npcEn": "Do you speak Greek?",
+     "intent": "Say you speak a little Greek.",
+     "accept": [
+      "Ναι, μιλάω λίγο ελληνικά.",
+      "Μιλάω λίγο ελληνικά.",
+      "Λίγο. Μιλάω λίγο ελληνικά."
+     ],
+     "require": [
+      {
+       "label": "a little (λίγο)",
+       "type": "contains",
+       "any": [
+        "λίγο"
+       ]
+      }
+     ],
+     "tr": "Miláte eliniká?"
+    },
+    {
+     "npc": "Ωραία! Λοιπόν, τι θέλετε;",
+     "npcEn": "Lovely! So, what would you like?",
+     "intent": "Ask if there is a bakery here.",
+     "accept": [
+      "Υπάρχει φούρνος εδώ;",
+      "Συγγνώμη, υπάρχει φούρνος εδώ;",
+      "Υπάρχει ένας φούρνος εδώ;"
+     ],
+     "require": [
+      {
+       "label": "υπάρχει",
+       "type": "contains",
+       "any": [
+        "υπάρχει"
+       ]
+      },
+      {
+       "label": "a bakery (φούρνος)",
+       "type": "contains",
+       "any": [
+        "φούρνος"
+       ]
+      }
+     ],
+     "tr": "Oréa! Lipón, ti thélete?"
+    },
+    {
+     "npc": "Ναι, βέβαια. Ο φούρνος είναι εκεί, απέναντι. Έχει ψωμί και τυρόπιτα.",
+     "npcEn": "Yes, of course. The bakery is there, across the street. It has bread and cheese pie.",
+     "intent": "Say thank you and ask if it is expensive.",
+     "accept": [
+      "Ευχαριστώ! Είναι ακριβός;",
+      "Ευχαριστώ πολύ. Είναι ακριβός ο φούρνος;",
+      "Ευχαριστώ. Ο φούρνος είναι ακριβός;"
+     ],
+     "require": [
+      {
+       "label": "thank you",
+       "type": "contains",
+       "any": [
+        "ευχαριστώ"
+       ]
+      },
+      {
+       "label": "expensive, masculine (ακριβός)",
+       "type": "contains",
+       "any": [
+        "ακριβός"
+       ]
+      }
+     ],
+     "tr": "Ne, vévea. O foúrnos íne ekí, apénandi. Éhi psomí ke tirópita."
+    },
+    {
+     "npc": "Όχι, είναι φτηνός, και το ψωμί είναι πολύ καλό. Καλή όρεξη!",
+     "npcEn": "No, it’s cheap, and the bread is very good. Enjoy your meal!",
+     "intent": "Thank her and say goodbye (polite).",
+     "accept": [
+      "Ευχαριστώ πολύ! Γεια σας!",
+      "Ευχαριστώ! Καληνύχτα σας!",
+      "Ευχαριστώ πολύ. Καλησπέρα σας!"
+     ],
+     "require": [
+      {
+       "label": "thank you",
+       "type": "contains",
+       "any": [
+        "ευχαριστώ"
+       ]
+      },
+      {
+       "label": "goodbye, polite",
+       "type": "contains",
+       "any": [
+        "γεια σας",
+        "καληνύχτα",
+        "καλησπέρα"
+       ]
+      }
+     ],
+     "tr": "Óhi, íne ftinós, ke to psomí íne polí kaló. Kalí óreksi!"
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-04-k1",
+   "title": "Your home",
+   "brief": "The examiner asks about your home and languages, in εσείς. Answer each question in a sentence or two, then talk about your home in six to eight sentences. Last, ask two questions.",
+   "prompts": [
+    {
+     "x": "Μένετε σε σπίτι ή σε διαμέρισμα;",
+     "en": "Do you live in a house or a flat?",
+     "hints": [
+      "Μένω σε ...",
+      "σπίτι, διαμέρισμα"
+     ],
+     "model": [
+      {
+       "x": "Μένω σε διαμέρισμα, στο Λονδίνο.",
+       "en": "I live in a flat, in London.",
+       "tr": "Méno se dhiamérizma, sto Londhíno."
+      }
+     ],
+     "tr": "Ménete se spíti í se dhiamérizma?"
+    },
+    {
+     "x": "Είναι μεγάλο;",
+     "en": "Is it big?",
+     "hints": [
+      "Είναι μεγάλο ...",
+      "Όχι, είναι μικρό ..."
+     ],
+     "model": [
+      {
+       "x": "Όχι, είναι μικρό, αλλά είναι ωραίο.",
+       "en": "No, it’s small, but it’s nice.",
+       "tr": "Óhi, íne mikró, alá íne oréo."
+      }
+     ],
+     "tr": "Íne meghálo?"
+    },
+    {
+     "x": "Μιλάτε ελληνικά;",
+     "en": "Do you speak Greek?",
+     "hints": [
+      "Μιλάω λίγο ...",
+      "Μιλάω καλά ..."
+     ],
+     "model": [
+      {
+       "x": "Μιλάω λίγο ελληνικά.",
+       "en": "I speak a little Greek.",
+       "tr": "Miláo lígho eliniká."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ναι, λίγο. Μιλάω αγγλικά και λίγο ελληνικά.",
+       "en": "Yes, a little. I speak English and a little Greek.",
+       "tr": "Ne, lígho. Miláo angliká ke lígho eliniká."
+      }
+     ],
+     "tr": "Miláte eliniká?"
+    },
+    {
+     "x": "Πεινάτε τώρα;",
+     "en": "Are you hungry now?",
+     "hints": [
+      "Ναι, πεινάω ...",
+      "Όχι, δεν πεινάω ..."
+     ],
+     "model": [
+      {
+       "x": "Ναι, πεινάω λίγο.",
+       "en": "Yes, I’m a little hungry.",
+       "tr": "Ne, pináo lígho."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Όχι, δεν πεινάω, αλλά διψάω.",
+       "en": "No, I’m not hungry, but I’m thirsty.",
+       "tr": "Óhi, dhen pináo, alá dhipsáo."
+      }
+     ],
+     "tr": "Pináte tóra?"
+    },
+    {
+     "x": "Μιλήστε μας για το σπίτι σας.",
+     "en": "Tell us about your home.",
+     "hints": [
+      "Μένω σε ...",
+      "Είναι μικρό, μεγάλο ...",
+      "Έχει ...",
+      "Η κουζίνα είναι ...",
+      "Στο σαλόνι υπάρχει ...",
+      "Δεν υπάρχει ..."
+     ],
+     "model": [
+      {
+       "x": "Μένω σε ένα διαμέρισμα στο Λονδίνο.",
+       "en": "I live in a flat in London.",
+       "tr": "Méno se éna dhiamérizma sto Londhíno."
+      },
+      {
+       "x": "Το διαμέρισμά μου είναι μικρό, αλλά είναι ωραίο.",
+       "en": "My flat is small, but it’s nice.",
+       "tr": "To dhiamérizmá mou íne mikró, alá íne oréo."
+      },
+      {
+       "x": "Έχει μια κρεβατοκάμαρα, ένα σαλόνι, μια κουζίνα και ένα μπάνιο.",
+       "en": "It has a bedroom, a living room, a kitchen and a bathroom.",
+       "tr": "Éhi mya krevatokámara, éna salóni, mya kouzína ke éna bányo."
+      },
+      {
+       "x": "Η κρεβατοκάμαρα είναι μικρή και ζεστή.",
+       "en": "The bedroom is small and warm.",
+       "tr": "I krevatokámara íne mikrí ke zestí."
+      },
+      {
+       "x": "Η κουζίνα είναι παλιά, αλλά το ψυγείο είναι καινούργιο.",
+       "en": "The kitchen is old, but the fridge is new.",
+       "tr": "I kouzína íne palyá, alá to psiyío íne kenoúryo."
+      },
+      {
+       "x": "Στο σαλόνι υπάρχει ένα μεγάλο τραπέζι.",
+       "en": "There’s a big table in the living room.",
+       "tr": "Sto salóni ipárhi éna meghálo trapézi."
+      },
+      {
+       "x": "Δεν υπάρχει μπαλκόνι.",
+       "en": "There’s no balcony.",
+       "tr": "Dhen ipárhi balkóni."
+      }
+     ],
+     "tr": "Milíste mas ya to spíti sas."
+    },
+    {
+     "role": "ask",
+     "en": "Ask an older neighbour if she speaks English.",
+     "hints": [
+      "Μιλάτε ...;"
+     ],
+     "model": [
+      {
+       "x": "Μιλάτε αγγλικά;",
+       "en": "Do you speak English?",
+       "tr": "Miláte angliká?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend where he is going.",
+     "hints": [
+      "Πού ...;"
+     ],
+     "model": [
+      {
+       "x": "Πού πας;",
+       "en": "Where are you going?",
+       "tr": "Poú pas?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-04-w1",
+   "title": "A note on the fridge",
+   "prompt": "Write a note of about 50 words to your flatmate (εσύ): what there is and isn’t in the fridge, and what to buy.",
+   "minWords": 35,
+   "maxWords": 80,
+   "plan": [
+    "Γεια σου and your flatmate’s name",
+    "What there is in the fridge: Στο ψυγείο υπάρχει ...",
+    "What there isn’t: Δεν υπάρχει ...",
+    "What to buy, and where: Πας στον φούρνο; Αγοράζεις ...;",
+    "Ευχαριστώ and your name"
+   ],
+   "checks": [
+    {
+     "label": "At least 35 words",
+     "type": "minWords",
+     "n": 35
+    },
+    {
+     "label": "the fridge (ψυγείο)",
+     "type": "contains",
+     "any": [
+      "ψυγείο"
+     ]
+    },
+    {
+     "label": "what there is (υπάρχει)",
+     "type": "contains",
+     "any": [
+      "υπάρχει"
+     ]
+    },
+    {
+     "label": "what there isn’t (δεν υπάρχει, δεν έχουμε)",
+     "type": "contains",
+     "any": [
+      "δεν υπάρχει",
+      "δεν έχουμε",
+      "δεν έχει"
+     ]
+    },
+    {
+     "label": "what to buy (αγοράζεις, παίρνεις)",
+     "type": "contains",
+     "any": [
+      "αγοράζεις",
+      "παίρνεις",
+      "αγοράζουμε",
+      "αγοράζω",
+      "αγόρασε",
+      "πάρε"
+     ]
+    }
+   ],
+   "model": "Γεια σου, Γιώργο! Στο ψυγείο υπάρχει γάλα, τυρί και ένα λεμόνι. Δεν υπάρχει ψωμί και δεν υπάρχει νερό. Πας στη λαϊκή αύριο; Αγοράζεις ένα κιλό ντομάτες και ένα κιλό πατάτες; Και στον φούρνο παίρνεις ένα ψωμί; Εγώ αγοράζω νερό στο περίπτερο. Ευχαριστώ! Σαμ"
+  },
+  {
+   "id": "a1-04-w2",
+   "title": "My new flat",
+   "prompt": "Write a message of about 60 words to a friend (εσύ) about your new flat: the rooms, what is big or small, and what is old or new. At the end, ask about your friend’s home.",
+   "minWords": 45,
+   "maxWords": 90,
+   "plan": [
+    "Γεια σου and your friend’s name",
+    "Where your flat is, and big or small",
+    "The rooms: Έχει ...",
+    "What is old and what is new",
+    "A question: Πώς είναι το σπίτι σου;"
+   ],
+   "checks": [
+    {
+     "label": "At least 45 words",
+     "type": "minWords",
+     "n": 45
+    },
+    {
+     "label": "hello to a friend (γεια σου)",
+     "type": "contains",
+     "any": [
+      "γεια σου"
+     ]
+    },
+    {
+     "label": "a room (δωμάτιο, κρεβατοκάμαρα, σαλόνι, μπάνιο ...)",
+     "type": "contains",
+     "any": [
+      "δωμάτιο",
+      "κρεβατοκάμαρα",
+      "σαλόνι",
+      "μπάνιο",
+      "κουζίνα"
+     ]
+    },
+    {
+     "label": "big or small",
+     "type": "contains",
+     "any": [
+      "μεγάλο",
+      "μεγάλη",
+      "μεγάλος",
+      "μικρό",
+      "μικρή",
+      "μικρός"
+     ]
+    },
+    {
+     "label": "old or new",
+     "type": "contains",
+     "any": [
+      "παλιό",
+      "παλιά",
+      "παλιός",
+      "καινούργιο",
+      "καινούργια",
+      "καινούργιος",
+      "καινούριο",
+      "καινούρια",
+      "καινούριος"
+     ]
+    },
+    {
+     "label": "a question for your friend (σου, εσύ)",
+     "type": "contains",
+     "any": [
+      "σου",
+      "εσύ",
+      "έχεις",
+      "μένεις"
+     ]
+    }
+   ],
+   "model": "Γεια σου, Χρήστο! Τι κάνεις; Μένω τώρα σε ένα καινούργιο διαμέρισμα στον Πειραιά. Είναι μικρό, αλλά πολύ ωραίο. Έχει μια κρεβατοκάμαρα, ένα σαλόνι, μια κουζίνα και ένα μπάνιο. Η κρεβατοκάμαρα είναι μικρή, αλλά το σαλόνι είναι μεγάλο. Η κουζίνα είναι παλιά και το ψυγείο δεν δουλεύει! Το μπάνιο είναι καινούργιο και καθαρό. Υπάρχει και ένα μικρό μπαλκόνι. Κι εσύ; Πώς είναι το σπίτι σου; Φιλιά, Μπεν"
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "lesson": "a1-04-l1",
+   "q": "Ο Ντάνιελ ___ λίγο ελληνικά. (O Dányel ___ lígho eliniká.)",
+   "en": "Daniel speaks a little Greek.",
+   "options": [
+    "μιλάς (milás)",
+    "μιλάει (milái)",
+    "μιλάνε (miláne)"
+   ],
+   "answer": 1,
+   "why": "Ο Ντάνιελ, he: μιλάει."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-04-l1",
+   "q": "Πού ___; Στη λαϊκή. (πάω)",
+   "x": "πας",
+   "en": "Where are you going? (friend) To the street market. (Poú ___? Sti laïkí.)",
+   "why": "A friend: πας.",
+   "tr": "Poú pas? Sti laïkí."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-04-l1",
+   "en": "We’re hungry.",
+   "x": "Πεινάμε.",
+   "alts": [
+    "Εμείς πεινάμε."
+   ],
+   "tr": "Pináme."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-04-l1",
+   "x": "Δεν διψάω, ευχαριστώ.",
+   "q": "(Dhen dhipsáo, efkharistó.) What does the speaker say?",
+   "options": [
+    "I’m not thirsty, thank you.",
+    "I’m not hungry, thank you.",
+    "I don’t speak Greek, thank you."
+   ],
+   "answer": 0,
+   "why": "διψάω = I’m thirsty.",
+   "tr": "Dhen dhipsáo, efkharistó."
+  },
+  {
+   "kind": "fix",
+   "lesson": "a1-04-l1",
+   "bad": "Ο Ντάνιελ ξεχνάω την ώρα.",
+   "x": "Ο Ντάνιελ ξεχνάει την ώρα.",
+   "en": "Daniel forgets the time.",
+   "why": "he: ξεχνάει.",
+   "tr": "O Dányel ksekhnái tin óra."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-04-l1",
+   "q": "Η Μαρίνα ___ τον Ντάνιελ. (βοηθάω)",
+   "x": "βοηθάει",
+   "en": "Marina helps Daniel. (I Marína ___ ton Dányel.)",
+   "why": "she: βοηθάει.",
+   "tr": "I Marína voithái ton Dányel."
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-04-l1",
+   "en": "Aris asks and Eleni answers.",
+   "x": "Ο Άρης ρωτάει και η Ελένη απαντάει.",
+   "tr": "O Áris rotái ke i Eléni apandái."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-04-l2",
+   "q": "Το τυρί είναι ___ ψυγείο. (To tirí íne ___ psiyío.)",
+   "en": "The cheese is in the fridge.",
+   "options": [
+    "στον (ston)",
+    "στο (sto)",
+    "στην (stin)"
+   ],
+   "answer": 1,
+   "why": "το ψυγείο: στο."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-04-l2",
+   "q": "Πάμε ___ μπαλκόνι;",
+   "x": "στο",
+   "en": "Shall we go out on the balcony? (Páme ___ balkóni?)",
+   "why": "το μπαλκόνι: στο.",
+   "tr": "Páme sto balkóni?"
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-04-l2",
+   "en": "Is there a fridge in the flat?",
+   "x": "Υπάρχει ψυγείο στο διαμέρισμα;",
+   "alts": [
+    "Στο διαμέρισμα υπάρχει ψυγείο;",
+    "Υπάρχει ένα ψυγείο στο διαμέρισμα;",
+    "Έχει ψυγείο το διαμέρισμα;",
+    "Το διαμέρισμα έχει ψυγείο;"
+   ],
+   "tr": "Ipárhi psiyío sto dhiamérizma?"
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-04-l2",
+   "x": "Δεν υπάρχει ψωμί.",
+   "q": "(Dhen ipárhi psomí.) What’s the problem?",
+   "options": [
+    "There’s no bakery.",
+    "The bread is old.",
+    "There’s no bread."
+   ],
+   "answer": 2,
+   "why": "Δεν υπάρχει ψωμί = there’s no bread.",
+   "tr": "Dhen ipárhi psomí."
+  },
+  {
+   "kind": "fix",
+   "lesson": "a1-04-l2",
+   "bad": "Μένω σε το Λονδίνο.",
+   "x": "Μένω στο Λονδίνο.",
+   "en": "I live in London.",
+   "why": "σε + το = στο.",
+   "tr": "Méno sto Londhíno."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-04-l2",
+   "q": "You’re looking for the bathroom in a friend’s flat. You ask:",
+   "options": [
+    "Πού είναι το μπάνιο; (Poú íne to bányo?)",
+    "Πού είναι το μπαλκόνι; (Poú íne to balkóni?)",
+    "Πού είναι η κουζίνα; (Poú íne i kouzína?)"
+   ],
+   "answer": 0,
+   "why": "το μπάνιο = the bathroom."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-04-l2",
+   "en": "The fridge doesn’t work.",
+   "x": "Το ψυγείο δεν δουλεύει.",
+   "tr": "To psiyío dhen dhoulévi."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-04-l3",
+   "q": "Η πόρτα είναι ___. (I pórta íne ___.)",
+   "en": "The door is new.",
+   "options": [
+    "καινούργιο (kenoúryo)",
+    "καινούργιος (kenoúryos)",
+    "καινούργια (kenoúrya)"
+   ],
+   "answer": 2,
+   "why": "η πόρτα: καινούργια."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-04-l3",
+   "q": "Ψάχνω έναν ___ χάρτη. (καλός)",
+   "x": "καλό",
+   "en": "I’m looking for a good map. (Psákhno énan ___ khárti.)",
+   "why": "An object, masculine: έναν καλό χάρτη.",
+   "tr": "Psákhno énan kaló khárti."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-04-l3",
+   "q": "Πού είναι το ___ μου; (notebook)",
+   "x": "τετράδιό",
+   "en": "Where’s my notebook? (Poú íne to ___ mou?)",
+   "why": "τετράδιο is stressed third from the end: a second accent before μου.",
+   "tr": "Poú íne to tetrádhió mou?"
+  },
+  {
+   "kind": "fix",
+   "lesson": "a1-04-l3",
+   "bad": "Το διαμέρισμα μου είναι ωραίο.",
+   "x": "Το διαμέρισμά μου είναι ωραίο.",
+   "en": "My flat is nice.",
+   "why": "διαμέρισμα is stressed third from the end: a second accent before μου.",
+   "tr": "To dhiamérizmá mou íne oréo."
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-04-l3",
+   "en": "Your room is big and warm. (friend)",
+   "x": "Το δωμάτιό σου είναι μεγάλο και ζεστό.",
+   "tr": "To dhomátió sou íne meghálo ke zestó."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-04-l3",
+   "en": "My bedroom is cold.",
+   "x": "Η κρεβατοκάμαρά μου είναι κρύα.",
+   "tr": "I krevatokámará mou íne kría."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-04-l3",
+   "x": "Το σπίτι σου είναι πολύ ωραίο!",
+   "q": "(To spíti sou íne polí oréo!) What does the speaker say?",
+   "options": [
+    "My house is lovely!",
+    "Your house is lovely!",
+    "The house is very old!"
+   ],
+   "answer": 1,
+   "why": "σου = your.",
+   "tr": "To spíti sou íne polí oréo!"
+  }
+ ]
+}
