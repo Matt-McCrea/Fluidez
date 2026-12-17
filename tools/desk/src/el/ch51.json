@@ -1,0 +1,4848 @@
+{
+ "id": "b2-03",
+ "band": "B2",
+ "n": 3,
+ "title": "If I had known",
+ "names": [
+  "Σάρα",
+  "Χιουζ",
+  "Κλειώ",
+  "Κλειώς",
+  "Αντωνίου",
+  "Βασίλης",
+  "Βασίλη",
+  "Στάθης",
+  "Στάθη",
+  "Αλίκη",
+  "Αλίκης",
+  "Μαρία",
+  "Μαρίας",
+  "Ευτέρπη",
+  "Ευτέρπης",
+  "Αικατερίνη",
+  "Αικατερίνης",
+  "Στέφανος",
+  "Στέφανου",
+  "Φωτεινή",
+  "Στράτος",
+  "Νεφέλη",
+  "Φοίβος",
+  "Φοίβου",
+  "Μάρκος",
+  "Βιτάλης",
+  "Ευαγγελίστρια",
+  "Ερμούπολη",
+  "Ερμούπολης",
+  "Μιαούλη",
+  "Μανώλης",
+  "Γιώργος",
+  "Δήμητρα",
+  "Δέσποινα",
+  "Ερμής",
+  "Σύρο",
+  "Σύρου",
+  "βρίκι",
+  "Βαπορίων",
+  "ωάέήίόύώϊϋΐΰ",
+  "ούσε",
+  "ούσαμε",
+  "ιί",
+  "ακάρι",
+  "γει",
+  "αά",
+  "ευχαριστ",
+  "ωώ",
+  "άα",
+  "έε",
+  "ήη",
+  "ίι",
+  "όο",
+  "ύυ",
+  "ώω",
+  "σουν",
+  "μασταν",
+  "χες",
+  "χαμε",
+  "ξερα",
+  "μπορο",
+  "μενα",
+  "σαμε",
+  "ακ"
+ ],
+ "goal": "Make unreal conditions about now and about the past, wish and regret with μακάρι να and ας, and talk about a decision that came too late and what could still be done.",
+ "canDo": [
+  "say what would happen if things were different now: Αν είχα χρόνο, θα ερχόμουν",
+  "say what would have happened if things had been different: Αν είχες έρθει, θα τον είχες δει",
+  "mix the two: Αν είχα σπουδάσει μουσική, τώρα θα ήμουν δασκάλα",
+  "wish and regret: Μακάρι να ήξερα. Μακάρι να είχα μείνει. Ας μου το είχε πει!",
+  "talk about a legal step a group of residents might take"
+ ],
+ "lessons": [
+  {
+   "id": "b2-03-l1",
+   "title": "If I had time: the unreal present",
+   "canDo": "say what would happen if things were different now, with αν + imperfect and θα + imperfect",
+   "intro": "An unreal condition (υποθετικός λόγος του μη πραγματικού) says what isn't true now and what would follow: αν + imperfect, then θα + imperfect. Also words for warnings, plans and nerve.",
+   "words": [
+    {
+     "x": "υποθετικός, υποθετική, υποθετικό",
+     "en": "hypothetical, conditional"
+    },
+    {
+     "x": "διαφορετικά",
+     "en": "otherwise; differently"
+    },
+    {
+     "x": "ειδάλλως (read)",
+     "en": "otherwise (formal)"
+    },
+    {
+     "x": "η προσδοκία",
+     "en": "expectation"
+    },
+    {
+     "x": "έγκαιρα",
+     "en": "in good time"
+    },
+    {
+     "x": "έγκαιρος, έγκαιρη, έγκαιρο",
+     "en": "timely"
+    },
+    {
+     "x": "η προειδοποίηση (οι προειδοποιήσεις)",
+     "en": "warning"
+    },
+    {
+     "x": "οργανώνω (οργάνωσα)",
+     "en": "I organise"
+    },
+    {
+     "x": "η οργάνωση (οι οργανώσεις)",
+     "en": "organisation"
+    },
+    {
+     "x": "αποτρέπω (απέτρεψα, θα αποτρέψω)",
+     "en": "I prevent, avert"
+    },
+    {
+     "x": "η τόλμη",
+     "en": "daring, nerve"
+    },
+    {
+     "x": "δειλός, δειλή, δειλό",
+     "en": "timid, cowardly"
+    },
+    {
+     "x": "ριψοκίνδυνος, ριψοκίνδυνη, ριψοκίνδυνο",
+     "en": "risky; reckless"
+    },
+    {
+     "x": "αναπόφευκτος, αναπόφευκτη, αναπόφευκτο",
+     "en": "unavoidable"
+    },
+    {
+     "x": "ανέφικτος, ανέφικτη, ανέφικτο",
+     "en": "unachievable"
+    },
+    {
+     "x": "αμετάκλητος, αμετάκλητη, αμετάκλητο",
+     "en": "irrevocable, final"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Form"
+    },
+    {
+     "t": "p",
+     "html": "<i>αν</i> + the imperfect, then <i>θα</i> + the imperfect: <i>Αν είχα χρόνο, θα ερχόμουν μαζί σας.</i> If I had time, I'd come with you (I haven't got time). Both halves use the imperfect you already make for the past."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Verb",
+      "αν + imperfect",
+      "θα + imperfect",
+      "English"
+     ],
+     "rows": [
+      [
+       "είμαι",
+       "αν ήμουν",
+       "θα ήμουν",
+       "if I were, I'd be"
+      ],
+      [
+       "έχω",
+       "αν είχα",
+       "θα είχα",
+       "if I had, I'd have"
+      ],
+      [
+       "ξέρω",
+       "αν ήξερα",
+       "θα ήξερα",
+       "if I knew, I'd know"
+      ],
+      [
+       "μπορώ",
+       "αν μπορούσα",
+       "θα μπορούσα",
+       "if I could, I could"
+      ],
+      [
+       "ζω",
+       "αν ζούσα",
+       "θα ζούσα",
+       "if I lived, I'd live"
+      ],
+      [
+       "μένω",
+       "αν έμενα",
+       "θα έμενα",
+       "if I stayed, I'd stay"
+      ],
+      [
+       "κάνω",
+       "αν έκανα",
+       "θα έκανα",
+       "if I did, I'd do"
+      ],
+      [
+       "μιλάω",
+       "αν μιλούσα",
+       "θα μιλούσα",
+       "if I spoke, I'd speak"
+      ],
+      [
+       "πηγαίνω",
+       "αν πήγαινα",
+       "θα πήγαινα",
+       "if I went, I'd go"
+      ],
+      [
+       "έρχομαι",
+       "αν ερχόμουν",
+       "θα ερχόμουν",
+       "if I came, I'd come"
+      ],
+      [
+       "θυμάμαι",
+       "αν θυμόμουν",
+       "θα θυμόμουν",
+       "if I remembered, I'd remember"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Real or unreal"
+    },
+    {
+     "t": "list",
+     "items": [
+      "it may come true: <i>αν</i> + the second stem, then <i>θα</i>: <i>Αν βρέξει, θα μείνουμε μέσα.</i> If it rains, we'll stay in (perhaps it will).",
+      "whenever it happens: present, then present: <i>Αν βρέχει, μένουμε μέσα.</i> If it rains, we stay in.",
+      "it isn't so: imperfect, then <i>θα</i> + imperfect: <i>Αν έβρεχε, θα μέναμε μέσα.</i> If it were raining, we'd stay in (it isn't)."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Order, commas and δεν"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Either half may come first. A comma after an <i>αν</i> half that comes first, none when it follows: <i>Αν ήξερα τον αρχιτέκτονα, θα του μιλούσα. Θα του μιλούσα αν ήξερα τον αρχιτέκτονα.</i>",
+      "<i>δεν</i> goes in either half: <i>Αν δεν ήταν τόσο αργά, θα σε έπαιρνα τηλέφωνο.</i> If it weren't so late, I'd ring you.",
+      "There's no <i>θα</i> in the <i>αν</i> half. <i>αν θα</i> means whether, after a verb like <i>ξέρω</i> or <i>ρωτάω</i>: <i>Δεν ξέρω αν θα έρθει.</i> I don't know whether he'll come."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Without αν"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Αν ήμουν στη θέση σου...</i> or just <i>Στη θέση σου...</i>: if I were you: <i>Στη θέση σου θα πήγαινα στη συνέλευση.</i>",
+      "<i>Τι θα έκανες αν...;</i> What would you do if...?",
+      "after a fact, <i>διαφορετικά</i> or <i>αλλιώς</i>, otherwise; in formal writing <i>ειδάλλως</i>: <i>Ευτυχώς ήρθες· διαφορετικά, θα έφευγα.</i> Luckily you came; otherwise I'd have left.",
+      "<i>θα</i> + imperfect alone is would, as in <i>θα ήθελα</i>: <i>Δεν θα τολμούσα.</i> I wouldn't dare."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In speech, the past too"
+    },
+    {
+     "t": "p",
+     "html": "People often use this same form about the past: <i>Αν το ήξερα, θα ερχόμουν</i> can mean if I had known, I would have come. Answers here accept it where the English is past. The written past form is in lesson 2."
+    },
+    {
+     "t": "h",
+     "text": "Plans, warnings and nerve"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>έγκαιρα</i>: in good time; <i>έγκαιρος</i>: timely: <i>μια έγκαιρη προειδοποίηση</i>, a warning in good time",
+      "<i>αποτρέπω</i>: I stop something bad from happening: <i>Η προειδοποίηση απέτρεψε μια καταστροφή.</i>",
+      "<i>οργανώνω</i>, <i>η οργάνωση</i>: organise, organisation; also a group of people: <i>μια οργάνωση κατοίκων</i>",
+      "<i>η τόλμη</i>: nerve, from <i>τολμάω</i>; someone without it is <i>δειλός</i>",
+      "<i>ριψοκίνδυνος</i>: of a plan, risky; of a person, reckless",
+      "<i>αναπόφευκτος</i>: it can't be avoided; <i>ανέφικτος</i>: it can't be done; <i>αμετάκλητος</i>: it can't be taken back",
+      "<i>υποθετικός</i>: <i>μια υποθετική ερώτηση</i>, a hypothetical question; <i>η προσδοκία</i>: expectation, often plural: <i>Είχαμε μεγάλες προσδοκίες.</i> We had high hopes."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Αν είχα χρόνο, θα ερχόμουν μαζί σας στη συνέλευση.",
+       "en": "If I had time, I'd come to the meeting with you."
+      },
+      {
+       "x": "Αν ήξερα τον αρχιτέκτονα, θα του μιλούσα.",
+       "en": "If I knew the architect, I'd talk to him."
+      },
+      {
+       "x": "Αν ήμουν στη θέση σου, θα οργάνωνα μια συνάντηση με τους κατοίκους.",
+       "en": "If I were you, I'd organise a meeting with the residents."
+      },
+      {
+       "x": "Αν ζούσε η γυναίκα μου, θα ήταν εδώ απόψε.",
+       "en": "If my wife were alive, she'd be here tonight."
+      },
+      {
+       "x": "Τι θα έκανες αν σου έδιναν δουλειά στην Αθήνα;",
+       "en": "What would you do if they gave you a job in Athens?"
+      },
+      {
+       "x": "Η απόφαση δεν είναι αμετάκλητη.",
+       "en": "The decision isn't final."
+      },
+      {
+       "x": "Μια έγκαιρη προειδοποίηση θα απέτρεπε πολλά προβλήματα.",
+       "en": "A warning in good time would prevent a lot of problems."
+      },
+      {
+       "x": "Με καλύτερη οργάνωση, το σχέδιο δεν θα ήταν ανέφικτο.",
+       "en": "With better organisation, the plan wouldn't be unachievable."
+      },
+      {
+       "x": "Δεν είμαι δειλή, αλλά αυτό το σχέδιο είναι πολύ ριψοκίνδυνο.",
+       "en": "I'm not timid, but this plan is too risky."
+      },
+      {
+       "x": "Αν είχα την τόλμη σου, θα μιλούσα κι εγώ στη συνέλευση.",
+       "en": "If I had your nerve, I'd speak at the meeting too."
+      },
+      {
+       "x": "Κάποιες αλλαγές είναι αναπόφευκτες.",
+       "en": "Some changes are unavoidable."
+      },
+      {
+       "x": "Ευτυχώς ήρθες έγκαιρα· διαφορετικά, θα έφευγα χωρίς εσένα.",
+       "en": "Luckily you came in good time; otherwise I'd have left without you."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Αν θα είχα χρόνο</i> is wrong: <i>Αν είχα χρόνο</i>.<br><i>Αν έχω χρόνο, θα ερχόμουν</i> is wrong: <i>Αν είχα χρόνο, θα ερχόμουν</i>, or <i>Αν έχω χρόνο, θα έρθω</i>."
+    }
+   ],
+   "rules": [
+    "Unreal now: αν + imperfect, θα + imperfect: Αν είχα χρόνο, θα ερχόμουν",
+    "No θα in the αν half: Αν ήξερα, never Αν θα ήξερα",
+    "Real: Αν βρέξει, θα μείνουμε μέσα. Unreal: Αν έβρεχε, θα μέναμε μέσα.",
+    "Without αν: Στη θέση σου θα...; after a fact: διαφορετικά, αλλιώς"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which form?",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Αν ___ χρόνο, θα ερχόμουν μαζί σας.",
+       "en": "If I had time, I'd come with you.",
+       "options": [
+        "θα είχα",
+        "είχα",
+        "έχω"
+       ],
+       "answer": 1,
+       "why": "No θα after αν; unreal now: αν + imperfect, είχα."
+      },
+      {
+       "q": "Αν ήξερα τον αρχιτέκτονα, ___.",
+       "en": "If I knew the architect, I'd talk to him.",
+       "options": [
+        "θα του μιλούσα",
+        "θα του μιλήσω",
+        "του μίλησα"
+       ],
+       "answer": 0,
+       "why": "Unreal now: θα + imperfect, θα μιλούσα."
+      },
+      {
+       "q": "Αν βρέξει αύριο, ___ στο σπίτι.",
+       "en": "If it rains tomorrow, we'll stay at home.",
+       "options": [
+        "θα μέναμε",
+        "μέναμε",
+        "θα μείνουμε"
+       ],
+       "answer": 2,
+       "why": "It may happen: αν βρέξει, then θα μείνουμε."
+      },
+      {
+       "q": "___ στη θέση σου, θα πήγαινα στη συνέλευση.",
+       "en": "If I were you, I'd go to the meeting.",
+       "options": [
+        "Αν ήμουν",
+        "Αν είμαι",
+        "Αν θα ήμουν"
+       ],
+       "answer": 0,
+       "why": "Unreal now: αν ήμουν, with no θα."
+      },
+      {
+       "q": "Αν δεν ___ τόσο αργά, θα σε έπαιρνα τηλέφωνο.",
+       "en": "If it weren't so late, I'd ring you.",
+       "options": [
+        "είναι",
+        "θα ήταν",
+        "ήταν"
+       ],
+       "answer": 2,
+       "why": "The αν half takes the imperfect: ήταν."
+      },
+      {
+       "x": "Αν ζούσε η γυναίκα μου, θα ήταν εδώ απόψε.",
+       "q": "Ζει η γυναίκα του;",
+       "en": "Is his wife alive?",
+       "options": [
+        "Ναι, και θα έρθει απόψε.",
+        "Όχι, δεν ζει.",
+        "Ναι, αλλά είναι άρρωστη."
+       ],
+       "optionsEn": [
+        "Yes, and she's coming tonight.",
+        "No, she isn't alive.",
+        "Yes, but she's ill."
+       ],
+       "answer": 1,
+       "why": "Αν ζούσε: she isn't alive."
+      },
+      {
+       "x": "Αν είχα την τόλμη σου, θα μιλούσα κι εγώ στη συνέλευση.",
+       "q": "Τι ξέρουμε για αυτόν που το λέει;",
+       "en": "What do we know about the man saying this?",
+       "options": [
+        "Θα μιλήσει πρώτος στη συνέλευση.",
+        "Δεν θέλει να πάει στη συνέλευση.",
+        "Δεν θα μιλήσει, γιατί δεν τολμάει."
+       ],
+       "optionsEn": [
+        "He will speak first at the meeting.",
+        "He doesn't want to go to the meeting.",
+        "He won't speak, because he doesn't dare."
+       ],
+       "answer": 2,
+       "why": "Αν είχα την τόλμη σου: he hasn't got the nerve."
+      },
+      {
+       "x": "Ευτυχώς ήρθες έγκαιρα· διαφορετικά, θα έφευγα χωρίς εσένα.",
+       "q": "Τι έγινε;",
+       "en": "What happened?",
+       "options": [
+        "Έφυγε χωρίς τον άλλο.",
+        "Ο άλλος ήρθε στην ώρα του.",
+        "Ο άλλος δεν ήρθε καθόλου."
+       ],
+       "optionsEn": [
+        "He left without the other person.",
+        "The other person came on time.",
+        "The other person didn't come at all."
+       ],
+       "answer": 1,
+       "why": "Ευτυχώς ήρθες έγκαιρα: the other person came, so nobody left."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "If I were you",
+     "help": "Write the verb in brackets: the imperfect, or θα + the imperfect.",
+     "items": [
+      {
+       "q": "Αν ___ χρόνο, θα σε βοηθούσα. (έχω, εγώ)",
+       "x": "είχα",
+       "en": "If I had time, I'd help you."
+      },
+      {
+       "q": "Αν ήμουν στη θέση σου, ___ στη συνέλευση. (πηγαίνω, εγώ)",
+       "x": "θα πήγαινα",
+       "en": "If I were you, I'd go to the meeting."
+      },
+      {
+       "q": "Αν ___ τον αριθμό της, θα της τηλεφωνούσαμε. (ξέρω, εμείς)",
+       "x": "ξέραμε",
+       "en": "If we knew her number, we'd phone her.",
+       "why": "ήξερα, but ξέραμε: the ή- goes when the stress moves off it."
+      },
+      {
+       "q": "Αν μας ___ έγκαιρα ο δήμος, θα οργανώναμε μια συνάντηση. (ενημερώνω)",
+       "x": "ενημέρωνε",
+       "en": "If the council told us in good time, we'd organise a meeting."
+      },
+      {
+       "q": "Αν ___ η γυναίκα μου, θα ήταν εδώ απόψε. (ζω)",
+       "x": "ζούσε",
+       "en": "If my wife were alive, she'd be here tonight."
+      },
+      {
+       "q": "Αν δεν ___ τόσο ριψοκίνδυνο, θα το έκανα. (είμαι)",
+       "x": "ήταν",
+       "en": "If it weren't so risky, I'd do it."
+      },
+      {
+       "q": "Δεν ___ να του το πω. (τολμάω, εγώ, would)",
+       "x": "θα τολμούσα",
+       "en": "I wouldn't dare tell him."
+      },
+      {
+       "q": "Αν ___ στο νησί, θα σε έβλεπα πιο συχνά. (μένω, εγώ)",
+       "x": "έμενα",
+       "en": "If I lived on the island, I'd see you more often."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "If I had time, I'd come with you. (friend)",
+       "x": "Αν είχα χρόνο, θα ερχόμουν μαζί σου.",
+       "alts": [
+        "Αν είχα χρόνο θα ερχόμουν μαζί σου.",
+        "Θα ερχόμουν μαζί σου αν είχα χρόνο.",
+        "Θα ερχόμουν μαζί σου, αν είχα χρόνο.",
+        "Αν είχα χρόνο, θα ερχόμουν κι εγώ μαζί σου."
+       ]
+      },
+      {
+       "en": "If I were you, I'd go. (friend)",
+       "x": "Αν ήμουν στη θέση σου, θα πήγαινα.",
+       "alts": [
+        "Αν ήμουν στη θέση σου θα πήγαινα.",
+        "Στη θέση σου θα πήγαινα.",
+        "Στη θέση σου, θα πήγαινα.",
+        "Θα πήγαινα αν ήμουν στη θέση σου.",
+        "Θα πήγαινα, αν ήμουν στη θέση σου."
+       ]
+      },
+      {
+       "en": "What would you do if you lived in Athens? (friend)",
+       "x": "Τι θα έκανες αν έμενες στην Αθήνα;",
+       "alts": [
+        "Τι θα έκανες αν ζούσες στην Αθήνα;",
+        "Τι θα έκανες, αν έμενες στην Αθήνα;",
+        "Τι θα έκανες, αν ζούσες στην Αθήνα;",
+        "Αν έμενες στην Αθήνα, τι θα έκανες;",
+        "Αν ζούσες στην Αθήνα, τι θα έκανες;"
+       ]
+      },
+      {
+       "en": "The decision isn't final.",
+       "x": "Η απόφαση δεν είναι αμετάκλητη.",
+       "alts": [
+        "Δεν είναι αμετάκλητη η απόφαση.",
+        "Η απόφαση δεν είναι τελική.",
+        "Η απόφαση δεν είναι οριστική.",
+        "Η απόφαση δεν είναι τελεσίδικη."
+       ]
+      },
+      {
+       "en": "If I knew his number, I'd ring him.",
+       "x": "Αν ήξερα τον αριθμό του, θα του τηλεφωνούσα.",
+       "alts": [
+        "Αν ήξερα τον αριθμό του θα του τηλεφωνούσα.",
+        "Αν ήξερα τον αριθμό του, θα τον έπαιρνα τηλέφωνο.",
+        "Αν ήξερα το τηλέφωνό του, θα του τηλεφωνούσα.",
+        "Αν ήξερα το τηλέφωνό του, θα τον έπαιρνα τηλέφωνο.",
+        "Θα του τηλεφωνούσα αν ήξερα τον αριθμό του.",
+        "Θα τον έπαιρνα τηλέφωνο αν ήξερα τον αριθμό του."
+       ]
+      },
+      {
+       "en": "If it weren't so late, we'd stay.",
+       "x": "Αν δεν ήταν τόσο αργά, θα μέναμε.",
+       "alts": [
+        "Αν δεν ήταν τόσο αργά θα μέναμε.",
+        "Θα μέναμε αν δεν ήταν τόσο αργά.",
+        "Θα μέναμε, αν δεν ήταν τόσο αργά."
+       ]
+      },
+      {
+       "en": "I wouldn't dare.",
+       "x": "Δεν θα τολμούσα.",
+       "alts": [
+        "Δε θα τολμούσα.",
+        "Εγώ δεν θα τολμούσα."
+       ]
+      },
+      {
+       "en": "Luckily you came; otherwise I'd have left. (friend)",
+       "x": "Ευτυχώς ήρθες· διαφορετικά, θα έφευγα.",
+       "alts": [
+        "Ευτυχώς ήρθες, διαφορετικά θα έφευγα.",
+        "Ευτυχώς ήρθες· διαφορετικά θα έφευγα.",
+        "Ευτυχώς ήρθες. Διαφορετικά, θα έφευγα.",
+        "Ευτυχώς ήρθες· αλλιώς, θα έφευγα.",
+        "Ευτυχώς ήρθες, αλλιώς θα έφευγα.",
+        "Ευτυχώς ήρθες. Αλλιώς θα έφευγα.",
+        "Ευτυχώς ήρθες· διαφορετικά, θα είχα φύγει.",
+        "Ευτυχώς ήρθες, διαφορετικά θα είχα φύγει.",
+        "Ευτυχώς ήρθες, αλλιώς θα είχα φύγει."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Use of Greek: the extra word",
+     "help": "The ferry company's announcement about cancelled sailings, line by line. Each line has one word too many: take it out.",
+     "items": [
+      {
+       "bad": "Αγαπητοί επιβάτες, επειδή έχει απαγορευτικό απόπλου, ακυρώνονται τα τα δρομολόγια της Τετάρτης.",
+       "x": "Αγαπητοί επιβάτες, επειδή έχει απαγορευτικό απόπλου, ακυρώνονται τα δρομολόγια της Τετάρτης.",
+       "en": "Dear passengers, because there is a sailing ban, Wednesday's sailings are cancelled.",
+       "why": "Take out one τα: the article comes once."
+      },
+      {
+       "bad": "Η εταιρεία ανακοινώνει ότι οι επιβάτες θα να ενημερωθούν με μήνυμα για τα νέα δρομολόγια.",
+       "x": "Η εταιρεία ανακοινώνει ότι οι επιβάτες θα ενημερωθούν με μήνυμα για τα νέα δρομολόγια.",
+       "en": "The company announces that passengers will be informed of the new sailings by message.",
+       "why": "Take out να: θα takes the verb straight after it."
+      },
+      {
+       "bad": "Αν θα μπορούσαμε να σας μεταφέρουμε με άλλο πλοίο, θα το κάναμε.",
+       "x": "Αν μπορούσαμε να σας μεταφέρουμε με άλλο πλοίο, θα το κάναμε.",
+       "en": "If we could take you on another ship, we would.",
+       "why": "Take out θα: no θα after αν."
+      },
+      {
+       "bad": "Μπορείτε να αλλάξετε το εισιτήριό σας σε στο γραφείο μας στο λιμάνι.",
+       "x": "Μπορείτε να αλλάξετε το εισιτήριό σας στο γραφείο μας στο λιμάνι.",
+       "en": "You can change your ticket at our office at the harbour.",
+       "why": "Take out σε: στο already holds it."
+      },
+      {
+       "bad": "Σας παρακαλούμε ότι να κρατήσετε τα εισιτήριά σας μέχρι την αναχώρηση.",
+       "x": "Σας παρακαλούμε να κρατήσετε τα εισιτήριά σας μέχρι την αναχώρηση.",
+       "en": "Please keep your tickets until departure.",
+       "why": "Take out ότι: παρακαλώ takes να."
+      },
+      {
+       "bad": "Όσοι προτιμούν επιστροφή χρημάτων, ας να ζητήσουν το έντυπο στο γραφείο.",
+       "x": "Όσοι προτιμούν επιστροφή χρημάτων, ας ζητήσουν το έντυπο στο γραφείο.",
+       "en": "Those who prefer a refund should ask for the form at the office.",
+       "why": "Take out να: ας takes the verb straight after it."
+      },
+      {
+       "bad": "Την Πέμπτη θα ταξιδέψει ένα πιο μεγαλύτερο πλοίο, με θέσεις για όλους.",
+       "x": "Την Πέμπτη θα ταξιδέψει ένα μεγαλύτερο πλοίο, με θέσεις για όλους.",
+       "en": "On Thursday a bigger ship will sail, with seats for everyone.",
+       "why": "Take out πιο: μεγαλύτερο already means bigger."
+      },
+      {
+       "bad": "Πληροφορίες θα βρείτε είτε στο γραφείο μας και είτε στην ιστοσελίδα της εταιρείας.",
+       "x": "Πληροφορίες θα βρείτε είτε στο γραφείο μας είτε στην ιστοσελίδα της εταιρείας.",
+       "en": "You will find information either at our office or on the company's website.",
+       "why": "Take out και: είτε ... είτε already joins the two."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line: put it right.",
+     "items": [
+      {
+       "bad": "Η απόφαση για την αποθήκη έχει πάρθηκε.",
+       "x": "Η απόφαση για την αποθήκη έχει παρθεί.",
+       "en": "The decision about the warehouse has been taken.",
+       "why": "After έχει, the fixed passive form: έχει παρθεί, never the aorist πάρθηκε."
+      },
+      {
+       "bad": "Έχω μείνει στο νησί από τον Σεπτέμβριο.",
+       "x": "Μένω στο νησί από τον Σεπτέμβριο.",
+       "alts": [
+        "Μένω στο νησί από τον Σεπτέμβρη.",
+        "Ζω στο νησί από τον Σεπτέμβριο."
+       ],
+       "en": "I've lived on the island since September.",
+       "why": "Still going on: the present, μένω από."
+      },
+      {
+       "bad": "Δεν ξεχάσεις τη συνάντηση της Πέμπτης!",
+       "x": "Μην ξεχάσεις τη συνάντηση της Πέμπτης!",
+       "alts": [
+        "Μην ξεχάσεις τη συνάντηση της Πέμπτης."
+       ],
+       "en": "Don't forget Thursday's meeting!",
+       "why": "Don't, with the subjunctive: μην, never δεν."
+      },
+      {
+       "bad": "Ο Φοίβος άρχισε να παίξει πιάνο στα έξι του.",
+       "x": "Ο Φοίβος άρχισε να παίζει πιάνο στα έξι του.",
+       "en": "Phoivos started playing the piano at six.",
+       "why": "After αρχίζω, the first stem: να παίζει."
+      },
+      {
+       "bad": "Η Κλειώ είπε ότι θα ήρθε κι ο δήμαρχος.",
+       "x": "Η Κλειώ είπε ότι θα ερχόταν κι ο δήμαρχος.",
+       "alts": [
+        "Η Κλειώ είπε ότι θα έρθει κι ο δήμαρχος.",
+        "Η Κλειώ είπε πως θα ερχόταν κι ο δήμαρχος.",
+        "Η Κλειώ είπε ότι θα ερχόταν και ο δήμαρχος."
+       ],
+       "en": "Kleio said the mayor would come too.",
+       "why": "Said would come: θα ερχόταν (or the words as said, θα έρθει)."
+      },
+      {
+       "bad": "Αν και ήρθαν μόνο εφτά άνθρωποι, όμως η συνέλευση έγινε.",
+       "x": "Αν και ήρθαν μόνο εφτά άνθρωποι, η συνέλευση έγινε.",
+       "alts": [
+        "Αν και ήρθαν μόνο εφτά άνθρωποι, η συνέλευση έγινε κανονικά.",
+        "Ήρθαν μόνο εφτά άνθρωποι, όμως η συνέλευση έγινε.",
+        "Ήρθαν μόνο εφτά άνθρωποι, αλλά η συνέλευση έγινε."
+       ],
+       "en": "Although only seven people came, the meeting took place.",
+       "why": "αν και already says although: no όμως after it."
+      },
+      {
+       "bad": "Έχουμε μιλήσει με τον δήμαρχο την περασμένη Τρίτη.",
+       "x": "Μιλήσαμε με τον δήμαρχο την περασμένη Τρίτη.",
+       "alts": [
+        "Την περασμένη Τρίτη μιλήσαμε με τον δήμαρχο."
+       ],
+       "en": "We spoke to the mayor last Tuesday.",
+       "why": "A time in the past takes the aorist: μιλήσαμε."
+      },
+      {
+       "bad": "Στον Στάθη αρέσει πολύ τα σχέδια του ξενοδοχείου.",
+       "x": "Στον Στάθη αρέσουν πολύ τα σχέδια του ξενοδοχείου.",
+       "alts": [
+        "Του Στάθη του αρέσουν πολύ τα σχέδια του ξενοδοχείου.",
+        "Στον Στάθη του αρέσουν πολύ τα σχέδια του ξενοδοχείου."
+       ],
+       "en": "Stathis likes the hotel plans a lot.",
+       "why": "The verb agrees with what is liked: αρέσουν τα σχέδια."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences: what you would do if you had a free year, and what you would change in your town if you were the mayor.",
+       "checks": [
+        {
+         "label": "if: αν",
+         "type": "contains",
+         "any": [
+          "αν",
+          "Αν"
+         ]
+        },
+        {
+         "label": "an imperfect after αν: αν είχα, αν ήμουν",
+         "type": "regex",
+         "pattern": "[αΑ]ν\\s+(δεν\\s+)?([ήη]μουν|[ήη]σουν|[ήη]ταν|[ήη]μασταν|ε[ίι]χα|ε[ίι]χες|ε[ίι]χε|ε[ίι]χαμε|[ήη]ξερα|μπορο[ύυ]σα|ζο[ύυ]σα|[έε]μενα|[α-ωάέήίόύώϊϋΐΰ]+(ο[ύυ]σα|ο[ύυ]σε|ο[ύυ]σαμε))(\\s|[.,;!]|$)",
+         "flags": "i"
+        },
+        {
+         "label": "would: θα + imperfect, θα ταξίδευα",
+         "type": "regex",
+         "pattern": "θα\\s+(το\\s+|τη\\s+|τον\\s+|τα\\s+)?[α-ωάέήίόύώϊϋΐΰ]+(α|ες|ε|αμε|ατε|αν|[όο]μουν|[όο]ταν)(\\s|[.,;!]|$)",
+         "flags": "i"
+        }
+       ],
+       "model": "Αν είχα έναν χρόνο ελεύθερο, θα ταξίδευα στην Ελλάδα και θα έμενα δύο μήνες σε ένα νησί. Θα μάθαινα να μαγειρεύω ελληνικά φαγητά και θα διάβαζα πολλά βιβλία. Αν ήμουν δήμαρχος της πόλης μου, θα άνοιγα μια βιβλιοθήκη σε κάθε γειτονιά. Θα έκλεινα επίσης το κέντρο στα αυτοκίνητα τις Κυριακές."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-03-l2",
+   "title": "If you had come: the unreal past",
+   "canDo": "say what would have happened if things had gone differently, and talk about regret, chance and leaving home",
+   "intro": "For the past: αν + pluperfect, then θα + pluperfect, for what would have happened if things had gone differently. Also words for regret, chance and leaving home.",
+   "words": [
+    {
+     "x": "οι τύψεις",
+     "en": "remorse, a guilty conscience"
+    },
+    {
+     "x": "η απογοήτευση",
+     "en": "disappointment"
+    },
+    {
+     "x": "απογοητεύομαι (απογοητεύτηκα)",
+     "en": "I am disappointed"
+    },
+    {
+     "x": "η λύπη",
+     "en": "sorrow, regret"
+    },
+    {
+     "x": "κρίμα (never changes)",
+     "en": "(a) pity: Κρίμα που..."
+    },
+    {
+     "x": "η παράλειψη (οι παραλείψεις)",
+     "en": "omission, failure to act"
+    },
+    {
+     "x": "η αυταπάτη",
+     "en": "illusion, self-deception"
+    },
+    {
+     "x": "ξενιτεύομαι (ξενιτεύτηκα)",
+     "en": "I go to live abroad"
+    },
+    {
+     "x": "ο αποχωρισμός",
+     "en": "parting, separation"
+    },
+    {
+     "x": "μοιραίος, μοιραία, μοιραίο",
+     "en": "fateful, fatal"
+    },
+    {
+     "x": "η μοίρα",
+     "en": "fate"
+    },
+    {
+     "x": "η σύμπτωση (οι συμπτώσεις)",
+     "en": "coincidence"
+    },
+    {
+     "x": "ματαιώνω (ματαίωσα; ματαιώθηκε)",
+     "en": "I call off, cancel"
+    },
+    {
+     "x": "η αγανάκτηση",
+     "en": "indignation"
+    },
+    {
+     "x": "αγανακτώ (αγανάκτησα)",
+     "en": "I am indignant, fed up"
+    },
+    {
+     "x": "η αδικία",
+     "en": "injustice"
+    },
+    {
+     "x": "αναμφίβολα",
+     "en": "undoubtedly"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Form"
+    },
+    {
+     "t": "p",
+     "html": "<i>αν</i> + the pluperfect, then <i>θα</i> + the pluperfect: <i>Αν είχες έρθει, θα τον είχες δει.</i> If you had come, you would have seen him (you didn't come)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "αν + pluperfect",
+      "θα + pluperfect"
+     ],
+     "rows": [
+      [
+       "εγώ",
+       "αν είχα έρθει",
+       "θα είχα δει"
+      ],
+      [
+       "εσύ",
+       "αν είχες έρθει",
+       "θα είχες δει"
+      ],
+      [
+       "αυτός, αυτή",
+       "αν είχε έρθει",
+       "θα είχε δει"
+      ],
+      [
+       "εμείς",
+       "αν είχαμε έρθει",
+       "θα είχαμε δει"
+      ],
+      [
+       "εσείς",
+       "αν είχατε έρθει",
+       "θα είχατε δει"
+      ],
+      [
+       "αυτοί, αυτές",
+       "αν είχαν έρθει",
+       "θα είχαν δει"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The form after <i>είχα</i> is the one of the perfect: <i>έρθει, δει, μάθει, πει, στείλει</i>; in the passive <i>οργανωθεί, ενημερωθεί, ματαιωθεί</i>. <i>ξέρω</i> and <i>είμαι</i> have none, so if I had known is <i>Αν το ήξερα</i> or <i>Αν το είχα μάθει</i>, and if I had been there is <i>Αν ήμουν εκεί</i>."
+    },
+    {
+     "t": "h",
+     "text": "Would have, on its own"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>θα</i> + pluperfect without <i>αν</i>: <i>Θα σου το είχα πει, αλλά δεν σε βρήκα.</i> I would have told you, but I couldn't find you.",
+      "<i>Στη θέση σου θα το είχα σκεφτεί καλύτερα.</i> In your place I'd have thought it over more carefully.",
+      "Weak pronouns go before <i>είχα</i>: <i>Αν μου το είχες πει, θα είχα έρθει.</i>"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Mixing now and then"
+    },
+    {
+     "t": "list",
+     "items": [
+      "a past cause, a result now: pluperfect, then <i>θα</i> + imperfect: <i>Αν είχα σπουδάσει μουσική, τώρα θα ήμουν δασκάλα.</i> If I had studied music, I'd be a teacher now.",
+      "a state that holds then and now, a past result: imperfect, then <i>θα</i> + pluperfect: <i>Αν δεν ήμουν τόσο κουρασμένη, θα είχα έρθει.</i> If I weren't so tired, I would have come."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Speech and writing"
+    },
+    {
+     "t": "p",
+     "html": "In speech the form of lesson 1 often covers the past as well: <i>Αν το ήξερα, θα ερχόμουν</i>, if I had known, I would have come. Both are right, and answers here take both where the English is past. Letters and reports use the pluperfect."
+    },
+    {
+     "t": "h",
+     "text": "Regret"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>οι τύψεις</i>, usually plural: <i>Έχω τύψεις.</i> I feel guilty.",
+      "<i>κρίμα</i> never changes: <i>Κρίμα!</i> What a pity. <i>Κρίμα που δεν ήρθες.</i> A pity you didn't come.",
+      "<i>η λύπη</i>: sorrow; <i>η απογοήτευση</i>: disappointment; <i>απογοητεύομαι</i>: <i>Απογοητεύτηκα όταν το έμαθα.</i> I was disappointed when I found out.",
+      "<i>η παράλειψη</i>: something not done that should have been: <i>Ήταν μεγάλη παράλειψη του δήμου.</i>",
+      "<i>η αυταπάτη</i>: believing what you'd like to be true: <i>Είναι αυταπάτη να πιστεύουμε ότι θα μας ρωτήσουν.</i>",
+      "<i>αγανακτώ</i>, <i>η αγανάκτηση</i>: angry at something unfair, <i>μια αδικία</i>: <i>Οι κάτοικοι αγανάκτησαν με την απόφαση.</i>"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Fate, chance and leaving"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>η μοίρα</i>: fate; <i>μοιραίος</i>: fateful, and of an accident fatal: <i>μια μοιραία απόφαση</i>",
+      "<i>η σύμπτωση</i>: coincidence: <i>Τι σύμπτωση!</i>",
+      "<i>ξενιτεύομαι</i>: I go to live and work abroad, as many islanders have for generations; <i>ο αποχωρισμός</i>: parting from people or a place",
+      "<i>ματαιώνω</i>: I call off: <i>Η εκδρομή ματαιώθηκε.</i> The trip was called off.",
+      "<i>αναμφίβολα</i>: undoubtedly"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Αν είχες έρθει, θα τον είχες δει.",
+       "en": "If you had come, you would have seen him."
+      },
+      {
+       "x": "Αν το είχαμε μάθει τον Ιούλιο, θα είχαμε οργανωθεί.",
+       "en": "If we had found out in July, we would have got organised."
+      },
+      {
+       "x": "Αν δεν είχε στείλει ο Στέφανος το πλοίο τον χειμώνα, δεν θα είχε χαθεί.",
+       "en": "If Stefanos hadn't sent the ship in winter, it wouldn't have been lost."
+      },
+      {
+       "x": "Αν είχα σπουδάσει μουσική, τώρα θα ήμουν δασκάλα.",
+       "en": "If I had studied music, I'd be a teacher now."
+      },
+      {
+       "x": "Θα σου το είχα πει, αλλά δεν σε βρήκα.",
+       "en": "I would have told you, but I couldn't find you."
+      },
+      {
+       "x": "Κρίμα που δεν ήρθες στη συνέλευση.",
+       "en": "A pity you didn't come to the meeting."
+      },
+      {
+       "x": "Έχω τύψεις, γιατί δεν της τηλεφώνησα.",
+       "en": "I feel guilty, because I didn't ring her."
+      },
+      {
+       "x": "Ξενιτεύτηκε στα δεκαοχτώ και γύρισε στα εξήντα.",
+       "en": "He went abroad at eighteen and came back at sixty."
+      },
+      {
+       "x": "Ο αποχωρισμός από την οικογένειά του ήταν δύσκολος.",
+       "en": "Parting from his family was hard."
+      },
+      {
+       "x": "Τι σύμπτωση! Κι εγώ από τη Σύρο είμαι.",
+       "en": "What a coincidence! I'm from Syros too."
+      },
+      {
+       "x": "Ήταν μια μοιραία απόφαση· αν είχε περιμένει την άνοιξη, θα ζούσαν ακόμα οι ναύτες.",
+       "en": "It was a fateful decision; if he had waited for spring, the sailors would still be alive."
+      },
+      {
+       "x": "Οι κάτοικοι αγανάκτησαν με την αδικία.",
+       "en": "The residents were outraged at the injustice."
+      },
+      {
+       "x": "Αναμφίβολα, ήταν μεγάλη παράλειψη του δήμου.",
+       "en": "Undoubtedly, it was a big failure on the council's part."
+      },
+      {
+       "x": "Τη λύπη του δεν την έδειχνε σε κανέναν.",
+       "en": "He didn't show his sorrow to anyone."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Αν θα είχες έρθει</i> is wrong: <i>Αν είχες έρθει</i>.<br><i>Αν το είχα ξέρει</i> is wrong: <i>Αν το ήξερα</i> or <i>Αν το είχα μάθει</i>."
+    }
+   ],
+   "rules": [
+    "Unreal past: αν + pluperfect, θα + pluperfect: Αν είχες έρθει, θα τον είχες δει",
+    "Past cause, result now: Αν είχα σπουδάσει μουσική, τώρα θα ήμουν δασκάλα",
+    "ξέρω and είμαι have no pluperfect: Αν το ήξερα. Αν ήμουν εκεί.",
+    "In speech Αν το ήξερα, θα ερχόμουν can be past too; writing uses the pluperfect"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Regret and chance",
+     "help": "Match each word to its meaning.",
+     "items": [
+      {
+       "x": "οι τύψεις",
+       "en": "a guilty conscience"
+      },
+      {
+       "x": "η απογοήτευση",
+       "en": "disappointment"
+      },
+      {
+       "x": "η παράλειψη",
+       "en": "failure to act"
+      },
+      {
+       "x": "η αυταπάτη",
+       "en": "self-deception"
+      },
+      {
+       "x": "η σύμπτωση",
+       "en": "coincidence"
+      },
+      {
+       "x": "ο αποχωρισμός",
+       "en": "parting"
+      },
+      {
+       "x": "η αγανάκτηση",
+       "en": "indignation"
+      },
+      {
+       "x": "αναμφίβολα",
+       "en": "undoubtedly"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Which form?",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Αν ___ έρθει, θα τον είχες δει.",
+       "en": "If you had come, you'd have seen him.",
+       "options": [
+        "θα είχες",
+        "είχες",
+        "έχεις"
+       ],
+       "answer": 1,
+       "why": "No θα after αν: αν είχες έρθει."
+      },
+      {
+       "q": "Αν το είχαμε μάθει τον Ιούλιο, ___ χίλιες υπογραφές.",
+       "en": "If we had found out in July, we'd have collected a thousand signatures.",
+       "options": [
+        "θα μαζέψουμε",
+        "είχαμε μαζέψει",
+        "θα είχαμε μαζέψει"
+       ],
+       "answer": 2,
+       "why": "Would have: θα + pluperfect."
+      },
+      {
+       "q": "Αν είχα σπουδάσει μουσική, τώρα ___ δασκάλα.",
+       "en": "If I had studied music, I'd be a teacher now.",
+       "options": [
+        "θα ήμουν",
+        "θα είμαι",
+        "ήμουν"
+       ],
+       "answer": 0,
+       "why": "A result now: θα + imperfect, θα ήμουν."
+      },
+      {
+       "q": "Αν ___, θα είχα έρθει.",
+       "en": "If I had known, I'd have come.",
+       "options": [
+        "το είχα ξέρει",
+        "το ήξερα",
+        "θα το ήξερα"
+       ],
+       "answer": 1,
+       "why": "ξέρω has no pluperfect: αν το ήξερα."
+      },
+      {
+       "q": "Θα σου το ___ πει, αλλά δεν σε βρήκα.",
+       "en": "I would have told you, but I couldn't find you.",
+       "options": [
+        "είχα",
+        "έχω",
+        "είχες"
+       ],
+       "answer": 0,
+       "why": "I would have told: θα σου το είχα πει."
+      },
+      {
+       "q": "___ που δεν ήρθες χτες.",
+       "en": "A pity you didn't come yesterday.",
+       "options": [
+        "Λύπη",
+        "Τύψεις",
+        "Κρίμα"
+       ],
+       "answer": 2,
+       "why": "Κρίμα που: a pity that."
+      },
+      {
+       "x": "Αν δεν είχε ματαιωθεί η συνάντηση, θα είχαμε γνωρίσει τον αρχιτέκτονα.",
+       "q": "Γνώρισαν τον αρχιτέκτονα;",
+       "en": "Did they meet the architect?",
+       "options": [
+        "Ναι, στη συνάντηση.",
+        "Όχι, γιατί η συνάντηση δεν έγινε.",
+        "Ναι, αλλά μετά τη συνάντηση."
+       ],
+       "optionsEn": [
+        "Yes, at the meeting.",
+        "No, because the meeting didn't take place.",
+        "Yes, but after the meeting."
+       ],
+       "answer": 1,
+       "why": "Αν δεν είχε ματαιωθεί: it was called off, so they didn't meet him."
+      },
+      {
+       "x": "Αν είχε μείνει στο νησί, τώρα θα ήταν ψαράς σαν τον πατέρα του.",
+       "q": "Τι ξέρουμε γι' αυτόν;",
+       "en": "What do we know about him?",
+       "options": [
+        "Είναι ψαράς σαν τον πατέρα του.",
+        "Έμεινε στο νησί και έγινε ψαράς.",
+        "Έφυγε από το νησί και δεν είναι ψαράς."
+       ],
+       "optionsEn": [
+        "He's a fisherman like his father.",
+        "He stayed on the island and became a fisherman.",
+        "He left the island and isn't a fisherman."
+       ],
+       "answer": 2,
+       "why": "Αν είχε μείνει: he didn't stay, so he isn't a fisherman now."
+      },
+      {
+       "x": "Αν το πλοίο είχε φύγει στην ώρα του, θα είχαμε φτάσει πριν από τη νύχτα.",
+       "q": "Τι έγινε;",
+       "en": "What happened?",
+       "options": [
+        "Το πλοίο έφυγε αργά, και φτάσαμε νύχτα.",
+        "Το πλοίο έφυγε στην ώρα του, και φτάσαμε με το φως.",
+        "Το πλοίο δεν έφυγε καθόλου, και μείναμε στο λιμάνι."
+       ],
+       "optionsEn": [
+        "The ship left late, and we arrived at night.",
+        "The ship left on time, and we arrived in daylight.",
+        "The ship didn't leave at all, and we stayed at the port."
+       ],
+       "answer": 0,
+       "why": "Αν είχε φύγει στην ώρα του: it left late, so we arrived after dark."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "If only you had told me",
+     "help": "Write the verb in brackets: the pluperfect, or θα + the pluperfect.",
+     "items": [
+      {
+       "q": "Αν ___ νωρίτερα, θα είχαμε προλάβει το πλοίο. (ξυπνάω, εμείς)",
+       "x": "είχαμε ξυπνήσει",
+       "en": "If we had woken up earlier, we'd have caught the ship."
+      },
+      {
+       "q": "Αν μας είχαν ρωτήσει, ___ κάτι άλλο για την αποθήκη. (προτείνω, εμείς)",
+       "x": "θα είχαμε προτείνει",
+       "alts": [
+        "θα προτείναμε"
+       ],
+       "en": "If they had asked us, we would have suggested something else for the warehouse."
+      },
+      {
+       "q": "Αν ο Στέφανος δεν ___ το πλοίο τον χειμώνα, θα ζούσαν ακόμα οι ναύτες. (στέλνω)",
+       "x": "είχε στείλει",
+       "en": "If Stefanos hadn't sent the ship in winter, the sailors would still be alive."
+      },
+      {
+       "q": "Αν ___ μουσική, τώρα θα ήμουν δασκάλα. (σπουδάζω, εγώ)",
+       "x": "είχα σπουδάσει",
+       "en": "If I had studied music, I'd be a teacher now."
+      },
+      {
+       "q": "Θα σου το ___, αλλά δεν σε βρήκα. (λέω, εγώ)",
+       "x": "είχα πει",
+       "en": "I would have told you, but I couldn't find you.",
+       "why": "λέω, θα πει: θα σου το είχα πει."
+      },
+      {
+       "q": "Αν η συνάντηση δεν ___, θα είχαμε γνωρίσει τον αρχιτέκτονα. (ματαιώνω)",
+       "x": "είχε ματαιωθεί",
+       "en": "If the meeting hadn't been called off, we'd have met the architect.",
+       "why": "The passive form: θα ματαιωθεί, είχε ματαιωθεί."
+      },
+      {
+       "q": "Αν δεν ήμουν τόσο κουρασμένη, ___ στη συνέλευση. (έρχομαι, εγώ)",
+       "x": "θα είχα έρθει",
+       "alts": [
+        "θα ερχόμουν"
+       ],
+       "en": "If I weren't so tired, I'd have come to the meeting."
+      },
+      {
+       "q": "Αν μας ___ ο δήμος, θα είχαμε οργανωθεί έγκαιρα. (ενημερώνω)",
+       "x": "είχε ενημερώσει",
+       "alts": [
+        "ενημέρωνε"
+       ],
+       "en": "If the council had told us, we'd have got organised in good time."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "If you had come, you would have seen him. (friend)",
+       "x": "Αν είχες έρθει, θα τον είχες δει.",
+       "alts": [
+        "Αν είχες έρθει θα τον είχες δει.",
+        "Θα τον είχες δει αν είχες έρθει.",
+        "Θα τον είχες δει, αν είχες έρθει.",
+        "Αν ερχόσουν, θα τον έβλεπες."
+       ]
+      },
+      {
+       "en": "If I had known, I would have come.",
+       "x": "Αν το ήξερα, θα είχα έρθει.",
+       "alts": [
+        "Αν το ήξερα θα είχα έρθει.",
+        "Αν το είχα μάθει, θα είχα έρθει.",
+        "Αν το ήξερα, θα ερχόμουν.",
+        "Αν το είχα μάθει, θα ερχόμουν.",
+        "Αν ήξερα, θα είχα έρθει.",
+        "Αν ήξερα, θα ερχόμουν.",
+        "Θα είχα έρθει αν το ήξερα.",
+        "Θα ερχόμουν αν το ήξερα."
+       ]
+      },
+      {
+       "en": "I would have told you. (friend)",
+       "x": "Θα σου το είχα πει.",
+       "alts": [
+        "Θα σ' το είχα πει."
+       ]
+      },
+      {
+       "en": "A pity you didn't come. (friend)",
+       "x": "Κρίμα που δεν ήρθες.",
+       "alts": [
+        "Κρίμα που δεν ήρθες!",
+        "Τι κρίμα που δεν ήρθες.",
+        "Τι κρίμα που δεν ήρθες!"
+       ]
+      },
+      {
+       "en": "I feel guilty.",
+       "x": "Έχω τύψεις.",
+       "alts": [
+        "Νιώθω τύψεις."
+       ]
+      },
+      {
+       "en": "If I had studied music, I'd be a teacher now. (a woman)",
+       "x": "Αν είχα σπουδάσει μουσική, τώρα θα ήμουν δασκάλα.",
+       "alts": [
+        "Αν είχα σπουδάσει μουσική τώρα θα ήμουν δασκάλα.",
+        "Αν είχα σπουδάσει μουσική, θα ήμουν τώρα δασκάλα.",
+        "Αν είχα σπουδάσει μουσική, θα ήμουν δασκάλα τώρα.",
+        "Τώρα θα ήμουν δασκάλα αν είχα σπουδάσει μουσική.",
+        "Αν είχα σπουδάσει μουσική, τώρα θα ήμουν καθηγήτρια."
+       ]
+      },
+      {
+       "en": "The meeting was called off.",
+       "x": "Η συνάντηση ματαιώθηκε.",
+       "alts": [
+        "Ματαιώθηκε η συνάντηση.",
+        "Η συνάντηση ακυρώθηκε.",
+        "Ακυρώθηκε η συνάντηση."
+       ]
+      },
+      {
+       "en": "He went to live abroad at eighteen.",
+       "x": "Ξενιτεύτηκε στα δεκαοχτώ.",
+       "alts": [
+        "Ξενιτεύτηκε στα δεκαοκτώ.",
+        "Ξενιτεύτηκε στα 18.",
+        "Ξενιτεύτηκε στα δεκαοχτώ του.",
+        "Ξενιτεύτηκε όταν ήταν δεκαοχτώ.",
+        "Ξενιτεύτηκε όταν ήταν δεκαοχτώ χρονών.",
+        "Αυτός ξενιτεύτηκε στα δεκαοχτώ."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Use of Greek: words from one root",
+     "help": "Pick the word that fits. All four come from one root.",
+     "items": [
+      {
+       "q": "Η έγκαιρη προειδοποίηση ___ μια μεγάλη καταστροφή.",
+       "en": "The warning in good time averted a great disaster.",
+       "options": [
+        "επέτρεψε",
+        "απέτρεψε",
+        "μετέτρεψε",
+        "ανέτρεψε"
+       ],
+       "answer": 1,
+       "why": "αποτρέπω: I avert, prevent."
+      },
+      {
+       "q": "Το παλιό εργοστάσιο ___ σε μουσείο.",
+       "en": "The old factory was turned into a museum.",
+       "options": [
+        "αποτράπηκε",
+        "επιτράπηκε",
+        "μετατράπηκε",
+        "ανατράπηκε"
+       ],
+       "answer": 2,
+       "why": "μετατρέπω σε: I turn into; μετατράπηκε, it was turned into."
+      },
+      {
+       "q": "Ο δήμος δεν ___ στους κατοίκους να δουν τα σχέδια.",
+       "en": "The council didn't allow the residents to see the plans.",
+       "options": [
+        "μετέτρεψε",
+        "απέτρεψε",
+        "ανέτρεψε",
+        "επέτρεψε"
+       ],
+       "answer": 3,
+       "why": "επιτρέπω σε + να: I allow."
+      },
+      {
+       "q": "Όταν άρχισε η βροχή, ___ σε ένα καφενείο.",
+       "en": "When the rain started, we took shelter in a kafeneio.",
+       "options": [
+        "καταφύγαμε",
+        "προσφύγαμε",
+        "αποφύγαμε",
+        "διαφύγαμε"
+       ],
+       "answer": 0,
+       "why": "καταφεύγω σε: I take shelter in, resort to."
+      },
+      {
+       "q": "Οι κάτοικοι θα κάνουν ___ στο δικαστήριο.",
+       "en": "The residents will lodge an appeal with the court.",
+       "options": [
+        "καταφυγή",
+        "προσφυγή",
+        "αποφυγή",
+        "διαφυγή"
+       ],
+       "answer": 1,
+       "why": "η προσφυγή: an appeal to a court; κάνω προσφυγή."
+      },
+      {
+       "q": "Ο Φοίβος ___ να μιλάει για το σχολείο.",
+       "en": "Phoivos avoids talking about school.",
+       "options": [
+        "καταφεύγει",
+        "προσφεύγει",
+        "διαφεύγει",
+        "αποφεύγει"
+       ],
+       "answer": 3,
+       "why": "αποφεύγω να: I avoid."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a choice in your life: what you would have done differently, and what would be different now.",
+       "checks": [
+        {
+         "label": "if I had: αν είχα + the fixed form",
+         "type": "regex",
+         "pattern": "[αΑ]ν\\s+(δεν\\s+)?(το\\s+|τον\\s+|την\\s+|τη\\s+|μου\\s+το\\s+)?ε[ιί]χ(α|ες|ε|αμε|ατε|αν)\\s+[α-ωάέήίόύώϊϋΐΰ]+(ει|ε[ίι])(\\s|[.,;!]|$)",
+         "flags": "i"
+        },
+        {
+         "label": "would have: θα είχα",
+         "type": "regex",
+         "pattern": "θα\\s+(το\\s+|τον\\s+|την\\s+|τη\\s+|δεν\\s+)?ε[ιί]χ(α|ες|ε|αμε|ατε|αν)\\s",
+         "flags": "i"
+        },
+        {
+         "label": "now: τώρα, σήμερα",
+         "type": "contains",
+         "any": [
+          "τώρα",
+          "Τώρα",
+          "σήμερα",
+          "Σήμερα"
+         ]
+        }
+       ],
+       "model": "Στα είκοσι μου πρότειναν δουλειά στο Παρίσι, αλλά φοβήθηκα και έμεινα στο Λονδίνο. Αν είχα δεχτεί, θα είχα μάθει γαλλικά πολύ καλά. Ίσως τώρα θα ζούσα στη Γαλλία με μια άλλη οικογένεια. Δεν έχω όμως τύψεις, γιατί στο Λονδίνο γνώρισα τους καλύτερους φίλους μου."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-03-l3",
+   "title": "I wish: μακάρι, ας, and the lawyer's view",
+   "canDo": "wish and regret with μακάρι να and ας, and talk about the steps residents can take against a decision",
+   "intro": "Wishes and regrets with μακάρι να and ας, by tense. Also words for lawyers, courts and the law.",
+   "words": [
+    {
+     "x": "μακάρι (να)",
+     "en": "I wish, if only; I hope"
+    },
+    {
+     "x": "ο δικηγόρος, η δικηγόρος",
+     "en": "lawyer"
+    },
+    {
+     "x": "δικηγορικός, δικηγορική, δικηγορικό",
+     "en": "lawyer's, legal (το δικηγορικό γραφείο)"
+    },
+    {
+     "x": "το δικαστήριο (του δικαστηρίου)",
+     "en": "court"
+    },
+    {
+     "x": "ο δικαστής, η δικαστής",
+     "en": "judge"
+    },
+    {
+     "x": "η δίκη",
+     "en": "trial"
+    },
+    {
+     "x": "η αγωγή",
+     "en": "lawsuit; upbringing, education"
+    },
+    {
+     "x": "η προσφυγή (οι προσφυγές)",
+     "en": "appeal (to a court)"
+    },
+    {
+     "x": "προσφεύγω (προσέφυγα, θα προσφύγω) σε + acc",
+     "en": "I appeal to (a court)"
+    },
+    {
+     "x": "το δίκαιο",
+     "en": "law (a body of law); right"
+    },
+    {
+     "x": "νόμιμος, νόμιμη, νόμιμο",
+     "en": "lawful, legal"
+    },
+    {
+     "x": "παράνομος, παράνομη, παράνομο",
+     "en": "unlawful, illegal"
+    },
+    {
+     "x": "η νομιμότητα",
+     "en": "legality"
+    },
+    {
+     "x": "η δικαιοσύνη",
+     "en": "justice"
+    },
+    {
+     "x": "τελεσίδικος, τελεσίδικη, τελεσίδικο",
+     "en": "final (of a court decision)"
+    },
+    {
+     "x": "το διαζύγιο (του διαζυγίου)",
+     "en": "divorce"
+    },
+    {
+     "x": "διαζευγμένος, διαζευγμένη, διαζευγμένο",
+     "en": "divorced"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "μακάρι να, by tense"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Wish",
+      "Form",
+      "Example",
+      "English"
+     ],
+     "rows": [
+      [
+       "a hope for the future",
+       "μακάρι να + second stem",
+       "Μακάρι να έρθει.",
+       "I hope he comes."
+      ],
+      [
+       "the same, negative",
+       "μακάρι να μη(ν) + second stem",
+       "Μακάρι να μη βρέξει.",
+       "I hope it doesn't rain."
+      ],
+      [
+       "a wish about now that isn't true",
+       "μακάρι να + imperfect",
+       "Μακάρι να ήξερα.",
+       "I wish I knew."
+      ],
+      [
+       "a regret about the past",
+       "μακάρι να + pluperfect",
+       "Μακάρι να είχα μείνει.",
+       "I wish I had stayed."
+      ]
+     ],
+     "targetCols": [
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "In a sentence <i>μακάρι</i> always takes <i>να</i>. On its own it's a reply: <i>Θα έρθει πολύς κόσμος; Μακάρι!</i> Will a lot of people come? I hope so."
+    },
+    {
+     "t": "h",
+     "text": "ας for a regret"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>ας</i> + imperfect or pluperfect, often about someone else: <i>Ας ερχόταν νωρίτερα!</i> If only he had come earlier! <i>Ας μου το είχε πει!</i> If only he had told me!",
+      "With the second stem <i>ας</i> still means let: <i>Ας πάμε. Ας έρθει να μιλήσουμε.</i>",
+      "A polite wish is <i>θα ήθελα να</i>: <i>Θα ήθελα να σας ρωτήσω κάτι.</i>"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "When a decision seems unlawful"
+    },
+    {
+     "t": "p",
+     "html": "If residents think a council decision is <i>παράνομη</i>, unlawful, they first object to the council in writing (<i>η ένσταση</i>, objection). Then they can make an appeal (<i>η προσφυγή</i>) to a court, and the case can last years. A court's decision is <i>τελεσίδικη</i>, final, when no appeal is left."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>ο δικηγόρος, η δικηγόρος</i>: lawyer; <i>το δικηγορικό γραφείο</i>: a lawyer's office",
+      "<i>το δικαστήριο</i>: court; <i>ο δικαστής, η δικαστής</i>: judge; <i>η δίκη</i>: trial",
+      "<i>προσφεύγω σε</i>: I go to, appeal to: <i>Θα προσφύγουμε στο δικαστήριο.</i>",
+      "<i>η αγωγή</i>: a lawsuit: <i>Έκανε αγωγή στην εταιρεία.</i> Also education in a subject: <i>η μουσική αγωγή</i>, music as a school subject",
+      "<i>νόμιμος</i>, <i>παράνομος</i>, <i>η νομιμότητα</i>: lawful, unlawful, legality",
+      "<i>το δίκαιο</i>: law as a body of rules: <i>το ευρωπαϊκό δίκαιο</i>; <i>η δικαιοσύνη</i>: justice, and the courts as a whole",
+      "<i>το διαζύγιο</i>: divorce: <i>Πήραν διαζύγιο.</i> They got divorced. <i>διαζευγμένος</i> is the word on forms; people also say <i>χωρισμένος</i>."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "A lawyer's careful sentences"
+    },
+    {
+     "t": "p",
+     "html": "A lawyer often talks in the unreal past: <i>Αν είχατε ενημερωθεί έγκαιρα, θα είχατε δικαίωμα να διαφωνήσετε.</i> If you had been told in good time, you would have had the right to object."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Μακάρι να έρθει πολύς κόσμος την Πέμπτη.",
+       "en": "I hope a lot of people come on Thursday."
+      },
+      {
+       "x": "Μακάρι να μη βρέξει αύριο.",
+       "en": "I hope it doesn't rain tomorrow."
+      },
+      {
+       "x": "Μακάρι να ήξερα τι να κάνω.",
+       "en": "I wish I knew what to do."
+      },
+      {
+       "x": "Μακάρι να ήταν εδώ η μητέρα μου.",
+       "en": "I wish my mother were here."
+      },
+      {
+       "x": "Μακάρι να είχα μείνει στο νησί.",
+       "en": "I wish I had stayed on the island."
+      },
+      {
+       "x": "Μακάρι να μην του το είχα πει.",
+       "en": "I wish I hadn't told him."
+      },
+      {
+       "x": "Ας μου το είχε πει!",
+       "en": "If only he had told me!"
+      },
+      {
+       "x": "Ας ερχόταν νωρίτερα!",
+       "en": "If only he had come earlier!"
+      },
+      {
+       "x": "Είναι νόμιμη η απόφαση του δήμου; Αυτό θα το πει το δικαστήριο.",
+       "en": "Is the council's decision lawful? The court will say."
+      },
+      {
+       "x": "Μια προσφυγή στο δικαστήριο μπορεί να κρατήσει χρόνια.",
+       "en": "An appeal to the court can take years."
+      },
+      {
+       "x": "Η απόφαση δεν είναι ακόμα τελεσίδικη.",
+       "en": "The decision isn't final yet."
+      },
+      {
+       "x": "Η Κλειώ έχει ένα μικρό δικηγορικό γραφείο στην πλατεία Μιαούλη.",
+       "en": "Kleio has a small lawyer's office on Miaouli square."
+      },
+      {
+       "x": "Είναι διαζευγμένη και μένει με τον γιο της.",
+       "en": "She's divorced and lives with her son."
+      },
+      {
+       "x": "Οι κάτοικοι ζητούν δικαιοσύνη, όχι χάρες.",
+       "en": "The residents are asking for justice, not favours."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Μακάρι να ξέρω</i>, for I wish I knew, is wrong: <i>Μακάρι να ήξερα</i>.<br><i>Μακάρι θα έρθει</i> is wrong: <i>Μακάρι να έρθει</i>.<br><i>Ας ήρθε νωρίτερα!</i> is wrong: <i>Ας ερχόταν νωρίτερα!</i> or <i>Ας είχε έρθει νωρίτερα!</i>"
+    }
+   ],
+   "rules": [
+    "A hope: μακάρι να + second stem: Μακάρι να έρθει",
+    "Not true now: μακάρι να + imperfect: Μακάρι να ήξερα",
+    "A regret: μακάρι να + pluperfect: Μακάρι να είχα μείνει",
+    "A regret about someone else: ας + imperfect or pluperfect: Ας μου το είχε πει!"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which form?",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Μακάρι να ___ πολύς κόσμος την Πέμπτη.",
+       "en": "I hope a lot of people come on Thursday.",
+       "options": [
+        "έρθει",
+        "ερχόταν",
+        "είχε έρθει"
+       ],
+       "answer": 0,
+       "why": "A hope for the future: μακάρι να + second stem."
+      },
+      {
+       "q": "Μακάρι να ___ τι να κάνω.",
+       "en": "I wish I knew what to do.",
+       "options": [
+        "ξέρω",
+        "ήξερα",
+        "θα ξέρω"
+       ],
+       "answer": 1,
+       "why": "Not true now: μακάρι να + imperfect, ήξερα."
+      },
+      {
+       "q": "Μακάρι να ___ στο νησί.",
+       "en": "I wish I had stayed on the island.",
+       "options": [
+        "μείνω",
+        "έμενα",
+        "είχα μείνει"
+       ],
+       "answer": 2,
+       "why": "A regret: μακάρι να + pluperfect."
+      },
+      {
+       "q": "___ μου το είχε πει!",
+       "en": "If only he had told me!",
+       "options": [
+        "Μακάρι θα",
+        "Αν θα",
+        "Ας"
+       ],
+       "answer": 2,
+       "why": "A regret about someone else: ας + pluperfect."
+      },
+      {
+       "q": "Μακάρι ___ βρέξει την Κυριακή.",
+       "en": "I hope it doesn't rain on Sunday.",
+       "options": [
+        "δεν θα",
+        "να μη",
+        "να μην θα"
+       ],
+       "answer": 1,
+       "why": "μακάρι να μη + second stem."
+      },
+      {
+       "x": "Μακάρι να ήταν εδώ η μητέρα μου.",
+       "q": "Είναι εδώ η μητέρα της;",
+       "en": "Is her mother here?",
+       "options": [
+        "Ναι, μόλις ήρθε.",
+        "Όχι, δεν είναι εδώ.",
+        "Ναι, αλλά θα φύγει αύριο."
+       ],
+       "optionsEn": [
+        "Yes, she's just arrived.",
+        "No, she isn't here.",
+        "Yes, but she's leaving tomorrow."
+       ],
+       "answer": 1,
+       "why": "μακάρι να ήταν: she isn't."
+      },
+      {
+       "x": "Η απόφαση του δικαστηρίου δεν είναι ακόμα τελεσίδικη.",
+       "q": "Τι σημαίνει αυτό;",
+       "en": "What does this mean?",
+       "options": [
+        "Δεν θα αλλάξει ποτέ.",
+        "Το δικαστήριο δεν έχει αποφασίσει ακόμα.",
+        "Μπορεί να αλλάξει μετά από προσφυγή."
+       ],
+       "optionsEn": [
+        "It will never change.",
+        "The court hasn't decided yet.",
+        "It may change after an appeal."
+       ],
+       "answer": 2,
+       "why": "τελεσίδικη: final, with no appeal left."
+      },
+      {
+       "x": "Ας ερχόταν νωρίτερα ο γιατρός!",
+       "q": "Τι έγινε;",
+       "en": "What happened?",
+       "options": [
+        "Ο γιατρός ήρθε αργά.",
+        "Ο γιατρός ήρθε νωρίς.",
+        "Ο γιατρός θα έρθει αύριο."
+       ],
+       "optionsEn": [
+        "The doctor came late.",
+        "The doctor came early.",
+        "The doctor will come tomorrow."
+       ],
+       "answer": 0,
+       "why": "Ας ερχόταν νωρίτερα: if only he had come earlier."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "I wish I knew!",
+       "x": "Μακάρι να ήξερα!",
+       "alts": [
+        "Μακάρι να ήξερα."
+       ]
+      },
+      {
+       "en": "I wish I had stayed.",
+       "x": "Μακάρι να είχα μείνει.",
+       "alts": [
+        "Μακάρι να είχα μείνει!"
+       ]
+      },
+      {
+       "en": "If only he had told me!",
+       "x": "Ας μου το είχε πει!",
+       "alts": [
+        "Ας μου το είχε πει.",
+        "Μακάρι να μου το είχε πει!",
+        "Μακάρι να μου το είχε πει.",
+        "Να μου το είχε πει!"
+       ]
+      },
+      {
+       "en": "I hope it doesn't rain tomorrow.",
+       "x": "Μακάρι να μη βρέξει αύριο.",
+       "alts": [
+        "Μακάρι να μη βρέξει αύριο!",
+        "Μακάρι αύριο να μη βρέξει.",
+        "Ελπίζω να μη βρέξει αύριο."
+       ]
+      },
+      {
+       "en": "I wish my mother were here.",
+       "x": "Μακάρι να ήταν εδώ η μητέρα μου.",
+       "alts": [
+        "Μακάρι να ήταν η μητέρα μου εδώ.",
+        "Μακάρι η μητέρα μου να ήταν εδώ.",
+        "Μακάρι να ήταν εδώ η μαμά μου.",
+        "Μακάρι να ήταν η μαμά μου εδώ."
+       ]
+      },
+      {
+       "en": "We will appeal to the court.",
+       "x": "Θα προσφύγουμε στο δικαστήριο.",
+       "alts": [
+        "Θα κάνουμε προσφυγή στο δικαστήριο.",
+        "Θα προσφύγουμε στα δικαστήρια.",
+        "Θα πάμε στο δικαστήριο."
+       ]
+      },
+      {
+       "en": "The decision isn't final yet. (a court's decision)",
+       "x": "Η απόφαση δεν είναι ακόμα τελεσίδικη.",
+       "alts": [
+        "Η απόφαση δεν είναι ακόμη τελεσίδικη.",
+        "Η απόφαση δεν είναι τελεσίδικη ακόμα.",
+        "Η απόφαση δεν είναι τελεσίδικη ακόμη.",
+        "Δεν είναι ακόμα τελεσίδικη η απόφαση."
+       ]
+      },
+      {
+       "en": "She's divorced and has a son.",
+       "x": "Είναι διαζευγμένη και έχει έναν γιο.",
+       "alts": [
+        "Είναι διαζευγμένη κι έχει έναν γιο.",
+        "Είναι χωρισμένη και έχει έναν γιο.",
+        "Αυτή είναι διαζευγμένη και έχει έναν γιο."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Use of Greek: the box",
+     "help": "Kleio's message to her sister in Athens. Fill each gap from the box; use each once, and five are left over. The box: μακάρι, ας, είχα, θα, αν, ήξερα, ερχόταν, δικαστήριο, προσφυγή, κρίμα, διαφορετικά, τύψεις.",
+     "items": [
+      {
+       "q": "Απόψε ήρθαν μόνο εφτά άνθρωποι στη συνέλευση· ___ που δεν ήσουν κι εσύ εδώ.",
+       "x": "κρίμα",
+       "en": "Only seven people came to the meeting tonight; a pity you weren't here too.",
+       "why": "κρίμα που: a pity that."
+      },
+      {
+       "q": "Αν το ___ μάθει τον Ιούλιο, θα είχαμε μαζέψει χίλιες υπογραφές.",
+       "x": "είχα",
+       "en": "If I had found out in July, we would have collected a thousand signatures.",
+       "why": "αν + pluperfect: αν το είχα μάθει."
+      },
+      {
+       "q": "Τώρα μας μένει μόνο μια ___ στο δικαστήριο, που θα κρατήσει χρόνια.",
+       "x": "προσφυγή",
+       "en": "Now all we have left is an appeal to the court, which will take years."
+      },
+      {
+       "q": "Ο κυρ Βασίλης είπε ότι, αν ζούσε η γυναίκα του, ___ είχε αλυσοδεθεί στην πόρτα της αποθήκης.",
+       "x": "θα",
+       "en": "Mr Vasilis said that if his wife were alive, she would have chained herself to the warehouse door.",
+       "why": "would have: θα + pluperfect."
+      },
+      {
+       "q": "Ο Φοίβος παίζει πιάνο κάθε βράδυ και ανοίγει τα βιβλία του μόνο την Κυριακή. ___ να διάβαζε όσο παίζει!",
+       "x": "Μακάρι",
+       "en": "Phoivos plays the piano every evening and only opens his books on Sunday. If only he studied as much as he plays!",
+       "why": "μακάρι να + imperfect: a wish about now."
+      },
+      {
+       "q": "Μαλώσαμε απόψε, και μετά είχα ___ όλο το βράδυ.",
+       "x": "τύψεις",
+       "en": "We quarrelled tonight, and then I felt guilty all evening."
+      },
+      {
+       "q": "Έλα την Πέμπτη στη δεύτερη συνάντηση, αν μπορείς· ___, θα σου τα πω στο τηλέφωνο.",
+       "x": "διαφορετικά",
+       "en": "Come to the second meeting on Thursday, if you can; otherwise I'll tell you about it on the phone."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Editing: the minutes of the meeting",
+     "help": "Phoivos typed the minutes of the residents' meeting for his mother. One mistake in each line: put it right.",
+     "items": [
+      {
+       "bad": "Η συνέλευση έγινε την Τρίτη το βράδυ στο καφέ του Στάθης.",
+       "x": "Η συνέλευση έγινε την Τρίτη το βράδυ στο καφέ του Στάθη.",
+       "en": "The meeting took place on Tuesday evening in Stathis's café.",
+       "why": "The genitive of ο Στάθης is του Στάθη."
+      },
+      {
+       "bad": "Το δημοτικό συμβούλιο έχει πάρει την απόφαση τον Ιούλιο.",
+       "x": "Το δημοτικό συμβούλιο πήρε την απόφαση τον Ιούλιο.",
+       "alts": [
+        "Το δημοτικό συμβούλιο πήρε την απόφαση τον Ιούλη.",
+        "Τον Ιούλιο το δημοτικό συμβούλιο πήρε την απόφαση."
+       ],
+       "en": "The town council took the decision in July.",
+       "why": "A time in the past takes the aorist: πήρε τον Ιούλιο."
+      },
+      {
+       "bad": "Η κυρία Αντωνίου είπε ότι, αν θα το είχαμε μάθει τότε, θα είχαμε μαζέψει χίλιες υπογραφές.",
+       "x": "Η κυρία Αντωνίου είπε ότι, αν το είχαμε μάθει τότε, θα είχαμε μαζέψει χίλιες υπογραφές.",
+       "alts": [
+        "Η κυρία Αντωνίου είπε ότι αν το είχαμε μάθει τότε, θα είχαμε μαζέψει χίλιες υπογραφές."
+       ],
+       "en": "Mrs Antoniou said that if we had found out then, we would have collected a thousand signatures.",
+       "why": "No θα after αν."
+      },
+      {
+       "bad": "Όπως έχει γραφτή στην εφημερίδα, η αποθήκη θα δοθεί για σαράντα χρόνια.",
+       "x": "Όπως έχει γραφτεί στην εφημερίδα, η αποθήκη θα δοθεί για σαράντα χρόνια.",
+       "alts": [
+        "Όπως έχει γραφτεί στην εφημερίδα, η αποθήκη θα δοθεί για 40 χρόνια."
+       ],
+       "en": "As has been written in the paper, the warehouse will be handed over for forty years.",
+       "why": "The passive fixed form ends in -εί: έχει γραφτεί."
+      },
+      {
+       "bad": "Ο Στάθης είπε ότι, αν ήταν ανοιχτό το ξενοδοχείο, το καφέ του θα είναι γεμάτο και τον Οκτώβριο.",
+       "x": "Ο Στάθης είπε ότι, αν ήταν ανοιχτό το ξενοδοχείο, το καφέ του θα ήταν γεμάτο και τον Οκτώβριο.",
+       "alts": [
+        "Ο Στάθης είπε ότι αν ήταν ανοιχτό το ξενοδοχείο, το καφέ του θα ήταν γεμάτο και τον Οκτώβριο."
+       ],
+       "en": "Stathis said that if the hotel were open, his café would be full in October too.",
+       "why": "Unreal now: θα + imperfect, θα ήταν."
+      },
+      {
+       "bad": "Ο κυρ Βασίλης είπε: «Ας ήρθαν περισσότεροι!»",
+       "x": "Ο κυρ Βασίλης είπε: «Ας έρχονταν περισσότεροι!»",
+       "alts": [
+        "Ο κυρ Βασίλης είπε: «Ας ερχόντουσαν περισσότεροι!»",
+        "Ο κυρ Βασίλης είπε: «Ας είχαν έρθει περισσότεροι!»"
+       ],
+       "en": "Mr Vasilis said: \"If only more people had come!\"",
+       "why": "ας + imperfect or pluperfect for a regret, never the aorist."
+      },
+      {
+       "bad": "Η κυρία Φωτεινή, δασκάλα, είπε: «Μακάρι να ξέρω γιατί δεν μας ρώτησε κανείς.»",
+       "x": "Η κυρία Φωτεινή, δασκάλα, είπε: «Μακάρι να ήξερα γιατί δεν μας ρώτησε κανείς.»",
+       "en": "Mrs Fotini, a teacher, said: \"I wish I knew why nobody asked us.\"",
+       "why": "A wish about now: μακάρι να + imperfect, ήξερα."
+      },
+      {
+       "bad": "Όλοι συμφώνησαν ότι, αν τους είχαν ρωτήσει, θα προτείνουν κάτι άλλο για την αποθήκη.",
+       "x": "Όλοι συμφώνησαν ότι, αν τους είχαν ρωτήσει, θα είχαν προτείνει κάτι άλλο για την αποθήκη.",
+       "alts": [
+        "Όλοι συμφώνησαν ότι, αν τους είχαν ρωτήσει, θα πρότειναν κάτι άλλο για την αποθήκη.",
+        "Όλοι συμφώνησαν ότι αν τους είχαν ρωτήσει, θα είχαν προτείνει κάτι άλλο για την αποθήκη."
+       ],
+       "en": "Everyone agreed that if they had been asked, they would have suggested something else for the warehouse.",
+       "why": "Unreal past: θα + pluperfect, θα είχαν προτείνει."
+      },
+      {
+       "bad": "Στο τέλος η κυρία Αντωνίου ζήτησε από τον καθένα να φέρνει έναν γείτονα στην επόμενη συνάντηση.",
+       "x": "Στο τέλος η κυρία Αντωνίου ζήτησε από τον καθένα να φέρει έναν γείτονα στην επόμενη συνάντηση.",
+       "alts": [],
+       "en": "At the end Mrs Antoniou asked each person to bring a neighbour to the next meeting.",
+       "why": "One act, once: να φέρει."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences: something you hope for, something you wish were different now, and something you regret.",
+       "checks": [
+        {
+         "label": "a wish: μακάρι να",
+         "type": "contains",
+         "any": [
+          "μακάρι να",
+          "Μακάρι να"
+         ]
+        },
+        {
+         "label": "a wish about now: μακάρι να ήταν, να είχα",
+         "type": "regex",
+         "pattern": "[μΜ]ακ[άα]ρι\\s+να\\s+(μην?\\s+)?([ήη]μουν|[ήη]ταν|ε[ίι]χα|[ήη]ξερα|ζο[ύυ]σα|[έε]μενα|μπορο[ύυ]σα|[α-ωάέήίόύώϊϋΐΰ]+(ο[ύυ]σα|ο[ύυ]σε|ο[ύυ]σαμε))(\\s|[.,;!]|$)",
+         "flags": "i"
+        },
+        {
+         "label": "a regret: μακάρι να είχα ...",
+         "type": "regex",
+         "pattern": "[μΜ]ακ[άα]ρι\\s+να\\s+(μην?\\s+)?(το\\s+|του\\s+το\\s+|της\\s+το\\s+)?ε[ιί]χ(α|ες|ε|αμε|ατε|αν)\\s+[α-ωάέήίόύώϊϋΐΰ]+(ει|ε[ίι])(\\s|[.,;!]|$)",
+         "flags": "i"
+        }
+       ],
+       "model": "Μακάρι να βρω μια καλή δουλειά στην Ελλάδα του χρόνου. Μακάρι να ήταν πιο κοντά η θάλασσα στο σπίτι μου, γιατί τώρα πρέπει να ταξιδέψω τρεις ώρες. Μακάρι να είχα αρχίσει τα ελληνικά πιο νωρίς. Αν τα είχα αρχίσει στο σχολείο, τώρα θα τα μιλούσα πολύ καλά."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-03-story",
+   "title": "Seven people at Stathis's café",
+   "band": "B2",
+   "recap": "Sara has been on Syros for a month, translating Aikaterini's diary for the museum. A notice on the Big Warehouse says the council has agreed to let it for forty years to a company that will make it a hotel. Kleio, the lawyer who lives next door to Vasilis, is angry: nobody asked the residents.",
+   "cast": [
+    [
+     "Σάρα",
+     "Sara Hughes, 41, a translator from Bristol"
+    ],
+    [
+     "κυρ Βασίλης",
+     "Captain Vasilis Logothetis, 72, retired; Sara rents the top floor of his house"
+    ],
+    [
+     "Κλειώ",
+     "Kleio Antoniou, 44, a lawyer, who lives next door; Phoivos's mother"
+    ],
+    [
+     "Στάθης",
+     "Stathis, 55, who has the café on the harbour opposite the warehouse"
+    ]
+   ],
+   "paras": [
+    [
+     {
+      "x": "Η πρώτη συνέλευση των κατοίκων έγινε ένα βράδυ του Οκτωβρίου, μια Τρίτη, στο καφέ του Στάθη, ακριβώς απέναντι από τη Μεγάλη Αποθήκη.",
+      "en": "The residents' first meeting was held one evening in October, a Tuesday, at Stathis's café, right opposite the Big Warehouse."
+     },
+     {
+      "x": "Η Κλειώ είχε κολλήσει ανακοινώσεις σε όλα τα μαγαζιά του λιμανιού και περίμενε τουλάχιστον πενήντα ανθρώπους.",
+      "en": "Kleio had put up notices in all the shops on the harbour and was expecting at least fifty people."
+     },
+     {
+      "x": "Ήρθαν εφτά.",
+      "en": "Seven came."
+     },
+     {
+      "x": "Ανάμεσά τους ήταν ο κυρ Βασίλης, με το καλό του σακάκι, και η Σάρα, που δεν ήταν σίγουρη αν μια ξένη έπρεπε να είναι εκεί.",
+      "en": "Among them were Mr Vasilis, in his good jacket, and Sara, who wasn't sure whether a foreigner ought to be there."
+     },
+     {
+      "x": "Ο Στάθης έφερε καφέδες για όλους και κάθισε στην άκρη του τραπεζιού.",
+      "en": "Stathis brought coffees for everyone and sat down at the end of the table."
+     }
+    ],
+    [
+     {
+      "x": "Να το ξέρετε από την αρχή: εγώ θέλω το ξενοδοχείο.",
+      "en": "So you know from the start: I want the hotel.",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Κοιτάξτε γύρω σας. Αν ήταν ανοιχτό το ξενοδοχείο, το μαγαζί μου θα ήταν γεμάτο και τον Οκτώβριο.",
+      "en": "Look around you. If the hotel were open, my café would be full in October too.",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Τώρα έχω εφτά πελάτες, και κερνάει το μαγαζί.",
+      "en": "Now I've got seven customers, and it's on the house.",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Η Κλειώ δεν του απάντησε. Άνοιξε τον φάκελό της και σηκώθηκε όρθια.",
+      "en": "Kleio didn't answer him. She opened her folder and stood up."
+     }
+    ],
+    [
+     {
+      "x": "Το δημοτικό συμβούλιο πήρε την απόφαση τον Ιούλιο, όταν οι μισοί ήμασταν σε διακοπές και οι άλλοι μισοί δουλεύαμε δώδεκα ώρες τη μέρα.",
+      "en": "The town council took the decision in July, when half of us were on holiday and the other half were working twelve hours a day.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Αν το είχαμε μάθει τότε, θα είχαμε μαζέψει χίλιες υπογραφές μέσα σε μια εβδομάδα.",
+      "en": "If we had found out then, we would have collected a thousand signatures within a week.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Τώρα η απόφαση έχει παρθεί, και μια προσφυγή στο δικαστήριο θα κρατούσε χρόνια.",
+      "en": "Now the decision has been taken, and an appeal to the court would take years.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Και ποιος θα πλήρωνε τον δικηγόρο;",
+      "en": "And who would pay the lawyer?",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Η δικηγόρος είμαι εγώ, Στάθη.",
+      "en": "I'm the lawyer, Stathis.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Ο κυρ Βασίλης, που μέχρι τότε δεν είχε πει λέξη, ακούμπησε το φλιτζάνι του στο τραπέζι.",
+      "en": "Mr Vasilis, who until then hadn't said a word, put his cup down on the table."
+     },
+     {
+      "x": "Αν ζούσε η γυναίκα μου, θα είχε αλυσοδεθεί στην πόρτα της αποθήκης από τον Ιούλιο.",
+      "en": "If my wife were alive, she would have chained herself to the warehouse door back in July.",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Όλοι γέλασαν, ακόμα και ο Στάθης. Μόνο η Κλειώ δεν γέλασε.",
+      "en": "Everyone laughed, even Stathis. Only Kleio didn't laugh."
+     },
+     {
+      "x": "Μακάρι να ζούσε, κυρ Βασίλη. Θα τη χρειαζόμασταν.",
+      "en": "I wish she were alive, Mr Vasilis. We'd need her.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Γύρισαν στα Βαπόρια με τα πόδια, η Σάρα και η Κλειώ μπροστά, ο κυρ Βασίλης λίγο πιο πίσω.",
+      "en": "They walked back to Vaporia, Sara and Kleio in front, Mr Vasilis a little way behind."
+     },
+     {
+      "x": "Η Κλειώ μιλούσε γρήγορα, σαν να ήθελε να τα πει όλα πριν φτάσουν.",
+      "en": "Kleio talked fast, as if she wanted to say it all before they got there."
+     },
+     {
+      "x": "Είπε στη Σάρα ότι ήταν διαζευγμένη και ότι το μικρό της δικηγορικό γραφείο στην πλατεία Μιαούλη είχε πολλή δουλειά και λίγα λεφτά.",
+      "en": "She told Sara that she was divorced and that her small law office on Miaouli square had a lot of work and little money."
+     },
+     {
+      "x": "Μετά μίλησε για τον Φοίβο.",
+      "en": "Then she talked about Phoivos."
+     },
+     {
+      "x": "Παίζει πιάνο κάθε βράδυ ως τα μεσάνυχτα και ανοίγει τα βιβλία του μόνο την Κυριακή. Φέτος πρέπει να διαλέξει λύκειο, και δεν θέλει να το συζητάει.",
+      "en": "He plays the piano every evening until midnight and only opens his books on Sunday. This year he has to choose his upper secondary school (λύκειο), and he won't talk about it.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Μακάρι να διάβαζε όσο παίζει.",
+      "en": "If only he studied as much as he plays.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Δεν τον έχω ακούσει ποτέ από τον τοίχο.",
+      "en": "I've never heard him through the wall.",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Παίζει με ακουστικά, ευτυχώς για τους γείτονες. Αλλά παίζει πολύ ωραία, και αυτό ακριβώς φοβάμαι.",
+      "en": "He plays with headphones, luckily for the neighbours. But he plays beautifully, and that's exactly what I'm afraid of.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Εκείνο το βράδυ η Σάρα δεν μπορούσε να κοιμηθεί.",
+      "en": "That night Sara couldn't sleep."
+     },
+     {
+      "x": "Όπως πάντα, διάβαζε πιο μπροστά από εκεί που μετέφραζε, και άνοιξε στον υπολογιστή τις φωτογραφίες του Μαρτίου του 1878.",
+      "en": "As always, she read ahead of where she was translating, and she opened the photographs of March 1878 on the computer."
+     },
+     {
+      "x": "Το βρίκι του Στέφανου, η «Ευαγγελίστρια», είχε χαθεί έξω από την Κρήτη με εννιά ναύτες, και το φορτίο δεν ήταν ασφαλισμένο.",
+      "en": "Stefanos's brig, the «Evangelistria», had been lost off Crete with nine sailors, and the cargo wasn't insured."
+     },
+     {
+      "x": "Η Αικατερίνη έγραφε ότι ο Στέφανος καθόταν κάθε βράδυ στο σκοτάδι και δεν άφηνε κανέναν να ανάψει τη λάμπα.",
+      "en": "Aikaterini wrote that Stefanos sat in the dark every evening and wouldn't let anyone light the lamp."
+     },
+     {
+      "x": "Στο τέλος της σελίδας, με γράμματα πιο μικρά από τα συνηθισμένα, είχε γράψει: «Αν δεν το είχε στείλει τον χειμώνα, θα ζούσαν ακόμα οι ναύτες μας.»",
+      "en": "At the bottom of the page, in letters smaller than usual, she had written: \"If he had not sent it in winter, our sailors would still be alive.\""
+     },
+     {
+      "x": "Η Σάρα μετέφρασε τη φράση τρεις φορές, και καμία μετάφραση δεν της άρεσε.",
+      "en": "Sara translated the sentence three times, and she didn't like any of the translations."
+     }
+    ],
+    [
+     {
+      "x": "Το πρωί, στη σκάλα, η Κλειώ κρατούσε την εφημερίδα του νησιού.",
+      "en": "In the morning, on the stairs, Kleio was holding the island paper."
+     },
+     {
+      "x": "Στην πρώτη σελίδα ήταν η φωτογραφία ενός άντρα με σοβαρό πρόσωπο, και από κάτω: «Μάρκος Βιτάλης, ο αρχιτέκτονας του ξενοδοχείου. Γεννήθηκε στην Άνω Σύρο.»",
+      "en": "On the front page was a photograph of a man with a serious face, and under it: \"Markos Vitalis, the hotel's architect. Born in Ano Syros.\""
+     },
+     {
+      "x": "Τον ξέρετε;",
+      "en": "Do you know him?",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Η Κλειώ κοίταξε για λίγο τη φωτογραφία.",
+      "en": "Kleio looked at the photograph for a moment."
+     },
+     {
+      "x": "Τον ξέρω. Πηγαίναμε μαζί σχολείο.",
+      "en": "I know him. We were at school together.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Δίπλωσε την εφημερίδα και μπήκε στο σπίτι χωρίς άλλη λέξη.",
+      "en": "She folded the paper and went into the house without another word."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "τα ακουστικά",
+     "en": "headphones"
+    },
+    {
+     "x": "η συνέλευση των κατοίκων",
+     "en": "residents' meeting"
+    },
+    {
+     "x": "η Μεγάλη Αποθήκη",
+     "en": "the Big Warehouse"
+    },
+    {
+     "x": "ανάμεσά τους",
+     "en": "among them"
+    },
+    {
+     "x": "όρθιος, όρθια",
+     "en": "standing"
+    },
+    {
+     "x": "οι διακοπές",
+     "en": "holidays"
+    },
+    {
+     "x": "μέσα σε μια εβδομάδα",
+     "en": "within a week"
+    },
+    {
+     "x": "το φλιτζάνι",
+     "en": "cup"
+    },
+    {
+     "x": "αλυσοδένομαι (αλυσοδέθηκα)",
+     "en": "I chain myself (to something)"
+    },
+    {
+     "x": "σαν να",
+     "en": "as if"
+    },
+    {
+     "x": "πιο μπροστά από",
+     "en": "ahead of"
+    },
+    {
+     "x": "το βρίκι",
+     "en": "brig, a two-masted sailing ship"
+    },
+    {
+     "x": "η «Ευαγγελίστρια»",
+     "en": "the «Evangelistria», the brig's name"
+    },
+    {
+     "x": "το φορτίο",
+     "en": "cargo"
+    },
+    {
+     "x": "ασφαλισμένος",
+     "en": "insured"
+    },
+    {
+     "x": "η Άνω Σύρος",
+     "en": "Ano Syros, the old hill town above the harbour"
+    },
+    {
+     "x": "διπλώνω (δίπλωσα)",
+     "en": "I fold"
+    },
+    {
+     "x": "το πιάνο",
+     "en": "piano"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Πόσοι άνθρωποι ήρθαν στην πρώτη συνέλευση;",
+     "en": "How many people came to the first meeting?",
+     "options": [
+      "πενήντα",
+      "εφτά",
+      "χίλιοι"
+     ],
+     "optionsEn": [
+      "fifty",
+      "seven",
+      "a thousand"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Γιατί θέλει ο Στάθης το ξενοδοχείο;",
+     "en": "Why does Stathis want the hotel?",
+     "options": [
+      "Γιατί η αποθήκη είναι επικίνδυνη.",
+      "Γιατί θα δούλευε ο ίδιος στο ξενοδοχείο.",
+      "Γιατί το καφέ του θα είχε πελάτες και τον Οκτώβριο."
+     ],
+     "optionsEn": [
+      "Because the warehouse is dangerous.",
+      "Because he would work at the hotel himself.",
+      "Because his café would have customers in October too."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι θα είχαν κάνει οι κάτοικοι, αν είχαν μάθει την απόφαση τον Ιούλιο;",
+     "en": "What would the residents have done if they had found out about the decision in July?",
+     "options": [
+      "Θα είχαν μαζέψει χίλιες υπογραφές.",
+      "Θα είχαν πάει στο δικαστήριο.",
+      "Θα είχαν αγοράσει την αποθήκη."
+     ],
+     "optionsEn": [
+      "They would have collected a thousand signatures.",
+      "They would have gone to court.",
+      "They would have bought the warehouse."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι λέει η Κλειώ για μια προσφυγή στο δικαστήριο;",
+     "en": "What does Kleio say about an appeal to the court?",
+     "options": [
+      "Θα την κέρδιζαν σίγουρα.",
+      "Θα κρατούσε χρόνια.",
+      "Θα την πλήρωνε ο Στάθης."
+     ],
+     "optionsEn": [
+      "They would certainly win it.",
+      "It would take years.",
+      "Stathis would pay for it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι καταλαβαίνουμε από τη φράση «Η δικηγόρος είμαι εγώ»;",
+     "en": "What do we understand from the sentence \"I'm the lawyer\"?",
+     "options": [
+      "Η Κλειώ θα δουλέψει για τους κατοίκους δωρεάν.",
+      "Η Κλειώ θέλει να πληρώσει ο Στάθης.",
+      "Η Κλειώ δεν θέλει να βοηθήσει."
+     ],
+     "optionsEn": [
+      "Kleio will work for the residents without asking for money.",
+      "Kleio wants Stathis to pay.",
+      "Kleio doesn't want to help."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι θα είχε κάνει η γυναίκα του κυρ Βασίλη, αν ζούσε;",
+     "en": "What would Mr Vasilis's wife have done if she were alive?",
+     "options": [
+      "Θα είχε μιλήσει στον δήμαρχο.",
+      "Θα είχε φύγει από το νησί.",
+      "Θα είχε αλυσοδεθεί στην πόρτα της αποθήκης."
+     ],
+     "optionsEn": [
+      "She would have spoken to the mayor.",
+      "She would have left the island.",
+      "She would have chained herself to the warehouse door."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι εύχεται η Κλειώ για τον Φοίβο;",
+     "en": "What does Kleio wish for Phoivos?",
+     "options": [
+      "Να έπαιζε πιο πολύ πιάνο.",
+      "Να διάβαζε όσο παίζει πιάνο.",
+      "Να πήγαινε σε λύκειο στην Αθήνα."
+     ],
+     "optionsEn": [
+      "That he played the piano more.",
+      "That he studied as much as he plays the piano.",
+      "That he went to a λύκειο in Athens."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι γράφει η Αικατερίνη για το βρίκι;",
+     "en": "What does Aikaterini write about the brig?",
+     "options": [
+      "Ότι οι ναύτες θα ζούσαν, αν δεν είχε φύγει τον χειμώνα.",
+      "Ότι γύρισε στο λιμάνι τον χειμώνα.",
+      "Ότι το φορτίο ήταν ασφαλισμένο."
+     ],
+     "optionsEn": [
+      "That the sailors would be alive if it hadn't sailed in winter.",
+      "That it came back to the harbour in winter.",
+      "That the cargo was insured."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι ξέρουμε για τον Μάρκο Βιτάλη στο τέλος;",
+     "en": "What do we know about Markos Vitalis at the end?",
+     "options": [
+      "Είναι δικηγόρος στην Αθήνα.",
+      "Γεννήθηκε στα Βαπόρια.",
+      "Είναι ο αρχιτέκτονας του ξενοδοχείου και πήγαινε σχολείο με την Κλειώ."
+     ],
+     "optionsEn": [
+      "He's a lawyer in Athens.",
+      "He was born in Vaporia.",
+      "He's the hotel's architect and went to school with Kleio."
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-03-t1",
+   "title": "The residents' group chat",
+   "band": "B2",
+   "paras": [
+    [
+     {
+      "x": "«Κάτοικοι Λιμανιού»",
+      "en": "\"Harbour Residents\""
+     },
+     {
+      "x": "Καλησπέρα σε όλους! Άνοιξα αυτή την ομάδα για όσους ήρθαν απόψε και για όσους θέλουν να μάθουν τι γίνεται με την αποθήκη. Προσθέστε όποιον γείτονα θέλετε.",
+      "en": "Good evening, everyone! I've opened this group for those who came tonight and for anyone who wants to know what's happening with the warehouse. Add any neighbour you like.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Ευχαριστούμε, Κλειώ. Κρίμα που ήμασταν τόσο λίγοι. Αν είχαν έρθει και οι νέοι, θα ήταν αλλιώς.",
+      "en": "Thank you, Kleio. A pity there were so few of us. If the young people had come too, it would have been different.",
+      "s": "Αλίκη"
+     },
+     {
+      "x": "Οι νέοι δουλεύουν, Αλίκη μου. Ή έχουν φύγει για την Αθήνα. Αν άνοιγε το ξενοδοχείο, θα έμεναν.",
+      "en": "The young people are working, Aliki dear. Or they've left for Athens. If the hotel opened, they would stay.",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Στάθη, κανείς δεν λέει όχι στη δουλειά. Λέμε ότι έπρεπε να μας ρωτήσουν. Μακάρι να είχε έρθει κάποιος από τον δήμο να μας εξηγήσει το σχέδιο.",
+      "en": "Stathis, nobody's saying no to work. We're saying they should have asked us. I wish someone from the council had come to explain the plan to us.",
+      "s": "Φωτεινή"
+     },
+     {
+      "x": "Συμφωνώ με τη Φωτεινή. Η απόφαση έχει παρθεί χωρίς καμία συζήτηση.",
+      "en": "I agree with Fotini. The decision has been taken without any discussion.",
+      "s": "Στράτος"
+     }
+    ],
+    [
+     {
+      "x": "Ακριβώς. Πρώτα απ' όλα, ένα φυλλάδιο για όλο το λιμάνι. Ποιος μπορεί να το τυπώσει;",
+      "en": "Exactly. First of all, a leaflet for the whole harbour. Who can print it?",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Εγώ! Στο γραφείο μου έχουμε εκτυπωτή. Στείλε μου το κείμενο ως την Τετάρτη, και μέχρι την Πέμπτη θα έχω τυπώσει διακόσια.",
+      "en": "Me! We've got a printer at my office. Send me the text by Wednesday, and by Thursday I'll have printed two hundred.",
+      "s": "Νεφέλη"
+     },
+     {
+      "x": "Να το γράψουμε και στα αγγλικά; Μένουν πολλοί ξένοι στα Βαπόρια.",
+      "en": "Shall we write it in English too? A lot of foreigners live in Vaporia.",
+      "s": "Αλίκη"
+     },
+     {
+      "x": "Καλή ιδέα. Θα ρωτήσω τη Σάρα, τη μεταφράστρια που μένει δίπλα μου.",
+      "en": "Good idea. I'll ask Sara, the translator who lives next door to me.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Εγώ πάντως θα πω την άποψή μου. Αν είχε ανοίξει ένα ξενοδοχείο πριν από δέκα χρόνια, το λιμάνι δεν θα ήταν άδειο τον χειμώνα.",
+      "en": "Anyway, I'll say what I think. If a hotel had opened ten years ago, the harbour wouldn't be empty in winter.",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Κι αν γινόταν ξενοδοχείο, πού θα δένανε οι βάρκες μας; Ρώτησε κανείς τους ψαράδες;",
+      "en": "And if it became a hotel, where would our boats tie up? Did anyone ask the fishermen?",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Στράτο, έχεις δίκιο. Αν έφευγαν οι βάρκες από το λιμάνι, θα χανόταν κάτι που υπάρχει εδώ διακόσια χρόνια. Μακάρι να το είχαν σκεφτεί αυτό στο δημοτικό συμβούλιο.",
+      "en": "Stratos, you're right. If the boats left the harbour, something that has been here for two hundred years would be lost. If only they had thought of that at the town council.",
+      "s": "Αλίκη"
+     }
+    ],
+    [
+     {
+      "x": "Παιδιά, μη μαλώνετε εδώ. Ελάτε την Πέμπτη να τα πούμε από κοντά.",
+      "en": "Folks, don't argue here. Come on Thursday and we'll talk in person.",
+      "s": "Φωτεινή"
+     },
+     {
+      "x": "Την Πέμπτη στις εφτά, πάλι στο καφέ του Στάθη, αν δεν σε πειράζει, Στάθη.",
+      "en": "Thursday at seven, at Stathis's café again, if you don't mind, Stathis.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Κανένα πρόβλημα. Κερνάει το μαγαζί, όπως πάντα.",
+      "en": "No problem. It's on the house, as always.",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Τέλεια. Κλειώ, μην ξεχάσεις το κείμενο!",
+      "en": "Great. Kleio, don't forget the text!",
+      "s": "Νεφέλη"
+     },
+     {
+      "x": "Θα φέρω και τα παιδιά της τάξης μου να ζωγραφίσουν το λιμάνι για το φυλλάδιο. Αν τους το είχα πει νωρίτερα, θα είχαν τελειώσει ήδη!",
+      "en": "I'll bring the children in my class too, to draw the harbour for the leaflet. If I had told them earlier, they would have finished already!",
+      "s": "Φωτεινή"
+     },
+     {
+      "x": "Δεν θα το ξεχάσω. Καληνύχτα σε όλους, και ευχαριστώ.",
+      "en": "I won't forget it. Good night, everyone, and thank you.",
+      "s": "Κλειώ"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "η ομάδα",
+     "en": "group"
+    },
+    {
+     "x": "προσθέτω (πρόσθεσα)",
+     "en": "I add"
+    },
+    {
+     "x": "Αλίκη μου",
+     "en": "Aliki dear"
+    },
+    {
+     "x": "πρώτα απ' όλα",
+     "en": "first of all"
+    },
+    {
+     "x": "το φυλλάδιο",
+     "en": "leaflet"
+    },
+    {
+     "x": "τυπώνω (τύπωσα)",
+     "en": "I print"
+    },
+    {
+     "x": "ο εκτυπωτής",
+     "en": "printer"
+    },
+    {
+     "x": "πάντως",
+     "en": "anyway, all the same"
+    },
+    {
+     "x": "δένανε",
+     "en": "would tie up (= έδεναν, spoken)"
+    },
+    {
+     "x": "από κοντά",
+     "en": "in person, face to face"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Για ποιους άνοιξε η Κλειώ την ομάδα;",
+     "en": "Who did Kleio open the group for?",
+     "options": [
+      "μόνο για τους ψαράδες του λιμανιού",
+      "για όσους ήρθαν στη συνέλευση και για όσους θέλουν να μάθουν για την αποθήκη",
+      "για τους ξένους που μένουν στα Βαπόρια"
+     ],
+     "optionsEn": [
+      "only for the harbour's fishermen",
+      "for those who came to the meeting and for anyone who wants to know about the warehouse",
+      "for the foreigners who live in Vaporia"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι πιστεύει ο Στάθης για τους νέους;",
+     "en": "What does Stathis believe about the young people?",
+     "options": [
+      "Θα έμεναν στο νησί, αν άνοιγε το ξενοδοχείο.",
+      "Δεν τους ενδιαφέρει η αποθήκη.",
+      "Δεν θέλουν να δουλεύουν."
+     ],
+     "optionsEn": [
+      "They would stay on the island if the hotel opened.",
+      "They aren't interested in the warehouse.",
+      "They don't want to work."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι εύχεται η Φωτεινή;",
+     "en": "What does Fotini wish?",
+     "options": [
+      "Να άνοιγε σύντομα το ξενοδοχείο.",
+      "Να ερχόταν ο Στάθης στη συνάντηση.",
+      "Να είχε έρθει κάποιος από τον δήμο να εξηγήσει το σχέδιο."
+     ],
+     "optionsEn": [
+      "That the hotel opened soon.",
+      "That Stathis came to the meeting.",
+      "That someone from the council had come to explain the plan."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Ποιος θα τυπώσει το φυλλάδιο;",
+     "en": "Who will print the leaflet? Answer in Greek.",
+     "accept": [
+      "η Νεφέλη",
+      "Νεφέλη",
+      "Η Νεφέλη"
+     ]
+    },
+    {
+     "q": "Τι ρωτάει ο Στράτος;",
+     "en": "What does Stratos ask?",
+     "options": [
+      "Πόσο θα κοστίσει το ξενοδοχείο.",
+      "Πού θα δένουν οι ψαράδες τις βάρκες τους.",
+      "Πότε θα είναι η επόμενη συνάντηση."
+     ],
+     "optionsEn": [
+      "How much the hotel will cost.",
+      "Where the fishermen will tie up their boats.",
+      "When the next meeting will be."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Πού και πότε θα γίνει η επόμενη συνάντηση;",
+     "en": "Where and when will the next meeting be?",
+     "options": [
+      "την Τετάρτη στις εφτά, στο γραφείο της Κλειώς",
+      "την Πέμπτη στις εφτά, στο γραφείο της Νεφέλης",
+      "την Πέμπτη στις εφτά, στο καφέ του Στάθη"
+     ],
+     "optionsEn": [
+      "on Wednesday at seven, at Kleio's office",
+      "on Thursday at seven, at Nefeli's office",
+      "on Thursday at seven, at Stathis's café"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "b2-03-t2",
+   "title": "If I had stayed",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {
+     "id": "Α",
+     "para": 2,
+     "at": 4
+    },
+    {
+     "id": "Β",
+     "para": 4,
+     "at": 1
+    },
+    {
+     "id": "Γ",
+     "para": 6,
+     "at": 4
+    }
+   ],
+   "paras": [
+    [
+     {
+      "x": "Έφυγα από τη Σύρο ένα πρωί του Σεπτεμβρίου, με το πλοίο των εφτά.",
+      "en": "I left Syros one morning in September, on the seven o'clock boat."
+     },
+     {
+      "x": "Ήμουν δεκαοχτώ χρονών και είχα μια βαλίτσα, μια διεύθυνση στην Αθήνα και μια δουλειά σε ένα τυπογραφείο, που μου την είχε βρει ο θείος μου.",
+      "en": "I was eighteen and I had a suitcase, an address in Athens and a job at a printing works, which my uncle had found for me."
+     },
+     {
+      "x": "Η μητέρα μου έκλαιγε στην προβλήτα· ο πατέρας μου δεν ήρθε καθόλου.",
+      "en": "My mother was crying on the quay; my father didn't come at all."
+     },
+     {
+      "x": "Από το κατάστρωμα κοίταζα την πόλη να μικραίνει και δεν ένιωθα καμία λύπη.",
+      "en": "From the deck I watched the town grow smaller and I felt no sorrow at all."
+     },
+     {
+      "x": "Ένιωθα μόνο ότι, επιτέλους, άρχιζε η ζωή μου.",
+      "en": "All I felt was that, at last, my life was beginning."
+     },
+     {
+      "x": "Σαράντα δύο χρόνια αργότερα γύρισα με το ίδιο δρομολόγιο, για να φροντίζω τη μητέρα μου, που είναι πια ενενήντα.",
+      "en": "Forty-two years later I came back on the same route, to look after my mother, who is ninety now."
+     }
+    ],
+    [
+     {
+      "x": "Συχνά αναρωτιέμαι τι θα είχε γίνει αν είχα μείνει.",
+      "en": "I often wonder what would have happened if I had stayed."
+     },
+     {
+      "x": "Η απάντηση είναι απλή, και λίγο σκληρή.",
+      "en": "The answer is simple, and a little harsh."
+     },
+     {
+      "x": "Αν είχα μείνει, θα είχα γίνει ψαράς σαν τον πατέρα μου, ή τίποτα.",
+      "en": "If I had stayed, I would have become a fisherman like my father, or nothing."
+     },
+     {
+      "x": "Στα δεκαέξι μου τον βοηθούσα κάθε καλοκαίρι στη βάρκα, και μισούσα κάθε λεπτό: το κρύο της αυγής, τα δίχτυα, τη μυρωδιά.",
+      "en": "At sixteen I helped him in the boat every summer, and I hated every minute: the cold at dawn, the nets, the smell."
+     },
+     {
+      "x": "Και θα είχε δίκιο.",
+      "en": "And he would be right."
+     },
+     {
+      "x": "Η θάλασσα έθρεψε την οικογένειά μας για τρεις γενιές.",
+      "en": "The sea fed our family for three generations."
+     },
+     {
+      "x": "Εγώ όμως ήθελα βιβλία, δρόμους με φώτα, ανθρώπους που δεν ήξεραν ποιος ήταν ο πατέρας μου.",
+      "en": "But I wanted books, streets with lights, people who didn't know who my father was."
+     }
+    ],
+    [
+     {
+      "x": "Στην Αθήνα βρήκα όσα ήθελα, και μερικά που δεν ήξερα ότι τα ήθελα.",
+      "en": "In Athens I found everything I wanted, and some things I didn't know I wanted."
+     },
+     {
+      "x": "Τελείωσα το λύκειο σε νυχτερινό σχολείο, δούλεψα σε εφημερίδες, παντρεύτηκα, μεγάλωσα δύο παιδιά.",
+      "en": "I finished school at a night school, worked on newspapers, got married, brought up two children."
+     },
+     {
+      "x": "Έγινα κάποιος που δεν θα είχα γίνει ποτέ στο νησί.",
+      "en": "I became someone I would never have become on the island."
+     },
+     {
+      "x": "Η Αθήνα όμως μου πήρε κάτι που δεν το καταλάβαινα τότε: τον χρόνο με τους γονείς μου.",
+      "en": "But Athens took something from me that I didn't understand then: time with my parents."
+     },
+     {
+      "x": "Ερχόμουν μία εβδομάδα το καλοκαίρι, πάντα βιαστικός, πάντα με το κινητό στο χέρι.",
+      "en": "I came for one week in the summer, always in a hurry, always with my phone in my hand."
+     },
+     {
+      "x": "Όταν πέθανε ο πατέρας μου, ήμουν σε μια σύσκεψη στην Αθήνα, και έφτασα με το επόμενο πλοίο, πολύ αργά.",
+      "en": "When my father died, I was at a meeting in Athens, and I arrived on the next boat, far too late."
+     },
+     {
+      "x": "Αν είχα έρθει πιο συχνά, σήμερα δεν θα είχα τόσες τύψεις.",
+      "en": "If I had come more often, I wouldn't feel so guilty today."
+     }
+    ],
+    [
+     {
+      "x": "Οι φίλοι μου από το σχολείο έμειναν σχεδόν όλοι.",
+      "en": "My friends from school nearly all stayed."
+     },
+     {
+      "x": "Ο Μανώλης έχει ακόμα το καΐκι του πατέρα του, ο Γιώργος ανοίγει κάθε καλοκαίρι μια ταβέρνα στο λιμάνι, και η Δήμητρα είναι δασκάλα στο ίδιο δημοτικό όπου μάθαμε γράμματα.",
+      "en": "Manolis still has his father's fishing boat, Giorgos opens a taverna on the harbour every summer, and Dimitra is a teacher at the same primary school where we learnt to read and write."
+     },
+     {
+      "x": "Τους βλέπω στο καφενείο, και μου μιλάνε σαν να έφυγα χτες.",
+      "en": "I see them at the kafeneio, and they talk to me as if I left yesterday."
+     },
+     {
+      "x": "Αν διάβαζαν αυτό το κείμενο, θα γελούσαν.",
+      "en": "If they read this piece, they would laugh."
+     },
+     {
+      "x": "Ο Μανώλης θα έλεγε ότι οι Αθηναίοι γράφουν για τη θάλασσα επειδή δεν τη δουλεύουν.",
+      "en": "Manolis would say that Athenians write about the sea because they don't work on it."
+     },
+     {
+      "x": "Και η Δήμητρα θα με ρωτούσε, όπως με ρωτάει κάθε φορά, γιατί άργησα σαράντα δύο χρόνια.",
+      "en": "And Dimitra would ask me, as she does every time, why I was forty-two years late."
+     }
+    ],
+    [
+     {
+      "x": "Η πόλη που βρήκα είναι πιο όμορφη από εκείνη που άφησα.",
+      "en": "The town I found is more beautiful than the one I left."
+     },
+     {
+      "x": "Τα παλιά σπίτια έχουν βαφτεί, οι πλατείες έχουν φτιαχτεί, και το καλοκαίρι το λιμάνι γεμίζει επισκέπτες από όλη την Ευρώπη.",
+      "en": "The old houses have been painted, the squares have been done up, and in summer the harbour fills with visitors from all over Europe."
+     },
+     {
+      "x": "Τον χειμώνα όμως οι δρόμοι αδειάζουν νωρίς, και πολλά παράθυρα μένουν κλειστά ως τον Μάιο.",
+      "en": "In winter, though, the streets empty early, and many windows stay shut until May."
+     },
+     {
+      "x": "Αυτά τα σπίτια δεν είναι πια σπίτια οικογενειών· είναι τα σπίτια των διακοπών κάποιων άλλων.",
+      "en": "These houses are no longer family homes; they are other people's holiday homes."
+     },
+     {
+      "x": "Όταν ήμουν παιδί, η πόλη ήταν φτωχότερη, αλλά πιο γεμάτη.",
+      "en": "When I was a child, the town was poorer, but fuller."
+     }
+    ],
+    [
+     {
+      "x": "Οι νέοι φεύγουν και σήμερα, όπως έφυγα εγώ.",
+      "en": "Young people still leave today, as I did."
+     },
+     {
+      "x": "Πηγαίνουν στην Αθήνα για να σπουδάσουν, και λίγοι γυρίζουν.",
+      "en": "They go to Athens to study, and few come back."
+     },
+     {
+      "x": "Μερικοί πηγαίνουν πιο μακριά, στη Γερμανία ή στην Αυστραλία, και ξενιτεύονται για πάντα, όπως οι παππούδες τους.",
+      "en": "Some go further, to Germany or Australia, and settle abroad for good, as their grandparents did."
+     },
+     {
+      "x": "Θα τους έλεγα να μείνουν;",
+      "en": "Would I tell them to stay?"
+     },
+     {
+      "x": "Άλλωστε, αν μου το είχε πει κάποιος, δεν θα τον είχα ακούσει.",
+      "en": "Besides, if someone had told me, I wouldn't have listened to him."
+     },
+     {
+      "x": "Ένα μόνο θα τους έλεγα: να έρχονται συχνά, όσο ζουν οι γονείς τους.",
+      "en": "I would tell them only one thing: to come often, while their parents are alive."
+     }
+    ],
+    [
+     {
+      "x": "Η μητέρα μου με ρωτάει κάθε πρωί πότε φεύγω.",
+      "en": "My mother asks me every morning when I'm leaving."
+     },
+     {
+      "x": "Της λέω «σύντομα», και δεν το πιστεύει κανείς από τους δύο μας.",
+      "en": "I tell her \"soon\", and neither of us believes it."
+     },
+     {
+      "x": "Στα δεκαοχτώ νόμιζα ότι μια απόφαση είναι αμετάκλητη, ότι διαλέγεις μία φορά και μετά ζεις με την επιλογή σου.",
+      "en": "At eighteen I thought a decision was final, that you choose once and then live with your choice."
+     },
+     {
+      "x": "Σήμερα ξέρω ότι δεν διαλέγει κανείς μία φορά.",
+      "en": "Today I know that nobody chooses once."
+     },
+     {
+      "x": "Διαλέγει κάθε χρόνο, κάθε φορά που ένα πλοίο φεύγει από το λιμάνι και εκείνος μένει στην προβλήτα.",
+      "en": "You choose every year, every time a ship leaves the harbour and you stay on the quay."
+     },
+     {
+      "x": "Φέτος, για πρώτη φορά, κοιτάζω το πλοίο να φεύγει και δεν θέλω να είμαι πάνω του.",
+      "en": "This year, for the first time, I watch the ship leave and I don't want to be on it."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "το τυπογραφείο",
+     "en": "printing works"
+    },
+    {
+     "x": "μικραίνω",
+     "en": "I get smaller"
+    },
+    {
+     "x": "η αυγή",
+     "en": "dawn"
+    },
+    {
+     "x": "τα δίχτυα",
+     "en": "nets"
+    },
+    {
+     "x": "θρέφω (έθρεψα)",
+     "en": "I feed"
+    },
+    {
+     "x": "νυχτερινός, νυχτερινή, νυχτερινό",
+     "en": "night (adj)"
+    },
+    {
+     "x": "βιαστικός, βιαστική, βιαστικό",
+     "en": "in a hurry"
+    },
+    {
+     "x": "η σύσκεψη",
+     "en": "meeting (at work)"
+    },
+    {
+     "x": "το καΐκι",
+     "en": "caique, a wooden fishing boat"
+    },
+    {
+     "x": "μαθαίνω γράμματα",
+     "en": "I learn to read and write"
+    },
+    {
+     "x": "οι Αθηναίοι",
+     "en": "Athenians"
+    },
+    {
+     "x": "οι διακοπές",
+     "en": "holidays"
+    },
+    {
+     "x": "άλλωστε",
+     "en": "besides"
+    },
+    {
+     "x": "η Αυστραλία",
+     "en": "Australia"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ποια πρόταση ταιριάζει στο κενό Α;",
+     "en": "Which sentence goes in gap Α?",
+     "options": [
+      "Μερικοί από αυτούς θα είχαν φύγει κι εκείνοι, αν είχαν έναν θείο στην Αθήνα, όπως εγώ.",
+      "Ο πατέρας μου, αν ζούσε, θα έλεγε ότι αυτό δεν είναι το χειρότερο.",
+      "Αν είχε λιμάνι η Αθήνα σαν το δικό μας, θα είχε μείνει μικρή πόλη.",
+      "Δεν θα το έκανα, γιατί κανείς δεν μου το είχε πει κι εμένα."
+     ],
+     "optionsEn": [
+      "Some of them would have left too, if they had had an uncle in Athens, as I did.",
+      "My father, if he were alive, would say that this is not the worst thing.",
+      "If Athens had a harbour like ours, it would have stayed a small town.",
+      "I wouldn't do it, because nobody had told me either."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ποια πρόταση ταιριάζει στο κενό Β;",
+     "en": "Which sentence goes in gap Β?",
+     "options": [
+      "Δεν θα το έκανα, γιατί κανείς δεν μου το είχε πει κι εμένα.",
+      "Αν είχε λιμάνι η Αθήνα σαν το δικό μας, θα είχε μείνει μικρή πόλη.",
+      "Ο πατέρας μου, αν ζούσε, θα έλεγε ότι αυτό δεν είναι το χειρότερο.",
+      "Μερικοί από αυτούς θα είχαν φύγει κι εκείνοι, αν είχαν έναν θείο στην Αθήνα, όπως εγώ."
+     ],
+     "optionsEn": [
+      "I wouldn't do it, because nobody had told me either.",
+      "If Athens had a harbour like ours, it would have stayed a small town.",
+      "My father, if he were alive, would say that this is not the worst thing.",
+      "Some of them would have left too, if they had had an uncle in Athens, as I did."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Ποια πρόταση ταιριάζει στο κενό Γ;",
+     "en": "Which sentence goes in gap Γ?",
+     "options": [
+      "Δεν θα το έκανα, γιατί κανείς δεν μου το είχε πει κι εμένα.",
+      "Ο πατέρας μου, αν ζούσε, θα έλεγε ότι αυτό δεν είναι το χειρότερο.",
+      "Μερικοί από αυτούς θα είχαν φύγει κι εκείνοι, αν είχαν έναν θείο στην Αθήνα, όπως εγώ.",
+      "Αν είχε λιμάνι η Αθήνα σαν το δικό μας, θα είχε μείνει μικρή πόλη."
+     ],
+     "optionsEn": [
+      "I wouldn't do it, because nobody had told me either.",
+      "My father, if he were alive, would say that this is not the worst thing.",
+      "Some of them would have left too, if they had had an uncle in Athens, as I did.",
+      "If Athens had a harbour like ours, it would have stayed a small town."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Γιατί έφυγε ο συγγραφέας από τη Σύρο στα δεκαοχτώ;",
+     "en": "Why did the writer leave Syros at eighteen?",
+     "options": [
+      "Γιατί ο πατέρας του τον έδιωξε από το σπίτι.",
+      "Γιατί ήθελε να σπουδάσει στο πανεπιστήμιο.",
+      "Γιατί είχε μια δουλειά στην Αθήνα, που του βρήκε ο θείος του.",
+      "Γιατί δεν υπήρχαν πια ψάρια στη θάλασσα."
+     ],
+     "optionsEn": [
+      "Because his father threw him out of the house.",
+      "Because he wanted to study at university.",
+      "Because he had a job in Athens, which his uncle found for him.",
+      "Because there were no fish left in the sea."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι του πήρε η Αθήνα;",
+     "en": "What did Athens take from him?",
+     "options": [
+      "τον χρόνο με τους γονείς του",
+      "τα λεφτά του",
+      "τους φίλους του από το σχολείο",
+      "την υγεία του"
+     ],
+     "optionsEn": [
+      "time with his parents",
+      "his money",
+      "his friends from school",
+      "his health"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι θα έκαναν οι φίλοι του, αν διάβαζαν το κείμενο;",
+     "en": "What would his friends do if they read the piece?",
+     "options": [
+      "Θα θύμωναν μαζί του.",
+      "Θα έφευγαν κι εκείνοι για την Αθήνα.",
+      "Θα του έγραφαν ένα γράμμα.",
+      "Θα γελούσαν."
+     ],
+     "optionsEn": [
+      "They would be angry with him.",
+      "They would leave for Athens too.",
+      "They would write him a letter.",
+      "They would laugh."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Τι λέει ο συγγραφέας για την πόλη σήμερα;",
+     "en": "What does the writer say about the town today?",
+     "options": [
+      "Είναι πιο φτωχή από ό,τι παλιά.",
+      "Είναι πιο όμορφη, αλλά άδεια τον χειμώνα.",
+      "Είναι γεμάτη οικογένειες όλο τον χρόνο.",
+      "Δεν έχει αλλάξει καθόλου."
+     ],
+     "optionsEn": [
+      "It's poorer than it used to be.",
+      "It's more beautiful, but empty in winter.",
+      "It's full of families all year round.",
+      "It hasn't changed at all."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι θα έλεγε ο συγγραφέας στους νέους που φεύγουν;",
+     "en": "What would the writer tell the young people who leave?",
+     "options": [
+      "Να μείνουν στο νησί.",
+      "Να μη γυρίσουν ποτέ.",
+      "Να έρχονται συχνά, όσο ζουν οι γονείς τους.",
+      "Να ξενιτευτούν όσο πιο μακριά μπορούν."
+     ],
+     "optionsEn": [
+      "To stay on the island.",
+      "Never to come back.",
+      "To come often, while their parents are alive.",
+      "To go and live as far away as they can."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι καταλαβαίνουμε από την τελευταία παράγραφο;",
+     "en": "What do we understand from the last paragraph?",
+     "options": [
+      "Θα φύγει σύντομα για την Αθήνα.",
+      "Θα πάρει τη μητέρα του στην Αθήνα.",
+      "Η μητέρα του θέλει να φύγει από το νησί.",
+      "Μπορεί να μείνει στο νησί."
+     ],
+     "optionsEn": [
+      "He will soon leave for Athens.",
+      "He will take his mother to Athens.",
+      "His mother wants to leave the island.",
+      "He may stay on the island."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Ποια λέξη του κειμένου σημαίνει «φεύγω να ζήσω σε ξένη χώρα»;",
+     "en": "Which word in the text means \"I leave to live in a foreign country\"?",
+     "options": [
+      "διαλέγω",
+      "ξενιτεύομαι",
+      "γυρίζω",
+      "μικραίνω"
+     ],
+     "optionsEn": [
+      "διαλέγω",
+      "ξενιτεύομαι",
+      "γυρίζω",
+      "μικραίνω"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-03-h1",
+   "title": "Four voice messages",
+   "band": "B2",
+   "kind": "messages",
+   "twice": true,
+   "speakersNote": "Four voice messages on Sara's phone: from Kleio, Mrs Euterpi, Mr Vasilis and Maria from the island radio.",
+   "paras": [
+    [
+     {
+      "x": "Σάρα, καλησπέρα, η Κλειώ είμαι, από δίπλα.",
+      "en": "Sara, good evening, it's Kleio, from next door.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Για την Πέμπτη: δεν θα μαζευτούμε στο καφέ του Στάθη, αλλά στο γραφείο μου, στην πλατεία Μιαούλη, στον πρώτο όροφο.",
+      "en": "About Thursday: we won't meet at Stathis's café, but at my office, on Miaouli square, on the first floor.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Στις εφτά... όχι, συγγνώμη, στις εφτά και μισή, γιατί στις εφτά έχω ακόμα πελάτη.",
+      "en": "At seven... no, sorry, at half past seven, because at seven I've still got a client.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Και κάτι ακόμα: αν μπορούσατε να φέρετε την ανακοίνωση του δήμου μεταφρασμένη στα αγγλικά, θα μας βοηθούσε πολύ.",
+      "en": "And one more thing: if you could bring the council's notice translated into English, it would help us a lot.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Αν οι ξένοι των Βαπορίων δεν καταλαβαίνουν τι γράφει, δεν θα έρθουν ποτέ. Ευχαριστώ, καληνύχτα.",
+      "en": "If the foreigners in Vaporia don't understand what it says, they'll never come. Thank you, good night.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Κυρία Χιουζ, καλημέρα σας, Ευτέρπη Ραφαήλ από το μουσείο.",
+      "en": "Ms Hughes, good morning, Euterpi Rafail from the museum.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Σας ενημερώνω ότι τη Δευτέρα το αναγνωστήριο θα είναι κλειστό, γιατί έρχονται οι ηλεκτρολόγοι.",
+      "en": "I'm letting you know that on Monday the reading room will be closed, because the electricians are coming.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Αν το είχα μάθει νωρίτερα, θα σας το είχα πει την Παρασκευή.",
+      "en": "If I had found out earlier, I would have told you on Friday.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Μπορείτε όμως να δουλέψετε στο γραφείο σας με τις φωτογραφίες. Την Τρίτη όλα κανονικά, από τις εννιά.",
+      "en": "But you can work in your office with the photographs. On Tuesday everything as usual, from nine.",
+      "s": "κυρία Ευτέρπη"
+     }
+    ],
+    [
+     {
+      "x": "Κυρία Σάρα, ο Βασίλης είμαι.",
+      "en": "Mrs Sara, it's Vasilis.",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Η κόρη μου δεν θα έρθει απόψε. Το πλοίο της ακυρώθηκε, έχει απαγορευτικό από το μεσημέρι.",
+      "en": "My daughter won't be coming tonight. Her ship has been cancelled; there's been a sailing ban since midday.",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Στην αρχή νόμιζα ότι ήταν απεργία, αλλά όχι, είναι ο αέρας, εννιά μποφόρ.",
+      "en": "At first I thought it was a strike, but no, it's the wind, force nine.",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Μακάρι να ερχόταν. Είχα μαγειρέψει γεμιστά για τρεις.",
+      "en": "I wish she were coming. I had cooked stuffed vegetables for three.",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Αν δεν έχετε φάει, κατεβείτε στον πρώτο όροφο. Δεν μου αρέσει να τρώω μόνος μου.",
+      "en": "If you haven't eaten, come down to the first floor. I don't like eating on my own.",
+      "s": "κυρ Βασίλης"
+     }
+    ],
+    [
+     {
+      "x": "Σάρα, γεια! Η Μαρία είμαι, από το ραδιόφωνο.",
+      "en": "Sara, hi! It's Maria, from the radio.",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Πήρα τον αριθμό σου από την κυρία Ευτέρπη, ελπίζω να μη σε πειράζει.",
+      "en": "I got your number from Mrs Euterpi; I hope you don't mind.",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Θα ήθελα πολύ να σου πάρω μια συνέντευξη για το ημερολόγιο, για την πρωινή εκπομπή.",
+      "en": "I'd really like to interview you about the diary, for the morning programme.",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Αν έχεις χρόνο την Παρασκευή, έλα στο στούντιο στις εννιά και μισή· θα κρατήσει είκοσι λεπτά.",
+      "en": "If you have time on Friday, come to the studio at half past nine; it'll take twenty minutes.",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Αν δεν μπορείς, πες μου άλλη μέρα. Και μην ανησυχείς, δεν θα σε ρωτήσω για μυστικά... ή μόνο για λίγα! Φιλιά.",
+      "en": "If you can't, tell me another day. And don't worry, I won't ask you about secrets... or only a few! Love.",
+      "s": "Μαρία"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "μαζεύομαι",
+     "en": "I meet, get together"
+    },
+    {
+     "x": "μεταφρασμένος, μεταφρασμένη, μεταφρασμένο",
+     "en": "translated"
+    },
+    {
+     "x": "η απεργία",
+     "en": "strike"
+    },
+    {
+     "x": "τα μποφόρ",
+     "en": "Beaufort (wind force; never changes)"
+    },
+    {
+     "x": "τα γεμιστά",
+     "en": "stuffed tomatoes and peppers"
+    },
+    {
+     "x": "το στούντιο",
+     "en": "studio"
+    },
+    {
+     "x": "το μυστικό",
+     "en": "secret"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Πού θα γίνει η συνάντηση της Πέμπτης;",
+     "en": "Where will Thursday's meeting be?",
+     "options": [
+      "στο καφέ του Στάθη",
+      "στο γραφείο της Κλειώς",
+      "στο σπίτι του κυρ Βασίλη"
+     ],
+     "optionsEn": [
+      "at Stathis's café",
+      "at Kleio's office",
+      "at Mr Vasilis's house"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι ώρα θα αρχίσει η συνάντηση;",
+     "en": "What time will the meeting start?",
+     "options": [
+      "στις εφτά και μισή",
+      "στις εφτά",
+      "στις οχτώ"
+     ],
+     "optionsEn": [
+      "at half past seven",
+      "at seven",
+      "at eight"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι ζητάει η Κλειώ από τη Σάρα;",
+     "en": "What does Kleio ask Sara for?",
+     "options": [
+      "να μιλήσει στους ξένους των Βαπορίων",
+      "να γράψει ένα γράμμα στον δήμο",
+      "να φέρει την ανακοίνωση μεταφρασμένη στα αγγλικά"
+     ],
+     "optionsEn": [
+      "to talk to the foreigners in Vaporia",
+      "to write a letter to the council",
+      "to bring the notice translated into English"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Γιατί θα είναι κλειστό το αναγνωστήριο τη Δευτέρα;",
+     "en": "Why will the reading room be closed on Monday?",
+     "options": [
+      "Γιατί η κυρία Ευτέρπη θα λείπει.",
+      "Γιατί έρχονται οι ηλεκτρολόγοι.",
+      "Γιατί είναι αργία."
+     ],
+     "optionsEn": [
+      "Because Mrs Euterpi will be away.",
+      "Because the electricians are coming.",
+      "Because it's a public holiday."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι μπορεί να κάνει η Σάρα τη Δευτέρα;",
+     "en": "What can Sara do on Monday?",
+     "options": [
+      "να δουλέψει με τις φωτογραφίες στο γραφείο της",
+      "να δουλέψει στο αναγνωστήριο το απόγευμα",
+      "να μείνει στο σπίτι, γιατί όλο το μουσείο θα είναι κλειστό"
+     ],
+     "optionsEn": [
+      "work with the photographs in her office",
+      "work in the reading room in the afternoon",
+      "stay at home, because the whole museum will be closed"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Γιατί δεν θα έρθει η κόρη του κυρ Βασίλη;",
+     "en": "Why isn't Mr Vasilis's daughter coming?",
+     "options": [
+      "Γιατί έχει απεργία στα πλοία.",
+      "Γιατί είναι άρρωστη.",
+      "Γιατί φυσάει πολύ και τα πλοία δεν φεύγουν."
+     ],
+     "optionsEn": [
+      "Because there's a ferry strike.",
+      "Because she's ill.",
+      "Because it's very windy and the ships aren't sailing."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι προτείνει ο κυρ Βασίλης στη Σάρα;",
+     "en": "What does Mr Vasilis suggest to Sara?",
+     "options": [
+      "να του μαγειρέψει γεμιστά",
+      "να φάνε μαζί",
+      "να πάνε μαζί στο λιμάνι"
+     ],
+     "optionsEn": [
+      "that she cook him stuffed vegetables",
+      "that they eat together",
+      "that they go to the harbour together"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι θέλει η Μαρία από τη Σάρα;",
+     "en": "What does Maria want from Sara?",
+     "options": [
+      "τον αριθμό της κυρίας Ευτέρπης",
+      "μια μετάφραση στα αγγλικά",
+      "μια συνέντευξη για την εκπομπή της"
+     ],
+     "optionsEn": [
+      "Mrs Euterpi's number",
+      "a translation into English",
+      "an interview for her programme"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "b2-03-h2",
+   "title": "What we can still do",
+   "band": "B2",
+   "kind": "talk",
+   "twice": true,
+   "speakersNote": "Kleio speaks to the residents at their second meeting, in her office.",
+   "paras": [
+    [
+     {
+      "x": "Καλησπέρα σας, και ευχαριστώ που ήρθατε.",
+      "en": "Good evening, and thank you for coming.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Απόψε είμαστε δεκαπέντε, δύο φορές περισσότεροι από την Τρίτη, και αυτό είναι ήδη μια αρχή.",
+      "en": "Tonight there are fifteen of us, twice as many as on Tuesday, and that's already a start.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Θα σας πω σύντομα τι έχει αποφασιστεί, τι θα είχαμε κάνει αν μας είχαν ενημερώσει, και κυρίως τι μπορούμε να κάνουμε ακόμα.",
+      "en": "I'll tell you briefly what has been decided, what we would have done if we had been told, and above all what we can still do.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Ευχαριστώ και την κυρία Χιουζ, που μετέφρασε την ανακοίνωση του δήμου στα αγγλικά για τους ξένους γείτονές μας.",
+      "en": "Thank you also to Ms Hughes, who translated the council's notice into English for our foreign neighbours.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Πρώτα, η απόφαση.",
+      "en": "First, the decision.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Τον Ιούλιο το δημοτικό συμβούλιο αποφάσισε να παραχωρήσει τη Μεγάλη Αποθήκη σε μια εταιρεία για σαράντα χρόνια, για να γίνει ξενοδοχείο.",
+      "en": "In July the town council decided to hand over the Big Warehouse to a company for forty years, to become a hotel.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Η απόφαση πάρθηκε σε μια συνεδρίαση του καλοκαιριού, χωρίς καμία ενημέρωση των κατοίκων.",
+      "en": "The decision was taken at a summer session, without the residents being told anything.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Ο δήμος λέει ότι την άνοιξη θα γίνει δημόσια διαβούλευση. Τι σημαίνει αυτό;",
+      "en": "The council says that a public consultation will be held in the spring. What does that mean?",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Σημαίνει ότι ο δήμος παρουσιάζει το σχέδιο και ακούει τις απόψεις μας, προφορικά και γραπτά.",
+      "en": "It means that the council presents the plan and listens to our views, spoken and in writing.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Δεν είναι όμως ψηφοφορία. Εμείς δεν ψηφίζουμε· την τελική απόφαση την παίρνει πάλι το συμβούλιο.",
+      "en": "But it isn't a vote. We don't vote; the final decision is taken by the council again.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Αν μας είχαν ενημερώσει τον Ιούλιο, θα είχαμε κάνει ό,τι κάνουμε τώρα, αλλά τρεις μήνες νωρίτερα.",
+      "en": "If we had been told in July, we would have done what we're doing now, but three months earlier.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Θα είχαμε μαζέψει τουλάχιστον χίλιες υπογραφές, θα είχαμε μιλήσει με κάθε σύμβουλο χωριστά, και ίσως η απόφαση θα ήταν διαφορετική.",
+      "en": "We would have collected at least a thousand signatures, we would have spoken to every councillor separately, and perhaps the decision would be different.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Δεν το κάναμε, γιατί δεν το ξέραμε. Δεν έχει νόημα να έχουμε τύψεις γι' αυτό.",
+      "en": "We didn't do it, because we didn't know. There's no point feeling guilty about it.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Τι μπορούμε να κάνουμε τώρα; Τρία πράγματα, με αυτή τη σειρά.",
+      "en": "What can we do now? Three things, in this order.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Πρώτο: γραπτές ενστάσεις προς το δημοτικό συμβούλιο, από όσο περισσότερους κατοίκους γίνεται.",
+      "en": "First: written objections to the town council, from as many residents as possible.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Δεύτερο: η διαβούλευση. Εκεί πρέπει να είμαστε πολλοί, και να έχουμε μια δική μας πρόταση για το κτίριο, όχι μόνο ένα όχι.",
+      "en": "Second: the consultation. We have to be there in numbers, with a proposal of our own for the building, not just a no.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Τρίτο, και τελευταίο: μια προσφυγή στο δικαστήριο.",
+      "en": "Third, and last: an appeal to the court.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Τη λέω τελευταία, γιατί κρατάει χρόνια, κοστίζει, και κανείς δεν ξέρει πώς θα τελειώσει. Αν η απόφαση είναι παράνομη, θα το πει ένας δικαστής, όχι εγώ.",
+      "en": "I put it last because it takes years, it costs money, and nobody knows how it will end. If the decision is unlawful, a judge will say so, not me.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Και τι μπορεί να κάνει ο καθένας σας αυτόν τον μήνα;",
+      "en": "And what can each of you do this month?",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Να γράψει ένα γράμμα, με δικά του λόγια, για το τι σημαίνει γι' αυτόν το λιμάνι και η αποθήκη.",
+      "en": "Write a letter, in your own words, about what the harbour and the warehouse mean to you.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Μην αντιγράψετε το δικό μου. Ένα γράμμα από την καρδιά σας αξίζει περισσότερο από δέκα ίδια.",
+      "en": "Don't copy mine. One letter from your heart is worth more than ten that are all the same.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Και πριν γράψετε, πηγαίνετε να δείτε τα σχέδια. Είναι στο δημαρχείο, στην πολεοδομία, και μπορεί να τα δει όποιος θέλει, κάθε πρωί.",
+      "en": "And before you write, go and look at the plans. They're at the town hall, in the planning office, and anyone who wants can see them, every morning.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Αν τα είχαμε δει νωρίτερα, θα ξέραμε σήμερα για τι μιλάμε. Ας μην κάνουμε το ίδιο λάθος δύο φορές. Ευχαριστώ.",
+      "en": "If we had seen them earlier, we would know today what we're talking about. Let's not make the same mistake twice. Thank you.",
+      "s": "Κλειώ"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "η συνεδρίαση",
+     "en": "session (of a council)"
+    },
+    {
+     "x": "η ενημέρωση",
+     "en": "informing, being told"
+    },
+    {
+     "x": "δημόσιος, δημόσια, δημόσιο",
+     "en": "public"
+    },
+    {
+     "x": "η διαβούλευση",
+     "en": "consultation"
+    },
+    {
+     "x": "προφορικά, γραπτά",
+     "en": "spoken, in writing"
+    },
+    {
+     "x": "η ψηφοφορία",
+     "en": "vote"
+    },
+    {
+     "x": "ψηφίζω",
+     "en": "I vote"
+    },
+    {
+     "x": "ο σύμβουλος, η σύμβουλος",
+     "en": "councillor"
+    },
+    {
+     "x": "χωριστά",
+     "en": "separately"
+    },
+    {
+     "x": "η ένσταση (οι ενστάσεις)",
+     "en": "objection"
+    },
+    {
+     "x": "γραπτός, γραπτή, γραπτό",
+     "en": "written"
+    },
+    {
+     "x": "το κτίριο",
+     "en": "building"
+    },
+    {
+     "x": "αντιγράφω",
+     "en": "I copy"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Το δημοτικό συμβούλιο αποφάσισε τον ______.",
+     "en": "Gap: the town council decided in ______.",
+     "accept": [
+      "Ιούλιο",
+      "Ιούλη",
+      "τον Ιούλιο"
+     ]
+    },
+    {
+     "q": "Αν τους είχαν ενημερώσει, θα είχαν μαζέψει τουλάχιστον ______ υπογραφές.",
+     "en": "Gap: if they had been told, they would have collected at least ______ signatures.",
+     "accept": [
+      "χίλιες",
+      "1000",
+      "1.000"
+     ]
+    },
+    {
+     "q": "Η αποθήκη θα παραχωρηθεί για ______ χρόνια.",
+     "en": "Gap: the warehouse will be handed over for ______ years.",
+     "accept": [
+      "σαράντα",
+      "40"
+     ]
+    },
+    {
+     "q": "Η διαβούλευση δεν είναι ______.",
+     "en": "Gap: the consultation isn't ______.",
+     "accept": [
+      "ψηφοφορία",
+      "μια ψηφοφορία",
+      "μία ψηφοφορία"
+     ]
+    },
+    {
+     "q": "Η διαβούλευση θα γίνει ______.",
+     "en": "Gap: the consultation will be held ______.",
+     "accept": [
+      "την άνοιξη",
+      "άνοιξη"
+     ]
+    },
+    {
+     "q": "Το πρώτο που μπορούν να κάνουν είναι ______ προς το δημοτικό συμβούλιο.",
+     "en": "Gap: the first thing they can do is ______ to the town council.",
+     "accept": [
+      "γραπτές ενστάσεις",
+      "ενστάσεις",
+      "οι γραπτές ενστάσεις",
+      "οι ενστάσεις"
+     ]
+    },
+    {
+     "q": "Το τελευταίο που μπορούν να κάνουν είναι ______.",
+     "en": "Gap: the last thing they can do is ______.",
+     "accept": [
+      "μια προσφυγή στο δικαστήριο",
+      "μία προσφυγή στο δικαστήριο",
+      "προσφυγή στο δικαστήριο",
+      "η προσφυγή στο δικαστήριο",
+      "μια προσφυγή",
+      "προσφυγή",
+      "να προσφύγουν στο δικαστήριο"
+     ]
+    },
+    {
+     "q": "Μια προσφυγή στο δικαστήριο κρατάει ______.",
+     "en": "Gap: an appeal to the court takes ______.",
+     "accept": [
+      "χρόνια",
+      "πολλά χρόνια"
+     ]
+    },
+    {
+     "q": "Αυτόν τον μήνα ο καθένας πρέπει να γράψει ______.",
+     "en": "Gap: this month each person should write ______.",
+     "accept": [
+      "ένα γράμμα",
+      "γράμμα",
+      "ένα γράμμα με δικά του λόγια",
+      "μια επιστολή",
+      "μία επιστολή",
+      "επιστολή"
+     ]
+    },
+    {
+     "q": "Τα σχέδια μπορεί να τα δει κανείς ______.",
+     "en": "Gap: anyone can see the plans ______.",
+     "accept": [
+      "στο δημαρχείο",
+      "δημαρχείο",
+      "στο Δημαρχείο",
+      "στην πολεοδομία",
+      "στο δημαρχείο, στην πολεοδομία",
+      "κάθε πρωί στο δημαρχείο",
+      "στο δημαρχείο κάθε πρωί"
+     ]
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-03-d1",
+   "title": "Wishes and conditions",
+   "lines": [
+    {
+     "x": "Αν είχα χρόνο, θα ερχόμουν κι εγώ στη συνέλευση των κατοίκων.",
+     "en": "If I had time, I'd come to the residents' meeting too."
+    },
+    {
+     "x": "Μακάρι να ήξερα τι θα αποφασίσει το δημοτικό συμβούλιο.",
+     "en": "I wish I knew what the town council will decide."
+    },
+    {
+     "x": "Αν είχες έρθει στο λιμάνι, θα τον είχες δει.",
+     "en": "If you had come to the harbour, you would have seen him."
+    },
+    {
+     "x": "Αν μας είχαν ενημερώσει, οι κάτοικοι θα είχαν οργανωθεί έγκαιρα.",
+     "en": "If we had been told, the residents would have got organised in good time."
+    },
+    {
+     "x": "Κρίμα που δεν ήρθε η μητέρα σου απόψε.",
+     "en": "A pity your mother didn't come tonight."
+    },
+    {
+     "x": "Ας μου το είχε πει πιο νωρίς η δικηγόρος!",
+     "en": "If only the lawyer had told me earlier!"
+    },
+    {
+     "x": "Η απόφαση δεν είναι ακόμα τελεσίδικη, και μια προσφυγή κρατάει χρόνια.",
+     "en": "The decision isn't final yet, and an appeal takes years."
+    },
+    {
+     "x": "Αν δεν είχε φύγει το πλοίο τον χειμώνα, θα ζούσαν οι ναύτες.",
+     "en": "If the ship hadn't sailed in winter, the sailors would be alive."
+    },
+    {
+     "x": "Οι νέοι φεύγουν από το νησί, και λίγοι γυρίζουν.",
+     "en": "The young leave the island, and few come back."
+    },
+    {
+     "x": "Μακάρι να μη βρέξει την Πέμπτη, γιατί θα έρθουν πολλοί γείτονες.",
+     "en": "I hope it doesn't rain on Thursday, because a lot of neighbours will come."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-03-tr1",
+   "title": "Kleio's message to the island paper",
+   "intro": "Kleio sends a few lines to the island paper. The town council is το δημοτικό συμβούλιο; the consultation is η διαβούλευση.",
+   "lines": [
+    {
+     "en": "The residents of the harbour were not told about the decision of the town council.",
+     "x": "Οι κάτοικοι του λιμανιού δεν ενημερώθηκαν για την απόφαση του δημοτικού συμβουλίου.",
+     "alts": [
+      "Οι κάτοικοι του λιμανιού δεν ενημερώθηκαν για την απόφαση του συμβουλίου.",
+      "Κανείς δεν ενημέρωσε τους κατοίκους του λιμανιού για την απόφαση του δημοτικού συμβουλίου.",
+      "Δεν ενημέρωσαν τους κατοίκους του λιμανιού για την απόφαση του δημοτικού συμβουλίου.",
+      "Δεν ενημερώθηκαν οι κάτοικοι του λιμανιού για την απόφαση του δημοτικού συμβουλίου."
+     ]
+    },
+    {
+     "en": "If we had been asked, we would have proposed something better for the town.",
+     "x": "Αν μας είχαν ρωτήσει, θα είχαμε προτείνει κάτι καλύτερο για την πόλη.",
+     "alts": [
+      "Αν μας είχαν ρωτήσει θα είχαμε προτείνει κάτι καλύτερο για την πόλη.",
+      "Αν μας ρωτούσαν, θα προτείναμε κάτι καλύτερο για την πόλη.",
+      "Θα είχαμε προτείνει κάτι καλύτερο για την πόλη, αν μας είχαν ρωτήσει."
+     ]
+    },
+    {
+     "en": "We are not saying no to work.",
+     "x": "Δεν λέμε όχι στη δουλειά.",
+     "alts": [
+      "Δε λέμε όχι στη δουλειά.",
+      "Εμείς δεν λέμε όχι στη δουλειά."
+     ]
+    },
+    {
+     "en": "We are saying that someone should have asked us.",
+     "x": "Λέμε ότι κάποιος έπρεπε να μας ρωτήσει.",
+     "alts": [
+      "Λέμε πως κάποιος έπρεπε να μας ρωτήσει.",
+      "Λέμε ότι κάποιος θα έπρεπε να μας ρωτήσει.",
+      "Λέμε ότι κάποιος έπρεπε να μας είχε ρωτήσει.",
+      "Λέμε ότι έπρεπε κάποιος να μας ρωτήσει.",
+      "Λέμε ότι έπρεπε να μας ρωτήσουν."
+     ]
+    },
+    {
+     "en": "We hope that the consultation in the spring will be a real one.",
+     "x": "Ελπίζουμε ότι η διαβούλευση της άνοιξης θα είναι πραγματική.",
+     "alts": [
+      "Ελπίζουμε πως η διαβούλευση της άνοιξης θα είναι πραγματική.",
+      "Ελπίζουμε η διαβούλευση της άνοιξης να είναι πραγματική.",
+      "Ελπίζουμε ότι η διαβούλευση την άνοιξη θα είναι πραγματική.",
+      "Ελπίζουμε η διαβούλευση την άνοιξη να είναι πραγματική."
+     ]
+    },
+    {
+     "en": "I wish the town council had come to the harbour once.",
+     "x": "Μακάρι να είχε έρθει το δημοτικό συμβούλιο μία φορά στο λιμάνι.",
+     "alts": [
+      "Μακάρι να είχε έρθει το δημοτικό συμβούλιο μια φορά στο λιμάνι.",
+      "Μακάρι το δημοτικό συμβούλιο να είχε έρθει μία φορά στο λιμάνι.",
+      "Μακάρι το δημοτικό συμβούλιο να είχε έρθει μια φορά στο λιμάνι.",
+      "Μακάρι να είχε έρθει μία φορά το δημοτικό συμβούλιο στο λιμάνι.",
+      "Μακάρι να είχε έρθει μια φορά το δημοτικό συμβούλιο στο λιμάνι.",
+      "Μακάρι να είχε κατέβει το δημοτικό συμβούλιο μία φορά στο λιμάνι.",
+      "Μακάρι να είχε κατέβει το δημοτικό συμβούλιο μια φορά στο λιμάνι."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-03-b1",
+   "title": "Aikaterini's entry, March 1878, in today's Greek",
+   "sents": [
+    {
+     "x": "Σήμερα μάθαμε ότι η «Ευαγγελίστρια» χάθηκε έξω από την Κρήτη.",
+     "en": "Today we learnt that the «Evangelistria» was lost off Crete.",
+     "s": "Αικατερίνη"
+    },
+    {
+     "x": "Πνίγηκαν και οι εννιά ναύτες· κανείς δεν σώθηκε.",
+     "en": "All nine sailors drowned; nobody was saved.",
+     "s": "Αικατερίνη"
+    },
+    {
+     "x": "Το φορτίο δεν ήταν ασφαλισμένο, και δεν ξέρω πώς θα ζήσουμε.",
+     "en": "The cargo wasn't insured, and I don't know how we will live.",
+     "s": "Αικατερίνη"
+    },
+    {
+     "x": "Ο Στέφανος κάθεται όλη μέρα στο σκοτάδι και δεν μιλάει σε κανέναν.",
+     "en": "Stefanos sits in the dark all day and doesn't speak to anyone.",
+     "s": "Αικατερίνη"
+    },
+    {
+     "x": "Του είχα πει να μην το στείλει τον χειμώνα, αλλά δεν με άκουσε.",
+     "en": "I had told him not to send it in winter, but he didn't listen to me.",
+     "s": "Αικατερίνη"
+    },
+    {
+     "x": "Αν είχε φύγει την άνοιξη, θα ζούσαν ακόμα οι ναύτες μας.",
+     "en": "If it had sailed in the spring, our sailors would still be alive.",
+     "s": "Αικατερίνη"
+    },
+    {
+     "x": "Μακάρι να μπορούσα να γυρίσω τον χρόνο πίσω.",
+     "en": "I wish I could turn back time.",
+     "s": "Αικατερίνη"
+    },
+    {
+     "x": "Αύριο θα πάω στις γυναίκες τους, και ακόμα δεν ξέρω τι θα τους πω.",
+     "en": "Tomorrow I'll go to their wives, and I still don't know what I'll say to them.",
+     "s": "Αικατερίνη"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-03-sc1",
+   "title": "A ferry cancelled by the wind",
+   "brief": "Your ferry to Piraeus has been cancelled because of a gale. At the ferry company's office you ask about the next sailing and your ticket. The clerk says εσείς to you, and you say εσείς to the clerk.",
+   "turns": [
+    {
+     "npc": "Καλημέρα σας. Πώς μπορώ να σας βοηθήσω;",
+     "npcEn": "Good morning. How can I help you?",
+     "intent": "Say your ten o'clock ferry to Piraeus has been cancelled, and ask when the next one sails.",
+     "accept": [
+      "Καλημέρα. Το πλοίο των δέκα για τον Πειραιά ακυρώθηκε. Πότε φεύγει το επόμενο;",
+      "Καλημέρα σας. Ακυρώθηκε το πλοίο μου για τον Πειραιά, των δέκα. Πότε είναι το επόμενο;",
+      "Καλημέρα. Είχα εισιτήριο για το πλοίο των δέκα για Πειραιά, αλλά ακυρώθηκε. Πότε φεύγει το επόμενο πλοίο;"
+     ],
+     "require": [
+      {
+       "label": "cancelled: ακυρώθηκε",
+       "type": "contains",
+       "any": [
+        "ακυρώθηκε",
+        "ακυρώσατε",
+        "ακύρωση"
+       ]
+      },
+      {
+       "label": "the next one: το επόμενο",
+       "type": "contains",
+       "any": [
+        "επόμενο"
+       ]
+      },
+      {
+       "label": "when: πότε",
+       "type": "contains",
+       "any": [
+        "πότε",
+        "Πότε",
+        "τι ώρα",
+        "Τι ώρα"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ναι, έχει απαγορευτικό από τις οχτώ. Αν ηρεμήσει ο αέρας, το επόμενο φεύγει αύριο στις εφτά το πρωί.",
+     "npcEn": "Yes, there's been a sailing ban since eight. If the wind calms down, the next one leaves tomorrow at seven in the morning.",
+     "intent": "Ask whether your ticket is valid for tomorrow's ship.",
+     "accept": [
+      "Ισχύει το εισιτήριό μου και για το πλοίο αύριο;",
+      "Μπορώ να ταξιδέψω αύριο με το ίδιο εισιτήριο;",
+      "Το εισιτήριό μου ισχύει και για αύριο;"
+     ],
+     "require": [
+      {
+       "label": "ticket: εισιτήριο",
+       "type": "contains",
+       "any": [
+        "εισιτήριο"
+       ]
+      },
+      {
+       "label": "tomorrow: αύριο",
+       "type": "contains",
+       "any": [
+        "αύριο"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ισχύει, αλλά πρέπει να το αλλάξουμε. Δώστε μου το εισιτήριο και την ταυτότητά σας, παρακαλώ.",
+     "npcEn": "It's valid, but we have to change it. Give me your ticket and your identity card, please.",
+     "intent": "Hand them over, and say that if you had known this morning, you wouldn't have left your hotel.",
+     "accept": [
+      "Ορίστε. Αν το ήξερα το πρωί, δεν θα είχα φύγει από το ξενοδοχείο.",
+      "Ορίστε. Αν το είχα μάθει το πρωί, δεν θα είχα αφήσει το ξενοδοχείο.",
+      "Ορίστε το εισιτήριο και η ταυτότητα. Αν το ήξερα από το πρωί, δεν θα έφευγα από το ξενοδοχείο."
+     ],
+     "require": [
+      {
+       "label": "here you are: ορίστε",
+       "type": "contains",
+       "any": [
+        "ορίστε",
+        "Ορίστε"
+       ]
+      },
+      {
+       "label": "if: αν",
+       "type": "contains",
+       "any": [
+        "αν",
+        "Αν"
+       ]
+      },
+      {
+       "label": "the hotel: ξενοδοχείο",
+       "type": "contains",
+       "any": [
+        "ξενοδοχείο"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Σας καταλαβαίνω. Στείλαμε μήνυμα σε όλους τους επιβάτες στις εννιά. Δεν σας ήρθε;",
+     "npcEn": "I understand. We sent a message to all passengers at nine. Didn't you get it?",
+     "intent": "Say no, you didn't get any message; if you had got it, you would have stayed at the hotel.",
+     "accept": [
+      "Όχι, δεν πήρα κανένα μήνυμα. Αν το είχα πάρει, θα είχα μείνει στο ξενοδοχείο.",
+      "Όχι, δεν μου ήρθε τίποτα. Αν μου είχε έρθει, θα είχα μείνει στο ξενοδοχείο.",
+      "Δεν πήρα μήνυμα. Αν το είχα πάρει, θα έμενα στο ξενοδοχείο."
+     ],
+     "require": [
+      {
+       "label": "no message: δεν ... μήνυμα",
+       "type": "contains",
+       "any": [
+        "μήνυμα",
+        "τίποτα"
+       ]
+      },
+      {
+       "label": "if: αν",
+       "type": "contains",
+       "any": [
+        "αν",
+        "Αν"
+       ]
+      },
+      {
+       "label": "would have stayed: θα είχα μείνει",
+       "type": "contains",
+       "any": [
+        "θα είχα μείνει",
+        "θα έμενα"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Λυπάμαι πολύ. Μπορεί να έγινε λάθος με τον αριθμό σας. Θα τον ελέγξουμε.",
+     "npcEn": "I'm very sorry. There may have been a mistake with your number. We'll check it.",
+     "intent": "Thank them, and ask whether there's a cheap hotel near the port for tonight.",
+     "accept": [
+      "Ευχαριστώ. Υπάρχει κάποιο φτηνό ξενοδοχείο κοντά στο λιμάνι για απόψε;",
+      "Σας ευχαριστώ. Ξέρετε ένα φτηνό ξενοδοχείο κοντά στο λιμάνι για απόψε;",
+      "Ευχαριστώ πολύ. Μήπως υπάρχει ένα φτηνό ξενοδοχείο εδώ κοντά για απόψε;"
+     ],
+     "require": [
+      {
+       "label": "thanks: ευχαριστώ",
+       "type": "contains",
+       "any": [
+        "ευχαριστώ",
+        "Ευχαριστώ"
+       ]
+      },
+      {
+       "label": "a hotel: ξενοδοχείο",
+       "type": "contains",
+       "any": [
+        "ξενοδοχείο"
+       ]
+      },
+      {
+       "label": "cheap: φτηνό",
+       "type": "contains",
+       "any": [
+        "φτηνό",
+        "φθηνό",
+        "οικονομικό"
+       ]
+      },
+      {
+       "label": "tonight: απόψε",
+       "type": "contains",
+       "any": [
+        "απόψε"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Βεβαίως. Στη γωνία είναι το ξενοδοχείο «Ερμής». Με αυτό το χαρτί θα σας κάνουν έκπτωση.",
+     "npcEn": "Certainly. On the corner there's the Hotel Ermis. With this paper they'll give you a discount.",
+     "intent": "Thank them, and ask what time you should be at the port tomorrow.",
+     "accept": [
+      "Ευχαριστώ πολύ. Τι ώρα πρέπει να είμαι αύριο στο λιμάνι;",
+      "Σας ευχαριστώ. Τι ώρα να έρθω αύριο στο λιμάνι;",
+      "Ευχαριστώ. Πότε πρέπει να είμαι στο λιμάνι αύριο;"
+     ],
+     "require": [
+      {
+       "label": "thanks: ευχαριστώ",
+       "type": "contains",
+       "any": [
+        "ευχαριστώ",
+        "Ευχαριστώ"
+       ]
+      },
+      {
+       "label": "what time: τι ώρα, πότε",
+       "type": "contains",
+       "any": [
+        "τι ώρα",
+        "Τι ώρα",
+        "πότε",
+        "Πότε"
+       ]
+      },
+      {
+       "label": "the port: λιμάνι",
+       "type": "contains",
+       "any": [
+        "λιμάνι"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Μισή ώρα πριν, στις έξι και μισή. Και ελπίζω αύριο να έχετε καλύτερο ταξίδι!",
+     "npcEn": "Half an hour before, at half past six. And I hope you have a better journey tomorrow!",
+     "intent": "Say you hope the wind stops, thank them and say goodbye (polite).",
+     "accept": [
+      "Μακάρι να σταματήσει ο αέρας! Ευχαριστώ, γεια σας.",
+      "Μακάρι! Ελπίζω να σταματήσει ο αέρας. Σας ευχαριστώ, γεια σας.",
+      "Μακάρι να μη φυσάει αύριο. Ευχαριστώ πολύ, καλή σας μέρα."
+     ],
+     "require": [
+      {
+       "label": "a hope: μακάρι, ελπίζω",
+       "type": "contains",
+       "any": [
+        "μακάρι",
+        "Μακάρι",
+        "ελπίζω",
+        "Ελπίζω"
+       ]
+      },
+      {
+       "label": "goodbye: γεια σας, καλή σας μέρα",
+       "type": "contains",
+       "any": [
+        "γεια σας",
+        "Γεια σας",
+        "καλή σας μέρα",
+        "καλή μέρα",
+        "Καλή σας μέρα",
+        "καλημέρα",
+        "αντίο"
+       ]
+      },
+      {
+       "label": "polite, not γεια σου",
+       "type": "none",
+       "pattern": "γει[αά] σου|σε ευχαριστ[ωώ]|σ' ευχαριστ[ωώ]",
+       "flags": "i"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-03-k1",
+   "title": "Choices and regrets",
+   "brief": "As in the speaking paper of the B2 exam: answer two warm-up questions, then speak for a minute or two on one question and compare two model answers, a full one and a thin one. Then discuss with Kleio: she speaks three times, and you answer each time. Last, the role card, both sides.",
+   "prompts": [
+    {
+     "x": "Αν είχατε έναν χρόνο ελεύθερο, τι θα κάνατε;",
+     "en": "If you had a year free, what would you do?",
+     "hints": [
+      "Αν είχα έναν χρόνο, θα ...",
+      "Πρώτα θα ...",
+      "Και μετά θα ..."
+     ],
+     "model": [
+      {
+       "x": "Αν είχα έναν χρόνο ελεύθερο, θα ταξίδευα με πλοίο σε όλα τα νησιά του Αιγαίου.",
+       "en": "If I had a year free, I'd travel by boat to all the islands of the Aegean."
+      },
+      {
+       "x": "Θα έμενα έναν μήνα σε κάθε νησί και θα μάθαινα πώς ζουν οι άνθρωποι εκεί τον χειμώνα.",
+       "en": "I'd stay a month on each island and learn how people live there in winter."
+      },
+      {
+       "x": "Και στο τέλος θα έγραφα ένα βιβλίο.",
+       "en": "And at the end I'd write a book."
+      }
+     ]
+    },
+    {
+     "x": "Υπάρχει κάτι που θα είχατε κάνει αλλιώς στη ζωή σας;",
+     "en": "Is there something you would have done differently in your life?",
+     "hints": [
+      "Αν είχα ..., θα είχα ...",
+      "Μακάρι να είχα ...",
+      "Από την άλλη, ..."
+     ],
+     "model": [
+      {
+       "x": "Ναι, θα είχα μάθει ελληνικά πολύ νωρίτερα.",
+       "en": "Yes, I would have learnt Greek much earlier."
+      },
+      {
+       "x": "Αν είχα αρχίσει στο σχολείο, τώρα θα μιλούσα χωρίς λάθη.",
+       "en": "If I had started at school, I'd speak without mistakes now."
+      },
+      {
+       "x": "Από την άλλη, αν δεν είχα αργήσει, δεν θα είχα γνωρίσει τη δασκάλα μου, που είναι σήμερα καλή μου φίλη.",
+       "en": "On the other hand, if I hadn't been late, I wouldn't have met my teacher, who is a good friend of mine today."
+      }
+     ]
+    },
+    {
+     "x": "Είναι καλύτερο να μένει κανείς στον τόπο του ή να φεύγει;",
+     "en": "Is it better to stay in your own place or to leave? Speak for a minute or two: give both sides, an unreal past from a life you know and your view. Then hear a full answer and a thin one.",
+     "hints": [
+      "Όποιος μένει ...",
+      "Όποιος φεύγει όμως ...",
+      "Αν η θεία μου είχε μείνει, θα ...",
+      "Γι' αυτό πιστεύω ότι ..."
+     ],
+     "model": [
+      {
+       "x": "Νομίζω ότι και οι δύο δρόμοι έχουν κάτι καλό και κάτι που πονάει.",
+       "en": "I think both roads have something good and something that hurts."
+      },
+      {
+       "x": "Όποιος μένει στον τόπο του έχει την οικογένειά του κοντά, ξέρει τους γείτονες και ξέρει πού ανήκει.",
+       "en": "Whoever stays in their own place has their family close, knows the neighbours and knows where they belong."
+      },
+      {
+       "x": "Όμως συχνά δεν βρίσκει δουλειά, και μερικές φορές νιώθει ότι η ζωή περνάει χωρίς αυτόν.",
+       "en": "But often they don't find work, and sometimes they feel life is passing them by."
+      },
+      {
+       "x": "Όποιος φεύγει βλέπει τον κόσμο, μαθαίνει γλώσσες και κάνει μια δουλειά που δεν θα έβρισκε ποτέ στο χωριό του.",
+       "en": "Whoever leaves sees the world, learns languages and does a job they'd never find in their village."
+      },
+      {
+       "x": "Χάνει όμως τον χρόνο με τους γονείς του, και αυτός ο χρόνος δεν γυρίζει πίσω.",
+       "en": "But they lose time with their parents, and that time doesn't come back."
+      },
+      {
+       "x": "Η θεία μου, για παράδειγμα, έφυγε από ένα μικρό νησί στα είκοσι και έγινε γιατρός στο Λονδίνο.",
+       "en": "My aunt, for example, left a small island at twenty and became a doctor in London."
+      },
+      {
+       "x": "Αν είχε μείνει, δεν θα είχε σπουδάσει ποτέ, γιατί τότε τα κορίτσια του νησιού παντρεύονταν στα δεκαοχτώ.",
+       "en": "If she had stayed, she would never have studied, because back then the island girls married at eighteen."
+      },
+      {
+       "x": "Από την άλλη, όταν αρρώστησε η μητέρα της, εκείνη ήταν μακριά, και ακόμα έχει τύψεις.",
+       "en": "On the other hand, when her mother fell ill, she was far away, and she still feels guilty."
+      },
+      {
+       "x": "Μου λέει συχνά: «Μακάρι να είχα έρθει πιο συχνά.»",
+       "en": "She often says to me: «I wish I had come more often.»"
+      },
+      {
+       "x": "Γι' αυτό πιστεύω ότι είναι καλύτερο να φεύγει κανείς όταν είναι νέος, αν το θέλει πραγματικά.",
+       "en": "So I believe it's better to leave when you're young, if you really want to."
+      },
+      {
+       "x": "Πρέπει όμως να γυρίζει συχνά, όσο ζουν οι γονείς του.",
+       "en": "But you should come back often, while your parents are alive."
+      },
+      {
+       "x": "Και ίσως κάποια μέρα να γυρίσει για πάντα, με όσα έμαθε στα ξένα.",
+       "en": "And perhaps one day come back for good, with all they've learnt abroad."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Να φεύγει. Η ζωή είναι μία.",
+       "en": "Leave. You only live once."
+      },
+      {
+       "x": "Στο χωριό δεν έχει δουλειά.",
+       "en": "There's no work in the village."
+      },
+      {
+       "x": "Εγώ θα έφευγα.",
+       "en": "I'd leave."
+      }
+     ]
+    },
+    {
+     "x": "Αν είχαμε μάθει νωρίτερα, θα το είχαμε σταματήσει. Τώρα είναι αργά.",
+     "s": "Κλειώ",
+     "en": "Kleio says: «If we had found out earlier, we would have stopped it. Now it's too late.» Answer, objecting.",
+     "hints": [
+      "Δεν νομίζω ότι είναι αργά ...",
+      "Αν ήμουν στη θέση σας, ...",
+      "Η απόφαση δεν είναι ακόμα ..."
+     ],
+     "model": [
+      {
+       "x": "Δεν νομίζω ότι είναι αργά, κυρία Κλειώ.",
+       "en": "I don't think it's too late, Kleio."
+      },
+      {
+       "x": "Η απόφαση δεν είναι ακόμα τελεσίδικη, και την άνοιξη έχει διαβούλευση.",
+       "en": "The decision isn't final yet, and there's a consultation in the spring."
+      },
+      {
+       "x": "Αν ήμουν στη θέση σας, θα μάζευα υπογραφές από τώρα.",
+       "en": "If I were in your place, I'd collect signatures starting now."
+      },
+      {
+       "x": "Χίλιες υπογραφές δεν είναι λίγες για μια μικρή πόλη.",
+       "en": "A thousand signatures aren't few for a small town."
+      }
+     ]
+    },
+    {
+     "x": "Μια προσφυγή στο δικαστήριο θα κρατούσε χρόνια. Και ποιος θα πλήρωνε;",
+     "s": "Κλειώ",
+     "en": "Kleio goes on: «An appeal to the court would take years. And who would pay?» Answer, conceding.",
+     "hints": [
+      "Έχετε δίκιο ότι ...",
+      "Από την άλλη, αν δεν κάνετε τίποτα, ...",
+      "Γι' αυτό ..."
+     ],
+     "model": [
+      {
+       "x": "Έχετε δίκιο ότι μια προσφυγή είναι ακριβή και αργή.",
+       "en": "You're right that an appeal is expensive and slow."
+      },
+      {
+       "x": "Από την άλλη, αν δεν κάνετε τίποτα, η απόφαση θα μείνει όπως είναι.",
+       "en": "On the other hand, if you do nothing, the decision will stay as it is."
+      },
+      {
+       "x": "Γι' αυτό θα άρχιζα με τα πιο απλά: τις υπογραφές και τα γράμματα στο δημοτικό συμβούλιο.",
+       "en": "So I'd begin with the simplest things: the signatures and the letters to the town council."
+      },
+      {
+       "x": "Η προσφυγή μπορεί να περιμένει.",
+       "en": "The appeal can wait."
+      }
+     ]
+    },
+    {
+     "x": "Εσείς τι θα κάνατε, αν ήταν η δική σας πόλη;",
+     "s": "Κλειώ",
+     "en": "Kleio ends: «What would you do, if it were your own town?» Answer with a proposal.",
+     "hints": [
+      "Θα πρότεινα ...",
+      "Μακάρι να ...",
+      "Θα ζητούσα ..."
+     ],
+     "model": [
+      {
+       "x": "Θα πρότεινα μια άλλη ιδέα για την αποθήκη, όχι μόνο ένα όχι.",
+       "en": "I'd propose another idea for the warehouse, not just a no."
+      },
+      {
+       "x": "Για παράδειγμα, ένα μουσείο για τα καράβια και τους ναυτικούς του νησιού, με ένα μικρό καφέ για τους κατοίκους.",
+       "en": "For example, a museum for the island's ships and seamen, with a small café for the residents."
+      },
+      {
+       "x": "Μακάρι να έρθει και ο δήμαρχος στην επόμενη συνέλευση, για να ακούσει τους γείτονες.",
+       "en": "I hope the mayor comes to the next meeting too, to hear the neighbours."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Role card, A: your ferry was cancelled because of the wind, and the agency will change your ticket only if you pay. You were not told by message, as they had promised. Ask for the change free, and for the money for the hotel night you lost.",
+     "hints": [
+      "Το πλοίο μου ακυρώθηκε ...",
+      "Μου είχατε πει ότι ...",
+      "Αν μου είχατε στείλει μήνυμα, ...",
+      "Ζητώ ..."
+     ],
+     "model": [
+      {
+       "x": "Καλημέρα σας. Το πλοίο μου για τον Πειραιά ακυρώθηκε χτες, γιατί φυσούσε πολύ.",
+       "en": "Good morning. My ferry to Piraeus was cancelled yesterday, because the wind was very strong."
+      },
+      {
+       "x": "Μου είχατε πει ότι θα μου στέλνατε μήνυμα, αλλά δεν πήρα τίποτα.",
+       "en": "You had told me you would send me a message, but I got nothing."
+      },
+      {
+       "x": "Αν μου είχατε στείλει μήνυμα, δεν θα είχα πληρώσει ένα ακόμα βράδυ στο ξενοδοχείο.",
+       "en": "If you had sent me a message, I wouldn't have paid for another night at the hotel."
+      },
+      {
+       "x": "Γι' αυτό δεν καταλαβαίνω γιατί πρέπει να πληρώσω για την αλλαγή.",
+       "en": "So I don't understand why I have to pay for the change."
+      },
+      {
+       "x": "Ζητώ να αλλάξετε το εισιτήριο δωρεάν και να μου επιστρέψετε τα χρήματα για το ξενοδοχείο.",
+       "en": "I'm asking you to change the ticket free and pay me back the money for the hotel."
+      }
+     ]
+    },
+    {
+     "x": "Καλημέρα σας. Το πλοίο μου ακυρώθηκε χτες, και δεν πήρα κανένα μήνυμα. Γιατί να πληρώσω για την αλλαγή;",
+     "en": "Now you're B, the agent. A says: «Good morning. My ferry was cancelled yesterday, and I got no message. Why should I pay for the change?» Say the rule is the company's, not yours; offer a free change for tomorrow's ship, but no money for the hotel; then offer a written note for the company.",
+     "hints": [
+      "Λυπάμαι, αλλά ο κανόνας ...",
+      "Μπορώ όμως να ...",
+      "Για το ξενοδοχείο ...",
+      "Θα σας δώσω ένα σημείωμα ..."
+     ],
+     "model": [
+      {
+       "x": "Λυπάμαι πολύ για την ταλαιπωρία.",
+       "en": "I'm very sorry for the trouble."
+      },
+      {
+       "x": "Ο κανόνας δεν είναι δικός μου, είναι της εταιρείας.",
+       "en": "The rule isn't mine, it's the company's."
+      },
+      {
+       "x": "Μπορώ όμως να σας αλλάξω το εισιτήριο δωρεάν για το πλοίο αύριο το πρωί.",
+       "en": "But I can change your ticket free for the ship tomorrow morning."
+      },
+      {
+       "x": "Για το ξενοδοχείο δεν μπορώ να σας δώσω χρήματα εγώ.",
+       "en": "For the hotel, I can't give you money myself."
+      },
+      {
+       "x": "Θα σας δώσω όμως ένα σημείωμα για την εταιρεία, και μπορείτε να ζητήσετε αποζημίωση από εκείνους.",
+       "en": "But I'll give you a note for the company, and you can ask them for compensation."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-03-w1",
+   "title": "A friend who left her job",
+   "prompt": "Exam task A. Write a letter of about 200 words to a friend (εσύ) who regrets leaving her job: what you would do in her place, what she can still do, and a wish for her. Write in Greek.",
+   "minWords": 180,
+   "maxWords": 240,
+   "plan": [
+    "Αγαπητή and the name, and a question (πώς είσαι;)",
+    "You have read her message and you understand her regret (τύψεις)",
+    "Her old job as it really was: Αν είχες μείνει, θα ...",
+    "What you would do in her place (στη θέση σου θα ...)",
+    "What she can still do (μπορείς ακόμα να ...)",
+    "A wish with Μακάρι να or εύχομαι, and Φιλιά"
+   ],
+   "checks": [
+    {
+     "label": "at least 180 words",
+     "type": "minWords",
+     "n": 180
+    },
+    {
+     "label": "a friendly opening: Αγαπητή, Γεια σου",
+     "type": "contains",
+     "any": [
+      "Αγαπητή",
+      "Αγαπητέ",
+      "Γεια σου",
+      "Γεια"
+     ]
+    },
+    {
+     "label": "in her place: στη θέση σου, αν ήμουν",
+     "type": "contains",
+     "any": [
+      "θέση σου",
+      "Αν ήμουν",
+      "αν ήμουν"
+     ]
+    },
+    {
+     "label": "an unreal past: αν είχες ..., θα ...",
+     "type": "regex",
+     "pattern": "αν\\s+(δεν\\s+)?(το\\s+|την\\s+|τον\\s+)?ε[ιί]χ(ες|α|ε|ατε|αμε|αν)\\s",
+     "flags": "i"
+    },
+    {
+     "label": "what she can still do: μπορείς",
+     "type": "contains",
+     "any": [
+      "μπορείς",
+      "Μπορείς",
+      "μπορούσες"
+     ]
+    },
+    {
+     "label": "a wish: Μακάρι, εύχομαι",
+     "type": "contains",
+     "any": [
+      "Μακάρι",
+      "μακάρι",
+      "Εύχομαι",
+      "εύχομαι",
+      "Ελπίζω",
+      "ελπίζω"
+     ]
+    },
+    {
+     "label": "a friendly closing: Φιλιά",
+     "type": "contains",
+     "any": [
+      "Φιλιά",
+      "φιλιά",
+      "Με αγάπη",
+      "Τα λέμε"
+     ]
+    }
+   ],
+   "model": "Αγαπητή Δέσποινα, πώς είσαι; Διάβασα το μήνυμά σου χτες το βράδυ και σε σκεφτόμουν όλη τη νύχτα. Καταλαβαίνω ότι έχεις τύψεις που άφησες τη δουλειά στην τράπεζα, τώρα που δεν βρίσκεις άλλη. Θέλω όμως να σου πω τι θα έκανα εγώ στη θέση σου. Πρώτα απ' όλα, δεν θα κοίταζα συνέχεια πίσω. Θυμάσαι πόσο κουρασμένη γύριζες κάθε βράδυ και πόσο αγανακτούσες με τον διευθυντή σου; Αν είχες μείνει, θα ήσουν ακόμα δυστυχισμένη, και το ξέρεις. Η απόφασή σου δεν ήταν λάθος· ήταν μια απόφαση με τόλμη. Στη θέση σου, θα έβλεπα αυτούς τους μήνες σαν μια ευκαιρία. Μπορείς ακόμα να κάνεις πολλά πράγματα. Μπορείς να τελειώσεις εκείνα τα μαθήματα αγγλικών που άφησες στη μέση, ή να ρωτήσεις τους παλιούς σου συναδέλφους αν ξέρουν κάποια δουλειά. Εγώ θα έστελνα αιτήσεις και σε μικρές εταιρείες, όχι μόνο στις μεγάλες. Και αν χρειαστείς χρήματα για λίγους μήνες, ξέρεις ότι μπορείς να μου το πεις. Μακάρι να μέναμε πιο κοντά, να πίναμε έναν καφέ και να τα λέγαμε από κοντά. Εύχομαι να βρεις σύντομα μια δουλειά που θα σου αρέσει πραγματικά. Είμαι σίγουρη ότι σε έναν χρόνο θα γελάμε με όλα αυτά. Γράψε μου σύντομα! Φιλιά πολλά"
+  },
+  {
+   "id": "b2-03-w2",
+   "title": "A letter to the town hall",
+   "prompt": "Exam task B. Write a formal letter of about 200 words to the municipality (εσείς): the residents were not told about a decision; say what they would have proposed if they had been asked, and what they ask for now. Write in Greek.",
+   "minWords": 180,
+   "maxWords": 240,
+   "plan": [
+    "Αξιότιμε κύριε Δήμαρχε or Αξιότιμοι κύριοι",
+    "Who you are and why you write (Σας γράφουμε εκ μέρους ... σχετικά με ...)",
+    "The residents were not told, and how they found out",
+    "What they would have proposed if asked (Αν μας είχατε ρωτήσει, θα είχαμε προτείνει ...)",
+    "What you ask for now (Ζητάμε ..., Παρακαλούμε ...)",
+    "Με εκτίμηση, and the name"
+   ],
+   "checks": [
+    {
+     "label": "at least 180 words",
+     "type": "minWords",
+     "n": 180
+    },
+    {
+     "label": "a formal opening: Αξιότιμε, Αξιότιμοι",
+     "type": "contains",
+     "any": [
+      "Αξιότιμε",
+      "Αξιότιμη",
+      "Αξιότιμοι",
+      "Κύριε Δήμαρχε"
+     ]
+    },
+    {
+     "label": "you were not told: ενημερώθηκε, ενημερώσατε",
+     "type": "contains",
+     "any": [
+      "ενημερώθηκε",
+      "ενημερώθηκαν",
+      "ενημερωθήκαμε",
+      "ενημερώσατε",
+      "ενημερώσει",
+      "ενημέρωσε",
+      "ενημέρωσαν",
+      "ενημέρωση",
+      "ενημερωθεί"
+     ]
+    },
+    {
+     "label": "what you would have proposed: θα είχαμε",
+     "type": "contains",
+     "any": [
+      "θα είχαμε",
+      "θα είχα"
+     ]
+    },
+    {
+     "label": "what you ask for: ζητάμε, παρακαλούμε",
+     "type": "contains",
+     "any": [
+      "ζητάμε",
+      "Ζητάμε",
+      "ζητούμε",
+      "Ζητούμε",
+      "παρακαλούμε",
+      "Παρακαλούμε",
+      "ζητώ",
+      "Ζητώ"
+     ]
+    },
+    {
+     "label": "a formal closing: Με εκτίμηση",
+     "type": "contains",
+     "any": [
+      "Με εκτίμηση",
+      "Με τιμή",
+      "Με σεβασμό"
+     ]
+    },
+    {
+     "label": "formal, not σου or σε",
+     "type": "none",
+     "pattern": "(^|\\s)(σου|σε ευχαριστ|Φιλιά)(\\s|[.,;!]|$)",
+     "flags": ""
+    }
+   ],
+   "model": "Αξιότιμε κύριε Δήμαρχε, σας γράφουμε εκ μέρους των κατοίκων του λιμανιού της Ερμούπολης, σχετικά με την απόφαση του δημοτικού συμβουλίου για τη Μεγάλη Αποθήκη. Θα θέλαμε πρώτα να σας πούμε ότι κανείς από εμάς δεν ενημερώθηκε έγκαιρα. Οι περισσότεροι μάθαμε για την απόφαση από μια ανακοίνωση στην πόρτα της αποθήκης, σχεδόν δύο μήνες αφού πάρθηκε. Αν μας είχατε ενημερώσει, θα είχαμε έρθει στο δημοτικό συμβούλιο και θα είχαμε πει τη γνώμη μας. Δεν λέμε όχι στη δουλειά ούτε στους επισκέπτες. Η πόλη τους χρειάζεται, και το ξέρουμε καλά. Αν μας είχατε ρωτήσει όμως, θα είχαμε προτείνει κάτι διαφορετικό για το κτίριο: ένα μουσείο για τα καράβια και τους ναυτικούς του νησιού, μια αίθουσα για μουσική και ένα μικρό καφέ για τους κατοίκους. Έτσι η αποθήκη θα έδινε δουλειά, αλλά θα έμενε και ανοιχτή για όλους, όλο τον χρόνο. Ένα μεγάλο ξενοδοχείο, από την άλλη, θα έφερνε περισσότερα αυτοκίνητα στους στενούς δρόμους μας και θα έκλεινε την αποθήκη για τους ντόπιους. Γι' αυτό σας ζητάμε δύο πράγματα. Πρώτον, να μας στείλετε τα σχέδια, για να τα διαβάσουμε προσεκτικά. Δεύτερον, να έρθετε στην επόμενη συνέλευσή μας, την Πέμπτη στις εφτά και μισή, για να ακούσετε τους γείτονες. Είμαστε σίγουροι ότι μαζί μπορούμε να βρούμε μια καλή λύση για την πόλη. Με εκτίμηση, Κλειώ Αντωνίου, για τους κατοίκους του λιμανιού"
+  }
+ ],
+ "test": [
+  {
+   "kind": "gap",
+   "lesson": "b2-03-l2",
+   "q": "Ο συγγραφέας έφυγε από τη Σύρο όταν ήταν ___ χρονών.",
+   "x": "δεκαοχτώ",
+   "alts": [
+    "18",
+    "δεκαοκτώ"
+   ],
+   "en": "Summary of the column (1 of 7): The writer left Syros when he was eighteen.",
+   "why": "Ήμουν δεκαοχτώ χρονών."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-03-l2",
+   "q": "Αν είχε μείνει, θα είχε γίνει ___ σαν τον πατέρα του.",
+   "x": "ψαράς",
+   "en": "Summary of the column (2 of 7): If he had stayed, he would have become a fisherman like his father.",
+   "why": "ο ψαράς: the fisherman."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-03-l2",
+   "q": "Στην ___ τελείωσε το λύκειο σε νυχτερινό σχολείο και δούλεψε σε εφημερίδες.",
+   "x": "Αθήνα",
+   "en": "Summary of the column (3 of 7): In Athens he finished school at a night school and worked on newspapers.",
+   "why": "στην Αθήνα: in Athens."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-03-l2",
+   "q": "Οι ___ του από το σχολείο έμειναν σχεδόν όλοι στο νησί.",
+   "x": "φίλοι",
+   "en": "Summary of the column (4 of 7): His friends from school nearly all stayed on the island.",
+   "why": "οι φίλοι: the friends."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-03-l2",
+   "q": "Τον ___ οι δρόμοι αδειάζουν νωρίς, και πολλά παράθυρα μένουν κλειστά ως τον Μάιο.",
+   "x": "χειμώνα",
+   "en": "Summary of the column (5 of 7): In winter the streets empty early, and many windows stay shut until May.",
+   "why": "τον χειμώνα: in winter."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-03-l2",
+   "q": "Οι ___ φεύγουν και σήμερα για να σπουδάσουν, και λίγοι γυρίζουν.",
+   "x": "νέοι",
+   "en": "Summary of the column (6 of 7): The young still leave today to study, and few come back.",
+   "why": "οι νέοι: the young."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-03-l2",
+   "q": "Σήμερα ξέρει ότι δεν διαλέγει κανείς μία φορά, αλλά ___ χρόνο.",
+   "x": "κάθε",
+   "en": "Summary of the column (7 of 7): Today he knows you don't choose once, but every year.",
+   "why": "κάθε χρόνο: every year."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-03-l1",
+   "q": "Αν ___ αυτοκίνητο, θα σε πήγαινα εγώ στο λιμάνι.",
+   "en": "If I had a car, I'd take you to the harbour myself.",
+   "options": [
+    "είχα",
+    "θα είχα",
+    "έχω"
+   ],
+   "answer": 0,
+   "why": "No θα in the αν half: Αν είχα."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-03-l1",
+   "q": "Αν ___ τη διεύθυνσή του, θα του έστελνα ένα γράμμα. (ξέρω, εγώ)",
+   "x": "ήξερα",
+   "en": "If I knew his address, I'd send him a letter.",
+   "why": "ξέρω has one past form: ήξερα."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-03-l1",
+   "en": "In your place, I would leave early. (friend)",
+   "x": "Στη θέση σου θα έφευγα νωρίς.",
+   "alts": [
+    "Στη θέση σου, θα έφευγα νωρίς.",
+    "Αν ήμουν στη θέση σου, θα έφευγα νωρίς.",
+    "Αν ήμουν στη θέση σου θα έφευγα νωρίς.",
+    "Στη θέση σου εγώ θα έφευγα νωρίς.",
+    "Εγώ στη θέση σου θα έφευγα νωρίς."
+   ],
+   "why": "Without αν: Στη θέση σου θα + imperfect."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-03-l1",
+   "bad": "Αν θα είχαμε χρήματα, θα αγοράζαμε ένα σπίτι στη Σύρο.",
+   "x": "Αν είχαμε χρήματα, θα αγοράζαμε ένα σπίτι στη Σύρο.",
+   "en": "If we had money, we'd buy a house on Syros.",
+   "why": "θα goes only in the result half: Αν είχαμε."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-03-l1",
+   "x": "Ευτυχώς μας ειδοποίησαν έγκαιρα, διαφορετικά θα είχαμε χάσει το πλοίο.",
+   "q": "Τι έγινε;",
+   "en": "What happened?",
+   "options": [
+    "Χάσαμε το πλοίο, γιατί δεν μας ειδοποίησε κανείς.",
+    "Μάθαμε την αλλαγή στην ώρα μας και προλάβαμε το πλοίο.",
+    "Μας ειδοποίησαν αργά, αλλά το πλοίο είχε καθυστέρηση."
+   ],
+   "optionsEn": [
+    "We missed the ship, because nobody told us.",
+    "We heard about the change in time and caught the ship.",
+    "They told us late, but the ship was delayed."
+   ],
+   "answer": 1,
+   "why": "έγκαιρα: in good time; διαφορετικά: otherwise."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-03-l2",
+   "q": "Αν ___ νωρίτερα, θα είχες προλάβει το πλοίο.",
+   "en": "If you had woken up earlier, you would have caught the ship.",
+   "options": [
+    "είχες ξυπνήσει",
+    "θα είχες ξυπνήσει",
+    "ξύπνησες"
+   ],
+   "answer": 0,
+   "why": "Unreal past: αν + pluperfect, θα + pluperfect."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-03-l2",
+   "q": "Αν δεν ___ το πλοίο, θα είχαμε φτάσει χτες. (ματαιώνω, it)",
+   "x": "είχε ματαιωθεί",
+   "en": "If the ship hadn't been cancelled, we would have arrived yesterday.",
+   "why": "ματαιώθηκε, so the pluperfect is είχε ματαιωθεί."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-03-l2",
+   "en": "If you had told me, I would have come. (friend)",
+   "x": "Αν μου το είχες πει, θα είχα έρθει.",
+   "alts": [
+    "Αν μου το είχες πει θα είχα έρθει.",
+    "Αν μου είχες πει, θα είχα έρθει.",
+    "Θα είχα έρθει, αν μου το είχες πει.",
+    "Αν μου το έλεγες, θα ερχόμουν.",
+    "Αν μου το είχες πει, θα ερχόμουν."
+   ],
+   "why": "Unreal past: Αν μου το είχες πει, θα είχα έρθει."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-03-l2",
+   "bad": "Αν θα είχε έρθει ο Στάθης, θα είχαμε τελειώσει νωρίτερα.",
+   "x": "Αν είχε έρθει ο Στάθης, θα είχαμε τελειώσει νωρίτερα.",
+   "alts": [
+    "Αν ο Στάθης είχε έρθει, θα είχαμε τελειώσει νωρίτερα."
+   ],
+   "en": "If Stathis had come, we would have finished earlier.",
+   "why": "No θα after αν: Αν είχε έρθει."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-03-l2",
+   "x": "Αν είχα σπουδάσει ιατρική, τώρα θα ήμουν γιατρός.",
+   "q": "Τι ισχύει;",
+   "en": "What is true?",
+   "options": [
+    "Σπούδασε ιατρική και τώρα είναι γιατρός.",
+    "Δεν σπούδασε ιατρική και δεν είναι γιατρός.",
+    "Θα σπουδάσει ιατρική του χρόνου."
+   ],
+   "optionsEn": [
+    "The speaker studied medicine and is a doctor now.",
+    "The speaker didn't study medicine and isn't a doctor.",
+    "The speaker will study medicine next year."
+   ],
+   "answer": 1,
+   "why": "Αν είχα σπουδάσει: the speaker didn't; τώρα θα ήμουν: isn't one now."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-03-l3",
+   "q": "Μακάρι να ___ τώρα στην Αθήνα!",
+   "en": "I wish I were in Athens now!",
+   "options": [
+    "ήμουν",
+    "θα ήμουν",
+    "είμαι"
+   ],
+   "answer": 0,
+   "why": "Not true now: μακάρι να + imperfect, ήμουν."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-03-l3",
+   "q": "Μακάρι να ___ στη Σύρο εκείνο τον χειμώνα. (μένω, εγώ)",
+   "x": "είχα μείνει",
+   "en": "I wish I had stayed on Syros that winter.",
+   "why": "A regret: μακάρι να + pluperfect."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-03-l3",
+   "en": "I hope the wind stops tonight.",
+   "x": "Μακάρι να σταματήσει ο αέρας απόψε.",
+   "alts": [
+    "Μακάρι να σταματήσει απόψε ο αέρας.",
+    "Μακάρι απόψε να σταματήσει ο αέρας.",
+    "Μακάρι ο αέρας να σταματήσει απόψε.",
+    "Ελπίζω να σταματήσει ο αέρας απόψε.",
+    "Ελπίζω να σταματήσει απόψε ο αέρας.",
+    "Μακάρι να σταματήσει ο άνεμος απόψε.",
+    "Μακάρι να σταματήσει να φυσάει απόψε."
+   ],
+   "why": "A hope: μακάρι να + second stem, σταματήσει."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-03-l3",
+   "bad": "Μακάρι θα είχα ακούσει τη μητέρα μου.",
+   "x": "Μακάρι να είχα ακούσει τη μητέρα μου.",
+   "en": "I wish I had listened to my mother.",
+   "why": "μακάρι takes να, never θα."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-03-l3",
+   "x": "Η απόφαση του δικαστηρίου είναι πια τελεσίδικη.",
+   "q": "Τι σημαίνει αυτό;",
+   "en": "What does this mean?",
+   "options": [
+    "Μπορεί να αλλάξει με μια προσφυγή.",
+    "Δεν μπορεί πια να αλλάξει.",
+    "Ο δικαστής δεν την έχει πάρει ακόμα."
+   ],
+   "optionsEn": [
+    "It can change with an appeal.",
+    "It can no longer change.",
+    "The judge hasn't made it yet."
+   ],
+   "answer": 1,
+   "why": "τελεσίδικος: final, with no appeal left."
+  }
+ ]
+}

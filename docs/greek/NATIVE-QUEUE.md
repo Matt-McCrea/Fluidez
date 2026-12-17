@@ -561,3 +561,114 @@ Appended by writers and second readers: unit, part, question.
 - Outline fixes: talk hint «Μη υπερβάλλεις» written «Μην υπερβάλλεις» (final-ν rule before a vowel); warm-up «Ποιο σταθμό» written «Ποιον σταθμό».
 - The desk cannot mark a line right as it stands, so the extra-word set (L1) and the editing set (L3) have one mistake on every line, where the outline asked for one or two right lines. The editing set moved from L2 to L3, as it uses διαφέρω and υποφέρω.
 - h1: the ledger quote «διά την νυχτερινήν σχολήν» keeps the old final ν before ν on purpose.
+
+## b2-14 (ch62)
+- υπεύθυνος is common for "at fault", so it is not planted as an error. l2 teaches υπαίτιος, υπαιτιότητα as the insurance and police words. Is that the right split?
+- The outline's trap «τρακάρισα» is attested (Wiktionary lists τράκαρα and τρακάρισα), so the unit teaches τράκαρα and notes that «τρακάρισα is heard too». Is that right?
+- l2 reading note: «Υπέπεσε σε παράβαση» for "he committed an offence" in reports. Natural, or too legal for B2?
+- l3 teaches εκτρέπομαι, εκτράπηκα, with «εξετράπη (της πορείας του)» as a form to read in reports. Are both aorists right as taught?
+- l2 root set: ζημιωμένος (damaged; out of pocket), with ζημιογόνος and ζημιάρης as distractors. Are the senses right?
+- Story: «Μόνο η περηφάνια μου χτύπησε» (only my pride got hurt). Natural?
+- «Οι δύο οδηγοί συμπλήρωσαν φιλικό διακανονισμό» (no article, no έντυπο). Is this the usual short form?
+- «υλικές ζημιές»: the report phrase. Is «φορτηγάκι» right for a small delivery van?
+- «μηχανακιού» (genitive of μηχανάκι) appears in exam gap Β («οδηγούς μηχανακιού»). Hunspell lacks it. Natural, or better «οδηγούς μηχανακίων» or «με μηχανάκι»?
+- h1: «χίλια συγγνώμη» (a thousand apologies). Natural for an old captain?
+- Scene: «ο πραγματογνώμονας» for the insurer's loss adjuster. Usual?
+- Test: «Μια πεζή παρασύρθηκε από αυτοκίνητο» as the feminine of ο πεζός in a news report. Natural?
+- The l2 example «Η ασφαλίστρια μού έστειλε...» lost its object pronoun, because the gate refuses a tonos on a one-syllable word (μού, σάς) even where standard spelling uses it to separate the object pronoun from the possessive.
+
+## b2-17 (ch65)
+- Vasilis says «Λύσε τους κάβους» as a command meaning "go on, get started". Is that natural?
+- l1 uses η δημότισσα as the feminine of ο δημότης («Χρειάζεται να είμαι δημότισσα;»). Is that the usual form?
+- l3 uses απογράφω and η απογραφή for an archive inventory. Is that right, or is καταγράφω and καταγραφή more usual here?
+- Story: «Ούτε ο Δήμος δεν έχει γράψει…» (ούτε with δεν). Is that natural speech?
+- b2-10's t1 makes the deputy mayor masculine, but the cast and b2-17 make her feminine (η Αντιδήμαρχος). One of the two needs fixing.
+- The gate refuses a tonos on a one-syllable word, so «μάς ρωτούν» and «μού λένε» were reworded without the clitic.
+
+## b2-16 (ch64)
+- l3 teaches ντύθηκε πειρατής (costume in the nominative) and marks «ντύθηκε σαν πειρατή» as wrong in the editing set. «ντύθηκε σαν πειρατής» is also common: is the editing line fair as marked?
+- l1 teaches «ο πάγος έσπασε» and «σπάω τον πάγο» for breaking the ice. Natural in both forms?
+- Story: Sara to Phoivos, «Πες μου εσύ.», to invite him to switch to εσύ. Does it read that way?
+- t2: «Ο άντρας μου την πρόλαβε μόνο τρία καλοκαίρια» (he knew the grandmother only three summers). Natural?
+- Story and h1: «ντύθηκαν πλοία» and «γιαγιάδες ντυμένες πλοία». Natural, or «ντυμένες καράβια»?
+- h1: «το πλοίο που δεν φτάνει ποτέ στην ώρα του» as the grandmother's joke. Natural?
+- t1: «Η μάσκα δεν είναι υποχρεωτική, το κέφι είναι.» Fine for a committee programme?
+- The editing set gives «σπάστε ένα πόδι» as a word-for-word English idiom to replace with «καλή επιτυχία». Is «καλή επιτυχία» the right fix, or «καλή παράσταση»?
+
+## b2-15 (ch63)
+- The gate refuses a fix line that is right as it stands, so the l2 editing set has no right line, against the outline's «one line right».
+- l2 marks «Θα σας παρακαλώ να» as wrong (fix: «Θα σας παρακαλούσα να»). Natives do say «Θα σας παρακαλώ να» meaning «I must ask you to». Is it fair as a mistake in a polite note?
+- l2 teaches αποκατέστησα, αποκαταστήσαμε and says «αποκατάστησα» is also heard (Wiktionary lists it). The fix trap is «*Αποκατέστησαμε». Fair?
+- l1: βουίζω, past βούιξα («Το κλιματιστικό βούιξε μία φορά και σταμάτησε.»). Natural?
+- l2 «words from one root» uses ανορθώνω and ορθώνω as distractors beside επανορθώνω and διορθώνω. Fair distractors?
+- «Δεν έκλεισα μάτι», «Να είστε καλά» (as warm thanks) and «Μυρίζει μούχλα» are not in Tatoeba. Natural as taught?
+- t2: the outline's distractor («Οι κριτικές στο διαδίκτυο απαγορεύτηκαν...») was false, so it became a true sentence that fits no gap: «Πολλοί ταξιδιώτες κλείνουν σήμερα δωμάτιο από το κινητό τους, ακόμα και την τελευταία στιγμή.» Does it fit no gap?
+- t2 gap C is reported as a quote: «Θα σας παρακαλούσα», λέει κάθε ξενοδόχος, «να μου δώσετε μια ευκαιρία...». Natural?
+- l3 replaced the outline's παραχωρώ (active in b2-02) with πληροφορώ; «Το υλικό παραχωρήθηκε το 1985» stays in the model letter.
+- l3 back again: «*του αναγνωστήριου» marked wrong for «του αναγνωστηρίου». Fair?
+- Test: «*αποκαταστήθηκε» and «*πληροφορήσε» as fix errors. Realistic learner errors?
+
+## b2-18 (ch66)
+- The gate refuses a fix line that is right as it stands, so the l1 editing set has every line faulty, against the outline's «one line right».
+- l1 teaches συμπέρανα, συμπεράναμε, θα συμπεράνω (not in Wiktionary) and marks «*συμπέρασα» wrong. Right?
+- l1 calls αποδείχνω spoken and αποδεικνύω the written form, and marks «αποδείχνουν» in a letter as a fix. Fair, or is αποδείχνω simply fine?
+- l1 writes αποδείχτηκε first and accepts αποδείχθηκε. l2 teaches επικαλούμαι, past επικαλέστηκα; διαψεύστηκε with διαψεύσθηκε accepted.
+- l3 teaches «Αξιότιμε κύριε διευθυντά» as the old vocative, to be read rather than written, and «Προς τη σύνταξη» as just as polite. Is that how a letter to a local paper opens today?
+- Back again marks «Θα σας παρακαλώ να δημοσιεύσετε» wrong (as b2-15 does). Same doubt.
+- t1 forum Greek: pen names Λιμανάκι, Γλάρος, Βοριάς, Θάλασσα, Ταξιδιώτης; «Γλάρε, τα νούμερά σου είναι ανακριβή»; «κάναμε τα στραβά μάτια». Natural for a small-town forum?
+- t2: «δεν περνάει ψυχή» and «κάτι που δεν αγοράζεται με τίποτα». Natural in a letter?
+- Speakers Λιμανάκι, Γλάρος, Κατερίνα Μ., Βοριάς, Θάλασσα, Ταξιδιώτης, Διαχειριστής have no sex in meta.json (build notice); voices needed when audio is made.
+
+## b2-19 (ch67)
+- The gate refuses a fix line that is right as it stands, so the l3 editing set has every line faulty, against the outline's «one line right».
+- The outline planted «*στον 19ο αιώνα» as an error; natives say and write it, so the unit teaches «τον 19ο αιώνα» as the written choice and accepts «στον» in typed answers. The planted decade error is «*τη δεκαετία των 1870» for «του 1870». Right call?
+- l1 teaches άκμασε, παράκμασε (Wiktionary: παρήκμασε also). The test accepts both. Which should be first in modern prose?
+- l2 «words from one root» uses κληροδότημα and δανειστική. Fair at B2?
+- l3 shows «*Του βρίκιου» wrong for «του βρικιού» and «*Διέσωσαμε» for «διασώσαμε». Are these real learner errors?
+- Diary lines in katharevousa: «Η οικία εσώθη· η αποθήκη όχι.», «προς εξόφλησιν του χρέους», «να χρησιμεύει εις τα παιδιά της πόλεως» (outline's spelling; older texts would write χρησιμεύη), «εμπρός εις τον άνδρα μου». Plausible for an 1879 merchant's wife?
+- h1: «κύριε διευθυντά» from the archivist to her own director on voicemail. Too stiff?
+- h2: «Η Σύρα, όπως τη λέγανε τότε, ήταν ουδέτερη στον πόλεμο, γιατί οι καθολικοί της Άνω Σύρου ζούσαν υπό την προστασία της Γαλλίας.» Historically fair as said in a public talk?
+- t1 calls Ermoupoli «το πρώτο βιομηχανικό κέντρο της χώρας» in the mid 19th century and the town hall «χτίστηκε στα τέλη του αιώνα». Fair for a museum panel?
+- t2 distractor is the outline's «Το σχολείο έκλεισε το 1885 εξαιτίας μιας πλημμύρας.» (false, fits no gap).
+
+## b2-20 (ch68)
+- l2 teaches μπατάρω with the aorist μπατάρισα; Wiktionary also gives μπάταρα. Which is first in speech?
+- «το στενό του Κάβο Ντόρο» throughout (the name left undeclined). Do sailors say «του Κάβο Ντόρου» or «του Καβοντόρου»?
+- «λίγο έλειψε να μπατάρει»: natural?
+- The story glosses «το βρίκι» (brig), as b2-19 does.
+- σκοινί (written) against σχοινί: the unit uses σκοινί everywhere.
+- κάβος taught as both «cape» (sailors') and «mooring rope» (b2-17 «Λύσε τους κάβους»). Fair?
+- Two invented authors in t1 (Ελένη Βαρζάκου, Νίκος Αργυρός): please confirm they are not real writers.
+- The outline's planted errors «μπαρκάρισα» (attested) and «Κάβο Ντόρου» (could not settle) were left out of the fix sets.
+- The l3 page of Karkavitsas («Η θάλασσα», 1924 printing, pp. 7 to 9) has modernised spelling (μάνα, αρρωστήσω). Acceptable for a glossed B2 page?
+
+## b2-21 (ch69)
+- αντιδρώ was already a b2-02 word, so l1 teaches διαδικαστικός in its place (διαδικαστική ένσταση, διαδικαστικό θέμα); αντιδρώ is only recycled. Fair swap?
+- The gate refuses a fix line that is right as it stands, so the l1 editing set (Maria's notes) has a mistake in every line, against the outline's «one line right». The tenth line is «*ο κάθε ψήφος» for «η κάθε ψήφος».
+- «κυρία αντιδήμαρχε» as the vocative to a woman deputy mayor (story, h1, translate, talk). Natural, or «κυρία Αντιδήμαρχε» with a capital in speech transcripts?
+- «με κάθε επιφύλαξη», «Η εταιρεία επιφυλάχθηκε να απαντήσει» (l2): is the passive aorist επιφυλάχθηκα current, or do speakers avoid it?
+- «εν κατακλείδι» taught as formal (speech and writing). Too stiff for a citizen speaking at a public session?
+- l2 «words from one root» uses σύρσιμο and έγκλιση as distractors, and κλίση «έχω κλίση στη μουσική». Fair at B2?
+- l3 traps «*απέχησαν», «*απέχτηκαν» against απείχαν. Real learner errors?
+- The outline's «μπάρκαρα» back-again point: μπαρκάρισα is attested (Wiktionary), so the item is «*ξεμπάρκαρε» for «μπάρκαρε» (going to sea) instead.
+- «Μη με ευχαριστείς. Ο λόγος δεν ήταν δικός μου.»: does the play on ο λόγος (the floor / one's word) come through?
+- t1 minutes: «πρότεινε τη χρήση του κτιρίου ως μουσικού σχολείου» and «Ψηφοφορία δεν έγινε, αφού η συνεδρίαση δεν παίρνει αποφάσεις». Minute style right?
+- h2 typed gap «σύμφωνα με την ______» accepts only υπόσχεση (not the old υπόσχεσιν); «στα παιδιά της πόλεως» is not accepted for «στα παιδιά της πόλης». Agree?
+
+## b2-22 (ch70)
+- The gate refuses a fix line that is right as it stands, so the l1 extra word set and the editing set have a mistake in every line, against the outline's «some right as they stand» and «one line right».
+- «στο τέλος της ημέρας» is taught as a calque to avoid (editing set). Fair, or now common enough to let pass?
+- «παίρνω ένα διάλειμμα» in l2: natural, or is it «κάνω διάλειμμα»?
+- l2 derivatives: διαστολή and συστολή as distractors beside επιστολή, αποστολή. Too technical for B2?
+- t2 «οι “ψεύτικοι φίλοι”, όπως τους λέω εγώ» is the columnist's own phrase (the term is not attested); does it read as hers?
+- «Σας είμαι ευγνώμων» for a woman (Sara), with ευγνώμονη accepted in alts. Agree?
+- «εξωτερική συνεργάτιδα» for freelance (t1, glossed). Natural, or «συνεργάτιδα με ελεύθερη συνεργασία», «freelance»?
+- The bridge for the dates: b2-20 gave Sara until the end of June; here she asked in late June to wait until the council's August session. Plausible for a publisher?
+- The paper's listening part is the unit's conversation and discussion, not the outline's formal talk with notes gaps (an even unit has no notes talk).
+
+## B2 band reader (17 Dec 2026)
+- The real Industrial Museum of Ermoupoli is younger than the story allows (founded in the 1990s, opened about 2000, to be checked), yet the diary is «given to the museum in 1985» and Euterpi has been its archivist for thirty years. Kept as the outline has it (the gift and the archive are invented); a native reader or Matthew decides whether to move the gift to the town's archive or a later year.
+- b2-18 l3 had «τα σπίτια των Άνω Σύρων»; now «της Άνω Σύρου». Right?
+- «του Στέφανου» (b2-03, b2-11, b2-15, b2-19) beside the learned «του Στεφάνου»: the course writes the first. Agree?
+- b2-22 h1 is now the paper's notes task (eight typed notes on the conversation), so the listening part has notes and a comparison table, as PLAN asks.
+- Lines added by the band reader, for a native ear: b2-01 h2 «Σε ένα αρχείο και το πιο μικρό χαρτί μπορεί να έχει μια ιστορία»; b2-06 t2 «Μερικά μάλιστα παίζουν πολύ καλύτερα από όσο νομίζουν οι γονείς τους, γιατί παίζουν μόνο όταν δεν τα ακούει κανείς»; b2-17 t2 «Και στις δύο περιπτώσεις η διαφορά δεν ήταν τα χρήματα ούτε οι φίλοι στον Δήμο, αλλά το ότι κάποιοι κάθισαν και έγραψαν...»; b2-20 h2 «δεν θα μου ξαναδιαβάσει ποτέ»; b2-22 h2 «Σε τρία χρόνια θα δώσει εξετάσεις, και βλέπουμε.»

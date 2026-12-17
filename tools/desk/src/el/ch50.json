@@ -1,0 +1,5107 @@
+{
+ "id": "b2-02",
+ "band": "B2",
+ "n": 2,
+ "title": "It had been written",
+ "names": [
+  "Σάρα",
+  "Χιουζ",
+  "Κλειώ",
+  "Αντωνίου",
+  "Φοίβος",
+  "Φοίβο",
+  "Στάθης",
+  "Στάθη",
+  "Βασίλης",
+  "Βασίλη",
+  "Λογοθέτη",
+  "Ευτέρπη",
+  "Ευτέρπης",
+  "Αικατερίνης",
+  "Σγουρού",
+  "Στέφανος",
+  "Ερμούπολη",
+  "Ερμούπολης",
+  "Μιαούλη",
+  "Μπρίστολ",
+  "Μαρία",
+  "Δήμητρα",
+  "Άννα",
+  "Μιχαηλίδου",
+  "Πατέρας",
+  "Πειραιάς",
+  "θεωριόταν",
+  "θεωριέται",
+  "φτάστηκε",
+  "γραφτή",
+  "αποθήκων",
+  "ΑΝΑΚΟΙΝΩΣΗ",
+  "ξανάρθω",
+  "εέ",
+  "ιί",
+  "ηή",
+  "ακ",
+  "οό",
+  "ποτ",
+  "ωάέήίόύώϊϋΐΰ",
+  "ίι",
+  "γραφτ",
+  "ωάέήίόύώ",
+  "ούνταν",
+  "ονταν",
+  "όνταν",
+  "ουνταν",
+  "οταν",
+  "ύυ",
+  "φωτογραφ",
+  "ανακοινωθε",
+  "οριστε",
+  "ευχαριστ",
+  "ωώ",
+  "γει",
+  "αά",
+  "έρθ",
+  "ξανάρθ",
+  "μάθ",
+  "πάθ",
+  "υύ",
+  "ρθ",
+  "αρθ",
+  "χαν",
+  "ξαν"
+ ],
+ "goal": "Make the perfect tenses passive and use the passive in every tense, know the verbs with no passive and the passives with another meaning, and read and talk about an old building and a plan for it.",
+ "canDo": [
+  "make the passive perfect tenses: έχει γραφτεί, είχε χτιστεί, θα έχει επισκευαστεί",
+  "name every tense of a passive verb and choose the right one",
+  "tell an event from a state: έχει κλειστεί against είναι κλειστή",
+  "use the verbs with no passive and the passives with another meaning (χάνομαι, βρίσκομαι, δεν μιλιούνται)",
+  "understand a municipal notice and talk about an old building and what should become of it"
+ ],
+ "lessons": [
+  {
+   "id": "b2-02-l1",
+   "title": "It has been decided: the passive perfect tenses",
+   "canDo": "say what has been, had been and will have been done, and read a municipal notice about an old building",
+   "intro": "The passive perfect tenses (παθητικός παρακείμενος, υπερσυντέλικος, συντελεσμένος μέλλοντας): έχει, είχε, θα έχει and one fixed passive form, έχει γραφτεί. Also the words of a municipal notice.",
+   "words": [
+    {
+     "x": "η αποθήκη",
+     "en": "warehouse, storeroom"
+    },
+    {
+     "x": "το κτίριο (του κτιρίου)",
+     "en": "building"
+    },
+    {
+     "x": "εγκρίνω (ενέκρινα, θα εγκρίνω; εγκρίθηκε)",
+     "en": "I approve"
+    },
+    {
+     "x": "η έγκριση (οι εγκρίσεις)",
+     "en": "approval"
+    },
+    {
+     "x": "παραχωρώ (παραχώρησα; παραχωρήθηκε) + acc σε + acc",
+     "en": "I grant, hand over (for use)"
+    },
+    {
+     "x": "η παραχώρηση (οι παραχωρήσεις)",
+     "en": "handing over, concession"
+    },
+    {
+     "x": "δημοτικός, δημοτική, δημοτικό",
+     "en": "municipal"
+    },
+    {
+     "x": "το δημοτικό συμβούλιο",
+     "en": "the town council"
+    },
+    {
+     "x": "η επένδυση (οι επενδύσεις)",
+     "en": "investment"
+    },
+    {
+     "x": "η μίσθωση (οι μισθώσεις)",
+     "en": "lease, letting"
+    },
+    {
+     "x": "ο διαγωνισμός (του διαγωνισμού)",
+     "en": "tender; competition"
+    },
+    {
+     "x": "η εκμετάλλευση",
+     "en": "running (a business); exploitation"
+    },
+    {
+     "x": "αξιοποιώ (αξιοποίησα; αξιοποιήθηκε)",
+     "en": "I make good use of, develop"
+    },
+    {
+     "x": "η αξιοποίηση",
+     "en": "making use of, development"
+    },
+    {
+     "x": "το ακίνητο (του ακινήτου)",
+     "en": "property, real estate"
+    },
+    {
+     "x": "η πολεοδομία",
+     "en": "town planning; the planning office"
+    },
+    {
+     "x": "ο αρχιτέκτονας, η αρχιτέκτονας (του αρχιτέκτονα)",
+     "en": "architect"
+    },
+    {
+     "x": "σύμφωνα με + acc",
+     "en": "according to"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Form"
+    },
+    {
+     "t": "p",
+     "html": "<i>έχω</i>, <i>είχα</i> or <i>θα έχω</i>, then one fixed passive form. The fixed form is the he, she form of the passive simple future without <i>θα</i>: <i>θα γραφτεί</i>, so <i>έχει γραφτεί</i>, it has been written. It ends in <i>-εί</i> and never changes. In formal texts you also see the older spelling <i>γραφθεί</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tense",
+      "Passive",
+      "English"
+     ],
+     "rows": [
+      [
+       "perfect (παρακείμενος)",
+       "έχει γραφτεί",
+       "it has been written"
+      ],
+      [
+       "pluperfect (υπερσυντέλικος)",
+       "είχε γραφτεί",
+       "it had been written"
+      ],
+      [
+       "future perfect (συντελεσμένος μέλλοντας)",
+       "θα έχει γραφτεί",
+       "it will have been written"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The fixed form of verbs you know"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Verb",
+      "Passive future",
+      "Perfect",
+      "English"
+     ],
+     "rows": [
+      [
+       "γράφω",
+       "θα γραφτεί",
+       "έχει γραφτεί",
+       "has been written"
+      ],
+      [
+       "χτίζω",
+       "θα χτιστεί",
+       "έχει χτιστεί",
+       "has been built"
+      ],
+      [
+       "βρίσκω",
+       "θα βρεθεί",
+       "έχει βρεθεί",
+       "has been found"
+      ],
+      [
+       "χάνω",
+       "θα χαθεί",
+       "έχει χαθεί",
+       "has been lost"
+      ],
+      [
+       "κόβω",
+       "θα κοπεί",
+       "έχει κοπεί",
+       "has been cut"
+      ],
+      [
+       "καίω",
+       "θα καεί",
+       "έχει καεί",
+       "has burnt down"
+      ],
+      [
+       "δίνω",
+       "θα δοθεί",
+       "έχει δοθεί",
+       "has been given"
+      ],
+      [
+       "παίρνω",
+       "θα παρθεί",
+       "έχει παρθεί",
+       "has been taken"
+      ],
+      [
+       "πουλάω",
+       "θα πουληθεί",
+       "έχει πουληθεί",
+       "has been sold"
+      ],
+      [
+       "αποφασίζω",
+       "θα αποφασιστεί",
+       "έχει αποφασιστεί",
+       "has been decided"
+      ],
+      [
+       "συζητάω",
+       "θα συζητηθεί",
+       "έχει συζητηθεί",
+       "has been discussed"
+      ],
+      [
+       "λέω",
+       "θα ειπωθεί",
+       "έχει ειπωθεί",
+       "has been said"
+      ],
+      [
+       "επισκευάζω",
+       "θα επισκευαστεί",
+       "έχει επισκευαστεί",
+       "has been repaired"
+      ],
+      [
+       "εγκρίνω",
+       "θα εγκριθεί",
+       "έχει εγκριθεί",
+       "has been approved"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "To recognise only: <i>εγκαταλείπω</i>, <i>έχει εγκαταλειφθεί</i>, it has been abandoned."
+    },
+    {
+     "t": "h",
+     "text": "The person is in έχω"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Έχω κουραστεί.</i> I'm tired (I have got tired).",
+      "<i>Έχεις ειδοποιηθεί;</i> Have you been told?",
+      "<i>Έχουμε ενημερωθεί από τον δήμο.</i> We have been informed by the council.",
+      "<i>Έχετε ενημερωθεί;</i> Have you been informed? (polite)",
+      "<i>Τα κλειδιά έχουν δοθεί.</i> The keys have been handed over."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "When it's used"
+    },
+    {
+     "t": "list",
+     "items": [
+      "a result that is true now: <i>Η απόφαση έχει παρθεί.</i> The decision has been taken.",
+      "before another moment in the past: <i>Όταν έφτασε η Σάρα, το ημερολόγιο είχε ήδη ψηφιοποιηθεί.</i> When Sara arrived, the diary had already been scanned.",
+      "done by a time in the future: <i>Μέχρι τον Μάιο θα έχει παρθεί η απόφαση.</i> By May the decision will have been taken.",
+      "with a date or a time in the past, the aorist, as in the active: <i>Η αποθήκη χτίστηκε το 1872.</i> The warehouse was built in 1872."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Done by someone, or a state"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ο δρόμος έχει κλειστεί από την αστυνομία.</i> The road has been closed by the police (someone closed it).",
+      "<i>Ο δρόμος είναι κλειστός.</i> The road is closed (how it is now).",
+      "<i>Το καφέ έχει κλείσει.</i> The café has closed (active, nobody named).",
+      "The same with <i>-μένος</i>: <i>Η πόρτα έχει κλειδωθεί.</i> The door has been locked. <i>Η πόρτα είναι κλειδωμένη.</i> The door is locked."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "A municipal notice"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Το δημοτικό συμβούλιο εγκρίνει.</i> The town council approves; <i>η έγκριση</i>, approval.",
+      "<i>Ο δήμος παραχωρεί ένα κτίριο σε κάποιον.</i> The council hands a building over to someone for use.",
+      "<i>η μίσθωση για σαράντα χρόνια</i>: a lease for forty years",
+      "<i>ο διαγωνισμός</i>: the tender, where firms compete for the work; also a competition",
+      "<i>η εκμετάλλευση ενός ξενοδοχείου</i>: running a hotel; <i>αξιοποιώ ένα ακίνητο</i>: put a property to good use",
+      "<i>η πολεοδομία</i>: town planning, and the office that handles it"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Η απόφαση έχει παρθεί.",
+       "en": "The decision has been taken."
+      },
+      {
+       "x": "Η μίσθωση έχει εγκριθεί από το δημοτικό συμβούλιο.",
+       "en": "The lease has been approved by the town council."
+      },
+      {
+       "x": "Σύμφωνα με την ανακοίνωση, το κτίριο θα παραχωρηθεί σε μια εταιρεία.",
+       "en": "According to the notice, the building will be handed over to a company."
+      },
+      {
+       "x": "Δεν έχει ανακοινωθεί ακόμα η ημερομηνία.",
+       "en": "The date hasn't been announced yet."
+      },
+      {
+       "x": "Όταν έφτασε η Σάρα, το ημερολόγιο είχε ήδη ψηφιοποιηθεί.",
+       "en": "When Sara arrived, the diary had already been scanned."
+      },
+      {
+       "x": "Μέχρι τον Μάιο θα έχει παρθεί η τελική απόφαση.",
+       "en": "By May the final decision will have been taken."
+      },
+      {
+       "x": "Τίποτα δεν έχει ειπωθεί για τα χρήματα.",
+       "en": "Nothing has been said about the money."
+      },
+      {
+       "x": "Η πολεοδομία έχει ειδοποιηθεί για το πρόβλημα.",
+       "en": "The planning office has been told about the problem."
+      },
+      {
+       "x": "Το ακίνητο έχει πουληθεί δύο φορές.",
+       "en": "The property has been sold twice."
+      },
+      {
+       "x": "Είχαμε ενημερωθεί από την αρχιτέκτονα.",
+       "en": "We had been informed by the architect."
+      },
+      {
+       "x": "Ο διαγωνισμός θα έχει γίνει πριν από το καλοκαίρι.",
+       "en": "The tender will have taken place before the summer."
+      },
+      {
+       "x": "Το κτίριο δεν έχει αξιοποιηθεί ποτέ σωστά.",
+       "en": "The building has never been put to proper use."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Το βιβλίο έχει γράψει</i> is wrong for \"the book has been written\": <i>Το βιβλίο έχει γραφτεί</i>.<br><i>Έχει γραφτή</i> is wrong: <i>Έχει γραφτεί</i>.<br><i>Η αποθήκη έχει χτιστεί το 1872</i> is wrong: <i>Η αποθήκη χτίστηκε το 1872</i>."
+    }
+   ],
+   "rules": [
+    "Passive perfect: έχει, είχε, θα έχει + the fixed passive form: έχει γραφτεί, είχε χτιστεί, θα έχει εγκριθεί",
+    "The fixed form is the passive future without θα (θα γραφτεί: έχει γραφτεί); it ends in -εί and never changes",
+    "With a date or a time in the past, the aorist: Η αποθήκη χτίστηκε το 1872",
+    "έχει κλειστεί: someone has closed it; είναι κλειστό: it is closed; έχει κλείσει: it has closed"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "The notice",
+     "help": "Match each word to its meaning.",
+     "items": [
+      {
+       "x": "η αποθήκη",
+       "en": "warehouse"
+      },
+      {
+       "x": "η έγκριση",
+       "en": "approval"
+      },
+      {
+       "x": "η μίσθωση",
+       "en": "lease"
+      },
+      {
+       "x": "ο διαγωνισμός",
+       "en": "tender"
+      },
+      {
+       "x": "το ακίνητο",
+       "en": "property"
+      },
+      {
+       "x": "η πολεοδομία",
+       "en": "planning office"
+      },
+      {
+       "x": "η επένδυση",
+       "en": "investment"
+      },
+      {
+       "x": "σύμφωνα με",
+       "en": "according to"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Which form?",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Η απόφαση έχει ___.",
+       "en": "The decision has been taken.",
+       "options": [
+        "πάρει",
+        "παρθεί",
+        "πάρθηκε"
+       ],
+       "answer": 1,
+       "why": "παίρνω, θα παρθεί: έχει παρθεί."
+      },
+      {
+       "q": "Η αρχιτέκτονας έχει ___ τα σχέδια.",
+       "en": "The architect has drawn up the plans.",
+       "options": [
+        "σχεδιάσει",
+        "σχεδιαστεί",
+        "σχεδίασε"
+       ],
+       "answer": 0,
+       "why": "She did it: the active, έχει σχεδιάσει."
+      },
+      {
+       "q": "Τα σχέδια έχουν ___ από την αρχιτέκτονα.",
+       "en": "The plans have been drawn up by the architect.",
+       "options": [
+        "σχεδιάσει",
+        "σχεδιαστούν",
+        "σχεδιαστεί"
+       ],
+       "answer": 2,
+       "why": "Done to them: the passive, and the fixed form never changes: έχουν σχεδιαστεί."
+      },
+      {
+       "q": "Η αποθήκη ___ το 1872.",
+       "en": "The warehouse was built in 1872.",
+       "options": [
+        "έχει χτιστεί",
+        "είχε χτίσει",
+        "χτίστηκε"
+       ],
+       "answer": 2,
+       "why": "With a date, the aorist: χτίστηκε."
+      },
+      {
+       "q": "Μέχρι τον Μάιο ___ η ημερομηνία.",
+       "en": "By May the date will have been announced.",
+       "options": [
+        "θα έχει ανακοινωθεί",
+        "θα έχει ανακοινώσει",
+        "έχει ανακοινωθεί"
+       ],
+       "answer": 0,
+       "why": "Done by a time in the future, passive: θα έχει ανακοινωθεί."
+      },
+      {
+       "x": "Η αίθουσα έχει παραχωρηθεί στο σχολείο για τις γιορτές του.",
+       "q": "Ποιος μπορεί να χρησιμοποιήσει την αίθουσα;",
+       "en": "Who can use the hall?",
+       "options": [
+        "μόνο ο δήμος",
+        "το σχολείο",
+        "μια εταιρεία"
+       ],
+       "optionsEn": [
+        "only the council",
+        "the school",
+        "a company"
+       ],
+       "answer": 1,
+       "why": "παραχωρώ σε: hand over to someone for use."
+      },
+      {
+       "x": "Το δημοτικό συμβούλιο έχει εγκρίνει τη μίσθωση, αλλά η εταιρεία δεν έχει βρεθεί ακόμα.",
+       "q": "Τι σημαίνει αυτό;",
+       "en": "What does this mean?",
+       "options": [
+        "Η εταιρεία έχει ήδη πάρει το κτίριο.",
+        "Το συμβούλιο είπε όχι στη μίσθωση.",
+        "Το συμβούλιο είπε ναι, αλλά δεν ξέρουμε ακόμα ποια εταιρεία."
+       ],
+       "optionsEn": [
+        "The company has already got the building.",
+        "The council said no to the lease.",
+        "The council said yes, but we don't know which company yet."
+       ],
+       "answer": 2,
+       "why": "έχει εγκρίνει: has approved; δεν έχει βρεθεί: hasn't been found."
+      },
+      {
+       "x": "Σύμφωνα με την ανακοίνωση, το κτίριο θα αξιοποιηθεί ως μουσείο.",
+       "q": "Τι λέει η ανακοίνωση;",
+       "en": "What does the notice say?",
+       "options": [
+        "Ότι το κτίριο θα γίνει μουσείο.",
+        "Ότι το μουσείο θα κλείσει.",
+        "Ότι το κτίριο θα πουληθεί."
+       ],
+       "optionsEn": [
+        "That the building will become a museum.",
+        "That the museum will close.",
+        "That the building will be sold."
+       ],
+       "answer": 0,
+       "why": "αξιοποιώ: put to good use; ως μουσείο: as a museum."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Has been done",
+     "help": "Write the passive of the verb in brackets: perfect, pluperfect or future perfect, as the sentence needs.",
+     "items": [
+      {
+       "q": "Η μίσθωση ___ από το δημοτικό συμβούλιο. (εγκρίνω)",
+       "x": "έχει εγκριθεί",
+       "en": "The lease has been approved by the town council.",
+       "why": "θα εγκριθεί: έχει εγκριθεί."
+      },
+      {
+       "q": "Τα κλειδιά ___ στην αρχιτέκτονα. (δίνω)",
+       "x": "έχουν δοθεί",
+       "en": "The keys have been given to the architect.",
+       "why": "θα δοθεί: έχουν δοθεί."
+      },
+      {
+       "q": "Όταν ήρθε η αρχιτέκτονας, το παλιό σπίτι ___ ήδη. (πουλάω)",
+       "x": "είχε πουληθεί",
+       "en": "When the architect came, the old house had already been sold.",
+       "why": "Before another past moment: είχε πουληθεί."
+      },
+      {
+       "q": "Μέχρι τα Χριστούγεννα το θέμα ___ στο συμβούλιο. (συζητάω)",
+       "x": "θα έχει συζητηθεί",
+       "en": "By Christmas the matter will have been discussed in the council.",
+       "why": "By a time in the future: θα έχει συζητηθεί."
+      },
+      {
+       "q": "Το κτίριο ___ σε μια εταιρεία για σαράντα χρόνια. (παραχωρώ)",
+       "x": "έχει παραχωρηθεί",
+       "en": "The building has been handed over to a company for forty years.",
+       "why": "θα παραχωρηθεί: έχει παραχωρηθεί."
+      },
+      {
+       "q": "___ πολλά για αυτό το κτίριο. (λέω)",
+       "x": "Έχουν ειπωθεί",
+       "en": "A lot has been said about this building.",
+       "alts": [],
+       "why": "λέω, θα ειπωθεί: έχουν ειπωθεί, as πολλά is plural."
+      },
+      {
+       "q": "Η ημερομηνία δεν ___ ακόμα. (αποφασίζω)",
+       "x": "έχει αποφασιστεί",
+       "en": "The date hasn't been decided yet.",
+       "why": "θα αποφασιστεί: έχει αποφασιστεί."
+      },
+      {
+       "q": "Το ακίνητο δεν ___ ποτέ. (αξιοποιώ)",
+       "x": "έχει αξιοποιηθεί",
+       "en": "The property has never been put to use.",
+       "why": "θα αξιοποιηθεί: έχει αξιοποιηθεί."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "The decision has been taken.",
+       "x": "Η απόφαση έχει παρθεί.",
+       "alts": [
+        "Έχει παρθεί η απόφαση.",
+        "Η απόφαση πάρθηκε.",
+        "Πάρθηκε η απόφαση."
+       ]
+      },
+      {
+       "en": "It has been approved by the town council.",
+       "x": "Έχει εγκριθεί από το δημοτικό συμβούλιο.",
+       "alts": [
+        "Εγκρίθηκε από το δημοτικό συμβούλιο."
+       ]
+      },
+      {
+       "en": "The date hasn't been announced yet.",
+       "x": "Η ημερομηνία δεν έχει ανακοινωθεί ακόμα.",
+       "alts": [
+        "Η ημερομηνία δεν έχει ανακοινωθεί ακόμη.",
+        "Δεν έχει ανακοινωθεί ακόμα η ημερομηνία.",
+        "Δεν έχει ανακοινωθεί ακόμη η ημερομηνία.",
+        "Η ημερομηνία δεν ανακοινώθηκε ακόμα.",
+        "Η ημερομηνία δεν ανακοινώθηκε ακόμη.",
+        "Η ημερομηνία ακόμα δεν έχει ανακοινωθεί."
+       ]
+      },
+      {
+       "en": "According to the notice, the building will be handed over to a company.",
+       "x": "Σύμφωνα με την ανακοίνωση, το κτίριο θα παραχωρηθεί σε μια εταιρεία.",
+       "alts": [
+        "Σύμφωνα με την ανακοίνωση το κτίριο θα παραχωρηθεί σε μια εταιρεία.",
+        "Σύμφωνα με την ανακοίνωση, το κτίριο θα παραχωρηθεί σε εταιρεία.",
+        "Σύμφωνα με την ανακοίνωση, το κτίριο θα παραχωρηθεί σε μία εταιρεία.",
+        "Το κτίριο θα παραχωρηθεί σε μια εταιρεία, σύμφωνα με την ανακοίνωση."
+       ]
+      },
+      {
+       "en": "The warehouse was built in 1872.",
+       "x": "Η αποθήκη χτίστηκε το 1872.",
+       "alts": [
+        "Χτίστηκε η αποθήκη το 1872.",
+        "Το 1872 χτίστηκε η αποθήκη."
+       ]
+      },
+      {
+       "en": "By June the plans will have been approved.",
+       "x": "Μέχρι τον Ιούνιο τα σχέδια θα έχουν εγκριθεί.",
+       "alts": [
+        "Ως τον Ιούνιο τα σχέδια θα έχουν εγκριθεί.",
+        "Τα σχέδια θα έχουν εγκριθεί μέχρι τον Ιούνιο.",
+        "Τα σχέδια θα έχουν εγκριθεί ως τον Ιούνιο.",
+        "Μέχρι τον Ιούνη τα σχέδια θα έχουν εγκριθεί.",
+        "Μέχρι τον Ιούνιο θα έχουν εγκριθεί τα σχέδια."
+       ]
+      },
+      {
+       "en": "When we arrived, the house had already been sold.",
+       "x": "Όταν φτάσαμε, το σπίτι είχε ήδη πουληθεί.",
+       "alts": [
+        "Όταν φτάσαμε το σπίτι είχε ήδη πουληθεί.",
+        "Όταν φτάσαμε, το σπίτι είχε πουληθεί ήδη.",
+        "Το σπίτι είχε ήδη πουληθεί όταν φτάσαμε.",
+        "Όταν ήρθαμε, το σπίτι είχε ήδη πουληθεί."
+       ]
+      },
+      {
+       "en": "Have you been informed? (polite)",
+       "x": "Έχετε ενημερωθεί;",
+       "alts": [
+        "Έχετε ειδοποιηθεί;",
+        "Ενημερωθήκατε;",
+        "Ειδοποιηθήκατε;"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Use of Greek: the extra word",
+     "help": "A short notice from the town hall, line by line. Each line has one word too many: take it out.",
+     "items": [
+      {
+       "bad": "Ο Δήμος ενημερώνει τους κατοίκους ότι η μίσθωση της Μεγάλης Αποθήκης έχει ήδη θα εγκριθεί από το δημοτικό συμβούλιο.",
+       "x": "Ο Δήμος ενημερώνει τους κατοίκους ότι η μίσθωση της Μεγάλης Αποθήκης έχει ήδη εγκριθεί από το δημοτικό συμβούλιο.",
+       "en": "The council informs residents that the lease of the Big Warehouse has already been approved by the town council.",
+       "why": "Take out θα: the perfect is έχει ήδη εγκριθεί."
+      },
+      {
+       "bad": "Η απόφαση πάρθηκε στις 14 Ιουλίου, μετά από από μια συζήτηση δύο ωρών.",
+       "x": "Η απόφαση πάρθηκε στις 14 Ιουλίου, μετά από μια συζήτηση δύο ωρών.",
+       "en": "The decision was taken on 14 July, after a two-hour discussion.",
+       "why": "Take out the second από."
+      },
+      {
+       "bad": "Το το κτίριο θα παραχωρηθεί για σαράντα χρόνια στην εταιρεία που κέρδισε τον διαγωνισμό.",
+       "x": "Το κτίριο θα παραχωρηθεί για σαράντα χρόνια στην εταιρεία που κέρδισε τον διαγωνισμό.",
+       "en": "The building will be handed over for forty years to the company that won the tender.",
+       "why": "Take out the second το."
+      },
+      {
+       "bad": "Η Μεγάλη Αποθήκη είναι πιο μεγαλύτερη από όλες τις αποθήκες του λιμανιού.",
+       "x": "Η Μεγάλη Αποθήκη είναι μεγαλύτερη από όλες τις αποθήκες του λιμανιού.",
+       "alts": [
+        "Η Μεγάλη Αποθήκη είναι πιο μεγάλη από όλες τις αποθήκες του λιμανιού."
+       ],
+       "en": "The Big Warehouse is bigger than all the warehouses on the harbour.",
+       "why": "Take out πιο: μεγαλύτερη already means bigger."
+      },
+      {
+       "bad": "Το κτίριο είναι επικίνδυνο, γι' αυτό η είσοδος σε στο κτίριο απαγορεύεται.",
+       "x": "Το κτίριο είναι επικίνδυνο, γι' αυτό η είσοδος στο κτίριο απαγορεύεται.",
+       "en": "The building is dangerous, so entry to the building is forbidden.",
+       "why": "Take out σε: στο already holds it."
+      },
+      {
+       "bad": "Τα σχέδια βρίσκονται στην πολεοδομία, και όσοι που ενδιαφέρονται μπορούν να τα δουν το πρωί.",
+       "x": "Τα σχέδια βρίσκονται στην πολεοδομία, και όσοι ενδιαφέρονται μπορούν να τα δουν το πρωί.",
+       "en": "The plans are at the planning office, and anyone interested can see them in the morning.",
+       "why": "Take out που: όσοι already means those who."
+      },
+      {
+       "bad": "Ο Δήμος θα έχει ενημερώσει όλους τους κατοίκους πριν να από τη δημόσια συζήτηση.",
+       "x": "Ο Δήμος θα έχει ενημερώσει όλους τους κατοίκους πριν από τη δημόσια συζήτηση.",
+       "en": "The council will have informed all residents before the public discussion.",
+       "why": "Take out να: before a noun, πριν από."
+      },
+      {
+       "bad": "Η ημερομηνία της συζήτησης θα έχει ανακοινωθεί μέχρι το τέλος του του χρόνου.",
+       "x": "Η ημερομηνία της συζήτησης θα έχει ανακοινωθεί μέχρι το τέλος του χρόνου.",
+       "en": "The date of the discussion will have been announced by the end of the year.",
+       "why": "Take out the second του."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about an old building in your town: when it was built, what has been done to it since, and what has not been decided yet.",
+       "checks": [
+        {
+         "label": "a passive perfect: έχει επισκευαστεί, έχει πουληθεί",
+         "type": "regex",
+         "pattern": "[εέ][ιί]?χ(ω|εις|ει|ουμε|ετε|ουν|α|ες|ε|αμε|ατε|αν)\\s+([ηή]δη\\s+|ακ[οό]μα\\s+|ποτ[εέ]\\s+)?([α-ωάέήίόύώϊϋΐΰ]+ε[ίι]|[α-ωάέήίόύώϊϋΐΰ]+(θ|τ|π)ει)(\\s|[.,;!·]|$)",
+         "flags": "i"
+        },
+        {
+         "label": "when it was built: χτίστηκε",
+         "type": "contains",
+         "any": [
+          "χτίστηκε",
+          "χτίστηκαν",
+          "Χτίστηκε",
+          "Χτίστηκαν",
+          "φτιάχτηκε"
+         ]
+        },
+        {
+         "label": "not yet: ακόμα",
+         "type": "contains",
+         "any": [
+          "ακόμα",
+          "ακόμη"
+         ]
+        }
+       ],
+       "model": "Στην πόλη μου υπάρχει ένα παλιό σινεμά. Χτίστηκε το 1920, και για πολλά χρόνια ήταν το πιο αγαπημένο μέρος της γειτονιάς. Έχει πουληθεί δύο φορές, και πριν από πέντε χρόνια έκλεισε. Η στέγη έχει επισκευαστεί, αλλά δεν έχει αποφασιστεί ακόμα τι θα γίνει μέσα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-02-l2",
+   "title": "Every tense of the passive",
+   "canDo": "use a passive verb in every tense, say who did it with από, and talk about an old building, its damage and its repair",
+   "intro": "One passive verb through every tense, and the agent with από. Also words for an old building: its parts, damage, repair and demolition.",
+   "words": [
+    {
+     "x": "το ερείπιο (του ερειπίου)",
+     "en": "ruin"
+    },
+    {
+     "x": "ερειπωμένος, ερειπωμένη, ερειπωμένο",
+     "en": "in ruins, derelict"
+    },
+    {
+     "x": "η οροφή",
+     "en": "ceiling; roof (seen from inside)"
+    },
+    {
+     "x": "το κεραμίδι (του κεραμιδιού)",
+     "en": "roof tile"
+    },
+    {
+     "x": "το δοκάρι (του δοκαριού)",
+     "en": "beam"
+    },
+    {
+     "x": "καταρρέω (κατέρρευσα, θα καταρρεύσω)",
+     "en": "I collapse"
+    },
+    {
+     "x": "η κατάρρευση",
+     "en": "collapse"
+    },
+    {
+     "x": "διατηρητέος, διατηρητέα, διατηρητέο",
+     "en": "listed, protected (of a building)"
+    },
+    {
+     "x": "η συντήρηση",
+     "en": "maintenance, upkeep"
+    },
+    {
+     "x": "αναπαλαιώνω (αναπαλαίωσα; αναπαλαιώθηκε)",
+     "en": "I restore (an old building)"
+    },
+    {
+     "x": "η αναπαλαίωση",
+     "en": "restoration"
+    },
+    {
+     "x": "κατεδαφίζω (κατεδάφισα; κατεδαφίστηκε)",
+     "en": "I demolish, pull down"
+    },
+    {
+     "x": "η κατεδάφιση",
+     "en": "demolition"
+    },
+    {
+     "x": "ανακαινίζω (ανακαίνισα; ανακαινίστηκε)",
+     "en": "I renovate"
+    },
+    {
+     "x": "η ανακαίνιση (οι ανακαινίσεις)",
+     "en": "renovation"
+    },
+    {
+     "x": "η ρωγμή",
+     "en": "crack"
+    },
+    {
+     "x": "η πρόσοψη (οι προσόψεις)",
+     "en": "front (of a building), facade"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "One verb, every tense"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tense",
+      "Passive",
+      "English"
+     ],
+     "rows": [
+      [
+       "present (ενεστώτας)",
+       "γράφεται",
+       "it is written, it is being written"
+      ],
+      [
+       "imperfect (παρατατικός)",
+       "γραφόταν",
+       "it was being written, it used to be written"
+      ],
+      [
+       "aorist (αόριστος)",
+       "γράφτηκε",
+       "it was written"
+      ],
+      [
+       "continuous future",
+       "θα γράφεται",
+       "it will be written (again and again)"
+      ],
+      [
+       "simple future",
+       "θα γραφτεί",
+       "it will be written (once)"
+      ],
+      [
+       "perfect",
+       "έχει γραφτεί",
+       "it has been written"
+      ],
+      [
+       "pluperfect",
+       "είχε γραφτεί",
+       "it had been written"
+      ],
+      [
+       "future perfect",
+       "θα έχει γραφτεί",
+       "it will have been written"
+      ],
+      [
+       "subjunctive",
+       "να γράφεται, να γραφτεί",
+       "(that) it is written"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Two stems, as in the active. <i>γράφ-</i> for the present, the imperfect, the continuous future and <i>να γράφεται</i>; <i>γραφτ-</i> for the aorist, the simple future, <i>να γραφτεί</i> and the three perfect tenses. Aspect works as in the active: <i>Θα επισκευαστεί αύριο</i> (once), <i>Θα καθαρίζεται κάθε μέρα</i> (again and again)."
+    },
+    {
+     "t": "h",
+     "text": "Who did it: από + accusative"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Το ημερολόγιο γράφτηκε από την Αικατερίνη.</i> The diary was written by Aikaterini.",
+      "<i>Η αποθήκη χτίστηκε από έναν έμπορο.</i> The warehouse was built by a merchant.",
+      "<i>Η μίσθωση έχει εγκριθεί από το συμβούλιο.</i> The lease has been approved by the council."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "-άω and -ώ verbs"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tense",
+      "αγαπάω",
+      "θεωρώ",
+      "English"
+     ],
+     "rows": [
+      [
+       "present",
+       "αγαπιέται",
+       "θεωρείται",
+       "is loved, is considered"
+      ],
+      [
+       "imperfect",
+       "αγαπιόταν",
+       "θεωρούνταν",
+       "was loved, was considered"
+      ],
+      [
+       "aorist",
+       "αγαπήθηκε",
+       "θεωρήθηκε",
+       "was loved, was considered"
+      ],
+      [
+       "perfect",
+       "έχει αγαπηθεί",
+       "έχει θεωρηθεί",
+       "has been loved, has been considered"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "h",
+     "text": "A building through its life"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Χτίστηκε τον 19ο αιώνα.</i> It was built in the 19th century.",
+      "<i>Για εκατό χρόνια χρησιμοποιούνταν ως αποθήκη.</i> For a hundred years it was used as a warehouse.",
+      "<i>Μετά εγκαταλείφθηκε.</i> Then it was abandoned (to recognise).",
+      "<i>Σήμερα έχει ερειπωθεί.</i> Today it has fallen into ruin.",
+      "<i>Θα επισκευαστεί του χρόνου.</i> It will be repaired next year.",
+      "<i>Σε δύο χρόνια θα έχει αναπαλαιωθεί.</i> In two years it will have been restored."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Greek uses the passive less"
+    },
+    {
+     "t": "p",
+     "html": "Where English says \"it was decided\", everyday Greek usually says who did it, or uses \"they\": <i>Ο δήμος αποφάσισε</i>, <i>Αποφάσισαν να το πουλήσουν</i>. The passive belongs to notices, reports and the news: <i>Αποφασίστηκε η μίσθωση του κτιρίου.</i>"
+    },
+    {
+     "t": "h",
+     "text": "Building words"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>ένα πέτρινο κτίριο με στέγη από κεραμίδια πάνω σε ξύλινα δοκάρια</i>: a stone building with a tiled roof on wooden beams",
+      "<i>η στέγη</i> is the roof seen from outside; <i>η οροφή</i> the ceiling, or the roof seen from inside (everyday: <i>το ταβάνι</i>)",
+      "<i>Η οροφή έχει καταρρεύσει.</i> The roof has fallen in. <i>Υπάρχουν ρωγμές στους τοίχους.</i> There are cracks in the walls.",
+      "<i>διατηρητέο κτίριο</i>: a listed building; it may be restored, <i>αναπαλαιωθεί</i>, but not pulled down, <i>κατεδαφιστεί</i>",
+      "<i>η αναπαλαίωση</i>: an old building made sound and kept as it was; <i>η ανακαίνιση</i>: any building or room made like new",
+      "<i>η πρόσοψη</i>: the front of a building; the view from it is <i>η θέα</i>",
+      "<i>ο σεισμός</i>: earthquake"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Το ημερολόγιο γράφτηκε από την Αικατερίνη.",
+       "en": "The diary was written by Aikaterini."
+      },
+      {
+       "x": "Τον 19ο αιώνα οι αποθήκες χρησιμοποιούνταν από τους εμπόρους.",
+       "en": "In the 19th century the warehouses were used by the merchants."
+      },
+      {
+       "x": "Η πρόσοψη επισκευάζεται αυτή την εβδομάδα.",
+       "en": "The front is being repaired this week."
+      },
+      {
+       "x": "Θα επισκευαστεί η στέγη;",
+       "en": "Will the roof be repaired?"
+      },
+      {
+       "x": "Η οροφή έχει καταρρεύσει και φαίνεται ο ουρανός.",
+       "en": "The roof has fallen in and you can see the sky."
+      },
+      {
+       "x": "Πολλά κεραμίδια έχουν πέσει, και ένα δοκάρι έχει σπάσει.",
+       "en": "A lot of tiles have fallen, and a beam has broken."
+      },
+      {
+       "x": "Υπάρχουν ρωγμές στους τοίχους.",
+       "en": "There are cracks in the walls."
+      },
+      {
+       "x": "Είναι διατηρητέο κτίριο, γι' αυτό δεν μπορεί να κατεδαφιστεί.",
+       "en": "It's a listed building, so it can't be pulled down."
+      },
+      {
+       "x": "Η αναπαλαίωση του αρχοντικού κράτησε τρία χρόνια.",
+       "en": "The restoration of the mansion took three years."
+      },
+      {
+       "x": "Χωρίς συντήρηση, ένα πέτρινο σπίτι γίνεται ερείπιο σε λίγα χρόνια.",
+       "en": "Without upkeep, a stone house becomes a ruin in a few years."
+      },
+      {
+       "x": "Η κουζίνα ανακαινίστηκε πέρσι.",
+       "en": "The kitchen was renovated last year."
+      },
+      {
+       "x": "Το ερειπωμένο εργοστάσιο θεωρείται επικίνδυνο.",
+       "en": "The derelict factory is considered dangerous."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Το καινούργιο σπίτι αναπαλαιώθηκε</i> is wrong: <i>Το καινούργιο σπίτι ανακαινίστηκε</i>.<br><i>Το κτίριο κατεδαφίστηκε από τον σεισμό</i> is wrong: <i>Το κτίριο κατέρρευσε στον σεισμό</i>.<br><i>Από το μπαλκόνι έχει ωραία πρόσοψη</i> is wrong for the view: <i>Από το μπαλκόνι έχει ωραία θέα</i>."
+    }
+   ],
+   "rules": [
+    "Passive, every tense: γράφεται, γραφόταν, γράφτηκε, θα γράφεται, θα γραφτεί, έχει γραφτεί, είχε γραφτεί, θα έχει γραφτεί",
+    "Who did it: από + accusative: γράφτηκε από την Αικατερίνη",
+    "-άω: αγαπιέται, αγαπιόταν; -ώ: θεωρείται, θεωρούνταν",
+    "Everyday Greek often says who did it (Ο δήμος αποφάσισε); the passive is for notices, reports and the news"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which tense?",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Η αποθήκη ___ το 1872 από έναν έμπορο.",
+       "en": "The warehouse was built in 1872 by a merchant.",
+       "options": [
+        "χτιζόταν",
+        "χτίστηκε",
+        "έχει χτιστεί"
+       ],
+       "answer": 1,
+       "why": "With a date, the aorist: χτίστηκε."
+      },
+      {
+       "q": "Τον 19ο αιώνα στις αποθήκες ___ κάθε μέρα κρασί, ξύλα και λάδι.",
+       "en": "In the 19th century wine, wood and oil were sold in the warehouses every day.",
+       "options": [
+        "πουλήθηκαν",
+        "θα πουληθούν",
+        "πουλιόνταν"
+       ],
+       "answer": 2,
+       "why": "Every day in the past: the imperfect, πουλιόνταν."
+      },
+      {
+       "q": "Αύριο το πρωί ___ οι τοίχοι της αποθήκης.",
+       "en": "Tomorrow morning the walls of the warehouse will be repaired.",
+       "options": [
+        "θα επισκευαστούν",
+        "θα επισκευάζονται",
+        "επισκευάστηκαν"
+       ],
+       "answer": 0,
+       "why": "One job, tomorrow: θα επισκευαστούν."
+      },
+      {
+       "q": "Από τον Μάιο η πλατεία ___ κάθε μέρα.",
+       "en": "From May the square will be cleaned every day.",
+       "options": [
+        "θα καθαριστεί",
+        "θα καθαρίζεται",
+        "έχει καθαριστεί"
+       ],
+       "answer": 1,
+       "why": "Every day: the continuous future, θα καθαρίζεται."
+      },
+      {
+       "q": "Η στέγη δεν ___ ακόμα, και βρέχει μέσα.",
+       "en": "The roof hasn't been repaired yet, and it rains inside.",
+       "options": [
+        "επισκευαζόταν",
+        "θα επισκευαστεί",
+        "έχει επισκευαστεί"
+       ],
+       "answer": 2,
+       "why": "Not yet, up to now: δεν έχει επισκευαστεί."
+      },
+      {
+       "x": "Το κτίριο είναι διατηρητέο.",
+       "q": "Τι μπορεί να γίνει με αυτό το κτίριο;",
+       "en": "What can be done with this building?",
+       "options": [
+        "Να αναπαλαιωθεί, όχι να κατεδαφιστεί.",
+        "Να κατεδαφιστεί και να χτιστεί ξανά.",
+        "Τίποτα, γιατί είναι ερείπιο."
+       ],
+       "optionsEn": [
+        "It can be restored, not pulled down.",
+        "It can be pulled down and built again.",
+        "Nothing, because it's a ruin."
+       ],
+       "answer": 0,
+       "why": "διατηρητέο: listed, protected."
+      },
+      {
+       "x": "Η οροφή έχει καταρρεύσει και φαίνεται ο ουρανός.",
+       "q": "Πώς είναι το κτίριο;",
+       "en": "What is the building like?",
+       "options": [
+        "Καινούργιο.",
+        "Κλειστό για ανακαίνιση.",
+        "Χωρίς στέγη σε ένα μέρος."
+       ],
+       "optionsEn": [
+        "New.",
+        "Closed for renovation.",
+        "Without a roof in one part."
+       ],
+       "answer": 2,
+       "why": "έχει καταρρεύσει: has fallen in."
+      },
+      {
+       "x": "Το ξενοδοχείο ανακαινίστηκε πέρσι.",
+       "q": "Τι έγινε πέρσι;",
+       "en": "What happened last year?",
+       "options": [
+        "Το ξενοδοχείο έγινε σαν καινούργιο.",
+        "Το ξενοδοχείο κατεδαφίστηκε.",
+        "Το ξενοδοχείο έκλεισε για πάντα."
+       ],
+       "optionsEn": [
+        "The hotel was made like new.",
+        "The hotel was pulled down.",
+        "The hotel closed for good."
+       ],
+       "answer": 0,
+       "why": "ανακαινίζω: renovate, make like new."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Every tense",
+     "help": "Write the passive of the verb in brackets, in the tense given.",
+     "items": [
+      {
+       "q": "Το ημερολόγιο ___ από την Αικατερίνη. (γράφω, aorist)",
+       "x": "γράφτηκε",
+       "en": "The diary was written by Aikaterini."
+      },
+      {
+       "q": "Τα παλιά σπίτια του λιμανιού ___ τώρα ένα ένα. (αναπαλαιώνω, present)",
+       "x": "αναπαλαιώνονται",
+       "en": "The old houses of the harbour are now being restored one by one."
+      },
+      {
+       "q": "Όταν ήμουν παιδί, το κτίριο ___ ως σχολείο. (χρησιμοποιώ, imperfect)",
+       "x": "χρησιμοποιούνταν",
+       "en": "When I was a child, the building was used as a school."
+      },
+      {
+       "q": "Η πρόσοψη ___ τον επόμενο μήνα. (επισκευάζω, simple future)",
+       "x": "θα επισκευαστεί",
+       "en": "The front will be repaired next month."
+      },
+      {
+       "q": "Μέχρι το καλοκαίρι η αποθήκη ___. (ανακαινίζω, future perfect)",
+       "x": "θα έχει ανακαινιστεί",
+       "en": "By the summer the warehouse will have been renovated."
+      },
+      {
+       "q": "Ο φάρος ___ από όλους τους ναυτικούς. (αγαπάω, present)",
+       "x": "αγαπιέται",
+       "en": "The lighthouse is loved by all the seamen."
+      },
+      {
+       "q": "Το παλιό σχολείο ___ πριν γεννηθώ. (κατεδαφίζω, pluperfect)",
+       "x": "είχε κατεδαφιστεί",
+       "en": "The old school had been pulled down before I was born."
+      },
+      {
+       "q": "Η ιστορία της αποθήκης ___ συχνά από τους παλιούς. (λέω, imperfect)",
+       "x": "λεγόταν",
+       "en": "The story of the warehouse was often told by the old people."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "The diary was written by Aikaterini.",
+       "x": "Το ημερολόγιο γράφτηκε από την Αικατερίνη.",
+       "alts": [
+        "Το ημερολόγιο το έγραψε η Αικατερίνη.",
+        "Η Αικατερίνη έγραψε το ημερολόγιο."
+       ]
+      },
+      {
+       "en": "The building was used as a warehouse until the 1990s.",
+       "x": "Το κτίριο χρησιμοποιούνταν ως αποθήκη μέχρι τη δεκαετία του 1990.",
+       "alts": [
+        "Το κτίριο χρησιμοποιούνταν σαν αποθήκη μέχρι τη δεκαετία του 1990.",
+        "Το κτίριο χρησιμοποιήθηκε ως αποθήκη μέχρι τη δεκαετία του 1990.",
+        "Μέχρι τη δεκαετία του 1990 το κτίριο χρησιμοποιούνταν ως αποθήκη.",
+        "Το κτίριο χρησιμοποιούνταν ως αποθήκη ως τη δεκαετία του 1990."
+       ]
+      },
+      {
+       "en": "The roof has fallen in.",
+       "x": "Η οροφή έχει καταρρεύσει.",
+       "alts": [
+        "Η στέγη έχει καταρρεύσει.",
+        "Η οροφή κατέρρευσε.",
+        "Η στέγη κατέρρευσε.",
+        "Η στέγη έχει πέσει."
+       ]
+      },
+      {
+       "en": "It's a listed building.",
+       "x": "Είναι διατηρητέο κτίριο.",
+       "alts": [
+        "Είναι ένα διατηρητέο κτίριο.",
+        "Το κτίριο είναι διατηρητέο."
+       ]
+      },
+      {
+       "en": "Will it be repaired?",
+       "x": "Θα επισκευαστεί;",
+       "alts": [
+        "Θα φτιαχτεί;"
+       ]
+      },
+      {
+       "en": "There are cracks in the walls.",
+       "x": "Υπάρχουν ρωγμές στους τοίχους.",
+       "alts": [
+        "Στους τοίχους υπάρχουν ρωγμές.",
+        "Έχει ρωγμές στους τοίχους.",
+        "Οι τοίχοι έχουν ρωγμές."
+       ]
+      },
+      {
+       "en": "The old house will be restored and won't be pulled down.",
+       "x": "Το παλιό σπίτι θα αναπαλαιωθεί και δεν θα κατεδαφιστεί.",
+       "alts": [
+        "Το παλιό σπίτι θα αναπαλαιωθεί, και δεν θα κατεδαφιστεί.",
+        "Το παλιό σπίτι δεν θα κατεδαφιστεί, θα αναπαλαιωθεί.",
+        "Το παλιό σπίτι δεν θα κατεδαφιστεί αλλά θα αναπαλαιωθεί.",
+        "Το παλιό σπίτι δεν θα κατεδαφιστεί, αλλά θα αναπαλαιωθεί."
+       ]
+      },
+      {
+       "en": "The front is being repaired.",
+       "x": "Η πρόσοψη επισκευάζεται.",
+       "alts": [
+        "Επισκευάζεται η πρόσοψη."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Use of Greek: words from one root",
+     "help": "Pick the word that fits. In the first three, all four come from χτίζω; in the last three, all four are building words.",
+     "items": [
+      {
+       "q": "Το ___ της αποθήκης κράτησε δύο χρόνια.",
+       "en": "The building of the warehouse took two years.",
+       "options": [
+        "χτίστης",
+        "χτίσιμο",
+        "χτισμένο",
+        "ξαναχτίζει"
+       ],
+       "answer": 1,
+       "why": "το χτίσιμο: the building, the act (B1, from χτίσω)."
+      },
+      {
+       "q": "Ο παππούς μου ήταν ___ και έχτισε τα μισά σπίτια του χωριού.",
+       "en": "My grandfather was a builder and built half the houses in the village.",
+       "options": [
+        "χτισμένος",
+        "χτίσιμο",
+        "ξαναχτίζει",
+        "χτίστης"
+       ],
+       "answer": 3,
+       "why": "ο χτίστης: builder, mason."
+      },
+      {
+       "q": "Το σπίτι είναι ___ με πέτρα του νησιού.",
+       "en": "The house is built of stone from the island.",
+       "options": [
+        "χτισμένο",
+        "χτίστης",
+        "χτίσιμο",
+        "ξαναχτίζει"
+       ],
+       "answer": 0,
+       "why": "χτισμένος: built, a state."
+      },
+      {
+       "q": "Ένα διατηρητέο κτίριο δεν επιτρέπεται να ___.",
+       "en": "A listed building may not be pulled down.",
+       "options": [
+        "ανακαινιστεί",
+        "συντηρηθεί",
+        "κατεδαφιστεί",
+        "αναπαλαιωθεί"
+       ],
+       "answer": 2,
+       "why": "κατεδαφίζω: pull down."
+      },
+      {
+       "q": "Η κουζίνα του διαμερίσματος ___ πέρσι: καινούργια ντουλάπια, καινούργιο ψυγείο.",
+       "en": "The flat's kitchen was renovated last year: new cupboards, a new fridge.",
+       "options": [
+        "κατεδαφίστηκε",
+        "ανακαινίστηκε",
+        "αναπαλαιώθηκε",
+        "συντηρήθηκε"
+       ],
+       "answer": 1,
+       "why": "Made like new: ανακαινίστηκε; only an old building is restored."
+      },
+      {
+       "q": "Αν ένα πέτρινο σπίτι δεν ___ κάθε χρόνο, σε λίγο αρχίζουν οι ρωγμές.",
+       "en": "If a stone house isn't looked after every year, cracks soon begin.",
+       "options": [
+        "αναπαλαιώνεται",
+        "κατεδαφίζεται",
+        "ανακαινίζεται",
+        "συντηρείται"
+       ],
+       "answer": 3,
+       "why": "συντηρώ: keep up, maintain; η συντήρηση."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Editing: Kleio's notes for the residents",
+     "help": "Kleio writes her notes in a hurry, before a first meeting of the neighbours. One mistake in each line: put it right.",
+     "items": [
+      {
+       "bad": "Η αποθήκη έχει χτίσει με πέτρα του νησιού και έχει δύο ορόφους.",
+       "x": "Η αποθήκη έχει χτιστεί με πέτρα του νησιού και έχει δύο ορόφους.",
+       "alts": [
+        "Η αποθήκη χτίστηκε με πέτρα του νησιού και έχει δύο ορόφους.",
+        "Η αποθήκη είναι χτισμένη με πέτρα του νησιού και έχει δύο ορόφους."
+       ],
+       "en": "The warehouse has been built of island stone and has two floors.",
+       "why": "Done to it: the passive, έχει χτιστεί."
+      },
+      {
+       "bad": "Η μίσθωση έχει εγκριθεί στις 14 Ιουλίου, όταν οι περισσότεροι ήταν σε διακοπές.",
+       "x": "Η μίσθωση εγκρίθηκε στις 14 Ιουλίου, όταν οι περισσότεροι ήταν σε διακοπές.",
+       "alts": [
+        "Η μίσθωση εγκρίθηκε στις 14 Ιουλίου, όταν οι περισσότεροι ήταν διακοπές."
+       ],
+       "en": "The lease was approved on 14 July, when most people were on holiday.",
+       "why": "With a date, the aorist: εγκρίθηκε."
+      },
+      {
+       "bad": "Η ανακοίνωση έχει γραφτή σε μια γλώσσα που δεν καταλαβαίνει κανείς.",
+       "x": "Η ανακοίνωση έχει γραφτεί σε μια γλώσσα που δεν καταλαβαίνει κανείς.",
+       "alts": [
+        "Η ανακοίνωση έχει γραφτεί σε μία γλώσσα που δεν καταλαβαίνει κανείς."
+       ],
+       "en": "The notice has been written in a language nobody understands.",
+       "why": "The fixed form ends in -εί: έχει γραφτεί."
+      },
+      {
+       "bad": "Το έγγραφο της απόφασης φτάστηκε στο γραφείο μου μόνο χτες.",
+       "x": "Το έγγραφο της απόφασης έφτασε στο γραφείο μου μόνο χτες.",
+       "alts": [
+        "Το έγγραφο της απόφασης έφτασε στο γραφείο μου μόνο χθες."
+       ],
+       "en": "The document with the decision only reached my office yesterday.",
+       "why": "φτάνω has no passive: έφτασε."
+      },
+      {
+       "bad": "Παλιά η αποθήκη θεωριόταν το πιο ωραίο κτίριο του λιμανιού.",
+       "x": "Παλιά η αποθήκη θεωρούνταν το πιο ωραίο κτίριο του λιμανιού.",
+       "en": "In the past the warehouse was considered the finest building on the harbour.",
+       "why": "θεωρώ, θεωρείται, θεωρούνταν."
+      },
+      {
+       "bad": "Τα σχέδια είδα μόνο σε μια φωτογραφία.",
+       "x": "Τα σχέδια τα είδα μόνο σε μια φωτογραφία.",
+       "alts": [
+        "Είδα τα σχέδια μόνο σε μια φωτογραφία.",
+        "Τα σχέδια τα είδα μόνο σε μία φωτογραφία."
+       ],
+       "en": "I've only seen the plans in a photograph.",
+       "why": "An object put first takes its pronoun: Τα σχέδια τα είδα."
+      },
+      {
+       "bad": "Τα περισσότερα παράθυρα των αποθήκων του λιμανιού είναι σπασμένα.",
+       "x": "Τα περισσότερα παράθυρα των αποθηκών του λιμανιού είναι σπασμένα.",
+       "en": "Most of the windows of the harbour warehouses are broken.",
+       "why": "The genitive plural moves the stress to the end: των αποθηκών."
+      },
+      {
+       "bad": "Η ημερομηνία της συζήτησης θα ανακοινώνεται τον Δεκέμβριο.",
+       "x": "Η ημερομηνία της συζήτησης θα ανακοινωθεί τον Δεκέμβριο.",
+       "en": "The date of the discussion will be announced in December.",
+       "why": "One act: the simple future, θα ανακοινωθεί."
+      },
+      {
+       "bad": "Το μέλλον του χώρου μπροστά στην αποθήκη δεν έχει αποφασίσει ακόμα.",
+       "x": "Το μέλλον του χώρου μπροστά στην αποθήκη δεν έχει αποφασιστεί ακόμα.",
+       "alts": [
+        "Το μέλλον του χώρου μπροστά στην αποθήκη δεν έχει αποφασιστεί ακόμη.",
+        "Το μέλλον του χώρου μπροστά στην αποθήκη δεν αποφασίστηκε ακόμα."
+       ],
+       "en": "The future of the space in front of the warehouse hasn't been decided yet.",
+       "why": "The future can't decide anything: the passive, έχει αποφασιστεί."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a building you know, through its life: when it was built, how it was used, what has happened to it and what will be done.",
+       "checks": [
+        {
+         "label": "when it was built, in the aorist: χτίστηκε",
+         "type": "regex",
+         "pattern": "[α-ωάέήίόύώ]+(ηκε|ηκαν|ήκαν)(\\s|[.,;!·]|$)",
+         "flags": "i"
+        },
+        {
+         "label": "how it was used, in the imperfect: χρησιμοποιούνταν",
+         "type": "regex",
+         "pattern": "[α-ωάέήίόύώ]+(οταν|όταν|ουνταν|ούνταν|ονταν|όνταν)(\\s|[.,;!·]|$)",
+         "flags": "i"
+        },
+        {
+         "label": "what will be done: θα επισκευαστεί",
+         "type": "regex",
+         "pattern": "θα\\s+([εέ]χει\\s+)?[α-ωάέήίόύώ]+(θε[ίι]|τε[ίι]|πε[ίι]|θο[ύυ]ν|το[ύυ]ν)(\\s|[.,;!·]|$)",
+         "flags": "i"
+        }
+       ],
+       "model": "Το σχολείο του χωριού μου χτίστηκε το 1930. Για πολλά χρόνια χρησιμοποιούνταν και ως αίθουσα για τις γιορτές του χωριού. Πριν από δέκα χρόνια έκλεισε, και σήμερα ένα μέρος της οροφής έχει καταρρεύσει. Του χρόνου θα αναπαλαιωθεί και θα γίνει βιβλιοθήκη."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-02-l3",
+   "title": "Lost, found, not speaking: passives with another meaning",
+   "canDo": "tell the verbs with no passive, use -ομαι forms with their own meaning and for each other, and talk about neighbours",
+   "intro": "Verbs with no passive, -ομαι forms whose meaning moves away from the active, and -ομαι for each other: δεν μιλιούνται. Also words for neighbours and a residents' association.",
+   "words": [
+    {
+     "x": "ο συγκάτοικος, η συγκάτοικος",
+     "en": "flatmate, housemate"
+    },
+    {
+     "x": "ο σύλλογος (του συλλόγου)",
+     "en": "association, club (ο σύλλογος κατοίκων, residents' association)"
+    },
+    {
+     "x": "τα πρακτικά",
+     "en": "minutes (of a meeting)"
+    },
+    {
+     "x": "γνωρίζομαι (γνωρίστηκα) με + acc",
+     "en": "I get to know, meet"
+    },
+    {
+     "x": "μιλιέμαι (μιλήθηκα): δεν μιλιούνται",
+     "en": "they are not on speaking terms"
+    },
+    {
+     "x": "χαιρετιέμαι (χαιρετήθηκα): χαιρετιόμαστε",
+     "en": "we say hello (to each other)"
+    },
+    {
+     "x": "συμφιλιώνομαι (συμφιλιώθηκα)",
+     "en": "I make it up, am reconciled"
+    },
+    {
+     "x": "η ενόχληση (οι ενοχλήσεις)",
+     "en": "bother, nuisance"
+    },
+    {
+     "x": "καλοπροαίρετος, καλοπροαίρετη, καλοπροαίρετο",
+     "en": "well-meaning"
+    },
+    {
+     "x": "κοινόχρηστος, κοινόχρηστη, κοινόχρηστο",
+     "en": "shared, communal"
+    },
+    {
+     "x": "αντιδρώ (αντέδρασα) σε + acc",
+     "en": "I react; I object to"
+    },
+    {
+     "x": "η αντίδραση (οι αντιδράσεις)",
+     "en": "reaction; objection"
+    },
+    {
+     "x": "η κινητοποίηση (οι κινητοποιήσεις)",
+     "en": "campaign, mobilisation"
+    },
+    {
+     "x": "η αδιαφορία",
+     "en": "indifference"
+    },
+    {
+     "x": "αδιάφορος, αδιάφορη, αδιάφορο",
+     "en": "indifferent"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Verbs with no passive"
+    },
+    {
+     "t": "p",
+     "html": "A verb that takes no object has no passive: <i>πηγαίνω, έρχομαι, φτάνω, πεθαίνω, είμαι, υπάρχω, ζω, κοιμάμαι, πέφτω, μένω</i>. <i>Το πλοίο έφτασε</i>, the ship arrived; nothing is done to it. <i>γεννιέμαι</i>, be born, looks passive, but in this sense there is no active: <i>Γεννήθηκα στο Μπρίστολ.</i> <i>Το σπίτι όπου γεννήθηκε.</i>"
+    },
+    {
+     "t": "h",
+     "text": "Same verb, another meaning"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Active",
+      "English",
+      "-ομαι",
+      "English"
+     ],
+     "rows": [
+      [
+       "χάνω",
+       "I lose",
+       "χάνομαι",
+       "I get lost, I disappear"
+      ],
+      [
+       "βρίσκω",
+       "I find",
+       "βρίσκομαι",
+       "I am (somewhere); I am found"
+      ],
+      [
+       "πιάνω",
+       "I catch, I hold",
+       "πιάνομαι",
+       "I hold on (to)"
+      ],
+      [
+       "κόβω",
+       "I cut",
+       "κόβομαι",
+       "I cut myself"
+      ],
+      [
+       "ντύνω",
+       "I dress (someone)",
+       "ντύνομαι",
+       "I get dressed"
+      ],
+      [
+       "πλένω",
+       "I wash",
+       "πλένομαι",
+       "I wash (myself)"
+      ]
+     ],
+     "targetCols": [
+      0,
+      2
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Η αποθήκη βρίσκεται στο λιμάνι.</i> The warehouse is on the harbour.",
+      "<i>Χάθηκα στα στενά της Άνω Σύρου.</i> I got lost in the lanes of Ano Syros.",
+      "<i>Πιάσου από τα κάγκελα.</i> Hold on to the railings (<i>τα κάγκελα</i>).",
+      "<i>Κόπηκα με το μαχαίρι.</i> I cut myself with the knife."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Each other"
+    },
+    {
+     "t": "p",
+     "html": "The plural <i>-όμαστε, -ονται</i> often means each other:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>βλεπόμαστε</i>: we see each other; <i>Βλεπόμαστε αύριο.</i> See you tomorrow.",
+      "<i>μιλιόμαστε</i>: we speak, we are on speaking terms; <i>Δεν μιλιούνται.</i> They aren't on speaking terms (also <i>Δεν μιλάνε μεταξύ τους</i>).",
+      "<i>χαιρετιόμαστε</i>: we say hello to each other",
+      "<i>γνωριζόμαστε</i>: we know each other; <i>Γνωριζόμαστε από παιδιά.</i> We've known each other since we were children. <i>Γνωριστήκαμε στο πλοίο.</i> We met on the ship.",
+      "<i>αγαπιούνται</i>: they love each other",
+      "<i>συμφιλιώνονται</i>: they make it up"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The sentence decides"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Το βιβλίο γράφεται από δύο συγγραφείς.</i> The book is being written by two authors (passive).",
+      "<i>Γράφεται σε μια σχολή χορού.</i> She is enrolling at a dance school.",
+      "<i>Ντύνεται γρήγορα.</i> He gets dressed quickly.",
+      "<i>Τα παιδιά χάνονται στα στενά.</i> The children get lost in the lanes."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Neighbours"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>ο σύλλογος κατοίκων</i>: residents' association; <i>τα πρακτικά</i>: the minutes of its meetings",
+      "<i>οι κοινόχρηστοι χώροι</i>: the shared parts of a building (stairs, entrance, roof); <i>τα κοινόχρηστα</i>: a block's shared costs",
+      "<i>ο συγκάτοικος</i>: someone you share a flat or house with",
+      "<i>Συγγνώμη για την ενόχληση.</i> Sorry to bother you.",
+      "<i>καλοπροαίρετος</i>: well-meaning; <i>αδιάφορος</i>: indifferent; <i>η αδιαφορία</i>: indifference",
+      "<i>Αντέδρασαν στο σχέδιο.</i> They objected to the plan; <i>η αντίδραση</i>, <i>η κινητοποίηση</i>: objection, campaign"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Πού βρίσκεται η αποθήκη;",
+       "en": "Where is the warehouse?"
+      },
+      {
+       "x": "Δεν μιλιούνται εδώ και δέκα χρόνια.",
+       "en": "They haven't been on speaking terms for ten years."
+      },
+      {
+       "x": "Βλεπόμαστε αύριο στο λιμάνι.",
+       "en": "See you tomorrow at the harbour."
+      },
+      {
+       "x": "Γνωριζόμαστε από παιδιά.",
+       "en": "We've known each other since we were children."
+      },
+      {
+       "x": "Με τους γείτονες χαιρετιόμαστε στη σκάλα.",
+       "en": "The neighbours and I say hello on the stairs."
+      },
+      {
+       "x": "Μετά από δύο χρόνια οι δύο αδερφοί συμφιλιώθηκαν.",
+       "en": "After two years the two brothers made it up."
+      },
+      {
+       "x": "Ο σύλλογος κατοίκων αντέδρασε στο σχέδιο.",
+       "en": "The residents' association objected to the plan."
+      },
+      {
+       "x": "Η συγκάτοικός μου κρατάει τα πρακτικά.",
+       "en": "My flatmate keeps the minutes."
+      },
+      {
+       "x": "Οι κοινόχρηστοι χώροι πρέπει να καθαρίζονται κάθε εβδομάδα.",
+       "en": "The shared parts must be cleaned every week."
+      },
+      {
+       "x": "Είναι καλοπροαίρετος, αλλά λίγο αδιάφορος.",
+       "en": "He means well, but he's a little indifferent."
+      },
+      {
+       "x": "Η αδιαφορία των κατοίκων με στενοχωρεί.",
+       "en": "The residents' indifference upsets me."
+      },
+      {
+       "x": "Γεννήθηκα στο Μπρίστολ.",
+       "en": "I was born in Bristol."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Έχω γεννηθεί στο Μπρίστολ το 1985</i> is wrong: <i>Γεννήθηκα στο Μπρίστολ το 1985</i>.<br><i>Η αποθήκη βρίσκει στο λιμάνι</i> is wrong: <i>Η αποθήκη βρίσκεται στο λιμάνι</i>.<br><i>Το πλοίο φτάστηκε</i> is wrong: <i>Το πλοίο έφτασε</i>."
+    }
+   ],
+   "rules": [
+    "No object, no passive: πηγαίνω, έρχομαι, φτάνω, πεθαίνω, είμαι, υπάρχω, ζω, κοιμάμαι, πέφτω, μένω",
+    "χάνομαι get lost; βρίσκομαι be (somewhere); κόβομαι cut oneself; ντύνομαι get dressed",
+    "Each other: βλεπόμαστε, γνωριζόμαστε, χαιρετιόμαστε; δεν μιλιούνται, not on speaking terms",
+    "Born: Γεννήθηκα, the aorist, never έχω γεννηθεί with a date"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which one?",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Η αποθήκη ___ στη μέση του λιμανιού.",
+       "en": "The warehouse is in the middle of the harbour.",
+       "options": [
+        "βρίσκει",
+        "βρίσκεται",
+        "βρέθηκε"
+       ],
+       "answer": 1,
+       "why": "βρίσκομαι: be somewhere."
+      },
+      {
+       "q": "Η Αικατερίνη ___ το 1846.",
+       "en": "Aikaterini was born in 1846.",
+       "options": [
+        "γεννήθηκε",
+        "έχει γεννηθεί",
+        "γέννησε"
+       ],
+       "answer": 0,
+       "why": "A birth, with a date: the aorist, γεννήθηκε."
+      },
+      {
+       "q": "Οι δύο γείτονες ___ κάθε πρωί στο λιμάνι.",
+       "en": "The two neighbours say hello to each other every morning at the harbour.",
+       "options": [
+        "χαιρετήθηκαν",
+        "χαιρετάνε",
+        "χαιρετιούνται"
+       ],
+       "answer": 2,
+       "why": "Each other, every morning: χαιρετιούνται."
+      },
+      {
+       "q": "Πρόσεχε με το μαχαίρι, θα ___!",
+       "en": "Careful with the knife, you'll cut yourself!",
+       "options": [
+        "κόψεις",
+        "κοπείς",
+        "κόβεσαι"
+       ],
+       "answer": 1,
+       "why": "κόβομαι, one act: θα κοπείς."
+      },
+      {
+       "q": "Χτες ο Φοίβος ___ στα στενά της Άνω Σύρου και τηλεφώνησε στη μητέρα του.",
+       "en": "Yesterday Phoivos got lost in the lanes of Ano Syros and rang his mother.",
+       "options": [
+        "έχασε",
+        "χανόταν",
+        "χάθηκε"
+       ],
+       "answer": 2,
+       "why": "χάνομαι, get lost, one event: χάθηκε."
+      },
+      {
+       "x": "Η Ελένη και η αδερφή της δεν μιλιούνται από το καλοκαίρι.",
+       "q": "Τι σημαίνει αυτό;",
+       "en": "What does this mean?",
+       "options": [
+        "Μιλάνε στο τηλέφωνο κάθε μέρα.",
+        "Είναι θυμωμένες η μία με την άλλη.",
+        "Δεν μιλάνε ελληνικά."
+       ],
+       "optionsEn": [
+        "They talk on the phone every day.",
+        "They are angry with each other.",
+        "They don't speak Greek."
+       ],
+       "answer": 1,
+       "why": "δεν μιλιούνται: not on speaking terms."
+      },
+      {
+       "x": "Γνωριζόμαστε από παιδιά.",
+       "q": "Τι ξέρουμε για αυτούς τους δύο;",
+       "en": "What do we know about these two?",
+       "options": [
+        "Γνωρίστηκαν χτες.",
+        "Δεν έχουν συναντηθεί ποτέ.",
+        "Ξέρει ο ένας τον άλλον πολλά χρόνια."
+       ],
+       "optionsEn": [
+        "They met yesterday.",
+        "They have never met.",
+        "They have known each other for many years."
+       ],
+       "answer": 2,
+       "why": "γνωριζόμαστε: we know each other."
+      },
+      {
+       "x": "Η Κλειώ αντέδρασε στην απόφαση του δήμου.",
+       "q": "Τι έκανε η Κλειώ;",
+       "en": "What did Kleio do?",
+       "options": [
+        "Είπε ότι δεν συμφωνεί.",
+        "Συμφώνησε με την απόφαση.",
+        "Δεν έδωσε σημασία."
+       ],
+       "optionsEn": [
+        "She said she disagrees.",
+        "She agreed with the decision.",
+        "She took no notice."
+       ],
+       "answer": 0,
+       "why": "αντιδρώ σε: object to."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Each other, and another meaning",
+     "help": "Write the -ομαι form of the verb in brackets.",
+     "items": [
+      {
+       "q": "Εμείς οι δύο ___ από το σχολείο. (γνωρίζω, present)",
+       "x": "γνωριζόμαστε",
+       "en": "The two of us have known each other since school."
+      },
+      {
+       "q": "Οι δύο γείτονες δεν ___ εδώ και δέκα χρόνια. (μιλάω, present)",
+       "x": "μιλιούνται",
+       "en": "The two neighbours haven't been on speaking terms for ten years."
+      },
+      {
+       "q": "___ αύριο στο μουσείο! (βλέπω, εμείς, present)",
+       "x": "Βλεπόμαστε",
+       "en": "See you tomorrow at the museum!"
+      },
+      {
+       "q": "Το κλειδί ___ κάτω από το χαλί. (βρίσκω, aorist)",
+       "x": "βρέθηκε",
+       "en": "The key was found under the rug."
+      },
+      {
+       "q": "___ πρώτη φορά στο πλοίο του Πειραιά. (γνωρίζω, εμείς, aorist)",
+       "x": "Γνωριστήκαμε",
+       "en": "We first met on the Piraeus ship."
+      },
+      {
+       "q": "Μετά από δύο χρόνια τα δύο αδέρφια ___. (συμφιλιώνομαι, aorist)",
+       "x": "συμφιλιώθηκαν",
+       "en": "After two years the two siblings made it up."
+      },
+      {
+       "q": "Ο σκύλος ___ στο δάσος και τον βρήκαμε μετά από δύο μέρες. (χάνω, aorist)",
+       "x": "χάθηκε",
+       "en": "The dog got lost in the forest and we found him two days later."
+      },
+      {
+       "q": "Κάθε πρωί ___ με τον Στάθη στο λιμάνι. (χαιρετάω, εμείς, present)",
+       "x": "χαιρετιόμαστε",
+       "en": "Every morning Stathis and I say hello at the harbour."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "They aren't on speaking terms.",
+       "x": "Δεν μιλιούνται.",
+       "alts": [
+        "Δεν μιλάνε μεταξύ τους.",
+        "Δεν μιλιούνται μεταξύ τους.",
+        "Αυτοί δεν μιλιούνται.",
+        "Δεν μιλούν μεταξύ τους."
+       ]
+      },
+      {
+       "en": "See you tomorrow.",
+       "x": "Βλεπόμαστε αύριο.",
+       "alts": [
+        "Τα λέμε αύριο.",
+        "Αύριο βλεπόμαστε."
+       ]
+      },
+      {
+       "en": "Where is the warehouse?",
+       "x": "Πού βρίσκεται η αποθήκη;",
+       "alts": [
+        "Πού είναι η αποθήκη;"
+       ]
+      },
+      {
+       "en": "We've known each other since we were children.",
+       "x": "Γνωριζόμαστε από παιδιά.",
+       "alts": [
+        "Γνωριζόμαστε από μικρά παιδιά.",
+        "Ξέρουμε ο ένας τον άλλον από παιδιά.",
+        "Ξέρουμε ο ένας τον άλλο από παιδιά."
+       ]
+      },
+      {
+       "en": "I was born in Bristol.",
+       "x": "Γεννήθηκα στο Μπρίστολ.",
+       "alts": [
+        "Εγώ γεννήθηκα στο Μπρίστολ."
+       ]
+      },
+      {
+       "en": "I cut myself with the knife.",
+       "x": "Κόπηκα με το μαχαίρι.",
+       "alts": [
+        "Κόπηκα με ένα μαχαίρι."
+       ]
+      },
+      {
+       "en": "The residents' association objected to the plan.",
+       "x": "Ο σύλλογος κατοίκων αντέδρασε στο σχέδιο.",
+       "alts": [
+        "Ο σύλλογος των κατοίκων αντέδρασε στο σχέδιο."
+       ]
+      },
+      {
+       "en": "Sorry to bother you. (polite)",
+       "x": "Συγγνώμη για την ενόχληση.",
+       "alts": [
+        "Συγνώμη για την ενόχληση.",
+        "Συγγνώμη για την ενόχληση!",
+        "Με συγχωρείτε για την ενόχληση."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Use of Greek: the box",
+     "help": "Kleio pushes a note under Sara's door. Fill each gap from the box; use each word once, and five are left over. The box: βρίσκεται, γνωριζόμαστε, μιλιούνται, έχει, ειδοποιηθεί, γειτονιά, σύλλογος, φασαρία, κοινόχρηστη, χάθηκε, βλεπόμαστε, κατεδαφιστεί.",
+     "items": [
+      {
+       "q": "Κυρία Χιουζ, καλησπέρα και συγγνώμη για την ενόχληση. Ο ___ κατοίκων της γειτονιάς μας δεν έχει κάνει συνέλευση εδώ και πέντε χρόνια.",
+       "x": "σύλλογος",
+       "en": "Good evening, Ms Hughes, and sorry to bother you. Our neighbourhood's residents' association hasn't held a meeting for five years.",
+       "why": "ο σύλλογος κατοίκων: residents' association."
+      },
+      {
+       "q": "Οι μισοί γείτονες δεν ___, και οι άλλοι μισοί έχουν φύγει για την Αθήνα.",
+       "x": "μιλιούνται",
+       "en": "Half the neighbours aren't on speaking terms, and the other half have left for Athens.",
+       "why": "δεν μιλιούνται: not on speaking terms."
+      },
+      {
+       "q": "Τώρα όμως η ___ μας χρειάζεται όλους.",
+       "x": "γειτονιά",
+       "en": "But now our neighbourhood needs everyone."
+      },
+      {
+       "q": "Για την αποθήκη δεν ___ ρωτηθεί κανείς από εμάς.",
+       "x": "έχει",
+       "en": "None of us has been asked about the warehouse.",
+       "why": "The passive perfect: έχει ρωτηθεί."
+      },
+      {
+       "q": "Το καφέ του Στάθη ___ ακριβώς απέναντι από την αποθήκη.",
+       "x": "βρίσκεται",
+       "en": "Stathis's café is right opposite the warehouse.",
+       "why": "βρίσκομαι: be somewhere."
+      },
+      {
+       "q": "Κι όμως, ούτε εκείνος δεν έχει ___ από τον δήμο.",
+       "x": "ειδοποιηθεί",
+       "en": "And yet even he hasn't been told by the council.",
+       "why": "έχει ειδοποιηθεί: has been told."
+      },
+      {
+       "q": "Θα ήθελα πολύ να έρθετε κι εσείς στη συνάντηση την Τρίτη. ___ λοιπόν!",
+       "x": "Βλεπόμαστε",
+       "en": "I would very much like you to come to the meeting on Tuesday too. See you then!",
+       "why": "Βλεπόμαστε: see you."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line: put it right.",
+     "items": [
+      {
+       "bad": "Έχω διαβάσει την ανακοίνωση χτες το πρωί.",
+       "x": "Διάβασα την ανακοίνωση χτες το πρωί.",
+       "alts": [
+        "Διάβασα την ανακοίνωση χθες το πρωί.",
+        "Χτες το πρωί διάβασα την ανακοίνωση.",
+        "Χθες το πρωί διάβασα την ανακοίνωση."
+       ],
+       "en": "I read the notice yesterday morning.",
+       "why": "A time in the past takes the aorist: διάβασα χτες."
+      },
+      {
+       "bad": "Η Σάρα έχει μεταφράσω σαράντα σελίδες.",
+       "x": "Η Σάρα έχει μεταφράσει σαράντα σελίδες.",
+       "en": "Sara has translated forty pages.",
+       "why": "The fixed form ends in -ει: έχει μεταφράσει."
+      },
+      {
+       "bad": "Η Ερμούπολη θεωριέται μία από τις πιο όμορφες πόλεις των νησιών.",
+       "x": "Η Ερμούπολη θεωρείται μία από τις πιο όμορφες πόλεις των νησιών.",
+       "alts": [
+        "Η Ερμούπολη θεωρείται μια από τις πιο όμορφες πόλεις των νησιών."
+       ],
+       "en": "Ermoupoli is considered one of the most beautiful towns of the islands.",
+       "why": "θεωρώ: θεωρείται."
+      },
+      {
+       "bad": "Πες μου ότι θέλεις, και θα το φέρω από την αγορά.",
+       "x": "Πες μου ό,τι θέλεις, και θα το φέρω από την αγορά.",
+       "alts": [
+        "Πες μου ό,τι θέλεις και θα το φέρω από την αγορά."
+       ],
+       "en": "Tell me whatever you want, and I'll bring it from the market.",
+       "why": "Whatever: ό,τι, with the comma."
+      },
+      {
+       "bad": "Η Κλειώ είναι τρία χρόνια μεγαλύτερη από μου.",
+       "x": "Η Κλειώ είναι τρία χρόνια μεγαλύτερή μου.",
+       "alts": [
+        "Η Κλειώ είναι τρία χρόνια μεγαλύτερη από μένα.",
+        "Η Κλειώ είναι τρία χρόνια μεγαλύτερη από εμένα."
+       ],
+       "en": "Kleio is three years older than me.",
+       "why": "μεγαλύτερή μου, or μεγαλύτερη από μένα."
+      },
+      {
+       "bad": "Πήρα ένα κιλό ντοματών από τη λαϊκή.",
+       "x": "Πήρα ένα κιλό ντομάτες από τη λαϊκή.",
+       "en": "I got a kilo of tomatoes at the street market.",
+       "why": "No genitive after a quantity: ένα κιλό ντομάτες."
+      },
+      {
+       "bad": "Σου είπα να δεν αφήνεις την πόρτα ανοιχτή.",
+       "x": "Σου είπα να μην αφήνεις την πόρτα ανοιχτή.",
+       "alts": [],
+       "en": "I told you not to leave the door open.",
+       "why": "With να: μην, never δεν."
+      },
+      {
+       "bad": "Μου αρέσει πολύ τα παλιά κτίρια του λιμανιού.",
+       "x": "Μου αρέσουν πολύ τα παλιά κτίρια του λιμανιού.",
+       "en": "I really like the old buildings of the harbour.",
+       "why": "The verb agrees with what is liked: μου αρέσουν τα κτίρια."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about your neighbours: who you know, who you say hello to, and whether anyone isn't on speaking terms.",
+       "checks": [
+        {
+         "label": "each other: γνωριζόμαστε, χαιρετιόμαστε, βλεπόμαστε",
+         "type": "contains",
+         "any": [
+          "γνωριζόμαστε",
+          "χαιρετιόμαστε",
+          "βλεπόμαστε",
+          "μιλιόμαστε",
+          "γνωριστήκαμε",
+          "γνωρίζονται",
+          "χαιρετιούνται",
+          "βλέπονται"
+         ]
+        },
+        {
+         "label": "not on speaking terms: δεν μιλιούνται",
+         "type": "contains",
+         "any": [
+          "μιλιούνται",
+          "μιλιόμαστε",
+          "μεταξύ τους"
+         ]
+        },
+        {
+         "label": "neighbours: γείτονες, γειτόνισσα",
+         "type": "regex",
+         "pattern": "γε[ιί]τ[οό]ν",
+         "flags": "i"
+        }
+       ],
+       "model": "Στην πολυκατοικία μου μένουν οχτώ οικογένειες. Με τους περισσότερους γείτονες χαιρετιόμαστε στη σκάλα, αλλά δεν γνωριζόμαστε καλά. Με τη γειτόνισσα του τρίτου ορόφου βλεπόμαστε κάθε Κυριακή για καφέ. Δύο γείτονες του πρώτου ορόφου δεν μιλιούνται εδώ και χρόνια, γιατί κάποτε μάλωσαν για ένα δέντρο."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-02-story",
+   "title": "The notice on the door",
+   "band": "B2",
+   "recap": "Sara Hughes, a translator from Bristol, has come to Syros for a year to put into English, for the Industrial Museum of Ermoupoli, the diary that Aikaterini Sgourou kept from 1876 to 1879. She rents the top floor of captain Vasilis's house in Vaporia. On the twelfth page of the diary she found a «Mr I. V.» whom nobody can explain.",
+   "cast": [
+    [
+     "Σάρα",
+     "Sara Hughes, 41, a literary translator from Bristol"
+    ],
+    [
+     "κυρία Ευτέρπη",
+     "Euterpi Rafail, 58, the museum's archivist"
+    ],
+    [
+     "Κλειώ",
+     "Kleio Antoniou, 44, a lawyer, who lives in the house next to Vasilis's"
+    ],
+    [
+     "Φοίβος",
+     "Phoivos, 15, Kleio's son"
+    ]
+   ],
+   "paras": [
+    [
+     {
+      "x": "Στα τέλη του Σεπτεμβρίου η Σάρα είχε μεταφράσει ήδη τις πρώτες σαράντα σελίδες του ημερολογίου.",
+      "en": "By the end of September Sara had already translated the first forty pages of the diary."
+     },
+     {
+      "x": "Ένα πρωί, στο αναγνωστήριο, ρώτησε την κυρία Ευτέρπη πώς είχε έρθει το ημερολόγιο στο μουσείο.",
+      "en": "One morning, in the reading room, she asked Mrs Euterpi how the diary had come to the museum."
+     },
+     {
+      "x": "Το έφερε το 1985 μια δισέγγονη της Αικατερίνης, από την Αθήνα, μέσα σε ένα κουτί παπουτσιών.",
+      "en": "A great-granddaughter of Aikaterini's brought it in 1985, from Athens, in a shoe box.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Είχε φυλαχτεί σε μια ντουλάπα της οικογένειας για εκατό χρόνια. Απ' ό,τι ξέρω, δεν το είχε διαβάσει κανείς.",
+      "en": "It had been kept in a family cupboard for a hundred years. As far as I know, nobody had read it.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Και οι τελευταίες σελίδες; Δεν έχουν σκιστεί. Έχουν κοπεί με μαχαίρι, πολύ προσεκτικά.",
+      "en": "And the last pages? They haven't been torn out. They've been cut out with a knife, very carefully.",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Το έχω προσέξει κι εγώ. Είχαν κοπεί πριν έρθει το ημερολόγιο εδώ. Ποιος τις έκοψε και γιατί, δεν το ξέρουμε.",
+      "en": "I've noticed that too. They had been cut out before the diary came here. Who cut them out and why, we don't know.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Η κυρία Ευτέρπη γύρισε στα χαρτιά της, σαν να είχε τελειώσει η συζήτηση.",
+      "en": "Mrs Euterpi went back to her papers, as if the conversation were over."
+     }
+    ],
+    [
+     {
+      "x": "Κάθε πρωί, στον δρόμο για το μουσείο, η Σάρα περνούσε από το λιμάνι.",
+      "en": "Every morning, on her way to the museum, Sara went past the harbour."
+     },
+     {
+      "x": "Στη μέση της προβλήτας στεκόταν η Μεγάλη Αποθήκη, ένα πέτρινο κτίριο με δύο ορόφους και ψηλά παράθυρα χωρίς τζάμια.",
+      "en": "In the middle of the quay stood the Big Warehouse, a stone building of two floors with tall windows that had no glass."
+     },
+     {
+      "x": "Ένα μέρος της στέγης είχε πέσει, και από τα παράθυρα του επάνω ορόφου φαινόταν ο ουρανός.",
+      "en": "Part of the roof had fallen in, and through the windows of the upper floor you could see the sky."
+     },
+     {
+      "x": "Στη σιδερένια πόρτα κάποιος είχε κολλήσει μια ανακοίνωση του δήμου.",
+      "en": "Someone had stuck a notice from the council on the iron door."
+     },
+     {
+      "x": "Εκείνη τη μέρα η Σάρα σταμάτησε και τη διάβασε προσεκτικά.",
+      "en": "That day Sara stopped and read it carefully."
+     }
+    ],
+    [
+     {
+      "x": "Σύμφωνα με την ανακοίνωση, το δημοτικό συμβούλιο είχε εγκρίνει τη μίσθωση της αποθήκης για σαράντα χρόνια.",
+      "en": "According to the notice, the town council had approved the letting of the warehouse for forty years."
+     },
+     {
+      "x": "Το κτίριο θα παραχωρηθεί, έγραφε, σε μια εταιρεία που θα το κάνει ξενοδοχείο.",
+      "en": "The building would be handed over, it said, to a company that would turn it into a hotel."
+     },
+     {
+      "x": "Είχε κριθεί επικίνδυνο, και η είσοδος απαγορευόταν.",
+      "en": "It had been judged unsafe, and entry was forbidden."
+     },
+     {
+      "x": "Στο τέλος η ανακοίνωση έλεγε ότι την άνοιξη θα γίνει διαβούλευση με τους κατοίκους και ότι η ημερομηνία θα ανακοινωθεί.",
+      "en": "At the end the notice said that in the spring there would be a consultation with the residents and that the date would be announced."
+     },
+     {
+      "x": "Η Σάρα σκέφτηκε ότι ένα ξενοδοχείο ήταν ίσως καλύτερο από ένα ερείπιο.",
+      "en": "Sara thought that a hotel was perhaps better than a ruin."
+     },
+     {
+      "x": "Μετά κοίταξε ξανά τους παλιούς πέτρινους τοίχους και δεν ήταν πια τόσο σίγουρη.",
+      "en": "Then she looked again at the old stone walls and was no longer so sure."
+     }
+    ],
+    [
+     {
+      "x": "Το βράδυ, στη σκάλα του διπλανού σπιτιού, μια γυναίκα έψαχνε τα κλειδιά της μέσα σε μια τσάντα γεμάτη φακέλους.",
+      "en": "In the evening, on the steps of the house next door, a woman was looking for her keys in a bag full of folders."
+     },
+     {
+      "x": "Όταν είδε τη Σάρα, σταμάτησε.",
+      "en": "When she saw Sara, she stopped."
+     },
+     {
+      "x": "Εσείς πρέπει να είστε η μεταφράστρια του κυρ Βασίλη. Κλειώ Αντωνίου, η γειτόνισσά σας.",
+      "en": "You must be Mr Vasilis's translator. Kleio Antoniou, your neighbour.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Σάρα Χιουζ. Χαίρω πολύ.",
+      "en": "Sara Hughes. Pleased to meet you.",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Διαβάσατε την ανακοίνωση στην αποθήκη;",
+      "en": "Did you read the notice on the warehouse?",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Ναι, σήμερα το πρωί.",
+      "en": "Yes, this morning.",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Σαράντα χρόνια! Δεν έχει συζητηθεί τίποτα με τους κατοίκους, κανείς δεν έχει ρωτηθεί.",
+      "en": "Forty years! Nothing has been discussed with the residents, nobody has been asked.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Η απόφαση έχει ήδη παρθεί, και τώρα μας λένε ότι θα γίνει διαβούλευση. Για να πούμε τι; Ευχαριστούμε;",
+      "en": "The decision has already been taken, and now they tell us there will be a consultation. To say what? Thank you?",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Είμαι δικηγόρος, κυρία Χιουζ, και έχω διαβάσει πολλές ανακοινώσεις στη ζωή μου. Αυτή έχει γραφτεί για να μην τη διαβάσει κανείς.",
+      "en": "I'm a lawyer, Ms Hughes, and I've read a lot of notices in my life. This one has been written so that nobody reads it.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Εκείνη τη στιγμή ένα ψηλό αγόρι με μια σχολική τσάντα στον ώμο ανέβηκε τη σκάλα.",
+      "en": "At that moment a tall boy with a school bag on his shoulder came up the steps."
+     },
+     {
+      "x": "Καλησπέρα σας.",
+      "en": "Good evening.",
+      "s": "Φοίβος"
+     },
+     {
+      "x": "Δεν σήκωσε τα μάτια του. Τα δάχτυλά του χτυπούσαν απαλά τα κάγκελα, σαν να έπαιζε πιάνο.",
+      "en": "He didn't look up. His fingers were tapping gently on the railings, as if he were playing the piano."
+     },
+     {
+      "x": "Ο γιος μου, ο Φοίβος. Είναι δεκαπέντε χρονών. Μιλάει λίγο, αλλά ακούει τα πάντα.",
+      "en": "My son, Phoivos. He's fifteen. He says little, but he hears everything.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Ο Φοίβος χαμογέλασε για ένα δευτερόλεπτο και μπήκε μέσα.",
+      "en": "Phoivos smiled for a second and went inside."
+     },
+     {
+      "x": "Καληνύχτα, κυρία Χιουζ. Θα τα ξαναπούμε. Για την αποθήκη, εννοώ.",
+      "en": "Good night, Ms Hughes. We'll talk again. About the warehouse, I mean.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Εκείνο το απόγευμα, στο μουσείο, η Σάρα είχε βρει στο ημερολόγιο μια σελίδα του 1877 και την είχε αντιγράψει στο τετράδιό της.",
+      "en": "That afternoon, at the museum, Sara had found a page from 1877 in the diary and had copied it into her notebook."
+     },
+     {
+      "x": "Τη νύχτα, στο μπαλκόνι, τη διάβασε ξανά.",
+      "en": "That night, on the balcony, she read it again."
+     },
+     {
+      "x": "«12 Μαΐου 1877. Σήμερα ο Στέφανος με πήγε στην αποθήκη του, στο λιμάνι.",
+      "en": "\"12 May 1877. Today Stefanos took me to his warehouse, on the harbour."
+     },
+     {
+      "x": "Την έχτισε πριν από πέντε χρόνια, με πέτρα του νησιού, και λέει ότι θα σταθεί εκατό χρόνια.",
+      "en": "He built it five years ago, with stone from the island, and he says it will stand for a hundred years."
+     },
+     {
+      "x": "Ήτο γεμάτη ως το ταβάνι.»",
+      "en": "It was full to the ceiling.\""
+     },
+     {
+      "x": "Η Σάρα σήκωσε τα μάτια από το τετράδιο.",
+      "en": "Sara looked up from the notebook."
+     },
+     {
+      "x": "Κάτω, στο λιμάνι, η Μεγάλη Αποθήκη ήταν σκοτεινή, και πάνω από τη σπασμένη στέγη της φαίνονταν τα αστέρια.",
+      "en": "Down at the harbour the Big Warehouse was dark, and above its broken roof the stars could be seen."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ο δισέγγονος, η δισέγγονη",
+     "en": "great-grandson, great-granddaughter"
+    },
+    {
+     "x": "η ντουλάπα",
+     "en": "cupboard, wardrobe"
+    },
+    {
+     "x": "είχε φυλαχτεί",
+     "en": "had been kept (φυλάω)"
+    },
+    {
+     "x": "σκιστεί",
+     "en": "been torn out (σκίζω)"
+    },
+    {
+     "x": "σαν να είχε τελειώσει",
+     "en": "as if it were over"
+    },
+    {
+     "x": "το τζάμι (τα τζάμια)",
+     "en": "pane of glass"
+    },
+    {
+     "x": "είχε κριθεί",
+     "en": "had been judged, found (κρίνω)"
+    },
+    {
+     "x": "η διαβούλευση",
+     "en": "public consultation"
+    },
+    {
+     "x": "ο δικηγόρος, η δικηγόρος",
+     "en": "lawyer"
+    },
+    {
+     "x": "τα κάγκελα",
+     "en": "railings, banisters"
+    },
+    {
+     "x": "το πιάνο",
+     "en": "piano"
+    },
+    {
+     "x": "Θα τα ξαναπούμε.",
+     "en": "We'll talk again."
+    },
+    {
+     "x": "ήτο",
+     "en": "was (old form of ήταν)"
+    },
+    {
+     "x": "θα σταθεί",
+     "en": "it will stand (στέκομαι)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Πώς ήρθε το ημερολόγιο στο μουσείο;",
+     "en": "How did the diary come to the museum?",
+     "options": [
+      "Το βρήκε η κυρία Ευτέρπη στο υπόγειο.",
+      "Το έφερε μια δισέγγονη της Αικατερίνης.",
+      "Το αγόρασε το μουσείο από έναν έμπορο."
+     ],
+     "optionsEn": [
+      "Mrs Euterpi found it in the basement.",
+      "A great-granddaughter of Aikaterini's brought it.",
+      "The museum bought it from a dealer."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Πού ήταν το ημερολόγιο πριν από το 1985;",
+     "en": "Where was the diary before 1985?",
+     "options": [
+      "σε μια ντουλάπα της οικογένειας",
+      "στο αρχείο του δήμου",
+      "σε ένα βιβλιοπωλείο της Αθήνας"
+     ],
+     "optionsEn": [
+      "in a family cupboard",
+      "in the council's archive",
+      "in a bookshop in Athens"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι έχει προσέξει η Σάρα για τις τελευταίες σελίδες;",
+     "en": "What has Sara noticed about the last pages?",
+     "options": [
+      "Ότι έχουν σκιστεί βιαστικά.",
+      "Ότι τις έχει γράψει άλλο χέρι.",
+      "Ότι έχουν κοπεί με μαχαίρι."
+     ],
+     "optionsEn": [
+      "That they have been torn out in a hurry.",
+      "That another hand wrote them.",
+      "That they have been cut out with a knife."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Πώς είναι η Μεγάλη Αποθήκη;",
+     "en": "What is the Big Warehouse like?",
+     "options": [
+      "Ένα μέρος της στέγης της έχει πέσει.",
+      "Είναι ένα ξύλινο κτίριο με έναν όροφο.",
+      "Έχει καινούργια παράθυρα με τζάμια."
+     ],
+     "optionsEn": [
+      "Part of its roof has fallen in.",
+      "It's a wooden building with one floor.",
+      "It has new windows with glass."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι έχει εγκρίνει το δημοτικό συμβούλιο;",
+     "en": "What has the town council approved?",
+     "options": [
+      "την κατεδάφιση της αποθήκης",
+      "τη μίσθωση της αποθήκης για ένα ξενοδοχείο",
+      "την πώληση της αποθήκης σε έναν έμπορο"
+     ],
+     "optionsEn": [
+      "the demolition of the warehouse",
+      "the letting of the warehouse for a hotel",
+      "the sale of the warehouse to a merchant"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Γιατί είναι θυμωμένη η Κλειώ;",
+     "en": "Why is Kleio angry?",
+     "options": [
+      "Γιατί έχασε τα κλειδιά της.",
+      "Γιατί ο Φοίβος δεν της μιλάει.",
+      "Γιατί κανείς δεν ρώτησε τους κατοίκους."
+     ],
+     "optionsEn": [
+      "Because she has lost her keys.",
+      "Because Phoivos doesn't talk to her.",
+      "Because nobody asked the residents."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι καταλαβαίνουμε για τον Φοίβο;",
+     "en": "What do we understand about Phoivos?",
+     "options": [
+      "Του αρέσει η μουσική.",
+      "Μιλάει πολύ με τους γείτονες.",
+      "Δεν θέλει να πάει σχολείο."
+     ],
+     "optionsEn": [
+      "He likes music.",
+      "He talks a lot with the neighbours.",
+      "He doesn't want to go to school."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι γράφει η Αικατερίνη για την αποθήκη;",
+     "en": "What does Aikaterini write about the warehouse?",
+     "options": [
+      "Ότι η στέγη της έχει πέσει.",
+      "Ότι ο Στέφανος πιστεύει πως θα σταθεί πολλά χρόνια.",
+      "Ότι ο Στέφανος θέλει να την πουλήσει."
+     ],
+     "optionsEn": [
+      "That its roof has fallen in.",
+      "That Stefanos believes it will stand for many years.",
+      "That Stefanos wants to sell it."
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-02-t1",
+   "title": "The notice on the warehouse door",
+   "band": "B2",
+   "paras": [
+    [
+     {
+      "x": "ΑΝΑΚΟΙΝΩΣΗ",
+      "en": "NOTICE"
+     },
+     {
+      "x": "Αξιοποίηση της Μεγάλης Αποθήκης του λιμανιού",
+      "en": "Development of the Big Warehouse on the harbour"
+     }
+    ],
+    [
+     {
+      "x": "Ο Δήμος ενημερώνει τους κατοίκους και τους επαγγελματίες της Ερμούπολης για την αξιοποίηση της Μεγάλης Αποθήκης, στη μέση της προβλήτας.",
+      "en": "The council informs the residents and businesses of Ermoupoli about the development of the Big Warehouse, in the middle of the quay."
+     },
+     {
+      "x": "Το κτίριο ανήκει στον Δήμο, χτίστηκε το 1872 και είναι άδειο από τη δεκαετία του 1990.",
+      "en": "The building belongs to the council, was built in 1872 and has been empty since the 1990s."
+     }
+    ],
+    [
+     {
+      "x": "Με απόφαση του δημοτικού συμβουλίου, που πάρθηκε στις 14 Ιουλίου, έχει εγκριθεί η μίσθωση του ακινήτου για σαράντα (40) χρόνια.",
+      "en": "By a decision of the town council, taken on 14 July, the lease of the property for forty (40) years has been approved."
+     },
+     {
+      "x": "Ο διαγωνισμός έχει ήδη γίνει.",
+      "en": "The tender has already taken place."
+     },
+     {
+      "x": "Το κτίριο θα παραχωρηθεί στην εταιρεία που τον κέρδισε, για τη λειτουργία ξενοδοχείου.",
+      "en": "The building will be handed over to the company that won it, to run a hotel."
+     },
+     {
+      "x": "Η εταιρεία θα πληρώσει όλα τα έξοδα της επισκευής και της συντήρησης του κτιρίου.",
+      "en": "The company will pay all the costs of repairing and maintaining the building."
+     },
+     {
+      "x": "Οι εργασίες πρέπει να ξεκινήσουν μέσα σε δύο χρόνια από την υπογραφή της σύμβασης.",
+      "en": "The works must begin within two years of the signing of the contract."
+     },
+     {
+      "x": "Σύμφωνα με τους όρους του διαγωνισμού, η πρόσοψη και οι πέτρινοι τοίχοι θα διατηρηθούν όπως είναι.",
+      "en": "Under the terms of the tender, the front and the stone walls will be kept as they are."
+     }
+    ],
+    [
+     {
+      "x": "Μετά από αυτοψία της πολεοδομίας, το κτίριο έχει κριθεί επικίνδυνο.",
+      "en": "After an inspection by the planning office, the building has been judged unsafe."
+     },
+     {
+      "x": "Η στέγη έχει καταρρεύσει σε ένα μέρος, και πολλά ξύλινα δοκάρια έχουν σπάσει.",
+      "en": "Part of the roof has fallen in, and many wooden beams have broken."
+     },
+     {
+      "x": "Για τον λόγο αυτό η είσοδος στο κτίριο απαγορεύεται αυστηρά.",
+      "en": "For this reason entry to the building is strictly forbidden."
+     },
+     {
+      "x": "Μέχρι να ξεκινήσουν οι εργασίες, γύρω από την αποθήκη θα τοποθετηθεί φράχτης.",
+      "en": "Until the works begin, a fence will be put up round the warehouse."
+     },
+     {
+      "x": "Παρακαλούνται οι γονείς να μην αφήνουν τα παιδιά να παίζουν κοντά στην αποθήκη.",
+      "en": "Parents are asked not to let their children play near the warehouse."
+     }
+    ],
+    [
+     {
+      "x": "Πριν από την υπογραφή της σύμβασης θα γίνει δημόσια διαβούλευση.",
+      "en": "Before the contract is signed, there will be a public consultation."
+     },
+     {
+      "x": "Η ημερομηνία δεν έχει οριστεί ακόμα, αλλά θα έχει ανακοινωθεί έως το τέλος του έτους.",
+      "en": "The date has not yet been set, but it will have been announced by the end of the year."
+     },
+     {
+      "x": "Ο Δήμος θα στείλει επιστολή σε όλους τους κατοίκους της περιοχής του λιμανιού.",
+      "en": "The council will send a letter to all residents of the harbour area."
+     },
+     {
+      "x": "Στη διαβούλευση θα παρουσιαστούν τα σχέδια του έργου, και οι κάτοικοι θα μπορούν να κάνουν ερωτήσεις.",
+      "en": "At the consultation the plans for the project will be presented, and residents will be able to ask questions."
+     },
+     {
+      "x": "Οι παρατηρήσεις των κατοίκων μπορούν να σταλούν γραπτώς στον Δήμο μέχρι τη μέρα της διαβούλευσης.",
+      "en": "Residents' comments may be sent to the council in writing up to the day of the consultation."
+     }
+    ],
+    [
+     {
+      "x": "Τα σχέδια του έργου έχουν κατατεθεί στο Γραφείο Πολεοδομίας, στο ισόγειο του Δημαρχείου, στην πλατεία Μιαούλη.",
+      "en": "The plans for the project have been lodged with the Planning Office, on the ground floor of the Town Hall, on Miaouli square."
+     },
+     {
+      "x": "Όσοι ενδιαφέρονται μπορούν να τα δουν από Δευτέρα έως Παρασκευή, από τις 9:00 έως τις 13:00.",
+      "en": "Anyone interested can see them from Monday to Friday, from 9:00 to 13:00."
+     },
+     {
+      "x": "Αντίγραφα δίνονται μόνο με γραπτή αίτηση.",
+      "en": "Copies are given only on written application."
+     },
+     {
+      "x": "Πληροφορίες δίνονται και τηλεφωνικά, τις ίδιες ώρες.",
+      "en": "Information is also given by phone, at the same times."
+     }
+    ],
+    [
+     {
+      "x": "Ερμούπολη, 1 Σεπτεμβρίου",
+      "en": "Ermoupoli, 1 September"
+     },
+     {
+      "x": "Γραφείο Τύπου του Δήμου",
+      "en": "The council's Press Office"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ο επαγγελματίας (οι επαγγελματίες)",
+     "en": "businessman, tradesman"
+    },
+    {
+     "x": "η λειτουργία",
+     "en": "running, operation"
+    },
+    {
+     "x": "οι όροι",
+     "en": "terms, conditions"
+    },
+    {
+     "x": "θα διατηρηθούν",
+     "en": "will be kept, preserved"
+    },
+    {
+     "x": "οι εργασίες",
+     "en": "works, building work"
+    },
+    {
+     "x": "η υπογραφή της σύμβασης",
+     "en": "the signing of the contract"
+    },
+    {
+     "x": "η αυτοψία",
+     "en": "site inspection"
+    },
+    {
+     "x": "θα τοποθετηθεί",
+     "en": "will be put up, placed"
+    },
+    {
+     "x": "ο φράχτης",
+     "en": "fence"
+    },
+    {
+     "x": "θα παρουσιαστούν",
+     "en": "will be presented"
+    },
+    {
+     "x": "έχει κριθεί",
+     "en": "has been judged, found (κρίνω)"
+    },
+    {
+     "x": "παρακαλούνται",
+     "en": "are asked (please)"
+    },
+    {
+     "x": "η διαβούλευση",
+     "en": "public consultation"
+    },
+    {
+     "x": "οριστεί",
+     "en": "been set, fixed (ορίζω)"
+    },
+    {
+     "x": "του έτους",
+     "en": "of the year (formal)"
+    },
+    {
+     "x": "η παρατήρηση (οι παρατηρήσεις)",
+     "en": "remark, comment"
+    },
+    {
+     "x": "σταλούν",
+     "en": "be sent (στέλνω)"
+    },
+    {
+     "x": "γραπτώς, γραπτή",
+     "en": "in writing, written"
+    },
+    {
+     "x": "έχουν κατατεθεί",
+     "en": "have been lodged, submitted"
+    },
+    {
+     "x": "το έργο",
+     "en": "project, works"
+    },
+    {
+     "x": "το ισόγειο",
+     "en": "ground floor"
+    },
+    {
+     "x": "τηλεφωνικά",
+     "en": "by phone"
+    },
+    {
+     "x": "το Γραφείο Τύπου",
+     "en": "press office"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Πότε πάρθηκε η απόφαση του δημοτικού συμβουλίου;",
+     "en": "When was the town council's decision taken?",
+     "options": [
+      "την 1η Σεπτεμβρίου",
+      "στις 14 Ιουλίου",
+      "στο τέλος του έτους"
+     ],
+     "optionsEn": [
+      "on 1 September",
+      "on 14 July",
+      "at the end of the year"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Για πόσα χρόνια έχει εγκριθεί η μίσθωση;",
+     "en": "For how many years has the lease been approved?",
+     "accept": [
+      "σαράντα",
+      "40",
+      "σαράντα χρόνια",
+      "40 χρόνια",
+      "για σαράντα χρόνια",
+      "για 40 χρόνια",
+      "σαράντα (40) χρόνια"
+     ]
+    },
+    {
+     "q": "Ποιος θα πληρώσει την επισκευή του κτιρίου;",
+     "en": "Who will pay for repairing the building?",
+     "options": [
+      "ο Δήμος",
+      "οι κάτοικοι",
+      "η εταιρεία"
+     ],
+     "optionsEn": [
+      "the council",
+      "the residents",
+      "the company"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Γιατί απαγορεύεται η είσοδος στο κτίριο;",
+     "en": "Why is entry to the building forbidden?",
+     "options": [
+      "Γιατί είναι επικίνδυνο.",
+      "Γιατί έχει πουληθεί.",
+      "Γιατί χτίζεται ήδη το ξενοδοχείο."
+     ],
+     "optionsEn": [
+      "Because it's unsafe.",
+      "Because it has been sold.",
+      "Because the hotel is already being built."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Πού μπορεί κανείς να δει τα σχέδια;",
+     "en": "Where can you see the plans?",
+     "options": [
+      "στο γραφείο της εταιρείας",
+      "στο ισόγειο του Δημαρχείου",
+      "μέσα στην αποθήκη"
+     ],
+     "optionsEn": [
+      "at the company's office",
+      "on the ground floor of the Town Hall",
+      "inside the warehouse"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Πώς μπορεί κανείς να πάρει αντίγραφο των σχεδίων;",
+     "en": "How can you get a copy of the plans?",
+     "options": [
+      "με ένα τηλεφώνημα",
+      "με μια φωτογραφία",
+      "με γραπτή αίτηση"
+     ],
+     "optionsEn": [
+      "with a phone call",
+      "with a photograph",
+      "with a written application"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "b2-02-t2",
+   "title": "The harbour warehouses",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {
+     "id": "Α",
+     "para": 3,
+     "at": 3
+    },
+    {
+     "id": "Β",
+     "para": 5,
+     "at": 3
+    },
+    {
+     "id": "Γ",
+     "para": 6,
+     "at": 1
+    }
+   ],
+   "paras": [
+    [
+     {
+      "x": "Αν περπατήσει κανείς ένα πρωί του χειμώνα από την πλατεία Μιαούλη ως την άκρη του λιμανιού, θα περάσει μπροστά από μια σειρά πέτρινα κτίρια με κλειστές πόρτες.",
+      "en": "If you walk one winter morning from Miaouli square to the far end of the harbour, you will pass a row of stone buildings with closed doors."
+     },
+     {
+      "x": "Οι περισσότεροι περαστικοί δεν τα κοιτάζουν καν.",
+      "en": "Most passers-by don't even look at them."
+     },
+     {
+      "x": "Οι τουρίστες του καλοκαιριού φωτογραφίζουν τις παλιές πόρτες τους, αλλά λίγοι ρωτάνε τι ήταν κάποτε.",
+      "en": "The summer tourists photograph their old doors, but few ask what they once were."
+     },
+     {
+      "x": "Τα παράθυρά τους έχουν κλειστεί με σανίδες, πολλά κεραμίδια έχουν πέσει, και στα κατώφλια έχει φυτρώσει χορτάρι.",
+      "en": "Their windows have been boarded up, many tiles have fallen, and grass has grown on the doorsteps."
+     },
+     {
+      "x": "Κι όμως, αυτά τα κτίρια κρατάνε την πιο παλιά ιστορία του λιμανιού μας.",
+      "en": "And yet these buildings hold the oldest story of our harbour."
+     }
+    ],
+    [
+     {
+      "x": "Οι αποθήκες χτίστηκαν τον 19ο αιώνα, τότε που η Ερμούπολη ήταν το πρώτο λιμάνι της Ελλάδας.",
+      "en": "The warehouses were built in the 19th century, at the time when Ermoupoli was the first port of Greece."
+     },
+     {
+      "x": "Τα εμπορεύματα έρχονταν και έφευγαν με τη θάλασσα: σιτάρι, βαμβάκι, ξύλα, δέρματα.",
+      "en": "Goods came and went by sea: wheat, cotton, timber, hides."
+     },
+     {
+      "x": "Οι έμποροι χρειάζονταν χώρο κοντά στα πλοία, και έτσι η προβλήτα γέμισε μεγάλα κτίρια με χοντρούς τοίχους και ξύλινα δοκάρια.",
+      "en": "The merchants needed space near the ships, and so the quay filled with big buildings with thick walls and wooden beams."
+     },
+     {
+      "x": "Στο ισόγειο φυλάγονταν τα εμπορεύματα, και στον επάνω όροφο είχαν συχνά τα γραφεία τους οι έμποροι.",
+      "en": "The goods were kept on the ground floor, and the merchants often had their offices on the upper floor."
+     },
+     {
+      "x": "Για πολλές δεκαετίες οι αποθήκες δεν άδειαζαν ποτέ.",
+      "en": "For many decades the warehouses were never empty."
+     }
+    ],
+    [
+     {
+      "x": "Όταν ο Πειραιάς μεγάλωσε και πήρε την πρώτη θέση, το λιμάνι της Ερμούπολης άρχισε σιγά σιγά να αδειάζει.",
+      "en": "When Piraeus grew and took first place, the port of Ermoupoli slowly began to empty."
+     },
+     {
+      "x": "Τα μεγάλα πλοία δεν σταματούσαν πια εδώ, και πολλοί έμποροι έφυγαν για την Αθήνα.",
+      "en": "The big ships no longer stopped here, and many merchants left for Athens."
+     },
+     {
+      "x": "Πολλές αποθήκες εγκαταλείφθηκαν.",
+      "en": "Many warehouses were abandoned."
+     },
+     {
+      "x": "Λίγες έγιναν σπίτια ή μαγαζιά, και ακόμα λιγότερες έχουν συντηρηθεί σωστά.",
+      "en": "A few became houses or shops, and even fewer have been properly looked after."
+     },
+     {
+      "x": "Όποιος κοιτάξει προσεκτικά, θα δει ακόμα πάνω από μερικές πόρτες τα αρχικά των παλιών ιδιοκτητών, σκαλισμένα στην πέτρα.",
+      "en": "Anyone who looks carefully will still see, above some doors, the initials of the old owners, carved in the stone."
+     }
+    ],
+    [
+     {
+      "x": "Σε άλλα λιμάνια, στην Ελλάδα και στην Ευρώπη, οι παλιές αποθήκες έχουν βρει μια καινούργια ζωή.",
+      "en": "In other ports, in Greece and in Europe, the old warehouses have found a new life."
+     },
+     {
+      "x": "Έχουν γίνει μουσεία, θέατρα, βιβλιοθήκες, γραφεία ή αίθουσες συναυλιών.",
+      "en": "They have become museums, theatres, libraries, offices or concert halls."
+     },
+     {
+      "x": "Στις πόλεις αυτές οι κάτοικοι πηγαίνουν σήμερα στο λιμάνι για μια έκθεση ή μια παράσταση, εκεί όπου παλιά οι εργάτες κουβαλούσαν σακιά.",
+      "en": "In those towns people now go to the harbour for an exhibition or a show, where workers once carried sacks."
+     },
+     {
+      "x": "Τα κτίρια αναπαλαιώθηκαν με προσοχή: οι πέτρινοι τοίχοι κρατήθηκαν, και μέσα μπήκαν σύγχρονα υλικά.",
+      "en": "The buildings were carefully restored: the stone walls were kept, and modern materials went inside."
+     },
+     {
+      "x": "Δεν ήταν πάντα εύκολο ούτε φτηνό, αλλά σε πολλές περιπτώσεις το λιμάνι ζωντάνεψε ξανά.",
+      "en": "It was not always easy or cheap, but in many cases the harbour came back to life."
+     }
+    ],
+    [
+     {
+      "x": "Η πιο μεγάλη από τις αποθήκες μας, η Μεγάλη Αποθήκη, βρίσκεται στη μέση της προβλήτας.",
+      "en": "The biggest of our warehouses, the Big Warehouse, stands in the middle of the quay."
+     },
+     {
+      "x": "Χτίστηκε το 1872 από έναν έμπορο της πόλης και έχει δύο ορόφους, με τοίχους από πέτρα του νησιού.",
+      "en": "It was built in 1872 by a merchant of the town and has two floors, with walls of stone from the island."
+     },
+     {
+      "x": "Αργότερα πέρασε στον δήμο και χρησιμοποιούνταν ως δημοτική αποθήκη μέχρι τη δεκαετία του 1990.",
+      "en": "Later it passed to the council and was used as a municipal store until the 1990s."
+     },
+     {
+      "x": "Πριν από μερικά χρόνια ένα μεγάλο μέρος της οροφής κατέρρευσε, και σήμερα η βροχή πέφτει κατευθείαν στο ισόγειο.",
+      "en": "A few years ago a large part of the roof fell in, and today the rain falls straight onto the ground floor."
+     },
+     {
+      "x": "Αν δεν γίνει κάτι σύντομα, η Μεγάλη Αποθήκη θα γίνει ένα ακόμα ερείπιο.",
+      "en": "If nothing is done soon, the Big Warehouse will become one more ruin."
+     }
+    ],
+    [
+     {
+      "x": "Τον Ιούλιο το δημοτικό συμβούλιο ενέκρινε τη μίσθωση του κτιρίου για σαράντα χρόνια σε μια εταιρεία που θα το κάνει ξενοδοχείο.",
+      "en": "In July the town council approved the letting of the building for forty years to a company that will turn it into a hotel."
+     },
+     {
+      "x": "Πόσο θα πληρώνει η εταιρεία κάθε χρόνο;",
+      "en": "How much will the company pay each year?"
+     },
+     {
+      "x": "Θα μπορούν οι κάτοικοι να μπαίνουν στο κτίριο, ή θα είναι μόνο για τους πελάτες;",
+      "en": "Will residents be able to go into the building, or will it be only for guests?"
+     },
+     {
+      "x": "Τι θα γίνει με τον χώρο μπροστά στην αποθήκη, που σήμερα ανήκει σε όλους;",
+      "en": "What will happen to the space in front of the warehouse, which today belongs to everyone?"
+     },
+     {
+      "x": "Η εφημερίδα μας έκανε αυτές τις ερωτήσεις στον δήμο, αλλά δεν πήρε απάντηση.",
+      "en": "Our paper put these questions to the council, but got no answer."
+     },
+     {
+      "x": "Μας είπαν μόνο ότι όλα θα συζητηθούν στη διαβούλευση της άνοιξης.",
+      "en": "We were only told that everything will be discussed at the consultation in the spring."
+     },
+     {
+      "x": "Δεν λέμε όχι σε ένα ξενοδοχείο· μπορεί να φέρει δουλειά στο λιμάνι τον χειμώνα.",
+      "en": "We are not saying no to a hotel; it may bring work to the harbour in winter."
+     },
+     {
+      "x": "Λέμε όχι στη σιωπή.",
+      "en": "We are saying no to silence."
+     }
+    ],
+    [
+     {
+      "x": "Τι πρέπει λοιπόν να κρατήσουμε από τις παλιές αποθήκες: μόνο τους τοίχους τους, ή και μια θέση στη ζωή της πόλης;",
+      "en": "So what should we keep of the old warehouses: only their walls, or a place in the life of the town as well?"
+     },
+     {
+      "x": "Ένα κτίριο που έχει σωθεί, αλλά έχει κλειστεί για τους κατοίκους, είναι ένα ωραίο σκηνικό, όχι ένα κομμάτι της πόλης.",
+      "en": "A building that has been saved, but closed to the people who live here, is a pretty stage set, not a piece of the town."
+     },
+     {
+      "x": "Οι αποθήκες μας χτίστηκαν για να γεμίζουν με ανθρώπους και πράγματα.",
+      "en": "Our warehouses were built to be filled with people and things."
+     },
+     {
+      "x": "Οι κάτοικοι δεν ζητάνε πολλά: μια αίθουσα, μια βιβλιοθήκη, έναν δρόμο ανοιχτό ως τη θάλασσα.",
+      "en": "The residents aren't asking for much: a hall, a library, a way open down to the sea."
+     },
+     {
+      "x": "Η Μεγάλη Αποθήκη έχει περιμένει τριάντα χρόνια.",
+      "en": "The Big Warehouse has waited thirty years."
+     },
+     {
+      "x": "Μπορεί να περιμένει και λίγους μήνες ακόμα, μέχρι να ακουστεί και η φωνή των κατοίκων.",
+      "en": "It can wait a few more months, until the voice of the residents has been heard too."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ο περαστικός, η περαστική",
+     "en": "passer-by"
+    },
+    {
+     "x": "καν",
+     "en": "even (after a negative)"
+    },
+    {
+     "x": "η σανίδα (οι σανίδες)",
+     "en": "plank, board"
+    },
+    {
+     "x": "το κατώφλι (τα κατώφλια)",
+     "en": "doorstep"
+    },
+    {
+     "x": "φυτρώνω (φύτρωσα)",
+     "en": "I grow, sprout (of plants)"
+    },
+    {
+     "x": "το εμπόρευμα (τα εμπορεύματα)",
+     "en": "goods"
+    },
+    {
+     "x": "το σιτάρι",
+     "en": "wheat"
+    },
+    {
+     "x": "το βαμβάκι",
+     "en": "cotton"
+    },
+    {
+     "x": "τα δέρματα",
+     "en": "hides, skins"
+    },
+    {
+     "x": "φυλάγονταν",
+     "en": "were kept, stored (φυλάω)"
+    },
+    {
+     "x": "εγκαταλείφθηκαν",
+     "en": "were abandoned (εγκαταλείπω)"
+    },
+    {
+     "x": "ξεχαστεί",
+     "en": "been forgotten (ξεχνάω)"
+    },
+    {
+     "x": "τα αρχικά",
+     "en": "initials"
+    },
+    {
+     "x": "σκαλισμένος, σκαλισμένη, σκαλισμένο",
+     "en": "carved"
+    },
+    {
+     "x": "ο χώρος",
+     "en": "space, room"
+    },
+    {
+     "x": "το ισόγειο",
+     "en": "ground floor"
+    },
+    {
+     "x": "η διαβούλευση",
+     "en": "public consultation"
+    },
+    {
+     "x": "η συναυλία",
+     "en": "concert"
+    },
+    {
+     "x": "η παράσταση",
+     "en": "show, performance"
+    },
+    {
+     "x": "ο εργάτης (οι εργάτες)",
+     "en": "worker, labourer"
+    },
+    {
+     "x": "το σακί (τα σακιά)",
+     "en": "sack"
+    },
+    {
+     "x": "σύγχρονος, σύγχρονη, σύγχρονο",
+     "en": "modern"
+    },
+    {
+     "x": "το υλικό (τα υλικά)",
+     "en": "material"
+    },
+    {
+     "x": "η περίπτωση (οι περιπτώσεις)",
+     "en": "case"
+    },
+    {
+     "x": "ζωντανεύω (ζωντάνεψα)",
+     "en": "I come back to life"
+    },
+    {
+     "x": "κατευθείαν",
+     "en": "straight, directly"
+    },
+    {
+     "x": "ο πελάτης (οι πελάτες)",
+     "en": "customer; hotel guest"
+    },
+    {
+     "x": "το σκηνικό",
+     "en": "stage set"
+    },
+    {
+     "x": "ακουστεί",
+     "en": "be heard (ακούγομαι)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ποια πρόταση ταιριάζει στο κενό Α;",
+     "en": "Which sentence goes in gap Α?",
+     "options": [
+      "Από τότε μένει άδεια, και δεν έχει γίνει καμία επισκευή, ούτε καν στη στέγη.",
+      "Τον 19ο αιώνα γύρω από το λιμάνι δούλευαν και πολλά εργοστάσια.",
+      "Κάποιες έχουν κατεδαφιστεί, άλλες έχουν ξεχαστεί πίσω από σιδερένιες πόρτες.",
+      "Αυτό που δεν έχει ανακοινωθεί είναι τι θα κερδίσει η πόλη."
+     ],
+     "optionsEn": [
+      "Since then it has stood empty, and no repairs have been done, not even to the roof.",
+      "In the 19th century a lot of factories worked around the harbour too.",
+      "Some have been pulled down, others have been forgotten behind iron doors.",
+      "What has not been announced is what the town will gain."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Ποια πρόταση ταιριάζει στο κενό Β;",
+     "en": "Which sentence goes in gap Β?",
+     "options": [
+      "Από τότε μένει άδεια, και δεν έχει γίνει καμία επισκευή, ούτε καν στη στέγη.",
+      "Αυτό που δεν έχει ανακοινωθεί είναι τι θα κερδίσει η πόλη.",
+      "Τον 19ο αιώνα γύρω από το λιμάνι δούλευαν και πολλά εργοστάσια.",
+      "Κάποιες έχουν κατεδαφιστεί, άλλες έχουν ξεχαστεί πίσω από σιδερένιες πόρτες."
+     ],
+     "optionsEn": [
+      "Since then it has stood empty, and no repairs have been done, not even to the roof.",
+      "What has not been announced is what the town will gain.",
+      "In the 19th century a lot of factories worked around the harbour too.",
+      "Some have been pulled down, others have been forgotten behind iron doors."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ποια πρόταση ταιριάζει στο κενό Γ;",
+     "en": "Which sentence goes in gap Γ?",
+     "options": [
+      "Τον 19ο αιώνα γύρω από το λιμάνι δούλευαν και πολλά εργοστάσια.",
+      "Κάποιες έχουν κατεδαφιστεί, άλλες έχουν ξεχαστεί πίσω από σιδερένιες πόρτες.",
+      "Από τότε μένει άδεια, και δεν έχει γίνει καμία επισκευή, ούτε καν στη στέγη.",
+      "Αυτό που δεν έχει ανακοινωθεί είναι τι θα κερδίσει η πόλη."
+     ],
+     "optionsEn": [
+      "In the 19th century a lot of factories worked around the harbour too.",
+      "Some have been pulled down, others have been forgotten behind iron doors.",
+      "Since then it has stood empty, and no repairs have been done, not even to the roof.",
+      "What has not been announced is what the town will gain."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Γιατί χτίστηκαν οι αποθήκες πάνω στην προβλήτα;",
+     "en": "Why were the warehouses built on the quay?",
+     "options": [
+      "Γιατί εκεί η γη ήταν φτηνή.",
+      "Γιατί οι έμποροι ήθελαν τα εμπορεύματα κοντά στα πλοία.",
+      "Γιατί ο δήμος δεν επέτρεπε αποθήκες στην πόλη.",
+      "Γιατί οι έμποροι ήθελαν θέα στη θάλασσα."
+     ],
+     "optionsEn": [
+      "Because the land there was cheap.",
+      "Because the merchants wanted the goods near the ships.",
+      "Because the council didn't allow warehouses in the town.",
+      "Because the merchants wanted a view of the sea."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι έγινε με τις αποθήκες όταν μεγάλωσε ο Πειραιάς;",
+     "en": "What happened to the warehouses when Piraeus grew?",
+     "options": [
+      "Τις αγόρασαν έμποροι από την Αθήνα.",
+      "Έγιναν όλες σπίτια.",
+      "Χτίστηκαν καινούργιες, πιο μεγάλες.",
+      "Πολλές έμειναν άδειες."
+     ],
+     "optionsEn": [
+      "Merchants from Athens bought them.",
+      "They all became houses.",
+      "New, bigger ones were built.",
+      "Many were left empty."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Γιατί μιλάει ο συγγραφέας για άλλα λιμάνια στην τέταρτη παράγραφο;",
+     "en": "Why does the writer talk about other ports in the fourth paragraph?",
+     "options": [
+      "Για να δείξει τι μπορεί να γίνει με μια παλιά αποθήκη.",
+      "Για να πει ότι η Ερμούπολη είναι πιο όμορφη.",
+      "Για να εξηγήσει γιατί άδειασε το λιμάνι.",
+      "Για να προτείνει να κατεδαφιστούν οι αποθήκες."
+     ],
+     "optionsEn": [
+      "To show what can be done with an old warehouse.",
+      "To say that Ermoupoli is more beautiful.",
+      "To explain why the harbour emptied.",
+      "To suggest the warehouses should be pulled down."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Μέχρι πότε χρησιμοποιούνταν η Μεγάλη Αποθήκη;",
+     "en": "Until when was the Big Warehouse used?",
+     "options": [
+      "μέχρι το 1872",
+      "μέχρι τον Ιούλιο",
+      "μέχρι τη δεκαετία του 1990",
+      "μέχρι πριν από μερικά χρόνια"
+     ],
+     "optionsEn": [
+      "until 1872",
+      "until July",
+      "until the 1990s",
+      "until a few years ago"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι εννοεί ο συγγραφέας όταν λέει ότι ένα κτίριο κλειστό για τους κατοίκους είναι «ένα ωραίο σκηνικό»;",
+     "en": "What does the writer mean when he says that a building closed to the residents is «a pretty stage set»?",
+     "options": [
+      "Ότι θα γίνει θέατρο.",
+      "Ότι το κοιτάς, αλλά δεν το χρησιμοποιείς.",
+      "Ότι πρέπει να κατεδαφιστεί.",
+      "Ότι μόνο οι τουρίστες το φωτογραφίζουν."
+     ],
+     "optionsEn": [
+      "That it will become a theatre.",
+      "That you look at it, but you don't use it.",
+      "That it should be pulled down.",
+      "That only the tourists photograph it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ποια λέξη του κειμένου σημαίνει «κτίριο που έχει πέσει και δεν μένει κανείς εκεί»;",
+     "en": "Which word in the text means «a building that has fallen down and where nobody lives»?",
+     "options": [
+      "προβλήτα",
+      "σκηνικό",
+      "αποθήκη",
+      "ερείπιο"
+     ],
+     "optionsEn": [
+      "προβλήτα",
+      "σκηνικό",
+      "αποθήκη",
+      "ερείπιο"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Ποια είναι η άποψη του συγγραφέα;",
+     "en": "What is the writer's view?",
+     "options": [
+      "Θέλει να κατεδαφιστεί η αποθήκη.",
+      "Πιστεύει ότι ένα ξενοδοχείο θα χαλάσει το λιμάνι.",
+      "Δεν λέει όχι στο ξενοδοχείο, αλλά θέλει να μάθει τι θα κερδίσει η πόλη.",
+      "Δεν τον ενδιαφέρει τι θα γίνει με την αποθήκη."
+     ],
+     "optionsEn": [
+      "He wants the warehouse pulled down.",
+      "He believes a hotel will spoil the harbour.",
+      "He isn't saying no to the hotel, but wants to know what the town will gain.",
+      "He doesn't care what happens to the warehouse."
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-02-h1",
+   "title": "Coffee in Kleio's kitchen",
+   "band": "B2",
+   "kind": "conversation",
+   "twice": true,
+   "speakersNote": "Kleio asks Sara in for a coffee and tells her what she knows about the warehouse; Phoivos comes in for a minute.",
+   "paras": [
+    [
+     {
+      "x": "Κυρία Χιουζ! Καλά που σας βλέπω. Έχετε πέντε λεπτά για έναν καφέ;",
+      "en": "Ms Hughes! I'm glad I've caught you. Have you got five minutes for a coffee?",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Βέβαια, ευχαριστώ.",
+      "en": "Of course, thank you.",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Περάστε, καθίστε. Λοιπόν, για την αποθήκη. Ξέρετε πότε ψηφίστηκε η μίσθωση; Τον Αύγουστο.",
+      "en": "Come in, sit down. So, about the warehouse. Do you know when the lease was voted? In August.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Όχι, τι λέω, τον Ιούλιο, στα μέσα του Ιουλίου. Όταν όλοι ήμασταν στις παραλίες.",
+      "en": "No, what am I saying, in July, in the middle of July. When we were all on the beaches.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Και δεν το έμαθε κανείς;",
+      "en": "And nobody found out?",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Η ανακοίνωση κολλήθηκε στην πόρτα την πρώτη Σεπτεμβρίου. Δηλαδή, όταν η απόφαση είχε ήδη παρθεί.",
+      "en": "The notice was stuck on the door on the first of September. In other words, when the decision had already been taken.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Η ανακοίνωση λέει ότι θα γίνει διαβούλευση την άνοιξη.",
+      "en": "The notice says there will be a consultation in the spring.",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Ναι. Αλλά τι θα συζητήσουμε; Το χρώμα των κουρτινών; Ο διαγωνισμός έχει γίνει, η εταιρεία έχει βρεθεί.",
+      "en": "Yes. But what will we discuss? The colour of the curtains? The tender has taken place, the company has been found.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Και δεν έχει ανακοινωθεί ούτε καν το όνομά της.",
+      "en": "And not even its name has been announced.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Έχετε δει τα σχέδια;",
+      "en": "Have you seen the plans?",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Όχι. Δηλαδή, ναι, τα έχω δει, αλλά μόνο την πρώτη σελίδα.",
+      "en": "No. Well, yes, I have seen them, but only the first page.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Πήγα στην πολεοδομία, και μου έδειξαν μια φωτογραφία της πρόσοψης. Για τα υπόλοιπα, μου είπε ο υπάλληλος, πρέπει να κάνω αίτηση.",
+      "en": "I went to the planning office, and they showed me a picture of the front. For the rest, the clerk told me, I have to make an application.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Και πώς ήταν η πρόσοψη;",
+      "en": "And what was the front like?",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Ωραία, για να είμαι ειλικρινής. Την κρατάνε όπως είναι. Στη στέγη όμως έχει σχεδιαστεί μια πισίνα. Μια πισίνα, κυρία Χιουζ, πάνω από το λιμάνι!",
+      "en": "Nice, to be honest. They're keeping it as it is. But on the roof a swimming pool has been drawn. A pool, Ms Hughes, above the harbour!",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Και τα παράθυρα;",
+      "en": "And the windows?",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Θα γίνουν όλα μπαλκόνια. Από τη θάλασσα δεν θα αναγνωρίζετε το κτίριο.",
+      "en": "They'll all become balconies. From the sea you won't recognise the building.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Μαμά, μου δίνεις δεκαπέντε ευρώ;",
+      "en": "Mum, will you give me fifteen euros?",
+      "s": "Φοίβος"
+     },
+     {
+      "x": "Για ποιο πράγμα;",
+      "en": "What for?",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Για ένα βιβλίο μουσικής. Ο κύριος Πατέρας είπε να το έχουμε μέχρι την Παρασκευή.",
+      "en": "For a music book. Mr Pateras said we must have it by Friday.",
+      "s": "Φοίβος"
+     },
+     {
+      "x": "Πάρε από το πορτοφόλι μου. Και φέρε μου την απόδειξη.",
+      "en": "Take it from my purse. And bring me the receipt.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Καλησπέρα σας.",
+      "en": "Good evening.",
+      "s": "Φοίβος"
+     },
+     {
+      "x": "Μουσική, μουσική. Τα μαθηματικά του τα έχει ξεχάσει. Τέλος πάντων.",
+      "en": "Music, music. He has forgotten all about his maths. Anyway.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Και τι θέλετε να κάνετε;",
+      "en": "And what do you want to do?",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Να μαζέψω τους γείτονες. Ο σύλλογος κατοίκων δεν έχει κάνει συνέλευση εδώ και χρόνια.",
+      "en": "To get the neighbours together. The residents' association hasn't held a meeting for years.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Οι μισοί γείτονες δεν μιλιούνται, και οι άλλοι μισοί λένε ότι δεν γίνεται τίποτα.",
+      "en": "Half the neighbours aren't on speaking terms, and the other half say nothing can be done.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Θα αφήσω ένα σημείωμα σε κάθε πόρτα, και θα δούμε ποιοι θα έρθουν.",
+      "en": "I'll leave a note at every door, and we'll see who comes.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Θα έρθετε κι εσείς; Είστε κάτοικος τώρα.",
+      "en": "Will you come too? You're a resident now.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Θα έρθω. Αλλά δεν ξέρω αν μπορώ να ψηφίσω!",
+      "en": "I'll come. But I don't know if I can vote!",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Για να δώσετε μια καλή συμβουλή, δεν χρειάζεται ψήφος.",
+      "en": "You don't need a vote to give some good advice.",
+      "s": "Κλειώ"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "Καλά που σας βλέπω.",
+     "en": "I'm glad I've caught you."
+    },
+    {
+     "x": "ψηφίστηκε",
+     "en": "was voted (ψηφίζω)"
+    },
+    {
+     "x": "η διαβούλευση",
+     "en": "public consultation"
+    },
+    {
+     "x": "η κουρτίνα",
+     "en": "curtain"
+    },
+    {
+     "x": "τα υπόλοιπα",
+     "en": "the rest"
+    },
+    {
+     "x": "η πισίνα",
+     "en": "swimming pool"
+    },
+    {
+     "x": "αναγνωρίζω",
+     "en": "I recognise"
+    },
+    {
+     "x": "Τέλος πάντων.",
+     "en": "Anyway."
+    },
+    {
+     "x": "μαζεύω",
+     "en": "I gather, get together"
+    },
+    {
+     "x": "η ψήφος",
+     "en": "vote"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Πότε ψηφίστηκε η μίσθωση;",
+     "en": "When was the lease voted?",
+     "options": [
+      "τον Ιούλιο",
+      "τον Αύγουστο",
+      "τον Σεπτέμβριο"
+     ],
+     "optionsEn": [
+      "in July",
+      "in August",
+      "in September"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Γιατί δεν αντέδρασαν οι κάτοικοι τον Ιούλιο;",
+     "en": "Why didn't the residents object in July?",
+     "options": [
+      "Γιατί ήθελαν το ξενοδοχείο.",
+      "Γιατί ήταν σε διακοπές και δεν το ήξεραν.",
+      "Γιατί δεν τους ενδιέφερε η αποθήκη."
+     ],
+     "optionsEn": [
+      "Because they wanted the hotel.",
+      "Because they were on holiday and didn't know.",
+      "Because they didn't care about the warehouse."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι πιστεύει η Κλειώ για τη διαβούλευση;",
+     "en": "What does Kleio think about the consultation?",
+     "options": [
+      "Ότι θα αλλάξει την απόφαση.",
+      "Ότι δεν θα γίνει ποτέ.",
+      "Ότι όλα έχουν ήδη αποφασιστεί."
+     ],
+     "optionsEn": [
+      "That it will change the decision.",
+      "That it will never happen.",
+      "That everything has already been decided."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Έχει δει η Κλειώ τα σχέδια;",
+     "en": "Has Kleio seen the plans?",
+     "options": [
+      "Όχι, καθόλου.",
+      "Ναι, αλλά μόνο ένα μέρος τους.",
+      "Ναι, όλα, με αντίγραφα."
+     ],
+     "optionsEn": [
+      "No, not at all.",
+      "Yes, but only part of them.",
+      "Yes, all of them, with copies."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι δεν της αρέσει στο σχέδιο;",
+     "en": "What doesn't she like in the plan?",
+     "options": [
+      "η πισίνα στη στέγη",
+      "η πρόσοψη",
+      "το όνομα της εταιρείας"
+     ],
+     "optionsEn": [
+      "the pool on the roof",
+      "the front",
+      "the company's name"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Γιατί ζητάει λεφτά ο Φοίβος;",
+     "en": "Why does Phoivos ask for money?",
+     "options": [
+      "για ένα βιβλίο μαθηματικών",
+      "για ένα εισιτήριο συναυλίας",
+      "για ένα βιβλίο μουσικής"
+     ],
+     "optionsEn": [
+      "for a maths book",
+      "for a concert ticket",
+      "for a music book"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι ζητάει η Κλειώ από τη Σάρα;",
+     "en": "What does Kleio ask Sara?",
+     "options": [
+      "Να έρθει στη συνάντηση των γειτόνων.",
+      "Να μεταφράσει την ανακοίνωση.",
+      "Να μιλήσει με τον υπάλληλο της πολεοδομίας."
+     ],
+     "optionsEn": [
+      "To come to the neighbours' meeting.",
+      "To translate the notice.",
+      "To talk to the clerk at the planning office."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "b2-02-h2",
+   "title": "Three voices on the warehouse",
+   "band": "B2",
+   "kind": "discussion",
+   "twice": true,
+   "speakersNote": "On Maria's morning programme on the island radio: Kleio, Stathis, who has the café opposite the warehouse, and Mr Vasilis.",
+   "paras": [
+    [
+     {
+      "x": "Καλημέρα σας. Είναι εννιά και δέκα, και σήμερα μιλάμε για τη Μεγάλη Αποθήκη του λιμανιού.",
+      "en": "Good morning. It's ten past nine, and today we're talking about the Big Warehouse on the harbour.",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Στο στούντιο έχω τρεις καλεσμένους: την κυρία Κλειώ Αντωνίου, δικηγόρο, τον κύριο Στάθη, που έχει το καφέ απέναντι από την αποθήκη, και τον καπετάνιο Βασίλη Λογοθέτη. Κυρία Αντωνίου, να ξεκινήσουμε από εσάς.",
+      "en": "In the studio I have three guests: Ms Kleio Antoniou, a lawyer, Mr Stathis, who has the café opposite the warehouse, and captain Vasilis Logothetis. Ms Antoniou, let's start with you.",
+      "s": "Μαρία"
+     }
+    ],
+    [
+     {
+      "x": "Ευχαριστώ, Μαρία. Θα το πω απλά: η απόφαση πάρθηκε κρυφά.",
+      "en": "Thank you, Maria. I'll put it simply: the decision was taken in secret.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Ψηφίστηκε τον Ιούλιο, και η ανακοίνωση κολλήθηκε στην πόρτα σχεδόν δύο μήνες μετά.",
+      "en": "It was voted in July, and the notice was stuck on the door almost two months later.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Επίσης, ο δήμος δεν έχει πει πόσο θα πληρώνει η εταιρεία. Απ' ό,τι έχω μάθει, το ενοίκιο είναι πολύ χαμηλό για ένα τέτοιο κτίριο.",
+      "en": "Also, the council hasn't said how much the company will pay. From what I've heard, the rent is very low for a building like this.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Και κάτι τελευταίο. Οι νέοι αυτής της πόλης δεν έχουν πού να πάνε τον χειμώνα: ούτε μια αίθουσα για μουσική, ούτε για θέατρο.",
+      "en": "And one last thing. The young people of this town have nowhere to go in winter: not one hall for music, or for theatre.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Η αποθήκη θα μπορούσε να είναι αυτός ο χώρος.",
+      "en": "The warehouse could be that place.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Κύριε Στάθη, εσείς βλέπετε την αποθήκη κάθε μέρα. Τι λέτε για το ξενοδοχείο;",
+      "en": "Mr Stathis, you see the warehouse every day. What do you say about the hotel?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Κάθε μέρα, Μαρία μου, εδώ και είκοσι πέντε χρόνια. Και θα σου πω την αλήθεια: από τον Νοέμβριο μέχρι τον Μάρτιο το καφέ μου είναι κλειστό. Πέντε μήνες!",
+      "en": "Every day, Maria dear, for twenty-five years. And I'll tell you the truth: from November to March my café is shut. Five months!",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Ο γιος μου έφυγε για την Αθήνα, γιατί εδώ δεν είχε δουλειά τον χειμώνα.",
+      "en": "My son left for Athens, because there was no work for him here in winter.",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Ένα ξενοδοχείο θα φέρει δουλειά, και όχι μόνο σε μένα: σε μάγειρες, σε καθαρίστριες, σε ψαράδες, στα ταξί.",
+      "en": "A hotel will bring work, and not only to me: to cooks, cleaners, fishermen, the taxis.",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Και να σας πω κάτι; Αν δεν γίνει τίποτα, σε δέκα χρόνια η αποθήκη θα πέσει μόνη της.",
+      "en": "And shall I tell you something? If nothing is done, in ten years the warehouse will fall down by itself.",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Δεν λέω να την κατεδαφίσουμε. Λέω να τη σώσουμε, και ένα ξενοδοχείο έχει τα λεφτά να το κάνει.",
+      "en": "I'm not saying we should pull it down. I'm saying we should save it, and a hotel has the money to do it.",
+      "s": "Στάθης"
+     }
+    ],
+    [
+     {
+      "x": "Κύριε Λογοθέτη, εσείς τι λέτε;",
+      "en": "Mr Logothetis, what do you say?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Εγώ θυμάμαι την αποθήκη όταν ήμουν παιδί. Ήταν γεμάτη σακιά με αλεύρι και ζάχαρη, και οι εργάτες τα κουβαλούσαν στην πλάτη τους από τα καΐκια.",
+      "en": "I remember the warehouse when I was a child. It was full of sacks of flour and sugar, and the workers carried them on their backs from the caiques.",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Μετά άδειασε. Η στέγη έπεσε πριν από χρόνια, και κανέναν δεν τον ένοιαξε.",
+      "en": "Then it emptied. The roof fell in years ago, and nobody cared.",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Ούτε τον δήμο, ούτε την εφημερίδα, ούτε κανέναν από όσους φωνάζουν σήμερα.",
+      "en": "Not the council, not the paper, not any of those who are shouting today.",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Τριάντα χρόνια την είχαμε ξεχάσει. Τώρα που θα γίνει ξενοδοχείο, θυμηθήκαμε όλοι ότι την αγαπάμε.",
+      "en": "For thirty years we had forgotten it. Now that it's going to be a hotel, we've all remembered that we love it.",
+      "s": "κυρ Βασίλης"
+     }
+    ],
+    [
+     {
+      "x": "Κυρία Αντωνίου, θέλετε να απαντήσετε;",
+      "en": "Ms Antoniou, would you like to reply?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Έχετε δίκιο, κυρ Βασίλη, αργήσαμε. Αλλά δεν είναι αργά.",
+      "en": "You're right, Mr Vasilis, we were late. But it isn't too late.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Και ελπίζω η διαβούλευση της άνοιξης να μην είναι μόνο μια παράσταση.",
+      "en": "And I hope the consultation in the spring won't be just a show.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Εγώ θα πάω στη διαβούλευση, και θα πω μπροστά σε όλους αυτά που λέω κι εδώ. Κλειώ, έλα κι εσύ, να τα πούμε εκεί!",
+      "en": "I'll go to the consultation, and I'll say in front of everyone what I'm saying here. Kleio, you come too, and we'll have it out there!",
+      "s": "Στάθης"
+     },
+     {
+      "x": "Η αποθήκη περίμενε τριάντα χρόνια. Ας περιμένει λίγο ακόμα, να αποφασίσετε εσείς οι νέοι.",
+      "en": "The warehouse has waited thirty years. Let it wait a little longer, while you young ones decide.",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Ευχαριστώ και τους τρεις. Μετά τις ειδήσεις, ο καιρός του Σαββατοκύριακου.",
+      "en": "Thank you, all three of you. After the news, the weather for the weekend.",
+      "s": "Μαρία"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "κρυφά",
+     "en": "secretly, in secret"
+    },
+    {
+     "x": "ψηφίστηκε",
+     "en": "was voted (ψηφίζω)"
+    },
+    {
+     "x": "το ενοίκιο",
+     "en": "rent"
+    },
+    {
+     "x": "ο χώρος",
+     "en": "space, room"
+    },
+    {
+     "x": "ο μάγειρας (οι μάγειρες)",
+     "en": "cook"
+    },
+    {
+     "x": "η καθαρίστρια (οι καθαρίστριες)",
+     "en": "cleaner (a woman)"
+    },
+    {
+     "x": "το σακί (τα σακιά)",
+     "en": "sack"
+    },
+    {
+     "x": "το αλεύρι",
+     "en": "flour"
+    },
+    {
+     "x": "η ζάχαρη",
+     "en": "sugar"
+    },
+    {
+     "x": "το καΐκι (τα καΐκια)",
+     "en": "caique, small wooden boat"
+    },
+    {
+     "x": "όσοι, όσες, όσα",
+     "en": "those who, all who"
+    },
+    {
+     "x": "φωνάζω",
+     "en": "I shout"
+    },
+    {
+     "x": "η διαβούλευση",
+     "en": "public consultation"
+    },
+    {
+     "x": "η παράσταση",
+     "en": "show, performance"
+    },
+    {
+     "x": "να τα πούμε",
+     "en": "to have it out, talk it over"
+    },
+    {
+     "x": "ο δικηγόρος, η δικηγόρος",
+     "en": "lawyer"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ποιος λέει ότι η απόφαση πάρθηκε κρυφά;",
+     "en": "Who says that the decision was taken in secret?",
+     "options": [
+      "Η Κλειώ",
+      "Ο Στάθης",
+      "Ο κυρ Βασίλης",
+      "Κανείς"
+     ],
+     "optionsEn": [
+      "Kleio",
+      "Stathis",
+      "Mr Vasilis",
+      "Nobody"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ποιος λέει ότι το μαγαζί του κλείνει για πέντε μήνες;",
+     "en": "Who says that his business closes for five months?",
+     "options": [
+      "Η Κλειώ",
+      "Ο Στάθης",
+      "Ο κυρ Βασίλης",
+      "Κανείς"
+     ],
+     "optionsEn": [
+      "Kleio",
+      "Stathis",
+      "Mr Vasilis",
+      "Nobody"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ποιος λέει ότι η στέγη έπεσε πριν από χρόνια και κανείς δεν νοιάστηκε;",
+     "en": "Who says that the roof fell in years ago and nobody cared?",
+     "options": [
+      "Η Κλειώ",
+      "Ο Στάθης",
+      "Ο κυρ Βασίλης",
+      "Κανείς"
+     ],
+     "optionsEn": [
+      "Kleio",
+      "Stathis",
+      "Mr Vasilis",
+      "Nobody"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Ποιος λέει ότι ένα ξενοδοχείο θα φέρει δουλειά;",
+     "en": "Who says that a hotel would bring work?",
+     "options": [
+      "Η Κλειώ",
+      "Ο Στάθης",
+      "Ο κυρ Βασίλης",
+      "Κανείς"
+     ],
+     "optionsEn": [
+      "Kleio",
+      "Stathis",
+      "Mr Vasilis",
+      "Nobody"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ποιος λέει ότι η αποθήκη πρέπει να κατεδαφιστεί;",
+     "en": "Who says that the warehouse should be pulled down?",
+     "options": [
+      "Η Κλειώ",
+      "Ο Στάθης",
+      "Ο κυρ Βασίλης",
+      "Κανείς"
+     ],
+     "optionsEn": [
+      "Kleio",
+      "Stathis",
+      "Mr Vasilis",
+      "Nobody"
+     ],
+     "answer": 3,
+     "why": "Nobody. Stathis says it will fall down by itself if nothing is done, and that he is not asking for it to be pulled down."
+    },
+    {
+     "q": "Ποιος λέει ότι η πόλη δεν έχει χώρο για τους νέους;",
+     "en": "Who says that the town has no space for its young people?",
+     "options": [
+      "Η Κλειώ",
+      "Ο Στάθης",
+      "Ο κυρ Βασίλης",
+      "Κανείς"
+     ],
+     "optionsEn": [
+      "Kleio",
+      "Stathis",
+      "Mr Vasilis",
+      "Nobody"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ποιος θυμάται την αποθήκη γεμάτη σακιά;",
+     "en": "Who remembers the warehouse full of sacks?",
+     "options": [
+      "Η Κλειώ",
+      "Ο Στάθης",
+      "Ο κυρ Βασίλης",
+      "Κανείς"
+     ],
+     "optionsEn": [
+      "Kleio",
+      "Stathis",
+      "Mr Vasilis",
+      "Nobody"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Ποιος λέει ότι το ενοίκιο είναι πολύ χαμηλό;",
+     "en": "Who says that the rent is too low?",
+     "options": [
+      "Η Κλειώ",
+      "Ο Στάθης",
+      "Ο κυρ Βασίλης",
+      "Κανείς"
+     ],
+     "optionsEn": [
+      "Kleio",
+      "Stathis",
+      "Mr Vasilis",
+      "Nobody"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ποιος λέει ότι η διαβούλευση είναι μια παράσταση;",
+     "en": "Who says that the consultation is a show?",
+     "options": [
+      "Η Κλειώ",
+      "Ο Στάθης",
+      "Ο κυρ Βασίλης",
+      "Κανείς"
+     ],
+     "optionsEn": [
+      "Kleio",
+      "Stathis",
+      "Mr Vasilis",
+      "Nobody"
+     ],
+     "answer": 3,
+     "why": "Nobody. Kleio only says she hopes it won't be just a show."
+    },
+    {
+     "q": "Ποιος λέει ότι θα πάει στη διαβούλευση;",
+     "en": "Who says he will go to the consultation?",
+     "options": [
+      "Η Κλειώ",
+      "Ο Στάθης",
+      "Ο κυρ Βασίλης",
+      "Κανείς"
+     ],
+     "optionsEn": [
+      "Kleio",
+      "Stathis",
+      "Mr Vasilis",
+      "Nobody"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-02-d1",
+   "title": "The warehouse on the quay",
+   "lines": [
+    {
+     "x": "Με απόφαση του δημοτικού συμβουλίου έχει εγκριθεί η μίσθωση του ακινήτου για σαράντα χρόνια.",
+     "en": "By a decision of the town council, the lease of the property for forty years has been approved."
+    },
+    {
+     "x": "Το κτίριο ανήκει στον Δήμο, χτίστηκε το 1872 και είναι άδειο από τη δεκαετία του 1990.",
+     "en": "The building belongs to the council, was built in 1872 and has been empty since the 1990s."
+    },
+    {
+     "x": "Η στέγη της αποθήκης έχει καταρρεύσει σε ένα μέρος.",
+     "en": "Part of the warehouse roof has fallen in."
+    },
+    {
+     "x": "Πολλά ξύλινα δοκάρια έχουν σπάσει, και η είσοδος στο κτίριο απαγορεύεται.",
+     "en": "Many wooden beams have broken, and entry to the building is forbidden."
+    },
+    {
+     "x": "Η ημερομηνία της διαβούλευσης θα έχει ανακοινωθεί έως το τέλος του έτους.",
+     "en": "The date of the consultation will have been announced by the end of the year."
+    },
+    {
+     "x": "Ο Δήμος θα στείλει επιστολή σε όλους τους κατοίκους της περιοχής του λιμανιού.",
+     "en": "The council will send a letter to all residents of the harbour area."
+    },
+    {
+     "x": "Οι αποθήκες χτίστηκαν τον 19ο αιώνα, τότε που η Ερμούπολη ήταν το πρώτο λιμάνι της Ελλάδας.",
+     "en": "The warehouses were built in the 19th century, when Ermoupoli was the first port of Greece."
+    },
+    {
+     "x": "Η Μεγάλη Αποθήκη είχε εγκαταλειφθεί πολύ πριν πέσει η στέγη της.",
+     "en": "The Big Warehouse had been abandoned long before its roof fell in."
+    },
+    {
+     "x": "Σε άλλα λιμάνια οι παλιές αποθήκες έχουν βρει μια καινούργια ζωή.",
+     "en": "In other ports the old warehouses have found a new life."
+    },
+    {
+     "x": "Οι μισοί γείτονες δεν μιλιούνται, και ο σύλλογος κατοίκων δεν έχει κάνει συνέλευση εδώ και χρόνια.",
+     "en": "Half the neighbours aren't on speaking terms, and the residents' association hasn't held a meeting for years."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-02-tr1",
+   "title": "The museum's label for the diary",
+   "intro": "Sara writes the short label that will stand next to the diary in the museum. A cupboard is η ντουλάπα; a great-granddaughter is η δισέγγονη.",
+   "lines": [
+    {
+     "en": "Diary of Aikaterini Sgourou, Ermoupoli, 1876 to 1879.",
+     "x": "Ημερολόγιο της Αικατερίνης Σγουρού, Ερμούπολη, 1876 έως 1879.",
+     "alts": [
+      "Το ημερολόγιο της Αικατερίνης Σγουρού, Ερμούπολη, 1876 έως 1879.",
+      "Ημερολόγιο της Αικατερίνης Σγουρού, Ερμούπολη, 1876 ως 1879.",
+      "Ημερολόγιο της Αικατερίνης Σγουρού, Ερμούπολη, από το 1876 έως το 1879.",
+      "Ημερολόγιο της Αικατερίνης Σγουρού, Ερμούπολη, 1876 με 1879."
+     ]
+    },
+    {
+     "en": "The diary was written from 1876 to 1879 by the wife of a merchant of Ermoupoli.",
+     "x": "Το ημερολόγιο γράφτηκε από το 1876 έως το 1879 από τη γυναίκα ενός εμπόρου της Ερμούπολης.",
+     "alts": [
+      "Το ημερολόγιο γράφτηκε από το 1876 ως το 1879 από τη γυναίκα ενός εμπόρου της Ερμούπολης.",
+      "Το ημερολόγιο γράφτηκε από το 1876 μέχρι το 1879 από τη γυναίκα ενός εμπόρου της Ερμούπολης.",
+      "Το ημερολόγιο γράφτηκε από το 1876 έως το 1879 από τη σύζυγο ενός εμπόρου της Ερμούπολης.",
+      "Το ημερολόγιο γράφτηκε από τη γυναίκα ενός εμπόρου της Ερμούπολης από το 1876 έως το 1879.",
+      "Γράφτηκε από το 1876 έως το 1879 από τη γυναίκα ενός εμπόρου της Ερμούπολης."
+     ]
+    },
+    {
+     "en": "For a hundred years it had been kept in a family cupboard.",
+     "x": "Για εκατό χρόνια είχε φυλαχτεί σε μια ντουλάπα της οικογένειας.",
+     "alts": [
+      "Είχε φυλαχτεί για εκατό χρόνια σε μια ντουλάπα της οικογένειας.",
+      "Για εκατό χρόνια είχε φυλαχθεί σε μια ντουλάπα της οικογένειας.",
+      "Για εκατό χρόνια φυλαγόταν σε μια ντουλάπα της οικογένειας.",
+      "Για εκατό χρόνια είχε φυλαχτεί σε μια οικογενειακή ντουλάπα.",
+      "Για εκατό χρόνια το ημερολόγιο είχε φυλαχτεί σε μια ντουλάπα της οικογένειας."
+     ]
+    },
+    {
+     "en": "It was given to the museum in 1985 by a great-granddaughter of Aikaterini's.",
+     "x": "Δόθηκε στο μουσείο το 1985 από μια δισέγγονη της Αικατερίνης.",
+     "alts": [
+      "Το 1985 δόθηκε στο μουσείο από μια δισέγγονη της Αικατερίνης.",
+      "Δόθηκε στο μουσείο από μια δισέγγονη της Αικατερίνης το 1985.",
+      "Το ημερολόγιο δόθηκε στο μουσείο το 1985 από μια δισέγγονη της Αικατερίνης.",
+      "Δόθηκε το 1985 στο μουσείο από μια δισέγγονη της Αικατερίνης."
+     ]
+    },
+    {
+     "en": "The last pages have been cut out.",
+     "x": "Οι τελευταίες σελίδες έχουν κοπεί.",
+     "alts": [
+      "Οι τελευταίες σελίδες του έχουν κοπεί.",
+      "Οι τελευταίες του σελίδες έχουν κοπεί.",
+      "Έχουν κοπεί οι τελευταίες σελίδες."
+     ]
+    },
+    {
+     "en": "It has never been translated until now.",
+     "x": "Δεν έχει μεταφραστεί ποτέ μέχρι σήμερα.",
+     "alts": [
+      "Δεν έχει μεταφραστεί ποτέ ως σήμερα.",
+      "Μέχρι σήμερα δεν έχει μεταφραστεί ποτέ.",
+      "Δεν έχει μεταφραστεί ποτέ έως σήμερα.",
+      "Μέχρι τώρα δεν έχει μεταφραστεί ποτέ.",
+      "Δεν έχει μεταφραστεί ποτέ μέχρι τώρα.",
+      "Το ημερολόγιο δεν έχει μεταφραστεί ποτέ μέχρι σήμερα."
+     ]
+    },
+    {
+     "en": "The English translation will have been finished by June.",
+     "x": "Η αγγλική μετάφραση θα έχει ολοκληρωθεί μέχρι τον Ιούνιο.",
+     "alts": [
+      "Η αγγλική μετάφραση θα έχει ολοκληρωθεί μέχρι τον Ιούνη.",
+      "Η αγγλική μετάφραση θα έχει ολοκληρωθεί έως τον Ιούνιο.",
+      "Η αγγλική μετάφραση θα έχει τελειώσει μέχρι τον Ιούνιο.",
+      "Μέχρι τον Ιούνιο η αγγλική μετάφραση θα έχει ολοκληρωθεί.",
+      "Η μετάφραση στα αγγλικά θα έχει ολοκληρωθεί μέχρι τον Ιούνιο."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-02-b1",
+   "title": "Stathis writes to the paper",
+   "sents": [
+    {
+     "x": "Ο παππούς μου δούλευε στη Μεγάλη Αποθήκη, όταν ήταν ακόμα γεμάτη.",
+     "en": "My grandfather worked in the Big Warehouse when it was still full.",
+     "s": "Στάθης"
+    },
+    {
+     "x": "Κουβαλούσε σακιά από τα καΐκια όλη μέρα, και το βράδυ δεν μπορούσε να σηκώσει τα χέρια του.",
+     "en": "He carried sacks from the caiques all day, and in the evening he couldn't lift his arms.",
+     "s": "Στάθης"
+    },
+    {
+     "x": "Θυμάμαι ακόμα τις ιστορίες του για τα πλοία και τους εμπόρους.",
+     "en": "I still remember his stories about the ships and the merchants.",
+     "s": "Στάθης"
+    },
+    {
+     "x": "Σήμερα η αποθήκη είναι άδεια εδώ και τριάντα χρόνια.",
+     "en": "Today the warehouse has been empty for thirty years.",
+     "s": "Στάθης"
+    },
+    {
+     "x": "Η στέγη της έχει πέσει, και τα παράθυρά της έχουν σπάσει.",
+     "en": "Its roof has fallen in, and its windows are broken.",
+     "s": "Στάθης"
+    },
+    {
+     "x": "Τον χειμώνα από την προβλήτα δεν περνάει κανείς, μόνο οι γάτες.",
+     "en": "In winter nobody comes along the quay, only the cats.",
+     "s": "Στάθης"
+    },
+    {
+     "x": "Ένα ξενοδοχείο θα είναι καλύτερο από ένα ερείπιο.",
+     "en": "A hotel will be better than a ruin.",
+     "s": "Στάθης"
+    },
+    {
+     "x": "Ας μην περιμένουμε άλλα τριάντα χρόνια.",
+     "en": "Let's not wait another thirty years.",
+     "s": "Στάθης"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-02-sc1",
+   "title": "The plans at the town hall",
+   "brief": "You live near the harbour of an island town. At the town hall's front desk you ask to see the plans for an old warehouse on the harbour. The clerk is helpful but knows little. She says εσείς to you, and you say εσείς to her.",
+   "turns": [
+    {
+     "npc": "Καλημέρα σας. Πώς μπορώ να σας βοηθήσω;",
+     "npcEn": "Good morning. How can I help you?",
+     "intent": "Say good morning and that you would like to see the plans for the old warehouse on the harbour.",
+     "accept": [
+      "Καλημέρα. Θα ήθελα να δω τα σχέδια για την παλιά αποθήκη του λιμανιού.",
+      "Καλημέρα σας. Θέλω να δω τα σχέδια της παλιάς αποθήκης στο λιμάνι.",
+      "Καλημέρα. Μπορώ να δω τα σχέδια για την αποθήκη του λιμανιού;"
+     ],
+     "require": [
+      {
+       "label": "good morning: καλημέρα",
+       "type": "contains",
+       "any": [
+        "καλημέρα",
+        "καλημέρα σας"
+       ]
+      },
+      {
+       "label": "the plans: τα σχέδια",
+       "type": "contains",
+       "any": [
+        "σχέδια"
+       ]
+      },
+      {
+       "label": "to see them: να δω",
+       "type": "contains",
+       "any": [
+        "να δω",
+        "να τα δω",
+        "να δούμε",
+        "να δείτε"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Τα σχέδια; Αυτά τα έχει η πολεοδομία, νομίζω. Εδώ δεν τα έχουμε.",
+     "npcEn": "The plans? The planning office has those, I think. We don't have them here.",
+     "intent": "Ask where the planning office is.",
+     "accept": [
+      "Πού είναι η πολεοδομία;",
+      "Συγγνώμη, πού βρίσκεται το γραφείο της πολεοδομίας;",
+      "Και πού είναι το Γραφείο Πολεοδομίας;"
+     ],
+     "require": [
+      {
+       "label": "where: πού",
+       "type": "contains",
+       "any": [
+        "πού"
+       ]
+      },
+      {
+       "label": "the planning office: η πολεοδομία",
+       "type": "contains",
+       "any": [
+        "πολεοδομία",
+        "πολεοδομίας"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Στο ισόγειο, στο τέλος του διαδρόμου, δεξιά. Αλλά ο υπάλληλος λείπει σήμερα, δυστυχώς.",
+     "npcEn": "On the ground floor, at the end of the corridor, on the right. But the clerk is away today, I'm afraid.",
+     "intent": "Ask when you can come back to see them.",
+     "accept": [
+      "Πότε μπορώ να έρθω να τα δω;",
+      "Τότε πότε να ξανάρθω;",
+      "Πότε μπορώ να ξανάρθω, παρακαλώ;"
+     ],
+     "require": [
+      {
+       "label": "when: πότε",
+       "type": "contains",
+       "any": [
+        "πότε"
+       ]
+      },
+      {
+       "label": "come back: να έρθω, να ξανάρθω, να περάσω",
+       "type": "contains",
+       "any": [
+        "έρθω",
+        "ξανάρθω",
+        "περάσω",
+        "ξαναπεράσω",
+        "γυρίσω"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Αύριο το πρωί, από τις εννιά έως τη μία. Εκείνος τα ξέρει όλα.",
+     "npcEn": "Tomorrow morning, from nine to one. He knows everything.",
+     "intent": "Ask whether you may photograph the plans.",
+     "accept": [
+      "Μπορώ να φωτογραφίσω τα σχέδια;",
+      "Επιτρέπεται να βγάλω φωτογραφίες των σχεδίων;",
+      "Μπορώ να βγάλω φωτογραφίες;"
+     ],
+     "require": [
+      {
+       "label": "may I: μπορώ, επιτρέπεται",
+       "type": "contains",
+       "any": [
+        "μπορώ",
+        "επιτρέπεται",
+        "γίνεται",
+        "μπορούμε"
+       ]
+      },
+      {
+       "label": "photograph: φωτογραφίσω, φωτογραφίες",
+       "type": "regex",
+       "pattern": "φωτογραφ",
+       "flags": "i"
+      }
+     ]
+    },
+    {
+     "npc": "Αυτό δεν το ξέρω, να σας πω την αλήθεια. Για αντίγραφα πάντως χρειάζεται γραπτή αίτηση.",
+     "npcEn": "I don't know that, to tell you the truth. For copies, anyway, you need a written application.",
+     "intent": "Ask whether the date of the consultation has been announced.",
+     "accept": [
+      "Έχει ανακοινωθεί η ημερομηνία της διαβούλευσης;",
+      "Ξέρετε αν έχει ανακοινωθεί η ημερομηνία της διαβούλευσης;",
+      "Η διαβούλευση πότε θα γίνει; Έχει ανακοινωθεί;"
+     ],
+     "require": [
+      {
+       "label": "the consultation: η διαβούλευση",
+       "type": "contains",
+       "any": [
+        "διαβούλευση",
+        "διαβούλευσης"
+       ]
+      },
+      {
+       "label": "announced, in the perfect: έχει ανακοινωθεί",
+       "type": "regex",
+       "pattern": "[εέ]χει\\s+([ηή]δη\\s+)?(ανακοινωθε[ιί]|οριστε[ιί])",
+       "flags": "i"
+      }
+     ]
+    },
+    {
+     "npc": "Όχι ακόμα. Θα έχει ανακοινωθεί έως το τέλος του έτους, έτσι λέει η ανακοίνωση.",
+     "npcEn": "Not yet. It will have been announced by the end of the year, so the notice says.",
+     "intent": "Ask how the residents will be told.",
+     "accept": [
+      "Και πώς θα ενημερωθούν οι κάτοικοι;",
+      "Πώς θα ενημερωθούμε εμείς οι κάτοικοι;",
+      "Οι κάτοικοι πώς θα το μάθουν;"
+     ],
+     "require": [
+      {
+       "label": "how: πώς",
+       "type": "contains",
+       "any": [
+        "πώς"
+       ]
+      },
+      {
+       "label": "the residents: οι κάτοικοι",
+       "type": "contains",
+       "any": [
+        "κάτοικοι",
+        "κατοίκους",
+        "κάτοικος"
+       ]
+      },
+      {
+       "label": "the future: θα",
+       "type": "contains",
+       "any": [
+        "θα"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ο Δήμος θα στείλει επιστολή σε όλους τους κατοίκους. Και αύριο ο υπάλληλος της πολεοδομίας θα σας πει περισσότερα.",
+     "npcEn": "The council will send a letter to all the residents. And tomorrow the planning office clerk will tell you more.",
+     "intent": "Say you will come back tomorrow, thank her for her help and say goodbye (polite).",
+     "accept": [
+      "Θα έρθω αύριο. Σας ευχαριστώ για τη βοήθεια. Γεια σας!",
+      "Ευχαριστώ πολύ, θα ξανάρθω αύριο. Καλή συνέχεια!",
+      "Θα περάσω αύριο το πρωί. Σας ευχαριστώ πολύ, γεια σας."
+     ],
+     "require": [
+      {
+       "label": "tomorrow: αύριο",
+       "type": "contains",
+       "any": [
+        "αύριο"
+       ]
+      },
+      {
+       "label": "thanks: ευχαριστώ",
+       "type": "contains",
+       "any": [
+        "ευχαριστώ"
+       ]
+      },
+      {
+       "label": "goodbye: γεια σας, καλή συνέχεια",
+       "type": "contains",
+       "any": [
+        "γεια σας",
+        "καλή συνέχεια",
+        "καλή μέρα",
+        "καλή σας μέρα",
+        "αντίο"
+       ]
+      },
+      {
+       "label": "polite, not σε ευχαριστώ or γεια σου",
+       "type": "none",
+       "pattern": "σε ευχαριστ[ωώ]|σ' ευχαριστ[ωώ]|γει[αά] σου",
+       "flags": "i"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-02-k1",
+   "title": "Old buildings and new uses",
+   "brief": "As in the speaking paper of the B2 exam: answer two warm-up questions, then speak for a minute or two on one question and compare two model answers, a full one and a thin one. Then discuss with Stathis, who has the café opposite the warehouse: he speaks three times, and you answer each time (εσύ). Last, compare Greece with your own country.",
+   "prompts": [
+    {
+     "x": "Ποιο είναι το πιο παλιό κτίριο που έχετε μπει; Τι θυμάστε από αυτό;",
+     "en": "What is the oldest building you have been inside? What do you remember about it?",
+     "hints": [
+      "Το πιο παλιό κτίριο που έχω μπει είναι ...",
+      "Χτίστηκε ...",
+      "Θυμάμαι ..."
+     ],
+     "model": [
+      {
+       "x": "Το πιο παλιό κτίριο που έχω μπει είναι μια εκκλησία σε ένα χωριό της Ιταλίας.",
+       "en": "The oldest building I have been inside is a church in a village in Italy."
+      },
+      {
+       "x": "Χτίστηκε πριν από εννιακόσια χρόνια, και από τότε δεν έχει αλλάξει πολύ.",
+       "en": "It was built nine hundred years ago, and it hasn't changed much since then."
+      },
+      {
+       "x": "Θυμάμαι ότι μέσα έκανε κρύο, ακόμα και τον Αύγουστο, και ότι έμπαινε λίγο φως από τα μικρά παράθυρα.",
+       "en": "I remember that it was cold inside, even in August, and that little light came in through the small windows."
+      }
+     ]
+    },
+    {
+     "x": "Στην πόλη σας έχει αλλάξει κάποιο κτίριο χρήση; Τι ήταν και τι είναι τώρα;",
+     "en": "Has any building in your town changed its use? What was it, and what is it now?",
+     "hints": [
+      "Στην πόλη μου ...",
+      "Παλιά ήταν ...",
+      "Τώρα έχει γίνει ..."
+     ],
+     "model": [
+      {
+       "x": "Ναι. Στην πόλη μου ο παλιός σταθμός του τρένου έχει γίνει μουσείο.",
+       "en": "Yes. In my town the old railway station has become a museum."
+      },
+      {
+       "x": "Τα τρένα σταμάτησαν πριν από τριάντα χρόνια, και το κτίριο έμεινε άδειο για πολύ καιρό.",
+       "en": "The trains stopped thirty years ago, and the building stood empty for a long time."
+      },
+      {
+       "x": "Τώρα έχει αναπαλαιωθεί, και κάθε Σάββατο γίνεται εκεί μια αγορά.",
+       "en": "Now it has been restored, and every Saturday there is a market there."
+      }
+     ]
+    },
+    {
+     "x": "Πρέπει τα παλιά κτίρια να μένουν όπως ήταν ή να αλλάζουν χρήση;",
+     "en": "Should old buildings stay as they were, or change their use? Speak for a minute or two: give both sides, an example of a building that has been restored and your view, with a reason. Then hear a full answer and a thin one.",
+     "hints": [
+      "Κάποια κτίρια πρέπει να ...",
+      "Αν όμως ένα κτίριο ...",
+      "Στην πόλη μου ...",
+      "Γι' αυτό πιστεύω ότι ..."
+     ],
+     "model": [
+      {
+       "x": "Νομίζω ότι δεν υπάρχει μία απάντηση για όλα τα κτίρια.",
+       "en": "I think there isn't one answer for every building."
+      },
+      {
+       "x": "Κάποια κτίρια είναι τόσο σημαντικά, που πρέπει να μείνουν όπως χτίστηκαν, για παράδειγμα μια παλιά εκκλησία ή ένα κάστρο.",
+       "en": "Some buildings are so important that they should stay as they were built, for example an old church or a castle."
+      },
+      {
+       "x": "Αν όμως ένα κτίριο έχει κλείσει και κανείς δεν το χρησιμοποιεί, τότε σιγά σιγά θα γίνει ερείπιο.",
+       "en": "But if a building has closed and nobody uses it, then little by little it will become a ruin."
+      },
+      {
+       "x": "Ένα άδειο κτίριο δεν συντηρείται, και κάθε χειμώνα χαλάει λίγο περισσότερο.",
+       "en": "An empty building isn't looked after, and every winter it gets a little worse."
+      },
+      {
+       "x": "Γι' αυτό είναι καλύτερο να αλλάξει χρήση, αλλά πρέπει να κρατηθούν οι τοίχοι και η πρόσοψη.",
+       "en": "That's why it is better for it to change its use, but the walls and the front must be kept."
+      },
+      {
+       "x": "Στην πόλη μου υπήρχε ένα παλιό εργοστάσιο δίπλα στο ποτάμι.",
+       "en": "In my town there was an old factory next to the river."
+      },
+      {
+       "x": "Ήταν κλειστό για είκοσι χρόνια, και όλοι νόμιζαν ότι θα κατεδαφιστεί.",
+       "en": "It was shut for twenty years, and everybody thought it would be pulled down."
+      },
+      {
+       "x": "Πριν από πέντε χρόνια αναπαλαιώθηκε και έγινε βιβλιοθήκη με ένα καφέ.",
+       "en": "Five years ago it was restored and became a library with a café."
+      },
+      {
+       "x": "Τώρα πηγαίνουν εκεί φοιτητές, οικογένειες και ηλικιωμένοι, και όλη η γειτονιά έχει ζωντανέψει.",
+       "en": "Now students, families and old people go there, and the whole neighbourhood has come to life."
+      },
+      {
+       "x": "Βέβαια, μια αλλαγή χρήσης πρέπει να συζητηθεί πρώτα με τους κατοίκους.",
+       "en": "Of course, a change of use should be discussed with the residents first."
+      },
+      {
+       "x": "Ένα κτίριο δεν ανήκει μόνο στον ιδιοκτήτη του· ανήκει και στην πόλη.",
+       "en": "A building doesn't belong only to its owner; it belongs to the town as well."
+      },
+      {
+       "x": "Γι' αυτό λέω ναι σε μια καινούργια χρήση, αλλά με προσοχή και με σεβασμό στο παλιό κτίριο.",
+       "en": "So I say yes to a new use, but with care and with respect for the old building."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Να μένουν όπως ήταν. Είναι ωραία.",
+       "en": "They should stay as they were. They're nice."
+      }
+     ]
+    },
+    {
+     "x": "Ένα ξενοδοχείο είναι καλύτερο από ένα ερείπιο. Τουλάχιστον θα επισκευαστεί η στέγη.",
+     "s": "Στάθης",
+     "en": "Stathis says: \"A hotel is better than a ruin. At least the roof will be repaired.\" Answer, agreeing with him in part.",
+     "hints": [
+      "Σε αυτό έχεις δίκιο, ...",
+      "Το θέμα όμως είναι ...",
+      "Δεν είμαι σίγουρος ότι ...",
+      "Δεν είμαι σίγουρη ότι ..."
+     ],
+     "model": [
+      {
+       "x": "Σε αυτό έχεις δίκιο, Στάθη: ένα ερείπιο δεν βοηθάει κανέναν.",
+       "en": "You're right about that, Stathis: a ruin doesn't help anybody."
+      },
+      {
+       "x": "Και η στέγη πρέπει να επισκευαστεί πριν από τον χειμώνα.",
+       "en": "And the roof must be repaired before the winter."
+      },
+      {
+       "x": "Το θέμα όμως είναι τι θα κερδίσει η πόλη.",
+       "en": "But the point is what the town will gain."
+      },
+      {
+       "x": "Αν το κτίριο κλειστεί για τους κατοίκους για σαράντα χρόνια, θα έχουμε χάσει κάτι σημαντικό.",
+       "en": "If the building is closed to the residents for forty years, we will have lost something important."
+      }
+     ]
+    },
+    {
+     "x": "Η πόλη δεν έχει λεφτά. Ποιος θα πληρώσει για ένα κτίριο που κανείς δεν χρησιμοποιεί;",
+     "s": "Στάθης",
+     "en": "Stathis goes on: \"The town has no money. Who is going to pay for a building nobody uses?\" Answer, objecting.",
+     "hints": [
+      "Δεν συμφωνώ, γιατί ...",
+      "Θα μπορούσε να ...",
+      "Έτσι ..."
+     ],
+     "model": [
+      {
+       "x": "Δεν συμφωνώ, γιατί δεν είναι μόνο θέμα λεφτών.",
+       "en": "I don't agree, because it isn't only a question of money."
+      },
+      {
+       "x": "Θα μπορούσε ένα μέρος να γίνει ξενοδοχείο και ένα μέρος να μείνει για την πόλη, με μια αίθουσα για μουσική ή για εκθέσεις.",
+       "en": "One part could become a hotel and one part could stay for the town, with a hall for music or exhibitions."
+      },
+      {
+       "x": "Έτσι η εταιρεία θα πληρώσει την επισκευή, και οι κάτοικοι θα μπορούν να μπαίνουν στο κτίριο.",
+       "en": "That way the company will pay for the repairs, and the residents will be able to go into the building."
+      }
+     ]
+    },
+    {
+     "x": "Εσύ τι θα έκανες με την αποθήκη;",
+     "s": "Στάθης",
+     "en": "Stathis ends: \"What would you do with the warehouse?\" Give your proposal and one reason.",
+     "hints": [
+      "Εγώ θα πρότεινα ...",
+      "Κατά τη γνώμη μου ...",
+      "Ο λόγος είναι ότι ..."
+     ],
+     "model": [
+      {
+       "x": "Εγώ θα πρότεινα να γίνει βιβλιοθήκη, με ένα καφέ στο ισόγειο.",
+       "en": "I would suggest it becomes a library, with a café on the ground floor."
+      },
+      {
+       "x": "Κατά τη γνώμη μου, η πόλη χρειάζεται έναν χώρο που μένει ανοιχτός και τον χειμώνα.",
+       "en": "In my view, the town needs a place that stays open in winter too."
+      },
+      {
+       "x": "Ο λόγος είναι απλός: οι νέοι δεν έχουν πού να πάνε από τον Νοέμβριο μέχρι τον Μάρτιο.",
+       "en": "The reason is simple: young people have nowhere to go from November to March."
+      }
+     ]
+    },
+    {
+     "x": "Πώς προστατεύονται τα παλιά κτίρια στη χώρα σας; Είναι διαφορετικά από την Ελλάδα;",
+     "en": "Greece compared with your country: \"How are old buildings protected in your country? Is it different from Greece?\" Give your impressions, with an example.",
+     "hints": [
+      "Στη χώρα μου ...",
+      "ενώ εδώ ...",
+      "Αντίθετα, ...",
+      "Έχω την εντύπωση ότι ..."
+     ],
+     "model": [
+      {
+       "x": "Στη χώρα μου πολλά παλιά κτίρια είναι διατηρητέα, και δεν μπορείς να αλλάξεις ούτε τα παράθυρα χωρίς άδεια.",
+       "en": "In my country a lot of old buildings are listed, and you can't change even the windows without permission."
+      },
+      {
+       "x": "Στην Ελλάδα έχω δει πολλά ωραία παλιά σπίτια που έχουν αναπαλαιωθεί, ενώ άλλα έχουν ξεχαστεί και πέφτουν.",
+       "en": "In Greece I have seen a lot of beautiful old houses that have been restored, while others have been forgotten and are falling down."
+      },
+      {
+       "x": "Αντίθετα, στη χώρα μου τα άδεια κτίρια γίνονται συχνά διαμερίσματα.",
+       "en": "In my country, on the other hand, empty buildings often become flats."
+      },
+      {
+       "x": "Αυτό όμως το λέω μόνο από όσα έχω δει στα ταξίδια μου.",
+       "en": "But I'm only saying that from what I have seen on my travels."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-02-w1",
+   "title": "The old cinema",
+   "prompt": "Exam task A. Write a letter of about 200 words to a friend in another town (εσύ). Her favourite old cinema is to be pulled down. Say what you think, and give her advice on what she can do. Write in Greek.",
+   "minWords": 180,
+   "maxWords": 240,
+   "plan": [
+    "Αγαπητή and the name, and a question (πώς είσαι;)",
+    "How you heard and how you feel (στενοχωρήθηκα)",
+    "What the cinema means to you both, in the past",
+    "Advice: find out what has been decided (τι έχει αποφασιστεί), talk to the neighbours, write to the paper",
+    "A solution she can suggest (μπορεί να αναπαλαιωθεί)",
+    "An offer of help and Φιλιά"
+   ],
+   "checks": [
+    {
+     "label": "at least 180 words",
+     "type": "minWords",
+     "n": 180
+    },
+    {
+     "label": "a friendly opening: Αγαπητή, Γεια σου",
+     "type": "contains",
+     "any": [
+      "Αγαπητή",
+      "Αγαπητέ",
+      "Γεια σου",
+      "Γεια"
+     ]
+    },
+    {
+     "label": "the passive: θα κατεδαφιστεί, έχει αποφασιστεί",
+     "type": "regex",
+     "pattern": "((θ|τ)[ηή]κ(ε|αν|αμε)|(θα|να|[εέ]χει|[εέ]χουν|[εέ][ιί]χε|[εέ][ιί]χαν|[εέ]χουμε)\\s+([ηή]δη\\s+)?(?![εέ]ρθ|ξαν[αά]ρθ|μ[αά]θ|π[αά]θ)[α-ωάέήίόύώϊϋΐΰ]+(θ|τ)(ε[ιί]|ο[υύ]ν|ο[υύ]με))(\\s|[.,;!·»]|$)",
+     "flags": "i"
+    },
+    {
+     "label": "advice: μίλησε, πήγαινε, μπορείς, πρέπει",
+     "type": "contains",
+     "any": [
+      "μίλησε",
+      "πήγαινε",
+      "μπορείς",
+      "μπορείτε",
+      "πρέπει",
+      "γράψε",
+      "μάθε",
+      "ζήτα",
+      "πρότεινε",
+      "μην"
+     ]
+    },
+    {
+     "label": "a friendly closing: Φιλιά",
+     "type": "contains",
+     "any": [
+      "Φιλιά",
+      "φιλιά",
+      "Με αγάπη",
+      "Τα λέμε"
+     ]
+    }
+   ],
+   "model": "Αγαπητή Δήμητρα, πώς είσαι; Διάβασα το μήνυμά σου χτες το βράδυ και στενοχωρήθηκα πολύ. Δεν μπορώ να πιστέψω ότι το «Αστέρι» θα κατεδαφιστεί. Θυμάμαι ακόμα τις ταινίες που είδαμε εκεί όταν ήμασταν φοιτήτριες, και τον κύριο που πουλούσε τα εισιτήρια στην είσοδο. Εκείνο το σινεμά δεν έχει αλλάξει σχεδόν τίποτα εδώ και πενήντα χρόνια, ούτε καν τις καρέκλες του. Ένα τέτοιο κτίριο δεν πρέπει να χαθεί για μια ακόμα πολυκατοικία. Λοιπόν, τι μπορείς να κάνεις; Πρώτον, μάθε ακριβώς τι έχει αποφασιστεί και από ποιον. Πήγαινε στον δήμο και ζήτα να δεις τα σχέδια. Δεύτερον, μίλησε με τους γείτονες και με όσους αγαπούν το σινεμά. Θα δεις ότι δεν είσαι η μόνη. Μπορείτε να μαζέψετε υπογραφές ή να γράψετε ένα γράμμα στην τοπική εφημερίδα. Τρίτον, πρότεινε μια λύση. Ίσως το κτίριο μπορεί να αναπαλαιωθεί και να γίνει ξανά κινηματογράφος, ή ένας χώρος για συναυλίες και θέατρο. Ρώτα επίσης αν το κτίριο μπορεί να γίνει διατηρητέο. Ο δήμος ακούει πιο εύκολα όταν του δίνεις μια ιδέα και όχι μόνο ένα «όχι». Και μην περιμένεις πολύ, γιατί μετά την υπογραφή της σύμβασης θα είναι αργά. Αν θέλεις, θα έρθω το Σαββατοκύριακο να σε βοηθήσω. Γράψε μου τι έγινε! Φιλιά"
+  },
+  {
+   "id": "b2-02-w2",
+   "title": "A letter to the town hall",
+   "prompt": "Exam task B. Write a formal letter of about 200 words to your town's municipality (εσείς). An old building near you is to change its use. Ask what has been decided and by whom, when the plans can be seen, and when the residents will be asked. Write in Greek.",
+   "minWords": 180,
+   "maxWords": 240,
+   "plan": [
+    "Αξιότιμε κύριε Δήμαρχε or Αξιότιμη κυρία Δήμαρχε",
+    "Who you are and why you are writing",
+    "What has been decided, and by whom (έχει αποφασιστεί, πάρθηκε)",
+    "Where and when the plans can be seen; copies",
+    "Whether there will be a consultation, and how residents will be told (θα ενημερωθούμε)",
+    "Your view in one sentence, thanks and Με εκτίμηση"
+   ],
+   "checks": [
+    {
+     "label": "at least 180 words",
+     "type": "minWords",
+     "n": 180
+    },
+    {
+     "label": "a formal opening: Αξιότιμε, Αξιότιμη",
+     "type": "contains",
+     "any": [
+      "Αξιότιμε",
+      "Αξιότιμη",
+      "Αξιότιμοι",
+      "Κύριε",
+      "Κυρία"
+     ]
+    },
+    {
+     "label": "the passive: έχει αποφασιστεί, πάρθηκε, θα ανακοινωθεί",
+     "type": "regex",
+     "pattern": "((θ|τ)[ηή]κ(ε|αν|αμε)|(θα|να|[εέ]χει|[εέ]χουν|[εέ][ιί]χε|[εέ][ιί]χαν|[εέ]χουμε)\\s+([ηή]δη\\s+)?(?![εέ]ρθ|ξαν[αά]ρθ|μ[αά]θ|π[αά]θ)[α-ωάέήίόύώϊϋΐΰ]+(θ|τ)(ε[ιί]|ο[υύ]ν|ο[υύ]με))(\\s|[.,;!·»]|$)",
+     "flags": "i"
+    },
+    {
+     "label": "questions: τι, πότε, πού, από ποιον",
+     "type": "contains",
+     "any": [
+      "πότε",
+      "πού",
+      "ποιον",
+      "ποιος",
+      "ποια",
+      "πώς"
+     ]
+    },
+    {
+     "label": "εσείς: σας",
+     "type": "contains",
+     "any": [
+      "σας"
+     ]
+    },
+    {
+     "label": "a formal closing: Με εκτίμηση",
+     "type": "contains",
+     "any": [
+      "Με εκτίμηση",
+      "Με τιμή",
+      "Με σεβασμό"
+     ]
+    }
+   ],
+   "model": "Αξιότιμε κύριε Δήμαρχε, σας γράφω ως κάτοικος της περιοχής του λιμανιού. Μένω απέναντι από τον παλιό σταθμό εδώ και δεκαπέντε χρόνια και τον βλέπω κάθε μέρα από το μπαλκόνι μου. Πριν από λίγες μέρες διάβασα στην τοπική εφημερίδα ότι ο παλιός σταθμός θα αλλάξει χρήση και ότι το μέλλον του έχει ήδη αποφασιστεί. Θα ήθελα να σας κάνω μερικές ερωτήσεις. Πρώτον, τι ακριβώς έχει αποφασιστεί; Θα πουληθεί το κτίριο ή θα νοικιαστεί, και για ποια χρήση; Δεύτερον, από ποιον πάρθηκε η απόφαση και πότε; Δεν θυμάμαι να έχει ανακοινωθεί κάτι στους κατοίκους. Τρίτον, πού και πότε μπορούν οι κάτοικοι να δουν τα σχέδια; Θα ήθελα επίσης να μάθω αν μπορώ να πάρω αντίγραφα. Τέλος, θα γίνει διαβούλευση; Αν ναι, πότε θα ανακοινωθεί η ημερομηνία και πώς θα ενημερωθούμε; Ο παλιός σταθμός είναι ένα από τα πιο όμορφα κτίρια της πόλης μας, και πολλοί κάτοικοι ενδιαφέρονται για το μέλλον του. Οι γείτονές μου έχουν τις ίδιες ερωτήσεις, αλλά κανείς δεν ξέρει τι να τους απαντήσει. Πιστεύω ότι μια τέτοια απόφαση πρέπει να συζητηθεί ανοιχτά, πριν από την υπογραφή της σύμβασης. Σας ευχαριστώ για τον χρόνο σας και περιμένω την απάντησή σας. Με εκτίμηση, Άννα Μιχαηλίδου"
+  }
+ ],
+ "test": [
+  {
+   "kind": "gap",
+   "lesson": "b2-02-l2",
+   "q": "Οι αποθήκες της Ερμούπολης χτίστηκαν τον 19ο αιώνα κοντά στο ___, για τα εμπορεύματα των πλοίων.",
+   "x": "λιμάνι",
+   "en": "Summary of the article (1 of 7): The Ermoupoli warehouses were built in the 19th century near the harbour, for the ships' goods.",
+   "why": "κοντά στο λιμάνι: near the harbour."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-02-l2",
+   "q": "Όταν μεγάλωσε ο Πειραιάς, πολλές αποθήκες ___.",
+   "x": "άδειασαν",
+   "alts": [
+    "εγκαταλείφθηκαν",
+    "έκλεισαν",
+    "έμειναν άδειες"
+   ],
+   "en": "Summary of the article (2 of 7): When Piraeus grew, many warehouses emptied.",
+   "why": "The port began to empty (αδειάζει), and many warehouses were abandoned: άδειασαν."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-02-l2",
+   "q": "Σε άλλα λιμάνια οι παλιές αποθήκες έχουν γίνει ___, θέατρα ή βιβλιοθήκες.",
+   "x": "μουσεία",
+   "en": "Summary of the article (3 of 7): In other ports the old warehouses have become museums, theatres or libraries.",
+   "why": "το μουσείο, τα μουσεία."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-02-l2",
+   "q": "Η Μεγάλη Αποθήκη χτίστηκε το ___ από έναν έμπορο της πόλης.",
+   "x": "1872",
+   "alts": [
+    "χίλια οχτακόσια εβδομήντα δύο"
+   ],
+   "en": "Summary of the article (4 of 7): The Big Warehouse was built in 1872 by a merchant of the town.",
+   "why": "Χτίστηκε το 1872."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-02-l2",
+   "q": "Ένα μεγάλο μέρος της ___ έχει πέσει, και η βροχή μπαίνει στο κτίριο.",
+   "x": "οροφής",
+   "alts": [
+    "στέγης"
+   ],
+   "en": "Summary of the article (5 of 7): A large part of the roof has fallen in, and the rain gets into the building.",
+   "why": "η οροφή, της οροφής, as the text says; της στέγης is right too."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-02-l1",
+   "q": "Η μίσθωση της αποθήκης για σαράντα χρόνια έχει ___ από το δημοτικό συμβούλιο.",
+   "x": "εγκριθεί",
+   "alts": [
+    "ψηφιστεί"
+   ],
+   "en": "Summary of the article (6 of 7): The lease of the warehouse for forty years has been approved by the town council.",
+   "why": "έχει + the fixed form: έχει εγκριθεί."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-02-l1",
+   "q": "Ο συγγραφέας δεν λέει όχι στο ξενοδοχείο, αλλά θέλει να μάθει τι θα κερδίσει η ___.",
+   "x": "πόλη",
+   "en": "Summary of the article (7 of 7): The writer isn't saying no to the hotel, but wants to know what the town will gain.",
+   "why": "Αυτό που δεν έχει ανακοινωθεί είναι τι θα κερδίσει η πόλη."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-02-l1",
+   "q": "Η μίσθωση ___ ήδη από το δημοτικό συμβούλιο.",
+   "en": "The lease has already been approved by the town council.",
+   "options": [
+    "έχει εγκρίνει",
+    "έχει εγκριθεί",
+    "έχει εγκρίθηκε"
+   ],
+   "answer": 1,
+   "why": "The passive perfect: έχει + the θα form, εγκριθεί."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-02-l1",
+   "q": "Το ακίνητο ___ σε μια εταιρεία για σαράντα χρόνια. (παραχωρώ, perfect)",
+   "x": "έχει παραχωρηθεί",
+   "en": "The property has been handed over to a company for forty years.",
+   "why": "θα παραχωρηθεί: έχει παραχωρηθεί."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-02-l1",
+   "en": "The decision had already been taken.",
+   "x": "Η απόφαση είχε ήδη παρθεί.",
+   "alts": [
+    "Η απόφαση είχε παρθεί ήδη.",
+    "Είχε ήδη παρθεί η απόφαση.",
+    "Η απόφαση είχε ήδη ληφθεί."
+   ],
+   "why": "The pluperfect passive: είχε + παρθεί."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-02-l1",
+   "bad": "Η απόφαση έχει παρθεί στις 14 Ιουλίου.",
+   "x": "Η απόφαση πάρθηκε στις 14 Ιουλίου.",
+   "en": "The decision was taken on 14 July.",
+   "why": "A date in the past takes the aorist: πάρθηκε."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-02-l1",
+   "x": "Η αποθήκη έχει κλειστεί από τον δήμο.",
+   "q": "Τι σημαίνει η πρόταση;",
+   "en": "What does the sentence mean?",
+   "options": [
+    "Ο δήμος θα την κλείσει αύριο.",
+    "Ο δήμος την έκλεισε, και μένει κλειστή.",
+    "Η αποθήκη κλείνει κάθε βράδυ."
+   ],
+   "optionsEn": [
+    "The council will close it tomorrow.",
+    "The council closed it, and it stays closed.",
+    "The warehouse closes every evening."
+   ],
+   "answer": 1,
+   "why": "έχει κλειστεί: someone closed it, and it is closed now."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-02-l2",
+   "q": "Κάθε χειμώνα η στέγη ___ από τον δήμο, αλλά πάλι έπεφταν κεραμίδια.",
+   "en": "Every winter the roof was repaired by the council, but tiles kept falling again.",
+   "options": [
+    "επισκευάστηκε",
+    "επισκευαζόταν",
+    "έχει επισκευαστεί"
+   ],
+   "answer": 1,
+   "why": "Again and again in the past: the imperfect, επισκευαζόταν."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-02-l2",
+   "q": "Η πρόσοψη ___ όπως είναι. (διατηρώ, future)",
+   "x": "θα διατηρηθεί",
+   "en": "The front will be kept as it is.",
+   "why": "The future passive: θα διατηρηθεί."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-02-l2",
+   "en": "The old cinema was pulled down last year.",
+   "x": "Ο παλιός κινηματογράφος κατεδαφίστηκε πέρσι.",
+   "alts": [
+    "Το παλιό σινεμά κατεδαφίστηκε πέρσι.",
+    "Πέρσι κατεδαφίστηκε ο παλιός κινηματογράφος.",
+    "Πέρσι κατεδαφίστηκε το παλιό σινεμά.",
+    "Ο παλιός κινηματογράφος κατεδαφίστηκε τον περασμένο χρόνο.",
+    "Το παλιό σινεμά κατεδαφίστηκε τον περασμένο χρόνο."
+   ],
+   "why": "κατεδαφίζω, the aorist passive: κατεδαφίστηκε."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-02-l2",
+   "bad": "Η στέγη θα επισκευάσει τον χειμώνα.",
+   "x": "Η στέγη θα επισκευαστεί τον χειμώνα.",
+   "en": "The roof will be repaired in the winter.",
+   "why": "The roof doesn't repair anything: the passive, θα επισκευαστεί."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-02-l2",
+   "x": "Το σπίτι της γιαγιάς μου είναι διατηρητέο.",
+   "q": "Τι σημαίνει αυτό;",
+   "en": "What does that mean?",
+   "options": [
+    "Πρέπει να ανακαινιστεί αμέσως.",
+    "Έχει πουληθεί σε μια εταιρεία.",
+    "Δεν επιτρέπεται να κατεδαφιστεί."
+   ],
+   "optionsEn": [
+    "It must be renovated at once.",
+    "It has been sold to a company.",
+    "It may not be pulled down."
+   ],
+   "answer": 2,
+   "why": "διατηρητέο: listed, protected by law."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-02-l3",
+   "q": "Οι δύο αδερφοί δεν ___ εδώ και δύο χρόνια.",
+   "en": "The two brothers haven't been on speaking terms for two years.",
+   "options": [
+    "μιλήσει",
+    "μιλιούνται",
+    "μιλιέται"
+   ],
+   "answer": 1,
+   "why": "Not on speaking terms: δεν μιλιούνται."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-02-l3",
+   "q": "Η Σάρα και η Κλειώ ___ στη σκάλα. (γνωρίζομαι, aorist)",
+   "x": "γνωρίστηκαν",
+   "alts": [
+    "γνωριστήκανε"
+   ],
+   "en": "Sara and Kleio met on the stairs.",
+   "why": "γνωρίζομαι, γνωρίστηκα: γνωρίστηκαν."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-02-l3",
+   "en": "My grandmother was born in 1950.",
+   "x": "Η γιαγιά μου γεννήθηκε το 1950.",
+   "alts": [
+    "Η γιαγιά μου γεννήθηκε το χίλια εννιακόσια πενήντα.",
+    "Η γιαγιά μου γεννήθηκε στα 1950."
+   ],
+   "why": "γεννιέμαι has no active: γεννήθηκε, with a date in the aorist."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-02-l3",
+   "bad": "Τα κλειδιά μου έχουν χαθούν.",
+   "x": "Τα κλειδιά μου έχουν χαθεί.",
+   "alts": [
+    "Τα κλειδιά μου χάθηκαν."
+   ],
+   "en": "My keys have got lost.",
+   "why": "The fixed form never changes: έχουν χαθεί."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-02-l3",
+   "x": "Με τον γείτονά μου απλώς χαιρετιόμαστε.",
+   "q": "Τι σημαίνει;",
+   "en": "What does it mean?",
+   "options": [
+    "Δεν μιλιόμαστε καθόλου.",
+    "Είμαστε πολύ καλοί φίλοι.",
+    "Λέμε μόνο «καλημέρα» στη σκάλα."
+   ],
+   "optionsEn": [
+    "We don't speak at all.",
+    "We are very good friends.",
+    "We only say \"good morning\" on the stairs."
+   ],
+   "answer": 2,
+   "why": "χαιρετιόμαστε: we greet each other, and no more."
+  }
+ ]
+}

@@ -1,0 +1,4875 @@
+{
+ "id": "b2-17",
+ "band": "B2",
+ "n": 17,
+ "title": "The consultation",
+ "names": [
+  "αρχειονόμος",
+  "αρχειονόμο",
+  "ΑΝΑΚΟΙΝΩΣΗ",
+  "ιίϊΐ",
+  "αά",
+  "οό",
+  "υύϋΰ",
+  "εέ",
+  "σς",
+  "ηή",
+  "ωώ",
+  "μν",
+  "βαλ",
+  "υποβ",
+  "υποβλ",
+  "ργ",
+  "κτ",
+  "γρ",
+  "νθ",
+  "κτρ",
+  "μβ",
+  "πρ",
+  "μφ",
+  "θετικ",
+  "Σάρα",
+  "Σάρας",
+  "Χιουζ",
+  "Ευτέρπη",
+  "Ευτέρπης",
+  "Ραφαήλ",
+  "Κλειώ",
+  "Κλειώς",
+  "Αντωνίου",
+  "Μάρκος",
+  "Μάρκο",
+  "Μαρία",
+  "Φοίβος",
+  "Φοίβο",
+  "Βασίλης",
+  "Βασίλη",
+  "Αικατερίνης",
+  "Σγουρού",
+  "Ερμούπολη",
+  "Ερμούπολης",
+  "Βαπόρια",
+  "Ανθή",
+  "Ελένη",
+  "Νίκο",
+  "Δημητρίου",
+  "Άννα",
+  "ανάδειξε",
+  "λάθη",
+  "διαπιστώστηκε",
+  "προσλάβε",
+  "προκαλέστηκαν",
+  "εισηγεί",
+  "εισηγάται",
+  "στάδιου",
+  "σταδιού",
+  "υπέβαλλε",
+  "δημότισσα",
+  "δημότισσας",
+  "γνωμοδότησή",
+  "αναδιοργάνωσης",
+  "μέιλ",
+  "ιμέιλ",
+  "email",
+  "εισηγήτρια",
+  "εισηγήτριας"
+ ],
+ "goal": "Read and write the nominal style of official texts (η υποβολή σχολίων, η ανάπλαση της περιοχής), use the impersonal passives προβλέπεται, απαιτείται, υποβάλλεται, and take part in a municipal consultation.",
+ "canDo": [
+  "read an official notice and say what it means in plain Greek",
+  "turn a verb sentence into the nominal style and back: Ο δήμος θα αναπλάσει την περιοχή; η ανάπλαση της περιοχής",
+  "use προβλέπεται, απαιτείται, επιτρέπεται, υποβάλλεται, ορίζεται in formal writing",
+  "submit a written comment to a public consultation",
+  "follow a formal presentation of a procedure and take notes"
+ ],
+ "lessons": [
+  {
+   "id": "b2-17-l1",
+   "title": "Calling a consultation",
+   "canDo": "follow the stages of a public consultation, say who does what, and use υποβάλλω",
+   "intro": "Words for a public consultation: who publishes a plan, who sends comments and what happens at the session. Also υποβάλλω, I submit, with two λ in the present and one everywhere else.",
+   "words": [
+    {
+     "x": "η διαβούλευση",
+     "en": "consultation"
+    },
+    {
+     "x": "η διαδικασία",
+     "en": "procedure, process"
+    },
+    {
+     "x": "το στάδιο (του σταδίου)",
+     "en": "stage; stadium"
+    },
+    {
+     "x": "αρμόδιος, αρμόδια, αρμόδιο",
+     "en": "competent, responsible (ο αρμόδιος φορέας)"
+    },
+    {
+     "x": "ο φορέας",
+     "en": "body, organisation"
+    },
+    {
+     "x": "ο δημότης, η δημότισσα",
+     "en": "(registered) resident of a municipality"
+    },
+    {
+     "x": "υποβάλλω (υπέβαλα, θα υποβάλω; υποβλήθηκε)",
+     "en": "I submit"
+    },
+    {
+     "x": "η υποβολή",
+     "en": "submission"
+    },
+    {
+     "x": "το σχόλιο (του σχολίου)",
+     "en": "comment"
+    },
+    {
+     "x": "η συνεδρίαση",
+     "en": "session, meeting (of a council)"
+    },
+    {
+     "x": "η ημερήσια διάταξη",
+     "en": "agenda"
+    },
+    {
+     "x": "ο εισηγητής, η εισηγήτρια",
+     "en": "rapporteur, presenter (of a proposal)"
+    },
+    {
+     "x": "εισηγούμαι (εισηγήθηκα)",
+     "en": "I propose, recommend (formally)"
+    },
+    {
+     "x": "η γνωμοδότηση",
+     "en": "(official) opinion"
+    },
+    {
+     "x": "γνωμοδοτώ (γνωμοδότησα)",
+     "en": "I give an official opinion"
+    },
+    {
+     "x": "το υπόμνημα (του υπομνήματος)",
+     "en": "memorandum"
+    },
+    {
+     "x": "εκπροσωπώ (εκπροσώπησα)",
+     "en": "I represent"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "A public consultation"
+    },
+    {
+     "t": "p",
+     "html": "<i>Η δημόσια διαβούλευση</i> comes before a council decides: anyone concerned can say what they think of a plan. It is not a vote. The procedure (<i>η διαδικασία</i>) has stages (<i>τα στάδια</i>):"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ο αρμόδιος φορέας δημοσιεύει την πρόταση.</i> The responsible body publishes the proposal.",
+      "<i>Οι δημότες και οι φορείς υποβάλλουν σχόλια εντός της προθεσμίας.</i> Residents and organisations submit comments within the deadline.",
+      "<i>Ένας φορέας, όπως ένα μουσείο, γνωμοδοτεί.</i> A body, such as a museum, gives its official opinion (<i>η γνωμοδότηση</i>).",
+      "<i>Μια ομάδα κατοίκων υποβάλλει υπόμνημα.</i> A group of residents submits a memorandum.",
+      "<i>Το θέμα μπαίνει στην ημερήσια διάταξη.</i> The matter goes on the agenda.",
+      "<i>Σε δημόσια συνεδρίαση ο εισηγητής παρουσιάζει την πρόταση, και όποιος θέλει μιλάει.</i> At a public session the rapporteur presents the proposal, and anyone who wants to speaks.",
+      "<i>Το δημοτικό συμβούλιο αποφασίζει.</i> The town council decides."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "υποβάλλω: two λ or one"
+    },
+    {
+     "t": "p",
+     "html": "<i>υποβάλλω</i> is a <i>-βάλλω</i> verb like <i>αναβάλλω</i>: two λ in the present and the imperfect, one in every other form. In the past the inner ε comes in where it takes the stress: <i>υπέβαλα, υπέβαλε</i>, but <i>υποβάλαμε, υποβάλατε</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Greek",
+      "English"
+     ],
+     "rows": [
+      [
+       "present",
+       "υποβάλλω, υποβάλλουμε",
+       "I submit, we submit"
+      ],
+      [
+       "future, one act",
+       "θα υποβάλω, θα υποβάλουμε",
+       "I will submit, we will submit"
+      ],
+      [
+       "after να",
+       "να υποβάλω",
+       "to submit"
+      ],
+      [
+       "past",
+       "υπέβαλα, υπέβαλε, υποβάλαμε",
+       "I submitted, she submitted, we submitted"
+      ],
+      [
+       "passive, present",
+       "υποβάλλεται, υποβάλλονται",
+       "is submitted, are submitted"
+      ],
+      [
+       "passive, past",
+       "υποβλήθηκε, υποβλήθηκαν",
+       "was submitted, were submitted"
+      ],
+      [
+       "passive, after θα or να",
+       "θα υποβληθεί, να υποβληθούν",
+       "will be submitted, to be submitted"
+      ],
+      [
+       "noun",
+       "η υποβολή",
+       "submission"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Who is who"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>ο δημότης, η δημότισσα</i>: someone registered in a municipality; <i>ο κάτοικος, η κάτοικος</i> is anyone who lives there",
+      "<i>ο φορέας</i>: an organisation with a public role: a museum, a school, a club; <i>ο αρμόδιος φορέας</i>: the one responsible for the matter",
+      "<i>ο εισηγητής, η εισηγήτρια</i>: the person who presents a proposal to a council or a committee",
+      "<i>το υπόμνημα</i>: a written statement of a group's views, handed to an authority",
+      "<i>η συνεδρίαση</i>: a meeting of a council or a committee; <i>η συνέλευση</i> is a meeting of members or residents"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Verbs of the meeting"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>εισηγούμαι</i> has passive endings: <i>ο εισηγητής εισηγείται</i>, the rapporteur proposes; <i>εισηγήθηκε</i>, he proposed. The proposal is <i>η εισήγηση</i>.",
+      "<i>γνωμοδοτώ</i>: <i>Το μουσείο γνωμοδότησε θετικά.</i> The museum gave a favourable opinion.",
+      "<i>εκπροσωπώ</i>: <i>Η Κλειώ εκπροσωπεί τους κατοίκους.</i> Kleio represents the residents. The person is <i>ο εκπρόσωπος, η εκπρόσωπος</i>."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Η διαδικασία έχει τρία στάδια.",
+       "en": "The procedure has three stages."
+      },
+      {
+       "x": "Ποιος είναι ο αρμόδιος φορέας για το λιμάνι;",
+       "en": "Which body is responsible for the harbour?"
+      },
+      {
+       "x": "Όλοι οι δημότες μπορούν να υποβάλουν σχόλια.",
+       "en": "All registered residents can submit comments."
+      },
+      {
+       "x": "Τα σχόλια υποβάλλονται εντός της προθεσμίας.",
+       "en": "Comments are submitted within the deadline."
+      },
+      {
+       "x": "Υπέβαλα το σχόλιό μου χτες το βράδυ.",
+       "en": "I submitted my comment last night."
+      },
+      {
+       "x": "Το θέμα της αποθήκης είναι στην ημερήσια διάταξη.",
+       "en": "The matter of the warehouse is on the agenda."
+      },
+      {
+       "x": "Η συνεδρίαση θα γίνει στο Δημαρχείο, στις 20 Μαΐου.",
+       "en": "The session will be held at the town hall, on 20 May."
+      },
+      {
+       "x": "Η εισηγήτρια εισηγήθηκε να εγκριθεί η πρόταση.",
+       "en": "The rapporteur recommended that the proposal be approved."
+      },
+      {
+       "x": "Ο Σύλλογος Κατοίκων υπέβαλε υπόμνημα στον Δήμο.",
+       "en": "The Residents' Association submitted a memorandum to the municipality."
+      },
+      {
+       "x": "Το μουσείο έδωσε τη γνωμοδότησή του για το κτίριο.",
+       "en": "The museum gave its official opinion on the building."
+      },
+      {
+       "x": "Η Κλειώ θα εκπροσωπήσει τους κατοίκους σε δημόσια συνεδρίαση.",
+       "en": "Kleio will represent the residents at a public session."
+      },
+      {
+       "x": "Στο πρώτο στάδιο ο Δήμος δημοσιεύει την πρόταση.",
+       "en": "At the first stage the municipality publishes the proposal."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Αύριο θα υποβάλλω τα σχόλιά μου</i> is wrong for one act: <i>Αύριο θα υποβάλω τα σχόλιά μου</i>.<br><i>στο τέλος του στάδιου</i> is wrong: <i>στο τέλος του σταδίου</i>.<br><i>Ο εισηγητής εισηγεί</i> is wrong: <i>Ο εισηγητής εισηγείται</i>."
+    }
+   ],
+   "rules": [
+    "υποβάλλω: two λ in the present (υποβάλλω, υποβάλλεται), one everywhere else (θα υποβάλω, υπέβαλα, υποβλήθηκε)",
+    "υπέβαλα, υπέβαλε with the stress on the inner ε; υποβάλαμε, υποβάλατε without it",
+    "ο δημότης is registered in the municipality; ο κάτοικος is anyone who lives there",
+    "εισηγούμαι has passive endings: εισηγείται, εισηγήθηκε",
+    "το στάδιο, του σταδίου: the stress moves in the genitive"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Who and what",
+     "help": "Match each word to its meaning.",
+     "items": [
+      {
+       "x": "η διαβούλευση",
+       "en": "consultation"
+      },
+      {
+       "x": "η συνεδρίαση",
+       "en": "session"
+      },
+      {
+       "x": "η ημερήσια διάταξη",
+       "en": "agenda"
+      },
+      {
+       "x": "το υπόμνημα",
+       "en": "memorandum"
+      },
+      {
+       "x": "ο φορέας",
+       "en": "organisation, body"
+      },
+      {
+       "x": "ο εισηγητής",
+       "en": "rapporteur"
+      },
+      {
+       "x": "η γνωμοδότηση",
+       "en": "official opinion"
+      },
+      {
+       "x": "το στάδιο",
+       "en": "stage"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Which form?",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Αύριο θα ___ τα σχόλιά μας στο Δημαρχείο.",
+       "en": "Tomorrow we will submit our comments at the town hall.",
+       "options": [
+        "υποβάλλουμε",
+        "υποβάλουμε",
+        "υποβάλαμε"
+       ],
+       "answer": 1,
+       "why": "One act in the future: θα υποβάλουμε, one λ."
+      },
+      {
+       "q": "Η Κλειώ ___ το υπόμνημα την περασμένη Δευτέρα.",
+       "en": "Kleio submitted the memorandum last Monday.",
+       "options": [
+        "υποβάλλει",
+        "υπέβαλλε",
+        "υπέβαλε"
+       ],
+       "answer": 2,
+       "why": "One act in the past: υπέβαλε, one λ, the stress on the inner ε."
+      },
+      {
+       "q": "Τα σχόλια ___ στο Δημαρχείο κάθε πρωί, από τις εννιά έως τη μία.",
+       "en": "Comments are handed in at the town hall every morning, from nine to one.",
+       "options": [
+        "υποβάλλονται",
+        "υποβληθούν",
+        "υποβλήθηκαν"
+       ],
+       "answer": 0,
+       "why": "Every morning, in the present: υποβάλλονται, two λ."
+      },
+      {
+       "q": "Χτες ___ πάνω από εκατό σχόλια.",
+       "en": "Over a hundred comments were submitted yesterday.",
+       "options": [
+        "θα υποβληθούν",
+        "υποβλήθηκαν",
+        "υποβάλλονται"
+       ],
+       "answer": 1,
+       "why": "Yesterday: the passive past, υποβλήθηκαν."
+      },
+      {
+       "q": "Στο τέλος του πρώτου ___ ο Δήμος θα δημοσιεύσει όλα τα σχόλια.",
+       "en": "At the end of the first stage the municipality will publish all the comments.",
+       "options": [
+        "στάδιου",
+        "σταδιού",
+        "σταδίου"
+       ],
+       "answer": 2,
+       "why": "το στάδιο, του σταδίου: the stress moves."
+      },
+      {
+       "q": "Η Σάρα είναι ___ της Ερμούπολης εδώ και έξι μήνες, αλλά δεν είναι δημότισσα.",
+       "en": "Sara has lived in Ermoupoli for six months, but she isn't registered there.",
+       "options": [
+        "κάτοικος",
+        "εισηγήτρια",
+        "εκπρόσωπος"
+       ],
+       "answer": 0,
+       "why": "ο κάτοικος, η κάτοικος: anyone who lives there."
+      },
+      {
+       "q": "Στη συνεδρίαση ο εισηγητής ___ να εγκριθεί η πρόταση.",
+       "en": "At the session the rapporteur recommends that the proposal be approved.",
+       "options": [
+        "εισηγεί",
+        "εισηγείται",
+        "εισηγάται"
+       ],
+       "answer": 1,
+       "why": "εισηγούμαι has passive endings: εισηγείται."
+      },
+      {
+       "q": "Ποιος θα ___ τους κατοίκους στη συνεδρίαση;",
+       "en": "Who will represent the residents at the session?",
+       "options": [
+        "εκπροσωπήσει",
+        "εκπροσωπήθηκε",
+        "εκπρόσωπος"
+       ],
+       "answer": 0,
+       "why": "One act in the future: θα εκπροσωπήσει."
+      },
+      {
+       "x": "Η Σάρα μένει στην Ερμούπολη, αλλά δεν είναι δημότισσα.",
+       "q": "Τι ξέρουμε για τη Σάρα;",
+       "en": "What do we know about Sara?",
+       "options": [
+        "Δεν ζει στην πόλη όλο τον χρόνο.",
+        "Ζει στην πόλη, αλλά δεν είναι γραμμένη στον Δήμο.",
+        "Δουλεύει στο Δημαρχείο."
+       ],
+       "optionsEn": [
+        "She doesn't live in the town all year.",
+        "She lives in the town, but isn't registered with the municipality.",
+        "She works at the town hall."
+       ],
+       "answer": 1,
+       "why": "ο δημότης, η δημότισσα: registered in the municipality."
+      },
+      {
+       "x": "Το μουσείο γνωμοδότησε θετικά για την πρόταση.",
+       "q": "Τι έκανε το μουσείο;",
+       "en": "What did the museum do?",
+       "options": [
+        "Έδωσε επίσημα μια καλή γνώμη για την πρόταση.",
+        "Έγραψε μια καινούργια πρόταση.",
+        "Ζήτησε να αναβληθεί η πρόταση."
+       ],
+       "optionsEn": [
+        "It formally gave a favourable opinion on the proposal.",
+        "It wrote a new proposal.",
+        "It asked for the proposal to be postponed."
+       ],
+       "answer": 0,
+       "why": "γνωμοδοτώ: I give an official opinion."
+      },
+      {
+       "x": "Ο Σύλλογος Κατοίκων θα στείλει έναν εκπρόσωπο στη συνεδρίαση.",
+       "q": "Τι θα γίνει στη συνεδρίαση;",
+       "en": "What will happen at the session?",
+       "options": [
+        "Θα έρθουν όλα τα μέλη του συλλόγου.",
+        "Δεν θα έρθει κανείς από τον σύλλογο.",
+        "Ένα άτομο θα μιλήσει για όλο τον σύλλογο."
+       ],
+       "optionsEn": [
+        "All the members of the association will come.",
+        "Nobody from the association will come.",
+        "One person will speak for the whole association."
+       ],
+       "answer": 2,
+       "why": "ο εκπρόσωπος: someone who represents a group."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The right word",
+     "help": "Write the missing Greek word; the English says which.",
+     "items": [
+      {
+       "q": "Η ___ των σχολίων γίνεται στο ισόγειο του Δημαρχείου.",
+       "x": "υποβολή",
+       "en": "The submission of comments takes place on the ground floor of the town hall.",
+       "why": "υποβάλλω, η υποβολή."
+      },
+      {
+       "q": "Το θέμα δεν είναι ακόμα στην ημερήσια ___ του συμβουλίου.",
+       "x": "διάταξη",
+       "en": "The matter isn't on the council's agenda yet.",
+       "why": "η ημερήσια διάταξη: the agenda."
+      },
+      {
+       "q": "Η δημόσια ___ θα γίνει στις 20 Μαΐου.",
+       "x": "συνεδρίαση",
+       "en": "The public session will be held on 20 May.",
+       "why": "η συνεδρίαση: a meeting of a council."
+      },
+      {
+       "q": "Οι κάτοικοι του λιμανιού έγραψαν ένα ___ δέκα σελίδων.",
+       "x": "υπόμνημα",
+       "en": "The harbour residents wrote a ten-page memorandum.",
+       "why": "το υπόμνημα: a group's views in writing."
+      },
+      {
+       "q": "Το μουσείο έδωσε τη ___ του για την αξία του κτιρίου.",
+       "x": "γνωμοδότησή",
+       "alts": [
+        "γνωμοδότηση"
+       ],
+       "en": "The museum gave its official opinion on the value of the building.",
+       "why": "η γνωμοδότηση; before του it takes a second accent: τη γνωμοδότησή του."
+      },
+      {
+       "q": "Ποιος είναι ο ___ φορέας για τα κτίρια του λιμανιού;",
+       "x": "αρμόδιος",
+       "en": "Which is the responsible body for the harbour buildings?",
+       "why": "αρμόδιος: responsible for the matter."
+      },
+      {
+       "q": "Η ___ της πρότασης είναι μια υπάλληλος του Δήμου.",
+       "x": "εισηγήτρια",
+       "en": "The rapporteur for the proposal is an official of the municipality.",
+       "why": "A woman: η εισηγήτρια."
+      },
+      {
+       "q": "Η ___ έχει τρία στάδια και διαρκεί δύο μήνες.",
+       "x": "διαδικασία",
+       "en": "The procedure has three stages and lasts two months.",
+       "why": "η διαδικασία: the procedure."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "We will submit our comments tomorrow.",
+       "x": "Θα υποβάλουμε τα σχόλιά μας αύριο.",
+       "alts": [
+        "Αύριο θα υποβάλουμε τα σχόλιά μας.",
+        "Θα υποβάλουμε αύριο τα σχόλιά μας.",
+        "Εμείς θα υποβάλουμε τα σχόλιά μας αύριο."
+       ],
+       "why": "One act in the future: θα υποβάλουμε, one λ."
+      },
+      {
+       "en": "Kleio submitted the memorandum yesterday.",
+       "x": "Η Κλειώ υπέβαλε το υπόμνημα χτες.",
+       "alts": [
+        "Η Κλειώ υπέβαλε χτες το υπόμνημα.",
+        "Χτες η Κλειώ υπέβαλε το υπόμνημα.",
+        "Η Κλειώ υπέβαλε το υπόμνημα χθες.",
+        "Η Κλειώ υπέβαλε χθες το υπόμνημα.",
+        "Χθες η Κλειώ υπέβαλε το υπόμνημα.",
+        "Το υπόμνημα το υπέβαλε η Κλειώ χτες.",
+        "Το υπόμνημα το υπέβαλε χτες η Κλειώ."
+       ],
+       "why": "υπέβαλε: the stress on the inner ε."
+      },
+      {
+       "en": "Is the warehouse on the agenda?",
+       "x": "Είναι η αποθήκη στην ημερήσια διάταξη;",
+       "alts": [
+        "Η αποθήκη είναι στην ημερήσια διάταξη;",
+        "Είναι στην ημερήσια διάταξη η αποθήκη;"
+       ]
+      },
+      {
+       "en": "The session will be public.",
+       "x": "Η συνεδρίαση θα είναι δημόσια.",
+       "alts": [
+        "Η συνεδρίαση θα γίνει δημόσια."
+       ]
+      },
+      {
+       "en": "Who will represent the residents?",
+       "x": "Ποιος θα εκπροσωπήσει τους κατοίκους;",
+       "alts": [
+        "Ποια θα εκπροσωπήσει τους κατοίκους;",
+        "Ποιος θα εκπροσωπεί τους κατοίκους;",
+        "Ποια θα εκπροσωπεί τους κατοίκους;"
+       ]
+      },
+      {
+       "en": "The procedure has four stages.",
+       "x": "Η διαδικασία έχει τέσσερα στάδια.",
+       "alts": [
+        "Η διαδικασία έχει 4 στάδια."
+       ]
+      },
+      {
+       "en": "I'm not registered here, but I live here. (a woman)",
+       "x": "Δεν είμαι δημότισσα, αλλά μένω εδώ.",
+       "alts": [
+        "Δεν είμαι δημότισσα αλλά μένω εδώ.",
+        "Δεν είμαι δημότισσα, αλλά ζω εδώ.",
+        "Δεν είμαι δημότισσα αλλά ζω εδώ.",
+        "Δεν είμαι δημότισσα, μένω όμως εδώ.",
+        "Δεν είμαι δημότισσα, ζω όμως εδώ.",
+        "Δεν είμαι δημότης, αλλά μένω εδώ."
+       ],
+       "why": "Registered: δημότισσα; living there: μένω, ζω."
+      },
+      {
+       "en": "The museum will give an official opinion.",
+       "x": "Το μουσείο θα γνωμοδοτήσει.",
+       "alts": [
+        "Το μουσείο θα δώσει γνωμοδότηση.",
+        "Θα γνωμοδοτήσει το μουσείο.",
+        "Το μουσείο θα δώσει τη γνωμοδότησή του."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Use of Greek: the extra word",
+     "help": "The municipality's call for comments, line by line. Each line has one word too many: take it out.",
+     "items": [
+      {
+       "bad": "Ο Δήμος ανακοινώνει ότι ότι αρχίζει η δημόσια διαβούλευση για τη Μεγάλη Αποθήκη.",
+       "x": "Ο Δήμος ανακοινώνει ότι αρχίζει η δημόσια διαβούλευση για τη Μεγάλη Αποθήκη.",
+       "en": "The municipality announces that the public consultation on the Big Warehouse is beginning.",
+       "why": "Take out one ότι."
+      },
+      {
+       "bad": "Η η διαβούλευση αφορά τη μίσθωση του κτιρίου για σαράντα χρόνια.",
+       "x": "Η διαβούλευση αφορά τη μίσθωση του κτιρίου για σαράντα χρόνια.",
+       "en": "The consultation concerns the letting of the building for forty years.",
+       "why": "Take out one η."
+      },
+      {
+       "bad": "Όλοι οι δημότες και οι φορείς μπορούν να θα υποβάλουν σχόλια.",
+       "x": "Όλοι οι δημότες και οι φορείς μπορούν να υποβάλουν σχόλια.",
+       "en": "All residents and organisations can submit comments.",
+       "why": "Take out θα: never θα after να."
+      },
+      {
+       "bad": "Τα σχόλια πρέπει να να υποβληθούν έως τις 17 Απριλίου.",
+       "x": "Τα σχόλια πρέπει να υποβληθούν έως τις 17 Απριλίου.",
+       "alts": [
+        "Τα σχόλια πρέπει να υποβληθούν ως τις 17 Απριλίου.",
+        "Τα σχόλια πρέπει να υποβληθούν μέχρι τις 17 Απριλίου."
+       ],
+       "en": "Comments must be submitted by 17 April.",
+       "why": "Take out one να."
+      },
+      {
+       "bad": "Η υποβολή των των σχολίων γίνεται στο Δημαρχείο ή στην ιστοσελίδα του Δήμου.",
+       "x": "Η υποβολή των σχολίων γίνεται στο Δημαρχείο ή στην ιστοσελίδα του Δήμου.",
+       "en": "Comments are submitted at the town hall or on the municipality's website.",
+       "why": "Take out one των."
+      },
+      {
+       "bad": "Οι δημότες μπορούν να δουν τα σχέδια από από τη Δευτέρα, στο ισόγειο του Δημαρχείου.",
+       "x": "Οι δημότες μπορούν να δουν τα σχέδια από τη Δευτέρα, στο ισόγειο του Δημαρχείου.",
+       "en": "Residents can see the plans from Monday, on the ground floor of the town hall.",
+       "why": "Take out one από."
+      },
+      {
+       "bad": "Η δημόσια συνεδρίαση θα γίνει στις 20 Μαΐου, στη μεγάλη αίθουσα του του Δημαρχείου.",
+       "x": "Η δημόσια συνεδρίαση θα γίνει στις 20 Μαΐου, στη μεγάλη αίθουσα του Δημαρχείου.",
+       "en": "The public session will be held on 20 May, in the great hall of the town hall.",
+       "why": "Take out one του."
+      },
+      {
+       "bad": "Αφού να παρουσιάσει ο εισηγητής την πρόταση, θα μιλήσουν οι δημότες που το θέλουν.",
+       "x": "Αφού παρουσιάσει ο εισηγητής την πρόταση, θα μιλήσουν οι δημότες που το θέλουν.",
+       "alts": [
+        "Αφού παρουσιάσει την πρόταση ο εισηγητής, θα μιλήσουν οι δημότες που το θέλουν."
+       ],
+       "en": "Once the rapporteur has presented the proposal, the residents who wish to will speak.",
+       "why": "Take out να: αφού about the future takes the verb straight after it."
+      },
+      {
+       "bad": "Ο Δήμος ευχαριστεί όλους όσους που θα πάρουν μέρος στη διαδικασία.",
+       "x": "Ο Δήμος ευχαριστεί όλους όσους θα πάρουν μέρος στη διαδικασία.",
+       "alts": [
+        "Ο Δήμος ευχαριστεί όλους όσοι θα πάρουν μέρος στη διαδικασία."
+       ],
+       "en": "The municipality thanks everyone who will take part in the procedure.",
+       "why": "Take out που: όσους already means those who."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a plan in your town or neighbourhood: what the plan was, who could say what they thought, and whether you sent a comment or would send one.",
+       "checks": [
+        {
+         "label": "a consultation or comments: διαβούλευση, σχόλια",
+         "type": "regex",
+         "pattern": "\\b(δ[ιίϊΐ][αά]β[οό][υύϋΰ]λ[εέ][υύϋΰ][σς][ηή]|[σς]χ[οό]λ[ιίϊΐ]|[υύϋΰ]π[οό]μν[ηή]μ[αά])",
+         "flags": "i"
+        },
+        {
+         "label": "a form of υποβάλλω: υπέβαλα, θα υποβάλω",
+         "type": "regex",
+         "pattern": "(υπ[εέ]βαλ|υποβ[αά]λ|υποβλ[ηή])",
+         "flags": "i"
+        },
+        {
+         "label": "who: οι δημότες, οι κάτοικοι, ο Δήμος",
+         "type": "regex",
+         "pattern": "\\b(δ[ηή]μ[οό]τ|κ[αά]τ[οό][ιίϊΐ]κ|δ[ηή]μ[οό])",
+         "flags": "i"
+        }
+       ],
+       "model": "Πέρσι ο δήμος μας σχεδίαζε έναν μεγάλο χώρο στάθμευσης δίπλα στο σχολείο της γειτονιάς. Έγινε δημόσια διαβούλευση, και όλοι οι δημότες μπορούσαν να υποβάλουν σχόλια μέσα σε έναν μήνα. Εγώ υπέβαλα ένα σύντομο σχόλιο για τα παιδιά και την κίνηση. Στη συνεδρίαση μίλησε μια μητέρα και εκπροσώπησε τους γονείς του σχολείου."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-17-l2",
+   "title": "The nominal style",
+   "canDo": "read the nominal style of official texts, turn a verb sentence into a noun phrase and back, and use προβλέπεται, απαιτείται, ορίζεται",
+   "intro": "Official Greek turns verbs into nouns and links them with genitives: η ανάπλαση της περιοχής. Notices also use impersonal passives: Προβλέπεται, Απαιτείται, Ορίζεται.",
+   "words": [
+    {
+     "x": "προβλέπω (προέβλεψα; προβλέπεται)",
+     "en": "I foresee; (passive) it is provided for"
+    },
+    {
+     "x": "απαιτώ (απαίτησα; απαιτείται)",
+     "en": "I demand; (passive) it is required"
+    },
+    {
+     "x": "η τήρηση",
+     "en": "observance, keeping (of rules)"
+    },
+    {
+     "x": "το πλαίσιο (του πλαισίου)",
+     "en": "framework; frame"
+    },
+    {
+     "x": "η ανάπλαση",
+     "en": "redevelopment, regeneration"
+    },
+    {
+     "x": "περιβαλλοντικός, περιβαλλοντική, περιβαλλοντικό",
+     "en": "environmental"
+    },
+    {
+     "x": "η επίπτωση (οι επιπτώσεις)",
+     "en": "effect, impact"
+    },
+    {
+     "x": "υλοποιώ (υλοποίησα)",
+     "en": "I carry out, implement"
+    },
+    {
+     "x": "η υλοποίηση",
+     "en": "implementation"
+    },
+    {
+     "x": "η εφαρμογή",
+     "en": "application, implementation; app"
+    },
+    {
+     "x": "η ενίσχυση",
+     "en": "strengthening; support"
+    },
+    {
+     "x": "διασφαλίζω (διασφάλισα)",
+     "en": "I ensure, safeguard"
+    },
+    {
+     "x": "η διασφάλιση",
+     "en": "safeguarding"
+    },
+    {
+     "x": "αναδεικνύω (ανέδειξα, θα αναδείξω; αναδείχθηκε)",
+     "en": "I bring out, highlight"
+    },
+    {
+     "x": "η ανάδειξη",
+     "en": "highlighting, showcasing"
+    },
+    {
+     "x": "προωθώ (προώθησα)",
+     "en": "I promote, push forward"
+    },
+    {
+     "x": "η βελτίωση",
+     "en": "improvement"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "From verb to noun"
+    },
+    {
+     "t": "p",
+     "html": "Official Greek turns a verb into a noun and puts what follows in the genitive. Nobody does anything in the sentence: the plan becomes a heading."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Verb sentence",
+      "Nominal style",
+      "English"
+     ],
+     "rows": [
+      [
+       "Ο Δήμος θα αναπλάσει την περιοχή.",
+       "η ανάπλαση της περιοχής από τον Δήμο",
+       "the redevelopment of the area by the municipality"
+      ],
+      [
+       "Θα βελτιωθεί η πρόσβαση.",
+       "η βελτίωση της πρόσβασης",
+       "the improvement of access"
+      ],
+      [
+       "Θα υλοποιηθεί το σχέδιο.",
+       "η υλοποίηση του σχεδίου",
+       "the carrying out of the plan"
+      ],
+      [
+       "Εφαρμόζουμε τους κανόνες.",
+       "η εφαρμογή των κανόνων",
+       "the application of the rules"
+      ],
+      [
+       "Ενισχύουμε τον τουρισμό τον χειμώνα.",
+       "η ενίσχυση του τουρισμού τον χειμώνα",
+       "support for tourism in winter"
+      ],
+      [
+       "Θα αναδείξουμε το ιστορικό κέντρο.",
+       "η ανάδειξη του ιστορικού κέντρου",
+       "showing the historic centre to advantage"
+      ],
+      [
+       "Θα προωθήσουμε τη συμμετοχή των νέων.",
+       "η προώθηση της συμμετοχής των νέων",
+       "promoting young people's participation"
+      ],
+      [
+       "Διασφαλίζουμε ότι τηρούνται οι όροι.",
+       "η διασφάλιση της τήρησης των όρων",
+       "ensuring that the terms are kept"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Verbs and their nouns"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>υλοποιώ, η υλοποίηση</i>: carry out, implement",
+      "<i>εφαρμόζω, η εφαρμογή</i>: apply, put into practice; <i>η εφαρμογή</i> is also an app on a phone",
+      "<i>ενισχύω, η ενίσχυση</i>: strengthen, support",
+      "<i>διασφαλίζω, η διασφάλιση</i>: ensure, safeguard",
+      "<i>αναδεικνύω, η ανάδειξη</i>: bring out, show to advantage; past <i>ανέδειξα, ανέδειξε</i> with the inner ε, but <i>αναδείξαμε</i>; passive <i>αναδείχθηκε</i>",
+      "<i>προωθώ, η προώθηση</i>: promote, push forward",
+      "<i>βελτιώνω, η βελτίωση</i>: improve",
+      "<i>τηρώ, η τήρηση</i>: keep (a rule, a promise): <i>η τήρηση των κανόνων</i>"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How many genitives"
+    },
+    {
+     "t": "p",
+     "html": "Two genitives in a row are normal: <i>η ανάπλαση της περιοχής του λιμανιού</i>. Three are heavy and four are hard to read, though not wrong. Break a long chain with a verb:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>για την υλοποίηση της ανάπλασης της περιοχής του λιμανιού</i> (four): <i>για να γίνει η ανάπλαση στο λιμάνι</i>",
+      "<i>η διασφάλιση της τήρησης των όρων της σύμβασης</i> (three): <i>για να τηρηθούν οι όροι της σύμβασης</i>"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Impersonal passives"
+    },
+    {
+     "t": "p",
+     "html": "Notices use a passive verb with the thing as its subject and no person. The verb agrees with the thing: <i>Απαιτείται μία υπογραφή. Απαιτούνται δύο υπογραφές.</i>"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Προβλέπεται η ανάπλαση της περιοχής.</i> The plan provides for the redevelopment of the area.",
+      "<i>Απαιτείται άδεια.</i> A permit is required.",
+      "<i>Επιτρέπεται η είσοδος μόνο με κάρτα.</i> Entry is allowed only with a card.",
+      "<i>Δεν επιτρέπεται η στάθμευση.</i> Parking is not allowed.",
+      "<i>Υποβάλλεται αίτηση στο Δημαρχείο.</i> An application is submitted at the town hall.",
+      "<i>Ορίζεται προθεσμία τριάντα ημερών.</i> A deadline of thirty days is set."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "When you speak, say it with a person: <i>Ο Δήμος θέλει να φτιάξει την περιοχή. Χρειάζεσαι άδεια. Έχεις τριάντα μέρες.</i>"
+    },
+    {
+     "t": "h",
+     "text": "προβλέπω and προβλέπεται"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Προβλέπω ότι θα βρέξει.</i> I predict it will rain.",
+      "<i>Το σχέδιο προβλέπει ξενοδοχείο τριάντα έξι δωματίων.</i> The plan provides for a hotel of thirty-six rooms.",
+      "<i>Προβλέπεται ξενοδοχείο.</i> A hotel is provided for.",
+      "Past <i>προέβλεψα</i>, with the inner ε: <i>Κανείς δεν το προέβλεψε.</i> Nobody foresaw it."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Words of reports"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>στο πλαίσιο της διαβούλευσης</i>: as part of the consultation; <i>το πλαίσιο</i> is also a frame (of a picture, a window)",
+      "<i>οι περιβαλλοντικές επιπτώσεις</i>: the environmental impact (plural in Greek)",
+      "<i>η επίπτωση</i>: an effect, usually a bad one: <i>οι επιπτώσεις της θύελλας</i>"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Προβλέπεται η ανάπλαση της περιοχής.",
+       "en": "The plan provides for the redevelopment of the area."
+      },
+      {
+       "x": "Απαιτείται άδεια από τον Δήμο.",
+       "en": "A permit from the municipality is required."
+      },
+      {
+       "x": "Απαιτούνται τρία έγγραφα.",
+       "en": "Three documents are required."
+      },
+      {
+       "x": "Το σχέδιο προβλέπει ένα καφέ ανοιχτό σε όλους.",
+       "en": "The plan provides for a café open to everyone."
+      },
+      {
+       "x": "Στο πλαίσιο της διαβούλευσης θα γίνει μια ανοιχτή συνάντηση.",
+       "en": "As part of the consultation there will be an open meeting."
+      },
+      {
+       "x": "Ποιες θα είναι οι περιβαλλοντικές επιπτώσεις;",
+       "en": "What will the environmental impact be?"
+      },
+      {
+       "x": "Ο Δήμος θα υλοποιήσει το σχέδιο σε δύο χρόνια.",
+       "en": "The municipality will carry out the plan in two years."
+      },
+      {
+       "x": "Η υλοποίηση του σχεδίου θα διαρκέσει δύο χρόνια.",
+       "en": "Carrying out the plan will take two years."
+      },
+      {
+       "x": "Η έκθεση ανέδειξε την ιστορία του λιμανιού.",
+       "en": "The exhibition brought out the history of the harbour."
+      },
+      {
+       "x": "Πρέπει να διασφαλίσουμε την τήρηση των κανόνων.",
+       "en": "We must make sure the rules are kept."
+      },
+      {
+       "x": "Ο Δήμος προωθεί τη συμμετοχή των νέων.",
+       "en": "The municipality promotes the participation of young people."
+      },
+      {
+       "x": "Η βελτίωση της πρόσβασης στο λιμάνι είναι απαραίτητη.",
+       "en": "Better access to the harbour is necessary."
+      },
+      {
+       "x": "Η εφαρμογή του Δήμου δεν λειτουργεί.",
+       "en": "The municipality's app isn't working."
+      },
+      {
+       "x": "Το μουσείο ζήτησε οικονομική ενίσχυση.",
+       "en": "The museum asked for financial support."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Η έκθεση ανάδειξε την ιστορία</i> is wrong: <i>Η έκθεση ανέδειξε την ιστορία</i>.<br><i>Προβλέπει η ανάπλαση της περιοχής</i> is wrong: <i>Προβλέπεται η ανάπλαση της περιοχής</i>.<br><i>Απαιτείται δύο υπογραφές</i> is wrong: <i>Απαιτούνται δύο υπογραφές</i>."
+    }
+   ],
+   "rules": [
+    "Nominal style: the verb becomes a noun and what follows goes into the genitive: Θα βελτιωθεί η πρόσβαση, η βελτίωση της πρόσβασης",
+    "Two genitives in a row are fine; break a longer chain with a verb: για να γίνει η ανάπλαση στο λιμάνι",
+    "An impersonal passive agrees with the thing: Απαιτείται άδεια. Απαιτούνται δύο υπογραφές.",
+    "Το σχέδιο προβλέπει: the plan provides for; Προβλέπεται: it is provided for",
+    "ανέδειξα, προέβλεψα: the inner ε where it takes the stress; αναδείξαμε"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which one?",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "___ άδεια για κάθε αλλαγή στην πρόσοψη.",
+       "en": "A permit is required for every change to the facade.",
+       "options": [
+        "Απαιτεί",
+        "Απαιτούνται",
+        "Απαιτείται"
+       ],
+       "answer": 2,
+       "why": "One thing, no person: απαιτείται άδεια."
+      },
+      {
+       "q": "___ δύο υπογραφές στην αίτηση.",
+       "en": "Two signatures are required on the application.",
+       "options": [
+        "Απαιτούνται",
+        "Απαιτείται",
+        "Απαιτούν"
+       ],
+       "answer": 0,
+       "why": "The verb agrees with the thing: δύο υπογραφές, απαιτούνται."
+      },
+      {
+       "q": "Το σχέδιο ___ ένα καφέ ανοιχτό σε όλους.",
+       "en": "The plan provides for a café open to everyone.",
+       "options": [
+        "προβλέπεται",
+        "προβλέπει",
+        "προβλέπονται"
+       ],
+       "answer": 1,
+       "why": "The plan is the subject: το σχέδιο προβλέπει."
+      },
+      {
+       "q": "Η έκθεση ___ την ιστορία της πόλης.",
+       "en": "The exhibition brought out the history of the town.",
+       "options": [
+        "ανάδειξε",
+        "αναδείχθηκε",
+        "ανέδειξε"
+       ],
+       "answer": 2,
+       "why": "The inner ε takes the stress: ανέδειξε."
+      },
+      {
+       "q": "Ο στόχος του Δήμου είναι η ___ της πρόσβασης στο λιμάνι.",
+       "en": "The municipality's aim is better access to the harbour.",
+       "options": [
+        "βελτίωση",
+        "βελτιώνει",
+        "βελτιωμένη"
+       ],
+       "answer": 0,
+       "why": "After η, a noun: η βελτίωση."
+      },
+      {
+       "q": "Ποιος θα ___ ένα τόσο μεγάλο έργο;",
+       "en": "Who will carry out such a big project?",
+       "options": [
+        "υλοποίηση",
+        "υλοποιηθεί",
+        "υλοποιήσει"
+       ],
+       "answer": 2,
+       "why": "After θα, the active verb: θα υλοποιήσει."
+      },
+      {
+       "q": "Οι περιβαλλοντικές ___ του ξενοδοχείου δεν έχουν μελετηθεί.",
+       "en": "The environmental impact of the hotel hasn't been studied.",
+       "options": [
+        "επίπτωση",
+        "επιπτώσεις",
+        "επιπτώσεων"
+       ],
+       "answer": 1,
+       "why": "In Greek the impact is plural: οι επιπτώσεις."
+      },
+      {
+       "q": "Ο Δήμος θα δώσει χρήματα για την ___ της μουσικής στα σχολεία.",
+       "en": "The municipality will give money to support music in schools.",
+       "options": [
+        "ενίσχυση",
+        "ενισχύσει",
+        "ενισχυμένη"
+       ],
+       "answer": 0,
+       "why": "After την, a noun: η ενίσχυση."
+      },
+      {
+       "x": "Απαιτείται άδεια για κάθε αλλαγή στο κτίριο.",
+       "q": "Τι σημαίνει;",
+       "en": "What does it mean?",
+       "options": [
+        "Κάθε αλλαγή χρειάζεται άδεια.",
+        "Ο Δήμος θέλει να αλλάξει το κτίριο.",
+        "Κανείς δεν επιτρέπεται να μπει στο κτίριο."
+       ],
+       "optionsEn": [
+        "Every change needs a permit.",
+        "The municipality wants to change the building.",
+        "Nobody is allowed into the building."
+       ],
+       "answer": 0,
+       "why": "Απαιτείται: it is required."
+      },
+      {
+       "x": "Προβλέπω ότι η συνεδρίαση θα κρατήσει ως τα μεσάνυχτα.",
+       "q": "Τι λέει αυτός που μιλάει;",
+       "en": "What is the speaker saying?",
+       "options": [
+        "Ότι το πρόγραμμα της συνεδρίασης γράφει μεσάνυχτα.",
+        "Ότι πιστεύει πως η συνεδρίαση θα τελειώσει πολύ αργά.",
+        "Ότι η συνεδρίαση θα αρχίσει τα μεσάνυχτα."
+       ],
+       "optionsEn": [
+        "That the session's programme says midnight.",
+        "That he thinks the session will end very late.",
+        "That the session will begin at midnight."
+       ],
+       "answer": 1,
+       "why": "Προβλέπω ότι: I predict that."
+      },
+      {
+       "x": "Για να γίνει η ανάπλαση στο λιμάνι, απαιτούνται δύο χρόνια εργασιών.",
+       "q": "Πόσο θα κρατήσουν οι εργασίες;",
+       "en": "How long will the works last?",
+       "options": [
+        "δύο μήνες",
+        "δεν το ξέρουμε ακόμα",
+        "δύο χρόνια"
+       ],
+       "optionsEn": [
+        "two months",
+        "we don't know yet",
+        "two years"
+       ],
+       "answer": 2,
+       "why": "απαιτούνται δύο χρόνια: two years are needed."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Make it a noun",
+     "help": "Write the noun of the verb in brackets.",
+     "items": [
+      {
+       "q": "Ο Δήμος ζητά σχόλια για την ___ της περιοχής. (αναπλάθω)",
+       "x": "ανάπλαση",
+       "en": "The municipality is asking for comments on the redevelopment of the area.",
+       "why": "αναπλάθω, η ανάπλαση."
+      },
+      {
+       "q": "Η ___ του νέου κανονισμού αρχίζει τον Ιούνιο. (εφαρμόζω)",
+       "x": "εφαρμογή",
+       "en": "The new regulation comes into force in June.",
+       "why": "εφαρμόζω, η εφαρμογή."
+      },
+      {
+       "q": "Ζητάμε την ___ των όρων της μίσθωσης. (τηρώ)",
+       "x": "τήρηση",
+       "en": "We ask for the terms of the lease to be kept.",
+       "why": "τηρώ, η τήρηση."
+      },
+      {
+       "q": "Η ___ του σχεδίου θα κοστίσει πολλά. (υλοποιώ)",
+       "x": "υλοποίηση",
+       "en": "Carrying out the plan will cost a lot.",
+       "why": "υλοποιώ, η υλοποίηση."
+      },
+      {
+       "q": "Στόχος μας είναι η ___ του ιστορικού κέντρου. (αναδεικνύω)",
+       "x": "ανάδειξη",
+       "en": "Our aim is to show the historic centre to advantage.",
+       "why": "αναδεικνύω, η ανάδειξη."
+      },
+      {
+       "q": "Η ___ του δρόμου για το λιμάνι είναι απαραίτητη. (βελτιώνω)",
+       "x": "βελτίωση",
+       "en": "The road to the harbour must be improved.",
+       "why": "βελτιώνω, η βελτίωση."
+      },
+      {
+       "q": "Ο νέος σύλλογος έχει στόχο την ___ του τουρισμού τον χειμώνα. (προωθώ)",
+       "x": "προώθηση",
+       "en": "The new association aims to promote tourism in winter.",
+       "why": "προωθώ, η προώθηση."
+      },
+      {
+       "q": "Ζητάμε τη ___ της πρόσβασης όλων στη θάλασσα. (διασφαλίζω)",
+       "x": "διασφάλιση",
+       "en": "We ask for everyone's access to the sea to be safeguarded.",
+       "why": "διασφαλίζω, η διασφάλιση."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek, in the style of a notice where the English is formal.",
+     "items": [
+      {
+       "en": "A permit is required.",
+       "x": "Απαιτείται άδεια.",
+       "alts": [
+        "Απαιτείται μια άδεια.",
+        "Χρειάζεται άδεια."
+       ],
+       "why": "One thing, no person: απαιτείται."
+      },
+      {
+       "en": "Two documents are required.",
+       "x": "Απαιτούνται δύο έγγραφα.",
+       "alts": [
+        "Απαιτούνται 2 έγγραφα.",
+        "Χρειάζονται δύο έγγραφα.",
+        "Χρειάζονται 2 έγγραφα."
+       ],
+       "why": "Two things: απαιτούνται."
+      },
+      {
+       "en": "The plan provides for a café on the ground floor.",
+       "x": "Το σχέδιο προβλέπει ένα καφέ στο ισόγειο.",
+       "alts": [
+        "Το σχέδιο προβλέπει καφέ στο ισόγειο.",
+        "Στο ισόγειο το σχέδιο προβλέπει ένα καφέ.",
+        "Στο ισόγειο το σχέδιο προβλέπει καφέ.",
+        "Το σχέδιο προβλέπει στο ισόγειο ένα καφέ."
+       ]
+      },
+      {
+       "en": "A deadline of thirty days is set.",
+       "x": "Ορίζεται προθεσμία τριάντα ημερών.",
+       "alts": [
+        "Ορίζεται προθεσμία 30 ημερών.",
+        "Ορίζεται προθεσμία τριάντα (30) ημερών."
+       ]
+      },
+      {
+       "en": "Parking is not allowed in front of the warehouse.",
+       "x": "Δεν επιτρέπεται η στάθμευση μπροστά στην αποθήκη.",
+       "alts": [
+        "Απαγορεύεται η στάθμευση μπροστά στην αποθήκη.",
+        "Μπροστά στην αποθήκη δεν επιτρέπεται η στάθμευση.",
+        "Μπροστά στην αποθήκη απαγορεύεται η στάθμευση.",
+        "Δεν επιτρέπεται στάθμευση μπροστά στην αποθήκη.",
+        "Απαγορεύεται στάθμευση μπροστά στην αποθήκη."
+       ]
+      },
+      {
+       "en": "The exhibition brought out the history of the harbour.",
+       "x": "Η έκθεση ανέδειξε την ιστορία του λιμανιού.",
+       "why": "ανέδειξε: the inner ε takes the stress."
+      },
+      {
+       "en": "We must make sure that the rules are kept.",
+       "x": "Πρέπει να διασφαλίσουμε την τήρηση των κανόνων.",
+       "alts": [
+        "Πρέπει να διασφαλίσουμε ότι τηρούνται οι κανόνες.",
+        "Πρέπει να διασφαλίσουμε ότι θα τηρηθούν οι κανόνες.",
+        "Πρέπει να διασφαλίσουμε πως τηρούνται οι κανόνες."
+       ]
+      },
+      {
+       "en": "What will the environmental impact be?",
+       "x": "Ποιες θα είναι οι περιβαλλοντικές επιπτώσεις;",
+       "alts": [
+        "Ποιες θα είναι οι επιπτώσεις στο περιβάλλον;"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Use of Greek: words from one root",
+     "help": "Pick the word that fits. All four come from one root.",
+     "items": [
+      {
+       "q": "Το σχέδιο στοχεύει στην ___ του λιμανιού.",
+       "en": "The plan aims to show the harbour to advantage.",
+       "options": [
+        "απόδειξη",
+        "επίδειξη",
+        "ανάδειξη",
+        "υπόδειξη"
+       ],
+       "answer": 2,
+       "why": "η ανάδειξη: showing to advantage."
+      },
+      {
+       "q": "Κρατήστε την ___ του φαρμακείου για την ασφάλεια.",
+       "en": "Keep the chemist's receipt for the insurance.",
+       "options": [
+        "απόδειξη",
+        "ανάδειξη",
+        "υπόδειξη",
+        "επίδειξη"
+       ],
+       "answer": 0,
+       "why": "η απόδειξη: receipt; proof."
+      },
+      {
+       "q": "Ο Φοίβος δεν παίζει για ___. Παίζει γιατί του αρέσει.",
+       "en": "Phoivos doesn't play to show off. He plays because he likes it.",
+       "options": [
+        "ανάδειξη",
+        "υπόδειξη",
+        "απόδειξη",
+        "επίδειξη"
+       ],
+       "answer": 3,
+       "why": "για επίδειξη: for show."
+      },
+      {
+       "q": "Το σχέδιο είναι καλό, αλλά ποιος θα το ___;",
+       "en": "The plan is good, but who will carry it out?",
+       "options": [
+        "υλικό",
+        "υλοποιήσει",
+        "υλοποίηση",
+        "υλικός"
+       ],
+       "answer": 1,
+       "why": "After θα: υλοποιήσει."
+      },
+      {
+       "q": "Η ___ του έργου θα αρχίσει την άνοιξη.",
+       "en": "Work on the project will begin in spring.",
+       "options": [
+        "υλικός",
+        "υλικό",
+        "υλοποιήσει",
+        "υλοποίηση"
+       ],
+       "answer": 3,
+       "why": "η υλοποίηση: carrying out."
+      },
+      {
+       "q": "Η πέτρα του νησιού είναι το βασικό ___ του κτιρίου.",
+       "en": "The island's stone is the main material of the building.",
+       "options": [
+        "υλικό",
+        "υλοποίηση",
+        "υλικός",
+        "υλοποιήσει"
+       ],
+       "answer": 0,
+       "why": "το υλικό: material."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Editing: Kleio's draft memorandum",
+     "help": "Kleio's first draft of the residents' memorandum to the municipality. One mistake in each line: put it right.",
+     "items": [
+      {
+       "bad": "Εμείς, οι κάτοικοι του λιμανιού, θα υποβάλλουμε αύριο το υπόμνημά μας στο Δημαρχείο.",
+       "x": "Εμείς, οι κάτοικοι του λιμανιού, θα υποβάλουμε αύριο το υπόμνημά μας στο Δημαρχείο.",
+       "alts": [
+        "Εμείς, οι κάτοικοι του λιμανιού, θα υποβάλουμε το υπόμνημά μας αύριο στο Δημαρχείο."
+       ],
+       "en": "We, the residents of the harbour, will submit our memorandum at the town hall tomorrow.",
+       "why": "One act in the future: θα υποβάλουμε, one λ."
+      },
+      {
+       "bad": "Ζητάμε την αναβολή της υλοποίησης της ανάπλασης της αποθήκης του λιμανιού.",
+       "x": "Ζητάμε να αναβληθεί η ανάπλαση της αποθήκης του λιμανιού.",
+       "alts": [
+        "Ζητάμε να αναβληθεί η ανάπλαση της αποθήκης στο λιμάνι.",
+        "Ζητάμε την αναβολή της ανάπλασης της αποθήκης στο λιμάνι."
+       ],
+       "en": "We ask for the redevelopment of the harbour warehouse to be postponed.",
+       "why": "Four genitives in a row: break the chain with a verb, να αναβληθεί."
+      },
+      {
+       "bad": "Κατά τη διάρκεια το πρώτου σταδίου κανείς δεν ρώτησε τους κατοίκους.",
+       "x": "Κατά τη διάρκεια του πρώτου σταδίου κανείς δεν ρώτησε τους κατοίκους.",
+       "alts": [
+        "Κατά τη διάρκεια του πρώτου σταδίου, κανείς δεν ρώτησε τους κατοίκους.",
+        "Κατά τη διάρκεια του πρώτου σταδίου κανένας δεν ρώτησε τους κατοίκους."
+       ],
+       "en": "During the first stage nobody asked the residents.",
+       "why": "The genitive article: του πρώτου σταδίου."
+      },
+      {
+       "bad": "Για τριάντα χρόνια ο Δήμος έκανε τα τυφλά μάτια στις ζημιές του κτιρίου.",
+       "x": "Για τριάντα χρόνια ο Δήμος έκανε τα στραβά μάτια στις ζημιές του κτιρίου.",
+       "en": "For thirty years the municipality turned a blind eye to the damage to the building.",
+       "why": "The idiom is κάνω τα στραβά μάτια."
+      },
+      {
+       "bad": "Στο τω μεταξύ, ένα μέρος της στέγης έπεσε τον Νοέμβριο.",
+       "x": "Εν τω μεταξύ, ένα μέρος της στέγης έπεσε τον Νοέμβριο.",
+       "alts": [
+        "Στο μεταξύ, ένα μέρος της στέγης έπεσε τον Νοέμβριο.",
+        "Εν τω μεταξύ ένα μέρος της στέγης έπεσε τον Νοέμβριο.",
+        "Στο μεταξύ ένα μέρος της στέγης έπεσε τον Νοέμβριο."
+       ],
+       "en": "In the meantime, part of the roof fell in in November.",
+       "why": "The fixed phrase is εν τω μεταξύ, or στο μεταξύ."
+      },
+      {
+       "bad": "Από τη θύελλα προκαλέστηκαν μεγάλες ζημιές στους τοίχους και στα δοκάρια.",
+       "x": "Από τη θύελλα προκλήθηκαν μεγάλες ζημιές στους τοίχους και στα δοκάρια.",
+       "en": "The storm caused great damage to the walls and the beams.",
+       "why": "προκαλώ, προκλήθηκαν."
+      },
+      {
+       "bad": "Το κτίριο είναι επικίνδυνο λόγω την κακή συντήρηση.",
+       "x": "Το κτίριο είναι επικίνδυνο λόγω της κακής συντήρησης.",
+       "alts": [
+        "Το κτίριο είναι επικίνδυνο εξαιτίας της κακής συντήρησης."
+       ],
+       "en": "The building is dangerous because of poor upkeep.",
+       "why": "λόγω takes the genitive: λόγω της κακής συντήρησης."
+      },
+      {
+       "bad": "Η έκθεση του μουσείου ανάδειξε την ιστορία του κτιρίου.",
+       "x": "Η έκθεση του μουσείου ανέδειξε την ιστορία του κτιρίου.",
+       "en": "The museum's exhibition brought out the history of the building.",
+       "why": "The inner ε takes the stress: ανέδειξε."
+      },
+      {
+       "bad": "Η αποθήκη πρέπει να μείνει ανοιχτή στους κατοίκους και στους δημότες που έρχονται κάθε καλοκαίρι με τα πλοία.",
+       "x": "Η αποθήκη πρέπει να μείνει ανοιχτή στους κατοίκους και στους επισκέπτες που έρχονται κάθε καλοκαίρι με τα πλοία.",
+       "alts": [
+        "Η αποθήκη πρέπει να μείνει ανοιχτή στους κατοίκους και στους τουρίστες που έρχονται κάθε καλοκαίρι με τα πλοία."
+       ],
+       "en": "The warehouse must stay open to the residents and to the visitors who come on the ships every summer.",
+       "why": "A visitor is ο επισκέπτης; ο δημότης is registered in the municipality."
+      },
+      {
+       "bad": "Θα σας παρακαλούμε να μας ενημερώσετε για τα επόμενα στάδια της διαδικασίας.",
+       "x": "Θα σας παρακαλούσαμε να μας ενημερώσετε για τα επόμενα στάδια της διαδικασίας.",
+       "alts": [
+        "Σας παρακαλούμε να μας ενημερώσετε για τα επόμενα στάδια της διαδικασίας."
+       ],
+       "en": "We would be grateful if you would inform us of the next stages of the procedure.",
+       "why": "A polite request: θα σας παρακαλούσαμε να."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences in the style of a notice about a plan for a street or square you know: what is provided for and what is required. Then say the same in one plain sentence.",
+       "checks": [
+        {
+         "label": "what is provided for: προβλέπεται",
+         "type": "contains",
+         "any": [
+          "προβλέπεται",
+          "προβλέπονται",
+          "προβλέπει",
+          "Προβλέπεται",
+          "Προβλέπονται"
+         ]
+        },
+        {
+         "label": "what is required or allowed: απαιτείται, επιτρέπεται",
+         "type": "contains",
+         "any": [
+          "απαιτείται",
+          "απαιτούνται",
+          "επιτρέπεται",
+          "ορίζεται",
+          "Απαιτείται",
+          "Απαιτούνται",
+          "Επιτρέπεται",
+          "Ορίζεται",
+          "απαγορεύεται",
+          "Απαγορεύεται"
+         ]
+        },
+        {
+         "label": "a noun of the nominal style: η ανάπλαση, η βελτίωση",
+         "type": "contains",
+         "any": [
+          "ανάπλαση",
+          "βελτίωση",
+          "υλοποίηση",
+          "ανάδειξη",
+          "ενίσχυση",
+          "διασφάλιση",
+          "προώθηση",
+          "εφαρμογή",
+          "τήρηση"
+         ]
+        }
+       ],
+       "model": "Προβλέπεται η ανάπλαση της πλατείας της γειτονιάς μας και η βελτίωση της πρόσβασης για τα καροτσάκια. Απαιτείται άδεια για κάθε τραπέζι έξω από τα καφέ, και δεν επιτρέπεται η στάθμευση γύρω από την πλατεία. Με απλά λόγια: ο δήμος θα φτιάξει την πλατεία, και τα αυτοκίνητα θα φύγουν."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-17-l3",
+   "title": "Reshelving the archive",
+   "canDo": "talk about reorganising an archive or a store: counting, labelling, finding what was in the wrong place",
+   "intro": "Words for reorganising an archive: the inventory, labels, things in the wrong box and finding them again. Also the formal words of an archive's notice, such as εκ νέου and λανθασμένος.",
+   "words": [
+    {
+     "x": "η αναδιοργάνωση",
+     "en": "reorganisation"
+    },
+    {
+     "x": "αναδιοργανώνω (αναδιοργάνωσα)",
+     "en": "I reorganise"
+    },
+    {
+     "x": "η απογραφή",
+     "en": "inventory; census"
+    },
+    {
+     "x": "απογράφω (απογράφηκε)",
+     "en": "I list, take an inventory of"
+    },
+    {
+     "x": "η ετικέτα",
+     "en": "label"
+    },
+    {
+     "x": "η σήμανση",
+     "en": "labelling, signage"
+    },
+    {
+     "x": "σχολαστικός, σχολαστική, σχολαστικό",
+     "en": "meticulous, painstaking"
+    },
+    {
+     "x": "η τοποθέτηση",
+     "en": "placing; position, statement (of a view)"
+    },
+    {
+     "x": "η διάταξη",
+     "en": "arrangement, layout; provision (of a law)"
+    },
+    {
+     "x": "η μετατόπιση",
+     "en": "shift, moving"
+    },
+    {
+     "x": "η ανεύρεση",
+     "en": "finding (again), recovery"
+    },
+    {
+     "x": "ο εντοπισμός",
+     "en": "locating, tracing"
+    },
+    {
+     "x": "λανθασμένος, λανθασμένη, λανθασμένο",
+     "en": "wrong, mistaken"
+    },
+    {
+     "x": "εκ νέου",
+     "en": "anew, again (formal)"
+    },
+    {
+     "x": "θεσμικός, θεσμική, θεσμικό",
+     "en": "institutional"
+    },
+    {
+     "x": "το ψήφισμα (του ψηφίσματος)",
+     "en": "resolution (voted)"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "An archive being reorganised"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>η αναδιοργάνωση</i>: reorganisation; <i>αναδιοργανώνω</i>: I reorganise",
+      "<i>η απογραφή</i>: an inventory, item by item; also a census of people. <i>απογράφω</i> is mostly passive: <i>Απογράφηκαν όλα τα κουτιά.</i> All the boxes were listed.",
+      "<i>η ετικέτα</i>: a label; <i>η σήμανση</i>: the labelling of a store, or the signs in a building or on a road",
+      "<i>η τοποθέτηση</i>: putting something in its place; at a meeting, a statement of your view: <i>Η τοποθέτησή μου είναι σαφής.</i>",
+      "<i>η διάταξη</i>: the arrangement or layout of rooms and shelves; in a law or a contract, a provision; <i>η ημερήσια διάταξη</i> is the agenda",
+      "<i>η μετατόπιση</i>: moving something to another place: <i>η μετατόπιση των ραφιών</i>",
+      "<i>η ανεύρεση</i>: finding again what was lost; <i>ο εντοπισμός</i>: tracing where something is",
+      "<i>σχολαστικός</i>: meticulous; <i>σχολαστικά</i>: meticulously",
+      "<i>θεσμικός</i>: to do with an institution: <i>ο θεσμικός ρόλος του μουσείου</i>, the museum's role as an institution",
+      "<i>το ψήφισμα</i>: a resolution voted by a council or a meeting"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Wrong, again: formal words"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>λανθασμένος</i>: wrong, mistaken; formal, and it changes like any adjective: <i>σε λανθασμένο κουτί, μια λανθασμένη ετικέτα</i>. In speech people say <i>λάθος</i>, which never changes: <i>σε λάθος κουτί, σε λάθος ράφι</i>.",
+      "<i>εκ νέου</i>: again, anew; formal and fixed: <i>Θα γίνει εκ νέου απογραφή.</i> In speech: <i>ξανά</i>.",
+      "<i>κατά λάθος</i>: by mistake"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "An archive's notice"
+    },
+    {
+     "t": "p",
+     "html": "Archives and museums write their notices in the passive, with formal verbs such as <i>παραμένω</i> (I remain): <i>Το αρχείο θα παραμείνει κλειστό κατά τη διάρκεια της αναδιοργάνωσης.</i> The archive will remain closed during the reorganisation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Notice",
+      "English"
+     ],
+     "rows": [
+      [
+       "Θα γίνει εκ νέου απογραφή όλου του υλικού.",
+       "A new inventory of all the material will be made."
+      ],
+      [
+       "Τα τεκμήρια σε λανθασμένο κουτί θα τοποθετηθούν στη σωστή θέση.",
+       "Items in the wrong box will be put in the right place."
+      ],
+      [
+       "Η σήμανση των ραφιών θα αλλάξει.",
+       "The labelling of the shelves will change."
+      ],
+      [
+       "Οι ερευνητές θα εξυπηρετούνται μόνο μετά από ραντεβού.",
+       "Researchers will be seen by appointment only."
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Η αναδιοργάνωση της αποθήκης θα διαρκέσει δύο μήνες.",
+       "en": "The reorganisation of the store will take two months."
+      },
+      {
+       "x": "Αναδιοργανώσαμε όλη τη βιβλιοθήκη μέσα σε έναν χειμώνα.",
+       "en": "We reorganised the whole library in one winter."
+      },
+      {
+       "x": "Το πρόγραμμα απαιτεί πλήρη απογραφή του υλικού.",
+       "en": "The programme requires a full inventory of the material."
+      },
+      {
+       "x": "Κάθε κουτί έχει μια ετικέτα με έναν αριθμό και μια χρονιά.",
+       "en": "Every box has a label with a number and a year."
+      },
+      {
+       "x": "Η κυρία Ευτέρπη είναι πολύ σχολαστική με τα χαρτιά.",
+       "en": "Mrs Euterpi is very meticulous with papers."
+      },
+      {
+       "x": "Το γράμμα βρέθηκε σε λανθασμένο φάκελο.",
+       "en": "The letter was found in the wrong folder."
+      },
+      {
+       "x": "Η ανεύρεση ενός χαμένου εγγράφου είναι μεγάλη χαρά για έναν αρχειονόμο.",
+       "en": "Finding a lost document again is a great joy for an archivist."
+      },
+      {
+       "x": "Ο εντοπισμός του φακέλου πήρε τρεις μέρες.",
+       "en": "Tracing the folder took three days."
+      },
+      {
+       "x": "Η διάταξη των ραφιών θα αλλάξει για να χωρέσει το πιάνο.",
+       "en": "The layout of the shelves will change to make room for the piano."
+      },
+      {
+       "x": "Το συμβούλιο δημοσίευσε ένα ψήφισμα για το λιμάνι.",
+       "en": "The council published a resolution on the harbour."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Θα γίνει εκ νέα απογραφή</i> is wrong: <i>Θα γίνει εκ νέου απογραφή</i>.<br><i>Βρέθηκε σε λάθη κουτί</i> is wrong: <i>Βρέθηκε σε λάθος κουτί</i>."
+    }
+   ],
+   "rules": [
+    "λανθασμένος is formal and changes: σε λανθασμένο κουτί; in speech λάθος never changes: σε λάθος κουτί",
+    "εκ νέου, again (formal), is fixed; in speech ξανά",
+    "η τοποθέτηση: putting in place; at a meeting, a statement of your view",
+    "η διάταξη: a layout; a provision of a law; η ημερήσια διάταξη: the agenda"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "In the archive",
+     "help": "Match each word to its meaning.",
+     "items": [
+      {
+       "x": "η αναδιοργάνωση",
+       "en": "reorganisation"
+      },
+      {
+       "x": "η απογραφή",
+       "en": "inventory"
+      },
+      {
+       "x": "η ετικέτα",
+       "en": "label"
+      },
+      {
+       "x": "η σήμανση",
+       "en": "signage"
+      },
+      {
+       "x": "η μετατόπιση",
+       "en": "moving, shift"
+      },
+      {
+       "x": "η ανεύρεση",
+       "en": "finding again"
+      },
+      {
+       "x": "ο εντοπισμός",
+       "en": "tracing, locating"
+      },
+      {
+       "x": "το ψήφισμα",
+       "en": "resolution"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Which word?",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "Η ___ του χαμένου φακέλου ήταν μεγάλη έκπληξη για όλους.",
+       "en": "Finding the lost folder again was a big surprise for everyone.",
+       "options": [
+        "απογραφή",
+        "ανεύρεση",
+        "σήμανση"
+       ],
+       "answer": 1,
+       "why": "η ανεύρεση: finding again."
+      },
+      {
+       "q": "Η κυρία Ευτέρπη ελέγχει κάθε φύλλο δύο φορές. Είναι πολύ ___.",
+       "en": "Mrs Euterpi checks every sheet twice. She is very meticulous.",
+       "options": [
+        "λανθασμένη",
+        "θεσμική",
+        "σχολαστική"
+       ],
+       "answer": 2,
+       "why": "σχολαστικός: meticulous."
+      },
+      {
+       "q": "Το ___ του δημοτικού συμβουλίου ζητάει να μείνει η αποθήκη ανοιχτή.",
+       "en": "The town council's resolution asks for the warehouse to stay open.",
+       "options": [
+        "ψήφισμα",
+        "πλαίσιο",
+        "στάδιο"
+       ],
+       "answer": 0,
+       "why": "το ψήφισμα: a resolution of a council."
+      },
+      {
+       "q": "Στη συνεδρίαση η ___ της Κλειώς ήταν σύντομη και σαφής.",
+       "en": "At the session Kleio's statement was short and clear.",
+       "options": [
+        "μετατόπιση",
+        "τοποθέτηση",
+        "απογραφή"
+       ],
+       "answer": 1,
+       "why": "η τοποθέτηση at a meeting: a statement of your view."
+      },
+      {
+       "q": "Οι υπάλληλοι μετρούν και γράφουν σε μια λίστα όλα τα βιβλία του βιβλιοπωλείου. Κάνουν ___.",
+       "en": "The staff are counting all the books in the bookshop and writing them on a list. They're doing an inventory.",
+       "options": [
+        "απογραφή",
+        "σήμανση",
+        "ανεύρεση"
+       ],
+       "answer": 0,
+       "why": "η απογραφή: counting and listing every item."
+      },
+      {
+       "q": "Για να χωρέσει το πιάνο, άλλαξε όλη η ___ της αποθήκης.",
+       "en": "To make room for the piano, the whole layout of the store changed.",
+       "options": [
+        "ετικέτα",
+        "ανεύρεση",
+        "διάταξη"
+       ],
+       "answer": 2,
+       "why": "η διάταξη: the layout of a place."
+      },
+      {
+       "q": "Η πρώτη απογραφή είχε λάθη, γι' αυτό θα γίνει ___.",
+       "en": "The first inventory had mistakes, so it will be done again.",
+       "options": [
+        "εκ νέου",
+        "κατά λάθος",
+        "εκ των υστέρων"
+       ],
+       "answer": 0,
+       "why": "εκ νέου: again, anew."
+      },
+      {
+       "q": "Ένα κουτί με γράμματα του 19ου αιώνα βρέθηκε σε ___ ράφι, ανάμεσα σε κουτιά με λογαριασμούς του 20ού.",
+       "en": "A box of nineteenth century letters was found on the wrong shelf, among boxes of twentieth century bills.",
+       "options": [
+        "θεσμικό",
+        "λανθασμένο",
+        "σχολαστικό"
+       ],
+       "answer": 1,
+       "why": "λανθασμένος: wrong."
+      },
+      {
+       "x": "Το αρχείο θα παραμείνει κλειστό κατά τη διάρκεια της αναδιοργάνωσης.",
+       "q": "Τι λέει η ανακοίνωση;",
+       "en": "What does the notice say?",
+       "options": [
+        "Το αρχείο κλείνει για πάντα.",
+        "Όσο αλλάζει η οργάνωση του αρχείου, δεν θα είναι ανοιχτό.",
+        "Το αρχείο θα ανοίγει μόνο τα πρωινά."
+       ],
+       "optionsEn": [
+        "The archive is closing for good.",
+        "While the archive is being reorganised, it won't be open.",
+        "The archive will open only in the mornings."
+       ],
+       "answer": 1,
+       "why": "θα παραμείνει κλειστό: will stay closed."
+      },
+      {
+       "x": "Ο εντοπισμός του χαμένου φακέλου πήρε τρεις μέρες.",
+       "q": "Τι πήρε τρεις μέρες;",
+       "en": "What took three days?",
+       "options": [
+        "να βρουν πού ήταν ο φάκελος",
+        "να γράψουν τον φάκελο",
+        "να στείλουν τον φάκελο"
+       ],
+       "optionsEn": [
+        "finding out where the folder was",
+        "writing the folder",
+        "sending the folder"
+       ],
+       "answer": 0,
+       "why": "ο εντοπισμός: locating, tracing."
+      },
+      {
+       "x": "Η σήμανση στο υπόγειο του μουσείου είναι παλιά και δεν διαβάζεται.",
+       "q": "Ποιο είναι το πρόβλημα στο υπόγειο;",
+       "en": "What is the problem in the basement?",
+       "options": [
+        "Είναι πολύ σκοτεινό.",
+        "Δεν έχει χώρο για καινούργια κουτιά.",
+        "Οι πινακίδες και οι ετικέτες δεν διαβάζονται."
+       ],
+       "optionsEn": [
+        "It's very dark.",
+        "There's no room for new boxes.",
+        "The signs and labels can't be read."
+       ],
+       "answer": 2,
+       "why": "η σήμανση: the signs and labels of a place."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "The archive will remain closed for two months.",
+       "x": "Το αρχείο θα παραμείνει κλειστό για δύο μήνες.",
+       "alts": [
+        "Το αρχείο θα παραμείνει κλειστό δύο μήνες.",
+        "Το αρχείο θα μείνει κλειστό για δύο μήνες.",
+        "Το αρχείο θα μείνει κλειστό δύο μήνες.",
+        "Για δύο μήνες το αρχείο θα παραμείνει κλειστό.",
+        "Για δύο μήνες το αρχείο θα μείνει κλειστό."
+       ]
+      },
+      {
+       "en": "Every box needs a new label.",
+       "x": "Κάθε κουτί χρειάζεται καινούργια ετικέτα.",
+       "alts": [
+        "Κάθε κουτί χρειάζεται μια καινούργια ετικέτα.",
+        "Κάθε κουτί χρειάζεται νέα ετικέτα.",
+        "Κάθε κουτί χρειάζεται μια νέα ετικέτα.",
+        "Κάθε κουτί χρειάζεται καινούρια ετικέτα.",
+        "Κάθε κουτί χρειάζεται μια καινούρια ετικέτα."
+       ]
+      },
+      {
+       "en": "The letter was in the wrong box.",
+       "x": "Το γράμμα ήταν σε λάθος κουτί.",
+       "alts": [
+        "Το γράμμα ήταν σε λανθασμένο κουτί.",
+        "Το γράμμα βρισκόταν σε λάθος κουτί.",
+        "Το γράμμα βρισκόταν σε λανθασμένο κουτί.",
+        "Η επιστολή ήταν σε λάθος κουτί.",
+        "Η επιστολή ήταν σε λανθασμένο κουτί."
+       ],
+       "why": "In speech λάθος never changes: σε λάθος κουτί."
+      },
+      {
+       "en": "Mrs Euterpi is very meticulous.",
+       "x": "Η κυρία Ευτέρπη είναι πολύ σχολαστική."
+      },
+      {
+       "en": "We will do the inventory again. (formal)",
+       "x": "Θα κάνουμε εκ νέου την απογραφή.",
+       "alts": [
+        "Θα κάνουμε την απογραφή εκ νέου.",
+        "Η απογραφή θα γίνει εκ νέου.",
+        "Θα γίνει εκ νέου απογραφή."
+       ],
+       "why": "Again, formal: εκ νέου."
+      },
+      {
+       "en": "The reorganisation of the archive will take two months.",
+       "x": "Η αναδιοργάνωση του αρχείου θα διαρκέσει δύο μήνες.",
+       "alts": [
+        "Η αναδιοργάνωση του αρχείου θα κρατήσει δύο μήνες.",
+        "Η αναδιοργάνωση του αρχείου θα πάρει δύο μήνες."
+       ]
+      },
+      {
+       "en": "My position is clear.",
+       "x": "Η τοποθέτησή μου είναι σαφής.",
+       "alts": [
+        "Η θέση μου είναι σαφής.",
+        "Η τοποθέτησή μου είναι ξεκάθαρη.",
+        "Η θέση μου είναι ξεκάθαρη."
+       ],
+       "why": "τοποθέτηση + μου: a second accent, η τοποθέτησή μου."
+      },
+      {
+       "en": "The council's resolution was published yesterday.",
+       "x": "Το ψήφισμα του συμβουλίου δημοσιεύτηκε χτες.",
+       "alts": [
+        "Το ψήφισμα του συμβουλίου δημοσιεύθηκε χτες.",
+        "Το ψήφισμα του συμβουλίου δημοσιεύτηκε χθες.",
+        "Το ψήφισμα του συμβουλίου δημοσιεύθηκε χθες.",
+        "Χτες δημοσιεύτηκε το ψήφισμα του συμβουλίου.",
+        "Χθες δημοσιεύτηκε το ψήφισμα του συμβουλίου.",
+        "Το ψήφισμα του δημοτικού συμβουλίου δημοσιεύτηκε χτες."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Use of Greek: the box",
+     "help": "Mrs Euterpi's note to the museum's volunteers. Fill each gap from the box; use each once, and five are left over. The box: αναδιοργάνωση, ετικέτες, απογραφή, σχολαστικά, λανθασμένο, εκ νέου, τοποθέτηση, εντοπισμός, προβλέπεται, απαιτείται, υλοποίηση, πλαίσιο.",
+     "items": [
+      {
+       "q": "Αγαπητοί φίλοι, το μουσείο αποφάσισε την ___ της αποθήκης: θα αλλάξουν τα ράφια, οι θέσεις και η σειρά των κουτιών.",
+       "x": "αναδιοργάνωση",
+       "en": "Dear friends, the museum has decided to reorganise the store: the shelves, the places and the order of the boxes will change.",
+       "why": "Changing shelves, places and order: η αναδιοργάνωση."
+      },
+      {
+       "q": "Πρώτα θα κάνουμε ___: θα μετρήσουμε και θα γράψουμε κάθε τεκμήριο σε έναν κατάλογο.",
+       "x": "απογραφή",
+       "en": "First we'll do an inventory: we'll count every item and write it in a catalogue.",
+       "why": "Counting and listing: η απογραφή."
+      },
+      {
+       "q": "Σε καινούργιες ___ θα γράφουμε τον αριθμό και το περιεχόμενο κάθε κουτιού.",
+       "x": "ετικέτες",
+       "en": "On new labels we'll write the number and the contents of each box.",
+       "why": "οι ετικέτες: labels."
+      },
+      {
+       "q": "Παρακαλώ, δουλεύετε αργά και ___: ένα φύλλο που χάνεται δεν βρίσκεται ποτέ.",
+       "x": "σχολαστικά",
+       "en": "Please work slowly and meticulously: a sheet that gets lost is never found.",
+       "why": "How you work: σχολαστικά."
+      },
+      {
+       "q": "Αν βρείτε ένα χαρτί σε ___ κουτί, μην το μετακινήσετε. Γράψτε το στο τετράδιο.",
+       "x": "λανθασμένο",
+       "en": "If you find a paper in the wrong box, don't move it. Write it in the notebook.",
+       "why": "In the wrong box: σε λανθασμένο κουτί."
+      },
+      {
+       "q": "Η παλιά απογραφή έγινε πριν από τριάντα χρόνια και έχει πολλά λάθη. Γι' αυτό θα γίνει ___.",
+       "x": "εκ νέου",
+       "en": "The old inventory was done thirty years ago and has a lot of mistakes. So it will be done again.",
+       "why": "Again, formal: εκ νέου."
+      },
+      {
+       "q": "Για να μπείτε στην αποθήκη, ___ η κάρτα του μουσείου. Γάντια θα βρείτε στην πόρτα. Σας ευχαριστώ από καρδιάς, Ευτέρπη Ραφαήλ",
+       "x": "απαιτείται",
+       "en": "To enter the store, the museum card is required. You'll find gloves at the door. Thank you with all my heart, Euterpi Rafail",
+       "why": "It is required: απαιτείται."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line: put it right.",
+     "items": [
+      {
+       "bad": "Δεν έχει έρθει κιόλας ο Φοίβος.",
+       "x": "Δεν έχει έρθει ακόμα ο Φοίβος.",
+       "alts": [
+        "Ο Φοίβος δεν έχει έρθει ακόμα.",
+        "Δεν έχει έρθει ακόμη ο Φοίβος.",
+        "Ο Φοίβος δεν έχει έρθει ακόμη.",
+        "Δεν ήρθε ακόμα ο Φοίβος.",
+        "Ο Φοίβος δεν ήρθε ακόμα."
+       ],
+       "en": "Phoivos hasn't come yet.",
+       "why": "After a negative, ακόμα: κιόλας means already."
+      },
+      {
+       "bad": "Στο καρναβάλι ο γείτονάς μου ντύθηκε σαν πειρατή.",
+       "x": "Στο καρναβάλι ο γείτονάς μου ντύθηκε πειρατής.",
+       "alts": [
+        "Στο καρναβάλι ο γείτονάς μου ντύθηκε σαν πειρατής."
+       ],
+       "en": "At the carnival my neighbour dressed up as a pirate.",
+       "why": "ντύνομαι + the noun in the nominative: ντύθηκε πειρατής."
+      },
+      {
+       "bad": "Θα σας παρακαλώ να μου στείλετε τα σχέδια του κτιρίου.",
+       "x": "Θα σας παρακαλούσα να μου στείλετε τα σχέδια του κτιρίου.",
+       "alts": [
+        "Σας παρακαλώ να μου στείλετε τα σχέδια του κτιρίου."
+       ],
+       "en": "I would be grateful if you would send me the plans of the building.",
+       "why": "A polite request: θα σας παρακαλούσα να."
+      },
+      {
+       "bad": "Μετά τον έλεγχο διαπιστώστηκε ότι τα παράθυρα δεν κλείνουν καλά.",
+       "x": "Μετά τον έλεγχο διαπιστώθηκε ότι τα παράθυρα δεν κλείνουν καλά.",
+       "alts": [
+        "Μετά τον έλεγχο, διαπιστώθηκε ότι τα παράθυρα δεν κλείνουν καλά.",
+        "Μετά από τον έλεγχο διαπιστώθηκε ότι τα παράθυρα δεν κλείνουν καλά."
+       ],
+       "en": "After the inspection it was found that the windows don't close properly.",
+       "why": "διαπιστώνω, διαπιστώθηκε."
+      },
+      {
+       "bad": "Ο εκδοτικός οίκος προσλάβε δύο νέους μεταφραστές.",
+       "x": "Ο εκδοτικός οίκος προσέλαβε δύο νέους μεταφραστές.",
+       "alts": [
+        "Ο εκδοτικός οίκος προσέλαβε 2 νέους μεταφραστές."
+       ],
+       "en": "The publishing house took on two new translators.",
+       "why": "The inner ε takes the stress: προσέλαβε."
+      },
+      {
+       "bad": "Το πλοίο δεν έφυγε λόγω τον αέρα.",
+       "x": "Το πλοίο δεν έφυγε λόγω του αέρα.",
+       "alts": [
+        "Το πλοίο δεν έφυγε εξαιτίας του αέρα."
+       ],
+       "en": "The ship didn't leave because of the wind.",
+       "why": "λόγω takes the genitive: λόγω του αέρα."
+      },
+      {
+       "bad": "Από το μπαλκόνι είδαμε έναν υπέροχο ηλιοβασίλεμα.",
+       "x": "Από το μπαλκόνι είδαμε ένα υπέροχο ηλιοβασίλεμα.",
+       "en": "From the balcony we saw a wonderful sunset.",
+       "why": "A compound takes the gender of its last part: το βασίλεμα, το ηλιοβασίλεμα."
+      },
+      {
+       "bad": "Η αρχειονόμος, με η οποία μίλησα, μου έδωσε το κλειδί.",
+       "x": "Η αρχειονόμος, με την οποία μίλησα, μου έδωσε το κλειδί.",
+       "alts": [
+        "Η αρχειονόμος με την οποία μίλησα μου έδωσε το κλειδί."
+       ],
+       "en": "The archivist I spoke to gave me the key.",
+       "why": "After a preposition: με την οποία."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a time you tidied or reorganised something (a room, a cupboard, your books): what you found in the wrong place, and what you did with it.",
+       "checks": [
+        {
+         "label": "reorganised: αναδιοργάνωσα, τακτοποίησα",
+         "type": "regex",
+         "pattern": "\\b([αά]ν[αά]δ[ιίϊΐ][οό]ργ[αά]ν|τ[αά]κτ[οό]π[οό][ιίϊΐ]|[οό]ργ[αά]ν[ωώ][σς]|[αά]π[οό]γρ[αά]φ[ηή])",
+         "flags": "i"
+        },
+        {
+         "label": "in the wrong place: σε λάθος, λανθασμένο",
+         "type": "regex",
+         "pattern": "\\b(λ[αά]θ[οό][σς]|λ[αά]νθ[αά][σς]μ[εέ]ν)",
+         "flags": "i"
+        },
+        {
+         "label": "what you found: βρήκα",
+         "type": "contains",
+         "any": [
+          "βρήκα",
+          "βρέθηκε",
+          "βρήκαμε",
+          "ανεύρεση"
+         ]
+        }
+       ],
+       "model": "Πέρσι αναδιοργάνωσα τη βιβλιοθήκη του σπιτιού μου. Πρώτα έκανα μια απογραφή: είχα τριακόσια βιβλία, και πολλά ήταν σε λάθος ράφι. Ανάμεσα σε δύο λεξικά βρήκα ένα γράμμα της γιαγιάς μου, που το έψαχνα εδώ και χρόνια. Στο τέλος έβαλα ετικέτες σε όλα τα ράφια."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-17-story",
+   "title": "The language of offices",
+   "band": "B2",
+   "recap": "At the carnival Kleio and Markos talked behind their masks as they had not talked since school, and Phoivos now says εσύ to Sara. In Athens a librarian showed Sara a letter of 1985: the great-granddaughter gave the museum the diary together with its cut pages, so the pages are somewhere on Syros. The consultation on the Big Warehouse was put off in January until May. Sara has told only Kleio about the job offer in Athens.",
+   "cast": [
+    [
+     "Σάρα",
+     "Sara Hughes, 41, a translator from Bristol, putting Aikaterini's diary into English for the museum"
+    ],
+    [
+     "Κλειώ",
+     "Kleio Antoniou, 44, a lawyer, Sara's neighbour and friend; she speaks for the harbour residents"
+    ],
+    [
+     "κυρ Βασίλης",
+     "Captain Vasilis Logothetis, 72, retired; Sara rents the top floor of his house"
+    ],
+    [
+     "Φοίβος",
+     "Phoivos, 15, Kleio's son, who plays the piano"
+    ],
+    [
+     "Μάρκος",
+     "Markos Vitalis, 46, the architect of the hotel planned in the warehouse"
+    ],
+    [
+     "κυρία Ευτέρπη",
+     "Euterpi Rafail, 58, the museum's archivist"
+    ]
+   ],
+   "paras": [
+    [
+     {
+      "x": "Την Καθαρά Δευτέρα ο αέρας σήκωσε εκατοντάδες χαρταετούς πάνω από το λιμάνι.",
+      "en": "On Clean Monday the wind lifted hundreds of kites over the harbour."
+     },
+     {
+      "x": "Λίγες μέρες αργότερα, η Ερμούπολη ήταν ήσυχη, σαν να είχε κουραστεί από το καρναβάλι.",
+      "en": "A few days later Ermoupoli was quiet, as if it were tired after the carnival."
+     },
+     {
+      "x": "Ένα πρωί αναρτήθηκε στην πόρτα του Δημαρχείου μια ανακοίνωση δύο σελίδων.",
+      "en": "One morning a two-page notice was put up on the door of the town hall."
+     },
+     {
+      "x": "Ο Δήμος άνοιγε επίσημα τη δημόσια διαβούλευση για τη Μεγάλη Αποθήκη: η συνεδρίαση θα γινόταν στις 20 Μαΐου, και τα γραπτά σχόλια έπρεπε να υποβληθούν μέσα σε έναν μήνα.",
+      "en": "The municipality was formally opening the public consultation on the Big Warehouse: the session would be held on 20 May, and written comments had to be submitted within a month."
+     }
+    ],
+    [
+     {
+      "x": "Το βράδυ η Κλειώ τη διάβασε δυνατά στην κουζίνα της, με τον κυρ Βασίλη και τη Σάρα γύρω από το τραπέζι.",
+      "en": "In the evening Kleio read it aloud in her kitchen, with Mr Vasilis and Sara round the table."
+     },
+     {
+      "x": "Ακούστε: «Προβλέπεται η ανάπλαση του χώρου και η αξιοποίησή του μέσω μακροχρόνιας μίσθωσης, στο πλαίσιο της ενίσχυσης της τουριστικής ανάπτυξης της περιοχής.»",
+      "en": "Listen: \"Provision is made for the redevelopment of the site and its use by means of a long-term lease, as part of the strengthening of the tourist development of the area.\"",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Και τι σημαίνει αυτό, Κλειώ μου, στα ελληνικά;",
+      "en": "And what does that mean, my dear Kleio, in Greek?",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Σημαίνει ότι θα φτιάξουν την αποθήκη και θα τη νοικιάσουν για σαράντα χρόνια σε μια εταιρεία, για να γίνει ξενοδοχείο.",
+      "en": "It means they'll repair the warehouse and let it to a company for forty years, so that it becomes a hotel.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Κι εδώ: «Απαιτείται η υποβολή γραπτών σχολίων εντός τριάντα ημερών.» Δηλαδή, όποιος έχει κάτι να πει, ας το γράψει μέχρι τις 17 Απριλίου.",
+      "en": "And here: \"The submission of written comments within thirty days is required.\" In other words, anyone who has something to say should write it down by 17 April.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Ο κυρ Βασίλης κούνησε το κεφάλι του αργά.",
+      "en": "Mr Vasilis slowly shook his head."
+     },
+     {
+      "x": "Στη θάλασσα ήταν πιο απλά. Ο καπετάνιος έλεγε «Λύσε τους κάβους», και τους έλυνες.",
+      "en": "At sea it was simpler. The captain said \"Cast off\", and you cast off.",
+      "s": "κυρ Βασίλης"
+     },
+     {
+      "x": "Γι' αυτό τα γράφουν έτσι, κυρ Βασίλη. Για να μην τα καταλάβει κανείς.",
+      "en": "That's why they write them like that, Mr Vasilis. So that nobody understands them.",
+      "s": "Κλειώ"
+     }
+    ],
+    [
+     {
+      "x": "Όλη την εβδομάδα η Κλειώ έγραφε τα βράδια, μετά το γραφείο, το υπόμνημα των κατοίκων.",
+      "en": "All week Kleio wrote the residents' memorandum in the evenings, after the office."
+     },
+     {
+      "x": "Την Πέμπτη κάλεσε τη Σάρα στην κουζίνα και της έδωσε τρεις σελίδες.",
+      "en": "On Thursday she asked Sara into the kitchen and gave her three pages."
+     },
+     {
+      "x": "Εσύ είσαι η μεταφράστρια. Διάβασέ το και πες μου αν το καταλαβαίνει άνθρωπος.",
+      "en": "You're the translator. Read it and tell me if a human being can understand it.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Η Σάρα το διάβασε με ένα μολύβι στο χέρι. Στη δεύτερη σελίδα σταμάτησε και άρχισε να μετράει με τα δάχτυλα.",
+      "en": "Sara read it with a pencil in her hand. On the second page she stopped and began to count on her fingers."
+     },
+     {
+      "x": "«Ζητείται η διασφάλιση της τήρησης των όρων της σύμβασης μίσθωσης του κτιρίου.» Κλειώ, έχεις πέντε γενικές στη σειρά.",
+      "en": "\"The safeguarding of the observance of the terms of the lease contract of the building is requested.\" Kleio, you've got five genitives in a row.",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Πέντε; Ούτε ο Δήμος δεν έχει γράψει τέτοιο πράγμα.",
+      "en": "Five? Not even the municipality has written anything like that.",
+      "s": "Κλειώ"
+     },
+     {
+      "x": "Άρχισαν να γελάνε, και γελούσαν τόσο πολύ που ο Φοίβος βγήκε από το δωμάτιό του με τα ακουστικά στον λαιμό.",
+      "en": "They started laughing, and they laughed so much that Phoivos came out of his room with his headphones round his neck."
+     },
+     {
+      "x": "Τι έγινε; Γιατί κλαίτε;",
+      "en": "What happened? Why are you crying?",
+      "s": "Φοίβος"
+     },
+     {
+      "x": "Δεν κλαίμε, Φοίβο. Γελάμε με τις γενικές της μητέρας σου.",
+      "en": "We're not crying, Phoivos. We're laughing at your mother's genitives.",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Ο Φοίβος γύρισε στο δωμάτιό του κουνώντας το κεφάλι, σαν να ήταν εκείνος ο μεγάλος του σπιτιού.",
+      "en": "Phoivos went back to his room shaking his head, as if he were the grown-up of the house."
+     },
+     {
+      "x": "Μαζί ξανάγραψαν την πρόταση: «Ζητάμε να τηρηθούν οι όροι της μίσθωσης.» Επτά λέξεις αντί για δώδεκα.",
+      "en": "Together they rewrote the sentence: \"We ask for the terms of the lease to be kept.\" Seven words instead of twelve."
+     }
+    ],
+    [
+     {
+      "x": "Την Παρασκευή ο Μάρκος ήρθε από την Αθήνα.",
+      "en": "On Friday Markos came over from Athens."
+     },
+     {
+      "x": "Ο Δήμος του είχε ζητήσει να παρουσιάσει τα σχέδια του ξενοδοχείου στη συνεδρίαση, και εκείνος είχε δεχτεί.",
+      "en": "The municipality had asked him to present the plans of the hotel at the session, and he had agreed."
+     },
+     {
+      "x": "Συνάντησε τη Σάρα στην προκυμαία, μπροστά στη σκοτεινή αποθήκη.",
+      "en": "He met Sara on the waterfront, in front of the dark warehouse."
+     },
+     {
+      "x": "Θα τα παρουσιάσω τίμια. Τι κερδίζει η πόλη και τι χάνει.",
+      "en": "I'll present them honestly. What the town gains and what it loses.",
+      "s": "Μάρκος"
+     },
+     {
+      "x": "Το είπε χωρίς να την κοιτάζει ακριβώς, με τα μάτια στα ψηλά παράθυρα χωρίς τζάμια.",
+      "en": "He said it without quite looking at her, his eyes on the tall windows without glass."
+     },
+     {
+      "x": "Και τι χάνει;",
+      "en": "And what does it lose?",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Αυτό το γράφω ακόμα.",
+      "en": "I'm still writing that.",
+      "s": "Μάρκος"
+     }
+    ],
+    [
+     {
+      "x": "Στο μουσείο, η κυρία Ευτέρπη είχε αποφασίσει την αναδιοργάνωση της αποθήκης.",
+      "en": "At the museum Mrs Euterpi had decided to reorganise the store."
+     },
+     {
+      "x": "Το πιάνο χρειάζεται χώρο, κυρία Χιουζ, και το πρόγραμμα που μας χρηματοδοτεί απαιτεί πλήρη απογραφή ως το καλοκαίρι.",
+      "en": "The piano needs room, Ms Hughes, and the programme that funds us requires a full inventory by the summer.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Από τον Απρίλιο θα δουλεύουμε και τα Σάββατα. Θα μπορούσατε να έρθετε κι εσείς, μαζί με τον νεαρό Αντωνίου;",
+      "en": "From April we'll be working on Saturdays too. Could you come as well, together with young Antoniou?",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Η Σάρα δέχτηκε αμέσως. Ο Φοίβος, όταν το έμαθε, ρώτησε μόνο αν θα μπορούσε να παίζει το πιάνο στα διαλείμματα.",
+      "en": "Sara agreed at once. Phoivos, when he heard, asked only whether he could play the piano in the breaks."
+     },
+     {
+      "x": "Στην αποθήκη τα κουτιά ήταν στοιβαγμένα σε μεταλλικά ράφια, το καθένα με μια ετικέτα και μια χρονιά.",
+      "en": "In the store the boxes were stacked on metal shelves, each with a label and a year."
+     },
+     {
+      "x": "Ποια κουτιά θέλετε να αναλάβετε;",
+      "en": "Which boxes would you like to take on?",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Η Σάρα κοίταξε τα ράφια και θυμήθηκε το γράμμα της βιβλιοθήκης στην Αθήνα: «το ημερολόγιο, μαζί με τα κομμένα φύλλα του».",
+      "en": "Sara looked at the shelves and remembered the letter in the library in Athens: \"the diary, together with its cut leaves\"."
+     },
+     {
+      "x": "Τα κουτιά του 1985, αν δεν σας πειράζει.",
+      "en": "The boxes from 1985, if you don't mind.",
+      "s": "Σάρα"
+     },
+     {
+      "x": "Η κυρία Ευτέρπη την κοίταξε για λίγο πάνω από τα γυαλιά της.",
+      "en": "Mrs Euterpi looked at her for a moment over her glasses."
+     },
+     {
+      "x": "Καθόλου. Είναι σαράντα δύο.",
+      "en": "Not at all. There are forty-two.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Σαράντα δύο κουτιά, σκέφτηκε η Σάρα. Και κάπου ανάμεσά τους, ίσως, μερικά φύλλα που κάποιος είχε κόψει με ένα μαχαίρι.",
+      "en": "Forty-two boxes, Sara thought. And somewhere among them, perhaps, a few leaves that someone had cut out with a knife."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "στοιβαγμένος, στοιβαγμένη, στοιβαγμένο",
+     "en": "stacked, piled up"
+    },
+    {
+     "x": "αναρτήθηκε",
+     "en": "was put up (of a notice)"
+    },
+    {
+     "x": "μέσω + gen",
+     "en": "by means of, through"
+    },
+    {
+     "x": "η ανάπτυξη",
+     "en": "development"
+    },
+    {
+     "x": "Λύσε τους κάβους",
+     "en": "Cast off (untie the mooring ropes)"
+    },
+    {
+     "x": "οι γενικές",
+     "en": "genitives (η γενική, the genitive case)"
+    },
+    {
+     "x": "τα ακουστικά",
+     "en": "headphones"
+    },
+    {
+     "x": "η προκυμαία",
+     "en": "waterfront, quay"
+    },
+    {
+     "x": "το τζάμι",
+     "en": "pane of glass"
+    },
+    {
+     "x": "μεταλλικός",
+     "en": "metal (adj)"
+    },
+    {
+     "x": "το ράφι",
+     "en": "shelf"
+    },
+    {
+     "x": "αναλαμβάνω (ανέλαβα)",
+     "en": "I take on"
+    },
+    {
+     "x": "το φύλλο",
+     "en": "leaf, sheet (of paper)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Πότε θα γίνει η δημόσια συνεδρίαση;",
+     "en": "When will the public session be held?",
+     "options": [
+      "τον Απρίλιο",
+      "στις 20 Μαΐου",
+      "την Καθαρά Δευτέρα"
+     ],
+     "optionsEn": [
+      "in April",
+      "on 20 May",
+      "on Clean Monday"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι κάνει η Κλειώ με την ανακοίνωση στην κουζίνα της;",
+     "en": "What does Kleio do with the notice in her kitchen?",
+     "options": [
+      "Τη διαβάζει και την εξηγεί με απλά λόγια.",
+      "Τη μεταφράζει στα αγγλικά για τη Σάρα.",
+      "Τη στέλνει στην εφημερίδα του νησιού."
+     ],
+     "optionsEn": [
+      "She reads it and explains it in plain words.",
+      "She translates it into English for Sara.",
+      "She sends it to the island paper."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι λέει ο κυρ Βασίλης για τη θάλασσα;",
+     "en": "What does Mr Vasilis say about the sea?",
+     "options": [
+      "Ότι εκεί όλα ήταν πιο δύσκολα.",
+      "Ότι εκεί οι εντολές ήταν πιο απλές.",
+      "Ότι εκεί δεν μιλούσε κανείς."
+     ],
+     "optionsEn": [
+      "That everything was harder there.",
+      "That orders were simpler there.",
+      "That nobody spoke there."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Γιατί ζητάει η Κλειώ βοήθεια από τη Σάρα;",
+     "en": "Why does Kleio ask Sara for help?",
+     "options": [
+      "Για να μεταφράσει το υπόμνημα στα αγγλικά.",
+      "Για να υπογράψει το υπόμνημα ως δημότισσα.",
+      "Για να δει αν το υπόμνημα διαβάζεται εύκολα."
+     ],
+     "optionsEn": [
+      "To translate the memorandum into English.",
+      "To sign the memorandum as a registered resident.",
+      "To see whether the memorandum reads easily."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Γιατί βγαίνει ο Φοίβος από το δωμάτιό του;",
+     "en": "Why does Phoivos come out of his room?",
+     "options": [
+      "Γιατί ακούει τη Σάρα και τη μητέρα του να γελάνε δυνατά.",
+      "Γιατί θέλει να βοηθήσει με το υπόμνημα.",
+      "Γιατί τελείωσε τα μαθήματά του."
+     ],
+     "optionsEn": [
+      "Because he hears Sara and his mother laughing loudly.",
+      "Because he wants to help with the memorandum.",
+      "Because he has finished his homework."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι υπόσχεται ο Μάρκος στη Σάρα;",
+     "en": "What does Markos promise Sara?",
+     "options": [
+      "Ότι δεν θα πάει στη συνεδρίαση.",
+      "Ότι θα αλλάξει τα σχέδια του ξενοδοχείου.",
+      "Ότι θα πει τα καλά και τα κακά του σχεδίου."
+     ],
+     "optionsEn": [
+      "That he won't go to the session.",
+      "That he will change the hotel plans.",
+      "That he will tell the good and the bad sides of the plan."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Γιατί αναδιοργανώνει η κυρία Ευτέρπη την αποθήκη του μουσείου;",
+     "en": "Why is Mrs Euterpi reorganising the museum store?",
+     "options": [
+      "Γιατί η αποθήκη πλημμύρισε τον χειμώνα.",
+      "Για το πιάνο και για μια απογραφή που ζητάει το πρόγραμμα.",
+      "Γιατί το μουσείο θα κλείσει το καλοκαίρι."
+     ],
+     "optionsEn": [
+      "Because the store flooded in winter.",
+      "For the piano, and for an inventory the funding programme asks for.",
+      "Because the museum will close in the summer."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Γιατί διαλέγει η Σάρα τα κουτιά του 1985;",
+     "en": "Why does Sara choose the boxes from 1985?",
+     "options": [
+      "Γιατί είναι τα λιγότερα.",
+      "Γιατί ελπίζει να βρει εκεί τα κομμένα φύλλα.",
+      "Γιατί της τα πρότεινε η κυρία Ευτέρπη."
+     ],
+     "optionsEn": [
+      "Because there are fewest of them.",
+      "Because she hopes to find the cut leaves there.",
+      "Because Mrs Euterpi suggested them."
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-17-t1",
+   "title": "The call for comments",
+   "band": "B2",
+   "paras": [
+    [
+     {
+      "x": "Ερμούπολη, 18 Μαρτίου",
+      "en": "Ermoupoli, 18 March"
+     },
+     {
+      "x": "ΑΝΑΚΟΙΝΩΣΗ",
+      "en": "NOTICE"
+     },
+     {
+      "x": "Θέμα: Δημόσια διαβούλευση για την ανάπλαση και την αξιοποίηση της Μεγάλης Αποθήκης του λιμανιού.",
+      "en": "Subject: Public consultation on the redevelopment and use of the Big Warehouse on the harbour."
+     }
+    ],
+    [
+     {
+      "x": "Ο Δήμος ανακοινώνει την έναρξη της δημόσιας διαβούλευσης για τη Μεγάλη Αποθήκη, ιδιοκτησίας του Δήμου.",
+      "en": "The municipality announces the start of the public consultation on the Big Warehouse, the property of the municipality."
+     },
+     {
+      "x": "Σύμφωνα με την απόφαση του Δημοτικού Συμβουλίου της 14ης Ιουλίου, προβλέπεται η μίσθωση του κτιρίου για σαράντα (40) έτη σε ιδιωτική εταιρεία, με σκοπό τη λειτουργία ξενοδοχείου.",
+      "en": "Under the town council's decision of 14 July, provision is made for the letting of the building for forty (40) years to a private company, for the purpose of running a hotel."
+     },
+     {
+      "x": "Προβλέπονται η αποκατάσταση της πρόσοψης και των πέτρινων τοίχων, η κατασκευή νέας στέγης και η δημιουργία χώρου ανοιχτού στο κοινό στο ισόγειο.",
+      "en": "Provision is made for the restoration of the facade and the stone walls, the building of a new roof and the creation of a space open to the public on the ground floor."
+     },
+     {
+      "x": "Η εταιρεία αναλαμβάνει εξ ολοκλήρου το κόστος των εργασιών και της συντήρησης.",
+      "en": "The company bears the whole cost of the works and of the upkeep."
+     }
+    ],
+    [
+     {
+      "x": "Στη διαβούλευση μπορούν να συμμετέχουν όλοι οι δημότες και οι κάτοικοι της Ερμούπολης, καθώς και οι φορείς της πόλης.",
+      "en": "All registered residents and inhabitants of Ermoupoli may take part in the consultation, as may the town's organisations."
+     },
+     {
+      "x": "Τα σχόλια υποβάλλονται γραπτώς, είτε ηλεκτρονικά στην ιστοσελίδα του Δήμου είτε στο Γραφείο Πρωτοκόλλου, στο ισόγειο του Δημαρχείου.",
+      "en": "Comments are submitted in writing, either online on the municipality's website or at the Registry Office, on the ground floor of the town hall."
+     },
+     {
+      "x": "Ορίζεται προθεσμία τριάντα (30) ημερών από τη δημοσίευση της παρούσας, δηλαδή έως τις 17 Απριλίου.",
+      "en": "A deadline of thirty (30) days from the publication of this notice is set, that is, until 17 April."
+     },
+     {
+      "x": "Σχόλια που θα υποβληθούν μετά τη λήξη της προθεσμίας δεν θα ληφθούν υπόψη.",
+      "en": "Comments submitted after the deadline has passed will not be taken into account."
+     },
+     {
+      "x": "Τα σχόλια που έχουν ήδη σταλεί στον Δήμο από τον Σεπτέμβριο θα ληφθούν κανονικά υπόψη.",
+      "en": "Comments already sent to the municipality since September will be taken into account as usual."
+     }
+    ],
+    [
+     {
+      "x": "Η δημόσια συνεδρίαση του Δημοτικού Συμβουλίου θα γίνει στις 20 Μαΐου, στις 19:00, στη μεγάλη αίθουσα του Δημαρχείου.",
+      "en": "The public session of the town council will be held on 20 May at 19:00, in the great hall of the town hall."
+     },
+     {
+      "x": "Μοναδικό θέμα της ημερήσιας διάταξης θα είναι η Μεγάλη Αποθήκη.",
+      "en": "The only item on the agenda will be the Big Warehouse."
+     },
+     {
+      "x": "Η μελέτη του κτιρίου και οι όροι της μίσθωσης βρίσκονται στη διάθεση του κοινού στην ιστοσελίδα του Δήμου και στο Γραφείο Πολεοδομίας, Δευτέρα έως Παρασκευή, 9:00 έως 13:00.",
+      "en": "The study of the building and the terms of the lease are available to the public on the municipality's website and at the Planning Office, Monday to Friday, 9:00 to 13:00."
+     },
+     {
+      "x": "Η Αντιδήμαρχος Πολιτισμού",
+      "en": "The Deputy Mayor for Culture"
+     }
+    ],
+    [
+     {
+      "x": "Με απλά λόγια:",
+      "en": "In plain words:"
+     },
+     {
+      "x": "Ο Δήμος θέλει να νοικιάσει την αποθήκη για σαράντα χρόνια σε μια εταιρεία, που θα την επισκευάσει με δικά της χρήματα και θα την κάνει ξενοδοχείο.",
+      "en": "The municipality wants to let the warehouse for forty years to a company, which will repair it with its own money and turn it into a hotel."
+     },
+     {
+      "x": "Όποιος ζει στην πόλη μπορεί να πει τη γνώμη του, γραπτά, μέχρι τις 17 Απριλίου.",
+      "en": "Anyone who lives in the town can give their opinion, in writing, by 17 April."
+     },
+     {
+      "x": "Στις 20 Μαΐου, στις επτά το απόγευμα, η συνεδρίαση στο Δημαρχείο είναι ανοιχτή σε όλους.",
+      "en": "On 20 May, at seven in the evening, the session at the town hall is open to everyone."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "η έναρξη",
+     "en": "start, opening (formal)"
+    },
+    {
+     "x": "ιδιοκτησίας του Δήμου",
+     "en": "owned by the municipality"
+    },
+    {
+     "x": "το έτος (τα έτη)",
+     "en": "year (formal)"
+    },
+    {
+     "x": "με σκοπό + acc",
+     "en": "for the purpose of"
+    },
+    {
+     "x": "η λειτουργία",
+     "en": "running, operation"
+    },
+    {
+     "x": "η κατασκευή",
+     "en": "building, construction"
+    },
+    {
+     "x": "η δημιουργία",
+     "en": "creation"
+    },
+    {
+     "x": "εξ ολοκλήρου",
+     "en": "entirely"
+    },
+    {
+     "x": "γραπτώς",
+     "en": "in writing"
+    },
+    {
+     "x": "ηλεκτρονικά",
+     "en": "online, electronically"
+    },
+    {
+     "x": "η ιστοσελίδα",
+     "en": "website"
+    },
+    {
+     "x": "το Γραφείο Πρωτοκόλλου",
+     "en": "registry office (where official papers are received and numbered)"
+    },
+    {
+     "x": "της παρούσας",
+     "en": "of this notice (formal: η παρούσα, the present one)"
+    },
+    {
+     "x": "η λήξη",
+     "en": "end, expiry"
+    },
+    {
+     "x": "λαμβάνω υπόψη (θα ληφθούν υπόψη)",
+     "en": "I take into account (will be taken into account)"
+    },
+    {
+     "x": "μοναδικός",
+     "en": "only, sole"
+    },
+    {
+     "x": "στη διάθεση του κοινού",
+     "en": "available to the public"
+    },
+    {
+     "x": "η Αντιδήμαρχος Πολιτισμού",
+     "en": "the Deputy Mayor for Culture"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Για πόσα χρόνια θα νοικιαστεί το κτίριο;",
+     "en": "For how many years will the building be let?",
+     "options": [
+      "για τριάντα",
+      "για είκοσι",
+      "για σαράντα"
+     ],
+     "optionsEn": [
+      "for thirty",
+      "for twenty",
+      "for forty"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Ποιος θα πληρώσει τις εργασίες;",
+     "en": "Who will pay for the works?",
+     "options": [
+      "η εταιρεία",
+      "ο Δήμος",
+      "ο Δήμος και η εταιρεία μαζί"
+     ],
+     "optionsEn": [
+      "the company",
+      "the municipality",
+      "the municipality and the company together"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ποιοι μπορούν να στείλουν σχόλια;",
+     "en": "Who can send comments?",
+     "options": [
+      "μόνο όσοι είναι γραμμένοι στον Δήμο",
+      "όλοι όσοι ζουν στην πόλη και οι φορείς της",
+      "μόνο οι φορείς της πόλης"
+     ],
+     "optionsEn": [
+      "only those registered in the municipality",
+      "everyone who lives in the town, and its organisations",
+      "only the town's organisations"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι θα γίνει με ένα σχόλιο που θα φτάσει στις 25 Απριλίου;",
+     "en": "What will happen to a comment that arrives on 25 April?",
+     "options": [
+      "Θα διαβαστεί στη συνεδρίαση.",
+      "Θα σταλεί στην εταιρεία.",
+      "Δεν θα ληφθεί υπόψη."
+     ],
+     "optionsEn": [
+      "It will be read out at the session.",
+      "It will be sent to the company.",
+      "It won't be taken into account."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι θα γίνει με τα σχόλια που στάλθηκαν πριν από την ανακοίνωση;",
+     "en": "What will happen to the comments sent before the notice?",
+     "options": [
+      "Θα ληφθούν υπόψη.",
+      "Πρέπει να σταλούν ξανά.",
+      "Δεν θα μετρήσουν."
+     ],
+     "optionsEn": [
+      "They will be taken into account.",
+      "They must be sent again.",
+      "They won't count."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Πού μπορεί κανείς να δει τη μελέτη του κτιρίου;",
+     "en": "Where can you see the study of the building?",
+     "options": [
+      "στη μεγάλη αίθουσα του Δημαρχείου, τα απογεύματα",
+      "στην ιστοσελίδα του Δήμου και στο Γραφείο Πολεοδομίας",
+      "στο Γραφείο Πρωτοκόλλου, μόνο με ραντεβού"
+     ],
+     "optionsEn": [
+      "in the great hall of the town hall, in the afternoons",
+      "on the municipality's website and at the Planning Office",
+      "at the Registry Office, by appointment only"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-17-t2",
+   "title": "What is a public consultation, in the end?",
+   "band": "B2",
+   "exam": true,
+   "gaps": [
+    {
+     "id": "Α",
+     "para": 2,
+     "at": 1
+    },
+    {
+     "id": "Β",
+     "para": 4,
+     "at": 2
+    },
+    {
+     "id": "Γ",
+     "para": 5,
+     "at": 2
+    }
+   ],
+   "paras": [
+    [
+     {
+      "x": "Η κυρία Ανθή, συνταξιούχος δασκάλα από τα Βαπόρια, μου έδειξε την περασμένη εβδομάδα την ανακοίνωση του Δήμου για τη Μεγάλη Αποθήκη.",
+      "en": "Last week Mrs Anthi, a retired teacher from Vaporia, showed me the municipality's notice about the Big Warehouse."
+     },
+     {
+      "x": "Την είχε διαβάσει τρεις φορές, με τα γυαλιά της και με ένα λεξικό, και δεν είχε καταλάβει σχεδόν τίποτα.",
+      "en": "She had read it three times, with her glasses and a dictionary, and had understood almost nothing."
+     },
+     {
+      "x": "«Είμαι εβδομήντα χρονών», μου είπε, «και δεν ξέρω αν πρέπει να χαρώ ή να ανησυχήσω.»",
+      "en": "\"I'm seventy,\" she told me, \"and I don't know whether to be glad or worried.\""
+     },
+     {
+      "x": "Δεν είναι η μόνη. Οι περισσότεροι από εμάς έχουμε ακούσει τη λέξη «διαβούλευση», αλλά λίγοι ξέρουμε τι ακριβώς σημαίνει.",
+      "en": "She isn't the only one. Most of us have heard the word \"consultation\", but few of us know exactly what it means."
+     }
+    ],
+    [
+     {
+      "x": "Η δημόσια διαβούλευση είναι μια διαδικασία που δίνει στους πολίτες τη δυνατότητα να πουν τη γνώμη τους για ένα σχέδιο, πριν από την τελική απόφαση.",
+      "en": "A public consultation is a procedure that gives citizens the chance to give their opinion on a plan before the final decision."
+     },
+     {
+      "x": "Οι δημότες δεν λένε απλώς «ναι» ή «όχι». Λένε τι τους αρέσει, τι τους ανησυχεί και τι θα άλλαζαν.",
+      "en": "Residents don't simply say \"yes\" or \"no\". They say what they like, what worries them and what they would change."
+     },
+     {
+      "x": "Ο Δήμος, από την πλευρά του, πρέπει να διαβάσει όλα τα σχόλια και να εξηγήσει τι κράτησε και τι όχι.",
+      "en": "The municipality, for its part, must read all the comments and explain what it kept and what it didn't."
+     }
+    ],
+    [
+     {
+      "x": "Η διαδικασία έχει συνήθως τρία στάδια.",
+      "en": "The procedure usually has three stages."
+     },
+     {
+      "x": "Στο πρώτο στάδιο ο αρμόδιος φορέας, εδώ ο Δήμος, δημοσιεύει την πρόταση και όλα τα έγγραφα που τη συνοδεύουν.",
+      "en": "At the first stage the responsible body, here the municipality, publishes the proposal and all the documents that go with it."
+     },
+     {
+      "x": "Στο δεύτερο, που διαρκεί συνήθως έναν μήνα, όποιος θέλει υποβάλλει γραπτά σχόλια.",
+      "en": "At the second, which usually lasts a month, anyone who wishes submits written comments."
+     },
+     {
+      "x": "Στο τρίτο γίνεται δημόσια συνεδρίαση, όπου ο εισηγητής παρουσιάζει την πρόταση και οι πολίτες μπορούν να πάρουν τον λόγο.",
+      "en": "At the third there is a public session, where the rapporteur presents the proposal and citizens can take the floor."
+     },
+     {
+      "x": "Μόνο μετά από όλα αυτά αποφασίζει το συμβούλιο.",
+      "en": "Only after all this does the council decide."
+     },
+     {
+      "x": "Συνήθως όλα τα έγγραφα και τα σχόλια είναι δημόσια, ώστε να μπορεί να τα διαβάσει όποιος θέλει.",
+      "en": "Usually all the documents and comments are public, so that anyone who wants to can read them."
+     }
+    ],
+    [
+     {
+      "x": "Πώς γράφει κανείς ένα χρήσιμο σχόλιο;",
+      "en": "How do you write a useful comment?"
+     },
+     {
+      "x": "Η εμπειρία δείχνει ότι τα καλύτερα σχόλια είναι σύντομα, συγκεκριμένα και προτείνουν κάτι.",
+      "en": "Experience shows that the best comments are short and specific, and propose something."
+     },
+     {
+      "x": "Αντί να γράψετε «Είμαι κατά του ξενοδοχείου», γράψτε, για παράδειγμα, «Ζητώ να μείνει το ισόγειο ανοιχτό στους κατοίκους και τον χειμώνα».",
+      "en": "Instead of writing \"I am against the hotel\", write, for example, \"I ask for the ground floor to stay open to residents in winter too\"."
+     },
+     {
+      "x": "Ο υπάλληλος που θα διαβάσει διακόσια σχόλια θα θυμάται το δεύτερο.",
+      "en": "The official who reads two hundred comments will remember the second one."
+     },
+     {
+      "x": "Και υπογράψτε με το όνομά σας: ένα σχόλιο με όνομα και διεύθυνση έχει μεγαλύτερο βάρος.",
+      "en": "And sign with your name: a comment with a name and an address carries more weight."
+     }
+    ],
+    [
+     {
+      "x": "Υπάρχει όμως και ένα άλλο πρόβλημα: η γλώσσα.",
+      "en": "But there is another problem too: the language."
+     },
+     {
+      "x": "Οι ανακοινώσεις είναι γραμμένες σε μια γλώσσα γεμάτη ουσιαστικά και γενικές, που κουράζει ακόμα και όσους τη γράφουν.",
+      "en": "Notices are written in a language full of nouns and genitives, which tires even those who write it."
+     },
+     {
+      "x": "Έτσι, πολλοί πολίτες σταματούν στην πρώτη παράγραφο και δεν συμμετέχουν ποτέ.",
+      "en": "So many citizens stop at the first paragraph and never take part."
+     },
+     {
+      "x": "Δεν λέω ότι οι υπάλληλοι το κάνουν επίτηδες. Λέω ότι μια ανακοίνωση που δεν τη διαβάζει κανείς δεν έχει κανένα νόημα.",
+      "en": "I'm not saying the officials do it on purpose. I'm saying that a notice nobody reads makes no sense at all."
+     }
+    ],
+    [
+     {
+      "x": "Οι διαβουλεύσεις δεν είναι πάντα χαμένος χρόνος.",
+      "en": "Consultations are not always a waste of time."
+     },
+     {
+      "x": "Σε μια μικρή πόλη, πριν από μερικά χρόνια, μια ομάδα γονέων υπέβαλε ένα υπόμνημα δύο σελίδων για έναν νέο δρόμο δίπλα σε ένα σχολείο, και ο δρόμος πέρασε τελικά πιο μακριά.",
+      "en": "In a small town a few years ago, a group of parents submitted a two-page memorandum about a new road next to a school, and in the end the road went further away."
+     },
+     {
+      "x": "Σε μια άλλη πόλη, το σχέδιο για μια πλατεία άλλαξε τρεις φορές, γιατί οι κάτοικοι ζήτησαν δέντρα αντί για τσιμέντο.",
+      "en": "In another town the plan for a square changed three times, because the residents asked for trees instead of concrete."
+     },
+     {
+      "x": "Και στις δύο περιπτώσεις η διαφορά δεν ήταν τα χρήματα ούτε οι φίλοι στον Δήμο, αλλά το ότι κάποιοι κάθισαν και έγραψαν, με απλά λόγια, τι ήθελαν και γιατί.",
+      "en": "In both cases the difference was not money or friends at the town hall, but the fact that some people sat down and wrote, in plain words, what they wanted and why."
+     },
+     {
+      "x": "Υπάρχουν όμως και διαβουλεύσεις που δεν άλλαξαν τίποτα, είτε γιατί δεν υποβλήθηκε ούτε ένα σχόλιο είτε γιατί η απόφαση είχε ήδη παρθεί.",
+      "en": "But there are also consultations that changed nothing, either because not a single comment was submitted or because the decision had already been taken."
+     }
+    ],
+    [
+     {
+      "x": "Μια διαβούλευση, λοιπόν, δεν είναι ούτε μαγικό ραβδί ούτε θέατρο.",
+      "en": "So a consultation is neither a magic wand nor a piece of theatre."
+     },
+     {
+      "x": "Είναι τόσο καλή όσο οι άνθρωποι που συμμετέχουν σε αυτήν.",
+      "en": "It is as good as the people who take part in it."
+     },
+     {
+      "x": "Αν η κυρία Ανθή και οι γείτονές της στείλουν τρεις γραμμές ο καθένας, ο Δήμος θα πρέπει να τις διαβάσει.",
+      "en": "If Mrs Anthi and her neighbours each send three lines, the municipality will have to read them."
+     },
+     {
+      "x": "Αν δεν στείλει κανείς τίποτα, κανείς δεν θα έχει το δικαίωμα να παραπονεθεί τον Ιούνιο.",
+      "en": "If nobody sends anything, nobody will have the right to complain in June."
+     },
+     {
+      "x": "Η προθεσμία λήγει στις 17 Απριλίου. Τρεις γραμμές φτάνουν.",
+      "en": "The deadline runs out on 17 April. Three lines are enough."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "η δυνατότητα",
+     "en": "chance, possibility"
+    },
+    {
+     "x": "από την πλευρά του",
+     "en": "for its part"
+    },
+    {
+     "x": "συνοδεύω",
+     "en": "I go with, accompany"
+    },
+    {
+     "x": "παίρνω τον λόγο",
+     "en": "I take the floor (at a meeting)"
+    },
+    {
+     "x": "συγκεκριμένος, συγκεκριμένη, συγκεκριμένο",
+     "en": "specific"
+    },
+    {
+     "x": "κατά + gen",
+     "en": "against"
+    },
+    {
+     "x": "το ουσιαστικό",
+     "en": "noun"
+    },
+    {
+     "x": "οι γενικές",
+     "en": "genitives"
+    },
+    {
+     "x": "η παράγραφος",
+     "en": "paragraph"
+    },
+    {
+     "x": "επίτηδες",
+     "en": "on purpose"
+    },
+    {
+     "x": "χαμένος χρόνος",
+     "en": "a waste of time"
+    },
+    {
+     "x": "το τσιμέντο",
+     "en": "concrete, cement"
+    },
+    {
+     "x": "το μαγικό ραβδί",
+     "en": "magic wand"
+    },
+    {
+     "x": "λήγει",
+     "en": "runs out, expires"
+    },
+    {
+     "x": "η ψηφοφορία",
+     "en": "vote"
+    },
+    {
+     "x": "ανήκω σε + acc",
+     "en": "I belong to, I am a matter for"
+    },
+    {
+     "x": "λαμβάνω υπόψη (να ληφθεί υπόψη)",
+     "en": "I take into account (to be taken into account)"
+    },
+    {
+     "x": "η διαμαρτυρία",
+     "en": "protest, complaint"
+    },
+    {
+     "x": "πρόκειται για",
+     "en": "it is about, it is a matter of"
+    },
+    {
+     "x": "το πρόστιμο",
+     "en": "fine"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ποια πρόταση ταιριάζει στο κενό Α;",
+     "en": "Which sentence goes in gap Α?",
+     "options": [
+      "Ένα σχόλιο που προτείνει κάτι συγκεκριμένο έχει περισσότερες πιθανότητες να ληφθεί υπόψη από δέκα σελίδες διαμαρτυρίας.",
+      "Δεν πρόκειται για ψηφοφορία· η τελική απόφαση ανήκει στο δημοτικό συμβούλιο.",
+      "Οι δημότες που δεν υποβάλλουν σχόλια πληρώνουν πρόστιμο.",
+      "Όταν διαβάζει κανείς “προβλέπεται η υλοποίηση της ανάπλασης”, δεν καταλαβαίνει ότι πρόκειται για ένα ξενοδοχείο."
+     ],
+     "optionsEn": [
+      "A comment that proposes something specific has a better chance of being taken into account than ten pages of protest.",
+      "It is not a vote: the final decision belongs to the town council.",
+      "Residents who do not submit comments pay a fine.",
+      "When you read \"the implementation of the redevelopment is provided for\", you don't understand that it means a hotel."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ποια πρόταση ταιριάζει στο κενό Β;",
+     "en": "Which sentence goes in gap Β?",
+     "options": [
+      "Οι δημότες που δεν υποβάλλουν σχόλια πληρώνουν πρόστιμο.",
+      "Όταν διαβάζει κανείς “προβλέπεται η υλοποίηση της ανάπλασης”, δεν καταλαβαίνει ότι πρόκειται για ένα ξενοδοχείο.",
+      "Δεν πρόκειται για ψηφοφορία· η τελική απόφαση ανήκει στο δημοτικό συμβούλιο.",
+      "Ένα σχόλιο που προτείνει κάτι συγκεκριμένο έχει περισσότερες πιθανότητες να ληφθεί υπόψη από δέκα σελίδες διαμαρτυρίας."
+     ],
+     "optionsEn": [
+      "Residents who do not submit comments pay a fine.",
+      "When you read \"the implementation of the redevelopment is provided for\", you don't understand that it means a hotel.",
+      "It is not a vote: the final decision belongs to the town council.",
+      "A comment that proposes something specific has a better chance of being taken into account than ten pages of protest."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Ποια πρόταση ταιριάζει στο κενό Γ;",
+     "en": "Which sentence goes in gap Γ?",
+     "options": [
+      "Όταν διαβάζει κανείς “προβλέπεται η υλοποίηση της ανάπλασης”, δεν καταλαβαίνει ότι πρόκειται για ένα ξενοδοχείο.",
+      "Ένα σχόλιο που προτείνει κάτι συγκεκριμένο έχει περισσότερες πιθανότητες να ληφθεί υπόψη από δέκα σελίδες διαμαρτυρίας.",
+      "Οι δημότες που δεν υποβάλλουν σχόλια πληρώνουν πρόστιμο.",
+      "Δεν πρόκειται για ψηφοφορία· η τελική απόφαση ανήκει στο δημοτικό συμβούλιο."
+     ],
+     "optionsEn": [
+      "When you read \"the implementation of the redevelopment is provided for\", you don't understand that it means a hotel.",
+      "A comment that proposes something specific has a better chance of being taken into account than ten pages of protest.",
+      "Residents who do not submit comments pay a fine.",
+      "It is not a vote: the final decision belongs to the town council."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Γιατί δεν κατάλαβε η κυρία Ανθή την ανακοίνωση;",
+     "en": "Why didn't Mrs Anthi understand the notice?",
+     "options": [
+      "Γιατί δεν βλέπει καλά.",
+      "Γιατί η γλώσσα της ανακοίνωσης ήταν δύσκολη.",
+      "Γιατί δεν είχε λεξικό.",
+      "Γιατί η ανακοίνωση ήταν στα αγγλικά."
+     ],
+     "optionsEn": [
+      "Because she can't see well.",
+      "Because the language of the notice was difficult.",
+      "Because she didn't have a dictionary.",
+      "Because the notice was in English."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι κάνουν οι δημότες σε μια διαβούλευση, σύμφωνα με το κείμενο;",
+     "en": "What do residents do in a consultation, according to the text?",
+     "options": [
+      "Ψηφίζουν «ναι» ή «όχι».",
+      "Παίρνουν την τελική απόφαση.",
+      "Λένε τη γνώμη τους και προτείνουν αλλαγές.",
+      "Διαβάζουν όλα τα σχόλια των άλλων."
+     ],
+     "optionsEn": [
+      "They vote \"yes\" or \"no\".",
+      "They take the final decision.",
+      "They give their opinion and propose changes.",
+      "They read everyone else's comments."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Σε ποιο στάδιο μπορούν οι πολίτες να μιλήσουν μπροστά σε όλους;",
+     "en": "At which stage can citizens speak in front of everyone?",
+     "options": [
+      "στο πρώτο",
+      "στο δεύτερο",
+      "μετά την απόφαση του συμβουλίου",
+      "στο τρίτο"
+     ],
+     "optionsEn": [
+      "at the first",
+      "at the second",
+      "after the council's decision",
+      "at the third"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Γιατί θα θυμάται ο υπάλληλος το δεύτερο σχόλιο της παραγράφου 4;",
+     "en": "Why will the official remember the second comment in paragraph 4?",
+     "options": [
+      "Γιατί είναι το πιο μεγάλο.",
+      "Γιατί είναι εναντίον του ξενοδοχείου.",
+      "Γιατί είναι γραμμένο σε επίσημη γλώσσα.",
+      "Γιατί ζητάει κάτι συγκεκριμένο."
+     ],
+     "optionsEn": [
+      "Because it is the longest.",
+      "Because it is against the hotel.",
+      "Because it is written in official language.",
+      "Because it asks for something specific."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Τι δείχνουν τα παραδείγματα της παραγράφου 6;",
+     "en": "What do the examples in paragraph 6 show?",
+     "options": [
+      "Ότι οι διαβουλεύσεις αλλάζουν πάντα τα σχέδια.",
+      "Ότι μια διαβούλευση μπορεί να αλλάξει ένα σχέδιο, αλλά όχι πάντα.",
+      "Ότι οι γονείς είναι οι πιο δραστήριοι πολίτες.",
+      "Ότι οι δήμοι δεν διαβάζουν τα σχόλια."
+     ],
+     "optionsEn": [
+      "That consultations always change plans.",
+      "That a consultation can change a plan, but not always.",
+      "That parents are the most active citizens.",
+      "That municipalities don't read the comments."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι πιστεύει ο συγγραφέας του άρθρου;",
+     "en": "What does the writer of the article believe?",
+     "options": [
+      "Μια διαβούλευση αξίζει τόσο όσο η συμμετοχή των πολιτών.",
+      "Οι διαβουλεύσεις είναι θέατρο για τα μάτια.",
+      "Οι ανακοινώσεις πρέπει να γράφονται από δικηγόρους.",
+      "Τα σχόλια πρέπει να είναι μεγάλα και γεμάτα λεπτομέρειες."
+     ],
+     "optionsEn": [
+      "A consultation is worth as much as the citizens' participation.",
+      "Consultations are theatre for show.",
+      "Notices should be written by lawyers.",
+      "Comments should be long and detailed."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ποια λέξη σημαίνει «ένα γραπτό κείμενο με τις απόψεις μιας ομάδας, που δίνεται σε μια αρχή»;",
+     "en": "Which word means \"a written text with a group's views, handed to an authority\"?",
+     "options": [
+      "η ανακοίνωση",
+      "το υπόμνημα",
+      "η πρόταση",
+      "το σχόλιο"
+     ],
+     "optionsEn": [
+      "the notice",
+      "the memorandum",
+      "the proposal",
+      "the comment"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-17-h1",
+   "title": "The archive on the radio",
+   "band": "B2",
+   "kind": "interview",
+   "twice": true,
+   "speakersNote": "Maria, on the island radio's morning programme, talks to Mrs Euterpi, the museum's archivist.",
+   "paras": [
+    [
+     {
+      "x": "Καλημέρα σας. Είναι εννιά και δέκα, και στο στούντιο έχουμε ξανά την κυρία Ευτέρπη Ραφαήλ, την αρχειονόμο του Βιομηχανικού Μουσείου. Καλώς ήρθατε, κυρία Ευτέρπη.",
+      "en": "Good morning. It's ten past nine, and in the studio we have Mrs Euterpi Rafail again, the archivist of the Industrial Museum. Welcome, Mrs Euterpi.",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Καλημέρα σας. Ελπίζω να μη συνηθίσω τα μικρόφωνα.",
+      "en": "Good morning. I hope I don't get used to microphones.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Ακούσαμε ότι το αρχείο του μουσείου κλείνει. Τι συμβαίνει;",
+      "en": "We've heard that the museum's archive is closing. What's happening?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Δεν κλείνει, αναδιοργανώνεται. Είναι άλλο πράγμα. Η αποθήκη μας γέμισε, και χρειαζόμαστε χώρο, για ένα πιάνο ανάμεσα σε άλλα.",
+      "en": "It isn't closing, it's being reorganised. That's a different thing. Our store is full, and we need room, for a piano among other things.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Επιπλέον, το πρόγραμμα που μας χρηματοδοτεί απαιτεί πλήρη απογραφή του υλικού μέχρι το καλοκαίρι.",
+      "en": "Besides, the programme that funds us requires a full inventory of the material by the summer.",
+      "s": "κυρία Ευτέρπη"
+     }
+    ],
+    [
+     {
+      "x": "Τι σημαίνει, στην πράξη, απογραφή;",
+      "en": "What does an inventory mean in practice?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Σημαίνει ότι ανοίγουμε κάθε κουτί, μετράμε ό,τι έχει μέσα και το γράφουμε σε έναν κατάλογο. Κάθε γράμμα, κάθε απόδειξη, κάθε φωτογραφία.",
+      "en": "It means that we open every box, count whatever is inside and write it in a catalogue. Every letter, every receipt, every photograph.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Και πόσα κουτιά έχετε;",
+      "en": "And how many boxes do you have?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Περίπου δύο χιλιάδες. Συγγνώμη, όχι: δύο χιλιάδες τετρακόσια. Πάντα ξεχνάω τα τετρακόσια του υπογείου.",
+      "en": "About two thousand. Sorry, no: two thousand four hundred. I always forget the four hundred in the basement.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Δύο χιλιάδες τετρακόσια κουτιά! Και ποιος θα τα ανοίξει όλα αυτά;",
+      "en": "Two thousand four hundred boxes! And who's going to open all of them?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Εγώ, δύο συνάδελφοι και οι εθελοντές μας. Από τον Απρίλιο θα δουλεύουμε και τα Σάββατα.",
+      "en": "I will, with two colleagues and our volunteers. From April we'll be working on Saturdays too.",
+      "s": "κυρία Ευτέρπη"
+     }
+    ],
+    [
+     {
+      "x": "Τι κάνουν ακριβώς οι εθελοντές;",
+      "en": "What exactly do the volunteers do?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Φορούν γάντια, ανοίγουν τα κουτιά, γράφουν καινούργιες ετικέτες και σημειώνουν ό,τι βρίσκεται σε λανθασμένη θέση. Δεν πετάνε ποτέ τίποτα. Αυτός είναι ο πρώτος κανόνας.",
+      "en": "They wear gloves, open the boxes, write new labels and note down anything that is in the wrong place. They never throw anything away. That's the first rule.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Και οι επισκέπτες; Μπορούν να έρθουν στο αρχείο αυτούς τους μήνες;",
+      "en": "And visitors? Can they come to the archive in these months?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Το αρχείο θα παραμείνει κλειστό για το κοινό δύο μήνες, τον Απρίλιο και τον Μάιο. Οι ερευνητές όμως θα εξυπηρετούνται κανονικά, μετά από ραντεβού.",
+      "en": "The archive will remain closed to the public for two months, April and May. Researchers, though, will be seen as usual, by appointment.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Μας παίρνουν τηλέφωνο, και τους ετοιμάζουμε ό,τι χρειάζονται.",
+      "en": "They ring us, and we get ready whatever they need.",
+      "s": "κυρία Ευτέρπη"
+     }
+    ],
+    [
+     {
+      "x": "Τι ελπίζετε να βρείτε;",
+      "en": "What do you hope to find?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Τίποτα, και τα πάντα. Ένας αρχειονόμος δεν ψάχνει κάτι συγκεκριμένο. Αν ψάχνεις ένα πράγμα, βρίσκεις μόνο αυτό.",
+      "en": "Nothing, and everything. An archivist doesn't look for anything in particular. If you look for one thing, that's all you find.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Πολλοί ακροατές ρωτούν για τις σελίδες που λείπουν από το ημερολόγιο της Αικατερίνης Σγουρού.",
+      "en": "Many listeners are asking about the pages missing from Aikaterini Sgourou's diary.",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Δεν θα σας πω ότι θα τις βρούμε. Θα σας πω μόνο ότι θα ανοίξουμε κάθε κουτί.",
+      "en": "I won't tell you that we'll find them. I'll only tell you that we'll open every box.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Μια τελευταία ερώτηση. Γιατί να ενδιαφέρει ένα αρχείο όσους δεν είναι ιστορικοί;",
+      "en": "One last question. Why should an archive interest people who aren't historians?",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Γιατί ένα αρχείο είναι η μνήμη μιας πόλης. Μια πόλη χωρίς μνήμη είναι σαν ένας άνθρωπος που ξύπνησε σε ξένο σπίτι: ξέρει να ζει, αλλά δεν ξέρει γιατί βρίσκεται εκεί.",
+      "en": "Because an archive is a town's memory. A town without a memory is like someone who has woken up in a strange house: they know how to live, but not why they are there.",
+      "s": "κυρία Ευτέρπη"
+     },
+     {
+      "x": "Κυρία Ευτέρπη, σας ευχαριστούμε πολύ.",
+      "en": "Mrs Euterpi, thank you very much.",
+      "s": "Μαρία"
+     },
+     {
+      "x": "Εγώ σας ευχαριστώ. Και, αν μου επιτρέπετε, χρειαζόμαστε κι άλλους εθελοντές. Όποιος θέλει, ας περάσει από το μουσείο.",
+      "en": "Thank you. And, if I may, we need more volunteers. Anyone who wants to should drop in at the museum.",
+      "s": "κυρία Ευτέρπη"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "συνηθίζω",
+     "en": "I get used to"
+    },
+    {
+     "x": "στην πράξη",
+     "en": "in practice"
+    },
+    {
+     "x": "ο κατάλογος",
+     "en": "catalogue, list"
+    },
+    {
+     "x": "το υπόγειο",
+     "en": "basement"
+    },
+    {
+     "x": "ο συνάδελφος, η συνάδελφος",
+     "en": "colleague"
+    },
+    {
+     "x": "εξυπηρετούνται",
+     "en": "are served, are seen"
+    },
+    {
+     "x": "συγκεκριμένος",
+     "en": "specific, particular"
+    },
+    {
+     "x": "η μνήμη",
+     "en": "memory"
+    },
+    {
+     "x": "παραμένω (θα παραμείνει)",
+     "en": "I remain, stay"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Τι λέει η κυρία Ευτέρπη για το αρχείο;",
+     "en": "What does Mrs Euterpi say about the archive?",
+     "options": [
+      "Ότι κλείνει για πάντα.",
+      "Ότι αναδιοργανώνεται.",
+      "Ότι πηγαίνει σε άλλο κτίριο."
+     ],
+     "optionsEn": [
+      "That it is closing for good.",
+      "That it is being reorganised.",
+      "That it is moving to another building."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι σημαίνει απογραφή για την κυρία Ευτέρπη;",
+     "en": "What does an inventory mean for Mrs Euterpi?",
+     "options": [
+      "Ανοίγουν κάθε κουτί και γράφουν ό,τι έχει μέσα σε έναν κατάλογο.",
+      "Φωτογραφίζουν όλα τα έγγραφα του αρχείου.",
+      "Πετάνε τα χαρτιά που δεν χρειάζονται."
+     ],
+     "optionsEn": [
+      "They open every box and write what is inside in a catalogue.",
+      "They photograph all the documents in the archive.",
+      "They throw away the papers they don't need."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Πόσα κουτιά έχει το αρχείο;",
+     "en": "How many boxes does the archive have?",
+     "options": [
+      "δύο χιλιάδες",
+      "τετρακόσια",
+      "δύο χιλιάδες τετρακόσια"
+     ],
+     "optionsEn": [
+      "two thousand",
+      "four hundred",
+      "two thousand four hundred"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Ποιος είναι ο πρώτος κανόνας των εθελοντών;",
+     "en": "What is the volunteers' first rule?",
+     "options": [
+      "Να φορούν πάντα γάντια.",
+      "Να μην πετάνε ποτέ τίποτα.",
+      "Να μη δουλεύουν τα Σάββατα."
+     ],
+     "optionsEn": [
+      "Always to wear gloves.",
+      "Never to throw anything away.",
+      "Not to work on Saturdays."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ποιοι μπορούν να έρθουν στο αρχείο τον Απρίλιο και τον Μάιο;",
+     "en": "Who can come to the archive in April and May?",
+     "options": [
+      "κανείς",
+      "όλοι οι επισκέπτες, χωρίς ραντεβού",
+      "οι ερευνητές, μετά από ραντεβού"
+     ],
+     "optionsEn": [
+      "nobody",
+      "all visitors, without an appointment",
+      "researchers, by appointment"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι λέει η κυρία Ευτέρπη για τις σελίδες που λείπουν;",
+     "en": "What does Mrs Euterpi say about the missing pages?",
+     "options": [
+      "Ότι θα τις βρουν σίγουρα.",
+      "Ότι θα ανοίξουν κάθε κουτί.",
+      "Ότι χάθηκαν πριν από πολλά χρόνια."
+     ],
+     "optionsEn": [
+      "That they will certainly find them.",
+      "That they will open every box.",
+      "That they were lost many years ago."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Με τι συγκρίνει μια πόλη χωρίς αρχείο;",
+     "en": "What does she compare a town without an archive to?",
+     "options": [
+      "με έναν άνθρωπο που ξύπνησε σε ξένο σπίτι",
+      "με ένα πλοίο χωρίς καπετάνιο",
+      "με ένα βιβλίο χωρίς σελίδες"
+     ],
+     "optionsEn": [
+      "someone who has woken up in a strange house",
+      "a ship without a captain",
+      "a book without pages"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι ζητάει στο τέλος από τους ακροατές;",
+     "en": "What does she ask the listeners at the end?",
+     "options": [
+      "να στείλουν παλιές φωτογραφίες",
+      "να επισκεφτούν την έκθεση",
+      "να γίνουν εθελοντές"
+     ],
+     "optionsEn": [
+      "to send old photographs",
+      "to visit the exhibition",
+      "to become volunteers"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "b2-17-h2",
+   "title": "How the consultation will work",
+   "band": "B2",
+   "kind": "talk",
+   "twice": true,
+   "speakersNote": "The deputy mayor for culture explains the consultation at a public meeting in the town hall.",
+   "paras": [
+    [
+     {
+      "x": "Καλησπέρα σας, και σας ευχαριστώ που ήρθατε τόσοι πολλοί απόψε στο Δημαρχείο.",
+      "en": "Good evening, and thank you for coming in such numbers to the town hall tonight.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Είμαι η αντιδήμαρχος πολιτισμού, και θα σας εξηγήσω, όσο πιο απλά μπορώ, πώς θα γίνει η διαβούλευση.",
+      "en": "I am the deputy mayor for culture, and I will explain to you, as simply as I can, how the consultation will work.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Ξέρω ότι η ανακοίνωσή μας δεν ήταν εύκολη στο διάβασμα. Ζητώ συγγνώμη γι' αυτό.",
+      "en": "I know our notice wasn't easy to read. I apologise for that.",
+      "s": "Αντιδήμαρχος"
+     }
+    ],
+    [
+     {
+      "x": "Το θέμα της διαβούλευσης είναι ένα: η Μεγάλη Αποθήκη του λιμανιού και η μίσθωσή της για σαράντα χρόνια, για να λειτουργήσει ως ξενοδοχείο.",
+      "en": "The consultation has one subject: the Big Warehouse on the harbour and its letting for forty years, to be run as a hotel.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Όλα τα έγγραφα, δηλαδή η μελέτη του κτιρίου, τα σχέδια και οι όροι της μίσθωσης, βρίσκονται στην ιστοσελίδα του Δήμου.",
+      "en": "All the documents, that is the study of the building, the plans and the terms of the lease, are on the municipality's website.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Όσοι δεν έχετε υπολογιστή, μπορείτε να τα δείτε εδώ, στο Δημαρχείο, στο Γραφείο Πολεοδομίας, κάθε πρωί.",
+      "en": "Those of you who don't have a computer can see them here, at the town hall, in the Planning Office, every morning.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Εκεί θα βρείτε και μια σύντομη περίληψη σε απλά λόγια, που τη γράψαμε μετά από τα παράπονά σας.",
+      "en": "There you will also find a short summary in plain words, which we wrote after your complaints.",
+      "s": "Αντιδήμαρχος"
+     }
+    ],
+    [
+     {
+      "x": "Ποιοι μπορούν να υποβάλουν σχόλια; Όλοι οι δημότες, όλοι οι κάτοικοι της πόλης και οι φορείς, δηλαδή σύλλογοι, σχολεία και επιχειρήσεις.",
+      "en": "Who can submit comments? All registered residents, everyone who lives in the town, and organisations, that is associations, schools and businesses.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Δεν χρειάζεται να είστε γραμμένοι στον Δήμο. Αν ζείτε εδώ, η γνώμη σας μετράει.",
+      "en": "You don't need to be registered with the municipality. If you live here, your opinion counts.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Τα σχόλια υποβάλλονται μόνο γραπτώς: ή ηλεκτρονικά, στην ιστοσελίδα, ή στο Γραφείο Πρωτοκόλλου, στο ισόγειο.",
+      "en": "Comments are submitted in writing only: either online, on the website, or at the Registry Office, on the ground floor.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Σχόλια στο τηλέφωνο, δυστυχώς, δεν μπορούμε να δεχτούμε.",
+      "en": "Unfortunately we can't accept comments by phone.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Η προθεσμία είναι τριάντα ημέρες από την ανακοίνωση, δηλαδή έως τις 17 Απριλίου.",
+      "en": "The deadline is thirty days from the notice, that is until 17 April.",
+      "s": "Αντιδήμαρχος"
+     }
+    ],
+    [
+     {
+      "x": "Η δημόσια συνεδρίαση θα γίνει στις 20 Μαΐου, στις επτά το απόγευμα, σε αυτήν εδώ την αίθουσα.",
+      "en": "The public session will be held on 20 May, at seven in the evening, in this very hall.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Θα μεταδοθεί ζωντανά από τον ραδιοφωνικό σταθμό του νησιού, για όσους δεν μπορούν να έρθουν.",
+      "en": "It will be broadcast live by the island's radio station, for those who can't come.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Πρώτος θα μιλήσει ο εισηγητής, ένας μηχανικός του Δήμου, που θα παρουσιάσει την πρόταση.",
+      "en": "The first to speak will be the rapporteur, an engineer from the municipality, who will present the proposal.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Μετά ο αρχιτέκτονας του έργου θα παρουσιάσει τα σχέδια.",
+      "en": "Then the project's architect will present the plans.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Στη συνέχεια θα πάρουν τον λόγο οι πολίτες, με τη σειρά που θα γράψουν το όνομά τους στην είσοδο της αίθουσας.",
+      "en": "After that the citizens will take the floor, in the order in which they write their names at the entrance to the hall.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Κάθε ομιλητής θα έχει τρία λεπτά. Τρία, όχι πέντε, και θα τα μετράω.",
+      "en": "Each speaker will have three minutes. Three, not five, and I'll be counting them.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Όσοι θέλετε να πείτε περισσότερα, γράψτε τα: ένα γραπτό σχόλιο δεν έχει όριο λέξεων.",
+      "en": "Those of you who want to say more, write it down: a written comment has no word limit.",
+      "s": "Αντιδήμαρχος"
+     }
+    ],
+    [
+     {
+      "x": "Μετά τη συνεδρίαση, οι υπηρεσίες του Δήμου θα μελετήσουν όλα τα σχόλια και θα γράψουν μια έκθεση.",
+      "en": "After the session, the municipality's departments will study all the comments and write a report.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Το δημοτικό συμβούλιο θα αποφασίσει τον Ιούνιο, σε συνεδρίαση που θα είναι επίσης ανοιχτή στο κοινό.",
+      "en": "The town council will decide in June, at a session that will also be open to the public.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Θέλω να είμαι ειλικρινής μαζί σας: η διαβούλευση δεν είναι ψηφοφορία. Είναι όμως η καλύτερη ευκαιρία να ακουστεί η φωνή σας.",
+      "en": "I want to be honest with you: the consultation is not a vote. But it is the best chance for your voice to be heard.",
+      "s": "Αντιδήμαρχος"
+     },
+     {
+      "x": "Σας ευχαριστώ. Αν έχετε ερωτήσεις, είμαι εδώ.",
+      "en": "Thank you. If you have any questions, I'm here.",
+      "s": "Αντιδήμαρχος"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "η αντιδήμαρχος",
+     "en": "deputy mayor (a woman)"
+    },
+    {
+     "x": "ο ομιλητής",
+     "en": "speaker"
+    },
+    {
+     "x": "ο υπολογιστής",
+     "en": "computer"
+    },
+    {
+     "x": "γραπτώς",
+     "en": "in writing"
+    },
+    {
+     "x": "ηλεκτρονικά",
+     "en": "online, electronically"
+    },
+    {
+     "x": "η ιστοσελίδα",
+     "en": "website"
+    },
+    {
+     "x": "το Γραφείο Πρωτοκόλλου",
+     "en": "registry office"
+    },
+    {
+     "x": "η επιχείρηση (οι επιχειρήσεις)",
+     "en": "business, firm"
+    },
+    {
+     "x": "ζωντανά",
+     "en": "live (on air)"
+    },
+    {
+     "x": "παίρνω τον λόγο",
+     "en": "I take the floor"
+    },
+    {
+     "x": "η υπηρεσία (οι υπηρεσίες)",
+     "en": "department, service"
+    },
+    {
+     "x": "η ψηφοφορία",
+     "en": "vote"
+    },
+    {
+     "x": "ακούγομαι (να ακουστεί)",
+     "en": "I am heard"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Το θέμα της διαβούλευσης είναι η ______ του λιμανιού.",
+     "en": "Gap: the subject of the consultation is the ______ on the harbour.",
+     "accept": [
+      "Μεγάλη Αποθήκη",
+      "μεγάλη αποθήκη",
+      "αποθήκη",
+      "Αποθήκη"
+     ]
+    },
+    {
+     "q": "Όσοι δεν έχουν υπολογιστή βλέπουν τα έγγραφα στο ______.",
+     "en": "Gap: those who have no computer see the documents at the ______.",
+     "accept": [
+      "Δημαρχείο",
+      "δημαρχείο",
+      "Γραφείο Πολεοδομίας",
+      "γραφείο πολεοδομίας",
+      "Δημαρχείο, στο Γραφείο Πολεοδομίας"
+     ]
+    },
+    {
+     "q": "Σχόλια μπορούν να υποβάλουν οι δημότες, οι κάτοικοι και οι ______.",
+     "en": "Gap: comments can be submitted by registered residents, inhabitants and ______.",
+     "accept": [
+      "φορείς",
+      "φορείς της πόλης",
+      "σύλλογοι, σχολεία και επιχειρήσεις",
+      "σύλλογοι"
+     ]
+    },
+    {
+     "q": "Τα σχόλια υποβάλλονται μόνο ______.",
+     "en": "Gap: comments are submitted only ______.",
+     "accept": [
+      "γραπτώς",
+      "γραπτά",
+      "γραπτώς, ηλεκτρονικά ή στο πρωτόκολλο",
+      "γραπτώς, ηλεκτρονικά ή στο Γραφείο Πρωτοκόλλου",
+      "γραπτά, όχι στο τηλέφωνο",
+      "γραπτώς, όχι στο τηλέφωνο"
+     ]
+    },
+    {
+     "q": "Η προθεσμία είναι ______ ημέρες.",
+     "en": "Gap: the deadline is ______ days.",
+     "accept": [
+      "τριάντα",
+      "30"
+     ]
+    },
+    {
+     "q": "Η συνεδρίαση θα γίνει στις ______ Μαΐου.",
+     "en": "Gap: the session will be held on ______ May.",
+     "accept": [
+      "20",
+      "είκοσι"
+     ]
+    },
+    {
+     "q": "Πρώτος θα μιλήσει ______.",
+     "en": "Gap: the first to speak will be ______.",
+     "accept": [
+      "ο εισηγητής",
+      "εισηγητής",
+      "ένας μηχανικός του Δήμου",
+      "ο μηχανικός",
+      "μηχανικός του Δήμου",
+      "ο εισηγητής, ένας μηχανικός του Δήμου",
+      "ένας μηχανικός"
+     ]
+    },
+    {
+     "q": "Τα σχέδια θα τα παρουσιάσει ______.",
+     "en": "Gap: the plans will be presented by ______.",
+     "accept": [
+      "ο αρχιτέκτονας",
+      "αρχιτέκτονας",
+      "ο αρχιτέκτονας του έργου"
+     ]
+    },
+    {
+     "q": "Κάθε ομιλητής θα έχει ______ λεπτά.",
+     "en": "Gap: each speaker will have ______ minutes.",
+     "accept": [
+      "τρία",
+      "3"
+     ]
+    },
+    {
+     "q": "Το δημοτικό συμβούλιο θα αποφασίσει τον ______.",
+     "en": "Gap: the town council will decide in ______.",
+     "accept": [
+      "Ιούνιο",
+      "Ιούνη",
+      "Ιούνιο, σε ανοιχτή συνεδρίαση"
+     ]
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-17-d1",
+   "title": "The notice",
+   "lines": [
+    {
+     "x": "Προβλέπεται η ανάπλαση του χώρου και η αξιοποίησή του.",
+     "en": "Provision is made for the redevelopment of the site and its use."
+    },
+    {
+     "x": "Απαιτείται η υποβολή γραπτών σχολίων από τους δημότες.",
+     "en": "Residents are required to submit written comments."
+    },
+    {
+     "x": "Τα σχόλια υποβάλλονται εντός της προθεσμίας στο Γραφείο Πρωτοκόλλου.",
+     "en": "Comments are submitted within the deadline at the Registry Office."
+    },
+    {
+     "x": "Ζητείται η διασφάλιση της τήρησης των όρων της μίσθωσης.",
+     "en": "It is requested that the terms of the lease be kept."
+    },
+    {
+     "x": "Η ανακοίνωση δημοσιεύτηκε στο πλαίσιο της δημόσιας διαβούλευσης.",
+     "en": "The notice was published as part of the public consultation."
+    },
+    {
+     "x": "Η δημόσια συνεδρίαση θα γίνει στη μεγάλη αίθουσα του Δημαρχείου.",
+     "en": "The public session will be held in the great hall of the town hall."
+    },
+    {
+     "x": "Οι φορείς της πόλης μπορούν να υποβάλουν υπόμνημα.",
+     "en": "The town's organisations can submit a memorandum."
+    },
+    {
+     "x": "Η εισηγήτρια θα παρουσιάσει την πρόταση και τις επιπτώσεις της.",
+     "en": "The rapporteur will present the proposal and its effects."
+    },
+    {
+     "x": "Η μελέτη και οι όροι της μίσθωσης βρίσκονται στη διάθεση του κοινού.",
+     "en": "The study and the terms of the lease are available to the public."
+    },
+    {
+     "x": "Σχόλια που θα υποβληθούν αργότερα δεν θα ληφθούν υπόψη.",
+     "en": "Comments submitted later will not be taken into account."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-17-tr1",
+   "title": "The residents' memorandum",
+   "intro": "The opening of the memorandum Kleio writes for the harbour residents, in formal but readable Greek. Belongs to is ανήκει σε; the Residents' Association is ο Σύλλογος Κατοίκων.",
+   "lines": [
+    {
+     "en": "To the Town Council of Ermoupoli",
+     "x": "Προς το Δημοτικό Συμβούλιο Ερμούπολης",
+     "alts": [
+      "Προς το Δημοτικό Συμβούλιο της Ερμούπολης",
+      "Προς το δημοτικό συμβούλιο Ερμούπολης",
+      "Προς το δημοτικό συμβούλιο της Ερμούπολης"
+     ]
+    },
+    {
+     "en": "Subject: Memorandum on the Big Warehouse",
+     "x": "Θέμα: Υπόμνημα για τη Μεγάλη Αποθήκη",
+     "alts": [
+      "Θέμα: Υπόμνημα σχετικά με τη Μεγάλη Αποθήκη",
+      "Θέμα: Υπόμνημα για τη Μεγάλη Αποθήκη."
+     ]
+    },
+    {
+     "en": "We are residents of the harbour and members of the Residents' Association.",
+     "x": "Είμαστε κάτοικοι του λιμανιού και μέλη του Συλλόγου Κατοίκων.",
+     "alts": [
+      "Είμαστε οι κάτοικοι του λιμανιού και μέλη του Συλλόγου Κατοίκων.",
+      "Είμαστε κάτοικοι του λιμανιού και μέλη του συλλόγου κατοίκων.",
+      "Είμαστε κάτοικοι του λιμανιού και μέλη του Συλλόγου Κατοίκων του λιμανιού."
+     ]
+    },
+    {
+     "en": "Many of us have lived opposite the warehouse for decades.",
+     "x": "Πολλοί από εμάς μένουμε απέναντι από την αποθήκη εδώ και δεκαετίες.",
+     "alts": [
+      "Πολλοί από εμάς ζούμε απέναντι από την αποθήκη εδώ και δεκαετίες.",
+      "Πολλοί από εμάς μένουμε απέναντι από την αποθήκη δεκαετίες.",
+      "Πολλοί από εμάς μένουμε εδώ και δεκαετίες απέναντι από την αποθήκη.",
+      "Πολλοί από εμάς ζούμε εδώ και δεκαετίες απέναντι από την αποθήκη.",
+      "Πολλοί από μας μένουμε απέναντι από την αποθήκη εδώ και δεκαετίες.",
+      "Πολλοί από εμάς μένουμε απέναντι στην αποθήκη εδώ και δεκαετίες."
+     ]
+    },
+    {
+     "en": "We ask that the lease contract should not be signed before the history of the building has been studied.",
+     "x": "Ζητάμε να μην υπογραφεί η σύμβαση μίσθωσης πριν μελετηθεί η ιστορία του κτιρίου.",
+     "alts": [
+      "Ζητάμε να μην υπογραφεί η σύμβαση μίσθωσης πριν να μελετηθεί η ιστορία του κτιρίου.",
+      "Ζητούμε να μην υπογραφεί η σύμβαση μίσθωσης πριν μελετηθεί η ιστορία του κτιρίου.",
+      "Ζητούμε να μην υπογραφεί η σύμβαση μίσθωσης πριν να μελετηθεί η ιστορία του κτιρίου.",
+      "Ζητάμε να μην υπογραφεί η σύμβαση της μίσθωσης πριν μελετηθεί η ιστορία του κτιρίου.",
+      "Ζητάμε να μην υπογραφεί η σύμβαση μίσθωσης προτού μελετηθεί η ιστορία του κτιρίου.",
+      "Ζητάμε να μην υπογραφεί η σύμβαση μίσθωσης πριν από τη μελέτη της ιστορίας του κτιρίου."
+     ]
+    },
+    {
+     "en": "The warehouse is not just a building: it is part of the memory of our town.",
+     "x": "Η αποθήκη δεν είναι απλώς ένα κτίριο: είναι μέρος της μνήμης της πόλης μας.",
+     "alts": [
+      "Η αποθήκη δεν είναι μόνο ένα κτίριο: είναι μέρος της μνήμης της πόλης μας.",
+      "Η αποθήκη δεν είναι απλώς ένα κτίριο. Είναι μέρος της μνήμης της πόλης μας.",
+      "Η αποθήκη δεν είναι μόνο ένα κτίριο. Είναι μέρος της μνήμης της πόλης μας.",
+      "Η αποθήκη δεν είναι απλώς ένα κτίριο: είναι κομμάτι της μνήμης της πόλης μας.",
+      "Η αποθήκη δεν είναι μόνο ένα κτίριο: είναι κομμάτι της μνήμης της πόλης μας.",
+      "Η αποθήκη δεν είναι απλώς ένα κτίριο, είναι μέρος της μνήμης της πόλης μας."
+     ]
+    },
+    {
+     "en": "For more than a century it has belonged to the life of the harbour.",
+     "x": "Εδώ και πάνω από έναν αιώνα ανήκει στη ζωή του λιμανιού.",
+     "alts": [
+      "Ανήκει στη ζωή του λιμανιού εδώ και πάνω από έναν αιώνα.",
+      "Εδώ και περισσότερο από έναν αιώνα ανήκει στη ζωή του λιμανιού.",
+      "Ανήκει στη ζωή του λιμανιού εδώ και περισσότερο από έναν αιώνα.",
+      "Πάνω από έναν αιώνα ανήκει στη ζωή του λιμανιού."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-17-b1",
+   "title": "The notice in plain Greek",
+   "sents": [
+    {
+     "x": "Με απλά λόγια, κυρ Βασίλη, ο Δήμος θέλει να νοικιάσει την αποθήκη σε μια εταιρεία για σαράντα χρόνια.",
+     "en": "In plain words, Mr Vasilis, the municipality wants to let the warehouse to a company for forty years.",
+     "s": "Κλειώ"
+    },
+    {
+     "x": "Η εταιρεία θα την επισκευάσει με δικά της χρήματα και θα την κάνει ξενοδοχείο.",
+     "en": "The company will repair it with its own money and turn it into a hotel.",
+     "s": "Κλειώ"
+    },
+    {
+     "x": "Όποιος ζει στην πόλη μπορεί να στείλει τη γνώμη του γραπτά, μέσα σε έναν μήνα, στην ιστοσελίδα του Δήμου ή στο Δημαρχείο.",
+     "en": "Anyone who lives in the town can send their opinion in writing within a month, on the municipality's website or at the town hall.",
+     "s": "Κλειώ"
+    },
+    {
+     "x": "Στις 20 Μαΐου θα γίνει μια ανοιχτή συνεδρίαση στο Δημαρχείο, όπου μπορεί να μιλήσει όποιος θέλει, για τρία λεπτά.",
+     "en": "On 20 May there will be an open session at the town hall, where anyone who wants to can speak, for three minutes.",
+     "s": "Κλειώ"
+    },
+    {
+     "x": "Το δημοτικό συμβούλιο θα αποφασίσει τον Ιούνιο.",
+     "en": "The town council will decide in June.",
+     "s": "Κλειώ"
+    },
+    {
+     "x": "Και μέχρι τότε, εμείς έχουμε πολλή δουλειά.",
+     "en": "And until then, we've got a lot of work to do.",
+     "s": "Κλειώ"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-17-sc1",
+   "title": "Calling the town hall about a consultation",
+   "brief": "Your town has opened a public consultation, and you want to send a comment. You ring the town hall's registry office. The clerk says εσείς to you, and you say εσείς to her.",
+   "turns": [
+    {
+     "npc": "Δημαρχείο, Γραφείο Πρωτοκόλλου, καλημέρα σας.",
+     "npcEn": "Town hall, Registry Office, good morning.",
+     "intent": "Greet her and say you're calling about the consultation: you want to submit a comment.",
+     "accept": [
+      "Καλημέρα σας. Σας τηλεφωνώ για τη διαβούλευση. Θα ήθελα να υποβάλω ένα σχόλιο.",
+      "Καλημέρα. Τηλεφωνώ για τη δημόσια διαβούλευση, γιατί θέλω να υποβάλω ένα σχόλιο.",
+      "Καλημέρα σας. Θα ήθελα να υποβάλω ένα σχόλιο για τη διαβούλευση."
+     ],
+     "require": [
+      {
+       "label": "the consultation: διαβούλευση",
+       "type": "contains",
+       "any": [
+        "διαβούλευση"
+       ]
+      },
+      {
+       "label": "a comment: σχόλιο",
+       "type": "contains",
+       "any": [
+        "σχόλιο",
+        "σχόλια",
+        "σχόλιό"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Βεβαίως. Τι θα θέλατε να μάθετε;",
+     "npcEn": "Of course. What would you like to know?",
+     "intent": "Ask whether you can send your comment by email.",
+     "accept": [
+      "Μπορώ να στείλω το σχόλιό μου με email;",
+      "Μπορώ να το υποβάλω ηλεκτρονικά;",
+      "Γίνεται να στείλω το σχόλιο με ηλεκτρονικό ταχυδρομείο;"
+     ],
+     "require": [
+      {
+       "label": "by email: με email, ηλεκτρονικά",
+       "type": "regex",
+       "pattern": "\\b(email|μ[εέ][ιίϊΐ]λ|[ηή]λ[εέ]κτρ[οό]ν[ιίϊΐ]κ|[ιίϊΐ]μ[εέ][ιίϊΐ]λ|e\\-mail)",
+       "flags": "i"
+      },
+      {
+       "label": "can I: μπορώ, γίνεται",
+       "type": "contains",
+       "any": [
+        "Μπορώ",
+        "μπορώ",
+        "Γίνεται",
+        "γίνεται",
+        "Μπορεί",
+        "μπορεί"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Όχι με απλό email. Υποβάλλεται ηλεκτρονικά, μέσα από την ιστοσελίδα του Δήμου, ή εδώ, στο Γραφείο Πρωτοκόλλου.",
+     "npcEn": "Not by ordinary email. It's submitted online, through the municipality's website, or here, at the Registry Office.",
+     "intent": "Ask what you have to put in the comment.",
+     "accept": [
+      "Και τι πρέπει να γράφει το σχόλιο;",
+      "Τι πρέπει να γράψω στο σχόλιό μου;",
+      "Τι πρέπει να περιλαμβάνει το σχόλιο;"
+     ],
+     "require": [
+      {
+       "label": "what: τι",
+       "type": "contains",
+       "any": [
+        "τι",
+        "Τι"
+       ]
+      },
+      {
+       "label": "write or include: γράψω, περιλαμβάνει",
+       "type": "regex",
+       "pattern": "\\b(γρ[αά]ψ|γρ[αά]φ|π[εέ]ρ[ιίϊΐ]λ[αά]μβ[αά]ν|π[εέ]ρ[ιίϊΐ][εέ]χ|β[αά]λ[ωώ])",
+       "flags": "i"
+      }
+     ]
+    },
+    {
+     "npc": "Το ονοματεπώνυμό σας, ένα τηλέφωνο ή μια διεύθυνση, και τη γνώμη σας. Καλό είναι να προτείνετε και κάτι συγκεκριμένο.",
+     "npcEn": "Your full name, a phone number or an address, and your opinion. It's good to propose something specific too.",
+     "intent": "Ask whether you have to be registered in the municipality: you've only lived here a year.",
+     "accept": [
+      "Πρέπει να είμαι δημότης; Μένω εδώ μόνο έναν χρόνο.",
+      "Πρέπει να είμαι γραμμένη στον Δήμο; Ζω εδώ μόνο έναν χρόνο.",
+      "Χρειάζεται να είμαι δημότισσα; Μένω εδώ μόνο έναν χρόνο."
+     ],
+     "require": [
+      {
+       "label": "registered: δημότης, γραμμένος",
+       "type": "regex",
+       "pattern": "\\b(δ[ηή]μ[οό]τ|γρ[αά]μμ[εέ]ν)",
+       "flags": "i"
+      },
+      {
+       "label": "a year: έναν χρόνο",
+       "type": "contains",
+       "any": [
+        "χρόνο",
+        "χρόνια",
+        "χρονιά"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Όχι, δεν χρειάζεται. Όλοι οι κάτοικοι μπορούν να υποβάλουν σχόλια.",
+     "npcEn": "No, there's no need. All residents can submit comments.",
+     "intent": "Ask whether you can also speak at the session on 20 May.",
+     "accept": [
+      "Μπορώ να μιλήσω και στη συνεδρίαση στις 20 Μαΐου;",
+      "Μπορώ επίσης να μιλήσω στη συνεδρίαση;",
+      "Θα μπορούσα να μιλήσω και στη δημόσια συνεδρίαση;"
+     ],
+     "require": [
+      {
+       "label": "speak: μιλήσω",
+       "type": "regex",
+       "pattern": "\\b(μ[ιίϊΐ]λ[ηή][σς]|π[αά]ρ[ωώ]\\s+τ[οό]ν\\s+λ[οό]γ[οό]|π[αά]ρ[ωώ]\\s+τ[οό]\\s+λ[οό]γ[οό])",
+       "flags": "i"
+      },
+      {
+       "label": "the session: συνεδρίαση",
+       "type": "contains",
+       "any": [
+        "συνεδρίαση"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ναι. Γράφετε το όνομά σας στην είσοδο της αίθουσας εκείνο το βράδυ, και έχετε τρία λεπτά.",
+     "npcEn": "Yes. You write your name at the entrance to the hall that evening, and you have three minutes.",
+     "intent": "Ask until when you can submit the comment.",
+     "accept": [
+      "Μέχρι πότε μπορώ να υποβάλω το σχόλιο;",
+      "Ως πότε πρέπει να το υποβάλω;",
+      "Ποια είναι η προθεσμία;"
+     ],
+     "require": [
+      {
+       "label": "until when, the deadline: μέχρι πότε, προθεσμία",
+       "type": "contains",
+       "any": [
+        "πότε",
+        "προθεσμία"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Μέχρι τις 17 Απριλίου. Μετά δεν λαμβάνονται υπόψη.",
+     "npcEn": "Until 17 April. After that they aren't taken into account.",
+     "intent": "Thank her politely and say goodbye.",
+     "accept": [
+      "Σας ευχαριστώ πολύ για τη βοήθεια. Καλή σας μέρα.",
+      "Ευχαριστώ πολύ. Χαίρετε.",
+      "Σας ευχαριστώ. Καλημέρα σας."
+     ],
+     "require": [
+      {
+       "label": "thanks: ευχαριστώ",
+       "type": "contains",
+       "any": [
+        "ευχαριστώ",
+        "Ευχαριστώ"
+       ]
+      },
+      {
+       "label": "polite: σας, Χαίρετε",
+       "type": "contains",
+       "any": [
+        "σας",
+        "Χαίρετε",
+        "χαίρετε"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-17-k1",
+   "title": "Local government and taking part",
+   "brief": "As in the speaking paper of the B2 exam: answer two warm-up questions, then speak for a minute or two on one question and compare two model answers, a full one and a thin one. Then discuss the hotel with Markos: he speaks three times, and you answer each time. Last, the role card, both sides.",
+   "prompts": [
+    {
+     "x": "Έχετε πάει ποτέ σε συνεδρίαση του δήμου ή σε συνέλευση κατοίκων;",
+     "en": "Have you ever been to a council session or a residents' meeting?",
+     "hints": [
+      "Ναι, πήγα ...",
+      "Όχι, δεν έχω πάει ποτέ, αλλά ...",
+      "Θυμάμαι ότι ..."
+     ],
+     "model": [
+      {
+       "x": "Ναι, πέρσι πήγα σε μια συνέλευση κατοίκων στη γειτονιά μου.",
+       "en": "Yes, last year I went to a residents' meeting in my neighbourhood."
+      },
+      {
+       "x": "Συζητούσαμε για ένα πάρκο που ήθελε να κλείσει ο δήμος.",
+       "en": "We were discussing a park that the council wanted to close."
+      },
+      {
+       "x": "Ήρθαν πολλοί, και στο τέλος το πάρκο έμεινε ανοιχτό.",
+       "en": "Lots of people came, and in the end the park stayed open."
+      }
+     ]
+    },
+    {
+     "x": "Τι θα αλλάζατε στη γειτονιά σας, αν μπορούσατε;",
+     "en": "What would you change in your neighbourhood, if you could?",
+     "hints": [
+      "Αν μπορούσα, θα ...",
+      "Θα έκλεινα ...",
+      "Έτσι ..."
+     ],
+     "model": [
+      {
+       "x": "Αν μπορούσα, θα φύτευα περισσότερα δέντρα στους δρόμους.",
+       "en": "If I could, I'd plant more trees in the streets."
+      },
+      {
+       "x": "Θα έκλεινα επίσης τον κεντρικό δρόμο για τα αυτοκίνητα τις Κυριακές.",
+       "en": "I'd also close the main road to cars on Sundays."
+      },
+      {
+       "x": "Έτσι τα παιδιά θα έπαιζαν έξω χωρίς κίνδυνο.",
+       "en": "That way the children would play outside safely."
+      }
+     ]
+    },
+    {
+     "x": "Ακούν πραγματικά οι δήμοι τους πολίτες σε μια διαβούλευση, ή είναι μόνο τύπος;",
+     "en": "Do councils really listen to citizens in a consultation, or is it just a formality? Speak for a minute or two: give both sides, an example and your view, and say one phrase of a notice in plain Greek. Then hear a full answer and a thin one.",
+     "hints": [
+      "Από τη μία ...",
+      "Από την άλλη ...",
+      "Για παράδειγμα, ...",
+      "Με απλά λόγια, ...",
+      "Άρα πιστεύω ότι ..."
+     ],
+     "model": [
+      {
+       "x": "Νομίζω ότι η απάντηση εξαρτάται από τον δήμο και, κυρίως, από τους πολίτες.",
+       "en": "I think the answer depends on the council and, above all, on the citizens."
+      },
+      {
+       "x": "Από τη μία, πολλές διαβουλεύσεις γίνονται όταν η απόφαση έχει ήδη παρθεί.",
+       "en": "On the one hand, many consultations take place when the decision has already been made."
+      },
+      {
+       "x": "Οι ανακοινώσεις είναι γραμμένες σε μια γλώσσα που δεν την καταλαβαίνει κανείς, και λίγοι συμμετέχουν.",
+       "en": "The notices are written in a language nobody understands, and few people take part."
+      },
+      {
+       "x": "Όταν διαβάζεις «προβλέπεται η ανάπλαση της περιοχής», δεν καταλαβαίνεις αμέσως ότι, με απλά λόγια, θα αλλάξει όλη η γειτονιά σου.",
+       "en": "When you read \"the redevelopment of the area is provided for\", you don't understand at once that, in plain words, your whole neighbourhood is going to change."
+      },
+      {
+       "x": "Από την άλλη, έχω δει διαβουλεύσεις που άλλαξαν πραγματικά ένα σχέδιο.",
+       "en": "On the other hand, I've seen consultations that really changed a plan."
+      },
+      {
+       "x": "Στην πόλη μου, πριν από λίγα χρόνια, οι γονείς ενός σχολείου υπέβαλαν ένα υπόμνημα για έναν νέο δρόμο, και ο δήμος άλλαξε τη διαδρομή του.",
+       "en": "In my town, a few years ago, the parents of a school submitted a memorandum about a new road, and the council changed its route."
+      },
+      {
+       "x": "Αυτό έγινε επειδή οι γονείς ήταν πολλοί και τα σχόλιά τους ήταν σαφή.",
+       "en": "That happened because there were a lot of parents and their comments were clear."
+      },
+      {
+       "x": "Άρα πιστεύω ότι μια διαβούλευση δεν είναι μόνο τύπος.",
+       "en": "So I believe a consultation isn't just a formality."
+      },
+      {
+       "x": "Είναι τόσο χρήσιμη όσο οι άνθρωποι που παίρνουν μέρος σε αυτήν.",
+       "en": "It's as useful as the people who take part in it."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Δεν ακούν, είναι μόνο για τα μάτια.",
+       "en": "They don't listen, it's just for show."
+      },
+      {
+       "x": "Οι δήμοι κάνουν ό,τι θέλουν.",
+       "en": "Councils do whatever they like."
+      },
+      {
+       "x": "Γι' αυτό εγώ δεν πηγαίνω.",
+       "en": "That's why I don't go."
+      }
+     ]
+    },
+    {
+     "x": "Το σχέδιο προβλέπει τη διατήρηση της πρόσοψης. Η ιστορία του κτιρίου διασφαλίζεται.",
+     "s": "Μάρκος",
+     "en": "Markos says: \"The plan provides for keeping the facade. The history of the building is safeguarded.\" Answer, objecting.",
+     "hints": [
+      "Η πρόσοψη ναι, αλλά ...",
+      "Τι σημαίνει πρακτικά ...;",
+      "Δεν συμφωνώ, γιατί ..."
+     ],
+     "model": [
+      {
+       "x": "Η πρόσοψη ναι, αλλά η ιστορία ενός κτιρίου δεν είναι μόνο οι τοίχοι του.",
+       "en": "The facade, yes, but a building's history isn't only its walls."
+      },
+      {
+       "x": "Τι σημαίνει πρακτικά «διασφαλίζεται»;",
+       "en": "What does \"safeguarded\" mean in practice?"
+      },
+      {
+       "x": "Αν μέσα γίνει ξενοδοχείο, οι κάτοικοι δεν θα μπαίνουν πια εκεί.",
+       "en": "If there's a hotel inside, the residents won't go in there any more."
+      },
+      {
+       "x": "Η ιστορία της αποθήκης είναι οι άνθρωποι που τη χρησιμοποιούσαν.",
+       "en": "The warehouse's history is the people who used it."
+      }
+     ]
+    },
+    {
+     "x": "Αν δεν γίνει ξενοδοχείο, ποιος θα πληρώσει; Απαιτείται ένα εκατομμύριο ευρώ.",
+     "s": "Μάρκος",
+     "en": "Markos: \"If it doesn't become a hotel, who will pay? A million euros is needed.\" Answer, conceding.",
+     "hints": [
+      "Είναι αλήθεια ότι ...",
+      "Θα μπορούσαν όμως ...",
+      "Έχεις δίκιο σε αυτό, αλλά ..."
+     ],
+     "model": [
+      {
+       "x": "Είναι αλήθεια ότι ο δήμος δεν έχει τόσα χρήματα.",
+       "en": "It's true that the council hasn't got that much money."
+      },
+      {
+       "x": "Θα μπορούσε όμως να ζητήσει χρηματοδότηση από ένα πρόγραμμα, όπως κάνουν άλλες πόλεις.",
+       "en": "But it could ask a programme for funding, as other towns do."
+      },
+      {
+       "x": "Ή η επισκευή θα μπορούσε να γίνει σιγά σιγά, έναν όροφο τη φορά.",
+       "en": "Or the repairs could be done little by little, one floor at a time."
+      }
+     ]
+    },
+    {
+     "x": "Εσύ θα μιλήσεις στη συνεδρίαση;",
+     "s": "Μάρκος",
+     "en": "Markos ends: \"Will you speak at the session?\" Answer with a reason.",
+     "hints": [
+      "Δεν είμαι δημότης, αλλά ...",
+      "Δεν είμαι δημότισσα, αλλά ...",
+      "Θα προτιμούσα να ...",
+      "Ναι, γιατί ..."
+     ],
+     "model": [
+      {
+       "x": "Δεν είμαι δημότισσα, αλλά μένω εδώ, και η γνώμη μου μετράει.",
+       "en": "I'm not registered here, but I live here, and my opinion counts."
+      },
+      {
+       "x": "Θα προτιμούσα όμως να υποβάλω ένα γραπτό σχόλιο.",
+       "en": "But I'd rather submit a written comment."
+      },
+      {
+       "x": "Στα ελληνικά γράφω καλύτερα απ' ό,τι μιλάω μπροστά σε πολύ κόσμο.",
+       "en": "In Greek I write better than I speak in front of a lot of people."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Role card, A: a week ago you sent your written comment to the town hall by registered post. The town hall says it never arrived, and the deadline is tomorrow. Ask the post office clerk to trace it, then ask the town hall clerk to accept a copy today.",
+     "hints": [
+      "Έστειλα ένα συστημένο γράμμα ...",
+      "Μπορείτε να ελέγξετε ...;",
+      "Η προθεσμία λήγει αύριο.",
+      "Θα σας παρακαλούσα να ..."
+     ],
+     "model": [
+      {
+       "x": "Καλημέρα σας. Πριν από μία εβδομάδα έστειλα ένα συστημένο γράμμα στο Δημαρχείο.",
+       "en": "Good morning. A week ago I sent a registered letter to the town hall."
+      },
+      {
+       "x": "Ήταν το σχόλιό μου για τη διαβούλευση, αλλά στο Δημαρχείο λένε ότι δεν έφτασε ποτέ.",
+       "en": "It was my comment for the consultation, but at the town hall they say it never arrived."
+      },
+      {
+       "x": "Εδώ είναι η απόδειξη. Μπορείτε να ελέγξετε πού βρίσκεται;",
+       "en": "Here's the receipt. Can you check where it is?"
+      },
+      {
+       "x": "Η προθεσμία λήγει αύριο, και το γράμμα χάθηκε χωρίς να φταίω εγώ.",
+       "en": "The deadline is tomorrow, and the letter was lost through no fault of mine."
+      },
+      {
+       "x": "Θα σας παρακαλούσα να δεχτείτε ένα αντίγραφο σήμερα, μαζί με την απόδειξη του ταχυδρομείου.",
+       "en": "I would be grateful if you would accept a copy today, together with the post office receipt."
+      }
+     ]
+    },
+    {
+     "x": "Καλημέρα σας. Πριν από μία εβδομάδα έστειλα ένα συστημένο γράμμα στο Δημαρχείο, αλλά δεν έφτασε ποτέ. Η προθεσμία λήγει αύριο.",
+     "en": "Now you're B, the town hall clerk. A says: \"Good morning. A week ago I sent a registered letter to the town hall, but it never arrived. The deadline is tomorrow.\" The post office has just told you the letter was delivered to another office of the town hall by mistake. Apologise, say it has been found, and accept the copy with today's date.",
+     "hints": [
+      "Λυπάμαι πολύ, ...",
+      "Το γράμμα σας παραδόθηκε ...",
+      "Το βρήκαμε ...",
+      "Δεχόμαστε ..."
+     ],
+     "model": [
+      {
+       "x": "Λυπάμαι πολύ. Μας τηλεφώνησαν από το ταχυδρομείο: το γράμμα σας παραδόθηκε κατά λάθος στο Γραφείο Πολεοδομίας.",
+       "en": "I'm very sorry. The post office has rung us: your letter was delivered to the Planning Office by mistake."
+      },
+      {
+       "x": "Το βρήκαμε σήμερα το πρωί.",
+       "en": "We found it this morning."
+      },
+      {
+       "x": "Δεχόμαστε κανονικά και το αντίγραφό σας, με τη σημερινή ημερομηνία.",
+       "en": "We'll accept your copy too, as normal, with today's date."
+      },
+      {
+       "x": "Την επόμενη φορά μπορείτε να το υποβάλετε και ηλεκτρονικά, από την ιστοσελίδα του Δήμου.",
+       "en": "Next time you can also submit it online, on the municipality's website."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-17-w1",
+   "title": "Send a comment",
+   "prompt": "Exam task A. Write a letter of about 200 words to a friend (εσύ) who lives in your town. Explain the public consultation on a plan for the town (what the plan is, how comments are sent, the deadline), and persuade her to send a comment. Write in Greek.",
+   "minWords": 180,
+   "maxWords": 240,
+   "plan": [
+    "Αγαπητή and the name, and a question (πώς είσαι;)",
+    "Why you are writing: the consultation and the plan, in plain words",
+    "How it works: who can send comments, how, and by when",
+    "Why she should take part: two reasons (πρώτα απ' όλα ..., επιπλέον ...)",
+    "What a good comment is like: short, with a proposal",
+    "A last push (Μην το αφήσεις για αργότερα) and Φιλιά"
+   ],
+   "checks": [
+    {
+     "label": "at least 180 words",
+     "type": "minWords",
+     "n": 180
+    },
+    {
+     "label": "a friendly opening: Αγαπητή, Γεια σου",
+     "type": "contains",
+     "any": [
+      "Αγαπητή",
+      "Αγαπητέ",
+      "Γεια σου"
+     ]
+    },
+    {
+     "label": "the consultation: διαβούλευση",
+     "type": "contains",
+     "any": [
+      "διαβούλευση",
+      "διαβούλευσης"
+     ]
+    },
+    {
+     "label": "how and by when: προθεσμία, μέχρι",
+     "type": "contains",
+     "any": [
+      "προθεσμία",
+      "μέχρι",
+      "ως τις",
+      "έως"
+     ]
+    },
+    {
+     "label": "persuading: πρέπει, σε παρακαλώ, στείλε",
+     "type": "contains",
+     "any": [
+      "πρέπει",
+      "παρακαλώ",
+      "στείλε",
+      "γράψε",
+      "μην το αφήσεις",
+      "αξίζει"
+     ]
+    },
+    {
+     "label": "a friendly closing: Φιλιά",
+     "type": "contains",
+     "any": [
+      "Φιλιά",
+      "φιλιά",
+      "Με αγάπη",
+      "Τα λέμε"
+     ]
+    }
+   ],
+   "model": "Αγαπητή Ελένη, πώς είσαι; Σου γράφω γιατί ο δήμος μας άνοιξε επιτέλους τη δημόσια διαβούλευση για το παλιό σινεμά της πλατείας. Με απλά λόγια, θέλει να το γκρεμίσει και να φτιάξει στη θέση του έναν χώρο στάθμευσης με διακόσιες θέσεις. Όλοι όσοι ζουν στην πόλη μπορούν να στείλουν σχόλια, ηλεκτρονικά ή στο Δημαρχείο, μέχρι το τέλος του μήνα. Γι' αυτό σε παρακαλώ να γράψεις κι εσύ λίγες γραμμές. Πρώτα απ' όλα, εσύ μένεις στην πλατεία εδώ και είκοσι χρόνια και ξέρεις καλύτερα από όλους τι σημαίνει αυτό το σινεμά για τη γειτονιά. Επιπλέον, η γνώμη σου μετράει: πέρσι, σε μια άλλη διαβούλευση, ο δήμος άλλαξε ένα σχέδιο επειδή οι κάτοικοι έστειλαν πολλά σχόλια. Δεν χρειάζεται να γράψεις πολλά. Ένα καλό σχόλιο είναι σύντομο και προτείνει κάτι. Θα μπορούσες, για παράδειγμα, να προτείνεις να γίνει το σινεμά πολιτιστικό κέντρο για τους νέους. Αν θέλεις, ελάτε το Σάββατο με τον Νίκο στο σπίτι μου, και θα τα γράψουμε μαζί πίνοντας καφέ. Μην το αφήσεις για αργότερα, γιατί η προθεσμία λήγει σε δύο εβδομάδες. Θα χαρώ πολύ να σε δω ξανά μετά από τόσο καιρό. Περιμένω νέα σου! Φιλιά πολλά"
+  },
+  {
+   "id": "b2-17-w2",
+   "title": "A comment to a consultation",
+   "prompt": "Exam task B. Write a comment of about 200 words to a public consultation on a plan in your area (εσείς). Say who you are, what you support in the plan and what you object to, and make one specific proposal. Use the nominal style with care: no more than two genitives in a row. Write in Greek.",
+   "minWords": 180,
+   "maxWords": 240,
+   "plan": [
+    "Προς τον Δήμο ... and Θέμα: ...",
+    "Who you are and why you are writing (Είμαι κάτοικος ... εδώ και ...)",
+    "What you support (Συμφωνώ με ..., θετική είναι η ...)",
+    "What you object to, with a reason (Διαφωνώ όμως με ..., διότι ...)",
+    "One specific proposal (Προτείνω ..., Ζητώ να ...)",
+    "Closing: Παρακαλώ να ληφθεί υπόψη το σχόλιό μου. Με εκτίμηση, and your name"
+   ],
+   "checks": [
+    {
+     "label": "at least 180 words",
+     "type": "minWords",
+     "n": 180
+    },
+    {
+     "label": "a formal opening: Προς, Αξιότιμοι",
+     "type": "regex",
+     "pattern": "\\b(πρ[οό][σς]|[αά]ξ[ιίϊΐ][οό]τ[ιίϊΐ]μ)",
+     "flags": "i"
+    },
+    {
+     "label": "who you are: κάτοικος, δημότης",
+     "type": "regex",
+     "pattern": "\\b(κ[αά]τ[οό][ιίϊΐ]κ[οό][σς]|δ[ηή]μ[οό]τ|μ[εέ]ν[ωώ]|ζ[ωώ])",
+     "flags": "i"
+    },
+    {
+     "label": "what you support: συμφωνώ, θετικός",
+     "type": "regex",
+     "pattern": "\\b([σς][υύϋΰ]μφ[ωώ]ν[ωώ]|θ[εέ]τ[ιίϊΐ]κ|[υύϋΰ]π[οό][σς]τ[ηή]ρ[ιίϊΐ]ζ[ωώ])",
+     "flags": "i"
+    },
+    {
+     "label": "what you object to: διαφωνώ, ανησυχώ",
+     "type": "regex",
+     "pattern": "\\b(δ[ιίϊΐ][αά]φ[ωώ]ν[ωώ]|[αά]ντ[ιίϊΐ]θ[εέ]τ|[αά]ν[ηή][σς][υύϋΰ]χ)",
+     "flags": "i"
+    },
+    {
+     "label": "a proposal: προτείνω, ζητώ",
+     "type": "contains",
+     "any": [
+      "προτείνω",
+      "Προτείνω",
+      "ζητώ",
+      "Ζητώ",
+      "ζητάμε",
+      "Ζητάμε"
+     ]
+    },
+    {
+     "label": "a formal closing: Με εκτίμηση",
+     "type": "contains",
+     "any": [
+      "Με εκτίμηση",
+      "με εκτίμηση"
+     ]
+    }
+   ],
+   "model": "Προς τον Δήμο. Θέμα: Σχόλιο για την ανάπλαση της παραλίας. Είμαι κάτοικος της οδού Θάλασσας εδώ και δώδεκα χρόνια και μητέρα δύο παιδιών, και σας γράφω στο πλαίσιο της δημόσιας διαβούλευσης. Συμφωνώ με το μεγαλύτερο μέρος της πρότασης. Θετική είναι κυρίως η βελτίωση της πρόσβασης στην παραλία για τα καροτσάκια και τα αναπηρικά αμαξίδια, καθώς και τα καινούργια φώτα. Διαφωνώ όμως με τον χώρο στάθμευσης για εκατό αυτοκίνητα πάνω στην άμμο, διότι θα χαθεί το μισό από το μοναδικό ελεύθερο κομμάτι της παραλίας. Επιπλέον, οι περιβαλλοντικές επιπτώσεις δεν αναφέρονται πουθενά στη μελέτη. Τα αυτοκίνητα θα φέρουν θόρυβο και σκόνη, και τα παιδιά δεν θα μπορούν να παίζουν με ασφάλεια. Προτείνω λοιπόν να γίνει ο χώρος στάθμευσης στο οικόπεδο πίσω από το γήπεδο, που απέχει μόλις τρία λεπτά με τα πόδια. Η παραλία μπορεί να μείνει ελεύθερη, με δέντρα και παγκάκια. Έτσι θα κερδίσουν και οι κάτοικοι και οι επισκέπτες, και η γειτονιά θα κρατήσει τον χαρακτήρα της. Ζητώ επίσης να δημοσιευτεί η περιβαλλοντική μελέτη πριν από την τελική απόφαση. Θα ήθελα, τέλος, να μιλήσω στη δημόσια συνεδρίαση. Παρακαλώ να ληφθεί υπόψη το σχόλιό μου. Με εκτίμηση, Άννα Δημητρίου"
+  }
+ ],
+ "test": [
+  {
+   "kind": "gap",
+   "lesson": "b2-17-l1",
+   "q": "Μια συνταξιούχος δασκάλα διάβασε τρεις φορές την ___ του Δήμου για τη Μεγάλη Αποθήκη και δεν την κατάλαβε.",
+   "x": "ανακοίνωση",
+   "en": "Summary of the article (1 of 7): A retired teacher read the municipality's notice about the Big Warehouse three times and didn't understand it.",
+   "why": "η ανακοίνωση: the notice."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-17-l1",
+   "q": "Η διαβούλευση δεν είναι ___: την τελική απόφαση την παίρνει το δημοτικό συμβούλιο.",
+   "x": "ψηφοφορία",
+   "en": "Summary of the article (2 of 7): A consultation is not a vote: the town council takes the final decision.",
+   "why": "η ψηφοφορία: a vote."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-17-l1",
+   "q": "Η διαδικασία έχει τρία ___: η πρόταση δημοσιεύεται, οι πολίτες υποβάλλουν σχόλια και γίνεται δημόσια συνεδρίαση.",
+   "x": "στάδια",
+   "en": "Summary of the article (3 of 7): The procedure has three stages: the proposal is published, citizens submit comments, and a public session is held.",
+   "why": "τα στάδια: the stages."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-17-l1",
+   "q": "Ένα χρήσιμο σχόλιο είναι σύντομο και προτείνει κάτι ___.",
+   "x": "συγκεκριμένο",
+   "en": "Summary of the article (4 of 7): A useful comment is short and proposes something specific.",
+   "why": "κάτι συγκεκριμένο: something specific."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-17-l2",
+   "q": "Πολλοί πολίτες δεν συμμετέχουν, γιατί η ___ των ανακοινώσεων τους κουράζει.",
+   "x": "γλώσσα",
+   "en": "Summary of the article (5 of 7): Many citizens don't take part, because the language of the notices tires them.",
+   "why": "η γλώσσα: the language."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-17-l2",
+   "q": "Υπάρχουν διαβουλεύσεις που ___ ένα σχέδιο, και άλλες που δεν άλλαξαν τίποτα.",
+   "x": "άλλαξαν",
+   "en": "Summary of the article (6 of 7): There are consultations that changed a plan, and others that changed nothing.",
+   "why": "άλλαξαν: they changed, in the past as in the article."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-17-l2",
+   "q": "Κατά τον συγγραφέα, μια διαβούλευση είναι τόσο καλή όσο οι πολίτες που ___ σε αυτήν.",
+   "x": "συμμετέχουν",
+   "en": "Summary of the article (7 of 7): According to the writer, a consultation is as good as the citizens who take part in it.",
+   "why": "συμμετέχω σε: I take part in."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-17-l1",
+   "q": "Χτες ___ το υπόμνημα των κατοίκων.",
+   "en": "The residents' memorandum was submitted yesterday.",
+   "options": [
+    "υποβάλλεται",
+    "υποβλήθηκε",
+    "θα υποβληθεί"
+   ],
+   "answer": 1,
+   "why": "Yesterday: the passive past, υποβλήθηκε."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-17-l1",
+   "q": "Στη χτεσινή συνεδρίαση ο εισηγητής ___ να εγκριθεί η πρόταση. (εισηγούμαι)",
+   "x": "εισηγήθηκε",
+   "en": "At yesterday's session the rapporteur recommended that the proposal be approved.",
+   "why": "εισηγούμαι, εισηγήθηκε."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-17-l1",
+   "en": "Who will represent the museum at the session?",
+   "x": "Ποιος θα εκπροσωπήσει το μουσείο στη συνεδρίαση;",
+   "alts": [
+    "Ποια θα εκπροσωπήσει το μουσείο στη συνεδρίαση;",
+    "Ποιος θα εκπροσωπεί το μουσείο στη συνεδρίαση;",
+    "Ποια θα εκπροσωπεί το μουσείο στη συνεδρίαση;",
+    "Στη συνεδρίαση ποιος θα εκπροσωπήσει το μουσείο;"
+   ],
+   "why": "One act in the future: θα εκπροσωπήσει."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-17-l1",
+   "bad": "Θα υποβάλλω το σχόλιό μου αύριο το πρωί.",
+   "x": "Θα υποβάλω το σχόλιό μου αύριο το πρωί.",
+   "alts": [
+    "Αύριο το πρωί θα υποβάλω το σχόλιό μου.",
+    "Θα υποβάλω αύριο το πρωί το σχόλιό μου."
+   ],
+   "en": "I'll submit my comment tomorrow morning.",
+   "why": "One act in the future: θα υποβάλω, one λ."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-17-l1",
+   "x": "Το θέμα της αποθήκης δεν είναι στην ημερήσια διάταξη της αποψινής συνεδρίασης.",
+   "q": "Τι ξέρουμε;",
+   "en": "What do we know?",
+   "options": [
+    "Απόψε δεν θα συζητηθεί η αποθήκη.",
+    "Απόψε θα αποφασίσουν για την αποθήκη.",
+    "Η αποψινή συνεδρίαση ακυρώθηκε."
+   ],
+   "optionsEn": [
+    "The warehouse won't be discussed tonight.",
+    "Tonight they will decide about the warehouse.",
+    "Tonight's session has been cancelled."
+   ],
+   "answer": 0,
+   "why": "Not on the agenda: not discussed."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-17-l2",
+   "q": "___ ειδική άδεια για στάθμευση στο λιμάνι.",
+   "en": "A special permit is required for parking at the harbour.",
+   "options": [
+    "Απαιτούνται",
+    "Απαιτεί",
+    "Απαιτείται"
+   ],
+   "answer": 2,
+   "why": "One thing, no person: απαιτείται."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-17-l2",
+   "q": "Ο Δήμος θα βελτιώσει την πρόσβαση στο λιμάνι: προβλέπεται η ___ της πρόσβασης.",
+   "x": "βελτίωση",
+   "en": "The municipality will improve access to the harbour: better access is provided for.",
+   "why": "βελτιώνω, η βελτίωση."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-17-l2",
+   "en": "The plan provides for the redevelopment of the harbour.",
+   "x": "Το σχέδιο προβλέπει την ανάπλαση του λιμανιού.",
+   "alts": [
+    "Το σχέδιο προβλέπει ανάπλαση του λιμανιού."
+   ],
+   "why": "The plan is the subject: το σχέδιο προβλέπει."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-17-l2",
+   "bad": "Το μουσείο ανάδειξε τη συλλογή του με μια νέα έκθεση.",
+   "x": "Το μουσείο ανέδειξε τη συλλογή του με μια νέα έκθεση.",
+   "en": "The museum showed off its collection with a new exhibition.",
+   "why": "The inner ε takes the stress: ανέδειξε."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-17-l2",
+   "x": "Προβλέπεται η δημιουργία χώρου στάθμευσης στο ισόγειο.",
+   "q": "Τι λέει η ανακοίνωση;",
+   "en": "What does the notice say?",
+   "options": [
+    "Κάποιος λέει ότι θα έρθουν πολλά αυτοκίνητα.",
+    "Στο ισόγειο θα γίνει χώρος για αυτοκίνητα.",
+    "Στο ισόγειο απαγορεύεται η στάθμευση."
+   ],
+   "optionsEn": [
+    "Someone says a lot of cars will come.",
+    "A space for cars will be made on the ground floor.",
+    "Parking is not allowed on the ground floor."
+   ],
+   "answer": 1,
+   "why": "Προβλέπεται: the plan provides for it."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-17-l3",
+   "q": "Η πρώτη ___ των κουτιών έγινε πριν από τριάντα χρόνια.",
+   "en": "The first inventory of the boxes was done thirty years ago.",
+   "options": [
+    "σήμανση",
+    "απογραφή",
+    "ετικέτα"
+   ],
+   "answer": 1,
+   "why": "η απογραφή: counting and listing every item."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b2-17-l3",
+   "q": "Η πρώτη λίστα είχε λάθη, γι' αυτό θα γίνει ___ απογραφή. (again, formal)",
+   "x": "εκ νέου",
+   "en": "The first list had mistakes, so a new inventory will be made.",
+   "why": "Again, formal and fixed: εκ νέου."
+  },
+  {
+   "kind": "type",
+   "lesson": "b2-17-l3",
+   "en": "The archive will remain closed during the reorganisation.",
+   "x": "Το αρχείο θα παραμείνει κλειστό κατά τη διάρκεια της αναδιοργάνωσης.",
+   "alts": [
+    "Το αρχείο θα μείνει κλειστό κατά τη διάρκεια της αναδιοργάνωσης.",
+    "Κατά τη διάρκεια της αναδιοργάνωσης το αρχείο θα παραμείνει κλειστό.",
+    "Κατά τη διάρκεια της αναδιοργάνωσης, το αρχείο θα παραμείνει κλειστό.",
+    "Κατά τη διάρκεια της αναδιοργάνωσης το αρχείο θα μείνει κλειστό.",
+    "Το αρχείο θα παραμείνει κλειστό όσο διαρκεί η αναδιοργάνωση."
+   ]
+  },
+  {
+   "kind": "fix",
+   "lesson": "b2-17-l3",
+   "bad": "Η φωτογραφία βρέθηκε σε λάθη φάκελο.",
+   "x": "Η φωτογραφία βρέθηκε σε λάθος φάκελο.",
+   "alts": [
+    "Η φωτογραφία βρέθηκε σε λανθασμένο φάκελο."
+   ],
+   "en": "The photograph was found in the wrong folder.",
+   "why": "λάθος never changes: σε λάθος κουτί."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b2-17-l3",
+   "x": "Η τοποθέτηση του εκπροσώπου του συλλόγου στη συνέλευση ήταν πολύ σύντομη.",
+   "q": "Τι ήταν σύντομο;",
+   "en": "What was short?",
+   "options": [
+    "το ταξίδι του",
+    "η θέση όπου κάθισε",
+    "αυτό που είπε στη συνέλευση"
+   ],
+   "optionsEn": [
+    "his journey",
+    "the seat where he sat",
+    "what he said at the meeting"
+   ],
+   "answer": 2,
+   "why": "η τοποθέτηση at a meeting: a statement of your view."
+  }
+ ]
+}
