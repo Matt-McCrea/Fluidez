@@ -175,7 +175,7 @@ const rng = () => { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed
 
 // ---- the audio: another site, cross-origin, its own cache; and none at all -----------------------------------
 {
-  ok(!EL.has('γεια') && EL.play('γεια', 'el') === false, 'with an empty audio map there is no clip and play does nothing');
+  ok(!EL.has('ξξξ') && EL.play('ξξξ', 'el') === false, 'with no clip for a text, play does nothing');
   W.EL_AUDIO['γεια|el'] = 'audio/p-aaaa.bin#0,8';
   ok(EL.has('γεια') && EL.has('γεια', 'el'), 'a mapped clip is found');
   played.length = 0;

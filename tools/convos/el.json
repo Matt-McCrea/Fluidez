@@ -1,0 +1,279 @@
+[
+  {
+    "id": "kiosk", "en": "At the kiosk", "th": "shop", "b": "A1", "you": "a",
+    "roles": { "a": "You", "b": "Kiosk owner" }, "sex": { "a": "m", "b": "m" },
+    "n": "A stranger serving you, so εσείς.",
+    "lines": [
+      { "who": "b", "el": "Γεια σας! Παρακαλώ;", "en": "Hello! What can I get you?" },
+      { "who": "a", "el": "Ένα νερό, παρακαλώ.", "en": "A water, please." },
+      { "who": "b", "el": "Μικρό ή μεγάλο;", "en": "Small or large?" },
+      { "who": "a", "el": "Μεγάλο. Έχετε και χαρτομάντιλα;", "en": "Large. Do you have tissues too?" },
+      { "who": "b", "el": "Ναι, βέβαια. Ορίστε. Κάτι άλλο;", "en": "Yes, of course. Here you are. Anything else?" },
+      { "who": "a", "el": "Όχι, τίποτα άλλο. Πόσο κάνουν;", "en": "No, nothing else. How much are they?" },
+      { "who": "b", "el": "Το νερό ένα ευρώ, τα χαρτομάντιλα πενήντα λεπτά. Ένα και πενήντα.", "en": "The water is one euro, the tissues fifty cents. One fifty." },
+      { "who": "a", "el": "Έχω μόνο είκοσι ευρώ. Είναι εντάξει;", "en": "I've only got a twenty. Is that OK?" },
+      { "who": "b", "el": "Δεν πειράζει. Ορίστε τα ρέστα σας.", "en": "No problem. Here's your change." },
+      { "who": "a", "el": "Ευχαριστώ, καλή συνέχεια!", "en": "Thanks, have a good day!" }
+    ]
+  },
+  {
+    "id": "bakery", "en": "At the bakery", "th": "food", "b": "A1", "you": "a",
+    "roles": { "a": "You", "b": "Baker" }, "sex": { "a": "f", "b": "f" },
+    "lines": [
+      { "who": "b", "el": "Καλημέρα σας! Τι θα πάρετε;", "en": "Good morning! What will you have?" },
+      { "who": "a", "el": "Καλημέρα. Ένα ψωμί, παρακαλώ.", "en": "Good morning. A loaf of bread, please." },
+      { "who": "b", "el": "Άσπρο ή χωριάτικο;", "en": "White or country bread?" },
+      { "who": "a", "el": "Χωριάτικο. Είναι φρέσκο;", "en": "Country bread. Is it fresh?" },
+      { "who": "b", "el": "Ναι, είναι ακόμα ζεστό. Να το κόψω;", "en": "Yes, it's still warm. Shall I slice it?" },
+      { "who": "a", "el": "Ναι, παρακαλώ. Και δύο τυρόπιτες.", "en": "Yes, please. And two cheese pies." },
+      { "who": "b", "el": "Τελείωσαν οι τυρόπιτες, δυστυχώς. Έχουμε σπανακόπιτες.", "en": "The cheese pies have run out, I'm afraid. We have spinach pies." },
+      { "who": "a", "el": "Εντάξει, δύο σπανακόπιτες τότε.", "en": "All right, two spinach pies then." },
+      { "who": "b", "el": "Τρία ογδόντα. Μετρητά ή κάρτα;", "en": "Three eighty. Cash or card?" },
+      { "who": "a", "el": "Με κάρτα, παρακαλώ.", "en": "By card, please." }
+    ]
+  },
+  {
+    "id": "taverna", "en": "Dinner at a taverna", "th": "food", "b": "A1", "you": "a",
+    "roles": { "a": "You", "b": "Waiter" }, "sex": { "a": "m", "b": "m" },
+    "lines": [
+      { "who": "b", "el": "Καλησπέρα σας! Πόσα άτομα είστε;", "en": "Good evening! How many of you are there?" },
+      { "who": "a", "el": "Δύο. Έχετε ένα τραπέζι έξω;", "en": "Two. Do you have a table outside?" },
+      { "who": "b", "el": "Βεβαίως, ελάτε από εδώ. Ορίστε ο κατάλογος.", "en": "Certainly, come this way. Here's the menu." },
+      { "who": "a", "el": "Ευχαριστώ. Τι έχετε σήμερα;", "en": "Thank you. What do you have today?" },
+      { "who": "b", "el": "Σήμερα έχουμε γεμιστά και μουσακά. Είναι σπιτικά.", "en": "Today we have stuffed vegetables and moussaka. They're home made." },
+      { "who": "a", "el": "Θα πάρουμε γεμιστά και μια χωριάτικη.", "en": "We'll have the stuffed vegetables and a Greek salad." },
+      { "who": "b", "el": "Πολύ ωραία. Και τι θα πιείτε;", "en": "Very good. And what will you drink?" },
+      { "who": "a", "el": "Μισό κιλό λευκό κρασί και ένα μπουκάλι νερό.", "en": "Half a litre of white wine and a bottle of water." },
+      { "who": "b", "el": "Αμέσως!", "en": "Right away!" },
+      { "who": "a", "el": "Ήταν πολύ νόστιμα! Τον λογαριασμό, παρακαλώ.", "en": "That was delicious! The bill, please." },
+      { "who": "b", "el": "Ευχαριστούμε πολύ! Καλό βράδυ!", "en": "Thank you very much! Have a good evening!" }
+    ]
+  },
+  {
+    "id": "pharmacy", "en": "At the pharmacy", "th": "health", "b": "A1", "you": "a",
+    "roles": { "a": "You (a woman)", "b": "Pharmacist" }, "sex": { "a": "f", "b": "f" },
+    "lines": [
+      { "who": "b", "el": "Γεια σας! Πώς μπορώ να σας βοηθήσω;", "en": "Hello! How can I help you?" },
+      { "who": "a", "el": "Πονάει το κεφάλι μου από χτες.", "en": "I've had a headache since yesterday." },
+      { "who": "b", "el": "Έχετε και πυρετό;", "en": "Do you have a temperature too?" },
+      { "who": "a", "el": "Όχι, πυρετό δεν έχω. Είμαι μόνο κουρασμένη.", "en": "No, I don't have a temperature. I'm just tired." },
+      { "who": "b", "el": "Πήρατε κάτι για τον πόνο;", "en": "Did you take anything for the pain?" },
+      { "who": "a", "el": "Όχι, δεν πήρα τίποτα ακόμα.", "en": "No, I haven't taken anything yet." },
+      { "who": "b", "el": "Πάρτε αυτά τα χάπια. Ένα κάθε οχτώ ώρες, μετά το φαγητό.", "en": "Take these tablets. One every eight hours, after food." },
+      { "who": "a", "el": "Μετά το φαγητό, εντάξει. Πόσο κάνουν;", "en": "After food, OK. How much are they?" },
+      { "who": "b", "el": "Τέσσερα ευρώ. Και πίνετε πολύ νερό!", "en": "Four euros. And drink plenty of water!" },
+      { "who": "a", "el": "Ευχαριστώ πολύ για τη βοήθεια.", "en": "Thank you very much for your help." },
+      { "who": "b", "el": "Περαστικά!", "en": "Get well soon!" }
+    ]
+  },
+  {
+    "id": "taxi", "en": "A taxi to the port", "th": "travel", "b": "A1", "you": "a",
+    "roles": { "a": "You", "b": "Taxi driver" }, "sex": { "a": "m", "b": "m" },
+    "lines": [
+      { "who": "a", "el": "Καλησπέρα. Στον Πειραιά, στο λιμάνι, παρακαλώ.", "en": "Good evening. To Piraeus, to the port, please." },
+      { "who": "b", "el": "Για ποιο νησί;", "en": "Which island are you going to?" },
+      { "who": "a", "el": "Για τη Νάξο. Το πλοίο φεύγει στις εφτά και μισή.", "en": "Naxos. The ferry leaves at half past seven." },
+      { "who": "b", "el": "Εντάξει, ξέρω πού είναι. Πάμε!", "en": "OK, I know where it is. Let's go!" },
+      { "who": "a", "el": "Πόση ώρα κάνουμε;", "en": "How long will it take us?" },
+      { "who": "b", "el": "Με αυτή την κίνηση, μισή ώρα περίπου.", "en": "With this traffic, about half an hour." },
+      { "who": "a", "el": "Και πόσο θα κάνει περίπου;", "en": "And about how much will it be?" },
+      { "who": "b", "el": "Γύρω στα είκοσι πέντε ευρώ.", "en": "Around 25 euros." },
+      { "who": "a", "el": "Σταματήστε εδώ, παρακαλώ. Κρατήστε τα ρέστα.", "en": "Stop here, please. Keep the change." },
+      { "who": "b", "el": "Ευχαριστώ! Καλές διακοπές!", "en": "Thank you! Have a good holiday!" }
+    ]
+  },
+  {
+    "id": "ferry", "en": "Ferry tickets to Aegina", "th": "travel", "b": "A1", "you": "a",
+    "roles": { "a": "You", "b": "Ticket clerk" }, "sex": { "a": "f", "b": "m" },
+    "lines": [
+      { "who": "a", "el": "Καλημέρα. Δύο εισιτήρια για την Αίγινα, παρακαλώ.", "en": "Good morning. Two tickets to Aegina, please." },
+      { "who": "b", "el": "Για σήμερα; Με το επόμενο πλοίο;", "en": "For today? On the next boat?" },
+      { "who": "a", "el": "Ναι. Τι ώρα φεύγει;", "en": "Yes. What time does it leave?" },
+      { "who": "b", "el": "Στις δέκα και τέταρτο. Απλό ή με επιστροφή;", "en": "At quarter past ten. Single or return?" },
+      { "who": "a", "el": "Με επιστροφή. Πότε φεύγει το τελευταίο πλοίο από την Αίγινα;", "en": "Return. When does the last boat leave Aegina?" },
+      { "who": "b", "el": "Στις οχτώ το βράδυ.", "en": "At eight in the evening." },
+      { "who": "a", "el": "Τέλεια. Πόσο κάνουν όλα μαζί;", "en": "Perfect. How much is that altogether?" },
+      { "who": "b", "el": "Σαράντα δύο ευρώ. Τα διαβατήριά σας, παρακαλώ.", "en": "Forty two euros. Your passports, please." },
+      { "who": "a", "el": "Ορίστε. Από πού φεύγει το πλοίο;", "en": "Here you are. Where does the boat leave from?" },
+      { "who": "b", "el": "Από εκεί, δεξιά. Καλό ταξίδι!", "en": "From over there, on the right. Have a good trip!" }
+    ]
+  },
+  {
+    "id": "neighbour", "en": "A favour from the neighbour", "th": "home", "b": "A2", "you": "a",
+    "roles": { "a": "You", "b": "Mrs Voula" }, "sex": { "a": "m", "b": "f" },
+    "n": "An older neighbour: you say εσείς to her, and she says εσύ to you.",
+    "lines": [
+      { "who": "b", "el": "Καλημέρα, παιδί μου! Πού πας με τη βαλίτσα;", "en": "Morning, dear! Where are you off to with that suitcase?" },
+      { "who": "a", "el": "Καλημέρα, κυρία Βούλα. Πάω στη Θεσσαλονίκη για τρεις μέρες.", "en": "Morning, Mrs Voula. I'm going to Thessaloniki for three days." },
+      { "who": "b", "el": "Α, ωραία! Για δουλειά ή για διακοπές;", "en": "Oh, lovely! For work or on holiday?" },
+      { "who": "a", "el": "Για δουλειά. Μπορώ να σας ζητήσω μια χάρη;", "en": "For work. Can I ask you a favour?" },
+      { "who": "b", "el": "Βέβαια! Πες μου.", "en": "Of course! Tell me." },
+      { "who": "a", "el": "Περιμένω ένα δέμα αύριο. Μπορείτε να το πάρετε εσείς;", "en": "I'm expecting a parcel tomorrow. Could you take it in?" },
+      { "who": "b", "el": "Κανένα πρόβλημα. Θα σου το κρατήσω εγώ.", "en": "No problem. I'll keep it for you." },
+      { "who": "a", "el": "Και μπορείτε να ποτίσετε τις γλάστρες μου; Σας αφήνω το κλειδί.", "en": "And could you water my plants? I'll leave you the key." },
+      { "who": "b", "el": "Μην ανησυχείς, θα τις ποτίζω κάθε βράδυ.", "en": "Don't worry, I'll water them every evening." },
+      { "who": "a", "el": "Είστε πολύ καλή. Θα σας φέρω κάτι από τη Θεσσαλονίκη!", "en": "You're very kind. I'll bring you something back from Thessaloniki!" },
+      { "who": "b", "el": "Να μου φέρεις μπουγάτσα! Καλό ταξίδι!", "en": "Bring me some bougatsa! Have a good trip!" }
+    ]
+  },
+  {
+    "id": "nameday", "en": "A name day call", "th": "social", "b": "A2", "you": "a",
+    "roles": { "a": "You", "b": "Giorgos" }, "sex": { "a": "f", "b": "m" },
+    "n": "A friend, so εσύ. On your name day people call you, and you are the host.",
+    "lines": [
+      { "who": "b", "el": "Εμπρός;", "en": "Hello?" },
+      { "who": "a", "el": "Γιώργο, χρόνια πολλά! Να ζήσεις!", "en": "Giorgos, happy name day! Many happy returns!" },
+      { "who": "b", "el": "Ευχαριστώ πολύ! Πώς το θυμήθηκες;", "en": "Thanks so much! How did you remember?" },
+      { "who": "a", "el": "Πώς να το ξεχάσω; Γιορτάζει η μισή Ελλάδα σήμερα!", "en": "How could I forget? Half of Greece is celebrating today!" },
+      { "who": "b", "el": "Αλήθεια είναι! Εσύ τι κάνεις; Όλα καλά;", "en": "That's true! How are you? All well?" },
+      { "who": "a", "el": "Όλα καλά. Θα κάνεις κάτι απόψε;", "en": "All well. Are you doing anything tonight?" },
+      { "who": "b", "el": "Ναι, θα έρθουν μερικοί φίλοι στο σπίτι. Έλα κι εσύ!", "en": "Yes, a few friends are coming over. You come too!" },
+      { "who": "a", "el": "Με χαρά! Τι ώρα να έρθω;", "en": "I'd love to! What time should I come?" },
+      { "who": "b", "el": "Κατά τις εννιά. Μη φέρεις τίποτα, έχουμε τα πάντα.", "en": "Around nine. Don't bring anything, we've got everything." },
+      { "who": "a", "el": "Εντάξει. Τα λέμε το βράδυ!", "en": "OK. See you tonight!" }
+    ]
+  },
+  {
+    "id": "doctor", "en": "At the doctor's", "th": "health", "b": "A2", "you": "a",
+    "roles": { "a": "You", "b": "Doctor" }, "sex": { "a": "m", "b": "m" },
+    "lines": [
+      { "who": "b", "el": "Καθίστε. Τι σας φέρνει εδώ;", "en": "Have a seat. What brings you here?" },
+      { "who": "a", "el": "Με πονάει ο λαιμός μου εδώ και τρεις μέρες.", "en": "I've had a sore throat for three days." },
+      { "who": "b", "el": "Πυρετό είχατε;", "en": "Have you had a temperature?" },
+      { "who": "a", "el": "Χτες το βράδυ είχα τριάντα οχτώ και μισό.", "en": "Last night it was 38.5." },
+      { "who": "b", "el": "Έχετε βήχα;", "en": "Do you have a cough?" },
+      { "who": "a", "el": "Λίγο, κυρίως το πρωί. Και δεν κοιμάμαι καλά.", "en": "A little, mostly in the morning. And I'm not sleeping well." },
+      { "who": "b", "el": "Ανοίξτε το στόμα σας, να δω. Ναι, ο λαιμός σας είναι κόκκινος.", "en": "Open your mouth so I can see. Yes, your throat is red." },
+      { "who": "a", "el": "Είναι κάτι σοβαρό;", "en": "Is it anything serious?" },
+      { "who": "b", "el": "Όχι, μην ανησυχείτε. Είναι ίωση. Θα σας γράψω ένα σιρόπι και παυσίπονα.", "en": "No, don't worry. It's a virus. I'll prescribe you a syrup and painkillers." },
+      { "who": "a", "el": "Χρειάζεται αντιβίωση;", "en": "Do I need antibiotics?" },
+      { "who": "b", "el": "Όχι, δεν χρειάζεται. Να ξεκουραστείτε και να πίνετε πολλά υγρά.", "en": "No, there's no need. Get some rest and drink plenty of fluids." },
+      { "who": "a", "el": "Ευχαριστώ, γιατρέ.", "en": "Thank you, doctor." }
+    ]
+  },
+  {
+    "id": "ktel", "en": "A ticket for the KTEL bus", "th": "travel", "b": "A2", "you": "a",
+    "roles": { "a": "You", "b": "Ticket clerk" }, "sex": { "a": "m", "b": "f" },
+    "n": "The KTEL are the long distance buses; in Athens they leave from the Kifissos bus station.",
+    "lines": [
+      { "who": "a", "el": "Καλημέρα. Ένα εισιτήριο για το Ναύπλιο, παρακαλώ.", "en": "Good morning. A ticket to Nafplio, please." },
+      { "who": "b", "el": "Για ποια ώρα; Το επόμενο φεύγει στις έντεκα και μισή.", "en": "For what time? The next one leaves at half past eleven." },
+      { "who": "a", "el": "Υπάρχει κάποιο πιο νωρίς;", "en": "Is there an earlier one?" },
+      { "who": "b", "el": "Υπήρχε ένα στις δέκα, αλλά μόλις έφυγε.", "en": "There was one at ten, but it's just left." },
+      { "who": "a", "el": "Κρίμα. Τότε στις έντεκα και μισή. Πόση ώρα κάνει;", "en": "Shame. Half past eleven, then. How long does it take?" },
+      { "who": "b", "el": "Περίπου δυόμισι ώρες. Θέλετε θέση στο παράθυρο;", "en": "About two and a half hours. Would you like a window seat?" },
+      { "who": "a", "el": "Ναι, αν γίνεται. Πρέπει να πληρώσω κάτι για τη βαλίτσα μου;", "en": "Yes, if possible. Do I have to pay anything for my suitcase?" },
+      { "who": "b", "el": "Όχι, δεν πληρώνετε τίποτα. Ο οδηγός θα τη βάλει κάτω.", "en": "No, you don't pay anything. The driver will put it underneath." },
+      { "who": "a", "el": "Ωραία. Από πού φεύγει το λεωφορείο;", "en": "Good. Where does the bus leave from?" },
+      { "who": "b", "el": "Έξω, δεξιά. Το λεωφορείο γράφει «Ναύπλιο». Ορίστε το εισιτήριό σας.", "en": "Outside, on the right. The bus says Nafplio. Here's your ticket." },
+      { "who": "a", "el": "Ευχαριστώ. Υπάρχει καφετέρια εδώ;", "en": "Thanks. Is there a café here?" },
+      { "who": "b", "el": "Ναι, απέναντι. Έχετε και χρόνο!", "en": "Yes, opposite. And you've got time!" }
+    ]
+  },
+  {
+    "id": "post", "en": "Sending a parcel", "th": "city", "b": "A2", "you": "a",
+    "roles": { "a": "You", "b": "Post office clerk" }, "sex": { "a": "f", "b": "m" },
+    "lines": [
+      { "who": "b", "el": "Επόμενος, παρακαλώ!", "en": "Next, please!" },
+      { "who": "a", "el": "Γεια σας. Θα ήθελα να στείλω αυτό το δέμα στην Αγγλία.", "en": "Hello. I'd like to send this parcel to England." },
+      { "who": "b", "el": "Βάλτε το στη ζυγαριά, παρακαλώ. Τι έχει μέσα;", "en": "Put it on the scales, please. What's inside?" },
+      { "who": "a", "el": "Βιβλία και ένα δώρο για τη μητέρα μου.", "en": "Books and a present for my mother." },
+      { "who": "b", "el": "Δύο κιλά. Το θέλετε απλό ή συστημένο;", "en": "Two kilos. Do you want it standard or registered?" },
+      { "who": "a", "el": "Ποια είναι η διαφορά;", "en": "What's the difference?" },
+      { "who": "b", "el": "Το συστημένο κοστίζει πιο πολύ, αλλά μπορείτε να το παρακολουθείτε στο ίντερνετ.", "en": "Registered costs more, but you can track it online." },
+      { "who": "a", "el": "Τότε συστημένο. Πότε θα φτάσει;", "en": "Registered, then. When will it arrive?" },
+      { "who": "b", "el": "Σε μια εβδομάδα περίπου. Συμπληρώστε αυτό το έντυπο με τη διεύθυνση του παραλήπτη.", "en": "In about a week. Fill in this form with the address of the person it's for." },
+      { "who": "a", "el": "Μου δίνετε ένα στυλό; Το δικό μου δεν γράφει.", "en": "Could you give me a pen? Mine doesn't write." },
+      { "who": "b", "el": "Ορίστε, κρατήστε το.", "en": "Here you are, keep it." }
+    ]
+  },
+  {
+    "id": "plans", "en": "Weekend plans with a friend", "th": "plans", "b": "A2", "you": "a",
+    "roles": { "a": "You", "b": "Marina" }, "sex": { "a": "m", "b": "f" },
+    "n": "A friend, so εσύ.",
+    "lines": [
+      { "who": "b", "el": "Τι λες, πάμε στη θάλασσα το Σάββατο;", "en": "What do you say, shall we go to the beach on Saturday?" },
+      { "who": "a", "el": "Καλή ιδέα! Πού λες να πάμε;", "en": "Good idea! Where do you think we should go?" },
+      { "who": "b", "el": "Σκεφτόμουν τη Βάρκιζα. Είναι κοντά και έχει λεωφορείο.", "en": "I was thinking of Varkiza. It's close and there's a bus." },
+      { "who": "a", "el": "Ωραία. Αλλά λένε ότι θα βρέξει το Σάββατο.", "en": "Great. But they say it's going to rain on Saturday." },
+      { "who": "b", "el": "Αν βρέξει, θα πάμε την Κυριακή.", "en": "If it rains, we'll go on Sunday." },
+      { "who": "a", "el": "Την Κυριακή δεν μπορώ, θα πάω στους γονείς μου.", "en": "I can't on Sunday, I'm going to my parents'." },
+      { "who": "b", "el": "Εντάξει, θα δούμε τον καιρό την Παρασκευή και θα σε πάρω τηλέφωνο.", "en": "OK, we'll check the weather on Friday and I'll call you." },
+      { "who": "a", "el": "Τέλεια. Να πούμε και στον Νίκο να έρθει;", "en": "Perfect. Shall we ask Nikos to come too?" },
+      { "who": "b", "el": "Ναι, πες του! Έχει και αυτοκίνητο.", "en": "Yes, tell him! He's got a car, too." },
+      { "who": "a", "el": "Ακόμα καλύτερα! Θα του στείλω μήνυμα τώρα.", "en": "Even better! I'll send him a message now." }
+    ]
+  },
+  {
+    "id": "flat", "en": "Viewing a flat", "th": "home", "b": "B1", "you": "a",
+    "roles": { "a": "You", "b": "Landlord" }, "sex": { "a": "f", "b": "m" },
+    "lines": [
+      { "who": "b", "el": "Περάστε! Αυτό είναι το σαλόνι. Όπως βλέπετε, είναι πολύ φωτεινό.", "en": "Come in! This is the living room. As you can see, it's very bright." },
+      { "who": "a", "el": "Πράγματι, είναι πιο μεγάλο απ' ό,τι περίμενα.", "en": "It really is, it's bigger than I expected." },
+      { "who": "b", "el": "Το διαμέρισμα ανακαινίστηκε πέρσι. Η κουζίνα και το μπάνιο είναι καινούρια.", "en": "The flat was done up last year. The kitchen and the bathroom are new." },
+      { "who": "a", "el": "Πόσα είναι τα κοινόχρηστα;", "en": "How much are the building charges?" },
+      { "who": "b", "el": "Γύρω στα σαράντα ευρώ τον μήνα, χωρίς τη θέρμανση.", "en": "About forty euros a month, not counting the heating." },
+      { "who": "a", "el": "Και το ενοίκιο είναι εξακόσια, όπως μου είπατε στο τηλέφωνο;", "en": "And the rent is six hundred, as you told me on the phone?" },
+      { "who": "b", "el": "Ναι, και θέλω δύο ενοίκια εγγύηση.", "en": "Yes, and I'd want two months' rent as a deposit." },
+      { "who": "a", "el": "Έχω και μια γάτα. Σας πειράζει;", "en": "I also have a cat. Do you mind?" },
+      { "who": "b", "el": "Όχι, αρκεί να μην κάνει ζημιές!", "en": "No, as long as it doesn't do any damage!" },
+      { "who": "a", "el": "Θα το σκεφτώ και θα σας ενημερώσω μέχρι την Παρασκευή.", "en": "I'll think about it and let you know by Friday." },
+      { "who": "b", "el": "Εντάξει, αλλά μην αργήσετε πολύ. Ήρθαν να το δουν κι άλλοι.", "en": "All right, but don't leave it too long. Other people have come to see it too." }
+    ]
+  },
+  {
+    "id": "complaint", "en": "Taking something back to a shop", "th": "shop", "b": "B1", "you": "a",
+    "roles": { "a": "You", "b": "Shop assistant" }, "sex": { "a": "m", "b": "f" },
+    "lines": [
+      { "who": "a", "el": "Καλημέρα. Αγόρασα αυτόν τον βραστήρα εδώ την περασμένη εβδομάδα και δεν δουλεύει.", "en": "Good morning. I bought this kettle here last week and it doesn't work." },
+      { "who": "b", "el": "Τι ακριβώς έγινε;", "en": "What exactly happened?" },
+      { "who": "a", "el": "Τον άνοιξα δύο φορές και μετά σταμάτησε να ζεσταίνει.", "en": "I switched it on twice and then it stopped heating." },
+      { "who": "b", "el": "Έχετε την απόδειξη;", "en": "Do you have the receipt?" },
+      { "who": "a", "el": "Ναι, ορίστε. Θα ήθελα να μου επιστρέψετε τα χρήματα.", "en": "Yes, here it is. I'd like my money back." },
+      { "who": "b", "el": "Λυπάμαι, αλλά δεν κάνουμε επιστροφή χρημάτων. Μπορούμε να σας τον αλλάξουμε με έναν καινούριο.", "en": "I'm sorry, but we don't give refunds. We can exchange it for a new one." },
+      { "who": "a", "el": "Όταν τον αγόρασα, ο συνάδελφός σας μου είπε ότι μπορώ να τον επιστρέψω μέσα σε δεκαπέντε μέρες.", "en": "When I bought it, your colleague told me I could return it within fifteen days." },
+      { "who": "b", "el": "Αυτό ισχύει μόνο αν το προϊόν είναι ακόμα στη συσκευασία του.", "en": "That only applies if the product is still in its packaging." },
+      { "who": "a", "el": "Μα το προϊόν είναι ελαττωματικό! Θα μπορούσα να μιλήσω με τον υπεύθυνο;", "en": "But the product is faulty! Could I speak to the manager?" },
+      { "who": "b", "el": "Ένα λεπτό να τον ρωτήσω.", "en": "Just a moment, I'll ask him." },
+      { "who": "b", "el": "Ο υπεύθυνος λέει ότι θα σας επιστρέψουμε τα χρήματα στην κάρτα.", "en": "The manager says we'll refund the money to your card." },
+      { "who": "a", "el": "Σας ευχαριστώ πολύ για την κατανόηση.", "en": "Thank you very much for your understanding." }
+    ]
+  },
+  {
+    "id": "job", "en": "A job interview at a language school", "th": "work", "b": "B1", "you": "a",
+    "roles": { "a": "You", "b": "Director" }, "sex": { "a": "f", "b": "m" },
+    "n": "A φροντιστήριο is a private after school: many Greek teenagers go to one for English.",
+    "lines": [
+      { "who": "b", "el": "Καθίστε, παρακαλώ. Λοιπόν, πείτε μου λίγα λόγια για εσάς.", "en": "Please have a seat. So, tell me a little about yourself." },
+      { "who": "a", "el": "Είμαι από το Μάντσεστερ και μένω στην Αθήνα εδώ και δύο χρόνια.", "en": "I'm from Manchester and I've been living in Athens for two years." },
+      { "who": "b", "el": "Τι δουλειά κάνατε πριν;", "en": "What did you do before?" },
+      { "who": "a", "el": "Δίδασκα αγγλικά σε παιδιά, σε ένα σχολείο στην Αγγλία.", "en": "I taught English to children, at a school in England." },
+      { "who": "b", "el": "Ωραία. Εδώ θα δουλεύατε κυρίως με εφήβους που ετοιμάζονται για εξετάσεις.", "en": "Good. Here you'd mostly work with teenagers who are getting ready for exams." },
+      { "who": "a", "el": "Μου αρέσει να δουλεύω με εφήβους. Είναι πιο απαιτητικό, αλλά και πιο ενδιαφέρον.", "en": "I like working with teenagers. It's more demanding, but more interesting too." },
+      { "who": "b", "el": "Το ωράριο είναι απογευματινό, από τις τέσσερις έως τις εννιά. Σας βολεύει;", "en": "The hours are in the afternoon, from four to nine. Does that suit you?" },
+      { "who": "a", "el": "Μια χαρά με βολεύει. Πόσες ώρες την εβδομάδα θα ήταν;", "en": "That suits me fine. How many hours a week would it be?" },
+      { "who": "b", "el": "Είκοσι ώρες. Μπορείτε να ξεκινήσετε τον Σεπτέμβριο;", "en": "Twenty hours. Could you start in September?" },
+      { "who": "a", "el": "Ναι, βεβαίως. Θα ήθελα όμως να ξέρω και τον μισθό.", "en": "Yes, certainly. But I'd also like to know the salary." },
+      { "who": "b", "el": "Φυσικά. Θα σας στείλω την πρότασή μας μέχρι την Παρασκευή.", "en": "Of course. I'll send you our offer by Friday." }
+    ]
+  },
+  {
+    "id": "island", "en": "Back from an island holiday", "th": "social", "b": "B1", "you": "a",
+    "roles": { "a": "You (a man)", "b": "Eleni" }, "sex": { "a": "m", "b": "f" },
+    "n": "A friend, so εσύ. Καλώς τον welcomes a man back; to a woman it is Καλώς την.",
+    "lines": [
+      { "who": "b", "el": "Καλώς τον! Μαύρισες! Πού ήσουν;", "en": "Welcome back! You've got a tan! Where were you?" },
+      { "who": "a", "el": "Στη Φολέγανδρο, για μια εβδομάδα. Μόλις γύρισα.", "en": "On Folegandros, for a week. I've just got back." },
+      { "who": "b", "el": "Α, ζηλεύω! Πώς ήταν;", "en": "Oh, I'm jealous! How was it?" },
+      { "who": "a", "el": "Υπέροχα. Κάθε μέρα κολυμπούσαμε σε άλλη παραλία.", "en": "Wonderful. Every day we swam at a different beach." },
+      { "who": "b", "el": "Δεν είχε πολύ κόσμο; Τον Αύγουστο όλα τα νησιά γεμίζουν.", "en": "Wasn't it crowded? In August all the islands fill up." },
+      { "who": "a", "el": "Είχε, αλλά λιγότερο απ' ό,τι στη Μύκονο ή στη Σαντορίνη.", "en": "It was, but less than on Mykonos or Santorini." },
+      { "who": "b", "el": "Και πώς πήγατε; Με το πλοίο;", "en": "And how did you get there? By ferry?" },
+      { "who": "a", "el": "Ναι, από τον Πειραιά. Το ταξίδι κράτησε εφτά ώρες, αλλά άξιζε.", "en": "Yes, from Piraeus. The crossing took seven hours, but it was worth it." },
+      { "who": "b", "el": "Πού μείνατε; Σε ξενοδοχείο;", "en": "Where did you stay? In a hotel?" },
+      { "who": "a", "el": "Σε ένα μικρό δωμάτιο στη Χώρα, με θέα τη θάλασσα.", "en": "In a small room in Chora, with a view of the sea." },
+      { "who": "b", "el": "Τέλεια! Του χρόνου θα έρθω κι εγώ μαζί σας!", "en": "Perfect! Next year I'm coming with you!" },
+      { "who": "a", "el": "Όποτε θέλεις! Έλα να σου δείξω τις φωτογραφίες.", "en": "Whenever you like! Come round and I'll show you the photos." }
+    ]
+  }
+]
