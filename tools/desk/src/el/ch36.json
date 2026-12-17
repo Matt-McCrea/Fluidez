@@ -1,0 +1,4014 @@
+{
+ "id": "b1-06",
+ "band": "B1",
+ "n": 6,
+ "title": "Whoever comes",
+ "names": [
+  "Ρουθ",
+  "Αγριλιά",
+  "Αγριλιάς",
+  "ΑΓΡΙΛΙΑΣ",
+  "Στράτος",
+  "Στράτο",
+  "Στράτου",
+  "Σηφάκη",
+  "Σηφάκης",
+  "Βαρδάκη",
+  "Αργώ",
+  "Παντελής",
+  "Παντελή",
+  "ΠΛΑΤΑΝΟΣ",
+  "βρήκηκε",
+  "σαν",
+  "Βαρδάκης",
+  "Λόρα",
+  "ΚΑΦΕΝΕΙΟ",
+  "ΑΠΟ",
+  "ΑΝΑΚΟΙΝΩΣΕΙΣ",
+  "ΚΟΙΝΟΤΗΤΑΣ",
+  "ΑΝΑΚΟΙΝΩΣΗ",
+  "όο",
+  "άα",
+  "έε",
+  "ίι",
+  "σοι",
+  "σες",
+  "νας",
+  "καθεμ",
+  "καθεμι"
+ ],
+ "goal": "Speak of whoever, whatever, wherever and as much as, use καθένας, τέτοιος, ίδιος, and take part in the talk of a village kafeneio.",
+ "canDo": [
+  "use όποιος, ό,τι, όσος, όπου, όπως and αυτός που",
+  "say each one, such a, the same, himself: καθένας, τέτοιος, ο ίδιος",
+  "say what you like in a kafeneio: order, pay, play, chat",
+  "understand gossip and answer it politely",
+  "describe a place where people meet"
+ ],
+ "lessons": [
+  {
+   "id": "b1-06-l1",
+   "title": "Whoever, whatever, wherever",
+   "canDo": "say whoever, whatever, wherever, as much as, the way and the one who: όποιος, ό,τι, όπου, όσος, όπως, αυτός που",
+   "intro": "Words for whoever, whatever, wherever, as much as and the way (relative pronouns, αναφορικές αντωνυμίες), and αυτός που for the one who. Also words for company and getting together.",
+   "words": [
+    {
+     "x": "όποιος, όποια, όποιο",
+     "en": "whoever, whichever"
+    },
+    {
+     "x": "ό,τι (never changes)",
+     "en": "whatever, all that"
+    },
+    {
+     "x": "όσος, όση, όσο",
+     "en": "as much as, as many as; (όσοι) all those who"
+    },
+    {
+     "x": "όπου",
+     "en": "wherever; where"
+    },
+    {
+     "x": "όπως",
+     "en": "as, the way, like"
+    },
+    {
+     "x": "βολεύει (βόλεψε)",
+     "en": "it suits (με βολεύει: it suits me)"
+    },
+    {
+     "x": "βολικός, βολική, βολικό",
+     "en": "convenient"
+    },
+    {
+     "x": "το κέρασμα (του κεράσματος)",
+     "en": "treat (a drink someone buys you)"
+    },
+    {
+     "x": "η συντροφιά",
+     "en": "company"
+    },
+    {
+     "x": "ο θαμώνας",
+     "en": "regular (customer)"
+    },
+    {
+     "x": "μαζεύομαι (μαζεύτηκα)",
+     "en": "I gather, get together"
+    },
+    {
+     "x": "η κουβεντούλα",
+     "en": "chat"
+    },
+    {
+     "x": "συνηθισμένος, συνηθισμένη, συνηθισμένο",
+     "en": "usual, ordinary"
+    },
+    {
+     "x": "ξεχωριστός, ξεχωριστή, ξεχωριστό",
+     "en": "special; separate"
+    },
+    {
+     "x": "ο άλλος, η άλλη, το άλλο",
+     "en": "the other; another"
+    },
+    {
+     "x": "στέκομαι (στάθηκα, θα σταθώ)",
+     "en": "I stand"
+    },
+    {
+     "x": "η γωνιά",
+     "en": "corner (indoors), nook"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "όποιος: whoever"
+    },
+    {
+     "t": "p",
+     "html": "<i>όποιος, όποια, όποιο</i> means whoever, anyone who, and before a noun whichever. It has the endings of <i>ποιος</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Masculine",
+      "Feminine",
+      "Neuter"
+     ],
+     "rows": [
+      [
+       "Subject",
+       "όποιος",
+       "όποια",
+       "όποιο"
+      ],
+      [
+       "Object",
+       "όποιον",
+       "όποια",
+       "όποιο"
+      ],
+      [
+       "Plural subject",
+       "όποιοι",
+       "όποιες",
+       "όποια"
+      ],
+      [
+       "Plural object",
+       "όποιους",
+       "όποιες",
+       "όποια"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Όποιος θέλει ας έρθει.</i> Whoever wants to can come.",
+      "<i>Δώσε το σε όποιον θέλεις.</i> Give it to whoever you like.",
+      "<i>Έλα όποια μέρα σε βολεύει.</i> Come whichever day suits you."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "For something still to come, use the second stem with no <i>να</i>, as after <i>αν</i> and <i>όταν</i>: <i>Όποιος έρθει πρώτος θα πάρει το καλύτερο τραπέζι.</i> Whoever comes first will get the best table. There is no comma between the <i>όποιος</i> part and its verb."
+    },
+    {
+     "t": "h",
+     "text": "ό,τι: whatever"
+    },
+    {
+     "t": "p",
+     "html": "<i>ό,τι</i> means whatever, anything that, all that. It never changes and is written with a comma. Without the comma, <i>ότι</i> means that."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Κάνε ό,τι θέλεις.</i> Do whatever you want.",
+      "<i>Θα κάνω ό,τι μπορώ.</i> I'll do what I can.",
+      "<i>Ό,τι έχω είναι δικό σου.</i> Whatever I have is yours.",
+      "<i>Είπε ότι θα κάνει ό,τι μπορεί.</i> He said he'd do what he could."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "όσος: as much as, all who"
+    },
+    {
+     "t": "p",
+     "html": "<i>όσος, όση, όσο</i> has the endings of <i>καλός</i>. In the singular it means as much as; in the plural, <i>όσοι, όσες, όσα</i>, all those who, as many as."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Πάρε όσο θέλεις.</i> Take as much as you like.",
+      "<i>Όσοι ήρθαν έφαγαν.</i> Everyone who came ate.",
+      "<i>Πάρε όσα μήλα θέλεις.</i> Take as many apples as you like.",
+      "<i>όσο</i> for time: <i>Μείνε όσο θέλεις.</i> Stay as long as you like.",
+      "<i>όσο ... τόσο</i>: the more ..., the more. <i>Όσο πιο ψηλά ανεβαίνεις, τόσο πιο κρύο κάνει.</i> The higher you go, the colder it gets."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "όπου, όπως, αυτός που"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>όπου</i>: wherever, where. <i>Κάθισε όπου θέλεις.</i> Sit wherever you like.",
+      "<i>όπως</i>: as, the way. <i>Κάνε το όπως σου είπα.</i> Do it the way I told you. <i>Όπως ξέρεις, ...</i> As you know, ...",
+      "<i>αυτός που, αυτή που, αυτό που</i>: the one who, the one that. <i>Αυτός που ήρθε χτες είναι ο αδερφός μου.</i> The man who came yesterday is my brother. Also <i>εκείνος που</i>.",
+      "<i>όλοι όσοι</i>: everyone who. <i>Όλοι όσοι ήταν εκεί γέλασαν.</i> Everyone who was there laughed."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Company"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>μαζεύομαι, μαζεύτηκα</i>: I gather, get together. <i>Το βράδυ μαζευόμαστε στην πλατεία.</i> In the evening we get together in the square.",
+      "<i>ο θαμώνας</i>: a regular. <i>Κάθε θαμώνας έχει τη γωνιά του.</i> Every regular has his own corner.",
+      "<i>η συντροφιά</i>: company. <i>Μου κάνεις συντροφιά;</i> Will you keep me company?",
+      "<i>η κουβεντούλα</i>: a chat. <i>Ήρθα για μια κουβεντούλα.</i> I've come for a chat.",
+      "<i>το κέρασμα</i>: a treat, a drink someone buys you",
+      "<i>με βολεύει</i>: it suits me; <i>βολικός</i>: convenient. <i>Η Κυριακή δεν με βολεύει.</i> Sunday doesn't suit me.",
+      "<i>ο άλλος</i>: the other. Without the article, another, other: <i>Θέλεις άλλον έναν καφέ;</i> Do you want another coffee?",
+      "<i>συνηθισμένος</i>: usual, ordinary; <i>ξεχωριστός</i>: special; separate. <i>Δεν ήταν μια συνηθισμένη μέρα.</i> It wasn't an ordinary day.",
+      "<i>στέκομαι, στάθηκα</i>: I stand. <i>Στάθηκε στην πόρτα.</i> She stood in the doorway."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Όποιος έρθει πρώτος θα πάρει το τραπέζι στη γωνιά.",
+       "en": "Whoever comes first will get the table in the corner."
+      },
+      {
+       "x": "Κάθισε όπου θέλεις, δεν έχει κόσμο σήμερα.",
+       "en": "Sit wherever you like, it isn't busy today."
+      },
+      {
+       "x": "Θα σου φέρω ό,τι θέλεις από τα Χανιά.",
+       "en": "I'll bring you whatever you want from Chania."
+      },
+      {
+       "x": "Όσοι θέλουν ρακή να σηκώσουν το χέρι.",
+       "en": "Everyone who wants raki, put your hand up."
+      },
+      {
+       "x": "Μείνε όσο θέλεις, δεν μας ενοχλείς.",
+       "en": "Stay as long as you like, you're not bothering us."
+      },
+      {
+       "x": "Τα έκανα όλα όπως μου είπες.",
+       "en": "I did everything the way you told me."
+      },
+      {
+       "x": "Αυτός που στέκεται στην πόρτα είναι ο αδερφός του Στράτου.",
+       "en": "The man standing in the doorway is Stratos's brother."
+      },
+      {
+       "x": "Μαζευτήκαμε όλοι στο καφενείο για μια κουβεντούλα.",
+       "en": "We all got together in the kafeneio for a chat."
+      },
+      {
+       "x": "Τι ώρα σε βολεύει; Όποια ώρα θέλεις.",
+       "en": "What time suits you? Whatever time you like."
+      },
+      {
+       "x": "Ήταν μια ξεχωριστή μέρα, όχι σαν τις άλλες.",
+       "en": "It was a special day, not like the others."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Κάνε ότι θέλεις</i> is wrong: <i>Κάνε ό,τι θέλεις</i>.<br><i>Αυτός ποιος ήρθε</i> is wrong: <i>Αυτός που ήρθε</i>."
+    }
+   ],
+   "rules": [
+    "όποιος, όποια, όποιο (like ποιος): whoever; still to come, + second stem: Όποιος έρθει πρώτος θα πάρει...",
+    "ό,τι with a comma: whatever; ότι: that",
+    "όσος: as much as; όσοι: all who; όσο: as long as; όσο ... τόσο: the more ..., the more",
+    "όπου: wherever; όπως: the way, as; αυτός που: the one who"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Words for company",
+     "help": "Match each word to its meaning.",
+     "items": [
+      {
+       "x": "η συντροφιά",
+       "en": "company"
+      },
+      {
+       "x": "ο θαμώνας",
+       "en": "regular"
+      },
+      {
+       "x": "η κουβεντούλα",
+       "en": "chat"
+      },
+      {
+       "x": "το κέρασμα",
+       "en": "treat"
+      },
+      {
+       "x": "η γωνιά",
+       "en": "corner"
+      },
+      {
+       "x": "βολικός",
+       "en": "convenient"
+      },
+      {
+       "x": "συνηθισμένος",
+       "en": "ordinary"
+      },
+      {
+       "x": "στέκομαι",
+       "en": "I stand"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Which word?",
+     "help": "Pick the word that fits.",
+     "items": [
+      {
+       "q": "Κάνε ___ θέλεις, εγώ δεν έχω πρόβλημα.",
+       "en": "Do whatever you want, I don't mind.",
+       "options": [
+        "ότι",
+        "ό,τι",
+        "όπου"
+       ],
+       "answer": 1,
+       "why": "Whatever: ό,τι, with a comma."
+      },
+      {
+       "q": "Μου είπε ___ θα έρθει αύριο.",
+       "en": "He told me he's coming tomorrow.",
+       "options": [
+        "ό,τι",
+        "ότι",
+        "όπως"
+       ],
+       "answer": 1,
+       "why": "That: ότι, with no comma."
+      },
+      {
+       "q": "___ θέλει ας έρθει μαζί μας.",
+       "en": "Whoever wants to can come with us.",
+       "options": [
+        "Ποιος",
+        "Όπως",
+        "Όποιος"
+       ],
+       "answer": 2,
+       "why": "Whoever: όποιος. ποιος is who? in a question."
+      },
+      {
+       "q": "Κάθισε ___ θέλεις, όλα τα τραπέζια είναι ελεύθερα.",
+       "en": "Sit wherever you like, all the tables are free.",
+       "options": [
+        "όπου",
+        "ποιος",
+        "ό,τι"
+       ],
+       "answer": 0,
+       "why": "Wherever: όπου."
+      },
+      {
+       "q": "___ ήρθαν στη γιορτή έφαγαν και ήπιαν.",
+       "en": "Everyone who came to the party ate and drank.",
+       "options": [
+        "Όσο",
+        "Όποιο",
+        "Όσοι"
+       ],
+       "answer": 2,
+       "why": "All those who, plural: όσοι."
+      },
+      {
+       "q": "Όποιος ___ πρώτος αύριο θα ανοίξει το καφενείο.",
+       "en": "Whoever comes first tomorrow will open the kafeneio.",
+       "options": [
+        "ήρθε",
+        "έρθει",
+        "ερχόταν"
+       ],
+       "answer": 1,
+       "why": "Still to come: the second stem, έρθει."
+      },
+      {
+       "x": "Ο Στράτος είπε στη Ρουθ να καθίσει όπου θέλει.",
+       "q": "What did Stratos tell Ruth?",
+       "options": [
+        "to sit wherever she liked",
+        "to sit in the corner",
+        "to wait outside"
+       ],
+       "answer": 0,
+       "why": "όπου θέλει = wherever she likes."
+      },
+      {
+       "x": "Όσοι ήταν στο καφενείο σηκώθηκαν να τη δουν.",
+       "q": "What did the people in the kafeneio do?",
+       "options": [
+        "They all stood up to see her.",
+        "Some of them left.",
+        "Nobody looked at her."
+       ],
+       "answer": 0,
+       "why": "όσοι ήταν = all those who were; σηκώθηκαν = stood up."
+      },
+      {
+       "x": "Πάρε όσες ελιές θέλεις, έχουμε πολλές.",
+       "q": "What does the speaker say about the olives?",
+       "options": [
+        "There are only a few left.",
+        "They are not for sale.",
+        "You can take as many as you like."
+       ],
+       "answer": 2,
+       "why": "όσες θέλεις = as many as you like."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Whoever, whatever",
+     "help": "Write the right form of the word in brackets.",
+     "items": [
+      {
+       "q": "Δώσε το κλειδί σε ___ έρθει πρώτος. (όποιος)",
+       "x": "όποιον",
+       "en": "Give the key to whoever comes first.",
+       "why": "After σε, the object form: όποιον."
+      },
+      {
+       "q": "___ μαθήτριες τελείωσαν μπορούν να φύγουν. (όσος)",
+       "x": "Όσες",
+       "alts": [
+        "όσες"
+       ],
+       "en": "All the girls who have finished can leave."
+      },
+      {
+       "q": "Πάρε ___ ψωμί θέλεις. (όσος)",
+       "x": "όσο",
+       "en": "Take as much bread as you want."
+      },
+      {
+       "q": "Θα έρθω ___ μέρα σε βολεύει. (όποιος)",
+       "x": "όποια",
+       "en": "I'll come whichever day suits you."
+      },
+      {
+       "q": "Πες μου ___ ξέρεις για το βιβλίο. (ό,τι or ότι)",
+       "x": "ό,τι",
+       "en": "Tell me whatever you know about the book.",
+       "why": "Whatever: ό,τι."
+      },
+      {
+       "q": "Ο Στράτος λέει ___ το καφενείο είναι πολύ παλιό. (ό,τι or ότι)",
+       "x": "ότι",
+       "en": "Stratos says that the kafeneio is very old.",
+       "why": "That: ότι."
+      },
+      {
+       "q": "Δεν θέλω αυτό το τραπέζι, θέλω το ___. (άλλος)",
+       "x": "άλλο",
+       "en": "I don't want this table, I want the other one."
+      },
+      {
+       "q": "Θα σου φτιάξω τον καφέ ___ σου αρέσει. (όπου or όπως)",
+       "x": "όπως",
+       "en": "I'll make your coffee the way you like it."
+      },
+      {
+       "q": "Όλοι ___ ήταν στην πλατεία χόρεψαν. (όσος)",
+       "x": "όσοι",
+       "en": "Everyone who was in the square danced."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "Do whatever you want. (friend)",
+       "x": "Κάνε ό,τι θέλεις.",
+       "alts": [
+        "Κάνε ό,τι θες.",
+        "Κάνε ό,τι θέλεις εσύ."
+       ]
+      },
+      {
+       "en": "I'll do what I can.",
+       "x": "Θα κάνω ό,τι μπορώ.",
+       "alts": [
+        "Θα κάνω ό,τι μπορώ εγώ."
+       ]
+      },
+      {
+       "en": "Anyone who's hungry can eat now.",
+       "x": "Όποιος πεινάει μπορεί να φάει τώρα.",
+       "alts": [
+        "Όποιος πεινάει ας φάει τώρα.",
+        "Όποιος πεινάει, ας φάει τώρα.",
+        "Όποιος πεινάει, μπορεί να φάει τώρα.",
+        "Όποιος πεινάει μπορεί να φάει.",
+        "Όποιος πεινάει ας φάει."
+       ]
+      },
+      {
+       "en": "Sit wherever you like. (polite)",
+       "x": "Καθίστε όπου θέλετε.",
+       "alts": [
+        "Καθίστε όπου θέλετε, παρακαλώ.",
+        "Παρακαλώ, καθίστε όπου θέλετε."
+       ]
+      },
+      {
+       "en": "Take as much as you want. (friend)",
+       "x": "Πάρε όσο θέλεις.",
+       "alts": [
+        "Πάρε όσο θες.",
+        "Πάρε όσα θέλεις.",
+        "Πάρε όσα θες."
+       ]
+      },
+      {
+       "en": "The woman who brought the coffee is Stratos's sister.",
+       "x": "Αυτή που έφερε τον καφέ είναι η αδερφή του Στράτου.",
+       "alts": [
+        "Η γυναίκα που έφερε τον καφέ είναι η αδερφή του Στράτου.",
+        "Αυτή που έφερε τον καφέ είναι η αδελφή του Στράτου.",
+        "Η γυναίκα που έφερε τον καφέ είναι η αδελφή του Στράτου.",
+        "Εκείνη που έφερε τον καφέ είναι η αδερφή του Στράτου."
+       ]
+      },
+      {
+       "en": "Everyone who came stayed until midnight.",
+       "x": "Όσοι ήρθαν έμειναν μέχρι τα μεσάνυχτα.",
+       "alts": [
+        "Όλοι όσοι ήρθαν έμειναν μέχρι τα μεσάνυχτα.",
+        "Όσοι ήρθαν, έμειναν μέχρι τα μεσάνυχτα.",
+        "Όσοι ήρθαν έμειναν ως τα μεσάνυχτα.",
+        "Όλοι όσοι ήρθαν έμειναν ως τα μεσάνυχτα."
+       ]
+      },
+      {
+       "en": "We got together in the square for a chat.",
+       "x": "Μαζευτήκαμε στην πλατεία για μια κουβεντούλα.",
+       "alts": [
+        "Μαζευτήκαμε στην πλατεία για κουβεντούλα.",
+        "Μαζευτήκαμε για μια κουβεντούλα στην πλατεία."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a place where you and your friends get together: where it is, who comes, and what you do there. Use όποιος, ό,τι, όσοι or όπου once.",
+       "checks": [
+        {
+         "label": "getting together: μαζευόμαστε, πάμε",
+         "type": "contains",
+         "any": [
+          "μαζευόμαστε",
+          "μαζεύομαι",
+          "μαζεύονται",
+          "μαζευτήκαμε",
+          "πάμε",
+          "πηγαίνουμε",
+          "βρισκόμαστε"
+         ]
+        },
+        {
+         "label": "who comes: έρχεται, έρχονται",
+         "type": "contains",
+         "any": [
+          "έρχεται",
+          "έρχονται",
+          "έρχομαι",
+          "ερχόμαστε",
+          "φίλοι",
+          "φίλες",
+          "φίλους"
+         ]
+        },
+        {
+         "label": "one word from this lesson: όποιος, ό,τι, όσοι, όπου",
+         "type": "regex",
+         "pattern": "(^|[\\s«(])([όο]ποιος|[όο]ποια|[όο]ποιο|[όο]ποιον|[όο]ποιοι|[όο],τι|[όο]σοι|[όο]σες|[όο]σα|[όο]σο|[όο]που|[όο]πως)(?=[\\s.,;!»)]|$)",
+         "flags": "i"
+        }
+       ],
+       "model": "Με τους φίλους μου μαζευόμαστε κάθε Παρασκευή σε ένα μικρό καφέ κοντά στο σπίτι μου. Έρχεται όποιος θέλει, συνήθως έξι ή εφτά φίλοι. Καθόμαστε πάντα στο τραπέζι στη γωνιά. Πίνουμε ό,τι θέλουμε και μιλάμε για όλα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-06-l2",
+   "title": "Each one, the same, such",
+   "canDo": "say each one, such a, the same, himself and each other: καθένας, τέτοιος, ο ίδιος, ο ένας τον άλλον",
+   "intro": "καθένας for each one, τέτοιος for such, ο ίδιος for the same and for himself, and ο ένας τον άλλον for each other. Also the games and drinks of a kafeneio, and gossip.",
+   "words": [
+    {
+     "x": "καθένας, καθεμία, καθένα",
+     "en": "each one, everyone"
+    },
+    {
+     "x": "τέτοιος, τέτοια, τέτοιο",
+     "en": "such, like that"
+    },
+    {
+     "x": "ίδιος, ίδια, ίδιο",
+     "en": "same; (ο ίδιος) himself, herself"
+    },
+    {
+     "x": "ο καφετζής, η καφετζού (οι καφετζήδες)",
+     "en": "kafeneio owner"
+    },
+    {
+     "x": "το τάβλι",
+     "en": "backgammon"
+    },
+    {
+     "x": "η τράπουλα",
+     "en": "pack of cards"
+    },
+    {
+     "x": "το χαρτί (τα χαρτιά)",
+     "en": "(playing) card; paper"
+    },
+    {
+     "x": "το κομπολόι (του κομπολογιού)",
+     "en": "worry beads"
+    },
+    {
+     "x": "η ρακή",
+     "en": "raki"
+    },
+    {
+     "x": "το ούζο",
+     "en": "ouzo"
+    },
+    {
+     "x": "το κουτσομπολιό (του κουτσομπολιού)",
+     "en": "gossip"
+    },
+    {
+     "x": "κουτσομπολεύω (κουτσομπόλεψα)",
+     "en": "I gossip"
+    },
+    {
+     "x": "το νέο (τα νέα)",
+     "en": "(piece of) news"
+    },
+    {
+     "x": "ο ντόπιος, η ντόπια",
+     "en": "local person"
+    },
+    {
+     "x": "παραξενεύομαι (παραξενεύτηκα)",
+     "en": "I find it strange, I'm surprised"
+    },
+    {
+     "x": "η φήμη",
+     "en": "rumour; reputation"
+    },
+    {
+     "x": "ακούγεται (ακούστηκε)",
+     "en": "it is heard; it sounds"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "καθένας and κάθε"
+    },
+    {
+     "t": "p",
+     "html": "<i>καθένας, καθεμία, καθένα</i> (each one, everyone) stands alone, usually with the article. <i>κάθε</i> goes before a noun and never changes. People also write <i>καθεμιά</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Masculine",
+      "Feminine",
+      "Neuter"
+     ],
+     "rows": [
+      [
+       "Subject",
+       "ο καθένας",
+       "η καθεμία",
+       "το καθένα"
+      ],
+      [
+       "Object",
+       "τον καθένα",
+       "την καθεμία",
+       "το καθένα"
+      ],
+      [
+       "Of",
+       "του καθενός",
+       "της καθεμίας",
+       "του καθενός"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ο καθένας πλήρωσε τον καφέ του.</i> Everyone paid for their own coffee.",
+      "<i>Ο Στράτος έδωσε ένα ποτήρι στον καθένα.</i> Stratos gave each of them a glass.",
+      "<i>κάθε μέρα, κάθε Κυριακή, κάθε θαμώνας</i>: every day, every Sunday, every regular"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "τέτοιος: such, like that"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Δεν είδα ποτέ τέτοιο κοπάδι.</i> I've never seen a flock like that.",
+      "<i>Τέτοια ώρα;</i> At this hour?",
+      "<i>κάτι τέτοιο</i>: something like that",
+      "<i>Μη λες τέτοια!</i> Don't say things like that!"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "ο ίδιος: the same; himself"
+    },
+    {
+     "t": "list",
+     "items": [
+      "With the article before a noun, the same: <i>ο ίδιος καφές, την ίδια μέρα, στο ίδιο χωριό</i>",
+      "The same as: <i>ίδιος με</i> + accusative. <i>Το τάβλι σου είναι ίδιο με το δικό μου.</i> Your backgammon set is the same as mine.",
+      "Before a noun that keeps its own article, or alone, in person: <i>ο ίδιος ο γιατρός</i>, the doctor himself; <i>Το είπε η ίδια.</i> She said it herself.",
+      "<i>μόνος μου</i> is on my own; <i>ο ίδιος</i> is in person. <i>Το έφτιαξε μόνος του.</i> He made it on his own. <i>Ήρθε ο ίδιος.</i> He came in person."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "ο ένας τον άλλον: each other"
+    },
+    {
+     "t": "p",
+     "html": "The first part is the subject; the second takes the case its verb or preposition needs. For two women, <i>η μία την άλλη</i>; for a man and a woman, or a group, the masculine."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Βοηθάνε ο ένας τον άλλον.</i> They help each other.",
+      "<i>Μιλάνε ο ένας με τον άλλον.</i> They talk to each other.",
+      "<i>Οι δύο αδερφές κοίταξαν η μία την άλλη.</i> The two sisters looked at each other."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Games and drinks"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>ο καφετζής, η καφετζού (οι καφετζήδες)</i>: the man or woman who runs a kafeneio",
+      "<i>παίζω τάβλι</i>: I play backgammon",
+      "<i>παίζω χαρτιά</i>: I play cards; <i>η τράπουλα</i>: a pack of cards. <i>το χαρτί</i> is a card, and also paper.",
+      "<i>το κομπολόι</i>: worry beads",
+      "<i>η ρακή</i>: raki (in Crete also <i>η τσικουδιά</i>); <i>το ούζο</i>: ouzo",
+      "<i>Κερνάει το μαγαζί.</i> It's on the house."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "News and gossip"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>το νέο, τα νέα</i>: a piece of news, the news. <i>Έχω ένα νέο!</i> I've got some news! <i>Τι νέα;</i> What's new?",
+      "<i>το κουτσομπολιό</i>: gossip; <i>κουτσομπολεύω, κουτσομπόλεψα</i>: I gossip",
+      "<i>η φήμη</i>: a rumour; a reputation. <i>Το καφενείο έχει καλή φήμη.</i> The kafeneio has a good reputation.",
+      "<i>ακούγεται, ακούστηκε</i>: it is heard; it sounds. <i>Ακούγεται ότι θα κλείσει το σχολείο.</i> People are saying the school will close. <i>Ακούγεται ωραίο.</i> It sounds nice.",
+      "<i>ο ντόπιος, η ντόπια</i>: a local",
+      "<i>παραξενεύομαι, παραξενεύτηκα</i>: I find it strange, I'm surprised. <i>Παραξενεύτηκα που δεν ήρθε.</i> I was surprised that he didn't come."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Ο καθένας έχει τη γνώμη του.",
+       "en": "Everyone has their own opinion."
+      },
+      {
+       "x": "Ο καφετζής ξέρει τι πίνει ο καθένας.",
+       "en": "The kafeneio owner knows what each of them drinks."
+      },
+      {
+       "x": "Δεν ήπια ποτέ τέτοια ρακή!",
+       "en": "I've never drunk raki like this!"
+      },
+      {
+       "x": "Καθόμαστε πάντα στο ίδιο τραπέζι.",
+       "en": "We always sit at the same table."
+      },
+      {
+       "x": "Ήρθε ο ίδιος ο πρόεδρος του συνεταιρισμού.",
+       "en": "The head of the cooperative himself came."
+      },
+      {
+       "x": "Οι γέροι παίζουν τάβλι και κουτσομπολεύουν.",
+       "en": "The old men play backgammon and gossip."
+      },
+      {
+       "x": "Οι ντόπιοι δεν πίνουν ούζο, πίνουν ρακή.",
+       "en": "The locals don't drink ouzo, they drink raki."
+      },
+      {
+       "x": "Μην πιστεύεις κάθε φήμη που ακούς.",
+       "en": "Don't believe every rumour you hear."
+      },
+      {
+       "x": "Από το καφενείο ακούστηκαν φωνές.",
+       "en": "Voices were heard from the kafeneio."
+      },
+      {
+       "x": "Οι δύο γέροι κοίταξαν ο ένας τον άλλον και γέλασαν.",
+       "en": "The two old men looked at each other and laughed."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Κάθε πλήρωσε τον καφέ του</i> is wrong: <i>Ο καθένας πλήρωσε τον καφέ του</i>.<br><i>ίδιο σαν το δικό μου</i> is wrong: <i>ίδιο με το δικό μου</i>.<br><i>Παίζουμε κάρτες</i> is wrong: <i>Παίζουμε χαρτιά</i>."
+    }
+   ],
+   "rules": [
+    "καθένας, καθεμία, καθένα: each one, alone; κάθε + noun, never changes",
+    "τέτοιος, τέτοια, τέτοιο: such, like that",
+    "ο ίδιος + noun: the same; ίδιος με: the same as; ο ίδιος: himself, in person",
+    "ο ένας τον άλλον: each other (ο ένας με τον άλλον, η μία την άλλη)"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "In the kafeneio",
+     "help": "Match each word to its meaning.",
+     "items": [
+      {
+       "x": "το τάβλι",
+       "en": "backgammon"
+      },
+      {
+       "x": "η τράπουλα",
+       "en": "pack of cards"
+      },
+      {
+       "x": "το κομπολόι",
+       "en": "worry beads"
+      },
+      {
+       "x": "ο καφετζής",
+       "en": "kafeneio owner"
+      },
+      {
+       "x": "το κουτσομπολιό",
+       "en": "gossip"
+      },
+      {
+       "x": "η φήμη",
+       "en": "rumour"
+      },
+      {
+       "x": "ο ντόπιος",
+       "en": "local"
+      },
+      {
+       "x": "παραξενεύομαι",
+       "en": "I find it strange"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Which word?",
+     "help": "Pick the word that fits.",
+     "items": [
+      {
+       "q": "___ μέρα πίνω έναν ελληνικό καφέ.",
+       "en": "Every day I drink a Greek coffee.",
+       "options": [
+        "Καθένας",
+        "Κάθε",
+        "Καθεμία"
+       ],
+       "answer": 1,
+       "why": "Before a noun: κάθε."
+      },
+      {
+       "q": "Ο ___ πλήρωσε τη ρακή του.",
+       "en": "Each of them paid for their own raki.",
+       "options": [
+        "κάθε",
+        "τέτοιος",
+        "καθένας"
+       ],
+       "answer": 2,
+       "why": "Alone, without a noun: ο καθένας."
+      },
+      {
+       "q": "Δεν είδα ποτέ ___ χιόνι!",
+       "en": "I've never seen snow like that!",
+       "options": [
+        "τέτοιο",
+        "ίδιο",
+        "καθένα"
+       ],
+       "answer": 0,
+       "why": "Like that: τέτοιο."
+      },
+      {
+       "q": "Καθόμαστε πάντα στο ___ τραπέζι.",
+       "en": "We always sit at the same table.",
+       "options": [
+        "τέτοιο",
+        "ίδιο",
+        "κάθε"
+       ],
+       "answer": 1,
+       "why": "The same: το ίδιο."
+      },
+      {
+       "q": "Το κομπολόι σου είναι ίδιο ___ το δικό μου.",
+       "en": "Your worry beads are the same as mine.",
+       "options": [
+        "σαν",
+        "από",
+        "με"
+       ],
+       "answer": 2,
+       "why": "The same as: ίδιο με."
+      },
+      {
+       "q": "Οι δύο αδερφοί βοηθάνε ο ένας ___ άλλον.",
+       "en": "The two brothers help each other.",
+       "options": [
+        "τον",
+        "του",
+        "ο"
+       ],
+       "answer": 0,
+       "why": "βοηθάω takes the accusative: ο ένας τον άλλον."
+      },
+      {
+       "x": "Το είπε ο ίδιος ο Μιχάλης στον Στράτο.",
+       "q": "Who told Stratos?",
+       "options": [
+        "Michalis, in person",
+        "Michalis's son",
+        "a man who looks like Michalis"
+       ],
+       "answer": 0,
+       "why": "ο ίδιος ο Μιχάλης = Michalis himself."
+      },
+      {
+       "x": "Ακούγεται ότι ο καφετζής θα κλείσει το μαγαζί τον χειμώνα.",
+       "q": "What are people saying?",
+       "options": [
+        "The owner is ill.",
+        "The kafeneio is busier in winter.",
+        "The kafeneio will close in winter."
+       ],
+       "answer": 2,
+       "why": "Ακούγεται ότι = people are saying that; θα κλείσει = will close."
+      },
+      {
+       "x": "Οι ντόπιοι παραξενεύτηκαν όταν η ξένη παρήγγειλε ούζο και όχι ρακή.",
+       "q": "Why were the locals surprised?",
+       "options": [
+        "The stranger ordered raki.",
+        "The stranger ordered ouzo, not raki.",
+        "The stranger didn't order anything."
+       ],
+       "answer": 1,
+       "why": "παρήγγειλε ούζο και όχι ρακή = ordered ouzo and not raki."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Each one, the same, such",
+     "help": "Write the right form of the word in brackets.",
+     "items": [
+      {
+       "q": "Ο καφετζής έδωσε ένα ποτήρι στον ___. (καθένας)",
+       "x": "καθένα",
+       "alts": [
+        "καθέναν"
+       ],
+       "en": "The kafeneio owner gave each of them a glass."
+      },
+      {
+       "q": "Το είπε η ___ η Κατερίνα. (ίδιος)",
+       "x": "ίδια",
+       "en": "Katerina said it herself."
+      },
+      {
+       "q": "Μένουμε στο ___ χωριό. (ίδιος)",
+       "x": "ίδιο",
+       "en": "We live in the same village."
+      },
+      {
+       "q": "Πού βρήκες ___ ντομάτες; (τέτοιος)",
+       "x": "τέτοιες",
+       "en": "Where did you find tomatoes like these?"
+      },
+      {
+       "q": "Η ___ πήρε ένα κομμάτι γλυκό. (καθένας)",
+       "x": "καθεμία",
+       "alts": [
+        "καθεμιά"
+       ],
+       "en": "Each of the women took a piece of cake."
+      },
+      {
+       "q": "Οι δύο φίλες μιλάνε η μία με την ___ κάθε μέρα. (άλλος)",
+       "x": "άλλη",
+       "en": "The two friends talk to each other every day."
+      },
+      {
+       "q": "Μη λες ___ πράγματα! (τέτοιος)",
+       "x": "τέτοια",
+       "en": "Don't say things like that!"
+      },
+      {
+       "q": "Ο Στράτος ξέρει τι πίνει ο ___ από εμάς. (καθένας)",
+       "x": "καθένας",
+       "en": "Stratos knows what each of us drinks."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Put it right",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "Κάθε πλήρωσε τον καφέ του.",
+       "x": "Ο καθένας πλήρωσε τον καφέ του.",
+       "alts": [
+        "Καθένας πλήρωσε τον καφέ του."
+       ],
+       "en": "Everyone paid for their own coffee.",
+       "why": "Alone, without a noun: ο καθένας."
+      },
+      {
+       "bad": "Το τάβλι σου είναι ίδιο σαν το δικό μου.",
+       "x": "Το τάβλι σου είναι ίδιο με το δικό μου.",
+       "en": "Your backgammon set is the same as mine.",
+       "why": "The same as: ίδιο με."
+      },
+      {
+       "bad": "Κάθε βράδυ παίζουμε κάρτες στο καφενείο.",
+       "x": "Κάθε βράδυ παίζουμε χαρτιά στο καφενείο.",
+       "alts": [
+        "Παίζουμε χαρτιά στο καφενείο κάθε βράδυ.",
+        "Κάθε βράδυ στο καφενείο παίζουμε χαρτιά."
+       ],
+       "en": "Every evening we play cards in the kafeneio.",
+       "why": "Playing cards: χαρτιά."
+      },
+      {
+       "bad": "Θα κάνω ότι μπορώ για το ζώο σου.",
+       "x": "Θα κάνω ό,τι μπορώ για το ζώο σου.",
+       "en": "I'll do what I can for your animal.",
+       "why": "Whatever: ό,τι, with a comma."
+      },
+      {
+       "bad": "Αυτός ποιος κάθεται στη γωνιά είναι ο καφετζής.",
+       "x": "Αυτός που κάθεται στη γωνιά είναι ο καφετζής.",
+       "alts": [
+        "Εκείνος που κάθεται στη γωνιά είναι ο καφετζής."
+       ],
+       "en": "The man sitting in the corner is the kafeneio owner.",
+       "why": "The one who: αυτός που."
+      },
+      {
+       "bad": "Όσοι θέλουν ρακή σηκώνει το χέρι.",
+       "x": "Όσοι θέλουν ρακή σηκώνουν το χέρι.",
+       "alts": [
+        "Όσοι θέλουν ρακή σηκώνουν το χέρι τους."
+       ],
+       "en": "Everyone who wants raki puts their hand up.",
+       "why": "όσοι is plural: σηκώνουν."
+      },
+      {
+       "bad": "Ήρθε ο ίδιο ο γιατρός να δει το άλογο.",
+       "x": "Ήρθε ο ίδιος ο γιατρός να δει το άλογο.",
+       "alts": [
+        "Ο ίδιος ο γιατρός ήρθε να δει το άλογο."
+       ],
+       "en": "The doctor himself came to see the horse.",
+       "why": "With ο γιατρός: ο ίδιος."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "Each of them has their own table.",
+       "x": "Ο καθένας έχει το τραπέζι του.",
+       "alts": [
+        "Καθένας έχει το τραπέζι του.",
+        "Ο καθένας έχει το δικό του τραπέζι."
+       ]
+      },
+      {
+       "en": "I've never drunk raki like this.",
+       "x": "Δεν ήπια ποτέ τέτοια ρακή.",
+       "alts": [
+        "Ποτέ δεν ήπια τέτοια ρακή.",
+        "Δεν έχω πιει ποτέ τέτοια ρακή.",
+        "Ποτέ δεν έχω πιει τέτοια ρακή."
+       ]
+      },
+      {
+       "en": "We live in the same village.",
+       "x": "Μένουμε στο ίδιο χωριό.",
+       "alts": [
+        "Ζούμε στο ίδιο χωριό.",
+        "Εμείς μένουμε στο ίδιο χωριό."
+       ]
+      },
+      {
+       "en": "She said it herself.",
+       "x": "Το είπε η ίδια.",
+       "alts": [
+        "Η ίδια το είπε."
+       ]
+      },
+      {
+       "en": "They talk to each other every day.",
+       "x": "Μιλάνε ο ένας με τον άλλον κάθε μέρα.",
+       "alts": [
+        "Μιλούν ο ένας με τον άλλον κάθε μέρα.",
+        "Κάθε μέρα μιλάνε ο ένας με τον άλλον.",
+        "Κάθε μέρα μιλούν ο ένας με τον άλλον.",
+        "Μιλάνε ο ένας με τον άλλο κάθε μέρα.",
+        "Μιλάνε ο ένας στον άλλον κάθε μέρα."
+       ]
+      },
+      {
+       "en": "What's new?",
+       "x": "Τι νέα;",
+       "alts": [
+        "Τι νέα έχεις;",
+        "Τι νέα έχετε;"
+       ]
+      },
+      {
+       "en": "The old men play backgammon in the kafeneio.",
+       "x": "Οι γέροι παίζουν τάβλι στο καφενείο.",
+       "alts": [
+        "Στο καφενείο οι γέροι παίζουν τάβλι.",
+        "Οι ηλικιωμένοι παίζουν τάβλι στο καφενείο."
+       ]
+      },
+      {
+       "en": "It's on the house.",
+       "x": "Κερνάει το μαγαζί.",
+       "alts": [
+        "Το μαγαζί κερνάει."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a place where people gossip: who goes there, what news they talk about, and what you think of gossip.",
+       "checks": [
+        {
+         "label": "gossip or news: κουτσομπολεύουν, τα νέα",
+         "type": "contains",
+         "any": [
+          "κουτσομπολιό",
+          "κουτσομπολιά",
+          "κουτσομπολεύουν",
+          "κουτσομπολεύει",
+          "κουτσομπολεύω",
+          "νέα",
+          "φήμες",
+          "φήμη"
+         ]
+        },
+        {
+         "label": "καθένας, ίδιος or τέτοιος",
+         "type": "contains",
+         "any": [
+          "καθένας",
+          "καθεμία",
+          "καθεμιά",
+          "καθένα",
+          "ίδιος",
+          "ίδια",
+          "ίδιο",
+          "ίδιες",
+          "ίδιοι",
+          "τέτοιος",
+          "τέτοια",
+          "τέτοιο",
+          "τέτοιες"
+         ]
+        }
+       ],
+       "model": "Στη γειτονιά μου ο κόσμος κουτσομπολεύει στον φούρνο. Κάθε πρωί οι ίδιες κυρίες αγοράζουν ψωμί και μένουν μισή ώρα. Η καθεμία έχει ένα νέο: ποιος παντρεύεται, ποιος μετακόμισε, ποιος έχασε τη δουλειά του. Δεν μου αρέσουν τέτοιες κουβέντες, αλλά τις ακούω!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-06-l3",
+   "title": "At the kafeneio",
+   "canDo": "order, treat and be treated, pay, answer a stranger's questions and keep out of gossip in a village kafeneio",
+   "intro": "What to say in a village kafeneio: ordering, treating and being treated, paying, the questions people ask a stranger, and keeping out of gossip. Also words for the square and its people.",
+   "words": [
+    {
+     "x": "πληρωμένος, πληρωμένη, πληρωμένο",
+     "en": "paid"
+    },
+    {
+     "x": "ανακατεύομαι (ανακατεύτηκα) σε + acc",
+     "en": "I get involved, meddle"
+    },
+    {
+     "x": "φιλόξενος, φιλόξενη, φιλόξενο",
+     "en": "hospitable"
+    },
+    {
+     "x": "καχύποπτος, καχύποπτη, καχύποπτο",
+     "en": "suspicious, distrustful"
+    },
+    {
+     "x": "η συνέλευση (οι συνελεύσεις)",
+     "en": "meeting, assembly"
+    },
+    {
+     "x": "ο πλάτανος (του πλατάνου)",
+     "en": "plane tree"
+    },
+    {
+     "x": "η βρύση (οι βρύσες)",
+     "en": "tap; fountain (in a square)"
+    },
+    {
+     "x": "ο γάιδαρος (του γαϊδάρου)",
+     "en": "donkey"
+    },
+    {
+     "x": "το μουλάρι (του μουλαριού)",
+     "en": "mule"
+    },
+    {
+     "x": "τα ψιλά",
+     "en": "small change"
+    },
+    {
+     "x": "ο συνταξιούχος, η συνταξιούχος",
+     "en": "pensioner"
+    },
+    {
+     "x": "μοναχικός, μοναχική, μοναχικό",
+     "en": "solitary, lonely"
+    },
+    {
+     "x": "η σόμπα",
+     "en": "stove (for heating)"
+    },
+    {
+     "x": "το αστείο (του αστείου)",
+     "en": "joke"
+    },
+    {
+     "x": "σοβαρεύομαι (σοβαρεύτηκα)",
+     "en": "I become serious"
+    },
+    {
+     "x": "ησυχάζω (ησύχασα)",
+     "en": "I calm down; I get some peace"
+    },
+    {
+     "x": "αντέχω (άντεξα)",
+     "en": "I stand, bear"
+    },
+    {
+     "x": "ο κουμπάρος, η κουμπάρα",
+     "en": "wedding sponsor, godparent; close family friend"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ordering"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ένα ελληνικό μέτριο, παρακαλώ.</i> A Greek coffee, medium sweet, please.",
+      "<i>Μια ρακή, παρακαλώ.</i> A raki, please.",
+      "<i>Τι θα πιείτε;</i> What will you have to drink? (polite, or to more than one); <i>Τι θα πιεις;</i> (friend)"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Treating"
+    },
+    {
+     "t": "p",
+     "html": "In a village kafeneio someone often pays for your drink: a <i>κέρασμα</i>. You can say no once, then accept; saying no twice is rude. Next time you treat them."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Greek",
+      "English"
+     ],
+     "rows": [
+      [
+       "Τι να σε κεράσω;",
+       "What can I get you? (I'm paying)"
+      ],
+      [
+       "Κερνάω εγώ.",
+       "It's on me."
+      ],
+      [
+       "Αυτό είναι κέρασμα από τον κύριο στη γωνιά.",
+       "This is from the gentleman in the corner."
+      ],
+      [
+       "Δεν χρειάζεται... Ε, εντάξει, ευχαριστώ.",
+       "There's no need... Oh, all right, thank you."
+      ],
+      [
+       "Στην υγειά σας! Στην υγειά σου! Στην υγειά μας!",
+       "Cheers! (to your health, to our health)"
+      ],
+      [
+       "Τι κερνάς;",
+       "So what are you buying us? (to someone with good news)"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Paying"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Πόσο κάνει; Τι χρωστάω;</i> How much is it? What do I owe?",
+      "<i>Είναι πληρωμένο.</i> It's paid for. (<i>πληρωμένος</i>: paid)",
+      "<i>Έχετε ψιλά;</i> Do you have change? <i>Δεν έχω ψιλά.</i> I haven't got any change."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Questions people ask a stranger"
+    },
+    {
+     "t": "p",
+     "html": "In a village people ask direct questions, about age, family and money too. Answer as much as you like."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Πόσων χρονών είσαι; Είσαι παντρεμένη;</i> How old are you? Are you married?",
+      "<i>Πόσα παίρνεις;</i> How much do you earn? <i>Αρκετά για να ζήσω.</i> Enough to live on.",
+      "<i>Τι λέει ο κόσμος;</i> What are people saying?",
+      "<i>Δεν ξέρω, δεν ανακατεύομαι.</i> I don't know, I keep out of it. <i>ανακατεύομαι σε</i>: I get involved in, meddle in. <i>Μην ανακατεύεσαι στις δουλειές των άλλων.</i> Don't meddle in other people's business."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The square and its people"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>ο πλάτανος</i>: plane tree; <i>η βρύση (οι βρύσες)</i>: a tap; the fountain in a square",
+      "<i>ο γάιδαρος (του γαϊδάρου)</i>: donkey; <i>το μουλάρι</i>: mule",
+      "<i>η σόμπα</i>: a stove for heating",
+      "<i>η συνέλευση</i>: meeting, assembly. <i>Η συνέλευση του συνεταιρισμού είναι την Κυριακή.</i> The cooperative's meeting is on Sunday.",
+      "<i>ο συνταξιούχος, η συνταξιούχος</i>: pensioner",
+      "<i>ο κουμπάρος, η κουμπάρα</i>: the couple's sponsor at a wedding, or a child's godparent; so, a close family friend",
+      "<i>φιλόξενος</i>: hospitable; <i>καχύποπτος</i>: suspicious, distrustful; <i>μοναχικός</i>: solitary, lonely"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Moods"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>σοβαρεύομαι, σοβαρεύτηκα</i>: I become serious. <i>Όταν άκουσε το όνομα, σοβαρεύτηκε.</i> When he heard the name, he became serious.",
+      "<i>ησυχάζω, ησύχασα</i>: I calm down; I get some peace. <i>Ησύχασε, όλα είναι εντάξει.</i> Calm down, everything's all right.",
+      "<i>αντέχω, άντεξα</i>: I stand, bear. <i>Δεν αντέχω το κρύο.</i> I can't stand the cold.",
+      "<i>το αστείο</i>: a joke. <i>Λέει πολλά αστεία.</i> He tells a lot of jokes. <i>Το είπα για αστείο.</i> I said it as a joke."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Μια ρακή κι ένα ελληνικό μέτριο, παρακαλώ.",
+       "en": "A raki and a Greek coffee, medium sweet, please."
+      },
+      {
+       "x": "Μην πληρώσεις, είναι πληρωμένο.",
+       "en": "Don't pay, it's paid for."
+      },
+      {
+       "x": "Δεν έχω ψιλά, έχω μόνο πενήντα ευρώ.",
+       "en": "I haven't got change, I've only got fifty euros."
+      },
+      {
+       "x": "Οι συνταξιούχοι κάθονται κάτω από τον πλάτανο από το πρωί.",
+       "en": "The pensioners sit under the plane tree from the morning on."
+      },
+      {
+       "x": "Οι άνθρωποι του χωριού ήταν πολύ φιλόξενοι.",
+       "en": "The people of the village were very hospitable."
+      },
+      {
+       "x": "Στην αρχή ήταν καχύποπτος, αλλά μετά μου είπε το όνομά του.",
+       "en": "At first he was distrustful, but then he told me his name."
+      },
+      {
+       "x": "Ο κουμπάρος μας έρχεται κάθε Κυριακή για φαγητό.",
+       "en": "Our close family friend comes for lunch every Sunday."
+      },
+      {
+       "x": "Όταν μπήκε ο παπάς, όλοι σοβαρεύτηκαν.",
+       "en": "When the priest came in, everyone became serious."
+      },
+      {
+       "x": "Ο γάιδαρος στάθηκε στη μέση του δρόμου και δεν ήθελε να συνεχίσει.",
+       "en": "The donkey stood in the middle of the road and wouldn't go on."
+      },
+      {
+       "x": "Δεν αντέχω τον θόρυβο, θέλω να ησυχάσω λίγο.",
+       "en": "I can't stand the noise, I want a bit of peace."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Δεν μπορώ να σταθώ το κρύο</i> is wrong: <i>Δεν αντέχω το κρύο</i>.<br><i>Στην υγειά σου</i> to someone you call εσείς is wrong: <i>Στην υγειά σας</i>."
+    }
+   ],
+   "rules": [
+    "Τι να σε κεράσω; Κερνάω εγώ. Στην υγειά σας!",
+    "Πόσο κάνει; Τι χρωστάω; Είναι πληρωμένο. Έχετε ψιλά;",
+    "Δεν ανακατεύομαι: I keep out of it (ανακατεύομαι σε + acc)",
+    "Δεν αντέχω το κρύο: I can't stand the cold"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "What do you say?",
+     "help": "Pick the Greek that fits.",
+     "items": [
+      {
+       "q": "A man in the kafeneio wants to buy you a drink. You accept. What do you say?",
+       "options": [
+        "Τι κερνάς;",
+        "Πόσο κάνει;",
+        "Ε, εντάξει, ευχαριστώ."
+       ],
+       "answer": 2,
+       "why": "Ε, εντάξει, ευχαριστώ = oh, all right, thank you."
+      },
+      {
+       "q": "You want to pay for your friend's coffee. What do you say?",
+       "options": [
+        "Είναι πληρωμένο.",
+        "Κερνάω εγώ.",
+        "Δεν έχω ψιλά."
+       ],
+       "answer": 1,
+       "why": "Κερνάω εγώ = it's on me."
+      },
+      {
+       "q": "You give the owner a fifty euro note for a coffee. What does he ask you?",
+       "options": [
+        "Τι θα πιείτε;",
+        "Έχετε ψιλά;",
+        "Τι λέει ο κόσμος;"
+       ],
+       "answer": 1,
+       "why": "Έχετε ψιλά; = do you have change?"
+      },
+      {
+       "q": "Someone asks you about a neighbour's private life. You don't want to talk about it. What do you say?",
+       "options": [
+        "Δεν ανακατεύομαι.",
+        "Δεν αντέχω.",
+        "Δεν χρειάζεται."
+       ],
+       "answer": 0,
+       "why": "Δεν ανακατεύομαι = I keep out of it."
+      },
+      {
+       "q": "You raise your glass with an old man you call εσείς. What do you say?",
+       "options": [
+        "Στην υγειά σου!",
+        "Στην υγειά μου!",
+        "Στην υγειά σας!"
+       ],
+       "answer": 2,
+       "why": "To someone you call εσείς: Στην υγειά σας."
+      },
+      {
+       "q": "Your friend has just found a new job. You say, smiling:",
+       "options": [
+        "Τι κερνάς;",
+        "Κερνάει το μαγαζί.",
+        "Τι χρωστάω;"
+       ],
+       "answer": 0,
+       "why": "Τι κερνάς; = so what are you buying us?"
+      },
+      {
+       "x": "Ο Στράτος είπε ότι ο καφές ήταν πληρωμένος.",
+       "q": "What did Stratos say about the coffee?",
+       "options": [
+        "It was cold.",
+        "Someone had already paid for it.",
+        "It was free for everyone."
+       ],
+       "answer": 1,
+       "why": "πληρωμένος = paid for."
+      },
+      {
+       "x": "Οι άνθρωποι στο χωριό είναι φιλόξενοι, αλλά στην αρχή λίγο καχύποπτοι.",
+       "q": "What are the villagers like?",
+       "options": [
+        "hospitable, but distrustful at first",
+        "rude, but kind later",
+        "lonely and quiet"
+       ],
+       "answer": 0,
+       "why": "φιλόξενοι = hospitable; καχύποπτοι = distrustful."
+      },
+      {
+       "x": "Ο παππούς ζούσε μόνος του στο βουνό με έναν γάιδαρο και δύο μουλάρια.",
+       "q": "What animals did the grandfather have?",
+       "options": [
+        "two donkeys and a mule",
+        "a dog and a mule",
+        "a donkey and two mules"
+       ],
+       "answer": 2,
+       "why": "έναν γάιδαρο = a donkey; δύο μουλάρια = two mules."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The kafeneio in a magazine",
+     "help": "Write one word from the box in each gap. Six words are left over. Box: σόμπα, όσοι, ψιλά, θαμώνες, συντροφιά, κέρασμα, όπου, πλάτανο, μουλάρι, ό,τι, συνέλευση, τάβλι, βρύση.",
+     "items": [
+      {
+       "q": "Το καφενείο του χωριού βρίσκεται στην πλατεία, κάτω από έναν μεγάλο ___.",
+       "x": "πλάτανο",
+       "en": "The village kafeneio is on the square, under a big plane tree."
+      },
+      {
+       "q": "Οι ___ έρχονται κάθε μέρα και κάθονται πάντα στο ίδιο τραπέζι.",
+       "x": "θαμώνες",
+       "en": "The regulars come every day and always sit at the same table."
+      },
+      {
+       "q": "Τον χειμώνα ο καφετζής ανάβει τη ___ από τις έξι το πρωί.",
+       "x": "σόμπα",
+       "en": "In winter the owner lights the stove from six in the morning."
+      },
+      {
+       "q": "Οι γέροι παίζουν ___ και χαρτιά και συζητάνε για όλα.",
+       "x": "τάβλι",
+       "en": "The old men play backgammon and cards and talk about everything."
+      },
+      {
+       "q": "Αν είσαι ξένος, μην αρνηθείς το πρώτο ___.",
+       "x": "κέρασμα",
+       "en": "If you're a stranger, don't refuse the first drink someone buys you."
+      },
+      {
+       "q": "___ θέλουν να μάθουν τα νέα του χωριού πρέπει να έρθουν εδώ.",
+       "x": "Όσοι",
+       "alts": [
+        "όσοι"
+       ],
+       "en": "Anyone who wants to hear the village news must come here."
+      },
+      {
+       "q": "Ο καφετζής ξέρει ___ γίνεται στο χωριό, πριν από όλους.",
+       "x": "ό,τι",
+       "en": "The owner knows whatever happens in the village, before anyone else."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "Αυτό το καφενείο είναι πιο καλύτερο από το άλλο.",
+       "x": "Αυτό το καφενείο είναι καλύτερο από το άλλο.",
+       "alts": [
+        "Αυτό το καφενείο είναι πιο καλό από το άλλο."
+       ],
+       "en": "This kafeneio is better than the other one.",
+       "why": "One or the other: καλύτερο, or πιο καλό."
+      },
+      {
+       "bad": "Ο κουμπάρος μου είναι δύο χρόνια μεγαλύτερος μου.",
+       "x": "Ο κουμπάρος μου είναι δύο χρόνια μεγαλύτερός μου.",
+       "alts": [
+        "Ο κουμπάρος μου είναι δύο χρόνια μεγαλύτερος από μένα."
+       ],
+       "en": "My best man is two years older than me.",
+       "why": "Before μου it takes a second accent: μεγαλύτερός μου."
+      },
+      {
+       "bad": "Ας να πάμε στο καφενείο για μια ρακή.",
+       "x": "Ας πάμε στο καφενείο για μια ρακή.",
+       "en": "Let's go to the kafeneio for a raki.",
+       "why": "ας takes no να."
+      },
+      {
+       "bad": "Το κλειδί του καφενείου βρήκηκε κάτω από τη σόμπα.",
+       "x": "Το κλειδί του καφενείου βρέθηκε κάτω από τη σόμπα.",
+       "en": "The key of the kafeneio was found under the stove.",
+       "why": "Was found: βρέθηκε."
+      },
+      {
+       "bad": "Ο παππούς μου σταμάτησε να καπνίσει πέρσι.",
+       "x": "Ο παππούς μου σταμάτησε να καπνίζει πέρσι.",
+       "alts": [
+        "Πέρσι ο παππούς μου σταμάτησε να καπνίζει."
+       ],
+       "en": "My grandfather stopped smoking last year.",
+       "why": "After σταματάω: the present stem, να καπνίζει."
+      },
+      {
+       "bad": "Κάνε ότι θέλεις, εγώ δεν ανακατεύομαι.",
+       "x": "Κάνε ό,τι θέλεις, εγώ δεν ανακατεύομαι.",
+       "alts": [
+        "Κάνε ό,τι θέλεις, δεν ανακατεύομαι."
+       ],
+       "en": "Do whatever you want, I'm keeping out of it.",
+       "why": "Whatever: ό,τι."
+      },
+      {
+       "bad": "Θα μπορούσατε να μου δίνετε τον λογαριασμό;",
+       "x": "Θα μπορούσατε να μου δώσετε τον λογαριασμό;",
+       "en": "Could you give me the bill?",
+       "why": "One act: να δώσετε."
+      },
+      {
+       "bad": "Ήρθε στο καφενείο με ο κουμπάρος του.",
+       "x": "Ήρθε στο καφενείο με τον κουμπάρο του.",
+       "alts": [
+        "Ήρθε με τον κουμπάρο του στο καφενείο."
+       ],
+       "en": "He came to the kafeneio with his best man.",
+       "why": "με takes the accusative: με τον κουμπάρο."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "A raki, please.",
+       "x": "Μια ρακή, παρακαλώ.",
+       "alts": [
+        "Μία ρακή, παρακαλώ.",
+        "Μια ρακή παρακαλώ.",
+        "Θα ήθελα μια ρακή, παρακαλώ."
+       ]
+      },
+      {
+       "en": "It's on me.",
+       "x": "Κερνάω εγώ.",
+       "alts": [
+        "Εγώ κερνάω."
+       ]
+      },
+      {
+       "en": "What do I owe?",
+       "x": "Τι χρωστάω;",
+       "alts": [
+        "Τι σας χρωστάω;",
+        "Τι χρωστώ;",
+        "Πόσο σας χρωστάω;"
+       ]
+      },
+      {
+       "en": "I haven't got any change.",
+       "x": "Δεν έχω ψιλά.",
+       "alts": [
+        "Δεν έχω καθόλου ψιλά."
+       ]
+      },
+      {
+       "en": "I don't know, I keep out of it.",
+       "x": "Δεν ξέρω, δεν ανακατεύομαι.",
+       "alts": [
+        "Δεν ξέρω, εγώ δεν ανακατεύομαι.",
+        "Δεν ξέρω. Δεν ανακατεύομαι."
+       ]
+      },
+      {
+       "en": "I can't stand the cold.",
+       "x": "Δεν αντέχω το κρύο."
+      },
+      {
+       "en": "Cheers! (polite)",
+       "x": "Στην υγειά σας!",
+       "alts": [
+        "Στην υγειά σας."
+       ]
+      },
+      {
+       "en": "The old men sit under the plane tree, next to the fountain.",
+       "x": "Οι γέροι κάθονται κάτω από τον πλάτανο, δίπλα στη βρύση.",
+       "alts": [
+        "Οι γέροι κάθονται κάτω από τον πλάτανο δίπλα στη βρύση.",
+        "Οι ηλικιωμένοι κάθονται κάτω από τον πλάτανο, δίπλα στη βρύση."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three or four sentences about a café or bar you know: what you order, who pays or treats, and what you like about it.",
+       "checks": [
+        {
+         "label": "what you order: καφέ, τσάι, μπίρα",
+         "type": "contains",
+         "any": [
+          "καφέ",
+          "καφές",
+          "καφέδες",
+          "ρακή",
+          "ούζο",
+          "τσάι",
+          "μπίρα",
+          "κρασί",
+          "πορτοκαλάδα",
+          "λεμονάδα",
+          "νερό"
+         ]
+        },
+        {
+         "label": "paying or treating: κερνάω, πληρώνει",
+         "type": "contains",
+         "any": [
+          "κερνάω",
+          "κερνάει",
+          "κερνάνε",
+          "κερνάμε",
+          "κέρασμα",
+          "κέρασε",
+          "πληρώνω",
+          "πληρώνει",
+          "πληρώνουμε",
+          "πληρώνουν",
+          "πληρωμένο",
+          "ψιλά",
+          "χρωστάω"
+         ]
+        }
+       ],
+       "model": "Κοντά στο σπίτι μου υπάρχει ένα μικρό καφέ με τραπέζια στο πεζοδρόμιο. Εκεί παίρνω πάντα έναν σκέτο καφέ και ένα νερό. Ο καφετζής με ξέρει, και μερικές φορές κερνάει αυτός. Όταν πάω με φίλους, ο καθένας πληρώνει τον καφέ του."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-06-story",
+   "title": "A raki under the plane tree",
+   "band": "B1",
+   "recap": "Ruth, a vet from Edinburgh, works at Dr Manousos Vardakis's practice in Chania. The shepherds of Agrilia, a village high on the White Mountains, asked for a vet once a month, and Ruth has started driving up on Sundays. There she met Michalis Sifakis, the head of the cooperative, and his daughter Katerina, eighteen, who wants to be a vet.",
+   "cast": [
+    [
+     "Ρουθ",
+     "Ruth, 35, a vet from Edinburgh"
+    ],
+    [
+     "Μιχάλης",
+     "Michalis Sifakis, 48, a shepherd, head of Agrilia's cooperative"
+    ],
+    [
+     "Στράτος",
+     "Stratos, 60, who runs the kafeneio on Agrilia's square"
+    ],
+    [
+     "Κατερίνα",
+     "Katerina, 18, Michalis's daughter"
+    ],
+    [
+     "Βοσκός",
+     "old shepherds of Agrilia"
+    ]
+   ],
+   "paras": [
+    [
+     {
+      "x": "Ήταν η πρώτη Κυριακή του Δεκεμβρίου, η δεύτερη Κυριακή της Ρουθ στο βουνό.",
+      "en": "It was the first Sunday of December, Ruth's second Sunday on the mountain."
+     },
+     {
+      "x": "Όλο το πρωί δούλεψε στα μαντριά πάνω από το χωριό: εμβολίασε τρία κοπάδια και κοίταξε ξανά το μουλάρι που κούτσαινε.",
+      "en": "All morning she worked in the pens above the village: she vaccinated three flocks and looked again at the mule that was limping."
+     },
+     {
+      "x": "Στις τρεις, όταν μάζευε τα εργαλεία της, ήρθε ο Μιχάλης.",
+      "en": "At three, as she was packing up her tools, Michalis came over."
+     },
+     {
+      "x": "Σας περιμένουν οι βοσκοί στο καφενείο. Δεν θα σας αφήσουν να φύγετε χωρίς μια ρακή.",
+      "en": "The shepherds are waiting for you at the kafeneio. They won't let you leave without a raki.",
+      "s": "Μιχάλης"
+     },
+     {
+      "x": "Μόνο μία, γιατί οδηγώ.",
+      "en": "Just one, because I'm driving.",
+      "s": "Ρουθ"
+     }
+    ],
+    [
+     {
+      "x": "Το καφενείο του Στράτου ήταν στην πλατεία, κάτω από έναν μεγάλο πλάτανο, δίπλα στη βρύση του χωριού.",
+      "en": "Stratos's kafeneio was on the square, under a big plane tree, next to the village fountain."
+     },
+     {
+      "x": "Μέσα έκαιγε η σόμπα, και στη γωνιά τέσσερις γέροι έπαιζαν τάβλι και χαρτιά.",
+      "en": "Inside the stove was burning, and in the corner four old men were playing backgammon and cards."
+     },
+     {
+      "x": "Όταν μπήκε η Ρουθ, όλοι σταμάτησαν να παίζουν και γύρισαν να την κοιτάξουν.",
+      "en": "When Ruth came in, they all stopped playing and turned to look at her."
+     },
+     {
+      "x": "Ο Στράτος, ο καφετζής, ένας χοντρός άντρας με άσπρο μουστάκι, έφερε δύο ρακές και κάθισε μαζί της.",
+      "en": "Stratos, the owner, a stout man with a white moustache, brought two rakis and sat down with her."
+     },
+     {
+      "x": "Κερνάει το μαγαζί. Και εδώ μιλάμε όλοι στον ενικό, εντάξει; Στην υγειά σου, γιατρέ!",
+      "en": "It's on the house. And here we all say εσύ, all right? Your health, doctor!",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Στην υγειά σας... Στην υγειά σου, Στράτο!",
+      "en": "Your health... I mean, your health, Stratos!",
+      "s": "Ρουθ"
+     }
+    ],
+    [
+     {
+      "x": "Μετά ήρθαν οι ερωτήσεις, αυτές που κάνουν όλοι σε έναν ξένο.",
+      "en": "Then came the questions, the ones everyone asks a stranger."
+     },
+     {
+      "x": "Πόσων χρονών είσαι, γιατρέ;",
+      "en": "How old are you, doctor?",
+      "s": "Βοσκός"
+     },
+     {
+      "x": "Τριάντα πέντε.",
+      "en": "Thirty-five.",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Και δεν είσαι παντρεμένη; Τι περιμένεις;",
+      "en": "And you're not married? What are you waiting for?",
+      "s": "Βοσκός"
+     },
+     {
+      "x": "Έναν άντρα που ξέρει να μαγειρεύει.",
+      "en": "A man who knows how to cook.",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Οι γέροι γέλασαν, και ένας από αυτούς χτύπησε το τραπέζι με το χέρι.",
+      "en": "The old men laughed, and one of them banged the table with his hand."
+     },
+     {
+      "x": "Και πόσα παίρνεις στην πόλη;",
+      "en": "And how much do you earn in town?",
+      "s": "Βοσκός"
+     },
+     {
+      "x": "Αρκετά για να ζήσω. Όχι όμως αρκετά για να κεράσω όλο το καφενείο.",
+      "en": "Enough to live on. But not enough to buy the whole kafeneio a drink.",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Ο Στράτος γέλασε πιο δυνατά από όλους και γέμισε ξανά το ποτήρι της.",
+      "en": "Stratos laughed louder than anyone and filled her glass again."
+     },
+     {
+      "x": "Για το αστείο. Αυτή είναι από μένα.",
+      "en": "For the joke. This one's from me.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Οδηγώ, Στράτο!",
+      "en": "I'm driving, Stratos!",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Μισή, λοιπόν.",
+      "en": "Half, then.",
+      "s": "Στράτος"
+     }
+    ],
+    [
+     {
+      "x": "Ο Μιχάλης, που καθόταν δίπλα στη σόμπα και δεν μιλούσε, σηκώθηκε.",
+      "en": "Michalis, who had been sitting by the stove without a word, stood up."
+     },
+     {
+      "x": "Από σήμερα, όποιος έχει άρρωστο ζώο θα βρίσκει γιατρό εδώ, την πρώτη Κυριακή κάθε μήνα.",
+      "en": "From today, anyone with a sick animal will find a vet here, on the first Sunday of every month.",
+      "s": "Μιχάλης"
+     },
+     {
+      "x": "Από τη γωνιά ένας γέρος απάντησε, με τα μάτια στο τάβλι:",
+      "en": "From the corner an old man answered, with his eyes on the backgammon board:"
+     },
+     {
+      "x": "Κι όποιος θέλει ξένο γιατρό, δικός του.",
+      "en": "And whoever wants a foreign doctor can have one.",
+      "s": "Βοσκός"
+     },
+     {
+      "x": "Κάποιοι γέλασαν. Ο Μιχάλης δεν γέλασε, και η Ρουθ δεν απάντησε.",
+      "en": "Some laughed. Michalis didn't laugh, and Ruth didn't answer."
+     },
+     {
+      "x": "Ήπιε λίγη ρακή και ρώτησε κάτι άλλο.",
+      "en": "She drank a little raki and asked something else."
+     },
+     {
+      "x": "Πριν από εξήντα χρόνια ανέβαινε εδώ κάθε μήνα ο πατέρας του γιατρού Βαρδάκη. Τον θυμάται κανείς;",
+      "en": "Sixty years ago Dr Vardakis's father used to come up here every month. Does anyone remember him?",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Όλοι σώπασαν. Ακόμα και τα ζάρια σταμάτησαν.",
+      "en": "Everyone went quiet. Even the dice stopped."
+     }
+    ],
+    [
+     {
+      "x": "Ο Στράτος κοίταξε τους γέρους έναν έναν και μετά μίλησε σιγά.",
+      "en": "Stratos looked at the old men one by one and then spoke quietly."
+     },
+     {
+      "x": "Τον θυμόμαστε όσοι είμαστε μεγάλοι. Ήξερε κάθε ζώο του χωριού με το όνομά του.",
+      "en": "Those of us who are older remember him. He knew every animal in the village by its name.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Έγραφε σε ένα βιβλίο ό,τι του έλεγαν οι βοσκοί: για τα βότανα, για τον καιρό, για τις αρρώστιες των ζώων.",
+      "en": "He wrote down in a book whatever the shepherds told him: about herbs, about the weather, about the animals' illnesses.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Και πού είναι τώρα αυτό το βιβλίο;",
+      "en": "And where is that book now?",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Ακούγεται ότι είναι ακόμα εδώ, στο χωριό.",
+      "en": "People say it's still here, in the village.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Ποιος το έχει;",
+      "en": "Who has it?",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Όποιος το έχει δεν θα σ' το πει εδώ μέσα.",
+      "en": "Whoever has it won't tell you in here.",
+      "s": "Στράτος"
+     }
+    ],
+    [
+     {
+      "x": "Έξω σκοτείνιαζε ήδη και έκανε κρύο.",
+      "en": "Outside it was already getting dark, and it was cold."
+     },
+     {
+      "x": "Η Κατερίνα, που ήταν στο χωριό για το Σαββατοκύριακο, την περίμενε δίπλα στο αυτοκίνητο, με την Αργώ στα πόδια της.",
+      "en": "Katerina, who was in the village for the weekend, was waiting for her by the car, with Argo at her feet."
+     },
+     {
+      "x": "Ξέρω ποιον είχαν όλοι στο μυαλό τους εκεί μέσα.",
+      "en": "I know who they all had in mind in there.",
+      "s": "Κατερίνα"
+     },
+     {
+      "x": "Ποιον;",
+      "en": "Who?",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Τον παππού μου. Τον Γιάννη Σηφάκη.",
+      "en": "My grandfather. Giannis Sifakis.",
+      "s": "Κατερίνα"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "κούτσαινε",
+     "en": "was limping (κουτσαίνω)"
+    },
+    {
+     "x": "το μουστάκι",
+     "en": "moustache"
+    },
+    {
+     "x": "γιατρέ",
+     "en": "doctor (said to a woman too)"
+    },
+    {
+     "x": "χτύπησε το τραπέζι",
+     "en": "banged the table"
+    },
+    {
+     "x": "γέμισε ξανά",
+     "en": "filled again"
+    },
+    {
+     "x": "μισή",
+     "en": "half (a glass)"
+    },
+    {
+     "x": "άρρωστο",
+     "en": "sick"
+    },
+    {
+     "x": "με τα μάτια στο τάβλι",
+     "en": "with his eyes on the backgammon board"
+    },
+    {
+     "x": "δικός του",
+     "en": "here: he can have one (literally: his)"
+    },
+    {
+     "x": "σώπασαν",
+     "en": "went quiet (σωπαίνω)"
+    },
+    {
+     "x": "ακόμα και",
+     "en": "even"
+    },
+    {
+     "x": "τα ζάρια",
+     "en": "dice"
+    },
+    {
+     "x": "έναν έναν",
+     "en": "one by one"
+    },
+    {
+     "x": "τα βότανα",
+     "en": "herbs"
+    },
+    {
+     "x": "οι αρρώστιες",
+     "en": "illnesses"
+    },
+    {
+     "x": "σ' το",
+     "en": "σου το: it to you"
+    },
+    {
+     "x": "στο μυαλό τους",
+     "en": "in their minds"
+    },
+    {
+     "x": "η Αργώ",
+     "en": "Argo, Michalis's sheepdog"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why did Ruth go to the kafeneio?",
+     "options": [
+      "The shepherds wouldn't let her leave without a raki.",
+      "She wanted to ask about the old doctor.",
+      "She was waiting for Katerina."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What was going on in the corner when Ruth came in?",
+     "options": [
+      "Stratos was making coffee.",
+      "Old men were playing backgammon and cards.",
+      "Michalis was talking to the shepherds."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who paid for the first raki?",
+     "options": [
+      "Ruth",
+      "Michalis",
+      "nobody: it was on the house"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Ruth say she was waiting for?",
+     "options": [
+      "a man who can cook",
+      "a better job",
+      "the spring"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Michalis announce?",
+     "options": [
+      "A vet will come every Sunday.",
+      "A vet will come on the first Sunday of every month.",
+      "A vet will come once a year."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happened when Ruth asked about Dr Vardakis's father?",
+     "options": [
+      "Everyone laughed.",
+      "Everyone went quiet.",
+      "Everyone left."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "According to Stratos, what did the old doctor write in his book?",
+     "options": [
+      "the prices of animals",
+      "the history of the village",
+      "what the shepherds told him"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Whose name did Katerina say everyone had in mind? Answer in Greek.",
+     "accept": [
+      "του παππού της",
+      "Του παππού της.",
+      "ο παππούς της",
+      "Ο παππούς της.",
+      "τον παππού της",
+      "Τον παππού της.",
+      "ο Γιάννης Σηφάκης",
+      "Ο Γιάννης Σηφάκης.",
+      "του Γιάννη Σηφάκη",
+      "Του Γιάννη Σηφάκη.",
+      "Γιάννης Σηφάκης",
+      "τον Γιάννη Σηφάκη",
+      "Τον Γιάννη Σηφάκη.",
+      "ο παππούς της, ο Γιάννης Σηφάκης",
+      "Ο παππούς της, ο Γιάννης Σηφάκης.",
+      "του παππού της, του Γιάννη Σηφάκη",
+      "Του παππού της, του Γιάννη Σηφάκη.",
+      "τον παππού της, τον Γιάννη Σηφάκη",
+      "Τον παππού της, τον Γιάννη Σηφάκη.",
+      "τον παππού μου",
+      "Τον παππού μου."
+     ]
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-06-t1",
+   "title": "The price list and the village notices",
+   "band": "B1",
+   "paras": [
+    [
+     {
+      "x": "ΚΑΦΕΝΕΙΟ Ο ΠΛΑΤΑΝΟΣ, ΑΠΟ ΤΟ 1948",
+      "en": "KAFENEIO THE PLANE TREE, SINCE 1948"
+     },
+     {
+      "x": "Ελληνικός καφές: 1,50 ευρώ. Διπλός: 2,50 ευρώ.",
+      "en": "Greek coffee: 1.50 euros. Double: 2.50 euros."
+     },
+     {
+      "x": "Φραπές: 2,50 ευρώ. Τσάι του βουνού: 2 ευρώ.",
+      "en": "Frappé: 2.50 euros. Mountain tea: 2 euros."
+     },
+     {
+      "x": "Ρακή, καραφάκι: 4 ευρώ. Ούζο: 3,50 ευρώ.",
+      "en": "Raki, small carafe: 4 euros. Ouzo: 3.50 euros."
+     },
+     {
+      "x": "Μπίρα: 3,50 ευρώ. Αναψυκτικά και χυμοί: 2 ευρώ.",
+      "en": "Beer: 3.50 euros. Soft drinks and juices: 2 euros."
+     },
+     {
+      "x": "Πιάτο με μεζέ (τυρί, ελιές, ντομάτα, παξιμάδι): 5 ευρώ.",
+      "en": "A plate of meze (cheese, olives, tomato, rusk): 5 euros."
+     }
+    ],
+    [
+     {
+      "x": "Το καφενείο είναι ανοιχτό κάθε μέρα από τις 07:00. Τον χειμώνα κλείνει στις 22:00.",
+      "en": "The kafeneio is open every day from 07:00. In winter it closes at 22:00."
+     },
+     {
+      "x": "Πληρώνετε μόνο με μετρητά.",
+      "en": "You pay in cash only."
+     },
+     {
+      "x": "Τα χαρτιά και το τάβλι είναι για όλους. Όποιος τα παίρνει τα φέρνει πίσω στη θέση τους.",
+      "en": "The cards and the backgammon are for everyone. Whoever takes them brings them back to their place."
+     },
+     {
+      "x": "Ο καθένας πληρώνει ό,τι σπάσει.",
+      "en": "Everyone pays for whatever they break."
+     },
+     {
+      "x": "Μέσα στο καφενείο δεν καπνίζουμε. Όσοι θέλουν να καπνίσουν κάθονται έξω, κάτω από τον πλάτανο.",
+      "en": "We don't smoke inside the kafeneio. Those who want to smoke sit outside, under the plane tree."
+     },
+     {
+      "x": "Τα παιδιά κάτω από δώδεκα χρονών μπαίνουν μόνο με τους γονείς τους.",
+      "en": "Children under twelve come in only with their parents."
+     }
+    ],
+    [
+     {
+      "x": "ΑΝΑΚΟΙΝΩΣΕΙΣ ΤΗΣ ΚΟΙΝΟΤΗΤΑΣ ΑΓΡΙΛΙΑΣ",
+      "en": "NOTICES FROM THE COMMUNITY OF AGRILIA"
+     },
+     {
+      "x": "Συνέλευση του συνεταιρισμού: στις 14 Δεκεμβρίου, στις 18:00, στο καφενείο. Όσοι είναι μέλη πρέπει να έρθουν.",
+      "en": "Cooperative meeting: on 14 December, at 18:00, in the kafeneio. All members must come."
+     },
+     {
+      "x": "Κτηνίατρος στο χωριό: από τον Δεκέμβριο, κτηνίατρος από το κτηνιατρείο Βαρδάκη έρχεται στην Αγριλιά την πρώτη Κυριακή κάθε μήνα, από τις 10:00 έως τις 15:00, στην αποθήκη του συνεταιρισμού.",
+      "en": "A vet in the village: from December, a vet from the Vardakis practice comes to Agrilia on the first Sunday of every month, from 10:00 to 15:00, at the cooperative's storeroom."
+     },
+     {
+      "x": "Όποιος έχει ζώα για εμβόλιο ας το πει στον Μιχάλη Σηφάκη ως την Παρασκευή.",
+      "en": "Anyone who has animals to vaccinate should tell Michalis Sifakis by Friday."
+     },
+     {
+      "x": "Χάθηκε κατσίκα: άσπρη, με μαύρο κεφάλι και ένα κουδούνι στον λαιμό. Όποιος τη βρει ας τη φέρει στο καφενείο. Υπάρχει αμοιβή.",
+      "en": "Lost: a goat, white, with a black head and a bell round its neck. Whoever finds it, please bring it to the kafeneio. There is a reward."
+     },
+     {
+      "x": "Λεωφορείο για τα Χανιά: Δευτέρα, Τετάρτη και Παρασκευή, στις 07:00 από την πλατεία. Επιστροφή από τα Χανιά στις 14:00.",
+      "en": "Bus to Chania: Monday, Wednesday and Friday, at 07:00 from the square. Return from Chania at 14:00."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "διπλός",
+     "en": "double"
+    },
+    {
+     "x": "το τσάι του βουνού",
+     "en": "mountain tea (a herb tea)"
+    },
+    {
+     "x": "το καραφάκι",
+     "en": "small carafe"
+    },
+    {
+     "x": "τα αναψυκτικά",
+     "en": "soft drinks"
+    },
+    {
+     "x": "οι χυμοί",
+     "en": "juices"
+    },
+    {
+     "x": "το παξιμάδι",
+     "en": "rusk, dry barley bread"
+    },
+    {
+     "x": "τα μετρητά",
+     "en": "cash"
+    },
+    {
+     "x": "στη θέση τους",
+     "en": "back in their place"
+    },
+    {
+     "x": "σπάσει",
+     "en": "breaks (σπάω)"
+    },
+    {
+     "x": "η αποθήκη",
+     "en": "storeroom"
+    },
+    {
+     "x": "το κουδούνι",
+     "en": "bell"
+    },
+    {
+     "x": "στον λαιμό",
+     "en": "round its neck"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much does a small carafe of raki cost?",
+     "options": [
+      "4 euros",
+      "3.50 euros",
+      "5 euros"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What must you do after a game of backgammon?",
+     "options": [
+      "pay the owner",
+      "put it back in its place",
+      "leave it on the table"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How can you pay?",
+     "options": [
+      "only in cash",
+      "by card or in cash",
+      "only by card"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When does the kafeneio close in winter?",
+     "options": [
+      "at 18:00",
+      "at midnight",
+      "at 22:00"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who must come to the meeting on 14 December?",
+     "options": [
+      "everyone in the village",
+      "only the shepherds with sick animals",
+      "the members of the cooperative"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does the vet see the animals?",
+     "options": [
+      "in the kafeneio",
+      "at the cooperative's storeroom",
+      "in the square"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What should you do if you find the goat?",
+     "options": [
+      "bring it to the kafeneio",
+      "ring Michalis",
+      "take it to the vet"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What time does the bus leave for Chania? Answer in Greek.",
+     "accept": [
+      "στις 07:00",
+      "Στις 07:00.",
+      "07:00",
+      "στις 7:00",
+      "7:00",
+      "στις 7",
+      "στις εφτά",
+      "Στις εφτά.",
+      "στις επτά",
+      "Στις επτά.",
+      "στις εφτά το πρωί",
+      "Στις εφτά το πρωί.",
+      "στις επτά το πρωί",
+      "στις 7 το πρωί",
+      "Στις 7 το πρωί.",
+      "εφτά",
+      "επτά",
+      "εφτά το πρωί"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-06-t2",
+   "title": "The kafeneio, the village's parliament",
+   "band": "B1",
+   "paras": [
+    [
+     {
+      "x": "Σχεδόν κάθε ελληνικό χωριό έχει ένα καφενείο στην πλατεία, συνήθως κάτω από έναν πλάτανο, δίπλα στη βρύση και στην εκκλησία.",
+      "en": "Almost every Greek village has a kafeneio on the square, usually under a plane tree, next to the fountain and the church."
+     },
+     {
+      "x": "Είναι ένα απλό δωμάτιο με μερικά τραπέζια, παλιές καρέκλες και μια σόμπα για τον χειμώνα.",
+      "en": "It's a simple room with a few tables, old chairs and a stove for the winter."
+     },
+     {
+      "x": "Το καλοκαίρι τα τραπέζια βγαίνουν έξω, στη σκιά.",
+      "en": "In summer the tables go outside, into the shade."
+     }
+    ],
+    [
+     {
+      "x": "Ποιος πηγαίνει στο καφενείο; Όποιος θέλει.",
+      "en": "Who goes to the kafeneio? Whoever wants to."
+     },
+     {
+      "x": "Το πρωί έρχονται οι συνταξιούχοι για τον πρώτο καφέ και την εφημερίδα.",
+      "en": "In the morning the pensioners come for their first coffee and the newspaper."
+     },
+     {
+      "x": "Το απόγευμα, όταν τελειώνουν τη δουλειά στα χωράφια και στα μαντριά, έρχονται οι αγρότες και οι βοσκοί.",
+      "en": "In the afternoon, when they finish work in the fields and the pens, the farmers and the shepherds come."
+     },
+     {
+      "x": "Οι περισσότεροι θαμώνες είναι ηλικιωμένοι άντρες, αλλά τα τελευταία χρόνια έρχονται όλο και περισσότερες γυναίκες και νέοι.",
+      "en": "Most of the regulars are elderly men, but in recent years more and more women and young people have been coming."
+     }
+    ],
+    [
+     {
+      "x": "Τι κάνουν εκεί; Παίζουν τάβλι και χαρτιά, πίνουν ελληνικό καφέ ή ρακή και, πάνω απ' όλα, συζητάνε.",
+      "en": "What do they do there? They play backgammon and cards, drink Greek coffee or raki and, above all, they talk."
+     },
+     {
+      "x": "Ο καθένας λέει τη γνώμη του για όλα: για τον καιρό, για την τιμή του λαδιού, για το ποδόσφαιρο.",
+      "en": "Everyone gives their opinion on everything: the weather, the price of olive oil, football."
+     },
+     {
+      "x": "Κανείς δεν συμφωνεί με κανέναν, αλλά την άλλη μέρα όλοι γυρίζουν στο ίδιο τραπέζι.",
+      "en": "Nobody agrees with anybody, but the next day everyone comes back to the same table."
+     },
+     {
+      "x": "Γι' αυτό πολλοί λένε το καφενείο «βουλή του χωριού».",
+      "en": "That's why many people call the kafeneio «the village's parliament»."
+     }
+    ],
+    [
+     {
+      "x": "Στο καφενείο μαθαίνεις τα νέα πριν από όλους: ποιος παντρεύεται, ποιος αρρώστησε, ποιος πούλησε τα πρόβατά του.",
+      "en": "At the kafeneio you hear the news before anyone else: who is getting married, who has fallen ill, who has sold his sheep."
+     },
+     {
+      "x": "Το κουτσομπολιό είναι κι αυτό μέρος της ζωής του χωριού.",
+      "en": "Gossip, too, is part of village life."
+     },
+     {
+      "x": "Αν είστε ξένος, θα σας κάνουν πολλές ερωτήσεις, και μερικές πολύ προσωπικές.",
+      "en": "If you are a stranger, they will ask you a lot of questions, and some very personal ones."
+     },
+     {
+      "x": "Μην παραξενευτείτε: έτσι σας γνωρίζουν.",
+      "en": "Don't be surprised: that's how they get to know you."
+     },
+     {
+      "x": "Και κάποια στιγμή κάποιος θα σας κεράσει. Μην αρνηθείτε ένα τέτοιο κέρασμα.",
+      "en": "And at some point someone will buy you a drink. Don't refuse a treat like that."
+     }
+    ],
+    [
+     {
+      "x": "Σήμερα πολλά χωριά αδειάζουν, και τα καφενεία κλείνουν το ένα μετά το άλλο.",
+      "en": "Today many villages are emptying, and the kafeneia are closing one after another."
+     },
+     {
+      "x": "Όσα μένουν ανοιχτά είναι κάτι παραπάνω από ένα μαγαζί.",
+      "en": "Those that stay open are something more than a shop."
+     },
+     {
+      "x": "Είναι το μέρος όπου μαζεύεται το χωριό, για μια κουβεντούλα, για μια συνέλευση, για μια γιορτή.",
+      "en": "They are the place where the village gathers, for a chat, a meeting, a celebration."
+     },
+     {
+      "x": "Όπως λέει ένας καφετζής στην Κρήτη, «όσο υπάρχει καφενείο, υπάρχει χωριό».",
+      "en": "As a kafeneio owner in Crete says, «as long as there's a kafeneio, there's a village»."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "η βουλή",
+     "en": "parliament"
+    },
+    {
+     "x": "πάνω απ' όλα",
+     "en": "above all"
+    },
+    {
+     "x": "η γνώμη",
+     "en": "opinion"
+    },
+    {
+     "x": "αρρώστησε",
+     "en": "fell ill (αρρωσταίνω)"
+    },
+    {
+     "x": "το μέρος",
+     "en": "part; place"
+    },
+    {
+     "x": "προσωπικός",
+     "en": "personal"
+    },
+    {
+     "x": "αδειάζουν",
+     "en": "are emptying"
+    },
+    {
+     "x": "το ένα μετά το άλλο",
+     "en": "one after another"
+    },
+    {
+     "x": "κάτι παραπάνω",
+     "en": "something more"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the kafeneio usually, according to the article?",
+     "options": [
+      "on the square, under a plane tree",
+      "on the main road",
+      "next to the school"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who comes in the morning?",
+     "options": [
+      "farmers and shepherds",
+      "pensioners",
+      "young people"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What has changed in recent years?",
+     "options": [
+      "The kafeneio opens earlier.",
+      "It no longer sells raki.",
+      "More women and young people come."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why do people call the kafeneio «the village's parliament»?",
+     "options": [
+      "Everyone gives their opinion on everything there.",
+      "It's the biggest room in the village.",
+      "It's open every day."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What advice does the article give a stranger?",
+     "options": [
+      "Don't answer personal questions.",
+      "Pay for everyone's drinks.",
+      "Don't refuse a treat."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is happening to many kafeneia today?",
+     "options": [
+      "They are closing.",
+      "They are getting bigger.",
+      "They are becoming restaurants."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The kafeneio owner says: as long as there's a kafeneio, there's ... what? Answer in Greek.",
+     "accept": [
+      "χωριό",
+      "Χωριό.",
+      "υπάρχει χωριό",
+      "Υπάρχει χωριό.",
+      "ένα χωριό",
+      "το χωριό"
+     ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-06-h1",
+   "title": "Stratos and his kafeneio",
+   "band": "B1",
+   "kind": "talk",
+   "speakersNote": "Stratos tells Ruth the story of his kafeneio",
+   "paras": [
+    [
+     {
+      "x": "Αυτό το καφενείο είναι εκατό χρονών, Ρουθ.",
+      "en": "This kafeneio is a hundred years old, Ruth.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Όχι, τι λέω; Ο παππούς μου το άνοιξε το 1948, τη χρονιά που παντρεύτηκε.",
+      "en": "No, what am I saying? My grandfather opened it in 1948, the year he got married.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Τότε το χωριό δεν είχε ρεύμα. Το βράδυ άναβαν λάμπες με πετρέλαιο.",
+      "en": "In those days the village had no electricity. In the evening they lit paraffin lamps.",
+      "s": "Στράτος"
+     }
+    ],
+    [
+     {
+      "x": "Όταν ήμουν παιδί, το καφενείο ήταν γεμάτο κάθε βράδυ.",
+      "en": "When I was a boy, the kafeneio was full every evening.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Έρχονταν όλοι οι άντρες του χωριού, εξήντα, εβδομήντα άνθρωποι.",
+      "en": "All the men of the village came, sixty, seventy people.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Ο καθένας είχε τη θέση του. Οι γέροι κάθονταν στη γωνιά, δίπλα στη σόμπα, και οι νέοι έξω, κάτω από τον πλάτανο.",
+      "en": "Everyone had his own place. The old men sat in the corner, next to the stove, and the young men outside, under the plane tree.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Έπαιζαν τάβλι και χαρτιά, άκουγαν ειδήσεις στο ραδιόφωνο και μάλωναν για ό,τι άκουγαν.",
+      "en": "They played backgammon and cards, listened to the news on the radio and argued about whatever they heard.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Εγώ ήμουν οχτώ χρονών και έφερνα τους καφέδες και τις ρακές. Ήξερα τι πίνει ο καθένας.",
+      "en": "I was eight years old and I brought the coffees and the rakis. I knew what each of them drank.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Και κάθε φορά που μου έδινε κάποιος ψιλά, έτρεχα στο περίπτερο για καραμέλες.",
+      "en": "And every time someone gave me some change, I ran to the kiosk for sweets.",
+      "s": "Στράτος"
+     }
+    ],
+    [
+     {
+      "x": "Ο συνεταιρισμός έκανε εδώ τις συνελεύσεις του, γιατί το σχολείο δεν είχε σόμπα.",
+      "en": "The cooperative held its meetings here, because the school had no stove.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Και την πρώτη Κυριακή του μήνα ερχόταν ο γιατρός Βαρδάκης, ο παλιός, με το μουλάρι του.",
+      "en": "And on the first Sunday of the month Dr Vardakis came, the old one, on his mule.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Οι βοσκοί τον περίμεναν εδώ, στην πλατεία, με τα ζώα τους.",
+      "en": "The shepherds waited for him here, in the square, with their animals.",
+      "s": "Στράτος"
+     }
+    ],
+    [
+     {
+      "x": "Σήμερα έρχονται δέκα, δώδεκα θαμώνες, όλοι συνταξιούχοι. Οι νέοι φεύγουν για τα Χανιά ή για την Αθήνα.",
+      "en": "Today ten or twelve regulars come, all pensioners. The young people leave for Chania or Athens.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Τον χειμώνα κλείνω στις δέκα. Το καλοκαίρι το μαγαζί μένει ανοιχτό όσο έχει κόσμο.",
+      "en": "In winter I close at ten. In summer the place stays open as long as there are people.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Ο γιος μου ζει στην Αθήνα και δεν θέλει το καφενείο. Ποιος ξέρει τι θα γίνει όταν σταματήσω εγώ.",
+      "en": "My son lives in Athens and doesn't want the kafeneio. Who knows what will happen when I stop.",
+      "s": "Στράτος"
+     },
+     {
+      "x": "Αλλά όσο ζω, η πόρτα θα είναι ανοιχτή για όποιον έρθει.",
+      "en": "But as long as I live, the door will be open to whoever comes.",
+      "s": "Στράτος"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "τη χρονιά που παντρεύτηκε",
+     "en": "the year he got married"
+    },
+    {
+     "x": "το ρεύμα",
+     "en": "electricity"
+    },
+    {
+     "x": "λάμπες με πετρέλαιο",
+     "en": "paraffin lamps"
+    },
+    {
+     "x": "το ραδιόφωνο",
+     "en": "radio"
+    },
+    {
+     "x": "οι καραμέλες",
+     "en": "sweets"
+    },
+    {
+     "x": "ο παλιός",
+     "en": "the old one"
+    },
+    {
+     "x": "όσο έχει κόσμο",
+     "en": "as long as there are people"
+    }
+   ],
+   "questions": [
+    {
+     "q": "In which year did the kafeneio open? Answer in Greek.",
+     "accept": [
+      "το 1948",
+      "Το 1948.",
+      "1948",
+      "Το 1948",
+      "το χίλια εννιακόσια σαράντα οχτώ",
+      "χίλια εννιακόσια σαράντα οχτώ",
+      "χίλια εννιακόσια σαράντα οκτώ",
+      "το χίλια εννιακόσια σαράντα οκτώ"
+     ]
+    },
+    {
+     "q": "Who opened it? Answer in Greek.",
+     "accept": [
+      "ο παππούς του",
+      "Ο παππούς του.",
+      "ο παππούς του Στράτου",
+      "Ο παππούς του Στράτου.",
+      "ο παππούς",
+      "Ο παππούς.",
+      "ο παππούς μου",
+      "Ο παππούς μου.",
+      "Το άνοιξε ο παππούς του.",
+      "Ο παππούς του το άνοιξε."
+     ]
+    },
+    {
+     "q": "What did the village not have in those days? Answer in Greek.",
+     "accept": [
+      "ρεύμα",
+      "Ρεύμα.",
+      "το ρεύμα",
+      "Δεν είχε ρεύμα.",
+      "δεν είχε ρεύμα",
+      "ηλεκτρικό ρεύμα",
+      "ηλεκτρικό"
+     ]
+    },
+    {
+     "q": "Where did the old men sit? Answer in Greek.",
+     "accept": [
+      "στη γωνιά",
+      "Στη γωνιά.",
+      "στην γωνιά",
+      "στη γωνιά, δίπλα στη σόμπα",
+      "Στη γωνιά, δίπλα στη σόμπα.",
+      "στη γωνιά δίπλα στη σόμπα",
+      "δίπλα στη σόμπα",
+      "Δίπλα στη σόμπα.",
+      "Κάθονταν στη γωνιά.",
+      "Κάθονταν στη γωνιά, δίπλα στη σόμπα."
+     ]
+    },
+    {
+     "q": "Where did the young men sit? Answer in Greek.",
+     "accept": [
+      "έξω, κάτω από τον πλάτανο",
+      "Έξω, κάτω από τον πλάτανο.",
+      "έξω κάτω από τον πλάτανο",
+      "κάτω από τον πλάτανο",
+      "Κάτω από τον πλάτανο.",
+      "έξω",
+      "Έξω.",
+      "Κάθονταν έξω, κάτω από τον πλάτανο.",
+      "Κάθονταν έξω."
+     ]
+    },
+    {
+     "q": "How old was Stratos when he brought the coffees? Answer in Greek.",
+     "accept": [
+      "οχτώ",
+      "Οχτώ.",
+      "οχτώ χρονών",
+      "Οχτώ χρονών.",
+      "8",
+      "8 χρονών",
+      "οκτώ",
+      "οκτώ χρονών",
+      "Ήταν οχτώ χρονών.",
+      "Ήταν οκτώ χρονών."
+     ]
+    },
+    {
+     "q": "Why did the cooperative meet in the kafeneio? Answer in Greek.",
+     "accept": [
+      "γιατί το σχολείο δεν είχε σόμπα",
+      "Γιατί το σχολείο δεν είχε σόμπα.",
+      "το σχολείο δεν είχε σόμπα",
+      "Το σχολείο δεν είχε σόμπα.",
+      "επειδή το σχολείο δεν είχε σόμπα",
+      "Επειδή το σχολείο δεν είχε σόμπα.",
+      "δεν είχε σόμπα το σχολείο",
+      "Γιατί δεν είχε σόμπα το σχολείο."
+     ]
+    },
+    {
+     "q": "When did old Dr Vardakis come? Answer in Greek.",
+     "accept": [
+      "την πρώτη Κυριακή του μήνα",
+      "Την πρώτη Κυριακή του μήνα.",
+      "την πρώτη Κυριακή κάθε μήνα",
+      "Την πρώτη Κυριακή κάθε μήνα.",
+      "την πρώτη Κυριακή",
+      "Την πρώτη Κυριακή.",
+      "κάθε μήνα",
+      "μία φορά τον μήνα",
+      "μια φορά τον μήνα",
+      "την Κυριακή",
+      "Κυριακή"
+     ]
+    },
+    {
+     "q": "Who are the regulars today? Answer in Greek.",
+     "accept": [
+      "συνταξιούχοι",
+      "Συνταξιούχοι.",
+      "οι συνταξιούχοι",
+      "όλοι συνταξιούχοι",
+      "Όλοι συνταξιούχοι.",
+      "Είναι συνταξιούχοι.",
+      "Είναι όλοι συνταξιούχοι.",
+      "δέκα, δώδεκα συνταξιούχοι",
+      "δέκα δώδεκα συνταξιούχοι",
+      "Δέκα, δώδεκα συνταξιούχοι."
+     ]
+    },
+    {
+     "q": "Where does Stratos's son live? Answer in Greek.",
+     "accept": [
+      "στην Αθήνα",
+      "Στην Αθήνα.",
+      "Αθήνα",
+      "Ζει στην Αθήνα.",
+      "ζει στην Αθήνα",
+      "Μένει στην Αθήνα.",
+      "στην Αθήνα."
+     ]
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-06-d1",
+   "title": "In the kafeneio",
+   "lines": [
+    {
+     "x": "Όποιος θέλει ρακή ας έρθει στο καφενείο.",
+     "en": "Whoever wants raki can come to the kafeneio."
+    },
+    {
+     "x": "Ο Στράτος λέει ότι θα κάνει ό,τι μπορεί.",
+     "en": "Stratos says that he'll do what he can."
+    },
+    {
+     "x": "Όσοι ήρθαν στην πλατεία ήπιαν ένα ποτήρι ρακή.",
+     "en": "Everyone who came to the square drank a glass of raki."
+    },
+    {
+     "x": "Ο καθένας πλήρωσε τον καφέ του και έφυγε.",
+     "en": "Each of them paid for their own coffee and left."
+    },
+    {
+     "x": "Η Ρουθ δεν ακούει ποτέ τέτοια κουτσομπολιά.",
+     "en": "Ruth never listens to gossip like that."
+    },
+    {
+     "x": "Ο καφετζής κερνάει τους θαμώνες κάθε Κυριακή.",
+     "en": "The kafeneio owner treats the regulars every Sunday."
+    },
+    {
+     "x": "Οι καφετζήδες της Κρήτης είναι πολύ φιλόξενοι.",
+     "en": "The kafeneio owners of Crete are very hospitable."
+    },
+    {
+     "x": "Το κέρασμα είναι από τον κύριο που κάθεται στη γωνιά.",
+     "en": "The treat is from the gentleman sitting in the corner."
+    },
+    {
+     "x": "Οι γέροι παίζουν τάβλι κάτω από τον πλάτανο.",
+     "en": "The old men play backgammon under the plane tree."
+    },
+    {
+     "x": "Η Ρουθ λέει ότι δεν αντέχει άλλη ρακή.",
+     "en": "Ruth says that she can't take any more raki."
+    },
+    {
+     "x": "Η βρύση της πλατείας έχει πάντα κρύο νερό.",
+     "en": "The fountain in the square always has cold water."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-06-tr1",
+   "title": "Ruth's notebook",
+   "intro": "That night Ruth writes in her notebook what she heard in the kafeneio. Went quiet is σώπασαν.",
+   "lines": [
+    {
+     "en": "Today in the kafeneio I heard the story of old Dr Vardakis.",
+     "x": "Σήμερα στο καφενείο άκουσα την ιστορία του παλιού γιατρού Βαρδάκη.",
+     "alts": [
+      "Σήμερα άκουσα στο καφενείο την ιστορία του παλιού γιατρού Βαρδάκη.",
+      "Σήμερα στο καφενείο άκουσα την ιστορία του γέρου γιατρού Βαρδάκη.",
+      "Σήμερα, στο καφενείο, άκουσα την ιστορία του παλιού γιατρού Βαρδάκη."
+     ]
+    },
+    {
+     "en": "He came up to the village every month, on a mule.",
+     "x": "Ανέβαινε στο χωριό κάθε μήνα, με ένα μουλάρι.",
+     "alts": [
+      "Ανέβαινε στο χωριό κάθε μήνα με ένα μουλάρι.",
+      "Ερχόταν στο χωριό κάθε μήνα, με ένα μουλάρι.",
+      "Ερχόταν στο χωριό κάθε μήνα με ένα μουλάρι.",
+      "Κάθε μήνα ανέβαινε στο χωριό με ένα μουλάρι.",
+      "Ανέβαινε στο χωριό κάθε μήνα, με μουλάρι."
+     ]
+    },
+    {
+     "en": "He knew every animal by its name.",
+     "x": "Ήξερε κάθε ζώο με το όνομά του.",
+     "alts": [
+      "Ήξερε όλα τα ζώα με το όνομά τους.",
+      "Ήξερε κάθε ζώο με τ' όνομά του."
+     ]
+    },
+    {
+     "en": "He wrote down in a book whatever the shepherds told him.",
+     "x": "Έγραφε σε ένα βιβλίο ό,τι του έλεγαν οι βοσκοί.",
+     "alts": [
+      "Ό,τι του έλεγαν οι βοσκοί το έγραφε σε ένα βιβλίο.",
+      "Έγραφε ό,τι του έλεγαν οι βοσκοί σε ένα βιβλίο.",
+      "Έγραψε σε ένα βιβλίο ό,τι του έλεγαν οι βοσκοί.",
+      "Έγραφε σε ένα βιβλίο ό,τι του είπαν οι βοσκοί.",
+      "Έγραφε σ' ένα βιβλίο ό,τι του έλεγαν οι βοσκοί."
+     ]
+    },
+    {
+     "en": "People say that the book is still in the village.",
+     "x": "Λένε ότι το βιβλίο είναι ακόμα στο χωριό.",
+     "alts": [
+      "Λένε ότι το βιβλίο είναι ακόμη στο χωριό.",
+      "Ακούγεται ότι το βιβλίο είναι ακόμα στο χωριό.",
+      "Λένε πως το βιβλίο είναι ακόμα στο χωριό.",
+      "Λένε ότι το βιβλίο βρίσκεται ακόμα στο χωριό."
+     ]
+    },
+    {
+     "en": "When I asked about him, everyone went quiet.",
+     "x": "Όταν ρώτησα γι' αυτόν, όλοι σώπασαν.",
+     "alts": [
+      "Όταν ρώτησα γι' αυτόν όλοι σώπασαν.",
+      "Όταν ρώτησα για αυτόν, όλοι σώπασαν.",
+      "Όταν ρώτησα για εκείνον, όλοι σώπασαν."
+     ]
+    },
+    {
+     "en": "Katerina says that her grandfather, Giannis Sifakis, has it.",
+     "x": "Η Κατερίνα λέει ότι το έχει ο παππούς της, ο Γιάννης Σηφάκης.",
+     "alts": [
+      "Η Κατερίνα λέει ότι ο παππούς της, ο Γιάννης Σηφάκης, το έχει.",
+      "Η Κατερίνα λέει πως το έχει ο παππούς της, ο Γιάννης Σηφάκης.",
+      "Η Κατερίνα λέει ότι το έχει ο παππούς της, ο Γιάννης ο Σηφάκης."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-06-b1",
+   "title": "What the men asked me",
+   "sents": [
+    {
+     "x": "Ξέρεις τι με ρώτησαν στο καφενείο; Πρώτα πόσων χρονών είμαι.",
+     "en": "Do you know what they asked me in the kafeneio? First, how old I am.",
+     "s": "Ρουθ"
+    },
+    {
+     "x": "Μετά αν είμαι παντρεμένη. Όταν είπα όχι, ένας γέρος με ρώτησε τι περιμένω.",
+     "en": "Then if I'm married. When I said no, an old man asked me what I'm waiting for.",
+     "s": "Ρουθ"
+    },
+    {
+     "x": "Του είπα ότι περιμένω έναν άντρα που ξέρει να μαγειρεύει, και γέλασαν όλοι.",
+     "en": "I told him I'm waiting for a man who knows how to cook, and they all laughed.",
+     "s": "Ρουθ"
+    },
+    {
+     "x": "Μετά με ρώτησαν πόσα παίρνω.",
+     "en": "Then they asked me how much I earn.",
+     "s": "Ρουθ"
+    },
+    {
+     "x": "Είπα ότι παίρνω αρκετά για να ζήσω, αλλά όχι για να κεράσω όλο το καφενείο.",
+     "en": "I said I earn enough to live on, but not to buy the whole kafeneio a drink.",
+     "s": "Ρουθ"
+    },
+    {
+     "x": "Για το αστείο, ο Στράτος γέμισε ξανά το ποτήρι μου.",
+     "en": "For the joke, Stratos filled my glass again.",
+     "s": "Ρουθ"
+    },
+    {
+     "x": "Ευτυχώς μόνο μισό, γιατί οδηγούσα.",
+     "en": "Luckily only half, because I was driving.",
+     "s": "Ρουθ"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-06-sc1",
+   "title": "A treat in a kafeneio",
+   "brief": "You're travelling and stop at a kafeneio in a mountain village. An old man treats you and asks you questions. At first he says εσείς to you and you say εσείς to him; when he offers, you both say εσύ.",
+   "turns": [
+    {
+     "npc": "Καλησπέρα σας. Δεν είστε από εδώ, έτσι; Καθίστε, να σας κεράσω κάτι.",
+     "npcEn": "Good evening. You're not from round here, are you? Sit down, let me buy you something.",
+     "intent": "Say good evening, thank him and say there's no need.",
+     "accept": [
+      "Καλησπέρα σας. Ευχαριστώ, αλλά δεν χρειάζεται.",
+      "Καλησπέρα. Σας ευχαριστώ πολύ, δεν χρειάζεται.",
+      "Καλησπέρα σας! Ευχαριστώ, δεν χρειάζεται, αλήθεια."
+     ],
+     "require": [
+      {
+       "label": "good evening: καλησπέρα",
+       "type": "contains",
+       "any": [
+        "καλησπέρα"
+       ]
+      },
+      {
+       "label": "thanks: ευχαριστώ",
+       "type": "contains",
+       "any": [
+        "ευχαριστώ"
+       ]
+      },
+      {
+       "label": "no need: δεν χρειάζεται",
+       "type": "contains",
+       "any": [
+        "χρειάζεται"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ελάτε τώρα, ένα ποτηράκι μόνο. Τι θα πιείτε;",
+     "npcEn": "Come on, just one little glass. What will you have?",
+     "intent": "Accept, and ask for a raki or a Greek coffee.",
+     "accept": [
+      "Εντάξει, ευχαριστώ. Μια ρακή, παρακαλώ.",
+      "Ε, εντάξει. Έναν ελληνικό καφέ, παρακαλώ.",
+      "Εντάξει, μια ρακή τότε. Ευχαριστώ!"
+     ],
+     "require": [
+      {
+       "label": "yes: εντάξει, ευχαριστώ",
+       "type": "contains",
+       "any": [
+        "εντάξει",
+        "ευχαριστώ",
+        "ευχαρίστως",
+        "καλά",
+        "ναι"
+       ]
+      },
+      {
+       "label": "a drink: ρακή, καφέ",
+       "type": "contains",
+       "any": [
+        "ρακή",
+        "καφέ",
+        "καφές",
+        "ελληνικό",
+        "ούζο",
+        "τσάι",
+        "μπίρα",
+        "τσικουδιά",
+        "νερό"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ορίστε. Στην υγειά σας! Από πού είστε;",
+     "npcEn": "Here you are. Your health! Where are you from?",
+     "intent": "Say cheers (polite) and say where you're from.",
+     "accept": [
+      "Στην υγειά σας! Είμαι από τη Σκωτία.",
+      "Στην υγειά σας. Είμαι από την Αγγλία, από το Λονδίνο.",
+      "Στην υγειά σας! Από την Ιρλανδία."
+     ],
+     "require": [
+      {
+       "label": "cheers: Στην υγειά σας",
+       "type": "contains",
+       "any": [
+        "υγειά"
+       ]
+      },
+      {
+       "label": "where you're from: από",
+       "type": "contains",
+       "any": [
+        "από"
+       ]
+      },
+      {
+       "label": "polite: σας, not σου",
+       "type": "none",
+       "pattern": "(^|\\s)σου([\\s.,!;]|$)",
+       "flags": "i"
+      }
+     ]
+    },
+    {
+     "npc": "Ωραία! Και είστε παντρεμένος ή παντρεμένη; Έχετε παιδιά;",
+     "npcEn": "Lovely! And are you married? Do you have children?",
+     "intent": "Say whether you're married and whether you have children.",
+     "accept": [
+      "Όχι, δεν είμαι παντρεμένη και δεν έχω παιδιά.",
+      "Ναι, είμαι παντρεμένος και έχω δύο παιδιά.",
+      "Είμαι παντρεμένη, αλλά δεν έχουμε παιδιά."
+     ],
+     "require": [
+      {
+       "label": "married: παντρεμένος, παντρεμένη",
+       "type": "contains",
+       "any": [
+        "παντρεμένος",
+        "παντρεμένη",
+        "ελεύθερος",
+        "ελεύθερη",
+        "χωρισμένος",
+        "χωρισμένη"
+       ]
+      },
+      {
+       "label": "children: παιδιά",
+       "type": "contains",
+       "any": [
+        "παιδιά",
+        "παιδί"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Και πόσα παίρνετε τον μήνα, αν επιτρέπεται;",
+     "npcEn": "And how much do you earn a month, if I may ask?",
+     "intent": "Don't give a number: say politely that you earn enough to live on.",
+     "accept": [
+      "Αρκετά για να ζήσω.",
+      "Ε, αρκετά για να ζήσω, όχι παραπάνω.",
+      "Αρκετά για να ζήσω, ευτυχώς."
+     ],
+     "require": [
+      {
+       "label": "enough to live on: αρκετά για να ζήσω",
+       "type": "contains",
+       "any": [
+        "αρκετά"
+       ]
+      },
+      {
+       "label": "no number",
+       "type": "none",
+       "pattern": "\\d",
+       "flags": ""
+      }
+     ]
+    },
+    {
+     "npc": "Σωστά, σωστά! Εγώ είμαι ο Παντελής. Να μιλάμε στον ενικό;",
+     "npcEn": "Quite right! I'm Pantelis. Shall we say εσύ?",
+     "intent": "Say yes, gladly, and give your first name.",
+     "accept": [
+      "Ναι, ευχαρίστως! Με λένε Λόρα.",
+      "Βεβαίως! Εγώ είμαι ο Τζον.",
+      "Ναι, φυσικά. Με λένε Άννα."
+     ],
+     "require": [
+      {
+       "label": "yes: ναι, βεβαίως, ευχαρίστως",
+       "type": "contains",
+       "any": [
+        "ναι",
+        "βεβαίως",
+        "βέβαια",
+        "ευχαρίστως",
+        "φυσικά",
+        "εντάξει"
+       ]
+      },
+      {
+       "label": "your name: με λένε, είμαι",
+       "type": "contains",
+       "any": [
+        "λένε",
+        "είμαι",
+        "όνομά"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Λοιπόν, ξέρεις τι λένε για τον φούρναρη και τη γυναίκα του;",
+     "npcEn": "So, do you know what people are saying about the baker and his wife?",
+     "intent": "Say you don't know and that you keep out of it.",
+     "accept": [
+      "Όχι, δεν ξέρω, και δεν ανακατεύομαι.",
+      "Δεν ξέρω, Παντελή. Δεν ανακατεύομαι.",
+      "Όχι. Εγώ δεν ανακατεύομαι σε τέτοια."
+     ],
+     "require": [
+      {
+       "label": "you keep out of it: δεν ανακατεύομαι",
+       "type": "contains",
+       "any": [
+        "ανακατεύομαι"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Καλά κάνεις. Θέλεις άλλη μία ρακή;",
+     "npcEn": "Good for you. Do you want another raki?",
+     "intent": "Say yes, but this time it's on you, and ask him what he'll have (εσύ now).",
+     "accept": [
+      "Ναι, αλλά αυτή τη φορά κερνάω εγώ. Τι θα πιεις;",
+      "Ναι, αλλά τώρα κερνάω εγώ! Εσύ τι θα πιεις;",
+      "Εντάξει, αλλά κερνάω εγώ. Τι να σε κεράσω;"
+     ],
+     "require": [
+      {
+       "label": "it's on you: κερνάω εγώ",
+       "type": "contains",
+       "any": [
+        "κερνάω",
+        "κεράσω"
+       ]
+      },
+      {
+       "label": "what he'll have: τι θα πιεις, τι να σε κεράσω",
+       "type": "contains",
+       "any": [
+        "πιεις",
+        "κεράσω",
+        "πίνεις"
+       ]
+      },
+      {
+       "label": "εσύ now, not θα πιείτε",
+       "type": "none",
+       "pattern": "πιείτε|σας κεράσω",
+       "flags": "i"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-06-k1",
+   "title": "Where people meet",
+   "brief": "The examiner asks about you in εσείς: answer the first three questions in two or three sentences each. Then describe the photo in about fifteen sentences: say how each person feels and why. Then the role card, both sides. Last, tell this part of the story and say what you would have answered the old man.",
+   "prompts": [
+    {
+     "x": "Πού μαζεύονται οι άνθρωποι στη γειτονιά σας;",
+     "en": "Where do people get together in your neighbourhood?",
+     "hints": [
+      "Στη γειτονιά μου ...",
+      "μαζεύονται σε ...",
+      "Πηγαίνουν εκεί για ..."
+     ],
+     "model": [
+      {
+       "x": "Στη γειτονιά μου οι άνθρωποι μαζεύονται σε ένα μικρό πάρκο κοντά στο σχολείο.",
+       "en": "In my neighbourhood people get together in a small park near the school."
+      },
+      {
+       "x": "Τα απογεύματα οι γονείς κάθονται εκεί και τα παιδιά παίζουν.",
+       "en": "In the afternoons the parents sit there and the children play."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Εγώ μένω σε χωριό, και εκεί όλοι μαζεύονται στο μοναδικό μαγαζί, δίπλα στην εκκλησία.",
+       "en": "I live in a village, and there everyone gets together in the only shop, next to the church."
+      }
+     ]
+    },
+    {
+     "x": "Τι κάνετε όταν σας κερνάνε;",
+     "en": "What do you do when someone buys you a drink?",
+     "hints": [
+      "Λέω ευχαριστώ ...",
+      "Την επόμενη φορά κερνάω εγώ.",
+      "Στη χώρα μου ..."
+     ],
+     "model": [
+      {
+       "x": "Λέω ευχαριστώ και το δέχομαι.",
+       "en": "I say thank you and accept it."
+      },
+      {
+       "x": "Την επόμενη φορά κερνάω εγώ.",
+       "en": "The next time, it's on me."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Στη χώρα μου ο καθένας πληρώνει συνήθως το δικό του ποτό, αλλά μερικές φορές κερνάμε ο ένας τον άλλον.",
+       "en": "In my country everyone usually pays for their own drink, but sometimes we buy each other drinks."
+      }
+     ]
+    },
+    {
+     "x": "Σας αρέσει το κουτσομπολιό;",
+     "en": "Do you like gossip?",
+     "hints": [
+      "Δεν μου αρέσει, γιατί ...",
+      "Μερικές φορές ...",
+      "Ακούω, αλλά δεν ανακατεύομαι."
+     ],
+     "model": [
+      {
+       "x": "Δεν μου αρέσει πολύ, γιατί οι φήμες συχνά δεν είναι αλήθεια.",
+       "en": "I don't like it much, because rumours often aren't true."
+      },
+      {
+       "x": "Ακούω, αλλά δεν ανακατεύομαι.",
+       "en": "I listen, but I keep out of it."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Για να πω την αλήθεια, μου αρέσει λίγο!",
+       "en": "To tell the truth, I like it a little!"
+      },
+      {
+       "x": "Αλλά δεν λέω ποτέ σε κανέναν ό,τι ακούω.",
+       "en": "But I never tell anyone what I hear."
+      }
+     ]
+    },
+    {
+     "x": "Κοιτάξτε τη φωτογραφία. Τι βλέπετε; Πώς αισθάνονται οι άνθρωποι και γιατί;",
+     "en": "Look at the photo: old men play backgammon outside a kafeneio, under a plane tree in a village square. One of them is laughing; another is looking at a young woman with a bag who stands at the edge of the square. Describe it in about fifteen sentences, and say how each person feels and why.",
+     "hints": [
+      "Η φωτογραφία δείχνει ...",
+      "Έξω από ένα καφενείο ...",
+      "Ο ένας γελάει, γιατί ...",
+      "Ο άλλος κοιτάζει ...",
+      "Η γυναίκα φαίνεται ...",
+      "Νομίζω ότι ... γιατί ..."
+     ],
+     "model": [
+      {
+       "x": "Η φωτογραφία δείχνει την πλατεία ενός χωριού.",
+       "en": "The photo shows the square of a village."
+      },
+      {
+       "x": "Είναι απόγευμα, και ένας μεγάλος πλάτανος κάνει σκιά.",
+       "en": "It's afternoon, and a big plane tree gives shade."
+      },
+      {
+       "x": "Έξω από ένα καφενείο, γύρω από ένα τραπέζι, κάθονται τρεις ηλικιωμένοι άντρες.",
+       "en": "Outside a kafeneio, round a table, three elderly men are sitting."
+      },
+      {
+       "x": "Δύο από αυτούς παίζουν τάβλι, και ο τρίτος κρατάει ένα κομπολόι.",
+       "en": "Two of them are playing backgammon, and the third is holding worry beads."
+      },
+      {
+       "x": "Ο ένας γελάει δυνατά, γιατί ίσως κερδίζει.",
+       "en": "One is laughing loudly, because maybe he's winning."
+      },
+      {
+       "x": "Φαίνεται πολύ χαρούμενος και περήφανος.",
+       "en": "He looks very happy and proud."
+      },
+      {
+       "x": "Ο άλλος δεν γελάει, κοιτάζει το τάβλι σοβαρός.",
+       "en": "The other isn't laughing; he looks at the board, serious."
+      },
+      {
+       "x": "Ίσως χάνει, και δεν του αρέσει να χάνει!",
+       "en": "Maybe he's losing, and he doesn't like losing!"
+      },
+      {
+       "x": "Ο τρίτος κύριος δεν κοιτάζει το τάβλι.",
+       "en": "The third man isn't looking at the board."
+      },
+      {
+       "x": "Κοιτάζει μια νέα γυναίκα που στέκεται στην άκρη της πλατείας.",
+       "en": "He's looking at a young woman who is standing at the edge of the square."
+      },
+      {
+       "x": "Η γυναίκα κρατάει μια μεγάλη τσάντα και φαίνεται κουρασμένη.",
+       "en": "The woman is holding a big bag and looks tired."
+      },
+      {
+       "x": "Νομίζω ότι είναι ξένη και δεν ξέρει αν μπορεί να καθίσει.",
+       "en": "I think she's a stranger and doesn't know if she can sit down."
+      },
+      {
+       "x": "Φαίνεται λίγο ντροπαλή, γιατί όλοι οι θαμώνες είναι άντρες.",
+       "en": "She looks a little shy, because all the regulars are men."
+      },
+      {
+       "x": "Ο ηλικιωμένος κύριος φαίνεται περίεργος, αλλά όχι καχύποπτος.",
+       "en": "The elderly man looks curious, but not distrustful."
+      },
+      {
+       "x": "Πιστεύω ότι σε λίγο θα της πει να καθίσει και θα την κεράσει έναν καφέ.",
+       "en": "I think that soon he'll tell her to sit down and buy her a coffee."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Role card, A: you've walked into a kafeneio full of old men and want to sit down and order. One of them says it isn't a place for strangers. Answer politely and persuade him (polite).",
+     "hints": [
+      "Καλησπέρα σας. Μπορώ να ...;",
+      "Ξέρω ότι ..., αλλά ...",
+      "Θα ήθελα μόνο ...",
+      "Μου αρέσει να ..."
+     ],
+     "model": [
+      {
+       "x": "Καλησπέρα σας. Μπορώ να καθίσω εδώ, στη γωνιά;",
+       "en": "Good evening. May I sit here, in the corner?"
+      },
+      {
+       "x": "Ξέρω ότι δεν είμαι από το χωριό, αλλά περπάτησα όλη μέρα στο βουνό.",
+       "en": "I know I'm not from the village, but I've walked all day on the mountain."
+      },
+      {
+       "x": "Θα ήθελα μόνο έναν καφέ και λίγο νερό.",
+       "en": "I'd only like a coffee and a little water."
+      },
+      {
+       "x": "Και μου αρέσει πολύ να ακούω τις ιστορίες των ντόπιων.",
+       "en": "And I really like listening to the locals' stories."
+      }
+     ]
+    },
+    {
+     "x": "Καλησπέρα σας. Μπορώ να καθίσω εδώ, στη γωνιά;",
+     "en": "Now you're B, the old man. A asks: Good evening. May I sit here, in the corner? First say that only locals come here; then, when A insists, give in and offer a treat.",
+     "hints": [
+      "Εδώ έρχονται μόνο οι ντόπιοι ...",
+      "Καλά, καθίστε όπου θέλετε.",
+      "Τι να σας κεράσω;"
+     ],
+     "model": [
+      {
+       "x": "Λυπάμαι, αλλά εδώ έρχονται μόνο οι ντόπιοι, όλοι συνταξιούχοι.",
+       "en": "I'm sorry, but only locals come here, all pensioners."
+      },
+      {
+       "x": "Τι να κάνει ένας ξένος σε τέτοιο μαγαζί;",
+       "en": "What would a stranger do in a place like this?"
+      },
+      {
+       "x": "Καλά, καλά, καθίστε όπου θέλετε.",
+       "en": "All right, all right, sit wherever you like."
+      },
+      {
+       "x": "Και μην πληρώσετε τίποτα: σήμερα κερνάω εγώ. Τι θα πιείτε;",
+       "en": "And don't pay anything: today it's on me. What will you have?"
+      }
+     ]
+    },
+    {
+     "x": "Πείτε μας τι έγινε σε αυτό το κομμάτι της ιστορίας. Τι θα απαντούσατε εσείς στον γέρο που μίλησε από τη γωνιά;",
+     "en": "Tell us what happened in this part of the story. What would you have said to the old man who spoke from the corner? (θα απαντούσατε: would you answer)",
+     "hints": [
+      "Την πρώτη Κυριακή του Δεκεμβρίου ...",
+      "Στο καφενείο ...",
+      "Ο Μιχάλης είπε ότι ...",
+      "Όταν η Ρουθ ρώτησε ...",
+      "Εγώ θα του έλεγα ..."
+     ],
+     "model": [
+      {
+       "x": "Την πρώτη Κυριακή του Δεκεμβρίου η Ρουθ δούλεψε όλο το πρωί στην Αγριλιά.",
+       "en": "On the first Sunday of December Ruth worked all morning in Agrilia."
+      },
+      {
+       "x": "Μετά οι βοσκοί την πήγαν στο καφενείο του Στράτου για μια ρακή.",
+       "en": "Then the shepherds took her to Stratos's kafeneio for a raki."
+      },
+      {
+       "x": "Της έκαναν πολλές ερωτήσεις: πόσων χρονών είναι, αν είναι παντρεμένη, πόσα παίρνει.",
+       "en": "They asked her a lot of questions: how old she is, if she's married, how much she earns."
+      },
+      {
+       "x": "Η Ρουθ απαντούσε με αστεία, και όλοι γελούσαν.",
+       "en": "Ruth answered with jokes, and everyone laughed."
+      },
+      {
+       "x": "Ο Μιχάλης είπε ότι όποιος έχει άρρωστο ζώο θα βρίσκει γιατρό εκεί την πρώτη Κυριακή κάθε μήνα.",
+       "en": "Michalis said that anyone with a sick animal will find a vet there on the first Sunday of every month."
+      },
+      {
+       "x": "Ένας γέρος απάντησε ότι όποιος θέλει ξένο γιατρό, δικός του.",
+       "en": "An old man answered that whoever wants a foreign doctor can have one."
+      },
+      {
+       "x": "Όταν η Ρουθ ρώτησε για τον παλιό γιατρό Βαρδάκη, όλοι σώπασαν.",
+       "en": "When Ruth asked about old Dr Vardakis, everyone went quiet."
+      },
+      {
+       "x": "Ο Στράτος είπε ότι ο γιατρός έγραφε σε ένα βιβλίο ό,τι του έλεγαν οι βοσκοί, και ότι το βιβλίο είναι ακόμα στο χωριό.",
+       "en": "Stratos said that the doctor used to write down in a book whatever the shepherds told him, and that the book is still in the village."
+      },
+      {
+       "x": "Έξω, η Κατερίνα είπε στη Ρουθ ότι όλοι είχαν στο μυαλό τους τον παππού της, τον Γιάννη Σηφάκη.",
+       "en": "Outside, Katerina told Ruth that they all had her grandfather, Giannis Sifakis, in mind."
+      },
+      {
+       "x": "Εγώ θα έλεγα στον γέρο να έρθει την πρώτη Κυριακή με τα ζώα του, να δει πώς δουλεύω.",
+       "en": "I would tell the old man to come on the first Sunday with his animals and see how I work."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-06-w1",
+   "title": "Where people meet",
+   "prompt": "Exam task A. Write a letter of about 150 words to a Greek friend (εσύ) about the place where people meet in your town or village: where it is, who goes there, what they do there, and what you like and don't like about it. Write in Greek.",
+   "minWords": 130,
+   "maxWords": 190,
+   "plan": [
+    "Αγαπητέ, Αγαπητή or Γεια σου, and a question (πώς είσαι;)",
+    "Where the place is",
+    "Who goes there (όποιος θέλει, όσοι, ο καθένας)",
+    "What they do there",
+    "What you like and what you don't like (μου αρέσει, δεν μου αρέσει)",
+    "An invitation or a question, and Φιλιά"
+   ],
+   "checks": [
+    {
+     "label": "at least 130 words",
+     "type": "minWords",
+     "n": 130
+    },
+    {
+     "label": "a friendly opening: Αγαπητή, Αγαπητέ, Γεια σου",
+     "type": "contains",
+     "any": [
+      "Αγαπητή",
+      "Αγαπητέ",
+      "Γεια σου",
+      "Γεια"
+     ]
+    },
+    {
+     "label": "who goes: όποιος, όσοι, ο καθένας",
+     "type": "regex",
+     "pattern": "(^|[\\s«(])([όο]ποιος|[όο]ποια|[όο]ποιον|[όο]σοι|[όο]σες|καθ[έε]νας|καθεμ[ίι]α|καθεμι[άα])(?=[\\s.,;!»)]|$)",
+     "flags": "i"
+    },
+    {
+     "label": "what they do: μαζεύονται, παίζουν, πίνουν",
+     "type": "contains",
+     "any": [
+      "μαζεύονται",
+      "μαζεύεται",
+      "παίζουν",
+      "πίνουν",
+      "συζητάνε",
+      "συζητούν",
+      "κάθονται",
+      "διαβάζουν",
+      "τρώνε"
+     ]
+    },
+    {
+     "label": "what you like and dislike: μου αρέσει, δεν μου αρέσει",
+     "type": "contains",
+     "any": [
+      "αρέσει",
+      "αρέσουν"
+     ]
+    },
+    {
+     "label": "a friendly closing: Φιλιά",
+     "type": "contains",
+     "any": [
+      "Φιλιά",
+      "φιλιά",
+      "Με αγάπη",
+      "Τα λέμε"
+     ]
+    }
+   ],
+   "model": "Αγαπητή Δήμητρα, πώς είσαι; Στο τελευταίο σου γράμμα με ρώτησες πού μαζεύεται ο κόσμος στην πόλη μου. Λοιπόν, όλοι πάνε σε ένα παλιό καφέ στην πλατεία, δίπλα στην εκκλησία. Εκεί έρχεται όποιος θέλει: φοιτητές, μητέρες με μωρά, συνταξιούχοι. Το πρωί οι ηλικιωμένοι διαβάζουν εφημερίδες και πίνουν τσάι. Το απόγευμα οι φοιτητές μαζεύονται στα μεγάλα τραπέζια και διαβάζουν ή συζητάνε. Τα Σάββατα το βράδυ ένας ντόπιος παίζει κιθάρα, και όσοι ξέρουν τα τραγούδια τραγουδάνε μαζί του. Μου αρέσει πολύ αυτό το μέρος, γιατί ο καθένας μπορεί να κάθεται όσο θέλει, και κανείς δεν σε ενοχλεί. Αυτό που δεν μου αρέσει είναι ο θόρυβος: τα Σάββατα δεν μπορείς να μιλήσεις! Επίσης, ο καφές είναι λίγο ακριβός. Όταν έρθεις να με δεις, θα σε πάω εκεί και θα σε κεράσω το καλύτερο γλυκό της πόλης. Εσύ πού πηγαίνεις με τους φίλους σου; Γράψε μου! Φιλιά, Λόρα"
+  },
+  {
+   "id": "b1-06-w2",
+   "title": "The vet's visit",
+   "prompt": "Write an announcement of about 150 words for a village noticeboard (εσείς, to everyone): from now on a vet will visit the village once a month. Say when and where, who should come, what to bring and what it costs. Write in Greek.",
+   "minWords": 120,
+   "maxWords": 180,
+   "plan": [
+    "ΑΝΑΚΟΙΝΩΣΗ, and Αγαπητοί συγχωριανοί,",
+    "What is new: a vet will come once a month (θα έρχεται)",
+    "When and where",
+    "Who should come (όποιος, όσοι)",
+    "What to bring (Παρακαλούμε να φέρετε ...)",
+    "What it costs, and who signs it"
+   ],
+   "checks": [
+    {
+     "label": "at least 120 words",
+     "type": "minWords",
+     "n": 120
+    },
+    {
+     "label": "to everyone: Αγαπητοί συγχωριανοί",
+     "type": "contains",
+     "any": [
+      "Αγαπητοί",
+      "συγχωριανοί",
+      "κάτοικοι",
+      "ΑΝΑΚΟΙΝΩΣΗ",
+      "Ανακοίνωση"
+     ]
+    },
+    {
+     "label": "when: a day or the month",
+     "type": "contains",
+     "any": [
+      "Κυριακή",
+      "Σάββατο",
+      "Δευτέρα",
+      "Τρίτη",
+      "Τετάρτη",
+      "Πέμπτη",
+      "Παρασκευή",
+      "μήνα"
+     ]
+    },
+    {
+     "label": "who should come: όποιος, όσοι",
+     "type": "regex",
+     "pattern": "(^|[\\s«(])([όο]ποιος|[όο]ποιον|[όο]σοι|[όο]σες|[όο]σα)(?=[\\s.,;!»)]|$)",
+     "flags": "i"
+    },
+    {
+     "label": "what to bring: φέρετε, φέρτε",
+     "type": "contains",
+     "any": [
+      "φέρετε",
+      "φέρτε",
+      "φέρνετε",
+      "φέρει",
+      "φέρνει",
+      "φέρουν"
+     ]
+    },
+    {
+     "label": "the cost: ευρώ, δωρεάν",
+     "type": "contains",
+     "any": [
+      "ευρώ",
+      "δωρεάν",
+      "κοστίζει",
+      "κοστίζουν",
+      "πληρώνετε",
+      "πληρώνουν",
+      "τιμή"
+     ]
+    }
+   ],
+   "model": "ΑΝΑΚΟΙΝΩΣΗ. Αγαπητοί συγχωριανοί, από τον Ιανουάριο ένας κτηνίατρος θα έρχεται στο χωριό μας μία φορά τον μήνα. Η επίσκεψη θα γίνεται την πρώτη Κυριακή κάθε μήνα, από τις δέκα το πρωί έως τις τρεις το απόγευμα, στην αποθήκη του συνεταιρισμού, δίπλα στην πλατεία. Όποιος έχει άρρωστα ζώα μπορεί να τα φέρει εκεί. Για ζώα που δεν μπορούν να περπατήσουν, ο γιατρός θα πηγαίνει ο ίδιος στα μαντριά. Όσοι θέλουν εμβόλια πρέπει να το πουν στον πρόεδρο του συνεταιρισμού ως την Παρασκευή. Παρακαλούμε να φέρετε τα έγγραφα των ζώων σας και να κρατάτε τους σκύλους με λουρί. Η εξέταση κοστίζει δέκα ευρώ για κάθε ζώο, και κάθε εμβόλιο πέντε ευρώ. Τα μέλη του συνεταιρισμού πληρώνουν τα μισά. Για ό,τι άλλο χρειαστείτε, ρωτήστε στο καφενείο. Σας ευχαριστούμε. Ο συνεταιρισμός"
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "lesson": "b1-06-l1",
+   "q": "Θα σου δώσω ___ θέλεις.",
+   "en": "I'll give you whatever you want.",
+   "options": [
+    "ότι",
+    "ό,τι",
+    "όπου"
+   ],
+   "answer": 1,
+   "why": "Whatever: ό,τι."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-06-l1",
+   "q": "___ ήρθαν στη γιορτή έφεραν κάτι για φαγητό. (όσος)",
+   "x": "Όσοι",
+   "alts": [
+    "όσοι"
+   ],
+   "en": "Everyone who came to the party brought something to eat."
+  },
+  {
+   "kind": "type",
+   "lesson": "b1-06-l1",
+   "en": "Sit wherever you like. (friend)",
+   "x": "Κάθισε όπου θέλεις.",
+   "alts": [
+    "Κάθισε όπου θες.",
+    "Κάτσε όπου θέλεις.",
+    "Κάτσε όπου θες."
+   ]
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-06-l1",
+   "x": "Όποιος φτάσει πρώτος θα ανάψει τη σόμπα.",
+   "q": "Who will light the stove?",
+   "options": [
+    "the owner",
+    "nobody",
+    "whoever arrives first"
+   ],
+   "answer": 2,
+   "why": "Όποιος φτάσει πρώτος = whoever arrives first."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b1-06-l1",
+   "bad": "Μου είπε ό,τι θα έρθει την Κυριακή.",
+   "x": "Μου είπε ότι θα έρθει την Κυριακή.",
+   "alts": [
+    "Μου είπε πως θα έρθει την Κυριακή."
+   ],
+   "en": "He told me he's coming on Sunday.",
+   "why": "That: ότι, with no comma."
+  },
+  {
+   "kind": "order",
+   "lesson": "b1-06-l1",
+   "en": "Do it the way you like.",
+   "x": "Κάνε το όπως σου αρέσει."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-06-l1",
+   "q": "Μείνε ___ θέλεις, δεν βιαζόμαστε. (όσος)",
+   "x": "όσο",
+   "en": "Stay as long as you like, we're in no hurry."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-06-l2",
+   "q": "Ο ___ πήρε ένα κομμάτι από την πίτα.",
+   "en": "Each of them took a piece of the pie.",
+   "options": [
+    "καθένας",
+    "κάθε",
+    "τέτοιος"
+   ],
+   "answer": 0,
+   "why": "Alone, without a noun: ο καθένας."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-06-l2",
+   "q": "Πήγαμε στο ___ σχολείο, εγώ και η Ελπίδα. (ίδιος)",
+   "x": "ίδιο",
+   "en": "We went to the same school, Elpida and I."
+  },
+  {
+   "kind": "type",
+   "lesson": "b1-06-l2",
+   "en": "I've never seen a flock like that.",
+   "x": "Δεν είδα ποτέ τέτοιο κοπάδι.",
+   "alts": [
+    "Ποτέ δεν είδα τέτοιο κοπάδι.",
+    "Δεν έχω δει ποτέ τέτοιο κοπάδι.",
+    "Ποτέ δεν έχω δει τέτοιο κοπάδι."
+   ]
+  },
+  {
+   "kind": "fix",
+   "lesson": "b1-06-l2",
+   "bad": "Κάθε έχει τη θέση του στο καφενείο.",
+   "x": "Ο καθένας έχει τη θέση του στο καφενείο.",
+   "alts": [
+    "Καθένας έχει τη θέση του στο καφενείο.",
+    "Στο καφενείο ο καθένας έχει τη θέση του."
+   ],
+   "en": "Everyone has their own place in the kafeneio.",
+   "why": "Alone, without a noun: ο καθένας."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-06-l2",
+   "x": "Οι δύο αδερφοί βοηθάνε ο ένας τον άλλον στα χωράφια.",
+   "q": "What do the two brothers do?",
+   "options": [
+    "They help each other in the fields.",
+    "They work in different fields.",
+    "They don't speak to each other."
+   ],
+   "answer": 0,
+   "why": "ο ένας τον άλλον = each other."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-06-l2",
+   "q": "Ξαφνικά ___ ένας δυνατός θόρυβος από την κουζίνα. (ακούγεται)",
+   "x": "ακούστηκε",
+   "en": "Suddenly a loud noise was heard from the kitchen."
+  },
+  {
+   "kind": "order",
+   "lesson": "b1-06-l2",
+   "en": "The locals drink raki, not ouzo.",
+   "x": "Οι ντόπιοι πίνουν ρακή, όχι ούζο."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-06-l3",
+   "q": "The owner tells you that someone has already paid for your coffee. What does he say?",
+   "options": [
+    "Δεν έχω ψιλά.",
+    "Τι χρωστάω;",
+    "Είναι πληρωμένο."
+   ],
+   "answer": 2,
+   "why": "Είναι πληρωμένο = it's paid for."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-06-l3",
+   "q": "Δεν μπορώ να μείνω έξω, δεν ___ το κρύο. (αντέχω)",
+   "x": "αντέχω",
+   "en": "I can't stay outside, I can't stand the cold."
+  },
+  {
+   "kind": "type",
+   "lesson": "b1-06-l3",
+   "en": "Do you have any change? (polite)",
+   "x": "Έχετε ψιλά;",
+   "alts": [
+    "Μήπως έχετε ψιλά;"
+   ]
+  },
+  {
+   "kind": "fix",
+   "lesson": "b1-06-l3",
+   "bad": "Δεν μπορώ να σταθώ τον θόρυβο της πλατείας.",
+   "x": "Δεν αντέχω τον θόρυβο της πλατείας.",
+   "en": "I can't stand the noise of the square.",
+   "why": "Can't stand: δεν αντέχω."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-06-l3",
+   "x": "Στην αρχή ήταν καχύποπτος, αλλά μετά μας κέρασε όλους.",
+   "q": "What did the man do in the end?",
+   "options": [
+    "He asked us to leave.",
+    "He bought us all a drink.",
+    "He didn't speak to us."
+   ],
+   "answer": 1,
+   "why": "μας κέρασε όλους = he bought us all a drink."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-06-l3",
+   "q": "Ο Μιχάλης κάθεται πάντα δίπλα στη ___, γιατί κρυώνει. (stove)",
+   "x": "σόμπα",
+   "en": "Michalis always sits by the stove, because he feels the cold."
+  },
+  {
+   "kind": "order",
+   "lesson": "b1-06-l3",
+   "en": "The pensioners sit under the plane tree.",
+   "x": "Οι συνταξιούχοι κάθονται κάτω από τον πλάτανο."
+  }
+ ]
+}

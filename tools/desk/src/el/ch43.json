@@ -1,0 +1,4227 @@
+{
+ "id": "b1-13",
+ "band": "B1",
+ "n": 13,
+ "title": "A letter of complaint",
+ "names": [
+  "Ρουθ",
+  "Βαρδάκη",
+  "Βαρδάκης",
+  "Μανούσος",
+  "Αγριλιάς",
+  "Αγριλιά",
+  "Κάμπελ",
+  "Σούδα",
+  "Αρχοντάκη",
+  "Λένας",
+  "Χαρά",
+  "Δρακάκη",
+  "Νικολάου",
+  "Βάσω",
+  "Παπαδάκης",
+  "εύ",
+  "ΕΙΣΟΔΟΣ",
+  "άσ",
+  "τρο",
+  "θάλ",
+  "ασ",
+  "σσα",
+  "πό",
+  "ρτα",
+  "πόρτ",
+  "ρτ",
+  "άστ",
+  "στρ",
+  "λάμ",
+  "λάμπ",
+  "ρχο",
+  "έρχ",
+  "ρχ",
+  "πέτ",
+  "πέτρ",
+  "τρ",
+  "οχ",
+  "τώ",
+  "οχτ",
+  "χτ",
+  "παιδ",
+  "δάσου",
+  "κλείσιμου",
+  "θεωριέται",
+  "παγοκύστες",
+  "Μανούσου",
+  "ΕΥΠΑΘΕΣ",
+  "ΧΡΕΙΑΖΕΤΑΙ",
+  "ΨΥΞΗ",
+  "ΣΤΗΛΗ",
+  "ΚΑΤΑΝΑΛΩΤΗ",
+  "τρά",
+  "τράπ",
+  "τράπε",
+  "Μανούσο",
+  "μέ",
+  "ψύ",
+  "ξη",
+  "ζώ",
+  "στρο",
+  "πέ",
+  "τρα",
+  "χτώ",
+  "πόρ",
+  "έρ",
+  "λασ",
+  "άλ",
+  "λος",
+  "λά",
+  "τσά",
+  "παι",
+  "δί",
+  "νός"
+ ],
+ "goal": "Complain in a formal letter with reasons, give and argue an opinion, and write final ν and split syllables by the rule.",
+ "canDo": [
+  "write a formal complaint: what happened, why it is not acceptable, what you ask",
+  "give an opinion and support it: κατά τη γνώμη μου, έχω την εντύπωση ότι",
+  "agree, disagree and half agree politely",
+  "write μη(ν), τη(ν) by the final ν rule",
+  "split a word at the end of a line and name the punctuation marks"
+ ],
+ "lessons": [
+  {
+   "id": "b1-13-l1",
+   "title": "I wish to complain",
+   "canDo": "write a formal complaint in four parts: why you write, what happened, why it is not acceptable, and what you ask",
+   "intro": "A formal complaint (επιστολή διαμαρτυρίας) has four parts and is written in εσείς. Here are the set phrases for each part, and words for a delivery that went wrong.",
+   "words": [
+    {
+     "x": "διαμαρτύρομαι (διαμαρτυρήθηκα, θα διαμαρτυρηθώ) για + acc",
+     "en": "I complain (formally), protest"
+    },
+    {
+     "x": "η διαμαρτυρία",
+     "en": "complaint, protest"
+    },
+    {
+     "x": "η παραγγελία",
+     "en": "order"
+    },
+    {
+     "x": "η ταχυμεταφορά",
+     "en": "courier delivery (η εταιρεία ταχυμεταφορών: courier company)"
+    },
+    {
+     "x": "απαράδεκτος, απαράδεκτη, απαράδεκτο",
+     "en": "unacceptable"
+    },
+    {
+     "x": "η ταλαιπωρία",
+     "en": "inconvenience, trouble"
+    },
+    {
+     "x": "η αποζημίωση (οι αποζημιώσεις)",
+     "en": "compensation"
+    },
+    {
+     "x": "η ευθύνη",
+     "en": "responsibility"
+    },
+    {
+     "x": "η ζημιά",
+     "en": "damage"
+    },
+    {
+     "x": "χαλασμένος, χαλασμένη, χαλασμένο",
+     "en": "broken; spoilt, gone off"
+    },
+    {
+     "x": "επιπλέον",
+     "en": "moreover; extra"
+    },
+    {
+     "x": "πρώτον, δεύτερον, τρίτον",
+     "en": "firstly, secondly, thirdly"
+    },
+    {
+     "x": "η ψύξη (οι ψύξεις)",
+     "en": "cooling, refrigeration"
+    },
+    {
+     "x": "ευπαθής, ευπαθής, ευπαθές",
+     "en": "perishable; fragile"
+    },
+    {
+     "x": "τηρώ (τήρησα)",
+     "en": "I keep (a rule, a promise, a deadline)"
+    },
+    {
+     "x": "η συνέπεια",
+     "en": "reliability, keeping your word; consequence"
+    },
+    {
+     "x": "ο προμηθευτής, η προμηθεύτρια (οι προμηθευτές)",
+     "en": "supplier"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The four parts"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>1. Why you write.</b> <i>Σας γράφω για να διαμαρτυρηθώ για την καθυστέρηση της παραγγελίας μου.</i> I am writing to complain about the delay to my order. Or: <i>Θα ήθελα να διαμαρτυρηθώ για ...</i> I wish to complain about ...",
+      "<b>2. What happened, in order, with dates.</b> <i>Στις 3 Μαρτίου έκανα μια παραγγελία.</i> On 3 March I placed an order. <i>Το δέμα έφτασε με πέντε μέρες καθυστέρηση.</i> The parcel arrived five days late.",
+      "<b>3. Why it is not acceptable.</b> <i>Πρώτον, ... Δεύτερον, ... Επιπλέον, ...</i> Firstly, ... Secondly, ... Moreover, ... <i>Αυτό είναι απαράδεκτο.</i> This is unacceptable.",
+      "<b>4. What you ask.</b> <i>Ζητώ την επιστροφή των χρημάτων.</i> I ask for a refund. <i>Ζητώ αποζημίωση.</i> I ask for compensation. <i>Περιμένω την απάντησή σας το συντομότερο δυνατόν.</i> I look forward to your reply as soon as possible."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Open with <i>Αξιότιμε κύριε</i>, <i>Αξιότιμη κυρία</i> or, to a company, <i>Αξιότιμοι κύριοι</i>. Close with <i>Με εκτίμηση</i> and your name. Everything is in εσείς: <i>σας γράφω, η εταιρεία σας, η απάντησή σας</i>."
+    },
+    {
+     "t": "h",
+     "text": "Spoken and written"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Spoken",
+      "In a letter",
+      "English"
+     ],
+     "rows": [
+      [
+       "Θα ήθελα να κάνω ένα παράπονο.",
+       "Θα ήθελα να διαμαρτυρηθώ.",
+       "I want to complain."
+      ],
+      [
+       "Θέλω πίσω τα λεφτά μου.",
+       "Ζητώ την επιστροφή των χρημάτων.",
+       "I want my money back."
+      ],
+      [
+       "Φταίτε εσείς.",
+       "Η ευθύνη είναι δική σας.",
+       "It is your fault. The responsibility is yours."
+      ],
+      [
+       "Άργησε πολύ.",
+       "Έφτασε με μεγάλη καθυστέρηση.",
+       "It was very late."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>η ζημιά</i> is damage to a thing; <i>η ζημία</i> is a loss of money (<i>Η επιχείρηση έχει ζημία.</i>). You will see both spellings for both."
+    },
+    {
+     "t": "h",
+     "text": "Words for what went wrong"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Η παραγγελία μας έφτασε με πέντε μέρες καθυστέρηση.",
+       "en": "Our order arrived five days late."
+      },
+      {
+       "x": "Τα εμβόλια είναι ευπαθή και χρειάζονται ψύξη.",
+       "en": "Vaccines are perishable and need refrigeration."
+      },
+      {
+       "x": "Όταν ανοίξαμε το κουτί, τα εμβόλια ήταν χαλασμένα.",
+       "en": "When we opened the box, the vaccines had gone off."
+      },
+      {
+       "x": "Η ζημιά έγινε στη μεταφορά.",
+       "en": "The damage happened in transport."
+      },
+      {
+       "x": "Ο προμηθευτής λέει ότι η ευθύνη είναι της εταιρείας ταχυμεταφορών.",
+       "en": "The supplier says that the responsibility lies with the courier company."
+      },
+      {
+       "x": "Πρώτον, το δέμα άργησε. Δεύτερον, κανείς δεν μας ενημέρωσε.",
+       "en": "Firstly, the parcel was late. Secondly, nobody let us know."
+      },
+      {
+       "x": "Επιπλέον, κανείς δεν απάντησε στο τηλέφωνο.",
+       "en": "Moreover, nobody answered the phone."
+      },
+      {
+       "x": "Η ταλαιπωρία ήταν μεγάλη για εμάς και για τους πελάτες μας.",
+       "en": "It was a great deal of trouble for us and for our clients."
+      },
+      {
+       "x": "Η εταιρεία δεν τήρησε την προθεσμία.",
+       "en": "The company did not keep to the deadline."
+      },
+      {
+       "x": "Οι πελάτες μας περιμένουν από εμάς συνέπεια.",
+       "en": "Our clients expect reliability from us."
+      },
+      {
+       "x": "Ζητάμε αποζημίωση για τη ζημιά.",
+       "en": "We ask for compensation for the damage."
+      }
+     ]
+    },
+    {
+     "t": "model",
+     "title": "A short complaint",
+     "html": "<i>Αξιότιμοι κύριοι,<br>σας γράφω για να διαμαρτυρηθώ για την παραγγελία μου με αριθμό 2178. Στις 3 Μαρτίου έκανα μια παραγγελία για ένα ψυγείο από το μαγαζί σας στον Πειραιά. Μου υποσχεθήκατε ότι θα έρθει σε δύο μέρες. Το ψυγείο έφτασε με μία εβδομάδα καθυστέρηση, και ήταν χαλασμένο. Πρώτον, κανείς δεν με ενημέρωσε για την καθυστέρηση. Δεύτερον, το ψυγείο δεν δουλεύει. Επιπλέον, πήρα τρεις φορές τηλέφωνο, και κανείς δεν απάντησε. Αυτό είναι απαράδεκτο. Ζητώ ένα καινούργιο ψυγείο ή την επιστροφή των χρημάτων. Περιμένω την απάντησή σας το συντομότερο δυνατόν.<br>Με εκτίμηση,<br>Βάσω Νικολάου</i>"
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Θα ήθελα να διαμαρτύρομαι</i> for one letter is wrong: <i>Θα ήθελα να διαμαρτυρηθώ</i>.<br><i>Η ευθύνη είναι σας</i> is wrong: <i>Η ευθύνη είναι δική σας</i>.<br><i>Ζητώ για αποζημίωση</i> is wrong: <i>Ζητώ αποζημίωση</i>."
+    }
+   ],
+   "rules": [
+    "Four parts: why you write (Θα ήθελα να διαμαρτυρηθώ για + acc), what happened with dates, why it is unacceptable (Πρώτον, Δεύτερον, Επιπλέον), what you ask (Ζητώ αποζημίωση)",
+    "Spoken κάνω παράπονο, θέλω πίσω τα λεφτά μου; written διαμαρτύρομαι, την επιστροφή των χρημάτων",
+    "Η ευθύνη είναι δική σας; ζητώ + acc, with no για",
+    "η ζημιά: damage; η ζημία: a loss of money"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Words for a complaint",
+     "help": "Match each word to its meaning.",
+     "items": [
+      {
+       "x": "η παραγγελία",
+       "en": "order"
+      },
+      {
+       "x": "η αποζημίωση",
+       "en": "compensation"
+      },
+      {
+       "x": "η ταλαιπωρία",
+       "en": "inconvenience, trouble"
+      },
+      {
+       "x": "η ευθύνη",
+       "en": "responsibility"
+      },
+      {
+       "x": "η ζημιά",
+       "en": "damage"
+      },
+      {
+       "x": "απαράδεκτος",
+       "en": "unacceptable"
+      },
+      {
+       "x": "ευπαθής",
+       "en": "perishable"
+      },
+      {
+       "x": "ο προμηθευτής",
+       "en": "supplier"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "In the letter",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "In a letter, you want your money back. Which line?",
+       "options": [
+        "Θέλω πίσω τα λεφτά μου.",
+        "Ζητώ την επιστροφή των χρημάτων.",
+        "Δώστε μου πίσω τα λεφτά."
+       ],
+       "answer": 1,
+       "why": "The written form: την επιστροφή των χρημάτων."
+      },
+      {
+       "q": "In a letter, you say whose fault it is.",
+       "options": [
+        "Η ευθύνη είναι δική σας.",
+        "Η ευθύνη είναι σας.",
+        "Η ευθύνη είναι εσάς."
+       ],
+       "answer": 0,
+       "why": "Yours: δική σας."
+      },
+      {
+       "q": "You add one more reason after the first two.",
+       "options": [
+        "Για παράδειγμα, κανείς δεν μας ενημέρωσε.",
+        "Γι' αυτό κανείς δεν μας ενημέρωσε.",
+        "Επιπλέον, κανείς δεν μας ενημέρωσε."
+       ],
+       "answer": 2,
+       "why": "Moreover: επιπλέον."
+      },
+      {
+       "q": "Θα ήθελα να ___ για την καθυστέρηση.",
+       "en": "I wish to complain about the delay.",
+       "options": [
+        "διαμαρτύρομαι",
+        "διαμαρτυρηθώ",
+        "διαμαρτυρήθηκα"
+       ],
+       "answer": 1,
+       "why": "One letter, one act: να + the second stem, διαμαρτυρηθώ."
+      },
+      {
+       "q": "Ζητώ ___ για τη ζημιά.",
+       "en": "I ask for compensation for the damage.",
+       "options": [
+        "αποζημίωση",
+        "για αποζημίωση",
+        "σε αποζημίωση"
+       ],
+       "answer": 0,
+       "why": "ζητώ takes the thing directly: ζητώ αποζημίωση."
+      },
+      {
+       "x": "Τα εμβόλια είναι ευπαθή.",
+       "q": "What does this say about the vaccines?",
+       "options": [
+        "They are expensive.",
+        "They go off easily.",
+        "They are hard to find."
+       ],
+       "answer": 1,
+       "why": "ευπαθής = perishable."
+      },
+      {
+       "x": "Η εταιρεία δεν τήρησε την υπόσχεσή της.",
+       "q": "What happened?",
+       "options": [
+        "The company kept its promise late.",
+        "The company made no promise.",
+        "The company did not keep its promise."
+       ],
+       "answer": 2,
+       "why": "δεν τήρησε = did not keep."
+      },
+      {
+       "x": "Το δέμα έφτασε με πέντε μέρες καθυστέρηση.",
+       "q": "When did the parcel arrive?",
+       "options": [
+        "five days late",
+        "five days early",
+        "in five days, as promised"
+       ],
+       "answer": 0,
+       "why": "με πέντε μέρες καθυστέρηση = five days late."
+      },
+      {
+       "x": "Ζητώ αποζημίωση για τη ζημιά.",
+       "q": "What does the writer want?",
+       "options": [
+        "an apology",
+        "a new delivery date",
+        "money for the damage"
+       ],
+       "answer": 2,
+       "why": "η αποζημίωση = compensation."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the letter",
+     "help": "One word in each gap.",
+     "items": [
+      {
+       "q": "Θα ήθελα να διαμαρτυρηθώ για την ___ της παραγγελίας μου.",
+       "x": "καθυστέρηση",
+       "en": "I wish to complain about the delay to my order."
+      },
+      {
+       "q": "Στις 3 Μαρτίου έκανα μια ___ από την εταιρεία σας.",
+       "x": "παραγγελία",
+       "en": "On 3 March I placed an order with your company."
+      },
+      {
+       "q": "Τα εμβόλια χρειάζονται ___, από δύο έως οχτώ βαθμούς.",
+       "x": "ψύξη",
+       "en": "The vaccines need refrigeration, from two to eight degrees."
+      },
+      {
+       "q": "Όταν ανοίξαμε το κουτί, τα εμβόλια ήταν ___.",
+       "x": "χαλασμένα",
+       "en": "When we opened the box, the vaccines had gone off."
+      },
+      {
+       "q": "Αυτό είναι ___.",
+       "x": "απαράδεκτο",
+       "en": "This is unacceptable."
+      },
+      {
+       "q": "Η ___ ήταν μεγάλη για τους πελάτες μας.",
+       "x": "ταλαιπωρία",
+       "en": "It was a great deal of trouble for our clients."
+      },
+      {
+       "q": "___, κανείς δεν απάντησε στο τηλέφωνο.",
+       "x": "Επιπλέον",
+       "en": "Moreover, nobody answered the phone."
+      },
+      {
+       "q": "Ζητώ ___ για τη ζημιά.",
+       "x": "αποζημίωση",
+       "en": "I ask for compensation for the damage."
+      },
+      {
+       "q": "Περιμένω την απάντησή σας το ___ δυνατόν.",
+       "x": "συντομότερο",
+       "en": "I look forward to your reply as soon as possible."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek. The letter is in εσείς.",
+     "items": [
+      {
+       "en": "I wish to complain about the delay.",
+       "x": "Θα ήθελα να διαμαρτυρηθώ για την καθυστέρηση.",
+       "alts": [
+        "Θέλω να διαμαρτυρηθώ για την καθυστέρηση."
+       ]
+      },
+      {
+       "en": "The parcel arrived five days late.",
+       "x": "Το δέμα έφτασε με πέντε μέρες καθυστέρηση.",
+       "alts": [
+        "Το δέμα ήρθε με πέντε μέρες καθυστέρηση.",
+        "Το δέμα έφτασε με 5 μέρες καθυστέρηση.",
+        "Το δέμα ήρθε με 5 μέρες καθυστέρηση.",
+        "Το δέμα άργησε πέντε μέρες.",
+        "Το δέμα άργησε 5 μέρες."
+       ]
+      },
+      {
+       "en": "This is unacceptable.",
+       "x": "Αυτό είναι απαράδεκτο.",
+       "alts": [
+        "Είναι απαράδεκτο."
+       ]
+      },
+      {
+       "en": "The responsibility is yours.",
+       "x": "Η ευθύνη είναι δική σας."
+      },
+      {
+       "en": "I ask for a refund.",
+       "x": "Ζητώ την επιστροφή των χρημάτων.",
+       "alts": [
+        "Ζητάω την επιστροφή των χρημάτων.",
+        "Ζητώ την επιστροφή των χρημάτων μου.",
+        "Ζητάω την επιστροφή των χρημάτων μου."
+       ]
+      },
+      {
+       "en": "Vaccines are perishable and need refrigeration.",
+       "x": "Τα εμβόλια είναι ευπαθή και χρειάζονται ψύξη.",
+       "alts": [
+        "Τα εμβόλια είναι ευπαθή και θέλουν ψύξη."
+       ]
+      },
+      {
+       "en": "Moreover, nobody let us know.",
+       "x": "Επιπλέον, κανείς δεν μας ενημέρωσε.",
+       "alts": [
+        "Επιπλέον, κανείς δε μας ενημέρωσε.",
+        "Επιπλέον, κανένας δεν μας ενημέρωσε.",
+        "Επιπλέον, κανένας δε μας ενημέρωσε.",
+        "Επιπλέον, δεν μας ενημέρωσε κανείς.",
+        "Επιπλέον, δε μας ενημέρωσε κανείς.",
+        "Επιπλέον, δεν μας ενημέρωσε κανένας.",
+        "Επιπλέον, δε μας ενημέρωσε κανένας."
+       ]
+      },
+      {
+       "en": "The supplier did not keep to the agreement.",
+       "x": "Ο προμηθευτής δεν τήρησε τη συμφωνία.",
+       "alts": [
+        "Η προμηθεύτρια δεν τήρησε τη συμφωνία."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Think of something you bought or ordered that went wrong. Write the first two parts of a complaint: why you are writing, and what happened, with a date.",
+       "checks": [
+        {
+         "label": "why you write: διαμαρτυρηθώ",
+         "type": "contains",
+         "any": [
+          "διαμαρτυρηθώ",
+          "διαμαρτυρία",
+          "διαμαρτυρίας"
+         ]
+        },
+        {
+         "label": "a date: στις + a month",
+         "type": "contains",
+         "any": [
+          "Ιανουαρίου",
+          "Φεβρουαρίου",
+          "Μαρτίου",
+          "Απριλίου",
+          "Μαΐου",
+          "Ιουνίου",
+          "Ιουλίου",
+          "Αυγούστου",
+          "Σεπτεμβρίου",
+          "Οκτωβρίου",
+          "Νοεμβρίου",
+          "Δεκεμβρίου"
+         ]
+        }
+       ],
+       "model": "Αξιότιμοι κύριοι, σας γράφω για να διαμαρτυρηθώ για ένα ζευγάρι παπούτσια από την εταιρεία σας. Στις 12 Ιανουαρίου έκανα την παραγγελία και πλήρωσα με κάρτα. Τα παπούτσια έφτασαν με δύο εβδομάδες καθυστέρηση, και ήταν ένα νούμερο μικρότερα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-13-l2",
+   "title": "In my opinion",
+   "canDo": "give an opinion from soft to firm, ask for one, and agree, half agree or disagree politely",
+   "intro": "Phrases for an opinion, from soft to firm; most take ότι. Also asking what others think, agreeing, half agreeing and disagreeing.",
+   "words": [
+    {
+     "x": "η γνώμη",
+     "en": "opinion"
+    },
+    {
+     "x": "η άποψη (οι απόψεις)",
+     "en": "view, point of view"
+    },
+    {
+     "x": "η εντύπωση (οι εντυπώσεις)",
+     "en": "impression"
+    },
+    {
+     "x": "θεωρώ (θεώρησα)",
+     "en": "I consider, regard"
+    },
+    {
+     "x": "διαφωνώ (διαφώνησα) με + acc",
+     "en": "I disagree (with)"
+    },
+    {
+     "x": "η διαφωνία",
+     "en": "disagreement"
+    },
+    {
+     "x": "το επιχείρημα (του επιχειρήματος)",
+     "en": "argument (a reason you give)"
+    },
+    {
+     "x": "η αντίρρηση (οι αντιρρήσεις)",
+     "en": "objection"
+    },
+    {
+     "x": "η ιδέα",
+     "en": "idea"
+    },
+    {
+     "x": "λογικός, λογική, λογικό",
+     "en": "reasonable, logical"
+    },
+    {
+     "x": "παράλογος, παράλογη, παράλογο",
+     "en": "unreasonable, absurd"
+    },
+    {
+     "x": "δίκαιος, δίκαιη, δίκαιο",
+     "en": "fair, just"
+    },
+    {
+     "x": "άδικος, άδικη, άδικο",
+     "en": "unfair"
+    },
+    {
+     "x": "υπερβολικός, υπερβολική, υπερβολικό",
+     "en": "exaggerated, excessive; (of a person) exaggerating"
+    },
+    {
+     "x": "η υπερβολή",
+     "en": "exaggeration"
+    },
+    {
+     "x": "αντικειμενικός, αντικειμενική, αντικειμενικό",
+     "en": "objective"
+    },
+    {
+     "x": "υποκειμενικός, υποκειμενική, υποκειμενικό",
+     "en": "subjective"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Giving an opinion"
+    },
+    {
+     "t": "p",
+     "html": "From soft to firm:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>μου φαίνεται ότι</i>: it seems to me that",
+      "<i>έχω την εντύπωση ότι</i>: I have the impression that",
+      "<i>νομίζω ότι, πιστεύω ότι</i>: I think, I believe that",
+      "<i>κατά τη γνώμη μου, κατά την άποψή μου</i>: in my opinion, in my view",
+      "<i>θεωρώ ότι</i>: I consider that (good in letters)",
+      "<i>είμαι σίγουρος ότι, είμαι σίγουρη ότι</i>: I am sure that"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "After <i>κατά τη γνώμη μου</i> comes a comma, not <i>ότι</i>: <i>Κατά τη γνώμη μου, έχει δίκιο.</i> <i>θεωρώ</i> can also take a noun and an adjective, with no <i>είναι</i>: <i>Θεωρώ την απόφαση άδικη.</i> I consider the decision unfair."
+    },
+    {
+     "t": "h",
+     "text": "Asking"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Εσύ τι λες;</i>: What do you say? (friend)",
+      "<i>Ποια είναι η γνώμη σας;</i>: What is your opinion? (polite)",
+      "<i>Τι πιστεύετε;</i>: What do you think? (polite)",
+      "<i>Έχετε αντίρρηση;</i>: Do you object? Do you mind?"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Agreeing and disagreeing"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Greek",
+      "English"
+     ],
+     "rows": [
+      [
+       "Συμφωνώ μαζί σου. Συμφωνώ με τον Μανούσο.",
+       "I agree with you. I agree with Manousos."
+      ],
+      [
+       "Είμαι σύμφωνος. Είμαι σύμφωνη.",
+       "I agree. (a man, a woman)"
+      ],
+      [
+       "Έχεις δίκιο. Ακριβώς! Σωστά!",
+       "You are right. Exactly! Right!"
+      ],
+      [
+       "Ναι μεν, αλλά ...",
+       "Yes, but ..."
+      ],
+      [
+       "Συμφωνώ, αλλά ...",
+       "I agree, but ..."
+      ],
+      [
+       "Διαφωνώ. Δεν νομίζω.",
+       "I disagree. I don't think so."
+      ],
+      [
+       "Δεν συμφωνώ καθόλου.",
+       "I don't agree at all."
+      ],
+      [
+       "Δεν έχεις δίκιο σε αυτό.",
+       "You are not right about that."
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Reasons, fairness, changing your mind"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>φέρνω ένα επιχείρημα</i>: I put forward an argument. <i>Αυτό είναι καλό επιχείρημα.</i> That is a good argument.",
+      "<i>γιατί, επειδή</i>: because; <i>για παράδειγμα</i>: for example",
+      "<i>Έχει και καλά και κακά.</i> It has good and bad sides.",
+      "<i>Είναι λογικό. Είναι παράλογο.</i> It is reasonable. It is absurd.",
+      "<i>Είναι δίκαιο. Είναι άδικο.</i> It is fair. It is unfair.",
+      "<i>Είσαι υπερβολικός. Μην είσαι υπερβολική!</i> You are exaggerating. Don't exaggerate! <i>Αυτό είναι υπερβολή.</i> That is an exaggeration.",
+      "<i>αντικειμενικός, υποκειμενικός</i>: objective, subjective",
+      "<i>Άλλαξα γνώμη.</i> I changed my mind.",
+      "<i>Μια στιγμή, θέλω να πω κάτι.</i> Just a moment, I want to say something. <i>Συγγνώμη που σας διακόπτω.</i> Sorry to interrupt you."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Κατά τη γνώμη μου, η Ρουθ έχει δίκιο.",
+       "en": "In my opinion, Ruth is right."
+      },
+      {
+       "x": "Έχω την εντύπωση ότι η εταιρεία δεν θα πληρώσει.",
+       "en": "I have the impression that the company won't pay."
+      },
+      {
+       "x": "Θεωρώ ότι η απόφαση είναι άδικη.",
+       "en": "I consider the decision unfair."
+      },
+      {
+       "x": "Ναι μεν είναι ακριβό, αλλά είναι το καλύτερο.",
+       "en": "Yes, it's expensive, but it's the best."
+      },
+      {
+       "x": "Διαφωνώ μαζί σας, και θα σας πω γιατί.",
+       "en": "I disagree with you, and I'll tell you why."
+      },
+      {
+       "x": "Αυτό είναι ένα λογικό επιχείρημα.",
+       "en": "That is a reasonable argument."
+      },
+      {
+       "x": "Μην είσαι υπερβολική! Δεν είναι τόσο σοβαρό.",
+       "en": "Don't exaggerate! It's not that serious."
+      },
+      {
+       "x": "Έχετε αντίρρηση αν ανοίξω το παράθυρο;",
+       "en": "Do you mind if I open the window?"
+      },
+      {
+       "x": "Στην αρχή διαφωνούσα, αλλά μετά άλλαξα γνώμη.",
+       "en": "At first I disagreed, but then I changed my mind."
+      },
+      {
+       "x": "Η ιδέα της Ρουθ έχει και καλά και κακά.",
+       "en": "Ruth's idea has good and bad sides."
+      },
+      {
+       "x": "Κανείς δεν είναι πάντα αντικειμενικός.",
+       "en": "Nobody is always objective."
+      },
+      {
+       "x": "Η διαφωνία τους κράτησε όλο το βράδυ.",
+       "en": "Their disagreement lasted all evening."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Συμφωνώ σε σένα</i> for I agree with you is wrong: <i>Συμφωνώ μαζί σου</i>.<br><i>Κάνω ένα επιχείρημα</i> is wrong: <i>Φέρνω ένα επιχείρημα</i>.<br><i>Η άποψη μου</i> is wrong: <i>η άποψή μου</i>."
+    }
+   ],
+   "rules": [
+    "Soft to firm: μου φαίνεται ότι, έχω την εντύπωση ότι, νομίζω ότι, κατά τη γνώμη μου (then a comma), θεωρώ ότι, είμαι σίγουρος ότι",
+    "Asking: Εσύ τι λες; Ποια είναι η γνώμη σας; Έχετε αντίρρηση;",
+    "Agree: Συμφωνώ μαζί σου; half: Ναι μεν, αλλά...; disagree: Διαφωνώ, Δεν νομίζω",
+    "συμφωνώ με + acc; φέρνω επιχείρημα; η άποψή μου; θεωρώ την απόφαση άδικη"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which one?",
+     "help": "Pick the one that fits.",
+     "items": [
+      {
+       "q": "A friend says something you agree with completely. What do you say?",
+       "options": [
+        "Ναι μεν, αλλά δεν ξέρω.",
+        "Ακριβώς! Έχεις δίκιο.",
+        "Δεν νομίζω."
+       ],
+       "answer": 1,
+       "why": "Ακριβώς! = Exactly!"
+      },
+      {
+       "q": "You agree only in part. What do you say?",
+       "options": [
+        "Συμφωνώ, αλλά δεν είναι τόσο απλό.",
+        "Δεν συμφωνώ καθόλου.",
+        "Σωστά!"
+       ],
+       "answer": 0,
+       "why": "Συμφωνώ, αλλά ... = I agree, but ..."
+      },
+      {
+       "q": "You ask your boss what she thinks (polite).",
+       "options": [
+        "Εσύ τι λες;",
+        "Ποια είναι η γνώμη σου;",
+        "Ποια είναι η γνώμη σας;"
+       ],
+       "answer": 2,
+       "why": "Polite: σας."
+      },
+      {
+       "q": "You want to come in while someone is speaking at a meeting.",
+       "options": [
+        "Συγγνώμη που σας διακόπτω.",
+        "Μην είσαι υπερβολικός.",
+        "Άλλαξα γνώμη."
+       ],
+       "answer": 0,
+       "why": "Sorry to interrupt you: Συγγνώμη που σας διακόπτω."
+      },
+      {
+       "q": "Συμφωνώ ___ τον Μανούσο.",
+       "en": "I agree with Manousos.",
+       "options": [
+        "σε",
+        "για",
+        "με"
+       ],
+       "answer": 2,
+       "why": "συμφωνώ με + acc."
+      },
+      {
+       "q": "Ο Μανούσος ___ ένα καλό επιχείρημα.",
+       "en": "Manousos put forward a good argument.",
+       "options": [
+        "έκανε",
+        "έφερε",
+        "έδωσε"
+       ],
+       "answer": 1,
+       "why": "φέρνω ένα επιχείρημα."
+      },
+      {
+       "x": "Στην αρχή διαφωνούσα, αλλά μετά άλλαξα γνώμη.",
+       "q": "What does the speaker think now?",
+       "options": [
+        "She still disagrees.",
+        "She has not decided.",
+        "She agrees now."
+       ],
+       "answer": 2,
+       "why": "άλλαξα γνώμη = I changed my mind."
+      },
+      {
+       "x": "Έχω την εντύπωση ότι η Ελπίδα δεν συμφωνεί.",
+       "q": "What does the speaker think about Elpida?",
+       "options": [
+        "It seems she disagrees.",
+        "She said she agrees.",
+        "She has gone home."
+       ],
+       "answer": 0,
+       "why": "έχω την εντύπωση = I have the impression."
+      },
+      {
+       "x": "Η ιδέα της Ρουθ έχει και καλά και κακά.",
+       "q": "What does the speaker say about Ruth's idea?",
+       "options": [
+        "It is perfect.",
+        "It has good and bad sides.",
+        "It is absurd."
+       ],
+       "answer": 1,
+       "why": "και καλά και κακά = both good and bad sides."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Opinions",
+     "help": "One word in each gap. Where there is a word in brackets, use its right form.",
+     "items": [
+      {
+       "q": "Έχω την ___ ότι δεν θα πληρώσουν.",
+       "x": "εντύπωση",
+       "en": "I have the impression that they won't pay."
+      },
+      {
+       "q": "Ο Μανούσος ___ ότι φταίει ο προμηθευτής. (θεωρώ)",
+       "x": "θεωρεί",
+       "en": "Manousos considers that the supplier is to blame."
+      },
+      {
+       "q": "Η Ελπίδα και ο Μανούσος ___ για την εταιρεία. (διαφωνώ)",
+       "x": "διαφωνούν",
+       "alts": [
+        "διαφωνούνε"
+       ],
+       "en": "Elpida and Manousos disagree about the company."
+      },
+      {
+       "q": "Ναι ___, αλλά δεν είναι τόσο απλό.",
+       "x": "μεν",
+       "en": "Yes, but it isn't that simple."
+      },
+      {
+       "q": "Αυτό δεν είναι λογικό, είναι ___!",
+       "x": "παράλογο",
+       "en": "That isn't reasonable, it's absurd!"
+      },
+      {
+       "q": "Δεν είναι δίκαιο, είναι ___.",
+       "x": "άδικο",
+       "en": "It isn't fair, it's unfair."
+      },
+      {
+       "q": "Χτες διαφωνούσα, αλλά σήμερα ___ γνώμη. (αλλάζω)",
+       "x": "άλλαξα",
+       "en": "Yesterday I disagreed, but today I changed my mind."
+      },
+      {
+       "q": "Έχετε ___ αν καθίσω εδώ;",
+       "x": "αντίρρηση",
+       "en": "Do you mind if I sit here?"
+      },
+      {
+       "q": "Δεν είναι τόσο σοβαρό. Μην είσαι ___! (υπερβολικός, to a woman)",
+       "x": "υπερβολική",
+       "en": "It's not that serious. Don't exaggerate!"
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Put it right",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "Συμφωνώ σε σένα.",
+       "x": "Συμφωνώ μαζί σου.",
+       "alts": [
+        "Συμφωνώ με σένα.",
+        "Συμφωνώ με εσένα.",
+        "Είμαι σύμφωνος μαζί σου.",
+        "Είμαι σύμφωνη μαζί σου.",
+        "Είμαι σύμφωνος με σένα.",
+        "Είμαι σύμφωνη με σένα."
+       ],
+       "en": "I agree with you.",
+       "why": "συμφωνώ με + acc, or μαζί σου."
+      },
+      {
+       "bad": "Ο Μανούσος έκανε ένα καλό επιχείρημα.",
+       "x": "Ο Μανούσος έφερε ένα καλό επιχείρημα.",
+       "en": "Manousos put forward a good argument.",
+       "why": "φέρνω ένα επιχείρημα."
+      },
+      {
+       "bad": "Η άποψη μου είναι διαφορετική.",
+       "x": "Η άποψή μου είναι διαφορετική.",
+       "en": "My view is different.",
+       "why": "A second accent before μου: η άποψή μου."
+      },
+      {
+       "bad": "Κατά τη γνώμη μου ότι η εταιρεία έχει δίκιο.",
+       "x": "Κατά τη γνώμη μου, η εταιρεία έχει δίκιο.",
+       "alts": [
+        "Κατά τη γνώμη μου η εταιρεία έχει δίκιο.",
+        "Νομίζω ότι η εταιρεία έχει δίκιο."
+       ],
+       "en": "In my opinion, the company is right.",
+       "why": "No ότι after κατά τη γνώμη μου: a comma."
+      },
+      {
+       "bad": "Θεωρώ την απόφαση είναι άδικη.",
+       "x": "Θεωρώ την απόφαση άδικη.",
+       "alts": [
+        "Θεωρώ ότι η απόφαση είναι άδικη.",
+        "Θεωρώ πως η απόφαση είναι άδικη."
+       ],
+       "en": "I consider the decision unfair.",
+       "why": "θεωρώ + noun + adjective, no είναι; or θεωρώ ότι."
+      },
+      {
+       "bad": "Μου αρέσουν η ιδέα σου.",
+       "x": "Μου αρέσει η ιδέα σου.",
+       "alts": [
+        "Η ιδέα σου μου αρέσει."
+       ],
+       "en": "I like your idea.",
+       "why": "One idea: μου αρέσει."
+      },
+      {
+       "bad": "Δεν συμφωνώ με την Ελπίδα, αλλά καταλαβαίνω την.",
+       "x": "Δεν συμφωνώ με την Ελπίδα, αλλά την καταλαβαίνω.",
+       "alts": [
+        "Δε συμφωνώ με την Ελπίδα, αλλά την καταλαβαίνω.",
+        "Δεν συμφωνώ με την Ελπίδα αλλά την καταλαβαίνω.",
+        "Δε συμφωνώ με την Ελπίδα αλλά την καταλαβαίνω."
+       ],
+       "en": "I don't agree with Elpida, but I understand her.",
+       "why": "The weak pronoun goes before the verb: την καταλαβαίνω."
+      },
+      {
+       "bad": "Αν θα πληρώσει η εταιρεία, θα σας ενημερώσω.",
+       "x": "Αν πληρώσει η εταιρεία, θα σας ενημερώσω.",
+       "alts": [
+        "Αν η εταιρεία πληρώσει, θα σας ενημερώσω.",
+        "Θα σας ενημερώσω αν πληρώσει η εταιρεία."
+       ],
+       "en": "If the company pays, I'll let you know.",
+       "why": "No θα after αν: αν πληρώσει."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "In my opinion, Ruth is right.",
+       "x": "Κατά τη γνώμη μου, η Ρουθ έχει δίκιο.",
+       "alts": [
+        "Κατά τη γνώμη μου η Ρουθ έχει δίκιο.",
+        "Κατά την άποψή μου, η Ρουθ έχει δίκιο.",
+        "Κατά την άποψή μου η Ρουθ έχει δίκιο."
+       ]
+      },
+      {
+       "en": "I have the impression that they won't pay.",
+       "x": "Έχω την εντύπωση ότι δεν θα πληρώσουν.",
+       "alts": [
+        "Έχω την εντύπωση ότι δε θα πληρώσουν.",
+        "Έχω την εντύπωση πως δεν θα πληρώσουν.",
+        "Έχω την εντύπωση πως δε θα πληρώσουν."
+       ]
+      },
+      {
+       "en": "I disagree with you. (friend)",
+       "x": "Διαφωνώ μαζί σου.",
+       "alts": [
+        "Διαφωνώ με σένα.",
+        "Διαφωνώ με εσένα.",
+        "Δεν συμφωνώ μαζί σου.",
+        "Δε συμφωνώ μαζί σου.",
+        "Δεν συμφωνώ με σένα.",
+        "Δε συμφωνώ με σένα."
+       ]
+      },
+      {
+       "en": "Yes, but it is too expensive.",
+       "x": "Ναι μεν, αλλά είναι πολύ ακριβό.",
+       "alts": [
+        "Ναι μεν αλλά είναι πολύ ακριβό.",
+        "Ναι μεν, αλλά είναι πολύ ακριβή.",
+        "Ναι μεν, αλλά είναι πολύ ακριβός."
+       ]
+      },
+      {
+       "en": "That is an exaggeration.",
+       "x": "Αυτό είναι υπερβολή.",
+       "alts": [
+        "Είναι υπερβολή.",
+        "Αυτό είναι μια υπερβολή."
+       ]
+      },
+      {
+       "en": "I changed my mind.",
+       "x": "Άλλαξα γνώμη.",
+       "alts": [
+        "Εγώ άλλαξα γνώμη."
+       ]
+      },
+      {
+       "en": "Do you mind? (polite)",
+       "x": "Έχετε αντίρρηση;"
+      },
+      {
+       "en": "It is not fair.",
+       "x": "Δεν είναι δίκαιο.",
+       "alts": [
+        "Είναι άδικο."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Is it better to complain by phone or in writing? Give your opinion with one reason and one example.",
+       "checks": [
+        {
+         "label": "an opinion: νομίζω, κατά τη γνώμη μου, θεωρώ",
+         "type": "contains",
+         "any": [
+          "νομίζω",
+          "Νομίζω",
+          "πιστεύω",
+          "Πιστεύω",
+          "κατά τη γνώμη μου",
+          "Κατά τη γνώμη μου",
+          "Κατά την άποψή μου",
+          "θεωρώ",
+          "Θεωρώ",
+          "έχω την εντύπωση",
+          "Έχω την εντύπωση",
+          "μου φαίνεται",
+          "Μου φαίνεται"
+         ]
+        },
+        {
+         "label": "a reason: γιατί, επειδή",
+         "type": "contains",
+         "any": [
+          "γιατί",
+          "επειδή",
+          "Γιατί",
+          "Επειδή"
+         ]
+        },
+        {
+         "label": "an example: για παράδειγμα, πέρσι",
+         "type": "contains",
+         "any": [
+          "για παράδειγμα",
+          "Για παράδειγμα",
+          "πέρσι",
+          "Πέρσι",
+          "μια φορά",
+          "Μια φορά",
+          "κάποτε",
+          "Κάποτε"
+         ]
+        }
+       ],
+       "model": "Κατά τη γνώμη μου, είναι καλύτερα να γράφει κανείς. Στο τηλέφωνο περιμένεις πολλή ώρα, και μετά δεν θυμάσαι τι σου είπαν. Θεωρώ ότι ένα γράμμα είναι πιο σοβαρό, επειδή μένει. Για παράδειγμα, πέρσι έγραψα στην τράπεζά μου για ένα λάθος στον λογαριασμό μου, και μου απάντησαν σε μία εβδομάδα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-13-l3",
+   "title": "Final ν, syllables and stops",
+   "canDo": "write τη(ν), μη(ν) and στη(ν) by the final ν rule, split a word at the end of a line, and name the punctuation marks",
+   "intro": "When τη(ν), μη(ν) and στη(ν) keep their final ν, how to split a word at the end of a handwritten line, and the names of the punctuation marks.",
+   "words": [
+    {
+     "x": "το σύμφωνο (του συμφώνου)",
+     "en": "consonant"
+    },
+    {
+     "x": "το φωνήεν (του φωνήεντος, τα φωνήεντα)",
+     "en": "vowel"
+    },
+    {
+     "x": "τελικός, τελική, τελικό",
+     "en": "final"
+    },
+    {
+     "x": "το θαυμαστικό (του θαυμαστικού)",
+     "en": "exclamation mark"
+    },
+    {
+     "x": "τα εισαγωγικά",
+     "en": "quotation marks"
+    },
+    {
+     "x": "η παρένθεση (οι παρενθέσεις)",
+     "en": "brackets"
+    },
+    {
+     "x": "η παύλα",
+     "en": "dash"
+    },
+    {
+     "x": "η άνω τελεία",
+     "en": "raised point (·)"
+    },
+    {
+     "x": "τα κεφαλαία",
+     "en": "capital letters"
+    },
+    {
+     "x": "τα πεζά",
+     "en": "small letters"
+    },
+    {
+     "x": "η στίξη",
+     "en": "punctuation"
+    },
+    {
+     "x": "η παράγραφος (της παραγράφου)",
+     "en": "paragraph"
+    },
+    {
+     "x": "το περιθώριο (του περιθωρίου)",
+     "en": "margin"
+    },
+    {
+     "x": "ενώνω (ένωσα)",
+     "en": "I join, unite"
+    },
+    {
+     "x": "η διόρθωση (οι διορθώσεις)",
+     "en": "correction"
+    },
+    {
+     "x": "ευανάγνωστος, ευανάγνωστη, ευανάγνωστο",
+     "en": "legible"
+    },
+    {
+     "x": "το πρόχειρο (του προχείρου)",
+     "en": "draft, rough copy"
+    },
+    {
+     "x": "συλλαβίζω (συλλάβισα)",
+     "en": "I split into syllables; I spell out"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Final ν (το τελικό ν)"
+    },
+    {
+     "t": "p",
+     "html": "Always written: <i>δεν</i> (<i>δε</i> is also correct, but only where <i>τη(ν)</i> would drop its ν: <i>δε θέλω</i>, never <i>δε πάω</i>), <i>τον</i> and <i>έναν</i>. <i>τον</i> keeps its ν so that it never looks like the neuter <i>το</i>: <i>τον γιατρό, το παιδί</i>."
+    },
+    {
+     "t": "p",
+     "html": "By the rule: <i>τη(ν)</i>, <i>μη(ν)</i>, <i>στη(ν)</i> and <i>αυτή(ν)</i>. The weak pronoun <i>τη(ν)</i> follows the same rule: <i>την είδα, τη βρήκα</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "The next word starts with",
+      "ν?",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "a vowel",
+       "keep",
+       "την Αθήνα, μην ανησυχείς, στην Ελλάδα"
+      ],
+      [
+       "κ, π, τ, ξ, ψ",
+       "keep",
+       "την Κυριακή, μην πας, στην Κρήτη, την ψύξη"
+      ],
+      [
+       "μπ, ντ, γκ, τσ, τζ",
+       "keep",
+       "την μπύρα, την ντομάτα, στην τσάντα"
+      ],
+      [
+       "β, γ, δ, ζ, θ, λ, μ, ν, ρ, σ, φ, χ",
+       "drop",
+       "τη Δευτέρα, μη φύγεις, στη Θεσσαλονίκη, τη γνώμη"
+      ]
+     ],
+     "targetCols": [
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "A careful letter follows the rule, and so do exam papers. From this unit on, typed answers on this course follow it too."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Μην ανησυχείτε, θα έρθουν την Κυριακή.",
+       "en": "Don't worry, they will come on Sunday."
+      },
+      {
+       "x": "Μη φύγετε ακόμα, το δέμα έρχεται.",
+       "en": "Don't leave yet, the parcel is on its way."
+      },
+      {
+       "x": "Στην Κρήτη έβρεχε, στη Θεσσαλονίκη χιόνιζε.",
+       "en": "In Crete it was raining, in Thessaloniki it was snowing."
+      },
+      {
+       "x": "Είδα τον γιατρό και τη γυναίκα του.",
+       "en": "I saw the doctor and his wife."
+      },
+      {
+       "x": "Δεν θέλω να τη χάσω.",
+       "en": "I don't want to lose her."
+      },
+      {
+       "x": "Η Ελπίδα έγραφε τις διορθώσεις στο περιθώριο.",
+       "en": "Elpida was writing the corrections in the margin."
+      },
+      {
+       "x": "Κάθε μέρος της επιστολής γράφεται σε δική του παράγραφο.",
+       "en": "Each part of the letter is written in its own paragraph."
+      },
+      {
+       "x": "Γράψτε το όνομά σας με κεφαλαία, για να είναι ευανάγνωστο.",
+       "en": "Write your name in capitals, so that it is legible."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Splitting a word at the end of a line (συλλαβισμός)"
+    },
+    {
+     "t": "list",
+     "items": [
+      "One consonant between two vowels goes with the next vowel: <i>μέ-ρα, ψύ-ξη</i>.",
+      "Two vowels that are not a pair split: <i>ζώ-ο, ι-δέ-α</i>.",
+      "Two or more consonants go with the next vowel if a Greek word can begin with them: <i>ά-στρο</i> (as in <i>στρώνω</i>), <i>πέ-τρα</i> (as in <i>τρία</i>), <i>ο-χτώ</i> (as in <i>χτες</i>).",
+      "If no Greek word begins with them, they split: <i>πόρ-τα, έρ-χο-μαι</i>.",
+      "Double letters always split: <i>θά-λασ-σα, άλ-λος</i>.",
+      "<i>μπ, ντ, γκ, τσ, τζ</i> stay together: <i>λά-μπα, πέ-ντε, τσά-ντα</i>.",
+      "The pairs <i>αι, ει, οι, ου, αυ, ευ</i> never split: <i>παι-δί, ου-ρα-νός, εύ-κο-λος</i>."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Punctuation (τα σημεία στίξης)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Mark",
+      "Greek",
+      "English"
+     ],
+     "rows": [
+      [
+       ".",
+       "η τελεία",
+       "full stop"
+      ],
+      [
+       ",",
+       "το κόμμα",
+       "comma"
+      ],
+      [
+       "·",
+       "η άνω τελεία",
+       "raised point, used like a semicolon"
+      ],
+      [
+       ";",
+       "το ερωτηματικό",
+       "question mark"
+      ],
+      [
+       "!",
+       "το θαυμαστικό",
+       "exclamation mark"
+      ],
+      [
+       "« »",
+       "τα εισαγωγικά",
+       "quotation marks"
+      ],
+      [
+       "( )",
+       "η παρένθεση",
+       "brackets"
+      ],
+      [
+       "a long line",
+       "η παύλα",
+       "dash; Greek books open each line of dialogue with it"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Writing it out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>τα κεφαλαία</i>: capital letters; <i>τα πεζά</i>: small letters. A word in capitals has no tonos: <i>ΕΙΣΟΔΟΣ</i>.",
+      "<i>η στίξη</i>: punctuation. <i>το σύμφωνο</i>: consonant; <i>το φωνήεν</i>, <i>τα φωνήεντα</i>: vowel, vowels; <i>τελικός</i>: final.",
+      "<i>το πρόχειρο</i>: draft; <i>στο πρόχειρο</i>: in rough. <i>Γράψε πρώτα στο πρόχειρο.</i> Write it in rough first.",
+      "<i>η παράγραφος</i> is feminine, like <i>η οδός</i>: <i>η πρώτη παράγραφος</i>.",
+      "<i>ενώνω</i>: I join. <i>Μην ενώνεις τις λέξεις.</i> Don't join the words together.",
+      "<i>συλλαβίζω</i>: I split into syllables; I spell out. <i>Μπορείτε να μου συλλαβίσετε το όνομά σας;</i> Could you spell your name for me?"
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Είδα το Γιάννη</i> is wrong: <i>Είδα τον Γιάννη</i>.<br><i>ο πρώτος παράγραφος</i> is wrong: <i>η πρώτη παράγραφος</i>.<br><i>άσ-τρο</i> is wrong: <i>ά-στρο</i>."
+    }
+   ],
+   "rules": [
+    "Always: δεν, τον, έναν",
+    "τη(ν), μη(ν), στη(ν): ν before a vowel and κ π τ ξ ψ μπ ντ γκ τσ τζ; no ν before any other consonant",
+    "Splitting: one consonant goes with the next vowel (μέ-ρα); two go together if a word can begin with them (ά-στρο), otherwise they split (πόρ-τα)",
+    "Double letters split (θά-λασ-σα); μπ ντ γκ τσ τζ and αι ει οι ου αυ ευ stay together (λά-μπα, παι-δί)",
+    "η τελεία, το κόμμα, η άνω τελεία, το ερωτηματικό, το θαυμαστικό, τα εισαγωγικά, η παρένθεση, η παύλα"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "By the rule",
+     "help": "Pick the form the final ν rule writes, or answer the question.",
+     "items": [
+      {
+       "q": "___ Κυριακή πάμε στο χωριό.",
+       "en": "On Sunday we are going to the village.",
+       "options": [
+        "Την",
+        "Τη"
+       ],
+       "answer": 0,
+       "why": "κ keeps the ν: την Κυριακή."
+      },
+      {
+       "q": "Έλα ___ Δευτέρα.",
+       "en": "Come on Monday.",
+       "options": [
+        "την",
+        "τη"
+       ],
+       "answer": 1,
+       "why": "δ drops it: τη Δευτέρα."
+      },
+      {
+       "q": "___ φύγεις χωρίς ομπρέλα.",
+       "en": "Don't leave without an umbrella.",
+       "options": [
+        "Μην",
+        "Μη"
+       ],
+       "answer": 1,
+       "why": "φ drops it: μη φύγεις."
+      },
+      {
+       "q": "___ ανησυχείτε, όλα θα πάνε καλά.",
+       "en": "Don't worry, everything will be fine.",
+       "options": [
+        "Μη",
+        "Μην"
+       ],
+       "answer": 1,
+       "why": "Before a vowel: μην ανησυχείτε."
+      },
+      {
+       "q": "Πήγαμε ___ Θεσσαλονίκη με το τρένο.",
+       "en": "We went to Thessaloniki by train.",
+       "options": [
+        "στη",
+        "στην"
+       ],
+       "answer": 0,
+       "why": "θ drops it: στη Θεσσαλονίκη."
+      },
+      {
+       "q": "Πάρε ___ τσάντα σου.",
+       "en": "Take your bag.",
+       "options": [
+        "τη",
+        "την"
+       ],
+       "answer": 1,
+       "why": "τσ keeps it: την τσάντα."
+      },
+      {
+       "q": "Η Ρουθ βρήκε ___ γιατρό στο γραφείο του.",
+       "en": "Ruth found the doctor in his office.",
+       "options": [
+        "τον",
+        "το"
+       ],
+       "answer": 0,
+       "why": "τον always keeps its ν."
+      },
+      {
+       "x": "Μη φύγετε ακόμα, το δέμα έρχεται.",
+       "q": "What does the speaker want?",
+       "options": [
+        "that they go now",
+        "that they wait a little",
+        "that they send the parcel"
+       ],
+       "answer": 1,
+       "why": "Μη φύγετε ακόμα = don't leave yet."
+      },
+      {
+       "x": "Γράψε πρώτα στο πρόχειρο.",
+       "q": "What should you do first?",
+       "options": [
+        "write a rough copy",
+        "read the letter aloud",
+        "post the letter"
+       ],
+       "answer": 0,
+       "why": "στο πρόχειρο = in rough."
+      },
+      {
+       "x": "Τα γράμματά σου δεν είναι ευανάγνωστα.",
+       "q": "What is wrong?",
+       "options": [
+        "There are too many letters.",
+        "The letters are too big.",
+        "Nobody can read the writing."
+       ],
+       "answer": 2,
+       "why": "ευανάγνωστος = legible."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "With or without ν",
+     "help": "Write the word in brackets with or without its final ν, by the rule.",
+     "items": [
+      {
+       "q": "Θα σε δω ___ Τρίτη. (τη, την)",
+       "x": "την",
+       "en": "I'll see you on Tuesday.",
+       "why": "τ keeps the ν."
+      },
+      {
+       "q": "___ πεις τίποτα στον Μανούσο! (μη, μην)",
+       "x": "Μην",
+       "en": "Don't say anything to Manousos!",
+       "why": "π keeps the ν."
+      },
+      {
+       "q": "___ βάλεις τα εμβόλια στον ήλιο! (μη, μην)",
+       "x": "Μη",
+       "en": "Don't put the vaccines in the sun!",
+       "why": "β drops the ν."
+      },
+      {
+       "q": "Η Αριάδνη ζει ___ Αθήνα. (στη, στην)",
+       "x": "στην",
+       "en": "Ariadni lives in Athens.",
+       "why": "Before a vowel the ν stays."
+      },
+      {
+       "q": "Η Κατερίνα θέλει να σπουδάσει ___ Θεσσαλονίκη. (στη, στην)",
+       "x": "στη",
+       "en": "Katerina wants to study in Thessaloniki.",
+       "why": "θ drops the ν."
+      },
+      {
+       "q": "Δεν βρήκαμε ___ απόδειξη. (τη, την)",
+       "x": "την",
+       "en": "We didn't find the receipt.",
+       "why": "Before a vowel the ν stays."
+      },
+      {
+       "q": "Η Ρουθ έγραψε ___ διαμαρτυρία στα ελληνικά. (τη, την)",
+       "x": "τη",
+       "en": "Ruth wrote the complaint in Greek.",
+       "why": "δ drops the ν."
+      },
+      {
+       "q": "Πες στον Γιάννη να ___ ξεχάσει το βιβλίο. (μη, μην)",
+       "x": "μην",
+       "en": "Tell Giannis not to forget the book.",
+       "why": "ξ keeps the ν."
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Where does it split?",
+     "help": "Pick the right way to split the word at the end of a line.",
+     "items": [
+      {
+       "q": "θάλασσα",
+       "options": [
+        "θάλ-ασ-σα",
+        "θά-λασ-σα",
+        "θά-λα-σσα"
+       ],
+       "answer": 1,
+       "why": "Double letters split: θά-λασ-σα."
+      },
+      {
+       "q": "πόρτα",
+       "options": [
+        "πόρ-τα",
+        "πό-ρτα",
+        "πόρτ-α"
+       ],
+       "answer": 0,
+       "why": "No Greek word begins with ρτ: πόρ-τα."
+      },
+      {
+       "q": "άστρο",
+       "options": [
+        "άσ-τρο",
+        "άστ-ρο",
+        "ά-στρο"
+       ],
+       "answer": 2,
+       "why": "στρ begins στρώνω: ά-στρο."
+      },
+      {
+       "q": "λάμπα",
+       "options": [
+        "λάμ-πα",
+        "λά-μπα",
+        "λάμπ-α"
+       ],
+       "answer": 1,
+       "why": "μπ stays together: λά-μπα."
+      },
+      {
+       "q": "έρχομαι",
+       "options": [
+        "έ-ρχο-μαι",
+        "έρχ-ο-μαι",
+        "έρ-χο-μαι"
+       ],
+       "answer": 2,
+       "why": "No Greek word begins with ρχ: έρ-χο-μαι."
+      },
+      {
+       "q": "πέτρα",
+       "options": [
+        "πέ-τρα",
+        "πέτ-ρα",
+        "πέτρ-α"
+       ],
+       "answer": 0,
+       "why": "τρ begins τρία: πέ-τρα."
+      },
+      {
+       "q": "οχτώ",
+       "options": [
+        "οχ-τώ",
+        "ο-χτώ",
+        "οχτ-ώ"
+       ],
+       "answer": 1,
+       "why": "χτ begins χτες: ο-χτώ."
+      },
+      {
+       "q": "παιδί",
+       "options": [
+        "πα-ι-δί",
+        "παιδ-ί",
+        "παι-δί"
+       ],
+       "answer": 2,
+       "why": "αι never splits: παι-δί."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "Don't worry. (friend)",
+       "x": "Μην ανησυχείς."
+      },
+      {
+       "en": "Don't go! (friend)",
+       "x": "Μη φύγεις!"
+      },
+      {
+       "en": "on Sunday, on Monday",
+       "x": "την Κυριακή, τη Δευτέρα"
+      },
+      {
+       "en": "I saw Giannis at the kafeneio.",
+       "x": "Είδα τον Γιάννη στο καφενείο.",
+       "alts": [
+        "Στο καφενείο είδα τον Γιάννη.",
+        "Τον Γιάννη τον είδα στο καφενείο."
+       ]
+      },
+      {
+       "en": "Write it in rough first. (friend)",
+       "x": "Γράψε το πρώτα στο πρόχειρο.",
+       "alts": [
+        "Γράψ' το πρώτα στο πρόχειρο.",
+        "Πρώτα γράψε το στο πρόχειρο.",
+        "Γράψε το στο πρόχειρο πρώτα."
+       ]
+      },
+      {
+       "en": "The first paragraph is too long.",
+       "x": "Η πρώτη παράγραφος είναι πολύ μεγάλη.",
+       "alts": [
+        "Η πρώτη παράγραφος είναι πολύ μακριά."
+       ]
+      },
+      {
+       "en": "She wrote the corrections in the margin.",
+       "x": "Έγραψε τις διορθώσεις στο περιθώριο.",
+       "alts": [
+        "Αυτή έγραψε τις διορθώσεις στο περιθώριο.",
+        "Εκείνη έγραψε τις διορθώσεις στο περιθώριο.",
+        "Τις διορθώσεις τις έγραψε στο περιθώριο."
+       ]
+      },
+      {
+       "en": "Put the name in quotation marks. (polite)",
+       "x": "Βάλτε το όνομα σε εισαγωγικά.",
+       "alts": [
+        "Βάλετε το όνομα σε εισαγωγικά.",
+        "Βάλτε το όνομα μέσα σε εισαγωγικά.",
+        "Βάλτε το όνομα στα εισαγωγικά."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line, from this unit and earlier ones.",
+     "items": [
+      {
+       "bad": "Η φωτιά έκαψε ένα μεγάλο μέρος του δάσου.",
+       "x": "Η φωτιά έκαψε ένα μεγάλο μέρος του δάσους.",
+       "en": "The fire burnt a large part of the forest.",
+       "why": "το δάσος, του δάσους."
+      },
+      {
+       "bad": "Λίγο πριν από την ώρα του κλείσιμου, ήρθε η Κατερίνα.",
+       "x": "Λίγο πριν από την ώρα του κλεισίματος, ήρθε η Κατερίνα.",
+       "alts": [
+        "Λίγο πριν από την ώρα του κλεισίματος ήρθε η Κατερίνα.",
+        "Λίγο πριν την ώρα του κλεισίματος, ήρθε η Κατερίνα."
+       ],
+       "en": "A little before closing time, Katerina came.",
+       "why": "το κλείσιμο, του κλεισίματος."
+      },
+      {
+       "bad": "Η Ελπίδα θεωριέται η καλύτερη νοσηλεύτρια στα Χανιά.",
+       "x": "Η Ελπίδα θεωρείται η καλύτερη νοσηλεύτρια στα Χανιά.",
+       "alts": [
+        "Η Ελπίδα θεωρείται η καλύτερη νοσηλεύτρια των Χανίων."
+       ],
+       "en": "Elpida is considered the best nurse in Chania.",
+       "why": "θεωρώ, θεωρείται."
+      },
+      {
+       "bad": "Οι κανόνες πρέπει να τηρείται από όλους.",
+       "x": "Οι κανόνες πρέπει να τηρούνται από όλους.",
+       "en": "The rules must be kept by everyone.",
+       "why": "οι κανόνες, plural: τηρούνται."
+      },
+      {
+       "bad": "Η παραγγελία κόστισε χίλιοι διακόσιοι ευρώ.",
+       "x": "Η παραγγελία κόστισε χίλια διακόσια ευρώ.",
+       "alts": [
+        "Η παραγγελία κόστισε 1.200 ευρώ."
+       ],
+       "en": "The order cost one thousand two hundred euros.",
+       "why": "ευρώ is neuter: χίλια διακόσια."
+      },
+      {
+       "bad": "Θα κάνουμε ότι μπορούμε για τα κοπάδια.",
+       "x": "Θα κάνουμε ό,τι μπορούμε για τα κοπάδια.",
+       "en": "We will do whatever we can for the flocks.",
+       "why": "Whatever: ό,τι, with a comma."
+      },
+      {
+       "bad": "Ποιος έχει άρρωστο ζώο, ας έρθει την Κυριακή.",
+       "x": "Όποιος έχει άρρωστο ζώο, ας έρθει την Κυριακή.",
+       "alts": [
+        "Όποιος έχει άρρωστο ζώο ας έρθει την Κυριακή."
+       ],
+       "en": "Whoever has a sick animal should come on Sunday.",
+       "why": "Whoever: όποιος."
+      },
+      {
+       "bad": "Η Ρουθ βρήκε το γιατρό στο γραφείο του.",
+       "x": "Η Ρουθ βρήκε τον γιατρό στο γραφείο του.",
+       "en": "Ruth found the doctor in his office.",
+       "why": "τον always keeps its ν."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two or three sentences about how you write by hand: in capitals or small letters, in rough first or not, and whether your writing is legible.",
+       "checks": [
+        {
+         "label": "capitals or small letters: κεφαλαία, πεζά",
+         "type": "contains",
+         "any": [
+          "κεφαλαία",
+          "πεζά"
+         ]
+        },
+        {
+         "label": "rough copy or legible: πρόχειρο, ευανάγνωστα",
+         "type": "contains",
+         "any": [
+          "πρόχειρο",
+          "ευανάγνωστα",
+          "ευανάγνωστο",
+          "ευανάγνωστη",
+          "ευανάγνωστος",
+          "ευανάγνωστοι"
+         ]
+        }
+       ],
+       "model": "Όταν γράφω στα ελληνικά, γράφω με πεζά, αλλά τα ονόματα τα γράφω με κεφαλαία. Γράφω πάντα πρώτα στο πρόχειρο, γιατί κάνω πολλές διορθώσεις. Τα γράμματά μου δεν είναι πολύ ευανάγνωστα, και η δασκάλα μου γράφει συχνά ερωτηματικά στο περιθώριο."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-13-story",
+   "title": "Warm vaccines",
+   "band": "B1",
+   "recap": "Ruth has been in Crete since October and drives up to Agrilia on the first Sunday of every month. Ariadni wants to sell her father's practice to a chain of clinics, and a buyer is coming at Easter. Manousos has shown Ruth the accounts: the practice earns less every year. In Agrilia it has not rained since October, and Giannis has told Ruth that the old doctor wrote down what the shepherds did in the great fire of 1953.",
+   "cast": [
+    [
+     "Ρουθ",
+     "Ruth, 35, a vet from Edinburgh, working in Chania"
+    ],
+    [
+     "Μανούσος",
+     "Dr Manousos Vardakis, 67, the vet who owns the practice"
+    ],
+    [
+     "Ελπίδα",
+     "Elpida, 45, the practice's nurse"
+    ]
+   ],
+   "paras": [
+    [
+     {
+      "x": "Το κουτί από την Αθήνα ήρθε ένα πρωί στις αρχές του Μαρτίου, με ήλιο και πολύ αέρα.",
+      "en": "The box from Athens came one morning at the beginning of March, with sun and a strong wind."
+     },
+     {
+      "x": "Μέσα ήταν τα εμβόλια για τον ανοιξιάτικο εμβολιασμό των κοπαδιών της Αγριλιάς.",
+      "en": "Inside were the vaccines for the spring vaccination of Agrilia's flocks."
+     },
+     {
+      "x": "Το δέμα ήρθε με πέντε μέρες καθυστέρηση.",
+      "en": "The parcel came five days late."
+     },
+     {
+      "x": "Ο υπάλληλος της εταιρείας ταχυμεταφορών το άφησε στον πάγκο, ζήτησε μια υπογραφή και έφυγε βιαστικός.",
+      "en": "The courier company's man left it on the counter, asked for a signature and left in a hurry."
+     },
+     {
+      "x": "Η Ελπίδα άνοιξε το κουτί και έβγαλε τις παγοκύστες. Ήταν νερό.",
+      "en": "Elpida opened the box and took out the cold packs. They were water."
+     },
+     {
+      "x": "Δεκαοχτώ βαθμούς! Τα εμβόλια θέλουν από δύο έως οχτώ.",
+      "en": "Eighteen degrees! The vaccines need two to eight.",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Έδειξε το μικρό θερμόμετρο μέσα στο κουτί, και μετά έπιασε ένα φιαλίδιο. Ήταν ζεστό.",
+      "en": "She pointed to the little thermometer inside the box, and then picked up a vial. It was warm."
+     },
+     {
+      "x": "Η Ρουθ κατάλαβε αμέσως: όλα τα εμβόλια ήταν χαλασμένα.",
+      "en": "Ruth understood at once: all the vaccines had gone off."
+     }
+    ],
+    [
+     {
+      "x": "Ο Μανούσος πήρε αμέσως τηλέφωνο την εταιρεία.",
+      "en": "Manousos rang the company straight away."
+     },
+     {
+      "x": "Μια ηχογραφημένη φωνή είπε «Παρακαλούμε περιμένετε στη γραμμή», και μετά άρχισε μια μουσική.",
+      "en": "A recorded voice said «Please hold the line», and then some music began."
+     },
+     {
+      "x": "Ο γιατρός περίμενε με το ακουστικό στο αυτί, πρώτα όρθιος και μετά καθιστός.",
+      "en": "The doctor waited with the receiver at his ear, first standing and then sitting."
+     },
+     {
+      "x": "Μετά από είκοσι λεπτά η μουσική σταμάτησε, και η ίδια φωνή είπε τα ίδια λόγια.",
+      "en": "After twenty minutes the music stopped, and the same voice said the same words."
+     },
+     {
+      "x": "Ο Μανούσος έκλεισε το τηλέφωνο.",
+      "en": "Manousos hung up."
+     },
+     {
+      "x": "Είκοσι λεπτά για να μου πουν να περιμένω. Απαράδεκτο.",
+      "en": "Twenty minutes for them to tell me to wait. Unacceptable.",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Μπήκε στο γραφείο του και έκλεισε την πόρτα.",
+      "en": "He went into his office and shut the door."
+     },
+     {
+      "x": "Θα τους γράψω εγώ. Μια επιστολή διαμαρτυρίας, στα ελληνικά.",
+      "en": "I'll write to them myself. A letter of complaint, in Greek.",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Στα ελληνικά; Τότε θα τη διαβάσω εγώ πρώτα.",
+      "en": "In Greek? Then I'll read it first.",
+      "s": "Ελπίδα"
+     }
+    ],
+    [
+     {
+      "x": "Η Ρουθ έγραψε πρώτα στο πρόχειρο, στο τραπέζι της αίθουσας αναμονής, όταν δεν είχε πελάτες.",
+      "en": "Ruth wrote in rough first, at the table in the waiting room, when there were no clients."
+     },
+     {
+      "x": "Έγραψε πότε έγινε η παραγγελία, τι βρήκαν μέσα στο κουτί και γιατί αυτό είναι απαράδεκτο, και στο τέλος ζήτησε αποζημίωση.",
+      "en": "She wrote when the order was placed, what they found in the box and why this was unacceptable, and at the end she asked for compensation."
+     },
+     {
+      "x": "Η Ελπίδα διάβαζε πάνω από τον ώμο της με ένα κόκκινο μολύβι.",
+      "en": "Elpida read over her shoulder with a red pencil."
+     },
+     {
+      "x": "Εδώ γράφεις «την θερμοκρασία». Πριν από το θήτα το ν φεύγει: «τη θερμοκρασία».",
+      "en": "Here you write «την θερμοκρασία». Before theta the ν goes: «τη θερμοκρασία».",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Και εδώ «το γιατρό». Το «τον» κρατάει πάντα το ν του: «τον γιατρό».",
+      "en": "And here «το γιατρό». «Τον» always keeps its ν: «τον γιατρό».",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Ποιος κανόνας είναι αυτός;",
+      "en": "What rule is that?",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Ο κανόνας του τελικού ν. Τον μαθαίνουν τα παιδιά στο δημοτικό, και μετά τον ξεχνάνε όλοι.",
+      "en": "The final ν rule. Children learn it at primary school, and then everyone forgets it.",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Στο τέλος η Ελπίδα έβαλε ένα κόμμα και έδωσε πίσω το χαρτί.",
+      "en": "In the end Elpida added a comma and gave the paper back."
+     },
+     {
+      "x": "Καλό είναι. Καλύτερο από τα δικά μου.",
+      "en": "It's good. Better than mine.",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Η Ρουθ έστειλε την επιστολή το ίδιο απόγευμα.",
+      "en": "Ruth sent the letter that same afternoon."
+     }
+    ],
+    [
+     {
+      "x": "Το βράδυ, μετά το κλείσιμο, κάθισαν και οι τρεις στο γραφείο του γιατρού.",
+      "en": "In the evening, after closing, all three of them sat in the doctor's office."
+     },
+     {
+      "x": "Η Ελπίδα είπε ότι η εταιρεία δεν θα πληρώσει ποτέ.",
+      "en": "Elpida said that the company would never pay."
+     },
+     {
+      "x": "Θα σου γράψουν ότι λυπούνται για την ταλαιπωρία, και τέλος.",
+      "en": "They'll write to you that they are sorry for the inconvenience, and that will be that.",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Ο Μανούσος είπε ότι, κατά τη γνώμη του, φταίει ο προμηθευτής, όχι η εταιρεία.",
+      "en": "Manousos said that, in his opinion, the supplier was to blame, not the company."
+     },
+     {
+      "x": "Ποιος στέλνει ευπαθή εμβόλια σε ένα απλό χαρτόκουτο, με δύο μόνο παγοκύστες;",
+      "en": "Who sends perishable vaccines in a plain cardboard box, with only two cold packs?",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Η Ρουθ είπε ότι έχουν και οι δύο λίγο δίκιο.",
+      "en": "Ruth said that they were both partly right."
+     },
+     {
+      "x": "Αλλά αυτό που μετράει τώρα είναι οι βοσκοί. Πρέπει να έρθουν καινούργια εμβόλια πριν ανέβουν τα κοπάδια στο βουνό, τον Μάιο.",
+      "en": "But what matters now is the shepherds. New vaccines must come before the flocks go up the mountain, in May.",
+      "s": "Ρουθ"
+     }
+    ],
+    [
+     {
+      "x": "Ο Μανούσος σηκώθηκε και πήγε στο παράθυρο. Για λίγο δεν μίλησε κανείς.",
+      "en": "Manousos got up and went to the window. For a while nobody spoke."
+     },
+     {
+      "x": "Νομίζω ότι η κόρη μου έχει δίκιο. Το κτηνιατρείο δεν μπορεί να ζήσει έτσι.",
+      "en": "I think my daughter is right. The practice can't live like this.",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Η Ελπίδα τον κοίταξε σαν να μην τον ήξερε.",
+      "en": "Elpida looked at him as if she didn't know him."
+     },
+     {
+      "x": "Αλλά νομίζω ότι κάνει λάθος για το τι μπορεί να το σώσει.",
+      "en": "But I think she is wrong about what can save it.",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Κοίταξε τη Ρουθ.",
+      "en": "He looked at Ruth."
+     },
+     {
+      "x": "Εσείς τι θα κάνατε στη θέση μου;",
+      "en": "What would you do in my place?",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Η Ρουθ το σκεφτόταν από τον Νοέμβριο, από την πρώτη της Κυριακή στην Αγριλιά.",
+      "en": "Ruth had been thinking about it since November, since her first Sunday in Agrilia."
+     },
+     {
+      "x": "Μια μικρή κλινική που ταξιδεύει. Ένα βαν με ό,τι χρειάζεται: ψυγείο για τα εμβόλια, φάρμακα, εργαλεία.",
+      "en": "A small clinic that travels. A van with everything it needs: a fridge for the vaccines, medicines, tools.",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Να πηγαίνει στα χωριά του βουνού σε σταθερές μέρες, και να την πληρώνουν οι συνεταιρισμοί. Και το κτηνιατρείο εδώ, στα Χανιά, για όλα τα άλλα.",
+      "en": "It would go to the mountain villages on fixed days, and the cooperatives would pay for it. And the practice here, in Chania, for everything else.",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Ο γιατρός δεν είπε τίποτα για πολλή ώρα. Ούτε η Ελπίδα είπε τίποτα, και αυτό ήταν το πιο παράξενο απ' όλα.",
+      "en": "The doctor said nothing for a long time. Elpida didn't say anything either, and that was the strangest thing of all."
+     },
+     {
+      "x": "Στο τέλος άνοιξε το συρτάρι, έβγαλε ένα καθαρό χαρτί και το έβαλε μπροστά της.",
+      "en": "In the end he opened the drawer, took out a clean sheet of paper and put it in front of her."
+     },
+     {
+      "x": "Γράψτε το κι αυτό. Με όλα τα τελικά ν.",
+      "en": "Write that down too. With all the final ν's.",
+      "s": "Μανούσος"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ανοιξιάτικος",
+     "en": "spring (adjective)"
+    },
+    {
+     "x": "ο εμβολιασμός",
+     "en": "vaccination"
+    },
+    {
+     "x": "ο πάγκος",
+     "en": "counter"
+    },
+    {
+     "x": "οι παγοκύστες",
+     "en": "cold packs, ice packs"
+    },
+    {
+     "x": "το θερμόμετρο",
+     "en": "thermometer"
+    },
+    {
+     "x": "το φιαλίδιο",
+     "en": "vial, small bottle"
+    },
+    {
+     "x": "το ακουστικό",
+     "en": "receiver (of a phone)"
+    },
+    {
+     "x": "όρθιος, καθιστός",
+     "en": "standing, sitting"
+    },
+    {
+     "x": "το θήτα",
+     "en": "the letter θ"
+    },
+    {
+     "x": "φταίει",
+     "en": "is to blame (φταίω)"
+    },
+    {
+     "x": "το χαρτόκουτο",
+     "en": "cardboard box"
+    },
+    {
+     "x": "σαν να μην τον ήξερε",
+     "en": "as if she didn't know him"
+    },
+    {
+     "x": "κάνει λάθος",
+     "en": "she is wrong"
+    },
+    {
+     "x": "στη θέση μου",
+     "en": "in my place"
+    },
+    {
+     "x": "το βαν",
+     "en": "van (never changes)"
+    },
+    {
+     "x": "σε σταθερές μέρες",
+     "en": "on fixed days"
+    },
+    {
+     "x": "και τέλος",
+     "en": "and that's the end of it"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Πόσες μέρες άργησε το δέμα;",
+     "en": "How many days late was the parcel?",
+     "accept": [
+      "πέντε",
+      "5",
+      "πέντε μέρες",
+      "5 μέρες",
+      "Πέντε μέρες.",
+      "Άργησε πέντε μέρες."
+     ]
+    },
+    {
+     "q": "Τι βρήκε η Ελπίδα μέσα στο κουτί;",
+     "en": "What did Elpida find in the box?",
+     "options": [
+      "κρύα εμβόλια και πάγο",
+      "ένα γράμμα από τον προμηθευτή",
+      "ζεστά εμβόλια και παγοκύστες που ήταν νερό"
+     ],
+     "optionsEn": [
+      "cold vaccines and ice",
+      "a letter from the supplier",
+      "warm vaccines and cold packs that were water"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Γιατί ο Μανούσος έκλεισε το τηλέφωνο;",
+     "en": "Why did Manousos hang up?",
+     "options": [
+      "Γιατί ήρθε ένας πελάτης στο κτηνιατρείο.",
+      "Γιατί περίμενε είκοσι λεπτά χωρίς απάντηση.",
+      "Γιατί η εταιρεία είπε ότι δεν θα πληρώσει."
+     ],
+     "optionsEn": [
+      "Because a client came into the practice.",
+      "Because he waited twenty minutes without an answer.",
+      "Because the company said it would not pay."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι έκανε η Ελπίδα με το κόκκινο μολύβι;",
+     "en": "What did Elpida do with the red pencil?",
+     "options": [
+      "Διόρθωσε την επιστολή της Ρουθ.",
+      "Έγραψε μόνη της την επιστολή.",
+      "Υπέγραψε την επιστολή."
+     ],
+     "optionsEn": [
+      "She corrected Ruth's letter.",
+      "She wrote the letter herself.",
+      "She signed the letter."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ποιος φταίει, κατά τη γνώμη του Μανούσου;",
+     "en": "Who is to blame, in Manousos's opinion?",
+     "options": [
+      "η εταιρεία ταχυμεταφορών",
+      "ο προμηθευτής",
+      "ο υπάλληλος που έφερε το κουτί"
+     ],
+     "optionsEn": [
+      "the courier company",
+      "the supplier",
+      "the man who brought the box"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Τι πιστεύει η Ελπίδα για την εταιρεία;",
+     "en": "What does Elpida think about the company?",
+     "options": [
+      "Ότι θα πληρώσει αμέσως.",
+      "Ότι δεν φταίει καθόλου.",
+      "Ότι δεν θα πληρώσει ποτέ."
+     ],
+     "optionsEn": [
+      "That it will pay at once.",
+      "That it is not to blame at all.",
+      "That it will never pay."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι είναι το πιο σημαντικό για τη Ρουθ;",
+     "en": "What matters most to Ruth?",
+     "options": [
+      "οι βοσκοί και τα κοπάδια τους",
+      "η αποζημίωση από την εταιρεία",
+      "να μάθει τον κανόνα του τελικού ν"
+     ],
+     "optionsEn": [
+      "the shepherds and their flocks",
+      "the compensation from the company",
+      "learning the final ν rule"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι λέει ο Μανούσος για την κόρη του;",
+     "en": "What does Manousos say about his daughter?",
+     "options": [
+      "Ότι έχει δίκιο σε όλα.",
+      "Ότι κάνει λάθος σε όλα.",
+      "Ότι έχει δίκιο για το κτηνιατρείο, αλλά κάνει λάθος για τη λύση."
+     ],
+     "optionsEn": [
+      "That she is right about everything.",
+      "That she is wrong about everything.",
+      "That she is right about the practice, but wrong about the solution."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Πού θα πηγαίνει η κλινική της Ρουθ;",
+     "en": "Where would Ruth's clinic go?",
+     "accept": [
+      "στα χωριά του βουνού",
+      "Στα χωριά του βουνού.",
+      "στα χωριά",
+      "Στα χωριά.",
+      "στα ορεινά χωριά",
+      "στα χωριά, σε σταθερές μέρες",
+      "Θα πηγαίνει στα χωριά του βουνού."
+     ]
+    },
+    {
+     "q": "Τι ζητάει ο Μανούσος από τη Ρουθ στο τέλος;",
+     "en": "What does Manousos ask Ruth to do at the end?",
+     "options": [
+      "να γράψει την ιδέα της σε ένα χαρτί",
+      "να στείλει ξανά την επιστολή",
+      "να πάρει τηλέφωνο την Αριάδνη"
+     ],
+     "optionsEn": [
+      "to write her idea down on paper",
+      "to send the letter again",
+      "to ring Ariadni"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-13-t1",
+   "title": "The complaint and the reply",
+   "band": "B1",
+   "paras": [
+    [
+     {
+      "x": "Κτηνιατρείο Βαρδάκη, Χανιά",
+      "en": "Vardakis Veterinary Practice, Chania"
+     },
+     {
+      "x": "Χανιά, 4 Μαρτίου",
+      "en": "Chania, 4 March"
+     },
+     {
+      "x": "Προς: Τμήμα Εξυπηρέτησης Πελατών",
+      "en": "To: Customer Service Department"
+     },
+     {
+      "x": "Θέμα: Διαμαρτυρία για την καθυστέρηση και τη ζημιά του δέματος με αριθμό 51874",
+      "en": "Subject: Complaint about the delay of and damage to parcel number 51874"
+     }
+    ],
+    [
+     {
+      "x": "Αξιότιμοι κύριοι,",
+      "en": "Dear Sir or Madam,"
+     },
+     {
+      "x": "σας γράφω εκ μέρους του κτηνιατρείου Βαρδάκη, για να διαμαρτυρηθώ για ένα δέμα που μεταφέρατε από την Αθήνα στα Χανιά.",
+      "en": "I am writing on behalf of the Vardakis practice to complain about a parcel that you carried from Athens to Chania."
+     }
+    ],
+    [
+     {
+      "x": "Στις 25 Φεβρουαρίου ο προμηθευτής μας έδωσε στην εταιρεία σας μια παραγγελία με εμβόλια για ζώα.",
+      "en": "On 25 February our supplier gave your company an order of vaccines for animals."
+     },
+     {
+      "x": "Πάνω στο δέμα έγραφε με κεφαλαία: «ΕΥΠΑΘΕΣ, ΧΡΕΙΑΖΕΤΑΙ ΨΥΞΗ».",
+      "en": "On the parcel it said in capitals: «PERISHABLE, NEEDS REFRIGERATION»."
+     },
+     {
+      "x": "Μας υποσχεθήκατε ότι το δέμα θα φτάσει σε δύο μέρες, στις 27 Φεβρουαρίου.",
+      "en": "You promised us that the parcel would arrive in two days, on 27 February."
+     },
+     {
+      "x": "Το δέμα έφτασε σήμερα, στις 4 Μαρτίου, με πέντε μέρες καθυστέρηση, και κανείς δεν μας ενημέρωσε.",
+      "en": "The parcel arrived today, 4 March, five days late, and nobody let us know."
+     },
+     {
+      "x": "Όταν ανοίξαμε το κουτί, οι παγοκύστες ήταν νερό και η θερμοκρασία μέσα ήταν δεκαοχτώ βαθμοί.",
+      "en": "When we opened the box, the cold packs were water and the temperature inside was eighteen degrees."
+     },
+     {
+      "x": "Τα εμβόλια κόστισαν 1.240 ευρώ, και τώρα είναι χαλασμένα.",
+      "en": "The vaccines cost 1,240 euros, and now they have gone off."
+     }
+    ],
+    [
+     {
+      "x": "Θεωρούμε ότι αυτό είναι απαράδεκτο, για τρεις λόγους.",
+      "en": "We consider this unacceptable, for three reasons."
+     },
+     {
+      "x": "Πρώτον, δεν τηρήσατε την προθεσμία που μας δώσατε.",
+      "en": "Firstly, you did not keep to the deadline you gave us."
+     },
+     {
+      "x": "Δεύτερον, ένα δέμα που γράφει «ευπαθές» δεν μπορεί να μένει πέντε μέρες σε μια αποθήκη.",
+      "en": "Secondly, a parcel marked «perishable» cannot be left five days in a warehouse."
+     },
+     {
+      "x": "Επιπλέον, ο γιατρός Βαρδάκης σας πήρε τηλέφωνο και περίμενε είκοσι λεπτά στη γραμμή, χωρίς απάντηση.",
+      "en": "Moreover, Dr Vardakis rang you and waited twenty minutes on the line, without an answer."
+     },
+     {
+      "x": "Η ταλαιπωρία είναι μεγάλη, και όχι μόνο για εμάς: δώδεκα βοσκοί περιμένουν αυτά τα εμβόλια για τα κοπάδια τους.",
+      "en": "The inconvenience is great, and not only for us: twelve shepherds are waiting for these vaccines for their flocks."
+     }
+    ],
+    [
+     {
+      "x": "Η ευθύνη για τη ζημιά είναι δική σας.",
+      "en": "The responsibility for the damage is yours."
+     },
+     {
+      "x": "Γι' αυτό ζητώ αποζημίωση 1.240 ευρώ για τα εμβόλια και την επιστροφή των μεταφορικών.",
+      "en": "That is why I ask for compensation of 1,240 euros for the vaccines and a refund of the delivery charge."
+     },
+     {
+      "x": "Περιμένω την απάντησή σας το συντομότερο δυνατόν.",
+      "en": "I look forward to your reply as soon as possible."
+     },
+     {
+      "x": "Με εκτίμηση,",
+      "en": "Yours faithfully,"
+     },
+     {
+      "x": "Ρουθ Κάμπελ, κτηνίατρος",
+      "en": "Ruth Campbell, vet"
+     }
+    ],
+    [
+     {
+      "x": "Από: Τμήμα Εξυπηρέτησης Πελατών, 9 Μαρτίου",
+      "en": "From: Customer Service Department, 9 March"
+     },
+     {
+      "x": "Αγαπητή κυρία Κάμπελ,",
+      "en": "Dear Ms Campbell,"
+     },
+     {
+      "x": "λάβαμε την επιστολή σας και λυπούμαστε πολύ για την ταλαιπωρία.",
+      "en": "we have received your letter and we are very sorry for the inconvenience."
+     },
+     {
+      "x": "Η καθυστέρηση έγινε επειδή φυσούσαν πολύ δυνατοί άνεμοι, και τα πλοία για την Κρήτη δεν έφυγαν από τον Πειραιά για δύο μέρες.",
+      "en": "The delay happened because very strong winds were blowing, and the ships to Crete did not leave Piraeus for two days."
+     },
+     {
+      "x": "Ο προμηθευτής σας όμως έστειλε το δέμα με την απλή υπηρεσία μας, όχι με την υπηρεσία ψύξης.",
+      "en": "Your supplier, however, sent the parcel with our standard service, not our refrigerated service."
+     },
+     {
+      "x": "Γι' αυτό η εταιρεία μας δεν μπορεί να πληρώσει για τα εμβόλια.",
+      "en": "For that reason our company cannot pay for the vaccines."
+     },
+     {
+      "x": "Θα σας επιστρέψουμε όμως τα μεταφορικά, 18 ευρώ, μέσα σε δέκα μέρες.",
+      "en": "We will, however, refund the delivery charge, 18 euros, within ten days."
+     },
+     {
+      "x": "Με εκτίμηση,",
+      "en": "Yours sincerely,"
+     },
+     {
+      "x": "Τμήμα Εξυπηρέτησης Πελατών",
+      "en": "Customer Service Department"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "οι παγοκύστες",
+     "en": "cold packs, ice packs"
+    },
+    {
+     "x": "μεταφέρατε",
+     "en": "you carried (μεταφέρω)"
+    },
+    {
+     "x": "η αποθήκη",
+     "en": "warehouse, storeroom"
+    },
+    {
+     "x": "τα μεταφορικά",
+     "en": "delivery charge, carriage"
+    },
+    {
+     "x": "λάβαμε",
+     "en": "we received (λαμβάνω, formal)"
+    },
+    {
+     "x": "λυπούμαστε",
+     "en": "we are sorry (formal for λυπόμαστε)"
+    },
+    {
+     "x": "θα σας επιστρέψουμε",
+     "en": "we will give you back, refund you"
+    },
+    {
+     "x": "Προς",
+     "en": "To (at the head of a letter)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ποιος έδωσε το δέμα στην εταιρεία ταχυμεταφορών;",
+     "en": "Who gave the parcel to the courier company?",
+     "options": [
+      "ο γιατρός Βαρδάκης",
+      "ο προμηθευτής",
+      "η Ρουθ"
+     ],
+     "optionsEn": [
+      "Dr Vardakis",
+      "the supplier",
+      "Ruth"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Πότε έπρεπε να φτάσει το δέμα;",
+     "en": "When was the parcel due to arrive?",
+     "options": [
+      "στις 27 Φεβρουαρίου",
+      "στις 25 Φεβρουαρίου",
+      "στις 4 Μαρτίου"
+     ],
+     "optionsEn": [
+      "on 27 February",
+      "on 25 February",
+      "on 4 March"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι έγραφε πάνω στο δέμα;",
+     "en": "What did it say on the parcel?",
+     "options": [
+      "ότι είναι για το κτηνιατρείο Βαρδάκη",
+      "ότι είναι πολύ βαρύ",
+      "ότι είναι ευπαθές και χρειάζεται ψύξη"
+     ],
+     "optionsEn": [
+      "that it was for the Vardakis practice",
+      "that it was very heavy",
+      "that it was perishable and needed refrigeration"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Πόσοι βοσκοί περιμένουν τα εμβόλια;",
+     "en": "How many shepherds are waiting for the vaccines?",
+     "accept": [
+      "δώδεκα",
+      "12",
+      "δώδεκα βοσκοί",
+      "12 βοσκοί",
+      "Δώδεκα βοσκοί."
+     ]
+    },
+    {
+     "q": "Τι ζητάει η Ρουθ στην επιστολή της;",
+     "en": "What does Ruth ask for in her letter?",
+     "options": [
+      "καινούργια εμβόλια σε δύο μέρες",
+      "αποζημίωση για τα εμβόλια και τα μεταφορικά πίσω",
+      "μόνο μια συγγνώμη"
+     ],
+     "optionsEn": [
+      "new vaccines in two days",
+      "compensation for the vaccines and the delivery charge back",
+      "just an apology"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Γιατί άργησε το δέμα; Τι λέει η εταιρεία;",
+     "en": "Why was the parcel late? What does the company say?",
+     "options": [
+      "Ο υπάλληλος ήταν άρρωστος.",
+      "Η διεύθυνση στο δέμα ήταν λάθος.",
+      "Τα πλοία δεν έφυγαν από τον Πειραιά για δύο μέρες."
+     ],
+     "optionsEn": [
+      "The employee was ill.",
+      "The address on the parcel was wrong.",
+      "The ships did not leave Piraeus for two days."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Τι έπρεπε να κάνει ο προμηθευτής, λέει η εταιρεία;",
+     "en": "What should the supplier have done, says the company?",
+     "options": [
+      "να στείλει το δέμα με την υπηρεσία ψύξης",
+      "να στείλει το δέμα με αεροπλάνο",
+      "να πάρει τηλέφωνο τη Ρουθ"
+     ],
+     "optionsEn": [
+      "send the parcel with the refrigerated service",
+      "send the parcel by plane",
+      "ring Ruth"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Τι θα πληρώσει η εταιρεία;",
+     "en": "What will the company pay?",
+     "options": [
+      "τα εμβόλια",
+      "μόνο τα μεταφορικά",
+      "τίποτα"
+     ],
+     "optionsEn": [
+      "the vaccines",
+      "only the delivery charge",
+      "nothing"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "b1-13-t2",
+   "title": "Complain, don't moan",
+   "band": "B1",
+   "paras": [
+    [
+     {
+      "x": "Η ΣΤΗΛΗ ΤΟΥ ΚΑΤΑΝΑΛΩΤΗ",
+      "en": "THE CONSUMER COLUMN"
+     },
+     {
+      "x": "Διαμαρτυρηθείτε, μη γκρινιάζετε",
+      "en": "Complain, don't moan"
+     },
+     {
+      "x": "της δικηγόρου Λένας Αρχοντάκη",
+      "en": "by the lawyer Lena Archontaki"
+     }
+    ],
+    [
+     {
+      "x": "Κάθε εβδομάδα οι αναγνώστες μας γράφουν για ό,τι πήγε στραβά: ένα πλυντήριο που ήρθε χαλασμένο, έναν λογαριασμό που πλήρωσαν δύο φορές, μια πτήση που ακυρώθηκε.",
+      "en": "Every week our readers write to us about whatever went wrong: a washing machine that arrived broken, a bill they paid twice, a flight that was cancelled."
+     },
+     {
+      "x": "Οι περισσότεροι γκρινιάζουν στους φίλους τους, και εκεί τελειώνει η ιστορία.",
+      "en": "Most of them moan to their friends, and that is where the story ends."
+     },
+     {
+      "x": "Κατά τη γνώμη μου, αυτό είναι κρίμα. Μια καλή επιστολή διαμαρτυρίας αλλάζει πολύ συχνά τα πράγματα.",
+      "en": "In my opinion, that is a pity. A good letter of complaint very often changes things."
+     }
+    ],
+    [
+     {
+      "x": "Τι να κάνετε",
+      "en": "What to do"
+     },
+     {
+      "x": "Γράφετε πάντα. Ένα τηλεφώνημα το ξεχνάνε, ένα γράμμα μένει.",
+      "en": "Always write. A phone call is forgotten, a letter stays."
+     },
+     {
+      "x": "Κρατάτε τις αποδείξεις, τα μηνύματα και φωτογραφίες από τη ζημιά.",
+      "en": "Keep the receipts, the messages and photos of the damage."
+     },
+     {
+      "x": "Λέτε τι έγινε με τη σειρά, με ημερομηνίες και αριθμούς παραγγελίας.",
+      "en": "Say what happened in order, with dates and order numbers."
+     },
+     {
+      "x": "Δίνετε λόγους, όχι μόνο θυμό, και ζητάτε κάτι συγκεκριμένο: αποζημίωση, ένα καινούργιο προϊόν ή την επιστροφή των χρημάτων.",
+      "en": "Give reasons, not just anger, and ask for something specific: compensation, a new product or a refund."
+     }
+    ],
+    [
+     {
+      "x": "Τι να μην κάνετε",
+      "en": "What not to do"
+     },
+     {
+      "x": "Μη φωνάζετε και μη βρίζετε. Ο υπάλληλος που θα διαβάσει την επιστολή σας δεν φταίει.",
+      "en": "Don't shout and don't swear. The employee who reads your letter is not to blame."
+     },
+     {
+      "x": "Μη γράφετε όλη την επιστολή με κεφαλαία: στο ίντερνετ τα κεφαλαία διαβάζονται σαν φωνές.",
+      "en": "Don't write the whole letter in capitals: on the internet capitals read like shouting."
+     },
+     {
+      "x": "Και μη γράφετε τρεις σελίδες. Θεωρώ ότι μία σελίδα, σε τρεις ή τέσσερις παραγράφους, φτάνει.",
+      "en": "And don't write three pages. I consider that one page, in three or four paragraphs, is enough."
+     }
+    ],
+    [
+     {
+      "x": "Δύο αναγνώστες, δύο ιστορίες",
+      "en": "Two readers, two stories"
+     },
+     {
+      "x": "Ο Κώστας από τη Θεσσαλονίκη περίμενε ένα πλυντήριο έναν ολόκληρο μήνα.",
+      "en": "Kostas from Thessaloniki waited a whole month for a washing machine."
+     },
+     {
+      "x": "Έγραψε δύο φορές στην εταιρεία, ήρεμα, με όλες τις ημερομηνίες, και πήρε πίσω πενήντα ευρώ.",
+      "en": "He wrote to the company twice, calmly, with all the dates, and got fifty euros back."
+     },
+     {
+      "x": "Η Χαρά από τον Πειραιά πήρε τηλέφωνο την αεροπορική εταιρεία για την πτήση της και φώναζε μισή ώρα. Δεν πήρε τίποτα.",
+      "en": "Chara from Piraeus rang the airline about her flight and shouted for half an hour. She got nothing."
+     },
+     {
+      "x": "Μετά έγραψε μια σύντομη, ήρεμη επιστολή, και σε έναν μήνα της επέστρεψαν όλα τα χρήματα.",
+      "en": "Then she wrote a short, calm letter, and within a month they gave her all her money back."
+     }
+    ],
+    [
+     {
+      "x": "Οι κανόνες για τους καταναλωτές υπάρχουν και πρέπει να τηρούνται από όλες τις εταιρείες, μικρές και μεγάλες.",
+      "en": "The rules for consumers exist and must be kept by all companies, small and large."
+     },
+     {
+      "x": "Αλλά μια εταιρεία δεν μπορεί να τους τηρήσει αν δεν ξέρει τι έγινε. Γι' αυτό: γράφετε.",
+      "en": "But a company cannot keep them if it doesn't know what happened. So: write."
+     },
+     {
+      "x": "Όταν γκρινιάζετε στους φίλους σας, νιώθετε καλύτερα για μία ώρα. Μια καλή επιστολή μπορεί να αλλάξει κάτι.",
+      "en": "When you moan to your friends, you feel better for an hour. A good letter can change something."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ο καταναλωτής",
+     "en": "consumer"
+    },
+    {
+     "x": "γκρινιάζω",
+     "en": "I moan, grumble"
+    },
+    {
+     "x": "ο αναγνώστης",
+     "en": "reader"
+    },
+    {
+     "x": "πήγε στραβά",
+     "en": "went wrong"
+    },
+    {
+     "x": "το πλυντήριο",
+     "en": "washing machine"
+    },
+    {
+     "x": "η πτήση",
+     "en": "flight"
+    },
+    {
+     "x": "κρίμα",
+     "en": "a pity"
+    },
+    {
+     "x": "συγκεκριμένος",
+     "en": "specific"
+    },
+    {
+     "x": "το προϊόν",
+     "en": "product"
+    },
+    {
+     "x": "φωνάζω",
+     "en": "I shout"
+    },
+    {
+     "x": "βρίζω",
+     "en": "I swear (at someone)"
+    },
+    {
+     "x": "ολόκληρος",
+     "en": "whole"
+    },
+    {
+     "x": "το ίντερνετ",
+     "en": "the internet (never changes)"
+    },
+    {
+     "x": "η αεροπορική εταιρεία",
+     "en": "airline"
+    },
+    {
+     "x": "νιώθω",
+     "en": "I feel"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Η δικηγόρος λέει ότι οι περισσότεροι άνθρωποι γράφουν στην εταιρεία όταν κάτι πάει στραβά.",
+     "en": "The lawyer says that most people write to the company when something goes wrong.",
+     "options": [
+      "Σωστό",
+      "Λάθος"
+     ],
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Κατά τη γνώμη της, ένα γράμμα είναι καλύτερο από ένα τηλεφώνημα.",
+     "en": "In her opinion, a letter is better than a phone call.",
+     "options": [
+      "Σωστό",
+      "Λάθος"
+     ],
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Πρέπει να κρατάτε τις αποδείξεις.",
+     "en": "You should keep the receipts.",
+     "options": [
+      "Σωστό",
+      "Λάθος"
+     ],
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Η δικηγόρος θεωρεί ότι μια επιστολή διαμαρτυρίας πρέπει να είναι μεγάλη.",
+     "en": "The lawyer considers that a letter of complaint should be long.",
+     "options": [
+      "Σωστό",
+      "Λάθος"
+     ],
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ο υπάλληλος που διαβάζει την επιστολή φταίει για τη ζημιά.",
+     "en": "The employee who reads the letter is to blame for the damage.",
+     "options": [
+      "Σωστό",
+      "Λάθος"
+     ],
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ο Κώστας πήρε πίσω πενήντα ευρώ.",
+     "en": "Kostas got fifty euros back.",
+     "options": [
+      "Σωστό",
+      "Λάθος"
+     ],
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Η Χαρά πήρε τα χρήματά της όταν φώναξε στο τηλέφωνο.",
+     "en": "Chara got her money when she shouted on the phone.",
+     "options": [
+      "Σωστό",
+      "Λάθος"
+     ],
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Οι κανόνες για τους καταναλωτές είναι μόνο για τις μεγάλες εταιρείες.",
+     "en": "The rules for consumers are only for large companies.",
+     "options": [
+      "Σωστό",
+      "Λάθος"
+     ],
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-13-h1",
+   "title": "Who is to blame?",
+   "band": "B1",
+   "kind": "discussion",
+   "twice": true,
+   "speakersNote": "Elpida, Manousos and Ruth in the doctor's office, the evening the vaccines came",
+   "paras": [
+    [
+     {
+      "x": "Σας το λέω από τώρα: αυτή η εταιρεία δεν πληρώνει ποτέ. Ποτέ!",
+      "en": "I'm telling you now: this company never pays. Never!",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Ποτέ, Ελπίδα;",
+      "en": "Never, Elpida?",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Καλά, μία φορά πλήρωσε. Πέρσι, για ένα μηχάνημα που έφτασε χαλασμένο. Αλλά χρειάστηκαν τέσσερις μήνες και δέκα τηλεφωνήματα.",
+      "en": "All right, it paid once. Last year, for a machine that arrived broken. But it took four months and ten phone calls.",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Εγώ δεν νομίζω ότι φταίει η εταιρεία. Ο προμηθευτής ξέρει ότι τα εμβόλια θέλουν ψύξη.",
+      "en": "I don't think the company is to blame. The supplier knows that vaccines need refrigeration.",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Τριάντα χρόνια παίρνω εμβόλια από την Αθήνα, και πάντα έρχονταν σε ένα κουτί που κρατάει το κρύο. Φέτος τα έστειλαν σε χαρτόκουτο.",
+      "en": "For thirty years I've been getting vaccines from Athens, and they always came in a box that keeps the cold in. This year they sent them in a cardboard box.",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Ναι μεν, αλλά πέντε μέρες σε μια αποθήκη είναι πολλές για κάθε κουτί. Κατά τη γνώμη μου, φταίνε και οι δύο.",
+      "en": "Yes, but five days in a warehouse is a lot for any box. In my opinion, they are both to blame.",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Δηλαδή τι λες; Να γράψουμε και στον προμηθευτή;",
+      "en": "So what are you saying? Should we write to the supplier too?",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Ακριβώς. Αύριο θα γράψω και στον προμηθευτή. Αλλά πρώτα πρέπει να βρούμε καινούργια εμβόλια. Ο προμηθευτής λέει ότι μπορεί να τα στείλει σε δέκα μέρες.",
+      "en": "Exactly. Tomorrow I'll write to the supplier too. But first we have to find new vaccines. The supplier says he can send them in ten days.",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Δέκα μέρες. Και ποιος θα τα πληρώσει; Εμείς, πάλι.",
+      "en": "Ten days. And who will pay for them? Us, again.",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Μια στιγμή, θέλω να πω κάτι. Το κτηνιατρικό φαρμακείο στη Σούδα έχει τα ίδια εμβόλια. Είναι πιο ακριβά, αλλά μπορούν να έρθουν αύριο.",
+      "en": "Just a moment, I want to say something. The vets' pharmacy in Souda has the same vaccines. They're more expensive, but they can come tomorrow.",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Πόσο πιο ακριβά;",
+      "en": "How much more expensive?",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Περίπου τριακόσια ευρώ για όλα.",
+      "en": "About three hundred euros for all of them.",
+      "s": "Ελπίδα"
+     },
+     {
+      "x": "Θα μιλήσω με τον Μιχάλη. Αν ο συνεταιρισμός πληρώσει τη διαφορά, θα τα πάρουμε από τη Σούδα, και οι βοσκοί δεν θα περιμένουν.",
+      "en": "I'll talk to Michalis. If the cooperative pays the difference, we'll get them from Souda, and the shepherds won't have to wait.",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Ο Μιχάλης δεν θα πει όχι. Οι βοσκοί εμπιστεύονται εσάς πια, όχι εμένα.",
+      "en": "Michalis won't say no. The shepherds trust you now, not me.",
+      "s": "Μανούσος"
+     },
+     {
+      "x": "Αυτό δεν είναι αλήθεια, γιατρέ. Σας θυμούνται όλοι στο βουνό.",
+      "en": "That isn't true, doctor. Everyone on the mountain remembers you.",
+      "s": "Ρουθ"
+     },
+     {
+      "x": "Ωραία. Και την επιστολή στον προμηθευτή θα τη γράψεις εσύ, Ρουθ. Τα ελληνικά σου είναι πιο ευγενικά από τα δικά μου.",
+      "en": "Good. And you'll write the letter to the supplier, Ruth. Your Greek is more polite than mine.",
+      "s": "Ελπίδα"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "το μηχάνημα",
+     "en": "machine, piece of equipment"
+    },
+    {
+     "x": "φταίει, φταίνε",
+     "en": "is to blame, are to blame"
+    },
+    {
+     "x": "το χαρτόκουτο",
+     "en": "cardboard box"
+    },
+    {
+     "x": "η αποθήκη",
+     "en": "warehouse, storeroom"
+    },
+    {
+     "x": "το κτηνιατρικό φαρμακείο",
+     "en": "a pharmacy for vets"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ποιος το λέει; Η εταιρεία πλήρωσε μία φορά, αλλά μετά από πολλούς μήνες.",
+     "en": "Who says this? The company paid once, but after many months.",
+     "options": [
+      "ο Μανούσος",
+      "η Ελπίδα",
+      "η Ρουθ",
+      "κανείς"
+     ],
+     "optionsEn": [
+      "Manousos",
+      "Elpida",
+      "Ruth",
+      "nobody"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ποιος το λέει; Τα εμβόλια έρχονταν πάντα σε ένα κουτί που κρατάει το κρύο.",
+     "en": "Who says this? The vaccines always came in a box that keeps the cold in.",
+     "options": [
+      "ο Μανούσος",
+      "η Ελπίδα",
+      "η Ρουθ",
+      "κανείς"
+     ],
+     "optionsEn": [
+      "Manousos",
+      "Elpida",
+      "Ruth",
+      "nobody"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ποιος το λέει; Πέντε μέρες σε μια αποθήκη είναι πολλές για κάθε κουτί.",
+     "en": "Who says this? Five days in a warehouse is a lot for any box.",
+     "options": [
+      "ο Μανούσος",
+      "η Ελπίδα",
+      "η Ρουθ",
+      "κανείς"
+     ],
+     "optionsEn": [
+      "Manousos",
+      "Elpida",
+      "Ruth",
+      "nobody"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Ποιος το λέει; Ο προμηθευτής θα στείλει τα καινούργια εμβόλια αύριο.",
+     "en": "Who says this? The supplier will send the new vaccines tomorrow.",
+     "options": [
+      "ο Μανούσος",
+      "η Ελπίδα",
+      "η Ρουθ",
+      "κανείς"
+     ],
+     "optionsEn": [
+      "Manousos",
+      "Elpida",
+      "Ruth",
+      "nobody"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Ποιος το λέει; Τα εμβόλια από τη Σούδα κοστίζουν περίπου τριακόσια ευρώ περισσότερα.",
+     "en": "Who says this? The vaccines from Souda cost about three hundred euros more.",
+     "options": [
+      "ο Μανούσος",
+      "η Ελπίδα",
+      "η Ρουθ",
+      "κανείς"
+     ],
+     "optionsEn": [
+      "Manousos",
+      "Elpida",
+      "Ruth",
+      "nobody"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ποιος το λέει; Αν ο συνεταιρισμός πληρώσει τη διαφορά, οι βοσκοί δεν θα περιμένουν.",
+     "en": "Who says this? If the cooperative pays the difference, the shepherds won't have to wait.",
+     "options": [
+      "ο Μανούσος",
+      "η Ελπίδα",
+      "η Ρουθ",
+      "κανείς"
+     ],
+     "optionsEn": [
+      "Manousos",
+      "Elpida",
+      "Ruth",
+      "nobody"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Ποιος το λέει; Οι βοσκοί εμπιστεύονται πια τη Ρουθ.",
+     "en": "Who says this? The shepherds trust Ruth now.",
+     "options": [
+      "ο Μανούσος",
+      "η Ελπίδα",
+      "η Ρουθ",
+      "κανείς"
+     ],
+     "optionsEn": [
+      "Manousos",
+      "Elpida",
+      "Ruth",
+      "nobody"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Ποιος το λέει; Η εταιρεία ταχυμεταφορών πρέπει να πληρώσει όλα τα εμβόλια.",
+     "en": "Who says this? The courier company must pay for all the vaccines.",
+     "options": [
+      "ο Μανούσος",
+      "η Ελπίδα",
+      "η Ρουθ",
+      "κανείς"
+     ],
+     "optionsEn": [
+      "Manousos",
+      "Elpida",
+      "Ruth",
+      "nobody"
+     ],
+     "answer": 3
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-13-d1",
+   "title": "A letter of complaint",
+   "lines": [
+    {
+     "x": "Θα ήθελα να διαμαρτυρηθώ για την καθυστέρηση της παραγγελίας μας.",
+     "en": "I wish to complain about the delay to our order."
+    },
+    {
+     "x": "Το δέμα έφτασε με πέντε μέρες καθυστέρηση, και τα εμβόλια ήταν ζεστά.",
+     "en": "The parcel arrived five days late, and the vaccines were warm."
+    },
+    {
+     "x": "Η θερμοκρασία μέσα στο κουτί ήταν δεκαοχτώ βαθμοί.",
+     "en": "The temperature inside the box was eighteen degrees."
+    },
+    {
+     "x": "Η εταιρεία σας δεν τήρησε την προθεσμία που μας έδωσε.",
+     "en": "Your company did not keep to the deadline it gave us."
+    },
+    {
+     "x": "Η ταλαιπωρία είναι μεγάλη για εμάς και για τους πελάτες μας.",
+     "en": "The inconvenience is great for us and for our clients."
+    },
+    {
+     "x": "Μην ανησυχείτε, το δέμα θα φτάσει την Κυριακή ή τη Δευτέρα.",
+     "en": "Don't worry, the parcel will arrive on Sunday or Monday."
+    },
+    {
+     "x": "Μη φύγετε από το γραφείο πριν υπογράψετε την απόδειξη.",
+     "en": "Don't leave the office before you sign the receipt."
+    },
+    {
+     "x": "Ζητώ αποζημίωση και την επιστροφή των χρημάτων μας.",
+     "en": "I ask for compensation and the refund of our money."
+    },
+    {
+     "x": "Οι αποζημιώσεις πληρώνονται συνήθως μέσα σε δέκα μέρες.",
+     "en": "Compensation is usually paid within ten days."
+    },
+    {
+     "x": "Περιμένουμε την απάντησή σας το συντομότερο δυνατόν.",
+     "en": "We look forward to your reply as soon as possible."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-13-tr1",
+   "title": "Ruth's plan for a mountain clinic",
+   "intro": "Ruth writes down her idea for Manousos, as he asked. A van is ένα βαν; on fixed days is σε σταθερές μέρες; the costs are τα έξοδα.",
+   "lines": [
+    {
+     "en": "My idea is a small clinic in a van.",
+     "x": "Η ιδέα μου είναι μια μικρή κλινική σε ένα βαν.",
+     "alts": [
+      "Η ιδέα μου είναι μια μικρή κλινική μέσα σε ένα βαν.",
+      "Η ιδέα μου είναι μία μικρή κλινική σε ένα βαν."
+     ]
+    },
+    {
+     "en": "The van will have a fridge for the vaccines, medicines and tools.",
+     "x": "Το βαν θα έχει ψυγείο για τα εμβόλια, φάρμακα και εργαλεία.",
+     "alts": [
+      "Το βαν θα έχει ένα ψυγείο για τα εμβόλια, φάρμακα και εργαλεία.",
+      "Το βαν θα έχει ψυγείο για τα εμβόλια, τα φάρμακα και τα εργαλεία.",
+      "Το βαν θα έχει ένα ψυγείο για τα εμβόλια, τα φάρμακα και τα εργαλεία."
+     ]
+    },
+    {
+     "en": "It will go to the mountain villages on fixed days, once a month.",
+     "x": "Θα πηγαίνει στα χωριά του βουνού σε σταθερές μέρες, μία φορά τον μήνα.",
+     "alts": [
+      "Θα πηγαίνει στα χωριά του βουνού σε σταθερές μέρες, μια φορά τον μήνα.",
+      "Θα πηγαίνει στα χωριά του βουνού σε σταθερές μέρες, μία φορά το μήνα.",
+      "Θα πηγαίνει στα χωριά του βουνού σε σταθερές μέρες, μια φορά το μήνα.",
+      "Θα πηγαίνει στα ορεινά χωριά σε σταθερές μέρες, μία φορά τον μήνα.",
+      "Μία φορά τον μήνα θα πηγαίνει στα χωριά του βουνού σε σταθερές μέρες.",
+      "Θα πηγαίνει στα χωριά του βουνού σε σταθερές ημέρες, μία φορά τον μήνα."
+     ]
+    },
+    {
+     "en": "The cooperatives will pay part of the costs.",
+     "x": "Οι συνεταιρισμοί θα πληρώνουν ένα μέρος των εξόδων.",
+     "alts": [
+      "Οι συνεταιρισμοί θα πληρώνουν ένα μέρος από τα έξοδα.",
+      "Ένα μέρος των εξόδων θα το πληρώνουν οι συνεταιρισμοί.",
+      "Οι συνεταιρισμοί θα πληρώσουν ένα μέρος των εξόδων."
+     ]
+    },
+    {
+     "en": "The practice in Chania will stay open for everything else.",
+     "x": "Το κτηνιατρείο στα Χανιά θα μένει ανοιχτό για όλα τα άλλα.",
+     "alts": [
+      "Το κτηνιατρείο στα Χανιά θα μείνει ανοιχτό για όλα τα άλλα.",
+      "Το κτηνιατρείο των Χανίων θα μένει ανοιχτό για όλα τα άλλα.",
+      "Το κτηνιατρείο στα Χανιά θα μένει ανοικτό για όλα τα άλλα."
+     ]
+    },
+    {
+     "en": "In my opinion, this is the only way to keep both the practice and the visits to the mountain.",
+     "x": "Κατά τη γνώμη μου, αυτός είναι ο μόνος τρόπος να κρατήσουμε και το κτηνιατρείο και τις επισκέψεις στο βουνό.",
+     "alts": [
+      "Κατά τη γνώμη μου αυτός είναι ο μόνος τρόπος να κρατήσουμε και το κτηνιατρείο και τις επισκέψεις στο βουνό.",
+      "Κατά τη γνώμη μου, αυτός είναι ο μόνος τρόπος για να κρατήσουμε και το κτηνιατρείο και τις επισκέψεις στο βουνό.",
+      "Κατά την άποψή μου, αυτός είναι ο μόνος τρόπος να κρατήσουμε και το κτηνιατρείο και τις επισκέψεις στο βουνό."
+     ]
+    },
+    {
+     "en": "The shepherds need a vet, and the vet needs the shepherds.",
+     "x": "Οι βοσκοί χρειάζονται κτηνίατρο, και ο κτηνίατρος χρειάζεται τους βοσκούς.",
+     "alts": [
+      "Οι βοσκοί χρειάζονται κτηνίατρο και ο κτηνίατρος χρειάζεται τους βοσκούς.",
+      "Οι βοσκοί χρειάζονται έναν κτηνίατρο, και ο κτηνίατρος χρειάζεται τους βοσκούς.",
+      "Οι βοσκοί χρειάζονται κτηνίατρο, και η κτηνίατρος χρειάζεται τους βοσκούς."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-13-b1",
+   "title": "Elpida on the phone",
+   "sents": [
+    {
+     "x": "Δεν θα το πιστέψεις. Σήμερα ήρθαν τα εμβόλια για την Αγριλιά, με πέντε μέρες καθυστέρηση.",
+     "en": "You won't believe it. Today the vaccines for Agrilia came, five days late.",
+     "s": "Ελπίδα"
+    },
+    {
+     "x": "Άνοιξα το κουτί, και ήταν ζεστά. Πάνε όλα στα σκουπίδια.",
+     "en": "I opened the box, and they were warm. They're all going in the bin.",
+     "s": "Ελπίδα"
+    },
+    {
+     "x": "Ο γιατρός περίμενε είκοσι λεπτά στο τηλέφωνο και μετά το έκλεισε.",
+     "en": "The doctor waited twenty minutes on the phone and then hung up.",
+     "s": "Ελπίδα"
+    },
+    {
+     "x": "Η Ρουθ έγραψε μια επιστολή διαμαρτυρίας στα ελληνικά, και εγώ διόρθωσα μόνο δύο ν και ένα κόμμα!",
+     "en": "Ruth wrote a letter of complaint in Greek, and I corrected only two ν's and a comma!",
+     "s": "Ελπίδα"
+    },
+    {
+     "x": "Ο γιατρός λέει ότι φταίει ο προμηθευτής. Εγώ λέω ότι η εταιρεία δεν θα πληρώσει ποτέ.",
+     "en": "The doctor says the supplier is to blame. I say the company will never pay.",
+     "s": "Ελπίδα"
+    },
+    {
+     "x": "Και η Ρουθ λέει ότι έχουμε και οι δύο λίγο δίκιο, και ότι το πιο σημαντικό είναι οι βοσκοί.",
+     "en": "And Ruth says we're both partly right, and that the most important thing is the shepherds.",
+     "s": "Ελπίδα"
+    },
+    {
+     "x": "Μετά ο γιατρός είπε κάτι που δεν το περίμενα: ότι η Αριάδνη έχει δίκιο.",
+     "en": "Then the doctor said something I didn't expect: that Ariadni is right.",
+     "s": "Ελπίδα"
+    },
+    {
+     "x": "Δεν σου λέω τίποτα άλλο. Θα σου πω από κοντά!",
+     "en": "I'm not telling you anything else. I'll tell you in person!",
+     "s": "Ελπίδα"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-13-sc1",
+   "title": "A table that came broken",
+   "brief": "You ordered a table from a furniture shop, and it came this morning broken. You ring the shop to complain. The assistant says εσείς to you, and you say εσείς to her.",
+   "turns": [
+    {
+     "npc": "Έπιπλα Δρακάκη, καλημέρα σας. Πώς μπορώ να σας εξυπηρετήσω;",
+     "npcEn": "Drakakis Furniture, good morning. How can I help you?",
+     "intent": "Say good morning: the table you ordered came this morning, and it is broken (χαλασμένο).",
+     "accept": [
+      "Καλημέρα σας. Το τραπέζι που παρήγγειλα ήρθε σήμερα το πρωί, και είναι χαλασμένο.",
+      "Καλημέρα. Σήμερα το πρωί ήρθε το τραπέζι μου, αλλά ήρθε χαλασμένο.",
+      "Καλημέρα σας. Έκανα μια παραγγελία για ένα τραπέζι, και ήρθε χαλασμένο."
+     ],
+     "require": [
+      {
+       "label": "good morning: καλημέρα",
+       "type": "contains",
+       "any": [
+        "καλημέρα"
+       ]
+      },
+      {
+       "label": "the table: τραπέζι",
+       "type": "contains",
+       "any": [
+        "τραπέζι"
+       ]
+      },
+      {
+       "label": "broken: χαλασμένο",
+       "type": "contains",
+       "any": [
+        "χαλασμένο",
+        "χαλασμένα",
+        "χάλασε",
+        "χαλάσει"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Λυπάμαι πολύ. Μπορείτε να μου πείτε τον αριθμό της παραγγελίας;",
+     "npcEn": "I'm very sorry. Can you tell me the order number?",
+     "intent": "Give the order number: 3317.",
+     "accept": [
+      "Ναι, ο αριθμός είναι 3317.",
+      "Βεβαίως. Είναι το 3317.",
+      "Η παραγγελία μου έχει τον αριθμό 3317."
+     ],
+     "require": [
+      {
+       "label": "the number: 3317",
+       "type": "contains",
+       "any": [
+        "3317",
+        "τρεις χιλιάδες τριακόσια δεκαεφτά",
+        "τρεις χιλιάδες τριακόσια δεκαεπτά"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ναι, τη βλέπω. Όμως το τραπέζι έφυγε από την αποθήκη μας σε πολύ καλή κατάσταση. Μήπως χάλασε όταν το ανεβάσατε στο σπίτι;",
+     "npcEn": "Yes, I can see it. But the table left our warehouse in very good condition. Maybe it got broken when you took it up to your flat?",
+     "intent": "Disagree politely: it was already broken when you opened the box, and the driver saw it too.",
+     "accept": [
+      "Όχι, δεν συμφωνώ. Ήταν χαλασμένο όταν άνοιξα το κουτί, και το είδε και ο οδηγός.",
+      "Λυπάμαι, αλλά όχι. Το τραπέζι ήταν ήδη χαλασμένο μέσα στο κουτί. Το είδε και ο οδηγός σας.",
+      "Δεν νομίζω. Όταν ανοίξαμε το κουτί μπροστά στον οδηγό, ήταν ήδη χαλασμένο."
+     ],
+     "require": [
+      {
+       "label": "disagree: όχι, δεν συμφωνώ, δεν νομίζω",
+       "type": "contains",
+       "any": [
+        "όχι",
+        "δεν",
+        "διαφωνώ"
+       ]
+      },
+      {
+       "label": "the box or the driver: κουτί, οδηγός",
+       "type": "contains",
+       "any": [
+        "κουτί",
+        "οδηγός",
+        "οδηγό",
+        "άνοιξα",
+        "ανοίξαμε"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ο οδηγός το είδε; Δεν μου είπε τίποτα. Έχετε κάποια φωτογραφία;",
+     "npcEn": "The driver saw it? He didn't tell me anything. Do you have a photo?",
+     "intent": "Say yes, you took three photos this morning, and you can send them now.",
+     "accept": [
+      "Ναι, έβγαλα τρεις φωτογραφίες σήμερα το πρωί. Μπορώ να σας τις στείλω τώρα.",
+      "Βεβαίως. Έχω τρεις φωτογραφίες, και θα σας τις στείλω αμέσως.",
+      "Ναι, έχω τρεις φωτογραφίες από σήμερα το πρωί. Να σας τις στείλω;"
+     ],
+     "require": [
+      {
+       "label": "photos: φωτογραφίες",
+       "type": "contains",
+       "any": [
+        "φωτογραφίες",
+        "φωτογραφία"
+       ]
+      },
+      {
+       "label": "send them: στείλω",
+       "type": "contains",
+       "any": [
+        "στείλω",
+        "στέλνω",
+        "στείλουμε",
+        "στείλει"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ωραία, στείλτε τες. Μπορώ να σας κάνω μια έκπτωση δέκα τοις εκατό, αν κρατήσετε το τραπέζι.",
+     "npcEn": "Fine, send them. I can give you a ten per cent discount if you keep the table.",
+     "intent": "Refuse: you paid for a good table, and you want a new one or your money back.",
+     "accept": [
+      "Όχι, ευχαριστώ. Πλήρωσα για ένα καλό τραπέζι. Θέλω ένα καινούργιο ή την επιστροφή των χρημάτων.",
+      "Λυπάμαι, αλλά δεν το θέλω χαλασμένο. Ζητώ ένα καινούργιο τραπέζι ή τα χρήματά μου πίσω.",
+      "Δεν μου φτάνει η έκπτωση. Πλήρωσα για καλό τραπέζι, και θέλω καινούργιο ή την επιστροφή των χρημάτων."
+     ],
+     "require": [
+      {
+       "label": "refuse: όχι, δεν",
+       "type": "contains",
+       "any": [
+        "όχι",
+        "δεν"
+       ]
+      },
+      {
+       "label": "a new one or the money back: καινούργιο, επιστροφή, χρήματα",
+       "type": "contains",
+       "any": [
+        "καινούργιο",
+        "καινούριο",
+        "επιστροφή",
+        "χρήματα",
+        "χρήματά",
+        "λεφτά"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Καταλαβαίνω. Ένα καινούργιο τραπέζι μπορεί να έρθει σε τρεις εβδομάδες.",
+     "npcEn": "I understand. A new table can come in three weeks.",
+     "intent": "Say that three weeks is too long, so you ask for your money back.",
+     "accept": [
+      "Τρεις εβδομάδες είναι πολύς καιρός. Τότε ζητώ την επιστροφή των χρημάτων.",
+      "Είναι πολύ. Προτιμώ την επιστροφή των χρημάτων μου.",
+      "Τρεις εβδομάδες είναι πολλές. Θέλω τα χρήματά μου πίσω, παρακαλώ."
+     ],
+     "require": [
+      {
+       "label": "too long: πολύ, πολλές, πολύς καιρός",
+       "type": "contains",
+       "any": [
+        "πολύ",
+        "πολλές",
+        "πολύς",
+        "πολύς καιρός"
+       ]
+      },
+      {
+       "label": "the money back: επιστροφή, χρήματα",
+       "type": "contains",
+       "any": [
+        "επιστροφή",
+        "χρήματα",
+        "χρήματά",
+        "λεφτά"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Εντάξει. Θα σας επιστρέψουμε τα χρήματα, και θα έρθουμε να πάρουμε το τραπέζι. Πότε είστε στο σπίτι;",
+     "npcEn": "All right. We will refund your money, and we will come and collect the table. When are you at home?",
+     "intent": "Say you are at home every morning until eleven.",
+     "accept": [
+      "Είμαι στο σπίτι κάθε πρωί ως τις έντεκα.",
+      "Κάθε πρωί, μέχρι τις έντεκα.",
+      "Είμαι σπίτι όλα τα πρωινά μέχρι τις 11."
+     ],
+     "require": [
+      {
+       "label": "mornings: πρωί",
+       "type": "contains",
+       "any": [
+        "πρωί",
+        "πρωινά"
+       ]
+      },
+      {
+       "label": "until eleven: έντεκα",
+       "type": "contains",
+       "any": [
+        "έντεκα",
+        "11"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Τέλεια. Θα σας πάρει τηλέφωνο ο οδηγός. Και ζητώ συγγνώμη για την ταλαιπωρία.",
+     "npcEn": "Perfect. The driver will ring you. And I apologise for the inconvenience.",
+     "intent": "Thank her and say goodbye (polite).",
+     "accept": [
+      "Σας ευχαριστώ πολύ. Καλή σας μέρα.",
+      "Ευχαριστώ. Γεια σας.",
+      "Ευχαριστώ για τη βοήθεια. Καλή συνέχεια."
+     ],
+     "require": [
+      {
+       "label": "thanks: ευχαριστώ",
+       "type": "contains",
+       "any": [
+        "ευχαριστώ"
+       ]
+      },
+      {
+       "label": "polite, not σε ευχαριστώ",
+       "type": "none",
+       "pattern": "σε ευχαριστώ|σ' ευχαριστώ|γεια σου",
+       "flags": "i"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-13-k1",
+   "title": "Complaints and opinions",
+   "brief": "The examiner asks about you in εσείς: answer the first three questions in two or three sentences each. Then describe the photo in about fifteen sentences, saying how each person feels and why. Then the role card, both sides. Last, tell this part of the story and say what you think of Ruth's plan.",
+   "prompts": [
+    {
+     "x": "Κάνατε ποτέ παράπονο σε ένα μαγαζί ή σε μια εταιρεία; Τι έγινε;",
+     "en": "Have you ever complained to a shop or a company? What happened?",
+     "hints": [
+      "Πέρσι αγόρασα ...",
+      "Ήταν χαλασμένο ...",
+      "Έγραψα, πήρα τηλέφωνο ...",
+      "Στο τέλος ..."
+     ],
+     "model": [
+      {
+       "x": "Ναι, πέρσι αγόρασα ένα κινητό από ένα μεγάλο μαγαζί, και μετά από μία εβδομάδα χάλασε.",
+       "en": "Yes, last year I bought a mobile from a big shop, and after a week it broke."
+      },
+      {
+       "x": "Πήγα πίσω στο μαγαζί και έκανα παράπονο.",
+       "en": "I went back to the shop and complained."
+      },
+      {
+       "x": "Στην αρχή ο υπάλληλος δεν ήθελε να το αλλάξει, αλλά στο τέλος μου έδωσε ένα καινούργιο.",
+       "en": "At first the assistant didn't want to change it, but in the end he gave me a new one."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Όχι, ποτέ. Όταν κάτι πάει στραβά, συνήθως δεν λέω τίποτα, και μετά γκρινιάζω στους φίλους μου.",
+       "en": "No, never. When something goes wrong, I usually say nothing, and then I moan to my friends."
+      }
+     ]
+    },
+    {
+     "x": "Είναι καλύτερα να γράφει κανείς ή να τηλεφωνεί όταν έχει παράπονο; Γιατί;",
+     "en": "Is it better to write or to phone when you have a complaint? Why?",
+     "hints": [
+      "Κατά τη γνώμη μου, ...",
+      "Θεωρώ ότι ...",
+      "γιατί ...",
+      "Ναι μεν, αλλά ..."
+     ],
+     "model": [
+      {
+       "x": "Κατά τη γνώμη μου, είναι καλύτερα να γράφει κανείς.",
+       "en": "In my opinion, it's better to write."
+      },
+      {
+       "x": "Ένα γράμμα μένει, ενώ ένα τηλεφώνημα το ξεχνάνε.",
+       "en": "A letter stays, while a phone call is forgotten."
+      },
+      {
+       "x": "Ναι μεν το τηλέφωνο είναι πιο γρήγορο, αλλά συχνά περιμένεις πολλή ώρα στη γραμμή.",
+       "en": "Yes, the phone is quicker, but you often wait a long time on the line."
+      }
+     ]
+    },
+    {
+     "x": "Τι κάνετε όταν ένα δέμα σας αργεί;",
+     "en": "What do you do when a parcel of yours is late?",
+     "hints": [
+      "Πρώτα ...",
+      "Μετά ...",
+      "Αν αργήσει πολύ, ..."
+     ],
+     "model": [
+      {
+       "x": "Πρώτα κοιτάζω στο ίντερνετ πού βρίσκεται το δέμα.",
+       "en": "First I look on the internet to see where the parcel is."
+      },
+      {
+       "x": "Αν αργήσει πολύ, στέλνω ένα μήνυμα ή γράφω ένα σύντομο γράμμα.",
+       "en": "If it's very late, I send a message or write a short letter."
+      }
+     ]
+    },
+    {
+     "x": "Κοιτάξτε τη φωτογραφία. Τι βλέπετε; Πώς αισθάνονται οι άνθρωποι και γιατί;",
+     "en": "Look at the photo: in a small office, a woman is opening a box full of melted ice packs; an older man is on the phone and looks angry; a nurse is writing a letter at a desk. Describe it in about fifteen sentences, and say how each person feels and why.",
+     "hints": [
+      "Η φωτογραφία δείχνει ...",
+      "Μια γυναίκα ανοίγει ...",
+      "Ένας ηλικιωμένος κύριος μιλάει στο τηλέφωνο ...",
+      "Μια νοσηλεύτρια γράφει ...",
+      "Νομίζω ότι ... γιατί ...",
+      "Έχω την εντύπωση ότι ..."
+     ],
+     "model": [
+      {
+       "x": "Η φωτογραφία δείχνει ένα μικρό γραφείο, ίσως σε ένα κτηνιατρείο.",
+       "en": "The photo shows a small office, maybe at a vet's practice."
+      },
+      {
+       "x": "Στο τραπέζι υπάρχει ένα ανοιχτό κουτί.",
+       "en": "On the table there is an open box."
+      },
+      {
+       "x": "Μια γυναίκα βγάζει από το κουτί παγοκύστες, αλλά ο πάγος είναι πια νερό.",
+       "en": "A woman is taking cold packs out of the box, but the ice is water now."
+      },
+      {
+       "x": "Φαίνεται στενοχωρημένη, γιατί ίσως μέσα στο κουτί υπήρχαν φάρμακα.",
+       "en": "She looks upset, because maybe there were medicines in the box."
+      },
+      {
+       "x": "Έχω την εντύπωση ότι το δέμα ήρθε πολύ αργά.",
+       "en": "I have the impression that the parcel came very late."
+      },
+      {
+       "x": "Δίπλα της ένας ηλικιωμένος κύριος μιλάει στο τηλέφωνο.",
+       "en": "Next to her an older man is talking on the phone."
+      },
+      {
+       "x": "Είναι θυμωμένος και μιλάει δυνατά.",
+       "en": "He is angry and is talking loudly."
+      },
+      {
+       "x": "Νομίζω ότι μιλάει με την εταιρεία, ή ότι περιμένει στη γραμμή πολλή ώρα.",
+       "en": "I think he's talking to the company, or that he's been waiting on the line a long time."
+      },
+      {
+       "x": "Ίσως είναι ο ιδιοκτήτης του γραφείου.",
+       "en": "Maybe he is the owner of the office."
+      },
+      {
+       "x": "Πίσω τους, σε ένα γραφείο, μια νοσηλεύτρια γράφει ένα γράμμα.",
+       "en": "Behind them, at a desk, a nurse is writing a letter."
+      },
+      {
+       "x": "Αυτή φαίνεται πιο ήρεμη από τους άλλους δύο.",
+       "en": "She looks calmer than the other two."
+      },
+      {
+       "x": "Νομίζω ότι γράφει μια επιστολή διαμαρτυρίας.",
+       "en": "I think she is writing a letter of complaint."
+      },
+      {
+       "x": "Ίσως σκέφτεται ότι ένα γράμμα είναι καλύτερο από ένα τηλεφώνημα.",
+       "en": "Maybe she thinks that a letter is better than a phone call."
+      },
+      {
+       "x": "Κατά τη γνώμη μου, και οι τρεις είναι κουρασμένοι, γιατί η μέρα δεν πήγε καλά.",
+       "en": "In my opinion, all three are tired, because the day didn't go well."
+      },
+      {
+       "x": "Πιστεύω όμως ότι στο τέλος θα βρουν μια λύση.",
+       "en": "But I believe that in the end they will find a solution."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Role card, A: a hotel has charged you for a night you cancelled a week before. Ring the manager (polite), argue with reasons, and ask for your money back.",
+     "hints": [
+      "Καλημέρα σας, σας τηλεφωνώ για ...",
+      "Ακύρωσα την κράτηση ...",
+      "Πρώτον, ... Δεύτερον, ...",
+      "Ζητώ την επιστροφή ..."
+     ],
+     "model": [
+      {
+       "x": "Καλημέρα σας. Σας τηλεφωνώ για έναν λογαριασμό από το ξενοδοχείο σας.",
+       "en": "Good morning. I'm ringing about a bill from your hotel."
+      },
+      {
+       "x": "Ακύρωσα την κράτηση για μία νύχτα μία εβδομάδα πριν, αλλά μου πήρατε τα χρήματα για αυτή τη νύχτα.",
+       "en": "I cancelled the booking for one night a week before, but you took the money for that night."
+      },
+      {
+       "x": "Πρώτον, ακύρωσα μία εβδομάδα πριν, όχι την τελευταία μέρα. Δεύτερον, έχω το μήνυμα που μου στείλατε, και δεν λέει τίποτα για πληρωμή.",
+       "en": "Firstly, I cancelled a week before, not on the last day. Secondly, I have the message you sent me, and it says nothing about payment."
+      },
+      {
+       "x": "Γι' αυτό ζητώ την επιστροφή των χρημάτων.",
+       "en": "That's why I ask for my money back."
+      }
+     ]
+    },
+    {
+     "x": "Ακύρωσα την κράτηση μία εβδομάδα πριν, αλλά μου πήρατε τα χρήματα. Ζητώ την επιστροφή τους.",
+     "s": "Υπάλληλος",
+     "en": "Now you are B, the manager. A says: I cancelled the booking a week before, but you took the money. I ask for it back. Say that the rules are the rules, then offer another way: a free night another time.",
+     "hints": [
+      "Λυπάμαι, αλλά οι κανόνες μας ...",
+      "Δεν μπορώ να ...",
+      "Μπορώ όμως να σας προσφέρω ...",
+      "Τι λέτε;"
+     ],
+     "model": [
+      {
+       "x": "Λυπάμαι πολύ, αλλά οι κανόνες μας λένε ότι πρέπει να ακυρώσει κανείς δέκα μέρες πριν.",
+       "en": "I'm very sorry, but our rules say that you must cancel ten days before."
+      },
+      {
+       "x": "Γι' αυτό δεν μπορώ να σας επιστρέψω τα χρήματα.",
+       "en": "So I can't refund your money."
+      },
+      {
+       "x": "Μπορώ όμως να σας προσφέρω μια δωρεάν νύχτα, όταν θέλετε, μέσα στον χρόνο.",
+       "en": "But I can offer you a free night, when you like, within the year."
+      },
+      {
+       "x": "Τι λέτε; Έχετε αντίρρηση;",
+       "en": "What do you say? Do you object?"
+      }
+     ]
+    },
+    {
+     "x": "Πείτε μας τι έγινε σε αυτό το κομμάτι της ιστορίας. Τι πιστεύετε για την ιδέα της Ρουθ;",
+     "en": "Tell us what happened in this part of the story. What do you think of Ruth's idea?",
+     "hints": [
+      "Τα εμβόλια ήρθαν ...",
+      "Ο Μανούσος περίμενε ...",
+      "Η Ρουθ έγραψε ...",
+      "Το βράδυ ...",
+      "Κατά τη γνώμη μου, η ιδέα της ..."
+     ],
+     "model": [
+      {
+       "x": "Τα εμβόλια για τα κοπάδια της Αγριλιάς ήρθαν από την Αθήνα με πέντε μέρες καθυστέρηση, και ήταν ζεστά.",
+       "en": "The vaccines for Agrilia's flocks came from Athens five days late, and they were warm."
+      },
+      {
+       "x": "Ο Μανούσος πήρε τηλέφωνο την εταιρεία, αλλά περίμενε είκοσι λεπτά στη γραμμή και το έκλεισε.",
+       "en": "Manousos rang the company, but he waited twenty minutes on the line and hung up."
+      },
+      {
+       "x": "Η Ρουθ έγραψε μια επιστολή διαμαρτυρίας στα ελληνικά, και η Ελπίδα διόρθωσε τα τελικά ν.",
+       "en": "Ruth wrote a letter of complaint in Greek, and Elpida corrected the final ν's."
+      },
+      {
+       "x": "Το βράδυ συζήτησαν ποιος φταίει: η εταιρεία ή ο προμηθευτής.",
+       "en": "In the evening they discussed who was to blame: the company or the supplier."
+      },
+      {
+       "x": "Μετά ο Μανούσος είπε ότι η κόρη του έχει δίκιο, και ρώτησε τη Ρουθ τι θα έκανε εκείνη.",
+       "en": "Then Manousos said that his daughter was right, and asked Ruth what she would do."
+      },
+      {
+       "x": "Η Ρουθ είπε την ιδέα της: μια κλινική σε ένα βαν, για τα χωριά του βουνού.",
+       "en": "Ruth told him her idea: a clinic in a van, for the mountain villages."
+      },
+      {
+       "x": "Κατά τη γνώμη μου, η ιδέα της είναι πολύ λογική, γιατί οι βοσκοί χρειάζονται γιατρό.",
+       "en": "In my opinion, her idea is very reasonable, because the shepherds need a doctor."
+      },
+      {
+       "x": "Ναι μεν ένα βαν κοστίζει ακριβά, αλλά αν πληρώνουν και οι συνεταιρισμοί, μπορεί να γίνει.",
+       "en": "Yes, a van costs a lot, but if the cooperatives pay too, it can be done."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-13-w1",
+   "title": "A delivery gone wrong",
+   "prompt": "Exam task B. Write a formal letter of complaint of about 150 words (εσείς) to a company: a delivery came late and damaged. Say what you ordered and when, what happened, why it is unacceptable, and what you ask for. Write in Greek.",
+   "minWords": 130,
+   "maxWords": 190,
+   "plan": [
+    "Αξιότιμοι κύριοι, and why you write (Σας γράφω για να διαμαρτυρηθώ για ...)",
+    "What you ordered and when (Στις ... έκανα μια παραγγελία)",
+    "What happened: how late, what damage",
+    "Why it is unacceptable: Πρώτον, ... Δεύτερον, ... Επιπλέον, ...",
+    "What you ask: αποζημίωση, την επιστροφή των χρημάτων",
+    "Περιμένω την απάντησή σας ..., Με εκτίμηση, and your name"
+   ],
+   "checks": [
+    {
+     "label": "at least 130 words",
+     "type": "minWords",
+     "n": 130
+    },
+    {
+     "label": "a formal opening: Αξιότιμοι κύριοι, Αξιότιμε κύριε",
+     "type": "contains",
+     "any": [
+      "Αξιότιμοι",
+      "Αξιότιμε",
+      "Αξιότιμη"
+     ]
+    },
+    {
+     "label": "why you write: διαμαρτυρηθώ",
+     "type": "contains",
+     "any": [
+      "διαμαρτυρηθώ",
+      "διαμαρτυρία",
+      "διαμαρτυρίας"
+     ]
+    },
+    {
+     "label": "a date: στις + a month",
+     "type": "contains",
+     "any": [
+      "Ιανουαρίου",
+      "Φεβρουαρίου",
+      "Μαρτίου",
+      "Απριλίου",
+      "Μαΐου",
+      "Ιουνίου",
+      "Ιουλίου",
+      "Αυγούστου",
+      "Σεπτεμβρίου",
+      "Οκτωβρίου",
+      "Νοεμβρίου",
+      "Δεκεμβρίου"
+     ]
+    },
+    {
+     "label": "reasons: Πρώτον, Δεύτερον, Επιπλέον",
+     "type": "contains",
+     "any": [
+      "Πρώτον",
+      "Δεύτερον",
+      "Επιπλέον"
+     ]
+    },
+    {
+     "label": "what you ask: αποζημίωση, επιστροφή",
+     "type": "contains",
+     "any": [
+      "αποζημίωση",
+      "επιστροφή"
+     ]
+    },
+    {
+     "label": "a formal closing: Με εκτίμηση",
+     "type": "contains",
+     "any": [
+      "Με εκτίμηση"
+     ]
+    }
+   ],
+   "model": "Αξιότιμοι κύριοι, σας γράφω για να διαμαρτυρηθώ για την παραγγελία μου με αριθμό 4096. Στις 10 Νοεμβρίου έκανα μια παραγγελία για μια μηχανή του καφέ από το μαγαζί σας στο ίντερνετ και πλήρωσα 180 ευρώ με κάρτα. Μου υποσχεθήκατε ότι το δέμα θα φτάσει σε τρεις μέρες. Το δέμα έφτασε στις 24 Νοεμβρίου, με δέκα μέρες καθυστέρηση. Όταν άνοιξα το κουτί, η μηχανή ήταν χαλασμένη και δεν δούλευε. Θεωρώ ότι αυτό είναι απαράδεκτο. Πρώτον, δεν τηρήσατε την προθεσμία που μου δώσατε. Δεύτερον, κανείς δεν με ενημέρωσε για την καθυστέρηση, και κανείς δεν απάντησε στα δύο μηνύματά μου. Επιπλέον, η μηχανή ήταν δώρο για τη γιορτή της μητέρας μου, και η ταλαιπωρία ήταν μεγάλη. Η ευθύνη για τη ζημιά είναι δική σας. Γι' αυτό ζητώ την επιστροφή των χρημάτων ή μια καινούργια μηχανή μέσα σε μία εβδομάδα. Σας στέλνω μαζί φωτογραφίες από τη ζημιά και την απόδειξη. Περιμένω την απάντησή σας το συντομότερο δυνατόν. Με εκτίμηση, Νίκος Παπαδάκης"
+  },
+  {
+   "id": "b1-13-w2",
+   "title": "Small shops and big chains",
+   "prompt": "Exam task A. Write a forum post of about 150 words for a website about your town (εσείς, to the readers): can small shops survive next to big chains? Give your opinion, two reasons and one example. Write in Greek.",
+   "minWords": 130,
+   "maxWords": 190,
+   "plan": [
+    "A greeting to the readers (Γεια σας, φίλοι)",
+    "Your opinion (Κατά τη γνώμη μου, Θεωρώ ότι, Έχω την εντύπωση ότι)",
+    "First reason (Πρώτον, γιατί ...)",
+    "Second reason (Δεύτερον, Επιπλέον ...)",
+    "One example (Για παράδειγμα, στη γειτονιά μου ...)",
+    "Half agree with the other side (Ναι μεν, αλλά ...), and ask the readers (Εσείς τι λέτε;)"
+   ],
+   "checks": [
+    {
+     "label": "at least 130 words",
+     "type": "minWords",
+     "n": 130
+    },
+    {
+     "label": "your opinion: κατά τη γνώμη μου, θεωρώ, νομίζω",
+     "type": "contains",
+     "any": [
+      "κατά τη γνώμη μου",
+      "Κατά τη γνώμη μου",
+      "Κατά την άποψή μου",
+      "θεωρώ",
+      "Θεωρώ",
+      "νομίζω",
+      "Νομίζω",
+      "Έχω την εντύπωση",
+      "έχω την εντύπωση"
+     ]
+    },
+    {
+     "label": "reasons: πρώτον, δεύτερον, επιπλέον, γιατί",
+     "type": "contains",
+     "any": [
+      "Πρώτον",
+      "Δεύτερον",
+      "Επιπλέον",
+      "γιατί",
+      "επειδή"
+     ]
+    },
+    {
+     "label": "an example: για παράδειγμα",
+     "type": "contains",
+     "any": [
+      "για παράδειγμα",
+      "Για παράδειγμα"
+     ]
+    },
+    {
+     "label": "the chains: αλυσίδες, σούπερ μάρκετ",
+     "type": "contains",
+     "any": [
+      "αλυσίδα",
+      "αλυσίδες",
+      "αλυσίδων",
+      "σούπερ μάρκετ"
+     ]
+    },
+    {
+     "label": "a question to the readers",
+     "type": "question"
+    }
+   ],
+   "model": "Γεια σας, φίλοι. Διάβασα εδώ ότι τα μικρά μαγαζιά της πόλης μας θα κλείσουν όλα σε λίγα χρόνια, γιατί δεν μπορούν να ζήσουν δίπλα στις μεγάλες αλυσίδες. Εγώ διαφωνώ. Κατά τη γνώμη μου, τα μικρά μαγαζιά μπορούν να μείνουν ανοιχτά, αν δώσουν στους πελάτες κάτι που οι αλυσίδες δεν δίνουν. Πρώτον, στο μικρό μαγαζί σε ξέρουν με το όνομά σου και σε βοηθάνε να βρεις αυτό που χρειάζεσαι. Δεύτερον, πολλά μικρά μαγαζιά έχουν πράγματα που δεν τα βρίσκεις στις αλυσίδες. Για παράδειγμα, στη γειτονιά μου υπάρχει ένα μικρό παλιό μαγαζί με τυριά. Οι τιμές του είναι λίγο πιο ακριβές, αλλά έχει το καλύτερο τυρί της πόλης, και ο ιδιοκτήτης ξέρει τι ψωνίζει κάθε γιαγιά του δρόμου. Ναι μεν οι αλυσίδες είναι πιο φτηνές και ανοίγουν και την Κυριακή, αλλά δεν θεωρώ ότι η τιμή είναι το μόνο που μετράει. Αν ψωνίζουμε και από τα μικρά μαγαζιά, θα μείνουν ζωντανά. Εσείς τι λέτε; Πού ψωνίζετε;"
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "lesson": "b1-13-l1",
+   "q": "Θα ήθελα να ___ για την ταλαιπωρία.",
+   "en": "I wish to complain about the inconvenience.",
+   "options": [
+    "διαμαρτυρηθώ",
+    "διαμαρτύρομαι",
+    "διαμαρτυρήθηκα"
+   ],
+   "answer": 0,
+   "why": "One letter, one act: να διαμαρτυρηθώ."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-13-l1",
+   "q": "Η εταιρεία λέει ότι η ευθύνη δεν είναι ___ της.",
+   "x": "δική",
+   "en": "The company says that the responsibility is not theirs.",
+   "why": "Theirs, its own: δική της."
+  },
+  {
+   "kind": "type",
+   "lesson": "b1-13-l1",
+   "en": "We ask for compensation for the damage.",
+   "x": "Ζητάμε αποζημίωση για τη ζημιά.",
+   "alts": [
+    "Ζητούμε αποζημίωση για τη ζημιά.",
+    "Ζητάμε αποζημίωση για τη ζημία.",
+    "Ζητούμε αποζημίωση για τη ζημία."
+   ]
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-13-l1",
+   "x": "Όταν ανοίξαμε το κουτί, τα εμβόλια ήταν χαλασμένα.",
+   "q": "What was wrong with the vaccines?",
+   "options": [
+    "They were the wrong ones.",
+    "They had gone off.",
+    "There were too few."
+   ],
+   "answer": 1,
+   "why": "χαλασμένος = spoilt, gone off."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b1-13-l1",
+   "bad": "Ζητάμε για καινούργια εμβόλια.",
+   "x": "Ζητάμε καινούργια εμβόλια.",
+   "alts": [
+    "Ζητούμε καινούργια εμβόλια."
+   ],
+   "en": "We are asking for new vaccines.",
+   "why": "ζητώ takes the thing directly, with no για."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-13-l1",
+   "q": "Μια καλή εταιρεία ___ πάντα τις προθεσμίες της. (τηρώ)",
+   "x": "τηρεί",
+   "en": "A good company always keeps to its deadlines.",
+   "why": "τηρώ, τηρεί."
+  },
+  {
+   "kind": "order",
+   "lesson": "b1-13-l1",
+   "en": "This is unacceptable for our clients.",
+   "x": "Αυτό είναι απαράδεκτο για τους πελάτες μας."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-13-l2",
+   "x": "Ναι μεν είναι φτηνό, αλλά δεν είναι καλό.",
+   "q": "What does the speaker think?",
+   "options": [
+    "It is cheap and good.",
+    "It is neither cheap nor good.",
+    "It is cheap but not good."
+   ],
+   "answer": 2,
+   "why": "Ναι μεν ..., αλλά = yes, ... but."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-13-l2",
+   "q": "Συμφωνώ ___ την Ελπίδα.",
+   "x": "με",
+   "en": "I agree with Elpida.",
+   "why": "συμφωνώ με + acc."
+  },
+  {
+   "kind": "type",
+   "lesson": "b1-13-l2",
+   "en": "I consider the idea reasonable.",
+   "x": "Θεωρώ την ιδέα λογική.",
+   "alts": [
+    "Θεωρώ ότι η ιδέα είναι λογική.",
+    "Θεωρώ πως η ιδέα είναι λογική."
+   ]
+  },
+  {
+   "kind": "fix",
+   "lesson": "b1-13-l2",
+   "bad": "Κατά τη γνώμη μου ότι η ιδέα της Ρουθ είναι καλή.",
+   "x": "Κατά τη γνώμη μου, η ιδέα της Ρουθ είναι καλή.",
+   "alts": [
+    "Κατά τη γνώμη μου η ιδέα της Ρουθ είναι καλή.",
+    "Νομίζω ότι η ιδέα της Ρουθ είναι καλή."
+   ],
+   "en": "In my opinion, Ruth's idea is good.",
+   "why": "No ότι after κατά τη γνώμη μου."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-13-l2",
+   "q": "You ask an older neighbour if she minds you closing the door.",
+   "options": [
+    "Έχεις αντίρρηση αν κλείσω την πόρτα;",
+    "Έχετε αντίρρηση αν κλείσω την πόρτα;",
+    "Έχετε αντίρρηση να κλείσετε την πόρτα;"
+   ],
+   "answer": 1,
+   "why": "Polite: έχετε; and you close it: αν κλείσω."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-13-l2",
+   "q": "Δεν είναι εκατό χιλιόμετρα, είναι πενήντα. Αυτό είναι ___!",
+   "x": "υπερβολή",
+   "en": "It isn't a hundred kilometres, it's fifty. That's an exaggeration!",
+   "why": "η υπερβολή = exaggeration."
+  },
+  {
+   "kind": "order",
+   "lesson": "b1-13-l2",
+   "en": "In my opinion, Elpida is right.",
+   "x": "Κατά τη γνώμη μου, η Ελπίδα έχει δίκιο."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-13-l3",
+   "q": "___ Παρασκευή θα έρθει το δέμα.",
+   "en": "The parcel will come on Friday.",
+   "options": [
+    "Την",
+    "Τη"
+   ],
+   "answer": 0,
+   "why": "π keeps the ν: την Παρασκευή."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-13-l3",
+   "q": "___ ξεχάσεις τα κλειδιά!",
+   "en": "Don't forget the keys!",
+   "options": [
+    "Μη",
+    "Μην"
+   ],
+   "answer": 1,
+   "why": "ξ keeps the ν: μην ξεχάσεις."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-13-l3",
+   "q": "Θα πάμε ___ Σούδα με το αυτοκίνητο. (στη, στην)",
+   "x": "στη",
+   "en": "We'll go to Souda by car.",
+   "why": "σ drops the ν: στη Σούδα."
+  },
+  {
+   "kind": "choose",
+   "lesson": "b1-13-l3",
+   "q": "Where can τράπεζα be split at the end of a line?",
+   "options": [
+    "τρά-πε-ζα",
+    "τράπ-ε-ζα",
+    "τράπε-ζ-α"
+   ],
+   "answer": 0,
+   "why": "One consonant goes with the next vowel: τρά-πε-ζα."
+  },
+  {
+   "kind": "type",
+   "lesson": "b1-13-l3",
+   "en": "Write your name in capital letters. (polite)",
+   "x": "Γράψτε το όνομά σας με κεφαλαία.",
+   "alts": [
+    "Γράψτε το όνομά σας με κεφαλαία γράμματα."
+   ]
+  },
+  {
+   "kind": "fix",
+   "lesson": "b1-13-l3",
+   "bad": "Ο τελευταίος παράγραφος της επιστολής σας είναι πολύ καλός.",
+   "x": "Η τελευταία παράγραφος της επιστολής σας είναι πολύ καλή.",
+   "en": "The last paragraph of your letter is very good.",
+   "why": "η παράγραφος is feminine."
+  },
+  {
+   "kind": "fix",
+   "lesson": "b1-13-l3",
+   "bad": "Η Ελπίδα πήρε τηλέφωνο το προμηθευτή.",
+   "x": "Η Ελπίδα πήρε τηλέφωνο τον προμηθευτή.",
+   "en": "Elpida rang the supplier.",
+   "why": "τον always keeps its ν."
+  },
+  {
+   "kind": "gap",
+   "lesson": "b1-13-l3",
+   "q": "Η φωτιά έφτασε ως την άκρη του ___. (το δάσος)",
+   "x": "δάσους",
+   "en": "The fire reached the edge of the forest.",
+   "why": "το δάσος, του δάσους."
+  }
+ ]
+}

@@ -272,3 +272,237 @@ Appended by writers and second readers: unit, part, question.
 ## A2 band reader
 - a2-16 story: «Μέσα Αυγούστου.» (was «Αρχές Αυγούστου.», changed so Despoina arrives just before the 15th); not attested in our sources; «Στα μέσα Αυγούστου» is the alternative.
 - a2-17 l2: the new block on sounds across words: π τ κ after a final ν said as μπ ντ γκ (τον πατέρα tom batéra, την πόλη tim bóli, τον καφέ ton gafé), and the yes or no question going up at the end (Θα έρθεις;). Confirm the sound lines and that "goes up at the end" is a fair simplification.
+
+## B1 band reader
+- b1-18 hear, the talk at a table (Stratos, Ariadni, Ruth), added as the paper's second listening task: «Ωραία τα είπε ο Μιχάλης. Εγώ όμως θα το πω καθαρά», «έφυγα από την Κρήτη στα δεκαοχτώ μου, για σπουδές», «τι αφήνεις πίσω σου», «ποιος θα κρατάει ανοιχτά τα καφενεία», «θα σου κρατάω την καλύτερη καρέκλα», «ας πιούμε και στην υγειά της γιατρού μας». Natural?
+- b1-18 l1 box gap (Ariadni to Katerina, 7 gaps from 13 words): check no second box word fits a gap (έμαθα / έμαθες, γράφεις / γράψεις are meant as wrong); «Καλές σπουδές και καλή αντάμωση!».
+- η ζημία (b1-09, a loss of money) and η ζημιά (b1-13, damage) are taught as two headwords, with a rule in b1-13 that tells them apart. Is the split how a Greek teacher would put it, or is it one word in two spellings?
+
+## b1-01
+- l3, story, translation, test: «Το πλοίο έδεσε στη Σούδα» for docked (outline doubt; usual in news, not in our sources).
+- l1: βρόμικος written first (Greek Wiktionary calls βρώμικος a dated spelling; the phone data and the outline have βρώμικος, accepted in alts). Confirm the Triantafyllidis form.
+- l1: «Έλεα», «τρώαμε» taught as wrong (unattested, as expected); confirm learners' analogy forms only, not dialect forms a native would defend.
+- l3: «του καπετανίου» taught as wrong beside «του καπετάνιου»; «Έχει φουρτούνα» for the sea is rough; «μια θέση κατάστρωμα»; «Η αποβίβαση γίνεται από το γκαράζ».
+- l2: «Δεν μπόρεσα να κοιμηθώ» and «Δεν μπορούσα να κοιμηθώ» both given for one night; «Γνώριζα τον Μιχάλη από παλιά».
+- story: «μύριζαν στάβλο»; «ακούμπησε το κεφάλι της στα κάγκελα»; «Ορίστε, ένας για σας»; «Ο γιατρός σε περιμένει. Δεν ξέρω για πόσο.» (Elpida εσύ from the first meeting, cast rule).
+- hear: «Και γίνατε!» (and you did become one); «ο καφές ήταν χάλια»; «Ήξερε κάθε ζώο του χωριού με το όνομά του»; «Καλή αρχή!» for good luck with the new start.
+- t1: «Σκύλοι και γάτες ταξιδεύουν σε ειδικό χώρο»; «Στην επιβίβαση θα σας ζητήσουν ταυτότητα ή διαβατήριο».
+- t2: «έμειναν σε μας» for stayed with us; «Στα δεκαπέντε μου πήγα σχολείο στη στεριά».
+
+## b1-03
+- l1: the passive aorist table: ανοίχτηκε and αλλάχτηκε as the -ξα examples (where the intransitive άνοιξε, άλλαξε is usual, is the passive natural?); κλέφτηκε given as the spoken form beside κλάπηκε; «Κόπηκα στο χέρι» for I cut my hand; «η διάσωση κράτησε τρεις ώρες».
+- l1, fix and Watch out: «Ο σκύλος έχασε» taught as wrong for the dog got lost; χάνθηκε, βρήκηκε, κόβεται as distractors.
+- l2: «Να μη χαθείς!» (don't get lost); «Δίνεται αμοιβή» (unattested in our sources) and «Αμοιβή στον ευρόντα» for reading; η πινακίδα as a sign (the outline also says notice board; the lesson says ο πίνακας ανακοινώσεων for that).
+- l3: «κάνω δήλωση απώλειας», «κάνω καταγγελία για κλοπή»; «Μου κλάπηκε το πορτοφόλι» as written style.
+- story: τσοπανόσκυλο for sheepdog; «έκανε τρία ράμματα» for put in three stitches; «μούσκεμα από τη βροχή»; «σήκωσε τους ώμους»; «τα κινητά δεν πιάνουν»; «Αγριλιά Χανίων» on a chip record; «οι γιατροί των ζώων» (outline line).
+- t1: «Χάθηκε κυνηγόσκυλο», «τρώει για δύο», «η δημοτική αγορά» for the covered market; t2: «είκοσι με τριάντα δηλώσεις», «μικρό σαν ένα σπυρί ρύζι»; the law line (a dog with an owner must be chipped) is kept general: confirm it is true as stated.
+- hear and story: the officer's «Γιατί ενδιαφέρεται τόσο μια ξένη για ένα κρητικό σκυλί;» said to Ruth's face in the third person: does it ring true as dry police humour?
+
+## b1-05
+- l3, story, test: «Τον Ιούνιο δίνει πανελλαδικές» written with no article; «δίνει τις πανελλαδικές» accepted. Both natural?
+- story: «Θέλω να περάσω στην Κτηνιατρική» (capital for the school) and «μια από τις πιο δύσκολες σχολές».
+- l2: «μεγαλύτερός μου», «ψηλότερά του», «μεγαλύτεροί μου» taught beside «μεγαλύτερος από μένα»: are the weak pronoun forms usual in speech, or mostly written?
+- l1: «απλούστερος» taught as a word with «πιο απλός» called more usual: right?
+- l2: συγκρίνω given with the aorist σύγκρινα (outline; English Wiktionary lists συνέκρινα first, an inner augment B1 does not write). Confirm σύγκρινα.
+- hear: «Μέρα παρά μέρα!» as Ruth's joke for "it rains every other day".
+- t2: «τους λέμε με το μικρό τους όνομα» for calling teachers by their first names.
+- back: «Μόνο στο βουνό κάνει κρύο σαν στο σπίτι.» (σαν + σε for "like at home").
+- test: «Ήταν πιο ζεστά από ό,τι νόμιζα.» (ζεστά as the adverb after ήταν).
+- l1, l2: «Είναι σχεδόν δύο χιλιάδες μέτρα» and «Το βουνό έχει ύψος περίπου δύο χιλιάδες μέτρα» for a height.
+- t1 figures (rounded, from climate tables): Chania about 12 °C in January, 27 in August, about 60 rain days, almost 3,000 hours of sun; Edinburgh about 4 and 15, about 120 rain days, about 1,500 hours; Greek primary lessons 8:00 to about 13:00, summer holidays almost three months; Scottish school from four or five, August to late June, 9:00 to about 15:00, holidays about six weeks.
+
+## b1-02
+- l3, test: «Έδωσε την παραίτησή του» for "handed in his resignation" (the outline had «Έκανε παραίτηση»; not written). «κάνω προσλήψεις» for "take people on". «Έχω δικαίωμα σε άδεια, σε ασφάλιση».
+- l1: «Του κάναμε ακτινογραφία», «του βάλαμε ορό», test «Βάλαμε ορό στον σκύλο»; «κάνω εμβόλιο» for "have a vaccination"; «Πρέπει να εμβολιάζετε τον σκύλο σας τακτικά» said to an owner.
+- l2: continuous imperatives as rules: «Στο χειρουργείο βάζε πάντα μάσκα», «Με τους πελάτες μίλα πάντα ήρεμα», «Τάιζε τη γάτα», «Άλλαζε το νερό της»; «Πρόσεχε!» taught as a continuous imperative of προσέχω (the outline's example να προσέχεις was not an -ομαι verb).
+- l3: «Δουλεύω με πλήρη απασχόληση» (also «σε πλήρη απασχόληση»?).
+- story: «Δύο μήνες δοκιμαστική περίοδος, πλήρης απασχόληση, ...» as a list read from a contract; «Μπορείτε να έρθετε στο χωριό να τη δείτε;» (the outline's ανεβαίνω avoided: να ανέβετε or να ανεβείτε).
+- t1: the split hours 8:00 to 14:00 and 17:00 to 19:00 for a vet's practice in Chania; «Ζητείται εμπειρία από άλλη συγκομιδή», «ημερομίσθιο» for olive pickers.
+- t2: the two bonuses stated as a fact of Greek employment («Στην Ελλάδα οι εργαζόμενοι παίρνουν και δύο δώρα»); leave and trial period kept vague on purpose.
+
+## b1-07
+- l1: doubling after the verb, «Τον ξέρω τον Γιάννη», «Δεν το έχω το βιβλίο» (taught as known information, the plain order also right); «Το κλειδί βρήκα, όχι το πορτοφόλι» given as the one case without the pronoun (strong contrast); fix items put the object in a question first («Πού είναι το βιβλίο; Το βιβλίο δεν έχω.») so the missing pronoun is wrong in every reading; «Ότι ήρθες, το ξέρω»; «Ένα αρνί πήρε ο αετός, όχι δύο».
+- l2: strong pronouns for the third person taught only in the accusative (Αυτόν δεν τον εμπιστεύομαι) and with σε + name for the genitive (Στον Γιάννη του αρέσει), avoiding αυτού/αυτουνού; δυσπιστώ used only intransitively («Ο Γιάννης δυσπιστεί», «με δυσπιστία»; no page in either Wiktionary); «Εσένα σε ρώτησα» and «Εμένα με ξέρουν» (not attested in our sources); «Ντροπή σου!»; μαλακώνω intransitive of a person («Στο τέλος μαλάκωσε»).
+- l3: «Δεν ανεβαίνει ακόμα» marked wrong only for the meaning "any more"; «Ανεβαίνω τα πρόβατα» wrong; «αρμέγω το γάλα» deliberately not taught as wrong; μυζήθρα and γραβιέρα as Cretan cheeses made at the huts; «Η ανηφόρα ως τα μιτάτα κρατάει τρεις ώρες».
+- story: «Για τον παππού μου, αυτά είναι πολλά λόγια!»; «Ο πατέρας σου το ξέρει ότι είσαι εδώ;»; «κούνησε λίγο το κεφάλι του» (neither nod nor shake); «γιατρίνα» (cast); «Μιλούσε γρήγορα και σιγά».
+- hear: «Όλα μου τα έμαθε το βουνό» (μαθαίνω for teach); «Υπάρχουν, και πεινάνε» (eagles); «όταν έλιωνε το χιόνι»; «Φτάνει για σήμερα».
+- t1: «σημαδεμένο με κόκκινα σημάδια στις πέτρες»; the spring's invented name «Κρύα Βρύση»; «το κινητό δεν έχει πάντα σήμα». t2: «πιάνει σήμα», «το αγροτικό» for a pick-up, «πηγαίνει το κοπάδι στα λιβάδια», «Εμένα μου τα έδωσε όλα το βουνό».
+- scene: the old farmer's «Παλιότερα με ένα χόρτο τα γιατρεύαμε όλα».
+
+## b1-06
+- l1: no comma between an όποιος/όσοι subject clause and its verb («Όποιος θέλει ρακή ας έρθει»); commas accepted in alts. «όποιος θα έρθει» and «κάθε ένας» are deliberately not taught as wrong.
+- l2: traps taught as wrong: «ίδιο σαν» (for ίδιο με), «παίζω κάρτες» (for χαρτιά), «Δεν μπορώ να σταθώ το κρύο» (for δεν αντέχω).
+- l3: «Τι κερνάς;» taught as "so what are you buying us? (to someone with good news)", not as an offer (the outline had it as an offer); the offer is «Τι να σε κεράσω;». Also: «Είναι πληρωμένο»; τα ψιλά for small change; the κουμπάρος gloss (best man, or godfather of your child).
+- story: «Κερνάει το μαγαζί»; «Κι όποιος θέλει ξένο γιατρό, δικός του» (meaning "let him have one", said dismissively); «Όποιος το έχει δεν θα σ' το πει εδώ μέσα» (σ' το); «Ακούγεται ότι είναι ακόμα εδώ»; «Μισή, λοιπόν» for half a raki; γιατρέ said to a woman vet.
+- t2: «βουλή του χωριού»; «Όσο υπάρχει καφενείο, υπάρχει χωριό» (invented saying).
+- scene: «Στην υγειά σας» checked against σου in the polite turn; «Αρκετά για να ζήσω» as the polite dodge on pay.
+
+## b1-04
+- l1: «Θα σας πείραζε αν + second stem» taught beside «να»; «Μου κάνατε μεγάλη εξυπηρέτηση» (not attested in our sources).
+- l2: «Ας είναι» as a giving-in reply (not attested); «Όχι, καθόλου» as the answer to «Σας πειράζει;».
+- l3: βοσκοπούλα glossed as a word of songs and stories.
+- t2: «ίσως δεν θα αλλάξουν ποτέ» (ίσως with θα and δεν).
+
+## b2-01
+- l1: «παντζούρι» as the everyday word for shutters; «απέχω» taught with no aorist and so no perfect; the "extra word" Use of Greek lines (each has one wrong word added, e.g. «Όσοι έχουν θα αγοράσει ήδη εισιτήριο»).
+- l2: the root set's distractor «υπομείνει» (from υπομένω) beside the -μένω and -γράφω family; «το απόσπασμα» explained like «το όνομα».
+- l3: «Έχω μείνει εδώ τρία χρόνια» taught as wrong for a stay still going on (present «Μένω εδώ τρία χρόνια»); «μόλις έχω φτάσει» deliberately neither taught nor marked wrong; «χάνθηκε» as the learner's error for «χάθηκε».
+- story: «μικροκαμωμένη» for Euterpi; «σαν να μετρούσε τα λόγια του»; Aikaterini's first line «Ποτέ μέχρι σήμερα δεν έχω γράψει ούτε μία γραμμή για τον εαυτό μου» (a perfect in an 1876 diary, written in today's Greek on purpose); «Θα έχετε κουραστεί» as the polite guess.
+- t2: «Αυτοί θα έχουν μάθει μέχρι την άνοιξη να ξεχωρίζουν τη φωνή κάθε γείτονα»; «Εγώ ζω σε αυτό το νησί δώδεκα χειμώνες» (present for a span still going on, no εδώ και).
+- h2: «δισέγγονη» spelling and use for a great-granddaughter.
+- scene: «Ο μεγάλος διακόπτης του ρεύματος» for the main switch; «για ώρα ανάγκης».
+- talk: the clerk's «Η βαλίτσα σας κατέβηκε κατά λάθος σε άλλο νησί» (κατέβηκε for luggage put off a ship).
+
+## b1-09
+- l1: «Είπε ότι θα ερχόταν αύριο» left out as odd rather than taught as wrong (with αύριο the course keeps θα έρθει); both the kept and the moved back tense accepted in every report; «Του ζήτησε να την πάρει τηλέφωνο».
+- l2: «Τι σημαίνεις;» taught as wrong for "what do you mean" (not attested); «αρνούμαι ότι» deny against «αρνούμαι να» refuse; πρόσφερα written first as the outline asks, προσέφερα called just as right; «Σε χαιρετάει» (not attested in our sources).
+- l3: «Θα σε τηλεφωνήσω» taught as wrong (Tatoeba has only θα σου τηλεφωνήσω); «Θα σας καλέσω πίσω» and «κάνω τηλέφωνο» called heard, not wrong; «Σε πήρα τηλέφωνο», «Θα σε ξαναπάρω», «Μου έκλεισε το τηλέφωνο», «αναπάντητη κλήση», «το σταθερό» (none attested in our sources, all standard); «Είναι επείγον» given as the spoken form.
+- story: «πήρε τον αριθμό» for dialled; «με το παλτό ακόμα στο χέρι»; «Μιλούσε σαν δικηγόρος, όχι σαν κόρη»; «Στο τέλος όμως είπε και κάτι που δεν το ετοίμασε» (resumptive το after που); «Τώρα δεν μπορούσε να το πάρει πίσω».
+- hear: «Ο συνδρομητής δεν είναι διαθέσιμος. Αφήστε μήνυμα μετά τον ήχο.» as one voicemail greeting; «θα ανέβετε» (the phone data's form; θα ανεβείτε is also heard); «φέρτε αλυσίδες».
+- t2: «με σύμβαση πέντε χρόνων»; «η μία μεγαλύτερη από την άλλη»; «κάρτα πελάτη».
+
+## b1-08
+- l1: «Ενώ έφτασα, χιόνιζε» taught as wrong for "when I arrived" (Όταν έφτασα); καθώς also as "as, since" in writing («Καθώς ο δρόμος ήταν κλειστός, έμεινα στο χωριό»); «Πάγωσε ο δρόμος»; «Κόλλησα στο χιόνι» beside «Το αυτοκίνητο είναι κολλημένο στο χιόνι από χτες».
+- l2: ούτε ... ούτε before the verb taught with no δεν («Ούτε ο Μιχάλης ούτε η Κατερίνα ήξεραν»); the common «... δεν ήξεραν» is deliberately not taught as wrong. «Ανοίξαμε το τζάκι» taught as wrong for lighting a fire; «ανοίγω το φως» named as spoken beside ανάβω. «Είτε με το αυτοκίνητο είτε με τα πόδια, θα έρθω.»
+- l3: «στρώνω το κρεβάτι» for making up a bed and for making it in the morning (beside φτιάχνω); «Κάνε σαν στο σπίτι σου»; «πήρε τη γάτα στην αγκαλιά της»; «Ηρέμησε!» (the spoken «Ήρεμα!» is not taught as wrong).
+- story: «δεν ανεβαίνουν στο βουνό ούτε οι βοσκοί» (not even, after the verb); «μόνο γύρω από το τζάκι ήταν ζεστά»; «η φωτιά έκαιγε στο τζάκι»; «μιλούσε γρήγορα και σιγά» (quietly); «άπλωσε τα χέρια του στη φλόγα»; «Κόπηκε το ρεύμα» and «Ήρθε το ρεύμα» (not attested in Tatoeba, standard).
+- t1 and hear: «Χιονίζει από τις τέσσερις τα ξημερώματα»; «Συγγνώμη, διορθώνω» as a presenter's correction; «η εταιρεία ηλεκτρισμού» as a generic name.
+- talk: «Θα μπορούσατε να με πάτε ως την εθνική οδό;»; «Σας έτυχε ποτέ να ...;» as the examiner's chunk.
+
+## b1-11
+- l1: «ενάμισι» for the neuter (Triantafyllidis; «ενάμιση» accepted), «ενάμιση μήνα» as the accusative; «τον 20ό αιώνα» as the written figure; percentages always with a neuter number («τέσσερα τοις εκατό»); «Οι τιμές αυξήθηκαν δέκα τοις εκατό» without κατά (κατά is later).
+- l2: «Δεν βγαίνουμε οικονομικά» for not making ends meet (not attested in our sources); «κατάθεσα» and «εξοφλάται» taught as learners' errors (unattested); «το ΑΤΜ» as the spoken word; «Πληρώνω για τον λογαριασμό» taught as wrong.
+- l3: «εγγράφομαι (εγγράφηκα)», with «εγγράφτηκα» and «γράφτηκα» accepted; «η βεβαίωση εργοδότη»; «άγαμος, έγγαμος» as form words; «η άδεια παραμονής» accepted beside «η άδεια διαμονής».
+- story and hear: «Για τα χαρτιά της η Ρουθ χρειάστηκε τρεις μήνες»; a lawyer certifying a copy of a foreign passport «σε δέκα λεπτά»; «Γίνεται σε δέκα λεπτά»; «Από Δευτέρα μέχρι Παρασκευή».
+- t1: VAT on electricity given as 6% (check the rate); «Πάγιο και άλλες χρεώσεις»; «η τιμή της κιλοβατώρας».
+- t2: «Αυτό γίνεται σε όλους» for "it happens to everyone" (or «Συμβαίνει σε όλους»); the order ΑΦΜ, ΑΜΚΑ, bank account, residence permit, and an EU citizen's «βεβαίωση εγγραφής», kept general.
+- scene: paying a bill by credit card in instalments at the bank, «Πόσο κάνει η καθεμία;».
+
+## b1-10
+- l1: «αγαπάται» taught as wrong for αγαπιέται (from the outline; αγαπάται is not in our sources but may be heard); «θεωριέται» taught as wrong for θεωρείται; «Η εκπομπή ακούγεται κάθε Τρίτη»; «στη συχνότητα 94,3».
+- story and hear: the old man says «γιατρέ μου» to Ruth, a woman vet (kept as his old-fashioned habit); the speaker Βοσκός reused for a radio caller, εσείς on air.
+- t2: dittany said to be protected and bought from licensed growers; please check that the claim is fair.
+- l3: the -ής adjectives (συνεχής, υγιής, σαφής, ασφαλής) and «Συνεχής βροχές», «Ένα υγιής ζώο» taught as wrong; «Διακόπτησα» taught as wrong for διέκοψα.
+
+## b1-12
+- story: «μισή δική μας» (Michalis on Ruth); «Ο Γιάννης ο Σηφάκης» in speech; the old woman says «γιατρέ» to Ruth, a woman vet.
+- t1 and hear: the fire season 1 May to 31 October and clearing plots by 31 May (check against the current rules); «έκοψε πρόστιμα»; «Απαγορεύεται το κάψιμο»; glass bottles as a cause of fires; the blue bin taking paper, plastic, glass and cans together.
+- l2: «Κάθε σταγόνα μετράει» and «κάνω οικονομία στο νερό» (not attested in our sources); «Τα πλύσιμα» taught as wrong; «σώζω νερό» explained in a block, not as a fix item.
+- l3 and scene: «ένα ψήσιμο» for a barbecue; «Η πρόληψη κοστίζει πολύ λιγότερο από την καταστροφή»; «Η πρόληψη είναι καλύτερη από τη θεραπεία».
+
+## b1-13
+- l1 and story: «οι παγοκύστες» for cold packs, «τα φιαλίδια» for vials; «Αξιότιμοι κύριοι» opening a letter to a company; «πήγε στραβά»; «Πάνε όλα στα σκουπίδια»; «η ζημιά» taught, «η ζημία» accepted.
+- l2: «Ναι μεν, αλλά», «Έχετε αντίρρηση;», «έχω την εντύπωση ότι», «άλλαξα γνώμη» (none attested in Tatoeba); «λίγο δίκιο»; «Κατά τη γνώμη μου ότι...» taught as wrong.
+- l3: splitting rules as taught (ά-στρο, πέ-τρα, ο-χτώ, πόρ-τα, έρ-χο-μαι); τον, δεν, έναν always keep ν, τη(ν), μη(ν), στη(ν) by the rule; «κλείσιμου», «δάσου», «θεωριέται» as fix items.
+- rest: «το βαν» for a clinic van. The phone data gives «παράγγειλα» where Triantafyllidis has «παρήγγειλα»; the unit avoids the past of παραγγέλνω, please say which to teach.
+
+## b2-06
+- The gate refuses a fix line that is right as it stands, so every line of the extra-word task (l1) and the editing letter (l2) has one mistake; the real exam has some right lines.
+- «φοβάμαι μήπως θα» is taught as wrong (l3, test). Is it ever heard in speech?
+- «φοβάμαι να μην χάσουμε» is taught as equal to «φοβάμαι μήπως χάσουμε». Right register?
+- A να clause in front of the verb is taught as needing το («Το να μάθεις ... δεν είναι εύκολο»); bare να after «είναι + adjective» is accepted. The school email uses «Το να εξαφανιστεί ένας μαθητής». Natural?
+- κουρδίζω taught, κουρντίζω not; σκασιαρχείο, κάνω σκασιαρχείο; παίζει με το αυτί; «δεν έχει πατήσει στο φροντιστήριο». Check idiom and spelling.
+- Kleio's angry letter goes to the crammer's director (the crammer did not tell her), not to Phoivos's school as the outline said.
+- Test: «φύλακας» for the school's guard; would «επιστάτης» be the word?
+
+## b1-14
+- story: Giannis's last line written «Εσένα σου το δίνω, γιατρίνα. Όχι στον γιο του. Σε σένα.» (the outline had «Σ' το δίνω εσένα ... Εσένα»); «μύριζε άνθρωπο» (the ewe rejects a handled lamb); «δίπλα δίπλα»; «Σε κλείνω» on the phone.
+- l1: «παρ' όλα αυτά» spelt apart with the apostrophe, «παρόλο που» as one word; «Αν και να ήταν αργά» and «Παρόλο ότι» taught as wrong; «η αγρύπνια» for a night without sleep.
+- l2: the -μένος rule taught from the passive past (-θηκε → -μένος, -στηκε → -σμένος, -φτηκε → -μμένος, -χτηκε → -γμένος); «ανοιγμένος» for opened by someone; «Ήταν μούσκεμα»; «λερωμένο με αίμα, με λάσπη».
+- l3: «το αρνάκι (του αρνιού)», no genitive of its own; «πεθαμένος» said as heard, «νεκρός» to write; «τα ξημερώματα» against «το ξημέρωμα» as time phrases.
+- t2: «μπάρμπα Στάθης», «ένα κεφάλι τυρί», «γονατιστή».
+
+## b2-05
+- Gerund weak pronouns taught with the second accent: «κοιτάζοντάς τον», «λέγοντάς του», «δίνοντάς της το», but «μιλώντας του». «κοιτάζοντάς τον» is not in Tatoeba; please confirm, and whether «κοιτώντας τον» (accepted) is as common.
+- «Ερχόντας» is the planted wrong form (l1 Watch out, choose, editing); the outline's «Ερχόμενος σπίτι» trap was dropped because ερχόμενος is attested formal Greek. «-ομαι verbs have no gerund in everyday Greek»: fair at B2?
+- A gerund with another subject is taught as wrong («Βγάζοντας φωτογραφίες, ένας σκύλος άρχισε να γαβγίζει»; test «Ανεβαίνοντας τα σκαλιά, η βροχή άρχισε να πέφτει»). Is the second one heard often enough to call it only loose?
+- Story: a small procession (λιτανεία) comes out of the Catholic cathedral of St George in Ano Syros on an ordinary November Sunday. Plausible, or should it be people leaving Mass?
+- l3 box text: «το σήμαντρο» glossed as a board struck in some Orthodox churches; and «κλωνάρι βασιλικό» held by the grandmother. Natural?
+- The gate refuses a fix line that is right as it stands, so every line of the extra-word task and the editing notes has one mistake.
+- t2 memoir: «σε λίγο είχα χαθεί», «κι ας ήξερα», «από μέσα μου» (to myself, silently); h2: «κρατιέστε από τα κάγκελα». Check register.
+
+## b2-03
+- Story: «θα είχε αλυσοδεθεί στην πόρτα» (Vasilis's late wife), «κερνάει το μαγαζί»; h1: «εννιά μποφόρ», «γεμιστά για τρεις». Natural?
+- l3 adds ο/η δικηγόρος (taught nowhere from A1 to B1); «κάνω αγωγή» and «προσφεύγω σε + acc» as the everyday and formal ways to go to law. Register right?
+- The outline's τολμώ was dropped: τολμάω is already active from B1 unit 4.
+- «Αν θα μπορούσαμε» is taught as wrong in the extra-word task (beside «Αν θα ήξερα»). It is heard in speech; is calling it wrong fair at B2?
+- l2 rule: «Αν το ήξερα, θα ερχόμουν» can be past in speech; writing prefers the pluperfect. Please confirm.
+- Editing moved to lesson 3 and Back again to lesson 1, since the editing lines test lesson 2 and 3 points. Every fix line has one mistake (the gate refuses lines right as they stand).
+- Talk: Kleio says εσείς to Sara (unit 6 switch), so the outline's «Εσύ τι θα έκανες» and «Αν ήμουν στη θέση σου» became «Εσείς τι θα κάνατε» and «στη θέση σας».
+
+## b1-15
+- l1: genitive of value and time «ένα χαρτονόμισμα των δέκα ευρώ», «μια βόλτα δύο ωρών»: natural? Not attested in Tatoeba.
+- hear: is the student residence and the canteen really free only on low family income, and is the application made as soon as the results are out?
+- translate: «Τέσσερις μήνες δεν έβρεξε» in a 1953 diary; «θεράπευσα έντεκα πρόβατα για εγκαύματα».
+- story: «Μίλα μου στον ενικό» as Ariadni's offer of εσύ; «κυρ Γιάννη» from Ariadni (39).
+
+## b2-07
+- ώστε is written without a comma in the lessons (τόσο δυνατός ώστε έπεσαν, Στήσαμε σκαλωσιά ώστε να); the comma version is accepted. t1 has «αντί για τις 07:00, ώστε να ελεγχθεί». Is the no-comma default right for school writing?
+- l1 rule: διότι does not open a sentence or answer a question in careful writing (Επειδή instead); the editing set marks a fronted Διότι wrong. Too strict?
+- l3: than before a noun is «usually από», παρά before ποτέ, an adjective or a prepositional phrase («παρά για τους τουρίστες»); «από για» is marked wrong. Please confirm.
+- υποστυλώνω, υποστύλωση (from the outline) have only a Greek Wiktionary page; are they the everyday builders' words, or is «στηρίζω, αντιστήριξη» more usual?
+- t1: «το απαγορευτικό απόπλου», «η διεύθυνση» signing a school message; h1: «με τα νερά δεν γίνεται δουλειά» (Vasilis). Natural?
+- The scene and talk role card: «θα με χρεώσετε ξανά;», «χωρίς χρέωση» for a roofer. Register right?
+- Every fix line carries one mistake (the outline asked for two right lines in the editing passage; the desk refuses an unchanged line).
+
+## b1-17
+- «Δεν αποκλείεται να», «μπορεί/πρέπει να έφυγε» (aorist for a past guess) and «έγνεψε» have no Tatoeba hits. Natural?
+- l3 accepts «Καίει το βουνό» beside «καίγεται το βουνό». Right?
+- The 112 message wording is invented; also «σε ύφεση» and «Επιχειρούν 32 πυροσβέστες» in the news. Close to real?
+- l2 gestures (the upward head nod and tsk for no, έγνεψε to call someone over) as described. Accurate?
+- «Πήρε το αγροτικό» for taking the pickup. Everyday Cretan usage?
+- «Θα είναι εννιά» as a guess about the time. Please confirm.
+- Marked wrong: «Μάλλον να…» and «Είναι πιθανή να…». Please confirm.
+
+## b2-02
+- Every fix line carries a mistake: the desk refuses a line left unchanged, so the editing passage (Kleio's notes) has no "right as it stands" lines.
+- l3 teaches «δεν μιλιούνται» for "not on speaking terms" and accepts «δεν μιλάνε (μεταξύ τους)» too; is «δεν μιλιούνται» the more usual?
+- «Έχω γεννηθεί» is marked wrong only with a date (Έχω γεννηθεί το 1985 → Γεννήθηκα). Right?
+- ερειπωμένος is on the l2 list; «ερειπώθηκε» has no hits in our sources, so it is never asked for. Natural?
+- Marked wrong in the editing and Back again sets: «θεωριόταν», «θεωριέται», «φτάστηκε», «γραφτή», «των αποθήκων», «θα ανακοινώνεται» for a single future act. Please confirm.
+- The outline's h1 trick (the architect) was replaced by one about the plans (Kleio has seen only the photo of the front), to keep b2-03's architect reveal; the diary entry was changed from "the warehouse was finished today" (it was built in 1872) to a visit five years after; the t2 distractor about Ermoupoli outgrowing Athens was replaced by one about factories.
+- Avoided as doubtful: «υπογραφτεί / υπογράφηκε» (writing models use «την υπογραφή της σύμβασης»). Which passive of υπογράφω is standard?
+- t1: «Παρακαλούνται οι γονείς να μην αφήνουν...», «θα έχει ανακοινωθεί έως το τέλος του έτους», «Αντίγραφα δίνονται μόνο με γραπτή αίτηση». Real notice register?
+- h1: «Μουσική, μουσική. Τα μαθηματικά του τα έχει ξεχάσει. Τέλος πάντων.»; h2: «να τα πούμε εκεί» (to have it out). Natural?
+- το κτίριο was added to the l1 word list (no unit teaches it).
+
+## b1-16
+- «στα είκοσί του» taught as "in his twenties"; could a reader take it as "at twenty"?
+- «Η ταινία είναι για…» taught as the spoken way to say what a film is about. Natural?
+- «δηλώνω πρώτη την Κτηνιατρική» for putting Veterinary first on the exam form. Right wording?
+- No hits in our sources for «έχω σκοπό να», «τα υπέρ και τα κατά», «μακροπρόθεσμα», «έμεινε ορφανός», «στη μνήμη του». Please confirm they read naturally.
+- t2 profile adds the notebook's first page («Για τους βοσκούς της Αγριλιάς, που μου έμαθαν περισσότερα από τα βιβλία. Α. Βαρδάκης, κτηνίατρος, 1951.») and the doctor's dates (1921 to 1989). Natural line for a country vet of the time?
+- The hear (now kind paper, 14 questions) has 8 note gaps and 6 "who says it" items on a talk at a table added by the band reader, not the outline's 12 notes.
+
+## b2-04
+- l3 lists ταλαντούχος, ταλαντούχα, ταλαντούχο and marks «ταλαντούχη» wrong; some speakers use η ταλαντούχος. Is ταλαντούχα the form to teach?
+- l1 teaches «κάτι που» for which referring to a whole clause and says formal texts also use «το οποίο» there. Right, or should «πράγμα το οποίο» be the formal form?
+- Speech forms accepted beside ο οποίος in type sets: «η πόλη που γεννήθηκε», «που ο πατέρας του ήταν ναυτικός». Accept or mark as too spoken for a written task?
+- l3 box set (Lefteris's note): answers πρόοδος, επιμελής, τόσο, όσο («Παίζει τόσο πολύ όσο ένας φοιτητής»), φιλότιμο, που, οποίο. Does each gap take only one box word?
+- t1 reference letter phrasing: «Αξιότιμα μέλη της Επιτροπής», «Του γράφω αυτή τη σύσταση με μεγάλη χαρά», «δεν φτάνει μακριά χωρίς δουλειά», «Είμαι στη διάθεσή σας για οποιαδήποτε πληροφορία». Natural for a Greek teacher's letter?
+- Story: «πήγε κατευθείαν κοντά του», «Πάνε πολλά χρόνια», «σταμάτησε κάτω από μια λάμπα του δρόμου», «καμιά δωδεκαριά αγόρια». Natural?
+- Markos in speech: «μια αποθήκη που η πόλη την άφησε να πέσει» (resumptive την kept on purpose in speech). Fine?
+- t2: «έχει υπογράψει περισσότερα από τριάντα έργα» for an architect's projects; «Ένα παλιό κτίριο δεν το αλλάζεις, το ακούς». Natural?
+- The outline's t2 distractor (Ano Syros built in the 13th century) was replaced by «Τα σκαλιά αυτά, τα οποία μετράνε οι τουρίστες κάθε καλοκαίρι, ...», which needs steps just before it, so no gap takes it. Kleio and Markos say «Πηγαίναμε (μαζί) στο ίδιο σχολείο», not συμμαθητές, since he is two years older.
+- Every fix line carries one mistake (the outline asked for two right lines in the editing passage; the desk refuses an unchanged line).
+- Marked wrong: «την οποία την είδε», «η πιο παλιότερη», «τόσο εργατικός από», «στη οποία», «του οποίου γιος». Please confirm.
+
+## b1-18
+- Set phrases taught: «Σου αξίζει!» beside «Το αξίζεις!», «Καλές σπουδές!», «Καλή σταδιοδρομία!», «Καλή αντάμωση!», «Θα χαρούμε πολύ να σε δούμε», «Να μας γράφεις!». Natural, and right for the situations given?
+- «κάνω αίτηση για τη θέση» taught for apply; «εφαρμόζω για» marked wrong. Confirm.
+- Printed invitation reworded to avoid «σάς προσκαλεί» (the gate refuses a one-syllable tonos): «Ο Συνεταιρισμός Αγριλιάς προσκαλεί όλο το χωριό στο αποχαιρετιστήριο γλέντι». Does the gate need an exception for σάς, μάς, μού before a verb?
+- «ψητό αρνί», «το αρνί ψηνόταν από το απόγευμα», «ο Στράτος κερνούσε ρακή σε όλους», «φωτάκια στα κλαδιά». Natural?
+- Giannis, who says εσύ to all, asks Ruth «Θα μου κάνετε την τιμή να χορέψετε μαζί μου, γιατρίνα;» as an honour, and the narration says he spoke «στον πληθυντικό». Does a Cretan shepherd of 76 do this, and does it read as an honour?
+- Accident report passives: «Της δόθηκαν πρώτες βοήθειες», «ο καρπός του δέθηκε με επίδεσμο», «Η αναφορά στάλθηκε στην ασφαλιστική εταιρεία». Natural report Greek?
+- «Θα σας παρακαλούσα να στείλετε έναν υδραυλικό το συντομότερο» and «Σας ευχαριστώ εκ των προτέρων» in a tenant's letter. Natural register?
+- Hear: the outline's "old doctor's assistant of the 1950s" made Michalis's grandfather (Giannis's father), since Giannis (76) was a child then. Michalis calls him "the first vet" with no degree; does «η πρώτη κτηνίατρος ... η δεύτερη» read as a warm joke?
+- The hear (now kind paper, 14 questions) has 8 note gaps and 6 "who says it" items on a talk at a table added by the band reader, not the outline's 12 notes.
+
+## b2-08
+- «Δεν με συμφέρει» taught as the main form, «μου συμφέρει» accepted as also heard. Right?
+- «την ευρεία έννοια», «σε ευρεία κλίμακα», «το ευρύ κοινό», «ταχεία ανάρρωση», «οξεία κριτική», «ταχύ πλοίο». Natural today? The forms οι ευρείς, τα ευρέα, των ευρειών are in the table: current?
+- διπλός versus διπλάσιος: «διπλό ενοίκιο» marked wrong for "twice the rent". Is it plainly wrong, or only less precise?
+- The ad style in t1 (τ.μ., υ/δ, «ζητείται», «προτιμάται») and «ο ηλιακός» for a solar water heater. Natural?
+- The l3 box gap: 7 answers from 12 words; check no second word fits a gap.
+- Every fix line carries one mistake (the desk refuses an unchanged line), so the editing passage has no right-as-is lines.
+- Two «τού» (disambiguating accent before a verb) were rephrased because the gate refuses a one-syllable tonos.

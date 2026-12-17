@@ -35,3 +35,33 @@
 - A rule's examples must all fit its wording: "take off the ε" fails on χάλασα, which has none; say "take off any ε in front".
 - Keep English possessives out of the Greek: «έμαθε εκεί τα ελληνικά του» for "learnt his Greek there" is better as «εκεί έμαθε ελληνικά».
 - Type item alts: the stressed subject pronoun where it is natural (Αυτή είναι ηλεκτρολόγος), both polite imperatives where both are standard (φέρτε, φέρετε), and the common extra adverb (Βγήκαμε έξω στον κήπο).
+
+## Lessons from the B1 pilot
+- Use every word and phrase of the outline's lesson lists in that lesson's blocks or sets, not only in the test: b1-01 had ο αγρότης only in a test item and «τα παιδικά μου χρόνια» nowhere.
+- Gloss every word of story, texts and hear that no earlier unit teaches, however plain it looks in English (τα γένια, beard).
+- No comma before a defining που, in gap items too: "the sailor I spoke to" is «Ο ναύτης που του μίλησα», with no commas.
+- Picture the sentence as well as parsing it: a lighthouse has one light («το φως ενός μακρινού φάρου», not «τα μακρινά φώτα ενός φάρου»).
+- A correction in a hear must be clear the first time it's heard. «Της Ιρλανδίας ήταν» makes the listener supply the noun; «Στην Ιρλανδία ήταν» does not.
+- One subject pronoun per clause: «Εγώ θα ήθελα κι εγώ» becomes «Θα ήθελα κι εγώ».
+- After a change of topic in a model, name the subject again: «Πριν κατέβουμε, η κυρία μου έδωσε το τηλέφωνό της», not a bare «μου έδωσε» three sentences after the lady.
+- The English follows English tense, not the Greek aorist: «έμαθα ότι έγινε κτηνίατρος» is "I found out that she had become a vet".
+- A gap item's English says what its Greek says: «Η αποβίβαση έγινε στις έξι και μισή» is "Getting off the ship was at half past six", not "We got off".
+
+## Lessons from the B2 pilot
+- Try every other removal in an extra-word line: in «την ταυτότητα και ή το διαβατήριο» taking out ή also leaves good Greek. Write the line so only one word can go (είτε την ταυτότητα και είτε το διαβατήριο).
+- A spoken-Greek doubling is no error: «θα σας το δείξει πού να αφήσετε» is fine in speech, so it can't be the extra word.
+- Read every derivative option into the sentence: «Το αρχοντικό περιμένει κλειστό» also works, so swap in an option that can't (υπομένει).
+- Use πάω and έρχομαι by where the speaker is: on Syros, Vasilis asks «Έχετε έρθει άλλη φορά στη Σύρο;», not «Έχετε πάει ποτέ στη Σύρο;».
+- Models and role cards keep the unit's own rules: a wait that is over is «Περίμενα μισή ώρα», not «Έχω περιμένει».
+- A rule about word order or use gives its common exceptions: σχεδόν, like ήδη, can come between έχω and the fixed form (Έχω σχεδόν τελειώσει). A reported-speech rule shown with a perfect says "a perfect or a past".
+- Picture what each instruction means: a volunteer doesn't write on archive letters, and you can't knock at an empty office.
+- A summary gap says what the text says: the column has «Κάποιοι φεύγουν», so the summary can't say Πολλοί.
+- A word on the lesson list goes into that lesson's blocks or sets, not only into the story (μεταφράστρια, οι μεταφράσεις).
+
+## From the B1 second readers
+- The English of reported speech is natural English, not the Greek tense: «Μου είπε ότι θα έρθει αύριο» is "He told me he is coming tomorrow" (or "he would come"), never "he told me that he will come"; «Είπε ότι θα κάνει ό,τι μπορεί» is "He said he would do what he could" (b1-06 had both mixed).
+- Alts and accept lists keep the final ν rule too: drop «Μη πεις», «να μη αργήσεις», «Μη αγγίξεις», «Ας μη το πούμε», «Θα βρεθεί, μη ανησυχείς» (b1-02 to b1-04 had all five); μην before a vowel and κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ, and grep `μη [αεηιουάέήίόύώκπτξψ]` in alts before you stop.
+- The final ν rule cuts both ways in alts and accept lists: no extra ν before β, γ, δ, ζ, θ, λ, μ, ν, ρ, σ, φ, χ («από την Φωτεινή», «από την βροχή» in b1-08 and b1-10), and none missing before τ («Δε το περίμενα», b1-09); also grep `την [βγδζθλμνρσφχ]` and `δε [αεηιουάέήίόύώκπτξψ]` in alts and accept before you stop.
+- Texts and models keep the course's own rulings, not only the unit's: b1-11's guide wrote «Αν θα δουλέψετε» while A2 and its own fix set teach αν + θα as wrong, and b1-13 wrote «Ναι μεν, είναι ακριβό, αλλά» (no comma after μεν when a clause follows; «Ναι μεν, αλλά...» alone keeps it); grep `[Αα]ν θα` (conditions, not reported questions) and `μεν,` before you stop.
+- «τον» and «έναν» keep their ν always and «δεν» always, alts and accept lists included: b1-15 and b1-16 accepted «αντί για το γιατρό», «εκτός από το Μιχάλη», «το Ιούνιο», «το Σεπτέμβριο», «ένα χρόνο», «ένα καφέ», «Δε θα σου πω», while b1-14's Back again set teaches «Είδα το γιατρό» as wrong; grep `το [α-ω]+ό ` against masculine nouns and `ένα [α-ω]+ο ` in alts before you stop.
+- A guess line with the wrong form is often a good line of another kind: «Πρέπει να φύγει νωρίς» is a fine duty (he has to leave early), so it can't be a fix item's bad line for "he must have left early". Pin it to the past with a time word (χτες, πριν από μία ώρα) so it is wrong in every reading (b1-17 had two).
