@@ -15,7 +15,7 @@
    "id": "a1-10-l1",
    "title": "Yesterday",
    "canDo": "say what you did, with regular verbs in the past",
-   "intro": "The simple past (αόριστος), for something you did once: the second stem with past endings. Short verbs add an ε at the front to carry the stress.",
+   "intro": "The simple past (αόριστος), for something you did once: the dependent stem with past endings. Short verbs add an ε at the front to carry the stress.",
    "words": [
     {
      "x": "χτες",
@@ -67,7 +67,7 @@
     },
     {
      "x": "μόλις",
-     "en": "just (Μόλις έφτασα. I've just arrived.)"
+     "en": "just (Μόλις έφτασα. I’ve just arrived.)"
     },
     {
      "x": "τελευταίος, τελευταία, τελευταίο",
@@ -89,7 +89,7 @@
     },
     {
      "t": "p",
-     "html": "Take the second stem, the one after <i>να</i> and <i>θα</i> (<i>να γράψω</i>), and give it the past endings <i>-α, -ες, -ε, -αμε, -ατε, -αν</i>."
+     "html": "Take the dependent stem, the one after <i>να</i> and <i>θα</i> (<i>να γράψω</i>), and give it the past endings <i>-α, -ες, -ε, -αμε, -ατε, -αν</i>."
     },
     {
      "t": "table",
@@ -222,8 +222,8 @@
       "<i>πριν από δύο μέρες</i>: two days ago",
       "<i>την Κυριακή</i>: on Sunday",
       "<i>την τελευταία φορά</i>: the last time",
-      "<i>μόλις</i> + past: just (<i>Μόλις φτάσαμε.</i> We've just arrived.)",
-      "<i>ήδη</i>: already (<i>Ψώνισα ήδη.</i> I've already done the shopping.)"
+      "<i>μόλις</i> + past: just (<i>Μόλις φτάσαμε.</i> We’ve just arrived.)",
+      "<i>ήδη</i>: already (<i>Ψώνισα ήδη.</i> I’ve already done the shopping.)"
      ]
     },
     {
@@ -273,7 +273,7 @@
     }
    ],
    "rules": [
-    "The past: second stem + -α, -ες, -ε, -αμε, -ατε, -αν (έγραψα, γράψαμε)",
+    "The past: dependent stem + -α, -ες, -ε, -αμε, -ατε, -αν (έγραψα, γράψαμε)",
     "Stress on the third syllable from the end; a short verb adds ε to carry it: έφτασα, φτάσαμε",
     "-άω and -ώ verbs: mostly -ησα (μίλησα), some -ασα (γέλασα)"
    ],
@@ -357,7 +357,7 @@
       },
       {
        "q": "Μόλις ___ στο λιμάνι.",
-       "en": "We've just arrived at the harbour.",
+       "en": "We’ve just arrived at the harbour.",
        "options": [
         "έφτασαμε",
         "φτάνουμε",
@@ -386,7 +386,7 @@
         "at home"
        ],
        "answer": 0,
-       "why": "μόλις φτάσαμε = we've just arrived."
+       "why": "μόλις φτάσαμε = we’ve just arrived."
       },
       {
        "q": "Τα παιδιά ___ πολύ.",
@@ -512,11 +512,11 @@
        ]
       },
       {
-       "en": "We've just arrived.",
+       "en": "We’ve just arrived.",
        "x": "Μόλις φτάσαμε."
       },
       {
-       "en": "I've already done the shopping.",
+       "en": "I’ve already done the shopping.",
        "x": "Ψώνισα ήδη.",
        "alts": [
         "Ήδη ψώνισα.",
@@ -535,7 +535,7 @@
        ]
       },
       {
-       "en": "It's the last time.",
+       "en": "It’s the last time.",
        "x": "Είναι η τελευταία φορά."
       }
      ]
@@ -1058,7 +1058,7 @@
    "id": "a1-10-l3",
    "title": "Have you ever...?",
    "canDo": "ask if someone has ever done something, and say how a day out went",
-   "intro": "Greek uses the simple past where English says have done: have you ever, I haven't finished yet, I've just arrived. Also how to say you had a good time.",
+   "intro": "Greek uses the simple past where English says have done: have you ever, I haven’t finished yet, I’ve just arrived. Also how to say you had a good time.",
    "words": [
     {
      "x": "ξανά",
@@ -1130,11 +1130,11 @@
      "t": "list",
      "items": [
       "<i>Κολύμπησες ποτέ στη θάλασσα τον Μάρτιο;</i>: Have you ever swum in the sea in March?",
-      "<i>Δεν κολύμπησα ποτέ τον Μάρτιο.</i>: I've never swum in March.",
+      "<i>Δεν κολύμπησα ποτέ τον Μάρτιο.</i>: I’ve never swum in March.",
       "<i>Ταξίδεψες ποτέ με πλοίο;</i>: Have you ever travelled by boat?",
       "<i>Τελείωσες;</i>: Have you finished?",
-      "<i>Δεν τελείωσα ακόμα.</i>: I haven't finished yet.",
-      "<i>Μόλις έφτασα.</i>: I've just arrived."
+      "<i>Δεν τελείωσα ακόμα.</i>: I haven’t finished yet.",
+      "<i>Μόλις έφτασα.</i>: I’ve just arrived."
      ]
     },
     {
@@ -1174,7 +1174,7 @@
       ],
       [
        "Δεν το τελείωσα.",
-       "I didn't finish it."
+       "I didn’t finish it."
       ]
      ],
      "targetCols": [
@@ -1191,9 +1191,9 @@
       "<i>Περάσαμε πολύ ωραία.</i>: We had a really good time.",
       "<i>Περάσαμε τέλεια.</i>: We had a perfect time.",
       "<i>Ωραία! Τέλεια!</i>: Great! Perfect!",
-      "<i>Είμαι κουρασμένος.</i> <i>Είμαι κουρασμένη.</i>: I'm tired. (a man, a woman)",
-      "<i>Είμαστε ευχαριστημένοι.</i>: We're pleased.",
-      "<i>ξανά</i> and <i>πάλι</i>: again (<i>Θα έρθουμε ξανά.</i> We'll come again.)"
+      "<i>Είμαι κουρασμένος.</i> <i>Είμαι κουρασμένη.</i>: I’m tired. (a man, a woman)",
+      "<i>Είμαστε ευχαριστημένοι.</i>: We’re pleased.",
+      "<i>ξανά</i> and <i>πάλι</i>: again (<i>Θα έρθουμε ξανά.</i> We’ll come again.)"
      ]
     },
     {
@@ -1229,13 +1229,13 @@
       },
       {
        "x": "Πάλι αργείς!",
-       "en": "You're late again!"
+       "en": "You’re late again!"
       }
      ]
     },
     {
      "t": "note",
-     "html": "<b>Watch out.</b> <i>Είχαμε καλό χρόνο</i> is wrong: <i>Περάσαμε ωραία</i>.<br><i>Κολύμπησα ποτέ τον χειμώνα</i> for I've never swum in winter is wrong: <i>Δεν κολύμπησα ποτέ τον χειμώνα</i>.<br><i>Παίρνω φωτογραφία</i> is wrong: <i>Φωτογραφίζω</i>."
+     "html": "<b>Watch out.</b> <i>Είχαμε καλό χρόνο</i> is wrong: <i>Περάσαμε ωραία</i>.<br><i>Κολύμπησα ποτέ τον χειμώνα</i> for I’ve never swum in winter is wrong: <i>Δεν κολύμπησα ποτέ τον χειμώνα</i>.<br><i>Παίρνω φωτογραφία</i> is wrong: <i>Φωτογραφίζω</i>."
     }
    ],
    "rules": [
@@ -1262,14 +1262,14 @@
       },
       {
        "q": "Όχι, δεν ___ ακόμα.",
-       "en": "No, I haven't finished yet.",
+       "en": "No, I haven’t finished yet.",
        "options": [
         "τελείωσα",
         "τελειώνω",
         "τελειώσω"
        ],
        "answer": 0,
-       "why": "I haven't finished yet: the past, δεν τελείωσα ακόμα."
+       "why": "I haven’t finished yet: the past, δεν τελείωσα ακόμα."
       },
       {
        "x": "Δεν ταξίδεψα ποτέ με πλοίο.",
@@ -1277,7 +1277,7 @@
        "options": [
         "I travel by boat a lot.",
         "I travelled by boat yesterday.",
-        "I've never travelled by boat."
+        "I’ve never travelled by boat."
        ],
        "answer": 2,
        "why": "δεν ... ποτέ = never."
@@ -1365,7 +1365,7 @@
        "alts": [
         "τέλειωσα"
        ],
-       "en": "I haven't finished the book yet."
+       "en": "I haven’t finished the book yet."
       },
       {
        "q": "Περάσαμε ___! (perfectly)",
@@ -1375,7 +1375,7 @@
       {
        "q": "Είμαι πολύ ___. (tired, a man speaking)",
        "x": "κουρασμένος",
-       "en": "I'm very tired."
+       "en": "I’m very tired."
       },
       {
        "q": "Η Ελένη είναι ___ με το σκίτσο. (pleased)",
@@ -1412,7 +1412,7 @@
        ]
       },
       {
-       "en": "I've never swum in winter.",
+       "en": "I’ve never swum in winter.",
        "x": "Δεν κολύμπησα ποτέ τον χειμώνα.",
        "alts": [
         "Τον χειμώνα δεν κολύμπησα ποτέ.",
@@ -1451,7 +1451,7 @@
        ]
       },
       {
-       "en": "We're tired but pleased.",
+       "en": "We’re tired but pleased.",
        "x": "Είμαστε κουρασμένοι αλλά ευχαριστημένοι.",
        "alts": [
         "Είμαστε κουρασμένες αλλά ευχαριστημένες."
@@ -1477,7 +1477,7 @@
        "x": "Κολύμπησες ποτέ στη θάλασσα τον Μάρτιο;"
       },
       {
-       "en": "I haven't finished the sketch yet.",
+       "en": "I haven’t finished the sketch yet.",
        "x": "Δεν τελείωσα ακόμα το σκίτσο."
       },
       {
@@ -1591,7 +1591,7 @@
      },
      {
       "x": "Άρη, πάρε το μπουφάν σου. Φυσάει.",
-      "en": "Aris, take your jacket. It's windy.",
+      "en": "Aris, take your jacket. It’s windy.",
       "s": "Μαρίνα"
      },
      {
@@ -1622,7 +1622,7 @@
      },
      {
       "x": "Τίποτα. Δεν μίλησε καθόλου. Μετά έκλεισε την πόρτα. Στις οχτώ το πρωί!",
-      "en": "Nothing. She didn't say a word. Then she closed the door. At eight in the morning!",
+      "en": "Nothing. She didn’t say a word. Then she closed the door. At eight in the morning!",
       "s": "Ντάνιελ"
      },
      {
@@ -1634,7 +1634,7 @@
     [
      {
       "x": "Στο κατάστρωμα φυσάει πολύ.",
-      "en": "It's very windy on the deck."
+      "en": "It’s very windy on the deck."
      },
      {
       "x": "Ο Ντάνιελ κρατάει το τετράδιο, και ο αέρας το ανοίγει.",
@@ -2033,13 +2033,13 @@
      },
      {
       "x": "Εγώ κολύμπησα, ο Πάνος όχι: η θάλασσα ήταν πολύ κρύα!",
-      "en": "I swam, Panos didn't: the sea was very cold!"
+      "en": "I swam, Panos didn’t: the sea was very cold!"
      }
     ],
     [
      {
       "x": "Γυρίσαμε στον Πειραιά το βράδυ. Περάσαμε τέλεια, και θα πάμε ξανά!",
-      "en": "We got back to Piraeus in the evening. We had a perfect time, and we'll go again!"
+      "en": "We got back to Piraeus in the evening. We had a perfect time, and we’ll go again!"
      }
     ]
    ],
@@ -2142,7 +2142,7 @@
      },
      {
       "x": "Συγγνώμη για την καθυστέρηση.",
-      "en": "We're sorry for the delay.",
+      "en": "We’re sorry for the delay.",
       "s": "Εκφωνήτρια"
      }
     ],
@@ -2369,8 +2369,8 @@
  "translate": [
   {
    "id": "a1-10-tr1",
-   "title": "Daniel's day on Aegina",
-   "intro": "Daniel's Sunday on Aegina, in the past: the ferry, the bicycles, lunch and what they bought.",
+   "title": "Daniel’s day on Aegina",
+   "intro": "Daniel’s Sunday on Aegina, in the past: the ferry, the bicycles, lunch and what they bought.",
    "lines": [
     {
      "en": "On Sunday Daniel travelled to Aegina by ferry.",
@@ -2468,7 +2468,7 @@
   {
    "id": "a1-10-sc1",
    "title": "Your weekend on Aegina",
-   "brief": "It's Monday. A colleague asks about your weekend on Aegina. You say εσύ to each other.",
+   "brief": "It’s Monday. A colleague asks about your weekend on Aegina. You say εσύ to each other.",
    "turns": [
     {
      "npc": "Γεια! Πώς πέρασες το Σαββατοκύριακο;",
@@ -2554,8 +2554,8 @@
     },
     {
      "npc": "Κολύμπησες; Η θάλασσα δεν είναι κρύα τώρα;",
-     "npcEn": "You swam? Isn't the sea cold now?",
-     "intent": "Say yes, it's very cold, but you swam twice.",
+     "npcEn": "You swam? Isn’t the sea cold now?",
+     "intent": "Say yes, it’s very cold, but you swam twice.",
      "accept": [
       "Ναι, είναι πολύ κρύα, αλλά κολύμπησα δύο φορές.",
       "Είναι πολύ κρύα, αλλά κολύμπησα δύο φορές!",
@@ -2825,7 +2825,7 @@
   {
    "id": "a1-10-w2",
    "title": "A message about your weekend",
-   "prompt": "Write a message of about 60 words to a friend (εσύ) about your weekend: what you did on Saturday and on Sunday. At the end, ask about your friend's weekend.",
+   "prompt": "Write a message of about 60 words to a friend (εσύ) about your weekend: what you did on Saturday and on Sunday. At the end, ask about your friend’s weekend.",
    "minWords": 45,
    "maxWords": 90,
    "plan": [
@@ -2931,7 +2931,7 @@
   {
    "kind": "type",
    "lesson": "a1-10-l1",
-   "en": "We've just done the shopping.",
+   "en": "We’ve just done the shopping.",
    "x": "Μόλις ψωνίσαμε."
   },
   {
@@ -3008,8 +3008,8 @@
    "lesson": "a1-10-l3",
    "q": "Δεν ___ ακόμα στο λιμάνι. (φτάνω, we)",
    "x": "φτάσαμε",
-   "en": "We haven't arrived at the harbour yet.",
-   "why": "Haven't yet: δεν + the past + ακόμα."
+   "en": "We haven’t arrived at the harbour yet.",
+   "why": "Haven’t yet: δεν + the past + ακόμα."
   },
   {
    "kind": "type",

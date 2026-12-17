@@ -245,10 +245,11 @@
           var v = it.inp.value, o = it.o, x = o.r[1]; D.clear(it.fb); if (!v.trim()) { it.inp.className = 'field cell'; return; } any = true;
           var alts = String(x).split(/\s*[,\/]\s*/).filter(Boolean), g = D.grade(v, { x: alts[0], alts: alts.slice(1) });
           if (g.near && alts.some(function (a) { return D.addedAccent(v, a); })) g = { ok: false };
-          it.inp.className = 'field cell ' + (g.ok ? 'good' : 'bad'); it.fb.className = 'fb small ' + (g.ok ? 'good' : 'bad');
-          if (g.ok) it.fb.appendChild(document.createTextNode(g.near && g.note ? g.note : 'Right'));
+          var k = g.ok ? 'good' : g.near ? 'near' : 'bad'; it.inp.className = 'field cell ' + k; it.fb.className = 'fb small ' + k;
+          if (g.ok) it.fb.appendChild(document.createTextNode(g.near && g.note ? g.note : 'Right.'));
+          else if (g.near) it.fb.appendChild(document.createTextNode(D.dot('Almost. ' + (g.note || ''))));
           else {
-            it.fb.appendChild(document.createTextNode('Not yet. It is '));
+            it.fb.appendChild(document.createTextNode('Not quite. It is '));
             var sp = D.el('span', 'tx drillform'); sp.lang = D.lang.bcp; sp.dir = D.lang.dir; if (o.r[2]) sp.innerHTML = o.r[2]; else sp.textContent = x; it.fb.appendChild(sp);
             if (/\s/.test(String(v).trim()) && /\s/.test(x) && D.html) { it.fb.appendChild(D.el('br')); it.fb.appendChild(D.html('span', 'small', D.diff(v, x))); }
           }

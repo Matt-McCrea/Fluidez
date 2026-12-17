@@ -60,7 +60,7 @@ const chapters = fs.readdirSync(R + 'desk/el/data/ch').filter(f => /\.js$/.test(
 out.fix = []; const lines = [];
 chapters.forEach(c => {
   (c.lessons || []).forEach(l => (l.sets || []).forEach(s => { if (s.kind === 'fix') (s.items || []).forEach(i => { if (i.bad && i.x) out.fix.push({ u: c.id, b: c.band, bad: i.bad, x: i.x, alts: i.alts || undefined, en: i.en, why: i.why }); }); }));
-  const add = (x, en) => { if (x && en && typeof x === 'string') lines.push({ u: c.id, x, en }); };
+  const add = (x, en) => { if (x && en && typeof x === 'string') lines.push({ u: c.id, b: c.band, x, en }); };
   (c.dictation || []).concat(c.translate || []).forEach(b => (b.lines || []).forEach(s => add(s.x, s.en)));
   (c.back || []).forEach(b => (b.sents || []).forEach(s => add(s.x, s.en)));
   (c.story || []).concat(c.texts || [], c.hear || []).forEach(s => { (s.lines || []).forEach(l => add(l.x, l.en)); (s.paras || []).forEach(p => [].concat(p).forEach(l => l && add(l.x, l.en))); });
@@ -71,18 +71,20 @@ VERBS.forEach(v => { ['pres', 'impf', 'aor', 'dep'].forEach(k => (v[k] || []).fo
 const CL = new Set('μου σου του της μας σας τους με σε τον την το τις τα τη'.split(' ')), PRE = new Set('θα να δεν μην που και αν ότι όταν αλλά πως'.split(' ')), PUNCT = /^[.,;!?…:]$/;
 const seen = new Set(); out.pron = [];
 lines.forEach(o => {
-  const toks = nfc(o.x).replace(/[«»"]/g, '').match(/[\p{L}\p{M}']+|[.,;!?…:]|\d+/gu); if (!toks || seen.has(o.x)) return; const L = toks.map(t => t.toLowerCase());
+  const toks = nfc(o.x).replace(/"/g, '').match(/[\p{L}\p{M}']+|[.,;!?…:]|\d+|[«»]/gu); if (!toks || seen.has(o.x)) return; const L = toks.map(t => t.toLowerCase());
   /* one sentence: cut at the stops around the cluster */
   for (let i = 0; i < L.length; i++) {
     if (!CL.has(L[i])) continue; let j = i; while (j < L.length && CL.has(L[j]) && j - i < 2) j++;
-    const prev = i === 0 || PUNCT.test(L[i - 1]) || PRE.has(L[i - 1]); let a = -1, z = -1, kind = '', cl;
+    const prev = i === 0 || PUNCT.test(L[i - 1]) || L[i - 1] === '«' || PRE.has(L[i - 1]); let a = -1, z = -1, kind = '', cl;
     if (prev && j < L.length && vf.has(L[j])) { a = i; z = j + 1; kind = 'before'; cl = toks.slice(i, j).concat(toks[j]); }
     else if (i > 0 && imp.has(L[i - 1]) && (j >= L.length || PUNCT.test(L[j]))) { a = i - 1; z = j; kind = 'after'; cl = toks.slice(i - 1, j); }
     if (a < 0) continue;
     let s0 = a; while (s0 > 0 && !/^[.!?;…]$/.test(toks[s0 - 1])) s0--; let s1 = z; while (s1 < toks.length && !/^[.!?;…]$/.test(toks[s1])) s1++; if (s1 < toks.length) s1++;
     const sent = toks.slice(s0, s1), left = toks.slice(s0, a), right = toks.slice(z, s1); if (sent.length < 3 || sent.length > 12 || sent.length !== toks.length) continue;
-    const join = t => t.join(' ').replace(/ ([.,;!?…:])/g, '$1');
-    seen.add(o.x); out.pron.push({ u: o.u, k: (j - i > 1 ? 'two' : 'one') + kind, l: join(left), c: cl, r: join(right), e: o.en, x: join(sent) }); break;
+    /* a quote stays whole, with its guillemets: never half of one */
+    const q = t => t.filter(x => x === '«').length - t.filter(x => x === '»').length; if (q(sent) !== 0 || q(left) < 0) continue;
+    const join = t => t.join(' ').replace(/ ([.,;!?…:»])/g, '$1').replace(/« /g, '«');
+    seen.add(o.x); out.pron.push({ u: o.u, b: o.b, k: (j - i > 1 ? 'two' : 'one') + kind, l: join(left), c: cl, r: join(right), e: o.en, x: join(sent) }); break;
   }
 });
 /* a good mix: all the two-pronoun lines, the commands, and a share of the single ones */

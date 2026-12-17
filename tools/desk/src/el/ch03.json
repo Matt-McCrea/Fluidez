@@ -14,8 +14,8 @@
   {
    "id": "a1-03-l1",
    "title": "Letters 3",
-   "canDo": "read the letter pairs αυ, ευ, μπ, ντ, γκ, τσ and signs in capitals",
-   "intro": "The last letter pairs: αυ and ευ, μπ, ντ, γκ, γγ, τσ and τζ, and the two dots that split a pair. Then signs in capitals, which have no accent.",
+   "canDo": "read the letter pairs μπ, ντ, γκ, γγ, τσ and τζ, the two dots, and signs in capitals",
+   "intro": "The last letter pairs: μπ, ντ, γκ, γγ, τσ and τζ, and the two dots that split a pair. Then signs in capitals, which have no accent.",
    "words": [
     {
      "x": "η λαϊκή",
@@ -91,53 +91,6 @@
    "blocks": [
     {
      "t": "h",
-     "text": "αυ and ευ"
-    },
-    {
-     "t": "table",
-     "head": [
-      "Letters",
-      "Said",
-      "When",
-      "Example"
-     ],
-     "targetCols": [
-      0,
-      3
-     ],
-     "rows": [
-      [
-       "αυ",
-       "av",
-       "before a vowel or β γ δ ζ λ μ ν ρ",
-       "αύριο (ávrio), αυγό (avghó)"
-      ],
-      [
-       "αυ",
-       "af",
-       "before θ κ ξ π σ τ φ χ ψ",
-       "αυτό (aftó), this"
-      ],
-      [
-       "ευ",
-       "ev",
-       "before a vowel or β γ δ ζ λ μ ν ρ",
-       "ευρώ (evró), euro"
-      ],
-      [
-       "ευ",
-       "ef",
-       "before θ κ ξ π σ τ φ χ ψ",
-       "ευχαριστώ (efkharistó)"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "html": "Never ow or you: <b>αυτό</b> (aftó) is aftó, <b>ευρώ</b> (evró) is evró."
-    },
-    {
-     "t": "h",
      "text": "Two dots: a pair split in two"
     },
     {
@@ -201,7 +154,7 @@
     },
     {
      "t": "p",
-     "html": "In quick speech many Athenians drop the n between vowels, so εντάξει can sound like edáksi; both are right. One common word is different: <b>συγγνώμη</b> (sighnómi)."
+     "html": "In quick speech many Athenians drop the n between vowels, so εντάξει (endáksi) can sound like edáksi; both are right. One common word is different: <b>συγγνώμη</b> (sighnómi)."
     },
     {
      "t": "h",
@@ -322,11 +275,10 @@
     },
     {
      "t": "note",
-     "html": "<b>Watch out</b><br><i>αυτό</i> said owtó: aftó.<br><i>ντομάτα</i> said with an n: domáta.<br><i>ΤΣΑΙ</i> on a sign: <i>ΤΣΑΪ</i>."
+     "html": "<b>Watch out</b><br><i>ντομάτα</i> said with an n is wrong: domáta.<br><i>ΤΣΑΙ</i> on a sign is wrong: <i>ΤΣΑΪ</i>."
     }
    ],
    "rules": [
-    "αυ, ευ: av, ev before a vowel or β γ δ ζ λ μ ν ρ; af, ef before the other consonants.",
     "μπ, ντ, γκ: b, d, g at the start of a word, mb, nd, ng between vowels. γγ is ng, τσ is ts, τζ is dz.",
     "Two dots split a pair: λαϊκή. Signs in capitals have no accent: ΕΞΟΔΟΣ, ΤΣΑΪ."
    ],
@@ -337,44 +289,44 @@
      "help": "Choose the sound the letters make.",
      "items": [
       {
-       "q": "Which sound does αυ make in αύριο?",
+       "q": "Which sound does ντ make in ντομάτα?",
        "options": [
-        "av",
-        "af",
-        "ow"
-       ],
-       "answer": 0,
-       "why": "Before a vowel or ρ, αυ is av: ávrio."
-      },
-      {
-       "q": "Which sound does αυ make in αυτό?",
-       "options": [
-        "av",
-        "ow",
-        "af"
-       ],
-       "answer": 2,
-       "why": "Before τ, αυ is af: aftó."
-      },
-      {
-       "q": "Which sound does ευ make in ευχαριστώ?",
-       "options": [
-        "you",
-        "ef",
-        "ev"
+        "nt",
+        "d",
+        "t"
        ],
        "answer": 1,
-       "why": "Before χ, ευ is ef: efkharistó."
+       "why": "At the start of a word, ντ is d: domáta."
       },
       {
-       "q": "Which sound does ευ make in ευρώ?",
+       "q": "Which sound does γκ make in γκρι?",
        "options": [
-        "ev",
-        "ef",
-        "you"
+        "g",
+        "k",
+        "ng"
        ],
        "answer": 0,
-       "why": "Before ρ, ευ is ev: evró."
+       "why": "At the start of a word, γκ is g: gri."
+      },
+      {
+       "q": "Which sound does τζ make in τζατζίκι?",
+       "options": [
+        "ts",
+        "dz",
+        "j"
+       ],
+       "answer": 1,
+       "why": "τζ is dz: dzadzíki."
+      },
+      {
+       "q": "Which letters say b at the start of a word?",
+       "options": [
+        "μπ",
+        "ντ",
+        "β"
+       ],
+       "answer": 0,
+       "why": "μπ is b at the start: μπανάνα (banána). β is v."
       },
       {
        "q": "Which sound does μπ make in μπανάνα?",
@@ -432,7 +384,7 @@
         "exit"
        ],
        "answer": 2,
-       "why": "ΕΞΟΔΟΣ (η έξοδος) is the exit.",
+       "why": "ΕΞΟΔΟΣ (η έξοδος) means the exit.",
        "tr": "éksodhos"
       },
       {
@@ -456,7 +408,7 @@
         "open"
        ],
        "answer": 1,
-       "why": "ΕΙΣΟΔΟΣ (η είσοδος) is the entrance.",
+       "why": "ΕΙΣΟΔΟΣ (η είσοδος) means the entrance.",
        "tr": "ísodhos"
       },
       {
@@ -781,7 +733,7 @@
     },
     {
      "t": "p",
-     "html": "Spell the endings with care: -ω for I, never -ο; -εις for you and -ει for he or she, never -ις or -ι. γράφεις and γράφει differ only by the s."
+     "html": "Spell the endings with care: -ω for I, never -ο; -εις for you and -ει for he or she, never -ις or -ι. γράφεις (ghráfis) and γράφει (ghráfi) differ only by the s."
     },
     {
      "t": "h",
@@ -841,7 +793,7 @@
     },
     {
      "t": "p",
-     "html": "τρώει has two syllables: tró-i. People also say ακούνε for they hear. <b>Με λένε Ντάνιελ</b> (Me léne Dányel) is word for word they call me Daniel."
+     "html": "τρώει (trói) has two syllables: tró-i. People also say ακούνε (akoúne) for they hear. <b>Με λένε Ντάνιελ</b> (Me léne Dányel) is word for word they call me Daniel."
     },
     {
      "t": "h",
@@ -859,7 +811,7 @@
     },
     {
      "t": "p",
-     "html": "κάνω is both do and make. A question has the same words as a statement, with ; at the end. δεν goes before the verb."
+     "html": "κάνω (káno) is both do and make. A question has the same words as a statement, with ; at the end. δεν (dhen) goes before the verb."
     },
     {
      "t": "ex",
@@ -898,7 +850,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Watch out</b><br><i>γράφο</i>, <i>γράφι</i>: <i>γράφω</i>, <i>γράφει</i>.<br><i>Είμαι τρώω</i>: <i>Τρώω</i>.<br><i>Ψάχνω για το εισιτήριο</i>: <i>Ψάχνω το εισιτήριο</i>."
+     "html": "<b>Watch out</b><br><i>γράφο</i> is wrong: <i>γράφω</i> (ghráfo).<br><i>γράφι</i> is wrong: <i>γράφει</i> (ghráfi).<br><i>Είμαι τρώω</i> (Íme tróo) is wrong: <i>Τρώω</i> (Tróo).<br><i>Ψάχνω για το εισιτήριο</i> (Psákhno ya to isitíryo) is wrong: <i>Ψάχνω το εισιτήριο</i> (Psákhno to isitíryo)."
     }
    ],
    "rules": [
@@ -949,7 +901,7 @@
        "tr": "Poú ménete, kiría Eléni?"
       },
       {
-       "q": "Η Ελένη ___ εδώ.",
+       "q": "Η Ελένη ___ εδώ. (I Eléni ___ edhó.)",
        "en": "Eleni lives here. (I Eléni ___ edhó.)",
        "options": [
         "μένω (méno)",
@@ -960,7 +912,7 @@
        "why": "she: μένει."
       },
       {
-       "q": "Άρη, τι ___;",
+       "q": "Άρη, τι ___; (Ári, ti ___?)",
        "en": "Aris, what are you doing? (Ári, ti ___?)",
        "options": [
         "κάνει (káni)",
@@ -971,7 +923,7 @@
        "why": "A child, εσύ: κάνεις."
       },
       {
-       "q": "Ο Άρης ___ ψωμί.",
+       "q": "Ο Άρης ___ ψωμί. (O Áris ___ psomí.)",
        "en": "Aris is eating bread. (O Áris ___ psomí.)",
        "options": [
         "τρώει (trói)",
@@ -982,7 +934,7 @@
        "why": "he: τρώει."
       },
       {
-       "q": "Εμείς ___ το μετρό.",
+       "q": "Εμείς ___ το μετρό. (Emís ___ to metró.)",
        "en": "We take the metro. (Emís ___ to metró.)",
        "options": [
         "παίρνετε (pérnete)",
@@ -993,7 +945,7 @@
        "why": "we: παίρνουμε."
       },
       {
-       "q": "Κυρία Ελένη, ___ το περιοδικό;",
+       "q": "Κυρία Ελένη, ___ το περιοδικό; (Kiría Eléni, ___ to peryodhikó?)",
        "en": "Mrs Eleni, are you reading the magazine? (Kiría Eléni, ___ to periodhikó?)",
        "options": [
         "διαβάζεις (dhyavázis)",
@@ -1004,7 +956,7 @@
        "why": "κυρία: polite εσείς, so διαβάζετε."
       },
       {
-       "q": "Η Μαρίνα και ο Άρης ___ ψωμί.",
+       "q": "Η Μαρίνα και ο Άρης ___ ψωμί. (I Marína ke o Áris ___ psomí.)",
        "en": "Marina and Aris are buying bread. (I Marína ke o Áris ___ psomí.)",
        "options": [
         "αγοράζουν (aghorázoun)",
@@ -1015,7 +967,7 @@
        "why": "they: αγοράζουν."
       },
       {
-       "q": "Τι ___, Μαρίνα; Δεν ακούω.",
+       "q": "Τι ___, Μαρίνα; Δεν ακούω. (Ti ___, Marína? Dhen akoúo.)",
        "en": "What are you saying, Marina? I can’t hear. (Ti ___, Marína? Dhen akoúo.)",
        "options": [
         "λέει (léi)",
@@ -1340,7 +1292,7 @@
     },
     {
      "t": "p",
-     "html": "The thing or person a verb acts on, the object, is in the accusative. So is a noun after a preposition such as από, με or για."
+     "html": "The thing or person a verb acts on, the object, is in the accusative. So is a noun after a preposition such as από, με (apó, me) or για (ya)."
     },
     {
      "t": "table",
@@ -1387,7 +1339,7 @@
      "items": [
       "Masculine nouns drop the final ς: <b>ο φίλος, τον φίλο</b> (o fílos, ton fílo); <b>ο πωλητής, τον πωλητή</b> (o politís, ton polití); <b>ο περιπτεράς, τον περιπτερά</b> (o peripterás, ton peripterá).",
       "Feminine and neuter nouns do not change: <b>η πατάτα, την πατάτα</b> (i patáta, tin patáta); <b>το τυρί, το τυρί</b> (to tirí, to tirí).",
-      "τη(ν) keeps its ν before a vowel and κ π τ ξ ψ μπ ντ γκ τσ τζ: <b>την Αθήνα, την πατάτα</b> (tin Athína, tin patáta). Elsewhere it drops it: <b>τη Μαρίνα, τη λαϊκή</b> (ti Marína, ti laïkí). τον and έναν always keep it."
+      "τη(ν) keeps its ν before a vowel and κ π τ ξ ψ μπ ντ γκ τσ τζ: <b>την Αθήνα, την πατάτα</b> (tin Athína, tin patáta). Elsewhere it drops it: <b>τη Μαρίνα, τη λαϊκή</b> (ti Marína, ti laïkí). τον (ton) and έναν (énan) always keep it."
      ]
     },
     {
@@ -1439,7 +1391,7 @@
     },
     {
      "t": "p",
-     "html": "A kilo of has no of: the food comes straight after the amount. ντομάτες and ελιές are plural; learn these phrases whole."
+     "html": "A kilo of has no of: the food comes straight after the amount. ντομάτες (domátes) and ελιές (elyés) are plural; learn these phrases whole."
     },
     {
      "t": "h",
@@ -1500,11 +1452,11 @@
     },
     {
      "t": "p",
-     "html": "The units follow: <b>τριάντα πέντε</b> (triánda pénde) (35), <b>ενενήντα εννιά</b> (enenínda enyá) (99). One, three and four agree with what you count: <b>είκοσι ένα ευρώ</b> (íkosi éna evró), <b>τριάντα τρία ευρώ</b> (triánda tría evró) (ευρώ is neuter), but <b>σαράντα τέσσερις γυναίκες</b> (saránda téseris yinékes). A price such as 3,50 € is <b>τρία πενήντα</b> (tría penínda); the comma is the decimal point."
+     "html": "The units follow: <b>τριάντα πέντε</b> (triánda pénde) (35), <b>ενενήντα εννιά</b> (enenínda enyá) (99). One, three and four agree with what you count: <b>είκοσι ένα ευρώ</b> (íkosi éna evró), <b>τριάντα τρία ευρώ</b> (triánda tría evró), but <b>σαράντα τέσσερις γυναίκες</b> (saránda téseris yinékes). A price such as 3,50 € is <b>τρία πενήντα</b> (tría penínda); the comma is the decimal point."
     },
     {
      "t": "note",
-     "html": "<b>Watch out</b><br><i>Θέλω ο καφές</i>: <i>Θέλω τον καφέ</i>.<br><i>Ένα κιλό από ντομάτες</i>: <i>Ένα κιλό ντομάτες</i>.<br><i>Τρεις ευρώ</i>: <i>Τρία ευρώ</i>."
+     "html": "<b>Watch out</b><br><i>Θέλω ο καφές</i> (Thélo o kafés) is wrong: <i>Θέλω τον καφέ</i> (Thélo ton kafé).<br><i>Ένα κιλό από ντομάτες</i> (Éna kiló apó domátes) is wrong: <i>Ένα κιλό ντομάτες</i> (Éna kiló domátes).<br><i>Τρεις ευρώ</i> (Tris evró) is wrong: <i>Τρία ευρώ</i> (Tría evró)."
     }
    ],
    "rules": [
@@ -1519,7 +1471,7 @@
      "help": "Choose the word that fits.",
      "items": [
       {
-       "q": "Θέλω ___ καφέ.",
+       "q": "Θέλω ___ καφέ. (Thélo ___ kafé.)",
        "en": "I’d like the coffee. (Thélo ___ kafé.)",
        "options": [
         "τον (ton)",
@@ -1530,7 +1482,7 @@
        "why": "Object of θέλω, masculine: τον καφέ."
       },
       {
-       "q": "Ψάχνω ___ πωλητή.",
+       "q": "Ψάχνω ___ πωλητή. (Psákhno ___ polití.)",
        "en": "I’m looking for the stallholder. (Psákhno ___ polití.)",
        "options": [
         "ο (o)",
@@ -1541,7 +1493,7 @@
        "why": "Object, masculine: τον πωλητή."
       },
       {
-       "q": "Ξέρεις ___ Μαρίνα;",
+       "q": "Ξέρεις ___ Μαρίνα; (Kséris ___ Marína?)",
        "en": "Do you know Marina? (Kséris ___ Marína?)",
        "options": [
         "η (i)",
@@ -1552,7 +1504,7 @@
        "why": "Object, feminine: τη Μαρίνα."
       },
       {
-       "q": "Ο Ντάνιελ είναι με ___ Στέλιο.",
+       "q": "Ο Ντάνιελ είναι με ___ Στέλιο. (O Dányel íne me ___ Stélyo.)",
        "en": "Daniel is with Stelios. (O Dányel íne me ___ Stélyo.)",
        "options": [
         "ο (o)",
@@ -1563,7 +1515,7 @@
        "why": "με takes the object form: τον Στέλιο."
       },
       {
-       "q": "Ένα κιλό ___, παρακαλώ.",
+       "q": "Ένα κιλό ___, παρακαλώ. (Éna kiló ___, parakaló.)",
        "en": "A kilo of tomatoes, please. (Éna kiló ___, parakaló.)",
        "options": [
         "από ντομάτες (apó domátes)",
@@ -1574,7 +1526,7 @@
        "why": "No word for of: ένα κιλό ντομάτες."
       },
       {
-       "q": "Το κιλό κάνει ___ ευρώ.",
+       "q": "Το κιλό κάνει ___ ευρώ. (To kiló káni ___ evró.)",
        "en": "A kilo is three euros. (To kiló káni ___ evró.)",
        "options": [
         "τρεις (tris)",
@@ -2904,7 +2856,7 @@
  "dictation": [
   {
    "id": "a1-03-d1",
-   "title": "Dictation: at the market",
+   "title": "At the market",
    "lines": [
     {
      "x": "Αύριο αγοράζω ένα κιλό ντομάτες.",
@@ -3083,7 +3035,7 @@
   {
    "id": "a1-03-sc1",
    "title": "At the vegetable stall",
-   "brief": "At a market stall you buy tomatoes, lemons and cheese. The stallholder is an older woman: use εσείς.",
+   "brief": "At a market stall you buy tomatoes, lemons and cheese. The stallholder is an older woman: use εσείς (esís).",
    "turns": [
     {
      "npc": "Καλημέρα σας! Τι θέλετε;",
@@ -3526,7 +3478,7 @@
     "tomato"
    ],
    "answer": 0,
-   "why": "τσάντα (tsánda) is bag.",
+   "why": "τσάντα (tsánda) means bag.",
    "tr": "tsánda"
   },
   {
@@ -3562,7 +3514,7 @@
   {
    "kind": "choose",
    "lesson": "a1-03-l2",
-   "q": "Ο Ντάνιελ ___ το περίπτερο.",
+   "q": "Ο Ντάνιελ ___ το περίπτερο. (O Dányel ___ to períptero.)",
    "en": "Daniel is drawing the kiosk. (O Dányel ___ to períptero.)",
    "options": [
     "ζωγραφίζω (zoghrafízo)",
@@ -3635,7 +3587,7 @@
   {
    "kind": "choose",
    "lesson": "a1-03-l3",
-   "q": "Ψάχνω ___ περιπτερά.",
+   "q": "Ψάχνω ___ περιπτερά. (Psákhno ___ peripterá.)",
    "en": "I’m looking for the kiosk keeper. (Psákhno ___ peripterá.)",
    "options": [
     "ο (o)",
@@ -3686,7 +3638,7 @@
   {
    "kind": "choose",
    "lesson": "a1-03-l3",
-   "q": "Το τυρί κάνει ___ ευρώ.",
+   "q": "Το τυρί κάνει ___ ευρώ. (To tirí káni ___ evró.)",
    "en": "The cheese is thirteen euros. (To tirí káni ___ evró.)",
    "options": [
     "δεκατρία (dhekatría)",

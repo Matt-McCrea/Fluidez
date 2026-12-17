@@ -192,13 +192,13 @@
     {
      "t": "list",
      "items": [
-      "<i>Ο κλιματισμός δεν λειτουργεί.</i> The air conditioning isn't working. <i>ο κλιματισμός</i> is the system; <i>το κλιματιστικό</i> is the unit on the wall.",
+      "<i>Ο κλιματισμός δεν λειτουργεί.</i> The air conditioning isn’t working. <i>ο κλιματισμός</i> is the system; <i>το κλιματιστικό</i> is the unit on the wall.",
       "<i>Το δωμάτιο είναι βρόμικο: λεκέδες στη μοκέτα, μαλλιά στο μπάνιο, μια κατσαρίδα στα πλακάκια.</i> The room is dirty: stains on the carpet, hair in the bathroom, a cockroach on the tiles.",
       "<i>Το στρώμα είναι λεκιασμένο.</i> The mattress is stained.",
       "<i>Μυρίζει μούχλα.</i> It smells of mould. No article and no preposition: <i>μυρίζει καφέ, μυρίζει θάλασσα</i>.",
       "<i>Το ψυγείο βουίζει όλη νύχτα.</i> The fridge hums all night.",
-      "<i>Το ρολό δεν κατεβαίνει.</i> The roller shutter won't come down.",
-      "<i>Ο δρόμος είναι θορυβώδης και δεν υπάρχει ηχομόνωση.</i> The street is noisy and there's no soundproofing."
+      "<i>Το ρολό δεν κατεβαίνει.</i> The roller shutter won’t come down.",
+      "<i>Ο δρόμος είναι θορυβώδης και δεν υπάρχει ηχομόνωση.</i> The street is noisy and there’s no soundproofing."
      ]
     },
     {
@@ -256,7 +256,7 @@
      "items": [
       "<i>αφόρητος</i>: unbearable, of what you feel: <i>αφόρητη ζέστη, αφόρητος θόρυβος, αφόρητος πόνος</i>",
       "<i>ανυπόφορος</i>: unbearable, also of a person or a situation: <i>Ο γείτονας είναι ανυπόφορος. Η κατάσταση έγινε ανυπόφορη.</i>",
-      "<i>Δεν έκλεισα μάτι.</i> I didn't sleep a wink."
+      "<i>Δεν έκλεισα μάτι.</i> I didn’t sleep a wink."
      ]
     },
     {
@@ -264,7 +264,7 @@
      "items": [
       {
        "x": "Ο κλιματισμός δεν λειτουργεί από χτες το βράδυ.",
-       "en": "The air conditioning hasn't been working since last night."
+       "en": "The air conditioning hasn’t been working since last night."
       },
       {
        "x": "Το δωμάτιο ήταν θορυβώδες, γιατί έβλεπε στον δρόμο.",
@@ -288,11 +288,11 @@
       },
       {
        "x": "Το ψυγείο βούιξε όλη νύχτα και δεν έκλεισα μάτι.",
-       "en": "The fridge hummed all night and I didn't sleep a wink."
+       "en": "The fridge hummed all night and I didn’t sleep a wink."
       },
       {
        "x": "Το ρολό δεν κατεβαίνει, και τα φώτα του δρόμου μπαίνουν στο δωμάτιο.",
-       "en": "The roller shutter won't come down, and the street lights come into the room."
+       "en": "The roller shutter won’t come down, and the street lights come into the room."
       },
       {
        "x": "Ζητήσαμε ένα δωμάτιο που να βλέπει στο αίθριο.",
@@ -381,7 +381,7 @@
       },
       {
        "q": "Δεν μπορώ να κοιμηθώ, ο θόρυβος είναι ___.",
-       "en": "I can't sleep, the noise is unbearable.",
+       "en": "I can’t sleep, the noise is unbearable.",
        "options": [
         "αφόρητος",
         "αφόρητη",
@@ -415,14 +415,14 @@
       {
        "x": "Το ψυγείο βουίζει όλη νύχτα.",
        "q": "Ποιο είναι το πρόβλημα;",
-       "en": "What's the problem?",
+       "en": "What’s the problem?",
        "options": [
         "Το ψυγείο δεν δουλεύει.",
         "Το ψυγείο κάνει θόρυβο.",
         "Το ψυγείο μυρίζει."
        ],
        "optionsEn": [
-        "The fridge doesn't work.",
+        "The fridge doesn’t work.",
         "The fridge makes a noise.",
         "The fridge smells."
        ],
@@ -440,11 +440,11 @@
        ],
        "optionsEn": [
         "He slept very well.",
-        "He didn't open the window.",
-        "He didn't sleep at all."
+        "He didn’t open the window.",
+        "He didn’t sleep at all."
        ],
        "answer": 2,
-       "why": "Δεν έκλεισα μάτι: I didn't sleep a wink."
+       "why": "Δεν έκλεισα μάτι: I didn’t sleep a wink."
       },
       {
        "x": "Ο καινούργιος μας γείτονας είναι ανυπόφορος.",
@@ -456,16 +456,16 @@
         "Δεν τον έχει γνωρίσει ακόμα."
        ],
        "optionsEn": [
-        "She can't stand him.",
+        "She can’t stand him.",
         "She finds him very quiet.",
-        "She hasn't met him yet."
+        "She hasn’t met him yet."
        ],
        "answer": 0,
        "why": "ανυπόφορος: unbearable."
       },
       {
        "q": "Δεν υπάρχει ___, και ακούμε κάθε λέξη από το διπλανό δωμάτιο.",
-       "en": "There's no soundproofing, and we hear every word from the next room.",
+       "en": "There’s no soundproofing, and we hear every word from the next room.",
        "options": [
         "καθαριότητα",
         "ηχομόνωση",
@@ -490,7 +490,7 @@
       {
        "q": "Δεν μου αρέσουν οι ___ δρόμοι. (θορυβώδης)",
        "x": "θορυβώδεις",
-       "en": "I don't like noisy streets."
+       "en": "I don’t like noisy streets."
       },
       {
        "q": "Πήραμε δωμάτιο στο πίσω μέρος, μακριά από τον ___ δρόμο. (θορυβώδης)",
@@ -534,7 +534,7 @@
      "help": "Type the Greek.",
      "items": [
       {
-       "en": "The air conditioning isn't working.",
+       "en": "The air conditioning isn’t working.",
        "x": "Ο κλιματισμός δεν λειτουργεί.",
        "alts": [
         "Ο κλιματισμός δεν δουλεύει.",
@@ -558,7 +558,7 @@
        ]
       },
       {
-       "en": "I didn't sleep a wink.",
+       "en": "I didn’t sleep a wink.",
        "x": "Δεν έκλεισα μάτι.",
        "alts": [
         "Δεν έκλεισα μάτι όλη νύχτα.",
@@ -566,7 +566,7 @@
        ]
       },
       {
-       "en": "There's a cockroach on the bathroom tiles.",
+       "en": "There’s a cockroach on the bathroom tiles.",
        "x": "Υπάρχει μια κατσαρίδα στα πλακάκια του μπάνιου.",
        "alts": [
         "Υπάρχει μία κατσαρίδα στα πλακάκια του μπάνιου.",
@@ -596,7 +596,7 @@
        ]
       },
       {
-       "en": "The street is noisy and there's no soundproofing.",
+       "en": "The street is noisy and there’s no soundproofing.",
        "x": "Ο δρόμος είναι θορυβώδης και δεν υπάρχει ηχομόνωση.",
        "alts": [
         "Ο δρόμος είναι θορυβώδης, και δεν υπάρχει ηχομόνωση.",
@@ -608,7 +608,7 @@
     {
      "kind": "fix",
      "title": "Use of Greek: the extra word",
-     "help": "A hotel's house rules, line by line. Each line has one word too many: take it out.",
+     "help": "A hotel’s house rules, line by line. Each line has one word too many: take it out.",
      "items": [
       {
        "bad": "Οι πελάτες παρακαλούνται να αφήνουν το κλειδί στη ρεσεψιόν κάθε φορά που να βγαίνουν από το ξενοδοχείο.",
@@ -766,20 +766,20 @@
     },
     {
      "t": "p",
-     "html": "<i>θα</i> and the imperfect makes a request softer. After <i>να</i> comes the perfective for one act."
+     "html": "<i>θα</i> and the imperfect makes a request softer. After <i>να</i> comes the dependent for one act."
     },
     {
      "t": "list",
      "items": [
-      "<i>Θα σας παρακαλούσα να μου δώσετε άλλο δωμάτιο.</i> I'd be grateful if you'd give me another room.",
+      "<i>Θα σας παρακαλούσα να μου δώσετε άλλο δωμάτιο.</i> I’d be grateful if you’d give me another room.",
       "<i>Μήπως θα ήταν δυνατόν να αλλάξουμε δωμάτιο;</i> Would it be possible to change rooms?",
       "<i>Θα μπορούσατε να στείλετε έναν τεχνικό;</i> Could you send a technician?",
-      "<i>Θα ήθελα να μιλήσω με τον υπεύθυνο.</i> I'd like to speak to the manager."
+      "<i>Θα ήθελα να μιλήσω με τον υπεύθυνο.</i> I’d like to speak to the manager."
      ]
     },
     {
      "t": "p",
-     "html": "<i>Σας παρακαλώ να</i> is plain and right too. <i>Θα σας παρακαλέσω να</i>, I'll ask you to, is what an official says when patience is running out."
+     "html": "<i>Σας παρακαλώ να</i> is plain and right too. <i>Θα σας παρακαλέσω να</i>, I’ll ask you to, is what an official says when patience is running out."
     },
     {
      "t": "h",
@@ -789,9 +789,9 @@
      "t": "list",
      "items": [
       "<i>Καταλαβαίνω, αλλά επιμένω.</i> I understand, but I insist.",
-      "<i>Αυτό είναι ανεπίτρεπτο.</i> That's unacceptable.",
-      "<i>Δεν είναι η πρώτη φορά.</i> It isn't the first time.",
-      "<i>Η αγένεια του υπαλλήλου με ενόχλησε περισσότερο από τον θόρυβο.</i> The clerk's rudeness bothered me more than the noise."
+      "<i>Αυτό είναι ανεπίτρεπτο.</i> That’s unacceptable.",
+      "<i>Δεν είναι η πρώτη φορά.</i> It isn’t the first time.",
+      "<i>Η αγένεια του υπαλλήλου με ενόχλησε περισσότερο από τον θόρυβο.</i> The clerk’s rudeness bothered me more than the noise."
      ]
     },
     {
@@ -813,9 +813,9 @@
       "<i>Απολογούμαι.</i> I apologise; very formal. In court it means I defend myself.",
       "<i>Ταλαιπωρηθήκατε πολύ.</i> You were put to a lot of trouble.",
       "<i>Ήταν μια αβλεψία.</i> It was an oversight.",
-      "<i>Θα θέλαμε να επανορθώσουμε.</i> We'd like to make amends. <i>ως επανόρθωση</i>: by way of amends.",
+      "<i>Θα θέλαμε να επανορθώσουμε.</i> We’d like to make amends. <i>ως επανόρθωση</i>: by way of amends.",
       "<i>Η βλάβη αποκαταστάθηκε.</i> The fault has been put right. <i>η αποκατάσταση</i> is also the restoration of an old building.",
-      "<i>Σας προσφέρουμε αναβάθμιση σε σουίτα.</i> We're offering you an upgrade to a suite.",
+      "<i>Σας προσφέρουμε αναβάθμιση σε σουίτα.</i> We’re offering you an upgrade to a suite.",
       "<i>δωρεάν ακύρωση</i>: free cancellation",
       "<i>η υποδοχή</i>: reception, on signs and in letters; people say <i>η ρεσεψιόν</i>."
      ]
@@ -888,7 +888,7 @@
      "items": [
       {
        "x": "Θα σας παρακαλούσα να μας δώσετε ένα δωμάτιο στο πίσω μέρος.",
-       "en": "I'd be grateful if you'd give us a room at the back."
+       "en": "I’d be grateful if you’d give us a room at the back."
       },
       {
        "x": "Μήπως θα ήταν δυνατόν να μιλήσω με τον υπεύθυνο;",
@@ -896,7 +896,7 @@
       },
       {
        "x": "Καταλαβαίνω ότι είστε γεμάτοι, αλλά επιμένω.",
-       "en": "I understand that you're full, but I insist."
+       "en": "I understand that you’re full, but I insist."
       },
       {
        "x": "Μια κατσαρίδα στο μπάνιο είναι ανεπίτρεπτη για ένα ξενοδοχείο.",
@@ -916,7 +916,7 @@
       },
       {
        "x": "Ως επανόρθωση, σας προσφέρουμε δωρεάν πρωινό.",
-       "en": "By way of amends, we're offering you free breakfast."
+       "en": "By way of amends, we’re offering you free breakfast."
       },
       {
        "x": "Ο τεχνικός αποκατέστησε τη βλάβη σε μία ώρα.",
@@ -946,7 +946,7 @@
     }
    ],
    "rules": [
-    "Polite: Θα σας παρακαλούσα να + the perfective; Μήπως θα ήταν δυνατόν να ...;",
+    "Polite: Θα σας παρακαλούσα να + the dependent; Μήπως θα ήταν δυνατόν να ...;",
     "άραγε only in a question: Θα έρθει άραγε;",
     "αποκαθιστώ: αποκατέστησα, but αποκαταστήσαμε; passive αποκαταστάθηκε",
     "Να είστε καλά: warm thanks, and an answer to thanks"
@@ -959,7 +959,7 @@
      "items": [
       {
        "q": "___ να μου δώσετε άλλο δωμάτιο.",
-       "en": "I'd be grateful if you'd give me another room.",
+       "en": "I’d be grateful if you’d give me another room.",
        "options": [
         "Θα σας παρακαλώ",
         "Θα σας παρακαλούσα",
@@ -1011,9 +1011,9 @@
         "Δεν θέλω να αλλάξω δωμάτιο."
        ],
        "optionsEn": [
-        "I'm sure they'll give us another room.",
-        "I wonder if they'll give us another room.",
-        "I don't want to change rooms."
+        "I’m sure they’ll give us another room.",
+        "I wonder if they’ll give us another room.",
+        "I don’t want to change rooms."
        ],
        "answer": 1,
        "why": "άραγε: I wonder."
@@ -1050,7 +1050,7 @@
       },
       {
        "q": "Η ___ του υπαλλήλου ήταν ανεπίτρεπτη.",
-       "en": "The clerk's rudeness was unacceptable.",
+       "en": "The clerk’s rudeness was unacceptable.",
        "options": [
         "ευγένεια",
         "αγένεια",
@@ -1103,7 +1103,7 @@
       {
        "q": "Θα σας ___ να μου δώσετε ένα ήσυχο δωμάτιο.",
        "x": "παρακαλούσα",
-       "en": "I'd be grateful if you'd give me a quiet room."
+       "en": "I’d be grateful if you’d give me a quiet room."
       },
       {
        "q": "Μήπως θα ήταν ___ να μας φέρετε μια θερμάστρα;",
@@ -1177,7 +1177,7 @@
        ]
       },
       {
-       "en": "It isn't the first time.",
+       "en": "It isn’t the first time.",
        "x": "Δεν είναι η πρώτη φορά.",
        "alts": [
         "Δεν είναι πρώτη φορά."
@@ -1301,8 +1301,8 @@
     },
     {
      "kind": "fix",
-     "title": "Editing: Sara's note to the manager",
-     "help": "Sara's first draft of a note for the hotel's manager, written at midnight. One mistake in each line: put it right.",
+     "title": "Editing: Sara’s note to the manager",
+     "help": "Sara’s first draft of a note for the hotel’s manager, written at midnight. One mistake in each line: put it right.",
      "items": [
       {
        "bad": "Θα σας παρακαλώ να διαβάσετε αυτό το σημείωμα πριν από την αναχώρησή μας.",
@@ -1325,7 +1325,7 @@
        "alts": [
         "Ο κλιματισμός δεν λειτουργούσε από τις εννέα το βράδυ."
        ],
-       "en": "The air conditioning wasn't working from nine in the evening.",
+       "en": "The air conditioning wasn’t working from nine in the evening.",
        "why": "άραγε only in a question; this is a statement."
       },
       {
@@ -1346,7 +1346,7 @@
       {
        "bad": "Αν θα μας είχατε δώσει από την αρχή ένα δωμάτιο στο πίσω μέρος, δεν θα είχαμε ταλαιπωρηθεί.",
        "x": "Αν μας είχατε δώσει από την αρχή ένα δωμάτιο στο πίσω μέρος, δεν θα είχαμε ταλαιπωρηθεί.",
-       "en": "If you had given us a room at the back from the start, we wouldn't have had such trouble.",
+       "en": "If you had given us a room at the back from the start, we wouldn’t have had such trouble.",
        "why": "No θα after αν: αν μας είχατε δώσει."
       },
       {
@@ -1355,7 +1355,7 @@
        "alts": [
         "Λόγω του θορύβου δεν μπορέσαμε να κοιμηθούμε πριν από τα μεσάνυχτα."
        ],
-       "en": "Because of the noise, we couldn't get to sleep before midnight.",
+       "en": "Because of the noise, we couldn’t get to sleep before midnight.",
        "why": "λόγω takes the genitive: λόγω του θορύβου."
       },
       {
@@ -1599,7 +1599,7 @@
     },
     {
      "t": "model",
-     "title": "The library's reply to Sara",
+     "title": "The library’s reply to Sara",
      "html": "Αξιότιμη κυρία Χιουζ,<br>σε απάντηση της επιστολής σας, σας πληροφορούμε ότι η βιβλιοθήκη μας έχει ένα μικρό αρχείο της οικογένειας Σγουρού. Σύμφωνα με το ευρετήριό μας, το υλικό παραχωρήθηκε στη βιβλιοθήκη το 1985 από μια απόγονο της οικογένειας. Περιλαμβάνει εμπορικά γράμματα και λογαριασμούς της δεκαετίας του 1870 και έξι φωτογραφίες. Τα πρωτότυπα μπορείτε να τα μελετήσετε στο αναγνωστήριο, με ραντεβού. Φωτοαντίγραφα δίνονται μόνο με γραπτή αίτηση.<br>Παραμένουμε στη διάθεσή σας.<br>Με εκτίμηση,<br>Θ. Αντωνιάδης, βιβλιοθηκονόμος"
     },
     {
@@ -1639,11 +1639,11 @@
       },
       {
        "x": "Το ρολόι του προπάππου μου είναι κειμήλιο της οικογένειας.",
-       "en": "My great-grandfather's watch is a family heirloom."
+       "en": "My great-grandfather’s watch is a family heirloom."
       },
       {
        "x": "Ο συγγραφέας κληροδότησε τα βιβλία του στη βιβλιοθήκη του νησιού.",
-       "en": "The writer left his books to the island's library in his will."
+       "en": "The writer left his books to the island’s library in his will."
       },
       {
        "x": "Σας πληροφορούμε ότι η παραλαβή των φωτοαντιγράφων γίνεται κάθε Τρίτη.",
@@ -1651,7 +1651,7 @@
       },
       {
        "x": "Κυκλοφορεί μια ανατύπωση του βιβλίου, αλλά το πρωτότυπο είναι σπάνιο.",
-       "en": "There's a reprint of the book about, but the original is rare."
+       "en": "There’s a reprint of the book about, but the original is rare."
       }
      ]
     }
@@ -1741,7 +1741,7 @@
        "optionsEn": [
         "When the writer moved house.",
         "When the town bought them.",
-        "After the writer's death."
+        "After the writer’s death."
        ],
        "answer": 2,
        "why": "κληροδοτώ: I leave in my will."
@@ -1766,7 +1766,7 @@
       {
        "x": "Σας πληροφορούμε ότι η βιβλιοθήκη θα είναι κλειστή τον Αύγουστο.",
        "q": "Πότε δεν μπορείτε να πάτε στη βιβλιοθήκη;",
-       "en": "When can't you go to the library?",
+       "en": "When can’t you go to the library?",
        "options": [
         "κάθε Δευτέρα",
         "τον Αύγουστο",
@@ -1881,12 +1881,12 @@
       {
        "q": "Στο ___ της βιβλιοθήκης, στο γράμμα Σ, βρήκαμε το όνομα Σγουρός.",
        "x": "ευρετήριο",
-       "en": "In the library's index, under the letter S, we found the name Sgouros."
+       "en": "In the library’s index, under the letter S, we found the name Sgouros."
       },
       {
        "q": "Το συνοδευτικό γράμμα της δισέγγονης ___ κατά λάθος στην αλληλογραφία της βιβλιοθήκης, και κανείς δεν το είχε διαβάσει.",
        "x": "αρχειοθετήθηκε",
-       "en": "The great-granddaughter's covering letter was filed by mistake in the library's correspondence, and nobody had read it."
+       "en": "The great-granddaughter’s covering letter was filed by mistake in the library’s correspondence, and nobody had read it."
       },
       {
        "q": "Το ___ του γράμματος είναι πολύ φθαρμένο.",
@@ -1901,7 +1901,7 @@
       {
        "q": "Τώρα ψάχνει την ___ δύο φωτογραφιών: δεν ξέρει από ποια οικογένεια ήρθαν.",
        "x": "προέλευση",
-       "en": "Now he is looking for where two photographs come from: he doesn't know which family they came from."
+       "en": "Now he is looking for where two photographs come from: he doesn’t know which family they came from."
       },
       {
        "q": "Το απόγευμα παίρνω το πλοίο. Θα βρούμε ___ τα κομμένα φύλλα στη Σύρο; Θερμούς χαιρετισμούς, Σάρα",
@@ -1918,7 +1918,7 @@
       {
        "bad": "Διαπιστώθηκαν ότι το φρένο του αυτοκινήτου δεν λειτουργούσε.",
        "x": "Διαπιστώθηκε ότι το φρένο του αυτοκινήτου δεν λειτουργούσε.",
-       "en": "It was found that the car's brake was not working.",
+       "en": "It was found that the car’s brake was not working.",
        "why": "With ότι after it, the verb stays singular: διαπιστώθηκε ότι."
       },
       {
@@ -1945,8 +1945,8 @@
       {
        "bad": "Αν βρέξει, θα αναβάλλουμε τη συνάντηση για την Πέμπτη.",
        "x": "Αν βρέξει, θα αναβάλουμε τη συνάντηση για την Πέμπτη.",
-       "en": "If it rains, we'll put the meeting off to Thursday.",
-       "why": "One act after θα: the perfective with one λ, θα αναβάλουμε."
+       "en": "If it rains, we’ll put the meeting off to Thursday.",
+       "why": "One act after θα: the dependent with one λ, θα αναβάλουμε."
       },
       {
        "bad": "Στη συνάντηση υπήρξε ευρύ συμμετοχή των κατοίκων.",
@@ -2008,7 +2008,7 @@
    "id": "b2-15-story",
    "title": "A cold night near Omonia",
    "band": "B2",
-   "recap": "March on Syros. A publisher in Athens has offered Sara a permanent post from September, and she has told no one. Markos's aunt Rosa has found a letter of 1881 in which Iakovos Vitalis writes that he kept his word to Mrs Sgourou. The diary's last pages, which might say what that promise was, are still missing.",
+   "recap": "March on Syros. A publisher in Athens has offered Sara a permanent post from September, and she has told no one. Markos’s aunt Rosa has found a letter of 1881 in which Iakovos Vitalis writes that he kept his word to Mrs Sgourou. The diary’s last pages, which might say what that promise was, are still missing.",
    "cast": [
     [
      "Σάρα",
@@ -2016,7 +2016,7 @@
     ],
     [
      "Κλειώ",
-     "Kleio Antoniou, 44, a lawyer in Ermoupoli, Sara's neighbour and friend"
+     "Kleio Antoniou, 44, a lawyer in Ermoupoli, Sara’s neighbour and friend"
     ]
    ],
    "paras": [
@@ -2067,12 +2067,12 @@
     [
      {
       "x": "Φτάνει! Θα κατέβω να τους πω δυο λόγια. Και αύριο θα τους κάνω μήνυση!",
-      "en": "That's enough! I'm going down to give them a piece of my mind. And tomorrow I'll sue them!",
+      "en": "That’s enough! I’m going down to give them a piece of my mind. And tomorrow I’ll sue them!",
       "s": "Κλειώ"
      },
      {
       "x": "Κλειώ, άσε με να πάω εγώ. Εσύ αύριο έχεις δικαστήριο και πρέπει να κοιμηθείς.",
-      "en": "Kleio, let me go. You're in court tomorrow and you need to sleep.",
+      "en": "Kleio, let me go. You’re in court tomorrow and you need to sleep.",
       "s": "Σάρα"
      },
      {
@@ -2085,7 +2085,7 @@
      },
      {
       "x": "Καλησπέρα σας. Λυπάμαι που σας ενοχλώ τόσο αργά. Μένουμε στο 214, και θα σας παρακαλούσα να μας ακούσετε ένα λεπτό.",
-      "en": "Good evening. I'm sorry to bother you so late. We're in 214, and I'd be grateful if you'd listen to us for a minute.",
+      "en": "Good evening. I’m sorry to bother you so late. We’re in 214, and I’d be grateful if you’d listen to us for a minute.",
       "s": "Σάρα"
      },
      {
@@ -2098,7 +2098,7 @@
      },
      {
       "x": "Καταλαβαίνω, αλλά επιμένω. Μήπως θα ήταν δυνατόν να ρωτήσετε τον υπεύθυνο; Δεν ζητάμε σουίτα. Ζητάμε ένα δωμάτιο όπου να μπορεί κανείς να κοιμηθεί.",
-      "en": "I understand, but I insist. Would it be possible to ask the manager? We're not asking for a suite. We're asking for a room where a person can sleep.",
+      "en": "I understand, but I insist. Would it be possible to ask the manager? We’re not asking for a suite. We’re asking for a room where a person can sleep.",
       "s": "Σάρα"
      },
      {
@@ -2126,7 +2126,7 @@
      },
      {
       "x": "Είμαι μεταφράστρια. Περνάω τη ζωή μου ψάχνοντας τον πιο ευγενικό τρόπο να πω το ίδιο πράγμα.",
-      "en": "I'm a translator. I spend my life looking for the politest way to say the same thing.",
+      "en": "I’m a translator. I spend my life looking for the politest way to say the same thing.",
       "s": "Σάρα"
      }
     ],
@@ -2145,11 +2145,11 @@
      },
      {
       "x": "Η Κλειώ δεν μίλησε για πολλή ώρα.",
-      "en": "Kleio didn't speak for a long time."
+      "en": "Kleio didn’t speak for a long time."
      },
      {
       "x": "Δεν θα προσπαθήσω να σε κρατήσω. Είναι μια θέση που την αξίζεις.",
-      "en": "I won't try to keep you. It's a post you deserve.",
+      "en": "I won’t try to keep you. It’s a post you deserve.",
       "s": "Κλειώ"
      },
      {
@@ -2163,7 +2163,7 @@
      },
      {
       "x": "Είπες ότι δεν θα προσπαθήσεις να με κρατήσεις.",
-      "en": "You said you wouldn't try to keep me.",
+      "en": "You said you wouldn’t try to keep me.",
       "s": "Σάρα"
      },
      {
@@ -2187,7 +2187,7 @@
      },
      {
       "x": "Το αρχείο Σγουρού ήταν ένα κουτί: εμπορικά γράμματα του Στέφανου, λογαριασμοί και έξι φωτογραφίες.",
-      "en": "The Sgouros archive was one box: Stefanos's business letters, bills and six photographs."
+      "en": "The Sgouros archive was one box: Stefanos’s business letters, bills and six photographs."
      },
      {
       "x": "Για τα φύλλα του ημερολογίου, τίποτα.",
@@ -2195,11 +2195,11 @@
      },
      {
       "x": "Ο κύριος Αντωνιάδης όμως είχε ψάξει από νωρίς και στην αλληλογραφία της βιβλιοθήκης του 1985, και είχε βρει κάτι: το γράμμα με το οποίο η δισέγγονη είχε δώσει τα χαρτιά, αρχειοθετημένο κατά λάθος σε άλλον φάκελο.",
-      "en": "But Mr Antoniadis had already searched the library's correspondence of 1985 as well, and he had found something: the letter with which the great-granddaughter had given the papers, filed by mistake in another folder."
+      "en": "But Mr Antoniadis had already searched the library’s correspondence of 1985 as well, and he had found something: the letter with which the great-granddaughter had given the papers, filed by mistake in another folder."
      },
      {
       "x": "Το διάβασε δυνατά, αργά, σαν να ήταν ποίημα: «Τα χαρτιά αυτά τα δίνω στη βιβλιοθήκη σας. Το ημερολόγιο της προγιαγιάς μου, μαζί με τα κομμένα φύλλα του, το έδωσα στο μουσείο της Σύρου, όπου ανήκει.»",
-      "en": "He read it aloud, slowly, as if it were a poem: \"These papers I give to your library. My great-grandmother's diary, together with its cut pages, I have given to the museum on Syros, where it belongs.\""
+      "en": "He read it aloud, slowly, as if it were a poem: “These papers I give to your library. My great-grandmother’s diary, together with its cut pages, I have given to the museum on Syros, where it belongs.”"
      },
      {
       "x": "Η Σάρα το διάβασε κι εκείνη δύο φορές, και ο κύριος Αντωνιάδης της έδωσε ένα φωτοαντίγραφο.",
@@ -2209,7 +2209,7 @@
     [
      {
       "x": "Το απόγευμα, στο πλοίο της επιστροφής, η Κλειώ κοιμόταν με το κεφάλι στον ώμο της Σάρας. Η υπόθεσή της είχε πάει καλά.",
-      "en": "In the afternoon, on the ship home, Kleio slept with her head on Sara's shoulder. Her case had gone well."
+      "en": "In the afternoon, on the ship home, Kleio slept with her head on Sara’s shoulder. Her case had gone well."
      },
      {
       "x": "Η Σάρα κοίταζε τη θάλασσα και σκεφτόταν το γράμμα.",
@@ -2225,7 +2225,7 @@
      },
      {
       "x": "Άρα τα φύλλα δεν χάθηκαν. Είναι στη Σύρο. Πού άραγε;",
-      "en": "So the pages weren't lost. They're on Syros. Where, I wonder?",
+      "en": "So the pages weren’t lost. They’re on Syros. Where, I wonder?",
       "s": "Σάρα"
      }
     ]
@@ -2253,7 +2253,7 @@
     },
     {
      "x": "Θα τους πω δυο λόγια.",
-     "en": "I'll give them a piece of my mind."
+     "en": "I’ll give them a piece of my mind."
     },
     {
      "x": "κάνω μήνυση σε + acc",
@@ -2348,8 +2348,8 @@
       "Γιατί δεν υπήρχαν κουβέρτες."
      ],
      "optionsEn": [
-      "Because the window wouldn't shut.",
-      "Because the air conditioning, which was also the heating, wasn't working.",
+      "Because the window wouldn’t shut.",
+      "Because the air conditioning, which was also the heating, wasn’t working.",
       "Because there were no blankets."
      ],
      "answer": 1
@@ -2394,7 +2394,7 @@
      ],
      "optionsEn": [
       "She gets angry and leaves the balcony.",
-      "She says she won't keep her, and then tries to keep her.",
+      "She says she won’t keep her, and then tries to keep her.",
       "She tells her to tell Mr Vasilis at once."
      ],
      "answer": 1
@@ -2451,7 +2451,7 @@
      },
      {
       "x": "Ο κλιματισμός, που είναι και η θέρμανση, δεν λειτουργούσε από τις εννιά. Ο δρόμος είναι πολύ θορυβώδης, η μοκέτα έχει λεκέδες, και στο μπάνιο είδαμε μια κατσαρίδα.",
-      "en": "The air conditioning, which is also the heating, was not working from nine o'clock. The street is very noisy, the carpet has stains, and we saw a cockroach in the bathroom.",
+      "en": "The air conditioning, which is also the heating, was not working from nine o’clock. The street is very noisy, the carpet has stains, and we saw a cockroach in the bathroom.",
       "s": "Σάρα"
      },
      {
@@ -2565,7 +2565,7 @@
      ],
      "optionsEn": [
       "Because the night clerk asked her to.",
-      "Because the clerk didn't want to talk to her.",
+      "Because the clerk didn’t want to talk to her.",
       "Because Kleio wants to sue."
      ],
      "answer": 0
@@ -2602,7 +2602,7 @@
     },
     {
      "q": "Γιατί δεν λειτουργούσε ο κλιματισμός;",
-     "en": "Why wasn't the air conditioning working?",
+     "en": "Why wasn’t the air conditioning working?",
      "options": [
       "Γιατί η Κλειώ πάτησε λάθος κουμπί.",
       "Γιατί είχε κοπεί το ρεύμα σε όλο τον δρόμο.",
@@ -2696,7 +2696,7 @@
      },
      {
       "x": "Είχε μόνο πέντε λέξεις: «Βρόμικο, θορυβώδες, αγενείς. Μην πάτε.»",
-      "en": "It had only five words: \"Dirty, noisy, rude. Don't go.\""
+      "en": "It had only five words: “Dirty, noisy, rude. Don’t go.”"
      },
      {
       "x": "Μέσα σε μια εβδομάδα η ανάρτηση είχε διαβαστεί χιλιάδες φορές, και τρεις οικογένειες ακύρωσαν τις κρατήσεις τους.",
@@ -2726,7 +2726,7 @@
      },
      {
       "x": "Κανείς δεν διαβάζει το φυλλάδιο ενός ξενοδοχείου με την ίδια προσοχή.",
-      "en": "Nobody reads a hotel's brochure with the same attention."
+      "en": "Nobody reads a hotel’s brochure with the same attention."
      },
      {
       "x": "Ο άγνωστος δεν έχει τίποτα να κερδίσει· απλώς λέει τι έζησε.",
@@ -2800,7 +2800,7 @@
      },
      {
       "x": "Ευχαριστούν, λένε τι έγινε και τι άλλαξε από τότε: «Έχετε δίκιο. Ο θόρυβος από τον δρόμο ήταν αφόρητος, και τον χειμώνα βάλαμε καινούργια παράθυρα.»",
-      "en": "They say thank you, and say what happened and what has changed since: \"You are right. The noise from the street was unbearable, and in the winter we put in new windows.\""
+      "en": "They say thank you, and say what happened and what has changed since: “You are right. The noise from the street was unbearable, and in the winter we put in new windows.”"
      },
      {
       "x": "Μια τέτοια απάντηση, λένε οι ίδιοι, φέρνει περισσότερους πελάτες από δέκα κριτικές με πέντε αστέρια.",
@@ -2840,7 +2840,7 @@
      },
      {
       "x": "Θα γράφαμε ποτέ σε έναν φίλο «Μην πάτε», χωρίς να του πούμε γιατί;",
-      "en": "Would we ever write \"Don't go\" to a friend without telling him why?"
+      "en": "Would we ever write “Don’t go” to a friend without telling him why?"
      },
      {
       "x": "Αν είχε γραφτεί έτσι η κριτική εκείνου του Αυγούστου, το ξενοδοχείο με τα δέκα δωμάτια ίσως θα ήταν ακόμα ανοιχτό.",
@@ -2848,7 +2848,7 @@
      },
      {
       "x": "Πριν πατήσουμε «δημοσίευση», ας περιμένουμε μία μέρα, και ας θυμηθούμε ότι πίσω από κάθε ξενοδοχείο, όπως και πίσω από κάθε κριτική, υπάρχει ένας άνθρωπος.",
-      "en": "Before we press \"publish\", let us wait a day, and let us remember that behind every hotel, as behind every review, there is a person."
+      "en": "Before we press “publish”, let us wait a day, and let us remember that behind every hotel, as behind every review, there is a person."
      }
     ]
    ],
@@ -2927,7 +2927,7 @@
     },
     {
      "x": "η δημοσίευση",
-     "en": "publishing; here: the \"publish\" button"
+     "en": "publishing; here: the “publish” button"
     }
    ],
    "questions": [
@@ -2941,10 +2941,10 @@
       "«Θα σας παρακαλούσα», λέει κάθε ξενοδόχος, «να μου δώσετε μια ευκαιρία να το διορθώσω πριν το μάθει όλος ο κόσμος.»"
      ],
      "optionsEn": [
-      "A review that says \"the air conditioning didn't work for two nights and we weren't offered another room\" helps more than ten exclamation marks.",
+      "A review that says “the air conditioning didn’t work for two nights and we weren’t offered another room” helps more than ten exclamation marks.",
       "The owner never found out who the customer was or what exactly had happened.",
       "Many travellers today book a room on their phone, even at the last minute.",
-      "\"I would ask you\", every hotel owner says, \"to give me a chance to put it right before the whole world hears about it.\""
+      "“I would ask you”, every hotel owner says, “to give me a chance to put it right before the whole world hears about it.”"
      ],
      "answer": 1
     },
@@ -2958,9 +2958,9 @@
       "Ο ιδιοκτήτης δεν έμαθε ποτέ ποιος ήταν ο πελάτης ούτε τι ακριβώς είχε συμβεί."
      ],
      "optionsEn": [
-      "\"I would ask you\", every hotel owner says, \"to give me a chance to put it right before the whole world hears about it.\"",
+      "“I would ask you”, every hotel owner says, “to give me a chance to put it right before the whole world hears about it.”",
       "Many travellers today book a room on their phone, even at the last minute.",
-      "A review that says \"the air conditioning didn't work for two nights and we weren't offered another room\" helps more than ten exclamation marks.",
+      "A review that says “the air conditioning didn’t work for two nights and we weren’t offered another room” helps more than ten exclamation marks.",
       "The owner never found out who the customer was or what exactly had happened."
      ],
      "answer": 2
@@ -2976,8 +2976,8 @@
      ],
      "optionsEn": [
       "The owner never found out who the customer was or what exactly had happened.",
-      "\"I would ask you\", every hotel owner says, \"to give me a chance to put it right before the whole world hears about it.\"",
-      "A review that says \"the air conditioning didn't work for two nights and we weren't offered another room\" helps more than ten exclamation marks.",
+      "“I would ask you”, every hotel owner says, “to give me a chance to put it right before the whole world hears about it.”",
+      "A review that says “the air conditioning didn’t work for two nights and we weren’t offered another room” helps more than ten exclamation marks.",
       "Many travellers today book a room on their phone, even at the last minute."
      ],
      "answer": 1
@@ -3069,7 +3069,7 @@
     },
     {
      "q": "Ποια είναι η άποψη του άρθρου στην τελευταία παράγραφο;",
-     "en": "What is the article's view in the last paragraph?",
+     "en": "What is the article’s view in the last paragraph?",
      "options": [
       "Οι κριτικές στο διαδίκτυο πρέπει να σταματήσουν.",
       "Μια κριτική πρέπει να γράφεται σαν γράμμα σε έναν άνθρωπο.",
@@ -3086,7 +3086,7 @@
     },
     {
      "q": "Ποια λέξη του κειμένου σημαίνει «αυτό που γράφει κανείς και δημοσιεύει στο διαδίκτυο»;",
-     "en": "Which word in the text means \"what someone writes and publishes on the internet\"?",
+     "en": "Which word in the text means “what someone writes and publishes on the internet”?",
      "options": [
       "διαφήμιση",
       "βαθμολογία",
@@ -3111,7 +3111,7 @@
    "band": "B2",
    "kind": "messages",
    "twice": true,
-   "speakersNote": "Four messages on Sara's phone in Athens: the hotel's automatic confirmation, Mrs Euterpi from Syros, the assistant at the library, and Kleio from court.",
+   "speakersNote": "Four messages on Sara’s phone in Athens: the hotel’s automatic confirmation, Mrs Euterpi from Syros, the assistant at the library, and Kleio from court.",
    "paras": [
     [
      {
@@ -3143,29 +3143,29 @@
     [
      {
       "x": "Σάρα μου, καλησπέρα, η Ευτέρπη είμαι. Πώς πάει η Αθήνα; Βρήκες τίποτα στη βιβλιοθήκη, ή είναι ακόμα νωρίς;",
-      "en": "Sara dear, good evening, it's Euterpi. How is Athens going? Have you found anything at the library, or is it still early?",
+      "en": "Sara dear, good evening, it’s Euterpi. How is Athens going? Have you found anything at the library, or is it still early?",
       "s": "κυρία Ευτέρπη"
      },
      {
       "x": "Άκου, σκέφτηκα κάτι. Το ημερολόγιο ήρθε σε εμάς το 1985. Μήπως το βιβλίο εισαγωγής εκείνης της χρονιάς γράφει κάτι παραπάνω;",
-      "en": "Listen, I've thought of something. The diary came to us in 1985. Might the register of acquisitions for that year say something more?",
+      "en": "Listen, I’ve thought of something. The diary came to us in 1985. Might the register of acquisitions for that year say something more?",
       "s": "κυρία Ευτέρπη"
      },
      {
       "x": "Είναι στο υπόγειο, θα το κοιτάξω αύριο. Α, όχι, τι λέω; Το μεταφέραμε στην αποθήκη πέρσι, μαζί με όλα τα παλιά βιβλία.",
-      "en": "It's in the basement, I'll look at it tomorrow. Oh no, what am I saying? We moved it to the store last year, with all the old books.",
+      "en": "It’s in the basement, I’ll look at it tomorrow. Oh no, what am I saying? We moved it to the store last year, with all the old books.",
       "s": "κυρία Ευτέρπη"
      },
      {
       "x": "Δεν πειράζει, θα πάω εκεί. Πάρε με όταν μπορέσεις. Να είσαι καλά!",
-      "en": "Never mind, I'll go there. Ring me when you can. Take care!",
+      "en": "Never mind, I’ll go there. Ring me when you can. Take care!",
       "s": "κυρία Ευτέρπη"
      }
     ],
     [
      {
       "x": "Καλημέρα σας, κυρία Χιουζ. Σας τηλεφωνώ από τη βιβλιοθήκη, εκ μέρους του κυρίου Αντωνιάδη.",
-      "en": "Good morning, Ms Hughes. I'm calling you from the library, on behalf of Mr Antoniadis.",
+      "en": "Good morning, Ms Hughes. I’m calling you from the library, on behalf of Mr Antoniadis.",
       "s": "Υπάλληλος"
      },
      {
@@ -3187,22 +3187,22 @@
     [
      {
       "x": "Σάρα, εγώ είμαι, από το δικαστήριο. Τα νέα δεν είναι καλά: η υπόθεση αναβλήθηκε για το απόγευμα, γιατί ο δικαστής είχε μια άλλη δίκη που κράτησε πολύ.",
-      "en": "Sara, it's me, from court. The news isn't good: the case has been put off to the afternoon, because the judge had another trial that went on a long time.",
+      "en": "Sara, it’s me, from court. The news isn’t good: the case has been put off to the afternoon, because the judge had another trial that went on a long time.",
       "s": "Κλειώ"
      },
      {
       "x": "Δεν θα φάμε μαζί, συγγνώμη. Νομίζω ότι θα βγω γύρω στις δύο.",
-      "en": "We won't have lunch together, sorry. I think I'll be out at about two.",
+      "en": "We won’t have lunch together, sorry. I think I’ll be out at about two.",
       "s": "Κλειώ"
      },
      {
       "x": "Όχι, περίμενε. Μου λέει ο συνάδελφος ότι αρχίζουμε στις τρεις, άρα θα βγω στις τέσσερις, όχι πιο νωρίς.",
-      "en": "No, wait. My colleague tells me we start at three, so I'll be out at four, not earlier.",
+      "en": "No, wait. My colleague tells me we start at three, so I’ll be out at four, not earlier.",
       "s": "Κλειώ"
      },
      {
       "x": "Το πλοίο φεύγει στις έξι από τον Πειραιά. Πάρε εσύ τις βαλίτσες από το ξενοδοχείο και τα λέμε στο λιμάνι. Και πες μου τι βρήκες!",
-      "en": "The ship leaves Piraeus at six. You pick up the cases from the hotel and I'll see you at the port. And tell me what you found!",
+      "en": "The ship leaves Piraeus at six. You pick up the cases from the hotel and I’ll see you at the port. And tell me what you found!",
       "s": "Κλειώ"
      }
     ]
@@ -3300,9 +3300,9 @@
       "Στο γραφείο της κυρίας Ευτέρπης."
      ],
      "optionsEn": [
-      "In the museum's basement.",
+      "In the museum’s basement.",
       "In the store.",
-      "In Mrs Euterpi's office."
+      "In Mrs Euterpi’s office."
      ],
      "answer": 1
     },
@@ -3338,7 +3338,7 @@
     },
     {
      "q": "Τι έγινε με την υπόθεση της Κλειώς;",
-     "en": "What has happened to Kleio's case?",
+     "en": "What has happened to Kleio’s case?",
      "options": [
       "Τελείωσε νωρίς το πρωί.",
       "Αναβλήθηκε για την άλλη εβδομάδα.",
@@ -3374,7 +3374,7 @@
    "band": "B2",
    "kind": "talk",
    "twice": true,
-   "speakersNote": "An adviser from a consumers' association speaks on the island radio's travel hour. Take notes: you will hear her twice.",
+   "speakersNote": "An adviser from a consumers’ association speaks on the island radio’s travel hour. Take notes: you will hear her twice.",
    "paras": [
     [
      {
@@ -3384,12 +3384,12 @@
      },
      {
       "x": "Δουλεύω σε μια ένωση καταναλωτών εδώ και δεκαπέντε χρόνια, και την ερώτηση που θα συζητήσουμε απόψε την ακούω κάθε καλοκαίρι.",
-      "en": "I have worked for a consumers' association for fifteen years, and I hear the question we shall discuss tonight every summer.",
+      "en": "I have worked for a consumers’ association for fifteen years, and I hear the question we shall discuss tonight every summer.",
       "s": "Ομιλήτρια"
      },
      {
       "x": "Φτάνετε στο ξενοδοχείο, ανοίγετε την πόρτα, και το δωμάτιο δεν είναι αυτό που κλείσατε. Είναι μικρότερο, βρόμικο ή θορυβώδες, ή κάτι δεν λειτουργεί. Τι κάνετε;",
-      "en": "You arrive at the hotel, open the door, and the room is not the one you booked. It is smaller, dirty or noisy, or something doesn't work. What do you do?",
+      "en": "You arrive at the hotel, open the door, and the room is not the one you booked. It is smaller, dirty or noisy, or something doesn’t work. What do you do?",
       "s": "Ομιλήτρια"
      },
      {
@@ -3406,12 +3406,12 @@
      },
      {
       "x": "Όχι την τελευταία μέρα, και σίγουρα όχι όταν θα έχετε γυρίσει σπίτι. Ένα ξενοδοχείο δεν μπορεί να διορθώσει κάτι που δεν ξέρει.",
-      "en": "Not on the last day, and certainly not when you have got home. A hotel cannot put right something it doesn't know about.",
+      "en": "Not on the last day, and certainly not when you have got home. A hotel cannot put right something it doesn’t know about.",
       "s": "Ομιλήτρια"
      },
      {
       "x": "Πριν κατεβείτε, βγάλτε φωτογραφίες με το κινητό σας: τον λεκέ, τη βλάβη, ό,τι δεν είναι σωστό.",
-      "en": "Before you go down, take photographs with your phone: the stain, the fault, whatever isn't right.",
+      "en": "Before you go down, take photographs with your phone: the stain, the fault, whatever isn’t right.",
       "s": "Ομιλήτρια"
      },
      {
@@ -3423,7 +3423,7 @@
     [
      {
       "x": "Αν το πρόβλημα δεν λυθεί αμέσως, κάντε το παράπονό σας και γραπτώς.",
-      "en": "If the problem isn't solved at once, make your complaint in writing too.",
+      "en": "If the problem isn’t solved at once, make your complaint in writing too.",
       "s": "Ομιλήτρια"
      },
      {
@@ -3438,7 +3438,7 @@
      },
      {
       "x": "Μια φράση όπως «Θα σας παρακαλούσα να μου δώσετε άλλο δωμάτιο» λειτουργεί πολύ καλύτερα από τις φωνές.",
-      "en": "A phrase like \"I would be grateful if you would give me another room\" works much better than shouting.",
+      "en": "A phrase like “I would be grateful if you would give me another room” works much better than shouting.",
       "s": "Ομιλήτρια"
      }
     ],
@@ -3521,7 +3521,7 @@
      },
      {
       "x": "Ο υπάλληλος της ρεσεψιόν δεν χάλασε τον κλιματισμό. Αν είστε ευγενικοί, θα κάνει ό,τι μπορεί για εσάς. Αν φωνάζετε, θα κάνει ό,τι πρέπει, και τίποτα παραπάνω.",
-      "en": "The receptionist didn't break the air conditioning. If you are polite, he will do everything he can for you. If you shout, he will do what he must, and nothing more.",
+      "en": "The receptionist didn’t break the air conditioning. If you are polite, he will do everything he can for you. If you shout, he will do what he must, and nothing more.",
       "s": "Ομιλήτρια"
      },
      {
@@ -3539,7 +3539,7 @@
    "gloss": [
     {
      "x": "η ένωση καταναλωτών",
-     "en": "consumers' association"
+     "en": "consumers’ association"
     },
     {
      "x": "εξυπηρετώ",
@@ -3614,7 +3614,7 @@
     },
     {
      "q": "Αν το πρόβλημα δεν λυθεί αμέσως, κάντε το παράπονο και ______.",
-     "en": "Gap: if the problem isn't solved at once, make the complaint ______ too.",
+     "en": "Gap: if the problem isn’t solved at once, make the complaint ______ too.",
      "accept": [
       "γραπτώς",
       "γραπτά",
@@ -3710,7 +3710,7 @@
    "lines": [
     {
      "x": "Ο κλιματισμός δεν λειτουργεί από τις εννιά το βράδυ, και κάνει πολύ κρύο.",
-     "en": "The air conditioning hasn't worked since nine in the evening, and it's very cold."
+     "en": "The air conditioning hasn’t worked since nine in the evening, and it’s very cold."
     },
     {
      "x": "Θα σας παρακαλούσα να μας δώσετε ένα άλλο δωμάτιο για απόψε.",
@@ -3722,7 +3722,7 @@
     },
     {
      "x": "Ο θόρυβος από τον δρόμο είναι αφόρητος, και δεν μπορούμε να κοιμηθούμε.",
-     "en": "The noise from the street is unbearable, and we can't sleep."
+     "en": "The noise from the street is unbearable, and we can’t sleep."
     },
     {
      "x": "Η μοκέτα έχει λεκέδες και στο μπάνιο μυρίζει μούχλα.",
@@ -3754,7 +3754,7 @@
  "translate": [
   {
    "id": "b2-15-tr1",
-   "title": "Sara's note to the management",
+   "title": "Sara’s note to the management",
    "intro": "Sara drafts her note to the management in English first, then puts it into Greek. The price of the room is η τιμή του δωματίου.",
    "lines": [
     {
@@ -3768,7 +3768,7 @@
      ]
     },
     {
-     "en": "The air conditioning wasn't working, the street was very noisy and there was a cockroach in the bathroom.",
+     "en": "The air conditioning wasn’t working, the street was very noisy and there was a cockroach in the bathroom.",
      "x": "Ο κλιματισμός δεν λειτουργούσε, ο δρόμος ήταν πολύ θορυβώδης και στο μπάνιο υπήρχε μια κατσαρίδα.",
      "alts": [
       "Ο κλιματισμός δεν λειτουργούσε, ο δρόμος ήταν πολύ θορυβώδης και υπήρχε μια κατσαρίδα στο μπάνιο.",
@@ -3828,7 +3828,7 @@
    "sents": [
     {
      "x": "Κυρία Ευτέρπη, ο κύριος Αντωνιάδης βρήκε ένα γράμμα του 1985 στην αλληλογραφία της βιβλιοθήκης.",
-     "en": "Mrs Euterpi, Mr Antoniadis has found a letter of 1985 in the library's correspondence.",
+     "en": "Mrs Euterpi, Mr Antoniadis has found a letter of 1985 in the library’s correspondence.",
      "s": "Σάρα"
     },
     {
@@ -3853,7 +3853,7 @@
     },
     {
      "x": "Άρα τα φύλλα δεν χάθηκαν. Πρέπει να είναι κάπου στο μουσείο.",
-     "en": "So the pages weren't lost. They must be somewhere in the museum.",
+     "en": "So the pages weren’t lost. They must be somewhere in the museum.",
      "s": "Σάρα"
     },
     {
@@ -3902,7 +3902,7 @@
     },
     {
      "npc": "Κανένα πρόβλημα. Τι συμβαίνει;",
-     "npcEn": "No problem at all. What's the matter?",
+     "npcEn": "No problem at all. What’s the matter?",
      "intent": "The air conditioning has not worked since nine, and the room is freezing.",
      "accept": [
       "Ο κλιματισμός δεν λειτουργεί από τις εννιά, και το δωμάτιο είναι παγωμένο.",
@@ -3917,7 +3917,7 @@
        "flags": "i"
       },
       {
-       "label": "it doesn't work: δεν λειτουργεί, είναι χαλασμένο",
+       "label": "it doesn’t work: δεν λειτουργεί, είναι χαλασμένο",
        "type": "regex",
        "pattern": "δεν λειτουργ|χαλασ|δεν δουλε|δεν δο[υύ]λευ",
        "flags": "i"
@@ -3926,7 +3926,7 @@
     },
     {
      "npc": "Α, λυπάμαι πολύ. Πατήσατε το κόκκινο κουμπί;",
-     "npcEn": "Oh, I'm very sorry. Did you press the red button?",
+     "npcEn": "Oh, I’m very sorry. Did you press the red button?",
      "intent": "Say you pressed every button; and the noise from the street is unbearable too.",
      "accept": [
       "Ναι, πατήσαμε όλα τα κουμπιά. Και ο θόρυβος από τον δρόμο είναι αφόρητος.",
@@ -3981,7 +3981,7 @@
     },
     {
      "npc": "Σας είπα, δεν υπάρχει ούτε ένα ελεύθερο δωμάτιο.",
-     "npcEn": "I told you, there isn't a single free room.",
+     "npcEn": "I told you, there isn’t a single free room.",
      "intent": "Insist politely: would it perhaps be possible to ask the manager? You are not asking for a suite.",
      "accept": [
       "Καταλαβαίνω, αλλά επιμένω. Μήπως θα ήταν δυνατόν να ρωτήσετε τον υπεύθυνο; Δεν ζητάμε σουίτα.",
@@ -4011,7 +4011,7 @@
     },
     {
      "npc": "Ένα λεπτό... Λοιπόν, ο υπεύθυνος λέει ότι έχουμε ένα δωμάτιο στο πίσω μέρος, πάνω από το αίθριο. Είναι μικρό, αλλά ήσυχο.",
-     "npcEn": "One moment... Well, the manager says we have a room at the back, above the courtyard. It's small, but quiet.",
+     "npcEn": "One moment... Well, the manager says we have a room at the back, above the courtyard. It’s small, but quiet.",
      "intent": "Accept gladly, and ask whether the air conditioning works there.",
      "accept": [
       "Τέλεια, σας ευχαριστώ πολύ! Ο κλιματισμός εκεί λειτουργεί;",
@@ -4045,7 +4045,7 @@
     },
     {
      "npc": "Λειτουργεί κανονικά, το ελέγξαμε. Και για την ταλαιπωρία, το πρωινό σας αύριο θα είναι δωρεάν.",
-     "npcEn": "It works normally, we've checked. And for the inconvenience, your breakfast tomorrow will be free.",
+     "npcEn": "It works normally, we’ve checked. And for the inconvenience, your breakfast tomorrow will be free.",
      "intent": "Thank him warmly with Να είστε καλά, and say he has been very kind.",
      "accept": [
       "Να είστε καλά! Είστε πολύ ευγενικός.",
@@ -4121,7 +4121,7 @@
       },
       {
        "x": "Έμεινα εκεί τρεις νύχτες και δεν έκλεισα μάτι.",
-       "en": "I stayed there three nights and didn't sleep a wink."
+       "en": "I stayed there three nights and didn’t sleep a wink."
       },
       {
        "x": "Ο θόρυβος από τα τρένα ήταν αφόρητος, και το στρώμα είχε λεκέδες.",
@@ -4140,7 +4140,7 @@
      "model": [
       {
        "x": "Ναι, πάντα, αλλά δεν τις πιστεύω όλες.",
-       "en": "Yes, always, but I don't believe them all."
+       "en": "Yes, always, but I don’t believe them all."
       },
       {
        "x": "Διαβάζω κυρίως τις μέτριες κριτικές, με τρία αστέρια.",
@@ -4192,11 +4192,11 @@
       },
       {
        "x": "Μέσα σε δέκα λεπτά είχαμε άλλο δωμάτιο, αλλά ένας άλλος πελάτης έγραψε ότι το ξενοδοχείο ήταν «αφόρητο».",
-       "en": "Within ten minutes we had another room, but another guest wrote that the hotel was \"unbearable\"."
+       "en": "Within ten minutes we had another room, but another guest wrote that the hotel was “unbearable”."
       },
       {
        "x": "Αυτό δεν ήταν δίκαιο.",
-       "en": "That wasn't fair."
+       "en": "That wasn’t fair."
       },
       {
        "x": "Γι' αυτό πιστεύω ότι οι κριτικές βοηθούν, αλλά μόνο όταν είναι συγκεκριμένες και δίκαιες.",
@@ -4225,7 +4225,7 @@
     {
      "x": "Εγώ θα τους έκανα μήνυση. Δεν είναι δυνατόν να πληρώνουμε για τέτοιο δωμάτιο.",
      "s": "Κλειώ",
-     "en": "Kleio says: \"I would sue them. We can't be paying for a room like that.\" Answer, calming her.",
+     "en": "Kleio says: “I would sue them. We can’t be paying for a room like that.” Answer, calming her.",
      "hints": [
       "Καταλαβαίνω, αλλά ...",
       "Μήπως θα ήταν καλύτερα να ...;",
@@ -4234,26 +4234,26 @@
      "model": [
       {
        "x": "Καταλαβαίνω, Κλειώ, έχεις δίκιο να είσαι θυμωμένη.",
-       "en": "I understand, Kleio, you're right to be angry."
+       "en": "I understand, Kleio, you’re right to be angry."
       },
       {
        "x": "Μήπως θα ήταν καλύτερα να μιλήσουμε πρώτα με τη ρεσεψιόν;",
-       "en": "Wouldn't it be better to speak to reception first?"
+       "en": "Wouldn’t it be better to speak to reception first?"
       },
       {
        "x": "Αν δεν κάνουν τίποτα, τότε βλέπουμε.",
-       "en": "If they do nothing, then we'll see."
+       "en": "If they do nothing, then we’ll see."
       },
       {
        "x": "Μια μήνυση για μια νύχτα θα σου πάρει περισσότερο χρόνο απ' όσο αξίζει.",
-       "en": "A lawsuit over one night would take you more time than it's worth."
+       "en": "A lawsuit over one night would take you more time than it’s worth."
       }
      ]
     },
     {
      "x": "Γιατί να είμαστε ευγενικές; Αυτοί δεν ήταν.",
      "s": "Κλειώ",
-     "en": "Kleio goes on: \"Why should we be polite? They weren't.\" Answer, objecting.",
+     "en": "Kleio goes on: “Why should we be polite? They weren’t.” Answer, objecting.",
      "hints": [
       "Γιατί έτσι ...",
       "Ένα «Θα σας παρακαλούσα» λειτουργεί καλύτερα από ...",
@@ -4266,18 +4266,18 @@
       },
       {
        "x": "Ένα «Θα σας παρακαλούσα» λειτουργεί καλύτερα από τις φωνές.",
-       "en": "A \"Θα σας παρακαλούσα\" works better than shouting."
+       "en": "A “Θα σας παρακαλούσα” works better than shouting."
       },
       {
        "x": "Και ο υπάλληλος της νύχτας δεν χάλασε τον κλιματισμό.",
-       "en": "And the night clerk didn't break the air conditioning."
+       "en": "And the night clerk didn’t break the air conditioning."
       }
      ]
     },
     {
      "x": "Θα γράψεις κριτική; Τι θα γράψεις άραγε;",
      "s": "Κλειώ",
-     "en": "Kleio ends: \"Will you write a review? What will you write, I wonder?\" Say what you would write.",
+     "en": "Kleio ends: “Will you write a review? What will you write, I wonder?” Say what you would write.",
      "hints": [
       "Θα έγραφα ότι ...",
       "Δίκαια, ...",
@@ -4294,7 +4294,7 @@
       },
       {
        "x": "Θα έβαζα τρία αστέρια. Είναι δίκαιο.",
-       "en": "I would give three stars. That's fair."
+       "en": "I would give three stars. That’s fair."
       }
      ]
     },
@@ -4326,17 +4326,17 @@
       },
       {
        "x": "Αν αυτό δεν γίνεται, μήπως θα ήταν δυνατόν να μου επιστρέψετε τη διαφορά;",
-       "en": "If that can't be done, would it perhaps be possible to refund me the difference?"
+       "en": "If that can’t be done, would it perhaps be possible to refund me the difference?"
       },
       {
        "x": "Καταλαβαίνω ότι δεν φταίτε εσείς, αλλά πλήρωσα για θέα.",
-       "en": "I understand it isn't your fault, but I paid for a view."
+       "en": "I understand it isn’t your fault, but I paid for a view."
       }
      ]
     },
     {
      "x": "Καλησπέρα σας. Είχα κλείσει ένα δίκλινο με θέα στη θάλασσα, αλλά μου δώσατε ένα μικρό δωμάτιο πάνω από την κουζίνα.",
-     "en": "Now you're B, the hotel manager. A says: \"Good evening. I had booked a double room with a sea view, but you gave me a small room over the kitchen.\" The sea-view rooms are full tonight. Apologise, offer the room tomorrow, a discount for tonight and breakfast free.",
+     "en": "Now you’re B, the hotel manager. A says: “Good evening. I had booked a double room with a sea view, but you gave me a small room over the kitchen.” The sea-view rooms are full tonight. Apologise, offer the room tomorrow, a discount for tonight and breakfast free.",
      "hints": [
       "Λυπάμαι πολύ για ...",
       "Δυστυχώς απόψε ...",
@@ -4516,7 +4516,7 @@
    "alts": [
     "ανάρτηση"
    ],
-   "en": "Summary of the article (1 of 7): A small family hotel was sold after an angry one-star review.",
+   "en": "A short article, sentence 1 of 7: A small family hotel was sold after an angry one-star review.",
    "why": "η κριτική: a review."
   },
   {
@@ -4527,7 +4527,7 @@
    "alts": [
     "πιστεύουν"
    ],
-   "en": "Summary of the article (2 of 7): Travellers trust a stranger more than an advertisement.",
+   "en": "A short article, sentence 2 of 7: Travellers trust a stranger more than an advertisement.",
    "why": "εμπιστεύομαι, they: εμπιστεύονται."
   },
   {
@@ -4535,7 +4535,7 @@
    "lesson": "b2-15-l3",
    "q": "Υπάρχουν όμως και ___ κριτικές, καλές και κακές.",
    "x": "ψεύτικες",
-   "en": "Summary of the article (3 of 7): But there are fake reviews too, good and bad.",
+   "en": "A short article, sentence 3 of 7: But there are fake reviews too, good and bad.",
    "why": "ψεύτικος, feminine plural with κριτικές: ψεύτικες."
   },
   {
@@ -4543,7 +4543,7 @@
    "lesson": "b2-15-l3",
    "q": "Μια χρήσιμη κριτική είναι ___: λέει πότε, πού και τι ακριβώς έγινε.",
    "x": "συγκεκριμένη",
-   "en": "Summary of the article (4 of 7): A useful review is specific: it says when, where and what exactly happened.",
+   "en": "A short article, sentence 4 of 7: A useful review is specific: it says when, where and what exactly happened.",
    "why": "συγκεκριμένος, feminine with κριτική: συγκεκριμένη."
   },
   {
@@ -4554,7 +4554,7 @@
    "alts": [
     "απαντάνε"
    ],
-   "en": "Summary of the article (5 of 7): The best hotels answer every review without anger.",
+   "en": "A short article, sentence 5 of 7: The best hotels answer every review without anger.",
    "why": "απαντώ, they: απαντούν."
   },
   {
@@ -4565,7 +4565,7 @@
    "alts": [
     "διαμαρτυρηθούν"
    ],
-   "en": "Summary of the article (6 of 7): Travellers should first complain on the spot, at reception.",
+   "en": "A short article, sentence 6 of 7: Travellers should first complain on the spot, at reception.",
    "why": "παραπονιέμαι, θα παραπονεθώ: να παραπονεθούν."
   },
   {
@@ -4576,7 +4576,7 @@
    "alts": [
     "φίλο"
    ],
-   "en": "Summary of the article (7 of 7): A review should be written as if it were addressed to a person.",
+   "en": "A short article, sentence 7 of 7: A review should be written as if it were addressed to a person.",
    "why": "σε + accusative: σε έναν άνθρωπο."
   },
   {
@@ -4597,7 +4597,7 @@
    "lesson": "b2-15-l1",
    "q": "Τα δωμάτια προς τη θάλασσα δεν είναι καθόλου ___. (θορυβώδης)",
    "x": "θορυβώδη",
-   "en": "The rooms facing the sea aren't noisy at all.",
+   "en": "The rooms facing the sea aren’t noisy at all.",
    "why": "Neuter plural: τα δωμάτια είναι θορυβώδη."
   },
   {
@@ -4681,7 +4681,7 @@
    "kind": "choose",
    "lesson": "b2-15-l2",
    "q": "Ήταν δική μας ___: δεν ελέγξαμε το δωμάτιο πριν σας το δώσουμε.",
-   "en": "It was an oversight on our part: we didn't check the room before giving it to you.",
+   "en": "It was an oversight on our part: we didn’t check the room before giving it to you.",
    "options": [
     "αβλεψία",
     "ανάρτηση",

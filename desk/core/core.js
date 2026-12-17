@@ -86,6 +86,15 @@ window.Desk = (function () {
   D.lookOf = function (ch) { var l = D.get('prog', {}).look; return l && l[ch] || []; };
   D.setLook = function (ch, ids) { D.update('prog', { done: {} }, function (p) { p.look = p.look || {}; p.look[ch] = ids; }); };
   D.setting = function (k) { return D.get('set', {})[k]; };
+  /* the learner's own band: the furthest unit with a lesson done or gone on from, or the band chosen to start at; A1 if none */
+  D.myBand = function () {
+    var p = D.get('prog', {}), ids = D.units().map(function (c) { return c.id; }), far = -1;
+    [p.done || {}, p.half || {}].forEach(function (o) { Object.keys(o).forEach(function (k) { var m = /^([^\/]+)\/lesson\//.exec(k), i = m ? ids.indexOf(m[1]) : -1; if (i > far) far = i; }); });
+    var c = far >= 0 ? D.courseChapter(ids[far]) : null, sb = D.setting('startBand') || '';
+    return c && (!sb || c.band >= sb) ? c.band : sb || 'A1';
+  };
+  /* a language whose letters are typed on Latin keys (Greek): the keys can be switched off, to write a name in Latin letters. Remembered */
+  D.keysOn = function () { return D.setting('keys') !== false; };
   D.lessonTitle = function (l) { var n = D.el('span', 'ltitle'); n.appendChild(D.el('span', null, l.title)); if (l.te) { var t = D.el('span', 'te', l.te); t.lang = D.lang.bcp; t.dir = D.lang.dir; n.appendChild(t); } return n; };
   /* the order in which the steps of a unit are offered (Next, Previous, Home): the lessons, then the rest.
      In a unit of more than four lessons the story starts after the third and goes on after the sixth (or after the last). */
@@ -197,6 +206,8 @@ window.Desk = (function () {
   }
 
   /* ---- course and chapters ---- */
+  /* a true or false choice: the order to show it in, true first ([0, 1] or [1, 0]); null for other choices */
+  D.tfOrder = function (o) { if (!o || o.length !== 2) return null; var P = [['True', 'False'], ['Σωστό', 'Λάθος'], ['Vrai', 'Faux'], ['Waar', 'Niet waar'], ['Verdadero', 'Falso'], ['Fíor', 'Bréagach'], ['Правда', 'Неправда'], ['صح', 'خطأ']], f = function (x) { return String(x).replace(/[.!]$/, '').trim(); }, a = f(o[0]), b = f(o[1]); for (var i = 0; i < P.length; i++) { if (a === P[i][0] && b === P[i][1]) return [0, 1]; if (a === P[i][1] && b === P[i][0]) return [1, 0]; } return null; };
   D.course = function () { return window.DESK_COURSE || { chapters: [] }; };
   D.courseChapter = function (id) { return D.course().chapters.filter(function (c) { return c.id === id; })[0] || null; };
   D.chapter = function (c) { chapters[c.id] = c; };
@@ -229,7 +240,10 @@ window.Desk = (function () {
     setTimeout(go, 2500); try { D.lang.ready().then(go, go); } catch (e) { go(); }
   };
   D.grade = function (given, it) {
-    if (!String(given || '').trim()) return { ok: false, near: false, note: '' }; var r = D.lang.grade(given, it); if (r.ok) return r;
+    if (!String(given || '').trim()) return { ok: false, near: false, note: '' }; var r = D.lang.grade(given, it);
+    /* a language that asks for its accents (Greek): a near miss is not right yet. It is shown amber and typed again */
+    if (r.ok && r.near && D.lang.nearRetry && !r.keys) return { ok: false, near: true, note: r.note || '' };
+    if (r.ok) return r;
     /* French and Dutch: only a hyphen is missing, or one too many */
     if (/^(fr|nl)$/.test(D.lang.code)) { var hy = function (z) { return D.lang.fold(String(z).replace(/[-\u2010\u2011]/g, ' ')); }, g = hy(given), m = [it.x].concat(it.alts || []).filter(function (x) { return x && hy(x) === g; })[0]; if (m) return { ok: true, near: true, note: D.dot('Right, but look at the hyphen: ' + m) }; }
     return Object.assign({}, r, { note: D.plainNote(r.note, given) });
@@ -246,7 +260,7 @@ window.Desk = (function () {
     if (/^A small word is missing\.?$/.test(note)) return 'The model has a small word more.';
     if (/^A word is missing\.?$/.test(note)) return 'The model has a word more.';
     if ((m = /^Something is missing (.*)$/.exec(note))) return 'The model has more ' + m[1];
-    if (/^Another word is wanted/.test(note)) return 'Not the word in the model.';
+    if (/^Another word is wanted/.test(note)) return 'Not the word that goes here.';
     if ((m = /^Look at \u201C(.*)\u201D: it is not needed\.$/.exec(note))) return 'The model does not have \u201C' + m[1] + '\u201D.';
     return note.replace(/\s*Yours may be right too[^.]*\./, '');
   };
@@ -350,8 +364,32 @@ window.Desk = (function () {
   var lastField = null, bar = null;
   function anchorOf(f) { return f.closest('.tablewrap,.rtab') || f.closest('.q,.dq') || f.closest('label') || f; }
   function gone() { if (bar && lastField && (lastField.disabled || lastField.readOnly || !lastField.isConnected) && !bar.contains(document.activeElement)) bar.classList.remove('on'); }
+  /* the Latin keys and the letters they type (D.lang.keyMap: {name, keys: {a: 'α'}, notes: [[key, what]]}) */
+  D.keyTable = function () {
+    var M = D.lang.keyMap; if (!M) return null; var box = D.el('div', 'keymap'), g = D.el('div', 'keygrid');
+    box.appendChild(D.el('p', 'small', 'On a Latin keyboard each key types the Greek letter a Greek keyboard has there:'));
+    Object.keys(M.keys).sort().forEach(function (k) { var c = D.el('span', 'keyc'); c.appendChild(D.el('kbd', null, k)); var l = D.el('span', 'tx', M.keys[k]); l.lang = D.lang.bcp; c.appendChild(l); g.appendChild(c); });
+    box.appendChild(g);
+    if ((M.notes || []).length) { var ul = D.el('ul', 'keynotes small'); M.notes.forEach(function (n) { var li = D.el('li'); li.appendChild(D.el('kbd', null, n[0])); li.appendChild(document.createTextNode(' ' + n[1])); ul.appendChild(li); }); box.appendChild(ul); }
+    return box;
+  };
+  function keyTools() {
+    var M = D.lang.keyMap, w = D.el('span', 'bartools'), sw = D.btn(M.name, 'btn small switch keysw'), pop = D.keyTable(), lk = D.btn('Keys', 'linkbtn small keylink');
+    sw.setAttribute('role', 'switch'); pop.classList.add('keypop'); pop.hidden = true; lk.setAttribute('aria-expanded', 'false');
+    function paint() { var on = D.keysOn(); sw.setAttribute('aria-checked', on ? 'true' : 'false'); sw.title = on ? 'The keys type ' + D.lang.name + ' letters. Switch off to type Latin letters, for a name.' : 'The keys type Latin letters. Switch on to type ' + D.lang.name + ' letters.'; }
+    [sw, lk].forEach(function (b) { b.addEventListener('mousedown', function (e) { e.preventDefault(); }); });
+    sw.addEventListener('click', function (e) { e.stopPropagation(); D.update('set', {}, function (o) { o.keys = !D.keysOn(); }); paint(); if (lastField && e.detail) lastField.focus(); });
+    lk.addEventListener('click', function (e) { e.stopPropagation(); pop.hidden = !pop.hidden; lk.setAttribute('aria-expanded', pop.hidden ? 'false' : 'true'); lk.textContent = pop.hidden ? 'Keys' : 'Hide keys'; if (lastField && e.detail) lastField.focus(); if (D.lang.barFloat && lastField) floatBar(); });
+    w.appendChild(sw); w.appendChild(lk); w.paint = paint; w.pop = pop; return w;
+  }
+  /* a bar that floats at the foot of the window (D.lang.barFloat) never moves the page: it is placed over the column of the page, and the box being typed in is kept above it */
+  function floatBar() {
+    var pg = document.getElementById('page') || document.body, r = pg.getBoundingClientRect(), cs = getComputedStyle(pg), l = r.left + parseFloat(cs.paddingLeft || 0) - 12, wd = Math.min(r.width - parseFloat(cs.paddingLeft || 0) - parseFloat(cs.paddingRight || 0) + 24, 820);
+    bar.style.left = Math.max(0, l) + 'px'; bar.style.width = Math.max(260, wd) + 'px';
+    var fr = lastField.getBoundingClientRect(), br = bar.getBoundingClientRect(); if (fr.bottom > br.top - 10) window.scrollBy(0, fr.bottom - br.top + 18);
+  }
   function accentBar() {
-    if (!D.lang.accents || !D.lang.accents.length || lastField.dataset.nobar) { if (bar) bar.classList.remove('on'); return; }
+    if (!D.lang.accents || !D.lang.accents.length || lastField.dataset.nobar || D.lang.noBar && D.lang.noBar(lastField)) { if (bar) bar.classList.remove('on'); return; }
     if (!bar) {
       bar = D.el('div', 'accentbar'); bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Letters'); bar.lang = D.lang.bcp; bar.dir = D.lang.dir;
       var keys = D.lang.accents.map(function (a, i) {
@@ -359,13 +397,26 @@ window.Desk = (function () {
         b.addEventListener('mousedown', function (e) { e.preventDefault(); insert(a); });
         b.addEventListener('click', function (e) { e.stopPropagation(); if (e.detail === 0) insert(a, true); }); bar.appendChild(b); return b;
       });
+      bar.keys = keys;
       bar.addEventListener('keydown', function (e) {
-        var i = keys.indexOf(e.target), n = keys.length, k = null, rtl = bar.dir === 'rtl'; if (i < 0) return;
-        if (e.key === 'ArrowRight') k = i + (rtl ? -1 : 1); else if (e.key === 'ArrowLeft') k = i + (rtl ? 1 : -1); else if (e.key === 'Home') k = 0; else if (e.key === 'End') k = n - 1; else if (e.key === 'Escape' && lastField) { e.preventDefault(); e.stopPropagation(); lastField.focus(); return; }
-        if (k == null) return; e.preventDefault(); k = (k + n) % n; keys.forEach(function (b, j) { b.tabIndex = j === k ? 0 : -1; }); keys[k].focus();
+        var vis = keys.filter(function (b) { return !b.hidden; }), i = vis.indexOf(e.target), n = vis.length, k = null, rtl = bar.dir === 'rtl';
+        if (e.key === 'Escape' && lastField) { e.preventDefault(); e.stopPropagation(); lastField.focus(); return; } if (i < 0) return;
+        if (e.key === 'ArrowRight') k = i + (rtl ? -1 : 1); else if (e.key === 'ArrowLeft') k = i + (rtl ? 1 : -1); else if (e.key === 'Home') k = 0; else if (e.key === 'End') k = n - 1;
+        if (k == null) return; e.preventDefault(); k = (k + n) % n; keys.forEach(function (b) { b.tabIndex = -1; }); vis[k].tabIndex = 0; vis[k].focus();
       });
+      if (D.lang.keyMap) { bar.tools = keyTools(); bar.appendChild(bar.tools); bar.appendChild(bar.tools.pop); }
+      if (D.lang.barFloat) {
+        bar.classList.add('float'); document.body.appendChild(bar);
+        /* leaving the boxes puts it away: nothing moves, as it lies over the page */
+        document.addEventListener('focusout', function () { setTimeout(function () { var a = document.activeElement; if (bar && (!a || a === document.body || !(bar.contains(a) || a.classList && a.classList.contains('field') && !(D.lang.noBar && D.lang.noBar(a))))) bar.classList.remove('on'); }, 60); });
+        addEventListener('hashchange', function () { if (bar) bar.classList.remove('on'); }); addEventListener('resize', function () { if (bar && bar.classList.contains('on') && lastField && lastField.isConnected) floatBar(); });
+      }
       document.addEventListener('click', function () { setTimeout(gone, 30); }); document.addEventListener('keyup', function () { setTimeout(gone, 30); });
     }
+    /* letters a learner meets later (the Greek diaeresis vowels from B1) wait until the band where they are taught */
+    if (D.lang.rareAccents) { var c0 = D.currentChapter && D.currentChapter(), bd = c0 && !c0.library ? c0.band : D.myBand(), show = bd >= (D.lang.rareFrom || 'A1'); bar.keys.forEach(function (b, j) { if (D.lang.rareAccents.indexOf(D.lang.accents[j]) >= 0) b.hidden = !show; }); var v0 = bar.keys.filter(function (b) { return !b.hidden; }); bar.keys.forEach(function (b) { b.tabIndex = -1; }); if (v0[0]) v0[0].tabIndex = 0; }
+    if (bar.tools) bar.tools.paint();
+    if (D.lang.barFloat) { bar.classList.add('on'); floatBar(); return; }
     /* Tab goes from the field to the letters; moving them does not move the field, and they stay until another field is used: taking them away on a click would move the button being clicked */
     var an = anchorOf(lastField), y0 = lastField.getBoundingClientRect().top;
     if (an.nextSibling !== bar) an.parentNode.insertBefore(bar, an.nextSibling);
@@ -635,7 +686,7 @@ window.Desk = (function () {
   D.start = function () {
     host = document.getElementById('page'); host.tabIndex = -1; var skip = D.btn('Skip to the page', 'skip', function () { (host.querySelector('h1') || host).tabIndex = -1; (host.querySelector('h1') || host).focus(); }); document.body.insertBefore(skip, document.body.firstChild); var mid = D.el('div', 'mid'), top = D.el('header', 'topbar'); host.parentNode.insertBefore(mid, host); mid.appendChild(top); mid.appendChild(host); D.topNode = top; railNode = document.getElementById('rail'); dockNode = document.getElementById('dock');
     document.documentElement.dataset.theme = (D.get('set', {}).theme) || 'light'; document.documentElement.lang = 'en';
-    if (D.dock.mount) D.dock.mount(dockNode); if (D.search && D.search.mount) D.search.mount(top); searchBtn(top); var nb = D.btn('Notes', 'btn small notesbtn', function () { if (D.dock.toggle) D.dock.toggle(nb); }); nb.title = 'Show or hide the notes and rules of this page'; top.appendChild(nb); if (D.dock.btn) D.dock.btn(nb); D.tagStart();
+    if (D.dock.mount) D.dock.mount(dockNode); if (D.search && D.search.mount) D.search.mount(top); searchBtn(top); var nb = D.btn(D.lang.dockTidy ? 'Rules and notes' : 'Notes', 'btn small notesbtn', function () { if (D.dock.toggle) D.dock.toggle(nb); }); nb.title = 'Show or hide the notes and rules of this page'; top.appendChild(nb); if (D.dock.btn) D.dock.btn(nb); D.tagStart();
     if (D.visited) D.visited(); window.addEventListener('hashchange', route);
     document.addEventListener('keydown', function (e) { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); if (D.search) D.search.focus(); else if (D.dock.focus) D.dock.focus(); } });
     route();

@@ -45,7 +45,7 @@
     function draw() {
       D.clear(out); var q = inp.value.trim();
       if (q) {
-        var hits = find(C, q); if (!hits.length) { out.appendChild(D.el('p', 'muted', 'No verb found for "' + q + '". Try the infinitive, or the English meaning.')); return; }
+        var hits = find(C, q); if (!hits.length) { out.appendChild(D.el('p', 'muted', 'No verb found for "' + q + '". ' + (D.lang.verbHint || 'Try the infinitive, or the English meaning.'))); return; }
         out.appendChild(list(hits, true)); return;
       }
       var l = C.list(); out.appendChild(D.el('h2', null, 'Common verbs'));
@@ -86,7 +86,7 @@
     tools.appendChild(D.btn('Check', 'btn small primary', function () {
       cells.forEach(function (c) {
         if (!c.input) return; var v = c.input.value; if (!v.trim()) { c.input.className = 'field cell'; c.fb.textContent = ''; return; }
-        var g = D.grade(v, { x: c.r[1] }); if (g.near && D.addedAccent(v, c.r[1])) g = { ok: false, extra: ' Not yet: no accent here' }; c.input.className = 'field cell ' + (g.ok ? 'good' : 'bad'); c.fb.className = 'fb small ' + (g.ok ? 'good' : 'bad'); c.fb.textContent = g.ok ? (g.near ? ' ' + g.note : ' Right') : g.extra || ' Not yet';
+        var g = D.grade(v, { x: c.r[1] }); if (g.near && D.addedAccent(v, c.r[1])) g = { ok: false, extra: ' Not quite: no accent here.' }; var k = g.ok ? 'good' : g.near ? 'near' : 'bad'; c.input.className = 'field cell ' + k; c.fb.className = 'fb small ' + k; c.fb.textContent = g.ok ? (g.near ? ' ' + g.note : ' Right.') : g.extra || (g.near ? ' ' + D.dot('Almost. ' + (g.note || '')) : ' Not quite.');
       });
     }));
     tools.appendChild(D.btn('Show answers', 'btn small ghost', function () { cells.forEach(function (c) { if (!c.input) return; c.input.value = c.r[1]; c.input.className = 'field cell'; c.fb.textContent = ''; }); }));

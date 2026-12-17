@@ -25,8 +25,8 @@ const RARE = ['προέρχομαι', 'συνέρχομαι', 'παρέχω', '�
 const top = (list, n, skip) => list.filter(w => !(skip || []).includes(w)).slice(0, n).join(' ');
 /* a table of particle + form: ας + dependent, να + dependent, θα + imperfect */
 const made = {
-  na: v => v.dep && v.dep.some(Boolean) ? { t: 'table', head: ['να + simple form', ''], rows: P6.map((p, i) => [p, v.dep[i] ? 'να ' + v.dep[i] : '']).filter(r => r[1]) } : null,
-  as: v => v.dep && v.dep.some(Boolean) ? { t: 'table', head: ['ας + simple form', ''], rows: P6.map((p, i) => [p, v.dep[i] ? 'ας ' + v.dep[i] : '']).filter(r => r[1]) } : null,
+  na: v => v.dep && v.dep.some(Boolean) ? { t: 'table', head: ['να + dependent', ''], rows: P6.map((p, i) => [p, v.dep[i] ? 'να ' + v.dep[i] : '']).filter(r => r[1]) } : null,
+  as: v => v.dep && v.dep.some(Boolean) ? { t: 'table', head: ['ας + dependent', ''], rows: P6.map((p, i) => [p, v.dep[i] ? 'ας ' + v.dep[i] : '']).filter(r => r[1]) } : null,
   tha: v => v.impf && v.impf.some(Boolean) ? { t: 'table', head: ['θα + imperfect', ''], rows: P6.map((p, i) => [p, v.impf[i] ? 'θα ' + v.impf[i] : '']).filter(r => r[1]) } : null,
   nonfin: v => { const rows = [['gerund', v.ger], ['participle', v.ppp]].filter(r => r[1]); return rows.length ? { t: 'table', head: ['Gerund and participle', ''], rows } : null; }
 };

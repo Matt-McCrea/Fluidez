@@ -36,8 +36,9 @@
     list.slice(0, 12).forEach(drawCard); closeAll(); syncTitle(); lift(); if (back && narrow()) inSight(back);
   }
   /* one Close for what was looked up, at the end of it; in the sheet the Close of the sheet does it */
-  function closeAll() { if (narrow()) return; var r = D.el('div', 'row'); r.style.marginTop = '8px'; r.appendChild(D.btn('Close', 'btn small ghost', function () { seq++; D.clear(results); syncTitle(); })); results.appendChild(r); }
-  function syncTitle() { if (titleEl) titleEl.hidden = !(results && results.firstChild) && !(rulesBox && rulesBox.firstChild); }
+  function closeAll() { if (narrow() || D.lang.dockTidy) return; var r = D.el('div', 'row'); r.style.marginTop = '8px'; r.appendChild(D.btn('Close', 'btn small ghost', function () { seq++; D.clear(results); syncTitle(); })); results.appendChild(r); }
+  /* D.lang.dockTidy (Greek): the column always has its heading and its Close, and the header button one name */
+  function syncTitle() { if (titleEl) titleEl.hidden = !D.lang.dockTidy && !(results && results.firstChild) && !(rulesBox && rulesBox.firstChild); }
   function drawCard(r) {
     {
       var e = D.el('div', 'entry'), h = D.el('div', 'row');
@@ -94,11 +95,11 @@
   D.dock.mount = function (n) {
     node = n; D.clear(node);
     var top = D.el('div', 'row between'); titleEl = D.el('b', null, 'Word, rules and notes'); titleEl.hidden = true; top.appendChild(titleEl);
-    closeBtn = D.btn('Close', 'btn small ghost', function () { if (!back || !back.isConnected) back = tabBtn; open(false); if (back) back.focus({ preventScroll: true }); }); top.appendChild(closeBtn); node.appendChild(top);
+    closeBtn = D.btn('Close', 'btn small ghost', function () { if (!back || !back.isConnected) back = tabBtn; if (!narrow()) { seq++; D.clear(results); syncTitle(); document.body.classList.add('nodock'); told(); if (back && back.isConnected) back.focus({ preventScroll: true }); return; } open(false); if (back) back.focus({ preventScroll: true }); }); top.appendChild(closeBtn); node.appendChild(top);
     closeBtn.style.marginInlineStart = 'auto'; results = D.el('div', 'found'); node.appendChild(results);
     rulesBox = D.el('div', 'dockrules'); node.appendChild(rulesBox);
     notesBox = D.el('div', 'docknotes'); node.appendChild(notesBox);
-    function fit() { closeBtn.style.display = narrow() ? '' : 'none'; if (!narrow()) node.classList.remove('open', 'word'); lift(); told(); }
+    function fit() { closeBtn.style.display = narrow() || D.lang.dockTidy ? '' : 'none'; if (!narrow()) node.classList.remove('open', 'word'); lift(); told(); }
     window.addEventListener('resize', fit); fit(); drawNotes();
   };
   D.dock.focus = function () { if (window.Desk && Desk.search && Desk.search.focus) Desk.search.focus(); };
@@ -114,7 +115,7 @@
   document.addEventListener('click', function (e) { if (inSet(e.target)) fold(true); else if (e.target.closest && e.target.closest('#page') && !inSet(document.activeElement)) fold(false); });
   D.dock.rules = function (list) {
     /* the rules wait behind the Notes button: the page keeps one width, and the column opens only when asked for */
-    if (!rulesBox) return; D.clear(rulesBox); rulesBtn = rulesList = null; if (tabBtn) tabBtn.textContent = list && list.length ? 'Rules and notes' : 'Notes'; if (!list || !list.length) { syncTitle(); return; }
+    if (!rulesBox) return; D.clear(rulesBox); rulesBtn = rulesList = null; if (tabBtn) tabBtn.textContent = D.lang.dockTidy || list && list.length ? 'Rules and notes' : 'Notes'; if (!list || !list.length) { syncTitle(); return; }
     rulesBox.appendChild(D.el('h3', null, 'Rules for this page'));
     rulesBtn = D.btn('Show the rules', 'btn small', function () { fold(false); }); rulesBtn.hidden = true; rulesBox.appendChild(rulesBtn);
     var ul = D.el('ul', 'rules'); list.forEach(function (r) { ul.appendChild(D.html('li', null, clean(r))); }); rulesBox.appendChild(ul); rulesList = ul; syncTitle();

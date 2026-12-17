@@ -52,13 +52,16 @@ eq(EL.check('μίλα', 'μιλά', w => w === 'μίλα'), 'wrong', 'check: kno
 [['καλημερα', 'καλημέρα', 'tonos'], ['καλήμερα', 'καλημέρα', 'tonos-place'], ['κοροιδεύω', 'κοροϊδεύω', 'diaeresis'], ['πότε', 'ποτέ', 'other-word'],
  ['λύρα', 'λίρα', 'homophone'], ['καλιμέρα', 'καλημέρα', 'sound'], ['καλησπέρα', 'καλημέρα', 'spelling'], ['οι', 'η', 'homophone'], ['πολλοί', 'πολύ', 'homophone']
 ].forEach(([t, a, want]) => eq(EL.slip(t, a), want, 'slip ' + t + ' / ' + a));
-eq(EL.note('καλημερα', 'καλημέρα'), 'Right, but the accent goes on έ: καλημέρα.', 'note: tonos');
-eq(EL.note('Πού ειναι το μετρό', 'Πού είναι το μετρό;'), 'Right, but the accent goes on ί: είναι.', 'note: the word with the slip');
-eq(EL.note('πότε', 'ποτέ'), 'Careful: πότε (when?) is another word. The accent makes the difference: ποτέ (never).', 'note: other word');
-eq(EL.note('λύρα', 'λίρα'), 'Same sound, but λύρα is another word (lyre). This one is spelt λίρα (pound (money)).', 'note: homophone');
+eq(EL.note('καλημερα', 'καλημέρα'), 'The accent goes on καλημέρα.', 'note: tonos');
+eq(EL.note('ενα παλιο τετραδιο', 'ένα παλιό τετράδιο'), 'The accent goes on ένα, παλιό and τετράδιο.', 'note: every missing accent is named');
+eq(EL.note('ε', 'έ'), 'The accent goes on έ.', 'note: a letter is not shown twice');
+eq(EL.note('Πού ειναι το μετρό', 'Πού είναι το μετρό;'), 'The accent goes on είναι.', 'note: the word with the slip');
+eq(EL.note('πότε', 'ποτέ'), 'Careful: with the accent there this is πότε, \u201Cwhen?\u201D. Here it is written: ποτέ.', 'note: other word');
+eq(EL.note('η', 'ή'), 'Careful: without the accent this is η, \u201Cthe (feminine)\u201D. Here the accent goes on: ή.', 'note: other word, no nested brackets');
+eq(EL.note('λύρα', 'λίρα'), 'Same sound, but λύρα is another word, \u201Clyre\u201D. Here it is spelt λίρα.', 'note: homophone');
 eq(EL.note('καλιμέρα', 'καλημέρα'), 'Right sound, but it is spelt καλημέρα.', 'note: sound');
 eq(EL.note('καλημέρα', 'καλημέρα'), '', 'note: nothing to say');
-eq(EL.note('κοροιδεύω', 'κοροϊδεύω'), 'Right, but it needs the two dots: κοροϊδεύω.', 'note: dots');
+eq(EL.note('κοροιδεύω', 'κοροϊδεύω'), 'It needs the two dots: κοροϊδεύω.', 'note: dots');
 ok(EL.PAIRS.every(p => EL.strip(p[0]) === EL.strip(p[2]) && p[0] !== p[2]), 'tonos pairs differ by the tonos alone');
 ok(EL.HOMOPHONES.every(p => EL.translit(p[0]) === EL.translit(p[2]) && EL.strip(p[0]) !== EL.strip(p[2])), 'homophones sound the same and are spelt otherwise');
 

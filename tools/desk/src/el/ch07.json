@@ -7,13 +7,13 @@
  "canDo": [
   "order food and drink and ask for the bill",
   "say it, him, her and them with a short pronoun before the verb",
-  "say what you want to do with θέλω να and the verb's second stem",
+  "say what you want to do with θέλω να and the verb’s dependent stem",
   "accept or offer εσύ the Greek way"
  ],
  "lessons": [
   {
    "id": "a1-07-l1",
-   "title": "I'll take it",
+   "title": "I’ll take it",
    "canDo": "say it, him, her and them with a short pronoun, and order in a taverna",
    "intro": "Short words for me, him, her, it and them, which go straight before the verb, and the phrases you need to order in a taverna.",
    "words": [
@@ -85,7 +85,7 @@
     },
     {
      "t": "p",
-     "html": "These short pronouns (weak pronouns, αδύναμοι τύποι) go straight before the verb, and after <i>δεν</i>: <i>Το θέλω.</i> I want it. <i>Δεν τον ξέρω.</i> I don't know him."
+     "html": "These short pronouns (weak pronouns, αδύναμοι τύποι) go straight before the verb, and after <i>δεν</i>: <i>Το θέλω.</i> I want it. <i>Δεν τον ξέρω.</i> I don’t know him."
     },
     {
      "t": "table",
@@ -154,7 +154,7 @@
        "them (neuter)",
        "τα",
        "Τα φέρνω.",
-       "I'm bringing them."
+       "I’m bringing them."
       ]
      ],
      "targetCols": [
@@ -177,10 +177,10 @@
     {
      "t": "list",
      "items": [
-      "<i>Ο κατάλογος; Τον έχω.</i> The menu? I've got it.",
-      "<i>Η σαλάτα; Τη φέρνω.</i> The salad? I'm bringing it.",
+      "<i>Ο κατάλογος; Τον έχω.</i> The menu? I’ve got it.",
+      "<i>Η σαλάτα; Τη φέρνω.</i> The salad? I’m bringing it.",
       "<i>Το κρασί; Το θέλω.</i> The wine? I want it.",
-      "<i>Οι ελιές; Δεν τις θέλω.</i> The olives? I don't want them."
+      "<i>Οι ελιές; Δεν τις θέλω.</i> The olives? I don’t want them."
      ]
     },
     {
@@ -197,7 +197,7 @@
       "<i>Θα ήθελα...</i>: I would like... (a fixed phrase; the thing you want is its object: <i>Θα ήθελα έναν μουσακά.</i>)",
       "<i>Τι θα πάρετε;</i>: What will you have? (the waiter)",
       "<i>Είναι ελεύθερο το τραπέζι;</i>: Is the table free?",
-      "<i>Τι είναι αυτό;</i>: What's this?",
+      "<i>Τι είναι αυτό;</i>: What’s this?",
       "<i>Καλή όρεξη!</i>: Enjoy your meal!"
      ]
     },
@@ -206,11 +206,11 @@
      "items": [
       {
        "x": "Θα ήθελα μια χωριάτικη και ένα τζατζίκι.",
-       "en": "I'd like a Greek salad and a tzatziki."
+       "en": "I’d like a Greek salad and a tzatziki."
       },
       {
        "x": "Παραγγέλνω εγώ για όλους.",
-       "en": "I'm ordering for everyone."
+       "en": "I’m ordering for everyone."
       },
       {
        "x": "Ο μουσακάς είναι πολύ νόστιμος. Τον θέλεις;",
@@ -222,7 +222,7 @@
       },
       {
        "x": "Δεν τη βλέπω. Πού είναι η Μαρίνα;",
-       "en": "I can't see her. Where's Marina?"
+       "en": "I can’t see her. Where’s Marina?"
       },
       {
        "x": "Ξέρεις τον Στέλιο; Ναι, τον ξέρω.",
@@ -296,7 +296,7 @@
      "items": [
       {
        "q": "Πού είναι ο κατάλογος; ___ έχω εγώ.",
-       "en": "Where's the menu? I've got it.",
+       "en": "Where’s the menu? I’ve got it.",
        "options": [
         "Τη",
         "Τον",
@@ -353,9 +353,9 @@
        "x": "Δεν τους ξέρω.",
        "q": "What does it mean?",
        "options": [
-        "I don't know them.",
-        "They don't know me.",
-        "I don't know him."
+        "I don’t know them.",
+        "They don’t know me.",
+        "I don’t know him."
        ],
        "answer": 0,
        "why": "τους = them, before the verb ξέρω, I know."
@@ -384,7 +384,7 @@
       },
       {
        "q": "Μαρίνα, δεν ___ βλέπω! Πού είσαι;",
-       "en": "Marina, I can't see you! Where are you?",
+       "en": "Marina, I can’t see you! Where are you?",
        "options": [
         "σας",
         "σε",
@@ -414,7 +414,7 @@
       {
        "q": "Δεν ___ ξέρω. (him)",
        "x": "τον",
-       "en": "I don't know him."
+       "en": "I don’t know him."
       },
       {
        "q": "___ βλέπεις; (me)",
@@ -424,7 +424,7 @@
       {
        "q": "Ο λογαριασμός; ___ πληρώνω εγώ. (it)",
        "x": "Τον",
-       "en": "The bill? I'm paying it.",
+       "en": "The bill? I’m paying it.",
        "why": "ο λογαριασμός is masculine: τον."
       },
       {
@@ -450,7 +450,7 @@
       {
        "q": "Θα ___ μια μπίρα, παρακαλώ. (would like)",
        "x": "ήθελα",
-       "en": "I'd like a beer, please."
+       "en": "I’d like a beer, please."
       },
       {
        "q": "Είναι ___ το τραπέζι; (free)",
@@ -470,11 +470,11 @@
        "x": "Το κρασί; Το θέλω."
       },
       {
-       "en": "I don't know him.",
+       "en": "I don’t know him.",
        "x": "Δεν τον ξέρω."
       },
       {
-       "en": "I'd like a moussaka and a beer.",
+       "en": "I’d like a moussaka and a beer.",
        "x": "Θα ήθελα έναν μουσακά και μια μπίρα.",
        "alts": [
         "Θα ήθελα έναν μουσακά και μία μπίρα.",
@@ -485,7 +485,7 @@
        ]
       },
       {
-       "en": "The menu? I've got it.",
+       "en": "The menu? I’ve got it.",
        "x": "Ο κατάλογος; Τον έχω.",
        "alts": [
         "Τον κατάλογο; Τον έχω."
@@ -499,7 +499,7 @@
        ]
       },
       {
-       "en": "I can't see her.",
+       "en": "I can’t see her.",
        "x": "Δεν τη βλέπω.",
        "alts": [
         "Δεν την βλέπω."
@@ -514,7 +514,7 @@
        ]
       },
       {
-       "en": "What's this? Tzatziki?",
+       "en": "What’s this? Tzatziki?",
        "x": "Τι είναι αυτό; Τζατζίκι;",
        "alts": [
         "Τι είναι αυτό; Είναι τζατζίκι;"
@@ -527,7 +527,7 @@
      "title": "About you",
      "items": [
       {
-       "prompt": "You are in a Greek taverna. Write two or three sentences: order with Θα ήθελα, then say one thing you don't want, with a short pronoun (Δεν τον θέλω).",
+       "prompt": "You are in a Greek taverna. Write two or three sentences: order with Θα ήθελα, then say one thing you don’t want, with a short pronoun (Δεν τον θέλω).",
        "checks": [
         {
          "label": "I would like (Θα ήθελα)",
@@ -571,7 +571,7 @@
    "id": "a1-07-l2",
    "title": "I want to eat",
    "canDo": "say what you want to do with θέλω να",
-   "intro": "How to say what you want to do: θέλω να + a verb with its own person ending. For one act, that verb takes a second stem, which most verbs make by changing one sound.",
+   "intro": "How to say what you want to do: θέλω να + a verb with its own person ending. For one act, that verb takes a dependent stem, which most verbs make by changing one sound.",
    "words": [
     {
      "x": "πληρώνω (να πληρώσω)",
@@ -649,11 +649,11 @@
     },
     {
      "t": "h",
-     "text": "The second stem (υποτακτική αορίστου)"
+     "text": "The dependent stem (υποτακτική αορίστου)"
     },
     {
      "t": "p",
-     "html": "For one act, the verb after <i>να</i> takes its second stem, the perfective. Most verbs make it by changing the sound before the ending to σ, ξ or ψ:"
+     "html": "For one act, the verb after <i>να</i> takes its dependent form, made from the dependent stem. Most verbs make it by changing the sound before the ending to σ, ξ or ψ:"
     },
     {
      "t": "table",
@@ -826,7 +826,7 @@
    ],
    "rules": [
     "θέλω να + a verb with its own person: Θέλω να φάω. Θέλεις να φας;",
-    "One act: the second stem, often with σ, ξ or ψ: να πληρώσω, να φτιάξω, να κόψω",
+    "One act: the dependent stem, often with σ, ξ or ψ: να πληρώσω, να φτιάξω, να κόψω",
     "Learn as words: να φάω, να πιω, να πάρω, να πάω, να δω, να φέρω",
     "The other person goes in the να verb: Θέλω να πληρώσεις."
    ],
@@ -893,7 +893,7 @@
       },
       {
        "q": "Η Ελένη θέλει να ___ ένα τραπέζι για τις εννιά.",
-       "en": "Eleni wants to book a table for nine o'clock.",
+       "en": "Eleni wants to book a table for nine o’clock.",
        "options": [
         "κλείσει",
         "κλείνει",
@@ -991,7 +991,7 @@
       {
        "q": "Δεν θέλω να ___ το κρασί εδώ. (αφήνω)",
        "x": "αφήσω",
-       "en": "I don't want to leave the wine here."
+       "en": "I don’t want to leave the wine here."
       },
       {
        "q": "Θέλω να ___ εσύ. (πληρώνω)",
@@ -1231,7 +1231,7 @@
      "items": [
       "<i>Τον λογαριασμό, παρακαλώ.</i>: The bill, please.",
       "<i>Μαζί ή χωριστά;</i>: Together or separately?",
-      "<i>Κερνάει το μαγαζί.</i>: It's on the house (often a sweet at the end).",
+      "<i>Κερνάει το μαγαζί.</i>: It’s on the house (often a sweet at the end).",
       "<i>Τα ρέστα σας.</i>: Your change.",
       "<i>Στην υγειά μας!</i> or <i>Γεια μας!</i>: Cheers!",
       "<i>μια μερίδα καλαμάρια</i>: a portion of squid (no word for of, as in <i>ένα κιλό ντομάτες</i>)"
@@ -1314,7 +1314,7 @@
       },
       {
        "x": "Πληρώνουμε χωριστά.",
-       "en": "We're paying separately."
+       "en": "We’re paying separately."
       },
       {
        "x": "Τα ρέστα σας, κύριε.",
@@ -1322,7 +1322,7 @@
       },
       {
        "x": "Ένα ποτό για όλους; Κερνάω εγώ!",
-       "en": "A drink for everyone? It's on me!"
+       "en": "A drink for everyone? It’s on me!"
       }
      ]
     },
@@ -1401,11 +1401,11 @@
        "q": "At the end the waiter brings a sweet and says «Κερνάει το μαγαζί». What does he mean?",
        "options": [
         "The bill is ready.",
-        "It's on the house.",
+        "It’s on the house.",
         "The place is shutting."
        ],
        "answer": 1,
-       "why": "Κερνάει το μαγαζί = it's on the house."
+       "why": "Κερνάει το μαγαζί = it’s on the house."
       },
       {
        "q": "Eleni has just asked Daniel «Να μιλάμε στον ενικό;» and he has said yes. What does he say to her next?",
@@ -1526,7 +1526,7 @@
       {
        "q": "Δεν ___ κρέας; (τρώτε)",
        "x": "τρως",
-       "en": "Don't you eat meat?"
+       "en": "Don’t you eat meat?"
       },
       {
        "q": "___ πολλά για την Κυψέλη! (Ξέρετε)",
@@ -1642,7 +1642,7 @@
     [
      {
       "x": "Είναι Σάββατο βράδυ.",
-      "en": "It's Saturday evening."
+      "en": "It’s Saturday evening."
      },
      {
       "x": "Η Ελένη, ο Ντάνιελ, η Μαρίνα και ο Άρης τρώνε σε μια μικρή ταβέρνα σε μια πλατεία.",
@@ -1683,7 +1683,7 @@
      },
      {
       "x": "Ντάνιελ, πεινάω! Θέλω να φάω!",
-      "en": "Daniel, I'm hungry! I want to eat!",
+      "en": "Daniel, I’m hungry! I want to eat!",
       "s": "Άρης"
      },
      {
@@ -1744,7 +1744,7 @@
      },
      {
       "x": "Κερνάει το μαγαζί!",
-      "en": "It's on the house!",
+      "en": "It’s on the house!",
       "s": "Σερβιτόρος"
      },
      {
@@ -1773,7 +1773,7 @@
      },
      {
       "x": "Στον δρόμο για το σπίτι η Ελένη δεν μιλάει πολύ.",
-      "en": "On the way home Eleni doesn't say much."
+      "en": "On the way home Eleni doesn’t say much."
      }
     ]
    ],
@@ -2090,7 +2090,7 @@
      },
      {
       "x": "Είναι μια μικρή ταβέρνα με δέκα τραπέζια σε μια ωραία πλατεία της Κυψέλης.",
-      "en": "It's a small taverna with ten tables on a nice square in Kypseli."
+      "en": "It’s a small taverna with ten tables on a nice square in Kypseli."
      }
     ],
     [
@@ -2132,7 +2132,7 @@
      },
      {
       "x": "Γι' αυτό τηλεφωνώ πάντα και κλείνω τραπέζι.",
-      "en": "That's why I always phone and book a table."
+      "en": "That’s why I always phone and book a table."
      }
     ]
    ],
@@ -2163,7 +2163,7 @@
     },
     {
      "x": "γι' αυτό",
-     "en": "that's why"
+     "en": "that’s why"
     }
    ],
    "questions": [
@@ -2249,7 +2249,7 @@
      },
      {
       "x": "Θα ήθελα τον μουσακά. Όχι, συγγνώμη, δεν τον θέλω. Θα ήθελα καλαμάρια.",
-      "en": "I'd like the moussaka. No, sorry, I don't want it. I'd like squid.",
+      "en": "I’d like the moussaka. No, sorry, I don’t want it. I’d like squid.",
       "s": "Μαρίνα"
      },
      {
@@ -2286,7 +2286,7 @@
      },
      {
       "x": "Πολύ ωραία. Τα φέρνω αμέσως!",
-      "en": "Very good. I'll bring them right away!",
+      "en": "Very good. I’ll bring them right away!",
       "s": "Σερβιτόρος"
      }
     ]
@@ -2378,7 +2378,7 @@
     },
     {
      "x": "Δεν τον ξέρω, αλλά τον βλέπω κάθε μέρα.",
-     "en": "I don't know him, but I see him every day."
+     "en": "I don’t know him, but I see him every day."
     },
     {
      "x": "Θέλουμε να πληρώσουμε, παρακαλώ.",
@@ -2414,7 +2414,7 @@
     },
     {
      "x": "Στο τέλος κερνάει το μαγαζί.",
-     "en": "At the end it's on the house."
+     "en": "At the end it’s on the house."
     }
    ]
   }
@@ -2485,7 +2485,7 @@
    "sents": [
     {
      "x": "Καλησπέρα σας! Ορίστε ο κατάλογος.",
-     "en": "Good evening! Here's the menu.",
+     "en": "Good evening! Here’s the menu.",
      "s": "Σερβιτόρος"
     },
     {
@@ -2505,7 +2505,7 @@
     },
     {
      "x": "Φασολάδα δεν έχουμε σήμερα, συγγνώμη.",
-     "en": "We haven't got bean soup today, sorry.",
+     "en": "We haven’t got bean soup today, sorry.",
      "s": "Σερβιτόρος"
     },
     {
@@ -2515,12 +2515,12 @@
     },
     {
      "x": "Είναι κόκκινο και πολύ καλό. Το φέρνω σε κανάτα.",
-     "en": "It's red and very good. I bring it in a jug.",
+     "en": "It’s red and very good. I bring it in a jug.",
      "s": "Σερβιτόρος"
     },
     {
      "x": "Ψωμί και νερό; Τα φέρνω τώρα.",
-     "en": "Bread and water? I'll bring them now.",
+     "en": "Bread and water? I’ll bring them now.",
      "s": "Σερβιτόρος"
     },
     {
@@ -2585,7 +2585,7 @@
     },
     {
      "npc": "Είναι ντομάτες με ρύζι, στον φούρνο. Τα θέλετε;",
-     "npcEn": "They're tomatoes with rice, done in the oven. Would you like them?",
+     "npcEn": "They’re tomatoes with rice, done in the oven. Would you like them?",
      "intent": "Say yes, you want them: one portion, please.",
      "accept": [
       "Ναι, τα θέλουμε. Μια μερίδα, παρακαλώ.",
@@ -2632,7 +2632,7 @@
     {
      "npc": "Ορίστε. Σας αρέσει;",
      "npcEn": "Here you are. Do you like it?",
-     "intent": "Say yes, it's very good, and ask for a jug.",
+     "intent": "Say yes, it’s very good, and ask for a jug.",
      "accept": [
       "Ναι, είναι πολύ καλό. Μια κανάτα, παρακαλώ.",
       "Ναι, πολύ! Θα ήθελα μια κανάτα, παρακαλώ.",
@@ -2724,7 +2724,7 @@
      "model2": [
       {
        "x": "Όχι, δεν μου αρέσει. Δεν το τρώω ποτέ.",
-       "en": "No, I don't like it. I never eat it."
+       "en": "No, I don’t like it. I never eat it."
       }
      ]
     },
@@ -2799,7 +2799,7 @@
       },
       {
        "x": "Πληρώνουμε μαζί, και ο λογαριασμός δεν είναι μεγάλος.",
-       "en": "We pay together, and the bill isn't big."
+       "en": "We pay together, and the bill isn’t big."
       }
      ]
     },
@@ -2968,7 +2968,7 @@
    "kind": "gap",
    "q": "Ο Στέλιος; Δεν ___ βλέπω σήμερα. (him)",
    "x": "τον",
-   "en": "Stelios? I can't see him today."
+   "en": "Stelios? I can’t see him today."
   },
   {
    "lesson": "a1-07-l1",
@@ -2989,7 +2989,7 @@
    "kind": "fix",
    "bad": "Οι ελιές; Δεν θέλω τις.",
    "x": "Οι ελιές; Δεν τις θέλω.",
-   "en": "The olives? I don't want them.",
+   "en": "The olives? I don’t want them.",
    "why": "The short pronoun goes after δεν and before the verb."
   },
   {
@@ -3091,7 +3091,7 @@
   {
    "lesson": "a1-07-l3",
    "kind": "type",
-   "en": "We're paying together.",
+   "en": "We’re paying together.",
    "x": "Πληρώνουμε μαζί."
   },
   {

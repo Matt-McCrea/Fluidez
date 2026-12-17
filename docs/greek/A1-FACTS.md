@@ -12,7 +12,7 @@ Facts the written units fix. Append, never contradict.
 
 ## a1-01 Hello
 - A wet January morning: Daniel (English, from Leeds, illustrator) arrives at the entrance of the block with two bags. Eleni meets him: εσείς both ways; he calls her κυρία Ελένη, she calls him Ντάνιελ.
-- Daniel's flat is on the second floor; Rena lived there («Εδώ έμενε η μαμά μου, η Ρένα»); her things are still in it. Eleni lives on the third floor (her note).
+- Daniel's flat is on the second floor; Rena lived there («Είναι το σπίτι της μαμάς μου, της Ρένας»); her things are still in it. Eleni lives on the third floor (her note).
 - On the stairs: Marina («από τον τέταρτο») and Aris. Marina and Daniel say εσείς (Γεια σας; Καλησπέρα σας, Μαρίνα). Aris says γεια σου to Daniel; Daniel says εσύ to him.
 - In a kitchen drawer Daniel finds Rena's old recipe notebook. The last page has only the title «Κουλουράκια της Λαμπρής»; someone has torn out the next page. Eleni does not know where the recipe is. The margin note «Για τη Βούλα, το Πάσχα» is not shown in a1-01 (left for a1-04).
 - Eleni's note on Daniel's door (text): κύριος Παύλος, a doctor, lives on the first floor (not in the cast, never heard); Marina is a nurse; Aris is nine and talks a lot; Stelios at the corner kiosk "knows the whole neighbourhood" (named only; Daniel meets him in a1-02).

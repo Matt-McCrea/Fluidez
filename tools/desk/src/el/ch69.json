@@ -150,7 +150,7 @@
      "items": [
       "<i>Να πω κάτι;</i> May I say something?",
       "<i>Μπορώ να έχω τον λόγο;</i> May I have the floor?",
-      "<i>Θα ήθελα να κάνω μια παρέμβαση.</i> I'd like to make a contribution.",
+      "<i>Θα ήθελα να κάνω μια παρέμβαση.</i> I’d like to make a contribution.",
       "<i>Ζητάω τον λόγο.</i> I ask for the floor."
      ]
     },
@@ -181,9 +181,9 @@
       "<i>Αφήστε με να τελειώσω.</i> Let me finish.",
       "<i>Ένα λεπτό, παρακαλώ.</i> One moment, please.",
       "<i>Συγγνώμη που σας διακόπτω, αλλά ...</i> Sorry to interrupt, but ...",
-      "<i>Αν μου επιτρέπετε ...</i> If you'll allow me ...",
+      "<i>Αν μου επιτρέπετε ...</i> If you’ll allow me ...",
       "<i>Έχω μια ένσταση.</i> I have an objection.",
-      "<i>Είναι ένα διαδικαστικό θέμα.</i> It's a point of procedure."
+      "<i>Είναι ένα διαδικαστικό θέμα.</i> It’s a point of procedure."
      ]
     },
     {
@@ -207,7 +207,7 @@
       ],
       [
        "Θα ήθελα να επισημάνω ότι ...",
-       "I'd like to point out that ..."
+       "I’d like to point out that ..."
       ],
       [
        "Να υπενθυμίσω ότι ...",
@@ -228,7 +228,7 @@
     },
     {
      "t": "p",
-     "html": "<i>Να</i> with the perfective asks leave for one act, as in <i>Να πω κάτι;</i>. The person you remind is a weak pronoun or <i>σε</i>: <i>σας υπενθυμίζω</i>, <i>υπενθύμισα στην Κλειώ</i>."
+     "html": "<i>Να</i> with the dependent asks leave for one act, as in <i>Να πω κάτι;</i>. The person you remind is a weak pronoun or <i>σε</i>: <i>σας υπενθυμίζω</i>, <i>υπενθύμισα στην Κλειώ</i>."
     },
     {
      "t": "h",
@@ -264,7 +264,7 @@
      "items": [
       {
        "x": "Να πω κάτι; Θα ήθελα να κάνω μια σύντομη παρέμβαση.",
-       "en": "May I say something? I'd like to make a short contribution."
+       "en": "May I say something? I’d like to make a short contribution."
       },
       {
        "x": "Ευχαριστώ. Έχετε τον λόγο, τρία λεπτά.",
@@ -288,7 +288,7 @@
       },
       {
        "x": "Έχω μια ένσταση: είναι ένα διαδικαστικό θέμα.",
-       "en": "I have an objection: it's a point of procedure."
+       "en": "I have an objection: it’s a point of procedure."
       },
       {
        "x": "Η συντονίστρια έδωσε τον λόγο στον επόμενο ομιλητή.",
@@ -308,7 +308,7 @@
       },
       {
        "x": "Ο κόσμος αντέδρασε, αλλά εμείς δεν αντιδράσαμε.",
-       "en": "The audience reacted, but we didn't."
+       "en": "The audience reacted, but we didn’t."
       },
       {
        "x": "Η Μαρία παρενέβη στη συζήτηση με μια ερώτηση.",
@@ -323,7 +323,7 @@
    ],
    "rules": [
     "The floor is ο λόγος: παίρνω, ζητάω, δίνω τον λόγο; Έχετε τον λόγο.",
-    "To ask leave for one act: Να + the perfective: Να πω κάτι; Να επισημάνω ότι ...; Να υπενθυμίσω ότι ...",
+    "To ask leave for one act: Να + the dependent: Να πω κάτι; Να επισημάνω ότι ...; Να υπενθυμίσω ότι ...",
     "Interrupting: Συγγνώμη που σας διακόπτω, αλλά ... Holding on: Αφήστε με να τελειώσω.",
     "The inner ε only under the stress: αντέδρασα, but αντιδράσαμε; παρενέβη is for reading"
    ],
@@ -346,7 +346,7 @@
       },
       {
        "q": "Κάποιος σας διακόπτει πριν τελειώσετε. Τι λέτε;",
-       "en": "Someone interrupts you before you've finished. What do you say?",
+       "en": "Someone interrupts you before you’ve finished. What do you say?",
        "options": [
         "Αφήστε με να τελειώσω.",
         "Αφήστε με να τελειώνω.",
@@ -357,7 +357,7 @@
       },
       {
        "q": "Η συντονίστρια δίνει τον λόγο στην Κλειώ: «Κυρία Αντωνίου, ___.»",
-       "en": "The chair gives Kleio the floor: \"Mrs Antoniou, you have the floor.\"",
+       "en": "The chair gives Kleio the floor: “Mrs Antoniou, you have the floor.”",
        "options": [
         "έχετε τη λέξη",
         "παίρνετε τον λόγο σας",
@@ -375,11 +375,11 @@
         "αντέδρασαμε"
        ],
        "answer": 0,
-       "why": "The stress isn't on the inner ε, so there is none: αντιδράσαμε."
+       "why": "The stress isn’t on the inner ε, so there is none: αντιδράσαμε."
       },
       {
        "q": "Θα ήθελα να ___ ότι η προθεσμία τελειώνει αύριο.",
-       "en": "I'd like to point out that the deadline runs out tomorrow.",
+       "en": "I’d like to point out that the deadline runs out tomorrow.",
        "options": [
         "επισήμανα",
         "επισημαίνει",
@@ -426,8 +426,8 @@
         "Μίλησε πολλή ώρα."
        ],
        "optionsEn": [
-        "He didn't have enough time.",
-        "We didn't understand what he meant.",
+        "He didn’t have enough time.",
+        "We didn’t understand what he meant.",
         "He spoke for a long time."
        ],
        "answer": 1,
@@ -445,7 +445,7 @@
        "optionsEn": [
         "About the procedure, not the proposal itself.",
         "About the cost of the proposal.",
-        "About the chairman's behaviour."
+        "About the chairman’s behaviour."
        ],
        "answer": 0,
        "why": "διαδικαστικός: about the procedure; η ένσταση: an objection."
@@ -460,7 +460,7 @@
       {
        "q": "Μπορώ να έχω τον ___; Θα είμαι σύντομη.",
        "x": "λόγο",
-       "en": "May I have the floor? I'll be brief.",
+       "en": "May I have the floor? I’ll be brief.",
        "why": "The floor: ο λόγος, τον λόγο."
       },
       {
@@ -490,7 +490,7 @@
       {
        "q": "Αν δεν βρούμε λύση, θα ___ ο Δήμος. (παρεμβαίνω)",
        "x": "παρέμβει",
-       "en": "If we don't find a solution, the municipality will step in.",
+       "en": "If we don’t find a solution, the municipality will step in.",
        "why": "θα παρέμβω, θα παρέμβει."
       },
       {
@@ -505,7 +505,7 @@
       {
        "q": "Δεν θέλουμε μια ___, θέλουμε έναν διάλογο.",
        "x": "αντιπαράθεση",
-       "en": "We don't want a clash, we want a dialogue.",
+       "en": "We don’t want a clash, we want a dialogue.",
        "why": "A clash: η αντιπαράθεση."
       }
      ]
@@ -540,7 +540,7 @@
        ]
       },
       {
-       "en": "I'd like to point out that the building belongs to the town.",
+       "en": "I’d like to point out that the building belongs to the town.",
        "x": "Θα ήθελα να επισημάνω ότι το κτίριο ανήκει στην πόλη.",
        "alts": [
         "Θα ήθελα να επισημάνω πως το κτίριο ανήκει στην πόλη.",
@@ -552,7 +552,7 @@
        "x": "Έχετε τον λόγο."
       },
       {
-       "en": "I have an objection: it's a point of procedure.",
+       "en": "I have an objection: it’s a point of procedure.",
        "x": "Έχω μια ένσταση: είναι ένα διαδικαστικό θέμα.",
        "alts": [
         "Έχω μία ένσταση: είναι ένα διαδικαστικό θέμα.",
@@ -586,7 +586,7 @@
     {
      "kind": "fix",
      "title": "Use of Greek: the extra word",
-     "help": "The minutes of a residents' association meeting, line by line. Each line has one word too many: take it out.",
+     "help": "The minutes of a residents’ association meeting, line by line. Each line has one word too many: take it out.",
      "items": [
       {
        "bad": "Ο συντονιστής ο άνοιξε τη συνεδρίαση στις επτά ακριβώς.",
@@ -645,7 +645,7 @@
       {
        "bad": "Η πρόταση του κυρίου Μαρκάκη, την οποία την υποστήριξαν πολλοί, θα συζητηθεί τον Ιούνιο.",
        "x": "Η πρόταση του κυρίου Μαρκάκη, την οποία υποστήριξαν πολλοί, θα συζητηθεί τον Ιούνιο.",
-       "en": "Mr Markakis's proposal, which many supported, will be discussed in June.",
+       "en": "Mr Markakis’s proposal, which many supported, will be discussed in June.",
        "why": "Take out the second την: την οποία already is the object."
       },
       {
@@ -663,8 +663,8 @@
     },
     {
      "kind": "fix",
-     "title": "Editing: Maria's notes for the radio",
-     "help": "Maria's notes on the session, to be read on air. One mistake in each line: put it right.",
+     "title": "Editing: Maria’s notes for the radio",
+     "help": "Maria’s notes on the session, to be read on air. One mistake in each line: put it right.",
      "items": [
       {
        "bad": "Καλησπέρα από το Δημαρχείο. Πρώτος πήρε τη λέξη ο εισηγητής του Δήμου.",
@@ -673,7 +673,7 @@
         "Καλησπέρα από το Δημαρχείο. Ο εισηγητής του Δήμου πήρε πρώτος τον λόγο.",
         "Καλησπέρα από το Δημαρχείο. Πρώτος πήρε τον λόγο ο εισηγητής."
        ],
-       "en": "Good evening from the town hall. The municipality's rapporteur took the floor first.",
+       "en": "Good evening from the town hall. The municipality’s rapporteur took the floor first.",
        "why": "The floor is ο λόγος: πήρε τον λόγο."
       },
       {
@@ -708,7 +708,7 @@
         "Μετά την παρουσίαση, ο αρχιτέκτονας ξαφνικά άφησε τα σχέδια στο τραπέζι."
        ],
        "en": "After the presentation, the architect suddenly put the drawings down on the table.",
-       "why": "One sudden act: the aorist, άφησε."
+       "why": "One sudden act: the simple past, άφησε."
       },
       {
        "bad": "Αφήγησε μια ιστορία από το 1879 που κανείς μας δεν ήξερε.",
@@ -720,7 +720,7 @@
        "bad": "Η αποθήκη, είπε, πρέπει να ανήκει στα παιδιά της πόλεως.",
        "x": "Η αποθήκη, είπε, πρέπει να ανήκει στα παιδιά της πόλης.",
        "en": "The warehouse, he said, must belong to the children of the town.",
-       "why": "In today's Greek: της πόλης."
+       "why": "In today’s Greek: της πόλης."
       },
       {
        "bad": "Όπως είπε, η ιστορία είναι αληθοφανής: συνέβη πραγματικά, και υπάρχουν έγγραφα.",
@@ -878,14 +878,14 @@
      "t": "list",
      "items": [
       "<i>Δέχομαι ότι ..., όμως ...</i> I accept that ..., but ...",
-      "<i>Δεν διαφωνώ ως προς ..., διαφωνώ όμως ως προς ...</i> I don't disagree about ..., but I do disagree about ...",
-      "<i>Έχετε δίκιο σε ένα σημείο.</i> You're right on one point.",
+      "<i>Δεν διαφωνώ ως προς ..., διαφωνώ όμως ως προς ...</i> I don’t disagree about ..., but I do disagree about ...",
+      "<i>Έχετε δίκιο σε ένα σημείο.</i> You’re right on one point.",
       "<i>Συμφωνώ εν μέρει.</i> I partly agree. (B2 18)"
      ]
     },
     {
      "t": "p",
-     "html": "<i>ως προς</i> + accusative: as regards, about: <i>Δεν διαφωνώ ως προς το κόστος.</i> I don't disagree about the cost."
+     "html": "<i>ως προς</i> + accusative: as regards, about: <i>Δεν διαφωνώ ως προς το κόστος.</i> I don’t disagree about the cost."
     },
     {
      "t": "h",
@@ -906,7 +906,7 @@
       [
        "Προτείνω",
        "Θα πρότεινα",
-       "I'd suggest"
+       "I’d suggest"
       ],
       [
        "Μπορούμε",
@@ -921,7 +921,7 @@
       [
        "Θέλω να προτείνω",
        "Θα ήθελα να προτείνω",
-       "I'd like to suggest"
+       "I’d like to suggest"
       ]
      ],
      "targetCols": [
@@ -933,7 +933,7 @@
      "items": [
       "<i>Μια ενδιάμεση λύση θα ήταν να ...</i> A middle way would be to ...",
       "<i>Η αντιπρότασή μας είναι η εξής: ...</i> Our counter-proposal is as follows: ...",
-      "<i>Θα πρότεινα να γίνει το ξενοδοχείο αλλού.</i> I'd suggest the hotel be built elsewhere."
+      "<i>Θα πρότεινα να γίνει το ξενοδοχείο αλλού.</i> I’d suggest the hotel be built elsewhere."
      ]
     },
     {
@@ -943,7 +943,7 @@
     {
      "t": "list",
      "items": [
-      "<i>η συναίνεση</i>: consensus: <i>με τη συναίνεση όλων</i>, with everyone's agreement",
+      "<i>η συναίνεση</i>: consensus: <i>με τη συναίνεση όλων</i>, with everyone’s agreement",
       "<i>η σύγκλιση απόψεων</i>: views coming together",
       "<i>η απόκλιση απόψεων</i>: views moving apart",
       "<i>συμβιβάζομαι</i>: I compromise; <i>συμβιβάζομαι με</i>: I come to terms with; <i>ο συμβιβασμός</i> (read): a compromise",
@@ -960,7 +960,7 @@
       "<i>με κάθε επιφύλαξη</i>: with every reservation, saying it cautiously",
       "<i>Επιφυλάσσομαι να απαντήσω αργότερα.</i> I reserve the right to reply later.",
       "<i>Δεσμεύομαι να ...</i> I undertake to ...; <i>μια δέσμευση</i>: a commitment",
-      "<i>αναθεωρώ</i>: I reconsider: <i>Αναθεώρησα την άποψή μου.</i> I've reconsidered my view. <i>η αναθεώρηση</i>: a review"
+      "<i>αναθεωρώ</i>: I reconsider: <i>Αναθεώρησα την άποψή μου.</i> I’ve reconsidered my view. <i>η αναθεώρηση</i>: a review"
      ]
     },
     {
@@ -972,7 +972,7 @@
      "items": [
       "<i>αποσύρω την πρόταση</i>: I withdraw the proposal; <i>η απόσυρση</i>: the withdrawal",
       "<i>Το σχέδιο αποσύρθηκε.</i> The plan was withdrawn.",
-      "<i>αποσύρομαι από</i>: I withdraw from: <i>Αποσύρομαι από το έργο.</i> I'm withdrawing from the project.",
+      "<i>αποσύρομαι από</i>: I withdraw from: <i>Αποσύρομαι από το έργο.</i> I’m withdrawing from the project.",
       "<i>αποδοκιμάζω</i>: I disapprove of; at a meeting, I boo: <i>Κάποιοι αποδοκίμασαν τον ομιλητή.</i>",
       "<i>ο συμβολισμός</i>: symbolism: <i>ο συμβολισμός μιας κίνησης</i>, what an act stands for"
      ]
@@ -996,15 +996,15 @@
      "items": [
       {
        "x": "Δέχομαι ότι το ξενοδοχείο φέρνει δουλειές, όμως δεν το θέλω στο λιμάνι.",
-       "en": "I accept that the hotel brings jobs, but I don't want it in the harbour."
+       "en": "I accept that the hotel brings jobs, but I don’t want it in the harbour."
       },
       {
        "x": "Δεν διαφωνώ ως προς το κόστος, διαφωνώ όμως ως προς τον χώρο.",
-       "en": "I don't disagree about the cost, but I do disagree about the site."
+       "en": "I don’t disagree about the cost, but I do disagree about the site."
       },
       {
        "x": "Θα πρότεινα μια ενδιάμεση λύση.",
-       "en": "I'd suggest a middle way."
+       "en": "I’d suggest a middle way."
       },
       {
        "x": "Θα μπορούσαμε να το ξανασυζητήσουμε τον Σεπτέμβριο.",
@@ -1020,11 +1020,11 @@
       },
       {
        "x": "Η απόφαση πάρθηκε με τη συναίνεση όλων.",
-       "en": "The decision was taken with everyone's agreement."
+       "en": "The decision was taken with everyone’s agreement."
       },
       {
        "x": "Το λέω με κάθε επιφύλαξη: δεν έχω δει ακόμα τη μελέτη.",
-       "en": "I say this with every reservation: I haven't seen the study yet."
+       "en": "I say this with every reservation: I haven’t seen the study yet."
       },
       {
        "x": "Ο Δήμος δεσμεύτηκε να απαντήσει γραπτώς.",
@@ -1044,7 +1044,7 @@
       },
       {
        "x": "Η ενότητα των κατοίκων ήταν η μεγαλύτερη δύναμή τους.",
-       "en": "The residents' unity was their greatest strength."
+       "en": "The residents’ unity was their greatest strength."
       }
      ]
     },
@@ -1106,7 +1106,7 @@
      "items": [
       {
        "q": "Δεν μπορούμε να συμφωνήσουμε σε όλα. Θα ___ μια ενδιάμεση λύση.",
-       "en": "We can't agree on everything. I'd suggest a middle way.",
+       "en": "We can’t agree on everything. I’d suggest a middle way.",
        "options": [
         "προτείνω",
         "πρότεινα",
@@ -1161,7 +1161,7 @@
       },
       {
        "q": "Τα λέω αυτά με κάθε ___: δεν έχω δει ακόμα τη μελέτη.",
-       "en": "I say this with every reservation: I haven't seen the study yet.",
+       "en": "I say this with every reservation: I haven’t seen the study yet.",
        "options": [
         "κράτηση",
         "ένσταση",
@@ -1240,7 +1240,7 @@
       {
        "q": "Δεν διαφωνώ ___ προς το κόστος, διαφωνώ ως προς τον χώρο.",
        "x": "ως",
-       "en": "I don't disagree about the cost, I disagree about the site.",
+       "en": "I don’t disagree about the cost, I disagree about the site.",
        "why": "ως προς: as regards."
       },
       {
@@ -1258,8 +1258,8 @@
       {
        "q": "Η απόφαση πάρθηκε με τη ___ όλων, χωρίς ψηφοφορία.",
        "x": "συναίνεση",
-       "en": "The decision was taken with everyone's agreement, without a vote.",
-       "why": "με τη συναίνεση όλων: with everyone's agreement."
+       "en": "The decision was taken with everyone’s agreement, without a vote.",
+       "why": "με τη συναίνεση όλων: with everyone’s agreement."
       },
       {
        "q": "Ο Δήμος ___ να απαντήσει γραπτώς μέσα σε έναν μήνα. (δεσμεύομαι)",
@@ -1276,7 +1276,7 @@
       {
        "q": "Εγώ δεν θα ___ ποτέ με ένα ξενοδοχείο στο λιμάνι! (συμβιβάζομαι)",
        "x": "συμβιβαστώ",
-       "en": "I'll never come to terms with a hotel in the harbour!",
+       "en": "I’ll never come to terms with a hotel in the harbour!",
        "why": "θα συμβιβαστώ: passive endings."
       }
      ]
@@ -1287,7 +1287,7 @@
      "help": "Type the Greek.",
      "items": [
       {
-       "en": "I'd suggest a middle way.",
+       "en": "I’d suggest a middle way.",
        "x": "Θα πρότεινα μια ενδιάμεση λύση.",
        "alts": [
         "Θα πρότεινα μία ενδιάμεση λύση.",
@@ -1295,7 +1295,7 @@
        ]
       },
       {
-       "en": "I accept that you're right, but I have a reservation. (polite)",
+       "en": "I accept that you’re right, but I have a reservation. (polite)",
        "x": "Δέχομαι ότι έχετε δίκιο, όμως έχω μια επιφύλαξη.",
        "alts": [
         "Δέχομαι ότι έχετε δίκιο, αλλά έχω μια επιφύλαξη.",
@@ -1330,7 +1330,7 @@
        ]
       },
       {
-       "en": "I've reconsidered my view.",
+       "en": "I’ve reconsidered my view.",
        "x": "Αναθεώρησα την άποψή μου.",
        "alts": [
         "Έχω αναθεωρήσει την άποψή μου.",
@@ -1388,7 +1388,7 @@
       },
       {
        "q": "Τα παλιά γράμματα ήταν σε ένα ___ του γραφείου της γιαγιάς.",
-       "en": "The old letters were in a drawer of grandmother's desk.",
+       "en": "The old letters were in a drawer of grandmother’s desk.",
        "options": [
         "συρτάρι",
         "σύρσιμο",
@@ -1577,7 +1577,7 @@
      "t": "list",
      "items": [
       "<i>εκ μέρους των κατοίκων</i>: on behalf of the residents (B1)",
-      "<i>Μιλάω εκ μέρους του συλλόγου.</i> I'm speaking on behalf of the association."
+      "<i>Μιλάω εκ μέρους του συλλόγου.</i> I’m speaking on behalf of the association."
      ]
     },
     {
@@ -1597,7 +1597,7 @@
       ],
       [
        "η ψήφος (οι ψήφοι)",
-       "a vote, one person's"
+       "a vote, one person’s"
       ],
       [
        "ψηφίζω υπέρ, ψηφίζω κατά",
@@ -1642,7 +1642,7 @@
     },
     {
      "t": "p",
-     "html": "<i>η ψήφος</i> is feminine though it ends in <i>-ος</i>, like <i>η οδός</i>: <i>η ψήφος μου, μία ψήφος, οι ψήφοι, με δέκα ψήφους</i>. <i>απέχω</i> has no aorist: the past is <i>απείχα, απείχαν</i>, with the old <i>ει</i>, like <i>συμμετέχω, συμμετείχα</i> (B1)."
+     "html": "<i>η ψήφος</i> is feminine though it ends in <i>-ος</i>, like <i>η οδός</i>: <i>η ψήφος μου, μία ψήφος, οι ψήφοι, με δέκα ψήφους</i>. <i>απέχω</i> has no simple past: the past is <i>απείχα, απείχαν</i>, with the old <i>ει</i>, like <i>συμμετέχω, συμμετείχα</i> (B1)."
     },
     {
      "t": "h",
@@ -1679,7 +1679,7 @@
      "items": [
       {
        "x": "Συνοψίζοντας, θα έλεγα ότι όλοι θέλουμε το καλύτερο για την πόλη.",
-       "en": "To sum up, I'd say we all want the best for the town."
+       "en": "To sum up, I’d say we all want the best for the town."
       },
       {
        "x": "Αν μπορώ να ανακεφαλαιώσω: συμφωνούμε στο κόστος, όχι στον χώρο.",
@@ -1691,7 +1691,7 @@
       },
       {
        "x": "Μιλάω εκ μέρους των κατοίκων του λιμανιού.",
-       "en": "I'm speaking on behalf of the harbour residents."
+       "en": "I’m speaking on behalf of the harbour residents."
       },
       {
        "x": "Το συμβούλιο θα ψηφίσει τον Αύγουστο.",
@@ -1764,7 +1764,7 @@
       },
       {
        "q": "___ ψήφος κάθε μέλους μετράει το ίδιο.",
-       "en": "Each member's vote counts the same.",
+       "en": "Each member’s vote counts the same.",
        "options": [
         "Ο",
         "Η",
@@ -1786,7 +1786,7 @@
       },
       {
        "q": "___, θα έλεγα ότι όλοι θέλουμε το καλύτερο για την πόλη.",
-       "en": "To sum up, I'd say we all want the best for the town.",
+       "en": "To sum up, I’d say we all want the best for the town.",
        "options": [
         "Συνοψίζοντας",
         "Συνοψίζω",
@@ -1797,7 +1797,7 @@
       },
       {
        "q": "Μιλάω ___ των κατοίκων του λιμανιού.",
-       "en": "I'm speaking on behalf of the harbour residents.",
+       "en": "I’m speaking on behalf of the harbour residents.",
        "options": [
         "στο μέρος",
         "εκ μέρους",
@@ -1897,7 +1897,7 @@
       {
        "q": "Η ___ των κατοίκων δεν θέλει ξενοδοχείο, αλλά μια μικρή μειοψηφία το θέλει.",
        "x": "πλειοψηφία",
-       "en": "The majority of the residents don't want a hotel, but a small minority do.",
+       "en": "The majority of the residents don’t want a hotel, but a small minority do.",
        "why": "The opposite of η μειοψηφία: η πλειοψηφία."
       },
       {
@@ -1920,7 +1920,7 @@
      "help": "Type the Greek.",
      "items": [
       {
-       "en": "To sum up, I'd suggest a middle way.",
+       "en": "To sum up, I’d suggest a middle way.",
        "x": "Συνοψίζοντας, θα πρότεινα μια ενδιάμεση λύση.",
        "alts": [
         "Συνοψίζοντας θα πρότεινα μια ενδιάμεση λύση.",
@@ -1936,7 +1936,7 @@
        ]
       },
       {
-       "en": "I'm speaking on behalf of the residents.",
+       "en": "I’m speaking on behalf of the residents.",
        "x": "Μιλάω εκ μέρους των κατοίκων.",
        "alts": [
         "Μιλώ εκ μέρους των κατοίκων.",
@@ -1993,24 +1993,24 @@
     {
      "kind": "gap",
      "title": "Use of Greek: the box",
-     "help": "Sara's message to her mother on the night of the session. Fill each gap from the box (εκ μέρους counts as one); use each once, and five are left over. The box: συντονίστρια, παρέμβαση, ένσταση, συνόψισε, ομόφωνα, πλειοψηφία, αποσύρθηκε, ενδιάμεση, συναίνεση, δεσμεύτηκε, αντέδρασε, εκ μέρους.",
+     "help": "Sara’s message to her mother on the night of the session. Fill each gap from the box (εκ μέρους counts as one); use each once, and five are left over. The box: συντονίστρια, παρέμβαση, ένσταση, συνόψισε, ομόφωνα, πλειοψηφία, αποσύρθηκε, ενδιάμεση, συναίνεση, δεσμεύτηκε, αντέδρασε, εκ μέρους.",
      "items": [
       {
        "q": "Αγαπημένη μου μαμά, μόλις γύρισα από τη μεγάλη συνεδρίαση για την αποθήκη. Η αντιδήμαρχος ήταν η ___, ήρεμη και αυστηρή.",
        "x": "συντονίστρια",
-       "en": "My dearest Mum, I've just got back from the big session about the warehouse. The deputy mayor was the chair, calm and strict.",
+       "en": "My dearest Mum, I’ve just got back from the big session about the warehouse. The deputy mayor was the chair, calm and strict.",
        "why": "She chaired it: η συντονίστρια."
       },
       {
        "q": "Η Κλειώ μίλησε ___ των κατοίκων και ζήτησε να εξεταστεί η ιστορία του κτιρίου.",
        "x": "εκ μέρους",
-       "en": "Kleio spoke on behalf of the residents and asked for the building's history to be examined.",
+       "en": "Kleio spoke on behalf of the residents and asked for the building’s history to be examined.",
        "why": "On behalf of: εκ μέρους + genitive."
       },
       {
        "q": "Ύστερα ο Μάρκος έκανε την πιο δυνατή ___ της βραδιάς: διάβασε δυνατά τη σελίδα της Αικατερίνης.",
        "x": "παρέμβαση",
-       "en": "Then Markos made the strongest contribution of the evening: he read Aikaterini's page aloud.",
+       "en": "Then Markos made the strongest contribution of the evening: he read Aikaterini’s page aloud.",
        "why": "A contribution to a debate: η παρέμβαση."
       },
       {
@@ -2061,14 +2061,14 @@
         "Ο παππούς μου μπάρκαρε πρώτη φορά στα δεκαπέντε, ως μούτσος σε ένα καΐκι.",
         "Ο παππούς μου μπάρκαρε για πρώτη φορά στα δεκαπέντε ως μούτσος σε ένα καΐκι."
        ],
-       "en": "My grandfather first went to sea at fifteen, as a ship's boy on a caique.",
+       "en": "My grandfather first went to sea at fifteen, as a ship’s boy on a caique.",
        "why": "To go to sea, sign on: μπαρκάρω, μπάρκαρε; ξεμπαρκάρω is to leave the ship."
       },
       {
        "bad": "Στη συνεδρίαση μίλησαν και δύο κάτοικοι του Πειραιώς.",
        "x": "Στη συνεδρίαση μίλησαν και δύο κάτοικοι του Πειραιά.",
        "en": "Two residents of Piraeus also spoke at the session.",
-       "why": "In today's Greek: του Πειραιά; του Πειραιώς is the old genitive."
+       "why": "In today’s Greek: του Πειραιά; του Πειραιώς is the old genitive."
       },
       {
        "bad": "Συμφωνώ εν μέρος με την κυρία Αλίκη.",
@@ -2162,7 +2162,7 @@
    "id": "b2-21-story",
    "title": "The page read aloud",
    "band": "B2",
-   "recap": "At the end of April Mrs Euterpi found Aikaterini's missing pages in the museum store. In January 1879 Stefanos gave the Big Warehouse to Iakovos Vitalis to pay his debt, and Iakovos gave his word that the building would serve the children of the town. In 1881 his ledger records a piano for the night school, «κατά την υπόσχεσιν». Markos, Iakovos's descendant and the architect of the hotel, read the pages twice and asked for a copy. Only five people know. Tonight is the public session on the warehouse.",
+   "recap": "At the end of April Mrs Euterpi found Aikaterini’s missing pages in the museum store. In January 1879 Stefanos gave the Big Warehouse to Iakovos Vitalis to pay his debt, and Iakovos gave his word that the building would serve the children of the town. In 1881 his ledger records a piano for the night school, «κατά την υπόσχεσιν». Markos, Iakovos’s descendant and the architect of the hotel, read the pages twice and asked for a copy. Only five people know. Tonight is the public session on the warehouse.",
    "cast": [
     [
      "Αντιδήμαρχος",
@@ -2174,11 +2174,11 @@
     ],
     [
      "Κλειώ",
-     "Kleio Antoniou, a lawyer, who speaks for the Residents' Association"
+     "Kleio Antoniou, a lawyer, who speaks for the Residents’ Association"
     ],
     [
      "Λευτέρης",
-     "Lefteris Pateras, music teacher at the γυμνάσιο and Phoivos's piano teacher"
+     "Lefteris Pateras, music teacher at the γυμνάσιο and Phoivos’s piano teacher"
     ]
    ],
    "paras": [
@@ -2234,7 +2234,7 @@
     [
      {
       "x": "Μετά η Κλειώ, εκ μέρους του Συλλόγου Κατοίκων, ζήτησε να εξεταστεί η ιστορία του κτιρίου πριν από κάθε απόφαση.",
-      "en": "Then Kleio, on behalf of the Residents' Association, asked for the history of the building to be examined before any decision."
+      "en": "Then Kleio, on behalf of the Residents’ Association, asked for the history of the building to be examined before any decision."
      },
      {
       "x": "Κυρία Αντωνίου, να σας υπενθυμίσω ότι η ιστορία του κτιρίου δεν είναι στην ημερήσια διάταξη. Και ο χρόνος σας τελείωσε.",
@@ -2243,7 +2243,7 @@
      },
      {
       "x": "Συγγνώμη που σας διακόπτω, κυρία αντιδήμαρχε. Αφήστε με να τελειώσω, μία φράση μόνο.",
-      "en": "I'm sorry to interrupt you, Madam Deputy Mayor. Let me finish, just one sentence.",
+      "en": "I’m sorry to interrupt you, Madam Deputy Mayor. Let me finish, just one sentence.",
       "s": "Κλειώ"
      },
      {
@@ -2276,7 +2276,7 @@
      },
      {
       "x": "Διάβασε αργά, με ήρεμη φωνή, τα λόγια της Αικατερίνης: «Σήμερον, εις τον συμβολαιογράφον, ο Στέφανος έδωσε την αποθήκην εις τον κύριον Βιτάλην, προς εξόφλησιν του χρέους.»",
-      "en": "He read Aikaterini's words slowly, in a calm voice: «Today, at the notary's, Stefanos gave the warehouse to Mr Vitalis, to settle the debt.»"
+      "en": "He read Aikaterini’s words slowly, in a calm voice: «Today, at the notary’s, Stefanos gave the warehouse to Mr Vitalis, to settle the debt.»"
      },
      {
       "x": "«Ένα μόνον εζήτησα από αυτόν: η αποθήκη να χρησιμεύει εις τα παιδιά της πόλεως, πρώτα εις τα ορφανά των ναυτών μας.»",
@@ -2284,7 +2284,7 @@
      },
      {
       "x": "Ύστερα διάβασε μια γραμμή από το κατάστιχο της οικογένειάς του, του 1881: «Πιάνον διά την νυχτερινήν σχολήν. Κατά την υπόσχεσιν.»",
-      "en": "Then he read a line from his family's ledger, of 1881: «A piano for the night school. As promised.»"
+      "en": "Then he read a line from his family’s ledger, of 1881: «A piano for the night school. As promised.»"
      }
     ],
     [
@@ -2332,7 +2332,7 @@
      },
      {
       "x": "Πρότεινε να γίνει η αποθήκη ένα μουσικό σχολείο για τα παιδιά του νησιού, με το πιάνο της νυχτερινής σχολής ξανά στο πάνω πάτωμα.",
-      "en": "He proposed that the warehouse become a music school for the island's children, with the night school's piano back on the upper floor."
+      "en": "He proposed that the warehouse become a music school for the island’s children, with the night school’s piano back on the upper floor."
      },
      {
       "x": "Ο Φοίβος κοκκίνισε ως τα αυτιά.",
@@ -2346,7 +2346,7 @@
      },
      {
       "x": "Συνοψίζοντας: η πρόταση του κυρίου Πατέρα θα καταγραφεί στα πρακτικά, και το συμβούλιο θα αποφασίσει μέσα στο καλοκαίρι. Ευχαριστώ όλους σας.",
-      "en": "To sum up: Mr Pateras's proposal will be entered in the minutes, and the council will decide during the summer. Thank you all.",
+      "en": "To sum up: Mr Pateras’s proposal will be entered in the minutes, and the council will decide during the summer. Thank you all.",
       "s": "Αντιδήμαρχος"
      },
      {
@@ -2360,7 +2360,7 @@
      },
      {
       "x": "Μη με ευχαριστείς. Ο λόγος δεν ήταν δικός μου.",
-      "en": "Don't thank me. It wasn't my word.",
+      "en": "Don’t thank me. It wasn’t my word.",
       "s": "Μάρκος"
      }
     ]
@@ -2412,7 +2412,7 @@
     },
     {
      "x": "σήμερον, εις τον συμβολαιογράφον",
-     "en": "old forms: σήμερα, στον συμβολαιογράφο (at the notary's)"
+     "en": "old forms: σήμερα, στον συμβολαιογράφο (at the notary’s)"
     },
     {
      "x": "την αποθήκην, τον κύριον Βιτάλην",
@@ -2451,13 +2451,13 @@
      "optionsEn": [
       "Live, on the radio.",
       "The next day, in the paper.",
-      "They couldn't."
+      "They couldn’t."
      ],
      "answer": 0
     },
     {
      "q": "Τι ζήτησε η Κλειώ εκ μέρους του Συλλόγου Κατοίκων;",
-     "en": "What did Kleio ask for on behalf of the Residents' Association?",
+     "en": "What did Kleio ask for on behalf of the Residents’ Association?",
      "options": [
       "Να γίνει αμέσως ψηφοφορία.",
       "Να εξεταστεί η ιστορία του κτιρίου.",
@@ -2494,7 +2494,7 @@
       "Διάβασε ένα έγγραφο."
      ],
      "optionsEn": [
-      "He answered the citizens' questions.",
+      "He answered the citizens’ questions.",
       "He left the hall.",
       "He read a document."
      ],
@@ -2540,14 +2540,14 @@
      ],
      "optionsEn": [
       "A museum about the night school.",
-      "A music school for the island's children.",
+      "A music school for the island’s children.",
       "A concert for Phoivos."
      ],
      "answer": 1
     },
     {
      "q": "Τι εννοεί ο Μάρκος όταν λέει «Ο λόγος δεν ήταν δικός μου»;",
-     "en": "What does Markos mean when he says «It wasn't my word»?",
+     "en": "What does Markos mean when he says «It wasn’t my word»?",
      "options": [
       "Ότι την υπόσχεση την έδωσε ο πρόγονός του, όχι εκείνος.",
       "Ότι δεν ήθελε να μιλήσει στη συνεδρίαση.",
@@ -2555,7 +2555,7 @@
      ],
      "optionsEn": [
       "That his ancestor gave the promise, not he.",
-      "That he didn't want to speak at the session.",
+      "That he didn’t want to speak at the session.",
       "That Kleio wrote the text."
      ],
      "answer": 0
@@ -2592,7 +2592,7 @@
      },
      {
       "x": "3. Παρουσίαση των σχεδίων από τον αρχιτέκτονα του έργου.",
-      "en": "3. Presentation of the plans by the project's architect."
+      "en": "3. Presentation of the plans by the project’s architect."
      },
      {
       "x": "4. Παρεμβάσεις των πολιτών: τρία λεπτά για κάθε ομιλητή, με εγγραφή στην είσοδο.",
@@ -2614,11 +2614,11 @@
      },
      {
       "x": "Την εισήγηση της Τεχνικής Υπηρεσίας παρουσίασε ο μηχανικός του δήμου, ο οποίος εξήγησε τους όρους της μίσθωσης: σαράντα χρόνια, με την υποχρέωση της πλήρους επισκευής του κτιρίου.",
-      "en": "The Technical Department's report was presented by the council's engineer, who explained the terms of the lease: forty years, with the obligation to repair the building in full."
+      "en": "The Technical Department’s report was presented by the council’s engineer, who explained the terms of the lease: forty years, with the obligation to repair the building in full."
      },
      {
       "x": "Μετά από αίτημα του αρχιτέκτονα, η σειρά άλλαξε, και η παρουσίαση των σχεδίων έγινε μετά τις παρεμβάσεις των πολιτών.",
-      "en": "At the architect's request the order was changed, and the presentation of the plans took place after the citizens' contributions."
+      "en": "At the architect’s request the order was changed, and the presentation of the plans took place after the citizens’ contributions."
      },
      {
       "x": "Μετά την εισήγηση πήραν τον λόγο δεκαοχτώ πολίτες. Οι δώδεκα μίλησαν κατά της μίσθωσης και οι έξι υπέρ.",
@@ -2626,13 +2626,13 @@
      },
      {
       "x": "Εκ μέρους του Συλλόγου Κατοίκων κατατέθηκε υπόμνημα, με το οποίο ζητείται η εξέταση της ιστορίας του κτιρίου πριν από τη λήψη απόφασης.",
-      "en": "On behalf of the Residents' Association a memorandum was submitted, asking for the history of the building to be examined before a decision is taken."
+      "en": "On behalf of the Residents’ Association a memorandum was submitted, asking for the history of the building to be examined before a decision is taken."
      }
     ],
     [
      {
       "x": "Ο αρχιτέκτονας του έργου, κύριος Μάρκος Βιτάλης, κατέθεσε αντίγραφα δύο εγγράφων: φύλλων ημερολογίου του 1879, που βρέθηκαν στο αρχείο του Βιομηχανικού Μουσείου, και μιας σελίδας οικογενειακού κατάστιχου του 1881.",
-      "en": "The project's architect, Mr Markos Vitalis, submitted copies of two documents: diary pages of 1879, found in the archive of the Industrial Museum, and a page of a family ledger of 1881."
+      "en": "The project’s architect, Mr Markos Vitalis, submitted copies of two documents: diary pages of 1879, found in the archive of the Industrial Museum, and a page of a family ledger of 1881."
      },
      {
       "x": "Στη συνέχεια δήλωσε ότι αποσύρεται από το έργο και ζήτησε από την εταιρεία να εξετάσει άλλο κτίριο.",
@@ -2685,7 +2685,7 @@
     },
     {
      "x": "η Τεχνική Υπηρεσία",
-     "en": "the council's Technical Department"
+     "en": "the council’s Technical Department"
     },
     {
      "x": "τα πρακτικά",
@@ -2762,9 +2762,9 @@
       "ο αρχιτέκτονας του έργου"
      ],
      "optionsEn": [
-      "the council's engineer",
+      "the council’s engineer",
       "the deputy mayor for culture",
-      "the project's architect"
+      "the project’s architect"
      ],
      "answer": 1
     },
@@ -2800,7 +2800,7 @@
     },
     {
      "q": "Τι ζητείται στο υπόμνημα του Συλλόγου Κατοίκων;",
-     "en": "What does the Residents' Association's memorandum ask for?",
+     "en": "What does the Residents’ Association’s memorandum ask for?",
      "options": [
       "να ακυρωθεί αμέσως η μίσθωση",
       "να γίνει ψηφοφορία στη συνεδρίαση",
@@ -2894,7 +2894,7 @@
      },
      {
       "x": "Ακολούθησαν οι παρεμβάσεις των πολιτών.",
-      "en": "The citizens' contributions followed."
+      "en": "The citizens’ contributions followed."
      },
      {
       "x": "Οι περισσότεροι μίλησαν με σαφήνεια και σεβασμό, αν και η αίθουσα δεν ήταν πάντα ήσυχη.",
@@ -2906,7 +2906,7 @@
      },
      {
       "x": "Η δικηγόρος Κλειώ Αντωνίου, εκ μέρους του Συλλόγου Κατοίκων, ζήτησε να εξεταστεί η ιστορία του κτιρίου πριν από οποιαδήποτε απόφαση.",
-      "en": "The lawyer Kleio Antoniou, on behalf of the Residents' Association, asked for the history of the building to be examined before any decision."
+      "en": "The lawyer Kleio Antoniou, on behalf of the Residents’ Association, asked for the history of the building to be examined before any decision."
      },
      {
       "x": "Τελικά ολοκλήρωσε την παρέμβασή της με μία φράση: «Ένα κτίριο δεν είναι μόνο τετραγωνικά μέτρα.»",
@@ -2916,7 +2916,7 @@
     [
      {
       "x": "Τελευταίος πήρε τον λόγο ο αρχιτέκτονας του έργου, Μάρκος Βιτάλης, που είχε ζητήσει να μιλήσει μετά τους πολίτες.",
-      "en": "The last to take the floor was the project's architect, Markos Vitalis, who had asked to speak after the citizens."
+      "en": "The last to take the floor was the project’s architect, Markos Vitalis, who had asked to speak after the citizens."
      },
      {
       "x": "Παρουσίασε πρώτα τα σχέδιά του: τις πέτρινες καμάρες του ισογείου, που μένουν όλες, τα τριάντα έξι δωμάτια και ένα καφέ ανοιχτό σε όλους.",
@@ -2940,7 +2940,7 @@
      },
      {
       "x": "Ο αρχιτέκτονας διάβασε επίσης μια γραμμή από το κατάστιχο της οικογένειάς του, του 1881: ένα πιάνο για τη νυχτερινή σχολή, «κατά την υπόσχεσιν».",
-      "en": "The architect also read a line from his family's ledger, of 1881: a piano for the night school, «as promised»."
+      "en": "The architect also read a line from his family’s ledger, of 1881: a piano for the night school, «as promised»."
      }
     ],
     [
@@ -2990,7 +2990,7 @@
      },
      {
       "x": "Πρότεινε η αποθήκη να γίνει μουσικό σχολείο για τα παιδιά του νησιού, και το πιάνο της νυχτερινής σχολής, που σήμερα φυλάγεται στο μουσείο, να γυρίσει στο πάνω πάτωμα.",
-      "en": "He proposed that the warehouse should become a music school for the island's children, and that the night school's piano, which is kept in the museum today, should go back to the upper floor."
+      "en": "He proposed that the warehouse should become a music school for the island’s children, and that the night school’s piano, which is kept in the museum today, should go back to the upper floor."
      },
      {
       "x": "Πολλοί στην αίθουσα υποδέχτηκαν την πρότασή του με χειροκροτήματα.",
@@ -3004,7 +3004,7 @@
      },
      {
       "x": "Η εταιρεία δεν έχει απαντήσει ακόμα. Ο Σύλλογος Κατοίκων, από την πλευρά του, δήλωσε ικανοποιημένος.",
-      "en": "The company has not answered yet. The Residents' Association, for its part, said it was satisfied."
+      "en": "The company has not answered yet. The Residents’ Association, for its part, said it was satisfied."
      },
      {
       "x": "Γράφοντας αυτή τη σύνοψη, σκεφτόμαστε μια γυναίκα που, πριν από σχεδόν εκατόν πενήντα χρόνια, ζήτησε μια υπόσχεση για παιδιά που δεν θα γνώριζε ποτέ.",
@@ -3031,7 +3031,7 @@
     },
     {
      "x": "η Τεχνική Υπηρεσία",
-     "en": "the council's Technical Department"
+     "en": "the council’s Technical Department"
     },
     {
      "x": "οποιοσδήποτε, οποιαδήποτε",
@@ -3187,7 +3187,7 @@
      ],
      "optionsEn": [
       "pages of a diary and a line from a ledger",
-      "the Residents' Association's memorandum",
+      "the Residents’ Association’s memorandum",
       "a letter from the company",
       "the terms of the lease"
      ],
@@ -3271,12 +3271,12 @@
    "band": "B2",
    "kind": "interview",
    "twice": true,
-   "speakersNote": "Maria, on the island radio's morning programme, talks to the deputy mayor for culture the morning after the session. They say εσείς to each other.",
+   "speakersNote": "Maria, on the island radio’s morning programme, talks to the deputy mayor for culture the morning after the session. They say εσείς to each other.",
    "paras": [
     [
      {
       "x": "Καλημέρα σας. Είναι οχτώ και είκοσι, και μαζί μας στο στούντιο είναι η αντιδήμαρχος Πολιτισμού, λίγες ώρες μετά από μια συνεδρίαση που τη συζητάει όλο το νησί.",
-      "en": "Good morning. It's twenty past eight, and with us in the studio is the deputy mayor for culture, a few hours after a session the whole island is talking about.",
+      "en": "Good morning. It’s twenty past eight, and with us in the studio is the deputy mayor for culture, a few hours after a session the whole island is talking about.",
       "s": "Μαρία"
      },
      {
@@ -3286,19 +3286,19 @@
      },
      {
       "x": "Καλημέρα, Μαρία, και καλημέρα στους ακροατές σας. Να σας πω την αλήθεια, δεν κοιμήθηκα πολύ.",
-      "en": "Good morning, Maria, and good morning to your listeners. To tell you the truth, I didn't sleep much.",
+      "en": "Good morning, Maria, and good morning to your listeners. To tell you the truth, I didn’t sleep much.",
       "s": "Αντιδήμαρχος"
      }
     ],
     [
      {
       "x": "Ας ξεκινήσουμε από την πιο απλή ερώτηση. Η μίσθωση της Μεγάλης Αποθήκης ακυρώνεται;",
-      "en": "Let's start with the simplest question. Is the lease of the Big Warehouse being cancelled?",
+      "en": "Let’s start with the simplest question. Is the lease of the Big Warehouse being cancelled?",
       "s": "Μαρία"
      },
      {
       "x": "Η μίσθωση ακυρώνεται... Συγγνώμη, δεν το είπα σωστά. Δεν ακυρώνεται, αναστέλλεται.",
-      "en": "The lease is being cancelled... Sorry, I didn't put that right. It isn't being cancelled, it's being suspended.",
+      "en": "The lease is being cancelled... Sorry, I didn’t put that right. It isn’t being cancelled, it’s being suspended.",
       "s": "Αντιδήμαρχος"
      },
      {
@@ -3320,7 +3320,7 @@
      },
      {
       "x": "Δεύτερον, το υπόμνημα του Συλλόγου Κατοίκων. Και τρίτον, την απάντηση της εταιρείας.",
-      "en": "Second, the Residents' Association's memorandum. And third, the company's answer.",
+      "en": "Second, the Residents’ Association’s memorandum. And third, the company’s answer.",
       "s": "Αντιδήμαρχος"
      }
     ],
@@ -3354,12 +3354,12 @@
     [
      {
       "x": "Πολλοί ακροατές μας γράφουν για την πρόταση του κυρίου Πατέρα. Πόσο θα κόστιζε ένα μουσικό σχολείο;",
-      "en": "Many listeners are writing to us about Mr Pateras's proposal. How much would a music school cost?",
+      "en": "Many listeners are writing to us about Mr Pateras’s proposal. How much would a music school cost?",
       "s": "Μαρία"
      },
      {
       "x": "Δεν θέλω να πω αριθμούς που δεν ξέρουμε ακόμα. Ξέρουμε μόνο ότι η πλήρης επισκευή του κτιρίου κοστίζει περίπου ένα εκατομμύριο ευρώ.",
-      "en": "I don't want to give figures we don't know yet. We only know that the full repair of the building costs about a million euros.",
+      "en": "I don’t want to give figures we don’t know yet. We only know that the full repair of the building costs about a million euros.",
       "s": "Αντιδήμαρχος"
      },
      {
@@ -3376,7 +3376,7 @@
      },
      {
       "x": "Όχι. Η διαβούλευση τελείωσε χτες. Τώρα είναι η σειρά του συμβουλίου.",
-      "en": "No. The consultation ended yesterday. Now it is the council's turn.",
+      "en": "No. The consultation ended yesterday. Now it is the council’s turn.",
       "s": "Αντιδήμαρχος"
      },
      {
@@ -3386,7 +3386,7 @@
      },
      {
       "x": "Τον Ιούλιο. Όχι, για να είμαι ακριβής, στην πρώτη συνεδρίαση του Αυγούστου. Τον Ιούλιο θα έχουμε μόλις τη γνώμη του μουσείου.",
-      "en": "In July. No, to be precise, at the first session in August. In July we will only just have the museum's opinion.",
+      "en": "In July. No, to be precise, at the first session in August. In July we will only just have the museum’s opinion.",
       "s": "Αντιδήμαρχος"
      }
     ],
@@ -3403,7 +3403,7 @@
      },
      {
       "x": "Περισσότερα δεν θα πω. Η απόφαση ανήκει στο συμβούλιο.",
-      "en": "I won't say more. The decision belongs to the council.",
+      "en": "I won’t say more. The decision belongs to the council.",
       "s": "Αντιδήμαρχος"
      },
      {
@@ -3476,7 +3476,7 @@
       "από το Βιομηχανικό Μουσείο"
      ],
      "optionsEn": [
-      "the Residents' Association",
+      "the Residents’ Association",
       "the company",
       "the Industrial Museum"
      ],
@@ -3493,7 +3493,7 @@
      "optionsEn": [
       "this morning at eight",
       "yesterday, after the session",
-      "it hasn't rung yet"
+      "it hasn’t rung yet"
      ],
      "answer": 0
     },
@@ -3576,7 +3576,7 @@
   },
   {
    "id": "b2-21-h2",
-   "title": "The architect's statement",
+   "title": "The architect’s statement",
    "band": "B2",
    "kind": "talk",
    "twice": true,
@@ -3612,12 +3612,12 @@
     [
      {
       "x": "Πριν από λίγες εβδομάδες όμως βρέθηκαν στο αρχείο του μουσείου οχτώ φύλλα ενός ημερολογίου.",
-      "en": "A few weeks ago, however, eight pages of a diary were found in the museum's archive.",
+      "en": "A few weeks ago, however, eight pages of a diary were found in the museum’s archive.",
       "s": "Μάρκος"
      },
      {
       "x": "Τα έγραψε το 1879 η Αικατερίνη Σγουρού, η γυναίκα του ιδιοκτήτη της αποθήκης.",
-      "en": "Aikaterini Sgourou, the wife of the warehouse's owner, wrote them in 1879.",
+      "en": "Aikaterini Sgourou, the wife of the warehouse’s owner, wrote them in 1879.",
       "s": "Μάρκος"
      },
      {
@@ -3644,7 +3644,7 @@
     [
      {
       "x": "Στο κατάστιχο της οικογένειάς μου, που το φυλάει η θεία μου, υπάρχει μια σελίδα του 1881.",
-      "en": "In my family's ledger, which my aunt keeps, there is a page of 1881.",
+      "en": "In my family’s ledger, which my aunt keeps, there is a page of 1881.",
       "s": "Μάρκος"
      },
      {
@@ -3659,7 +3659,7 @@
      },
      {
       "x": "Ο πρόγονός μου κράτησε τον λόγο του. Άνοιξε στο πάνω πάτωμα νυχτερινή σχολή για τα παιδιά των ναυτών, και οι πιο ηλικιωμένοι του νησιού τη θυμούνται ακόμα.",
-      "en": "My ancestor kept his word. He opened a night school on the upper floor for the sailors' children, and the oldest people on the island still remember it.",
+      "en": "My ancestor kept his word. He opened a night school on the upper floor for the sailors’ children, and the oldest people on the island still remember it.",
       "s": "Μάρκος"
      },
      {
@@ -3708,12 +3708,12 @@
     [
      {
       "x": "Ευχαριστώ την κυρία Ευτέρπη, την αρχειονόμο του μουσείου, και την κυρία Σάρα Χιουζ, που βρήκαν και διάβασαν πρώτες αυτά τα φύλλα.",
-      "en": "I thank Mrs Euterpi, the museum's archivist, and Mrs Sara Hughes, who were the first to find and read these pages.",
+      "en": "I thank Mrs Euterpi, the museum’s archivist, and Mrs Sara Hughes, who were the first to find and read these pages.",
       "s": "Μάρκος"
      },
      {
       "x": "Ευχαριστώ επίσης τον Σύλλογο Κατοίκων, που ζήτησε από την αρχή να εξεταστεί η ιστορία αυτού του κτιρίου. Είχε δίκιο.",
-      "en": "I also thank the Residents' Association, which asked from the start for the history of this building to be examined. It was right.",
+      "en": "I also thank the Residents’ Association, which asked from the start for the history of this building to be examined. It was right.",
       "s": "Μάρκος"
      },
      {
@@ -3867,11 +3867,11 @@
     },
     {
      "x": "Συγγνώμη που σας διακόπτω, αλλά ο χρόνος σας τελείωσε.",
-     "en": "I'm sorry to interrupt you, but your time is up."
+     "en": "I’m sorry to interrupt you, but your time is up."
     },
     {
      "x": "Αφήστε με να τελειώσω, και μετά θα σας απαντήσω.",
-     "en": "Let me finish, and then I'll answer you."
+     "en": "Let me finish, and then I’ll answer you."
     },
     {
      "x": "Μιλάω εκ μέρους των κατοίκων της γειτονιάς μας.",
@@ -3908,7 +3908,7 @@
   {
    "id": "b2-21-tr1",
    "title": "Lefteris asks for the floor",
-   "intro": "Lefteris's short intervention at the session, in Sara's English notes. Put it back into Greek, as he said it, formally: he speaks to the chair (εσείς). To house is στεγάζω.",
+   "intro": "Lefteris’s short intervention at the session, in Sara’s English notes. Put it back into Greek, as he said it, formally: he speaks to the chair (εσείς). To house is στεγάζω.",
    "lines": [
     {
      "en": "Madam Deputy Mayor, may I say something? Just one minute.",
@@ -3941,7 +3941,7 @@
      ]
     },
     {
-     "en": "The warehouse could house a music school for the island's children.",
+     "en": "The warehouse could house a music school for the island’s children.",
      "x": "Η αποθήκη θα μπορούσε να στεγάσει ένα μουσικό σχολείο για τα παιδιά του νησιού.",
      "alts": [
       "Η αποθήκη θα μπορούσε να στεγάσει μουσικό σχολείο για τα παιδιά του νησιού.",
@@ -3950,7 +3950,7 @@
      ]
     },
     {
-     "en": "And the night school's piano could return to the upper floor.",
+     "en": "And the night school’s piano could return to the upper floor.",
      "x": "Και το πιάνο της νυχτερινής σχολής θα μπορούσε να γυρίσει στο πάνω πάτωμα.",
      "alts": [
       "Και το πιάνο της νυχτερινής σχολής θα μπορούσε να επιστρέψει στο πάνω πάτωμα.",
@@ -3975,11 +3975,11 @@
  "back": [
   {
    "id": "b2-21-b1",
-   "title": "Markos's statement, short",
+   "title": "Markos’s statement, short",
    "sents": [
     {
      "x": "Διάβασα σήμερα μια σελίδα που βρέθηκε στο αρχείο του μουσείου.",
-     "en": "Today I read a page that was found in the museum's archive.",
+     "en": "Today I read a page that was found in the museum’s archive.",
      "s": "Μάρκος"
     },
     {
@@ -4019,11 +4019,11 @@
   {
    "id": "b2-21-s1",
    "title": "The old cinema",
-   "brief": "At a residents' meeting in your neighbourhood, the association wants to turn the old cinema, closed for years, into a car park. The chair and Mr Lekkas, another resident, say εσείς to you, and you say εσείς to them.",
+   "brief": "At a residents’ meeting in your neighbourhood, the association wants to turn the old cinema, closed for years, into a car park. The chair and Mr Lekkas, another resident, say εσείς to you, and you say εσείς to them.",
    "turns": [
     {
      "npc": "Λοιπόν, αν δεν υπάρχουν άλλες παρεμβάσεις, περνάμε στην ψηφοφορία για το πάρκινγκ.",
-     "npcEn": "The chair: \"Well then, if there are no more contributions, we move on to the vote on the car park.\"",
+     "npcEn": "The chair: “Well then, if there are no more contributions, we move on to the vote on the car park.”",
      "intent": "Ask for the floor before the vote.",
      "accept": [
       "Συγγνώμη, να πω κάτι πριν από την ψηφοφορία;",
@@ -4047,8 +4047,8 @@
     },
     {
      "npc": "Βεβαίως, έχετε τον λόγο. Αλλά σύντομα, παρακαλώ.",
-     "npcEn": "The chair: \"Of course, you have the floor. But briefly, please.\"",
-     "intent": "Say you speak on behalf of the residents of your street, and that the old cinema is part of the neighbourhood's history.",
+     "npcEn": "The chair: “Of course, you have the floor. But briefly, please.”",
+     "intent": "Say you speak on behalf of the residents of your street, and that the old cinema is part of the neighbourhood’s history.",
      "accept": [
       "Ευχαριστώ. Μιλάω εκ μέρους των κατοίκων του δρόμου μου. Ο παλιός κινηματογράφος είναι κομμάτι της ιστορίας της γειτονιάς.",
       "Ευχαριστώ πολύ. Εκ μέρους των κατοίκων του δρόμου μου: ο κινηματογράφος είναι μέρος της ιστορίας μας.",
@@ -4076,7 +4076,7 @@
     },
     {
      "npc": "Ιστορία; Εμείς ψάχνουμε μισή ώρα κάθε βράδυ για να παρκάρουμε!",
-     "npcEn": "Mr Lekkas cuts in: \"History? We spend half an hour every evening looking for somewhere to park!\"",
+     "npcEn": "Mr Lekkas cuts in: “History? We spend half an hour every evening looking for somewhere to park!”",
      "intent": "Ask him politely to let you finish.",
      "accept": [
       "Συγγνώμη, κύριε Λέκκα, αφήστε με να τελειώσω, παρακαλώ.",
@@ -4098,7 +4098,7 @@
     },
     {
      "npc": "Παρακαλώ, κύριε Λέκκα. Συνεχίστε.",
-     "npcEn": "The chair: \"Please, Mr Lekkas.\" Then to you: \"Go on.\"",
+     "npcEn": "The chair: “Please, Mr Lekkas.” Then to you: “Go on.”",
      "intent": "Point out that the building belongs to the town council, and that the town has no other cinema or hall.",
      "accept": [
       "Να επισημάνω ότι το κτίριο ανήκει στον δήμο, και η πόλη δεν έχει άλλη αίθουσα.",
@@ -4134,7 +4134,7 @@
     },
     {
      "npc": "Ωραία, αλλά το πρόβλημα με το πάρκινγκ είναι πραγματικό. Το βλέπετε κι εσείς.",
-     "npcEn": "Mr Lekkas: \"Fine, but the parking problem is real. You can see it yourself.\"",
+     "npcEn": "Mr Lekkas: “Fine, but the parking problem is real. You can see it yourself.”",
      "intent": "Concede that the parking problem is real.",
      "accept": [
       "Δέχομαι ότι το πρόβλημα με το πάρκινγκ είναι πραγματικό.",
@@ -4159,7 +4159,7 @@
     },
     {
      "npc": "Τι προτείνετε λοιπόν;",
-     "npcEn": "The chair: \"So what do you propose?\"",
+     "npcEn": "The chair: “So what do you propose?”",
      "intent": "Propose a middle way: the cinema stays a hall, and the empty yard behind it becomes a small car park.",
      "accept": [
       "Μια ενδιάμεση λύση θα ήταν να μείνει ο κινηματογράφος αίθουσα και η άδεια αυλή από πίσω να γίνει ένα μικρό πάρκινγκ.",
@@ -4190,7 +4190,7 @@
     },
     {
      "npc": "Μια αίθουσα και λίγες θέσεις πάρκινγκ. Δεν είναι κακή ιδέα. Αλλά ποιος θα πληρώσει;",
-     "npcEn": "Mr Lekkas: \"A hall and a few parking spaces. Not a bad idea. But who will pay?\"",
+     "npcEn": "Mr Lekkas: “A hall and a few parking spaces. Not a bad idea. But who will pay?”",
      "intent": "Say the association could ask the town council and look for a European programme.",
      "accept": [
       "Ο σύλλογος θα μπορούσε να ζητήσει χρήματα από τον δήμο και να ψάξει ένα ευρωπαϊκό πρόγραμμα.",
@@ -4218,7 +4218,7 @@
     },
     {
      "npc": "Ωραία. Μπορείτε να συνοψίσετε την πρότασή σας σε μία φράση, για τα πρακτικά;",
-     "npcEn": "The chair: \"Good. Can you sum up your proposal in one sentence, for the minutes?\"",
+     "npcEn": "The chair: “Good. Can you sum up your proposal in one sentence, for the minutes?”",
      "intent": "Sum up your proposal in one sentence.",
      "accept": [
       "Συνοψίζοντας, προτείνω ο κινηματογράφος να μείνει αίθουσα και η αυλή να γίνει μικρό πάρκινγκ.",
@@ -4260,7 +4260,7 @@
      "model": [
       {
        "x": "Για να είμαι ειλικρινής, δεν μου αρέσει πολύ.",
-       "en": "To be honest, I don't like it much."
+       "en": "To be honest, I don’t like it much."
       },
       {
        "x": "Στην αρχή νιώθω άγχος, και η φωνή μου τρέμει λίγο.",
@@ -4307,7 +4307,7 @@
      "model": [
       {
        "x": "Είναι μια δύσκολη ερώτηση, γιατί ο κόσμος αλλάζει, και οι ανάγκες μιας πόλης αλλάζουν μαζί του.",
-       "en": "It is a difficult question, because the world changes, and a town's needs change with it."
+       "en": "It is a difficult question, because the world changes, and a town’s needs change with it."
       },
       {
        "x": "Από τη μία πλευρά, δεν μπορούμε να ζούμε μόνο με τις αποφάσεις των νεκρών.",
@@ -4323,7 +4323,7 @@
       },
       {
        "x": "Αν δεν κρατάμε τις υποσχέσεις των άλλων, γιατί να κρατήσουν οι επόμενοι τις δικές μας;",
-       "en": "If we don't keep other people's promises, why should those who come after us keep ours?"
+       "en": "If we don’t keep other people’s promises, why should those who come after us keep ours?"
       },
       {
        "x": "Πάρτε για παράδειγμα τη Μεγάλη Αποθήκη στη Σύρο.",
@@ -4335,7 +4335,7 @@
       },
       {
        "x": "Δεν το έκανε, και η πόλη βρήκε μια ενδιάμεση λύση: το ξενοδοχείο αλλού, το κτίριο για τα παιδιά.",
-       "en": "He didn't, and the town found a middle way: the hotel elsewhere, the building for the children."
+       "en": "He didn’t, and the town found a middle way: the hotel elsewhere, the building for the children."
       },
       {
        "x": "Δηλαδή, η υπόσχεση δεν σταμάτησε τις δουλειές. Απλώς τις έστειλε σε άλλο μέρος.",
@@ -4349,7 +4349,7 @@
      "model2": [
       {
        "x": "Ναι, γιατί είναι υπόσχεση.",
-       "en": "Yes, because it's a promise."
+       "en": "Yes, because it’s a promise."
       },
       {
        "x": "Οι υποσχέσεις είναι σημαντικές.",
@@ -4374,7 +4374,7 @@
      "model": [
       {
        "x": "Άφησέ με να τελειώσω, Στάθη, γιατί είναι σημαντικό.",
-       "en": "Let me finish, Stathis, because it's important."
+       "en": "Let me finish, Stathis, because it’s important."
       },
       {
        "x": "Να επισημάνω ότι το δημοτικό ωδείο ψάχνει χώρο εδώ και χρόνια.",
@@ -4441,7 +4441,7 @@
     },
     {
      "role": "ask",
-     "en": "Role card, A: you booked the hall of a cultural centre for your residents' meeting tonight, and you paid in advance. You arrive with twenty neighbours, and another group is using the hall. Ask the manager to solve it or find you another room. Insist politely.",
+     "en": "Role card, A: you booked the hall of a cultural centre for your residents’ meeting tonight, and you paid in advance. You arrive with twenty neighbours, and another group is using the hall. Ask the manager to solve it or find you another room. Insist politely.",
      "hints": [
       "Καλησπέρα σας. Έχουμε κλείσει ...",
       "Όμως η αίθουσα ...",
@@ -4451,7 +4451,7 @@
      "model": [
       {
        "x": "Καλησπέρα σας. Έχουμε κλείσει τη μεγάλη αίθουσα για απόψε στις επτά, για τη συνέλευση των κατοίκων.",
-       "en": "Good evening. We have booked the large hall for tonight at seven, for the residents' meeting."
+       "en": "Good evening. We have booked the large hall for tonight at seven, for the residents’ meeting."
       },
       {
        "x": "Την πληρώσαμε από πριν, και έχω την απόδειξη εδώ.",
@@ -4467,13 +4467,13 @@
       },
       {
        "x": "Καταλαβαίνω ότι δεν φταίτε εσείς προσωπικά, αλλά χρειαζόμαστε μια λύση τώρα.",
-       "en": "I understand that it isn't your fault personally, but we need a solution now."
+       "en": "I understand that it isn’t your fault personally, but we need a solution now."
       }
      ]
     },
     {
      "x": "Καλησπέρα σας. Έχουμε κλείσει τη μεγάλη αίθουσα για απόψε, αλλά μέσα είναι μια άλλη ομάδα. Τι γίνεται;",
-     "en": "Now you're B, the manager. A says: «Good evening. We have booked the large hall for tonight, but there's another group inside. What's going on?» There was a double booking. Apologise, offer the smaller room on the first floor now, and the large hall free next week.",
+     "en": "Now you’re B, the manager. A says: «Good evening. We have booked the large hall for tonight, but there’s another group inside. What’s going on?» There was a double booking. Apologise, offer the smaller room on the first floor now, and the large hall free next week.",
      "hints": [
       "Λυπάμαι πολύ, ...",
       "Έγινε λάθος ...",
@@ -4483,7 +4483,7 @@
      "model": [
       {
        "x": "Λυπάμαι πολύ. Μια στιγμή, να δω το πρόγραμμα.",
-       "en": "I'm very sorry. One moment, let me look at the schedule."
+       "en": "I’m very sorry. One moment, let me look at the schedule."
       },
       {
        "x": "Ναι, βλέπω ότι έγινε λάθος: η αίθουσα δόθηκε δύο φορές για την ίδια ώρα.",
@@ -4665,7 +4665,7 @@
    "lesson": "b2-21-l3",
    "q": "Η μεγάλη αίθουσα του δημαρχείου ήταν ___, και η συνεδρίαση μεταδιδόταν ζωντανά.",
    "x": "γεμάτη",
-   "en": "Summary of the report (1 of 7): The great hall of the town hall was full, and the session was broadcast live.",
+   "en": "A short report, sentence 1 of 7: The great hall of the town hall was full, and the session was broadcast live.",
    "why": "γεμάτος, γεμάτη: full, agreeing with η αίθουσα."
   },
   {
@@ -4673,7 +4673,7 @@
    "lesson": "b2-21-l3",
    "q": "Εκ μέρους των κατοίκων, η Κλειώ Αντωνίου ζήτησε να εξεταστεί η ___ του κτιρίου.",
    "x": "ιστορία",
-   "en": "Summary of the report (2 of 7): On behalf of the residents, Kleio Antoniou asked for the history of the building to be examined.",
+   "en": "A short report, sentence 2 of 7: On behalf of the residents, Kleio Antoniou asked for the history of the building to be examined.",
    "why": "η ιστορία του κτιρίου: the history of the building."
   },
   {
@@ -4681,7 +4681,7 @@
    "lesson": "b2-21-l3",
    "q": "Ο αρχιτέκτονας έδειξε πρώτα τα ___ του για το ξενοδοχείο.",
    "x": "σχέδια",
-   "en": "Summary of the report (3 of 7): The architect first showed his drawings for the hotel.",
+   "en": "A short report, sentence 3 of 7: The architect first showed his drawings for the hotel.",
    "why": "τα σχέδια: the drawings, the plans."
   },
   {
@@ -4689,7 +4689,7 @@
    "lesson": "b2-21-l3",
    "q": "Ύστερα ___ φύλλα ενός ημερολογίου του 1879 και μια γραμμή από ένα κατάστιχο.",
    "x": "διάβασε",
-   "en": "Summary of the report (4 of 7): Then he read pages of a diary of 1879 and a line from a ledger.",
+   "en": "A short report, sentence 4 of 7: Then he read pages of a diary of 1879 and a line from a ledger.",
    "why": "διαβάζω, διάβασε: he read, one finished act."
   },
   {
@@ -4697,7 +4697,7 @@
    "lesson": "b2-21-l3",
    "q": "Είπε ότι δεν μπορεί να σπάσει την υπόσχεση και ___ από το έργο.",
    "x": "αποσύρθηκε",
-   "en": "Summary of the report (5 of 7): He said he cannot break the promise and withdrew from the project.",
+   "en": "A short report, sentence 5 of 7: He said he cannot break the promise and withdrew from the project.",
    "why": "With no object, he withdrew himself: αποσύρθηκε."
   },
   {
@@ -4705,7 +4705,7 @@
    "lesson": "b2-21-l3",
    "q": "Ο καθηγητής μουσικής πρότεινε ένα ___ σχολείο για τα παιδιά του νησιού.",
    "x": "μουσικό",
-   "en": "Summary of the report (6 of 7): The music teacher proposed a music school for the island's children.",
+   "en": "A short report, sentence 6 of 7: The music teacher proposed a music school for the island’s children.",
    "why": "μουσικός, μουσικό: agreeing with το σχολείο."
   },
   {
@@ -4713,7 +4713,7 @@
    "lesson": "b2-21-l3",
    "q": "Τελικά, το δημοτικό ___ θα αποφασίσει μέσα στο καλοκαίρι.",
    "x": "συμβούλιο",
-   "en": "Summary of the report (7 of 7): In the end, the town council will decide during the summer.",
+   "en": "A short report, sentence 7 of 7: In the end, the town council will decide during the summer.",
    "why": "το δημοτικό συμβούλιο: the town council."
   },
   {
@@ -4740,7 +4740,7 @@
   {
    "kind": "type",
    "lesson": "b2-21-l1",
-   "en": "I'm sorry to interrupt you, but I would like to point out something.",
+   "en": "I’m sorry to interrupt you, but I would like to point out something.",
    "x": "Συγγνώμη που σας διακόπτω, αλλά θα ήθελα να επισημάνω κάτι.",
    "alts": [
     "Συγγνώμη που σας διακόπτω, αλλά θα ήθελα να επισημάνω κάτι!",
@@ -4863,7 +4863,7 @@
    "q": "Η πρόταση ___ από όλα τα μέλη του συμβουλίου. (υπερψηφίζω, passive)",
    "x": "υπερψηφίστηκε",
    "en": "The proposal was voted for by all the members of the council.",
-   "why": "υπερψηφίζω, passive aorist υπερψηφίστηκε: it was passed."
+   "why": "υπερψηφίζω, passive simple past υπερψηφίστηκε: it was passed."
   },
   {
    "kind": "type",

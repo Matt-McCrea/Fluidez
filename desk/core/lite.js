@@ -80,7 +80,7 @@
       idx = { form: Object.create(null), list: [] };
       function add(form, ref) { if (!form) return; var k = bareW(fold(form)); (idx.form[k] = idx.form[k] || []).push(ref); }
       (window[(o.dataGlob || o.glob) + '_VERBS'] || []).forEach(function (v) {
-        var head = v.v || v.inf, e = { x: head, en: /^to /.test(v.en) ? v.en : 'to ' + v.en, verb: v, r: v.r || v.rank || 9999 }; idx.list.push(e); add(head, { e: e });
+        var head = v.v || v.inf, e = { x: head, en: /^to /.test(v.en) ? v.en : 'to ' + v.en, verb: v, r: v.r != null ? v.r : v.rank != null ? v.rank : 9999 }; idx.list.push(e); add(head, { e: e });
         (function walk(node, path) {
           if (!node) return;
           if (typeof node === 'string') { add(node.replace(/\{.*?\}/g, ''), { e: e, path: path }); return; }
@@ -98,11 +98,11 @@
       var more = Desk.search && Desk.search.load ? Desk.search.load().catch(function () {}) : Promise.resolve();
       return Promise.all([load(), more]).then(function () {
         var out = [], seen = [], texts = Object.create(null), k = bareW(fold(q)), en = q.toLowerCase(), en1 = en.length > 4 ? en.replace(/([^s])s$/, '$1') : en, ks = [k].concat(o.prefixes ? o.prefixes(k) : []);
-        function push(e, path) { if (seen.indexOf(e) >= 0 || out.length >= 12) return; seen.push(e); texts[bareW(fold(e.x))] = 1; out.push({ x: e.x, en: e.en, info: [info({ e: e, path: path }), path && o.path ? o.path(path, e) : ''].filter(Boolean).join('. '), table: o.table ? o.table(e, path) : null }); }
+        function push(e, path) { if (seen.indexOf(e) >= 0 || out.length >= 12) return; seen.push(e); texts[bareW(fold(e.x))] = 1; out.push({ x: Desk.lang && Desk.lang.withArticle ? Desk.lang.withArticle(e.x, e.word) : e.x, en: e.en, info: [info({ e: e, path: path }), path && o.path ? o.path(path, e) : ''].filter(Boolean).join('. '), table: o.table ? o.table(e, path) : null }); }
         function add(g, note) { var t = bareW(fold(head(g.x))); if (texts[t] || out.length >= 12) return; texts[t] = 1; out.push({ x: g.x, en: g.en, info: note }); }
         /* the unit's own words and the glosses of its texts come first, then its phrases with this word in them */
         var C = chapterWords(), exact = C.filter(function (g) { return ks.indexOf(g.k) >= 0; }), inside = C.filter(function (g) { return exact.indexOf(g) < 0 && g.k.split(' ').some(function (w) { return ks.indexOf(w) >= 0 || o.prefixes && o.prefixes(w).indexOf(k) >= 0; }); });
-        exact.slice(0, 3).concat(inside.slice(0, 4)).forEach(function (g) { add(g, 'From this unit'); });
+        var cc = Desk.currentChapter && Desk.currentChapter(); exact.slice(0, 3).concat(inside.slice(0, 4)).forEach(function (g) { add(g, cc && cc.library ? 'From this text' : 'From this unit'); });   /* the reading shelf is not a unit */
         (idx.form[k] || []).slice().sort(function (a, b) { return a.e.r - b.e.r; }).forEach(function (h) { push(h.e, h.path); });
         if (o.prefixes && !(idx.form[k] || []).length) ks.slice(1).forEach(function (kk) { (idx.form[kk] || []).forEach(function (h) { push(h.e, h.path); }); });
         var W = courseWords();
@@ -130,7 +130,7 @@
     function verbEntries() { return idx ? idx.list.filter(function (e) { return e.verb; }) : []; }
     function clean(f) { return String(f == null ? '' : f).replace(/\{.*?\}/g, '').trim(); }
     var conj = o.conj ? {
-      list: function () { return verbEntries().slice().sort(function (a, b) { return a.r - b.r; }).map(function (e) { return { inf: e.x, en: e.en }; }); },
+      list: function () { var B = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 }, bd = function (e) { return o.bandFirst ? B[e.verb && e.verb.b] || 9 : 0; }; return verbEntries().slice().sort(function (a, b) { return bd(a) - bd(b) || a.r - b.r; }).map(function (e) { return { inf: e.x, en: e.en }; }); },
       find: function (q) {
         q = String(q || '').trim(); if (!q || !idx) return [];
         var out = [], seen = {}, k = bareW(fold(q)), en = q.toLowerCase().replace(/^to /, '');

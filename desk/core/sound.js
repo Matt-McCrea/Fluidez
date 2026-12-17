@@ -1,10 +1,10 @@
-/* DESK sound line (Russian and Arabic): the Latin reading under every line a learner has to read before the letters are known.
+/* DESK sound line (Russian, Arabic and Greek): the Latin reading under every line a learner has to read before the letters are known.
  * The reading comes from the data of the unit (tr), then from Desk.lang.sound. It is an attribute drawn by the stylesheet, so no text
  * that is read, copied or compared changes. Setting "Show Latin letters": auto (A1 units 1 to 4), all, off. */
 (function () {
   'use strict';
   var D = window.Desk, L = D.lang; if (!L || !L.sound) return;
-  var CY = L.code === 'ru' ? 'Ѐ-ӿ' : 'ؠ-ي', SCRIPT = new RegExp('[' + CY + ']'), WORD = new RegExp('[' + CY + '][' + CY + '̀-ًͯ-ٰٕ]+');
+  var CY = L.code === 'ru' ? 'Ѐ-ӿ' : L.code === 'el' ? 'Ͱ-Ͽἀ-῿' : 'ؠ-ي', SCRIPT = new RegExp('[' + CY + ']'), WORD = new RegExp('[' + CY + '][' + CY + '̀-ًͯ-ٰٕ]+');
   function mode() { return D.get('set', {}).latin || 'auto'; }
   function num(id) { var m = /^a1-(\d+)$/i.exec(id || ''); return m ? +m[1] : 99; }
   function on() {

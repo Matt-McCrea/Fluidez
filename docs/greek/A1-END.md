@@ -13,10 +13,10 @@ Band reader, 17 Dec 2026. Units a1-01 to a1-12, tools/desk/src/el/ch01.json to c
 - Sound line (`tr`) on every Greek line of a1-01 to a1-04 and nowhere after.
 
 ## Grammar the band ends with
-- Script: all 24 letters and the pairs in three letters lessons (a1-01: research-script lessons 1 and 2; a1-02: 3 to 5; a1-03: 6 to 8, with signs in capitals, punctuation and a first look at handwriting); the tonos, the diaeresis, the double accent before an enclitic.
+- Script: all 24 letters and the pairs in three letters lessons (a1-01: research-script lessons 1 and 2; a1-02: 3 to 5 and αυ, ευ from lesson 6; a1-03: the rest of 6 to 8, with signs in capitals, punctuation and a first look at handwriting); the tonos, the diaeresis, the double accent before an enclitic.
 - Nouns and adjectives: gender, articles, nominative and accusative singular and plural, adjective agreement, πολύς; σε + article. The genitive is met only as glossed chunks (της Ρένας, της μαμάς μου, του Στέλιου, Της κυρίας Βούλας in the a1-12 "whose" lesson).
 - Pronouns: εγώ to εκείνοι; possessives after the noun; weak accusative pronouns before the verb and after the imperative; αυτός, εκείνος; τι, ποιος, ποιανού, σε ποιον.
-- Verbs: present of -ω, -άω (and πάω), -ώ; έρχομαι, κάθομαι, θυμάμαι, εύχομαι as words; the να form (perfective) with θέλω, μπορώ, πρέπει; θα + perfective; the imperative; the aorist of regular verbs and the ten A1 irregulars; ήμουν, είχα; μου αρέσει, πονάει + possessive.
+- Verbs: present of -ω, -άω (and πάω), -ώ; έρχομαι, κάθομαι, θυμάμαι, εύχομαι as words; the dependent form with να after θέλω, μπορώ, πρέπει; θα + dependent; the imperative; the simple past of regular verbs and the ten A1 irregulars; ήμουν, είχα; μου αρέσει, πονάει + possessive.
 - Numbers to 100, age, the clock, days, months and dates, ordinals; πιο ... από; όταν, αν + present, ότι, γιατί.
 
 ## Open points for A2

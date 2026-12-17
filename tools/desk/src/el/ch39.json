@@ -132,7 +132,7 @@
     },
     {
      "t": "p",
-     "html": "Greek can keep the tense the person used, and that is always right. It can also move it back, as English does. The aorist stays."
+     "html": "Greek can keep the tense the person used, and that is always right. It can also move it back, as English does. The simple past stays."
     },
     {
      "t": "table",
@@ -215,7 +215,7 @@
     },
     {
      "t": "p",
-     "html": "With <i>αύριο</i>, <i>απόψε</i> or another time still to come, keep <i>θα</i> + the simple form: <i>Μου είπε ότι θα έρθει αύριο.</i> She told me she's coming tomorrow."
+     "html": "With <i>αύριο</i>, <i>απόψε</i> or another time still to come, keep <i>θα</i> + the simple form: <i>Μου είπε ότι θα έρθει αύριο.</i> She told me she’s coming tomorrow."
     },
     {
      "t": "h",
@@ -296,10 +296,10 @@
       "<i>παραδέχομαι, παραδέχτηκα</i> + <i>ότι</i>: admit",
       "<i>ισχυρίζομαι, ισχυρίστηκα</i> + <i>ότι</i>: claim, of something you doubt",
       "<i>απειλώ, απείλησα</i> + <i>ότι θα</i>: threaten",
-      "<i>αναφέρω, ανέφερα</i>: mention; report. <i>ανέφερα</i> is both the imperfect and the aorist.",
+      "<i>αναφέρω, ανέφερα</i>: mention; report. <i>ανέφερα</i> is both imperfect and simple past.",
       "<i>επαναλαμβάνω, επανέλαβα, θα επαναλάβω</i>: repeat",
       "<i>διευκρινίζω, διευκρίνισα</i>: make clear; <i>τονίζω, τόνισα</i>: stress",
-      "<i>τα λόγια</i>: someone's words; <i>το νόημα</i>: meaning; <i>κατά λέξη</i>: word for word",
+      "<i>τα λόγια</i>: someone’s words; <i>το νόημα</i>: meaning; <i>κατά λέξη</i>: word for word",
       "<i>ακριβής, ακριβές</i>: exact. <i>η ακριβής ώρα</i>, <i>το ακριβές ποσό</i>"
      ]
     },
@@ -328,15 +328,15 @@
       },
       {
        "x": "Παραδέχτηκε ότι δεν διάβασε τη σύμβαση.",
-       "en": "He admitted that he hadn't read the contract."
+       "en": "He admitted that he hadn’t read the contract."
       },
       {
        "x": "Ισχυρίζεται ότι δεν πήρε το μήνυμα.",
-       "en": "He claims he didn't get the message."
+       "en": "He claims he didn’t get the message."
       },
       {
        "x": "Τόνισε δύο φορές ότι η απόφαση δεν είναι δική του.",
-       "en": "He stressed twice that the decision isn't his."
+       "en": "He stressed twice that the decision isn’t his."
       },
       {
        "x": "Μπορείτε να επαναλάβετε την ακριβή διεύθυνση;",
@@ -344,7 +344,7 @@
       },
       {
        "x": "Δεν θυμάμαι τα λόγια του κατά λέξη, αλλά το νόημα ήταν αυτό.",
-       "en": "I don't remember his words exactly, but that was the point."
+       "en": "I don’t remember his words exactly, but that was the point."
       },
       {
        "x": "Ζήτησα μια διευκρίνιση για τον τρίτο όρο της σύμβασης.",
@@ -362,7 +362,7 @@
     }
    ],
    "rules": [
-    "Είπε ότι + the tense used, or moved back: είναι or ήταν; θα έρθει or θα ερχόταν; the aorist stays",
+    "Είπε ότι + the tense used, or moved back: είναι or ήταν; θα έρθει or θα ερχόταν; the simple past stays",
     "θα + imperfect = would: θα έγραφε, θα τηλεφωνούσε, θα ερχόταν; with αύριο keep θα έρθει",
     "Questions: Με ρώτησε αν, πότε, τι; orders: Μου είπε να (μη) + verb, aspect as said",
     "υπόσχομαι να or ότι θα; προειδοποιώ να μη(ν); παραδέχομαι, ισχυρίζομαι ότι"
@@ -430,7 +430,7 @@
       },
       {
        "q": "Ο γιατρός παραδέχτηκε ___ δεν ρώτησε για τα χωριά.",
-       "en": "The doctor admitted that he hadn't asked about the villages.",
+       "en": "The doctor admitted that he hadn’t asked about the villages.",
        "options": [
         "ότι",
         "να",
@@ -465,12 +465,12 @@
        "x": "Ισχυρίζεται ότι ο γιατρός συμφώνησε, αλλά εγώ δεν το πιστεύω.",
        "q": "Does the speaker believe that the doctor agreed?",
        "options": [
-        "Yes, she's sure of it.",
+        "Yes, she’s sure of it.",
         "No, she doubts it.",
-        "She doesn't say."
+        "She doesn’t say."
        ],
        "answer": 1,
-       "why": "δεν το πιστεύω = I don't believe it."
+       "why": "δεν το πιστεύω = I don’t believe it."
       }
      ]
     },
@@ -540,8 +540,8 @@
       {
        "q": "«Δεν ρώτησα για τα χωριά.» Παραδέχτηκε ότι δεν ___ για τα χωριά. (ρωτάω)",
        "x": "ρώτησε",
-       "en": "He admitted that he hadn't asked about the villages.",
-       "why": "The aorist stays: ρώτησε."
+       "en": "He admitted that he hadn’t asked about the villages.",
+       "why": "The simple past stays: ρώτησε."
       }
      ]
     },
@@ -588,7 +588,7 @@
        ]
       },
       {
-       "en": "The doctor admitted that he didn't ask.",
+       "en": "The doctor admitted that he didn’t ask.",
        "x": "Ο γιατρός παραδέχτηκε ότι δεν ρώτησε.",
        "alts": [
         "Ο γιατρός παραδέχτηκε πως δεν ρώτησε.",
@@ -763,8 +763,8 @@
     {
      "t": "list",
      "items": [
-      "<i>Σου μεταφέρω τι είπε.</i> I'm passing on what she said. (<i>μεταφέρω</i>: carry, and also pass on words)",
-      "<i>Μου είπε να σου πω ότι θα αργήσει.</i> She told me to tell you she'll be late.",
+      "<i>Σου μεταφέρω τι είπε.</i> I’m passing on what she said. (<i>μεταφέρω</i>: carry, and also pass on words)",
+      "<i>Μου είπε να σου πω ότι θα αργήσει.</i> She told me to tell you she’ll be late.",
       "<i>Είπε να τον πάρεις τηλέφωνο.</i> He said you should ring him.",
       "<i>Σε χαιρετάει.</i> He says hello. <i>Σας χαιρετάει.</i> (polite or to several)"
      ]
@@ -789,7 +789,7 @@
       [
        "απαντάω ότι",
        "Απάντησε ότι δεν ξέρει.",
-       "He answered that he didn't know."
+       "He answered that he didn’t know."
       ],
       [
        "ρωτάω αν, τι, πότε",
@@ -819,7 +819,7 @@
       [
        "ισχυρίζομαι ότι",
        "Ισχυρίζεται ότι δεν πήρε το μήνυμα.",
-       "He claims he didn't get the message."
+       "He claims he didn’t get the message."
       ],
       [
        "αρνούμαι ότι; αρνούμαι να",
@@ -838,7 +838,7 @@
     },
     {
      "t": "p",
-     "html": "<i>αρνούμαι ότι</i> is deny; <i>αρνούμαι να</i> is refuse. <i>ισχυρίζομαι</i> tells your listener you doubt it; <i>λέει</i> doesn't."
+     "html": "<i>αρνούμαι ότι</i> is deny; <i>αρνούμαι να</i> is refuse. <i>ισχυρίζομαι</i> tells your listener you doubt it; <i>λέει</i> doesn’t."
     },
     {
      "t": "h",
@@ -847,8 +847,8 @@
     {
      "t": "list",
      "items": [
-      "<i>Δεν το περίμενα.</i> I didn't expect it.",
-      "<i>Δεν πίστευα στα αυτιά μου.</i> I couldn't believe my ears."
+      "<i>Δεν το περίμενα.</i> I didn’t expect it.",
+      "<i>Δεν πίστευα στα αυτιά μου.</i> I couldn’t believe my ears."
      ]
     },
     {
@@ -862,7 +862,7 @@
       "<i>η πώληση, οι πωλήσεις</i>: sale; <i>ο αγοραστής</i>: buyer",
       "<i>ΠΩΛΕΙΤΑΙ</i>: for sale, on a sign. It is from <i>πωλώ</i>, the written word for <i>πουλάω</i>.",
       "<i>η αλυσίδα</i>: also a chain of shops or clinics",
-      "<i>η αξία</i>: value, worth; <i>αξίζει</i>: it's worth",
+      "<i>η αξία</i>: value, worth; <i>αξίζει</i>: it’s worth",
       "<i>το κέρδος, του κέρδους, τα κέρδη</i>: profit, a neuter like <i>το ύψος</i>; <i>η ζημία</i>: loss",
       "<i>η προσφορά</i>: offer, special offer; <i>κάνω προσφορά</i>: make an offer",
       "<i>προσφέρω, πρόσφερα</i>: offer. <i>προσέφερα</i> is written too, and is just as right.",
@@ -877,7 +877,7 @@
      "items": [
       {
        "x": "Τι εννοείς ότι δεν συμφώνησε;",
-       "en": "What do you mean, he didn't agree?"
+       "en": "What do you mean, he didn’t agree?"
       },
       {
        "x": "Η μητέρα σου σε χαιρετάει.",
@@ -893,7 +893,7 @@
       },
       {
        "x": "Πέρσι η επιχείρηση είχε κέρδος, φέτος έχει ζημία.",
-       "en": "Last year the business made a profit; this year it's making a loss."
+       "en": "Last year the business made a profit; this year it’s making a loss."
       },
       {
        "x": "Μας έκανε προσφορά ένας επενδυτής από την Αθήνα.",
@@ -905,7 +905,7 @@
       },
       {
        "x": "Μην είσαι βιαστικός. Η διαπραγμάτευση θα πάρει χρόνο.",
-       "en": "Don't be hasty. The negotiation will take time."
+       "en": "Don’t be hasty. The negotiation will take time."
       },
       {
        "x": "Η αλυσίδα τον πίεσε να πουλήσει μέχρι τον Μάρτιο.",
@@ -917,7 +917,7 @@
       },
       {
        "x": "Είναι αποφασισμένη να κρατήσει το μαγαζί.",
-       "en": "She's determined to keep the shop."
+       "en": "She’s determined to keep the shop."
       }
      ]
     },
@@ -978,7 +978,7 @@
      "help": "Pick the one that fits.",
      "items": [
       {
-       "q": "You didn't understand what your friend meant. What do you say?",
+       "q": "You didn’t understand what your friend meant. What do you say?",
        "options": [
         "Τι σημαίνεις;",
         "Τι ζητάς;",
@@ -988,7 +988,7 @@
        "why": "Τι εννοείς; = what do you mean?"
       },
       {
-       "q": "Your friend's father asked you to say hello to her from him. What do you tell her?",
+       "q": "Your friend’s father asked you to say hello to her from him. What do you tell her?",
        "options": [
         "Ο πατέρας σου σε χαιρετάει.",
         "Ο πατέρας σου σε ρωτάει.",
@@ -1009,7 +1009,7 @@
       },
       {
        "q": "Ο γιατρός ___ ότι δεν ρώτησε για τα χωριά.",
-       "en": "The doctor admitted that he hadn't asked about the villages.",
+       "en": "The doctor admitted that he hadn’t asked about the villages.",
        "options": [
         "ισχυρίστηκε",
         "παραδέχτηκε",
@@ -1020,7 +1020,7 @@
       },
       {
        "q": "Ο αγοραστής ___ ότι ο γιατρός συμφώνησε, αλλά δεν είναι αλήθεια.",
-       "en": "The buyer claimed the doctor had agreed, but it isn't true.",
+       "en": "The buyer claimed the doctor had agreed, but it isn’t true.",
        "options": [
         "ισχυρίστηκε",
         "παραδέχτηκε",
@@ -1115,7 +1115,7 @@
       {
        "bad": "Το κέρδος της αλυσίδας ήταν μεγάλη.",
        "x": "Το κέρδος της αλυσίδας ήταν μεγάλο.",
-       "en": "The chain's profit was big.",
+       "en": "The chain’s profit was big.",
        "why": "το κέρδος is neuter: μεγάλο."
       },
       {
@@ -1161,7 +1161,7 @@
       {
        "q": "Ο αγοραστής επέμεινε ___ δει τα βιβλία του κτηνιατρείου.",
        "x": "να",
-       "en": "The buyer insisted on seeing the practice's books.",
+       "en": "The buyer insisted on seeing the practice’s books.",
        "why": "επιμένω να + verb."
       },
       {
@@ -1197,7 +1197,7 @@
       {
        "q": "Δεν ξέρω ___ θα έρθει ο αγοραστής το Πάσχα.",
        "x": "αν",
-       "en": "I don't know if the buyer will come at Easter.",
+       "en": "I don’t know if the buyer will come at Easter.",
        "why": "Whether: αν."
       }
      ]
@@ -1235,7 +1235,7 @@
        ]
       },
       {
-       "en": "I didn't expect it.",
+       "en": "I didn’t expect it.",
        "x": "Δεν το περίμενα."
       },
       {
@@ -1262,7 +1262,7 @@
        ]
       },
       {
-       "en": "She told me to tell you that she'll ring tonight. (friend)",
+       "en": "She told me to tell you that she’ll ring tonight. (friend)",
        "x": "Μου είπε να σου πω ότι θα τηλεφωνήσει απόψε.",
        "alts": [
         "Μου είπε να σου πω πως θα τηλεφωνήσει απόψε.",
@@ -1406,8 +1406,8 @@
       "<i>το τηλέφωνο</i>: telephone; <i>το σταθερό</i>: landline; <i>το κινητό</i>: mobile",
       "<i>Σε πήρα τηλέφωνο.</i> I rang you. (<i>παίρνω τηλέφωνο</i> is the usual way to say ring; <i>τηλεφωνώ</i> too)",
       "<i>σηκώνω το τηλέφωνο</i>: answer; <i>κλείνω το τηλέφωνο</i>: hang up; <i>Μου έκλεισε το τηλέφωνο.</i> She hung up on me.",
-      "<i>Θα σε ξαναπάρω.</i> I'll ring you back. (<i>ξαναπαίρνω, ξαναπήρα</i>) To a stranger: <i>Θα σας ξαναπάρω</i> or <i>Θα σας τηλεφωνήσω.</i>",
-      "<i>η κλήση</i>: call; <i>η αναπάντητη κλήση</i>: missed call. <i>Έχω τρεις αναπάντητες κλήσεις.</i> I've got three missed calls."
+      "<i>Θα σε ξαναπάρω.</i> I’ll ring you back. (<i>ξαναπαίρνω, ξαναπήρα</i>) To a stranger: <i>Θα σας ξαναπάρω</i> or <i>Θα σας τηλεφωνήσω.</i>",
+      "<i>η κλήση</i>: call; <i>η αναπάντητη κλήση</i>: missed call. <i>Έχω τρεις αναπάντητες κλήσεις.</i> I’ve got three missed calls."
      ]
     },
     {
@@ -1493,7 +1493,7 @@
       "<i>σύντομα</i>: soon; briefly. <i>ιδιαίτερα</i>: especially",
       "<i>ηχογραφημένος</i>: recorded. <i>ένα ηχογραφημένο μήνυμα</i>",
       "<i>καλωσορίζω, καλωσόρισα</i>: welcome; <i>Καλωσορίσατε</i>: welcome (to you all)",
-      "<i>ο συνδρομητής</i>: subscriber; <i>ο εκπρόσωπος, η εκπρόσωπος</i>: representative, a company's adviser on the phone",
+      "<i>ο συνδρομητής</i>: subscriber; <i>ο εκπρόσωπος, η εκπρόσωπος</i>: representative, a company’s adviser on the phone",
       "<i>η επιλογή</i>: option, choice; <i>το πλήκτρο</i>: key, button"
      ]
     },
@@ -1502,15 +1502,15 @@
      "items": [
       {
        "x": "Σε πήρα τρεις φορές, αλλά δεν το σήκωσες.",
-       "en": "I rang you three times, but you didn't answer."
+       "en": "I rang you three times, but you didn’t answer."
       },
       {
        "x": "Είχα το κινητό στην τσάντα και δεν το άκουσα.",
-       "en": "I had my mobile in my bag and didn't hear it."
+       "en": "I had my mobile in my bag and didn’t hear it."
       },
       {
        "x": "Τώρα οδηγώ. Θα σε ξαναπάρω σε δέκα λεπτά.",
-       "en": "I'm driving now. I'll ring you back in ten minutes."
+       "en": "I’m driving now. I’ll ring you back in ten minutes."
       },
       {
        "x": "Βρήκα δύο αναπάντητες κλήσεις από τον Μιχάλη.",
@@ -1518,7 +1518,7 @@
       },
       {
        "x": "Το σταθερό του κτηνιατρείου είναι 28210 45612.",
-       "en": "The practice's landline is 28210 45612."
+       "en": "The practice’s landline is 28210 45612."
       },
       {
        "x": "Ήταν ένα ηχογραφημένο μήνυμα, όχι άνθρωπος.",
@@ -1530,11 +1530,11 @@
       },
       {
        "x": "Είμαι συνδρομήτρια σε αυτή την εταιρεία εδώ και δέκα χρόνια.",
-       "en": "I've been a subscriber with this company for ten years."
+       "en": "I’ve been a subscriber with this company for ten years."
       },
       {
        "x": "Είναι προσωπικό θέμα. Θέλω να μιλήσω με τον γιατρό.",
-       "en": "It's a personal matter. I want to speak to the doctor."
+       "en": "It’s a personal matter. I want to speak to the doctor."
       },
       {
        "x": "Ελάτε επειγόντως, ο σκύλος μου χτυπήθηκε από αυτοκίνητο!",
@@ -1617,18 +1617,18 @@
        "why": "σηκώνω το τηλέφωνο = answer."
       },
       {
-       "q": "You can't talk now. You tell your friend you'll ring back. What do you say?",
+       "q": "You can’t talk now. You tell your friend you’ll ring back. What do you say?",
        "options": [
         "Θα σε ξαναδώ.",
         "Θα σε περιμένω.",
         "Θα σε ξαναπάρω."
        ],
        "answer": 2,
-       "why": "Θα σε ξαναπάρω = I'll ring you back."
+       "why": "Θα σε ξαναπάρω = I’ll ring you back."
       },
       {
        "q": "Θα ___ τηλεφωνήσω αύριο.",
-       "en": "I'll ring you tomorrow. (friend)",
+       "en": "I’ll ring you tomorrow. (friend)",
        "options": [
         "σου",
         "σε",
@@ -1650,7 +1650,7 @@
       },
       {
        "q": "Είναι ___ θέμα. Θέλω να μιλήσω μόνο με τον γιατρό.",
-       "en": "It's a personal matter. I only want to speak to the doctor.",
+       "en": "It’s a personal matter. I only want to speak to the doctor.",
        "options": [
         "ηχογραφημένο",
         "αναπάντητο",
@@ -1675,8 +1675,8 @@
        "q": "What does the recording mean?",
        "options": [
         "The line is busy: hold on.",
-        "The person can't be reached now: try later.",
-        "The number doesn't exist."
+        "The person can’t be reached now: try later.",
+        "The number doesn’t exist."
        ],
        "answer": 1,
        "why": "δεν είναι διαθέσιμος = not available; δοκιμάστε αργότερα = try later."
@@ -1713,7 +1713,7 @@
       {
        "q": "Δεν ___ το τηλέφωνο, γιατί οδηγούσα. (I answered)",
        "x": "σήκωσα",
-       "en": "I didn't answer the phone, because I was driving."
+       "en": "I didn’t answer the phone, because I was driving."
       },
       {
        "q": "Ήταν θυμωμένος και μου ___ το τηλέφωνο. (hung up)",
@@ -1743,7 +1743,7 @@
       {
        "q": "Στο σπίτι δεν έχω ___, μόνο κινητό. (landline)",
        "x": "σταθερό",
-       "en": "I haven't got a landline at home, only a mobile."
+       "en": "I haven’t got a landline at home, only a mobile."
       },
       {
        "q": "Ήταν ένα ___ μήνυμα, όχι άνθρωπος. (recorded)",
@@ -1758,7 +1758,7 @@
      "help": "Type the Greek.",
      "items": [
       {
-       "en": "I rang you, but you didn't answer. (friend)",
+       "en": "I rang you, but you didn’t answer. (friend)",
        "x": "Σε πήρα τηλέφωνο, αλλά δεν το σήκωσες.",
        "alts": [
         "Σε πήρα τηλέφωνο αλλά δεν το σήκωσες.",
@@ -1770,7 +1770,7 @@
        ]
       },
       {
-       "en": "I'll ring you back. (friend)",
+       "en": "I’ll ring you back. (friend)",
        "x": "Θα σε ξαναπάρω.",
        "alts": [
         "Θα σε ξαναπάρω τηλέφωνο.",
@@ -1805,7 +1805,7 @@
        ]
       },
       {
-       "en": "It's urgent.",
+       "en": "It’s urgent.",
        "x": "Είναι επείγον."
       },
       {
@@ -1817,7 +1817,7 @@
        ]
       },
       {
-       "en": "I've got a missed call from the practice.",
+       "en": "I’ve got a missed call from the practice.",
        "x": "Έχω μια αναπάντητη κλήση από το κτηνιατρείο.",
        "alts": [
         "Έχω μία αναπάντητη κλήση από το κτηνιατρείο.",
@@ -1835,14 +1835,14 @@
       {
        "q": "Μόλις ___ στο γραφείο, θα σε πάρω τηλέφωνο. (φτάνω)",
        "x": "φτάσω",
-       "en": "As soon as I get to the office, I'll ring you.",
-       "why": "μόλις + the second stem, no θα: φτάσω."
+       "en": "As soon as I get to the office, I’ll ring you.",
+       "why": "μόλις + the dependent stem, no θα: φτάσω."
       },
       {
        "q": "Μόλις ___ τον ήχο, αφήστε το μήνυμά σας. (ακούω)",
        "x": "ακούσετε",
        "en": "As soon as you hear the tone, leave your message.",
-       "why": "μόλις + the second stem: ακούσετε."
+       "why": "μόλις + the dependent stem: ακούσετε."
       },
       {
        "q": "___ η Ρουθ μιλούσε στο τηλέφωνο, η Ελπίδα έγραφε το μήνυμα. (while)",
@@ -1890,7 +1890,7 @@
      "title": "About you",
      "items": [
       {
-       "prompt": "Write the message you would leave on a company's voicemail: who you are, why you're ringing, what you ask, and your number.",
+       "prompt": "Write the message you would leave on a company’s voicemail: who you are, why you’re ringing, what you ask, and your number.",
        "checks": [
         {
          "label": "who you are: είμαι, με λένε, λέγομαι",
@@ -1943,7 +1943,7 @@
    "id": "b1-09-story",
    "title": "Three messages",
    "band": "B1",
-   "recap": "Ruth drives up to Agrilia on the first Sunday of every month. In January the snow kept her a night in the village, at the Sifakis house. In Chania, Elpida told Ruth on her first day that the doctor's daughter, Ariadni, a lawyer in Athens, wants him to sell the practice to a big chain.",
+   "recap": "Ruth drives up to Agrilia on the first Sunday of every month. In January the snow kept her a night in the village, at the Sifakis house. In Chania, Elpida told Ruth on her first day that the doctor’s daughter, Ariadni, a lawyer in Athens, wants him to sell the practice to a big chain.",
    "cast": [
     [
      "Ρουθ",
@@ -1955,11 +1955,11 @@
     ],
     [
      "Ελπίδα",
-     "Elpida, 45, the practice's nurse"
+     "Elpida, 45, the practice’s nurse"
     ],
     [
      "Αριάδνη",
-     "Ariadni, 39, the doctor's daughter, a lawyer in Athens"
+     "Ariadni, 39, the doctor’s daughter, a lawyer in Athens"
     ]
    ],
    "paras": [
@@ -1974,7 +1974,7 @@
      },
      {
       "x": "Η Ελπίδα δεν ήταν ακόμα εκεί, και ο γιατρός ερχόταν πάντα στις οχτώ ακριβώς.",
-      "en": "Elpida wasn't there yet, and the doctor always came in at exactly eight."
+      "en": "Elpida wasn’t there yet, and the doctor always came in at exactly eight."
      },
      {
       "x": "Η Ρουθ πάτησε το πλήκτρο και πήρε ένα μολύβι.",
@@ -1988,7 +1988,7 @@
      },
      {
       "x": "Είπε ότι η γάτα της δεν έτρωγε από την Παρασκευή και ρώτησε αν μπορούσε να τη φέρει το απόγευμα.",
-      "en": "She said that her cat hadn't eaten since Friday and asked if she could bring her in that afternoon."
+      "en": "She said that her cat hadn’t eaten since Friday and asked if she could bring her in that afternoon."
      },
      {
       "x": "Το δεύτερο ήταν από μια εταιρεία με τροφές για ζώα.",
@@ -1996,20 +1996,20 @@
      },
      {
       "x": "Ένας νέος άντρας είπε, πολύ γρήγορα, ότι είχαν μια ειδική προσφορά μόνο για κτηνιατρεία και ότι θα περνούσε την Πέμπτη να την εξηγήσει.",
-      "en": "A young man said, very fast, that they had a special offer just for vets' practices and that he would come by on Thursday to explain it."
+      "en": "A young man said, very fast, that they had a special offer just for vets’ practices and that he would come by on Thursday to explain it."
      },
      {
       "x": "Το τρίτο ήταν μια γυναικεία φωνή, γρήγορη και ευγενική.",
-      "en": "The third was a woman's voice, quick and polite."
+      "en": "The third was a woman’s voice, quick and polite."
      },
      {
       "x": "Καλημέρα, μπαμπά. Εγώ είμαι. Το κινητό σου είναι πάλι κλειστό, γι' αυτό σε παίρνω στο κτηνιατρείο.",
-      "en": "Good morning, Dad. It's me. Your mobile is off again, so I'm ringing you at the practice.",
+      "en": "Good morning, Dad. It’s me. Your mobile is off again, so I’m ringing you at the practice.",
       "s": "Αριάδνη"
      },
      {
       "x": "Μίλησα με την αλυσίδα. Ο αγοραστής θα έρθει το Πάσχα να δει το κτηνιατρείο, και μου είπες ότι θα τον συναντήσεις.",
-      "en": "I've spoken to the chain. The buyer will come at Easter to see the practice, and you told me you would meet him.",
+      "en": "I’ve spoken to the chain. The buyer will come at Easter to see the practice, and you told me you would meet him.",
       "s": "Αριάδνη"
      },
      {
@@ -2019,7 +2019,7 @@
      },
      {
       "x": "Ήταν η Αριάδνη, η κόρη του γιατρού, από την Αθήνα.",
-      "en": "It was Ariadni, the doctor's daughter, from Athens."
+      "en": "It was Ariadni, the doctor’s daughter, from Athens."
      }
     ],
     [
@@ -2029,11 +2029,11 @@
      },
      {
       "x": "Δεν ήξερε πόση ώρα ήταν εκεί.",
-      "en": "She didn't know how long he had been there."
+      "en": "She didn’t know how long he had been there."
      },
      {
       "x": "Δεν συμφώνησα σε τίποτα. Της είπα ότι θα το σκεφτώ. Αυτό της είπα, κατά λέξη.",
-      "en": "I didn't agree to anything. I told her I would think about it. That's what I told her, word for word.",
+      "en": "I didn’t agree to anything. I told her I would think about it. That’s what I told her, word for word.",
       "s": "Μανούσος"
      },
      {
@@ -2048,11 +2048,11 @@
      },
      {
       "x": "Η Ρουθ της είπε για το μήνυμα, και η Ελπίδα κοίταξε την πλάτη του γιατρού.",
-      "en": "Ruth told her about the message, and Elpida looked at the doctor's back."
+      "en": "Ruth told her about the message, and Elpida looked at the doctor’s back."
      },
      {
       "x": "Το Πάσχα; Δεν το περίμενα τόσο γρήγορα.",
-      "en": "At Easter? I didn't expect it so soon.",
+      "en": "At Easter? I didn’t expect it so soon.",
       "s": "Ελπίδα"
      },
      {
@@ -2095,22 +2095,22 @@
      },
      {
       "x": "Ο γιατρός δεν απάντησε αμέσως. Κοίταξε τα χαρτιά στο γραφείο του.",
-      "en": "The doctor didn't answer at once. He looked at the papers on his desk."
+      "en": "The doctor didn’t answer at once. He looked at the papers on his desk."
      },
      {
       "x": "Δεν τους ρώτησα.",
-      "en": "I didn't ask them.",
+      "en": "I didn’t ask them.",
       "s": "Μανούσος"
      },
      {
       "x": "Το παραδέχτηκε με χαμηλή φωνή, και η Ρουθ κατάλαβε ότι δεν ήθελε να μιλήσει άλλο.",
-      "en": "He admitted it in a low voice, and Ruth understood that he didn't want to talk any more."
+      "en": "He admitted it in a low voice, and Ruth understood that he didn’t want to talk any more."
      }
     ],
     [
      {
       "x": "Πριν φύγει, η Ελπίδα της έγραψε σε ένα χαρτί το κινητό της Αριάδνης.",
-      "en": "Before she left, Elpida wrote Ariadni's mobile number on a piece of paper for her."
+      "en": "Before she left, Elpida wrote Ariadni’s mobile number on a piece of paper for her."
      },
      {
       "x": "Το βράδυ η Ρουθ κάθισε στο μπαλκόνι και πήρε τον αριθμό.",
@@ -2127,7 +2127,7 @@
      },
      {
       "x": "Καλησπέρα σας, κυρία Βαρδάκη. Είμαι η Ρουθ Κάμπελ, η κτηνίατρος που...",
-      "en": "Good evening, Mrs Vardaki. I'm Ruth Campbell, the vet who...",
+      "en": "Good evening, Mrs Vardaki. I’m Ruth Campbell, the vet who...",
       "s": "Ρουθ"
      },
      {
@@ -2144,11 +2144,11 @@
      },
      {
       "x": "Στο τέλος όμως είπε και κάτι που δεν το ετοίμασε:",
-      "en": "But at the end she also said something she hadn't prepared:"
+      "en": "But at the end she also said something she hadn’t prepared:"
      },
      {
       "x": "Θα ήθελα να σας δείξω το βουνό, πριν αποφασίσει κανείς οτιδήποτε.",
-      "en": "I'd like to show you the mountain, before anyone decides anything.",
+      "en": "I’d like to show you the mountain, before anyone decides anything.",
       "s": "Ρουθ"
      },
      {
@@ -2157,7 +2157,7 @@
      },
      {
       "x": "Έκλεισε το τηλέφωνο και κοίταξε τα φώτα της πόλης. Τώρα δεν μπορούσε να το πάρει πίσω.",
-      "en": "She hung up and looked at the lights of the town. Now she couldn't take it back."
+      "en": "She hung up and looked at the lights of the town. Now she couldn’t take it back."
      }
     ]
    ],
@@ -2172,7 +2172,7 @@
     },
     {
      "x": "γυναικείος, γυναικεία, γυναικείο",
-     "en": "woman's, female"
+     "en": "woman’s, female"
     },
     {
      "x": "ανοίγω το κινητό",
@@ -2212,7 +2212,7 @@
      "q": "Who left the first message?",
      "options": [
       "a shepherd from Agrilia",
-      "a lady whose cat wasn't eating",
+      "a lady whose cat wasn’t eating",
       "a pet food company"
      ],
      "answer": 1
@@ -2229,9 +2229,9 @@
     {
      "q": "Why did Ariadni ring the practice?",
      "options": [
-      "Her father's mobile was off.",
+      "Her father’s mobile was off.",
       "She wanted to speak to Ruth.",
-      "She didn't have his mobile number."
+      "She didn’t have his mobile number."
      ],
      "answer": 0
     },
@@ -2258,7 +2258,7 @@
      "options": [
       "to keep all the staff",
       "to visit the villages every month",
-      "to keep the practice's name"
+      "to keep the practice’s name"
      ],
      "answer": 0
     },
@@ -2266,7 +2266,7 @@
      "q": "What did the doctor admit?",
      "options": [
       "He had already signed.",
-      "He didn't ask about the mountain villages.",
+      "He didn’t ask about the mountain villages.",
       "He wanted to retire."
      ],
      "answer": 1
@@ -2299,11 +2299,11 @@
      },
      {
       "x": "Δευτέρα, 9:40. Ο κ. Λαμπράκης για την Τζίνα, τη σκυλίτσα του. Λέει ότι τρώει πάλι, αλλά ακόμα κουτσαίνει λίγο. Ρωτάει αν πρέπει να συνεχίσει τα χάπια. Θα ξαναπάρει στις 12. Ε.",
-      "en": "Monday, 9:40. Mr Lambrakis about Tzina, his little dog. He says she's eating again, but still limps a little. He asks if he should carry on with the tablets. He'll ring again at 12. E."
+      "en": "Monday, 9:40. Mr Lambrakis about Tzina, his little dog. He says she’s eating again, but still limps a little. He asks if he should carry on with the tablets. He’ll ring again at 12. E."
      },
      {
       "x": "Τρίτη, 16:15. Η κυρία Ψαράκη από τη Σούδα, για τη γάτα που δεν έτρωγε. Η γάτα είναι μια χαρά! Ρωτάει πόσο μας χρωστάει. Της είπα να περάσει από εδώ, γιατί στο τηλέφωνο δεν λέμε τιμές. Ε.",
-      "en": "Tuesday, 16:15. Mrs Psaraki from Souda, about the cat that wasn't eating. The cat is fine! She asks how much she owes us. I told her to drop in, because we don't give prices on the phone. E."
+      "en": "Tuesday, 16:15. Mrs Psaraki from Souda, about the cat that wasn’t eating. The cat is fine! She asks how much she owes us. I told her to drop in, because we don’t give prices on the phone. E."
      },
      {
       "x": "Πέμπτη, 11:00. Πέρασε ο κ. Μαυράκης από την εταιρεία με τις τροφές. Άφησε κατάλογο. Λέει ότι με την προσφορά, αν πάρουμε είκοσι σακιά, τα τέσσερα είναι δώρο. Η προσφορά ισχύει μέχρι τις 15 Φεβρουαρίου. Ο γιατρός είπε ότι θα το σκεφτεί. Ε.",
@@ -2313,15 +2313,15 @@
     [
      {
       "x": "Ελπίδα, Παρασκευή 13:05: Ρουθ, πήρε ο Λαμπράκης ενώ ήσουν στο χειρουργείο. Λέει ότι η Τζίνα δεν κουτσαίνει πια και κουνάει την ουρά της όλη μέρα! Σε ευχαριστεί πολύ και σε χαιρετάει. Ρωτάει αν μπορεί να σταματήσει τα χάπια. Του είπα ότι θα τον πάρεις εσύ το απόγευμα.",
-      "en": "Elpida, Friday 13:05: Ruth, Lambrakis rang while you were in the operating theatre. He says Tzina isn't limping any more and wags her tail all day! He thanks you very much and says hello. He asks if he can stop the tablets. I told him you would ring him in the afternoon."
+      "en": "Elpida, Friday 13:05: Ruth, Lambrakis rang while you were in the operating theatre. He says Tzina isn’t limping any more and wags her tail all day! He thanks you very much and says hello. He asks if he can stop the tablets. I told him you would ring him in the afternoon."
      },
      {
       "x": "Κατερίνα, Παρασκευή 20:30: Καλησπέρα, Ρουθ! Ο παππούς ρώτησε χτες τον μπαμπά πότε θα ξανανέβεις. Ο παππούς! Του είπα ότι θα έρθεις την πρώτη Κυριακή του Φεβρουαρίου, όπως πάντα. Ισχύει; Ο μπαμπάς λέει να μας πεις αν θα μείνεις για φαγητό. Κ.",
-      "en": "Katerina, Friday 20:30: Good evening, Ruth! Grandad asked Dad yesterday when you would come up again. Grandad! I told him you would come on the first Sunday in February, as always. Is that right? Dad says to tell us if you'll stay to eat. K."
+      "en": "Katerina, Friday 20:30: Good evening, Ruth! Grandad asked Dad yesterday when you would come up again. Grandad! I told him you would come on the first Sunday in February, as always. Is that right? Dad says to tell us if you’ll stay to eat. K."
      },
      {
       "x": "Φωνητικό μήνυμα, σε κείμενο: «Αυτό είναι ένα ηχογραφημένο μήνυμα από την εταιρεία “Καλή Τροφή”. Από 1 έως 15 Φεβρουαρίου, οι τροφές για σκύλους και γάτες έχουν μεγάλες εκπτώσεις, ιδιαίτερα για κτηνιατρεία. Για παραγγελίες, πατήστε 1. Για να μιλήσετε με έναν εκπρόσωπο, πατήστε 0.»",
-      "en": "Voice message, as text: «This is a recorded message from the company “Good Food”. From 1 to 15 February, dog and cat food is heavily reduced, especially for vets' practices. For orders, press 1. To speak to an adviser, press 0.»"
+      "en": "Voice message, as text: «This is a recorded message from the company “Good Food”. From 1 to 15 February, dog and cat food is heavily reduced, especially for vets’ practices. For orders, press 1. To speak to an adviser, press 0.»"
      }
     ]
    ],
@@ -2386,11 +2386,11 @@
      "answer": 0
     },
     {
-     "q": "Why didn't Elpida tell Mrs Psaraki how much she owes?",
+     "q": "Why didn’t Elpida tell Mrs Psaraki how much she owes?",
      "options": [
-      "The doctor wasn't there.",
-      "The practice doesn't give prices on the phone.",
-      "She didn't know the price."
+      "The doctor wasn’t there.",
+      "The practice doesn’t give prices on the phone.",
+      "She didn’t know the price."
      ],
      "answer": 1
     },
@@ -2408,7 +2408,7 @@
      "options": [
       "He would think about it.",
       "He would take twenty sacks.",
-      "He didn't want it."
+      "He didn’t want it."
      ],
      "answer": 0
     },
@@ -2425,7 +2425,7 @@
      "q": "Why is Katerina surprised?",
      "options": [
       "Her grandfather asked when Ruth would come up again.",
-      "Ruth isn't coming in February.",
+      "Ruth isn’t coming in February.",
       "Her father wants Ruth to stay to eat."
      ],
      "answer": 0
@@ -2467,7 +2467,7 @@
      },
      {
       "x": "Στη μικρή μας πόλη, τα τελευταία πέντε χρόνια, πολλές οικογενειακές επιχειρήσεις πουλήθηκαν σε μεγάλες αλυσίδες: ένα φαρμακείο, ένα βιβλιοπωλείο, δύο φούρνοι, ακόμα και το παλιό κτηνιατρείο της πλατείας.",
-      "en": "In our small town, in the last five years, many family businesses have been sold to big chains: a pharmacy, a bookshop, two bakeries, even the old vet's practice on the square."
+      "en": "In our small town, in the last five years, many family businesses have been sold to big chains: a pharmacy, a bookshop, two bakeries, even the old vet’s practice on the square."
      },
      {
       "x": "Ρωτήσαμε τρεις ιδιοκτήτες τι τους υποσχέθηκαν οι αγοραστές και τι έγινε μετά.",
@@ -2477,7 +2477,7 @@
     [
      {
       "x": "Ο Θοδωρής Σταυράκης είχε το βιβλιοπωλείο του πατέρα του τριάντα χρόνια.",
-      "en": "Thodoris Stavrakis ran his father's bookshop for thirty years."
+      "en": "Thodoris Stavrakis ran his father’s bookshop for thirty years."
      },
      {
       "x": "Μας είπε ότι η αλυσίδα του πρόσφερε πολύ καλή τιμή και ότι του υποσχέθηκε πως θα κρατούσε το όνομα του μαγαζιού και τους δύο υπαλλήλους του.",
@@ -2489,7 +2489,7 @@
      },
      {
       "x": "«Ήμουν κουρασμένος και ήμουν βιαστικός», παραδέχεται. «Δεν ρώτησα τι θα γινόταν μετά.»",
-      "en": "«I was tired and I was in a hurry», he admits. «I didn't ask what would happen afterwards.»"
+      "en": "«I was tired and I was in a hurry», he admits. «I didn’t ask what would happen afterwards.»"
      }
     ],
     [
@@ -2499,7 +2499,7 @@
      },
      {
       "x": "Λέει ότι τα παιδιά της δεν ήθελαν να συνεχίσουν το φαρμακείο.",
-      "en": "She says that her children didn't want to carry on the pharmacy."
+      "en": "She says that her children didn’t want to carry on the pharmacy."
      },
      {
       "x": "Η ίδια έμεινε στο φαρμακείο υπεύθυνη, με σύμβαση πέντε χρόνων.",
@@ -2517,7 +2517,7 @@
     [
      {
       "x": "Ο Μανώλης Αρχοντάκης δεν πούλησε τον φούρνο του, αλλά η αλυσίδα τον πίεσε δύο χρόνια.",
-      "en": "Manolis Archontakis didn't sell his bakery, but the chain pressured him for two years."
+      "en": "Manolis Archontakis didn’t sell his bakery, but the chain pressured him for two years."
      },
      {
       "x": "«Μου έκαναν τρεις προσφορές, η μία μεγαλύτερη από την άλλη», λέει. «Την τρίτη φορά με προειδοποίησαν ότι θα άνοιγαν δικό τους φούρνο απέναντι.»",
@@ -2529,13 +2529,13 @@
      },
      {
       "x": "Ο Μανώλης λέει ότι δεν είναι συναισθηματικός, είναι πρακτικός: «Το κέρδος δεν είναι το μόνο που μετράει. Ένας φούρνος έχει αξία για τη γειτονιά.»",
-      "en": "Manolis says he isn't emotional, he's practical: «Profit isn't the only thing that counts. A bakery is worth something to the neighbourhood.»"
+      "en": "Manolis says he isn’t emotional, he’s practical: «Profit isn’t the only thing that counts. A bakery is worth something to the neighbourhood.»"
      }
     ],
     [
      {
       "x": "Και οι πελάτες; Δεν λένε όλοι το ίδιο.",
-      "en": "And the customers? They don't all say the same thing."
+      "en": "And the customers? They don’t all say the same thing."
      },
      {
       "x": "Στην πλατεία μια κυρία μας είπε ότι στο νέο φαρμακείο βρίσκει ό,τι χρειάζεται, και πιο φτηνά.",
@@ -2605,14 +2605,14 @@
     {
      "q": "What did the chain promise Thodoris?",
      "options": [
-      "to keep the shop's name and his two employees",
+      "to keep the shop’s name and his two employees",
       "to make him manager for five years",
       "to open on Saturdays"
      ],
      "answer": 0
     },
     {
-     "q": "What happened to Thodoris's employees?",
+     "q": "What happened to Thodoris’s employees?",
      "options": [
       "They became managers.",
       "The chain kept them for only a year.",
@@ -2625,14 +2625,14 @@
      "options": [
       "He wanted more money.",
       "He never liked the bookshop.",
-      "He didn't ask what would happen afterwards."
+      "He didn’t ask what would happen afterwards."
      ],
      "answer": 2
     },
     {
      "q": "Why did Vasiliki sell?",
      "options": [
-      "Her children didn't want to carry on the pharmacy.",
+      "Her children didn’t want to carry on the pharmacy.",
       "The chain pressured her for two years.",
       "She was losing money."
      ],
@@ -2648,7 +2648,7 @@
      "answer": 1
     },
     {
-     "q": "Who says profit isn't the only thing that counts?",
+     "q": "Who says profit isn’t the only thing that counts?",
      "options": [
       "Thodoris",
       "Vasiliki",
@@ -2683,7 +2683,7 @@
    "title": "Messages on the machine",
    "band": "B1",
    "kind": "messages",
-   "speakersNote": "four messages on the practice's answering machine on Wednesday, then the recorded line of a laboratory Ruth rings",
+   "speakersNote": "four messages on the practice’s answering machine on Wednesday, then the recorded line of a laboratory Ruth rings",
    "paras": [
     [
      {
@@ -2695,7 +2695,7 @@
     [
      {
       "x": "Καλημέρα σας, η Σταυρούλα είμαι, από το μανάβικο δίπλα.",
-      "en": "Good morning, it's Stavroula, from the greengrocer's next door.",
+      "en": "Good morning, it’s Stavroula, from the greengrocer’s next door.",
       "s": "Γειτόνισσα"
      },
      {
@@ -2705,7 +2705,7 @@
      },
      {
       "x": "Μπορώ να τον φέρω σήμερα στις έντεκα; Αν δεν σας βολεύει, πάρτε με στο μαγαζί. Ευχαριστώ!",
-      "en": "Can I bring him today at eleven? If that's not convenient, ring me at the shop. Thanks!",
+      "en": "Can I bring him today at eleven? If that’s not convenient, ring me at the shop. Thanks!",
       "s": "Γειτόνισσα"
      }
     ],
@@ -2719,22 +2719,22 @@
     [
      {
       "x": "Μπαμπά, πάλι εγώ. Δεν με πήρες, και το κινητό σου είναι πάλι κλειστό.",
-      "en": "Dad, me again. You didn't ring me, and your mobile is off again.",
+      "en": "Dad, me again. You didn’t ring me, and your mobile is off again.",
       "s": "Αριάδνη"
      },
      {
       "x": "Άκου. Ο αγοραστής θα έρθει το Πάσχα... Όχι, συγγνώμη, μπερδεύτηκα. Θα έρθει την εβδομάδα μετά το Πάσχα, την Τρίτη.",
-      "en": "Listen. The buyer will come at Easter... No, sorry, I got mixed up. He'll come the week after Easter, on the Tuesday.",
+      "en": "Listen. The buyer will come at Easter... No, sorry, I got mixed up. He’ll come the week after Easter, on the Tuesday.",
       "s": "Αριάδνη"
      },
      {
       "x": "Εγώ θα κατέβω το Πάσχα, όπως είπαμε.",
-      "en": "I'll come down at Easter, as we said.",
+      "en": "I’ll come down at Easter, as we said.",
       "s": "Αριάδνη"
      },
      {
       "x": "Α, και πες στην κυρία Κάμπελ ότι πήρα το μήνυμά της. Θα τα πούμε όταν έρθω.",
-      "en": "Oh, and tell Ms Campbell I got her message. We'll talk when I come.",
+      "en": "Oh, and tell Ms Campbell I got her message. We’ll talk when I come.",
       "s": "Αριάδνη"
      }
     ],
@@ -2748,17 +2748,17 @@
     [
      {
       "x": "Καλημέρα σας, σας τηλεφωνώ από το εργαστήριο στην Αθήνα.",
-      "en": "Good morning, I'm ringing from the laboratory in Athens.",
+      "en": "Good morning, I’m ringing from the laboratory in Athens.",
       "s": "Υπάλληλος"
      },
      {
       "x": "Οι εξετάσεις για το άλογο του κυρίου Φραγκιαδάκη είναι έτοιμες.",
-      "en": "The tests for Mr Frangiadakis's horse are ready.",
+      "en": "The tests for Mr Frangiadakis’s horse are ready.",
       "s": "Υπάλληλος"
      },
      {
       "x": "Θα σας στείλουμε τα αποτελέσματα σήμερα το απόγευμα. Για οποιαδήποτε διευκρίνιση, μπορείτε να μας καλέσετε. Καλή σας μέρα.",
-      "en": "We'll send you the results this afternoon. For any clarification, you can call us. Have a good day.",
+      "en": "We’ll send you the results this afternoon. For any clarification, you can call us. Have a good day.",
       "s": "Υπάλληλος"
      }
     ],
@@ -2772,17 +2772,17 @@
     [
      {
       "x": "Καλημέρα σας. Ο Μιχάλης Σηφάκης είμαι, από την Αγριλιά. Θέλω να μιλήσω με τη γιατρό, τη Ρουθ.",
-      "en": "Good morning. It's Michalis Sifakis, from Agrilia. I'd like to speak to the doctor, Ruth.",
+      "en": "Good morning. It’s Michalis Sifakis, from Agrilia. I’d like to speak to the doctor, Ruth.",
       "s": "Μιχάλης"
      },
      {
       "x": "Η Κατερίνα είπε ότι θα ανέβετε την πρώτη Κυριακή του Φεβρουαρίου.",
-      "en": "Katerina said that you'll come up on the first Sunday in February.",
+      "en": "Katerina said that you’ll come up on the first Sunday in February.",
       "s": "Μιχάλης"
      },
      {
       "x": "Ο δρόμος είναι ανοιχτός, αλλά φέρτε αλυσίδες. Μετά θα σας περιμένουμε για φαγητό. Πάρτε με στο κινητό όταν μπορείτε.",
-      "en": "The road is open, but bring chains. Afterwards we'll expect you to eat with us. Ring me on my mobile when you can.",
+      "en": "The road is open, but bring chains. Afterwards we’ll expect you to eat with us. Ring me on my mobile when you can.",
       "s": "Μιχάλης"
      }
     ],
@@ -2814,7 +2814,7 @@
    "gloss": [
     {
      "x": "το μανάβικο",
-     "en": "greengrocer's"
+     "en": "greengrocer’s"
     },
     {
      "x": "ο γάτος",
@@ -2834,7 +2834,7 @@
     },
     {
      "x": "Θα τα πούμε.",
-     "en": "We'll talk."
+     "en": "We’ll talk."
     },
     {
      "x": "το εργαστήριο",
@@ -2994,23 +2994,23 @@
     },
     {
      "x": "Οι πωλήσεις έπεσαν, αλλά η πώληση δεν έγινε ακόμα.",
-     "en": "Sales have fallen, but the sale hasn't happened yet."
+     "en": "Sales have fallen, but the sale hasn’t happened yet."
     },
     {
      "x": "Το κέρδος ήταν μικρό και τα κέρδη της αλυσίδας μεγάλα.",
-     "en": "The profit was small and the chain's profits big."
+     "en": "The profit was small and the chain’s profits big."
     },
     {
      "x": "Η ζημία της επιχείρησης μεγαλώνει κάθε χρόνο.",
-     "en": "The firm's loss grows every year."
+     "en": "The firm’s loss grows every year."
     },
     {
      "x": "Ο γιατρός παραδέχτηκε ότι δεν ρώτησε για τα χωριά.",
-     "en": "The doctor admitted that he didn't ask about the villages."
+     "en": "The doctor admitted that he didn’t ask about the villages."
     },
     {
      "x": "Η Ρουθ άφησε ένα μήνυμα στον τηλεφωνητή της Αριάδνης.",
-     "en": "Ruth left a message on Ariadni's voicemail."
+     "en": "Ruth left a message on Ariadni’s voicemail."
     }
    ]
   }
@@ -3018,11 +3018,11 @@
  "translate": [
   {
    "id": "b1-09-tr1",
-   "title": "Ruth's message to Ariadni",
+   "title": "Ruth’s message to Ariadni",
    "intro": "The message Ruth finally left (εσείς). The staff is το προσωπικό; anything is οτιδήποτε.",
    "lines": [
     {
-     "en": "Good evening, Mrs Vardaki. I'm Ruth Campbell, the new vet at your father's practice.",
+     "en": "Good evening, Mrs Vardaki. I’m Ruth Campbell, the new vet at your father’s practice.",
      "x": "Καλησπέρα σας, κυρία Βαρδάκη. Είμαι η Ρουθ Κάμπελ, η νέα κτηνίατρος στο κτηνιατρείο του πατέρα σας.",
      "alts": [
       "Καλησπέρα σας, κυρία Βαρδάκη. Είμαι η Ρουθ Κάμπελ, η καινούργια κτηνίατρος στο κτηνιατρείο του πατέρα σας.",
@@ -3032,7 +3032,7 @@
      ]
     },
     {
-     "en": "This morning I heard your message on the practice's answering machine.",
+     "en": "This morning I heard your message on the practice’s answering machine.",
      "x": "Σήμερα το πρωί άκουσα το μήνυμά σας στον τηλεφωνητή του κτηνιατρείου.",
      "alts": [
       "Το πρωί άκουσα το μήνυμά σας στον τηλεφωνητή του κτηνιατρείου.",
@@ -3041,7 +3041,7 @@
      ]
     },
     {
-     "en": "I'm ringing because I'd like to ask you something about the sale.",
+     "en": "I’m ringing because I’d like to ask you something about the sale.",
      "x": "Σας τηλεφωνώ γιατί θα ήθελα να σας ρωτήσω κάτι για την πώληση.",
      "alts": [
       "Σας τηλεφωνώ επειδή θα ήθελα να σας ρωτήσω κάτι για την πώληση.",
@@ -3082,7 +3082,7 @@
      ]
     },
     {
-     "en": "I'd like to show you the mountain, before anyone decides anything.",
+     "en": "I’d like to show you the mountain, before anyone decides anything.",
      "x": "Θα ήθελα να σας δείξω το βουνό, πριν αποφασίσει κανείς οτιδήποτε.",
      "alts": [
       "Θα ήθελα να σας δείξω το βουνό πριν αποφασίσει κανείς οτιδήποτε.",
@@ -3142,7 +3142,7 @@
     },
     {
      "x": "Του είπα να ρωτήσει τον γιατρό. Δεν ξαναπήρε.",
-     "en": "I told him to ask the doctor. He didn't ring again.",
+     "en": "I told him to ask the doctor. He didn’t ring again.",
      "s": "Ελπίδα"
     }
    ]
@@ -3177,7 +3177,7 @@
     {
      "npc": "Παρακαλούμε περιμένετε στη γραμμή. ... Καλημέρα σας, ονομάζομαι Δήμητρα. Πώς μπορώ να σας εξυπηρετήσω;",
      "npcEn": "Please hold. ... Good morning, my name is Dimitra. How can I help you?",
-     "intent": "Say good morning, give your name, and say you're ringing about your January bill.",
+     "intent": "Say good morning, give your name, and say you’re ringing about your January bill.",
      "accept": [
       "Καλημέρα σας. Είμαι η Άννα Πάρκερ. Σας τηλεφωνώ για τον λογαριασμό του Ιανουαρίου.",
       "Καλημέρα. Λέγομαι Τζον Σμιθ και σας παίρνω για τον λογαριασμό του Ιανουαρίου.",
@@ -3211,7 +3211,7 @@
     },
     {
      "npc": "Μάλιστα. Μου λέτε τον αριθμό του λογαριασμού, παρακαλώ; Είναι πάνω δεξιά.",
-     "npcEn": "Certainly. Could you tell me the account number, please? It's at the top on the right.",
+     "npcEn": "Certainly. Could you tell me the account number, please? It’s at the top on the right.",
      "intent": "Give the number on your bill, 45 21 87, in pairs.",
      "accept": [
       "Ναι, είναι 45 21 87.",
@@ -3231,7 +3231,7 @@
     },
     {
      "npc": "Ευχαριστώ. Ποιο είναι το πρόβλημα με τον λογαριασμό;",
-     "npcEn": "Thank you. What's the problem with the bill?",
+     "npcEn": "Thank you. What’s the problem with the bill?",
      "intent": "Explain that the bill is 300 euros, but you usually pay about 80. Ask why.",
      "accept": [
       "Ο λογαριασμός είναι 300 ευρώ, αλλά συνήθως πληρώνω περίπου 80. Γιατί;",
@@ -3269,7 +3269,7 @@
     {
      "npc": "Καταλαβαίνω. Πρέπει να το ελέγξω με το λογιστήριο. Μπορείτε να περιμένετε λίγο στη γραμμή;",
      "npcEn": "I understand. I need to check it with the accounts department. Can you hold for a moment?",
-     "intent": "Say yes, you'll wait, but not long, because you're at work.",
+     "intent": "Say yes, you’ll wait, but not long, because you’re at work.",
      "accept": [
       "Ναι, θα περιμένω, αλλά όχι πολύ, γιατί είμαι στη δουλειά.",
       "Εντάξει, περιμένω. Αλλά είμαι στη δουλειά και δεν έχω πολύ χρόνο.",
@@ -3298,8 +3298,8 @@
     },
     {
      "npc": "Λυπάμαι, το λογιστήριο δεν απαντάει. Θα σας πάρω εγώ τηλέφωνο, μέχρι αύριο το μεσημέρι. Σας βολεύει;",
-     "npcEn": "I'm sorry, the accounts department isn't answering. I'll ring you myself, by midday tomorrow. Is that all right for you?",
-     "intent": "Say that's fine, and ask her to ring your mobile, not the landline.",
+     "npcEn": "I’m sorry, the accounts department isn’t answering. I’ll ring you myself, by midday tomorrow. Is that all right for you?",
+     "intent": "Say that’s fine, and ask her to ring your mobile, not the landline.",
      "accept": [
       "Ναι, με βολεύει. Πάρτε με στο κινητό, όχι στο σταθερό, παρακαλώ.",
       "Εντάξει. Θα μπορούσατε να με πάρετε στο κινητό και όχι στο σταθερό;",
@@ -3333,7 +3333,7 @@
     },
     {
      "npc": "Βεβαίως. Θα σας πάρω στο κινητό που έχουμε στον λογαριασμό σας.",
-     "npcEn": "Of course. I'll ring you on the mobile number we have on your account.",
+     "npcEn": "Of course. I’ll ring you on the mobile number we have on your account.",
      "intent": "Thank her and ask her to tell you her name again.",
      "accept": [
       "Ευχαριστώ. Μου λέτε ξανά το όνομά σας;",
@@ -3362,7 +3362,7 @@
     },
     {
      "npc": "Δήμητρα, από την εξυπηρέτηση πελατών. Σας υπόσχομαι ότι θα σας πάρω αύριο. Καλή σας μέρα.",
-     "npcEn": "Dimitra, from customer service. I promise you I'll ring you tomorrow. Have a good day.",
+     "npcEn": "Dimitra, from customer service. I promise you I’ll ring you tomorrow. Have a good day.",
      "intent": "Thank her and say goodbye (polite).",
      "accept": [
       "Σας ευχαριστώ πολύ. Καλή σας μέρα!",
@@ -3404,7 +3404,7 @@
   {
    "id": "b1-09-k1",
    "title": "Messages and promises",
-   "brief": "The examiner asks about you in εσείς: answer the first three questions in two or three sentences each. Then describe the photo in about fifteen sentences: say how each person feels and why. Then the role card, both sides. Last, tell this part of the story and say what you would have said in Ruth's message.",
+   "brief": "The examiner asks about you in εσείς: answer the first three questions in two or three sentences each. Then describe the photo in about fifteen sentences: say how each person feels and why. Then the role card, both sides. Last, tell this part of the story and say what you would have said in Ruth’s message.",
    "prompts": [
     {
      "x": "Τι κάνετε όταν ακούτε τηλεφωνητή;",
@@ -3421,13 +3421,13 @@
       },
       {
        "x": "Δεν μου αρέσει να μιλάω σε μια μηχανή.",
-       "en": "I don't like talking to a machine."
+       "en": "I don’t like talking to a machine."
       }
      ],
      "model2": [
       {
        "x": "Αφήνω ένα σύντομο μήνυμα: ποιος είμαι, γιατί τηλεφωνώ και πού μπορούν να με βρουν.",
-       "en": "I leave a short message: who I am, why I'm ringing and where they can find me."
+       "en": "I leave a short message: who I am, why I’m ringing and where they can find me."
       }
      ]
     },
@@ -3484,7 +3484,7 @@
      "model": [
       {
        "x": "Η φωτογραφία δείχνει ένα μικρό γραφείο, ίσως σε ένα ιατρείο ή σε ένα κτηνιατρείο.",
-       "en": "The photo shows a small office, perhaps at a doctor's or a vet's."
+       "en": "The photo shows a small office, perhaps at a doctor’s or a vet’s."
       },
       {
        "x": "Πάνω στο γραφείο υπάρχει ένας παλιός τηλεφωνητής και πολλά χαρτιά.",
@@ -3496,7 +3496,7 @@
       },
       {
        "x": "Κρατάει ένα μολύβι, αλλά δεν γράφει.",
-       "en": "She's holding a pencil, but she isn't writing."
+       "en": "She’s holding a pencil, but she isn’t writing."
       },
       {
        "x": "Φαίνεται ανήσυχη, γιατί ίσως το μήνυμα φέρνει άσχημα νέα.",
@@ -3508,11 +3508,11 @@
       },
       {
        "x": "Δεν βλέπουμε καλά το πρόσωπό του, αλλά φαίνεται κουρασμένος και λυπημένος.",
-       "en": "We can't see his face well, but he looks tired and sad."
+       "en": "We can’t see his face well, but he looks tired and sad."
       },
       {
        "x": "Ίσως το μήνυμα είναι γι' αυτόν, και δεν θέλει να το ακούσει.",
-       "en": "Perhaps the message is for him, and he doesn't want to hear it."
+       "en": "Perhaps the message is for him, and he doesn’t want to hear it."
       },
       {
        "x": "Πίσω τους μια νοσηλεύτρια κρατάει έναν καφέ.",
@@ -3520,7 +3520,7 @@
       },
       {
        "x": "Κοιτάζει τον κύριο, και νομίζω ότι είναι λίγο θυμωμένη.",
-       "en": "She's looking at the man, and I think she's a little angry."
+       "en": "She’s looking at the man, and I think she’s a little angry."
       },
       {
        "x": "Ίσως ξέρει από πριν τι λέει το μήνυμα.",
@@ -3532,7 +3532,7 @@
       },
       {
        "x": "Έξω φαίνεται ότι βρέχει, και το φως στο γραφείο είναι γκρίζο.",
-       "en": "Outside it looks as if it's raining, and the light in the office is grey."
+       "en": "Outside it looks as if it’s raining, and the light in the office is grey."
       },
       {
        "x": "Πιστεύω ότι η γυναίκα θα πρέπει να πάρει μια απόφαση.",
@@ -3540,13 +3540,13 @@
       },
       {
        "x": "Νομίζω ότι όλοι περιμένουν κάποιον να μιλήσει πρώτος.",
-       "en": "I think they're all waiting for someone to speak first."
+       "en": "I think they’re all waiting for someone to speak first."
       }
      ]
     },
     {
      "role": "ask",
-     "en": "Role card, A: a friend told you she would come to your party and didn't. Tell her what she said and how you felt (friend).",
+     "en": "Role card, A: a friend told you she would come to your party and didn’t. Tell her what she said and how you felt (friend).",
      "hints": [
       "Μου είπες ότι θα ...",
       "Σε περίμενα ...",
@@ -3564,7 +3564,7 @@
       },
       {
        "x": "Σε περίμενα όλο το βράδυ και σε πήρα τηλέφωνο τρεις φορές, αλλά δεν το σήκωσες.",
-       "en": "I waited for you all evening and rang you three times, but you didn't answer."
+       "en": "I waited for you all evening and rang you three times, but you didn’t answer."
       },
       {
        "x": "Στενοχωρήθηκα πολύ.",
@@ -3574,7 +3574,7 @@
     },
     {
      "x": "Μου είπες ότι θα έρθεις στο πάρτι μου. Σε περίμενα όλο το βράδυ.",
-     "en": "Now you're B, the friend. A says: You told me you would come to my party. I waited for you all evening. Explain what happened, say sorry, and offer another way to make up for it.",
+     "en": "Now you’re B, the friend. A says: You told me you would come to my party. I waited for you all evening. Explain what happened, say sorry, and offer another way to make up for it.",
      "hints": [
       "Έχεις δίκιο, συγγνώμη ...",
       "Εκείνο το βράδυ ...",
@@ -3584,7 +3584,7 @@
      "model": [
       {
        "x": "Έχεις δίκιο, και σου ζητάω συγγνώμη.",
-       "en": "You're right, and I'm sorry."
+       "en": "You’re right, and I’m sorry."
       },
       {
        "x": "Εκείνο το βράδυ η μητέρα μου ήταν άρρωστη και πήγα στο νοσοκομείο μαζί της.",
@@ -3592,17 +3592,17 @@
       },
       {
        "x": "Το κινητό μου ήταν στο αυτοκίνητο, γι' αυτό δεν άκουσα τις κλήσεις σου.",
-       "en": "My mobile was in the car, so I didn't hear your calls."
+       "en": "My mobile was in the car, so I didn’t hear your calls."
       },
       {
        "x": "Τι λες να σε καλέσω εγώ για φαγητό το Σάββατο; Θα φέρω και το γλυκό!",
-       "en": "How about I invite you to dinner on Saturday? I'll bring the dessert too!"
+       "en": "How about I invite you to dinner on Saturday? I’ll bring the dessert too!"
       }
      ]
     },
     {
      "x": "Πείτε μας τι έγινε σε αυτό το κομμάτι της ιστορίας. Τι θα λέγατε εσείς στο μήνυμα της Ρουθ;",
-     "en": "Tell us what happened in this part of the story. What would you have said in Ruth's message? (θα λέγατε: would you say)",
+     "en": "Tell us what happened in this part of the story. What would you have said in Ruth’s message? (θα λέγατε: would you say)",
      "hints": [
       "Τη Δευτέρα η Ρουθ βρήκε ...",
       "Η Αριάδνη είπε ότι ...",
@@ -3613,11 +3613,11 @@
      "model": [
       {
        "x": "Τη Δευτέρα η Ρουθ βρήκε τρία μηνύματα στον τηλεφωνητή του κτηνιατρείου.",
-       "en": "On Monday Ruth found three messages on the practice's answering machine."
+       "en": "On Monday Ruth found three messages on the practice’s answering machine."
       },
       {
        "x": "Το τρίτο ήταν από την Αριάδνη, την κόρη του γιατρού.",
-       "en": "The third was from Ariadni, the doctor's daughter."
+       "en": "The third was from Ariadni, the doctor’s daughter."
       },
       {
        "x": "Είπε ότι ένας αγοραστής από μια αλυσίδα θα ερχόταν το Πάσχα να δει το κτηνιατρείο.",
@@ -3625,11 +3625,11 @@
       },
       {
        "x": "Ο γιατρός είπε ότι δεν συμφώνησε σε τίποτα, μόνο ότι θα το σκεφτεί.",
-       "en": "The doctor said he hadn't agreed to anything, only that he would think about it."
+       "en": "The doctor said he hadn’t agreed to anything, only that he would think about it."
       },
       {
        "x": "Η αλυσίδα υποσχέθηκε να κρατήσει το προσωπικό, αλλά ο γιατρός παραδέχτηκε ότι δεν ρώτησε για τα χωριά.",
-       "en": "The chain promised to keep the staff, but the doctor admitted he hadn't asked about the villages."
+       "en": "The chain promised to keep the staff, but the doctor admitted he hadn’t asked about the villages."
       },
       {
        "x": "Το βράδυ η Ρουθ πήρε την Αριάδνη τηλέφωνο και της άφησε ένα μήνυμα.",
@@ -3739,7 +3739,7 @@
   {
    "id": "b1-09-w2",
    "title": "A call that never came",
-   "prompt": "Exam task B. Write a formal email of about 150 words (εσείς) to a company that promised to ring you back and didn't. Say what the problem was, when you rang and what they told you, what happened then, and what you ask now. Write in Greek.",
+   "prompt": "Exam task B. Write a formal email of about 150 words (εσείς) to a company that promised to ring you back and didn’t. Say what the problem was, when you rang and what they told you, what happened then, and what you ask now. Write in Greek.",
    "minWords": 130,
    "maxWords": 190,
    "plan": [
@@ -3900,13 +3900,13 @@
    "lesson": "b1-09-l1",
    "q": "Μπορείτε να ___ την ερώτηση; Δεν την άκουσα καλά. (επαναλαμβάνω)",
    "x": "επαναλάβετε",
-   "en": "Can you repeat the question? I didn't hear it well.",
+   "en": "Can you repeat the question? I didn’t hear it well.",
    "why": "After να, one act: επαναλάβετε."
   },
   {
    "kind": "choose",
    "lesson": "b1-09-l2",
-   "q": "A friend says something you don't understand. What do you ask?",
+   "q": "A friend says something you don’t understand. What do you ask?",
    "options": [
     "Τι σημαίνεις;",
     "Τι εννοείς;",
@@ -3920,7 +3920,7 @@
    "lesson": "b1-09-l2",
    "q": "Το ___ της επιχείρησης ήταν μικρό φέτος. (profit)",
    "x": "κέρδος",
-   "en": "The firm's profit was small this year."
+   "en": "The firm’s profit was small this year."
   },
   {
    "kind": "choose",
@@ -3974,12 +3974,12 @@
    "lesson": "b1-09-l2",
    "q": "Μην είσαι ___. Διάβασε καλά τη σύμβαση πριν υπογράψεις. (hasty, to a man)",
    "x": "βιαστικός",
-   "en": "Don't be hasty. Read the contract carefully before you sign."
+   "en": "Don’t be hasty. Read the contract carefully before you sign."
   },
   {
    "kind": "choose",
    "lesson": "b1-09-l3",
-   "q": "You rang a friend and she didn't answer. Later you say:",
+   "q": "You rang a friend and she didn’t answer. Later you say:",
    "options": [
     "Σε πήρα τηλέφωνο, αλλά δεν το σήκωσες.",
     "Σε πήρα τηλέφωνο, αλλά δεν το έκλεισες.",
@@ -3998,7 +3998,7 @@
   {
    "kind": "type",
    "lesson": "b1-09-l3",
-   "en": "I'm driving now. I'll ring you back. (friend)",
+   "en": "I’m driving now. I’ll ring you back. (friend)",
    "x": "Τώρα οδηγώ. Θα σε ξαναπάρω.",
    "alts": [
     "Οδηγώ τώρα. Θα σε ξαναπάρω.",
@@ -4015,7 +4015,7 @@
    "alts": [
     "Θα σε πάρω τηλέφωνο το απόγευμα."
    ],
-   "en": "I'll ring you in the afternoon.",
+   "en": "I’ll ring you in the afternoon.",
    "why": "τηλεφωνώ σε κάποιον: θα σου τηλεφωνήσω."
   },
   {
@@ -4036,7 +4036,7 @@
    "lesson": "b1-09-l3",
    "q": "Έχω πέντε ___ κλήσεις από τη μητέρα μου! (missed)",
    "x": "αναπάντητες",
-   "en": "I've got five missed calls from my mother!"
+   "en": "I’ve got five missed calls from my mother!"
   },
   {
    "kind": "order",

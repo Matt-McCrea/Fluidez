@@ -14,8 +14,8 @@
   {
    "id": "a1-02-l1",
    "title": "Letters 2",
-   "canDo": "read and type all 24 letters and the letter pairs αι, ει, οι, ου",
-   "intro": "The other eleven letters, the final form ς, and four pairs of letters that each say one sound: αι, ει, οι, ου.",
+   "canDo": "read and type all 24 letters and the letter pairs αι, ει, οι, ου, αυ and ευ",
+   "intro": "The other eleven letters, the final form ς, four pairs of letters that each say one sound (αι, ει, οι, ου), and αυ and ευ.",
    "words": [
     {
      "x": "το γάλα",
@@ -227,6 +227,34 @@
     },
     {
      "t": "h",
+     "text": "αυ and ευ"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Pair",
+      "Sound",
+      "Example"
+     ],
+     "targetCols": [
+      0,
+      2
+     ],
+     "rows": [
+      [
+       "αυ",
+       "av; af before θ κ ξ π σ τ φ χ ψ",
+       "αυγό (avghó), egg; αυτό (aftó), this"
+      ],
+      [
+       "ευ",
+       "ev; ef before θ κ ξ π σ τ φ χ ψ",
+       "ευρώ (evró), euro; ευχαριστώ (efkharistó)"
+      ]
+     ]
+    },
+    {
+     "t": "h",
      "text": "Typing"
     },
     {
@@ -265,13 +293,14 @@
     },
     {
      "t": "note",
-     "html": "<b>Watch out</b><br><i>έιναι</i>: <i>είναι</i>.<br><i>φίλοσ</i>: <i>φίλος</i>.<br><i>μιά</i>: <i>μια</i>."
+     "html": "<b>Watch out</b><br><i>έιναι</i> (éine) is wrong: <i>είναι</i> (íne).<br><i>φίλοσ</i> is wrong: <i>φίλος</i> (fílos).<br><i>μιά</i> (myá) is wrong: <i>μια</i> (mya).<br><i>αυτό</i> said owtó is wrong: aftó."
     }
    ],
    "rules": [
     "δ is the th of this, θ the th of thin. γ is a soft gh, and y before an e or ee sound.",
     "ee is spelt ι, η, υ, ει or οι; e is ε or αι. Learn the spelling with the word.",
-    "σ is written ς at the end of a word. The accent on a pair goes on its second letter: είναι."
+    "σ is written ς at the end of a word. The accent on a pair goes on its second letter: είναι.",
+    "αυ, ευ: av, ev before a vowel or β γ δ ζ λ μ ν ρ; af, ef before the other consonants."
    ],
    "sets": [
     {
@@ -358,6 +387,26 @@
        ],
        "answer": 2,
        "why": "Before μ, σ says z: kózmos."
+      },
+      {
+       "q": "Which sound does αυ make in αυτό?",
+       "options": [
+        "av",
+        "ow",
+        "af"
+       ],
+       "answer": 2,
+       "why": "Before τ, αυ is af: aftó."
+      },
+      {
+       "q": "Which sound does ευ make in ευρώ?",
+       "options": [
+        "ev",
+        "ef",
+        "you"
+       ],
+       "answer": 0,
+       "why": "Before ρ, ευ is ev: evró."
       }
      ]
     },
@@ -375,7 +424,7 @@
         "sea"
        ],
        "answer": 1,
-       "why": "ψωμί (psomí) is bread.",
+       "why": "ψωμί (psomí) means bread.",
        "tr": "psomí"
       },
       {
@@ -387,7 +436,7 @@
         "street"
        ],
        "answer": 0,
-       "why": "θάλασσα (thálasa) is sea.",
+       "why": "θάλασσα (thálasa) means sea.",
        "tr": "thálasa"
       },
       {
@@ -399,7 +448,7 @@
         "child"
        ],
        "answer": 2,
-       "why": "παιδί (pedhí) is child.",
+       "why": "παιδί (pedhí) means child.",
        "tr": "pedhí"
       },
       {
@@ -411,7 +460,7 @@
         "hour"
        ],
        "answer": 1,
-       "why": "ξέρω (kséro) is I know.",
+       "why": "ξέρω (kséro) means I know.",
        "tr": "kséro"
       },
       {
@@ -423,7 +472,7 @@
         "after"
        ],
        "answer": 0,
-       "why": "τώρα (tóra) is now.",
+       "why": "τώρα (tóra) means now.",
        "tr": "tóra"
       },
       {
@@ -435,7 +484,7 @@
         "woman"
        ],
        "answer": 2,
-       "why": "γυναίκα (yinéka) is woman or wife.",
+       "why": "γυναίκα (yinéka) means woman or wife.",
        "tr": "yinéka"
       }
      ]
@@ -508,6 +557,19 @@
         "η σοκολάτα"
        ],
        "tr": "sokoláta"
+      },
+      {
+       "en": "euro (evró)",
+       "x": "ευρώ",
+       "alts": [
+        "το ευρώ"
+       ],
+       "tr": "evró"
+      },
+      {
+       "en": "thank you (efkharistó)",
+       "x": "ευχαριστώ",
+       "tr": "efkharistó"
       }
      ]
     },
@@ -688,7 +750,7 @@
     },
     {
      "t": "p",
-     "html": "The word for the is <b>ο</b> (o) with a masculine noun, <b>η</b> (i) with a feminine one and <b>το</b> (to) with a neuter one. The gender belongs to the word, not to the thing: <b>ο χάρτης</b> (o khártis), the map, is masculine; <b>η κάρτα</b> (i kárta), the card, is feminine."
+     "html": "The is <b>ο</b> (o) with a masculine noun, <b>η</b> (i) with a feminine one, <b>το</b> (to) with a neuter one. The gender belongs to the word, not to the thing: <b>ο χάρτης</b> (o khártis), the map, is masculine; <b>η κάρτα</b> (i kárta), the card, is feminine."
     },
     {
      "t": "table",
@@ -750,7 +812,7 @@
     },
     {
      "t": "p",
-     "html": "Many words from other languages, such as <b>το ταξί</b> (to taksí) and <b>το μετρό</b> (to metró), are neuter and never change. A few nouns in -ος are feminine, such as <b>η είσοδος</b> (i ísodhos), the entrance, so learn every noun with its article."
+     "html": "Many words from other languages, such as <b>το ταξί</b> (to taksí) and <b>το μετρό</b> (to metró), are neuter and never change. Learn every noun with its article: a few in -ος are feminine, such as <b>η είσοδος</b> (i ísodhos), the entrance."
     },
     {
      "t": "h",
@@ -805,7 +867,7 @@
     },
     {
      "t": "p",
-     "html": "<b>ποιος</b> (pyos), <b>ποια</b> (pya), <b>ποιο</b> (pyo) take the gender of the noun they ask about: <b>Ποιος είναι ο περιπτεράς;</b> (Pyos íne o peripterás?) Who is the kiosk keeper? <b>τι</b> (ti), what, never changes."
+     "html": "<b>ποιος</b> (pyos), <b>ποια</b> (pya), <b>ποιο</b> (pyo) match the noun they ask about: <b>Ποιος είναι ο περιπτεράς;</b> (Pyos íne o peripterás?) Who is the kiosk keeper? <b>τι</b> (ti), what, never changes."
     },
     {
      "t": "h",
@@ -822,7 +884,7 @@
     },
     {
      "t": "p",
-     "html": "In January Greeks cut a <b>βασιλόπιτα</b> (vasilópita), a New Year cake with a coin inside, at home, at work and in clubs. Whoever finds the coin, <b>το φλουρί</b> (to flourí), is lucky all year."
+     "html": "In January Greeks cut a <b>βασιλόπιτα</b> (vasilópita), a New Year cake with a coin inside. Whoever finds the coin, <b>το φλουρί</b> (to flourí), is lucky all year."
     },
     {
      "t": "ex",
@@ -856,7 +918,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Watch out</b><br><i>ένα κάρτα</i>: <i>μια κάρτα</i>.<br><i>Ποιος είναι; Η Μαρίνα.</i>: <i>Ποια είναι; Η Μαρίνα.</i><br><i>η καφές</i>: <i>ο καφές</i>."
+     "html": "<b>Watch out</b><br><i>ένα κάρτα</i> (éna kárta) is wrong: <i>μια κάρτα</i> (mya kárta).<br><i>Ποιος είναι; Η Μαρίνα.</i> (Pyos íne? I Marína.) is wrong: <i>Ποια είναι; Η Μαρίνα.</i> (Pya íne? I Marína.)<br><i>η καφές</i> (i kafés) is wrong: <i>ο καφές</i> (o kafés)."
     }
    ],
    "rules": [
@@ -1195,7 +1257,7 @@
      "title": "About you",
      "items": [
       {
-       "prompt": "Ask for three things at a kiosk, each with ένας, μία or ένα, and say please.",
+       "prompt": "Ask for three things at a kiosk, each with ένας, μία (énas, mía) or ένα (éna), and say please.",
        "checks": [
         {
          "label": "a, one (ένας, μία, ένα)",
@@ -1220,7 +1282,7 @@
          "n": 5
         }
        ],
-       "model": "Μια εφημερίδα, ένα μπουκάλι νερό και ένα περιοδικό, παρακαλώ."
+       "model": "Μια εφημερίδα, ένα νερό και ένα περιοδικό, παρακαλώ."
       }
      ]
     }
@@ -1364,11 +1426,11 @@
     },
     {
      "t": "p",
-     "html": "The ending says who, so Greek leaves out I, you and he: <b>Έχω νερό.</b> (Ékho neró.) I have water. In a shop, ask with έχετε: <b>Έχετε νερό;</b> (Éhete neró?) Have you got water? To a friend: <b>Έχεις νερό;</b> (Éhis neró?)"
+     "html": "The ending says who, so Greek leaves out I, you and he: <b>Έχω νερό.</b> (Ékho neró.) I have water. In a shop: <b>Έχετε νερό;</b> (Éhete neró?) Have you got water? To a friend: <b>Έχεις νερό;</b> (Éhis neró?)"
     },
     {
      "t": "p",
-     "html": "A neuter noun, and a feminine one with μια, stay as they are after a verb: <b>Θέλω ένα νερό και μια εφημερίδα.</b> (Thélo éna neró ke mya efimerídha.) A masculine noun changes: ο καφές, but <b>Θέλω έναν καφέ.</b> (Thélo énan kafé.) <b>με</b> (me) means with: <b>ένας καφές με γάλα</b> (énas kafés me ghála), a coffee with milk."
+     "html": "A neuter noun, and a feminine one with μια (mya), stay as they are after a verb: <b>Θέλω ένα νερό και μια εφημερίδα.</b> (Thélo éna neró ke mya efimerídha.) A masculine noun changes: ο καφές (o kafés), but <b>Θέλω έναν καφέ.</b> (Thélo énan kafé.) <b>με</b> (me) means with: <b>ένας καφές με γάλα</b> (énas kafés me ghála), a coffee with milk."
     },
     {
      "t": "h",
@@ -1386,7 +1448,7 @@
     },
     {
      "t": "p",
-     "html": "<b>δεν</b> (dhen) goes just before the verb. <b>όχι</b> (óhi) is the answer no, or not before a single word: <b>Νερό, όχι γάλα.</b> (Neró, óhi ghála.)"
+     "html": "<b>δεν</b> (dhen) goes before the verb. <b>όχι</b> (óhi) is the answer no, or not before a single word: <b>Νερό, όχι γάλα.</b> (Neró, óhi ghála.)"
     },
     {
      "t": "h",
@@ -1486,11 +1548,11 @@
     },
     {
      "t": "p",
-     "html": "1, 3, 4, 13 and 14 change with the gender of the noun. <b>τρεις</b> (tris) and <b>τέσσερις</b> (téseris) go with masculine and feminine nouns, often people: <b>Είμαστε τρεις.</b> (Ímaste tris.) There are three of us. <b>τρία</b> (tría) and <b>τέσσερα</b> (tésera) go with neuter nouns: <b>τρία ευρώ</b> (tría evró)."
+     "html": "1, 3, 4, 13 and 14 change with gender. <b>τρεις</b> (tris) and <b>τέσσερις</b> (téseris) go with masculine and feminine nouns, often people: <b>Είμαστε τρεις.</b> (Ímaste tris.) There are three of us. <b>τρία</b> (tría) and <b>τέσσερα</b> (tésera) go with neuter nouns: <b>τρία ευρώ</b> (tría evró)."
     },
     {
      "t": "p",
-     "html": "<b>ευρώ</b> (evró) is neuter and never changes: ένα ευρώ, είκοσι ευρώ. After 2 and more, other nouns take their plural form: <b>δύο εισιτήρια</b> (dhío isitíria), two tickets; <b>τρεις σοκολάτες</b> (tris sokolátes), three chocolates."
+     "html": "<b>ευρώ</b> (evró) is neuter and never changes. After 2 and more, other nouns take their plural form: <b>δύο εισιτήρια</b> (dhío isitíria), two tickets; <b>τρεις σοκολάτες</b> (tris sokolátes), three chocolates."
     },
     {
      "t": "h",
@@ -1505,7 +1567,7 @@
     },
     {
      "t": "p",
-     "html": "Prices are written with a comma: 1,50 ευρώ. Spoken, 4,20 ευρώ is <b>τέσσερα και είκοσι</b> (tésera ke íkosi)."
+     "html": "Prices take a comma: 4,20 € is <b>τέσσερα και είκοσι</b> (tésera ke íkosi)."
     },
     {
      "t": "ex",
@@ -1534,7 +1596,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Watch out</b><br><i>τρεις ευρώ</i>: <i>τρία ευρώ</i>.<br><i>Όχι θέλω</i>: <i>Δεν θέλω</i>.<br><i>Θέλω ένας καφές</i>: <i>Θέλω έναν καφέ</i>."
+     "html": "<b>Watch out</b><br><i>τρεις ευρώ</i> (tris evró) is wrong: <i>τρία ευρώ</i> (tría evró).<br><i>Όχι θέλω</i> (Óhi thélo) is wrong: <i>Δεν θέλω</i> (Dhen thélo).<br><i>Θέλω ένας καφές</i> (Thélo énas kafés) is wrong: <i>Θέλω έναν καφέ</i> (Thélo énan kafé)."
     }
    ],
    "rules": [
@@ -2199,8 +2261,8 @@
     {
      "q": "How does Stelios want Daniel to talk to him?",
      "options": [
-      "with εσύ, as friends do",
-      "with εσείς",
+      "with εσύ (esí), as friends do",
+      "with εσείς (esís)",
       "in English"
      ],
      "answer": 0
@@ -2217,10 +2279,10 @@
     {
      "q": "What did Rena buy at the kiosk every morning? Answer in Greek.",
      "accept": [
+      "μια εφημερίδα και ένα νερό",
       "μια εφημερίδα και ένα μπουκάλι νερό",
       "μία εφημερίδα και ένα μπουκάλι νερό",
       "εφημερίδα και νερό",
-      "μια εφημερίδα και ένα νερό",
       "εφημερίδα και μπουκάλι νερό",
       "μια εφημερίδα και νερό",
       "εφημερίδα και ένα μπουκάλι νερό",
@@ -2872,7 +2934,7 @@
  "dictation": [
   {
    "id": "a1-02-d1",
-   "title": "Dictation: the new letters",
+   "title": "The new letters",
    "lines": [
     {
      "x": "Το ψωμί και το γάλα.",
@@ -3033,16 +3095,16 @@
      "tr": "Mésa éhi éna flourí."
     },
     {
-     "x": "Ποιος έχει το φλουρί; Ο Ντάνιελ, ο Άγγλος!",
-     "en": "Who has the coin? Daniel, the Englishman!",
+     "x": "Ποιος έχει το φλουρί; Ο καινούριος μας φίλος!",
+     "en": "Who has the coin? Our new friend!",
      "s": "Στέλιος",
-     "tr": "Pyos éhi to flourí? O Dányel, o Ánglos!"
+     "tr": "Pyos éhi to flourí? O kenoúryos mas fílos!"
     },
     {
-     "x": "Είναι από το Λιντς και είναι εικονογράφος.",
-     "en": "He’s from Leeds and he’s an illustrator.",
+     "x": "Μένει στο σπίτι της κυρίας Ρένας και είναι εικονογράφος.",
+     "en": "He lives in Mrs Rena’s home and he’s an illustrator.",
      "s": "Στέλιος",
-     "tr": "Íne apó to Linds ke íne ikonoghráfos."
+     "tr": "Méni sto spíti tis kirías Rénas ke íne ikonoghráfos."
     },
     {
      "x": "Φέτος είναι τυχερός.",
@@ -3075,7 +3137,7 @@
   {
    "id": "a1-02-sc1",
    "title": "At a kiosk",
-   "brief": "At a kiosk you want water, a newspaper and a ticket for the bus (το λεωφορείο). The kiosk keeper says εσύ to you, so answer with εσύ too.",
+   "brief": "At a kiosk you want water, a newspaper and a ticket for the bus (το λεωφορείο, to leoforío). The kiosk keeper says εσύ (esí) to you, so answer with εσύ (esí) too.",
    "turns": [
     {
      "npc": "Γεια σου! Τι θέλεις;",
@@ -3163,11 +3225,11 @@
     {
      "npc": "Εισιτήρια για το λεωφορείο δεν έχω, συγγνώμη.",
      "npcEn": "I haven’t got bus tickets, sorry.",
-     "intent": "Say OK and ask how much it is.",
+     "intent": "Say never mind and ask how much it is.",
      "accept": [
+      "Δεν πειράζει. Πόσο κάνει;",
       "Εντάξει. Πόσο κάνει;",
-      "Εντάξει, ευχαριστώ. Πόσο κάνει;",
-      "Δεν πειράζει. Πόσο κάνει;"
+      "Εντάξει, ευχαριστώ. Πόσο κάνει;"
      ],
      "require": [
       {
@@ -3530,7 +3592,7 @@
     "town"
    ],
    "answer": 1,
-   "why": "σπίτι (spíti) is house, home.",
+   "why": "σπίτι (spíti) means house, home.",
    "tr": "spíti"
   },
   {

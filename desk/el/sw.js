@@ -1,5 +1,5 @@
 /* Desk  service worker: html and scripts go network first so a new build shows at once, with the cache as the fallback when offline. Audio is never cached here (large, range requests). */
-var CACHE = 'desk-el-v1';
+var CACHE = 'desk-el-v3';
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k.indexOf('desk-el-') === 0 && k !== CACHE; }).map(function (k) { return caches.delete(k); })); }).then(function () { return self.clients.claim(); }));

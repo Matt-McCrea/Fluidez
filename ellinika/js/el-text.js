@@ -138,19 +138,30 @@
   }
   function soundKey(s) { return translit(s).toLowerCase().replace(/[^a-zï áéíóú]/g, ''); }
 
-  /* The note under a near or wrong answer, in plain English. '' when there is nothing to say. */
-  function note(input, answer, known) {
+  /* The note under a near or wrong answer, in plain English. '' when there is nothing to say.
+   * Every word whose accent is missing or misplaced is named, as it is written; a letter is never shown twice.
+   * shown: the word to show for the answer where it is part of a longer word (a gap inside μηχαν_ shows μηχανή). */
+  function andList(l) { return l.length > 1 ? l.slice(0, -1).join(', ') + ' and ' + l[l.length - 1] : l[0] || ''; }
+  function note(input, answer, known, shown) {
     if (check(input, answer, known) === 'good') return '';
     var t = key(input), a = key(answer), k = slip(input, answer, known), tw = words(t), aw = words(a), i;
     function diff() { for (i = 0; i < aw.length; i++) if (tw[i] !== aw[i]) return i; return 0; }
     if (k === 'tonos' || k === 'tonos-place') {
-      var w = words(normalize(answer))[diff()] || answer, acc = '';
-      for (i = 0; i < w.length; i++) if (info(w.charAt(i).toLowerCase()).t) acc += (acc ? ' and ' : '') + w.charAt(i);
-      return acc ? 'Right, but the accent goes on ' + acc + ': ' + w + '.' : 'Right, but ' + w + ' has no accent.';
+      var A = words(normalize(answer)), on = [], none = [];
+      for (i = 0; i < aw.length; i++) if (tw[i] !== aw[i]) { var w = A[i] || aw[i]; (hasMarks(w) ? on : none).push(w); }
+      var out = [];
+      if (on.length) out.push('the accent goes on ' + andList(on));
+      if (none.length) out.push(andList(none) + (none.length > 1 ? ' have' : ' has') + ' no accent');
+      if (!out.length) return '';
+      out = out.join('; '); return out.charAt(0).toUpperCase() + out.slice(1) + '.';
     }
-    if (k === 'diaeresis') return 'Right, but it needs the two dots: ' + words(normalize(answer))[diff()] + '.';
-    if (k === 'other-word') { var o = otherWord(t, a, known); return 'Careful: ' + o.typed + (GLOSS[o.typed] ? ' (' + GLOSS[o.typed] + ')' : '') + ' is another word. The accent makes the difference: ' + o.answer + (GLOSS[o.answer] ? ' (' + GLOSS[o.answer] + ')' : '') + '.'; }
-    if (k === 'homophone') { var j = diff(), h = HOMO[aw[j]]; return 'Same sound, but ' + tw[j] + ' is another word (' + h.en + '). This one is spelt ' + aw[j] + ' (' + h.self + ').'; }
+    if (k === 'diaeresis') return 'It needs the two dots: ' + words(normalize(answer))[diff()] + '.';
+    if (k === 'other-word') {
+      var o = otherWord(t, a, known), less = nfd(o.typed).replace(/[^́]/g, '').length < nfd(o.answer).replace(/[^́]/g, '').length;
+      var aw2 = words(normalize(answer))[aw.indexOf(o.answer)] || o.answer;
+      return 'Careful: ' + (less ? 'without the accent' : 'with the accent there') + ' this is ' + o.typed + (GLOSS[o.typed] ? ', “' + GLOSS[o.typed] + '”' : '') + '. Here ' + (less ? 'the accent goes on: ' : 'it is written: ') + (shown || aw2) + '.';
+    }
+    if (k === 'homophone') { var j = diff(), h = HOMO[aw[j]]; return 'Same sound, but ' + tw[j] + ' is another word, “' + h.en + '”. Here it is spelt ' + aw[j] + '.'; }
     if (k === 'sound') return 'Right sound, but it is spelt ' + normalize(answer) + '.';
     return '';
   }

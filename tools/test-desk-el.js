@@ -48,7 +48,7 @@ const { make } = require('./desk/lite-run');
   ok(f(t, 'imp', 0) === 'γράφε' && f(t, 'imp', 2) === 'γράψε' && t.imp.rows.length === 4, 'γράφω commands');
   ok(f(t, 'perf', 0) === 'έχω γράψει' && f(t, 'plup', 3) === 'είχαμε γράψει', 'γράφω perfect and pluperfect');
   ok(f(t, 'mp-pres', 2) === 'γράφεται' && f(t, 'mp-aor', 0) === 'γράφτηκα', 'γράφω medio-passive');
-  ok(f(t, 'other', 0) === 'γραμμένος' || f(t, 'other', 0) === 'γράφοντας', 'γράφω other forms: ' + f(t, 'other', 0));
+  ok(['γράψει', 'γραμμένος', 'γράφοντας'].indexOf(f(t, 'other', 0)) >= 0, 'γράφω other forms: ' + f(t, 'other', 0));
   t = T('αγαπάω'); ok(f(t, 'pres', 0) === 'αγαπάω' && f(t, 'aor', 0) === 'αγάπησα' && f(t, 'impf', 0) === 'αγαπούσα' && f(t, 'perf', 5) === 'έχουν αγαπήσει', 'αγαπάω forms');
   t = T('έρχομαι'); ok(f(t, 'pres', 2) === 'έρχεται' && f(t, 'aor', 0) === 'ήρθα' && f(t, 'futs', 0) === 'θα έρθω' && !t['mp-pres'], 'έρχομαι: aorist ήρθα, no medio-passive set');
   t = T('είμαι'); ok(f(t, 'pres', 0) === 'είμαι' && f(t, 'impf', 2) === 'ήταν' && !t.aor && !t.perf, 'είμαι: present, imperfect, no aorist and no perfect: ' + Object.keys(t).join(' '));

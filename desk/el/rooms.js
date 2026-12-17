@@ -9,22 +9,25 @@
   function esc(s) { return D.esc(String(s == null ? '' : s)); }
   function tx(x) { return '<span class="tx" lang="el-GR">' + esc(x) + '</span>'; }
   var LEVELS = [['', 'All levels'], ['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2']];
+  /* a room opens at the learner's own band: the furthest unit reached, A1 if none. All levels stays a choice */
+  function myLevel() { var b = D.myBand ? D.myBand() : 'A1'; return LEVELS.some(function (l) { return l[0] === b; }) ? b : 'A1'; }
   function byLevel(list, lv) { return lv ? list.filter(function (x) { return x.b === lv || (x.u && x.u.slice(0, 2).toUpperCase() === lv); }) : list; }
 
   /* a room of sets: a bar (kinds, level, new set) over a body that draws what deal() gives. mk(item, box) draws one card. */
   function setRoom(host, o) {
-    var tag = '', lv = '', set = [], bar = D.el('div', 'kit'), body = D.el('div');
+    var tag = '', lv = o.levels === false ? '' : myLevel(), set = [], bar = D.el('div', 'kit'), body = D.el('div');
     host.appendChild(bar); host.appendChild(body);
     if (o.tags) bar.appendChild(R.select('Show', o.tags, tag, function (v) { tag = v; deal(); }));
     if (o.levels !== false) bar.appendChild(R.select('Level', LEVELS, lv, function (v) { lv = v; deal(); }));
     bar.appendChild(D.btn('New set', 'btn', function () { deal(); }));
     function deal() {
       var L = byLevel(o.items.filter(function (x) { return !tag || o.tagOf(x) === tag; }), lv);
+      if (!L.length && lv) L = o.items.filter(function (x) { return !tag || o.tagOf(x) === tag; });   /* nothing at this level yet: every level */
       set = R.shuffle(L).slice(0, o.size || 6); draw(L.length);
     }
     function draw(n) {
       D.clear(body); var s = R.section(body, null, o.lead);
-      if (!set.length) { s.appendChild(D.el('p', 'muted', 'There is nothing of this kind yet. Try another kind or level.')); return; }
+      if (!set.length) { s.appendChild(D.el('p', 'muted', 'There is nothing of this kind here. Try another kind or level.')); return; }
       set.forEach(function (it) { var card = D.el('div', 'sortcard'); o.mk(it, card); s.appendChild(card); });
       s.appendChild(D.el('p', 'small muted', n + ' to choose from.'));
     }
@@ -38,7 +41,7 @@
       b.addEventListener('click', function () {
         if (done) return; done = true; var ok = x === o.answer; b.classList.add(ok ? 'good' : 'bad'); b.setAttribute('aria-pressed', 'true');
         [].forEach.call(opts.children, function (y) { if (y.textContent === o.answer) y.classList.add('good'); });
-        fb.className = 'fb ' + (ok ? 'good' : 'bad'); fb.textContent = (ok ? 'Right. ' : 'The answer is ' + o.answer + '. ') + (o.why || ''); if (o.done) o.done(ok);
+        fb.className = 'fb ' + (ok ? 'good' : 'bad'); fb.textContent = (ok ? 'Right. ' : 'Not quite. The answer is ' + o.answer + '. ') + (o.why || ''); if (o.done) o.done(ok);
       }); opts.appendChild(b);
     });
     card.appendChild(opts); card.appendChild(fb);
@@ -50,7 +53,8 @@
     function check() {
       var v = inp.value; if (!v.trim()) return; var g = D.grade(v, { x: o.x, alts: o.alts });
       if (g.ok) { done = true; fb.className = 'fb good'; fb.textContent = (g.near && g.note ? g.note : 'Right.') + ' ' + (o.why || ''); inp.className = 'field good'; }
-      else { fb.className = 'fb bad'; fb.textContent = (g.note ? g.note + ' ' : 'Not yet. ') + 'You can try again, or Show the answer.'; inp.className = 'field bad'; }
+      else if (g.near) { fb.className = 'fb near'; fb.textContent = D.dot('Almost. ' + (g.note || '')) + ' Type it again.'; inp.className = 'field near'; }
+      else { fb.className = 'fb bad'; fb.textContent = 'Not quite. ' + (g.note ? D.dot(g.note) + ' ' : '') + 'You can try again, or show the answer.'; inp.className = 'field bad'; }
     }
     inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') check(); });
     row.appendChild(D.btn('Check', 'btn primary', check));
@@ -82,7 +86,7 @@
     }
     function finish() {
       done = true; var ok = picked.every(function (p, k) { return p.i === k; }), right0 = it.c.join(' ');
-      fb.className = 'fb ' + (ok ? 'good' : 'bad'); fb.textContent = ok ? 'Right.' : 'The line is: ' + it.x;
+      fb.className = 'fb ' + (ok ? 'good' : 'bad'); fb.textContent = ok ? 'Right.' : 'Not quite. You put ' + picked.map(function (p) { return p.w; }).join(' ') + '. The line is: ' + it.x;
       if (!ok) { picked = pool.slice().sort(function (a, b) { return a.i - b.i; }); draw(); }
     }
     card.appendChild(D.el('p', 'tr', it.e)); card.appendChild(line); card.appendChild(chips);
@@ -99,7 +103,7 @@
   var TENSE_SKIP = { other: 1 };
   function verbs(host) {
     return R.ready().then(function () {
-      var V = (window.EL_VERBS || []).filter(function (v) { return v.pres && v.pres[0]; }).sort(function (a, b) { return a.r - b.r; }), mode = 'one', lv = '', cur = null, item = null;
+      var V = (window.EL_VERBS || []).filter(function (v) { return v.pres && v.pres[0]; }).sort(function (a, b) { return a.r - b.r; }), mode = 'one', lv = myLevel(), cur = null, item = null;
       var bar = D.el('div', 'kit'), body = D.el('div'); host.appendChild(bar); host.appendChild(body);
       bar.appendChild(R.seg([['one', 'One form at a time'], ['table', 'Fill a table']], mode, function (m) { mode = m; next(); }));
       bar.appendChild(R.select('Level', LEVELS, lv, function (v) { lv = v; next(); }));
@@ -144,7 +148,7 @@
   function fixRoom(host) {
     return load().then(function (d) {
       if (!d.fix.length) { host.appendChild(D.el('p', 'muted', 'No unit has a set of mistakes yet.')); return; }
-      setRoom(host, { items: d.fix, levels: true, lead: 'Each line has one mistake. Type the whole line as it should be. These come from the Back again sets of every unit, so more arrive as units are added.',
+      setRoom(host, { items: d.fix, levels: true, lead: 'Each line has one mistake. Type the whole line as it should be. The lines come from the units, which warn about these mistakes.',
         mk: function (x, card) {
           var q = D.html('p', 'big tx', esc(x.bad)); q.lang = 'el-GR'; card.appendChild(q); if (x.en) card.appendChild(D.el('p', 'tr', x.en));
           typeCard(card, { x: x.x, alts: x.alts, why: x.why, label: 'The line, corrected' });
@@ -172,12 +176,12 @@
   }
 
   D.rooms = [
-    { id: 'cases', title: 'Articles and cases', blurb: 'The article, the noun and the adjective in any case and number: whose, after σε, the plural, the stress that moves, calling someone.', kw: ['articles', 'cases', 'genitive', 'accusative', 'plural', 'agreement', 'gender', 'adjectives', 'comparison', 'declension'], pages: ['arthro', 'genos', 'aitiatiki', 'geniki', 'klitiki', 'plural', 'tonos', 'epitheta', 'sygkrisi'], render: arthro },
-    { id: 'aspect', title: 'Aspect', blurb: 'Continuous or simple: the stem after θα and να, in commands, and in the past.', kw: ['aspect', 'continuous', 'simple', 'perfective', 'imperfective', 'aorist', 'imperfect', 'future', 'subjunctive', 'imperative'], pages: ['fut', 'na', 'imp', 'opsi', 'aor', 'impf'], render: aspect },
-    { id: 'pronouns', title: 'Pronouns', blurb: 'Where the weak pronouns go: before the verb, two together, after a command.', kw: ['pronouns', 'weak pronouns', 'clitics', 'me', 'you', 'him', 'her', 'object pronouns', 'word order', 'μου σου'], pages: ['klitiki', 'ktitika', 'aresei'], render: pron },
-    { id: 'verbs', title: 'Verbs', blurb: 'Any form of any verb, typed, or a whole table to fill in.', kw: ['verbs', 'conjugation', 'conjugate', 'tenses', 'verb forms', 'drill', 'tables'], pages: ['pres', 'aor', 'impf', 'fut', 'imp', 'perf', 'pas-aor'], render: verbs },
-    { id: 'numbers', title: 'Numbers', blurb: 'A number with its noun in the right gender, the time, the date and the amounts.', kw: ['numbers', 'time', 'date', 'clock', 'prices', 'months', 'counting', 'one two three'], pages: ['arithmoi', 'ora'], render: numbers },
+    { id: 'cases', title: 'Articles and cases', blurb: 'The article, the noun and the adjective in any case and number: whose, after σε, the plural, the stress that moves, calling someone.', kw: ['articles', 'cases', 'genitive', 'accusative', 'plural', 'agreement', 'gender', 'adjectives', 'comparison', 'declension'], pages: ['arthro', 'genos', 'aitiatiki', 'genitive', 'klitiki', 'noun-groups', 'tonos', 'epitheta', 'sygkrisi'], render: arthro },
+    { id: 'aspect', title: 'Aspect', blurb: 'Continuous or simple: the stem after θα and να, in commands, and in the past.', kw: ['aspect', 'continuous', 'simple', 'perfective', 'imperfective', 'aorist', 'imperfect', 'future', 'subjunctive', 'imperative'], pages: ['aspect', 'future', 'na-subjunctive', 'imperative', 'aorist', 'imperfect'], render: aspect },
+    { id: 'pronouns', title: 'Pronouns', blurb: 'Where the weak pronouns go: before the verb, two together, after a command.', kw: ['pronouns', 'weak pronouns', 'clitics', 'me', 'you', 'him', 'her', 'object pronouns', 'word order', 'μου σου'], pages: ['weak-pronouns', 'dyo', 'imperative'], render: pron },
+    { id: 'verbs', title: 'Verbs', blurb: 'Any form of any verb, typed, or a whole table to fill in.', kw: ['verbs', 'conjugation', 'conjugate', 'tenses', 'verb forms', 'drill', 'tables'], pages: ['present', 'aorist', 'imperfect', 'future', 'imperative', 'perfect-tenses', 'passive-aorist'], render: verbs },
+    { id: 'numbers', title: 'Numbers', blurb: 'A number with its noun in the right gender, the time, the date and the amounts.', kw: ['numbers', 'time', 'date', 'clock', 'prices', 'months', 'counting', 'one two three'], pages: ['numbers', 'clock-dates'], render: numbers },
     { id: 'mistakes', title: 'Find the mistakes', blurb: 'A line with one mistake in it: correct it. The lines are the mistakes the units warn about.', kw: ['mistakes', 'errors', 'correct', 'fix', 'proofread', 'spot the error'], pages: [], render: fixRoom },
-    { id: 'sounds', title: 'Sounds and spelling', blurb: 'Hear a word, choose its spelling; hear a word, choose where the accent goes.', kw: ['sounds', 'spelling', 'accent', 'tonos', 'stress', 'listening', 'dictation', 'homophones', 'i sound'], pages: ['tonos'], render: sounds }
+    { id: 'sounds', title: 'Sounds and spelling', blurb: 'Hear a word, choose its spelling; hear a word, choose where the accent goes.', kw: ['sounds', 'spelling', 'accent', 'tonos', 'stress', 'listening', 'dictation', 'homophones', 'i sound'], pages: ['accent-mark', 'i-and-e', 'tonos'], render: sounds }
   ];
 })();

@@ -2,7 +2,7 @@
  "id": "b1-04",
  "band": "B1",
  "n": 4,
- "title": "I'd like to ask you",
+ "title": "I’d like to ask you",
  "names": [
   "Ρουθ",
   "Βαρδάκη",
@@ -202,7 +202,7 @@
       "<i>Θα ήθελα να ...</i>: I would like to ...",
       "<i>Θα μπορούσες να ...;</i> (friend), <i>Θα μπορούσατε να ...;</i> (polite): could you ...?",
       "<i>Θα προτιμούσα να ...</i>: I would prefer to ..., I would rather ...",
-      "<i>Θα σας πείραζε να ...;</i> or <i>Θα σας πείραζε αν ...;</i> + the second stem: would you mind if I ...?",
+      "<i>Θα σας πείραζε να ...;</i> or <i>Θα σας πείραζε αν ...;</i> + the dependent stem: would you mind if I ...?",
       "<i>Θα ήταν καλύτερα να ...</i>: it would be better to ...",
       "<i>Μου κάνετε μια χάρη;</i> or <i>Θα μου κάνετε μια χάρη;</i>: would you do me a favour?"
      ]
@@ -219,8 +219,8 @@
      "t": "list",
      "items": [
       "<i>Στη θέση σου θα ...</i> (friend), <i>Στη θέση σας θα ...</i> (polite): in your place I would ...",
-      "<i>Θα το έκανα, αλλά δεν έχω χρόνο.</i> I would do it, but I haven't got time.",
-      "<i>Θα ανέβαινα, αλλά δεν οδηγώ σε χωματόδρομο.</i> I would go up, but I don't drive on a dirt road.",
+      "<i>Θα το έκανα, αλλά δεν έχω χρόνο.</i> I would do it, but I haven’t got time.",
+      "<i>Θα ανέβαινα, αλλά δεν οδηγώ σε χωματόδρομο.</i> I would go up, but I don’t drive on a dirt road.",
       "<i>Θα έπρεπε να ανεβαίνει κάποιος στο χωριό.</i> Someone ought to go up to the village."
      ]
     },
@@ -233,11 +233,11 @@
      "items": [
       "<i>Ευχαρίστως.</i> Gladly.",
       "<i>Με μεγάλη χαρά.</i> With great pleasure.",
-      "<i>Λυπάμαι, δεν γίνεται.</i> I'm sorry, it can't be done.",
-      "<i>Δεν πειράζει.</i> Never mind, it doesn't matter.",
+      "<i>Λυπάμαι, δεν γίνεται.</i> I’m sorry, it can’t be done.",
+      "<i>Δεν πειράζει.</i> Never mind, it doesn’t matter.",
       "<i>Ευχαριστώ για τον κόπο σας.</i> Thank you for your trouble.",
       "<i>Μου κάνατε μεγάλη εξυπηρέτηση.</i> You did me a great favour.",
-      "<i>Αξίζει τον κόπο.</i> It's worth the trouble."
+      "<i>Αξίζει τον κόπο.</i> It’s worth the trouble."
      ]
     },
     {
@@ -249,7 +249,7 @@
      "items": [
       {
        "x": "Θα μπορούσατε να μου πείτε πού είναι το κτηνιατρείο;",
-       "en": "Could you tell me where the vet's practice is?"
+       "en": "Could you tell me where the vet’s practice is?"
       },
       {
        "x": "Θα προτιμούσα να έρθετε το πρωί.",
@@ -277,15 +277,15 @@
       },
       {
        "x": "Τα ζώα του χωριού χρειάζονται τακτικές επισκέψεις.",
-       "en": "The village's animals need regular visits."
+       "en": "The village’s animals need regular visits."
       },
       {
        "x": "Η μηνιαία επίσκεψη του γιατρού ήταν μεγάλη βοήθεια.",
-       "en": "The doctor's monthly visit was a great help."
+       "en": "The doctor’s monthly visit was a great help."
       },
       {
        "x": "Δεν έχουμε αρκετό χρόνο.",
-       "en": "We haven't got enough time."
+       "en": "We haven’t got enough time."
       },
       {
        "x": "Υπάρχει μεγάλη ανάγκη για κτηνίατρο στα απομακρυσμένα χωριά.",
@@ -301,7 +301,7 @@
       },
       {
        "x": "Σας ευχαριστώ, με εξυπηρετήσατε πολύ.",
-       "en": "Thank you, you've been a great help."
+       "en": "Thank you, you’ve been a great help."
       }
      ]
     },
@@ -313,7 +313,7 @@
    "rules": [
     "θα + imperfect = would: θα ήθελα, θα μπορούσατε, θα προτιμούσα, θα ερχόμουν",
     "Θα μπορούσατε να ...; is softer than Μπορείτε να ...;, and both are right",
-    "Θα σας πείραζε να (or αν) + second stem: Θα σας πείραζε να ανοίξω το παράθυρο;",
+    "Θα σας πείραζε να (or αν) + dependent stem: Θα σας πείραζε να ανοίξω το παράθυρο;",
     "θα έπρεπε να = should, ought to (no person ending); Στη θέση σου θα ... = in your place I would ..."
    ],
    "sets": [
@@ -363,7 +363,7 @@
      "items": [
       {
        "q": "Θα ___ να μου πείτε τι ώρα κλείνει το φαρμακείο;",
-       "en": "Could you tell me what time the chemist's closes?",
+       "en": "Could you tell me what time the chemist’s closes?",
        "options": [
         "μπορέσατε",
         "μπορούσατε",
@@ -431,8 +431,8 @@
        "q": "Is the speaker coming?",
        "options": [
         "Yes, a little later.",
-        "No, there's no time.",
-        "Yes, if there's time."
+        "No, there’s no time.",
+        "Yes, if there’s time."
        ],
        "answer": 1,
        "why": "θα ερχόμουν, αλλά = I would come, but."
@@ -469,7 +469,7 @@
       {
        "q": "Θα ___ ένα ποτήρι νερό, παρακαλώ. (θέλω)",
        "x": "ήθελα",
-       "en": "I'd like a glass of water, please."
+       "en": "I’d like a glass of water, please."
       },
       {
        "q": "Θα ___ να μου δώσετε το τηλέφωνό σας; (μπορώ)",
@@ -480,12 +480,12 @@
       {
        "q": "Θα ___ να μείνω σπίτι απόψε. (προτιμάω)",
        "x": "προτιμούσα",
-       "en": "I'd rather stay at home tonight."
+       "en": "I’d rather stay at home tonight."
       },
       {
        "q": "Στη θέση σου θα ___ στον γιατρό. (πηγαίνω)",
        "x": "πήγαινα",
-       "en": "In your place I'd go to the doctor."
+       "en": "In your place I’d go to the doctor."
       },
       {
        "q": "Θα σε ___ να έρθω λίγο αργότερα; (πειράζω)",
@@ -500,12 +500,12 @@
       {
        "q": "Θα το ___, αλλά δεν έχω χρόνο. (κάνω)",
        "x": "έκανα",
-       "en": "I'd do it, but I haven't got time."
+       "en": "I’d do it, but I haven’t got time."
       },
       {
        "q": "Θα ___ μαζί σας, αλλά είμαι άρρωστη. (έρχομαι)",
        "x": "ερχόμουν",
-       "en": "I'd come with you, but I'm ill."
+       "en": "I’d come with you, but I’m ill."
       },
       {
        "q": "Θα ___ να ανεβαίνει κάποιος στο χωριό κάθε μήνα. (πρέπει)",
@@ -568,7 +568,7 @@
        ]
       },
       {
-       "en": "I would go up, but I don't drive on dirt roads.",
+       "en": "I would go up, but I don’t drive on dirt roads.",
        "x": "Θα ανέβαινα, αλλά δεν οδηγώ σε χωματόδρομους.",
        "alts": [
         "Θα ανέβαινα, αλλά δεν οδηγώ στους χωματόδρομους.",
@@ -591,7 +591,7 @@
      "title": "About you",
      "items": [
       {
-       "prompt": "Write three or four polite requests you might make this week, to a neighbour, a colleague or someone in a shop, and one thing you would do but can't.",
+       "prompt": "Write three or four polite requests you might make this week, to a neighbour, a colleague or someone in a shop, and one thing you would do but can’t.",
        "checks": [
         {
          "label": "a polite request: θα μπορούσατε, θα σας πείραζε",
@@ -616,7 +616,7 @@
          ]
         },
         {
-         "label": "something you would do, but can't: ... αλλά",
+         "label": "something you would do, but can’t: ... αλλά",
          "type": "contains",
          "any": [
           "αλλά"
@@ -631,9 +631,9 @@
   },
   {
    "id": "b1-04-l2",
-   "title": "Let's wait, let him come",
+   "title": "Let’s wait, let him come",
    "canDo": "suggest and allow with ας, ask for permission, and persuade or refuse",
-   "intro": "ας + the subjunctive, with no να, means let's, let him, let me. Also asking permission, from plain to very polite, and words for persuading and refusing.",
+   "intro": "ας + the subjunctive, with no να, means let’s, let him, let me. Also asking permission, from plain to very polite, and words for persuading and refusing.",
    "words": [
     {
      "x": "βεβαίως",
@@ -711,7 +711,7 @@
     },
     {
      "t": "p",
-     "html": "<i>ας</i> + the same form as after <i>να</i>, without <i>να</i>. The second stem for one act, the present stem for something you keep doing. The negative is <i>ας μη(ν)</i>."
+     "html": "<i>ας</i> + the same form as after <i>να</i>, without <i>να</i>. The dependent stem for one act, the present stem for something you keep doing. The negative is <i>ας μη(ν)</i>."
     },
     {
      "t": "table",
@@ -724,7 +724,7 @@
       [
        "εμείς",
        "ας περιμένουμε, ας δούμε, ας καθίσουμε",
-       "let's wait, let's see, let's sit down"
+       "let’s wait, let’s see, let’s sit down"
       ],
       [
        "αυτός, αυτή",
@@ -744,12 +744,12 @@
       [
        "εμείς, a habit",
        "ας περπατάμε κάθε πρωί",
-       "let's walk every morning (from now on)"
+       "let’s walk every morning (from now on)"
       ],
       [
        "negative",
        "ας μην αργήσουμε",
-       "let's not be late"
+       "let’s not be late"
       ]
      ],
      "targetCols": [
@@ -760,7 +760,7 @@
      "t": "list",
      "items": [
       "<i>Ας είναι.</i> Never mind, let it be.",
-      "<i>Ας πούμε ...</i> Let's say ..., say ... <i>Έλα αύριο, ας πούμε στις έξι.</i> Come tomorrow, say at six.",
+      "<i>Ας πούμε ...</i> Let’s say ..., say ... <i>Έλα αύριο, ας πούμε στις έξι.</i> Come tomorrow, say at six.",
       "<i>Ας έρθει ο κύριος Μιχάλης να μιλήσουμε.</i> Let Mr Michalis come, so that we can talk."
      ]
     },
@@ -795,9 +795,9 @@
      "t": "list",
      "items": [
       "<i>πείθω κάποιον να</i>: <i>Τον έπεισα να έρθει.</i> I persuaded him to come.",
-      "<i>επιτρέπω σε κάποιον να</i>: <i>Ο γιατρός δεν μου επέτρεψε να ανέβω.</i> The doctor didn't allow me to go up.",
+      "<i>επιτρέπω σε κάποιον να</i>: <i>Ο γιατρός δεν μου επέτρεψε να ανέβω.</i> The doctor didn’t allow me to go up.",
       "<i>επιμένω να</i>: <i>Επέμεινε να πληρώσει εκείνη.</i> She insisted on paying.",
-      "<i>διστάζω να</i>: <i>Μη διστάσετε να με πάρετε τηλέφωνο.</i> Don't hesitate to ring me.",
+      "<i>διστάζω να</i>: <i>Μη διστάσετε να με πάρετε τηλέφωνο.</i> Don’t hesitate to ring me.",
       "<i>τολμάω να</i>: <i>Κανείς δεν τόλμησε να ρωτήσει.</i> Nobody dared to ask.",
       "<i>δέχομαι να</i>: <i>Δέχτηκε να έρθει.</i> He agreed to come."
      ]
@@ -815,19 +815,19 @@
      "items": [
       {
        "x": "Ας περιμένουμε λίγο ακόμα.",
-       "en": "Let's wait a little longer."
+       "en": "Let’s wait a little longer."
       },
       {
        "x": "Ας μην πούμε τίποτα στον γιατρό.",
-       "en": "Let's not say anything to the doctor."
+       "en": "Let’s not say anything to the doctor."
       },
       {
        "x": "Δεν ήθελε να έρθει, αλλά τελικά τον έπεισα.",
-       "en": "He didn't want to come, but in the end I persuaded him."
+       "en": "He didn’t want to come, but in the end I persuaded him."
       },
       {
        "x": "Είμαι πεισμένη ότι έχεις δίκιο.",
-       "en": "I'm convinced that you're right."
+       "en": "I’m convinced that you’re right."
       },
       {
        "x": "Μπορώ να αφήσω εδώ το ποδήλατό μου; Βεβαίως, ελεύθερα.",
@@ -839,11 +839,11 @@
       },
       {
        "x": "Βρήκαμε έναν συμβιβασμό: θα έρχεται κάθε δεύτερη Κυριακή.",
-       "en": "We found a compromise: he'll come every other Sunday."
+       "en": "We found a compromise: he’ll come every other Sunday."
       },
       {
        "x": "Υπάρχει και μια εναλλακτική λύση.",
-       "en": "There's an alternative solution too."
+       "en": "There’s an alternative solution too."
       },
       {
        "x": "Ρώτησα τρεις φορές, μάταια.",
@@ -851,7 +851,7 @@
       },
       {
        "x": "Θα είμαι ειλικρινής μαζί σου.",
-       "en": "I'll be honest with you."
+       "en": "I’ll be honest with you."
       },
       {
        "x": "Η ερώτησή του ήταν λίγο αδιάκριτη.",
@@ -886,7 +886,7 @@
      "items": [
       {
        "q": "___ πάμε στο χωριό την Κυριακή.",
-       "en": "Let's go to the village on Sunday.",
+       "en": "Let’s go to the village on Sunday.",
        "options": [
         "Ας να",
         "Ας",
@@ -897,7 +897,7 @@
       },
       {
        "q": "Ας ___ αργήσουμε, μας περιμένουν στις οχτώ.",
-       "en": "Let's not be late, they're expecting us at eight.",
+       "en": "Let’s not be late, they’re expecting us at eight.",
        "options": [
         "δεν",
         "όχι",
@@ -907,7 +907,7 @@
        "why": "The negative after ας is μη(ν)."
       },
       {
-       "q": "You're at a friend's house and you want to open the window. What do you ask?",
+       "q": "You’re at a friend’s house and you want to open the window. What do you ask?",
        "options": [
         "Σας πειράζει αν ανοίξεις το παράθυρο;",
         "Σε πειράζει αν ανοίξω το παράθυρο;",
@@ -918,7 +918,7 @@
       },
       {
        "q": "Ας ___ λίγο. Δεν ξέρω ακόμα.",
-       "en": "Let me think a little. I don't know yet.",
+       "en": "Let me think a little. I don’t know yet.",
        "options": [
         "σκεφτεί",
         "σκέφτηκα",
@@ -940,7 +940,7 @@
       },
       {
        "q": "Ο γιατρός δεν μου ___ να ανέβω μόνη.",
-       "en": "The doctor didn't allow me to go up alone.",
+       "en": "The doctor didn’t allow me to go up alone.",
        "options": [
         "επίτρεψε",
         "επέτρεψε",
@@ -980,24 +980,24 @@
         "He said no politely."
        ],
        "answer": 0,
-       "why": "δεν δίστασε = he didn't hesitate; αμέσως = at once."
+       "why": "δεν δίστασε = he didn’t hesitate; αμέσως = at once."
       }
      ]
     },
     {
      "kind": "gap",
-     "title": "Let's",
+     "title": "Let’s",
      "help": "Write the verb in brackets in the form that fits after ας.",
      "items": [
       {
        "q": "Ας ___ εδώ μέχρι να σταματήσει η βροχή. (περιμένω, εμείς)",
        "x": "περιμένουμε",
-       "en": "Let's wait here until the rain stops."
+       "en": "Let’s wait here until the rain stops."
       },
       {
        "q": "Ας ___ πρώτα τι λέει ο γιατρός. (βλέπω, εμείς)",
        "x": "δούμε",
-       "en": "Let's see first what the doctor says."
+       "en": "Let’s see first what the doctor says."
       },
       {
        "q": "Ας ___ η Κατερίνα, αν θέλει. (έρχομαι)",
@@ -1015,7 +1015,7 @@
        "alts": [
         "περπατούμε"
        ],
-       "en": "From tomorrow, let's walk in the park every morning.",
+       "en": "From tomorrow, let’s walk in the park every morning.",
        "why": "Every morning: the present stem."
       },
       {
@@ -1024,12 +1024,12 @@
        "alts": [
         "κάτσουμε"
        ],
-       "en": "Let's sit down at the table, the food is ready."
+       "en": "Let’s sit down at the table, the food is ready."
       },
       {
        "q": "Ας μην ___ τίποτα στον γιατρό ακόμα. (λέω, εμείς)",
        "x": "πούμε",
-       "en": "Let's not tell the doctor anything yet."
+       "en": "Let’s not tell the doctor anything yet."
       },
       {
        "q": "Ας ___ λίγο τα παιδιά στην αυλή, δεν πειράζει. (παίζω)",
@@ -1037,7 +1037,7 @@
        "alts": [
         "παίζουν"
        ],
-       "en": "Let the children play in the yard for a bit, it doesn't matter."
+       "en": "Let the children play in the yard for a bit, it doesn’t matter."
       }
      ]
     },
@@ -1049,7 +1049,7 @@
       {
        "bad": "Ας να περιμένουμε λίγο.",
        "x": "Ας περιμένουμε λίγο.",
-       "en": "Let's wait a little.",
+       "en": "Let’s wait a little.",
        "why": "ας takes no να."
       },
       {
@@ -1058,7 +1058,7 @@
        "alts": [
         "Ας μην πούμε τίποτα στην Ρουθ."
        ],
-       "en": "Let's not say anything to Ruth.",
+       "en": "Let’s not say anything to Ruth.",
        "why": "After ας the negative is μη(ν)."
       },
       {
@@ -1067,7 +1067,7 @@
        "alts": [
         "Θα ήθελα να με βοηθήσετε με την βαλίτσα."
        ],
-       "en": "I'd like you to help me with the suitcase.",
+       "en": "I’d like you to help me with the suitcase.",
        "why": "βοηθάω takes the accusative: με."
       },
       {
@@ -1079,7 +1079,7 @@
       {
        "bad": "Δεν μου επίτρεψαν να μπω.",
        "x": "Δεν μου επέτρεψαν να μπω.",
-       "en": "They didn't allow me to go in.",
+       "en": "They didn’t allow me to go in.",
        "why": "The past of επιτρέπω: επέτρεψαν."
       },
       {
@@ -1114,11 +1114,11 @@
      "help": "Type the Greek.",
      "items": [
       {
-       "en": "Let's wait for Elpida.",
+       "en": "Let’s wait for Elpida.",
        "x": "Ας περιμένουμε την Ελπίδα."
       },
       {
-       "en": "Let's not be late.",
+       "en": "Let’s not be late.",
        "x": "Ας μην αργήσουμε."
       },
       {
@@ -1183,7 +1183,7 @@
          ]
         },
         {
-         "label": "asking if it's all right: σε πειράζει αν, μπορώ να",
+         "label": "asking if it’s all right: σε πειράζει αν, μπορώ να",
          "type": "contains",
          "any": [
           "σε πειράζει",
@@ -1287,11 +1287,11 @@
     {
      "t": "list",
      "items": [
-      "<i>εσείς</i>: strangers, older people, officials, customers, anyone you call <i>κύριε</i> or <i>κυρία</i>, and letters to someone you don't know.",
+      "<i>εσείς</i>: strangers, older people, officials, customers, anyone you call <i>κύριε</i> or <i>κυρία</i>, and letters to someone you don’t know.",
       "<i>εσύ</i>: friends, family, children, colleagues of about your age; among young people almost always.",
       "The older or more senior person offers εσύ: <i>Να μιλάμε στον ενικό;</i> <i>Μη μου μιλάτε στον πληθυντικό. Πες μου Ρουθ.</i>",
       "The younger person can ask: <i>Μπορώ να σας μιλάω στον ενικό;</i> Or wait.",
-      "Once two people have changed to εσύ, they don't go back."
+      "Once two people have changed to εσύ, they don’t go back."
      ]
     },
     {
@@ -1325,7 +1325,7 @@
       [
        "Μη μου μιλάτε στον πληθυντικό.",
        "Μη μου μιλάς στον πληθυντικό.",
-       "Don't call me εσείς."
+       "Don’t call me εσείς."
       ]
      ],
      "targetCols": [
@@ -1402,7 +1402,7 @@
       },
       {
        "x": "Σας γράφω εκ μέρους των συγχωριανών μου.",
-       "en": "I'm writing on behalf of my fellow villagers."
+       "en": "I’m writing on behalf of my fellow villagers."
       },
       {
        "x": "Είμαστε ευγνώμονες για τη βοήθειά σας.",
@@ -1414,7 +1414,7 @@
       },
       {
        "x": "Στα ορεινά χωριά κάνει πολύ κρύο τον χειμώνα.",
-       "en": "In the mountain villages it's very cold in winter."
+       "en": "In the mountain villages it’s very cold in winter."
       },
       {
        "x": "Οι βοσκοί πουλάνε το μαλλί και το τυρί τους στον συνεταιρισμό.",
@@ -1491,7 +1491,7 @@
         "Γεια σου! Τι κάνεις;"
        ],
        "answer": 1,
-       "why": "An older person you don't know: εσείς."
+       "why": "An older person you don’t know: εσείς."
       },
       {
        "q": "A boy of eight asks you the way. What do you say?",
@@ -1593,12 +1593,12 @@
       {
        "q": "Το ___ του Μιχάλη έχει εκατό πρόβατα. (flock)",
        "x": "κοπάδι",
-       "en": "Michalis's flock has a hundred sheep."
+       "en": "Michalis’s flock has a hundred sheep."
       },
       {
        "q": "Σας γράφω εκ ___ του συνεταιρισμού. (on behalf)",
        "x": "μέρους",
-       "en": "I'm writing on behalf of the cooperative."
+       "en": "I’m writing on behalf of the cooperative."
       },
       {
        "q": "Ο ___ υπέγραψε πρώτος το γράμμα. (chairman)",
@@ -1608,7 +1608,7 @@
       {
        "q": "Τον Μάιο οι βοσκοί πουλάνε το ___ των προβάτων. (wool)",
        "x": "μαλλί",
-       "en": "In May the shepherds sell the sheep's wool."
+       "en": "In May the shepherds sell the sheep’s wool."
       },
       {
        "q": "Η Αγριλιά είναι ένα μικρό ___ χωριό. (mountain)",
@@ -1633,7 +1633,7 @@
      "help": "Type the Greek.",
      "items": [
       {
-       "en": "Don't call me εσείς. Call me Ruth. (to a younger person)",
+       "en": "Don’t call me εσείς. Call me Ruth. (to a younger person)",
        "x": "Μη μου μιλάς στον πληθυντικό. Πες μου Ρουθ.",
        "alts": [
         "Μην μου μιλάς στον πληθυντικό. Πες μου Ρουθ.",
@@ -1683,7 +1683,7 @@
        ]
       },
       {
-       "en": "Ruth isn't a member of the cooperative.",
+       "en": "Ruth isn’t a member of the cooperative.",
        "x": "Η Ρουθ δεν είναι μέλος του συνεταιρισμού."
       },
       {
@@ -1731,19 +1731,19 @@
        "alts": [
         "Δεν είδα κανέναν στο χωριό."
        ],
-       "en": "I didn't see anyone in the village.",
+       "en": "I didn’t see anyone in the village.",
        "why": "κανέναν after the verb needs δεν."
       },
       {
        "bad": "Όταν διάβαζε το γράμμα, το έβαλε στο συρτάρι.",
        "x": "Όταν διάβασε το γράμμα, το έβαλε στο συρτάρι.",
        "en": "When he had read the letter, he put it in the drawer.",
-       "why": "Read, then put away: όταν + the aorist."
+       "why": "Read, then put away: όταν + the simple past."
       },
       {
        "bad": "Αν θα βρέξει την Κυριακή, δεν θα ανέβω στο χωριό.",
        "x": "Αν βρέξει την Κυριακή, δεν θα ανέβω στο χωριό.",
-       "en": "If it rains on Sunday, I won't go up to the village.",
+       "en": "If it rains on Sunday, I won’t go up to the village.",
        "why": "No θα after αν."
       },
       {
@@ -1803,7 +1803,7 @@
    "id": "b1-04-story",
    "title": "A letter from the mountain",
    "band": "B1",
-   "recap": "Ruth, a vet from Edinburgh, has started a year's contract at Dr Manousos Vardakis's practice in Chania. The doctor no longer goes up the mountain. Argo, a sheepdog from Agrilia, a village on the White Mountains, was found hurt and is getting better at the practice; her owner's daughter, Katerina, has been to see her.",
+   "recap": "Ruth, a vet from Edinburgh, has started a year’s contract at Dr Manousos Vardakis’s practice in Chania. The doctor no longer goes up the mountain. Argo, a sheepdog from Agrilia, a village on the White Mountains, was found hurt and is getting better at the practice; her owner’s daughter, Katerina, has been to see her.",
    "cast": [
     [
      "Ρουθ",
@@ -1830,11 +1830,11 @@
      },
      {
       "x": "Ένα πρωί η Ελπίδα έφερε στο γραφείο του γιατρού, μαζί με τους λογαριασμούς, έναν φάκελο γραμμένο με το χέρι.",
-      "en": "One morning Elpida brought into the doctor's office, together with the bills, an envelope addressed by hand."
+      "en": "One morning Elpida brought into the doctor’s office, together with the bills, an envelope addressed by hand."
      },
      {
       "x": "Από πίσω έγραφε: «Συνεταιρισμός Κτηνοτρόφων Αγριλιάς».",
-      "en": "On the back it said: «Agrilia Stock Farmers' Cooperative»."
+      "en": "On the back it said: «Agrilia Stock Farmers’ Cooperative»."
      },
      {
       "x": "Μέσα ήταν ένα γράμμα σε χαρτί τετραδίου, με μεγάλα, προσεκτικά γράμματα.",
@@ -1846,7 +1846,7 @@
      },
      {
       "x": "Η Ρουθ ήξερε το πρώτο όνομα. Ήταν ο πατέρας της Κατερίνας.",
-      "en": "Ruth knew the first name. It was Katerina's father."
+      "en": "Ruth knew the first name. It was Katerina’s father."
      }
     ],
     [
@@ -1860,16 +1860,16 @@
      },
      {
       "x": "Έδιναν και τρεις λόγους: ο δρόμος για την πόλη ήταν μακρύς, οι νέοι έφυγαν από το χωριό, και όταν εκείνοι ήταν παιδιά, ο πατέρας του γιατρού ανέβαινε στην Αγριλιά κάθε μήνα.",
-      "en": "They also gave three reasons: the road to town was long, the young people had left the village, and when they were children, the doctor's father used to come up to Agrilia every month."
+      "en": "They also gave three reasons: the road to town was long, the young people had left the village, and when they were children, the doctor’s father used to come up to Agrilia every month."
      },
      {
       "x": "Θα ανέβαινα εγώ, αλλά δεν είμαι πια νέος.",
-      "en": "I would go up myself, but I'm not young any more.",
+      "en": "I would go up myself, but I’m not young any more.",
       "s": "Μανούσος"
      },
      {
       "x": "Και θα προτιμούσα να μη δοκιμάσετε εσείς τον δρόμο του βουνού τον χειμώνα. Στο τέλος είναι χωματόδρομος, και με τη βροχή γίνεται λάσπη.",
-      "en": "And I would rather you didn't try the mountain road in winter. At the end it's a dirt road, and in the rain it turns to mud.",
+      "en": "And I would rather you didn’t try the mountain road in winter. At the end it’s a dirt road, and in the rain it turns to mud.",
       "s": "Μανούσος"
      },
      {
@@ -1881,11 +1881,11 @@
     [
      {
       "x": "Εκείνη τη στιγμή μπήκε η Ελπίδα με τον καφέ του γιατρού.",
-      "en": "At that moment Elpida came in with the doctor's coffee."
+      "en": "At that moment Elpida came in with the doctor’s coffee."
      },
      {
       "x": "Τι έγινε; Γιατί δεν μιλάει κανείς;",
-      "en": "What's happened? Why is nobody talking?",
+      "en": "What’s happened? Why is nobody talking?",
       "s": "Ελπίδα"
      },
      {
@@ -1938,12 +1938,12 @@
      },
      {
       "x": "Σας ευχαριστώ πολύ για τον κόπο σας. Ο πατέρας μου λέει ότι η Αργώ δεν μπορεί να ανέβει με το λεωφορείο. Θα μπορούσατε να τη φέρετε εσείς στο χωριό;",
-      "en": "Thank you very much for your trouble. My father says Argo can't go up on the bus. Could you bring her to the village?",
+      "en": "Thank you very much for your trouble. My father says Argo can’t go up on the bus. Could you bring her to the village?",
       "s": "Κατερίνα"
      },
      {
       "x": "Ευχαρίστως. Θα ανέβω αύριο. Και δώστε, παρακαλώ, αυτό το γράμμα στον πατέρα σας.",
-      "en": "Gladly. I'll go up tomorrow. And please give this letter to your father.",
+      "en": "Gladly. I’ll go up tomorrow. And please give this letter to your father.",
       "s": "Ρουθ"
      },
      {
@@ -1952,7 +1952,7 @@
      },
      {
       "x": "Κατερίνα, μη μου μιλάς στον πληθυντικό. Πες μου Ρουθ.",
-      "en": "Katerina, don't call me εσείς. Call me Ruth.",
+      "en": "Katerina, don’t call me εσείς. Call me Ruth.",
       "s": "Ρουθ"
      },
      {
@@ -1961,7 +1961,7 @@
      },
      {
       "x": "Δεν μπορώ! Είστε γιατρός! Καλά, θα προσπαθήσω. Τα λέμε αύριο, Ρουθ.",
-      "en": "I can't! You're a doctor! All right, I'll try. See you tomorrow, Ruth.",
+      "en": "I can’t! You’re a doctor! All right, I’ll try. See you tomorrow, Ruth.",
       "s": "Κατερίνα"
      }
     ],
@@ -1987,7 +1987,7 @@
     },
     {
      "x": "ο Συνεταιρισμός Κτηνοτρόφων Αγριλιάς",
-     "en": "the Agrilia Stock Farmers' Cooperative"
+     "en": "the Agrilia Stock Farmers’ Cooperative"
     },
     {
      "x": "από κάτω",
@@ -2007,7 +2007,7 @@
     },
     {
      "x": "η Αργώ",
-     "en": "Argo, the Sifakis family's sheepdog"
+     "en": "Argo, the Sifakis family’s sheepdog"
     },
     {
      "x": "άργησε να κλείσει",
@@ -2047,7 +2047,7 @@
      "q": "Who sent the letter?",
      "options": [
       "the school in Agrilia",
-      "the shepherds' cooperative of Agrilia",
+      "the shepherds’ cooperative of Agrilia",
       "Katerina"
      ],
      "answer": 1
@@ -2074,7 +2074,7 @@
      "q": "What did Dr Vardakis say about himself?",
      "options": [
       "He goes up to the village every month.",
-      "He would go up, but he isn't young any more.",
+      "He would go up, but he isn’t young any more.",
       "He never liked the mountain."
      ],
      "answer": 1
@@ -2089,7 +2089,7 @@
      "answer": 2
     },
     {
-     "q": "What did Elpida think of the doctor's words to her?",
+     "q": "What did Elpida think of the doctor’s words to her?",
      "options": [
       "They were his way of saying yes.",
       "They were his way of saying no.",
@@ -2127,7 +2127,7 @@
  "texts": [
   {
    "id": "b1-04-t1",
-   "title": "The cooperative's letter",
+   "title": "The cooperative’s letter",
    "band": "B1",
    "paras": [
     [
@@ -2151,7 +2151,7 @@
      },
      {
       "x": "Σας γράφουμε εκ μέρους του Συνεταιρισμού Κτηνοτρόφων Αγριλιάς.",
-      "en": "We are writing to you on behalf of the Agrilia Stock Farmers' Cooperative."
+      "en": "We are writing to you on behalf of the Agrilia Stock Farmers’ Cooperative."
      },
      {
       "x": "Είμαστε βοσκοί και κτηνοτρόφοι από ένα μικρό ορεινό χωριό στα Λευκά Όρη, και ζούμε από τα πρόβατα και τις κατσίκες μας.",
@@ -2181,7 +2181,7 @@
      },
      {
       "x": "Πολλοί δεν οδηγούν πια, και ένα πρόβατο δεν μπαίνει στο λεωφορείο.",
-      "en": "Many of us no longer drive, and a sheep doesn't get on the bus."
+      "en": "Many of us no longer drive, and a sheep doesn’t get on the bus."
      },
      {
       "x": "Τέλος, όταν ήμασταν παιδιά, ο πατέρας σας, ο γιατρός Αντώνης Βαρδάκης, ερχόταν στο χωριό κάθε μήνα. Οι πιο μεγάλοι από εμάς τον θυμούνται ακόμα.",
@@ -2234,7 +2234,7 @@
     },
     {
      "x": "ο γιατρός Αντώνης Βαρδάκης",
-     "en": "Dr Antonis Vardakis, Manousos's father"
+     "en": "Dr Antonis Vardakis, Manousos’s father"
     },
     {
      "x": "θυμούνται",
@@ -2282,7 +2282,7 @@
      "answer": 1
     },
     {
-     "q": "Why can't many of the shepherds take their animals to Chania?",
+     "q": "Why can’t many of the shepherds take their animals to Chania?",
      "options": [
       "They no longer drive.",
       "The practice is closed on Sundays.",
@@ -2293,9 +2293,9 @@
     {
      "q": "Who used to come to Agrilia every month?",
      "options": [
-      "Michalis's father",
+      "Michalis’s father",
       "Dr Vardakis himself",
-      "Dr Vardakis's father"
+      "Dr Vardakis’s father"
      ],
      "answer": 2
     },
@@ -2337,7 +2337,7 @@
      },
      {
       "x": "Κάθε εβδομάδα απαντάμε σε γράμματα αναγνωστών. Αυτή την εβδομάδα, τρία γράμματα για ένα παλιό ελληνικό πρόβλημα.",
-      "en": "Every week we answer readers' letters. This week, three letters about an old Greek problem."
+      "en": "Every week we answer readers’ letters. This week, three letters about an old Greek problem."
      }
     ],
     [
@@ -2373,11 +2373,11 @@
      },
      {
       "x": "Αγαπητή Τζέιν, δεν είναι καθόλου λάθος. Η κυρία Ευανθία είναι πολύ μεγαλύτερη από σας, και ο πληθυντικός σας δείχνει σεβασμό.",
-      "en": "Dear Jane, it isn't wrong at all. Mrs Evanthia is much older than you, and your εσείς shows respect."
+      "en": "Dear Jane, it isn’t wrong at all. Mrs Evanthia is much older than you, and your εσείς shows respect."
      },
      {
       "x": "Αν θέλει κάτι άλλο, θα σας το πει εκείνη. Αν όμως δεν είστε σίγουρη, μη διστάσετε να τη ρωτήσετε: «Πώς θα θέλατε να σας λέω;»",
-      "en": "If she wants something else, she'll tell you. But if you aren't sure, don't hesitate to ask her: «What would you like me to call you?»"
+      "en": "If she wants something else, she’ll tell you. But if you aren’t sure, don’t hesitate to ask her: «What would you like me to call you?»"
      }
     ],
     [
@@ -2387,19 +2387,19 @@
      },
      {
       "x": "Στην εταιρεία μου δουλεύουν οχτώ άνθρωποι. Θέλω να μου μιλάνε στον ενικό, αλλά δεν τολμούν. Τι να κάνω;",
-      "en": "Eight people work in my company. I want them to say εσύ to me, but they don't dare. What should I do?"
+      "en": "Eight people work in my company. I want them to say εσύ to me, but they don’t dare. What should I do?"
      },
      {
       "x": "Αγαπητέ Θοδωρή, πείτε το μία φορά, ειλικρινά: «Θα προτιμούσα να μου μιλάτε στον ενικό.»",
-      "en": "Dear Thodoris, say it once, honestly: «I'd rather you said εσύ to me.»"
+      "en": "Dear Thodoris, say it once, honestly: «I’d rather you said εσύ to me.»"
      },
      {
       "x": "Μετά να τους μιλάτε κι εσείς στον ενικό, και μην επιμένετε.",
-      "en": "Then say εσύ to them yourself, and don't insist."
+      "en": "Then say εσύ to them yourself, and don’t insist."
      },
      {
       "x": "Κάποιοι θα χρειαστούν χρόνο, και κάποιοι, ας πούμε οι πιο μεγάλοι, ίσως δεν θα αλλάξουν ποτέ. Αυτό δεν είναι αγένεια. Είναι συνήθεια.",
-      "en": "Some will need time, and some, let's say the older ones, may never change. That isn't rudeness. It's habit."
+      "en": "Some will need time, and some, let’s say the older ones, may never change. That isn’t rudeness. It’s habit."
      }
     ]
    ],
@@ -2515,17 +2515,17 @@
     [
      {
       "x": "Κύριε Βαρδάκη, έχετε λίγο χρόνο; Θα ήθελα να μιλήσουμε για το γράμμα.",
-      "en": "Mr Vardakis, have you got a moment? I'd like us to talk about the letter.",
+      "en": "Mr Vardakis, have you got a moment? I’d like us to talk about the letter.",
       "s": "Ρουθ"
      },
      {
       "x": "Καθίστε. Αλλά ξέρω τι θα μου πείτε.",
-      "en": "Sit down. But I know what you're going to tell me.",
+      "en": "Sit down. But I know what you’re going to tell me.",
       "s": "Μανούσος"
      },
      {
       "x": "Θα ήθελα να ανεβαίνω στην Αγριλιά την πρώτη Κυριακή κάθε μήνα. Την Κυριακή το κτηνιατρείο είναι κλειστό.",
-      "en": "I'd like to go up to Agrilia on the first Sunday of every month. On Sundays the practice is closed.",
+      "en": "I’d like to go up to Agrilia on the first Sunday of every month. On Sundays the practice is closed.",
       "s": "Ρουθ"
      },
      {
@@ -2565,7 +2565,7 @@
      },
      {
       "x": "Τότε θα μείνω στο χωριό ένα βράδυ. Δεν πειράζει.",
-      "en": "Then I'll stay in the village for a night. It doesn't matter.",
+      "en": "Then I’ll stay in the village for a night. It doesn’t matter.",
       "s": "Ρουθ"
      },
      {
@@ -2575,12 +2575,12 @@
      },
      {
       "x": "Οι βοσκοί δεν μπορούν να περιμένουν μέχρι την άνοιξη. Τα ζώα χρειάζονται γιατρό και τον χειμώνα.",
-      "en": "The shepherds can't wait until the spring. The animals need a vet in winter too.",
+      "en": "The shepherds can’t wait until the spring. The animals need a vet in winter too.",
       "s": "Ρουθ"
      },
      {
       "x": "Γιατρέ, ας πάει μία φορά, και ας δούμε. Αν δεν της αρέσει, δεν θα ξαναπάει.",
-      "en": "Doctor, let her go once, and let's see. If she doesn't like it, she won't go again.",
+      "en": "Doctor, let her go once, and let’s see. If she doesn’t like it, she won’t go again.",
       "s": "Ελπίδα"
      },
      {
@@ -2595,7 +2595,7 @@
      },
      {
       "x": "Βλέπεις, Ρουθ; Σου το είπα. Αυτός είναι ο γιατρός μας.",
-      "en": "You see, Ruth? I told you. That's our doctor.",
+      "en": "You see, Ruth? I told you. That’s our doctor.",
       "s": "Ελπίδα"
      }
     ]
@@ -2611,7 +2611,7 @@
     },
     {
      "x": "δεν θα ξαναπάει",
-     "en": "she won't go again"
+     "en": "she won’t go again"
     },
     {
      "x": "οι αλυσίδες",
@@ -2707,7 +2707,7 @@
    "lines": [
     {
      "x": "Θα μπορούσατε να μου πείτε πού είναι το κτηνιατρείο;",
-     "en": "Could you tell me where the vet's practice is?"
+     "en": "Could you tell me where the vet’s practice is?"
     },
     {
      "x": "Θα προτιμούσα να έρθει ο γιατρός την Κυριακή.",
@@ -2715,7 +2715,7 @@
     },
     {
      "x": "Ας περιμένουμε λίγο ακόμα, μέχρι να σταματήσει η βροχή.",
-     "en": "Let's wait a little longer, until the rain stops."
+     "en": "Let’s wait a little longer, until the rain stops."
     },
     {
      "x": "Οι βοσκοί έκλεισαν τα πρόβατα στο μαντρί.",
@@ -2747,7 +2747,7 @@
     },
     {
      "x": "Οι συγχωριανοί του προέδρου έρχονται στο καφενείο.",
-     "en": "The chairman's fellow villagers come to the kafeneio."
+     "en": "The chairman’s fellow villagers come to the kafeneio."
     }
    ]
   }
@@ -2755,8 +2755,8 @@
  "translate": [
   {
    "id": "b1-04-tr1",
-   "title": "Ruth's answer to the cooperative",
-   "intro": "Ruth's answer, which Michalis reads aloud in the kafeneio. Write it in Greek, in εσείς.",
+   "title": "Ruth’s answer to the cooperative",
+   "intro": "Ruth’s answer, which Michalis reads aloud in the kafeneio. Write it in Greek, in εσείς.",
    "lines": [
     {
      "en": "Dear Mr Sifakis,",
@@ -2799,7 +2799,7 @@
      ]
     },
     {
-     "en": "The first time, I'll come this Sunday, at nine in the morning.",
+     "en": "The first time, I’ll come this Sunday, at nine in the morning.",
      "x": "Την πρώτη φορά θα έρθω αυτή την Κυριακή, στις εννιά το πρωί.",
      "alts": [
       "Την πρώτη φορά θα έρθω αυτή την Κυριακή στις εννιά το πρωί.",
@@ -2855,12 +2855,12 @@
     },
     {
      "x": "Οι νέοι έφυγαν, και οι γέροι δεν μπορούν να φέρνουν τα ζώα στα Χανιά.",
-     "en": "The young people have left, and the old ones can't bring the animals to Chania.",
+     "en": "The young people have left, and the old ones can’t bring the animals to Chania.",
      "s": "Ρουθ"
     },
     {
      "x": "Γράφουν και ότι ο πατέρας του γιατρού ανέβαινε στο χωριό κάθε μήνα, όταν εκείνοι ήταν παιδιά.",
-     "en": "They also write that the doctor's father used to come up to the village every month, when they were children.",
+     "en": "They also write that the doctor’s father used to come up to the village every month, when they were children.",
      "s": "Ρουθ"
     },
     {
@@ -2870,7 +2870,7 @@
     },
     {
      "x": "Εγώ θα ήθελα να πάω. Ο γιατρός θα προτιμούσε να μην πάω.",
-     "en": "I would like to go. The doctor would rather I didn't.",
+     "en": "I would like to go. The doctor would rather I didn’t.",
      "s": "Ρουθ"
     }
    ]
@@ -2884,7 +2884,7 @@
    "turns": [
     {
      "npc": "Καλημέρα σας. Εσείς μένετε στον πρώτο όροφο, έτσι; Εγώ είμαι η κυρία Βάσω, από το ισόγειο.",
-     "npcEn": "Good morning. You live on the first floor, don't you? I'm Mrs Vaso, from the ground floor.",
+     "npcEn": "Good morning. You live on the first floor, don’t you? I’m Mrs Vaso, from the ground floor.",
      "intent": "Say good morning, yes, you live on the first floor, and give your name.",
      "accept": [
       "Καλημέρα σας. Ναι, μένω στον πρώτο όροφο. Με λένε Άννα.",
@@ -2949,7 +2949,7 @@
     },
     {
      "npc": "Στην αυλή; Εκεί έχω τα λουλούδια μου, ξέρετε. Γιατί δεν το βάζετε στην είσοδο;",
-     "npcEn": "In the yard? I have my flowers there, you know. Why don't you put it in the entrance?",
+     "npcEn": "In the yard? I have my flowers there, you know. Why don’t you put it in the entrance?",
      "intent": "Say the entrance is very narrow, and promise to leave the bicycle by the wall, far from her flowers.",
      "accept": [
       "Η είσοδος είναι πολύ στενή. Θα το αφήνω δίπλα στον τοίχο, μακριά από τα λουλούδια σας.",
@@ -2984,7 +2984,7 @@
     },
     {
      "npc": "Εντάξει, βεβαίως. Ελεύθερα. Αλλά ένα πράγμα: μη μου μιλάτε στον πληθυντικό. Πες μου Βάσω.",
-     "npcEn": "All right, certainly. Go ahead. But one thing: don't call me εσείς. Call me Vaso.",
+     "npcEn": "All right, certainly. Go ahead. But one thing: don’t call me εσείς. Call me Vaso.",
      "intent": "Thank her, using εσύ now, and ask her to call you by your first name too.",
      "accept": [
       "Σ' ευχαριστώ πολύ, Βάσω. Κι εσύ πες μου Άννα.",
@@ -3017,7 +3017,7 @@
     },
     {
      "npc": "Ωραία! Έτσι είναι καλύτερα. Θέλεις έναν καφέ; Τον φτιάχνω τώρα.",
-     "npcEn": "Lovely! That's better. Would you like a coffee? I'm making it now.",
+     "npcEn": "Lovely! That’s better. Would you like a coffee? I’m making it now.",
      "intent": "Say gladly, but you would prefer a tea, if she has some.",
      "accept": [
       "Ευχαρίστως! Αλλά θα προτιμούσα ένα τσάι, αν έχεις.",
@@ -3035,7 +3035,7 @@
        ]
       },
       {
-       "label": "I'd prefer: θα προτιμούσα",
+       "label": "I’d prefer: θα προτιμούσα",
        "type": "contains",
        "any": [
         "θα προτιμούσα"
@@ -3058,7 +3058,7 @@
     },
     {
      "npc": "Έχω τσάι του βουνού, από το χωριό μου. Κάθισε, κάθισε. Από πού είσαι, αν επιτρέπεται;",
-     "npcEn": "I've got mountain tea, from my village. Sit down, sit down. Where are you from, if I may ask?",
+     "npcEn": "I’ve got mountain tea, from my village. Sit down, sit down. Where are you from, if I may ask?",
      "intent": "Tell her where you are from and why you are in Greece.",
      "accept": [
       "Είμαι από το Εδιμβούργο. Ήρθα στην Ελλάδα για δουλειά.",
@@ -3146,7 +3146,7 @@
      "model": [
       {
        "x": "Στα αγγλικά δεν έχουμε εσύ και εσείς. Λέμε σε όλους you.",
-       "en": "In English we don't have εσύ and εσείς. We say you to everyone."
+       "en": "In English we don’t have εσύ and εσείς. We say you to everyone."
       },
       {
        "x": "Αλλά σε έναν ηλικιωμένο ή στον γιατρό μου λέω «κύριε» ή «κυρία», και μιλάω πιο ευγενικά.",
@@ -3156,7 +3156,7 @@
      "model2": [
       {
        "x": "Στη γλώσσα μου, στα γαλλικά, μιλάω στον πληθυντικό στους ανθρώπους που δεν ξέρω.",
-       "en": "In my language, French, I use the formal you with people I don't know."
+       "en": "In my language, French, I use the formal you with people I don’t know."
       },
       {
        "x": "Στους φίλους και στην οικογένεια μιλάω πάντα στον ενικό.",
@@ -3175,11 +3175,11 @@
      "model": [
       {
        "x": "Θα ήθελα να πάω για λίγες μέρες στο βουνό, σε ένα μικρό χωριό.",
-       "en": "I'd like to go to the mountains for a few days, to a small village."
+       "en": "I’d like to go to the mountains for a few days, to a small village."
       },
       {
        "x": "Θα πήγαινα και στη θάλασσα, αλλά τον χειμώνα κάνει κρύο.",
-       "en": "I'd go to the sea too, but in winter it's cold."
+       "en": "I’d go to the sea too, but in winter it’s cold."
       }
      ]
     },
@@ -3208,7 +3208,7 @@
     },
     {
      "x": "Κοιτάξτε τη φωτογραφία. Τι βλέπετε; Πώς αισθάνονται οι άνθρωποι και γιατί;",
-     "en": "Look at the photo: an old shepherd and a young woman by a sheepfold high in the mountains, goats all around them. He is pointing at the road; she is holding a vet's bag. Describe it in about fifteen sentences, and say how each person feels and why.",
+     "en": "Look at the photo: an old shepherd and a young woman by a sheepfold high in the mountains, goats all around them. He is pointing at the road; she is holding a vet’s bag. Describe it in about fifteen sentences, and say how each person feels and why.",
      "hints": [
       "Η φωτογραφία δείχνει ...",
       "Γύρω από το μαντρί ...",
@@ -3240,11 +3240,11 @@
       },
       {
        "x": "Δίπλα του είναι μια νέα γυναίκα με μια τσάντα γιατρού.",
-       "en": "Next to him is a young woman with a doctor's bag."
+       "en": "Next to him is a young woman with a doctor’s bag."
       },
       {
        "x": "Νομίζω ότι είναι κτηνίατρος και ήρθε για τα ζώα.",
-       "en": "I think she's a vet and she has come for the animals."
+       "en": "I think she’s a vet and she has come for the animals."
       },
       {
        "x": "Η γυναίκα φαίνεται λίγο κουρασμένη, γιατί ίσως οδήγησε πολλή ώρα σε χωματόδρομο.",
@@ -3252,27 +3252,27 @@
       },
       {
        "x": "Αλλά χαμογελάει, γιατί της αρέσει το βουνό.",
-       "en": "But she's smiling, because she likes the mountains."
+       "en": "But she’s smiling, because she likes the mountains."
       },
       {
        "x": "Ο βοσκός δεν χαμογελάει. Φαίνεται σοβαρός και λίγο ανήσυχος.",
-       "en": "The shepherd isn't smiling. He looks serious and a little worried."
+       "en": "The shepherd isn’t smiling. He looks serious and a little worried."
       },
       {
        "x": "Ίσως της λέει ότι ο δρόμος είναι επικίνδυνος τον χειμώνα.",
-       "en": "Maybe he's telling her that the road is dangerous in winter."
+       "en": "Maybe he’s telling her that the road is dangerous in winter."
       },
       {
        "x": "Ή ίσως της δείχνει πού είναι το άλλο του κοπάδι.",
-       "en": "Or maybe he's showing her where his other flock is."
+       "en": "Or maybe he’s showing her where his other flock is."
       },
       {
        "x": "Οι κατσίκες φαίνονται ήσυχες και δεν τους ενδιαφέρει η συζήτηση.",
-       "en": "The goats look calm and they aren't interested in the conversation."
+       "en": "The goats look calm and they aren’t interested in the conversation."
       },
       {
        "x": "Κάνει ήλιο, αλλά νομίζω ότι κάνει και κρύο, γιατί φοράνε ζεστά ρούχα.",
-       "en": "It's sunny, but I think it's cold too, because they're wearing warm clothes."
+       "en": "It’s sunny, but I think it’s cold too, because they’re wearing warm clothes."
       },
       {
        "x": "Πιστεύω ότι στο τέλος ο βοσκός θα της φτιάξει έναν καφέ.",
@@ -3282,7 +3282,7 @@
     },
     {
      "role": "ask",
-     "en": "Role card, A: you're a vet. You'd like the village to give you a room for one night a month, so that you can see the flocks early in the morning. Persuade the president of the community (polite) with reasons.",
+     "en": "Role card, A: you’re a vet. You’d like the village to give you a room for one night a month, so that you can see the flocks early in the morning. Persuade the president of the community (polite) with reasons.",
      "hints": [
       "Κύριε πρόεδρε, θα ήθελα να σας ζητήσω μια χάρη.",
       "Θα μπορούσε η κοινότητα ...;",
@@ -3292,7 +3292,7 @@
      "model": [
       {
        "x": "Κύριε πρόεδρε, θα ήθελα να σας ζητήσω μια χάρη.",
-       "en": "Mr President, I'd like to ask you a favour."
+       "en": "Mr President, I’d like to ask you a favour."
       },
       {
        "x": "Θα μπορούσε η κοινότητα να μου δίνει ένα δωμάτιο ένα βράδυ τον μήνα;",
@@ -3300,7 +3300,7 @@
       },
       {
        "x": "Πρώτα, ο δρόμος είναι μακρύς, και τον χειμώνα δεν θα ήθελα να οδηγώ τη νύχτα.",
-       "en": "First, the road is long, and in winter I wouldn't like to drive at night."
+       "en": "First, the road is long, and in winter I wouldn’t like to drive at night."
       },
       {
        "x": "Επίσης, τα κοπάδια βγαίνουν νωρίς το πρωί, και εγώ θα ήμουν ήδη εδώ.",
@@ -3308,13 +3308,13 @@
       },
       {
        "x": "Θα πληρώνω το δωμάτιο, φυσικά.",
-       "en": "I'll pay for the room, of course."
+       "en": "I’ll pay for the room, of course."
       }
      ]
     },
     {
      "x": "Κύριε πρόεδρε, θα μπορούσε η κοινότητα να μου δίνει ένα δωμάτιο ένα βράδυ τον μήνα;",
-     "en": "Now you're B, the president. A asks: Mr President, could the community give me a room one night a month? The community has no free room. Refuse politely first, then offer another way: an old lady in the village who lives alone in a big house.",
+     "en": "Now you’re B, the president. A asks: Mr President, could the community give me a room one night a month? The community has no free room. Refuse politely first, then offer another way: an old lady in the village who lives alone in a big house.",
      "hints": [
       "Λυπάμαι, γιατρέ, αλλά ...",
       "Το παλιό σχολείο ...",
@@ -3324,11 +3324,11 @@
      "model": [
       {
        "x": "Λυπάμαι, γιατρέ, αλλά η κοινότητα δεν έχει ελεύθερο δωμάτιο.",
-       "en": "I'm sorry, doctor, but the community hasn't got a free room."
+       "en": "I’m sorry, doctor, but the community hasn’t got a free room."
       },
       {
        "x": "Το παλιό σχολείο είναι κλειστό, και μέσα κάνει πολύ κρύο.",
-       "en": "The old school is closed, and it's very cold inside."
+       "en": "The old school is closed, and it’s very cold inside."
       },
       {
        "x": "Μπορώ όμως να μιλήσω στην κυρία Δήμητρα, στην πλατεία.",
@@ -3361,7 +3361,7 @@
       },
       {
        "x": "Ο γιατρός είπε ότι θα ανέβαινε, αλλά δεν είναι πια νέος.",
-       "en": "The doctor said he would go up, but he isn't young any more."
+       "en": "The doctor said he would go up, but he isn’t young any more."
       },
       {
        "x": "Η Ρουθ ήθελε να δοκιμάσει, και στο τέλος ο γιατρός είπε: «Ας πάει».",
@@ -3381,7 +3381,7 @@
       },
       {
        "x": "Αλλά στη θέση της Ρουθ θα πήγαινα κι εγώ, γιατί τα ζώα χρειάζονται γιατρό.",
-       "en": "But in Ruth's place I would go too, because the animals need a vet."
+       "en": "But in Ruth’s place I would go too, because the animals need a vet."
       }
      ]
     }
@@ -3444,7 +3444,7 @@
      ]
     },
     {
-     "label": "what you'll do: θα φροντίζω, θα καθαρίζω",
+     "label": "what you’ll do: θα φροντίζω, θα καθαρίζω",
      "type": "contains",
      "any": [
       "θα φροντίζω",
@@ -3554,7 +3554,7 @@
    "lesson": "b1-04-l1",
    "q": "Στη θέση σου θα ___ ένα ταξί. (παίρνω)",
    "x": "έπαιρνα",
-   "en": "In your place I'd take a taxi."
+   "en": "In your place I’d take a taxi."
   },
   {
    "kind": "type",
@@ -3584,7 +3584,7 @@
    "lesson": "b1-04-l1",
    "bad": "Θα ήθελα να μου βοηθήσεις με τα πρόβατα.",
    "x": "Θα ήθελα να με βοηθήσεις με τα πρόβατα.",
-   "en": "I'd like you to help me with the sheep.",
+   "en": "I’d like you to help me with the sheep.",
    "why": "βοηθάω takes the accusative: με."
   },
   {
@@ -3597,33 +3597,33 @@
   {
    "kind": "order",
    "lesson": "b1-04-l1",
-   "en": "We haven't got enough time.",
+   "en": "We haven’t got enough time.",
    "x": "Δεν έχουμε αρκετό χρόνο."
   },
   {
    "kind": "choose",
    "lesson": "b1-04-l2",
    "q": "Ας ___ την Ελπίδα πριν φύγουμε.",
-   "en": "Let's ask Elpida before we leave.",
+   "en": "Let’s ask Elpida before we leave.",
    "options": [
     "ρωτάμε",
     "ρωτήσουμε",
     "να ρωτήσουμε"
    ],
    "answer": 1,
-   "why": "Once: ας + the second stem, ρωτήσουμε."
+   "why": "Once: ας + the dependent stem, ρωτήσουμε."
   },
   {
    "kind": "gap",
    "lesson": "b1-04-l2",
    "q": "Ας ___ αύριο, σήμερα είναι αργά. (μιλάω, εμείς)",
    "x": "μιλήσουμε",
-   "en": "Let's talk tomorrow, it's late today."
+   "en": "Let’s talk tomorrow, it’s late today."
   },
   {
    "kind": "type",
    "lesson": "b1-04-l2",
-   "en": "Let's not tell the doctor.",
+   "en": "Let’s not tell the doctor.",
    "x": "Ας μην το πούμε στον γιατρό.",
    "alts": [
     "Ας μην το πούμε στο γιατρό."
@@ -3634,7 +3634,7 @@
    "lesson": "b1-04-l2",
    "bad": "Ας να ρωτήσουμε τον πρόεδρο.",
    "x": "Ας ρωτήσουμε τον πρόεδρο.",
-   "en": "Let's ask the chairman.",
+   "en": "Let’s ask the chairman.",
    "why": "ας takes no να."
   },
   {
@@ -3653,7 +3653,7 @@
   {
    "kind": "choose",
    "lesson": "b1-04-l2",
-   "q": "A colleague asks: «Σε πειράζει αν ανοίξω το παράθυρο;» You don't mind at all. What do you say?",
+   "q": "A colleague asks: «Σε πειράζει αν ανοίξω το παράθυρο;» You don’t mind at all. What do you say?",
    "options": [
     "Όχι, καθόλου. Άνοιξέ το.",
     "Ναι, πολύ. Άνοιξέ το.",
@@ -3667,7 +3667,7 @@
    "lesson": "b1-04-l2",
    "q": "Δεν ήθελε να έρθει, αλλά τελικά την ___. (πείθω)",
    "x": "έπεισα",
-   "en": "She didn't want to come, but in the end I persuaded her."
+   "en": "She didn’t want to come, but in the end I persuaded her."
   },
   {
    "kind": "choose",
@@ -3679,7 +3679,7 @@
     "Γεια σου, πρόεδρε,"
    ],
    "answer": 1,
-   "why": "A formal letter to someone you don't know: Αξιότιμε."
+   "why": "A formal letter to someone you don’t know: Αξιότιμε."
   },
   {
    "kind": "gap",

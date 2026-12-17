@@ -28,11 +28,11 @@ const css = `/* Áptaista desk: the Iliou Melathron, Athens 1880 (theme D1 of do
 --red:#8e2a23;--ochre:#c1923a;--kick:#7a5a14;--olive:#4a5a36;--frame:#1f1c1a;--frame2:#c1923a;--rail:#8e2a23;--railin:#d9ae5a;--on:#f5e9cf;--plate:#f8f3ea;--art:#7e2620;--art-o:.6;--cap:#5a524a;
 --hp-ink:#9a7426;--hp-fill:#f1e4c4;
 --head:Charter,"Bitstream Charter","Palatino Linotype",Palatino,Cambria,Georgia,serif;--body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--read:Charter,"Bitstream Charter","Palatino Linotype",Palatino,Cambria,Georgia,serif;
---rad:0;--look-w:208px;--t1:.84rem;--t2:.96rem;--t3:1.1rem;--t4:1.22rem;--t5:1.45rem;
+--rad:0;--look-w:208px;--btn:#8e2a23;--btnh:#6f1f19;--t1:.84rem;--t2:.96rem;--t3:1.1rem;--t4:1.22rem;--t5:1.45rem;
 ${vars(L)}}
-[data-theme=dark]{--bg:#221f1c;--paper:#2c2824;--side:#36302b;--line:#4d463e;--ctl:#a89a88;--ink:#eee6da;--muted:#c2b6a6;--accent:#e5938a;--accent-ink:#221f1c;--soft:#36302b;
+[data-theme=dark]{--bg:#1d1e20;--paper:#26272a;--side:#2e2f32;--line:#46474b;--ctl:#9a9aa0;--ink:#ece8e2;--muted:#bdb8b0;--accent:#ea7a6f;--accent-ink:#ffffff;--soft:#2e2f32;
 --good:#93d3a0;--goodbg:#25382b;--bad:#ff9d8d;--badbg:#47271f;--mark:#5a4a22;--pick:#d9b264;--pickbg:#3f3729;
---red:#e5938a;--ochre:#d9b264;--kick:#d9b264;--olive:#b4c48f;--frame:#8f8170;--frame2:#a8843f;--rail:#4f1c17;--railin:#a8843f;--on:#463b30;--plate:#2a2622;--art:#e2c2a6;--art-o:.5;--cap:#c2b6a6;
+--red:#ea7a6f;--ochre:#d9b264;--kick:#d9b264;--olive:#b4c48f;--frame:#8c8a86;--frame2:#a8843f;--rail:#8e2a23;--railin:#a8843f;--on:#3a3b3f;--plate:#232427;--art:#f0948a;--art-o:.85;--cap:#bdb8b0;
 --hp-ink:#b8924a;--hp-fill:#3a3229;
 ${vars(D)}}
 body{font-size:1.06rem}
@@ -44,7 +44,7 @@ h1{font-size:2.4rem;color:var(--red)}
 /* Greek is always in the reading serif (it has the tonos and the diaeresis); the interface stays in the system sans */
 [lang=el],[lang=el-GR],.reading .spk[lang=el],.who b,.castlist b,.vitem .tx{font-family:var(--read)}
 .btn,.field,.opt,.chip,.chip2,.practice,.levelcard,.chips,.searchwrap,.notesbtn{border-radius:0}
-.btn.primary,.btn.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn.primary,.btn.on{background:var(--btn);border-color:var(--btn);color:#fff}
 .continue,.chcard,.set,.model,.panel,.unitrow,.sixwords,.card{border:1px solid var(--line);border-radius:0}
 .continue,.chcard{border-color:var(--frame);box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px var(--frame2)}
 .levelcard{border:1px solid var(--ctl);border-radius:0}
@@ -129,6 +129,41 @@ body.nodock #page.wide~.look-plate{--pic-h:150px}
  .face{padding:14px 0;border-bottom:1px solid var(--frame)}.face::before{display:none}#page h1::after{width:160px}
 }
 @media print{#page::before,.face::before,#page h1::after{display:none}#rail{background:none}}
+/* Walk 1 (docs/greek/WALK-DESK-1.md items 10, 22, 25, 26, 27, 32) */
+/* buttons: one family. Every button has a rule round it; the main action is filled Pompeian red; hover turns the rule and the word red */
+.btn{border-color:var(--ctl);color:var(--ink)}
+.btn.ghost,a.btn.ghost,.pagefoot .btn.ghost,.stepbar .btn.ghost,.vtfoot .btn.ghost,.bubble .btn.small.ghost,table.t .btn.small.ghost{border-color:var(--ctl);color:var(--ink);text-decoration:none;padding-inline:12px}
+.btn.small.ghost,.bubble .btn.small.ghost,table.t .btn.small.ghost{padding:3px 10px}
+.btn:hover,.btn.ghost:hover,a.btn.ghost:hover,.vtfoot .btn.ghost:hover,table.t .btn.small.ghost:hover{border-color:var(--red);color:var(--red)}
+.btn.primary,.btn.on,a.btn.primary{background:var(--btn);border-color:var(--btn);color:#fff}
+.btn.primary:hover,.btn.on:hover,a.btn.primary:hover{background:var(--btnh);border-color:var(--btnh);color:#fff}
+.btn.check,[data-screen=ch] #page .btn.primary:not(.pagefoot .btn,.askbox .btn,.testres+.row .btn),.stepend:has(.askbox .panel) .pagefoot .btn.primary{background:var(--paper);color:var(--ink);border-color:var(--ink)}
+.btn.check:hover,[data-screen=ch] #page .btn.primary:not(.pagefoot .btn,.askbox .btn,.testres+.row .btn):hover{background:var(--paper);border-color:var(--red);color:var(--red)}
+.pagefoot .btn.primary,.askbox .btn.primary,.testres+.row .btn.primary{background:var(--btn);border-color:var(--btn);color:#fff}
+.pagefoot .btn.primary:hover,.askbox .btn.primary:hover{background:var(--btnh);border-color:var(--btnh);color:#fff}
+.notesbtn{border:1px solid var(--ctl)}
+/* the alphabet tables: the letters are the lesson, so they stand large */
+.bigletter .tx,.bigletter [lang=el]{font-size:1.9rem;line-height:1.15}
+/* the look-up panel: tables fit (smaller type, forms may wrap), and a story drops to one column while it is open on a laptop */
+#dock table{font-size:.86rem;table-layout:auto;width:100%}#dock table td,#dock table th{white-space:normal;overflow-wrap:anywhere;padding:4px 6px}
+@media (min-width:821px) and (max-width:1500px){body:not(.nodock) #page .split{grid-template-columns:minmax(0,1fr)}}
+.searchbox{text-overflow:ellipsis}
+/* a laptop screen (about 720 to 820 high): less ornament above the greeting, so "Where would you like to start?" and the first choice show without scrolling */
+@media (min-width:821px) and (max-height:820px){
+ #page,.nodock #page{margin-top:24px;padding-top:24px}
+ .face{padding-top:78px;margin-bottom:14px;padding-bottom:12px}
+ .face::before,[data-theme=dark] .face::before{height:74px;background-size:auto}
+ .face::before{background:var(--acro) 50% 0/22px 22px no-repeat,var(--acro) 0 28px/18px 18px no-repeat,var(--acro) 100% 28px/18px 18px no-repeat,
+  var(--ped) 0 18px/100% 30px no-repeat,var(--mi) 0 52px/12.86px 18px repeat-x,linear-gradient(var(--ochre),var(--ochre)) 0 52px/100% 18px no-repeat,linear-gradient(var(--frame),var(--frame)) 0 72px/100% 1.5px no-repeat}
+ [data-theme=dark] .face::before{background:var(--acro) 50% 0/22px 22px no-repeat,var(--acro) 0 28px/18px 18px no-repeat,var(--acro) 100% 28px/18px 18px no-repeat,
+  var(--ped) 0 18px/100% 30px no-repeat,var(--mi) 0 52px/12.86px 18px repeat-x,linear-gradient(#4a3d26,#4a3d26) 0 52px/100% 18px no-repeat,linear-gradient(var(--frame),var(--frame)) 0 72px/100% 1.5px no-repeat}
+ .face .fname{font-size:2.3rem}
+ #page h1{font-size:2rem}#page h1::after{margin-top:8px}
+}
+/* the rail on a short screen: tighter, so "Practise on your phone" is never cut off */
+@media (min-width:821px) and (max-height:940px){#rail{padding:24px 30px 58px;gap:8px}#rail .brand{padding:26px 0 10px}#rail .nav a{padding:3px 10px}}
+/* the plate in the narrow gutter (1181 to 1299 wide): a proper picture, not a sliver */
+@media (min-width:1181px) and (max-width:1299px){:where(body.nodock){--look-ws:176px;--look-gut:calc(var(--look-ws,176px) + 60px)}body.nodock #page~.look-plate{--pic-h:170px}}
 /* a long unbroken line of examples wraps inside the page instead of widening it */
 #page p{overflow-wrap:anywhere}.sndt{white-space:normal}
 `;

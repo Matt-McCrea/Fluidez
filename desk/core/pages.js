@@ -16,6 +16,12 @@
   function fold(s) { try { return D.lang.fold(String(s || '')); } catch (e) { return String(s || '').toLowerCase(); } }
   function unitOf(c) { return D.unitName ? D.unitName(c) : c.band + ' · ' + c.n; }
   function levelOf(b) { return D.levelName ? D.levelName(b) : b; }
+  /* true or false: always true first (Σωστό before Λάθος), whatever order the data has */
+  function trueFirst(q) {
+    var o = q && q.options; if (!o || o.length !== 2 || typeof q.answer !== 'number') return q;
+    var t = D.tfOrder(o); if (!t || t[0] === 0) return q;
+    return Object.assign({}, q, { options: [o[1], o[0]], optionsEn: q.optionsEn && q.optionsEn.length === 2 ? [q.optionsEn[1], q.optionsEn[0]] : q.optionsEn, optionsTr: q.optionsTr && q.optionsTr.length === 2 ? [q.optionsTr[1], q.optionsTr[0]] : q.optionsTr, answer: 1 - q.answer });
+  }
   function flat(item) { var o = []; (item.paras || []).forEach(function (p) { p.forEach(function (s) { o.push(s); }); }); return o; }
   function wordsIn(item) { return flat(item).reduce(function (n, s) { return n + String(s.x).trim().split(/\s+/).length; }, 0); }
 
@@ -140,7 +146,8 @@
       var reading = D.el('div', 'reading');
       var rd = D.readCtx(c, it, part);
       (it.paras || []).forEach(function (para, pi) {
-        var blk = D.el('div', 'para'), p = null, last = null, en = [], gp = (Array.isArray(it.gaps) ? it.gaps : []).filter(function (g) { return g && g.para === pi + 1; });
+        var blk = D.el('div', 'para'), p = null, last = null, en = [], gp = (Array.isArray(it.gaps) ? it.gaps : []).filter(function (g) { return g && g.para === pi + 1; }), verse = (it.verse || []).indexOf(pi) >= 0;
+        if (verse) blk.classList.add('verse');   /* a poem (verse: paragraph indexes from 0): one line a line, left aligned */
         /* an exam text numbers its paragraphs; a gap is a blank at a point between sentences, not a sentence (not spoken, not counted, not in the sentence list) */
         function newP() {
           p = D.el('p'); blk.appendChild(p);
@@ -155,7 +162,7 @@
         }
         para.forEach(function (s, si) {
           gapsAt(si);
-          if (!p || (s.s || '') !== (last || '')) {
+          if (!p || verse || (s.s || '') !== (last || '')) {
             newP();
             if (s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s)) { p.appendChild(spk(s.s)); p.appendChild(document.createTextNode(' ')); }
             last = s.s || null;
@@ -242,6 +249,7 @@
       function keep(i, v) { saved[i] = v; setAns(akey, saved); }
       if (qs.length) qbox.appendChild(D.el('h2', null, 'Questions'));
       qs.forEach(function (q, i) {
+        q = trueFirst(q);
         var bx = D.el('div', 'stack'); bx.style.marginBottom = '18px';
         var p = D.el('p', null, (i + 1) + '. '), qt = D.el('span', null, q.q); if (D.guess(q.q, true) === 'x') qt.lang = D.lang.bcp; p.appendChild(qt); p.style.marginBottom = '2px'; bx.appendChild(p);
         var fb = D.el('div', 'fb'); fb.setAttribute('aria-live', 'polite');
@@ -258,7 +266,7 @@
             });
           });
           lock = function () { bs.forEach(function (b) { b.disabled = true; }); var sh = opts.querySelector('.btn'); if (sh) sh.remove(); };
-          bs.slice().sort(function (a, b) { return D.hash(q.q + a.textContent) < D.hash(q.q + b.textContent) ? -1 : 1; }).forEach(function (b) { opts.appendChild(b); });
+          (D.tfOrder(q.options) || bs.slice().sort(function (a, b) { return D.hash(q.q + a.textContent) < D.hash(q.q + b.textContent) ? -1 : 1; }).map(function (b) { return bs.indexOf(b); })).forEach(function (k) { opts.appendChild(bs[k]); });
           bx.appendChild(opts);
           D.qEn(q, p, bs);
           if (saved[i]) { bs[q.answer].classList.add('good'); lock(); if (saved[i].ok) { fb.className = 'fb good'; fb.textContent = 'Right.'; } }
@@ -269,8 +277,10 @@
           var keptLook = function () { f.value = saved[i].given || ''; f.readOnly = true; go.disabled = true; f.classList.remove('good', 'bad'); fb.className = 'fb'; fb.innerHTML = D.keptText(acc[0] || ''); if (shown) shown.remove(); };
           var go = D.btn('Check', 'btn small', function () {
             if (saved[i]) return; if (!f.value.trim()) { fb.className = 'fb'; fb.textContent = 'Write your answer first.'; return; }
-            var g = D.grade(f.value, { x: acc[0], alts: acc.slice(1) }); if (!g.ok && D.holds(f.value, acc)) g = { ok: true, near: false, whole: true };
+            var g = D.grade(f.value, { x: acc[0], alts: acc.slice(1) }); if (!g.ok && !g.near && D.holds(f.value, acc)) g = { ok: true, near: false, whole: true };
             D.clear(fb);
+            /* a slip of the accent (Greek): amber, the slip named, typed again */
+            if (!g.ok && g.near) { tries++; f.classList.remove('good', 'bad'); f.classList.add('near'); fb.className = 'fb near'; fb.innerHTML = D.missHead('Almost.'); fb.appendChild(document.createTextNode(D.dot(g.note || 'Look at the accents.'))); D.error({ ref: ref, q: q.q, x: acc[0], given: f.value, rule: g.note || '' }); return; }
             if (g.ok) { f.classList.add('good'); f.classList.remove('bad'); fb.className = 'fb good'; fb.textContent = g.near ? D.nearText(g) : 'Right.'; if (g.whole) { fb.appendChild(document.createTextNode(' The short answer: ')); fb.appendChild(D.target(acc[0])); } D.errorClear(ref, q.q); keep(i, { ok: true, given: f.value }); f.readOnly = true; go.disabled = true; if (shown) shown.remove(); }
             else {
               tries++; f.classList.add('bad'); fb.className = 'fb bad';
@@ -339,7 +349,7 @@
   D.screen('reading', function (host) {
     host.classList.add('wide'); markReading();
     host.appendChild(D.el('h1', null, 'Reading'));
-    host.appendChild(D.el('p', 'muted', 'Stories are the serial, read in order. Texts are separate pieces on one theme: read what interests you.'));
+    host.appendChild(D.el('p', 'muted', 'The stories are one serial: read them in order. Texts stand alone: read what interests you.'));
     var chapters = D.course().chapters || [], q = '', texts = 60, saved = readState();
     var libTopics = {}, entries = [], bands = [];
     chapters.forEach(function (c) {
@@ -525,9 +535,10 @@
         if (!g.ok && !rec.err) { rec.err = true; D.error({ ref: ref, q: 'Dictation, line ' + (i + 1), x: line.x, given: f.value, rule: '' }); }
         if (g.ok && rec.err) { D.errorClear(ref, 'Dictation, line ' + (i + 1)); rec.err = false; }
         st.got[i] = rec; save();
-        f.classList.toggle('good', g.ok); f.classList.toggle('bad', !g.ok); D.clear(fb);
-        fb.className = 'fb ' + (g.ok ? 'good' : 'bad');
+        f.classList.toggle('good', g.ok); f.classList.toggle('bad', !g.ok && !g.near); f.classList.toggle('near', !g.ok && !!g.near); D.clear(fb);
+        fb.className = 'fb ' + (g.ok ? 'good' : g.near ? 'near' : 'bad');
         if (g.ok) { fb.textContent = g.near ? D.nearText(g) : 'Right.'; }
+        else if (g.near) { fb.innerHTML = D.missHead('Almost.'); fb.appendChild(document.createTextNode(D.dot(g.note || 'Look at the accents.'))); }
         else if (tries <= 1) { D.fbText(fb, 'Not quite. ' + (latin(f.value, line) && g.note || dictHint(f.value, model(f.value, line)))); }
         else {
           D.fbText(fb, 'Not quite. Your line, with what is missing underlined and what is extra crossed out:');
@@ -846,8 +857,18 @@
     if (!it) { host.appendChild(D.el('p', 'muted', 'Nothing here yet.')); return; }
     host.classList.add('wide');
     head(host, c, 'translate', it, it.title || (it.back ? 'There and back' : 'Translation'));
+    var after = it.after || (D.lang.opensAfter || {})[it.id];
+    if (after && !D.isDone(after.split('-').slice(0, 2).join('-'), 'lesson', after) && !D.get('opened', {})[it.id]) { gate(host, it, after); return; }
     if (it.back) back(host, c, it); else workshop(host, c, it);
   });
+  /* a page that needs letters a later lesson teaches: it waits for that lesson (Greek a1-01 There and back waits for Letters 2) */
+  function gate(host, it, after) {
+    var ch = after.split('-').slice(0, 2).join('-'), cc = (D.course().chapters || []).filter(function (x) { return x.id === ch; })[0], ls = cc && (cc.lessons || []).filter(function (l) { return l.id === after; })[0];
+    var name = ls ? (ls.title || 'that lesson') : 'that lesson', box = D.el('div', 'note');
+    box.appendChild(D.el('p', null, 'This uses letters that ' + name + ' teaches. It opens when you have done that lesson.'));
+    var r = D.el('div', 'row'), a = D.el('a', 'btn primary', 'Go to ' + name); a.href = '#/ch/' + ch + '/lesson/' + after; r.appendChild(a);
+    r.appendChild(D.btn('Open it now', 'btn', function () { D.update('opened', {}, function (o) { o[it.id] = 1; }); D.reroute(); })); box.appendChild(r); host.appendChild(box);
+  }
 
   /* 3 to 6 key words of the paragraph, from the lessons of this unit, when they occur */
   function keyWords(c, text) {
@@ -925,7 +946,8 @@
         var f = fields[i], fb = fbs[i], v = f.value; if (settled(i)) return;
         if (!v.trim()) { fb.className = 'fb'; fb.textContent = ''; f.classList.remove('good', 'bad'); return; }
         any = true; var g = D.grade(v, { x: l.x, alts: l.alts, tr: l.tr, en: l.en });
-        if (g.ok) { st.ok[i] = true; D.errorClear(ref, l.en); enEls[i].classList.remove('on'); f.classList.add('good'); f.classList.remove('bad'); D.clear(fb); fb.className = 'fb good'; fb.textContent = g.near ? D.nearText(g) : 'Right.'; }
+        if (g.ok) { st.ok[i] = true; D.errorClear(ref, l.en); enEls[i].classList.remove('on'); f.classList.add('good'); f.classList.remove('bad', 'near'); D.clear(fb); fb.className = 'fb good'; fb.textContent = g.near ? D.nearText(g) : 'Right.'; }
+        else if (g.near) { st.tries[i] = (st.tries[i] || 0) + 1; f.classList.remove('good', 'bad'); f.classList.add('near'); D.clear(fb); fb.className = 'fb near'; fb.innerHTML = D.missHead('Almost.'); fb.appendChild(document.createTextNode(D.dot(g.note || 'Look at the accents.'))); }
         else {
           missLine(i, l, v); if (st.tries[i] <= 2) D.error({ ref: ref, q: l.en, x: bestAlt(v, l.x, l.alts).x, given: v, rule: l.why || '', kind: 'type', item: { en: l.en, x: l.x, alts: l.alts || [], tr: l.tr, why: l.why || '' } });
         }
@@ -934,7 +956,7 @@
     }
     function status() {
       var left = lines.filter(function (l, i) { return !settled(i); }).length;
-      var bad = []; lines.forEach(function (l, i) { var b = !settled(i) && fields[i].classList.contains('bad'); if (b) bad.push(i + 1); D.tie(fbs[i], b, !!fbs[i].firstChild); });
+      var bad = []; lines.forEach(function (l, i) { var b = !settled(i) && (fields[i].classList.contains('bad') || fields[i].classList.contains('near')); if (b) bad.push(i + 1); D.tie(fbs[i], b, !!fbs[i].firstChild); });
       bCheck.hidden = !left; if (!left) bShow.hidden = true;
       msg.className = 'fb' + (left ? '' : ' good'); msg.textContent = left ? left + (left === 1 ? ' line' : ' lines') + ' still to get right.' + (bad.length ? ' Look at line' + (bad.length > 1 ? 's ' : ' ') + bad.join(', ') + '.' : '') : 'This paragraph is finished.';
     }
@@ -1025,7 +1047,7 @@
         allOk = true;
         own.forEach(function (s, i) {
           var g = D.grade(gs[i], { x: s.x }), m = D.html('div', null, D.diff(gs[i], s.x)); m.style.padding = '6px 0';
-          if (!g.ok) { allOk = false; errs.push({ q: s.en || '', x: s.x, given: gs[i] }); }
+          if (!g.ok) { allOk = false; errs.push({ q: s.en || '', x: s.x, given: gs[i] }); if (g.near) m.appendChild(D.el('div', 'fb near', D.dot('Almost. ' + (g.note || '')))); }
           else if (g.near) m.appendChild(D.el('div', 'fb', D.nearText(g)));
           var o = D.el('div'); o.style.padding = '6px 0'; o.appendChild(D.target(s.x)); rowOf(o, m);
         });
@@ -1070,7 +1092,7 @@
 
   /* a speaker with no name is Man or Woman on the page */
   function speakerName(n) { var m = /^(Fear|Bean|Homme|Femme|Man|Vrouw|Hombre|Mujer|Мужчина|Женщина)( \d+)?$/.exec(String(n || '').trim()); return m ? ({ Fear: 'Man', Homme: 'Man', Hombre: 'Man', 'Мужчина': 'Man', Man: 'Man' }[m[1]] || 'Woman') + (m[2] || '') : n; }
-  function spk(n) { var t = speakerName(n), e = D.el('span', 'spk', t); if (t === n && D.guess(t) === 'x') { e.lang = D.lang.bcp; e.dir = D.lang.dir; } return e; }
+  function spk(n) { var t = speakerName(n), raw = t === n; if (D.lang.capSpeaker && t) t = t.charAt(0).toUpperCase() + t.slice(1); var e = D.el('span', 'spk', t); if (raw && D.guess(t) === 'x') { e.lang = D.lang.bcp; e.dir = D.lang.dir; } return e; }
   /* English of a paragraph: running text, or one line per sentence when people are talking, the name only when the speaker changes */
   function enBlock(list) {
     var d = D.el('div', 'para-en'); if (!list.some(function (s) { return s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s); })) { d.textContent = list.map(function (s) { return s.en; }).join(' '); return d; }
@@ -1278,8 +1300,18 @@
       if (t.npcEn) { var en = D.el('div', 'muted small', t.npcEn); en.hidden = true; var tg = D.btn('Show the English', 'btn small ghost', function () { en.hidden = !en.hidden; tg.textContent = en.hidden ? 'Show the English' : 'Hide the English'; tg.setAttribute('aria-expanded', en.hidden ? 'false' : 'true'); }); tg.setAttribute('aria-expanded', 'false'); b.appendChild(tg); b.appendChild(en); }
       return b;
     }
+    /* the learner's own name (D.lang.nameAnchor: the words a name follows, Με λένε ...): where the models give a name there, the reply's name, in any letters, stands in it */
+    function ownName(t, v) {
+      var A = D.lang.nameAnchor, acc = t && t.accept || [], re = /[\p{L}\p{M}]+/gu; if (!A || !v || !acc.length) return t;
+      function after(x) { var m, prev = null; re.lastIndex = 0; while ((m = re.exec(x))) { if (prev && A.test(fold(prev[0]))) return m; prev = m; } return null; }
+      var slot = acc.map(function (a) { var m = after(a); return m && /^\p{Lu}/u.test(m[0]) ? { at: m.index, end: m.index + m[0].length } : null; });
+      var m2 = slot.some(Boolean) ? after(v) : null; if (!m2) return t;
+      var rest = String(v).slice(m2.index), cut = rest.search(/[.!?;,\u00b7\u037e]/), name = (cut < 0 ? rest : rest.slice(0, cut)).trim(); if (!name) return t;
+      return Object.assign({}, t, { accept: acc.map(function (a, i) { var z = slot[i]; return z ? a.slice(0, z.at) + name + a.slice(z.end) : a; }) });
+    }
     /* under each reply that is not one of the models: a good version, with what differs, so that a mistake the talk goes past is still seen */
     function me(h, t) {
+      t = ownName(t, h.given);
       var b = D.el('div', 'bubble me'); b.lang = D.lang.bcp; b.dir = D.lang.dir; b.textContent = h.given || '(no reply)';
       if (h.fix) { var fx = D.el('div', 'small'); fx.appendChild(document.createTextNode('Mind the accents: ')); fx.appendChild(D.target(h.fix, { plain: true })); b.appendChild(fx); }
       var acc = t && t.accept || [];
@@ -1462,7 +1494,7 @@
       var row = D.el('div', 'row');
       var send = D.btn('Reply', 'btn primary', function () { D.whenReady(reply); });
       function reply() {
-        var v = f.value.trim(); if (!v) { fb.className = 'fb'; fb.textContent = 'Write your reply first.'; f.focus(); return; } var r = accepted(t, v);
+        var v = f.value.trim(); if (!v) { fb.className = 'fb'; fb.textContent = 'Write your reply first.'; f.focus(); return; } var r = accepted(ownName(t, v), v);
         /* the writing check that answers later (Irish): the reply waits for it */
         if (r.ok && r.wait) { send.disabled = true; r.wait.then(function (n) { send.disabled = false; if (f.value.trim() !== v) return; var r2 = n ? { ok: false, missing: [], note: n } : r; r2.wait = null; answer(v, r2); }); return; }
         answer(v, r);

@@ -14,6 +14,11 @@ const bare = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('
 /* function words and forms of the first units, by hand: lower-case form = [Greek, English, note] cards */
 const HAND = {
   'σας': [['σας', 'you, your (to you, of you)', 'weak pronoun: polite or plural']],
+  /* the article's object and genitive forms (tools/el/src/function-words.json), also weak pronouns */
+  'την': [['την', 'the (feminine, object); her', 'article, or weak pronoun']], 'τη': [['τη(ν)', 'the (feminine, object); her', 'την before most consonants']],
+  'της': [['της', 'of the (feminine); her, to her', 'article, or weak pronoun']], 'τον': [['τον', 'the (masculine, object); him', 'article, or weak pronoun']],
+  'του': [['του', 'of the (masculine, neuter); his, him, to him', 'article, or weak pronoun']], 'τους': [['τους', 'the (masculine plural, object); them, their', 'article, or weak pronoun']],
+  'οι': [['οι', 'the (masculine and feminine plural)', 'article']], 'τα': [['τα', 'the (neuter plural); them', 'article, or weak pronoun']],
   'τις': [['τις', 'the (feminine plural, object); them (feminine)', 'article or weak pronoun']],
   'στα': [['στα', 'in the, at the, to the (neuter plural)', 'σε + τα']],
   'στους': [['στους', 'in the, at the, to the (masculine plural)', 'σε + τους']],

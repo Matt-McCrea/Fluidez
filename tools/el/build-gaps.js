@@ -81,9 +81,9 @@ function options(a, x, cands, r, want) {
 /* ---- Ρήματα -------------------------------------------------------------------------------------------- */
 const VNOTE = {
   pres: 'the present: now, or as a habit', aor: 'the simple past: once, finished', impf: 'the past continuous: going on, or a habit',
-  futC: 'θα and the present form: going on or repeated', futS: 'θα and the simple form: once', subj: 'να and the simple form: once',
+  futC: 'θα and the present form: going on or repeated', futS: 'θα and the dependent form: once', subj: 'να and the dependent form: once',
   subjC: 'να and the present form: going on or repeated', impC: 'the command from the present stem: keep doing it',
-  impS: 'the command from the simple stem: once', perf: 'έχω and the form after θα: done, by now', ppf: 'είχα and the form after θα: done before then',
+  impS: 'the command from the dependent stem: once', perf: 'έχω and the perfect form: done, by now', ppf: 'είχα and the perfect form: done before then',
   mpres: 'the -μαι present', maor: 'the -μαι simple past (-ηκα)'
 };
 function rimata(f) {
@@ -129,10 +129,10 @@ function rimata(f) {
 
 /* ---- Όψη ------------------------------------------------------------------------------------------------ */
 const ONOTE = {
-  'fut.C': 'θα with the present form: going on, or again and again.', 'fut.S': 'θα with the simple form: one act, done once.',
-  'na.C': 'να with the present form: going on, or again and again.', 'na.S': 'να with the simple form: one act.',
-  'neg.C': 'μην with the present form: never, or not as a habit.', 'neg.S': 'μην with the simple form: not this one time.',
-  'imp.C': 'The command from the present stem: keep doing it, or always.', 'imp.S': 'The command from the simple stem: once, now.',
+  'fut.C': 'θα with the present form: going on, or again and again.', 'fut.S': 'θα with the dependent form: one act, done once.',
+  'na.C': 'να with the present form: going on, or again and again.', 'na.S': 'να with the dependent form: one act.',
+  'neg.C': 'μην with the present form: never, or not as a habit.', 'neg.S': 'μην with the dependent form: not this one time.',
+  'imp.C': 'The command from the present stem: keep doing it, or always.', 'imp.S': 'The command from the dependent stem: once, now.',
   'past.C': 'The past continuous (imperfect): going on, or a habit.', 'past.S': 'The simple past (aorist): once, finished.'
 };
 function opsi(f) {

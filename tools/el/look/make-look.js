@@ -19,6 +19,8 @@ ids.forEach(id => {
 const has = id => !!pieces[id];
 /* units, stories (<unit>-s1), texts (<unit>-t1, -t2): hand tables; texts from the band's pool, never the unit's or the story's piece, never the same twice running */
 const units = {}, stories = {}, texts = {};
+/* the reading shelf's texts (lib-<band>-<shelf>): hand set */
+Object.keys(T.library || {}).forEach(k => { if (!has(T.library[k])) throw new Error('library ' + k + ' ' + T.library[k]); texts[k] = T.library[k]; });
 Object.keys(T.units).forEach(u => { if (!has(T.units[u])) throw new Error('unit ' + u + ' piece ' + T.units[u]); units[u] = T.units[u]; });
 Object.keys(T.stories).forEach(u => { if (!has(T.stories[u])) throw new Error('story ' + u + ' ' + T.stories[u]); stories[u + '-s1'] = T.stories[u]; stories[u + '-story'] = T.stories[u]; });
 const cur = {}; let last = '';

@@ -56,7 +56,7 @@
    "id": "a2-07-l1",
    "title": "I got up, I was born",
    "canDo": "say what you did with the past of -ομαι verbs, and tell the main events of a life",
-   "intro": "The past of most -ομαι verbs ends in -θηκα or -τηκα, with a second stem in -θώ or -τώ. Also the words for a life: born, in love, married, split up.",
+   "intro": "The past of most -ομαι verbs ends in -θηκα or -τηκα, with a dependent stem in -θώ or -τώ. Also the words for a life: born, in love, married, split up.",
    "words": [
     {
      "x": "σηκώνομαι (σηκώθηκα, θα σηκωθώ)",
@@ -122,7 +122,7 @@
     },
     {
      "t": "p",
-     "html": "Most <i>-ομαι, -άμαι</i> and <i>-ιέμαι</i> verbs have a past in <i>-θηκα</i> or <i>-τηκα</i>. Learn each one with its second stem, the form after <i>θα</i> and <i>να</i>. There is never an <i>ε</i> in front."
+     "html": "Most <i>-ομαι, -άμαι</i> and <i>-ιέμαι</i> verbs have a past in <i>-θηκα</i> or <i>-τηκα</i>. Learn each one with its dependent stem, the form after <i>θα</i> and <i>να</i>. There is never an <i>ε</i> in front."
     },
     {
      "t": "table",
@@ -245,13 +245,13 @@
        "εγώ",
        "σηκώθηκα",
        "θα σηκωθώ",
-       "I got up, I'll get up"
+       "I got up, I’ll get up"
       ],
       [
        "εσύ",
        "σηκώθηκες",
        "θα σηκωθείς",
-       "you got up, you'll get up"
+       "you got up, you’ll get up"
       ],
       [
        "αυτός, αυτή",
@@ -263,19 +263,19 @@
        "εμείς",
        "σηκωθήκαμε",
        "θα σηκωθούμε",
-       "we got up, we'll get up"
+       "we got up, we’ll get up"
       ],
       [
        "εσείς",
        "σηκωθήκατε",
        "θα σηκωθείτε",
-       "you got up, you'll get up"
+       "you got up, you’ll get up"
       ],
       [
        "αυτοί, αυτές",
        "σηκώθηκαν",
        "θα σηκωθούν",
-       "they got up, they'll get up"
+       "they got up, they’ll get up"
       ]
      ],
      "targetCols": [
@@ -302,7 +302,7 @@
       "<i>Ερωτεύτηκε έναν νέο.</i> She fell in love with a young man. <i>ερωτεύομαι</i> takes the accusative with no preposition: <i>Τον ερωτεύτηκα.</i> I fell in love with him.",
       "<i>Παντρεύτηκαν το 1965.</i> They got married in 1965. <i>Παντρεύτηκε τον Γιώργο</i> and <i>Παντρεύτηκε με τον Γιώργο</i> both mean she married Giorgos.",
       "<i>Χώρισαν.</i> They split up. <i>χωρίζω</i> is an ordinary verb: <i>χώρισα, θα χωρίσω</i>.",
-      "<i>ο γάμος</i>: the wedding, the marriage; <i>η αγάπη</i>: love; <i>Είναι ερωτευμένοι.</i> They're in love."
+      "<i>ο γάμος</i>: the wedding, the marriage; <i>η αγάπη</i>: love; <i>Είναι ερωτευμένοι.</i> They’re in love."
      ]
     },
     {
@@ -313,7 +313,7 @@
      "t": "list",
      "items": [
       "<i>Χτύπησε το ξυπνητήρι.</i> The alarm went off. (<i>χτυπάω</i>: ring)",
-      "<i>Είμαι ξύπνιος από τις έξι.</i> I've been awake since six.",
+      "<i>Είμαι ξύπνιος από τις έξι.</i> I’ve been awake since six.",
       "<i>Είδα ένα όνειρο.</i> I had a dream.",
       "<i>η πετσέτα, η οδοντόβουρτσα</i>: towel, toothbrush",
       "<i>Θύμωσα.</i> I got angry. <i>θυμώνω</i> is an ordinary verb: <i>θύμωσα, θα θυμώσω</i>."
@@ -332,15 +332,15 @@
       },
       {
        "x": "Δεν χτύπησε το ξυπνητήρι!",
-       "en": "The alarm didn't go off!"
+       "en": "The alarm didn’t go off!"
       },
       {
        "x": "Αύριο θα σηκωθώ νωρίς.",
-       "en": "Tomorrow I'll get up early."
+       "en": "Tomorrow I’ll get up early."
       },
       {
        "x": "Πρέπει να κοιμηθείς. Είσαι πολύ κουρασμένος.",
-       "en": "You need to sleep. You're very tired."
+       "en": "You need to sleep. You’re very tired."
       },
       {
        "x": "Η γιαγιά μου γεννήθηκε στη Θεσσαλονίκη.",
@@ -356,7 +356,7 @@
       },
       {
        "x": "Σήκω! Είναι οχτώ!",
-       "en": "Get up! It's eight!"
+       "en": "Get up! It’s eight!"
       },
       {
        "x": "Θυμήθηκες την πετσέτα σου;",
@@ -443,14 +443,14 @@
       },
       {
        "q": "Αύριο θα ___ νωρίς.",
-       "en": "Tomorrow I'll get up early.",
+       "en": "Tomorrow I’ll get up early.",
        "options": [
         "σηκώθηκα",
         "σηκώνομαι",
         "σηκωθώ"
        ],
        "answer": 2,
-       "why": "One act after θα: the second stem, σηκωθώ."
+       "why": "One act after θα: the dependent stem, σηκωθώ."
       },
       {
        "q": "Πού ___, κυρία Κική;",
@@ -476,7 +476,7 @@
       },
       {
        "q": "___! Είναι οχτώ και μισή!",
-       "en": "Get up! (friend) It's half past eight!",
+       "en": "Get up! (friend) It’s half past eight!",
        "options": [
         "Σηκωθείτε",
         "Σήκω",
@@ -487,7 +487,7 @@
       },
       {
        "x": "Ο αδερφός μου και η γυναίκα του χώρισαν πέρσι.",
-       "q": "What happened to the speaker's brother last year?",
+       "q": "What happened to the speaker’s brother last year?",
        "options": [
         "He got married.",
         "He fell in love.",
@@ -501,11 +501,11 @@
        "q": "Why did the speaker get up at ten?",
        "options": [
         "I was ill.",
-        "The alarm didn't go off.",
+        "The alarm didn’t go off.",
         "It was Sunday."
        ],
        "answer": 1,
-       "why": "Δεν χτύπησε το ξυπνητήρι = the alarm didn't go off."
+       "why": "Δεν χτύπησε το ξυπνητήρι = the alarm didn’t go off."
       },
       {
        "x": "Είμαι ξύπνιος από τις πέντε. Είδα ένα άσχημο όνειρο.",
@@ -557,13 +557,13 @@
       {
        "q": "Αύριο θα ___ στις έξι. (σηκώνομαι, εγώ)",
        "x": "σηκωθώ",
-       "en": "Tomorrow I'll get up at six.",
+       "en": "Tomorrow I’ll get up at six.",
        "why": "After θα, one act: σηκωθώ."
       },
       {
        "q": "Είναι αργά. Πρέπει να ___ τώρα. (κοιμάμαι, εσύ)",
        "x": "κοιμηθείς",
-       "en": "It's late. You have to go to sleep now.",
+       "en": "It’s late. You have to go to sleep now.",
        "why": "After να, one act: κοιμηθείς."
       },
       {
@@ -616,7 +616,7 @@
        "x": "Σηκωθείτε!"
       },
       {
-       "en": "Tomorrow we'll get up early.",
+       "en": "Tomorrow we’ll get up early.",
        "x": "Αύριο θα σηκωθούμε νωρίς.",
        "alts": [
         "Θα σηκωθούμε νωρίς αύριο."
@@ -634,7 +634,7 @@
        "x": "Είδα ένα όνειρο."
       },
       {
-       "en": "The alarm clock didn't go off.",
+       "en": "The alarm clock didn’t go off.",
        "x": "Δεν χτύπησε το ξυπνητήρι.",
        "alts": [
         "Το ξυπνητήρι δεν χτύπησε."
@@ -794,7 +794,7 @@
       "<i>Χάρηκα πολύ για σένα.</i> I was so glad for you.",
       "<i>Τι έγινε;</i> What happened?",
       "<i>Έγινε γιατρός.</i> He became a doctor. No article after <i>γίνομαι</i>, as after <i>είμαι</i>.",
-      "<i>Κάθομαι εδώ.</i> I'm sitting here. <i>Κάθισα εδώ.</i> I sat down here.",
+      "<i>Κάθομαι εδώ.</i> I’m sitting here. <i>Κάθισα εδώ.</i> I sat down here.",
       "<i>Κάτσε!</i> or <i>Κάθισε!</i> Sit down! (friend); <i>Καθίστε!</i> (polite)"
      ]
     },
@@ -810,11 +810,11 @@
      "t": "list",
      "items": [
       "<i>ξαφνιάζομαι, ξαφνιάστηκα</i>: be surprised",
-      "<i>αστειεύομαι, αστειεύτηκα</i>: joke (<i>Αστειεύομαι!</i> I'm joking!)",
+      "<i>αστειεύομαι, αστειεύτηκα</i>: joke (<i>Αστειεύομαι!</i> I’m joking!)",
       "<i>ντρέπομαι, ντράπηκα</i>: be shy, be ashamed or embarrassed (the past has <i>-ηκα</i> with no <i>θ</i> or <i>τ</i>)",
       "<i>ζηλεύω, ζήλεψα</i>: be jealous, an ordinary verb",
       "<i>η χαρά</i>: joy (<i>Τι χαρά!</i> How lovely!); <i>η έκπληξη</i>: surprise (<i>Τι έκπληξη!</i> What a surprise!)",
-      "<i>η αγωνία</i>: suspense, worry, never pain (<i>Περιμένω με αγωνία.</i> I'm waiting anxiously.)"
+      "<i>η αγωνία</i>: suspense, worry, never pain (<i>Περιμένω με αγωνία.</i> I’m waiting anxiously.)"
      ]
     },
     {
@@ -879,7 +879,7 @@
     },
     {
      "t": "p",
-     "html": "<i>περήφανος για</i>: proud of; <i>ενθουσιασμένος με</i>: thrilled with. <i>περίεργος</i> is curious (<i>Είμαι περίεργη.</i> I'm curious) and also strange (<i>ένα περίεργο όνειρο</i>, a strange dream)."
+     "html": "<i>περήφανος για</i>: proud of; <i>ενθουσιασμένος με</i>: thrilled with. <i>περίεργος</i> is curious (<i>Είμαι περίεργη.</i> I’m curious) and also strange (<i>ένα περίεργο όνειρο</i>, a strange dream)."
     },
     {
      "t": "ex",
@@ -898,7 +898,7 @@
       },
       {
        "x": "Κάτσε! Θα φέρω καφέ.",
-       "en": "Sit down! I'll bring some coffee."
+       "en": "Sit down! I’ll bring some coffee."
       },
       {
        "x": "Ξαφνιάστηκα, γιατί η πόρτα ήταν ανοιχτή.",
@@ -910,11 +910,11 @@
       },
       {
        "x": "Η κόρη μου τελείωσε το σχολείο. Είμαι πολύ περήφανος.",
-       "en": "My daughter has finished school. I'm very proud."
+       "en": "My daughter has finished school. I’m very proud."
       },
       {
        "x": "Είμαι αγχωμένη. Αύριο ξεκινάω καινούργια δουλειά.",
-       "en": "I'm stressed. Tomorrow I start a new job."
+       "en": "I’m stressed. Tomorrow I start a new job."
       },
       {
        "x": "Ήταν πολύ απογοητευμένοι: το σινεμά ήταν κλειστό.",
@@ -947,7 +947,7 @@
      "help": "Pick the one that fits.",
      "items": [
       {
-       "q": "You're leaving after meeting someone for the first time. What do you say?",
+       "q": "You’re leaving after meeting someone for the first time. What do you say?",
        "options": [
         "Χαίρω πολύ.",
         "Καλή αρχή!",
@@ -990,7 +990,7 @@
       },
       {
        "q": "___, κυρία Κική! Θα φέρω καφέ.",
-       "en": "Sit down, Mrs Kiki! (polite) I'll bring some coffee.",
+       "en": "Sit down, Mrs Kiki! (polite) I’ll bring some coffee.",
        "options": [
         "Καθίστε",
         "Κάτσε",
@@ -1030,7 +1030,7 @@
         "No, he was joking."
        ],
        "answer": 2,
-       "why": "Αστειεύομαι = I'm joking."
+       "why": "Αστειεύομαι = I’m joking."
       },
       {
        "x": "Η κόρη μου είναι πολύ ήσυχη, αλλά ο γιος μου δεν σταματάει να μιλάει.",
@@ -1058,7 +1058,7 @@
       {
        "q": "Ο Νίκος ___ πολύ, γιατί δεν ήρθαμε στη γιορτή του. (στενοχωριέμαι)",
        "x": "στενοχωρήθηκε",
-       "en": "Nikos got very upset, because we didn't come to his name day."
+       "en": "Nikos got very upset, because we didn’t come to his name day."
       },
       {
        "q": "Η μαμά μου ___ όταν είδε το δώρο. (ξαφνιάζομαι)",
@@ -1091,7 +1091,7 @@
       {
        "q": "Ο μικρός δεν είπε τίποτα, γιατί ___. (ντρέπομαι)",
        "x": "ντράπηκε",
-       "en": "The little boy didn't say anything, because he was shy."
+       "en": "The little boy didn’t say anything, because he was shy."
       }
      ]
     },
@@ -1109,7 +1109,7 @@
        "x": "Η κυρία Κική κάθισε δίπλα στον Τομ."
       },
       {
-       "en": "I'm very excited about the trip.",
+       "en": "I’m very excited about the trip.",
        "x": "Είμαι πολύ ενθουσιασμένος με το ταξίδι."
       },
       {
@@ -1121,7 +1121,7 @@
        "x": "Το σπίτι είναι πολύ ήσυχο."
       },
       {
-       "en": "What a surprise! I didn't know.",
+       "en": "What a surprise! I didn’t know.",
        "x": "Τι έκπληξη! Δεν το ήξερα."
       }
      ]
@@ -1164,7 +1164,7 @@
        ]
       },
       {
-       "en": "I'm very proud. (a woman speaking)",
+       "en": "I’m very proud. (a woman speaking)",
        "x": "Είμαι πολύ περήφανη."
       },
       {
@@ -1175,7 +1175,7 @@
        ]
       },
       {
-       "en": "I'm joking!",
+       "en": "I’m joking!",
        "x": "Αστειεύομαι!"
       }
      ]
@@ -1294,7 +1294,7 @@
      "rows": [
       [
        "Θα ήθελα να κλείσω ένα δωμάτιο.",
-       "I'd like to book a room."
+       "I’d like to book a room."
       ],
       [
        "Υπάρχει διαθέσιμο δωμάτιο;",
@@ -1375,7 +1375,7 @@
      "items": [
       {
        "x": "Θα ήθελα να κλείσω ένα μονόκλινο για δύο νύχτες.",
-       "en": "I'd like to book a single room for two nights."
+       "en": "I’d like to book a single room for two nights."
       },
       {
        "x": "Υπάρχει διαθέσιμο δίκλινο για το Σαββατοκύριακο;",
@@ -1387,7 +1387,7 @@
       },
       {
        "x": "Το δωμάτιο είναι στον τέταρτο όροφο, αλλά υπάρχει ασανσέρ.",
-       "en": "The room is on the fourth floor, but there's a lift."
+       "en": "The room is on the fourth floor, but there’s a lift."
       },
       {
        "x": "Η προκαταβολή είναι πενήντα ευρώ.",
@@ -1403,7 +1403,7 @@
       },
       {
        "x": "Το κλιματιστικό δεν λειτουργεί.",
-       "en": "The air conditioning isn't working."
+       "en": "The air conditioning isn’t working."
       }
      ]
     },
@@ -1483,7 +1483,7 @@
        "why": "η διανυκτέρευση = one night, in prices."
       },
       {
-       "q": "You're travelling alone. What room do you ask for?",
+       "q": "You’re travelling alone. What room do you ask for?",
        "options": [
         "ένα μονόκλινο",
         "ένα δίκλινο",
@@ -1527,7 +1527,7 @@
       },
       {
        "x": "Το δίκλινο κοστίζει 80 ευρώ τη νύχτα, με πρωινό.",
-       "q": "What's included in the price?",
+       "q": "What’s included in the price?",
        "options": [
         "dinner",
         "a sea view",
@@ -1538,14 +1538,14 @@
       },
       {
        "x": "Το ξενοδοχείο έχει ασανσέρ, αλλά το κλιματιστικό στο δωμάτιο δεν λειτουργεί.",
-       "q": "What's wrong?",
+       "q": "What’s wrong?",
        "options": [
-        "There's no lift.",
-        "The air conditioning doesn't work.",
+        "There’s no lift.",
+        "The air conditioning doesn’t work.",
         "The room is too small."
        ],
        "answer": 1,
-       "why": "Το κλιματιστικό δεν λειτουργεί = the air conditioning doesn't work."
+       "why": "Το κλιματιστικό δεν λειτουργεί = the air conditioning doesn’t work."
       },
       {
        "x": "Χρειάζεστε προκαταβολή; Ναι, εκατό ευρώ.",
@@ -1568,7 +1568,7 @@
       {
        "q": "Θα ήθελα να ___ ένα δωμάτιο για δύο νύχτες. (book)",
        "x": "κλείσω",
-       "en": "I'd like to book a room for two nights.",
+       "en": "I’d like to book a room for two nights.",
        "why": "κλείνω δωμάτιο = book a room; after να: κλείσω."
       },
       {
@@ -1595,7 +1595,7 @@
       {
        "q": "Η τιμή του ___ είναι πολύ καλή. (το ξενοδοχείο)",
        "x": "ξενοδοχείου",
-       "en": "The hotel's price is very good."
+       "en": "The hotel’s price is very good."
       },
       {
        "q": "Ένα μονόκλινο ή ένα ___; (double room)",
@@ -1615,7 +1615,7 @@
      "help": "Type the Greek. Polite, to the hotel.",
      "items": [
       {
-       "en": "I'd like to book a room.",
+       "en": "I’d like to book a room.",
        "x": "Θα ήθελα να κλείσω ένα δωμάτιο.",
        "alts": [
         "Θα ήθελα να κλείσω δωμάτιο.",
@@ -1693,7 +1693,7 @@
        "alts": [
         "Ντυνόμαστε στο δωμάτιο."
        ],
-       "en": "We're getting dressed in the room.",
+       "en": "We’re getting dressed in the room.",
        "why": "We: ντυνόμαστε, with the stress on -όμαστε."
       },
       {
@@ -1730,7 +1730,7 @@
        "alts": [
         "Αύριο θα σου το φέρω."
        ],
-       "en": "I'll bring it to you tomorrow.",
+       "en": "I’ll bring it to you tomorrow.",
        "why": "Two pronouns: σου before το."
       },
       {
@@ -1804,7 +1804,7 @@
    "id": "a2-07-story",
    "title": "Thessaloniki, 1962",
    "band": "A2",
-   "recap": "Tom found a tin marked «Θεσσαλονίκη 1962» in the booth of the Avra. Mr Stavros saw that the reel inside is 16 mm, too small for the cinema's projector. Ifi, Kiki's grandniece, wants it scanned at the Cinema Museum in Thessaloniki. In a dress shop Kiki said only: a young man, in Thessaloniki, she was eighteen. His name was Alekos.",
+   "recap": "Tom found a tin marked «Θεσσαλονίκη 1962» in the booth of the Avra. Mr Stavros saw that the reel inside is 16 mm, too small for the cinema’s projector. Ifi, Kiki’s grandniece, wants it scanned at the Cinema Museum in Thessaloniki. In a dress shop Kiki said only: a young man, in Thessaloniki, she was eighteen. His name was Alekos.",
    "cast": [
     [
      "Τομ",
@@ -1816,7 +1816,7 @@
     ],
     [
      "Ίφη",
-     "Ifi, 26, Kiki's grandniece, a film student"
+     "Ifi, 26, Kiki’s grandniece, a film student"
     ]
    ],
    "paras": [
@@ -1831,7 +1831,7 @@
      },
      {
       "x": "Η κυρία Κική τον περίμενε στις οχτώ, αλλά το πρωί δεν χτύπησε το ξυπνητήρι.",
-      "en": "Mrs Kiki was expecting him at eight, but in the morning the alarm didn't go off."
+      "en": "Mrs Kiki was expecting him at eight, but in the morning the alarm didn’t go off."
      },
      {
       "x": "Ο Τομ σηκώθηκε στις εννιά, ντύθηκε σε πέντε λεπτά και έτρεξε στο σινεμά χωρίς πρωινό.",
@@ -1849,12 +1849,12 @@
      },
      {
       "x": "Συγγνώμη, κυρία Κική! Δεν χτύπησε το ξυπνητήρι.",
-      "en": "Sorry, Mrs Kiki! The alarm didn't go off.",
+      "en": "Sorry, Mrs Kiki! The alarm didn’t go off.",
       "s": "Τομ"
      },
      {
       "x": "Κάτσε, Τομ. Σήμερα θα σας πω μια ιστορία.",
-      "en": "Sit down, Tom. Today I'll tell you both a story.",
+      "en": "Sit down, Tom. Today I’ll tell you both a story.",
       "s": "κυρία Κική"
      },
      {
@@ -1880,7 +1880,7 @@
      },
      {
       "x": "Ο πατέρας μου με έστειλε στη Θεσσαλονίκη, στη θεία μου.",
-      "en": "My father sent me to Thessaloniki, to my aunt's.",
+      "en": "My father sent me to Thessaloniki, to my aunt’s.",
       "s": "κυρία Κική"
      },
      {
@@ -1890,12 +1890,12 @@
      },
      {
       "x": "Στο σινεμά γνώρισα τον Αλέκο. Ήταν ο βοηθός του μηχανικού προβολής.",
-      "en": "At the cinema I met Alekos. He was the projectionist's assistant.",
+      "en": "At the cinema I met Alekos. He was the projectionist’s assistant.",
       "s": "κυρία Κική"
      },
      {
       "x": "Είχε την κάμερα ενός φίλου του και τα τράβηξε όλα: τη θάλασσα, τα πλοία, τον κόσμο.",
-      "en": "He had a friend's camera, and he filmed everything: the sea, the ships, the people.",
+      "en": "He had a friend’s camera, and he filmed everything: the sea, the ships, the people.",
       "s": "κυρία Κική"
      },
      {
@@ -1910,7 +1910,7 @@
      },
      {
       "x": "Δεν του είπα τίποτα για τον Αλέκο, αλλά κάτι έμαθε.",
-      "en": "I didn't tell him anything about Alekos, but he found something out.",
+      "en": "I didn’t tell him anything about Alekos, but he found something out.",
       "s": "κυρία Κική"
      },
      {
@@ -1931,7 +1931,7 @@
      },
      {
       "x": "Δεν ήξερα ότι υπάρχει αυτή η μπομπίνα. Τη βρήκες εσύ, Τομ.",
-      "en": "I didn't know this reel existed. You found it, Tom.",
+      "en": "I didn’t know this reel existed. You found it, Tom.",
       "s": "κυρία Κική"
      },
      {
@@ -1941,7 +1941,7 @@
      },
      {
       "x": "Θα έρθω μαζί σου.",
-      "en": "I'll come with you.",
+      "en": "I’ll come with you.",
       "s": "Τομ"
      },
      {
@@ -1989,7 +1989,7 @@
     },
     {
      "x": "θα σας πω",
-     "en": "I'll tell you (both)"
+     "en": "I’ll tell you (both)"
     },
     {
      "x": "σήκωσε",
@@ -2005,7 +2005,7 @@
     },
     {
      "x": "στη θεία μου",
-     "en": "to my aunt's"
+     "en": "to my aunt’s"
     },
     {
      "x": "το ταμείο",
@@ -2069,7 +2069,7 @@
      "q": "Why was Tom late?",
      "options": [
       "He missed the bus.",
-      "His alarm didn't go off.",
+      "His alarm didn’t go off.",
       "He was ill."
      ],
      "answer": 1
@@ -2079,15 +2079,15 @@
      "options": [
       "with her aunt",
       "in a hotel",
-      "with Alekos's family"
+      "with Alekos’s family"
      ],
      "answer": 0
     },
     {
-     "q": "What was Kiki's job that summer?",
+     "q": "What was Kiki’s job that summer?",
      "options": [
       "She worked in a hotel.",
-      "She was a projectionist's assistant.",
+      "She was a projectionist’s assistant.",
       "She sold tickets at a cinema."
      ],
      "answer": 2
@@ -2095,9 +2095,9 @@
     {
      "q": "Who was Alekos?",
      "options": [
-      "the projectionist's assistant",
+      "the projectionist’s assistant",
       "the owner of the cinema",
-      "Kiki's cousin"
+      "Kiki’s cousin"
      ],
      "answer": 0
     },
@@ -2105,7 +2105,7 @@
      "q": "What happened in September?",
      "options": [
       "Alekos came to Athens.",
-      "Kiki's father took her back to Athens.",
+      "Kiki’s father took her back to Athens.",
       "The cinema closed."
      ],
      "answer": 1
@@ -2144,7 +2144,7 @@
  "texts": [
   {
    "id": "a2-07-t1",
-   "title": "The hotel's answer",
+   "title": "The hotel’s answer",
    "band": "A2",
    "paras": [
     [
@@ -2239,7 +2239,7 @@
     },
     {
      "x": "σας περιμένουμε",
-     "en": "we look forward to seeing you (we're expecting you)"
+     "en": "we look forward to seeing you (we’re expecting you)"
     },
     {
      "x": "σας κλείσαμε",
@@ -2347,7 +2347,7 @@
     [
      {
       "x": "Η κυρία Ουρανία είναι ενενήντα χρονών και μένει στο Παγκράτι, στο σπίτι της οικογένειάς της.",
-      "en": "Mrs Urania is ninety and lives in Pangrati, in her family's house."
+      "en": "Mrs Urania is ninety and lives in Pangrati, in her family’s house."
      },
      {
       "x": "Δεν έφυγε ποτέ από τον δρόμο της.",
@@ -2379,7 +2379,7 @@
      },
      {
       "x": "Τη δεκαετία του '70 άνοιξε ένα μικρό μαγαζί με ρούχα για παιδιά, δίπλα στο σπίτι.",
-      "en": "In the seventies she opened a small children's clothes shop, next to the house."
+      "en": "In the seventies she opened a small children’s clothes shop, next to the house."
      },
      {
       "x": "«Τον πρώτο μήνα ήμουν πολύ αγχωμένη. Μετά όλα πήγαν καλά.»",
@@ -2459,12 +2459,12 @@
      "options": [
       "a café",
       "a bakery",
-      "a children's clothes shop"
+      "a children’s clothes shop"
      ],
      "answer": 2
     },
     {
-     "q": "How did she feel in the shop's first month?",
+     "q": "How did she feel in the shop’s first month?",
      "options": [
       "proud",
       "stressed",
@@ -2485,7 +2485,7 @@
      "q": "What is she proud of?",
      "options": [
       "her shop",
-      "her children's jobs",
+      "her children’s jobs",
       "her street and its neighbours"
      ],
      "answer": 2
@@ -2519,7 +2519,7 @@
      },
      {
       "x": "Καλησπέρα σας. Θα ήθελα να κλείσω δύο δωμάτια για τον Ιούλιο.",
-      "en": "Good evening. I'd like to book two rooms for July.",
+      "en": "Good evening. I’d like to book two rooms for July.",
       "s": "Ίφη"
      },
      {
@@ -2584,7 +2584,7 @@
      },
      {
       "x": "Στον τρίτο, με θέα στη θάλασσα. Υπάρχει και ασανσέρ.",
-      "en": "On the third, with a sea view. There's a lift too.",
+      "en": "On the third, with a sea view. There’s a lift too.",
       "s": "Υπάλληλος"
      },
      {
@@ -2599,12 +2599,12 @@
      },
      {
       "x": "Στο όνομα Τομ Έβανς. Αυτός θα πληρώσει την προκαταβολή.",
-      "en": "In the name of Tom Evans. He'll pay the deposit.",
+      "en": "In the name of Tom Evans. He’ll pay the deposit.",
       "s": "Ίφη"
      },
      {
       "x": "Ευχαριστώ. Θα σας στείλω ένα μήνυμα με όλα. Σας περιμένουμε!",
-      "en": "Thank you. I'll send you a message with everything. We look forward to seeing you!",
+      "en": "Thank you. I’ll send you a message with everything. We look forward to seeing you!",
       "s": "Υπάλληλος"
      },
      {
@@ -2672,7 +2672,7 @@
      ]
     },
     {
-     "q": "Breakfast from ___ o'clock",
+     "q": "Breakfast from ___ o’clock",
      "accept": [
       "7",
       "εφτά",
@@ -2750,7 +2750,7 @@
     },
     {
      "x": "Αύριο θα σηκωθεί νωρίς, γιατί το τρένο φεύγει στις εφτά.",
-     "en": "Tomorrow she'll get up early, because the train leaves at seven."
+     "en": "Tomorrow she’ll get up early, because the train leaves at seven."
     },
     {
      "x": "Η γιαγιά μου γεννήθηκε στη Θεσσαλονίκη.",
@@ -2766,11 +2766,11 @@
  "translate": [
   {
    "id": "a2-07-tr1",
-   "title": "Kiki's summer",
+   "title": "Kiki’s summer",
    "intro": "Mrs Kiki tells her story again. The ticket window is το ταμείο; the assistant is ο βοηθός; the projectionist is ο μηχανικός προβολής.",
    "lines": [
     {
-     "en": "In the summer of 1962 I went to Thessaloniki, to my aunt's.",
+     "en": "In the summer of 1962 I went to Thessaloniki, to my aunt’s.",
      "x": "Το καλοκαίρι του 1962 πήγα στη Θεσσαλονίκη, στη θεία μου.",
      "alts": [
       "Το καλοκαίρι του 1962 πήγα στη Θεσσαλονίκη στη θεία μου.",
@@ -2788,7 +2788,7 @@
      ]
     },
     {
-     "en": "There I met Alekos, the projectionist's assistant.",
+     "en": "There I met Alekos, the projectionist’s assistant.",
      "x": "Εκεί γνώρισα τον Αλέκο, τον βοηθό του μηχανικού προβολής.",
      "alts": [
       "Γνώρισα εκεί τον Αλέκο, τον βοηθό του μηχανικού προβολής.",
@@ -2848,7 +2848,7 @@
     },
     {
      "x": "Το πρωί δεν χτύπησε το ξυπνητήρι, και σηκώθηκα στις εννιά.",
-     "en": "In the morning the alarm didn't go off, and I got up at nine.",
+     "en": "In the morning the alarm didn’t go off, and I got up at nine.",
      "s": "Τομ"
     },
     {
@@ -2863,7 +2863,7 @@
     },
     {
      "x": "Ντράπηκα πολύ, αλλά η κυρία Κική δεν θύμωσε.",
-     "en": "I was very embarrassed, but Mrs Kiki didn't get angry.",
+     "en": "I was very embarrassed, but Mrs Kiki didn’t get angry.",
      "s": "Τομ"
     },
     {
@@ -2878,12 +2878,12 @@
     },
     {
      "x": "Η Ίφη θα πάει την μπομπίνα στη Θεσσαλονίκη, και θα πάμε μαζί.",
-     "en": "Ifi will take the reel to Thessaloniki, and we'll go together.",
+     "en": "Ifi will take the reel to Thessaloniki, and we’ll go together.",
      "s": "Τομ"
     },
     {
      "x": "Είμαι πολύ περίεργος: τι έχει μέσα;",
-     "en": "I'm very curious: what's on it?",
+     "en": "I’m very curious: what’s on it?",
      "s": "Τομ"
     }
    ]
@@ -2898,7 +2898,7 @@
     {
      "npc": "Ξενοδοχείο «Ήλιος», καλημέρα σας.",
      "npcEn": "Hotel Ilios, good morning.",
-     "intent": "Say good morning and that you'd like to book a room.",
+     "intent": "Say good morning and that you’d like to book a room.",
      "accept": [
       "Καλημέρα σας. Θα ήθελα να κλείσω ένα δωμάτιο.",
       "Καλημέρα σας! Θα ήθελα να κάνω μια κράτηση.",
@@ -2998,7 +2998,7 @@
     {
      "npc": "Πενήντα πέντε ευρώ τη νύχτα.",
      "npcEn": "Fifty-five euros a night.",
-     "intent": "Ask if that's with breakfast.",
+     "intent": "Ask if that’s with breakfast.",
      "accept": [
       "Με πρωινό;",
       "Είναι με πρωινό;",
@@ -3066,7 +3066,7 @@
   {
    "id": "a2-07-k1",
    "title": "Days, lives and hotels",
-   "brief": "An examiner asks three questions in εσείς: answer each in a sentence or two. Then describe the photo in about eight sentences and say how the people feel. Last, the role card: you're a guest whose booking has gone missing, then the receptionist.",
+   "brief": "An examiner asks three questions in εσείς: answer each in a sentence or two. Then describe the photo in about eight sentences and say how the people feel. Last, the role card: you’re a guest whose booking has gone missing, then the receptionist.",
    "prompts": [
     {
      "x": "Τι ώρα σηκωθήκατε σήμερα;",
@@ -3084,7 +3084,7 @@
      "model2": [
       {
        "x": "Σήμερα σηκώθηκα αργά, στις δέκα. Δεν χτύπησε το ξυπνητήρι!",
-       "en": "Today I got up late, at ten. The alarm didn't go off!"
+       "en": "Today I got up late, at ten. The alarm didn’t go off!"
       }
      ]
     },
@@ -3118,7 +3118,7 @@
     },
     {
      "x": "Κοιτάξτε τη φωτογραφία. Τι κάνουν; Πώς είναι;",
-     "en": "Look at the photo: an old woman sits in a garden and talks; a young woman and a young man listen, the young woman with her hand over her mouth; there's a cup of coffee on the table. Describe it in about eight sentences, and say how they feel (surprised, moved, curious).",
+     "en": "Look at the photo: an old woman sits in a garden and talks; a young woman and a young man listen, the young woman with her hand over her mouth; there’s a cup of coffee on the table. Describe it in about eight sentences, and say how they feel (surprised, moved, curious).",
      "hints": [
       "Στη φωτογραφία ...",
       "κάθεται, μιλάει, ακούνε",
@@ -3140,7 +3140,7 @@
       },
       {
        "x": "Στο τραπέζι είναι ένας καφές.",
-       "en": "There's a coffee on the table."
+       "en": "There’s a coffee on the table."
       },
       {
        "x": "Η νέα γυναίκα έχει το χέρι της μπροστά στο πρόσωπό της.",
@@ -3177,7 +3177,7 @@
     {
      "x": "Λυπάμαι, αλλά δεν βρίσκω την κράτησή σας.",
      "s": "Υπάλληλος",
-     "en": "Still A. The receptionist says: I'm sorry, but I can't find your booking. Say you booked it last week by phone, and ask if there's another room.",
+     "en": "Still A. The receptionist says: I’m sorry, but I can’t find your booking. Say you booked it last week by phone, and ask if there’s another room.",
      "hints": [
       "Την έκλεισα ...",
       "Υπάρχει άλλο διαθέσιμο δωμάτιο;"
@@ -3192,7 +3192,7 @@
     {
      "x": "Καλησπέρα σας. Έκλεισα ένα μονόκλινο για απόψε.",
      "s": "Τομ",
-     "en": "Now you're B, the receptionist. A says: Good evening. I booked a single room for tonight. You can't find the booking. Say you're sorry and offer a double at fifty euros, not seventy.",
+     "en": "Now you’re B, the receptionist. A says: Good evening. I booked a single room for tonight. You can’t find the booking. Say you’re sorry and offer a double at fifty euros, not seventy.",
      "hints": [
       "Λυπάμαι, δεν βρίσκω ...",
       "Έχουμε ένα δίκλινο ...",
@@ -3201,7 +3201,7 @@
      "model": [
       {
        "x": "Λυπάμαι πολύ, δεν βρίσκω την κράτησή σας.",
-       "en": "I'm very sorry, I can't find your booking."
+       "en": "I’m very sorry, I can’t find your booking."
       },
       {
        "x": "Έχουμε όμως ένα δίκλινο στον τέταρτο όροφο, για πενήντα ευρώ, όχι εβδομήντα.",
@@ -3415,25 +3415,25 @@
    "kind": "choose",
    "lesson": "a2-07-l1",
    "x": "Είμαι ξύπνιος από τις τέσσερις. Δεν μπορώ να κοιμηθώ.",
-   "q": "What's his problem?",
+   "q": "What’s his problem?",
    "options": [
     "He got up late.",
-    "He can't sleep.",
+    "He can’t sleep.",
     "He has lost his alarm clock."
    ],
    "answer": 1,
-   "why": "Δεν μπορώ να κοιμηθώ = I can't get to sleep."
+   "why": "Δεν μπορώ να κοιμηθώ = I can’t get to sleep."
   },
   {
    "kind": "order",
    "lesson": "a2-07-l1",
-   "en": "On Sunday we'll get up late.",
+   "en": "On Sunday we’ll get up late.",
    "x": "Την Κυριακή θα σηκωθούμε αργά."
   },
   {
    "kind": "choose",
    "lesson": "a2-07-l2",
-   "q": "You're leaving a party where you met Eleni for the first time. What do you say to her?",
+   "q": "You’re leaving a party where you met Eleni for the first time. What do you say to her?",
    "options": [
     "Χάρηκα πολύ!",
     "Χαίρω πολύ!",
@@ -3490,7 +3490,7 @@
    "kind": "choose",
    "lesson": "a2-07-l2",
    "q": "Ο μικρός ___ το καινούργιο ποδήλατο του φίλου του.",
-   "en": "The little boy was jealous of his friend's new bike.",
+   "en": "The little boy was jealous of his friend’s new bike.",
    "options": [
     "ζηλέψω",
     "ζήλεψε",
@@ -3552,7 +3552,7 @@
   {
    "kind": "order",
    "lesson": "a2-07-l3",
-   "en": "The air conditioning in the room doesn't work.",
+   "en": "The air conditioning in the room doesn’t work.",
    "x": "Το κλιματιστικό του δωματίου δεν λειτουργεί."
   },
   {
