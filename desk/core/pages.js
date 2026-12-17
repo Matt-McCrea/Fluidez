@@ -31,6 +31,7 @@
   var ENGLISH = /\b(from|who|what|where|when|why|how|the|to|is|are|you|and|have|has|with|for|of|it|we|they|she|his|her|my|your|in|on|at|was|were|will|would|that|this)\b/i;
   function isTargetText(x) {
     x = String(x || ''); if (!x.trim()) return false;
+    if (D.lang.code === 'el') return /[\u0370-\u03FF\u1F00-\u1FFF]/.test(x);
     if (D.lang.code === 'ru' || D.lang.code === 'ar' || D.lang.code === 'lev') return /[\u0400-\u04FF\u0600-\u06FF]/.test(x);
     return !ENGLISH.test(x);
   }
@@ -264,6 +265,7 @@
         } else {
           D.qEn(q, p, null);
           var f = box({ label: 'Answer to question ' + (i + 1) }), r = D.el('div', 'row'), tries = 0, shown, acc = q.accept || [];
+          f.dataset.exp = acc.join(' ');   /* what the answer is written in: a Greek adapter types Greek letters only where it is Greek */
           var keptLook = function () { f.value = saved[i].given || ''; f.readOnly = true; go.disabled = true; f.classList.remove('good', 'bad'); fb.className = 'fb'; fb.innerHTML = D.keptText(acc[0] || ''); if (shown) shown.remove(); };
           var go = D.btn('Check', 'btn small', function () {
             if (saved[i]) return; if (!f.value.trim()) { fb.className = 'fb'; fb.textContent = 'Write your answer first.'; return; }
@@ -574,10 +576,13 @@
     var rows = [], chips = [], player = null, rate = 0, at = -1;
     var about = [HEARKIND[it.kind] || '', it.speakersNote ? String(it.speakersNote).replace(/[.\s]+$/, '') : ''].filter(Boolean).map(function (x) { return x.charAt(0).toUpperCase() + x.slice(1); }).join('. ');
     if (about) host.appendChild(D.el('p', 'muted', D.dot(about)));
-    if (hasAudio) host.appendChild(D.el('p', 'lead', it.once && !st.open && !st.checked ? 'Read the questions first. You hear this once, as in an exam. When you have checked your answers you can listen again, slowly or line by line.' : 'Listen and answer the questions. Play it again whenever you like.'));
+    if (hasAudio) host.appendChild(D.el('p', 'lead', it.twice && !st.open && !st.checked ? 'Read the questions first. You can hear this twice, as in an exam. When you have checked your answers you can listen again, slowly or line by line.' : it.once && !st.open && !st.checked ? 'Read the questions first. You hear this once, as in an exam. When you have checked your answers you can listen again, slowly or line by line.' : 'Listen and answer the questions. Play it again whenever you like.'));
 
     /* the player: all of it, slowly, or from any line. A piece marked once is heard once, whole; the rest opens when the answers have been checked. */
-    function once() { return !!it.once && hasAudio && qs.length > 0 && !st.checked && !st.open; }
+    /* a piece marked once is heard once, whole; one marked twice, twice (the Greek exam plays everything twice). */
+    function nHeard() { return it.twice ? (st.plays || 0) : st.heard ? 1 : 0; }
+    function spent() { return nHeard() >= (it.twice ? 2 : 1); }
+    function once() { return !!(it.once || it.twice) && hasAudio && qs.length > 0 && !st.checked && !st.open; }
     var box = D.el('div', 'set hearbox');
     if (hasAudio) {
       var status = D.el('span', 'muted small'), bPlay = D.btn('Play', 'btn primary', function () { play(1); }), bSlow = D.btn('Slow', 'btn', function () { play(0.8); }), bGo = D.btn('', 'btn', function () { play(1, at); }), bTxt = D.btn('Show the text', 'btn', function () { st.text = !st.text; save(); text(); labels(); }), r1 = D.el('div', 'row');
@@ -603,10 +608,10 @@
     host.appendChild(box);
     function labels() {
       var o = once(); extras.forEach(function (e) { e.hidden = o; });
-      bPlay.hidden = o && (!!st.heard || !rate && at >= 0); bPlay.textContent = rate === 1 ? (o ? 'Pause' : 'Stop') : o ? 'Play it' : it.once && st.heard ? 'Listen again' : 'Play'; bSlow.textContent = rate === 0.8 ? 'Stop' : 'Slow';
-      onceNote.textContent = o && st.heard ? 'You have heard it. Answer what you can, then press Check. After that you can listen again.' : '';
+      bPlay.hidden = o && (spent() || !rate && at >= 0); bPlay.textContent = rate === 1 ? (o ? 'Pause' : 'Stop') : o ? (it.twice && nHeard() ? 'Play it once more' : 'Play it') : (it.once || it.twice) && nHeard() ? 'Listen again' : 'Play'; bSlow.textContent = rate === 0.8 ? 'Stop' : 'Slow';
+      onceNote.textContent = o && spent() ? 'You have heard it' + (it.twice ? ' twice' : '') + '. Answer what you can, then press Check. After that you can listen again.' : o && it.twice && nHeard() ? 'That was the first time. You can hear it once more.' : '';
       onceNote.hidden = !onceNote.textContent;
-      bTxt.hidden = !!st.open; bTxt.textContent = st.text ? 'Hide the text' : 'Show the text'; bGo.hidden = !!rate || at < (o ? 0 : 1) || o && !!st.heard; bGo.textContent = 'Go on from line ' + (at + 1);
+      bTxt.hidden = !!st.open; bTxt.textContent = st.text ? 'Hide the text' : 'Show the text'; bGo.hidden = !!rate || at < (o ? 0 : 1) || o && spent(); bGo.textContent = 'Go on from line ' + (at + 1);
       status.textContent = rate ? 'Line ' + (at + 1) + ' of ' + sents.length + (sents[at] && sents[at].s ? ', ' + speakerName(sents[at].s) : '') : '';
       chips.forEach(function (b, i) { b.setAttribute('aria-pressed', rate && i === at ? 'true' : 'false'); });
       rows.forEach(function (r, i) { r.classList.toggle('on', !!rate && i === at); });
@@ -618,7 +623,7 @@
       var mine = D.playAll(sents.slice(from || 0), function (s) {
         if (player && player !== mine) return;
         if (s) { at = sents.indexOf(s); labels(); }
-        else if (mine && player === mine) { player = null; rate = 0; if (at === sents.indexOf(heard[heard.length - 1])) { at = -1; if (it.once && !st.heard) { st.heard = D.now(); save(); } } labels(); }
+        else if (mine && player === mine) { player = null; rate = 0; if (at === sents.indexOf(heard[heard.length - 1])) { at = -1; if (it.twice) { if ((st.plays || 0) < 2 && !st.checked && !st.open) { st.plays = (st.plays || 0) + 1; save(); } } else if (it.once && !st.heard) { st.heard = D.now(); save(); } } labels(); }
       }, r);
       player = mine; labels();
     }
@@ -664,7 +669,7 @@
       tbox = D.el('div');
       if (qs.length) {
         inst = D.setInst(c, { kind: 'hear', title: 'Questions', items: qs.map(function (q) { return Object.assign({ again: hasAudio ? 'Listen again.' : 'Look at the text again.' }, q); }) }, ref, hasAudio ? {
-          plainErr: true, shown: !!st.open, showLabel: 'Show what was said', onCheck: function () { if (it.once && !st.checked) { st.checked = D.now(); save(); labels(); } }, words: ['All the questions are done.', 'Listen again, then put the marked answers right.', 'Show what was said to see the answers.'],
+          plainErr: true, shown: !!st.open, showLabel: 'Show what was said', onCheck: function () { if ((it.once || it.twice) && !st.checked) { st.checked = D.now(); save(); labels(); } }, words: ['All the questions are done.', 'Listen again, then put the marked answers right.', 'Show what was said to see the answers.'],
           onShow: function () { st.open = true; save(); labels(); D.clear(tbox); tbox.appendChild(transcript()); tbox.querySelector('h2').focus({ preventScroll: true }); tbox.firstChild.scrollIntoView({ block: 'start' }); }
         } : { plainErr: true });
         body.appendChild(inst.node);

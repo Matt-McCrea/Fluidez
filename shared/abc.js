@@ -1,6 +1,6 @@
 /* ============================================================================
  * ABC: the alphabet games, shared by the apps whose language has another alphabet
- * (Svobodno: russkiy/js/ru-abc.js, Talaqa: arabiya/js/ar-abc.js). Spec:
+ * (Svobodno: russkiy/js/ru-abc.js, Talaqa: arabiya/js/ar-abc.js, Aptaista: ellinika/js/el-abc.js). Spec:
  * docs/alphabet-games.md. ES5, no framework, no network, no build step.
  *
  * ABC.create(cfg) returns one app's letters games: the store, the hub (Play and

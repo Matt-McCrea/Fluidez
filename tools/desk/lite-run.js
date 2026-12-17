@@ -1,7 +1,7 @@
 'use strict';
 /* Runs the look-up of a desk built on desk/core/lite.js (fr nl ru ar ga) without a browser, for tests. make(lang) -> {lang, tokens, chapters} */
 const fs = require('fs'), vm = require('vm'), path = require('path'), R = path.resolve(__dirname, '../..') + '/';
-const APP = { fr: ['francais', 'fr-text.js'], nl: ['nederlands', 'nl-text.js'], ru: ['russkiy', 'ru-text.js'], ar: ['arabiya', 'ar-text.js'], ga: ['gaeilge', 'ga-text.js'] };
+const APP = { fr: ['francais', 'fr-text.js'], nl: ['nederlands', 'nl-text.js'], ru: ['russkiy', 'ru-text.js'], ar: ['arabiya', 'ar-text.js'], ga: ['gaeilge', 'ga-text.js'], el: ['ellinika', 'el-text.js'] };
 exports.make = function (lang) {
   const W = {}; W.window = W; W.console = console; W.Promise = Promise; W.setTimeout = setTimeout; W.document = { addEventListener() {}, createElement: () => ({}) };
   const ctx = vm.createContext(W), run = f => vm.runInContext(fs.readFileSync(R + f, 'utf8'), ctx, { filename: f });

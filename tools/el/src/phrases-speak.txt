@@ -1,0 +1,121 @@
+# Áptaista speak first phrases, written by hand from docs/greek/research-script.md section 8. One per line:
+#   id | band | theme | English | Greek | note (optional) | also accepted (optional, ; separated)
+# Greek is written as printed, monotonic, with its tonos on every word of two syllables or more. The sound line is EL.translit.
+# εσύ is familiar (a friend, a child, someone your own age); εσείς is polite, or more than one person. The English says (informal) or (polite).
+# Ids like d1_1 (d, the pack, the line) are dialogue lines of a pack (tools/el/src/speak.json).
+# greet
+geia_sou | A1 | greet | Hi. Bye. (informal) | Γεια σου. | To a friend, a child or someone your own age. To others, Γεια σας.
+geia_sas | A1 | greet | Hello. Goodbye. (polite) | Γεια σας. | To someone you do not know, someone older, or more than one person.
+kalimera | A1 | greet | Good morning. | Καλημέρα. | Until about noon, and as a hello in shops.
+kalispera | A1 | greet | Good evening. | Καλησπέρα. | From the afternoon on, as a hello.
+kalinikhta | A1 | greet | Good night. | Καληνύχτα. | When you leave in the evening, or go to bed.
+kherete | A1 | greet | Hello. Goodbye. (polite) | Χαίρετε. | A little formal: in shops and offices.
+ta_leme | A1 | greet | See you. (to friends) | Τα λέμε. | Word for word: we'll say them. Casual, between friends.
+antio | A1 | greet | Goodbye. | Αντίο. | A clear goodbye, more final than Γεια.
+d1_1 | A1 | greet | Hi, Nikos! Good evening. | Γεια σου, Νίκο! Καλησπέρα. | Νίκο: the name Νίκος when you speak to him.
+d1_2 | A1 | greet | Hi, Eleni! | Γεια σου, Ελένη!
+d1_3 | A1 | greet | Good night, Nikos. See you! | Καληνύχτα, Νίκο. Τα λέμε!
+d1_4 | A1 | greet | Good night. Bye! | Καληνύχτα. Αντίο!
+# polite
+parakalo | A1 | polite | Please. You're welcome. | Παρακαλώ. | One word for please, you're welcome, and go ahead.
+efkharisto | A1 | polite | Thank you. | Ευχαριστώ.
+efkharisto_poli | A1 | polite | Thank you very much. | Ευχαριστώ πολύ.
+tipota | A1 | polite | Not at all. | Τίποτα. | Word for word: nothing. An answer to thank you.
+signomi | A1 | polite | Sorry. Excuse me. | Συγγνώμη. | Said sighnómi: the γγ here is gh.
+me_sinkhorite | A1 | polite | Excuse me. I beg your pardon. (polite) | Με συγχωρείτε. | To get a stranger's attention, or to say sorry politely.
+dhen_pirazi | A1 | polite | It doesn't matter. Never mind. | Δεν πειράζει.
+parakalo_go | A1 | polite | Go ahead. (Yes?) | Παρακαλώ. | The same word as please: here, how can I help?
+# yesno
+ne | A1 | yesno | Yes. | Ναι. | It sounds like an English no: it means yes.
+okhi | A1 | yesno | No. | Όχι.
+endaksi | A1 | yesno | OK. All right. | Εντάξει.
+vevea | A1 | yesno | Of course. | Βέβαια.
+isos | A1 | yesno | Maybe. | Ίσως.
+dhen_ksero | A1 | yesno | I don't know. | Δεν ξέρω.
+okhi_efkharisto | A1 | yesno | No, thank you. | Όχι, ευχαριστώ.
+kafe_q | A1 | yesno | Coffee? | Καφέ; | ; is the Greek question mark.
+nero_q | A1 | yesno | Water? | Νερό;
+ne_vevea | A1 | yesno | Yes, of course. | Ναι, βέβαια.
+endaksi_yanis | A1 | yesno | All right. And Yannis? | Εντάξει. Και ο Γιάννης; | Greeks put the before a name: ο Γιάννης.
+dhen_ksero_isos | A1 | yesno | I don't know. Maybe. | Δεν ξέρω. Ίσως.
+# meet
+me_lene_anna | A1 | meet | My name is Anna. | Με λένε Άννα. | Word for word: they call me Anna. Put your own name in.
+pos_se_lene | A1 | meet | What's your name? (informal) | Πώς σε λένε;
+pos_sas_lene | A1 | meet | What's your name? (polite) | Πώς σας λένε;
+khero_poli | A1 | meet | Pleased to meet you. | Χαίρω πολύ.
+ki_egho | A1 | meet | Me too. | Κι εγώ.
+apo_pou_iste | A1 | meet | Where are you from? (polite) | Από πού είστε; | To a friend: Από πού είσαι;
+ime_apo_anglia | A1 | meet | I'm from England. | Είμαι από την Αγγλία. | Countries take the: την Αγγλία, την Αμερική, την Ιρλανδία.
+d4_1 | A1 | meet | Hello. My name is Anna. What's your name? | Γεια σας. Με λένε Άννα. Πώς σας λένε;
+d4_2 | A1 | meet | My name is Yorgos. Pleased to meet you. | Με λένε Γιώργο. Χαίρω πολύ. | Γιώργο: the name Γιώργος after με λένε.
+# how
+ti_kanis | A1 | how | How are you? (informal) | Τι κάνεις; | Word for word: what are you doing?
+ti_kanete | A1 | how | How are you? (polite) | Τι κάνετε;
+kala_efkharisto | A1 | how | Fine, thanks. | Καλά, ευχαριστώ.
+poli_kala | A1 | how | Very well. | Πολύ καλά.
+esi | A1 | how | And you? (informal) | Εσύ;
+esis | A1 | how | And you? (polite) | Εσείς;
+etsi_ki_etsi | A1 | how | So so. | Έτσι κι έτσι.
+d5_1 | A1 | how | Hi, Nikos! How are you? | Γεια σου, Νίκο! Τι κάνεις;
+d5_2 | A1 | how | Fine, thanks. And you? | Καλά, ευχαριστώ. Εσύ;
+d5_4 | A1 | how | Good morning, Mrs Eleni. How are you? | Καλημέρα, κυρία Ελένη. Τι κάνετε; | κυρία and a first name: the polite way to speak to an older woman.
+d5_5 | A1 | how | Very well. And you? | Πολύ καλά. Εσείς;
+# understand
+dhen_katalaveno | A1 | understand | I don't understand. | Δεν καταλαβαίνω.
+milate_anglika | A1 | understand | Do you speak English? (polite) | Μιλάτε αγγλικά;
+milao_ligha_elinika | A1 | understand | I speak a little Greek. | Μιλάω λίγα ελληνικά.
+pyo_argha | A1 | understand | More slowly, please. | Πιο αργά, παρακαλώ.
+borite_na_to_pite | A1 | understand | Can you say it again? (polite) | Μπορείτε να το πείτε ξανά;
+ti_simeni_afto | A1 | understand | What does this mean? | Τι σημαίνει αυτό;
+pos_leyete_afto | A1 | understand | What is this called in Greek? | Πώς λέγεται αυτό στα ελληνικά;
+d6_1 | A1 | understand | Excuse me, do you speak English? | Συγγνώμη, μιλάτε αγγλικά;
+d6_2 | A1 | understand | No. Do you speak Greek? | Όχι. Μιλάτε ελληνικά;
+d6_3 | A1 | understand | I speak a little Greek. What is this called in Greek? | Μιλάω λίγα ελληνικά. Πώς λέγεται αυτό στα ελληνικά;
+komboloi | A1 | understand | Worry beads (komboloi). | Κομπολόι. | The string of beads that Greeks click through their fingers.
+d6_5 | A1 | understand | I don't understand. Can you say it again? More slowly, please. | Δεν καταλαβαίνω. Μπορείτε να το πείτε ξανά; Πιο αργά, παρακαλώ.
+# numbers
+ena | A1 | numbers | one | ένα | The counting form. Before a word it changes: ένας, μία, ένα.
+dhio | A1 | numbers | two | δύο | Also said quickly as δυο, dhyo. | δυο
+tria | A1 | numbers | three | τρία
+tesera | A1 | numbers | four | τέσσερα
+pende | A1 | numbers | five | πέντε
+poso_kani | A1 | numbers | How much is it? | Πόσο κάνει;
+ena_lepto | A1 | numbers | Just a moment. | Ένα λεπτό. | Word for word: one minute.
+tria_evro | A1 | numbers | Three euros. | Τρία ευρώ. | ευρώ never changes: ένα ευρώ, τρία ευρώ.
+d7_3 | A1 | numbers | All right. Five. | Εντάξει. Πέντε. | Anna hands over a five euro note.
+d7_4 | A1 | numbers | Just a moment. One, two. Thank you! | Ένα λεπτό. Ένα, δύο. Ευχαριστώ!
+eksi | A1 | numbers | six | έξι
+efta | A1 | numbers | seven | εφτά | Also seen on signs and in the news: επτά. | επτά
+okhto | A1 | numbers | eight | οχτώ | Also seen: οκτώ. | οκτώ
+enya | A1 | numbers | nine | εννιά | Also seen: εννέα. | εννέα
+dheka | A1 | numbers | ten | δέκα
+posa | A1 | numbers | How many? | Πόσα;
+ti_ora_ine | A1 | numbers | What time is it? | Τι ώρα είναι;
+koulouria | A1 | numbers | Sesame rings, please. | Κουλούρια, παρακαλώ. | κουλούρια: the sesame bread rings sold on the streets of Athens.
+d8_3 | A1 | numbers | Six. No, eight. | Έξι. Όχι, οχτώ.
+d8_4 | A1 | numbers | Eight. All right. | Οχτώ. Εντάξει.
+ine_dheka | A1 | numbers | It's ten. | Είναι δέκα.
+# cafe
+tha_ithela_kafe | A1 | cafe | I'd like a coffee. | Θα ήθελα έναν καφέ. | θα ήθελα: I would like, the polite way to ask.
+ena_nero | A1 | cafe | A water, please. | Ένα νερό, παρακαλώ.
+mya_bira | A1 | cafe | A beer. | Μια μπύρα. | μια has one syllable here, so no accent. Μία is fine too. | Μία μπύρα.
+ena_tsai | A1 | cafe | A tea. | Ένα τσάι.
+kati_allo | A1 | cafe | Anything else? | Κάτι άλλο;
+ton_logharyazmo | A1 | cafe | The bill, please. | Τον λογαριασμό, παρακαλώ.
+oriste | A1 | cafe | Here you are. | Ορίστε. | When you hand something over. Also pardon? and, on the phone, yes?
+stin_iya_mas | A1 | cafe | Cheers! | Στην υγειά μας! | Word for word: to our health.
+parakalo_waiter | A1 | cafe | What can I get you? | Παρακαλώ; | The waiter's question: the same word as please.
+d9_2 | A1 | cafe | I'd like a coffee. And a beer. | Θα ήθελα έναν καφέ. Και μια μπύρα.
+d9_6 | A1 | cafe | Thank you. The bill, please. | Ευχαριστώ. Τον λογαριασμό, παρακαλώ.
+# way
+pou_ine_toualeta | A1 | way | Where is the toilet? | Πού είναι η τουαλέτα; | πού, where?, keeps its accent.
+pou_ine_metro | A1 | way | Where is the metro? | Πού είναι το μετρό;
+efthia | A1 | way | Straight on. | Ευθεία.
+dheksia | A1 | way | On the right. Right. | Δεξιά.
+aristera | A1 | way | On the left. Left. | Αριστερά.
+ine_makria | A1 | way | Is it far? | Είναι μακριά;
+ine_konda | A1 | way | It's near. | Είναι κοντά.
+efkharisto_voithia | A1 | way | Thanks for the help. | Ευχαριστώ για τη βοήθεια.
+d10_1 | A1 | way | Excuse me, where is the metro? | Συγγνώμη, πού είναι το μετρό;
+d10_2 | A1 | way | Straight on and to the right. | Ευθεία και δεξιά.
+d10_4 | A1 | way | No, it's near. | Όχι, είναι κοντά.

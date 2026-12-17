@@ -4,10 +4,10 @@ const fs = require('fs'), vm = require('vm');
 const { R } = require('./lib-out');
 const testFaults = require('./test-items').faults;
 const lang = process.argv[2];
-if (!lang) { console.error('usage: node tools/desk/gate.js <es|fr|nl|ru|ar|lev|ga> [--text] [--sample]'); process.exit(1); }
+if (!lang) { console.error('usage: node tools/desk/gate.js <es|fr|nl|ru|ar|lev|ga|el> [--text] [--sample]'); process.exit(1); }
 const AUTHORED = lang !== 'es';
 const errs = [], warns = [];
-let curCh = '', curBand = '';
+let curCh = '', curBand = '', curN = 0;
 const E = m => errs.push((curCh ? '[' + curCh + '] ' : '') + m), W = m => warns.push((curCh ? '[' + curCh + '] ' : '') + m);
 
 // ---- load
@@ -54,7 +54,8 @@ function dashScan(o, key, where) {
   if (o && typeof o === 'object') Object.keys(o).forEach(k => dashScan(o[k], k, where + '.' + k));
 }
 // Russian and Arabic: a Latin reading (tr) on a sentence belongs to A1 only (docs/russian/PLAN.md, docs/arabic/PLAN.md); A2 and up read the script
-function noTr(s, where) { if (s && (lang === 'ar' || lang === 'ru') && curBand && curBand !== 'A1' && s.tr != null) E(where + ': no tr on a sentence from A2: ' + String(s.x).slice(0, 40)); }
+const trAllowed = () => lang === 'el' && curBand === 'A1' && curN >= 1 && curN <= 4;   /* Greek: tr only in A1 units 1 to 4 */
+function noTr(s, where) { if (s && lang === 'el' && s.tr != null && !trAllowed()) E(where + ': no tr on a sentence after a1-04: ' + String(s.x).slice(0, 40)); if (s && (lang === 'ar' || lang === 'ru') && curBand && curBand !== 'A1' && s.tr != null) E(where + ': no tr on a sentence from A2: ' + String(s.x).slice(0, 40)); }
 function sent(s, where, needEn, needTr) {
   if (!s || !str(s.x)) { E(where + ': sentence has no x'); return; }
   if (needEn && !str(s.en)) E(where + ': sentence has no en: ' + s.x.slice(0, 40));
@@ -88,7 +89,7 @@ function textObj(t, where, ids) {
   if (!str(t.id)) E(where + ': text has no id'); else { if (ids[t.id]) E(where + ': duplicate id ' + t.id); ids[t.id] = 1; }
   if (!str(t.title)) E(where + ': no title');
   if (!Array.isArray(t.paras) || !t.paras.length) E(where + ' ' + t.id + ': no paras');
-  (t.paras || []).forEach(p => { if (!Array.isArray(p)) E(where + ' ' + t.id + ': para is not an array'); else p.forEach(s => { sent(s, where + ' ' + t.id, AUTHORED, AUTHORED && ((lang === 'ar' || lang === 'ru') && curBand === 'A1' || lang === 'lev' && !(s && (s.fusha || s.dial)))); noTr(s, where + ' ' + t.id); }); });
+  (t.paras || []).forEach(p => { if (!Array.isArray(p)) E(where + ' ' + t.id + ': para is not an array'); else p.forEach(s => { sent(s, where + ' ' + t.id, AUTHORED, AUTHORED && ((lang === 'ar' || lang === 'ru') && curBand === 'A1' || trAllowed() || lang === 'lev' && !(s && (s.fusha || s.dial)))); noTr(s, where + ' ' + t.id); }); });
   if (!Array.isArray(t.gloss)) E(where + ' ' + t.id + ': gloss missing'); else t.gloss.forEach(g => { if (!str(g.x) || !str(g.en)) E(where + ' ' + t.id + ': bad gloss'); });
   if (!Array.isArray(t.questions)) E(where + ' ' + t.id + ': questions missing');
   textExtras(t, where);
@@ -152,6 +153,16 @@ function checkBlock(b, where) {
 const AR_LET = /[ء-يٱ-ۓ]/g, AR_HARAKA = /[ً-ْٰ]/;
 function arCheck(s, where, out) {
   (String(s).match(/[ء-ْٰٱ-ۓ]+/g) || []).forEach(w => { const letters = (w.match(AR_LET) || []).length; if (letters >= 3 && !AR_HARAKA.test(w)) out.push(where + ': unvowelled ' + w); });
+}
+/* ---- Greek (docs/greek/PLAN.md, Script, tonos and typing): one tonos on every word of two syllables or more (EL.accentFaults knows the enclitic double accents), none on one-syllable words but the listed ones, no Latin letter inside a Greek word, ς at the end of a word and nowhere else ---- */
+const EL = lang === 'el' ? require('../../ellinika/js/el-text.js') : null;
+const EL_WHY = { none: 'no tonos on ', mono: 'tonos on a one-syllable word: ', two: 'two accents on ', caps: 'tonos in capitals: ', enclitic: 'second accent missing before the weak pronoun: ' };
+function elCheck(s, where, out) {
+  s = String(s == null ? '' : s).normalize('NFC');
+  EL.accentFaults(s).forEach(f => out.push((f.warn ? 'W ' : '') + where + ': ' + (EL_WHY[f.why] || f.why + ' ') + f.w));
+  (s.match(/[\p{L}\p{M}]+/gu) || []).forEach(w => { if (/\p{Script=Greek}/u.test(w) && /\p{Script=Latin}/u.test(w)) out.push(where + ': Latin letter inside the Greek word ' + w); });
+  (s.match(/[\p{L}\p{M}]*σ(?![\p{L}\p{M}'’])/gu) || []).forEach(w => { if (/\p{Script=Greek}/u.test(w)) out.push(where + ': final σ, write ς: ' + w); });
+  (s.match(/[\p{L}\p{M}]*ς(?=[\p{L}\p{M}])[\p{L}\p{M}]*/gu) || []).forEach(w => out.push(where + ': ς inside a word, write σ: ' + w));
 }
 const RU_V = /[аеёиоуыэюяАЕЁИОУЫЭЮЯ]/g;
 function ruCheck(s, where, out) {
@@ -261,6 +272,12 @@ const SZ = {
 };
 /* the Levantine course copies SZ for A1 to B1 and has its own B2 row (docs/levantine/PLAN.md, Every unit) */
 if (lang === 'lev') SZ.B2 = Object.assign({}, SZ.B2, { story: [400, 750], texts: [2, 2], text: [200, 500], listen: [2, 2], hear: [220, 560], hearQ: [5, 12], writing: [2, 2], test: [20, 24] });
+/* the Greek course (docs/greek/PLAN.md, Every unit): lessons of up to 16 words in A1 and 18 in B2, five or six scene turns in A1, two B2 hear pieces and two texts */
+const EL_NEW = { A1: [42, 48], A2: [40, 44], B1: [52, 54], B2: [48, 52] };   /* new active words a unit */
+if (lang === 'el') {
+  SZ.A1 = Object.assign({}, SZ.A1, { words: [8, 16], scene: [5, 6] });
+  SZ.B2 = Object.assign({}, SZ.B2, { words: [8, 18], texts: [2, 2], listen: [2, 2] });
+}
 const seenCh = {}, seenLesson = {}, seenGlobal = {};
 const SAMPLE = process.argv.includes('--sample');   /* a sample unit has the shape, not the sizes: counts and lengths are warnings */
 const minmax = (n, lo, hi, what, hard) => { if (n < lo || n > hi) (hard && !SAMPLE ? E : W)(what + ' is ' + n + ', want ' + lo + ' to ' + hi); };
@@ -289,7 +306,7 @@ function heardOnly(ch) {
   }));
 }
 chapters.filter(ch => !ch.library).forEach(ch => {
-  curCh = ch.id; curBand = ch.band;
+  curCh = ch.id; curBand = ch.band; curN = ch.n;
   if (!/^(a1|a2|b1|b2|c1)-\d\d$/.test(ch.id || '')) E('bad chapter id ' + ch.id);
   if (seenCh[ch.id]) E('duplicate chapter id'); seenCh[ch.id] = 1;
   if (!ch.id || ch.band !== ch.id.split('-')[0].toUpperCase()) E('band does not match id');
@@ -328,7 +345,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
       minmax(l.sets.filter(s => s.kind !== 'personal').length, Z.sets[0], Z.sets[1], w + ' sets', true);
       l.sets.forEach((s, si) => { if (s.kind !== 'match' && s.kind !== 'personal') minmax(s.items.length, Z.items[0], Z.items[1], w + ' set ' + si + ' items', true); });
       if (!l.sets.some(s => s.kind === 'type')) E(w + ': needs a type set');
-      if (/^(fr|nl|ru|ar|lev)$/.test(lang)) { if (!l.sets.some(s => s.kind === 'personal')) E(w + ': needs an About you item'); if (l.sets.reduce((n, s) => n + (s.kind === 'choose' ? s.items.filter(i => i.x).length : 0), 0) < 3) E(w + ': needs three questions on what a line means'); }
+      if (/^(fr|nl|ru|ar|lev|el)$/.test(lang)) { if (!l.sets.some(s => s.kind === 'personal')) E(w + ': needs an About you item'); if (l.sets.reduce((n, s) => n + (s.kind === 'choose' ? s.items.filter(i => i.x).length : 0), 0) < 3) E(w + ': needs three questions on what a line means'); }
       if (!l.sets.some(s => s.kind === 'gap' || s.kind === 'order')) E(w + ': needs a gap or order set');
     }
   });
@@ -337,7 +354,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
   const xw = {}; (ch.texts || []).forEach(t => { xw[t.id] = textObj(t, 'text', tids); });
   const hw = {}; (ch.hear || []).forEach(t => {
     const ww = 'hear ' + t.id; hw[t.id] = textObj(t, 'hear', tids);
-    if (t.kind != null && !HEARKIND[t.kind]) E(ww + ': kind must be ' + (lang === 'ar' || lang === 'lev' ? 'dialect, ' : '') + 'news, report, talk, interview, conversation, discussion, message, messages or paper'); if (t.once != null && typeof t.once !== 'boolean') E(ww + ': once must be true or false');
+    if (t.kind != null && !HEARKIND[t.kind]) E(ww + ': kind must be ' + (lang === 'ar' || lang === 'lev' ? 'dialect, ' : '') + 'news, report, talk, interview, conversation, discussion, message, messages or paper'); if (t.once != null && typeof t.once !== 'boolean') E(ww + ': once must be true or false'); if (t.twice != null && typeof t.twice !== 'boolean') E(ww + ': twice must be true or false'); if (t.once && t.twice) E(ww + ': once and twice together');
     if (t.speakersNote != null && !str(t.speakersNote)) E(ww + ': empty speakersNote'); if (!(t.questions || []).length) E(ww + ': needs questions');
     (t.questions || []).forEach((q, i) => { if (Array.isArray(q.options) && new Set(q.options).size !== q.options.length) E(ww + ' q' + i + ': duplicate options'); if (Array.isArray(q.accept) && !q.accept.every(str)) E(ww + ' q' + i + ': empty accept'); });
   });
@@ -402,6 +419,12 @@ chapters.filter(ch => !ch.library).forEach(ch => {
       ch.lessons.forEach(l => l.words.forEach(x => (lang === 'ar' ? arCheck : ruCheck)(x.x, 'lesson ' + l.id + ' word', bad)));
       bad.slice(0, 15).forEach(b => E((lang === 'ar' ? 'vowels: ' : 'stress: ') + b)); if (bad.length > 15) E('... and ' + (bad.length - 15) + ' more ' + (lang === 'ar' ? 'vowel' : 'stress') + ' problems');
     }
+    if (lang === 'el' && EL_NEW[ch.band]) { const nw = ch.lessons.reduce((n, l) => n + l.words.length, 0); minmax(nw, EL_NEW[ch.band][0], EL_NEW[ch.band][1], 'new words in the unit', true); }
+    if (lang === 'el') {
+      const bad = []; eachSent(ch, (s, w) => elCheck(s && s.x, w, bad));
+      ch.lessons.forEach(l => { l.words.forEach(x => elCheck(x.x, 'lesson ' + l.id + ' word', bad)); (l.blocks || []).forEach(b => (b.t === 'ex' ? b.items : []).forEach(i => elCheck(i.x, 'lesson ' + l.id + ' example', bad))); });
+      const ub = [...new Set(bad)], eb = ub.filter(b => !/^W /.test(b)); ub.filter(b => /^W /.test(b)).slice(0, 15).forEach(b => W('greek: ' + b.slice(2))); eb.slice(0, 15).forEach(b => E('greek: ' + b)); if (eb.length > 15) E('... and ' + (eb.length - 15) + ' more Greek problems');
+    }
     if (lang === 'lev') levChapter(ch);
   } else {
     minmax(ch.test.length, 16, 24 + 5 * ch.lessons.filter(l => /^nw-/.test(l.id)).length, 'test items', !soft); minmax(ch.texts.length, 2, 6, 'texts', true);
@@ -414,7 +437,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
 // library chapters: only the shape of their texts, unique ids, valid answers and the band's text length
 const libIds = {};
 chapters.filter(ch => ch.library && AUTHORED).forEach(ch => {
-  curCh = ch.id; curBand = ch.band; const Z = SZ[ch.band];
+  curCh = ch.id; curBand = ch.band; curN = ch.n; const Z = SZ[ch.band];
   if (!str(ch.id) || !Z) { E('library chapter needs an id and a band A1 to B2'); return; }
   if (libIds[ch.id] || seenCh[ch.id]) E('duplicate chapter id'); libIds[ch.id] = 1;
   if (!str(ch.title)) E('library chapter needs a title');
@@ -423,7 +446,7 @@ chapters.filter(ch => ch.library && AUTHORED).forEach(ch => {
     const w = 'library text ' + t.id;
     if (!str(t.id)) E('library text without id'); else { if (libIds['t:' + t.id] || seenGlobal['text' + t.id]) E('duplicate id ' + t.id); libIds['t:' + t.id] = 1; }
     if (!Array.isArray(t.paras) || !t.paras.length) { E(w + ': no paras'); return; }
-    t.paras.forEach(p => { if (!Array.isArray(p)) E(w + ': para is not an array'); else p.forEach(s => { sent(s, w, true, false); noTr(s, w); if (lang === 'lev' && s) { const lo = []; levLine(s, w, lo); lo.slice(0, 3).forEach(m => E(m)); } if (lang === 'ar' || lang === 'ru') { const bad = []; (lang === 'ar' ? arCheck : ruCheck)(s && s.x, w, bad); bad.slice(0, 3).forEach(b => E((lang === 'ar' ? 'vowels: ' : 'stress: ') + b)); } }); });
+    t.paras.forEach(p => { if (!Array.isArray(p)) E(w + ': para is not an array'); else p.forEach(s => { sent(s, w, true, false); noTr(s, w); if (lang === 'lev' && s) { const lo = []; levLine(s, w, lo); lo.slice(0, 3).forEach(m => E(m)); } if (lang === 'el') { const bad = []; elCheck(s && s.x, w, bad); bad.slice(0, 3).forEach(b => /^W /.test(b) ? W('greek: ' + b.slice(2)) : E('greek: ' + b)); } if (lang === 'ar' || lang === 'ru') { const bad = []; (lang === 'ar' ? arCheck : ruCheck)(s && s.x, w, bad); bad.slice(0, 3).forEach(b => E((lang === 'ar' ? 'vowels: ' : 'stress: ') + b)); } }); });
     textExtras(t, 'library');
     (t.questions || []).forEach((q, i) => {
       qEn(q, w + ' q' + i);
@@ -450,7 +473,7 @@ if (course) {
   course.chapters.forEach(c => { if (!Array.isArray(c.storyIndex) || !Array.isArray(c.textIndex)) E('course chapter ' + c.id + ' has no index'); });
 }
 // each band has its planned number of units (docs/<language>/PLAN.md); a band that is started and short, or has too many, is noticed. A warning, as for A1.
-const UNITS = { fr: { A2: 16, B1: 18, B2: 22 }, nl: { A2: 16, B1: 18, B2: 22 }, ru: { A2: 18, B1: 18, B2: 22 }, ar: { A2: 16, B1: 18, B2: 22 }, lev: { A2: 16, B1: 18, B2: 14 } }[lang];
+const UNITS = { fr: { A2: 16, B1: 18, B2: 22 }, nl: { A2: 16, B1: 18, B2: 22 }, ru: { A2: 18, B1: 18, B2: 22 }, ar: { A2: 16, B1: 18, B2: 22 }, lev: { A2: 16, B1: 18, B2: 14 }, el: { A2: 18, B1: 18, B2: 22 } }[lang];
 if (UNITS) { const have = {}; chapters.filter(c => !c.library).forEach(c => { have[c.band] = (have[c.band] || 0) + 1; }); const order = ['A2', 'B1', 'B2'];
   order.forEach((b, i) => { const later = order.slice(i + 1).some(x => have[x]); if ((have[b] || later) && (have[b] || 0) !== UNITS[b]) W(b + ' has ' + (have[b] || 0) + ' units, the plan says ' + UNITS[b]); }); }
 if (AUTHORED) { const want = 12; const a1 = chapters.filter(c => c.band === 'A1' && !c.library && !c.bridge).length; if (chapters.length && a1 !== want) W('A1 has ' + a1 + ' chapters, spec says ' + want); }

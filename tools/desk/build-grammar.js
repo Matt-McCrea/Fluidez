@@ -10,8 +10,8 @@
 'use strict';
 const fs = require('fs'), vm = require('vm'), path = require('path'), R = path.resolve(__dirname, '../..') + '/';
 const lang = process.argv[2], lenient = process.argv.includes('--lenient');
-const APP = { fr: ['francais', 'FR'], nl: ['nederlands', 'NL'], ru: ['russkiy', 'RU'], ar: ['arabiya', 'AR'], ga: ['gaeilge', 'GA'], lev: [null, null] };
-if (!lang || !(lang === 'es' || APP[lang])) { console.error('usage: node tools/desk/build-grammar.js <es|fr|nl|ru|ar|lev|ga> [--lenient]'); process.exit(2); }
+const APP = { fr: ['francais', 'FR'], nl: ['nederlands', 'NL'], ru: ['russkiy', 'RU'], ar: ['arabiya', 'AR'], ga: ['gaeilge', 'GA'], el: ['ellinika', 'EL'], lev: [null, null] };
+if (!lang || !(lang === 'es' || APP[lang])) { console.error('usage: node tools/desk/build-grammar.js <es|fr|nl|ru|ar|lev|ga|el> [--lenient]'); process.exit(2); }
 const src = R + 'tools/desk/src/' + lang + '/', outFile = R + 'desk/' + lang + '/data/grammar.js';
 const errs = [], warns = [];
 const BLOCKS = new Set(['h', 'p', 'table', 'ex', 'note', 'tabs', 'model', 'list', 'links']);
@@ -43,6 +43,7 @@ if (lang === 'es') {
     ru: { 'Verbs': ['vid', 'dvizhenie', 'sya', 'nravitsya'], 'Nouns, adjectives and pronouns': ['padezhi', 'genpl', 'chisla', 'prilag', 'poss', 'pronouns', 'kotoryy'], 'Sentences': ['net', 'time'], 'Sounds and spelling': ['stress'] },
     ar: { 'Verbs': ['persons', 'forms', 'weak', 'subject'], 'Sounds and script': ['harakat', 'article'], 'Words': ['root', 'plural', 'gender', 'mutabaqa', 'things', 'damair', 'numbers'], 'Sentences': ['nominal', 'idafa'], 'About the language': ['dialects'] },
     ga: { 'Verbs': ['dep', 'copail'], 'Sounds and spelling': ['seimhiu', 'uru', 'prefix'], 'Sentences': ['freagair', 'ceist'], 'Nouns and prepositions': ['forainm', 'ginideach'], 'Numbers, time and dates': ['uimhreacha', 'clog', 'laethanta', 'fad'] },
+    el: {},
     lev: {}
   }[lang];
   const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -139,7 +140,7 @@ function checkBlock(p, b, where) {
   if (b.t === 'list' && !Array.isArray(b.items)) errs.push(p.id + ': list without items');
 }
 /* search words a learner types: src/<lang>/search-keywords.json {pages:{pageId:[words]}, pairs:{pageId:['por/para']}}; a pair stands for "por y para", "por or para", "para vs por" and so on */
-const JOIN = { es: ['y', 'o', 'u', 'e'], fr: ['et', 'ou'], nl: ['en', 'of'], ru: ['и', 'или'], ar: ['و', 'أو'], lev: ['و', 'willa', 'aw'], ga: ['agus', 'nó'] }[lang].concat(['and', 'or', 'vs', 'versus', '']);
+const JOIN = { es: ['y', 'o', 'u', 'e'], fr: ['et', 'ou'], nl: ['en', 'of'], ru: ['и', 'или'], ar: ['و', 'أو'], lev: ['و', 'willa', 'aw'], ga: ['agus', 'nó'], el: ['και', 'ή'] }[lang].concat(['and', 'or', 'vs', 'versus', '']);
 if (fs.existsSync(src + 'search-keywords.json')) {
   const SK = readJson(src + 'search-keywords.json'), put = (id, list) => { const p = all.find(x => x.id === (alias[id] || id)); if (!p) { errs.push('search-keywords.json: no page ' + id); return; } p.keywords = [...new Set([].concat(p.keywords || [], list))]; };
   Object.keys(SK.pages || {}).forEach(id => put(id, SK.pages[id]));

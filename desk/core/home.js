@@ -57,7 +57,7 @@
   /* ---- home ---- */
   function link(href, text, cls) { var a = D.el('a', cls || '', text); a.href = href; return a; }
   /* the face of the desk, as on its phone app: the name (in both scripts where there are two), a word of welcome, the app's own pattern (theme.css) */
-  var FACE = { es: { hello: 'Bienvenida' }, ga: { hello: 'Fáilte' }, fr: { hello: 'Bienvenue' }, nl: { hello: 'Welkom' }, ru: { native: 'Свобо́дно', hello: 'Добро́ пожа́ловать' }, ar: { native: 'طَلَاقَة فُصْحَى', hello: 'أَهْلًا' }, lev: { native: 'طَلَاقَة', hello: 'أَهْلًا' } };
+  var FACE = { es: { hello: 'Bienvenida' }, ga: { hello: 'Fáilte' }, fr: { hello: 'Bienvenue' }, nl: { hello: 'Welkom' }, ru: { native: 'Свобо́дно', hello: 'Добро́ пожа́ловать' }, ar: { native: 'طَلَاقَة فُصْحَى', hello: 'أَهْلًا' }, lev: { native: 'طَلَاقَة', hello: 'أَهْلًا' }, el: { native: 'Άπταιστα', hello: 'Καλώς ήρθατε' } };
   function face(host) {
     var f = FACE[D.lang.code] || {}, b = D.el('div', 'face'), n = D.el('p', 'fname'); b.dataset.face = D.lang.code;
     n.appendChild(D.el('span', 'fbrand', D.brand())); if (f.native) { var s = D.el('span', 'fnative', f.native); s.lang = D.lang.bcp; s.dir = D.lang.dir; s.dataset.nosnd = '1'; n.appendChild(s); } b.appendChild(n);
@@ -189,7 +189,7 @@
     host.classList.add('wide'); face(host); host.appendChild(D.el('h1', null, 'Lessons'));
     host.appendChild(D.el('p', 'muted', 'Every unit and its lessons. Nothing is locked: open any one you like.'));
     host.appendChild(levelTests()); if (!D.units(b).some(function (c) { return (c.counts || {}).hear || (c.counts || {}).talk; }) && D.units().some(function (c) { return (c.counts || {}).hear; })) host.appendChild(D.el('p', 'muted', b + ' has no listening and no speaking pages yet, because its texts have no recordings.')); if (bands.length > 1) { var tabs = D.el('div', 'tabsbar'); tabs.setAttribute('role', 'tablist'); bands.forEach(function (x) { var t = D.el('button', null, D.levelName(x)); t.type = 'button'; t.setAttribute('role', 'tab'); t.setAttribute('aria-selected', x === b ? 'true' : 'false'); t.addEventListener('click', function () { D.go('#/lessons/' + x); }); tabs.appendChild(t); }); host.appendChild(tabs); }
-    var fi = D.el('input', 'field'); fi.type = 'search'; fi.placeholder = 'Filter these lessons, for example: ' + ({ es: 'past, por, directions', fr: 'past, gender, directions', nl: 'past, word order, directions', ru: 'genitive, aspect, directions', ar: 'past, plural, directions', ga: 'past, genitive, directions' }[D.lang.code] || 'past, directions'); fi.setAttribute('aria-label', 'Filter lessons'); fi.style.maxWidth = '460px'; host.appendChild(fi);
+    var fi = D.el('input', 'field'); fi.type = 'search'; fi.placeholder = 'Filter these lessons, for example: ' + ({ es: 'past, por, directions', fr: 'past, gender, directions', nl: 'past, word order, directions', ru: 'genitive, aspect, directions', el: 'aorist, genitive, directions', ar: 'past, plural, directions', ga: 'past, genitive, directions' }[D.lang.code] || 'past, directions'); fi.setAttribute('aria-label', 'Filter lessons'); fi.style.maxWidth = '460px'; host.appendChild(fi);
     var body = D.el('div'); host.appendChild(body); var hits = null, turn = 0; fi.addEventListener('input', function () { q = fold(fi.value); var my = ++turn; D.search.lessonHits(fi.value).then(function (h) { if (my === turn) { hits = h; draw(); } }); });
     function fold(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim(); }
     function unit(c) {

@@ -24,7 +24,7 @@
     function bareW(s) { return o.bare ? o.bare(s) : T.bare ? T.bare(s) : T.loose ? T.loose(s) : String(s).toLowerCase(); }
     function key(s) { return bareW(lang.fold(s)); }
     var strict = false;
-    var ART = { fr: /^(?:(?:le|la|les|un|une|des|du|de la) |(?:de )?l['’])/i, nl: /^(?:de\/het|het\/de|de|het|een|'t) /i, ga: /^(?:an t-|an |na )/i, ar: /^$/, lev: /^$/, ru: /^$/ }[o.code] || /^$/;
+    var ART = { fr: /^(?:(?:le|la|les|un|une|des|du|de la) |(?:de )?l['’])/i, nl: /^(?:de\/het|het\/de|de|het|een|'t) /i, ga: /^(?:an t-|an |na )/i, ar: /^$/, lev: /^$/, ru: /^$/, el: /^(?:ο|η|το|οι|τα|τον|την|του|της|των) / }[o.code] || /^$/;
     function strip(x) { return String(x).replace(/\s*\([^)]*\)/g, ' ').replace(/[.…?!]+$/, '').replace(/\s+/g, ' ').trim().replace(ART, ''); }
     /* "petit / petite", "un infirmier / une infirmière", "partir : parti / partie": each part is a form of the entry */
     function heads(x) { var h = String(x).replace(/\s*\([^)]*\)/g, ' ').split(/\s*[\/:]\s*/).map(strip).filter(Boolean); return h; }

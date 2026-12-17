@@ -3,7 +3,7 @@
 const fs = require('fs'), path = require('path');
 const { R, writeAll } = require('./lib-out');
 const lang = process.argv[2];
-if (!lang || lang === 'es') { console.error('usage: node tools/desk/build.js <fr|nl|ru|ar|lev|ga>  (es is built by build-es.js)'); process.exit(1); }
+if (!lang || lang === 'es') { console.error('usage: node tools/desk/build.js <fr|nl|ru|ar|lev|ga|el>  (es is built by build-es.js)'); process.exit(1); }
 const src = process.env.DESK_SRC ? path.resolve(process.env.DESK_SRC) + '/' : R + 'tools/desk/src/' + lang + '/';   // DESK_SRC: chapters somewhere else (a sample)
 if (!fs.existsSync(src + 'meta.json')) { console.error('missing ' + src + 'meta.json'); process.exit(1); }
 const meta = JSON.parse(fs.readFileSync(src + 'meta.json', 'utf8'));

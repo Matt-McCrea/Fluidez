@@ -23,12 +23,13 @@ POOLS = {'es': _pair(['es-%s-%sNeural' % (c, f) for c, f, m in _es], ['es-%s-%sN
          'nl': _pair(['nl-NL-FennaNeural', 'nl-NL-ColetteNeural'], ['nl-NL-MaartenNeural']) + [('nl-NL-MaartenNeural', 'm', '-12Hz', '-15%'), ('nl-NL-MaartenNeural', 'm', '+10Hz', '-5%')],   # one male voice: two variants
          'ar': _pair(['ar-%s-%sNeural' % (c, f) for c, f, m in _ar], ['ar-%s-%sNeural' % (c, m) for c, f, m in _ar]),
          'lev': _var('ar-JO-SanaNeural', 'ar-JO-TaimNeural'),   # the cast of the Levantine desk: two Jordanian voices, each at three pitches and paces
-         'ga': _var('ga-IE-OrlaNeural', 'ga-IE-ColmNeural'), 'ru': _var('ru-RU-SvetlanaNeural', 'ru-RU-DmitryNeural')}
+         'ga': _var('ga-IE-OrlaNeural', 'ga-IE-ColmNeural'), 'ru': _var('ru-RU-SvetlanaNeural', 'ru-RU-DmitryNeural'),
+         'el': _var('el-GR-AthinaNeural', 'el-GR-NestorasNeural')}
 POOL = POOLS[L]
 # role names (a man, a doctor, a seller) are not one person: they take a voice per piece, like a narrator
 GENERIC = {'es': {'Señor', 'Señora', 'Vendedor', 'Vendedora', 'Empleado', 'Empleada', 'Periodista', 'Policía', 'Hombre', 'Mujer', 'Recepcionista', 'Profesora', 'Profesor', 'Abuela', 'Abuelo', 'Enfermera', 'Inspector', 'Tío', 'Tía', 'Taxista', 'Gerente', 'Mesero', 'Mesera', 'Doctor', 'Doctora', 'Médico', 'Médica'},
-           'ga': {'Fear', 'Bean', 'Freastalaí', 'Dochtúir', 'Garda', 'Siopadóir', 'Cailín', 'Buachaill'}, 'ar': {'Doctor', 'Neighbour'}, 'lev': {'Doctor', 'Neighbour'}, 'fr': set(), 'nl': {'Presentator', 'Buurman', 'Buurvrouw', 'Omroeper', 'Omroepster', 'Chauffeur', 'Medewerker', 'Medewerkster'}, 'ru': set()}[L]
-NARR = {'Narrator', 'Verteller', 'Narrateur', 'Narratrice', 'Narrador', 'Scéalaí', 'Рассказчик'}
+           'ga': {'Fear', 'Bean', 'Freastalaí', 'Dochtúir', 'Garda', 'Siopadóir', 'Cailín', 'Buachaill'}, 'ar': {'Doctor', 'Neighbour'}, 'lev': {'Doctor', 'Neighbour'}, 'fr': set(), 'nl': {'Presentator', 'Buurman', 'Buurvrouw', 'Omroeper', 'Omroepster', 'Chauffeur', 'Medewerker', 'Medewerkster'}, 'ru': set(), 'el': {'Πωλητής', 'Πωλήτρια', 'Σερβιτόρος', 'Σερβιτόρα', 'Φαρμακοποιός', 'Οδηγός', 'Υπάλληλος', 'Εκφωνήτρια', 'Εκφωνητής', 'Ιερέας', 'Περαστική', 'Περαστικός'}}[L]
+NARR = {'Narrator', 'Verteller', 'Narrateur', 'Narratrice', 'Narrador', 'Scéalaí', 'Рассказчик', 'Αφηγητής', 'Αφηγήτρια'}
 PLAN = '--plan' in sys.argv
 CL = os.path.join(ROOT, 'tools/desk/vendor', L); os.makedirs(CL, exist_ok=True)
 OUT = os.path.join(ROOT, 'desk', L, 'audio'); os.makedirs(OUT, exist_ok=True)
@@ -52,7 +53,7 @@ def good(f): return os.path.exists(f) and os.path.getsize(f) > 1000
 async def one(x, e, alt, sem, st):
     if good(clip(x, e)): return
     async with sem:
-        order = (e,) * 6 + (alt, e) * 4 if L == 'ru' else (e,) * 3 + (alt,) * 3
+        order = (e,) * 6 + (alt, e) * 4 if L in ('ru', 'el') else (e,) * 3 + (alt,) * 3
         order += ((e[0], e[1]) + BASE,) * 3   # last resort: the same voice at its plain pitch and pace (the service refuses some variant requests for hours)
         for a, t in enumerate(order):
             try:
@@ -62,7 +63,7 @@ async def one(x, e, alt, sem, st):
                     if st['n'] % 200 == 0: print(st['n'], flush=True)
                     return
             except Exception: pass
-            await asyncio.sleep(0.4 if L == 'ru' else 1 + a)
+            await asyncio.sleep(0.4 if L in ('ru', 'el') else 1 + a)
         st['fail'].append(x)
 def assign(d):
     """Deterministic voices: characters (named speakers in 2+ pieces, not narrators) get a pool voice by rank of lines; the rest by hash of the piece."""
@@ -120,11 +121,11 @@ async def main():
                 if l['p'] not in ps: ps.append(l['p'])
             print('chapter', c['id'], 'narrators:', '; '.join('%s=%s' % (p, tag(pick({'x': '', 's': None, 'p': p}))) for p in ps[:8]))
         return
-    sem, st = asyncio.Semaphore(8 if L == 'ru' else 10 if L in ('ga', 'nl') else 4), {'n': 0, 'fail': []}
+    sem, st = asyncio.Semaphore(8 if L in ('ru', 'el') else 10 if L == 'ga' else 4), {'n': 0, 'fail': []}
     print(L, len(jobs), 'lines', sum(len(x) for x in jobs), 'chars', flush=True)
     await asyncio.gather(*(one(x, e, alt(e), sem, st) for x, e in jobs.items()))
     # smaller files for the site: 32 kbit mono mp3 (Irish, the largest: 20 kbit AAC at 16 kHz, made with afconvert on a Mac); the 48 kbit originals stay in vendor/
-    AAC = L in ('ga', 'lev', 'ar', 'fr', 'nl', 'ru')   # lev, ar, fr, nl, ru bundles live in their own repos (fluidez-audio-<lang>), served by GitHub Pages
+    AAC = L in ('ga', 'lev', 'ar', 'fr', 'nl', 'ru', 'el')   # lev, ar, fr, nl, ru, el bundles live in their own repos (fluidez-audio-<lang>), served by GitHub Pages
     from concurrent.futures import ThreadPoolExecutor
     S32 = CL + ('-aac' if AAC else '-32'); os.makedirs(S32, exist_ok=True)
     def small(f): return os.path.join(S32, os.path.basename(f)[:-4] + '.aac') if AAC else os.path.join(S32, os.path.basename(f))

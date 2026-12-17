@@ -1,0 +1,559 @@
+# Áptaista phrases, written by hand. One per line:
+#   id | band | theme | English | Greek | note (optional) | also accepted (optional, ; separated)
+# Greek is written as printed, monotonic, with its tonos on every word of two syllables or more, and the second tonos a weak pronoun calls for (το όνομά μου). Greek asks with ; not ?.
+# εσύ is familiar (a friend, a child, someone your own age); εσείς is polite, or more than one person. The English says (informal) or (polite) where it matters.
+# Grammar by band: A1 present, θα and να with the simple form, imperatives, the commonest pasts as chunks; A2 past tenses and object pronouns; B1 everything.
+# Several alts are ; separated. An alt that is a question gives its ; to the separator: answers are compared without punctuation.
+# The phrases of tools/el/src/phrases-speak.txt are not repeated here.
+
+# A1
+# greet
+kali_orexi | A1 | greet | Enjoy your meal! | Καλή όρεξη! | Said as the food arrives, at home or in a taverna. Word for word: good appetite.
+khronia_polla | A1 | greet | Happy birthday! | Χρόνια πολλά! | Word for word: many years. For a birthday, a name day, Christmas, Easter and every feast.
+kali_khronia | A1 | greet | Happy New Year! | Καλή χρονιά!
+perastika | A1 | greet | Get well soon! | Περαστικά! | To someone who is ill or hurt.
+kalos_irthes | A1 | greet | Welcome! (informal) | Καλώς ήρθες! | The answer is Καλώς σε βρήκα. | Καλώς όρισες!
+kalos_irthate | A1 | greet | Welcome! (polite) | Καλώς ήρθατε! | Also to more than one person. The answer is Καλώς σας βρήκα. | Καλώς ορίσατε!
+kalos_se_vrika | A1 | greet | Glad to be here! (informal) | Καλώς σε βρήκα! | The answer to Καλώς ήρθες. Word for word: well have I found you.
+kalos_sas_vrika | A1 | greet | Glad to be here! (polite) | Καλώς σας βρήκα! | The answer to Καλώς ήρθατε.
+ela | A1 | greet | Come here! Come on! (informal) | Έλα! | The imperative of έρχομαι. To more than one person, or politely: Ελάτε. Also hello on the phone to a friend.
+ante | A1 | greet | Come on! Go on! | Άντε! | To hurry someone along, or to cheer them on.
+malista | A1 | greet | Certainly. Yes, sir | Μάλιστα. | A formal yes, from waiters and offices. Also: I see.
+kala_esi | A1 | greet | Fine, and you? (informal) | Καλά, εσύ; | The quick answer to Τι κάνεις; | Καλά, εσύ τι κάνεις;
+kalimera_sas | A1 | greet | Good morning (polite) | Καλημέρα σας! | σας makes a greeting polite, or speaks to more than one person.
+ta_leme_avrio | A1 | greet | See you tomorrow! | Τα λέμε αύριο! |  | Θα τα πούμε αύριο!
+kalo_taksidi | A1 | greet | Have a good trip! | Καλό ταξίδι!
+oriste_pardon | A1 | greet | Pardon? I didn't catch that | Ορίστε; Δεν άκουσα. | With a question mark, Ορίστε asks someone to say it again. It is also the answer when someone calls your name: yes?
+# intro
+ime_anglos | A1 | intro | I'm English (a man speaking) | Είμαι Άγγλος. | A woman says Είμαι Αγγλίδα.
+apo_pou_ise | A1 | intro | Where are you from? (informal) | Από πού είσαι;
+meno_sto_londino | A1 | intro | I live in London | Μένω στο Λονδίνο. | μένω: I live, I stay.
+pou_menis | A1 | intro | Where do you live? (informal) | Πού μένεις; | Politely: Πού μένετε;
+matheno_elinika | A1 | intro | I'm learning Greek | Μαθαίνω ελληνικά.
+dhen_milao_kala | A1 | intro | I don't speak Greek well | Δεν μιλάω καλά ελληνικά. |  | Δε μιλάω καλά ελληνικά.; Δεν μιλώ καλά ελληνικά.
+poso_khronon_ise | A1 | intro | How old are you? (informal) | Πόσο χρονών είσαι; | Word for word: of how many years are you? | Πόσων χρονών είσαι;
+ime_trianda | A1 | intro | I'm thirty | Είμαι τριάντα χρονών. |  | Είμαι τριάντα.
+ime_fititis | A1 | intro | I'm a student (a man speaking) | Είμαι φοιτητής. | At university. A woman says Είμαι φοιτήτρια.
+afti_ine_i_fili_mou | A1 | intro | This is my friend Maria | Αυτή είναι η φίλη μου, η Μαρία. | Greek puts the before names: η Μαρία. A male friend is ο φίλος μου.
+ekho_dhio_pedia | A1 | intro | I have two children | Έχω δύο παιδιά. |  | Έχω δυο παιδιά.
+ekho_ena_aderfo | A1 | intro | I have a brother | Έχω έναν αδερφό. |  | Έχω έναν αδελφό.; Έχω ένα αδερφό.
+to_onoma_mou | A1 | intro | My name is Anna | Το όνομά μου είναι Άννα. | όνομα takes a second accent before μου. A little formal: day to day, Με λένε Άννα. | Το όνομά μου είναι η Άννα.
+# work
+ti_dhoulia_kanis | A1 | work | What do you do? (informal) | Τι δουλειά κάνεις; | Word for word: what work do you do?
+ti_dhoulia_kanete | A1 | work | What do you do? (polite) | Τι δουλειά κάνετε;
+ime_dhaskalos | A1 | work | I'm a teacher (a man speaking) | Είμαι δάσκαλος. | A woman says Είμαι δασκάλα.
+dhoulevo_se_trapeza | A1 | work | I work in a bank | Δουλεύω σε τράπεζα. |  | Δουλεύω σε μια τράπεζα.; Δουλεύω σε μία τράπεζα.
+# ask
+ti_ine_afto | A1 | ask | What is this? | Τι είναι αυτό;
+pou_ine_i_trapeza | A1 | ask | Where is the bank? | Πού είναι η τράπεζα;
+yiati | A1 | ask | Why? | Γιατί; | The same word answers: because.
+pios_ine | A1 | ask | Who is it? | Ποιος είναι; | What you say at the door. ποιος has one syllable: no accent.
+boro_na_rotiso | A1 | ask | Can I ask something? | Μπορώ να ρωτήσω κάτι;
+ti_ora_anoiyi | A1 | ask | What time does it open? | Τι ώρα ανοίγει;
+ti_ora_klini | A1 | ask | What time does it close? | Τι ώρα κλείνει;
+pou_boro_na_vro_taksi | A1 | ask | Where can I find a taxi? | Πού μπορώ να βρω ταξί;
+# food
+enan_elliniko | A1 | food | A Greek coffee, medium sweet | Έναν ελληνικό, μέτριο. | Greek coffee comes σκέτο (no sugar), μέτριο or γλυκό (sweet). | Έναν ελληνικό μέτριο.; Έναν ελληνικό καφέ, μέτριο.
+frape_me_gala | A1 | food | A frappé with milk, please | Έναν φραπέ με γάλα, παρακαλώ. | The iced, shaken coffee of the Greek summer. | Ένα φραπέ με γάλα, παρακαλώ.
+trapezi_ya_dhio | A1 | food | A table for two, please | Ένα τραπέζι για δύο, παρακαλώ. |  | Τραπέζι για δύο, παρακαλώ.
+ton_katalogo | A1 | food | The menu, please | Τον κατάλογο, παρακαλώ. | κατάλογος: the menu, and a list.
+ekhete_khortofagiko | A1 | food | Do you have anything vegetarian? | Έχετε κάτι χορτοφαγικό;
+dhen_troo_kreas | A1 | food | I don't eat meat | Δεν τρώω κρέας.
+mia_khoriatiki | A1 | food | A Greek salad, please | Μια χωριάτικη, παρακαλώ. | χωριάτικη: the village salad, called Greek salad abroad. | Μια χωριάτικη σαλάτα, παρακαλώ.
+ine_poli_nostimo | A1 | food | It's very tasty! | Είναι πολύ νόστιμο!
+ti_ekhete_simera | A1 | food | What do you have today? (polite) | Τι έχετε σήμερα; | Worth asking in a taverna: the dishes of the day are not always on the menu.
+tha_paro_mousaka | A1 | food | I'll have the moussaka | Θα πάρω μουσακά. | θα πάρω: I'll take, the everyday way to order.
+ena_akoma | A1 | food | Another one, please | Ένα ακόμα, παρακαλώ. |  | Ένα ακόμη, παρακαλώ.; Άλλο ένα, παρακαλώ.
+pinao | A1 | food | I'm hungry | Πεινάω. |  | Πεινώ.
+dhipsao | A1 | food | I'm thirsty | Διψάω. |  | Διψώ.
+ti_tha_parete | A1 | food | What will you have? (polite) | Τι θα πάρετε; | The waiter's question.
+yia_mas | A1 | food | Cheers! | Γεια μας! | Short for Στην υγειά μας, to our health.
+# shop
+poso_kanoun | A1 | shop | How much are they? | Πόσο κάνουν;
+thelo_afto | A1 | shop | I want this one | Θέλω αυτό. |  | Θα ήθελα αυτό.
+nero_ke_efimeridha | A1 | shop | A water and a newspaper | Ένα νερό και μια εφημερίδα. | At the περίπτερο, the kiosk on the street corner: drinks, papers, sweets, phone chargers.
+ine_poli_akrivo | A1 | shop | It's too expensive | Είναι πολύ ακριβό.
+ine_ftino | A1 | shop | It's cheap | Είναι φτηνό. |  | Είναι φθηνό.
+psakhno_poulover | A1 | shop | I'm looking for a jumper | Ψάχνω ένα πουλόβερ.
+tipota_allo | A1 | shop | Nothing else, thanks | Τίποτα άλλο, ευχαριστώ.
+kilo_ntomates | A1 | shop | A kilo of tomatoes, please | Ένα κιλό ντομάτες, παρακαλώ. |  | Ένα κιλό τομάτες, παρακαλώ.
+metrita_i_karta | A1 | shop | Cash or card? | Μετρητά ή κάρτα; | ή, or, keeps its accent: η is the.
+plirosi_me_karta | A1 | shop | Can I pay by card? | Μπορώ να πληρώσω με κάρτα;
+# travel
+ena_isitirio | A1 | travel | One ticket, please | Ένα εισιτήριο, παρακαλώ.
+dhio_isitiria_pirea | A1 | travel | Two tickets to Piraeus | Δύο εισιτήρια για τον Πειραιά. | Πειραιάς, the port of Athens, takes the article: τον Πειραιά. | Δυο εισιτήρια για τον Πειραιά.
+pou_ine_i_stasi | A1 | travel | Where is the bus stop? | Πού είναι η στάση του λεωφορείου; |  | Πού είναι η στάση;
+leoforio_syntagma | A1 | travel | Does this bus go to Syntagma? | Αυτό το λεωφορείο πάει στο Σύνταγμα; | Σύνταγμα: the square in front of parliament. The word means constitution.
+pou_kateveno | A1 | travel | Where do I get off? | Πού κατεβαίνω;
+sto_aerodromio | A1 | travel | To the airport, please | Στο αεροδρόμιο, παρακαλώ. | To a taxi driver.
+stamatiste_edo | A1 | travel | Stop here, please (polite) | Σταματήστε εδώ, παρακαλώ. | To a friend: Σταμάτα εδώ.
+ti_ora_fevyi_to_plio | A1 | travel | What time does the ferry leave? | Τι ώρα φεύγει το πλοίο; | πλοίο: a ship, the ferry to the islands.
+pou_ine_o_stathmos | A1 | travel | Where is the station? | Πού είναι ο σταθμός;
+thelo_na_pao_sto_limani | A1 | travel | I want to go to the port | Θέλω να πάω στο λιμάνι.
+ekho_kratisi | A1 | travel | I have a booking | Έχω κράτηση. | At a hotel or a restaurant.
+dhomatio_dhio_vradia | A1 | travel | A room for two nights | Ένα δωμάτιο για δύο βράδια. | Greeks often count hotel nights as βράδια, evenings. | Ένα δωμάτιο για δύο νύχτες.
+ekhete_dhomatio | A1 | travel | Do you have a room free? | Έχετε ελεύθερο δωμάτιο; |  | Έχετε δωμάτιο;
+ti_ora_proino | A1 | travel | What time is breakfast? | Τι ώρα είναι το πρωινό;
+# city
+poso_makria | A1 | city | How far is it? | Πόσο μακριά είναι;
+me_ta_podia | A1 | city | Let's walk | Πάμε με τα πόδια. | Word for word: let's go with the feet.
+stripste_dheksia | A1 | city | Turn right (polite) | Στρίψτε δεξιά. | To a friend: Στρίψε δεξιά.
+sti_gonia | A1 | city | It's on the corner | Είναι στη γωνία.
+iparkhi_trapeza | A1 | city | Is there a bank near here? | Υπάρχει τράπεζα εδώ κοντά;
+# health
+ime_arostos | A1 | health | I'm ill (a man speaking) | Είμαι άρρωστος. | A woman says Είμαι άρρωστη.
+ponai_to_kefali | A1 | health | I have a headache | Πονάει το κεφάλι μου. | Word for word: my head hurts. | Με πονάει το κεφάλι μου.; Έχω πονοκέφαλο.
+ponai_to_stomakhi | A1 | health | I have a stomach ache | Πονάει το στομάχι μου. |  | Με πονάει το στομάχι μου.
+khriazome_yiatro | A1 | health | I need a doctor | Χρειάζομαι γιατρό.
+kaleste_asthenoforo | A1 | health | Call an ambulance! | Καλέστε ασθενοφόρο! |  | Καλέστε ένα ασθενοφόρο!; Φωνάξτε ασθενοφόρο!
+pou_ine_to_nosokomio | A1 | health | Where is the hospital? | Πού είναι το νοσοκομείο;
+iparkhi_farmakio | A1 | health | Is there a pharmacy near here? | Υπάρχει φαρμακείο εδώ κοντά; | A green cross marks the φαρμακείο.
+ekho_pireto | A1 | health | I have a temperature | Έχω πυρετό.
+# weather
+kani_zesti | A1 | weather | It's hot | Κάνει ζέστη. | Word for word: it makes heat.
+kani_krio | A1 | weather | It's cold | Κάνει κρύο.
+vrekhi | A1 | weather | It's raining | Βρέχει.
+ekhi_ilio | A1 | weather | It's sunny | Έχει ήλιο. | Word for word: it has sun. | Έχει λιακάδα.
+fisai | A1 | weather | It's windy | Φυσάει. | Word for word: it blows. | Φυσάει πολύ.
+ti_kero_kani | A1 | weather | What's the weather like? | Τι καιρό κάνει;
+o_keros_ine_oreos | A1 | weather | The weather is lovely | Ο καιρός είναι ωραίος. |  | Κάνει ωραίο καιρό.
+ti_zesti | A1 | weather | It's so hot! | Τι ζέστη! | Word for word: what heat!
+# time
+ine_mia | A1 | time | It's one o'clock | Είναι μία. |  | Είναι μία η ώρα.
+tris_ke_misi | A1 | time | It's half past three | Είναι τρεισήμισι. | One word: three and a half. | Είναι τρεις και μισή.
+para_tetarto | A1 | time | It's a quarter to five | Είναι πέντε παρά τέταρτο.
+ti_mera_ine | A1 | time | What day is it today? | Τι μέρα είναι σήμερα;
+simera_ine_dheftera | A1 | time | Today is Monday | Σήμερα είναι Δευτέρα. | Δευτέρα: the second day. The week counts from Sunday.
+avrio_to_proi | A1 | time | Tomorrow morning | Αύριο το πρωί.
+stis_okhto | A1 | time | At eight o'clock | Στις οχτώ. |  | Στις οκτώ.
+se_dheka_lepta | A1 | time | In ten minutes | Σε δέκα λεπτά.
+ine_arga | A1 | time | It's late | Είναι αργά. | αργά: late, and slowly.
+# feel
+ime_kourasmenos | A1 | feel | I'm tired (a man speaking) | Είμαι κουρασμένος. | A woman says Είμαι κουρασμένη.
+ime_kharoumenos | A1 | feel | I'm happy (a man speaking) | Είμαι χαρούμενος. | A woman says Είμαι χαρούμενη.
+varieme | A1 | feel | I'm bored | Βαριέμαι.
+kriono | A1 | feel | I'm cold | Κρυώνω. | About you. Κάνει κρύο is about the weather.
+mou_aresi | A1 | feel | I like it | Μου αρέσει. | Word for word: it pleases me.
+dhen_mou_aresi | A1 | feel | I don't like it | Δεν μου αρέσει. |  | Δε μου αρέσει.
+s_agapo | A1 | feel | I love you | Σ' αγαπώ. |  | Σε αγαπώ.
+ti_orea | A1 | feel | How lovely! | Τι ωραία!
+krima | A1 | feel | What a pity | Κρίμα. |  | Τι κρίμα!
+bravo | A1 | feel | Well done! | Μπράβο! |  | Μπράβο σου!
+# home
+pou_ine_to_bano | A1 | home | Where is the bathroom? | Πού είναι το μπάνιο;
+perase | A1 | home | Come in! (informal) | Πέρασε! |  | Έλα μέσα!
+peraste_parakalo | A1 | home | Please come in (polite) | Περάστε, παρακαλώ.
+kathiste | A1 | home | Please sit down (polite) | Καθίστε, παρακαλώ.
+# social
+pame_ya_kafe | A1 | social | Shall we go for a coffee? | Πάμε για καφέ; | Coffee is how Greeks meet anyone, often for hours.
+pame | A1 | social | Let's go! | Πάμε!
+ti_kanis_apopse | A1 | social | What are you doing tonight? (informal) | Τι κάνεις απόψε;
+thelis_na_vgoume | A1 | social | Do you want to go out? (informal) | Θέλεις να βγούμε; |  | Θες να βγούμε;
+tilefono_sou | A1 | social | What's your phone number? (informal) | Ποιο είναι το τηλέφωνό σου; | τηλέφωνο takes a second accent before σου. | Ποιο είναι το κινητό σου;
+# opinion
+sinfono | A1 | opinion | I agree | Συμφωνώ.
+dhen_sinfono | A1 | opinion | I don't agree | Δεν συμφωνώ. |  | Διαφωνώ.; Δε συμφωνώ.
+ekhis_dhikio | A1 | opinion | You're right (informal) | Έχεις δίκιο. | Word for word: you have right. Politely: Έχετε δίκιο. | Έχεις δίκαιο.
+nomizo_pos_ne | A1 | opinion | I think so | Νομίζω πως ναι. |  | Νομίζω ότι ναι.; Νομίζω.
+dhen_nomizo | A1 | opinion | I don't think so | Δεν νομίζω. |  | Δε νομίζω.
+alithia | A1 | opinion | Really? | Αλήθεια; | αλήθεια: the truth.
+esi_ti_les | A1 | opinion | What do you think? (informal) | Εσύ τι λες; | Word for word: you, what do you say? | Τι λες;
+# plans
+tha_pao_sti_thalassa | A1 | plans | Tomorrow I'll go to the beach | Αύριο θα πάω στη θάλασσα. | Greeks go to the sea, not the beach. | Αύριο θα πάω για μπάνιο.
+ti_tha_kanis_avrio | A1 | plans | What will you do tomorrow? (informal) | Τι θα κάνεις αύριο;
+thelo_na_dho_akropoli | A1 | plans | I want to see the Acropolis | Θέλω να δω την Ακρόπολη.
+tha_mino_mia_evdomada | A1 | plans | I'll stay a week | Θα μείνω μια εβδομάδα. |  | Θα μείνω μία εβδομάδα.
+dhen_boro_simera | A1 | plans | I can't today | Σήμερα δεν μπορώ. |  | Δεν μπορώ σήμερα.
+# help
+voithia | A1 | help | Help! | Βοήθεια!
+perimenete_ligo | A1 | help | Wait a moment, please (polite) | Περιμένετε λίγο, παρακαλώ. | To a friend: Περίμενε λίγο.
+khathika | A1 | help | I'm lost | Χάθηκα. | A past learnt as a chunk: I got lost.
+ekhasa_to_kinito | A1 | help | I've lost my phone | Έχασα το κινητό μου. | έχασα: I lost, the past of χάνω. | Έχασα το τηλέφωνό μου.
+dhen_dhoulevi | A1 | help | It doesn't work | Δεν δουλεύει. | δουλεύω: to work, for people and for machines. | Δε δουλεύει.
+dhen_katalava | A1 | help | I didn't understand | Δεν κατάλαβα.
+katalava | A1 | help | I see. Got it | Κατάλαβα. | The past of καταλαβαίνω, used for now: I've understood.
+kanena_provlima | A1 | help | No problem | Κανένα πρόβλημα. |  | Δεν υπάρχει πρόβλημα.
+
+# A2
+# greet
+kali_tikhi | A2 | greet | Good luck! | Καλή τύχη!
+kali_epitikhia | A2 | greet | Good luck! (with an exam, a new job) | Καλή επιτυχία! | Word for word: good success.
+kali_diaskedasi | A2 | greet | Have fun! | Καλή διασκέδαση!
+kalo_vradi | A2 | greet | Have a good evening! | Καλό βράδυ! | When you leave in the evening.
+kalo_mina | A2 | greet | Have a good month! | Καλό μήνα! | Greeks wish it on the first days of every month.
+kala_khristouyena | A2 | greet | Merry Christmas! | Καλά Χριστούγεννα!
+me_yia | A2 | greet | Enjoy it! (something new) | Με γεια! | To someone with new clothes, a new haircut or a new car. The answer is Ευχαριστώ.
+kali_ksekourasi | A2 | greet | Have a good rest! | Καλή ξεκούραση!
+ela_ti_leei | A2 | greet | Hey, how's it going? (informal) | Έλα, τι λέει; | Very casual, between friends.
+ti_nea | A2 | greet | What's new? | Τι νέα; |  | Τι νέα έχεις;
+ekho_kero_na_se_dho | A2 | greet | Long time no see! (informal) | Έχω καιρό να σε δω! | It has been a while since I saw you. Politely: Έχω καιρό να σας δω!
+kharika_poli | A2 | greet | It was nice to meet you | Χάρηκα πολύ. | Said when you part from someone new. Word for word: I was very glad. | Χάρηκα για τη γνωριμία.
+# intro
+aftos_ine_o_andras_mou | A2 | intro | This is my husband | Αυτός είναι ο άντρας μου. | άντρας: a man, and a husband. | Αυτός είναι ο σύζυγός μου.
+afti_ine_i_yineka_mou | A2 | intro | This is my wife | Αυτή είναι η γυναίκα μου. | γυναίκα: a woman, and a wife. | Αυτή είναι η σύζυγός μου.
+i_mitera_mou | A2 | intro | My mother is a doctor | Η μητέρα μου είναι γιατρός. | γιατρός is the same word for a man or a woman. | Η μαμά μου είναι γιατρός.
+ekhis_pedia | A2 | intro | Do you have children? (informal) | Έχεις παιδιά; | Politely: Έχετε παιδιά;
+ise_pandremenos | A2 | intro | Are you married? (informal, to a man) | Είσαι παντρεμένος; | To a woman: Είσαι παντρεμένη;
+yennithika | A2 | intro | I was born in Scotland | Γεννήθηκα στη Σκωτία.
+megalosa | A2 | intro | I grew up in a village | Μεγάλωσα σε ένα χωριό. |  | Μεγάλωσα σε χωριό.
+irtha_stin_athina | A2 | intro | I came to Athens last year | Ήρθα στην Αθήνα πέρσι.
+poso_kero_menis | A2 | intro | How long have you lived here? (informal) | Πόσο καιρό μένεις εδώ; | Greek asks in the present: how long do you live here?
+o_papous_mou | A2 | intro | My grandfather was a fisherman | Ο παππούς μου ήταν ψαράς.
+i_yiayia_mou | A2 | intro | My grandmother used to make the best pies | Η γιαγιά μου έφτιαχνε τις καλύτερες πίτες. | έφτιαχνε: the imperfect, for what she always did.
+ekhis_aderfia | A2 | intro | Do you have brothers or sisters? (informal) | Έχεις αδέρφια; | αδέρφια: brothers and sisters together. | Έχεις αδέλφια;
+pandreftikame | A2 | intro | We got married five years ago | Παντρευτήκαμε πριν από πέντε χρόνια. |  | Παντρευτήκαμε πριν πέντε χρόνια.
+pos_ton_lene | A2 | intro | What's his name? | Πώς τον λένε; | For a woman: Πώς τη λένε;
+ekho_mia_aderfi | A2 | intro | I have a sister | Έχω μια αδερφή. |  | Έχω μία αδερφή.; Έχω μια αδελφή.
+o_aderfos_megaliteros | A2 | intro | My brother is older than me | Ο αδερφός μου είναι μεγαλύτερος από μένα. |  | Ο αδελφός μου είναι μεγαλύτερος από μένα.; Ο αδερφός μου είναι πιο μεγάλος από μένα.
+# work
+dhoulevo_apo_to_spiti | A2 | work | I work from home | Δουλεύω από το σπίτι.
+ekho_siskepsi | A2 | work | I've got a meeting | Έχω σύσκεψη. | σύσκεψη: a meeting at work. | Είμαι σε σύσκεψη.
+telino_stis_pende | A2 | work | I finish at five | Τελειώνω στις πέντε.
+ksekinao_stis_okhto | A2 | work | I start at eight | Ξεκινάω στις οχτώ. |  | Ξεκινάω στις οκτώ.; Αρχίζω στις οχτώ.
+ekho_poli_dhoulia | A2 | work | I've got a lot of work | Έχω πολλή δουλειά. | πολλή, with the feminine δουλειά.
+psakhno_dhoulia | A2 | work | I'm looking for a job | Ψάχνω δουλειά.
+vrika_kenouryia_dhoulia | A2 | work | I've found a new job | Βρήκα καινούργια δουλειά. |  | Βρήκα καινούρια δουλειά.; Βρήκα νέα δουλειά.
+afendiko_se_adhia | A2 | work | My boss is on leave | Το αφεντικό μου είναι σε άδεια. | άδεια: leave, and permission.
+pira_adhia | A2 | work | I took today off | Πήρα άδεια σήμερα. |  | Σήμερα πήρα άδεια.
+poses_ores_dhoulevis | A2 | work | How many hours do you work? (informal) | Πόσες ώρες δουλεύεις;
+ime_se_dhiakopes | A2 | work | I'm on holiday | Είμαι σε διακοπές. |  | Είμαι διακοπές.
+ime_sindaksiouxos | A2 | work | I'm retired | Είμαι συνταξιούχος. | The same word for a man or a woman.
+spoudasa_ikonomika | A2 | work | I studied economics | Σπούδασα οικονομικά.
+dhoulevo_mayiras | A2 | work | I work as a cook in a restaurant | Δουλεύω μάγειρας σε ένα εστιατόριο. |  | Δουλεύω ως μάγειρας σε ένα εστιατόριο.; Είμαι μάγειρας σε ένα εστιατόριο.
+# ask
+ti_thelis | A2 | ask | What do you want? (informal) | Τι θέλεις; |  | Τι θες;
+ti_ipes | A2 | ask | What did you say? (informal) | Τι είπες; | είπες: the past of λέω.
+pos_pao_stin_akropoli | A2 | ask | How do I get to the Acropolis? | Πώς πάω στην Ακρόπολη; | Word for word: how do I go to the Acropolis?
+ine_eleftheri_i_thesi | A2 | ask | Is this seat free? | Είναι ελεύθερη αυτή η θέση; |  | Είναι ελεύθερη η θέση;
+pou_to_agorases | A2 | ask | Where did you buy it? (informal) | Πού το αγόρασες;
+ti_ekanes_khtes | A2 | ask | What did you do yesterday? (informal) | Τι έκανες χθες; |  | Τι έκανες χτες;
+pote_fevyis | A2 | ask | When are you leaving? (informal) | Πότε φεύγεις;
+kseris_pou_ine | A2 | ask | Do you know where the post office is? (informal) | Ξέρεις πού είναι το ταχυδρομείο;
+yiati_dhen_irthes | A2 | ask | Why didn't you come? (informal) | Γιατί δεν ήρθες;
+mipos_kserete | A2 | ask | Do you happen to know the time? (polite) | Μήπως ξέρετε τι ώρα είναι; | μήπως: by any chance, a soft way to ask.
+# food
+na_kathisoume_ekso | A2 | food | Can we sit outside? | Μπορούμε να καθίσουμε έξω; |  | Μπορούμε να κάτσουμε έξω;
+potiri_krasi | A2 | food | A glass of white wine | Ένα ποτήρι λευκό κρασί. |  | Ένα ποτήρι άσπρο κρασί.
+miso_kilo_krasi | A2 | food | Half a kilo of red wine | Μισό κιλό κόκκινο κρασί. | A taverna's own wine comes by weight, in a metal jug.
+stin_iyia_sou | A2 | food | Cheers! (informal, to one person) | Στην υγειά σου! | To a group: Στην υγειά μας.
+ti_mas_protinete | A2 | food | What do you recommend? (polite) | Τι μας προτείνετε; | Word for word: what do you suggest to us?
+kliso_trapezi | A2 | food | I'd like to book a table for tonight | Θα ήθελα να κλείσω ένα τραπέζι για απόψε. | κλείνω: to close, and to book. | Θα ήθελα να κλείσω τραπέζι για απόψε.
+ti_ekhi_mesa | A2 | food | What's in it? | Τι έχει μέσα;
+dhen_to_parangila | A2 | food | I didn't order this | Αυτό δεν το παρήγγειλα. | παρήγγειλα: the past of παραγγέλνω.
+to_fayito_ine_krio | A2 | food | The food is cold | Το φαγητό είναι κρύο.
+fere_mou_nero | A2 | food | Bring me some water (informal) | Φέρε μου ένα νερό.
+fernete_logariasmo | A2 | food | Could you bring us the bill? (polite) | Μας φέρνετε τον λογαριασμό; | Asking in the present is polite here: word for word, do you bring us the bill? | Μας φέρνετε το λογαριασμό;
+kratiste_ta_resta | A2 | food | Keep the change (polite) | Κρατήστε τα ρέστα.
+itan_poli_nostimo | A2 | food | It was delicious | Ήταν πολύ νόστιμο. |  | Ήταν πεντανόστιμο.
+khortasa | A2 | food | I'm full | Χόρτασα. | Word for word: I have eaten my fill.
+plirosoume_khorista | A2 | food | We'll pay separately | Θα πληρώσουμε χωριστά. |  | Θα πληρώσουμε ξεχωριστά.
+kernao_ego | A2 | food | It's on me! | Κερνάω εγώ! | κερνάω: to treat someone to food or drink. | Κερνάω!
+# shop
+poso_kostizi | A2 | shop | How much does it cost? | Πόσο κοστίζει; | A little more formal than Πόσο κάνει;
+pio_megalo | A2 | shop | Do you have a bigger one? | Έχετε πιο μεγάλο; |  | Έχετε μεγαλύτερο;
+ekhete_psila | A2 | shop | Do you have any change? | Έχετε ψιλά; | ψιλά: small change.
+mia_sakoula | A1 | shop | A bag, please | Μια σακούλα, παρακαλώ.
+dhokimaso | A2 | shop | Can I try it on? | Μπορώ να το δοκιμάσω;
+tha_to_paro | A2 | shop | I'll take it | Θα το πάρω.
+allo_khroma | A2 | shop | Do you have it in another colour? (polite) | Το έχετε σε άλλο χρώμα;
+ti_noumero | A2 | shop | What size do you take? (polite) | Τι νούμερο φοράτε; | νούμερο: the size of shoes and clothes. φοράω: to wear.
+ekptosis | A2 | shop | Is there a sale on? | Έχετε εκπτώσεις; | Word for word: do you have reductions?
+allakso | A2 | shop | Can I exchange it? | Μπορώ να το αλλάξω;
+apodhiksi | A2 | shop | Can I have the receipt? | Μπορώ να έχω την απόδειξη; |  | Την απόδειξη, παρακαλώ.
+to_agorasa_khtes | A2 | shop | I bought it yesterday | Το αγόρασα χθες. |  | Το αγόρασα χτες.
+dhoro_ya_ti_mitera | A2 | shop | I'm looking for a present for my mother | Ψάχνω ένα δώρο για τη μητέρα μου. |  | Ψάχνω ένα δώρο για τη μαμά μου.
+# travel
+plio_ya_naxo | A2 | travel | Where does the ferry for Naxos leave from? | Από πού φεύγει το πλοίο για τη Νάξο;
+poso_mekhri_kendro | A2 | travel | How much is it to the centre? | Πόσο κάνει μέχρι το κέντρο; | In a taxi.
+me_epistrofi | A2 | travel | A return ticket, please | Ένα εισιτήριο με επιστροφή, παρακαλώ.
+pia_grammi | A2 | travel | Which line goes to the airport? | Ποια γραμμή πάει στο αεροδρόμιο; | ποια has one syllable: no accent.
+pote_ftanoume | A2 | travel | When do we get there? | Πότε φτάνουμε;
+khasame_to_leoforio | A2 | travel | We missed the bus | Χάσαμε το λεωφορείο. | χάνω: to lose, and to miss.
+plio_kathisterisi | A2 | travel | The ferry is delayed | Το πλοίο έχει καθυστέρηση. |  | Το πλοίο άργησε.
+pou_agorazo_isitirio | A2 | travel | Where do I buy a ticket? | Πού αγοράζω εισιτήριο;
+allazo_sto_syntagma | A2 | travel | I change at Syntagma | Αλλάζω στο Σύνταγμα. | On the metro: lines 2 and 3 meet there.
+epomeni_stasi | A2 | travel | What's the next stop? | Ποια είναι η επόμενη στάση;
+kalesete_taksi | A2 | travel | Can you call me a taxi? (polite) | Μπορείτε να μου καλέσετε ένα ταξί;
+poso_tha_kostisi | A2 | travel | How much will it cost? | Πόσο θα κοστίσει; |  | Πόσο θα κάνει;
+eklisa_dhomatio | A2 | travel | I've booked a room for three nights | Έκλεισα δωμάτιο για τρία βράδια. | κλείνω: to close, and to book. | Έκλεισα ένα δωμάτιο για τρία βράδια.
+klimatistiko | A2 | travel | The air conditioning doesn't work | Το κλιματιστικό δεν δουλεύει. |  | Το κλιματιστικό δε δουλεύει.
+zesto_nero | A2 | travel | There's no hot water | Δεν έχει ζεστό νερό. | Δεν έχει: there isn't.
+afiso_valitses | A2 | travel | Can I leave my suitcases here? | Μπορώ να αφήσω τις βαλίτσες μου εδώ;
+apergia | A2 | travel | There's a strike on the metro | Έχει απεργία στο μετρό.
+kinisi | A2 | travel | The traffic is heavy | Έχει πολλή κίνηση. | κίνηση: movement, and traffic.
+# city
+apenandi_eklisia | A2 | city | It's opposite the church | Είναι απέναντι από την εκκλησία.
+dhipla_fourno | A2 | city | It's next to the bakery | Είναι δίπλα στον φούρνο. | φούρνος: an oven, and the bakery. | Είναι δίπλα στο φούρνο.
+piso_mousio | A2 | city | It's behind the museum | Είναι πίσω από το μουσείο.
+dheftero_dhromo | A2 | city | Take the second street on the left (polite) | Πάρτε τον δεύτερο δρόμο αριστερά. | To a friend: Πάρε τον δεύτερο δρόμο. | Πάρτε το δεύτερο δρόμο αριστερά.
+dhiksete_kharti | A2 | city | Can you show me on the map? (polite) | Μπορείτε να μου το δείξετε στον χάρτη; |  | Μπορείτε να μου δείξετε στον χάρτη; Μπορείτε να μου το δείξετε στο χάρτη;
+pende_lepta_me_ta_podia | A2 | city | It's five minutes' walk | Είναι πέντε λεπτά με τα πόδια.
+laiki | A2 | city | Is there a street market today? | Έχει λαϊκή σήμερα; | λαϊκή: the weekly street market of every neighbourhood, for fruit, vegetables and fish.
+parkaro | A2 | city | Where can I park? | Πού μπορώ να παρκάρω;
+magazia_kyriaki | A2 | city | The shops are shut on Sunday | Τα μαγαζιά είναι κλειστά την Κυριακή.
+# health
+kati_ya_ponokefalo | A2 | health | Do you have anything for a headache? | Έχετε κάτι για τον πονοκέφαλο;
+ime_alergikos | A2 | health | I'm allergic to nuts (a man speaking) | Είμαι αλλεργικός στους ξηρούς καρπούς. | A woman says αλλεργική. ξηροί καρποί: nuts, word for word dry fruits.
+dhen_esthanome_kala | A2 | health | I don't feel well | Δεν αισθάνομαι καλά. |  | Δεν νιώθω καλά.; Δε νιώθω καλά.
+ponai_o_lemos | A2 | health | I have a sore throat | Με πονάει ο λαιμός μου. | λαιμός: the throat, and the neck. | Πονάει ο λαιμός μου.
+kriosa | A2 | health | I've caught a cold | Κρύωσα. | The past of κρυώνω: I got cold.
+epesa | A2 | health | I fell and hurt my leg | Έπεσα και χτύπησα το πόδι μου. | χτύπησα: I hit, I hurt with a knock. πόδι: the foot, and the leg.
+rantevou_yiatro | A2 | health | I have a doctor's appointment | Έχω ραντεβού με τον γιατρό. |  | Έχω ραντεβού στον γιατρό.; Έχω ραντεβού με το γιατρό.
+sindayi | A2 | health | Do I need a prescription? | Χρειάζεται συνταγή; | συνταγή: a prescription, and a recipe.
+piga_sto_yiatro | A2 | health | I went to the doctor | Πήγα στον γιατρό. |  | Πήγα στο γιατρό.
+dhen_kimithika | A2 | health | I didn't sleep well | Δεν κοιμήθηκα καλά.
+niotho_kalytera | A2 | health | I feel better | Νιώθω καλύτερα. |  | Αισθάνομαι καλύτερα.; Είμαι καλύτερα.
+pos_niothis | A2 | health | How are you feeling? (informal) | Πώς νιώθεις; |  | Πώς αισθάνεσαι;
+dhonti | A2 | health | I have toothache | Με πονάει ένα δόντι. | Word for word: a tooth hurts me.
+# weather
+tha_vreksi | A2 | weather | Will it rain tomorrow? | Θα βρέξει αύριο;
+khtes_evrekse | A2 | weather | It rained yesterday | Χθες έβρεξε. |  | Χτες έβρεξε.
+evrekhe_oli_mera | A2 | weather | It rained all day | Έβρεχε όλη μέρα. | The imperfect: it kept on raining. | Έβρεχε όλη τη μέρα.
+ekane_zesti | A2 | weather | It was very hot | Έκανε πολλή ζέστη. | πολλή, with the feminine ζέστη.
+sinefia | A2 | weather | It's cloudy today | Σήμερα έχει συννεφιά.
+kryo_to_vradi | A2 | weather | It will be cold this evening | Θα κάνει κρύο το βράδυ.
+pare_ombrela | A2 | weather | Take an umbrella (informal) | Πάρε ομπρέλα. |  | Πάρε μια ομπρέλα.
+meltemi | A2 | weather | The meltemi is blowing | Έχει μελτέμι. | The strong north wind of the Aegean summer.
+kero_avrio | A2 | weather | What will the weather be like tomorrow? | Τι καιρό θα κάνει αύριο;
+ya_banio | A2 | weather | I went for a swim | Πήγα για μπάνιο. | μπάνιο: a bath, and a swim in the sea.
+# time
+ton_avgousto | A2 | time | In August | Τον Αύγουστο. | Months take τον: τον Μάιο, τον Αύγουστο.
+imerominia | A2 | time | What's the date today? | Τι ημερομηνία έχουμε σήμερα;
+ekhis_khrono | A2 | time | Do you have time? (informal) | Έχεις χρόνο; | χρόνος: time, and a year.
+khtes_to_vradi | A2 | time | Last night | Χθες το βράδυ. |  | Χτες το βράδυ.
+perasmeni_evdomada | A2 | time | Last week | Την περασμένη εβδομάδα. |  | Την προηγούμενη εβδομάδα.
+prin_dhio_meres | A2 | time | Two days ago | Πριν από δύο μέρες. |  | Πριν δύο μέρες.; Πριν από δυο μέρες.
+yenethlia_sou | A2 | time | When is your birthday? (informal) | Πότε είναι τα γενέθλιά σου; | γενέθλια takes a second accent before σου.
+yiortazo | A2 | time | It's my name day tomorrow | Αύριο γιορτάζω. | The day of the saint you are named after, kept like a birthday.
+ti_ora_ksipnas | A2 | time | What time do you get up? (informal) | Τι ώρα ξυπνάς;
+sto_dhromo | A2 | time | I'm on my way | Είμαι στον δρόμο. |  | Είμαι στο δρόμο.; Έρχομαι.
+ftano_se_pende | A2 | time | I'll be there in five minutes | Φτάνω σε πέντε λεπτά. | The present, for what is about to happen.
+signomi_pou_aryisa | A2 | time | Sorry I'm late | Συγγνώμη που άργησα. | Word for word: sorry that I was late.
+tou_khronou | A2 | time | Next year | Του χρόνου. | Word for word: of the year.
+# feel
+fovame | A2 | feel | I'm scared | Φοβάμαι.
+khairome_poli | A2 | feel | I'm so glad! | Χαίρομαι πολύ!
+lipame_poli | A2 | feel | I'm very sorry | Λυπάμαι πολύ. | For bad news. For bumping into someone, Συγγνώμη.
+stenokhorithika | A2 | feel | I was upset | Στενοχωρήθηκα. |  | Στεναχωρήθηκα.
+thimosa | A2 | feel | I got angry | Θύμωσα.
+mou_arese | A2 | feel | I really liked it | Μου άρεσε πολύ.
+mou_lipis | A2 | feel | I miss you (informal) | Μου λείπεις. | Word for word: you are missing to me.
+anisikho | A2 | feel | I'm worried | Ανησυχώ.
+min_anisikhis | A2 | feel | Don't worry (informal) | Μην ανησυχείς. | Politely: Μην ανησυχείτε.
+varethika | A2 | feel | I'm fed up | Βαρέθηκα. | The past of βαριέμαι: I've had enough.
+ti_epathes | A2 | feel | What happened to you? (informal) | Τι έπαθες; | παθαίνω: to have something happen to you.
+ti_eyine | A2 | feel | What happened? | Τι έγινε;
+khalarose | A2 | feel | Relax! (informal) | Χαλάρωσε!
+siga_siga | A2 | feel | Take it slowly. Little by little | Σιγά σιγά.
+# home
+katse | A2 | home | Sit down! (informal) | Κάτσε! |  | Κάθισε!
+tritos_orofos | A2 | home | I live on the third floor | Μένω στον τρίτο όροφο. |  | Μένω στον τρίτο.
+asanser | A2 | home | There's no lift | Δεν έχει ασανσέρ.
+kathariso | A2 | home | I have to clean the house | Πρέπει να καθαρίσω το σπίτι.
+anikse_parathiro | A2 | home | Open the window (informal) | Άνοιξε το παράθυρο.
+klise_porta | A2 | home | Shut the door (informal) | Κλείσε την πόρτα.
+svise_fos | A2 | home | Turn the light off (informal) | Σβήσε το φως. |  | Κλείσε το φως.
+teliose_psomi | A2 | home | We're out of bread | Τελείωσε το ψωμί. | Word for word: the bread has finished.
+kalesmenous | A2 | home | We have guests tonight | Έχουμε καλεσμένους απόψε.
+san_sto_spiti_sou | A2 | home | Make yourself at home! (informal) | Σαν στο σπίτι σου! | Word for word: as in your own house.
+metakomisame | A2 | home | We've moved house | Μετακομίσαμε.
+dhiamerisma | A2 | home | I live in a flat | Μένω σε διαμέρισμα. |  | Μένω σε ένα διαμέρισμα.
+# social
+embros | A2 | social | Hello? (answering the phone) | Εμπρός; | Also Ναι; or Παρακαλώ;
+tha_se_paro | A2 | social | I'll call you (informal) | Θα σε πάρω τηλέφωνο. | Word for word: I'll take you on the phone. | Θα σε πάρω.
+stile_minima | A2 | social | Send me a message (informal) | Στείλε μου μήνυμα. |  | Στείλε μου ένα μήνυμα.
+sou_estila | A2 | social | I sent you a message (informal) | Σου έστειλα μήνυμα. |  | Σου έστειλα ένα μήνυμα.
+dhen_se_akouo | A2 | social | I can't hear you very well (informal) | Δεν σε ακούω καλά. |  | Δε σε ακούω καλά.
+bataria | A2 | social | My battery's dead | Μου τελείωσε η μπαταρία. | Word for word: the battery finished on me.
+milai | A2 | social | The line's busy | Μιλάει. | Word for word: it is talking.
+miliso_me_niko | A2 | social | Can I speak to Nikos? | Μπορώ να μιλήσω με τον Νίκο; | Names take the article: τον Νίκο.
+afisete_minima | A2 | social | Would you like to leave a message? (polite) | Θέλετε να αφήσετε μήνυμα;
+ise_eleftheros | A2 | social | Are you free on Saturday? (informal, to a man) | Είσαι ελεύθερος το Σάββατο; | To a woman: ελεύθερη.
+pame_sinema | A2 | social | Shall we go to the cinema? | Πάμε σινεμά; |  | Πάμε στο σινεμά;
+pou_na_vrethoume | A2 | social | Where shall we meet? | Πού να βρεθούμε; |  | Πού θα βρεθούμε;
+ta_leme_stis_okhto | A2 | social | See you at eight | Τα λέμε στις οχτώ. |  | Τα λέμε στις οκτώ.
+perasame_orea | A2 | social | We had a great time | Περάσαμε πολύ ωραία. | περνάω: to pass, and to have a time.
+na_se_keraso | A2 | social | Can I buy you a drink? (informal) | Να σε κεράσω ένα ποτό; | κερνάω: to treat.
+na_fero_kati | A2 | social | Shall I bring anything? | Να φέρω κάτι;
+# opinion
+akrivos | A2 | opinion | Exactly! | Ακριβώς!
+kali_idea | A2 | opinion | Good idea! | Καλή ιδέα!
+dhen_ekhi_simasia | A2 | opinion | It doesn't matter | Δεν έχει σημασία.
+to_idio_mou_kani | A2 | opinion | It's all the same to me | Το ίδιο μου κάνει. |  | Μου είναι το ίδιο.
+opos_thelis | A2 | opinion | As you like (informal) | Όπως θέλεις. |  | Όπως θες.
+an_thelis | A2 | opinion | If you like (informal) | Αν θέλεις. |  | Αν θες.
+pios_kseri | A2 | opinion | Who knows? | Ποιος ξέρει;
+oute_ego | A2 | opinion | Me neither | Ούτε εγώ.
+nomizo_akrivo | A2 | opinion | I think it's too expensive | Νομίζω ότι είναι πολύ ακριβό. |  | Νομίζω πως είναι πολύ ακριβό.
+protimo_tsai | A2 | opinion | I prefer tea | Προτιμώ τσάι.
+thalassa_i_vouno | A2 | opinion | Which do you prefer, the sea or the mountains? (informal) | Τι προτιμάς, θάλασσα ή βουνό;
+sovara | A2 | opinion | Seriously? | Σοβαρά;
+# plans
+savvatokiriako | A2 | plans | What are you doing at the weekend? (informal) | Τι θα κάνεις το Σαββατοκύριακο; | Σαββατοκύριακο: Saturday and Sunday in one word.
+skeftome_naxo | A2 | plans | I'm thinking of going to Naxos | Σκέφτομαι να πάω στη Νάξο.
+matho_na_khorevo | A2 | plans | I'd like to learn to dance | Θα ήθελα να μάθω να χορεύω.
+ekdhromi | A2 | plans | Shall we go on a trip? | Πάμε εκδρομή; | εκδρομή: a day out, an outing. | Πάμε μια εκδρομή;
+tha_tous_episkeftoume | A2 | plans | We'll visit them in August | Θα τους επισκεφτούμε τον Αύγουστο. |  | Θα τους επισκεφθούμε τον Αύγουστο.
+tha_erthis_mazi | A2 | plans | Will you come with us? (informal) | Θα έρθεις μαζί μας;
+paskha_khorio | A2 | plans | At Easter we're going to the village | Το Πάσχα θα πάμε στο χωριό. | Easter is the great family feast, and Athens empties for it.
+ksekhasa_na_sou_po | A2 | plans | I forgot to tell you (informal) | Ξέχασα να σου πω.
+tha_sou_po_meta | A2 | plans | I'll tell you later (informal) | Θα σου πω μετά. |  | Θα σου πω αργότερα.
+dhen_ksero_akoma | A2 | plans | I don't know yet | Δεν ξέρω ακόμα. |  | Δεν ξέρω ακόμη.
+tin_alli_evdomada | A2 | plans | Maybe next week | Ίσως την άλλη εβδομάδα. |  | Ίσως την επόμενη εβδομάδα.
+persi_santorini | A2 | plans | Last summer we went to Santorini | Πέρσι το καλοκαίρι πήγαμε στη Σαντορίνη.
+# help
+voithisete | A2 | help | Can you help me? (polite) | Μπορείτε να με βοηθήσετε;
+voithisis | A2 | help | Can you help me? (informal) | Μπορείς να με βοηθήσεις;
+alati | A2 | help | Could you pass the salt? (polite) | Μου δίνετε το αλάτι, παρακαλώ; | Asking in the present is polite: word for word, do you give me the salt?
+enokhlisi | A2 | help | Sorry to bother you | Συγγνώμη για την ενόχληση.
+na_peraso | A2 | help | Excuse me, can I get past? (polite) | Με συγχωρείτε, μπορώ να περάσω;
+klidia | A2 | help | I can't find my keys | Δεν βρίσκω τα κλειδιά μου. |  | Δε βρίσκω τα κλειδιά μου.
+mou_eklepsan | A2 | help | My wallet has been stolen | Μου έκλεψαν το πορτοφόλι. | Word for word: they stole the wallet from me.
+dhiavatirio | A2 | help | I've lost my passport | Έχασα το διαβατήριό μου. | διαβατήριο takes a second accent before μου.
+khalase | A2 | help | The car has broken down | Χάλασε το αυτοκίνητο. |  | Μου χάλασε το αυτοκίνητο.
+fteo_ego | A2 | help | It's my fault | Φταίω εγώ. | φταίω: to be to blame.
+se_pirazi | A2 | help | Do you mind if I open the window? (informal) | Σε πειράζει να ανοίξω το παράθυρο; | Politely: Σας πειράζει...;
+
+# B1
+# opinion
+kata_ti_gnomi_mou | B1 | opinion | In my opinion, it's too expensive | Κατά τη γνώμη μου, είναι πολύ ακριβό. |  | Κατά τη γνώμη μου είναι πολύ ακριβό.; Κατά την άποψή μου, είναι πολύ ακριβό.
+apo_ti_mia | B1 | opinion | On the one hand it's cheap, on the other it's far | Από τη μια είναι φτηνό, από την άλλη είναι μακριά. |  | Από τη μία είναι φτηνό, από την άλλη είναι μακριά.
+dhen_ime_sigouros | B1 | opinion | I'm not sure that's true (a man speaking) | Δεν είμαι σίγουρος ότι ισχύει. | ισχύω: to hold, to be true. A woman says σίγουρη.
+se_ena_simio | B1 | opinion | You have a point there (informal) | Σε ένα σημείο έχεις δίκιο. | Word for word: on one point you are right.
+ti_gnomi_ekhis | B1 | opinion | What's your opinion? (informal) | Εσύ τι γνώμη έχεις; |  | Ποια είναι η γνώμη σου;
+politiki | B1 | opinion | I'm very interested in politics | Με ενδιαφέρει πολύ η πολιτική. | Word for word: politics interests me a lot.
+dhen_me_endiaferi | B1 | opinion | I'm not interested | Δεν με ενδιαφέρει. |  | Δε με ενδιαφέρει.
+eksartate | B1 | opinion | It depends | Εξαρτάται.
+eksartate_kero | B1 | opinion | It depends on the weather | Εξαρτάται από τον καιρό.
+to_vrisko_endiaferon | B1 | opinion | I find it very interesting | Το βρίσκω πολύ ενδιαφέρον.
+kanis_lathos | B1 | opinion | I think you're wrong (informal) | Νομίζω ότι κάνεις λάθος. | Word for word: you are making a mistake. | Νομίζω πως κάνεις λάθος.
+dhen_to_pistevo | B1 | opinion | I don't believe it! | Δεν το πιστεύω! | Also for good news: I can't believe it!
+sto_kato_kato | B1 | opinion | After all, it's only money | Στο κάτω κάτω, είναι μόνο λεφτά. | στο κάτω κάτω: when all is said and done. | Στο κάτω κάτω είναι μόνο λεφτά.
+ti_na_kanoume | B1 | opinion | What can you do? | Τι να κάνουμε; | A shrug in words: that's life.
+etsi_ine | B1 | opinion | That's how it is | Έτσι είναι.
+mi_khirotera | B1 | opinion | It could have been worse! | Μη χειρότερα! | When something goes wrong, but not badly. Word for word: not worse.
+sti_thesi_sou | B1 | opinion | If I were you, I'd take the job (informal) | Αν ήμουν στη θέση σου, θα έπαιρνα τη δουλειά. | Word for word: if I were in your place, I would take the job.
+tha_protimousa | B1 | opinion | I'd rather stay at home | Θα προτιμούσα να μείνω σπίτι. |  | Θα προτιμούσα να μείνω στο σπίτι.
+periergo | B1 | opinion | It seems strange to me | Μου φαίνεται περίεργο. |  | Μου φαίνεται παράξενο.
+plaka_mou_kanis | B1 | opinion | Are you kidding me? (informal) | Πλάκα μου κάνεις; | πλάκα: fun, a joke.
+kano_plaka | B1 | opinion | I'm joking | Κάνω πλάκα. |  | Πλάκα κάνω.; Αστειεύομαι.
+sinfono_apolitos | B1 | opinion | I completely agree | Συμφωνώ απολύτως. |  | Συμφωνώ απόλυτα.
+dhen_ime_antithetos | B1 | opinion | I'm not against it (a man speaking) | Δεν είμαι αντίθετος. | A woman says αντίθετη.
+kalytera_na_fiyoume | B1 | opinion | We'd better leave early | Καλύτερα να φύγουμε νωρίς.
+dhen_ekhi_noima | B1 | opinion | There's no point | Δεν έχει νόημα. | Word for word: it has no meaning.
+aksizi_ton_kopo | B1 | opinion | It's worth it | Αξίζει τον κόπο. | Word for word: it is worth the trouble.
+dhen_aksizi | B1 | opinion | It's not worth it | Δεν αξίζει.
+ap_oti_ksero | B1 | opinion | As far as I know, the museum is closed on Tuesday | Απ' ό,τι ξέρω, το μουσείο είναι κλειστό την Τρίτη. |  | Από ό,τι ξέρω, το μουσείο είναι κλειστό την Τρίτη.
+# ask
+ti_ennois | B1 | ask | What do you mean? (informal) | Τι εννοείς; | Politely: Τι εννοείτε;
+ekhis_pai_pote | B1 | ask | Have you ever been to Crete? (informal) | Έχεις πάει ποτέ στην Κρήτη; | έχω πάει: I have been, the perfect.
+# help
+parapono | B1 | help | I'd like to make a complaint | Θα ήθελα να κάνω ένα παράπονο.
+dhen_ekhi_katharisti | B1 | help | The room hasn't been cleaned | Το δωμάτιο δεν έχει καθαριστεί.
+perimenoume_mia_ora | B1 | help | We've been waiting for an hour | Περιμένουμε εδώ και μία ώρα. | Greek uses the present: we wait for an hour now. | Περιμένουμε μία ώρα.; Περιμένουμε εδώ και μια ώρα.
+afto_pou_parangila | B1 | help | This isn't what I ordered | Αυτό δεν είναι αυτό που παρήγγειλα. |  | Δεν είναι αυτό που παρήγγειλα.
+khreosate_parapano | B1 | help | I think you've overcharged us (polite) | Νομίζω ότι μας χρεώσατε παραπάνω. | χρεώνω: to charge.
+lefta_piso | B1 | help | I want my money back | Θέλω τα λεφτά μου πίσω. |  | Θέλω πίσω τα λεφτά μου.
+ipefthino | B1 | help | Can I speak to the manager? | Μπορώ να μιλήσω με τον υπεύθυνο; | υπεύθυνος: the person in charge.
+thorivos | B1 | help | There's a lot of noise from the street | Έχει πολύ θόρυβο από τον δρόμο. |  | Έχει πολύ θόρυβο από το δρόμο.
+efkharistimenos | B1 | help | I'm not at all satisfied (a man speaking) | Δεν είμαι καθόλου ευχαριστημένος. | A woman says ευχαριστημένη.
+triti_fora | B1 | help | This is the third time I've called | Είναι η τρίτη φορά που τηλεφωνώ. | Greek uses the present: the third time that I call.
+iposkhethikan | B1 | help | They promised me it would be ready | Μου υποσχέθηκαν ότι θα ήταν έτοιμο.
+dhen_ekhi_erthi | B1 | help | It still hasn't come | Ακόμα δεν έχει έρθει. |  | Ακόμη δεν έχει έρθει.; Δεν έχει έρθει ακόμα.
+dhema | B1 | help | My parcel got lost | Το δέμα μου χάθηκε. |  | Χάθηκε το δέμα μου.
+ti_skopevete | B1 | help | What are you going to do about it? (polite) | Τι σκοπεύετε να κάνετε γι' αυτό; | γι' αυτό: για αυτό, as people say it.
+espase_kinito | B1 | help | My phone broke | Μου έσπασε το κινητό. | Word for word: the phone broke on me.
+eprepe_na_me_enimerosete | B1 | help | You should have told me (polite) | Έπρεπε να με ενημερώσετε. | ενημερώνω: to inform.
+dhen_ine_dhikeo | B1 | help | It's not fair | Δεν είναι δίκαιο.
+varethika_na_perimeno | B1 | help | I'm tired of waiting | Βαρέθηκα να περιμένω.
+thermansi | B1 | help | The heating isn't working | Η θέρμανση δεν λειτουργεί. | λειτουργώ: to work, of machines, a little formal.
+perasan_dhio_evdomades | B1 | help | Two weeks have gone by and nobody has called me | Πέρασαν δύο εβδομάδες και δεν με πήρε κανείς τηλέφωνο. |  | Πέρασαν δύο εβδομάδες και κανείς δεν με πήρε τηλέφωνο.
+# plans: arrangements
+metaferoume | B1 | plans | Can we move it to Friday? | Μπορούμε να το μεταφέρουμε για την Παρασκευή; |  | Μπορούμε να το αλλάξουμε για την Παρασκευή;
+se_volevi | B1 | plans | Does six suit you? (informal) | Σε βολεύει στις έξι; | βολεύω: to suit, to be convenient. Politely: Σας βολεύει...;
+me_volevi | B1 | plans | That suits me | Με βολεύει.
+dhen_me_volevi | B1 | plans | That doesn't suit me | Δεν με βολεύει. |  | Δε με βολεύει.
+as_to_afisoume | B1 | plans | Let's leave it till next week | Ας το αφήσουμε για την άλλη εβδομάδα. |  | Ας το αφήσουμε για την επόμενη εβδομάδα.
+akiroso | B1 | plans | Unfortunately I have to cancel | Δυστυχώς πρέπει να ακυρώσω.
+proekipse | B1 | plans | Something's come up | Μου προέκυψε κάτι. | προκύπτω: to come up, to arise. | Κάτι μου προέκυψε.
+to_argotero | B1 | plans | I'll be there by eight at the latest | Θα είμαι εκεί το αργότερο στις οχτώ. |  | Θα είμαι εκεί το αργότερο στις οκτώ.
+an_aryiso | B1 | plans | If I'm late, I'll call you (informal) | Αν αργήσω, θα σε πάρω τηλέφωνο.
+an_ekhi_kalo_kero | B1 | plans | If the weather's good, we'll go to the beach | Αν έχει καλό καιρό, θα πάμε στη θάλασσα.
+molis_ftaso | B1 | plans | As soon as I arrive, I'll send you a message (informal) | Μόλις φτάσω, θα σου στείλω μήνυμα.
+prin_fiyis | B1 | plans | Give me a call before you leave (informal) | Πριν φύγεις, πάρε με τηλέφωνο.
+parolo_pou | B1 | plans | Even though I'm working, I'll come | Παρόλο που δουλεύω, θα έρθω. |  | Αν και δουλεύω, θα έρθω.
+kanonisame | B1 | plans | We've arranged to meet on Thursday | Κανονίσαμε να βρεθούμε την Πέμπτη. | κανονίζω: to arrange, to sort out.
+ola_kanonistikan | B1 | plans | Everything's been arranged | Όλα κανονίστηκαν. |  | Τα κανονίσαμε όλα.
+tha_to_skefto | B1 | plans | I'll think about it | Θα το σκεφτώ.
+an_thes_na_erthis | B1 | plans | If you want to come, let me know (informal) | Αν θέλεις να έρθεις, πες μου. |  | Αν θες να έρθεις, πες μου.
+idhi_kanonisi | B1 | plans | I've already got plans | Έχω ήδη κανονίσει κάτι. | Word for word: I have already arranged something.
+sou_to_iposkhome | B1 | plans | I promise (informal) | Σου το υπόσχομαι. | Word for word: I promise it to you.
+ta_kataferoume | B1 | plans | I hope we can make it | Ελπίζω να τα καταφέρουμε. | τα καταφέρνω: to manage, to make it.
+# plans: stories
+mia_fora | B1 | plans | Once, when I was little, I lived in Crete (a man speaking) | Μια φορά, όταν ήμουν μικρός, έμενα στην Κρήτη. | A woman says μικρή. | Κάποτε, όταν ήμουν μικρός, έμενα στην Κρήτη.
+ikhe_idhi_fiyi | B1 | plans | When we arrived, the ferry had already left | Όταν φτάσαμε, το πλοίο είχε ήδη φύγει. | είχε φύγει: had left, the past perfect.
+eno_perpatousa | B1 | plans | While I was walking, it started to rain | Ενώ περπατούσα, άρχισε να βρέχει.
+kopike_to_revma | B1 | plans | Suddenly the power went off | Ξαφνικά κόπηκε το ρεύμα. | ρεύμα: current, the electricity. κόπηκε: it was cut.
+sto_telos | B1 | plans | In the end everything went well | Στο τέλος όλα πήγαν καλά. |  | Τελικά όλα πήγαν καλά.
+dhen_tha_to_pistepsis | B1 | plans | You won't believe it! (informal) | Δεν θα το πιστέψεις! |  | Δε θα το πιστέψεις!
+ti_mou_sinevi | B1 | plans | Do you know what happened to me? (informal) | Ξέρεις τι μου συνέβη; |  | Ξέρεις τι έπαθα;
+tris_fores | B1 | plans | We've been to Greece three times | Έχουμε πάει στην Ελλάδα τρεις φορές.
+ksanadhi | B1 | plans | I've never seen anything like it | Δεν έχω ξαναδεί κάτι τέτοιο. | Word for word: I have not seen such a thing again.
+zo_stin_athina | B1 | plans | I've been living in Athens for five years | Ζω στην Αθήνα εδώ και πέντε χρόνια. | Greek uses the present with εδώ και: for (a time) now. | Μένω στην Αθήνα εδώ και πέντε χρόνια.
+otan_imoun_pedi | B1 | plans | When I was a child, we spent the summers in the village | Όταν ήμουν παιδί, περνούσαμε τα καλοκαίρια στο χωριό. | The imperfect, for what kept happening.
+pigename_kerkyra | B1 | plans | Every summer we used to go to Corfu | Κάθε καλοκαίρι πηγαίναμε στην Κέρκυρα.
+kafenio | B1 | plans | Many years ago my grandfather had a café | Πριν από πολλά χρόνια, ο παππούς μου είχε ένα καφενείο. | καφενείο: the traditional café of the village square.
+pos_gnoristikate | B1 | plans | How did you two meet? | Πώς γνωριστήκατε;
+gnoristikame | B1 | plans | We met at university | Γνωριστήκαμε στο πανεπιστήμιο.
+teleftea_stigmi | B1 | plans | At the last minute we missed the ferry | Την τελευταία στιγμή χάσαμε το πλοίο.
+eftikhos | B1 | plans | Luckily, someone helped us | Ευτυχώς, κάποιος μας βοήθησε. |  | Ευτυχώς μας βοήθησε κάποιος.
+makari | B1 | plans | I wish I'd stayed longer | Μακάρι να είχα μείνει περισσότερο. | μακάρι: if only.
+an_to_iksera | B1 | plans | If I'd known, I would have come | Αν το ήξερα, θα ερχόμουν. | Greek uses the plain past here: if I knew it, I would come.
+mou_ipan | B1 | plans | They told me the museum was closed | Μου είπαν ότι το μουσείο ήταν κλειστό. |  | Μου είπαν πως το μουσείο ήταν κλειστό.
+me_rotise | B1 | plans | She asked me if I spoke Greek | Με ρώτησε αν μιλάω ελληνικά. | Greek keeps the tense she used: if I speak. | Με ρώτησε αν μιλούσα ελληνικά.; Με ρώτησε αν μιλώ ελληνικά.
+ipe_oti_tha_erthi | B1 | plans | He said he would come | Είπε ότι θα έρθει. | Greek keeps his words: he said he will come. | Είπε πως θα έρθει.
+telika_dhen_pigame | B1 | plans | In the end we didn't go | Τελικά δεν πήγαμε.
+kaliteri_mera | B1 | plans | It was the best day of my life | Ήταν η καλύτερη μέρα της ζωής μου. |  | Ήταν η καλύτερη μέρα στη ζωή μου.
+# work
+me_proselavan | B1 | work | They took me on last month | Με προσέλαβαν τον περασμένο μήνα. | προσλαμβάνω: to hire.
+me_apolisan | B1 | work | I've been fired | Με απέλυσαν. | Word for word: they dismissed me.
+ekana_etisi | B1 | work | I've applied for a job in a hotel | Έκανα αίτηση για μια δουλειά σε ξενοδοχείο. |  | Έκανα αίτηση για δουλειά σε ένα ξενοδοχείο.
+sinendefksi | B1 | work | I have a job interview tomorrow | Αύριο έχω συνέντευξη για δουλειά. |  | Έχω συνέντευξη για δουλειά αύριο.
+misthos | B1 | work | The salary isn't enough | Ο μισθός δεν φτάνει. | φτάνω: to reach, and to be enough. | Ο μισθός δε φτάνει.
+iperories | B1 | work | I'm doing overtime | Κάνω υπερωρίες.
+tha_borousate | B1 | work | Could you send me the documents? (polite) | Θα μπορούσατε να μου στείλετε τα έγγραφα; | θα μπορούσατε: could you, the most polite way to ask.
+aghkhos | B1 | work | I'm very stressed at work | Έχω πολύ άγχος στη δουλειά. | άγχος: stress, worry.
+# health
+edo_ke_meres | B1 | health | It's been hurting for days | Με πονάει εδώ και μέρες. | The present with εδώ και, where English says has been.
+eksetasis | B1 | health | You need to have some tests (polite) | Πρέπει να κάνετε κάποιες εξετάσεις. | The doctor speaking.
+antiviotika | B1 | health | The doctor prescribed me antibiotics | Ο γιατρός μου έγραψε αντιβιοτικά. | γράφω: to write, and to prescribe.
+krevati | B1 | health | You should stay in bed (polite) | Πρέπει να μείνετε στο κρεβάτι.
+espasa_to_kheri | B1 | health | I've broken my arm | Έσπασα το χέρι μου. | χέρι: the hand, and the arm.
+kopika | B1 | health | I've cut myself | Κόπηκα. | The passive past of κόβω: I got cut.
+farmaka | B1 | health | Don't forget to take your medicine (informal) | Μην ξεχάσεις να πάρεις τα φάρμακά σου. | φάρμακα takes a second accent before σου.
+# home
+fasaria | B1 | home | The neighbour makes a racket every night | Ο γείτονας κάνει φασαρία κάθε βράδυ. | φασαρία: noise, fuss.
+megalitero_dhiamerisma | B1 | home | We're looking for a bigger flat | Ψάχνουμε μεγαλύτερο διαμέρισμα. |  | Ψάχνουμε ένα μεγαλύτερο διαμέρισμα.
+vapsimo | B1 | home | The house needs painting | Το σπίτι χρειάζεται βάψιμο.
+idravlikos | B1 | home | The plumber came and fixed the tap | Ήρθε ο υδραυλικός κι έφτιαξε τη βρύση. | κι: και before a vowel, as people say it. | Ήρθε ο υδραυλικός και έφτιαξε τη βρύση.
+kopike_to_nero | B1 | home | The water's been cut off | Κόπηκε το νερό.
+# travel
+ptisi | B1 | travel | Our flight was cancelled | Η πτήση μας ακυρώθηκε.
+valitsa | B1 | travel | My suitcase has been lost | Η βαλίτσα μου χάθηκε. |  | Χάθηκε η βαλίτσα μου.
+an_ikha_khrono | B1 | travel | If I had more time, I'd stay a month | Αν είχα περισσότερο χρόνο, θα έμενα έναν μήνα. |  | Αν είχα περισσότερο χρόνο, θα έμενα ένα μήνα.
+meteora | B1 | travel | The Meteora are worth a visit (informal) | Αξίζει να επισκεφτείς τα Μετέωρα. | The monasteries on the rocks of Thessaly. | Αξίζει να επισκεφθείς τα Μετέωρα.
+# weather
+an_dhen_evrekhe | B1 | weather | If it weren't raining, we'd go for a walk | Αν δεν έβρεχε, θα πηγαίναμε μια βόλτα. | βόλτα: a walk, a stroll, a drive. | Αν δεν έβρεχε, θα πηγαίναμε βόλτα.
+# social
+na_ise_kala | B1 | social | Thanks so much! | Να είσαι καλά! | A warm thank you, and a kind goodbye. Word for word: may you be well.
+khristos_anesti | B1 | social | Christ is risen! (the Easter greeting) | Χριστός ανέστη! | Said from Easter night for forty days. The answer is Αληθώς ανέστη!
+ta_poume | B1 | social | We haven't talked for ages | Έχουμε καιρό να τα πούμε. | Word for word: we have (a long) time to say them.
+ta_nea_sou | B1 | social | Tell me your news (informal) | Πες μου τα νέα σου.
+gamos | B1 | social | I've been invited to a wedding | Με κάλεσαν σε έναν γάμο. | Greek prefers the active: they invited me. | Με κάλεσαν σε ένα γάμο.
+strava | B1 | social | Don't take it the wrong way (informal) | Μην το πάρεις στραβά. | στραβά: crooked, the wrong way.
+# feel
+anakoufistika | B1 | feel | I'm relieved | Ανακουφίστηκα. |  | Νιώθω ανακούφιση.
+me_enokhli | B1 | feel | It annoys me when people shout | Με ενοχλεί όταν φωνάζουν. | Greek leaves the people out: when they shout.
+kharika_pou_se_ida | B1 | feel | It was lovely to see you (informal) | Χάρηκα πολύ που σε είδα.
+tha_mou_lipsis | B1 | feel | I'll miss you (informal) | Θα μου λείψεις.
+me_aghkhonoun | B1 | feel | Exams stress me out | Με αγχώνουν οι εξετάσεις.

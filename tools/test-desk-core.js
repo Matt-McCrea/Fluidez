@@ -174,4 +174,11 @@ const sizes = new Set([...css.matchAll(/font-size:([^;}]+)/g)].map(m => m[1])); 
 D.lang = Object.assign({}, D.lang, { code: 'es', bcp: 'es-CO', dir: 'ltr', fold: s => String(s).toLowerCase() }); { const fx = D.fixLine('Si ___ en el Caribe. (vivir, yo)', 'viviera', 'tuviera'); ok(/<s class="fixwas">tuviera<\/s>.*<u class="fixok">viviera<\/u> en el Caribe\.<\/span>$/.test(fx), 'a gap miss is the whole sentence: ' + fx); }
 ok(!/sndi::after/.test(rd('core/sound.js')) && /sndt/.test(rd('core/sound.js')), 'the Latin of Arabic in an English line is drawn inside the Arabic'); LANGS.forEach(l => ok(/\.face\{/.test(rd(l + '/theme.css')), l + ': the desk has no face of its own'));
 ok(/held/.test(rd('core/core.js')) && !/document\.body\.classList\.remove\('nodock'\); rulesBox/.test(rd('core/dock.js')), 'a test offers its finish before it is checked, or the rules open the side column by themselves');
+/* Greek: ; asks, \b knows Greek letters, none refuses what a reply must not say */
+D.lang = Object.assign({}, D.lang, { code: 'el', bcp: 'el-GR', fold: s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC').toLowerCase() }); delete D.lang.check;
+ok(D.check({ type: 'question' }, 'Πού μένεις;').pass && !D.check({ type: 'question' }, 'Μένω εδώ.').pass, 'Greek: ; is the question mark');
+ok(D.check({ type: 'regex', pattern: '\\bσου\\b' }, 'γεια σου').pass && !D.check({ type: 'regex', pattern: '\\bσου\\b' }, 'γεια σουπερ').pass, 'Greek: \\b knows Greek letters');
+ok(!D.check({ type: 'none', pattern: '\\bγεια σου\\b' }, 'Γεια σου, κύριε.').pass && D.check({ type: 'none', pattern: '\\bγεια σου\\b' }, 'Γεια σας, κύριε.').pass, 'Greek: none refuses a reply that says it');
+ok(!D.check({ type: 'none', pattern: 'καλημέρα' }, 'καλημερα σας;').pass, 'Greek: none refuses the word typed without its accent');
+D.lang = Object.assign({}, D.lang, { code: 'es' });
 Promise.all(pend).then(() => { console.log(checks, 'checks,', fails ? fails + ' FAILED' : 'all good'); process.exit(fails ? 1 : 0); });

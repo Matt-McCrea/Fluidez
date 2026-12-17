@@ -5,6 +5,7 @@ const fs = require('fs'), vm = require('vm'), { R } = require('./lib-out');
 const lang = process.argv[2], D = R + 'desk/' + lang + '/data/';
 const fnv = x => { let h = 0x811c9dc5; for (const b of Buffer.from(x, 'utf8')) h = Math.imul(h ^ b, 0x01000193) >>> 0; return h.toString(16).padStart(8, '0'); };
 const run = (f, w) => { w.window = w; vm.createContext(w); vm.runInContext(fs.readFileSync(f, 'utf8'), w); };
+if (!fs.existsSync(D + 'audio')) { console.log(lang + ': no recordings yet, nothing to link'); process.exit(0); }   // a desk with no audio (el before its recordings)
 const maps = {}; fs.readdirSync(D + 'audio').filter(f => /\.js$/.test(f)).sort().forEach(f => run(D + 'audio/' + f, { Desk: { audio: (m, n) => { maps[f.slice(0, -3)] = { m: m, n: n }; } } }));
 // the unit that has the line in a bundle of its own
 const find = (x, not) => Object.keys(maps).find(id => { const c = id !== not && maps[id].m[fnv(x)]; return c && maps[id].n[c[0]].indexOf(id + '-') === 0; });

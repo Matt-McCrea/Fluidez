@@ -50,13 +50,13 @@
 .g-shell:not([data-state="play"]) .accent-bar { display:none; }
 .g-opt.right::before { content:'✓ '; }
 .g-opt.wrong::before { content:'✗ '; }
-.g-opt.has-ru::before, .g-opt.has-ar::before, .g-opt.has-sp::before { content:none; }
+.g-opt.has-ru::before, .g-opt.has-el::before, .g-opt.has-ar::before, .g-opt.has-sp::before { content:none; }
 /* options in two lines (the word and its sound): the mark sits at the end of the box */
-.g-opt.has-ru, .g-opt.has-ar, .g-opt.has-sp { position:relative; }
-.g-opt.has-ru.right::after, .g-opt.has-ar.right::after, .g-opt.has-sp.right::after,
-.g-opt.has-ru.wrong::after, .g-opt.has-ar.wrong::after, .g-opt.has-sp.wrong::after { position:absolute; right:14px; top:50%; transform:translateY(-50%); font-weight:800; font-size:1.05rem; }
-.g-opt.has-ru.right::after, .g-opt.has-ar.right::after, .g-opt.has-sp.right::after { content:'✓'; }
-.g-opt.has-ru.wrong::after, .g-opt.has-ar.wrong::after, .g-opt.has-sp.wrong::after { content:'✗'; }
+.g-opt.has-ru, .g-opt.has-el, .g-opt.has-ar, .g-opt.has-sp { position:relative; }
+.g-opt.has-ru.right::after, .g-opt.has-el.right::after, .g-opt.has-ar.right::after, .g-opt.has-sp.right::after,
+.g-opt.has-ru.wrong::after, .g-opt.has-el.wrong::after, .g-opt.has-ar.wrong::after, .g-opt.has-sp.wrong::after { position:absolute; right:14px; top:50%; transform:translateY(-50%); font-weight:800; font-size:1.05rem; }
+.g-opt.has-ru.right::after, .g-opt.has-el.right::after, .g-opt.has-ar.right::after, .g-opt.has-sp.right::after { content:'✓'; }
+.g-opt.has-ru.wrong::after, .g-opt.has-el.wrong::after, .g-opt.has-ar.wrong::after, .g-opt.has-sp.wrong::after { content:'✗'; }
 .g-correct { display:block; margin-top:12px; padding:12px 16px 14px; scroll-margin-bottom:96px; }
 .g-correct.is-right { border-left-color:var(--good); }
 .g-fb-verdict { font-size:.86rem; font-weight:700; color:var(--muted); margin-bottom:4px; }
@@ -134,7 +134,7 @@
 /* what the app has to say sits under Today and dims nothing */
 .arc-check::after { pointer-events:none; }
 .arc-foot { padding:10px 12px; border-radius:10px; background:var(--panel); color:var(--muted); }
-.bi-ga .ru, .bi-ga .ar, .arc-en .ru, .arc-en .ar { font-size:inherit; }
+.bi-ga .ru, .bi-ga .el, .bi-ga .ar, .arc-en .ru, .arc-en .el, .arc-en .ar { font-size:inherit; }
 .arc-pb-k { font-size:.74rem; font-weight:500; letter-spacing:0; text-transform:none; color:inherit; }
 .bi-ga, .bi-x { margin-left:.5em; font-size:.74em; font-weight:500; color:var(--muted); letter-spacing:0; text-transform:none; }
 
@@ -310,10 +310,10 @@ h2:focus, h3:focus, .arc-brand:focus, .hoy-top b:focus, .g-over-eyebrow:focus, [
 .arc-level, .arc-chipq, .g-name, .g-top .g-name { font-size:max(.82rem, 12.5px); }
 .arc-stats .arc-grp .bi-ga, .arc .arc-h .bi-ga { margin-left:.5em; }
 /* questions and answers start on one edge in every app, in the question's own letters */
-.g-shell .g-prompt.is-ru, .g-shell .g-prompt.is-ar { text-align:left; }
-.g-opt.has-ru, .g-opt.has-ar { align-items:flex-start; text-align:left; }
+.g-shell .g-prompt.is-ru, .g-shell .g-prompt.is-el, .g-shell .g-prompt.is-ar { text-align:left; }
+.g-opt.has-ru, .g-opt.has-el, .g-opt.has-ar { align-items:flex-start; text-align:left; }
 .g-prompt.ru-big { text-align:center !important; }
-.g-opt.has-ru .ru, .g-opt.has-ru { font-family:inherit; font-weight:600; }
+.g-opt.has-ru .ru, .g-opt.has-el .el, .g-opt.has-ru, .g-opt.has-el { font-family:inherit; font-weight:600; }
 /* where one small mark tells the answers apart */
 .g-options.k-harakat .g-opt .ar { font-size:32px; line-height:1.6; }
 .arc-place .arc-dock .arc-wt-idk { white-space:nowrap; }

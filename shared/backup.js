@@ -4,7 +4,7 @@
  *   Backup.open(host, { ns, name, lang, top, onBack })
  *
  * ns is the app's localStorage prefix ('fluidez.', 'couramment.', 'liofa.',
- * 'talaqa.', 'svobodno.', 'vlot.'). Every key that starts with it is written
+ * 'talaqa.', 'svobodno.', 'vlot.', 'aptaista.'). Every key that starts with it is written
  * to one JSON file; importing a file MERGES it into what is already here and
  * never overwrites, so a backup can be loaded on a second phone or on top of a
  * newer one without losing either.

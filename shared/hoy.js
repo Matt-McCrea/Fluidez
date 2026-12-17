@@ -323,7 +323,7 @@ window.Hoy = (function make() {
   function wordIds() {
     var I = window.GAItems || window.FRItems || window.NLItems || window.RUItems || window.ARItems || window.GameItems, out = {};
     var L = I && I.grindList ? I.grindList().list || [] : [];
-    L.forEach(function (e) { var t = bare(e.ga || e.fr || e.nl || e.ru || e.ar || e.es); if (t && !out[t]) out[t] = e.id; });
+    L.forEach(function (e) { var t = bare(e.ga || e.fr || e.nl || e.ru || e.el || e.ar || e.es); if (t && !out[t]) out[t] = e.id; });
     return out;
   }
   function enrolWord(id) { if (id && window.SRS && window.SRS.enrol) window.SRS.enrol(id, 1); }
@@ -534,7 +534,7 @@ window.Hoy = (function make() {
     if (it.k !== 'choose') {
       var mine = row.e.lesson.items || [], unit = [].concat.apply([], (row.e.chapter.lessons || []).map(function (l) { return l.items || []; }));
       /* A gap for one word: other forms of that word first. Not where "you" in the English could be two persons. */
-      var vague = /^(es|ar|lev|ru)$/.test(CFG.lang) && /\byou\b/i.test(String(it.q || ''));
+      var vague = /^(es|ar|lev|ru|el)$/.test(CFG.lang) && /\byou\b/i.test(String(it.q || ''));
       if (it.k === 'gap' && n0 === 1 && !vague && !isFrag(it)) shuffle(tokensOf(CFG.lang === 'es' ? mine : unit)).forEach(function (w) { w = caseAs(w, ans); if (sameStem(ans, w) && banned.indexOf(normOpt(w)) === -1) add(w); });
       /* Then answers of the same kind (sameKind), the nearest in length. */
       function far(o) { var v = answerOf(o); return Math.abs(v.split(/\s+/).length - n0) * 8 + Math.abs(v.length - ans.length) + (o.k === it.k ? 0 : 6); }

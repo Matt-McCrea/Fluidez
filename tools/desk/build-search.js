@@ -5,7 +5,7 @@
 'use strict';
 const fs = require('fs'), vm = require('vm'), path = require('path'), R = path.resolve(__dirname, '../..') + '/';
 const lang = process.argv[2];
-if (!['es', 'fr', 'nl', 'ru', 'ar', 'lev', 'ga'].includes(lang)) { console.error('usage: node tools/desk/build-search.js <es|fr|nl|ru|ar|lev|ga>'); process.exit(2); }
+if (!['es', 'fr', 'nl', 'ru', 'ar', 'lev', 'ga', 'el'].includes(lang)) { console.error('usage: node tools/desk/build-search.js <es|fr|nl|ru|ar|lev|ga|el>'); process.exit(2); }
 const dir = (process.env.DESK_OUT ? path.resolve(process.env.DESK_OUT) + '/' : R) + 'desk/' + lang + '/data/', src = process.env.DESK_SRC ? path.resolve(process.env.DESK_SRC) + '/' : R + 'tools/desk/src/' + lang + '/';
 const cs = { window: {} }; vm.runInNewContext(fs.readFileSync(dir + 'course.js', 'utf8'), cs);
 const course = cs.window.DESK_COURSE;

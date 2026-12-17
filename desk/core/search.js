@@ -5,7 +5,7 @@
   function f(s) { return String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}' ]+/gu, ' ').replace(/\s+/g, ' ').trim(); }
   var STOP = { thing: 1, things: 1, lesson: 1, grammar: 1, the: 1, a: 1, an: 1, to: 1, of: 1, 'in': 1, how: 1, 'do': 1, i: 1, is: 1, what: 1, when: 1, vs: 1, versus: 1, or: 1, and: 1, spanish: 1, french: 1, dutch: 1, russian: 1, arabic: 1, irish: 1, say: 1, use: 1, 'for': 1, difference: 1, between: 1 };
   /* the small word that joins two things asked about: por y para, er ou est */
-  var AND = { es: 'y o e u', fr: 'et ou', nl: 'en of', ru: '\u0438 \u0438\u043B\u0438', ar: '\u0648 \u0623\u0648', lev: '\u0648 willa aw', ga: 'agus n\u00F3' };
+  var AND = { es: 'y o e u', fr: 'et ou', nl: 'en of', ru: '\u0438 \u0438\u043B\u0438', ar: '\u0648 \u0623\u0648', lev: '\u0648 willa aw', el: '\u03BA\u03B1\u03B9 \u03AE', ga: 'agus n\u00F3' };
   function joined(raw) { var drop = (AND[D.lang.code] || '').split(' '), ws = raw.trim().split(/\s+/), k = ws.filter(function (w, i) { return i === 0 || i === ws.length - 1 || drop.indexOf(w.toLowerCase()) < 0; }); return k.join(' '); }
   function load() {
     if (!loaded) loaded = Promise.all(['search', 'grammar'].map(function (n) { return D.script('data/' + n + '.js' + (D.course().v ? '?v=' + D.course().v : '')).catch(function () {}); }));

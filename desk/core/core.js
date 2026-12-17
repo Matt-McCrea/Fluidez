@@ -274,7 +274,8 @@ window.Desk = (function () {
       case 'minSentences': var s = String(text).split(/[.!?؟…]+(?:\s|$)/).filter(function (x) { return x.trim(); }).length; return { pass: s >= c.n, detail: s + ' of ' + c.n + ' sentences' };
       case 'contains': if (c.any) return { pass: c.any.some(has), detail: '' }; break;
       case 'containsAll': if (c.all) return { pass: c.all.every(has), detail: '' }; break;
-      case 'question': if (!D.lang.check) return { pass: /[?؟]/.test(text), detail: '' }; break;
+      case 'question': if (!D.lang.check) return { pass: (D.lang.code === 'el' ? /[?;\u037e؟]/ : /[?؟]/).test(text), detail: '' }; break;   /* Greek asks with ; */
+      case 'none': if (c.pattern && !D.lang.check) { try { var bare = function (x) { return String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC'); }, mk = function (x) { return new RegExp(String(x).replace(/\\\\|\\b/g, function (m) { return m === '\\b' ? WB : m; }), c.flags || 'i'); }; return { pass: !(mk(c.pattern).test(text) || mk(bare(c.pattern)).test(bare(text))), detail: '' }; } catch (e) { return { pass: true, detail: '' }; } } break;   /* what a reply must not say */
       case 'regex': if (c.pattern) { try { return { pass: new RegExp(String(c.pattern).replace(/\\\\|\\b/g, function (m) { return m === '\\b' ? WB : m; }), c.flags || 'i').test(text), detail: '' }; } catch (e) { return { pass: true, detail: '' }; } }
     }
     return D.lang.check ? D.lang.check(c, text) : { pass: true, detail: '' };
@@ -376,8 +377,8 @@ window.Desk = (function () {
   }
 
   /* ---- audio ---- */
-  /* \b that knows accented, Cyrillic and Arabic letters */
-  var WC = '[0-9A-Za-z_\\u00C0-\\u024F\\u0400-\\u04FF\\u0600-\\u06FF]', WB = '(?:(?<=' + WC + ')(?!' + WC + ')|(?<!' + WC + ')(?=' + WC + '))';
+  /* \b that knows accented, Greek, Cyrillic and Arabic letters */
+  var WC = '[0-9A-Za-z_\\u00C0-\\u024F\\u0370-\\u03FF\\u1F00-\\u1FFF\\u0400-\\u04FF\\u0600-\\u06FF]', WB = '(?:(?<=' + WC + ')(?!' + WC + ')|(?<!' + WC + ')(?=' + WC + '))';
   D.hash = function (x) { var b = new TextEncoder().encode(String(x)), h = 0x811c9dc5; for (var i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; } return ('0000000' + h.toString(16)).slice(-8); };
   D.audio = function (map, files) { Object.keys(map).forEach(function (k) { var m = map[k]; clips[k] = { file: files[m[0]], off: m[1], len: m[2] }; }); };
   D.hasAudio = function (x) { return !!clips[D.hash(x)]; };

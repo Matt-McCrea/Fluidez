@@ -1,0 +1,4731 @@
+{
+ "_doc": "Every hand fix to the Greek data, with its reason. Read by build-verbs.js, build-words.js and gate.js after the vendor data. Cell keys: pres impf aor dep (six persons 1sg..3pl, index 0..5), impC impS (2sg, 2pl), inf ger ppp, and mp.pres mp.impf mp.aor mp.dep mp.imp for the medio-passive. A value is the teaching form, or a list whose first item is the teaching form and the rest accepted alternatives, or null for a cell that does not exist.",
+ "verbs": {
+  "merge": {
+   "μπορεί": {
+    "to": "μπορώ",
+    "why": "impersonal use (it may be) of μπορώ, counted with it"
+   },
+   "έπρεπε": {
+    "to": "πρέπει",
+    "why": "past of πρέπει, has its own page"
+   },
+   "συμβαίνω": {
+    "to": "συμβαίνει",
+    "why": "only the third person is used; the headword is συμβαίνει"
+   },
+   "επρόκειτο": {
+    "to": "πρόκειται",
+    "why": "past of πρόκειται"
+   },
+   "λυπούμαι": {
+    "to": "λυπάμαι",
+    "spelling": true,
+    "why": "formal spelling of λυπάμαι"
+   },
+   "θυμούμαι": {
+    "to": "θυμάμαι",
+    "spelling": true,
+    "why": "formal spelling of θυμάμαι"
+   },
+   "φοβούμαι": {
+    "to": "φοβάμαι",
+    "spelling": true,
+    "why": "formal spelling of φοβάμαι"
+   },
+   "ξεπερνώ": {
+    "to": "ξεπερνάω",
+    "spelling": true,
+    "why": "contracted spelling, page without a table"
+   },
+   "κοιτώ": {
+    "to": "κοιτάω",
+    "spelling": true,
+    "why": "contracted spelling"
+   }
+  },
+  "contractedPairs": "build-verbs.js merges every -ώ / -άω pair of the same verb (μιλώ into μιλάω) into the entry that has the table; the other spelling goes to la",
+  "exclude": {
+   "γαμάω": "vulgar",
+   "γαμιέμαι": "vulgar",
+   "χέζω": "vulgar",
+   "κατουράω": "vulgar register, not course material",
+   "βάλλω": "learned verb (to shoot), counted here only from forms of βάζω",
+   "φαντάζω": "rare active (to look impressive); the course verb is φαντάζομαι",
+   "αφορά": "third person only, taught as the phrase όσον αφορά",
+   "υποτίθεται": "third person only, taught as the phrase υποτίθεται ότι",
+   "δολοφονούμαι": "passive of δολοφονώ, subtitle crime vocabulary",
+   "αποκλείομαι": "passive of αποκλείω, no distinct meaning",
+   "καταστρέφομαι": "passive of καταστρέφω, no distinct meaning",
+   "επιτρέπομαι": "passive of επιτρέπω; taught as επιτρέπεται",
+   "απαγορεύομαι": "passive of απαγορεύω; taught as απαγορεύεται",
+   "ολοκληρώνομαι": "passive of ολοκληρώνω, no distinct meaning",
+   "συνεχίζομαι": "passive of συνεχίζω, no distinct meaning",
+   "δίνομαι": "passive of δίνω, no distinct meaning",
+   "ξαναβλέπω": "prefixed βλέπω (ξανα- = again), no table",
+   "απογίνομαι": "rare",
+   "καίγομαι": "colloquial passive of καίω",
+   "χαίρω": "active survives only in the phrase χαίρω πολύ; the verb is χαίρομαι",
+   "εκρήγνυμαι": "learned deponent (to explode), no table",
+   "υποθέτω": "no table; internal augment (υπέθεσα) not derivable",
+   "πυροβολώ": "no table; subtitle violence vocabulary",
+   "αναλαμβάνω": "no table; internal augment (ανέλαβα)",
+   "οφείλω": "no table; formal",
+   "εκπλήσσω": "no table; learned",
+   "διατάζω": "no table; internal augment (διέταξα)",
+   "επιτίθεμαι": "no table; learned deponent",
+   "παραιτούμαι": "no table; learned deponent",
+   "υφίσταμαι": "no table; learned deponent",
+   "εξελίσσομαι": "no table; learned",
+   "αντιλαμβάνομαι": "no table; learned deponent",
+   "επανέρχομαι": "no table; learned",
+   "συλλαμβάνω": "no table; internal augment (συνέλαβα)",
+   "διαθέτω": "no table; internal augment (διέθεσα)",
+   "επιβιώνω": "no table; the glide rule would misplace the stress of επιβίωσα",
+   "καθιστώ": "learned (to render, make)",
+   "ηγούμαι": "learned deponent (to lead)",
+   "εκδικούμαι": "subtitle vocabulary; the -ούμαι imperfect is learned only",
+   "εγγυώμαι": "learned deponent (to guarantee); its imperfect is Katharevousa only",
+   "χέζομαι": "vulgar",
+   "χρησιμοποιούμαι": "passive of χρησιμοποιώ, no distinct meaning",
+   "παραγγέλλω": "learned spelling of παραγγέλνω, which is in the list"
+  },
+  "drop": [
+   {
+    "forms": [
+     "εύρω",
+     "εύρεις",
+     "εύρει",
+     "εύρουμε",
+     "εύρομε",
+     "εύρετε",
+     "εύρουν",
+     "εύρουνε",
+     "ηύρα",
+     "ηύρες",
+     "ηύρε",
+     "ηύραμε",
+     "ηύρατε",
+     "ηύραν",
+     "ηύρανε"
+    ],
+    "why": "old and dialect forms of βρίσκω (ηύρα, εύρω), not standard"
+   },
+   {
+    "forms": [
+     "ιδώ",
+     "ιδείς",
+     "ιδεί",
+     "ιδούμε",
+     "ιδείτε",
+     "ιδούν",
+     "ιδούνε",
+     "ιδές"
+    ],
+    "why": "old forms of the βλέπω dependent"
+   },
+   {
+    "forms": [
+     "πιουνε"
+    ],
+    "why": "misspelt in the source (πιούνε)"
+   },
+   {
+    "forms": [
+     "συμμμετείχε"
+    ],
+    "why": "misspelt in the source (three μ)"
+   }
+  ],
+  "tables": {
+   "πάω": {
+    "why": "kaikki has no table for πάω; the short present of πηγαίνω, the dependent is the same as the present, the past and imperatives are πηγαίνω's",
+    "table": {
+     "pres": [
+      "πάω",
+      "πας",
+      "πάει",
+      "πάμε",
+      "πάτε",
+      "πάνε"
+     ],
+     "impf": [
+      "πήγαινα",
+      "πήγαινες",
+      "πήγαινε",
+      "πηγαίναμε",
+      "πηγαίνατε",
+      "πήγαιναν"
+     ],
+     "aor": [
+      "πήγα",
+      "πήγες",
+      "πήγε",
+      "πήγαμε",
+      "πήγατε",
+      "πήγαν"
+     ],
+     "dep": [
+      "πάω",
+      "πας",
+      "πάει",
+      "πάμε",
+      "πάτε",
+      "πάνε"
+     ],
+     "impC": [
+      "πήγαινε",
+      "πηγαίνετε"
+     ],
+     "impS": [
+      "πήγαινε",
+      "πηγαίνετε"
+     ],
+     "inf": "πάει",
+     "ger": "πηγαίνοντας",
+     "ppp": null,
+     "alt": {
+      "aor.5": [
+       "πήγανε"
+      ],
+      "impS.1": [
+       "πάτε"
+      ]
+     }
+    }
+   },
+   "πρέπει": {
+    "why": "impersonal, third person singular only: πρέπει, έπρεπε, θα πρέπει; no aorist",
+    "table": {
+     "imps": 1,
+     "pres": [
+      null,
+      null,
+      "πρέπει",
+      null,
+      null,
+      null
+     ],
+     "impf": [
+      null,
+      null,
+      "έπρεπε",
+      null,
+      null,
+      null
+     ],
+     "aor": null,
+     "dep": [
+      null,
+      null,
+      "πρέπει",
+      null,
+      null,
+      null
+     ],
+     "impC": null,
+     "impS": null,
+     "inf": null,
+     "ger": null,
+     "ppp": null
+    }
+   },
+   "πρόκειται": {
+    "why": "impersonal (πρόκειται να: is going to; πρόκειται για: it is about), present and imperfect only",
+    "table": {
+     "imps": 1,
+     "pres": [
+      null,
+      null,
+      "πρόκειται",
+      null,
+      null,
+      "πρόκειται"
+     ],
+     "impf": [
+      null,
+      null,
+      "επρόκειτο",
+      null,
+      null,
+      "επρόκειτο"
+     ],
+     "aor": null,
+     "dep": null,
+     "impC": null,
+     "impS": null,
+     "inf": null,
+     "ger": null,
+     "ppp": null
+    }
+   },
+   "συμβαίνει": {
+    "why": "third person only; συνέβη is the standard aorist (συνέβηκε colloquial)",
+    "table": {
+     "imps": 1,
+     "pres": [
+      null,
+      null,
+      "συμβαίνει",
+      null,
+      null,
+      "συμβαίνουν"
+     ],
+     "impf": [
+      null,
+      null,
+      "συνέβαινε",
+      null,
+      null,
+      "συνέβαιναν"
+     ],
+     "aor": [
+      null,
+      null,
+      "συνέβη",
+      null,
+      null,
+      "συνέβησαν"
+     ],
+     "dep": [
+      null,
+      null,
+      "συμβεί",
+      null,
+      null,
+      "συμβούν"
+     ],
+     "impC": null,
+     "impS": null,
+     "inf": "συμβεί",
+     "ger": null,
+     "ppp": null,
+     "alt": {
+      "aor.2": [
+       "συνέβηκε"
+      ],
+      "aor.5": [
+       "συνέβηκαν"
+      ]
+     }
+    }
+   },
+   "χιονίζω": {
+    "why": "no table on the page; weather verb, third person singular only (χιονίζει, χιόνισε)",
+    "table": {
+     "imps": 1,
+     "pres": [
+      null,
+      null,
+      "χιονίζει",
+      null,
+      null,
+      null
+     ],
+     "impf": [
+      null,
+      null,
+      "χιόνιζε",
+      null,
+      null,
+      null
+     ],
+     "aor": [
+      null,
+      null,
+      "χιόνισε",
+      null,
+      null,
+      null
+     ],
+     "dep": [
+      null,
+      null,
+      "χιονίσει",
+      null,
+      null,
+      null
+     ],
+     "impC": null,
+     "impS": null,
+     "inf": "χιονίσει",
+     "ger": null,
+     "ppp": "χιονισμένος"
+    }
+   }
+  },
+  "fromActive": {},
+  "set": {
+   "περιμένω": {
+    "why": "no perfective stem: the aorist is περίμενα, the same as the imperfect, and θα / να take the present; έχω περιμένει",
+    "cells": {
+     "aor.0": "περίμενα",
+     "aor.1": "περίμενες",
+     "aor.2": "περίμενε",
+     "aor.3": "περιμέναμε",
+     "aor.4": "περιμένατε",
+     "aor.5": [
+      "περίμεναν",
+      "περιμέναν"
+     ],
+     "dep.0": "περιμένω",
+     "dep.1": "περιμένεις",
+     "dep.2": "περιμένει",
+     "dep.3": "περιμένουμε",
+     "dep.4": "περιμένετε",
+     "dep.5": "περιμένουν",
+     "impS.0": "περίμενε",
+     "impS.1": "περιμένετε",
+     "inf": "περιμένει"
+    }
+   },
+   "επιμένω": {
+    "why": "the table lacks the perfective: επέμεινα, επιμείνω, επιμείνει (internal augment); the source gerund cell holds the learned participle in -ουσα; the gerund is επιμένοντας",
+    "cells": {
+     "aor.0": "επέμεινα",
+     "aor.1": "επέμεινες",
+     "aor.2": "επέμεινε",
+     "aor.3": "επιμείναμε",
+     "aor.4": "επιμείνατε",
+     "aor.5": "επέμειναν",
+     "dep.0": "επιμείνω",
+     "dep.1": "επιμείνεις",
+     "dep.2": "επιμείνει",
+     "dep.3": "επιμείνουμε",
+     "dep.4": "επιμείνετε",
+     "dep.5": "επιμείνουν",
+     "impS.0": "επίμεινε",
+     "impS.1": "επιμείνετε",
+     "inf": "επιμείνει",
+     "ger": "επιμένοντας"
+    }
+   },
+   "ξεφεύγω": {
+    "why": "compound imperatives draw the stress back onto the prefix (ξέφυγε), which the model swap cannot know",
+    "cells": {
+     "impS.0": "ξέφυγε",
+     "impS.1": "ξεφύγετε",
+     "impC.0": "ξέφευγε",
+     "impC.1": "ξεφεύγετε"
+    }
+   },
+   "αμφιβάλλω": {
+    "why": "first person singular missing from the table (internal augment)",
+    "cells": {
+     "impf.0": "αμφέβαλλα",
+     "aor.0": "αμφέβαλα"
+    }
+   },
+   "λέγομαι": {
+    "why": "third person singular aorist missing from λέω's passive (only the learned λέχθηκε was given)",
+    "cells": {
+     "aor.2": [
+      "ειπώθηκε",
+      "λέχθηκε"
+     ]
+    }
+   },
+   "ακολουθώ": {
+    "why": "third person singular medio-passive imperfect given only in the learned form ακολουθείτο",
+    "cells": {
+     "mp.impf.2": "ακολουθούνταν"
+    }
+   },
+   "παρακολουθώ": {
+    "why": "third person singular medio-passive imperfect given only in the learned form",
+    "cells": {
+     "mp.impf.2": "παρακολουθούνταν"
+    }
+   },
+   "λέω": {
+    "why": "third person singular medio-passive aorist given only in the learned form λέχθηκε",
+    "cells": {
+     "mp.aor.2": [
+      "ειπώθηκε",
+      "λέχθηκε"
+     ]
+    }
+   },
+   "χτενίζομαι": {
+    "why": "the source table for χτενίζω has two accents on these medio-passive forms (χτενίζόμαστε)",
+    "cells": {
+     "pres.3": "χτενιζόμαστε",
+     "impf.0": [
+      "χτενιζόμουν",
+      "χτενιζόμουνα"
+     ],
+     "impf.1": [
+      "χτενιζόσουν",
+      "χτενιζόσουνα"
+     ],
+     "impf.2": [
+      "χτενιζόταν",
+      "χτενιζότανε"
+     ],
+     "impf.3": [
+      "χτενιζόμασταν",
+      "χτενιζόμαστε"
+     ],
+     "impf.4": [
+      "χτενιζόσασταν",
+      "χτενιζόσαστε"
+     ]
+    }
+   },
+   "συμμετέχω": {
+    "why": "third person singular aorist only misspelt in the source (συμμμετείχε); the source gerund cell holds the learned participle in -ουσα; the gerund is συμμετέχοντας",
+    "cells": {
+     "aor.2": "συμμετείχε",
+     "ger": "συμμετέχοντας"
+    }
+   },
+   "προτείνω": {
+    "why": "learned compound with an internal augment: the source's singular imperative is the augmented aorist (υπέφερε, he suffered), not an imperative; the singular imperative is not in use. The source's past is the learned augmented προέτεινα; the spoken past is πρότεινα (Tatoeba attests πρότεινε, never προέτεινε), so πρότεινα teaches and προέτεινα is accepted (blind judging, 17 Dec 2026)",
+    "cells": {
+     "impS.0": null,
+     "impC.0": null,
+     "aor.0": ["πρότεινα", "προέτεινα"],
+     "aor.1": ["πρότεινες", "προέτεινες"],
+     "aor.2": ["πρότεινε", "προέτεινε"],
+     "aor.5": ["πρότειναν", "προέτειναν", "προτείναν", "προτείνανε"],
+     "impf.0": ["πρότεινα", "προέτεινα"],
+     "impf.1": ["πρότεινες", "προέτεινες"],
+     "impf.2": ["πρότεινε", "προέτεινε"],
+     "impf.5": ["πρότειναν", "προέτειναν", "προτείναν", "προτείνανε"]
+    }
+   },
+   "αποτυγχάνω": {
+    "why": "learned compound with an internal augment: the source's singular imperative is the augmented aorist (υπέφερε, he suffered), not an imperative; the singular imperative is not in use",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "υποφέρω": {
+    "why": "learned compound with an internal augment: the source's singular imperative is the augmented aorist (υπέφερε, he suffered), not an imperative; the singular imperative is not in use",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "διασχίζω": {
+    "why": "learned compound with an internal augment: the source's singular imperative is the augmented aorist (υπέφερε, he suffered), not an imperative; the singular imperative is not in use",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "παράγω": {
+    "why": "learned compound with an internal augment: the source's singular imperative is the augmented aorist (υπέφερε, he suffered), not an imperative; the singular imperative is not in use",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "διαρκώ": {
+    "why": "learned compound with an internal augment: the source's singular imperative is the augmented aorist (υπέφερε, he suffered), not an imperative; the singular imperative is not in use",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "ανακτώ": {
+    "why": "learned compound with an internal augment: the source's singular imperative is the augmented aorist (υπέφερε, he suffered), not an imperative; the singular imperative is not in use",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "διαφέρω": {
+    "why": "learned compound with an internal augment: the source's singular imperative is the augmented aorist (υπέφερε, he suffered), not an imperative; the singular imperative is not in use",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "επιζώ": {
+    "why": "learned compound with an internal augment: the source's singular imperative is the augmented aorist (υπέφερε, he suffered), not an imperative; the singular imperative is not in use",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "επιτυγχάνω": {
+    "why": "the source's imperative πέτυχε belongs to πετυχαίνω; the learned verb has no singular imperative in use",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "ρισκάρω": {
+    "why": "-άρω loan verbs: the standard aorist keeps the stem (ρίσκαρα); the source lists the colloquial ρισκάρισα first",
+    "cells": {
+     "aor.0": [
+      "ρίσκαρα",
+      "ρισκάρισα"
+     ],
+     "aor.1": [
+      "ρίσκαρες",
+      "ρισκάρισες"
+     ],
+     "aor.2": [
+      "ρίσκαρε",
+      "ρισκάρισε"
+     ],
+     "aor.5": [
+      "ρίσκαραν",
+      "ρισκάρισαν"
+     ],
+     "impS.0": [
+      "ρίσκαρε",
+      "ρισκάρισε"
+     ]
+    }
+   },
+   "μπλοκάρω": {
+    "why": "-άρω loan verbs: the standard aorist keeps the stem (μπλόκαρα); the source lists the colloquial μπλοκάρισα first",
+    "cells": {
+     "aor.0": [
+      "μπλόκαρα",
+      "μπλοκάρισα"
+     ],
+     "aor.1": [
+      "μπλόκαρες",
+      "μπλοκάρισες"
+     ],
+     "aor.2": [
+      "μπλόκαρε",
+      "μπλοκάρισε"
+     ],
+     "aor.5": [
+      "μπλόκαραν",
+      "μπλοκάρισαν"
+     ],
+     "impS.0": [
+      "μπλόκαρε",
+      "μπλοκάρισε"
+     ]
+    }
+   },
+   "σηκώνομαι": {
+    "why": "σήκω is the everyday singular imperative; the source gives only σηκώσου",
+    "cells": {
+     "impS.0": [
+      "σήκω",
+      "σηκώσου"
+     ]
+    }
+   },
+   "κάθομαι": {
+    "why": "κάτσε is the everyday singular imperative beside κάθισε; έκατσα, να κάτσω are the everyday spoken aorist beside κάθισα",
+    "cells": {
+     "impS.0": [
+      "κάθισε",
+      "κάτσε"
+     ],
+     "impS.1": [
+      "καθίστε",
+      "κάτσετε"
+     ],
+     "aor.0": [
+      "κάθισα",
+      "έκατσα",
+      "κάθησα"
+     ],
+     "dep.0": [
+      "καθίσω",
+      "κάτσω"
+     ],
+     "dep.1": [
+      "καθίσεις",
+      "κάτσεις"
+     ],
+     "dep.2": [
+      "καθίσει",
+      "κάτσει"
+     ]
+    }
+   },
+   "υπάρχω": {
+    "why": "the source gerund cell holds the learned participle in -ουσα; the gerund is υπάρχοντας; the internal augment stays in the plural: υπήρχαμε, υπήρξαμε (υπάρχαμε, υπάρξαμε heard too)",
+    "cells": {
+     "ger": "υπάρχοντας",
+     "impf.3": [
+      "υπήρχαμε",
+      "υπάρχαμε"
+     ],
+     "impf.4": [
+      "υπήρχατε",
+      "υπάρχατε"
+     ],
+     "aor.3": [
+      "υπήρξαμε",
+      "υπάρξαμε"
+     ],
+     "aor.4": [
+      "υπήρξατε",
+      "υπάρξατε"
+     ]
+    }
+   },
+   "συμπαθώ": {
+    "why": "the source gerund cell holds the learned participle in -ουσα; the gerund is συμπαθώντας",
+    "cells": {
+     "ger": "συμπαθώντας"
+    }
+   },
+   "ισχύω": {
+    "why": "the source gerund cell holds the learned participle in -ουσα; the gerund is ισχύοντας",
+    "cells": {
+     "ger": "ισχύοντας"
+    }
+   },
+   "αυξάνω": {
+    "why": "the source gerund cell holds the learned participle in -ουσα; the gerund is αυξάνοντας; imperfect is αύξανα, not αύξαινα (the source mixes in -αίνω)",
+    "cells": {
+     "ger": "αυξάνοντας",
+     "impf.0": "αύξανα",
+     "impf.1": "αύξανες",
+     "impf.2": "αύξανε",
+     "impf.5": "αύξαναν",
+     "impC.0": "αύξανε"
+    }
+   },
+   "καταρρέω": {
+    "why": "the source gerund cell holds the learned participle in -ουσα; the gerund is καταρρέοντας",
+    "cells": {
+     "ger": "καταρρέοντας"
+    }
+   },
+   "δρω": {
+    "why": "the source gerund cell holds the learned participle in -ουσα; the gerund is δρώντας",
+    "cells": {
+     "ger": "δρώντας"
+    }
+   },
+   "λήγω": {
+    "why": "the source gerund cell holds the learned participle in -ουσα; the gerund is λήγοντας",
+    "cells": {
+     "ger": "λήγοντας"
+    }
+   },
+   "νομίζω": {
+    "why": "the source gives the learned -θηκα passive; everyday Greek says νομίστηκα",
+    "cells": {
+     "mp.aor.0": "νομίστηκα",
+     "mp.aor.1": "νομίστηκες",
+     "mp.aor.2": "νομίστηκε",
+     "mp.aor.3": "νομιστήκαμε",
+     "mp.aor.4": "νομιστήκατε",
+     "mp.aor.5": "νομίστηκαν",
+     "mp.dep.0": "νομιστώ",
+     "mp.dep.1": "νομιστείς",
+     "mp.dep.2": "νομιστεί",
+     "mp.dep.3": "νομιστούμε",
+     "mp.dep.4": "νομιστείτε",
+     "mp.dep.5": "νομιστούν",
+     "mp.imp.0": null,
+     "mp.imp.1": null
+    }
+   },
+   "προστατεύω": {
+    "why": "the source gives the learned -θηκα passive; everyday Greek says προστατεύτηκα; spoken aorist προστάτεψα first (Τριανταφυλλίδης), προστάτευσα accepted",
+    "cells": {
+     "mp.aor.0": "προστατεύτηκα",
+     "mp.aor.1": "προστατεύτηκες",
+     "mp.aor.2": "προστατεύτηκε",
+     "mp.aor.3": "προστατευτήκαμε",
+     "mp.aor.4": "προστατευτήκατε",
+     "mp.aor.5": "προστατεύτηκαν",
+     "mp.dep.0": "προστατευτώ",
+     "mp.dep.1": "προστατευτείς",
+     "mp.dep.2": "προστατευτεί",
+     "mp.dep.3": "προστατευτούμε",
+     "mp.dep.4": "προστατευτείτε",
+     "mp.dep.5": "προστατευτούν",
+     "mp.imp.0": "προστατέψου",
+     "mp.imp.1": "προστατευτείτε",
+     "aor.0": [
+      "προστάτεψα",
+      "προστάτευσα"
+     ],
+     "aor.1": [
+      "προστάτεψες",
+      "προστάτευσες"
+     ],
+     "aor.2": [
+      "προστάτεψε",
+      "προστάτευσε"
+     ],
+     "aor.3": [
+      "προστατέψαμε",
+      "προστατεύσαμε"
+     ],
+     "aor.4": [
+      "προστατέψατε",
+      "προστατεύσατε"
+     ],
+     "aor.5": [
+      "προστάτεψαν",
+      "προστάτευσαν"
+     ],
+     "dep.0": [
+      "προστατέψω",
+      "προστατεύσω"
+     ],
+     "dep.1": [
+      "προστατέψεις",
+      "προστατεύσεις"
+     ],
+     "dep.2": [
+      "προστατέψει",
+      "προστατεύσει"
+     ],
+     "dep.3": [
+      "προστατέψουμε",
+      "προστατεύσουμε"
+     ],
+     "dep.4": [
+      "προστατέψετε",
+      "προστατεύσετε"
+     ],
+     "dep.5": [
+      "προστατέψουν",
+      "προστατεύσουν"
+     ],
+     "impS.0": [
+      "προστάτεψε",
+      "προστάτευσε"
+     ],
+     "impS.1": [
+      "προστατέψτε",
+      "προστατεύστε"
+     ],
+     "inf": [
+      "προστατέψει",
+      "προστατεύσει"
+     ]
+    }
+   },
+   "απογοητεύω": {
+    "why": "the source gives the learned -θηκα passive; everyday Greek says απογοητεύτηκα",
+    "cells": {
+     "mp.aor.0": "απογοητεύτηκα",
+     "mp.aor.1": "απογοητεύτηκες",
+     "mp.aor.2": "απογοητεύτηκε",
+     "mp.aor.3": "απογοητευτήκαμε",
+     "mp.aor.4": "απογοητευτήκατε",
+     "mp.aor.5": "απογοητεύτηκαν",
+     "mp.dep.0": "απογοητευτώ",
+     "mp.dep.1": "απογοητευτείς",
+     "mp.dep.2": "απογοητευτεί",
+     "mp.dep.3": "απογοητευτούμε",
+     "mp.dep.4": "απογοητευτείτε",
+     "mp.dep.5": "απογοητευτούν",
+     "mp.imp.0": null,
+     "mp.imp.1": null
+    }
+   },
+   "συνοδεύω": {
+    "why": "the source gives the learned -θηκα passive; everyday Greek says συνοδεύτηκα",
+    "cells": {
+     "mp.aor.0": "συνοδεύτηκα",
+     "mp.aor.1": "συνοδεύτηκες",
+     "mp.aor.2": "συνοδεύτηκε",
+     "mp.aor.3": "συνοδευτήκαμε",
+     "mp.aor.4": "συνοδευτήκατε",
+     "mp.aor.5": "συνοδεύτηκαν",
+     "mp.dep.0": "συνοδευτώ",
+     "mp.dep.1": "συνοδευτείς",
+     "mp.dep.2": "συνοδευτεί",
+     "mp.dep.3": "συνοδευτούμε",
+     "mp.dep.4": "συνοδευτείτε",
+     "mp.dep.5": "συνοδευτούν",
+     "mp.imp.0": null,
+     "mp.imp.1": null
+    }
+   },
+   "διακινδυνεύω": {
+    "why": "the source gives the learned -θηκα passive; everyday Greek says διακινδυνεύτηκα",
+    "cells": {
+     "mp.aor.0": "διακινδυνεύτηκα",
+     "mp.aor.1": "διακινδυνεύτηκες",
+     "mp.aor.2": "διακινδυνεύτηκε",
+     "mp.aor.3": "διακινδυνευτήκαμε",
+     "mp.aor.4": "διακινδυνευτήκατε",
+     "mp.aor.5": "διακινδυνεύτηκαν",
+     "mp.dep.0": "διακινδυνευτώ",
+     "mp.dep.1": "διακινδυνευτείς",
+     "mp.dep.2": "διακινδυνευτεί",
+     "mp.dep.3": "διακινδυνευτούμε",
+     "mp.dep.4": "διακινδυνευτείτε",
+     "mp.dep.5": "διακινδυνευτούν",
+     "mp.imp.0": null,
+     "mp.imp.1": null
+    }
+   },
+   "βγαίνω": {
+    "why": "the -μένος form in the source belongs to the transitive partner (βγάζω, μπάζω, ανεβάζω, κατεβάζω)",
+    "cells": {
+     "ppp": null
+    }
+   },
+   "μπαίνω": {
+    "why": "the -μένος form in the source belongs to the transitive partner (βγάζω, μπάζω, ανεβάζω, κατεβάζω)",
+    "cells": {
+     "ppp": null
+    }
+   },
+   "ανεβαίνω": {
+    "why": "the -μένος form in the source belongs to the transitive partner (βγάζω, μπάζω, ανεβάζω, κατεβάζω)",
+    "cells": {
+     "ppp": null
+    }
+   },
+   "κατεβαίνω": {
+    "why": "the -μένος form in the source belongs to the transitive partner (βγάζω, μπάζω, ανεβάζω, κατεβάζω)",
+    "cells": {
+     "ppp": null
+    }
+   },
+   "μπορώ": {
+    "why": "no imperative in use: να μπορέσεις",
+    "cells": {
+     "impS.0": null,
+     "impS.1": null,
+     "impC.1": null
+    }
+   },
+   "ξέρω": {
+    "why": "no imperative in use: να ξέρεις",
+    "cells": {
+     "impC.0": null
+    }
+   },
+   "είμαι": {
+    "why": "second reading: the spoken imperfect plural ήμασταν, ήσασταν comes first (Κλικ στα Ελληνικά), ήμαστε, ήσαστε accepted",
+    "cells": {
+     "impf.3": [
+      "ήμασταν",
+      "ήμαστε"
+     ],
+     "impf.4": [
+      "ήσασταν",
+      "ήσαστε"
+     ]
+    }
+   },
+   "παρακαλώ": {
+    "why": "the headword is παρακαλώ, so its present comes first; the -άω forms are accepted",
+    "cells": {
+     "pres.0": [
+      "παρακαλώ",
+      "παρακαλάω"
+     ],
+     "pres.1": [
+      "παρακαλείς",
+      "παρακαλάς"
+     ],
+     "pres.2": [
+      "παρακαλεί",
+      "παρακαλάει",
+      "παρακαλά"
+     ],
+     "pres.3": [
+      "παρακαλούμε",
+      "παρακαλάμε"
+     ],
+     "pres.4": [
+      "παρακαλείτε",
+      "παρακαλάτε"
+     ],
+     "pres.5": [
+      "παρακαλούν",
+      "παρακαλάνε",
+      "παρακαλούνε"
+     ]
+    }
+   },
+   "εκτιμώ": {
+    "why": "the headword is εκτιμώ (a learned verb): its contracted present comes first",
+    "cells": {
+     "pres.0": [
+      "εκτιμώ",
+      "εκτιμάω"
+     ],
+     "pres.2": [
+      "εκτιμά",
+      "εκτιμάει"
+     ],
+     "pres.3": [
+      "εκτιμούμε",
+      "εκτιμάμε"
+     ],
+     "pres.5": [
+      "εκτιμούν",
+      "εκτιμάνε",
+      "εκτιμάν"
+     ]
+    }
+   },
+   "βοηθάω": {
+    "why": "imperfect 3pl: the table put the colloquial βοήθαγαν first",
+    "cells": {
+     "impf.5": [
+      "βοηθούσαν",
+      "βοηθούσανε",
+      "βοήθαγαν"
+     ]
+    }
+   },
+   "συναντάω": {
+    "why": "continuous imperative: συνάντα, not the colloquial συνάνταγε",
+    "cells": {
+     "impC.0": [
+      "συνάντα",
+      "συνάνταγε"
+     ]
+    }
+   },
+   "ακούω": {
+    "why": "άκου is the everyday imperative singular",
+    "cells": {
+     "impC.0": [
+      "άκου",
+      "άκουγε"
+     ]
+    }
+   },
+   "θυμίζω": {
+    "why": "the source table misspells the present stem θυμήζ-",
+    "cells": {
+     "pres.0": "θυμίζω",
+     "pres.1": "θυμίζεις",
+     "pres.2": "θυμίζει",
+     "pres.3": "θυμίζουμε",
+     "pres.4": "θυμίζετε",
+     "pres.5": [
+      "θυμίζουν",
+      "θυμίζουνε"
+     ],
+     "impf.3": "θυμίζαμε",
+     "impf.4": "θυμίζατε",
+     "impf.5": [
+      "θύμιζαν",
+      "θυμίζαν",
+      "θυμίζανε"
+     ],
+     "impC.1": "θυμίζετε"
+    }
+   },
+   "παίρνω": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "mp.imp.0": null
+    }
+   },
+   "σημαίνω": {
+    "why": "no imperative singular in use (the table's -σου form is not said); no -μένος participle in modern use (the table's is Katharevousa or invented)",
+    "cells": {
+     "mp.imp.0": null,
+     "ppp": null
+    }
+   },
+   "αναφέρω": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "mp.imp.0": null
+    }
+   },
+   "ενδιαφέρω": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "mp.imp.0": null
+    }
+   },
+   "προσφέρω": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "mp.imp.0": null
+    }
+   },
+   "δέρνω": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "mp.imp.0": null
+    }
+   },
+   "ξαναπαίρνω": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "mp.imp.0": null
+    }
+   },
+   "επαναφέρω": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "mp.imp.0": null
+    }
+   },
+   "σέρνω": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "mp.imp.0": null
+    }
+   },
+   "αισθάνομαι": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "ενδιαφέρομαι": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "αναφέρομαι": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "μαθαίνω": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "mp.imp.0": null
+    }
+   },
+   "χρειάζομαι": {
+    "why": "no imperative singular in use (the table's -σου form is not said)",
+    "cells": {
+     "impS.0": null
+    }
+   },
+   "υπόσχομαι": {
+    "why": "no -μένος participle in modern use (the table's is Katharevousa or invented)",
+    "cells": {
+     "ppp": null
+    }
+   },
+   "αναρωτιέμαι": {
+    "why": "no -μένος participle in modern use (the table's is Katharevousa or invented)",
+    "cells": {
+     "ppp": null
+    }
+   },
+   "αρέσω": {
+    "why": "no imperative in use",
+    "cells": {
+     "impC.0": null,
+     "impC.1": null,
+     "impS.0": null,
+     "impS.1": null
+    }
+   },
+   "αξίζω": {
+    "why": "no imperative in use",
+    "cells": {
+     "impC.0": null,
+     "impC.1": null
+    }
+   }
+  },
+  "gloss": {
+   "πιάνω": "to catch, grab",
+   "ρίχνω": "to throw, drop",
+   "αξίζω": "to be worth, deserve",
+   "παθαίνω": "to suffer, come to harm (τι έπαθες; what happened to you?)",
+   "κρύβω": "to hide",
+   "προκαλώ": "to cause, provoke",
+   "γυρνάω": "to come back, turn; to wander around",
+   "εξαφανίζω": "to make disappear",
+   "προτείνω": "to propose, suggest",
+   "σκοπεύω": "to intend",
+   "μαντεύω": "to guess",
+   "χειρίζομαι": "to handle, operate",
+   "διασκεδάζω": "to have fun, enjoy oneself",
+   "διαλύω": "to dissolve, break up",
+   "καθυστερώ": "to delay, be late",
+   "διατηρώ": "to keep, maintain",
+   "προετοιμάζω": "to prepare",
+   "σερβίρω": "to serve",
+   "ασκώ": "to exercise, exert (power, pressure)",
+   "αναπτύσσω": "to develop",
+   "ελέγχω": "to check, control",
+   "σημειώνω": "to note, mark",
+   "ξεκαθαρίζω": "to clarify, make clear",
+   "ανυπομονώ": "to look forward to, be impatient",
+   "τηρώ": "to observe, keep (a rule)",
+   "επικεντρώνω": "to focus, centre",
+   "μπλοκάρω": "to block",
+   "εστιάζω": "to focus",
+   "δυσκολεύομαι": "to find it hard, struggle",
+   "συλλέγω": "to collect, gather",
+   "πωλώ": "to sell (formal)",
+   "τιμάω": "to honour",
+   "αιμορραγώ": "to bleed",
+   "αναλύω": "to analyse",
+   "ανταποκρίνομαι": "to respond, correspond",
+   "αράζω": "to lounge, chill out",
+   "φοβίζω": "to frighten, scare",
+   "παριστάνω": "to pretend to be",
+   "βουλώνω": "to plug, block; to shut (one's mouth)",
+   "απολύω": "to fire, dismiss",
+   "αγνοώ": "to ignore, not know",
+   "αποδέχομαι": "to accept",
+   "στηρίζω": "to support",
+   "γλιστράω": "to slip, slide",
+   "σκύβω": "to bend down, stoop",
+   "αληθεύω": "to be true",
+   "εμπιστεύομαι": "to trust",
+   "εννοώ": "to mean",
+   "πολεμάω": "to fight, wage war",
+   "συνηθίζω": "to get used to, usually do",
+   "μυρίζω": "to smell",
+   "καθίζω": "to seat; to sit down",
+   "εξυπηρετώ": "to serve, help (a customer)",
+   "επιχειρώ": "to attempt, undertake",
+   "μπερδεύω": "to confuse, tangle",
+   "πειράζω": "to bother, tease (δεν πειράζει: never mind)",
+   "κινώ": "to move, set in motion",
+   "πλησιάζω": "to approach, come near",
+   "λατρεύω": "to adore",
+   "καλώ": "to call, invite",
+   "κυκλοφορώ": "to go around, circulate; to come out (be released)",
+   "χαρίζω": "to give as a present",
+   "προλαβαίνω": "to have time to, catch in time",
+   "λήγω": "to expire, end",
+   "περιγράφω": "to describe",
+   "ενημερώνω": "to inform, update",
+   "υπογράφω": "to sign",
+   "απορώ": "to wonder, be surprised",
+   "απολογούμαι": "to defend oneself (in court); to apologise",
+   "βολεύω": "to suit, be convenient",
+   "ξεφορτώνω": "to unload (ξεφορτώνομαι: to get rid of)",
+   "αγχώνω": "to stress (αγχώνομαι: to get stressed)",
+   "κουνιέμαι": "to move, budge",
+   "χωράω": "to fit, hold",
+   "σταματάω": "to stop",
+   "παντρεύω": "to marry off",
+   "σημαίνω": "to mean",
+   "αφήνω": "to leave, let",
+   "σηκώνω": "to lift, raise",
+   "ενδιαφέρω": "to interest",
+   "φέρω": "to bear, carry (formal)",
+   "προσφέρω": "to offer",
+   "εμφανίζω": "to show, display",
+   "ισχυρίζομαι": "to claim",
+   "σωπαίνω": "to be quiet, fall silent",
+   "υποχωρώ": "to retreat, give way",
+   "παραμένω": "to remain",
+   "αναφέρομαι": "to refer to",
+   "χτυπάω": "to hit, knock, ring",
+   "καταφέρνω": "to manage, succeed",
+   "υπάρχω": "to exist (υπάρχει: there is)",
+   "γουστάρω": "to like, fancy (slang)",
+   "σπάω": "to break",
+   "επιτυγχάνω": "to achieve, succeed",
+   "αναγνωρίζω": "to recognise",
+   "ορίζω": "to set, appoint, define",
+   "σχετίζω": "to relate, associate",
+   "ταράζω": "to upset, disturb",
+   "τσατίζω": "to annoy",
+   "νευριάζω": "to get angry, get annoyed",
+   "σκάω": "to burst; to fret",
+   "χάνομαι": "to get lost, vanish",
+   "ορκίζω": "to swear in",
+   "τρελαίνω": "to drive mad",
+   "κουράζω": "to tire, wear out",
+   "ξεκουράζω": "to rest, refresh (someone)",
+   "βιάζω": "to rape; to force",
+   "λυπώ": "to sadden",
+   "ζεσταίνω": "to warm, heat up",
+   "διακόπτω": "to interrupt",
+   "καθορίζω": "to determine, set",
+   "τρέφω": "to feed, nourish",
+   "πανικοβάλλω": "to alarm, throw into panic",
+   "επιβιβάζω": "to put on board (επιβιβάζομαι: to board)",
+   "συνδέω": "to connect, link",
+   "στέφω": "to crown",
+   "εκδίδω": "to publish, issue",
+   "τριγυρνώ": "to wander around",
+   "αντέχω": "to bear, stand",
+   "ρισκάρω": "to risk",
+   "κερδίζω": "to win, earn",
+   "μαζεύω": "to gather, pick up, tidy up",
+   "ταιριάζω": "to match, suit",
+   "προστατεύω": "to protect",
+   "μοιράζω": "to share out, hand out",
+   "λύνω": "to solve, untie",
+   "σέρνω": "to drag",
+   "υπερβάλλω": "to exaggerate",
+   "επηρεάζω": "to influence",
+   "σκίζω": "to tear",
+   "στοχεύω": "to aim, target",
+   "ξαφνιάζω": "to surprise, startle",
+   "αναστατώνω": "to upset, unsettle",
+   "ενεργώ": "to act",
+   "εμπνέω": "to inspire",
+   "τυλίγω": "to wrap, roll",
+   "βυθίζω": "to sink",
+   "τρίβω": "to rub, grate",
+   "ταΐζω": "to feed",
+   "χαιρετάω": "to greet, say hello",
+   "σιγουρεύω": "to make sure of, secure",
+   "παρακαλώ": "to ask, beg (παρακαλώ: please)",
+   "σκοτώνω": "to kill",
+   "πετάω": "to throw (away); to fly",
+   "νοιάζομαι": "to care (about)",
+   "αναφέρω": "to mention, report",
+   "τραβάω": "to pull",
+   "παρατάω": "to give up, drop, leave",
+   "αναρωτιέμαι": "to wonder",
+   "προχωράω": "to go on, move forward",
+   "λαμβάνω": "to receive (formal)",
+   "δημιουργώ": "to create",
+   "αντιμετωπίζω": "to face, deal with",
+   "κανονίζω": "to arrange, settle",
+   "καλύπτω": "to cover",
+   "κατηγορώ": "to accuse, blame",
+   "χωρίζω": "to separate; to split up, divorce",
+   "καίω": "to burn",
+   "αγγίζω": "to touch",
+   "πετυχαίνω": "to succeed; to hit (a target); to run into (someone)",
+   "χαλάω": "to break, spoil",
+   "εκτιμώ": "to appreciate; to estimate",
+   "νικάω": "to win, beat",
+   "σχεδιάζω": "to plan, design; to draw",
+   "κολλάω": "to stick, glue; to get stuck",
+   "μπλέκω": "to get mixed up (in), get involved",
+   "μεταφέρω": "to carry, move, transfer",
+   "τρομάζω": "to get frightened; to frighten",
+   "ορκίζομαι": "to swear (an oath)",
+   "χαλαρώνω": "to relax; to loosen",
+   "πληγώνω": "to hurt, wound",
+   "πατάω": "to step on; to press (a button)",
+   "παλεύω": "to struggle, fight",
+   "εντοπίζω": "to locate, spot",
+   "αναγκάζω": "to force, make (someone do)",
+   "αρνούμαι": "to refuse, deny",
+   "λειτουργώ": "to work, function",
+   "κουνώ": "to move, shake",
+   "τρυπάω": "to make a hole in, pierce",
+   "παρακολουθώ": "to watch, follow; to attend",
+   "γεννάω": "to give birth (to)",
+   "αποκτώ": "to acquire, get",
+   "επικοινωνώ": "to communicate, get in touch",
+   "εμφανίζομαι": "to appear",
+   "αστειεύομαι": "to joke",
+   "συνειδητοποιώ": "to realise",
+   "θέτω": "to set, put (a question, a goal)",
+   "σβήνω": "to switch off, put out; to rub out",
+   "προειδοποιώ": "to warn",
+   "απαιτώ": "to demand, require",
+   "συνεργάζομαι": "to cooperate, work together",
+   "κρεμάω": "to hang",
+   "ονομάζομαι": "to be called, be named",
+   "απειλώ": "to threaten",
+   "θάβω": "to bury",
+   "ασχολούμαι": "to deal with, be busy with",
+   "βασίζω": "to base (βασίζομαι σε: to rely on)",
+   "μετακινώ": "to move, shift",
+   "τακτοποιώ": "to tidy, arrange",
+   "ονομάζω": "to name, call",
+   "εξακολουθώ": "to keep on, continue",
+   "ελευθερώνω": "to free, release",
+   "προέρχομαι": "to come from, originate",
+   "αποκαλύπτω": "to reveal, uncover",
+   "πνίγω": "to drown, choke",
+   "ξεφεύγω": "to get away, escape",
+   "αφαιρώ": "to remove, take away; to subtract",
+   "ντύνω": "to dress (someone)",
+   "γλιτώνω": "to escape, be saved; to save",
+   "εμποδίζω": "to prevent, hinder",
+   "τσακώνω": "to catch (in the act)",
+   "ανεβάζω": "to raise, take up; to upload",
+   "διώχνω": "to send away, chase away",
+   "ακουμπάω": "to touch; to lean (on)",
+   "καταθέτω": "to deposit, submit; to testify",
+   "απασχολώ": "to occupy, concern; to employ",
+   "αποτελώ": "to make up, constitute",
+   "μαλώνω": "to argue, quarrel; to tell off",
+   "κινδυνεύω": "to be in danger",
+   "ξεπερνάω": "to get over, overcome; to exceed",
+   "ικετεύω": "to beg, plead",
+   "ανατινάζω": "to blow up",
+   "καταδικάζω": "to sentence, condemn",
+   "ξεγελάω": "to fool, trick",
+   "φυλάω": "to keep, guard",
+   "παγιδεύω": "to trap",
+   "προσθέτω": "to add",
+   "ενεργοποιώ": "to activate, switch on",
+   "τραυματίζω": "to wound, injure",
+   "καρφώνω": "to nail; to stab; to grass on",
+   "εγκρίνω": "to approve",
+   "μειώνω": "to reduce",
+   "θεραπεύω": "to cure, heal",
+   "στοιχηματίζω": "to bet",
+   "καταγράφω": "to record, register",
+   "ανακατεύω": "to mix, stir",
+   "ολοκληρώνω": "to complete, finish",
+   "προσγειώνω": "to land (a plane)",
+   "ενοικιάζω": "to rent, let (formal)",
+   "παρέχω": "to provide",
+   "αγωνίζομαι": "to struggle, compete",
+   "ανακοινώνω": "to announce",
+   "θαυμάζω": "to admire",
+   "αμφισβητώ": "to question, dispute",
+   "αγκαλιάζω": "to hug, embrace",
+   "τσιμπάω": "to pinch, sting, bite",
+   "ξεχωρίζω": "to tell apart; to stand out",
+   "διασχίζω": "to cross",
+   "παραδίδω": "to hand over, deliver",
+   "εκπαιδεύω": "to train, educate",
+   "ακούγομαι": "to be heard; to sound",
+   "βελτιώνω": "to improve",
+   "χειροτερεύω": "to get worse, worsen",
+   "αποκλείω": "to rule out, exclude",
+   "τσακίζω": "to smash, break",
+   "περιορίζω": "to limit, restrict",
+   "πραγματοποιώ": "to carry out, make happen",
+   "περιλαμβάνω": "to include",
+   "ησυχάζω": "to calm down, quieten down",
+   "υπακούω": "to obey",
+   "αποτρέπω": "to prevent, avert",
+   "εκθέτω": "to exhibit; to expose",
+   "απελευθερώνω": "to free, liberate",
+   "διαρκώ": "to last",
+   "αποδεικνύομαι": "to turn out, prove (to be)",
+   "απέχω": "to be (far) from; to abstain",
+   "ξεπληρώνω": "to pay back",
+   "ξεσπάω": "to break out; to burst (into tears, laughter)",
+   "συμβουλεύω": "to advise",
+   "ρουφάω": "to suck, sip",
+   "αποσπώ": "to detach, extract; to distract",
+   "απατώ": "to cheat (on), deceive",
+   "εξασφαλίζω": "to secure, ensure",
+   "δυσκολεύω": "to make difficult",
+   "βουτάω": "to dive, dip; to grab",
+   "παρεξηγώ": "to misunderstand, take offence",
+   "συμπληρώνω": "to fill in, complete",
+   "ικανοποιώ": "to satisfy",
+   "ποντάρω": "to bet",
+   "φλερτάρω": "to flirt",
+   "χρεώνω": "to charge",
+   "απλώνω": "to spread; to hang out (washing)",
+   "ψήνω": "to roast, bake, grill",
+   "διστάζω": "to hesitate",
+   "βαράω": "to hit, bang",
+   "κατασκευάζω": "to build, make",
+   "διακινδυνεύω": "to risk",
+   "εκνευρίζω": "to annoy, irritate",
+   "μετανιώνω": "to regret; to change one's mind",
+   "χαμηλώνω": "to lower, turn down",
+   "μασάω": "to chew",
+   "σχηματίζω": "to form; to dial (a number)",
+   "σκουπίζω": "to sweep, wipe, dry",
+   "προσαρμόζω": "to adapt, adjust",
+   "εξασκώ": "to practise, train",
+   "δημοσιεύω": "to publish",
+   "αντιγράφω": "to copy",
+   "μεταμορφώνω": "to transform",
+   "εξαντλώ": "to exhaust, use up",
+   "ενώνω": "to join, unite",
+   "συνέρχομαι": "to recover, come round",
+   "γίνομαι": "to become; to happen (τι έγινε; what happened?)",
+   "γνωρίζω": "to know; to meet, get to know",
+   "χάνω": "to lose; to miss",
+   "φτάνω": "to arrive, reach; to be enough (φτάνει: that's enough)",
+   "πέφτω": "to fall",
+   "κλείνω": "to close, shut; to book",
+   "ζεσταίνομαι": "to feel hot; to warm up",
+   "μετατρέπω": "to convert, turn into",
+   "υποψιάζομαι": "to suspect",
+   "χαίρομαι": "to be glad, be happy",
+   "υπόσχομαι": "to promise",
+   "κοστίζω": "to cost",
+   "ζω": "to live, be alive"
+  },
+  "cls": {
+   "χιονίζω": {
+    "cls": "A",
+    "why": "impersonal, but conjugated as an A verb"
+   },
+   "συμβαίνει": {
+    "cls": "A",
+    "why": "impersonal, conjugated as an A verb (συμβαίνω)"
+   },
+   "πρέπει": {
+    "cls": "A",
+    "why": "impersonal, conjugated as an A verb"
+   },
+   "πρόκειται": {
+    "cls": "dep-ομαι",
+    "why": "impersonal medio-passive form"
+   }
+  },
+  "null": [
+   {
+    "why": "medio-passive verbs have no -οντας gerund",
+    "cells": [
+     "ger"
+    ],
+    "when": {
+     "dpn": true
+    }
+   },
+   {
+    "why": "B2 verbs (-ώ, -είς) and medio-passive verbs have no continuous imperative in the singular; the plural is the present form",
+    "cells": [
+     "impC.0"
+    ],
+    "when": {
+     "cls": [
+      "B2"
+     ],
+     "dpn": true
+    }
+   },
+   {
+    "why": "no continuous imperative singular in use",
+    "cells": [
+     "impC.0"
+    ],
+    "verbs": [
+     "ανήκω",
+     "ανακτώ",
+     "αντιδρώ",
+     "αποσπώ",
+     "αποφοιτώ",
+     "δρω",
+     "ζω",
+     "παρέχω",
+     "συμμετέχω",
+     "τρέμω",
+     "υπάρχω",
+     "φταίω"
+    ]
+   },
+   {
+    "why": "no simple imperative singular in use; να with the dependent serves (να βρεθείς)",
+    "cells": [
+     "impS.0"
+    ],
+    "verbs": [
+     "ακούγομαι",
+     "αστειεύομαι",
+     "βαριέμαι",
+     "βρίσκομαι",
+     "διαπραγματεύομαι",
+     "εμπιστεύομαι",
+     "ερωτεύομαι",
+     "ζεσταίνομαι",
+     "λέγομαι",
+     "ντρέπομαι",
+     "ονειρεύομαι",
+     "παρέχω",
+     "προέρχομαι",
+     "σιχαίνομαι",
+     "συμμετέχω",
+     "τρελαίνομαι",
+     "υπάρχω",
+     "υποπτεύομαι",
+     "φέρομαι",
+     "φαίνομαι",
+     "χαίρομαι"
+    ]
+   },
+   {
+    "why": "no medio-passive imperative singular in use (the table gives only the plural)",
+    "cells": [
+     "mp.imp.0"
+    ],
+    "verbs": [
+     "ακούω",
+     "αναβάλλω",
+     "ανακρίνω",
+     "ανεβάζω",
+     "αποφεύγω",
+     "βλέπω",
+     "βρίσκω",
+     "επαναλαμβάνω",
+     "επιτυγχάνω",
+     "ζεσταίνω",
+     "καταφέρνω",
+     "κρίνω",
+     "λέω",
+     "λαμβάνω",
+     "μεταφέρω",
+     "πίνω",
+     "παρέχω",
+     "παραγγέλλω",
+     "παραγγέλνω",
+     "περιλαμβάνω",
+     "προτείνω",
+     "στέλνω",
+     "τρελαίνω",
+     "τρώω",
+     "υποφέρω",
+     "φέρω"
+    ]
+   },
+   {
+    "why": "no -μένος participle: neither Wiktionary gives one (intransitive, or not in use)",
+    "cells": [
+     "ppp"
+    ],
+    "verbs": [
+     "έρχομαι",
+     "έχω",
+     "αγωνίζομαι",
+     "αιμορραγώ",
+     "αισθάνομαι",
+     "αμφιβάλλω",
+     "ανέχομαι",
+     "ανήκω",
+     "αναπνέω",
+     "αναφέρομαι",
+     "αναφέρω",
+     "ανησυχώ",
+     "αντέχω",
+     "ανταποκρίνομαι",
+     "αντιδρώ",
+     "αντιστέκομαι",
+     "ανυπομονώ",
+     "αξίζω",
+     "απέχω",
+     "αποδέχομαι",
+     "αποκαλώ",
+     "απομένω",
+     "απορρίπτω",
+     "αποτελώ",
+     "αποτρέπω",
+     "αποφεύγω",
+     "αποφοιτώ",
+     "αρέσω",
+     "αργώ",
+     "αρχίζω",
+     "αστειεύομαι",
+     "ασχολούμαι",
+     "αυτοκτονώ",
+     "βαριέμαι",
+     "βρίσκομαι",
+     "βρίσκω",
+     "γλιστράω",
+     "γνωρίζομαι",
+     "γουστάρω",
+     "δέχομαι",
+     "διαρκώ",
+     "διαφέρω",
+     "διαφωνώ",
+     "διαχειρίζομαι",
+     "διστάζω",
+     "δραπετεύω",
+     "δρω",
+     "είμαι",
+     "εισβάλλω",
+     "ελπίζω",
+     "εμπιστεύομαι",
+     "ενδιαφέρομαι",
+     "ενδιαφέρω",
+     "εξακολουθώ",
+     "επαναφέρω",
+     "επιζώ",
+     "επιθυμώ",
+     "επικοινωνώ",
+     "επιμένω",
+     "επισκέπτομαι",
+     "επιστρέφω",
+     "επιτρέπω",
+     "εργάζομαι",
+     "εύχομαι",
+     "ζω",
+     "ηρεμώ",
+     "ησυχάζω",
+     "θέτω",
+     "θυμάμαι",
+     "θυμίζω",
+     "ικετεύω",
+     "ισχύω",
+     "καλωσορίζω",
+     "καταλήγω",
+     "καταλαβαίνω",
+     "καταρρέω",
+     "κατασκοπεύω",
+     "καταφέρνω",
+     "κινδυνεύω",
+     "κινώ",
+     "κοροϊδεύω",
+     "κοστίζω",
+     "λάμπω",
+     "λείπω",
+     "λυπάμαι",
+     "μένω",
+     "μασάω",
+     "μετακομίζω",
+     "μετατρέπω",
+     "μηνύω",
+     "μοιάζω",
+     "μπορώ",
+     "νιώθω",
+     "ντρέπομαι",
+     "ξέρω",
+     "ξεφεύγω",
+     "παρέχω",
+     "παραμένω",
+     "περιλαμβάνω",
+     "περιμένω",
+     "πηγαίνω",
+     "πιστεύω",
+     "πλησιάζω",
+     "προέρχομαι",
+     "προβλέπω",
+     "προκαλώ",
+     "προλαβαίνω",
+     "προσεύχομαι",
+     "προτιμάω",
+     "ρισκάρω",
+     "σέβομαι",
+     "σκέφτομαι",
+     "σκοπεύω",
+     "σοβαρολογώ",
+     "στέκομαι",
+     "στέφω",
+     "στοιχηματίζω",
+     "συλλέγω",
+     "συμμετέχω",
+     "συμπεριφέρομαι",
+     "συνέρχομαι",
+     "συνεργάζομαι",
+     "συνεχίζω",
+     "σωπαίνω",
+     "τρέμω",
+     "τρέχω",
+     "υπάρχω",
+     "υπακούω",
+     "υπενθυμίζω",
+     "υπερασπίζω",
+     "υπερβάλλω",
+     "υποπτεύομαι",
+     "υποχωρώ",
+     "φαίνομαι",
+     "φεύγω",
+     "φλερτάρω",
+     "φταίω",
+     "φωνάζω",
+     "χαίρομαι",
+     "χαιρετάω",
+     "χαμογελάω",
+     "χειρίζομαι",
+     "χειροτερεύω",
+     "χορεύω",
+     "χρειάζομαι",
+     "χρωστάω",
+     "χωράω"
+    ]
+   }
+  ],
+  "like": {
+   "λυπάμαι": {
+    "model": "θυμάμαι",
+    "map": [
+     [
+      "θυμ",
+      "λυπ"
+     ]
+    ],
+    "deponent": true,
+    "why": "no table on the page; conjugates exactly like θυμάμαι (λυπήθηκα, λυπηθώ, λυπήσου)"
+   },
+   "μεγαλώνω": {
+    "model": "ξαπλώνω",
+    "map": [
+     [
+      "ξαπλ",
+      "μεγαλ"
+     ]
+    ],
+    "noMp": true,
+    "why": "no table; a regular -ώνω verb (μεγάλωσα, μεγαλωμένος)"
+   },
+   "σιδερώνω": {
+    "model": "ξαπλώνω",
+    "map": [
+     [
+      "ξαπλ",
+      "σιδερ"
+     ]
+    ],
+    "why": "no table; a regular -ώνω verb (σιδέρωσα, σιδερώθηκα, σιδερωμένος)"
+   },
+   "μετανιώνω": {
+    "model": "ξαπλώνω",
+    "map": [
+     [
+      "ξαπλ",
+      "μετανι"
+     ]
+    ],
+    "noMp": true,
+    "why": "no table; a regular -ώνω verb (μετάνιωσα)"
+   },
+   "ξεπερνάω": {
+    "model": "περνάω",
+    "map": [
+     [
+      "περ",
+      "ξεπερ"
+     ]
+    ],
+    "why": "page without a table; περνάω with the prefix ξε- (ξεπέρασα)"
+   },
+   "ξεφεύγω": {
+    "model": "φεύγω",
+    "map": [
+     [
+      "εφευγ",
+      "ξεφευγ"
+     ],
+     [
+      "εφυγ",
+      "ξεφυγ"
+     ],
+     [
+      "φευγ",
+      "ξεφευγ"
+     ],
+     [
+      "φυγ",
+      "ξεφυγ"
+     ]
+    ],
+    "noMp": true,
+    "why": "no table; φεύγω with the prefix ξε-, the augment drops (ξέφυγα, ξεφύγαμε)"
+   },
+   "λειτουργώ": {
+    "model": "θεωρώ",
+    "map": [
+     [
+      "θεωρ",
+      "λειτουργ"
+     ]
+    ],
+    "noMp": true,
+    "why": "no table; a -ώ/-είς verb like θεωρώ (λειτούργησα)"
+   }
+  },
+  "imperfectiveOnly": {
+   "είμαι": "no perfective aspect: θα είμαι, να είμαι; the past is ήμουν (imperfect), there is no aorist or aorist infinitive",
+   "έχω": "no perfective aspect: θα έχω; the past is είχα; no aorist infinitive",
+   "ξέρω": "no perfective aspect: θα ξέρω; the past is ήξερα",
+   "αξίζω": "no perfective aspect: θα and να take the present (θα έχω), there is no aorist or aorist infinitive",
+   "ανήκω": "no perfective aspect: θα and να take the present (θα έχω), there is no aorist or aorist infinitive",
+   "χρωστάω": "no perfective aspect: θα and να take the present (θα έχω), there is no aorist or aorist infinitive",
+   "ανυπομονώ": "no perfective aspect: θα and να take the present (θα έχω), there is no aorist or aorist infinitive",
+   "σοβαρολογώ": "no perfective aspect: θα and να take the present (θα έχω), there is no aorist or aorist infinitive",
+   "τρέμω": "no perfective aspect: θα and να take the present (θα έχω), there is no aorist or aorist infinitive",
+   "απέχω": "no perfective aspect: θα and να take the present (θα έχω), there is no aorist or aorist infinitive"
+  },
+  "deponent": {
+   "νοιάζομαι": "the page heads the impersonal active (νοιάζει, it matters) and lists νοιάζομαι as its passive; the course verb is νοιάζομαι (to care)",
+   "υποψιάζομαι": "the page heads the active υποψιάζω, which is not in use; the course verb is the deponent"
+  },
+  "noMp": {
+   "σταματάω": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "παθαίνω": "intransitive in use; the table's passive is empty apart from a few cells",
+   "καταπίνω": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "εκτιμώ": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "τολμάω": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "θέτω": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "καταθέτω": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "προσθέτω": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "τιμάω": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "εκθέτω": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "αποσπώ": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "ανακτώ": "the medio-passive is learned or rare and the table has only part of it; not taught",
+   "καταλαβαίνω": "the medio-passive exists only in the plural (καταλαβαινόμαστε, we understand each other); not taught",
+   "εμπλέκω": "the medio-passive aorist in the table is Katharevousa (ενεπλάκην)",
+   "σημαίνω": "the medio-passive (σημάνθηκα) is learned and not taught"
+  },
+  "keepLth": {
+   "προέρχομαι": "learned compound: προήλθα, προέλθω are the standard forms (the ρθ forms are colloquial)",
+   "συνέρχομαι": "learned compound: συνήλθα, συνέλθω are the standard forms"
+  },
+  "band": {
+   "_doc": "band a verb's subtitle rank misplaces: crime-drama verbs out of A1 and A2, everyday textbook verbs in (second reading, 16 Dec)",
+   "σκοτώνω": "B1",
+   "κλέβω": "B1",
+   "σώζω": "B1",
+   "ρίχνω": "A2",
+   "πιάνω": "A2",
+   "καταφέρνω": "B1",
+   "πέφτω": "A2",
+   "πειράζω": "A2",
+   "συγχωρώ": "A2",
+   "νοιάζομαι": "B1",
+   "πετάω": "A2",
+   "υπόσχομαι": "B1",
+   "ελέγχω": "B1",
+   "καλώ": "A2",
+   "σηκώνω": "A2",
+   "χτυπάω": "A2",
+   "εννοώ": "A2",
+   "σημαίνω": "A2",
+   "χρειάζομαι": "A1",
+   "σπουδάζω": "A1",
+   "φτάνω": "A1",
+   "αρχίζω": "A1",
+   "τελειώνω": "A1",
+   "χρησιμοποιώ": "A2",
+   "προσέχω": "A2",
+   "κερδίζω": "A2",
+   "μοιάζω": "A2",
+   "λείπω": "A2",
+   "αισθάνομαι": "A2",
+   "αποφασίζω": "A2",
+   "συμφωνώ": "A2",
+   "εξηγώ": "A2",
+   "φιλάω": "A2",
+   "φαίνομαι": "A2",
+   "συνεχίζω": "A2",
+   "μισώ": "A2",
+   "εύχομαι": "A2",
+   "διδάσκω": "A2",
+   "επισκέπτομαι": "A2",
+   "καπνίζω": "A2",
+   "ξαπλώνω": "A2",
+   "σβήνω": "A2",
+   "ανάβω": "A2",
+   "μεταφράζω": "A2",
+   "χαμογελάω": "A2",
+   "ξοδεύω": "A2",
+   "νοικιάζω": "A2",
+   "ξεκουράζομαι": "A2",
+   "σερβίρω": "B1",
+   "παρκάρω": "B1",
+   "βιάζω": "B2",
+   "πολεμάω": "B1",
+   "ορκίζομαι": "B1",
+   "εντοπίζω": "B2",
+   "αναγκάζω": "B1",
+   "τρελαίνω": "B1",
+   "εγκαταλείπω": "B1",
+   "χειρίζομαι": "B1",
+   "τρυπάω": "B1",
+   "εξαφανίζω": "B1",
+   "κατηγορώ": "B1",
+   "αποδεικνύω": "B1",
+   "παρατάω": "B1",
+   "αποκαλώ": "B1",
+   "μπλέκω": "B1",
+   "κυνηγάω": "B1",
+   "λαμβάνω": "B1",
+   "πληγώνω": "B1",
+   "παλεύω": "B1",
+   "αντιμετωπίζω": "B1",
+   "προκαλώ": "B1",
+   "συνειδητοποιώ": "B1",
+   "απολύω": "B1",
+   "αποκτώ": "B1",
+   "εκτιμώ": "B1",
+   "συμβαίνει": "A2",
+   "κοστίζω": "A1"
+  }
+ },
+ "nouns": {
+  "_doc": "tables: whole hand tables (sg and pl rows are [nom acc gen voc]); set: cell fixes ('pl.2': form or [form, alt...]); null: cells that do not exist, with the reason.",
+  "tables": {
+   "Ιανουάριος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Ιανουάριος",
+      "Ιανουάριο",
+      "Ιανουαρίου",
+      "Ιανουάριε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "January"
+   },
+   "Φεβρουάριος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Φεβρουάριος",
+      "Φεβρουάριο",
+      "Φεβρουαρίου",
+      "Φεβρουάριε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "February"
+   },
+   "Μάρτιος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Μάρτιος",
+      "Μάρτιο",
+      "Μαρτίου",
+      "Μάρτιε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "March"
+   },
+   "Απρίλιος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Απρίλιος",
+      "Απρίλιο",
+      "Απριλίου",
+      "Απρίλιε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "April"
+   },
+   "Μάιος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Μάιος",
+      "Μάιο",
+      "Μαΐου",
+      "Μάιε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "May"
+   },
+   "Ιούνιος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Ιούνιος",
+      "Ιούνιο",
+      "Ιουνίου",
+      "Ιούνιε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "June"
+   },
+   "Ιούλιος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Ιούλιος",
+      "Ιούλιο",
+      "Ιουλίου",
+      "Ιούλιε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "July"
+   },
+   "Αύγουστος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Αύγουστος",
+      "Αύγουστο",
+      "Αυγούστου",
+      "Αύγουστε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "August"
+   },
+   "Σεπτέμβριος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Σεπτέμβριος",
+      "Σεπτέμβριο",
+      "Σεπτεμβρίου",
+      "Σεπτέμβριε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "September"
+   },
+   "Οκτώβριος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Οκτώβριος",
+      "Οκτώβριο",
+      "Οκτωβρίου",
+      "Οκτώβριε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "October"
+   },
+   "Νοέμβριος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Νοέμβριος",
+      "Νοέμβριο",
+      "Νοεμβρίου",
+      "Νοέμβριε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "November"
+   },
+   "Δεκέμβριος": {
+    "why": "month names are proper nouns in kaikki (not extracted); masculine -ος, the genitive takes the stress on the penult",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Δεκέμβριος",
+      "Δεκέμβριο",
+      "Δεκεμβρίου",
+      "Δεκέμβριε"
+     ],
+     "pl": null,
+     "so": 1
+    },
+    "en": "December"
+   },
+   "μέρα": {
+    "why": "the spoken form of ημέρα, which has the page; μέρα is the everyday word",
+    "en": "day",
+    "table": {
+     "g": "f",
+     "sg": [
+      "μέρα",
+      "μέρα",
+      "μέρας",
+      "μέρα"
+     ],
+     "pl": [
+      "μέρες",
+      "μέρες",
+      "μερών",
+      "μέρες"
+     ]
+    }
+   },
+   "αυγό": {
+    "why": "the common spelling of αβγό (Triantafyllidis spells αβγό); the page is under αβγό",
+    "en": "egg",
+    "table": {
+     "g": "n",
+     "sg": [
+      "αυγό",
+      "αυγό",
+      "αυγού",
+      "αυγό"
+     ],
+     "pl": [
+      "αυγά",
+      "αυγά",
+      "αυγών",
+      "αυγά"
+     ],
+     "alt": {
+      "sg.0": [
+       "αβγό"
+      ]
+     }
+    }
+   },
+   "Ελλάδα": {
+    "why": "proper noun, not extracted from kaikki; needed from the first lesson",
+    "en": "Greece",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Ελλάδα",
+      "Ελλάδα",
+      "Ελλάδας",
+      "Ελλάδα"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "Αθήνα": {
+    "why": "proper noun, not extracted from kaikki; needed from the first lesson",
+    "en": "Athens",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Αθήνα",
+      "Αθήνα",
+      "Αθήνας",
+      "Αθήνα"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "διακοπές": {
+    "why": "plural-only noun (holidays); kaikki lists it only as a form of διακοπή",
+    "en": "holidays, vacation",
+    "table": {
+     "g": "f",
+     "sg": null,
+     "pl": [
+      "διακοπές",
+      "διακοπές",
+      "διακοπών",
+      "διακοπές"
+     ],
+     "po": 1
+    }
+   },
+   "γυαλιά": {
+    "why": "plural-only noun (glasses); the kaikki page has no table",
+    "en": "glasses (spectacles)",
+    "table": {
+     "g": "n",
+     "sg": null,
+     "pl": [
+      "γυαλιά",
+      "γυαλιά",
+      "γυαλιών",
+      "γυαλιά"
+     ],
+     "po": 1
+    }
+   },
+   "Κρήτη": {
+    "why": "proper noun, not extracted from kaikki; needed for the grammar banks (σε, από with a place) and early lessons",
+    "en": "Crete",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Κρήτη",
+      "Κρήτη",
+      "Κρήτης",
+      "Κρήτη"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "Κύπρος": {
+    "why": "proper noun, not extracted from kaikki; needed for the grammar banks (σε, από with a place) and early lessons",
+    "en": "Cyprus",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Κύπρος",
+      "Κύπρο",
+      "Κύπρου",
+      "Κύπρε"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "Αγγλία": {
+    "why": "proper noun, not extracted from kaikki; needed for the grammar banks (σε, από with a place) and early lessons",
+    "en": "England",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Αγγλία",
+      "Αγγλία",
+      "Αγγλίας",
+      "Αγγλία"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "Γαλλία": {
+    "why": "proper noun, not extracted from kaikki; needed for the grammar banks (σε, από with a place) and early lessons",
+    "en": "France",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Γαλλία",
+      "Γαλλία",
+      "Γαλλίας",
+      "Γαλλία"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "Ιταλία": {
+    "why": "proper noun, not extracted from kaikki; needed for the grammar banks (σε, από with a place) and early lessons",
+    "en": "Italy",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Ιταλία",
+      "Ιταλία",
+      "Ιταλίας",
+      "Ιταλία"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "Γερμανία": {
+    "why": "proper noun, not extracted from kaikki; needed for the grammar banks (σε, από with a place) and early lessons",
+    "en": "Germany",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Γερμανία",
+      "Γερμανία",
+      "Γερμανίας",
+      "Γερμανία"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "Θεσσαλονίκη": {
+    "why": "proper noun, not extracted from kaikki; needed for the grammar banks (σε, από with a place) and early lessons",
+    "en": "Thessaloniki",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Θεσσαλονίκη",
+      "Θεσσαλονίκη",
+      "Θεσσαλονίκης",
+      "Θεσσαλονίκη"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "Πειραιάς": {
+    "why": "proper noun, not extracted from kaikki; needed for the grammar banks (σε, από with a place) and early lessons",
+    "en": "Piraeus",
+    "table": {
+     "g": "m",
+     "sg": [
+      "Πειραιάς",
+      "Πειραιά",
+      "Πειραιά",
+      "Πειραιά"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "Πάτρα": {
+    "why": "proper noun, not extracted from kaikki; needed for the grammar banks (σε, από with a place) and early lessons",
+    "en": "Patras",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Πάτρα",
+      "Πάτρα",
+      "Πάτρας",
+      "Πάτρα"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   },
+   "πορτοκαλάδα": {
+    "why": "everyday drink word missing from the extract; needed for ordering in a café",
+    "en": "orangeade, orange juice",
+    "table": {
+     "g": "f",
+     "sg": [
+      "πορτοκαλάδα",
+      "πορτοκαλάδα",
+      "πορτοκαλάδας",
+      "πορτοκαλάδα"
+     ],
+     "pl": [
+      "πορτοκαλάδες",
+      "πορτοκαλάδες",
+      "πορτοκαλάδων",
+      "πορτοκαλάδες"
+     ]
+    }
+   },
+   "λαϊκή": {
+    "why": "the street market (η λαϊκή αγορά), a nominalised adjective kaikki gives only as the adjective",
+    "en": "street market",
+    "table": {
+     "g": "f",
+     "sg": [
+      "λαϊκή",
+      "λαϊκή",
+      "λαϊκής",
+      "λαϊκή"
+     ],
+     "pl": [
+      "λαϊκές",
+      "λαϊκές",
+      "λαϊκών",
+      "λαϊκές"
+     ]
+    }
+   },
+   "Ευρώπη": {
+    "why": "proper noun, not extracted from kaikki; needed for the grammar banks",
+    "en": "Europe",
+    "table": {
+     "g": "f",
+     "sg": [
+      "Ευρώπη",
+      "Ευρώπη",
+      "Ευρώπης",
+      "Ευρώπη"
+     ],
+     "pl": null,
+     "so": 1
+    }
+   }
+  },
+  "set": {
+   "μεσάνυχτα": {
+    "why": "plural-only noun; the genitive is missing from the page",
+    "cells": {
+     "pl.2": "μεσανύχτων"
+    }
+   },
+   "λόγια": {
+    "why": "plural noun (words, talk); the genitive is shared with λόγος",
+    "cells": {
+     "pl.2": "λόγων"
+    }
+   },
+   "υπότιτλος": {
+    "why": "a learned noun in -ος stressed on the antepenult moves the stress in the genitive plural (υποτίτλων); the page gives the colloquial υπότιτλων",
+    "cells": {
+     "pl.2": [
+      "υποτίτλων",
+      "υπότιτλων"
+     ]
+    }
+   },
+   "ξάδερφος": {
+    "why": "genitive plural moves the stress (ξαδέρφων), as the feminine ξαδέρφη; the genitive singular and accusative plural move the stress too (ξαδέρφου, ξαδέρφους), the colloquial ξάδερφου accepted",
+    "cells": {
+     "pl.2": [
+      "ξαδέρφων",
+      "ξάδερφων"
+     ],
+     "sg.2": [
+      "ξαδέρφου",
+      "ξάδερφου"
+     ],
+     "pl.1": [
+      "ξαδέρφους",
+      "ξάδερφους"
+     ]
+    }
+   },
+   "πίθηκος": {
+    "why": "learned noun: stress moves in the genitive plural (πιθήκων)",
+    "cells": {
+     "pl.2": "πιθήκων"
+    }
+   },
+   "επίδεσμος": {
+    "why": "learned noun: stress moves in the genitive plural (επιδέσμων)",
+    "cells": {
+     "pl.2": "επιδέσμων"
+    }
+   },
+   "σκίουρος": {
+    "why": "stress moves in the genitive plural (σκιούρων)",
+    "cells": {
+     "pl.2": "σκιούρων"
+    }
+   },
+   "δεινόσαυρος": {
+    "why": "learned noun: stress moves in the genitive plural (δεινοσαύρων)",
+    "cells": {
+     "pl.2": "δεινοσαύρων"
+    }
+   },
+   "λυκάνθρωπος": {
+    "why": "compound of άνθρωπος: genitive plural λυκανθρώπων like ανθρώπων",
+    "cells": {
+     "pl.2": "λυκανθρώπων"
+    }
+   },
+   "δήμαρχος": {
+    "why": "learned masculine in -ος stressed on the antepenult: the genitive plural moves the stress to the penult; the page's form is kept as an alternative",
+    "cells": {
+     "pl.2": [
+      "δημάρχων"
+     ]
+    }
+   },
+   "συνάδελφος": {
+    "why": "learned masculine in -ος stressed on the antepenult: the genitive plural moves the stress to the penult; the page's form is kept as an alternative",
+    "cells": {
+     "pl.2": [
+      "συναδέλφων"
+     ]
+    }
+   },
+   "έμπορος": {
+    "why": "learned masculine in -ος stressed on the antepenult: the genitive plural moves the stress to the penult; the page's form is kept as an alternative",
+    "cells": {
+     "pl.2": [
+      "εμπόρων"
+     ]
+    }
+   },
+   "ψυχίατρος": {
+    "why": "learned masculine in -ος stressed on the antepenult: the genitive plural moves the stress to the penult; the page's form is kept as an alternative",
+    "cells": {
+     "pl.2": [
+      "ψυχιάτρων"
+     ]
+    }
+   },
+   "σμήναρχος": {
+    "why": "learned masculine in -ος stressed on the antepenult: the genitive plural moves the stress to the penult; the page's form is kept as an alternative",
+    "cells": {
+     "pl.2": [
+      "σμηνάρχων"
+     ]
+    }
+   }
+  },
+  "adjTables": {},
+  "adjSet": {
+   "καλός": {
+    "why": "comparison is suppletive and missing from the table",
+    "cmp": "καλύτερος",
+    "sup": "άριστος"
+   },
+   "γλυκός": {
+    "why": "comparison missing from the table",
+    "cmp": "γλυκύτερος",
+    "sup": "γλυκύτατος"
+   },
+   "πολύς": {
+    "why": "the table repeats πολύ in the genitive; the (rare) genitive is πολλού",
+    "m": {
+     "sg": [
+      "πολύς",
+      "πολύ",
+      "πολλού",
+      "πολύ"
+     ],
+     "pl": [
+      "πολλοί",
+      "πολλούς",
+      "πολλών",
+      "πολλοί"
+     ]
+    },
+    "n": {
+     "sg": [
+      "πολύ",
+      "πολύ",
+      "πολλού",
+      "πολύ"
+     ],
+     "pl": [
+      "πολλά",
+      "πολλά",
+      "πολλών",
+      "πολλά"
+     ]
+    }
+   },
+   "βαρύς": {
+    "why": "the table gives the learned -είς / -εία / -έα forms; the spoken standard (Τριανταφυλλίδης) is βαριοί, βαριά, βαριές, the learned ones are accepted",
+    "m": {
+     "sg": [
+      "βαρύς",
+      "βαρύ",
+      "βαριού",
+      "βαρύ"
+     ],
+     "pl": [
+      "βαριοί",
+      "βαριούς",
+      "βαριών",
+      "βαριοί"
+     ]
+    },
+    "f": {
+     "sg": [
+      "βαριά",
+      "βαριά",
+      "βαριάς",
+      "βαριά"
+     ],
+     "pl": [
+      "βαριές",
+      "βαριές",
+      "βαριών",
+      "βαριές"
+     ]
+    },
+    "n": {
+     "sg": [
+      "βαρύ",
+      "βαρύ",
+      "βαριού",
+      "βαρύ"
+     ],
+     "pl": [
+      "βαριά",
+      "βαριά",
+      "βαριών",
+      "βαριά"
+     ]
+    },
+    "alt": {
+     "m.sg.2": [
+      "βαρέος"
+     ],
+     "m.pl.0": [
+      "βαρείς"
+     ],
+     "m.pl.1": [
+      "βαρείς"
+     ],
+     "m.pl.2": [
+      "βαρέων"
+     ],
+     "f.sg.0": [
+      "βαρεία"
+     ],
+     "f.sg.1": [
+      "βαρεία"
+     ],
+     "f.sg.2": [
+      "βαρείας"
+     ],
+     "n.sg.2": [
+      "βαρέος"
+     ],
+     "n.pl.0": [
+      "βαρέα"
+     ],
+     "n.pl.1": [
+      "βαρέα"
+     ]
+    }
+   },
+   "βρώμικος": {
+    "why": "the table's βρώμικια feminine is a misspelling; the feminine is βρώμικη",
+    "alt": null
+   },
+   "μικρός": {
+    "why": "the feminine μικρά (Μικρά Ασία) is learned and not taught as an alternative",
+    "alt": null
+   },
+   "παλιός": {
+    "why": "spoken comparative παλιότερος first (παλαιότερος is the written form)",
+    "cmp": "παλιότερος"
+   },
+   "κρύος": {
+    "why": "comparative missing from the table",
+    "cmp": "κρυότερος"
+   }
+  },
+  "null": [
+   {
+    "why": "singular-only noun (Wiktionary gives no plural, or tags it singular-only)",
+    "cells": [
+     "pl"
+    ],
+    "when": "so"
+   },
+   {
+    "why": "plural-only noun (τα λεφτά, τα μαλλιά)",
+    "cells": [
+     "sg"
+    ],
+    "when": "po"
+   },
+   {
+    "why": "no genitive plural in use: Greek avoids it (a periphrasis or the singular serves); Wiktionary gives none",
+    "cells": [
+     "pl.2"
+    ],
+    "words": [
+     "Δευτέρα",
+     "Πέμπτη",
+     "Τετάρτη",
+     "Τρίτη",
+     "αγένεια",
+     "ανάσα",
+     "αρκουδάκι",
+     "ατάκα",
+     "βάρκα",
+     "βιασύνη",
+     "βόλτα",
+     "βότκα",
+     "γαλοπούλα",
+     "γερουσία",
+     "γκόμενα",
+     "γλύκα",
+     "γουλί",
+     "δασκάλα",
+     "δόξα",
+     "εξωγήινη",
+     "επιφάνεια",
+     "ευγένεια",
+     "ζάχαρη",
+     "ζέστη",
+     "ζήλια",
+     "ζόρι",
+     "ηρεμία",
+     "θάρρος",
+     "θέα",
+     "κάμερα",
+     "καλοσύνη",
+     "καμπάνια",
+     "καραμπίνα",
+     "καριέρα",
+     "καροτσάκι",
+     "κοπέλα",
+     "κουβέντα",
+     "κουβεντούλα",
+     "κουκούλα",
+     "κούνια",
+     "κούπα",
+     "κούρσα",
+     "κόκα",
+     "κόλα",
+     "κόρα",
+     "κότα",
+     "μάγια",
+     "μάγκας",
+     "μάρκα",
+     "μέλι",
+     "μέντα",
+     "μίσος",
+     "μαφία",
+     "μοναξιά",
+     "μπάλα",
+     "μπάντα",
+     "μπογιά",
+     "μπούρδα",
+     "μόδα",
+     "ντομάτα",
+     "ντουζίνα",
+     "πάνα",
+     "πάπια",
+     "παιδάκι",
+     "παράνοια",
+     "πατατάκι",
+     "πείνα",
+     "πιάτσα",
+     "πρεμιέρα",
+     "πρόβα",
+     "ρουτίνα",
+     "ρούμι",
+     "σακούλα",
+     "σαμπάνια",
+     "στάχτη",
+     "συγγνώμη",
+     "συμπόνια",
+     "τζίνι",
+     "τούρτα",
+     "τρέλα",
+     "υγεία",
+     "φάρμα",
+     "φάρσα",
+     "φιλαράκι",
+     "φτώχια",
+     "χάλι",
+     "χάρη",
+     "χαζομάρα",
+     "ψεύτρα",
+     "ψυχραιμία",
+     "όπερα"
+    ]
+   },
+   {
+    "why": "no genitive in use: diminutives in -άκι, some nouns in -ι and loanwords lack it",
+    "cells": [
+     "sg.2",
+     "pl.2"
+    ],
+    "words": [
+     "αρκουδάκι",
+     "ζόρι",
+     "καροτσάκι",
+     "παιδάκι",
+     "πατατάκι",
+     "ρούμι",
+     "τζίνι",
+     "φιλαράκι",
+     "χάλι"
+    ]
+   },
+   {
+    "why": "the feminine of -ης -α -ικο adjectives has no genitive plural in use",
+    "cells": [
+     "f.pl.2"
+    ],
+    "words": [
+     "ζηλιάρης",
+     "μικρούλης",
+     "πεισματάρης"
+    ]
+   },
+   {
+    "why": "feminine nouns in -α and -η often have no genitive plural in use (κοπέλα, βόλτα, ζέστη): Greek avoids it; accepted for any such noun whose Wiktionary page gives none",
+    "cells": [
+     "pl.2"
+    ],
+    "whenNoun": {
+     "g": "f",
+     "end": "[αη]$"
+    }
+   }
+  ]
+ },
+ "words": {
+  "_doc": "exclude: never a headword; notNoun: a noun page that is really a form or a nominalised adjective; nounToo: a noun kept beside its adjective (το πρωινό, breakfast); intj: interjections taken as headwords; gloss: hand glosses ('word' or 'word|pos').",
+  "exclude": {
+   "σκατά": "vulgar or insult, not course material",
+   "γαμώτο": "vulgar or insult, not course material",
+   "μαλακία": "vulgar or insult, not course material",
+   "μαλάκας": "vulgar or insult, not course material",
+   "κώλος": "vulgar or insult, not course material",
+   "κάθαρμα": "vulgar or insult, not course material",
+   "πουτάνα": "vulgar or insult, not course material",
+   "καριόλης": "vulgar or insult, not course material",
+   "γαμημένος": "vulgar or insult, not course material",
+   "πούστης": "vulgar or insult, not course material",
+   "αρχίδι": "vulgar or insult, not course material",
+   "μουνί": "vulgar or insult, not course material",
+   "ψωλή": "vulgar or insult, not course material",
+   "καυλί": "vulgar or insult, not course material",
+   "σκύλα": "vulgar or insult, not course material",
+   "σκατό": "vulgar or insult, not course material",
+   "γαμιόλης": "vulgar or insult, not course material",
+   "μπάσταρδος": "vulgar or insult, not course material",
+   "καθίκι": "vulgar or insult, not course material",
+   "παλιοκαριόλης": "vulgar or insult, not course material",
+   "παλιάνθρωπος": "vulgar or insult, not course material",
+   "μαλακισμένος": "vulgar or insult, not course material",
+   "πουτανάκι": "vulgar or insult, not course material",
+   "χρόνιος": "rank artefact: the form χρόνια belongs to χρόνος",
+   "μωρός": "the freq form μωρό is the noun (baby); the adjective μωρός (silly) is rare",
+   "άλογος": "a misreading of άλογα (horses); the adjective (illogical) is not course material",
+   "μαλάκα": "vulgar",
+   "παρασκευή": "lower-case Παρασκευή in the subtitles; the noun (preparation) is not A2 material",
+   "μετρητός": "read from μετρητά (cash); the adjective is learned",
+   "ελεύθερο": "the noun (freestyle) is a nominalised adjective; ελεύθερος stands",
+   "πράμα": "colloquial spelling of πράγμα, which is the headword",
+   "αβγό": "spelling of αυγό, which is the headword (αβγό accepted, alt)"
+  },
+  "notNoun": {
+   "πάντα": "the adverb πάντα (always); the noun page is a rare word for side",
+   "κ.": "abbreviation",
+   "χρόνιος": "the freq form χρόνια is the plural of χρόνος",
+   "παρόλα": "part of the phrase παρόλα αυτά (nevertheless), not a noun",
+   "νεκρή": "nominalised adjective (νεκρός)",
+   "μωρός": "x"
+  },
+  "nounToo": {
+   "φίλος": "a noun in its own right beside the adjective",
+   "αστυνομικός": "a noun in its own right beside the adjective",
+   "πολιτικός": "a noun in its own right beside the adjective",
+   "μουσικός": "a noun in its own right beside the adjective",
+   "ειδικός": "a noun in its own right beside the adjective",
+   "ξένος": "a noun in its own right beside the adjective",
+   "πρωινό": "a noun in its own right beside the adjective",
+   "δεύτερο": "a noun in its own right beside the adjective",
+   "λεπτό": "a noun in its own right beside the adjective",
+   "ελληνικά": "a noun in its own right beside the adjective",
+   "αγγλικά": "a noun in its own right beside the adjective",
+   "γλυκό": "a noun in its own right beside the adjective",
+   "κρύο": "a noun in its own right beside the adjective",
+   "άγνωστος": "a noun in its own right beside the adjective",
+   "νέα": "a noun in its own right beside the adjective",
+   "εχθρός": "a noun in its own right beside the adjective",
+   "θείος": "a noun in its own right beside the adjective (second reading)",
+   "κύριος": "a noun in its own right beside the adjective (second reading)",
+   "μηχανικός": "a noun in its own right beside the adjective (second reading)"
+  },
+  "intj": [
+   "γεια",
+   "καλημέρα",
+   "καλησπέρα",
+   "καληνύχτα",
+   "μπράβο",
+   "αντίο",
+   "ορίστε",
+   "άντε",
+   "αχ",
+   "ωχ",
+   "ναι",
+   "χαίρετε",
+   "εμπρός",
+   "μακάρι",
+   "ουφ",
+   "ε",
+   "α",
+   "ω"
+  ],
+  "gloss": {
+   "έτσι": "like this, so",
+   "ποτέ": "never, ever",
+   "κυρία": "lady, Mrs, madam",
+   "κόσμος": "world; people",
+   "καλύτερος": "better",
+   "συγγνώμη": "sorry, excuse me",
+   "χέρι": "hand, arm",
+   "λόγος": "reason; speech, word",
+   "σίγουρος": "sure, certain",
+   "όπλο": "weapon, gun",
+   "δρόμος": "road, street",
+   "θέση": "seat, place, position",
+   "πόλη": "city, town",
+   "γιατρός": "doctor",
+   "διάβολος": "devil",
+   "σοβαρός": "serious",
+   "δίκιο": "right (έχω δίκιο: I'm right)",
+   "μάλιστα": "yes (formal); indeed",
+   "γλυκός": "sweet",
+   "ωραίος": "nice, beautiful",
+   "χρήμα": "money (τα χρήματα)",
+   "καθόλου": "at all; not at all",
+   "γραφείο": "office, desk",
+   "αμάξι": "car",
+   "υπόθεση": "case, matter",
+   "πόδι": "foot, leg",
+   "παιχνίδι": "game, toy",
+   "φωτογραφία": "photo, photograph",
+   "αρχή": "beginning, start",
+   "κοπέλα": "girl, young woman; girlfriend",
+   "γονέας": "parent",
+   "πλάκα": "slab; fun, joke (κάνω πλάκα: I'm joking)",
+   "πρόεδρος": "president",
+   "χάρη": "favour; grace",
+   "εταιρεία": "company, firm",
+   "κομμάτι": "piece",
+   "απόδοση": "performance; rendering (translation)",
+   "καφές": "coffee",
+   "πλευρό": "side; rib",
+   "μαύρος": "black",
+   "σειρά": "turn; row; series (TV)",
+   "ρούχο": "piece of clothing (τα ρούχα: clothes)",
+   "σύζυγος": "spouse, husband, wife",
+   "πουθενά": "nowhere, anywhere",
+   "εντελώς": "completely",
+   "παλιά": "in the old days",
+   "ζώο": "animal",
+   "χάλια": "terrible, a mess (είμαι χάλια: I feel awful)",
+   "κανόνας": "rule",
+   "ψυχή": "soul",
+   "σκηνή": "scene, stage; tent",
+   "άντε": "come on!, go on!",
+   "λογαριασμός": "bill; account",
+   "υπολογιστής": "computer",
+   "κρίμα": "a pity, a shame (τι κρίμα!)",
+   "βόλτα": "walk, stroll, ride (πάω βόλτα: I go for a walk)",
+   "κόλπος": "trick; gulf, bay",
+   "στρατηγός": "general",
+   "καλώς": "well (καλώς ήρθες: welcome)",
+   "πλέον": "any more, now; more",
+   "κάποτε": "once, at one time",
+   "καληνύχτα": "good night",
+   "καλημέρα": "good morning",
+   "ορίστε": "here you are; pardon?",
+   "ίδιος": "same; own",
+   "μόνος": "alone, only",
+   "μπάνιο": "bathroom; bath; swim",
+   "τάξη": "class, classroom; order",
+   "τύπος": "type; guy",
+   "τρόπος": "way, manner",
+   "καιρός": "weather; time",
+   "εποχή": "season, era",
+   "έρευνα": "research; search",
+   "ενέργεια": "energy; action",
+   "σήμα": "signal; logo",
+   "μάνα": "mum, mother",
+   "αναφορά": "report; reference",
+   "σημείο": "point, spot",
+   "τμήμα": "department, section",
+   "αποστολή": "mission; shipment",
+   "κουτί": "box",
+   "σκάφος": "vessel, boat",
+   "ματιά": "look, glance",
+   "πρόγραμμα": "programme, schedule",
+   "πρωινός": "morning (adjective)",
+   "συνέχεια": "all the time, constantly",
+   "τελευταία": "lately, recently",
+   "δεσποινίς": "Miss",
+   "αγώνας": "fight, struggle; match",
+   "κέντρο": "centre",
+   "ταινία": "film, movie",
+   "καθηγητής": "teacher (secondary school), professor",
+   "παρέα": "company, group of friends",
+   "επιμέλεια": "custody; diligence",
+   "ανάγκη": "need",
+   "απλά": "simply, just",
+   "πρόβλημα": "problem",
+   "στιγμή": "moment",
+   "μαμά": "mum",
+   "μπαμπάς": "dad",
+   "άνθρωπος": "person, human being",
+   "ημέρα": "day",
+   "ώρα": "hour; time",
+   "λεπτό": "minute",
+   "μέρος": "part; place",
+   "χρόνος": "time; year",
+   "νέο": "piece of news (τα νέα: the news)",
+   "γιος": "son",
+   "σχέση": "relationship",
+   "σημαντικός": "important",
+   "χαρά": "joy",
+   "ιστορία": "story; history",
+   "θέμα": "subject, issue, topic",
+   "ομάδα": "team, group",
+   "πόρτα": "door",
+   "αστυνομία": "police",
+   "δωμάτιο": "room",
+   "ευκαιρία": "opportunity, chance",
+   "ερώτηση": "question",
+   "είδος": "kind, sort",
+   "σχέδιο": "plan; drawing",
+   "μυαλό": "mind, brain",
+   "τελευταίος": "last",
+   "κατάσταση": "situation, condition",
+   "ηλίθιος": "stupid, idiot",
+   "τρελός": "crazy, mad",
+   "τέλος": "end",
+   "ψέμα": "lie (untruth)",
+   "υπέροχος": "wonderful",
+   "ζωντανός": "alive, living",
+   "βασικά": "basically",
+   "εμπρός": "forward; hello (on the phone)",
+   "πάλι": "again",
+   "φίλη": "friend (female)",
+   "γάμος": "wedding, marriage",
+   "τιμή": "price; honour",
+   "δώρο": "present, gift",
+   "ταξίδι": "trip, journey",
+   "πελάτης": "customer, client",
+   "αριθμός": "number",
+   "σκληρός": "hard, harsh",
+   "γεμάτος": "full",
+   "χώρος": "space, area",
+   "δείπνο": "dinner (formal)",
+   "μπάτσος": "cop (slang)",
+   "ναρκωτικό": "drug",
+   "χαζός": "silly, stupid",
+   "άκρη": "edge, end",
+   "αρχείο": "file, archive",
+   "φορτηγό": "lorry, truck",
+   "λόγια": "words, talk",
+   "σκοπός": "aim, purpose",
+   "πρόσωπο": "face; person",
+   "ποτό": "drink",
+   "φως": "light",
+   "περίπτωση": "case",
+   "τύχη": "luck, chance",
+   "αφεντικό": "boss",
+   "πληροφορία": "piece of information (οι πληροφορίες: information)",
+   "έλεγχος": "check, control",
+   "περιοχή": "area, region",
+   "συμφωνία": "agreement, deal",
+   "πτώμα": "corpse, body",
+   "άσχημα": "badly",
+   "σύντομα": "soon",
+   "μακριά": "far, far away",
+   "αμέσως": "immediately",
+   "χιλιάδα": "thousand",
+   "κύριος": "main, principal",
+   "γονείς": "parents",
+   "σφαίρα": "bullet; ball, sphere",
+   "νόμος": "law",
+   "γράμμα": "letter",
+   "κρεβάτι": "bed",
+   "δευτερόλεπτο": "second",
+   "περήφανος": "proud",
+   "ανοιχτός": "open",
+   "χορός": "dance, dancing",
+   "μάθημα": "lesson",
+   "μπράβο": "well done!",
+   "άγνωστος": "unknown; stranger",
+   "ελληνικά": "Greek (the language)",
+   "αγγλικά": "English (the language)",
+   "μωρό": "baby",
+   "κρύο": "cold (κάνει κρύο: it's cold)",
+   "γλυκό": "sweet, dessert",
+   "πρωινό": "breakfast; morning",
+   "δεύτερο": "second (of time)",
+   "πολύ": "very, a lot, much",
+   "εντάξει": "OK, all right",
+   "ακόμα": "still, yet; even",
+   "πράγμα": "thing",
+   "ίσως": "maybe, perhaps",
+   "φορά": "time (μια φορά: once)",
+   "δουλειά": "work, job",
+   "λίγο": "a little, a bit",
+   "θεός": "God, god",
+   "σωστά": "right, correctly",
+   "ωραία": "nice, great (ωραία!); nicely",
+   "κάτω": "down, below",
+   "κακός": "bad",
+   "λάθος": "mistake",
+   "φυσικά": "of course, naturally",
+   "κορίτσι": "girl",
+   "ιδέα": "idea",
+   "έτοιμος": "ready",
+   "σίγουρα": "certainly, surely",
+   "αρκετά": "enough, quite",
+   "μάλλον": "probably; rather",
+   "εκτός": "except, apart from; outside",
+   "δύσκολος": "difficult, hard",
+   "λεπτός": "thin, slim",
+   "πέρα": "over there, beyond",
+   "μπροστά": "in front, ahead",
+   "τηλέφωνο": "phone, telephone",
+   "δύναμη": "strength, power",
+   "αυτοκίνητο": "car",
+   "αργότερα": "later",
+   "φυλακή": "prison",
+   "ασφάλεια": "safety, security; insurance",
+   "αντίο": "goodbye",
+   "επιλογή": "choice",
+   "αργά": "slowly; late",
+   "λέξη": "word",
+   "σημασία": "meaning; importance",
+   "φαγητό": "food; meal",
+   "γη": "earth, ground",
+   "αστείος": "funny",
+   "περίεργος": "strange; curious",
+   "στοιχείο": "element; piece of evidence",
+   "νεκρός": "dead",
+   "αρκετός": "enough",
+   "αληθινός": "real, true",
+   "αρχηγός": "leader, boss",
+   "δυνατός": "strong; loud; possible",
+   "τελικά": "in the end, after all",
+   "έξυπνος": "clever",
+   "διαφορετικός": "different",
+   "πραγματικός": "real",
+   "παλιός": "old",
+   "κύριος|adj": "main, principal",
+   "κύριος|noun": "Mr; sir, gentleman",
+   "δικηγόρος": "lawyer",
+   "διάλογος": "dialogue",
+   "σύστημα": "system",
+   "απλός": "simple",
+   "σχετικά": "relatively; about (σχετικά με)",
+   "τέλειος": "perfect",
+   "ολόκληρος": "whole, entire",
+   "προσωπικός": "personal",
+   "κάπως": "somehow; somewhat",
+   "μουσικός|noun": "musician",
+   "υπόλοιπος": "remaining, the rest of",
+   "παράξενος": "strange, weird",
+   "γεγονός": "fact, event",
+   "νεαρός": "young; young man",
+   "άρα": "so, therefore",
+   "αέρας": "air; wind",
+   "υπηρεσία": "service",
+   "δικαίωμα": "right (to something)",
+   "φοβερός": "terrible; terrific",
+   "στόχος": "target, aim",
+   "κίνηση": "movement; traffic",
+   "μηχανή": "machine, engine; motorbike",
+   "γνώμη": "opinion",
+   "απόφαση": "decision",
+   "επίθεση": "attack",
+   "μικρός": "small, little; young",
+   "εναντίον": "against",
+   "ήσυχος": "quiet, calm",
+   "ψηλός": "tall, high",
+   "ύπνος": "sleep",
+   "ατύχημα": "accident",
+   "όντως": "indeed, really",
+   "κτίριο": "building",
+   "αστυνομικός|noun": "police officer",
+   "επαφή": "contact",
+   "αεροπλάνο": "plane, aeroplane",
+   "ανόητος": "foolish, silly",
+   "νόημα": "meaning, sense (δεν έχει νόημα: it makes no sense)",
+   "γιαγιά": "grandmother, grandma",
+   "κοινός": "common, shared",
+   "πόνος": "pain",
+   "υπεύθυνος": "responsible; person in charge",
+   "σκέψη": "thought",
+   "μέτρο": "metre; measure",
+   "τεράστιος": "huge",
+   "πρώην": "former, ex",
+   "παραπάνω": "more; above",
+   "έτος": "year (formal)",
+   "μαγαζί": "shop",
+   "μοναδικός": "unique, only",
+   "παππούς": "grandfather, grandad",
+   "νούμερο": "number; size",
+   "πιθανότητα": "chance, probability",
+   "τηλεόραση": "television, TV",
+   "επιχείρηση": "business, company; operation",
+   "εργασία": "work; assignment, homework",
+   "αλλαγή": "change",
+   "ευγενικός": "kind, polite",
+   "κατάλληλος": "suitable",
+   "ίχνος": "trace, track",
+   "κανονικός": "normal, regular",
+   "σύμφωνα": "according to (σύμφωνα με)",
+   "τσάντα": "bag, handbag",
+   "κινητός": "mobile, movable",
+   "εικόνα": "picture, image",
+   "πιθανός": "possible, likely",
+   "γρήγορος": "quick, fast",
+   "διαμέρισμα": "flat, apartment",
+   "κυβερνήτης": "governor; captain (of a ship or plane)",
+   "δις": "twice; billion",
+   "δεξιά": "right, on the right",
+   "κλήση": "call; ticket (fine)",
+   "έργο": "work; film, play",
+   "εντολή": "order, command",
+   "πολιτικός|noun": "politician",
+   "δυνατά": "loudly; hard",
+   "βλάκας": "idiot, fool",
+   "δολοφονία": "murder",
+   "διαταγή": "order, command",
+   "εύκολα": "easily",
+   "συνεργάτης": "colleague, partner",
+   "γλώσσα": "language; tongue",
+   "πράγματι": "indeed",
+   "επίπεδο": "level",
+   "κυβέρνηση": "government",
+   "πνεύμα": "spirit",
+   "τουαλέτα": "toilet",
+   "βοηθός": "assistant, helper",
+   "επεισόδιο": "episode; incident",
+   "διακοπή": "break, interruption",
+   "αίσθηση": "sense, feeling",
+   "καταπληκτικός": "amazing, fantastic",
+   "θεραπεία": "treatment, therapy",
+   "σιγά": "slowly; quietly (σιγά!)",
+   "πλούσιος": "rich",
+   "οδηγός": "driver; guide",
+   "διεύθυνση": "address; management",
+   "μονάδα": "unit",
+   "συζήτηση": "conversation, discussion",
+   "αθώος": "innocent",
+   "στολή": "uniform; costume",
+   "τρομερός": "terrible; tremendous",
+   "πτήση": "flight",
+   "πράξη": "act, deed",
+   "φήμη": "reputation, fame; rumour",
+   "έδαφος": "ground, soil",
+   "συμβουλή": "piece of advice",
+   "αριστερά": "left, on the left",
+   "έρωτας": "love (romantic)",
+   "γελοίος": "ridiculous",
+   "συγχρονισμός": "synchronisation; timing",
+   "κουζίνα": "kitchen; cooker; cuisine",
+   "παρών": "present (here)",
+   "οδός": "street (in addresses)",
+   "δυνατόν": "possible (όσο το δυνατόν: as ... as possible)",
+   "διάστημα": "space; period of time",
+   "ισχυρός": "powerful",
+   "τέχνη": "art",
+   "δεδομένο": "fact, given (τα δεδομένα: data)",
+   "αχ": "oh, ah",
+   "χρώμα": "colour",
+   "λουλούδι": "flower",
+   "ρόλος": "role, part",
+   "πίστη": "faith",
+   "λεωφορείο": "bus",
+   "διάρκεια": "duration (κατά τη διάρκεια: during)",
+   "πλήρης": "full, complete",
+   "πλάσμα": "creature, being",
+   "διαδικασία": "procedure, process",
+   "σκληρά": "hard, harshly",
+   "προσπάθεια": "effort, attempt",
+   "εσωτερικός": "internal, inner",
+   "πιθανόν": "probably",
+   "δάσκαλος": "teacher (primary school)",
+   "τόπος": "place; homeland",
+   "λεπτομέρεια": "detail",
+   "κλειστός": "closed, shut",
+   "αίθουσα": "hall, room (classroom, waiting room)",
+   "σκοτεινός": "dark",
+   "όρος": "term, condition",
+   "πρόταση": "sentence; proposal, suggestion",
+   "ήχος": "sound",
+   "φάκελος": "envelope; folder, file",
+   "αξία": "value, worth",
+   "πίεση": "pressure; blood pressure",
+   "τηλεφώνημα": "phone call",
+   "λαός": "people, nation",
+   "βαθιά": "deep, deeply",
+   "ευθύνη": "responsibility",
+   "πηγή": "source; spring",
+   "συμπεριφορά": "behaviour",
+   "κρίση": "crisis; judgement",
+   "ακίνητος": "motionless (το ακίνητο: property)",
+   "γεύμα": "meal",
+   "πύλη": "gate",
+   "βαθμός": "grade, mark; degree",
+   "καπέλο": "hat",
+   "ζώνη": "belt, seat belt; zone",
+   "κούκλα": "doll",
+   "φυσιολογικός": "normal",
+   "χτύπημα": "blow, hit, knock",
+   "βραδιά": "evening (event), night",
+   "θαύμα": "miracle",
+   "βία": "violence; hurry",
+   "αστυνόμος": "police inspector",
+   "λύση": "solution",
+   "συμβούλιο": "council, board",
+   "ρολόι": "watch, clock",
+   "λοχαγός": "captain (army)",
+   "εργαστήριο": "workshop, lab",
+   "εισιτήριο": "ticket",
+   "απαίσιος": "awful, horrible",
+   "συνταγματάρχης": "colonel",
+   "καταστροφή": "disaster, destruction",
+   "αστυνομικός|adj": "police (adj); detective (story)",
+   "σκουπίδι": "piece of rubbish (τα σκουπίδια: rubbish)",
+   "βλακεία": "stupidity, nonsense (τι βλακεία!)",
+   "πολίτης": "citizen",
+   "συναίσθημα": "emotion, feeling",
+   "αγορά": "market; shopping, purchase",
+   "δαχτυλίδι": "ring",
+   "ταχύτητα": "speed; gear",
+   "συγκεκριμένος": "specific, particular",
+   "πόρνη": "prostitute",
+   "είδηση": "piece of news (οι ειδήσεις: the news)",
+   "παράσταση": "performance, show",
+   "αδύνατος": "thin; weak; impossible",
+   "γωνία": "corner; angle",
+   "κιόλας": "already; too",
+   "κος": "Mr (short for κύριος)",
+   "φανταστικός": "fantastic; imaginary",
+   "τρομακτικός": "frightening, scary",
+   "δάχτυλο": "finger, toe",
+   "ταυτότητα": "identity card, ID; identity",
+   "πάτωμα": "floor",
+   "ικανός": "able, capable",
+   "στήθος": "chest, breast",
+   "αποτύπωμα": "print, fingerprint",
+   "είσοδος": "entrance",
+   "δίκαιο": "law; right",
+   "πορεία": "course, route; march",
+   "ηθοποιός": "actor, actress",
+   "πίνακας": "painting, picture; board; table (chart)",
+   "χαριτωμένος": "cute, sweet",
+   "καυτός": "very hot, scorching",
+   "θείος|noun": "uncle",
+   "θείος|adj": "divine",
+   "ιδιωτικός": "private",
+   "διασκέδαση": "fun, entertainment",
+   "αδέρφι": "brother or sister (τα αδέρφια: brothers and sisters)",
+   "υπόλοιπο": "rest, remainder; balance",
+   "κόπος": "effort, trouble",
+   "γκόμενα": "girlfriend (slang)",
+   "άνοιξη": "spring",
+   "εξαιρετικός": "excellent",
+   "πυροβολισμός": "gunshot",
+   "ανάμνηση": "memory (of something)",
+   "δέρμα": "skin; leather",
+   "ψεύτικος": "fake, false",
+   "ιδιοκτήτης": "owner; landlord",
+   "νίκη": "victory, win",
+   "συνεχώς": "continuously, constantly",
+   "σκοτάδι": "dark, darkness",
+   "τραύμα": "wound, injury; trauma",
+   "όροφος": "floor, storey",
+   "κύκλος": "circle",
+   "γυαλί": "glass (the material)",
+   "μαθητής": "pupil, schoolboy",
+   "γυμνός": "naked, bare",
+   "τομέας": "sector, field",
+   "σύντομος": "short, brief",
+   "αποθήκη": "storeroom, warehouse",
+   "γειτονιά": "neighbourhood",
+   "ξεχωριστός": "separate; special",
+   "καλοκαίρι": "summer",
+   "οικογενειακός": "family (adj)",
+   "ανοησία": "nonsense",
+   "επιπλέον": "in addition, extra",
+   "σχολή": "school, faculty",
+   "κοστούμι": "suit",
+   "ζημιά": "damage",
+   "απαραίτητος": "necessary",
+   "χρονιά": "year (καλή χρονιά: happy new year)",
+   "απόδειξη": "receipt; proof",
+   "σύμπαν": "universe",
+   "ακρίβεια": "accuracy; high prices",
+   "παγίδα": "trap",
+   "στάση": "stop (bus stop); stance",
+   "παντελόνι": "trousers",
+   "ξένος|noun": "foreigner, stranger",
+   "επιθυμία": "wish, desire",
+   "ιδιαίτερα": "especially",
+   "ιδιαίτερος": "special, particular",
+   "εξάλλου": "besides",
+   "κατευθείαν": "straight, directly",
+   "διάδρομος": "corridor; aisle; lane",
+   "συσκευή": "device, appliance",
+   "εγκληματίας": "criminal",
+   "φύλακας": "guard",
+   "άποψη": "opinion, point of view",
+   "νευρικός": "nervous, edgy",
+   "διοικητής": "commander",
+   "συνθήκη": "treaty (οι συνθήκες: conditions)",
+   "επικεφαλής": "at the head; head, leader",
+   "γουρούνι": "pig",
+   "εξωτερικός": "external (στο εξωτερικό: abroad)",
+   "φρουρός": "guard",
+   "βρώμικος": "dirty",
+   "όχημα": "vehicle",
+   "σκάλα": "stairs, staircase; ladder",
+   "κιλό": "kilo",
+   "πρόσφατα": "recently",
+   "δίσκος": "record, disc; tray",
+   "αστεία": "jokingly (στ' αστεία: as a joke)",
+   "γιορτή": "name day; celebration, party",
+   "γεύση": "taste, flavour",
+   "ευχή": "wish (ευχές: best wishes)",
+   "μεταφορά": "transport; move; metaphor",
+   "εκπομπή": "programme, show (TV, radio)",
+   "μορφή": "form, shape",
+   "απίθανος": "incredible, amazing; unlikely",
+   "εκπληκτικός": "amazing, astonishing",
+   "παράδοση": "tradition; delivery",
+   "ουσία": "substance; essence (στην ουσία: in fact)",
+   "γλύκα": "sweetness; sweetie",
+   "καημένος": "poor (to be pitied)",
+   "συναγερμός": "alarm",
+   "θόρυβος": "noise",
+   "κορυφή": "top, peak",
+   "τζιν": "jeans; gin",
+   "έστω": "at least; even if",
+   "ρεύμα": "electricity, power; current; draught",
+   "διάλειμμα": "break, interval",
+   "περιουσία": "property, fortune",
+   "απαίσια": "awfully",
+   "πακέτο": "packet, parcel",
+   "βάρκα": "(small) boat",
+   "διάθεση": "mood; disposal",
+   "στραβά": "crooked; wrong",
+   "έκθεση": "exhibition; essay; report",
+   "σκιά": "shade, shadow",
+   "διασκεδαστικός": "fun, entertaining",
+   "άνετα": "comfortably, easily",
+   "αγαπημένη": "darling, sweetheart",
+   "γείτονας": "neighbour",
+   "φεγγάρι": "moon",
+   "νομικός": "legal",
+   "διπλός": "double",
+   "κοτόπουλο": "chicken",
+   "όργανο": "instrument; organ",
+   "έξοδο": "expense (τα έξοδα: expenses)",
+   "λειτουργία": "operation, function; (church) service, Mass",
+   "πρίγκιπας": "prince",
+   "παιδικός": "children's, child's",
+   "ντροπή": "shame; shyness",
+   "ουίσκι": "whisky",
+   "κοινωνία": "society",
+   "γύρος": "round; tour; gyros",
+   "διαδρομή": "route, journey",
+   "φασαρία": "noise, fuss",
+   "αηδία": "disgust (αηδίες: nonsense)",
+   "δωρεάν": "free (of charge)",
+   "χιλιόμετρο": "kilometre",
+   "επαγγελματίας": "professional",
+   "πυρ": "fire (shooting)",
+   "σερ": "Sir",
+   "περίεργα": "strangely",
+   "πληγή": "wound, sore",
+   "τέρμα": "end; terminus; goal",
+   "λύκειο": "upper secondary school (λύκειο)",
+   "φτηνός": "cheap",
+   "ευχάριστος": "pleasant",
+   "επιταγή": "cheque",
+   "θέατρο": "theatre",
+   "ανάσα": "breath",
+   "σύνορο": "border (τα σύνορα)",
+   "εκπαίδευση": "education; training",
+   "φιλαράκι": "mate, buddy",
+   "χρήση": "use",
+   "γνώση": "knowledge",
+   "εξαιρετικά": "exceptionally",
+   "μάγος": "magician, wizard",
+   "οίκος": "house (a firm: οίκος μόδας)",
+   "ιός": "virus",
+   "οδηγία": "instruction",
+   "μπλούζα": "top, T-shirt, blouse",
+   "δόση": "dose; instalment",
+   "αρχαίος": "ancient",
+   "οικονομικός": "economic, financial; cheap",
+   "γέλιο": "laughter, laugh",
+   "αμαρτία": "sin (τι αμαρτία: what a shame)",
+   "ζάχαρη": "sugar",
+   "μεσημέρι": "midday, noon",
+   "φοιτητής": "(university) student",
+   "πράσινος": "green",
+   "αλάτι": "salt",
+   "μπίρα": "beer",
+   "μετρό": "metro, underground",
+   "φαρμακείο": "chemist's, pharmacy",
+   "γκρι": "grey",
+   "χώρα": "country",
+   "ταβέρνα": "taverna",
+   "κρύος": "cold",
+   "ακριβός": "expensive",
+   "μεγάλος": "big, large; great; old (μεγαλύτερος: older)",
+   "αυτός": "he, it; this, that",
+   "παρασκευή": "preparation",
+   "γενέθλια": "birthday",
+   "άλογο": "horse",
+   "σκυλί": "dog",
+   "μπαρ": "bar",
+   "πουλί": "bird",
+   "κήπος": "garden",
+   "χάρτης": "map",
+   "σελίδα": "page",
+   "μύτη": "nose",
+   "υγεία": "health",
+   "βήμα": "step",
+   "ζευγάρι": "couple, pair",
+   "αδερφός": "brother",
+   "αδερφή": "sister",
+   "διακοπές": "holidays, vacation",
+   "λαχανικό": "vegetable",
+   "γιαούρτι": "yoghurt",
+   "σουβλάκι": "souvlaki",
+   "πιπέρι": "pepper (spice)",
+   "αγγούρι": "cucumber",
+   "σκόρδο": "garlic",
+   "πιρούνι": "fork",
+   "περίπτερο": "kiosk",
+   "πολυκατοικία": "block of flats",
+   "τετράδιο": "notebook, exercise book",
+   "περιοδικό": "magazine",
+   "γυαλιά": "glasses (spectacles)",
+   "πλάτη": "back (of the body)",
+   "φούρνος": "oven; bakery",
+   "πατάτα": "potato",
+   "ρύζι": "rice",
+   "λάδι": "oil (olive oil)",
+   "μέλι": "honey",
+   "βούτυρο": "butter",
+   "σοκολάτα": "chocolate",
+   "παγωτό": "ice cream",
+   "πορτοκάλι": "orange",
+   "μπανάνα": "banana",
+   "χυμός": "juice",
+   "μακαρόνια": "pasta, spaghetti",
+   "κρεμμύδι": "onion",
+   "σούπα": "soup",
+   "χειμώνας": "winter",
+   "φθινόπωρο": "autumn",
+   "πουκάμισο": "shirt",
+   "φούστα": "skirt",
+   "παλτό": "coat",
+   "κάλτσα": "sock",
+   "ντουλάπα": "wardrobe",
+   "ψυγείο": "fridge",
+   "μπαλκόνι": "balcony",
+   "σαλόνι": "living room",
+   "κρεβατοκάμαρα": "bedroom",
+   "χιόνι": "snow",
+   "ζέστη": "heat (κάνει ζέστη: it's hot)",
+   "ταχυδρομείο": "post office",
+   "μουσείο": "museum",
+   "πλατεία": "square (town square)",
+   "ροζ": "pink",
+   "κοντός": "short",
+   "ποδήλατο": "bicycle, bike",
+   "κουτάλι": "spoon",
+   "μενού": "menu",
+   "ελιά": "olive",
+   "λεμόνι": "lemon",
+   "καρότο": "carrot",
+   "οδοντίατρος": "dentist",
+   "μάγειρας": "cook, chef",
+   "σερβιτόρος": "waiter",
+   "πωλητής": "salesman, seller",
+   "μηχανικός|noun": "engineer; mechanic",
+   "μηχανικός|adj": "mechanical",
+   "αρχιτέκτονας": "architect",
+   "τραγουδιστής": "singer",
+   "μαθήτρια": "pupil, schoolgirl",
+   "φοιτήτρια": "(university) student (female)",
+   "καθηγήτρια": "teacher (female, secondary school), professor",
+   "δασκάλα": "teacher (female, primary school)",
+   "ξάδερφος": "cousin",
+   "ανιψιός": "nephew",
+   "εγγονός": "grandson",
+   "ασανσέρ": "lift, elevator",
+   "κινητό": "mobile phone",
+   "ραδιόφωνο": "radio",
+   "μολύβι": "pencil",
+   "στυλό": "pen",
+   "πορτοφόλι": "wallet, purse",
+   "ομπρέλα": "umbrella",
+   "διαβατήριο": "passport",
+   "εκδρομή": "trip, excursion",
+   "πισίνα": "swimming pool",
+   "ποδόσφαιρο": "football",
+   "μπάσκετ": "basketball",
+   "γυμναστήριο": "gym",
+   "μουσική": "music",
+   "σινεμά": "cinema",
+   "κινηματογράφος": "cinema",
+   "συναυλία": "concert",
+   "καφετέρια": "café",
+   "πονοκέφαλος": "headache",
+   "πυρετός": "fever, temperature",
+   "κοιλιά": "belly, stomach",
+   "γόνατο": "knee",
+   "ώμος": "shoulder",
+   "λιμάνι": "port, harbour",
+   "ταράτσα": "roof terrace",
+   "τέταρτο": "quarter (και τέταρτο: quarter past)",
+   "κουβέρτα": "blanket",
+   "μαξιλάρι": "pillow",
+   "φαΐ": "food (everyday)",
+   "τουρίστας": "tourist",
+   "ντους": "shower",
+   "ευρώ": "euro",
+   "γαλάζιος": "light blue, sky blue",
+   "ψώνια": "shopping (things bought)",
+   "φέτα": "feta; slice",
+   "νοσοκόμος": "nurse (male)",
+   "νοσοκόμα": "nurse",
+   "υπάλληλος": "employee, clerk",
+   "κράτηση": "booking, reservation",
+   "βαλίτσα": "suitcase",
+   "παπούτσι": "shoe",
+   "καρέκλα": "chair",
+   "παράθυρο": "window",
+   "βροχή": "rain",
+   "ήλιος": "sun",
+   "νησί": "island",
+   "βουνό": "mountain",
+   "μπουκάλι": "bottle",
+   "ποτήρι": "glass",
+   "πιάτο": "plate, dish",
+   "μαχαίρι": "knife",
+   "γάτα": "cat",
+   "δέντρο": "tree",
+   "αυλή": "yard, courtyard",
+   "εφημερίδα": "newspaper",
+   "χοντρός": "fat",
+   "δόντι": "tooth",
+   "αφτί": "ear",
+   "στομάχι": "stomach",
+   "λαιμός": "neck, throat",
+   "φάρμακο": "medicine",
+   "χάπι": "pill",
+   "θάλασσα": "sea",
+   "παραλία": "beach",
+   "εστιατόριο": "restaurant",
+   "τράπεζα": "bank",
+   "γραμμή": "line",
+   "όρεξη": "appetite (καλή όρεξη: enjoy your meal)",
+   "καναπές": "sofa",
+   "ημερομηνία": "date",
+   "παραγγελία": "order (in a shop or restaurant)",
+   "πιάνο": "piano",
+   "ελληνικός": "Greek",
+   "δύση": "west; sunset",
+   "νότος": "south",
+   "ύστερα": "then, afterwards",
+   "έπειτα": "then, afterwards",
+   "έξοδος": "exit; going out",
+   "βραδινό": "dinner (evening meal)",
+   "συνάδελφος": "colleague",
+   "λευκός": "white",
+   "τούρτα": "(birthday) cake",
+   "κέικ": "cake",
+   "ίντερνετ": "internet",
+   "γυμνάσιο": "lower secondary school (γυμνάσιο)",
+   "δημοτικό": "primary school",
+   "ρεπό": "day off",
+   "μαθηματικά": "maths",
+   "σάλτσα": "sauce",
+   "γκαράζ": "garage",
+   "γάντι": "glove",
+   "μεριά": "side",
+   "αργός": "slow",
+   "φρέσκος": "fresh",
+   "άνετος": "comfortable",
+   "συνταγή": "recipe; prescription",
+   "λεωφόρος": "avenue",
+   "πάρκινγκ": "car park, parking",
+   "οθόνη": "screen",
+   "επάγγελμα": "job, profession",
+   "ξαδέρφη": "cousin (female)",
+   "γαμπρός": "groom; son-in-law; brother-in-law",
+   "βαρύς": "heavy",
+   "ψητός": "roast, grilled",
+   "παραμύθι": "fairy tale",
+   "χαίρετε": "hello; goodbye (polite)",
+   "μισθός": "salary",
+   "φέτος": "this year",
+   "πέρυσι": "last year",
+   "νόστιμος": "tasty, delicious",
+   "μπισκότο": "biscuit",
+   "θερμοκρασία": "temperature",
+   "χαμόγελο": "smile",
+   "υπογραφή": "signature",
+   "θέα": "view",
+   "ευχαρίστως": "gladly, with pleasure",
+   "γριά": "old woman",
+   "σημερινός": "today's",
+   "κοντινός": "nearby, close",
+   "επιβάτης": "passenger",
+   "καθημερινά": "every day",
+   "λάμπα": "lamp",
+   "έπιπλο": "piece of furniture (τα έπιπλα: furniture)",
+   "συρτάρι": "drawer",
+   "μπριζόλα": "chop, steak",
+   "καλάθι": "basket",
+   "άρωμα": "perfume; scent",
+   "ψάρεμα": "fishing",
+   "κουνέλι": "rabbit",
+   "πρόβατο": "sheep",
+   "αγελάδα": "cow",
+   "αρκούδα": "bear",
+   "λιοντάρι": "lion",
+   "ελέφαντας": "elephant",
+   "μαϊμού": "monkey",
+   "πάπια": "duck",
+   "κότα": "hen",
+   "φίδι": "snake",
+   "χόρτο": "grass",
+   "φύλλο": "leaf; sheet (of paper)",
+   "φυτό": "plant",
+   "άμμος": "sand",
+   "σύννεφο": "cloud",
+   "κάθισμα": "seat",
+   "σακάκι": "jacket",
+   "χαλί": "rug, carpet",
+   "γραβάτα": "tie",
+   "μπότα": "boot",
+   "πετσέτα": "towel",
+   "σακούλα": "(plastic) bag",
+   "ντουλάπι": "cupboard",
+   "τζάκι": "fireplace",
+   "ποντίκι": "mouse",
+   "μόδα": "fashion",
+   "ενοίκιο": "rent",
+   "μαλακός": "soft",
+   "στενός": "narrow, tight; close",
+   "ξανθός": "blond, fair",
+   "πείνα": "hunger",
+   "κιθάρα": "guitar",
+   "ημερολόγιο": "calendar; diary",
+   "καθρέφτης": "mirror",
+   "βιβλιοθήκη": "library; bookcase",
+   "κουμπί": "button",
+   "φιλία": "friendship",
+   "ασθένεια": "illness, disease",
+   "συγγραφέας": "writer, author",
+   "σπάνια": "rarely",
+   "γνωστός": "well-known; acquaintance",
+   "μακρύς": "long",
+   "συνήθεια": "habit",
+   "δυσκολία": "difficulty",
+   "φιλικός": "friendly",
+   "πίτα": "pie; pitta",
+   "οδήγηση": "driving",
+   "αγρότης": "farmer",
+   "χιούμορ": "humour",
+   "βενζίνη": "petrol",
+   "προφορά": "pronunciation",
+   "μεσάνυχτα": "midnight",
+   "πάντοτε": "always",
+   "γραμματέας": "secretary",
+   "πίτσα": "pizza",
+   "σάντουιτς": "sandwich",
+   "φυσική": "physics",
+   "εξέταση": "exam; examination",
+   "τόνος": "tonne; tone; accent mark (the tonos)",
+   "νέος": "young; new",
+   "πλοίο": "ship, boat",
+   "υπέροχα": "wonderfully",
+   "επικίνδυνος": "dangerous",
+   "σπουδαίος": "great, important",
+   "παντού": "everywhere",
+   "συνήθως": "usually",
+   "συχνά": "often",
+   "αποτέλεσμα": "result",
+   "ειλικρινά": "honestly, frankly",
+   "ξαφνικά": "suddenly",
+   "ανάμεσα": "among, between",
+   "απάντηση": "answer, reply",
+   "συνάντηση": "meeting",
+   "σταθμός": "station",
+   "δάσος": "forest, woods",
+   "απολύτως": "absolutely",
+   "πάντως": "anyway, in any case",
+   "ποτάμι": "river",
+   "παράδειγμα": "example",
+   "πέτρα": "stone",
+   "διάσημος": "famous",
+   "παραλίγο": "nearly, almost",
+   "αεροδρόμιο": "airport",
+   "προσεκτικός": "careful",
+   "δύσκολα": "with difficulty, hardly",
+   "απέναντι": "opposite, across (the road)",
+   "βαρετός": "boring",
+   "κεντρικός": "central",
+   "ξύπνιος": "awake",
+   "χαμηλός": "low",
+   "υπομονή": "patience",
+   "μυρωδιά": "smell",
+   "ελεύθερος": "free; single",
+   "φωνή": "voice",
+   "δίπλα": "next to, beside",
+   "περίπου": "about, approximately",
+   "γύρω": "around",
+   "ραντεβού": "appointment, date",
+   "τυχερός": "lucky",
+   "ελπίδα": "hope",
+   "ειλικρινής": "sincere, honest",
+   "προσφορά": "offer; special offer",
+   "πίσω": "behind, back",
+   "πάνω": "up, above, on",
+   "μέσα": "in, inside",
+   "μαζί": "together (μαζί με: with)",
+   "σερβιτόρα": "waitress",
+   "κατάστημα": "shop, store",
+   "κανάλι": "(TV) channel; canal",
+   "ακτή": "coast",
+   "δειλός": "cowardly; coward",
+   "πιλότος": "pilot",
+   "ζήτημα": "matter, issue",
+   "κώδικας": "code",
+   "αλήθεια|noun": "truth",
+   "αλήθεια|adv": "really?; truly; by the way",
+   "άγνωστος|noun": "stranger",
+   "άγνωστος|adj": "unknown",
+   "ειδικός|adj": "special; specialist (adj)"
+  },
+  "dupDrop": {
+   "ναι|noun": "the interjection is the headword",
+   "καλημέρα|noun": "the greeting is the headword",
+   "μπλε|noun": "the adjective is the headword",
+   "γραμμή|adv": "rare adverbial use",
+   "καρφί|adv": "rare adverbial use",
+   "εκατομμύριο|noun": "in the number list",
+   "χιλιάδα|noun": "in the number list",
+   "φίλος|adj": "duplicate of the main entry (φίλος)",
+   "κόκκινο|noun": "duplicate of the main entry (κόκκινο)",
+   "πράσινο|noun": "duplicate of the main entry (πράσινο)",
+   "βράδυ|adv": "duplicate of the main entry (βράδυ)"
+  },
+  "band": {
+   "_doc": "second reading (16 Dec): 'word' or 'word|pos' -> band. Everyday words the subtitle ranks put too late come forward (kitchen, bread, seasons, clothes, food, school, house); crime, war and TV-drama words the subtitles push into A1 and A2 go back to B1 and B2; a word not yet in the list is added",
+   "κουζίνα": "A1",
+   "μπάνιο": "A1",
+   "σαλόνι": "A1",
+   "κρεβατοκάμαρα": "A1",
+   "πατάτα": "A1",
+   "ρύζι": "A1",
+   "λάδι": "A1",
+   "σοκολάτα": "A1",
+   "παγωτό": "A1",
+   "πορτοκάλι": "A1",
+   "μπανάνα": "A1",
+   "χυμός": "A1",
+   "μακαρόνια": "A1",
+   "σούπα": "A1",
+   "χειμώνας": "A1",
+   "φθινόπωρο": "A1",
+   "καλοκαίρι": "A1",
+   "άνοιξη": "A1",
+   "πουκάμισο": "A1",
+   "φούστα": "A1",
+   "παπούτσι": "A1",
+   "παντελόνι": "A1",
+   "καρέκλα": "A1",
+   "παράθυρο": "A1",
+   "βροχή": "A1",
+   "ήλιος": "A1",
+   "χιόνι": "A1",
+   "ζέστη": "A1",
+   "κρύο": "A1",
+   "μουσείο": "A1",
+   "πλατεία": "A1",
+   "ροζ": "A1",
+   "κοντός": "A1",
+   "χοντρός": "A1",
+   "αδύνατος": "A1",
+   "νησί": "A1",
+   "βουνό": "A1",
+   "ποτήρι": "A1",
+   "πιάτο": "A1",
+   "μενού": "A1",
+   "σερβιτόρος": "A1",
+   "μαθητής": "A1",
+   "μαθήτρια": "A1",
+   "φοιτήτρια": "A1",
+   "καθηγητής": "A1",
+   "καθηγήτρια": "A1",
+   "δασκάλα": "A1",
+   "γάτα": "A1",
+   "διαμέρισμα": "A1",
+   "διεύθυνση": "A1",
+   "κινητό": "A1",
+   "τηλεόραση": "A1",
+   "μολύβι": "A1",
+   "στυλό": "A1",
+   "ρολόι": "A1",
+   "μουσική": "A1",
+   "σινεμά": "A1",
+   "καφετέρια": "A1",
+   "κοτόπουλο": "A1",
+   "δεξιά": "A1",
+   "αριστερά": "A1",
+   "ανοιχτός": "A1",
+   "κλειστός": "A1",
+   "νωρίς": "A1",
+   "αγγλικά": "A1",
+   "γρήγορος": "A1",
+   "χρώμα": "A1",
+   "κιλό": "A1",
+   "γενέθλια": "A1",
+   "διακοπές": "A1",
+   "γλυκό": "A1",
+   "γιαούρτι": "A1",
+   "σουβλάκι": "A1",
+   "τετράδιο": "A1",
+   "περίπτερο": "A1",
+   "ψυγείο": "A1",
+   "γαλάζιος": "A1",
+   "φέτα": "A1",
+   "αδερφός": "A1",
+   "αδερφή": "A1",
+   "μέλι": "A2",
+   "βούτυρο": "A2",
+   "κρεμμύδι": "A2",
+   "παλτό": "A2",
+   "κάλτσα": "A2",
+   "ντουλάπα": "A2",
+   "φούρνος": "A2",
+   "ταχυδρομείο": "A2",
+   "αγορά": "A2",
+   "ποδήλατο": "A2",
+   "μπουκάλι": "A2",
+   "κουτάλι": "A2",
+   "μαχαίρι": "A2",
+   "ελιά": "A2",
+   "λεμόνι": "A2",
+   "καρότο": "A2",
+   "οδοντίατρος": "A2",
+   "μάγειρας": "A2",
+   "πωλητής": "A2",
+   "αρχιτέκτονας": "A2",
+   "ηθοποιός": "A2",
+   "τραγουδιστής": "A2",
+   "γείτονας": "A2",
+   "ξάδερφος": "A2",
+   "ανιψιός": "A2",
+   "εγγονός": "A2",
+   "κήπος": "A2",
+   "σκάλα": "A2",
+   "ασανσέρ": "A2",
+   "όροφος": "A2",
+   "γειτονιά": "A2",
+   "υπολογιστής": "A2",
+   "ραδιόφωνο": "A2",
+   "εφημερίδα": "A2",
+   "τσάντα": "A2",
+   "πορτοφόλι": "A2",
+   "ομπρέλα": "A2",
+   "βαλίτσα": "A2",
+   "διαβατήριο": "A2",
+   "εκδρομή": "A2",
+   "πισίνα": "A2",
+   "ποδόσφαιρο": "A2",
+   "μπάσκετ": "A2",
+   "γυμναστήριο": "A2",
+   "κινηματογράφος": "A2",
+   "θέατρο": "A2",
+   "συναυλία": "A2",
+   "πονοκέφαλος": "A2",
+   "πυρετός": "A2",
+   "κοιλιά": "A2",
+   "γόνατο": "A2",
+   "ώμος": "A2",
+   "ταυτότητα": "A2",
+   "μπαλκόνι": "A2",
+   "λαχανικό": "A2",
+   "πιπέρι": "A2",
+   "αγγούρι": "A2",
+   "σκόρδο": "A2",
+   "πιρούνι": "A2",
+   "πολυκατοικία": "A2",
+   "περιοδικό": "A2",
+   "γυαλιά": "A2",
+   "πλάτη": "A2",
+   "λιμάνι": "A2",
+   "τέταρτο": "A2",
+   "κουβέρτα": "A2",
+   "μαξιλάρι": "A2",
+   "φαΐ": "A2",
+   "τουρίστας": "A2",
+   "ντους": "A2",
+   "ευρώ": "A2",
+   "ψώνια": "A2",
+   "πέτρα": "A2",
+   "υπομονή": "A2",
+   "αστυνομία": "A2",
+   "θάνατος": "A2",
+   "αίμα": "A2",
+   "γονέας": "A2",
+   "επιλογή": "A2",
+   "πλάκα": "A2",
+   "σημασία": "A2",
+   "εταιρεία": "A2",
+   "σώμα": "A2",
+   "αφεντικό": "A2",
+   "πληροφορία": "A2",
+   "αληθινός": "A2",
+   "σημείο": "A2",
+   "περιοχή": "A2",
+   "δικηγόρος": "A2",
+   "διάλογος": "A2",
+   "σχετικά": "A2",
+   "πελάτης": "A2",
+   "σκληρός": "A2",
+   "ολόκληρος": "A2",
+   "χώρος": "A2",
+   "προσωπικός": "A2",
+   "κάπως": "A2",
+   "μουσικός|noun": "A2",
+   "υπόλοιπος": "A2",
+   "παράξενος": "A2",
+   "γεγονός": "A2",
+   "ανάγκη": "A2",
+   "εντελώς": "A2",
+   "νεαρός": "A2",
+   "άρα": "A2",
+   "μέλλον": "A2",
+   "αέρας": "A2",
+   "επικίνδυνος": "A2",
+   "φοβερός": "A2",
+   "κίνηση": "A2",
+   "μηχανή": "A2",
+   "γνώμη": "A2",
+   "κάποτε": "A2",
+   "απόφαση": "A2",
+   "σπουδαίος": "A2",
+   "χάλια": "A2",
+   "ήσυχος": "A2",
+   "κάμερα": "A2",
+   "χαζός": "A2",
+   "ύπνος": "A2",
+   "ατύχημα": "A2",
+   "κανόνας": "A2",
+   "κίνδυνος": "A2",
+   "κτίριο": "A2",
+   "αγαπητός": "A2",
+   "αστυνομικός|noun": "A2",
+   "άκρη": "A2",
+   "μυστικό": "A2",
+   "φορτηγό": "A2",
+   "μέλος": "A2",
+   "δεσποινίς": "A2",
+   "μάνα": "A2",
+   "πόνος": "A2",
+   "χορός": "A2",
+   "υπεύθυνος": "A2",
+   "σκέψη": "A2",
+   "μέτρο": "A2",
+   "τεράστιος": "A2",
+   "άντε": "A2",
+   "παραπάνω": "A2",
+   "ελπίδα": "A2",
+   "δύναμη": "A2",
+   "ζωντανός": "A2",
+   "γάμος": "A2",
+   "κατάσταση": "A2",
+   "πλέον": "A2",
+   "τρελός": "A2",
+   "λίστα": "A2",
+   "άδειος": "A2",
+   "μηχανικός|noun": "A2",
+   "νοσοκόμος": "A2",
+   "γεύση": "A2",
+   "απόδειξη": "A2",
+   "όπλο": "B1",
+   "διάβολος": "B1",
+   "υπόθεση": "B1",
+   "πόλεμος": "B1",
+   "φυλακή": "B1",
+   "ασφάλεια": "B1",
+   "ηλίθιος": "B1",
+   "ασφαλής": "B1",
+   "δολάριο": "B1",
+   "πρόεδρος": "B1",
+   "γη": "B1",
+   "στοιχείο": "B1",
+   "νεκρός": "B1",
+   "περίπτωση": "B1",
+   "αρχηγός": "B1",
+   "θύμα": "B1",
+   "βασιλιάς": "B1",
+   "έλεγχος": "B1",
+   "συμφωνία": "B1",
+   "κύριος|adj": "B1",
+   "έρευνα": "B1",
+   "σύστημα": "B1",
+   "προφανώς": "B1",
+   "πραγματικότητα": "B1",
+   "τμήμα": "B1",
+   "αποστολή": "B1",
+   "δείπνο": "B1",
+   "έγκλημα": "B1",
+   "αγώνας": "B1",
+   "μάχη": "B1",
+   "νόμος": "B1",
+   "στρατός": "B1",
+   "υπηρεσία": "B1",
+   "μπάτσος": "B1",
+   "δικαίωμα": "B1",
+   "στόχος": "B1",
+   "επίθεση": "B1",
+   "στρατιώτης": "B1",
+   "εναντίον": "B1",
+   "σφαίρα": "B1",
+   "ματιά": "B1",
+   "ψυχή": "B1",
+   "όντως": "B1",
+   "σκηνή": "B1",
+   "αναφορά": "B1",
+   "βάση": "B1",
+   "επαφή": "B1",
+   "εχθρός": "B1",
+   "αρχείο": "B1",
+   "ανόητος": "B1",
+   "νόημα": "B1",
+   "μάρτυρας": "B1",
+   "κοινός": "B1",
+   "σκοπός": "B1",
+   "σήμα": "B1",
+   "σημάδι": "B1",
+   "πρώην": "B1",
+   "έτος": "B1",
+   "μοναδικός": "B1",
+   "πλανήτης": "B1",
+   "πιθανότητα": "B1",
+   "επιχείρηση": "B1",
+   "δικαστήριο": "B1",
+   "βόμβα": "B1",
+   "κόλπος": "B1",
+   "τέρας": "B1",
+   "ειδικός": "B1",
+   "κατάλληλος": "B1",
+   "ίχνος": "B1",
+   "ενέργεια": "B1",
+   "πρωινός": "B1",
+   "ανθρώπινος": "B1",
+   "σύμφωνα": "B1",
+   "περήφανος": "B1",
+   "κινητός": "B1",
+   "πιθανός": "B1",
+   "κλήση": "B1",
+   "κόλαση": "B1",
+   "εντολή": "B1",
+   "πολιτικός|noun": "B1",
+   "στοίχημα": "B1",
+   "βλάκας": "B1",
+   "πλάτος": "B1",
+   "συνεργάτης": "B1",
+   "πράγματι": "B1",
+   "επίπεδο": "B1",
+   "κυβέρνηση": "B1",
+   "πνεύμα": "B1",
+   "ήρωας": "B1",
+   "βοηθός": "B1",
+   "επεισόδιο": "B1",
+   "διακοπή": "B1",
+   "κατηγορία": "B1",
+   "αίσθηση": "B1",
+   "φάντασμα": "B1",
+   "θεραπεία": "B1",
+   "βασίλισσα": "B1",
+   "δικαστής": "B1",
+   "μονάδα": "B1",
+   "αθώος": "B1",
+   "στολή": "B1",
+   "πράξη": "B1",
+   "φήμη": "B1",
+   "έδαφος": "B1",
+   "γελοίος": "B1",
+   "παρών": "B1",
+   "οδός": "B1",
+   "δυνατόν": "B1",
+   "διάστημα": "B1",
+   "ισχυρός": "B1",
+   "μοίρα": "B1",
+   "δόξα": "B1",
+   "δεδομένο": "B1",
+   "ρόλος": "B1",
+   "πίστη": "B1",
+   "διάρκεια": "B1",
+   "πλήρης": "B1",
+   "πλάσμα": "B1",
+   "διαδικασία": "B1",
+   "σκληρά": "B1",
+   "εσωτερικός": "B1",
+   "πιθανόν": "B1",
+   "τόπος": "B1",
+   "εμπιστοσύνη": "B1",
+   "λεπτομέρεια": "B1",
+   "έγκυος": "B1",
+   "αίθουσα": "B1",
+   "σκοτεινός": "B1",
+   "όρος": "B1",
+   "ήχος": "B1",
+   "αξία": "B1",
+   "βάρος": "B1",
+   "πίεση": "B1",
+   "λαός": "B1",
+   "βαθιά": "B1",
+   "ειρήνη": "B1",
+   "σεβασμός": "B1",
+   "ευθύνη": "B1",
+   "πηγή": "B1",
+   "συμπεριφορά": "B1",
+   "κρίση": "B1",
+   "γεύμα": "B1",
+   "ήρεμα": "B1",
+   "πύλη": "B1",
+   "βαθμός": "B1",
+   "επείγων": "B1",
+   "δίκη": "B1",
+   "μπελάς": "B1",
+   "ζώνη": "B1",
+   "κούκλα": "B1",
+   "προστασία": "B1",
+   "μνήμη": "B1",
+   "φυσιολογικός": "B1",
+   "κολέγιο": "B1",
+   "χτύπημα": "B1",
+   "βραδιά": "B1",
+   "θαύμα": "B1",
+   "βία": "B1",
+   "όριο": "B1",
+   "συμβούλιο": "B1",
+   "ελευθερία": "B1",
+   "εργαστήριο": "B1",
+   "μυστικός": "B1",
+   "απαίσιος": "B1",
+   "απειλή": "B1",
+   "γέφυρα": "B1",
+   "καταστροφή": "B1",
+   "αστυνομικός|adj": "B1",
+   "βέβαιος": "B1",
+   "απόλυτα": "B1",
+   "συνέντευξη": "B1",
+   "μυστικά": "B1",
+   "κλαμπ": "B1",
+   "πολίτης": "B1",
+   "πολιτεία": "B1",
+   "μετάφραση": "B1",
+   "συναίσθημα": "B1",
+   "ταχύτητα": "B1",
+   "εθνικός": "B1",
+   "συγκεκριμένος": "B1",
+   "είδηση": "B1",
+   "παράσταση": "B1",
+   "καθήκον": "B1",
+   "καπετάνιος": "B1",
+   "κος": "B1",
+   "τρομακτικός": "B1",
+   "δικαιοσύνη": "B1",
+   "αιτία": "B1",
+   "αμερικανικός": "B1",
+   "καριέρα": "B1",
+   "ικανός": "B1",
+   "στήθος": "B1",
+   "αιώνας": "B1",
+   "δίκαιο": "B1",
+   "πορεία": "B1",
+   "εγκέφαλος": "B1",
+   "πίνακας": "B1",
+   "χαριτωμένος": "B1",
+   "σόου": "B1",
+   "καυτός": "B1",
+   "ιδιωτικός": "B1",
+   "δείγμα": "B1",
+   "έκρηξη": "B1",
+   "θεωρία": "B1",
+   "διασκέδαση": "B1",
+   "υπόλοιπο": "B1",
+   "κόπος": "B1",
+   "γκόμενα": "B1",
+   "μαγεία": "B1",
+   "εξαιρετικός": "B1",
+   "αντικείμενο": "B1",
+   "ανάμνηση": "B1",
+   "γκέι": "B1",
+   "δέρμα": "B1",
+   "ψεύτικος": "B1",
+   "ιδιοκτήτης": "B1",
+   "κλέφτης": "B1",
+   "ικανότητα": "B1",
+   "νίκη": "B1",
+   "συνεχώς": "B1",
+   "άχρηστος": "B1",
+   "σκοτάδι": "B1",
+   "πάγος": "B1",
+   "τραύμα": "B1",
+   "σύμβουλος": "B1",
+   "κύκλος": "B1",
+   "κηδεία": "B1",
+   "γυαλί": "B1",
+   "αδύναμος": "B1",
+   "γυμνός": "B1",
+   "σύντομος": "B1",
+   "αποθήκη": "B1",
+   "ξεχωριστός": "B1",
+   "οικογενειακός": "B1",
+   "ανοησία": "B1",
+   "επιπλέον": "B1",
+   "σχολή": "B1",
+   "ζημιά": "B1",
+   "απαραίτητος": "B1",
+   "χαρακτήρας": "B1",
+   "σύμπαν": "B1",
+   "ακρίβεια": "B1",
+   "παγίδα": "B1",
+   "ενάντια": "B1",
+   "δήμαρχος": "B1",
+   "αμφιβολία": "B1",
+   "επιθυμία": "B1",
+   "φάση": "B1",
+   "ιδιαίτερα": "B1",
+   "ιδιαίτερος": "B1",
+   "εξάλλου": "B1",
+   "διάδρομος": "B1",
+   "ταλέντο": "B1",
+   "μάγισσα": "B1",
+   "συσκευή": "B1",
+   "περίοδος": "B1",
+   "κυρίως": "B1",
+   "φύλακας": "B1",
+   "άποψη": "B1",
+   "νευρικός": "B1",
+   "γουρούνι": "B1",
+   "εξωτερικός": "B1",
+   "δράση": "B1",
+   "όχημα": "B1",
+   "πρόσφατα": "B1",
+   "δίσκος": "B1",
+   "αστεία": "B1",
+   "τσέπη": "B1",
+   "τάφος": "B1",
+   "μεταφορά": "B1",
+   "εκπομπή": "B1",
+   "μορφή": "B1",
+   "επικοινωνία": "B1",
+   "θαυμάσια": "B1",
+   "πολύτιμος": "B1",
+   "απίθανος": "B1",
+   "συμβόλαιο": "B1",
+   "εκπληκτικός": "B1",
+   "απώλεια": "B1",
+   "άγγελος": "B1",
+   "τεχνολογία": "B1",
+   "παράδοση": "B1",
+   "ουσία": "B1",
+   "γλύκα": "B1",
+   "πατρίδα": "B1",
+   "ομορφιά": "B1",
+   "παράδεισος": "B1",
+   "καημένος": "B1",
+   "συναγερμός": "B1",
+   "κορυφή": "B1",
+   "άρθρο": "B1",
+   "τρέλα": "B1",
+   "γαλλικός": "B1",
+   "επιτροπή": "B1",
+   "έστω": "B1",
+   "ρεύμα": "B1",
+   "κοινωνικός": "B1",
+   "περιουσία": "B1",
+   "τυφλός": "B1",
+   "συναρπαστικός": "B1",
+   "απαίσια": "B1",
+   "καρκίνος": "B1",
+   "απόσταση": "B1",
+   "σέξι": "B1",
+   "μοντέλο": "B1",
+   "εφιάλτης": "B1",
+   "καβγάς": "B1",
+   "διάθεση": "B1",
+   "στραβά": "B1",
+   "υπόγειο": "B1",
+   "δημοσιογράφος": "B1",
+   "λύκος": "B1",
+   "έκθεση": "B1",
+   "αίσθημα": "B1",
+   "σύντροφος": "B1",
+   "έγγραφο": "B1",
+   "σκιά": "B1",
+   "διασκεδαστικός": "B1",
+   "άνετα": "B1",
+   "αγαπημένη": "B1",
+   "δικαιολογία": "B1",
+   "τριγύρω": "B1",
+   "διπλός": "B1",
+   "όργανο": "B1",
+   "έξοδο": "B1",
+   "λειτουργία": "B1",
+   "παιδικός": "B1",
+   "ντροπή": "B1",
+   "ουίσκι": "B1",
+   "κοινωνία": "B1",
+   "γύρος": "B1",
+   "διαδρομή": "B1",
+   "φασαρία": "B1",
+   "αηδία": "B1",
+   "διαζύγιο": "B1",
+   "ψεύτης": "B1",
+   "βραβείο": "B1",
+   "επισκέπτης": "B1",
+   "επαγγελματίας": "B1",
+   "εργοστάσιο": "B1",
+   "φαντασία": "B1",
+   "περίεργα": "B1",
+   "πληγή": "B1",
+   "ρομαντικός": "B1",
+   "τέρμα": "B1",
+   "μαγικός": "B1",
+   "νόμιμος": "B1",
+   "εξοπλισμός": "B1",
+   "ευτυχία": "B1",
+   "υπουργός": "B1",
+   "εντυπωσιακός": "B1",
+   "ανάσα": "B1",
+   "σύνορο": "B1",
+   "εκπαίδευση": "B1",
+   "φιλαράκι": "B1",
+   "άνεμος": "B1",
+   "κύμα": "B1",
+   "αντίγραφο": "B1",
+   "ασθενοφόρο": "B1",
+   "χρήση": "B1",
+   "γνώση": "B1",
+   "εξαιρετικά": "B1",
+   "βαν": "B1",
+   "μάγος": "B1",
+   "ιός": "B1",
+   "οδηγία": "B1",
+   "παίκτης": "B1",
+   "δόση": "B1",
+   "επιστήμη": "B1",
+   "οικονομικός": "B1",
+   "αμαρτία": "B1",
+   "τίτλος": "B1",
+   "κάστρο": "B1",
+   "σερβιτόρα": "A2",
+   "δολοφόνος": "B2",
+   "απόδοση": "B2",
+   "πλευρό": "B2",
+   "φόνος": "B2",
+   "πράκτορας": "B2",
+   "πτώμα": "B2",
+   "σκάφος": "B2",
+   "σεξ": "B2",
+   "δραχμή": "B2",
+   "επιμέλεια": "B2",
+   "ντετέκτιβ": "B2",
+   "ναρκωτικό": "B2",
+   "στρατηγός": "B2",
+   "σερίφης": "B2",
+   "κυβερνήτης": "B2",
+   "δις": "B2",
+   "δολοφονία": "B2",
+   "διαταγή": "B2",
+   "μίλι": "B2",
+   "συγχρονισμός": "B2",
+   "ακίνητος": "B2",
+   "πρόσβαση": "B2",
+   "αστυνόμος": "B2",
+   "λοχαγός": "B2",
+   "συνταγματάρχης": "B2",
+   "ηλίθια": "B2",
+   "πόρνη": "B2",
+   "λοχίας": "B2",
+   "αποτύπωμα": "B2",
+   "σεξουαλικός": "B2",
+   "πεδίο": "B2",
+   "πυροβολισμός": "B2",
+   "δαίμονας": "B2",
+   "ληστεία": "B2",
+   "τομέας": "B2",
+   "πριγκίπισσα": "B2",
+   "εκδίκηση": "B2",
+   "συμμορία": "B2",
+   "εγκληματίας": "B2",
+   "αφέντης": "B2",
+   "διοικητής": "B2",
+   "συνθήκη": "B2",
+   "επικεφαλής": "B2",
+   "φρουρός": "B2",
+   "υπότιτλος": "B2",
+   "ομοσπονδιακός": "B2",
+   "αυτοκτονία": "B2",
+   "σπαθί": "B2",
+   "εξουσία": "B2",
+   "εισαγγελέας": "B2",
+   "φυλή": "B2",
+   "ένταλμα": "B2",
+   "νομικός": "B2",
+   "πρίγκιπας": "B2",
+   "πυρ": "B2",
+   "σερ": "B2",
+   "φρικτός": "B2",
+   "επιταγή": "B2",
+   "επιθεωρητής": "B2",
+   "κυνηγός": "B2",
+   "σωρός": "B2",
+   "οίκος": "B2",
+   "προηγούμενα": "B2",
+   "σύλληψη": "B2",
+   "θείος|adj": "B2",
+   "Ελλάδα": "A1",
+   "Αθήνα": "A1",
+   "όρεξη": "A1",
+   "φέτος": "A1",
+   "νόστιμος": "A1",
+   "πέρυσι": "A1",
+   "χαίρετε": "A1",
+   "σάντουιτς": "A1",
+   "πίτσα": "A1",
+   "καναπές": "A1",
+   "γραμμή": "A2",
+   "συνάδελφος": "A2",
+   "ασθένεια": "A2",
+   "συγγραφέας": "A2",
+   "φίδι": "A2",
+   "καθρέφτης": "A2",
+   "ημερολόγιο": "A2",
+   "ημερομηνία": "A2",
+   "φιλία": "A2",
+   "κουμπί": "A2",
+   "βιβλιοθήκη": "A2",
+   "μισθός": "A2",
+   "μεριά": "A2",
+   "γριά": "A2",
+   "σημερινός": "A2",
+   "φυτό": "A2",
+   "φύλλο": "A2",
+   "μεσάνυχτα": "A2",
+   "βαρύς": "A2",
+   "φιλικός": "A2",
+   "θέα": "A2",
+   "υπογραφή": "A2",
+   "χαμόγελο": "A2",
+   "γκαράζ": "A2",
+   "αγελάδα": "A2",
+   "ξανθός": "A2",
+   "στενός": "A2",
+   "έξοδος": "A2",
+   "τούρτα": "A2",
+   "θερμοκρασία": "A2",
+   "ίντερνετ": "A2",
+   "κοντινός": "A2",
+   "οθόνη": "A2",
+   "μπισκότο": "A2",
+   "γάντι": "A2",
+   "πείνα": "A2",
+   "τζάκι": "A2",
+   "ευχαρίστως": "A2",
+   "μόδα": "A2",
+   "ποντίκι": "A2",
+   "φρέσκος": "A2",
+   "βενζίνη": "A2",
+   "σπάνια": "A2",
+   "γνωστός": "A2",
+   "επιβάτης": "A2",
+   "συνταγή": "A2",
+   "παραμύθι": "A2",
+   "σακούλα": "A2",
+   "γυμνάσιο": "A2",
+   "πετσέτα": "A2",
+   "μπότα": "A2",
+   "πίτα": "A2",
+   "μακρύς": "A2",
+   "κάθισμα": "A2",
+   "σύννεφο": "A2",
+   "ενοίκιο": "A2",
+   "μαθηματικά": "A2",
+   "άμμος": "A2",
+   "κότα": "A2",
+   "αργός": "A2",
+   "μαλακός": "A2",
+   "άνετος": "A2",
+   "συνήθεια": "A2",
+   "δυσκολία": "A2",
+   "σακάκι": "A2",
+   "χαλί": "A2",
+   "λευκός": "A2",
+   "λιοντάρι": "A2",
+   "πάπια": "A2",
+   "χόρτο": "A2",
+   "λεωφόρος": "A2",
+   "παραγγελία": "A2",
+   "δύση": "A2",
+   "οδήγηση": "A2",
+   "πάρκινγκ": "A2",
+   "αγρότης": "A2",
+   "σάλτσα": "A2",
+   "μαϊμού": "A2",
+   "γαμπρός": "A2",
+   "χιούμορ": "A2",
+   "ντουλάπι": "A2",
+   "γραβάτα": "A2",
+   "δημοτικό": "A2",
+   "ρεπό": "A2",
+   "ψάρεμα": "A2",
+   "άρωμα": "A2",
+   "κιθάρα": "A2",
+   "πρόβατο": "A2",
+   "κουνέλι": "A2",
+   "έπιπλο": "A2",
+   "καθημερινά": "A2",
+   "λάμπα": "A2",
+   "συρτάρι": "A2",
+   "μπριζόλα": "A2",
+   "ελέφαντας": "A2",
+   "ψητός": "A2",
+   "νότος": "A2",
+   "βραδινό": "A2",
+   "καλάθι": "A2",
+   "επάγγελμα": "A2",
+   "ξαδέρφη": "A2",
+   "αρκούδα": "A2",
+   "γραμματέας": "A2",
+   "πάντοτε": "A2",
+   "ύστερα": "A2",
+   "έπειτα": "A2",
+   "ελληνικός": "A2",
+   "πιάνο": "A2",
+   "κέικ": "A2",
+   "προφορά": "A2",
+   "κανάλι": "B1",
+   "ακτή": "B1",
+   "δειλός": "B1",
+   "πιλότος": "B1",
+   "ζήτημα": "B1",
+   "υπολοχαγός": "B2",
+   "κώδικας": "B1",
+   "αλήθεια|noun": "A1",
+   "άγνωστος|adj": "A2",
+   "Κρήτη": "A1",
+   "Κύπρος": "A1",
+   "Αγγλία": "A1",
+   "Γαλλία": "A1",
+   "Ιταλία": "A1",
+   "Γερμανία": "A1",
+   "Θεσσαλονίκη": "A1",
+   "Πειραιάς": "A2",
+   "Πάτρα": "A2",
+   "πορτοκαλάδα": "A1",
+   "λαϊκή": "A2",
+   "Ευρώπη": "A2"
+  },
+  "spoken": {
+   "_doc": "second reading: the everyday spelling heads the entry and the other is accepted (alt); Κλικ στα Ελληνικά and Επικοινωνήστε Ελληνικά teach αδερφός, αδερφή",
+   "αδελφός": {
+    "to": "αδερφός",
+    "why": "αδερφός is the spoken standard; αδελφός (written, formal) accepted"
+   },
+   "αδελφή": {
+    "to": "αδερφή",
+    "why": "αδερφή is the spoken standard; αδελφή accepted"
+   },
+   "αδέλφι": {
+    "to": "αδέρφι",
+    "why": "αδέρφι is the spoken standard; αδέλφι accepted"
+   }
+  },
+  "alt": {
+   "_doc": "other spellings accepted for a headword (EL_WORDS alt)",
+   "αυγό": {
+    "forms": [
+     "αβγό"
+    ],
+    "why": "αβγό is the dictionary spelling (Τριανταφυλλίδης), αυγό the common one"
+   },
+   "εφτά": {
+    "forms": [
+     "επτά"
+    ],
+    "why": "both standard"
+   },
+   "οχτώ": {
+    "forms": [
+     "οκτώ"
+    ],
+    "why": "both standard"
+   },
+   "εννιά": {
+    "forms": [
+     "εννέα"
+    ],
+    "why": "both standard"
+   },
+   "δεκαεφτά": {
+    "forms": [
+     "δεκαεπτά"
+    ],
+    "why": "both standard"
+   },
+   "δεκαοχτώ": {
+    "forms": [
+     "δεκαοκτώ"
+    ],
+    "why": "both standard"
+   },
+   "δεκαεννιά": {
+    "forms": [
+     "δεκαεννέα"
+    ],
+    "why": "both standard"
+   },
+   "δύο": {
+    "forms": [
+     "δυο"
+    ],
+    "why": "δυο in speech"
+   },
+   "κανένας": {
+    "forms": [
+     "κανείς"
+    ],
+    "why": "both standard"
+   }
+  }
+ }
+}

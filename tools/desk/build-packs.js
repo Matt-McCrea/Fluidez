@@ -7,7 +7,7 @@
  * i on a question and w on a lesson are the app's ids of words it does have: shared/hoy.js sends them to the Words game. */
 'use strict';
 const fs = require('fs'), vm = require('vm'), path = require('path'), R = path.resolve(__dirname, '../..') + '/';
-const lang = process.argv[2], APP = { es: 'data', fr: 'francais/data', nl: 'nederlands/data', ru: 'russkiy/data', ar: 'arabiya/data', lev: 'arabiya/data', ga: 'gaeilge/data' }[lang];
+const lang = process.argv[2], APP = { es: 'data', fr: 'francais/data', nl: 'nederlands/data', ru: 'russkiy/data', ar: 'arabiya/data', lev: 'arabiya/data', ga: 'gaeilge/data', el: 'ellinika/data' }[lang];
 const OUTF = lang === 'lev' ? 'packs-lev.js' : 'packs.js';   // the Levantine packs sit beside the Standard ones in the Ṭalāqa app
 const PVAR = lang === 'lev' ? 'PRACTICE_PACKS_LEV' : 'PRACTICE_PACKS';   // and have a global of their own, so the two never take each other's place (shared/hoy.js packsVar)
 let expand = x => [x];
@@ -47,7 +47,7 @@ const KNOWN = {};
  * Told by the words of the options: those only English sentences use against those only the course's own sentences use. */
 const toks = t => (String(t).normalize('NFC').toLowerCase().match(/[\p{L}\p{M}']+/gu) || []).filter(x => x.length > 1 || /[aeiouy]/.test(x));
 const LEX = { en: new Map(), x: new Map(), ne: 0, nx: 0 }, marks = /[áéíóúñ¿¡àèùçâêîôûëïœ]/i, count = (m, t) => toks(t).forEach(w => m.set(w, (m.get(w) || 0) + 1));
-const foreignScript = lang === 'ru' ? /[а-яё]/i : lang === 'ar' || lang === 'lev' ? /[\u0621-\u064a]/ : null;
+const foreignScript = lang === 'ru' ? /[а-яё]/i : lang === 'ar' || lang === 'lev' ? /[\u0621-\u064a]/ : lang === 'el' ? /[α-ωάέήίόύώϊϋΐΰ]/i : null;
 function inLanguage(q, opts) {
   if (foreignScript) return opts.every(o => foreignScript.test(o));
   if (/what does .{0,30}(say|mean)|what is this in english|in english\?|which sound|how do you (say|read|pronounce) the|nearest to|is said|sounds? like/i.test(q.split('\n')[0]) && !opts.some(o => marks.test(o))) return false;

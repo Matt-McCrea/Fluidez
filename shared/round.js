@@ -1,6 +1,6 @@
 /* ============================================================================
  * ROUND: the one question round of the six practice apps (juegos, gaeilge, francais,
- * nederlands, russkiy, arabiya). Each app's own gameround.js is a few lines that say
+ * nederlands, russkiy, ellinika, arabiya). Each app's own gameround.js is a few lines that say
  * what differs: window.GameRound = Round.make({ ... }).
  *
  *   TWO SHAPES. Calm (cfg.count): N questions, no clock, scored by right answers and by
@@ -22,7 +22,7 @@
  *
  * Round.make(A). A = { UI, GC (shuffle, bandIndex), GI, GS, SRS, lang, dir, field (the item's key for the
  * foreign text), pair [word and phrase kinds], mix, words, phrases (kinds), near, opts(cfg) -> what the app's
- * dealer also wants, script (apps with another alphabet; see russkiy/js/gameround.js), keep (offer "Keep mine"),
+ * dealer also wants, script (apps with another alphabet; see russkiy/js/gameround.js, ellinika/js/gameround.js), keep (offer "Keep mine"),
  * topicLabel(topic), practise(topic, item) }.
  * ========================================================================== */
 window.Round = (function () {
