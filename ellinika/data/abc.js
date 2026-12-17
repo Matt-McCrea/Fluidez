@@ -144,6 +144,15 @@
     e: 'By hand: a small c on a bigger c, like a backwards 3. Not an English e.', s: 'σ inside a word; at the end of a word it is ς, a c with a tail below the line.' };
   /* What the chart calls a letter with two sounds. */
   var SHORT = { kh: 'kh, h', g: 'gh, y', s: 's, z' };
+  /* What a letter's card and page say below its sound line (letters.js say, less what the sound line
+   * already says): '' when the sound line says it all. */
+  var SAY = { a: '', e: 'Never the ee of be.', i: '', k: 'No puff of air after it. Before e and i it moves forward, as in key.',
+    m: 'The small one has a tail at the left: it is not a u.', o: 'Rounder than in English, and never oh.',
+    t: 'No puff of air after it. The tongue touches the back of the teeth.', ii: 'Looks like H or n, but says ee.',
+    r: 'Looks like P or p. One flick of the tongue tip, as in Scottish very.', y: 'Looks like Y or u, but says ee.',
+    dh: 'Never d.', th: '', l: 'A clear l, even at the end of a syllable.', p: 'No puff of air after it.',
+    s: 'At the end of a word it is written ς: the same letter.', z: 'Never dz or ts.', ks: 'Even at the start of a word.', f: '',
+    ps: 'Even at the start of a word: ψωμί is psomí.', oo: 'Not long.' };
   /* Example words per letter, readable as early as the letter is. */
   var EX = { a: [['μάτι', 'eye'], ['κακάο', 'cocoa']], e: [['μετά', 'after'], ['τότε', 'then']], i: [['κάτι', 'something'], ['τι', 'what']],
     k: [['κότα', 'hen'], ['κακάο', 'cocoa']], m: [['μάτι', 'eye'], ['ακόμα', 'still, yet']], o: [['κότα', 'hen'], ['τότε', 'then']], t: [['τότε', 'then'], ['μετά', 'after']],
@@ -154,9 +163,10 @@
     z: [['ζάχαρη', 'sugar'], ['βίζα', 'visa']], ks: [['ταξί', 'taxi'], ['έξι', 'six']], f: [['φίλος', 'friend'], ['εφτά', 'seven']],
     ps: [['ψωμί', 'bread'], ['ψάρι', 'fish']], oo: [['ώρα', 'hour; time'], ['τώρα', 'now']] };
 
-  /* THE PATH (research-script.md 1.1). Steps in teaching order: a few letters, or a sound rule. */
+  /* THE PATH (research-script.md 1.1). Steps in teaching order: a few letters, or a sound rule.
+   * The first step mixes vowels and consonants, so that its cards can show real words made of its own letters (κότα, κακάο). */
   var STEPS = [
-    { l: ['a', 'o', 'e', 'i'] }, { l: ['k', 'm', 't'] }, { r: ['tonos'] }, { r: ['double'] },
+    { l: ['a', 'o', 'k', 't'] }, { l: ['e', 'i', 'm'] }, { r: ['tonos'] }, { r: ['double'] },
     { l: ['n', 'r'] }, { l: ['ii', 'y'], r: ['isound'] }, { l: ['kh', 'v'], r: ['khsoft'] },
     { l: ['p', 'l', 's'], r: ['final'] }, { l: ['g', 'dh', 'th'], r: ['gsoft', 'th2'] }, { r: ['sz'] },
     { l: ['z', 'ks'] }, { l: ['f', 'ps', 'oo'], r: ['osound'] }, { r: ['hand'] },
@@ -256,7 +266,7 @@
   };
 
   var out = { words: W, steps: STEPS, rules: RULES, short: SHORT, out: OUT, twins: T, homophones: HOMO, syll: SY, as: AS, look: LOOK, sets: SETS, clash: CLASH, stroke: STROKE, hand: HAND,
-    small: SMALL, caps: CAPS, keyboard: KEYBOARD, ex: EX };
+    small: SMALL, caps: CAPS, keyboard: KEYBOARD, ex: EX, say: SAY };
   if (typeof module !== 'undefined' && module.exports) module.exports = out;
   else root.EL_ABC = out;
 })(this);

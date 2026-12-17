@@ -30,6 +30,7 @@ window.Backup = (function () {
     en: {
       title: 'Backup', lead: 'Keep your progress safe, or move it to another phone. Importing adds to what is here and never overwrites it.',
       export: 'Save a backup file', exported: 'Backup saved: ', exportNone: 'Nothing to back up yet.',
+      savedTo: '. It is in your Downloads folder (on an iPhone: the Files app, then Downloads).', sharedTo: '. It went where you chose to send it.',
       import: 'Load a backup file', importing: 'Reading the file...', bad: 'That file is not a backup from this app.',
       done: 'Merged ', keys: ' items. Reload to see them.', reload: 'Reload the app', back: 'Back',
       too: 'That file is too large.', empty: 'The file has nothing in it for this app.', share: 'Backup of '
@@ -37,6 +38,7 @@ window.Backup = (function () {
     es: {
       title: 'Copia de seguridad', lead: 'Guarda tu progreso o pásalo a otro teléfono. Al cargar una copia se suma a lo que hay y nunca se borra nada.',
       export: 'Guardar un archivo de copia', exported: 'Copia guardada: ', exportNone: 'Todavía no hay nada que guardar.',
+      savedTo: '. Está en tu carpeta de Descargas (en un iPhone: la app Archivos, luego Descargas).', sharedTo: '. Se guardó donde elegiste enviarla.',
       import: 'Cargar un archivo de copia', importing: 'Leyendo el archivo...', bad: 'Ese archivo no es una copia de esta app: ',
       done: 'Se unieron ', keys: ' elementos. Recarga para verlos.', reload: 'Recargar la app', back: 'Volver',
       too: 'El archivo es demasiado grande.', empty: 'El archivo no tiene nada para esta app.', share: 'Copia de '
@@ -183,7 +185,7 @@ window.Backup = (function () {
       var blob = new Blob([text], { type: 'application/json' });
       var file = (typeof File === 'function') ? new File([blob], name, { type: 'application/json' }) : null;
       if (file && navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
-        return navigator.share({ files: [file], title: name }).then(function () { return true; }, function (e) {
+        return navigator.share({ files: [file], title: name }).then(function () { return 'shared'; }, function (e) {
           if (e && e.name === 'AbortError') return false;
           return plainDownload(blob, name);
         });
@@ -196,7 +198,7 @@ window.Backup = (function () {
     a.href = url; a.download = name; a.style.display = 'none';
     document.body.appendChild(a); a.click();
     setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 1500);
-    return true;
+    return 'file';
   }
 
   function open(host, opts) {
@@ -218,8 +220,10 @@ window.Backup = (function () {
       var snap = snapshot(ns, opts.name);
       if (!Object.keys(snap.data).length) { say(T.exportNone); return; }
       var stamp = new Date().toISOString().slice(0, 10);
-      var fname = String(opts.name || ns).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-backup-' + stamp + '.json';
-      download(fname, JSON.stringify(snap)).then(function (done) { if (done !== false) say(T.exported + fname); });
+      // the accents come off, the letters stay (Áptaista gives aptaista, Ṭalāqa talaqa)
+      var base = String(opts.name || ns); if (base.normalize) base = base.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      var fname = base.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-backup-' + stamp + '.json';
+      download(fname, JSON.stringify(snap)).then(function (done) { if (done !== false) say(T.exported + fname + (done === 'shared' ? T.sharedTo : done === 'file' ? T.savedTo : '')); });
     });
     wrap.appendChild(ex);
 

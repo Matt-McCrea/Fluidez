@@ -23,7 +23,10 @@
  * Round.make(A). A = { UI, GC (shuffle, bandIndex), GI, GS, SRS, lang, dir, field (the item's key for the
  * foreign text), pair [word and phrase kinds], mix, words, phrases (kinds), near, opts(cfg) -> what the app's
  * dealer also wants, script (apps with another alphabet; see russkiy/js/gameround.js, ellinika/js/gameround.js), keep (offer "Keep mine"),
- * topicLabel(topic), practise(topic, item) }.
+ * topicLabel(topic), practise(topic, item), fbExtra(item, result) -> a node under the answer, or null }.
+ * cfg (optional, besides the usual): againLabel, backLabel (the end screen's two buttons); onFinish may return a node
+ * with .next { text, on }, which becomes the end screen's main button. item.optMean { option: words }: what a wrong
+ * option picked means, said under the answer.
  * ========================================================================== */
 window.Round = (function () {
   function el(tag, cls, text) {
@@ -253,7 +256,7 @@ window.Round = (function () {
       var holds = { fb: false, vis: false, kbd: false };
       var endAt = cfg.duration ? Date.now() + cfg.duration : null;
       var itemStart = 0, itemWindow = 0, current = null, resolved = true;
-      var raf = null, pendingContinue = null, lastTyped = '';
+      var raf = null, pendingContinue = null, lastTyped = '', lastPick = null;
 
       // ---- chrome ------------------------------------------------------------
       clear(host);
@@ -528,7 +531,7 @@ window.Round = (function () {
         if (counted && seen >= cfg.count && !again.length) { finish(); return; }
         clear(fbHost); clear(foot);
         live.textContent = '';
-        lastTyped = '';
+        lastTyped = ''; lastPick = null;
         shell.dataset.state = 'play';
         if (replay) {
           if (!replay.length) { finish(); return; }
@@ -782,6 +785,10 @@ window.Round = (function () {
           box.appendChild(alt);
         }
         if (item.others && item.others.length) box.appendChild(othersEl(item));
+        /* item.optMean { option: what it means }: a wrong option picked is said in words */
+        if (result === 'wrong' && lastPick != null && lastPick !== item.answer && item.optMean && item.optMean[lastPick]) box.appendChild(noteNode(item.optMean[lastPick], 'g-fb-picked'));
+        /* A.fbExtra(item, result): the app's own node under the answer (a card to read), or null */
+        if (A.fbExtra) { var fx = A.fbExtra(item, result); if (fx) box.appendChild(fx); }
         fbHost.appendChild(box);
 
         /* "Keep mine", the desk's rule: only on a typed phrase of two words or more that the app said no to, where nothing is known
@@ -957,6 +964,7 @@ window.Round = (function () {
           b.addEventListener('click', function () {
             if (resolved) return;
             var ok = o === item.answer;
+            lastPick = o;
             b.classList.add(ok ? 'right' : 'wrong');
             b.setAttribute('aria-label', (ok ? 'right: ' : 'you picked: ') + o);
             if (!ok) Array.prototype.forEach.call(opts.children, function (c) { if (c._val === item.answer) c.classList.add('right'); });
@@ -1328,8 +1336,9 @@ window.Round = (function () {
           acts.appendChild(re);
           again1.className = 'g-again g-second';
         }
-        /* Nine or ten right: one step further on (the app says which), and the same again stays second. */
-        var nx = !replay && counted && right >= 9 && right >= seen - 1 && hooks.next ? hooks.next(cfg) : null, nextB = null;
+        /* Nine or ten right: one step further on (the app says which), and the same again stays second.
+         * A round that answers to somebody else gives its own next step as said.next { text, on }. */
+        var nx = said && said.next ? said.next : !replay && counted && right >= 9 && right >= seen - 1 && hooks.next ? hooks.next(cfg) : null, nextB = null;
         if (nx) {
           nextB = el('button', 'g-again g-next', nx.text);
           nextB.type = 'button';
@@ -1350,7 +1359,7 @@ window.Round = (function () {
           card.appendChild(go);
           over.appendChild(card);
         }
-        var back = el('button', 'g-back', 'Back');
+        var back = el('button', 'g-back', cfg.backLabel || 'Back');
         back.type = 'button';
         back.addEventListener('click', function () { if (cfg.onExit) cfg.onExit(); });
         acts.appendChild(back);

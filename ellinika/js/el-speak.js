@@ -126,8 +126,17 @@ window.ELSpeak = (function () {
     t.push(rest);
     return t;
   }
-  /* Three wrong phrases: nothing with the same English, the same sound or the same script as the right one
-   * or as each other. `skip` lists phrase ids that must not appear. */
+  /* The meanings of an English line: its sentences, without brackets ("Hello. Goodbye. (polite)" gives hello, goodbye). */
+  function meanings(en) {
+    return String(en || '').replace(/\([^)]*\)/g, ' ').toLowerCase().split(/[.!?;]+/).map(function (x) { return x.replace(/[^a-z' ]+/g, ' ').replace(/\s+/g, ' ').trim(); }).filter(Boolean);
+  }
+  /* Two phrases that can say the same thing: one is never a wrong option for the other (Χαίρετε is a goodbye too). */
+  function overlap(a, b) {
+    var ma = meanings(a.en), mb = meanings(b.en);
+    return ma.some(function (x) { return mb.indexOf(x) !== -1; });
+  }
+  /* Three wrong phrases: nothing that shares a meaning, the sound or the script with the right one
+   * or with each other. `skip` lists phrase ids that must not appear. */
   function wrongOnes(pack, answerIds, rng, skip) {
     var want = answerIds.map(phraseOf).filter(Boolean);
     var out = [];
@@ -136,7 +145,7 @@ window.ELSpeak = (function () {
       var list = want.concat(out);
       for (var i = 0; i < list.length; i++) {
         var q = list[i];
-        if (q.id === o.id || q.en.toLowerCase() === o.en.toLowerCase() || trOf(q) === trOf(o) || same(textOf(q), textOf(o))) return true;
+        if (q.id === o.id || q.en.toLowerCase() === o.en.toLowerCase() || overlap(q, o) || trOf(q) === trOf(o) || same(textOf(q), textOf(o))) return true;
       }
       return false;
     }
@@ -349,7 +358,7 @@ window.ELSpeak = (function () {
     var go = el('button', 'arc-mode on hr-start');
     go.type = 'button';
     go.appendChild(el('b', null, 'Start'));
-    go.appendChild(el('span', null, '10 questions, 80% right to pass'));
+    go.appendChild(el('span', null, '10 questions. Pass with 80% right of the ones you tap. Say it questions are yours to mark and do not count.'));
     go.addEventListener('click', function () { startRound(n); });
     var modes = el('div', 'arc-modes arc-start');
     modes.appendChild(go);
@@ -362,29 +371,31 @@ window.ELSpeak = (function () {
     if (!pack) return;
     markStarted();
     var deal = dealer(n);
-    var graded = 0, right = 0;
+    var graded = 0, right = 0, said = 0;
     if (nav.round) nav.round();
     window.GameRound.run(host(), {
       key: 'speak:' + n, title: 'Speak ' + n, kind: 'speak', hue: HUE, count: ROUND, duration: null,
       draw: function () { lastItem = deal(); return lastItem; },
       onResolve: function (item, result) {
-        if (item.self) return;                         // self-marked: never counted
+        if (item.self) { said++; return; }             // self-marked: never counted
         graded++;
         if (result !== 'wrong') right++;
       },
-      againLabel: 'Try again', again: function () { startRound(n); },
+      againLabel: 'The whole pack again', again: function () { startRound(n); },
       onExit: function () { leave(); },
       onFinish: function () {
         var need = Math.ceil(graded * PASS_FRAC - 1e-9);
         var ok = graded > 0 && right >= need;
         var box = el('div', 'hr-result');
+        var counted = said ? el('p', 'g-over-note', 'Counted: the ' + graded + ' questions you tapped. The ' + (said === 1 ? 'Say it question was' : said + ' Say it questions were') + ' yours to mark and do not count.') : null;
         if (ok) {
           load().passed[n] = true; save();
-          box.appendChild(el('div', 'g-over-verdict pb', 'Pack ' + n + ' passed: ' + right + ' of ' + graded));
-          if (packN(n + 1)) box.appendChild(button('arc-btn on', 'Next pack →', function () { nav.push('card'); packCard(n + 1); }));
-          else box.appendChild(button('arc-btn on', 'Back to the packs', function () { leave(); }));
+          box.appendChild(el('div', 'g-over-verdict pb', 'Well done. Pack ' + n + ' passed: ' + right + ' of ' + graded + ' right'));
+          if (counted) box.appendChild(counted);
+          if (packN(n + 1)) box.next = { text: 'Next: pack ' + (n + 1), on: function () { nav.push('card'); packCard(n + 1); } };
         } else {
           box.appendChild(el('div', 'g-over-verdict', right + ' of ' + graded + ' right. ' + need + ' are needed to pass.'));
+          if (counted) box.appendChild(counted);
           box.appendChild(button('arc-btn', 'Read the pack again', function () { nav.push('card'); packCard(n); }));
         }
         return box;

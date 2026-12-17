@@ -83,7 +83,10 @@ window.ELConvo = (function () {
   /* How to name the learner's part: a role that starts with "You" (e.g. "You (a man)") is just "you". */
   function isYou(c) { return /^you\b/i.test(role(c, c.you)); }
   function bracket(c) { var m = /\([^)]*\)/.exec(role(c, c.you)); return m ? ' ' + m[0] : ''; }
-  function youPhrase(c) { return isYou(c) ? (bracket(c) ? 'you are ' + bracket(c).replace(/[()]/g, '').trim() : '') : 'you are the ' + role(c, c.you); }
+  /* A role inside a sentence: a job takes "the" and a small letter ("the kiosk owner"); a name stays as it is. */
+  var JOBS = /(owner|baker|waiter|waitress|pharmacist|driver|clerk|doctor|landlord|landlady|assistant|director|teacher|nurse|receptionist|guide|seller|neighbour|officer|manager|cashier|chef|mechanic|hairdresser|vet|dentist|guard|conductor|attendant)$/i;
+  function roleIn(r) { return JOBS.test(r) && !/^(Mrs?|Ms|Dr)\b/.test(r) ? 'the ' + r.charAt(0).toLowerCase() + r.slice(1) : r; }
+  function youPhrase(c) { return isYou(c) ? (bracket(c) ? 'you are ' + bracket(c).replace(/[()]/g, '').trim() : '') : 'you are ' + roleIn(role(c, c.you)); }
   function other(who) { return who === 'a' ? 'b' : 'a'; }
 
   // ---- the practise items ---------------------------------------------------------------------------
@@ -253,7 +256,7 @@ window.ELConvo = (function () {
     var led = scriptLed();
     var w = wrapEl();
     w.appendChild(top(c.en, function () { playToken++; if (origin) origin(); else nav().board(); }));
-    w.appendChild(el('p', 'arc-sub', [c.b || 'A1', (youPhrase(c) ? youPhrase(c) + ', ' : '') + 'talking to '].join(' · ') + role(c, other(c.you)) +
+    w.appendChild(el('p', 'arc-sub', [c.b || 'A1', (youPhrase(c) ? youPhrase(c) + ', ' : '') + 'talking to '].join(' · ') + roleIn(role(c, other(c.you))) +
       (passes(c.id) ? ' · done ✓' : '')));
     if (c.n) w.appendChild(UI.rich(el('p', 'sp-note'), c.n));
     var chips = el('div', 'sp-choose'), chat = el('div', 'cv-chat');
@@ -299,7 +302,7 @@ window.ELConvo = (function () {
       key: 'convo:' + id, title: c.en, kind: 'speak', hue: HUE, count: list.length, duration: null,
       draw: function () { lastItem = list[n++] || null; return lastItem; },
       onResolve: function (item, result) { graded++; if (result !== 'wrong') right++; },
-      againLabel: 'Try again', again: function () { practise(id); },
+      againLabel: 'The whole conversation again', again: function () { practise(id); }, backLabel: 'Back to the conversation',
       onExit: function () { open(id); },
       onFinish: function () {
         var need = Math.ceil(graded * PASS_FRAC - 1e-9);
@@ -307,15 +310,23 @@ window.ELConvo = (function () {
         var box = el('div', 'hr-result');
         if (ok) {
           load().passed[id] = passes(id) + 1; save();
-          box.appendChild(el('div', 'g-over-verdict pb', 'Passed: ' + right + ' of ' + graded));
-          box.appendChild(button('arc-btn on', 'Back to the conversation', function () { open(id); }));
+          box.appendChild(el('div', 'g-over-verdict pb', 'Well done. Passed: ' + right + ' of ' + graded + ' right'));
+          var nx = nextConvo(id);
+          if (nx) box.next = { text: 'Next: ' + nx.en, on: function () { open(nx.id); } };
         } else {
           box.appendChild(el('div', 'g-over-verdict', right + ' of ' + graded + ' right. ' + need + ' are needed to pass.'));
-          box.appendChild(button('arc-btn', 'Read it again', function () { open(id); }));
         }
         return box;
       }
     });
+  }
+
+  /* The conversation after this one that has not been passed yet, in the list's order. */
+  function nextConvo(id) {
+    var l = all(), at = -1;
+    l.forEach(function (c, i) { if (c.id === id) at = i; });
+    for (var k = 1; k < l.length; k++) { var c = l[(at + k) % l.length]; if (!passes(c.id)) return c; }
+    return null;
   }
 
   var VARIANTS = false;

@@ -235,7 +235,9 @@ const rng = () => { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed
   W.ELArcade.board();
   ok(/^Letters/.test(byCls('arc-jugar')[0].textContent), 'the Script home offers the letters games');
   byCls('arc-jugar')[0].click();
-  ok(byCls('abc-whob').length === 3 && byCls('arc-fail').length === 0, 'the letters games ask once: new, or not');
+  // "I am new" on the first open is the answer: the letters do not ask it again (walk 1, 17 Dec 2026)
+  ok(byCls('abc-whob').length === 0 && byCls('abc-path').length === 1 && byCls('arc-fail').length === 0, 'the letters games do not ask again after I am new');
+  ok(!/I can read some letters already/.test(allText()), 'nor offer "I can read some letters" before the first letter');
   W.ELArcade.board();
 }
 
@@ -253,7 +255,7 @@ W.Profile.markPlaced(); W.Profile.set('A1');
   W.ELArcade.allGames(); ok(byCls('arc-tile').length === 0, 'All games lists no game while the banks are empty');
   W.ELArcade.board(); W.ELArcade.progressPage(); ok(/Words/.test(allText()) && !byCls('arc-fail').length, 'Progress renders');
   W.ELArcade.cardScreen('nope'); ok(allText().indexOf('No card') !== -1, 'a missing card must say so');
-  W.ELArcade.levelPicker(); ok(byCls('arc-pick').length === 4, 'the level picker offers four bands');
+  W.ELArcade.levelPicker(); ok(byCls('arc-pick').length === 5 && /I am new/.test(byCls('arc-pick')[0].textContent), 'the level picker offers I am new and four bands');
   W.ELArcade.settings(); ok(allText().indexOf('Stress marks') === -1 && /Greek keyboard guide/.test(allText()) && /Wiktionary/.test(allText()), 'settings render, with the credits and no stress setting');
   W.ELArcade.checkRun(); ok(allText().length > 0 && !byCls('arc-fail').length, 'a check must not crash');
   W.ELArcade.board();

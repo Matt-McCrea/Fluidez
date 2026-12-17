@@ -36,6 +36,8 @@
  *   packsUrl  default 'data/packs.js'; sets window.PRACTICE_PACKS when it loads
  *   packsVar  optional: the global the pack file sets, when it is not PRACTICE_PACKS (two courses in one app, each its own)
  *   title     optional: the card's and the screens' title, when it is not Today
+ *   strings   optional: { key: text } in place of the default texts (STR below)
+ *   newLine   optional function (lesson 1's entry) -> the card's line for someone new, in place of "Start here. Lesson 1: ..."
  *   top       optional function (title) -> node: the app's own back bar
  *   onOpen    called when the card is tapped, before the screen draws (push history)
  *   onExit    called by the back button and by Done
@@ -76,7 +78,14 @@ window.Hoy = (function make() {
       hint: 'Hint: ', order: 'Put the words in order', tapOrder: 'tap the words in order', enough: 'That is enough for now. More tomorrow, or go on as long as you like.', allDue: 'That was all for today.',
       deskAt: 'Do this lesson on a computer first:', deskFirst: 'These questions practise lessons you have done on a computer:', newLead: 'Then come back here and practise it. Here are its first words.', did1: 'I have done lesson 1', ofLesson: 'This lesson: '
   };
-  function T() { if (CFG && CFG.title) { var o = {}; for (var k in STR) o[k] = STR[k]; o.title = CFG.title; return o; } return STR; }
+  function T() {
+    if (!CFG || (!CFG.title && !CFG.strings)) return STR;
+    var o = {}, k;
+    for (k in STR) o[k] = STR[k];
+    if (CFG.strings) for (k in CFG.strings) if (CFG.strings[k] != null) o[k] = CFG.strings[k];
+    if (CFG.title) o.title = CFG.title;
+    return o;
+  }
   function packsVar() { return (CFG && CFG.packsVar) || 'PRACTICE_PACKS'; }
 
   /* ---- small helpers ------------------------------------------------------ */
@@ -1052,7 +1061,7 @@ window.Hoy = (function make() {
         takeIn(at);
         var i = dueInfo();
         s.textContent = i.due ? dueLine(i.due) : i.fresh ? T().newOn + at.title : T().nothing;
-      } else if (isNew()) s.textContent = T().lesson1 + flat()[0].title;
+      } else if (isNew()) s.textContent = typeof CFG.newLine === 'function' ? CFG.newLine(flat()[0]) : T().lesson1 + flat()[0].title;
       else {
         // above the course's last level there is nothing to follow (the place can still be set at that level)
         var L = typeof CFG.level === 'function' ? CFG.level() : null, last = flat().length ? flat()[flat().length - 1].band : null;

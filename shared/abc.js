@@ -446,7 +446,7 @@ window.ABC = (function () {
       return 'Right ' + r + ' of ' + RIGHTS_NEEDED + ' times, in ' + k + ' of ' + KINDS_NEEDED + ' kinds of game' +
         (r === RIGHTS_NEEDED && k === KINDS_NEEDED ? '. One more right answer on another day.' : '.');
     }
-    var KNOWN_LINE = 'A letter is known when you have got it right 4 times, in 3 different kinds of game, on 2 different days. A miss takes two of the four away.';
+    var KNOWN_LINE = 'A letter is known after 4 right answers, in 3 kinds of game, on 2 different days. Each miss before then means 2 more right answers.';
     /* All the letters of a lesson of the course known: the lesson counts as passed. */
     function passLessons(now) {
       now.forEach(function (id) {
@@ -1331,7 +1331,7 @@ window.ABC = (function () {
         r.appendChild(nat(L.ch, 'abc-fb-ch'));
         var m = el('span', 'abc-fb-m');
         m.appendChild(el('b', null, L.snd ? L.snd + ', ' + L.name : L.name));
-        m.appendChild(lead ? el('span', null, hint(L)) : cfg.rich(el('span'), cur && cur.noMiss && cfg.shapeNote && cfg.shapeNote(L) ? cfg.shapeNote(L) : L.say));
+        m.appendChild(lead ? el('span', null, hint(L)) : cfg.rich(el('span'), cur && cur.noMiss && cfg.shapeNote && cfg.shapeNote(L) ? cfg.shapeNote(L) : L.say || hint(L)));
         r.appendChild(m);
         var sp = speaker(L.nm); if (sp) r.appendChild(sp);
         return r;
@@ -1637,7 +1637,18 @@ window.ABC = (function () {
           e.preventDefault();
           // the hint about holding a key is for a phone's own keyboard, once one is in use
           if (kn && window.matchMedia && window.matchMedia('(pointer: coarse)').matches) kn.hidden = false;
+          // a Latin key taken for the letter in its place: said, not done silently
+          var lat = e.key && e.key.length === 1 && /[A-Za-z]/.test(e.key) && ch.toLowerCase() !== e.key.toLowerCase() ? e.key.toUpperCase() : '';
+          var had = hintLine.hidden ? '' : hintLine.textContent;
           press(ch, byCh[ch] || byCh[cfg.keyOf(ch)]);
+          if (lat && !load().letterKeys) {
+            var look = !hintLine.hidden && hintLine.textContent !== had ? Array.prototype.slice.call(hintLine.childNodes) : [];   // "Look for ..." after a miss stays, below
+            clear(hintLine);
+            hintLine.appendChild(document.createTextNode('Your ' + lat + ' key typed ')); hintLine.appendChild(nat(ch, 'abc-key-n'));
+            hintLine.appendChild(document.createTextNode(', the letter in that place on the keyboard here. Tap Letter keys to see it.'));
+            if (look.length) { hintLine.appendChild(el('br')); look.forEach(function (n) { hintLine.appendChild(n); }); }
+            hintLine.hidden = false;
+          }
         };
       };
 
@@ -1969,7 +1980,6 @@ window.ABC = (function () {
           over.appendChild(el('h3', 'g-over-h', 'On the way'));
           over.appendChild(letterRow(coming, 'learning'));
         }
-        if (knew.length || coming.length) over.appendChild(el('p', 'abc-why', KNOWN_LINE));
         var row = el('div', 'abc-more');
         if (nx.again !== true) row.appendChild(button('abc-morebtn', 'Play again', function () { round(st || o.again ? { game: 'learn', step: o.step, title: o.title } : o); }));
         row.appendChild(button('abc-morebtn', 'Back to the letters', function () { o.onExit ? o.onExit() : hub(); }));
@@ -2029,11 +2039,11 @@ window.ABC = (function () {
         }
         function howCard() {
           load().ruleSeen = 1; save();
-          stage.appendChild(el('div', 'abc-ask', 'How it goes on'));
-          ['Only letters you have been shown are asked.',
-            'The next letters come when ' + NEED_RIGHT + ' of your last ' + NEED_OF + ' answers are right, in two kinds of game. After three rounds, ' + LONG_RIGHT + ' are enough.',
-            KNOWN_LINE + ' A miss makes it one to practise again.',
-            'You never go back a step. Nothing is locked: play any game, or tick the letters you can already read.'
+          stage.appendChild(el('div', 'abc-ask', 'How it works'));
+          ['You are only asked about letters you have been shown.',
+            'New letters come when ' + NEED_RIGHT + ' of your last ' + NEED_OF + ' answers are right, in at least two kinds of game. After three rounds on the same letters, ' + LONG_RIGHT + ' of ' + NEED_OF + ' is enough.',
+            KNOWN_LINE + ' A known letter goes back to practice only if you miss it in two kinds of game.',
+            'You never go back a step. Every game is open, and the few that need more letters say so. Already read some? Tick them on the chart.'
           ].forEach(function (t) { stage.appendChild(el('p', 'abc-lsay', t)); });
         }
         function start() { if (!o.again) introduce(cardL, cardR, st ? o.step : null); begin(); }
@@ -2075,7 +2085,7 @@ window.ABC = (function () {
       c.appendChild(el('small', 'abc-card1-nm', 'Its name: ' + L.name));
       box.appendChild(c);
       // not said twice: "a, as in father" is on the card already
-      if (L.say.replace(/[.,]/g, '') !== (L.snd + ' ' + hint(L)).replace(/[.,]/g, '')) box.appendChild(cfg.rich(el('p', 'abc-lsay'), L.say));
+      if (L.say && L.say.replace(/[.,]/g, '') !== (L.snd + ' ' + hint(L)).replace(/[.,]/g, '')) box.appendChild(cfg.rich(el('p', 'abc-lsay'), L.say));
       var ex = cardWord(id, sofar);
       if (ex) box.appendChild(wordRow(ex));
       say(L.nm);
@@ -2181,12 +2191,22 @@ window.ABC = (function () {
       return list[0] || null;
     }
     /* A game that the letters met so far cannot fill. */
+    /* What a game that cannot start yet is waiting for, in a few words. */
+    function needLine(g) {
+      if (g.key === 'look') return 'Needs two letters that look alike';
+      if (g.key === 'order') return 'Needs more letters';
+      if (g.wordy || g.key === 'listen' || g.key === 'keys' || g.key === 'apart' || g.key === 'join') return 'Needs words made of your letters';
+      return 'Needs the next step first';
+    }
     function needMore(g) {
       var p = pathThing();
       cfg.nav.sub();
       var w = wrapEl('abc-page');
       w.appendChild(topRow(g.en, backToHub));
-      w.appendChild(el('p', 'abc-lsay', g.en + ' needs a little more than you have met so far. Learn the next step, and it will have enough to play with.'));
+      var what = g.key === 'look' ? 'two letters that look alike, and you have not met a pair yet'
+        : needLine(g) === 'Needs words made of your letters' ? 'words made only of letters you have met, and there are not enough of them yet'
+        : needLine(g) === 'Needs more letters' ? 'more letters than you have met so far' : 'the next step of the path first';
+      w.appendChild(el('p', 'abc-lsay', g.en + ' needs ' + what + '. Learn the next step and it opens.'));
       if (p) {
         var b = button('abc-next wide', p.label + ': ' + p.name, p.go);
         w.appendChild(b);
@@ -2384,7 +2404,7 @@ window.ABC = (function () {
       }
       if (!metIds().length) {                                // before the first letter: one way in, and one for those who read
         w.appendChild(el('p', 'arc-sub', 'The games come with the first letters.'));
-        w.appendChild(button('arc-wtbtn', 'I can read some letters already', knowScreen));
+        if (load().who !== 'new') w.appendChild(button('arc-wtbtn', 'I can read some letters already', knowScreen));      // not asked again of someone who said they are new
         return;
       }
       w.appendChild(el('div', 'arc-group abc-ghead', 'Games with ' + (selMode() === 'met' ? 'the letters you have met' : 'the letters you chose')));
@@ -2435,7 +2455,7 @@ window.ABC = (function () {
         nm.appendChild(el('b', null, g.en));
         nm.appendChild(nat(g.native));
         b.appendChild(nm);
-        b.appendChild(el('span', 'abc-gline', off ? 'Turns the sound on' : few ? 'Needs a little more first' : g.line));
+        b.appendChild(el('span', 'abc-gline', off ? 'Turns the sound on' : few ? needLine(g) : g.line));
         var bt = bestText(g.key);
         if (bt) b.appendChild(el('span', 'abc-gbest', bt));
         grid.appendChild(b);
@@ -2547,7 +2567,7 @@ window.ABC = (function () {
         w.appendChild(bar);
         w.appendChild(button('arc-wtbtn', 'Back to the chart', function () { ticking = false; hub('chart'); }));
       }
-      else w.appendChild(el('p', 'arc-sub abc-few', 'Tap a letter to see it up close. ' + KNOWN_LINE + ' The four marks under a letter show how near it is.'));
+      else w.appendChild(el('p', 'arc-sub abc-few', 'Tap a letter to see it up close. The four marks under a letter show how near it is to known.'));
     }
 
     // ---- one letter up close
@@ -2575,11 +2595,13 @@ window.ABC = (function () {
       hero.appendChild(hm);
       var sp = speaker(L.nm, 'big'); if (sp) hero.appendChild(sp);
       w.appendChild(hero);
-      w.appendChild(cfg.rich(el('p', 'abc-lsay'), L.say));
-      var nr = el('p', 'abc-near');
-      if (st !== 'new') nr.appendChild(pips(id));
-      nr.appendChild(document.createTextNode(nearText(id)));
-      w.appendChild(nr);
+      if (L.say) w.appendChild(cfg.rich(el('p', 'abc-lsay'), L.say));
+      if (st !== 'new') {                                  // a new one: the tag says so already
+        var nr = el('p', 'abc-near');
+        nr.appendChild(pips(id));
+        nr.appendChild(document.createTextNode(nearText(id)));
+        w.appendChild(nr);
+      }
       w.appendChild(el('div', 'arc-group', 'Its shapes'));
       var sh = el('div', 'abc-shapes');
       if (cfg.rtl) sh.setAttribute('dir', 'rtl');
@@ -2610,7 +2632,7 @@ window.ABC = (function () {
       if (look.length) {
         w.appendChild(el('div', 'arc-group', 'Easily mixed up with'));
         var lr = el('div', 'abc-lrow left');
-        [id].concat(look).forEach(function (x) {
+        look.forEach(function (x) {
           var O = BY[x], b = button('abc-lchip', null, function () { if (cfg.has(O.nm)) cfg.play(O.nm); line.textContent = ''; line.appendChild(nat(O.ch)); line.appendChild(document.createTextNode(' ' + (O.snd ? O.snd + (hint(O) ? ', ' + hint(O) : '') : O.name))); }, O.name);
           if (x === id) b.setAttribute('data-me', '1');
           b.appendChild(nat(O.ch, 'abc-lchip-n'));

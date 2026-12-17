@@ -429,17 +429,17 @@ window.ELGrammata = (function () {
     runCfg({
       key: 'grammata:t', title: 'Letters ' + n, kind: 'grammata', hue: HUE, count: ROUND, duration: null,
       draw: function (rng) { return deal(rng); },
-      againLabel: 'Try again', again: function () { startLessonRound(n); },
+      againLabel: 'The whole lesson again', again: function () { startLessonRound(n); }, backLabel: 'Back to the lessons',
       onExit: function () { path(); },
       onFinish: function (r) {
         var ok = r.right >= PASS;
         var box = el('div', 'hr-result');
         if (ok) {
           var s = load(); s.passed[n] = true; save();
-          box.appendChild(el('div', 'g-over-verdict pb', 'Lesson ' + n + ' passed: ' + r.right + ' of ' + r.seen));
+          box.appendChild(el('div', 'g-over-verdict pb', 'Well done. Lesson ' + n + ' passed: ' + r.right + ' of ' + r.seen + ' right'));
           var nextL = lessonN(n + 1);
-          if (nextL) box.appendChild(button('arc-btn on', 'Next lesson →', function () { nav.push('card'); lessonCard(n + 1); }));
-          else box.appendChild(button('arc-btn on', 'Take the letters test →', function () { nav.push('exam'); examIntro(); }));
+          box.next = nextL ? { text: 'Next: lesson ' + (n + 1), on: function () { nav.push('card'); lessonCard(n + 1); } }
+            : { text: 'Next: the letters test', on: function () { nav.push('exam'); examIntro(); } };
         } else {
           box.appendChild(el('div', 'g-over-verdict', r.right + ' of ' + r.seen + ' right. ' + PASS + ' are needed to pass.'));
           box.appendChild(button('arc-btn', 'Read the card again', function () { nav.push('card'); lessonCard(n); }));
@@ -495,8 +495,8 @@ window.ELGrammata = (function () {
           if (!window.Profile.placed()) window.Profile.set('A1');          // reading the letters says nothing of the level
           window.Profile.markPlaced();
           save();
-          box.appendChild(el('div', 'g-over-verdict pb', 'Passed: ' + r.right + ' of ' + r.seen + '. The word and grammar games are open.'));
-          box.appendChild(button('arc-btn on', 'Open the word and grammar games →', function () { nav.board(); }));
+          box.appendChild(el('div', 'g-over-verdict pb', 'Well done. Passed: ' + r.right + ' of ' + r.seen + ' right. The word and grammar games are open.'));
+          box.next = { text: 'Next: the word and grammar games', on: function () { nav.board(); } };
         } else {
           save();
           box.appendChild(el('div', 'g-over-verdict', r.right + ' of ' + r.seen + '. ' + EXAM_PASS + ' are needed.'));

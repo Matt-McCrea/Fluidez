@@ -506,3 +506,58 @@ Appended by writers and second readers: unit, part, question.
 - The l3 box gap: 7 answers from 12 words; check no second word fits a gap.
 - Every fix line carries one mistake (the desk refuses an unchanged line), so the editing passage has no right-as-is lines.
 - Two «τού» (disambiguating accent before a verb) were rephrased because the gate refuses a one-syllable tonos.
+
+## b2-13
+- Every fix line carries one mistake (the desk refuses an unchanged line): the extra-word set has no "right as is" lines and the editing passage has ten lines, all with one error, against the outline's "2 right" and "one line right".
+- Formal register: «Με την παρούσα επιστολή υποβάλλω την υποψηφιότητά μου», «Αξιότιμη κυρία», «Με εκτίμηση», «Θα υπήρχε δυνατότητα τηλεργασίας;», «σύμβαση αορίστου χρόνου», «θα εκτιμηθεί» in an advert. Natural today?
+- «Εδώ μέσα το λέμε επιμέλεια» and «σας ζητάω να αφήσετε ένα νησί» from a publisher of sixty: natural, or too literary?
+- Sea words in the profile: «η θάλασσα είναι λάδι», «φουρτούνα», «μπουνάτσα», «καφεδάκι». Right sense and register for an islander?
+- αποδέχτηκα versus αποδέχθηκα: both accepted; «Αποδέχω» marked wrong. «προσλάβαμε» taught (stress off the augment in the plural), «προσέλαβαμε» marked wrong. Right?
+- «Το λέμε επιτυχία» of 5,000 copies and a first run of 2,000 in the talk: realistic for Greek literary fiction?
+- Distractor sentence in the exam text (dictionaries on the computer) was softened to a true statement; check it fits none of the three gaps.
+- l3 box gap: 7 answers from 12 words; check no second word fits a gap.
+- «τη φωνή της σου τη δίνουν μόνο οι άνθρωποι» was reworded to avoid a one-syllable tonos («σού»). Natural?
+
+## b2-09
+- *σταμάτησε να λειτουργήσει* is taught as wrong and «σταμάτησε να λειτουργεί» as right (PLAN: never the perfective after σταματάω); the editing set and one test item mark it. Agreed?
+- *η καταναλωτρία* marked wrong for «η καταναλώτρια»; and the feminine «η καταστηματάρχισσα» (outline word). Is the feminine in real use, or do people say «η καταστηματάρχης»?
+- -ότατος forms in use: ωραιότατος, σπουδαιότατος, σοβαρότατος, σημαντικότατος, ευγενικότατος, ησυχότατος, απλούστατος, βαθύτατος, φτηνότατος, νοστιμότατη. All natural in speech today?
+- «κοιμόνταν» (imperfect of κοιμάμαι) written in the story, «κοιμούνταν» not used. Right choice?
+- Old spelling in the 1881 ledger: «Πιάνον διά την νυχτερινήν σχολήν» and «κατά την υπόσχεσιν» (written monotonic). Plausible for a merchant's ledger of 1881?
+- «Ευχαριστούμε για την προτίμηση!» on a receipt, «Απόδειξη λιανικής πώλησης», «Δεν γίνονται δεκτά για επιστροφή», «Οι παραπάνω όροι δεν περιορίζουν τα δικαιώματα που σας δίνει ο νόμος». Natural shop wording?
+- «Καλώς την!» from Rosa at the door; «Να τα πούμε;» from carol singers. Right?
+- Every fix line carries one mistake (the desk refuses an unchanged line), so the editing passage and the extra-word set have no right-as-is lines, against the outline's "two lines right".
+- l3 box gap: 7 answers from 12 words; check no second word fits a gap (κουραμπιέδες against μελομακάρονα in «Ο Μάρκος έφαγε τόσους ___, που το σακάκι του έγινε άσπρο από τη ζάχαρη»).
+- «μάς», «τούς» (disambiguating accents) were rephrased away, because the gate refuses a one-syllable tonos.
+
+## b2-11 (ch59)
+- L2 uses «το ποτιστήρι» (watering can) where the outline had ποτιστήριο, which I could not attest; confirm ποτιστήρι is the everyday word and ποτιστήριο is rare or wrong.
+- «η σχολιάστρια» as the feminine of σχολιαστής: confirm it is in use.
+- Plural «οι καραβοκύρηδες» (unattested in Tatoeba and Wiktionary examples): confirm it is the usual plural.
+- «γλυκόξινος» for sweet and sour (a sauce, chicken): confirm it is the usual word.
+- Story: «Καραβοκύρης είναι κάποιος που έχει καράβι και κάνει τον κύριο»: confirm «κάνει τον κύριο» reads as a teenager's joke (plays the gentleman, acts the boss).
+- h2: the katharevousa example «ήτο πολύ ψύχος» (it was very cold); confirm it sounds like an 1870s diary, or suggest «έκαμνε ψύχος».
+- Test: «Ο Στέφανος ήτο εις την αποθήκην όλην την ημέραν.» as a made-up diary line; confirm the learned forms.
+
+## b2-12 (ch60)
+- «δίνω ακρόαση» taught for "I audition" (and «το ακροατήριο» for the audience). Is it the usual phrase, or would people say «περνάω από ακρόαση»?
+- t2 gap B: «αντί να ζουν τα δεκαέξι τους» (living their sixteenth year). Natural?
+- Not planted as errors, because careful writers use them: «λόγω του ότι», «διότι» opening a reply, «η απόφοιτη» (the test accepts «απόφοιτη» beside «απόφοιτος»). Older B2 points stand in for them in the editing and extra-word sets.
+- Every fix line carries one mistake (the desk refuses an unchanged line), against the outline's "two lines right".
+- The outline's exam distractor («Λόγω των πανελλαδικών, τα μουσικά σχολεία έκλεισαν σε όλη τη χώρα») is false about the real world, so it was replaced with a true one that fits no gap: «Κατά τη διάρκεια του καλοκαιριού, τα σχολεία μένουν κλειστά για σχεδόν τρεις μήνες.» Check that it fits none of the three gaps.
+- Gap A was rewritten from the outline («Μετά από έναν χρόνο, άλλαξε κατεύθυνση, δίχως να το πει...»), which clashed with Myrto changing stream after talking to her parents. It is now «Μέσα σε λίγες εβδομάδες κατάλαβε ότι είχε κάνει λάθος, δίχως να τολμήσει να το πει σε κανέναν.»
+- Real facts to confirm: streams from the second year of the γενικό λύκειο, chosen again in the third; ΕΠΑΛ pupils may sit the πανελλαδικές; music schools take pupils by entrance tests mainly into the first year of the γυμνάσιο, and into other years (the first year of the λύκειο included) only if places are free. The talk model on England: two years of three or four subjects from sixteen, applications to up to five universities with a personal statement.
+- «να μην χάσει» is accepted as an alternative beside «να μη χάσει» in Back again. Keep it, or refuse it?
+- l3 box gap: 7 answers from 12 words. Check that no second word fits a gap (υπέρ / εξαιτίας / λόγω are left over).
+- «Ποιο μάθημα σας άρεσε» was rephrased («Ποιο ήταν το αγαπημένο σας μάθημα»), because the gate asks for a second accent on «μάθημά σας» even where σας goes with the verb.
+
+## b2-10 (ch58)
+- Story: «η υπόσχεση ... πρέπει να δόθηκε σε κάποιον» (must have been given): confirm πρέπει να + aorist reads naturally here, or prefer «πρέπει να είχε δοθεί».
+- L3: «η αναμετάδοση» taught as rebroadcast (and relay); confirm a learner should not take it as live relay only.
+- t2: «ένα δωμάτιο τέσσερα επί τέσσερα» for a room four metres by four: confirm.
+- Dictation: «Καταβλήθηκε κάθε προσπάθεια να ενημερωθούν όλοι οι κάτοικοι»: confirm καταβάλλω κάθε προσπάθεια is the usual set phrase.
+- Test: «Επιβάλλεται να κλείσετε τα παράθυρα» glossed as "it is essential that": confirm the register.
+- Back piece and story: «τα (παλιά) βιβλία ακινήτων» for the old property registers; would a Syros archivist say «τα υποθηκοφυλακεία» or «τα κτηματολογικά βιβλία»?
+- Outline fixes: talk hint «Μη υπερβάλλεις» written «Μην υπερβάλλεις» (final-ν rule before a vowel); warm-up «Ποιο σταθμό» written «Ποιον σταθμό».
+- The desk cannot mark a line right as it stands, so the extra-word set (L1) and the editing set (L3) have one mistake on every line, where the outline asked for one or two right lines. The editing set moved from L2 to L3, as it uses διαφέρω and υποφέρω.
+- h1: the ledger quote «διά την νυχτερινήν σχολήν» keeps the old final ν before ν on purpose.

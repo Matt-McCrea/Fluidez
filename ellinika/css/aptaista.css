@@ -748,7 +748,7 @@ a.arc-mode { text-decoration:none; }
   margin:12px 0 0; padding:10px 14px; overflow-x:auto;
   border:1px solid var(--border); border-radius:12px; background:var(--panel);
 }
-.arc-ct-h { font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); padding:3px 0 5px; }
+.arc-ct-h { font-size:.78rem; font-weight:650; color:var(--muted); padding:3px 0 5px; overflow-wrap:anywhere; }
 .arc-ct-c { padding:3px 0; font-size:.95rem; }
 b.arc-ct-c { color:var(--muted); font-weight:600; }
 .arc-ex-ga { font-size:1rem; line-height:1.4; font-weight:600; }
@@ -1114,7 +1114,7 @@ h1, h2 { text-transform:none; letter-spacing:0; font-weight:700; }
 .abc-shape-n.el { font-size:2.2rem; line-height:1.5; white-space:nowrap; }
 .abc-shape-n.el.hand { font-size:2.1rem; }
 .abc-shape small { font-size:.72rem; color:var(--muted); }
-.abc-ex.el { font-size:1.5rem; min-width:38%; }
+.abc-ex.el { font-size:1.5rem; flex:0 0 44%; min-width:0; overflow-wrap:anywhere; }
 .abc-page .hr-word { padding:6px 12px; }
 .abc-page .abc-next { margin-top:20px; }
 .abc-spk { flex:none; min-width:44px; padding:0 8px; border:1px solid var(--border); border-radius:999px; background:var(--panel-2); color:var(--text); font-size:1.05rem; cursor:pointer; }
@@ -1228,7 +1228,7 @@ h1, h2 { text-transform:none; letter-spacing:0; font-weight:700; }
 @keyframes abc-hit { 0% { background:var(--g); color:#fff; } 100% { background:var(--panel); } }
 .abc-key.right { background:var(--good-bg); border-color:var(--good); color:var(--good); }
 .abc-key.wrong { background:var(--bad-bg); }
-.abc-key.hint { background:var(--good-bg); border-color:var(--good); box-shadow:0 0 0 2px var(--good); }
+.abc-key.hint { background:var(--panel-2); border-color:var(--accent); box-shadow:0 0 0 2px var(--accent); }
 .abc-keynote { font-size:.78rem; color:var(--muted); line-height:1.25; }
 .abc-line.keys { margin-bottom:4px; }
 
@@ -1402,10 +1402,31 @@ h1, h2 { text-transform:none; letter-spacing:0; font-weight:700; }
 
 .abc-type { display:flex; flex-direction:column; gap:6px; margin-top:auto; padding-top:8px; }
 .abc-input { width:100%; box-sizing:border-box; min-height:52px; padding:8px 12px; border:2px solid var(--accent); border-radius:10px; background:var(--panel); color:var(--text); font:inherit; font-size:1.5rem; text-align:center; }
-.abc-keyhint { text-align:center; font-size:.95rem; color:var(--good); }
+.abc-keyhint { text-align:center; font-size:.95rem; color:var(--text); }
 .abc-keyhint .ar { font-size:1.4rem; }
 .abc-addkb { margin:0; }
 .abc-addkb.flash { color:var(--bad); font-weight:600; }
 .abc-keytog { align-self:center; margin-top:8px; padding:6px 14px; border:1px solid var(--border); border-radius:999px; background:var(--panel); color:var(--muted); font:inherit; font-size:.85rem; cursor:pointer; }
 .abc-keytog.on { border-color:var(--accent); color:var(--text); }
 .abc-type[hidden], .abc-kb[hidden], .abc-keyhint[hidden] { display:none; }
+
+/* ---- walk 1 (17 Dec 2026) ---- */
+/* The Greek keyboard's top row is a row of letters, not one key with a note beside it (as in Russian). */
+.abc-kr.r0 { align-items:stretch; justify-content:center; gap:3px; }
+.abc-kr.r0 .abc-key { flex:1 1 0; min-height:50px; }
+/* The spiral band along the top takes 20px: the full-height screens end at the bottom of the phone, not below it. */
+#stage-host .g-shell { min-height:calc(100vh - env(safe-area-inset-top, 0px) - 20px); }
+@supports (height:100dvh) { #stage-host .g-shell { min-height:calc(100dvh - env(safe-area-inset-top, 0px) - var(--kb, 0px) - 20px); } }
+#stage-host .abc-shell { min-height:calc(100vh - env(safe-area-inset-top, 0px) - 20px); min-height:calc(100dvh - env(safe-area-inset-top, 0px) - 20px); }
+#stage-host .arc-stats:has(> .arc-start) { min-height:calc(100vh - env(safe-area-inset-top, 0px) - 20px); }
+@supports (height:100dvh) { #stage-host .arc-stats:has(> .arc-start) { min-height:calc(100dvh - env(safe-area-inset-top, 0px) - 20px); } }
+#stage-host .arc-place, #stage-host .arc-checkrun, #stage-host .arc-wt { min-height:calc(100vh - env(safe-area-inset-top, 0px) - 20px); }
+@supports (height:100dvh) { #stage-host .arc-place, #stage-host .arc-checkrun, #stage-host .arc-wt { min-height:calc(100dvh - env(safe-area-inset-top, 0px) - var(--kb, 0px) - 20px); } }
+/* The tick or cross of an answer sits at the right: the text keeps clear of it. */
+.g-opt.has-el, .g-opt.has-sp { padding-right:40px; }
+/* A question's card, over the round */
+.arc-over { position:fixed; inset:0; z-index:50; overflow-y:auto; background:var(--bg); padding-top:env(safe-area-inset-top, 0px); }
+.arc-over .arc-stats { max-width:620px; margin:0 auto; }
+.arc-over-back { display:block; width:100%; margin:18px 0 calc(24px + env(safe-area-inset-bottom, 0px)); }
+.g-cardlink { display:block; margin-top:0; }
+@media (max-width:360px) { .abc-fb { margin:0 -12px; padding-left:12px; padding-right:12px; } }

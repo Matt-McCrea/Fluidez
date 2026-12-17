@@ -73,6 +73,9 @@
   }
   function bandIx() { return GC.bandIndex(band()); }
   function band() { return window.Profile ? window.Profile.current() : 'A1'; }
+  /* The level as chosen: "New" for someone who chose I am new and is still at A1. */
+  function isNewbie() { return !!loadArc().newbie && band() === 'A1'; }
+  function levelName() { return isNewbie() ? 'New' : band(); }
 
   /* ---- sparkline: the last twenty scores, as a shape ------------------------ */
   function spark(scores, hue, w, h) {
@@ -190,12 +193,13 @@
     var SK = window.ELSpeak, talk = SK && SK.mode() === 'talk', open = unlocked();
     screen();
     autoMoveUp();
-    var o = { brand: brand(), level: band(), onLevel: function () { levelPicker(); }, above: SK ? SK.modeToggle() : null,
+    var o = { brand: brand(), level: levelName(), onLevel: function () { levelPicker(); }, above: SK ? SK.modeToggle() : null,
       hoy: hoyCard(), novice: GI.novice() || !open, cards: [guideNode()], rows: [] };
     if (talk) talkHome(o); else if (open) scriptHome(o); else lettersHome(o);
-    // someone new: a pack by sound or the first letters come first, Today (lesson 1 on the desk) after them
-    o.playFirst = !!(window.Hoy && window.Hoy.isNew && window.Hoy.isNew());
-    o.rows.push(SH.row('Settings', 'voice, tones, backup', function () { settings(); }));
+    /* Without a lesson done on the desk, Today is only the way to the full course on a computer: it comes after
+     * everything the phone itself starts with, never first. */
+    if (o.hoy && !deskStarted()) { o.rows.unshift(o.hoy); o.hoy = null; }
+    o.rows.push(SH.row('Settings', 'level, sound, keyboard, backup', function () { settings(); }));
     h.appendChild(SH.home(o));
   }
   // the speaking side: the next pack, then packs, conversations, phrases and the letters
@@ -241,6 +245,24 @@
       { en: 'Letters test', hue: gameByKey('grammata').hue, note: 'ready for the word games?', on: function () { pushView('exam'); B.examIntro(); } }];
     if (o.play.en === 'Letters') o.main.shift();               // it is the big one
     o.rows.push(SH.row('I can read Greek: open the word games', '', function () { readsIt(); }));
+  }
+  /* A lesson done on the desk, or a place on it set by hand. */
+  function deskStarted() {
+    function jget(k) { try { return JSON.parse(localStorage.getItem(k)) || null; } catch (e) { return null; } }
+    var d = jget('desk.el.prog'), h = jget('aptaista.hoy');
+    return !!((d && d.lastLesson) || (h && h.pos));
+  }
+  /* Anything done here on the phone: a pack passed, or a letter met. */
+  function phoneStarted() {
+    var SK = window.ELSpeak, A = window.ELAbc;
+    if (SK && SK.packs().some(function (k) { return SK.packDone(k.n); })) return true;
+    if (A && A.counts) { var c = A.counts(); if (c && (c.met || c.known || c.learning)) return true; }
+    return unlocked();
+  }
+  /* Today's line for someone with no lesson done on the desk. */
+  function todayNewLine(first) {
+    if (phoneStarted()) return 'The full course, on a computer, when you want more than practice';
+    return 'The full course, on a computer. It starts with ' + first.title;
   }
   function readsIt() { window.ELGrammata.openAll(); if (window.ELSpeak) window.ELSpeak.setMode('script'); board(); }
   function lastIs(k) { var a = loadArc(); a.last = k; saveArc(a); }
@@ -315,10 +337,12 @@
 
   /* ---- first open, the level test, the level ---- */
   var STARTS = [['A1', 'I know a little: words and a few phrases'], ['A2', 'I know some everyday phrases and read Greek letters'], ['B1', 'I can hold a simple conversation'], ['B2', 'I get by in most talk and reading']];
-  function chooseLevel(b, tested) {
+  function chooseLevel(b, tested, isNew) {
     var P = window.Profile, a = loadArc();
     P.set(b); P.markPlaced();
-    a.welcomed = true; saveArc(a);
+    a.welcomed = true;
+    if (isNew) a.newbie = true; else delete a.newbie;
+    saveArc(a);
     // a test vouches for the bands below; a lower level chosen by hand takes some of that back
     if (tested) P.setCredit(b);
     else if (GC.bandIndex(b) < GC.bandIndex(P.credit())) P.setCredit(b);
@@ -330,7 +354,11 @@
     var h = screen(), n = placementItems().length;
     h.appendChild(SH.welcome({ name: 'Áptaista', foreign: native('Καλώς ήρθατε'), lead: 'Practise Greek with short games. Speak is for speaking, with the sound written in Latin letters. Script is for the letters, and then the word and grammar games. You can change between them at any time.',
       isNew: 'Start at the beginning: first phrases by sound, and the letters a few at a time', levels: STARTS,
-      on: function (b, isNew) { chooseLevel(b); if (!isNew && GC.bandIndex(b) > 0 && window.ELSpeak) window.ELSpeak.setMode('script'); board(); if (isNew && window.Hoy) window.Hoy.startAtFirst(function () { if (VIEW === 'board') board(); }); },
+      on: function (b, isNew) {
+        chooseLevel(b, false, isNew);
+        // the letters do not ask again what the learner has just said
+        if (isNew && window.ELAbc && window.ELAbc.state) { var st = window.ELAbc.state(); if (!st.who) { st.who = 'new'; window.ELAbc.save(); } }
+        if (!isNew && GC.bandIndex(b) > 0 && window.ELSpeak) window.ELSpeak.setMode('script'); board(); if (isNew && window.Hoy) window.Hoy.startAtFirst(function () { if (VIEW === 'board') board(); }); },
       test: n >= 6 ? { n: n, note: 'It is in Greek letters. If you cannot read them, choose I am new', on: function () { placement(); } } : null }));
   }
   /* Three questions a band, the easiest first, in Greek letters (shared/shelf.js). */
@@ -1061,6 +1089,79 @@
     h.appendChild(wrap);
   }
 
+  /* A card's pages, into wrap: when it is used, how it is formed, the table, examples, the tip, irregular verbs. */
+  function cardBody(c, wrap) {
+    if (c.when && c.when.length) {
+      wrap.appendChild(el('div', 'arc-group', 'When it is used'));
+      var ul = el('ul', 'arc-when');
+      c.when.forEach(function (w) { ul.appendChild(UI.rich(el('li'), en(w))); });
+      wrap.appendChild(ul);
+    }
+    if (c.how) {
+      wrap.appendChild(el('div', 'arc-group', 'How it is formed'));
+      wrap.appendChild(UI.rich(el('p', 'arc-how'), en(c.how)));
+    }
+    if (c.table && c.table.rows && c.table.rows.length) {
+      var cols = Math.max((c.table.head || []).length, c.table.rows[0].length);
+      var tb = el('div', 'arc-ctable');
+      tb.style.setProperty('--cols', String(cols));
+      (c.table.head || []).forEach(function (hd) { tb.appendChild(UI.rich(el('span', 'arc-ct-h'), hd)); });
+      c.table.rows.forEach(function (row) {
+        row.forEach(function (cell, i) { tb.appendChild(UI.rich(el(i === 0 ? 'b' : 'span', 'arc-ct-c'), cell)); });
+      });
+      wrap.appendChild(tb);
+    }
+    if (c.ex && c.ex.length) {
+      wrap.appendChild(el('div', 'arc-group', 'Examples'));
+      c.ex.forEach(function (ex) {
+        var e = el('div', 'arc-ex');
+        var line = el('div', 'arc-ex-el');
+        line.appendChild(UI.gr(ex.el, 'big'));
+        var sp = UI.speaker(ex.el, 'el');
+        if (sp) line.appendChild(sp);
+        e.appendChild(line);
+        e.appendChild(UI.tr(EL.translit(ex.el), 'block'));
+        e.appendChild(UI.rich(el('div', 'arc-ex-en'), ex.en));
+        wrap.appendChild(e);
+      });
+    }
+    if (c.tip) {
+      wrap.appendChild(el('div', 'arc-group', 'Tip'));
+      wrap.appendChild(UI.rich(el('p', 'arc-how arc-tip'), en(c.tip)));
+    }
+    if (c.irr && c.irr.length) {
+      wrap.appendChild(el('div', 'arc-group', 'Irregular verbs (tap each)'));
+      wrap.appendChild(irrTabs(c.irr, UI.rich));
+    }
+  }
+  /* A question's own card over the round, without leaving it (the feedback's "Card: ..." button). */
+  function cardOver(key) {
+    var c = window.EL_CARDS && window.EL_CARDS[key];
+    if (!c) return;
+    var ov = el('div', 'arc-over'), wrap = el('div', 'arc-stats arc-tcard');
+    wrap.style.setProperty('--g', '#2f5d8a');
+    function close() { if (ov.parentNode) ov.parentNode.removeChild(ov); document.removeEventListener('keydown', esc, true); }
+    function esc(e) { if (e.key === 'Escape') { e.stopPropagation(); close(); } }
+    var top = el('div', 'arc-stats-top');
+    top.appendChild(button('arc-back', '←', close, 'Back to the question'));
+    top.appendChild(SH.title(el('h2'), en(c.name), c.name && c.name.el ? native(c.name.el) : null));
+    wrap.appendChild(top);
+    cardBody(c, wrap);
+    wrap.appendChild(button('arc-btn on arc-over-back', 'Back to the question', close));
+    ov.appendChild(wrap);
+    ov.setAttribute('role', 'dialog');
+    ov.setAttribute('aria-label', en(c.name));
+    document.body.appendChild(ov);
+    document.addEventListener('keydown', esc, true);
+    try { ov.scrollTop = 0; ov.querySelector('.arc-back').focus({ preventScroll: true }); } catch (e) {}
+  }
+  /* The button under a missed question that opens its own card, or null. */
+  function cardButton(item) {
+    var key = item && item.card;
+    if (!hasCard(key)) return null;
+    var b = button('g-peek g-cardlink', 'Card: ' + en(window.EL_CARDS[key].name), function () { cardOver(key); });
+    return b;
+  }
   function cardScreen(key, unit, noPush) {
     var c = window.EL_CARDS && window.EL_CARDS[key];
     if (noPush) VIEW = 'card'; else pushView('card', function () { cardScreen(key, unit, true); });
@@ -1070,50 +1171,8 @@
     var top = topBar(c ? en(c.name) : key, c && c.name ? c.name.el : null);
     wrap.appendChild(top);
 
-    if (c) {
-      if (c.when && c.when.length) {
-        wrap.appendChild(el('div', 'arc-group', 'When it is used'));
-        var ul = el('ul', 'arc-when');
-        c.when.forEach(function (w) { ul.appendChild(UI.rich(el('li'), en(w))); });
-        wrap.appendChild(ul);
-      }
-      if (c.how) {
-        wrap.appendChild(el('div', 'arc-group', 'How it is formed'));
-        wrap.appendChild(UI.rich(el('p', 'arc-how'), en(c.how)));
-      }
-      if (c.table && c.table.rows && c.table.rows.length) {
-        var cols = Math.max((c.table.head || []).length, c.table.rows[0].length);
-        var tb = el('div', 'arc-ctable');
-        tb.style.setProperty('--cols', String(cols));
-        (c.table.head || []).forEach(function (hd) { tb.appendChild(UI.rich(el('span', 'arc-ct-h'), hd)); });
-        c.table.rows.forEach(function (row) {
-          row.forEach(function (cell, i) { tb.appendChild(UI.rich(el(i === 0 ? 'b' : 'span', 'arc-ct-c'), cell)); });
-        });
-        wrap.appendChild(tb);
-      }
-      if (c.ex && c.ex.length) {
-        wrap.appendChild(el('div', 'arc-group', 'Examples'));
-        c.ex.forEach(function (ex) {
-          var e = el('div', 'arc-ex');
-          var line = el('div', 'arc-ex-el');
-          line.appendChild(UI.gr(ex.el, 'big'));
-          var sp = UI.speaker(ex.el, 'el');
-          if (sp) line.appendChild(sp);
-          e.appendChild(line);
-          e.appendChild(UI.tr(EL.translit(ex.el), 'block'));
-          e.appendChild(UI.rich(el('div', 'arc-ex-en'), ex.en));
-          wrap.appendChild(e);
-        });
-      }
-      if (c.tip) {
-        wrap.appendChild(el('div', 'arc-group', 'Tip'));
-        wrap.appendChild(UI.rich(el('p', 'arc-how arc-tip'), en(c.tip)));
-      }
-      if (c.irr && c.irr.length) {
-        wrap.appendChild(el('div', 'arc-group', 'Irregular verbs (tap each)'));
-        wrap.appendChild(irrTabs(c.irr, UI.rich));
-      }
-    } else {
+    if (c) cardBody(c, wrap);
+    else {
       wrap.appendChild(el('p', 'arc-sub', 'No card for this yet. Practise it all the same.'));
     }
 
@@ -1139,13 +1198,20 @@
     wrap.appendChild(topBar('Your level', null));
     wrap.appendChild(el('p', 'arc-sub', 'New words, phrases and sentences come first from this level. Explanations are in English at every level, with the Greek beside the titles.'));
     var list = el('div', 'arc-picks');
-    var cur = band();
+    var cur = band(), nb = isNewbie();
+    var nw = el('button', 'arc-pick' + (nb ? ' on' : ''));
+    nw.type = 'button';
+    nw.appendChild(el('b', null, 'I am new'));
+    nw.appendChild(el('span', null, nb ? 'your level now' : 'A1, from the very beginning'));
+    nw.addEventListener('click', function () { if (!nb) chooseLevel('A1', false, true); else window.Profile.markPlaced(); goBack(); });
+    list.appendChild(nw);
     window.Profile.all().forEach(function (pr) {
-      var b = el('button', 'arc-pick' + (pr.name === cur ? ' on' : ''));
+      var on = pr.name === cur && !nb;
+      var b = el('button', 'arc-pick' + (on ? ' on' : ''));
       b.type = 'button';
       b.appendChild(el('b', null, pr.label));
-      b.appendChild(el('span', null, pr.name === cur ? 'your level now' : ''));
-      b.addEventListener('click', function () { if (pr.name !== cur) chooseLevel(pr.name); else window.Profile.markPlaced(); goBack(); });
+      b.appendChild(el('span', null, on ? 'your level now' : ''));
+      b.addEventListener('click', function () { if (!on) chooseLevel(pr.name); else window.Profile.markPlaced(); goBack(); });
       list.appendChild(b);
     });
     wrap.appendChild(list);
@@ -1160,7 +1226,7 @@
     var wrap = el('div', 'arc-stats');
     wrap.appendChild(topBar('Settings'));
     var rows = el('div', 'arc-rows');
-    rows.appendChild(SH.row('Your level', band(), function () { levelPicker(); }));
+    rows.appendChild(SH.row('Your level', isNewbie() ? 'New (A1)' : band(), function () { levelPicker(); }));
     if (window.Backup) rows.appendChild(SH.row('Backup', '', backupOpen));
     wrap.appendChild(rows);
     wrap.appendChild(el('div', 'arc-group', 'Sound'));
@@ -1303,7 +1369,9 @@
         check: function (given, o) { return window.EL.check(given, [o.x].concat(o.alts || [])); },
         level: band, tr: function (t) { return lettersKnown() ? null : window.EL.translit(t); }, speaker: function (t) { return UI.speaker(t, 'el'); },
         onOpen: function () { pushView('hoy', function () { window.Hoy.open(host()); }); }, onExit: goBack,
-        top: function (t) { return topBar(t); }
+        top: function (t) { return topBar(t); },
+        newLine: todayNewLine,
+        strings: { deskAt: 'The full course is on a computer, at:', newLead: 'Do its lessons there, then practise them here. Lesson 1 starts with these words.' }
       });
     }
     return window.Hoy.card();
@@ -1333,7 +1401,7 @@
     window.Backup.open(host(), { ns: 'aptaista.', name: 'Áptaista', lang: 'en', top: function (t) { return topBar(t); } });
   }
 
-  window.ELArcade = { hoyCard: hoyCard, checkCard: checkCard, welcome: welcome, placement: placement, allGames: allGames, progressPage: progressPage, packsPage: packsPage, readsIt: readsIt, guideNode: guideFor, practisePhrases: practisePhrases, themeLabels: knownThemeLabel, board: board, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun, sheet: sheet,
+  window.ELArcade = { hoyCard: hoyCard, checkCard: checkCard, welcome: welcome, placement: placement, allGames: allGames, progressPage: progressPage, packsPage: packsPage, readsIt: readsIt, guideNode: guideFor, practisePhrases: practisePhrases, themeLabels: knownThemeLabel, board: board, knownScreen: knownScreen, cardScreen: cardScreen, cardButton: cardButton, checkRun: checkRun, sheet: sheet,
     GAMES: GAMES, levelPicker: levelPicker, settings: settings, startShelf: startShelf };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

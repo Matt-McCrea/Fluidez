@@ -62,7 +62,7 @@
         'Every vowel is short and full, with the accent or without: *ε* is the e of met, *ο* the o of lot, *ι* a short ee.',
         'A double letter is said once: *κόμμα* kóma.'],
         tip: 'Read each word aloud, leaning on the vowel with the accent.' },
-      words: [W('το', 'the (one thing)'), W('τα', 'the (several things)'), W('με', 'with; me'), W('τι', 'what'), W('κι', 'and (before a vowel)'), W('κάτι', 'something'),
+      words: [W('το', 'the (neuter)'), W('τα', 'the (neuter plural)'), W('με', 'with; me'), W('τι', 'what'), W('κι', 'and (before a vowel)'), W('κάτι', 'something'),
         W('μάτι', 'eye'), W('κότα', 'hen'), W('τότε', 'then'), W('μετά', 'after'), W('ακόμα', 'still, yet'), W('ότι', 'that (I said that)'), W('καμία', 'none, no'),
         W('κόμμα', 'comma; political party'), W('κακάο', 'cocoa')] },
     { n: 2, title: 'Η Ν Ρ Υ Χ Β', en: 'False friends: they look English and are not', letters: ['ii', 'n', 'r', 'y', 'kh', 'v'], rules: ['isound', 'khsoft'],

@@ -218,7 +218,7 @@ const strip = s => W.RU.strip(s);
   byCls('arc-seg-b').filter(b => /Chart/.test(b.textContent))[0].click();
   ok(byCls('abc-cc').length === 33, 'the chart has 33 letters');
   W.RUAbc.letterPage('zh');
-  ok(byCls('abc-shape').length === 4 && byCls('abc-lchip').length >= 3, 'a letter page: shapes and look-alikes');
+  ok(byCls('abc-shape').length === 4 && byCls('abc-lchip').length >= 2, 'a letter page: shapes and look-alikes (the letter itself is not one of them)');
   W.RUSpeak.setMode('talk'); W.RUArcade.board();
   ok(!!tileNamed('Letters'), 'Talk home offers the letters games');
   W.RUSpeak.setMode('script'); W.RUArcade.board();

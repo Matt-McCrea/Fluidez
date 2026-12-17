@@ -144,8 +144,8 @@ window.ELItems = (function () {
   var VFLOOR = { pres: 'A1', aor: 'A1', impf: 'A2', futC: 'A2', futS: 'A2', subj: 'A2', impC: 'A2', impS: 'A2', perf: 'B1', mpres: 'B1', maor: 'B1' };
   var VNOTE = {
     pres: 'the present: going on now, or a habit', aor: 'the simple past (aorist): once, finished', impf: 'the past continuous (imperfect): going on, or a habit',
-    futC: 'the future, continuing: θα and the present form', futS: 'the future, once: θα and the form that follows να', subj: 'να and the form for once',
-    impC: 'the command, continuing: keep doing it', impS: 'the command, once', perf: 'the perfect: έχω and the form that follows θα',
+    futC: 'the future continuous: θα and the present form', futS: 'the simple future: θα and the form that follows να', subj: 'να and the form for once',
+    impC: 'the continuous command: keep doing it', impS: 'the simple command: do it once', perf: 'the perfect: έχω and the form that follows θα',
     mpres: 'the passive, present', maor: 'the passive, simple past'
   };
   var VROWS = null, VROWS_N = -1, VBY = null;
@@ -172,8 +172,17 @@ window.ELItems = (function () {
     if (!f || !f[p]) return null;
     return [pre + f[p], altOf(v, key, p).map(function (x) { return pre + x; })];
   }
+  /* Verbs English does not put in the -ing form: "we know", never "we are knowing". */
+  var STATIVE = { know: 1, like: 1, love: 1, hate: 1, want: 1, need: 1, prefer: 1, understand: 1, believe: 1, mean: 1, seem: 1, belong: 1, own: 1, owe: 1,
+    contain: 1, cost: 1, matter: 1, exist: 1, remember: 1, forget: 1, recognise: 1, recognize: 1, realise: 1, realize: 1, suppose: 1, deserve: 1, consist: 1,
+    depend: 1, include: 1, resemble: 1, possess: 1, wish: 1, doubt: 1, hear: 1, see: 1, can: 1, must: 1, may: 1 };
   function cue(en, t, p, flip) {
     var X = p === 2 ? (flip ? 'he' : 'she') : PRON_EN[p], P = p;
+    if (STATIVE[en.h] || (en.h === 'have' && !en.rest)) {
+      if (t === 'pres') return X + ' ' + (p === 2 ? en.s : en.h) + en.rest;
+      if (t === 'impf') return X + ' ' + en.past + en.rest + ' (or used to ' + en.h + en.rest + ')';
+      if (t === 'futC') return X + ' will ' + en.h + en.rest + ' (for a while, or again and again)';
+    }
     switch (t) {
       case 'pres': return en.h === 'be' ? X + ' ' + BE_PRES[P] : X + ' ' + (p === 2 ? en.s : en.h) + en.rest + ' (or ' + BE_PRES[P] + ' ' + en.ing + en.rest + ')';
       case 'aor': return en.h === 'be' ? null : X + ' ' + en.past + en.rest + ' (once)';
@@ -291,12 +300,26 @@ window.ELItems = (function () {
   // a verb of a level the test vouches for is typed from the first time (its infinitive stands in the sentence)
   function vouched(g) { return g.k === 'rimata' && bandIx(g.b) < creditIx() && !((stateOf(gapId(g)) || {}).consecMiss > 0); }
   function gapItem(g, forceChoose) {
-    var id = gapId(g);
+    var id = gapId(g), options = shuffle((optionsOf(g) || [g.a]).slice());
     return { kind: g.k, play: (!forceChoose && (answeredRight(id) || vouched(g))) ? 'type' : 'choose', cefr: g.b || 'A1',
       topic: g.k + ':' + (g.t || ''), id: id, prompt: g.q.replace(/___+/g, '＿＿＿'), pEl: !g.lz,
       level: gapLevel(g, id), answer: g.a, accept: [g.a].concat(g.x || []),
-      options: shuffle((optionsOf(g) || [g.a]).slice()), optEl: true, cue: g.c || null,
+      options: options, optEl: true, cue: g.c || null, optMean: g.k === 'rimata' && g.v ? formMeanings(g, options) : null, card: g.card || null,
       sub: null, peek: g.e || null, easy: novice(), note: g.w || null, say: { t: g.lz ? g.a : sayText(g), v: 'el' }, bonus: 20 };
+  }
+  /* What each wrong form of a verb question means: "You picked έγραψες: you wrote (once), the simple past (aorist)." */
+  function formMeanings(g, options) {
+    if (!VBY) verbRows();
+    var rows = (VBY && VBY[g.v]) || [], out = {}, any = false;
+    function low(x) { return String(x).toLowerCase(); }
+    options.forEach(function (o) {
+      if (o === g.a) return;
+      var r = rows.filter(function (x) { return low(x.a) === low(o) || (x.x || []).some(function (y) { return low(y) === low(o); }); })[0];
+      if (!r) return;
+      out[o] = 'You picked ' + o + ': ' + r.q + ', ' + VNOTE[r.t].split(':')[0] + '.';
+      any = true;
+    });
+    return any ? out : null;
   }
   // opts.topics: t values to keep
   function gapPool(kind, opts) {

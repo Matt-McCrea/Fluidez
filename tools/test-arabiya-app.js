@@ -191,7 +191,7 @@ ok(typeof W.AR.play === 'function' && typeof W.AR.has === 'function', 'ar-audio 
   byCls('arc-seg-b').filter(b => /Chart/.test(b.textContent))[0].click();
   ok(byCls('abc-cc').length === 31, 'the chart has 31 letters');
   W.ARAbc.letterPage('ayn');
-  ok(byCls('abc-shape').length === 4 && byCls('abc-lchip').length >= 3, 'a letter page: shapes and look-alikes');
+  ok(byCls('abc-shape').length === 4 && byCls('abc-lchip').length >= 2, 'a letter page: shapes and look-alikes (the letter itself is not one of them)');
   W.ARSpeak.setMode('talk'); W.ARArcade.board();
   ok(!!tileNamed('Letters'), 'Talk home offers the letters games');
   if (keep) store['talaqa.mode'] = keep; else delete store['talaqa.mode'];

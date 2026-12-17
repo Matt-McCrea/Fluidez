@@ -26,7 +26,8 @@ window.ELAbc = (function () {
 
   // ---- the letters: those of the course, with their sound example and look-alikes -------
   var LET = (window.EL_LETTERS || []).map(function (l) {
-    return { id: l.id, ch: l.ch, up: l.up, fin: l.fin || null, nm: l.nm, name: l.name, snd: l.snd, short: (D.short || {})[l.id] || '', as: (D.as || {})[l.id] || '', say: l.say, lesson: l.lesson, look: (D.look || {})[l.id] || [] };
+    var say = D.say && D.say[l.id] != null ? D.say[l.id] : l.say;          // not what the sound line says already
+    return { id: l.id, ch: l.ch, up: l.up, fin: l.fin || null, nm: l.nm, name: l.name, snd: l.snd, short: (D.short || {})[l.id] || '', as: (D.as || {})[l.id] || '', say: say, lesson: l.lesson, look: (D.look || {})[l.id] || [] };
   });
   var IDCH = {}, BY = {};
   LET.forEach(function (l) { IDCH[l.ch] = l.id; BY[l.id] = l; if (l.fin) IDCH[l.fin] = l.id; });

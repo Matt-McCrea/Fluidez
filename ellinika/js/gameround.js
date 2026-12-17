@@ -22,6 +22,8 @@ window.GameRound = window.Round.make({
   },
   opts: function (cfg) { return { topics: cfg.topics, irr: cfg.irr, theme: cfg.theme, themes: cfg.themes, talk: cfg.talk, pv: cfg.pv }; },
   known: function (cfg) { return window.ELItems.knownCounts(cfg.kind); },
+  // after a miss: the question's own card (the vocative card for a vocative), opened over the round
+  fbExtra: function (item, result) { return result !== 'good' && window.ELArcade && window.ELArcade.cardButton ? window.ELArcade.cardButton(item) : null; },
   // what else the end screen says
   cover: function (cfg) {
     var GI = window.ELItems, out = [], c = cfg.kind === 'lexeis' && cfg.theme ? GI.coverage(cfg.theme).theme : null;
