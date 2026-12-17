@@ -42,7 +42,7 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     }
     out.push({ id: 'nonfinite', name: 'Other forms', te: 'другие формы', rows: [['infinitive', inf]].concat(v.pair ? [['aspect partner', v.pair]] : []) });
     return out;
-  } }, code: 'ru', latin: true, audioFile: 'audio.js', audioSuffix: '|ru', name: 'Russian', bcp: 'ru-RU', app: 'russkiy', appName: 'Svobodno', glob: 'RU', text: window.RU, data: ['verbs.js', 'words.js', 'nouns.js'], arrayForms: true,
+  } }, code: 'ru', latin: true, audioFile: 'audio.js', audioBase: 'https://matt-mccrea.github.io/fluidez-audio-ru/', audioSuffix: '|ru', name: 'Russian', bcp: 'ru-RU', app: 'russkiy', appName: 'Svobodno', glob: 'RU', text: window.RU, data: ['verbs.js', 'words.js', 'nouns.js'], arrayForms: true,
   accents: 'йцукенгшщзхъфывапролджэячсмитьбюё'.split(''), nearNote: 'Right, but look at the spelling',
   bare: function (s) { return String(s).normalize('NFC').replace(/\u0301/g, '').toLowerCase().replace(/ё/g, 'е'); },
   path: function (p, e) {
