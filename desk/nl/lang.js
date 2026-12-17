@@ -52,7 +52,7 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     out.push({ id: 'imp', name: 'Command', te: 'gebiedende wijs', rows: imp });
     out.push({ id: 'nonfinite', name: 'Other forms', te: 'overige vormen', rows: [['infinitive', (rf ? 'zich ' : '') + inf]].concat(teInf ? [['te-infinitive', teInf]] : [], f.vt ? [['present participle', f.vt]] : [], vd ? [['past participle', vd]] : [], sub) });
     return out;
-  } }, code: 'nl', name: 'Dutch', bcp: 'nl-NL', app: 'nederlands',
+  } }, code: 'nl', audioBase: 'https://matt-mccrea.github.io/fluidez-audio-nl/', name: 'Dutch', bcp: 'nl-NL', app: 'nederlands',
   /* English heads: can, must, may, shall take no to; a reflexive verb says so */
   extra: function (idx) { idx.list.forEach(function (e) { if (!e.verb) return; e.en = e.en.replace(/^to (can|must|may|shall)\b/, '$1'); if (e.x === 'gedragen') e.en = 'to behave (zich gedragen)'; if (e.x === 'herinneren') e.en = 'to remember (zich herinneren), remind'; }); },
   appName: 'Vlot', glob: 'NL', text: window.NL,
