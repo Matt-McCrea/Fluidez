@@ -1,0 +1,3615 @@
+{
+ "id": "a2-16",
+ "band": "A2",
+ "n": 16,
+ "title": "Somebody help us",
+ "names": [
+  "οδηγ",
+  "αά",
+  "ρκαρ",
+  "πουθεν",
+  "ιί",
+  "ποτ",
+  "αεάέ",
+  "εέ",
+  "ναν",
+  "νας",
+  "ις",
+  "καμ",
+  "Βαρδάκη",
+  "άκι",
+  "Κικής",
+  "σφίξω",
+  "χιλι",
+  "οό",
+  "μετρα",
+  "σκασε",
+  "ωο",
+  "ρεζ",
+  "ρβα",
+  "ση",
+  "ωώ",
+  "τηλεφων",
+  "ηή",
+  "στε",
+  "ρτε",
+  "αργ",
+  "σει",
+  "ποτα",
+  "σω",
+  "Ρόμπερτς",
+  "πάρκαρω"
+ ],
+ "goal": "Give polite orders with pronouns (Δώστε μου το, Μη μου το δώσετε), use κάποιος, κανένας, κάπου, πουθενά, and deal with a car: hiring, a breakdown, the traffic police.",
+ "canDo": [
+  "give polite orders and requests with one or two pronouns (Βοηθήστε μας! Δώστε μου το! Μην το ανοίξετε)",
+  "say someone, no one, somewhere, nowhere (κάποιος, κανένας, κάπου, πουθενά) with the right negative",
+  "hire a car and ask about insurance, petrol and tolls",
+  "explain a breakdown and ask for help on the road",
+  "understand a traffic police officer and answer politely"
+ ],
+ "lessons": [
+  {
+   "id": "a2-16-l1",
+   "title": "A car for three days",
+   "canDo": "hire a car, get petrol, park and talk about the motorway",
+   "intro": "Hiring a car, getting petrol, paying tolls and parking. νοικιάζω is the everyday word for rent and hire.",
+   "words": [
+    {
+     "x": "το αυτοκίνητο (του αυτοκινήτου)",
+     "en": "car"
+    },
+    {
+     "x": "το δίπλωμα (του διπλώματος)",
+     "en": "driving licence; diploma"
+    },
+    {
+     "x": "η ασφάλεια",
+     "en": "insurance; safety"
+    },
+    {
+     "x": "η βενζίνη",
+     "en": "petrol"
+    },
+    {
+     "x": "το βενζινάδικο",
+     "en": "petrol station"
+    },
+    {
+     "x": "το λάστιχο",
+     "en": "tyre; rubber, hose"
+    },
+    {
+     "x": "το τιμόνι (του τιμονιού)",
+     "en": "steering wheel"
+    },
+    {
+     "x": "το φρένο",
+     "en": "brake"
+    },
+    {
+     "x": "η εθνική οδός (της εθνικής οδού)",
+     "en": "national road, motorway"
+    },
+    {
+     "x": "τα διόδια (των διοδίων)",
+     "en": "tolls"
+    },
+    {
+     "x": "παρκάρω (πάρκαρα, θα παρκάρω)",
+     "en": "I park"
+    },
+    {
+     "x": "η ενοικίαση (οι ενοικιάσεις)",
+     "en": "hire, rental"
+    },
+    {
+     "x": "το πάρκινγκ (never changes)",
+     "en": "car park"
+    },
+    {
+     "x": "η ταχύτητα",
+     "en": "speed; gear"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Hiring a car"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Θα ήθελα να νοικιάσω ένα αυτοκίνητο για τρεις μέρες.</i> I'd like to hire a car for three days.",
+      "<i>Πόσο κάνει τη μέρα;</i> How much is it a day?",
+      "<i>Η τιμή περιλαμβάνει την ασφάλεια;</i> Does the price include insurance? (<i>περιλαμβάνει</i>: includes)",
+      "<i>Έχετε δίπλωμα;</i> Have you got a driving licence?",
+      "<i>Πού θα αφήσω το αυτοκίνητο;</i> Where do I leave the car?"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Signs and contracts use the formal <i>ενοικιάζω</i> and <i>η ενοικίαση</i>: <i>Ενοικιάσεις αυτοκινήτων</i>, car hire. The licence is <i>το δίπλωμα</i>, in full <i>το δίπλωμα οδήγησης</i>, and on forms <i>η άδεια οδήγησης</i>; <i>ο οδηγός</i> is the driver."
+    },
+    {
+     "t": "h",
+     "text": "The car and the road"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Greek",
+      "English"
+     ],
+     "rows": [
+      [
+       "το τιμόνι",
+       "steering wheel"
+      ],
+      [
+       "το φρένο",
+       "brake"
+      ],
+      [
+       "το λάστιχο",
+       "tyre"
+      ],
+      [
+       "η ταχύτητα",
+       "speed; gear"
+      ],
+      [
+       "η βενζίνη",
+       "petrol"
+      ],
+      [
+       "το βενζινάδικο",
+       "petrol station"
+      ],
+      [
+       "η εθνική οδός, η εθνική",
+       "the national road, the motorway"
+      ],
+      [
+       "τα διόδια",
+       "tolls"
+      ],
+      [
+       "το πάρκινγκ",
+       "car park"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>η εθνική οδός</i> is the national road, the motorway; in speech just <i>η εθνική</i>: <i>στην εθνική</i>, on the motorway. <i>τα διόδια</i> is plural. <i>η ταχύτητα</i> is speed, and also a gear: <i>πρώτη ταχύτητα</i>, first gear."
+    },
+    {
+     "t": "h",
+     "text": "Petrol and parking"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>βάζω βενζίνη</i>: get petrol (<i>Βάλαμε βενζίνη.</i> We got petrol.)",
+      "<i>Γεμίστε το, παρακαλώ.</i> Fill it up, please. To a friend: <i>Γέμισέ το.</i>",
+      "<i>Πού μπορώ να παρκάρω;</i> Where can I park?",
+      "<i>παρκάρω, πάρκαρα, παρκάραμε</i>; after <i>θα</i> and <i>να</i> it stays <i>παρκάρω</i>: <i>Θα παρκάρω εδώ.</i>",
+      "<i>το πάρκινγκ</i> never changes: <i>στο πάρκινγκ, τα πάρκινγκ</i>"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Θα ήθελα να νοικιάσω ένα μικρό αυτοκίνητο για μια εβδομάδα.",
+       "en": "I'd like to hire a small car for a week."
+      },
+      {
+       "x": "Το δίπλωμά μου είναι στην τσάντα.",
+       "en": "My licence is in my bag."
+      },
+      {
+       "x": "Βάλαμε βενζίνη πριν μπούμε στην εθνική.",
+       "en": "We got petrol before we went onto the motorway."
+      },
+      {
+       "x": "Τα διόδια είναι ακριβά.",
+       "en": "The tolls are expensive."
+      },
+      {
+       "x": "Δεν βρήκα πάρκινγκ, και πάρκαρα μακριά.",
+       "en": "I couldn't find a car park, and I parked a long way off."
+      },
+      {
+       "x": "Το φρένο δεν δουλεύει καλά.",
+       "en": "The brake isn't working well."
+      },
+      {
+       "x": "Στην πόλη οδηγώ με μικρή ταχύτητα.",
+       "en": "In town I drive slowly."
+      },
+      {
+       "x": "Ο Τομ ήταν στο τιμόνι.",
+       "en": "Tom was at the wheel."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Θα πάρκαρω εδώ</i> is wrong: <i>Θα παρκάρω εδώ</i>."
+    }
+   ],
+   "rules": [
+    "Θα ήθελα να νοικιάσω ένα αυτοκίνητο. νοικιάζω in speech; ενοικιάζω, η ενοικίαση on signs",
+    "βάζω βενζίνη: get petrol; τα διόδια: tolls, plural; στην εθνική: on the motorway",
+    "παρκάρω, πάρκαρα, θα παρκάρω; το πάρκινγκ never changes"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Car words",
+     "help": "Match each word to its meaning.",
+     "items": [
+      {
+       "x": "το τιμόνι",
+       "en": "steering wheel"
+      },
+      {
+       "x": "το φρένο",
+       "en": "brake"
+      },
+      {
+       "x": "το λάστιχο",
+       "en": "tyre"
+      },
+      {
+       "x": "η βενζίνη",
+       "en": "petrol"
+      },
+      {
+       "x": "τα διόδια",
+       "en": "tolls"
+      },
+      {
+       "x": "το δίπλωμα",
+       "en": "driving licence"
+      },
+      {
+       "x": "η ασφάλεια",
+       "en": "insurance"
+      },
+      {
+       "x": "το βενζινάδικο",
+       "en": "petrol station"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "What do you say?",
+     "help": "Pick the answer that fits.",
+     "items": [
+      {
+       "q": "You're at a car hire desk. What do you say?",
+       "options": [
+        "Θα ήθελα να πουλήσω ένα αυτοκίνητο.",
+        "Θα ήθελα να νοικιάσω ένα αυτοκίνητο.",
+        "Θα ήθελα να οδηγήσω ένα λεωφορείο."
+       ],
+       "answer": 1,
+       "why": "νοικιάζω = rent, hire."
+      },
+      {
+       "q": "The tank is nearly empty. What do you say to your friend?",
+       "options": [
+        "Πρέπει να πληρώσουμε διόδια.",
+        "Πρέπει να βρούμε πάρκινγκ.",
+        "Πρέπει να βάλουμε βενζίνη."
+       ],
+       "answer": 2,
+       "why": "βάζω βενζίνη = get petrol."
+      },
+      {
+       "q": "At the petrol station you want a full tank. What do you say to the attendant?",
+       "options": [
+        "Γεμίστε το, παρακαλώ.",
+        "Αλλάξτε το, παρακαλώ.",
+        "Παρκάρετέ το, παρακαλώ."
+       ],
+       "answer": 0,
+       "why": "γεμίζω = fill."
+      },
+      {
+       "q": "Το ___ δεν δουλεύει, και το αυτοκίνητο δεν σταματάει!",
+       "en": "The brake isn't working, and the car won't stop!",
+       "options": [
+        "τιμόνι",
+        "φρένο",
+        "πάρκινγκ"
+       ],
+       "answer": 1,
+       "why": "Stopping: το φρένο, the brake."
+      },
+      {
+       "q": "Υπάλληλος: Έχετε ___; Πελάτης: Ναι, ορίστε.",
+       "en": "Clerk: Have you got a driving licence? Customer: Yes, here you are.",
+       "options": [
+        "ταχύτητα",
+        "βενζινάδικο",
+        "δίπλωμα"
+       ],
+       "answer": 2,
+       "why": "το δίπλωμα = driving licence."
+      },
+      {
+       "x": "Η τιμή περιλαμβάνει την ασφάλεια και τα διόδια.",
+       "q": "What is included in the price?",
+       "options": [
+        "insurance and tolls",
+        "petrol and tolls",
+        "insurance and petrol"
+       ],
+       "answer": 0,
+       "why": "η ασφάλεια = insurance; τα διόδια = tolls."
+      },
+      {
+       "x": "Δεν βρήκα πάρκινγκ, και πάρκαρα δύο δρόμους πιο κάτω.",
+       "q": "Where did the speaker park?",
+       "options": [
+        "in a car park",
+        "two streets further down",
+        "outside the house"
+       ],
+       "answer": 1,
+       "why": "δύο δρόμους πιο κάτω = two streets further down."
+      },
+      {
+       "x": "Ο Τομ ήταν στο τιμόνι, και η Ίφη κοίταζε τον χάρτη.",
+       "q": "Who was driving?",
+       "options": [
+        "Ifi",
+        "a friend of Tom's",
+        "Tom"
+       ],
+       "answer": 2,
+       "why": "στο τιμόνι = at the wheel."
+      },
+      {
+       "x": "Στην εθνική πληρώσαμε διόδια τρεις φορές.",
+       "q": "What happened on the motorway?",
+       "options": [
+        "They got petrol three times.",
+        "They paid tolls three times.",
+        "They stopped three times to park."
+       ],
+       "answer": 1,
+       "why": "τα διόδια = tolls."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "On the road",
+     "help": "Write the Greek for the English in brackets.",
+     "items": [
+      {
+       "q": "Θα ήθελα να ___ ένα αυτοκίνητο για μια εβδομάδα. (hire)",
+       "x": "νοικιάσω",
+       "alts": [
+        "ενοικιάσω"
+       ],
+       "en": "I'd like to hire a car for a week.",
+       "why": "After να the second stem: νοικιάσω."
+      },
+      {
+       "q": "Χτες ___ μπροστά στο σινεμά. (I parked)",
+       "x": "πάρκαρα",
+       "alts": [
+        "παρκάρισα"
+       ],
+       "en": "Yesterday I parked in front of the cinema."
+      },
+      {
+       "q": "Στην εθνική πληρώσαμε ___. (tolls)",
+       "x": "διόδια",
+       "en": "On the motorway we paid tolls."
+      },
+      {
+       "q": "Βάλαμε ___ στο βενζινάδικο. (petrol)",
+       "x": "βενζίνη",
+       "en": "We got petrol at the petrol station."
+      },
+      {
+       "q": "Η τιμή περιλαμβάνει την ___; (insurance)",
+       "x": "ασφάλεια",
+       "en": "Does the price include insurance?"
+      },
+      {
+       "q": "Υπάρχει ___ εδώ κοντά; (petrol station)",
+       "x": "βενζινάδικο",
+       "en": "Is there a petrol station near here?"
+      },
+      {
+       "q": "Στο κέντρο δεν βρήκαμε ___. (car park)",
+       "x": "πάρκινγκ",
+       "en": "In the centre we didn't find a car park."
+      },
+      {
+       "q": "Ξέχασα το ___ στο σπίτι. (driving licence)",
+       "x": "δίπλωμα",
+       "alts": [
+        "δίπλωμα οδήγησης"
+       ],
+       "en": "I left my driving licence at home."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "I'd like to hire a car for three days.",
+       "x": "Θα ήθελα να νοικιάσω ένα αυτοκίνητο για τρεις μέρες.",
+       "alts": [
+        "Θα ήθελα να νοικιάσω ένα αυτοκίνητο για 3 μέρες.",
+        "Θα ήθελα να νοικιάσω αυτοκίνητο για τρεις μέρες.",
+        "Θα ήθελα να ενοικιάσω ένα αυτοκίνητο για τρεις μέρες.",
+        "Θα ήθελα να νοικιάσω ένα αυτοκίνητο για τρεις ημέρες."
+       ]
+      },
+      {
+       "en": "Does the price include insurance?",
+       "x": "Η τιμή περιλαμβάνει την ασφάλεια;",
+       "alts": [
+        "Περιλαμβάνει η τιμή την ασφάλεια;",
+        "Περιλαμβάνει την ασφάλεια η τιμή;",
+        "Η τιμή περιλαμβάνει και την ασφάλεια;"
+       ]
+      },
+      {
+       "en": "We got petrol at the petrol station.",
+       "x": "Βάλαμε βενζίνη στο βενζινάδικο.",
+       "alts": [
+        "Στο βενζινάδικο βάλαμε βενζίνη."
+       ]
+      },
+      {
+       "en": "Where can I park?",
+       "x": "Πού μπορώ να παρκάρω;",
+       "alts": [
+        "Πού να παρκάρω;"
+       ]
+      },
+      {
+       "en": "On the motorway we paid tolls.",
+       "x": "Στην εθνική πληρώσαμε διόδια.",
+       "alts": [
+        "Πληρώσαμε διόδια στην εθνική.",
+        "Στην εθνική οδό πληρώσαμε διόδια.",
+        "Πληρώσαμε διόδια στην εθνική οδό."
+       ]
+      },
+      {
+       "en": "Have you got a driving licence? (polite)",
+       "x": "Έχετε δίπλωμα;",
+       "alts": [
+        "Έχετε δίπλωμα οδήγησης;"
+       ]
+      },
+      {
+       "en": "Fill it up, please. (polite)",
+       "x": "Γεμίστε το, παρακαλώ.",
+       "alts": [
+        "Γεμίστε το παρακαλώ.",
+        "Παρακαλώ, γεμίστε το."
+       ]
+      },
+      {
+       "en": "I parked outside the bank.",
+       "x": "Πάρκαρα έξω από την τράπεζα.",
+       "alts": [
+        "Παρκάρισα έξω από την τράπεζα.",
+        "Έξω από την τράπεζα πάρκαρα."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two or three sentences: do you drive, have you got a car, and where do you park or get petrol?",
+       "checks": [
+        {
+         "label": "car: αυτοκίνητο",
+         "type": "contains",
+         "any": [
+          "αυτοκίνητο",
+          "αυτοκίνητα"
+         ]
+        },
+        {
+         "label": "drive or park: οδηγώ, παρκάρω",
+         "type": "regex",
+         "pattern": "(οδηγ|παρκ[αά]ρ|π[αά]ρκαρ)",
+         "flags": "i"
+        }
+       ],
+       "model": "Οδηγώ κάθε μέρα στη δουλειά. Έχω ένα μικρό αυτοκίνητο, και παρκάρω στον δρόμο έξω από το σπίτι μου. Βάζω βενζίνη στο βενζινάδικο της γειτονιάς μου."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-16-l2",
+   "title": "Is anybody there?",
+   "canDo": "say someone, no one, something, nothing, somewhere and nowhere, and explain a breakdown",
+   "intro": "Someone and no one, somewhere and nowhere (αόριστες αντωνυμίες). With a verb, the no words need δεν. Also words for a breakdown.",
+   "words": [
+    {
+     "x": "κάποιος, κάποια, κάποιο",
+     "en": "someone; some"
+    },
+    {
+     "x": "κανένας (κανείς), καμία, κανένα",
+     "en": "no one; no; any (in questions)"
+    },
+    {
+     "x": "πουθενά",
+     "en": "nowhere; anywhere"
+    },
+    {
+     "x": "κάπου",
+     "en": "somewhere"
+    },
+    {
+     "x": "κάπως",
+     "en": "somehow; rather, a bit"
+    },
+    {
+     "x": "ούτε",
+     "en": "nor, not even"
+    },
+    {
+     "x": "η βλάβη",
+     "en": "breakdown, fault"
+    },
+    {
+     "x": "η οδική βοήθεια",
+     "en": "roadside assistance"
+    },
+    {
+     "x": "το συνεργείο",
+     "en": "garage (for repairs)"
+    },
+    {
+     "x": "σπρώχνω (έσπρωξα)",
+     "en": "I push"
+    },
+    {
+     "x": "η ρεζέρβα",
+     "en": "spare tyre"
+    },
+    {
+     "x": "σκάω (έσκασα)",
+     "en": "I burst"
+    },
+    {
+     "x": "η άκρη",
+     "en": "edge, side"
+    },
+    {
+     "x": "ο κόσμος",
+     "en": "people; world"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Someone, something, somewhere"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "ο",
+      "η",
+      "το"
+     ],
+     "rows": [
+      [
+       "nominative",
+       "κάποιος",
+       "κάποια",
+       "κάποιο"
+      ],
+      [
+       "accusative",
+       "κάποιον",
+       "κάποια",
+       "κάποιο"
+      ],
+      [
+       "genitive",
+       "κάποιου",
+       "κάποιας",
+       "κάποιου"
+      ],
+      [
+       "plural",
+       "κάποιοι",
+       "κάποιες",
+       "κάποια"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>κάποιος</i>: someone (<i>Κάποιος χτυπάει την πόρτα.</i> Someone's knocking at the door.)",
+      "<i>κάποιος</i> + noun: some, a (<i>Κάποια μέρα θα πάω.</i> I'll go some day.)",
+      "<i>κάτι</i>: something",
+      "<i>κάπου</i>: somewhere",
+      "<i>κάπως</i>: somehow; a bit (<i>κάπως κουρασμένος</i>, a bit tired)"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "No one, nothing, nowhere"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Greek",
+      "with δεν",
+      "English"
+     ],
+     "rows": [
+      [
+       "κανένας, κανείς",
+       "Δεν ήρθε κανένας.",
+       "Nobody came."
+      ],
+      [
+       "τίποτα",
+       "Δεν είδα τίποτα.",
+       "I saw nothing."
+      ],
+      [
+       "πουθενά",
+       "Δεν το βρίσκω πουθενά.",
+       "I can't find it anywhere."
+      ],
+      [
+       "ποτέ",
+       "Δεν οδηγώ ποτέ.",
+       "I never drive."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "With a verb these words need <i>δεν</i> as well: Greek doubles the negative. Alone, as an answer, they mean no one, nothing, nowhere: <i>Ποιος ήρθε; Κανένας.</i> In a question they mean any: <i>Ήρθε κανείς;</i> Did anyone come?"
+    },
+    {
+     "t": "p",
+     "html": "<i>κανένας</i> goes like <i>ένας</i>: <i>κανένας, καμία, κανένα</i>; accusative <i>κανέναν, καμία, κανένα</i>. <i>κανείς</i> is the same as <i>κανένας</i>, and <i>καμιά</i> the same as <i>καμία</i>. Before a noun it means no, not one: <i>Δεν έχουμε κανένα πρόβλημα.</i> We haven't got any problem."
+    },
+    {
+     "t": "h",
+     "text": "ούτε"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ούτε εγώ.</i> Me neither. (<i>Δεν ξέρω. Ούτε εγώ.</i>)",
+      "<i>Δεν έφαγα ούτε ψωμί.</i> I didn't even eat bread.",
+      "<i>Δεν έχουμε νερό, ούτε φαγητό.</i> We've got no water, nor food."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "A breakdown"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Έχουμε βλάβη.</i> We've broken down.",
+      "<i>Έσκασε το λάστιχο.</i> We've got a flat tyre. (<i>σκάω, έσκασα</i>: burst)",
+      "<i>Πάμε στην άκρη.</i> Let's pull over. (<i>η άκρη</i>: the edge, the side)",
+      "<i>Πού είναι η ρεζέρβα;</i> Where's the spare tyre?",
+      "<i>Σπρώξτε!</i> Push! (<i>σπρώχνω, έσπρωξα</i>)",
+      "<i>Τηλεφώνησα στην οδική βοήθεια.</i> I phoned roadside assistance.",
+      "<i>Το αυτοκίνητο είναι στο συνεργείο.</i> The car is at the garage."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>ο κόσμος</i> is the world, and also people, a crowd. It's singular: <i>Έχει πολύ κόσμο.</i> It's crowded. <i>Δεν έχει κόσμο.</i> There's nobody about."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Κάποια μέρα θα πάμε στην Κρήτη.",
+       "en": "Some day we'll go to Crete."
+      },
+      {
+       "x": "Δεν είδα κανέναν στον δρόμο.",
+       "en": "I didn't see anyone on the road."
+      },
+      {
+       "x": "Ήρθε κανείς; Όχι, κανένας.",
+       "en": "Did anyone come? No, nobody."
+      },
+      {
+       "x": "Δεν βρίσκω το κλειδί πουθενά.",
+       "en": "I can't find the key anywhere."
+      },
+      {
+       "x": "Το άφησα κάπου στο αυτοκίνητο.",
+       "en": "I left it somewhere in the car."
+      },
+      {
+       "x": "Δεν θέλω τίποτα, ευχαριστώ.",
+       "en": "I don't want anything, thank you."
+      },
+      {
+       "x": "Είμαι κάπως κουρασμένη σήμερα.",
+       "en": "I'm a bit tired today."
+      },
+      {
+       "x": "Έχουμε βλάβη, και δεν έχει κόσμο πουθενά.",
+       "en": "We've broken down, and there's nobody about anywhere."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Ήρθε κανένας</i> for nobody came is wrong: <i>Δεν ήρθε κανένας</i>.<br><i>Βρήκα τίποτα</i> for I found nothing is wrong: <i>Δεν βρήκα τίποτα</i>.<br><i>Ήρθαν πολλοί κόσμοι</i> is wrong: <i>Ήρθε πολύς κόσμος</i>."
+    }
+   ],
+   "rules": [
+    "κάποιος, κάποια, κάποιο: someone, some; κάτι: something; κάπου: somewhere; κάπως: somehow, a bit",
+    "κανένας (κανείς), τίποτα, πουθενά, ποτέ: with a verb add δεν (Δεν ήρθε κανένας); alone: Κανένας; in a question: any",
+    "Έχουμε βλάβη. Έσκασε το λάστιχο. Πάμε στην άκρη. ο κόσμος is singular: πολύς κόσμος"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which word?",
+     "help": "Pick the word or line that fits.",
+     "items": [
+      {
+       "q": "___ χτυπάει την πόρτα.",
+       "en": "Someone is knocking at the door.",
+       "options": [
+        "Κάποιος",
+        "Κανένας",
+        "Τίποτα"
+       ],
+       "answer": 0,
+       "why": "κάποιος = someone."
+      },
+      {
+       "q": "Δεν ήρθε ___ στο σινεμά χτες.",
+       "en": "Nobody came to the cinema yesterday.",
+       "options": [
+        "κάποιος",
+        "πουθενά",
+        "κανένας"
+       ],
+       "answer": 2,
+       "why": "With δεν: κανένας, nobody."
+      },
+      {
+       "q": "Δεν βρίσκω τα γυαλιά μου ___.",
+       "en": "I can't find my glasses anywhere.",
+       "options": [
+        "κάπου",
+        "πουθενά",
+        "κάποιος"
+       ],
+       "answer": 1,
+       "why": "With δεν: πουθενά, anywhere."
+      },
+      {
+       "q": "Ψάχνω τα κλειδιά. Τα άφησα ___ στο σπίτι.",
+       "en": "I'm looking for the keys. I left them somewhere in the house.",
+       "options": [
+        "κάπου",
+        "πουθενά",
+        "κανένα"
+       ],
+       "answer": 0,
+       "why": "κάπου = somewhere."
+      },
+      {
+       "q": "Θέλετε κάτι; Όχι, ___, ευχαριστώ.",
+       "en": "Do you want something? No, nothing, thank you.",
+       "options": [
+        "κάτι",
+        "κάπως",
+        "τίποτα"
+       ],
+       "answer": 2,
+       "why": "τίποτα = nothing."
+      },
+      {
+       "q": "Δεν ξέρω να αλλάζω λάστιχο. ___ εγώ.",
+       "en": "I don't know how to change a tyre. Me neither.",
+       "options": [
+        "Κάποιος",
+        "Ούτε",
+        "Πουθενά"
+       ],
+       "answer": 1,
+       "why": "Ούτε εγώ = me neither."
+      },
+      {
+       "x": "Ήρθε κανείς από την οδική βοήθεια;",
+       "q": "What does the speaker want to know?",
+       "options": [
+        "why nobody came from roadside assistance",
+        "if anyone from roadside assistance has come",
+        "when roadside assistance will come"
+       ],
+       "answer": 1,
+       "why": "In a question κανείς = anyone."
+      },
+      {
+       "x": "Δεν έχει κόσμο στην παραλία σήμερα.",
+       "q": "What is the beach like today?",
+       "options": [
+        "crowded",
+        "dirty",
+        "empty"
+       ],
+       "answer": 2,
+       "why": "Δεν έχει κόσμο = there's nobody about."
+      },
+      {
+       "x": "Έσκασε το λάστιχο, αλλά η ρεζέρβα είναι καλή.",
+       "q": "What happened?",
+       "options": [
+        "A tyre burst, but there's a good spare.",
+        "The car ran out of petrol.",
+        "The spare tyre is flat too."
+       ],
+       "answer": 0,
+       "why": "έσκασε = burst; η ρεζέρβα = spare tyre."
+      },
+      {
+       "x": "Ο Νίκος είναι κάπως κουρασμένος σήμερα.",
+       "q": "How is Nikos today?",
+       "options": [
+        "very tired",
+        "a bit tired",
+        "not tired at all"
+       ],
+       "answer": 1,
+       "why": "κάπως = a bit."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "No one, nothing, nowhere",
+     "help": "Write the Greek for the English in brackets.",
+     "items": [
+      {
+       "q": "Δεν είδα ___ στον κήπο. (anyone)",
+       "x": "κανέναν",
+       "alts": [
+        "κανένα"
+       ],
+       "en": "I didn't see anyone in the garden.",
+       "why": "Accusative: κανέναν."
+      },
+      {
+       "q": "Δεν θέλω ___, ευχαριστώ. (anything)",
+       "x": "τίποτα",
+       "alts": [
+        "τίποτε"
+       ],
+       "en": "I don't want anything, thank you."
+      },
+      {
+       "q": "Δεν πήγαμε ___ το Σαββατοκύριακο. (anywhere)",
+       "x": "πουθενά",
+       "en": "We didn't go anywhere at the weekend."
+      },
+      {
+       "q": "Το κινητό μου είναι ___ στην τσάντα. (somewhere)",
+       "x": "κάπου",
+       "en": "My mobile is somewhere in the bag."
+      },
+      {
+       "q": "___ άφησε ένα γράμμα για σένα. (someone)",
+       "x": "Κάποιος",
+       "alts": [
+        "Κάποια"
+       ],
+       "en": "Someone left a letter for you."
+      },
+      {
+       "q": "Δεν έχουμε ___ πρόβλημα. (no)",
+       "x": "κανένα",
+       "en": "We haven't got any problem.",
+       "why": "το πρόβλημα is neuter: κανένα."
+      },
+      {
+       "q": "Ποιος τηλεφώνησε; ___. (nobody)",
+       "x": "Κανένας",
+       "alts": [
+        "Κανείς"
+       ],
+       "en": "Who phoned? Nobody.",
+       "why": "Alone, as an answer: no δεν."
+      },
+      {
+       "q": "Δεν ήπια ___ νερό όλη τη μέρα. (not even)",
+       "x": "ούτε",
+       "en": "I didn't even drink water all day."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put it in order",
+     "help": "Put the words in order.",
+     "items": [
+      {
+       "en": "Nobody came.",
+       "x": "Δεν ήρθε κανένας."
+      },
+      {
+       "en": "I can't find my keys anywhere.",
+       "x": "Δεν βρίσκω τα κλειδιά μου πουθενά."
+      },
+      {
+       "en": "We had a flat tyre on the motorway.",
+       "x": "Έσκασε το λάστιχο στην εθνική."
+      },
+      {
+       "en": "Someone has to push the car.",
+       "x": "Κάποιος πρέπει να σπρώξει το αυτοκίνητο."
+      },
+      {
+       "en": "The car is at the garage.",
+       "x": "Το αυτοκίνητο είναι στο συνεργείο."
+      },
+      {
+       "en": "There's nobody about here.",
+       "x": "Δεν έχει κόσμο εδώ."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "Did anyone phone?",
+       "x": "Τηλεφώνησε κανείς;",
+       "alts": [
+        "Τηλεφώνησε κανένας;"
+       ]
+      },
+      {
+       "en": "I didn't see anything.",
+       "x": "Δεν είδα τίποτα.",
+       "alts": [
+        "Εγώ δεν είδα τίποτα.",
+        "Δεν είδα τίποτε."
+       ]
+      },
+      {
+       "en": "We've broken down.",
+       "x": "Έχουμε βλάβη.",
+       "alts": [
+        "Έχουμε μια βλάβη.",
+        "Έχουμε μία βλάβη."
+       ]
+      },
+      {
+       "en": "Someone took my bag.",
+       "x": "Κάποιος πήρε την τσάντα μου.",
+       "alts": [
+        "Κάποια πήρε την τσάντα μου.",
+        "Πήρε κάποιος την τσάντα μου."
+       ]
+      },
+      {
+       "en": "Me neither.",
+       "x": "Ούτε εγώ.",
+       "alts": [
+        "Ούτε κι εγώ.",
+        "Ούτε και εγώ."
+       ]
+      },
+      {
+       "en": "I didn't go anywhere yesterday.",
+       "x": "Δεν πήγα πουθενά χτες.",
+       "alts": [
+        "Χτες δεν πήγα πουθενά.",
+        "Δεν πήγα πουθενά χθες.",
+        "Χθες δεν πήγα πουθενά.",
+        "Εγώ δεν πήγα πουθενά χτες."
+       ]
+      },
+      {
+       "en": "Let's pull over.",
+       "x": "Πάμε στην άκρη.",
+       "alts": [
+        "Ας πάμε στην άκρη.",
+        "Πάμε στην άκρη του δρόμου."
+       ]
+      },
+      {
+       "en": "It's very crowded at the beach.",
+       "x": "Έχει πολύ κόσμο στην παραλία.",
+       "alts": [
+        "Στην παραλία έχει πολύ κόσμο.",
+        "Η παραλία έχει πολύ κόσμο."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two or three sentences about last weekend: something you did, somewhere you didn't go, and something you didn't buy or see.",
+       "checks": [
+        {
+         "label": "a no word with δεν: δεν ... πουθενά, τίποτα, κανέναν",
+         "type": "regex",
+         "pattern": "δεν[^.;!]*(πουθεν[αά]|τ[ιί]ποτ[αεάέ]|καν[εέ]ναν?|καν[εέ]νας|καν[εέ][ιί]ς|καμ[ιί]α|ποτ[εέ])",
+         "flags": "i"
+        },
+        {
+         "label": "last weekend: το Σάββατο, την Κυριακή, το Σαββατοκύριακο",
+         "type": "contains",
+         "any": [
+          "Σάββατο",
+          "Κυριακή",
+          "Σαββατοκύριακο"
+         ]
+        }
+       ],
+       "model": "Το Σάββατο έμεινα στο σπίτι και δεν πήγα πουθενά, γιατί ήμουν κάπως κουρασμένη. Την Κυριακή ήπια καφέ με κάποιους φίλους στην πλατεία. Μετά πήγαμε στα μαγαζιά, αλλά δεν αγόρασα τίποτα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-16-l3",
+   "title": "Give it to me, don't open it",
+   "canDo": "give polite orders with pronouns and talk to the traffic police",
+   "intro": "Polite orders (εσείς) with weak pronouns, to do something and not to do it. Also words for a traffic check.",
+   "words": [
+    {
+     "x": "ο τροχονόμος, η τροχονόμος",
+     "en": "traffic police officer"
+    },
+    {
+     "x": "η τροχαία",
+     "en": "traffic police"
+    },
+    {
+     "x": "το πρόστιμο (του προστίμου)",
+     "en": "fine"
+    },
+    {
+     "x": "η κλήση (οι κλήσεις)",
+     "en": "(parking or speeding) ticket; call"
+    },
+    {
+     "x": "το όριο (του ορίου)",
+     "en": "limit"
+    },
+    {
+     "x": "ο έλεγχος (του ελέγχου)",
+     "en": "check, inspection"
+    },
+    {
+     "x": "η ζώνη",
+     "en": "seat belt; belt; zone"
+    },
+    {
+     "x": "ο πεζός",
+     "en": "pedestrian"
+    },
+    {
+     "x": "η διάβαση (οι διαβάσεις)",
+     "en": "(pedestrian) crossing"
+    },
+    {
+     "x": "προσπερνάω (προσπέρασα)",
+     "en": "I overtake"
+    },
+    {
+     "x": "ο κανόνας",
+     "en": "rule"
+    },
+    {
+     "x": "το ατύχημα (του ατυχήματος)",
+     "en": "accident"
+    },
+    {
+     "x": "ο αστυνομικός, η αστυνομικός",
+     "en": "police officer"
+    },
+    {
+     "x": "το φορτηγό",
+     "en": "lorry, truck"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Orders with pronouns (εσείς)"
+    },
+    {
+     "t": "p",
+     "html": "After an εσείς order (the imperative, προστακτική) the weak pronouns follow, as they do after an εσύ order: to whom first, then what."
+    },
+    {
+     "t": "table",
+     "head": [
+      "εσύ",
+      "εσείς",
+      "English"
+     ],
+     "rows": [
+      [
+       "Βοήθησέ με!",
+       "Βοηθήστε με!",
+       "Help me!"
+      ],
+      [
+       "Άκουσέ με.",
+       "Ακούστε με.",
+       "Listen to me."
+      ],
+      [
+       "Περίμενέ με.",
+       "Περιμένετέ με.",
+       "Wait for me."
+      ],
+      [
+       "Πες μου.",
+       "Πείτε μου.",
+       "Tell me."
+      ],
+      [
+       "Δώσε μου το.",
+       "Δώστε μου το.",
+       "Give it to me."
+      ],
+      [
+       "Φέρε μου τα.",
+       "Φέρτε μου τα.",
+       "Bring them to me."
+      ],
+      [
+       "Δείξε μου το.",
+       "Δείξτε μου το.",
+       "Show it to me."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "An order stressed on the third syllable from the end takes a second accent before the pronoun: <i>Περιμένετέ με, Παρκάρετέ το</i>. Some careful writers also write <i>Δώστε μού το</i>, and in speech you hear <i>Δώστε το μου</i>; typed answers accept both."
+    },
+    {
+     "t": "h",
+     "text": "Don't (εσείς)"
+    },
+    {
+     "t": "p",
+     "html": "For don't, use <i>μη(ν)</i> with the <i>-ετε</i> form you use after <i>θα</i>: <i>μη δώσετε, μην ανοίξετε</i>. The pronouns go in front of the verb, to whom first."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Do it",
+      "Don't",
+      "English"
+     ],
+     "rows": [
+      [
+       "Δώστε μου το.",
+       "Μη μου το δώσετε.",
+       "give it to me"
+      ],
+      [
+       "Ανοίξτε το.",
+       "Μην το ανοίξετε.",
+       "open it"
+      ],
+      [
+       "Αφήστε το εδώ.",
+       "Μην το αφήσετε εδώ.",
+       "leave it here"
+      ],
+      [
+       "Πείτε του το.",
+       "Μην του το πείτε.",
+       "tell him"
+      ],
+      [
+       "Πάρτε τα.",
+       "Μην τα πάρετε.",
+       "take them"
+      ],
+      [
+       "Σπρώξτε το.",
+       "Μην το σπρώξετε.",
+       "push it"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>μην</i> before a vowel and before κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ (<i>μην το</i>), <i>μη</i> elsewhere (<i>μη μου</i>); typed answers accept both. <i>Μην ανησυχείτε</i> (don't worry) is a fixed phrase, like <i>Μην ανησυχείς</i>."
+    },
+    {
+     "t": "h",
+     "text": "A traffic check"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Τα χαρτιά σας, παρακαλώ.</i> Your papers, please. (<i>τα χαρτιά</i>: papers, documents)",
+      "<i>Δείξτε μου το δίπλωμά σας.</i> Show me your licence.",
+      "<i>Βάλτε τη ζώνη σας.</i> Put your seat belt on.",
+      "<i>Το όριο εδώ είναι ενενήντα.</i> The limit here is ninety.",
+      "<i>Τρέχατε.</i> You were going too fast. (<i>τρέχω</i>: run; drive fast)",
+      "<i>Θα σας κόψω κλήση.</i> I'll give you a ticket. (<i>κόβω, έκοψα</i>: cut)",
+      "<i>Μην προσπεράσετε εδώ.</i> Don't overtake here."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>η τροχαία</i> is the traffic police; an officer is <i>ο τροχονόμος</i> or <i>ο αστυνομικός</i>, and a woman <i>η τροχονόμος, η αστυνομικός</i>. <i>η κλήση</i> is a ticket, and also a phone call. <i>το ατύχημα, του ατυχήματος</i> goes like <i>το δίπλωμα</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Βοηθήστε μας, παρακαλώ! Έσκασε το λάστιχο.",
+       "en": "Help us, please! We've got a flat tyre."
+      },
+      {
+       "x": "Περιμένετέ με εδώ, θα γυρίσω αμέσως.",
+       "en": "Wait for me here, I'll be right back."
+      },
+      {
+       "x": "Το δίπλωμα; Δώστε μου το, παρακαλώ.",
+       "en": "The licence? Give it to me, please."
+      },
+      {
+       "x": "Τα κλειδιά; Μη μου τα δώσετε ακόμα.",
+       "en": "The keys? Don't give them to me yet."
+      },
+      {
+       "x": "Αυτό το κουτί είναι παλιό. Μην το ανοίξετε.",
+       "en": "This box is old. Don't open it."
+      },
+      {
+       "x": "Ο τροχονόμος σταμάτησε το φορτηγό για έλεγχο.",
+       "en": "The traffic officer stopped the lorry for a check."
+      },
+      {
+       "x": "Το όριο ταχύτητας στην πόλη είναι πενήντα.",
+       "en": "The speed limit in town is fifty."
+      },
+      {
+       "x": "Ένα φορτηγό προσπέρασε το αυτοκίνητό μας.",
+       "en": "A lorry overtook our car."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Μου το δώστε</i> is wrong: <i>Δώστε μου το</i>.<br><i>Μη δώσετέ μου το</i> is wrong: <i>Μη μου το δώσετε</i>.<br><i>Μην ανοίξτε το</i> is wrong: <i>Μην το ανοίξετε</i>."
+    }
+   ],
+   "rules": [
+    "After an εσείς order the pronouns follow, to whom first: Δώστε μου το. Περιμένετέ με.",
+    "Don't: μη(ν) + the -ετε form, pronouns in front: Μη μου το δώσετε. Μην το ανοίξετε.",
+    "η τροχαία; ο τροχονόμος; η κλήση: a ticket, a call. Τα χαρτιά σας, παρακαλώ. Θα σας κόψω κλήση."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which order?",
+     "help": "Pick the form that fits.",
+     "items": [
+      {
+       "q": "Το κλειδί; ___, παρακαλώ.",
+       "en": "The key? Give it to me, please. (polite)",
+       "options": [
+        "Μου το δώστε",
+        "Δώστε μου το",
+        "Δώστε μου τον"
+       ],
+       "answer": 1,
+       "why": "After the order: Δώστε μου το."
+      },
+      {
+       "q": "Το γράμμα είναι για την κυρία Κική. ___!",
+       "en": "The letter is for Mrs Kiki. Don't open it! (polite)",
+       "options": [
+        "Μην το ανοίξετε",
+        "Μην ανοίξτε το",
+        "Μην το ανοίξτε"
+       ],
+       "answer": 0,
+       "why": "μην + the -ετε form, the pronoun in front."
+      },
+      {
+       "q": "Τα χαρτιά; ___ αύριο, παρακαλώ.",
+       "en": "The papers? Bring them to me tomorrow, please. (polite)",
+       "options": [
+        "Μου τα φέρτε",
+        "Φέρτε μου το",
+        "Φέρτε μου τα"
+       ],
+       "answer": 2,
+       "why": "Them: τα, after the order."
+      },
+      {
+       "q": "Τα κλειδιά; ___ ακόμα.",
+       "en": "The keys? Don't give them to me yet. (polite)",
+       "options": [
+        "Μη δώσετέ μου τα",
+        "Μη μου τα δώσετε",
+        "Μη μου τα δώστε"
+       ],
+       "answer": 1,
+       "why": "After μη both pronouns go in front."
+      },
+      {
+       "q": "Ο ___ μας ζήτησε το δίπλωμα.",
+       "en": "The traffic officer asked us for the licence.",
+       "options": [
+        "πεζός",
+        "κανόνας",
+        "τροχονόμος"
+       ],
+       "answer": 2,
+       "why": "ο τροχονόμος = traffic police officer."
+      },
+      {
+       "q": "Το ___ εδώ είναι ενενήντα.",
+       "en": "The limit here is ninety.",
+       "options": [
+        "όριο",
+        "πρόστιμο",
+        "ατύχημα"
+       ],
+       "answer": 0,
+       "why": "το όριο = limit."
+      },
+      {
+       "x": "Ο αστυνομικός δεν μας έκοψε κλήση.",
+       "q": "What happened?",
+       "options": [
+        "We got a ticket.",
+        "We didn't get a ticket.",
+        "We paid a fine."
+       ],
+       "answer": 1,
+       "why": "δεν ... κλήση = no ticket."
+      },
+      {
+       "x": "Περάστε από τη διάβαση, όχι από τη μέση του δρόμου.",
+       "q": "Where should you cross?",
+       "options": [
+        "in the middle of the road",
+        "at the lights",
+        "at the crossing"
+       ],
+       "answer": 2,
+       "why": "η διάβαση = crossing."
+      },
+      {
+       "x": "Ένα φορτηγό προσπέρασε ένα λεωφορείο, και έγινε ατύχημα.",
+       "q": "What happened?",
+       "options": [
+        "A lorry overtook a bus, and there was an accident.",
+        "A bus overtook a lorry, and there was an accident.",
+        "A lorry stopped for a bus."
+       ],
+       "answer": 0,
+       "why": "Το φορτηγό προσπέρασε: the lorry overtook."
+      },
+      {
+       "x": "Βάλτε τη ζώνη σας, παρακαλώ.",
+       "q": "What does the officer want?",
+       "options": [
+        "your papers",
+        "your seat belt on",
+        "you to slow down"
+       ],
+       "answer": 1,
+       "why": "η ζώνη = seat belt."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Orders with pronouns",
+     "help": "Write the order in brackets in εσείς, with its pronouns.",
+     "items": [
+      {
+       "q": "Το δίπλωμα; ___, παρακαλώ. (give it to me)",
+       "x": "Δώστε μου το",
+       "alts": [
+        "Δώστε μού το",
+        "Δώστε το μου"
+       ],
+       "en": "The licence? Give it to me, please."
+      },
+      {
+       "q": "___! Έσκασε το λάστιχο. (help us)",
+       "x": "Βοηθήστε μας",
+       "en": "Help us! We've got a flat tyre."
+      },
+      {
+       "q": "___ εδώ, θα γυρίσω αμέσως. (wait for me)",
+       "x": "Περιμένετέ με",
+       "en": "Wait for me here, I'll be right back.",
+       "why": "A second accent: περιμένετέ με."
+      },
+      {
+       "q": "Τον φάκελο; ___! (don't open it)",
+       "x": "Μην τον ανοίξετε",
+       "alts": [
+        "Μη τον ανοίξετε"
+       ],
+       "en": "The envelope? Don't open it!",
+       "why": "ο φάκελος: τον."
+      },
+      {
+       "q": "Τα χαρτιά; ___ αύριο. (bring them to me)",
+       "x": "Φέρτε μου τα",
+       "alts": [
+        "Φέρτε μού τα",
+        "Φέρτε τα μου"
+       ],
+       "en": "The papers? Bring them to me tomorrow."
+      },
+      {
+       "q": "Τη ρεζέρβα; ___ εδώ. (don't leave it)",
+       "x": "Μην την αφήσετε",
+       "alts": [
+        "Μη την αφήσετε"
+       ],
+       "en": "The spare tyre? Don't leave it here."
+      },
+      {
+       "q": "Τι έγινε; ___. (tell me)",
+       "x": "Πείτε μου",
+       "en": "What happened? Tell me."
+      },
+      {
+       "q": "Το αυτοκίνητο; ___ στο πάρκινγκ. (park it)",
+       "x": "Παρκάρετέ το",
+       "en": "The car? Park it in the car park.",
+       "why": "A second accent: παρκάρετέ το."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "help": "Type the Greek.",
+     "items": [
+      {
+       "en": "Help me, please! (polite)",
+       "x": "Βοηθήστε με, παρακαλώ!",
+       "alts": [
+        "Βοηθήστε με παρακαλώ!",
+        "Παρακαλώ, βοηθήστε με!",
+        "Βοηθήστε με, σας παρακαλώ!",
+        "Σας παρακαλώ, βοηθήστε με!"
+       ]
+      },
+      {
+       "en": "Show me your licence, please. (polite)",
+       "x": "Δείξτε μου το δίπλωμά σας, παρακαλώ.",
+       "alts": [
+        "Δείξτε μου το δίπλωμά σας παρακαλώ.",
+        "Παρακαλώ, δείξτε μου το δίπλωμά σας."
+       ]
+      },
+      {
+       "en": "Don't tell him. (polite)",
+       "x": "Μην του το πείτε.",
+       "alts": [
+        "Μη του το πείτε."
+       ]
+      },
+      {
+       "en": "Your papers, please.",
+       "x": "Τα χαρτιά σας, παρακαλώ.",
+       "alts": [
+        "Τα χαρτιά σας παρακαλώ."
+       ]
+      },
+      {
+       "en": "I'll give you a ticket. (polite)",
+       "x": "Θα σας κόψω κλήση.",
+       "alts": [
+        "Θα σας κόψω μια κλήση."
+       ]
+      },
+      {
+       "en": "The limit here is fifty.",
+       "x": "Το όριο εδώ είναι πενήντα.",
+       "alts": [
+        "Εδώ το όριο είναι πενήντα.",
+        "Το όριο εδώ είναι 50.",
+        "Εδώ το όριο είναι 50.",
+        "Το όριο ταχύτητας εδώ είναι πενήντα."
+       ]
+      },
+      {
+       "en": "Put your seat belt on, please. (polite)",
+       "x": "Βάλτε τη ζώνη σας, παρακαλώ.",
+       "alts": [
+        "Βάλτε τη ζώνη σας παρακαλώ.",
+        "Φορέστε τη ζώνη σας, παρακαλώ.",
+        "Παρακαλώ, βάλτε τη ζώνη σας."
+       ]
+      },
+      {
+       "en": "The key? Don't give it to me yet. (polite)",
+       "x": "Το κλειδί; Μη μου το δώσετε ακόμα.",
+       "alts": [
+        "Το κλειδί; Μη μου το δώσετε ακόμη."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "Αξιότιμος κύριε Βαρδάκη,",
+       "x": "Αξιότιμε κύριε Βαρδάκη,",
+       "en": "Dear Mr Vardakis,",
+       "why": "You speak to him: Αξιότιμε, like κύριε."
+      },
+      {
+       "bad": "Θα πιούμε έναν καφεδάκι;",
+       "x": "Θα πιούμε ένα καφεδάκι;",
+       "alts": [
+        "Θα πιούμε ένα καφεδάκι μαζί;"
+       ],
+       "en": "Shall we have a little coffee?",
+       "why": "Words in -άκι are neuter: ένα καφεδάκι."
+      },
+      {
+       "bad": "Με ρώτησε ότι θα έρθω στην πρεμιέρα.",
+       "x": "Με ρώτησε αν θα έρθω στην πρεμιέρα.",
+       "en": "She asked me if I would come to the opening night.",
+       "why": "After ρωτάω: αν, not ότι."
+      },
+      {
+       "bad": "Δεν ξέρω που είναι το συνεργείο.",
+       "x": "Δεν ξέρω πού είναι το συνεργείο.",
+       "en": "I don't know where the garage is.",
+       "why": "Where, also in an indirect question: πού."
+      },
+      {
+       "bad": "Είναι το πιο καλύτερο συνεργείο της πόλης.",
+       "x": "Είναι το καλύτερο συνεργείο της πόλης.",
+       "en": "It's the best garage in town.",
+       "why": "καλύτερος already means better: το καλύτερο, with no πιο."
+      },
+      {
+       "bad": "Η θάλασσα εδώ είναι πολύ βαθύς.",
+       "x": "Η θάλασσα εδώ είναι πολύ βαθιά.",
+       "alts": [
+        "Εδώ η θάλασσα είναι πολύ βαθιά."
+       ],
+       "en": "The sea here is very deep.",
+       "why": "η θάλασσα is feminine: βαθιά."
+      },
+      {
+       "bad": "Οδηγούσαμε στην εθνική, όταν έσκαγε το λάστιχο.",
+       "x": "Οδηγούσαμε στην εθνική, όταν έσκασε το λάστιχο.",
+       "alts": [
+        "Οδηγούσαμε στην εθνική όταν έσκασε το λάστιχο."
+       ],
+       "en": "We were driving on the motorway when the tyre burst.",
+       "why": "The event: the aorist, έσκασε."
+      },
+      {
+       "bad": "Ήρθε κανένας από την οδική βοήθεια.",
+       "x": "Δεν ήρθε κανένας από την οδική βοήθεια.",
+       "alts": [
+        "Δεν ήρθε κανείς από την οδική βοήθεια.",
+        "Από την οδική βοήθεια δεν ήρθε κανένας.",
+        "Από την οδική βοήθεια δεν ήρθε κανείς."
+       ],
+       "en": "Nobody came from roadside assistance.",
+       "why": "With a verb, κανένας needs δεν."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "A guest is borrowing your car tomorrow. Write three or four polite orders (εσείς): one with a pronoun after it, and one with don't.",
+       "checks": [
+        {
+         "label": "an order with a pronoun: πάρτε το, φέρτε μου",
+         "type": "regex",
+         "pattern": "τ[εέ] (μου|μας|το|τη|την|τα|τον|τις)(\\s|[.,;!]|$)",
+         "flags": "i"
+        },
+        {
+         "label": "don't: μην, μη",
+         "type": "contains",
+         "any": [
+          "μην",
+          "μη"
+         ]
+        }
+       ],
+       "model": "Το κλειδί είναι στο τραπέζι. Πάρτε το αύριο το πρωί. Βάλτε βενζίνη στο βενζινάδικο της γωνίας. Παρκάρετε το αυτοκίνητο στο πάρκινγκ, όχι στον δρόμο, και μην το αφήσετε ανοιχτό! Το βράδυ φέρτε μου το κλειδί."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a2-16-story",
+   "title": "The spare tyre",
+   "band": "A2",
+   "recap": "Tom found a tin marked «Θεσσαλονίκη 1962» in the booth of the Avra. In Thessaloniki the reel showed Mrs Kiki at eighteen, filmed by Alekos. In Kalamaria Tom and Ifi met Alekos's daughter, Despoina, and read his letters to Kiki, all sent back unopened; one more letter, sealed, he never posted. Back in Athens Petros and Tom answered a neighbour's complaint about the noise. Then Despoina phoned: she will come for the fifteenth of August with the box of letters, but she has no car. Ifi asked Tom: «Έχεις άδεια οδήγησης;»",
+   "cast": [
+    [
+     "Τομ",
+     "Tom, 29, a sound engineer from Cardiff"
+    ],
+    [
+     "Ίφη",
+     "Ifi, 26, Mrs Kiki's grandniece, a film student"
+    ],
+    [
+     "Δέσποινα",
+     "Despoina, 55, a teacher in Kalamaria, Alekos's daughter"
+    ],
+    [
+     "Τροχονόμος",
+     "a traffic police officer"
+    ]
+   ],
+   "paras": [
+    [
+     {
+      "x": "Στα μέσα Αυγούστου.",
+      "en": "Mid August."
+     },
+     {
+      "x": "Την Παρασκευή ο Τομ και η Ίφη νοίκιασαν ένα μικρό αυτοκίνητο στην Αθήνα.",
+      "en": "On Friday Tom and Ifi hired a small car in Athens."
+     },
+     {
+      "x": "Ο Τομ οδηγούσε, και η Ίφη τραβούσε βίντεο από το παράθυρο.",
+      "en": "Tom drove, and Ifi filmed out of the window."
+     },
+     {
+      "x": "Το βράδυ έφτασαν στη Θεσσαλονίκη και κοιμήθηκαν πάλι στο ξενοδοχείο «Γλάρος».",
+      "en": "In the evening they reached Thessaloniki and slept at the Hotel Glaros again."
+     },
+     {
+      "x": "Το Σάββατο, πολύ νωρίς, πήγαν στην Καλαμαριά να πάρουν τη Δέσποινα και το βαρύ κουτί με τα γράμματα.",
+      "en": "On Saturday, very early, they went to Kalamaria to fetch Despoina and the heavy box of letters."
+     },
+     {
+      "x": "Η Δέσποινα έβαλε στο πορτμπαγκάζ και την κάμερα του πατέρα της.",
+      "en": "Despoina also put her father's camera in the boot."
+     },
+     {
+      "x": "Και την κάμερα;",
+      "en": "The camera too?",
+      "s": "Ίφη"
+     },
+     {
+      "x": "Ναι. Θέλω να τη δει η κυρία Κική.",
+      "en": "Yes. I want Mrs Kiki to see it.",
+      "s": "Δέσποινα"
+     }
+    ],
+    [
+     {
+      "x": "Στον δρόμο για την Αθήνα, στην εθνική κοντά στη Λαμία, ήταν μεσημέρι και έκανε πολλή ζέστη.",
+      "en": "On the way to Athens, on the motorway near Lamia, it was midday and very hot."
+     },
+     {
+      "x": "Ξαφνικά άκουσαν έναν δυνατό θόρυβο: έσκασε το λάστιχο!",
+      "en": "Suddenly they heard a loud noise: a tyre had burst!"
+     },
+     {
+      "x": "Ο Τομ κράτησε γερά το τιμόνι και πήγε σιγά σιγά στην άκρη.",
+      "en": "Tom held the wheel tight and slowly pulled over."
+     },
+     {
+      "x": "Τομ, ξέρεις να αλλάζεις λάστιχο;",
+      "en": "Tom, do you know how to change a tyre?",
+      "s": "Ίφη"
+     },
+     {
+      "x": "Όχι. Εσύ;",
+      "en": "No. Do you?",
+      "s": "Τομ"
+     },
+     {
+      "x": "Ούτε εγώ.",
+      "en": "Me neither.",
+      "s": "Ίφη"
+     },
+     {
+      "x": "Δεν είχε κόσμο πουθενά. Περνούσαν μόνο φορτηγά.",
+      "en": "There was nobody about anywhere. Only lorries went by."
+     },
+     {
+      "x": "Η Ίφη τηλεφώνησε στην οδική βοήθεια, και ο μηχανικός είπε ότι θα έρθουν σε δύο ώρες.",
+      "en": "Ifi phoned roadside assistance, and the mechanic said they would come in two hours."
+     },
+     {
+      "x": "Δύο ώρες; Σε αυτή τη ζέστη;",
+      "en": "Two hours? In this heat?",
+      "s": "Ίφη"
+     }
+    ],
+    [
+     {
+      "x": "Η Δέσποινα δεν είπε τίποτα.",
+      "en": "Despoina said nothing."
+     },
+     {
+      "x": "Έβγαλε τα γυαλιά ηλίου της, άνοιξε το πορτμπαγκάζ και βρήκε τη ρεζέρβα και τα εργαλεία.",
+      "en": "She took off her sunglasses, opened the boot and found the spare tyre and the tools."
+     },
+     {
+      "x": "Δώστε μου το κλειδί. Κρατήστε αυτό. Φέρτε μου τη ρεζέρβα!",
+      "en": "Give me the wrench. Hold this. Bring me the spare!",
+      "s": "Δέσποινα"
+     },
+     {
+      "x": "Ο Τομ έφερε τη ρεζέρβα, και η Ίφη κρατούσε τις βίδες.",
+      "en": "Tom brought the spare, and Ifi held the bolts."
+     },
+     {
+      "x": "Σε δέκα λεπτά η Δέσποινα ήταν γονατιστή δίπλα στη ρόδα, με μαύρα χέρια.",
+      "en": "Within ten minutes Despoina was kneeling by the wheel, her hands black."
+     }
+    ],
+    [
+     {
+      "x": "Τότε ένα αυτοκίνητο της τροχαίας σταμάτησε πίσω από το αυτοκίνητό τους, και βγήκε ένας τροχονόμος.",
+      "en": "Then a traffic police car stopped behind their car, and a traffic officer got out."
+     },
+     {
+      "x": "Γεια σας. Τα χαρτιά σας, παρακαλώ. Και το δίπλωμά σας.",
+      "en": "Hello. Your papers, please. And your licence.",
+      "s": "Τροχονόμος"
+     },
+     {
+      "x": "Ο Τομ του τα έδωσε.",
+      "en": "Tom gave them to him."
+     },
+     {
+      "x": "Ο τροχονόμος κοίταξε τη Δέσποινα, που έσφιγγε τις βίδες, και γέλασε.",
+      "en": "The officer looked at Despoina, who was tightening the bolts, and laughed."
+     },
+     {
+      "x": "Μπράβο, κυρία μου! Αφήστε με να σας βοηθήσω.",
+      "en": "Well done, madam! Let me help you.",
+      "s": "Τροχονόμος"
+     },
+     {
+      "x": "Έσφιξε κι αυτός τις βίδες και τους είπε ότι ένα συνεργείο στη Λαμία είναι ανοιχτό το Σάββατο ως τις τρεις.",
+      "en": "He tightened the bolts too and told them that a garage in Lamia is open on Saturdays until three."
+     },
+     {
+      "x": "Δεν τους έκοψε κλήση.",
+      "en": "He didn't give them a ticket."
+     },
+     {
+      "x": "Μόνο στην Ίφη, στο πίσω κάθισμα, είπε:",
+      "en": "Only to Ifi, in the back seat, he said:"
+     },
+     {
+      "x": "Κι εσείς, βάλτε τη ζώνη σας!",
+      "en": "And you, put your seat belt on!",
+      "s": "Τροχονόμος"
+     }
+    ],
+    [
+     {
+      "x": "Στη Λαμία πήραν ένα καινούργιο λάστιχο, και έφτασαν στην Αθήνα αργά τη νύχτα.",
+      "en": "In Lamia they got a new tyre, and they reached Athens late at night."
+     },
+     {
+      "x": "Έξω από την πόρτα της κυρίας Κικής η Δέσποινα σταμάτησε.",
+      "en": "Outside Mrs Kiki's door Despoina stopped."
+     },
+     {
+      "x": "Έβγαλε από την τσάντα της το κλειστό γράμμα, «Για την Κική», και το έδωσε στον Τομ.",
+      "en": "She took the sealed letter, «Για την Κική», out of her bag and gave it to Tom."
+     },
+     {
+      "x": "Δώστε το εσείς στην κυρία Κική. Μην το ανοίξετε. Εγώ δεν μπορώ ακόμα.",
+      "en": "You give it to Mrs Kiki. Don't open it. I can't yet.",
+      "s": "Δέσποινα"
+     },
+     {
+      "x": "Ο Τομ κοίταξε το γράμμα στα χέρια του.",
+      "en": "Tom looked at the letter in his hands."
+     },
+     {
+      "x": "Τι έγραφε ο Αλέκος; Και γιατί δεν το έστειλε ποτέ;",
+      "en": "What had Alekos written? And why did he never send it?"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "στα μέσα Αυγούστου",
+     "en": "in mid August"
+    },
+    {
+     "x": "τραβούσε βίντεο",
+     "en": "was filming"
+    },
+    {
+     "x": "ο «Γλάρος»",
+     "en": "the Seagull, a hotel"
+    },
+    {
+     "x": "το πορτμπαγκάζ (never changes)",
+     "en": "boot (of a car)"
+    },
+    {
+     "x": "γερά",
+     "en": "tight, firmly"
+    },
+    {
+     "x": "σιγά σιγά",
+     "en": "slowly"
+    },
+    {
+     "x": "τα γυαλιά ηλίου",
+     "en": "sunglasses"
+    },
+    {
+     "x": "έβγαλε",
+     "en": "took off; took out"
+    },
+    {
+     "x": "το κλειδί",
+     "en": "here: wrench"
+    },
+    {
+     "x": "οι βίδες",
+     "en": "here: the wheel bolts"
+    },
+    {
+     "x": "η ρόδα",
+     "en": "wheel"
+    },
+    {
+     "x": "γονατιστός, γονατιστή",
+     "en": "kneeling"
+    },
+    {
+     "x": "έσφιγγε, έσφιξε",
+     "en": "was tightening, tightened"
+    },
+    {
+     "x": "μπράβο",
+     "en": "well done"
+    },
+    {
+     "x": "κυρία μου",
+     "en": "madam"
+    },
+    {
+     "x": "το κάθισμα",
+     "en": "seat"
+    },
+    {
+     "x": "κλειστός, κλειστή, κλειστό",
+     "en": "closed; here: sealed"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did Tom and Ifi go north?",
+     "options": [
+      "by train",
+      "in a hired car",
+      "in Despoina's car"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Despoina put in the boot besides the box?",
+     "options": [
+      "her father's camera",
+      "a tin of biscuits",
+      "the reel"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did the tyre burst?",
+     "options": [
+      "in Kalamaria",
+      "outside Kiki's door",
+      "on the motorway near Lamia"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did roadside assistance say?",
+     "options": [
+      "Nobody answered.",
+      "They would come in two hours.",
+      "They would come in ten minutes."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who changed the tyre?",
+     "options": [
+      "Despoina",
+      "Tom",
+      "the mechanic"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the officer do?",
+     "options": [
+      "He gave them a ticket.",
+      "He told them to wait for the mechanic.",
+      "He helped and told them about a garage in Lamia."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Despoina give Tom at the end?",
+     "options": [
+      "the camera",
+      "the sealed letter",
+      "the box"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Despoina tell Tom not to do with the letter? Answer in Greek.",
+     "accept": [
+      "Μην το ανοίξετε.",
+      "Μην το ανοίξετε",
+      "Μη το ανοίξετε.",
+      "Μη το ανοίξετε",
+      "Μην το ανοίξετε!",
+      "να μην το ανοίξει",
+      "Να μην το ανοίξει.",
+      "να μην ανοίξει το γράμμα",
+      "Να μην ανοίξει το γράμμα.",
+      "Μην ανοίξετε το γράμμα.",
+      "Να μην το ανοίξει"
+     ]
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "a2-16-t1",
+   "title": "Car hire: prices and rules",
+   "band": "A2",
+   "paras": [
+    [
+     {
+      "x": "Ενοικιάσεις αυτοκινήτων «Ορίζοντας»",
+      "en": "Orizontas car hire"
+     },
+     {
+      "x": "Τιμές",
+      "en": "Prices"
+     },
+     {
+      "x": "Μικρό αυτοκίνητο: 120 ευρώ για τρεις μέρες, 250 ευρώ για μία εβδομάδα.",
+      "en": "Small car: 120 euros for three days, 250 euros for one week."
+     },
+     {
+      "x": "Μεγάλο αυτοκίνητο: 165 ευρώ για τρεις μέρες, 350 ευρώ για μία εβδομάδα.",
+      "en": "Big car: 165 euros for three days, 350 euros for one week."
+     },
+     {
+      "x": "Η τιμή περιλαμβάνει την ασφάλεια και απεριόριστα χιλιόμετρα.",
+      "en": "The price includes insurance and unlimited kilometres."
+     },
+     {
+      "x": "Δεν περιλαμβάνει τη βενζίνη και τα διόδια.",
+      "en": "It does not include petrol and tolls."
+     }
+    ],
+    [
+     {
+      "x": "Τι χρειάζεστε",
+      "en": "What you need"
+     },
+     {
+      "x": "Φέρτε το δίπλωμα και το διαβατήριο ή την ταυτότητά σας.",
+      "en": "Bring your licence and your passport or identity card."
+     },
+     {
+      "x": "Πληρώνετε μόνο με κάρτα, όχι με μετρητά.",
+      "en": "You pay by card only, not in cash."
+     },
+     {
+      "x": "Επιτρέπεται και δεύτερος οδηγός, χωρίς χρέωση. Γράψτε τον στο συμβόλαιο.",
+      "en": "A second driver is also allowed, at no charge. Put him or her on the contract."
+     }
+    ],
+    [
+     {
+      "x": "Κανόνες",
+      "en": "Rules"
+     },
+     {
+      "x": "Απαγορεύεται το κάπνισμα μέσα στο αυτοκίνητο.",
+      "en": "Smoking in the car is not allowed."
+     },
+     {
+      "x": "Παίρνετε το αυτοκίνητο με γεμάτο ρεζερβουάρ.",
+      "en": "You get the car with a full tank."
+     },
+     {
+      "x": "Φέρτε το πίσω με γεμάτο ρεζερβουάρ, αλλιώς πληρώνετε τη βενζίνη και 20 ευρώ ακόμα.",
+      "en": "Bring it back with a full tank, or you pay for the petrol and 20 euros more."
+     },
+     {
+      "x": "Τα κλειδιά; Δώστε τα στον υπάλληλο. Μην τα αφήσετε μέσα στο αυτοκίνητο.",
+      "en": "The keys? Give them to the clerk. Don't leave them in the car."
+     }
+    ],
+    [
+     {
+      "x": "Αν έχετε βλάβη ή ατύχημα",
+      "en": "If you have a breakdown or an accident"
+     },
+     {
+      "x": "Πηγαίνετε στην άκρη του δρόμου και ανάψτε τα φώτα κινδύνου.",
+      "en": "Pull over to the side of the road and switch on the hazard lights."
+     },
+     {
+      "x": "Τηλεφωνήστε μας αμέσως, μέρα ή νύχτα. Ο αριθμός είναι πάνω στο κλειδί.",
+      "en": "Phone us at once, day or night. The number is on the key."
+     },
+     {
+      "x": "Μην πάτε το αυτοκίνητο σε κανένα συνεργείο πριν μας τηλεφωνήσετε.",
+      "en": "Don't take the car to any garage before you phone us."
+     },
+     {
+      "x": "Κρατήστε όλες τις αποδείξεις.",
+      "en": "Keep all the receipts."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ο Ορίζοντας",
+     "en": "the Horizon, the firm's name"
+    },
+    {
+     "x": "απεριόριστα χιλιόμετρα",
+     "en": "unlimited kilometres"
+    },
+    {
+     "x": "τα μετρητά",
+     "en": "cash"
+    },
+    {
+     "x": "χωρίς χρέωση",
+     "en": "at no charge"
+    },
+    {
+     "x": "το συμβόλαιο",
+     "en": "contract"
+    },
+    {
+     "x": "το κάπνισμα",
+     "en": "smoking"
+    },
+    {
+     "x": "το ρεζερβουάρ (never changes)",
+     "en": "petrol tank"
+    },
+    {
+     "x": "αλλιώς",
+     "en": "otherwise, or"
+    },
+    {
+     "x": "τα φώτα κινδύνου",
+     "en": "hazard lights"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much is a small car for a week?",
+     "options": [
+      "120 euros",
+      "250 euros",
+      "350 euros"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the price not include?",
+     "options": [
+      "insurance",
+      "petrol and tolls",
+      "kilometres"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How can you pay?",
+     "options": [
+      "only by card",
+      "by card or in cash",
+      "only in cash"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does a second driver cost?",
+     "options": [
+      "20 euros",
+      "half the price",
+      "nothing"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happens if you bring the car back without a full tank?",
+     "options": [
+      "You pay for the petrol and 20 euros more.",
+      "You pay a fine of 120 euros.",
+      "Nothing, if you phone first."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "After a breakdown, what must you do before you take the car to a garage?",
+     "options": [
+      "take photos",
+      "phone the company",
+      "pay the garage"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is not allowed in the car? Answer in Greek.",
+     "accept": [
+      "το κάπνισμα",
+      "Το κάπνισμα.",
+      "κάπνισμα",
+      "Απαγορεύεται το κάπνισμα.",
+      "Απαγορεύεται το κάπνισμα",
+      "το κάπνισμα μέσα στο αυτοκίνητο",
+      "Το κάπνισμα μέσα στο αυτοκίνητο.",
+      "Απαγορεύεται το κάπνισμα μέσα στο αυτοκίνητο."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-16-t2",
+   "title": "Five things nobody tells you about driving in Greece",
+   "band": "A2",
+   "paras": [
+    [
+     {
+      "x": "Πέντε πράγματα που δεν σας λέει κανείς για την οδήγηση στην Ελλάδα",
+      "en": "Five things nobody tells you about driving in Greece"
+     },
+     {
+      "x": "Νοικιάσατε αυτοκίνητο για τις διακοπές σας; Ωραία.",
+      "en": "Have you hired a car for your holiday? Good."
+     },
+     {
+      "x": "Πριν πάρετε το τιμόνι, διαβάστε αυτά. Κανείς δεν σας τα λέει!",
+      "en": "Before you take the wheel, read this. Nobody tells you!"
+     }
+    ],
+    [
+     {
+      "x": "1. Τα διόδια. Στην εθνική έχει πολλά διόδια, και δεν είναι φτηνά.",
+      "en": "1. Tolls. There are a lot of tolls on the motorway, and they aren't cheap."
+     },
+     {
+      "x": "Κρατήστε πάντα λίγα λεφτά ή μια κάρτα δίπλα στο τιμόνι.",
+      "en": "Always keep a little money or a card next to the wheel."
+     }
+    ],
+    [
+     {
+      "x": "2. Η δεξιά λωρίδα. Στην εθνική οι οδηγοί πάνε δεξιά.",
+      "en": "2. The right lane. On the motorway drivers keep to the right."
+     },
+     {
+      "x": "Η αριστερή λωρίδα είναι για να προσπεράσετε, όχι για να μείνετε εκεί.",
+      "en": "The left lane is for overtaking, not for staying in."
+     },
+     {
+      "x": "Αν ένα αυτοκίνητο έρχεται γρήγορα από πίσω, πηγαίνετε δεξιά.",
+      "en": "If a car is coming fast from behind, move to the right."
+     }
+    ],
+    [
+     {
+      "x": "3. Πάρκινγκ παντού και πουθενά. Στο κέντρο της Αθήνας δεν θα βρείτε θέση πουθενά.",
+      "en": "3. Parking everywhere and nowhere. In the centre of Athens you won't find a space anywhere."
+     },
+     {
+      "x": "Κάποιοι οδηγοί παρκάρουν παντού, ακόμα και πάνω στο πεζοδρόμιο.",
+      "en": "Some drivers park everywhere, even on the pavement."
+     },
+     {
+      "x": "Αλλά η τροχαία κόβει κλήσεις, και το πρόστιμο είναι μεγάλο.",
+      "en": "But the traffic police give tickets, and the fine is big."
+     },
+     {
+      "x": "Πηγαίνετε σε ένα πάρκινγκ: είναι ακριβό, αλλά δεν θα πληρώσετε κανένα πρόστιμο.",
+      "en": "Go to a car park: it's expensive, but you won't pay any fine."
+     }
+    ],
+    [
+     {
+      "x": "4. Τα όρια. Στην πόλη το όριο είναι συνήθως πενήντα.",
+      "en": "4. The limits. In town the limit is usually fifty."
+     },
+     {
+      "x": "Στην εθνική είναι πιο ψηλό, αλλά αλλάζει από δρόμο σε δρόμο.",
+      "en": "On the motorway it's higher, but it changes from road to road."
+     },
+     {
+      "x": "Προσέξτε τις πινακίδες, όχι τους άλλους οδηγούς!",
+      "en": "Watch the signs, not the other drivers!"
+     }
+    ],
+    [
+     {
+      "x": "5. Τα βενζινάδικα. Γιατί σταματάνε όλοι στα μεγάλα βενζινάδικα της εθνικής;",
+      "en": "5. Petrol stations. Why does everyone stop at the big petrol stations on the motorway?"
+     },
+     {
+      "x": "Γιατί έχουν καφέ, τουαλέτες και σουβλάκια!",
+      "en": "Because they have coffee, toilets and souvlaki!"
+     },
+     {
+      "x": "Και σε πολλά βενζινάδικα κάποιος υπάλληλος βάζει τη βενζίνη για εσάς· εσείς δεν βγαίνετε ούτε από το αυτοκίνητο.",
+      "en": "And at many petrol stations an attendant puts the petrol in for you; you don't even get out of the car."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "η οδήγηση",
+     "en": "driving"
+    },
+    {
+     "x": "οι διακοπές",
+     "en": "holiday"
+    },
+    {
+     "x": "πάρετε το τιμόνι",
+     "en": "take the wheel"
+    },
+    {
+     "x": "η λωρίδα",
+     "en": "lane"
+    },
+    {
+     "x": "γρήγορα",
+     "en": "fast"
+    },
+    {
+     "x": "από πίσω",
+     "en": "from behind"
+    },
+    {
+     "x": "παντού",
+     "en": "everywhere"
+    },
+    {
+     "x": "η θέση",
+     "en": "here: parking space"
+    },
+    {
+     "x": "αλλάζει από δρόμο σε δρόμο",
+     "en": "it changes from road to road"
+    },
+    {
+     "x": "οι πινακίδες",
+     "en": "road signs"
+    },
+    {
+     "x": "οι τουαλέτες",
+     "en": "toilets"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the writer say about tolls?",
+     "options": [
+      "There are many, and they aren't cheap.",
+      "There are none on the motorway.",
+      "You pay them at petrol stations."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the left lane for?",
+     "options": [
+      "lorries",
+      "overtaking",
+      "slow drivers"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What can happen if you park on the pavement?",
+     "options": [
+      "Nothing: everyone does it.",
+      "Your car goes to a garage.",
+      "You get a ticket and a big fine."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does the writer advise a car park?",
+     "options": [
+      "It's cheap.",
+      "You won't pay any fine.",
+      "It's near the motorway."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What should you watch on the motorway?",
+     "options": [
+      "the signs",
+      "the other drivers",
+      "the petrol stations"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does everyone stop at the big petrol stations?",
+     "options": [
+      "They're cheaper.",
+      "The police check cars there.",
+      "They have coffee, toilets and food."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happens at many petrol stations?",
+     "options": [
+      "You fill up yourself.",
+      "An attendant fills up for you, and you don't even get out.",
+      "They only take cash."
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a2-16-h1",
+   "title": "The traffic officer",
+   "band": "A2",
+   "kind": "conversation",
+   "speakersNote": "the traffic officer with Tom, Despoina and Ifi by the car near Lamia",
+   "paras": [
+    [
+     {
+      "x": "Γεια σας. Τροχαία. Τι έγινε εδώ;",
+      "en": "Hello. Traffic police. What happened here?",
+      "s": "Τροχονόμος"
+     },
+     {
+      "x": "Έσκασε το λάστιχο. Πήγαμε στην άκρη, και η κυρία το αλλάζει.",
+      "en": "A tyre burst. We pulled over, and the lady is changing it.",
+      "s": "Τομ"
+     },
+     {
+      "x": "Βλέπω. Τα χαρτιά του αυτοκινήτου, παρακαλώ. Και το δίπλωμά σας.",
+      "en": "I see. The car's papers, please. And your licence.",
+      "s": "Τροχονόμος"
+     },
+     {
+      "x": "Ορίστε. Νοικιάσαμε το αυτοκίνητο την Παρασκευή. Θέλετε και τα χαρτιά της ασφάλειας;",
+      "en": "Here you are. We hired the car on Friday. Do you want the insurance papers too?",
+      "s": "Τομ"
+     },
+     {
+      "x": "Όχι, δεν χρειάζεται. Από πού είστε;",
+      "en": "No, there's no need. Where are you from?",
+      "s": "Τροχονόμος"
+     },
+     {
+      "x": "Από την Ουαλία, αλλά μένω στην Αθήνα.",
+      "en": "From Wales, but I live in Athens.",
+      "s": "Τομ"
+     },
+     {
+      "x": "Κυρία μου, μπράβο σας! Αφήστε, θα σφίξω εγώ τη ρόδα. Δώστε μου το κλειδί.",
+      "en": "Well done, madam! Leave it, I'll tighten the wheel. Give me the wrench.",
+      "s": "Τροχονόμος"
+     },
+     {
+      "x": "Ορίστε. Ευχαριστώ πολύ.",
+      "en": "Here you are. Thank you very much.",
+      "s": "Δέσποινα"
+     },
+     {
+      "x": "Έτοιμο. Αλλά η ρεζέρβα είναι μόνο για λίγα χιλιόμετρα.",
+      "en": "Done. But the spare is only for a few kilometres.",
+      "s": "Τροχονόμος"
+     },
+     {
+      "x": "Στη Λαμία, στην είσοδο της πόλης, έχει ένα συνεργείο. Το Σάββατο κλείνει στις τρεις. Μην αργήσετε.",
+      "en": "In Lamia, as you come into the town, there's a garage. On Saturdays it closes at three. Don't be late.",
+      "s": "Τροχονόμος"
+     },
+     {
+      "x": "Και θα μας κόψετε κλήση;",
+      "en": "And will you give us a ticket?",
+      "s": "Ίφη"
+     },
+     {
+      "x": "Γιατί; Δεν κάνατε τίποτα κακό. Μόνο εσείς, στο πίσω κάθισμα: βάλτε τη ζώνη σας.",
+      "en": "Why? You didn't do anything wrong. Only you, in the back seat: put your seat belt on.",
+      "s": "Τροχονόμος"
+     },
+     {
+      "x": "Και πίσω φοράμε ζώνη. Είναι ο κανόνας.",
+      "en": "We wear a seat belt in the back too. It's the rule.",
+      "s": "Τροχονόμος"
+     },
+     {
+      "x": "Εντάξει. Συγγνώμη.",
+      "en": "All right. Sorry.",
+      "s": "Ίφη"
+     },
+     {
+      "x": "Καλό ταξίδι. Και προσοχή στη ζέστη!",
+      "en": "Have a good journey. And mind the heat!",
+      "s": "Τροχονόμος"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ορίστε",
+     "en": "here you are"
+    },
+    {
+     "x": "δεν χρειάζεται",
+     "en": "there's no need"
+    },
+    {
+     "x": "η Ουαλία",
+     "en": "Wales"
+    },
+    {
+     "x": "μπράβο σας",
+     "en": "well done (polite)"
+    },
+    {
+     "x": "σφίγγω, θα σφίξω",
+     "en": "tighten"
+    },
+    {
+     "x": "η ρόδα",
+     "en": "wheel"
+    },
+    {
+     "x": "το κλειδί",
+     "en": "here: wrench"
+    },
+    {
+     "x": "έτοιμο",
+     "en": "done, ready"
+    },
+    {
+     "x": "στην είσοδο της πόλης",
+     "en": "as you come into the town"
+    },
+    {
+     "x": "Μην αργήσετε.",
+     "en": "Don't be late."
+    },
+    {
+     "x": "κακό",
+     "en": "wrong, bad"
+    },
+    {
+     "x": "το κάθισμα",
+     "en": "seat"
+    },
+    {
+     "x": "προσοχή στη ζέστη",
+     "en": "mind the heat"
+    }
+   ],
+   "questions": [
+    {
+     "q": "The officer asked for the car's papers and the licence.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The officer wanted to see the insurance papers too.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Tom says he lives in Athens.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The officer tightened the wheel himself.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "The spare tyre is fine for the rest of the journey.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "The garage in Lamia is open all afternoon on Saturdays.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "The officer gave them a ticket.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ifi was not wearing her seat belt.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a2-16-d1",
+   "title": "On the road",
+   "lines": [
+    {
+     "x": "Δώστε μου το κλειδί, παρακαλώ.",
+     "en": "Give me the wrench, please."
+    },
+    {
+     "x": "Μην το ανοίξετε, είναι για την κυρία Κική.",
+     "en": "Don't open it, it's for Mrs Kiki."
+    },
+    {
+     "x": "Δεν ήρθε κανένας από την οδική βοήθεια.",
+     "en": "Nobody came from roadside assistance."
+    },
+    {
+     "x": "Έσκασε το λάστιχο στην εθνική κοντά στη Λαμία.",
+     "en": "A tyre burst on the motorway near Lamia."
+    },
+    {
+     "x": "Η ρεζέρβα είναι στο πορτμπαγκάζ, κάτω από τα εργαλεία.",
+     "en": "The spare tyre is in the boot, under the tools."
+    },
+    {
+     "x": "Η Ίφη κάθεται πίσω και δεν φοράει ζώνη.",
+     "en": "Ifi is sitting in the back and isn't wearing a seat belt."
+    },
+    {
+     "x": "Πληρώσαμε τα διόδια και βάλαμε βενζίνη.",
+     "en": "We paid the tolls and got petrol."
+    },
+    {
+     "x": "Ο τροχονόμος ζητάει τα χαρτιά και το δίπλωμα.",
+     "en": "The traffic officer asks for the papers and the licence."
+    },
+    {
+     "x": "Περιμένετέ με εδώ, θα γυρίσω αμέσως.",
+     "en": "Wait for me here, I'll be right back."
+    },
+    {
+     "x": "Οι φίλοι μου δεν βρήκαν πουθενά πάρκινγκ.",
+     "en": "My friends couldn't find a car park anywhere."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a2-16-tr1",
+   "title": "Tom writes to Megan",
+   "intro": "Tom tells his sister about the journey. The wrench is το κλειδί and the boot is το πορτμπαγκάζ. Despoina and the officer say εσείς.",
+   "lines": [
+    {
+     "en": "On Saturday we had a flat tyre on the motorway near Lamia.",
+     "x": "Το Σάββατο έσκασε το λάστιχο στην εθνική κοντά στη Λαμία.",
+     "alts": [
+      "Το Σάββατο μας έσκασε το λάστιχο στην εθνική κοντά στη Λαμία.",
+      "Το Σάββατο έσκασε ένα λάστιχο στην εθνική κοντά στη Λαμία.",
+      "Το Σάββατο, στην εθνική κοντά στη Λαμία, έσκασε το λάστιχο.",
+      "Το Σάββατο έσκασε το λάστιχο στην εθνική οδό κοντά στη Λαμία.",
+      "Το Σάββατο έσκασε το λάστιχο στην εθνική, κοντά στη Λαμία."
+     ]
+    },
+    {
+     "en": "Ifi and I didn't know how to change a tyre, and there was nobody about.",
+     "x": "Η Ίφη κι εγώ δεν ξέραμε να αλλάζουμε λάστιχο, και δεν είχε κόσμο.",
+     "alts": [
+      "Η Ίφη και εγώ δεν ξέραμε να αλλάζουμε λάστιχο, και δεν είχε κόσμο.",
+      "Η Ίφη κι εγώ δεν ξέραμε να αλλάζουμε λάστιχο και δεν είχε κόσμο.",
+      "Η Ίφη κι εγώ δεν ξέραμε να αλλάξουμε λάστιχο, και δεν είχε κόσμο.",
+      "Η Ίφη κι εγώ δεν ξέραμε πώς να αλλάξουμε το λάστιχο, και δεν είχε κόσμο.",
+      "Η Ίφη κι εγώ δεν ξέραμε να αλλάζουμε λάστιχο, και δεν είχε κανέναν.",
+      "Η Ίφη κι εγώ δεν ξέραμε να αλλάζουμε λάστιχο, και δεν υπήρχε κανένας.",
+      "Η Ίφη κι εγώ δεν ξέραμε να αλλάζουμε λάστιχο, και δεν είχε κόσμο πουθενά."
+     ]
+    },
+    {
+     "en": "Despoina opened the boot and found the spare tyre and the tools.",
+     "x": "Η Δέσποινα άνοιξε το πορτμπαγκάζ και βρήκε τη ρεζέρβα και τα εργαλεία.",
+     "alts": [
+      "Η Δέσποινα άνοιξε το πορτμπαγκάζ, και βρήκε τη ρεζέρβα και τα εργαλεία.",
+      "Η Δέσποινα άνοιξε το πορτμπαγκάζ και βρήκε τα εργαλεία και τη ρεζέρβα."
+     ]
+    },
+    {
+     "en": "She said to us: «Give me the wrench! Bring me the spare!»",
+     "x": "Μας είπε: «Δώστε μου το κλειδί! Φέρτε μου τη ρεζέρβα!»",
+     "alts": [
+      "Μας είπε: «Δώστε μου το κλειδί. Φέρτε μου τη ρεζέρβα.»",
+      "Μας είπε: «Δώστε μου το κλειδί! Φέρτε μου τη ρεζέρβα.»",
+      "Μας είπε: Δώστε μου το κλειδί! Φέρτε μου τη ρεζέρβα!"
+     ]
+    },
+    {
+     "en": "A traffic officer stopped and asked for the papers and my licence.",
+     "x": "Ένας τροχονόμος σταμάτησε και ζήτησε τα χαρτιά και το δίπλωμά μου.",
+     "alts": [
+      "Ένας τροχονόμος σταμάτησε και μου ζήτησε τα χαρτιά και το δίπλωμα.",
+      "Σταμάτησε ένας τροχονόμος και ζήτησε τα χαρτιά και το δίπλωμά μου.",
+      "Ένας τροχονόμος σταμάτησε και ζήτησε τα χαρτιά και το δίπλωμα οδήγησής μου.",
+      "Ένας τροχονόμος σταμάτησε, και ζήτησε τα χαρτιά και το δίπλωμά μου."
+     ]
+    },
+    {
+     "en": "He helped Despoina, and he didn't give us a ticket.",
+     "x": "Βοήθησε τη Δέσποινα, και δεν μας έκοψε κλήση.",
+     "alts": [
+      "Βοήθησε τη Δέσποινα και δεν μας έκοψε κλήση.",
+      "Βοήθησε τη Δέσποινα, και δεν μας έκοψε καμία κλήση.",
+      "Βοήθησε τη Δέσποινα, αλλά δεν μας έκοψε κλήση.",
+      "Βοήθησε τη Δέσποινα και δεν μας έκοψε καμία κλήση."
+     ]
+    },
+    {
+     "en": "He only said to Ifi: «Put your seat belt on!»",
+     "x": "Μόνο είπε στην Ίφη: «Βάλτε τη ζώνη σας!»",
+     "alts": [
+      "Είπε μόνο στην Ίφη: «Βάλτε τη ζώνη σας!»",
+      "Στην Ίφη είπε μόνο: «Βάλτε τη ζώνη σας!»",
+      "Μόνο στην Ίφη είπε: «Βάλτε τη ζώνη σας!»",
+      "Μόνο είπε στην Ίφη: «Φορέστε τη ζώνη σας!»",
+      "Είπε μόνο στην Ίφη: «Φορέστε τη ζώνη σας!»"
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a2-16-b1",
+   "title": "Tom tells Petros",
+   "sents": [
+    {
+     "x": "Πέτρο, δεν θα το πιστέψεις!",
+     "en": "Petros, you won't believe it!",
+     "s": "Τομ"
+    },
+    {
+     "x": "Στην εθνική, κοντά στη Λαμία, έσκασε το λάστιχο.",
+     "en": "On the motorway, near Lamia, a tyre burst.",
+     "s": "Τομ"
+    },
+    {
+     "x": "Εγώ δεν ήξερα τι να κάνω, ούτε η Ίφη.",
+     "en": "I didn't know what to do, and nor did Ifi.",
+     "s": "Τομ"
+    },
+    {
+     "x": "Η οδική βοήθεια είπε ότι θα έρθει σε δύο ώρες.",
+     "en": "Roadside assistance said they would come in two hours.",
+     "s": "Τομ"
+    },
+    {
+     "x": "Τότε η Δέσποινα βρήκε τη ρεζέρβα και μας είπε: «Δώστε μου το κλειδί! Κρατήστε αυτό! Φέρτε μου τη ρεζέρβα!»",
+     "en": "Then Despoina found the spare and said to us: «Give me the wrench! Hold this! Bring me the spare!»",
+     "s": "Τομ"
+    },
+    {
+     "x": "Σε είκοσι λεπτά η ρεζέρβα ήταν στη θέση της.",
+     "en": "In twenty minutes the spare was in its place.",
+     "s": "Τομ"
+    },
+    {
+     "x": "Ένας τροχονόμος σταμάτησε, γέλασε και τη βοήθησε.",
+     "en": "A traffic officer stopped, laughed and helped her.",
+     "s": "Τομ"
+    },
+    {
+     "x": "Και δεν μας έκοψε κλήση!",
+     "en": "And he didn't give us a ticket!",
+     "s": "Τομ"
+    },
+    {
+     "x": "Στο επόμενο ταξίδι θέλω τη Δέσποινα στο αυτοκίνητο!",
+     "en": "On the next trip I want Despoina in the car!",
+     "s": "Τομ"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a2-16-sc1",
+   "title": "Roadside assistance",
+   "brief": "Your car breaks down on a country road. You phone roadside assistance: say where you are and what happened, and ask how long they will be. You and the operator say εσείς to each other.",
+   "turns": [
+    {
+     "npc": "Οδική βοήθεια, καλησπέρα σας. Πώς μπορώ να σας βοηθήσω;",
+     "npcEn": "Roadside assistance, good afternoon. How can I help you?",
+     "intent": "Say good afternoon: your car has broken down and you need help.",
+     "accept": [
+      "Καλησπέρα σας. Το αυτοκίνητό μου έχει βλάβη και χρειάζομαι βοήθεια.",
+      "Καλησπέρα. Έχω βλάβη στο αυτοκίνητο και χρειάζομαι βοήθεια.",
+      "Καλησπέρα σας. Χάλασε το αυτοκίνητό μου. Χρειάζομαι βοήθεια."
+     ],
+     "require": [
+      {
+       "label": "broken down: βλάβη, χάλασε",
+       "type": "contains",
+       "any": [
+        "βλάβη",
+        "χάλασε"
+       ]
+      },
+      {
+       "label": "help: βοήθεια",
+       "type": "contains",
+       "any": [
+        "βοήθεια",
+        "βοηθήσετε"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Πού βρίσκεστε ακριβώς;",
+     "npcEn": "Where exactly are you?",
+     "intent": "Say you're on the road to the village, about five kilometres after the petrol station.",
+     "accept": [
+      "Είμαι στον δρόμο για το χωριό, περίπου πέντε χιλιόμετρα μετά το βενζινάδικο.",
+      "Στον δρόμο για το χωριό, πέντε χιλιόμετρα μετά από το βενζινάδικο.",
+      "Είμαι στον δρόμο για το χωριό, 5 χιλιόμετρα μετά το βενζινάδικο."
+     ],
+     "require": [
+      {
+       "label": "five kilometres: πέντε χιλιόμετρα",
+       "type": "regex",
+       "pattern": "(π[εέ]ντε|5) χιλι[οό]μετρα",
+       "flags": "i"
+      },
+      {
+       "label": "the petrol station: το βενζινάδικο",
+       "type": "contains",
+       "any": [
+        "βενζινάδικο"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Τι έγινε;",
+     "npcEn": "What happened?",
+     "intent": "Say a tyre burst and you haven't got a spare.",
+     "accept": [
+      "Έσκασε το λάστιχο, και δεν έχω ρεζέρβα.",
+      "Έσκασε ένα λάστιχο και δεν έχουμε ρεζέρβα.",
+      "Μου έσκασε το λάστιχο, και δεν έχω ρεζέρβα."
+     ],
+     "require": [
+      {
+       "label": "a tyre burst: έσκασε το λάστιχο",
+       "type": "regex",
+       "pattern": "[εέ]σκασε",
+       "flags": "i"
+      },
+      {
+       "label": "no spare: δεν έχω ρεζέρβα",
+       "type": "regex",
+       "pattern": "δεν [εέ]χ[ωο][^.;!]*ρεζ[εέ]ρβα",
+       "flags": "i"
+      }
+     ]
+    },
+    {
+     "npc": "Είστε όλοι καλά; Χτύπησε κανείς;",
+     "npcEn": "Are you all OK? Is anyone hurt?",
+     "intent": "Say yes, you're all fine: nobody is hurt.",
+     "accept": [
+      "Ναι, είμαστε όλοι καλά. Δεν χτύπησε κανένας.",
+      "Είμαστε καλά, ευχαριστώ. Δεν χτύπησε κανείς.",
+      "Ναι, όλοι καλά. Κανείς δεν χτύπησε."
+     ],
+     "require": [
+      {
+       "label": "nobody: δεν ... κανένας, κανείς",
+       "type": "regex",
+       "pattern": "(δεν[^.;!]*καν[εέ](νας|[ιί]ς)|καν[εέ](νας|[ιί]ς) δεν)",
+       "flags": "i"
+      }
+     ]
+    },
+    {
+     "npc": "Εντάξει. Το αυτοκίνητο είναι στην άκρη του δρόμου;",
+     "npcEn": "OK. Is the car at the side of the road?",
+     "intent": "Say yes, it's at the side, near a bus stop.",
+     "accept": [
+      "Ναι, είναι στην άκρη, κοντά σε μια στάση λεωφορείου.",
+      "Ναι, το αυτοκίνητο είναι στην άκρη του δρόμου, κοντά σε μια στάση λεωφορείου.",
+      "Ναι. Είναι στην άκρη, κοντά σε μία στάση λεωφορείου."
+     ],
+     "require": [
+      {
+       "label": "at the side: στην άκρη",
+       "type": "contains",
+       "any": [
+        "άκρη"
+       ]
+      },
+      {
+       "label": "a bus stop: στάση λεωφορείου",
+       "type": "contains",
+       "any": [
+        "στάση"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Θα στείλουμε έναν μηχανικό. Πώς σας λένε;",
+     "npcEn": "We'll send a mechanic. What's your name?",
+     "intent": "Give your name and ask how long the mechanic will be.",
+     "accept": [
+      "Με λένε Τζέιν Μπράουν. Σε πόση ώρα θα έρθει ο μηχανικός;",
+      "Λέγομαι Τζέιν Μπράουν. Πότε θα έρθει ο μηχανικός;",
+      "Τζέιν Μπράουν. Σε πόση ώρα θα είναι εδώ ο μηχανικός;"
+     ],
+     "require": [
+      {
+       "label": "how long: σε πόση ώρα, πότε",
+       "type": "regex",
+       "pattern": "(π[οό]ση [ωώ]ρα|π[οό]τε)",
+       "flags": "i"
+      },
+      {
+       "label": "the mechanic: ο μηχανικός",
+       "type": "contains",
+       "any": [
+        "μηχανικός",
+        "μηχανικό"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Σε μία ώρα περίπου. Μην αφήσετε το αυτοκίνητο, και περιμένετε στην άκρη, όχι στον δρόμο.",
+     "npcEn": "In about an hour. Don't leave the car, and wait at the side, not in the road.",
+     "intent": "Say thank you and that you'll wait, and ask them to phone you if the mechanic is late.",
+     "accept": [
+      "Ευχαριστώ πολύ. Θα περιμένω. Τηλεφωνήστε μου, αν αργήσει ο μηχανικός.",
+      "Ευχαριστώ. Θα περιμένω εδώ. Αν αργήσει ο μηχανικός, πάρτε με τηλέφωνο.",
+      "Ευχαριστώ πολύ, θα περιμένω. Πάρτε με τηλέφωνο αν αργήσει."
+     ],
+     "require": [
+      {
+       "label": "thank you: ευχαριστώ",
+       "type": "contains",
+       "any": [
+        "ευχαριστώ"
+       ]
+      },
+      {
+       "label": "phone me (polite): τηλεφωνήστε μου, πάρτε με",
+       "type": "regex",
+       "pattern": "(τηλεφων[ηή]στε μου|π[αά]ρτε με)",
+       "flags": "i"
+      },
+      {
+       "label": "if he's late: αν αργήσει",
+       "type": "regex",
+       "pattern": "αργ[ηή]σει",
+       "flags": "i"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a2-16-k1",
+   "title": "Cars and the road",
+   "brief": "An examiner asks about driving, in εσείς. Answer the first three questions in a sentence or two. Then describe the photo in about eight sentences and say how the people feel. Then the role card: ask a car hire clerk about the price, the insurance and where to leave the car, then answer as the clerk. Last, tell the story of this unit.",
+   "prompts": [
+    {
+     "x": "Οδηγείτε;",
+     "en": "Do you drive?",
+     "hints": [
+      "Ναι, οδηγώ ...",
+      "Όχι, δεν οδηγώ ..."
+     ],
+     "model": [
+      {
+       "x": "Ναι, οδηγώ κάθε μέρα στη δουλειά.",
+       "en": "Yes, I drive to work every day."
+      },
+      {
+       "x": "Έχω ένα μικρό αυτοκίνητο για την πόλη.",
+       "en": "I've got a small car for town."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Όχι, δεν έχω δίπλωμα.",
+       "en": "No, I haven't got a licence."
+      },
+      {
+       "x": "Πηγαίνω παντού με το λεωφορείο ή με το ποδήλατο.",
+       "en": "I go everywhere by bus or by bike."
+      }
+     ]
+    },
+    {
+     "x": "Τι κάνετε αν έχετε βλάβη στον δρόμο;",
+     "en": "What do you do if you break down on the road?",
+     "hints": [
+      "Πάω στην άκρη ...",
+      "Τηλεφωνώ ..."
+     ],
+     "model": [
+      {
+       "x": "Πάω στην άκρη του δρόμου και τηλεφωνώ στην οδική βοήθεια.",
+       "en": "I pull over to the side of the road and phone roadside assistance."
+      },
+      {
+       "x": "Δεν ξέρω να αλλάζω λάστιχο!",
+       "en": "I don't know how to change a tyre!"
+      }
+     ]
+    },
+    {
+     "x": "Έχει κανείς στην οικογένειά σας αυτοκίνητο;",
+     "en": "Does anyone in your family have a car?",
+     "hints": [
+      "Ναι, ο αδερφός μου ...",
+      "Όχι, κανένας ..."
+     ],
+     "model": [
+      {
+       "x": "Ναι, ο αδερφός μου έχει ένα μεγάλο αυτοκίνητο.",
+       "en": "Yes, my brother has a big car."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Όχι, κανένας. Μένουμε όλοι στο κέντρο της πόλης.",
+       "en": "No, nobody. We all live in the town centre."
+      }
+     ]
+    },
+    {
+     "x": "Κοιτάξτε τη φωτογραφία. Τι βλέπετε; Πώς είναι οι άνθρωποι;",
+     "en": "Look at the photo: a small car at the side of a motorway; a woman is kneeling by the wheel; a young man and a young woman are watching; a police car is behind them. Describe it in about eight sentences and say how they feel (embarrassed, impressed, hot).",
+     "hints": [
+      "Στην άκρη της εθνικής ...",
+      "Μια γυναίκα ...",
+      "Ένας νέος και μια κοπέλα ...",
+      "Πίσω από το αυτοκίνητο ...",
+      "Ο νέος ντρέπεται ..."
+     ],
+     "model": [
+      {
+       "x": "Η φωτογραφία είναι από μια εθνική οδό, το καλοκαίρι.",
+       "en": "The photo is of a motorway, in summer."
+      },
+      {
+       "x": "Ένα μικρό αυτοκίνητο είναι στην άκρη του δρόμου.",
+       "en": "A small car is at the side of the road."
+      },
+      {
+       "x": "Έσκασε ένα λάστιχο.",
+       "en": "A tyre has burst."
+      },
+      {
+       "x": "Μια γυναίκα είναι γονατιστή δίπλα στη ρόδα και την αλλάζει.",
+       "en": "A woman is kneeling by the wheel and changing it."
+      },
+      {
+       "x": "Ένας νέος και μια κοπέλα στέκονται δίπλα στο αυτοκίνητο και κοιτάζουν.",
+       "en": "A young man and a young woman are standing next to the car, watching."
+      },
+      {
+       "x": "Πίσω από το αυτοκίνητο έχει ένα αυτοκίνητο της τροχαίας.",
+       "en": "Behind the car there's a traffic police car."
+      },
+      {
+       "x": "Κάνει πολλή ζέστη, και όλοι ιδρώνουν.",
+       "en": "It's very hot, and everyone is sweating."
+      },
+      {
+       "x": "Ο νέος ντρέπεται λίγο, αλλά η κοπέλα λέει «Μπράβο!» στη γυναίκα.",
+       "en": "The young man is a little embarrassed, but the young woman says «Well done!» to the woman."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Role card, A: you're at a car hire desk (polite). Ask how much a small car is for three days.",
+     "hints": [
+      "Πόσο κάνει ...;"
+     ],
+     "model": [
+      {
+       "x": "Πόσο κάνει ένα μικρό αυτοκίνητο για τρεις μέρες;",
+       "en": "How much is a small car for three days?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Still A: ask if the price includes insurance, and where you leave the car at the end.",
+     "hints": [
+      "Η τιμή περιλαμβάνει ...;",
+      "Πού θα αφήσω ...;"
+     ],
+     "model": [
+      {
+       "x": "Η τιμή περιλαμβάνει την ασφάλεια;",
+       "en": "Does the price include insurance?"
+      },
+      {
+       "x": "Και πού θα αφήσω το αυτοκίνητο στο τέλος;",
+       "en": "And where do I leave the car at the end?"
+      }
+     ]
+    },
+    {
+     "x": "Η τιμή περιλαμβάνει την ασφάλεια; Και πού θα αφήσω το αυτοκίνητο;",
+     "en": "Now you're B, the clerk. A asks: Does the price include insurance? And where do I leave the car? Answer, and tell A two rules.",
+     "hints": [
+      "Ναι, η τιμή ...",
+      "Αφήστε το ...",
+      "Απαγορεύεται ...",
+      "Φέρτε το πίσω ..."
+     ],
+     "model": [
+      {
+       "x": "Ναι, η τιμή περιλαμβάνει την ασφάλεια.",
+       "en": "Yes, the price includes insurance."
+      },
+      {
+       "x": "Αφήστε το στο πάρκινγκ μας, και δώστε τα κλειδιά στον υπάλληλο.",
+       "en": "Leave it in our car park, and give the keys to the clerk."
+      },
+      {
+       "x": "Απαγορεύεται το κάπνισμα στο αυτοκίνητο.",
+       "en": "Smoking in the car is not allowed."
+      },
+      {
+       "x": "Και φέρτε το πίσω με γεμάτο ρεζερβουάρ, παρακαλώ.",
+       "en": "And bring it back with a full tank, please."
+      }
+     ]
+    },
+    {
+     "x": "Πείτε μας τι έγινε στον δρόμο για την Αθήνα.",
+     "en": "Tell the story of this unit: the journey north and back, in six to eight sentences.",
+     "hints": [
+      "Ο Τομ και η Ίφη νοίκιασαν ...",
+      "Κοντά στη Λαμία ...",
+      "Η Δέσποινα ...",
+      "Ένας τροχονόμος ...",
+      "Στο τέλος ..."
+     ],
+     "model": [
+      {
+       "x": "Ο Τομ και η Ίφη νοίκιασαν ένα αυτοκίνητο και πήγαν στη Θεσσαλονίκη.",
+       "en": "Tom and Ifi hired a car and went to Thessaloniki."
+      },
+      {
+       "x": "Το Σάββατο πήραν τη Δέσποινα και το κουτί με τα γράμματα.",
+       "en": "On Saturday they picked up Despoina and the box of letters."
+      },
+      {
+       "x": "Στην εθνική, κοντά στη Λαμία, έσκασε το λάστιχο.",
+       "en": "On the motorway, near Lamia, a tyre burst."
+      },
+      {
+       "x": "Ο Τομ και η Ίφη δεν ήξεραν να αλλάζουν λάστιχο.",
+       "en": "Tom and Ifi didn't know how to change a tyre."
+      },
+      {
+       "x": "Η Δέσποινα βρήκε τη ρεζέρβα και άλλαξε τη ρόδα.",
+       "en": "Despoina found the spare and changed the wheel."
+      },
+      {
+       "x": "Ένας τροχονόμος τη βοήθησε, αλλά δεν τους έκοψε κλήση.",
+       "en": "A traffic officer helped her, but he didn't give them a ticket."
+      },
+      {
+       "x": "Στην Αθήνα η Δέσποινα έδωσε στον Τομ το κλειστό γράμμα για την κυρία Κική.",
+       "en": "In Athens Despoina gave Tom the sealed letter for Mrs Kiki."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a2-16-w1",
+   "title": "Trouble on the road",
+   "prompt": "Write a message of 80 to 100 words to a friend (εσύ) about a journey when something went wrong on the road: what happened, who helped, and what nobody did. Write in Greek.",
+   "minWords": 80,
+   "maxWords": 110,
+   "plan": [
+    "Hello (Γεια σου, ...)",
+    "When and where you were going",
+    "What happened (έσκασε, χάλασε)",
+    "What nobody did (δεν ... κανένας, τίποτα)",
+    "Who helped and how",
+    "A question for your friend, and Φιλιά"
+   ],
+   "checks": [
+    {
+     "label": "At least 80 words",
+     "type": "minWords",
+     "n": 80
+    },
+    {
+     "label": "Hello: Γεια σου",
+     "type": "contains",
+     "any": [
+      "Γεια σου",
+      "Γεια"
+     ]
+    },
+    {
+     "label": "What happened: χάλασε, έσκασε, βλάβη",
+     "type": "contains",
+     "any": [
+      "χάλασε",
+      "έσκασε",
+      "βλάβη"
+     ]
+    },
+    {
+     "label": "Who helped: βοήθησε",
+     "type": "contains",
+     "any": [
+      "βοήθησε",
+      "βοήθησαν"
+     ]
+    },
+    {
+     "label": "What nobody did: δεν ... κανένας, τίποτα",
+     "type": "regex",
+     "pattern": "δεν[^.;!]*(καν[εέ]νας|καν[εέ][ιί]ς|καν[εέ]ναν|τ[ιί]ποτα|πουθεν[αά])",
+     "flags": "i"
+    },
+    {
+     "label": "Bye: Φιλιά",
+     "type": "contains",
+     "any": [
+      "Φιλιά",
+      "Φιλάκια",
+      "Τα λέμε"
+     ]
+    }
+   ],
+   "model": "Γεια σου, Νίκο! Πώς είσαι; Την Κυριακή γυρίζαμε από τη θάλασσα με τη Μαρία, και στην εθνική χάλασε το αυτοκίνητο. Πήγαμε στην άκρη, αλλά δεν ξέραμε τι να κάνουμε. Ήταν βράδυ, και δεν είχε κόσμο πουθενά. Τηλεφωνήσαμε στην οδική βοήθεια, αλλά δεν απάντησε κανένας! Στο τέλος σταμάτησε ένας οδηγός φορτηγού και μας βοήθησε. Ήταν μηχανικός και βρήκε τη βλάβη σε δέκα λεπτά. Δεν ήθελε τίποτα, ούτε έναν καφέ. Φτάσαμε στο σπίτι στις δύο τη νύχτα. Εσύ είχες ποτέ βλάβη στον δρόμο; Φιλιά, Άννα"
+  },
+  {
+   "id": "a2-16-w2",
+   "title": "To the car hire company",
+   "prompt": "Write an email of 80 to 100 words to a car hire company (εσείς). You had a flat tyre with their car: say where and when, what you did and what you paid at the garage, and ask them to give you the money back. Write in Greek.",
+   "minWords": 80,
+   "maxWords": 110,
+   "plan": [
+    "Αξιότιμε κύριε, Αξιότιμη κυρία",
+    "Which car, and when you hired it",
+    "Where and when the tyre burst",
+    "What you did, and what you paid at the garage",
+    "Ask for the money back (Σας παρακαλώ να ...)",
+    "Με εκτίμηση, and your name"
+   ],
+   "checks": [
+    {
+     "label": "At least 80 words",
+     "type": "minWords",
+     "n": 80
+    },
+    {
+     "label": "Greeting: Αξιότιμε κύριε, Αξιότιμη κυρία",
+     "type": "contains",
+     "any": [
+      "Αξιότιμε κύριε",
+      "Αξιότιμη κυρία",
+      "Αξιότιμοι κύριοι",
+      "Αγαπητέ κύριε",
+      "Αγαπητή κυρία"
+     ]
+    },
+    {
+     "label": "The tyre: λάστιχο",
+     "type": "contains",
+     "any": [
+      "λάστιχο"
+     ]
+    },
+    {
+     "label": "What you paid: πλήρωσα",
+     "type": "contains",
+     "any": [
+      "πλήρωσα"
+     ]
+    },
+    {
+     "label": "The money back: πίσω τα χρήματα",
+     "type": "regex",
+     "pattern": "π[ιί]σω",
+     "flags": "i"
+    },
+    {
+     "label": "Polite: σας",
+     "type": "contains",
+     "any": [
+      "σας"
+     ]
+    },
+    {
+     "label": "End: Με εκτίμηση",
+     "type": "contains",
+     "any": [
+      "Με εκτίμηση"
+     ]
+    }
+   ],
+   "model": "Αξιότιμε κύριε, Σας γράφω για το αυτοκίνητο που νοίκιασα από την εταιρεία σας στις 3 Αυγούστου. Την άλλη μέρα, στις έντεκα το πρωί, έσκασε ένα λάστιχο στην εθνική οδό κοντά στη Λαμία. Τηλεφώνησα στην οδική βοήθεια, αλλά δεν απάντησε κανείς. Έβαλα τη ρεζέρβα μόνος μου και πήγα σε ένα συνεργείο στη Λαμία. Εκεί πλήρωσα 85 ευρώ για ένα καινούργιο λάστιχο. Σας στέλνω την απόδειξη. Σας παρακαλώ να μου δώσετε πίσω τα χρήματα. Ευχαριστώ για την κατανόησή σας. Με εκτίμηση, Πολ Ρόμπερτς"
+  }
+ ],
+ "test": [
+  {
+   "lesson": "a2-16-l1",
+   "kind": "choose",
+   "q": "Πρέπει να βάλουμε ___ πριν μπούμε στην εθνική.",
+   "en": "We have to get petrol before we go onto the motorway.",
+   "options": [
+    "διόδια",
+    "βενζίνη",
+    "ταχύτητα"
+   ],
+   "answer": 1,
+   "why": "βάζω βενζίνη = get petrol."
+  },
+  {
+   "lesson": "a2-16-l1",
+   "kind": "gap",
+   "q": "Πού ___ το αυτοκίνητο χτες; (παρκάρω, εσύ)",
+   "x": "πάρκαρες",
+   "alts": [
+    "παρκάρισες"
+   ],
+   "en": "Where did you park the car yesterday?"
+  },
+  {
+   "lesson": "a2-16-l1",
+   "kind": "type",
+   "en": "The tolls on the motorway are expensive.",
+   "x": "Τα διόδια στην εθνική είναι ακριβά.",
+   "alts": [
+    "Στην εθνική τα διόδια είναι ακριβά.",
+    "Τα διόδια στην εθνική οδό είναι ακριβά.",
+    "Στην εθνική οδό τα διόδια είναι ακριβά."
+   ]
+  },
+  {
+   "lesson": "a2-16-l1",
+   "kind": "choose",
+   "x": "Το αυτοκίνητο δεν στρίβει καλά. Κάτι έχει το τιμόνι.",
+   "q": "What's wrong with the car?",
+   "options": [
+    "the brakes",
+    "the steering",
+    "a tyre"
+   ],
+   "answer": 1,
+   "why": "το τιμόνι = steering wheel."
+  },
+  {
+   "lesson": "a2-16-l1",
+   "kind": "order",
+   "en": "I'd like to hire a big car for two days.",
+   "x": "Θα ήθελα να νοικιάσω ένα μεγάλο αυτοκίνητο για δύο μέρες."
+  },
+  {
+   "lesson": "a2-16-l1",
+   "kind": "fix",
+   "bad": "Πού μπορώ να πάρκαρω το αυτοκίνητο;",
+   "x": "Πού μπορώ να παρκάρω το αυτοκίνητο;",
+   "en": "Where can I park the car?",
+   "why": "After να the stress stays: παρκάρω."
+  },
+  {
+   "lesson": "a2-16-l1",
+   "kind": "choose",
+   "q": "You need to know where to leave the car at the end. What do you ask the clerk?",
+   "options": [
+    "Πού είναι το βενζινάδικο;",
+    "Πού θα παρκάρετε εσείς;",
+    "Πού θα αφήσω το αυτοκίνητο;"
+   ],
+   "answer": 2,
+   "why": "αφήνω = leave."
+  },
+  {
+   "lesson": "a2-16-l2",
+   "kind": "choose",
+   "q": "Δεν βρήκαμε ___ πάρκινγκ.",
+   "en": "We didn't find a car park anywhere.",
+   "options": [
+    "πουθενά",
+    "κάπου",
+    "κάποιο"
+   ],
+   "answer": 0,
+   "why": "With δεν: πουθενά."
+  },
+  {
+   "lesson": "a2-16-l2",
+   "kind": "gap",
+   "q": "Ήρθε ___ από το συνεργείο; (anyone)",
+   "x": "κανείς",
+   "alts": [
+    "κανένας"
+   ],
+   "en": "Has anyone come from the garage?"
+  },
+  {
+   "lesson": "a2-16-l2",
+   "kind": "type",
+   "en": "Someone left a bag in the car.",
+   "x": "Κάποιος άφησε μια τσάντα στο αυτοκίνητο.",
+   "alts": [
+    "Κάποια άφησε μια τσάντα στο αυτοκίνητο.",
+    "Κάποιος άφησε μία τσάντα στο αυτοκίνητο.",
+    "Κάποιος άφησε μια τσάντα μέσα στο αυτοκίνητο."
+   ]
+  },
+  {
+   "lesson": "a2-16-l2",
+   "kind": "fix",
+   "bad": "Ήρθαν πολλοί κόσμοι στην πρεμιέρα.",
+   "x": "Ήρθε πολύς κόσμος στην πρεμιέρα.",
+   "alts": [
+    "Πολύς κόσμος ήρθε στην πρεμιέρα.",
+    "Στην πρεμιέρα ήρθε πολύς κόσμος."
+   ],
+   "en": "A lot of people came to the opening night.",
+   "why": "ο κόσμος is singular: πολύς κόσμος."
+  },
+  {
+   "lesson": "a2-16-l2",
+   "kind": "choose",
+   "x": "Το αυτοκίνητο είναι στο συνεργείο από τη Δευτέρα.",
+   "q": "Where is the car?",
+   "options": [
+    "at the petrol station",
+    "in the car park",
+    "at the garage"
+   ],
+   "answer": 2,
+   "why": "το συνεργείο = garage (for repairs)."
+  },
+  {
+   "lesson": "a2-16-l2",
+   "kind": "order",
+   "en": "I didn't eat anything all day.",
+   "x": "Δεν έφαγα τίποτα όλη τη μέρα."
+  },
+  {
+   "lesson": "a2-16-l2",
+   "kind": "choose",
+   "q": "Έχεις ___ νέο από την Ίφη;",
+   "en": "Have you got any news from Ifi?",
+   "options": [
+    "κανένα",
+    "κάποιος",
+    "πουθενά"
+   ],
+   "answer": 0,
+   "why": "In a question κανένα = any; το νέο is neuter."
+  },
+  {
+   "lesson": "a2-16-l3",
+   "kind": "choose",
+   "q": "Τα κλειδιά; ___ στο τραπέζι, παρακαλώ.",
+   "en": "The keys? Leave them on the table, please. (polite)",
+   "options": [
+    "Τα αφήστε",
+    "Αφήστε τα",
+    "Αφήστε τις"
+   ],
+   "answer": 1,
+   "why": "After the order: αφήστε τα."
+  },
+  {
+   "lesson": "a2-16-l3",
+   "kind": "gap",
+   "q": "Η τσάντα είναι της Δέσποινας. ___! (don't open it, εσείς)",
+   "x": "Μην την ανοίξετε",
+   "alts": [
+    "Μη την ανοίξετε"
+   ],
+   "en": "The bag is Despoina's. Don't open it!"
+  },
+  {
+   "lesson": "a2-16-l3",
+   "kind": "type",
+   "en": "Wait for us here, please. (polite)",
+   "x": "Περιμένετέ μας εδώ, παρακαλώ.",
+   "alts": [
+    "Περιμένετέ μας εδώ παρακαλώ.",
+    "Παρακαλώ, περιμένετέ μας εδώ."
+   ]
+  },
+  {
+   "lesson": "a2-16-l3",
+   "kind": "fix",
+   "bad": "Μη μου πείτε το.",
+   "x": "Μη μου το πείτε.",
+   "en": "Don't tell me. (polite)",
+   "why": "After μη(ν) both pronouns go in front."
+  },
+  {
+   "lesson": "a2-16-l3",
+   "kind": "choose",
+   "x": "Ο τροχονόμος σταμάτησε το αυτοκίνητο για έλεγχο, αλλά δεν έκοψε κλήση.",
+   "q": "What did the officer do?",
+   "options": [
+    "He gave the driver a ticket.",
+    "He checked the car but gave no ticket.",
+    "He helped to change a tyre."
+   ],
+   "answer": 1,
+   "why": "ο έλεγχος = check; δεν έκοψε κλήση = no ticket."
+  },
+  {
+   "lesson": "a2-16-l3",
+   "kind": "order",
+   "en": "Show me the car's papers, please.",
+   "x": "Δείξτε μου τα χαρτιά του αυτοκινήτου, παρακαλώ."
+  },
+  {
+   "lesson": "a2-16-l3",
+   "kind": "choose",
+   "q": "A pedestrian is crossing at the crossing. What does the officer say to the driver?",
+   "options": [
+    "Προσπεράστε τον πεζό!",
+    "Παρκάρετε στη διάβαση.",
+    "Σταματήστε! Περνάει ένας πεζός."
+   ],
+   "answer": 2,
+   "why": "σταματάω = stop; ο πεζός = pedestrian."
+  }
+ ]
+}
