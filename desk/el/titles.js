@@ -1,0 +1,27 @@
+/* The English of the titles of the reading shelf's texts, by id. English first on every page (Desk.names). */
+window.DESK_TITLES = {
+"lib-a1-places-1": "A card from Thessaloniki",
+"lib-a1-places-2": "A weekend in Nafplio",
+"lib-a1-places-3": "A room in Chania",
+"lib-a1-days-1": "It's my name day!",
+"lib-a1-days-2": "A feast day fair in Kalamia",
+"lib-a1-days-3": "On Olympus",
+"lib-a2-places-1": "Ioannina and its lake",
+"lib-a2-places-2": "An island in winter",
+"lib-a2-places-3": "A week in the Peloponnese",
+"lib-a2-lives-1": "Bouboulina",
+"lib-a2-lives-2": "Easter in Grandma's village",
+"lib-a2-lives-3": "The Mediterranean monk seal",
+"lib-b1-lives-1": "Ioannis Kapodistrias, the first governor",
+"lib-b1-lives-2": "Maria Callas, the Divine",
+"lib-b1-lives-3": "Dionysios Solomos, the national poet",
+"lib-b1-nature-1": "The Samaria gorge",
+"lib-b1-nature-2": "Olympus and Kisavos (folk song)",
+"lib-b1-nature-3": "The City (Cavafy)",
+"lib-b2-cavafy-1": "Ithaka (Cavafy)",
+"lib-b2-cavafy-2": "Waiting for the Barbarians (Cavafy)",
+"lib-b2-stories-1": "Dream on the Wave (Papadiamantis)",
+"lib-b2-stories-2": "My Mother's Sin (Vizyinos)",
+"lib-b2-stories-3": "The Sea (Karkavitsas)",
+"lib-b2-lives-1": "Nikos Kazantzakis, the restless"
+};

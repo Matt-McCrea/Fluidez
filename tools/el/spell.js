@@ -54,7 +54,7 @@ const known = (w) => {
 let total = 0;
 for (const file of files) {
   let ch; try { ch = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { console.log(path.basename(file) + ': cannot read (' + e.message + ')'); continue; }
-  (ch.names || []).forEach((n) => wordsOf(n).forEach((x) => okList.add(x.toLowerCase())));
+  [].concat(ch).forEach((c) => ((c && c.names) || []).forEach((n) => wordsOf(n).forEach((x) => okList.add(x.toLowerCase()))));   /* a shelf file is a list of chapters, each with its names */
   const seen = new Map(), count = new Map();
   const walk = (o, p) => {
     if (typeof o === 'string') { for (const w of wordsOf(o)) { count.set(w, (count.get(w) || 0) + 1); if (!seen.has(w)) seen.set(w, p + ': ' + o.slice(0, 60)); } }
