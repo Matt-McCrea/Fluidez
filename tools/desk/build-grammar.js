@@ -43,7 +43,7 @@ if (lang === 'es') {
     ru: { 'Verbs': ['vid', 'dvizhenie', 'sya', 'nravitsya'], 'Nouns, adjectives and pronouns': ['padezhi', 'genpl', 'chisla', 'prilag', 'poss', 'pronouns', 'kotoryy'], 'Sentences': ['net', 'time'], 'Sounds and spelling': ['stress'] },
     ar: { 'Verbs': ['persons', 'forms', 'weak', 'subject'], 'Sounds and script': ['harakat', 'article'], 'Words': ['root', 'plural', 'gender', 'mutabaqa', 'things', 'damair', 'numbers'], 'Sentences': ['nominal', 'idafa'], 'About the language': ['dialects'] },
     ga: { 'Verbs': ['dep', 'copail'], 'Sounds and spelling': ['seimhiu', 'uru', 'prefix'], 'Sentences': ['freagair', 'ceist'], 'Nouns and prepositions': ['forainm', 'ginideach'], 'Numbers, time and dates': ['uimhreacha', 'clog', 'laethanta', 'fad'] },
-    el: {},
+    el: { 'Verbs': ['opsi', 'aresei'], 'Nouns and articles': ['arthro', 'genos', 'aitiatiki', 'geniki', 'klitiki', 'plural'], 'Pronouns': ['dynates', 'adynames', 'dyo', 'ktitika'], 'Adjectives and adverbs': ['epitheta', 'sygkrisi'], 'Prepositions': [], 'Numbers and time': ['arithmoi', 'ora'], 'Sentences and linking': ['den-min'], 'Sounds and spelling': ['tonos', 'erotiseis'], 'Writing and register': ['esy-eseis'] },
     lev: {}
   }[lang];
   const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -97,8 +97,9 @@ if (lang === 'es') {
     let t = groups.find(x => x.title === g.title); if (!t) groups.push(t = { title: g.title, pages: [] });
     t.pages.splice(at && at.g === t ? at.i : t.pages.length, 0, p);
   }));
-  /* lev: the links of authored pages (lessons that teach them, see, more search words, level) are kept in grammar-links.json, apart from the text */
-  if (lang === 'lev') Object.keys(links).forEach(id => {
+  /* lev, el: the links of authored pages (lessons that teach them, see, more search words, level) are kept in grammar-links.json, apart from the text (el: card ids there were used by the card pages above) */
+  if (lang === 'lev' || lang === 'el') Object.keys(links).forEach(id => {
+    if (lang === 'el' && cards[id]) return;
     const p = [].concat(...groups.map(g => g.pages)).find(q => q.id === id), l = links[id]; if (!p) { errs.push('grammar-links.json: no page ' + id); return; }
     ['lessons', 'see', 'keywords'].forEach(k => { if (l[k]) p[k] = [...new Set([].concat(p[k] || [], l[k]))]; }); if (l.level) p.level = l.level;
   });
@@ -116,6 +117,12 @@ if (lang === 'es') {
         p.blocks.splice(at, 0, { t: 'h', text: 'Irregular verbs' }, { t: 'tabs', tabs: X[id].irr });
       }
     });
+  }
+  /* el: the groups in MAP order, and the pages of each group in the order of grammar.json's order:[page ids] */
+  if (lang === 'el') {
+    const gi = t => { const i = Object.keys(MAP).indexOf(t); return i < 0 ? 1e6 : i; }, ord = own.order || [], pi = id => { const i = ord.indexOf(id); return i < 0 ? 1e6 : i; };
+    groups = groups.map((g, k) => ({ g, k })).sort((a, b) => gi(a.g.title) - gi(b.g.title) || a.k - b.k).map(x => x.g);
+    groups.forEach(g => { g.pages = g.pages.map((p, k) => ({ p, k })).sort((a, b) => pi(a.p.id) - pi(b.p.id) || a.k - b.k).map(x => x.p); });
   }
   groups = groups.filter(g => g.pages.length);
 }
@@ -154,6 +161,8 @@ all.forEach(p => {
   (p.blocks || []).forEach((b, i) => checkBlock(p, b, 'block ' + i));
   if (p.see) p.see = [...new Set(p.see.map(s => alias[s] || s))].filter(s => s !== p.id);
   (p.see || []).forEach(s => { if (!ids.has(s)) errs.push(p.id + ': see link to missing page ' + s); });
+  /* el: a lesson of a unit not written yet waits in lessonsLater and joins the page when the unit is built */
+  if (lang === 'el' && lessonIds.size) { const later = (p.lessons || []).filter(l => !lessonIds.has(l) && /^(a1|a2|b1|b2)-\d\d-l[1-3]$/.test(l)); if (later.length) { p.lessons = p.lessons.filter(l => !later.includes(l)); p.lessonsLater = [].concat(p.lessonsLater || [], later); } }
   if (p.lessonsLater) { p.lessons = [...new Set([].concat(p.lessons || [], p.lessonsLater.filter(l => lessonIds.has(l))))]; delete p.lessonsLater; }
   if (lessonIds.size) p.lessons = (p.lessons || []).filter(l => { if (lessonIds.has(l)) return true; errs.push(p.id + ': unknown lesson id ' + l); return false; });
   if (!Array.isArray(p.keywords)) p.keywords = [];

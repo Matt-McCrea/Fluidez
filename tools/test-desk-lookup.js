@@ -1,4 +1,4 @@
-// Desk look-up: what a click on a word shows, the verb look-up, and what a typed question finds, in all six desks.
+// Desk look-up: what a click on a word shows, the verb look-up, and what a typed question finds, in all seven desks.
 // Run: nice -n 15 node tools/test-desk-lookup.js
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm'), R = path.join(__dirname, '..') + '/';
@@ -31,6 +31,7 @@ const FIVE = {
   nl: { een: 'een', is: 'zijn', het: 'het', ze: 'ze', zijn: 'zijn', clare: 'Clare', deventer: 'Deventer', grote: 'groot', blauwe: 'blauw', huizen: 'huis', onze: 'onze', regent: 'regenen', achtendertig: 'achtendertig', gegeten: 'gegeten', komt: 'komen' },
   ru: { 'есть': 'есть', 'ве́ра': 'Ве́ра', 'э́мма': 'Э́мма', 'её': 'её', 'до́ма': 'до́ма', 'ключа́': 'ключ', 'лет': 'год', 'идёт': 'идти́', 'ста́рая': 'ста́рый', 'мне': 'мне', 'и': 'и', 'в': 'в', 'меню́': 'меню́' },
   ar: { 'نُورَا': 'نُورَا', 'مِنْ': 'مِنْ', 'مَنْ': 'مَنْ', 'عِنْدِي': 'عِنْدِي', 'كِتَابًا': 'كِتَاب', 'الْبَيْتِ': 'بَيْت', 'الْمَدْرَسَةِ': 'مَدْرَسَة', 'وَهُوَ': 'هُوَ', 'شَقَّتِي': 'شَقَّة', 'أُرِيدُ': 'أَرَادَ', 'كُلَّ': 'كُلّ' },
+  el: { 'είναι': 'είμαι', 'τετράδιο': 'το τετράδιο', 'ρένα': 'Ρένα', 'νίκο': 'Νίκος', 'σας': 'σας', 'στα': 'στα', 'έναν': 'έναν', 'κι': 'κι', 'καφέ': 'το καφέ', 'μεγάλα': 'μεγάλος', 'ωραίες': 'ωραίος', 'πάω': 'πάω', 'χανιά': 'Χανιά', 'έχω': 'έχω', 'μου': 'μου', 'κυρία': 'η κυρία' },
   ga: { an: 'an', a: 'a', ar: 'ar', go: 'go', 'bhí': 'bhí', leis: 'leis', dul: 'téigh', 'rá': 'abair', 'cur': 'cuir', 'fáil': 'faigh', 'mhór': 'mór', 'óga': 'óg', 'faoin': 'faoin', gur: 'gur', 'nóra': 'Nóra', 'thomáis': 'Tomás', bhfuil: 'bhfuil', dom: 'dom', "m'athair": "m'athair", litir: 'litir', tithe: 'tithe' }
 };
 (async () => {
