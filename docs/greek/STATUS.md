@@ -28,7 +28,7 @@ Started 16 Dec 2026 at Matthew's request: "the same sort of thing" as the other 
 - 17 Dec: A1 and A2 desk complete (local commits 7f5ddf0d, 7e62f16e); outlines for A2, B1, B2 committed (a74d6d26). B1 pilot done; workflow el-b1-units (wf_9443549e-640) writes b1-02..18 with readers and band reader; workflow el-b2-pilot (wf_88017ba9-dba) writes b2-01. Desk audio build running (tools/desk/scratch/el-audio/audio-el.log). After B1 and the B2 pilot: B2 workflow, then infrastructure (grammar book groups and pages, look-up cards, rooms, reading shelf, look tables for stories), then the final audio, learner walk, full tests.
 - 17 Dec: B1 and B2 written, second-read and band-read (f481a16d, fef6097e): 70 units, 3,339 headwords, gate 0 warnings, check-models 9,600 checks, spell.js 0 unknown. Phone walk (docs/greek/WALK-PHONE-1.md, 16 items) and desk walk (WALK-DESK-1.md, 34 items) fixed (71354cbd, 18d77c4e). Left as decisions: Previous and Next stay inside a unit as on every desk; exam practice stays inside the B1 and B2 units (no exam corner).
 - Open for a native reader: docs/greek/NATIVE-QUEUE.md. Nothing has been read by a native Greek speaker yet.
-- Needs Matthew: push next and main; create the public repo Matt-McCrea/fluidez-audio-el (Pages from main) and push /Users/Matthew/fluidez-audio-el, which holds the phone and desk audio.
+- 20 Dec: live (next and main, 27fd9812); audio repo Matt-McCrea/fluidez-audio-el public, Pages from main. After every desk audio build run `node tools/desk/build.js el`: the course index names the units with recordings, and without it B1 and B2 stayed silent (test-desk-el checks this now).
 
 ## Rebuild the desk
 Run these after units are written or the phone data changes (both read desk/el/data/ch, so build the units first):
