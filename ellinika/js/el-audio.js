@@ -80,7 +80,8 @@
     var url = AUDIO_BASE + 'index.json';
     var fresh = fetch(url, { mode: 'cors' }).then(function (r) {
       if (!r.ok) throw new Error('index ' + r.status);
-      if (typeof caches !== 'undefined') caches.open(AUDIO_CACHE).then(function (c) { c.put(url, r.clone()); }, function () {});
+      var copy = r.clone();   // before the body is read below
+      if (typeof caches !== 'undefined') caches.open(AUDIO_CACHE).then(function (c) { return c.put(url, copy); }).catch(function () {});
       return r.json();
     });
     var cached = function () {
