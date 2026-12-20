@@ -60,7 +60,7 @@ const { make } = require('./desk/lite-run');
   ok((L.conj.find('γράφεται') || []).some(v => v.inf === 'γράφω'), 'verbs page: a medio-passive form finds its verb');
 
   /* ---- the gate's Greek checks ---- */
-  const sample = JSON.parse(fs.readFileSync(R + 'tools/desk/scratch/el-code/ch01.json', 'utf8')), dir = R + 'tools/desk/scratch/el-code/test-src/';
+  const sample = JSON.parse(fs.readFileSync(R + 'tools/desk/fixtures/el-ch01.json', 'utf8')), dir = R + 'tools/desk/scratch/el-code/test-src/';
   fs.mkdirSync(dir, { recursive: true }); fs.copyFileSync(R + 'tools/desk/src/el/meta.json', dir + 'meta.json');
   const gate = (mut, id) => {
     const c = JSON.parse(JSON.stringify(sample)); if (id) { c.id = id; c.n = +id.slice(-2); } mut && mut(c);

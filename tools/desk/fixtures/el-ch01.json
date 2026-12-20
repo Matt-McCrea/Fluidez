@@ -1,0 +1,681 @@
+{
+ "id": "a1-01",
+ "band": "A1",
+ "n": 1,
+ "title": "Hello and my name",
+ "goal": "Greet someone, say your name and ask for a coffee.",
+ "canDo": [
+  "Say hello and goodbye.",
+  "Give your name and say where you are from.",
+  "Ask for something politely."
+ ],
+ "lessons": [
+  {
+   "id": "a1-01-l1",
+   "title": "Hello, my name is",
+   "canDo": "greet someone, say your name and ask for a coffee",
+   "intro": "Greek has its own alphabet, but every word here comes with its sound written beneath. Greek writes one accent, the tonos, on the stressed vowel of every word of two syllables or more. It tells you where to lean.",
+   "words": [
+    {
+     "x": "γεια σου",
+     "en": "hello, goodbye (to a friend)",
+     "tr": "ya sou"
+    },
+    {
+     "x": "καλημέρα",
+     "en": "good morning",
+     "tr": "kaliméra"
+    },
+    {
+     "x": "ναι",
+     "en": "yes",
+     "tr": "ne"
+    },
+    {
+     "x": "όχι",
+     "en": "no",
+     "tr": "óhi"
+    },
+    {
+     "x": "ευχαριστώ",
+     "en": "thank you",
+     "tr": "efkharistó"
+    },
+    {
+     "x": "παρακαλώ",
+     "en": "please, you are welcome",
+     "tr": "parakaló"
+    },
+    {
+     "x": "ο καφές",
+     "en": "the coffee",
+     "tr": "o kafés"
+    },
+    {
+     "x": "το νερό",
+     "en": "the water",
+     "tr": "to neró"
+    },
+    {
+     "x": "η Αθήνα",
+     "en": "Athens",
+     "tr": "i Athína"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Greetings"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Greek",
+      "Meaning",
+      "When"
+     ],
+     "rows": [
+      [
+       "Καλημέρα",
+       "Good morning",
+       "until about noon"
+      ],
+      [
+       "Γεια σου",
+       "Hello, goodbye",
+       "to a friend"
+      ],
+      [
+       "Γεια σας",
+       "Hello, goodbye",
+       "to a stranger or to several people"
+      ],
+      [
+       "Ευχαριστώ",
+       "Thank you",
+       "always"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "To give your name, say <b>Με λένε</b> and the name. To ask someone theirs, say <b>Πώς σε λένε;</b>. Greek asks a question with a semicolon: <b>;</b>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Με λένε Ελένη.",
+       "en": "My name is Eleni.",
+       "tr": "Me léne Eléni."
+      },
+      {
+       "x": "Πώς σε λένε;",
+       "en": "What are you called?",
+       "tr": "Pós se léne?"
+      },
+      {
+       "x": "Θέλω έναν καφέ, παρακαλώ.",
+       "en": "I would like a coffee, please.",
+       "tr": "Thélo énan kafé, parakaló."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "A word of one syllable has no accent: <b>με</b>, <b>σε</b>, <b>το</b>. The question word <b>πώς</b> keeps one."
+    }
+   ],
+   "rules": [
+    "Every word of two syllables or more has one tonos.",
+    "Με λένε plus a name says what you are called.",
+    "The Greek question mark is a semicolon."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "What does it say?",
+     "items": [
+      {
+       "q": "What does this say?",
+       "x": "Καλημέρα!",
+       "options": [
+        "Good morning!",
+        "Thank you!",
+        "Goodbye!"
+       ],
+       "answer": 0,
+       "tr": "Kaliméra!"
+      },
+      {
+       "q": "What does this say?",
+       "x": "Ευχαριστώ πολύ.",
+       "options": [
+        "Pleased to meet you.",
+        "Thank you very much.",
+        "Please."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does this say?",
+       "x": "Πώς σε λένε;",
+       "options": [
+        "Where are you from?",
+        "What are you called?",
+        "How are you?"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which is polite for a stranger?",
+       "options": [
+        "Γεια σου",
+        "Γεια σας",
+        "Ναι"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which means no?",
+       "options": [
+        "Ναι",
+        "Όχι",
+        "Εδώ"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which means coffee?",
+       "options": [
+        "Το νερό",
+        "Ο καφές",
+        "Η Αθήνα"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Greek",
+     "items": [
+      {
+       "en": "Good morning!",
+       "x": "Καλημέρα!",
+       "alts": [
+        "Καλημέρα"
+       ],
+       "tr": "Kaliméra!"
+      },
+      {
+       "en": "Thank you.",
+       "x": "Ευχαριστώ.",
+       "alts": [
+        "Ευχαριστώ"
+       ]
+      },
+      {
+       "en": "What are you called?",
+       "x": "Πώς σε λένε;",
+       "alts": [
+        "Πώς σε λένε"
+       ]
+      },
+      {
+       "en": "My name is Eleni.",
+       "x": "Με λένε Ελένη.",
+       "alts": [
+        "Με λένε Ελένη"
+       ]
+      },
+      {
+       "en": "The water is here.",
+       "x": "Το νερό είναι εδώ.",
+       "alts": [
+        "Το νερό είναι εδώ"
+       ]
+      },
+      {
+       "en": "I am from Athens.",
+       "x": "Είμαι από την Αθήνα.",
+       "alts": [
+        "Είμαι από την Αθήνα"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "___ λένε Ελένη.",
+       "x": "Με",
+       "en": "My name is Eleni."
+      },
+      {
+       "q": "Πώς ___ λένε;",
+       "x": "σε",
+       "en": "What are you called?"
+      },
+      {
+       "q": "Θέλω έναν ___, παρακαλώ.",
+       "x": "καφέ",
+       "en": "I would like a coffee, please."
+      },
+      {
+       "q": "Είμαι ___ την Αθήνα.",
+       "x": "από",
+       "en": "I am from Athens."
+      },
+      {
+       "q": "Ευχαριστώ ___.",
+       "x": "πολύ",
+       "en": "Thank you very much."
+      },
+      {
+       "q": "___ σου, Ελένη.",
+       "x": "Γεια",
+       "en": "Hi, Eleni."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match",
+     "items": [
+      {
+       "x": "Καλημέρα",
+       "en": "good morning"
+      },
+      {
+       "x": "ναι",
+       "en": "yes"
+      },
+      {
+       "x": "όχι",
+       "en": "no"
+      },
+      {
+       "x": "παρακαλώ",
+       "en": "please"
+      },
+      {
+       "x": "το νερό",
+       "en": "the water"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say hello and give your name in Greek.",
+       "checks": [
+        {
+         "label": "at least 3 words",
+         "type": "minWords",
+         "n": 3
+        }
+       ],
+       "model": "Καλημέρα! Με λένε Ελένη."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-01-s1",
+   "title": "The first morning",
+   "band": "A1",
+   "recap": "Mrs Rena owns a notebook.",
+   "paras": [
+    [
+     {
+      "x": "Καλημέρα! Με λένε Ελένη.",
+      "en": "Good morning! My name is Eleni.",
+      "s": "Ελένη",
+      "tr": "Kaliméra! Me léne Eléni."
+     }
+    ],
+    [
+     {
+      "x": "Γεια σου, Ελένη. Εγώ είμαι ο Στέλιος.",
+      "en": "Hi, Eleni. I am Stelios.",
+      "s": "Στέλιος",
+      "tr": "Ya sou, Eléni. Eghó íme o Stélyos."
+     }
+    ],
+    [
+     {
+      "x": "Χαίρω πολύ. Πώς σε λένε;",
+      "en": "Pleased to meet you. What are you called?",
+      "s": "Ελένη",
+      "tr": "Héro polí. Pós se léne?"
+     }
+    ],
+    [
+     {
+      "x": "Με λένε Στέλιο. Είμαι από την Αθήνα.",
+      "en": "I am called Stelios. I am from Athens.",
+      "s": "Στέλιος",
+      "tr": "Me léne Stélyo. Íme apó tin Athína."
+     }
+    ],
+    [
+     {
+      "x": "Θέλω έναν καφέ, παρακαλώ.",
+      "en": "I would like a coffee, please.",
+      "s": "Ελένη",
+      "tr": "Thélo énan kafé, parakaló."
+     }
+    ],
+    [
+     {
+      "x": "Ευχαριστώ πολύ. Το νερό είναι εδώ.",
+      "en": "Thank you very much. The water is here.",
+      "s": "Στέλιος",
+      "tr": "Efkharistó polí. To neró íne edhó."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ο καφές",
+     "en": "the coffee",
+     "tr": "o kafés"
+    },
+    {
+     "x": "το νερό",
+     "en": "the water",
+     "tr": "to neró"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is from Athens?",
+     "options": [
+      "Eleni",
+      "Stelios"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Eleni want?",
+     "options": [
+      "Water",
+      "A coffee"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-01-t1",
+   "title": "A name badge",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Με λένε Ελένη. Είμαι από την Αθήνα.",
+      "en": "My name is Eleni. I am from Athens.",
+      "s": "Ελένη",
+      "tr": "Me léne Eléni. Íme apó tin Athína."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "η Αθήνα",
+     "en": "Athens",
+     "tr": "i Athína"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is Eleni from?",
+     "options": [
+      "Athens",
+      "Patras"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-01-h1",
+   "title": "At the cafe",
+   "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Eleni and a waiter.",
+   "paras": [
+    [
+     {
+      "x": "Καλημέρα! Τι θέλετε;",
+      "en": "Good morning! What would you like?",
+      "s": "Σερβιτόρος",
+      "tr": "Kaliméra! Ti thélete?"
+     }
+    ],
+    [
+     {
+      "x": "Θέλω έναν καφέ, παρακαλώ.",
+      "en": "I would like a coffee, please.",
+      "s": "Ελένη",
+      "tr": "Thélo énan kafé, parakaló."
+     }
+    ],
+    [
+     {
+      "x": "Ευχαριστώ πολύ.",
+      "en": "Thank you very much.",
+      "s": "Ελένη",
+      "tr": "Efkharistó polí."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ο καφές",
+     "en": "the coffee",
+     "tr": "o kafés"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Eleni order?",
+     "options": [
+      "A coffee",
+      "Water"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-01-d1",
+   "title": "Dictation",
+   "lines": [
+    {
+     "x": "Καλημέρα! Με λένε Ελένη.",
+     "en": "Good morning! My name is Eleni.",
+     "s": "Ελένη",
+     "tr": "Kaliméra! Me léne Eléni."
+    },
+    {
+     "x": "Γεια σου, Ελένη. Εγώ είμαι ο Στέλιος.",
+     "en": "Hi, Eleni. I am Stelios.",
+     "s": "Στέλιος",
+     "tr": "Ya sou, Eléni. Eghó íme o Stélyos."
+    },
+    {
+     "x": "Χαίρω πολύ. Πώς σε λένε;",
+     "en": "Pleased to meet you. What are you called?",
+     "s": "Ελένη",
+     "tr": "Héro polí. Pós se léne?"
+    },
+    {
+     "x": "Με λένε Στέλιο. Είμαι από την Αθήνα.",
+     "en": "I am called Stelios. I am from Athens.",
+     "s": "Στέλιος",
+     "tr": "Me léne Stélyo. Íme apó tin Athína."
+    },
+    {
+     "x": "Θέλω έναν καφέ, παρακαλώ.",
+     "en": "I would like a coffee, please.",
+     "s": "Ελένη",
+     "tr": "Thélo énan kafé, parakaló."
+    },
+    {
+     "x": "Ευχαριστώ πολύ. Το νερό είναι εδώ.",
+     "en": "Thank you very much. The water is here.",
+     "s": "Στέλιος",
+     "tr": "Efkharistó polí. To neró íne edhó."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-01-tr1",
+   "title": "Meeting Stelios",
+   "lines": [
+    {
+     "en": "Good morning! My name is Eleni.",
+     "x": "Καλημέρα! Με λένε Ελένη.",
+     "tr": "Kaliméra! Me léne Eléni."
+    },
+    {
+     "en": "What are you called?",
+     "x": "Πώς σε λένε;",
+     "tr": "Pós se léne?"
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-01-b1",
+   "title": "Back into Greek",
+   "sents": [
+    {
+     "x": "Καλημέρα! Με λένε Ελένη.",
+     "en": "Good morning! My name is Eleni.",
+     "s": "Ελένη",
+     "tr": "Kaliméra! Me léne Eléni."
+    },
+    {
+     "x": "Γεια σου, Ελένη. Εγώ είμαι ο Στέλιος.",
+     "en": "Hi, Eleni. I am Stelios.",
+     "s": "Στέλιος",
+     "tr": "Ya sou, Eléni. Eghó íme o Stélyos."
+    },
+    {
+     "x": "Χαίρω πολύ. Πώς σε λένε;",
+     "en": "Pleased to meet you. What are you called?",
+     "s": "Ελένη",
+     "tr": "Héro polí. Pós se léne?"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-01-sc1",
+   "title": "At the cafe",
+   "brief": "You are Eleni. Order a coffee.",
+   "turns": [
+    {
+     "npc": "Καλημέρα! Τι θέλετε;",
+     "npcEn": "Good morning! What would you like?",
+     "intent": "order a coffee",
+     "accept": [
+      "Θέλω έναν καφέ, παρακαλώ."
+     ],
+     "tr": "Kaliméra! Ti thélete?"
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-01-k1",
+   "title": "Names",
+   "brief": "Say hello and your name.",
+   "prompts": [
+    {
+     "x": "Πώς σε λένε;",
+     "en": "What are you called?",
+     "tr": "Pós se léne?",
+     "hints": [
+      "Με λένε ..."
+     ],
+     "model": [
+      {
+       "x": "Με λένε Ελένη.",
+       "en": "My name is Eleni.",
+       "tr": "Me léne Eléni."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-01-w1",
+   "title": "A note",
+   "prompt": "Write a short note: say good morning and give your name.",
+   "minWords": 4,
+   "checks": [
+    {
+     "label": "at least 4 words",
+     "type": "minWords",
+     "n": 4
+    }
+   ],
+   "model": "Καλημέρα! Με λένε Ελένη. Είμαι από την Αθήνα."
+  }
+ ],
+ "test": [
+  {
+   "q": "What does this say?",
+   "x": "Καλημέρα!",
+   "options": [
+    "Good morning!",
+    "Thank you!"
+   ],
+   "answer": 0,
+   "kind": "choose",
+   "lesson": "a1-01-l1",
+   "tr": "Kaliméra!"
+  },
+  {
+   "en": "Thank you.",
+   "x": "Ευχαριστώ.",
+   "kind": "type",
+   "lesson": "a1-01-l1"
+  },
+  {
+   "q": "Which word means yes?",
+   "options": [
+    "Ναι",
+    "Όχι",
+    "Εδώ"
+   ],
+   "answer": 0,
+   "kind": "choose",
+   "lesson": "a1-01-l1"
+  }
+ ]
+}
