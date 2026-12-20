@@ -59,6 +59,13 @@ const { make } = require('./desk/lite-run');
   ok((L.conj.find('ηρθα') || []).some(v => v.inf === 'έρχομαι'), 'verbs page: ηρθα (no accents) finds έρχομαι');
   ok((L.conj.find('γράφεται') || []).some(v => v.inf === 'γράφω'), 'verbs page: a medio-passive form finds its verb');
 
+  /* ---- audio: every unit with recordings is named in the course index (else its clips never load), and cells are spoken without their gloss ---- */
+  const cw = {}; require('vm').runInNewContext(fs.readFileSync(R + 'desk/el/data/course.js', 'utf8'), { window: cw });
+  const maps = fs.readdirSync(R + 'desk/el/data/audio').map(x => x.slice(0, -3)), left = maps.filter(x => (cw.DESK_COURSE.audio || []).indexOf(x) < 0);
+  ok(maps.length >= 79 && !left.length, 'course.js leaves out the recordings of ' + left.join(' ') + ' (run node tools/desk/build.js el after the audio build)');
+  ok(L.sayAs('Α α') === 'άλφα' && L.sayAs('ακόμα (akóma), still') === 'ακόμα' && L.sayAs('γάλα (ghála), milk; γυναίκα (yinéka), woman') === 'γάλα, γυναίκα' && L.sayAs('μπ') === '' && L.sayAs('Το σπίτι μου.') === 'Το σπίτι μου.', 'sayAs: what is heard for a table cell');
+  ok(/fluidez-audio-el\/phone\/$/.test(L.practice.audio.base) && L.practice.audio.strip === 'audio/', 'the phone recordings are fetched from the audio repo');
+
   /* ---- the gate's Greek checks ---- */
   const sample = JSON.parse(fs.readFileSync(R + 'tools/desk/fixtures/el-ch01.json', 'utf8')), dir = R + 'tools/desk/scratch/el-code/test-src/';
   fs.mkdirSync(dir, { recursive: true }); fs.copyFileSync(R + 'tools/desk/src/el/meta.json', dir + 'meta.json');

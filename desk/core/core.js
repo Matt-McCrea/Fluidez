@@ -466,13 +466,15 @@ window.Desk = (function () {
   function phoneRef(x) {
     var a = D.lang.practice && D.lang.practice.audio; if (!phone || !a) return null;
     var t = String(x).replace(/\s*\([^)]*\)\s*$/, '').replace(/…/g, '').trim(), r = phone[t + (a.suffix || '')] || phone[t.replace(/[.!?¡¿]+/g, '').trim() + (a.suffix || '')] || phone[t.charAt(0).toLowerCase() + t.slice(1) + (a.suffix || '')];
-    if (!r) return null; var h = r.indexOf('#'), q = r.slice(h + 1).split(','); return { url: a.base + r.slice(0, h), off: +q[0], len: +q[1] };
+    if (!r) return null; var h = r.indexOf('#'), q = r.slice(h + 1).split(','); var f = r.slice(0, h); if (a.strip && f.indexOf(a.strip) === 0) f = f.slice(a.strip.length); return { url: a.base + f, off: +q[0], len: +q[1] };
   }
   function browserVoice() { if (!synth) return null; var b = D.lang.bcp.slice(0, 2), vs = synth.getVoices().filter(function (v) { return v.lang && v.lang.slice(0, 2) === b; }); return vs.filter(function (v) { return /419|CO|MX|US/.test(v.lang) && b === 'es'; })[0] || vs.filter(function (v) { return v.lang === D.lang.bcp; })[0] || vs[0] || null; }
+  /* what is heard for a cell with no clip of its own: the letter's name, the word without its gloss (lang.sayAs; '' = nothing to hear) */
+  function spoken(x) { x = typeof x === 'string' ? x : x.x; return !D.lang.sayAs || clips[D.hash(x)] ? x : D.lang.sayAs(x); }
   var say0 = D.say;
   D.say = function (sent, rate) {
-    var x = typeof sent === 'string' ? sent : sent.x;
-    if (clips[D.hash(x)]) return say0(sent, rate);
+    var x = spoken(sent);
+    if (clips[D.hash(x)]) return say0(x, rate);
     D.stopAudio(); var turn = playing;
     return phoneMap().then(function () {
       if (turn !== playing) return false; var r = phoneRef(x);
@@ -486,13 +488,14 @@ window.Desk = (function () {
     return new Promise(function (ok) { var u = new SpeechSynthesisUtterance(String(x).replace(/\([^)]*\)/g, '').replace(/…/g, '').replace(/\u0301/g, '')); u.voice = v; u.lang = v.lang; u.rate = 0.92 * (rate || 1); u.onend = function () { ok(true); }; u.onerror = function () { ok(false); }; synth.speak(u); });
   }
   /* a button only where there is something to hear: a clip, a line of the phone's recordings, or a voice of the browser. What is not known yet stays hidden until it is. */
-  D.canSay = function (x) { return !!(x && (clips[D.hash(x)] || browserVoice() || phoneRef(x))); };
+  D.canSay = function (x) { if (x) x = spoken(x); return !!(x && (clips[D.hash(x)] || browserVoice() || phoneRef(x))); };
   var waiting = [];
   function revealed() { waiting = waiting.filter(function (w) { if (D.canSay(w.x)) { w.b.hidden = false; return false; } return true; }); if (waiting.length > 4000) waiting = waiting.slice(-2000); }
   if (synth && synth.addEventListener) synth.addEventListener('voiceschanged', function () { setTimeout(revealed, 0); });
   D.sayBtn = function (x) {
+    if (x && !spoken(x)) return null;
     if (!x || /_{2,}/.test(x)) return null; var can = D.canSay(x); if (!can && phone && !(synth && !synth.getVoices().length)) return null;
-    var b = D.btn('', 'say', function (e) { e.stopPropagation(); D.say(x); }); b.setAttribute('aria-label', 'Listen: ' + x); b.title = 'Listen'; b.innerHTML = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.2a4 4 0 0 1 0 5.6M12.8 3.4a6.5 6.5 0 0 1 0 9.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
+    var b = D.btn('', 'say', function (e) { e.stopPropagation(); D.say(x); }); b.setAttribute('aria-label', 'Listen: ' + spoken(x)); b.title = 'Listen'; b.innerHTML = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.2a4 4 0 0 1 0 5.6M12.8 3.4a6.5 6.5 0 0 1 0 9.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
     if (!can) { b.hidden = true; waiting.push({ x: x, b: b }); phoneMap().then(revealed); }
     return b;
   };

@@ -27,7 +27,15 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
       { id: 'mp-imp', name: 'Medio-passive command', te: 'παθητική φωνή, προστακτική', rows: [['εσύ', (mp.imp || [])[0]], ['εσείς', (mp.imp || [])[1]]] });
     out.push({ id: 'other', name: 'Other forms (perfect form, gerund, participle)', te: 'απαρέμφατο, μετοχές', rows: [['perfect form (after έχω and είχα: απαρέμφατο)', v.inf], ['gerund (ενεργητική μετοχή)', v.ger], ['participle (passive, -μένος)', v.ppp]] });
     return out;
-  } }, code: 'el', audioFile: 'audio.js', audioBase: 'https://matt-mccrea.github.io/fluidez-audio-el/', audioSuffix: '|el', name: 'Greek', bcp: 'el-GR', app: 'ellinika', appName: 'Áptaista', glob: 'EL', text: window.EL, data: ['verbs.js', 'words.js', 'nouns.js'], arrayForms: true, bandFirst: true,
+  } }, code: 'el', audioFile: 'audio.js', audioBase: 'https://matt-mccrea.github.io/fluidez-audio-el/', phoneAudio: 'https://matt-mccrea.github.io/fluidez-audio-el/phone/',
+  /* "Α α" is heard as its name; "γάλα (ghála), milk; γυναίκα (yinéka), woman" as γάλα, γυναίκα; a bare ending or letter pair has no button */
+  sayAs: function (x) {
+    var t = String(x || '').trim(), N = { 'α': 'άλφα', 'β': 'βήτα', 'γ': 'γάμα', 'δ': 'δέλτα', 'ε': 'έψιλον', 'ζ': 'ζήτα', 'η': 'ήτα', 'θ': 'θήτα', 'ι': 'γιώτα', 'κ': 'κάπα', 'λ': 'λάμδα', 'μ': 'μι', 'ν': 'νι', 'ξ': 'ξι', 'ο': 'όμικρον', 'π': 'πι', 'ρ': 'ρο', 'σ': 'σίγμα', 'τ': 'ταυ', 'υ': 'ύψιλον', 'φ': 'φι', 'χ': 'χι', 'ψ': 'ψι', 'ω': 'ωμέγα' };
+    var m = /^([Α-Ω]) ([α-ω])( ς)?$/.exec(t); if (m) return N[m[2]] || '';
+    if (/[a-z]{2}/i.test(t)) t = t.split(';').map(function (p) { var g = p.replace(/\([^)]*\)/g, '').replace(/,?\s*[a-z][a-z ,'’]*$/i, '').trim(); return /[a-z]/i.test(g) ? '' : g; }).filter(Boolean).join(', ').replace(/\s+,/g, ',');
+    if (/^-|^[α-ω]{1,2}$/.test(t) && !/^(ο|η|οι|να|θα|αν|με|σε|τι|πώ|πω|δω|ως|μα|πού|πια)$/.test(t)) return '';
+    return t;
+  }, audioSuffix: '|el', name: 'Greek', bcp: 'el-GR', app: 'ellinika', appName: 'Áptaista', glob: 'EL', text: window.EL, data: ['verbs.js', 'words.js', 'nouns.js'], arrayForms: true, bandFirst: true,
   accents: 'άέήίόύώΐΰϊϋαβγδεζηθικλμνξοπρστυφχψως'.split(''), nearNote: 'Right, but look at the accent',
   /* the bare letters: no tonos, no diaeresis, lower case, every sigma as σ */
   bare: function (s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC').toLowerCase().replace(/ς/g, 'σ'); },
