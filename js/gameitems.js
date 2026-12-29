@@ -1201,6 +1201,7 @@ window.GameItems = (function () {
     window.ErrorLog.list().forEach(function (e) {
       if (out.length >= (max || 20)) return;
       if (!e.id) return;
+      if (window.SRS && window.SRS.isLearnt && window.SRS.isLearnt(e.id)) return;      // marked known since it was missed
       if (kind && kind !== 'mixed' && !missWants(kind, e, tile)) return;
       if (window.Round && (kind === 'smix' || kind === 'sverb') && /^(gr|vt):/.test(e.id) && novice()) return;       // the very start: nothing from before
       if (e.es && e.en) {
@@ -1859,7 +1860,11 @@ window.GameItems = (function () {
     if (sub) { if (opts && opts.grind) st = st[sub] = st[sub] || { asked: 0, newN: 0, used: {} }; }
     st.used = st.used || {}; st.asked = st.asked || 0; st.newN = st.newN || 0;
     st.small = st.small || 0; st.content = st.content || 0; st.verbs = st.verbs || 0;
-    var L = !sub && opts && opts.theme && G.byTheme[opts.theme] ? G.byTheme[opts.theme] : G.list;
+    /* PURE: strictly the commonest first, whatever band a word is labelled. The Words game from B1 up, and the Top 1,000.
+     * Below B1 (and for the words in Play) new words still come from the learner's own band first. */
+    var top = !sub && opts && opts.only === 'top';
+    var pure = !sub && !!opts && (top || (opts.gkind === 'sword' && bandIx(playerBand()) >= 2));
+    var L = top ? topWords() : !sub && opts && opts.theme && G.byTheme[opts.theme] ? G.byTheme[opts.theme] : G.list;
     /* opts.themes (an array) is the Frases sheet's topic focus: the union of those themes, in rank order. */
     if (sub === 'ph' && opts && opts.gkind === 'sphrase' && opts.themes && opts.themes.length) {
       var tset = {};
@@ -1885,7 +1890,7 @@ window.GameItems = (function () {
     /* Words (and phrases) of the desk's lessons reached so far are new before any others, the latest lesson first. */
     var taught = !strict && window.Hoy && window.Hoy.reached ? window.Hoy.reached() : null;
     for (var pass = 0; pass < 2; pass++) {
-      var freshT = null;
+      var freshT = null, freshP = null;
       var due = [], missed = [], recent = [], fresh = null, freshBy = [{}, {}, {}, {}, {}], any = [];
       for (var i = 0; i < L.length; i++) {
         var e = L[i];
@@ -1898,6 +1903,7 @@ window.GameItems = (function () {
            * así) are the top of any frequency list, and ten of them in a row
            * is a grammar lesson, not a vocabulary payoff. New words come three
            * content words to one small word, each list in rank order. */
+          if (!freshP) freshP = e;
           if (bandIx(e.c) > capIx && !(strict && tset['id:' + e.id])) continue;
           if (taught && taught[e.id] != null) { if (!freshT || taught[e.id] > taught[freshT.id]) freshT = e; }
           // above B1 the first thousand are not new any more, whatever their label: they come last
@@ -1927,9 +1933,11 @@ window.GameItems = (function () {
         fresh = fo.small && (!freshContent || st.small * 3 < st.content) ? fo.small : (freshContent || fo.small);
       }
       if (freshT) fresh = freshT;
+      if (pure) fresh = freshP;
       var counted = opts && opts.count;
       var allowNew = counted && (opts.gkind === 'sword' || opts.gkind === 'sphrase') ? st.newN < 4 : st.newN * 3 <= st.asked;
-      if (opts && opts.flow && opts.flow.miss >= 2 && (due.length || recent.length)) allowNew = false;     // two misses: something met before
+      if (pure) allowNew = true;                      // on down the list: a word just answered right is not asked again to fill the round
+      if (opts && opts.flow && opts.flow.miss >= 2 && (due.length || (recent.length && !pure))) allowNew = false;     // two misses: something met before
       var got = null, mode = null, mixed = !(opts && (opts.gkind === 'sword' || opts.gkind === 'sphrase'));
       var keep = fresh && window.Round && window.Round.keepNew(st, mixed, due.length) && !(opts && opts.flow && opts.flow.miss >= 2);
       if (keep) {                                     // three of ten places are for new ones, whatever waits
@@ -1966,7 +1974,32 @@ window.GameItems = (function () {
     return null;
   }
 
+  /* The words of the Top 1,000: when every one of them is learnt for good, the next thousand joins them. */
+  function topWords() {
+    var L = grindList().list, store = srsStore();
+    for (var n = 1000; n < L.length; n += 1000) {
+      if (L.slice(0, n).some(function (e) { return !(store[e.id] && store[e.id].learnt); })) return L.slice(0, n);
+    }
+    return L;
+  }
+  /* Seen (in the word test or a round) and not known: "I don't know", wrong, or missed since. Commonest first. */
+  function wordsToLearn() {
+    var store = srsStore();
+    return grindList().list.filter(function (e) { var c = store[e.id]; return !!c && typeof c === 'object' && !knownCard(c); });
+  }
+  // every word answered right, and every word seen and not known: the two counts shown side by side
+  function wordCounts() {
+    var store = srsStore(), n = 0;
+    grindList().list.forEach(function (e) { if (knownCard(store[e.id])) n++; });
+    return { known: n, learn: wordsToLearn().length };
+  }
   function swordItem(rung, rng, opts) {
+    if (opts && opts.only === 'learn') {              // a batch of those: each once, and the round ends when they run out
+      var st = opts.grind || {}, u = st.used = st.used || {}, e = wordsToLearn().filter(function (x) { return !u[x.es]; })[0];
+      if (!e) return null;
+      u[e.es] = 1;
+      return wordOf(e, grindList(), rng, 'missed');
+    }
     var p = grindPick(opts, rng);
     return p ? wordOf(p.e, p.G, rng, p.mode) : null;
   }
@@ -2163,6 +2196,7 @@ window.GameItems = (function () {
     for (var i = Math.max(0, pos || 0); i < G.list.length; i++) {
       var e = G.list[i], c = store[e.id];
       if (knownCard(c)) continue;                       // a word missed before is asked again
+      if (G.byEn[e.en.toLowerCase()].some(function (o) { return o !== e && knownCard(store[o.id]); })) continue;      // the same English again (dentro, adentro): already answered
       return { e: e, pos: i, rank: i + 1, total: G.list.length };
     }
     return null;
@@ -2177,7 +2211,16 @@ window.GameItems = (function () {
   function wordTestGrade(e, input) {
     return grade({ kind: 'vocab', answer: e.es, accept: wordTestAccept(e) }, input);      // 'near' (an accent) is not yet known
   }
-  function wordTestRight(e) { if (window.SRS) window.SRS.learn(e.id); }
+  /* Right: learnt for good, and off the mistakes list. said = what was typed: where that is another word with the same
+   * English, that one is learnt too. */
+  function wordTestRight(e, said) {
+    var t = bareEs(String(said || '').trim()).toLowerCase();
+    (grindList().byEn[String(e.en).toLowerCase()] || []).concat([e]).forEach(function (o) {
+      if (o.id !== e.id && bareEs(o.es).toLowerCase() !== t) return;
+      if (window.SRS) window.SRS.learn(o.id);
+      if (window.ErrorLog && window.ErrorLog.remove) window.ErrorLog.remove(o.id);
+    });
+  }
   function wordTestMiss(e) { if (window.SRS) window.SRS.enrol(e.id, 1); }
   /* The grammar tiles for the home: those with sentences at the learner's level whose grammar the desk has had, the ones missed lately first. */
   function levelGames(max) {
@@ -2835,6 +2878,7 @@ window.GameItems = (function () {
     listenRate: listenRate, bandForLevel: bandForLevel,
     enKey: enKey, altsFor: altsFor,
     irregularIn: irregularIn, irregularVerbList: irregularVerbList, verbSentenceCount: verbSentenceCount,
+    wordsToLearn: wordsToLearn, wordCounts: wordCounts,
     coverage: coverage, phraseCoverage: phraseCoverage, mineReady: mineReady, phraseList: phraseList, grindThemes: grindThemes, grindList: grindList, novice: novice, credited: credited, bandStart: bandStart, tileSpan: tileSpan, placementItems: placementItems, wordTestNext: wordTestNext, wordTestGrade: wordTestGrade, wordTestRight: wordTestRight, wordTestMiss: wordTestMiss, owned: owned, relampagoItem: relampagoItem, OWN_MIN: OWN_MIN,
     gramTiles: GR_TILES, gramHas: grHas, gramAvailable: grAvailable, gramInfo: gramInfo, gramKnown: gramKnown, gramPool: grPool, gramId: grIdOf, slotItem: slotItem, followUp: followUp, isSentence: isSentence, firmCard: firmCard,
     contrastDecks: contrastDecks, contrastRound: contrastRound, bothRight: bothRight, bothRightCount: bothRightCount

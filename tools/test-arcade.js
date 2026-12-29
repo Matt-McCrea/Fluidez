@@ -740,13 +740,15 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     const tile = name => has('arc-tile').filter(n => n.children[0].textContent === name)[0];
     ok(has('arc-main')[0].all(n => n.cls().includes('arc-tile')).map(n => n.children[0].textContent).join() === 'Verbs,Words,Phrases,Conversations', 'the main tiles are not Verbs, Words, Phrases, Conversations');
     ok(has('arc-jugar').length === 1 && /^Play/.test(textOf(has('arc-jugar')[0])), 'the home has no big Play card');
-    ok(has('arc-row').map(textOf).map(s => s.replace(/\d.*| *voice.*/, '')).join() === 'All games,Progress,Settings', 'the home has no rows: ' + has('arc-row').map(textOf));
+    const homeRows = has('arc-row').filter(n => !n.cls().includes('arc-toprow'));
+    ok(has('arc-toprow').length === 1 && /^Top 1 000/.test(textOf(has('arc-toprow')[0])), 'no Top 1 000 on the home');
+    ok(homeRows.map(textOf).map(s => s.replace(/\d.*| *voice.*/, '')).join() === 'All games,Progress,Settings', 'the home has no rows: ' + has('arc-row').map(textOf));
     ok(!/r[ée]cord|racha|combo|[¿¡]/i.test(STAGE.textContent) && !has('arc-tchip').length, 'the home shows records, Spanish sentences or chips');
-    has('arc-row')[0].click(); ok(has('arc-tile').length === 6 && /El or la/.test(STAGE.textContent), 'All games does not list the six grammar games');
+    homeRows[0].click(); ok(has('arc-tile').length === 6 && /El or la/.test(STAGE.textContent), 'All games does not list the six grammar games');
     has('arc-back')[0].click(); ok(has('arc-jugar').length === 1, 'back from All games is not the home');
-    has('arc-row')[1].click(); ok(has('arc-tchip').length === W.TenseCheck.LADDER.length, 'Progress has no tense chips');
+    has('arc-row')[2].click(); ok(has('arc-tchip').length === W.TenseCheck.LADDER.length, 'Progress has no tense chips');
     history.back(); ok(has('arc-jugar').length === 1, 'the phone\'s back did not go home');
-    has('arc-row')[2].click(); ok(/Game tones/.test(STAGE.textContent) && has('arc-switch').every(b => b.getAttribute('role') === 'switch') && has('arc-switch').length >= 1 && /Backup/.test(STAGE.textContent), 'Settings lacks tones or backup');
+    has('arc-row')[3].click(); ok(/Game tones/.test(STAGE.textContent) && has('arc-switch').every(b => b.getAttribute('role') === 'switch') && has('arc-switch').length >= 1 && /Backup/.test(STAGE.textContent), 'Settings lacks tones or backup');
     has('arc-back')[0].click();
 
     // the sheet: ten calm questions first, and a tense picker on Verbs only
@@ -762,7 +764,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     ok(!has('arc-chip').some(c => /All of your level/.test(textOf(c))), 'Words offers a tense picker');
     {
       const tc = has('arc-chip');
-      ok(tc.length >= 16 && /Commonest at your level/.test(textOf(tc[0])) && tc[0].cls().includes('on'), `the Words theme row has ${tc.length} chips`);
+      ok(tc.length >= 16 && /Commonest first/.test(textOf(tc[0])) && tc[0].cls().includes('on'), `the Words theme row has ${tc.length} chips`);
       ok(/You know 0 of the 1 000 commonest words/.test(textOf(has('arc-progress')[0])), 'the Words sheet has no progress line');
       const food = tc.filter(c => /^Food/.test(textOf(c)))[0];
       ok(!!food, 'no Food theme chip');
@@ -1228,6 +1230,29 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
         ok(W.SRS.isEnrolled(G[3].id) && !W.SRS.isLearnt(G[3].id) && !W.SRS.passed(G[3].id) && !W.SRS.isDue(G[3].id),
            'a missed word-test word is not enrolled as new');
         const st2 = { asked: 0, newN: 0, used: {} };
+        ok(GI.wordCounts().learn === 1 && GI.wordsToLearn()[0].id === G[3].id && GI.wordCounts().known === 3, 'seen and not known is not counted beside the known: ' + JSON.stringify(GI.wordCounts()));
+        // marked known after an old miss: gone from the mistakes that Play deals from
+        W.ErrorLog.record({ id: G[4].id, front: G[4].en, back: G[4].es, kind: 'vocab', es: G[4].es, en: G[4].en, source: 'game' });
+        ok(GI.missDeck('smix', 50).some(x => x.id === G[4].id), 'a missed word is not in the deck of misses');
+        W.SRS.learn(G[4].id);
+        ok(!GI.missDeck('smix', 50).some(x => x.id === G[4].id), 'a word marked known is still dealt from the old mistakes');
+        GI.wordTestRight(G[4], G[4].es);
+        ok(!W.ErrorLog.list().some(x => x.id === G[4].id), 'the word test left a known word on the mistakes list');
+        W.SRS.unlearn(G[4].id);
+        // the batch: only the words not known, each once
+        GI.wordTestMiss(G[9]);
+        const lb = { asked: 0, newN: 0, used: {} }, lo = { grind: lb, count: 10, gkind: 'sword', only: 'learn' };
+        ok(GI.next('sword', 1, rng, lo).id === G[3].id && GI.next('sword', 1, rng, lo).id === G[9].id && !GI.next('sword', 1, rng, lo), 'the batch of words to learn is wrong');
+        // from B1: strictly the commonest first, nothing answered right today again; the same for the Top 1,000 at any level
+        [['B1', null], ['C1', null], ['A2', 'top']].forEach(([b, only]) => {
+          localStorage.removeItem('fluidez.srs'); W.SRS._reset(); W.Profile.set(b); GI.reset();
+          G.slice(0, 5).forEach(e => W.SRS.learn(e.id));
+          const g = { asked: 0, newN: 0, used: {} }, got = [];
+          for (let i = 0; i < 30; i++) { const it = GI.next('sword', 1, rng, { grind: g, count: only ? Infinity : 10, gkind: 'sword', only }); got.push(it.rank); W.SRS.enrol(it.id); W.SRS.grade(it.id, true); }
+          ok(got.every((r, i) => r === i + 6), b + ': not strictly the commonest first: ' + got.join(','));
+        });
+        localStorage.removeItem('fluidez.srs'); W.SRS._reset(); W.SRS.learn(G[0].id); W.SRS.learn(G[1].id);
+        W.Profile.set('B1'); GI.reset();
         ok(GI.coverage(null).n === 2, 'coverage counts the two learnt, not the one right on one day only: ' + GI.coverage(null).n);
         localStorage.removeItem('fluidez.srs'); W.SRS._reset();
       }

@@ -209,6 +209,7 @@ window.Round = (function () {
     function suddenWindow(run) { return Math.max(4500, 14000 - run * 350); }
 
     function run(host, cfg) {
+      if (cfg.endless) cfg.count = Infinity;                     // calm, and it never ends: only ✕ leaves it
       var rng = cfg.seed ? UI.seededRandom(cfg.seed) : Math.random;
       var rungCap = Math.min(GS.MAX_RUNG, cfg.maxRung || GS.ceilingRung());
       var rung = Math.min(rungCap, cfg.startRung || GS.startRung());
@@ -221,7 +222,7 @@ window.Round = (function () {
       var flow = { run: 0, miss: 0, band: null };                // how it is going: Round.cap
       var replay = cfg.replay ? cfg.replay.slice() : null;
       /* A calm round relearns what it misses. Not where the round has its own dealer. */
-      var calm = counted && !lives && !cfg.draw && !replay, dealt = 0, again = [], follow = [];
+      var calm = counted && !lives && !cfg.draw && !replay, dealt = 0, again = [], follow = [], wrapped = 0;
       function copy(item) { var c = {}; Object.keys(item).forEach(function (k) { c[k] = item[k]; }); return c; }
       function queueAgain(item) {
         if (!calm || item.retry || !item.id) return;
@@ -263,6 +264,7 @@ window.Round = (function () {
       var shell = el('div', 'g-shell');
       shell.dataset.state = 'play';
       shell.dataset.mode = counted ? 'calm' : 'clock';
+      if (cfg.endless) shell.dataset.endless = '1';
       if (cfg.hue) shell.style.setProperty('--game', cfg.hue);      // the game's own colour
 
       var top = el('div', 'g-top');
@@ -376,8 +378,8 @@ window.Round = (function () {
       function setCount() {
         if (!counted) return;
         if (!current || !current.retry) asked = seen + 1;
-        secsEl.textContent = current && current.retry ? 'Once more' : Math.min(asked, cfg.count) + ' of ' + cfg.count;
-        clockFill.style.transform = 'scaleX(' + Math.min(1, seen / cfg.count) + ')';
+        secsEl.textContent = current && current.retry ? 'Once more' : cfg.endless ? right + ' right' : Math.min(asked, cfg.count) + ' of ' + cfg.count;
+        clockFill.style.transform = 'scaleX(' + (cfg.endless ? 0 : Math.min(1, seen / cfg.count)) + ')';
       }
       function now() { return paused ? pausedAt : Date.now(); }
       function remaining() {
@@ -579,6 +581,11 @@ window.Round = (function () {
           if (!usedPrompts[keyOf(got)]) { item = got; break; }
         }
         item = item || fallback;
+        if (!item && cfg.endless && !again.length && seen > wrapped) {      // everything has been asked: round again
+          wrapped = seen; usedPrompts = {}; doneKeys = {}; grindState.used = {};
+          nextItem();
+          return;
+        }
         if (!item) { if (again.length) askAgain(); else finish(); return; }
         usedPrompts[keyOf(item)] = 1;
         show(item);
@@ -1328,26 +1335,28 @@ window.Round = (function () {
             : 'These come back in your next rounds.'));
           var re = el('button', 'g-again g-replay', 'Play these again');
           re.type = 'button';
+          re.className += ' g-second';
           re.addEventListener('click', function () {
             var c2 = copy(cfg);
             c2.baseCount = cfg.baseCount || cfg.count; c2.replay = misses.slice(); c2.count = misses.length; c2.duration = null; c2.draw = null; c2.lives = 0; c2.sudden = false;
             run(host, c2);
           });
           acts.appendChild(re);
-          again1.className = 'g-again g-second';
         }
-        /* Nine or ten right: one step further on (the app says which), and the same again stays second.
-         * A round that answers to somebody else gives its own next step as said.next { text, on }. */
+        /* The same again is the big button, always, and it stays in reach at the foot of the screen however long the list above it.
+         * Nine or ten right: one step further on (the app says which) comes second.
+         * A round that answers to somebody else gives its own next step as said.next { text, on }, and that one leads. */
         var nx = said && said.next ? said.next : !replay && counted && right >= 9 && right >= seen - 1 && hooks.next ? hooks.next(cfg) : null, nextB = null;
         if (nx) {
-          nextB = el('button', 'g-again g-next', nx.text);
+          var lead = !!(said && said.next);
+          nextB = el('button', 'g-again g-next' + (lead ? '' : ' g-second'), nx.text);
           nextB.type = 'button';
           nextB.addEventListener('click', nx.on);
           acts.insertBefore(nextB, acts.firstChild);
-          if (misses.length) re.className += ' g-second';
-          again1.className = 'g-again g-second';
+          if (lead) again1.className = 'g-again g-second';
         }
-        acts.appendChild(again1);
+        if (nextB && lead) acts.appendChild(again1);
+        else { again1.className = 'g-again g-main'; over.appendChild(again1); }
 
         var rem = weakSpot();
         if (rem) {
@@ -1367,7 +1376,7 @@ window.Round = (function () {
 
         host.appendChild(over);
         toTop();
-        setTimeout(function () { try { var f = nextB || (misses.length ? re : again1); f.focus({ preventScroll: true }); } catch (e) { /* no focus in tests */ } }, 30);
+        setTimeout(function () { try { var f = nextB && lead ? nextB : again1; f.focus({ preventScroll: true }); } catch (e) { /* no focus in tests */ } }, 30);
       }
       /* What is known now, of the kinds this round was about: [{ what: 'words', n }] before and after. */
       function knownLines() {

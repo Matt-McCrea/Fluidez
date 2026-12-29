@@ -215,7 +215,7 @@
     if (window.ESConvo && window.ESConvo.all().length) main.push(convoTile());
     h.appendChild(SH.home({
       brand: 'Juegos', level: band(), onLevel: function () { levelPicker(); },
-      hoy: hoyCard(), novice: nov, cards: [guideNode()],
+      hoy: hoyCard(), novice: nov, cards: [guideNode(), nov ? null : SH.row('Top 1 000 words', 'no end, just play', openTop, 'arc-toprow')],
       play: { en: 'Play', foreign: 'Jugar', hue: play.hue, on: function () { sheet(play); },
         text: nov ? startLine() : 'A bit of everything', note: nov ? '' : 'Verbs, words, phrases and grammar' },
       main: main,
@@ -236,7 +236,7 @@
   /* After a round of nine or ten right: one step further on. The next tense, the next game of the level, phrases after words. */
   function nextAfter(cfg) {
     var g = null, t = null, games = GI.levelGames(8), i = cfg.kind === 'sgram' ? games.indexOf(cfg.tile) : -1;
-    if (cfg.theme || cfg.themes || cfg.vfilter || cfg.tags) return null;
+    if (cfg.theme || cfg.themes || cfg.vfilter || cfg.tags || cfg.only) return null;
     if (cfg.kind === 'sverb') {
       var one = cfg.tenses || [], all = GI.verbosTenses ? GI.verbosTenses([]) : [];
       if (one.length === 1) t = all[all.indexOf(one[0]) + 1] || null;
@@ -477,9 +477,14 @@
         var cv = GI2.coverage(wt || null);
         prog.appendChild(el('div', 'arc-progress-all', wordsText(null)));
         if (cv.theme) prog.appendChild(el('div', 'arc-progress-theme', wordsText(cv.theme.id)));
+        var wc = GI2.wordCounts();
+        prog.appendChild(el('div', 'arc-progress-theme arc-wc', 'Seen so far: ' + num(wc.known) + ' answered right · ' + num(wc.learn) + ' not known yet'));
       }
       paintProgress();
       wrap.appendChild(prog);
+      var nl = GI2.wordCounts().learn;
+      wrap.appendChild(button('arc-wtbtn arc-topbtn', 'Top 1 000 words, without end', function () { topRound(g); }));
+      if (nl) wrap.appendChild(button('arc-wtbtn arc-learnbtn', 'Learn the words you did not know: ' + num(nl) + (nl > 10 ? ', ten at a time' : ''), function () { learnRound(g); }));
       wrap.appendChild(biButton('arc-wtbtn', 'Word test: type the words you know', 'Prueba de palabras', function () { wordTest(g); }));
       wrap.appendChild(el('p', 'arc-sub arc-wtsub', 'No clock. The ones you get right are never asked again.'));
       wrap.appendChild(biEl('div', 'arc-group', 'Theme', 'Tema'));
@@ -492,7 +497,7 @@
         tby[id] = b;
         tchips.appendChild(b);
       }
-      tchip('', 'Commonest at your level');
+      tchip('', bandIx() >= 2 ? 'Commonest first' : 'Commonest at your level');
       GI2.grindThemes().map(function (t) { return { id: t.id, n: themeOf(t.id) }; }).sort(function (a, b) { return a.n.en < b.n.en ? -1 : 1; })
         .forEach(function (t) { tchip(t.id, t.n.en, t.n.es); });
       paintT();
@@ -548,6 +553,24 @@
     if (g.gram) { var gt = chosenGramTags(g.key); if (gt.length) extra.tags = gt; }
     window.GameRound.run(host(), roundCfg(g, extra));
   }
+  /* The commonest thousand, one after another with no end: ✕ leaves, and every answer is already kept. */
+  function topRound(g) {
+    VIEW = 'round';
+    window.GameRound.run(host(), roundCfg(g, { title: 'Top 1 000', only: 'top', endless: true }));
+  }
+  // the board's tile and the phone's shortcut (#top) go straight in; leaving lands on the Words sheet
+  function openTop() {
+    var g = gameByKey('palabras');
+    pushView('sheet', function () { sheet(g, true); });
+    topRound(g);
+  }
+  // the words seen and not known, ten at a time; each leaves the pile when it is answered right
+  function learnRound(g) {
+    var n = GI.wordCounts().learn;
+    if (!n) { redraw(); return; }
+    VIEW = 'round';
+    window.GameRound.run(host(), roundCfg(g, { title: 'Words to learn', only: 'learn', count: Math.min(10, n), againLabel: 'Next batch', again: function () { learnRound(g); } }));
+  }
   // ten untimed questions from a card: the round goes back to the game's sheet
   function practise(g, extra) {
     var under = false;
@@ -581,7 +604,7 @@
     SH.wordTest({ screen: screen, hue: g.hue, foreign: 'Prueba de palabras', live: function () { return VIEW === 'wtest'; },
       GI: GI, UI: UI, start: GI.bandStart(band()), fromStart: bandIx() > 0, text: function (e) { return e.es; },
       store: { load: function () { return loadArc().wordTest || {}; }, save: function (o) { var a = loadArc(); a.wordTest = o; saveArc(a); } },
-      sfx: function (k) { try { GS.sfx(k); } catch (e) {} }, done: redraw });
+      sfx: function (k) { try { GS.sfx(k); } catch (e) {} }, done: redraw, learn: function () { learnRound(g); } });
   }
 
   /* ---- PROGRESS, THE WEEKLY CHECK, THE TENSE CARDS: the logic is js/tensecheck.js ---- */
@@ -1288,7 +1311,7 @@
     var h = screen();
     var wrap = el('div', 'arc-stats');
     wrap.appendChild(topBar('Your level', 'Tu nivel'));
-    wrap.appendChild(el('p', 'arc-sub', 'New words, phrases and sentences come first from this level. Explanations are in English at every level, with the Spanish beside the titles.'));
+    wrap.appendChild(el('p', 'arc-sub', 'New words, phrases and sentences come first from this level; from B1 the Words game simply goes down the list, commonest first. Explanations are in English at every level, with the Spanish beside the titles.'));
     var list = el('div', 'arc-picks');
     var cur = band();
     window.Profile.all().forEach(function (pr) {
@@ -1433,8 +1456,19 @@
     return window.Hoy.card();
   }
   /* The desk's link and QR code end in the place, #A1-1.1: the app opens on Today there. */
+  function topLink() {
+    if (typeof location === 'undefined' || location.hash !== '#top') return false;
+    try { history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
+    if (!placed()) return false;                   // the first open asks for the level
+    if (VIEW === 'round') { var x = document.querySelector('.g-exit'); LEAVING = true; if (x) x.click(); LEAVING = false; }
+    board();
+    openTop();
+    return true;
+  }
   function fromLink() {
     hoyCard();
+    window.addEventListener('hashchange', topLink);
+    if (topLink()) return true;
     return window.Hoy.fromLink(function (at) {
       if (!placed()) chooseLevel(BANDS.indexOf(at.band) === -1 ? 'A1' : at.band);
       board();

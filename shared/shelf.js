@@ -355,7 +355,7 @@ window.Shelf = (function () {
   /* THE WORD TEST: endless, no clock, no score: one word at a time down the list, the English shown, the foreign word typed.
    * o = { screen(), hue, foreign, live() (the screen is still ours), start, GI, text(e), store { load, save }, voice, UI, done, fromStart, sfx } */
   function wordTest(o) {
-    var GI = o.GI, st = o.store.load(), pos = st.pos == null ? o.start : st.pos, marked = st.marked || 0, session = 0;
+    var GI = o.GI, st = o.store.load(), pos = st.pos == null ? o.start : st.pos, marked = st.marked || 0, session = 0, missed = 0;
     var cur = null, locked = false, timer = null;
     function persist() { o.store.save({ pos: pos, marked: marked }); }
     var h = o.screen(), wrap = el('div', 'arc-stats arc-wt');
@@ -382,7 +382,9 @@ window.Shelf = (function () {
     if (o.fromStart) wrap.appendChild(button('arc-link', 'Start from the very first words (A1)', function () { clearTimeout(timer); pos = 0; next(); }));
     wrap.appendChild(dock);
     h.appendChild(wrap);
-    function paint() { count.textContent = num(marked) + ' marked as known so far'; }
+    // what is seen and not known, beside what is known, where the app counts it (GI.wordCounts)
+    function toLearn() { return GI.wordCounts ? GI.wordCounts().learn : 0; }
+    function paint() { count.textContent = num(marked) + ' marked as known so far' + (GI.wordCounts ? ' · ' + num(toLearn()) + ' seen, not known yet' : ''); }
     function num(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
     function asking() { clear(dock); dock.appendChild(go); dock.appendChild(idk); }
     function waiting() { clear(dock); dock.appendChild(nx); }
@@ -411,7 +413,7 @@ window.Shelf = (function () {
     function right() {
       if (locked || !cur) return;
       locked = true;
-      GI.wordTestRight(cur.e);
+      GI.wordTestRight(cur.e, input.value);
       marked++; session++; pos = cur.pos + 1;
       input.classList.add('right'); fb.appendChild(el('span', null, '✓ ' + o.text(cur.e))); fb.className = 'arc-wt-fb good';
       speak(true);
@@ -435,7 +437,7 @@ window.Shelf = (function () {
       if (locked || !cur) return;
       locked = true;
       GI.wordTestMiss(cur.e);
-      pos = cur.pos + 1;
+      missed++; pos = cur.pos + 1; paint();
       input.classList.add('wrong'); input.readOnly = true;
       fb.className = 'arc-wt-fb bad';
       fb.appendChild(el('span', null, o.text(cur.e)));
@@ -467,6 +469,8 @@ window.Shelf = (function () {
       sw.appendChild(el('p', 'arc-wt-sum', session === 0 ? 'You did not mark any this time.'
         : 'You marked ' + num(session) + (session === 1 ? ' word' : ' words') + ' as known.'));
       sw.appendChild(el('p', 'arc-sub', 'Altogether ' + num(marked) + ' in this test. The rest are in Words, to learn.'));
+      if (missed) sw.appendChild(el('p', 'arc-sub', num(missed) + ' you did not know.'));
+      if (o.learn && toLearn()) sw.appendChild(button('arc-btn on arc-wt-learn', 'Learn the ones you did not know (' + num(toLearn()) + ')', o.learn));
       sw.appendChild(button('arc-wtbtn', 'Back to Words', o.done));
       h.appendChild(sw);
     }
