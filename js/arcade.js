@@ -1493,6 +1493,10 @@
   window.JuegosArcade = { board: board, settings: settings, allGames: allGames, progressPage: progressPage, welcome: welcome, placement: placement, knownScreen: knownScreen,
     cardScreen: tenseCard, grammarCard: grammarCard, checkRun: checkRun, wordTest: wordTest, sheet: sheet, GAMES: GAMES, levelPicker: levelPicker };
 
+  /* Play along with whatever else is on (music, a podcast) instead of stopping it. This has the last word over shared/voice.js and
+   * js/convo-audio.js, which ask for 'playback' and load first. The price: the iPhone's silent mode now mutes the voice too. */
+  try { if (navigator.audioSession) navigator.audioSession.type = 'ambient'; } catch (e) {}
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 
