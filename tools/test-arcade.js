@@ -59,7 +59,8 @@ class El {
   }
   cls() { return String(this.className || '').split(/\s+/).filter(Boolean); }
   get firstChild() { return this.children[0] || null; }
-  appendChild(n) { n.parentNode = this; this.children.push(n); return n; }
+  appendChild(n) { if (n.parentNode && n.parentNode.removeChild) n.parentNode.removeChild(n); n.parentNode = this; this.children.push(n); return n; }
+  insertBefore(n, ref) { n.parentNode = this; const i = this.children.indexOf(ref); this.children.splice(i < 0 ? this.children.length : i, 0, n); return n; }
   removeChild(n) { this.children = this.children.filter(c => c !== n); return n; }
   // In a real DOM these are the same thing, and inline SVG is built with
   // setAttribute while HTML here is built with className.
@@ -748,6 +749,13 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     has('arc-back')[0].click(); ok(has('arc-jugar').length === 1, 'back from All games is not the home');
     has('arc-row')[2].click(); ok(has('arc-tchip').length === W.TenseCheck.LADDER.length, 'Progress has no tense chips');
     history.back(); ok(has('arc-jugar').length === 1, 'the phone\'s back did not go home');
+    ok(has('hoy-card').length === 1 && has('arc-hoyx').length === 1, 'Today has no way to close it');
+    has('arc-hoyx')[0].click();
+    ok(!has('hoy-card').length && !has('arc-hoyx').length && has('arc-jugar').length === 1, 'Today did not close');
+    W.Shell.go(); ok(!has('hoy-card').length, 'Today came back by itself');
+    has('arc-row')[3].click();
+    has('arc-switch').filter(b => /^Today on the home/.test(textOf(b)))[0].click(); has('arc-back')[0].click(); W.Shell.go();
+    ok(has('hoy-card').length === 1, 'Settings did not bring Today back');
     has('arc-row')[3].click(); ok(/Game tones/.test(STAGE.textContent) && has('arc-switch').every(b => b.getAttribute('role') === 'switch') && has('arc-switch').length >= 1 && /Backup/.test(STAGE.textContent), 'Settings lacks tones or backup');
     has('arc-back')[0].click();
 

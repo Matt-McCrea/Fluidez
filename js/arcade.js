@@ -213,9 +213,10 @@
     var mine = GI.levelGames(5).map(gameOfTile).filter(Boolean);
     var main = ['verbos2', 'palabras', 'frases'].map(function (k) { return tileOf(gameByKey(k)); });
     if (window.ESConvo && window.ESConvo.all().length) main.push(convoTile());
+    var card = hoyCard(), hoy = loadArc().noHoy ? null : card;      // closed with its ✕; Settings brings it back
     h.appendChild(SH.home({
       brand: 'Juegos', level: band(), onLevel: function () { levelPicker(); },
-      hoy: hoyCard(), novice: nov, cards: [guideNode(), nov ? null : SH.row('Top 1 000 words', 'no end, just play', openTop, 'arc-toprow')],
+      hoy: hoy, novice: nov, cards: [guideNode(), nov ? null : SH.row('Top 1 000 words', 'no end, just play', openTop, 'arc-toprow')],
       play: { en: 'Play', foreign: 'Jugar', hue: play.hue, on: function () { sheet(play); },
         text: nov ? startLine() : 'A bit of everything', note: nov ? '' : 'Verbs, words, phrases and grammar' },
       main: main,
@@ -224,7 +225,14 @@
         SH.row('Progress', knownLine(), function () { progressPage(); }),
         SH.row('Settings', 'voice, tones, backup', function () { settings(); })]
     }));
+    if (hoy) {
+      var box = el('div', 'arc-hoybox');
+      hoy.parentNode.insertBefore(box, hoy);
+      box.appendChild(hoy);
+      box.appendChild(button('arc-hoyx', '✕', function () { showHoy(false); board(); }, 'Close Today. Settings brings it back'));
+    }
   }
+  function showHoy(on) { var a = loadArc(); if (on) delete a.noHoy; else a.noHoy = true; saveArc(a); }
   function gameOfTile(t) { return GAMES.filter(function (g) { return g.gram && g.tile === t; })[0]; }
   // what Play holds for a learner at the very start
   function startLine() { return GI.startVerbs() ? 'Words, phrases and first verbs' : 'Words and phrases'; }
@@ -281,7 +289,8 @@
     if (noPush) VIEW = 'settings'; else pushView('settings', function () { settings(true); });
     var h = screen();
     h.appendChild(SH.settings({ top: topBar('Settings', 'Ajustes'), voice: true, tones: GS,
-      rows: [SH.row('Your level', band(), function () { levelPicker(); }), window.Backup ? SH.row('Backup', '', backupOpen) : null],
+      rows: [SH.row('Your level', band(), function () { levelPicker(); }),
+        window.Hoy ? SH.toggle('Today on the home screen', function () { return !loadArc().noHoy; }, showHoy) : null, window.Backup ? SH.row('Backup', '', backupOpen) : null],
       foot: 'Word order: FrequencyWords (OpenSubtitles 2018), CC BY-SA 4.0.' }));
   }
 

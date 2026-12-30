@@ -133,6 +133,10 @@
 .arc-row.plain::after { content:none; }
 .arc-row:focus-visible { outline:3px solid var(--go); outline-offset:2px; }
 .hoy-card { margin-top:0; }
+.arc-hoybox { position:relative; }
+.arc-hoybox .hoy-card { padding-inline-end:56px; }
+.arc-hoyx { position:absolute; top:4px; inset-inline-end:4px; width:48px; height:48px; border:0; background:transparent; color:var(--muted); font:inherit; font-size:1.1rem; cursor:pointer; }
+.hoy-card[hidden] + .arc-hoyx { display:none; }
 .hoy-card.big { padding:24px 18px 22px; border-width:3px; }
 .hoy-card.big .hoy-card-k { font-size:1.7rem; }
 .hoy-card.big .hoy-card-s { font-size:1rem; }

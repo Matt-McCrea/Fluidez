@@ -3,7 +3,7 @@
  * sw.js (tools/test-ellinika-app.js checks), so the screen says which code runs.
  * ========================================================================== */
 window.Perf = (function () {
-  var BUILD = 'ta8bec18f';
+  var BUILD = 't9d4610fc';
   var LIMIT = 40;
   var log = [];
   var now = (typeof performance !== 'undefined' && performance.now)

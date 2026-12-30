@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'ta8bec18f';
+var CACHE_VERSION = 't9d4610fc';
 var CACHE_NAME = 'aptaista-' + CACHE_VERSION;
 /* The audio is on another site (see js/el-audio.js), which fetches and caches it itself
  * in this cache; a new version of the app keeps it, and nothing is downloaded twice. */
