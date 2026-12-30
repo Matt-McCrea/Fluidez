@@ -789,8 +789,8 @@
   function drawCheck(s) {
     if (s.done) { checkResults(s); return; }
     var h = screen(), t = s.tense(), g = s.item(), w = window.Round.whole(g.q.replace(/___+/g, '＿＿＿'), g.a);
-    h.appendChild(SH.checkQuestion({ top: topBar('Weekly check', 'Chequeo semanal'), unit: tenseEn(t), foreign: tenseEs(t), at: s.index(), of: s.count(), step: s.step(), steps: s.steps(),
-      item: { q: g.q, peek: g.e, options: window.ENGINE ? window.ENGINE.shuffle(g.o.slice()) : g.o.slice(), right: g.a, accept: g.x },
+    h.appendChild(SH.checkQuestion({ top: topBar('Weekly check', 'Chequeo semanal'), unit: tenseEn(t), foreign: tenseEs(t), hideUnit: true, at: s.index(), of: s.count(), step: s.step(), steps: s.steps(),
+      item: { q: g.q, peek: g.e, peekOpen: !!g.s, options: window.ENGINE ? window.ENGINE.shuffle(g.o.slice()) : g.o.slice(), right: g.a, accept: g.x },
       answer: function (v) { var r = s.answer(v); if (r) { r.sentence = w ? w.join('') : r.answer; r.why = r.whyEn || r.why; r.peek = g.e; } return r; },
       next: function () { s.next(); drawCheck(s); }, stop: function () { s.stop(); drawCheck(s); } }));
   }

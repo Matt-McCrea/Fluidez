@@ -1662,12 +1662,15 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
         const g = gapOf(has('arc-check-q')[0].textContent);
         ok(!!g, 'the check showed a sentence that is not in the bank');
         const t = g.t;
-        ok(has('arc-check-pos')[0].textContent.indexOf('Name ' + t) !== -1, 'the check header names another tense');
+        const shown = () => has('arc-checkrun')[0].textContent;
+        ok(shown().indexOf('Name ' + t) === -1 && /^Question \d+ of \d+$/.test(has('arc-check-pos')[0].textContent), 'the check gives the tense away before the answer');
+        if (g.s && g.e) ok(shown().indexOf(g.e) !== -1, 'a sentence that does not fix its tense hides its English');
         const o = has('g-opt');
         ok(o.length === g.o.length, 'the check offers the wrong number of options');
         const want = rightFor(t) ? g.a : g.o.filter(x => x !== g.a)[0];
         o.filter(b => b.textContent === want)[0].click();
         ok(has('g-opt').filter(b => b.cls().includes('right')).length === 1, 'the right answer is not marked');
+        ok(has('arc-check-unit')[0].textContent.indexOf('Name ' + t) !== -1, 'the tense is not named after the answer');
         btn(/^Next$/).click();
       }
     };

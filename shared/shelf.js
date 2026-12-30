@@ -301,14 +301,16 @@ window.Shelf = (function () {
     var wrap = el('div', 'arc-stats arc-checkrun');
     wrap.appendChild(o.top);
     var pos = el('div', 'arc-check-pos');
-    pos.appendChild(title(el('b'), o.unit, o.foreign));
-    pos.appendChild(el('span', null, ' · ' + (o.at + 1) + ' of ' + o.of + (o.steps ? ' · topic ' + Math.min(o.steps, o.step + 1) + ' of ' + o.steps : '')));
+    // o.hideUnit: the unit's name is the answer (a tense), so it waits until the question is answered
+    if (o.hideUnit) pos.appendChild(el('span', null, 'Question ' + (o.step * o.of + o.at + 1) + ' of ' + o.steps * o.of));
+    else pos.appendChild(title(el('b'), o.unit, o.foreign));
+    if (!o.hideUnit) pos.appendChild(el('span', null, ' · ' + (o.at + 1) + ' of ' + o.of + (o.steps ? ' · topic ' + Math.min(o.steps, o.step + 1) + ' of ' + o.steps : '')));
     wrap.appendChild(pos);
     wrap.appendChild(bar(o.step + o.at / Math.max(1, o.of), o.steps));
     var it = o.item;
     wrap.appendChild(it.node || promptNode(it.q, 'arc-check-q', true));
     if (it.bad) wrap.appendChild(el('p', 'arc-sub', 'There is one mistake: “' + it.bad + '”. What should it be?'));
-    var sub = subLine(null, it.peek);
+    var sub = it.peekOpen && it.peek ? subLine(it.peek, null) : subLine(null, it.peek);
     if (sub) wrap.appendChild(sub);
     var note = el('div', 'arc-check-note'), dock = el('div', 'arc-dock');
     note.setAttribute('role', 'status');
@@ -317,6 +319,7 @@ window.Shelf = (function () {
       var r = o.answer(v);
       if (!r) return;
       note.appendChild(el('span', null, r.right ? '✓ Right' : '✗ Not this time'));
+      if (o.hideUnit) note.appendChild(title(el('div', 'arc-check-unit'), o.unit, o.foreign));
       var b = el('b');
       if (r.node) b.appendChild(r.node); else { b.setAttribute('lang', LANG); b.textContent = r.sentence || r.answer; }
       note.appendChild(b);
