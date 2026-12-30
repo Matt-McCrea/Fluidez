@@ -1993,6 +1993,19 @@ window.GameItems = (function () {
     grindList().list.forEach(function (e) { if (knownCard(store[e.id])) n++; });
     return { known: n, learn: wordsToLearn().length };
   }
+  /* The first n words of the list, each in one pile, so the three add up to n: known (answered right in the test or a game, or
+   * passed over because a word with the same English was), not known (seen and missed), not asked (before where the test began). */
+  function wordTally(n) {
+    var G = grindList(), store = srsStore(), out = { of: Math.min(n, G.list.length), known: 0, learn: 0, unasked: 0 };
+    G.list.slice(0, n).forEach(function (e) {
+      var c = store[e.id];
+      if (knownCard(c)) out.known++;
+      else if (c && typeof c === 'object') out.learn++;
+      else if (G.byEn[e.en.toLowerCase()].some(function (o) { return o !== e && knownCard(store[o.id]); })) out.known++;
+      else out.unasked++;
+    });
+    return out;
+  }
   function swordItem(rung, rng, opts) {
     if (opts && opts.only === 'learn') {              // a batch of those: each once, and the round ends when they run out
       var st = opts.grind || {}, u = st.used = st.used || {}, e = wordsToLearn().filter(function (x) { return !u[x.es]; })[0];
@@ -2878,7 +2891,7 @@ window.GameItems = (function () {
     listenRate: listenRate, bandForLevel: bandForLevel,
     enKey: enKey, altsFor: altsFor,
     irregularIn: irregularIn, irregularVerbList: irregularVerbList, verbSentenceCount: verbSentenceCount,
-    wordsToLearn: wordsToLearn, wordCounts: wordCounts,
+    wordsToLearn: wordsToLearn, wordCounts: wordCounts, wordTally: wordTally,
     coverage: coverage, phraseCoverage: phraseCoverage, mineReady: mineReady, phraseList: phraseList, grindThemes: grindThemes, grindList: grindList, novice: novice, credited: credited, bandStart: bandStart, tileSpan: tileSpan, placementItems: placementItems, wordTestNext: wordTestNext, wordTestGrade: wordTestGrade, wordTestRight: wordTestRight, wordTestMiss: wordTestMiss, owned: owned, relampagoItem: relampagoItem, OWN_MIN: OWN_MIN,
     gramTiles: GR_TILES, gramHas: grHas, gramAvailable: grAvailable, gramInfo: gramInfo, gramKnown: gramKnown, gramPool: grPool, gramId: grIdOf, slotItem: slotItem, followUp: followUp, isSentence: isSentence, firmCard: firmCard,
     contrastDecks: contrastDecks, contrastRound: contrastRound, bothRight: bothRight, bothRightCount: bothRightCount

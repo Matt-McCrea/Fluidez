@@ -788,7 +788,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
         const type = v => { inp().value = v; inp().dispatchEvent({ type: 'input' }); };
         ok(pr() === GL[0].en && /^word 1 of /.test(has('arc-wt-rank')[0].textContent) && has('arc-wt-go').length === 1, 'the word test did not open on rank 1: ' + pr());
         type(GL[0].es); flushQ();
-        ok(W.SRS.isLearnt(GL[0].id) && pr() === GL[1].en && /1 marked/.test(textOf(has('arc-wt-count')[0])), 'typing it right did not learn it and move on');
+        ok(W.SRS.isLearnt(GL[0].id) && pr() === GL[1].en && /^First 1 words: 1 known · 0 not known$/.test(textOf(has('arc-wt-count')[0])), 'typing it right did not learn it and move on');
         has('arc-wt-idk')[0].click();
         ok(has('arc-wt-fb')[0].textContent.indexOf(GL[1].es) === 0 && W.SRS.isEnrolled(GL[1].id) && !W.SRS.isLearnt(GL[1].id), '"I don\'t know" did not show the answer and enrol the word');
         has('arc-wt-next')[0].click();
@@ -802,7 +802,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
         ok(JSON.parse(localStorage.getItem('fluidez.arcade')).wordTest.pos >= 4, 'the position was not remembered');
         has('arc-wtbtn')[0].click();                       // Back to Words
         wbtn().click();
-        ok(pr() === GL[4].en && /1 marked/.test(textOf(has('arc-wt-count')[0])), 'the word test did not resume at rank 5');
+        ok(pr() === GL[4].en && /^First 4 words: 2 known · 2 not known$/.test(textOf(has('arc-wt-count')[0])), 'the word test did not resume at rank 5');
         ok(W.GameItems.wordTestGrade({ es: 'la canción', en: 'song' }, 'la cancion') === 'near', 'a missing accent counts as known');
         global.setTimeout = real;
         localStorage.removeItem('fluidez.srs'); W.SRS._reset();
@@ -1231,6 +1231,12 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
            'a missed word-test word is not enrolled as new');
         const st2 = { asked: 0, newN: 0, used: {} };
         ok(GI.wordCounts().learn === 1 && GI.wordsToLearn()[0].id === G[3].id && GI.wordCounts().known === 3, 'seen and not known is not counted beside the known: ' + JSON.stringify(GI.wordCounts()));
+        { // the piles add up, whatever was answered in a game, passed over for its English, or never asked
+          const tw = G.find(e => e.es === 'adentro'), n = Math.max(tw.pos, G.find(e => e.es === 'dentro').pos) + 1;
+          const a = GI.wordTally(n); W.SRS.learn('v:dentro:meaning'); const b = GI.wordTally(n);
+          ok(a.known + a.learn + a.unasked === n && b.known + b.learn + b.unasked === n && a.known === 3 && a.learn === 1 && b.known === 5, 'the word test piles do not add up: ' + JSON.stringify([n, a, b]));
+          W.SRS.unlearn('v:dentro:meaning');
+        }
         // marked known after an old miss: gone from the mistakes that Play deals from
         W.ErrorLog.record({ id: G[4].id, front: G[4].en, back: G[4].es, kind: 'vocab', es: G[4].es, en: G[4].en, source: 'game' });
         ok(GI.missDeck('smix', 50).some(x => x.id === G[4].id), 'a missed word is not in the deck of misses');
